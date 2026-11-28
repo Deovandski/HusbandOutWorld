@@ -727,6 +727,88 @@ def write_stats(out, b):
     print(f'stats.json: {code["builtBy"]}' + (f' @ {code["commit"][:7]}' if code.get('commit') else '') + (f' (PR #{pr})' if pr else '')
           + f' · {files} files, {size / 1048576:.1f} MB')
 
+def pixel_loader_html(text, label='Loading', shapes=None, image=None, spin=False, outline='#111'):
+    """Reusable component: a full-screen loading cover with a picture under a speech bubble (script
+    site/js/pixel-loader.js, styles site/css/pixel-loader.css), ported from Deovandski/Deovandski (PixelLoader.astro,
+    #337), for #149. The picture is either `image` (a URL, shown as <img class="pixel-loader__logo">; `spin` turns it
+    round slowly, like the Forway emblem here) or a pixel-art sprite from 32 x 32 `shapes` (ellipse, rect, poly, px,
+    each with a colour `c`; later ones paint over earlier ones), drawn into pixels here with PixelPet's black outline,
+    one <rect> per run of same-colour pixels. The bubble text and the label are in the markup, so the translations
+    reach them."""
+    if image:
+        pic = (f'<img class="pixel-loader__logo{" is-spinning" if spin else ""}" src="{esc(image)}" alt="" '
+               'width="128" height="128" decoding="async">')
+    else:
+        pic = pixel_sprite_svg(shapes, outline)
+    return (f'<div class="pixel-loader" role="status" aria-label="{esc(label)}" data-pixel-loader>'
+            '<div class="pixel-loader__stage">'
+            f'<p class="pixel-loader__bubble"><span class="pixel-loader__text">{esc(text)}</span>'
+            '<span class="pixel-loader__dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></p>'
+            + pic + '<span class="pixel-loader__shadow" aria-hidden="true"></span></div></div>'
+            f'<script src="{asset("/js/pixel-loader.js")}"></script>'
+            '<noscript><style>[data-pixel-loader]{display:none!important}</style></noscript>')
+
+def pixel_sprite_svg(shapes, outline='#111'):
+    """The pixel loader's sprite: 32 x 32 shapes drawn into pixels as an <svg> (see pixel_loader_html())."""
+    g = [[None] * 32 for _ in range(32)]
+    def put(x, y, c):
+        if 0 <= x < 32 and 0 <= y < 32:
+            g[y][x] = c
+    def in_poly(x, y, pts):
+        inside, j = False, len(pts) - 1
+        for i in range(len(pts)):
+            (xi, yi), (xj, yj) = pts[i], pts[j]
+            if (yi > y) != (yj > y) and x < (xj - xi) * (y - yi) / (yj - yi) + xi:
+                inside = not inside
+            j = i
+        return inside
+    for sh in shapes:
+        t, c = sh['t'], sh['c']
+        if t == 'rect':
+            for y in range(sh['y'], sh['y'] + sh['h']):
+                for x in range(sh['x'], sh['x'] + sh['w']):
+                    put(x, y, c)
+        elif t == 'px':
+            for x, y in sh['pts']:
+                put(x, y, c)
+        elif t == 'ellipse':
+            for y in range(32):
+                for x in range(32):
+                    if ((x - sh['cx']) / (sh['rx'] + 0.5)) ** 2 + ((y - sh['cy']) / (sh['ry'] + 0.5)) ** 2 <= 1:
+                        put(x, y, c)
+        elif t == 'poly':
+            for y in range(32):
+                for x in range(32):
+                    if in_poly(x + 0.5, y + 0.5, sh['pts']):
+                        put(x, y, c)
+    grid = [row[:] for row in g]
+    if outline != 'none':
+        for y in range(32):
+            for x in range(32):
+                if g[y][x]:
+                    continue
+                near = [g[y - 1][x] if y > 0 else None, g[y + 1][x] if y < 31 else None,
+                        g[y][x - 1] if x > 0 else None, g[y][x + 1] if x < 31 else None]
+                if any(near):
+                    grid[y][x] = outline
+    runs, minx, maxx, miny, maxy = [], 32, 0, 32, 0
+    for y, row in enumerate(grid):
+        x = 0
+        while x < 32:
+            c = row[x]
+            if not c:
+                x += 1
+                continue
+            w = 1
+            while x + w < 32 and row[x + w] == c:
+                w += 1
+            runs.append(f'<rect x="{x}" y="{y}" width="{w}" height="1" fill="{c}"/>')
+            minx, maxx, miny, maxy = min(minx, x), max(maxx, x + w), min(miny, y), max(maxy, y + 1)
+            x += w
+    vw, vh = max(1, maxx - minx), max(1, maxy - miny)
+    return (f'<svg class="pixel-loader__sprite" viewBox="{minx} {miny} {vw} {vh}" width="{vw}" height="{vh}" shape-rendering="crispEdges" aria-hidden="true">'
+            + ''.join(runs) + '</svg>')
+
 def photo_viewer_html():
     """Reusable component: the photo viewer every picture opens in (script site/js/photo-viewer.js, styles
     site/css/photo-viewer.css). One per page, written into the page shell. Its words ("Enlarge", Close,
@@ -2086,6 +2168,8 @@ def lang_options():
         opts.append(f'<option value="{l["code"]}" lang="{m.get("html_lang", l["code"])}" translate="no">{esc(m.get("name", l["code"]))}</option>')
     return ''.join(opts)
 
+LOADER_HTML = ''  # set in main() from "loader" in content/site.json (#149)
+
 def page_html(p, nav):
     title = p.title if p.url == '/' else f'{p.title} · {CFG["short_title"]}'
     toc = ''
@@ -2128,10 +2212,12 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
 <link rel="stylesheet" href="{asset('/css/site.css')}">
 <link rel="stylesheet" href="{asset('/css/photo-viewer.css')}">
 <link rel="stylesheet" href="{asset('/css/install-app.css')}">
+{f'<link rel="stylesheet" href="{asset("/css/pixel-loader.css")}">' if CFG.get('loader') else ''}
 {''.join(f'<link rel="stylesheet" href="{asset(c)}">' for c in getattr(p, 'extra_css', []) + (['/css/video.css'] if 'class="hv-video"' in p.html else []))}
 {jsonld}
 </head>
 <body{' class="' + p.body_class + '"' if p.body_class else ''}>
+{LOADER_HTML}
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar keep-latin">
   <a class="brand" href="/"><img class="brand-mark" src="/media/forway-emblem.png" alt="" width="30" height="30"><span class="brand-text" translate="no">#HusbandOutWorld</span></a>
@@ -2394,6 +2480,11 @@ def main():
     if os.path.exists(a.out):
         shutil.rmtree(a.out)
     os.makedirs(a.out)
+    global LOADER_HTML
+    if CFG.get('loader'):
+        L = CFG['loader']
+        LOADER_HTML = pixel_loader_html(L['text'], L.get('label', 'Loading'), shapes=L.get('shapes'),
+                                        image=L.get('image'), spin=L.get('spin', False))
     b = Builder(a.out, a.cache, not a.no_images)
     b.build_home()
     b.build_novel()

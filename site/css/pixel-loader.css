@@ -1,0 +1,63 @@
+/* Pixel loader (reusable component): see site/js/pixel-loader.js for usage. Ported from Deovandski/Deovandski
+   (PixelLoader.astro). Theme: --loader-bg (the cover, #0b1230), --loader-bubble (#f4f4f4), --loader-ink (#111),
+   --loader-px (one pixel's size, 5px), --loader-logo (the picture's size, 120px), --loader-spin (one turn, 2.4s). */
+.pixel-loader {
+  --_px: var(--loader-px, 5px);
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: grid;
+  place-items: center;
+  background: var(--loader-bg, #0b1230);
+  transition: opacity .35s ease;
+  /* if the script never runs, fade out by itself after 8 s */
+  animation: pixel-loader-out .35s ease 8s forwards;
+}
+.pixel-loader.is-done { opacity: 0; pointer-events: none; }
+.pixel-loader__stage { display: flex; flex-direction: column; align-items: center; }
+.pixel-loader__bubble {
+  position: relative;
+  margin: 0 0 calc(var(--_px) * 4);
+  padding: 10px 16px;
+  max-width: min(80vw, 22rem);
+  background: var(--loader-bubble, #f4f4f4);
+  color: var(--loader-ink, #111);
+  font: 700 16px/1.3 ui-monospace, "Courier New", monospace;
+  text-align: center;
+  /* square, stepped corners, like a pixel-art speech bubble */
+  box-shadow:
+    0 calc(var(--_px) * -1) 0 0 var(--loader-bubble, #f4f4f4),
+    0 var(--_px) 0 0 var(--loader-bubble, #f4f4f4),
+    calc(var(--_px) * -1) 0 0 0 var(--loader-bubble, #f4f4f4),
+    var(--_px) 0 0 0 var(--loader-bubble, #f4f4f4);
+}
+/* the tail, two steps down towards the sprite */
+.pixel-loader__bubble::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--_px) * -3);
+  width: calc(var(--_px) * 2);
+  height: calc(var(--_px) * 2);
+  margin-left: calc(var(--_px) * -1);
+  background: var(--loader-bubble, #f4f4f4);
+  box-shadow: calc(var(--_px) * -1) var(--_px) 0 0 var(--loader-bubble, #f4f4f4);
+}
+.pixel-loader__dots i { font-style: normal; }
+.pixel-loader__sprite { display: block; width: calc(var(--_px) * 26); height: auto; image-rendering: pixelated; }
+.pixel-loader__logo { display: block; width: var(--loader-logo, 120px); height: auto; aspect-ratio: 1; object-fit: contain; }
+.pixel-loader__shadow { display: block; width: calc(var(--_px) * 16); height: var(--_px); margin-top: var(--_px); background: rgba(0, 0, 0, .35); }
+@media (prefers-reduced-motion: no-preference) {
+  .pixel-loader__sprite { animation: pixel-loader-bob .9s steps(2, jump-none) infinite alternate; }
+  .pixel-loader__logo.is-spinning { animation: pixel-loader-spin var(--loader-spin, 2.4s) linear infinite; }
+  .pixel-loader__dots i { animation: pixel-loader-dot 1.2s steps(1, end) infinite; }
+  .pixel-loader__dots i:nth-child(2) { animation-delay: .2s; }
+  .pixel-loader__dots i:nth-child(3) { animation-delay: .4s; }
+}
+@keyframes pixel-loader-bob { from { transform: translateY(0); } to { transform: translateY(calc(var(--_px) * -2)); } }
+@keyframes pixel-loader-spin { to { transform: rotate(360deg); } }
+@keyframes pixel-loader-dot { 0%, 100% { opacity: 0; } 30% { opacity: 1; } }
+@keyframes pixel-loader-out { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .pixel-loader { transition: none; }
+}
