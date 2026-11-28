@@ -618,6 +618,13 @@
       }
     ]
   },
+  "loader": {
+    "_about": "The loading screen (#149): the Forway city emblem (Legacy/Behind The Scenes/Illustrations/Emblems), the same picture as the menu's logo, turning slowly under a speech bubble. A tiny timehunk is the smallest unit of time in the Vraki UOM (World Calendar & UOM.xlsx, about 11.25 minutes), so it stands in for \"a sec\". To use a pixel-art sprite instead (like Peeta on deovandski.com), drop \"image\" and give 32 x 32 \"shapes\" (see pixel_loader_html() in tools/build.py).",
+    "text": "Please wait a tiny timehunk",
+    "label": "Loading",
+    "image": "/media/forway-emblem.png",
+    "spin": true
+  },
   "app": {
     "_about": "Installable app (PWA): tools/pwa.py writes the manifest, icons and service worker from these settings. Change 'version' to make every installed copy drop what it saved and start over.",
     "name": "A Husband Out of This World",
