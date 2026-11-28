@@ -618,6 +618,29 @@
       }
     ]
   },
+  "loader": {
+    "_about": "The loading screen (#149): Peeta, Deo's cat, saying \"Please wait a sec\", the same as deovandski.com. Her 32 x 32 shapes are copied from Deovandski/Deovandski (src/lib/pixelPets.ts, PixelPet). To swap the sprite, replace the shapes (ellipse, rect, poly, px; later ones paint over earlier ones).",
+    "text": "Please wait a sec",
+    "label": "Loading",
+    "shapes": [
+      {"t": "rect", "x": 23, "y": 16, "w": 2, "h": 10, "c": "#2b2b30", "_": "tail"},
+      {"t": "rect", "x": 24, "y": 14, "w": 2, "h": 3, "c": "#2b2b30"},
+      {"t": "ellipse", "cx": 16, "cy": 23, "rx": 7, "ry": 6, "c": "#2b2b30", "_": "body"},
+      {"t": "ellipse", "cx": 16, "cy": 23, "rx": 3, "ry": 4, "c": "#f4f4f4", "_": "white chest"},
+      {"t": "rect", "x": 11, "y": 28, "w": 3, "h": 2, "c": "#f4f4f4", "_": "white paws"},
+      {"t": "rect", "x": 18, "y": 28, "w": 3, "h": 2, "c": "#f4f4f4"},
+      {"t": "poly", "pts": [[8, 11], [10, 4], [14, 9]], "c": "#2b2b30", "_": "ears"},
+      {"t": "poly", "pts": [[18, 9], [22, 4], [24, 11]], "c": "#2b2b30"},
+      {"t": "px", "pts": [[10, 7], [10, 8], [22, 7], [22, 8]], "c": "#e88aa8", "_": "inner ears"},
+      {"t": "ellipse", "cx": 16, "cy": 14, "rx": 7, "ry": 6, "c": "#2b2b30", "_": "head"},
+      {"t": "ellipse", "cx": 16, "cy": 17, "rx": 3, "ry": 2, "c": "#f4f4f4", "_": "white muzzle"},
+      {"t": "px", "pts": [[16, 16]], "c": "#e88aa8", "_": "nose"},
+      {"t": "rect", "x": 12, "y": 13, "w": 2, "h": 2, "c": "#b6e04a", "_": "green eyes"},
+      {"t": "rect", "x": 18, "y": 13, "w": 2, "h": 2, "c": "#b6e04a"},
+      {"t": "px", "pts": [[13, 13], [13, 14], [19, 13], [19, 14]], "c": "#111111", "_": "slit pupils"},
+      {"t": "px", "pts": [[7, 17], [8, 17], [9, 17], [23, 17], [24, 17], [25, 17], [8, 19], [24, 19]], "c": "#bdbdbd", "_": "whiskers"}
+    ]
+  },
   "app": {
     "_about": "Installable app (PWA): tools/pwa.py writes the manifest, icons and service worker from these settings. Change 'version' to make every installed copy drop what it saved and start over.",
     "name": "A Husband Out of This World",
