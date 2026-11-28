@@ -421,3 +421,6 @@ html body.page-terminal { --bg: #000; --bg2: #0b0f0b; --card: #0b0f0b; --line: #
 .page-terminal .debug-terminal { margin: .5rem 0 2rem; --term-size: calc(var(--fs, 18px) * .83); --term-size-phone: calc(var(--fs, 18px) * .72); }
 .page-terminal .content { max-width: 60rem; }
 .page-terminal .debug-noscript { color: #39ff14; font-family: ui-monospace, Consolas, monospace; }
+/* the loading screen (#149) in the site's colours: the page's background, a bubble that stands out on it */
+.pixel-loader { --loader-bg: var(--bg); --loader-bubble: #f4f4f4; --loader-ink: #111; }
+html[data-theme="light"] .pixel-loader { --loader-bubble: var(--ink); --loader-ink: var(--bg); }
