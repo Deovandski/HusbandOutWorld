@@ -727,12 +727,29 @@ def write_stats(out, b):
     print(f'stats.json: {code["builtBy"]}' + (f' @ {code["commit"][:7]}' if code.get('commit') else '') + (f' (PR #{pr})' if pr else '')
           + f' · {files} files, {size / 1048576:.1f} MB')
 
-def pixel_loader_html(shapes, text, label='Loading', outline='#111'):
-    """Reusable component: a full-screen loading cover with a pixel-art sprite under a speech bubble (script
+def pixel_loader_html(text, label='Loading', shapes=None, image=None, spin=False, outline='#111'):
+    """Reusable component: a full-screen loading cover with a picture under a speech bubble (script
     site/js/pixel-loader.js, styles site/css/pixel-loader.css), ported from Deovandski/Deovandski (PixelLoader.astro,
-    #337), for #149. The sprite's 32 x 32 shapes (ellipse, rect, poly, px, each with a colour `c`; later ones paint
-    over earlier ones) are drawn into pixels here, with PixelPet's black outline, as one <rect> per run of same-colour
-    pixels: no image file. The bubble text and the label are in the markup, so the translations reach them."""
+    #337), for #149. The picture is either `image` (a URL, shown as <img class="pixel-loader__logo">; `spin` turns it
+    round slowly, like the Forway emblem here) or a pixel-art sprite from 32 x 32 `shapes` (ellipse, rect, poly, px,
+    each with a colour `c`; later ones paint over earlier ones), drawn into pixels here with PixelPet's black outline,
+    one <rect> per run of same-colour pixels. The bubble text and the label are in the markup, so the translations
+    reach them."""
+    if image:
+        pic = (f'<img class="pixel-loader__logo{" is-spinning" if spin else ""}" src="{esc(image)}" alt="" '
+               'width="128" height="128" decoding="async">')
+    else:
+        pic = pixel_sprite_svg(shapes, outline)
+    return (f'<div class="pixel-loader" role="status" aria-label="{esc(label)}" data-pixel-loader>'
+            '<div class="pixel-loader__stage">'
+            f'<p class="pixel-loader__bubble"><span class="pixel-loader__text">{esc(text)}</span>'
+            '<span class="pixel-loader__dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></p>'
+            + pic + '<span class="pixel-loader__shadow" aria-hidden="true"></span></div></div>'
+            f'<script src="{asset("/js/pixel-loader.js")}"></script>'
+            '<noscript><style>[data-pixel-loader]{display:none!important}</style></noscript>')
+
+def pixel_sprite_svg(shapes, outline='#111'):
+    """The pixel loader's sprite: 32 x 32 shapes drawn into pixels as an <svg> (see pixel_loader_html())."""
     g = [[None] * 32 for _ in range(32)]
     def put(x, y, c):
         if 0 <= x < 32 and 0 <= y < 32:
@@ -789,14 +806,8 @@ def pixel_loader_html(shapes, text, label='Loading', outline='#111'):
             minx, maxx, miny, maxy = min(minx, x), max(maxx, x + w), min(miny, y), max(maxy, y + 1)
             x += w
     vw, vh = max(1, maxx - minx), max(1, maxy - miny)
-    return (f'<div class="pixel-loader" role="status" aria-label="{esc(label)}" data-pixel-loader>'
-            '<div class="pixel-loader__stage">'
-            f'<p class="pixel-loader__bubble"><span class="pixel-loader__text">{esc(text)}</span>'
-            '<span class="pixel-loader__dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></p>'
-            f'<svg class="pixel-loader__sprite" viewBox="{minx} {miny} {vw} {vh}" width="{vw}" height="{vh}" shape-rendering="crispEdges" aria-hidden="true">'
-            + ''.join(runs) + '</svg><span class="pixel-loader__shadow" aria-hidden="true"></span></div></div>'
-            f'<script src="{asset("/js/pixel-loader.js")}"></script>'
-            '<noscript><style>[data-pixel-loader]{display:none!important}</style></noscript>')
+    return (f'<svg class="pixel-loader__sprite" viewBox="{minx} {miny} {vw} {vh}" width="{vw}" height="{vh}" shape-rendering="crispEdges" aria-hidden="true">'
+            + ''.join(runs) + '</svg>')
 
 def photo_viewer_html():
     """Reusable component: the photo viewer every picture opens in (script site/js/photo-viewer.js, styles
@@ -2471,7 +2482,9 @@ def main():
     os.makedirs(a.out)
     global LOADER_HTML
     if CFG.get('loader'):
-        LOADER_HTML = pixel_loader_html(CFG['loader']['shapes'], CFG['loader']['text'], CFG['loader'].get('label', 'Loading'))
+        L = CFG['loader']
+        LOADER_HTML = pixel_loader_html(L['text'], L.get('label', 'Loading'), shapes=L.get('shapes'),
+                                        image=L.get('image'), spin=L.get('spin', False))
     b = Builder(a.out, a.cache, not a.no_images)
     b.build_home()
     b.build_novel()
