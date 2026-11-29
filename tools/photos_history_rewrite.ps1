@@ -194,8 +194,16 @@ $ArtDone = $false
 Push-Location $Work
 try {
   & git config core.longpaths true
-  Write-Ok 'Installing the build tools (Pillow)...'
-  Invoke-Tool $Python @('-m', 'pip', 'install', '--quiet', '-r', 'tools/requirements.txt') | Out-Null
+  # Only Pillow is needed here (not the website build's other packages, which may have no ready-made package for a
+  # brand-new Python yet and would try to compile), and only as a ready-made package.
+  & $Python -c 'import PIL' *> $null
+  if ($LASTEXITCODE -eq 0) {
+    Write-Ok 'Pillow is installed.'
+  } else {
+    Write-Ok 'Installing Pillow...'
+    $pil = Invoke-Tool $Python @('-m', 'pip', 'install', '--quiet', '--only-binary=:all:', 'pillow>=12,<14') -AllowFail
+    if ($pil -ne 0) { Stop-Run "pip couldn't install a ready-made Pillow for $((& $Python --version) -join ' '). Install Python 3.14 from python.org and run this again." }
+  }
 
   # GPS first, then the resize (the resize drops GPS too, but the strip is the one that's checked).
   $gps = Invoke-Tool $Python @('tools/strip_gps.py', '--check') -AllowFail
