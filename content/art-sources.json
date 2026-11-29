@@ -1,0 +1,909 @@
+{
+ "note": "The art programs' source files (GIMP .xcf, Clip Studio .clip, .tif) that were in this repo until #156. By Deo's ruling they live on his home server instead, not in the repo or its history. Each entry is the file's path in the repo, its size in bytes and its SHA-256, to check a copy against (python tools/art_sources.py check <folder>).",
+ "location": "Deo's home server",
+ "issue": "https://github.com/Deovandski/HusbandOutWorld/issues/156",
+ "count": 180,
+ "bytes": 2481877486,
+ "files": [
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Beasts Cover.xcf",
+   "size": 37640940,
+   "sha256": "1cd9f6355ddb9576d2d144df0b8e57cac7fd5c945474487632fef98f895c0bfe"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Big Winga.xcf",
+   "size": 18720278,
+   "sha256": "0b74e31046f1f1110077576d5098de8b72f27093cbf6f5725af520d8d6677cb2"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Bruntos.xcf",
+   "size": 13881781,
+   "sha256": "f41492fdb91da82bd10c53aca0f24ce6ee6806379e6c7ebd005c34af358ce227"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Crazed Muckman.xcf",
+   "size": 11592527,
+   "sha256": "c2e8f38422f96c732ac4a7dbf7bf4b1a089d62e680847354078fa9cdcd10c8f7"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Flinga.xcf",
+   "size": 17882414,
+   "sha256": "3fef3fdaf5ef4c8dfb55305a115209f038f6547e8d06b833935a3cd65e3ca603"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Hifuna Wood People.xcf",
+   "size": 16446627,
+   "sha256": "75dd994221749a6a4cfe7e00cd06e29c423ee9b978499272a4a8b307b1295e9d"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Koalin.xcf",
+   "size": 5307968,
+   "sha256": "46e2dc51ff3af0525afb1cddebbfaca4268a6bb72abaa681e30a33f326b4b758"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Nari Worms.xcf",
+   "size": 43704989,
+   "sha256": "575e670df0103c3960e71d1a492e9d418f6488a5e5e7f1c5a3f0eac3cb161045"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Sand Worms.xcf",
+   "size": 14547241,
+   "sha256": "7e91b363561006b9b57ee22423a2408b124a305386ccd8506eafc4525458eb50"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Sucker Lady.xcf",
+   "size": 30077408,
+   "sha256": "e9526232cb143b14ba4a144cc2a3d002fab10db40295ba5868b02679e043e179"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Sweet Sting.xcf",
+   "size": 19730391,
+   "sha256": "62e70b33bad6f0d60488eb6aed2ce392ea99c077ea5c4cf788a3b45ee21dd54f"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Teefyro.xcf",
+   "size": 22589804,
+   "sha256": "2b6328eb5ab18ca8cca82d9f5f1afa53949828146603f97fe847dcde9a98a281"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Trunk People.xcf",
+   "size": 42518820,
+   "sha256": "1ac0b5fbef1f103d1d9cb97c14ec96ed83112dff3440e4a709504995bb1fa7a0"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Walking Flathead.xcf",
+   "size": 19922317,
+   "sha256": "db5107bff897212e1860969ee6c38db05458013a15d341edcc2643a75d11710e"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Walking Flesh.xcf",
+   "size": 19937650,
+   "sha256": "3742de2fb60ce332a1516f0c3a88ae42607cb9b7b29de2a2b531e33bb21574f5"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Walking Skin.xcf",
+   "size": 19952021,
+   "sha256": "d57b318d414511e6319a17367f74061ff81d9236e3422c8cb15722bec5552a60"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/White Roundies.xcf",
+   "size": 11887530,
+   "sha256": "e7aabc06a04d8ffb98c661f7fdf165bf46435fc6bd822edc8d2b7affd0e11502"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Beasts/Wood People.xcf",
+   "size": 22321348,
+   "sha256": "91af8ce341798b91fa07619e025a223bafc3af585dd2a1315a699684e7a5f9fd"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Adventurers Cover.xcf",
+   "size": 33100616,
+   "sha256": "f5eb8a51671f427d6142e5bca448eaf6fb162acb776f997c76e641f444d715b5"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Akemi Blood Blue-Flower-Red-Bone.xcf",
+   "size": 2670677,
+   "sha256": "c78a8a51b69b031820f5e41f281275e35d0163d7630ffa6d73d36c58d8139312"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Alford Tolerideme Dirt-Lover.xcf",
+   "size": 17196377,
+   "sha256": "ed0ada63dfbe6517a999beeeb053f11183136b21dc2804ce39f7d03e42c5819f"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Amelia.xcf",
+   "size": 7336008,
+   "sha256": "9c1bcd316b0080be9cad8df43a1d7c8f4daee4427f990f11fb9628e230086403"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Anpu Bata.xcf",
+   "size": 5657586,
+   "sha256": "27a11131f9590a7d51e441046d2866d64afe3a6b09bb6de8cde44ff7912b4c3d"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Ariana.xcf",
+   "size": 7303258,
+   "sha256": "e0ba7ad27fbaf177755c0ad08de0a9707d0608c874556d29f50086d112915cb7"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Arukia Long-Bridge.xcf",
+   "size": 36397231,
+   "sha256": "9868aa3a36716f217b535c0c14eea2d89cd23f4d5cc42e65815b30f6dbc33233"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Aurora Tolerideme.xcf",
+   "size": 5987127,
+   "sha256": "9565e7c59aa239a9cbf65e106f770e1f14fd05821f6ba837715e29efa13503f0"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Binaata Forway Cliff-Jumper.xcf",
+   "size": 3954590,
+   "sha256": "2bb770719dff130ae6f1429e836ef5e8889d844b16304b592644d60c8b538504"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Blue-Flower-Red-Bone Guild - I.xcf",
+   "size": 12400642,
+   "sha256": "03579f1fc6a6cbe3af985571727ad03554bae6e8baca367e1a6c9dbfae817cda"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Brandi Tolerideme Whoop-Ass.xcf",
+   "size": 11035192,
+   "sha256": "e24b742259e7ce2123ef99c54805ba8e6c2ed30125710a7975fd086ccff6a9a6"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Characters Cover.xcf",
+   "size": 35680027,
+   "sha256": "8a29941dca609950beb61952fe8cba8d01e7cb5f8afe5bb5edf0480b9cc51166"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Coema Sanbi Half-Cruro.xcf",
+   "size": 4854470,
+   "sha256": "57a1b3c5b4b6af96210ccc6bf360517c25c8a07092ef5f4da642fe8b4d14dbad"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Dalila #1, Honati and Laramy.xcf",
+   "size": 5816094,
+   "sha256": "fa0ab3b5d00399a06aa3a25f4f54963df35d58dc36475fb28e54773e5873d674"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Dalila Broken-Tree.xcf",
+   "size": 14540684,
+   "sha256": "e57e611598a0cefb071ac5c3f76fcfe8254ef723f128918b2f890ea5947b6f40"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Eiri Sanbi Royal.xcf",
+   "size": 3050821,
+   "sha256": "b45a3a941962a6d5caf2b16efc5937ad4280f82b4e433e5e6f36592722f78cba"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Emelia Lakeeye Rich-Flower.xcf",
+   "size": 2795267,
+   "sha256": "61af32b4484555dd0b0d263c308708002d465f1c8e9d30b5d5cfa46235f89ca2"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Eori Sanbi Royal.xcf",
+   "size": 5936998,
+   "sha256": "62d498e364a8c91f3c39bfb43a25b64a2b294ddbc61dca7a9e811abba5909578"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Fernan Blood Blue-Flower-Red-Bone.xcf",
+   "size": 8902185,
+   "sha256": "dd220f09e37be295eb4e30a2d7a6cb02e9b4a1081ca63c5d3c1d2d1a049a1c1f"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Francisco Forway Tea-Drinkers.xcf",
+   "size": 7143996,
+   "sha256": "4ecdccf5e1e4f7620bbf03417dcf5157f3b8ce68c87b76e85fe7d8303e260fb0"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Gabiro Sanbi Royal.xcf",
+   "size": 7527574,
+   "sha256": "dbd625b9a7573a349039147424158ba6e0a3ac47db24515a2d4ba19612f357dc"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Gamal Sundeath Pharaohs.xcf",
+   "size": 8444941,
+   "sha256": "9f3413df208fa01e70f248b741983005d28463b2ac929b748f994bbb0f1f99f2"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Hanako Flatland.xcf",
+   "size": 5262358,
+   "sha256": "8e5675f604e2131f1799594c6bae586880d4ac05acbd225bd0c38ce99b1ff64e"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Hiromi High-Gandew Tough-Hammer.xcf",
+   "size": 13836756,
+   "sha256": "4b90047843abaeb06e6394c846468daa2e2fbba19369e2d99fda5ad30fe1f0fc"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Huneo Sanbi Royal.xcf",
+   "size": 7605662,
+   "sha256": "05e6b610da7941140c3d758a996b9a23f893dbcc262094fba2e754069d001897"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Isabel Tolerideme Whoop-Ass.xcf",
+   "size": 11035192,
+   "sha256": "e24b742259e7ce2123ef99c54805ba8e6c2ed30125710a7975fd086ccff6a9a6"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Itagiba Sanbi Royal.xcf",
+   "size": 4729811,
+   "sha256": "4a7393ca543ce6eb08cd4803a4c999cc61686e4fc9241bbfd94b3702dbba12d6"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Itanema Sanbi-East.xcf",
+   "size": 5446236,
+   "sha256": "e889138ac4185b3b24309b1d84b9f6e45c43776144bc521baf1daee4b59725ed"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Jimmie Tolerideme Whoop-Ass.xcf",
+   "size": 15912739,
+   "sha256": "297a08a53b958c38790a51e12b9a34afe4116f0674c8c5ea44be2311f3eac110"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Jonem Blood Blue-Flower-Red-Bone.xcf",
+   "size": 3562689,
+   "sha256": "4dd2ba05b8b672307c44a8e0bd4873f50a8f349be4081dd7a26838fa37f88756"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/July Forway Tea-Drinkers.xcf",
+   "size": 7560971,
+   "sha256": "0658a4a725062fb4a1d39086ac49c168728a23bae4ca90a19ec5a80ece6c725e"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Kaina Forway Cliff-Jumper.xcf",
+   "size": 3400573,
+   "sha256": "59c62d9d3066ba9967105dd83fc5c6446684f20fe950c686af52a912f0e6417e"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Katsuki Flatland Long-Blue.xcf",
+   "size": 9777082,
+   "sha256": "a5e3dab52879c224d8863f5be17b7b05a89f4e7c0089ebd1e4e33c3ae25e4bc2"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Katsumi Flatland Long-Blue.xcf",
+   "size": 11588320,
+   "sha256": "9a1077dd5d178cdf2e6e6941847c52b240699cf7f44570e21ec7925e0a94f1e8"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Kianna.xcf",
+   "size": 11409779,
+   "sha256": "3a8f7000d98100d278e4ef44041a2be2cfcb4d388a803697bf0e81d447778260"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Kibe Sanbi Royal.xcf",
+   "size": 3967135,
+   "sha256": "37ad245b011f99b97e556667ccc9064efa91675662fe56910cf0286df86e62b6"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Kiko Sanbi Half-Cruro.xcf",
+   "size": 9508577,
+   "sha256": "f6940433b574fc68d6eab5556a256f0eb35285923dd3f2d13d0300a37f53d9f4"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Kozaku Forway (Blue Wozens).xcf",
+   "size": 9933022,
+   "sha256": "5979abe143ca4ce0fb5df585b30416c790c59883c5c7bd6cb45fd0a3d42c33f2"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Laura Forway White-Bell.xcf",
+   "size": 4339347,
+   "sha256": "10176484bba576b4765d31a1c95d7f38521ec1374b49ae067c9c0bcba744a3b7"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Lofingha Sanbi Forway Amethyst-General.xcf",
+   "size": 8437462,
+   "sha256": "784036d5fdfa82dcf83efe700f22b35df5439ed3e116c761f59479443d8e8ddc"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Lofinghy Sanbi Forway Aquamarine-General.xcf",
+   "size": 9584128,
+   "sha256": "c878cc5c138130d5dc7f842fcad89ef2e0a1d0b8f3f2b8832ded71de93fbd6e6"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Luny Tolerideme Dirt-Love.xcf",
+   "size": 11008746,
+   "sha256": "439a7f827bca353709c99f83e700c5ea6812b7662e348c722b97aa8ea86dae4d"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Magi Blood Blue-Flower-Red-Bone.xcf",
+   "size": 5088028,
+   "sha256": "9c82a6dd271c44ca10702a096a81f9c308c90aaf2d47a787a8c78cda57bcdd5f"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Maiara Sanbi Royal.xcf",
+   "size": 6503152,
+   "sha256": "03b19b6edbea0786e6507da72536e83cd48e2143b125ed743a2036db3ed86100"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Maicon Crossroads Black-Dove.xcf",
+   "size": 3282553,
+   "sha256": "956d8b93341007baa1c417149250d71e5c2225716596a0c7aa747d4b866b9355"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Marcos, Wilson, Clodoveu(Blue Wozens).xcf",
+   "size": 19657510,
+   "sha256": "afbd93ae9ef513b6c2841cda7136652cf405c6eebdb4f3a37a68ba3d65b8bcce"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Melada Tolerideme.xcf",
+   "size": 9480805,
+   "sha256": "80cdb3fd83bd2b8c0c3de12d3f024084ef6236fc887044ba320055184bb3cf24"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Mimi Flatland.xcf",
+   "size": 3815094,
+   "sha256": "548ffc4e8661b4ad23f7c690c6d6c277ffdf661a6f541e5d44e5e63213a1abb6"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Morika Tolerideme.xcf",
+   "size": 20959521,
+   "sha256": "fc0fc996f846ba307dc6499ddc9ddc17e9d4db909eb16f3183b655f64db5a4ee"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Nailah, Severino and Vitor (Rebula Village).xcf",
+   "size": 12268375,
+   "sha256": "6745698c514db61e6647d9ed4a589d3ecda7f11950cea85eb848b4aa87c0943a"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Namia Sundeath.xcf",
+   "size": 9763062,
+   "sha256": "04cfa3544018d3d73887df47a56e1fb9e0a3aa149b5f487ec0a6aa92f36e1e97"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Naunet Sundeath Pharaohs.xcf",
+   "size": 8535991,
+   "sha256": "fc4a9488aefe0c151c9d8144f9e5b6e96e835266155bc6cca3e89f274080cda6"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Neferteri Sanbi Royal.xcf",
+   "size": 3589619,
+   "sha256": "7852657019cd336642b689ca14e46c041eb24aff4a223e5e70f1e7c20fad0a1a"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Nina Sanbi Royal.xcf",
+   "size": 3976572,
+   "sha256": "f62c76ad7b5f637001b16bb31377ee2531fe0774308529a31ce0c2008237cb6d"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Nooru High-Gandew Tough-Hammer.xcf",
+   "size": 21142783,
+   "sha256": "5371d444ab9d922922b87fa5c956336e148bf60111b9977155ae52f2760f4819"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Perderhora Sanbi.xcf",
+   "size": 11061610,
+   "sha256": "867ffee9085e12fd84542caee3129802995cfb7873e314d5b4167f1bbe6777e3"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Posaqui Sanbi.xcf",
+   "size": 5596087,
+   "sha256": "ae29b97efc93b866b02d7f6f51909d51248278fff0ad67db8f9b2c41e6c95fd1"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Rimir Forway.xcf",
+   "size": 6073567,
+   "sha256": "04ba75f7a9761b3a498a990eb2600cc440c69683619de18783ccd185e39ea4a8"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Ryo Flatland Long-Blue.xcf",
+   "size": 5757677,
+   "sha256": "3be345ae1877f0a7c0ea19b3618e3586121b79014d7e16de593d85d704524e6f"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Satomi High-Gandew Tough-Hammer.xcf",
+   "size": 9186100,
+   "sha256": "0c4e6a279560aac47e6a261e849b9761a8fd3fd96cbafa8c0228ddddedff9e44"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Sinoi Sanbi-East.xcf",
+   "size": 7692632,
+   "sha256": "b1df23d9f1b4da6a4459e4abc81dbc2b4f9d97723b3a87486b35bface7bb2ee7"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Sora Sanbi Blue-Glass.xcf",
+   "size": 6173068,
+   "sha256": "e104e9387634b02737b677d26e88f5e57364e792d2d22099e8786223c57e1168"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Takeo Forway Tea-Drinkers.xcf",
+   "size": 7810819,
+   "sha256": "a3d6a6a5944a1cc56bcc6de99a5ffd2bd6ca021686ec845b8dd8e43ee11cc065"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Tarou Mid-Gandew Strong-Leg.xcf",
+   "size": 6797598,
+   "sha256": "35a806bc7d1a52daae89263853505ada62217d20b273a8a47e1df35cc0aaf7e2"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Yacamim Sanbi Royal.xcf",
+   "size": 6792793,
+   "sha256": "72a53d764be9ad2848d2db11dac7c0857cdaa1577bf2495069861f3f3d4d8d78"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Yosuke Forway Wood-People-Picker.xcf",
+   "size": 9844898,
+   "sha256": "30c745f9c39e451f85bcbffcf5fe24d535c0bf1d19c224ae0c3c26bedf786f61"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Characters/Zico Sanbi Half-Cruro.xcf",
+   "size": 4443069,
+   "sha256": "73b8c3274e8fe06af9624bb0f261255dbaf5725886b805f7815424776391e16e"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Emblems/Emblems.xcf",
+   "size": 7247054,
+   "sha256": "25a4163ad0df8e78ab65ac701792d4bd827ebacc9a7ffb9cda4b6cbd16f84895"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Emblems/Foway Wall Decor Texture.xcf",
+   "size": 7582932,
+   "sha256": "958f81bd442e8fa9b7a4b8f12429cb3a8a59efcebe5571e79c9353c3a9d14ad5"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Bagarisa.xcf",
+   "size": 60780933,
+   "sha256": "6b1de374ccfe9163962c30f7a69f776929ee9a5167340df686eb00a4465b62dc"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Barina.xcf",
+   "size": 5105586,
+   "sha256": "52fc5aae543e595df06ebd18974277122b1eed7724ba474d403e76ab4b7d26e0"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Cinika.xcf",
+   "size": 2653769,
+   "sha256": "44d9bb5da0c0de1e4b8e31369d426f548eb90a5b9819db2296d82ba991e6b809"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Crocus.xcf",
+   "size": 30466999,
+   "sha256": "72c797de5373528d833b8e0030e7d884d41b7f4075bf7d3337b08fb8f1ea7ba5"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Culuim.xcf",
+   "size": 4294474,
+   "sha256": "27784c3a63603102e31fc40e1cab64bf9ef18e840b5d14543b95035217cbc003"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Egua.xcf",
+   "size": 40532021,
+   "sha256": "3b721d02e34b27285f5aacdd567758527eb6c749cce2563a0450486b472bc7be"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Fanchaki.xcf",
+   "size": 14594669,
+   "sha256": "e726446f2362a51272af655391e5a736885c6974cb0d3007b87a5b29c5edf49a"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Fatupari.xcf",
+   "size": 9275631,
+   "sha256": "108fd840c6e192d6f18156e6f7e2cd3ace9e0a66381d64602204403e095d5ea3"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Fauna Cover.xcf",
+   "size": 63351115,
+   "sha256": "dfc61f7558ad439fcf2d922a8dd48377a46e37ca3714cf0ca3449df83ed931dc"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Fihi.xcf",
+   "size": 2562381,
+   "sha256": "bc3fd5e5c240bf549b7def8b95f5f5447b9f712637773c3cc213958299bb81b7"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Legunia.xcf",
+   "size": 6192403,
+   "sha256": "91597446f820f69651383c5e42e07ef8a16abff5852bbca239d0bbeb7cbfcb82"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Monika.xcf",
+   "size": 2707735,
+   "sha256": "ef741c13edd5ae4dc86435afb0b38c4d8255582bc98b829f82661954f0421407"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Ptaina.xcf",
+   "size": 17441950,
+   "sha256": "aa2252c70443942b087707a38077a015722262ac58990d653fd55fb10a083ead"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Sanbi.xcf",
+   "size": 12076930,
+   "sha256": "a773554b036cdfe75b1cc40b7837a5ef49b60ef357bda33c6b2b63671d3f4c3a"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Sayna.xcf",
+   "size": 4105016,
+   "sha256": "4c3a448cc9328c8a42459b85fbecb295d4376cfbb84b782ed9458f33df6d9991"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Soreno.xcf",
+   "size": 5370368,
+   "sha256": "d75360c241bff3fde59c59f74911c9a6b13bf2294bad3c9f8cfb8fdf6e48a33c"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Winga.xcf",
+   "size": 15753008,
+   "sha256": "60b9154db80f99f1242dcd90fa62d4e3e08c338c7c25e15556fb1804ed191d97"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Wooly.xcf",
+   "size": 44303600,
+   "sha256": "abf0c1312b09426f776c9ef3c89a30fd44d61354c0fc2a87a3d6ce44f24d693f"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Wozen.xcf",
+   "size": 14245165,
+   "sha256": "9d611609bed179157aaf60bc62124fc535a8fb66e98b23b92ab931f805c91998"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/Yuyta.xcf",
+   "size": 28368225,
+   "sha256": "2e07f3ba02b8f6bf0c168e7bf4d1cbddb61257ec07dd83f23bc2029abddebcfb"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Fauna/lansha.xcf",
+   "size": 21258790,
+   "sha256": "84018d32b40e198c5db08d070997ad56df8917aec1d43043190377cb0053480c"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Basi.xcf",
+   "size": 11985723,
+   "sha256": "f3ad6841daf3afbd524a1efa8e97de22c9be537d9ce388c069696dc93a0325b4"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Black Sapphire.xcf",
+   "size": 4321434,
+   "sha256": "cb566593847f687cc08dd428a51abc88bcea31c5f3d76bea237f81b601ebabee"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Buzeta.xcf",
+   "size": 8392709,
+   "sha256": "a716ad0e6117bfa27b4d30f35ed07598c8814addfdaffae35c12e4a89cf9e640"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Cadioca.xcf",
+   "size": 7743678,
+   "sha256": "c1d5b292e07d924a6ab361eeda1ce274377c74f325230ecb8b8ce94182160980"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Carbey.xcf",
+   "size": 9072480,
+   "sha256": "fdb93f0090e0c000e4fc46ba751d7994811b81d71993121fceaee9c1425b4c99"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Cocona.xcf",
+   "size": 17215399,
+   "sha256": "bc7b827959423d017d1a56bf42bff08394cb17543a3db7be49883dbcf2055de4"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Domar Carbey.xcf",
+   "size": 10645989,
+   "sha256": "abef68dce1638a773b27927727d7d6dcb8dfaa4df0246e6ffbc6ce483cb86e3c"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Emerenthy.xcf",
+   "size": 11607022,
+   "sha256": "697b34e5ef67487c8333ca817b005a9dba2915d0f44813a3fa706ab92c67529d"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Flora Cover.xcf",
+   "size": 12167564,
+   "sha256": "43fbf18783d140a6dcc3fbeabd23145a332a06f1fae410e4116b20a52739c52d"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Girdol.xcf",
+   "size": 6050878,
+   "sha256": "0f471da147e280a7576438602aa97b5164ca4bd9c86f9c67e1eba898b955cfdc"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Gosutam.xcf",
+   "size": 14727666,
+   "sha256": "1393088463252ab6bff86ffeabd07356654534aa331888ace5699d2916a6133f"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Greenbread.xcf",
+   "size": 13489472,
+   "sha256": "7c060b65e3d14b28881be963b4e98b79414798c32a7c30e4e5113c471bf99a33"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Gyut.xcf",
+   "size": 10081513,
+   "sha256": "11f9bde502d29b112510c42fc91ddeae2477382f255347debc678e28bc7e576b"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Lakata.xcf",
+   "size": 13442170,
+   "sha256": "dea520cc7a75d88cc4b8e08da7753a48c6bdd7341461722aaae09888a27f638c"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Lehuj.xcf",
+   "size": 8228539,
+   "sha256": "6922539bd327d5734b55e147f3ad89740a7b6332aaff534ad622519d336297ac"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Lolish.xcf",
+   "size": 6074994,
+   "sha256": "7a8b406754b1362458e68e341f7fd101b19e9d782d1a7dd5f526a72ceb1e4762"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Lonllow.xcf",
+   "size": 7830454,
+   "sha256": "e15c0a08c5cd3417fbce5954d96c7ff9102f01937e0131b0c776e5d35b388c53"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Magina.xcf",
+   "size": 7130321,
+   "sha256": "dc9e1452efcebd448cac21454c9cd9ebedf660ac8587cb833114554806059905"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Nica.xcf",
+   "size": 17372896,
+   "sha256": "94f5ac60c639ce6e88f9ee6adbbe55495ca6b858f0a68f9b80e5d74ec214a369"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Panita.xcf",
+   "size": 13957523,
+   "sha256": "2ff37245e2bdd0b7e8d291396d2714eb8fdc8485aa3716518ed1e7d7f6ffc442"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Purplebread.xcf",
+   "size": 23827876,
+   "sha256": "a55e6b3e93d89fb752920ee318e012ae2deaf4eee86b7563e4d1fe7012d4ac0a"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Rakuja.xcf",
+   "size": 20345793,
+   "sha256": "67420188bae625d5a3a3ddb324ea054f11f32222a486e51fc3239c83515d451d"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Siguash.xcf",
+   "size": 12015437,
+   "sha256": "728518d3a9bd47d0ce7e8f800d11968bd44372bb536fe32e4049d4ea6034814f"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Soul Tree.xcf",
+   "size": 9649362,
+   "sha256": "6eb678689836d9f69334f4d19b4115f043fa50bfbd71d5869509c8a7b3a1ad72"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Steen.xcf",
+   "size": 10423583,
+   "sha256": "bcb296a9f6abb25172521ebb7ee2ec9775b5bd75b4497b41b046df8d7cd33cd0"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Tastyleaf.xcf",
+   "size": 9974669,
+   "sha256": "42076b9e1bfd0f17094053fa85ea0f2903929e13561cc32fe6d7c4f31b7ef250"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Tenderthrough.xcf",
+   "size": 12187317,
+   "sha256": "96420363b278eac1788d8189f40827345f679aef1cb3e7cce146d1cc1cd4319f"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Tibou.xcf",
+   "size": 4591374,
+   "sha256": "48f9d510b5e3f530e230889ee18499d519c87b71e51d93c7f28a0709a0f6b217"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Tyr.xcf",
+   "size": 14126066,
+   "sha256": "defd2246068072fb4426e4135d6250e807422c815fcb4f1bf335606d8139d9bd"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Flora/Yabuca.xcf",
+   "size": 12601657,
+   "sha256": "20adef29bb8cfa8a4dc2ed2d759837f34c282b5d7b77b98ff268cfd44cbba8e4"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Guards/Forway Winga and Big Winga.xcf",
+   "size": 11294533,
+   "sha256": "395dc09cb3a415e3c6fc84f9f4d1003a89b2c89384b8e3ec43d83c7e4333915b"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Guards/Guards.xcf",
+   "size": 32861756,
+   "sha256": "b2d0a9e9814547b89e03c972afe630c9859106d42535268ff81243d488bf4189"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Harry Height Ruler.xcf",
+   "size": 13257118,
+   "sha256": "951a43a7ca42553a5000c4efd42b1dadc83391fd5acb1bda1068737940cc3ece"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Harry/Harry #1 and #2.xcf",
+   "size": 9491790,
+   "sha256": "1601c5dd25c02dc9ca62a9b1a0714fb38cac02f96a56205ccfcef9750e709458"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Harry/Harry #11.xcf",
+   "size": 13718997,
+   "sha256": "1a433779e1092d43188a97af07d4244ba22dac760ddeb16cd5ef6a8cc9979d3b"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Harry/Harry #12, #13 and #14.xcf",
+   "size": 9001432,
+   "sha256": "b1443f5e67eefec5f73eee037e4c46cf3bae229bf406b2c1cabaf64a25ba9fcd"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Harry/Harry #15.xcf",
+   "size": 12934160,
+   "sha256": "9d29867f38583f354218a02408e17327a9a91b3536b838ebd4673299a7f0b899"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Harry/Harry #16.xcf",
+   "size": 8953223,
+   "sha256": "a12fca97ec78c06e01fbed1ed8846b5a71bbabf87d2c688bdabc5121c1b352b9"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Harry/Harry #3, #4, #5 and #6A.xcf",
+   "size": 10407086,
+   "sha256": "21b07aff3976bb8cf2f3989001271dcf5a6f4d9ae2619fb579feb099d2a1d4dc"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Harry/Harry #6B and #6C.xcf",
+   "size": 5214336,
+   "sha256": "851a83b083e5b356d16bc6a1b2628f0622de15a84b6ec490238a7d7e7ad06e8a"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Harry/Harry #7 and #8.xcf",
+   "size": 32861477,
+   "sha256": "f1d1846d133e949d5e4a1102bba79ccaaec3b77706da086fdf85e5784963deb2"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Harry/Harry #9 and #10.xcf",
+   "size": 11969422,
+   "sha256": "4649e6b7c2e6033be2720311b17122f1bf2f696b126c30069e6cca64cb1fce2a"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Harry/Harry Cover.xcf",
+   "size": 44301261,
+   "sha256": "b7fd572db1c9d91c5d51fa1999136191662539de0c8aacb241f20a4488e53057"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Insignias/Insignias (1x1).xcf",
+   "size": 9894517,
+   "sha256": "201f52210e8c67bae37c8d48a09627de0add4912fd085c7eabca0f21f9689e9e"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Insignias/Insignias (Complete).xcf",
+   "size": 3904581,
+   "sha256": "715b8b8563b437b30b97ccbd0a2168c23dc376e779290da9e7dd67f0fa33b7e7"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Insignias/Insignias (Transparent).xcf",
+   "size": 3968151,
+   "sha256": "4661192081a7aa85543e6e8fba64d02ecbc2acb9f3baef911a3e26157e7ae761"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Natural and Crafted Resources/Badges (Website).xcf",
+   "size": 17934223,
+   "sha256": "70aa992e66cb1d4b3811738c1a558e9632fc82cc00dba5ba8a21fd41c0ca79eb"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Natural and Crafted Resources/Badges and Sigil.xcf",
+   "size": 2907448,
+   "sha256": "11e00d39146c149b07782f3e0be6caf2ac893eff8fb68e5ff283f0471d894095"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Natural and Crafted Resources/Currency, Gels and Nari.xcf",
+   "size": 2265352,
+   "sha256": "1574c3c517be8f9bf6affc54a430bf82b539c7b73e546f568353c3c18e0dab54"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Natural and Crafted Resources/Nari Bombs and Stones.xcf",
+   "size": 2764410,
+   "sha256": "d759cb0b13cf26581510c223dce506482868cfdd97b7dce44e98f77a7c38fc46"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Natural and Crafted Resources/Nari Bombs.xcf",
+   "size": 11270367,
+   "sha256": "e7dab127b2ef40a534a3d7dd05a492f0c116e3085ff505b054b5ad94c0ff8ffd"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Natural and Crafted Resources/Time Keeper and Time Counter.xcf",
+   "size": 2061710,
+   "sha256": "8e1b8f5bd21cb38feecbcbab695b4a1e6ce9ba2ed6446e1e5e276c0cf45119ed"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Races/Buhraies.xcf",
+   "size": 18837211,
+   "sha256": "6f567351d1c62fd341ebc655bff35e79f2eb0b1c4c29e696926e1d9d97393998"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Races/Cruros.xcf",
+   "size": 13976620,
+   "sha256": "c991c6a1a2d2f71d8aff4f1a1a25abb43ba1e63bd533937a5dbf09d4bc0876b5"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Races/Dar, Woze and Sorefaries Skin Red Veins.xcf",
+   "size": 6899537,
+   "sha256": "91e417fbd38dea8f2beb3076f28240f8e2c2e75a78ed0384a6be18cdb8a21f9a"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Races/Darfaries.xcf",
+   "size": 27588704,
+   "sha256": "6b85c6e20fdfcfb1c3f4a9c722191640b8ae0317de9c43eb02970eaf7c6bf04c"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Races/Finaies.xcf",
+   "size": 26935335,
+   "sha256": "98abd1ea4c0dbfd61e3b1ce10a879c0b547d8c18c00c417be8dba023fd306d05"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Races/Fuhraies.xcf",
+   "size": 10623762,
+   "sha256": "21f7be3901af7b78278c1edae5e68b6b33d311efef81089af12ec749f07d677f"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Races/Lishies.xcf",
+   "size": 21257476,
+   "sha256": "c79b802c31861627c70e2c4e947c8329b1367682a2b5f52246907be32b108f1f"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Races/Races Cover.xcf",
+   "size": 61162055,
+   "sha256": "98827b821a08fdcb09f6697c6617cc149e30840c7ba6cfea5601a01e5a469891"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Races/Sorefaries.xcf",
+   "size": 3320532,
+   "sha256": "a210b5859ec6c3e67cda7b54148447b66335f626f83d4fdd86b8a728940404e7"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Races/Wozefaries.xcf",
+   "size": 5633119,
+   "sha256": "a584221e2370b4951e6cdd2d9c057a0573df8bd40fc03b4d712be451d720f53e"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Soul Energy Interfaces/Interface Logograms.clip",
+   "size": 40520328,
+   "sha256": "52a582c9599a6ef74773f447b54b4566626043af169240b87efa8d6dd88eb53d"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Soul Energy Interfaces/Interface Logograms.xcf",
+   "size": 13234315,
+   "sha256": "3e3f2ce8e4c9bc5fcb5dc590a11f977fd0370e85c7e7ec90f1166e075e44f732"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Soul Energy Interfaces/Soul Energy Explanation.xcf",
+   "size": 22412178,
+   "sha256": "7514a5cb67562594fdd2f0fd0fe4845626810239eca88fb66dd83a64a79577b2"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Soul Energy Interfaces/Walking Heart Appearance.xcf",
+   "size": 41006205,
+   "sha256": "1ecfda9e4e5458c26ecce792c42a31a9dcf18bd0709b456aeb5b94a41788843b"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/Soul Energy Interfaces/Water gravity Prototype.xcf",
+   "size": 95566,
+   "sha256": "994c1dbefb3da549dd33a522e714fe2e8da68581d6fcdb15e67fd4d3d31464ea"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/World Map/Embassy General.xcf",
+   "size": 11701779,
+   "sha256": "765779eda973003235b7bbf0f38a28056ff2bededa3776af0043e82fa94e4a69"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/World Map/Forway News.xcf",
+   "size": 3454617,
+   "sha256": "9870d1b9b9f3dc5016dcb720a2d682e569c10e31f3bd14e922d5096bd1c6c8ee"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/World Map/Other/Freeish Location Names.xcf",
+   "size": 9475891,
+   "sha256": "7b057479733da087eadbfbe968b4ab4245aa44fc4ceee75434b7caf813cb39ff"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/World Map/Other/Gandew Name Location.xcf",
+   "size": 7940531,
+   "sha256": "f65be59a0acfaefc4e86a333197d359870a1fdc40ba747dd8ed8f63e36af2ab9"
+  },
+  {
+   "path": "Legacy/Behind The Scenes/Illustrations/World Map/World Map (Final).tif",
+   "size": 81418080,
+   "sha256": "1f1c73034c901f6ca3e226f84aea6932b95074fbc6d7bb3e36e9a8286844ccfe"
+  }
+ ]
+}
