@@ -15,6 +15,15 @@ ehthumbs.db
 .vscode/
 .idea/
 
+# Art programs' source files: never committed, they live on Deo's home server (#156; the ones that were here are
+# listed in content/art-sources.json)
+*.xcf
+*.clip
+*.tif
+*.tiff
+*.psd
+*.kra
+
 # Local notes and session scratch
 *.local.md
 scratch/

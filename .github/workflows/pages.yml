@@ -26,17 +26,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry.outputs.page_url }}
     steps:
-      # The build never reads the art programs' source files (.xcf, .clip, .tif: about
-      # 2.3 GB of the repo), so the runner doesn't download them. They stay in the repo.
       - uses: actions/checkout@v7
-        with:
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /*
-            !*.xcf
-            !*.clip
-            !*.tif
 
       - uses: actions/setup-python@v7
         with:
@@ -46,6 +36,10 @@ jobs:
         run: |
           pip install -r tools/requirements.txt
           sudo apt-get install -y --no-install-recommends ffmpeg || true
+
+      # Photos in Legacy/ keep no location (#156). A warning only, never blocking the deploy.
+      - name: Photos keep no location
+        run: python tools/strip_gps.py --check || echo "::warning::Some photos in Legacy/ still carry a location (GPS). Run python tools/strip_gps.py (#156)."
 
       # Web-sized images take a while to make, so keep them between runs.
       - uses: actions/cache@v6
