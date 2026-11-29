@@ -167,6 +167,10 @@
   "en": "Hand-drawn Vraki q",
   "t": "手描きのヴラキ文字 q"
  },
+ "5b4db7462311": {
+  "en": "Each letter is one continuous line across a dotted grid: it enters on the left at mid-height, runs through its dots in order, and goes on into the next letter without lifting the pen, until the writing moves to the next line. Uppercase letters carry small circle markers, and by rule the circles are always drawn after the character is finished. Try it in <a href=\"/playground/#vraki-writing\">Vraki Writing Practice</a>.",
+  "t": "どの文字も、点のマス目を横切る一本の続いた線だ。左側の真ん中の高さから入り、点を順番に通って、次の行に移るまでペンを離さずに次の文字へと続いていく。大文字には小さな丸の印があり、決まりとして、丸は必ず文字を書き終えてから描く。<a href=\"/playground/#vraki-writing\">ヴラキ文字の書き取り練習</a>で試してみよう。"
+ },
  "5c0a814d425d": {
   "en": "Buhraies Interface Language",
   "t": "ブライエス・インターフェース言語"
