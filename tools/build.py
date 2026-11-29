@@ -2385,7 +2385,7 @@ def bts_gate(why):
 
 # --------------------------------------------------------------------------- templates
 
-NAV = [('Novel', '/novel/'), ('Webcomic', '/webcomic/'), ('World Lore', '/lore/'), ('Gallery', '/gallery/'), ('Glossary', '/glossary/'), ('Blog', '/blog/')]
+NAV = [('Home', '/'), ('Novel', '/novel/'), ('Webcomic', '/webcomic/'), ('World Lore', '/lore/'), ('Gallery', '/gallery/'), ('Glossary', '/glossary/'), ('Blog', '/blog/')]
 
 def nav_menu_html(items, current_url, label='Main', menu='Menu', cls=''):
     """Reusable component: the site's main menu (script site/js/nav-menu.js, styles site/css/nav-menu.css), #155.
@@ -2472,7 +2472,7 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
 {LOADER_HTML}
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar keep-latin">
-  <a class="brand" href="/"><img class="brand-mark" src="/media/forway-emblem.png" alt="" width="30" height="30"><span class="brand-text" translate="no">#HusbandOutWorld</span></a>
+  <a class="brand" href="/" title="#HusbandOutWorld" translate="no"><img class="brand-mark" src="/media/forway-emblem.png" alt="#HusbandOutWorld" width="30" height="30"></a>
   {nav_menu_html(NAV, p.url, cls="mainnav")}
   <div class="controls">
     <form class="searchbox" action="/search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the site"></form>
