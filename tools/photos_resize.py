@@ -184,6 +184,12 @@ def main(argv):
         rel = os.path.relpath(f, ROOT)
         if full_size(f):
             continue
+        try:  # the size alone first (only the header is read, and the file is closed again)
+            with Image.open(f) as peek:
+                if max(peek.size) <= MAX:
+                    continue
+        except Exception:
+            pass  # unreadable: the full read below lists it
         with open(f, 'rb') as fh:
             data = fh.read()
         try:
