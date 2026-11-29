@@ -145,6 +145,17 @@ if ($branches.Count -gt 0) {
   foreach ($b in $branches) { Write-Note "  $b" }
 }
 
+# A folder left from an earlier run goes first, so its space counts as free.
+if (Test-Path -LiteralPath $WorkDir) {
+  Write-Note "$WorkDir is left from an earlier run."
+  Confirm-Word 'DELETE' 'Delete it and start fresh?'
+  Remove-Item -LiteralPath $WorkDir -Recurse -Force
+}
+New-Item -ItemType Directory -Path $WorkDir | Out-Null
+Start-Transcript -Path (Join-Path $WorkDir 'run.log') | Out-Null
+$Transcript = $true
+Write-Ok "Working in $WorkDir"
+
 # A full clone (about 5 GB), the mirror (about 1x the repo) and the rewrite's working space: about 4x the repo.
 $NeedGB = [math]::Ceiling($RepoGB * 4)
 $FreeGB = Get-FreeGB (Split-Path -Parent ([IO.Path]::GetFullPath($WorkDir)))
@@ -170,17 +181,6 @@ if ($UseArt) {
 } else {
   Write-Note 'No -ArtBackup folder: the art source files are left alone (nothing is deleted, and they stay in history).'
 }
-
-# ------------------------------------------------------------------------------------------------- work folder
-if (Test-Path -LiteralPath $WorkDir) {
-  Write-Note "$WorkDir is left from an earlier run."
-  Confirm-Word 'DELETE' 'Delete it and start fresh?'
-  Remove-Item -LiteralPath $WorkDir -Recurse -Force
-}
-New-Item -ItemType Directory -Path $WorkDir | Out-Null
-Start-Transcript -Path (Join-Path $WorkDir 'run.log') | Out-Null
-$Transcript = $true
-Write-Ok "Working in $WorkDir"
 
 # ------------------------------------------------------------------------------------------------- 3. Legacy on main
 Write-Step "3. Legacy on main (a full clone, about 5 GB: this takes a while)"
