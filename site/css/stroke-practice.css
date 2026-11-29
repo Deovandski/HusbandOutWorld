@@ -1,0 +1,33 @@
+/* Stroke practice (reusable component): see site/js/stroke-practice.js for usage.
+   Theme: --stroke-ink (your line, #39c5bb), --stroke-guide (the faint letter), --stroke-grid (the dots),
+   --stroke-bg (the paper, #0f1720), --stroke-good (start point and "Show me", #22c55e), --stroke-bad (the red ring, #ef4444). */
+.stroke-practice { display: grid; gap: .75rem; }
+.stroke-practice__bar { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; }
+.stroke-practice__bar label { display: inline-flex; gap: .4rem; align-items: center; }
+.stroke-practice__pick { font: inherit; padding: .3rem .5rem; border-radius: 8px; background: var(--bg, #0f1720); color: inherit;
+  border: 1px solid color-mix(in srgb, var(--stroke-ink, #39c5bb) 50%, transparent); }
+.stroke-practice__pick option, .stroke-practice__pick optgroup { background: var(--bg, #0f1720); color: var(--ink, #e6edf3); }
+.stroke-practice__mode { display: inline-flex; gap: .75rem; border: 0; margin: 0; padding: 0; }
+.stroke-practice__mode legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.stroke-practice__paper { display: flex; justify-content: center; overflow: hidden; direction: ltr; }
+.stroke-practice__canvas { display: block; touch-action: none; border-radius: 14px; cursor: crosshair; max-width: 100%;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--stroke-ink, #39c5bb) 35%, transparent); }
+.stroke-practice__tools { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
+.stroke-practice button {
+  padding: .4rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--stroke-ink, #39c5bb);
+  background: transparent;
+  color: var(--stroke-ink, #39c5bb);
+  font: inherit;
+  cursor: pointer;
+}
+.stroke-practice button.stroke-practice__check { background: var(--stroke-ink, #39c5bb); color: #06201e; font-weight: 700; }
+.stroke-practice button:focus-visible, .stroke-practice__pick:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.stroke-practice__result { text-align: center; }
+.stroke-practice__result[hidden] { display: none; }
+.stroke-practice__score { display: block; font-size: calc(30px * var(--scale, 1)); font-weight: 800; color: var(--stroke-ink, #39c5bb); }
+.stroke-practice__rating { display: block; font-weight: 700; margin-bottom: .3rem; }
+.stroke-practice__parts { list-style: none; margin: .25rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1rem; justify-content: center;
+  font-size: calc(14px * var(--scale, 1)); color: var(--muted, #9aa6b8); }
+.stroke-practice__tip { margin: .4rem 0 0; }

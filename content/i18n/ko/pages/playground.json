@@ -7,6 +7,10 @@
   "en": "Base: {flora}",
   "t": "받침: {flora}"
  },
+ "01350c6c2d89": {
+  "en": "Guess the picture: which book and chapter it's from, or which character, race, beast, animal or plant it shows. A Bagarisa keeps the score and gives you one freebie per game.",
+  "t": "그림을 맞혀 보세요: 어느 책 어느 장인지, 또는 어떤 인물, 종족, 야수, 동물, 식물인지. 바가리사가 점수를 기록하고 게임마다 힌트를 한 번 줘요."
+ },
  "016c526a1d2a": {
   "en": "Rounds won: you {you}, {opp} {them}",
   "t": "이긴 라운드: 나 {you}, {opp} {them}"
@@ -19,6 +23,42 @@
   "en": "Flying",
   "t": "비행"
  },
+ "043b80b82d71": {
+  "en": "Snort! I'm a Bagarisa. Guess the picture, and press me once if you need a freebie.",
+  "t": "킁킁! 난 바가리사야. 그림을 맞혀 봐. 힌트가 필요하면 한 번 눌러."
+ },
+ "04ac87a32c0e": {
+  "en": "What in the World Is That?",
+  "t": "이게 대체 뭐야?"
+ },
+ "04e735193102": {
+  "en": "Ask the Bagarisa for a freebie (one per game)",
+  "t": "바가리사에게 힌트 받기 (게임당 한 번)"
+ },
+ "05c3417afc31": {
+  "en": "Snort! Two of those were never it.",
+  "t": "킁킁! 그중 두 개는 절대 아니야."
+ },
+ "06af0a4deb4c": {
+  "en": "Readable",
+  "t": "읽을 만해요"
+ },
+ "06f276e74283": {
+  "en": "Out of This World Trivia",
+  "t": "이세계 퀴즈"
+ },
+ "06fff4636514": {
+  "en": "Which race is this?",
+  "t": "이건 어느 종족일까?"
+ },
+ "0789761e4ede": {
+  "en": "Not quite: it’s {answer}.",
+  "t": "아쉽다: {answer}야."
+ },
+ "081c30f49640": {
+  "en": "Circles {n}",
+  "t": "동그라미 {n}"
+ },
  "08271419319f": {
   "en": "Shield",
   "t": "방패"
@@ -26,6 +66,10 @@
  "0a27a3b002bc": {
   "en": "Round {n}",
   "t": "{n}라운드"
+ },
+ "0badd524767c": {
+  "en": "Best {n} / {total}",
+  "t": "최고 {n} / {total}"
  },
  "0bf9322efcf3": {
   "en": "Final score: {you} {youScore}, {rival} {rivalScore}. {verdict}",
@@ -43,6 +87,10 @@
   "en": "monster",
   "t": "괴물"
  },
+ "0e9921bd616e": {
+  "en": "Not bad at all.",
+  "t": "꽤 괜찮은걸."
+ },
  "11b7f08bcb49": {
   "en": "{player} snipes the {colour} territory ({points}).",
   "t": "{player}가 {colour} 영역을 저격 ({points})."
@@ -50,6 +98,26 @@
  "19e17a057b61": {
   "en": "Your turn: press Throw (or Space) when the aim is where you want it.",
   "t": "네 차례: 조준이 원하는 곳에 오면 \"던지기!\"(또는 스페이스)를 눌러."
+ },
+ "1ac239fc6c11": {
+  "en": "Which book and chapter is this from?",
+  "t": "이건 어느 책 어느 장일까?"
+ },
+ "1bada976d1b0": {
+  "en": "Delete my saves",
+  "t": "내 저장 기록 삭제"
+ },
+ "1d360d82bc9a": {
+  "en": "Your game saves were deleted.",
+  "t": "게임 저장 기록을 삭제했어요."
+ },
+ "20540c18615c": {
+  "en": "Delete every game's saved scores and progress in this browser? Your settings stay.",
+  "t": "이 브라우저에 저장된 모든 게임의 점수와 진행 상황을 삭제할까요? 설정은 그대로 남아요."
+ },
+ "20b2a58277ea": {
+  "en": "Ten questions about the series, from everything public on this website: the world, its people, its creatures and the novel. Each answer links to the page that has it.",
+  "t": "시리즈에 관한 열 문제로, 이 웹사이트에 공개된 모든 것에서 나와요: 세계, 사람들, 생물, 그리고 소설. 답마다 그 내용이 있는 페이지로 연결돼요."
  },
  "20f062e88b88": {
   "en": "−{n} to the strongest opposing statue in its lane",
@@ -62,6 +130,10 @@
  "2222ccdea406": {
   "en": "+{n} at height {h} or more",
   "t": "높이 {h} 이상에서 +{n}"
+ },
+ "2260ce493064": {
+  "en": "Digits",
+  "t": "숫자"
  },
  "227af057c460": {
   "en": "never weaker than its carving",
@@ -91,13 +163,37 @@
   "en": "ignores lower ground",
   "t": "낮은 지형을 무시함"
  },
+ "28665ad96cb1": {
+  "en": "Finaies scribe!",
+  "t": "피나이에스 서기!"
+ },
  "28a2784f6046": {
   "en": "You found the nari stone in {name}!",
   "t": "{name}에서 나리석을 찾았습니다!"
  },
+ "2af9d498f852": {
+  "en": "Expand all",
+  "t": "모두 펼치기"
+ },
+ "2cc42c6ef156": {
+  "en": "Next question",
+  "t": "다음 문제"
+ },
+ "2da48b950c82": {
+  "en": "A pixel-art Bagarisa",
+  "t": "픽셀 아트 바가리사"
+ },
  "2f157d7130ab": {
   "en": "Choose a statue for your nari stone first.",
   "t": "먼저 나리석을 숨길 조각상을 고르세요."
+ },
+ "2f38169a712e": {
+  "en": "Trace",
+  "t": "따라 쓰기"
+ },
+ "2f593d95b71e": {
+  "en": "Next picture",
+  "t": "다음 그림"
  },
  "3199ea056253": {
   "en": "animal",
@@ -107,6 +203,14 @@
   "en": "Your battalion",
   "t": "나의 대대"
  },
+ "32aac6c6331f": {
+  "en": "Clean hand",
+  "t": "깔끔한 글씨"
+ },
+ "355fd43d6b15": {
+  "en": "I'd guess, but my tusks are better at roasting than reading.",
+  "t": "맞혀 보고 싶지만, 내 엄니는 읽는 것보다 굽는 걸 더 잘해."
+ },
  "38d4249ff036": {
   "en": "⏱ {seconds}s · darts: {you} {youLeft}, {rival} {rivalLeft}",
   "t": "⏱ {seconds}s · 다트: {you} {youLeft}, {rival} {rivalLeft}"
@@ -114,6 +218,14 @@
  "39db64b96126": {
   "en": "{opp} wins the match.",
   "t": "{opp}이(가) 대전에서 이겼습니다."
+ },
+ "39fc72124884": {
+  "en": "Undo",
+  "t": "되돌리기"
+ },
+ "3a5e6dcf1a7e": {
+  "en": "Question {n} of {total}",
+  "t": "{total}문제 중 {n}번째"
  },
  "3d254c73066e": {
   "en": "None left.",
@@ -123,6 +235,10 @@
   "en": "No base",
   "t": "받침 없음"
  },
+ "3ff6c5cba4e4": {
+  "en": "Time to open the Gallery!",
+  "t": "갤러리를 열어 볼 시간이야!"
+ },
  "40e405b6605c": {
   "en": "I haven’t heard of that, but yeah, I prefer targeting the yellow ones, as those are worth more if you snipe all territories.",
   "t": "그런 건 처음 듣는데, 그래, 난 노란 데를 노리는 게 좋아. 영역을 다 저격하면 그게 점수가 더 높거든."
@@ -131,6 +247,10 @@
   "en": "You win round {n}.",
   "t": "{n}라운드에서 이겼습니다."
  },
+ "421ace2ed5a5": {
+  "en": "Time for some World Lore reading!",
+  "t": "세계관을 읽을 시간이야!"
+ },
  "42766efba402": {
   "en": "Middle ring",
   "t": "중간 링"
@@ -138,6 +258,10 @@
  "42ae6cb3cd8f": {
   "en": "Time! The room starts to move too much…",
   "t": "시간 종료! 방이 너무 많이 움직이기 시작해…"
+ },
+ "43c12fb51115": {
+  "en": "From memory",
+  "t": "기억으로"
  },
  "449177d90198": {
   "en": "its power stays hidden until the lanes are counted",
@@ -151,9 +275,25 @@
   "en": "Battlefield: {region}",
   "t": "전장: {region}"
  },
+ "47bba53e2da0": {
+  "en": "By rule, the circles come after the character is finished.",
+  "t": "규칙상 동그라미는 글자를 다 쓴 뒤에 그려요."
+ },
+ "47f53f079a30": {
+  "en": "You got {score} out of {total}.",
+  "t": "{total}문제 중 {score}문제를 맞혔어요."
+ },
+ "489f4877244a": {
+  "en": "Score",
+  "t": "점수"
+ },
  "4a4331759c36": {
   "en": "<a href=\"/lore/pastimes/#minari\">Minari</a>, the carved-statue game played in Sanbi Castle's game room: a working prototype, against Nina, Aurora or Neferteri.",
   "t": "산비 성의 게임 방에서 하는 조각상 게임 <a href=\"/lore/pastimes/#minari\">미나리</a>: 니나, 오로라, 네페르테리를 상대로 하는 실제로 작동하는 프로토타입."
+ },
+ "4beb28549bd9": {
+  "en": "That one's a head-scratcher. Good thing I have tusks.",
+  "t": "머리 긁적이게 하는 문제네. 엄니가 있어서 다행이야."
  },
  "4c660686dc07": {
   "en": "His first dart clings, then falls. The second lands on a green territory near the centre.",
@@ -162,6 +302,10 @@
  "4c9a82ce72ca": {
   "en": "blue",
   "t": "파란색"
+ },
+ "4caa24b07941": {
+  "en": "Snort. Take your time.",
+  "t": "킁킁. 천천히 해."
  },
  "4d2751b25828": {
   "en": "Kinda? Was the board always this big and colored? I thought it was rounded too— OH YEAH! The center is worth more, right?",
@@ -187,6 +331,14 @@
   "en": "no stone inside.",
   "t": "안에 나리석이 없었습니다."
  },
+ "5414ef32c370": {
+  "en": "Keep going. My tusks are warming up.",
+  "t": "계속 해. 내 엄니가 달아오르고 있어."
+ },
+ "5488037902a3": {
+  "en": "Freebie: 1 left",
+  "t": "힌트: 1회 남음"
+ },
  "5719e9acd479": {
   "en": "The table has <strong>5 lanes</strong>. Each lane has a square on your side and one on theirs, with a terrain and a height. A statue on its home terrain gets <strong>+2</strong>; standing higher than the square across gives <strong>+1 per level</strong>, lower gives the same as a minus.",
   "t": "판에는 <strong>레인 5개</strong>가 있습니다. 각 레인에는 내 쪽 칸 하나와 상대 쪽 칸 하나가 있고, 칸마다 지형과 높이가 있습니다. 본거지 지형에 놓인 조각상은 <strong>+2</strong>를 받고, 맞은편 칸보다 높으면 <strong>한 단계마다 +1</strong>, 낮으면 그만큼 마이너스입니다."
@@ -195,9 +347,17 @@
   "en": "Play again",
   "t": "다시 하기"
  },
+ "59575f9cc841": {
+  "en": "Who is this?",
+  "t": "이건 누구일까?"
+ },
  "595f9c0beff7": {
   "en": "{name} is eliminated: {result}",
   "t": "{name} 탈락: {result}"
+ },
+ "597c8a1dd4f7": {
+  "en": "Start on the left: Vraki is written left to right.",
+  "t": "왼쪽에서 시작하세요: 브라키는 왼쪽에서 오른쪽으로 써요."
  },
  "5ad1c0fc4343": {
   "en": "{who} passed.",
@@ -215,13 +375,33 @@
   "en": "Lane {n}: tied, {a} to {b}.",
   "t": "{n}번 레인: 무승부, {a} 대 {b}."
  },
+ "688bd64ff7be": {
+  "en": "Draw the character on the grid first.",
+  "t": "먼저 격자 위에 글자를 써 보세요."
+ },
  "69b0b68def54": {
   "en": "SEE? It’s all about mindset! You know what, Harry? You’re cool! So why not play a bit of territory snipping to celebrate?",
   "t": "봤지? 다 마음먹기에 달렸어! 있잖아, 해리? 너 괜찮은 놈이다! 축하하는 의미로 테리토리 스니핑 한 판 어때?"
  },
+ "69ce638bb9be": {
+  "en": "Picture {n}",
+  "t": "그림 {n}"
+ },
  "6cd280647632": {
   "en": "{name}, {kind}, power {power}, home: {terrains}{traits}",
   "t": "{name}, {kind}, 힘 {power}, 본거지: {terrains}{traits}"
+ },
+ "6e7d95f75bfe": {
+  "en": "Hmm. I've seen that one in the woods. Or was it on a menu?",
+  "t": "음. 숲에서 본 것 같은데. 아니면 메뉴판이었나?"
+ },
+ "719ea396ad92": {
+  "en": "Clear",
+  "t": "지우기"
+ },
+ "738056da909b": {
+  "en": "Marks",
+  "t": "부호"
  },
  "7468786df7e7": {
   "en": "Your flora bases",
@@ -230,6 +410,10 @@
  "76262d314611": {
   "en": "Territory Snipping: turn your phone sideways",
   "t": "테리토리 스니핑: 휴대폰을 가로로 돌려 줘"
+ },
+ "76857bb6b9d3": {
+  "en": "Perfect score! A true scholar of the four kingdoms.",
+  "t": "만점! 네 왕국의 진정한 학자네."
  },
  "78981b123f83": {
   "en": "When both sides have passed, each lane goes to the side with more power there. The losing side's statues in that lane are <strong>eliminated</strong>, and you see whether the nari stone was inside.",
@@ -243,9 +427,29 @@
   "en": "{n} pt",
   "t": "{n}점"
  },
+ "7b073960fe9b": {
+  "en": "Shaky",
+  "t": "떨려요"
+ },
+ "7c22e74fbcd1": {
+  "en": "Which beast is this?",
+  "t": "이건 어떤 야수일까?"
+ },
+ "7e8a17494c13": {
+  "en": "Writing area: draw {what} with your finger, a pen or the mouse",
+  "t": "쓰기 영역: 손가락, 펜, 마우스로 {what}을(를) 써 보세요"
+ },
  "7e99995a1667": {
   "en": "Choose your opponent",
   "t": "상대를 고르세요"
+ },
+ "82d4f0ac32e3": {
+  "en": "Stay closer to the guide: the red ring shows where it drifted.",
+  "t": "가이드에 더 가깝게: 빨간 고리가 어긋난 곳이에요."
+ },
+ "82f80f9c7fed": {
+  "en": "Lower case",
+  "t": "소문자"
  },
  "85a1ecacad2c": {
   "en": "That’s the spirit! … You played this before, right?",
@@ -255,6 +459,14 @@
   "en": "hides your nari stone",
   "t": "나리석을 숨기고 있음"
  },
+ "867dfafa43c9": {
+  "en": "Upper case letters need their circles, on the right dots.",
+  "t": "대문자는 알맞은 점에 동그라미가 있어야 해요."
+ },
+ "87db1bfd6993": {
+  "en": "Psst… press me if you're stuck. Once.",
+  "t": "쉿… 막히면 나를 눌러. 한 번만."
+ },
  "8845064f5b91": {
   "en": "+{n} to a {kind}",
   "t": "{kind}에게 +{n}"
@@ -263,6 +475,10 @@
   "en": "Choose the statue that hides your nari stone.",
   "t": "나리석을 숨길 조각상을 고르세요."
  },
+ "8b60dec779bd": {
+  "en": "See my score",
+  "t": "내 점수 보기"
+ },
  "8bf12a38bad0": {
   "en": "Throw!",
   "t": "던지기!"
@@ -270,6 +486,18 @@
  "8c8d4feff7de": {
   "en": "Your nari stone is inside {name}.",
   "t": "나리석은 {name} 안에 있습니다."
+ },
+ "8d2fcba6cb84": {
+  "en": "Open one to play. Scores and progress are saved in this browser only, and the address keeps track of which games are open, so you can share a link with the same ones open.",
+  "t": "하나를 열어서 플레이하세요. 점수와 진행 상황은 이 브라우저에만 저장되고, 어떤 게임이 열려 있는지 주소에 남으니 같은 게임이 열린 링크를 공유할 수 있어요."
+ },
+ "8db9958d3183": {
+  "en": "Snort! Ten questions, one freebie. Press me when you need it.",
+  "t": "킁킁! 열 문제에 힌트는 한 번. 필요할 때 나를 눌러."
+ },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "브라키 글씨 쓰기 연습"
  },
  "905cb326c779": {
   "en": "You",
@@ -287,6 +515,10 @@
   "en": "That square is full.",
   "t": "그 칸은 이미 찼습니다."
  },
+ "943951a13f44": {
+  "en": "Perfect score! You know this world inside out.",
+  "t": "만점! 이 세계를 속속들이 아는구나."
+ },
  "94e6a3ea4d1f": {
   "en": "Turn your phone sideways to play.",
   "t": "가로로 돌리면 플레이할 수 있어."
@@ -299,6 +531,10 @@
   "en": "yellow",
   "t": "노란색"
  },
+ "973ffc8fb2ce": {
+  "en": "Impressive. You've done your reading.",
+  "t": "대단해. 열심히 읽었구나."
+ },
  "98dc61652f7c": {
   "en": "{opp} is choosing…",
   "t": "{opp}이(가) 고르는 중…"
@@ -306,6 +542,10 @@
  "992fb4c6838e": {
   "en": "{you} wins, somehow!",
   "t": "{you}가 어떻게든 이겼어!"
+ },
+ "9a372745e1d3": {
+  "en": "{n} / 100",
+  "t": "{n} / 100"
  },
  "9bdcbc1f38da": {
   "en": "You’re coolio too!",
@@ -315,6 +555,14 @@
   "en": "Snow",
   "t": "눈"
  },
+ "9e3dce25d3b3": {
+  "en": "Best {n} pts · won {w}",
+  "t": "최고 {n}점 · {w}승"
+ },
+ "a5d04c7be8ad": {
+  "en": "Picture {n} of {total}",
+  "t": "{total}장 중 {n}번째"
+ },
  "a691267c5647": {
   "en": "{rival} wins.",
   "t": "{rival} 승리."
@@ -322,6 +570,22 @@
  "a75be8f0bded": {
   "en": "Cancelled! Both darts on the {colour} territory are out.",
   "t": "취소! {colour} 영역의 다트 두 개 모두 아웃."
+ },
+ "a7b93d2128e8": {
+  "en": "Mode",
+  "t": "모드"
+ },
+ "a7ea49b1ea92": {
+  "en": "Shape {n}",
+  "t": "모양 {n}"
+ },
+ "a82df7fa419d": {
+  "en": "Freebie used",
+  "t": "힌트 사용함"
+ },
+ "a93b5aa0e8e7": {
+  "en": "Practise",
+  "t": "연습"
  },
  "a93e8afda9a1": {
   "en": "Before the match, hide your <strong>nari stone</strong> inside one of your statues. Your opponent hides theirs too.",
@@ -331,6 +595,18 @@
   "en": "home: {terrains}",
   "t": "본거지: {terrains}"
  },
+ "ad01daf7b325": {
+  "en": "Which animal is this?",
+  "t": "이건 어떤 동물일까?"
+ },
+ "ad086cf55b83": {
+  "en": "Read more",
+  "t": "더 읽기"
+ },
+ "adc9674fd6f1": {
+  "en": "Lower case has no circles.",
+  "t": "소문자에는 동그라미가 없어요."
+ },
  "af503a976364": {
   "en": "a random {min} to +{max}",
   "t": "무작위 {min} ~ +{max}"
@@ -339,6 +615,10 @@
   "en": "purple",
   "t": "보라색"
  },
+ "b283e57c7019": {
+  "en": "An illustration from #HusbandOutWorld: what is it?",
+  "t": "#HusbandOutWorld의 일러스트: 이건 뭘까요?"
+ },
  "b2b52c2fc7c2": {
   "en": "Snipe all territories? That’s—different—I think. Can—can you explain?",
   "t": "영역을 다 저격해요? 그건—다른데요—아마. 설—설명해 주실 수 있어요?"
@@ -346,6 +626,10 @@
  "b31d36c1c500": {
   "en": "Challenging",
   "t": "어려움"
+ },
+ "b5e1c3936c83": {
+  "en": "Won {w} · lost {l}",
+  "t": "{w}승 · {l}패"
  },
  "b8c8d91c4ad6": {
   "en": "Yellow centre",
@@ -383,6 +667,10 @@
   "en": "Just a hunk—that was me warming up! Now try to throw on a green section or anywhere else.",
   "t": "잠깐만—그건 몸 푼 거야! 이제 초록 구역이든 아무 데든 던져 봐."
  },
+ "c2f49e2d8b27": {
+  "en": "Draw the circle on the right dot.",
+  "t": "알맞은 점에 동그라미를 그리세요."
+ },
  "c30902149f0e": {
   "en": "{opp}'s side",
   "t": "{opp} 쪽"
@@ -391,6 +679,10 @@
   "en": "{name}, power {power}",
   "t": "{name}, 힘 {power}"
  },
+ "c6f39687c3f0": {
+  "en": "Upper case",
+  "t": "대문자"
+ },
  "c7abd16eb68f": {
   "en": "Brotha—you suck at this—Harry?",
   "t": "형제여—너 이거 진짜 못한다—해리?"
@@ -398,6 +690,10 @@
  "c852360f55c1": {
   "en": "—Yea? So I play next?",
   "t": "—네? 그럼 다음은 제 차례예요?"
+ },
+ "c8cbc572c0a3": {
+  "en": "Bagarisa scratch",
+  "t": "바가리사 낙서"
  },
  "c91b25d0e00d": {
   "en": "−{n} to every opposing statue in its lane",
@@ -415,6 +711,10 @@
   "en": "Final: {you} {youScore} · {rival} {rivalScore} · {verdict}",
   "t": "최종: {you} {youScore} · {rival} {rivalScore} · {verdict}"
  },
+ "cc843565f9d3": {
+  "en": "Write <a href=\"/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "<a href=\"/lore/language/#alphabet\">브라키</a> 글씨를 손으로 써 보고 평가를 받아 보세요. 모든 글자는 이어진 한 줄로, 왼쪽에서 오른쪽으로 점을 차례로 지나가요. 대문자의 동그라미는 글자를 다 쓴 다음에 그려요. 가이드를 따라 쓰거나 기억만으로 써 보세요."
+ },
  "ce31bd9a119b": {
   "en": "Nari stone",
   "t": "나리석"
@@ -422,6 +722,14 @@
  "ce3c494a5e85": {
   "en": "Aiight!",
   "t": "좋아!"
+ },
+ "cecbfe48d6b2": {
+  "en": "Right! It’s {answer}.",
+  "t": "정답! {answer}야."
+ },
+ "cf84d0119bf9": {
+  "en": "Best: {n}",
+  "t": "최고: {n}"
  },
  "d0bb566c5184": {
   "en": "The match is a draw.",
@@ -443,6 +751,10 @@
   "en": "Your dart flies low and lodges in the wall below the board.",
   "t": "다트가 낮게 날아가 보드 아래 벽에 박혔어."
  },
+ "d26d55c7f815": {
+  "en": "Words",
+  "t": "단어"
+ },
  "d2c984ccb77d": {
   "en": "Each side has <strong>10 carved statues</strong> (Races, Fauna and Beasts) and <strong>4 flora bases</strong>. The creature a statue shows is its power.",
   "t": "각 진영에는 <strong>조각상 10개</strong>(종족, 동물, 마수)와 <strong>식물 받침 4개</strong>가 있습니다. 조각상이 나타내는 생물이 그 힘입니다."
@@ -463,9 +775,17 @@
   "en": "Pass",
   "t": "패스"
  },
+ "d9dd83fa8696": {
+  "en": "Follow the dots in order, the way the line runs.",
+  "t": "선이 가는 방향대로 점을 차례로 지나가세요."
+ },
  "ddc8e3b2c330": {
   "en": "Your turn: choose a statue, then a square on your side.",
   "t": "내 차례: 조각상을 고른 다음, 내 쪽 칸을 고르세요."
+ },
+ "ded0a5ddec17": {
+  "en": "Show me",
+  "t": "보여 줘"
  },
  "dfe153f0c577": {
   "en": "{who} placed {name} on a {flora} base, on {terrain} (power {power}).",
@@ -479,6 +799,10 @@
   "en": "{who} wins round {n}.",
   "t": "{who}이(가) {n}라운드에서 이겼습니다."
  },
+ "e670c07caeed": {
+  "en": "I only know where the tasty roots grow. You're on your own.",
+  "t": "난 맛있는 뿌리가 어디서 자라는지만 알아. 나머진 네 몫이야."
+ },
  "e818d1b014a8": {
   "en": "Lane {n}",
   "t": "{n}번 레인"
@@ -486,6 +810,10 @@
  "e8e05bdea850": {
   "en": "Cloak",
   "t": "망토"
+ },
+ "e9505cde068e": {
+  "en": "You've clearly done your reading.",
+  "t": "확실히 열심히 읽었구나."
  },
  "e99283406209": {
   "en": "Play the round of <a href=\"/lore/pastimes/#territory-snipping\">Territory Snipping</a> from Vol 2, as Harry, against Hiromi.",
@@ -498,6 +826,14 @@
  "ea71ac574d84": {
   "en": "Win more lanes to win the round. First to <strong>2 rounds</strong> wins, but finding the other side's nari stone wins at once.",
   "t": "레인을 더 많이 이기면 라운드를 이깁니다. 먼저 <strong>2라운드</strong>를 이기는 쪽이 승리하지만, 상대의 나리석을 찾으면 그 즉시 승리합니다."
+ },
+ "ec5fa319d807": {
+  "en": "Order {n}",
+  "t": "순서 {n}"
+ },
+ "ec898362fe95": {
+  "en": "Collapse all",
+  "t": "모두 접기"
  },
  "ee61b8c6ee53": {
   "en": "Your statues",
@@ -515,9 +851,17 @@
   "en": "Painting your statues is just for looks.",
   "t": "조각상 칠하기는 보기 위한 것일 뿐입니다."
  },
+ "f1084bbad3ee": {
+  "en": "One line {n}",
+  "t": "한 줄 {n}"
+ },
  "f1b44b944d26": {
   "en": "{who} placed {name} on {terrain} (power {power}).",
   "t": "{who}이(가) {name}을(를) {terrain}에 놓았습니다(힘 {power})."
+ },
+ "f1ced004a51b": {
+  "en": "{n} characters mastered",
+  "t": "{n}개 글자 마스터"
  },
  "f290164d1315": {
   "en": "Outer ring",
@@ -535,6 +879,10 @@
   "en": "Nina",
   "t": "니나"
  },
+ "f4a5825ca76b": {
+  "en": "Nicely done.",
+  "t": "잘했어요."
+ },
  "f4c2739717c4": {
   "en": "{terrain}, height {h}",
   "t": "{terrain}, 높이 {h}"
@@ -546,6 +894,14 @@
  "f6db3f96e9e3": {
   "en": "Desert",
   "t": "사막"
+ },
+ "f747322eeea8": {
+  "en": "Not bad for a traveller.",
+  "t": "여행자치고는 나쁘지 않아."
+ },
+ "f7485e974968": {
+  "en": "Keep the pen down: each letter is one continuous line.",
+  "t": "펜을 떼지 마세요: 모든 글자는 이어진 한 줄이에요."
  },
  "fa27d1b6d725": {
   "en": "+1 when outnumbered in its lane",
@@ -559,6 +915,14 @@
   "en": "Lane {n}: you win, {a} to {b}.",
   "t": "{n}번 레인: 내 승리, {a} 대 {b}."
  },
+ "fcc1e4ad7386": {
+  "en": "Perfect. Now try it from memory.",
+  "t": "완벽해요. 이제 기억으로 써 보세요."
+ },
+ "fe4e96185a10": {
+  "en": "Which plant is this?",
+  "t": "이건 어떤 식물일까?"
+ },
  "fe4f28f307a2": {
   "en": "Round {n} is a draw.",
   "t": "{n}라운드는 무승부입니다."
@@ -570,5 +934,9 @@
  "feddfb10fb8d": {
   "en": "We all play at the same time. GO!",
   "t": "다 같이 동시에 하는 거야. 가!"
+ },
+ "ff407ea1af74": {
+  "en": "Smells like a tricky one.",
+  "t": "어려운 문제 냄새가 나."
  }
 }

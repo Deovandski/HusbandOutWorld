@@ -600,13 +600,24 @@
   "playground": {
     "title": "Playground",
     "blurb": "Just random ideas and gimmicks for people to peruse.",
+    "note": "Open one to play. Scores and progress are saved in this browser only, and the address keeps track of which games are open, so you can share a link with the same ones open.",
+    "words": {
+      "expand": "Expand all",
+      "collapse": "Collapse all",
+      "delete": "Delete my saves",
+      "deleted": "Your game saves were deleted.",
+      "confirm": "Delete every game's saved scores and progress in this browser? Your settings stay."
+    },
+    "_games": "Each game is a FastTab (#151), A to Z by title. `n` is its permanent number in the share code (?open=…): never change or reuse one; a new game takes the next free number. `save` is its local storage key, listed in \"saves\" and named in PRIVACY.md.",
     "games": [
       {
         "id": "territory-snipping",
         "title": "Territory Snipping",
         "data": "territory-snipping.json",
         "lore": "/lore/pastimes/#territory-snipping",
-        "intro": "Play the round of <a href=\"{lore}\">Territory Snipping</a> from Vol 2, as Harry, against Hiromi."
+        "intro": "Play the round of <a href=\"{lore}\">Territory Snipping</a> from Vol 2, as Harry, against Hiromi.",
+        "n": 1,
+        "save": "hoow-territory-snipping"
       },
       {
         "id": "minari",
@@ -614,10 +625,189 @@
         "component": "minari",
         "data": "minari.json",
         "lore": "/lore/pastimes/#minari",
-        "intro": "<a href=\"{lore}\">Minari</a>, the carved-statue game played in Sanbi Castle's game room: a working prototype, against Nina, Aurora or Neferteri."
+        "intro": "<a href=\"{lore}\">Minari</a>, the carved-statue game played in Sanbi Castle's game room: a working prototype, against Nina, Aurora or Neferteri.",
+        "n": 2,
+        "save": "hoow-minari"
+      },
+      {
+        "id": "what-in-the-world",
+        "n": 3,
+        "title": "What in the World Is That?",
+        "component": "picture-quiz",
+        "save": "hoow-picture-quiz",
+        "names": {"Marcos": "Marcus", "Kaina": "Kaiana", "Anpu": "Anpu and Bata"},
+        "_names": "Character pictures whose file name is spelled differently from the lore and the novels (Marcus, Kaiana), and the one picture of both twins.",
+        "rounds": 10,
+        "intro": "Guess the picture: which book and chapter it's from, or which character, race, beast, animal or plant it shows. A Bagarisa keeps the score and gives you one freebie per game.",
+        "hello": "Snort! I'm a Bagarisa. Guess the picture, and press me once if you need a freebie.",
+        "words": {
+          "ask_chapter": "Which book and chapter is this from?",
+          "ask_character": "Who is this?",
+          "ask_race": "Which race is this?",
+          "ask_beast": "Which beast is this?",
+          "ask_fauna": "Which animal is this?",
+          "ask_flora": "Which plant is this?",
+          "alt": "An illustration from #HusbandOutWorld: what is it?",
+          "helperLabel": "Ask the Bagarisa for a freebie (one per game)",
+          "round": "Picture {n} of {total}",
+          "next": "Next picture",
+          "endTop": "Perfect score! You know this world inside out.",
+          "endHigh": "You've clearly done your reading.",
+          "endMid": "Not bad for a traveller.",
+          "endLow": "Time to open the Gallery!"
+        },
+        "chatter": [
+          "Snort. Take your time.",
+          "Smells like a tricky one.",
+          "I'd guess, but my tusks are better at roasting than reading.",
+          "Psst… press me if you're stuck. Once.",
+          "Keep going. My tusks are warming up.",
+          "Hmm. I've seen that one in the woods. Or was it on a menu?"
+        ]
+      },
+      {
+        "id": "trivia",
+        "n": 4,
+        "title": "Out of This World Trivia",
+        "component": "trivia",
+        "data": "trivia.json",
+        "save": "hoow-trivia",
+        "rounds": 10,
+        "intro": "Ten questions about the series, from everything public on this website: the world, its people, its creatures and the novel. Each answer links to the page that has it.",
+        "hello": "Snort! Ten questions, one freebie. Press me when you need it.",
+        "words": {
+          "helperLabel": "Ask the Bagarisa for a freebie (one per game)",
+          "endTop": "Perfect score! A true scholar of the four kingdoms.",
+          "endHigh": "Impressive. You've done your reading.",
+          "endMid": "Not bad at all.",
+          "endLow": "Time for some World Lore reading!"
+        },
+        "chatter": [
+          "Snort. Take your time.",
+          "I only know where the tasty roots grow. You're on your own.",
+          "That one's a head-scratcher. Good thing I have tusks.",
+          "Psst… press me if you're stuck. Once.",
+          "Keep going. My tusks are warming up."
+        ]
+      },
+      {
+        "id": "vraki-writing",
+        "n": 5,
+        "title": "Vraki Writing Practice",
+        "component": "stroke-practice",
+        "data": "vraki-strokes.json",
+        "save": "hoow-vraki-writing",
+        "lore": "/lore/language/#alphabet",
+        "intro": "Write <a href=\"{lore}\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+        "practice": [
+          {
+            "label": "Upper case",
+            "items": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"]
+          },
+          {
+            "label": "Lower case",
+            "items": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+          },
+          {
+            "label": "Digits",
+            "items": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
+          },
+          {
+            "label": "Marks",
+            "items": ["!", "?", ".", " "]
+          },
+          {
+            "label": "Words",
+            "items": ["Nari", "Vraki", "Forway", "Sanbi"]
+          }
+        ],
+        "words": {
+          "pick": "Practise",
+          "next": "Next",
+          "mode": "Mode",
+          "trace": "Trace",
+          "memory": "From memory",
+          "canvasLabel": "Writing area: draw {what} with your finger, a pen or the mouse",
+          "undo": "Undo",
+          "clear": "Clear",
+          "show": "Show me",
+          "check": "Check",
+          "space": "Space",
+          "outOf": "{n} / 100",
+          "rateTop": "Finaies scribe!",
+          "rateHigh": "Clean hand",
+          "rateMid": "Readable",
+          "rateLow": "Shaky",
+          "rateBad": "Bagarisa scratch",
+          "part_shape": "Shape {n}",
+          "part_order": "Order {n}",
+          "part_line": "One line {n}",
+          "part_circles": "Circles {n}",
+          "tipEmpty": "Draw the character on the grid first.",
+          "tipBackwards": "Start on the left: Vraki is written left to right.",
+          "tipCirclesAfter": "By rule, the circles come after the character is finished.",
+          "tipCircles": "Upper case letters need their circles, on the right dots.",
+          "tipDigit": "Draw the circle on the right dot.",
+          "tipNoCircles": "Lower case has no circles.",
+          "tipOneLine": "Keep the pen down: each letter is one continuous line.",
+          "tipOrder": "Follow the dots in order, the way the line runs.",
+          "tipShape": "Stay closer to the guide: the red ring shows where it drifted.",
+          "tipPerfect": "Perfect. Now try it from memory.",
+          "tipGood": "Nicely done.",
+          "summary": "{n} characters mastered"
+        }
       }
-    ]
+    ],
+    "bagarisa": {
+        "_about": "The Bagarisa that helps in the Playground's quizzes (#151): 32 x 32 pixel shapes after Illustrations/Fauna/Bagarisa.png, drawn by pixel_bagarisa_html(). `asleep` and `awake` are drawn over `body` (awake: eye open, tusk lit).",
+        "label": "A pixel-art Bagarisa",
+        "box": [0, 3, 32, 25],
+        "body": [
+          {"t": "ellipse", "cx": 18, "cy": 17, "rx": 9, "ry": 5, "c": "#5e4b3b"},
+          {"t": "ellipse", "cx": 11, "cy": 16, "rx": 4, "ry": 4, "c": "#5e4b3b"},
+          {"t": "poly", "pts": [[3, 15], [9, 13], [9, 20], [4, 20], [3, 18]], "c": "#5e4b3b"},
+          {"t": "rect", "x": 2, "y": 16, "w": 2, "h": 3, "c": "#46382c"},
+          {"t": "ellipse", "cx": 18, "cy": 20, "rx": 7, "ry": 2, "c": "#7a6550"},
+          {"t": "poly", "pts": [[8, 13], [9, 9], [11, 13]], "c": "#46382c"},
+          {"t": "px", "pts": [[9, 11]], "c": "#8a5a4a"},
+          {"t": "rect", "x": 10, "y": 21, "w": 2, "h": 6, "c": "#3a2e25"},
+          {"t": "rect", "x": 14, "y": 21, "w": 2, "h": 5, "c": "#3a2e25"},
+          {"t": "rect", "x": 21, "y": 21, "w": 2, "h": 5, "c": "#3a2e25"},
+          {"t": "rect", "x": 24, "y": 20, "w": 2, "h": 7, "c": "#3a2e25"},
+          {"t": "px", "pts": [[10, 26], [11, 26], [24, 26], [25, 26], [14, 25], [15, 25], [21, 25], [22, 25]], "c": "#1c1612"},
+          {"t": "rect", "x": 13, "y": 11, "w": 13, "h": 2, "c": "#d42a1e"},
+          {"t": "poly", "pts": [[12, 13], [13, 6], [15, 12]], "c": "#d42a1e"},
+          {"t": "poly", "pts": [[14, 12], [16, 4], [18, 12]], "c": "#d42a1e"},
+          {"t": "poly", "pts": [[17, 12], [19, 4], [21, 12]], "c": "#d42a1e"},
+          {"t": "poly", "pts": [[20, 12], [23, 5], [24, 13]], "c": "#d42a1e"},
+          {"t": "poly", "pts": [[23, 13], [27, 8], [27, 14]], "c": "#d42a1e"},
+          {"t": "px", "pts": [[13, 8], [16, 6], [16, 7], [19, 6], [19, 7], [22, 7], [26, 10]], "c": "#ff5a3c"},
+          {"t": "px", "pts": [[27, 15], [28, 16], [28, 17], [29, 18], [29, 19]], "c": "#46382c"},
+          {"t": "px", "pts": [[29, 20], [30, 20], [29, 21], [30, 21], [28, 21], [29, 22], [30, 19]], "c": "#d42a1e"},
+          {"t": "px", "pts": [[5, 19], [4, 20], [3, 21], [2, 21], [1, 20], [1, 19], [1, 18], [4, 19]], "c": "#ecebe6"}
+        ],
+        "asleep": [
+          {"t": "px", "pts": [[7, 15], [8, 15]], "c": "#1a120c"}
+        ],
+        "awake": [
+          {"t": "px", "pts": [[7, 15]], "c": "#f4f1e8"},
+          {"t": "px", "pts": [[8, 15]], "c": "#111"},
+          {"t": "px", "pts": [[0, 17], [1, 17], [2, 17], [0, 16], [2, 18]], "c": "#ff8a1f"},
+          {"t": "px", "pts": [[1, 16], [0, 15], [1, 15], [1, 14]], "c": "#ffd23f"},
+          {"t": "px", "pts": [[2, 16]], "c": "#e4391b"}
+        ]
+      }
   },
+  "saves_about": "Everything the site saves in this browser (#151), one list: the build stops if PRIVACY.md doesn't name a key, /debug/ shows each one, and the Playground's \"Delete my saves\" clears the ones marked game.",
+  "saves": [
+    {"key": "hoow", "label": "Settings", "holds": "Public or Behind The Scenes, language, theme, text size, Vraki mode"},
+    {"key": "hoow-webcomic", "label": "Webcomic", "holds": "the episode you were reading and the ones you finished"},
+    {"key": "hoow-territory-snipping", "label": "Territory Snipping", "holds": "rounds won, lost and drawn, best score", "game": true},
+    {"key": "hoow-minari", "label": "Minari", "holds": "matches won, lost and drawn against each opponent", "game": true},
+    {"key": "hoow-picture-quiz", "label": "What in the World Is That?", "holds": "best score, games played", "game": true},
+    {"key": "hoow-trivia", "label": "Trivia", "holds": "best score, games played, questions already seen", "game": true},
+    {"key": "hoow-vraki-writing", "label": "Vraki Writing Practice", "holds": "best rating per character or word, Trace or From memory", "game": true}
+  ],
   "loader": {
     "_about": "The loading screen (#149): the Forway city emblem (Legacy/Behind The Scenes/Illustrations/Emblems), the same picture as the menu's logo, turning slowly under a speech bubble. A tiny timehunk is the smallest unit of time in the Vraki UOM (World Calendar & UOM.xlsx, about 11.25 minutes), so it stands in for \"a sec\". To use a pixel-art sprite instead (like Peeta on deovandski.com), drop \"image\" and give 32 x 32 \"shapes\" (see pixel_loader_html() in tools/build.py).",
     "text": "Please wait a tiny timehunk",

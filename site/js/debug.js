@@ -144,6 +144,12 @@
     var cookies = document.cookie ? document.cookie.split(';').map(function (c) { return c.split('=')[0].trim(); }) : [];
     set('cookies', (navigator.cookieEnabled ? 'enabled' : 'blocked') + ' · ' + (cookies.length ? cookies.join(', ') : 'none set by this site'));
     try { set('local', storageSummary(localStorage)); } catch (e) { set('local', NA); }
+    // SAVES (#151): what this browser holds for each key the site saves (content/site.json "saves")
+    Array.prototype.forEach.call(term.querySelectorAll('[data-save-key]'), function (el) {
+      var k = el.getAttribute('data-save-key'), v = null;
+      try { v = localStorage.getItem(k); } catch (e) { el.textContent = NA; return; }
+      el.textContent = k + ' · ' + (v === null ? word('none') : bytes((k.length + v.length) * 2) + ' · ' + (v.length > 120 ? v.slice(0, 117) + '...' : v));
+    });
     try { set('session', storageSummary(sessionStorage)); } catch (e) { set('session', NA); }
     set('screen', screen.width + '×' + screen.height + ' · ' + screen.colorDepth + '-bit colour' + (screen.orientation ? ' · ' + screen.orientation.type : ''));
     set('dpr', devicePixelRatio + '×');

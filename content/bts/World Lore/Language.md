@@ -34,6 +34,8 @@ A logographic language created by the ancient species, because Darfaries can't u
 
 One glyph for each English letter, a to z, plus an uppercase B.
 
+Each letter is one continuous line across a dotted grid: it enters on the left at mid-height, runs through its dots in order, and goes on into the next letter without lifting the pen, until the writing moves to the next line. Uppercase letters carry small circle markers, and by rule the circles are always drawn after the character is finished. Try it in [Vraki Writing Practice](/playground/#vraki-writing).
+
 | a | b | c | d | e | f |
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | ![][image2] | ![][image3] | ![][image4] | ![][image5] | ![][image6] | ![][image7] |

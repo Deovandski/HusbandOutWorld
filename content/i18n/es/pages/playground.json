@@ -7,6 +7,10 @@
   "en": "Base: {flora}",
   "t": "Base: {flora}"
  },
+ "01350c6c2d89": {
+  "en": "Guess the picture: which book and chapter it's from, or which character, race, beast, animal or plant it shows. A Bagarisa keeps the score and gives you one freebie per game.",
+  "t": "Adivina la imagen: de qué libro y capítulo es, o qué personaje, raza, bestia, animal o planta muestra. Una Bagarisa lleva la puntuación y te da un comodín por partida."
+ },
  "016c526a1d2a": {
   "en": "Rounds won: you {you}, {opp} {them}",
   "t": "Rondas ganadas: tú {you}, {opp} {them}"
@@ -19,6 +23,42 @@
   "en": "Flying",
   "t": "Vuela"
  },
+ "043b80b82d71": {
+  "en": "Snort! I'm a Bagarisa. Guess the picture, and press me once if you need a freebie.",
+  "t": "¡Gruñ! Soy una Bagarisa. Adivina la imagen y púlsame una vez si necesitas un comodín."
+ },
+ "04ac87a32c0e": {
+  "en": "What in the World Is That?",
+  "t": "¿Qué rayos es eso?"
+ },
+ "04e735193102": {
+  "en": "Ask the Bagarisa for a freebie (one per game)",
+  "t": "Pedir un comodín a la Bagarisa (uno por partida)"
+ },
+ "05c3417afc31": {
+  "en": "Snort! Two of those were never it.",
+  "t": "¡Gruñ! Dos de esas nunca lo fueron."
+ },
+ "06af0a4deb4c": {
+  "en": "Readable",
+  "t": "Se lee"
+ },
+ "06f276e74283": {
+  "en": "Out of This World Trivia",
+  "t": "Trivial de otro mundo"
+ },
+ "06fff4636514": {
+  "en": "Which race is this?",
+  "t": "¿Qué raza es?"
+ },
+ "0789761e4ede": {
+  "en": "Not quite: it’s {answer}.",
+  "t": "Casi: es {answer}."
+ },
+ "081c30f49640": {
+  "en": "Circles {n}",
+  "t": "Círculos {n}"
+ },
  "08271419319f": {
   "en": "Shield",
   "t": "Escudo"
@@ -26,6 +66,10 @@
  "0a27a3b002bc": {
   "en": "Round {n}",
   "t": "Ronda {n}"
+ },
+ "0badd524767c": {
+  "en": "Best {n} / {total}",
+  "t": "Récord {n} / {total}"
  },
  "0bf9322efcf3": {
   "en": "Final score: {you} {youScore}, {rival} {rivalScore}. {verdict}",
@@ -43,6 +87,10 @@
   "en": "monster",
   "t": "monstruo"
  },
+ "0e9921bd616e": {
+  "en": "Not bad at all.",
+  "t": "Nada mal."
+ },
  "11b7f08bcb49": {
   "en": "{player} snipes the {colour} territory ({points}).",
   "t": "{player} se hace con un territorio {colour} ({points})."
@@ -50,6 +98,26 @@
  "19e17a057b61": {
   "en": "Your turn: press Throw (or Space) when the aim is where you want it.",
   "t": "Tu turno: pulsa ¡Lanza! (o Espacio) cuando la mira esté donde quieres."
+ },
+ "1ac239fc6c11": {
+  "en": "Which book and chapter is this from?",
+  "t": "¿De qué libro y capítulo es esto?"
+ },
+ "1bada976d1b0": {
+  "en": "Delete my saves",
+  "t": "Borrar mis partidas"
+ },
+ "1d360d82bc9a": {
+  "en": "Your game saves were deleted.",
+  "t": "Se han borrado tus partidas guardadas."
+ },
+ "20540c18615c": {
+  "en": "Delete every game's saved scores and progress in this browser? Your settings stay.",
+  "t": "¿Borrar las puntuaciones y el progreso guardados de todos los juegos en este navegador? Tus ajustes se mantienen."
+ },
+ "20b2a58277ea": {
+  "en": "Ten questions about the series, from everything public on this website: the world, its people, its creatures and the novel. Each answer links to the page that has it.",
+  "t": "Diez preguntas sobre la serie, sacadas de todo lo que es público en esta web: el mundo, su gente, sus criaturas y la novela. Cada respuesta enlaza con la página que la cuenta."
  },
  "20f062e88b88": {
   "en": "−{n} to the strongest opposing statue in its lane",
@@ -62,6 +130,10 @@
  "2222ccdea406": {
   "en": "+{n} at height {h} or more",
   "t": "+{n} a altura {h} o más"
+ },
+ "2260ce493064": {
+  "en": "Digits",
+  "t": "Números"
  },
  "227af057c460": {
   "en": "never weaker than its carving",
@@ -91,13 +163,37 @@
   "en": "ignores lower ground",
   "t": "ignora el terreno más bajo"
  },
+ "28665ad96cb1": {
+  "en": "Finaies scribe!",
+  "t": "¡Escriba finaies!"
+ },
  "28a2784f6046": {
   "en": "You found the nari stone in {name}!",
   "t": "¡Has encontrado la nari stone en {name}!"
  },
+ "2af9d498f852": {
+  "en": "Expand all",
+  "t": "Desplegar todo"
+ },
+ "2cc42c6ef156": {
+  "en": "Next question",
+  "t": "Siguiente pregunta"
+ },
+ "2da48b950c82": {
+  "en": "A pixel-art Bagarisa",
+  "t": "Una Bagarisa en pixel art"
+ },
  "2f157d7130ab": {
   "en": "Choose a statue for your nari stone first.",
   "t": "Primero elige una estatua para tu nari stone."
+ },
+ "2f38169a712e": {
+  "en": "Trace",
+  "t": "Calcar"
+ },
+ "2f593d95b71e": {
+  "en": "Next picture",
+  "t": "Siguiente imagen"
  },
  "3199ea056253": {
   "en": "animal",
@@ -107,6 +203,14 @@
   "en": "Your battalion",
   "t": "Tu batallón"
  },
+ "32aac6c6331f": {
+  "en": "Clean hand",
+  "t": "Letra limpia"
+ },
+ "355fd43d6b15": {
+  "en": "I'd guess, but my tusks are better at roasting than reading.",
+  "t": "Adivinaría, pero mis colmillos asan mejor que leen."
+ },
  "38d4249ff036": {
   "en": "⏱ {seconds}s · darts: {you} {youLeft}, {rival} {rivalLeft}",
   "t": "⏱ {seconds}s · dardos: {you} {youLeft}, {rival} {rivalLeft}"
@@ -114,6 +218,14 @@
  "39db64b96126": {
   "en": "{opp} wins the match.",
   "t": "{opp} gana la partida."
+ },
+ "39fc72124884": {
+  "en": "Undo",
+  "t": "Deshacer"
+ },
+ "3a5e6dcf1a7e": {
+  "en": "Question {n} of {total}",
+  "t": "Pregunta {n} de {total}"
  },
  "3d254c73066e": {
   "en": "None left.",
@@ -123,6 +235,10 @@
   "en": "No base",
   "t": "Sin base"
  },
+ "3ff6c5cba4e4": {
+  "en": "Time to open the Gallery!",
+  "t": "¡Hora de abrir la Galería!"
+ },
  "40e405b6605c": {
   "en": "I haven’t heard of that, but yeah, I prefer targeting the yellow ones, as those are worth more if you snipe all territories.",
   "t": "Eso no lo había oído nunca, pero sí, yo prefiero apuntar a las amarillas, porque valen más si te haces con todos los territorios."
@@ -131,6 +247,10 @@
   "en": "You win round {n}.",
   "t": "Ganas la ronda {n}."
  },
+ "421ace2ed5a5": {
+  "en": "Time for some World Lore reading!",
+  "t": "¡Hora de leer el Lore del mundo!"
+ },
  "42766efba402": {
   "en": "Middle ring",
   "t": "Anillo medio"
@@ -138,6 +258,10 @@
  "42ae6cb3cd8f": {
   "en": "Time! The room starts to move too much…",
   "t": "¡Tiempo! La habitación empieza a moverse demasiado…"
+ },
+ "43c12fb51115": {
+  "en": "From memory",
+  "t": "De memoria"
  },
  "449177d90198": {
   "en": "its power stays hidden until the lanes are counted",
@@ -151,9 +275,25 @@
   "en": "Battlefield: {region}",
   "t": "Campo de batalla: {region}"
  },
+ "47bba53e2da0": {
+  "en": "By rule, the circles come after the character is finished.",
+  "t": "Por norma, los círculos van después de terminar el carácter."
+ },
+ "47f53f079a30": {
+  "en": "You got {score} out of {total}.",
+  "t": "Has acertado {score} de {total}."
+ },
+ "489f4877244a": {
+  "en": "Score",
+  "t": "Puntuación"
+ },
  "4a4331759c36": {
   "en": "<a href=\"/lore/pastimes/#minari\">Minari</a>, the carved-statue game played in Sanbi Castle's game room: a working prototype, against Nina, Aurora or Neferteri.",
   "t": "<a href=\"/lore/pastimes/#minari\">Minari</a>, el juego de estatuas talladas que se juega en la sala de juegos del Castillo de Sanbi: un prototipo jugable, contra Nina, Aurora o Neferteri."
+ },
+ "4beb28549bd9": {
+  "en": "That one's a head-scratcher. Good thing I have tusks.",
+  "t": "Esta es para rascarse la cabeza. Menos mal que tengo colmillos."
  },
  "4c660686dc07": {
   "en": "His first dart clings, then falls. The second lands on a green territory near the centre.",
@@ -162,6 +302,10 @@
  "4c9a82ce72ca": {
   "en": "blue",
   "t": "azul"
+ },
+ "4caa24b07941": {
+  "en": "Snort. Take your time.",
+  "t": "Gruñ. Tómate tu tiempo."
  },
  "4d2751b25828": {
   "en": "Kinda? Was the board always this big and colored? I thought it was rounded too— OH YEAH! The center is worth more, right?",
@@ -187,6 +331,14 @@
   "en": "no stone inside.",
   "t": "no había piedra dentro."
  },
+ "5414ef32c370": {
+  "en": "Keep going. My tusks are warming up.",
+  "t": "Sigue así. Mis colmillos se están calentando."
+ },
+ "5488037902a3": {
+  "en": "Freebie: 1 left",
+  "t": "Comodín: queda 1"
+ },
  "5719e9acd479": {
   "en": "The table has <strong>5 lanes</strong>. Each lane has a square on your side and one on theirs, with a terrain and a height. A statue on its home terrain gets <strong>+2</strong>; standing higher than the square across gives <strong>+1 per level</strong>, lower gives the same as a minus.",
   "t": "La mesa tiene <strong>5 carriles</strong>. Cada carril tiene una casilla en tu lado y otra en el suyo, con un terreno y una altura. Una estatua en su terreno propio gana <strong>+2</strong>; estar más alta que la casilla de enfrente da <strong>+1 por nivel</strong>, y más baja resta lo mismo."
@@ -195,9 +347,17 @@
   "en": "Play again",
   "t": "Jugar otra vez"
  },
+ "59575f9cc841": {
+  "en": "Who is this?",
+  "t": "¿Quién es?"
+ },
  "595f9c0beff7": {
   "en": "{name} is eliminated: {result}",
   "t": "{name} queda eliminada: {result}"
+ },
+ "597c8a1dd4f7": {
+  "en": "Start on the left: Vraki is written left to right.",
+  "t": "Empieza por la izquierda: el vraki se escribe de izquierda a derecha."
  },
  "5ad1c0fc4343": {
   "en": "{who} passed.",
@@ -215,13 +375,33 @@
   "en": "Lane {n}: tied, {a} to {b}.",
   "t": "Carril {n}: empate, {a} a {b}."
  },
+ "688bd64ff7be": {
+  "en": "Draw the character on the grid first.",
+  "t": "Primero escribe el carácter en la cuadrícula."
+ },
  "69b0b68def54": {
   "en": "SEE? It’s all about mindset! You know what, Harry? You’re cool! So why not play a bit of territory snipping to celebrate?",
   "t": "¿VES? ¡Todo es cuestión de mentalidad! ¿Sabes qué, Harry? ¡Eres guay! ¿Por qué no echamos una partida de territory snipping para celebrarlo?"
  },
+ "69ce638bb9be": {
+  "en": "Picture {n}",
+  "t": "Imagen {n}"
+ },
  "6cd280647632": {
   "en": "{name}, {kind}, power {power}, home: {terrains}{traits}",
   "t": "{name}, {kind}, poder {power}, terreno propio: {terrains}{traits}"
+ },
+ "6e7d95f75bfe": {
+  "en": "Hmm. I've seen that one in the woods. Or was it on a menu?",
+  "t": "Mmm. Lo he visto en el bosque. ¿O era en un menú?"
+ },
+ "719ea396ad92": {
+  "en": "Clear",
+  "t": "Borrar"
+ },
+ "738056da909b": {
+  "en": "Marks",
+  "t": "Signos"
  },
  "7468786df7e7": {
   "en": "Your flora bases",
@@ -230,6 +410,10 @@
  "76262d314611": {
   "en": "Territory Snipping: turn your phone sideways",
   "t": "Territory Snipping: pon el móvil en horizontal"
+ },
+ "76857bb6b9d3": {
+  "en": "Perfect score! A true scholar of the four kingdoms.",
+  "t": "¡Puntuación perfecta! Todo un erudito de los cuatro reinos."
  },
  "78981b123f83": {
   "en": "When both sides have passed, each lane goes to the side with more power there. The losing side's statues in that lane are <strong>eliminated</strong>, and you see whether the nari stone was inside.",
@@ -243,9 +427,29 @@
   "en": "{n} pt",
   "t": "{n} pt"
  },
+ "7b073960fe9b": {
+  "en": "Shaky",
+  "t": "Temblorosa"
+ },
+ "7c22e74fbcd1": {
+  "en": "Which beast is this?",
+  "t": "¿Qué bestia es?"
+ },
+ "7e8a17494c13": {
+  "en": "Writing area: draw {what} with your finger, a pen or the mouse",
+  "t": "Zona de escritura: escribe {what} con el dedo, un lápiz o el ratón"
+ },
  "7e99995a1667": {
   "en": "Choose your opponent",
   "t": "Elige a tu rival"
+ },
+ "82d4f0ac32e3": {
+  "en": "Stay closer to the guide: the red ring shows where it drifted.",
+  "t": "Acércate más a la guía: el anillo rojo marca dónde te desviaste."
+ },
+ "82f80f9c7fed": {
+  "en": "Lower case",
+  "t": "Minúsculas"
  },
  "85a1ecacad2c": {
   "en": "That’s the spirit! … You played this before, right?",
@@ -255,6 +459,14 @@
   "en": "hides your nari stone",
   "t": "esconde tu nari stone"
  },
+ "867dfafa43c9": {
+  "en": "Upper case letters need their circles, on the right dots.",
+  "t": "Las mayúsculas necesitan sus círculos, en los puntos correctos."
+ },
+ "87db1bfd6993": {
+  "en": "Psst… press me if you're stuck. Once.",
+  "t": "Psst… púlsame si te atascas. Una vez."
+ },
  "8845064f5b91": {
   "en": "+{n} to a {kind}",
   "t": "+{n} a un {kind}"
@@ -263,6 +475,10 @@
   "en": "Choose the statue that hides your nari stone.",
   "t": "Elige la estatua que esconde tu nari stone."
  },
+ "8b60dec779bd": {
+  "en": "See my score",
+  "t": "Ver mi puntuación"
+ },
  "8bf12a38bad0": {
   "en": "Throw!",
   "t": "¡Lanza!"
@@ -270,6 +486,18 @@
  "8c8d4feff7de": {
   "en": "Your nari stone is inside {name}.",
   "t": "Tu nari stone está dentro de {name}."
+ },
+ "8d2fcba6cb84": {
+  "en": "Open one to play. Scores and progress are saved in this browser only, and the address keeps track of which games are open, so you can share a link with the same ones open.",
+  "t": "Abre uno para jugar. Las puntuaciones y el progreso se guardan solo en este navegador, y la dirección recuerda qué juegos están abiertos, así que puedes compartir un enlace con los mismos abiertos."
+ },
+ "8db9958d3183": {
+  "en": "Snort! Ten questions, one freebie. Press me when you need it.",
+  "t": "¡Gruñ! Diez preguntas, un comodín. Púlsame cuando lo necesites."
+ },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "Práctica de escritura vraki"
  },
  "905cb326c779": {
   "en": "You",
@@ -287,6 +515,10 @@
   "en": "That square is full.",
   "t": "Esa casilla está llena."
  },
+ "943951a13f44": {
+  "en": "Perfect score! You know this world inside out.",
+  "t": "¡Puntuación perfecta! Conoces este mundo de arriba abajo."
+ },
  "94e6a3ea4d1f": {
   "en": "Turn your phone sideways to play.",
   "t": "Pon el móvil en horizontal para jugar."
@@ -299,6 +531,10 @@
   "en": "yellow",
   "t": "amarillo"
  },
+ "973ffc8fb2ce": {
+  "en": "Impressive. You've done your reading.",
+  "t": "Impresionante. Te lo has leído bien."
+ },
  "98dc61652f7c": {
   "en": "{opp} is choosing…",
   "t": "{opp} está eligiendo…"
@@ -306,6 +542,10 @@
  "992fb4c6838e": {
   "en": "{you} wins, somehow!",
   "t": "¡{you} gana, de alguna forma!"
+ },
+ "9a372745e1d3": {
+  "en": "{n} / 100",
+  "t": "{n} / 100"
  },
  "9bdcbc1f38da": {
   "en": "You’re coolio too!",
@@ -315,6 +555,14 @@
   "en": "Snow",
   "t": "Nieve"
  },
+ "9e3dce25d3b3": {
+  "en": "Best {n} pts · won {w}",
+  "t": "Récord {n} pts · ganadas {w}"
+ },
+ "a5d04c7be8ad": {
+  "en": "Picture {n} of {total}",
+  "t": "Imagen {n} de {total}"
+ },
  "a691267c5647": {
   "en": "{rival} wins.",
   "t": "{rival} gana."
@@ -322,6 +570,22 @@
  "a75be8f0bded": {
   "en": "Cancelled! Both darts on the {colour} territory are out.",
   "t": "¡Cancelado! Los dos dardos en el territorio {colour} están fuera."
+ },
+ "a7b93d2128e8": {
+  "en": "Mode",
+  "t": "Modo"
+ },
+ "a7ea49b1ea92": {
+  "en": "Shape {n}",
+  "t": "Forma {n}"
+ },
+ "a82df7fa419d": {
+  "en": "Freebie used",
+  "t": "Comodín usado"
+ },
+ "a93b5aa0e8e7": {
+  "en": "Practise",
+  "t": "Practicar"
  },
  "a93e8afda9a1": {
   "en": "Before the match, hide your <strong>nari stone</strong> inside one of your statues. Your opponent hides theirs too.",
@@ -331,6 +595,18 @@
   "en": "home: {terrains}",
   "t": "terreno propio: {terrains}"
  },
+ "ad01daf7b325": {
+  "en": "Which animal is this?",
+  "t": "¿Qué animal es?"
+ },
+ "ad086cf55b83": {
+  "en": "Read more",
+  "t": "Leer más"
+ },
+ "adc9674fd6f1": {
+  "en": "Lower case has no circles.",
+  "t": "Las minúsculas no llevan círculos."
+ },
  "af503a976364": {
   "en": "a random {min} to +{max}",
   "t": "un número al azar de {min} a +{max}"
@@ -339,6 +615,10 @@
   "en": "purple",
   "t": "morado"
  },
+ "b283e57c7019": {
+  "en": "An illustration from #HusbandOutWorld: what is it?",
+  "t": "Una ilustración de #HusbandOutWorld: ¿qué es?"
+ },
  "b2b52c2fc7c2": {
   "en": "Snipe all territories? That’s—different—I think. Can—can you explain?",
   "t": "¿Hacerse con todos los territorios? Eso es—distinto—creo. ¿Me—me lo explicas?"
@@ -346,6 +626,10 @@
  "b31d36c1c500": {
   "en": "Challenging",
   "t": "Difícil"
+ },
+ "b5e1c3936c83": {
+  "en": "Won {w} · lost {l}",
+  "t": "Ganadas {w} · perdidas {l}"
  },
  "b8c8d91c4ad6": {
   "en": "Yellow centre",
@@ -383,6 +667,10 @@
   "en": "Just a hunk—that was me warming up! Now try to throw on a green section or anywhere else.",
   "t": "Solo un hunk—¡eso era yo calentando! Ahora intenta lanzarlo a una sección verde o a donde sea."
  },
+ "c2f49e2d8b27": {
+  "en": "Draw the circle on the right dot.",
+  "t": "Dibuja el círculo en el punto correcto."
+ },
  "c30902149f0e": {
   "en": "{opp}'s side",
   "t": "Lado de {opp}"
@@ -391,6 +679,10 @@
   "en": "{name}, power {power}",
   "t": "{name}, poder {power}"
  },
+ "c6f39687c3f0": {
+  "en": "Upper case",
+  "t": "Mayúsculas"
+ },
  "c7abd16eb68f": {
   "en": "Brotha—you suck at this—Harry?",
   "t": "Hermano—esto se te da fatal—¿Harry?"
@@ -398,6 +690,10 @@
  "c852360f55c1": {
   "en": "—Yea? So I play next?",
   "t": "—¿Sí? ¿Entonces me toca a mí?"
+ },
+ "c8cbc572c0a3": {
+  "en": "Bagarisa scratch",
+  "t": "Garabato de Bagarisa"
  },
  "c91b25d0e00d": {
   "en": "−{n} to every opposing statue in its lane",
@@ -415,6 +711,10 @@
   "en": "Final: {you} {youScore} · {rival} {rivalScore} · {verdict}",
   "t": "Final: {you} {youScore} · {rival} {rivalScore} · {verdict}"
  },
+ "cc843565f9d3": {
+  "en": "Write <a href=\"/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "Escribe <a href=\"/lore/language/#alphabet\">vraki</a> a mano y recibe una nota. Cada letra es una sola línea continua, de izquierda a derecha por sus puntos en orden, y las mayúsculas llevan sus círculos después de terminar el carácter. Calca la guía o pruébalo de memoria."
+ },
  "ce31bd9a119b": {
   "en": "Nari stone",
   "t": "Nari stone"
@@ -422,6 +722,14 @@
  "ce3c494a5e85": {
   "en": "Aiight!",
   "t": "¡Vale, tío!"
+ },
+ "cecbfe48d6b2": {
+  "en": "Right! It’s {answer}.",
+  "t": "¡Correcto! Es {answer}."
+ },
+ "cf84d0119bf9": {
+  "en": "Best: {n}",
+  "t": "Récord: {n}"
  },
  "d0bb566c5184": {
   "en": "The match is a draw.",
@@ -443,6 +751,10 @@
   "en": "Your dart flies low and lodges in the wall below the board.",
   "t": "Tu dardo vuela bajo y se clava en la pared debajo del tablero."
  },
+ "d26d55c7f815": {
+  "en": "Words",
+  "t": "Palabras"
+ },
  "d2c984ccb77d": {
   "en": "Each side has <strong>10 carved statues</strong> (Races, Fauna and Beasts) and <strong>4 flora bases</strong>. The creature a statue shows is its power.",
   "t": "Cada lado tiene <strong>10 estatuas talladas</strong> (Razas, Fauna y Bestias) y <strong>4 bases de flora</strong>. La criatura que muestra una estatua es su poder."
@@ -463,9 +775,17 @@
   "en": "Pass",
   "t": "Pasar"
  },
+ "d9dd83fa8696": {
+  "en": "Follow the dots in order, the way the line runs.",
+  "t": "Pasa por los puntos en orden, como va la línea."
+ },
  "ddc8e3b2c330": {
   "en": "Your turn: choose a statue, then a square on your side.",
   "t": "Tu turno: elige una estatua y luego una casilla de tu lado."
+ },
+ "ded0a5ddec17": {
+  "en": "Show me",
+  "t": "Enséñame"
  },
  "dfe153f0c577": {
   "en": "{who} placed {name} on a {flora} base, on {terrain} (power {power}).",
@@ -479,6 +799,10 @@
   "en": "{who} wins round {n}.",
   "t": "{who} gana la ronda {n}."
  },
+ "e670c07caeed": {
+  "en": "I only know where the tasty roots grow. You're on your own.",
+  "t": "Yo solo sé dónde crecen las raíces ricas. Aquí estás solo."
+ },
  "e818d1b014a8": {
   "en": "Lane {n}",
   "t": "Carril {n}"
@@ -486,6 +810,10 @@
  "e8e05bdea850": {
   "en": "Cloak",
   "t": "Capa"
+ },
+ "e9505cde068e": {
+  "en": "You've clearly done your reading.",
+  "t": "Está claro que te lo has leído."
  },
  "e99283406209": {
   "en": "Play the round of <a href=\"/lore/pastimes/#territory-snipping\">Territory Snipping</a> from Vol 2, as Harry, against Hiromi.",
@@ -498,6 +826,14 @@
  "ea71ac574d84": {
   "en": "Win more lanes to win the round. First to <strong>2 rounds</strong> wins, but finding the other side's nari stone wins at once.",
   "t": "Gana más carriles para ganar la ronda. Gana quien llegue antes a <strong>2 rondas</strong>, pero encontrar la nari stone del otro lado da la victoria al instante."
+ },
+ "ec5fa319d807": {
+  "en": "Order {n}",
+  "t": "Orden {n}"
+ },
+ "ec898362fe95": {
+  "en": "Collapse all",
+  "t": "Plegar todo"
  },
  "ee61b8c6ee53": {
   "en": "Your statues",
@@ -515,9 +851,17 @@
   "en": "Painting your statues is just for looks.",
   "t": "Pintar tus estatuas es solo estética."
  },
+ "f1084bbad3ee": {
+  "en": "One line {n}",
+  "t": "Una línea {n}"
+ },
  "f1b44b944d26": {
   "en": "{who} placed {name} on {terrain} (power {power}).",
   "t": "{who}: {name} en {terrain} (poder {power})."
+ },
+ "f1ced004a51b": {
+  "en": "{n} characters mastered",
+  "t": "{n} caracteres dominados"
  },
  "f290164d1315": {
   "en": "Outer ring",
@@ -535,6 +879,10 @@
   "en": "Nina",
   "t": "Nina"
  },
+ "f4a5825ca76b": {
+  "en": "Nicely done.",
+  "t": "Bien hecho."
+ },
  "f4c2739717c4": {
   "en": "{terrain}, height {h}",
   "t": "{terrain}, altura {h}"
@@ -546,6 +894,14 @@
  "f6db3f96e9e3": {
   "en": "Desert",
   "t": "Desierto"
+ },
+ "f747322eeea8": {
+  "en": "Not bad for a traveller.",
+  "t": "No está mal para un viajero."
+ },
+ "f7485e974968": {
+  "en": "Keep the pen down: each letter is one continuous line.",
+  "t": "No levantes el lápiz: cada letra es una sola línea continua."
  },
  "fa27d1b6d725": {
   "en": "+1 when outnumbered in its lane",
@@ -559,6 +915,14 @@
   "en": "Lane {n}: you win, {a} to {b}.",
   "t": "Carril {n}: ganas tú, {a} a {b}."
  },
+ "fcc1e4ad7386": {
+  "en": "Perfect. Now try it from memory.",
+  "t": "Perfecto. Ahora pruébalo de memoria."
+ },
+ "fe4e96185a10": {
+  "en": "Which plant is this?",
+  "t": "¿Qué planta es?"
+ },
  "fe4f28f307a2": {
   "en": "Round {n} is a draw.",
   "t": "La ronda {n} acaba en empate."
@@ -570,5 +934,9 @@
  "feddfb10fb8d": {
   "en": "We all play at the same time. GO!",
   "t": "Jugamos todos a la vez. ¡YA!"
+ },
+ "ff407ea1af74": {
+  "en": "Smells like a tricky one.",
+  "t": "Huele a pregunta difícil."
  }
 }

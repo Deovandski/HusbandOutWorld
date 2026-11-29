@@ -1,0 +1,13 @@
+/* Pixel Bagarisa (reusable component): see pixel_bagarisa_html() in tools/build.py. Drawn after
+   Illustrations/Fauna/Bagarisa.png. data-awake="true" on .pixel-bagarisa opens its eye and lights its tusk.
+   Theme: --bagarisa-size (its width, 132px). Reduced motion: it stands still. */
+.pixel-bagarisa { position: relative; display: inline-block; width: var(--bagarisa-size, 132px); aspect-ratio: 32 / 25; }
+.pixel-bagarisa svg { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.pixel-bagarisa__awake { visibility: hidden; }
+.pixel-bagarisa[data-awake="true"] .pixel-bagarisa__awake { visibility: visible; }
+.pixel-bagarisa[data-awake="true"] .pixel-bagarisa__asleep { visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .pixel-bagarisa { animation: pixel-bagarisa-breathe 1.6s steps(2, jump-none) infinite alternate; }
+  .pixel-bagarisa[data-awake="true"] { animation-duration: .5s; }
+}
+@keyframes pixel-bagarisa-breathe { from { transform: translateY(0); } to { transform: translateY(-2px); } }

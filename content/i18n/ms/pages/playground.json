@@ -7,6 +7,10 @@
   "en": "Base: {flora}",
   "t": "Tapak: {flora}"
  },
+ "01350c6c2d89": {
+  "en": "Guess the picture: which book and chapter it's from, or which character, race, beast, animal or plant it shows. A Bagarisa keeps the score and gives you one freebie per game.",
+  "t": "Teka gambar: dari buku dan bab mana, atau watak, kaum, binatang buas, haiwan atau tumbuhan apa yang ditunjukkan. Seekor Bagarisa mencatat markah dan memberi satu bantuan setiap permainan."
+ },
  "016c526a1d2a": {
   "en": "Rounds won: you {you}, {opp} {them}",
   "t": "Pusingan dimenangi: anda {you}, {opp} {them}"
@@ -19,6 +23,42 @@
   "en": "Flying",
   "t": "Terbang"
  },
+ "043b80b82d71": {
+  "en": "Snort! I'm a Bagarisa. Guess the picture, and press me once if you need a freebie.",
+  "t": "Dengus! Saya Bagarisa. Teka gambar ini, dan tekan saya sekali jika perlukan bantuan."
+ },
+ "04ac87a32c0e": {
+  "en": "What in the World Is That?",
+  "t": "Apa Bendanya Ini?"
+ },
+ "04e735193102": {
+  "en": "Ask the Bagarisa for a freebie (one per game)",
+  "t": "Minta bantuan daripada Bagarisa (sekali setiap permainan)"
+ },
+ "05c3417afc31": {
+  "en": "Snort! Two of those were never it.",
+  "t": "Dengus! Dua daripadanya memang bukan."
+ },
+ "06af0a4deb4c": {
+  "en": "Readable",
+  "t": "Boleh dibaca"
+ },
+ "06f276e74283": {
+  "en": "Out of This World Trivia",
+  "t": "Kuiz Dunia Lain"
+ },
+ "06fff4636514": {
+  "en": "Which race is this?",
+  "t": "Kaum apakah ini?"
+ },
+ "0789761e4ede": {
+  "en": "Not quite: it’s {answer}.",
+  "t": "Hampir: itu {answer}."
+ },
+ "081c30f49640": {
+  "en": "Circles {n}",
+  "t": "Bulatan {n}"
+ },
  "08271419319f": {
   "en": "Shield",
   "t": "Perisai"
@@ -26,6 +66,10 @@
  "0a27a3b002bc": {
   "en": "Round {n}",
   "t": "Pusingan {n}"
+ },
+ "0badd524767c": {
+  "en": "Best {n} / {total}",
+  "t": "Terbaik {n} / {total}"
  },
  "0bf9322efcf3": {
   "en": "Final score: {you} {youScore}, {rival} {rivalScore}. {verdict}",
@@ -43,6 +87,10 @@
   "en": "monster",
   "t": "raksasa"
  },
+ "0e9921bd616e": {
+  "en": "Not bad at all.",
+  "t": "Boleh tahan."
+ },
  "11b7f08bcb49": {
   "en": "{player} snipes the {colour} territory ({points}).",
   "t": "{player} tembak wilayah {colour} ({points})."
@@ -50,6 +98,26 @@
  "19e17a057b61": {
   "en": "Your turn: press Throw (or Space) when the aim is where you want it.",
   "t": "Giliran anda: tekan Baling! (atau Space) apabila sasaran berada di tempat yang anda mahu."
+ },
+ "1ac239fc6c11": {
+  "en": "Which book and chapter is this from?",
+  "t": "Dari buku dan bab mana ini?"
+ },
+ "1bada976d1b0": {
+  "en": "Delete my saves",
+  "t": "Padam simpanan saya"
+ },
+ "1d360d82bc9a": {
+  "en": "Your game saves were deleted.",
+  "t": "Simpanan permainan anda telah dipadam."
+ },
+ "20540c18615c": {
+  "en": "Delete every game's saved scores and progress in this browser? Your settings stay.",
+  "t": "Padam markah dan kemajuan semua permainan yang disimpan dalam pelayar ini? Tetapan anda kekal."
+ },
+ "20b2a58277ea": {
+  "en": "Ten questions about the series, from everything public on this website: the world, its people, its creatures and the novel. Each answer links to the page that has it.",
+  "t": "Sepuluh soalan tentang siri ini, daripada semua yang awam di laman web ini: dunianya, penduduknya, makhluknya dan novelnya. Setiap jawapan dipautkan ke halaman yang menyebutnya."
  },
  "20f062e88b88": {
   "en": "−{n} to the strongest opposing statue in its lane",
@@ -62,6 +130,10 @@
  "2222ccdea406": {
   "en": "+{n} at height {h} or more",
   "t": "+{n} pada ketinggian {h} atau lebih"
+ },
+ "2260ce493064": {
+  "en": "Digits",
+  "t": "Angka"
  },
  "227af057c460": {
   "en": "never weaker than its carving",
@@ -91,13 +163,37 @@
   "en": "ignores lower ground",
   "t": "mengabaikan tanah yang lebih rendah"
  },
+ "28665ad96cb1": {
+  "en": "Finaies scribe!",
+  "t": "Jurutulis Finaies!"
+ },
  "28a2784f6046": {
   "en": "You found the nari stone in {name}!",
   "t": "Anda menemui batu nari dalam {name}!"
  },
+ "2af9d498f852": {
+  "en": "Expand all",
+  "t": "Buka semua"
+ },
+ "2cc42c6ef156": {
+  "en": "Next question",
+  "t": "Soalan seterusnya"
+ },
+ "2da48b950c82": {
+  "en": "A pixel-art Bagarisa",
+  "t": "Bagarisa seni piksel"
+ },
  "2f157d7130ab": {
   "en": "Choose a statue for your nari stone first.",
   "t": "Pilih patung untuk batu nari anda dahulu."
+ },
+ "2f38169a712e": {
+  "en": "Trace",
+  "t": "Ikut panduan"
+ },
+ "2f593d95b71e": {
+  "en": "Next picture",
+  "t": "Gambar seterusnya"
  },
  "3199ea056253": {
   "en": "animal",
@@ -107,6 +203,14 @@
   "en": "Your battalion",
   "t": "Batalion anda"
  },
+ "32aac6c6331f": {
+  "en": "Clean hand",
+  "t": "Tulisan kemas"
+ },
+ "355fd43d6b15": {
+  "en": "I'd guess, but my tusks are better at roasting than reading.",
+  "t": "Saya nak teka, tapi taring saya lebih pandai memanggang daripada membaca."
+ },
  "38d4249ff036": {
   "en": "⏱ {seconds}s · darts: {you} {youLeft}, {rival} {rivalLeft}",
   "t": "⏱ {seconds}s · dart: {you} {youLeft}, {rival} {rivalLeft}"
@@ -114,6 +218,14 @@
  "39db64b96126": {
   "en": "{opp} wins the match.",
   "t": "{opp} memenangi perlawanan."
+ },
+ "39fc72124884": {
+  "en": "Undo",
+  "t": "Buat asal"
+ },
+ "3a5e6dcf1a7e": {
+  "en": "Question {n} of {total}",
+  "t": "Soalan {n} daripada {total}"
  },
  "3d254c73066e": {
   "en": "None left.",
@@ -123,6 +235,10 @@
   "en": "No base",
   "t": "Tiada tapak"
  },
+ "3ff6c5cba4e4": {
+  "en": "Time to open the Gallery!",
+  "t": "Masa untuk membuka Galeri!"
+ },
  "40e405b6605c": {
   "en": "I haven’t heard of that, but yeah, I prefer targeting the yellow ones, as those are worth more if you snipe all territories.",
   "t": "Aku tak pernah dengar pula, tapi ha, aku lebih suka sasarkan yang kuning, sebab yang tu lagi tinggi nilainya kalau kau tembak semua wilayah."
@@ -131,6 +247,10 @@
   "en": "You win round {n}.",
   "t": "Anda memenangi pusingan {n}."
  },
+ "421ace2ed5a5": {
+  "en": "Time for some World Lore reading!",
+  "t": "Masa untuk membaca Lore Dunia!"
+ },
  "42766efba402": {
   "en": "Middle ring",
   "t": "Gelang tengah"
@@ -138,6 +258,10 @@
  "42ae6cb3cd8f": {
   "en": "Time! The room starts to move too much…",
   "t": "Masa! Bilik mula bergerak terlalu banyak…"
+ },
+ "43c12fb51115": {
+  "en": "From memory",
+  "t": "Dari ingatan"
  },
  "449177d90198": {
   "en": "its power stays hidden until the lanes are counted",
@@ -151,9 +275,25 @@
   "en": "Battlefield: {region}",
   "t": "Medan perang: {region}"
  },
+ "47bba53e2da0": {
+  "en": "By rule, the circles come after the character is finished.",
+  "t": "Mengikut peraturan, bulatan dilukis selepas aksara siap."
+ },
+ "47f53f079a30": {
+  "en": "You got {score} out of {total}.",
+  "t": "Anda betul {score} daripada {total}."
+ },
+ "489f4877244a": {
+  "en": "Score",
+  "t": "Markah"
+ },
  "4a4331759c36": {
   "en": "<a href=\"/lore/pastimes/#minari\">Minari</a>, the carved-statue game played in Sanbi Castle's game room: a working prototype, against Nina, Aurora or Neferteri.",
   "t": "<a href=\"/lore/pastimes/#minari\">Minari</a>, permainan patung ukir yang dimainkan di bilik permainan Sanbi Castle: prototaip yang berfungsi, menentang Nina, Aurora atau Neferteri."
+ },
+ "4beb28549bd9": {
+  "en": "That one's a head-scratcher. Good thing I have tusks.",
+  "t": "Yang ini memeningkan. Nasib baik saya ada taring."
  },
  "4c660686dc07": {
   "en": "His first dart clings, then falls. The second lands on a green territory near the centre.",
@@ -162,6 +302,10 @@
  "4c9a82ce72ca": {
   "en": "blue",
   "t": "biru"
+ },
+ "4caa24b07941": {
+  "en": "Snort. Take your time.",
+  "t": "Dengus. Ambil masa anda."
  },
  "4d2751b25828": {
   "en": "Kinda? Was the board always this big and colored? I thought it was rounded too— OH YEAH! The center is worth more, right?",
@@ -187,6 +331,14 @@
   "en": "no stone inside.",
   "t": "tiada batu di dalamnya."
  },
+ "5414ef32c370": {
+  "en": "Keep going. My tusks are warming up.",
+  "t": "Teruskan. Taring saya sedang panas."
+ },
+ "5488037902a3": {
+  "en": "Freebie: 1 left",
+  "t": "Bantuan: tinggal 1"
+ },
  "5719e9acd479": {
   "en": "The table has <strong>5 lanes</strong>. Each lane has a square on your side and one on theirs, with a terrain and a height. A statue on its home terrain gets <strong>+2</strong>; standing higher than the square across gives <strong>+1 per level</strong>, lower gives the same as a minus.",
   "t": "Meja ada <strong>5 lorong</strong>. Setiap lorong ada satu petak di sebelah anda dan satu di sebelah mereka, dengan rupa bumi dan ketinggian. Patung di rupa bumi kampung halamannya mendapat <strong>+2</strong>; berdiri lebih tinggi daripada petak bertentangan memberi <strong>+1 setiap tahap</strong>, lebih rendah memberi jumlah yang sama sebagai tolak."
@@ -195,9 +347,17 @@
   "en": "Play again",
   "t": "Main lagi"
  },
+ "59575f9cc841": {
+  "en": "Who is this?",
+  "t": "Siapakah ini?"
+ },
  "595f9c0beff7": {
   "en": "{name} is eliminated: {result}",
   "t": "{name} tersingkir: {result}"
+ },
+ "597c8a1dd4f7": {
+  "en": "Start on the left: Vraki is written left to right.",
+  "t": "Mula dari kiri: Vraki ditulis dari kiri ke kanan."
  },
  "5ad1c0fc4343": {
   "en": "{who} passed.",
@@ -215,13 +375,33 @@
   "en": "Lane {n}: tied, {a} to {b}.",
   "t": "Lorong {n}: seri, {a} lawan {b}."
  },
+ "688bd64ff7be": {
+  "en": "Draw the character on the grid first.",
+  "t": "Tulis aksara di atas grid dahulu."
+ },
  "69b0b68def54": {
   "en": "SEE? It’s all about mindset! You know what, Harry? You’re cool! So why not play a bit of territory snipping to celebrate?",
   "t": "NAMPAK? Semuanya pasal minda! Kau tahu, Harry? Kau best! Jadi apa kata kita main tembak wilayah sikit untuk meraikan?"
  },
+ "69ce638bb9be": {
+  "en": "Picture {n}",
+  "t": "Gambar {n}"
+ },
  "6cd280647632": {
   "en": "{name}, {kind}, power {power}, home: {terrains}{traits}",
   "t": "{name}, {kind}, kuasa {power}, kampung halaman: {terrains}{traits}"
+ },
+ "6e7d95f75bfe": {
+  "en": "Hmm. I've seen that one in the woods. Or was it on a menu?",
+  "t": "Hmm. Pernah nampak di hutan. Atau dalam menu?"
+ },
+ "719ea396ad92": {
+  "en": "Clear",
+  "t": "Kosongkan"
+ },
+ "738056da909b": {
+  "en": "Marks",
+  "t": "Tanda"
  },
  "7468786df7e7": {
   "en": "Your flora bases",
@@ -230,6 +410,10 @@
  "76262d314611": {
   "en": "Territory Snipping: turn your phone sideways",
   "t": "Territory Snipping: pusingkan telefon anda ke sisi"
+ },
+ "76857bb6b9d3": {
+  "en": "Perfect score! A true scholar of the four kingdoms.",
+  "t": "Markah penuh! Sarjana sejati empat kerajaan."
  },
  "78981b123f83": {
   "en": "When both sides have passed, each lane goes to the side with more power there. The losing side's statues in that lane are <strong>eliminated</strong>, and you see whether the nari stone was inside.",
@@ -243,9 +427,29 @@
   "en": "{n} pt",
   "t": "{n} mata"
  },
+ "7b073960fe9b": {
+  "en": "Shaky",
+  "t": "Menggeletar"
+ },
+ "7c22e74fbcd1": {
+  "en": "Which beast is this?",
+  "t": "Binatang buas apakah ini?"
+ },
+ "7e8a17494c13": {
+  "en": "Writing area: draw {what} with your finger, a pen or the mouse",
+  "t": "Ruang menulis: tulis {what} dengan jari, pen atau tetikus"
+ },
  "7e99995a1667": {
   "en": "Choose your opponent",
   "t": "Pilih lawan anda"
+ },
+ "82d4f0ac32e3": {
+  "en": "Stay closer to the guide: the red ring shows where it drifted.",
+  "t": "Rapat lagi dengan panduan: gelang merah menunjukkan di mana ia lari."
+ },
+ "82f80f9c7fed": {
+  "en": "Lower case",
+  "t": "Huruf kecil"
  },
  "85a1ecacad2c": {
   "en": "That’s the spirit! … You played this before, right?",
@@ -255,6 +459,14 @@
   "en": "hides your nari stone",
   "t": "menyembunyikan batu nari anda"
  },
+ "867dfafa43c9": {
+  "en": "Upper case letters need their circles, on the right dots.",
+  "t": "Huruf besar perlukan bulatannya, pada titik yang betul."
+ },
+ "87db1bfd6993": {
+  "en": "Psst… press me if you're stuck. Once.",
+  "t": "Psst… tekan saya kalau tersekat. Sekali."
+ },
  "8845064f5b91": {
   "en": "+{n} to a {kind}",
   "t": "+{n} kepada {kind}"
@@ -263,6 +475,10 @@
   "en": "Choose the statue that hides your nari stone.",
   "t": "Pilih patung yang menyembunyikan batu nari anda."
  },
+ "8b60dec779bd": {
+  "en": "See my score",
+  "t": "Lihat markah saya"
+ },
  "8bf12a38bad0": {
   "en": "Throw!",
   "t": "Baling!"
@@ -270,6 +486,18 @@
  "8c8d4feff7de": {
   "en": "Your nari stone is inside {name}.",
   "t": "Batu nari anda di dalam {name}."
+ },
+ "8d2fcba6cb84": {
+  "en": "Open one to play. Scores and progress are saved in this browser only, and the address keeps track of which games are open, so you can share a link with the same ones open.",
+  "t": "Buka satu untuk bermain. Markah dan kemajuan disimpan dalam pelayar ini sahaja, dan alamat mengingati permainan yang terbuka, jadi anda boleh kongsi pautan dengan permainan yang sama terbuka."
+ },
+ "8db9958d3183": {
+  "en": "Snort! Ten questions, one freebie. Press me when you need it.",
+  "t": "Dengus! Sepuluh soalan, satu bantuan. Tekan saya bila perlu."
+ },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "Latihan Menulis Vraki"
  },
  "905cb326c779": {
   "en": "You",
@@ -287,6 +515,10 @@
   "en": "That square is full.",
   "t": "Petak itu sudah penuh."
  },
+ "943951a13f44": {
+  "en": "Perfect score! You know this world inside out.",
+  "t": "Markah penuh! Anda kenal dunia ini luar dan dalam."
+ },
  "94e6a3ea4d1f": {
   "en": "Turn your phone sideways to play.",
   "t": "Pusingkan telefon anda ke sisi untuk bermain."
@@ -299,6 +531,10 @@
   "en": "yellow",
   "t": "kuning"
  },
+ "973ffc8fb2ce": {
+  "en": "Impressive. You've done your reading.",
+  "t": "Hebat. Anda memang rajin membaca."
+ },
  "98dc61652f7c": {
   "en": "{opp} is choosing…",
   "t": "{opp} sedang memilih…"
@@ -306,6 +542,10 @@
  "992fb4c6838e": {
   "en": "{you} wins, somehow!",
   "t": "{you} menang, entah bagaimana!"
+ },
+ "9a372745e1d3": {
+  "en": "{n} / 100",
+  "t": "{n} / 100"
  },
  "9bdcbc1f38da": {
   "en": "You’re coolio too!",
@@ -315,6 +555,14 @@
   "en": "Snow",
   "t": "Salji"
  },
+ "9e3dce25d3b3": {
+  "en": "Best {n} pts · won {w}",
+  "t": "Terbaik {n} mata · menang {w}"
+ },
+ "a5d04c7be8ad": {
+  "en": "Picture {n} of {total}",
+  "t": "Gambar {n} daripada {total}"
+ },
  "a691267c5647": {
   "en": "{rival} wins.",
   "t": "{rival} menang."
@@ -322,6 +570,22 @@
  "a75be8f0bded": {
   "en": "Cancelled! Both darts on the {colour} territory are out.",
   "t": "Batal! Kedua-dua dart di wilayah {colour} terkeluar."
+ },
+ "a7b93d2128e8": {
+  "en": "Mode",
+  "t": "Mod"
+ },
+ "a7ea49b1ea92": {
+  "en": "Shape {n}",
+  "t": "Bentuk {n}"
+ },
+ "a82df7fa419d": {
+  "en": "Freebie used",
+  "t": "Bantuan digunakan"
+ },
+ "a93b5aa0e8e7": {
+  "en": "Practise",
+  "t": "Berlatih"
  },
  "a93e8afda9a1": {
   "en": "Before the match, hide your <strong>nari stone</strong> inside one of your statues. Your opponent hides theirs too.",
@@ -331,6 +595,18 @@
   "en": "home: {terrains}",
   "t": "kampung halaman: {terrains}"
  },
+ "ad01daf7b325": {
+  "en": "Which animal is this?",
+  "t": "Haiwan apakah ini?"
+ },
+ "ad086cf55b83": {
+  "en": "Read more",
+  "t": "Baca lagi"
+ },
+ "adc9674fd6f1": {
+  "en": "Lower case has no circles.",
+  "t": "Huruf kecil tiada bulatan."
+ },
  "af503a976364": {
   "en": "a random {min} to +{max}",
   "t": "rawak {min} hingga +{max}"
@@ -339,6 +615,10 @@
   "en": "purple",
   "t": "ungu"
  },
+ "b283e57c7019": {
+  "en": "An illustration from #HusbandOutWorld: what is it?",
+  "t": "Ilustrasi daripada #HusbandOutWorld: apakah ini?"
+ },
  "b2b52c2fc7c2": {
   "en": "Snipe all territories? That’s—different—I think. Can—can you explain?",
   "t": "Tembak semua wilayah? Itu—lain—rasanya. Bo—boleh awak terangkan?"
@@ -346,6 +626,10 @@
  "b31d36c1c500": {
   "en": "Challenging",
   "t": "Mencabar"
+ },
+ "b5e1c3936c83": {
+  "en": "Won {w} · lost {l}",
+  "t": "Menang {w} · kalah {l}"
  },
  "b8c8d91c4ad6": {
   "en": "Yellow centre",
@@ -383,6 +667,10 @@
   "en": "Just a hunk—that was me warming up! Now try to throw on a green section or anywhere else.",
   "t": "Kejap je—tadi tu aku memanaskan badan! Sekarang cuba baling kat bahagian hijau atau mana-mana tempat lain."
  },
+ "c2f49e2d8b27": {
+  "en": "Draw the circle on the right dot.",
+  "t": "Lukis bulatan pada titik yang betul."
+ },
  "c30902149f0e": {
   "en": "{opp}'s side",
   "t": "Sebelah {opp}"
@@ -391,6 +679,10 @@
   "en": "{name}, power {power}",
   "t": "{name}, kuasa {power}"
  },
+ "c6f39687c3f0": {
+  "en": "Upper case",
+  "t": "Huruf besar"
+ },
  "c7abd16eb68f": {
   "en": "Brotha—you suck at this—Harry?",
   "t": "Brader—kau memang teruk main ni—Harry?"
@@ -398,6 +690,10 @@
  "c852360f55c1": {
   "en": "—Yea? So I play next?",
   "t": "—Ha? Jadi saya main lepas ni?"
+ },
+ "c8cbc572c0a3": {
+  "en": "Bagarisa scratch",
+  "t": "Cakaran Bagarisa"
  },
  "c91b25d0e00d": {
   "en": "−{n} to every opposing statue in its lane",
@@ -415,6 +711,10 @@
   "en": "Final: {you} {youScore} · {rival} {rivalScore} · {verdict}",
   "t": "Akhir: {you} {youScore} · {rival} {rivalScore} · {verdict}"
  },
+ "cc843565f9d3": {
+  "en": "Write <a href=\"/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "Tulis <a href=\"/lore/language/#alphabet\">Vraki</a> dengan tangan dan dapatkan penilaian. Setiap huruf ialah satu garisan berterusan, dari kiri ke kanan melalui titiknya mengikut urutan, dan huruf besar diberi bulatan selepas aksara itu siap. Ikut panduan, atau cuba dari ingatan."
+ },
  "ce31bd9a119b": {
   "en": "Nari stone",
   "t": "Batu nari"
@@ -422,6 +722,14 @@
  "ce3c494a5e85": {
   "en": "Aiight!",
   "t": "Okeylah!"
+ },
+ "cecbfe48d6b2": {
+  "en": "Right! It’s {answer}.",
+  "t": "Betul! Itu {answer}."
+ },
+ "cf84d0119bf9": {
+  "en": "Best: {n}",
+  "t": "Terbaik: {n}"
  },
  "d0bb566c5184": {
   "en": "The match is a draw.",
@@ -443,6 +751,10 @@
   "en": "Your dart flies low and lodges in the wall below the board.",
   "t": "Dart anda terbang rendah dan tertancap di dinding di bawah papan."
  },
+ "d26d55c7f815": {
+  "en": "Words",
+  "t": "Perkataan"
+ },
  "d2c984ccb77d": {
   "en": "Each side has <strong>10 carved statues</strong> (Races, Fauna and Beasts) and <strong>4 flora bases</strong>. The creature a statue shows is its power.",
   "t": "Setiap pihak ada <strong>10 patung ukir</strong> (Bangsa, Fauna dan Makhluk Buas) dan <strong>4 tapak flora</strong>. Makhluk yang ditunjukkan sebuah patung ialah kuasanya."
@@ -463,9 +775,17 @@
   "en": "Pass",
   "t": "Lepas"
  },
+ "d9dd83fa8696": {
+  "en": "Follow the dots in order, the way the line runs.",
+  "t": "Lalui titik mengikut urutan, seperti arah garisan."
+ },
  "ddc8e3b2c330": {
   "en": "Your turn: choose a statue, then a square on your side.",
   "t": "Giliran anda: pilih patung, kemudian satu petak di sebelah anda."
+ },
+ "ded0a5ddec17": {
+  "en": "Show me",
+  "t": "Tunjukkan"
  },
  "dfe153f0c577": {
   "en": "{who} placed {name} on a {flora} base, on {terrain} (power {power}).",
@@ -479,6 +799,10 @@
   "en": "{who} wins round {n}.",
   "t": "{who} memenangi pusingan {n}."
  },
+ "e670c07caeed": {
+  "en": "I only know where the tasty roots grow. You're on your own.",
+  "t": "Saya cuma tahu di mana akar yang sedap tumbuh. Yang lain, anda sendiri."
+ },
  "e818d1b014a8": {
   "en": "Lane {n}",
   "t": "Lorong {n}"
@@ -486,6 +810,10 @@
  "e8e05bdea850": {
   "en": "Cloak",
   "t": "Jubah"
+ },
+ "e9505cde068e": {
+  "en": "You've clearly done your reading.",
+  "t": "Jelas anda rajin membaca."
  },
  "e99283406209": {
   "en": "Play the round of <a href=\"/lore/pastimes/#territory-snipping\">Territory Snipping</a> from Vol 2, as Harry, against Hiromi.",
@@ -498,6 +826,14 @@
  "ea71ac574d84": {
   "en": "Win more lanes to win the round. First to <strong>2 rounds</strong> wins, but finding the other side's nari stone wins at once.",
   "t": "Menangi lebih banyak lorong untuk memenangi pusingan. Yang pertama mencapai <strong>2 pusingan</strong> menang, tetapi menemui batu nari pihak lawan menang serta-merta."
+ },
+ "ec5fa319d807": {
+  "en": "Order {n}",
+  "t": "Urutan {n}"
+ },
+ "ec898362fe95": {
+  "en": "Collapse all",
+  "t": "Tutup semua"
  },
  "ee61b8c6ee53": {
   "en": "Your statues",
@@ -515,9 +851,17 @@
   "en": "Painting your statues is just for looks.",
   "t": "Mengecat patung anda hanya untuk hiasan."
  },
+ "f1084bbad3ee": {
+  "en": "One line {n}",
+  "t": "Satu garisan {n}"
+ },
  "f1b44b944d26": {
   "en": "{who} placed {name} on {terrain} (power {power}).",
   "t": "{who} meletakkan {name} di {terrain} (kuasa {power})."
+ },
+ "f1ced004a51b": {
+  "en": "{n} characters mastered",
+  "t": "{n} aksara dikuasai"
  },
  "f290164d1315": {
   "en": "Outer ring",
@@ -535,6 +879,10 @@
   "en": "Nina",
   "t": "Nina"
  },
+ "f4a5825ca76b": {
+  "en": "Nicely done.",
+  "t": "Bagus."
+ },
  "f4c2739717c4": {
   "en": "{terrain}, height {h}",
   "t": "{terrain}, ketinggian {h}"
@@ -546,6 +894,14 @@
  "f6db3f96e9e3": {
   "en": "Desert",
   "t": "Gurun"
+ },
+ "f747322eeea8": {
+  "en": "Not bad for a traveller.",
+  "t": "Boleh tahan untuk seorang pengembara."
+ },
+ "f7485e974968": {
+  "en": "Keep the pen down: each letter is one continuous line.",
+  "t": "Jangan angkat pen: setiap huruf ialah satu garisan berterusan."
  },
  "fa27d1b6d725": {
   "en": "+1 when outnumbered in its lane",
@@ -559,6 +915,14 @@
   "en": "Lane {n}: you win, {a} to {b}.",
   "t": "Lorong {n}: anda menang, {a} lawan {b}."
  },
+ "fcc1e4ad7386": {
+  "en": "Perfect. Now try it from memory.",
+  "t": "Sempurna. Sekarang cuba dari ingatan."
+ },
+ "fe4e96185a10": {
+  "en": "Which plant is this?",
+  "t": "Tumbuhan apakah ini?"
+ },
  "fe4f28f307a2": {
   "en": "Round {n} is a draw.",
   "t": "Pusingan {n} seri."
@@ -570,5 +934,9 @@
  "feddfb10fb8d": {
   "en": "We all play at the same time. GO!",
   "t": "Kita semua main serentak. MULA!"
+ },
+ "ff407ea1af74": {
+  "en": "Smells like a tricky one.",
+  "t": "Baunya macam soalan susah."
  }
 }

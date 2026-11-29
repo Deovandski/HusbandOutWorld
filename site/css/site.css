@@ -424,3 +424,9 @@ html body.page-terminal { --bg: #000; --bg2: #0b0f0b; --card: #0b0f0b; --line: #
 /* the loading screen (#149) in the site's colours: the page's background, a bubble that stands out on it */
 .pixel-loader { --loader-bg: var(--bg); --loader-bubble: #f4f4f4; --loader-ink: #111; }
 html[data-theme="light"] .pixel-loader { --loader-bubble: var(--ink); --loader-ink: var(--bg); }
+/* the Playground's games (#151) in the site's colours, so the light theme reads too */
+.quiz-card { --quiz-text: var(--ink); --quiz-muted: var(--ink2); --quiz-card: var(--card); }
+.fasttab { --fasttab-line: var(--line); --fasttab-muted: var(--ink2); }
+.stroke-practice { --stroke-bg: #0f1720; }
+.stroke-practice__pick, .stroke-practice__pick option, .stroke-practice__pick optgroup { background: var(--bg); color: var(--ink); }
+.playground-deleted { color: var(--green); font-weight: 700; }
