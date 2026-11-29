@@ -76,6 +76,8 @@ h3 { font-size: 1.22em; }
 }
 .brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; color: var(--ink); font-weight: 700; letter-spacing: .01em; }
 .brand-mark { width: 30px; height: 30px; flex: none; }
+/* The logo is the emblem alone; "Home" is the menu's first link (#161), so on phones the menu button always has room
+   for its label (it used to be squeezed down to the ▾ under the search button between 431px and 520px). */
 /* the main menu is the reusable nav menu (site/css/nav-menu.css, #155), themed here */
 .mainnav { --nav-text: var(--ink); --nav-muted: var(--ink2); --nav-current: var(--bg2); --nav-hover: var(--bg2);
            --nav-accent: var(--accent); --nav-on-accent: var(--bg); --nav-surface: var(--card); --nav-line: var(--line); }
@@ -136,15 +138,12 @@ html[data-mode="public"] main.toc-bts-only .content { margin: 0 auto; }
   .toc { position: static; max-height: none; border: 1px solid var(--line); border-radius: var(--radius); padding: .6rem; margin-bottom: 1.5rem; }
   .toc ul { columns: 2; }
 }
-/* the logo's text gives way before the menu does */
-@media (max-width: 1100px) { .brand-text { display: none; } }
 /* Tablets and phones: two compact rows. Logo and controls (search, Public / Behind The Scenes,
    settings) on top; the menu below on one line that scrolls sideways. */
 @media (max-width: 980px) {
   .topbar { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "brand controls" "nav nav";
             gap: .35rem .5rem; padding: .45rem .7rem .3rem; }
   .brand { grid-area: brand; }
-  .brand-text { display: inline; }
   .controls { grid-area: controls; margin-left: 0; justify-self: end; gap: .4rem; }
   .mainnav { grid-area: nav; margin: 0 -.7rem; }
   .mainnav .navmenu__row { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 0 .4rem; }
@@ -170,9 +169,6 @@ html[data-mode="public"] main.toc-bts-only .content { margin: 0 auto; }
   .mode-banner { font-size: 12px; padding: .25rem .7rem; }
   h1 { font-size: 1.7em; }
 }
-@media (max-width: 430px) {
-  .brand-text { display: none; }
-}
 /* small phones: a few pixels more for the menu button's label (it ends in "…" if it still doesn't fit) */
 @media (max-width: 420px) {
   .topbar { column-gap: .3rem; padding-inline: .5rem; }
@@ -182,6 +178,14 @@ html[data-mode="public"] main.toc-bts-only .content { margin: 0 auto; }
   .mode-switch { padding: .25rem .35rem; gap: .25rem; }
   .mode-switch .knob { width: 28px; }
   html[data-mode="bts"] .mode-switch .knob::after { transform: translateX(10px); }
+}
+/* 360px phones: about 10px more so the menu button shows "Home" whole (#161); the buttons keep their size */
+@media (max-width: 400px) {
+  .brand-mark { width: 26px; height: 26px; }
+  .topbar { column-gap: .25rem; }
+  .mode-switch { gap: .2rem; padding-inline: .3rem; }
+  .mode-switch .knob { width: 24px; }
+  html[data-mode="bts"] .mode-switch .knob::after { transform: translateX(6px); }
 }
 
 /* page heads, with the Vraki script as a decorative overline */
@@ -418,6 +422,10 @@ html[dir="rtl"] .hero .support-note { text-align: right; }
 html[dir="rtl"] .layer.bts:not(.entry):not(h2):not(li):not(ul):not(.topic-card):not(.mode-banner):not(.toc) { border-left: 0; border-right: 3px solid var(--red); border-radius: var(--radius) 0 0 var(--radius); }
 html[dir="rtl"] .mode-switch .knob::after { left: auto; right: 2px; }
 html[dir="rtl"][data-mode="bts"] .mode-switch .knob::after { transform: translateX(-16px); }
+/* the knob is narrower on phones, so the dot travels less (same steps as the left-to-right rules above) */
+@media (max-width: 620px) { html[dir="rtl"][data-mode="bts"] .mode-switch .knob::after { transform: translateX(-12px); } }
+@media (max-width: 420px) { html[dir="rtl"][data-mode="bts"] .mode-switch .knob::after { transform: translateX(-10px); } }
+@media (max-width: 400px) { html[dir="rtl"][data-mode="bts"] .mode-switch .knob::after { transform: translateX(-6px); } }
 html[dir="rtl"] .pager .prev, html[dir="rtl"] .pager .next { direction: rtl; }
 /* abridged Behind The Scenes text (issue #103): the AI-assisted note and the raw notes toggle */
 .abridged-note { font: 13px var(--sans); color: var(--ink2); border-left: 3px solid var(--line); padding: .3rem .7rem; margin: 1.2rem 0 .6rem; }
