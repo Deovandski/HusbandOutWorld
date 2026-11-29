@@ -167,6 +167,10 @@
   "en": "Hand-drawn Vraki q",
   "t": "อักษรวรากีวาดด้วยมือ q"
  },
+ "5b4db7462311": {
+  "en": "Each letter is one continuous line across a dotted grid: it enters on the left at mid-height, runs through its dots in order, and goes on into the next letter without lifting the pen, until the writing moves to the next line. Uppercase letters carry small circle markers, and by rule the circles are always drawn after the character is finished. Try it in <a href=\"/playground/#vraki-writing\">Vraki Writing Practice</a>.",
+  "t": "ตัวอักษรแต่ละตัวคือเส้นต่อเนื่องเส้นเดียวที่ลากผ่านตารางจุด: เริ่มจากด้านซ้ายที่ระดับกึ่งกลาง ผ่านจุดของมันตามลำดับ และลากต่อเข้าสู่ตัวอักษรถัดไปโดยไม่ยกปากกา จนกว่าจะขึ้นบรรทัดใหม่ ตัวพิมพ์ใหญ่มีวงกลมเล็ก ๆ เป็นเครื่องหมาย และตามกฎ วงกลมจะวาดหลังเขียนตัวอักษรเสร็จเสมอ ลองได้ที่<a href=\"/playground/#vraki-writing\">ฝึกเขียนอักษรวรากี</a>"
+ },
  "5c0a814d425d": {
   "en": "Buhraies Interface Language",
   "t": "ภาษาอินเทอร์เฟซบูไรส์"
