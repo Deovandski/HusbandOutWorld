@@ -271,7 +271,8 @@ if (-not $ReportOnly) {
 # ------------------------------------------------------------------------------------------------- 4. report
 Write-Step "4. Mirroring the whole history (about $RepoGB GB: this takes a while)"
 $Mirror = Join-Path $WorkDir 'mirror.git'
-Invoke-Tool git @('clone', '--mirror', $Repo, $Mirror) | Out-Null
+# --no-local: a freshly packed copy even from a folder, as git-filter-repo insists (ignored for a URL).
+Invoke-Tool git @('clone', '--mirror', '--no-local', $Repo, $Mirror) | Out-Null
 $PyArgs = @((Join-Path $Work 'tools/photos_history_rewrite.py'), $Mirror)
 if ($IncludeDeleted) { $PyArgs += '--include-deleted' }
 if ($UseArt) { $PyArgs += '--drop-art-sources' }
