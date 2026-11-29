@@ -1338,7 +1338,7 @@ class Builder:
             anchor = slugify(e['title'])
             layer = 'both' if pub_md and not is_meta else 'bts'
             self.entry_info[(t['slug'], e['title'])] = {'anchor': anchor, 'img': img_src,
-                                                     'fact': first_sentences(pub_md, 220) if layer == 'both' else ''}
+                                                     'fact': first_sentences(re.sub(r'^\s*#[^\n]*\n', '', pub_md), 220) if layer == 'both' else ''}
             if layer == 'bts':
                 hidden_count += 1
             page.toc.append((anchor, e['title'], layer, 'entry'))

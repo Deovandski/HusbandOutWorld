@@ -167,6 +167,10 @@
   "en": "Hand-drawn Vraki q",
   "t": "Lettre vraki q, dessinée à la main"
  },
+ "5b4db7462311": {
+  "en": "Each letter is one continuous line across a dotted grid: it enters on the left at mid-height, runs through its dots in order, and goes on into the next letter without lifting the pen, until the writing moves to the next line. Uppercase letters carry small circle markers, and by rule the circles are always drawn after the character is finished. Try it in <a href=\"/playground/#vraki-writing\">Vraki Writing Practice</a>.",
+  "t": "Chaque lettre est un seul trait continu sur une grille de points : il entre par la gauche à mi-hauteur, passe par ses points dans l'ordre et enchaîne sur la lettre suivante sans lever le stylet, jusqu'à ce que l'écriture passe à la ligne suivante. Les majuscules portent de petits cercles, et la règle veut que les cercles soient toujours tracés une fois le caractère terminé. Essaie-le dans <a href=\"/playground/#vraki-writing\">Entraînement à l'écriture vraki</a>."
+ },
  "5c0a814d425d": {
   "en": "Buhraies Interface Language",
   "t": "Langage de l'interface Buhraies"
