@@ -1,9 +1,14 @@
 /* #HusbandOutWorld website. Palette taken from the Forway city emblem:
    tan mountain, red field, green field, blue sea, pink-purple wheat, the pearl, the silver ring. */
 @font-face { font-family: "Vraki"; src: url("../fonts/vraki.woff2") format("woff2"); font-display: swap; }
-@font-face { font-family: "Schola"; src: url("../fonts/texgyreschola-regular.otf") format("opentype"); font-display: swap; }
-@font-face { font-family: "Schola"; src: url("../fonts/texgyreschola-bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "Schola"; src: url("../fonts/texgyreschola-italic.otf") format("opentype"); font-style: italic; font-display: swap; }
+/* Body font: HOOW Schola, TeX Gyre Schola cut down to the characters the site uses and made WOFF2 by tools/fonts.py (#155).
+   Two parts per style; a browser only downloads the part a page's text needs. Keep these ranges in step with RANGES there. */
+@font-face { font-family: "Schola"; src: url("../fonts/hoow-schola-regular.woff2") format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+014C-014D, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0394, U+2000-206F, U+20AC, U+2122, U+2150-218F, U+2190-21FF, U+2212, U+2248, U+2264-2265; }
+@font-face { font-family: "Schola"; src: url("../fonts/hoow-schola-regular-ext.woff2") format("woff2"); font-display: swap; unicode-range: U+0100-0130, U+0132-014B, U+014E-0151, U+0154-024F, U+0300-036F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF; }
+@font-face { font-family: "Schola"; src: url("../fonts/hoow-schola-bold.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+014C-014D, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0394, U+2000-206F, U+20AC, U+2122, U+2150-218F, U+2190-21FF, U+2212, U+2248, U+2264-2265; }
+@font-face { font-family: "Schola"; src: url("../fonts/hoow-schola-bold-ext.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0100-0130, U+0132-014B, U+014E-0151, U+0154-024F, U+0300-036F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF; }
+@font-face { font-family: "Schola"; src: url("../fonts/hoow-schola-italic.woff2") format("woff2"); font-style: italic; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+014C-014D, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0394, U+2000-206F, U+20AC, U+2122, U+2150-218F, U+2190-21FF, U+2212, U+2248, U+2264-2265; }
+@font-face { font-family: "Schola"; src: url("../fonts/hoow-schola-italic-ext.woff2") format("woff2"); font-style: italic; font-display: swap; unicode-range: U+0100-0130, U+0132-014B, U+014E-0151, U+0154-024F, U+0300-036F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF; }
 
 :root {
   --fs: 18px;
@@ -71,9 +76,9 @@ h3 { font-size: 1.22em; }
 }
 .brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; color: var(--ink); font-weight: 700; letter-spacing: .01em; }
 .brand-mark { width: 30px; height: 30px; flex: none; }
-.mainnav { display: flex; gap: .2rem; flex-wrap: wrap; }
-.mainnav a { color: var(--ink2); text-decoration: none; padding: .35rem .6rem; border-radius: 8px; }
-.mainnav a:hover, .mainnav a[aria-current="page"] { color: var(--ink); background: var(--bg2); }
+/* the main menu is the reusable nav menu (site/css/nav-menu.css, #155), themed here */
+.mainnav { --nav-text: var(--ink); --nav-muted: var(--ink2); --nav-current: var(--bg2); --nav-hover: var(--bg2);
+           --nav-accent: var(--accent); --nav-on-accent: var(--bg); --nav-surface: var(--card); --nav-line: var(--line); }
 .controls { margin-left: auto; display: flex; align-items: center; gap: .6rem; }
 .searchbox input { width: 9.5rem; padding: .4rem .7rem; border-radius: 999px; border: 1px solid var(--line); background: var(--bg2); color: var(--ink); font: inherit; }
 .settings-btn { display: inline-grid; place-items: center; padding: 0; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1px solid var(--line); background: var(--bg2); color: var(--ink); cursor: pointer; }
@@ -122,7 +127,7 @@ html[data-mode="public"] main.toc-bts-only .content { margin: 0 auto; }
 .search-link { display: none; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1px solid var(--line); background: var(--bg2); color: var(--ink); align-items: center; justify-content: center; }
 @media (max-width: 1360px) {
   .topbar { gap: .6rem; }
-  .mainnav a { padding: .35rem .45rem; }
+  .mainnav .navmenu__row a { padding: .35rem .45rem; }
   .searchbox { display: none; }
   .search-link { display: inline-flex; }
 }
@@ -141,9 +146,19 @@ html[data-mode="public"] main.toc-bts-only .content { margin: 0 auto; }
   .brand { grid-area: brand; }
   .brand-text { display: inline; }
   .controls { grid-area: controls; margin-left: 0; justify-self: end; gap: .4rem; }
-  .mainnav { grid-area: nav; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -.7rem; padding: 0 .4rem; }
-  .mainnav::-webkit-scrollbar { display: none; }
-  .mainnav a { white-space: nowrap; padding: .3rem .55rem; font-size: 14px; }
+  .mainnav { grid-area: nav; margin: 0 -.7rem; }
+  .mainnav .navmenu__row { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 0 .4rem; }
+  .mainnav .navmenu__row::-webkit-scrollbar { display: none; }
+  .mainnav .navmenu__row a { padding: .3rem .55rem; font-size: 14px; }
+}
+/* Phones: one row. The menu is one button between the logo and the controls, with a drop-down (#155). */
+@media (max-width: 640px) {
+  .topbar { grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "brand nav controls"; column-gap: .4rem; padding: .45rem .6rem; }
+  .mainnav { margin: 0; justify-self: start; max-width: 100%; --nav-size: 14px; }
+  .mainnav summary { padding-inline: .6rem; }
+  .controls { gap: .3rem; }
+  /* the switch's long label takes two lines, so the menu button has room for the page's name */
+  .mode-switch .mode-bts { white-space: normal; max-width: 5.6em; line-height: 1.1; text-align: start; }
 }
 @media (max-width: 620px) {
   .mode-switch { padding: .25rem .45rem; gap: .3rem; }
@@ -157,6 +172,16 @@ html[data-mode="public"] main.toc-bts-only .content { margin: 0 auto; }
 }
 @media (max-width: 430px) {
   .brand-text { display: none; }
+}
+/* small phones: a few pixels more for the menu button's label (it ends in "…" if it still doesn't fit) */
+@media (max-width: 420px) {
+  .topbar { column-gap: .3rem; padding-inline: .5rem; }
+  .controls { gap: .25rem; }
+  .mainnav { --nav-size: 13px; }
+  .mainnav summary { padding-inline: .5rem; gap: .25rem; }
+  .mode-switch { padding: .25rem .35rem; gap: .25rem; }
+  .mode-switch .knob { width: 28px; }
+  html[data-mode="bts"] .mode-switch .knob::after { transform: translateX(10px); }
 }
 
 /* page heads, with the Vraki script as a decorative overline */

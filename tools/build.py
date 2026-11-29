@@ -2166,7 +2166,6 @@ class Builder:
 
     # ---- output
     def write(self):
-        nav = nav_html()
         # translations (tools/i18n.py): every page is also written once per language, from content/i18n/<lang>/
         langs = [(l['code'], i18n.load_meta(l['code']), i18n.load_store(l['code'])) for l in i18n.languages(CFG)]
         inv = {'pages': {}}
@@ -2178,7 +2177,7 @@ class Builder:
             else:
                 path = os.path.join(self.out, p.url.lstrip('/'), 'index.html')
             os.makedirs(os.path.dirname(path), exist_ok=True)
-            en = page_html(p, nav)
+            en = page_html(p)
             if p.url.endswith('.html') or not langs:
                 open(path, 'w', encoding='utf-8').write(with_base(en))
             else:
@@ -2235,8 +2234,8 @@ class Builder:
         # static assets
         for sub in ('css', 'js', 'fonts'):
             src = os.path.join(SITE_SRC, sub)
-            if os.path.isdir(src):
-                shutil.copytree(src, os.path.join(self.out, sub), dirs_exist_ok=True)
+            if os.path.isdir(src):  # site/fonts/source holds the fonts' originals, which the site never loads (tools/fonts.py)
+                shutil.copytree(src, os.path.join(self.out, sub), dirs_exist_ok=True, ignore=shutil.ignore_patterns('source'))
         os.makedirs(os.path.join(self.out, 'fonts'), exist_ok=True)
         shutil.copyfile(os.path.join(BTS, 'Logo and Font', 'VrakiHusbandOutWorldSeries-Rg.woff2'), os.path.join(self.out, 'fonts', 'vraki.woff2'))
         lic = os.path.join(BTS, 'Logo and Font', 'LICENSE.md')
@@ -2388,8 +2387,29 @@ def bts_gate(why):
 
 NAV = [('Novel', '/novel/'), ('Webcomic', '/webcomic/'), ('World Lore', '/lore/'), ('Gallery', '/gallery/'), ('Glossary', '/glossary/'), ('Blog', '/blog/')]
 
-def nav_html():
-    return ''.join(f'<a href="{u}">{t}</a>' for t, u in NAV)
+def nav_menu_html(items, current_url, label='Main', menu='Menu', cls=''):
+    """Reusable component: the site's main menu (script site/js/nav-menu.js, styles site/css/nav-menu.css), #155.
+    A row of links on wide screens; at 640px and narrower one button with the current page's name and a ▾ that drops
+    down every link. The drop-down is a <details>, so it works without JavaScript. Ported from Deovandski/Deovandski
+    (NavMenu.astro), the header standard of Deovandski-repo-template#23; same class names as vraki-windows' copy.
+
+      nav_menu_html([('Novel', '/novel/'), ('Blog', '/blog/')], '/blog/2014-05-01/')
+
+    items:       [(label, href)]. The link whose href starts the page's URL is the current page (aria-current="page",
+                 and its label is the phone button's text).
+    current_url: the page's own URL, without the base path or language folder (Page.url).
+    label:       the menu's name for screen readers. menu: the button's text when no link is current (the home page).
+    Every word is in this markup, so the translations cover it."""
+    here = next(((t, u) for t, u in items if u != '/' and current_url.startswith(u)), None) or \
+        next(((t, u) for t, u in items if u == current_url), None)
+    def links():
+        return ''.join(f'<li><a href="{u}"{' aria-current="page"' if here and u == here[1] else ''}>{esc(t)}</a></li>' for t, u in items)
+    return (f'<nav class="navmenu{" " + cls if cls else ""}" aria-label="{esc(label)}" data-navmenu>'
+            f'<ul class="navmenu__row">{links()}</ul>'
+            '<details class="navmenu__drop"><summary>'
+            f'<span class="navmenu__here">{esc(here[0] if here else menu)}</span>'
+            '<span class="navmenu__caret" aria-hidden="true">▾</span></summary>'
+            f'<ul class="navmenu__list">{links()}</ul></details></nav>')
 
 def lang_options():
     """The Language choices, each written in its own language (never translated)."""
@@ -2401,7 +2421,7 @@ def lang_options():
 
 LOADER_HTML = ''  # set in main() from "loader" in content/site.json (#149)
 
-def page_html(p, nav):
+def page_html(p):
     title = p.title if p.url == '/' else f'{p.title} · {CFG["short_title"]}'
     toc = ''
     if p.toc:
@@ -2443,6 +2463,7 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
 <link rel="stylesheet" href="{asset('/css/site.css')}">
 <link rel="stylesheet" href="{asset('/css/photo-viewer.css')}">
 <link rel="stylesheet" href="{asset('/css/install-app.css')}">
+<link rel="stylesheet" href="{asset('/css/nav-menu.css')}">
 {f'<link rel="stylesheet" href="{asset("/css/pixel-loader.css")}">' if CFG.get('loader') else ''}
 {''.join(f'<link rel="stylesheet" href="{asset(c)}">' for c in getattr(p, 'extra_css', []) + (['/css/video.css'] if 'class="hv-video"' in p.html else []))}
 {jsonld}
@@ -2452,7 +2473,7 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar keep-latin">
   <a class="brand" href="/"><img class="brand-mark" src="/media/forway-emblem.png" alt="" width="30" height="30"><span class="brand-text" translate="no">#HusbandOutWorld</span></a>
-  <nav class="mainnav">{nav}</nav>
+  {nav_menu_html(NAV, p.url, cls="mainnav")}
   <div class="controls">
     <form class="searchbox" action="/search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the site"></form>
     <a class="search-link" href="/search/" aria-label="Search the site"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
@@ -2502,6 +2523,7 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
 <script src="{asset('/js/app.js')}" defer></script>
 <script src="{asset('/js/photo-viewer.js')}" defer></script>
 <script src="{asset('/js/install-app.js')}" defer></script>
+<script src="{asset('/js/nav-menu.js')}" defer></script>
 {''.join(f'<script src="{asset(j)}" defer></script>' for j in getattr(p, 'extra_js', []))}
 </body>
 </html>

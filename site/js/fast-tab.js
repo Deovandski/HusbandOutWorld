@@ -2,7 +2,8 @@
 // A full-width header with the title in bold on the left, short "summary fields" on the right (shown while it's
 // collapsed, like F&O) and a chevron that flips when it opens. A thin divider separates each FastTab from the next.
 // Built on <details>/<summary>, so it opens with a click, a tap, Enter or Space, screen readers hear collapsed or
-// expanded, and it works without JavaScript. Hidden content is display:none, so a game inside pauses while closed.
+// expanded, and it works without JavaScript. Hidden content is display:none; that alone doesn't stop a script's timers,
+// so a game with a loop pauses itself while it can't be seen (iso-darts.js watches with an IntersectionObserver, #155).
 // Ported from Deovandski/Deovandski (src/components/reusable/FastTab.astro and the Playground's share code, #316)
 // for #151.
 //
