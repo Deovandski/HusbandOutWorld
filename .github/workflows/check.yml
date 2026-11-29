@@ -14,21 +14,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      # The build never reads the art programs' source files (.xcf, .clip, .tif: about
-      # 2.3 GB of the repo), so the runner doesn't download them. They stay in the repo.
       - uses: actions/checkout@v7
-        with:
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /*
-            !*.xcf
-            !*.clip
-            !*.tif
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: pip install -r tools/requirements.txt
+      # Art programs' source files are never committed: they live on Deo's home server (#156).
+      - name: No art source files
+        run: python tools/art_sources.py check-repo
+      # Photos in Legacy/ keep no location, and nothing there is over 2400px (#156). Warnings only, never blocking.
+      - name: Photos keep no location
+        run: python tools/strip_gps.py --check || echo "::warning::Some photos in Legacy/ still carry a location (GPS). Run python tools/strip_gps.py (#156)."
+      - name: No oversized pictures
+        run: python tools/photos_resize.py --check > /dev/null || echo "::warning::Some pictures in Legacy/ are over 2400px. Run python tools/photos_resize.py --check to list them (#156)."
       - run: python tools/build.py --out _site --no-images
       # how much is translated, per language (information only; never fails the check)
       - run: python tools/i18n.py status || true
