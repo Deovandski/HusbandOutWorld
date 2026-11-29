@@ -232,8 +232,34 @@ def translate_page(page_html_en, url, code, meta, store, base_url):
             f'<div class="i18n-banner" role="note">{meta["banner"]} '
             f'<a href="{url}" class="i18n-en" data-lang-switch="en" hreflang="en" lang="en" translate="no">{html.escape(meta.get("english", "English"))}</a></div>')
         top.addnext(banner)
+    if meta.get('dir') == 'rtl':
+        isolate_hashtags(body)
     out = LH.tostring(doc, encoding='unicode', method='html', doctype='<!doctype html>')
     return out, coverage
+
+
+HASHTAG = '#HusbandOutWorld'
+LRI, PDI = '\u2066', '\u2069'   # LEFT-TO-RIGHT ISOLATE, POP DIRECTIONAL ISOLATE: invisible, change no HTML
+NO_ISOLATE = {'script', 'style', 'textarea', 'template', 'noscript'}
+
+
+def isolate_hashtags(body):
+    """#153: in a right-to-left page the browser's bidi rules push the '#' of #HusbandOutWorld to the far end
+    ("HusbandOutWorld#"). Wrap every #HusbandOutWorld in the page's text (never URLs or attributes) in a
+    left-to-right isolate, after the translations are applied, so translated and still-English text are both covered
+    and no stored translation changes."""
+    def fix(t):
+        if not t or HASHTAG not in t:
+            return t
+        return re.sub(re.escape(LRI) + '?' + re.escape(HASHTAG) + re.escape(PDI) + '?', LRI + HASHTAG + PDI, t)
+    for el in body.iter():
+        if not isinstance(el.tag, str):
+            continue
+        if any(a.tag in NO_ISOLATE for a in el.iterancestors()):
+            continue
+        if el.tag not in NO_ISOLATE:
+            el.text = fix(el.text)
+        el.tail = fix(el.tail)    # the tail is the parent's text, outside this element
 
 
 def head_extras(html_text, url, code_cov, base_url, this_code=None):
