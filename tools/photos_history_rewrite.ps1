@@ -22,7 +22,7 @@
   A log of the run is kept in the work folder (run.log).
 
 .PARAMETER ArtBackup
-  A folder on (or mapped to) the home server for the art source files, for example \\DARKWATCH\share\HusbandOutWorld-art
+  A folder on (or mapped to) the home server for the art source files, for example \\homeserver\share\HusbandOutWorld-art
   or Z:\HusbandOutWorld-art. Copies already there are kept when their SHA-256 matches.
 
 .PARAMETER ArtBackupHistory
