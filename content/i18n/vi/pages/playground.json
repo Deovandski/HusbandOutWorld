@@ -7,6 +7,10 @@
   "en": "Base: {flora}",
   "t": "Bệ: {flora}"
  },
+ "01350c6c2d89": {
+  "en": "Guess the picture: which book and chapter it's from, or which character, race, beast, animal or plant it shows. A Bagarisa keeps the score and gives you one freebie per game.",
+  "t": "Đoán hình: hình thuộc quyển nào, chương nào, hoặc là nhân vật, chủng tộc, quái thú, động vật hay thực vật nào. Một con Bagarisa giữ điểm và cho bạn một lần gợi ý mỗi ván."
+ },
  "016c526a1d2a": {
   "en": "Rounds won: you {you}, {opp} {them}",
   "t": "Số vòng thắng: bạn {you}, {opp} {them}"
@@ -19,6 +23,42 @@
   "en": "Flying",
   "t": "Bay"
  },
+ "043b80b82d71": {
+  "en": "Snort! I'm a Bagarisa. Guess the picture, and press me once if you need a freebie.",
+  "t": "Khịt! Tôi là Bagarisa. Đoán hình đi, cần gợi ý thì bấm tôi một lần."
+ },
+ "04ac87a32c0e": {
+  "en": "What in the World Is That?",
+  "t": "Cái gì thế nhỉ?"
+ },
+ "04e735193102": {
+  "en": "Ask the Bagarisa for a freebie (one per game)",
+  "t": "Nhờ Bagarisa gợi ý (mỗi ván một lần)"
+ },
+ "05c3417afc31": {
+  "en": "Snort! Two of those were never it.",
+  "t": "Khịt! Hai cái đó chắc chắn không phải."
+ },
+ "06af0a4deb4c": {
+  "en": "Readable",
+  "t": "Đọc được"
+ },
+ "06f276e74283": {
+  "en": "Out of This World Trivia",
+  "t": "Đố vui dị giới"
+ },
+ "06fff4636514": {
+  "en": "Which race is this?",
+  "t": "Đây là chủng tộc nào?"
+ },
+ "0789761e4ede": {
+  "en": "Not quite: it’s {answer}.",
+  "t": "Chưa đúng: đó là {answer}."
+ },
+ "081c30f49640": {
+  "en": "Circles {n}",
+  "t": "Vòng tròn {n}"
+ },
  "08271419319f": {
   "en": "Shield",
   "t": "Khiên"
@@ -26,6 +66,10 @@
  "0a27a3b002bc": {
   "en": "Round {n}",
   "t": "Vòng {n}"
+ },
+ "0badd524767c": {
+  "en": "Best {n} / {total}",
+  "t": "Cao nhất {n} / {total}"
  },
  "0bf9322efcf3": {
   "en": "Final score: {you} {youScore}, {rival} {rivalScore}. {verdict}",
@@ -43,6 +87,10 @@
   "en": "monster",
   "t": "quái vật"
  },
+ "0e9921bd616e": {
+  "en": "Not bad at all.",
+  "t": "Không tệ chút nào."
+ },
  "11b7f08bcb49": {
   "en": "{player} snipes the {colour} territory ({points}).",
   "t": "{player} cướp lãnh thổ {colour} ({points})."
@@ -50,6 +98,26 @@
  "19e17a057b61": {
   "en": "Your turn: press Throw (or Space) when the aim is where you want it.",
   "t": "Lượt của bạn: nhấn Ném! (hoặc Space) khi tâm ngắm ở đúng chỗ bạn muốn."
+ },
+ "1ac239fc6c11": {
+  "en": "Which book and chapter is this from?",
+  "t": "Đây là từ quyển nào, chương nào?"
+ },
+ "1bada976d1b0": {
+  "en": "Delete my saves",
+  "t": "Xóa dữ liệu lưu của tôi"
+ },
+ "1d360d82bc9a": {
+  "en": "Your game saves were deleted.",
+  "t": "Đã xóa dữ liệu lưu trò chơi của bạn."
+ },
+ "20540c18615c": {
+  "en": "Delete every game's saved scores and progress in this browser? Your settings stay.",
+  "t": "Xóa điểm và tiến độ đã lưu của mọi trò chơi trong trình duyệt này? Cài đặt của bạn vẫn giữ nguyên."
+ },
+ "20b2a58277ea": {
+  "en": "Ten questions about the series, from everything public on this website: the world, its people, its creatures and the novel. Each answer links to the page that has it.",
+  "t": "Mười câu hỏi về bộ truyện, lấy từ mọi thứ công khai trên trang web này: thế giới, con người, sinh vật và tiểu thuyết. Mỗi đáp án dẫn đến trang có nói về nó."
  },
  "20f062e88b88": {
   "en": "−{n} to the strongest opposing statue in its lane",
@@ -62,6 +130,10 @@
  "2222ccdea406": {
   "en": "+{n} at height {h} or more",
   "t": "+{n} ở độ cao {h} trở lên"
+ },
+ "2260ce493064": {
+  "en": "Digits",
+  "t": "Chữ số"
  },
  "227af057c460": {
   "en": "never weaker than its carving",
@@ -91,13 +163,37 @@
   "en": "ignores lower ground",
   "t": "bỏ qua địa thế thấp hơn"
  },
+ "28665ad96cb1": {
+  "en": "Finaies scribe!",
+  "t": "Thư lại Finaies!"
+ },
  "28a2784f6046": {
   "en": "You found the nari stone in {name}!",
   "t": "Bạn đã tìm thấy viên đá nari trong {name}!"
  },
+ "2af9d498f852": {
+  "en": "Expand all",
+  "t": "Mở tất cả"
+ },
+ "2cc42c6ef156": {
+  "en": "Next question",
+  "t": "Câu tiếp theo"
+ },
+ "2da48b950c82": {
+  "en": "A pixel-art Bagarisa",
+  "t": "Một con Bagarisa kiểu pixel"
+ },
  "2f157d7130ab": {
   "en": "Choose a statue for your nari stone first.",
   "t": "Hãy chọn một bức tượng cho viên đá nari của bạn trước."
+ },
+ "2f38169a712e": {
+  "en": "Trace",
+  "t": "Tô theo mẫu"
+ },
+ "2f593d95b71e": {
+  "en": "Next picture",
+  "t": "Hình tiếp theo"
  },
  "3199ea056253": {
   "en": "animal",
@@ -107,6 +203,14 @@
   "en": "Your battalion",
   "t": "Đội quân của bạn"
  },
+ "32aac6c6331f": {
+  "en": "Clean hand",
+  "t": "Chữ sạch đẹp"
+ },
+ "355fd43d6b15": {
+  "en": "I'd guess, but my tusks are better at roasting than reading.",
+  "t": "Tôi cũng muốn đoán, nhưng nanh tôi giỏi nướng hơn giỏi đọc."
+ },
  "38d4249ff036": {
   "en": "⏱ {seconds}s · darts: {you} {youLeft}, {rival} {rivalLeft}",
   "t": "⏱ {seconds}s · phi tiêu: {you} {youLeft}, {rival} {rivalLeft}"
@@ -114,6 +218,14 @@
  "39db64b96126": {
   "en": "{opp} wins the match.",
   "t": "{opp} thắng trận đấu."
+ },
+ "39fc72124884": {
+  "en": "Undo",
+  "t": "Hoàn tác"
+ },
+ "3a5e6dcf1a7e": {
+  "en": "Question {n} of {total}",
+  "t": "Câu {n} / {total}"
  },
  "3d254c73066e": {
   "en": "None left.",
@@ -123,6 +235,10 @@
   "en": "No base",
   "t": "Không có bệ"
  },
+ "3ff6c5cba4e4": {
+  "en": "Time to open the Gallery!",
+  "t": "Đến lúc mở Thư viện ảnh rồi!"
+ },
  "40e405b6605c": {
   "en": "I haven’t heard of that, but yeah, I prefer targeting the yellow ones, as those are worth more if you snipe all territories.",
   "t": "Chưa nghe bao giờ, nhưng ừ, tôi thích nhắm vào mấy ô màu vàng hơn, vì chúng được nhiều điểm hơn nếu cậu cướp hết lãnh thổ."
@@ -131,6 +247,10 @@
   "en": "You win round {n}.",
   "t": "Bạn thắng vòng {n}."
  },
+ "421ace2ed5a5": {
+  "en": "Time for some World Lore reading!",
+  "t": "Đến lúc đọc Thế giới quan rồi!"
+ },
  "42766efba402": {
   "en": "Middle ring",
   "t": "Vòng giữa"
@@ -138,6 +258,10 @@
  "42ae6cb3cd8f": {
   "en": "Time! The room starts to move too much…",
   "t": "Hết giờ! Căn phòng bắt đầu chuyển động quá nhiều…"
+ },
+ "43c12fb51115": {
+  "en": "From memory",
+  "t": "Theo trí nhớ"
  },
  "449177d90198": {
   "en": "its power stays hidden until the lanes are counted",
@@ -151,9 +275,25 @@
   "en": "Battlefield: {region}",
   "t": "Chiến trường: {region}"
  },
+ "47bba53e2da0": {
+  "en": "By rule, the circles come after the character is finished.",
+  "t": "Theo quy tắc, vòng tròn được vẽ sau khi viết xong ký tự."
+ },
+ "47f53f079a30": {
+  "en": "You got {score} out of {total}.",
+  "t": "Bạn đúng {score} trên {total} câu."
+ },
+ "489f4877244a": {
+  "en": "Score",
+  "t": "Điểm"
+ },
  "4a4331759c36": {
   "en": "<a href=\"/lore/pastimes/#minari\">Minari</a>, the carved-statue game played in Sanbi Castle's game room: a working prototype, against Nina, Aurora or Neferteri.",
   "t": "<a href=\"/lore/pastimes/#minari\">Minari</a>, trò chơi tượng chạm khắc được chơi trong phòng trò chơi của Lâu đài Sanbi: một bản mẫu chơi được, đấu với Nina, Aurora hoặc Neferteri."
+ },
+ "4beb28549bd9": {
+  "en": "That one's a head-scratcher. Good thing I have tusks.",
+  "t": "Câu này đúng là gãi đầu. May mà tôi có nanh."
  },
  "4c660686dc07": {
   "en": "His first dart clings, then falls. The second lands on a green territory near the centre.",
@@ -162,6 +302,10 @@
  "4c9a82ce72ca": {
   "en": "blue",
   "t": "xanh dương"
+ },
+ "4caa24b07941": {
+  "en": "Snort. Take your time.",
+  "t": "Khịt. Cứ từ từ."
  },
  "4d2751b25828": {
   "en": "Kinda? Was the board always this big and colored? I thought it was rounded too— OH YEAH! The center is worth more, right?",
@@ -187,6 +331,14 @@
   "en": "no stone inside.",
   "t": "không có viên đá bên trong."
  },
+ "5414ef32c370": {
+  "en": "Keep going. My tusks are warming up.",
+  "t": "Cố lên. Nanh tôi đang nóng lên rồi."
+ },
+ "5488037902a3": {
+  "en": "Freebie: 1 left",
+  "t": "Gợi ý: còn 1"
+ },
  "5719e9acd479": {
   "en": "The table has <strong>5 lanes</strong>. Each lane has a square on your side and one on theirs, with a terrain and a height. A statue on its home terrain gets <strong>+2</strong>; standing higher than the square across gives <strong>+1 per level</strong>, lower gives the same as a minus.",
   "t": "Bàn có <strong>5 làn</strong>. Mỗi làn có một ô bên phía bạn và một ô bên phía họ, với một loại địa hình và một độ cao. Một bức tượng trên địa hình nhà của nó được <strong>+2</strong>; đứng cao hơn ô đối diện được <strong>+1 cho mỗi bậc</strong>, thấp hơn thì bị trừ tương ứng."
@@ -195,9 +347,17 @@
   "en": "Play again",
   "t": "Chơi lại"
  },
+ "59575f9cc841": {
+  "en": "Who is this?",
+  "t": "Đây là ai?"
+ },
  "595f9c0beff7": {
   "en": "{name} is eliminated: {result}",
   "t": "{name} bị loại: {result}"
+ },
+ "597c8a1dd4f7": {
+  "en": "Start on the left: Vraki is written left to right.",
+  "t": "Bắt đầu từ bên trái: Vraki viết từ trái sang phải."
  },
  "5ad1c0fc4343": {
   "en": "{who} passed.",
@@ -215,13 +375,33 @@
   "en": "Lane {n}: tied, {a} to {b}.",
   "t": "Làn {n}: hòa, {a} với {b}."
  },
+ "688bd64ff7be": {
+  "en": "Draw the character on the grid first.",
+  "t": "Hãy viết ký tự lên lưới trước."
+ },
  "69b0b68def54": {
   "en": "SEE? It’s all about mindset! You know what, Harry? You’re cool! So why not play a bit of territory snipping to celebrate?",
   "t": "THẤY CHƯA? Tất cả là ở tư duy! Cậu biết không, Harry? Cậu ngầu lắm! Vậy sao không chơi một ván cướp lãnh thổ để ăn mừng?"
  },
+ "69ce638bb9be": {
+  "en": "Picture {n}",
+  "t": "Hình {n}"
+ },
  "6cd280647632": {
   "en": "{name}, {kind}, power {power}, home: {terrains}{traits}",
   "t": "{name}, {kind}, sức mạnh {power}, địa hình nhà: {terrains}{traits}"
+ },
+ "6e7d95f75bfe": {
+  "en": "Hmm. I've seen that one in the woods. Or was it on a menu?",
+  "t": "Hừm. Từng thấy nó trong rừng. Hay là trên thực đơn nhỉ?"
+ },
+ "719ea396ad92": {
+  "en": "Clear",
+  "t": "Xóa"
+ },
+ "738056da909b": {
+  "en": "Marks",
+  "t": "Dấu"
  },
  "7468786df7e7": {
   "en": "Your flora bases",
@@ -230,6 +410,10 @@
  "76262d314611": {
   "en": "Territory Snipping: turn your phone sideways",
   "t": "Territory Snipping: xoay ngang điện thoại"
+ },
+ "76857bb6b9d3": {
+  "en": "Perfect score! A true scholar of the four kingdoms.",
+  "t": "Điểm tuyệt đối! Một học giả thực thụ của bốn vương quốc."
  },
  "78981b123f83": {
   "en": "When both sides have passed, each lane goes to the side with more power there. The losing side's statues in that lane are <strong>eliminated</strong>, and you see whether the nari stone was inside.",
@@ -243,9 +427,29 @@
   "en": "{n} pt",
   "t": "{n} điểm"
  },
+ "7b073960fe9b": {
+  "en": "Shaky",
+  "t": "Run run"
+ },
+ "7c22e74fbcd1": {
+  "en": "Which beast is this?",
+  "t": "Đây là quái thú nào?"
+ },
+ "7e8a17494c13": {
+  "en": "Writing area: draw {what} with your finger, a pen or the mouse",
+  "t": "Vùng viết: viết {what} bằng ngón tay, bút hoặc chuột"
+ },
  "7e99995a1667": {
   "en": "Choose your opponent",
   "t": "Chọn đối thủ"
+ },
+ "82d4f0ac32e3": {
+  "en": "Stay closer to the guide: the red ring shows where it drifted.",
+  "t": "Bám sát mẫu hơn: vòng đỏ cho thấy chỗ bị lệch."
+ },
+ "82f80f9c7fed": {
+  "en": "Lower case",
+  "t": "Chữ thường"
  },
  "85a1ecacad2c": {
   "en": "That’s the spirit! … You played this before, right?",
@@ -255,6 +459,14 @@
   "en": "hides your nari stone",
   "t": "giấu viên đá nari của bạn"
  },
+ "867dfafa43c9": {
+  "en": "Upper case letters need their circles, on the right dots.",
+  "t": "Chữ hoa cần vòng tròn ở đúng chấm."
+ },
+ "87db1bfd6993": {
+  "en": "Psst… press me if you're stuck. Once.",
+  "t": "Suỵt… bí thì bấm tôi. Một lần thôi."
+ },
  "8845064f5b91": {
   "en": "+{n} to a {kind}",
   "t": "+{n} cho một {kind}"
@@ -263,6 +475,10 @@
   "en": "Choose the statue that hides your nari stone.",
   "t": "Chọn bức tượng giấu viên đá nari của bạn."
  },
+ "8b60dec779bd": {
+  "en": "See my score",
+  "t": "Xem điểm của tôi"
+ },
  "8bf12a38bad0": {
   "en": "Throw!",
   "t": "Ném!"
@@ -270,6 +486,18 @@
  "8c8d4feff7de": {
   "en": "Your nari stone is inside {name}.",
   "t": "Viên đá nari của bạn nằm trong {name}."
+ },
+ "8d2fcba6cb84": {
+  "en": "Open one to play. Scores and progress are saved in this browser only, and the address keeps track of which games are open, so you can share a link with the same ones open.",
+  "t": "Mở một trò để chơi. Điểm và tiến độ chỉ được lưu trong trình duyệt này, và địa chỉ trang nhớ những trò đang mở, nên bạn có thể chia sẻ đường dẫn mở sẵn đúng những trò đó."
+ },
+ "8db9958d3183": {
+  "en": "Snort! Ten questions, one freebie. Press me when you need it.",
+  "t": "Khịt! Mười câu hỏi, một lần gợi ý. Cần thì bấm vào tôi."
+ },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "Luyện viết chữ Vraki"
  },
  "905cb326c779": {
   "en": "You",
@@ -287,6 +515,10 @@
   "en": "That square is full.",
   "t": "Ô đó đã đầy."
  },
+ "943951a13f44": {
+  "en": "Perfect score! You know this world inside out.",
+  "t": "Điểm tuyệt đối! Bạn thuộc thế giới này như lòng bàn tay."
+ },
  "94e6a3ea4d1f": {
   "en": "Turn your phone sideways to play.",
   "t": "Xoay ngang điện thoại để chơi."
@@ -299,6 +531,10 @@
   "en": "yellow",
   "t": "vàng"
  },
+ "973ffc8fb2ce": {
+  "en": "Impressive. You've done your reading.",
+  "t": "Ấn tượng. Bạn đọc kỹ thật."
+ },
  "98dc61652f7c": {
   "en": "{opp} is choosing…",
   "t": "{opp} đang chọn…"
@@ -306,6 +542,10 @@
  "992fb4c6838e": {
   "en": "{you} wins, somehow!",
   "t": "{you} thắng, kiểu gì đó!"
+ },
+ "9a372745e1d3": {
+  "en": "{n} / 100",
+  "t": "{n} / 100"
  },
  "9bdcbc1f38da": {
   "en": "You’re coolio too!",
@@ -315,6 +555,14 @@
   "en": "Snow",
   "t": "Tuyết"
  },
+ "9e3dce25d3b3": {
+  "en": "Best {n} pts · won {w}",
+  "t": "Cao nhất {n} điểm · thắng {w}"
+ },
+ "a5d04c7be8ad": {
+  "en": "Picture {n} of {total}",
+  "t": "Hình {n} / {total}"
+ },
  "a691267c5647": {
   "en": "{rival} wins.",
   "t": "{rival} thắng."
@@ -322,6 +570,22 @@
  "a75be8f0bded": {
   "en": "Cancelled! Both darts on the {colour} territory are out.",
   "t": "Hủy! Cả hai phi tiêu trên lãnh thổ {colour} đều ra ngoài."
+ },
+ "a7b93d2128e8": {
+  "en": "Mode",
+  "t": "Chế độ"
+ },
+ "a7ea49b1ea92": {
+  "en": "Shape {n}",
+  "t": "Hình dáng {n}"
+ },
+ "a82df7fa419d": {
+  "en": "Freebie used",
+  "t": "Đã dùng gợi ý"
+ },
+ "a93b5aa0e8e7": {
+  "en": "Practise",
+  "t": "Luyện"
  },
  "a93e8afda9a1": {
   "en": "Before the match, hide your <strong>nari stone</strong> inside one of your statues. Your opponent hides theirs too.",
@@ -331,6 +595,18 @@
   "en": "home: {terrains}",
   "t": "địa hình nhà: {terrains}"
  },
+ "ad01daf7b325": {
+  "en": "Which animal is this?",
+  "t": "Đây là động vật nào?"
+ },
+ "ad086cf55b83": {
+  "en": "Read more",
+  "t": "Đọc thêm"
+ },
+ "adc9674fd6f1": {
+  "en": "Lower case has no circles.",
+  "t": "Chữ thường không có vòng tròn."
+ },
  "af503a976364": {
   "en": "a random {min} to +{max}",
   "t": "ngẫu nhiên từ {min} đến +{max}"
@@ -339,6 +615,10 @@
   "en": "purple",
   "t": "tím"
  },
+ "b283e57c7019": {
+  "en": "An illustration from #HusbandOutWorld: what is it?",
+  "t": "Một hình minh họa từ #HusbandOutWorld: đây là gì?"
+ },
  "b2b52c2fc7c2": {
   "en": "Snipe all territories? That’s—different—I think. Can—can you explain?",
   "t": "Cướp hết lãnh thổ? Cái đó—khác—chắc vậy. Anh—anh giải thích được không?"
@@ -346,6 +626,10 @@
  "b31d36c1c500": {
   "en": "Challenging",
   "t": "Thử thách"
+ },
+ "b5e1c3936c83": {
+  "en": "Won {w} · lost {l}",
+  "t": "Thắng {w} · thua {l}"
  },
  "b8c8d91c4ad6": {
   "en": "Yellow centre",
@@ -383,6 +667,10 @@
   "en": "Just a hunk—that was me warming up! Now try to throw on a green section or anywhere else.",
   "t": "Chỉ một hunk thôi—vừa rồi tôi khởi động! Giờ thử ném vào một ô xanh lá hay bất cứ chỗ nào khác xem."
  },
+ "c2f49e2d8b27": {
+  "en": "Draw the circle on the right dot.",
+  "t": "Vẽ vòng tròn ở đúng chấm."
+ },
  "c30902149f0e": {
   "en": "{opp}'s side",
   "t": "Phía {opp}"
@@ -391,6 +679,10 @@
   "en": "{name}, power {power}",
   "t": "{name}, sức mạnh {power}"
  },
+ "c6f39687c3f0": {
+  "en": "Upper case",
+  "t": "Chữ hoa"
+ },
  "c7abd16eb68f": {
   "en": "Brotha—you suck at this—Harry?",
   "t": "Người anh em—cậu chơi dở tệ—Harry?"
@@ -398,6 +690,10 @@
  "c852360f55c1": {
   "en": "—Yea? So I play next?",
   "t": "—Rồi? Vậy tôi chơi tiếp à?"
+ },
+ "c8cbc572c0a3": {
+  "en": "Bagarisa scratch",
+  "t": "Vết cào Bagarisa"
  },
  "c91b25d0e00d": {
   "en": "−{n} to every opposing statue in its lane",
@@ -415,6 +711,10 @@
   "en": "Final: {you} {youScore} · {rival} {rivalScore} · {verdict}",
   "t": "Cuối: {you} {youScore} · {rival} {rivalScore} · {verdict}"
  },
+ "cc843565f9d3": {
+  "en": "Write <a href=\"/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "Tự tay viết chữ <a href=\"/lore/language/#alphabet\">Vraki</a> và được chấm điểm. Mỗi chữ là một nét liền, đi từ trái sang phải qua các chấm theo thứ tự, và chữ hoa được vẽ vòng tròn sau khi viết xong ký tự. Tô theo mẫu, hoặc thử viết theo trí nhớ."
+ },
  "ce31bd9a119b": {
   "en": "Nari stone",
   "t": "Viên đá nari"
@@ -422,6 +722,14 @@
  "ce3c494a5e85": {
   "en": "Aiight!",
   "t": "Okela!"
+ },
+ "cecbfe48d6b2": {
+  "en": "Right! It’s {answer}.",
+  "t": "Đúng rồi! Đó là {answer}."
+ },
+ "cf84d0119bf9": {
+  "en": "Best: {n}",
+  "t": "Cao nhất: {n}"
  },
  "d0bb566c5184": {
   "en": "The match is a draw.",
@@ -443,6 +751,10 @@
   "en": "Your dart flies low and lodges in the wall below the board.",
   "t": "Phi tiêu của bạn bay thấp và cắm vào tường dưới bảng."
  },
+ "d26d55c7f815": {
+  "en": "Words",
+  "t": "Từ"
+ },
  "d2c984ccb77d": {
   "en": "Each side has <strong>10 carved statues</strong> (Races, Fauna and Beasts) and <strong>4 flora bases</strong>. The creature a statue shows is its power.",
   "t": "Mỗi bên có <strong>10 bức tượng chạm khắc</strong> (Chủng tộc, Động vật và Quái thú) và <strong>4 bệ thực vật</strong>. Sinh vật mà một bức tượng thể hiện chính là sức mạnh của nó."
@@ -463,9 +775,17 @@
   "en": "Pass",
   "t": "Bỏ lượt"
  },
+ "d9dd83fa8696": {
+  "en": "Follow the dots in order, the way the line runs.",
+  "t": "Đi qua các chấm theo thứ tự, theo hướng nét chạy."
+ },
  "ddc8e3b2c330": {
   "en": "Your turn: choose a statue, then a square on your side.",
   "t": "Lượt của bạn: chọn một bức tượng, rồi chọn một ô bên phía bạn."
+ },
+ "ded0a5ddec17": {
+  "en": "Show me",
+  "t": "Chỉ cho tôi"
  },
  "dfe153f0c577": {
   "en": "{who} placed {name} on a {flora} base, on {terrain} (power {power}).",
@@ -479,6 +799,10 @@
   "en": "{who} wins round {n}.",
   "t": "{who} thắng vòng {n}."
  },
+ "e670c07caeed": {
+  "en": "I only know where the tasty roots grow. You're on your own.",
+  "t": "Tôi chỉ biết rễ ngon mọc ở đâu thôi. Phần còn lại là của bạn."
+ },
  "e818d1b014a8": {
   "en": "Lane {n}",
   "t": "Làn {n}"
@@ -486,6 +810,10 @@
  "e8e05bdea850": {
   "en": "Cloak",
   "t": "Áo choàng"
+ },
+ "e9505cde068e": {
+  "en": "You've clearly done your reading.",
+  "t": "Rõ ràng là bạn đọc kỹ."
  },
  "e99283406209": {
   "en": "Play the round of <a href=\"/lore/pastimes/#territory-snipping\">Territory Snipping</a> from Vol 2, as Harry, against Hiromi.",
@@ -498,6 +826,14 @@
  "ea71ac574d84": {
   "en": "Win more lanes to win the round. First to <strong>2 rounds</strong> wins, but finding the other side's nari stone wins at once.",
   "t": "Thắng nhiều làn hơn để thắng vòng. Ai thắng <strong>2 vòng</strong> trước sẽ thắng, nhưng tìm thấy viên đá nari của bên kia là thắng ngay lập tức."
+ },
+ "ec5fa319d807": {
+  "en": "Order {n}",
+  "t": "Thứ tự {n}"
+ },
+ "ec898362fe95": {
+  "en": "Collapse all",
+  "t": "Thu gọn tất cả"
  },
  "ee61b8c6ee53": {
   "en": "Your statues",
@@ -515,9 +851,17 @@
   "en": "Painting your statues is just for looks.",
   "t": "Tô màu tượng chỉ để trang trí."
  },
+ "f1084bbad3ee": {
+  "en": "One line {n}",
+  "t": "Một nét {n}"
+ },
  "f1b44b944d26": {
   "en": "{who} placed {name} on {terrain} (power {power}).",
   "t": "{who} đặt {name} lên {terrain} (sức mạnh {power})."
+ },
+ "f1ced004a51b": {
+  "en": "{n} characters mastered",
+  "t": "Đã thạo {n} ký tự"
  },
  "f290164d1315": {
   "en": "Outer ring",
@@ -535,6 +879,10 @@
   "en": "Nina",
   "t": "Nina"
  },
+ "f4a5825ca76b": {
+  "en": "Nicely done.",
+  "t": "Làm tốt lắm."
+ },
  "f4c2739717c4": {
   "en": "{terrain}, height {h}",
   "t": "{terrain}, độ cao {h}"
@@ -546,6 +894,14 @@
  "f6db3f96e9e3": {
   "en": "Desert",
   "t": "Sa mạc"
+ },
+ "f747322eeea8": {
+  "en": "Not bad for a traveller.",
+  "t": "Không tệ với một lữ khách."
+ },
+ "f7485e974968": {
+  "en": "Keep the pen down: each letter is one continuous line.",
+  "t": "Đừng nhấc bút: mỗi chữ là một nét liền."
  },
  "fa27d1b6d725": {
   "en": "+1 when outnumbered in its lane",
@@ -559,6 +915,14 @@
   "en": "Lane {n}: you win, {a} to {b}.",
   "t": "Làn {n}: bạn thắng, {a} trên {b}."
  },
+ "fcc1e4ad7386": {
+  "en": "Perfect. Now try it from memory.",
+  "t": "Hoàn hảo. Giờ thử viết theo trí nhớ."
+ },
+ "fe4e96185a10": {
+  "en": "Which plant is this?",
+  "t": "Đây là thực vật nào?"
+ },
  "fe4f28f307a2": {
   "en": "Round {n} is a draw.",
   "t": "Vòng {n} hòa."
@@ -570,5 +934,9 @@
  "feddfb10fb8d": {
   "en": "We all play at the same time. GO!",
   "t": "Tất cả chơi cùng lúc. BẮT ĐẦU!"
+ },
+ "ff407ea1af74": {
+  "en": "Smells like a tricky one.",
+  "t": "Nghe mùi là câu khó."
  }
 }

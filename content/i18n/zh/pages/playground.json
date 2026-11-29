@@ -7,6 +7,10 @@
   "en": "Base: {flora}",
   "t": "底座：{flora}"
  },
+ "01350c6c2d89": {
+  "en": "Guess the picture: which book and chapter it's from, or which character, race, beast, animal or plant it shows. A Bagarisa keeps the score and gives you one freebie per game.",
+  "t": "猜猜这张图：它出自哪本书、哪一章，或者画的是哪个人物、种族、怪兽、动物或植物。一只巴加里萨负责记分，每局给你一次提示。"
+ },
  "016c526a1d2a": {
   "en": "Rounds won: you {you}, {opp} {them}",
   "t": "已赢回合：你 {you}，{opp} {them}"
@@ -19,6 +23,42 @@
   "en": "Flying",
   "t": "飞行"
  },
+ "043b80b82d71": {
+  "en": "Snort! I'm a Bagarisa. Guess the picture, and press me once if you need a freebie.",
+  "t": "哼哧！我是巴加里萨。猜猜这张图，需要提示就按我一次。"
+ },
+ "04ac87a32c0e": {
+  "en": "What in the World Is That?",
+  "t": "这到底是什么？"
+ },
+ "04e735193102": {
+  "en": "Ask the Bagarisa for a freebie (one per game)",
+  "t": "向巴加里萨要一次提示（每局一次）"
+ },
+ "05c3417afc31": {
+  "en": "Snort! Two of those were never it.",
+  "t": "哼哧！其中两个绝对不是。"
+ },
+ "06af0a4deb4c": {
+  "en": "Readable",
+  "t": "看得懂"
+ },
+ "06f276e74283": {
+  "en": "Out of This World Trivia",
+  "t": "异世界问答"
+ },
+ "06fff4636514": {
+  "en": "Which race is this?",
+  "t": "这是哪个种族？"
+ },
+ "0789761e4ede": {
+  "en": "Not quite: it’s {answer}.",
+  "t": "差一点：是{answer}。"
+ },
+ "081c30f49640": {
+  "en": "Circles {n}",
+  "t": "圆圈 {n}"
+ },
  "08271419319f": {
   "en": "Shield",
   "t": "护盾"
@@ -26,6 +66,10 @@
  "0a27a3b002bc": {
   "en": "Round {n}",
   "t": "第 {n} 回合"
+ },
+ "0badd524767c": {
+  "en": "Best {n} / {total}",
+  "t": "最佳 {n} / {total}"
  },
  "0bf9322efcf3": {
   "en": "Final score: {you} {youScore}, {rival} {rivalScore}. {verdict}",
@@ -43,6 +87,10 @@
   "en": "monster",
   "t": "怪物"
  },
+ "0e9921bd616e": {
+  "en": "Not bad at all.",
+  "t": "相当不错。"
+ },
  "11b7f08bcb49": {
   "en": "{player} snipes the {colour} territory ({points}).",
   "t": "{player} 狙击了{colour}领地（{points}）。"
@@ -50,6 +98,26 @@
  "19e17a057b61": {
   "en": "Your turn: press Throw (or Space) when the aim is where you want it.",
   "t": "轮到你了：瞄准好后按“扔！”（或空格键）。"
+ },
+ "1ac239fc6c11": {
+  "en": "Which book and chapter is this from?",
+  "t": "这出自哪本书、哪一章？"
+ },
+ "1bada976d1b0": {
+  "en": "Delete my saves",
+  "t": "删除我的存档"
+ },
+ "1d360d82bc9a": {
+  "en": "Your game saves were deleted.",
+  "t": "你的游戏存档已删除。"
+ },
+ "20540c18615c": {
+  "en": "Delete every game's saved scores and progress in this browser? Your settings stay.",
+  "t": "要删除这个浏览器里所有游戏保存的分数和进度吗？你的设置会保留。"
+ },
+ "20b2a58277ea": {
+  "en": "Ten questions about the series, from everything public on this website: the world, its people, its creatures and the novel. Each answer links to the page that has it.",
+  "t": "关于这个系列的十道题，题目来自本网站上所有公开的内容：世界、人物、生物和小说。每个答案都链接到写着它的那一页。"
  },
  "20f062e88b88": {
   "en": "−{n} to the strongest opposing statue in its lane",
@@ -62,6 +130,10 @@
  "2222ccdea406": {
   "en": "+{n} at height {h} or more",
   "t": "高度 {h} 或以上时 +{n}"
+ },
+ "2260ce493064": {
+  "en": "Digits",
+  "t": "数字"
  },
  "227af057c460": {
   "en": "never weaker than its carving",
@@ -91,13 +163,37 @@
   "en": "ignores lower ground",
   "t": "无视较低的地势"
  },
+ "28665ad96cb1": {
+  "en": "Finaies scribe!",
+  "t": "菲奈斯书记官！"
+ },
  "28a2784f6046": {
   "en": "You found the nari stone in {name}!",
   "t": "你在{name}里找到了纳里石！"
  },
+ "2af9d498f852": {
+  "en": "Expand all",
+  "t": "全部展开"
+ },
+ "2cc42c6ef156": {
+  "en": "Next question",
+  "t": "下一题"
+ },
+ "2da48b950c82": {
+  "en": "A pixel-art Bagarisa",
+  "t": "像素风的巴加里萨"
+ },
  "2f157d7130ab": {
   "en": "Choose a statue for your nari stone first.",
   "t": "请先为你的纳里石选一座雕像。"
+ },
+ "2f38169a712e": {
+  "en": "Trace",
+  "t": "描写"
+ },
+ "2f593d95b71e": {
+  "en": "Next picture",
+  "t": "下一张"
  },
  "3199ea056253": {
   "en": "animal",
@@ -107,6 +203,14 @@
   "en": "Your battalion",
   "t": "你的部队"
  },
+ "32aac6c6331f": {
+  "en": "Clean hand",
+  "t": "字迹工整"
+ },
+ "355fd43d6b15": {
+  "en": "I'd guess, but my tusks are better at roasting than reading.",
+  "t": "我倒想猜，可我的獠牙擅长烤东西，不擅长读书。"
+ },
  "38d4249ff036": {
   "en": "⏱ {seconds}s · darts: {you} {youLeft}, {rival} {rivalLeft}",
   "t": "⏱ {seconds}s · 飞镖：{you} {youLeft}，{rival} {rivalLeft}"
@@ -114,6 +218,14 @@
  "39db64b96126": {
   "en": "{opp} wins the match.",
   "t": "{opp} 赢下了这场对局。"
+ },
+ "39fc72124884": {
+  "en": "Undo",
+  "t": "撤销"
+ },
+ "3a5e6dcf1a7e": {
+  "en": "Question {n} of {total}",
+  "t": "第 {n} 题，共 {total} 题"
  },
  "3d254c73066e": {
   "en": "None left.",
@@ -123,6 +235,10 @@
   "en": "No base",
   "t": "无底座"
  },
+ "3ff6c5cba4e4": {
+  "en": "Time to open the Gallery!",
+  "t": "该去逛逛画廊了！"
+ },
  "40e405b6605c": {
   "en": "I haven’t heard of that, but yeah, I prefer targeting the yellow ones, as those are worth more if you snipe all territories.",
   "t": "我没听说过那种玩法，不过是啊，我更喜欢瞄准黄色的那些，因为如果你狙击了所有领地，那些的分更高。"
@@ -131,6 +247,10 @@
   "en": "You win round {n}.",
   "t": "你赢下第 {n} 回合。"
  },
+ "421ace2ed5a5": {
+  "en": "Time for some World Lore reading!",
+  "t": "该去读读世界观了！"
+ },
  "42766efba402": {
   "en": "Middle ring",
   "t": "中环"
@@ -138,6 +258,10 @@
  "42ae6cb3cd8f": {
   "en": "Time! The room starts to move too much…",
   "t": "时间到！房间开始晃得太厉害了…"
+ },
+ "43c12fb51115": {
+  "en": "From memory",
+  "t": "凭记忆"
  },
  "449177d90198": {
   "en": "its power stays hidden until the lanes are counted",
@@ -151,9 +275,25 @@
   "en": "Battlefield: {region}",
   "t": "战场：{region}"
  },
+ "47bba53e2da0": {
+  "en": "By rule, the circles come after the character is finished.",
+  "t": "按规矩，圆圈要在写完字符之后再画。"
+ },
+ "47f53f079a30": {
+  "en": "You got {score} out of {total}.",
+  "t": "你答对了 {total} 题中的 {score} 题。"
+ },
+ "489f4877244a": {
+  "en": "Score",
+  "t": "得分"
+ },
  "4a4331759c36": {
   "en": "<a href=\"/lore/pastimes/#minari\">Minari</a>, the carved-statue game played in Sanbi Castle's game room: a working prototype, against Nina, Aurora or Neferteri.",
   "t": "<a href=\"/lore/pastimes/#minari\">米纳里</a>，在桑比城堡游戏室里玩的雕像棋：一个能玩的原型，对手可选妮娜、奥萝拉或奈菲尔特丽。"
+ },
+ "4beb28549bd9": {
+  "en": "That one's a head-scratcher. Good thing I have tusks.",
+  "t": "这题真让人挠头。还好我有獠牙。"
  },
  "4c660686dc07": {
   "en": "His first dart clings, then falls. The second lands on a green territory near the centre.",
@@ -162,6 +302,10 @@
  "4c9a82ce72ca": {
   "en": "blue",
   "t": "蓝色"
+ },
+ "4caa24b07941": {
+  "en": "Snort. Take your time.",
+  "t": "哼哧。慢慢来。"
  },
  "4d2751b25828": {
   "en": "Kinda? Was the board always this big and colored? I thought it was rounded too— OH YEAH! The center is worth more, right?",
@@ -187,6 +331,14 @@
   "en": "no stone inside.",
   "t": "里面没有纳里石。"
  },
+ "5414ef32c370": {
+  "en": "Keep going. My tusks are warming up.",
+  "t": "继续加油。我的獠牙正在热身。"
+ },
+ "5488037902a3": {
+  "en": "Freebie: 1 left",
+  "t": "提示：剩 1 次"
+ },
  "5719e9acd479": {
   "en": "The table has <strong>5 lanes</strong>. Each lane has a square on your side and one on theirs, with a terrain and a height. A statue on its home terrain gets <strong>+2</strong>; standing higher than the square across gives <strong>+1 per level</strong>, lower gives the same as a minus.",
   "t": "桌上有 <strong>5 路</strong>。每一路在你这边和对方那边各有一个格子，各有地形和高度。雕像站在自己的主场地形上 <strong>+2</strong>；比对面的格子高，<strong>每高一级 +1</strong>，低的话就按同样的数减。"
@@ -195,9 +347,17 @@
   "en": "Play again",
   "t": "再玩一次"
  },
+ "59575f9cc841": {
+  "en": "Who is this?",
+  "t": "这是谁？"
+ },
  "595f9c0beff7": {
   "en": "{name} is eliminated: {result}",
   "t": "{name}被淘汰：{result}"
+ },
+ "597c8a1dd4f7": {
+  "en": "Start on the left: Vraki is written left to right.",
+  "t": "从左边开始：弗拉基文字从左往右写。"
  },
  "5ad1c0fc4343": {
   "en": "{who} passed.",
@@ -215,13 +375,33 @@
   "en": "Lane {n}: tied, {a} to {b}.",
   "t": "第 {n} 路：平局，{a} 比 {b}。"
  },
+ "688bd64ff7be": {
+  "en": "Draw the character on the grid first.",
+  "t": "先在格子上写出这个字符。"
+ },
  "69b0b68def54": {
   "en": "SEE? It’s all about mindset! You know what, Harry? You’re cool! So why not play a bit of territory snipping to celebrate?",
   "t": "看到没？关键在于心态！你知道吗，哈利？你很酷！那为什么不来玩一会儿特里托里斯尼平庆祝一下？"
  },
+ "69ce638bb9be": {
+  "en": "Picture {n}",
+  "t": "图片 {n}"
+ },
  "6cd280647632": {
   "en": "{name}, {kind}, power {power}, home: {terrains}{traits}",
   "t": "{name}，{kind}，力量 {power}，主场：{terrains}{traits}"
+ },
+ "6e7d95f75bfe": {
+  "en": "Hmm. I've seen that one in the woods. Or was it on a menu?",
+  "t": "嗯。我在林子里见过它。还是在菜单上？"
+ },
+ "719ea396ad92": {
+  "en": "Clear",
+  "t": "清除"
+ },
+ "738056da909b": {
+  "en": "Marks",
+  "t": "标点"
  },
  "7468786df7e7": {
   "en": "Your flora bases",
@@ -230,6 +410,10 @@
  "76262d314611": {
   "en": "Territory Snipping: turn your phone sideways",
   "t": "特里托里斯尼平：把手机横过来"
+ },
+ "76857bb6b9d3": {
+  "en": "Perfect score! A true scholar of the four kingdoms.",
+  "t": "满分！四大王国的真正学者。"
  },
  "78981b123f83": {
   "en": "When both sides have passed, each lane goes to the side with more power there. The losing side's statues in that lane are <strong>eliminated</strong>, and you see whether the nari stone was inside.",
@@ -243,9 +427,29 @@
   "en": "{n} pt",
   "t": "{n} 分"
  },
+ "7b073960fe9b": {
+  "en": "Shaky",
+  "t": "有点抖"
+ },
+ "7c22e74fbcd1": {
+  "en": "Which beast is this?",
+  "t": "这是哪种怪兽？"
+ },
+ "7e8a17494c13": {
+  "en": "Writing area: draw {what} with your finger, a pen or the mouse",
+  "t": "书写区：用手指、笔或鼠标写出 {what}"
+ },
  "7e99995a1667": {
   "en": "Choose your opponent",
   "t": "选择你的对手"
+ },
+ "82d4f0ac32e3": {
+  "en": "Stay closer to the guide: the red ring shows where it drifted.",
+  "t": "再贴近参考一点：红圈标出了偏离的地方。"
+ },
+ "82f80f9c7fed": {
+  "en": "Lower case",
+  "t": "小写"
  },
  "85a1ecacad2c": {
   "en": "That’s the spirit! … You played this before, right?",
@@ -255,6 +459,14 @@
   "en": "hides your nari stone",
   "t": "藏着你的纳里石"
  },
+ "867dfafa43c9": {
+  "en": "Upper case letters need their circles, on the right dots.",
+  "t": "大写字母需要在正确的点上画圆圈。"
+ },
+ "87db1bfd6993": {
+  "en": "Psst… press me if you're stuck. Once.",
+  "t": "嘘……卡住了就按我。只有一次。"
+ },
  "8845064f5b91": {
   "en": "+{n} to a {kind}",
   "t": "{kind}雕像 +{n}"
@@ -263,6 +475,10 @@
   "en": "Choose the statue that hides your nari stone.",
   "t": "选择藏着你纳里石的雕像。"
  },
+ "8b60dec779bd": {
+  "en": "See my score",
+  "t": "看我的分数"
+ },
  "8bf12a38bad0": {
   "en": "Throw!",
   "t": "扔！"
@@ -270,6 +486,18 @@
  "8c8d4feff7de": {
   "en": "Your nari stone is inside {name}.",
   "t": "你的纳里石藏在{name}里。"
+ },
+ "8d2fcba6cb84": {
+  "en": "Open one to play. Scores and progress are saved in this browser only, and the address keeps track of which games are open, so you can share a link with the same ones open.",
+  "t": "打开一个就能玩。分数和进度只保存在这个浏览器里，网址会记住打开了哪些游戏，所以你可以分享一个打开同样游戏的链接。"
+ },
+ "8db9958d3183": {
+  "en": "Snort! Ten questions, one freebie. Press me when you need it.",
+  "t": "哼哧！十道题，一次提示。需要时就按我。"
+ },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "弗拉基文字书写练习"
  },
  "905cb326c779": {
   "en": "You",
@@ -287,6 +515,10 @@
   "en": "That square is full.",
   "t": "那个格子已经满了。"
  },
+ "943951a13f44": {
+  "en": "Perfect score! You know this world inside out.",
+  "t": "满分！你对这个世界了如指掌。"
+ },
  "94e6a3ea4d1f": {
   "en": "Turn your phone sideways to play.",
   "t": "把手机横过来玩。"
@@ -299,6 +531,10 @@
   "en": "yellow",
   "t": "黄色"
  },
+ "973ffc8fb2ce": {
+  "en": "Impressive. You've done your reading.",
+  "t": "厉害，你认真读过了。"
+ },
  "98dc61652f7c": {
   "en": "{opp} is choosing…",
   "t": "{opp} 正在选择…"
@@ -306,6 +542,10 @@
  "992fb4c6838e": {
   "en": "{you} wins, somehow!",
   "t": "{you} 居然赢了！"
+ },
+ "9a372745e1d3": {
+  "en": "{n} / 100",
+  "t": "{n} / 100"
  },
  "9bdcbc1f38da": {
   "en": "You’re coolio too!",
@@ -315,6 +555,14 @@
   "en": "Snow",
   "t": "雪地"
  },
+ "9e3dce25d3b3": {
+  "en": "Best {n} pts · won {w}",
+  "t": "最佳 {n} 分 · 胜 {w}"
+ },
+ "a5d04c7be8ad": {
+  "en": "Picture {n} of {total}",
+  "t": "第 {n} 张，共 {total} 张"
+ },
  "a691267c5647": {
   "en": "{rival} wins.",
   "t": "{rival} 赢了。"
@@ -322,6 +570,22 @@
  "a75be8f0bded": {
   "en": "Cancelled! Both darts on the {colour} territory are out.",
   "t": "取消！{colour}领地上的两支飞镖都出局了。"
+ },
+ "a7b93d2128e8": {
+  "en": "Mode",
+  "t": "模式"
+ },
+ "a7ea49b1ea92": {
+  "en": "Shape {n}",
+  "t": "形状 {n}"
+ },
+ "a82df7fa419d": {
+  "en": "Freebie used",
+  "t": "提示已用"
+ },
+ "a93b5aa0e8e7": {
+  "en": "Practise",
+  "t": "练习"
  },
  "a93e8afda9a1": {
   "en": "Before the match, hide your <strong>nari stone</strong> inside one of your statues. Your opponent hides theirs too.",
@@ -331,6 +595,18 @@
   "en": "home: {terrains}",
   "t": "主场：{terrains}"
  },
+ "ad01daf7b325": {
+  "en": "Which animal is this?",
+  "t": "这是哪种动物？"
+ },
+ "ad086cf55b83": {
+  "en": "Read more",
+  "t": "了解更多"
+ },
+ "adc9674fd6f1": {
+  "en": "Lower case has no circles.",
+  "t": "小写字母没有圆圈。"
+ },
  "af503a976364": {
   "en": "a random {min} to +{max}",
   "t": "随机 {min} 到 +{max}"
@@ -339,6 +615,10 @@
   "en": "purple",
   "t": "紫色"
  },
+ "b283e57c7019": {
+  "en": "An illustration from #HusbandOutWorld: what is it?",
+  "t": "一幅来自 #HusbandOutWorld 的插图：这是什么？"
+ },
  "b2b52c2fc7c2": {
   "en": "Snipe all territories? That’s—different—I think. Can—can you explain?",
   "t": "狙击所有领地？那——不一样——我想。你——你能解释一下吗？"
@@ -346,6 +626,10 @@
  "b31d36c1c500": {
   "en": "Challenging",
   "t": "有挑战"
+ },
+ "b5e1c3936c83": {
+  "en": "Won {w} · lost {l}",
+  "t": "胜 {w} · 负 {l}"
  },
  "b8c8d91c4ad6": {
   "en": "Yellow centre",
@@ -383,6 +667,10 @@
   "en": "Just a hunk—that was me warming up! Now try to throw on a green section or anywhere else.",
   "t": "就等一下——刚才是我在热身！现在试着扔到绿色区域或者其他任何地方。"
  },
+ "c2f49e2d8b27": {
+  "en": "Draw the circle on the right dot.",
+  "t": "把圆圈画在正确的点上。"
+ },
  "c30902149f0e": {
   "en": "{opp}'s side",
   "t": "{opp} 那边"
@@ -391,6 +679,10 @@
   "en": "{name}, power {power}",
   "t": "{name}，力量 {power}"
  },
+ "c6f39687c3f0": {
+  "en": "Upper case",
+  "t": "大写"
+ },
  "c7abd16eb68f": {
   "en": "Brotha—you suck at this—Harry?",
   "t": "兄弟——你玩得太烂了——哈利？"
@@ -398,6 +690,10 @@
  "c852360f55c1": {
   "en": "—Yea? So I play next?",
   "t": "——明白？那下一个我来扔？"
+ },
+ "c8cbc572c0a3": {
+  "en": "Bagarisa scratch",
+  "t": "巴加里萨乱刨"
  },
  "c91b25d0e00d": {
   "en": "−{n} to every opposing statue in its lane",
@@ -415,6 +711,10 @@
   "en": "Final: {you} {youScore} · {rival} {rivalScore} · {verdict}",
   "t": "最终：{you} {youScore} · {rival} {rivalScore} · {verdict}"
  },
+ "cc843565f9d3": {
+  "en": "Write <a href=\"/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "亲手书写<a href=\"/lore/language/#alphabet\">弗拉基</a>文字并获得评分。每个字母都是一条连续的线，从左到右依次穿过它的点；大写字母要在写完字母之后再画上圆圈。可以描着参考写，也可以凭记忆写。"
+ },
  "ce31bd9a119b": {
   "en": "Nari stone",
   "t": "纳里石"
@@ -422,6 +722,14 @@
  "ce3c494a5e85": {
   "en": "Aiight!",
   "t": "好嘞！"
+ },
+ "cecbfe48d6b2": {
+  "en": "Right! It’s {answer}.",
+  "t": "答对了！是{answer}。"
+ },
+ "cf84d0119bf9": {
+  "en": "Best: {n}",
+  "t": "最佳：{n}"
  },
  "d0bb566c5184": {
   "en": "The match is a draw.",
@@ -443,6 +751,10 @@
   "en": "Your dart flies low and lodges in the wall below the board.",
   "t": "你的飞镖飞得太低，扎在了板子下方的墙上。"
  },
+ "d26d55c7f815": {
+  "en": "Words",
+  "t": "单词"
+ },
  "d2c984ccb77d": {
   "en": "Each side has <strong>10 carved statues</strong> (Races, Fauna and Beasts) and <strong>4 flora bases</strong>. The creature a statue shows is its power.",
   "t": "每一方有 <strong>10 座雕像</strong>（种族、动物和魔兽）和 <strong>4 个植物底座</strong>。雕像刻的是什么生物，就决定了它的力量。"
@@ -463,9 +775,17 @@
   "en": "Pass",
   "t": "跳过"
  },
+ "d9dd83fa8696": {
+  "en": "Follow the dots in order, the way the line runs.",
+  "t": "按线的走向，依次经过各个点。"
+ },
  "ddc8e3b2c330": {
   "en": "Your turn: choose a statue, then a square on your side.",
   "t": "轮到你了：先选一座雕像，再选你这边的一个格子。"
+ },
+ "ded0a5ddec17": {
+  "en": "Show me",
+  "t": "示范"
  },
  "dfe153f0c577": {
   "en": "{who} placed {name} on a {flora} base, on {terrain} (power {power}).",
@@ -479,6 +799,10 @@
   "en": "{who} wins round {n}.",
   "t": "{who} 赢下第 {n} 回合。"
  },
+ "e670c07caeed": {
+  "en": "I only know where the tasty roots grow. You're on your own.",
+  "t": "我只知道哪里长着好吃的根。你得靠自己了。"
+ },
  "e818d1b014a8": {
   "en": "Lane {n}",
   "t": "第 {n} 路"
@@ -486,6 +810,10 @@
  "e8e05bdea850": {
   "en": "Cloak",
   "t": "斗篷"
+ },
+ "e9505cde068e": {
+  "en": "You've clearly done your reading.",
+  "t": "看得出你认真读过。"
  },
  "e99283406209": {
   "en": "Play the round of <a href=\"/lore/pastimes/#territory-snipping\">Territory Snipping</a> from Vol 2, as Harry, against Hiromi.",
@@ -498,6 +826,14 @@
  "ea71ac574d84": {
   "en": "Win more lanes to win the round. First to <strong>2 rounds</strong> wins, but finding the other side's nari stone wins at once.",
   "t": "赢下更多路就赢下这一回合。先赢 <strong>2 回合</strong>的一方获胜，但找到对方的纳里石就立刻获胜。"
+ },
+ "ec5fa319d807": {
+  "en": "Order {n}",
+  "t": "笔顺 {n}"
+ },
+ "ec898362fe95": {
+  "en": "Collapse all",
+  "t": "全部收起"
  },
  "ee61b8c6ee53": {
   "en": "Your statues",
@@ -515,9 +851,17 @@
   "en": "Painting your statues is just for looks.",
   "t": "给雕像上色只是为了好看。"
  },
+ "f1084bbad3ee": {
+  "en": "One line {n}",
+  "t": "一笔 {n}"
+ },
  "f1b44b944d26": {
   "en": "{who} placed {name} on {terrain} (power {power}).",
   "t": "{who} 把{name}放在{terrain}上（力量 {power}）。"
+ },
+ "f1ced004a51b": {
+  "en": "{n} characters mastered",
+  "t": "已掌握 {n} 个字符"
  },
  "f290164d1315": {
   "en": "Outer ring",
@@ -535,6 +879,10 @@
   "en": "Nina",
   "t": "妮娜"
  },
+ "f4a5825ca76b": {
+  "en": "Nicely done.",
+  "t": "写得不错。"
+ },
  "f4c2739717c4": {
   "en": "{terrain}, height {h}",
   "t": "{terrain}，高度 {h}"
@@ -546,6 +894,14 @@
  "f6db3f96e9e3": {
   "en": "Desert",
   "t": "沙漠"
+ },
+ "f747322eeea8": {
+  "en": "Not bad for a traveller.",
+  "t": "对旅行者来说还不错。"
+ },
+ "f7485e974968": {
+  "en": "Keep the pen down: each letter is one continuous line.",
+  "t": "笔别离开：每个字母都是一条连续的线。"
  },
  "fa27d1b6d725": {
   "en": "+1 when outnumbered in its lane",
@@ -559,6 +915,14 @@
   "en": "Lane {n}: you win, {a} to {b}.",
   "t": "第 {n} 路：你获胜，{a} 比 {b}。"
  },
+ "fcc1e4ad7386": {
+  "en": "Perfect. Now try it from memory.",
+  "t": "完美。现在试试凭记忆写。"
+ },
+ "fe4e96185a10": {
+  "en": "Which plant is this?",
+  "t": "这是哪种植物？"
+ },
  "fe4f28f307a2": {
   "en": "Round {n} is a draw.",
   "t": "第 {n} 回合打平。"
@@ -570,5 +934,9 @@
  "feddfb10fb8d": {
   "en": "We all play at the same time. GO!",
   "t": "我们所有人同时玩。开始！"
+ },
+ "ff407ea1af74": {
+  "en": "Smells like a tricky one.",
+  "t": "闻起来是道难题。"
  }
 }

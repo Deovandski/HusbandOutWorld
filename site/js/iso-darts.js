@@ -82,6 +82,22 @@
       var el = root.querySelector('.iso-darts__strings [data-k="' + key + '"]');
       return (el ? el.textContent : key).replace(/\{(\w+)\}/g, function (m, k) { return k in vars ? String(vars[k]) : m; });
     }
+    // Save (#151): rounds won, lost and drawn, and the best score, in this browser only (data-save, PRIVACY.md).
+    var KEY = root.getAttribute('data-save') || '';
+    function load() { if (!KEY) return {}; try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+    function summary() {
+      var s = load();
+      if (KEY && s.best !== undefined) root.dispatchEvent(new CustomEvent('fasttab:summary', { bubbles: true, detail: msg('summary', { n: s.best, w: s.w || 0 }) }));
+    }
+    function record(you, rival) {
+      if (!KEY) return;
+      var s = load();
+      if (you > rival) s.w = (s.w || 0) + 1; else if (you < rival) s.l = (s.l || 0) + 1; else s.d = (s.d || 0) + 1;
+      if (s.best === undefined || you > s.best) s.best = you;
+      try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { /* private mode */ }
+      summary();
+    }
+    summary();
     var P = game.players;
     P.you.name = msg('you');
     P.rival.name = msg('rival');
@@ -269,6 +285,7 @@
         var s = scores();
         var verdict = s.you > s.rival ? msg('youWin', { you: P.you.name }) : s.you === s.rival ? msg('draw') : msg('rivalWins', { rival: P.rival.name });
         var v = { you: P.you.name, youScore: s.you, rival: P.rival.name, rivalScore: s.rival, verdict: verdict };
+        record(s.you, s.rival);
         live.textContent = msg('finalLive', v);
         tally.textContent = msg('finalTally', v);
         next.hidden = true;

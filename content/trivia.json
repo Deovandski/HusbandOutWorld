@@ -1,0 +1,1205 @@
+{
+ "_about": "Out of This World Trivia (#151): questions about the series from what is public on this website. Each names its source (a doc in Legacy/Public) and `line`, the words in it that give the answer: the build stops if the line isn't there, and links the World Lore page that shows that doc (\"Read more\"). The first option is the right one (`right` is its index); the game shuffles them. Proof of work: content/qa/trivia.md.",
+ "questions": [
+  {
+   "q": "On the Time Keeper, how long is a timehunk?",
+   "options": [
+    "About three hours",
+    "About one hour",
+    "Half a day",
+    "About ten minutes"
+   ],
+   "right": 0,
+   "source": "time-calendar.md",
+   "line": "equivalent to a timehunk, or about three hours"
+  },
+  {
+   "q": "Reading the Time Keeper from sunrise, which half timehunk comes first?",
+   "options": [
+    "Sunnalow",
+    "Monnalow",
+    "Sunnuhigh",
+    "Monnahigh"
+   ],
+   "right": 0,
+   "source": "time-calendar.md",
+   "line": "Sunnalow, Sunnahigh, Sunnilow"
+  },
+  {
+   "q": "What event does the Vraki calendar count its years from?",
+   "options": [
+    "The fall of Ganyrami",
+    "The signing of the Prosperity Treaty",
+    "The founding of Forway",
+    "The first Adventurer feast"
+   ],
+   "right": 0,
+   "source": "time-calendar.md",
+   "line": "The start of the calendar is determined by the fall of Ganyrami"
+  },
+  {
+   "q": "Which day of the week is the weekend?",
+   "options": [
+    "Forrday",
+    "Sannday",
+    "Gannday",
+    "Tollday"
+   ],
+   "right": 0,
+   "source": "time-calendar.md",
+   "line": "with Forrday being named after Forway and declared the end of the week (weekend)"
+  },
+  {
+   "q": "Who are known for rarely being on time?",
+   "options": [
+    "Sanbians",
+    "Toleridemians",
+    "Gandew Darfaries",
+    "Forway guards"
+   ],
+   "right": 0,
+   "source": "time-calendar.md",
+   "line": "Sanbians are rarely on time, while Toleridemians are unnecessarily punctual"
+  },
+  {
+   "q": "What does Forway release every Asa 1st?",
+   "options": [
+    "A lunar mapping",
+    "The adventurer rankings",
+    "New badge designs",
+    "The yearly tax rates"
+   ],
+   "right": 0,
+   "source": "time-calendar.md",
+   "line": "On every Asa 1st, Forway also releases a lunar mapping"
+  },
+  {
+   "q": "What can a Sanbi citizen change as often as they like?",
+   "options": [
+    "Their name",
+    "Their kingdom",
+    "Their soul signature",
+    "Their badge colour"
+   ],
+   "right": 0,
+   "source": "kingdom-sanbi.md",
+   "line": "Unlike other kingdoms, you can change it as much as you like."
+  },
+  {
+   "q": "What shape did the Sanbi capital grow into?",
+   "options": [
+    "An inverted triangle",
+    "A circle",
+    "A square",
+    "A spiral"
+   ],
+   "right": 0,
+   "source": "kingdom-sanbi.md",
+   "line": "its shape became like an inverted triangle"
+  },
+  {
+   "q": "Which mentality does Sanbi guard training emphasize?",
+   "options": [
+    "\"Everything is a weapon\"",
+    "\"Work smarter, not harder\"",
+    "\"No maybes, no exceptions\"",
+    "\"Strength in numbers\""
+   ],
+   "right": 0,
+   "source": "kingdom-sanbi.md",
+   "line": "everything is a weapon"
+  },
+  {
+   "q": "Why doesn't the Sanbi Kingdom have many festivals?",
+   "options": [
+    "They prefer to celebrate life every day",
+    "Festivals are banned there",
+    "The King dislikes crowds",
+    "They are too busy fishing"
+   ],
+   "right": 0,
+   "source": "kingdom-sanbi.md",
+   "line": "they prefer to celebrate life every day"
+  },
+  {
+   "q": "How long are Toleridemian names?",
+   "options": [
+    "Divisible by 2, often 4 or 6 characters",
+    "Always 3 characters",
+    "At least 10 characters",
+    "Any length at all"
+   ],
+   "right": 0,
+   "source": "kingdom-tolerideme.md",
+   "line": "All names are divisible by 2, often exactly 4 or 6 characters long."
+  },
+  {
+   "q": "Who raised Tolerideme from nothing?",
+   "options": [
+    "The three smart sisters",
+    "Asa the Powerful",
+    "The Beer Balls",
+    "The Gandew Kings"
+   ],
+   "right": 0,
+   "source": "kingdom-tolerideme.md",
+   "line": "the three smart sisters raised Tolerideme from nothing"
+  },
+  {
+   "q": "At which Tolerideme festival is there free grub, if you shake your belly for it?",
+   "options": [
+    "The Shake Belly festival",
+    "The All the Way Festival",
+    "The King-Fest",
+    "The White Roundies arrival"
+   ],
+   "right": 0,
+   "source": "kingdom-tolerideme.md",
+   "line": "Shake Belly festival"
+  },
+  {
+   "q": "What weapon do Tolerideme guards pack?",
+   "options": [
+    "A defensive gauntlet-like weapon",
+    "Crossbows",
+    "Large bows",
+    "Short swords from a forearm sleeve"
+   ],
+   "right": 0,
+   "source": "kingdom-tolerideme.md",
+   "line": "defensive gauntlet-like weapon"
+  },
+  {
+   "q": "What colour are Tolerideme's Domar Carbey fields?",
+   "options": [
+    "Purple",
+    "Golden",
+    "Green",
+    "Red"
+   ],
+   "right": 0,
+   "source": "kingdom-tolerideme.md",
+   "line": "the purple Domar Carbey fields"
+  },
+  {
+   "q": "Where does the whole populace of Gandew live?",
+   "options": [
+    "In a massive lone mountain in the desert",
+    "On islands southeast of Sanbi",
+    "In a thick forest",
+    "In caverns below Blood"
+   ],
+   "right": 0,
+   "source": "kingdom-gandew.md",
+   "line": "A massive lone mountain in the desert holds the entire populace of Gandew"
+  },
+  {
+   "q": "What is Gandew's \"Goodbye Cliff\"?",
+   "options": [
+    "A colossal ballista",
+    "A waterfall",
+    "A prison tower",
+    "A dueling pit"
+   ],
+   "right": 0,
+   "source": "kingdom-gandew.md",
+   "line": "a colossal ballista that will launch you"
+  },
+  {
+   "q": "In the Blood Book ceremony, how does a signee make themselves responsible for what they stated?",
+   "options": [
+    "They sign in blood",
+    "They shake hands with the elder",
+    "They swear on a nari stone",
+    "They win a duel"
+   ],
+   "right": 0,
+   "source": "kingdom-gandew.md",
+   "line": "they sign in blood to make them responsible"
+  },
+  {
+   "q": "Why don't Gandew guards talk much with their helmets on?",
+   "options": [
+    "The helmet locks their tusks in place",
+    "They take a vow of silence",
+    "They don't speak Vraki",
+    "The helmet muffles all sound"
+   ],
+   "right": 0,
+   "source": "kingdom-gandew.md",
+   "line": "their helmet locks their large tusks in place"
+  },
+  {
+   "q": "Gandew citizens' names often lean towards names from where?",
+   "options": [
+    "Chinese/Japanese",
+    "Brazilian",
+    "English",
+    "Egyptian"
+   ],
+   "right": 0,
+   "source": "kingdom-gandew.md",
+   "line": "specifically Chinese/Japanese"
+  },
+  {
+   "q": "How are Freeish city leaders chosen?",
+   "options": [
+    "The residents vote",
+    "By inheritance",
+    "By duel",
+    "Forway appoints them"
+   ],
+   "right": 0,
+   "source": "kingdom-freeish.md",
+   "line": "residents vote on their city leader"
+  },
+  {
+   "q": "What are the Freeish cities in the middle, more skewed towards farming and fishing, called?",
+   "options": [
+    "The Soil Group",
+    "The Blood group",
+    "Carbeyland",
+    "Treetop"
+   ],
+   "right": 0,
+   "source": "kingdom-freeish.md",
+   "line": "The cities in the middle are known as the Soil Group"
+  },
+  {
+   "q": "What do Freeish guards train on from childhood to sharpen their reflexes?",
+   "options": [
+    "Hallucinogens",
+    "Nari gels",
+    "Black honey",
+    "Fermented Siguash"
+   ],
+   "right": 0,
+   "source": "kingdom-freeish.md",
+   "line": "training on hallucinogens to increase situation awareness"
+  },
+  {
+   "q": "The village of Lishies Eater comes from a legend. What did people there do?",
+   "options": [
+    "Ate every Lishies that survived the fall of Ganyrami",
+    "Tamed the last Lishies",
+    "Hid from the Lishies for a hundred years",
+    "Traded food with the Lishies"
+   ],
+   "right": 0,
+   "source": "kingdom-freeish.md",
+   "line": "hunted down and ate every one of the Lishies that survived the fall of Ganyrami"
+  },
+  {
+   "q": "What do Forway guards trust with their lives?",
+   "options": [
+    "Their crossbows",
+    "Their large bows",
+    "Their gauntlets",
+    "Their blunt weapons"
+   ],
+   "right": 0,
+   "source": "city-forway.md",
+   "line": "Forway Guards trust their crossbows with their lives."
+  },
+  {
+   "q": "What do you need to enter the Black Castle in Forway?",
+   "options": [
+    "A badge",
+    "An amethyst ball",
+    "A guild sponsor",
+    "A blood contract"
+   ],
+   "right": 0,
+   "source": "city-forway.md",
+   "line": "A badge is required to access the Black Castle"
+  },
+  {
+   "q": "Which Forway festival \"takes the cake\"?",
+   "options": [
+    "The All the Way Festival",
+    "The Shake Belly festival",
+    "The Adventurer feast",
+    "The King-Fest"
+   ],
+   "right": 0,
+   "source": "city-forway.md",
+   "line": "All the Way Festival"
+  },
+  {
+   "q": "What do Forway guards keep in their leg pockets for revival?",
+   "options": [
+    "Black honey",
+    "Nari bombs",
+    "Spare badges",
+    "Gyut berries"
+   ],
+   "right": 0,
+   "source": "city-forway.md",
+   "line": "black honey often stored in their leg pockets"
+  },
+  {
+   "q": "Under the Forway Law, who decides a punishment?",
+   "options": [
+    "Embassy leaders, village elders or Forway guard captains",
+    "Only the Forway Palace",
+    "The victim's family",
+    "Any Sapphire adventurer"
+   ],
+   "right": 0,
+   "source": "law-treaties.md",
+   "line": "Punishment is determined by the local embassy leaders, village elders, or Forway guard captains."
+  },
+  {
+   "q": "How long can a kingdom citizen be held in temporary detention, at most?",
+   "options": [
+    "Six weeks",
+    "Six days",
+    "One year",
+    "Five years"
+   ],
+   "right": 0,
+   "source": "law-treaties.md",
+   "line": "at most for six weeks"
+  },
+  {
+   "q": "Where can the gravest criminals be exiled, if at least four authorities approve?",
+   "options": [
+    "Hifuna",
+    "Sundeath",
+    "Endlessfog",
+    "Whiteland"
+   ],
+   "right": 0,
+   "source": "law-treaties.md",
+   "line": "a criminal can be exiled to Hifuna if approved by at least four authorities"
+  },
+  {
+   "q": "How many witnesses must a Gandew duel have, at least?",
+   "options": [
+    "Ten",
+    "Two",
+    "Three",
+    "Twenty"
+   ],
+   "right": 0,
+   "source": "law-treaties.md",
+   "line": "with at least ten other witnesses"
+  },
+  {
+   "q": "In a Gandew duel, how many attacks does one turn allow?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "As many as the attacker likes"
+   ],
+   "right": 0,
+   "source": "law-treaties.md",
+   "line": "A turn only encompasses ONE attack"
+  },
+  {
+   "q": "At King-Fest, what must a Darfaries do after killing the King to finish the transition of power?",
+   "options": [
+    "Rip out both of the dead King's tusks",
+    "Sign the Blood Book",
+    "Wear the King's helmet",
+    "Throw the body off the Goodbye Cliff"
+   ],
+   "right": 0,
+   "source": "law-treaties.md",
+   "line": "rip out both tusks from the dead King"
+  },
+  {
+   "q": "Under the Prosperity Treaty, what tax does every kingdom pay on all the wealth it generates?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "50%"
+   ],
+   "right": 0,
+   "source": "law-treaties.md",
+   "line": "All kingdoms must pay a 10% tax on all the wealth they generate."
+  },
+  {
+   "q": "Under the Prosperity Treaty, how must services and goods be exchanged?",
+   "options": [
+    "Through Ball's currency",
+    "By bartering",
+    "In nari stones",
+    "However both sides agree"
+   ],
+   "right": 0,
+   "source": "law-treaties.md",
+   "line": "All services and goods must be exchanged through Ball's currency."
+  },
+  {
+   "q": "What makes a contract legal under the Prosperity Treaty?",
+   "options": [
+    "The blood signature of both parties",
+    "A Forway guard as witness",
+    "A wax seal",
+    "Payment in sapphires"
+   ],
+   "right": 0,
+   "source": "law-treaties.md",
+   "line": "it contains the blood signature of both parties"
+  },
+  {
+   "q": "When is the yearly gathering of kings and city representatives held at the Forway Palace?",
+   "options": [
+    "During Paulin",
+    "On Asa 1st",
+    "During the All the Way Festival",
+    "Every five years"
+   ],
+   "right": 0,
+   "source": "law-treaties.md",
+   "line": "Every year during Paulin, a gathering will be held at the Forway Palace"
+  },
+  {
+   "q": "How many Pearls trade for one Amethyst?",
+   "options": [
+    "Fifty",
+    "Ten",
+    "Twenty",
+    "One hundred"
+   ],
+   "right": 0,
+   "source": "economy-uoms.md",
+   "line": "If you gather fifty Pearls, then you can trade it for a single Amethyst."
+  },
+  {
+   "q": "How many Amethysts trade for one Aquamarine?",
+   "options": [
+    "Ten",
+    "Five",
+    "Fifty",
+    "Twenty"
+   ],
+   "right": 0,
+   "source": "economy-uoms.md",
+   "line": "if you somehow saved ten amethysts, then you can trade for a single aquamarine"
+  },
+  {
+   "q": "What do ten Aquamarines trade for?",
+   "options": [
+    "A Sapphire",
+    "A Black Sapphire",
+    "Fifty Pearls",
+    "A Walking Heart"
+   ],
+   "right": 0,
+   "source": "economy-uoms.md",
+   "line": "You could trade that in for shiny Saphire."
+  },
+  {
+   "q": "About how big is a ball, the currency?",
+   "options": [
+    "A marble",
+    "A fist",
+    "A grain of rice",
+    "An egg"
+   ],
+   "right": 0,
+   "source": "economy-uoms.md",
+   "line": "Each ball is about the size of a marble"
+  },
+  {
+   "q": "Whose measurements became the standard Vraki UOMs?",
+   "options": [
+    "The Tolerideme Kingdom's",
+    "Gandew's",
+    "Sanbi's",
+    "Forway's"
+   ],
+   "right": 0,
+   "source": "economy-uoms.md",
+   "line": "which happened to be the Tolerideme Kingdom"
+  },
+  {
+   "q": "Which kingdom still uses its own measurements alongside the Vraki ones?",
+   "options": [
+    "Gandew",
+    "Sanbi",
+    "Tolerideme",
+    "Freeish"
+   ],
+   "right": 0,
+   "source": "economy-uoms.md",
+   "line": "Gandew, of course, still uses their own to this day alongside the Vraki measurements."
+  },
+  {
+   "q": "The name Vraki pays homage to ancient texts portraying whom?",
+   "options": [
+    "Buhraies working to unify language across species",
+    "The three smart sisters",
+    "The Finaies writing the first books",
+    "The founders of Forway"
+   ],
+   "right": 0,
+   "source": "economy-uoms.md",
+   "line": "Buhraies working hard to unify language across species"
+  },
+  {
+   "q": "When are adventurers' recognitions and promotions held?",
+   "options": [
+    "At the Adventurer feast, every Paulin 100th",
+    "On every Asa 1st",
+    "At the All the Way Festival",
+    "Whenever a captain decides"
+   ],
+   "right": 0,
+   "source": "adventurers-guilds.md",
+   "line": "annual Adventurer feast every Paulin 100th"
+  },
+  {
+   "q": "What is the newcomers' adventurer tier?",
+   "options": [
+    "Pearl",
+    "Amethyst",
+    "Aquamarine",
+    "Sapphire"
+   ],
+   "right": 0,
+   "source": "adventurers-guilds.md",
+   "line": "Tier I - Pearl are the newcomers"
+  },
+  {
+   "q": "What are guilds, succinctly?",
+   "options": [
+    "Officially registered families",
+    "Private armies",
+    "Trade unions",
+    "Forway departments"
+   ],
+   "right": 0,
+   "source": "adventurers-guilds.md",
+   "line": "Guilds are, succinctly, officially registered families"
+  },
+  {
+   "q": "Fernan Blood's statues stand in Blood and in which other place?",
+   "options": [
+    "Tastyleaf",
+    "Sanbi",
+    "Forway",
+    "Treetop"
+   ],
+   "right": 0,
+   "source": "adventurers-guilds.md",
+   "line": "his statues erected in Blood and Tastyleaf"
+  },
+  {
+   "q": "What is a badge normally made of?",
+   "options": [
+    "Soul wood",
+    "Black wood",
+    "Bone",
+    "Nari glass"
+   ],
+   "right": 0,
+   "source": "badges-embassies.md",
+   "line": "The badge is normally made out of soul wood, hence its greenish color."
+  },
+  {
+   "q": "How tall are the embassies?",
+   "options": [
+    "Seven stories",
+    "Three stories",
+    "Ten stories",
+    "One huge hall"
+   ],
+   "right": 0,
+   "source": "badges-embassies.md",
+   "line": "Embassies are opulent seven-story tall buildings"
+  },
+  {
+   "q": "Which badges are given to kingdom and city officials?",
+   "options": [
+    "Black wood Nari badges",
+    "Gold badges",
+    "Sapphire-cornered badges",
+    "Red Winga badges"
+   ],
+   "right": 0,
+   "source": "badges-embassies.md",
+   "line": "Black wood Nari badges are special badges given to kingdom and city officials."
+  },
+  {
+   "q": "Who carries letters back and forth between embassies?",
+   "options": [
+    "Wingas",
+    "Big Wingas",
+    "Saynas",
+    "Pearl adventurers"
+   ],
+   "right": 0,
+   "source": "badges-embassies.md",
+   "line": "the cutesy wingas tirelessly traveling back and forth between embassies"
+  },
+  {
+   "q": "Which race is known as the primordial race?",
+   "options": [
+    "Finaies",
+    "Buhraies",
+    "Darfaries",
+    "Fuhraies"
+   ],
+   "right": 0,
+   "source": "races.md",
+   "line": "Finaies are known as the primordial race."
+  },
+  {
+   "q": "Cruros split from which animal?",
+   "options": [
+    "Crocus",
+    "Fanchaki",
+    "Lansha",
+    "Barina"
+   ],
+   "right": 0,
+   "source": "races.md",
+   "line": "Cruros is a split from Crocus"
+  },
+  {
+   "q": "What are humans also known as?",
+   "options": [
+    "Naked Bruntos",
+    "Wozefaries",
+    "Soul cattle",
+    "Lishies"
+   ],
+   "right": 0,
+   "source": "races.md",
+   "line": "Humans, also known as Naked Bruntos"
+  },
+  {
+   "q": "When Darfaries, Wozefaries or Sorefaries control their flight, what colour flame first appears on their veins?",
+   "options": [
+    "White",
+    "Blue",
+    "Red",
+    "Green"
+   ],
+   "right": 0,
+   "source": "races.md",
+   "line": "a white flame appears on their Darfaries"
+  },
+  {
+   "q": "What does Sorefaries' sweat smell like?",
+   "options": [
+    "Roses and lilac",
+    "Sanbi fish",
+    "Pine needles",
+    "Nothing at all"
+   ],
+   "right": 0,
+   "source": "races.md",
+   "line": "their sweat smells flowery, like roses and lilac"
+  },
+  {
+   "q": "What happens to Wozefaries and Sorefaries born in Gandew?",
+   "options": [
+    "They are thrown out of the Goodbye Cliff and grow up in Flatland orphanages",
+    "They become Gandew guards",
+    "They are raised by the King",
+    "They are sent to Forway schools"
+   ],
+   "right": 0,
+   "source": "races.md",
+   "line": "are thrown out of the Goodbye Cliff and have to grow up in Flatland orphanages"
+  },
+  {
+   "q": "What is the Fuhraies' only sustenance?",
+   "options": [
+    "The soul energy around them",
+    "Black honey",
+    "Gyut berries",
+    "Nari gels"
+   ],
+   "right": 0,
+   "source": "races.md",
+   "line": "Their only sustenance is the soul energy from their surroundings."
+  },
+  {
+   "q": "Harry was summoned in an experiment to find the perfect husband for whom?",
+   "options": [
+    "Princess Maiara Sanbi Royal",
+    "Princess Eori Sanbi Royal",
+    "Eiri Sanbi Royal",
+    "Nina Sanbi Royal"
+   ],
+   "right": 0,
+   "source": "harry.md",
+   "line": "summon the perfect husband for Princess Maiara Sanbi Royal"
+  },
+  {
+   "q": "What lingering stench was in the tower when Harry awoke?",
+   "options": [
+    "Bagarisa musk",
+    "Sanbi fish",
+    "Burned soul wood",
+    "Fermented Siguash"
+   ],
+   "right": 0,
+   "source": "harry.md",
+   "line": "a lingering stench of Bagarisa musk"
+  },
+  {
+   "q": "On which day was Harry summoned into the new world?",
+   "options": [
+    "1039 A.G. Paulin 14th, Gannday",
+    "1039 A.G. Paulin 17th, Tollday",
+    "1039 A.G. Asa 1st, Forrday",
+    "1017 A.G. Paulin 74th, Sannday"
+   ],
+   "right": 0,
+   "source": "harry.md",
+   "line": "1039 A.G Paulin 14th, Gannday."
+  },
+  {
+   "q": "Who was recently voted the new King-maid of Sanbi?",
+   "options": [
+    "Eiri",
+    "Coema",
+    "Sora",
+    "Aurora"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "was recently voted the new King-maid of Sanbi, taking after her mother, Coema"
+  },
+  {
+   "q": "Who is the long-time King of Sanbi?",
+   "options": [
+    "Itagiba",
+    "Nooru",
+    "Gamal",
+    "Jimmie"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "is a long-time king of Sanbi"
+  },
+  {
+   "q": "Who is the third princess of Sanbi, the sharpest of the bunch?",
+   "options": [
+    "Eori",
+    "Maiara",
+    "Nina",
+    "Yacamim"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "is the third princess of Sanbi and the sharpest princess of the bunch"
+  },
+  {
+   "q": "Who is the current Pharaoh of Sundeath?",
+   "options": [
+    "Gamal",
+    "Naunet",
+    "Anpu",
+    "Bata"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "is the current Pharaoh of Sundeath"
+  },
+  {
+   "q": "Who is the Queen of Gandew?",
+   "options": [
+    "Satomi",
+    "Hiromi",
+    "Neferteri",
+    "Naunet"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "is the Queen of Gandew and a true Darfaries in spirit"
+  },
+  {
+   "q": "Which race is Sora, the maid?",
+   "options": [
+    "Wozefaries",
+    "Darfaries",
+    "Sorefaries",
+    "Cruro"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "is a loveable Wozefaries"
+  },
+  {
+   "q": "What did Yosuke create after returning to Forway?",
+   "options": [
+    "The Wood People Picker",
+    "Emelia's Flowery Paradise",
+    "The Half-Cruro guild",
+    "The Tea-Drinkers guild"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "he created the Wood People Picker"
+  },
+  {
+   "q": "Who leads the Blue Wozens bandits?",
+   "options": [
+    "Kozaku",
+    "Marcus",
+    "Clodoveu",
+    "Wilson"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "became the infamous leader of Blue Wozens"
+  },
+  {
+   "q": "Takeo looks like a Darfaries. What is he, technically?",
+   "options": [
+    "Human",
+    "Wozefaries",
+    "Darfaries",
+    "Cruro"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "Takeo is technically human"
+  },
+  {
+   "q": "Who is Maiara's identical twin sister?",
+   "options": [
+    "Yacamim",
+    "Nina",
+    "Eori",
+    "Eiri"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "appears to be the same as her identical sister, Yacamim"
+  },
+  {
+   "q": "Who is Itanema's father?",
+   "options": [
+    "Sinoi",
+    "Kibe",
+    "Gabiro",
+    "Itagiba"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "with the help of her father, Sinoi"
+  },
+  {
+   "q": "Fernan was a well-known adventurer of which tier?",
+   "options": [
+    "Sapphire",
+    "Pearl",
+    "Amethyst",
+    "Aquamarine"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "was a fairly well-known sapphire adventurer"
+  },
+  {
+   "q": "Who became Gabiro's apprentice?",
+   "options": [
+    "Kibe",
+    "Eori",
+    "Sora",
+    "Rimir"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "becoming Gabiro's apprentice"
+  },
+  {
+   "q": "What role did Alford's love of farming land him?",
+   "options": [
+    "The Dirt King, also called Farm King",
+    "The Booze King",
+    "The King of Gandew",
+    "The Courtroom Scientist"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "landed him the Dirt King, also called Farm King, role"
+  },
+  {
+   "q": "Who is \"the most friendly King of Gandew in the books\"?",
+   "options": [
+    "Nooru",
+    "Tarou",
+    "Francisco",
+    "Hiromi"
+   ],
+   "right": 0,
+   "source": "characters.md",
+   "line": "is, without a doubt, the most friendly King of Gandew in the books"
+  },
+  {
+   "q": "Which faction began as Toleridemian men who turned bandit for extra beer money?",
+   "options": [
+    "Beer Balls",
+    "Bagarisa Brothers",
+    "Fallen Tree",
+    "Blue Wozens"
+   ],
+   "right": 0,
+   "source": "factions.md",
+   "line": "A small group of Toleridemian men that turned into banditry to get extra beer money."
+  },
+  {
+   "q": "Which faction was formed by ex-adventurers fed up with predatory revival fees?",
+   "options": [
+    "Fallen Tree",
+    "Hidden Soreno",
+    "Black Sapphires",
+    "Pussy Power"
+   ],
+   "right": 0,
+   "source": "factions.md",
+   "line": "A group of ex-adventurers who fell from grace after growing discontent with the predatory revival fees"
+  },
+  {
+   "q": "The Bagarisa Brothers want to replace Forway Law with which law?",
+   "options": [
+    "Sundeath law",
+    "Gandew Common Duel Law",
+    "Sanbi law",
+    "Lishies law"
+   ],
+   "right": 0,
+   "source": "factions.md",
+   "line": "wants to implement Sundeath law"
+  },
+  {
+   "q": "Which faction runs a franchise selling the banned drug Magina?",
+   "options": [
+    "Black Magina",
+    "Black Sapphires",
+    "Beer Balls",
+    "Blue Wozens"
+   ],
+   "right": 0,
+   "source": "factions.md",
+   "line": "except those who want to get high off Magina"
+  },
+  {
+   "q": "What do older texts call soul energy?",
+   "options": [
+    "Soul fire",
+    "Soul strands",
+    "Black honey",
+    "Nari"
+   ],
+   "right": 0,
+   "source": "science-soul-energy.md",
+   "line": "also referred to as soul fire in older texts"
+  },
+  {
+   "q": "\"Detachment\" is the technical term for what?",
+   "options": [
+    "Soul death",
+    "Fainting",
+    "Sleep",
+    "Aging"
+   ],
+   "right": 0,
+   "source": "science-soul-energy.md",
+   "line": "detachment (a.k.a technical term for soul death)"
+  },
+  {
+   "q": "The body is an instantiation of a blueprint. What is the blueprint?",
+   "options": [
+    "The soul",
+    "The parents' blood",
+    "A nari stone",
+    "The badge"
+   ],
+   "right": 0,
+   "source": "science-soul-energy.md",
+   "line": "the body is nothing but an instantiation of a blueprint, in this case, the soul"
+  },
+  {
+   "q": "Where do Walking Hearts form?",
+   "options": [
+    "In the irradiated zones of Hifuna",
+    "In the caverns below Blood",
+    "In Black Sapphire trees",
+    "In the Sundeath desert"
+   ],
+   "right": 0,
+   "source": "science-walking-heart.md",
+   "line": "created by geological processes within the irradiated zones of Hifuna"
+  },
+  {
+   "q": "A red Walking Heart grants what?",
+   "options": [
+    "Strength",
+    "Stamina",
+    "Intelligence",
+    "Agility"
+   ],
+   "right": 0,
+   "source": "science-walking-heart.md",
+   "line": "Strength (Red)"
+  },
+  {
+   "q": "What does a red nari bomb signal mean?",
+   "options": [
+    "Help",
+    "Retreat",
+    "Safe to go ahead",
+    "Conquered"
+   ],
+   "right": 0,
+   "source": "science-nari-bombs-stones.md",
+   "line": "Red: Help."
+  },
+  {
+   "q": "What does a nari stone look like when it is full?",
+   "options": [
+    "A bluish, liquid-looking glow",
+    "Hollow, like a diamond",
+    "Pitch black",
+    "Bright red"
+   ],
+   "right": 0,
+   "source": "science-nari-bombs-stones.md",
+   "line": "When filled, it gives off a bluish hue"
+  },
+  {
+   "q": "Nari stones are, more precisely, processed what?",
+   "options": [
+    "Nari worm scales",
+    "Walking Hearts",
+    "Black Sapphire bark",
+    "Fossilised soul wood"
+   ],
+   "right": 0,
+   "source": "science-nari-bombs-stones.md",
+   "line": "processed nari worm scales"
+  },
+  {
+   "q": "What do Bagarisas set alight to rush at you?",
+   "options": [
+    "Their tusks",
+    "Their tails",
+    "Their hooves",
+    "Their ears"
+   ],
+   "right": 0,
+   "source": "fauna.md",
+   "line": "lighting up their tusks in flames to rush toward you"
+  },
+  {
+   "q": "Which animal is the backbone of the interkingdom mail courier service?",
+   "options": [
+    "Winga",
+    "Sayna",
+    "Egua",
+    "Yuyta"
+   ],
+   "right": 0,
+   "source": "fauna.md",
+   "line": "they are the backbone of the interkingdom Winga mail courier services"
+  },
+  {
+   "q": "Which small desert creature do Sundeath citizens worship, in some sense?",
+   "options": [
+    "Sayna",
+    "Legunia",
+    "Fihi",
+    "Ptaina"
+   ],
+   "right": 0,
+   "source": "fauna.md",
+   "line": "Worshiped in some sense by the Sundeath citizens"
+  },
+  {
+   "q": "Which animal is \"truly a staple of Gandew\"?",
+   "options": [
+    "Wooly",
+    "Fanchaki",
+    "Lansha",
+    "Bagarisa"
+   ],
+   "right": 0,
+   "source": "fauna.md",
+   "line": "Wooly is truly a staple of Gandew."
+  },
+  {
+   "q": "Where are Nari Worms native to?",
+   "options": [
+    "The underground caverns below Blood",
+    "The deserts around Gandew",
+    "Lukewarm Lake",
+    "Endlessfog"
+   ],
+   "right": 0,
+   "source": "beasts.md",
+   "line": "Nari Worms are native to the underground caverns below Blood."
+  },
+  {
+   "q": "How many arms do Trunk People have?",
+   "options": [
+    "Four",
+    "Two",
+    "Six",
+    "Eight"
+   ],
+   "right": 0,
+   "source": "beasts.md",
+   "line": "easily recognizable by their four arms"
+  },
+  {
+   "q": "Forway set one pearl as the value of one Bagabone of what?",
+   "options": [
+    "Freshly picked Gyut",
+    "Carbey grain",
+    "Siguash",
+    "Basi pulp"
+   ],
+   "right": 0,
+   "source": "flora.md",
+   "line": "one Bagabone (about one kg) of freshly picked gyut"
+  },
+  {
+   "q": "About how tall is a Tastyleaf tree?",
+   "options": [
+    "104 meters",
+    "15 meters",
+    "40 meters",
+    "300 meters"
+   ],
+   "right": 0,
+   "source": "flora.md",
+   "line": "measuring about 104 meters tall"
+  },
+  {
+   "q": "Domar Carbey was made by crossbreeding Carbey with what?",
+   "options": [
+    "Wood People",
+    "Gyut",
+    "Soul Tree",
+    "Trunk People"
+   ],
+   "right": 0,
+   "source": "flora.md",
+   "line": "by crossbreeding with Wood People"
+  },
+  {
+   "q": "What must you do before cooking Cadioca?",
+   "options": [
+    "Soak it in a river for two days, then dry it in the sun for three",
+    "Boil it twice",
+    "Bury it for a week",
+    "Nothing: it's safe raw"
+   ],
+   "right": 0,
+   "source": "flora.md",
+   "line": "soak it in a river for two days and then let it dry in the sun for three days"
+  }
+ ]
+}

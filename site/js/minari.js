@@ -82,6 +82,23 @@
       if (keep !== false) { log.unshift(text); log = log.slice(0, 8); }
     }
     function oppName() { return msg('o_' + S.opp); }
+    // Save (#151): matches won, lost and drawn against each opponent, in this browser only (data-save, PRIVACY.md).
+    var KEY = root.getAttribute('data-save') || '';
+    function loadSave() { if (!KEY) return {}; try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+    function saveSummary() {
+      var s = loadSave(), w = 0, l = 0;
+      Object.keys(s).forEach(function (k) { w += s[k].w || 0; l += s[k].l || 0; });
+      if (KEY && (w || l)) root.dispatchEvent(new CustomEvent('fasttab:summary', { bubbles: true, detail: msg('summary', { w: w, l: l }) }));
+    }
+    function record(over) {
+      if (!KEY) return;
+      var s = loadSave(), o = s[S.opp] = s[S.opp] || {};
+      var k = over === 'you' ? 'w' : over === 'ai' ? 'l' : 'd';
+      o[k] = (o[k] || 0) + 1;
+      try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { /* private mode */ }
+      saveSummary();
+    }
+    saveSummary();
     function who(side) { return side === 'you' ? msg('you') : oppName(); }
 
     // ---------------------------------------------------------------- powers
@@ -255,6 +272,7 @@
         S.over = S.wins.you === S.wins.ai ? 'draw' : S.wins.you > S.wins.ai ? 'you' : 'ai';
       }
       if (S.over) lines.push(S.over === 'you' ? msg('matchWin') : S.over === 'ai' ? msg('matchLose', { opp: oppName() }) : msg('matchDraw'));
+      if (S.over) record(S.over);
       S.summary = lines;
       say(lines.join(' '), false);
       log = [];
