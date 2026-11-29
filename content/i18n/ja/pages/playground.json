@@ -7,6 +7,10 @@
   "en": "Base: {flora}",
   "t": "台座：{flora}"
  },
+ "01350c6c2d89": {
+  "en": "Guess the picture: which book and chapter it's from, or which character, race, beast, animal or plant it shows. A Bagarisa keeps the score and gives you one freebie per game.",
+  "t": "絵を当てよう：どの本のどの章のものか、またはどんな人物、種族、獣、動物、植物が描かれているか。バガリサがスコアをつけて、1ゲームに1回ヒントをくれるよ。"
+ },
  "016c526a1d2a": {
   "en": "Rounds won: you {you}, {opp} {them}",
   "t": "勝ったラウンド：あなた {you}、{opp} {them}"
@@ -19,6 +23,42 @@
   "en": "Flying",
   "t": "飛行"
  },
+ "043b80b82d71": {
+  "en": "Snort! I'm a Bagarisa. Guess the picture, and press me once if you need a freebie.",
+  "t": "フゴッ！ぼくはバガリサ。絵を当ててね。ヒントが欲しいときは1回だけ押して。"
+ },
+ "04ac87a32c0e": {
+  "en": "What in the World Is That?",
+  "t": "これっていったい何？"
+ },
+ "04e735193102": {
+  "en": "Ask the Bagarisa for a freebie (one per game)",
+  "t": "バガリサにヒントをもらう（1ゲームに1回）"
+ },
+ "05c3417afc31": {
+  "en": "Snort! Two of those were never it.",
+  "t": "フゴッ！そのうち二つは絶対に違うよ。"
+ },
+ "06af0a4deb4c": {
+  "en": "Readable",
+  "t": "読める"
+ },
+ "06f276e74283": {
+  "en": "Out of This World Trivia",
+  "t": "異世界トリビア"
+ },
+ "06fff4636514": {
+  "en": "Which race is this?",
+  "t": "これはどの種族？"
+ },
+ "0789761e4ede": {
+  "en": "Not quite: it’s {answer}.",
+  "t": "惜しい：{answer}だよ。"
+ },
+ "081c30f49640": {
+  "en": "Circles {n}",
+  "t": "丸 {n}"
+ },
  "08271419319f": {
   "en": "Shield",
   "t": "盾"
@@ -26,6 +66,10 @@
  "0a27a3b002bc": {
   "en": "Round {n}",
   "t": "第{n}ラウンド"
+ },
+ "0badd524767c": {
+  "en": "Best {n} / {total}",
+  "t": "ベスト {n} / {total}"
  },
  "0bf9322efcf3": {
   "en": "Final score: {you} {youScore}, {rival} {rivalScore}. {verdict}",
@@ -43,6 +87,10 @@
   "en": "monster",
   "t": "怪物"
  },
+ "0e9921bd616e": {
+  "en": "Not bad at all.",
+  "t": "なかなかやるね。"
+ },
  "11b7f08bcb49": {
   "en": "{player} snipes the {colour} territory ({points}).",
   "t": "{player} が{colour}のテリトリーを狙い撃ち（{points}）。"
@@ -50,6 +98,26 @@
  "19e17a057b61": {
   "en": "Your turn: press Throw (or Space) when the aim is where you want it.",
   "t": "あなたの番：狙いが定まったら「投げる！」（またはスペース）を押せ。"
+ },
+ "1ac239fc6c11": {
+  "en": "Which book and chapter is this from?",
+  "t": "これはどの本のどの章？"
+ },
+ "1bada976d1b0": {
+  "en": "Delete my saves",
+  "t": "セーブを削除"
+ },
+ "1d360d82bc9a": {
+  "en": "Your game saves were deleted.",
+  "t": "ゲームのセーブを削除しました。"
+ },
+ "20540c18615c": {
+  "en": "Delete every game's saved scores and progress in this browser? Your settings stay.",
+  "t": "このブラウザーに保存された、すべてのゲームのスコアと進み具合を削除しますか？設定はそのまま残ります。"
+ },
+ "20b2a58277ea": {
+  "en": "Ten questions about the series, from everything public on this website: the world, its people, its creatures and the novel. Each answer links to the page that has it.",
+  "t": "シリーズについての10問。このサイトで公開されているすべてから出題：世界、人々、生き物、そして小説。答えはそれぞれ、それが載っているページにリンクしています。"
  },
  "20f062e88b88": {
   "en": "−{n} to the strongest opposing statue in its lane",
@@ -62,6 +130,10 @@
  "2222ccdea406": {
   "en": "+{n} at height {h} or more",
   "t": "高さ {h} 以上で +{n}"
+ },
+ "2260ce493064": {
+  "en": "Digits",
+  "t": "数字"
  },
  "227af057c460": {
   "en": "never weaker than its carving",
@@ -91,13 +163,37 @@
   "en": "ignores lower ground",
   "t": "低い地形を無視する"
  },
+ "28665ad96cb1": {
+  "en": "Finaies scribe!",
+  "t": "フィナイエスの書記！"
+ },
  "28a2784f6046": {
   "en": "You found the nari stone in {name}!",
   "t": "あなたが{name}の中にナリストーンを見つけた！"
  },
+ "2af9d498f852": {
+  "en": "Expand all",
+  "t": "すべて開く"
+ },
+ "2cc42c6ef156": {
+  "en": "Next question",
+  "t": "次の問題"
+ },
+ "2da48b950c82": {
+  "en": "A pixel-art Bagarisa",
+  "t": "ドット絵のバガリサ"
+ },
  "2f157d7130ab": {
   "en": "Choose a statue for your nari stone first.",
   "t": "まずナリストーンを隠す像を選べ。"
+ },
+ "2f38169a712e": {
+  "en": "Trace",
+  "t": "なぞる"
+ },
+ "2f593d95b71e": {
+  "en": "Next picture",
+  "t": "次の絵"
  },
  "3199ea056253": {
   "en": "animal",
@@ -107,6 +203,14 @@
   "en": "Your battalion",
   "t": "あなたの部隊"
  },
+ "32aac6c6331f": {
+  "en": "Clean hand",
+  "t": "きれいな字"
+ },
+ "355fd43d6b15": {
+  "en": "I'd guess, but my tusks are better at roasting than reading.",
+  "t": "当ててみたいけど、ぼくの牙は読むより焼くほうが得意なんだ。"
+ },
  "38d4249ff036": {
   "en": "⏱ {seconds}s · darts: {you} {youLeft}, {rival} {rivalLeft}",
   "t": "⏱ {seconds}s · ダーツ：{you} {youLeft}、{rival} {rivalLeft}"
@@ -114,6 +218,14 @@
  "39db64b96126": {
   "en": "{opp} wins the match.",
   "t": "対局は{opp}の勝ち。"
+ },
+ "39fc72124884": {
+  "en": "Undo",
+  "t": "元に戻す"
+ },
+ "3a5e6dcf1a7e": {
+  "en": "Question {n} of {total}",
+  "t": "{total}問中{n}問目"
  },
  "3d254c73066e": {
   "en": "None left.",
@@ -123,6 +235,10 @@
   "en": "No base",
   "t": "台座なし"
  },
+ "3ff6c5cba4e4": {
+  "en": "Time to open the Gallery!",
+  "t": "ギャラリーを開く時間だ！"
+ },
  "40e405b6605c": {
   "en": "I haven’t heard of that, but yeah, I prefer targeting the yellow ones, as those are worth more if you snipe all territories.",
   "t": "そんなのは聞いたことないが、まあ、俺は黄色を狙うのが好きだな。全部のテリトリーを狙い撃ちすれば、そっちのほうが得点が高いから"
@@ -131,6 +247,10 @@
   "en": "You win round {n}.",
   "t": "第{n}ラウンドはあなたの勝ち。"
  },
+ "421ace2ed5a5": {
+  "en": "Time for some World Lore reading!",
+  "t": "世界観を読む時間だ！"
+ },
  "42766efba402": {
   "en": "Middle ring",
   "t": "中間の輪"
@@ -138,6 +258,10 @@
  "42ae6cb3cd8f": {
   "en": "Time! The room starts to move too much…",
   "t": "時間切れ！部屋が動きすぎ始めた…"
+ },
+ "43c12fb51115": {
+  "en": "From memory",
+  "t": "記憶で"
  },
  "449177d90198": {
   "en": "its power stays hidden until the lanes are counted",
@@ -151,9 +275,25 @@
   "en": "Battlefield: {region}",
   "t": "戦場：{region}"
  },
+ "47bba53e2da0": {
+  "en": "By rule, the circles come after the character is finished.",
+  "t": "決まりとして、丸は文字を書き終えてから描くんだ。"
+ },
+ "47f53f079a30": {
+  "en": "You got {score} out of {total}.",
+  "t": "{total}問中{score}問正解。"
+ },
+ "489f4877244a": {
+  "en": "Score",
+  "t": "スコア"
+ },
  "4a4331759c36": {
   "en": "<a href=\"/lore/pastimes/#minari\">Minari</a>, the carved-statue game played in Sanbi Castle's game room: a working prototype, against Nina, Aurora or Neferteri.",
   "t": "<a href=\"/lore/pastimes/#minari\">ミナリ</a>、サンビ城の遊戯室で遊ばれる彫像のゲーム：実際に遊べる試作版で、相手はニナ、アウロラ、ネフェルテリから選べる。"
+ },
+ "4beb28549bd9": {
+  "en": "That one's a head-scratcher. Good thing I have tusks.",
+  "t": "これは頭を抱える問題だね。牙があってよかった。"
  },
  "4c660686dc07": {
   "en": "His first dart clings, then falls. The second lands on a green territory near the centre.",
@@ -162,6 +302,10 @@
  "4c9a82ce72ca": {
   "en": "blue",
   "t": "青"
+ },
+ "4caa24b07941": {
+  "en": "Snort. Take your time.",
+  "t": "フゴッ。ゆっくりでいいよ。"
  },
  "4d2751b25828": {
   "en": "Kinda? Was the board always this big and colored? I thought it was rounded too— OH YEAH! The center is worth more, right?",
@@ -187,6 +331,14 @@
   "en": "no stone inside.",
   "t": "中は空っぽ。"
  },
+ "5414ef32c370": {
+  "en": "Keep going. My tusks are warming up.",
+  "t": "その調子。牙が温まってきたよ。"
+ },
+ "5488037902a3": {
+  "en": "Freebie: 1 left",
+  "t": "ヒント：残り1回"
+ },
  "5719e9acd479": {
   "en": "The table has <strong>5 lanes</strong>. Each lane has a square on your side and one on theirs, with a terrain and a height. A statue on its home terrain gets <strong>+2</strong>; standing higher than the square across gives <strong>+1 per level</strong>, lower gives the same as a minus.",
   "t": "テーブルには<strong>5本のレーン</strong>がある。各レーンには自分の側と相手の側にマスがひとつずつあり、それぞれに地形と高さがある。ホームの地形に立つ像は<strong>+2</strong>。向かいのマスより高ければ<strong>1段ごとに+1</strong>、低ければ同じだけマイナスになる。"
@@ -195,9 +347,17 @@
   "en": "Play again",
   "t": "もう一度プレイ"
  },
+ "59575f9cc841": {
+  "en": "Who is this?",
+  "t": "これは誰？"
+ },
  "595f9c0beff7": {
   "en": "{name} is eliminated: {result}",
   "t": "{name}は脱落：{result}"
+ },
+ "597c8a1dd4f7": {
+  "en": "Start on the left: Vraki is written left to right.",
+  "t": "左から始めて：ヴラキ文字は左から右へ書くよ。"
  },
  "5ad1c0fc4343": {
   "en": "{who} passed.",
@@ -215,13 +375,33 @@
   "en": "Lane {n}: tied, {a} to {b}.",
   "t": "レーン{n}：引き分け、{a} 対 {b}。"
  },
+ "688bd64ff7be": {
+  "en": "Draw the character on the grid first.",
+  "t": "まずはマスに文字を書いてね。"
+ },
  "69b0b68def54": {
   "en": "SEE? It’s all about mindset! You know what, Harry? You’re cool! So why not play a bit of territory snipping to celebrate?",
   "t": "だろ？ 全部考え方次第なんだよ！ なあ、ハリー？ お前、いい奴だな！ だから、祝いにテリトリー・スナイプでも一勝負しようぜ？"
  },
+ "69ce638bb9be": {
+  "en": "Picture {n}",
+  "t": "絵 {n}"
+ },
  "6cd280647632": {
   "en": "{name}, {kind}, power {power}, home: {terrains}{traits}",
   "t": "{name}、{kind}、パワー {power}、ホーム：{terrains}{traits}"
+ },
+ "6e7d95f75bfe": {
+  "en": "Hmm. I've seen that one in the woods. Or was it on a menu?",
+  "t": "うーん。森で見たことがあるような。それともメニューだったかな？"
+ },
+ "719ea396ad92": {
+  "en": "Clear",
+  "t": "消す"
+ },
+ "738056da909b": {
+  "en": "Marks",
+  "t": "記号"
  },
  "7468786df7e7": {
   "en": "Your flora bases",
@@ -230,6 +410,10 @@
  "76262d314611": {
   "en": "Territory Snipping: turn your phone sideways",
   "t": "テリトリー・スナイプ：スマホを横向きに"
+ },
+ "76857bb6b9d3": {
+  "en": "Perfect score! A true scholar of the four kingdoms.",
+  "t": "満点！四王国の真の学者だ。"
  },
  "78981b123f83": {
   "en": "When both sides have passed, each lane goes to the side with more power there. The losing side's statues in that lane are <strong>eliminated</strong>, and you see whether the nari stone was inside.",
@@ -243,9 +427,29 @@
   "en": "{n} pt",
   "t": "{n} 点"
  },
+ "7b073960fe9b": {
+  "en": "Shaky",
+  "t": "ふらふら"
+ },
+ "7c22e74fbcd1": {
+  "en": "Which beast is this?",
+  "t": "これはどの獣？"
+ },
+ "7e8a17494c13": {
+  "en": "Writing area: draw {what} with your finger, a pen or the mouse",
+  "t": "書く場所：{what} を指、ペン、マウスで書いてね"
+ },
  "7e99995a1667": {
   "en": "Choose your opponent",
   "t": "相手を選べ"
+ },
+ "82d4f0ac32e3": {
+  "en": "Stay closer to the guide: the red ring shows where it drifted.",
+  "t": "もっとお手本に近づけて：赤い輪がずれた場所だよ。"
+ },
+ "82f80f9c7fed": {
+  "en": "Lower case",
+  "t": "小文字"
  },
  "85a1ecacad2c": {
   "en": "That’s the spirit! … You played this before, right?",
@@ -255,6 +459,14 @@
   "en": "hides your nari stone",
   "t": "あなたのナリストーンを隠している"
  },
+ "867dfafa43c9": {
+  "en": "Upper case letters need their circles, on the right dots.",
+  "t": "大文字には正しい点に丸が必要だよ。"
+ },
+ "87db1bfd6993": {
+  "en": "Psst… press me if you're stuck. Once.",
+  "t": "ねえ……困ったら押して。1回だけね。"
+ },
  "8845064f5b91": {
   "en": "+{n} to a {kind}",
   "t": "{kind}に +{n}"
@@ -263,6 +475,10 @@
   "en": "Choose the statue that hides your nari stone.",
   "t": "ナリストーンを隠す像を選べ。"
  },
+ "8b60dec779bd": {
+  "en": "See my score",
+  "t": "スコアを見る"
+ },
  "8bf12a38bad0": {
   "en": "Throw!",
   "t": "投げる！"
@@ -270,6 +486,18 @@
  "8c8d4feff7de": {
   "en": "Your nari stone is inside {name}.",
   "t": "あなたのナリストーンは{name}の中だ。"
+ },
+ "8d2fcba6cb84": {
+  "en": "Open one to play. Scores and progress are saved in this browser only, and the address keeps track of which games are open, so you can share a link with the same ones open.",
+  "t": "開いて遊ぼう。スコアと進み具合はこのブラウザーにだけ保存され、どのゲームを開いているかはアドレスに残るので、同じゲームが開いた状態のリンクを共有できます。"
+ },
+ "8db9958d3183": {
+  "en": "Snort! Ten questions, one freebie. Press me when you need it.",
+  "t": "フゴッ！10問で、ヒントは1回。必要なときに押してね。"
+ },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "ヴラキ文字の書き取り練習"
  },
  "905cb326c779": {
   "en": "You",
@@ -287,6 +515,10 @@
   "en": "That square is full.",
   "t": "そのマスはもう埋まっている。"
  },
+ "943951a13f44": {
+  "en": "Perfect score! You know this world inside out.",
+  "t": "満点！この世界を知り尽くしてるね。"
+ },
  "94e6a3ea4d1f": {
   "en": "Turn your phone sideways to play.",
   "t": "スマホを横向きにして遊ぼう。"
@@ -299,6 +531,10 @@
   "en": "yellow",
   "t": "黄色"
  },
+ "973ffc8fb2ce": {
+  "en": "Impressive. You've done your reading.",
+  "t": "すごい。しっかり読んでるね。"
+ },
  "98dc61652f7c": {
   "en": "{opp} is choosing…",
   "t": "{opp}が選んでいる…"
@@ -306,6 +542,10 @@
  "992fb4c6838e": {
   "en": "{you} wins, somehow!",
   "t": "{you} が勝った、なんとか！"
+ },
+ "9a372745e1d3": {
+  "en": "{n} / 100",
+  "t": "{n} / 100"
  },
  "9bdcbc1f38da": {
   "en": "You’re coolio too!",
@@ -315,6 +555,14 @@
   "en": "Snow",
   "t": "雪原"
  },
+ "9e3dce25d3b3": {
+  "en": "Best {n} pts · won {w}",
+  "t": "ベスト {n}点 · {w}勝"
+ },
+ "a5d04c7be8ad": {
+  "en": "Picture {n} of {total}",
+  "t": "{total}枚中{n}枚目"
+ },
  "a691267c5647": {
   "en": "{rival} wins.",
   "t": "{rival} の勝ち。"
@@ -322,6 +570,22 @@
  "a75be8f0bded": {
   "en": "Cancelled! Both darts on the {colour} territory are out.",
   "t": "キャンセル！{colour}のテリトリーのダーツは両方アウト。"
+ },
+ "a7b93d2128e8": {
+  "en": "Mode",
+  "t": "モード"
+ },
+ "a7ea49b1ea92": {
+  "en": "Shape {n}",
+  "t": "形 {n}"
+ },
+ "a82df7fa419d": {
+  "en": "Freebie used",
+  "t": "ヒント使用済み"
+ },
+ "a93b5aa0e8e7": {
+  "en": "Practise",
+  "t": "練習"
  },
  "a93e8afda9a1": {
   "en": "Before the match, hide your <strong>nari stone</strong> inside one of your statues. Your opponent hides theirs too.",
@@ -331,6 +595,18 @@
   "en": "home: {terrains}",
   "t": "ホーム：{terrains}"
  },
+ "ad01daf7b325": {
+  "en": "Which animal is this?",
+  "t": "これはどの動物？"
+ },
+ "ad086cf55b83": {
+  "en": "Read more",
+  "t": "もっと読む"
+ },
+ "adc9674fd6f1": {
+  "en": "Lower case has no circles.",
+  "t": "小文字に丸はないよ。"
+ },
  "af503a976364": {
   "en": "a random {min} to +{max}",
   "t": "ランダムで {min} 〜 +{max}"
@@ -339,6 +615,10 @@
   "en": "purple",
   "t": "紫"
  },
+ "b283e57c7019": {
+  "en": "An illustration from #HusbandOutWorld: what is it?",
+  "t": "#HusbandOutWorld のイラスト：これは何？"
+ },
  "b2b52c2fc7c2": {
   "en": "Snipe all territories? That’s—different—I think. Can—can you explain?",
   "t": "全部のテリトリーを狙い撃ち？ それって——違いますね——たぶんせ——説明してもらえますか？"
@@ -346,6 +626,10 @@
  "b31d36c1c500": {
   "en": "Challenging",
   "t": "手ごわい"
+ },
+ "b5e1c3936c83": {
+  "en": "Won {w} · lost {l}",
+  "t": "{w}勝 · {l}敗"
  },
  "b8c8d91c4ad6": {
   "en": "Yellow centre",
@@ -383,6 +667,10 @@
   "en": "Just a hunk—that was me warming up! Now try to throw on a green section or anywhere else.",
   "t": "ちょっと待ってくれ——今のはウォームアップだ！さあ、緑の区画か、他のどこでもいいから投げてみろ"
  },
+ "c2f49e2d8b27": {
+  "en": "Draw the circle on the right dot.",
+  "t": "正しい点に丸を描いてね。"
+ },
  "c30902149f0e": {
   "en": "{opp}'s side",
   "t": "{opp}の側"
@@ -391,6 +679,10 @@
   "en": "{name}, power {power}",
   "t": "{name}、パワー {power}"
  },
+ "c6f39687c3f0": {
+  "en": "Upper case",
+  "t": "大文字"
+ },
  "c7abd16eb68f": {
   "en": "Brotha—you suck at this—Harry?",
   "t": "兄弟——お前これ下手だな——ハリー？"
@@ -398,6 +690,10 @@
  "c852360f55c1": {
   "en": "—Yea? So I play next?",
   "t": "——はい？ じゃあ、次は俺の番ですか？"
+ },
+ "c8cbc572c0a3": {
+  "en": "Bagarisa scratch",
+  "t": "バガリサの引っかき"
  },
  "c91b25d0e00d": {
   "en": "−{n} to every opposing statue in its lane",
@@ -415,6 +711,10 @@
   "en": "Final: {you} {youScore} · {rival} {rivalScore} · {verdict}",
   "t": "最終：{you} {youScore} · {rival} {rivalScore} · {verdict}"
  },
+ "cc843565f9d3": {
+  "en": "Write <a href=\"/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "<a href=\"/lore/language/#alphabet\">ヴラキ</a>文字を手で書いて採点してもらおう。どの文字も一本の続いた線で、左から右へ点を順に通る。大文字の丸は文字を書き終えてから描く。お手本をなぞっても、記憶だけで書いてもいい。"
+ },
  "ce31bd9a119b": {
   "en": "Nari stone",
   "t": "ナリストーン"
@@ -422,6 +722,14 @@
  "ce3c494a5e85": {
   "en": "Aiight!",
   "t": "よっしゃ！"
+ },
+ "cecbfe48d6b2": {
+  "en": "Right! It’s {answer}.",
+  "t": "正解！{answer}だよ。"
+ },
+ "cf84d0119bf9": {
+  "en": "Best: {n}",
+  "t": "ベスト：{n}"
  },
  "d0bb566c5184": {
   "en": "The match is a draw.",
@@ -443,6 +751,10 @@
   "en": "Your dart flies low and lodges in the wall below the board.",
   "t": "ダーツが低く飛んでボードの下の壁に刺さった。"
  },
+ "d26d55c7f815": {
+  "en": "Words",
+  "t": "単語"
+ },
  "d2c984ccb77d": {
   "en": "Each side has <strong>10 carved statues</strong> (Races, Fauna and Beasts) and <strong>4 flora bases</strong>. The creature a statue shows is its power.",
   "t": "それぞれ<strong>10体の彫像</strong>（種族・動物・魔獣）と<strong>4つの植物の台座</strong>を持つ。像が表す生き物が、その像のパワーだ。"
@@ -463,9 +775,17 @@
   "en": "Pass",
   "t": "パス"
  },
+ "d9dd83fa8696": {
+  "en": "Follow the dots in order, the way the line runs.",
+  "t": "線の流れに沿って、点を順番に通ってね。"
+ },
  "ddc8e3b2c330": {
   "en": "Your turn: choose a statue, then a square on your side.",
   "t": "あなたの番：像を選んでから、自分の側のマスを選べ。"
+ },
+ "ded0a5ddec17": {
+  "en": "Show me",
+  "t": "お手本"
  },
  "dfe153f0c577": {
   "en": "{who} placed {name} on a {flora} base, on {terrain} (power {power}).",
@@ -479,6 +799,10 @@
   "en": "{who} wins round {n}.",
   "t": "第{n}ラウンドは{who}の勝ち。"
  },
+ "e670c07caeed": {
+  "en": "I only know where the tasty roots grow. You're on your own.",
+  "t": "おいしい根っこがどこに生えてるかしか知らないんだ。あとは自分で頑張って。"
+ },
  "e818d1b014a8": {
   "en": "Lane {n}",
   "t": "レーン{n}"
@@ -486,6 +810,10 @@
  "e8e05bdea850": {
   "en": "Cloak",
   "t": "マント"
+ },
+ "e9505cde068e": {
+  "en": "You've clearly done your reading.",
+  "t": "しっかり読み込んでるね。"
  },
  "e99283406209": {
   "en": "Play the round of <a href=\"/lore/pastimes/#territory-snipping\">Territory Snipping</a> from Vol 2, as Harry, against Hiromi.",
@@ -498,6 +826,14 @@
  "ea71ac574d84": {
   "en": "Win more lanes to win the round. First to <strong>2 rounds</strong> wins, but finding the other side's nari stone wins at once.",
   "t": "より多くのレーンを取ればそのラウンドの勝ち。先に<strong>2ラウンド</strong>取った方が勝つが、相手のナリストーンを見つければその場で勝ちだ。"
+ },
+ "ec5fa319d807": {
+  "en": "Order {n}",
+  "t": "書き順 {n}"
+ },
+ "ec898362fe95": {
+  "en": "Collapse all",
+  "t": "すべて閉じる"
  },
  "ee61b8c6ee53": {
   "en": "Your statues",
@@ -515,9 +851,17 @@
   "en": "Painting your statues is just for looks.",
   "t": "像の色塗りは見た目だけ。"
  },
+ "f1084bbad3ee": {
+  "en": "One line {n}",
+  "t": "一筆 {n}"
+ },
  "f1b44b944d26": {
   "en": "{who} placed {name} on {terrain} (power {power}).",
   "t": "{who}：{name}を{terrain}に置いた（パワー {power}）。"
+ },
+ "f1ced004a51b": {
+  "en": "{n} characters mastered",
+  "t": "{n}文字マスター"
  },
  "f290164d1315": {
   "en": "Outer ring",
@@ -535,6 +879,10 @@
   "en": "Nina",
   "t": "ニナ"
  },
+ "f4a5825ca76b": {
+  "en": "Nicely done.",
+  "t": "よくできました。"
+ },
  "f4c2739717c4": {
   "en": "{terrain}, height {h}",
   "t": "{terrain}、高さ {h}"
@@ -546,6 +894,14 @@
  "f6db3f96e9e3": {
   "en": "Desert",
   "t": "砂漠"
+ },
+ "f747322eeea8": {
+  "en": "Not bad for a traveller.",
+  "t": "旅人にしては上出来。"
+ },
+ "f7485e974968": {
+  "en": "Keep the pen down: each letter is one continuous line.",
+  "t": "ペンを離さないで：どの文字も一本の続いた線だよ。"
  },
  "fa27d1b6d725": {
   "en": "+1 when outnumbered in its lane",
@@ -559,6 +915,14 @@
   "en": "Lane {n}: you win, {a} to {b}.",
   "t": "レーン{n}：あなたの勝ち、{a} 対 {b}。"
  },
+ "fcc1e4ad7386": {
+  "en": "Perfect. Now try it from memory.",
+  "t": "完璧。今度は記憶で書いてみよう。"
+ },
+ "fe4e96185a10": {
+  "en": "Which plant is this?",
+  "t": "これはどの植物？"
+ },
  "fe4f28f307a2": {
   "en": "Round {n} is a draw.",
   "t": "第{n}ラウンドは引き分け。"
@@ -570,5 +934,9 @@
  "feddfb10fb8d": {
   "en": "We all play at the same time. GO!",
   "t": "全員同時にやるんだ。行け！"
+ },
+ "ff407ea1af74": {
+  "en": "Smells like a tricky one.",
+  "t": "手ごわそうなにおいがする。"
  }
 }

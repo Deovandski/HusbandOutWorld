@@ -41,6 +41,15 @@ Status: **open** until answered. Asked as one batch on 2026-11-21 and answered t
   > Different glyphs that I added after. From the "hand drawn original illustrations" remove the "*" dupe and "-" from the misc illustrations.
 - **Change to the abridged text:** The table isn't abridged, so the fix is in `content/fixes.json`: the "-" column and the "%" column (which reused the "\*" picture) are removed from the Misc table on the website. Legacy is unchanged.
 
+### L4. How is a Vraki letter drawn? (answered)
+- **Asked:** 2026-11-28 (issue #151, for Vraki Writing Practice)
+- **Legacy text:** `Logo and Font/Vraki TypeFace - v2.png` draws each letter as one line across a dotted grid, with small circles on the uppercase ones; Vol 2 (Lab Soreno) shows Eori writing in one continuous line, letters joined at half height.
+- **Why:** Is each letter always one continuous line, entered on the left at mid-height and left on the right? Are the uppercase circles drawn after the line, or as you pass each dot?
+- **Answered:** 2026-11-28
+- **Answer (verbatim):**
+  > Yes, until you go to the next line. You can see the Vraki font for yourself, and by rule you always drawn the circles for uppercase after you finish the character. Put this in the world lore
+- **Change to the abridged text:** Alphabet: added "Each letter is one continuous line across a dotted grid: it enters on the left at mid-height, runs through its dots in order, and goes on into the next letter without lifting the pen, until the writing moves to the next line. Uppercase letters carry small circle markers, and by rule the circles are always drawn after the character is finished," with a link to Vraki Writing Practice on the Playground.
+
 ---
 
 ## Gaps filled from other Legacy sources

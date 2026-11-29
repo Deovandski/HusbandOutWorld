@@ -64,6 +64,13 @@ Every picture on the website opens bigger when pressed, in the one photo viewer 
 - **Dates:** without a `data-caption`, the viewer shows the alt text and then the date, in the page's language, when it knows one: `data-date="YYYY-MM-DD"` (or `data-date-label`), or a `YYYY-MM-DD` at the start of the file name.
 - **Opt out** with `data-no-zoom` on a picture or its container. The webcomic reader (`.wc-strip`), the header and nav are already skipped.
 
+## Playground and game saves
+The [Playground](https://www.husbandoutworld.com/playground/) lists every game as a FastTab (`fast_tab_html()`), A to Z, from `"playground"` in `content/site.json` (#151, from Deovandski/Deovandski's Playground). The same save standard is in Deovandski/Deovandski (`src/lib/saves.ts`).
+- **A new game** gets a row in `"games"` with the next free `n` (its permanent bit in the `?open=` share code: never change or reuse one) and a `save` key.
+- **Saves:** a game keeps only what's worth keeping (best scores, progress, its own settings) in local storage, never a cookie, never sent anywhere. Every key the site saves is listed in `"saves"` (with `"game": true` for games, so "Delete my saves" clears it), named in PRIVACY.md (the build stops if it isn't) and shown on `/debug/`.
+- **Summary fields:** a game reports its best (from its save) with a bubbling `fasttab:summary` event; its words live in the page so they get translated.
+- **The trivia bank** (`content/trivia.json`) only asks what's public on the website. Each question names its `source` (a doc in `Legacy/Public`) and the `line` that answers it; the build stops if the line isn't there. Log new ones in `content/qa/trivia.md`.
+
 ## Stats for nerds (`/debug/`)
 Settings › **DEBUG** opens `/debug/`, a black page with a terminal that types out what the build and the browser know (#146, from Deovandski-repo-template#19).
 - **Where things live:** the page is `debug_page()` in `tools/build.py`, with its rows in `DEBUG_SECTIONS` and its words in `DEBUG_WORDS`. The terminal is the reusable `terminal_screen_html()` (`site/js/terminal-screen.js`, `site/css/terminal-screen.css`). `site/js/debug.js` fills in the values in the browser. Build facts (commit, PR, run, tools, site size, the series' counts, translation % per language from `i18n.language_stats()`) are worked out at build time by `write_stats()` into `stats.json` at the site root, never in the browser.

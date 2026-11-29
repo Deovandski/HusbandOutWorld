@@ -396,7 +396,7 @@ def playground_game(lore_url):
     """The Playground game (content/site.json "playground") whose lore entry is at lore_url, or None."""
     return next((g for g in CFG.get('playground', {}).get('games', []) if g.get('lore') == lore_url), None)
 
-def iso_darts_html(game, title, uid):
+def iso_darts_html(game, title, uid, save='', heading=True):
     """Reusable component: the iso darts scene (script site/js/iso-darts.js, styles site/css/iso-darts.css),
     ported from Deovandski/Deovandski (IsoDarts.astro). `game` is the JSON in content/territory-snipping.json;
     `uid` keeps the SVG's ids apart when there are several on a page. Every word the game shows is written
@@ -417,12 +417,13 @@ def iso_darts_html(game, title, uid):
                'miss': 'He aims for the same green, and lands far above it, on purple.',
                'youWin': '{you} wins, somehow!', 'rivalWins': '{rival} wins.', 'draw': 'A draw!',
                'finalLive': 'Final score: {you} {youScore}, {rival} {rivalScore}. {verdict}',
-               'finalTally': 'Final: {you} {youScore} · {rival} {rivalScore} · {verdict}'}
+               'finalTally': 'Final: {you} {youScore} · {rival} {rivalScore} · {verdict}',
+               'summary': 'Best {n} pts · won {w}'}
     data = {k: v for k, v in game.items() if not k.startswith('_')}
     spans = ''.join(f'<span data-k="{k}">{esc(v)}</span>' for k, v in strings.items())
-    return f"""<div class="iso-darts" data-no-zoom data-game="{esc(json.dumps(data, ensure_ascii=False))}">
+    return f"""<div class="iso-darts" data-no-zoom{f' data-save="{esc(save)}"' if save else ''} data-game="{esc(json.dumps(data, ensure_ascii=False))}">
 <div class="iso-darts__strings" hidden>{spans}</div>
-<h3 class="iso-darts__title">{esc(title)}</h3>
+{f'<h3 class="iso-darts__title">{esc(title)}</h3>' if heading else ''}
 <div class="iso-darts__stage">
 <svg class="iso-darts__scene" viewBox="0 0 480 300" role="img" aria-label="An isometric tavern corner with a round, coloured dartboard on the wall">
 <defs><pattern id="{uid}-planks" width="24" height="12" patternUnits="userSpaceOnUse" patternTransform="matrix(0.866 0.5 -0.866 0.5 0 0)"><rect width="24" height="12" fill="#6b4524"/><path d="M0 11.5 H24 M12 0 V12" stroke="#4e311a" stroke-width="1"/></pattern></defs>
@@ -459,6 +460,7 @@ MINARI_STRINGS = {
     'roundWin': '{who} wins round {n}.', 'roundWinYou': 'You win round {n}.', 'roundDraw': 'Round {n} is a draw.',
     'found': '{who} found the nari stone in {name}!', 'foundYou': 'You found the nari stone in {name}!',
     'matchWin': 'You win the match!', 'matchLose': '{opp} wins the match.', 'matchDraw': 'The match is a draw.',
+    'summary': 'Won {w} · lost {l}',
     'again': 'Play again', 'nextRound': 'Next round', 'power': 'power {n}', 'home': 'home: {terrains}',
     'flying': 'Flying', 'armor': 'Armor', 'shield': 'Shield', 'cloak': 'Cloak',
     'flyingHelp': 'ignores lower ground', 'armorHelp': 'never weaker than its carving', 'shieldHelp': '+1 when outnumbered in its lane',
@@ -482,7 +484,7 @@ def minari_summary(game):
             f'(Races, Fauna and Beasts) and {game["rules"]["floraPerPlayer"]} flora bases, hides its nari stone in one statue, and plays over '
             f'{game["rules"]["lanes"]} lanes of terrain from the Lands of Vraki. Best of three rounds, or find the other side\'s nari stone.')
 
-def minari_html(game, uid, info):
+def minari_html(game, uid, info, save=''):
     """Reusable component: Minari, the carved-statue game (script site/js/minari.js, styles site/css/minari.css), #131.
     `game` is content/minari.json; `info` maps (topic slug, lore entry title) to {'anchor', 'img'} from the World Lore
     pages, so each statue's, base's, land's and opponent's name, picture and lore link come from Legacy (one source).
@@ -525,7 +527,7 @@ def minari_html(game, uid, info):
         'When both sides have passed, each lane goes to the side with more power there. The losing side\'s statues in that lane are <strong>eliminated</strong>, and you see whether the nari stone was inside.',
         f'Win more lanes to win the round. First to <strong>{game["rules"]["roundsToWin"]} rounds</strong> wins, but finding the other side\'s nari stone wins at once.',
         'Painting your statues is just for looks.'])
-    return (f'<div class="minari" id="{uid}-game" data-no-zoom data-game="{esc(json.dumps(data, ensure_ascii=False))}">'
+    return (f'<div class="minari" id="{uid}-game" data-no-zoom{f' data-save="{esc(save)}"' if save else ''} data-game="{esc(json.dumps(data, ensure_ascii=False))}">'
             f'<div class="minari__strings" hidden>{spans}</div>'
             f'<details class="minari__rules"><summary>How to play</summary><ul>{rules}</ul></details>'
             '<div class="minari__app"><p class="minari__noscript">Minari needs JavaScript to play.</p></div>'
@@ -549,6 +551,80 @@ def play_sideways_html(title, inner):
             '<button type="button" class="play-sideways__full" hidden>Play full screen</button>'
             '<button type="button" class="play-sideways__upright">Play upright instead</button>'
             f'</div><div class="play-sideways__game">{inner}</div></div>')
+
+def fast_tab_html(title, inner, id='', summary='', bit=None, title_html=None):
+    """Reusable component: a FastTab, a collapsible section in the style of Dynamics 365 F&O (script site/js/fast-tab.js,
+    styles site/css/fast-tab.css), ported from Deovandski/Deovandski (FastTab.astro) for #151. `bit` is its permanent
+    number in a share code (data-fasttabs-share on a container); `title_html` replaces the title (e.g. with a link)."""
+    attrs = (f' id="{esc(id)}"' if id else '') + (f' data-bit="{int(bit)}"' if bit is not None else '')
+    return (f'<details class="fasttab"{attrs}><summary class="fasttab__header">'
+            f'<span class="fasttab__title">{title_html or esc(title)}</span>'
+            f'<span class="fasttab__summary" data-fasttab-summary>{esc(summary)}</span>'
+            '<svg class="fasttab__chevron" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">'
+            '<path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+            f'</summary><div class="fasttab__body">{inner}</div></details>')
+
+QUIZ_WORDS = {
+    'round': 'Question {n} of {total}', 'score': 'Score', 'best': 'Best: {n}', 'summary': 'Best {n} / {total}',
+    'alt': 'Picture {n}', 'right': 'Right! It’s {answer}.', 'wrong': 'Not quite: it’s {answer}.',
+    'next': 'Next question', 'finish': 'See my score', 'end': 'You got {score} out of {total}.',
+    'endTop': 'Perfect score!', 'endHigh': 'You clearly know your way around.', 'endMid': 'Not bad at all.',
+    'endLow': 'Time for some reading!', 'again': 'Play again', 'hintLeft': 'Freebie: 1 left', 'hintUsed': 'Freebie used',
+    'freebie': 'Snort! Two of those were never it.', 'more': 'Read more',
+}
+
+def quiz_card_html(bank, answers=(), facts=(), chatter=(), words=None, helper='', helper_label='Ask for a freebie (one per game)',
+                   label='Quiz', save='', rounds=10, choices=4, track_seen=False, hello=''):
+    """Reusable component: a multiple-choice quiz with a score card and a helper (script site/js/quiz-card.js, styles
+    site/css/quiz-card.css), ported from Deovandski/Deovandski (PhotoQuiz.astro, #290) for #151, with the picture made
+    optional. `bank` is a list of picture questions {answer, kind, img, alt, more} (their answers come from `answers`,
+    [{key, name, kind, group}], with the words "ask_<kind>") or text questions {q, options, right, more} (`right` is
+    the index of the right option). `facts` [{key, text}] and `chatter` [text] are what the helper says; `words`
+    overrides QUIZ_WORDS. Every word is in the markup, so the translations reach it."""
+    w = dict(QUIZ_WORDS, **(words or {}))
+    items = []
+    for q in bank:
+        more = f' data-more="{esc(q["more"])}"' if q.get('more') else ''
+        if 'q' in q:
+            opts = ''.join(f'<li{" data-right" if i == q["right"] else ""}>{esc(o)}</li>' for i, o in enumerate(q['options']))
+            items.append(f'<li{more}><p>{esc(q["q"])}</p><ul>{opts}</ul></li>')
+        else:
+            items.append(f'<li data-answer="{esc(q["answer"])}" data-kind="{esc(q["kind"])}" data-img="{esc(q["img"])}" '
+                         f'data-alt="{esc(q.get("alt", ""))}"{more}></li>')
+    ans = ''.join(f'<li data-key="{esc(a["key"])}" data-kind="{esc(a["kind"])}" data-group="{esc(a.get("group", a["key"]))}">{esc(a["name"])}</li>' for a in answers)
+    fct = ''.join(f'<li data-key="{esc(f["key"])}">{esc(f["text"])}</li>' for f in facts)
+    cht = ''.join(f'<li>{esc(c)}</li>' for c in chatter)
+    strings = ''.join(f'<span data-k="{k}">{esc(v)}</span>' for k, v in w.items())
+    pic = any('q' not in q for q in bank)
+    side = (f'<aside class="quiz-card__side"><div class="quiz-card__score"><span class="quiz-card__score-label">{esc(w["score"])}</span>'
+            '<span class="quiz-card__score-n" aria-live="polite">0</span><span class="quiz-card__best"></span></div>'
+            + (f'<button type="button" class="quiz-card__helper" aria-label="{esc(helper_label)}">{helper}'
+               f'<span class="quiz-card__hint">{esc(w["hintLeft"])}</span></button>' if helper else '')
+            + f'<p class="quiz-card__bubble" aria-live="polite"{"" if hello else " hidden"}>{esc(hello)}</p></aside>')
+    return (f'<div class="quiz-card" data-quiz-card role="group" aria-label="{esc(label)}" data-rounds="{rounds}" data-choices="{choices}"'
+            + (f' data-save="{esc(save)}"' if save else '') + (' data-track-seen' if track_seen else '') + '>'
+            '<div class="quiz-card__board"><p class="quiz-card__round"></p>'
+            + ('<figure class="quiz-card__pic" data-no-zoom><img alt="" decoding="async"></figure>' if pic else '')
+            + '<p class="quiz-card__q" tabindex="-1"></p><div class="quiz-card__choices" role="group"></div>'
+            '<p class="quiz-card__feedback" aria-live="polite"></p>'
+            f'<p class="quiz-card__more" hidden><a href="#">{esc(w["more"])}</a></p>'
+            '<button type="button" class="quiz-card__next" hidden></button></div>'
+            '<div class="quiz-card__end" hidden><p class="quiz-card__end-text" aria-live="polite"></p><p class="quiz-card__end-verdict"></p>'
+            f'<button type="button" class="quiz-card__again">{esc(w["again"])}</button></div>'
+            + side +
+            f'<div class="quiz-card__strings" hidden>{strings}</div><ol class="quiz-card__bank" hidden>{"".join(items)}</ol>'
+            f'<ul class="quiz-card__answers" hidden>{ans}</ul><ul class="quiz-card__facts" hidden>{fct}</ul>'
+            f'<ul class="quiz-card__chatter" hidden>{cht}</ul></div>')
+
+def pixel_bagarisa_html(sprite, label='A Bagarisa'):
+    """Reusable component: a pixel-art Bagarisa (styles site/css/pixel-bagarisa.css), drawn into pixels at build time
+    from 32 x 32 shapes (pixel_sprite_svg(), no image file), after Illustrations/Fauna/Bagarisa.png, for #151.
+    `sprite` holds `body`, plus `asleep` and `awake` (eyes, lit tusks) drawn over it. Set data-awake="true" on the
+    element to wake it (quiz-card does while it talks). Its root is a <span>, so it can sit inside a button."""
+    box = tuple(sprite.get('box', (0, 3, 32, 25)))
+    return (f'<span class="pixel-bagarisa" role="img" aria-label="{esc(label)}">'
+            + pixel_sprite_svg(sprite['body'] + sprite['asleep'], cls='pixel-bagarisa__asleep', box=box)
+            + pixel_sprite_svg(sprite['body'] + sprite['awake'], cls='pixel-bagarisa__awake', box=box) + '</span>')
 
 INSTALL_APP_WORDS = {
     'install': 'Install app',
@@ -636,6 +712,13 @@ def debug_page():
               '<div class="term-dim" data-v="i18nSummary">...</div>', '<div data-langs-list hidden></div>',
               '<div class="term-gap"></div>', '<div class="term-hi">READY.</div>']
     words = ''.join(f'<span data-k="{k}">{esc(v)}</span>' for k, v in DEBUG_WORDS.items())
+    saves = CFG.get('saves', [])
+    if saves:
+        lines.insert(len(lines) - 6, '<div class="term-gap"></div>')
+        lines.insert(len(lines) - 6, f'<div class="term-h">{heading("SAVES")}</div>')
+        for sv in saves:
+            lines.insert(len(lines) - 6, f'<div class="term-row" data-row="save"><span class="term-k">{esc(sv["label"])}</span>'
+                                         f'<span class="term-v" data-save-key="{esc(sv["key"])}" data-v="save:{esc(sv["key"])}">...</span></div>')
     p.html = ('<h1 class="visually-hidden">Stats for nerds</h1>'
               '<noscript><p class="debug-noscript">Stats for nerds needs JavaScript: the browser fills in every value.</p></noscript>'
               + terminal_screen_html(''.join(lines), label='Stats for nerds', title='stats-for-nerds', wait=True, cls='debug-terminal',
@@ -748,8 +831,9 @@ def pixel_loader_html(text, label='Loading', shapes=None, image=None, spin=False
             f'<script src="{asset("/js/pixel-loader.js")}"></script>'
             '<noscript><style>[data-pixel-loader]{display:none!important}</style></noscript>')
 
-def pixel_sprite_svg(shapes, outline='#111'):
-    """The pixel loader's sprite: 32 x 32 shapes drawn into pixels as an <svg> (see pixel_loader_html())."""
+def pixel_sprite_svg(shapes, outline='#111', cls='pixel-loader__sprite', box=None):
+    """A pixel-art sprite: 32 x 32 shapes drawn into pixels as an <svg> (used by pixel_loader_html() and
+    pixel_bagarisa_html()). The view is cropped to the drawing, or set to `box` (x, y, w, h) so several layers line up."""
     g = [[None] * 32 for _ in range(32)]
     def put(x, y, c):
         if 0 <= x < 32 and 0 <= y < 32:
@@ -806,7 +890,9 @@ def pixel_sprite_svg(shapes, outline='#111'):
             minx, maxx, miny, maxy = min(minx, x), max(maxx, x + w), min(miny, y), max(maxy, y + 1)
             x += w
     vw, vh = max(1, maxx - minx), max(1, maxy - miny)
-    return (f'<svg class="pixel-loader__sprite" viewBox="{minx} {miny} {vw} {vh}" width="{vw}" height="{vh}" shape-rendering="crispEdges" aria-hidden="true">'
+    if box:
+        minx, miny, vw, vh = box
+    return (f'<svg class="{cls}" viewBox="{minx} {miny} {vw} {vh}" width="{vw}" height="{vh}" shape-rendering="crispEdges" aria-hidden="true">'
             + ''.join(runs) + '</svg>')
 
 def photo_viewer_html():
@@ -1017,6 +1103,7 @@ class Builder:
         self.glossary = []
         self.used_art = set()
         self.entry_info = {}  # (topic slug, entry title) -> {'anchor', 'img'}: lore entries other pages point at (Minari, #131)
+        self.chapter_art = []  # the novel's subchapter illustrations, for What in the World Is That? (#151)
 
     # ---- helpers
     def add(self, page):
@@ -1250,7 +1337,8 @@ class Builder:
                 self.used_art.add(img_src['src'])
             anchor = slugify(e['title'])
             layer = 'both' if pub_md and not is_meta else 'bts'
-            self.entry_info[(t['slug'], e['title'])] = {'anchor': anchor, 'img': img_src}
+            self.entry_info[(t['slug'], e['title'])] = {'anchor': anchor, 'img': img_src,
+                                                     'fact': first_sentences(pub_md, 220) if layer == 'both' else ''}
             if layer == 'bts':
                 hidden_count += 1
             page.toc.append((anchor, e['title'], layer, 'entry'))
@@ -1489,6 +1577,8 @@ class Builder:
                     mdp.append(f'## {s["n"]}\n\n![Subchapter illustration]({s["img"]})\n\n{smd}')
                     if info:
                         self.used_art.add(info['src'])
+                        self.chapter_art.append({'vol': v['title'].split(' - ')[0], 'chapter': t, 'n': ci, 'sub': s['n'],
+                                                 'img': info['url'], 'page': f'{curl}#part-{s["n"]}'})
                 cp.html = '\n'.join(parts)
                 cp.md_public = '\n\n'.join(mdp)
                 cp.desc = first_sentences('\n'.join('\n'.join(s['lines']) for s in ch['subs'][:1]) or t, 160)
@@ -1896,37 +1986,178 @@ class Builder:
         self.add(p)
 
     def build_playground(self):
-        """/playground/: interactive extras, linked from the homepage's "About the series" (#128)."""
+        """/playground/: interactive extras, linked from the homepage's "About the series" (#128). Every game is a
+        FastTab (#151), collapsed and A to Z, with a share code (?open=…) and live summary fields from its save."""
         pg = CFG.get('playground')
         if not pg:
             return
         p = Page('/playground/', pg['title'], 'About', desc=pg['blurb'])
-        parts = [f'<h1>{esc(pg["title"])}</h1>', f'<p class="lead">{esc(pg["blurb"])}</p>']
         md = [f'# {pg["title"]}', '', pg['blurb'], '']
-        css, js = ['/css/play-sideways.css'], ['/js/play-sideways.js']
-        for g in pg['games']:
-            game = json.load(open(os.path.join(CONTENT, g['data']), encoding='utf-8'))
-            intro = g['intro'].replace('{lore}', g['lore'])
+        css = ['/css/fast-tab.css', '/css/play-sideways.css']
+        js = ['/js/fast-tab.js', '/js/play-sideways.js', '/js/playground.js']
+        tabs = []
+        for g in sorted(pg['games'], key=lambda g: alpha_key(g['title'])):
+            intro = g['intro'].replace('{lore}', g.get('lore', ''))
             kind = g.get('component', 'iso-darts')
             if kind == 'minari':
-                inner, about = minari_html(game, g['id'], self.entry_info), minari_summary(game)
-            else:
-                inner = iso_darts_html(game, g['title'], g['id'])
+                game = json.load(open(os.path.join(CONTENT, g['data']), encoding='utf-8'))
+                inner, about = minari_html(game, g['id'], self.entry_info, g.get('save', '')), minari_summary(game)
+                inner = play_sideways_html(g['title'], inner)
+            elif kind == 'iso-darts':
+                game = json.load(open(os.path.join(CONTENT, g['data']), encoding='utf-8'))
+                inner = play_sideways_html(g['title'], iso_darts_html(game, g['title'], g['id'], g.get('save', ''), heading=False))
                 about = (f'An interactive darts game in the browser, played as {game["players"]["you"]["name"]} against '
                          f'{game["players"]["rival"]["name"]}: {len(game["script"])} lines of dialogue from Vol 2, then a '
                          f'{game["roundSeconds"]}-second round with {game["dartsPerPlayer"]} darts each.')
-            css.append(f'/css/{kind}.css'); js.append(f'/js/{kind}.js')
-            parts.append(f'<section class="playground-game" id="{g["id"]}"><h2>{esc(g["title"])}</h2>'
-                         f'<p>{intro}</p>'
-                         + play_sideways_html(g['title'], inner) + '</section>')
-            md += [f'## {g["title"]}', '', re.sub(r'<a href="([^"]+)">([^<]+)</a>', r'[\2](\1)', intro), '', about, '']
+            elif kind == 'picture-quiz':
+                inner, about = self.picture_quiz_html(g), ''
+                css += ['/css/pixel-bagarisa.css']
+            elif kind == 'trivia':
+                inner, about = self.trivia_html(g), ''
+                css += ['/css/pixel-bagarisa.css']
+            elif kind == 'stroke-practice':
+                inner, about = self.vraki_practice_html(g), ''
+            comp = {'picture-quiz': 'quiz-card', 'trivia': 'quiz-card'}.get(kind, kind)
+            css.append(f'/css/{comp}.css'); js.append(f'/js/{comp}.js')
+            tabs.append(fast_tab_html(g['title'], f'<p class="playground-intro">{intro}</p>{inner}', id=g['id'], bit=g['n']))
+            md += [f'## {g["title"]}', '', re.sub(r'<a href="([^"]+)">([^<]+)</a>', r'[\2](\1)', intro), '']
+            if about:
+                md += [about, '']
             p.search.append({'t': g['title'], 'u': f'/playground/#{g["id"]}', 's': pg['title'], 'x': re.sub(r'<[^>]+>', '', intro), 'b': False})
-        p.html = '\n'.join(parts)
+        game_keys = ' '.join(sv['key'] for sv in CFG.get('saves', []) if sv.get('game'))
+        p.html = '\n'.join([
+            f'<h1>{esc(pg["title"])}</h1>', f'<p class="lead">{esc(pg["blurb"])}</p>',
+            f'<p class="playground-note">{esc(pg["note"])}</p>',
+            f'<div class="playground" data-fasttabs-share="open">',
+            '<div class="fasttabs-toolbar">'
+            f'<button type="button" data-fasttabs="open">{esc(pg["words"]["expand"])}</button>'
+            f'<button type="button" data-fasttabs="close">{esc(pg["words"]["collapse"])}</button>'
+            f'<button type="button" class="playground-delete" data-keys="{esc(game_keys)}">{esc(pg["words"]["delete"])}</button>'
+            '</div>',
+            f'<p class="playground-deleted" role="status" hidden>{esc(pg["words"]["deleted"])}</p>'
+            f'<span class="playground-confirm" hidden>{esc(pg["words"]["confirm"])}</span>',
+            ''.join(tabs), '</div>'])
         p.md_public = '\n'.join(md)
         p.extra_css = list(dict.fromkeys(css))
         p.extra_js = list(dict.fromkeys(js))
         p.search.append({'t': pg['title'], 'u': '/playground/', 's': 'About', 'x': pg['blurb'], 'b': False})
         self.add(p)
+
+    def picture_quiz_html(self, g):
+        """What in the World Is That? (#151): the Gallery's characters, races, beasts, fauna and flora, and the novel's
+        subchapter illustrations, as picture questions. Facts are the first sentences of the public lore entries."""
+        excluded = set(CFG.get('gallery_exclude', []))
+        root = os.path.join(BTS, 'Illustrations')
+        kinds = {'Characters': ('character', 'characters'), 'Races': ('race', 'races'), 'Beasts': ('beast', 'beasts'),
+                 'Fauna': ('fauna', 'fauna'), 'Flora': ('flora', 'flora')}
+        skip = re.compile(g.get('skip', r'Cover|Guild|Family Pic|Skin Red Veins'), re.I)
+        entries = {}  # (topic, lower title) -> entry info
+        for (topic, title), info in self.entry_info.items():
+            entries[(topic, title.lower())] = (title, info)
+        def lore_for(topic, name):
+            hit = entries.get((topic, name.lower()))
+            if not hit:  # characters: the lore title may carry the full name ("Eiri Sanbi Royal")
+                for (tp, low), v in entries.items():
+                    if tp == topic and low.split()[0] == name.lower():
+                        hit = v
+                        break
+            return hit
+        bank, answers, facts, seen = [], {}, [], set()
+        for f in self.art.files:
+            relp = os.path.relpath(f, BTS).replace(os.sep, '/')
+            folder = os.path.relpath(os.path.dirname(f), root).split(os.sep)[0]
+            if relp in excluded or folder not in kinds:
+                continue
+            stem = os.path.splitext(os.path.basename(f))[0]
+            if skip.search(stem):
+                continue
+            kind, topic = kinds[folder]
+            if kind == 'character':
+                name = stem if stem.startswith('The ') else re.split(r'[\s(]', stem)[0]
+                name = g.get('names', {}).get(name, name)  # a file name spelled differently from the lore
+                group = name
+            else:
+                name = re.sub(r'\s*\(.*\)', '', stem)
+                name = name[:1].upper() + name[1:]
+                group = name
+            key = f'{kind}:{slugify(name)}'
+            info = self.media.file(f)
+            hit = lore_for(topic, name.split(' and ')[0])
+            answers.setdefault(key, {'key': key, 'name': name, 'kind': kind, 'group': f'{kind}:{slugify(group)}'})
+            more = f'/lore/{topic}/#{hit[1]["anchor"]}' if hit else '/gallery/'
+            bank.append({'answer': key, 'kind': kind, 'img': info['thumb'] if g.get('thumbs') else info['url'],
+                         'alt': g['words']['alt'], 'more': more})
+            if hit and hit[1].get('fact') and key not in seen:
+                seen.add(key)
+                facts.append({'key': key, 'text': hit[1]['fact']})
+        for c in self.chapter_art:
+            label = f'{c["vol"]} · {c["chapter"]}'
+            key = f'chapter:{slugify(label)}'
+            answers.setdefault(key, {'key': key, 'name': label, 'kind': 'chapter'})
+            bank.append({'answer': key, 'kind': 'chapter', 'img': c['img'], 'alt': g['words']['alt'], 'more': c['page']})
+        words = dict(g['words'])
+        sprite = CFG['playground']['bagarisa']
+        return quiz_card_html(bank, list(answers.values()), facts, g['chatter'], words=words,
+                              helper=pixel_bagarisa_html(sprite, sprite['label']), helper_label=words['helperLabel'],
+                              label=g['title'], save=g['save'], rounds=g.get('rounds', 10), hello=g.get('hello', ''))
+
+    def trivia_html(self, g):
+        """Out of This World Trivia (#151): 100 questions from content/trivia.json. Each one names the Legacy/Public
+        doc and the line that answers it; the build checks the line is really there (never invent lore) and links
+        the topic page that shows it."""
+        data = json.load(open(os.path.join(CONTENT, g['data']), encoding='utf-8'))
+        page_of = {}
+        for t in CFG['topics']:
+            for f in t.get('public', []):
+                page_of.setdefault(f, f'/lore/{t["slug"]}/')
+        page_of.update(data.get('pages', {}))
+        bank = []
+        for i, q in enumerate(data['questions']):
+            src = os.path.join(PUB, q['source']) if not q['source'].startswith('Legacy/') else os.path.join(ROOT, q['source'])
+            text = re.sub(r'\s+', ' ', re.sub(r'[*_\\]', '', open(src, encoding='utf-8').read()))
+            if re.sub(r'\s+', ' ', q['line']) not in text:
+                raise SystemExit(f'content/trivia.json question {i + 1}: its line isn\'t in {q["source"]}: {q["line"]!r}')
+            more = q.get('more') or page_of.get(q['source'])
+            if not more:
+                raise SystemExit(f'content/trivia.json question {i + 1}: no page shows {q["source"]}; add it to "pages"')
+            bank.append({'q': q['q'], 'options': q['options'], 'right': q['right'], 'more': more})
+        sprite = CFG['playground']['bagarisa']
+        words = dict(g['words'])
+        return quiz_card_html(bank, words=words, helper=pixel_bagarisa_html(sprite, sprite['label']),
+                              helper_label=words['helperLabel'], chatter=g['chatter'], label=g['title'], save=g['save'],
+                              rounds=g.get('rounds', 10), track_seen=True, hello=g.get('hello', ''))
+
+    def vraki_practice_html(self, g):
+        """Vraki Writing Practice (#151): the characters and words in the "practice" list, drawn on the reusable
+        stroke-practice component from content/vraki-strokes.json. The guide is the Vraki typeface itself."""
+        data = json.load(open(os.path.join(CONTENT, g['data']), encoding='utf-8'))
+        data = {'grid': data['grid'], 'glyphs': data['glyphs']}
+        w = g['words']
+        groups = []
+        for grp in g['practice']:
+            opts = ''.join(f'<option value=" ">{esc(w["space"])}</option>' if v == ' ' else
+                           f'<option value="{esc(v)}" translate="no">{esc(v)}</option>' for v in grp['items'])
+            groups.append(f'<optgroup label="{esc(grp["label"])}" data-k="grp{len(groups)}">{opts}</optgroup>')
+        # group names are attributes the translations can't reach, so the script sets them from the strings
+        w = dict(w, **{f'grp{i}': grp['label'] for i, grp in enumerate(g['practice'])})
+        strings = ''.join(f'<span data-k="{k}">{esc(v)}</span>' for k, v in w.items())
+        return (f'<div class="stroke-practice" data-stroke-practice data-save="{esc(g["save"])}" data-font="Vraki">'
+                '<div class="stroke-practice__bar">'
+                f'<label><span>{esc(w["pick"])}</span> <select class="stroke-practice__pick">{"".join(groups)}</select></label>'
+                f'<button type="button" class="stroke-practice__next">{esc(w["next"])}</button>'
+                f'<fieldset class="stroke-practice__mode"><legend>{esc(w["mode"])}</legend>'
+                f'<label><input type="radio" name="{esc(g["id"])}-mode" value="trace" checked> <span>{esc(w["trace"])}</span></label>'
+                f'<label><input type="radio" name="{esc(g["id"])}-mode" value="memory"> <span>{esc(w["memory"])}</span></label></fieldset></div>'
+                f'<div class="stroke-practice__paper"><canvas class="stroke-practice__canvas" role="img" aria-label="{esc(w["canvasLabel"])}"></canvas></div>'
+                '<div class="stroke-practice__tools">'
+                f'<button type="button" class="stroke-practice__undo">{esc(w["undo"])}</button>'
+                f'<button type="button" class="stroke-practice__clear">{esc(w["clear"])}</button>'
+                f'<button type="button" class="stroke-practice__show">{esc(w["show"])}</button>'
+                f'<button type="button" class="stroke-practice__check">{esc(w["check"])}</button></div>'
+                '<div class="stroke-practice__result" aria-live="polite" hidden><span class="stroke-practice__score"></span>'
+                '<span class="stroke-practice__rating"></span><ul class="stroke-practice__parts"></ul><p class="stroke-practice__tip"></p></div>'
+                f'<div class="stroke-practice__strings" hidden>{strings}</div>'
+                f'<script type="application/json" class="stroke-practice__data">{json.dumps(data, separators=(",", ":"))}</script></div>')
 
     def build_404(self):
         p = Page('/404.html', 'Page not found', 'Home')
@@ -2480,6 +2711,10 @@ def main():
     if os.path.exists(a.out):
         shutil.rmtree(a.out)
     os.makedirs(a.out)
+    privacy = open(os.path.join(ROOT, 'PRIVACY.md'), encoding='utf-8').read()
+    missing = [sv['key'] for sv in CFG.get('saves', []) if f'`{sv["key"]}`' not in privacy]
+    if missing:
+        raise SystemExit(f'PRIVACY.md must name every key the site saves (content/site.json "saves"): {", ".join(missing)}')
     global LOADER_HTML
     if CFG.get('loader'):
         L = CFG['loader']
