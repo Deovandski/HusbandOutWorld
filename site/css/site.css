@@ -139,8 +139,9 @@ html[data-mode="public"] main.toc-bts-only .content { margin: 0 auto; }
   .toc ul { columns: 2; }
 }
 /* Tablets and phones: two compact rows. Logo and controls (search, Public / Behind The Scenes,
-   settings) on top; the menu below on one line that scrolls sideways. */
-@media (max-width: 980px) {
+   settings) on top; the menu below on one line that scrolls sideways. From 1150px: the one-row header fits the
+   menu in every language (Spanish is the widest, about 1141px, measured with Playground added in #163). */
+@media (max-width: 1150px) {
   .topbar { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "brand controls" "nav nav";
             gap: .35rem .5rem; padding: .45rem .7rem .3rem; }
   .brand { grid-area: brand; }

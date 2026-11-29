@@ -2385,7 +2385,10 @@ def bts_gate(why):
 
 # --------------------------------------------------------------------------- templates
 
-NAV = [('Home', '/'), ('Novel', '/novel/'), ('Webcomic', '/webcomic/'), ('World Lore', '/lore/'), ('Gallery', '/gallery/'), ('Glossary', '/glossary/'), ('Blog', '/blog/')]
+# The header's main menu: Home first, then the rest A to Z by label (#163).
+NAV = [('Home', '/')] + sorted([('Blog', '/blog/'), ('Gallery', '/gallery/'), ('Glossary', '/glossary/'), ('Novel', '/novel/'),
+                                ('Playground', '/playground/'), ('Webcomic', '/webcomic/'), ('World Lore', '/lore/')],
+                               key=lambda item: alpha_key(item[0]))
 
 def nav_menu_html(items, current_url, label='Main', menu='Menu', cls=''):
     """Reusable component: the site's main menu (script site/js/nav-menu.js, styles site/css/nav-menu.css), #155.
