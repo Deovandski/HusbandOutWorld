@@ -40,9 +40,10 @@ def head_tags(theme_color):
         '<link rel="manifest" href="/manifest.webmanifest">\n'
         f'<meta name="theme-color" content="{theme_color}">\n'
         '<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">\n'
+        # registers once the page has loaded and the browser is idle (#155), so it never competes with the page
         "<script>if('serviceWorker' in navigator){addEventListener('load',function(){"
-        "var b=document.documentElement.dataset.base||'';"
-        "navigator.serviceWorker.register(b+'/sw.js',{scope:b+'/'}).catch(function(){});});}</script>"
+        "(window.requestIdleCallback||setTimeout)(function(){var b=document.documentElement.dataset.base||'';"
+        "navigator.serviceWorker.register(b+'/sw.js',{scope:b+'/'}).catch(function(){});},{timeout:4000});});}</script>"
     )
 
 

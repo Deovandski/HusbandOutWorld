@@ -1,0 +1,62 @@
+/*
+ * Nav menu (reusable component, #155): a row of links on wide screens, one button with a drop-down at 640px and
+ * narrower. HTML from nav_menu_html() in tools/build.py, script in site/js/nav-menu.js (usage there).
+ * Ported from Deovandski/Deovandski (NavMenu.astro); class names as in vraki-windows' site/nav-menu.css.
+ *
+ * Theme with --nav-accent (the open button), --nav-on-accent, --nav-current (the current page's background),
+ * --nav-text, --nav-muted, --nav-hover, --nav-surface (the drop-down, keep it solid), --nav-line, --nav-radius,
+ * --nav-font and --nav-size. The hidden copy of the links is display: none, so screen readers and Tab skip it.
+ */
+.navmenu {
+  --_accent: var(--nav-accent, #7b9cf0);
+  --_on-accent: var(--nav-on-accent, #0b1214);
+  --_current: var(--nav-current, rgba(123, 156, 240, .16));
+  --_text: var(--nav-text, #eef3f1);
+  --_muted: var(--nav-muted, #b4c2c0);
+  --_hover: var(--nav-hover, rgba(123, 156, 240, .12));
+  --_surface: var(--nav-surface, #162023);
+  --_line: var(--nav-line, #2c3c40);
+  --_radius: var(--nav-radius, 8px);
+  position: relative;
+  min-width: 0;
+  font-family: var(--nav-font, inherit);
+  font-size: var(--nav-size, inherit);
+}
+.navmenu ul { list-style: none; margin: 0; padding: 0; }
+.navmenu a { display: block; border-radius: var(--_radius); color: var(--_muted); text-decoration: none; }
+.navmenu a:hover { color: var(--_text); background: var(--_hover); }
+.navmenu a[aria-current="page"] { color: var(--_text); background: var(--_current); }
+.navmenu a:focus-visible, .navmenu summary:focus-visible { outline: 2px solid var(--_text); outline-offset: 2px; }
+
+/* Wide screens: the row. */
+.navmenu__row { display: flex; flex-wrap: wrap; gap: .2rem; }
+.navmenu__row a { padding: .35rem .6rem; white-space: nowrap; }
+.navmenu__drop { display: none; }
+
+/* Phones: one button and a drop-down. */
+@media (max-width: 640px) {
+  .navmenu__row { display: none; }
+  .navmenu__drop { display: block; }
+  .navmenu summary {
+    display: inline-flex; align-items: center; gap: .35rem; max-width: 100%; min-height: 2.2rem; box-sizing: border-box;
+    padding: .25rem .75rem; border: 1px solid var(--_line); border-radius: 999px; color: var(--_text);
+    font-weight: 600; cursor: pointer; list-style: none; user-select: none; -webkit-tap-highlight-color: transparent;
+  }
+  .navmenu summary::-webkit-details-marker { display: none; }
+  .navmenu__here { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .navmenu__caret { flex: none; transition: rotate .15s; }
+  .navmenu__drop[open] summary { color: var(--_on-accent); background: var(--_accent); border-color: var(--_accent); }
+  .navmenu__drop[open] .navmenu__caret { rotate: 180deg; }
+  .navmenu__list {
+    position: absolute; top: calc(100% + .45rem); inset-inline-start: 0; z-index: 30;
+    min-width: 13rem; max-width: calc(100vw - 2rem); box-sizing: border-box; padding: .35rem;
+    display: grid; gap: .15rem; border: 1px solid var(--_line); border-radius: 14px;
+    background: var(--_surface); box-shadow: 0 12px 32px rgba(0, 0, 0, .45);
+  }
+  .navmenu__list a { display: flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: .55rem 1rem; font-size: 16px; }
+}
+@media (max-width: 640px) and (prefers-reduced-motion: no-preference) {
+  .navmenu__drop[open] .navmenu__list { animation: navmenu-in .16s ease-out; }
+}
+@keyframes navmenu-in { from { opacity: 0; translate: 0 -6px; } }
+@media (prefers-reduced-motion: reduce) { .navmenu__caret { transition: none; } }
