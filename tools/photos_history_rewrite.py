@@ -345,7 +345,8 @@ def main(argv):
     repo.close()
     after = repo.packed()
     print(f"\nDone. main's files are identical. Packed size {gb(total)} -> {gb(after)}.")
-    print(f'Pictures with GPS left in history (outside main): {left_gps}. Art source files left in history: {left_art}.')
+    kept = '' if art else ' (kept: --drop-art-sources not given)'
+    print(f'Pictures with GPS left in history (outside main): {left_gps}. Art source files left in history: {left_art}{kept}.')
 
     # The request for GitHub Support (step 6), filled in from what git-filter-repo wrote.
     def fr(name):
@@ -367,7 +368,7 @@ def main(argv):
                  f'Pull requests whose refs point at rewritten commits: {prs}\n')
     print(f'The request for GitHub Support is ready in {request} (step 6).')
     print('Nothing is pushed yet. Next: steps 4 to 6 at the top of tools/photos_history_rewrite.py.')
-    if left_gps or left_art:
+    if left_gps or (art and left_art):  # art sources only count as "should be gone" when asked to drop them
         die('something that should be gone is still in history. Don\'t push; report the problem.')
     return 0
 
