@@ -6,6 +6,17 @@ The website at https://www.husbandoutworld.com/ has no cookies, no analytics and
 
 **Settings.** The Settings menu (the gear, top right) saves your choices (Public or Behind The Scenes, Language, Theme, Text size and Vraki mode) in your browser's local storage, under the key `hoow`, so they are remembered next time. The webcomic reader remembers the episode you were reading, and the ones you finished, under `hoow-webcomic`, so the Webcomic page can offer "Continue". None of this leaves your device; clearing the site's data removes it.
 
+**Games.** The games on the [Playground](https://www.husbandoutworld.com/playground/) keep what's worth keeping (best scores, progress, their own settings) in your browser's local storage, in this browser only: never in a cookie, never sent anywhere. Today that's:
+- Territory Snipping's rounds won, lost and drawn, and its best score (`hoow-territory-snipping`);
+- Minari's matches won, lost and drawn against each opponent (`hoow-minari`);
+- What in the World Is That?'s best score and games played (`hoow-picture-quiz`);
+- Out of This World Trivia's best score, games played, and which questions you've already had, so a new game asks new ones first (`hoow-trivia`);
+- Vraki Writing Practice's best rating for each character or word, and whether you trace or write from memory (`hoow-vraki-writing`). Your drawings themselves are never kept.
+
+The Playground's **Delete my saves** button clears all of these at once (your settings stay). Stats for nerds (`/debug/`) lists every key the site saves and what this browser holds for each.
+
+The Playground's address keeps track of which games are open (`?open=…`), so a link opens the same ones. That's in the link only; nothing is saved.
+
 **Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser's Cache Storage. Pictures and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.
 
 **Install app.** The Install app button (Settings › App) only asks your browser to install the site. It saves nothing.

@@ -1,0 +1,49 @@
+/* FastTab (reusable component): see site/js/fast-tab.js for usage. Ported from Deovandski/Deovandski
+   (src/components/reusable/FastTab.astro). Theme: --fasttab-accent (chevron and focus ring, #39c5bb),
+   --fasttab-line (divider), --fasttab-muted (summary text), --fasttab-hover (header hover background). */
+.fasttab { border-bottom: 1px solid var(--fasttab-line, rgba(127, 127, 127, .35)); }
+.fasttab__header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: .85rem .5rem;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+.fasttab__header::-webkit-details-marker { display: none; }
+.fasttab__header::marker { content: ""; }
+.fasttab__header:hover { background: var(--fasttab-hover, rgba(127, 127, 127, .08)); }
+.fasttab__header:focus-visible { outline: 2px solid var(--fasttab-accent, #39c5bb); outline-offset: -2px; }
+.fasttab__title { font-weight: 700; font-size: calc(18px * var(--scale, 1)); }
+.fasttab__title a { color: var(--fasttab-accent, #39c5bb); }
+.fasttab__summary {
+  margin-inline-start: auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: calc(14px * var(--scale, 1));
+  color: var(--fasttab-muted, #9aa3b5);
+}
+/* Dynamics 365 F&O shows summary fields only while a FastTab is collapsed */
+.fasttab[open]:not(.fasttab--keep-summary) .fasttab__summary { visibility: hidden; }
+.fasttab__chevron { flex: none; color: var(--fasttab-accent, #39c5bb); transition: transform .2s ease; }
+.fasttab[open] .fasttab__chevron { transform: rotate(180deg); }
+.fasttab__body { padding: .25rem .5rem 1.25rem; }
+.fasttabs-toolbar { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: flex-end; padding-bottom: .5rem;
+  border-bottom: 1px solid var(--fasttab-line, rgba(127, 127, 127, .35)); }
+.fasttabs-toolbar button {
+  padding: .3rem .9rem;
+  border-radius: 999px;
+  border: 1px solid var(--fasttab-accent, #39c5bb);
+  background: transparent;
+  color: var(--fasttab-accent, #39c5bb);
+  font: inherit;
+  font-size: calc(14px * var(--scale, 1));
+  cursor: pointer;
+}
+.fasttabs-toolbar button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .fasttab__chevron { transition: none; }
+}

@@ -7,6 +7,10 @@
   "en": "Base: {flora}",
   "t": "ฐาน: {flora}"
  },
+ "01350c6c2d89": {
+  "en": "Guess the picture: which book and chapter it's from, or which character, race, beast, animal or plant it shows. A Bagarisa keeps the score and gives you one freebie per game.",
+  "t": "ทายภาพ: มาจากเล่มไหน บทไหน หรือเป็นตัวละคร เผ่าพันธุ์ อสูร สัตว์ หรือพืชอะไร บาการิซาคอยนับคะแนนและให้ตัวช่วยเกมละครั้ง"
+ },
  "016c526a1d2a": {
   "en": "Rounds won: you {you}, {opp} {them}",
   "t": "รอบที่ชนะ: คุณ {you}, {opp} {them}"
@@ -19,6 +23,42 @@
   "en": "Flying",
   "t": "บินได้"
  },
+ "043b80b82d71": {
+  "en": "Snort! I'm a Bagarisa. Guess the picture, and press me once if you need a freebie.",
+  "t": "ฟึดฟัด! ฉันคือบาการิซา ทายภาพนะ ถ้าต้องการตัวช่วยก็กดฉันหนึ่งครั้ง"
+ },
+ "04ac87a32c0e": {
+  "en": "What in the World Is That?",
+  "t": "นี่มันอะไรกันนะ?"
+ },
+ "04e735193102": {
+  "en": "Ask the Bagarisa for a freebie (one per game)",
+  "t": "ขอตัวช่วยจากบาการิซา (เกมละครั้ง)"
+ },
+ "05c3417afc31": {
+  "en": "Snort! Two of those were never it.",
+  "t": "ฟึดฟัด! สองข้อนั้นไม่ใช่แน่นอน"
+ },
+ "06af0a4deb4c": {
+  "en": "Readable",
+  "t": "อ่านออก"
+ },
+ "06f276e74283": {
+  "en": "Out of This World Trivia",
+  "t": "ควิซต่างโลก"
+ },
+ "06fff4636514": {
+  "en": "Which race is this?",
+  "t": "นี่คือเผ่าพันธุ์ไหน?"
+ },
+ "0789761e4ede": {
+  "en": "Not quite: it’s {answer}.",
+  "t": "ยังไม่ใช่: คือ{answer}"
+ },
+ "081c30f49640": {
+  "en": "Circles {n}",
+  "t": "วงกลม {n}"
+ },
  "08271419319f": {
   "en": "Shield",
   "t": "โล่"
@@ -26,6 +66,10 @@
  "0a27a3b002bc": {
   "en": "Round {n}",
   "t": "รอบที่ {n}"
+ },
+ "0badd524767c": {
+  "en": "Best {n} / {total}",
+  "t": "ดีที่สุด {n} / {total}"
  },
  "0bf9322efcf3": {
   "en": "Final score: {you} {youScore}, {rival} {rivalScore}. {verdict}",
@@ -43,6 +87,10 @@
   "en": "monster",
   "t": "สัตว์ประหลาด"
  },
+ "0e9921bd616e": {
+  "en": "Not bad at all.",
+  "t": "ไม่เลวเลย"
+ },
  "11b7f08bcb49": {
   "en": "{player} snipes the {colour} territory ({points}).",
   "t": "{player} สไนป์อาณาเขต {colour} ({points})"
@@ -50,6 +98,26 @@
  "19e17a057b61": {
   "en": "Your turn: press Throw (or Space) when the aim is where you want it.",
   "t": "ตาคุณ: กด \"ปา!\" (หรือ Space) เมื่อเล็งตรงที่ต้องการ"
+ },
+ "1ac239fc6c11": {
+  "en": "Which book and chapter is this from?",
+  "t": "ภาพนี้มาจากเล่มไหน บทไหน?"
+ },
+ "1bada976d1b0": {
+  "en": "Delete my saves",
+  "t": "ลบเซฟของฉัน"
+ },
+ "1d360d82bc9a": {
+  "en": "Your game saves were deleted.",
+  "t": "ลบเซฟเกมของคุณแล้ว"
+ },
+ "20540c18615c": {
+  "en": "Delete every game's saved scores and progress in this browser? Your settings stay.",
+  "t": "ลบคะแนนและความคืบหน้าของทุกเกมที่บันทึกไว้ในเบราว์เซอร์นี้ไหม? การตั้งค่าของคุณยังอยู่"
+ },
+ "20b2a58277ea": {
+  "en": "Ten questions about the series, from everything public on this website: the world, its people, its creatures and the novel. Each answer links to the page that has it.",
+  "t": "สิบคำถามเกี่ยวกับซีรีส์ จากทุกอย่างที่เผยแพร่บนเว็บไซต์นี้: โลก ผู้คน สิ่งมีชีวิต และนิยาย ทุกคำตอบลิงก์ไปยังหน้าที่มีคำตอบนั้น"
  },
  "20f062e88b88": {
   "en": "−{n} to the strongest opposing statue in its lane",
@@ -62,6 +130,10 @@
  "2222ccdea406": {
   "en": "+{n} at height {h} or more",
   "t": "+{n} ที่ความสูง {h} ขึ้นไป"
+ },
+ "2260ce493064": {
+  "en": "Digits",
+  "t": "ตัวเลข"
  },
  "227af057c460": {
   "en": "never weaker than its carving",
@@ -91,13 +163,37 @@
   "en": "ignores lower ground",
   "t": "ไม่สนพื้นที่ต่ำกว่า"
  },
+ "28665ad96cb1": {
+  "en": "Finaies scribe!",
+  "t": "อาลักษณ์ฟิเนส์!"
+ },
  "28a2784f6046": {
   "en": "You found the nari stone in {name}!",
   "t": "คุณพบหินนาริใน{name}!"
  },
+ "2af9d498f852": {
+  "en": "Expand all",
+  "t": "เปิดทั้งหมด"
+ },
+ "2cc42c6ef156": {
+  "en": "Next question",
+  "t": "คำถามถัดไป"
+ },
+ "2da48b950c82": {
+  "en": "A pixel-art Bagarisa",
+  "t": "บาการิซาแบบพิกเซลอาร์ต"
+ },
  "2f157d7130ab": {
   "en": "Choose a statue for your nari stone first.",
   "t": "เลือกรูปปั้นสำหรับหินนาริของคุณก่อน"
+ },
+ "2f38169a712e": {
+  "en": "Trace",
+  "t": "ลากตาม"
+ },
+ "2f593d95b71e": {
+  "en": "Next picture",
+  "t": "ภาพถัดไป"
  },
  "3199ea056253": {
   "en": "animal",
@@ -107,6 +203,14 @@
   "en": "Your battalion",
   "t": "กองพันของคุณ"
  },
+ "32aac6c6331f": {
+  "en": "Clean hand",
+  "t": "ลายมือเรียบร้อย"
+ },
+ "355fd43d6b15": {
+  "en": "I'd guess, but my tusks are better at roasting than reading.",
+  "t": "อยากทายเหมือนกัน แต่เขี้ยวฉันถนัดย่างมากกว่าอ่าน"
+ },
  "38d4249ff036": {
   "en": "⏱ {seconds}s · darts: {you} {youLeft}, {rival} {rivalLeft}",
   "t": "⏱ {seconds}s · ลูกดอก: {you} {youLeft}, {rival} {rivalLeft}"
@@ -114,6 +218,14 @@
  "39db64b96126": {
   "en": "{opp} wins the match.",
   "t": "{opp} ชนะการแข่งขัน"
+ },
+ "39fc72124884": {
+  "en": "Undo",
+  "t": "เลิกทำ"
+ },
+ "3a5e6dcf1a7e": {
+  "en": "Question {n} of {total}",
+  "t": "คำถามที่ {n} จาก {total}"
  },
  "3d254c73066e": {
   "en": "None left.",
@@ -123,6 +235,10 @@
   "en": "No base",
   "t": "ไม่มีฐาน"
  },
+ "3ff6c5cba4e4": {
+  "en": "Time to open the Gallery!",
+  "t": "ได้เวลาเปิดแกลเลอรีแล้ว!"
+ },
  "40e405b6605c": {
   "en": "I haven’t heard of that, but yeah, I prefer targeting the yellow ones, as those are worth more if you snipe all territories.",
   "t": "ข้าไม่เคยได้ยินแบบนั้น แต่ใช่ ข้าชอบเล็งช่องสีเหลืองมากกว่า เพราะพวกนั้นได้แต้มมากกว่าถ้านายสไนป์อาณาเขตได้ทั้งหมด"
@@ -131,6 +247,10 @@
   "en": "You win round {n}.",
   "t": "คุณชนะรอบที่ {n}"
  },
+ "421ace2ed5a5": {
+  "en": "Time for some World Lore reading!",
+  "t": "ได้เวลาอ่านตำนานโลกแล้ว!"
+ },
  "42766efba402": {
   "en": "Middle ring",
   "t": "วงกลาง"
@@ -138,6 +258,10 @@
  "42ae6cb3cd8f": {
   "en": "Time! The room starts to move too much…",
   "t": "หมดเวลา! ห้องเริ่มขยับมากเกินไป…"
+ },
+ "43c12fb51115": {
+  "en": "From memory",
+  "t": "จากความจำ"
  },
  "449177d90198": {
   "en": "its power stays hidden until the lanes are counted",
@@ -151,9 +275,25 @@
   "en": "Battlefield: {region}",
   "t": "สนามรบ: {region}"
  },
+ "47bba53e2da0": {
+  "en": "By rule, the circles come after the character is finished.",
+  "t": "ตามกฎ วงกลมต้องวาดหลังเขียนตัวอักษรเสร็จ"
+ },
+ "47f53f079a30": {
+  "en": "You got {score} out of {total}.",
+  "t": "คุณตอบถูก {score} จาก {total} ข้อ"
+ },
+ "489f4877244a": {
+  "en": "Score",
+  "t": "คะแนน"
+ },
  "4a4331759c36": {
   "en": "<a href=\"/lore/pastimes/#minari\">Minari</a>, the carved-statue game played in Sanbi Castle's game room: a working prototype, against Nina, Aurora or Neferteri.",
   "t": "<a href=\"/lore/pastimes/#minari\">มินาริ</a> เกมรูปปั้นแกะสลักที่เล่นในห้องเกมของปราสาทซันบี: ต้นแบบที่เล่นได้จริง แข่งกับนีนา ออโรรา หรือเนเฟอร์เตรี"
+ },
+ "4beb28549bd9": {
+  "en": "That one's a head-scratcher. Good thing I have tusks.",
+  "t": "ข้อนี้ชวนเกาหัวจริง ดีนะที่ฉันมีเขี้ยว"
  },
  "4c660686dc07": {
   "en": "His first dart clings, then falls. The second lands on a green territory near the centre.",
@@ -162,6 +302,10 @@
  "4c9a82ce72ca": {
   "en": "blue",
   "t": "น้ำเงิน"
+ },
+ "4caa24b07941": {
+  "en": "Snort. Take your time.",
+  "t": "ฟึดฟัด ค่อย ๆ คิดนะ"
  },
  "4d2751b25828": {
   "en": "Kinda? Was the board always this big and colored? I thought it was rounded too— OH YEAH! The center is worth more, right?",
@@ -187,6 +331,14 @@
   "en": "no stone inside.",
   "t": "ไม่มีหินอยู่ข้างใน"
  },
+ "5414ef32c370": {
+  "en": "Keep going. My tusks are warming up.",
+  "t": "สู้ต่อไป เขี้ยวฉันกำลังร้อนขึ้นแล้ว"
+ },
+ "5488037902a3": {
+  "en": "Freebie: 1 left",
+  "t": "ตัวช่วย: เหลือ 1 ครั้ง"
+ },
  "5719e9acd479": {
   "en": "The table has <strong>5 lanes</strong>. Each lane has a square on your side and one on theirs, with a terrain and a height. A statue on its home terrain gets <strong>+2</strong>; standing higher than the square across gives <strong>+1 per level</strong>, lower gives the same as a minus.",
   "t": "โต๊ะมี<strong>5 เลน</strong> แต่ละเลนมีหนึ่งช่องฝั่งของคุณและหนึ่งช่องฝั่งของเขา พร้อมภูมิประเทศและความสูง รูปปั้นที่อยู่บนภูมิประเทศถิ่นกำเนิดของมันได้<strong>+2</strong> การยืนสูงกว่าช่องฝั่งตรงข้ามได้<strong>+1 ต่อระดับ</strong> ส่วนที่ต่ำกว่าก็ได้เท่ากันแต่เป็นลบ"
@@ -195,9 +347,17 @@
   "en": "Play again",
   "t": "เล่นอีกครั้ง"
  },
+ "59575f9cc841": {
+  "en": "Who is this?",
+  "t": "นี่คือใคร?"
+ },
  "595f9c0beff7": {
   "en": "{name} is eliminated: {result}",
   "t": "{name} ถูกกำจัด: {result}"
+ },
+ "597c8a1dd4f7": {
+  "en": "Start on the left: Vraki is written left to right.",
+  "t": "เริ่มจากซ้าย: วรากีเขียนจากซ้ายไปขวา"
  },
  "5ad1c0fc4343": {
   "en": "{who} passed.",
@@ -215,13 +375,33 @@
   "en": "Lane {n}: tied, {a} to {b}.",
   "t": "เลนที่ {n}: เสมอ {a} ต่อ {b}"
  },
+ "688bd64ff7be": {
+  "en": "Draw the character on the grid first.",
+  "t": "เขียนตัวอักษรบนตารางก่อน"
+ },
  "69b0b68def54": {
   "en": "SEE? It’s all about mindset! You know what, Harry? You’re cool! So why not play a bit of territory snipping to celebrate?",
   "t": "เห็นไหม? มันอยู่ที่ทัศนคติ! รู้อะไรไหม แฮร์รี? นายเจ๋ง! งั้นทำไมไม่เล่นเทร์ริทอรีสนิปปิงกันหน่อยเพื่อฉลองล่ะ?"
  },
+ "69ce638bb9be": {
+  "en": "Picture {n}",
+  "t": "ภาพที่ {n}"
+ },
  "6cd280647632": {
   "en": "{name}, {kind}, power {power}, home: {terrains}{traits}",
   "t": "{name}, {kind}, พลัง {power}, ถิ่นกำเนิด: {terrains}{traits}"
+ },
+ "6e7d95f75bfe": {
+  "en": "Hmm. I've seen that one in the woods. Or was it on a menu?",
+  "t": "อืม เคยเห็นในป่านะ หรือว่าในเมนูกันแน่?"
+ },
+ "719ea396ad92": {
+  "en": "Clear",
+  "t": "ล้าง"
+ },
+ "738056da909b": {
+  "en": "Marks",
+  "t": "เครื่องหมาย"
  },
  "7468786df7e7": {
   "en": "Your flora bases",
@@ -230,6 +410,10 @@
  "76262d314611": {
   "en": "Territory Snipping: turn your phone sideways",
   "t": "เทร์ริทอรีสนิปปิง: หมุนมือถือเป็นแนวนอน"
+ },
+ "76857bb6b9d3": {
+  "en": "Perfect score! A true scholar of the four kingdoms.",
+  "t": "คะแนนเต็ม! นักปราชญ์แห่งสี่อาณาจักรตัวจริง"
  },
  "78981b123f83": {
   "en": "When both sides have passed, each lane goes to the side with more power there. The losing side's statues in that lane are <strong>eliminated</strong>, and you see whether the nari stone was inside.",
@@ -243,9 +427,29 @@
   "en": "{n} pt",
   "t": "{n} แต้ม"
  },
+ "7b073960fe9b": {
+  "en": "Shaky",
+  "t": "สั่น ๆ"
+ },
+ "7c22e74fbcd1": {
+  "en": "Which beast is this?",
+  "t": "นี่คืออสูรตัวไหน?"
+ },
+ "7e8a17494c13": {
+  "en": "Writing area: draw {what} with your finger, a pen or the mouse",
+  "t": "พื้นที่เขียน: เขียน {what} ด้วยนิ้ว ปากกา หรือเมาส์"
+ },
  "7e99995a1667": {
   "en": "Choose your opponent",
   "t": "เลือกคู่ต่อสู้"
+ },
+ "82d4f0ac32e3": {
+  "en": "Stay closer to the guide: the red ring shows where it drifted.",
+  "t": "เขียนให้ใกล้แบบมากขึ้น: วงแดงคือจุดที่เบี้ยว"
+ },
+ "82f80f9c7fed": {
+  "en": "Lower case",
+  "t": "ตัวพิมพ์เล็ก"
  },
  "85a1ecacad2c": {
   "en": "That’s the spirit! … You played this before, right?",
@@ -255,6 +459,14 @@
   "en": "hides your nari stone",
   "t": "ซ่อนหินนาริของคุณ"
  },
+ "867dfafa43c9": {
+  "en": "Upper case letters need their circles, on the right dots.",
+  "t": "ตัวพิมพ์ใหญ่ต้องมีวงกลมบนจุดที่ถูกต้อง"
+ },
+ "87db1bfd6993": {
+  "en": "Psst… press me if you're stuck. Once.",
+  "t": "ชู่ว… ติดอยู่ก็กดฉัน ครั้งเดียวนะ"
+ },
  "8845064f5b91": {
   "en": "+{n} to a {kind}",
   "t": "+{n} แก่{kind}"
@@ -263,6 +475,10 @@
   "en": "Choose the statue that hides your nari stone.",
   "t": "เลือกรูปปั้นที่จะซ่อนหินนาริของคุณ"
  },
+ "8b60dec779bd": {
+  "en": "See my score",
+  "t": "ดูคะแนนของฉัน"
+ },
  "8bf12a38bad0": {
   "en": "Throw!",
   "t": "ปา!"
@@ -270,6 +486,18 @@
  "8c8d4feff7de": {
   "en": "Your nari stone is inside {name}.",
   "t": "หินนาริของคุณอยู่ใน{name}"
+ },
+ "8d2fcba6cb84": {
+  "en": "Open one to play. Scores and progress are saved in this browser only, and the address keeps track of which games are open, so you can share a link with the same ones open.",
+  "t": "เปิดสักเกมแล้วเล่นได้เลย คะแนนและความคืบหน้าจะบันทึกไว้ในเบราว์เซอร์นี้เท่านั้น และที่อยู่เว็บจะจำว่าเปิดเกมไหนอยู่ จึงแชร์ลิงก์ที่เปิดเกมเดียวกันได้"
+ },
+ "8db9958d3183": {
+  "en": "Snort! Ten questions, one freebie. Press me when you need it.",
+  "t": "ฟึดฟัด! สิบคำถาม ตัวช่วยหนึ่งครั้ง กดฉันเมื่อต้องการนะ"
+ },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "ฝึกเขียนอักษรวรากี"
  },
  "905cb326c779": {
   "en": "You",
@@ -287,6 +515,10 @@
   "en": "That square is full.",
   "t": "ช่องนั้นเต็มแล้ว"
  },
+ "943951a13f44": {
+  "en": "Perfect score! You know this world inside out.",
+  "t": "คะแนนเต็ม! คุณรู้จักโลกนี้ทะลุปรุโปร่ง"
+ },
  "94e6a3ea4d1f": {
   "en": "Turn your phone sideways to play.",
   "t": "หมุนมือถือเป็นแนวนอนเพื่อเล่น"
@@ -299,6 +531,10 @@
   "en": "yellow",
   "t": "เหลือง"
  },
+ "973ffc8fb2ce": {
+  "en": "Impressive. You've done your reading.",
+  "t": "เยี่ยม คุณอ่านมาดีจริง ๆ"
+ },
  "98dc61652f7c": {
   "en": "{opp} is choosing…",
   "t": "{opp} กำลังเลือก…"
@@ -306,6 +542,10 @@
  "992fb4c6838e": {
   "en": "{you} wins, somehow!",
   "t": "{you} ชนะ แบบไหนก็ไม่รู้!"
+ },
+ "9a372745e1d3": {
+  "en": "{n} / 100",
+  "t": "{n} / 100"
  },
  "9bdcbc1f38da": {
   "en": "You’re coolio too!",
@@ -315,6 +555,14 @@
   "en": "Snow",
   "t": "หิมะ"
  },
+ "9e3dce25d3b3": {
+  "en": "Best {n} pts · won {w}",
+  "t": "ดีที่สุด {n} แต้ม · ชนะ {w}"
+ },
+ "a5d04c7be8ad": {
+  "en": "Picture {n} of {total}",
+  "t": "ภาพที่ {n} จาก {total}"
+ },
  "a691267c5647": {
   "en": "{rival} wins.",
   "t": "{rival} ชนะ"
@@ -322,6 +570,22 @@
  "a75be8f0bded": {
   "en": "Cancelled! Both darts on the {colour} territory are out.",
   "t": "ยกเลิก! ลูกดอกทั้งสองบนอาณาเขต {colour} ออก"
+ },
+ "a7b93d2128e8": {
+  "en": "Mode",
+  "t": "โหมด"
+ },
+ "a7ea49b1ea92": {
+  "en": "Shape {n}",
+  "t": "รูปทรง {n}"
+ },
+ "a82df7fa419d": {
+  "en": "Freebie used",
+  "t": "ใช้ตัวช่วยแล้ว"
+ },
+ "a93b5aa0e8e7": {
+  "en": "Practise",
+  "t": "ฝึก"
  },
  "a93e8afda9a1": {
   "en": "Before the match, hide your <strong>nari stone</strong> inside one of your statues. Your opponent hides theirs too.",
@@ -331,6 +595,18 @@
   "en": "home: {terrains}",
   "t": "ถิ่นกำเนิด: {terrains}"
  },
+ "ad01daf7b325": {
+  "en": "Which animal is this?",
+  "t": "นี่คือสัตว์อะไร?"
+ },
+ "ad086cf55b83": {
+  "en": "Read more",
+  "t": "อ่านเพิ่มเติม"
+ },
+ "adc9674fd6f1": {
+  "en": "Lower case has no circles.",
+  "t": "ตัวพิมพ์เล็กไม่มีวงกลม"
+ },
  "af503a976364": {
   "en": "a random {min} to +{max}",
   "t": "สุ่ม {min} ถึง +{max}"
@@ -339,6 +615,10 @@
   "en": "purple",
   "t": "ม่วง"
  },
+ "b283e57c7019": {
+  "en": "An illustration from #HusbandOutWorld: what is it?",
+  "t": "ภาพประกอบจาก #HusbandOutWorld: นี่คืออะไร?"
+ },
  "b2b52c2fc7c2": {
   "en": "Snipe all territories? That’s—different—I think. Can—can you explain?",
   "t": "สไนป์อาณาเขตทั้งหมด? นั่นมัน—แปลก—ผมว่านะ คุณ—คุณช่วยอธิบายได้ไหม?"
@@ -346,6 +626,10 @@
  "b31d36c1c500": {
   "en": "Challenging",
   "t": "ท้าทาย"
+ },
+ "b5e1c3936c83": {
+  "en": "Won {w} · lost {l}",
+  "t": "ชนะ {w} · แพ้ {l}"
  },
  "b8c8d91c4ad6": {
   "en": "Yellow centre",
@@ -383,6 +667,10 @@
   "en": "Just a hunk—that was me warming up! Now try to throw on a green section or anywhere else.",
   "t": "แค่ฮังก์เดียว—นั่นข้าวอร์มอัพ! ทีนี้ลองปาลงช่องสีเขียวหรือที่ไหนก็ได้"
  },
+ "c2f49e2d8b27": {
+  "en": "Draw the circle on the right dot.",
+  "t": "วาดวงกลมบนจุดที่ถูกต้อง"
+ },
  "c30902149f0e": {
   "en": "{opp}'s side",
   "t": "ฝั่งของ{opp}"
@@ -391,6 +679,10 @@
   "en": "{name}, power {power}",
   "t": "{name}, พลัง {power}"
  },
+ "c6f39687c3f0": {
+  "en": "Upper case",
+  "t": "ตัวพิมพ์ใหญ่"
+ },
  "c7abd16eb68f": {
   "en": "Brotha—you suck at this—Harry?",
   "t": "พวก—นายห่วยเรื่องนี้จริงๆ—แฮร์รี?"
@@ -398,6 +690,10 @@
  "c852360f55c1": {
   "en": "—Yea? So I play next?",
   "t": "—ครับ? งั้นผมเล่นต่อไปเหรอ?"
+ },
+ "c8cbc572c0a3": {
+  "en": "Bagarisa scratch",
+  "t": "รอยข่วนบาการิซา"
  },
  "c91b25d0e00d": {
   "en": "−{n} to every opposing statue in its lane",
@@ -415,6 +711,10 @@
   "en": "Final: {you} {youScore} · {rival} {rivalScore} · {verdict}",
   "t": "สุดท้าย: {you} {youScore} · {rival} {rivalScore} · {verdict}"
  },
+ "cc843565f9d3": {
+  "en": "Write <a href=\"/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "เขียนอักษร<a href=\"/lore/language/#alphabet\">วรากี</a>ด้วยมือแล้วรับคะแนน ทุกตัวอักษรเป็นเส้นต่อเนื่องเส้นเดียว ลากจากซ้ายไปขวาผ่านจุดตามลำดับ และตัวพิมพ์ใหญ่จะวาดวงกลมหลังเขียนตัวอักษรเสร็จ ลากตามแบบ หรือลองเขียนจากความจำ"
+ },
  "ce31bd9a119b": {
   "en": "Nari stone",
   "t": "หินนาริ"
@@ -422,6 +722,14 @@
  "ce3c494a5e85": {
   "en": "Aiight!",
   "t": "โอเค!"
+ },
+ "cecbfe48d6b2": {
+  "en": "Right! It’s {answer}.",
+  "t": "ถูกต้อง! คือ{answer}"
+ },
+ "cf84d0119bf9": {
+  "en": "Best: {n}",
+  "t": "ดีที่สุด: {n}"
  },
  "d0bb566c5184": {
   "en": "The match is a draw.",
@@ -443,6 +751,10 @@
   "en": "Your dart flies low and lodges in the wall below the board.",
   "t": "ลูกดอกของคุณบินต่ำและติดกำแพงใต้กระดาน"
  },
+ "d26d55c7f815": {
+  "en": "Words",
+  "t": "คำ"
+ },
  "d2c984ccb77d": {
   "en": "Each side has <strong>10 carved statues</strong> (Races, Fauna and Beasts) and <strong>4 flora bases</strong>. The creature a statue shows is its power.",
   "t": "แต่ละฝ่ายมี<strong>รูปปั้นแกะสลัก 10 ตัว</strong> (เผ่าพันธุ์ สัตว์ และสัตว์อสูร) และ<strong>ฐานพืชพรรณ 4 ฐาน</strong> สิ่งมีชีวิตที่รูปปั้นแสดงคือพลังของมัน"
@@ -463,9 +775,17 @@
   "en": "Pass",
   "t": "ผ่าน"
  },
+ "d9dd83fa8696": {
+  "en": "Follow the dots in order, the way the line runs.",
+  "t": "ลากผ่านจุดตามลำดับ ตามทางที่เส้นวิ่ง"
+ },
  "ddc8e3b2c330": {
   "en": "Your turn: choose a statue, then a square on your side.",
   "t": "ตาของคุณ: เลือกรูปปั้น แล้วเลือกช่องฝั่งของคุณ"
+ },
+ "ded0a5ddec17": {
+  "en": "Show me",
+  "t": "ดูตัวอย่าง"
  },
  "dfe153f0c577": {
   "en": "{who} placed {name} on a {flora} base, on {terrain} (power {power}).",
@@ -479,6 +799,10 @@
   "en": "{who} wins round {n}.",
   "t": "{who} ชนะรอบที่ {n}"
  },
+ "e670c07caeed": {
+  "en": "I only know where the tasty roots grow. You're on your own.",
+  "t": "ฉันรู้แค่ว่ารากอร่อย ๆ ขึ้นที่ไหน ที่เหลือคุณต้องคิดเอง"
+ },
  "e818d1b014a8": {
   "en": "Lane {n}",
   "t": "เลนที่ {n}"
@@ -486,6 +810,10 @@
  "e8e05bdea850": {
   "en": "Cloak",
   "t": "ผ้าคลุม"
+ },
+ "e9505cde068e": {
+  "en": "You've clearly done your reading.",
+  "t": "เห็นได้ชัดว่าคุณอ่านมาดี"
  },
  "e99283406209": {
   "en": "Play the round of <a href=\"/lore/pastimes/#territory-snipping\">Territory Snipping</a> from Vol 2, as Harry, against Hiromi.",
@@ -498,6 +826,14 @@
  "ea71ac574d84": {
   "en": "Win more lanes to win the round. First to <strong>2 rounds</strong> wins, but finding the other side's nari stone wins at once.",
   "t": "ชนะให้ได้มากเลนกว่าเพื่อชนะรอบ ใครชนะครบ<strong>2 รอบ</strong>ก่อนชนะ แต่การพบหินนาริของอีกฝ่ายชนะทันที"
+ },
+ "ec5fa319d807": {
+  "en": "Order {n}",
+  "t": "ลำดับ {n}"
+ },
+ "ec898362fe95": {
+  "en": "Collapse all",
+  "t": "ปิดทั้งหมด"
  },
  "ee61b8c6ee53": {
   "en": "Your statues",
@@ -515,9 +851,17 @@
   "en": "Painting your statues is just for looks.",
   "t": "การทาสีรูปปั้นมีไว้เพื่อความสวยงามเท่านั้น"
  },
+ "f1084bbad3ee": {
+  "en": "One line {n}",
+  "t": "เส้นเดียว {n}"
+ },
  "f1b44b944d26": {
   "en": "{who} placed {name} on {terrain} (power {power}).",
   "t": "{who} วาง{name}บน{terrain} (พลัง {power})"
+ },
+ "f1ced004a51b": {
+  "en": "{n} characters mastered",
+  "t": "เชี่ยวชาญแล้ว {n} ตัว"
  },
  "f290164d1315": {
   "en": "Outer ring",
@@ -535,6 +879,10 @@
   "en": "Nina",
   "t": "นีนา"
  },
+ "f4a5825ca76b": {
+  "en": "Nicely done.",
+  "t": "ทำได้ดี"
+ },
  "f4c2739717c4": {
   "en": "{terrain}, height {h}",
   "t": "{terrain} ความสูง {h}"
@@ -546,6 +894,14 @@
  "f6db3f96e9e3": {
   "en": "Desert",
   "t": "ทะเลทราย"
+ },
+ "f747322eeea8": {
+  "en": "Not bad for a traveller.",
+  "t": "ไม่เลวสำหรับนักเดินทาง"
+ },
+ "f7485e974968": {
+  "en": "Keep the pen down: each letter is one continuous line.",
+  "t": "อย่ายกปากกา: ทุกตัวอักษรเป็นเส้นต่อเนื่องเส้นเดียว"
  },
  "fa27d1b6d725": {
   "en": "+1 when outnumbered in its lane",
@@ -559,6 +915,14 @@
   "en": "Lane {n}: you win, {a} to {b}.",
   "t": "เลนที่ {n}: คุณชนะ {a} ต่อ {b}"
  },
+ "fcc1e4ad7386": {
+  "en": "Perfect. Now try it from memory.",
+  "t": "สมบูรณ์แบบ ลองเขียนจากความจำดู"
+ },
+ "fe4e96185a10": {
+  "en": "Which plant is this?",
+  "t": "นี่คือพืชอะไร?"
+ },
  "fe4f28f307a2": {
   "en": "Round {n} is a draw.",
   "t": "รอบที่ {n} เสมอ"
@@ -570,5 +934,9 @@
  "feddfb10fb8d": {
   "en": "We all play at the same time. GO!",
   "t": "เราเล่นพร้อมกันหมด ลุย!"
+ },
+ "ff407ea1af74": {
+  "en": "Smells like a tricky one.",
+  "t": "กลิ่นเหมือนข้อยากนะ"
  }
 }
