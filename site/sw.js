@@ -57,23 +57,32 @@ async function saveFresh(href) {
   const res = await fresh(href);
   if (res.ok) await (await caches.open(CACHE)).put(href, res);
 }
+// Each file is fetched once per install, even when two home pages (or a page and EXTRA) both list it (#155).
+function saveOnce(seen) {
+  return (href) => {
+    if (seen.has(href)) return Promise.resolve();
+    seen.add(href);
+    return saveFresh(href);
+  };
+}
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     (async () => {
       const cache = await caches.open(CACHE);
+      const save = saveOnce(new Set(HOMES));
       for (const page of HOMES) {
         try {
           const res = await fresh(page);
           if (!res.ok) continue;
           const html = await res.clone().text();
           await cache.put(page, res);
-          await Promise.allSettled(assetsOf(html, page).map(saveFresh));
+          await Promise.allSettled(assetsOf(html, page).map(save));
         } catch {
           // offline during install: the next visit fills the cache instead
         }
       }
-      await Promise.allSettled(EXTRA.map(saveFresh));
+      await Promise.allSettled(EXTRA.map(save));
       await self.skipWaiting();
     })(),
   );

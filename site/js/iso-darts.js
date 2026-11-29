@@ -191,11 +191,39 @@
       throwBtn.hidden = false;
       next.hidden = true;
       t0 = performance.now();
+      paused = false;
       cancelAnimationFrame(raf);
       raf = requestAnimationFrame(moveAim);
+      if (!onScreen || document.hidden) pause();
       throwBtn.focus({ preventScroll: true });
     }
+    // Pause while the game is off screen, its FastTab is closed or the browser tab is hidden (#155): the aim stops
+    // drawing, Hiromi stops throwing, and the round's clock picks up where it left off when it's back in view.
+    var paused = false, pausedAt = 0, onScreen = true;
+    function pause() {
+      if (paused || (mode !== 'practice' && mode !== 'round')) return;
+      paused = true;
+      pausedAt = performance.now();
+      cancelAnimationFrame(raf);
+      window.clearTimeout(rivalTimer);
+    }
+    function resume() {
+      if (!paused) return;
+      paused = false;
+      if (mode !== 'practice' && mode !== 'round') return;
+      var gap = performance.now() - pausedAt;
+      t0 += gap;
+      endsAt += gap;
+      raf = requestAnimationFrame(moveAim);
+      if (mode === 'round' && left.rival > 0) rivalTimer = window.setTimeout(rivalThrow, 600);
+    }
+    function checkView() { if (onScreen && !document.hidden) resume(); else pause(); }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) { onScreen = es[es.length - 1].isIntersecting; checkView(); }).observe(root);
+    }
+    document.addEventListener('visibilitychange', checkView);
     function stopAim() {
+      paused = false;
       cancelAnimationFrame(raf);
       reticle.setAttribute('visibility', 'hidden');
       throwBtn.hidden = true;

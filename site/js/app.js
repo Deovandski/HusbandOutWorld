@@ -81,11 +81,7 @@
     });
   }
 
-  // ---------- current nav item
-  var path = location.pathname;
-  document.querySelectorAll('.mainnav a').forEach(function (a) {
-    if (path.indexOf(a.getAttribute('href')) === 0) a.setAttribute('aria-current', 'page');
-  });
+  // ---------- current nav item: marked at build time (nav_menu_html() in tools/build.py, #155)
 
   // ---------- photo viewer: site/js/photo-viewer.js (every picture opens bigger)
 
