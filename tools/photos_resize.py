@@ -46,7 +46,10 @@ FULL_SIZE = {
 
 def full_size(path):
     """True for a picture that stays at full size (path relative to the repo root, or absolute inside it)."""
-    rel = os.path.relpath(os.path.abspath(path), ROOT).replace(os.sep, '/') if os.path.isabs(path) or os.path.exists(path) else path
+    try:
+        rel = os.path.relpath(os.path.abspath(path), ROOT).replace(os.sep, '/')
+    except ValueError:  # another drive on Windows: not in the repo
+        return False
     return rel in FULL_SIZE
 
 
