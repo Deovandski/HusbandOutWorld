@@ -70,7 +70,7 @@ h3 { font-size: 1.22em; }
 
 /* ---------- top bar */
 .topbar {
-  position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+  position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 1rem; flex-wrap: nowrap;
   padding: .55rem 1.2rem; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line); font-family: var(--sans); font-size: 15px;
 }
@@ -78,10 +78,12 @@ h3 { font-size: 1.22em; }
 .brand-mark { width: 30px; height: 30px; flex: none; }
 /* The logo is the emblem alone; "Home" is the menu's first link (#161), so on phones the menu button always has room
    for its label (it used to be squeezed down to the ▾ under the search button between 431px and 520px). */
-/* the main menu is the reusable nav menu (site/css/nav-menu.css, #155), themed here */
-.mainnav { --nav-text: var(--ink); --nav-muted: var(--ink2); --nav-current: var(--bg2); --nav-hover: var(--bg2);
+/* the main menu is the reusable nav menu (site/css/nav-menu.css, #155), themed here. It gets all the room between
+   the logo and the controls and turns into the drop-down by itself when its links don't fit there (#165). */
+.mainnav { flex: 1 1 0; min-width: 0;
+           --nav-text: var(--ink); --nav-muted: var(--ink2); --nav-current: var(--bg2); --nav-hover: var(--bg2);
            --nav-accent: var(--accent); --nav-on-accent: var(--bg); --nav-surface: var(--card); --nav-line: var(--line); }
-.controls { margin-left: auto; display: flex; align-items: center; gap: .6rem; }
+.controls { flex: none; margin-left: auto; display: flex; align-items: center; gap: .6rem; }
 .searchbox input { width: 9.5rem; padding: .4rem .7rem; border-radius: 999px; border: 1px solid var(--line); background: var(--bg2); color: var(--ink); font: inherit; }
 .settings-btn { display: inline-grid; place-items: center; padding: 0; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1px solid var(--line); background: var(--bg2); color: var(--ink); cursor: pointer; }
 .settings-btn:hover { border-color: var(--accent); }
@@ -138,23 +140,15 @@ html[data-mode="public"] main.toc-bts-only .content { margin: 0 auto; }
   .toc { position: static; max-height: none; border: 1px solid var(--line); border-radius: var(--radius); padding: .6rem; margin-bottom: 1.5rem; }
   .toc ul { columns: 2; }
 }
-/* Tablets and phones: two compact rows. Logo and controls (search, Public / Behind The Scenes,
-   settings) on top; the menu below on one line that scrolls sideways. From 1150px: the one-row header fits the
-   menu in every language (Spanish is the widest, about 1141px, measured with Playground added in #163). */
-@media (max-width: 1150px) {
-  .topbar { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "brand controls" "nav nav";
-            gap: .35rem .5rem; padding: .45rem .7rem .3rem; }
-  .brand { grid-area: brand; }
-  .controls { grid-area: controls; margin-left: 0; justify-self: end; gap: .4rem; }
-  .mainnav { grid-area: nav; margin: 0 -.7rem; }
-  .mainnav .navmenu__row { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 0 .4rem; }
-  .mainnav .navmenu__row::-webkit-scrollbar { display: none; }
-  .mainnav .navmenu__row a { padding: .3rem .55rem; font-size: 14px; }
+/* The header is one row at every width (#165: no more two-row tablet header); the menu decides row or drop-down. */
+@media (max-width: 980px) {
+  .topbar { gap: .5rem; padding: .45rem .7rem; }
+  .controls { gap: .4rem; }
 }
-/* Phones: one row. The menu is one button between the logo and the controls, with a drop-down (#155). */
+/* Phones: tighter, so the menu button has room for the page's name. */
 @media (max-width: 640px) {
-  .topbar { grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "brand nav controls"; column-gap: .4rem; padding: .45rem .6rem; }
-  .mainnav { margin: 0; justify-self: start; max-width: 100%; --nav-size: 14px; }
+  .topbar { gap: .4rem; padding: .45rem .6rem; }
+  .mainnav { --nav-size: 14px; }
   .mainnav summary { padding-inline: .6rem; }
   .controls { gap: .3rem; }
   /* the switch's long label takes two lines, so the menu button has room for the page's name */
@@ -172,7 +166,7 @@ html[data-mode="public"] main.toc-bts-only .content { margin: 0 auto; }
 }
 /* small phones: a few pixels more for the menu button's label (it ends in "…" if it still doesn't fit) */
 @media (max-width: 420px) {
-  .topbar { column-gap: .3rem; padding-inline: .5rem; }
+  .topbar { gap: .3rem; padding-inline: .5rem; }
   .controls { gap: .25rem; }
   .mainnav { --nav-size: 13px; }
   .mainnav summary { padding-inline: .5rem; gap: .25rem; }
@@ -183,7 +177,7 @@ html[data-mode="public"] main.toc-bts-only .content { margin: 0 auto; }
 /* 360px phones: about 10px more so the menu button shows "Home" whole (#161); the buttons keep their size */
 @media (max-width: 400px) {
   .brand-mark { width: 26px; height: 26px; }
-  .topbar { column-gap: .25rem; }
+  .topbar { gap: .25rem; }
   .mode-switch { gap: .2rem; padding-inline: .3rem; }
   .mode-switch .knob { width: 24px; }
   html[data-mode="bts"] .mode-switch .knob::after { transform: translateX(6px); }

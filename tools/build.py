@@ -2392,8 +2392,9 @@ NAV = [('Home', '/')] + sorted([('Blog', '/blog/'), ('Gallery', '/gallery/'), ('
 
 def nav_menu_html(items, current_url, label='Main', menu='Menu', cls=''):
     """Reusable component: the site's main menu (script site/js/nav-menu.js, styles site/css/nav-menu.css), #155.
-    A row of links on wide screens; at 640px and narrower one button with the current page's name and a ▾ that drops
-    down every link. The drop-down is a <details>, so it works without JavaScript. Ported from Deovandski/Deovandski
+    A row of links while they fit; when they don't, one button with the current page's name and a ▾ that drops down
+    every link. The script measures the menu, so there's no fixed breakpoint (#165); without JavaScript, 640px and
+    narrower get the drop-down. The drop-down is a <details>, so it works without JavaScript. Ported from Deovandski/Deovandski
     (NavMenu.astro), the header standard of Deovandski-repo-template#23; same class names as vraki-windows' copy.
 
       nav_menu_html([('Novel', '/novel/'), ('Blog', '/blog/')], '/blog/2014-05-01/')
