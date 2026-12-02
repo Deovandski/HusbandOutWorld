@@ -651,6 +651,26 @@ def install_app_html():
             "<script>if(!window.__installAppPrompt){window.__installAppPrompt={event:null};addEventListener('beforeinstallprompt',function(e){"
             "window.__installAppPrompt.event=e;document.dispatchEvent(new CustomEvent('install-app:ready'));});}</script>")
 
+SHARE_PAGE_WORDS = {
+    'share': 'Share this page',
+    'copied': 'Link copied. Paste it anywhere.',
+    'failed': 'Couldn’t share it here. The address is {url}',
+}
+
+def share_page_html(when='always'):
+    """Reusable component: a "Share this page" button (script site/js/share-page.js, styles site/css/share-page.css),
+    ported from Deovandski/Deovandski (SharePage.astro, #452/#453), for Settings › App (#167). It opens the device's
+    share sheet with the page's title and address, or copies the address where there's no share sheet.
+    when='installed' keeps it hidden except inside the installed app (it has no address bar). Its words are in this
+    markup, so the translations cover them."""
+    spans = ''.join(f'<span data-k="{k}">{esc(v)}</span>' for k, v in SHARE_PAGE_WORDS.items())
+    return (f'<div class="share-page" data-share-page data-when="{esc(when)}"{" hidden" if when == "installed" else ""}>'
+            f'<span class="share-page__strings" hidden data-llms-skip>{spans}</span>'
+            '<button type="button" class="share-page__btn">'
+            '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18 16.1c-.8 0-1.5.3-2 .8l-7.1-4.2c.1-.2.1-.5.1-.7s0-.5-.1-.7L16 7.2c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .2 0 .5.1.7L8 9.8C7.5 9.3 6.8 9 6 9c-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7.1 4.2c-.1.2-.1.4-.1.6 0 1.6 1.3 2.9 3 2.9s3-1.3 3-2.9-1.3-2.9-3-2.9Z"/></svg>'
+            f'<span>{esc(SHARE_PAGE_WORDS["share"])}</span></button>'
+            '<p class="share-page__note" aria-live="polite"></p></div>')
+
 def terminal_screen_html(inner, label='Terminal', title='', duration=1800, wait=False, cls='', attrs=''):
     """Reusable component: an old-school terminal that types its text out (script site/js/terminal-screen.js, styles
     site/css/terminal-screen.css), ported from Deovandski/Deovandski-repo-template (TerminalScreen.astro, template#19).
@@ -2467,6 +2487,7 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
 <link rel="stylesheet" href="{asset('/css/site.css')}">
 <link rel="stylesheet" href="{asset('/css/photo-viewer.css')}">
 <link rel="stylesheet" href="{asset('/css/install-app.css')}">
+<link rel="stylesheet" href="{asset('/css/share-page.css')}">
 <link rel="stylesheet" href="{asset('/css/nav-menu.css')}">
 {f'<link rel="stylesheet" href="{asset("/css/pixel-loader.css")}">' if CFG.get('loader') else ''}
 {''.join(f'<link rel="stylesheet" href="{asset(c)}">' for c in getattr(p, 'extra_css', []) + (['/css/video.css'] if 'class="hv-video"' in p.html else []))}
@@ -2517,7 +2538,7 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
     <label class="setting"><span>Language</span><select data-setting="lang">{lang_options()}</select></label>
     <p class="setting-link"><a href="{CFG.get('i18n_issue_url', CFG['repo_url'] + '/issues/50')}" rel="noopener">Want a language added?</a></p>
     <label class="setting"><span>Theme</span><select data-setting="theme"><option value="dark">Dark</option><option value="light">Light</option></select></label>
-    <div class="setting setting-app"><span>App</span>{install_app_html() if CFG.get('app') else ''}</div>
+    <div class="setting setting-app"><span>App</span><div class="setting-app__tools">{install_app_html() if CFG.get('app') else ''}{share_page_html(when='installed')}</div></div>
     <label class="setting"><span>Text size</span><input data-setting="size" type="range" min="14" max="26" step="1" value="18"></label>
     <label class="setting"><span>Vraki mode <small>(read everything in the Vraki script)</small> <small class="vraki-note">Vraki mode works with the English text only.</small></span><input data-setting="vraki" type="checkbox"></label>
     <div class="setting setting-debug"><span>Stats for nerds</span><a class="debug-btn" href="/debug/" translate="no">DEBUG</a></div>
@@ -2527,6 +2548,7 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
 <script src="{asset('/js/app.js')}" defer></script>
 <script src="{asset('/js/photo-viewer.js')}" defer></script>
 <script src="{asset('/js/install-app.js')}" defer></script>
+<script src="{asset('/js/share-page.js')}" defer></script>
 <script src="{asset('/js/nav-menu.js')}" defer></script>
 {''.join(f'<script src="{asset(j)}" defer></script>' for j in getattr(p, 'extra_js', []))}
 </body>
