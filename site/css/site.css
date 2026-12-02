@@ -280,7 +280,8 @@ dialog h2 { margin-top: 0; font-family: var(--serif); }
 .setting-app { align-items: flex-start; }
 .setting-app .install-app { --install-accent: var(--accent); --install-ink: var(--bg); --install-muted: var(--ink2); justify-items: end; text-align: end; max-width: 18rem; }
 /* Settings › App: Install app, then Share this page (only in the installed app, #167), stacked at the row's end */
-.setting-app__tools { display: grid; gap: .6rem; justify-items: end; }
+.setting-app > span { flex: none; }
+.setting-app__tools { display: grid; gap: .6rem; justify-items: end; min-width: 0; }
 .setting-app .share-page { --share-accent: var(--accent); --share-muted: var(--ink2); justify-items: end; text-align: end; max-width: 18rem; }
 .setting small { display: block; color: var(--ink2); font-weight: 400; }
 .setting select, .setting input[type=range] { font: inherit; }

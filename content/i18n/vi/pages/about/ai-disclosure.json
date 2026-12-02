@@ -47,10 +47,6 @@
   "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
   "t": "Do AI viết theo chỉ đạo trực tiếp của anh. Mỗi mục ghép một hai dòng bản thảo với nhận xét của anh (nguyên văn) và câu trả lời, ghi lại những gì thế giới quan đã nói, đề xuất bổ sung và ghi nhận sự phê duyệt của anh. Các dòng thế giới quan được thêm theo cách này được liệt kê trong phần “Applied” của từng mục thay vì ở đây."
  },
- "30fa617c63c2": {
-  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site.",
-  "t": "Bảng màu lấy từ huy hiệu thành phố Forway, chữ Vraki ở tiêu đề lấy từ phông chữ Vraki (con người). Phông chữ thân bài: TeX Gyre Schola (GUST Font License), giống như trang <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>."
- },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
   "t": "Yêu cầu từ Deovandski."
@@ -70,6 +66,10 @@
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "Nguồn bên ngoài"
+ },
+ "408576716f3d": {
+  "en": "At the author's request (#156), AI-written tools (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) removed the location (GPS) from photos and shrank every picture over 2400px to 2400px on its long side, in place: same files, same formats, nothing in the pictures changed. The art programs' source files (GIMP, Clip Studio, TIFF) moved to the author's home server, listed in <a href=\"content/art-sources.json\">content/art-sources.json</a>. Old versions were removed from git history by <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>, which the author ran himself.",
+  "t": "Theo yêu cầu của tác giả (#156), các công cụ do AI viết (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) đã xóa vị trí (GPS) khỏi ảnh và thu nhỏ mọi hình có cạnh dài trên 2400px xuống 2400px, ngay tại chỗ: vẫn là các tệp đó, vẫn định dạng đó, không có gì trong hình thay đổi. Các tệp nguồn của phần mềm vẽ (GIMP, Clip Studio, TIFF) đã chuyển sang máy chủ tại nhà của tác giả, có danh sách trong <a href=\"content/art-sources.json\">content/art-sources.json</a>. Các phiên bản cũ đã được xóa khỏi lịch sử git bằng <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>, do chính tác giả chạy."
  },
  "4209bbf09d38": {
   "en": "The blog pages (Public) and the original docs (Behind The Scenes) (human).",
@@ -167,6 +167,10 @@
   "en": "Built automatically: each term, its topic, and the first sentence or two of its description, cut from the author's text.",
   "t": "Được tạo tự động: mỗi thuật ngữ, chủ đề của nó, và một hai câu đầu trong phần mô tả, cắt từ văn bản của tác giả."
  },
+ "88859e36ef8a": {
+  "en": "The author's photos and the illustrators' art (human).",
+  "t": "Ảnh của tác giả và tranh của các họa sĩ minh họa (con người)."
+ },
  "894948ec60db": {
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>Các bản dịch do AI viết, và mọi trang được dịch đều nói rõ điều đó.</strong> Trang web cũng có ở các ngôn ngữ khác (chọn một trong Cài đặt). Claude đã dịch trước văn bản của tác giả (không phải dịch máy tức thời), theo quy tắc của tác giả: tên được viết theo âm, không bao giờ dịch. Mỗi trang được dịch đều có một biểu ngữ nói rằng nó được AI dịch từ tác phẩm gốc, kèm đường dẫn tới bản gốc tiếng Anh. Tiếng Anh là bản nguồn; nếu bản dịch và bản tiếng Anh khác nhau, bản tiếng Anh được ưu tiên."
@@ -239,6 +243,10 @@
   "en": "Attribution statement",
   "t": "Tuyên bố ghi nhận"
  },
+ "b0c09d55383e": {
+  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site, cut down to the characters the site uses and renamed HOOW Schola by <a href=\"tools/fonts.py\">tools/fonts.py</a> (see <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>).",
+  "t": "Bảng màu lấy từ huy hiệu thành phố Forway, chữ Vraki ở tiêu đề lấy từ phông chữ Vraki (con người). Phông chữ thân bài: TeX Gyre Schola (GUST Font License), giống như trang <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>, được rút gọn chỉ còn các ký tự trang web dùng và đổi tên thành HOOW Schola bằng <a href=\"tools/fonts.py\">tools/fonts.py</a> (xem <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>)."
+ },
  "b1a4d2780b07": {
   "en": "A short list of display-only corrections the build applies when it reads Legacy (for example, replacing dead Google Drive links and dropping a print-only table of contents). Each one says why. Legacy itself stays untouched.",
   "t": "Một danh sách ngắn các chỉnh sửa chỉ dùng cho hiển thị mà bản build áp dụng khi đọc Legacy (ví dụ, thay các liên kết Google Drive đã chết và bỏ một mục lục chỉ dùng khi in). Mỗi mục đều ghi lý do. Bản thân Legacy vẫn nguyên vẹn."
@@ -270,6 +278,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "Dựa theo các câu hỏi trong <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> của IBM (AI nào được dùng, nó đóng góp gì, con người định hình nó đến đâu, và ai chịu trách nhiệm):"
+ },
+ "d14a77838542": {
+  "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
+  "t": "Hình ảnh trong <a href=\"Legacy\">Legacy</a> (ảnh chụp và tranh vẽ)"
  },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",

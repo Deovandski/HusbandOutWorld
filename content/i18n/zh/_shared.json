@@ -1,4 +1,8 @@
 {
+ "00b7051632fd": {
+  "en": "Share this page",
+  "t": "分享此页"
+ },
  "09972524c11e": {
   "en": "Previous photo",
   "t": "上一张照片"
@@ -30,6 +34,10 @@
  "1cb0064ed879": {
   "en": "Behind The Scenes shows everything: the author's full notes, secrets, and story notes for arcs that haven't been released.",
   "t": "幕后会显示一切：作者的完整笔记、秘密，以及尚未发布篇章的故事笔记。"
+ },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "链接已复制，可以粘贴到任何地方。"
  },
  "243a2dc48e1f": {
   "en": "Darfaries",
@@ -71,6 +79,10 @@
   "en": "Please wait a tiny timehunk",
   "t": "请稍等一个极小泰姆汉克"
  },
+ "57f5f5efbc59": {
+  "en": "Menu",
+  "t": "菜单"
+ },
  "5973e8bae03a": {
   "en": "Prologue",
   "t": "序章"
@@ -82,6 +94,10 @@
  "6143bc110bdd": {
   "en": "Ready for spoilers?",
   "t": "准备好被剧透了吗？"
+ },
+ "62bce9422ff2": {
+  "en": "Main",
+  "t": "主菜单"
  },
  "6490d0a98de3": {
   "en": "Documentation Notation",
@@ -98,6 +114,10 @@
  "70b80ed412a9": {
   "en": "Reading for free is fine by the author. If you want the eBook, <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" rel=\"noopener\">please support the series by getting it on Amazon</a>.",
   "t": "作者欢迎大家免费阅读。如果你想要电子书，<a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" rel=\"noopener\">请在 Amazon 购买以支持本系列</a>。"
+ },
+ "70f8bb9a8a53": {
+  "en": "Home",
+  "t": "首页"
  },
  "73a81476ee7e": {
   "en": "<strong>Behind The Scenes only.</strong> These are the author's story notes, including unreleased arcs.",
@@ -222,6 +242,10 @@
  "be3860424628": {
   "en": "The blog never had a public page for this topic, so Public mode shows a short summary. The full entries are in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "博客从未公开过这个主题的页面，所以公开模式只显示简短摘要。完整条目请见<button class=\"linklike\" data-go-bts>幕后</button>。"
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "这里无法分享。地址是 {url}"
  },
  "bfd74951d763": {
   "en": "llms.txt",

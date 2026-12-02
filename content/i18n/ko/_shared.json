@@ -1,4 +1,8 @@
 {
+ "00b7051632fd": {
+  "en": "Share this page",
+  "t": "이 페이지 공유"
+ },
  "09972524c11e": {
   "en": "Previous photo",
   "t": "이전 사진"
@@ -30,6 +34,10 @@
  "1cb0064ed879": {
   "en": "Behind The Scenes shows everything: the author's full notes, secrets, and story notes for arcs that haven't been released.",
   "t": "비하인드에서는 모든 것이 공개됩니다: 작가의 모든 노트, 비밀, 그리고 아직 공개되지 않은 이야기의 스토리 노트까지."
+ },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "링크를 복사했어요. 어디에든 붙여 넣으세요."
  },
  "243a2dc48e1f": {
   "en": "Darfaries",
@@ -71,6 +79,10 @@
   "en": "Please wait a tiny timehunk",
   "t": "아주 작은 timehunk만 기다려 줘"
  },
+ "57f5f5efbc59": {
+  "en": "Menu",
+  "t": "메뉴"
+ },
  "5973e8bae03a": {
   "en": "Prologue",
   "t": "프롤로그"
@@ -82,6 +94,10 @@
  "6143bc110bdd": {
   "en": "Ready for spoilers?",
   "t": "스포일러를 볼 준비가 되셨나요?"
+ },
+ "62bce9422ff2": {
+  "en": "Main",
+  "t": "주 메뉴"
  },
  "6490d0a98de3": {
   "en": "Documentation Notation",
@@ -98,6 +114,10 @@
  "70b80ed412a9": {
   "en": "Reading for free is fine by the author. If you want the eBook, <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" rel=\"noopener\">please support the series by getting it on Amazon</a>.",
   "t": "무료로 읽으셔도 괜찮습니다. 전자책을 원하시면 <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" rel=\"noopener\">Amazon에서 구매해 시리즈를 응원해 주세요</a>."
+ },
+ "70f8bb9a8a53": {
+  "en": "Home",
+  "t": "홈"
  },
  "73a81476ee7e": {
   "en": "<strong>Behind The Scenes only.</strong> These are the author's story notes, including unreleased arcs.",
@@ -222,6 +242,10 @@
  "be3860424628": {
   "en": "The blog never had a public page for this topic, so Public mode shows a short summary. The full entries are in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "블로그에 이 주제의 공개 페이지가 없었기 때문에 공개 모드에서는 짧은 요약만 보여 줍니다. 전체 항목은 <button class=\"linklike\" data-go-bts>비하인드</button>에 있습니다."
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "여기서는 공유할 수 없어요. 주소는 {url}"
  },
  "bfd74951d763": {
   "en": "llms.txt",

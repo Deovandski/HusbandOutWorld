@@ -47,10 +47,6 @@
   "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
   "t": "Écrit par l'IA sur ses instructions directes. Chaque entrée associe une ou deux lignes du brouillon à ses commentaires (mot pour mot) et à sa réponse, note ce que dit déjà l'univers, propose des ajouts et consigne son approbation. Les lignes ajoutées à l'univers de cette façon sont listées dans la section « Applied » de chaque entrée plutôt qu'ici."
  },
- "30fa617c63c2": {
-  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site.",
-  "t": "La palette vient de l'emblème de la ville de Forway, l'écriture vraki des titres de la police vraki (humains). Police du texte : TeX Gyre Schola (GUST Font License), la même que sur le site de la <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>."
- },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
   "t": "Des demandes de Deovandski."
@@ -70,6 +66,10 @@
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "Sources extérieures"
+ },
+ "408576716f3d": {
+  "en": "At the author's request (#156), AI-written tools (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) removed the location (GPS) from photos and shrank every picture over 2400px to 2400px on its long side, in place: same files, same formats, nothing in the pictures changed. The art programs' source files (GIMP, Clip Studio, TIFF) moved to the author's home server, listed in <a href=\"content/art-sources.json\">content/art-sources.json</a>. Old versions were removed from git history by <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>, which the author ran himself.",
+  "t": "À la demande de l’auteur (#156), des outils écrits par l’IA (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) ont retiré la localisation (GPS) des photos et réduit toute image de plus de 2400px à 2400px sur son grand côté, sur place : mêmes fichiers, mêmes formats, rien n’a changé dans les images. Les fichiers sources des logiciels de dessin (GIMP, Clip Studio, TIFF) ont été déplacés sur le serveur domestique de l’auteur et sont listés dans <a href=\"content/art-sources.json\">content/art-sources.json</a>. Les anciennes versions ont été retirées de l’historique git par <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>, que l’auteur a lancé lui-même."
  },
  "4209bbf09d38": {
   "en": "The blog pages (Public) and the original docs (Behind The Scenes) (human).",
@@ -167,6 +167,10 @@
   "en": "Built automatically: each term, its topic, and the first sentence or two of its description, cut from the author's text.",
   "t": "Construit automatiquement : chaque terme, son sujet et la première phrase ou les deux premières de sa description, tirées du texte de l'auteur."
  },
+ "88859e36ef8a": {
+  "en": "The author's photos and the illustrators' art (human).",
+  "t": "Les photos de l’auteur et l’art des illustrateurs (humains)."
+ },
  "894948ec60db": {
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>Les traductions sont écrites par l'IA, et chaque page traduite le dit.</strong> Le site est aussi proposé dans d'autres langues (choisis-en une dans les Paramètres). Claude a traduit le texte de l'auteur à l'avance (ce n'est pas de la traduction automatique à la volée), en suivant les règles de l'auteur : les noms s'écrivent selon leur son, ils ne sont jamais traduits. Chaque page traduite porte une bannière indiquant qu'elle a été traduite par l'IA à partir des œuvres originales, avec un lien vers l'original anglais. L'anglais est la source ; si une traduction et l'anglais ne concordent pas, c'est l'anglais qui l'emporte."
@@ -239,6 +243,10 @@
   "en": "Attribution statement",
   "t": "Déclaration d'attribution"
  },
+ "b0c09d55383e": {
+  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site, cut down to the characters the site uses and renamed HOOW Schola by <a href=\"tools/fonts.py\">tools/fonts.py</a> (see <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>).",
+  "t": "La palette vient de l'emblème de la ville de Forway, l'écriture vraki des titres de la police vraki (humains). Police du texte : TeX Gyre Schola (GUST Font License), la même que sur le site de la <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>, réduite aux caractères utilisés par le site et renommée HOOW Schola par <a href=\"tools/fonts.py\">tools/fonts.py</a> (voir <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>)."
+ },
  "b1a4d2780b07": {
   "en": "A short list of display-only corrections the build applies when it reads Legacy (for example, replacing dead Google Drive links and dropping a print-only table of contents). Each one says why. Legacy itself stays untouched.",
   "t": "Une courte liste de corrections purement visuelles que le build applique en lisant Legacy (par exemple, remplacer des liens Google Drive morts et retirer une table des matières destinée uniquement à l'impression). Chacune indique pourquoi. Legacy reste intact."
@@ -270,6 +278,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "Inspirée des questions de l'<a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> d'IBM (quelle IA a été utilisée, ce qu'elle a apporté, à quel point des humains l'ont façonnée, et qui en répond) :"
+ },
+ "d14a77838542": {
+  "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
+  "t": "Images dans <a href=\"Legacy\">Legacy</a> (photos et art)"
  },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",

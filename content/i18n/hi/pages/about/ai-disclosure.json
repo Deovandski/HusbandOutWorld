@@ -47,10 +47,6 @@
   "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
   "t": "AI द्वारा उनके सीधे निर्देश पर लिखा गया। हर प्रविष्टि मसौदे की एक-दो पंक्तियों को उनकी टिप्पणियों (शब्दशः) और जवाब के साथ रखती है, बताती है कि संसार में पहले से क्या लिखा है, जोड़ सुझाती है, और उनकी मंज़ूरी दर्ज करती है। इस तरह जोड़ी गई संसार की पंक्तियाँ यहाँ नहीं, बल्कि हर प्रविष्टि के \"Applied\" भाग में दी गई हैं।"
  },
- "30fa617c63c2": {
-  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site.",
-  "t": "रंग-पैलेट फ़ॉरवे शहर के प्रतीक-चिह्न से आया है, शीर्षकों की व्राकी लिपि व्राकी फ़ॉन्ट से (इंसानी)। मुख्य फ़ॉन्ट: TeX Gyre Schola (GUST Font License), वही जो <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> साइट पर है।"
- },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
   "t": "Deovandski के अनुरोध।"
@@ -70,6 +66,10 @@
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "बाहरी स्रोत"
+ },
+ "408576716f3d": {
+  "en": "At the author's request (#156), AI-written tools (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) removed the location (GPS) from photos and shrank every picture over 2400px to 2400px on its long side, in place: same files, same formats, nothing in the pictures changed. The art programs' source files (GIMP, Clip Studio, TIFF) moved to the author's home server, listed in <a href=\"content/art-sources.json\">content/art-sources.json</a>. Old versions were removed from git history by <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>, which the author ran himself.",
+  "t": "लेखक के अनुरोध पर (#156), AI के लिखे टूल (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) ने फ़ोटो से लोकेशन (GPS) हटा दी और लंबी भुजा पर 2400px से बड़ी हर तस्वीर को वहीं 2400px तक छोटा कर दिया: वही फ़ाइलें, वही फ़ॉर्मैट, तस्वीरों में कुछ नहीं बदला। आर्ट प्रोग्रामों की सोर्स फ़ाइलें (GIMP, Clip Studio, TIFF) लेखक के होम सर्वर पर भेज दी गईं, जिनकी सूची <a href=\"content/art-sources.json\">content/art-sources.json</a> में है। पुराने संस्करण <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a> से git इतिहास से हटाए गए, जिसे लेखक ने ख़ुद चलाया।"
  },
  "4209bbf09d38": {
   "en": "The blog pages (Public) and the original docs (Behind The Scenes) (human).",
@@ -167,6 +167,10 @@
   "en": "Built automatically: each term, its topic, and the first sentence or two of its description, cut from the author's text.",
   "t": "अपने-आप बनाया गया: हर शब्द, उसका विषय, और उसके वर्णन का पहला एक-दो वाक्य, लेखक के पाठ से लिया गया।"
  },
+ "88859e36ef8a": {
+  "en": "The author's photos and the illustrators' art (human).",
+  "t": "लेखक की फ़ोटो और चित्रकारों की कला (इंसानी)।"
+ },
  "894948ec60db": {
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>अनुवाद AI ने लिखे हैं, और हर अनूदित पेज यह बताता है।</strong> वेबसाइट दूसरी भाषाओं में भी उपलब्ध है (सेटिंग्स में कोई चुनो)। Claude ने लेखक के पाठ का अनुवाद पहले से किया (यह चलते-फिरते मशीन अनुवाद नहीं है), लेखक के नियमों का पालन करते हुए: नाम उनकी ध्वनि के अनुसार लिखे जाते हैं, कभी अनुवादित नहीं होते। हर अनूदित पेज पर एक बैनर है जो बताता है कि इसका अनुवाद मूल रचनाओं से AI ने किया है, साथ में अंग्रेज़ी मूल का लिंक। स्रोत अंग्रेज़ी है; अगर अनुवाद और अंग्रेज़ी में फ़र्क़ हो, तो अंग्रेज़ी मान्य है।"
@@ -239,6 +243,10 @@
   "en": "Attribution statement",
   "t": "श्रेय-विवरण"
  },
+ "b0c09d55383e": {
+  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site, cut down to the characters the site uses and renamed HOOW Schola by <a href=\"tools/fonts.py\">tools/fonts.py</a> (see <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>).",
+  "t": "रंग-पैलेट फ़ॉरवे शहर के प्रतीक-चिह्न से आया है, शीर्षकों की व्राकी लिपि व्राकी फ़ॉन्ट से (इंसानी)। मुख्य फ़ॉन्ट: TeX Gyre Schola (GUST Font License), वही जो <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> साइट पर है, जिसे <a href=\"tools/fonts.py\">tools/fonts.py</a> ने साइट में इस्तेमाल होने वाले अक्षरों तक छोटा करके HOOW Schola नाम दिया है (देखें <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>)।"
+ },
  "b1a4d2780b07": {
   "en": "A short list of display-only corrections the build applies when it reads Legacy (for example, replacing dead Google Drive links and dropping a print-only table of contents). Each one says why. Legacy itself stays untouched.",
   "t": "सिर्फ़ प्रदर्शन वाले सुधारों की एक छोटी सूची, जो बिल्ड Legacy को पढ़ते वक़्त लागू करती है (जैसे, Google Drive के मृत लिंक बदलना और सिर्फ़ छपाई के लिए बनी विषय-सूची हटाना)। हर एक का कारण लिखा है। Legacy ख़ुद अछूता रहता है।"
@@ -270,6 +278,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "IBM के <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> के सवालों पर आधारित (कौन-सा AI इस्तेमाल हुआ, उसने क्या योगदान दिया, इंसानों ने उसे कितना ढाला, और ज़िम्मेदार कौन है):"
+ },
+ "d14a77838542": {
+  "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
+  "t": "<a href=\"Legacy\">Legacy</a> में तस्वीरें (फ़ोटो और कला)"
  },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",
