@@ -47,10 +47,6 @@
   "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
   "t": "由 AI 按他的直接指示撰写。每个条目把草稿中的一两行与他的批注（逐字照录）和回答配对，记录世界观中已有的说法，提出补充，并记录他的批准。以这种方式补充的世界观内容列在每个条目的“Applied”部分，而不在这里。"
  },
- "30fa617c63c2": {
-  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site.",
-  "t": "配色来自福威城徽，标题的弗拉基文字来自弗拉基字体（人类）。正文字体：TeX Gyre Schola（GUST Font License），与 <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> 网站相同。"
- },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
   "t": "Deovandski 的要求。"
@@ -70,6 +66,10 @@
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "外部来源"
+ },
+ "408576716f3d": {
+  "en": "At the author's request (#156), AI-written tools (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) removed the location (GPS) from photos and shrank every picture over 2400px to 2400px on its long side, in place: same files, same formats, nothing in the pictures changed. The art programs' source files (GIMP, Clip Studio, TIFF) moved to the author's home server, listed in <a href=\"content/art-sources.json\">content/art-sources.json</a>. Old versions were removed from git history by <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>, which the author ran himself.",
+  "t": "应作者要求（#156），由 AI 编写的工具（<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>、<a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>）去除了照片中的位置信息（GPS），并把所有长边超过 2400px 的图片原地缩小到长边 2400px：文件不变，格式不变，图片内容没有任何改动。美术软件的源文件（GIMP、Clip Studio、TIFF）已移到作者的家用服务器上，清单见 <a href=\"content/art-sources.json\">content/art-sources.json</a>。旧版本已由 <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a> 从 git 历史中删除，这个工具由作者本人运行。"
  },
  "4209bbf09d38": {
   "en": "The blog pages (Public) and the original docs (Behind The Scenes) (human).",
@@ -167,6 +167,10 @@
   "en": "Built automatically: each term, its topic, and the first sentence or two of its description, cut from the author's text.",
   "t": "自动生成：每个术语、其主题，以及从作者文字中截取的描述的前一两句。"
  },
+ "88859e36ef8a": {
+  "en": "The author's photos and the illustrators' art (human).",
+  "t": "作者的照片和插画师的美术作品（人类）。"
+ },
  "894948ec60db": {
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>译文由 AI 撰写，每个翻译页面都会注明。</strong>本网站还提供其他语言版本（可在设置中选择）。Claude 事先翻译了作者的文字（不是即时机器翻译），并遵循作者的规则：名字按读音书写，从不意译。每个翻译页面都带有一条横幅，说明它是由 AI 根据原作翻译的，并附有英文原文的链接。英文是原始来源；如果译文与英文不一致，以英文为准。"
@@ -239,6 +243,10 @@
   "en": "Attribution statement",
   "t": "归属声明"
  },
+ "b0c09d55383e": {
+  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site, cut down to the characters the site uses and renamed HOOW Schola by <a href=\"tools/fonts.py\">tools/fonts.py</a> (see <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>).",
+  "t": "配色来自福威城徽，标题的弗拉基文字来自弗拉基字体（人类）。正文字体：TeX Gyre Schola（GUST Font License），与 <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> 网站相同；由 <a href=\"tools/fonts.py\">tools/fonts.py</a> 精简为本站用到的字符，并改名为 HOOW Schola（见 <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>）。"
+ },
  "b1a4d2780b07": {
   "en": "A short list of display-only corrections the build applies when it reads Legacy (for example, replacing dead Google Drive links and dropping a print-only table of contents). Each one says why. Legacy itself stays untouched.",
   "t": "一份简短的仅限显示的修正列表，构建在读取 Legacy 时会应用这些修正（例如替换失效的 Google Drive 链接，去掉仅供打印的目录）。每一项都说明了原因。Legacy 本身保持不变。"
@@ -270,6 +278,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "参照 IBM 的 <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> 中的问题（使用了什么 AI、它贡献了什么、人类对它做了多少塑造、由谁负责）："
+ },
+ "d14a77838542": {
+  "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
+  "t": "<a href=\"Legacy\">Legacy</a> 中的图片（照片和美术作品）"
  },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",

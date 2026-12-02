@@ -47,10 +47,6 @@
   "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
   "t": "كتبه الذكاء الاصطناعي بتوجيه مباشر منه. يقرن كل مدخل سطرًا أو سطرين من المسودة بتعليقاته (كلمة بكلمة) وجوابه، ويذكر ما يقوله عالم القصة أصلًا، ويقترح إضافات، ويسجّل موافقته. أسطر عالم القصة المضافة بهذه الطريقة مذكورة في قسم «Applied» من كل مدخل لا هنا."
  },
- "30fa617c63c2": {
-  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site.",
-  "t": "لوحة الألوان مأخوذة من شعار مدينة فورواي، وخط فراكي في العناوين من خط فراكي (إنسان). خط النص: TeX Gyre Schola (GUST Font License)، وهو نفسه المستخدم في موقع <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>."
- },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
   "t": "طلبات من Deovandski."
@@ -70,6 +66,10 @@
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "مصادر خارجية"
+ },
+ "408576716f3d": {
+  "en": "At the author's request (#156), AI-written tools (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) removed the location (GPS) from photos and shrank every picture over 2400px to 2400px on its long side, in place: same files, same formats, nothing in the pictures changed. The art programs' source files (GIMP, Clip Studio, TIFF) moved to the author's home server, listed in <a href=\"content/art-sources.json\">content/art-sources.json</a>. Old versions were removed from git history by <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>, which the author ran himself.",
+  "t": "بطلب من المؤلف (#156)، أزالت أدوات كتبها الذكاء الاصطناعي (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>، <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) الموقع (GPS) من الصور، وصغّرت كل صورة يزيد ضلعها الأطول على 2400px إلى 2400px في مكانها: الملفات نفسها والصيغ نفسها، ولم يتغير شيء في الصور. نُقلت ملفات المصدر لبرامج الرسم (GIMP وClip Studio وTIFF) إلى الخادم المنزلي للمؤلف، وهي مدرجة في <a href=\"content/art-sources.json\">content/art-sources.json</a>. حُذفت النسخ القديمة من سجل git بواسطة <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>، وقد شغّله المؤلف بنفسه."
  },
  "4209bbf09d38": {
   "en": "The blog pages (Public) and the original docs (Behind The Scenes) (human).",
@@ -167,6 +167,10 @@
   "en": "Built automatically: each term, its topic, and the first sentence or two of its description, cut from the author's text.",
   "t": "يُبنى تلقائيًا: كل مصطلح، وموضوعه، وأول جملة أو جملتين من وصفه، مقتطعة من نص المؤلف."
  },
+ "88859e36ef8a": {
+  "en": "The author's photos and the illustrators' art (human).",
+  "t": "صور المؤلف وأعمال الرسامين الفنية (إنسان)."
+ },
  "894948ec60db": {
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>الترجمات من عمل الذكاء الاصطناعي، وكل صفحة مترجمة تذكر ذلك.</strong> الموقع متاح أيضًا بلغات أخرى (اختر إحداها من الإعدادات). ترجم Claude نص المؤلف مسبقًا (ليست ترجمة آلية فورية)، متبعًا قواعد المؤلف: تُكتب الأسماء حسب نطقها، ولا تُترجم أبدًا. تحمل كل صفحة مترجمة شريطًا يذكر أنها مترجمة بالذكاء الاصطناعي عن الأعمال الأصلية، مع رابط إلى الأصل الإنجليزي. الإنجليزية هي المصدر؛ وإن اختلفت الترجمة عن الإنجليزية، فالإنجليزية هي المعتمدة."
@@ -239,6 +243,10 @@
   "en": "Attribution statement",
   "t": "بيان النسبة"
  },
+ "b0c09d55383e": {
+  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site, cut down to the characters the site uses and renamed HOOW Schola by <a href=\"tools/fonts.py\">tools/fonts.py</a> (see <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>).",
+  "t": "لوحة الألوان مأخوذة من شعار مدينة فورواي، وخط فراكي في العناوين من خط فراكي (إنسان). خط النص: TeX Gyre Schola (GUST Font License)، وهو نفسه المستخدم في موقع <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>، بعد اقتطاعه إلى الأحرف التي يستخدمها الموقع وإعادة تسميته HOOW Schola بواسطة <a href=\"tools/fonts.py\">tools/fonts.py</a> (انظر <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>)."
+ },
  "b1a4d2780b07": {
   "en": "A short list of display-only corrections the build applies when it reads Legacy (for example, replacing dead Google Drive links and dropping a print-only table of contents). Each one says why. Legacy itself stays untouched.",
   "t": "قائمة قصيرة من التصحيحات الخاصة بالعرض فقط يطبّقها البناء حين يقرأ Legacy (مثل استبدال روابط Google Drive المعطلة وحذف فهرس مخصص للطباعة). كل تصحيح يذكر سببه. يبقى Legacy نفسه دون مساس."
@@ -270,6 +278,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "على غرار الأسئلة في <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> من IBM (أي ذكاء اصطناعي استُخدم، وبماذا أسهم، وإلى أي حد شكّله البشر، ومن المسؤول):"
+ },
+ "d14a77838542": {
+  "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
+  "t": "الصور في <a href=\"Legacy\">Legacy</a> (صور فوتوغرافية وأعمال فنية)"
  },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",

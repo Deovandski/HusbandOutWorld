@@ -47,10 +47,6 @@
   "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
   "t": "그의 직접 지시에 따라 AI가 작성. 각 항목은 초고의 한두 줄을 그의 코멘트(원문 그대로) 및 답변과 짝지어, 세계관에 이미 적힌 내용을 적고, 추가 내용을 제안하고, 그의 승인을 기록합니다. 이렇게 추가된 세계관 줄은 여기가 아니라 각 항목의 “Applied” 섹션에 나와 있습니다."
  },
- "30fa617c63c2": {
-  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site.",
-  "t": "색상 팔레트는 포웨이 시 문장에서, 제목의 브라키 문자는 브라키 폰트에서 가져왔습니다(사람). 본문 폰트: TeX Gyre Schola(GUST Font License), <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> 사이트와 같습니다."
- },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
   "t": "Deovandski의 요청."
@@ -70,6 +66,10 @@
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "외부 자료"
+ },
+ "408576716f3d": {
+  "en": "At the author's request (#156), AI-written tools (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) removed the location (GPS) from photos and shrank every picture over 2400px to 2400px on its long side, in place: same files, same formats, nothing in the pictures changed. The art programs' source files (GIMP, Clip Studio, TIFF) moved to the author's home server, listed in <a href=\"content/art-sources.json\">content/art-sources.json</a>. Old versions were removed from git history by <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>, which the author ran himself.",
+  "t": "작가의 요청(#156)으로 AI가 작성한 도구(<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>)가 사진에서 위치 정보(GPS)를 지우고, 긴 변이 2400px를 넘는 모든 그림을 그 자리에서 긴 변 2400px로 줄였습니다. 파일도 형식도 그대로이고, 그림 내용은 전혀 바뀌지 않았습니다. 그림 프로그램의 원본 파일(GIMP, Clip Studio, TIFF)은 작가의 홈 서버로 옮겼으며, 목록은 <a href=\"content/art-sources.json\">content/art-sources.json</a>에 있습니다. 이전 버전은 <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>로 git 기록에서 삭제했고, 이 도구는 작가가 직접 실행했습니다."
  },
  "4209bbf09d38": {
   "en": "The blog pages (Public) and the original docs (Behind The Scenes) (human).",
@@ -167,6 +167,10 @@
   "en": "Built automatically: each term, its topic, and the first sentence or two of its description, cut from the author's text.",
   "t": "자동으로 생성: 각 용어, 그 주제, 작가의 글에서 잘라 낸 설명의 첫 한두 문장."
  },
+ "88859e36ef8a": {
+  "en": "The author's photos and the illustrators' art (human).",
+  "t": "작가의 사진과 일러스트레이터들의 아트(사람)."
+ },
  "894948ec60db": {
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>번역은 AI가 했으며, 번역된 모든 페이지에 그렇게 표시되어 있습니다.</strong> 이 웹사이트는 다른 언어로도 제공됩니다(설정에서 고를 수 있습니다). Claude가 작가의 글을 미리 번역했으며(실시간 기계 번역이 아닙니다), 작가의 규칙을 따랐습니다. 이름은 소리대로 적고, 절대 의미로 옮기지 않습니다. 번역된 각 페이지에는 원작에서 AI가 번역했다는 배너와 영어 원문으로 가는 링크가 있습니다. 원본은 영어이며, 번역과 영어가 다르면 영어가 우선합니다."
@@ -239,6 +243,10 @@
   "en": "Attribution statement",
   "t": "귀속 명시"
  },
+ "b0c09d55383e": {
+  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site, cut down to the characters the site uses and renamed HOOW Schola by <a href=\"tools/fonts.py\">tools/fonts.py</a> (see <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>).",
+  "t": "색상 팔레트는 포웨이 시 문장에서, 제목의 브라키 문자는 브라키 폰트에서 가져왔습니다(사람). 본문 폰트: TeX Gyre Schola(GUST Font License), <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> 사이트와 같습니다. <a href=\"tools/fonts.py\">tools/fonts.py</a>로 사이트에서 쓰는 글자만 남기고 HOOW Schola로 이름을 바꿨습니다(<a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a> 참고)."
+ },
  "b1a4d2780b07": {
   "en": "A short list of display-only corrections the build applies when it reads Legacy (for example, replacing dead Google Drive links and dropping a print-only table of contents). Each one says why. Legacy itself stays untouched.",
   "t": "빌드가 Legacy를 읽을 때 적용하는 표시 전용 수정 사항의 짧은 목록입니다(예를 들어 끊긴 Google Drive 링크를 바꾸고, 인쇄용 목차를 빼는 것). 각 항목에 이유가 적혀 있습니다. Legacy 자체는 그대로입니다."
@@ -270,6 +278,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "IBM의 <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a>에 나오는 질문(어떤 AI를 사용했는지, 무엇을 기여했는지, 사람이 얼마나 다듬었는지, 누가 책임지는지)을 본떴습니다:"
+ },
+ "d14a77838542": {
+  "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
+  "t": "<a href=\"Legacy\">Legacy</a>의 그림(사진과 아트)"
  },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",

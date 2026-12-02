@@ -47,10 +47,6 @@
   "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
   "t": "เขียนโดย AI ตามคำสั่งโดยตรงของเขา แต่ละรายการจับคู่บรรทัดหนึ่งหรือสองบรรทัดจากร่างกับความเห็นของเขา (คำต่อคำ) และคำตอบ บันทึกว่าตำนานโลกระบุอะไรไว้แล้ว เสนอส่วนเพิ่มเติม และบันทึกการอนุมัติของเขา บรรทัดตำนานโลกที่เพิ่มด้วยวิธีนี้ระบุไว้ในส่วน \"Applied\" ของแต่ละรายการแทนที่จะอยู่ที่นี่"
  },
- "30fa617c63c2": {
-  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site.",
-  "t": "ชุดสีมาจากตราประจำเมืองฟอร์เวย์ อักษรวรากีในหัวเรื่องมาจากฟอนต์วรากี (มนุษย์) ฟอนต์เนื้อความ: TeX Gyre Schola (GUST Font License) เหมือนกับเว็บไซต์ <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>"
- },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
   "t": "คำขอจาก Deovandski"
@@ -70,6 +66,10 @@
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "แหล่งข้อมูลภายนอก"
+ },
+ "408576716f3d": {
+  "en": "At the author's request (#156), AI-written tools (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) removed the location (GPS) from photos and shrank every picture over 2400px to 2400px on its long side, in place: same files, same formats, nothing in the pictures changed. The art programs' source files (GIMP, Clip Studio, TIFF) moved to the author's home server, listed in <a href=\"content/art-sources.json\">content/art-sources.json</a>. Old versions were removed from git history by <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>, which the author ran himself.",
+  "t": "ตามคำขอของผู้เขียน (#156) เครื่องมือที่ AI เขียน (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) ได้ลบตำแหน่ง (GPS) ออกจากภาพถ่าย และย่อภาพทุกภาพที่ด้านยาวเกิน 2400px ให้เหลือ 2400px ในที่เดิม: ไฟล์เดิม รูปแบบเดิม ไม่มีอะไรในภาพเปลี่ยนไป ไฟล์ต้นฉบับของโปรแกรมวาดภาพ (GIMP, Clip Studio, TIFF) ย้ายไปไว้ที่เซิร์ฟเวอร์ที่บ้านของผู้เขียน โดยมีรายการอยู่ใน <a href=\"content/art-sources.json\">content/art-sources.json</a> เวอร์ชันเก่าถูกลบออกจากประวัติ git ด้วย <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a> ซึ่งผู้เขียนรันเอง"
  },
  "4209bbf09d38": {
   "en": "The blog pages (Public) and the original docs (Behind The Scenes) (human).",
@@ -167,6 +167,10 @@
   "en": "Built automatically: each term, its topic, and the first sentence or two of its description, cut from the author's text.",
   "t": "สร้างโดยอัตโนมัติ: แต่ละคำ หัวข้อของคำนั้น และประโยคแรกหนึ่งหรือสองประโยคของคำอธิบาย ตัดมาจากข้อความของผู้เขียน"
  },
+ "88859e36ef8a": {
+  "en": "The author's photos and the illustrators' art (human).",
+  "t": "ภาพถ่ายของผู้เขียนและงานศิลปะของนักวาดภาพประกอบ (มนุษย์)"
+ },
  "894948ec60db": {
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>คำแปลเขียนโดย AI และทุกหน้าที่แปลแล้วระบุไว้</strong> เว็บไซต์นี้มีให้อ่านในภาษาอื่นด้วย (เลือกได้ในการตั้งค่า) Claude แปลข้อความของผู้เขียนไว้ล่วงหน้า (ไม่ใช่การแปลด้วยเครื่องแบบสด) ตามกฎของผู้เขียน: ชื่อเขียนตามเสียง ไม่แปลความหมายเด็ดขาด ทุกหน้าที่แปลแล้วมีแถบแจ้งว่าแปลโดย AI จากผลงานต้นฉบับ พร้อมลิงก์ไปยังต้นฉบับภาษาอังกฤษ ภาษาอังกฤษคือต้นฉบับ หากคำแปลกับภาษาอังกฤษไม่ตรงกัน ให้ยึดภาษาอังกฤษ"
@@ -239,6 +243,10 @@
   "en": "Attribution statement",
   "t": "คำแถลงการระบุที่มา"
  },
+ "b0c09d55383e": {
+  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site, cut down to the characters the site uses and renamed HOOW Schola by <a href=\"tools/fonts.py\">tools/fonts.py</a> (see <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>).",
+  "t": "ชุดสีมาจากตราประจำเมืองฟอร์เวย์ อักษรวรากีในหัวเรื่องมาจากฟอนต์วรากี (มนุษย์) ฟอนต์เนื้อความ: TeX Gyre Schola (GUST Font License) เหมือนกับเว็บไซต์ <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> โดยตัดให้เหลือเฉพาะอักขระที่เว็บไซต์ใช้ และเปลี่ยนชื่อเป็น HOOW Schola ด้วย <a href=\"tools/fonts.py\">tools/fonts.py</a> (ดู <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>)"
+ },
  "b1a4d2780b07": {
   "en": "A short list of display-only corrections the build applies when it reads Legacy (for example, replacing dead Google Drive links and dropping a print-only table of contents). Each one says why. Legacy itself stays untouched.",
   "t": "รายการสั้นๆ ของการแก้ไขเพื่อการแสดงผลเท่านั้นที่บิลด์ใช้เมื่ออ่าน Legacy (เช่น แทนที่ลิงก์ Google Drive ที่ใช้ไม่ได้ และตัดสารบัญที่มีไว้สำหรับฉบับพิมพ์) แต่ละรายการบอกเหตุผล ตัว Legacy เองไม่ถูกแตะต้อง"
@@ -270,6 +278,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "อิงตามคำถามใน <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> ของ IBM (ใช้ AI อะไร AI มีส่วนร่วมอย่างไร มนุษย์มีส่วนกำหนดมากแค่ไหน และใครเป็นผู้รับผิดชอบ):"
+ },
+ "d14a77838542": {
+  "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
+  "t": "ภาพใน <a href=\"Legacy\">Legacy</a> (ภาพถ่ายและงานศิลปะ)"
  },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",

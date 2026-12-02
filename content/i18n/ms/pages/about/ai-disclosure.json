@@ -47,10 +47,6 @@
   "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
   "t": "Ditulis oleh AI atas arahan langsung beliau. Setiap entri memadankan satu atau dua baris draf dengan komen beliau (perkataan demi perkataan) dan jawapannya, mencatat apa yang sudah dinyatakan oleh Lore Dunia, mencadangkan tambahan, dan merekodkan kelulusan beliau. Baris Lore Dunia yang ditambah dengan cara ini disenaraikan dalam bahagian \"Applied\" setiap entri, bukan di sini."
  },
- "30fa617c63c2": {
-  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site.",
-  "t": "Palet warna datang daripada lambang bandar Forway, tulisan Vraki pada tajuk daripada fon Vraki (manusia). Fon badan: TeX Gyre Schola (GUST Font License), sama seperti laman <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>."
- },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
   "t": "Permintaan daripada Deovandski."
@@ -70,6 +66,10 @@
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "Sumber luar"
+ },
+ "408576716f3d": {
+  "en": "At the author's request (#156), AI-written tools (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) removed the location (GPS) from photos and shrank every picture over 2400px to 2400px on its long side, in place: same files, same formats, nothing in the pictures changed. The art programs' source files (GIMP, Clip Studio, TIFF) moved to the author's home server, listed in <a href=\"content/art-sources.json\">content/art-sources.json</a>. Old versions were removed from git history by <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>, which the author ran himself.",
+  "t": "Atas permintaan pengarang (#156), alat yang ditulis oleh AI (<a href=\"tools/strip_gps.py\">tools/strip_gps.py</a>, <a href=\"tools/photos_resize.py\">tools/photos_resize.py</a>) membuang lokasi (GPS) daripada foto dan mengecilkan setiap gambar yang melebihi 2400px kepada 2400px pada sisi panjangnya, di tempat yang sama: fail yang sama, format yang sama, tiada apa-apa dalam gambar yang berubah. Fail sumber program seni (GIMP, Clip Studio, TIFF) dipindahkan ke pelayan rumah pengarang dan disenaraikan dalam <a href=\"content/art-sources.json\">content/art-sources.json</a>. Versi lama dibuang daripada sejarah git oleh <a href=\"tools/photos_history_rewrite.py\">tools/photos_history_rewrite.py</a>, yang dijalankan sendiri oleh pengarang."
  },
  "4209bbf09d38": {
   "en": "The blog pages (Public) and the original docs (Behind The Scenes) (human).",
@@ -167,6 +167,10 @@
   "en": "Built automatically: each term, its topic, and the first sentence or two of its description, cut from the author's text.",
   "t": "Dibina secara automatik: setiap istilah, topiknya, dan satu atau dua ayat pertama penerangannya, dipotong daripada teks pengarang."
  },
+ "88859e36ef8a": {
+  "en": "The author's photos and the illustrators' art (human).",
+  "t": "Foto pengarang dan seni para ilustrator (manusia)."
+ },
  "894948ec60db": {
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>Terjemahan ditulis oleh AI, dan setiap halaman terjemahan menyatakannya.</strong> Laman web ini juga ditawarkan dalam bahasa lain (pilih satu dalam Tetapan). Claude menterjemah teks pengarang lebih awal (ia bukan terjemahan mesin secara langsung), mengikut peraturan pengarang: nama ditulis mengikut bunyi, tidak sesekali diterjemah. Setiap halaman terjemahan membawa sepanduk yang menyatakan ia diterjemah oleh AI daripada karya asal, dengan pautan ke versi asal bahasa Inggeris. Bahasa Inggeris ialah sumbernya; jika terjemahan dan bahasa Inggeris bercanggah, bahasa Inggeris yang diguna pakai."
@@ -239,6 +243,10 @@
   "en": "Attribution statement",
   "t": "Kenyataan atribusi"
  },
+ "b0c09d55383e": {
+  "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site, cut down to the characters the site uses and renamed HOOW Schola by <a href=\"tools/fonts.py\">tools/fonts.py</a> (see <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>).",
+  "t": "Palet warna datang daripada lambang bandar Forway, tulisan Vraki pada tajuk daripada fon Vraki (manusia). Fon badan: TeX Gyre Schola (GUST Font License), sama seperti laman <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>, dipotong kepada aksara yang digunakan oleh laman ini dan dinamakan semula HOOW Schola oleh <a href=\"tools/fonts.py\">tools/fonts.py</a> (lihat <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>)."
+ },
  "b1a4d2780b07": {
   "en": "A short list of display-only corrections the build applies when it reads Legacy (for example, replacing dead Google Drive links and dropping a print-only table of contents). Each one says why. Legacy itself stays untouched.",
   "t": "Senarai pendek pembetulan paparan sahaja yang digunakan oleh binaan apabila membaca Legacy (contohnya, menggantikan pautan Google Drive yang mati dan membuang jadual kandungan khas cetakan). Setiap satu menyatakan sebabnya. Legacy sendiri kekal tidak disentuh."
@@ -270,6 +278,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "Berdasarkan soalan-soalan dalam <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> IBM (AI apa yang digunakan, apa sumbangannya, sejauh mana manusia membentuknya, dan siapa yang bertanggungjawab):"
+ },
+ "d14a77838542": {
+  "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
+  "t": "Gambar dalam <a href=\"Legacy\">Legacy</a> (foto dan seni)"
  },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",

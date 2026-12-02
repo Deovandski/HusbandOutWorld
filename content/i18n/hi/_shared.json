@@ -1,4 +1,8 @@
 {
+ "00b7051632fd": {
+  "en": "Share this page",
+  "t": "यह पेज शेयर करें"
+ },
  "09972524c11e": {
   "en": "Previous photo",
   "t": "पिछली तस्वीर"
@@ -30,6 +34,10 @@
  "1cb0064ed879": {
   "en": "Behind The Scenes shows everything: the author's full notes, secrets, and story notes for arcs that haven't been released.",
   "t": "पर्दे के पीछे सब कुछ दिखाता है: लेखक के पूरे नोट्स, राज़, और उन आर्क के कहानी-नोट्स जो अभी प्रकाशित नहीं हुए।"
+ },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "लिंक कॉपी हो गया। कहीं भी पेस्ट करें।"
  },
  "243a2dc48e1f": {
   "en": "Darfaries",
@@ -71,6 +79,10 @@
   "en": "Please wait a tiny timehunk",
   "t": "ज़रा एक बहुत छोटा टाइमहंक रुको"
  },
+ "57f5f5efbc59": {
+  "en": "Menu",
+  "t": "मेनू"
+ },
  "5973e8bae03a": {
   "en": "Prologue",
   "t": "प्रस्तावना"
@@ -82,6 +94,10 @@
  "6143bc110bdd": {
   "en": "Ready for spoilers?",
   "t": "स्पॉइलर के लिए तैयार हो?"
+ },
+ "62bce9422ff2": {
+  "en": "Main",
+  "t": "मुख्य मेनू"
  },
  "6490d0a98de3": {
   "en": "Documentation Notation",
@@ -98,6 +114,10 @@
  "70b80ed412a9": {
   "en": "Reading for free is fine by the author. If you want the eBook, <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" rel=\"noopener\">please support the series by getting it on Amazon</a>.",
   "t": "मुफ़्त में पढ़ना लेखक के लिए बिल्कुल ठीक है। अगर तुम्हें ई-बुक चाहिए, तो <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" rel=\"noopener\">कृपया इसे Amazon पर लेकर सीरीज़ का साथ दो</a>।"
+ },
+ "70f8bb9a8a53": {
+  "en": "Home",
+  "t": "होम"
  },
  "73a81476ee7e": {
   "en": "<strong>Behind The Scenes only.</strong> These are the author's story notes, including unreleased arcs.",
@@ -222,6 +242,10 @@
  "be3860424628": {
   "en": "The blog never had a public page for this topic, so Public mode shows a short summary. The full entries are in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "ब्लॉग पर इस विषय का कभी कोई सार्वजनिक पेज नहीं था, इसलिए सार्वजनिक मोड एक छोटा सारांश दिखाता है। पूरी प्रविष्टियाँ <button class=\"linklike\" data-go-bts>पर्दे के पीछे</button> में हैं।"
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "यहाँ शेयर नहीं हो सका। पता है {url}"
  },
  "bfd74951d763": {
   "en": "llms.txt",

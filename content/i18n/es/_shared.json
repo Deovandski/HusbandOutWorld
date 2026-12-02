@@ -1,4 +1,8 @@
 {
+ "00b7051632fd": {
+  "en": "Share this page",
+  "t": "Compartir esta página"
+ },
  "09972524c11e": {
   "en": "Previous photo",
   "t": "Foto anterior"
@@ -30,6 +34,10 @@
  "1cb0064ed879": {
   "en": "Behind The Scenes shows everything: the author's full notes, secrets, and story notes for arcs that haven't been released.",
   "t": "Entre bastidores lo muestra todo: las notas completas del autor, sus secretos y las notas de los arcos que aún no se han publicado."
+ },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "Enlace copiado. Pégalo donde quieras."
  },
  "243a2dc48e1f": {
   "en": "Darfaries",
@@ -71,6 +79,10 @@
   "en": "Please wait a tiny timehunk",
   "t": "Espera un timehunk diminuto"
  },
+ "57f5f5efbc59": {
+  "en": "Menu",
+  "t": "Menú"
+ },
  "5973e8bae03a": {
   "en": "Prologue",
   "t": "Prólogo"
@@ -82,6 +94,10 @@
  "6143bc110bdd": {
   "en": "Ready for spoilers?",
   "t": "¿Listo para los spoilers?"
+ },
+ "62bce9422ff2": {
+  "en": "Main",
+  "t": "Menú principal"
  },
  "6490d0a98de3": {
   "en": "Documentation Notation",
@@ -98,6 +114,10 @@
  "70b80ed412a9": {
   "en": "Reading for free is fine by the author. If you want the eBook, <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" rel=\"noopener\">please support the series by getting it on Amazon</a>.",
   "t": "Al autor no le importa que lo leas gratis. Si quieres el libro electrónico, <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" rel=\"noopener\">apoya la serie comprándolo en Amazon</a>."
+ },
+ "70f8bb9a8a53": {
+  "en": "Home",
+  "t": "Inicio"
  },
  "73a81476ee7e": {
   "en": "<strong>Behind The Scenes only.</strong> These are the author's story notes, including unreleased arcs.",
@@ -222,6 +242,10 @@
  "be3860424628": {
   "en": "The blog never had a public page for this topic, so Public mode shows a short summary. The full entries are in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "El blog nunca tuvo una página pública sobre este tema, así que el modo Público muestra un breve resumen. Las entradas completas están en <button class=\"linklike\" data-go-bts>Entre bastidores</button>."
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "No se puede compartir aquí. La dirección es {url}"
  },
  "bfd74951d763": {
   "en": "llms.txt",
