@@ -38,6 +38,8 @@
 * **Isekai History**  
   * Bigger & more veracious version of {Fauna}, {Beasts}, {Races} that lived in the Hifuna for long enough.  
   * Usually with fallen hair, bigger size, some body parts bigger/smaller than others.  
+  * Radiation poisoning on Hifuna land leeched into the ocean, mostly the ocean to the right (east) of Hifuna, and over time it spread through the ecosystem. Nothing controls who goes in or out of Hifuna, so Hifuna is in part responsible for species developing Hash variants far from it.  
+  * Any Fauna, fish included, and Flora too, can get the mutation. It is more rare the farther away you are from Hifuna. (See World Lore Q&A › Sinoi the Fisherman, Q6.)  
 * **Scientific History**  
   * Radiation Mutation  
 * **Habitat**  

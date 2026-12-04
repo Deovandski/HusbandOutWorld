@@ -9,6 +9,7 @@ note: entries are restructured into one layout (description, a list of facts, th
 - Wood People and Trunk People are in [Beasts](/lore/beasts/).
 - The list isn't complete: it covers the species that matter most to the economy and the story.
 - Prices: see [Economy](/lore/economy/).
+- Any flora can mutate into a Hash variant too; it's rarer the farther away you are from Hifuna (see Hash {X} in [Beasts](/lore/beasts/)).
 - Flora's average Soul Energy tier is **Tier I**, recharging **1** soul a day or less.
 
 # Distance Cost Tier

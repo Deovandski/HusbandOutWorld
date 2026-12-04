@@ -3331,6 +3331,7 @@
   * Born to a simple family. Went to school due to Sinoi signing a contract with Neferteri in exchange to him becoming a close informant/contractor with sealed lips.  
   * Neferteri pushed Eiri towards Itanema, and she hired her.  
   * Always silent, almost invisible in the background. (See World Lore Q&A › Vol 4 Draft 2, Q27.)  
+  * Around 1015 A.G., when she was 3, loan sharks took her over her father's debts. That is how Sinoi ended up working for Queen Neferteri. (See World Lore Q&A › Sinoi the Fisherman, Q2.)  
 * **Stats**  
   * **Book 1**  
     * **Age**: 27  
@@ -3384,6 +3385,8 @@
   * He likes fried foods, and Greenbread beans like nobody else.  
 * **Isekai History (Prior to Story)**  
   * A simple man, with a simple life. His wife died early on, and without much resources, he decided that he wanted more for his only daughter. He seeked an audience with Nefeterteri and she arranged for Itanema to have a better life at the cost of Sinoi doing anything she wanted.  
+  * Around 1015 A.G., when Itanema was 3, loan sharks took her over debts Sinoi ran up as a fisherman.  
+  * That is how he ended up working for Queen Neferteri: it was a way for him to pay up the debt and give the best future for his daughter. (See World Lore Q&A › Sinoi the Fisherman, Q2.)  
   * Does not dwell in the why of doing something. Is not probing at all as he simply does not care.  
   * While the real Harry was being experimented on, Sinoi wore Harry's fake skin (Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom. Only Neferteri knew.  
   * In Vol 4 he has gone missing. Neferteri presumes a third party, or that he soul-died without anyone noticing, since he is old. (See World Lore Q&A › Vol 4 Draft 2, Q27.)  

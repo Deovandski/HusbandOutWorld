@@ -3,6 +3,7 @@
 * See **Beasts** for Wood People/Trunk People.  
 * This list is not complete; rather, it includes species that impact the economy/story to a greater extent.  
 * See Economy Calculator for Prices.  
+* Any Flora can mutate into a Hash variant too. It is more rare the farther away you are from Hifuna. See Beasts › Hash {X}. (See World Lore Q&A › Sinoi the Fisherman, Q6.)  
 * Flora Average Soul Energy Tier is **Tier I** with **1** or less Soul Recharge/Day.
 
 # 

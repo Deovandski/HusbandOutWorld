@@ -52,3 +52,7 @@ None found.
 
 - The empty "Points Of Interests: None" lines.
 - "Buhries" read as "Buhraies"; "Piece west of Sweetlake" as "a piece of land west of Sweetlake" (typos).
+
+## Sinoi the Fisherman Q&A (2026-12-04, Q6)
+
+Hifuna gets one sentence on its radiation poisoning leeching into the ocean and spreading, with a pointer to Hash {X} in Beasts. Also added to the raw notes. Source: the author's answer, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #169). The "(See World Lore Q&A › Sinoi the Fisherman, Qn.)" pointers are dropped in the abridged text, as with Vol 4 Draft 2.

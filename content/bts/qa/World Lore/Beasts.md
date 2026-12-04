@@ -71,3 +71,7 @@ The doc's own notes (Documentation Notation, and Distance Cost Tier where the do
 - "See Races / Beasts / Fauna" pointers → links to those pages; "See Economy Calculator for Prices" → "Prices: see Economy".
 - Distance Cost Tier gets the same one-line explanation as Nari Gels (from the author's NB1 answer, content/bts/qa/World Lore/Science - Nari Bombs.md), then this doc's tiers as written.
 - Polished: "Fauna/Beats" → "fauna or beasts"; "butchers" → "butcher"; "specially" → "especially".
+
+## Sinoi the Fisherman Q&A (2026-12-04, Q6)
+
+The author made it official that radiation poisoning on Hifuna land leeched into the ocean (mostly to the right, east, of Hifuna) and spread through the ecosystem, that Hifuna is in part responsible for Hash variants since nothing controls who goes in or out, and that any fauna, and flora too, can get the mutation, more rarely the farther from Hifuna. Added as a second paragraph of Hash {X}, and to the raw notes. Source: the author's answer, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #169). The "(See World Lore Q&A › Sinoi the Fisherman, Qn.)" pointers are dropped in the abridged text, as with Vol 4 Draft 2.
