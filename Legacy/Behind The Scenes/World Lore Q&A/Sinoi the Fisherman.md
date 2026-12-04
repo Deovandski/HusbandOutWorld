@@ -479,8 +479,14 @@ Or is it what Sanbi people call a Sanbi that never left the docks?
 - It is the Dock Sanbi: an offshoot of the Sanbi fish that grew smaller and lost most of its Sanbi quality.
 - A meh fish, now basically food for the poor: it kind of tastes like shit, partly because it literally eats a lot of human shit.
 
+**Deovandski's follow-up** (2026-12-04, word for word, in chat)
+> Let's have rock Sanbi be an an alternative spelling/saying of Dock Sanbi. Like cultural lingo evolution.
+
+**Answer**
+- "Rock Sanbi" is an alternative spelling or saying of "Dock Sanbi": the name drifted as people said it, like cultural lingo evolution. Both mean the same fish.
+
 **Applied**
-- Not yet: this goes into the Dock Sanbi's own Fauna entry when it is drafted (Q8).
+- Not yet: all of this goes into the Dock Sanbi's own Fauna entry when it is drafted (Q8).
 
 ---
 
@@ -586,7 +592,7 @@ The game's CLAUDE.md says: "New fish get flavour tied to canon places, not new c
 | D1 | The sharks' message to Sinoi is a drawing, since he can't read | The game's issue #268 |
 | D2 | The game's gel follows the World Lore: Fake Skin, its price and how it is made | The game's issue #268 |
 | D3 | The World Lore stands; "nothing there, just danger" is how Sinoi sees Aldemeri | Nothing to change |
-| D4 | Younger Sanbi and the Dock Sanbi ("rock sanbi" is the Dock Sanbi, he confirmed) by the Sanbi Kingdom's shore, adult Sanbi in the ocean, Hash at night. An adult Sanbi's size is with Q7 | The game's issue #268; GitHub issue #177 |
+| D4 | Younger Sanbi and the Dock Sanbi ("Rock Sanbi" is another way people say Dock Sanbi; see Q9) by the Sanbi Kingdom's shore, adult Sanbi in the ocean, Hash at night. An adult Sanbi's size is with Q7 | The game's issue #268; GitHub issue #177 |
 | D5 | "Catfish" in Freeish's Grilled Fihi with Rakuja Sauce is a leftover; Deovandski fixes it himself | GitHub issue #178 |
 | D6 | Placeholder art. A few more loan shark sprites, not tied to anyone | The game's issue #268 |
 | D7 | The game's price regions follow the World Lore's Economical Regions | The game's issue #268 |
