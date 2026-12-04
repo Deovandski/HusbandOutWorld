@@ -460,5 +460,7 @@ html[data-theme="light"] .pixel-loader { --loader-bubble: var(--ink); --loader-i
 .quiz-card { --quiz-text: var(--ink); --quiz-muted: var(--ink2); --quiz-card: var(--card); }
 .fasttab { --fasttab-line: var(--line); --fasttab-muted: var(--ink2); }
 .stroke-practice { --stroke-bg: #0f1720; }
+.region-map { --region-map-card: var(--card); --region-map-line: var(--line); --region-map-ink: var(--ink); --region-map-muted: var(--ink2); --region-map-accent: var(--tan); }
+.region-map-entry .region-map { margin-top: .75rem; }
 .stroke-practice__pick, .stroke-practice__pick option, .stroke-practice__pick optgroup { background: var(--bg); color: var(--ink); }
 .playground-deleted { color: var(--green); font-weight: 700; }

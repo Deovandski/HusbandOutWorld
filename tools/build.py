@@ -616,6 +616,82 @@ def quiz_card_html(bank, answers=(), facts=(), chatter=(), words=None, helper=''
             f'<ul class="quiz-card__answers" hidden>{ans}</ul><ul class="quiz-card__facts" hidden>{fct}</ul>'
             f'<ul class="quiz-card__chatter" hidden>{cht}</ul></div>')
 
+def region_map_html(data, uid, picture=None, alt=''):
+    """Region map (reusable component, #171): a picture with outlined regions over it, a card for the chosen region
+    and the regions as lists of buttons. See site/js/region-map.js. `data` is a content/*.json like
+    water-regions.json (its "_about" explains every field); `picture` is the Media info of data["picture"]."""
+    w, h = data['size']
+    bands = {b['n']: b for b in data.get('bands', [])}
+    groups = {g['id']: g for g in data['groups']}
+    band_label = data.get('band_label', 'Band')
+    def d_path(shapes):
+        return ''.join('M' + ' '.join(f'{x},{y}' for x, y in poly) + 'Z' for poly in shapes)
+    def colours(r):
+        band = bands.get(r.get('band'))
+        return f'--region:{r["color"]}' + (f';--band:{band["color"]}' if band else '')
+    regions = data['regions']
+    # the seas first, so the lakes and rivers on land are drawn (and pressed) on top of them
+    shapes = ''.join(f'<path class="region-map__shape" data-region="{esc(r["id"])}" data-group="{esc(r["group"])}" style="{colours(r)}" d="{d_path(r["shapes"])}"/>'
+                     for r in sorted(regions, key=lambda r: r['group'] != data['groups'][-1]['id']))
+    badges = ''
+    for r in regions:
+        x, y = r['label']
+        bw = 40 + 20 * len(r['id'])
+        badges += (f'<g class="region-map__badge" data-region="{esc(r["id"])}" data-x="{x}" transform="translate({x},{y})">'
+                   f'<rect x="{-bw / 2:g}" y="-27" width="{bw}" height="54" rx="12"/><text y="12" text-anchor="middle">{esc(r["id"])}</text></g>')
+    panels = ''
+    for r in regions:
+        band = bands.get(r.get('band'))
+        pills = f'<li>{esc(groups[r["group"]]["label"])}</li><li>Name: {esc(r["origin"])}</li>'
+        if band:
+            pills += f'<li>{esc(band_label)} {band["n"]}: {esc(band["name"])}</li>'
+        facts = f'<div><dt>Where</dt><dd>{esc(r["where"])}</dd></div><div><dt>Known from the lore</dt><dd>{esc(r["lore"])}</dd></div>'
+        if r.get('band_note'):
+            facts += f'<div><dt>{esc(band_label)}</dt><dd>{esc(r["band_note"])}</dd></div>'
+        panels += (f'<section class="region-map__panel" data-region="{esc(r["id"])}" style="{colours(r)}">'
+                   f'<h4 class="region-map__name"><span class="region-map__code" translate="no">{esc(r["id"])}</span> <span>{esc(r["name"])}</span></h4>'
+                   f'<ul class="region-map__pills">{pills}</ul><dl class="region-map__facts">{facts}</dl></section>')
+    lists = ''
+    for g in data['groups']:
+        rows = ''.join(f'<button type="button" class="region-map__row" data-region="{esc(r["id"])}" aria-pressed="false">'
+                       f'<span class="region-map__swatch" style="--region:{r["color"]}"></span>'
+                       f'<span class="region-map__code" translate="no">{esc(r["id"])}</span><span class="region-map__row-name">{esc(r["name"])}</span></button>'
+                       for r in regions if r['group'] == g['id'])
+        lists += f'<div class="region-map__list"><p class="region-map__list-title">{esc(g["title"])}</p>{rows}</div>'
+    key = ''.join(f'<li><span class="region-map__swatch" style="--band:{b["color"]}"></span>{esc(band_label)} {b["n"]}: {esc(b["name"])}</li>'
+                  for b in data.get('bands', []))
+    tools = '<div class="region-map__tools">'
+    if bands:
+        tools += ('<div class="region-map__seg" role="group" aria-label="Colour the map by">'
+                  '<button type="button" data-view="regions" aria-pressed="true">Regions</button>'
+                  f'<button type="button" data-view="bands" aria-pressed="false">{esc(data.get("bands_title", "Bands"))}</button></div>')
+    tools += ('<button type="button" class="region-map__fit" aria-pressed="false" data-fit="Fit whole map" data-zoom="Zoom in">Fit whole map</button>'
+              f'<ul class="region-map__key">{key}</ul></div>')
+    img = (f'<img src="{picture["url"]}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" data-no-zoom>' if picture else '')
+    note = f'<p class="region-map__note">{esc(data["note"])}</p>' if data.get('status') != 'approved' and data.get('note') else ''
+    intro = f'<p class="region-map__intro">{esc(data["intro"])}</p>' if data.get('intro') else ''
+    caption = (f'<p class="region-map__caption">{esc(data["bands_note"])}</p>' if data.get('bands_note') else '')
+    return (f'<div class="region-map" id="{esc(uid)}-map" data-region-map data-start="{esc(data.get("start", regions[0]["id"]))}">{note}{intro}{tools}'
+            f'<div class="region-map__scroll" tabindex="0" role="group" aria-label="{esc(data["title"])}"><div class="region-map__inner">{img}'
+            f'<svg viewBox="0 0 {w} {h}" preserveAspectRatio="none" aria-hidden="true" focusable="false">{shapes}{badges}</svg></div></div>'
+            f'{caption}<div class="region-map__card" aria-live="polite">{panels}</div><div class="region-map__lists">{lists}</div></div>')
+
+def region_map_md(data):
+    """The same regions as plain Markdown, for the page's Markdown twin and the llms files."""
+    bands = {b['n']: b for b in data.get('bands', [])}
+    out = [f'### {data["title"]}', '']
+    if data.get('status') != 'approved' and data.get('note'):
+        out += [f'*{data["note"]}*', '']
+    for g in data['groups']:
+        out += [f'#### {g["title"]}', '']
+        for r in data['regions']:
+            if r['group'] == g['id']:
+                band = bands.get(r.get('band'))
+                out.append(f'- **{r["id"]} {r["name"]}** (name: {r["origin"]}). {r["where"]} {r["lore"]}'
+                           + (f' {data.get("band_label", "Band")} {band["n"]}: {band["name"]}.' if band else ''))
+        out.append('')
+    return '\n'.join(out) + '\n'
+
 def pixel_bagarisa_html(sprite, label='A Bagarisa'):
     """Reusable component: a pixel-art Bagarisa (styles site/css/pixel-bagarisa.css), drawn into pixels at build time
     from 32 x 32 shapes (pixel_sprite_svg(), no image file), after Illustrations/Fauna/Bagarisa.png, for #151.
@@ -1311,6 +1387,24 @@ class Builder:
         for b in intro_bts:
             body.append(f'<div class="layer bts intro"><p class="bts-label">Behind the Scenes · notes</p>{self.md_bts_block(b["body"], b["refs"], b["origin"])}</div>')
             page.md_bts += b['body'] + '\n\n'
+        for name in t.get('region_maps', []):  # an interactive map of regions, above the entries (#171)
+            data = json.load(open(os.path.join(CONTENT, name), encoding='utf-8'))
+            pic = self.media.file(os.path.join(ROOT, data['picture']))
+            if pic:
+                self.used_art.add(pic['src'])
+            anchor, layer = slugify(data['title']), data.get('layer', 'bts')
+            alt = (ALT.get(pic['src'], {}).get('alt') or default_alt(pic['src'])) if pic else ''
+            body.append(f'<section class="entry layer {layer} region-map-entry" id="{anchor}"><h3>{esc(data["title"])}</h3>'
+                        f'{region_map_html(data, anchor, pic, alt)}'
+                        f'<p class="src">Regions: <a href="{GH_BLOB}{quote("content/" + name)}" translate="no">content/{esc(name)}</a>, drawn over '
+                        f'<a href="{GH_BLOB}{quote(data["picture"])}" translate="no">{esc(os.path.basename(data["picture"]))}</a>. '
+                        f'<a href="/about/ai-disclosure/">AI disclosure</a></p></section>')
+            page.toc.append((anchor, data['title'], layer, 'entry'))
+            page.md_bts += region_map_md(data)
+            page.search.append({'t': data['title'], 'u': url + '#' + anchor, 's': t['title'], 'x': '',
+                                'xb': first_sentences(data.get('intro', '') + ' ' + ', '.join(r['name'] for r in data['regions']), 400), 'b': layer == 'bts'})
+            page.extra_css = getattr(page, 'extra_css', []) + ['/css/region-map.css']
+            page.extra_js = getattr(page, 'extra_js', []) + ['/js/region-map.js']
         hidden_count = 0
         for kind, b in flat:
             if kind == 'cat':
