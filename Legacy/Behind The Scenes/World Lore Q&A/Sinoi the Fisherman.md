@@ -1,6 +1,6 @@
 # Sinoi the Fisherman: World Lore Q&A
 
-*Sinoi the Fisherman* is Deovandski's fishing game set in the #HusbandOutWorld world ([Deovandski/Sinoi-the-fisherman](https://github.com/Deovandski/Sinoi-the-fisherman)). It takes place in 1015 A.G., 24 years before the novels: Sinoi is 50 and Itanema is 3. While building it, Deovandski made decisions about the world that only lived in the game's files. This file writes them down and uses them to strengthen the World Lore (GitHub issue #169; the entries still waiting for his decision are tracked in issue #172).
+*Sinoi the Fisherman* is Deovandski's fishing game set in the #HusbandOutWorld world ([Deovandski/Sinoi-the-fisherman](https://github.com/Deovandski/Sinoi-the-fisherman)). It takes place in 1015 A.G., 24 years before the novels: Sinoi is 50 and Itanema is 3. While building it, Deovandski made decisions about the world that only lived in the game's files. This file writes them down and uses them to strengthen the World Lore (GitHub issue #169; his answers of 2026-12-04 came through issue #172). "The game's issue #268" below is Deovandski/Sinoi-the-fisherman#268, the list of what his answers change in the game.
 
 The game was compared at commit `b77211e` (its PR #248, 2026-12-04) against this repo at `b8d14db` (PR #168, 2026-12-02).
 
@@ -20,28 +20,28 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 
 | # | Topic | Status |
 |---|---|---|
-| P1 | Sinoi's fishing years | Waiting for approval |
-| P2 | Forway personal loans and Hash bounties | Waiting for approval |
-| P3 | Loan Sharks | Waiting for approval |
-| P4 | Young and adult fish | Waiting for approval |
-| P5 | Hash fish at night, trophies and Cruro barter | Waiting for approval |
-| P6 | Five game fish: Sabala, Dock Sanbi, Karkoi, Bagnazu, Magatum | Waiting for approval |
-| P7 | Cruros bartering fish | Waiting for approval |
-| Q1 | Where Sinoi lived in 1015 A.G. | Open |
+| P1 | Sinoi's fishing years | Applied |
+| P2 | Forway personal loans and Hash bounties | Applied, with changes |
+| P3 | Loan Sharks | Applied, with changes |
+| P4 | Young and adult fish | Applied |
+| P5 | Hash fish at night, trophies and Cruro barter | Applied, with changes |
+| P6 | Five game fish: Sabala, Dock Sanbi, Karkoi, Bagnazu, Magatum | Approved; entries drafted one by one (Q8) |
+| P7 | Cruros bartering fish | Applied |
+| Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
-| Q4 | Loan numbers: lore or game-only | Open |
-| Q5 | Young fish: "half" or "smaller" | Open |
+| Q4 | Loan numbers: lore or game-only | Applied |
+| Q5 | Young fish: "half" or "smaller" | Applied (with P4) |
 | Q6 | How a fish turns Hash | Applied |
-| Q7 | The game's fish sizes and seasons | Open |
-| Q8 | Full Fauna fields for the five game fish | Open |
-| Q9 | Is the Dock Sanbi its own species | Open |
-| Q10 | The Cruro treasures | Open |
-| Q11 | The White Roundie festival's date | Open |
-| Q12 | Sinoi's Fish sense and his Wozefaries blood | Open |
-| Q13 | Ptaina and the 30 new fish | Open |
-| Q14 | The game's rule for new fish | Open |
-| D1 to D9 | Discrepancies between the game and the World Lore | Open |
+| Q7 | The game's fish sizes and seasons | Waiting on his crosscheck (#177) |
+| Q8 | Full Fauna fields for the five game fish | Answered: yes |
+| Q9 | Is the Dock Sanbi its own species | Answered; goes into the Dock Sanbi's entry |
+| Q10 | The Cruro treasures | Applied |
+| Q11 | The White Roundie festival's date | Applied |
+| Q12 | Sinoi's Fish sense and his Wozefaries blood | Applied |
+| Q13 | Ptaina and the 30 new fish | Answered: Ptaina already exists |
+| Q14 | The game's rule for new fish | Answered; the game's issue #268 |
+| D1 to D9 | Discrepancies between the game and the World Lore | Answered; see the table |
 
 ---
 
@@ -67,9 +67,15 @@ In *Characters.md › Sinoi › Isekai History*, add:
   * He never fished in or traveled to Hifuna, Bahyum or Aldemeri (too dangerous for him), Fuhrair or Old Fuhrair (too cold), or Gandew, Sundeath or Endlessboil (too hot).
 ```
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> approved. You summarized my ramblings correctly.
+
 **Approval notes**
-- [ ] Approved as written · [ ] Approved with changes · [ ] Rejected
-- Notes:
+- [x] Approved as written · [ ] Approved with changes · [ ] Rejected
+- Notes: see his answer above.
+
+**Applied**
+- *Characters.md › Sinoi › Isekai History:* the five lines as proposed.
 
 ---
 
@@ -91,9 +97,15 @@ In *Embassies & Guilds.md › Banking*, add:
   * Each embassy posts its own bounties on Hash creatures every day, paid on proof.
 ```
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> Yes. Also we need to add banking services, and interest for storing money with Forway instead of carrying around. The benefit is having less balls for bandits to steal, but you might also miss certain events  (not sure exactly but thinking of a random event where you lend a stranger balls and have the chance to make it big or never returned... Contract signed in blood.)
+
 **Approval notes**
-- [ ] Approved as written · [ ] Approved with changes · [ ] Rejected
-- Notes:
+- [ ] Approved as written · [x] Approved with changes · [ ] Rejected
+- Notes: see his answer above.
+
+**Applied**
+- *Embassies & Guilds.md › Banking Services:* the personal loans line, with "Like all contracts, it is signed in blood" added (see P3), and a new line on interest for storing money with Forway. The Hash bounties line went to *Beasts.md › Hash {X} › Extermination* instead, next to the proof of the hunt. His random event (lending a stranger balls on a blood contract) is an idea for the game, not lore yet: it is on the game's issue #268.
 
 ---
 
@@ -117,9 +129,15 @@ In *Factions.md*, add a new entry:
 * Once a loan is late, they go after the borrower's family rather than the borrower, and hold them until every shark is paid.
 ```
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> Forway also signs in blood. Check the world lore. All contracts are signed in blood. And yes on the rest. Also have Loanshark as part of factions (or plain shady individuals) rather than a separate faction
+
 **Approval notes**
-- [ ] Approved as written · [ ] Approved with changes · [ ] Rejected
-- Notes:
+- [ ] Approved as written · [x] Approved with changes · [ ] Rejected
+- Notes: see his answer above.
+
+**Applied**
+- *Embassies & Guilds.md › Banking Services:* loan sharks as private lenders, not a new Factions entry. He added in chat (2026-12-04, word for word): "Loan sharks can also be people involved into factions, often they are... Some are just private lenders." The line says so. "Just one signature, in blood" is dropped, since all contracts are signed in blood (*Embassies & Guilds.md › Contracts*; *Laws and Treaties.md*).
 
 ---
 
@@ -140,9 +158,15 @@ In *Fauna.md › Documentation Notation*, add:
 * Fish are caught young or adult. A young fish is about half an adult in size, strength and price. How much of a school is young changes by place, by day, and between day and night.
 ```
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> yes
+
 **Approval notes**
-- [ ] Approved as written · [ ] Approved with changes · [ ] Rejected
-- Notes:
+- [x] Approved as written · [ ] Approved with changes · [ ] Rejected
+- Notes: see his answer above.
+
+**Applied**
+- *Fauna.md › Documentation Notation:* the line as proposed, with "legend" added from his P5 answer.
 
 ---
 
@@ -165,9 +189,15 @@ In *Beasts.md › Hash {X} › Isekai History*, add:
 ```
 (That fish turn Hash at all is settled in Q6.)
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> yes. Hash Fish damages the ecology so one of the main reasons Forway pays for it (and getting rid of Hash land creatures) is to preserve the peace and ecology for hunters and fisherman to continue their thing. Also, it's not uncommon that adventures also fish for those ones, specially the big hash fishes lurking... Add a third option, young, adult & legend. True King Old Sanbi fish is a legend of its own, but there are a handful of hash fish and creatures that get into that status for a reason. For this game have them at 150-200% size and difficulty. Only the top rod/tackle can handle those legends.
+
 **Approval notes**
-- [ ] Approved as written · [ ] Approved with changes · [ ] Rejected
-- Notes:
+- [ ] Approved as written · [x] Approved with changes · [ ] Rejected
+- Notes: see his answer above.
+
+**Applied**
+- *Beasts.md › Hash {X} › Isekai History:* the three lines as proposed (the embassy bounties moved to Extermination), plus legends. *› Extermination:* why Forway pays (the ecology), the daily bounties, and adventurers fishing for the big ones. The 150% to 200% size and difficulty and the top rod are for the game only.
 
 ---
 
@@ -192,9 +222,15 @@ In *Beasts.md › Hash {X} › Isekai History*, add:
 **Proposal**
 In *Fauna.md*, add an entry for each of the five, in the Fauna layout, with only what the table above states. The remaining fields (Tastes like, Alimentation, Intelligence, Reproduction, Interface, Skills) wait on Q8.
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> sure. I will comb over these in detail later as I need to work with Mitsukiven/Feiourm on the requests.
+
 **Approval notes**
-- [ ] Approved as written · [ ] Approved with changes · [ ] Rejected
-- Notes:
+- [x] Approved as written · [ ] Approved with changes · [ ] Rejected
+- Notes: see his answer above.
+
+**Applied**
+- Nothing added to *Fauna.md* yet: by Q8 each of the five gets a full entry, drafted one by one like the 30 new fish, and he will comb over them with Mitsukiven and Feiourm.
 
 ---
 
@@ -213,9 +249,15 @@ In *City.md › Cruro › Economy*, add:
   * A Cruro who can write keeps his offers for the day in a journal: so many of one fish for another fish, a trinket or a treasure. They trade fish for fish, too.
 ```
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> sure.
+
 **Approval notes**
-- [ ] Approved as written · [ ] Approved with changes · [ ] Rejected
-- Notes:
+- [x] Approved as written · [ ] Approved with changes · [ ] Rejected
+- Notes: see his answer above.
+
+**Applied**
+- *City.md › Cruro › Economy:* the line as proposed.
 
 ---
 
@@ -223,8 +265,14 @@ In *City.md › Cruro › Economy*, add:
 
 The game says "his house in Sanbi". His badge says Sanbi-East, the village east of the capital.
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> Sanbi east. But for this game we're unifying Sanbi East as part of Sanbi Kingdom.
+
 **Answer**
-- Not answered yet.
+- He lived in Sanbi East. The game keeps one Sanbi.
+
+**Applied**
+- *Characters.md › Sinoi › Isekai History:* "He lived in Sanbi East."
 
 ---
 
@@ -263,17 +311,33 @@ In *Characters.md › Itanema › Isekai History*, add:
   * Around 1015 A.G., when she was 3, loan sharks took her over her father's debts. That is how Sinoi ended up working for Queen Neferteri.
 ```
 
-**Questions for you**
-1. Who got Itanema back from the sharks? In the game, Sinoi pays them himself, borrowing what he's short from a Forway embassy. Or did Neferteri pay them as part of the contract? The lines above don't say either way.
-2. Was the debt that Neferteri's contract paid off the sharks', Forway's, or both?
+**Follow-up questions** (who got Itanema back, and which debt the contract paid)
+
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> Neferteri paid them off as Sinoi was in quite the debt. In exchange Sinoi is her pawn to do as she pleases. This happened around 1030 A.G. and she paid both Forway and loan sharks.
+
+**Answer**
+- Neferteri paid them off, both Forway and the loan sharks, as Sinoi was in quite the debt. In exchange, Sinoi is her pawn to do as she pleases.
+- This happened around 1030 A.G.
+
+**The timeline** (asked because the game has the sharks take Itanema around 1015 A.G., at 3, and Neferteri pays around 1030 A.G.)
+
+**Deovandski's answer** (2026-12-04, word for word, in chat)
+> Itanema timeline. Sinoi was going out fishing in 1015, things got bad enough that Itanema was captured closer to 1025.
+
+**Answer**
+- Sinoi was going out fishing in 1015 A.G.
+- Things got bad enough that Itanema was captured closer to 1025 A.G.
+- Neferteri paid everything off around 1030 A.G.
+- The game still has the sharks take her at 3, in 1015 A.G. Whether the game changes to match is on the game's issue #268.
 
 **Approval notes**
 - [x] Approved as written · [ ] Approved with changes · [ ] Rejected
-- Notes: Approved by his answer above. Questions 1 and 2 are still open.
+- Notes: approved by his answers above.
 
 **Applied**
-- *Characters.md › Sinoi › Isekai History* and *› Itanema › Isekai History:* the lines as proposed.
-
+- *Characters.md › Sinoi › Isekai History* and *› Itanema › Isekai History:* the lines as proposed (PR #170); then corrected from "Around 1015 A.G., when Itanema was 3" to "closer to 1025 A.G." by his timeline answer above.
+- *Characters.md › Sinoi › Isekai History:* "Sinoi was in quite the debt. Around 1030 A.G., Neferteri paid them off, both Forway and the loan sharks. In exchange, Sinoi is her pawn to do as she pleases."
 ---
 
 ## Q3. Do Sinoi's debts lead to Neferteri?
@@ -290,8 +354,14 @@ In *Characters.md › Itanema › Isekai History*, add:
 
 Forway in the game: 3% a day, 70% of sales, loans of 50, 100 or 200 Pearls. Loan sharks: 100, 250 or 500 Pearls, due in 10 days, at 7%, 8%, 9% or 10% a day by region. P2 and P3 leave out every number except the sharks' "from about 7%".
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> make it lore and say it's roughly that, depending on several factors. For the game it's Sinoi tailored.
+
 **Answer**
-- Not answered yet.
+- The numbers are lore, as rough figures that depend on several factors. The game's exact numbers are tailored to Sinoi.
+
+**Applied**
+- *Embassies & Guilds.md › Banking Services:* a "Roughly, depending on several factors" line under personal loans and under loan sharks.
 
 ---
 
@@ -299,8 +369,14 @@ Forway in the game: 3% a day, 70% of sales, loans of 50, 100 or 200 Pearls. Loan
 
 Egua children are 0.4 of an adult in the World Lore. P4 can say "smaller" instead of "about half".
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> about half.
+
 **Answer**
-- Not answered yet.
+- About half.
+
+**Applied**
+- With P4.
 
 ---
 
@@ -348,25 +424,35 @@ In *Flora.md › Documentation Notation*, add:
 * Any Flora can mutate into a Hash variant too. It is more rare the farther away you are from Hifuna. See Beasts › Hash {X}.
 ```
 
-**Questions for you**
-1. What does a Hash plant look like, and is it unfit to eat like Hash meat? The Hash {X} entry describes animals (fallen hair, bigger body parts).
-2. Hifuna People are already Hifuna's version of Wood People. Are they the Hash variant of Wood People, or their own thing?
+**Follow-up questions** (what a Hash plant is like; whether Hifuna People are the Hash variant of Wood People)
+
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> unfit to eat. Hifuna People is a variant of the Wood People that mutated enough and became enough widespread that it became their own thing. Scientist also mostly agree that the reason for getting this new species name is because it is believed that what was once Hash variant startrd to reproduce so that's when it grew distinct
+
+**Answer**
+- Hash flora is unfit to eat.
+- Hifuna People are a variant of the Wood People that mutated enough, and became widespread enough, that it became its own thing.
+- Scientists mostly agree that it got its own species name because what was once a Hash variant started to reproduce: that is when it grew distinct.
 
 **Approval notes**
 - [x] Approved as written · [ ] Approved with changes · [ ] Rejected
-- Notes: Approved by his answer above ("Let's make it official"). Questions 1 and 2 are still open.
+- Notes: approved by his answers above ("Let's make it official").
 
 **Applied**
-- *Beasts.md › Hash {X}*, *Land.md › Hifuna*, *Fauna.md › Documentation Notation* and *Flora.md › Documentation Notation:* the lines as proposed.
-
+- *Beasts.md › Hash {X}*, *Land.md › Hifuna*, *Fauna.md › Documentation Notation* and *Flora.md › Documentation Notation:* the lines as proposed (PR #170).
+- *Beasts.md › Hash {X} › Isekai History:* "Hash Flora is unfit to eat, like Hash meat."
+- *Beasts.md › Hifuna People › Isekai History:* one line with the ruling above.
 ---
 
 ## Q7. Do the game's fish sizes and seasons become lore?
 
 They are the AI's first guesses in the game's data (see P6 for the sizes). The AI suggests keeping sizes once confirmed, and leaving seasons game-only.
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> Create a ticket with all that info so that I can crosscheck and decide to become lore bound or not.
+
 **Answer**
-- Not answered yet.
+- Not decided yet. Every game fish's sizes, seasons, places and times are listed for him in GitHub issue #177.
 
 ---
 
@@ -374,8 +460,11 @@ They are the AI's first guesses in the game's data (see P6 for the sizes). The A
 
 Every creature in the World Lore has Tastes like, Alimentation, Intelligence, Reproduction, Interface and Skills. The game has none of these for its five fish. They can be drafted one by one, like the 30 new fish, or the five can stay plain fish.
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> Yes. We will need to create the whole thing for them. Like the 30 other
+
 **Answer**
-- Not answered yet.
+- Yes. Each of the five gets a full Fauna entry, drafted one by one like the 30 new fish.
 
 ---
 
@@ -383,8 +472,21 @@ Every creature in the World Lore has Tastes like, Alimentation, Intelligence, Re
 
 Or is it what Sanbi people call a Sanbi that never left the docks?
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> let's have it Dock Sanbi and basically an offshot from Sanbi fish that grew smaller and lost most of its Sanbi quality and became kinda of a meh fish, now basically food for the poor because the fish kinda tastes like shit, partly because it literally eats a lot of human shit.
+
 **Answer**
-- Not answered yet.
+- It is the Dock Sanbi: an offshoot of the Sanbi fish that grew smaller and lost most of its Sanbi quality.
+- A meh fish, now basically food for the poor: it kind of tastes like shit, partly because it literally eats a lot of human shit.
+
+**Deovandski's follow-up** (2026-12-04, word for word, in chat)
+> Let's have rock Sanbi be an an alternative spelling/saying of Dock Sanbi. Like cultural lingo evolution.
+
+**Answer**
+- "Rock Sanbi" is an alternative spelling or saying of "Dock Sanbi": the name drifted as people said it, like cultural lingo evolution. Both mean the same fish.
+
+**Applied**
+- Not yet: all of this goes into the Dock Sanbi's own Fauna entry when it is drafted (Q8).
 
 ---
 
@@ -392,8 +494,14 @@ Or is it what Sanbi people call a Sanbi that never left the docks?
 
 The game has three treasures a Cruro may barter, written by the AI and marked as waiting for Deovandski's OK: River glass ("A bead of glass the swamp channels have worn smooth."), Cruro tooth ("Shed, he insists with a grunt. Probably.") and Bone hook ("Carved by a patient Cruro claw. Too pretty to fish with."). Lore, game-only, or cut?
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> fost stone alongside river glass. Gold nugget, ores, and more. Yes.
+
 **Answer**
-- Not answered yet.
+- Yes, they are lore. Cruro treasures: river glass, Fost stone, gold nuggets, ores and more.
+
+**Applied**
+- *City.md › Cruro › Economy:* "Their treasures: river glass, Fost stone, gold nuggets, ores and more, such as a Cruro tooth or a bone hook."
 
 ---
 
@@ -401,8 +509,14 @@ The game has three treasures a Cruro may barter, written by the AI and marked as
 
 The World Lore gives no date. The game guesses the first five days of Adrian (winter), with word going round 20 and 10 days before (the 20 and 10 are Deovandski's).
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> Whenever the White Roundies start to show up, so yes for your approximation. In the game we can have that first Forrday.
+
 **Answer**
-- Not answered yet.
+- Whenever the White Roundies start to show up, so around the first days of Adrian. In the game it can be that first Forrday.
+
+**Applied**
+- *Kingdoms.md › Freeish › White Roundies Arrival:* one line.
 
 ---
 
@@ -410,8 +524,15 @@ The World Lore gives no date. The game guesses the first five days of Adrian (wi
 
 In the game, Sinoi learns to sense which fish are biting, and the weather days ahead. *Characters.md* says he is human "with Wozefaries (higher percentage than usual)", and Wozefaries sense soul energy with their bodies. It fits, but it is the AI's inference, so nothing is proposed unless the answer is yes.
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> yes, and in a sense his own interface to the soul. One of the reasons Neferteri began to rely on his as Sinoi kept out of trouble and always survived whatever Neferteri requested of him.
+
 **Answer**
-- Not answered yet.
+- Yes. It is his Wozefaries blood, and in a sense his own interface to the soul.
+- It is one of the reasons Neferteri began to rely on him: Sinoi kept out of trouble and always survived whatever she requested of him.
+
+**Applied**
+- *Characters.md › Sinoi › Isekai History:* one line.
 
 ---
 
@@ -419,8 +540,11 @@ In the game, Sinoi learns to sense which fish are biting, and the weather days a
 
 Deovandski asked for 30 more fish for the game (2026-12-04), to be proposed one by one and added to the World Lore once he approves each. *Fauna.md › Ptaina* is a canon fish (from the deeper ocean, mostly near deltas) that the game doesn't have yet.
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> check world lore. I'm pretty sure it already exist.
+
 **Answer**
-- Not answered yet.
+- Ptaina already exists (*Fauna.md › Ptaina*), so it is not one of the 30 new fish. The game still has to add it; that is on the game's issue #268.
 
 ---
 
@@ -428,8 +552,11 @@ Deovandski asked for 30 more fish for the game (2026-12-04), to be proposed one 
 
 The game's CLAUDE.md says: "New fish get flavour tied to canon places, not new canon", and that fish names are "real fish, translated into two languages, chopped and joined". Deovandski's direction for the 30 new fish (2026-12-04) is to mix animals into fish, some with new interfaces, and to add each approved fish to the World Lore with him as its creator. Should the game's rule be reworded to match?
 
+**Deovandski's answer** (2026-12-04, word for word, his comment on GitHub issue #172)
+> I'm getting Claude to help document 30 new fish into the #HusbandOutWorld lore so that sinoi the fisherman can tap into it.
+
 **Answer**
-- Not answered yet.
+- The new fish are documented in the #HusbandOutWorld lore first, and the game taps into it. Rewording the game's rule is on the game's issue #268.
 
 ---
 
@@ -447,5 +574,27 @@ The game's CLAUDE.md says: "New fish get flavour tied to canon places, not new c
 | D8 | White Roundies visit Freeish and Sanbi | *City.md:* they also arrive at Endlessfog and Triangle (Triangle keeps its distance) | Add those two to the game? |
 | D9 | Hash trophies are wanted at Cruro, Fuhrair and Gandew, among others | Cruro has no market; Sinoi never goes to Fuhrair or Gandew | Game cleanup; the list was the AI's first pick and stays out of the lore |
 
-**Answer**
-- Not answered yet.
+**Deovandski's answers** (2026-12-04, word for word, his comment on GitHub issue #172)
+> D1) good call! Drawing
+> D2) adjust price and lore to #HusbandOutWorld
+> D3) that is how Sinoi sees it
+> D4) adult Sanbi yes. That's one of the reasons we're adding more fish. Have younger and rock sanbi by Sanbi Kingdom shore and adult Sanbi in the ocean. The getting into Hash at night.
+> D5) yes. I need to fix that. Create a ticket on #husbandOutWorld for me.
+> D6) placeholder art. We need to generate a few more loan shark sprites. Not tied to anyone specifically to make it easier.
+> D7) follow the lore
+> D8) yes
+> D9) yes. But we are making it official that Cruro does trade Hash so create a ticket on #HusbandOutWorls to synch up.
+
+**What happens with each**
+
+| # | Decision | Where it goes |
+|---|---|---|
+| D1 | The sharks' message to Sinoi is a drawing, since he can't read | The game's issue #268 |
+| D2 | The game's gel follows the World Lore: Fake Skin, its price and how it is made | The game's issue #268 |
+| D3 | The World Lore stands; "nothing there, just danger" is how Sinoi sees Aldemeri | Nothing to change |
+| D4 | Younger Sanbi and the Dock Sanbi ("Rock Sanbi" is another way people say Dock Sanbi; see Q9) by the Sanbi Kingdom's shore, adult Sanbi in the ocean, Hash at night. An adult Sanbi's size is with Q7 | The game's issue #268; GitHub issue #177 |
+| D5 | "Catfish" in Freeish's Grilled Fihi with Rakuja Sauce is a leftover; Deovandski fixes it himself | GitHub issue #178 |
+| D6 | Placeholder art. A few more loan shark sprites, not tied to anyone | The game's issue #268 |
+| D7 | The game's price regions follow the World Lore's Economical Regions | The game's issue #268 |
+| D8 | White Roundies also visit Endlessfog and Triangle in the game | The game's issue #268 |
+| D9 | The game's Hash trophy list is cleaned up. It is official that Cruros trade Hash | The game's issue #268; GitHub issue #179 |

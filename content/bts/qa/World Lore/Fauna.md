@@ -88,3 +88,7 @@ The doc's own notes (Documentation Notation, and Distance Cost Tier where the do
 ## Sinoi the Fisherman Q&A (2026-12-04, Q6)
 
 Documentation Notation gets one line: any fauna, fish included, can mutate into a Hash variant, more rarely the farther from Hifuna. Also added to the raw notes. Source: the author's answer, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #169). The "(See World Lore Q&A › Sinoi the Fisherman, Qn.)" pointers are dropped in the abridged text, as with Vol 4 Draft 2.
+
+## Sinoi the Fisherman Q&A (2026-12-04, P4, P5, Q5)
+
+Documentation Notation gets one line: fish are caught young, adult or legend; young is about half an adult. The game's own numbers for legends (150% to 200%) stay in the game. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").

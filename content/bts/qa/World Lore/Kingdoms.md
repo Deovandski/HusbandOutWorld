@@ -98,3 +98,7 @@ The doc's own notes (Documentation Notation, and Distance Cost Tier where the do
 - "See Races / Beasts / Fauna" pointers → links to those pages; "See Economy Calculator for Prices" → "Prices: see Economy".
 - Distance Cost Tier gets the same one-line explanation as Nari Gels (from the author's NB1 answer, content/bts/qa/World Lore/Science - Nari Bombs.md), then this doc's tiers as written.
 - Polished: "Fauna/Beats" → "fauna or beasts"; "butchers" → "butcher"; "specially" → "especially".
+
+## Sinoi the Fisherman Q&A (2026-12-04, Q11)
+
+Freeish › White Roundies Arrival gets one sentence: the festival is held whenever the White Roundies start to show up, around the first days of Adrian. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").

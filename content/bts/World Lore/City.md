@@ -98,7 +98,7 @@ Mostly Crocus and dumb Cruros, a few intelligent Cruros, and rarely a highly int
 - **Clothing:** none.
 - **Education:** learning from the elders. Highly intelligent Cruros learn more through the Half-Cruro guild in Sanbi or Tastyleaf.
 - **Crime and law:** it seems like a free-for-all, but they manage to survive in a rather brutal, tribal way of life.
-- **Economy:** they don't use balls, but they can barter, since they aren't citizens of the four kingdoms (highly intelligent Cruros are the exception). They trade the bodies of their dead and their pets, pearls from the swamp, and corals for making lime, for Wooly beef jerky and other food.
+- **Economy:** they don't use balls, but they can barter, since they aren't citizens of the four kingdoms (highly intelligent Cruros are the exception). They trade the bodies of their dead and their pets, pearls from the swamp, and corals for making lime, for Wooly beef jerky and other food. A Cruro who can write keeps his offers for the day in a journal: so many of one fish for another fish, a trinket or a treasure; they trade fish for fish, too. Their treasures: river glass, Fost stone, gold nuggets, ores and more, such as a Cruro tooth or a bone hook.
 - **Marriage:** the tribe leader is the only one who can mate with all the Crocus in the region.
 - **Names:** they don't have names. The highly intelligent ones get one from the Sanbi or Tastyleaf embassy, through the Half-Cruro guild.
 

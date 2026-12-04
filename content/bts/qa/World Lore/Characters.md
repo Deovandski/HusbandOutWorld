@@ -316,3 +316,7 @@ New entry, under Sanbi (where he sells from). Sources: the author's answer; Arc 
 ## Sinoi the Fisherman Q&A (2026-12-04, Q2)
 
 The author ruled that the loan sharks taking Itanema at 3 (around 1015 A.G.) is canon, and that it is how Sinoi ended up working for Queen Neferteri ("a way for him to pay up the debt and give the best future for her daughter"). Added to the abridged Sinoi and Itanema entries, and to the raw notes. Source: the author's answer, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #169). The "(See World Lore Q&A › Sinoi the Fisherman, Qn.)" pointers are dropped in the abridged text, as with Vol 4 Draft 2.
+
+## Sinoi the Fisherman Q&A (2026-12-04, P1, Q1, Q2, Q12)
+
+Sinoi's entry gets his fishing years around 1015 A.G. (P1), that he lived in Sanbi East (Q1), that Neferteri paid off both Forway and the loan sharks around 1030 A.G. in exchange for Sinoi being her pawn (Q2), and that his sense for fish and weather is his Wozefaries blood (Q12). The entry is split into three paragraphs to keep it readable. The author then set the timeline: Sinoi was out fishing in 1015 A.G., and things got bad enough that Itanema was captured closer to 1025 A.G.; the earlier "around 1015, when she was 3" lines (from the game) were corrected in both entries. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").

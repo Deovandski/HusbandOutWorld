@@ -75,3 +75,7 @@ The doc's own notes (Documentation Notation, and Distance Cost Tier where the do
 ## Sinoi the Fisherman Q&A (2026-12-04, Q6)
 
 The author made it official that radiation poisoning on Hifuna land leeched into the ocean (mostly to the right, east, of Hifuna) and spread through the ecosystem, that Hifuna is in part responsible for Hash variants since nothing controls who goes in or out, and that any fauna, and flora too, can get the mutation, more rarely the farther from Hifuna. Added as a second paragraph of Hash {X}, and to the raw notes. Source: the author's answer, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #169). The "(See World Lore Q&A › Sinoi the Fisherman, Qn.)" pointers are dropped in the abridged text, as with Vol 4 Draft 2.
+
+## Sinoi the Fisherman Q&A (2026-12-04, P2, P5, Q6)
+
+Hash {X} gets Hash fish (night, trophies, the Cruro half rate), legends, why Forway pays for them (the ecology), daily embassy bounties and that Hash flora is unfit to eat. Hifuna People gets the author's ruling that it is a variant of the Wood People that became its own species once the Hash variant started to reproduce. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").
