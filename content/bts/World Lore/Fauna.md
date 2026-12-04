@@ -11,6 +11,7 @@ note: entries are restructured into one layout (description, a list of facts, th
 - [Fauna](/lore/fauna/): low-intelligence species.
 - The list isn't complete: it covers the species that matter most to the economy and the story.
 - **Earth animals that don't exist in Vraki** (for writers): no goats (use Legunia), no dogs or cats (use a Bagarisa where a dog would go), no pigeons (use wild Wingas). (World Lore Q&A › Vol 4 Draft 2, Q8.)
+- Any fauna, fish included, can mutate into a Hash variant; it's rarer the farther away you are from Hifuna (see Hash {X} in [Beasts](/lore/beasts/)).
 - Adventurers hunting fauna or beasts butcher the corpses before hauling them, to cut costs.
 - Prices: see [Economy](/lore/economy/).
 

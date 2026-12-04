@@ -101,6 +101,7 @@
 * **Isekai History**  
   * See World Timeline.  
   * Radioactive leftovers seeped into the local ecosystem, changing the DNA of species, and making the local life much more aggressive, and unsuitable for consumption  
+  * The radiation poisoning also leeched into the ocean, mostly to the right (east) of Hifuna, and spread through the ecosystem over time. Nothing controls who goes in or out of Hifuna. See Beasts › Hash {X}. (See World Lore Q&A › Sinoi the Fisherman, Q6.)  
   * Also, the place where Walking Heart stones develop.
 
 * ## **Points Of Interests**

@@ -312,3 +312,7 @@ See CH1 to CH21.
 > A4-15: Yes. Prank name. He does not reveal his actual to anyone and refuses to sign contracts, but he is a master craftsman so people put up with his bullshit (write a character entry for him, and for the stuff not yet know about the character leave it as WIP like age.)
 
 New entry, under Sanbi (where he sells from). Sources: the author's answer; Arc #4 Book 15 Prologue ("a round, and hairy dude called Lick, from the guild My-veiny-balls"); Book 14 Chapter 4 ("LLK looked as if he had zero experience trading… did not care if he turned a profit"). Unknowns (race, birthday, attraction, Myers-Briggs, interface) are WIP. Added to the raw display via `content/fixes.json` and to the abridged Characters.
+
+## Sinoi the Fisherman Q&A (2026-12-04, Q2)
+
+The author ruled that the loan sharks taking Itanema at 3 (around 1015 A.G.) is canon, and that it is how Sinoi ended up working for Queen Neferteri ("a way for him to pay up the debt and give the best future for her daughter"). Added to the abridged Sinoi and Itanema entries, and to the raw notes. Source: the author's answer, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #169). The "(See World Lore Q&A › Sinoi the Fisherman, Qn.)" pointers are dropped in the abridged text, as with Vol 4 Draft 2.

@@ -1027,7 +1027,7 @@ He has worked closely with the Sanbi Royals a great deal. He's the one who got [
 
 # Itanema Sanbi-East
 
-Born to a simple family, she got to go to school because her father, [Sinoi](#sinoi-sanbi-east), signed a contract with [Neferteri](#neferteri-sanbi-royal) in exchange for becoming her close, tight-lipped informant and contractor. Neferteri nudged [Eiri](#eiri-sanbi-royal) toward Itanema, and Eiri hired her. She's always silent, almost invisible in the background.
+Born to a simple family, she got to go to school because her father, [Sinoi](#sinoi-sanbi-east), signed a contract with [Neferteri](#neferteri-sanbi-royal) in exchange for becoming her close, tight-lipped informant and contractor. Neferteri nudged [Eiri](#eiri-sanbi-royal) toward Itanema, and Eiri hired her. She's always silent, almost invisible in the background. Around 1015 A.G., when she was 3, loan sharks took her over her father's debts, which is how Sinoi ended up working for Queen Neferteri.
 
 - **Race:** human.
 - **Birthday:** 1012 A.G. Asa 24th.
@@ -1048,7 +1048,7 @@ Born to a simple family, she got to go to school because her father, [Sinoi](#si
 
 # Sinoi Sanbi-East
 
-A simple man with a simple life. His wife died early, and with few resources, he wanted more for his only daughter, [Itanema](#itanema-sanbi-east), so he sought an audience with [Neferteri](#neferteri-sanbi-royal), who arranged a better life for Itanema in exchange for Sinoi doing anything she wanted. He doesn't dwell on why he's doing something, and doesn't probe at all: he simply doesn't care. While the real [Harry](#harry-sanbi) was being experimented on, Sinoi wore Harry's fake skin (the Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom; only Neferteri knew. In Vol 4 he has gone missing: Neferteri suspects a third party, or that he soul-died without anyone noticing, since he's old.
+A simple man with a simple life. His wife died early, and with few resources, he wanted more for his only daughter, [Itanema](#itanema-sanbi-east), so he sought an audience with [Neferteri](#neferteri-sanbi-royal), who arranged a better life for Itanema in exchange for Sinoi doing anything she wanted. Around 1015 A.G., when Itanema was 3, loan sharks took her over debts Sinoi ran up as a fisherman; that is how he ended up working for Queen Neferteri: it was a way for him to pay up the debt and give the best future for his daughter. He doesn't dwell on why he's doing something, and doesn't probe at all: he simply doesn't care. While the real [Harry](#harry-sanbi) was being experimented on, Sinoi wore Harry's fake skin (the Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom; only Neferteri knew. In Vol 4 he has gone missing: Neferteri suspects a third party, or that he soul-died without anyone noticing, since he's old.
 
 - **Race:** human, with Wozefaries (a higher percentage than usual).
 - **Birthday:** 965 A.G. Asa 12th.

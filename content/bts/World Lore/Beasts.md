@@ -28,6 +28,8 @@ Beasts by tier:
 
 A bigger, more voracious version of any fauna, beast or race that has lived in Hifuna long enough: usually with hair fallen out, a bigger size, and some body parts bigger or smaller than others.
 
+Radiation poisoning on Hifuna land also leeched into the ocean, mostly the ocean to the right (east) of Hifuna, and over time it spread through the ecosystem. Nothing controls who goes in or out of Hifuna, so Hifuna is in part responsible for species developing Hash variants far from it. Any fauna, fish included, and flora too, can get the mutation; it's rarer the farther away you are from Hifuna.
+
 - **Inspired by:** Radiation mutation.
 - **Habitat:** Hifuna, though some make their way down to lower ground and cause havoc.
 - **Tastes like:** The originating species, gone bad: it smells rotten, metallic, bloody, burnt, grassy and generally off, and tastes of sulfur, singed hair, burnt feathers, burnt oil and rancid fat. The meat can turn green, brown, red or yellow, and some gives off a yellow, saliva-like ooze. (Real-world comparison: this is how irradiated food has been described; see the [Center for Food Safety report](https://www.centerforfoodsafety.org/files/food_irradiation_gross_failure.pdf).)
