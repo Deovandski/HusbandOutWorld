@@ -211,6 +211,7 @@
   * ### **White Roundies Arrival**
 
     * Every winter, white roundies arrive. People tend to party with them because they behave like a dog but are the size of a human. People also use them to try to exchange food for stuff they find in the deep sea. Sometimes they get lucky and get gold; sometimes they get a half-eaten fish.  
+    * The festival is held whenever the White Roundies start to show up, around the first days of Adrian. (See World Lore Q&A › Sinoi the Fisherman, Q11.)  
 * **Burial**  
   * Burying in the fields/woods is common.   
   * Citizens tell their families where they want to be buried. When it happens, a stone bearing Vraki writing is placed over their resting place.  

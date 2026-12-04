@@ -96,6 +96,13 @@
     * In a way, keeping it decentralized.  
     * Taking money out means submitting a request and waiting for approval while the embassy communicates with Forway to confirm the person has the funds. Same for deposits. It takes a few days for the money to become available.  
   * Loans are done, and fees depend if it is an individual or a guild asking.  
+    * Personal loans: one loan at a time. Interest is added daily, and while the loan is owed, Forway takes a share of everything the borrower sells or hands in, bounties included. There is no deadline, and it can be paid off at any embassy. Like all contracts, it is signed in blood. (See World Lore Q&A › Sinoi the Fisherman, P2.)  
+    * Roughly, depending on several factors: 3% interest a day, 70% of what the borrower sells, and loans of 50, 100 or 200 Pearls. (See World Lore Q&A › Sinoi the Fisherman, Q4.)  
+  * Forway pays interest for storing money with it instead of carrying it around. The benefit is having less balls for bandits to steal. (See World Lore Q&A › Sinoi the Fisherman, P2.)  
+  * Loan sharks are private lenders: part of a faction, or plain shady individuals, rather than a faction of their own. They are found wherever there is a market. They lend more than Forway, ask no questions and take no share of your sales.  
+    * Interest is added daily: from about 7% a day around Sanbi, and more the farther you go. A loan has a short deadline, and is paid to a shark in the same region it was taken in.  
+    * Once a loan is late, they go after the borrower's family rather than the borrower, and hold them until every shark is paid. (See World Lore Q&A › Sinoi the Fisherman, P3.)  
+    * Roughly, depending on several factors: loans of 100, 250 or 500 Pearls, due in 10 days, at 7% to 10% a day by region. (See World Lore Q&A › Sinoi the Fisherman, Q4.)  
   * Investments can be done through there as well, but it is all focused on Forway-backed projects. Individual-backed projects are done through direct contracts.
 
 * # Guild Services

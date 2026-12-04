@@ -3385,8 +3385,16 @@
   * He likes fried foods, and Greenbread beans like nobody else.  
 * **Isekai History (Prior to Story)**  
   * A simple man, with a simple life. His wife died early on, and without much resources, he decided that he wanted more for his only daughter. He seeked an audience with Nefeterteri and she arranged for Itanema to have a better life at the cost of Sinoi doing anything she wanted.  
+  * He lived in Sanbi East. (See World Lore Q&A › Sinoi the Fisherman, Q1.)  
+  * Around 1015 A.G., when Itanema was 3, Sinoi made his living as a fisherman out of Sanbi, with a light rod and 25 Pearls to his name.  
+  * He fished from the docks first, then bought his way up: a rowboat, a sail skiff, then a Sanbi fishing boat for the open sea and the islands.  
+  * He followed the fish across the kingdoms, paying merchant boats for passage, and sold his catch at whichever market paid best that day.  
+  * When the Pearls ran short, he borrowed: first from the Forway embassies, then from loan sharks. These are the debts he is still paying off.  
+  * He never fished in or traveled to Hifuna, Bahyum or Aldemeri (too dangerous for him), Fuhrair or Old Fuhrair (too cold), or Gandew, Sundeath or Endlessboil (too hot). (See World Lore Q&A › Sinoi the Fisherman, P1.)  
   * Around 1015 A.G., when Itanema was 3, loan sharks took her over debts Sinoi ran up as a fisherman.  
   * That is how he ended up working for Queen Neferteri: it was a way for him to pay up the debt and give the best future for his daughter. (See World Lore Q&A › Sinoi the Fisherman, Q2.)  
+  * Sinoi was in quite the debt. Around 1030 A.G., Neferteri paid them off, both Forway and the loan sharks. In exchange, Sinoi is her pawn to do as she pleases. (See World Lore Q&A › Sinoi the Fisherman, Q2.)  
+  * He can sense which fish are biting, and the weather days ahead. That is his Wozefaries blood, and in a sense his own interface to the soul. It is one of the reasons Neferteri began to rely on him, as Sinoi kept out of trouble and always survived whatever Neferteri requested of him. (See World Lore Q&A › Sinoi the Fisherman, Q12.)  
   * Does not dwell in the why of doing something. Is not probing at all as he simply does not care.  
   * While the real Harry was being experimented on, Sinoi wore Harry's fake skin (Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom. Only Neferteri knew.  
   * In Vol 4 he has gone missing. Neferteri presumes a third party, or that he soul-died without anyone noticing, since he is old. (See World Lore Q&A › Vol 4 Draft 2, Q27.)  

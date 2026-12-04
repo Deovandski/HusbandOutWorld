@@ -68,3 +68,7 @@ Status: **open** until answered. An open question means the abridged text leaves
 > A4-4: yes. Only valid for adventures doing investigations and with a good lead/information to prevent adventures just unnecessary hogging the badge.
 
 Added to the abridged Missing Person paragraph, and appended in his words to the raw display (`content/fixes.json`).
+
+## Sinoi the Fisherman Q&A (2026-12-04, P2, P3, Q4)
+
+Banking gets interest on stored money (P2), personal loans (P2) and loan sharks (P3), with the rough numbers (Q4). The author's ruling: loan sharks are part of a faction or plain shady individuals, not a faction of their own, so they sit here and not in Factions; and Forway's contracts are signed in blood like all contracts. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").

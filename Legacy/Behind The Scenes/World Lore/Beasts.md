@@ -40,6 +40,10 @@
   * Usually with fallen hair, bigger size, some body parts bigger/smaller than others.  
   * Radiation poisoning on Hifuna land leeched into the ocean, mostly the ocean to the right (east) of Hifuna, and over time it spread through the ecosystem. Nothing controls who goes in or out of Hifuna, so Hifuna is in part responsible for species developing Hash variants far from it.  
   * Any Fauna, fish included, and Flora too, can get the mutation. It is more rare the farther away you are from Hifuna. (See World Lore Q&A › Sinoi the Fisherman, Q6.)  
+  * Hash Flora is unfit to eat, like Hash meat. (See World Lore Q&A › Sinoi the Fisherman, Q6.)  
+  * Hash fish keep to the night, and nobody buys them as food.  
+  * Some markets buy one as a trophy. A Cruro will barter for a Hash fish, at about half the worth of the plain fish: not every Cruro wants to eat it.  
+  * A handful of Hash fish and creatures get to legend status for a reason. The True Sanbi King is a legend of its own. (See World Lore Q&A › Sinoi the Fisherman, P5.)  
 * **Scientific History**  
   * Radiation Mutation  
 * **Habitat**  
@@ -51,6 +55,8 @@
 
     * **Isekai History**  
       * Usually, single pieces of it (often the head) are torn off and brought back to prove the hunt was completed, because the meat and other body parts are usually too irradiated to be of any use.  
+      * Hash creatures damage the ecology. One of the main reasons Forway pays for Hash fish, and for getting rid of Hash land creatures, is to preserve the peace and the ecology so that hunters and fishermen can continue their thing.  
+      * Each embassy posts its own bounties on Hash creatures every day, paid on proof. It's not uncommon that adventurers also fish for Hash fish, especially the big ones lurking. (See World Lore Q&A › Sinoi the Fisherman, P2 and P5.)  
     * **Cost**  
       * See Embassy Quests for more details.  
     * **Visual Reference**  
@@ -345,6 +351,7 @@
   * **Hifuna People** are like the crazy cousin and are proof that Hifuna will fuck anyone up, including something as sturdy as a tree. They will slice and beat everything in their sight, including their own, to a mashed-potato consistency, then squat on top of it to absorb its nutrients. Wood People could also do that, but no one has seen them do it. It's a grim fate fighting these beasts; a Sapphire adventurer will have to be quick on its feet to evade how much soul energy Hifuna People pour into their interface—their attacks are much stronger than Wood People's, plus additional skills in the vines like making sonic booms, creating razor-sharp edges, and creating spikes that it launches towards you, not to be scoffed at. Don't forget the exploding branches too\! It can tear them off itself and chuck them toward you in desperation. On the plus side, Hifuna Yabucas sells well on the black market\! Not that we condone doing so, of course—  
 * **Isekai History**  
   * See World Timeline.  
+  * A variant of the Wood People that mutated enough, and became widespread enough, that it became its own thing. Scientists mostly agree that it got its own species name because what was once a Hash variant started to reproduce: that is when it grew distinct. (See World Lore Q&A › Sinoi the Fisherman, Q6.)  
 * **Scientific History**  
   * Trees, kinda.  
   * It uses its vines, ground vibrations, and wind vibrations to map its surroundings.   

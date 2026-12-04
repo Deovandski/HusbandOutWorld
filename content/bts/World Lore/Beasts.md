@@ -28,7 +28,9 @@ Beasts by tier:
 
 A bigger, more voracious version of any fauna, beast or race that has lived in Hifuna long enough: usually with hair fallen out, a bigger size, and some body parts bigger or smaller than others.
 
-Radiation poisoning on Hifuna land also leeched into the ocean, mostly the ocean to the right (east) of Hifuna, and over time it spread through the ecosystem. Nothing controls who goes in or out of Hifuna, so Hifuna is in part responsible for species developing Hash variants far from it. Any fauna, fish included, and flora too, can get the mutation; it's rarer the farther away you are from Hifuna.
+Radiation poisoning on Hifuna land also leeched into the ocean, mostly the ocean to the right (east) of Hifuna, and over time it spread through the ecosystem. Nothing controls who goes in or out of Hifuna, so Hifuna is in part responsible for species developing Hash variants far from it. Any fauna, fish included, and flora too, can get the mutation; it's rarer the farther away you are from Hifuna. Hash flora is unfit to eat, like Hash meat.
+
+Hash fish keep to the night, and nobody buys them as food. Some markets buy one as a trophy, and a Cruro will barter for a Hash fish at about half the worth of the plain fish: not every Cruro wants to eat it. A handful of Hash fish and creatures get to legend status for a reason; the True Sanbi King is a legend of its own.
 
 - **Inspired by:** Radiation mutation.
 - **Habitat:** Hifuna, though some make their way down to lower ground and cause havoc.
@@ -42,7 +44,7 @@ Radiation poisoning on Hifuna land also leeched into the ocean, mostly the ocean
 
 #### Economic value
 
-- **Extermination**: Usually one piece (often the head) is torn off and brought back as proof of the hunt, because the meat and other body parts are usually too irradiated to be of any use. See Embassy Quests for more details.
+- **Extermination**: Usually one piece (often the head) is torn off and brought back as proof of the hunt, because the meat and other body parts are usually too irradiated to be of any use. Hash creatures damage the ecology: one of the main reasons Forway pays for Hash fish, and for getting rid of Hash land creatures, is to preserve the peace and the ecology so that hunters and fishermen can continue their thing. Each embassy posts its own bounties on Hash creatures every day, paid on proof, and it's not uncommon for adventurers to fish for Hash fish too, especially the big ones lurking. See Embassy Quests for more details.
 
   ![][image1]
 
@@ -158,7 +160,7 @@ The Buhraies created them by altering the souls of Yabuca trees, then confined t
 
 # Hifuna People
 
-See World Timeline.
+See World Timeline. A variant of the Wood People that mutated enough, and became widespread enough, that it became its own thing. Scientists mostly agree that it got its own species name because what was once a Hash variant started to reproduce: that is when it grew distinct.
 
 - **Inspired by:** Trees, kind of. They map their surroundings with their vines and with vibrations in the ground and the wind, and they can also sense Soul Energy with their leaves.
 - **Habitat:** Hifuna.

@@ -121,3 +121,7 @@ Status: **open** until answered. Asked as one batch on 2026-11-22 and answered t
 > I agree with it!
 
 Names found: Forway Palace (City), "Forway castle… just a large black tower" (Vol 1), "the black tower" (Arc #3). Ruling: Forway Palace is official, the Black Tower is its nickname, Forway castle is casual. Added to the abridged entry and to the raw display (`content/fixes.json`).
+
+## Sinoi the Fisherman Q&A (2026-12-04, P7, Q10)
+
+Cruro › Economy gets the Cruro's journal of offers, fish for fish, and the treasures the author listed (river glass, Fost stone, gold nuggets, ores and more). Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").
