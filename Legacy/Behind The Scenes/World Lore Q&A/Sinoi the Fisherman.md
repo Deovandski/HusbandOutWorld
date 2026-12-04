@@ -1,6 +1,6 @@
 # Sinoi the Fisherman: World Lore Q&A
 
-*Sinoi the Fisherman* is Deovandski's fishing game set in the #HusbandOutWorld world ([Deovandski/Sinoi-the-fisherman](https://github.com/Deovandski/Sinoi-the-fisherman)). It takes place in 1015 A.G., 24 years before the novels: Sinoi is 50 and Itanema is 3. While building it, Deovandski made decisions about the world that only lived in the game's files. This file writes them down and uses them to strengthen the World Lore (GitHub issue #169).
+*Sinoi the Fisherman* is Deovandski's fishing game set in the #HusbandOutWorld world ([Deovandski/Sinoi-the-fisherman](https://github.com/Deovandski/Sinoi-the-fisherman)). It takes place in 1015 A.G., 24 years before the novels: Sinoi is 50 and Itanema is 3. While building it, Deovandski made decisions about the world that only lived in the game's files. This file writes them down and uses them to strengthen the World Lore (GitHub issue #169; the entries still waiting for his decision are tracked in issue #172).
 
 The game was compared at commit `b77211e` (its PR #248, 2026-12-04) against this repo at `b8d14db` (PR #168, 2026-12-02).
 
@@ -39,6 +39,8 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | Q10 | The Cruro treasures | Open |
 | Q11 | The White Roundie festival's date | Open |
 | Q12 | Sinoi's Fish sense and his Wozefaries blood | Open |
+| Q13 | Ptaina and the 30 new fish | Open |
+| Q14 | The game's rule for new fish | Open |
 | D1 to D9 | Discrepancies between the game and the World Lore | Open |
 
 ---
@@ -407,6 +409,24 @@ The World Lore gives no date. The game guesses the first five days of Adrian (wi
 ## Q12. Is Sinoi's "Fish sense" his Wozefaries blood?
 
 In the game, Sinoi learns to sense which fish are biting, and the weather days ahead. *Characters.md* says he is human "with Wozefaries (higher percentage than usual)", and Wozefaries sense soul energy with their bodies. It fits, but it is the AI's inference, so nothing is proposed unless the answer is yes.
+
+**Answer**
+- Not answered yet.
+
+---
+
+## Q13. Is Ptaina one of the 30 new fish, or on top of them?
+
+Deovandski asked for 30 more fish for the game (2026-12-04), to be proposed one by one and added to the World Lore once he approves each. *Fauna.md › Ptaina* is a canon fish (from the deeper ocean, mostly near deltas) that the game doesn't have yet.
+
+**Answer**
+- Not answered yet.
+
+---
+
+## Q14. The game's rule for new fish
+
+The game's CLAUDE.md says: "New fish get flavour tied to canon places, not new canon", and that fish names are "real fish, translated into two languages, chopped and joined". Deovandski's direction for the 30 new fish (2026-12-04) is to mix animals into fish, some with new interfaces, and to add each approved fish to the World Lore with him as its creator. Should the game's rule be reworded to match?
 
 **Answer**
 - Not answered yet.
