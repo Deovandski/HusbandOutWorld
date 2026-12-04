@@ -3331,7 +3331,7 @@
   * Born to a simple family. Went to school due to Sinoi signing a contract with Neferteri in exchange to him becoming a close informant/contractor with sealed lips.  
   * Neferteri pushed Eiri towards Itanema, and she hired her.  
   * Always silent, almost invisible in the background. (See World Lore Q&A › Vol 4 Draft 2, Q27.)  
-  * Around 1015 A.G., when she was 3, loan sharks took her over her father's debts. That is how Sinoi ended up working for Queen Neferteri. (See World Lore Q&A › Sinoi the Fisherman, Q2.)  
+  * Closer to 1025 A.G., loan sharks took her over her father's debts. That is how Sinoi ended up working for Queen Neferteri. (See World Lore Q&A › Sinoi the Fisherman, Q2.)  
 * **Stats**  
   * **Book 1**  
     * **Age**: 27  
@@ -3391,7 +3391,7 @@
   * He followed the fish across the kingdoms, paying merchant boats for passage, and sold his catch at whichever market paid best that day.  
   * When the Pearls ran short, he borrowed: first from the Forway embassies, then from loan sharks. These are the debts he is still paying off.  
   * He never fished in or traveled to Hifuna, Bahyum or Aldemeri (too dangerous for him), Fuhrair or Old Fuhrair (too cold), or Gandew, Sundeath or Endlessboil (too hot). (See World Lore Q&A › Sinoi the Fisherman, P1.)  
-  * Around 1015 A.G., when Itanema was 3, loan sharks took her over debts Sinoi ran up as a fisherman.  
+  * Things got bad enough that, closer to 1025 A.G., loan sharks took Itanema over debts Sinoi ran up as a fisherman.  
   * That is how he ended up working for Queen Neferteri: it was a way for him to pay up the debt and give the best future for his daughter. (See World Lore Q&A › Sinoi the Fisherman, Q2.)  
   * Sinoi was in quite the debt. Around 1030 A.G., Neferteri paid them off, both Forway and the loan sharks. In exchange, Sinoi is her pawn to do as she pleases. (See World Lore Q&A › Sinoi the Fisherman, Q2.)  
   * He can sense which fish are biting, and the weather days ahead. That is his Wozefaries blood, and in a sense his own interface to the soul. It is one of the reasons Neferteri began to rely on him, as Sinoi kept out of trouble and always survived whatever Neferteri requested of him. (See World Lore Q&A › Sinoi the Fisherman, Q12.)  

@@ -28,7 +28,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P6 | Five game fish: Sabala, Dock Sanbi, Karkoi, Bagnazu, Magatum | Approved; entries drafted one by one (Q8) |
 | P7 | Cruros bartering fish | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
-| Q2 | The loan sharks taking Itanema | Applied; one question still open |
+| Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
 | Q4 | Loan numbers: lore or game-only | Applied |
 | Q5 | Young fish: "half" or "smaller" | Applied (with P4) |
@@ -137,7 +137,7 @@ In *Factions.md*, add a new entry:
 - Notes: see his answer above.
 
 **Applied**
-- *Embassies & Guilds.md › Banking Services:* loan sharks as private lenders who are part of a faction or plain shady individuals, not a new Factions entry. "Just one signature, in blood" is dropped, since all contracts are signed in blood (*Embassies & Guilds.md › Contracts*; *Laws and Treaties.md*).
+- *Embassies & Guilds.md › Banking Services:* loan sharks as private lenders, not a new Factions entry. He added in chat (2026-12-04, word for word): "Loan sharks can also be people involved into factions, often they are... Some are just private lenders." The line says so. "Just one signature, in blood" is dropped, since all contracts are signed in blood (*Embassies & Guilds.md › Contracts*; *Laws and Treaties.md*).
 
 ---
 
@@ -320,15 +320,23 @@ In *Characters.md › Itanema › Isekai History*, add:
 - Neferteri paid them off, both Forway and the loan sharks, as Sinoi was in quite the debt. In exchange, Sinoi is her pawn to do as she pleases.
 - This happened around 1030 A.G.
 
-**Still open**
-- The game has the loan sharks take Itanema around 1015 A.G., when she was 3, and Neferteri's payment is around 1030 A.G., when she was 18. Was Itanema taken at 3 and given back long before 1030 (and if so, by whom), or was she taken around 1030? The line added on 2026-12-04 ("Around 1015 A.G., when Itanema was 3, loan sharks took her...") follows the game and waits on this answer.
+**The timeline** (asked because the game has the sharks take Itanema around 1015 A.G., at 3, and Neferteri pays around 1030 A.G.)
+
+**Deovandski's answer** (2026-12-04, word for word, in chat)
+> Itanema timeline. Sinoi was going out fishing in 1015, things got bad enough that Itanema was captured closer to 1025.
+
+**Answer**
+- Sinoi was going out fishing in 1015 A.G.
+- Things got bad enough that Itanema was captured closer to 1025 A.G.
+- Neferteri paid everything off around 1030 A.G.
+- The game still has the sharks take her at 3, in 1015 A.G. Whether the game changes to match is on the game's issue #268.
 
 **Approval notes**
 - [x] Approved as written · [ ] Approved with changes · [ ] Rejected
 - Notes: approved by his answers above.
 
 **Applied**
-- *Characters.md › Sinoi › Isekai History* and *› Itanema › Isekai History:* the lines as proposed (PR #170).
+- *Characters.md › Sinoi › Isekai History* and *› Itanema › Isekai History:* the lines as proposed (PR #170); then corrected from "Around 1015 A.G., when Itanema was 3" to "closer to 1025 A.G." by his timeline answer above.
 - *Characters.md › Sinoi › Isekai History:* "Sinoi was in quite the debt. Around 1030 A.G., Neferteri paid them off, both Forway and the loan sharks. In exchange, Sinoi is her pawn to do as she pleases."
 ---
 
@@ -578,7 +586,7 @@ The game's CLAUDE.md says: "New fish get flavour tied to canon places, not new c
 | D1 | The sharks' message to Sinoi is a drawing, since he can't read | The game's issue #268 |
 | D2 | The game's gel follows the World Lore: Fake Skin, its price and how it is made | The game's issue #268 |
 | D3 | The World Lore stands; "nothing there, just danger" is how Sinoi sees Aldemeri | Nothing to change |
-| D4 | Younger Sanbi and the Dock Sanbi (read from "rock sanbi") by the Sanbi Kingdom's shore, adult Sanbi in the ocean, Hash at night. An adult Sanbi's size is with Q7 | The game's issue #268; GitHub issue #177 |
+| D4 | Younger Sanbi and the Dock Sanbi ("rock sanbi" is the Dock Sanbi, he confirmed) by the Sanbi Kingdom's shore, adult Sanbi in the ocean, Hash at night. An adult Sanbi's size is with Q7 | The game's issue #268; GitHub issue #177 |
 | D5 | "Catfish" in Freeish's Grilled Fihi with Rakuja Sauce is a leftover; Deovandski fixes it himself | GitHub issue #178 |
 | D6 | Placeholder art. A few more loan shark sprites, not tied to anyone | The game's issue #268 |
 | D7 | The game's price regions follow the World Lore's Economical Regions | The game's issue #268 |
