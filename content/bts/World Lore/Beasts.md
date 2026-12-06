@@ -30,7 +30,7 @@ A bigger, more voracious version of any fauna, beast or race that has lived in H
 
 Radiation poisoning on Hifuna land also leeched into the ocean, mostly the ocean to the right (east) of Hifuna, and over time it spread through the ecosystem. Nothing controls who goes in or out of Hifuna, so Hifuna is in part responsible for species developing Hash variants far from it. Any fauna, fish included, and flora too, can get the mutation; it's rarer the farther away you are from Hifuna. Hash flora is unfit to eat, like Hash meat.
 
-Hash fish keep to the night, and nobody buys them as food. Some markets buy one as a trophy, and a Cruro will barter for a Hash fish at about half the worth of the plain fish: not every Cruro wants to eat it. A handful of Hash fish and creatures get to legend status for a reason; the True Sanbi King is a legend of its own.
+Hash fish keep to the night, are about twice the size of the plain fish, bite the same all year, and nobody buys them as food. Some markets buy one as a trophy, and a Cruro will barter for a Hash fish at about half the worth of the plain fish: not every Cruro wants to eat it. A handful of Hash fish and creatures get to legend status for a reason; the True Sanbi King is a legend of its own.
 
 - **Inspired by:** Radiation mutation.
 - **Habitat:** Hifuna, though some make their way down to lower ground and cause havoc.

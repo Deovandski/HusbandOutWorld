@@ -25,7 +25,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P3 | Loan Sharks | Applied, with changes |
 | P4 | Young and adult fish | Applied |
 | P5 | Hash fish at night, trophies and Cruro barter | Applied, with changes |
-| P6 | Five game fish: Sabala, Dock Sanbi, Karkoi, Bagnazu, Magatum | Approved; entries drafted one by one (Q8) |
+| P6 | Five game fish: Sabala, Dock Sanbi, Karkoi, Bagnazu, Magatum | Applied as short entries; the full fields come one by one (Q8) |
 | P7 | Cruros bartering fish | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
@@ -33,7 +33,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | Q4 | Loan numbers: lore or game-only | Applied |
 | Q5 | Young fish: "half" or "smaller" | Applied (with P4) |
 | Q6 | How a fish turns Hash | Applied |
-| Q7 | The game's fish sizes and seasons | Waiting on his crosscheck (#177) |
+| Q7 | The game's fish sizes and seasons | Applied (#177), with his four follow-up answers |
 | Q8 | Full Fauna fields for the five game fish | Answered: yes |
 | Q9 | Is the Dock Sanbi its own species | Answered; goes into the Dock Sanbi's entry |
 | Q10 | The Cruro treasures | Applied |
@@ -230,7 +230,8 @@ In *Fauna.md*, add an entry for each of the five, in the Fauna layout, with only
 - Notes: see his answer above.
 
 **Applied**
-- Nothing added to *Fauna.md* yet: by Q8 each of the five gets a full entry, drafted one by one like the 30 new fish, and he will comb over them with Mitsukiven and Feiourm.
+- At first nothing was added to *Fauna.md*: by Q8 each of the five gets a full entry, drafted one by one like the 30 new fish, and he will comb over them with Mitsukiven and Feiourm.
+- 2026-12-06: he asked for short entries now (see Q7, "His four follow-up answers"). *Fauna.md* has a new category, "Fish Awaiting a Full Entry", with an entry for each of the five holding only what the table above and the list in Q7 state: how it is described, adult size, day or night, seasons, where it lives and what it is based on. Tastes like, Alimentation, Intelligence, Reproduction, Interface and Skills still wait on Q8. Each entry moves to its own category once its Alimentation is written.
 
 ---
 
@@ -452,7 +453,87 @@ They are the AI's first guesses in the game's data (see P6 for the sizes). The A
 > Create a ticket with all that info so that I can crosscheck and decide to become lore bound or not.
 
 **Answer**
-- Not decided yet. Every game fish's sizes, seasons, places and times are listed for him in GitHub issue #177.
+- Not decided at first. Every game fish's sizes, seasons, places and times were listed for him in GitHub issue #177.
+
+**Deovandski's answer on the list** (2026-12-06, word for word, his comment on GitHub issue #177)
+> All makes sense to me, and tracks to lore. Approved.
+
+**The list he approved** (the game's `game/data/fish.json`, read 2026-12-04; "×" is how often the fish bites next to normal)
+
+| Fish | Water | When | Only at | Adult size | Seasons |
+|---|---|---|---|---|---|
+| Sabala | shore, ocean | day | Sanbi, Tastyleaf, Triangle, Endlessfog | 20 to 45 cm | summer ×1.3, winter ×0.8 |
+| Dock Sanbi | shore | day, night | Sanbi, Tastyleaf, Triangle | 25 to 45 cm | the same all year |
+| Karkoi | lake, river | day, night | anywhere with that water | 25 to 80 cm | spring ×1.3, summer ×1.2, winter ×0.6 |
+| Bagnazu | river, lake | night, day | anywhere with that water | 30 to 120 cm | summer ×1.4, fall ×1.1, winter ×0.5 |
+| Magatum | ocean, shore | day | anywhere with that water | 60 to 200 cm | summer ×1.5, fall ×1.2, winter ×0.4 |
+| Sanbi | shore, ocean | day, night | anywhere with that water | 40 to 90 cm | spring ×0.9, winter ×1.4 |
+| Fihi | lake | day, night | Flatland | 80 to 300 cm | winter ×1.2 |
+| Hash Karkoi | lake, river | night | anywhere with that water | 60 to 160 cm | the same all year |
+| Hash Bagnazu | river, lake | night | anywhere with that water | 70 to 240 cm | the same all year |
+| Hash Magatum | ocean, shore | night | anywhere with that water | 140 to 400 cm | the same all year |
+| Hash Sanbi | shore, ocean | night | anywhere with that water | 80 to 180 cm | the same all year |
+| Hash Fihi | lake | night | Flatland | 200 to 600 cm | the same all year |
+
+A young fish is half the adult's size (P4). The game's journal gives each fish a home: Sabala: Sanbi Kingdom; Dock Sanbi: Sanbi Dockyard; Karkoi: Deltacross; Bagnazu: Sanbi swamps; Magatum: Fostwater; Sanbi: Sanbi Dockyard; Fihi: Lukewarm Lake.
+
+**His four follow-up answers** (2026-12-06, word for word, from the questions Claude asked him in the chat about pull request #183)
+
+| Asked | His answer |
+|---|---|
+| Sabala, Dock Sanbi, Karkoi, Bagnazu and Magatum have no Fauna entry yet. Where should their approved water, places, times, seasons and sizes go now? | Short entries now |
+| Do legend fish get a size in the World Lore? | 150%-200% as the norm, with some being the legend of legend like the True Sanbi King |
+| Do the game's pearl prices become each fish's Economic Value in the World Lore? | Do analysis against what I entered previously and market value. If within range, accept it |
+| How should seasons be written in the World Lore? The game has bite numbers like summer ×1.3 and winter ×0.4. | With the numbers |
+
+**The price analysis he asked for**
+
+What he entered previously (`Legacy/Behind The Scenes/Spreadsheets/Formulas - Economy.xlsx`):
+- *BeastFauna Adventurer Calculator:* a Sanbi body is 25 Kg and pays 50 Pearls; a Fihi body is 13 Kg and pays 35 Pearls. That is 2 to 2.7 Pearls per Kg of whole fish.
+- *Fauna Base Price Calculator:* Sanbi meat is 6 Pearls per Kg at home, Fihi meat 8 Pearls per Kg.
+- *Balls Calculator:* "1 US DOLLAR = 1 PEARL BALL", which is how the market value below is read.
+
+The game gives a price per fish and no weight, so the weights below are **the AI's estimates** from the real fish each one is based on, at the approved adult sizes, and so are the real-world dock values (what a fisherman is paid, from memory, not looked up). They are working numbers for this comparison, not lore.
+
+| Fish | Estimated weight | By his 2 to 2.7 Pearls per Kg | Rough real-world dock value | The game pays | Result |
+|---|---|---|---|---|---|
+| Sabala | 0.06 to 0.8 Kg | 0.1 to 2.2 | 0.1 to 2.5 | 2 to 6 | Above the range, about 3 times |
+| Dock Sanbi | 0.3 to 1.8 Kg | 0.6 to 3.6 | no real fish to compare | 5 to 12 | Above the range, about 3 times |
+| Karkoi | 0.3 to 10 Kg | 0.6 to 27 | 0.3 to 30 | 2 to 5 | Within range: accepted |
+| Bagnazu | 0.3 to 20 Kg | 0.6 to 54 | 0.6 to 80 | 2 to 6 | Within range: accepted |
+| Magatum | 4 to 160 Kg | 9 to 430 | 13 to 1,600 | 3 to 8 | Below the range: even the smallest adult is worth more |
+| Sanbi | 1.3 to 15 Kg | 2.6 to 30 | no real fish to compare | 10 to 25 | Within range. His calculator already prices it (50 Pearls for a 25 Kg body) |
+| Fihi | 1.3 to 67 Kg | 3.5 to 180 | no real fish to compare | 8 to 20 | Within range. His calculator already prices it (35 Pearls for a 13 Kg body) |
+
+- Accepted and written into the World Lore: Karkoi (2 to 5 Pearls) and Bagnazu (2 to 6 Pearls).
+- Sanbi and Fihi are within range, but nothing new is written: the Economy calculator is where their prices live, and its body prices (50 and 35 Pearls) are above the game's top price for each.
+- Out of range: Sabala and Dock Sanbi (the game pays about 3 times too much for their size) and Magatum (far too little for a fish that reaches 200 cm).
+- One thing the comparison turned up: a 25 Kg Sanbi would be longer than the approved 90 cm for a fish of that shape (about 110 cm).
+
+**His answers on what the analysis turned up** (2026-12-06, the options he picked in the chat, word for word)
+
+| Asked | His answer |
+|---|---|
+| Magatum: the game pays 3 to 8 Pearls, but by the Economy sheet's 2 to 2.7 Pearls per Kg it is worth about 9 to 430. What is its price in the lore? | Raise it: 10 to 400 |
+| Sabala: the game pays 2 to 6 Pearls, about 3 times what the per-Kg price gives (0.1 to 2.2). What is its price in the lore? | Lower it: 1 to 2 |
+| Dock Sanbi: the game pays 5 to 12 Pearls, about 3 times what the Sanbi's 2 Pearls per Kg gives (0.6 to 3.6). What is its price in the lore? | Lower it: 1 to 4 |
+| The Economy sheet has a Sanbi body at 25 Kg, but a 90 cm fish of that shape weighs about 15 Kg. How big does an adult Sanbi get? | Up to 110 cm |
+
+- So an adult Sanbi is 40 to 110 cm in the lore (the list above keeps the 40 to 90 cm he first approved, as a record), and the three prices are his.
+- The game follows: Deovandski/Sinoi-the-fisherman#268.
+- Hash prices are left out: nobody buys a Hash fish as food, and what a trophy pays stays with the game.
+
+**How the approval is read**
+- The list tracks to lore, so it is lore-bound: sizes, water, day and night, places and seasons, with the bite numbers (his answer above).
+- D4 still stands where it is more exact than the list: younger Sanbi and the Dock Sanbi keep by the Sanbi Kingdom's shore, adult Sanbi are in the ocean. The Sanbi's Habitat line is left as he wrote it.
+
+**Applied** (GitHub issue #177)
+- `Fauna.md` › Documentation Notation: "A legend is 150% to 200% of an adult as the norm. Some are the legend of legends, like the True Sanbi King."
+- `Fauna.md` › Sanbi › Isekai History: "An adult Sanbi is 40 to 110 cm long." and "Caught day and night. Seasons, by how often it bites next to a normal day: spring ×0.9, winter ×1.4."
+- `Fauna.md` › Fihi › Isekai History: "An adult Fihi is 80 to 300 cm long." and "Caught day and night. Seasons, by how often it bites next to a normal day: winter ×1.2."
+- `Fauna.md` › Fish Awaiting a Full Entry: short entries for Sabala, Dock Sanbi, Karkoi, Bagnazu and Magatum (see P6), with their sizes, times, seasons and places from the list above, and a price for each: Karkoi (2 to 5 Pearls) and Bagnazu (2 to 6) as the game had them, Sabala (1 to 2), Dock Sanbi (1 to 4) and Magatum (10 to 400) as he set them.
+- `Beasts.md` › Hash {X} › Isekai History: "A Hash fish is about twice the size of the plain fish, and it bites the same all year."
+- The abridged copies (`content/bts/World Lore/Fauna.md`, `Beasts.md`) follow, with notes in `content/bts/qa`. The five short entries have no abridged copy yet, so the website shows them as written.
 
 ---
 

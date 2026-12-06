@@ -96,3 +96,17 @@ Documentation Notation gets one line: fish are caught young, adult or legend; yo
 ## Sinoi the Fisherman Q&A (2026-12-06, D5)
 
 Fihi gets one line: it is also called Wozeefish, a name that alludes to the Wozen (the author's ruling on issue #178, word for word in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md`, D5). Also added to the raw notes. "Meat akin to catfish" in the Website Description is a comparison and stays as written. Polished in the abridged text only: "long nose look" reads "long-nosed look".
+
+## Sinoi the Fisherman Q&A (2026-12-06, Q7)
+
+Sanbi and Fihi each get their adult size (40 to 90 cm; 80 to 300 cm). The other approved facts (water, day and night, seasons, places) wait for each fish's own entry. Source: the author's approval of the game's fish facts on issue #177 (*"All makes sense to me, and tracks to lore. Approved."*), recorded with the full table in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (Q7). Also added to the raw notes.
+
+## Sinoi the Fisherman Q&A (2026-12-06, Q7 follow-up and P6)
+
+The author answered four follow-up questions (saved word for word in the Q&A file, Q7):
+- Documentation Notation gets the legend rule: 150% to 200% of an adult as the norm, with some being the legend of legends, like the True Sanbi King.
+- Sanbi and Fihi get day and night and their seasons, with the game's bite numbers ("With the numbers").
+- A new category, "Fish Awaiting a Full Entry", holds short entries for Sabala, Dock Sanbi, Karkoi, Bagnazu and Magatum ("Short entries now"). They are not abridged yet, so the website shows the raw text. They have no Website Description on purpose: nothing about them was public on the blog, so they stay Behind The Scenes.
+- Prices: only Karkoi and Bagnazu came out within range of the Economy spreadsheet and of market value, so only those two carry a price line. The analysis is in the Q&A file.
+
+The same day the author settled what the price analysis turned up: Sabala 1 to 2 Pearls, Dock Sanbi 1 to 4, Magatum 10 to 400, and an adult Sanbi reaches 110 cm (was 90). All four are in the Q&A file (Q7), word for word.

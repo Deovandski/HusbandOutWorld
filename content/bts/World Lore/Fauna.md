@@ -13,6 +13,7 @@ note: entries are restructured into one layout (description, a list of facts, th
 - **Earth animals that don't exist in Vraki** (for writers): no goats (use Legunia), no dogs or cats (use a Bagarisa where a dog would go), no pigeons (use wild Wingas). (World Lore Q&A › Vol 4 Draft 2, Q8.)
 - Any fauna, fish included, can mutate into a Hash variant; it's rarer the farther away you are from Hifuna (see Hash {X} in [Beasts](/lore/beasts/)).
 - Fish are caught young, adult or legend. A young fish is about half an adult in size, strength and price. How much of a school is young changes by place, by day, and between day and night. Legends are a handful: see The True Sanbi King in [Books of Vraki](/lore/in-world-books/) and Hash {X} in [Beasts](/lore/beasts/).
+- A legend is 150% to 200% of an adult as the norm. Some are the legend of legends, like the True Sanbi King.
 - Adventurers hunting fauna or beasts butcher the corpses before hauling them, to cut costs.
 - Prices: see [Economy](/lore/economy/).
 
@@ -338,7 +339,7 @@ One of the most terrifying snakes around for its size... but looks aren't everyt
 
 # Fihi
 
-A fish famous for controlling elemental energy: absorbing, creating or releasing it. Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long-nosed look.
+A fish famous for controlling elemental energy: absorbing, creating or releasing it. An adult Fihi is 80 to 300 cm long. It's caught day and night, and bites ×1.2 as often in winter. Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long-nosed look.
 
 - **Inspired by:** Platypus, electric eel.
 - **Habitat:** Lukewarm Buhraies Lake and the Buhraies region. The Fihi in Lukewarm Buhraies Lake are much bigger, and they eat humans.
@@ -375,7 +376,7 @@ A fish famous for controlling elemental energy: absorbing, creating or releasing
 
 # Sanbi
 
-The Sanbi Kingdom is named after this fish, its main food source and economy. It's famous for taking all of a normal human's strength to reel in: even muscular fishermen catch at most 2 adults a day, if they're lucky, unless they tap into nari gels and the like. More in the novel The True Sanbi King.
+The Sanbi Kingdom is named after this fish, its main food source and economy. It's famous for taking all of a normal human's strength to reel in: even muscular fishermen catch at most 2 adults a day, if they're lucky, unless they tap into nari gels and the like. An adult Sanbi is 40 to 110 cm long. It's caught day and night; by how often it bites next to a normal day, spring is ×0.9 and winter ×1.4. More in the novel The True Sanbi King.
 
 - **Inspired by:** Kushlukia.
 - **Habitat:** Mainly in the ocean to the east of the Sanbi Kingdom.
