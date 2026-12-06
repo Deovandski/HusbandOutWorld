@@ -126,6 +126,10 @@ Names found: Forway Palace (City), "Forway castle… just a large black tower" (
 
 Cruro › Economy gets the Cruro's journal of offers, fish for fish, and the treasures the author listed (river glass, Fost stone, gold nuggets, ores and more). Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").
 
+## World Map Q&A (2026-12-06, M10)
+
+From the author's answers about places on his map that had no notes (saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md`): Blood › Fireplaces gets a line; Flatland Bathhouses, Wingarest's Red Winga Statue and Waterfall's Upper and Lower Docks are new points of interest. Polished in the abridged text only ("on the city center" reads "in the city center", "a long ways down" reads "a long way down", "if 1000% humidity was a thing" reads "were a thing").
+
 ## Sinoi the Fisherman Q&A (2026-12-06, D9)
 
 Cruro › Economy gets one line: Cruros trade Hash, too (the author made it official in his D9 answer on issue #172 and approved the World Lore entry on issue #179). The going rate is already in Beasts › Hash {X}, so the line points there instead of repeating it. Also added to the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (D9).

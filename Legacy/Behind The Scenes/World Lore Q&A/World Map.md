@@ -1,0 +1,377 @@
+# World Map: World Lore Q&A
+
+On 2026-12-06 Deovandski asked for an official, interactive World Map page, and for everything he had been tracking in a GIMP file (World Map Metadata.xcf) to move into one data file the website, *Sinoi the Fisherman* and the Vraki West March campaign can all read (GitHub issues #171 and #176). Reading that file, and naming the waters of the map, raised questions only he could answer. This file writes down each question as it was asked, his answer word for word, and what went into the World Lore from it.
+
+He answered in the chat with the AI (Claude), mostly by picking one of the options offered. "(Recommended)" in an answer marks an option the AI had recommended; when it is there, he picked that option as written. The text of the option he picked is given where the answer alone would not say enough.
+
+There are two kinds of entry:
+
+- **W (waters):** the water regions, their names, borders, depth layers and Hash bands.
+- **M (map):** the page itself and the points, roads and names read from the GIMP file.
+
+Every World Lore line added from this file ends with "(See World Lore Q&A › World Map, W#.)" (or M#) so it can be traced back here. The website leaves these pointers out.
+
+The map's data is in `content/world-map.json` and `content/water-regions.json`; how the GIMP file was read is in `content/qa/world-map.md`.
+
+## Contents
+
+| # | Topic | Status |
+|---|---|---|
+| W1 | The names of the water regions | Applied |
+| W2 | The sea east of the Sanbi Kingdom: Aldemeri Reach | Applied |
+| W3 | The Tolerideme Sea feeds the fall and Fost Run | Applied |
+| W4 | Fish in Fost Run | Applied; the game's ticket |
+| W5 | Fishing in Badwater | Answered; the game's ticket |
+| W6 | The four depth layers | Applied |
+| W7 | The Hash bands | Applied, with his changes |
+| W8 | Forway's fishing | Applied |
+| W9 | The sea borders | Approved as drawn |
+| W10 | Hifuna Lakes | Applied |
+| M1 | The page's name and where it is linked | Applied |
+| M2 | The economic regions layer | Kept, off by default |
+| M3 | The "pop 22,000" label | Left out |
+| M4 | Tolerideme's population | 70,000 |
+| M5 | Three circles on no road, and the Sanbi to Tastyleaf lane | Applied; the campaign's ticket |
+| M6 | Five more roads to count | Three agree with the table; two wait on his count (pictures on #173) |
+| M7 | Two spellings on the map | Applied |
+| M8 | Courtesan House | Applied |
+| M9 | Names that differ between the map and the World Lore | Applied: the World Lore's names |
+| M10 | Ten places on the map with no World Lore | Applied |
+| M11 | Sunpathing | Applied |
+
+---
+
+## W1. The names of the water regions
+
+The World Lore named a few waters (Lukewarm Lake, the Cruro swamps, the Shared Delta, Sweetlake, the boiling lake of Endlessboil). The AI proposed a name for every other lake, river, bay and sea on the map (GitHub issue #171).
+
+**Deovandski's changes** (2026-12-06, word for word, his comment on GitHub issue #171)
+> Claude we need to merge #176 into this for a fully feature map feature with roads, places, zones and everything else into layers. A few changes to the proposal. F10 Edge Ponds will become Midridge ponds. F9 have the area extend into the roads near Blood city. F8 Blook Lakes are missing some lakes to the southwest of it. F7 Ganyrami water will become Freeish Bay. F2: Highwater will become Tolerideme Sea (Not really a sea, but sea in the name). Also add Hifuna Lakes and covers the greenish lakes around the Hifuna area, touching upwards F1 and extending to Badwater S9
+
+**Asked:** Do the other 13 water names stand? Fost Run, Forkwaters, Green Sea, Midwater, Deltamouth, Ganyrami Bay, Otherside Strait, Fogwater, Eastreach, Badwater, Newland Crossing, Stormwater, Whiteland Sea.
+
+**Deovandski's answer** (2026-12-06, word for word)
+> All stand (Recommended)
+
+**Answer**
+- The names are official: Lukewarm Lake, Tolerideme Sea, Fost Run, Cruro Swamps, Forkwaters, Shared Delta, Freeish Bay, Blood Lakes, Sweetlake, Midridge Ponds, Boiling Lake, Hifuna Lakes; Sanbi Bay, Aldemeri Reach (see W2), Midwater, Deltamouth, Ganyrami Bay, Otherside Strait, Fogwater, Eastreach, Badwater, Newland Crossing, Stormwater, Whiteland Sea.
+- Green Sea did not stand after all: see W2.
+
+**Applied**
+- `Land.md` › Water Regions (a new entry): every region by name, with where it lies.
+- Sweetlake's and Blood Lakes' outlines were widened as he asked.
+
+---
+
+## W2. The sea east of the Sanbi Kingdom: Aldemeri Reach
+
+The AI had called this sea "Green Sea", after the village of that name.
+
+**Asked:** The sea east of the Sanbi Kingdom is called the Green Sea, after the village of that name. Is that right?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Give me more context. I might need to joggle my memory to make a decision
+
+**Asked again, with the context** (in the lore Green Sea is only a village east of Sanbi, Chief Tupinamba's; nothing says why it has that name, and no sea is called that): Keep it?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Green Sea is literally is the name of a village, no sea names. Can you show me in the UX and highlight the portion of the sea we are trying to name
+
+**Asked, with a picture of the region highlighted:** Since Green Sea is only a village, what should this water be called? (Offered: Sanbi Sea, fold it into Sanbi Bay, Aldemeri Reach, keep Green Sea.)
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Aldemeri Reach
+
+**Answer**
+- Green Sea is a village only. No sea has that name.
+- The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom, is the Aldemeri Reach.
+
+**Applied**
+- `Land.md` › Water Regions: "Aldemeri Reach: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom."
+
+---
+
+## W3. The Tolerideme Sea feeds the fall and Fost Run
+
+**Asked:** Does the Tolerideme Sea feed the fall at Waterfall and the Fost Run river below it?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Yes (Recommended)
+
+**Applied**
+- `Land.md` › Water Regions: "The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it."
+
+---
+
+## W4. Fish in Fost Run
+
+**Asked:** The lore says fauna avoid places where Fost stone lies underwater. What does that mean for fish in Fost Run? (Option 1 was: "Only big things stay away. Small fish live there. Large fish and beasts avoid it, so it is a safe, modest fishing river.")
+
+**Deovandski's answer** (2026-12-06, word for word)
+> #1 and there is no Hash fish there at all. Also have fish there develop a shiner version of themselves. Sinoi game will need to account for. It's just a shinier texture but does not affect texture or meat. Some merchants and people like it more purely for the looks.
+
+**Applied**
+- `Land.md` › Water Regions: "In Fost Run, only the big things stay away from the Fost stone: small fish live there. There is no Hash fish there at all." and "Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks."
+- The game follows: Deovandski/Sinoi-the-fisherman#360.
+
+---
+
+## W5. Fishing in Badwater
+
+**Asked:** Badwater is the ocean east of Hifuna, with the most Hash fish. Can Sinoi fish there? (The option he picked read: "Dangerous but reachable by boat: the place for the hardest Hash fish.")
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Yes, late in the game (Recommended)
+
+**Answer**
+- A decision for the game. Nothing was written into the World Lore docs; the region's note on the map says it is dangerous but reachable by boat.
+
+---
+
+## W6. The four depth layers
+
+**Asked:** The proposal has four depth layers for where a fish lives: Shore, Shallows, Open water and The Deep. Keep them?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Keep all four (Recommended)
+
+**Applied**
+- `Land.md` › Water Regions › Depth: Shore (docks, banks, rocks, river mouths), Shallows (bays and near the coast: the pale blue on the map), Open water (away from land: the mid blue), The Deep (the dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing).
+
+---
+
+## W7. The Hash bands
+
+By his ruling of 2026-12-04, a Hash mutation is rarer the farther from Hifuna (Sinoi the Fisherman Q&A, Q6). The AI put every water in one of five bands by eye: 1 Most, 2 Often, 3 Sometimes, 4 Rare, 5 Rarest.
+
+**Asked:** Do they stand?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Can you render the highlights for me to crosscheck?
+
+**Asked, with a picture of every region coloured by its band:** Do the five bands look right? Fost Run (F3) will come out of the bands: no Hash fish there, by your answer.
+
+**Deovandski's answer** (2026-12-06, word for word)
+> All good except F2 goes into Band 3, and F3 goes to band 5. S1 and S2 goes to band 4. This is because of the Fost stones in the water.
+
+**Answer**
+- Band 1, Most: Hifuna Lakes, Badwater.
+- Band 2, Often: Lukewarm Lake, Cruro Swamps, Eastreach.
+- Band 3, Sometimes: Tolerideme Sea, Forkwaters, Newland Crossing.
+- Band 4, Rare: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.
+- Band 5, Rarest: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.
+- Fost Run is in band 5 and, by W4, has no Hash fish at all. The Fost stones in the water are why the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach sit lower than their distance from Hifuna alone would put them.
+
+**Applied**
+- `Land.md` › Water Regions › Hash bands: the five bands and the waters in each.
+
+---
+
+## W8. Forway's fishing
+
+**Asked:** The game lets Sinoi fish "Coast" at Forway, but Forway City sits inland on the map. Where is Forway's fishing?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> The shore at Forway's lighthouse (Recommended)
+
+**Applied**
+- `Land.md` › Water Regions: "Forway's own fishing is the shore at Forway's lighthouse, on Midwater."
+
+---
+
+## W9. The sea borders
+
+**Asked:** The borders between the seas are straight lines drawn halfway between regions. Are they fine?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Fine as drawn (Recommended)
+
+---
+
+## W10. Hifuna Lakes
+
+He added this region himself (see W1).
+
+**Asked:** Hifuna Lakes: how should it be drawn on the map?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> One zone (Recommended)
+
+**Asked:** Which Hash band is Hifuna Lakes in?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Band 1: Most (Recommended)
+
+**Applied**
+- `Land.md` › Water Regions: "Hifuna Lakes: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater."
+
+---
+
+## M1. The page's name and where it is linked
+
+**Asked:** Where should the World Map page be reached from?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Call it Interactive World Map and have on header and link it on the World Lore as well since it is a page of its own
+
+**Answer**
+- The page is the Interactive World Map. It is in the website's main menu and linked from the World Lore page.
+
+---
+
+## M2. The economic regions layer
+
+"Economic Regions" is a hidden layer in the GIMP file: four hand-drawn outlines (Freeish, Gandew, Sanbi, Tolerideme).
+
+**Asked:** Should the page show it?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Keep, off by default (Recommended)
+
+---
+
+## M3. The "pop 22,000" label
+
+**Asked:** A label "pop 22,000" sits off the top right of your GIMP canvas, next to no city (Tastyleaf, the nearest, already has 3,000). What is it for?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Leave it out (Recommended)
+
+---
+
+## M4. Tolerideme's population
+
+**Asked:** The population label by Tolerideme reads "pop 70,000", but its layer is named "pop 65,000". Which is Tolerideme's population?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> 70,000, as written (Recommended)
+
+---
+
+## M5. Three circles on no road, and the Sanbi to Tastyleaf lane
+
+The road circles of the Vraki West March travel map are the official road tracking tool (his message of 2026-12-06: "I am officializing that as the road tracking tool"). Matching each road in the campaign's table to its circles on the map left three circles on no road: two white ones east of Sanbi and a grey one south of Freeish.
+
+**Asked:** What are they?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Can you show me in the UI?
+
+**Asked, with a picture:** The two white circles sit in the white stretch of the Sanbi to Tastyleaf sea lane. The West March table says that lane is 27 circles; with these two it is 29. Which is right? (Answer #1 was: "They count: the lane is 29.")
+
+**Deovandski's answer** (2026-12-06, word for word)
+> I believe that answer #1 is correct but for crosscheck can you render the route and count the circles for me to crosscheck?
+
+**Asked, with the lane numbered circle by circle:** I count 26 circles: 2 green, 4 grey, 6 white, then 14 grey up the coast. The West March table says 27. How many is it? (Circles 25 and 26 both sit at Tastyleaf; the option "25" read: "circle 25 is another lane's. The lane ends at circle 26 without 25.")
+
+**Deovandski's answer** (2026-12-06, word for word)
+> 25. Also create ticket for Vraki West march to sync up to the truth
+
+**Asked:** Is the grey circle under the Freeish banner the first circle of the Freeish to Triangle lane?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Does the circle appear when the banner is hidden? If so, count it. If not, leftover
+
+**Answer**
+- The two white circles count. The Sanbi to Tastyleaf lane is 25 circles: 2 green, 4 grey, 6 white, then 13 grey up the coast.
+- The grey circle is there with the banner hidden, so it counts, on the Freeish to Triangle lane.
+- The AI had first reported that all 35 roads matched the table's counts. That was wrong: 29 match as clean chains of circles, and for six the matching had bent the chain to reach the table's number. See M6 for the other five.
+- The campaign's table follows the map: Deovandski/Vraki-West-March-Campaign-D-D#45.
+
+---
+
+## M6. Five more roads to count
+
+**Asked:** Five more roads did not match the table as a clean chain: Gandew to Sundeath (19), Sundeath to Sweetlake (8), Sanbi to Endlessfog (13), Sanbi to Triangle (17) and Freeish to Triangle (15). How should I settle them?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Numbered pictures on #173 (Recommended)
+
+**Answer**
+- Each road is posted on GitHub pull request #173 numbered circle by circle, with the AI's count next to the table's. Counted cleanly, three of them agree with the table after all (Gandew to Sundeath 19, Sundeath to Sweetlake 8, Freeish to Triangle 15 with the grey circle), and two do not: Sanbi to Endlessfog (12 on the map, 13 in the table) and Sanbi to Triangle (18 on the map, 17 in the table). He rules on those two. Until then the data file keeps the table's count for them.
+
+---
+
+## M7. Two spellings on the map
+
+**Asked:** Two layer names in the GIMP file look like typos: "Blacksmithign School" (Forway) and "Volumptous Sex House" (Tolerideme; the World Lore has Voluptuous). Fix them on the map? (#1 was: "Fix both: Blacksmithing School and Voluptuous Sex House.")
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Rename the Sex House to Courtesan House. Otherwise #1 is correct
+
+**Answer**
+- The map says Blacksmithing School. For the house, see M8.
+
+---
+
+## M8. Courtesan House
+
+**Asked:** You renamed Tolerideme's "Voluptuous Sex House" to Courtesan House. The World Lore (Kingdoms › Tolerideme) still has the old name. Where does the new name go?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Map and World Lore (Recommended)
+
+**Applied**
+- `Kingdoms.md` › Tolerideme › Voluptuous Sex House (#2), one new line: "Renamed: it is the Courtesan House now." The heading is his original and stays; the website's abridged copy shows the new name.
+
+---
+
+## M9. Names that differ between the map and the World Lore
+
+**Asked:** Some landmarks are named differently on the map and in the World Lore: Lonllow Guild / Lonllow Harvest (four of them), White Bell Homestead / White Bell, Whiteleaf Inn / WhiteLeaf Hotel/Tavern, Tastyleaf Port / Tastyleaf Docking, Crossing Bd / Crossing Buildings, Mining Entrypoints / Mining Entry Points. Which name does the map show?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> The World Lore's names (Recommended)
+
+**Answer**
+- The map shows the World Lore's names. The same rule was used for the other landmarks whose map name differs from City.md or Kingdoms.md only a little (for example Two Hearts Guild / Two Hearts, The Three Smart Ladies / The Smart Ladies, ForWay Castle / Forway Palace). The full list is in `content/qa/world-map.md`.
+
+---
+
+## M10. Ten places on the map with no World Lore
+
+**Asked:** Ten places are on your map but not in the World Lore: Blue Wozen Den, Magina Farm, Bagarisa Hut, Lishin Ruins, Two Hearts Guild, Flatland Bathhouses, Blood City Fireplaces, Red Winga Statue, and Waterfall's Upper and Lower Docks. What happens with them?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Ask me about each now
+
+**His answer for each** (2026-12-06, word for word)
+
+| Place | His answer |
+|---|---|
+| Blue Wozen Den (a point of interest in the forest just west of Forway) | The main bandit hideout that Blue Wozen live and breath in. They appear on the book series, but this is not the first Den, and will probably won't be their forever home either as Forway pays a good sum to burn this plague off the land |
+| Magina Farm (a point of interest south-west of Forway, near Minala and Rebula) | An off the books, clandestine farm that grown Magina that appears on the book series. |
+| Bagarisa Hut (a point of interest north-west of Forway, toward the mountains) | A simple, forgotten place in the wilds that Harry will stumble upon in the novel series. |
+| Lishin Ruins (a landmark on Forway's city map) | The leftover of the Lishies ancient cities, with barely anything left to see, now just a landmark location people use to navigate around, and usually be wary of bandits hiding in the tryign to pounce on travelers. Mostly ancient stuff spread around the ands around Forway. People see it in the way in/out |
+| Two Hearts Guild (a landmark on Freeish's city map) | A local famous guild HQ |
+| Flatland Bathhouses (the World Lore has the OutBalls and InBalls Spring Resorts there) | Those two bathhouses, the most famous ones, but there's a few more around |
+| Blood City Fireplaces (the World Lore lists "Fireplaces" with no description) | The main fireplaces on the city center where the fire goes non-stop |
+| Red Winga Statue (a landmark on Wingarest's city map) | The only thing to see on Wingarest if you're a tourist, other than the small waterfall and weird rocky formation Wingas love... |
+| Waterfall's Upper Docks | The upper half of the Waterfall city. Connecting Tolerideme by boat. A famous fact is that if you miss the docks you will have the longest thrill ride of your life as your boat will go down the nearby waterfall and splat a long ways down. |
+| Waterfall's Lower Docks | The lower half of the city connecting to Sanbi Kingdom. Wet, if 1000% humidity was a thing, this place would be it. Also, the background noise of the waterfalls if something you either get used to, or it will drive you insane |
+
+**Applied**
+- `Villages.md` › Freeish Region: new entries for Bagarisa Hut, Blue Wozen Den and Magina Farm, each marked "A point of interest on the World Map, not a village." They have no Website Description, so they are Behind The Scenes only: they speak of what happens in the novels.
+- `Land.md` › Lishin › Points Of Interests › Lishin Ruins (two typing slips fixed in the line: "hiding in the tryign" reads "hiding in there trying", "the ands" reads "the lands"; "in the way" reads "on the way").
+- `Kingdoms.md` › Freeish › Two Hearts (#15): "A local famous guild HQ." The World Lore already had this guild as Two Hearts.
+- `City.md` › Flatland › Flatland Bathhouses (new); Blood › Fireplaces (one line); Wingarest › Red Winga Statue (new); Waterfall › Upper Docks and Lower Docks (new; "if something" reads "is something").
+
+---
+
+## M11. Sunpathing
+
+The GIMP file has a "Sunpathing" group: seven small towers along the desert roads between Gandew, Flatland and Sundeath, each beside an unnamed "(X) ?" marker.
+
+**Asked:** What are they?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Way stations on the desert road (Recommended)
+
+**Asked:** What should the lore say about them?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Getting to one, and then seeing the next one very far off in the distance and deciding to push forward one by ne until you arrive at your destination in truly a test of one's willpower... Or brave stupidity.
+
+**Applied**
+- `Land.md` › Sunpathing (a new entry): "The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers." and his line ("one by ne" reads "one by one", "in truly" reads "is truly").
+- The six towers that have a marker in the GIMP file are on the map as Sunpathing Tower. The map's art shows a seventh tower, by Sundeath, with no marker; whether it is a way station too is still a question for him.

@@ -56,3 +56,9 @@ None found.
 ## Sinoi the Fisherman Q&A (2026-12-04, Q6)
 
 Hifuna gets one sentence on its radiation poisoning leeching into the ocean and spreading, with a pointer to Hash {X} in Beasts. Also added to the raw notes. Source: the author's answer, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #169). The "(See World Lore Q&A › Sinoi the Fisherman, Qn.)" pointers are dropped in the abridged text, as with Vol 4 Draft 2.
+
+## World Map Q&A (2026-12-06, W1 to W10, M10, M11)
+
+Three additions, all from the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md`:
+- **Lishin** gets Lishin Ruins under its points of interest. Polished in the abridged text only ("leftovers", "find their way").
+- **Sunpathing** and **Water Regions** are new entries. They have no abridged copy, so the website shows them as written. The Water Regions entry is written from `content/water-regions.json`, so the page and the lore name the same regions and bands: change both together.

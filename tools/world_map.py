@@ -267,8 +267,12 @@ def build(b, m):
             md.append(md_line)
             marks = sorted(landmarks.get(p['id'], []), key=lambda l: (not l.get('n'), l.get('n', '').zfill(3), m.alpha_key(l['name'])))
             if marks:
-                lis = ''
+                lis, shown = '', set()
                 for l in marks:
+                    md.append(f'  - {"#" + l["n"] + " " if l.get("n") else ""}{l["name"]} (X {l["x"]}, Y {l["y"]})')
+                    if (l.get('n'), l['name']) in shown:   # several buildings under one name (six Crossing Buildings): one line
+                        continue
+                    shown.add((l.get('n'), l['name']))
                     hit = lore.by_url(l['lore'], l['name']) if l.get('lore') else lore.inside(l['name'], link, p['name'], l.get('n'))
                     num = f'<span class="layer-map__num" translate="no">#{esc(l["n"])}</span> ' if l.get('n') else ''
                     if hit:
@@ -278,7 +282,6 @@ def build(b, m):
                         lis += f'<li>{num}<a href="{href}">{esc(l["name"])}</a>{tag}</li>'
                     else:
                         lis += f'<li>{num}{esc(l["name"])}</li>'
-                    md.append(f'  - {"#" + l["n"] + " " if l.get("n") else ""}{l["name"]} (X {l["x"]}, Y {l["y"]})')
                 inside = f'<h4>{esc(T["inside"])} {esc(p["name"])}</h4><ul class="layer-map__inside">{lis}</ul>'
             panels[p['id']] = (f'<h3>{esc(p["name"])}</h3><p class="layer-map__kind">{esc(KIND[kind])}</p>'
                                f'<dl class="layer-map__facts">{facts}</dl>{inside}'

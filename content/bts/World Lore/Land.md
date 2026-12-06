@@ -92,6 +92,7 @@ The Lishies' central city: a large city with lots of big buildings, some a few s
 - **The Ancient Four-Story Tall Building:** the last four-story-tall Lishies building.
 - **The Ancient Plaza:** a small plaza surrounded by several buildings.
 - **Fighting Pits:** a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.
+- **Lishin Ruins:** the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.
 
 **Visual reference:** like Ganyrami, but rockier in its architecture.
 

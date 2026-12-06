@@ -16,7 +16,7 @@
 - **Text layers** ("(X) Winga Beak", "pop 45,000", "957km", "Δ2km") were read from the GIMP file with their own text and position. A marker's point is the middle of the X in "(X)".
 - **Landmarks** are the small picture layers inside each city's group; the point is the middle of the picture, and "(#2)" in the layer's name is its number on the city map. Road, ground and "symbolical point" layers were left out.
 - **Road circles** were found by their flat fill colours on the circles picture (each circle has a black outline, so each fill is its own shape). All 262 were checked by eye against the picture.
-- **Roads:** each road in the route table was matched to a chain of touching circles of its colours, starting and ending next to its two cities. All 35 came out with exactly the table's count. Three circles are on no road (see the questions).
+- **Roads:** each road in the route table was matched to a chain of touching circles of its colours, starting and ending next to its two cities. 32 of the 35 match the table's count as a clean chain. Deovandski recounted the Sanbi to Tastyleaf lane from a numbered picture: 25 circles, not the table's 27. Two more disagree with the table (Sanbi to Endlessfog and Sanbi to Triangle) and are numbered on pull request #173 for him to count, with three that match but were first matched wrongly. (The first report said all 35 matched. That was wrong: the search was told to find a chain of exactly the table's length, and for six roads it bent the chain to get there.)
 - **Economic regions:** the four hand-drawn outlines were filled from a point inside and turned into shapes. They overlap around Forway, as drawn.
 - **Scale:** the grid layer's squares are 20 px, and the legend says one is "15x15 Km", so 1 px of the 4000-wide map is 0.75 Km and the whole map is about 3,000 by 1,500 Km.
 - **City points** are the ones Sinoi the Fisherman and the roads already use, so the three projects agree.
@@ -27,19 +27,22 @@
 
 - F10 is Midridge Ponds, F7 is Freeish Bay, F2 is Tolerideme Sea.
 - F9 Sweetlake now takes in the streams along the roads toward Blood. F8 Blood Lakes takes in the lakes to the south-west.
-- F12 Hifuna Lakes is new: a zone over the greenish lakes from the top of Lukewarm Lake (F1) to Badwater (S9). It is a zone, not traced water, because the lakes are small and scattered. Its Hash band (1, the most) is the AI's guess from his ruling that Hifuna's radiation leeched into the water.
-- The other names, the borders and the bands are still proposals.
+- F12 Hifuna Lakes is new: a zone over the greenish lakes from the top of Lukewarm Lake (F1) to Badwater (S9). He confirmed one zone and Hash band 1.
+- He then approved the other names, the borders and the bands, with changes: the sea east of Sanbi is Aldemeri Reach (Green Sea is only a village), the Tolerideme Sea is band 3, Fost Run band 5 with no Hash fish at all, Sanbi Bay and Aldemeri Reach band 4, "because of the Fost stones in the water".
 
-## Questions for the author
+## Names: the World Lore's win
+
+By his ruling (World Lore Q&A › World Map, M9), a landmark shows the World Lore's name; the GIMP layer's name is kept in the data as `"was"`. Renamed: Asa, Paulin, Moacir and Adrian Lonllow Guild (Lonllow Harvest); White Bell Homestead (White Bell); Whiteleaf Inn (WhiteLeaf Hotel/Tavern); Tastyleaf Port (Tastyleaf Docking); DeltaCross Crossing Bd #1 to #6 (Crossing Buildings, one number on the city map); Mining Entrypoints (Mining Entry Points); Two Hearts Guild (Two Hearts, #15); The Three Smart Ladies (The Smart Ladies); ForWay Castle (Forway Palace); Waterfall Mill Left and Right (Water Mills); Blood City Fireplaces (Fireplaces); DeltaCross Delta Bar (Delta Bar); and capital letters only: Above the Clouds Hotel, Drunk Step Bar, House of Bruntos, Flatland Darfaries Market, the Flatland, Deltacross and Endlessfog embassies, Forway Waste Grounds. His own two: Blacksmithing School, and Courtesan House for "Volumptous Sex House".
+
+## Answered on 2026-12-06
+
+Every question that stood here was put to the author, and his answers are saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (W1 to W10, M1 to M11): the water names, borders and bands; the page's name; the stray population label; Tolerideme's 70,000; the spare circles; the spellings and names; the ten places with no notes; Sunpathing.
+
+## Still open
 
 They are also in the data file, under `"questions"`.
 
-1. A population label "pop 22,000" sits off the top right of the GIMP canvas, next to no city. Which place is it for?
-2. The label next to Tolerideme reads "pop 70,000", but its layer is named "pop 65,000". Which is right? (The page shows 70,000, what is written.)
-3. Three road circles are on no road in the route table: two white ones east of Sanbi and one grey one south of Freeish.
-4. Spelling on the layers, kept as written: "Blacksmithign School", "Volumptous Sex House" (the World Lore has Voluptuous).
-5. Names that differ between the map and the World Lore: the four Lonllow Guilds (Lonllow Harvest in City.md), White Bell Homestead (White Bell), Whiteleaf Inn (WhiteLeaf Hotel/Tavern), Tastyleaf Port (Tastyleaf Docking), DeltaCross Crossing Bd (Crossing Buildings), Mining Entrypoints (Mining Entry Points). The map shows his map's names and links to the lore's entry.
-6. On the map but not in the World Lore: Blue Wozen Den, Magina Farm, Bagarisa Hut, Lishin Ruins, Two Hearts Guild, Flatland Bathhouses, Blood City Fireplaces, Red Winga Statue, Waterfall's Upper and Lower Docks.
-7. The GIMP file has a "Sunpathing" group with no point of its own. What is it?
-8. "Economic Regions" and the grid are hidden layers in the GIMP file. The page has the economic regions as a layer that starts off. Should it be there at all?
-9. Places to sleep (#176): by their names, the map has Broken Beak Hotel (Sanbi), The Floating Egua Hotel, The Sunken Egua Hotel and Calm Water Resort (Deltacross), Above The Clouds Hotel, Longing for Sun Hotel and Halfway Inn (Waterfall), Whiteleaf Inn (Tastyleaf) and Life 'n' Oasis Resort (Flatland). Which of the other towns still need one, and what are they called?
+1. Two roads wait on his count, from the numbered pictures on pull request #173: Sanbi to Endlessfog (12 by the map, 13 in the table) and Sanbi to Triangle (18 by the map, 17 in the table). Three more are there for a look only, since they match the table as clean chains: Gandew to Sundeath (19), Sundeath to Sweetlake (8), and Freeish to Triangle (15, with the grey circle he ruled in).
+2. Wingarest's embassy layer in the GIMP file is named "Red Winga Embassy copy". Is it the Wingarest Embassy?
+3. Six Sunpathing towers have a marker in the GIMP file. The map's art shows a seventh tower, by Sundeath, with no marker: is it a way station too?
+4. Places to sleep (#176): he names them after the page is live.
