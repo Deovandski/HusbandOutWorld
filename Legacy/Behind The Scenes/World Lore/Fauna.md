@@ -7,6 +7,7 @@
 * **Earth animals that don't exist in Vraki** (for writers): no goats (use Legunia), no dogs or cats (use Bagarisa where a dog would go), no pigeons (use wild Wingas). (See World Lore Q&A › Vol 4 Draft 2, Q8.)  
 * Any Fauna, fish included, can mutate into a Hash variant. It is more rare the farther away you are from Hifuna. See Beasts › Hash {X}. (See World Lore Q&A › Sinoi the Fisherman, Q6.)  
 * Fish are caught young, adult or legend. A young fish is about half an adult in size, strength and price. How much of a school is young changes by place, by day, and between day and night. Legends are a handful: see The True Sanbi King (Novels) and Beasts › Hash {X}. (See World Lore Q&A › Sinoi the Fisherman, P4, P5 and Q5.)  
+* A legend is 150% to 200% of an adult as the norm. Some are the legend of legends, like the True Sanbi King. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
 * Adventurers hunting Fauna/Beats butcher the corpses prior to hauling them in order to reduce cost.   
 * See Economy Calculator for Prices.
 
@@ -744,6 +745,7 @@
   * A fish is famous for its capacity to control elemental energy, whether absorbing, creating, or releasing it.  
   * Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long nose look. (See World Lore Q&A › Sinoi the Fisherman, D5.)  
   * An adult Fihi is 80 to 300 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Caught day and night. Seasons, by how often it bites next to a normal day: winter ×1.2. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
 * **Scientific History**  
   * Platypus, electric eel  
 * **Habitat**  
@@ -828,6 +830,7 @@
   * Gave the name Sanbi Kingdom for being its main food source and economy  
   * Are famous for requiring all of a normal human’s strength to reel in. Many muscular fishermen can capture at most 2 adults per day, if lucky—unless they tap into nari gels and such to capture more.  
   * An adult Sanbi is 40 to 90 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Caught day and night. Seasons, by how often it bites next to a normal day: spring ×0.9, winter ×1.4. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * More info: The True Sanbi King Novel  
 * **Scientific History**  
   * Kushlukia  
@@ -1336,6 +1339,70 @@
       * Can spot objects in the walls/dirt. It’s like an infrared camera of sorts.  
   * **Skills**  
     * ?
+
+# **\--Fish Awaiting a Full Entry--**
+
+# **Sabala**
+
+* **Isekai History**  
+  * Schools flash past the Sanbi docks every morning: the first fish most Sanbi fishers ever land. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+  * An adult Sabala is 20 to 45 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.3, winter ×0.8. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+* **Scientific History**  
+  * Mackerel. The name comes from Japanese saba and Portuguese cavala. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+* **Habitat**  
+  * The shores and sea of the Sanbi Kingdom: Sanbi, Tastyleaf, Triangle and Endlessfog. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
+
+# **Dock Sanbi**
+
+* **Isekai History**  
+  * Small enough to slip through the Dockyard's nets, and cheeky enough to steal the bait from them. It has the same big lips and eyes as the Sanbi. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+  * An adult Dock Sanbi is 25 to 45 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Caught day and night. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * It bites the same all year. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+* **Scientific History**  
+  * A small Sanbi that keeps to the docks. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+* **Habitat**  
+  * The docks of Sanbi, Tastyleaf and Triangle. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
+
+# **Karkoi**
+
+* **Isekai History**  
+  * A lazy pond fish. It drifts about and gives up quickly. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+  * An adult Karkoi is 25 to 80 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Caught day and night. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Seasons, by how often it bites next to a normal day: spring ×1.3, summer ×1.2, winter ×0.6. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * A fisherman is paid 2 to 5 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+* **Scientific History**  
+  * Carp. The name comes from German Karpfen and Japanese koi. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+* **Habitat**  
+  * Lakes and rivers. Thick around the Deltacross crossing. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
+
+# **Bagnazu**
+
+* **Isekai History**  
+  * A heavy bottom-feeder. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+  * An adult Bagnazu is 30 to 120 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Caught mostly at night, and by day too. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.4, fall ×1.1, winter ×0.5. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * A fisherman is paid 2 to 6 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+* **Scientific History**  
+  * Catfish. The name comes from Portuguese bagre and Japanese namazu. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+* **Habitat**  
+  * Rivers and lakes. Sanbi's swamps. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
+
+# **Magatum**
+
+* **Isekai History**  
+  * Fast and strong, but it burns out. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+  * An adult Magatum is 60 to 200 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.5, fall ×1.2, winter ×0.4. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+* **Scientific History**  
+  * Tuna. The name comes from Japanese maguro and Portuguese atum. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+* **Habitat**  
+  * The ocean and the shore. It runs off Fostwater. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
 
 # 
 

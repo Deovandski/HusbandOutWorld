@@ -83,3 +83,7 @@ Hash {X} gets Hash fish (night, trophies, the Cruro half rate), legends, why For
 ## Sinoi the Fisherman Q&A (2026-12-06, Q7)
 
 Hash {X} gets one line: a Hash fish is about twice the size of the plain fish (the approved Hash sizes are double the plain ones, fish by fish). Source: the author's approval of the game's fish facts on issue #177 (*"All makes sense to me, and tracks to lore. Approved."*), recorded with the full table in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (Q7). Also added to the raw notes.
+
+## Sinoi the Fisherman Q&A (2026-12-06, Q7 follow-up)
+
+Hash {X}: the Hash fish line also says they bite the same all year (the approved list, with the author's "With the numbers" answer on seasons).
