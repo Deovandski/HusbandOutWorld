@@ -96,3 +96,7 @@ Documentation Notation gets one line: fish are caught young, adult or legend; yo
 ## Sinoi the Fisherman Q&A (2026-12-06, D5)
 
 Fihi gets one line: it is also called Wozeefish, a name that alludes to the Wozen (the author's ruling on issue #178, word for word in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md`, D5). Also added to the raw notes. "Meat akin to catfish" in the Website Description is a comparison and stays as written. Polished in the abridged text only: "long nose look" reads "long-nosed look".
+
+## Sinoi the Fisherman Q&A (2026-12-06, Q7)
+
+Sanbi and Fihi each get their adult size (40 to 90 cm; 80 to 300 cm). The other approved facts (water, day and night, seasons, places) wait for each fish's own entry. Source: the author's approval of the game's fish facts on issue #177 (*"All makes sense to me, and tracks to lore. Approved."*), recorded with the full table in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (Q7). Also added to the raw notes.

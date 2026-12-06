@@ -79,3 +79,7 @@ The author made it official that radiation poisoning on Hifuna land leeched into
 ## Sinoi the Fisherman Q&A (2026-12-04, P2, P5, Q6)
 
 Hash {X} gets Hash fish (night, trophies, the Cruro half rate), legends, why Forway pays for them (the ecology), daily embassy bounties and that Hash flora is unfit to eat. Hifuna People gets the author's ruling that it is a variant of the Wood People that became its own species once the Hash variant started to reproduce. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").
+
+## Sinoi the Fisherman Q&A (2026-12-06, Q7)
+
+Hash {X} gets one line: a Hash fish is about twice the size of the plain fish (the approved Hash sizes are double the plain ones, fish by fish). Source: the author's approval of the game's fish facts on issue #177 (*"All makes sense to me, and tracks to lore. Approved."*), recorded with the full table in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (Q7). Also added to the raw notes.

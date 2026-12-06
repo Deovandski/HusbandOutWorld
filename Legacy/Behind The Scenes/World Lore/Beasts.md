@@ -42,6 +42,7 @@
   * Any Fauna, fish included, and Flora too, can get the mutation. It is more rare the farther away you are from Hifuna. (See World Lore Q&A › Sinoi the Fisherman, Q6.)  
   * Hash Flora is unfit to eat, like Hash meat. (See World Lore Q&A › Sinoi the Fisherman, Q6.)  
   * Hash fish keep to the night, and nobody buys them as food.  
+  * A Hash fish is about twice the size of the plain fish. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Some markets buy one as a trophy. A Cruro will barter for a Hash fish, at about half the worth of the plain fish: not every Cruro wants to eat it.  
   * A handful of Hash fish and creatures get to legend status for a reason. The True Sanbi King is a legend of its own. (See World Lore Q&A › Sinoi the Fisherman, P5.)  
 * **Scientific History**  

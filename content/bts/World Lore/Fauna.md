@@ -338,7 +338,7 @@ One of the most terrifying snakes around for its size... but looks aren't everyt
 
 # Fihi
 
-A fish famous for controlling elemental energy: absorbing, creating or releasing it. Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long-nosed look.
+A fish famous for controlling elemental energy: absorbing, creating or releasing it. An adult Fihi is 80 to 300 cm long. Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long-nosed look.
 
 - **Inspired by:** Platypus, electric eel.
 - **Habitat:** Lukewarm Buhraies Lake and the Buhraies region. The Fihi in Lukewarm Buhraies Lake are much bigger, and they eat humans.
@@ -375,7 +375,7 @@ A fish famous for controlling elemental energy: absorbing, creating or releasing
 
 # Sanbi
 
-The Sanbi Kingdom is named after this fish, its main food source and economy. It's famous for taking all of a normal human's strength to reel in: even muscular fishermen catch at most 2 adults a day, if they're lucky, unless they tap into nari gels and the like. More in the novel The True Sanbi King.
+The Sanbi Kingdom is named after this fish, its main food source and economy. It's famous for taking all of a normal human's strength to reel in: even muscular fishermen catch at most 2 adults a day, if they're lucky, unless they tap into nari gels and the like. An adult Sanbi is 40 to 90 cm long. More in the novel The True Sanbi King.
 
 - **Inspired by:** Kushlukia.
 - **Habitat:** Mainly in the ocean to the east of the Sanbi Kingdom.

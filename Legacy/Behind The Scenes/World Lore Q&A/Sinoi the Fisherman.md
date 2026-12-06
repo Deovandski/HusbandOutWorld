@@ -33,7 +33,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | Q4 | Loan numbers: lore or game-only | Applied |
 | Q5 | Young fish: "half" or "smaller" | Applied (with P4) |
 | Q6 | How a fish turns Hash | Applied |
-| Q7 | The game's fish sizes and seasons | Waiting on his crosscheck (#177) |
+| Q7 | The game's fish sizes and seasons | Approved (#177); sizes applied, the rest goes into each fish's entry |
 | Q8 | Full Fauna fields for the five game fish | Answered: yes |
 | Q9 | Is the Dock Sanbi its own species | Answered; goes into the Dock Sanbi's entry |
 | Q10 | The Cruro treasures | Applied |
@@ -452,7 +452,41 @@ They are the AI's first guesses in the game's data (see P6 for the sizes). The A
 > Create a ticket with all that info so that I can crosscheck and decide to become lore bound or not.
 
 **Answer**
-- Not decided yet. Every game fish's sizes, seasons, places and times are listed for him in GitHub issue #177.
+- Not decided at first. Every game fish's sizes, seasons, places and times were listed for him in GitHub issue #177.
+
+**Deovandski's answer on the list** (2026-12-06, word for word, his comment on GitHub issue #177)
+> All makes sense to me, and tracks to lore. Approved.
+
+**The list he approved** (the game's `game/data/fish.json`, read 2026-12-04; "×" is how often the fish bites next to normal)
+
+| Fish | Water | When | Only at | Adult size | Seasons |
+|---|---|---|---|---|---|
+| Sabala | shore, ocean | day | Sanbi, Tastyleaf, Triangle, Endlessfog | 20 to 45 cm | summer ×1.3, winter ×0.8 |
+| Dock Sanbi | shore | day, night | Sanbi, Tastyleaf, Triangle | 25 to 45 cm | the same all year |
+| Karkoi | lake, river | day, night | anywhere with that water | 25 to 80 cm | spring ×1.3, summer ×1.2, winter ×0.6 |
+| Bagnazu | river, lake | night, day | anywhere with that water | 30 to 120 cm | summer ×1.4, fall ×1.1, winter ×0.5 |
+| Magatum | ocean, shore | day | anywhere with that water | 60 to 200 cm | summer ×1.5, fall ×1.2, winter ×0.4 |
+| Sanbi | shore, ocean | day, night | anywhere with that water | 40 to 90 cm | spring ×0.9, winter ×1.4 |
+| Fihi | lake | day, night | Flatland | 80 to 300 cm | winter ×1.2 |
+| Hash Karkoi | lake, river | night | anywhere with that water | 60 to 160 cm | the same all year |
+| Hash Bagnazu | river, lake | night | anywhere with that water | 70 to 240 cm | the same all year |
+| Hash Magatum | ocean, shore | night | anywhere with that water | 140 to 400 cm | the same all year |
+| Hash Sanbi | shore, ocean | night | anywhere with that water | 80 to 180 cm | the same all year |
+| Hash Fihi | lake | night | Flatland | 200 to 600 cm | the same all year |
+
+A young fish is half the adult's size (P4). The game's journal gives each fish a home: Sabala: Sanbi Kingdom; Dock Sanbi: Sanbi Dockyard; Karkoi: Deltacross; Bagnazu: Sanbi swamps; Magatum: Fostwater; Sanbi: Sanbi Dockyard; Fihi: Lukewarm Lake.
+
+**How the approval is read**
+- The list tracks to lore, so it is lore-bound: sizes, water, day and night, places and seasons.
+- The ticket also asked things that need a choice, not a yes. They stay as they were until he says more: whether legends get a size in the lore or only in each legend's own entry; whether the game's pearl prices become a fish's Economic Value (they are the game's balance, so they are left out); and the bite numbers (×1.3 and the like), which stay the game's, with the lore keeping only which seasons are better or worse.
+- D4 still stands where it is more exact than the list: younger Sanbi and the Dock Sanbi keep by the Sanbi Kingdom's shore, adult Sanbi are in the ocean.
+
+**Applied** (GitHub issue #177)
+- `Fauna.md` › Sanbi › Isekai History: "An adult Sanbi is 40 to 90 cm long."
+- `Fauna.md` › Fihi › Isekai History: "An adult Fihi is 80 to 300 cm long."
+- `Beasts.md` › Hash {X} › Isekai History: "A Hash fish is about twice the size of the plain fish."
+- The rest of the list (water, day and night, places, seasons) goes into each fish's own Fauna entry as it is drafted (Q8, P6), from the table above.
+- The abridged copies (`content/bts/World Lore/Fauna.md`, `Beasts.md`) follow, with notes in `content/bts/qa`.
 
 ---
 

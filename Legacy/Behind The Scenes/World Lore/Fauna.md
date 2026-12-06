@@ -743,6 +743,7 @@
 * **Isekai History**  
   * A fish is famous for its capacity to control elemental energy, whether absorbing, creating, or releasing it.  
   * Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long nose look. (See World Lore Q&A › Sinoi the Fisherman, D5.)  
+  * An adult Fihi is 80 to 300 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
 * **Scientific History**  
   * Platypus, electric eel  
 * **Habitat**  
@@ -826,6 +827,7 @@
 * **Isekai History**  
   * Gave the name Sanbi Kingdom for being its main food source and economy  
   * Are famous for requiring all of a normal human’s strength to reel in. Many muscular fishermen can capture at most 2 adults per day, if lucky—unless they tap into nari gels and such to capture more.  
+  * An adult Sanbi is 40 to 90 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * More info: The True Sanbi King Novel  
 * **Scientific History**  
   * Kushlukia  
