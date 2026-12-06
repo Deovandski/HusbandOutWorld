@@ -133,3 +133,5 @@ From the author's answers about places on his map that had no notes (saved word 
 ## Sinoi the Fisherman Q&A (2026-12-06, D9)
 
 Cruro › Economy gets one line: Cruros trade Hash, too (the author made it official in his D9 answer on issue #172 and approved the World Lore entry on issue #179). The going rate is already in Beasts › Hash {X}, so the line points there instead of repeating it. Also added to the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (D9).
+
+The same day the author answered the four open questions (saved word for word in the Q&A file, D9): any Hash creature, fish most of all; both ways; and what the Cruros who won't eat a Hash catch do with it, with his own line about the rituals. Polished in the abridged text only: "seems quite Pagan" reads "seem quite pagan", "a show off thingy" reads "a show-off thing", "understand" reads "understands".

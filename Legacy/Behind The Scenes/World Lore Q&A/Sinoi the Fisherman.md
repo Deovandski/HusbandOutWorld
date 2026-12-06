@@ -697,8 +697,18 @@ The game's CLAUDE.md says: "New fish get flavour tied to canon places, not new c
 - The rate itself was already in `Beasts.md` › Hash {X} (P5): "A Cruro will barter for a Hash fish, at about half the worth of the plain fish: not every Cruro wants to eat it."
 - The abridged copy (`content/bts/World Lore/City.md`) follows, with a note in `content/bts/qa`.
 
-**Still open** (asked on GitHub issue #179, not answered one by one, so nothing was written for them)
-- Only Hash fish, or Hash land creatures too?
-- Do Cruros only take Hash from others, or also offer Hash they caught?
-- What do the Cruros who won't eat it do with it?
-- `Races.md` › Cruro says nothing about it yet.
+**His answers to the four open questions** (2026-12-06, word for word, from the questions Claude asked him in the chat)
+
+| Asked | His answer |
+|---|---|
+| It is official that Cruros trade Hash. What Hash do they trade? | Any Hash creature, fish most of all (Recommended) |
+| Which way does the Hash trade go? | Both ways (Recommended) |
+| Not every Cruro wants to eat a Hash catch. What do the others do with it? Pick all that fit. | Feed it to their Crocus,Keep the teeth and bones,Trade it on as a trophy,Hand it in for Forway's bounty,And Rituals that seems quite Pagan, but maybe it's just a party for catching a hash fish... Or a show off thingy. Nobody other than them truly understand it. |
+| Should Races › Cruro also say that Cruros trade Hash, or is City › Cruro › Economy enough? | A line in Races too |
+
+"(Recommended)" marks an option the AI had recommended; he picked it. "Both ways" was offered as: a Cruro takes Hash from others and also offers Hash he caught.
+
+**Applied from those answers**
+- `City.md` › Cruro › Economy: the first line now says any Hash creature, fish most of all, and both ways, and two lines follow: what the Cruros who won't eat it do with it, and his line about the rituals.
+- `Races.md` › Cruros › Isekai History: "Cruros trade Hash, both ways. See City › Cruro › Economy."
+- The rate stays where it was (Beasts › Hash {X}).

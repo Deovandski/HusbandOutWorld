@@ -124,7 +124,7 @@ A new race (see the World Timeline): Homo sapiens.
 
 # Cruros
 
-See the World Timeline and Cruro. Crocus became their pets. They make weird throat sounds that other Cruros and Crocus seem to understand, mostly to send others to attack or to stop. Cruros aren't citizens of the Four Kingdoms by default, until they join the Half-Cruro guild. Inspired by the [Crurotarsi](https://simple.wikipedia.org/wiki/Crurotarsi).
+See the World Timeline and Cruro. Crocus became their pets. They make weird throat sounds that other Cruros and Crocus seem to understand, mostly to send others to attack or to stop. Cruros aren't citizens of the Four Kingdoms by default, until they join the Half-Cruro guild. They trade Hash, both ways (see Economy under Cruro in [Cities](/lore/cities/#cruro)). Inspired by the [Crurotarsi](https://simple.wikipedia.org/wiki/Crurotarsi).
 
 - **Habitat:** most live among themselves in Cruro; a few go out exploring.
 - **Food:** carnivores.

@@ -78,3 +78,7 @@ None found.
 - Judgment call: "loli-looking" (Wozefaries) and "Small Kid-like loli" (Sorefaries) are written as "small and youthful-looking" and "small, childlike", and the Sorefaries entry doesn't repeat the sensing details next to the childlike description.
 - "Scientific History" is written as "Inspired by …" (it names the real-world inspiration: trees, orcs, vampires, Homo sapiens).
 - "Bunhraies" and "Polinizing" (typos, in the public text and the raw note).
+
+## Sinoi the Fisherman Q&A (2026-12-06, D9)
+
+Cruros gets one line: they trade Hash, both ways, pointing at City › Cruro › Economy where the detail lives (the author asked for a line in Races too). Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (D9). Also added to the raw notes.
