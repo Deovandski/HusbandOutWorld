@@ -179,6 +179,7 @@
     * corals to make lime   
   * in exchange for Wooly beef jerky and other food.  
   * A Cruro who can write keeps his offers for the day in a journal: so many of one fish for another fish, a trinket or a treasure. They trade fish for fish, too. (See World Lore Q&A › Sinoi the Fisherman, P7.)  
+  * Cruros trade Hash, too. See Beasts › Hash {X} for the going rate. (See World Lore Q&A › Sinoi the Fisherman, D9.)  
   * Their treasures: river glass, Fost stone, gold nuggets, ores and more, such as a Cruro tooth or a bone hook. (See World Lore Q&A › Sinoi the Fisherman, Q10.)  
 * **Marriage**  
   * The tribal leader is the only one who can mate with all the crocus in the region.  

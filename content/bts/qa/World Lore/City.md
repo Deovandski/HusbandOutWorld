@@ -125,3 +125,7 @@ Names found: Forway Palace (City), "Forway castle… just a large black tower" (
 ## Sinoi the Fisherman Q&A (2026-12-04, P7, Q10)
 
 Cruro › Economy gets the Cruro's journal of offers, fish for fish, and the treasures the author listed (river glass, Fost stone, gold nuggets, ores and more). Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").
+
+## Sinoi the Fisherman Q&A (2026-12-06, D9)
+
+Cruro › Economy gets one line: Cruros trade Hash, too (the author made it official in his D9 answer on issue #172 and approved the World Lore entry on issue #179). The going rate is already in Beasts › Hash {X}, so the line points there instead of repeating it. Also added to the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (D9).
