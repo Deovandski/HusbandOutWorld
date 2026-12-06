@@ -106,3 +106,7 @@ Freeish › White Roundies Arrival gets one sentence: the festival is held whene
 ## Sinoi the Fisherman Q&A (2026-12-06, D5)
 
 Freeish › Grilled Fihi with Rakuja Sauce: "Catfish" is replaced by "Wozeefish", for good, in the raw notes too (the author's ruling on issue #178: *"Make it permanent to replace "Catfish" with "Wozeefish" as it alludes to Wozen as it shares some behavior and some of the long nose look as wlel."*). Recorded in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (D5).
+
+## World Map Q&A (2026-12-06, M8, M10)
+
+Tolerideme's Voluptuous Sex House is renamed Courtesan House by the author. The raw heading stays as he first wrote it, with a line saying so; the abridged entry carries the new name. Freeish's Two Hearts gets "A local famous guild HQ" ("A famous local guild HQ" in the abridged text). Source: `Legacy/Behind The Scenes/World Lore Q&A/World Map.md`.

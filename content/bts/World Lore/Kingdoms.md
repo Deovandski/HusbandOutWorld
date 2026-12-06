@@ -89,7 +89,7 @@ Their customs revolve around fauna, flora, beasts and nature in general: basical
 
 - **Gyut Farming Guild (#13):** a big farming guild that controls several Gyut farms.
 - **Greenbread Farming Guild (#14):** the same, for Greenbread.
-- **Two Hearts (#15):** a guild of adventurers from the region, famous for having Fernan Blood as a member. Named after the Bagarisa, which has two hearts.
+- **Two Hearts (#15):** a guild of adventurers from the region, famous for having Fernan Blood as a member. Named after the Bagarisa, which has two hearts. A famous local guild HQ.
 
 #### Marriage
 
@@ -484,7 +484,7 @@ Everything makes use of the Wood People. In Tolerideme, buildings tend to be ver
   ![][image58]
 
 - **The Smart Ladies:** a statue of three fat ladies, Evedyn, Everyn and Evelyn, whose farming knowledge made them incredibly useful to Tolerideme's rise as a kingdom. Their honesty, smarts and constant drive to better themselves became a way of life for many. Getting fat is part of that way of life, as a status symbol; so is wearing hats.
-- **Voluptuous Sex House (#2):** a THICC house for people with certain desires.
+- **Courtesan House (#2):** a THICC house for people with certain desires. It used to be called the Voluptuous Sex House.
 - **The Alcohol School (#3):** a school and research facility funded by most of the Alcohol District's companies. It teaches workers to handle beer safely, tests alcohol, gives input on taste, checks for impurities, and helps control impurities such as Soreno poop.
 - **Redtree Processing Center (#4):** not named after the Wood People, for obvious reasons. The biggest place, but not the only one, to buy Wood People-related goods.
 - **The Alcohol District (#5):** a large area where many small beer, ale and spirit makers, working from generations of guild recipes, compete for the popular vote across the kingdom. Scientists often lend their services to the companies, and some become alcohol makers themselves.

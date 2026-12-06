@@ -101,6 +101,7 @@
   * ### **Fireplaces**
 
     * See Isekai Story.  
+    * The main fireplaces on the city center where the fire goes non-stop. (See World Lore Q&A › World Map, M10.)  
     * ![][image5]
 
   * ### **Nari Extraction Coordination Office (\#5)**
@@ -487,6 +488,10 @@
   * ### **InBalls Spring Resort**
 
     * See OutBalls, but is female-centered instead.
+
+  * ### **Flatland Bathhouses**
+
+    * OutBalls and InBalls: those two bathhouses, the most famous ones, but there's a few more around. (See World Lore Q&A › World Map, M10.)  
 
   * ### **Flatland Darfaries Market (\#1)**
 
@@ -1204,6 +1209,14 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
 
 * ## **Points Of Interests**
 
+  * ### **Upper Docks**
+
+    * The upper half of the Waterfall city. Connecting Tolerideme by boat. A famous fact is that if you miss the docks you will have the longest thrill ride of your life as your boat will go down the nearby waterfall and splat a long ways down. (See World Lore Q&A › World Map, M10.)  
+
+  * ### **Lower Docks**
+
+    * The lower half of the city connecting to Sanbi Kingdom. Wet, if 1000% humidity was a thing, this place would be it. Also, the background noise of the waterfalls is something you either get used to, or it will drive you insane. (See World Lore Q&A › World Map, M10.)  
+
   * ### **Water Mills**
 
     * Several mills take the power of the waterfall to grind all kinds of stuff. A few owned by the same guild, which makes them rather powerful.
@@ -1325,6 +1338,10 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
     * It is now mostly inhabited by Wingas.  
     * What was once a royalty- or leader-type house now lies empty. It is the biggest mud housing accommodation compared to other mud houses.  
     * ![][image50]
+
+  * ### **Red Winga Statue**
+
+    * The only thing to see on Wingarest if you're a tourist, other than the small waterfall and weird rocky formation Wingas love... (See World Lore Q&A › World Map, M10.)  
 
   * ### **Old Bert’s Bar**
 

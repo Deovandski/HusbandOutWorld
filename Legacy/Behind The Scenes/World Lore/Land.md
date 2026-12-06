@@ -150,6 +150,11 @@
   * ### Fighting Pits
 
     * A few fighting pits scattered around can be seen. Some filled with water, others still usable to settle disputes the Lishin way.  
+
+  * ### Lishin Ruins
+
+    * The leftover of the Lishies ancient cities, with barely anything left to see, now just a landmark location people use to navigate around, and usually be wary of bandits hiding in there trying to pounce on travelers. (See World Lore Q&A › World Map, M10.)  
+    * Mostly ancient stuff spread around the lands around Forway. People see it on the way in/out. (See World Lore Q&A › World Map, M10.)  
 * **Visual References**  
   * See Ganyrami, but more rocky in architecture.
 
@@ -190,6 +195,18 @@
 
 # 
 
+# **\--Sunpathing--**
+
+* **Isekai History**  
+  * The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers. (See World Lore Q&A › World Map, M11.)  
+  * Getting to one, and then seeing the next one very far off in the distance and deciding to push forward one by one until you arrive at your destination is truly a test of one's willpower... Or brave stupidity. (See World Lore Q&A › World Map, M11.)  
+
+* ## **Points Of Interests**
+
+  * None  
+
+# 
+
 # **\--Sweetlake--**
 
 * **Isekai History**  
@@ -205,6 +222,58 @@
 
 ![][image15]\*Much bigger  
 ![][image16]
+
+# 
+
+# **\--Water Regions--**
+
+* **Isekai History**  
+  * The lakes, rivers, bays and seas of the map, each with its own name. The Interactive World Map shows where each one lies. (See World Lore Q&A › World Map, W1.)  
+  * **Fresh water**  
+    * **Lukewarm Lake**: Between Flatland and Bahyum; its north end meets Fuhrair and Hifuna. (See World Lore Q&A › World Map, W1.)  
+    * **Tolerideme Sea**: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name. (See World Lore Q&A › World Map, W1.)  
+    * **Fost Run**: The river from the fall at Waterfall down to Fostwater's harbor. (See World Lore Q&A › World Map, W1.)  
+    * **Cruro Swamps**: The swamps and channels of the Cruro lands, from Sanbi to Tastyleaf. (See World Lore Q&A › World Map, W1.)  
+    * **Forkwaters**: The rivers through the forests west and south of Forway. (See World Lore Q&A › World Map, W1.)  
+    * **Shared Delta**: Where those rivers reach the sea at Deltacross. (See World Lore Q&A › World Map, W1.)  
+    * **Freeish Bay**: The rivers around Freeish, down to the coast. (See World Lore Q&A › World Map, W1.)  
+    * **Blood Lakes**: The mountain lakes and streams around Blood, and the lakes to its south-west. (See World Lore Q&A › World Map, W1.)  
+    * **Sweetlake**: The lake in the far west, and its streams along the roads near Blood. (See World Lore Q&A › World Map, W1.)  
+    * **Midridge Ponds**: The ponds where the desert meets the trees, near Sundeath and in Flatland's oasis. (See World Lore Q&A › World Map, W1.)  
+    * **Boiling Lake**: The top of Endlessboil's mountain. (See World Lore Q&A › World Map, W1.)  
+    * **Hifuna Lakes**: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater. (See World Lore Q&A › World Map, W10.)  
+  * **Salt water**  
+    * **Sanbi Bay**: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater. (See World Lore Q&A › World Map, W1.)  
+    * **Aldemeri Reach**: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom. (See World Lore Q&A › World Map, W2.)  
+    * **Midwater**: The big gulf between the Forway coast, the Shared Delta and Triangle's island. (See World Lore Q&A › World Map, W1.)  
+    * **Deltamouth**: Where the Shared Delta meets Midwater, off Winga Beak. (See World Lore Q&A › World Map, W1.)  
+    * **Ganyrami Bay**: Off Freeish's south coast, between Cliffbay and Cocona Island. (See World Lore Q&A › World Map, W1.)  
+    * **Otherside Strait**: Between Triangle's island and Endlessfog. (See World Lore Q&A › World Map, W1.)  
+    * **Fogwater**: The waters around Endlessfog's island and its eastern islets. (See World Lore Q&A › World Map, W1.)  
+    * **Eastreach**: The east coast, from the Aldemeri headland up to Tastyleaf. (See World Lore Q&A › World Map, W1.)  
+    * **Badwater**: The ocean to the right of Hifuna. (See World Lore Q&A › World Map, W1.)  
+    * **Newland Crossing**: The open ocean east, toward Newland. (See World Lore Q&A › World Map, W1.)  
+    * **Stormwater**: South and east of Triangle. (See World Lore Q&A › World Map, W1.)  
+    * **Whiteland Sea**: The open sea south, toward the pole. (See World Lore Q&A › World Map, W1.)  
+  * The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it. (See World Lore Q&A › World Map, W3.)  
+  * In Fost Run, only the big things stay away from the Fost stone: small fish live there. There is no Hash fish there at all. (See World Lore Q&A › World Map, W4.)  
+  * Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks. (See World Lore Q&A › World Map, W4.)  
+  * Forway's own fishing is the shore at Forway's lighthouse, on Midwater. (See World Lore Q&A › World Map, W8.)  
+  * **Depth**: every water has up to four layers a fish can live in. (See World Lore Q&A › World Map, W6.)  
+    * **Shore**: Docks, banks, rocks, river mouths.  
+    * **Shallows**: Bays and near the coast: the pale blue on the map.  
+    * **Open water**: Away from land: the mid blue.  
+    * **The Deep**: The dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing.  
+  * **Hash bands**: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach. (See World Lore Q&A › World Map, W7.)  
+    * **1, Most**: Hifuna Lakes, Badwater.  
+    * **2, Often**: Lukewarm Lake, Cruro Swamps, Eastreach.  
+    * **3, Sometimes**: Tolerideme Sea, Forkwaters, Newland Crossing.  
+    * **4, Rare**: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.  
+    * **5, Rarest**: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.  
+
+* ## **Points Of Interests**
+
+  * None  
 
 # 
 

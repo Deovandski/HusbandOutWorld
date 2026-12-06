@@ -1811,6 +1811,9 @@ class Builder:
             parts.append(f'<figure class="world-map"><a class="img-link" href="{world["url"]}" data-full="{world["url"]}">'
                          f'<img src="{world["url"]}" alt="{esc(alt)}" loading="lazy"></a></figure>')
             md.append(f'![{alt}]({world["url"]})\n')
+        if getattr(self, 'world_map', None):
+            parts.append('<p class="world-map-open"><a href="/lore/map/">Open the Interactive World Map</a>: every road, place and water, in layers you can switch.</p>')
+            md.append('[Open the Interactive World Map](/lore/map/index.md): every road, place and water, in layers.\n')
         for g in CFG['lore_groups']:
             parts.append(f'<h2>{esc(g["title"])}</h2><div class="topic-grid">')
             md.append(f'## {g["title"]}\n')
@@ -2407,7 +2410,8 @@ def bts_gate(why):
 
 # The header's main menu: Home first, then the rest A to Z by label (#163).
 NAV = [('Home', '/')] + sorted([('Blog', '/blog/'), ('Gallery', '/gallery/'), ('Glossary', '/glossary/'), ('Novel', '/novel/'),
-                                ('Playground', '/playground/'), ('Webcomic', '/webcomic/'), ('World Lore', '/lore/')],
+                                ('Playground', '/playground/'), ('Webcomic', '/webcomic/'), ('World Lore', '/lore/'),
+                                ('Interactive World Map', '/lore/map/')],
                                key=lambda item: alpha_key(item[0]))
 
 def nav_menu_html(items, current_url, label='Main', menu='Menu', cls=''):
@@ -2424,7 +2428,8 @@ def nav_menu_html(items, current_url, label='Main', menu='Menu', cls=''):
     current_url: the page's own URL, without the base path or language folder (Page.url).
     label:       the menu's name for screen readers. menu: the button's text when no link is current (the home page).
     Every word is in this markup, so the translations cover it."""
-    here = next(((t, u) for t, u in items if u != '/' and current_url.startswith(u)), None) or \
+    # the longest link that starts the page's URL wins, so /lore/map/ is its own page and not "World Lore" (#171)
+    here = max(((t, u) for t, u in items if u != '/' and current_url.startswith(u)), key=lambda item: len(item[1]), default=None) or \
         next(((t, u) for t, u in items if u == current_url), None)
     def links():
         return ''.join(f'<li><a href="{u}"{' aria-current="page"' if here and u == here[1] else ''}>{esc(t)}</a></li>' for t, u in items)
@@ -2776,6 +2781,8 @@ def main():
     import blog  # the Blog page and its photo grid (tools/blog.py)
     blog.build(b, sys.modules[__name__])
     topic_pages = {t['slug']: b.build_topic(t) for t in CFG['topics']}
+    import world_map  # the World Map page and its layer map component (tools/world_map.py)
+    world_map.build(b, sys.modules[__name__])
     b.build_lore_index(topic_pages)
     b.build_gallery()
     b.build_glossary()

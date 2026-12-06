@@ -56,7 +56,7 @@ Prices are in the [Economy spreadsheet](Legacy/Behind%20The%20Scenes/Spreadsheet
 #### Points of interest
 
 - **Quarries (#1 to #4):** a group of hunter brothers always tried to outdo each other in popularity. One built a quarry to win favor building Blood City, the others followed suit, and now Blood City is a popular source of stone.
-- **Fireplaces:** the stone fireplaces the city grew around.
+- **Fireplaces:** the stone fireplaces the city grew around: the main fireplaces in the city center, where the fire burns non-stop.
 
   ![][image5]
 
@@ -261,6 +261,7 @@ Mostly Wozefaries, with some Sorefaries, a few humans, and some humans from Sund
 
 - **OutBalls Spring Resort:** a male-focused spring resort around the biggest hot spring. Legend says the Hot Skin guild's children got together and renamed the resort's banner overnight. The guild was furious, but it attracted customers, and the kids' punishment was going to every house handing out ball-shaped soap.
 - **InBalls Spring Resort:** like OutBalls, but female-focused.
+- **Flatland Bathhouses:** OutBalls and InBalls are the two most famous bathhouses, but there are a few more around.
 - **Flatland Darfaries Market (#1):** the city's center, where many products to and from the Gandew Kingdom are found.
 - **Skin Peeler Geyser (near #1):** an incredibly hot geyser in a scalding pond. People stand around it in winter to warm up, and being near its steam is said to be rejuvenating.
 
@@ -653,6 +654,8 @@ Mostly humans, with a decent number of fat people, since Tolerideme is nearby an
 
 #### Points of interest
 
+- **Upper Docks:** the upper half of Waterfall city, connecting to Tolerideme by boat. A famous fact: if you miss the docks, you'll have the longest thrill ride of your life, as your boat goes down the nearby waterfall and splats a long way down.
+- **Lower Docks:** the lower half of the city, connecting to the Sanbi Kingdom. Wet: if 1000% humidity were a thing, this place would be it. And the background noise of the waterfalls is something you either get used to, or it will drive you insane.
 - **Water Mills:** several mills harness the waterfall to grind all kinds of things. A few are owned by the same guild, which makes it rather powerful.
 - **Cliff Walk (10,764 steps):** carved into the stone long ago by former Sanbi Kingdom citizens; each step is 20 cm. With the great elevators built, it's now mostly used as a punishment, or by people who want to avoid the elevators, for money, law or weight-loss reasons (and who prefer not to die, or suffer by other means).
 - **Elevators:** guided up and down by cables along the side of the wooden structure. They move at about 10 km/h (about 12 minutes up or down, with speeding up and slowing down). Maximum load: 5,120 kg. 20 Pearls a person (double if really fat, or a Darfaries; Sorefaries ride free), or 1 Pearl per 3 kg of cargo. Locks at the top and bottom keep the elevator from floating away when it has no cargo.
@@ -715,6 +718,7 @@ Mostly humans, some Darfaries, and some adventurers who settled here for Winga h
 
   ![][image50]
 
+- **Red Winga Statue:** the only thing to see in Wingarest if you're a tourist, other than the small waterfall and the weird rocky formation Wingas love...
 - **Old Bert's Bar:** the oldest place in the region, open only for dinner.
 
 **Festivals:** none. People are too lazy to do anything.

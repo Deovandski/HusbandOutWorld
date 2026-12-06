@@ -62,6 +62,30 @@
 
 # 
 
+# **Bagarisa Hut**
+
+* **Isekai History**  
+  * A point of interest on the World Map, not a village. (See World Lore Q&A › World Map, M10.)  
+  * A simple, forgotten place in the wilds that Harry will stumble upon in the novel series. (See World Lore Q&A › World Map, M10.)  
+
+# 
+
+# **Blue Wozen Den**
+
+* **Isekai History**  
+  * A point of interest on the World Map, not a village. (See World Lore Q&A › World Map, M10.)  
+  * The main bandit hideout that Blue Wozen live and breath in. They appear on the book series, but this is not the first Den, and will probably won't be their forever home either as Forway pays a good sum to burn this plague off the land. (See World Lore Q&A › World Map, M10.)  
+
+# 
+
+# **Magina Farm**
+
+* **Isekai History**  
+  * A point of interest on the World Map, not a village. (See World Lore Q&A › World Map, M10.)  
+  * An off the books, clandestine farm that grown Magina that appears on the book series. (See World Lore Q&A › World Map, M10.)  
+
+# 
+
 # **Fork Point**
 
 * **Isekai History**  

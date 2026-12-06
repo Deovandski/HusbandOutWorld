@@ -134,6 +134,7 @@
 
     * A guild of adventurers from the region, famous for having Fernan Blood as part of it.  
     * Named after Bagarisa for having two hearts.  
+    * A local famous guild HQ. (See World Lore Q&A › World Map, M10.)  
 * **Economy**  
   * Farming many Flora items.  
   * Trading with Blood, Ganyrami, and Forway through Deltacross.  
@@ -832,7 +833,8 @@
 
   * ### **Voluptuous Sex House (\#2)**
 
-    * A THICC house for people with certain desires.
+    * A THICC house for people with certain desires.  
+    * Renamed: it is the Courtesan House now. (See World Lore Q&A › World Map, M8.)  
 
   * ### **The Alcohol School (\#3)**
 

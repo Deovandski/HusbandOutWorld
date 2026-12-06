@@ -54,3 +54,7 @@ None found.
 - The empty "Food/Drink: None" lines.
 - "Gynorami" read as "Ganyrami" (typo).
 - The 14 Tolerideme villages (Tobame to Totame) share one line in Legacy, so each keeps the same line.
+
+## World Map Q&A (2026-12-06, M10)
+
+Bagarisa Hut, Blue Wozen Den and Magina Farm are new entries under the Freeish Region: points of interest on the World Map, not villages, in the author's words (saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md`). Behind The Scenes only, since they speak of the novels. Polished in the abridged text only: "live and breath in" reads "live and breathe", "on the book series" reads "in the book series", "will probably won't be" reads "probably won't be", "that grown" reads "that grows".

@@ -29,6 +29,18 @@ An old lady, Fiera, took care of every passerby, whatever their origin or destin
 
 ![][image4]
 
+# Bagarisa Hut
+
+A point of interest on the World Map, not a village. A simple, forgotten place in the wilds that Harry will stumble upon in the novel series.
+
+# Blue Wozen Den
+
+A point of interest on the World Map, not a village. The main bandit hideout, where the Blue Wozen live and breathe. They appear in the book series, but this is not their first Den, and it probably won't be their forever home either, as Forway pays a good sum to burn this plague off the land.
+
+# Magina Farm
+
+A point of interest on the World Map, not a village. An off-the-books, clandestine farm that grows Magina; it appears in the book series.
+
 # Fork Point
 
 A village near where two rivers meet, for people who wanted a peaceful life, but not too far from civilization.
