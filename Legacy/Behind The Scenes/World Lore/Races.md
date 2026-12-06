@@ -334,6 +334,7 @@
   * Crocus became their pet.  
   * They can make some weird throat sounds that other Cruros and Crocos seem to understand. Mostly to move others to attack or stop attacking  
   * They are not considered citizens of the Four Kingdoms by default until they become part of the Half-Cruro guild.  
+  * Cruros trade Hash, both ways. See City › Cruro › Economy. (See World Lore Q&A › Sinoi the Fisherman, D9.)  
 * **Scientific History**  
   * [https://simple.wikipedia.org/wiki/Crurotarsi](https://simple.wikipedia.org/wiki/Crurotarsi)  
 * **Habitat**  
