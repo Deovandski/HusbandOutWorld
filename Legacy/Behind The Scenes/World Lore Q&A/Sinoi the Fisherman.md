@@ -507,8 +507,20 @@ The game gives a price per fish and no weight, so the weights below are **the AI
 
 - Accepted and written into the World Lore: Karkoi (2 to 5 Pearls) and Bagnazu (2 to 6 Pearls).
 - Sanbi and Fihi are within range, but nothing new is written: the Economy calculator is where their prices live, and its body prices (50 and 35 Pearls) are above the game's top price for each.
-- Not accepted, waiting on him: Sabala and Dock Sanbi (the game pays about 3 times too much for their size) and Magatum (far too little for a fish that reaches 200 cm).
-- One thing the comparison turned up: a 25 Kg Sanbi would be longer than the approved 90 cm for a fish of that shape (about 110 cm). Either adult Sanbi are heavier than they look, or the top size or the 25 Kg wants a second look.
+- Out of range: Sabala and Dock Sanbi (the game pays about 3 times too much for their size) and Magatum (far too little for a fish that reaches 200 cm).
+- One thing the comparison turned up: a 25 Kg Sanbi would be longer than the approved 90 cm for a fish of that shape (about 110 cm).
+
+**His answers on what the analysis turned up** (2026-12-06, the options he picked in the chat, word for word)
+
+| Asked | His answer |
+|---|---|
+| Magatum: the game pays 3 to 8 Pearls, but by the Economy sheet's 2 to 2.7 Pearls per Kg it is worth about 9 to 430. What is its price in the lore? | Raise it: 10 to 400 |
+| Sabala: the game pays 2 to 6 Pearls, about 3 times what the per-Kg price gives (0.1 to 2.2). What is its price in the lore? | Lower it: 1 to 2 |
+| Dock Sanbi: the game pays 5 to 12 Pearls, about 3 times what the Sanbi's 2 Pearls per Kg gives (0.6 to 3.6). What is its price in the lore? | Lower it: 1 to 4 |
+| The Economy sheet has a Sanbi body at 25 Kg, but a 90 cm fish of that shape weighs about 15 Kg. How big does an adult Sanbi get? | Up to 110 cm |
+
+- So an adult Sanbi is 40 to 110 cm in the lore (the list above keeps the 40 to 90 cm he first approved, as a record), and the three prices are his.
+- The game follows: Deovandski/Sinoi-the-fisherman#268.
 - Hash prices are left out: nobody buys a Hash fish as food, and what a trophy pays stays with the game.
 
 **How the approval is read**
@@ -517,9 +529,9 @@ The game gives a price per fish and no weight, so the weights below are **the AI
 
 **Applied** (GitHub issue #177)
 - `Fauna.md` › Documentation Notation: "A legend is 150% to 200% of an adult as the norm. Some are the legend of legends, like the True Sanbi King."
-- `Fauna.md` › Sanbi › Isekai History: "An adult Sanbi is 40 to 90 cm long." and "Caught day and night. Seasons, by how often it bites next to a normal day: spring ×0.9, winter ×1.4."
+- `Fauna.md` › Sanbi › Isekai History: "An adult Sanbi is 40 to 110 cm long." and "Caught day and night. Seasons, by how often it bites next to a normal day: spring ×0.9, winter ×1.4."
 - `Fauna.md` › Fihi › Isekai History: "An adult Fihi is 80 to 300 cm long." and "Caught day and night. Seasons, by how often it bites next to a normal day: winter ×1.2."
-- `Fauna.md` › Fish Awaiting a Full Entry: short entries for Sabala, Dock Sanbi, Karkoi, Bagnazu and Magatum (see P6), with their sizes, times, seasons and places from the list above, and the accepted prices for Karkoi and Bagnazu.
+- `Fauna.md` › Fish Awaiting a Full Entry: short entries for Sabala, Dock Sanbi, Karkoi, Bagnazu and Magatum (see P6), with their sizes, times, seasons and places from the list above, and a price for each: Karkoi (2 to 5 Pearls) and Bagnazu (2 to 6) as the game had them, Sabala (1 to 2), Dock Sanbi (1 to 4) and Magatum (10 to 400) as he set them.
 - `Beasts.md` › Hash {X} › Isekai History: "A Hash fish is about twice the size of the plain fish, and it bites the same all year."
 - The abridged copies (`content/bts/World Lore/Fauna.md`, `Beasts.md`) follow, with notes in `content/bts/qa`. The five short entries have no abridged copy yet, so the website shows them as written.
 

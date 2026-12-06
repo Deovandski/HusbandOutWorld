@@ -108,3 +108,5 @@ The author answered four follow-up questions (saved word for word in the Q&A fil
 - Sanbi and Fihi get day and night and their seasons, with the game's bite numbers ("With the numbers").
 - A new category, "Fish Awaiting a Full Entry", holds short entries for Sabala, Dock Sanbi, Karkoi, Bagnazu and Magatum ("Short entries now"). They are not abridged yet, so the website shows the raw text. They have no Website Description on purpose: nothing about them was public on the blog, so they stay Behind The Scenes.
 - Prices: only Karkoi and Bagnazu came out within range of the Economy spreadsheet and of market value, so only those two carry a price line. The analysis is in the Q&A file.
+
+The same day the author settled what the price analysis turned up: Sabala 1 to 2 Pearls, Dock Sanbi 1 to 4, Magatum 10 to 400, and an adult Sanbi reaches 110 cm (was 90). All four are in the Q&A file (Q7), word for word.

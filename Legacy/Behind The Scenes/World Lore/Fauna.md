@@ -829,7 +829,7 @@
 * **Isekai History**  
   * Gave the name Sanbi Kingdom for being its main food source and economy  
   * Are famous for requiring all of a normal human’s strength to reel in. Many muscular fishermen can capture at most 2 adults per day, if lucky—unless they tap into nari gels and such to capture more.  
-  * An adult Sanbi is 40 to 90 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * An adult Sanbi is 40 to 110 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Caught day and night. Seasons, by how often it bites next to a normal day: spring ×0.9, winter ×1.4. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * More info: The True Sanbi King Novel  
 * **Scientific History**  
@@ -1349,6 +1349,7 @@
   * An adult Sabala is 20 to 45 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Seasons, by how often it bites next to a normal day: summer ×1.3, winter ×0.8. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * A fisherman is paid 1 to 2 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
 * **Scientific History**  
   * Mackerel. The name comes from Japanese saba and Portuguese cavala. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
 * **Habitat**  
@@ -1361,6 +1362,7 @@
   * An adult Dock Sanbi is 25 to 45 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Caught day and night. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * It bites the same all year. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * A fisherman is paid 1 to 4 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
 * **Scientific History**  
   * A small Sanbi that keeps to the docks. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
 * **Habitat**  
@@ -1399,6 +1401,7 @@
   * An adult Magatum is 60 to 200 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Seasons, by how often it bites next to a normal day: summer ×1.5, fall ×1.2, winter ×0.4. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * A fisherman is paid 10 to 400 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
 * **Scientific History**  
   * Tuna. The name comes from Japanese maguro and Portuguese atum. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
 * **Habitat**  
