@@ -519,7 +519,10 @@ The game gives a price per fish and no weight, so the weights below are **the AI
 | Dock Sanbi: the game pays 5 to 12 Pearls, about 3 times what the Sanbi's 2 Pearls per Kg gives (0.6 to 3.6). What is its price in the lore? | Lower it: 1 to 4 |
 | The Economy sheet has a Sanbi body at 25 Kg, but a 90 cm fish of that shape weighs about 15 Kg. How big does an adult Sanbi get? | Up to 110 cm |
 
-- So an adult Sanbi is 40 to 110 cm in the lore (the list above keeps the 40 to 90 cm he first approved, as a record), and the three prices are his.
+| Adult Sanbi now reach 110 cm, and the lore says a Hash fish is about twice the plain fish. Hash Sanbi is 80 to 180 cm on the list you approved. Raise it? | 80 to 220 cm (Recommended) |
+| The five short fish entries sit in a new Fauna category, "Fish Awaiting a Full Entry", because their food is not written yet. Is that where they go for now? | Yes, the holding category (Recommended) |
+
+- So an adult Sanbi is 40 to 110 cm in the lore and a Hash Sanbi 80 to 220 cm (the list above keeps the sizes he first approved, as a record), and the three prices are his. "(Recommended)" marks an option the AI had recommended; he picked it.
 - The game follows: Deovandski/Sinoi-the-fisherman#268.
 - Hash prices are left out: nobody buys a Hash fish as food, and what a trophy pays stays with the game.
 
