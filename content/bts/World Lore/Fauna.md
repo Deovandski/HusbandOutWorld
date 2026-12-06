@@ -338,7 +338,7 @@ One of the most terrifying snakes around for its size... but looks aren't everyt
 
 # Fihi
 
-A fish famous for controlling elemental energy: absorbing, creating or releasing it.
+A fish famous for controlling elemental energy: absorbing, creating or releasing it. Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long-nosed look.
 
 - **Inspired by:** Platypus, electric eel.
 - **Habitat:** Lukewarm Buhraies Lake and the Buhraies region. The Fihi in Lukewarm Buhraies Lake are much bigger, and they eat humans.

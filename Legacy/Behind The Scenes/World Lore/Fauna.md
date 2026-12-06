@@ -742,6 +742,7 @@
   * **Fihi** looks closer to a mammal than a fish, but I assure you it's a fish. It's even kinda cute, except when it opens its beak and reveals an esophagus that looks closer to turtles that will hunt you in your nightmares. They are commonly found on Buhraies plains, but much bigger ones have been spotted on Lukewarm Lake, and the bigger they get, the more aggressive they become. It's a fun catch, with meat akin to catfish, so special preparation is needed to tame the fishy taste. Or you can sell it\! Fihis are used for nari gels to extract their ability to control elemental energy, whether absorbing, creating, or releasing it.  
 * **Isekai History**  
   * A fish is famous for its capacity to control elemental energy, whether absorbing, creating, or releasing it.  
+  * Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long nose look. (See World Lore Q&A › Sinoi the Fisherman, D5.)  
 * **Scientific History**  
   * Platypus, electric eel  
 * **Habitat**  
