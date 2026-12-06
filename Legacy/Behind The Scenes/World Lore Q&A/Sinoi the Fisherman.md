@@ -597,4 +597,18 @@ The game's CLAUDE.md says: "New fish get flavour tied to canon places, not new c
 | D6 | Placeholder art. A few more loan shark sprites, not tied to anyone | The game's issue #268 |
 | D7 | The game's price regions follow the World Lore's Economical Regions | The game's issue #268 |
 | D8 | White Roundies also visit Endlessfog and Triangle in the game | The game's issue #268 |
-| D9 | The game's Hash trophy list is cleaned up. It is official that Cruros trade Hash | The game's issue #268; GitHub issue #179 |
+| D9 | The game's Hash trophy list is cleaned up. It is official that Cruros trade Hash (see "D9, settled" below) | The game's issue #268; applied (GitHub issue #179) |
+
+**D9, settled: Cruros trade Hash** (2026-12-06, word for word, his comment on GitHub issue #179)
+> Approved for World Lore entry
+
+**Applied** (GitHub issue #179)
+- `Legacy/Behind The Scenes/World Lore/City.md` › Cruro › Economy, one new line: "Cruros trade Hash, too. See Beasts › Hash {X} for the going rate."
+- The rate itself was already in `Beasts.md` › Hash {X} (P5): "A Cruro will barter for a Hash fish, at about half the worth of the plain fish: not every Cruro wants to eat it."
+- The abridged copy (`content/bts/World Lore/City.md`) follows, with a note in `content/bts/qa`.
+
+**Still open** (asked on GitHub issue #179, not answered one by one, so nothing was written for them)
+- Only Hash fish, or Hash land creatures too?
+- Do Cruros only take Hash from others, or also offer Hash they caught?
+- What do the Cruros who won't eat it do with it?
+- `Races.md` › Cruro says nothing about it yet.
