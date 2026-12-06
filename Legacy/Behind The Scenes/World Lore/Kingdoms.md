@@ -52,7 +52,7 @@
 
   * ### Grilled Fihi With Rakuja Sauce
 
-    * Catfish prepped to reduce its strong taste, then grilled and soaked in Rakuja juice for two hours then boiled for a bit to make a stew.  
+    * Wozeefish prepped to reduce its strong taste, then grilled and soaked in Rakuja juice for two hours then boiled for a bit to make a stew. (See World Lore Q&A › Sinoi the Fisherman, D5.)  
     * 5 Pearls for a bowl.  
     * ![][image5]
 

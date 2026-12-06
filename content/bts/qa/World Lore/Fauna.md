@@ -92,3 +92,7 @@ Documentation Notation gets one line: any fauna, fish included, can mutate into 
 ## Sinoi the Fisherman Q&A (2026-12-04, P4, P5, Q5)
 
 Documentation Notation gets one line: fish are caught young, adult or legend; young is about half an adult. The game's own numbers for legends (150% to 200%) stay in the game. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").
+
+## Sinoi the Fisherman Q&A (2026-12-06, D5)
+
+Fihi gets one line: it is also called Wozeefish, a name that alludes to the Wozen (the author's ruling on issue #178, word for word in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md`, D5). Also added to the raw notes. "Meat akin to catfish" in the Website Description is a comparison and stays as written. Polished in the abridged text only: "long nose look" reads "long-nosed look".

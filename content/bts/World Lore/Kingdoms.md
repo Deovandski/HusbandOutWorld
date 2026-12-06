@@ -50,7 +50,7 @@ Their customs revolve around fauna, flora, beasts and nature in general: basical
 
 #### Food and drink
 
-- **Grilled Fihi with Rakuja Sauce:** catfish prepped to tone down its strong taste, grilled, soaked in Rakuja juice for two hours, then boiled for a bit into a stew. 5 Pearls a bowl.
+- **Grilled Fihi with Rakuja Sauce:** Wozeefish prepped to tone down its strong taste, grilled, soaked in Rakuja juice for two hours, then boiled for a bit into a stew. 5 Pearls a bowl.
 
   ![][image5]
 

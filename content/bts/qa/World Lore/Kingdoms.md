@@ -102,3 +102,7 @@ The doc's own notes (Documentation Notation, and Distance Cost Tier where the do
 ## Sinoi the Fisherman Q&A (2026-12-04, Q11)
 
 Freeish › White Roundies Arrival gets one sentence: the festival is held whenever the White Roundies start to show up, around the first days of Adrian. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").
+
+## Sinoi the Fisherman Q&A (2026-12-06, D5)
+
+Freeish › Grilled Fihi with Rakuja Sauce: "Catfish" is replaced by "Wozeefish", for good, in the raw notes too (the author's ruling on issue #178: *"Make it permanent to replace "Catfish" with "Wozeefish" as it alludes to Wozen as it shares some behavior and some of the long nose look as wlel."*). Recorded in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (D5).

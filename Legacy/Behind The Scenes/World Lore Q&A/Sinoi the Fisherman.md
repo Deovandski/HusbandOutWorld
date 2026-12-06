@@ -585,6 +585,15 @@ The game's CLAUDE.md says: "New fish get flavour tied to canon places, not new c
 > D8) yes
 > D9) yes. But we are making it official that Cruro does trade Hash so create a ticket on #HusbandOutWorls to synch up.
 
+**D5, settled: Wozeefish** (2026-12-06, word for word, his comment on GitHub issue #178)
+> Make it permanent to replace "Catfish" with "Wozeefish" as it alludes to Wozen as it shares some behavior and some of the long nose look as wlel.
+
+**Applied** (GitHub issue #178)
+- `Legacy/Behind The Scenes/World Lore/Kingdoms.md` › Freeish › Food/Drink › Grilled Fihi With Rakuja Sauce: "Catfish prepped to reduce its strong taste…" now reads "Wozeefish prepped to reduce its strong taste…". This is the one place in this file where a word of the original notes was replaced instead of a line added: Deovandski asked for it to be permanent.
+- `Legacy/Behind The Scenes/World Lore/Fauna.md` › Fihi › Isekai History, one new line: "Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long nose look."
+- The Fihi's Website Description still says its meat is "akin to catfish": that is a comparison, not a name, so it stays.
+- The abridged copies (`content/bts/World Lore/Kingdoms.md`, `Fauna.md`) follow, with notes in `content/bts/qa`.
+
 **What happens with each**
 
 | # | Decision | Where it goes |
@@ -593,7 +602,7 @@ The game's CLAUDE.md says: "New fish get flavour tied to canon places, not new c
 | D2 | The game's gel follows the World Lore: Fake Skin, its price and how it is made | The game's issue #268 |
 | D3 | The World Lore stands; "nothing there, just danger" is how Sinoi sees Aldemeri | Nothing to change |
 | D4 | Younger Sanbi and the Dock Sanbi ("Rock Sanbi" is another way people say Dock Sanbi; see Q9) by the Sanbi Kingdom's shore, adult Sanbi in the ocean, Hash at night. An adult Sanbi's size is with Q7 | The game's issue #268; GitHub issue #177 |
-| D5 | "Catfish" in Freeish's Grilled Fihi with Rakuja Sauce is a leftover; Deovandski fixes it himself | GitHub issue #178 |
+| D5 | "Catfish" in Freeish's Grilled Fihi with Rakuja Sauce was a leftover. It is replaced by "Wozeefish", for good (see "D5, settled" above) | Applied (GitHub issue #178) |
 | D6 | Placeholder art. A few more loan shark sprites, not tied to anyone | The game's issue #268 |
 | D7 | The game's price regions follow the World Lore's Economical Regions | The game's issue #268 |
 | D8 | White Roundies also visit Endlessfog and Triangle in the game | The game's issue #268 |
