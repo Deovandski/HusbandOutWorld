@@ -32,12 +32,13 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M3 | The "pop 22,000" label | Left out |
 | M4 | Tolerideme's population | 70,000 |
 | M5 | Three circles on no road, and the Sanbi to Tastyleaf lane | Applied; the campaign's ticket |
-| M6 | Five more roads to count | Three agree with the table; two wait on his count (pictures on #173) |
+| M6 | Five more roads to count | Applied: the map's counts stand; the campaign's ticket |
 | M7 | Two spellings on the map | Applied |
 | M8 | Courtesan House | Applied |
 | M9 | Names that differ between the map and the World Lore | Applied: the World Lore's names |
 | M10 | Ten places on the map with no World Lore | Applied |
-| M11 | Sunpathing | Applied |
+| M11 | Sunpathing | Applied: seven way stations |
+| M12 | Wingarest's embassy | Applied |
 
 ---
 
@@ -288,7 +289,17 @@ The road circles of the Vraki West March travel map are the official road tracki
 > Numbered pictures on #173 (Recommended)
 
 **Answer**
-- Each road is posted on GitHub pull request #173 numbered circle by circle, with the AI's count next to the table's. Counted cleanly, three of them agree with the table after all (Gandew to Sundeath 19, Sundeath to Sweetlake 8, Freeish to Triangle 15 with the grey circle), and two do not: Sanbi to Endlessfog (12 on the map, 13 in the table) and Sanbi to Triangle (18 on the map, 17 in the table). He rules on those two. Until then the data file keeps the table's count for them.
+- Each road is posted on GitHub pull request #173 numbered circle by circle, with the AI's count next to the table's. Counted cleanly, three of them agree with the table after all (Gandew to Sundeath 19, Sundeath to Sweetlake 8, Freeish to Triangle 15 with the grey circle), and two do not: Sanbi to Endlessfog (12 on the map, 13 in the table) and Sanbi to Triangle (18 on the map, 17 in the table). He rules on those two.
+
+**Asked, with each lane numbered:** Sanbi to Endlessfog: I count 12 circles, the table says 13. Sanbi to Triangle: I count 18, the table says 17.
+
+**Deovandski's answer** (2026-12-06, word for word)
+> 1) You're correct.
+> 2) You're correct.
+
+**Answer**
+- Sanbi to Endlessfog is 12 circles. Sanbi to Triangle is 18 circles.
+- The campaign's table follows the map: Deovandski/Vraki-West-March-Campaign-D-D#47.
 
 ---
 
@@ -374,4 +385,34 @@ The GIMP file has a "Sunpathing" group: seven small towers along the desert road
 
 **Applied**
 - `Land.md` › Sunpathing (a new entry): "The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers." and his line ("one by ne" reads "one by one", "in truly" reads "is truly").
-- The six towers that have a marker in the GIMP file are on the map as Sunpathing Tower. The map's art shows a seventh tower, by Sundeath, with no marker; whether it is a way station too is still a question for him.
+- The six towers that have a marker in the GIMP file are on the map as Sunpathing Tower. The map's art shows a seventh tower, by Sundeath, with no marker.
+
+**Asked:** A seventh Sunpathing tower stands by Sundeath on the map's art with no marker in the GIMP file. Is it a way station too?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> 3) Show me.
+
+**Asked, with a picture of the tower ringed:** Is it a Sunpathing way station too?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Yes, the seventh way station (Recommended)
+
+**Answer**
+- Seven way stations, as the World Lore line says. The seventh is on the map as a Sunpathing Tower too, placed at the tower just above Sundeath.
+
+---
+
+## M12. Wingarest's embassy
+
+**Asked:** Wingarest's embassy layer is named "Red Winga Embassy copy". Is it the Wingarest Embassy?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> 4) Yes. Forway Embassy
+
+**Asked:** What name should the map show for it? (The other cities' embassies show as Sanbi Embassy, Flatland Embassy, Blood Embassy and so on.)
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Wingarest Embassy (Recommended)
+
+**Answer**
+- The map shows Wingarest Embassy. It is Forway's embassy in Wingarest.

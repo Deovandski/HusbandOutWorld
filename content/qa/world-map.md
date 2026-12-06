@@ -40,9 +40,6 @@ Every question that stood here was put to the author, and his answers are saved 
 
 ## Still open
 
-They are also in the data file, under `"questions"`.
+1. Places to sleep (#176): he names them after the page is live.
 
-1. Two roads wait on his count, from the numbered pictures on pull request #173: Sanbi to Endlessfog (12 by the map, 13 in the table) and Sanbi to Triangle (18 by the map, 17 in the table). Three more are there for a look only, since they match the table as clean chains: Gandew to Sundeath (19), Sundeath to Sweetlake (8), and Freeish to Triangle (15, with the grey circle he ruled in).
-2. Wingarest's embassy layer in the GIMP file is named "Red Winga Embassy copy". Is it the Wingarest Embassy?
-3. Six Sunpathing towers have a marker in the GIMP file. The map's art shows a seventh tower, by Sundeath, with no marker: is it a way station too?
-4. Places to sleep (#176): he names them after the page is live.
+The road counts are settled (World Lore Q&A › World Map, M5 and M6): Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12, Sanbi to Triangle 18, and every other road as in the West March table. Sunpathing has seven way stations (M11), and Wingarest's embassy is the Wingarest Embassy (M12).
