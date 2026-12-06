@@ -276,7 +276,7 @@ The road circles of the Vraki West March travel map are the official road tracki
 - The two white circles count. The Sanbi to Tastyleaf lane is 25 circles: 2 green, 4 grey, 6 white, then 13 grey up the coast.
 - The grey circle is there with the banner hidden, so it counts, on the Freeish to Triangle lane.
 - The AI had first reported that all 35 roads matched the table's counts. That was wrong: 29 match as clean chains of circles, and for six the matching had bent the chain to reach the table's number. See M6 for the other five.
-- The campaign's table follows the map: Deovandski/Vraki-West-March-Campaign-D-D#45.
+- The campaign's table follows the map: Deovandski/Vraki-West-March-Campaign-D-D#47.
 
 ---
 
