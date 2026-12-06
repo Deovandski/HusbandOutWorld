@@ -1,0 +1,141 @@
+/* Layer map (reusable component): a picture with layers, points, a dialog, zoom and an X/Y picker.
+   Markup: layer_map_html() in tools/world_map.py. Script: site/js/layer-map.js.
+   Theme it with these custom properties (each has a fallback):
+     --layer-map-card, --layer-map-line, --layer-map-ink, --layer-map-muted, --layer-map-accent, --layer-map-warn */
+.layer-map { --_card: var(--layer-map-card, #fff); --_line: var(--layer-map-line, #cfd4dc); --_ink: var(--layer-map-ink, #1c2330);
+  --_muted: var(--layer-map-muted, #5b6472); --_accent: var(--layer-map-accent, #b0762c); --_warn: var(--layer-map-warn, #8a5a00); color: var(--_ink); }
+.layer-map *, .layer-map *::before { box-sizing: border-box; }
+.layer-map [hidden] { display: none !important; }
+
+.layer-map__bar { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: flex-end; justify-content: space-between; margin: 0 0 .5rem; }
+.layer-map__layers { border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+.layer-map__layers legend { padding: 0; margin: 0 0 .3rem; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--_muted); }
+.layer-map__tools { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
+.layer-map__switch { display: inline-flex; align-items: center; gap: .4rem; min-height: 2.5rem; padding: .3rem .7rem; border: 1px solid var(--_line);
+  border-radius: 999px; background: var(--_card); font-size: .9rem; cursor: pointer; }
+.layer-map__switch input { accent-color: var(--_accent); width: 1.05rem; height: 1.05rem; margin: 0; }
+.layer-map__switch:has(input:checked) { border-color: var(--_accent); }
+.layer-map__switch:has(input:focus-visible) { outline: 2px solid var(--_accent); outline-offset: 2px; }
+.layer-map__switch--tool { border-style: dashed; }
+.layer-map__zoom { display: inline-flex; align-items: center; gap: .25rem; }
+.layer-map__zoom button, .layer-map__copy { min-width: 2.5rem; min-height: 2.5rem; padding: .3rem .7rem; border: 1px solid var(--_line); border-radius: .5rem;
+  background: var(--_card); color: inherit; font: inherit; cursor: pointer; }
+.layer-map__zoom button:hover, .layer-map__copy:hover { border-color: var(--_accent); }
+.layer-map__zoom-now { min-width: 3.2rem; text-align: center; font-variant-numeric: tabular-nums; font-size: .85rem; color: var(--_muted); }
+.layer-map:not(.is-ready) .layer-map__tools, .layer-map:not(.is-ready) .layer-map__help { display: none; }
+
+.layer-map__note, .layer-map__picked { margin: 0 0 .5rem; padding: .5rem .75rem; border: 1px solid var(--_line); border-left: 4px solid var(--_accent);
+  border-radius: .4rem; background: var(--_card); font-size: .9rem; }
+.layer-map__picked-line { display: inline-block; margin: .15rem 0; font-size: .85rem; overflow-wrap: anywhere; }
+.layer-map__help, .layer-map__caption, .layer-map__scale { margin: .4rem 0 0; font-size: .85rem; color: var(--_muted); }
+
+/* the map: a frame that scrolls, and a picture as wide as the zoom says */
+.layer-map__scroll { overflow: auto; max-height: min(78vh, 60rem); border: 1px solid var(--_line); border-radius: .6rem; background: #1b2a3a;
+  direction: ltr; overscroll-behavior: contain; cursor: grab; }
+.layer-map__scroll.is-dragging { cursor: grabbing; user-select: none; }
+.layer-map__scroll:focus-visible { outline: 2px solid var(--_accent); outline-offset: 2px; }
+.layer-map__inner { position: relative; width: 100%; }
+.layer-map:not(.is-ready) .layer-map__inner { min-width: 60rem; }
+.layer-map__img, .layer-map__svg, .layer-map__pins { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.layer-map__img[data-layer] { z-index: 2; }   /* a picture layer (banners and names) sits over the shapes, under the points */
+.layer-map__svg { z-index: 1; }
+.layer-map__pins { z-index: 3; }
+.layer-map__cross { z-index: 4; }
+.layer-map__img { max-width: none; user-select: none; -webkit-user-drag: none; pointer-events: none; }
+.layer-map__pins { pointer-events: none; }
+.layer-map__svg { overflow: visible; }
+
+/* layers: hide-<id> on the map hides everything in that layer (list every layer id your map uses in its own markup) */
+.layer-map.hide-roads [data-layer="roads"], .layer-map.hide-names [data-layer="names"], .layer-map.hide-places [data-layer="places"],
+.layer-map.hide-water [data-layer="water"], .layer-map.hide-economy [data-layer="economy"], .layer-map.hide-measures [data-layer="measures"],
+.layer-map.hide-unnamed [data-layer="unnamed"], .layer-map.hide-water [data-needs="water"] { display: none; }
+
+.layer-map__circle { stroke: #111; stroke-width: 4; opacity: .9; cursor: pointer; }
+.layer-map__circle:hover, .layer-map__circle.is-selected { stroke: #fff; stroke-width: 7; opacity: 1; }
+.layer-map__circle.is-on-route { stroke: #fff; stroke-width: 7; opacity: 1; }
+
+.layer-map__shape { fill: var(--region); fill-opacity: .42; stroke: #fff; stroke-opacity: .85; stroke-width: 1.4; vector-effect: non-scaling-stroke; cursor: pointer; }
+.layer-map.is-bands .layer-map__shape { fill: var(--band, var(--region)); fill-opacity: .6; }
+.layer-map__shape:hover { fill-opacity: .6; }
+.layer-map__shape.is-selected { fill-opacity: .72; stroke: #111; stroke-width: 2.5; }
+.layer-map__badge { cursor: pointer; }
+.layer-map__badge rect { fill: #101827; fill-opacity: .88; stroke: #fff; stroke-width: 3; }
+.layer-map__badge text { fill: #fff; font: 700 38px/1 system-ui, sans-serif; }
+.layer-map__badge.is-selected rect { fill: var(--layer-map-accent, #b0762c); }
+.layer-map__eco { fill: var(--region); fill-opacity: .22; stroke: var(--region); stroke-width: 10; stroke-linejoin: round; cursor: pointer; }
+.layer-map__eco:hover, .layer-map__eco.is-selected { fill-opacity: .4; }
+.layer-map__km, .layer-map__height { font: 700 34px/1 system-ui, sans-serif; paint-order: stroke; stroke: #fff; stroke-width: 8px; stroke-linejoin: round; fill: #111; pointer-events: none; }
+.layer-map__height { fill: #0b6b75; font-size: 30px; }
+
+/* points: real buttons, a fixed size on screen whatever the zoom */
+.layer-map__pin { position: absolute; width: .9rem; height: .9rem; margin: -.45rem 0 0 -.45rem; padding: 0; border: 2px solid #fff; border-radius: 50%;
+  background: #c62828; box-shadow: 0 0 0 1px #111, 0 1px 3px rgba(0, 0, 0, .6); cursor: pointer; pointer-events: auto; font: inherit; }
+.layer-map__pin::after { content: ""; position: absolute; inset: -.6rem; }   /* a bigger target to press */
+.layer-map__pin--city { width: 1rem; height: 1rem; margin: -.5rem 0 0 -.5rem; background: #111; border-color: #ffd54a; }
+.layer-map__pin--village { width: .6rem; height: .6rem; margin: -.3rem 0 0 -.3rem; border-width: 1.5px; background: #c62828; }
+.layer-map__pin--poi { width: .8rem; height: .8rem; margin: -.4rem 0 0 -.4rem; border-radius: 2px; transform: rotate(45deg); background: #00838f; }
+.layer-map__pin--unnamed { width: .45rem; height: .45rem; margin: -.225rem 0 0 -.225rem; border-width: 1px; background: #9aa3ad; cursor: default; pointer-events: none; }
+.layer-map__pin--unnamed::after { content: none; }
+.layer-map__pin:hover, .layer-map__pin:focus-visible, .layer-map__pin.is-selected { z-index: 3; outline: 3px solid #fff; outline-offset: 1px; }
+.layer-map__pin-name { position: absolute; left: 50%; top: 100%; transform: translate(-50%, .2rem); padding: .05rem .35rem; border-radius: .3rem; white-space: nowrap;
+  background: rgba(16, 24, 39, .88); color: #fff; font-size: .75rem; line-height: 1.3; pointer-events: none; display: none; }
+.layer-map__pin--poi .layer-map__pin-name { transform: rotate(-45deg) translate(-20%, 1.1rem); }
+.layer-map__pin:hover .layer-map__pin-name, .layer-map__pin:focus-visible .layer-map__pin-name, .layer-map__pin.is-selected .layer-map__pin-name,
+.layer-map.is-close .layer-map__pin-name, .layer-map.hide-names .layer-map__pin--city .layer-map__pin-name { display: block; }
+.layer-map.is-picking .layer-map__inner { cursor: crosshair; }
+.layer-map.is-picking .layer-map__pin, .layer-map.is-picking .layer-map__svg { pointer-events: none; }
+.layer-map__cross { position: absolute; width: 1.5rem; height: 1.5rem; margin: -.75rem 0 0 -.75rem; border: 2px solid #fff; border-radius: 50%;
+  box-shadow: 0 0 0 2px #d00000; pointer-events: none; }
+
+/* the dialog */
+.layer-map__dialog { width: min(32rem, calc(100vw - 2rem)); max-height: min(80vh, 40rem); padding: 1.1rem 1.2rem 1.2rem; border: 1px solid var(--_line);
+  border-radius: .8rem; background: var(--_card); color: var(--_ink); box-shadow: 0 12px 40px rgba(0, 0, 0, .35); }
+.layer-map__dialog::backdrop { background: rgba(0, 0, 0, .45); }
+.layer-map__dialog form { float: right; margin: -.4rem -.5rem 0 .5rem; }
+[dir="rtl"] .layer-map__dialog form { float: left; margin: -.4rem .5rem 0 -.5rem; }
+.layer-map__close { width: 2.5rem; height: 2.5rem; border: 0; border-radius: 50%; background: transparent; color: inherit; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.layer-map__close:hover { background: color-mix(in srgb, var(--_ink) 10%, transparent); }
+.layer-map__dialog-body h3, .layer-map__panel h3 { margin: 0 0 .15rem; font-size: 1.25rem; }
+.layer-map__dialog-body h4, .layer-map__panel h4 { margin: .9rem 0 .3rem; font-size: .95rem; }
+.layer-map__kind { margin: 0 0 .7rem; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--_muted); }
+.layer-map__facts { margin: 0; display: grid; gap: .4rem; }
+.layer-map__facts div { display: grid; grid-template-columns: 8.5rem 1fr; gap: .5rem; }
+.layer-map__facts dt { font-size: .85rem; color: var(--_muted); }
+.layer-map__facts dd { margin: 0; }
+.layer-map__pills { display: flex; flex-wrap: wrap; gap: .3rem; margin: 0 0 .7rem; padding: 0; list-style: none; }
+.layer-map__pills li { padding: .1rem .55rem; border: 1px solid var(--_line); border-radius: 999px; font-size: .8rem; }
+.layer-map__code { font-variant-numeric: tabular-nums; color: var(--_accent); }
+.layer-map__inside, .layer-map__routes { margin: 0; padding-inline-start: 1.1rem; }
+.layer-map__inside li, .layer-map__routes li { margin: .15rem 0; }
+.layer-map__num { display: inline-block; min-width: 2rem; color: var(--_muted); font-variant-numeric: tabular-nums; }
+.layer-map__tag { padding: 0 .4rem; border: 1px solid var(--_warn); border-radius: 999px; color: var(--_warn); font-size: .7rem; white-space: nowrap; }
+.layer-map__look, .layer-map__none { color: var(--_muted); }
+.layer-map__warn { margin: .9rem 0 .4rem; padding: .45rem .7rem; border: 1px solid var(--_warn); border-radius: .4rem; color: var(--_warn); font-size: .85rem; }
+.layer-map__warn--soft { border-style: dashed; }
+.layer-map__more { font-weight: 700; }
+
+/* every point again, as lists */
+.layer-map__all { margin: 1.5rem 0 .5rem; font-size: 1.1rem; }
+.layer-map__lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .5rem; align-items: start; }
+.layer-map__list { border: 1px solid var(--_line); border-radius: .5rem; background: var(--_card); }
+.layer-map__list summary { padding: .6rem .8rem; font-weight: 700; cursor: pointer; }
+.layer-map__count { font-weight: 400; color: var(--_muted); }
+.layer-map__list ul { margin: 0; padding: 0 .4rem .5rem; list-style: none; max-height: 18rem; overflow: auto; }
+.layer-map__row { width: 100%; min-height: 2.25rem; padding: .25rem .5rem; border: 0; border-radius: .35rem; background: transparent; color: inherit; font: inherit; text-align: start; cursor: pointer; }
+.layer-map__row:hover, .layer-map__row:focus-visible { background: color-mix(in srgb, var(--_accent) 18%, transparent); }
+.layer-map__key { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: .5rem 0 0; padding: 0; list-style: none; font-size: .85rem; }
+.layer-map__swatch { display: inline-block; width: .85rem; height: .85rem; margin-inline-end: .35rem; border: 1px solid #111; border-radius: 2px; background: var(--band, var(--region)); vertical-align: -.1rem; }
+
+/* with the script, panels only show in the dialog; without it, they are plain cards */
+.layer-map.is-ready .layer-map__panels { display: none; }
+.layer-map:not(.is-ready) .layer-map__all, .layer-map:not(.is-ready) .layer-map__lists, .layer-map:not(.is-ready) .layer-map__bar { display: none; }
+.layer-map__panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: .6rem; margin-top: 1rem; }
+.layer-map__panel { padding: .8rem .9rem; border: 1px solid var(--_line); border-radius: .5rem; background: var(--_card); }
+.layer-map__panel [data-fill]:empty { display: none; }
+
+@media (max-width: 640px) {
+  .layer-map__switch { min-height: 2.25rem; padding: .2rem .6rem; font-size: .82rem; }
+  .layer-map__facts div { grid-template-columns: 1fr; gap: 0; }
+  .layer-map__scroll { max-height: 70vh; }
+}
+@media (prefers-reduced-motion: reduce) { .layer-map * { scroll-behavior: auto !important; transition: none !important; } }

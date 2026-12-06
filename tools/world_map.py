@@ -1,0 +1,443 @@
+"""The World Map page (/lore/map/, issues #171 and #176) and its reusable layer map component.
+
+Everything on the map comes from one file, content/world-map.json (its "_about" explains every field), plus the water
+regions it names (content/water-regions.json). That file replaced the GIMP file as where locations are tracked, and the
+build also publishes both as /data/world-map.json and /data/water-regions.json for Sinoi the Fisherman and the Vraki
+West March campaign to read.
+
+The page shows the Legacy world map in layers the reader switches on and off: road circles (drawn from their X/Y, on by
+default), the kingdom banners and city names, every place, the water regions, the economic regions, the distance and
+height labels. Pressing a point opens a dialog with what the map file knows and a link to its World Lore entry. Every
+point is public; when the entry it links to is only in Behind The Scenes, the dialog says so first.
+
+Pictures: the two Legacy maps are never changed. The page stacks the map without names, then (as one more layer) only the
+pixels where the map with names differs from it: the banners and names, cut out by the build, nothing drawn by the AI.
+
+Called from tools/build.py: world_map.build(builder, build_module).
+
+Reusable component: layer_map_html() (script site/js/layer-map.js, styles site/css/layer-map.css). Usage:
+
+    layer_map_html(uid='world-map', size=(4000, 2000), title='World Map',
+                   images=[{'src': '/media/map.webp', 'alt': 'The map'},                      # the picture underneath
+                           {'src': '/media/names.webp', 'alt': '', 'layer': 'names'}],        # a picture that is a layer
+                   layers=[{'id': 'names', 'title': 'Names', 'on': True}, ...],              # the switches, in order
+                   svg='<g data-layer="roads">…</g>',      # shapes in the map's own pixels; data-open="<panel id>" opens a panel
+                   pins=[{'id': 'sanbi', 'x': 2403, 'y': 1013, 'label': 'Sanbi', 'cls': 'city', 'layer': 'places'}],
+                   panels={'sanbi': '<h3>Sanbi</h3>…'},    # what the dialog shows for each id
+                   lists=[('Cities', [('sanbi', 'Sanbi')])],   # every point again as buttons, for keyboards and phones
+                   words={...},                            # the interface words (WORDS below has them all)
+                   extra_tools='', note='', after='')      # more markup: beside the zoom buttons, above the map, under it
+
+Options live in the markup: data-layer on anything that belongs to a layer, data-open on anything that opens a panel,
+data-x / data-y so the map can scroll to it. It works several times on one page, needs no page-specific code, shows every
+panel as plain cards without JavaScript, and never animates under prefers-reduced-motion.
+"""
+import hashlib, html, json, os, re, shutil
+from urllib.parse import quote
+
+from PIL import Image, ImageChops, ImageFilter
+
+Image.MAX_IMAGE_PIXELS = None
+VERSION = 'wm1'  # bump to re-make the pictures
+
+WORDS = {
+    'layers': 'Layers', 'zoom_in': 'Zoom in', 'zoom_out': 'Zoom out', 'fit': 'Whole map', 'close': 'Close',
+    'picker': 'X/Y picker', 'picker_help': 'Press the map to read a spot\'s X and Y, ready to paste into content/world-map.json.',
+    'picker_copy': 'Copy', 'picker_copied': 'Copied', 'map_help': 'Scroll or drag to move around. Press a point for what is known about it.',
+    'all_points': 'Everything on the map', 'show_on_map': 'Show on the map',
+}
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+KIND = {'city': 'City', 'village': 'Village', 'poi': 'Point of interest', 'landmark': 'Landmark'}
+
+
+def layer_map_html(uid, size, title, images, layers, svg='', pins=(), panels=None, lists=(), words=None, extra_tools='', note='', after=''):
+    """A picture with layers the reader switches on and off, points that open a dialog, zoom, and an X/Y picker.
+    See the top of this file for the options."""
+    w, h = size
+    words = dict(WORDS, **(words or {}))
+    panels = panels or {}
+    switches = ''.join(
+        f'<label class="layer-map__switch"><input type="checkbox" data-layer-switch="{esc(l["id"])}"{" checked" if l.get("on") else ""}>'
+        f'<span>{esc(l["title"])}</span></label>' for l in layers)
+    off = ' '.join(f'hide-{l["id"]}' for l in layers if not l.get('on'))
+    imgs = ''.join(
+        f'<img class="layer-map__img" src="{i["src"]}"' + (f' srcset="{i["srcset"]}" sizes="{i.get("sizes", "100vw")}"' if i.get('srcset') else '')
+        + f' alt="{esc(i.get("alt", ""))}" width="{w}" height="{h}" decoding="async"' + (f' data-layer="{esc(i["layer"])}"' if i.get('layer') else '')
+        + ' data-no-zoom>' for i in images)
+    pin_html = ''.join(
+        f'<button type="button" class="layer-map__pin layer-map__pin--{esc(p.get("cls", "point"))}" data-layer="{esc(p.get("layer", ""))}" '
+        f'data-open="{esc(p["id"])}" data-x="{p["x"]}" data-y="{p["y"]}" style="left:{p["x"] / w * 100:.3f}%;top:{p["y"] / h * 100:.3f}%"'
+        + (f' aria-label="{esc(p["label"])}"' if p.get('label') else ' tabindex="-1" aria-hidden="true"')
+        + '>' + (f'<span class="layer-map__pin-name">{esc(p["label"])}</span>' if p.get('label') and p.get('show_label', True) else '') + '</button>'
+        for p in pins)
+    panel_html = ''.join(f'<article class="layer-map__panel" id="{esc(uid)}-{esc(k)}" data-panel="{esc(k)}">{v}</article>' for k, v in panels.items())
+    list_html = ''
+    for heading, rows in lists:
+        btns = ''.join(f'<li><button type="button" class="layer-map__row" data-open="{esc(i)}" data-goto>{esc(t)}</button></li>' for i, t in rows)
+        list_html += f'<details class="layer-map__list"><summary>{esc(heading)} <span class="layer-map__count">{len(rows)}</span></summary><ul>{btns}</ul></details>'
+    return (
+        f'<div class="layer-map {off}" id="{esc(uid)}" data-layer-map data-w="{w}" data-h="{h}">'
+        f'{note}'
+        f'<div class="layer-map__bar"><fieldset class="layer-map__layers"><legend>{esc(words["layers"])}</legend>{switches}</fieldset>'
+        f'<div class="layer-map__tools">{extra_tools}'
+        f'<label class="layer-map__switch layer-map__switch--tool"><input type="checkbox" data-picker><span>{esc(words["picker"])}</span></label>'
+        f'<span class="layer-map__zoom" role="group" aria-label="Zoom">'
+        f'<button type="button" data-zoom="out" aria-label="{esc(words["zoom_out"])}">−</button>'
+        f'<output class="layer-map__zoom-now" aria-live="polite">100%</output>'
+        f'<button type="button" data-zoom="in" aria-label="{esc(words["zoom_in"])}">+</button>'
+        f'<button type="button" data-zoom="fit">{esc(words["fit"])}</button></span></div></div>'
+        f'<p class="layer-map__picked" hidden><span>{esc(words["picker_help"])}</span> <code class="layer-map__picked-line" translate="no"></code> '
+        f'<button type="button" class="layer-map__copy" data-copied="{esc(words["picker_copied"])}" hidden>{esc(words["picker_copy"])}</button></p>'
+        f'<div class="layer-map__scroll" tabindex="0" role="group" aria-label="{esc(title)}"><div class="layer-map__inner" style="aspect-ratio:{w}/{h}">'
+        f'{imgs}<svg class="layer-map__svg" viewBox="0 0 {w} {h}" aria-hidden="true" focusable="false">{svg}</svg>'
+        f'<div class="layer-map__pins">{pin_html}</div><span class="layer-map__cross" hidden></span></div></div>'
+        f'<p class="layer-map__help">{esc(words["map_help"])}</p>{after}'
+        f'<dialog class="layer-map__dialog" aria-label="{esc(title)}"><form method="dialog"><button class="layer-map__close" aria-label="{esc(words["close"])}">×</button></form>'
+        f'<div class="layer-map__dialog-body"></div></dialog>'
+        f'<h2 class="layer-map__all">{esc(words["all_points"])}</h2><div class="layer-map__lists">{list_html}</div>'
+        f'<div class="layer-map__panels">{panel_html}</div></div>')
+
+
+# --------------------------------------------------------------------------- pictures
+
+def _pictures(b, m, data):
+    """Web copies of the two Legacy maps: the map without names, and only the banners and names of the map with them
+    (the pixels where the two differ, on a see-through picture). Cached by the sources' sizes."""
+    plain, names = (os.path.join(m.ROOT, data['pictures'][k]) for k in ('plain', 'names'))
+    if not (os.path.exists(plain) and os.path.exists(names)):
+        return None
+    key = hashlib.sha1(f'{VERSION}:{os.path.getsize(plain)}:{os.path.getsize(names)}'.encode()).hexdigest()[:12]
+    out = {'plain': f'/media/world-map-{key}.webp', 'plain_s': f'/media/world-map-{key}-s.webp', 'names': f'/media/world-map-{key}-names.webp'}
+    todo = [u for u in out.values() if not os.path.exists(os.path.join(b.media.cache, os.path.basename(u)))]
+    if todo:
+        a = Image.open(names).convert('RGB')
+        p = Image.open(plain).convert('RGB')
+        if a.size != p.size:
+            a = a.resize(p.size, Image.LANCZOS)
+        r, g, bl = ImageChops.difference(a, p).split()
+        mask = ImageChops.lighter(ImageChops.lighter(r, g), bl).point(lambda v: 255 if v > 14 else 0)
+        mask = mask.filter(ImageFilter.MedianFilter(3)).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(0.6))
+        over = a.convert('RGBA')
+        over.putalpha(mask)
+        c = lambda u: os.path.join(b.media.cache, os.path.basename(u))
+        p.save(c(out['plain']), 'WEBP', quality=84, method=4)
+        s = p.copy(); s.thumbnail((1200, 1200), Image.LANCZOS); s.save(c(out['plain_s']), 'WEBP', quality=82, method=4)
+        over.save(c(out['names']), 'WEBP', quality=88, method=4)
+    for u in out.values():
+        shutil.copyfile(os.path.join(b.media.cache, os.path.basename(u)), os.path.join(b.out, 'media', os.path.basename(u)))
+    out['w'], out['h'] = Image.open(plain).size
+    return out
+
+
+# --------------------------------------------------------------------------- lore links
+
+class Lore:
+    """Finds the World Lore entry a place on the map points at, and whether that entry is only in Behind The Scenes."""
+    ORDER = {'city': ('Cities', 'Kingdoms', 'Lands', 'Villages'), 'village': ('Villages', 'Lands', 'Cities'),
+             'poi': ('Lands', 'Cities', 'Villages')}
+
+    def __init__(self, b, m):
+        self.m = m
+        self.pages = {p.url: p for p in b.pages if p.url.startswith('/lore/')}
+        self.items = {}
+        for p in self.pages.values():
+            for s in p.search:
+                if not s.get('sub'):
+                    self.items.setdefault(m.norm(s['t']), []).append(s)
+        self._sections = {}
+        self.differ = []   # (city, number, the map's name, the World Lore's name)
+
+    def entry(self, name, kind):
+        found = self.items.get(self.m.norm(name), [])
+        order = self.ORDER.get(kind, ())
+        found = sorted((s for s in found if s['s'] in order), key=lambda s: order.index(s['s']))
+        if not found:
+            return None
+        s = found[0]
+        return {'url': s['u'], 'label': f'{s["s"]} › {s["t"]}', 'bts': bool(s.get('b'))}
+
+    def by_url(self, url, name=''):
+        """A link the map file names itself ("lore"): the entry's label, and public only when the page's public text names it."""
+        page_url, _, anchor = url.partition('#')
+        p = self.pages.get(page_url)
+        if not p:
+            return None
+        for s in p.search:
+            if s['u'] == url:
+                return {'url': url, 'label': f'{s["s"]} › {s["t"]}', 'bts': bool(s.get('b'))}
+        parent = next((s for s in p.search if s['u'] == page_url + '#' + anchor.split('--')[0]), None)
+        public = bool(name) and self.m.norm(name) in self.m.norm(p.md_public)
+        return {'url': url, 'label': f'{parent["s"]} › {parent["t"]}' if parent else p.title, 'bts': not public}
+
+    def _chunks(self, url):
+        """[(anchor, text)] for an entry: its own text, then each sub-heading's."""
+        if url not in self._sections:
+            page_url, _, anchor = url.partition('#')
+            p = self.pages.get(page_url)
+            chunks = []
+            if p:
+                sec = re.search(rf'<section class="entry[^"]*" id="{re.escape(anchor)}">(.*?)</section>', p.html, re.S)
+                if sec:
+                    parts = re.split(r'<h[3-6][^>]*\bid="([^"]+)"[^>]*>', sec.group(1))
+                    chunks.append((anchor, parts[0]))
+                    chunks += [(parts[i], parts[i + 1]) for i in range(1, len(parts) - 1, 2)]
+            self._sections[url] = (p, [(a, self.m.norm(re.sub(r'<[^>]+>', ' ', t)), re.sub(r'<[^>]+>', ' ', t)) for a, t in chunks])
+        return self._sections[url]
+
+    def inside(self, name, city_entry, city_name, number=None):
+        """A landmark: the part of its city's entry that names it. When the map and the World Lore spell it differently,
+        the number on the city map ("#4") finds it, and the difference is kept in self.differ for the author."""
+        if not city_entry:
+            return None
+        p, chunks = self._chunks(city_entry['url'])
+        short = re.sub(rf'^(the\s+)?{re.escape(city_name)}\s+', '', name, flags=re.I)
+        names = {name, short, re.sub(r'^the\s+', '', name, flags=re.I)}
+        keys = [k for k in (self.m.norm(n) for n in names) if len(k) > 4]
+        base = city_entry['url'].split('#')[0]
+        for anchor, text, _ in chunks[1:] + chunks[:1]:
+            if any(k in text for k in keys):
+                public = p is not None and any(k in self.m.norm(p.md_public) for k in keys)
+                return {'url': base + '#' + anchor, 'bts': not public}
+        if number:
+            for anchor, _, raw in chunks[1:] + chunks[:1]:
+                for mt in re.finditer(rf'([^.:;()\n]{{3,60}}?)\s*\(#\s*{re.escape(number)}\)', raw):
+                    theirs = mt.group(1).strip()
+                    if self.m.name_score(theirs, short) >= 0.5 or set(self.m.norm(x) for x in theirs.split() if len(x) > 3) & set(self.m.norm(x) for x in short.split() if len(x) > 3):
+                        self.differ.append((city_name, number, name, theirs))
+                        return {'url': base + '#' + anchor, 'bts': not (p is not None and self.m.norm(theirs) in self.m.norm(p.md_public))}
+        return None
+
+
+# --------------------------------------------------------------------------- the page
+
+def _more(link, words_more, words_bts):
+    """The link to a point's World Lore entry, with the warning when the entry is only in Behind The Scenes."""
+    if not link:
+        return ''
+    if link['bts']:
+        page, _, anchor = link['url'].partition('#')
+        return (f'<p class="layer-map__warn">{esc(words_bts)}</p>'
+                f'<p><a class="layer-map__more" href="{page}?mode=bts#{anchor}">{esc(words_more)}: {esc(link.get("label", ""))}</a></p>')
+    return f'<p><a class="layer-map__more" href="{link["url"]}">{esc(words_more)}: {esc(link.get("label", ""))}</a></p>'
+
+
+def build(b, m):
+    path = os.path.join(m.CONTENT, 'world-map.json')
+    if not os.path.exists(path):
+        return None
+    data = json.load(open(path, encoding='utf-8'))
+    water = json.load(open(os.path.join(m.CONTENT, data['water']), encoding='utf-8'))
+    W, H = data['size']
+    pics = _pictures(b, m, data)
+    lore = Lore(b, m)
+    T = {'more': 'Read more', 'bts': 'Heads-up: this place\'s notes are only in Behind The Scenes, the author\'s full notes, with spoilers.',
+         'pop': 'Population', 'xy': 'On the map', 'inside': 'Inside', 'no_notes': 'No notes on the website yet.',
+         'in_city': 'In', 'map_no': 'Number on the city map', 'bts_tag': 'Behind The Scenes'}
+    places = data['places']
+    by_id = {p['id']: p for p in places}
+    landmarks = {}
+    for p in places:
+        if p['kind'] == 'landmark':
+            landmarks.setdefault(p['in'], []).append(p)
+
+    panels, pins, lists = {}, [], []
+    md = [f'# {data["title"]}', '', data['blurb'], '']
+    links = {}
+    for p in places:
+        if p['kind'] != 'landmark':
+            links[p['id']] = lore.by_url(p['lore'], p['name']) if p.get('lore') else lore.entry(p['name'], p['kind'])
+
+    def xy(p):
+        return f'<div><dt>{esc(T["xy"])}</dt><dd translate="no">X {p["x"]}, Y {p["y"]}</dd></div>'
+
+    for kind, heading in (('city', 'Cities'), ('village', 'Villages'), ('poi', 'Points of interest')):
+        rows = []
+        md += [f'## {heading}', '']
+        for p in sorted((p for p in places if p['kind'] == kind), key=lambda p: m.alpha_key(p['name'])):
+            link = links[p['id']]
+            facts = (f'<div><dt>{esc(T["pop"])}</dt><dd>{p["pop"]:,}</dd></div>' if p.get('pop') else '') + xy(p)
+            inside = ''
+            md_line = f'- **{p["name"]}** (X {p["x"]}, Y {p["y"]})' + (f', population {p["pop"]:,}' if p.get('pop') else '')
+            if link:
+                md_line += f'. [{link["label"]}]({link["url"]})' + (' (Behind The Scenes)' if link['bts'] else '')
+            md.append(md_line)
+            marks = sorted(landmarks.get(p['id'], []), key=lambda l: (not l.get('n'), l.get('n', '').zfill(3), m.alpha_key(l['name'])))
+            if marks:
+                lis = ''
+                for l in marks:
+                    hit = lore.by_url(l['lore'], l['name']) if l.get('lore') else lore.inside(l['name'], link, p['name'], l.get('n'))
+                    num = f'<span class="layer-map__num" translate="no">#{esc(l["n"])}</span> ' if l.get('n') else ''
+                    if hit:
+                        page, _, anchor = hit['url'].partition('#')
+                        href = f'{page}?mode=bts#{anchor}' if hit['bts'] else hit['url']
+                        tag = f' <span class="layer-map__tag">{esc(T["bts_tag"])}</span>' if hit['bts'] else ''
+                        lis += f'<li>{num}<a href="{href}">{esc(l["name"])}</a>{tag}</li>'
+                    else:
+                        lis += f'<li>{num}{esc(l["name"])}</li>'
+                    md.append(f'  - {"#" + l["n"] + " " if l.get("n") else ""}{l["name"]} (X {l["x"]}, Y {l["y"]})')
+                inside = f'<h4>{esc(T["inside"])} {esc(p["name"])}</h4><ul class="layer-map__inside">{lis}</ul>'
+            panels[p['id']] = (f'<h3>{esc(p["name"])}</h3><p class="layer-map__kind">{esc(KIND[kind])}</p>'
+                               f'<dl class="layer-map__facts">{facts}</dl>{inside}'
+                               + (_more(link, T['more'], T['bts']) if link else f'<p class="layer-map__none">{esc(T["no_notes"])}</p>'))
+            pins.append({'id': p['id'], 'x': p['x'], 'y': p['y'], 'label': p['name'], 'cls': kind, 'layer': 'places'})
+            rows.append((p['id'], p['name']))
+        md.append('')
+        lists.append((heading, rows))
+    for u in data.get('unnamed', []):
+        pins.append({'id': '', 'x': u['x'], 'y': u['y'], 'cls': 'unnamed', 'layer': 'unnamed'})
+
+    # ---- roads: circles drawn from their X/Y, one panel filled in by the script
+    looks = data['looks']
+    names = {p['id']: p['name'] for p in places}
+    on_routes = {}
+    route_rows, route_li = [], ''
+    md += ['## Roads and sea lanes', '', 'Counted in the circles of the Vraki West March travel map.', '']
+    for i, r in enumerate(data['routes']):
+        rid = f'r{i + 1}'
+        for c in r['ids']:
+            on_routes.setdefault(c, []).append(rid)
+        text = f'{names[r["from"]]} to {names[r["to"]]}: {r["circles"]} circles'
+        route_li += f'<li data-route="{rid}">{esc(text)} <span class="layer-map__look">({esc(r["look"])})</span></li>'
+        md.append(f'- {text} ({r["look"]})')
+        first = next((c for c in data['circles'] if r['ids'] and c['id'] == r['ids'][len(r['ids']) // 2]), None)
+        panels[rid] = (f'<h3>{esc(names[r["from"]])} to {esc(names[r["to"]])}</h3><p class="layer-map__kind">Road or sea lane</p>'
+                       f'<dl class="layer-map__facts"><div><dt>Circles</dt><dd>{r["circles"]}</dd></div>'
+                       f'<div><dt>On the map</dt><dd>{esc(r["look"])}</dd></div></dl>')
+        route_rows.append((rid, f'{names[r["from"]]} to {names[r["to"]]} ({r["circles"]})', first))
+    for i, l in enumerate(data.get('lanes', [])):
+        rid = f'l{i + 1}'
+        for c in l['ids']:
+            on_routes.setdefault(c, []).append(rid)
+        text = (f'Off the map from {names[l["from"]]}, {l["heading"]}: {l["circles"]} circles to the edge' if l.get('from')
+                else f'A lane {l["heading"]}: {l["circles"]} circles')
+        route_li += f'<li data-route="{rid}">{esc(text)}</li>'
+        md.append(f'- {text}')
+    md.append('')
+    circles_svg = ''
+    for c in data['circles']:
+        rs = ' '.join(on_routes.get(c['id'], []))
+        circles_svg += (f'<ellipse class="layer-map__circle" cx="{c["x"]}" cy="{c["y"]}" rx="46" ry="36" fill="{looks[c["look"]]}" '
+                        f'data-open="circle" data-n="{c["id"]}" data-look="{esc(c["look"])}" data-routes="{rs}" data-x="{c["x"]}" data-y="{c["y"]}"/>')
+    panels['circle'] = (
+        '<h3>Road circle <span data-fill="n" translate="no"></span></h3>'
+        '<p class="layer-map__kind">A step of travel on the road tracking map</p>'
+        '<dl class="layer-map__facts"><div><dt>Colour</dt><dd data-fill="look"></dd></div>'
+        f'<div><dt>{esc(T["xy"])}</dt><dd translate="no">X <span data-fill="x"></span>, Y <span data-fill="y"></span></dd></div></dl>'
+        f'<h4>On these roads</h4><ul class="layer-map__routes">{route_li}</ul>'
+        '<p class="layer-map__none" data-no-routes hidden>Not on a road in the route table yet.</p>'
+        f'<p>To travel, count the circles between two places. The rules are the Vraki West March campaign\'s: '
+        f'<a href="{esc(m.CFG["dnd_url"])}">Travel by Circles</a>.</p>')
+
+    # ---- water regions (their own 2400 x 1200 pixels, nested so they line up) and economic regions
+    ww, wh = water['size']
+    bands = {x['n']: x for x in water.get('bands', [])}
+    groups = {g['id']: g for g in water['groups']}
+
+    def d_path(shapes):
+        return ''.join('M' + ' '.join(f'{x},{y}' for x, y in poly) + 'Z' for poly in shapes)
+    water_svg, water_rows = '', []
+    md += ['## Water regions', '']
+    if water.get('status') != 'approved' and water.get('note'):
+        md += [f'*{water["note"]}*', '']
+    for r in sorted(water['regions'], key=lambda r: r['group'] != water['groups'][-1]['id']):
+        band = bands.get(r.get('band'))
+        style = f'--region:{r["color"]}' + (f';--band:{band["color"]}' if band else '')
+        lx, ly = r['label'][0] * W / ww, r['label'][1] * H / wh
+        water_svg += (f'<path class="layer-map__shape" data-open="w-{esc(r["id"])}" data-x="{lx:g}" data-y="{ly:g}" style="{style}" d="{d_path(r["shapes"])}"/>')
+    labels_svg = ''
+    for r in water['regions']:
+        band = bands.get(r.get('band'))
+        pid = f'w-{r["id"]}'
+        pills = f'<li>{esc(groups[r["group"]]["label"])}</li><li>Name: {esc(r["origin"])}</li>' + (
+            f'<li>{esc(water.get("band_label", "Band"))} {band["n"]}: {esc(band["name"])}</li>' if band else '')
+        facts = f'<div><dt>Where</dt><dd>{esc(r["where"])}</dd></div><div><dt>Known from the lore</dt><dd>{esc(r["lore"])}</dd></div>'
+        if r.get('band_note'):
+            facts += f'<div><dt>{esc(water.get("band_label", "Band"))}</dt><dd>{esc(r["band_note"])}</dd></div>'
+        note = f'<p class="layer-map__warn layer-map__warn--soft">{esc(water["note"])}</p>' if water.get('status') != 'approved' and water.get('note') else ''
+        panels[pid] = (f'<h3><span class="layer-map__code" translate="no">{esc(r["id"])}</span> {esc(r["name"])}</h3>'
+                       f'<p class="layer-map__kind">Water region</p><ul class="layer-map__pills">{pills}</ul>'
+                       f'<dl class="layer-map__facts">{facts}</dl>{note}')
+        lx, ly = r['label'][0] * W / ww, r['label'][1] * H / wh
+        labels_svg += (f'<g class="layer-map__badge" data-open="{pid}" data-x="{lx:g}" data-y="{ly:g}" transform="translate({lx:g},{ly:g})">'
+                       f'<rect x="{-(34 + 15 * len(r["id"])):g}" y="-30" width="{68 + 30 * len(r["id"])}" height="60" rx="14"/>'
+                       f'<text y="14" text-anchor="middle">{esc(r["id"])}</text></g>')
+        water_rows.append((pid, f'{r["id"]} {r["name"]}'))
+        md.append(f'- **{r["id"]} {r["name"]}** ({groups[r["group"]]["label"].lower()}; name: {r["origin"]}). {r["where"]} {r["lore"]}'
+                  + (f' {water.get("band_label", "Band")} {band["n"]}: {band["name"]}.' if band else ''))
+    md.append('')
+    eco_svg, eco_rows = '', []
+    eco_link = next((s for p in lore.pages.values() for s in p.search if m.norm(s['t']).startswith('economicalregion') or m.norm(s['t']).startswith('economicregion')), None)
+    md += ['## Economic regions', '']
+    for e in data.get('economy', []):
+        pid = f'e-{e["id"]}'
+        cx = sum(x for x, _ in e['shapes'][0]) / len(e['shapes'][0]); cy = sum(y for _, y in e['shapes'][0]) / len(e['shapes'][0])
+        eco_svg += f'<path class="layer-map__eco" data-open="{pid}" data-x="{cx:.0f}" data-y="{cy:.0f}" style="--region:{e["color"]}" d="{d_path(e["shapes"])}"/>'
+        link = {'url': eco_link['u'], 'label': f'{eco_link["s"]} › {eco_link["t"]}', 'bts': bool(eco_link.get('b'))} if eco_link else None
+        panels[pid] = (f'<h3>{esc(e["name"])}</h3><p class="layer-map__kind">Economic region</p>'
+                       '<p>As outlined on the author\'s tracking map. The regions overlap around Forway.</p>' + _more(link, T['more'], T['bts']))
+        eco_rows.append((pid, e['name']))
+        md.append(f'- {e["name"]}')
+    md.append('')
+    # ---- distance and height labels
+    measures = ''
+    for dd in data.get('distances', []):
+        measures += f'<text class="layer-map__km" x="{dd["x"]}" y="{dd["y"]}" text-anchor="middle">{dd["km"]:,} Km</text>'
+    for hh in data.get('heights', []):
+        measures += f'<text class="layer-map__height" x="{hh["x"]}" y="{hh["y"]}" text-anchor="middle">Δ {hh["km"]:g} Km</text>'
+    sc = data.get('scale', {})
+
+    svg = (f'<g data-layer="water"><svg viewBox="0 0 {ww} {wh}" width="{W}" height="{H}" preserveAspectRatio="none">{water_svg}</svg>{labels_svg}</g>'
+           f'<g data-layer="economy">{eco_svg}</g><g data-layer="roads">{circles_svg}</g><g data-layer="measures">{measures}</g>')
+    lists += [('Roads and sea lanes', [(rid, t) for rid, t, _ in route_rows]), ('Water regions', water_rows), ('Economic regions', eco_rows)]
+    for rid, _, mid in route_rows:  # a road's row scrolls to the middle of the road
+        if mid:
+            panels[rid] += f'<span data-at="{mid["x"]},{mid["y"]}" hidden></span>'
+    alt = 'The world map of Vraki: the Four Kingdoms, their cities, roads, lakes and seas.'
+    images = []
+    if pics:
+        images = [{'src': pics['plain'], 'srcset': f'{pics["plain_s"]} 1200w, {pics["plain"]} {pics["w"]}w', 'sizes': '(min-width: 900px) 200vw, 300vw', 'alt': alt},
+                  {'src': pics['names'], 'alt': '', 'layer': 'names'}]
+    bands_tool = ''
+    if bands:
+        bands_tool = (f'<label class="layer-map__switch layer-map__switch--tool" data-needs="water"><input type="checkbox" data-class="is-bands">'
+                      f'<span>{esc(water.get("bands_title", "Bands"))}</span></label>')
+    key = ''.join(f'<li><span class="layer-map__swatch" style="--band:{x["color"]}"></span>{esc(water.get("band_label", "Band"))} {x["n"]}: {esc(x["name"])}</li>'
+                  for x in water.get('bands', []))
+    note = ''
+    if water.get('status') != 'approved' and water.get('note'):
+        note = f'<p class="layer-map__note" data-needs="water">{esc(water["note"])}</p>'
+    scale = (f'<p class="layer-map__scale">Scale, from the author\'s tracking map: one grid square is <span translate="no">{esc(sc.get("grid", ""))}</span> '
+             f'(<span translate="no">{esc(sc.get("grid_area", ""))}</span>, <span translate="no">{esc(sc.get("grid_pop", ""))}</span>), so the whole map is about '
+             f'{W * sc["km_per_px"]:,.0f} by {H * sc["km_per_px"]:,.0f} Km. {esc(sc.get("note", ""))}</p>') if sc.get('km_per_px') else ''
+    after = (f'<div data-needs="water"><ul class="layer-map__key">{key}</ul><p class="layer-map__caption">{esc(water.get("bands_note", ""))}</p></div>') if key else ''
+    html = layer_map_html('world-map', (W, H), data['title'], images, data['layers'], svg, pins, panels, lists, extra_tools=bands_tool, note=note, after=after)
+
+    p = m.Page('/lore/map/', data['title'], 'World Lore', desc=data['blurb'])
+    src_note = (f'<p class="src">Points, roads and regions: <a href="{m.GH_BLOB}{quote("content/world-map.json")}" translate="no">content/world-map.json</a> and '
+                f'<a href="{m.GH_BLOB}{quote("content/" + data["water"])}" translate="no">content/{esc(data["water"])}</a>, drawn over '
+                + ' and '.join(f'<a href="{m.GH_BLOB}{quote(data["pictures"][k])}" translate="no">{esc(os.path.basename(data["pictures"][k]))}</a>' for k in ('plain', 'names'))
+                + '. The same data for other projects: <a href="/data/world-map.json" translate="no">/data/world-map.json</a>. '
+                '<a href="/about/ai-disclosure/">AI disclosure</a></p>')
+    p.html = f'<p class="lead">{esc(data["blurb"])}</p>{html}{scale}{src_note}'
+    p.md_public = '\n'.join(md)
+    p.extra_css = ['/css/layer-map.css']
+    p.extra_js = ['/js/layer-map.js']
+    p.sources = [data['pictures']['plain'], data['pictures']['names']]
+    p.card = data['blurb']
+    p.body_class = 'page-map'
+    p.search.append({'t': data['title'], 'u': '/lore/map/', 's': 'World Lore', 'x': data['blurb'], 'b': False})
+    for r in water['regions']:
+        p.search.append({'t': r['name'], 'u': f'/lore/map/#w-{r["id"]}', 's': data['title'], 'x': f'{r["where"]} {r["lore"]}', 'b': False})
+    os.makedirs(os.path.join(b.out, 'data'), exist_ok=True)
+    for name in ('world-map.json', data['water']):
+        shutil.copyfile(os.path.join(m.CONTENT, name), os.path.join(b.out, 'data', name))
+    b.add(p)
+    b.world_map = {'links': links, 'pics': pics, 'differ': lore.differ}
+    if os.environ.get('WORLD_MAP_REPORT'):
+        for row in lore.differ:
+            print('world map: name differs', row)
+    return p
