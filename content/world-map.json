@@ -5,7 +5,7 @@
  "size": [4000, 2000],
  "scale": {"km_per_px": 0.75, "grid_px": 20, "grid": "15x15 Km", "grid_area": "225km sq.", "grid_pop": "~5,000 pop", "note": "*Symbolic Points sizes are not representative."},
  "pictures": {"plain": "Legacy/Behind The Scenes/Illustrations/World Map/World Map (No Names).png", "names": "Legacy/Behind The Scenes/Illustrations/World Map/World Map (Final).png"},
- "layers": [{"id": "roads", "title": "Road circles", "on": true}, {"id": "names", "title": "Banners and city names", "on": true}, {"id": "places", "title": "Places", "on": true}, {"id": "water", "title": "Water regions", "on": false}, {"id": "economy", "title": "Economic regions", "on": false}, {"id": "measures", "title": "Distances and heights", "on": false}, {"id": "unnamed", "title": "Unnamed villages", "on": false}],
+ "layers": [{"id": "roads", "title": "Road circles", "on": true}, {"id": "names", "title": "Banners and city names", "on": false}, {"id": "places", "title": "Places", "on": true}, {"id": "water", "title": "Water regions", "on": false}, {"id": "economy", "title": "Economic regions", "on": false}, {"id": "measures", "title": "Distances and heights", "on": false}, {"id": "unnamed", "title": "Unnamed villages", "on": false}],
  "looks": {"blue": "#517bf3", "purple": "#b151ff", "red": "#ab271b", "green": "#4bff45", "light blue": "#5ddbff", "yellow": "#ffff45", "white": "#ffffff", "orange": "#ff9345", "grey": "#575757"},
  "places": [
   {"id": "sanbi", "name": "Sanbi", "kind": "city", "x": 2403, "y": 1013, "pop": 45000},
