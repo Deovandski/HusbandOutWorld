@@ -39,6 +39,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M10 | Ten places on the map with no World Lore | Applied |
 | M11 | Sunpathing | Applied: seven way stations |
 | M12 | Wingarest's embassy | Applied |
+| M13 | Banners and city names start off | Applied |
 
 ---
 
@@ -416,3 +417,15 @@ The GIMP file has a "Sunpathing" group: seven small towers along the desert road
 
 **Answer**
 - The map shows Wingarest Embassy. It is Forway's embassy in Wingarest.
+
+---
+
+## M13. Banners and city names start off
+
+The page first opened with the "Banners and city names" layer on.
+
+**Deovandski's instruction** (2026-12-06, word for word)
+> On the interactive map have the banners and city names deactivated by default.
+
+**Answer**
+- The layer starts off. The reader can still switch it on. With it off, each city's point shows its name next to it.
