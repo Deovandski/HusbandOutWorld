@@ -46,6 +46,7 @@ A wild plant often chewed like gum or used in teas and nari gels, with a calming
 
 - **Inspired by:** Cannabis sativa.
 - **Habitat:** ~0–1 km above sea level, in the wild.
+- **Steen sticks:** a bundle lasts a heavy chewer like Sinoi one day. It costs about 3 Pearls in the Sanbi and Freeish regions, about 4 in the Tolerideme region, and 5 to 6 in the Gandew region, where it has to be carried.
 - **Tastes like:** Minty, but more grassy and oily. Somewhat chewy.
 - **Growth:** Several months in the wild.
 

@@ -57,3 +57,7 @@ The doc's own notes (Documentation Notation, and Distance Cost Tier where the do
 ## Sinoi the Fisherman Q&A (2026-12-04, Q6)
 
 Documentation Notation gets one line: any flora can mutate into a Hash variant too, more rarely the farther from Hifuna. Also added to the raw notes. Source: the author's answer, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #169). The "(See World Lore Q&A › Sinoi the Fisherman, Qn.)" pointers are dropped in the abridged text, as with Vol 4 Draft 2.
+
+## Sinoi the Fisherman Q&A (2026-12-09, P8)
+
+Steen gets a price under Economic Value › Steen Sticks: a day's bundle for a heavy chewer costs about 3 Pearls in the Sanbi and Freeish regions, about 4 in Tolerideme and 5 to 6 in Gandew. The 3 Pearls is the author's number (the game's issue #435); the other regions follow the ratios of his own Steen block in `Legacy/Behind The Scenes/Spreadsheets/Formulas - Economy.xlsx` (Flora Base Price Calculator: leaves at 34 Pearls a Kg in Freeish and Sanbi, 43 in Tolerideme, 62 in Gandew), which he chose over the game's first numbers. Recorded in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P8). Also added to the raw notes.

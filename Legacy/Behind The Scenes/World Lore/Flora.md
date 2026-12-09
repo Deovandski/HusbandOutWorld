@@ -90,6 +90,11 @@
       * See above  
     * **Visual Reference**  
       * See below  
+
+  * ### **Steen Sticks**
+
+    * **Isekai History**  
+      * A bundle of Steen sticks lasts a heavy chewer like Sinoi one day. It costs about 3 Pearls in the Sanbi and Freeish regions, about 4 in the Tolerideme region, and 5 to 6 in the Gandew region, where it has to be carried. (See World Lore Q&A › Sinoi the Fisherman, P8.)  
 * **Tastes Like**  
   * Minty, but more grassy and oily. Somewhat chewy.  
 * **Growth**  

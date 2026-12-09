@@ -27,6 +27,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P5 | Hash fish at night, trophies and Cruro barter | Applied, with changes |
 | P6 | Five game fish: Sabala, Dock Sanbi, Karkoi, Bagnazu, Magatum | Applied as short entries; the full fields come one by one (Q8) |
 | P7 | Cruros bartering fish | Applied |
+| P8 | Steen's price | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -259,6 +260,41 @@ In *City.md › Cruro › Economy*, add:
 
 **Applied**
 - *City.md › Cruro › Economy:* the line as proposed.
+
+---
+
+## P8. Steen's price
+
+**The game says**
+- Deovandski (2026-12-09, its issue #435, on the chew habit): "sell it everywhere but increase price according to transport in other kingdoms. Price wise... Make it 3 pearl for a bundle of sticks that lasts 1 days for someone as heavy usage as Sinoi. Check into #husbandOutWorld economy and see if the proposal is in line with the rest of the doc. If so, open a ticket there to sync."
+- The ticket that followed (GitHub issue #193) proposed 3 Pearls in the Sanbi region, rising to about 9 at Sweetlake.
+
+**Already in the World Lore**
+- *Flora.md › Steen:* Sanbi citizens chew the stems to pass the time; the leaves are more potent. It grows in the wild, at about 0 to 1 km. Its Economic Value lists Steen Leaves and Steen Fiber, with no price.
+- *Characters.md › Sinoi:* "Steen dependent, he loves the stuff too much. He chews on it all day long."
+- *Formulas - Economy.xlsx › Flora Base Price Calculator › Steen:* leaves are 34 Pearls a Kg, with no shipping in the Freeish and Sanbi regions (34), 9 more in Tolerideme (43) and 28 more in Gandew (62).
+- *Economy.md › Economical Regions:* Sweetlake is in the Freeish Region.
+
+**The check he asked for**
+- 3 Pearls a day is in line: at his leaf price it buys about 90 g, a believable day's chew for a heavy user, and sticks (the stems) are not priced on the sheet. It also sits in the Pearl tier of *Economy.md* ("Common Food & beer").
+- "About 9 at Sweetlake" is not in line: Sweetlake is in the Freeish Region, where the sheet adds no shipping to Steen, so it costs what it costs around Sanbi. The dearest region on the sheet is Gandew, at 62 against 34.
+- By the sheet's own ratios, a 3-Pearl bundle is 3 in the Sanbi and Freeish regions, about 4 in Tolerideme (3.8) and 5 to 6 in Gandew (5.5).
+
+**Asked:** Which regional prices go into the lore? (Offered: follow the sheet; 3 near Sanbi and more elsewhere with no other numbers; the game's 3 up to 9.)
+
+**Deovandski's answer** (2026-12-09, word for word)
+> Follow the sheet (Recommended)
+
+"(Recommended)" marks an option the AI had recommended; he picked it. The option read: "3 Pearls in the Sanbi and Freeish regions, about 4 in Tolerideme, 5 to 6 in Gandew. The game's ticket gets these numbers instead of 3 to 9."
+
+**Approval notes**
+- [ ] Approved as written · [x] Approved with changes · [ ] Rejected
+- Notes: the 3 Pearls stands; the other regions follow his Economy sheet instead of the ticket's numbers.
+
+**Applied**
+- *Flora.md › Steen › Economic Value › Steen Sticks* (a new item): "A bundle of Steen sticks lasts a heavy chewer like Sinoi one day. It costs about 3 Pearls in the Sanbi and Freeish regions, about 4 in the Tolerideme region, and 5 to 6 in the Gandew region, where it has to be carried."
+- The abridged copy (`content/bts/World Lore/Flora.md`) follows, with a note in `content/bts/qa`.
+- The game follows: Deovandski/Sinoi-the-fisherman#435.
 
 ---
 
