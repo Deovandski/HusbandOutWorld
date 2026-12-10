@@ -50,7 +50,7 @@
 /* layers: hide-<id> on the map hides everything in that layer (list every layer id your map uses in its own markup) */
 .layer-map.hide-roads [data-layer="roads"], .layer-map.hide-names [data-layer="names"], .layer-map.hide-places [data-layer="places"],
 .layer-map.hide-water [data-layer="water"], .layer-map.hide-economy [data-layer="economy"], .layer-map.hide-measures [data-layer="measures"],
-.layer-map.hide-unnamed [data-layer="unnamed"], .layer-map.hide-water [data-needs="water"] { display: none; }
+.layer-map.hide-unnamed [data-layer="unnamed"], .layer-map.hide-water [data-needs="water"], .layer-map.hide-exits [data-layer="exits"] { display: none; }
 
 .layer-map__circle { stroke: #111; stroke-width: 4; opacity: .9; cursor: pointer; }
 .layer-map__circle:hover, .layer-map__circle.is-selected { stroke: #fff; stroke-width: 7; opacity: 1; }
@@ -88,6 +88,13 @@
 .layer-map__pin--poi { width: .8rem; height: .8rem; margin: -.4rem 0 0 -.4rem; border-radius: 2px; transform: rotate(45deg); background: #00838f; }
 .layer-map__pin--unnamed { width: .45rem; height: .45rem; margin: -.225rem 0 0 -.225rem; border-width: 1px; background: #9aa3ad; cursor: default; pointer-events: none; }
 .layer-map__pin--unnamed::after { content: none; }
+/* a city map's points (#219): a landmark shows its number in a round badge; one without a number is a small dot; a way out
+   always shows its name, in plain letters beside the Vraki on the picture */
+.layer-map__pin--landmark { z-index: 2; width: 1.6rem; height: 1.6rem; margin: -.8rem 0 0 -.8rem; background: #b0262b; display: grid; place-items: center; }
+.layer-map__pin-n { color: #fff; font: 800 .8rem/1 system-ui, -apple-system, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
+.layer-map__pin--spot { width: .85rem; height: .85rem; margin: -.425rem 0 0 -.425rem; background: #1565c0; }
+.layer-map__pin--exit { width: .9rem; height: .9rem; margin: -.45rem 0 0 -.45rem; border-radius: 2px; background: #2e7d32; }
+.layer-map__pin--exit .layer-map__pin-name { display: block; background: #2e7d32; font-weight: 700; }
 .layer-map__pin:hover, .layer-map__pin:focus-visible, .layer-map__pin.is-selected { z-index: 3; outline: 3px solid #fff; outline-offset: 1px; }
 .layer-map__pin-name { position: absolute; left: 50%; top: 100%; transform: translate(-50%, .2rem); padding: .05rem .35rem; border-radius: .3rem; white-space: nowrap;
   background: rgba(16, 24, 39, .88); color: #fff; font-size: .75rem; line-height: 1.3; pointer-events: none; display: none; }
@@ -131,6 +138,20 @@
 .layer-map__warn--soft { border-style: dashed; }
 .layer-map__more { font-weight: 700; }
 
+/* the button in a panel that opens a sub map (a city map, #219), and the sub map's own dialog */
+.layer-map__sub-line { margin: .6rem 0 .2rem; font-size: .85rem; color: var(--_muted); }
+.layer-map__sub-open { min-height: 2.5rem; margin-inline-end: .4rem; padding: .35rem .9rem; border: 1px solid var(--_accent); border-radius: 999px;
+  background: var(--_accent); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.layer-map__sub-open:hover { filter: brightness(1.1); }
+.layer-map__sub-open:focus-visible { outline: 2px solid var(--_accent); outline-offset: 2px; }
+.layer-map-sub { width: min(76rem, calc(100vw - 1rem)); max-width: none; max-height: calc(100vh - 1rem); padding: .8rem 1rem 1rem;
+  border: 1px solid var(--layer-map-line, #cfd4dc); border-radius: .8rem; background: var(--layer-map-card, #fff); color: var(--layer-map-ink, #1c2330);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .35); }
+.layer-map-sub::backdrop { background: rgba(0, 0, 0, .55); }
+.layer-map-sub__head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin: 0 0 .5rem; }
+.layer-map-sub__title { margin: 0; font-size: 1.2rem; }
+.layer-map-sub .layer-map__scroll { background: #fff; max-height: min(70vh, 48rem); }
+
 /* every point again, as lists */
 .layer-map__all { margin: 1.5rem 0 .5rem; font-size: 1.1rem; }
 .layer-map__lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .5rem; align-items: start; }
@@ -151,6 +172,7 @@
 .layer-map__panel [data-fill]:empty { display: none; }
 
 @media (max-width: 640px) {
+  .layer-map-sub { width: calc(100vw - .5rem); padding: .6rem .6rem .8rem; }
   .layer-map__switch { min-height: 2.25rem; padding: .2rem .6rem; font-size: .82rem; }
   .layer-map__facts div { grid-template-columns: 1fr; gap: 0; }
   .layer-map__scroll { max-height: 70vh; }

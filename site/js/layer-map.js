@@ -13,6 +13,13 @@
 //   data-routes="a b"       on the pressed element: only the panel's [data-route] items listed here are shown
 //   data-zoom="in|out|fit"  zoom buttons;  data-picker: the X/Y picker's checkbox
 //   data-n="12"            a number it goes by, for el.layerMap.tag() below (the road circles carry theirs)
+//   data-picker-line='"cx": {x}, "cy": {y}'   on the map: what the X/Y picker gives ({x} and {y} filled in); left out,
+//                          a whole line for content/world-map.json's "places"
+//   data-start="0.6,0.5"   on the map: where a phone's closer first view is centred, as fractions of the picture
+//   data-sub-open="name"   inside a panel: opens the sub map called name (a city map, issue #219). A sub map is another
+//                          layer map in <dialog class="layer-map-sub" data-for="<this map's data-uid>" data-sub="name">,
+//                          right after this map in the markup (layer_map_html(subs=…) writes it). It is set up the first
+//                          time it opens, and an address ending in #<one of its panels> opens it there.
 // A page address ending in #<panel id> opens that panel. Several maps can share a page. Without JavaScript every panel
 // shows as a plain card under the map. Nothing is saved and nothing is sent.
 //
@@ -38,6 +45,8 @@
 //                        .tag("ringed", [116, 107, 108]) rings a route's circles, .tag("marked", […]) marks circles as
 //                        traveled; both are styled in the stylesheet, and any other name is yours to style
 //   .show(x, y)          scroll to a spot, in the picture's own pixels      .open(id)   open a point's panel
+//   .sub(name, id)       open a sub map (a city map), and in it the panel id if one is given; returns its .layerMap
+//   .fit()               back to the starting zoom (a sub map does this each time it opens)
 // Pressing a point sends the event "layer-map:open" first (detail: { id, data: its data- attributes }, so a circle's
 // number is detail.data.n). Call preventDefault() on it to do something else than open the dialog.
 (function () {
@@ -168,7 +177,26 @@
       var box = root.querySelector('[data-layer-switch="' + holder.dataset.layer + '"]');
       if (box && !box.checked) { box.checked = true; box.dispatchEvent(new Event('change')); }
     }
+    // ---- sub maps (a city map, #219): each in its own dialog, right after this map
+    function subFor(name) {
+      var all = (root.parentNode || document).querySelectorAll('.layer-map-sub');
+      for (var i = 0; i < all.length; i++) if (all[i].dataset.for === root.dataset.uid && all[i].dataset.sub === name) return all[i];
+      return null;
+    }
+    function openSub(name, id) {
+      var box = subFor(name);
+      var inside = box && box.querySelector('[data-layer-map]');
+      if (!inside) return null;
+      if (dialog.open) dialog.close();
+      if (!box.open) { if (box.showModal) box.showModal(); else box.setAttribute('open', ''); }
+      var api = setup(inside);
+      api.fit();
+      if (id) api.open(id);
+      return api;
+    }
     root.addEventListener('click', function (e) {
+      var sub = e.target.closest('[data-sub-open]');
+      if (sub && root.contains(sub)) { e.preventDefault(); openSub(sub.dataset.subOpen); return; }
       var el = e.target.closest('[data-open]');
       if (!el || !root.contains(el)) return;
       if (dragged && el.closest('.layer-map__inner')) { dragged = false; return; }
@@ -198,7 +226,8 @@
         if (!picker.checked || dragged) { dragged = false; return; }
         var box = inner.getBoundingClientRect();
         var x = Math.round((e.clientX - box.left) / box.width * W), y = Math.round((e.clientY - box.top) / box.height * H);
-        line.textContent = '{"id": "", "name": "", "kind": "village", "x": ' + x + ', "y": ' + y + '}';
+        var tpl = root.dataset.pickerLine;
+        line.textContent = tpl ? tpl.split('{x}').join(x).split('{y}').join(y) : '{"id": "", "name": "", "kind": "village", "x": ' + x + ', "y": ' + y + '}';
         cross.style.left = (x / W * 100) + '%';
         cross.style.top = (y / H * 100) + '%';
         cross.hidden = false;
@@ -216,6 +245,11 @@
     // ---- an address ending in #<panel id> opens it
     function show(id) {
       if (!id || !panelFor(id)) return false;
+      var host = root.parentElement && root.parentElement.closest('dialog.layer-map-sub');   // a sub map: open its dialog first
+      if (host && !host.open) {
+        if (host.showModal) host.showModal(); else host.setAttribute('open', '');
+        fit();
+      }
       layerOn(id);
       var at = where(null, id);
       if (at) goTo(at[0], at[1]);
@@ -246,11 +280,17 @@
         root.querySelectorAll('.layer-map__inner [data-n]').forEach(function (el) { el.classList.toggle('is-' + name, on[el.dataset.n] === true); });
       },
       show: function (x, y) { goTo(+x, +y); },
-      open: show
+      open: show,
+      sub: openSub,
+      fit: fit
     };
 
+    function fit() {   // a phone starts closer in, around the middle of the map (or the spot data-start names, as fractions: "0.47,0.5")
+      var at = (root.dataset.start || '0.6,0.5').split(',').map(Number);
+      setZoom(scroll.clientWidth < 720 ? 2 : 1, at[0], at[1]);
+    }
     root.classList.add('is-ready');
-    setZoom(scroll.clientWidth < 720 ? 2 : 1, 0.6, 0.5);   // a phone starts closer in, around the middle of the map
+    fit();
     fromHash();
     return root.layerMap;
   }
