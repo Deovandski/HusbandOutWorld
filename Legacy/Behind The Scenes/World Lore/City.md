@@ -705,7 +705,8 @@
 
   * ### **End Lake (a.k.a Shitter)**
 
-    * Located south of the city center. It is a man-made lake where sewage from Forway is dumped, which is too much to deal with Soul Energy alone.
+    * Located south of the city center. It is a man-made lake where sewage from Forway is dumped, which is too much to deal with Soul Energy alone.  
+    * Some fishers try it anyway. Nearly everything they pull up is junk, but now and then it is something someone lost: a ring, a pearl, jewelry, and once in a long while a leather bag with balls still inside. (See World Lore Q&A › Sinoi the Fisherman, P9.)
 
   * ### **Lonida Stadium (\#2)**
 

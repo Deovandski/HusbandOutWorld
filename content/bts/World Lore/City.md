@@ -338,7 +338,7 @@ Mixed, in people and beliefs, though money is becoming the religion. A big city:
 - **Broken Knuckle:** the tavern where Honati worked. It rents beds: a place to sleep at pearl level (a hostel or cheap hotel).
 - **Specialized Schools (#E types):** see Education.
 - **The Wood People Picker (#1):** Yosuke Forway's restaurant, outside the gates.
-- **End Lake (a.k.a. the Shitter):** a man-made lake south of the city center where Forway's sewage is dumped, since there's too much to handle with Soul Energy alone.
+- **End Lake (a.k.a. the Shitter):** a man-made lake south of the city center where Forway's sewage is dumped, since there's too much to handle with Soul Energy alone. Some fishers try it anyway. Nearly everything they pull up is junk, but now and then it's something someone lost: a ring, a pearl, jewelry, and once in a long while a leather bag with balls still inside.
 - **Lonida Stadium (#2):** a privately owned stadium where some big events happen.
 - **The Stamped Form Inn:** a place to sleep at amethyst level (average lodging). Inside the badge line. Mostly people stuck in bureaucracy stay here, and people trying to suck up to officials. Origin story: a person stuck in bureaucratic stuff spent way more on hotels than he ever got from going through the bureaucracy of establishing his business as a Forway balls carrier, so he took the opportunity and opened the hotel instead.
 - **Red Corner Hotel:** a place to sleep at aquamarine level (a fancier hotel). A hotel nearly as old as Forway itself. Not inside the badge line. The ownership is as complicated as the romantic history of an avoidant woman.
