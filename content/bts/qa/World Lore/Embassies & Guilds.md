@@ -72,3 +72,7 @@ Added to the abridged Missing Person paragraph, and appended in his words to the
 ## Sinoi the Fisherman Q&A (2026-12-04, P2, P3, Q4)
 
 Banking gets interest on stored money (P2), personal loans (P2) and loan sharks (P3), with the rough numbers (Q4). The author's ruling: loan sharks are not a faction of their own (they can be people involved in factions, and often are; some are just private lenders), so they sit here and not in Factions; and Forway's contracts are signed in blood like all contracts. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (issue #172). Grammar is polished in the abridged text only ("less balls" reads "fewer balls").
+
+## Sinoi the Fisherman Q&A (2026-12-10, P10, issue #227)
+
+Banking gets the rough numbers for storing money with Forway (half a percent a day, no fee, no limit, money taken out ready about two days later) and the stranger's blood-contract loan on the road. The author picked the numbers for the game on 2026-12-10 and approved them for the World Lore the same day ("P10 looks good"). The same lines are in the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P10).
