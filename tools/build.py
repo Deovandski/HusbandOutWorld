@@ -2426,7 +2426,9 @@ def bts_gate(why):
 # The header's main menu: Home first, then the rest A to Z by label (#163).
 NAV = [('Home', '/')] + sorted([('Blog', '/blog/'), ('Gallery', '/gallery/'), ('Glossary', '/glossary/'), ('Novel', '/novel/'),
                                 ('Playground', '/playground/'), ('Webcomic', '/webcomic/'), ('World Lore', '/lore/'),
-                                ('Interactive World Map', '/lore/map/')],
+                                ('Interactive World Map', '/lore/map/')]
+                               + ([((CFG.get('calendar') or {}).get('title', 'Vraki Calendar'), (CFG.get('calendar') or {}).get('url', '/lore/calendar/'))]
+                                  if CFG.get('calendar') else []),   # the Vraki Calendar's own entry (#210)
                                key=lambda item: alpha_key(item[0]))
 
 def nav_menu_html(items, current_url, label='Main', menu='Menu', cls=''):
