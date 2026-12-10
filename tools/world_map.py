@@ -310,7 +310,7 @@ def build(b, m):
             return ''
         x0 = min(max(p['x'] - zw / 2, 0), W - zw)
         y0 = min(max(p['y'] - zh / 2, 0), H - zh)
-        return (f'<div class="layer-map__zoom" style="aspect-ratio:{zw}/{zh}"><img src="{pics["plain"]}" alt="{esc(T["zoom"])}" loading="lazy" decoding="async" '
+        return (f'<div class="layer-map__closeup" style="aspect-ratio:{zw}/{zh}"><img src="{pics["plain"]}" alt="{esc(T["zoom"])}" loading="lazy" decoding="async" '
                 f'style="width:{W / zw * 100:.2f}%;left:{-x0 / zw * 100:.2f}%;top:{-y0 / zh * 100:.2f}%"></div>')
 
     for kind, heading in (('city', 'Cities'), ('village', 'Villages'), ('poi', 'Points of interest')):
