@@ -94,7 +94,7 @@ def time_keeper_html(hunks, picture, dial, start=360, more=None, words=None):
             sw = f' style="background:linear-gradient(90deg,{h["colors"][0]},{h["colors"][1]})"' if h.get('colors') else ''
             items.append(f'<li><button type="button" class="time-keeper__pick" data-tk-pick="{i}" data-tk-en="{esc(h["name"])}">'
                          f'<span class="time-keeper__swatch"{sw}></span><span class="time-keeper__name">{esc(h["name"])}</span>'
-                         f'<span class="time-keeper__range">{esc(h["compare"])}</span></button></li>')
+                         f'<span class="time-keeper__range" translate="no">{esc(h["compare"])}</span></button></li>')
         lists.append(f'<section class="time-keeper__part"><h3>{esc(part)}</h3><ul>{"".join(items)}</ul></section>')
     img = (f'<img src="{esc(picture["src"])}" width="{int(picture["w"])}" height="{int(picture["h"])}" alt="{esc(picture.get("alt", ""))}" '
            'loading="lazy" decoding="async" data-no-zoom>')
