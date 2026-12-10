@@ -200,6 +200,7 @@
   * Cruros trade Hash, too: any Hash creature, fish most of all, and both ways. A Cruro takes Hash from others and also offers Hash he caught. See Beasts › Hash {X} for the going rate. (See World Lore Q&A › Sinoi the Fisherman, D9.)  
   * Not every Cruro wants to eat a Hash catch. The others feed it to their Crocus, keep the teeth and bones, trade it on as a trophy, or hand it in for Forway's bounty. (See World Lore Q&A › Sinoi the Fisherman, D9.)  
   * And rituals that seem quite pagan, but maybe it's just a party for catching a Hash fish, or a show-off thing. Nobody other than them truly understands it. (See World Lore Q&A › Sinoi the Fisherman, D9.)  
+  * Cruros dislike the shiny fish of Fost Run, and would rather have a Hash fish: a Cruro barters for a shiny one at less than a Hash one. See Land › Water Regions. (See World Lore Q&A › Sinoi the Fisherman, P12.)  
   * Their treasures: river glass, Fost stone, gold nuggets, ores and more, such as a Cruro tooth or a bone hook. (See World Lore Q&A › Sinoi the Fisherman, Q10.)  
 * **Marriage**  
   * The tribal leader is the only one who can mate with all the crocus in the region.  
@@ -664,6 +665,7 @@
 * **Economy**  
   * Trading activity  
   * Tourism  
+  * Its markets pay the most for a shiny fish from Fost Run, for the looks. See Land › Water Regions. (See World Lore Q&A › Sinoi the Fisherman, P12.)  
 * **Marriage**  
   * Mixed. Some can marry according to their customs by going to the palace and speaking with their kingdom/city representative.  
   * A growing trend is contract marriage between money-hungry people.  

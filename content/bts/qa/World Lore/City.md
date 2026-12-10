@@ -147,3 +147,7 @@ Polished from his answers, in the raw notes and here alike: "stablishing his biz
 ## Sinoi the Fisherman Q&A (2026-12-10, P9, issue #225)
 
 Forway › End Lake gets one line: fishers who try it pull up mostly junk, and now and then something someone lost (a ring, a pearl, jewelry, a leather bag with balls inside). The author asked for End Lake as a junk-fishing spot with treasure in the mix on the game's issue #349 ("YES! Add it!"). The same line is in the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P9).
+
+## Sinoi the Fisherman Q&A (2026-12-10, P12, issue #231)
+
+Forway's Economy line gets that its markets pay the most for a shiny fish from Fost Run, for the looks; Cruro's gets that Cruros dislike the shiny fish and would rather have a Hash fish, bartering for a shiny one at less than a Hash one. The author picked the numbers for the game on 2026-12-10 and approved the lines for the World Lore the same day, as written, with the rough numbers in Land.md. The same lines are in the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P12).

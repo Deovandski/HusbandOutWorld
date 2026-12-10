@@ -83,7 +83,7 @@ Their customs revolve around fauna, flora, beasts and nature in general: basical
 - **Crime and law:** set by each village, though they aren't very different. Some follow Forway Law; some switch laws every election, depending on how disorganized they are. The Blood groups' laws tend to be closer to each other.
 - **Guards:** Freeish guards are like a dollar-store version of Forway guards, but their courage and drive to protect their kingdom more than make up for their lighter, versatile bone-wood armor. When they pull their short swords from their forearm sleeves, get some distance, unless you can parry and strike true like no other. They like their nari bombs to close the gap, too. And their reflexes seem higher than average: the whole Freeish bloodline of guards has a tradition of training on hallucinogens from childhood, to sharpen their awareness and reaction times.
 - **Local embassy quests:** Ganyrami bounty hunting, the nari stone transport team.
-- **Economy:** farming many kinds of flora, plus hunting for the Blood groups. Trade with Blood, Ganyrami, and Forway through Deltacross.
+- **Economy:** farming many kinds of flora, plus hunting for the Blood groups. Trade with Blood, Ganyrami, and Forway through Deltacross. Its markets pay more for a shiny fish from Fost Run, for the looks, though less than Forway's and Gandew's (see [Land › Water Regions](/lore/lands/#water-regions)).
 
 #### Guilds
 
@@ -220,7 +220,7 @@ Drinking cups are two-handled bowls. Real-world comparison: the Scottish [quaich
 - **Crime and law:** every punishment is settled by combat, under the Gandew Common Duel Rights & Law, first implemented around 375 A.G. (see [Laws & Treaties](/lore/laws-and-treaties/)).
 - **Guards:** Gandew guards are the most physical, and they're brutal about it. If their blunt weapon touches you, you likely won't be going anywhere for a while. They tend to travel alone, by custom, but you'd be foolish to think they're easy pickings: their chitin armor is tough, and they earn their pay with the blood and tears of their enemies. Don't expect much conversation while their helmet is on: they're more reserved than other guards, and the helmet locks their large tusks in place, so they can't open their mouths. Some say, "Pfff, it was a design flaw with the armor, but they won't admit it, because Darfaries being Darfaries, am I right?" Scholars have proven it was made to create silent servitude, though: a feature, not a bug.
 - **Local embassy quests:** desert protection and clearing sand off the roads; maintaining the mining holes and diving deeper; exploring and maintaining the desert and the west and north.
-- **Economy:** trades Wooly milk, wool and Wooly beef jerky with the other kingdoms (especially Sanbi), and Domar Carbey from Tolerideme. Also grows Rakuja, though less of it, for lack of space. Mints Sapphire and Aquamarine balls. Minerals and blacksmithing.
+- **Economy:** trades Wooly milk, wool and Wooly beef jerky with the other kingdoms (especially Sanbi), and Domar Carbey from Tolerideme. Also grows Rakuja, though less of it, for lack of space. Mints Sapphire and Aquamarine balls. Minerals and blacksmithing. Its markets pay the most for a shiny fish from Fost Run, for the looks (see [Land › Water Regions](/lore/lands/#water-regions)).
 
 #### Guilds
 

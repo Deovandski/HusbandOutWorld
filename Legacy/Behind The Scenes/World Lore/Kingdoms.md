@@ -139,6 +139,7 @@
   * Farming many Flora items.  
   * Trading with Blood, Ganyrami, and Forway through Deltacross.  
   * Hunting as well for the Blood groups  
+  * Its markets pay more for a shiny fish from Fost Run, for the looks, though less than Forway's and Gandew's. See Land › Water Regions. (See World Lore Q&A › Sinoi the Fisherman, P12.)  
 * **Marriage**  
   * Some villages vary from below:  
   * A marriage proposal is made with a bundle of fruit presented in front of everyone in the village plaza. If the girl accepts, then they will marry in front of the village leader.  
@@ -390,6 +391,7 @@
   * Trades Wooly Beef Jerky with other kingdoms, especially Sanbi.  
   * Minting Sapphire & Aquamarine balls.  
   * Minerals, Blacksmithing.  
+  * Its markets pay the most for a shiny fish from Fost Run, for the looks. See Land › Water Regions. (See World Lore Q&A › Sinoi the Fisherman, P12.)  
 * **Marriage**  
   * Whenever two Darfaries like each other, they duel to see if it ends in a draw. If so, they mate for life.  
 * **Name Influence**  
