@@ -2,3 +2,4 @@
 markdown-it-py==4.2.0
 pillow>=12,<14
 lxml>=5,<7
+openpyxl>=3.1,<4

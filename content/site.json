@@ -590,6 +590,22 @@
     "/about/": "/#about"
   },
   "novel_chronology": "story-chronology.md",
+  "chronology": {
+    "_about": "The Story Chronology grid on each volume's page (#202): 'workbook' is the author's file under Legacy/Behind The Scenes, a sheet per volume (tools/chronology.py reads it at every build); 'hint' is the line above the grid.",
+    "workbook": "Light Novel/Story Chronology.xlsx",
+    "tabs_label": "Volume",
+    "hint": "Press a chapter to open or close its subs, and a time to see it on the Time Keeper."
+  },
+  "time_keeper": {
+    "_about": "The Time Keeper pocket watch in the corner of every page (#202, tools/time_keeper.py). 'workbook' and 'sheet' hold the half timehunks and what each compares to; 'picture' is the author's Time Keeper; 'dial' is where its coloured ring is inside that picture, in the picture's own pixels (centre, inner and outer edge); 'start' is the minute of the day the first half timehunk begins (6am); 'more' is the page that explains how to read it.",
+    "workbook": "Legacy/Behind The Scenes/Spreadsheets/World Calendar & UOM.xlsx",
+    "sheet": "UOM",
+    "picture": "Legacy/Public/images/048.png",
+    "dial": {"cx": 795, "cy": 1267, "inner": 300, "outer": 739},
+    "start": 360,
+    "more": "/lore/the-world/",
+    "more_label": "How to read a Time Keeper"
+  },
   "gallery_exclude": [
     "Illustrations/Harry Height Ruler.png"
   ],

@@ -21,6 +21,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import i18n  # the translations (tools/i18n.py)
 import mdtwin  # Markdown twins of translated pages (tools/mdtwin.py)
 import pwa  # the installable app: manifest, icons, service worker (tools/pwa.py)
+import chronology  # the Story Chronology and its tree grid component (tools/chronology.py)
+import time_keeper  # the Time Keeper pocket watch (tools/time_keeper.py)
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1519,46 +1521,48 @@ class Builder:
         return self._covers
 
     def chronology(self):
-        """The blog's Story Chronology page: one timeline picture per volume, plus the Time Keeper quick reference."""
+        """The Story Chronology (#202): the author's workbook, a sheet per volume, read once. Also the intro line of
+        the blog's Story Chronology page, which used to show the same tables as pictures."""
         if hasattr(self, '_chrono'):
             return self._chrono
-        self._chrono = {'vols': {}, 'intro': '', 'keeper': None}
-        name = CFG.get('novel_chronology')
-        if not name:
+        self._chrono = {'vols': [], 'titles': {}, 'intro': '', 'path': ''}
+        book = (CFG.get('chronology') or {}).get('workbook')
+        if not book:
             return self._chrono
-        meta, intro, secs = parse_public(name)
-        label = None
-        for line in [l.strip() for l in (intro['md'] + '\n' + '\n'.join(s_['md'] for s_ in secs)).split('\n')]:
-            img = re.match(r'!\[[^\]]*\]\(([^)]+)\)', line)
-            if img and label:
-                if 'time keeper' in label.lower():
-                    self._chrono['keeper'] = (label, img.group(1))
-                else:
-                    self._chrono['vols'][norm(label)] = (label, img.group(1))
-                label = None
-            elif line and not img:
-                if not self._chrono['intro'] and not label and not self._chrono['vols']:
-                    self._chrono['intro'] = line
-                label = line
+        path = os.path.join(BTS, book)
+        self._chrono['path'] = path
+        self._chrono['vols'] = chronology.read(path)
+        every = [(v['slug'], v['title']) for v in CFG['volumes'] + CFG.get('upcoming_volumes', [])]
+        for vol in self._chrono['vols']:
+            hit = next(((slug, title) for slug, title in every if title.lower().startswith(vol['sheet'].lower() + ' ')), None)
+            if hit:
+                self._chrono['titles'][vol['sheet']] = hit
+        name = CFG.get('novel_chronology')
+        if name:
+            meta, intro, secs = parse_public(name)
+            self._chrono['intro'] = next((l.strip() for l in intro['md'].split('\n') if l.strip() and not l.lstrip().startswith(('!', '#'))), '')
         return self._chrono
 
     def chronology_html(self, vol_title):
-        """Behind The Scenes section for one volume: its timeline, then the Time Keeper quick reference."""
+        """Behind The Scenes section for one volume: the Story Chronology grid, a tab per volume, opened on this one.
+        Returns (html, markdown); the Markdown twin gets this volume's table."""
         c = self.chronology()
-        hit = c['vols'].get(norm(vol_title))
-        if not hit:
+        slug = next((s_ for sheet, (s_, t) in c['titles'].items() if norm(t) == norm(vol_title)), None)
+        vol = next((v for v in c['vols'] if c['titles'].get(v['sheet'], ('',))[0] == slug), None) if slug else None
+        if not vol:
             return '', ''
-        figs, md = [], [f'## Story Chronology\n\n{c["intro"]}\n']
-        for label, src in [hit] + ([c['keeper']] if c['keeper'] else []):
-            info = self.r.resolve(src, {'base': PUB})
-            figs.append(f'<h3>{esc(label)}</h3>' + (f'<figure class="chrono"><a class="img-link" href="{info["url"]}" data-full="{info["url"]}">'
-                        f'<img src="{info["url"]}" alt="{esc(ALT.get(info["src"], {}).get("alt") or label + " timeline table")}" loading="lazy"></a></figure>' if info else ''))
-            md.append(f'### {label}\n\n![{label}]({info["url"] if info else src})\n')
+        words = CFG.get('chronology', {})
+        grid = chronology.tree_grid_html('story-chronology-grid', chronology.tabs(c['vols'], c['titles'], TIME_HUNKS), current=slug,
+                                         label=words.get('tabs_label', 'Volume'), legend=vol['legend'])
+        hint = words.get('hint', '')
+        md = f'## Story Chronology\n\n{c["intro"]}\n\n{chronology.markdown(vol, vol_title)}\n'
         # Behind The Scenes only (author's choice), even though the blog showed it
         return (f'<section id="story-chronology" class="layer bts chrono-section"><h2>Story Chronology</h2>'
-                f'<p class="bts-label">Behind the Scenes</p><p>{esc(c["intro"])}</p>{"".join(figs)}'
-                f'<p class="src">From the original blog page: <a href="https://husbandoutworld.blogspot.com/p/story-chronology.html">Story Chronology</a> '
-                f'(archived in <a href="{gh_link(os.path.join(PUB, CFG["novel_chronology"]))}">{esc(rel(os.path.join(PUB, CFG["novel_chronology"])))}</a>)</p></section>'), '\n'.join(md)
+                f'<p class="bts-label">Behind the Scenes</p><p>{esc(c["intro"])}</p>'
+                + (f'<p class="muted">{esc(hint)}</p>' if hint else '') + grid +
+                f'<p class="src">From the author\'s workbook, <a href="{gh_link(c["path"])}" translate="no">{esc(rel(c["path"]))}</a>. '
+                f'The old blog showed it as pictures: <a href="https://husbandoutworld.blogspot.com/p/story-chronology.html">Story Chronology</a> '
+                f'(archived in <a href="{gh_link(os.path.join(PUB, CFG["novel_chronology"]))}">{esc(rel(os.path.join(PUB, CFG["novel_chronology"])))}</a>).</p></section>'), md
 
     def build_novel(self):
         vols_html = []
@@ -1622,7 +1626,9 @@ class Builder:
             if ch_html:
                 vparts.append(ch_html)
                 vpage.md_bts += ch_md
-                vpage.sources.append(rel(os.path.join(PUB, CFG['novel_chronology'])))
+                vpage.sources.append(rel(self.chronology()['path']))
+                vpage.extra_css = getattr(vpage, 'extra_css', []) + ['/css/tree-grid.css']
+                vpage.extra_js = getattr(vpage, 'extra_js', []) + ['/js/tree-grid.js']
             vpage.html = '\n'.join(vparts)
             vpage.desc = f'{v["title"]}, {v["arc"]} of the #HusbandOutWorld light novel. Read it free here.'
             vpage.jsonld = {'@context': 'https://schema.org', '@type': 'Book', 'name': v['title'],
@@ -1666,7 +1672,9 @@ class Builder:
             if ch_html:
                 uparts.append(ch_html)
                 up.md_bts += ch_md
-                up.sources.append(rel(os.path.join(PUB, CFG['novel_chronology'])))
+                up.sources.append(rel(self.chronology()['path']))
+                up.extra_css = getattr(up, 'extra_css', []) + ['/css/tree-grid.css']
+                up.extra_js = getattr(up, 'extra_js', []) + ['/js/tree-grid.js']
             up.html = '\n'.join(uparts)
             up.desc = f'{u["title"]}, {u["arc"]} of the #HusbandOutWorld light novel: a work in progress ({u["status"]}).'
             up.search.append({'t': u['title'], 'u': uurl, 's': 'Light Novel', 'x': up.desc, 'b': False})
@@ -2449,6 +2457,8 @@ def lang_options():
     return ''.join(opts)
 
 LOADER_HTML = ''  # set in main() from "loader" in content/site.json (#149)
+TIME_KEEPER_HTML = ''  # set in main() from "time_keeper" in content/site.json (#202): the pocket watch on every page
+TIME_HUNKS = set()  # the half timehunks' names, so the Story Chronology's Time cells can open the Time Keeper
 
 def page_html(p):
     title = p.title if p.url == '/' else f'{p.title} · {CFG["short_title"]}'
@@ -2494,6 +2504,7 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
 <link rel="stylesheet" href="{asset('/css/install-app.css')}">
 <link rel="stylesheet" href="{asset('/css/share-page.css')}">
 <link rel="stylesheet" href="{asset('/css/nav-menu.css')}">
+{f'<link rel="stylesheet" href="{asset("/css/time-keeper.css")}">' if TIME_KEEPER_HTML else ''}
 {f'<link rel="stylesheet" href="{asset("/css/pixel-loader.css")}">' if CFG.get('loader') else ''}
 {''.join(f'<link rel="stylesheet" href="{asset(c)}">' for c in getattr(p, 'extra_css', []) + (['/css/video.css'] if 'class="hv-video"' in p.html else []))}
 {jsonld}
@@ -2550,11 +2561,13 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
   </form>
 </dialog>
 {photo_viewer_html()}
+{TIME_KEEPER_HTML}
 <script src="{asset('/js/app.js')}" defer></script>
 <script src="{asset('/js/photo-viewer.js')}" defer></script>
 <script src="{asset('/js/install-app.js')}" defer></script>
 <script src="{asset('/js/share-page.js')}" defer></script>
 <script src="{asset('/js/nav-menu.js')}" defer></script>
+{f'<script src="{asset("/js/time-keeper.js")}" defer></script>' if TIME_KEEPER_HTML else ''}
 {''.join(f'<script src="{asset(j)}" defer></script>' for j in getattr(p, 'extra_js', []))}
 </body>
 </html>
@@ -2774,6 +2787,17 @@ def main():
         LOADER_HTML = pixel_loader_html(L['text'], L.get('label', 'Loading'), shapes=L.get('shapes'),
                                         image=L.get('image'), spin=L.get('spin', False))
     b = Builder(a.out, a.cache, not a.no_images)
+    global TIME_KEEPER_HTML, TIME_HUNKS
+    if CFG.get('time_keeper'):
+        T = CFG['time_keeper']
+        hunks, heads = time_keeper.read(os.path.join(ROOT, T['workbook']), T.get('sheet', 'UOM'))
+        pic = os.path.join(ROOT, T['picture'])
+        info = b.media.file(pic)
+        w, h = Image.open(pic).size
+        TIME_HUNKS = {x['name'] for x in hunks}
+        TIME_KEEPER_HTML = time_keeper.time_keeper_html(
+            hunks, {'src': info['thumb'], 'w': w, 'h': h, 'alt': ALT.get(rel(pic), {}).get('alt', 'The Time Keeper')},
+            T['dial'], start=T.get('start', 360), more=(T['more'], T['more_label']) if T.get('more') else None, words=heads)
     b.build_home()
     b.build_novel()
     import webcomic  # the vertical-scroll webcomic reader (tools/webcomic.py)
