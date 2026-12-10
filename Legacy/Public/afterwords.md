@@ -90,7 +90,7 @@ People who know me have heard my core mantras, and you can probably guess they'r
 * Either full commit or eat shit!
 * I don’t let it happen! I make it happen!
 * I’m growing, and I will keep growing until the day I die!
-* Silence is the poison of the soul instead of communication, assuming you still have faith in the other person
+* Silence is the poison of the soul instead of communication, assuming you still have faith in the other person!
 
 And now I have three new ones that I'm integrating into my soul:
 
