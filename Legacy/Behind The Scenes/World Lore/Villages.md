@@ -668,6 +668,16 @@
 
 # 
 
+# **River Court**
+
+* **Isekai History**  
+  * Village to the east of Sanbi, at the lower end of the river that runs down from Dead Fish, Fishing Tree and Green Sea. South-west of Depoint. (See World Lore Q&A › Vol 4 Draft 3, D11.)  
+  * A literal village with a famous courtyard, so famous that nobody remembers the name of the village so the name stuck. (See World Lore Q&A › Vol 4 Draft 3, D11.)  
+  * The famous courtyard belongs to a family that is obsessed with it: everything has to be just so, and they spend way too much time on it and on little else. (See World Lore Q&A › Vol 4 Draft 3, D11.)  
+  * A trade manifest from River Court reaches Neferteri’s desk at the Monarchy Department in Vol 4, Chapter II. (See World Lore Q&A › Vol 4 Draft 3, D11.)  
+
+# 
+
 # **Sanbi East**
 
 * **Isekai History**  

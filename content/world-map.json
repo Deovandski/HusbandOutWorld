@@ -69,6 +69,7 @@
   {"id": "fishing-tree", "name": "Fishing Tree", "kind": "village", "x": 2537, "y": 960},
   {"id": "dead-fish", "name": "Dead Fish", "kind": "village", "x": 2510, "y": 949},
   {"id": "sanbi-east", "name": "Sanbi East", "kind": "village", "x": 2507, "y": 972},
+  {"id": "river-court", "name": "River Court", "kind": "village", "x": 2519, "y": 1042},
   {"id": "new-freeish", "name": "New Freeish", "kind": "village", "x": 1371, "y": 1012},
   {"id": "banhia", "name": "Banhia", "kind": "village", "x": 1603, "y": 950},
   {"id": "fieras-hut", "name": "Fiera's Hut", "kind": "village", "x": 1551, "y": 842},
@@ -647,6 +648,7 @@
   "the Sanbi to Tastyleaf lane is 25 circles and the grey circle by Freeish counts; landmarks carry the World Lore's names (the GIMP layer's name is kept as 'was'); Sunpathing is seven way stations (six had a marker in the GIMP file, the seventh stands by Sundeath);",
   "Sanbi to Endlessfog is 12 circles and Sanbi to Triangle 18, as counted on the map (the West March table had 13 and 17); Wingarest's embassy is the Wingarest Embassy.",
   "2026-12-09, Deovandski (World Lore Q&A › World Map, M14 to M16): the first reading missed three circles (263 to 265: two under lighthouses, one cut by the east edge), so the counts above were one short. Sanbi to Endlessfog is 13 circles, Sanbi to Triangle 17 and Sanbi to Tastyleaf 26. These replace the 12, 18 and 25 of 2026-12-06.",
-  "A town's own spot is not counted as a circle: there is no circle under Sweetlake, and Sundeath to Sweetlake is the 7 circles between the two towns."
+  "A town's own spot is not counted as a circle: there is no circle under Sweetlake, and Sundeath to Sweetlake is the 7 circles between the two towns.",
+  "2026-12-09, Deovandski (World Lore Q&A › Vol 4 Draft 3, D11): River Court is a new village east of Sanbi, at x 2519, y 1042 (his coordinates). It has no banner on the art."
  ]
 }
