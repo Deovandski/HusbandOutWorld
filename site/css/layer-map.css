@@ -110,6 +110,10 @@
 .layer-map__dialog-body h3, .layer-map__panel h3 { margin: 0 0 .15rem; font-size: 1.25rem; }
 .layer-map__dialog-body h4, .layer-map__panel h4 { margin: .9rem 0 .3rem; font-size: .95rem; }
 .layer-map__kind { margin: 0 0 .7rem; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--_muted); }
+/* a place's X/Y beside its name, and a close-up of the map around it (#206) */
+.layer-map__xy { font: 400 .62em/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--_muted); white-space: nowrap; vertical-align: middle; margin-inline-start: .35em; }
+.layer-map__closeup { position: relative; overflow: hidden; width: 100%; margin: 0 0 .8rem; border: 1px solid var(--_line); border-radius: .5rem; background: rgba(127, 127, 127, .15); }
+.layer-map__closeup img { position: absolute; display: block; max-width: none; height: auto; margin: 0; border-radius: 0; }
 .layer-map__facts { margin: 0; display: grid; gap: .4rem; }
 .layer-map__facts div { display: grid; grid-template-columns: 8.5rem 1fr; gap: .5rem; }
 .layer-map__facts dt { font-size: .85rem; color: var(--_muted); }
