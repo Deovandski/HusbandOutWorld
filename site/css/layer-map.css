@@ -109,7 +109,8 @@
 .layer-map__inside li, .layer-map__routes li { margin: .15rem 0; }
 .layer-map__num { display: inline-block; min-width: 2rem; color: var(--_muted); font-variant-numeric: tabular-nums; }
 .layer-map__tag { padding: 0 .4rem; border: 1px solid var(--_warn); border-radius: 999px; color: var(--_warn); font-size: .7rem; white-space: nowrap; }
-.layer-map__look, .layer-map__none { color: var(--_muted); }
+.layer-map__look, .layer-map__none, .layer-map__art { color: var(--_muted); }
+.layer-map__art:empty { display: none; }
 .layer-map__warn { margin: .9rem 0 .4rem; padding: .45rem .7rem; border: 1px solid var(--_warn); border-radius: .4rem; color: var(--_warn); font-size: .85rem; }
 .layer-map__warn--soft { border-style: dashed; }
 .layer-map__more { font-weight: 700; }

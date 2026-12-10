@@ -324,12 +324,14 @@ def build(b, m):
     for c in data['circles']:
         rs = ' '.join(on_routes.get(c['id'], []))
         circles_svg += (f'<ellipse class="layer-map__circle" cx="{c["x"]}" cy="{c["y"]}" rx="46" ry="36" fill="{looks[c["look"]]}" '
-                        f'data-open="circle" data-n="{c["id"]}" data-look="{esc(c["look"])}" data-routes="{rs}" data-x="{c["x"]}" data-y="{c["y"]}"/>')
+                        f'data-open="circle" data-n="{c["id"]}" data-look="{esc(c["look"])}" data-routes="{rs}" data-x="{c["x"]}" data-y="{c["y"]}"'
+                        + (f' data-art="On the map\'s art this circle is {esc(c["art"])}."' if c.get('art') else '') + '/>')
     panels['circle'] = (
         '<h3>Road circle <span data-fill="n" translate="no"></span></h3>'
         '<p class="layer-map__kind">A step of travel on the road tracking map</p>'
         '<dl class="layer-map__facts"><div><dt>Colour</dt><dd data-fill="look"></dd></div>'
         f'<div><dt>{esc(T["xy"])}</dt><dd translate="no">X <span data-fill="x"></span>, Y <span data-fill="y"></span></dd></div></dl>'
+        '<p class="layer-map__art" data-fill="art"></p>'
         f'<h4>On these roads</h4><ul class="layer-map__routes">{route_li}</ul>'
         '<p class="layer-map__none" data-no-routes hidden>Not on a road in the route table yet.</p>'
         f'<p>To travel, count the circles between two places. The rules are the Vraki West March campaign\'s: '
