@@ -2804,9 +2804,13 @@ def main():
         info = b.media.file(pic)
         w, h = Image.open(pic).size
         TIME_HUNKS = {x['name'] for x in hunks}
-        TIME_KEEPER_HTML = time_keeper.time_keeper_html(
-            hunks, {'src': info['thumb'], 'w': w, 'h': h, 'alt': ALT.get(rel(pic), {}).get('alt', 'The Time Keeper')},
-            T['dial'], start=T.get('start', 360), more=(T['more'], T['more_label']) if T.get('more') else None, words=heads)
+        tk_picture = {'src': info['thumb'], 'full': info['url'], 'w': w, 'h': h, 'alt': ALT.get(rel(pic), {}).get('alt', 'The Time Keeper')}
+        tk_more = (T['more'], T['more_label']) if T.get('more') else None
+        TIME_KEEPER_HTML = time_keeper.time_keeper_html(hunks, tk_picture, T['dial'], start=T.get('start', 360), more=tk_more, words=heads)
+        # the same Time Keeper for other sites, under /data/ (#216: Deovandski.com, Sinoi the Fisherman, Vraki West March)
+        time_keeper.share(b.out, CFG['base_url'], hunks, tk_picture, T['dial'], start=T.get('start', 360), more=tk_more, words=heads,
+                          langs=[(l['code'], i18n.load_meta(l['code']), i18n.load_store(l['code'])) for l in i18n.languages(CFG)],
+                          source=f'{T["workbook"]} › {T.get("sheet", "UOM")}')
     b.build_home()
     b.build_novel()
     import webcomic  # the vertical-scroll webcomic reader (tools/webcomic.py)
