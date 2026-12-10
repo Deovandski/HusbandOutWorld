@@ -1552,7 +1552,12 @@ class Builder:
         if not vol:
             return '', ''
         words = CFG.get('chronology', {})
-        grid = chronology.tree_grid_html('story-chronology-grid', chronology.tabs(c['vols'], c['titles'], TIME_HUNKS), current=slug,
+        tabs = chronology.tabs(c['vols'], c['titles'], TIME_HUNKS)
+        K = CFG.get('calendar')
+        if K:   # the fifth tab (#204): the calendar is fetched from its own page the first time the tab is opened
+            tabs.append({'id': 'calendar', 'tab': K.get('tab', K['title']), 'title': K['title'],
+                         'html': f'<div class="year-calendar-load" data-year-calendar-src><p><a href="{esc(K["url"])}">{esc(K.get("open", K["title"]))}</a></p></div>'})
+        grid = chronology.tree_grid_html('story-chronology-grid', tabs, current=slug,
                                          label=words.get('tabs_label', 'Volume'), legend=vol['legend'])
         hint = words.get('hint', '')
         md = f'## Story Chronology\n\n{c["intro"]}\n\n{chronology.markdown(vol, vol_title)}\n'
@@ -1621,14 +1626,16 @@ class Builder:
             for curl, t, n in toc:
                 vparts.append(f'<li><a href="{curl}">{esc(t)}</a> <span class="muted">{n} subchapter{"s" if n != 1 else ""}</span></li>' if n else f'<li><a href="{curl}">{esc(t)}</a></li>')
             vparts.append('</ol>')
+            self.novel_toc = getattr(self, 'novel_toc', {})
+            self.novel_toc[v['slug']] = toc   # for the Vraki Calendar's links back to each sub (#204)
             vpage.md_public = f'# {v["title"]}\n\n{front_md}\n\n' + '\n'.join(f'- [{t}]({u}index.md)' for u, t, _ in toc)
             ch_html, ch_md = self.chronology_html(v['title'])
             if ch_html:
                 vparts.append(ch_html)
                 vpage.md_bts += ch_md
                 vpage.sources.append(rel(self.chronology()['path']))
-                vpage.extra_css = getattr(vpage, 'extra_css', []) + ['/css/tree-grid.css']
-                vpage.extra_js = getattr(vpage, 'extra_js', []) + ['/js/tree-grid.js']
+                vpage.extra_css = getattr(vpage, 'extra_css', []) + ['/css/tree-grid.css'] + (['/css/year-calendar.css'] if CFG.get('calendar') else [])
+                vpage.extra_js = getattr(vpage, 'extra_js', []) + ['/js/tree-grid.js'] + (['/js/year-calendar.js'] if CFG.get('calendar') else [])
             vpage.html = '\n'.join(vparts)
             vpage.desc = f'{v["title"]}, {v["arc"]} of the #HusbandOutWorld light novel. Read it free here.'
             vpage.jsonld = {'@context': 'https://schema.org', '@type': 'Book', 'name': v['title'],
@@ -1673,8 +1680,8 @@ class Builder:
                 uparts.append(ch_html)
                 up.md_bts += ch_md
                 up.sources.append(rel(self.chronology()['path']))
-                up.extra_css = getattr(up, 'extra_css', []) + ['/css/tree-grid.css']
-                up.extra_js = getattr(up, 'extra_js', []) + ['/js/tree-grid.js']
+                up.extra_css = getattr(up, 'extra_css', []) + ['/css/tree-grid.css'] + (['/css/year-calendar.css'] if CFG.get('calendar') else [])
+                up.extra_js = getattr(up, 'extra_js', []) + ['/js/tree-grid.js'] + (['/js/year-calendar.js'] if CFG.get('calendar') else [])
             up.html = '\n'.join(uparts)
             up.desc = f'{u["title"]}, {u["arc"]} of the #HusbandOutWorld light novel: a work in progress ({u["status"]}).'
             up.search.append({'t': u['title'], 'u': uurl, 's': 'Light Novel', 'x': up.desc, 'b': False})
@@ -2807,6 +2814,8 @@ def main():
     topic_pages = {t['slug']: b.build_topic(t) for t in CFG['topics']}
     import world_map  # the World Map page and its layer map component (tools/world_map.py)
     world_map.build(b, sys.modules[__name__])
+    import vraki_calendar  # the Vraki Calendar page and its year calendar component (tools/vraki_calendar.py)
+    vraki_calendar.build(b, sys.modules[__name__])
     b.build_lore_index(topic_pages)
     b.build_gallery()
     b.build_glossary()

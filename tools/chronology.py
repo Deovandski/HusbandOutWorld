@@ -22,7 +22,8 @@ Reusable component: tree_grid_html() (script site/js/tree-grid.js, styles site/c
                    words={'expand': 'Expand all', 'collapse': 'Collapse all'},      # the interface words
                    open=True)                                                        # groups start open
 
-- tabs: one grid per tab; `current` is the tab shown first. With one tab there is no tab row.
+- tabs: one grid per tab; `current` is the tab shown first. With one tab there is no tab row. A tab with 'html'
+  in place of 'columns' and 'groups' shows that markup instead of a grid (the Vraki Calendar tab).
 - groups: the tree. A group's title row opens and closes its rows; `summary` is shown beside the title.
 - a cell is text, {'text', 'span'} to stretch over several columns, or {'text', 'attrs'} for a button carrying those
   attributes (for another script to act on: the Time cells carry data-time-keeper, which opens the Time Keeper).
@@ -64,11 +65,14 @@ def tree_grid_html(uid, tabs, current='', label='', legend=(), words=None, open=
             f'<li class="tree-grid__key" data-kind="{esc(k["kind"])}"><span><strong>{esc(k["title"])}</strong> {esc(k.get("text", ""))}</span></li>'
             for k in legend) + '</ul>')
     for t in tabs:
-        cols = t['columns']
+        cols = t.get('columns', [])
         labelled = f' role="tabpanel" aria-labelledby="{esc(uid)}-tab-{esc(t["id"])}"' if len(tabs) > 1 else ''
         out.append(f'<section class="tree-grid__panel" id="{esc(uid)}-panel-{esc(t["id"])}" data-tab="{esc(t["id"])}"{labelled}>')
         note = f' <span class="tree-grid__note">{esc(t["note"])}</span>' if t.get('note') else ''
         out.append(f'<h3 class="tree-grid__title"><span>{esc(t["title"])}</span>{note}</h3>')
+        if 'html' in t:   # a tab of its own making (the Vraki Calendar): no grid, so no tree
+            out.append(f'<div class="tree-grid__free">{t["html"]}</div></section>')
+            continue
         out.append('<div class="tree-grid__scroll"><table class="tree-grid__table"><thead><tr>'
                    + ''.join(f'<th scope="col">{esc(c)}</th>' for c in cols) + '</tr></thead>')
         for g in t['groups']:

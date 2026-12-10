@@ -13,6 +13,7 @@
 //         <tbody class="tree-grid__group"><tr class="tree-grid__parent"><th colspan="7">
 //             <span class="tree-grid__head"><span data-tree-grid-toggle>… Prologue</span><span class="tree-grid__sum">2 subs</span></span></th></tr>
 //           <tr class="tree-grid__row" data-kind="dark"><td>1</td> …</tr></tbody> …</table></div></section> …
+//     <section class="tree-grid__panel" data-tab="calendar"><h3 …>…</h3><div class="tree-grid__free">any markup</div></section>
 //   </div>
 // and the page loads this script and site/css/tree-grid.css. Several on one page work.
 //
@@ -59,6 +60,10 @@
         if (on && focus) t.focus();
       });
       root.setAttribute('data-current', hit.getAttribute('data-tab'));
+      // a tab without a grid (ready-made markup) has nothing to expand, and no shaded rows to explain
+      var tree = !!hit.querySelector('.tree-grid__group');
+      Array.prototype.slice.call(root.querySelectorAll(':scope > .tree-grid__bar .tree-grid__tools, :scope > .tree-grid__legend'))
+        .forEach(function (el) { el.hidden = !tree; });
     }
     function setAll(open) {
       groups(current()).forEach(function (g) { setGroup(g, open); });

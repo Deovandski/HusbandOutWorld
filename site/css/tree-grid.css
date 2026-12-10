@@ -42,6 +42,7 @@
 .tree-grid__panel { margin-top: 1rem; }
 .tree-grid__title { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .75rem; font-family: inherit; font-size: 1.15em; margin: 0 0 .5rem; }
 .tree-grid__note { font-size: .82em; font-weight: 400; color: var(--tg-muted); }
+.tree-grid__free { margin-top: .25rem; }
 .tree-grid__scroll { overflow-x: auto; border: 1px solid var(--tg-line); border-radius: 10px; }
 .tree-grid__table { width: 100%; border-collapse: collapse; margin: 0; }
 .tree-grid__table th, .tree-grid__table td { padding: .4rem .6rem; text-align: start; vertical-align: top; border: 0; border-bottom: 1px solid var(--tg-line); }
