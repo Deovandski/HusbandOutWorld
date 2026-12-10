@@ -30,6 +30,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P8 | Steen's price | Applied |
 | P9 | Junk, treasure and End Lake | Applied |
 | P10 | Storing balls with Forway, and the stranger's loan | Applied |
+| P11 | When a personal loan goes bad | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -375,6 +376,63 @@ In *City.md › Cruro › Economy*, add:
 - *Embassies & Guilds.md › Banking Services*, its own line: "A stranger on the road may ask to borrow balls for a sure thing, on a contract signed in blood, swearing to pay back three times over. Some do, through any embassy; most are never seen again."
 - The abridged copy (`content/bts/World Lore/Embassies & Guilds.md`) follows, with a note in `content/bts/qa`.
 - The game already has them: Deovandski/Sinoi-the-fisherman#470.
+
+---
+
+## P11. When a personal loan goes bad
+
+**The game says**
+- Deovandski (2026-12-06, word for word, the game's issue Deovandski/Sinoi-the-fisherman#327): "I would believe it's more accurate where Sinoi would get punished if his debt got to a point where he couldn't pay off, like if he just keeps traveling and completely lose out all the money... Or just keeps traveling non-stop... The punishment here I think would include losing out their hearts from the markets, losing all his expensive belonging, not being able to use any Forway embassies, and still getting a lot of his pay when selling fishes deducted. And if the player actually pays that off, he would get access to the embassy again but not be able to get any more loans."
+- This repo's GitHub issue #229 asks for it to be written up here, so the game and the series agree.
+
+**Already in the World Lore**
+- *Embassies & Guilds.md › Banking Services:* personal loans (one at a time, interest daily, Forway takes a share of sales, no deadline, signed in blood), with rough numbers (Q4).
+- *Embassies & Guilds.md › Contract Services:* every contract is signed in blood, mixed with Nari, and checked against the badge.
+- *Embassies & Guilds.md › Revival Services:* Forway takes 50% of quest profit until a revival debt is repaid; "If they die before repaying the debt, they are forced into becoming Forway guards"; fleeing makes them wanted criminals; Forway tells the guilds when a person's status changes.
+- *Laws and Treaties.md › The Forway Law › Punishment:* "It must be of equal or similar value", carried out only by Forway guards or a kingdom's army.
+- *Characters.md › Sinoi:* he borrowed from the Forway embassies, then from the loan sharks; Neferteri later paid off both.
+
+**His picks for the game** (2026-12-10, from the questions Claude asked him in the chat)
+
+| Asked | His answer |
+|---|---|
+| What triggers the warning and then default? | Both, whichever first: a warning at 2x what was borrowed or 15 days without a payment; default at 3x or 30 days |
+| Hearts with the markets at default? | All gone, every town |
+| Do seized belongings count against the debt? | Yes, at half value |
+| Forway's cut of every sale while in default? | 90% |
+| Does the interest keep growing after default? | No, it stops: the debt becomes a fixed contract |
+| Can a flagged debtor still pay in cash? | Yes, at the embassy window |
+| Balls stored with Forway at default? | Seized against the debt |
+| Does default ever end things (the lore's "forced into becoming Forway guards")? | No |
+
+**Proposal**
+In *Embassies & Guilds.md › Banking Services*, under the personal loans lines:
+```
+    * A personal loan goes bad when the debt grows far past what was borrowed, or the borrower goes too long without paying anything, whichever comes first. Forway warns them first, then calls the loan in:
+      * The borrower's badge is flagged and their guilds are told. They lose the use of every Forway embassy, except its window, where the debt can still be paid in balls.
+      * Forway seizes their expensive belongings and any balls they stored with Forway until the debt is covered, a punishment of equal or similar value by the Forway Law. Seized belongings count at half their worth.
+      * Word reaches the markets of every town, and whatever goodwill the borrower had with the merchants is gone.
+      * The debt stops growing: it becomes a fixed contract, and Forway takes 90% of everything the borrower earns until it is paid. Unlike a revival debt, it never ends in being forced into becoming a Forway guard.
+      * Once it is paid, the embassies open to them again, but Forway never lends to them again. (See World Lore Q&A › Sinoi the Fisherman, P11.)
+```
+And, only if Deovandski wants the game's numbers in as rough figures (as Q4 did for the loans):
+```
+      * Roughly, depending on several factors: a warning at twice what was borrowed or after 15 days without a payment, and called in at three times or after 30 days. (See World Lore Q&A › Sinoi the Fisherman, P11.)
+```
+
+Two things in the proposal are the AI's wording rather than his: "the badge is flagged and their guilds are told" is how "not being able to use any Forway embassies" would work, borrowed from Revival Services; and "a punishment of equal or similar value by the Forway Law" ties the seizure to the law already written. Nothing here says Sinoi himself defaulted.
+
+**Deovandski's answers** (2026-12-10, word for word, his picks from the questions Claude asked him in the chat)
+- Asked whether to approve the lines above for the World Lore: "Approve as written (Recommended)"
+- Asked whether the game's trigger numbers also go in as rough lore figures, like Q4: "Yes, as rough figures (Recommended)"
+
+**Approval notes**
+- [x] Approved as written · [ ] Approved with changes · [ ] Rejected
+- Notes: with the rough numbers line.
+
+**Applied** (GitHub issue #229)
+- *Embassies & Guilds.md › Banking Services*, under the personal loans lines: the lines above, as written, with the rough numbers line last.
+- The abridged copy (`content/bts/World Lore/Embassies & Guilds.md`) follows, as its own "When a personal loan goes bad" line, with a note in `content/bts/qa`.
 
 ---
 

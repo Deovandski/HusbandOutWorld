@@ -98,6 +98,13 @@
   * Loans are done, and fees depend if it is an individual or a guild asking.  
     * Personal loans: one loan at a time. Interest is added daily, and while the loan is owed, Forway takes a share of everything the borrower sells or hands in, bounties included. There is no deadline, and it can be paid off at any embassy. Like all contracts, it is signed in blood. (See World Lore Q&A › Sinoi the Fisherman, P2.)  
     * Roughly, depending on several factors: 3% interest a day, 70% of what the borrower sells, and loans of 50, 100 or 200 Pearls. (See World Lore Q&A › Sinoi the Fisherman, Q4.)  
+    * A personal loan goes bad when the debt grows far past what was borrowed, or the borrower goes too long without paying anything, whichever comes first. Forway warns them first, then calls the loan in:  
+      * The borrower's badge is flagged and their guilds are told. They lose the use of every Forway embassy, except its window, where the debt can still be paid in balls.  
+      * Forway seizes their expensive belongings and any balls they stored with Forway until the debt is covered, a punishment of equal or similar value by the Forway Law. Seized belongings count at half their worth.  
+      * Word reaches the markets of every town, and whatever goodwill the borrower had with the merchants is gone.  
+      * The debt stops growing: it becomes a fixed contract, and Forway takes 90% of everything the borrower earns until it is paid. Unlike a revival debt, it never ends in being forced into becoming a Forway guard.  
+      * Once it is paid, the embassies open to them again, but Forway never lends to them again. (See World Lore Q&A › Sinoi the Fisherman, P11.)  
+      * Roughly, depending on several factors: a warning at twice what was borrowed or after 15 days without a payment, and called in at three times or after 30 days. (See World Lore Q&A › Sinoi the Fisherman, P11.)  
   * Forway pays interest for storing money with it instead of carrying it around. The benefit is having less balls for bandits to steal. (See World Lore Q&A › Sinoi the Fisherman, P2.)  
     * Roughly, half a percent a day, with no fee and no limit. Money taken out is ready at that embassy about two days later. (See World Lore Q&A › Sinoi the Fisherman, P10.)  
   * A stranger on the road may ask to borrow balls for a sure thing, on a contract signed in blood, swearing to pay back three times over. Some do, through any embassy; most are never seen again. (See World Lore Q&A › Sinoi the Fisherman, P10.)  
