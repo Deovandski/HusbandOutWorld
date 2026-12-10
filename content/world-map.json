@@ -88,16 +88,21 @@
   {"id": "sunpathing-tower-5", "name": "Sunpathing Tower", "kind": "poi", "x": 652, "y": 734, "lore": "/lore/lands/#sunpathing"},
   {"id": "sunpathing-tower-6", "name": "Sunpathing Tower", "kind": "poi", "x": 520, "y": 866, "lore": "/lore/lands/#sunpathing"},
   {"id": "sunpathing-tower-7", "name": "Sunpathing Tower", "kind": "poi", "x": 387, "y": 990, "lore": "/lore/lands/#sunpathing"},
-  {"id": "sanbi-broken-beak-hotel", "name": "Broken Beak Hotel", "kind": "landmark", "x": 2456, "y": 966, "in": "sanbi"},
-  {"id": "sanbi-the-dead-wozen", "name": "The Dead Wozen", "kind": "landmark", "x": 2452, "y": 978, "in": "sanbi"},
-  {"id": "sanbi-half-cruros", "name": "Half-Cruros", "kind": "landmark", "x": 2494, "y": 970, "in": "sanbi"},
-  {"id": "sanbi-sanbi-fountain", "name": "Sanbi Fountain", "kind": "landmark", "x": 2442, "y": 978, "in": "sanbi"},
-  {"id": "sanbi-sanbi-fish-oil-extractor", "name": "Sanbi Fish Oil Extractor", "kind": "landmark", "x": 2433, "y": 964, "in": "sanbi"},
-  {"id": "sanbi-sanbi-dockyard", "name": "Sanbi Dockyard", "kind": "landmark", "x": 2446, "y": 959, "in": "sanbi"},
-  {"id": "sanbi-sanbi-main-street-market", "name": "Sanbi Main Street Market", "kind": "landmark", "x": 2442, "y": 968, "in": "sanbi"},
-  {"id": "sanbi-sanbi-embassy", "name": "Sanbi Embassy", "kind": "landmark", "x": 2434, "y": 984, "in": "sanbi"},
-  {"id": "sanbi-sanbi-fish-drier-factory", "name": "Sanbi Fish Drier Factory", "kind": "landmark", "x": 2420, "y": 984, "in": "sanbi"},
+  {"id": "sanbi-sanbi-dockyard", "name": "Sanbi Dockyard", "kind": "landmark", "n": "1", "x": 2446, "y": 959, "in": "sanbi"},
+  {"id": "sanbi-sanbi-main-street-market", "name": "Sanbi Main Street Market", "kind": "landmark", "n": "2", "x": 2442, "y": 968, "in": "sanbi"},
+  {"id": "sanbi-sanbi-fish-drier-factory", "name": "Sanbi Fish Drier Factory", "kind": "landmark", "n": "3", "x": 2420, "y": 984, "in": "sanbi"},
+  {"id": "sanbi-sanbi-fish-oil-extractor", "name": "Sanbi Fish Oil Extractor", "kind": "landmark", "n": "4", "x": 2433, "y": 964, "in": "sanbi"},
+  {"id": "sanbi-the-dead-wozen", "name": "The Dead Wozen", "kind": "landmark", "n": "5", "x": 2493, "y": 969, "in": "sanbi"},
+  {"id": "sanbi-miirins-cookery", "name": "Miirin's cookery", "kind": "landmark", "n": "6", "x": 2451, "y": 978, "in": "sanbi"},
+  {"id": "sanbi-broken-beak-hotel", "name": "Broken Beak Hotel", "kind": "landmark", "n": "7", "x": 2456, "y": 966, "in": "sanbi"},
+  {"id": "sanbi-old-wharf", "name": "Old Wharf", "kind": "landmark", "n": "8", "x": 2466, "y": 962, "in": "sanbi"},
+  {"id": "sanbi-ungandys-factory", "name": "Ungandy's factory", "kind": "landmark", "n": "9", "x": 2472, "y": 967, "in": "sanbi"},
   {"id": "sanbi-sanbi-castle", "name": "Sanbi Castle", "kind": "landmark", "x": 2440, "y": 980, "in": "sanbi"},
+  {"id": "sanbi-sanbi-fountain", "name": "Sanbi Fountain", "kind": "landmark", "x": 2442, "y": 978, "in": "sanbi"},
+  {"id": "sanbi-sanbi-embassy", "name": "Sanbi Embassy", "kind": "landmark", "x": 2434, "y": 984, "in": "sanbi"},
+  {"id": "sanbi-half-cruros", "name": "Half-Cruros", "kind": "landmark", "x": 2462, "y": 980, "in": "sanbi"},
+  {"id": "sanbi-shaved-bagarisa", "name": "Shaved Bagarisa", "kind": "landmark", "x": 2437, "y": 973, "in": "sanbi"},
+  {"id": "sanbi-fish-gut-triage", "name": "Fish Gut Triage", "kind": "landmark", "x": 2400, "y": 970, "in": "sanbi"},
   {"id": "tolerideme-the-tolerideme-castle", "name": "The Tolerideme Castle", "kind": "landmark", "n": "1", "x": 2268, "y": 272, "in": "tolerideme"},
   {"id": "tolerideme-volumptous-sex-house", "name": "Courtesan House", "kind": "landmark", "n": "2", "x": 2290, "y": 232, "in": "tolerideme", "was": "Volumptous Sex House"},
   {"id": "tolerideme-the-300kg-club", "name": "The 300kg Club", "kind": "landmark", "n": "6", "x": 2294, "y": 250, "in": "tolerideme"},
@@ -705,7 +710,8 @@
  ],
  "water": "water-regions.json",
  "questions": [
-  "The X/Y of the places to sleep (issue #176) are the AI's placing against the map art (World Lore Q&A › Places to Sleep, P4): the author's to confirm or move. Two are guesses the lore does not settle: Mud Hole Hostel (the Great Cluster is not on the map) and Fish Gut Hostel (Fish Gut Triage is not on the map yet, issue #218)."
+  "The X/Y of the places to sleep (issue #176) are the AI's placing against the map art (World Lore Q&A › Places to Sleep, P4): the author's to confirm or move. Two are guesses the lore does not settle: Mud Hole Hostel (the Great Cluster is not on the map) and Fish Gut Hostel (placed beside Fish Gut Triage, itself a first pass, issue #218).",
+  "The X/Y of the Sanbi places added for issue #218 (Miirin's cookery, Old Wharf, Ungandy's factory, Fish Gut Triage, Shaved Bagarisa) and Half-Cruros's new spot are the AI's first pass from the lore's words (World Lore Q&A › World Map, M18): the author's to confirm or move. Half-Cruros has no number on the city map for now: the lore's #6 is its place in the Guilds list, and the map's 6 is Miirin's cookery."
  ],
  "decided": [
   "2026-12-06, Deovandski (World Lore Q&A › World Map): the page is the Interactive World Map; the economic regions layer stays, off by default; the 'pop 22,000' label off the GIMP canvas is left out; Tolerideme is 70,000;",
@@ -715,6 +721,7 @@
   "A town's own spot is not counted as a circle: there is no circle under Sweetlake, and Sundeath to Sweetlake is the 7 circles between the two towns.",
   "2026-12-09, Deovandski (World Lore Q&A › Vol 4 Draft 3, D11): River Court is a new village east of Sanbi, at x 2519, y 1042 (his coordinates). It has no banner on the art.",
   "2026-12-10, Deovandski (World Lore Q&A › Places to Sleep): the places to sleep of issue #176 are named, with him as their creator. The ones inside a town are landmarks of that town; the nine road inns are points of interest beside their road circle. Broken Knuckle (Forway) and Falling Rock Tavern (Old Fuhrair), already in the World Lore, are on the map too.",
-  "2026-12-10, Deovandski (World Lore Q&A › Places to Sleep, D1): there is no Fuhrair Embassy. The landmark the GIMP file had at 1494, 184 is removed. Fuhrair keeps its population of 2,500: basically abandoned, but people do live there."
+  "2026-12-10, Deovandski (World Lore Q&A › Places to Sleep, D1): there is no Fuhrair Embassy. The landmark the GIMP file had at 1494, 184 is removed. Fuhrair keeps its population of 2,500: basically abandoned, but people do live there.",
+  "2026-12-10, Deovandski (World Lore Q&A › World Map, M18, issue #218): The Dead Wozen (#5) is to the east, on the 5 of the tracking map (\"It appears on Vol 2\"); the 6 by the fountain is Miirin's cookery, and the Half-Cruros guild gets a spot of its own; Old Wharf is #8 and Ungandy's factory #9. Fish Gut Triage, Shaved Bagarisa, Old Wharf, Ungandy's factory and Miirin's cookery are on the map."
  ]
 }

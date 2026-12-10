@@ -404,5 +404,17 @@
       "replace": "# **Arc \\#4 \\- Fishy Conspiracy**\n\n* ## Vol ? \\- ?\n\n  * ?  \n  * Ends with Harry being found, and with Magi’s help, they flee Forway.",
       "why": "Author's ruling (Story Arcs SA-1, 2026-11-23): moved from Arc #3."
     }
+  ],
+  "Legacy/Behind The Scenes/World Lore/Kingdoms.md": [
+    {
+      "find": "    * TODO SYNC TO METADATA MAP  \n",
+      "replace": "",
+      "why": "Deovandski's note to himself, done: Fish Gut Triage and Shaved Bagarisa are on the World Map (issue #218). Display-only; Legacy keeps the note."
+    },
+    {
+      "find": "    * TODO SYNC TO METADATA MAP\n",
+      "replace": "",
+      "why": "Deovandski's note to himself, done: Fish Gut Triage and Shaved Bagarisa are on the World Map (issue #218). Display-only; Legacy keeps the note."
+    }
   ]
 }
