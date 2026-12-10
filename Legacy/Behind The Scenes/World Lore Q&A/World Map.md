@@ -31,8 +31,8 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M2 | The economic regions layer | Kept, off by default |
 | M3 | The "pop 22,000" label | Left out |
 | M4 | Tolerideme's population | 70,000 |
-| M5 | Three circles on no road, and the Sanbi to Tastyleaf lane | Applied; the campaign's ticket |
-| M6 | Five more roads to count | Applied: the map's counts stand; the campaign's ticket |
+| M5 | Three circles on no road, and the Sanbi to Tastyleaf lane | Applied; the lane's count was replaced by M14 |
+| M6 | Five more roads to count | Applied; the two counts were replaced by M14, and Sundeath to Sweetlake by M15 |
 | M7 | Two spellings on the map | Applied |
 | M8 | Courtesan House | Applied |
 | M9 | Names that differ between the map and the World Lore | Applied: the World Lore's names |
@@ -40,6 +40,9 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M11 | Sunpathing | Applied: seven way stations |
 | M12 | Wingarest's embassy | Applied |
 | M13 | Banners and city names start off | Applied |
+| M14 | Three circles the first reading missed, and the three Sanbi lanes | Applied: 13, 17 and 26; the campaign's ticket |
+| M15 | No circle under Sweetlake | Applied: the town itself is not counted |
+| M16 | The lanes off the map list every circle | Applied |
 
 ---
 
@@ -275,7 +278,7 @@ The road circles of the Vraki West March travel map are the official road tracki
 > Does the circle appear when the banner is hidden? If so, count it. If not, leftover
 
 **Answer**
-- The two white circles count. The Sanbi to Tastyleaf lane is 25 circles: 2 green, 4 grey, 6 white, then 13 grey up the coast.
+- The two white circles count. The Sanbi to Tastyleaf lane is 25 circles: 2 green, 4 grey, 6 white, then 13 grey up the coast. (Replaced on 2026-12-09: the picture he counted from was missing a circle hidden under a lighthouse. The lane is 26. See M14.)
 - The grey circle is there with the banner hidden, so it counts, on the Freeish to Triangle lane.
 - The AI had first reported that all 35 roads matched the table's counts. That was wrong: 29 match as clean chains of circles, and for six the matching had bent the chain to reach the table's number. See M6 for the other five.
 - The campaign's table follows the map: Deovandski/Vraki-West-March-Campaign-D-D#47.
@@ -299,7 +302,7 @@ The road circles of the Vraki West March travel map are the official road tracki
 > 2) You're correct.
 
 **Answer**
-- Sanbi to Endlessfog is 12 circles. Sanbi to Triangle is 18 circles.
+- Sanbi to Endlessfog is 12 circles. Sanbi to Triangle is 18 circles. (Replaced on 2026-12-09: both pictures were missing a circle hidden under a lighthouse. They are 13 and 17, the table's own numbers. See M14.)
 - The campaign's table follows the map: Deovandski/Vraki-West-March-Campaign-D-D#47.
 
 ---
@@ -429,3 +432,66 @@ The page first opened with the "Banners and city names" layer on.
 
 **Answer**
 - The layer starts off. The reader can still switch it on. With it off, each city's point shows its name next to it.
+
+---
+
+## M14. Three circles the first reading missed, and the three Sanbi lanes
+
+GitHub issue #192 (2026-12-09) asked for the lanes off the map to list every circle. Checking them against the circles picture, the AI found that its first reading of the picture (2026-12-06) had missed circles: that reading found each circle by its flat colour, and a circle with a lighthouse drawn over it, or cut by the edge of the picture, did not come out as one.
+
+- **Circle 263** (grey): under the lighthouse south-east of Sanbi, between circles 130 and 145. It is on all three sea lanes out of Sanbi.
+- **Circle 264** (grey): under the lighthouse south of Freeish, between circles 224 and 239.
+- **Circle 265** (grey): cut off by the east edge of the map, after circle 153, on the lane east from Endlessfog.
+
+So the three numbered pictures he had counted from (M5 and M6) were each one circle short, and the AI told him so.
+
+**Asked, with the lane numbered again:** Sanbi to Endlessfog: with the circle under the lighthouse it is 13, which is what the West March table said before I talked you into 12. How many?
+
+**Deovandski's answer** (2026-12-09, word for word)
+> 13 and can you add a circle on the interactive map and paint it too?
+
+**Asked, with the lane numbered again:** Sanbi to Triangle: I now count 17, the table's original number. The hidden circle adds one, and the lane ends at the white circle by Triangle (as Triangle to Endlessfog does) instead of running on over two grey circles of the south-coast lane, which my earlier picture wrongly included. How many?
+
+**Deovandski's answer** (2026-12-09, word for word)
+> 17 (Recommended)
+
+**Asked, with the lane numbered again:** Sanbi to Tastyleaf: with the hidden circle it is 26. You ruled 25 from a picture without it; the table first said 27, which would also count the second circle at Tastyleaf that you gave to the lane east. How many? (The option "26" read: "Your 25 plus the hidden circle. The second circle at Tastyleaf stays with the lane east.")
+
+**Deovandski's answer** (2026-12-09, word for word)
+> 26 (Recommended)
+
+**Answer**
+- Sanbi to Endlessfog is 13 circles and Sanbi to Triangle is 17 (2 green, 6 grey, 9 white), as the West March table first had them. Sanbi to Tastyleaf is 26 (2 green, 5 grey, 6 white, then 13 grey up the coast). These replace the 12, 18 and 25 of M5 and M6.
+- The three circles are in `content/world-map.json` as 263, 264 and 265, each with a note of how it looks on the art. The Interactive World Map draws its circles from that file, so all three are on the page, painted grey; pressing one says what hides it on the art. The art itself is not changed.
+- Freeish to Triangle is still 15 circles. Its chain now runs over circle 264 (224, 264, 239, ...) and no longer starts on the orange circle 225, which the first matching had borrowed to reach 15.
+- The first reading's proof of work said all 262 circles "were checked by eye against the picture". That check was not good enough: it looked at what was found, not at what was missing. This time every gap between two circles of a road that is wider than touching was looked at on the art; none hides another circle.
+- The campaign's table and the game follow: Deovandski/Vraki-West-March-Campaign-D-D#54 and Deovandski/Sinoi-the-fisherman#360.
+
+---
+
+## M15. No circle under Sweetlake
+
+On the circles picture a fourth shape looked like a missed circle: an orange one under the bee drawn at Sweetlake, on the town's own spot.
+
+**Asked, with Sundeath to Sweetlake numbered 1 to 8, the eighth being that circle:** The circle under Sweetlake's bee sits at the town itself. The table says Sundeath to Sweetlake is 8 and Sweetlake to Blood is 8. Which roads count it?
+
+**Deovandski's answer** (2026-12-09, word for word)
+> We don't count the town itself so the 8th circle underneath sweetlake does not exist.
+
+**Answer**
+- The town itself is not counted as a circle. There is no circle under Sweetlake in the map file.
+- Sundeath to Sweetlake is the seven circles between the two towns (154, 162, 175, 183, 191, 195, 201). The table says 8; the file had reached 8 by adding circle 215, which is west of the town, on the far side from Sundeath (the first circle of the lane west). **The AI's reading of his answer, for him to confirm:** with no eighth circle, the road is 7.
+- Sweetlake to Blood is unchanged: 8 circles, from circle 201.
+
+---
+
+## M16. The lanes off the map list every circle
+
+GitHub issue #192, posted from his account at his direction: three lanes off the map listed fewer circles than their counts, because they left out the circles they share with a road out of the same town, and circle 18 was on no road and no lane.
+
+**Answer**
+- A lane's circles are now listed in full, from its place to the edge of the map, the way a road's are. Each is a chain of touching circles and matches its count:
+  - Tastyleaf, east toward Newland: 7 (17, 18, 23, 31, 32, 33, 40). Circle 18 is the lane's second circle, as he ruled in M5.
+  - Endlessfog, east toward Newland: 12 (190, 182, 174, 168, 161, 148, 149, 150, 151, 152, 153, 265). The twelfth is circle 265 at the edge; the lane leaves straight from 190 to 182 and does not step back through 181.
+  - Freeish, south-west along the coast: 8 (224, 264, 239, 242, 249, 257, 259, 261), over circle 264.
+- The counts (7, 12 and 8) are the ones both files already had. Every circle is now on a road or a lane.

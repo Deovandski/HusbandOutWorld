@@ -1,5 +1,5 @@
 {
- "_about": "The World Map's metadata (issues #171 and #176): every point, road circle and region on the map, in one place. It replaces the GIMP file (World Map Metadata.xcf) as where locations are tracked, and it is what the website's World Map page, Sinoi the Fisherman and the Vraki West March campaign read. 'size' is the map this file measures on: 4000 x 2000, the GIMP file's own size (half the full-size art); every x and y is in those pixels, from the top left. 'scale' is the grid on the author's tracking map. 'pictures' are the Legacy maps the page draws over (never changed). 'layers' are the switches on the page, in order, with 'on' for the ones that start on. 'places': one per line; kind is city, village, poi (point of interest) or landmark (a numbered spot inside a city: 'in' is its city, 'n' its number on the map); 'pop' is the population label next to a city; 'lore' can name the page to open ('/lore/cities/#forway') when the build's own lookup by name picks the wrong one. 'unnamed' are village markers the author has not named yet ('(X) ?' in the GIMP file). 'was' on a landmark is its layer name in the GIMP file, when the World Lore calls it something else (the World Lore's name wins). 'circles' are the road circles of the West March travel map (the road tracking tool), numbered left to right, top to bottom; 'look' is the colour drawn on the map ('looks' has each colour). 'routes' is the West March route table (Vraki-West-March-Campaign-D-D, Maps/README.md): 'circles' is the table's count and 'ids' the circles along the road, from 'from' to 'to'; 'lanes' are the lanes that run off the map. 'distances' (Km) and 'heights' (Km, the Δ labels) are the labels of the tracking map, placed where they were written. 'economy' are the Economic Regions as outlined in the GIMP file (a hidden layer there). 'water' names the file with the water regions (on a 2400 x 1200 map). 'questions' are things the author has not settled; 'decided' are his rulings, with where they are recorded. To add a point: turn on 'X/Y picker' on the World Map page, press the map, and paste the line it gives here.",
+ "_about": "The World Map's metadata (issues #171 and #176): every point, road circle and region on the map, in one place. It replaces the GIMP file (World Map Metadata.xcf) as where locations are tracked, and it is what the website's World Map page, Sinoi the Fisherman and the Vraki West March campaign read. 'size' is the map this file measures on: 4000 x 2000, the GIMP file's own size (half the full-size art); every x and y is in those pixels, from the top left. 'scale' is the grid on the author's tracking map. 'pictures' are the Legacy maps the page draws over (never changed). 'layers' are the switches on the page, in order, with 'on' for the ones that start on. 'places': one per line; kind is city, village, poi (point of interest) or landmark (a numbered spot inside a city: 'in' is its city, 'n' its number on the map); 'pop' is the population label next to a city; 'lore' can name the page to open ('/lore/cities/#forway') when the build's own lookup by name picks the wrong one. 'unnamed' are village markers the author has not named yet ('(X) ?' in the GIMP file). 'was' on a landmark is its layer name in the GIMP file, when the World Lore calls it something else (the World Lore's name wins). 'circles' are the road circles of the West March travel map (the road tracking tool), numbered left to right, top to bottom; 'look' is the colour drawn on the map ('looks' has each colour). Circles 263 and up were found later (issue #192) and keep the numbers they were given, so no circle is ever renumbered; 'art' says how one looks on the art when it is hard to see there (hidden under a lighthouse, cut off by the edge); the page draws it whole. 'routes' is the West March route table (Vraki-West-March-Campaign-D-D, Maps/README.md): 'circles' is the table's count and 'ids' the circles along the road, from 'from' to 'to'; 'lanes' are the lanes that run off the map: 'ids' is every circle from the place to the edge, so 'circles' is always how many 'ids' there are, and a lane's first circles can also be on a road. The town itself is not counted as a circle (the author's ruling of 2026-12-09). 'distances' (Km) and 'heights' (Km, the Δ labels) are the labels of the tracking map, placed where they were written. 'economy' are the Economic Regions as outlined in the GIMP file (a hidden layer there). 'water' names the file with the water regions (on a 2400 x 1200 map). 'questions' are things the author has not settled; 'decided' are his rulings, with where they are recorded. To add a point: turn on 'X/Y picker' on the World Map page, press the map, and paste the line it gives here.",
  "title": "Interactive World Map",
  "blurb": "The whole map of Vraki, in layers: roads, places, banners and waters. Press any point for what is known about it.",
  "size": [4000, 2000],
@@ -524,7 +524,10 @@
   {"id": 259, "x": 1152, "y": 1889, "look": "grey"},
   {"id": 260, "x": 2318, "y": 1883, "look": "grey"},
   {"id": 261, "x": 1142, "y": 1945, "look": "grey"},
-  {"id": 262, "x": 2318, "y": 1941, "look": "grey"}
+  {"id": 262, "x": 2318, "y": 1941, "look": "grey"},
+  {"id": 263, "x": 2673, "y": 1042, "look": "grey", "art": "hidden under the lighthouse south-east of Sanbi"},
+  {"id": 264, "x": 1220, "y": 1628, "look": "grey", "art": "hidden under the lighthouse south of Freeish"},
+  {"id": 265, "x": 4012, "y": 1098, "look": "grey", "art": "cut off by the east edge of the map"}
  ],
  "routes": [
   {"from": "forway", "to": "sanbi", "circles": 6, "look": "blue", "table": "Forway Plains & Roads", "ids": [112, 113, 114, 115, 124, 125]},
@@ -547,27 +550,27 @@
   {"from": "flatland", "to": "fuhrair", "circles": 5, "look": "white", "table": "Desert", "ids": [42, 25, 19, 11, 9]},
   {"from": "flatland", "to": "hifuna", "circles": 11, "look": "grey, across the lake to the north edge", "table": "Hifuna & the Far North", "ids": [52, 43, 26, 20, 14, 12, 6, 7, 4, 2, 1]},
   {"from": "old-fuhrair", "to": "freeish", "circles": 13, "look": "white", "table": "Freeish Forests", "ids": [81, 91, 97, 102, 110, 121, 128, 138, 142, 155, 169, 176, 184]},
-  {"from": "sundeath", "to": "sweetlake", "circles": 8, "look": "yellow, then orange", "table": "Freeish Forests", "ids": [154, 162, 175, 183, 191, 195, 201, 215]},
+  {"from": "sundeath", "to": "sweetlake", "circles": 7, "look": "yellow, then orange", "table": "Freeish Forests", "ids": [154, 162, 175, 183, 191, 195, 201]},
   {"from": "sundeath", "to": "blood", "circles": 10, "look": "yellow, then orange", "table": "Freeish Forests", "ids": [154, 162, 175, 183, 191, 202, 207, 216, 217, 222]},
   {"from": "sweetlake", "to": "blood", "circles": 8, "look": "orange", "table": "Freeish Forests", "ids": [201, 195, 191, 202, 207, 216, 217, 222]},
   {"from": "blood", "to": "freeish", "circles": 4, "look": "orange", "table": "Freeish Forests", "ids": [230, 223, 218, 208]},
   {"from": "freeish", "to": "deltacross", "circles": 5, "look": "orange", "table": "Freeish Forests", "ids": [196, 197, 185, 177, 163]},
   {"from": "freeish", "to": "ganyrami", "circles": 3, "look": "orange", "table": "Freeish Forests", "ids": [209, 225, 231]},
   {"from": "deltacross", "to": "triangle", "circles": 12, "look": "grey", "table": "Sea & Islands", "ids": [164, 178, 186, 192, 198, 203, 210, 219, 226, 232, 236, 240]},
-  {"from": "freeish", "to": "triangle", "circles": 15, "look": "grey, along the south coast", "table": "Sea & Islands", "ids": [225, 224, 239, 242, 245, 250, 251, 252, 253, 254, 255, 256, 246, 247, 243]},
+  {"from": "freeish", "to": "triangle", "circles": 15, "look": "grey, along the south coast", "table": "Sea & Islands", "ids": [224, 264, 239, 242, 245, 250, 251, 252, 253, 254, 255, 256, 246, 247, 243]},
   {"from": "ganyrami", "to": "triangle", "circles": 14, "look": "orange, then grey", "table": "Sea & Islands", "ids": [231, 235, 242, 245, 250, 251, 252, 253, 254, 255, 256, 246, 247, 243]},
-  {"from": "sanbi", "to": "endlessfog", "circles": 12, "look": "green, then grey", "table": "Sea & Islands", "ids": [116, 107, 108, 117, 130, 145, 158, 159, 166, 173, 181, 190]},
-  {"from": "sanbi", "to": "triangle", "circles": 18, "look": "green, grey, then white", "table": "Sea & Islands", "ids": [116, 107, 108, 117, 130, 145, 158, 165, 171, 180, 188, 193, 205, 211, 228, 234, 237, 243]},
-  {"from": "sanbi", "to": "tastyleaf", "circles": 25, "look": "green, grey, white, then grey up the east coast", "table": "Sea & Islands", "ids": [116, 107, 108, 117, 130, 145, 146, 140, 136, 131, 126, 118, 109, 105, 100, 95, 84, 80, 76, 67, 62, 45, 39, 30, 17]},
+  {"from": "sanbi", "to": "endlessfog", "circles": 13, "look": "green, then grey", "table": "Sea & Islands", "ids": [116, 107, 108, 117, 130, 263, 145, 158, 159, 166, 173, 181, 190]},
+  {"from": "sanbi", "to": "triangle", "circles": 17, "look": "green, grey, then white", "table": "Sea & Islands", "ids": [116, 107, 108, 117, 130, 263, 145, 158, 165, 171, 180, 188, 193, 205, 211, 228, 234]},
+  {"from": "sanbi", "to": "tastyleaf", "circles": 26, "look": "green, grey, white, then grey up the east coast", "table": "Sea & Islands", "ids": [116, 107, 108, 117, 130, 263, 145, 146, 140, 136, 131, 126, 118, 109, 105, 100, 95, 84, 80, 76, 67, 62, 45, 39, 30, 17]},
   {"from": "triangle", "to": "endlessfog", "circles": 15, "look": "white, then grey", "table": "Sea & Islands", "ids": [234, 228, 211, 205, 193, 188, 180, 171, 165, 158, 159, 166, 173, 181, 190]},
   {"from": "tastyleaf", "to": "endlessfog", "circles": 21, "look": "grey, down the east coast", "table": "Sea & Islands", "ids": [17, 30, 39, 45, 62, 67, 76, 80, 84, 95, 100, 105, 109, 119, 132, 137, 147, 160, 167, 181, 190]},
   {"from": "endlessfog", "to": "endlessboil", "circles": 2, "look": "grey", "table": "Sea & Islands", "ids": [206, 213]}
  ],
  "lanes": [
-  {"from": "tastyleaf", "heading": "east, toward Newland", "circles": 7, "ids": [23, 31, 32, 33, 40]},
-  {"from": "endlessfog", "heading": "east, toward Newland", "circles": 12, "ids": [182, 174, 168, 161, 148, 149, 150, 151, 152, 153]},
+  {"from": "tastyleaf", "heading": "east, toward Newland", "circles": 7, "ids": [17, 18, 23, 31, 32, 33, 40]},
+  {"from": "endlessfog", "heading": "east, toward Newland", "circles": 12, "ids": [190, 182, 174, 168, 161, 148, 149, 150, 151, 152, 153, 265]},
   {"from": "triangle", "heading": "south", "circles": 3, "ids": [258, 260, 262]},
-  {"from": "freeish", "heading": "south-west, along the coast", "circles": 8, "ids": [249, 257, 259, 261]},
+  {"from": "freeish", "heading": "south-west, along the coast", "circles": 8, "ids": [224, 264, 239, 242, 249, 257, 259, 261]},
   {"from": "sweetlake", "heading": "west", "circles": 2, "ids": [215, 214]},
   {"from": null, "heading": "south from the Sanbi to Endlessfog lane, where it meets the Triangle lane; it ends in open sea", "circles": 11, "ids": [172, 189, 194, 200, 212, 221, 229, 238, 241, 244, 248]}
  ],
@@ -642,6 +645,8 @@
  "decided": [
   "2026-12-06, Deovandski (World Lore Q&A › World Map): the page is the Interactive World Map; the economic regions layer stays, off by default; the 'pop 22,000' label off the GIMP canvas is left out; Tolerideme is 70,000;",
   "the Sanbi to Tastyleaf lane is 25 circles and the grey circle by Freeish counts; landmarks carry the World Lore's names (the GIMP layer's name is kept as 'was'); Sunpathing is seven way stations (six had a marker in the GIMP file, the seventh stands by Sundeath);",
-  "Sanbi to Endlessfog is 12 circles and Sanbi to Triangle 18, as counted on the map (the West March table had 13 and 17); Wingarest's embassy is the Wingarest Embassy."
+  "Sanbi to Endlessfog is 12 circles and Sanbi to Triangle 18, as counted on the map (the West March table had 13 and 17); Wingarest's embassy is the Wingarest Embassy.",
+  "2026-12-09, Deovandski (World Lore Q&A › World Map, M14 to M16): the first reading missed three circles (263 to 265: two under lighthouses, one cut by the east edge), so the counts above were one short. Sanbi to Endlessfog is 13 circles, Sanbi to Triangle 17 and Sanbi to Tastyleaf 26. These replace the 12, 18 and 25 of 2026-12-06.",
+  "A town's own spot is not counted as a circle: there is no circle under Sweetlake, and Sundeath to Sweetlake is the 7 circles between the two towns."
  ]
 }
