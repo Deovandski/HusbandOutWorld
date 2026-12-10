@@ -292,6 +292,8 @@
   * The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it. (See World Lore Q&A › World Map, W3.)  
   * In Fost Run, only the big things stay away from the Fost stone: small fish live there. There is no Hash fish there at all. (See World Lore Q&A › World Map, W4.)  
   * Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks. (See World Lore Q&A › World Map, W4.)  
+    * Forway's and Gandew's markets pay the most for a shiny fish, for the looks, and Freeish's pay more too, if less. Everywhere else it sells like any other fish. Cruros dislike them, and would rather have a Hash fish. (See World Lore Q&A › Sinoi the Fisherman, P12.)  
+      * Roughly, depending on several factors: about 1 fish in 4 from Fost Run is shiny; Forway and Gandew pay double for one, Freeish one and a half times; a Cruro counts one at about a quarter of a plain fish. (See World Lore Q&A › Sinoi the Fisherman, P12.)  
   * Forway's own fishing is the shore at Forway's lighthouse, on Midwater. (See World Lore Q&A › World Map, W8.)  
   * **Depth**: every water has up to four layers a fish can live in. (See World Lore Q&A › World Map, W6.)  
     * **Shore**: Docks, banks, rocks, river mouths.  

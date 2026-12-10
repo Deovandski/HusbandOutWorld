@@ -116,3 +116,7 @@ Tolerideme's Voluptuous Sex House is renamed Courtesan House by the author. The 
 New points of interest in Freeish, Gandew, Sanbi and Tolerideme: the places to sleep the author named and gave a backstory to. His answers are saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Places to Sleep.md` (Q4 to Q11, Q42 to Q44, Q56 to Q59), and the same lines are in the raw notes. Broken Beak Hotel gets its tier (P3).
 
 Polished from his answers: "crudy" reads "cruddy" (Q8, the AI's reading, noted for him to correct), "which were determined" reads "which was determined", "strick" reads "strict", "adventures" reads "adventurers".
+
+## Sinoi the Fisherman Q&A (2026-12-10, P12, issue #231)
+
+Gandew's Economy line gets that its markets pay the most for a shiny fish from Fost Run, for the looks; Freeish's gets that its markets pay more too, though less than Forway's and Gandew's. The author picked the numbers for the game on 2026-12-10 and approved the lines for the World Lore the same day, as written, with the rough numbers in Land.md. The same lines are in the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P12).

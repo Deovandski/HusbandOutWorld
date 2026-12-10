@@ -31,6 +31,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P9 | Junk, treasure and End Lake | Applied |
 | P10 | Storing balls with Forway, and the stranger's loan | Applied |
 | P11 | When a personal loan goes bad | Applied |
+| P12 | Who likes the shiny fish of Fost Run | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -433,6 +434,69 @@ Two things in the proposal are the AI's wording rather than his: "the badge is f
 **Applied** (GitHub issue #229)
 - *Embassies & Guilds.md › Banking Services*, under the personal loans lines: the lines above, as written, with the rough numbers line last.
 - The abridged copy (`content/bts/World Lore/Embassies & Guilds.md`) follows, as its own "When a personal loan goes bad" line, with a note in `content/bts/qa`.
+
+---
+
+## P12. Who likes the shiny fish of Fost Run
+
+**The game says**
+- Sinoi the Fisherman now has the shiny fish of Fost Run (Deovandski/Sinoi-the-fisherman#360, PR Deovandski/Sinoi-the-fisherman#473). This repo's GitHub issue #231 asks for it to be brought into the World Lore, so the game and the series agree.
+- Deovandski (2026-12-10, word for word, in the game's conversation): "For the markets that pay double for shiny fish is forway and Gandew. Freeish does 1.5x" and "Cruro dislike the shiny fish, preferring hash (once you calc push ticket to #husbandOutWorld) to sync"
+- His earlier picks in the same conversation: about 1 fish in 4 from Fost Run is shiny; some markets pay more, the rest the usual price.
+
+**Already in the World Lore**
+- *Land.md › Water Regions* (World Map, W4): "Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks."
+- *Beasts.md › Hash {X}*: "A Cruro will barter for a Hash fish, at about half the worth of the plain fish: not every Cruro wants to eat it."
+- *City.md › Cruro › Economy* (D9, P7): Cruros barter rather than use balls, trade fish for fish, and trade Hash both ways.
+
+**What the game does**
+
+| | Game |
+|---|---|
+| How often | 1 fish in 4 caught in Fost Run is shiny |
+| Forway, Gandew | pay double for a shiny fish |
+| Freeish | pays 1.5 times |
+| Everywhere else | the usual price |
+| Cruro (barter) | a shiny fish counts a quarter of a plain one, less than a Hash fish's half |
+
+The quarter is the AI's working-out of "dislike, preferring hash": a Hash fish already counts half at a Cruro's barter, so a shiny one counts less than that.
+
+**Proposal**
+In *Land.md › Water Regions*, under "Fish in Fost Run develop a shinier version of themselves…":
+```
+    * Forway's and Gandew's markets pay the most for a shiny fish, for the looks, and Freeish's pay more too, if less. Everywhere else it sells like any other fish. Cruros dislike them, and would rather have a Hash fish. (See World Lore Q&A › Sinoi the Fisherman, P12.)
+```
+In *City.md › Forway › Economy* and *Kingdoms.md › Gandew › Economy*, each:
+```
+  * Its markets pay the most for a shiny fish from Fost Run, for the looks. See Land › Water Regions. (See World Lore Q&A › Sinoi the Fisherman, P12.)
+```
+In *Kingdoms.md › Freeish › Economy*:
+```
+  * Its markets pay more for a shiny fish from Fost Run, for the looks, though less than Forway's and Gandew's. See Land › Water Regions. (See World Lore Q&A › Sinoi the Fisherman, P12.)
+```
+In *City.md › Cruro › Economy*, after the Hash lines:
+```
+  * Cruros dislike the shiny fish of Fost Run, and would rather have a Hash fish: a Cruro barters for a shiny one at less than a Hash one. See Land › Water Regions. (See World Lore Q&A › Sinoi the Fisherman, P12.)
+```
+And, only if Deovandski wants the game's numbers in as rough figures (as Q4 and P11 did), under the Land.md line:
+```
+      * Roughly, depending on several factors: about 1 fish in 4 from Fost Run is shiny; Forway and Gandew pay double for one, Freeish one and a half times; a Cruro counts one at about a quarter of a plain fish. (See World Lore Q&A › Sinoi the Fisherman, P12.)
+```
+
+"At less than a Hash one" (and the quarter) is the AI's working-out of "dislike, preferring hash", not his words.
+
+**Deovandski's answers** (2026-12-10, word for word, his picks from the questions Claude asked him in the chat)
+- Asked whether to approve the lines above for the World Lore: "Approve as written (Recommended)"
+- Asked whether the game's numbers also go in as rough lore figures, like Q4 and P11: "Yes, as rough figures (Recommended)"
+
+**Approval notes**
+- [x] Approved as written · [ ] Approved with changes · [ ] Rejected
+- Notes: with the rough numbers line.
+
+**Applied** (GitHub issue #231)
+- *Land.md › Water Regions*, under the shiny line: the Land.md line above, then the rough numbers line.
+- *City.md › Forway › Economy*, *Kingdoms.md › Gandew › Economy*, *Kingdoms.md › Freeish › Economy* and *City.md › Cruro › Economy* (after the Hash lines): their lines above, as written.
+- The abridged copies (`content/bts/World Lore/City.md` and `Kingdoms.md`) follow in their Economy lines, with notes in `content/bts/qa`. Land.md has no abridged Water Regions entry, so the website shows the raw lines there.
 
 ---
 
