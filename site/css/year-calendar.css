@@ -53,7 +53,6 @@
 .year-calendar__note { font-weight: 400; color: var(--yc-muted); font-size: .9em; }
 .year-calendar .year-calendar__grid { display: table; width: 100%; border-collapse: separate; border-spacing: 2px; table-layout: fixed; margin: 0; }
 .year-calendar__grid th { padding: .15rem 0; font-weight: 600; font-size: .8em; text-align: center; color: var(--yc-muted); border: 0; background: none; }
-.year-calendar__grid th abbr { text-decoration: none; }
 .year-calendar__wd { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .year-calendar__grid td { padding: 0; border: 0; background: none; }
 .year-calendar__grid td[data-rest], .year-calendar__grid th[data-rest] { background: var(--yc-rest); border-radius: 6px; }
@@ -83,7 +82,7 @@
 .year-calendar__body { grid-column: 1 / -1; display: grid; gap: .15rem; }
 .year-calendar__quote { color: var(--yc-muted); }
 .year-calendar__facts { display: flex; flex-wrap: wrap; gap: 0 .5rem; color: var(--yc-muted); }
-.year-calendar__facts span + span::before { content: "· "; }
+.year-calendar__facts > span + span::before { content: "· "; }
 .year-calendar__flag { font-style: normal; font-size: .85em; padding: 0 .4rem; border-radius: 999px; border: 1px solid var(--yc-line); color: var(--yc-muted); }
 .year-calendar__time { background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline dotted; text-underline-offset: .2em; }
 .year-calendar__time:hover { text-decoration-style: solid; color: var(--yc-accent); }

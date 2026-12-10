@@ -89,7 +89,7 @@ def year_calendar_html(uid, year, months, weekdays, items, years=(), kinds=(), r
         grids.append(f'<section class="year-calendar__month" data-yc-month="{n}" data-days="{int(mo["days"])}" data-earth="{esc(mo.get("earth", ""))}">'
                      f'<h3 class="year-calendar__h"><span data-yc-month-name>{esc(mo["name"])}</span>{note}</h3>'
                      '<table class="year-calendar__grid"><thead><tr>'
-                     + ''.join(f'<th scope="col"{" data-rest" if i in rest else ""}><abbr title="{esc(d)}">{esc(d[:2])}</abbr><span class="year-calendar__wd" data-yc-weekday>{esc(d)}</span></th>' for i, d in enumerate(weekdays))
+                     + ''.join(f'<th scope="col"{" data-rest" if i in rest else ""}><span class="year-calendar__ab" aria-hidden="true" translate="no">{esc(d[:2])}</span><span class="year-calendar__wd" data-yc-weekday>{esc(d)}</span></th>' for i, d in enumerate(weekdays))
                      + f'</tr></thead><tbody data-cols="{cols}"></tbody></table></section>')
     out.append(f'<div class="year-calendar__months" data-yc-months hidden>{"".join(grids)}</div>')
     lis = []
@@ -248,7 +248,15 @@ def gather(b, m, cal, cfg):
     items, years, warn = [], [], []
     era = lambda y: f'{y} A.G.' if y >= 0 else f'{-y:,} B.G.'
     when = lambda y, mo, d, src: src or ((f'{era(y)} ' if y is not None else '') + f'{cal.months[mo - 1]["name"]} {d}')
-    link = lambda url, text: f'<a href="{esc(url)}">{esc(text)}</a>' if url else f'<span>{esc(text)}</span>'
+    def link(url, text):
+        """A label like 'Characters › Harry Sanbi', linked. Each part is its own element, so a translation of a page,
+        an entry or a chapter is written once and reused; a part that is only a number is left as it is."""
+        def part(x):
+            if x.startswith('\x00'):   # a heading inside the author's raw notes: kept in his words, like the notes
+                return f'<span translate="no" lang="en">{esc(x[1:])}</span>'
+            return f'<span translate="no">{esc(x)}</span>' if not re.search(r'[^\W\d_]', x) else f'<span>{esc(x)}</span>'
+        parts = ' › '.join(part(x) for x in text.split(' › '))
+        return f'<a href="{esc(url)}">{parts}</a>' if url else f'<span>{parts}</span>'
 
     def check(text, mt, mo, d, where):
         named = cal.weekday_named(text, mt)
@@ -292,8 +300,8 @@ def gather(b, m, cal, cfg):
                 time = (f'<button type="button" class="year-calendar__time" data-time-keeper="{esc(s["time"])}">{esc(s["time"])}</button>'
                         if s['time'] in m.TIME_HUNKS else esc(s['time']))
                 facts = [f'<span>{time}</span>' if s['time'] else '', f'<span>{esc(s["location"])}</span>' if s['location'] else '']
-                who = [f'<span>{esc(chronology.HEADER[6])}: {esc(s["perspective"])}</span>' if s['perspective'] else '',
-                       f'<span>{esc(chronology.HEADER[7])}: {esc(s["participants"])}</span>' if s['participants'] and s['participants'] != '--' else '']
+                who = [f'<span><span>{esc(chronology.HEADER[6])}</span>: <span>{esc(s["perspective"])}</span></span>' if s['perspective'] else '',
+                       f'<span><span>{esc(chronology.HEADER[7])}</span>: <span>{esc(s["participants"])}</span></span>' if s['participants'] and s['participants'] != '--' else '']
                 items.append({'kind': 'story', 'y': y, 'm': mo, 'd': d, 'when': when(y, mo, d, f'{s["year"]} {s["day"]}'),
                               'html': f'<p class="year-calendar__line">{head}' + (f' <em class="year-calendar__flag">{esc(memory)}</em>' if memory else '') + '</p>'
                                       f'<p class="year-calendar__facts">{"".join(x for x in facts if x)}</p>'
@@ -331,7 +339,7 @@ def gather(b, m, cal, cfg):
                 up = parents[i].rstrip(':')
                 return f'{up}: {text}' if up and len(text) < 60 and len(up) < 80 else text
             def spot(i):
-                return f'{where} › {heads[i]}' if heads[i] and m.norm(heads[i]) != m.norm(blk['title']) else where
+                return f'{where} › \x00{heads[i]}' if heads[i] and m.norm(heads[i]) != m.norm(blk['title']) else where
             born = None
             for i, line in enumerate(lines):
                 if re.search(r'\*\*Birthday\*\*', line):
@@ -342,7 +350,7 @@ def gather(b, m, cal, cfg):
                             born = (y, mo, d)
                             text = plain(nxt)
                             items.append({'kind': 'birthday', 'y': y, 'm': mo, 'd': d, 'repeat': True, 'when': when(y, mo, d, ''),
-                                          'html': f'<p class="year-calendar__line">{link(url, blk["title"])}</p><p class="year-calendar__quote">{esc(text)}</p>'})
+                                          'html': f'<p class="year-calendar__line">{link(url, blk["title"])}</p><p class="year-calendar__quote" translate="no" lang="en" dir="ltr">{esc(text)}</p>'})
                             break
                     break
             done = set()
@@ -364,7 +372,7 @@ def gather(b, m, cal, cfg):
                     if y is None and not yearly:   # no year written and not a yearly thing: shown in the story's year, and said so
                         y, note = cfg.get('year', 1039), f' <em class="year-calendar__flag">{esc(cfg.get("no_year", "No year is written"))}</em>'
                     items.append({'kind': 'lore', 'y': y, 'm': mo, 'd': d, 'repeat': yearly, 'when': when(None if yearly or note else y, mo, d, ''),
-                                  'html': f'<p class="year-calendar__line">{link(url, spot(i))}{note}</p><p class="year-calendar__quote">{esc(full)}</p>'})
+                                  'html': f'<p class="year-calendar__line">{link(url, spot(i))}{note}</p><p class="year-calendar__quote" translate="no" lang="en" dir="ltr">{esc(full)}</p>'})
                 if found or any(rx.search(text) for rx in skip_year):
                     continue
                 seen = set()
@@ -376,7 +384,7 @@ def gather(b, m, cal, cfg):
                     seen.add(y)
                     done.add((y, full))
                     years.append({'y': y, 'label': ('~' if ym.group(1) else '') + era(y),
-                                  'html': f'<p class="year-calendar__line">{link(url, spot(i))}</p><p class="year-calendar__quote">{esc(full)}</p>'})
+                                  'html': f'<p class="year-calendar__line">{link(url, spot(i))}</p><p class="year-calendar__quote" translate="no" lang="en" dir="ltr">{esc(full)}</p>'})
 
     # 3. dates said inside the novels' text (a sub's own heading date is the story row above)
     for v in m.CFG['volumes']:
@@ -403,7 +411,7 @@ def gather(b, m, cal, cfg):
                     target = f'{url}#part-{s["n"]}' if url else ''
                     items.append({'kind': 'said', 'y': y, 'm': mo, 'd': d, 'when': when(y, mo, d, ''),
                                   'html': f'<p class="year-calendar__line">{link(target, where)}</p>'
-                                          f'<p class="year-calendar__quote">{esc(sentence(text, mt.start(), mt.end()))}</p>'})
+                                          f'<p class="year-calendar__quote" translate="no" lang="en" dir="ltr">{esc(sentence(text, mt.start(), mt.end()))}</p>'})
     order = {'story': 0, 'birthday': 1, 'lore': 2, 'said': 3}
     items.sort(key=lambda i: (i['y'] if i['y'] is not None else -10**9, cal.doy(i['m'], i['d']), order.get(i['kind'], 9)))
     years.sort(key=lambda y: y['y'])
