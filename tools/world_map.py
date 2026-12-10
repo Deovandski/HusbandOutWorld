@@ -26,14 +26,23 @@ Reusable component: layer_map_html() (script site/js/layer-map.js, styles site/c
                    panels={'sanbi': '<h3>Sanbi</h3>…'},    # what the dialog shows for each id
                    lists=[('Cities', [('sanbi', 'Sanbi')])],   # every point again as buttons, for keyboards and phones
                    words={...},                            # the interface words (WORDS below has them all)
-                   extra_tools='', note='', after='')      # more markup: beside the zoom buttons, above the map, under it
+                   extra_tools='', note='', after='',      # more markup: beside the zoom buttons, above the map, under it
+                   picker_line='"cx": {x}, "cy": {y}',     # what the X/Y picker gives (default: a whole "places" line)
+                   subs=[{'id': 'sanbi', 'title': 'Sanbi city map', 'html': layer_map_html(...)}],
+                   start='0.47,0.5')                       # where a phone's first, closer view is centred (fractions)
+                                                           # more maps, each in its own dialog: a panel opens one with
+                                                           # <button data-sub-open="sanbi">; pins with 'n' show that number
+
+A city map (issue #219) is the same component again, over the city's own picture, passed as a sub map: the world map's
+city dialog gets a "City map" button, and the landmarks' second positions ("cx", "cy" in content/world-map.json, in the
+city picture's own pixels) are its points. city_map_html() below builds one from "city_maps" in the map file.
 
 Other sites (issue #196): the build also publishes the finished map as /data/world-map.html (_share() below), which the
 script loads into <div data-layer-map-src="…"> on any site, with no build step; the top of site/js/layer-map.js says how.
 
 Options live in the markup: data-layer on anything that belongs to a layer, data-open on anything that opens a panel,
 data-x / data-y so the map can scroll to it. It works several times on one page, needs no page-specific code, shows every
-panel as plain cards without JavaScript, and never animates under prefers-reduced-motion.
+panel as plain cards without JavaScript, and never animates under prefers-reduced-motion. A sub map (a city map) needs the script: without it, it stays closed.
 """
 import hashlib, html, json, os, re, shutil
 from urllib.parse import quote
@@ -49,6 +58,14 @@ WORDS = {
     'picker_copy': 'Copy', 'picker_copied': 'Copied', 'map_help': 'Scroll or drag to move around. Press a point for what is known about it.',
     'all_points': 'Everything on the map', 'show_on_map': 'Show on the map',
 }
+CITY_WORDS = {
+    'button': 'City map', 'button_note': 'The streets in detail, with the numbered places.',
+    'places': 'Places', 'exits': 'Ways out', 'exit_kind': 'A way out of the city',
+    'exit_note': 'Written in Vraki on the city map; here in plain letters.', 'number': 'Number on the city map',
+    'picker_help': 'Press the city map to read a spot\'s X and Y on this picture, ready to paste into a landmark in content/world-map.json.',
+    'map_help': 'Scroll or drag to move around. Press a number or a dot for the place.',
+    'all_points': 'Everything on the city map', 'xy_note': 'On the city map',
+}
 
 def esc(s):
     return html.escape(str(s), quote=True)
@@ -57,7 +74,8 @@ def esc(s):
 KIND = {'city': 'City', 'village': 'Village', 'poi': 'Point of interest', 'landmark': 'Landmark'}
 
 
-def layer_map_html(uid, size, title, images, layers, svg='', pins=(), panels=None, lists=(), words=None, extra_tools='', note='', after=''):
+def layer_map_html(uid, size, title, images, layers, svg='', pins=(), panels=None, lists=(), words=None, extra_tools='', note='', after='',
+                   picker_line='', subs=(), start=''):
     """A picture with layers the reader switches on and off, points that open a dialog, zoom, and an X/Y picker.
     See the top of this file for the options."""
     w, h = size
@@ -74,16 +92,24 @@ def layer_map_html(uid, size, title, images, layers, svg='', pins=(), panels=Non
     pin_html = ''.join(
         f'<button type="button" class="layer-map__pin layer-map__pin--{esc(p.get("cls", "point"))}" data-layer="{esc(p.get("layer", ""))}" '
         f'data-open="{esc(p["id"])}" data-x="{p["x"]}" data-y="{p["y"]}" style="left:{p["x"] / w * 100:.3f}%;top:{p["y"] / h * 100:.3f}%"'
+        + (f' data-n="{esc(p["n"])}"' if p.get('n') else '')
         + (f' aria-label="{esc(p["label"])}"' if p.get('label') else ' tabindex="-1" aria-hidden="true"')
-        + '>' + (f'<span class="layer-map__pin-name">{esc(p["label"])}</span>' if p.get('label') and p.get('show_label', True) else '') + '</button>'
+        + '>' + (f'<span class="layer-map__pin-n" translate="no" aria-hidden="true">{esc(p["n"])}</span>' if p.get('n') else '')
+        + (f'<span class="layer-map__pin-name">{esc(p["label"])}</span>' if p.get('label') and p.get('show_label', True) else '') + '</button>'
         for p in pins)
     panel_html = ''.join(f'<article class="layer-map__panel" id="{esc(uid)}-{esc(k)}" data-panel="{esc(k)}">{v}</article>' for k, v in panels.items())
     list_html = ''
     for heading, rows in lists:
         btns = ''.join(f'<li><button type="button" class="layer-map__row" data-open="{esc(i)}" data-goto>{esc(t)}</button></li>' for i, t in rows)
         list_html += f'<details class="layer-map__list"><summary>{esc(heading)} <span class="layer-map__count">{len(rows)}</span></summary><ul>{btns}</ul></details>'
+    sub_html = ''.join(
+        f'<dialog class="layer-map-sub" data-for="{esc(uid)}" data-sub="{esc(sb["id"])}" aria-label="{esc(sb["title"])}">'
+        f'<div class="layer-map-sub__head"><h2 class="layer-map-sub__title">{esc(sb["title"])}</h2>'
+        f'<form method="dialog"><button class="layer-map__close" aria-label="{esc(words["close"])}">×</button></form></div>'
+        f'{sb["html"]}</dialog>' for sb in subs)
     return (
-        f'<div class="layer-map {off}" id="{esc(uid)}" data-layer-map data-w="{w}" data-h="{h}">'
+        f'<div class="layer-map {off}" id="{esc(uid)}" data-uid="{esc(uid)}" data-layer-map data-w="{w}" data-h="{h}"'
+        + (f' data-picker-line="{esc(picker_line)}"' if picker_line else '') + (f' data-start="{esc(start)}"' if start else '') + '>'
         f'{note}'
         f'<div class="layer-map__bar"><fieldset class="layer-map__layers"><legend>{esc(words["layers"])}</legend>{switches}</fieldset>'
         f'<div class="layer-map__tools">{extra_tools}'
@@ -102,7 +128,7 @@ def layer_map_html(uid, size, title, images, layers, svg='', pins=(), panels=Non
         f'<dialog class="layer-map__dialog" aria-label="{esc(title)}"><form method="dialog"><button class="layer-map__close" aria-label="{esc(words["close"])}">×</button></form>'
         f'<div class="layer-map__dialog-body"></div></dialog>'
         f'<h2 class="layer-map__all">{esc(words["all_points"])}</h2><div class="layer-map__lists">{list_html}</div>'
-        f'<div class="layer-map__panels">{panel_html}</div></div>')
+        f'<div class="layer-map__panels">{panel_html}</div></div>{sub_html}')
 
 
 # --------------------------------------------------------------------------- the map for other sites
@@ -175,6 +201,62 @@ def _pictures(b, m, data):
         shutil.copyfile(os.path.join(b.media.cache, os.path.basename(u)), os.path.join(b.out, 'media', os.path.basename(u)))
     out['w'], out['h'] = Image.open(plain).size
     return out
+
+
+def _city_picture(b, m, path):
+    """A web copy of a city map (issue #219), put on white so its black lines show on a dark page. The Legacy picture is
+    never changed. Cached by the source's size."""
+    src = os.path.join(m.ROOT, path)
+    if not os.path.exists(src):
+        return None
+    key = hashlib.sha1(f'{VERSION}:{path}:{os.path.getsize(src)}'.encode()).hexdigest()[:12]
+    out = {'src': f'/media/city-map-{key}.webp', 'small': f'/media/city-map-{key}-s.webp'}
+    c = lambda u: os.path.join(b.media.cache, os.path.basename(u))
+    im = Image.open(src)
+    out['w'], out['h'] = im.size
+    if not all(os.path.exists(c(u)) for u in (out['src'], out['small'])):
+        flat = Image.new('RGB', im.size, '#ffffff')
+        flat.paste(im.convert('RGBA'), mask=im.convert('RGBA').getchannel('A'))
+        flat.save(c(out['src']), 'WEBP', quality=88, method=4)
+        sm = flat.copy(); sm.thumbnail((1200, 1200), Image.LANCZOS); sm.save(c(out['small']), 'WEBP', quality=86, method=4)
+    for u in (out['src'], out['small']):
+        shutil.copyfile(c(u), os.path.join(b.out, 'media', os.path.basename(u)))
+    return out
+
+
+def city_map_html(uid, cm, city, marks, hits, pic, alt, words=None):
+    """A city's own map (issue #219): the layer map again, over the city picture, with the city's landmarks at their second
+    position ("cx", "cy", in the picture's own pixels) and its ways out. cm is the city's row in "city_maps"; marks are its
+    landmarks; hits[id] is each landmark's World Lore link ({url, bts}) or None. Returns the markup for a sub map."""
+    T = dict(CITY_WORDS, **(words or {}))
+    w, h = cm['size']
+    pins, panels, rows, exits = [], {}, [], []
+    for l in marks:
+        if 'cx' not in l:
+            continue
+        hit = hits.get(l['id'])
+        num = f'<div><dt>{esc(T["number"])}</dt><dd translate="no">#{esc(l["n"])}</dd></div>' if l.get('n') else ''
+        more = ''
+        if hit:
+            more = _more({'url': hit['url'], 'label': f'{city["name"]} › {l["name"]}', 'bts': hit['bts']},
+                         T.get('more', 'Read more'), T.get('bts', ''))
+        panels[l['id']] = (f'<h3><span>{esc(l["name"])}</span> <small class="layer-map__xy" translate="no">{{x:{l["cx"]};y:{l["cy"]}}}</small></h3>'
+                           f'<p class="layer-map__kind">{esc(KIND["landmark"])} · {esc(city["name"])}</p>'
+                           + (f'<dl class="layer-map__facts">{num}</dl>' if num else '') + more)
+        pins.append({'id': l['id'], 'x': l['cx'], 'y': l['cy'], 'label': l['name'], 'cls': 'landmark' if l.get('n') else 'spot',
+                     'layer': 'places', 'n': l.get('n', '')})
+        rows.append((l['id'], (f'#{l["n"]} ' if l.get('n') else '') + l['name']))
+    for e in cm.get('exits', []):
+        panels[e['id']] = (f'<h3><span>{esc(e["name"])}</span> <small class="layer-map__xy" translate="no">{{x:{e["x"]};y:{e["y"]}}}</small></h3>'
+                           f'<p class="layer-map__kind">{esc(T["exit_kind"])}</p><p>{esc(T["exit_note"])}</p>')
+        pins.append({'id': e['id'], 'x': e['x'], 'y': e['y'], 'label': e['name'], 'cls': 'exit', 'layer': 'exits'})
+        exits.append((e['id'], e['name']))
+    images = [{'src': pic['src'], 'srcset': f'{pic["small"]} 1200w, {pic["src"]} {pic["w"]}w', 'sizes': '(min-width: 900px) 100vw, 200vw', 'alt': alt}] if pic else []
+    layers = [{'id': 'places', 'title': T['places'], 'on': True}, {'id': 'exits', 'title': T['exits'], 'on': True}]
+    lists = [(T['places'], rows), (T['exits'], exits)]
+    words = {'picker_help': T['picker_help'], 'map_help': T['map_help'], 'all_points': T['all_points']}
+    return layer_map_html(uid, (w, h), cm['title'], images, layers, '', pins, panels, lists, words=words, picker_line='"cx": {x}, "cy": {y}',
+                          start=cm.get('start', ''))
 
 
 # --------------------------------------------------------------------------- lore links
@@ -290,6 +372,9 @@ def build(b, m):
             landmarks.setdefault(p['in'], []).append(p)
 
     panels, pins, lists = {}, [], []
+    cities = {c['city']: c for c in data.get('city_maps', [])}   # cities with a map of their own (#219)
+    extra_sources = []
+    hits, inside_marks = {}, {}
     md = [f'# {data["title"]}', '', data['blurb'], '']
     links = {}
     for p in places:
@@ -325,14 +410,19 @@ def build(b, m):
                 md_line += f'. [{link["label"]}]({link["url"]})' + (' (Behind The Scenes)' if link['bts'] else '')
             md.append(md_line)
             marks = sorted(landmarks.get(p['id'], []), key=lambda l: (not l.get('n'), l.get('n', '').zfill(3), m.alpha_key(l['name'])))
+            if p['id'] in cities:
+                inside_marks[p['id']] = marks
             if marks:
                 lis, shown = '', set()
                 for l in marks:
-                    md.append(f'  - {"#" + l["n"] + " " if l.get("n") else ""}{l["name"]} (X {l["x"]}, Y {l["y"]})')
+                    md.append(f'  - {"#" + l["n"] + " " if l.get("n") else ""}{l["name"]} (X {l["x"]}, Y {l["y"]}'
+                              + (f'; on the {p["name"]} city map X {l["cx"]}, Y {l["cy"]}' if 'cx' in l else '') + ')')
                     if (l.get('n'), l['name']) in shown:   # several buildings under one name (six Crossing Buildings): one line
+                        hits[l['id']] = hits.get(next(k['id'] for k in marks if (k.get('n'), k['name']) == (l.get('n'), l['name'])))
                         continue
                     shown.add((l.get('n'), l['name']))
                     hit = lore.by_url(l['lore'], l['name']) if l.get('lore') else lore.inside(l['name'], link, p['name'], l.get('n'))
+                    hits[l['id']] = hit
                     num = f'<span class="layer-map__num" translate="no">#{esc(l["n"])}</span> ' if l.get('n') else ''
                     if hit:
                         page, _, anchor = hit['url'].partition('#')
@@ -342,8 +432,12 @@ def build(b, m):
                     else:
                         lis += f'<li>{num}{esc(l["name"])}</li>'
                 inside = f'<h4>{esc(T["inside"])} {esc(p["name"])}</h4><ul class="layer-map__inside">{lis}</ul>'
+            city_btn = ''
+            if p['id'] in cities:
+                city_btn = (f'<p class="layer-map__sub-line"><button type="button" class="layer-map__sub-open" data-sub-open="{esc(p["id"])}">'
+                            f'{esc(CITY_WORDS["button"])}</button> <span>{esc(CITY_WORDS["button_note"])}</span></p>')
             panels[p['id']] = (f'<h3><span>{esc(p["name"])}</span>{xy(p)}</h3><p class="layer-map__kind">{esc(KIND[kind])}</p>{zoom(p)}'
-                               + (f'<dl class="layer-map__facts">{facts}</dl>' if facts else '') + f'{inside}'
+                               + (f'<dl class="layer-map__facts">{facts}</dl>' if facts else '') + city_btn + f'{inside}'
                                + (_more(link, T['more'], T['bts']) if link else f'<p class="layer-map__none">{esc(T["no_notes"])}</p>'))
             pins.append({'id': p['id'], 'x': p['x'], 'y': p['y'], 'label': p['name'], 'cls': kind, 'layer': 'places'})
             rows.append((p['id'], p['name']))
@@ -482,7 +576,19 @@ def build(b, m):
              f'(<span translate="no">{esc(sc.get("grid_area", ""))}</span>, <span translate="no">{esc(sc.get("grid_pop", ""))}</span>), so the whole map is about '
              f'{W * sc["km_per_px"]:,.0f} by {H * sc["km_per_px"]:,.0f} Km. {esc(sc.get("note", ""))}</p>') if sc.get('km_per_px') else ''
     after = (f'<div data-needs="water"><ul class="layer-map__key">{key}</ul><p class="layer-map__caption">{esc(water.get("bands_note", ""))}</p></div>') if key else ''
-    html = layer_map_html('world-map', (W, H), data['title'], images, data['layers'], svg, pins, panels, lists, extra_tools=numbers_tool + bands_tool, note=note, after=after)
+    subs = []
+    for cid, cm in cities.items():   # each city map (#219): the same component, over the city's own picture
+        pic = _city_picture(b, m, cm['picture'])
+        alt = m.ALT.get(cm['picture'], {}).get('alt') or cm['title']
+        subs.append({'id': cid, 'title': cm['title'],
+                     'html': city_map_html(f'city-map-{cid}', cm, by_id[cid], inside_marks.get(cid, []), hits, pic, alt, {'more': T['more'], 'bts': T['bts']})})
+        md += [f'## {cm["title"]}', '', f'![{alt}]({pic["src"] if pic else ""})', '',
+               'Ways out, written in Vraki on the city map: ' + ', '.join(f'{e["name"]} (X {e["x"]}, Y {e["y"]})' for e in cm.get('exits', [])) + '.', '']
+        p_src = cm['picture']
+        if p_src not in data['pictures'].values():
+            extra_sources.append(p_src)
+    html = layer_map_html('world-map', (W, H), data['title'], images, data['layers'], svg, pins, panels, lists, extra_tools=numbers_tool + bands_tool, note=note, after=after,
+                          subs=subs)
 
     p = m.Page('/lore/map/', data['title'], 'World Lore', desc=data['blurb'])
     src_note = (f'<p class="src">Points, roads and regions: <a href="{m.GH_BLOB}{quote("content/world-map.json")}" translate="no">content/world-map.json</a> and '
@@ -494,7 +600,7 @@ def build(b, m):
     p.md_public = '\n'.join(md)
     p.extra_css = ['/css/layer-map.css']
     p.extra_js = ['/js/layer-map.js']
-    p.sources = [data['pictures']['plain'], data['pictures']['names']]
+    p.sources = [data['pictures']['plain'], data['pictures']['names']] + extra_sources
     p.card = data['blurb']
     p.body_class = 'page-map'
     p.search.append({'t': data['title'], 'u': '/lore/map/', 's': 'World Lore', 'x': data['blurb'], 'b': False})

@@ -463,6 +463,6 @@ html[data-theme="light"] .pixel-loader { --loader-bubble: var(--ink); --loader-i
 .world-map-open a { font-weight: 700; }
 .page-map .content { max-width: none; }
 .page-map main { max-width: 96rem; }
-.layer-map { --layer-map-card: var(--card); --layer-map-line: var(--line); --layer-map-ink: var(--ink); --layer-map-muted: var(--ink2); --layer-map-accent: var(--tan); }
+.layer-map, .layer-map-sub { --layer-map-card: var(--card); --layer-map-line: var(--line); --layer-map-ink: var(--ink); --layer-map-muted: var(--ink2); --layer-map-accent: var(--tan); }
 .stroke-practice__pick, .stroke-practice__pick option, .stroke-practice__pick optgroup { background: var(--bg); color: var(--ink); }
 .playground-deleted { color: var(--green); font-weight: 700; }
