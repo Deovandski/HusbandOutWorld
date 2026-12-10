@@ -89,3 +89,5 @@ See T1 to T4.
 ## The Vraki Calendar's questions (2026-12-09, issue #208)
 
 The Buhraies heading "Naked Bruntos Time (~2,100 B.G. - ~855 B.C.)" was a typo for B.G. Asked whether to fix it on the website only or in the doc itself, the author answered: "yes. Fix on both." The heading in `Legacy/Behind The Scenes/World Lore/World Timeline.md` now reads "~855 B.G.", and the website follows it.
+
+The Humans line "In 570 A. D., the Kingdom of Tolerideme was winning the war against Sanbi…" was a typo for A.G. too. Asked on 2026-12-10 whether it is A.G. and whether to correct the doc as with "B.C.", the author answered: "Yes." The line in the doc now reads "In 570 A.G.".

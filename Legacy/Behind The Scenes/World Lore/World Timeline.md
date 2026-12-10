@@ -314,7 +314,7 @@
   * \~420 A.G. Newland was discovered.  
   * \~470 A.G a previous Sanbi King decided to build a city on the Waterfall, which was a small village at this point, as a war measure against Tolerideme by flooding them, which did somewhat work.  
   * \~490 A.G. Old Fuhrair became a mining town.  
-  * In 570 A. D., the Kingdom of Tolerideme was winning the war against Sanbi, and so it decided to march on Gandew, and a great war between the three kingdoms began.  
+  * In 570 A.G., the Kingdom of Tolerideme was winning the war against Sanbi, and so it decided to march on Gandew, and a great war between the three kingdoms began.  
     * Flatland became a resting spot for the soldiers, especially to exchange information.  
     * Darfaries now were as flexible as Humans when it came to warfare, so it was not as easy.  
     * One after another, wars keep happening, but mostly end in a stalemate.  
