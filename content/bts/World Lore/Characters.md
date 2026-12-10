@@ -99,7 +99,7 @@ Born and raised in the Tolerideme Kingdom, to a lower-class family. He always ha
 
 He once wore a Sweet Sting costume to gather Black Honey, and it felt so empowering that he saved for about a year and a half to have a unique, chitin-looking armor made, which makes up for his slow reflexes and hides his face. People are trying to figure out who this crazy warrior is, and nobody knows it's Morika: in the armor, he becomes another persona, [The Stinger](#the-stinger).
 
-He's very subservient to [Neferteri](#neferteri-sanbi-royal) and models himself on her: he keeps no logbook, holding his notes and reports in his head, rehearsed to give the Queen just the right amount of information without wasting her time. He doesn't play mind games and isn't the experimental type: when he acts, he knows the outcome from practice. Very autistic, he's stuck doing things a certain way (killing with the spike of his Stinger helmet, for example). Even in disguise, he gives himself away by how instantly ready to fight and how aware of his surroundings he is.
+He's very subservient to [Neferteri](#neferteri-sanbi-royal) and models himself on her: he keeps no logbook, holding his notes and reports in his head, rehearsed to give the Queen just the right amount of information without wasting her time. He doesn't play mind games and isn't the experimental type: when he acts, he knows the outcome from practice. Very autistic, he's stuck doing things a certain way (killing with the spike of his Stinger helmet, for example). Even in disguise, he gives himself away by how instantly ready to fight and how aware of his surroundings he is. On a mission he takes the time to ensure no one tracks him: in Vol 4, it takes him five days to reach the hideout near Dead Fish. He's the type to know things down to the wire, so his estimates can be trusted.
 
 - **Race:** human.
 - **Birthday:** 1014 A.G. Asa 24th.
@@ -462,6 +462,8 @@ Her abilities weren't quite up to expectations, but her manipulation skills got 
 
 Her badge kept her birth name, Arukia Long-Bridge, because the Red Winga wanted her to have a solid backstory in case they needed that framing for a big job. The Sanbi Kingdom job was that job, so her badge was updated to **Arukia Sanbi**.
 
+In Vol 4 she carries [Harry](#harry-sanbi) from the hideout near Dead Fish to Forway South in eight days (1039 A.G. Paulin 83rd to 91st). [Laura](#laura-forway-white-bell) had her down for Sweetlake (Vol 3), but Emelia posts her to Sundeath instead, trusting her with a more lucrative info gathering.
+
 - **Race:** human.
 - **Birthday:** 1021 A.G. Paulin 11th.
 - **Attracted to:** humans who are clearly in shape, romantic, playful and tall, with long hair.
@@ -481,7 +483,7 @@ Her badge kept her birth name, Arukia Long-Bridge, because the Red Winga wanted 
 
 # Emelia Lakeeye Rich-Flower
 
-Her story is similar to [Arukia](#arukia-long-bridge)'s, except that it was [Laura](#laura-forway-white-bell) herself who took an interest in her. Laura gave her some freedom, so Emelia set up a front for her real business, to help with her dealings for the [Red Winga](/lore/factions/#red-winga): Emelia's Flowery Paradise, a flower shop in downtown Forway.
+Her story is similar to [Arukia](#arukia-long-bridge)'s, except that it was [Laura](#laura-forway-white-bell) herself who took an interest in her. Laura gave her some freedom, so Emelia set up a front for her real business, to help with her dealings for the [Red Winga](/lore/factions/#red-winga): Emelia's Flowery Paradise, a flower shop in downtown Forway. She has informants along the Sundeath wagon route: in Vol 4, that's how she learns that Arukia, in her new Red Winga face, never passed.
 
 - **Race:** human.
 - **Birthday:** 1018 A.G. Asa 44th.
@@ -679,7 +681,7 @@ A round, hairy dude who goes by "Lick, from the guild My-Veiny-Balls", a prank n
 
 The only son of the Royal guild of the Sanbi Kingdom; his father, Celerino, and his mother, both extremely jokey free spirits, passed away some time ago. He spent a good chunk of his teens exploring instead of going to school to become a better leader, so there are likely at least a few illegitimate children of his out there. He made friends along the way, but never told them who he was: he traveled as an adventurer under a fake name, "Juno Triangle Trader", and a fake appearance (adventurers are the easiest people to spot in Vraki). In 1013 A.G. he met [Gabiro](#gabiro-sanbi-royal) while visiting a brewery where Gabiro worked.
 
-At 20, passing through Sundeath, he met his destiny: [Neferteri](#neferteri-sanbi-royal), the most exotic and beautiful girl he had ever seen. They had some trouble, since she was to become the next Pharaoh, but she chose to flee it all and live in Sanbi with her true love. He became king in 1015 A.G. He loves his daughters all equally, but wishes he'd had at least one prince. He wears a white cape, with no beard, maybe fine stubble.
+At 20, passing through Sundeath, he met his destiny: [Neferteri](#neferteri-sanbi-royal), the most exotic and beautiful girl he had ever seen. They had some trouble, since she was to become the next Pharaoh, but she chose to flee it all and live in Sanbi with her true love. He became king in 1015 A.G. He loves his daughters all equally, but wishes he'd had at least one prince. [Yacamim](#yacamim-sanbi-royal) and [Maiara](#maiara-sanbi-royal) are his and Neferteri's by blood. He wears a white cape, with no beard, maybe fine stubble.
 
 He knows [Harry](#harry-sanbi) only as the Sanbi Eye, and nothing about the experiments or [Eori](#eori-sanbi-royal). He approved Gabiro's project because [Maiara](#maiara-sanbi-royal) wanted a husband "to her specifications".
 
@@ -702,9 +704,11 @@ He knows [Harry](#harry-sanbi) only as the Sanbi Eye, and nothing about the expe
 
 # Neferteri Sanbi Royal
 
-She grew up to become the next Pharaoh, until she met the love of her life. She disliked the idea of being Pharaoh anyway: she could only marry one of her brothers, and she more or less disliked all of them. She was sick of Sundeath, and fell in love with the fantasy the moment she saw [Itagiba](#itagiba-sanbi-royal). The more [Gamal](#gamal-sundeath-pharaohs) resisted her love, the stronger it grew, until she fled to Sanbi with Itagiba. Soon after, Itagiba was given the throne, and her experience and education helped him and the Sanbi Kingdom immensely.
+She grew up to become the next Pharaoh, until she met the love of her life. She disliked the idea of being Pharaoh anyway: she could only marry one of her brothers, and she more or less disliked all of them. She was sick of Sundeath, and fell in love with the fantasy the moment she saw [Itagiba](#itagiba-sanbi-royal): she was fifteen when they met, in 1014 A.G. The more [Gamal](#gamal-sundeath-pharaohs) resisted her love, the stronger it grew, until she fled to Sanbi with Itagiba. Soon after, Itagiba was given the throne, and her experience and education helped him and the Sanbi Kingdom immensely.
 
-As Queen of Sanbi, she gathered a group of loyal followers who do her bidding, mainly to keep her image, and her children's, in check, though she has mostly given up on [Yacamim](#yacamim-sanbi-royal) and [Maiara](#maiara-sanbi-royal). Her siblings still hold a grudge: one of her brothers recently died, not of old age, but because she didn't marry him, and he stayed stuck in limerence for decades. She thinks little of [Harry](#harry-sanbi) as a person.
+As Queen of Sanbi, she gathered a group of loyal followers who do her bidding, mainly to keep her image, and her children's, in check, though she has mostly given up on [Yacamim](#yacamim-sanbi-royal) and [Maiara](#maiara-sanbi-royal). Her siblings still hold a grudge: one of her brothers recently died, not of old age, but because she didn't marry him, and he stayed stuck in limerence for decades. His name was Seti. She thinks little of [Harry](#harry-sanbi) as a person.
+
+She never meets her agents at the place her letter names: she catches them on the approach road. For the explosion, she blames Gandew as the single villain, out of her grievance against anyone outside her version of reality.
 
 - **Race:** human.
 - **Birthday:** 999 A.G. Moacir 42nd.
@@ -860,7 +864,7 @@ Left at an orphanage in Sanbi. One day [Gabiro](#gabiro-sanbi-royal) noticed his
 
 Born in Sanbi on 1017 A.G. Asa 10th and raised there by parents with a Tier III profession: her mother, [Coema](#coema-sanbi-half-cruro), was the King-maid before her. She loved helping in the kitchen and decided to become a chef (1028 A.G.). At school, she took a few off-the-clock "cooking lessons" on how to warm up boys' sausages, and one of the boys was an accountant: she fell in love with accounting instead of the boy, and graduated in both (1036 A.G.). Coema knew she would grow into the role of King-maid and gave her a chance as a maid (1036 A.G.). Thanks to her outstanding knowledge, looks and playfulness, Coema promoted her to King-maid on 1038 A.G. Asa 9th, the day before her birthday. On 1038 A.G. Asa 77th, passing through Forway, she found [Arukia](#arukia-long-bridge) and hired her at the drop of a hat.
 
-Since Vol 1, she's no longer as subservient: she has more sass, pushes back, and would do it again to protect the people she cares about. [Neferteri](#neferteri-sanbi-royal) can still get her to comply with sweet talk and moves that look good for her maids (and Harry). As King-maid, she has no control over the general or the city guard. Sanbi gossips that she's becoming "Coema 2.0", which is kind of true, and Neferteri hates it. She knows every maid's name, and even how to spell it.
+Since Vol 1, she's no longer as subservient: she has more sass, pushes back, and would do it again to protect the people she cares about. [Neferteri](#neferteri-sanbi-royal) can still get her to comply with sweet talk and moves that look good for her maids (and Harry). As King-maid, she has no control over the general or the city guard. Sanbi gossips that she's becoming "Coema 2.0", which is kind of true, and Neferteri hates it. She knows every maid's name, and even how to spell it. In Vol 4 (1039 A.G. Paulin 91st) she steps up a notch, being "Coema" even more than before, and demands the Kingdom Alert be raised to a Level Four: that's the moment she oversteps, and Neferteri puts her in her place and calls her "Coema".
 
 - **Race:** human.
 - **Birthday:** 1017 A.G. Asa 10th.
@@ -881,7 +885,7 @@ Since Vol 1, she's no longer as subservient: she has more sass, pushes back, and
 
 # Coema Sanbi Half-Cruro
 
-Coema grew up in Sanbi and was King-maid before handing the position to [Eiri](#eiri-sanbi-royal). She created and standardized the Sanbi maid uniform. She met a lovely gentleman from Forway and had Eiri, but as time passed, their love burned out. She was rather carefree with her maids, but to her credit, it formed a league of maids very loyal to the Sanbi Kingdom. Now retired, she helps out the city and the people she loves, especially Cruros: she's a friend of [Kiko](#kiko-sanbi-half-cruro), and helped his Half-Cruro guild shine (hence the Half-Cruro in her name). [Neferteri](#neferteri-sanbi-royal) passionately dislikes her: Coema often challenged her authority and dismantled her mind games, more directly and intensely than Neferteri's cold, superior style. She has moved to Newland.
+Coema grew up in Sanbi and was King-maid before handing the position to [Eiri](#eiri-sanbi-royal). She created and standardized the Sanbi maid uniform. She met a lovely gentleman from Forway and had Eiri, but as time passed, their love burned out. She was rather carefree with her maids, but to her credit, it formed a league of maids very loyal to the Sanbi Kingdom. Now retired, she helps out the city and the people she loves, especially Cruros: she's a friend of [Kiko](#kiko-sanbi-half-cruro), and helped his Half-Cruro guild shine (hence the Half-Cruro in her name). [Neferteri](#neferteri-sanbi-royal) passionately dislikes her: Coema often challenged her authority and dismantled her mind games, more directly and intensely than Neferteri's cold, superior style. She has moved to Newland, and she's there for a reason: she overstepped with Neferteri enough times to necessitate dismissal.
 
 - **Race:** human.
 - **Birthday:** 987 A.G. Paulin 29th.
@@ -1052,7 +1056,7 @@ A simple man with a simple life. His wife died early, and with few resources, he
 
 Things got bad enough that, closer to 1025 A.G., loan sharks took Itanema over those debts; that is how he ended up working for Queen Neferteri: it was a way for him to pay up the debt and give the best future for his daughter. Sinoi was in quite the debt: around 1030 A.G., Neferteri paid it all off, to both Forway and the loan sharks, and in exchange Sinoi is her pawn, to do with as she pleases. He can sense which fish are biting, and the weather days ahead: that is his Wozefaries blood, and in a sense his own interface to the soul. It is one of the reasons Neferteri began to rely on him, as he kept out of trouble and always survived whatever she requested of him.
 
-He doesn't dwell on why he's doing something, and doesn't probe at all: he simply doesn't care. While the real [Harry](#harry-sanbi) was being experimented on, Sinoi wore Harry's fake skin (the Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom; only Neferteri knew. In Vol 4 he has gone missing: Neferteri suspects a third party, or that he soul-died without anyone noticing, since he's old.
+He doesn't dwell on why he's doing something, and doesn't probe at all: he simply doesn't care. While the real [Harry](#harry-sanbi) was being experimented on, Sinoi wore Harry's fake skin (the Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom; only Neferteri knew. He can't write, so his reports as the Sanbi Eye were dictated to village chiefs and sent under his mark; the last one is dated 1039 A.G. Paulin 52nd (Vol 3, Chapter V). In Vol 4 he has gone missing: Neferteri suspects a third party, or that he soul-died without anyone noticing, since he's old.
 
 - **Race:** human, with Wozefaries (a higher percentage than usual).
 - **Birthday:** 965 A.G. Asa 12th.

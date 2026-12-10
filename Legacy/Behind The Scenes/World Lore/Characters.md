@@ -363,6 +363,8 @@
   * Doesn't play mind games and isn't the experimental type: when he acts, he knows the outcome from practice.  
   * Very autistic and stuck doing things a certain way (e.g., killing with the spike of his Stinger helmet).  
   * Even in disguise, he gives himself away by how instantly ready to fight and how aware of his surroundings he is. (See World Lore Q&A › Vol 4 Draft 2, Q22.)  
+  * On a mission he takes the time to ensure no one tracks him. In Vol 4 it takes him five days to reach the hideout near Dead Fish. (See World Lore Q&A › Vol 4 Draft 3, D3.)  
+  * He is the type to know things down to the wire, so his estimates can be trusted. (See World Lore Q&A › Vol 4 Draft 3, D3.)  
 * **Stats**  
   * **Book 1**  
     * **Age**: 25  
@@ -1497,6 +1499,8 @@
     * 1038 A.G. Asa 77th Eiri found and hired her.  
     * 1038 A.G. Asa 83th she passed through her parents' place to sleep on the way to Sanbi Kingdom.  
     * It turned out to be a bit more complicated than that but oh well.  
+  * In Vol 4 she carries Harry from the hideout near Dead Fish to Forway South in eight days (1039 A.G. Paulin 83rd to 91st). (See World Lore Q&A › Vol 4 Draft 3, D5.)  
+  * Laura had her down for Sweetlake (Vol 3), but Emelia posts her to Sundeath instead: Emelia is giving her more trust to tackle a more lucrative info gathering. (See World Lore Q&A › Vol 4 Draft 3, D6.)  
 * **Stats**  
   * **Book 1**  
     * **Age**: 18  
@@ -1559,6 +1563,7 @@
   * Similar story to Arukia, but it was Laura herself that took an interest in her.   
     * Laura gave her flexibility, so she created a front for her true real business to assist with her dealings with Red Winga.  
   * The name of her floral shop is Emelia’s Flowery Paradise in downtown Forway.  
+  * Has informants along the Sundeath wagon route. In Vol 4 that is how she learns that Arukia, in her new Red Winga face, never passed. (See World Lore Q&A › Vol 4 Draft 3, D6.)  
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
@@ -2244,6 +2249,7 @@
   * Wears a white cape. No beard, maybe fine stubble.  
   * Traveled as an adventurer under a fake name and appearance (adventurers are the easiest people to spot in Vraki).  
   * Only knows Harry as the Sanbi Eye, nothing about the experiments or Eori. He approved Gabiro's project because Maiara wanted a husband "to her specifications". (See World Lore Q&A › Vol 4 Draft 2, Q24.)  
+  * Yacamim and Maiara are his and Neferteri's by blood. (See World Lore Q&A › Vol 4 Draft 3, D7.)  
 * **Stats**  
   * **Book 1**  
     * **Age**: 45  
@@ -2318,7 +2324,11 @@
     * She did mostly give up on Yacamim & Maiara though.  
   * She was sick of Sundeath, fell in love with the fantasy when she saw Itagiba, and was whisked away to Sanbi.  
   * Her siblings still hold a grudge. One of her brothers recently died, not of old age, but because she didn't marry him and he stayed stuck in limerence for decades.  
+    * His name was Seti. (See World Lore Q&A › Vol 4 Draft 3, D8.)  
   * She thinks little of Harry as a person. (See World Lore Q&A › Vol 4 Draft 2, Q21.)  
+  * She was fifteen when she met Itagiba, in 1014 A.G. (See World Lore Q&A › Vol 4 Draft 3, D7.)  
+  * Never meets her agents at the place her letter names: she catches them on the approach road. (See World Lore Q&A › Vol 4 Draft 3, D4.)  
+  * For the explosion she blames Gandew as the single villain, out of her grievance against anyone outside her version of reality. (See World Lore Q&A › Vol 4 Draft 3, D9.)  
 * **Stats**  
   * **Book 1**  
     * **Age**: 40  
@@ -2798,6 +2808,7 @@
   * As King-maid, she has no control over the general or the city guard.  
   * Sanbi gossips that she is becoming "Coema 2.0", which is kinda true. Neferteri hates it.  
   * Knows every maid's name, even how to spell it. (See World Lore Q&A › Vol 4 Draft 2, Q23.)  
+  * In Vol 4 (1039 A.G. Paulin 91st) she steps up a notch, being "Coema" even more than before, and demands the Kingdom Alert be raised to a Level Four. That is the moment she oversteps: Neferteri puts her in her place and calls her "Coema". (See World Lore Q&A › Vol 4 Draft 3, D1.)  
 * **Stats**  
   * **Book 1**  
     * **Age**: 22  
@@ -2867,6 +2878,7 @@
   * Now she is retired, and helps out the city, and people, that she loves. Especially Cruros.  
   * Neferteri passionately dislikes her: Coema often challenged her authority and dismantled her mind games, more directly and intensely than Neferteri's cold, superior style.  
   * Moved to Newland. (See World Lore Q&A › Vol 4 Draft 2, Q23.)  
+  * She is in Newland for a reason: she overstepped with Neferteri enough times to necessitate dismissal. (See World Lore Q&A › Vol 4 Draft 3, D1.)  
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
@@ -3398,6 +3410,7 @@
   * Does not dwell in the why of doing something. Is not probing at all as he simply does not care.  
   * While the real Harry was being experimented on, Sinoi wore Harry's fake skin (Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom. Only Neferteri knew.  
   * In Vol 4 he has gone missing. Neferteri presumes a third party, or that he soul-died without anyone noticing, since he is old. (See World Lore Q&A › Vol 4 Draft 2, Q27.)  
+  * He can't write: his reports as the Sanbi Eye were dictated to village chiefs and sent under his mark. The last one is dated 1039 A.G. Paulin 52nd (Vol 3, Chapter V). (See World Lore Q&A › Vol 4 Draft 3, D2.)  
 * **Stats**  
   * **Book 2**  
     * **Age**: 74  
