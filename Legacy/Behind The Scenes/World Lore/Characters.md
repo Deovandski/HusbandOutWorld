@@ -599,6 +599,7 @@
 * **Isekai History (Prior to Story)**  
   * Born in Sanbi, raised by a poor family in the slums. He found his way into a better life by talking his way into it, and then scoring a contract with Nefertari by being one of her agents.  
   * Vol 3 he is a Neferteri agent and acts as the random guy instigating things on Chapter 1\.  
+  * The letters sent to Sanbi Castle under Harry's name were Posaqui writing: Sinoi, as the Sanbi Eye, would chit chat with village chiefs and then summarize to Posaqui and Namia. (See World Lore Q&A › Vol 4 Draft 3, D2.)  
 * **Stats**  
   * **Book 3**  
     * **Age**: ?  
@@ -3220,6 +3221,7 @@
   * She hates talking with people and having herself being exposed, so she loves using nari gels. No one knows for sure her original appearance at this point since she seems to be tweaking her appearance to look closer to Neferteri slowly.  
 * **Isekai History (Prior to Story)**  
   * Born in Sundeath, and raised as a member of the servant families of the pharaoh. She crossed paths with Neferteri in one of her visits, and decided to follow her instead. Has been working on Sanbi ever since. Not adventurer  
+  * With Posaqui, she took the summaries of Sinoi, who as the Sanbi Eye would chit chat with village chiefs; Posaqui wrote them into the letters sent to Sanbi Castle under Harry's name. (See World Lore Q&A › Vol 4 Draft 3, D2.)  
 * **Stats**  
   * **Book ?**  
     * **Age**: ?  
@@ -3410,7 +3412,7 @@
   * Does not dwell in the why of doing something. Is not probing at all as he simply does not care.  
   * While the real Harry was being experimented on, Sinoi wore Harry's fake skin (Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom. Only Neferteri knew.  
   * In Vol 4 he has gone missing. Neferteri presumes a third party, or that he soul-died without anyone noticing, since he is old. (See World Lore Q&A › Vol 4 Draft 2, Q27.)  
-  * He can't write: his reports as the Sanbi Eye were dictated to village chiefs and sent under his mark. The last one is dated 1039 A.G. Paulin 52nd (Vol 3, Chapter V). (See World Lore Q&A › Vol 4 Draft 3, D2.)  
+  * He can't write, and as the Sanbi Eye he himself did not send anything. He would just chit chat with village chiefs and then summarize to Posaqui and Namia. The letters sent to Sanbi Castle under Harry's name were Posaqui writing instead. The last one is dated 1039 A.G. Paulin 52nd (Vol 3, Chapter V). (See World Lore Q&A › Vol 4 Draft 3, D2.)  
 * **Stats**  
   * **Book 2**  
     * **Age**: 74  

@@ -180,7 +180,7 @@ A bit sassy and straightforward, like [Itagiba](#itagiba-sanbi-royal): she's his
 
 # Posaqui Sanbi
 
-Born in Sanbi and raised by a poor family in the slums, he talked his way into a better life, and landed a contract as one of [Neferteri](#neferteri-sanbi-royal)'s agents. He's a young starter, only 16 in 1039, but despite being so precocious, he's incredibly talented and serious about his contracts, which makes almost everyone think he's older. In Vol 3, as her agent, he's the random guy stirring things up in Chapter 1.
+Born in Sanbi and raised by a poor family in the slums, he talked his way into a better life, and landed a contract as one of [Neferteri](#neferteri-sanbi-royal)'s agents. He's a young starter, only 16 in 1039, but despite being so precocious, he's incredibly talented and serious about his contracts, which makes almost everyone think he's older. In Vol 3, as her agent, he's the random guy stirring things up in Chapter 1. He also wrote the letters sent to Sanbi Castle under Harry's name: [Sinoi](#sinoi-sanbi-east), as the Sanbi Eye, would chitchat with village chiefs and then summarize to Posaqui and [Namia](#namia-sundeath).
 
 - **Race:** human; born male, effeminate.
 - **Birthday:** 1023 A.G. Asa 33rd.
@@ -991,7 +991,7 @@ His parents had many children, which left them carefree with them, for lack of t
 
 # Namia Sundeath
 
-Born in Sundeath and raised in one of the Pharaoh's servant families, she crossed paths with [Neferteri](#neferteri-sanbi-royal) on one of her visits and decided to follow her instead. She has worked in Sanbi ever since. Not an adventurer.
+Born in Sundeath and raised in one of the Pharaoh's servant families, she crossed paths with [Neferteri](#neferteri-sanbi-royal) on one of her visits and decided to follow her instead. She has worked in Sanbi ever since. Not an adventurer. With [Posaqui](#posaqui-sanbi), she took the summaries of [Sinoi](#sinoi-sanbi-east), who as the Sanbi Eye would chitchat with village chiefs; Posaqui wrote them into the letters sent to Sanbi Castle under Harry's name.
 
 - **Race:** human.
 - **Birthday:** 1015 A.G. Paulin 27th.
@@ -1056,7 +1056,7 @@ A simple man with a simple life. His wife died early, and with few resources, he
 
 Things got bad enough that, closer to 1025 A.G., loan sharks took Itanema over those debts; that is how he ended up working for Queen Neferteri: it was a way for him to pay up the debt and give the best future for his daughter. Sinoi was in quite the debt: around 1030 A.G., Neferteri paid it all off, to both Forway and the loan sharks, and in exchange Sinoi is her pawn, to do with as she pleases. He can sense which fish are biting, and the weather days ahead: that is his Wozefaries blood, and in a sense his own interface to the soul. It is one of the reasons Neferteri began to rely on him, as he kept out of trouble and always survived whatever she requested of him.
 
-He doesn't dwell on why he's doing something, and doesn't probe at all: he simply doesn't care. While the real [Harry](#harry-sanbi) was being experimented on, Sinoi wore Harry's fake skin (the Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom; only Neferteri knew. He can't write, so his reports as the Sanbi Eye were dictated to village chiefs and sent under his mark; the last one is dated 1039 A.G. Paulin 52nd (Vol 3, Chapter V). In Vol 4 he has gone missing: Neferteri suspects a third party, or that he soul-died without anyone noticing, since he's old.
+He doesn't dwell on why he's doing something, and doesn't probe at all: he simply doesn't care. While the real [Harry](#harry-sanbi) was being experimented on, Sinoi wore Harry's fake skin (the Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom; only Neferteri knew. He can't write, and as the Sanbi Eye he sent nothing himself: he would just chitchat with village chiefs and then summarize to [Posaqui](#posaqui-sanbi) and [Namia](#namia-sundeath), and the letters sent to Sanbi Castle under Harry's name were Posaqui's writing. The last one is dated 1039 A.G. Paulin 52nd (Vol 3, Chapter V). In Vol 4 he has gone missing: Neferteri suspects a third party, or that he soul-died without anyone noticing, since he's old.
 
 - **Race:** human, with Wozefaries (a higher percentage than usual).
 - **Birthday:** 965 A.G. Asa 12th.

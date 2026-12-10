@@ -31,7 +31,7 @@ The Vol 4 manuscript and the Story Chronology are not in the repository yet. Rul
 | D8 | Neferteri's brother who died | Applied |
 | D9 | Gandew as the single villain | Applied |
 | D10 | Maicon | Already in the World Lore |
-| D11 | River Court, a new village | Waiting on Deovandski |
+| D11 | River Court, a new village | Applied |
 
 ---
 
@@ -64,12 +64,20 @@ The AI then drafted Neferteri's line, and he rewrote it (2026-12-09):
 **His answer** (2026-12-09)
 > ok
 
+**His correction** (2026-12-09, later the same day)
+> Also on Sinoi, someone else was writing the letters. The letters being sent to Sanbi Castle under Harry's name was Posaqui writing instead. Sinoi himself did not send anything. He would just chit chat with village chiefs and then summarize to Posaqui and Namia
+
+This replaces the AI's "dictated to village chiefs", which was written into the World Lore before he corrected it and is no longer there. The Vol 4 text was changed to match (II.3, IV.3, Epilogue).
+
 **Already in the World Lore**
 - *Characters.md › Sinoi:* "Does not know how to read"; wore Harry's fake skin as the Sanbi Eye; "In Vol 4 he has gone missing."
 - *Vol 3, Chapter V:* "Harry's last letter, in the fifty-second"; he left Green Sea toward Depoint and never arrived.
+- *Characters.md › Sinoi:* "Only Neferteri knew" that the Sanbi Eye was Sinoi, until she revealed it to her agents (Vol 4 Draft 2, Q27). The correction does not change that, so the World Lore does not say Posaqui and Namia knew whose words they were writing down.
 
 **Applied**
-- *Characters.md › Sinoi:* He can't write: his reports as the Sanbi Eye were dictated to village chiefs and sent under his mark. The last one is dated 1039 A.G. Paulin 52nd (Vol 3, Chapter V).
+- *Characters.md › Sinoi:* He can't write, and as the Sanbi Eye he himself did not send anything. He would just chit chat with village chiefs and then summarize to Posaqui and Namia. The letters sent to Sanbi Castle under Harry's name were Posaqui writing instead. The last one is dated 1039 A.G. Paulin 52nd (Vol 3, Chapter V).
+- *Characters.md › Posaqui:* The letters sent to Sanbi Castle under Harry's name were Posaqui writing: Sinoi, as the Sanbi Eye, would chit chat with village chiefs and then summarize to Posaqui and Namia.
+- *Characters.md › Namia:* With Posaqui, she took the summaries of Sinoi, who as the Sanbi Eye would chit chat with village chiefs; Posaqui wrote them into the letters sent to Sanbi Castle under Harry's name.
 
 ---
 
@@ -235,31 +243,28 @@ The draft mentions "the river court" twice (a trade manifest; Sinoi's last sight
 **Already in the World Lore**
 - Nothing. On the World Map, x 2519, y 1042 is in the forest east of Sanbi Castle, at the lower end of the river whose branches run down from Dead Fish, Fishing Tree and Green Sea, south-west of Depoint.
 
-**Proposal**
-In `content/world-map.json` › `"places"`, add:
-```
-{"id": "river-court", "name": "River Court", "kind": "village", "x": 2519, "y": 1042},
-```
-In *Villages.md*, add a new entry in its alphabetical place:
-```
-# **River Court**
+**Asked** (2026-12-09), with a proposed map line and Villages entry
+> 1. Is the name about the river? My guess is that the "court" is the yard where cargo coming down the river is counted before it goes on to Sanbi.
+> 2. Does it host anything (a toll, a market, a lighthouse), or is it just a village?
 
-* **Isekai History**
-  * Village to the east of Sanbi, at the lower end of the river that runs down from Dead Fish, Fishing Tree and Green Sea.
-  * Trade manifests from River Court reach the Monarchy office at Sanbi Castle (Vol 4, Chapter II).
-* ## **Food/Drink**
-  * ### None
-    * None
-* **Visual Reference**
-  *
-```
-**Questions for you**
-1. Is the name about the river? The AI's guess, not applied: the "court" is the yard where cargo coming down the river is counted before it goes on to Sanbi.
-2. Does it host anything (a lighthouse, a toll, a market), or is it just a village?
+**His answer** (2026-12-09)
+> Is the name about the river? This one is about a literal village with a famous village, so famous that nobody remembers the name of the village so the name stuck. Does it host anything? The famous courtyard of a family of […] people that spends way too much time and […] on it...
 
-**Approval notes**
-- [ ] Approved as written · [ ] Approved with changes · [ ] Rejected
-- Notes:
+He then asked for two clinical terms to be kept out and for the family to be described the way an average joe would: "Use something an average joe would decribe it". Those terms are the two "[…]" above; they stand for people who fixate on one thing and need it to be just so.
+
+**How the AI read it**
+- "A famous village" in his first sentence is read as "a famous courtyard", which is what his second sentence calls it.
+- The AI's guess about a cargo yard was not taken up, so it is not in the World Lore.
+- He did not say why the courtyard is called "River", so the entry does not say either. That the village is by a river comes from the map.
+
+**Applied**
+- `content/world-map.json` › `"places"`: `{"id": "river-court", "name": "River Court", "kind": "village", "x": 2519, "y": 1042}`, and a line under `"decided"`.
+- *Villages.md › Sanbi Region:* a new entry, **River Court**, in its alphabetical place:
+  - Village to the east of Sanbi, at the lower end of the river that runs down from Dead Fish, Fishing Tree and Green Sea. South-west of Depoint. *(From the map.)*
+  - A literal village with a famous courtyard, so famous that nobody remembers the name of the village so the name stuck.
+  - The famous courtyard belongs to a family that is obsessed with it: everything has to be just so, and they spend way too much time on it and on little else. *(The AI's average-joe wording of his answer.)*
+  - A trade manifest from River Court reaches Neferteri’s desk at the Monarchy Department in Vol 4, Chapter II. *(From the Vol 4 text.)*
+- The entry has no picture, and no food or drink, until he gives them.
 
 ---
 
