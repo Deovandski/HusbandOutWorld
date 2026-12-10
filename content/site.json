@@ -596,6 +596,27 @@
     "tabs_label": "Volume",
     "hint": "Press a chapter to open or close its subs, and a time to see it on the Time Keeper."
   },
+  "calendar": {
+    "_about": "The Vraki Calendar (#204, tools/vraki_calendar.py): its own page, and the fifth tab of the Story Chronology. 'workbook' and 'sheet' give the months, the weekdays and the Earth date each month starts on; 'year' is the year shown first; 'docs' are the notes (under Legacy/Behind The Scenes) the build reads for dates; 'skip_year_lines' are lines that name a year but are not events; a date with no year is shown every year when its line says so (every, annual, yearly), and otherwise in 'year' with the 'no_year' note; 'kinds' names each kind of item; 'link_from' is the page that links to the calendar.",
+    "workbook": "Legacy/Behind The Scenes/Spreadsheets/World Calendar & UOM.xlsx",
+    "sheet": "Gregorian Calendar Comparison",
+    "year": 1039,
+    "url": "/lore/calendar/",
+    "title": "Vraki Calendar",
+    "tab": "Vraki Calendar",
+    "lede": "The Vraki year, day by day: four months, five-day weeks, and what happened when.",
+    "desc": "The Vraki Calendar of #HusbandOutWorld: every story event, birthday and date in the author's notes, on its day.",
+    "public_note": "The Vraki Calendar is in Behind The Scenes: it shows the story's events and the author's full notes, with spoilers.",
+    "hint": "Pick a year, then press a day to see what is written for it. Birthdays come back every year; lines that only name a year are listed on top.",
+    "open": "Open the Vraki Calendar",
+    "kinds": {"story": "Story", "birthday": "Birthday", "lore": "World Lore", "said": "Said in the story"},
+    "docs": ["World Lore/*.md", "Light Novel/*.md"],
+    "skip_year_lines": ["^Book \\d+:", "^Age:"],
+    "no_year": "No year is written: shown in the story's year",
+    "link_from": "/lore/the-world/",
+    "link_text": "Open the Vraki Calendar",
+    "link_note": ": every story event, birthday and date in the notes, on its day (Behind The Scenes)."
+  },
   "time_keeper": {
     "_about": "The Time Keeper pocket watch in the corner of every page (#202, tools/time_keeper.py). 'workbook' and 'sheet' hold the half timehunks and what each compares to; 'picture' is the author's Time Keeper; 'dial' is where its coloured ring is inside that picture, in the picture's own pixels (centre, inner and outer edge); 'start' is the minute of the day the first half timehunk begins (6am); 'more' is the page that explains how to read it.",
     "workbook": "Legacy/Behind The Scenes/Spreadsheets/World Calendar & UOM.xlsx",

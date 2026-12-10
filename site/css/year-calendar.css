@@ -1,0 +1,102 @@
+/* Year calendar (reusable component): see site/js/year-calendar.js for usage.
+   Theme: --year-calendar-line (borders), --year-calendar-head (header backgrounds), --year-calendar-accent (the picked
+   day, focus rings), --year-calendar-muted (small print), --year-calendar-rest (the weekend's columns), and a colour
+   per kind of item: --year-calendar-story, --year-calendar-birthday, --year-calendar-lore, --year-calendar-said,
+   --year-calendar-year. They fall back to the page's own colours. */
+.year-calendar {
+  --yc-line: var(--year-calendar-line, var(--line, rgba(127, 127, 127, .35)));
+  --yc-head: var(--year-calendar-head, var(--bg2, rgba(127, 127, 127, .12)));
+  --yc-accent: var(--year-calendar-accent, var(--accent, #3a62c4));
+  --yc-muted: var(--year-calendar-muted, var(--ink2, #6b7280));
+  --yc-rest: var(--year-calendar-rest, rgba(224, 164, 99, .16));
+  --yc-story: var(--year-calendar-story, var(--blue, #6a8fce));
+  --yc-birthday: var(--year-calendar-birthday, var(--pink, #ef7dea));
+  --yc-lore: var(--year-calendar-lore, var(--tan, #e0a463));
+  --yc-said: var(--year-calendar-said, var(--green, #3f9b53));
+  --yc-year: var(--year-calendar-year, var(--violet, #a76fbf));
+  font-family: var(--sans, system-ui, sans-serif);
+  font-size: .85em;
+  line-height: 1.45;
+  margin: 1rem 0 1.5rem;
+}
+.year-calendar [hidden] { display: none !important; }
+.year-calendar button, .year-calendar select { font: inherit; color: inherit; }
+.year-calendar :focus-visible { outline: 2px solid var(--yc-accent); outline-offset: 2px; }
+.year-calendar .year-calendar__h { font-family: inherit; font-size: 1.05em; margin: 0 0 .5rem; }
+.year-calendar ul, .year-calendar ol { list-style: none; margin: 0; padding: 0; }
+.year-calendar li { margin: 0; }
+.year-calendar p { margin: 0; }
+
+/* the year */
+.year-calendar__bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .6rem; padding-bottom: .6rem; border-bottom: 1px solid var(--yc-line); }
+.year-calendar__step { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--yc-line); background: none; cursor: pointer; }
+.year-calendar__step:hover { background: var(--yc-head); }
+[dir="rtl"] .year-calendar__step svg { transform: scaleX(-1); }
+.year-calendar__year { font-size: 1.35em; min-width: 7.5em; text-align: center; }
+.year-calendar__jump { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; margin-inline-start: auto; color: var(--yc-muted); }
+.year-calendar__jump select { min-height: 36px; padding: .2rem .5rem; border-radius: 8px; border: 1px solid var(--yc-line); background: var(--yc-head); color: inherit; }
+.year-calendar .year-calendar__legend { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin: .6rem 0 0; color: var(--yc-muted); }
+.year-calendar__legend li { display: inline-flex; align-items: center; gap: .35rem; }
+.year-calendar__dot { display: inline-block; flex: none; width: .5rem; height: .5rem; border-radius: 50%; background: var(--yc-muted); }
+.year-calendar__dot[data-kind="story"] { background: var(--yc-story); }
+.year-calendar__dot[data-kind="birthday"] { background: var(--yc-birthday); }
+.year-calendar__dot[data-kind="lore"] { background: var(--yc-lore); }
+.year-calendar__dot[data-kind="said"] { background: var(--yc-said); }
+
+/* lines that only name a year: on top, like an all-day row */
+.year-calendar__yearbox { margin-top: .8rem; padding: .6rem .7rem; border: 1px solid var(--yc-line); border-inline-start: 4px solid var(--yc-year); border-radius: 10px; background: var(--yc-head); }
+.year-calendar--ready .year-calendar__yearbox { max-height: 16rem; overflow-y: auto; }
+.year-calendar .year-calendar__years { display: grid; gap: .5rem; }
+
+/* the months */
+.year-calendar__months { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.6rem, 1fr)); gap: 1rem .9rem; margin-top: 1rem; align-items: start; }
+.year-calendar__note { font-weight: 400; color: var(--yc-muted); font-size: .9em; }
+.year-calendar .year-calendar__grid { display: table; width: 100%; border-collapse: separate; border-spacing: 2px; table-layout: fixed; margin: 0; }
+.year-calendar__grid th { padding: .15rem 0; font-weight: 600; font-size: .8em; text-align: center; color: var(--yc-muted); border: 0; background: none; }
+.year-calendar__grid th abbr { text-decoration: none; }
+.year-calendar__wd { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.year-calendar__grid td { padding: 0; border: 0; background: none; }
+.year-calendar__grid td[data-rest], .year-calendar__grid th[data-rest] { background: var(--yc-rest); border-radius: 6px; }
+.year-calendar__day {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  width: 100%; min-height: 2.1rem; padding: .1rem 0; cursor: pointer;
+  background: none; border: 1px solid transparent; border-radius: 6px; color: var(--yc-muted) !important;
+}
+.year-calendar__day:hover { background: var(--yc-head); }
+.year-calendar__day.has-items { color: inherit !important; font-weight: 700; border-color: var(--yc-line); }
+.year-calendar__day[aria-pressed="true"] { border-color: var(--yc-accent); box-shadow: inset 0 0 0 1px var(--yc-accent); background: var(--yc-head); }
+.year-calendar__dots { display: flex; gap: 2px; min-height: .4rem; }
+.year-calendar__dots .year-calendar__dot { width: .34rem; height: .34rem; }
+
+/* what is written */
+.year-calendar__list { margin-top: 1.2rem; padding-top: .9rem; border-top: 1px solid var(--yc-line); scroll-margin-top: 5rem; }
+.year-calendar__list .year-calendar__h { font-size: 1.2em; }
+.year-calendar__earth { color: var(--yc-muted); margin-bottom: .5rem !important; }
+.year-calendar__tools { margin-bottom: .6rem !important; }
+.year-calendar__whole { background: none; border: 1px solid var(--yc-line); border-radius: 999px; padding: .25rem .8rem; min-height: 32px; cursor: pointer; }
+.year-calendar__whole:hover { background: var(--yc-head); }
+.year-calendar .year-calendar__items { display: grid; gap: .5rem; }
+.year-calendar__item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .1rem .8rem; padding: .5rem .7rem; border: 1px solid var(--yc-line); border-radius: 10px; }
+.year-calendar__years .year-calendar__item { border: 0; padding: 0; border-radius: 0; }
+.year-calendar__when { font-weight: 700; }
+.year-calendar__tag { display: inline-flex; align-items: center; gap: .35rem; color: var(--yc-muted); font-size: .9em; white-space: nowrap; }
+.year-calendar__body { grid-column: 1 / -1; display: grid; gap: .15rem; }
+.year-calendar__quote { color: var(--yc-muted); }
+.year-calendar__facts { display: flex; flex-wrap: wrap; gap: 0 .5rem; color: var(--yc-muted); }
+.year-calendar__facts span + span::before { content: "· "; }
+.year-calendar__flag { font-style: normal; font-size: .85em; padding: 0 .4rem; border-radius: 999px; border: 1px solid var(--yc-line); color: var(--yc-muted); }
+.year-calendar__time { background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline dotted; text-underline-offset: .2em; }
+.year-calendar__time:hover { text-decoration-style: solid; color: var(--yc-accent); }
+.year-calendar__none { color: var(--yc-muted); margin-top: .5rem !important; }
+
+/* a placeholder that loads the calendar from its own page */
+[data-year-calendar-src="done"] > p { display: none; }
+
+@media (max-width: 480px) {
+  .year-calendar__jump { margin-inline-start: 0; width: 100%; }
+  .year-calendar__year { min-width: 0; flex: 1; }
+}
+@media print {
+  .year-calendar__bar, .year-calendar__months, .year-calendar__tools { display: none !important; }
+  .year-calendar__item[hidden] { display: grid !important; }
+}
