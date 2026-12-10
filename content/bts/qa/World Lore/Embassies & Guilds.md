@@ -76,3 +76,7 @@ Banking gets interest on stored money (P2), personal loans (P2) and loan sharks 
 ## Sinoi the Fisherman Q&A (2026-12-10, P10, issue #227)
 
 Banking gets the rough numbers for storing money with Forway (half a percent a day, no fee, no limit, money taken out ready about two days later) and the stranger's blood-contract loan on the road. The author picked the numbers for the game on 2026-12-10 and approved them for the World Lore the same day ("P10 looks good"). The same lines are in the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P10).
+
+## Sinoi the Fisherman Q&A (2026-12-10, P11, issue #229)
+
+Banking gets what Forway does when a personal loan goes bad: the warning and the call-in (with the game's triggers as rough numbers), the flagged badge and the embassy ban except the window, belongings and stored balls seized (belongings at half their worth), the markets' goodwill lost in every town, a fixed debt with 90% of earnings taken, never forced into the guards, and no more loans once paid. The author decided it for the game on 2026-12-06 and 2026-12-10 and approved it for the World Lore on 2026-12-10, as written, with the rough numbers. The same lines are in the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P11).
