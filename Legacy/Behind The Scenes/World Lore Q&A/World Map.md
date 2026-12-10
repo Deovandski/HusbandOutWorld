@@ -43,6 +43,8 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M14 | Three circles the first reading missed, and the three Sanbi lanes | Applied: 13, 17 and 26; the campaign's ticket |
 | M15 | No circle under Sweetlake | Applied: the town itself is not counted |
 | M16 | The lanes off the map list every circle | Applied |
+| M17 | Places to sleep, and no Fuhrair Embassy | Applied |
+| M18 | The Dead Wozen to the east, and the missing Sanbi places | Applied; the X/Y are a first pass |
 
 ---
 
@@ -503,3 +505,39 @@ GitHub issue #192, posted from his account at his direction: three lanes off the
 On 2026-12-10 Deovandski named the places to sleep GitHub issue #176 asked for, and they went on the map with X/Y placed by the AI: 53 inside their towns, nine road inns, plus Broken Knuckle and Falling Rock Tavern, which the World Lore already had. The same day he ruled that there is no Fuhrair Embassy, so that landmark (1494, 184, from the GIMP file) came off the map; Fuhrair keeps its population of 2,500.
 
 His words, the names, the positions and what is still his to confirm are in [Places to Sleep](Places%20to%20Sleep.md) (P4 for the positions, D1 for Fuhrair).
+
+---
+
+## M18. The Dead Wozen to the east, and the missing Sanbi places
+
+GitHub issue #218. The World Lore numbers Sanbi's places on the author's tracking map (World Map Metadata.png), where a freehand copy of Sanbi's streets carries the numbers 1 to 7. The map file had two of them swapped: The Dead Wozen (#5 in Kingdoms.md › Sanbi › Points Of Interests) stood on the 6 by the fountain, and Half-Cruros (#6 in Kingdoms.md › Sanbi › Guilds) on the 5 far east, outside the streets. Five places the World Lore has for Sanbi were not on the map at all: Fish Gut Triage, Shaved Bagarisa (both carry his note "TODO SYNC TO METADATA MAP"), Old Wharf, Ungandy's factory and Miirin's cookery.
+
+**His ruling on the swap** (2026-12-10, word for word, recorded in [Places to Sleep](Places%20to%20Sleep.md) › D3)
+> On the mismatch. Put dead women to the east on the sanbi map. It appears on Vol 2.
+
+(The Dead Wozen. Vol 2 agrees: Harry finds "a shared wagon stop towards the eastern edge of the map", nine pearls from Sanbi Castle, on the way to Fishing Tree.)
+
+**Asked:** With The Dead Wozen moved east to the 5, what goes on the 6 by Sanbi's Fountain? The Points Of Interests list runs 1 to 7 (Dockyard 1 … Dead Wozen 5, Miirin's cookery 6, Broken Beak 7), but the Half-Cruros guild is also "#6" under Guilds. Whichever doesn't get the marker gets a first-pass spot nearby to move.
+
+**Deovandski's answer** (2026-12-10, word for word)
+> Miirin's cookery (Recommended)
+
+**Asked:** Old Wharf and Ungandy's factory are "#?" in the lore. What numbers do they get on the Sanbi city map?
+
+**Deovandski's answer** (2026-12-10, word for word)
+> 8 and 9 (Recommended)
+
+(The option read: "Old Wharf #8, Ungandy's factory #9, next after Broken Beak #7.")
+
+**Asked:** Only Sanbi has a street map. Freeish (villages 1 to 12) and Gandew (High, Mid and Low Gandew) have location pictures that could get the same city-map view. Open a ticket for that now?
+
+**Deovandski's answer** (2026-12-10, word for word)
+> Yes, open a ticket
+
+**Answer**
+- The Dead Wozen is #5, on the 5 of the tracking map (x 2493, y 969). Miirin's cookery is #6, on the 6 by the fountain (x 2451, y 978). Old Wharf is #8 and Ungandy's factory #9.
+- Sanbi's landmarks now carry their numbers on the map, as the other cities' do: Sanbi's Dockyard 1, Main Street Market 2, Fish Drier Factory 3, Fish Oil Extractor 4, The Dead Wozen 5, Miirin's cookery 6, Broken Beak Hotel 7, Old Wharf 8, Ungandy's factory 9.
+- Half-Cruros has a spot of its own and, for now, no number on the city map: the lore's #6 is its place in the Guilds list, and the map's 6 is Miirin's cookery. (The AI's reading; his to change.)
+- First-pass X/Y, placed by the AI from the lore's words, for him to confirm or move with the X/Y picker: Half-Cruros (2462, 980), east of the fountain; Shaved Bagarisa (2437, 973), north of Sanbi Castle; Old Wharf (2466, 962), on the waterfront east of the dockyard and the river mouth; Ungandy's factory (2472, 967), not far from Old Wharf; Fish Gut Triage (2400, 970), the western outskirts, beside Fish Gut Hostel.
+- His two "TODO SYNC TO METADATA MAP" notes are left out of the website's text by a display-only fix (`content/fixes.json`); Kingdoms.md keeps them as written.
+- The Freeish and Gandew city-map views have their own ticket: GitHub issue #222.
