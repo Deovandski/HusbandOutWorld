@@ -1,7 +1,9 @@
 /* Layer map (reusable component): a picture with layers, points, a dialog, zoom and an X/Y picker.
    Markup: layer_map_html() in tools/world_map.py. Script: site/js/layer-map.js.
    Theme it with these custom properties (each has a fallback):
-     --layer-map-card, --layer-map-line, --layer-map-ink, --layer-map-muted, --layer-map-accent, --layer-map-warn */
+     --layer-map-card, --layer-map-line, --layer-map-ink, --layer-map-muted, --layer-map-accent, --layer-map-warn,
+     --layer-map-ring, --layer-map-marked
+   It needs no other stylesheet: another site copies this file and layer-map.js as they are (see the top of the script). */
 .layer-map { --_card: var(--layer-map-card, #fff); --_line: var(--layer-map-line, #cfd4dc); --_ink: var(--layer-map-ink, #1c2330);
   --_muted: var(--layer-map-muted, #5b6472); --_accent: var(--layer-map-accent, #b0762c); --_warn: var(--layer-map-warn, #8a5a00); color: var(--_ink); }
 .layer-map *, .layer-map *::before { box-sizing: border-box; }
@@ -53,6 +55,16 @@
 .layer-map__circle { stroke: #111; stroke-width: 4; opacity: .9; cursor: pointer; }
 .layer-map__circle:hover, .layer-map__circle.is-selected { stroke: #fff; stroke-width: 7; opacity: 1; }
 .layer-map__circle.is-on-route { stroke: #fff; stroke-width: 7; opacity: 1; }
+/* set from a script with el.layerMap.tag(): a route's circles ringed, and circles marked as traveled */
+.layer-map__circle.is-ringed { stroke: var(--layer-map-ring, #ff2fd0); stroke-width: 10; opacity: 1; }
+.layer-map__circle.is-marked { fill: var(--layer-map-marked, #1c2330); stroke-dasharray: 10 7; }
+/* the circles' numbers: an option (a tool's checkbox with data-class="show-numbers") */
+.layer-map__circle-n { display: none; font: 800 30px/1 system-ui, -apple-system, "Segoe UI", sans-serif; fill: #111; stroke: #fff; stroke-width: 6px; paint-order: stroke;
+  stroke-linejoin: round; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.layer-map.show-numbers .layer-map__circle-n { display: block; }
+/* parts another site can leave out (data-without on its tag) */
+.layer-map.without-picker .layer-map__switch:has([data-picker]), .layer-map.without-picker .layer-map__picked,
+.layer-map.without-lists .layer-map__all, .layer-map.without-lists .layer-map__lists { display: none; }
 
 .layer-map__shape { fill: var(--region); fill-opacity: .42; stroke: #fff; stroke-opacity: .85; stroke-width: 1.4; vector-effect: non-scaling-stroke; cursor: pointer; }
 .layer-map.is-bands .layer-map__shape { fill: var(--band, var(--region)); fill-opacity: .6; }

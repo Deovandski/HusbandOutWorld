@@ -28,6 +28,9 @@ Reusable component: layer_map_html() (script site/js/layer-map.js, styles site/c
                    words={...},                            # the interface words (WORDS below has them all)
                    extra_tools='', note='', after='')      # more markup: beside the zoom buttons, above the map, under it
 
+Other sites (issue #196): the build also publishes the finished map as /data/world-map.html (_share() below), which the
+script loads into <div data-layer-map-src="…"> on any site, with no build step; the top of site/js/layer-map.js says how.
+
 Options live in the markup: data-layer on anything that belongs to a layer, data-open on anything that opens a panel,
 data-x / data-y so the map can scroll to it. It works several times on one page, needs no page-specific code, shows every
 panel as plain cards without JavaScript, and never animates under prefers-reduced-motion.
@@ -100,6 +103,47 @@ def layer_map_html(uid, size, title, images, layers, svg='', pins=(), panels=Non
         f'<div class="layer-map__dialog-body"></div></dialog>'
         f'<h2 class="layer-map__all">{esc(words["all_points"])}</h2><div class="layer-map__lists">{list_html}</div>'
         f'<div class="layer-map__panels">{panel_html}</div></div>')
+
+
+# --------------------------------------------------------------------------- the map for other sites
+
+def absolute(markup, base):
+    """The same markup with every address that starts at this site's root ("/media/…", "/lore/…") written in full, so it
+    works on any site. Covers src, href, data-full and each address in a srcset."""
+    markup = re.sub(r'\b(src|href|data-full)="/(?!/)', lambda x: f'{x.group(1)}="{base}/', markup)
+    return re.sub(r'\bsrcset="([^"]*)"', lambda x: 'srcset="' + ', '.join(
+        (base + u if u.startswith('/') and not u.startswith('//') else u) for u in (s.strip() for s in x.group(1).split(','))) + '"', markup)
+
+
+def _share(b, m, data, markup):
+    """Publishes the finished map for other sites (issue #196): /data/world-map.html is the map as one piece of HTML with
+    full addresses, which site/js/layer-map.js loads into a <div data-layer-map-src="…"> on any site, and
+    /data/world-map-example.html is a bare page doing exactly that (what another site copies, and a way to see it alone).
+    One source: both are written from the same markup as the World Map page, never kept by hand."""
+    base = m.CFG['base_url']
+    credit = (f'<p class="layer-map__from">From the <a href="{base}/lore/map/">{esc(data["title"])}</a> of '
+              f'<span translate="no">#HusbandOutWorld</span>.</p>')
+    with open(os.path.join(b.out, 'data', 'world-map.html'), 'w', encoding='utf-8') as f:
+        f.write(absolute(markup, base) + credit + '\n')
+    title = esc(data['title'])
+    with open(os.path.join(b.out, 'data', 'world-map-example.html'), 'w', encoding='utf-8') as f:
+        f.write(f'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{title}: the map by itself, for other sites</title>
+<link rel="stylesheet" href="../css/layer-map.css">
+<style>body {{ margin: 1rem; font: 1rem/1.5 system-ui, sans-serif; }}</style>
+</head>
+<body>
+<!-- All another site needs: layer-map.css, layer-map.js and this one tag. How to use it: the top of layer-map.js. -->
+<div data-layer-map-src="world-map.html"><a href="{base}/lore/map/">{title}</a></div>
+<script src="../js/layer-map.js"></script>
+</body>
+</html>
+''')
 
 
 # --------------------------------------------------------------------------- pictures
@@ -326,6 +370,8 @@ def build(b, m):
         circles_svg += (f'<ellipse class="layer-map__circle" cx="{c["x"]}" cy="{c["y"]}" rx="46" ry="36" fill="{looks[c["look"]]}" '
                         f'data-open="circle" data-n="{c["id"]}" data-look="{esc(c["look"])}" data-routes="{rs}" data-x="{c["x"]}" data-y="{c["y"]}"'
                         + (f' data-art="On the map\'s art this circle is {esc(c["art"])}."' if c.get('art') else '') + '/>')
+    # every circle's number, over the circles: an option the reader switches on ("Circle numbers")
+    circles_svg += ''.join(f'<text class="layer-map__circle-n" x="{c["x"]}" y="{c["y"]}">{c["id"]}</text>' for c in data['circles'])
     panels['circle'] = (
         '<h3>Road circle <span data-fill="n" translate="no"></span></h3>'
         '<p class="layer-map__kind">A step of travel on the road tracking map</p>'
@@ -406,6 +452,8 @@ def build(b, m):
     if pics:
         images = [{'src': pics['plain'], 'srcset': f'{pics["plain_s"]} 1200w, {pics["plain"]} {pics["w"]}w', 'sizes': '(min-width: 900px) 200vw, 300vw', 'alt': alt},
                   {'src': pics['names'], 'alt': '', 'layer': 'names'}]
+    numbers_tool = ('<label class="layer-map__switch layer-map__switch--tool" data-needs="roads"><input type="checkbox" data-class="show-numbers">'
+                    '<span>Circle numbers</span></label>')
     bands_tool = ''
     if bands:
         bands_tool = (f'<label class="layer-map__switch layer-map__switch--tool" data-needs="water"><input type="checkbox" data-class="is-bands">'
@@ -419,7 +467,7 @@ def build(b, m):
              f'(<span translate="no">{esc(sc.get("grid_area", ""))}</span>, <span translate="no">{esc(sc.get("grid_pop", ""))}</span>), so the whole map is about '
              f'{W * sc["km_per_px"]:,.0f} by {H * sc["km_per_px"]:,.0f} Km. {esc(sc.get("note", ""))}</p>') if sc.get('km_per_px') else ''
     after = (f'<div data-needs="water"><ul class="layer-map__key">{key}</ul><p class="layer-map__caption">{esc(water.get("bands_note", ""))}</p></div>') if key else ''
-    html = layer_map_html('world-map', (W, H), data['title'], images, data['layers'], svg, pins, panels, lists, extra_tools=bands_tool, note=note, after=after)
+    html = layer_map_html('world-map', (W, H), data['title'], images, data['layers'], svg, pins, panels, lists, extra_tools=numbers_tool + bands_tool, note=note, after=after)
 
     p = m.Page('/lore/map/', data['title'], 'World Lore', desc=data['blurb'])
     src_note = (f'<p class="src">Points, roads and regions: <a href="{m.GH_BLOB}{quote("content/world-map.json")}" translate="no">content/world-map.json</a> and '
@@ -440,6 +488,7 @@ def build(b, m):
     os.makedirs(os.path.join(b.out, 'data'), exist_ok=True)
     for name in ('world-map.json', data['water']):
         shutil.copyfile(os.path.join(m.CONTENT, name), os.path.join(b.out, 'data', name))
+    _share(b, m, data, html + scale)
     b.add(p)
     b.world_map = {'links': links, 'pics': pics, 'differ': lore.differ}
     if os.environ.get('WORLD_MAP_REPORT'):

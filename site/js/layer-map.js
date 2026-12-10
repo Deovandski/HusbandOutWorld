@@ -12,14 +12,41 @@
 //   data-fill="key"         inside a panel: filled from the pressed element's data-key (shared panels, like road circles)
 //   data-routes="a b"       on the pressed element: only the panel's [data-route] items listed here are shown
 //   data-zoom="in|out|fit"  zoom buttons;  data-picker: the X/Y picker's checkbox
+//   data-n="12"            a number it goes by, for el.layerMap.tag() below (the road circles carry theirs)
 // A page address ending in #<panel id> opens that panel. Several maps can share a page. Without JavaScript every panel
 // shows as a plain card under the map. Nothing is saved and nothing is sent.
+//
+// ON ANOTHER SITE (no build step needed). The build publishes the finished map as one piece of HTML, so a site copies
+// three files (or reads them where they are) and writes one tag:
+//
+//   <link rel="stylesheet" href="layer-map.css">
+//   <div data-layer-map-src="world-map.html">A line shown until the map has loaded, or if it cannot.</div>
+//   <script src="layer-map.js"></script>
+//
+// The files: /data/world-map.html, /js/layer-map.js and /css/layer-map.css on www.husbandoutworld.com (the HTML carries
+// full addresses for its pictures and links, so it works from anywhere; /data/world-map-example.html shows it running).
+// Only load a map from a site you trust: its HTML goes into the page as it is. Options on the tag:
+//   data-on="roads places"       the layers that start on (left out: as the map's own switches say)
+//   data-options="show-numbers"  options that start on: the data-class of a tool's checkbox (show-numbers, is-bands)
+//   data-without="picker lists"  parts to leave out: the X/Y picker, the lists of every point under the map
+// A page drawn by script calls LayerMap.mountAll(container) after adding the tag, or LayerMap.load(el, url), which
+// returns a promise. When the map is in, the tag gets the event "layer-map:ready".
+//
+// FROM A SCRIPT. Every map (built here or loaded) has el.layerMap:
+//   .layer(id, on)       switch a layer                    .option(name, on)   switch a tool's option ("show-numbers")
+//   .tag(name, numbers)  give the class is-<name> to the elements whose data-n is listed, and take it off the others:
+//                        .tag("ringed", [116, 107, 108]) rings a route's circles, .tag("marked", […]) marks circles as
+//                        traveled; both are styled in the stylesheet, and any other name is yours to style
+//   .show(x, y)          scroll to a spot, in the picture's own pixels      .open(id)   open a point's panel
+// Pressing a point sends the event "layer-map:open" first (detail: { id, data: its data- attributes }, so a circle's
+// number is detail.data.n). Call preventDefault() on it to do something else than open the dialog.
 (function () {
   'use strict';
   var STEPS = [1, 1.5, 2, 3, 4, 6, 8];
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function setup(root) {
+    if (root.layerMap) return root.layerMap;   // already set up
     var W = +root.dataset.w, H = +root.dataset.h;
     var scroll = root.querySelector('.layer-map__scroll');
     var inner = root.querySelector('.layer-map__inner');
@@ -91,8 +118,13 @@
     window.addEventListener('pointerup', function () { drag = null; scroll.classList.remove('is-dragging'); });
 
     // ---- the dialog
+    function panelFor(id) {   // by comparing, so any text is safe to ask for (a page address, another site's route)
+      var all = root.querySelectorAll('.layer-map__panel');
+      for (var i = 0; i < all.length; i++) if (all[i].dataset.panel === id) return all[i];
+      return null;
+    }
     function open(el, id) {
-      var panel = root.querySelector('.layer-map__panel[data-panel="' + id + '"]');
+      var panel = panelFor(id);
       if (!panel) return;
       var copyNode = panel.cloneNode(true);
       copyNode.removeAttribute('id');
@@ -143,6 +175,8 @@
       if (picker && picker.checked && el.closest('.layer-map__inner')) return;   // the picker reads the spot instead
       var id = el.dataset.open;
       if (!id) return;
+      var told = new CustomEvent('layer-map:open', { bubbles: true, cancelable: true, detail: { id: id, data: Object.assign({}, el.dataset) } });
+      if (!root.dispatchEvent(told)) return;   // the page did something else with the press
       if (el.hasAttribute('data-goto')) {
         layerOn(id);
         var at = where(null, id);
@@ -180,22 +214,88 @@
     }
 
     // ---- an address ending in #<panel id> opens it
-    function fromHash() {
-      var id = decodeURIComponent(location.hash.slice(1));
-      if (!id || !root.querySelector('.layer-map__panel[data-panel="' + id + '"]')) return;
+    function show(id) {
+      if (!id || !panelFor(id)) return false;
       layerOn(id);
       var at = where(null, id);
       if (at) goTo(at[0], at[1]);
       open(null, id);
+      return true;
+    }
+    function fromHash() {
+      var id = '';
+      try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { /* not an address of ours */ }
+      show(id);
     }
     window.addEventListener('hashchange', fromHash);
+
+    // ---- for scripts (see the top of this file)
+    function flip(attr, key, on) {
+      root.querySelectorAll('[' + attr + ']').forEach(function (box) {
+        if (box.getAttribute(attr) !== key || box.checked === !!on) return;
+        box.checked = !!on;
+        box.dispatchEvent(new Event('change'));
+      });
+    }
+    root.layerMap = {
+      layer: function (id, on) { flip('data-layer-switch', id, on); },
+      option: function (name, on) { flip('data-class', name, on); },
+      tag: function (name, numbers) {
+        var on = {};
+        (numbers || []).forEach(function (n) { on[String(n)] = true; });
+        root.querySelectorAll('.layer-map__inner [data-n]').forEach(function (el) { el.classList.toggle('is-' + name, on[el.dataset.n] === true); });
+      },
+      show: function (x, y) { goTo(+x, +y); },
+      open: show
+    };
 
     root.classList.add('is-ready');
     setZoom(scroll.clientWidth < 720 ? 2 : 1, 0.6, 0.5);   // a phone starts closer in, around the middle of the map
     fromHash();
+    return root.layerMap;
   }
 
-  function start() { document.querySelectorAll('[data-layer-map]').forEach(setup); }
+  // ---- a map published as one piece of HTML, loaded into a tag (see "ON ANOTHER SITE" at the top)
+  function words(el, name) { return (el.getAttribute(name) || '').split(/[\s,]+/).filter(Boolean); }
+  function load(el, url) {
+    if (el.layerMapLoading) return el.layerMapLoading;
+    el.layerMapLoading = fetch(url).then(function (r) {
+      if (!r.ok) throw new Error('Layer map: ' + url + ' answered ' + r.status);
+      return r.text();
+    }).then(function (text) {
+      var page = new DOMParser().parseFromString(text, 'text/html');
+      var root = page.querySelector('[data-layer-map]');
+      if (!root) throw new Error('Layer map: no map in ' + url);
+      var parts = Array.prototype.map.call(page.body.children, function (node) { return document.importNode(node, true); });
+      root = parts.filter(function (node) { return node.hasAttribute('data-layer-map'); })[0] || document.importNode(root, true);
+      if (el.id && root.id === el.id) root.removeAttribute('id');
+      if (el.hasAttribute('data-on')) {
+        var on = words(el, 'data-on');
+        root.querySelectorAll('[data-layer-switch]').forEach(function (box) { box.checked = on.indexOf(box.dataset.layerSwitch) >= 0; });
+      }
+      words(el, 'data-options').forEach(function (name) {
+        root.querySelectorAll('[data-class]').forEach(function (box) { if (box.dataset.class === name) { box.checked = true; root.classList.add(name); } });
+      });
+      words(el, 'data-without').forEach(function (part) { root.classList.add('without-' + part); });
+      el.textContent = '';
+      parts.forEach(function (node) { el.appendChild(node); });
+      el.layerMap = setup(root);
+      el.dispatchEvent(new CustomEvent('layer-map:ready', { bubbles: true }));
+      return el.layerMap;
+    });
+    el.layerMapLoading.catch(function () { el.layerMapLoading = null; });   // what the tag already says stays; a later call tries again
+    return el.layerMapLoading;
+  }
+  function mountAll(container) {
+    var within = container || document;
+    within.querySelectorAll('[data-layer-map]').forEach(setup);
+    within.querySelectorAll('[data-layer-map-src]').forEach(function (el) {
+      if (!el.layerMap) load(el, el.getAttribute('data-layer-map-src')).catch(function (e) { if (window.console) console.warn(e.message); });
+    });
+  }
+  window.LayerMap = { setup: setup, load: load, mountAll: mountAll };
+
+  function start() { mountAll(document); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
 })();
