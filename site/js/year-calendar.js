@@ -114,6 +114,11 @@
       }
       before += days;
     });
+    // the two-letter weekday heads follow the weekday's name in the page's language
+    all(root, '.year-calendar__ab').forEach(function (ab) {
+      var full = ab.parentNode.querySelector('[data-yc-weekday]');
+      if (full && full.textContent.trim()) ab.textContent = Array.from(full.textContent.trim()).slice(0, 2).join('');
+    });
     var dayButtons = all(root, '.year-calendar__day');
 
     function draw() {

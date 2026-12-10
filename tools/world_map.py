@@ -342,7 +342,7 @@ def build(b, m):
                     else:
                         lis += f'<li>{num}{esc(l["name"])}</li>'
                 inside = f'<h4>{esc(T["inside"])} {esc(p["name"])}</h4><ul class="layer-map__inside">{lis}</ul>'
-            panels[p['id']] = (f'<h3>{esc(p["name"])}{xy(p)}</h3><p class="layer-map__kind">{esc(KIND[kind])}</p>{zoom(p)}'
+            panels[p['id']] = (f'<h3><span>{esc(p["name"])}</span>{xy(p)}</h3><p class="layer-map__kind">{esc(KIND[kind])}</p>{zoom(p)}'
                                + (f'<dl class="layer-map__facts">{facts}</dl>' if facts else '') + f'{inside}'
                                + (_more(link, T['more'], T['bts']) if link else f'<p class="layer-map__none">{esc(T["no_notes"])}</p>'))
             pins.append({'id': p['id'], 'x': p['x'], 'y': p['y'], 'label': p['name'], 'cls': kind, 'layer': 'places'})
