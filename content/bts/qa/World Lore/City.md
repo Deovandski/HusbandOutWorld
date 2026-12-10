@@ -143,3 +143,7 @@ New points of interest in Blood, Cruro, Deltacross, Endlessfog, Flatland, Forway
 Cruro › Economy gets one line from his answer to Q28: some Cruros do use balls, but their notion of money is piss poor. The older line ("they don't use balls") stays beside it.
 
 Polished from his answers, in the raw notes and here alike: "stablishing his biz" reads "establishing his business", "romantical" reads "romantic", "adventures" reads "adventurers", "the grew too old" reads "who grew too old", "stories on the fire" reads "by the fire", "celebraties" reads "celebrities", "their boot" reads "their boots", "a complain" reads "a complaint", "noise all day long" reads "noisy", "smells perfume" reads "smells of perfume". Three are the AI's reading of a word, noted in the Q&A file for him to correct: "the foot there has bone me in" as "the food there has bone meal in" (Q13), "from running this source of income" as "from ruining" (Q46), and "backed into the walls" as "baked into the walls" (Q51).
+
+## Sinoi the Fisherman Q&A (2026-12-10, P9, issue #225)
+
+Forway › End Lake gets one line: fishers who try it pull up mostly junk, and now and then something someone lost (a ring, a pearl, jewelry, a leather bag with balls inside). The author asked for End Lake as a junk-fishing spot with treasure in the mix on the game's issue #349 ("YES! Add it!"). The same line is in the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P9).

@@ -28,6 +28,8 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P6 | Five game fish: Sabala, Dock Sanbi, Karkoi, Bagnazu, Magatum | Applied as short entries; the full fields come one by one (Q8) |
 | P7 | Cruros bartering fish | Applied |
 | P8 | Steen's price | Applied |
+| P9 | Junk, treasure and End Lake | Applied |
+| P10 | Storing balls with Forway, and the stranger's loan | Waiting for approval |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -295,6 +297,78 @@ In *City.md › Cruro › Economy*, add:
 - *Flora.md › Steen › Economic Value › Steen Sticks* (a new item): "A bundle of Steen sticks lasts a heavy chewer like Sinoi one day. It costs about 3 Pearls in the Sanbi and Freeish regions, about 4 in the Tolerideme region, and 5 to 6 in the Gandew region, where it has to be carried."
 - The abridged copy (`content/bts/World Lore/Flora.md`) follows, with a note in `content/bts/qa`.
 - The game follows: Deovandski/Sinoi-the-fisherman#435.
+
+---
+
+## P9. Junk, treasure and End Lake
+
+**The game says**
+- Deovandski (2026-12-06, the game's issue #349, from watching his dad play the prototype): "add the option for 'catching' vines, trash, boots, or a half-eaten fish sometimes too (more of an ocean thing). See other things from the world lore that can become thrash."
+- The AI proposed a list on that issue: an old boot, a half-eaten fish, a rubbery vine, a Rakuja vine, a spent nari stone, an empty nari gel vial, Sweetlake Bottled Water, a soggy *Forway and You*, a Winga quill and white coral, and End Lake as a spot where nearly everything is junk.
+
+**Already in the World Lore**
+- *Beasts.md › Wood People:* villages strip them for "their fantastic rubbery vines".
+- *Flora.md › Rakuja:* a vine found only in colder climates.
+- *Beasts.md › Nari Stones:* "Upon use, the stone becomes diamond-like as the blue hue fades. Some chuck it in the ground as waste, but most people sell it in bulk for it to be melted into alternative glass".
+- *Science - Nari Gels.md:* "Everyone buys these gels".
+- *City.md › Sweetlake Bottled Water* (the snake oil salesman's water) and *City.md › Forway and You* (the biggest weekly journal).
+- *Natural and Crafted Resources.md › Writing Related:* the Winga Writing Feather, about 2 Pearls ("Winga quill" in the proposal). *› Inks/Dyes:* white ink from corals (Cruroland).
+- *City.md › End Lake (a.k.a. Shitter):* Forway's sewage lake, south of the city center.
+
+**Deovandski's answers** (2026-12-06, word for word, his comment on the game's issue #349)
+> 2. **World Lore first:** every junk item (and treasure, below) is written into the World Lore first, like a new fish, and the game takes it from there.
+> 3. **End Lake: "YES! Add it!"** It becomes a fishing spot near Forway where nearly everything is junk. Deo also wants **treasure** in the mix: "trinkets treasure like pearl, gold, iron rings, and jewelry, and a rare find of a leather bag of balls in with money inside."
+> 5. [...] **stone buyers** (some markets buy spent nari stones in bulk, as the World Lore says).
+
+**His answers to the follow-up questions** (2026-12-10, from the questions Claude asked him in the chat)
+
+| Asked | His answer |
+|---|---|
+| Treasure "like pearl, gold, iron rings, and jewelry": rings of iron, gold or pearl plus jewelry, or a loose pearl, a gold nugget, an iron ring and jewelry? | Both |
+| Which markets buy spent nari stones in bulk? | The kingdoms' capitals (Recommended) |
+
+"(Recommended)" marks an option the AI had recommended; he picked it.
+
+**Approval notes**
+- [ ] Approved as written · [x] Approved with changes · [ ] Rejected
+- Notes: approved on the game's issue #349 ("World Lore first"). The "Winga quill" is the lore's Winga Writing Feather. The proposal's "its juice gets you drunk" for the Rakuja vine is left out: the lore only says that of Rakuja Hard Juice, the fermented one. The proposal's worth for each item is the game's tuning, so only words like "worth a little" go in.
+
+**Applied**
+- *Natural and Crafted Resources.md*, a new group, *Junk & Treasure*: Empty Nari Gel Vial, Gold Nugget, Gold Ring, Half-eaten Fish, Iron Ring, Jewelry, Leather Bag of Balls, Loose Pearl, Old Boot, Pearl Ring, Rakuja Vine, Rubbery Vine, Soggy Forway and You, Spent Nari Stone, Sweetlake Bottled Water, White Coral and Winga Writing Feather. Each points back to the entry it comes from.
+- *City.md › End Lake:* "Some fishers try it anyway. Nearly everything they pull up is junk, but now and then it is something someone lost: a ring, a pearl, jewelry, and once in a long while a leather bag with balls still inside."
+- The abridged copies (`content/bts/World Lore/City.md`, `Natural and Crafted Resources.md`) follow, with notes in `content/bts/qa`.
+- The game follows: Deovandski/Sinoi-the-fisherman#349.
+
+---
+
+## P10. Storing balls with Forway, and the stranger's loan
+
+**The game says**
+- Deovandski (2026-12-04, this file's P2): "we need to add banking services, and interest for storing money with Forway instead of carrying around. The benefit is having less balls for bandits to steal, but you might also miss certain events (not sure exactly but thinking of a random event where you lend a stranger balls and have the chance to make it big or never returned... Contract signed in blood.)"
+- The game's issue #270 builds it.
+
+**Already in the World Lore**
+- *Embassies & Guilds.md › Banking Services:* "Forway pays interest for storing money with it instead of carrying it around. The benefit is having less balls for bandits to steal." And: "Taking money out means submitting a request and waiting for approval while the embassy communicates with Forway to confirm the person has the funds. Same for deposits. It takes a few days for the money to become available."
+
+**His picks for the game** (2026-12-10, from the questions Claude asked him in the chat)
+
+| Asked | His answer |
+|---|---|
+| How much interest a day on stored balls? | 0.5% a day (Recommended) |
+| How should "takes a few days" work? | Withdrawals wait 2 days (Recommended) |
+| Any fee or limit? | No fee, no limit (Recommended) |
+| Is the stranger's loan on a blood contract in? | Yes, pays off 1 in 3 (Recommended): a third come back tripled a few days later, the rest never return |
+
+**Proposal** (the lore's loans got rough numbers in Q4, so these could too)
+- *Embassies & Guilds.md › Banking Services*, after "Forway pays interest…": "Roughly, half a percent a day, with no fee and no limit. Money taken out is ready at that embassy about two days later. (See World Lore Q&A › Sinoi the Fisherman, P10.)"
+- *Laws and Treaties.md*, or the same entry: "A stranger on the road may ask to borrow balls for a sure thing, on a contract signed in blood, swearing to pay back three times over. Some do, through any embassy; most are never seen again. (See World Lore Q&A › Sinoi the Fisherman, P10.)"
+
+**Approval notes**
+- [ ] Approved as written · [ ] Approved with changes · [ ] Rejected
+- Notes: waiting for Deovandski. The lore says deposits wait too; the game makes them instant.
+
+**Applied**
+- Nothing yet.
 
 ---
 

@@ -74,3 +74,7 @@ See R1 and R3.
 - "(See World Lore Q&A › Vol 4 Draft 2, Q1/Q19.)": the answers are already in the notes, and the Q&A drafts aren't on the website.
 - "See Fernam clip.": no clip by that name exists in the repository; the entry links to Fernan on the Characters page instead.
 - Spreadsheet prices are given as ranges across the four regions, rounded to the nearest Pearl, instead of one table per region.
+
+## Sinoi the Fisherman Q&A (2026-12-10, P9, issue #225)
+
+A new group, Junk & Treasure: what fishers pull out of the water besides fish (17 entries, from the author's answers on the game's issue #349). There is no abridged copy of these entries yet, so the page shows the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P9).
