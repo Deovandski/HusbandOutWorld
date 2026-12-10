@@ -85,7 +85,7 @@ Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier V
 - **Where it comes from:** mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).
 - **Size:** slightly bigger than a fingernail, about 2 cm across.
 - **Worth:** 10 Aquamarine, 100 Amethyst or 5,000 Pearls.
-- **What it buys:** a fully grown tamed egua, properties, slavery contracts, guilds, specialized education, Tier IX+ Soul Energy.
+- **What it buys:** a fully grown tamed egua; properties; slavery contracts; guilds; sapphire-level lodging (The Black Bathtub in Forway, The Corkscrew & Shovel in Tolerideme, Half Face Hotel in Freeish, The Biggest Catch in Sanbi and The Mountain Greeting in Gandew); specialized education; Tier IX+ Soul Energy.
 
 # Aquamarine
 

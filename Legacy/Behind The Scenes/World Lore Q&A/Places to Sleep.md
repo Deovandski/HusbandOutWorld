@@ -12,7 +12,7 @@ There are three kinds of entry:
 - **Q (question):** one per place, numbered like the place. His answer is copied word for word, typos included; the World Lore line is the same answer with the grammar polished and his voice kept.
 - **D (decision):** something else he ruled on along the way.
 
-Every World Lore line added from this file ends with "(See World Lore Q&A › Places to Sleep, Q#.)" (or P#, D#) so it can be traced back here. The website leaves these pointers out. The tiers follow *Economy.md*: pearl is a hostel or cheap hotel, amethyst is average lodging, aquamarine is a fancier hotel. Sapphire is not in *Economy.md*; see P1.
+Every World Lore line added from this file ends with "(See World Lore Q&A › Places to Sleep, Q#.)" (or P#, D#) so it can be traced back here. The website leaves these pointers out. The tiers follow *Economy.md*: pearl is a hostel or cheap hotel, amethyst is average lodging, aquamarine is a fancier hotel. Sapphire-level lodging was not in *Economy.md*; see P1 and D4.
 
 ## Contents
 
@@ -49,6 +49,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Pl
 | D1 | Fuhrair: no embassy, 2,500 people | Applied |
 | D2 | ForrDay is the 5th day of the week | Applied |
 | D3 | Found on the way: The Dead Wozen, the missing Sanbi places, the Sanbi city map | Their own tickets (#218, #219) |
+| D4 | Sapphire-level lodging in the Economy chapter | Applied |
 
 ---
 
@@ -1304,3 +1305,15 @@ While pulling the lore for Q61, the AI noticed that *World Map, Name, Vraki Cale
 
 - **The Dead Wozen.** The lore numbers it #5 and the Half-Cruros guild #6; the map file had The Dead Wozen at 6's spot and Half-Cruros at 5's. His ruling (2026-12-10, word for word): "On the mismatch. Put dead women to the east on the sanbi map. It appears on Vol 2." (The Dead Wozen.) It is done in GitHub issue #218, with the five Sanbi places the lore has and the map lacks.
 - **The Sanbi city map.** His request (2026-12-10, word for word): "Sanbi has a map of the city we could use to offer a more detailed view. Research on that." The findings and the build are GitHub issue #219.
+
+---
+
+## D4. Sapphire-level lodging in the Economy chapter
+
+*Economy.md* lists lodging under three balls: "Lodging for a day in a hostel or a cheap hotel" (Pearl), "Average lodging that often offers breakfast" (Amethyst) and "Fancier hotels" (Aquamarine). Five of the places above are sapphire-level, so the AI asked whether the chapter should gain a line.
+
+**Deovandski's answer** (2026-12-10, 11:40, word for word)
+> Add a line for sapphire level lodging on economy.md in this pr.
+
+**Applied**
+- *Economy.md › Sapphire › Value › Indirect Conversions:* "Sapphire-level lodging: The Black Bathtub in Forway, The Corkscrew & Shovel in Tolerideme, Half Face Hotel in Freeish, The Biggest Catch in Sanbi and The Mountain Greeting in Gandew."

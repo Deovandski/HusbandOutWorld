@@ -85,3 +85,7 @@ Status: **open** until answered. An open question means the abridged text leaves
 ## Left out on purpose
 
 - "D.T.C" read as "D.C.T" (Distance Cost Tier), and "Kingdown" as "Kingdom" (typos).
+
+## Places to sleep (2026-12-10, issue #176)
+
+Sapphire › What it buys gets sapphire-level lodging, with the five places that carry that tier. The chapter stopped at "Fancier hotels" under Aquamarine; the author asked for the line: "Add a line for sapphire level lodging on economy.md in this pr." Also added to the raw notes. The list now uses semicolons, since the new item has commas of its own. Source: `Legacy/Behind The Scenes/World Lore Q&A/Places to Sleep.md` (D4).
