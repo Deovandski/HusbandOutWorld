@@ -23,6 +23,8 @@ The Playground's address keeps track of which games are open (`?open=…`), so a
 
 **Share this page.** Inside the installed app, Settings › App has a Share this page button. It hands the page's title and address to your device's share sheet, or copies the address where there isn't one. Nothing is saved or sent by the website; where it goes is your choice in the share sheet.
 
+**Time Keeper.** The pocket watch in the bottom right corner tells the time in half timehunks. It reads your device's clock to light up the right one, and that's all: nothing is saved and nothing is sent.
+
 **Stats for nerds.** The debug page (Settings › DEBUG, `/debug/`) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (`stats.json`) and times three small requests to it.
 
 The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.
