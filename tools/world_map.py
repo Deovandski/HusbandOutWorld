@@ -280,6 +280,7 @@ def build(b, m):
     lore = Lore(b, m)
     T = {'more': 'Read more', 'bts': 'Heads-up: this place\'s notes are only in Behind The Scenes, the author\'s full notes, with spoilers.',
          'pop': 'Population', 'xy': 'On the map', 'inside': 'Inside', 'no_notes': 'No notes on the website yet.',
+         'zoom': 'The world map, zoomed in on this place.',
          'in_city': 'In', 'map_no': 'Number on the city map', 'bts_tag': 'Behind The Scenes'}
     places = data['places']
     by_id = {p['id']: p for p in places}
@@ -296,14 +297,28 @@ def build(b, m):
             links[p['id']] = lore.by_url(p['lore'], p['name']) if p.get('lore') else lore.entry(p['name'], p['kind'])
 
     def xy(p):
-        return f'<div><dt>{esc(T["xy"])}</dt><dd translate="no">X {p["x"]}, Y {p["y"]}</dd></div>'
+        """A place's X/Y beside its name, in small type, the way the author writes it: {x:1760;y:820} (#206)."""
+        return f' <small class="layer-map__xy" translate="no">{{x:{p["x"]};y:{p["y"]}}}</small>'
+
+    zw, zh = (data.get('zoom') or {}).get('w', 200), (data.get('zoom') or {}).get('h', 140)
+
+    def zoom(p):
+        """A close-up of the map around a place (#206): the same picture the page already shows, moved and enlarged
+        inside a small window, so there is nothing new to download and nothing to keep in step. The window is zw x zh
+        of the map's own pixels, centred on the place (pushed back inside the map at its edges)."""
+        if not pics:
+            return ''
+        x0 = min(max(p['x'] - zw / 2, 0), W - zw)
+        y0 = min(max(p['y'] - zh / 2, 0), H - zh)
+        return (f'<div class="layer-map__closeup" style="aspect-ratio:{zw}/{zh}"><img src="{pics["plain"]}" alt="{esc(T["zoom"])}" loading="lazy" decoding="async" '
+                f'style="width:{W / zw * 100:.2f}%;left:{-x0 / zw * 100:.2f}%;top:{-y0 / zh * 100:.2f}%"></div>')
 
     for kind, heading in (('city', 'Cities'), ('village', 'Villages'), ('poi', 'Points of interest')):
         rows = []
         md += [f'## {heading}', '']
         for p in sorted((p for p in places if p['kind'] == kind), key=lambda p: m.alpha_key(p['name'])):
             link = links[p['id']]
-            facts = (f'<div><dt>{esc(T["pop"])}</dt><dd>{p["pop"]:,}</dd></div>' if p.get('pop') else '') + xy(p)
+            facts = f'<div><dt>{esc(T["pop"])}</dt><dd>{p["pop"]:,}</dd></div>' if p.get('pop') else ''
             inside = ''
             md_line = f'- **{p["name"]}** (X {p["x"]}, Y {p["y"]})' + (f', population {p["pop"]:,}' if p.get('pop') else '')
             if link:
@@ -327,8 +342,8 @@ def build(b, m):
                     else:
                         lis += f'<li>{num}{esc(l["name"])}</li>'
                 inside = f'<h4>{esc(T["inside"])} {esc(p["name"])}</h4><ul class="layer-map__inside">{lis}</ul>'
-            panels[p['id']] = (f'<h3>{esc(p["name"])}</h3><p class="layer-map__kind">{esc(KIND[kind])}</p>'
-                               f'<dl class="layer-map__facts">{facts}</dl>{inside}'
+            panels[p['id']] = (f'<h3>{esc(p["name"])}{xy(p)}</h3><p class="layer-map__kind">{esc(KIND[kind])}</p>{zoom(p)}'
+                               + (f'<dl class="layer-map__facts">{facts}</dl>' if facts else '') + f'{inside}'
                                + (_more(link, T['more'], T['bts']) if link else f'<p class="layer-map__none">{esc(T["no_notes"])}</p>'))
             pins.append({'id': p['id'], 'x': p['x'], 'y': p['y'], 'label': p['name'], 'cls': kind, 'layer': 'places'})
             rows.append((p['id'], p['name']))
