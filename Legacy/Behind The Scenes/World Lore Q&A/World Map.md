@@ -495,3 +495,11 @@ GitHub issue #192, posted from his account at his direction: three lanes off the
   - Endlessfog, east toward Newland: 12 (190, 182, 174, 168, 161, 148, 149, 150, 151, 152, 153, 265). The twelfth is circle 265 at the edge; the lane leaves straight from 190 to 182 and does not step back through 181.
   - Freeish, south-west along the coast: 8 (224, 264, 239, 242, 249, 257, 259, 261), over circle 264.
 - The counts (7, 12 and 8) are the ones both files already had. Every circle is now on a road or a lane.
+
+---
+
+## M17. Places to sleep, and no Fuhrair Embassy
+
+On 2026-12-10 Deovandski named the places to sleep GitHub issue #176 asked for, and they went on the map with X/Y placed by the AI: 53 inside their towns, nine road inns, plus Broken Knuckle and Falling Rock Tavern, which the World Lore already had. The same day he ruled that there is no Fuhrair Embassy, so that landmark (1494, 184, from the GIMP file) came off the map; Fuhrair keeps its population of 2,500.
+
+His words, the names, the positions and what is still his to confirm are in [Places to Sleep](Places%20to%20Sleep.md) (P4 for the positions, D1 for Fuhrair).

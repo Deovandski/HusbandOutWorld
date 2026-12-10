@@ -199,6 +199,26 @@
 
     * The oldest village of the bunch of origins around the fall of Ganyrami. It came from a legend that people in the region hunted down and ate every Lishie that survived the fall of Ganyrami.
 
+  * ### **Wrong Feet Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * Its owner was an old cruddy guy known in the village. His prices were determined by his mood, which was determined by which feet he woke up on. (See World Lore Q&A › Places to Sleep, Q8.)
+
+  * ### **FoodShare Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * Run by the FoodShare community. (See World Lore Q&A › Places to Sleep, Q9.)
+
+  * ### **Green Circle Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * Named after the village leader's tattoo. (See World Lore Q&A › Places to Sleep, Q10.)
+
+  * ### **Half Face Hotel**
+
+    * A place to sleep at sapphire level.  
+    * It faces Governor State: it just happens to be across the river from the governor's place. The governor does not have anything to do with it. (See World Lore Q&A › Places to Sleep, Q11.)
+
 * ## **Festivals**
 
   * ### **Village Competition**
@@ -430,6 +450,26 @@
   * **Randy’s Payupfront (\#9)**  
     * Randy owns a chain of small bars. You pay at the front and drink whatever you want. Her wife is known as the coolest and most beautiful bartender. She has massive tities and is famous for pulling them out when you want some milk and spray from afar.
 
+  * ### **Sandal Rack Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * In Low Gandew. It is where visitors who aren't Darfaries end up. (See World Lore Q&A › Places to Sleep, Q56.)
+
+  * ### **Two-Handed Bowl Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * Known for a drink served in the two-handed bowls. The dungeon parties' bards work out of it. (See World Lore Q&A › Places to Sleep, Q57.)
+
+  * ### **Both Tusks Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * It displays a former king's tusks, and it is packed during King Fest. (See World Lore Q&A › Places to Sleep, Q58.)
+
+  * ### **The Mountain Greeting**
+
+    * A place to sleep at sapphire level.  
+    * In Low Gandew. Anyone can stay. (See World Lore Q&A › Places to Sleep, Q59.)
+
 * ## **Festivals**
 
   * ### Weapon Fest
@@ -581,6 +621,21 @@
 
 * ## **Points Of Interests**
 
+  * ### **Fish Gut Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * Out in Fish Gut Triage. All kinds of people sleep there, usually poor. (See World Lore Q&A › Places to Sleep, Q42.)
+
+  * ### **Lime White Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * Owned by locals. Nothing sets it apart: it is so bland that people often struggle to find it. (See World Lore Q&A › Places to Sleep, Q43.)
+
+  * ### **The Biggest Catch**
+
+    * A place to sleep at sapphire level.  
+    * A block away from Sanbi's Fountain. Anyone can stay if they have the balls. (See World Lore Q&A › Places to Sleep, Q44.)
+
 * ![][image42]Roads  
   * They mastered the construction of two to three-story buildings, but due to the evolving techniques, some buildings are not quite the same. Also, there has never been any sort of restriction on building size/type/architecture.  
   * Most building interiors are white because lime is cheap to acquire from Cruro.
@@ -664,6 +719,7 @@
   * ### **Broken Beak Hotel (\#7)**
 
     * Hotel where Kibe met up with one of the aquamarine adventurers and got the Amethyst Smelly Killer Bagarisa. It is a place known for hosting adventurers disembarking from Tastyleaf.
+    * A place to sleep at amethyst level (average lodging). (See World Lore Q&A › Places to Sleep, P3.)
 
   * ### **Fish Gut Triage**
 
@@ -850,6 +906,28 @@
 
     * A large area where many small beer, ale & spirit crafting companies, based on generations of guild recipes, compete for the popular vote across the kingdom.  
     * Scientists are often seen lending their services to companies, and some even become alcohol manufacturers themselves.
+
+  * ### **Fixed Price Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * The name is both the owner's boast and what foreigners call it, but it started with the owner.  
+    * Their breakfast tastes like shit, but hey, it's like what they say: "an egua can't complain about free hay". (See World Lore Q&A › Places to Sleep, Q4.)
+
+  * ### **On Time Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * Show up late and the door is shut. They have strict policy rules, and you have to clean up after yourself.  
+    * It's a very clean place, so people put up with the bullshit from the owners. (See World Lore Q&A › Places to Sleep, Q5.)
+
+  * ### **Empty Glass Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * A timeshare, tied to the Alcohol District. (See World Lore Q&A › Places to Sleep, Q6.)
+
+  * ### **The Corkscrew & Shovel**
+
+    * A place to sleep at sapphire level.  
+    * Only named after the two Leaders' positions. Someone else owns it. (See World Lore Q&A › Places to Sleep, Q7.)
 
 * ## **Festivals**
 

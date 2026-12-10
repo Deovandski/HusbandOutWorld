@@ -79,6 +79,7 @@
     * Buy properties  
     * Slavery contracts.  
     * Buy guilds  
+    * Sapphire-level lodging: The Black Bathtub in Forway, The Corkscrew & Shovel in Tolerideme, Half Face Hotel in Freeish, The Biggest Catch in Sanbi and The Mountain Greeting in Gandew. (See World Lore Q&A › Places to Sleep, D4.)  
     * Buy specialized education.  
     * Tier IX+ Soul Energy
 

@@ -11,6 +11,10 @@ Not much is left since the fall of Aldemeri. Some bandits and Cruros live around
 
 ![][image1]
 
+#### Burnt Barn Too Inn
+
+A place to sleep at pearl level (a hostel or cheap hotel). The barn did not survive the fire, but it was rebuilt in the same place. No one runs it. Basically it's a group effort, so don't expect much out of it: it's more like a shared hippie community than anything.
+
 # Bahyum
 
 The Buhraies built Bahyum as their biggest research station ever (about 1,500 to 855 B.G.), trying to create an automated army factory, but they struggled to control it: it always had a life of its own. Around 855 B.G., a coordinated attack by the Lishies and the Naked Bruntos (humans), plus sabotage inside the castle, put the Buhraies in a pinch. Now a moody castle is basically all that remains, after Wood People and humans destroyed or ransacked most things. A nearby village of the same name exists thanks to the flow of adventurers.
@@ -26,6 +30,14 @@ A massive castle in ruins, a favorite place for adventurers, bandits and researc
 **Visual reference:**
 
 ![][image3]
+
+#### Castle Mood Hostel
+
+A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the "Today's Castle Mood" tracker. Nothing about it changes with the mood, other than its defense preparations.
+
+#### Good Mood Inn
+
+A place to sleep at amethyst level (average lodging). In the nearby village. On a day the Moody Castle is in a bad mood, it's shut down.
 
 # Buhraies Plains
 
@@ -59,15 +71,25 @@ At the top of the mountain, always boiling and making clouds and mist.
 
 ![][image8]
 
+#### Cloud Maker Camp
+
+A place to sleep at pearl level (a hostel or cheap hotel). At the base of the mountain. Only locals, adventurers and the rare traveler camp there.
+
 # Fuhrair
 
-The largest Fuhraies civilization, now empty: too cold and too high for anyone to live in, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.
+The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.
+
+About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.
 
 #### Snow Houses
 
 Several houses high up the mountain, with no doors, just holes for windows. Underground tunnels connect everything.
 
 ![][image9]
+
+#### No Door Lodge
+
+A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.
 
 # Hifuna
 
@@ -76,6 +98,10 @@ Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between
 **Visual references:**
 
 ![][image10]![][image11]
+
+#### One Way Camp
+
+A place to sleep at pearl level (a hostel or cheap hotel). The people that were shipped to Hifuna created the camp. Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity.
 
 # Lukewarm
 

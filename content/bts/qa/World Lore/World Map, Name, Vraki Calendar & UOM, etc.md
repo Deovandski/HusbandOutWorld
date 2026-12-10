@@ -88,3 +88,7 @@ Status: **open** until answered. An open question means the abridged text leaves
 
 - The repeated line "City of origin or main residence." (written twice in Name Schema).
 - The bold on every line (the whole doc is bold in Legacy).
+
+## Places to sleep (2026-12-10, issue #176)
+
+Not a place to sleep, but found the same day: the raw notes listed ForrDay as the "1st day of the week", the same as Freeday. The abridged text already had it as the 5th, from the workbook. Told of it, the author answered: "And fix the 1st day of the week to match the Vraki calendar." The raw line now reads "5th day of the week." Saved in `Legacy/Behind The Scenes/World Lore Q&A/Places to Sleep.md` (D2).

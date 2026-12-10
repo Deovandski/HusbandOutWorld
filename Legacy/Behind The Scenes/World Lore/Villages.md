@@ -4,6 +4,7 @@
 
 * **Isekai History**  
   * A village near the road between Forway and Deltacross that serves people traveling through.
+  * Banhia Traveler's Inn, on the road between Forway and Deltacross, is run by a family. (See World Lore Q&A › Places to Sleep, Q39.)
 
 * ## **Food/Drink**
 
@@ -122,6 +123,7 @@
 * **Isekai History**  
   * Village not too far from Forway city, where Harry and Dalila got into a wagon there. The reason the area is called Jack Wood is because earlier residents were famous for stealing and using trees to block the road.  
     * \*Hijack, Jack,
+  * Blocked Road Inn, on the road between Forway and Deltacross, leans into the area's thieving past. The family that runs it has notorious thieving roots; now it's all gone, and they became great hotel managers. (See World Lore Q&A › Places to Sleep, Q40.)
 
 * ## **Food/Drink**
 
@@ -320,6 +322,7 @@
 
 * **Isekai History**  
   * A village under the “protection” of Tolerideme. Acts like an extended version of the kingdom.
+  * To Bed Inn is an inn nearby, on the water route between Waterfall and Tolerideme. Its name is a joke on all the To villages. (See World Lore Q&A › Places to Sleep, Q36.)
 
 * ## **Food/Drink**
 
@@ -535,6 +538,7 @@
 * **Isekai History**  
   * Village north of Sanbi. Sometimes saltwater and water from the waterfall mix in the harbor and cause the water to light up.  
   * Hosts a Lighthouse
+  * Glowing Harbor Inn is an inn at the harbor, on the water route between Sanbi and Waterfall. Boats bound for Waterfall stop there for the night, and guests come to watch the water light up. (See World Lore Q&A › Places to Sleep, Q35.)
 
 * ## **Food/Drink**
 
@@ -613,6 +617,7 @@
 * **Isekai History**  
   * Village between Sanbi and Forway. Back in the day, traversing the river was a necessity, so a village was formed around this resting point.  
   * The Village Elder is Tomanius. Caring type of older guy.
+  * Long Bridge Rest is the original resting point the village formed around, now a road inn on the Forway to Sanbi road. Elder Tomanius has a hand in it, by owning a small percentage of it. (See World Lore Q&A › Places to Sleep, Q33.)
 
 * ## **Food/Drink**
 
@@ -628,6 +633,7 @@
 * **Isekai History**  
   * Village on the north point of the bay area.  
   * Hosts a lighthouse
+  * North Light Inn is a road inn on the Forway to Sanbi road, just above the village. It is named after the lighthouse's light. (See World Lore Q&A › Places to Sleep, Q34.)
 
 * ## **Food/Drink**
 

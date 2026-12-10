@@ -6,7 +6,12 @@
 
 * ## **Points Of Interests**
 
-  * None  
+  * ### Burnt Barn Too Inn
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * The barn did not survive the fire, but it was rebuilt in the same place.  
+    * No one runs it. Basically it's a group effort, so don't expect much out of it: it's more like a shared hippie community than anything. (See World Lore Q&A › Places to Sleep, Q29.)
+
 * **Visual References**  
   * \*Add some Japanese Flare to it  
   * **![][image1]**
@@ -30,6 +35,16 @@
     * In the nearby village (of the same name), a tracker is updated daily with how moody the castle is. See Walking Heart Stone under Natural & Crafted Resources for more information.  
       * “Today’s Castle Mood”  
       * ![][image2]  
+
+  * ### Castle Mood Hostel
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * In the nearby village. It just relays info from the "Today's Castle Mood" tracker. Nothing about it changes with the mood, other than its defense preparations. (See World Lore Q&A › Places to Sleep, Q54.)
+
+  * ### Good Mood Inn
+
+    * A place to sleep at amethyst level (average lodging).  
+    * In the nearby village. On a day the Moody Castle is in a bad mood, it's shut down. (See World Lore Q&A › Places to Sleep, Q55.)
 * **Visual References**
 
 **![][image3]**
@@ -73,6 +88,11 @@
   * ### Boiling Lake
 
     * Located on the top of the mountain. It is always boiling and generating clouds & mist.  
+
+  * ### Cloud Maker Camp
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * At the base of the mountain. Only locals, adventurers and the rare traveler camp there. (See World Lore Q&A › Places to Sleep, Q63.)
 * **Visual References**  
   * **![][image8]**
 
@@ -85,12 +105,21 @@
 * **Isekai History**  
   * The largest Fuhraies civilization is now empty. Too cold and tall for anyone to live in, but some still venture for its dangers and valuables lying there.  
   * Forway also deployed search parties to gather more information. Hidden scientific stations also permeate some areas.
+  * Fuhrair is basically abandoned, but about 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. (See World Lore Q&A › Places to Sleep, D1.)  
+  * It's not all criminals out in Fuhrair, but there is definitely a strong correlation. (See World Lore Q&A › Places to Sleep, D1.)  
+  * There is no embassy in Fuhrair. Old Fuhrair is the one used by humanoids. (See World Lore Q&A › Places to Sleep, D1.)
 
 * ## **Points Of Interests**
 
   * ### Snow Houses
 
     * Several houses exist up high in the mountain, but with no doors. Just holes acting as windows. Several underground tunnels interconnect everything.  
+
+  * ### No Door Lodge
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * One of the old snow houses, entered by tunnel. An ancient spot that is cozy to stay in.  
+    * It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know. (See World Lore Q&A › Places to Sleep, Q31.)
 * **Visual References**  
   * **![][image9]**
 
@@ -106,7 +135,12 @@
 
 * ## **Points Of Interests**
 
-  * None  
+  * ### One Way Camp
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * The people that were shipped to Hifuna created the camp.  
+    * Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity. (See World Lore Q&A › Places to Sleep, Q30.)
+
 * **Visual References**
 
 **![][image10]![][image11]**

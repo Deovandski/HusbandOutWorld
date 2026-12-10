@@ -62,3 +62,11 @@ Hifuna gets one sentence on its radiation poisoning leeching into the ocean and 
 Three additions, all from the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md`:
 - **Lishin** gets Lishin Ruins under its points of interest. Polished in the abridged text only ("leftovers", "find their way").
 - **Sunpathing** and **Water Regions** are new entries. They have no abridged copy, so the website shows them as written. The Water Regions entry is written from `content/water-regions.json`, so the page and the lore name the same regions and bands: change both together.
+
+## Places to sleep (2026-12-10, issue #176)
+
+Aldemeri, Bahyum, Endlessboil, Fuhrair and Hifuna each get the place to sleep the author named, under a heading of its own; his answers are saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Places to Sleep.md` (Q29, Q30, Q31, Q54, Q55, Q63), and the same lines are in the raw notes. In the raw notes they replace "None" under Points Of Interests for Aldemeri and Hifuna.
+
+**Fuhrair, a discrepancy the author settled (D1).** The raw notes say the place "is now empty. Too cold and tall for anyone to live in". On 2026-12-10 he ruled that it is basically abandoned but about 2,500 people do live there, that there is no Fuhrair Embassy, and that Old Fuhrair is the one humanoids use. His decision comes first, so the abridged text now reads "now basically abandoned: too cold and too high for most" and carries his new lines; the raw line is left as he wrote it, with the new lines added under it.
+
+Polished from his answers: "rebuild" reads "rebuilt", "some people do love there" reads "live there", "adventures" reads "adventurers".
