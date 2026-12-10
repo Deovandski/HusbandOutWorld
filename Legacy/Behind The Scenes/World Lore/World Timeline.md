@@ -152,7 +152,7 @@
   * \~2,450 B.G Buhraies discovered the Walking Heart stones, which are irradiated rocks mixed in Hifuna.  
   * \~2,100 B.G., they ultimately lost the island to the Lishies after the Lishies figured out a way to deal with the fog, as the Buhraies were no longer as focused on research on that island.
 
-## **Naked Bruntos Time (\~2,100 B.G. \- \~855 B.C.)**
+## **Naked Bruntos Time (\~2,100 B.G. \- \~855 B.G.)**
 
 * **Bloodsport Period (\~2,100 B.G \- \~1,500 B.G.)**  
   * Licking their sore wounds (mostly emotional) from losing endlessfog island after thinking the Lishies were too dumb to plan something, they stopped all battles and focused on research.  

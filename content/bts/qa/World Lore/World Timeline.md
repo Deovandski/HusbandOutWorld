@@ -85,3 +85,7 @@ See T1 to T4.
 ## Left out on purpose
 
 - Nothing from the doc is left out. Typos read as meant: "~855 B.C." as B.G., "570 A. D." as A.G., "Finnaies" as Finaies, "measles numbers" as measly numbers, "Naked Brontus" as Naked Bruntos, "Serfaries" as Sorefaries, "a massive landfall" as a massive landslide. The raw notes behind the toggle keep them as written.
+
+## The Vraki Calendar's questions (2026-12-09, issue #208)
+
+The Buhraies heading "Naked Bruntos Time (~2,100 B.G. - ~855 B.C.)" was a typo for B.G. Asked whether to fix it on the website only or in the doc itself, the author answered: "yes. Fix on both." The heading in `Legacy/Behind The Scenes/World Lore/World Timeline.md` now reads "~855 B.G.", and the website follows it.
