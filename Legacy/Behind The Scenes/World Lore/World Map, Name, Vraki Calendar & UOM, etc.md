@@ -80,7 +80,7 @@
   * **Work Day.**  
   * **Gandew Kingdom was the last kingdom to join.**  
 * **ForrDay**  
-  * **1st day of the week.**  
+  * **5th day of the week.**  
   * **Forward Day.**  
   * **A day when all embassies are closed to the public.**
 

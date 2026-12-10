@@ -5,7 +5,7 @@ status: questions asked 2026-11-21 (see content/bts/qa/World Lore/Villages.md)
 
 # Banhia
 
-A village near the road between Forway and Deltacross, serving people traveling through. Lots of small restaurants sell tons of food to go.
+A village near the road between Forway and Deltacross, serving people traveling through. Lots of small restaurants sell tons of food to go. Banhia Traveler's Inn, on the road between Forway and Deltacross, is run by a family.
 
 ![][image1]
 
@@ -55,7 +55,7 @@ A small village on Ganyrami Bay. It has a lighthouse.
 
 # Jack Wood
 
-A village not too far from Forway City, where Harry and Dalila got on a wagon. It's called Jack Wood because its early residents were famous for robbing travelers by blocking the road with trees (hijack, jack).
+A village not too far from Forway City, where Harry and Dalila got on a wagon. It's called Jack Wood because its early residents were famous for robbing travelers by blocking the road with trees (hijack, jack). Blocked Road Inn, on the road between Forway and Deltacross, leans into the area's thieving past. The family that runs it has notorious thieving roots; now it's all gone, and they became great hotel managers.
 
 ![][image7]
 
@@ -133,7 +133,7 @@ A village under Tolerideme's "protection", acting like an extension of the kingd
 
 # Togame
 
-A village under Tolerideme's "protection", acting like an extension of the kingdom.
+A village under Tolerideme's "protection", acting like an extension of the kingdom. To Bed Inn is an inn nearby, on the water route between Waterfall and Tolerideme. Its name is a joke on all the To villages.
 
 ![][image15]
 
@@ -219,7 +219,7 @@ A village on the left edge of Endlessfog Island. It has a lighthouse.
 
 # Fostwater
 
-A village north of Sanbi. Sometimes saltwater and water from the waterfall mix in the harbor and make the water light up. It has a lighthouse.
+A village north of Sanbi. Sometimes saltwater and water from the waterfall mix in the harbor and make the water light up. It has a lighthouse. Glowing Harbor Inn is an inn at the harbor, on the water route between Sanbi and Waterfall. Boats bound for Waterfall stop there for the night, and guests come to watch the water light up.
 
 ![][image20]
 
@@ -249,13 +249,13 @@ A village west of Northpoint, founded by someone who was nearly the Lishies' foo
 
 # Long Bridge
 
-A village between Sanbi and Forway. Back in the day, crossing the river was a must, so a village grew around this resting point. The village elder, Tomanius, is a caring older guy. The bridge is four times as long as the reference, a bit like the one in Skyrim.
+A village between Sanbi and Forway. Back in the day, crossing the river was a must, so a village grew around this resting point. The village elder, Tomanius, is a caring older guy. The bridge is four times as long as the reference, a bit like the one in Skyrim. Long Bridge Rest is the original resting point the village formed around, now a road inn on the Forway to Sanbi road. Elder Tomanius has a hand in it, by owning a small percentage of it.
 
 ![][image22]
 
 # Northpoint
 
-A village on the north point of the bay. It has a lighthouse.
+A village on the north point of the bay. It has a lighthouse. North Light Inn is a road inn on the Forway to Sanbi road, just above the village. It is named after the lighthouse's light.
 
 ![][image2]
 

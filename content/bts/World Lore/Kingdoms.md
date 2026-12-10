@@ -113,6 +113,10 @@ Names in this democratic kingdom sound like Brazilian names, and influences from
 - **Crossroads (#10):** the first village people fleeing Sanbi or Tolerideme would see, where they decided where to go next.
 - **Carbeyland (#11):** the other "original" village where Carbey was first planted en masse (see Carbeyland #2).
 - **Lishies Eater (#12):** the oldest village of the bunch, from around the fall of Ganyrami. Legend says the people here hunted down and ate every Lishie that survived the fall.
+- **Wrong Feet Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). Its owner was an old cruddy guy known in the village. His prices were determined by his mood, which was determined by which feet he woke up on.
+- **FoodShare Inn:** a place to sleep at amethyst level (average lodging). Run by the FoodShare community.
+- **Green Circle Hotel:** a place to sleep at aquamarine level (a fancier hotel). Named after the village leader's tattoo.
+- **Half Face Hotel:** a place to sleep at sapphire level. It faces Governor State: it just happens to be across the river from the governor's place. The governor does not have anything to do with it.
 
 #### Festivals
 
@@ -248,6 +252,10 @@ Names often lean toward Asian names, especially Chinese and Japanese. City names
   ![][image33]
 
 - **Randy's Payupfront (#9):** Randy owns a chain of small bars where you pay up front and drink whatever you want. Her wife is known as the coolest and most beautiful bartender; she has massive tits and is famous for pulling them out and spraying milk from afar when you want some.
+- **Sandal Rack Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). In Low Gandew. It is where visitors who aren't Darfaries end up.
+- **Two-Handed Bowl Inn:** a place to sleep at amethyst level (average lodging). Known for a drink served in the two-handed bowls. The dungeon parties' bards work out of it.
+- **Both Tusks Hotel:** a place to sleep at aquamarine level (a fancier hotel). It displays a former king's tusks, and it is packed during King Fest.
+- **The Mountain Greeting:** a place to sleep at sapphire level. In Low Gandew. Anyone can stay.
 
 #### Festivals
 
@@ -352,6 +360,9 @@ Sanbi names are often the most unique, and unlike in other kingdoms, you can cha
 They mastered building two- and three-story buildings, but techniques kept evolving, so not all buildings are quite the same, and there's never been any restriction on building size, type or architecture. Most interiors are white, since lime from Cruro is cheap. The roads:
 
 ![][image42]
+- **Fish Gut Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). Out in Fish Gut Triage. All kinds of people sleep there, usually poor.
+- **Lime White Hotel:** a place to sleep at aquamarine level (a fancier hotel). Owned by locals. Nothing sets it apart: it is so bland that people often struggle to find it.
+- **The Biggest Catch:** a place to sleep at sapphire level. A block away from Sanbi's Fountain. Anyone can stay if they have the balls.
 
 **Sanbi's Castle:** three floors tall (one is the roof). A castle with three towers around it, equally spaced, surrounded by walls. The only known way in or out is in front of Sanbi's Fountain, and the door only opens when the guards outside open it. Above the guards in the Monarchy Room there's a drawing of the world map, and there's a bathroom somewhere on the first floor. The Forway clerk assigned to sketch Sanbi Castle had too much to drink the night he stayed.
 
@@ -389,7 +400,7 @@ Eiri's office:
 - **Sanbi's Fish Oil Extractor Factory (#4):** a large factory that extracts fish oil before the fish go to the Drier Factory. Scientists are often hired to cast Elemental Ice with the Darfaries interface, to winterize the oil while extracting it with ethanol.
 - **The Dead Wozen (#5):** a tavern.
 - **Miirin's cookery (#6):** a girly tea place turned dinner spot, serving a variety of tapas-sized dishes. Their desserts are to die for!
-- **Broken Beak Hotel (#7):** where Kibe met one of the Aquamarine adventurers and got the Amethyst Smelly Killer Bagarisa. Known for hosting adventurers disembarking from Tastyleaf.
+- **Broken Beak Hotel (#7):** where Kibe met one of the Aquamarine adventurers and got the Amethyst Smelly Killer Bagarisa. Known for hosting adventurers disembarking from Tastyleaf. A place to sleep at amethyst level (average lodging).
 - **Fish Gut Triage:** Sanbi's suburbs, where things start to thin out.
 
   ![][image51]
@@ -488,6 +499,10 @@ Everything makes use of the Wood People. In Tolerideme, buildings tend to be ver
 - **The Alcohol School (#3):** a school and research facility funded by most of the Alcohol District's companies. It teaches workers to handle beer safely, tests alcohol, gives input on taste, checks for impurities, and helps control impurities such as Soreno poop.
 - **Redtree Processing Center (#4):** not named after the Wood People, for obvious reasons. The biggest place, but not the only one, to buy Wood People-related goods.
 - **The Alcohol District (#5):** a large area where many small beer, ale and spirit makers, working from generations of guild recipes, compete for the popular vote across the kingdom. Scientists often lend their services to the companies, and some become alcohol makers themselves.
+- **Fixed Price Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). The name is both the owner's boast and what foreigners call it, but it started with the owner. Their breakfast tastes like shit, but hey, it's like what they say: "an egua can't complain about free hay".
+- **On Time Inn:** a place to sleep at amethyst level (average lodging). Show up late and the door is shut. They have strict policy rules, and you have to clean up after yourself. It's a very clean place, so people put up with the bullshit from the owners.
+- **Empty Glass Hotel:** a place to sleep at aquamarine level (a fancier hotel). A timeshare, tied to the Alcohol District.
+- **The Corkscrew & Shovel:** a place to sleep at sapphire level. Only named after the two Leaders' positions. Someone else owns it.
 
 #### Festivals
 

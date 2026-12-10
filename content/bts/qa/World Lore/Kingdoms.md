@@ -110,3 +110,9 @@ Freeish › Grilled Fihi with Rakuja Sauce: "Catfish" is replaced by "Wozeefish"
 ## World Map Q&A (2026-12-06, M8, M10)
 
 Tolerideme's Voluptuous Sex House is renamed Courtesan House by the author. The raw heading stays as he first wrote it, with a line saying so; the abridged entry carries the new name. Freeish's Two Hearts gets "A local famous guild HQ" ("A famous local guild HQ" in the abridged text). Source: `Legacy/Behind The Scenes/World Lore Q&A/World Map.md`.
+
+## Places to sleep (2026-12-10, issue #176)
+
+New points of interest in Freeish, Gandew, Sanbi and Tolerideme: the places to sleep the author named and gave a backstory to. His answers are saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Places to Sleep.md` (Q4 to Q11, Q42 to Q44, Q56 to Q59), and the same lines are in the raw notes. Broken Beak Hotel gets its tier (P3).
+
+Polished from his answers: "crudy" reads "cruddy" (Q8, the AI's reading, noted for him to correct), "which were determined" reads "which was determined", "strick" reads "strict", "adventures" reads "adventurers".

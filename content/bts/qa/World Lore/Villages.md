@@ -62,3 +62,7 @@ Bagarisa Hut, Blue Wozen Den and Magina Farm are new entries under the Freeish R
 ## Vol 4 Draft 3 Q&A (2026-12-09, D11)
 
 River Court is a new entry under the Sanbi Region, between Rich Island and Sanbi East: a village the author added to the World Map at x 2519, y 1042 while fixing the Vol 4 Draft 3 checklist (issue #200). Its place comes from the map, and the courtyard and the family from his answer (saved in `Legacy/Behind The Scenes/World Lore Q&A/Vol 4 Draft 3.md`). He asked for the family to be described the way an average joe would, so both the raw notes and the abridged text say "obsessed with it: everything has to be just so". Behind The Scenes only: the old blog never had it. No picture yet. The "(See World Lore Q&A › Vol 4 Draft 3, D11.)" pointers are dropped in the abridged text.
+
+## Places to sleep (2026-12-10, issue #176)
+
+Banhia, Fostwater, Jack Wood, Long Bridge, Northpoint and Togame each get one sentence about the road inn beside them (Banhia Traveler's Inn, Glowing Harbor Inn, Blocked Road Inn, Long Bridge Rest, North Light Inn, To Bed Inn). His answers are saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Places to Sleep.md` (Q33 to Q36, Q39, Q40), and the same lines are in the raw notes. The other three road inns sit by no village and are under Flatland and Deltacross in City.md.

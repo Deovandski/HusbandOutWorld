@@ -112,6 +112,22 @@
 
     * Due to varying quality and increased rarity of certain animal parts, Forway invested in a facility where the best specimens of animals with desirable parts are kept freshly dead and harvested with Body Heal.
 
+  * ### **Warm Ash Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * A cheapo place maintained by a group of hunters who grew too old. (The public fireplace itself is maintained by hunters and visitors.)  
+    * If you stay there you might save some balls on the price, but you pay by having to listen to their stories by the fire. (See World Lore Q&A › Places to Sleep, Q12.)
+
+  * ### **Bone Meal Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * The food there has bone meal in it, and some of it actually slaps! Like the porridge: thick and hearty! (See World Lore Q&A › Places to Sleep, Q13.)
+
+  * ### **Great Hunter Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * Welcomes anyone, but the winners of the Great Hunter/Huntress competition get a free stay, since they are celebrities in a way. (See World Lore Q&A › Places to Sleep, Q14.)
+
 * ## **Festivals**
 
   * ### **The Great Hunter/Huntress competition**
@@ -173,6 +189,7 @@
   * None  
 * **Economy**  
   * They do not use Balls to trade, but they can barter since they are not citizens of the four kingdoms.  
+    * Some Cruros do use balls, but their notion of money is piss poor. (See World Lore Q&A › Places to Sleep, Q28.)  
     * Highly intelligent Cruro are the exception.   
   * They trade the   
     * Body of their dead, and pets.  
@@ -204,6 +221,18 @@
       * Newer one. Works well with Half-Cruro.  
     * \#1 & \#10  
       * They are too focused on dealing with Wood People to care about what happens around them.
+
+  * ### **Half-Cruro Guest Hut**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * Kept by the Half-Cruro guild, with tribe \#9's blessing.  
+    * Usually only adventurers and traders make their way into Cruroland (another name for the Cruros' land); people travelling from Sanbi to Tastyleaf usually take the boat. (See World Lore Q&A › Places to Sleep, Q27.)
+
+  * ### **Swamp Pearl Hut**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * Guests pay by exchanging goods.  
+    * All the tribes tolerate it, because it means a steady supply of interesting food for the tribes. (See World Lore Q&A › Places to Sleep, Q28.)
 
 * ## **Festivals**
 
@@ -282,10 +311,12 @@
     * ### **The Floating Egua Hotel (\#2)**
 
       * One of the oldest hotels that offers a variety of entertainment for all tastes.
+      * A place to sleep at amethyst level (average lodging). (See World Lore Q&A › Places to Sleep, P3.)
 
     * ### **The Sunken Egua Hotel (\#3)**
 
       * Another famous hotel.
+      * A place to sleep at aquamarine level (a fancier hotel). (See World Lore Q&A › Places to Sleep, P3.)
 
     * ### **Calm Water Resort (\#4)**
 
@@ -297,6 +328,17 @@
       * A famous bar where there are no seats, and it is out in the open in the calm waters. Beer and food are served in covered stands.  
       * Only opened during the summer.  
       * ![][image11]
+
+  * ### **Dry Wagon Inn**
+
+    * A road inn past the crossing, on the road to Freeish, run by a local family.  
+    * Dry Wagon is just a name. Nothing special about it, other than they have great appetizers and Cocona dishes. (See World Lore Q&A › Places to Sleep, Q41.)
+
+  * ### **Two Pearl Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * On the north side of the crossing. A bed really costs two pearls, like the passage.  
+    * Very small, basic rooms. It smells like thousands of people farted there and the smell of fart got baked into the walls. (See World Lore Q&A › Places to Sleep, Q51.)
 
 * ## **Festivals**
 
@@ -393,6 +435,21 @@
     * A house where unbounded Bruntos have all to themselves. This is where humans and Bruntos come to bond over. If a bond is formed, the Bruntos start to live in their home.  
       * Adventurers can do the same, and if they bond with a Brunto, they can take it with them as a companion for free (a decision made to boost tourism, but it is rare for it to happen)  
     * A statuette of the Bruntos who taught us to plant Lonllows and hide from Leshies is also present there. It is 20 meters tall and made out of wood.
+
+  * ### **Damp Blanket Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * The name is a complaint from people that stuck. The place's actual name is Buhyn House, but nobody calls it that. (See World Lore Q&A › Places to Sleep, Q24.)
+
+  * ### **Lonllow Breadcake Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * Run by the Moacir Lonllow Harvest guild. (See World Lore Q&A › Places to Sleep, Q25.)
+
+  * ### **Fogged Window Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * For visitors hoping to bond at the House of Bruntos. (See World Lore Q&A › Places to Sleep, Q26.)
 
 * ## **Festivals**
 
@@ -507,6 +564,7 @@
   * ### **Life ‘n’ Oasis Resort (\#2)**
 
     * A large resort frequented by rich people. Owned and operated by one of the bandit guilds. It is rumored that this guild still operates underground 
+    * A place to sleep at aquamarine level (a fancier hotel). (See World Lore Q&A › Places to Sleep, P3.)
 
   * ### **Abandoned Docker (\#3)**
 
@@ -520,6 +578,25 @@
   * ### **Grand Miner (\#5)**
 
     * The biggest mining operation of the region. Their primary specialty is acquiring Amethysts for minting
+
+  * ### **Shore Cast Inn**
+
+    * A road inn on the lake shore, along the road from Forway.  
+    * Guests fish from the shore, and yes, the Fihi has taken someone nearby. The hotel has houses above the water, so you can fish from your room. (See World Lore Q&A › Places to Sleep, Q37.)
+
+  * ### **First Steam Inn**
+
+    * A road inn where the road from Forway reaches Flatland, named for the first geyser steam a traveler from Forway sees. It has hot water of its own. (See World Lore Q&A › Places to Sleep, Q38.)
+
+  * ### **Geyser Side Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * By the Skin Peeler Geyser. And yes, a guest has been caught by it. Shit happens. (See World Lore Q&A › Places to Sleep, Q49.)
+
+  * ### **Boiling Ramen Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * Owned by locals. Guests cook their own ramen in the hot water, like the locals do: there is a shared kitchen hall. (See World Lore Q&A › Places to Sleep, Q50.)
 
 * ## **Festivals**
 
@@ -616,6 +693,7 @@
   * ### **Broken Knuckle**
 
     * A tavern where Honati worked.
+    * It rents beds: a place to sleep at pearl level (a hostel or cheap hotel). (See World Lore Q&A › Places to Sleep, P3.)
 
   * ### **Specialized Schools (\#E Types)**
 
@@ -634,6 +712,24 @@
     * A privately owned stadium where some big events occur.
 
 ![][image19]![][image20]
+
+  * ### **The Stamped Form Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * Inside the badge line. Mostly people stuck in bureaucracy stay here, and people trying to suck up to officials.  
+    * Origin story: a person stuck in bureaucratic stuff spent way more on hotels than he ever got from going through the bureaucracy of establishing his business as a Forway balls carrier, so he took the opportunity and opened the hotel instead. (See World Lore Q&A › Places to Sleep, Q1.)
+
+  * ### **Red Corner Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * A hotel nearly as old as Forway itself. Not inside the badge line.  
+    * The ownership is as complicated as the romantic history of an avoidant woman. (See World Lore Q&A › Places to Sleep, Q2.)
+
+  * ### **The Black Bathtub**
+
+    * A place to sleep at sapphire level.  
+    * Only certain ranks get in.  
+    * In a sense it's a spa and a guild for adventurers: "the" place to be part of for all aspiring adventurers. (See World Lore Q&A › Places to Sleep, Q3.)
 
 * ## **Festivals**
 
@@ -708,10 +804,21 @@
   * ### Falling Rock Tavern (\#1)
 
     * Famous tavern where people who just came from underground go to get lit up\!
+    * It rents beds: a place to sleep at pearl level (a hostel or cheap hotel). (See World Lore Q&A › Places to Sleep, P3.)
 
   * ### Mining Entry Points (\#3)
 
     * Mining happens below the city, and there are many ways to enter it. Most of it is public, with a few being privately held by some guilds.
+
+  * ### **All In Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * Tied to the Falling Rock Tavern. A guest can gamble for the room. (See World Lore Q&A › Places to Sleep, Q52.)
+
+  * ### **Spent Sapphire Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * Built with the large sapphire the Big Rock guild found and spent. (See World Lore Q&A › Places to Sleep, Q53.)
 
 * ## **Festivals**
 
@@ -784,6 +891,22 @@
   * ### **Buna’s Fishery**
 
     * An old place that somehow never got robbed. Likely because the owners have deep connections into shady stuff, with hints of being feared for what they did to people who tried to rob them (past rumors).
+
+  * ### **No Badge Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * No badges asked. Or backstory: nobody wants to know.  
+    * Great if you have a shady past, but nowadays guards have a keen eye on the place. (See World Lore Q&A › Places to Sleep, Q18.)
+
+  * ### **New Name Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * Guests pick their name from a jar, and that is their name during the stay... at least inside the hotel. (See World Lore Q&A › Places to Sleep, Q19.)
+
+  * ### **Never Robbed Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * Never robbed because everyone knows it has connections to shady people, and you don't fuck with them or you might disappear off in the night, never to be seen again. (See World Lore Q&A › Places to Sleep, Q20.)
 
 * ## **Festivals**
 
@@ -872,6 +995,21 @@
 
     * Often people are judged and executed in front of everyone else, and their remains are thrown in the desert.
 
+  * ### **Pathway Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * Inside one of the two Pathway tunnels, closer to the entrance. (See World Lore Q&A › Places to Sleep, Q60.)
+
+  * ### **Fost Eye Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * Its mud protectors are Saynas: mud figures with Fost stone eyes. (See World Lore Q&A › Places to Sleep, Q61.)
+
+  * ### **Drenched in Perfume Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * The place smells of perfume, and they sell a great collection of them. (See World Lore Q&A › Places to Sleep, Q62.)
+
 * ## **Festivals**
 
   * ### **Protector Celebration**
@@ -939,6 +1077,21 @@
   * ### **Black Gold Trading (\#2)**
 
     * Growing to be one of the biggest trading companies. The people behind this corporate office are freaking geniuses.
+
+  * ### **Sticky Floor Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * The name is just a reference to black honey. The actual floor is surprisingly clean, as everyone is forced to remove their boots and wash their stuff at the entrance hall. (See World Lore Q&A › Places to Sleep, Q15.)
+
+  * ### **Black Mead Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * It makes its own black mead, and it is a stop on the Drunken Sweet Sting Festival's bar-hop. (See World Lore Q&A › Places to Sleep, Q16.)
+
+  * ### **Hive View Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * Owned by the Bloody Honey guild. (See World Lore Q&A › Places to Sleep, Q17.)
 
 * ## **Festivals**
 
@@ -1032,6 +1185,18 @@
     * ### **WhiteLeaf Hotel/Tavern (\#6)**
 
       * One of the first Hotels that came to existence around this area. They expanded and added a tavern as well, and distinguished themselves by having Wozefaries & Humans dance around with nothing but preserved white leaves around their bodies.
+      * A place to sleep at amethyst level (average lodging). (See World Lore Q&A › Places to Sleep, P3.)
+
+  * ### **Fallen Leaf Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * On South Ground. Only busy in the fall. (See World Lore Q&A › Places to Sleep, Q45.)
+
+  * ### **Glowing Tree Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * The rooms face the tree, to watch it light up in the rain.  
+    * The four guilds have equal control of it, to prevent the in-fighting from ruining this source of income. (See World Lore Q&A › Places to Sleep, Q46.)
 
 * ## **Festivals**
 
@@ -1117,6 +1282,21 @@
   * ### **Cleansing Fountain**
 
     * Where people go to have enemas in public. They touch their butt in a fountain and clean it up for them.
+
+  * ### **Third Corner Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * Belongs to one of the royal guilds. Nothing special, other than being a popular place. (See World Lore Q&A › Places to Sleep, Q21.)
+
+  * ### **Same Hour Inn**
+
+    * A place to sleep at amethyst level (average lodging).  
+    * Everything is synced for guests. It's a tradition of sorts: you don't have to follow it, but some go out of their way to visit because of the novelty. (See World Lore Q&A › Places to Sleep, Q22.)
+
+  * ### **Storm-Proof Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * One of the original triangle buildings that survived the storms. (See World Lore Q&A › Places to Sleep, Q23.)
 
 * ## **Festivals**
 
@@ -1249,10 +1429,12 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
   * ### **Above the Clouds Hotel (\#2)**
 
     * A rich hotel with spectacular views of the clouds.
+    * A place to sleep at aquamarine level (a fancier hotel). (See World Lore Q&A › Places to Sleep, P3.)
 
   * ### **Longing for Sun Hotel (\#3)**
 
     * One of the cheapest hotels around here. They have no windows and come with a rough painting of the sun where windows once were.
+    * A place to sleep at pearl level (a hostel or cheap hotel). (See World Lore Q&A › Places to Sleep, P3.)
 
   * ### **Drunk Step Bar (\#4)**
 
@@ -1261,6 +1443,7 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
   * ### **Halfway Inn (\#5)**
 
     * A cheapo inn/restaurant that offers a couple’s discount when they take the stairs together.
+    * A place to sleep at amethyst level (average lodging). (See World Lore Q&A › Places to Sleep, P3.)
 
   * ### **Finger Cake Factory (\#6)**
 
@@ -1325,6 +1508,7 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
   * ### **Sleepy Jona**
 
     * A famous guild for crafting the most comfortable beds in the kingdoms.  
+    * Its beds are a place to sleep at amethyst level (average lodging). (See World Lore Q&A › Places to Sleep, P3.)
 * **Economy**  
   * Crafting of materials from Wingas. Surviving from fish/Wood People. Trading with Tolerideme.  
 * **Marriage**  
@@ -1348,6 +1532,18 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
   * ### **Old Bert’s Bar**
 
     * The oldest place in the region. They only open for dinner.
+
+  * ### **Mud Hole Hostel**
+
+    * A place to sleep at pearl level (a hostel or cheap hotel).  
+    * Inside the Great Cluster's old mud houses, shared with the Wingas.  
+    * It tends to be noisy all day long, and some Wingas can be like cats, just dropping their weight on you and expecting you to behave like a warm bed for them (and if you are a dick to them, you will get kicked out). (See World Lore Q&A › Places to Sleep, Q47.)
+
+  * ### **Lazy Morning Hotel**
+
+    * A place to sleep at aquamarine level (a fancier hotel).  
+    * It uses Sleepy Jona's beds.  
+    * There's no hard check-in or check-out: just make sure to leave before the other guests check in in the afternoon. If you overstay, you will get charged extra. (See World Lore Q&A › Places to Sleep, Q48.)
 
 * ## **Festivals**
 
