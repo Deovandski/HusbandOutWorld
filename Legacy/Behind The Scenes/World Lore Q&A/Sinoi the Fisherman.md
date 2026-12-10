@@ -29,7 +29,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P7 | Cruros bartering fish | Applied |
 | P8 | Steen's price | Applied |
 | P9 | Junk, treasure and End Lake | Applied |
-| P10 | Storing balls with Forway, and the stranger's loan | Waiting for approval |
+| P10 | Storing balls with Forway, and the stranger's loan | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -363,12 +363,18 @@ In *City.md › Cruro › Economy*, add:
 - *Embassies & Guilds.md › Banking Services*, after "Forway pays interest…": "Roughly, half a percent a day, with no fee and no limit. Money taken out is ready at that embassy about two days later. (See World Lore Q&A › Sinoi the Fisherman, P10.)"
 - *Laws and Treaties.md*, or the same entry: "A stranger on the road may ask to borrow balls for a sure thing, on a contract signed in blood, swearing to pay back three times over. Some do, through any embassy; most are never seen again. (See World Lore Q&A › Sinoi the Fisherman, P10.)"
 
-**Approval notes**
-- [ ] Approved as written · [ ] Approved with changes · [ ] Rejected
-- Notes: waiting for Deovandski. The lore says deposits wait too; the game makes them instant.
+**Deovandski's answer** (2026-12-10, word for word)
+> P10 looks good
 
-**Applied**
-- Nothing yet.
+**Approval notes**
+- [x] Approved as written · [ ] Approved with changes · [ ] Rejected
+- Notes: both lines went into Embassies & Guilds › Banking Services. The lore's "Same for deposits" stays; the game makes deposits instant, which is game tuning.
+
+**Applied** (GitHub issue #227)
+- *Embassies & Guilds.md › Banking Services*, under "Forway pays interest…": "Roughly, half a percent a day, with no fee and no limit. Money taken out is ready at that embassy about two days later."
+- *Embassies & Guilds.md › Banking Services*, its own line: "A stranger on the road may ask to borrow balls for a sure thing, on a contract signed in blood, swearing to pay back three times over. Some do, through any embassy; most are never seen again."
+- The abridged copy (`content/bts/World Lore/Embassies & Guilds.md`) follows, with a note in `content/bts/qa`.
+- The game already has them: Deovandski/Sinoi-the-fisherman#470.
 
 ---
 
