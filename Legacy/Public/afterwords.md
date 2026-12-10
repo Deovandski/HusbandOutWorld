@@ -3,7 +3,7 @@ title: "Afterwords"
 original_url: https://husbandoutworld.blogspot.com/p/afterwords.html
 published: 2026-09-30T21:42:00.329Z
 updated: 2026-11-07T12:46:47.800Z
-source: Blogger export (Google Takeout), converted from HTML to Markdown without edits, except two changes the author made to the Vol 4 afterword in November 2026 (a new mantra, and a rewritten closing that ends with a Hávamál quote)
+source: Blogger export (Google Takeout), converted from HTML to Markdown without edits. The Vol 4 afterword is the final text from the upcoming Vol 4, as the author gave it
 ---
 
 # Afterwords
@@ -79,38 +79,44 @@ Deo (デオ)
 
 Vol 4 Afterword - 2027
 
-Close to ten years—that’s how long it took to this exact moment! These ramblings you read at the end of Vol 4. 
+Close to ten years—that’s how long it took to reach this exact moment! These exact ramblings you are reading at the end of Vol 4!
 
 I am not the same man who, on a fateful day in October 2019, had a vivid dream and started writing the first draft of this story because my intuition told me to! I remember how life-or-death the sensation felt, and now, looking back, I understand why: I was deeply unfulfilled. Sorry to the people who saw me struggle and couldn’t help back then; I didn't know either. Only now, at 34, I understand I’m AuDHD as fuck! You can’t expect others to fix your shit! You're the only one who can look inward and figure it out. Therapy can help only if the therapist does not enable you, but rather challenges your arse, and you’re willing to listen and process against your inner reality.
 
-Amongst all the things I learned recently, I now see how much energy I poured into people who were just energy vampires. It was also interesting seeing firsthand how someone can be double your age but still be mentally an immature, spoiled child, unable to have an adult conversation, especially people who hide behind spiritual bypassing. There’s nothing I can do about my past innocent self, but I can use the present to continually push myself forward, and that included shedding away my social influencer side, for I had learned a lot about it; I had already achieved the main goal of facing that attention-seeking, external-validation shadow side within me, to the point that it was no longer fun or worthwhile continuing because it kept me stuck in hypervigilance mode and I was no longer deriving any new lessons as to how to sell my book series or my artist side.
+Amongst all the things I learned recently, I now see how much energy I poured into people who were just energy vampires. It was also interesting seeing firsthand how someone can be double your age but still be mentally an immature, spoiled child, unable to have an adult conversation, especially people who hide behind spiritual bypassing. There’s nothing I can do about my past innocent self; even I did spiritual bypassing too because it’s easier than facing reality, but I strive for growth, and so I continually push myself forward, and that included shedding away my social influencer side, for I had learned a lot about it; I had already achieved the main goal of facing that attention-seeking, external-validation shadow side within me, to the point that it was no longer fun or worthwhile continuing because it kept me stuck in hypervigilance mode. I was no longer learning any new lessons about how to sell my book series or my artist side.
 
 People who know me have heard my core mantras, and you can probably guess they're fueled by AuDHD in one way or another:
 
-* “Either full commit or eat shit!”
-* “I don’t let it happen! I make it happen!”
-* “I’m growing, and I will keep growing until the day I die!”
-* “Silence is the poison of the soul instead of communication, assuming you still have faith in the other person!”
+* Either full commit or eat shit!
+* I don’t let it happen! I make it happen!
+* I’m growing, and I will keep growing until the day I die!
+* Silence is the poison of the soul instead of communication, assuming you still have faith in the other person!
 
 And now I have three new ones that I'm integrating into my soul:
 
-* “Never wrestle with pigs. You both get dirty, and the pig likes it!”
-* “I’m not dying in the waiting room of someone else’s stagnant life!”
-* “Action or inaction, it’s all seed. Mistakes and lessons feed the next harvest. You eat what you grow, even when it tastes like shit!”
+* Never wrestle with pigs. You both get dirty, and the pig likes it!
+* I’m not dying in the waiting room of someone else’s stagnant life!
+* Action or inaction, it’s all seed. Mistakes and lessons feed the next harvest. You eat what you grow, even when it tastes like shit!
 
-To the people in my inner circle who helped each other grow, and with whom I've developed a trusted bond: you are awesome folks; I will always be there for you, a ping away. To my awesome mother and father, I love you two! To my two illustrators, you became the sisters I never had! To my friends who supported me throughout, even just to shitpost on the story, or the ones that lent a hand with the logistics, thank you for the laughs! To my kitty Peeta, you're the goodest of boys!
+To the people in my inner circle who helped each other grow, and with whom I've developed a trusted bond: you are awesome folks; I will always be there for you, a ping away. You know the changes I’ve been going through, especially how different I was back when I was masked—part of me misses that old Deo, but like the old famous saying goes, “仕方がない.”
+
+To my awesome mother and father, I love you two! To my two illustrators, you became the sisters I never had! To my friends who supported me throughout, even just to shitpost on the story, or the ones that lent a hand with the logistics, thank you for the laughs! To my kitty Peeta, you're the goodest of boys!
 
 To everyone I crossed paths with, especially at cons, from artists to directors and publishers: Thank you for letting me be part of the life experience as an artist! It was hella fun! And fulfilling too! Being a guest on Anime Fargo 2024, being deeply embedded in Con Quest 2026, and even participating in the premiere of Book That Goes Wrong were things my inner child never thought I would get to. Now it’s a treasured memory and part of my journey!
 
-—Since we are on this topic of newfound memories, to all the women I shared a bed with since my AuDHD unmasking, thank you for indulging my shadow side while I was on a rebound spree due to being mentally abused and starved emotionally and physically! For the way my brain works, that was necessary —alongside a lot of self-reflection—to re-stabilize myself and grow, although I do confess the pendulum swung hard, and I tested my very limits by going into the deepest, lustful desires of my ADHD driven soul, even jumping without hesitation into experiencing six women at once, flooding every sense into purely carnal surreality, continuously trying to please more than being pleased.
+For the people I lost contact with, if you want to talk to me, go to deovandski.com/contact/ and I will reply. 
 
-This same energy pushed me to go skydiving as well, a dream I'd had forever, and I was going to do it when I finished the series… So I did.
+—Since we are on this topic of newfound memories, to all the women I shared a bed with since my AuDHD unmasking, thank you for indulging my shadow side while I was on a rebound spree due to being mentally abused and starved emotionally and physically! For the way my brain works, that was necessary —alongside a lot of self-reflection—to re-stabilize myself and grow, although I do confess the pendulum swung hard. I tested my very limits by going into the deepest, lustful desires of my ADHD driven soul, even jumping without hesitation into experiencing six women at once, flooding every sense into purely carnal surreality, continuously trying to please more than being pleased. This is the moment a lot of men would focus on inflating their ego, so if you think I am doing that—yes, part of me is, because I have a monkey brain just like you —but I'm saying this in the context of growth. I’m not proud of it, but I’m not ashamed of it either.
 
-Now that I no longer feel in survival mode, my original goal is to settle down with a woman I can deeply bond with, cut all contact with girls I was emotionally or physically tangled with, and raise a supportive family together. It's resurfacing once again, but I’m no longer as innocent, and I wonder if I will ever find a woman I truly feel safe bringing the miracle of life into this world with, and raising and nurturing them to be warriors who fight their way through this wild, weird world, as I’ve learned that I push people away romantically when I smell ambiguity, and I tend to feel more dissonance with someone than love the more they struggle with their feelings—I’m writing this to other neurodivergent people as I do believe this is something we struggle a lot with—trust.
+This same curiosity —mortality-driven energy — pushed me to go skydiving as well, a dream I'd had forever, and I was going to do it when I finished the series—so I did. 
 
-If this series somehow explodes, I will circle back and create the Omnibus with double the illustrations and hire the same ghostwriter who did Vol 4—it’s obvious, so I am not going to sit here and mentally masturbate people by saying I wrote Vol 4 because I clearly didn’t, if you compare it with my Vol 1-3 writing. I mean, I never was a good writer to begin with; my strength was always being a Creative Director because it’s not that different from being a Solution Architect! Still, why use a ghostwriter on Vol 4? Fair question, and it’s simple: I wanted to experiment and analyze the results! The poor ghostwriter had to deal with me being a nitpicky asshole, keeping everything as lore-accurate as possible, and keeping him within tight guardrails of the story bounds. He had to deal with hundreds of autistic, detailed comments on his drafts until we synced up illustrations, text, world lore, and story arcs. It was entertaining for both of us to go through this collaborative process. If you're looking for a ghostwriter, get in touch with me, and I will connect you with him. I'm not revealing public names as per the contract.
+Now that I no longer feel in survival mode, my original goal is to settle down with a woman I can deeply bond with, cut all contact with girls I was emotionally or physically tangled with, and raise a supportive family together. It's resurfacing once again, but I’m no longer as innocent. I wonder if I will ever find a woman I truly feel safe bringing the miracle of life into this world with, and raising and nurturing them to be warriors who fight their way through this wild, weird world, as I’ve learned that I push people away romantically when I smell ambiguity. I tend to feel more dissonance with someone than love the more they struggle with their feelings or try to gaslight my reality—I’m writing this to other neurodivergent people as I do believe this is something we struggle a lot with—trust and lack of clarity.
 
-And no. I didn't use AI to write or come up with the story; Vol 1 was published back on June 30, 2022! I did use Claude much later to cross-check against the world lore, build the 3.0 #HusbandOutWorld website and offer it in multiple languages, help create the West March D&D Campaign inspired by the Vraki world (which you should totally check out), and more good stuff! And no, we never used AI to generate the illustrations either.
+If this series somehow explodes, I will circle back and create the Omnibus with double the illustrations, maybe hire ghostwriters again—it’s obvious, so I am not going to sit here and mentally masturbate people by saying I wrote Vol 4 by myself because I clearly didn’t; if you compare it with my Vol 1-3 writing, there is a different smell to it. I mean, I never was a good writer to begin with; my strength was always being a Creative Director because it’s not that different from being a Solution Architect! Still, why use a ghostwriter on Vol 4? Fair question, and it’s simple: I wanted to experiment and analyze the results! The poor ghostwriter had to deal with me being a nitpicky asshole, keeping everything as lore-accurate as possible, and keeping him within tight story guardrails. He had to deal with hundreds of autistic, detailed comments on his drafts until we synced up illustrations, text, world lore, and story arcs. It was entertaining for both of us to go through this collaborative process. 
+
+And no. I didn't use AI to write or come up with the story; Vol 1 was published back on June 30, 2022! I did use Claude much later to cross-check against the world lore, build the 3.0 #HusbandOutWorld website and offer it in multiple languages, help create the West March D&D Campaign inspired by the Vraki world (which you should totally check out), and more good stuff! And no, we never used AI to generate the illustrations either. 
+
+Oh yeah! Go check out Sinoi The Fisherman! Definitely the best thing to come out of this Vraki universe! 
 
 Anyways, here I go again, babbling on too much, usual! Some things really don’t change, but at least I am aware of it! Fuck it! For all I know, this is goodbye unless you see me out in the wild or fate somehow drags me back to write more of this wild story! Until that happens, or I just die, I leave you with my favorite Hávamál quote:
 

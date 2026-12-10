@@ -83,10 +83,6 @@
   "en": "content/alt-text.json",
   "t": "content/alt-text.json"
  },
- "443dc8f2889c": {
-  "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exceptions: in November 2026 Deovandski changed his Vol 4 afterword (<code>afterwords.md</code>), adding new mantras and rewriting the closing to end with a Hávamál quote. The AI typed those edits in at his explicit direction, including changing \"two new ones\" to \"three new ones\" after he added the seed/harvest mantra himself, ending that mantra with \"!\" like the others, and rewording one sentence near the end about raising a family. Later the same month, again at his direct instruction, the AI replaced the Vol 4 afterword's ghostwriter paragraph (\"If this series somehow explodes…\") with his new version, which adds how the collaboration with the ghostwriter went, and replaced the paragraph after it (\"And no. I didn't use AI…\") with his new version, which lists more of what Claude was used for.",
-  "t": "使用 <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a> 将 33 个已发布页面逐字从 HTML 转换为 Markdown。在图片相同的情况下，将博客图片指向 Behind The Scenes 中对应的文件。例外：2026 年 11 月，Deovandski 修改了他的第 4 卷后记（<code>afterwords.md</code>），加入了新的箴言，并将结尾改写为以一段《至高者箴言》的引文结束。AI 在他的明确指示下输入了这些修改，包括在他自己加入种子/收获的箴言后把“两条新的”改为“三条新的”，像其他箴言一样以“！”结束这条箴言，以及改写了结尾附近一句关于组建家庭的话。同月稍后，AI 再次按他的直接指示，把第 4 卷后记中关于代笔的段落（“如果这个系列不知怎么爆红了……”）替换为他的新版本，补充了与代笔合作的情况，并把其后的段落（“还有，不是的。我没有用 AI 来写或构思故事……”）替换为他的新版本，列出了更多用 Claude 做的事。"
- },
  "480d6113fe94": {
   "en": "<strong>Written by the AI:</strong> the app manifest, the icon generator (resizes and crops copies; the originals are only read), the service worker that keeps opened pages readable offline, and its offline notice.",
   "t": "<strong>由 AI 撰写：</strong>应用清单、图标生成器（调整副本的大小并裁剪；原图只读取）、让已打开的页面在离线时仍可阅读的 service worker，以及它的离线提示。"

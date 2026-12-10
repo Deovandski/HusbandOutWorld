@@ -83,10 +83,6 @@
   "en": "content/alt-text.json",
   "t": "content/alt-text.json"
  },
- "443dc8f2889c": {
-  "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exceptions: in November 2026 Deovandski changed his Vol 4 afterword (<code>afterwords.md</code>), adding new mantras and rewriting the closing to end with a Hávamál quote. The AI typed those edits in at his explicit direction, including changing \"two new ones\" to \"three new ones\" after he added the seed/harvest mantra himself, ending that mantra with \"!\" like the others, and rewording one sentence near the end about raising a family. Later the same month, again at his direct instruction, the AI replaced the Vol 4 afterword's ghostwriter paragraph (\"If this series somehow explodes…\") with his new version, which adds how the collaboration with the ghostwriter went, and replaced the paragraph after it (\"And no. I didn't use AI…\") with his new version, which lists more of what Claude was used for.",
-  "t": "公開されていた33ページすべてを、<a href=\"tools/import_blogger.py\">tools/import_blogger.py</a> で HTML から Markdown へ一語一句変換しました。画像が同じ場合は、ブログの画像を舞台裏の対応するファイルに向けました。例外として、2026年11月に Deovandski が Vol 4 のあとがき（<code>afterwords.md</code>）を変更し、新しいマントラを加え、結びをハーヴァマールの引用で終わるよう書き直しました。AI は彼の明確な指示のもとでその編集を入力しました。彼が自分で種と収穫のマントラを加えたあとに「2つの新しい」を「3つの新しい」に変えたこと、そのマントラを他と同じく「！」で終えたこと、終わり近くの家族を築くことについての一文を書き直したことも含みます。同じ月の後半、再び彼の直接の指示のもとで、AI は Vol 4 のあとがきのゴーストライターの段落（「もしこのシリーズがなぜか大ブレイクしたら…」）を、ゴーストライターとの共同作業がどうだったかを加えた彼の新しい版に差し替え、その次の段落（「それと、違う。物語を書いたり考えたりするのに AI は使っていない…」）を、Claude を何に使ったかをさらに挙げた彼の新しい版に差し替えました。"
- },
  "480d6113fe94": {
   "en": "<strong>Written by the AI:</strong> the app manifest, the icon generator (resizes and crops copies; the originals are only read), the service worker that keeps opened pages readable offline, and its offline notice.",
   "t": "<strong>AI が執筆：</strong>アプリのマニフェスト、アイコン生成ツール（コピーをリサイズ・トリミングし、原本は読み込むだけ）、開いたページをオフラインでも読めるようにするサービスワーカー、そしてそのオフライン通知。"
