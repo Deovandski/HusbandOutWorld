@@ -46,9 +46,11 @@ def badge(title, overrides):
 
 
 class Families:
-    def __init__(self, root, path, titles, website_descriptions):
+    def __init__(self, root, path, titles, website_descriptions, read=None):
         """titles: the Characters page's entry titles. website_descriptions: their Website Description text (the
-        public part of the notes), so a tie cited from there counts as public."""
+        public part of the notes), so a tie cited from there counts as public. read(path): a source as the site shows
+        it, with its display-only fixes (content/fixes.json), so a tie can cite a corrected line."""
+        self.read = read or (lambda p: open(p, encoding='utf-8').read())
         self.root = root
         self.data = json.load(open(path, encoding='utf-8'))
         self.titles = list(titles)
@@ -67,14 +69,14 @@ class Families:
             if r['is'] not in ('parent', 'spouse', 'partner', 'sibling', 'twin', 'cousin'):
                 raise SystemExit(f'{where}: unknown "is"')
             public = True
-            for key, line in r['cite']:
+            for n_, (key, line) in enumerate(r['cite'] + r.get('ruled', [])):   # "ruled": the author's word on a tie
                 if key not in d['sources']:
                     raise SystemExit(f'{where}: unknown source "{key}"')
                 if key not in texts:
-                    texts[key] = _norm(open(os.path.join(self.root, d['sources'][key]), encoding='utf-8').read())
+                    texts[key] = _norm(self.read(os.path.join(self.root, d['sources'][key])))
                 if _norm(line) not in texts[key]:   # never invent a tie: the line must really be there
                     raise SystemExit(f'{where}: its line isn\'t in {d["sources"][key]}: {line!r}')
-                if key not in pub and not (key == 'lore' and _norm(line) in self.public_wd):
+                if n_ < len(r['cite']) and key not in pub and not (key == 'lore' and _norm(line) in self.public_wd):
                     public = False
             for side in ('a', 'b'):
                 if r[side] not in self.titles and r[side].split()[0] in {t.split()[0] for t in self.titles} and len(r[side].split()) > 1:
@@ -94,7 +96,7 @@ class Families:
                 kind = r['is']
                 if kind == 'parent':
                     kind = 'child' if me == 'a' else 'parent'
-                out.append((kind, r[other], r.get('label', ''), r.get('note', ''), r['cite']))
+                out.append((kind, r[other], r.get('label', ''), r.get('note', ''), r['cite'] + r.get('ruled', [])))
         return sorted(out, key=lambda x: ORDER.index(x[0]))
 
     def guild_mates(self, title):
@@ -208,6 +210,9 @@ class Families:
             if p in done:
                 return {'label': p.split()[0] if p in self.titles else p, 'href': p, 'ref': True, 'note': note}
             done.add(p)
+            if not note:   # a twin says so, next to the other twin
+                note = ', '.join(self.words['twin_of'].format(name=o.split()[0] if o in self.titles else o)
+                                 for o, r in sibs[p] if r['is'] == 'twin')
             n = {'label': p.split()[0] if p in self.titles else p, 'href': p, 'note': note, 'partners': [], 'children': []}
             co = [o for o, _ in partners[p]] + [q for k in kids[p] for q in parents[k] if q != p]
             for o in dict.fromkeys(co):
@@ -217,6 +222,9 @@ class Families:
                 first = o not in done
                 pn = {'label': o.split()[0] if o in self.titles else o, 'href': o, 'rel': rel, 'ref': not first, 'children': []}
                 done.add(o)
+                if first:   # the partner's brothers and sisters with no parents in the notes (Laramy's Melada)
+                    pn['beside'] = [node(x, (r.get('label') or self.words[r['is']]) + (f', {r["note"]}' if r.get('note') else ''))
+                                    for x, r in sibs[o] if not parents[x] and x not in done and r['is'] != 'cousin']
                 pn['children'] = [node(k) for k in together] + extra_sibs(together)
                 if first:   # the partner's children with someone else, so they aren't lost (Itagiba's Kaiana)
                     other = [k for k in kids[o] if p not in parents[k] and k not in done]
@@ -306,7 +314,7 @@ class Families:
                 'names': {t: {k: v for k, v in self.badges[t].items() if v} for t in self.titles},
                 'relations': [{'a': r['a'], 'is': r['is'], 'b': r['b'], 'label': r.get('label', ''), 'note': r.get('note', ''),
                                'layer': 'public' if r['public'] else 'behind-the-scenes',
-                               'sources': [{'file': self.data['sources'][k], 'line': line} for k, line in r['cite']]}
+                               'sources': [{'file': self.data['sources'][k], 'line': line} for k, line in r['cite'] + r.get('ruled', [])]}
                               for r in self.rels]}
 
 
@@ -316,7 +324,7 @@ WORDS = {
     'family': 'Family', 'none': 'no ties stated in the sources.',
     'none_public': 'no ties stated in the public text.',
     'parent': 'parent', 'child': 'child', 'spouse': 'spouse', 'partner': 'partner', 'sibling': 'sibling', 'twin': 'twin',
-    'cousin': 'cousin', 'cousin_of': 'cousin of {name}', 'other_kids': "{name}'s child with someone else:", 'parent_pl': 'parents', 'child_pl': 'children', 'spouse_pl': 'spouses', 'partner_pl': 'partners',
+    'cousin': 'cousin', 'twin_of': 'twin of {name}', 'cousin_of': 'cousin of {name}', 'other_kids': "{name}'s child with someone else:", 'parent_pl': 'parents', 'child_pl': 'children', 'spouse_pl': 'spouses', 'partner_pl': 'partners',
     'sibling_pl': 'siblings', 'twin_pl': 'twins', 'cousin_pl': 'cousins', 'see_above': 'shown above',
     'how_names': 'How names work', 'for_ai': 'For AI readers', 'trees': 'Family trees',
     'trees_intro': 'Every tie the novels and the notes state, drawn as trees. Names link to the character; "+" is a spouse, a partner or the other parent, with their children together below. A name shown twice points back to where it first appears.',
@@ -347,6 +355,7 @@ def family_tree_html(title, nodes, words=None):
             other = p.get('others')
             more = (f'<p class="family-tree__other">{esc(other["label"])}</p><ul class="family-tree__kids">'
                     + ''.join(li(k) for k in other['children']) + '</ul>') if other else ''
+            rel += ''.join(f' <span class="family-tree__beside">&amp; {pill(b)}</span>' for b in p.get('beside', []))
             sub.append(f'<li class="family-tree__couple"><span class="family-tree__with">+ {pill(p)}{rel}</span>'
                        + (f'<ul class="family-tree__kids">{kids}</ul>' if kids else '') + more + '</li>')
         sub += [li(k) for k in n.get('children', [])]

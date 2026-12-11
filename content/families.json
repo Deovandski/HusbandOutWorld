@@ -4,7 +4,7 @@
     "Never invent a tie. Every relation cites the line that states it (\"cite\": the source's key in \"sources\" and the exact words), and the build stops if the words aren't there.",
     "Source order when they disagree: the author's ruling, then the published novels (Vols 1-3), then the rest of Legacy. A tie the sources don't agree on goes in \"questions\" for Deovandski, not in \"relations\".",
     "A relation is public when every line it cites is public: Legacy/Public, the published novels, or a character's Website Description. Otherwise it is Behind The Scenes.",
-    "\"a\" and \"b\" are a character's title on the Characters page, or a plain name for someone without an entry (Celerino, Seti). \"is\": parent (a is b's parent), spouse, partner, sibling, twin or cousin. \"label\" replaces the word shown on both sides, \"note\" adds a few words after it.",
+    "\"a\" and \"b\" are a character's title on the Characters page, or a plain name for someone without an entry (Celerino, Seti). \"is\": parent (a is b's parent), spouse, partner, sibling, twin or cousin. \"label\" replaces the word shown on both sides, \"note\" adds a few words after it. \"ruled\" is the author's word on a tie (his Q&A answer): checked like a cite and linked, but it doesn't move a public tie to Behind The Scenes.",
     "Words are kept neutral (parent, child, sibling): the Family line never guesses anyone's gender."
   ],
   "sources": {
@@ -33,10 +33,8 @@
     "- Nina calls Alford \"Uncle Alford\" (Vol 1); the sources state no blood tie between them."
   ],
   "badges": {
-    "_about": "Only the names the plain NAME PLACE GUILD reading gets wrong or can't tell. Everyone else is read from their title: the first word is the name, the next the place, the rest the guild. \"full\" is the guild's whole name when the badge leaves the city off (Badges, Embassies & Guilds: \"Itagiba Sanbi Royal vs Itagiba Sanbi Sanbi-Royal\"). \"other\" is a part the schema doesn't name, shown without a caption until Deovandski says what it is.",
-    "Royal": {"full": "Sanbi-Royal"},
-    "Lofinghy Sanbi Forway Aquamarine-General": {"place": "Sanbi", "other": "Forway Aquamarine-General"},
-    "Lofingha Forway Amethyst-Captain": {"place": "Forway", "other": "Amethyst-Captain"}
+    "_about": "Only the names the plain NAME PLACE GUILD reading gets wrong or can't tell. Everyone else is read from their title: the first word is the name, the next the place, the rest the guild. \"full\" is the guild's whole name when the badge leaves the city off (Badges, Embassies & Guilds: \"Itagiba Sanbi Royal vs Itagiba Sanbi Sanbi-Royal\").",
+    "Royal": {"full": "Sanbi-Royal"}
   },
   "relations": [
     {"a": "Celerino Sanbi Royal", "is": "parent", "b": "Itagiba Sanbi Royal",
@@ -53,6 +51,18 @@
      "cite": [["public", "is the wife of the current Pharaoh of Sundeath—also her brother"], ["lore", "Her brother Gamal for he is what feeds her Soul Energy."]]},
     {"a": "Seti", "is": "sibling", "b": "Neferteri Sanbi Royal", "note": "died",
      "cite": [["lore", "One of her brothers recently died, not of old age, but because she didn't marry him"], ["lore", "His name was Seti."]]},
+    {"a": "Gamal Sundeath Pharaohs", "is": "parent", "b": "Anpu Sundeath Pharaohs",
+     "cite": [["qa", "Are Anpu and Bata Gamal and Naunet's sons, and so Neferteri's brothers?"], ["qa", "Yes. \"Keeping it in the family\" is  Sundeath thing, specially with its royals."]]},
+    {"a": "Gamal Sundeath Pharaohs", "is": "parent", "b": "Bata Sundeath Pharaohs",
+     "cite": [["qa", "Are Anpu and Bata Gamal and Naunet's sons, and so Neferteri's brothers?"], ["qa", "Yes. \"Keeping it in the family\" is  Sundeath thing, specially with its royals."]]},
+    {"a": "Naunet Sundeath Pharaohs", "is": "parent", "b": "Anpu Sundeath Pharaohs",
+     "cite": [["qa", "Are Anpu and Bata Gamal and Naunet's sons, and so Neferteri's brothers?"], ["qa", "Yes. \"Keeping it in the family\" is  Sundeath thing, specially with its royals."]]},
+    {"a": "Naunet Sundeath Pharaohs", "is": "parent", "b": "Bata Sundeath Pharaohs",
+     "cite": [["qa", "Are Anpu and Bata Gamal and Naunet's sons, and so Neferteri's brothers?"], ["qa", "Yes. \"Keeping it in the family\" is  Sundeath thing, specially with its royals."]]},
+    {"a": "Anpu Sundeath Pharaohs", "is": "sibling", "b": "Neferteri Sanbi Royal",
+     "cite": [["qa", "Are Anpu and Bata Gamal and Naunet's sons, and so Neferteri's brothers?"], ["qa", "Yes. \"Keeping it in the family\" is  Sundeath thing, specially with its royals."]]},
+    {"a": "Bata Sundeath Pharaohs", "is": "sibling", "b": "Neferteri Sanbi Royal",
+     "cite": [["qa", "Are Anpu and Bata Gamal and Naunet's sons, and so Neferteri's brothers?"], ["qa", "Yes. \"Keeping it in the family\" is  Sundeath thing, specially with its royals."]]},
     {"a": "Anpu Sundeath Pharaohs", "is": "twin", "b": "Bata Sundeath Pharaohs",
      "cite": [["lore", "Bata (995 A.G. Moacir 30th) is the identical twin brother of Anpu."]]},
     {"a": "Itagiba Sanbi Royal", "is": "parent", "b": "Yacamim Sanbi Royal",
@@ -77,8 +87,9 @@
      "cite": [["vol1", "Eori finally looked towards her sister in pink"]]},
     {"a": "Itagiba Sanbi Royal", "is": "parent", "b": "Kaiana Forway Cliff-Jumper", "note": "neither she nor her late mother knows",
      "cite": [["lore", "She is a bastard child after all. She has no idea, and her mother, now dead, didn’t know who the father was. It happened while Itagiba was exploring the world under a fake name."]]},
-    {"a": "Hiromi High-Gandew Tough-Hammer", "is": "partner", "b": "Yacamim Sanbi Royal", "label": "romance",
-     "cite": [["public", "He is technically the prince of both Gandew and Sanbi Kingdoms after a weird encounter with Princess Yacamim that led to romance"]]},
+    {"a": "Hiromi High-Gandew Tough-Hammer", "is": "partner", "b": "Yacamim Sanbi Royal", "note": "basically married and inseparable, but no rings exchanged",
+     "cite": [["public", "He is technically the prince of both Gandew and Sanbi Kingdoms after a weird encounter with Princess Yacamim that led to romance"]],
+     "ruled": [["qa", "Very deep romance. Basically married, and inseparable except there is not rings exchanged."]]},
     {"a": "Coema Sanbi Half-Cruro", "is": "parent", "b": "Eiri Sanbi Royal",
      "cite": [["vol1", "The voice was of her mother, Coema."], ["vol3", "You're truly Coema's daughter."]]},
     {"a": "a gentleman from Forway, not named", "is": "parent", "b": "Eiri Sanbi Royal",
@@ -117,8 +128,9 @@
      "cite": [["lore", "Born in Gandew as second children of Satomi & Nooru"]]},
     {"a": "Katsuki Flatland Long-Blue", "is": "sibling", "b": "Katsumi Flatland Long-Blue",
      "cite": [["lore", "Just like Katsuki, but her friendly, spirited nature proved helpful in landing her, and her sister in an agent role."]]},
-    {"a": "Hanako Flatland", "is": "sibling", "b": "Mimi Flatland", "label": "sibling by circumstance", "note": "not by blood (the author's ruling)",
-     "cite": [["qa", "So they became sisters due to circumstances in a way."]]},
+    {"a": "Hanako Flatland", "is": "sibling", "b": "Mimi Flatland", "label": "sibling by circumstance", "note": "not by blood",
+     "cite": [["public", "is Hanako's sister by circumstance, not by blood"]],
+     "ruled": [["qa", "So they became sisters due to circumstances in a way."], ["qa", "Fix the display. I must have forgotten about that."]]},
     {"a": "Severino Rebula", "is": "spouse", "b": "Nailah Rebula",
      "cite": [["lore", "She found a husband from a local village as well"], ["lore", "eventually became a woodcutter living in Rebula with Nailah, and their son."]]},
     {"a": "Nailah Rebula", "is": "parent", "b": "Vitor Rebula",
@@ -128,11 +140,14 @@
     {"a": "Laramy Broken-Tree", "is": "spouse", "b": "Honati Broken-Tree",
      "cite": [["public", "she will stomp on his so-called friends if they try to take advantage of her chubby, adorable husband"], ["public", "That was until she met Laramy and fell in love with him."]]},
     {"a": "Laramy Broken-Tree", "is": "parent", "b": "Dalila Broken-Tree",
-     "cite": [["public", "His wife and daughter also picked up the wanderlust"], ["qa", "CH21: Correct"]]},
+     "cite": [["public", "His wife and daughter also picked up the wanderlust"], ["public", "her sister-in-law Honati and niece Dalila"]],
+     "ruled": [["qa", "CH21: Correct"]]},
     {"a": "Honati Broken-Tree", "is": "parent", "b": "Dalila Broken-Tree",
-     "cite": [["public", "His wife and daughter also picked up the wanderlust"], ["qa", "CH21: Correct"]]},
-    {"a": "Melada Tolerideme", "is": "cousin", "b": "Laramy Broken-Tree",
-     "cite": [["public", "which is just a bedroom at Melada's house—Laramy's cousin"]]},
+     "cite": [["public", "His wife and daughter also picked up the wanderlust"], ["public", "her sister-in-law Honati and niece Dalila"]],
+     "ruled": [["qa", "CH21: Correct"]]},
+    {"a": "Melada Tolerideme", "is": "sibling", "b": "Laramy Broken-Tree",
+     "cite": [["public", "which is just a bedroom at Melada's house—Laramy's sister"], ["public", "her sister-in-law Honati and niece Dalila"]],
+     "ruled": [["qa", "If not Melada is Dalila's auntie, sister to Laramy."]]},
     {"a": "Jimmie Tolerideme Whoop-Ass", "is": "partner", "b": "Kianna Tolerideme Whoop-Ass", "label": "partner for life",
      "cite": [["lore", "Met Jimmie along the way, so she became his first mate for life."]]},
     {"a": "Jimmie Tolerideme Whoop-Ass", "is": "partner", "b": "Isabel Tolerideme Whoop-Ass", "label": "partner for life",
@@ -158,11 +173,5 @@
     {"a": "Aurora Tolerideme", "is": "parent", "b": "a child of Aurora and Alford, not named",
      "cite": [["lore", "she had an affair and child with Alford, and to prevent Luny from finding out"], ["lore", "She takes care of her child in Sanbi in secret."]]}
   ],
-  "questions": [
-    "Hanako and Mimi: your ruling (CH8) is that they aren't related by blood, but the public paragraphs still say Mimi is \"Hanako's fraternal twin\" and Hanako cares for \"her only blood connection\". A display-only fix in content/fixes.json, or keep the public wording?",
-    "Melada: Laramy's paragraph and her notes call her Laramy's cousin, but her own public paragraph says \"her sister Honati and niece Dalila\". Is she Laramy's cousin, Honati's sister, or both (by marriage)?",
-    "Anpu and Bata: the notes say Neferteri has brothers and that Gamal and Naunet can't tell the twins apart, but never quite say the twins are Gamal and Naunet's sons and Neferteri's brothers. Are they?",
-    "Lofinghy Sanbi Forway Aquamarine-General and Lofingha Forway Amethyst-Captain: their last parts read like ranks, not guilds. What are their guilds, or are the ranks written in the guild's place?",
-    "Hiromi and Yacamim: \"technically the prince of both Gandew and Sanbi\" after their romance. Are they married?"
-  ]
+  "questions": []
 }

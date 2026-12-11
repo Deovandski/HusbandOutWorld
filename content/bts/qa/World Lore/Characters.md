@@ -344,7 +344,37 @@ An AI answer (Google's) read Eiri Sanbi Royal as Eori's sister because both carr
 - Nina's "Uncle Alford" (Vol 1) isn't a tie: no source says they're related, and `llms.txt` says so.
 - Lick's badge name is one word, so it isn't split.
 
-**Open questions** (in `"questions"` in `content/families.json`, not shown on the site):
+**His answers to the open questions** (2026-12-10, verbatim):
+
+### CH22. Hanako and Mimi: the public text says twins
+- **Legacy text:** CH8 rules they aren't related by blood, but the public paragraphs say Mimi is "Hanako's fraternal twin" ("most people wouldn't believe they are even related unless they look carefully at their shared features") and Hanako cares for "her only blood connection". Nothing else in Legacy, the novels or the arcs says they're related by blood: both entries only say they were both thrown off the Goodbye Cliff and rescued by Flatland, born the same day.
+- **Answer (verbatim):**
+  > Fix the display. I must have forgotten about that. See if there is anything else legacy that says the opposite of having them related by blood.
+- **Made official:** `content/fixes.json`, in the public text and the raw notes: Mimi is "Hanako's sister by circumstance, not by blood", and Hanako cares for "her sister by circumstance".
+
+### CH23. Melada: Laramy's cousin or Honati's sister?
+- **Legacy text:** Laramy's public paragraph ("Melada's house—Laramy's cousin") and Melada's notes ("Born in Broken-Tree as Laramy’s cousin") against Melada's public paragraph ("her sister Honati and niece Dalila"). Nothing else in Legacy points either way.
+- **Answer (verbatim):**
+  > Anything else that points one way or another? If not Melada is Dalila's auntie, sister to Laramy.
+- **Made official:** `content/fixes.json`: Melada is Laramy's sister (his paragraph and her notes), and Honati is her sister-in-law (her paragraph). Abridged text: Melada is Laramy's sister and Dalila's aunt.
+
+### CH24. Anpu and Bata: Neferteri's brothers?
+- **Asked:** Are Anpu and Bata Gamal and Naunet's sons, and so Neferteri's brothers? The notes only hint at it.
+- **Answer (verbatim):**
+  > Yes. "Keeping it in the family" is  Sundeath thing, specially with its royals.
+- **Change to the abridged text:** Anpu and Bata are Gamal and Naunet's sons, Neferteri's brothers; Neferteri's entry adds that keeping it in the family is a Sundeath thing, especially with its royals.
+
+### CH25. Lofinghy's and Lofingha's guilds
+- **Answer (verbatim):**
+  > It is a guild, a special rank guild so to speak, one with a lot of power in Forway.
+- **Change:** their badge names read like everyone else's: Lofingha, Forway, guild Amethyst-Captain; Lofinghy, Sanbi, guild Forway Aquamarine-General (*inferred*: the plain NAME PLACE GUILD reading of his name).
+
+### CH26. Hiromi and Yacamim: married?
+- **Answer (verbatim):**
+  > Very deep romance. Basically married, and inseparable except there is not rings exchanged.
+- **Change:** their Family lines read "partner: basically married and inseparable, but no rings exchanged".
+
+**The questions as asked** (in `"questions"` in `content/families.json`, answered above):
 1. Hanako and Mimi: CH8 says not by blood, but the public paragraphs still say Mimi is "Hanako's fraternal twin" and Hanako cares for "her only blood connection". A display fix, or keep the wording?
 2. Melada: Laramy's cousin (his public paragraph, her notes) or Honati's sister with Dalila her niece (her own public paragraph)?
 3. Anpu and Bata: are they Gamal and Naunet's sons, and Neferteri's brothers? The notes only hint at it.
