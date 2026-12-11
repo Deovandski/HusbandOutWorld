@@ -127,6 +127,10 @@
   "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web.",
   "t": "<strong>没有 AI 生成的图片。</strong>每张图片都是本系列已有的美术作品。AI 只为网页调整了副本的尺寸和格式。"
  },
+ "66e75d6dafb0": {
+  "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
+  "t": "已出版的小说、作者的角色笔记和他的裁定（人类）；在某个 AI 把同一个公会误当成一家人之后，他提出的请求（#235）。"
+ },
  "6ca00e476dde": {
   "en": "The AI read these for ideas. No text was copied from them.",
   "t": "AI 阅读这些内容以获取思路，没有从中复制任何文字。"
@@ -202,6 +206,10 @@
  "9b209c48afe9": {
   "en": "Legacy/Public",
   "t": "Legacy/Public"
+ },
+ "9ca69d320cf2": {
+  "en": "<a href=\"content/families.json\">content/families.json</a>, the badge names, Family lines and family trees on the <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Characters</a> page",
+  "t": "<a href=\"content/families.json\">content/families.json</a>，以及<a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">角色</a>页面上的徽章名、家人栏和家谱"
  },
  "9e5e679f9117": {
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
@@ -286,6 +294,10 @@
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>少数内容由 AI 撰写，并已标明。</strong>网站的代码和网站自身的文字（菜单、按钮、帮助）、博客从未涉及的八个世界观主题的简短摘要、描述每张插图的替代文本，以及本页。"
+ },
+ "e10df2e41f53": {
+  "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",
+  "t": "由 AI 撰写：每一条关系都附上写明它的原句（构建时逐条检查），关于名字构成的说明，<code>llms.txt</code> 中“回答之前”那几行，以及绘制家谱的代码。没有任何推测：资料只是暗示的关系，都作为问题交给作者。"
  },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",

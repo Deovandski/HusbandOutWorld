@@ -461,5 +461,12 @@
       "replace": "",
       "why": "Deovandski's note to himself, done: Fish Gut Triage and Shaved Bagarisa are on the World Map (issue #218). Display-only; Legacy keeps the note."
     }
+  ],
+  "Legacy/Public/badges-embassies.md": [
+    {
+      "find": "prosperity treaty came into effect in 671 A.G.",
+      "replace": "prosperity treaty came into effect in 680 A.G.",
+      "why": "The author's decision (issue #103, W3): the World Timeline's 680 A.G. is the official year the Prosperity Treaty came into effect. The Behind The Scenes copy already had this fix; the public page didn't (found in #235)."
+    }
   ]
 }

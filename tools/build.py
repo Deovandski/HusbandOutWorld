@@ -1311,8 +1311,9 @@ class Builder:
         body = []
         fam = None
         if t.get('families'):   # family ties, badge names and family trees (#235), from content/families.json
-            fam = families.Families(ROOT, os.path.join(CONTENT, t['families']), [e['title'] for e in ents],
-                                    [extract_website_description(e['body'])[0] for e in ents], read=read_legacy)
+            people = [e for e in ents if e['title'].lower() not in PINNED_FIRST]   # not Documentation Notation
+            fam = families.Families(ROOT, os.path.join(CONTENT, t['families']), [e['title'] for e in people],
+                                    [extract_website_description(e['body'])[0] for e in people], read=read_legacy)
             self.families = fam
             page.extra_css = getattr(page, 'extra_css', []) + ['/css/family-tree.css']
         # intro

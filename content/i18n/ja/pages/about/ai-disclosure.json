@@ -127,6 +127,10 @@
   "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web.",
   "t": "<strong>AI 生成の画像はありません。</strong>すべての画像は既存のシリーズのアートです。AI はウェブ用にコピーのサイズ変更と変換をしただけです。"
  },
+ "66e75d6dafb0": {
+  "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
+  "t": "刊行された小説、作者のキャラクターメモと裁定（人間）。AI が同じギルドを家族と取り違えたあとの、作者の依頼（#235）。"
+ },
  "6ca00e476dde": {
   "en": "The AI read these for ideas. No text was copied from them.",
   "t": "AI はアイデアを得るためにこれらを読みました。文章のコピーはしていません。"
@@ -202,6 +206,10 @@
  "9b209c48afe9": {
   "en": "Legacy/Public",
   "t": "Legacy/Public"
+ },
+ "9ca69d320cf2": {
+  "en": "<a href=\"content/families.json\">content/families.json</a>, the badge names, Family lines and family trees on the <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Characters</a> page",
+  "t": "<a href=\"content/families.json\">content/families.json</a>、および<a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">登場人物</a>ページのバッジ名、家族欄、家系図"
  },
  "9e5e679f9117": {
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
@@ -286,6 +294,10 @@
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>AI が書いたものもいくつかあり、そう明記しています。</strong>サイトのコードとサイト自身の文章（メニュー、ボタン、ヘルプ）、ブログで扱われなかった8つの世界観トピックの短い要約、各イラストを説明する代替テキスト、そしてこのページです。"
+ },
+ "e10df2e41f53": {
+  "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",
+  "t": "AI が作成：すべての関係とそれを述べる原文の一行（ビルドが一つずつ確認する）、名前のしくみの説明、<code>llms.txt</code> の「答える前に」の行、家系図を描くコード。推測は一切ない。資料がほのめかすだけの関係は、作者への質問になっている。"
  },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",

@@ -127,6 +127,10 @@
   "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web.",
   "t": "<strong>Aucune image générée par IA.</strong> Chaque image est une illustration existante de la série. L'IA s'est contentée d'en redimensionner et convertir des copies pour le web."
  },
+ "66e75d6dafb0": {
+  "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
+  "t": "Les romans publiés, les notes de l'auteur sur les personnages et ses décisions (humain) ; sa demande (#235) après qu'une IA a pris une guilde commune pour une famille."
+ },
  "6ca00e476dde": {
   "en": "The AI read these for ideas. No text was copied from them.",
   "t": "L'IA les a lues pour y trouver des idées. Aucun texte n'en a été copié."
@@ -202,6 +206,10 @@
  "9b209c48afe9": {
   "en": "Legacy/Public",
   "t": "Legacy/Public"
+ },
+ "9ca69d320cf2": {
+  "en": "<a href=\"content/families.json\">content/families.json</a>, the badge names, Family lines and family trees on the <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Characters</a> page",
+  "t": "<a href=\"content/families.json\">content/families.json</a>, les noms sur les badges, les lignes Famille et les arbres généalogiques de la page <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Personnages</a>"
  },
  "9e5e679f9117": {
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
@@ -286,6 +294,10 @@
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>Quelques éléments sont écrits par l'IA, et ils sont signalés.</strong> Le code du site et ses propres textes (menus, boutons, aide), les courts résumés de huit sujets de l'univers que le blog n'a jamais couverts, le texte alternatif qui décrit chaque illustration, et cette page."
+ },
+ "e10df2e41f53": {
+  "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",
+  "t": "Écrit par l'IA : chaque lien avec la ligne exacte qui l'affirme (le build les vérifie une à une), la note sur le fonctionnement des noms, les lignes « Avant de répondre » de <code>llms.txt</code> et le code qui dessine les arbres. Rien n'est déduit : les liens que les sources ne font que suggérer sont des questions pour l'auteur."
  },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",
