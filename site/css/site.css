@@ -466,3 +466,14 @@ html[data-theme="light"] .pixel-loader { --loader-bubble: var(--ink); --loader-i
 .layer-map, .layer-map-sub { --layer-map-card: var(--card); --layer-map-line: var(--line); --layer-map-ink: var(--ink); --layer-map-muted: var(--ink2); --layer-map-accent: var(--tan); }
 .stroke-practice__pick, .stroke-practice__pick option, .stroke-practice__pick optgroup { background: var(--bg); color: var(--ink); }
 .playground-deleted { color: var(--green); font-weight: 700; }
+
+/* Characters: badge name, guild mates and Family line under each name, and the note on how names work (#235) */
+.kin { font: .8em/1.45 var(--sans); margin: -.2rem 0 .8rem; color: var(--ink2); }
+.kin p { margin: .2rem 0; }
+.kin-k { font-weight: 700; color: var(--ink); margin-inline-end: .35rem; text-decoration: none; }
+.kin-part { display: inline-block; margin-inline-end: .55rem; color: var(--ink); }
+.kin-part small { display: inline-block; font-size: .78em; text-transform: uppercase; letter-spacing: .06em; color: var(--ink2); margin-inline-end: .25rem; }
+.kin-src { font-size: .9em; }
+.kin-note { font-style: italic; }
+.kin .layer.bts.kin-bts { margin: .2rem 0; padding: .1rem .6rem; }
+.names-note { font-size: .92em; border: 1px solid var(--line); border-radius: var(--radius); padding: .2rem 1rem; margin: 0 0 1.2rem; background: var(--card); }

@@ -1,0 +1,36 @@
+/* Family tree (reusable component): family_tree_html() in tools/families.py writes it; see the top of that file.
+   Nested lists drawn as a tree, one column, so it reads the same on a phone. No script.
+   Theme: --family-tree-line (the connecting lines), --family-tree-card (a person's background), --family-tree-ink,
+   --family-tree-muted (notes and "shown above"), --family-tree-accent (a spouse or partner). They fall back to the page's own colours. */
+.family-tree {
+  --ft-line: var(--family-tree-line, var(--line, rgba(127, 127, 127, .45)));
+  --ft-card: var(--family-tree-card, var(--card, rgba(127, 127, 127, .1)));
+  --ft-ink: var(--family-tree-ink, var(--ink, inherit));
+  --ft-muted: var(--family-tree-muted, var(--ink2, #6b7280));
+  --ft-accent: var(--family-tree-accent, var(--tan, #c58a3a));
+  font-family: var(--sans, system-ui, sans-serif);
+  font-size: .86em;
+  line-height: 1.35;
+  margin: 1rem 0 1.6rem;
+  overflow-wrap: anywhere;
+}
+.family-tree__title { font-weight: 700; margin: 0 0 .4rem; }
+.family-tree ul { list-style: none; margin: 0; padding: 0; }
+.family-tree__root > li { margin: 0 0 .9rem; }
+.family-tree__branch, .family-tree__kids { padding-inline-start: 1.1rem !important; margin-inline-start: .55rem !important; border-inline-start: 2px solid var(--ft-line); }
+.family-tree__branch > li, .family-tree__kids > li { position: relative; padding: .3rem 0 0 .35rem; padding-inline-start: .35rem; }
+.family-tree__branch > li::before, .family-tree__kids > li::before {
+  content: ""; position: absolute; inset-inline-start: -1.1rem; top: 1rem; width: 1.3rem; border-top: 2px solid var(--ft-line);
+}
+.family-tree__person {
+  display: inline-block; padding: .2rem .6rem; border-radius: 999px; background: var(--ft-card); color: var(--ft-ink);
+  border: 1px solid var(--ft-line); font-weight: 600;
+}
+.family-tree__person a { color: inherit; text-decoration: none; }
+.family-tree__person a:hover, .family-tree__person a:focus-visible { text-decoration: underline; }
+.family-tree__with > .family-tree__person { border-color: var(--ft-accent); }
+.family-tree__with { color: var(--ft-accent); font-weight: 700; }
+.family-tree__rel, .family-tree__note, .family-tree__ref { color: var(--ft-muted); font-size: .9em; font-weight: 400; }
+.family-tree__rel::before { content: "· "; }
+.family-tree__beside { color: var(--ft-muted); }
+.family-tree__other { margin: .35rem 0 0; color: var(--ft-muted); font-size: .9em; }

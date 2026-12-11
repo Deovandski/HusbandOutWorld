@@ -323,6 +323,31 @@
       "find": "# **\\--Sanbi--**\n\n# **Itagiba Sanbi Royal**",
       "replace": "# **\\--Sanbi--**\n\n# **Lick**\n\n* **Description**  \n  * A round, and hairy dude who goes by “Lick, from the guild My-veiny-balls”, a prank name. He does not reveal his actual name to anyone and refuses to sign contracts, but he is a master craftsman so people put up with his bullshit.  \n  * He is the distributor behind the Harry Nari gels coming out of Sanbi. He sells them so cheap that nobody knows how he turns a profit, and looked as if he had zero experience trading (Arc \\#4, Books 14 & 15).  \n* **Race**  \n  * WIP  \n* **Birthday**  \n  * WIP  \n* **Sexuality**  \n  * WIP  \n* **Myers-Briggs Type**  \n  * WIP  \n* **Interface**  \n  * WIP  \n\n# **Itagiba Sanbi Royal**",
       "why": "Author's ruling (Arc #4 A4-15, 2026-11-23): new character entry for Lick, the prank-named master craftsman; unknown details stay WIP."
+    },
+    {
+      "find": "is Hanako's fraternal twin, and even though she lived the same life as her, most people wouldn't believe they are even related unless they look carefully at their shared features.",
+      "replace": "is Hanako's sister by circumstance, not by blood, and even though she lived the same life as her, most people wouldn't believe they grew up as sisters.",
+      "why": "Hanako and Mimi aren't related by blood (the author's rulings, Characters Q&A CH8 and CH22, issue #235)."
+    },
+    {
+      "find": "caring for her only blood connection",
+      "replace": "caring for her sister by circumstance",
+      "why": "Hanako and Mimi aren't related by blood (the author's rulings, Characters Q&A CH8 and CH22, issue #235)."
+    },
+    {
+      "find": "Melada's house—Laramy's cousin",
+      "replace": "Melada's house—Laramy's sister",
+      "why": "Melada is Laramy's sister and Dalila's aunt (the author's ruling, Characters Q&A CH23, issue #235)."
+    },
+    {
+      "find": "her sister Honati and niece Dalila",
+      "replace": "her sister-in-law Honati and niece Dalila",
+      "why": "Melada is Laramy's sister, so Honati is her sister-in-law (the author's ruling, Characters Q&A CH23, issue #235)."
+    },
+    {
+      "find": "as Laramy’s cousin",
+      "replace": "as Laramy’s sister",
+      "why": "Melada is Laramy's sister and Dalila's aunt (the author's ruling, Characters Q&A CH23, issue #235)."
     }
   ],
   "Legacy/Public/characters.md": [
@@ -360,6 +385,26 @@
       "find": "989 A.G. Adrian 25th",
       "replace": "979 A.G. Adrian 25th",
       "why": "Naunet was born in 979 A.G.; 989 was a typo (the author's decision, issue #103, Characters Q&A CH17), made official."
+    },
+    {
+      "find": "is Hanako's fraternal twin, and even though she lived the same life as her, most people wouldn't believe they are even related unless they look carefully at their shared features.",
+      "replace": "is Hanako's sister by circumstance, not by blood, and even though she lived the same life as her, most people wouldn't believe they grew up as sisters.",
+      "why": "Hanako and Mimi aren't related by blood (the author's rulings, Characters Q&A CH8 and CH22, issue #235)."
+    },
+    {
+      "find": "caring for her only blood connection",
+      "replace": "caring for her sister by circumstance",
+      "why": "Hanako and Mimi aren't related by blood (the author's rulings, Characters Q&A CH8 and CH22, issue #235)."
+    },
+    {
+      "find": "Melada's house—Laramy's cousin",
+      "replace": "Melada's house—Laramy's sister",
+      "why": "Melada is Laramy's sister and Dalila's aunt (the author's ruling, Characters Q&A CH23, issue #235)."
+    },
+    {
+      "find": "her sister Honati and niece Dalila",
+      "replace": "her sister-in-law Honati and niece Dalila",
+      "why": "Melada is Laramy's sister, so Honati is her sister-in-law (the author's ruling, Characters Q&A CH23, issue #235)."
     }
   ],
   "Legacy/Behind The Scenes/Light Novel/Arc #3 - Tasty Lie.md": [
@@ -415,6 +460,13 @@
       "find": "    * TODO SYNC TO METADATA MAP\n",
       "replace": "",
       "why": "Deovandski's note to himself, done: Fish Gut Triage and Shaved Bagarisa are on the World Map (issue #218). Display-only; Legacy keeps the note."
+    }
+  ],
+  "Legacy/Public/badges-embassies.md": [
+    {
+      "find": "prosperity treaty came into effect in 671 A.G.",
+      "replace": "prosperity treaty came into effect in 680 A.G.",
+      "why": "The author's decision (issue #103, W3): the World Timeline's 680 A.G. is the official year the Prosperity Treaty came into effect. The Behind The Scenes copy already had this fix; the public page didn't (found in #235)."
     }
   ]
 }

@@ -127,6 +127,10 @@
   "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web.",
   "t": "<strong>Tiada imej yang dijana AI.</strong> Setiap gambar ialah karya seni siri ini yang sedia ada. AI hanya mengubah saiz dan menukar format salinan untuk web."
  },
+ "66e75d6dafb0": {
+  "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
+  "t": "Novel yang diterbitkan, nota watak pengarang dan keputusannya (manusia); permintaannya (#235) selepas sebuah AI menyangka persatuan yang dikongsi sebagai satu keluarga."
+ },
  "6ca00e476dde": {
   "en": "The AI read these for ideas. No text was copied from them.",
   "t": "AI membaca sumber ini untuk mendapatkan idea. Tiada teks yang disalin daripadanya."
@@ -202,6 +206,10 @@
  "9b209c48afe9": {
   "en": "Legacy/Public",
   "t": "Legacy/Public"
+ },
+ "9ca69d320cf2": {
+  "en": "<a href=\"content/families.json\">content/families.json</a>, the badge names, Family lines and family trees on the <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Characters</a> page",
+  "t": "<a href=\"content/families.json\">content/families.json</a>, nama pada lencana, baris Keluarga dan salasilah keluarga di halaman <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Watak</a>"
  },
  "9e5e679f9117": {
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
@@ -286,6 +294,10 @@
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>Beberapa perkara ditulis oleh AI, dan ia dilabel.</strong> Kod laman web dan teksnya sendiri (menu, butang, bantuan), ringkasan pendek untuk lapan topik lore yang tidak pernah diliputi blog, teks alt yang menerangkan setiap ilustrasi, dan halaman ini."
+ },
+ "e10df2e41f53": {
+  "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",
+  "t": "Ditulis oleh AI: setiap pertalian berserta baris tepat yang menyatakannya (binaan menyemak setiap satu), nota tentang bagaimana nama dibentuk, baris \"Sebelum anda menjawab\" dalam <code>llms.txt</code>, dan kod yang melukis salasilah. Tiada apa-apa yang disimpulkan: pertalian yang hanya dibayangkan oleh sumber menjadi soalan untuk pengarang."
  },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",

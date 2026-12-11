@@ -704,9 +704,9 @@ He knows [Harry](#harry-sanbi) only as the Sanbi Eye, and nothing about the expe
 
 # Neferteri Sanbi Royal
 
-She grew up to become the next Pharaoh, until she met the love of her life. She disliked the idea of being Pharaoh anyway: she could only marry one of her brothers, and she more or less disliked all of them. She was sick of Sundeath, and fell in love with the fantasy the moment she saw [Itagiba](#itagiba-sanbi-royal): she was fifteen when they met, in 1014 A.G. The more [Gamal](#gamal-sundeath-pharaohs) resisted her love, the stronger it grew, until she fled to Sanbi with Itagiba. Soon after, Itagiba was given the throne, and her experience and education helped him and the Sanbi Kingdom immensely.
+She grew up to become the next Pharaoh, until she met the love of her life. She disliked the idea of being Pharaoh anyway: she could only marry one of her brothers, and she more or less disliked all of them. Keeping it in the family is a Sundeath thing, especially with its royals. She was sick of Sundeath, and fell in love with the fantasy the moment she saw [Itagiba](#itagiba-sanbi-royal): she was fifteen when they met, in 1014 A.G. The more [Gamal](#gamal-sundeath-pharaohs) resisted her love, the stronger it grew, until she fled to Sanbi with Itagiba. Soon after, Itagiba was given the throne, and her experience and education helped him and the Sanbi Kingdom immensely.
 
-As Queen of Sanbi, she gathered a group of loyal followers who do her bidding, mainly to keep her image, and her children's, in check, though she has mostly given up on [Yacamim](#yacamim-sanbi-royal) and [Maiara](#maiara-sanbi-royal). Her siblings still hold a grudge: one of her brothers recently died, not of old age, but because she didn't marry him, and he stayed stuck in limerence for decades. His name was Seti. She thinks little of [Harry](#harry-sanbi) as a person.
+As Queen of Sanbi, she gathered a group of loyal followers who do her bidding, mainly to keep her image, and her children's, in check, though she has mostly given up on [Yacamim](#yacamim-sanbi-royal) and [Maiara](#maiara-sanbi-royal). Her siblings, the twins [Anpu](#anpu-sundeath-pharaohs) and [Bata](#bata-sundeath-pharaohs) among them, still hold a grudge: one of her brothers recently died, not of old age, but because she didn't marry him, and he stayed stuck in limerence for decades. His name was Seti. She thinks little of [Harry](#harry-sanbi) as a person.
 
 She never meets her agents at the place her letter names: she catches them on the approach road. For the explosion, she blames Gandew as the single villain, out of her grievance against anyone outside her version of reality.
 
@@ -1135,7 +1135,7 @@ The 9th Pharaoh's wife, and [Neferteri](#neferteri-sanbi-royal)'s mother. She gr
 
 # Anpu Sundeath Pharaohs
 
-Born a twin, he grew very close to his brother, [Bata](#bata-sundeath-pharaohs). From early childhood both were treated like deities, so they grew a profound narcissism: they were better than anyone else, and the only one as good as either was his twin. In time, that narcissism grew into sexual desire too, which helped the brothers' synchronicity, but left Sundeath's leadership at an impasse that lasts to this day: one of them is to be the new Pharaoh, but they refuse, since they both need to sit equally on the throne. That, plus the lack of girls in the family who could fulfill their desire, doesn't help matters.
+Born a twin to [Gamal](#gamal-sundeath-pharaohs) and [Naunet](#naunet-sundeath-pharaohs), and so one of [Neferteri](#neferteri-sanbi-royal)'s brothers, he grew very close to his twin, [Bata](#bata-sundeath-pharaohs). From early childhood both were treated like deities, so they grew a profound narcissism: they were better than anyone else, and the only one as good as either was his twin. In time, that narcissism grew into sexual desire too, which helped the brothers' synchronicity, but left Sundeath's leadership at an impasse that lasts to this day: one of them is to be the new Pharaoh, but they refuse, since they both need to sit equally on the throne. That, plus the lack of girls in the family who could fulfill their desire, doesn't help matters.
 
 - **Race:** human.
 - **Birthday:** 995 A.G. Moacir 30th.
@@ -1336,7 +1336,7 @@ Born and raised north of Tolerideme, the daughter of traders, [Laramy](#laramy-b
 
 # Melada Tolerideme
 
-Born in Broken-Tree, [Laramy](#laramy-broken-tree)'s cousin, she made her way to Tolerideme, then to Forway once she got a bit rich. But she lost all her money gambling and ended up back in Broken-Tree, and now she's looking for ways to get back to the city and regain her old life.
+Born in Broken-Tree, [Laramy](#laramy-broken-tree)'s sister and [Dalila](#dalila-broken-tree)'s aunt, she made her way to Tolerideme, then to Forway once she got a bit rich. But she lost all her money gambling and ended up back in Broken-Tree, and now she's looking for ways to get back to the city and regain her old life.
 
 - **Race:** human.
 - **Birthday:** 1007 A.G. Paulin 101st.

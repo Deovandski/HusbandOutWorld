@@ -127,6 +127,10 @@
   "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web.",
   "t": "<strong>Không có hình ảnh do AI tạo.</strong> Mọi bức tranh đều là tranh vẽ có sẵn của bộ truyện. AI chỉ thay đổi kích thước và chuyển đổi các bản sao cho web."
  },
+ "66e75d6dafb0": {
+  "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
+  "t": "Các tiểu thuyết đã xuất bản, ghi chú nhân vật và phán quyết của tác giả (con người); yêu cầu của ông (#235) sau khi một AI nhầm một hội chung thành một gia đình."
+ },
  "6ca00e476dde": {
   "en": "The AI read these for ideas. No text was copied from them.",
   "t": "AI đọc những nguồn này để lấy ý tưởng. Không sao chép văn bản nào từ chúng."
@@ -202,6 +206,10 @@
  "9b209c48afe9": {
   "en": "Legacy/Public",
   "t": "Legacy/Public"
+ },
+ "9ca69d320cf2": {
+  "en": "<a href=\"content/families.json\">content/families.json</a>, the badge names, Family lines and family trees on the <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Characters</a> page",
+  "t": "<a href=\"content/families.json\">content/families.json</a>, tên trên huy hiệu, dòng Gia đình và cây gia phả trên trang <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Nhân vật</a>"
  },
  "9e5e679f9117": {
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
@@ -286,6 +294,10 @@
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>Một vài thứ do AI viết, và đều được ghi rõ.</strong> Mã nguồn của trang web và văn bản riêng của nó (menu, nút, trợ giúp), các bản tóm tắt ngắn cho tám chủ đề thế giới quan mà blog chưa từng đề cập, văn bản thay thế mô tả từng hình minh họa, và chính trang này."
+ },
+ "e10df2e41f53": {
+  "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",
+  "t": "Do AI viết: mọi mối quan hệ kèm đúng dòng nêu ra nó (bản build kiểm tra từng dòng), ghi chú về cách đặt tên, các dòng \"Trước khi trả lời\" trong <code>llms.txt</code>, và mã vẽ cây. Không có gì được suy diễn: những mối quan hệ mà nguồn chỉ ngụ ý là câu hỏi dành cho tác giả."
  },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",
