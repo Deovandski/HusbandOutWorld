@@ -335,7 +335,11 @@ An AI answer (Google's) read Eiri Sanbi Royal as Eori's sister because both carr
 
 **Novels first.** The novels state: Itagiba and Neferteri are married (Vol 2); Itagiba's father is Celerino Sanbi Royal (Vol 2); Maiara is Itagiba's daughter (Vol 1); Eori is Neferteri's daughter (Vol 1) and Itagiba's (Vol 2: "After all, she is one of his daughters"); Nina is Neferteri's daughter (Vol 1) and Itagiba's (Vol 3); Eori and Nina are sisters (Vol 1); Eiri's mother is Coema (Vol 1, Vol 3: "You're truly Coema's daughter."). Everything else comes from Legacy, with his rulings on top (Draft 3: the twins are Neferteri and Itagiba's; CH8: Hanako and Mimi are sisters by circumstance; CH21: Dalila is Laramy and Honati's daughter; D8: Seti).
 
-**Eiri's birthday and her start as King-maid.** The novels give neither date. Vol 1 has her say "I’ve been king-maid for about a year and a half now." Legacy (her Isekai History): born "1,017 A.G. Asa 10th", and "promoted to King-Maid on the day before her birthday (1,038 A.G Asa 9th.) by her mother Coema." His ruling CH14 (2026-11-22, "Asa 10th. Make it official for her bday.") already made Asa 10th her birthday, on the website too. So Legacy puts her start as King-maid on Asa 9th, the day before. **Nothing was changed; waiting for his word** if he means Asa 10th as the day she was hired instead.
+**Eiri's birthday and her start as King-maid.** The novels give neither date. Vol 1 has her say "I’ve been king-maid for about a year and a half now." Legacy (her Isekai History): born "1,017 A.G. Asa 10th", and "promoted to King-Maid on the day before her birthday (1,038 A.G Asa 9th.) by her mother Coema." His ruling CH14 (2026-11-22, "Asa 10th. Make it official for her bday.") already made Asa 10th her birthday, on the website too. So Legacy puts her start as King-maid on Asa 9th, the day before. Asked whether to keep it (2026-12-10). **His answer (verbatim):**
+
+> Keep Eiri promotion. Otherwise all good
+
+So she became King-maid on 1038 A.G. Asa 9th, the day before her Asa 10th birthday. Nothing changes.
 
 **Judgment calls.**
 - Katsuki and Katsumi: "second children of Satomi & Nooru" is read as both of them (the line is plural), so both get Satomi and Nooru as parents.
