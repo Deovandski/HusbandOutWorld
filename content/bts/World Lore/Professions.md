@@ -479,7 +479,7 @@ See [Badges, Embassies & Guilds](/lore/embassies-and-guilds/).
 
 **History:** one of the earliest jobs in existence.
 
-**Duties:** prepare for fishing, fish, clean the fish and carry it off the boat.
+**Duties:** prepare for fishing, fish, clean the fish and carry it off the boat. On the road, fishers make do with what the water gives: they braid rope, cut bait and squeeze Rakuja gel, and in a pinch bottle white ink or set a pearl in a ring (see Natural & Crafted Resources › Crafted from Junk).
 
 **Training:** learn on the job; no reading required.
 

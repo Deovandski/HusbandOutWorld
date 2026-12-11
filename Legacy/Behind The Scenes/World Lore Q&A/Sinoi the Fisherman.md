@@ -33,6 +33,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P11 | When a personal loan goes bad | Applied |
 | P12 | Who likes the shiny fish of Fost Run | Applied |
 | P13 | The 30 new fish, the five game fish in full, and the Food Chains | Applied |
+| P14 | Crafted from Junk: Braided Rope, Cut Bait, Rakuja Gel, White Ink and the hand-set Pearl Ring | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -532,6 +533,51 @@ The ideas originate from Deovandski: from him, his life, the Vraki world, and di
 - *Fauna.md*: full entries for Sabala, Dock Sanbi, Karkoi, Bagnazu and Magatum, keeping their short entries' lines (with their P6 and Q7 pointers) and adding the rest. The Dock Sanbi also takes his Q9 answer (an offshoot of the Sanbi; also called Rock Sanbi). They moved to Carnivores (Sabala, Magatum) and Omnivores (Dock Sanbi, Karkoi, Bagnazu), and the holding category "Fish Awaiting a Full Entry" is gone (as Q8 planned: "Each entry moves to its own category once its Alimentation is written").
 - *Fauna.md*: a new **Food Chains** section after Distance Cost Tier: who eats whom, by water, taking in the fish and creatures already in the World Lore (Sanbi, Fihi, Ptaina, Crocus, Barina, the Sayna, Eguas and Fanchakis, Wingas, and the White Roundies from Beasts).
 - The prototype renders are **not** in this repo, by his ruling. They went to Sinoi the Fisherman's issue #484 (Deovandski/Sinoi-the-fisherman#484), on a branch there that is not for its main, for prototype game art; his illustrator combs over the whole thing.
+
+---
+
+## P14. Crafted from Junk: Braided Rope, Cut Bait, Rakuja Gel, White Ink and the hand-set Pearl Ring
+
+**The game says**
+- Deovandski (2026-12-06, the game's issue #349, word for word): "Crafting System with its own minigames for variety. Can be done at anytime and cost energy. Create a ticket for us to do this later." (the game's issue #351)
+- His answers to the crafting proposal (2026-12-11, on the game's issue #351): crafting happens "while traveling, home (inn, campfire, home, in a city, or on boat travelling) so not from backpack"; the four recipes (rope, white ink, cut bait, pearl ring): yes; the Rakuja vine: "propose a recipe" (the AI proposed Rakuja Gel); a failed craft: "lose them".
+- Deovandski (2026-12-11, word for word): "drop a ticket on #husbandOutWorld for the lore entries" (issue #237).
+
+**Already in the World Lore**
+- *Natural and Crafted Resources.md › Junk & Treasure:* Rubbery Vine ("Used as rope"), White Coral ("the kind used for white ink"), Empty Nari Gel Vial ("Some take it for the glass"), Half-eaten Fish ("Scraps or bait"), Loose Pearl and Pearl Ring ("Jewelry. Sold to jewelers"), Rakuja Vine ("It turns up in cold waters, mostly in winter").
+- *Natural and Crafted Resources.md › Inks/Dyes:* white ink from "Corals (Cruroland)", ~10 Pearls a bottle.
+- *Flora.md › Rakuja:* the vine helps its host trees "by injecting an antifreeze gel it produces when it detects lower temperatures".
+- *Professions.md › Fisherman:* "Fishing prep, Fish, clean fish & carry out of boat." *› Ink/Wax Crafter:* "Learn on-the-job as an apprentice."
+
+**The proposal** (Claude, 2026-12-11, in the chat)
+- *Braided Rope*, ~5 Pearls: two lengths of rubbery vine braided by hand into a stronger rope; rope for mooring, nets and lashing, worth more than the loose vines.
+- *White Ink*, ~10 Pearls a bottle: white coral ground fine and bottled in an empty nari gel vial; the Ink/Wax Crafter's ink, bottled in whatever glass is at hand.
+- *Cut Bait*, ~1 Pearl: a half-eaten fish cut into strips on the spot; fish bite sooner on it for the next few casts.
+- *Pearl Ring*, ~60 Pearls: a loose pearl set into a plain iron ring by hand; a second line on the existing Pearl Ring rather than a second entry.
+- *Rakuja Gel*, ~8 Pearls: the antifreeze gel squeezed from a Rakuja vine; rubbed on a reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.
+- Prices sit beside the lore's own: a writing feather ~2 Pearls, paper ~1, soap ~5, white ink ~10.
+
+**Deovandski's answers** (2026-12-11, the questions Claude asked him in the chat)
+
+| Asked | His answer |
+|---|---|
+| Approve the five crafted entries, with their prices? | Approve as written (Recommended) |
+| Do fishers craft these themselves on the road? Professions › Fisherman only says "Fishing prep, Fish, clean fish & carry out of boat", and Ink/Wax Crafter is its own trade. | Yes, add it to Fisherman (Recommended) |
+| Where should the crafted Pearl Ring go? | A line on the existing entry (Recommended) |
+
+"(Recommended)" marks an option the AI had recommended; he picked it.
+
+**Credit:** the crafting, its rules and the World Lore it draws on are Deovandski's. Claude proposed the recipes from the lore's own Usage lines, the Rakuja Gel, the wording and the prices beside the lore's own.
+
+**Approval notes**
+- [x] Approved as written · [ ] Approved with changes · [ ] Rejected
+
+**Applied**
+- *Natural and Crafted Resources.md*, a new group after Junk & Treasure, *Crafted from Junk*: Braided Rope, Cut Bait, Rakuja Gel and White Ink, each pointing back to what it's made from.
+- *Natural and Crafted Resources.md › Junk & Treasure › Pearl Ring:* "Or set by hand: a loose pearl in a plain iron ring (See Crafted from Junk)", and its cost, ~60 Pearls.
+- *Professions.md › Fisherman:* "Makes do with what the water gives: braids rope, cuts bait and squeezes Rakuja gel, and in a pinch bottles white ink or sets a pearl in a ring (See Natural & Crafted Resources > Crafted from Junk)."
+- The abridged copy of Professions follows, with a note in `content/bts/qa`.
+- The game follows: Deovandski/Sinoi-the-fisherman#351.
 
 ---
 
