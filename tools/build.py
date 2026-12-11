@@ -116,7 +116,7 @@ def norm(s):
     s = re.sub(r'[^a-z0-9]', '', s)
     return s
 
-PINNED_FIRST = {'documentation notation', 'distance cost tier', 'isekai history'}
+PINNED_FIRST = {'documentation notation', 'distance cost tier', 'food chains', 'isekai history'}
 
 def alpha_key(title):
     """Sort key for A-to-Z lists: ignores case, accents and punctuation (so "Harry's Journey" sorts as "harrys journey")."""
@@ -1246,7 +1246,7 @@ class Builder:
             for k in abridged.keys() - used:   # a heading in content/bts that matches no category or entry
                 print(f'warning: abridged section "{k}" in content/bts/{src} matches no category or entry', file=sys.stderr)
         # A to Z within each category (author's rule, see CLAUDE.md). Notes about the docs themselves
-        # (Documentation Notation, Distance Cost Tier, Isekai History) stay first. Topics whose order means
+        # (Documentation Notation, Distance Cost Tier, Food Chains, Isekai History) stay first. Topics whose order means
         # something (a timeline, tiers, colour order) set "order": "source" in content/site.json.
         if t.get('order') != 'source':
             pinned = lambda b: b['title'].lower() in PINNED_FIRST
@@ -1270,7 +1270,7 @@ class Builder:
                 flat.append(('entry', b))
             else:
                 flat.append(('entry', b))
-        meta_cats = ('documentation notation', 'distance cost tier')
+        meta_cats = ('documentation notation', 'distance cost tier', 'food chains')
         # match public sections to entries
         used = set()
         ents = [b for k, b in flat if k == 'entry']

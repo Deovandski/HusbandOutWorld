@@ -110,3 +110,7 @@ The author answered four follow-up questions (saved word for word in the Q&A fil
 - Prices: only Karkoi and Bagnazu came out within range of the Economy spreadsheet and of market value, so only those two carry a price line. The analysis is in the Q&A file.
 
 The same day the author settled what the price analysis turned up: Sabala 1 to 2 Pearls, Dock Sanbi 1 to 4, Magatum 10 to 400, and an adult Sanbi reaches 110 cm (was 90). All four are in the Q&A file (Q7), word for word.
+
+## Sinoi the Fisherman Q&A (2026-12-10, P13, issue #233)
+
+Thirty new fish, full entries for Sabala, Dock Sanbi, Karkoi, Bagnazu and Magatum, and a Food Chains section. The author approved them all as written. They are not abridged: the website shows their raw text, which is already written as finished entries. Each has a Website Description, his approved website text, so it shows in Public like the other Fauna entries; the rest is Behind The Scenes. Food Chains is a note about the doc, like Documentation Notation, so it stays first and Behind The Scenes. The holding category "Fish Awaiting a Full Entry" is gone. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P13).
