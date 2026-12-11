@@ -56,3 +56,7 @@ None found.
 
 - "Whollies" read as "Woolies", "Skinning games … slicing games" as "game", "Sells and buy" as "buy and sell" (typos).
 - The repeated "\*Depends on Kingdom structural organization." notes are said once per entry.
+
+## Sinoi the Fisherman Q&A (2026-12-11, P14, issue #237)
+
+Fisherman: the author approved a new line, that fishers make do with what the water gives (rope, bait, Rakuja gel, and in a pinch white ink or a pearl ring). The abridged Duties line says the same, pointing to Natural & Crafted Resources › Crafted from Junk.

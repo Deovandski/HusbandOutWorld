@@ -78,3 +78,7 @@ See R1 and R3.
 ## Sinoi the Fisherman Q&A (2026-12-10, P9, issue #225)
 
 A new group, Junk & Treasure: what fishers pull out of the water besides fish (17 entries, from the author's answers on the game's issue #349). There is no abridged copy of these entries yet, so the page shows the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P9).
+
+## Sinoi the Fisherman Q&A (2026-12-11, P14, issue #237)
+
+A new group after Junk & Treasure, Crafted from Junk: Braided Rope, Cut Bait, Rakuja Gel and White Ink, plus a hand-set line and a cost (~60 Pearls) on Junk & Treasure › Pearl Ring. Approved as written by the author. There is no abridged copy of these entries yet, so the page shows them as written.

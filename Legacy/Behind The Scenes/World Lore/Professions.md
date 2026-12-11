@@ -659,6 +659,7 @@
   * One of the earliest jobs in existence.  
 * **Requirements**  
   * Fishing prep, Fish, clean fish & carry out of boat.  
+  * Makes do with what the water gives: braids rope, cuts bait and squeezes Rakuja gel, and in a pinch bottles white ink or sets a pearl in a ring (See Natural & Crafted Resources \> Crafted from Junk). (See World Lore Q&A › Sinoi the Fisherman, P14.)  
 * **Skill Cost**  
   * Learn on-the-job  
   * No reading required
