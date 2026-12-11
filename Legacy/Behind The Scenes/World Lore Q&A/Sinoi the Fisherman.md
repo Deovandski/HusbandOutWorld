@@ -517,8 +517,11 @@ Claude wrote a Word file for him (kept local, never in this repo): for each fish
 >
 > Do not add the images you generated into the #HusbandOutWorld lore, but do add it to a a new ticket on the sinoi repo to be aware of the prototype and to generate prototype game art of them as well as my illustrator will comb over the whole thing
 
+**His follow-up on the credit** (2026-12-10, word for word, in the chat)
+> We are storing all this publicly on the sinoi the fisherman.md so tweak the credit to say you also helped with naming and interfaces based on the rules of the world and rest of the sandbox I created... Which is why I literally had nothing to correct because you bang on did the homework assignment as I requested
+
 **Credit**
-The ideas originate from Deovandski: from him, his life, the Vraki world, and different world lores mixed in the blender. Claude helped with the economy balancing and revising, and proposed the food chains to help solidify and further ground the world of Vraki.
+The ideas originate from Deovandski: from him, his life, the Vraki world, and different world lores mixed in the blender. Claude helped with the naming and the interfaces, based on the rules of the world and the rest of the sandbox Deovandski created, and with the economy balancing and revising, and proposed the food chains to help solidify and further ground the world of Vraki. Deovandski had nothing to correct.
 
 **Approval notes**
 - [x] Approved as written · [ ] Approved with changes · [ ] Rejected
