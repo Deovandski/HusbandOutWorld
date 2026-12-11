@@ -32,6 +32,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P10 | Storing balls with Forway, and the stranger's loan | Applied |
 | P11 | When a personal loan goes bad | Applied |
 | P12 | Who likes the shiny fish of Fost Run | Applied |
+| P13 | The 30 new fish, the five game fish in full, and the Food Chains | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -497,6 +498,40 @@ And, only if Deovandski wants the game's numbers in as rough figures (as Q4 and 
 - *Land.md › Water Regions*, under the shiny line: the Land.md line above, then the rough numbers line.
 - *City.md › Forway › Economy*, *Kingdoms.md › Gandew › Economy*, *Kingdoms.md › Freeish › Economy* and *City.md › Cruro › Economy* (after the Hash lines): their lines above, as written.
 - The abridged copies (`content/bts/World Lore/City.md` and `Kingdoms.md`) follow in their Economy lines, with notes in `content/bts/qa`. Land.md has no abridged Water Regions entry, so the website shows the raw lines there.
+
+---
+
+## P13. The 30 new fish, the five game fish in full, and the Food Chains
+
+**Where it comes from**
+- Q8 and Q14 (and closed GitHub issue #172): Deovandski asked for 30 more fish for Sinoi the Fisherman, written into the World Lore first with him as their creator, and for full entries for the five game fish. His direction: animals mixed into fish, with Pokémon as reference and inspiration; believable but distinct food chains; some with new interfaces; aquatic mammals allowed. Tracked as GitHub issue #233.
+- Deovandski (2026-12-10, word for word, in the chat): "Yes. Also research through the entire people, and use Pokemon another esoteric, and Viking, and the same inspiration behind the Witcher 3 enemies and beasts... I want you to write up a docx file with a prototype render of the fish, its name, and the rest of the field is fill them. I also feel in the missing Fields for the first five fish. Then you're going to send that file to me, And I'm going to verify correct change. When I send that back, are you going to create and fill it all in"
+
+**The review file**
+Claude wrote a Word file for him (kept local, never in this repo): for each fish a prototype render, its name, where the name comes from, what inspired it, and every Fauna field; the five game fish's missing fields; a table of the 30; and food chains by water. The ideas drew on his direction, the World Lore, what he played, watched and fished (from his Deovandski site), Norse and Icelandic sea lore, the Slavic and European folklore behind The Witcher 3's beasts, Brazilian and Japanese folklore, and medieval bestiaries and alchemy. Prices follow his rule of thumb of 2 to 2.7 Pearls per Kg (Q7), with rarer and harder catches priced higher.
+
+**Deovandski's answer** (2026-12-10, word for word, in the chat)
+> All Approved. You even added the food chainof the biome which I never did before. Can you add to the existing fish as well into this?
+>
+> Have the documentation/PR said it was ideas originating from me, my life, the Vraki world, and different world lores mixed in the blender. Claude was responsible to help with the economy balancing and revising, and proposing the food chain to help solidify and further ground the world of Vraki.
+>
+> Do not add the images you generated into the #HusbandOutWorld lore, but do add it to a a new ticket on the sinoi repo to be aware of the prototype and to generate prototype game art of them as well as my illustrator will comb over the whole thing
+
+**His follow-up on the credit** (2026-12-10, word for word, in the chat)
+> We are storing all this publicly on the sinoi the fisherman.md so tweak the credit to say you also helped with naming and interfaces based on the rules of the world and rest of the sandbox I created... Which is why I literally had nothing to correct because you bang on did the homework assignment as I requested
+
+**Credit**
+The ideas originate from Deovandski: from him, his life, the Vraki world, and different world lores mixed in the blender. Claude helped with the naming and the interfaces, based on the rules of the world and the rest of the sandbox Deovandski created, and with the economy balancing and revising, and proposed the food chains to help solidify and further ground the world of Vraki. Deovandski had nothing to correct.
+
+**Approval notes**
+- [x] Approved as written · [ ] Approved with changes · [ ] Rejected
+- Notes: all 35 fish approved as written. The food chains also take in the fish and creatures already in the World Lore.
+
+**Applied** (GitHub issue #233)
+- *Fauna.md*: 30 new fish, each a full entry with every field: fresh water, Luchuka, Zanfuku, Hotasol, Piratu, Piraspa, Botoruka, Nykuma, Topiela, Rusiara, Salauo, Trutawa, Rakili, Kumurso, Tarukapa; salt water, Gufajira, Lyngame, Ambiru, Bozumola, Dugoshi, Galokamp, Serrame, Tainhamu, Nutaranha, Tobilula, Samiena, Seijau, Selazara, Ormorea, Medgarupa, Kasabodi. Each sits in its category by what it eats (Herbivores, Carnivores or Omnivores).
+- *Fauna.md*: full entries for Sabala, Dock Sanbi, Karkoi, Bagnazu and Magatum, keeping their short entries' lines (with their P6 and Q7 pointers) and adding the rest. The Dock Sanbi also takes his Q9 answer (an offshoot of the Sanbi; also called Rock Sanbi). They moved to Carnivores (Sabala, Magatum) and Omnivores (Dock Sanbi, Karkoi, Bagnazu), and the holding category "Fish Awaiting a Full Entry" is gone (as Q8 planned: "Each entry moves to its own category once its Alimentation is written").
+- *Fauna.md*: a new **Food Chains** section after Distance Cost Tier: who eats whom, by water, taking in the fish and creatures already in the World Lore (Sanbi, Fihi, Ptaina, Crocus, Barina, the Sayna, Eguas and Fanchakis, Wingas, and the White Roundies from Beasts).
+- The prototype renders are **not** in this repo, by his ruling. They went to Sinoi the Fisherman's issue #484 (Deovandski/Sinoi-the-fisherman#484), on a branch there that is not for its main, for prototype game art; his illustrator combs over the whole thing.
 
 ---
 

@@ -37,6 +37,44 @@
 
 # 
 
+# **\--Food Chains--**
+
+* Who eats whom, by water. Each creature's entry in Fauna and Beasts says more. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Lowland rivers** (Forkwaters, Freeish Bay and the Shared Delta)  
+  * Water plants and insects → Hotasol, Karkoi and Barina → Luchuka, Rusiara, Botoruka and Tarukapa (which also takes Eguas and Fanchakis at the fords). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Bagnazu and Topiela clean the bottom and the banks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Lukewarm Lake**  
+  * Hotasol, Karkoi and other smaller fish → Fihi, whose much bigger ones on Lukewarm Lake eat humans. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Kumurso grazes its top end, and Topiela works its banks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Cruro Swamps** (the swamps from Sanbi to Tastyleaf)  
+  * Mud, snails and carrion → Bagnazu and Topiela → Piraspa (in swarms) → Piratu. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Crocus eats the fish, and any other animal that passes by. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Cold mountain lakes** (the Tolerideme Sea, Blood Lakes, Sweetlake and Fost Run)  
+  * Insects and small Wingas → Trutawa → Zanfuku and Nykuma. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Rusiara sings down Wingas and waterbirds. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Desert ponds** (Midridge Ponds)  
+  * Algae and larvae → Rakili → the Sayna and the desert birds. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Hifuna Lakes**  
+  * Green algae → Kumurso, the most common Hash fish → whatever Hash thing eats it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Boiling Lake**  
+  * The colored mats on its rocks → Salauo, alone. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Coast and bays** (Sanbi Bay, Midwater, Ganyrami Bay and Deltamouth)  
+  * Plankton and seagrass → Sabala, Tainhamu, Kasabodi, Galokamp and Dugoshi → Magatum, Serrame, Ormorea, Sanbi and Medgarupa. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Ptaina hunts near the deltas. Dock Sanbi lives off the docks' waste. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * In winter, White Roundies come up to the shores, from Freeish to as far as Sanbi, to eat tons of fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Open sea** (Newland Crossing, Aldemeri Reach, Eastreach and Stormwater)  
+  * Plankton → Tobilula and Ambiru → Magatum and Serrame. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Gufajira eats whole schools; Bozumola eats jellyfish; Lyngame grazes and shelters fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **The Deep**  
+  * Carcasses sinking from above (a Gufajira feeds hundreds) and whatever drifts into its nets → Nutaranha. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Ptaina, from the deeper ocean, stuns other fish for food. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Cold south** (Whiteland Sea and Fogwater)  
+  * Clams and crabs → Seijau → Selazara. White Roundies eat fish there most of the year, and Bozumola basks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Badwater**  
+  * Hash corpses → Samiena. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
 # **\--Herbivores--**
 
 # **Cinika**
@@ -558,6 +596,122 @@
   * **Skills**  
     * Reverberate Voice  
     * Create Light.
+
+# 
+
+# **Dugoshi**
+
+* **Website Description**  
+  * The **Dugoshi** is basically the sea's Bagarisa: a chubby, tusked sea-pig that roots up seagrass beds in Ganyrami Bay. It's gentle, it's slow, and it tastes amazing, which is a terrible combination if you're a Dugoshi. Ganyrami's fishermen guard their seagrass meadows like farmers guard their pigs. Ganyrami's thieves steal them like it, too.  
+* **Isekai History**  
+  * A slow, chubby sea mammal with boar tusks. It roots up the seagrass beds for food, like a Bagarisa digs in the forest. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Dugoshi is 150 to 300 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: spring ×1.2, winter ×0.8. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 50 to 250 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Dugong (an aquatic mammal), with a wild boar's tusks and snout. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Malay duyung (dugong) and Japanese inoshishi (wild boar). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The Icelandic svínhvalur (pig-whale) and the medieval sea-pig; the dugongs of Malaysian seagrass beds (Deovandski has been to Langkawi). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Ganyrami Bay and Midwater. Shallows: seagrass meadows. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Dugoshi Meat**
+
+    * **Isekai History**  
+      * The 'sea Bagarisa'. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Dugoshi Bacon**
+
+    * **Isekai History**  
+      * None yet. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Dugoshi Tusks**
+
+    * **Isekai History**  
+      * Ivory carving; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Dugoshi Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Dugoshi Hide**
+
+    * **Isekai History**  
+      * None yet. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Pork, with a hint of the sea. Close to Bagarisa. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Seagrass and roots, dug up with its tusks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Gentle grazer, about a Wooly's level. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * One calf every two to three years. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Breathes air. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * Tusks (like the Bagarisa's). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Root Sense: feels food buried under the seabed. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Kumurso**
+
+* **Website Description**  
+  * The greenish lakes around Hifuna will kill most things that swim in them. Not the **Kumurso**. This chubby, wrinkly fish soaks up whatever Hifuna throws at it and just keeps grazing. It glows faintly green at night, which is never a good sign. Can you eat it? Technically. Should you? Ask a Hifuna adventurer how their hair is doing.  
+* **Isekai History**  
+  * The fish that Hifuna can't kill. It grazes the greenish lakes, soaks up the poison in the water, and glows faintly green at night. More of them turn Hash than any other fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Kumurso is 30 to 80 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught day and night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * It bites the same all year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 2 to 6 Pearls for one (as a curiosity; most won't eat it). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * A chunky lake fish with a tardigrade's (water bear's) toughness and wrinkled skin. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Japanese kumamushi (water bear: tardigrade) and Portuguese urso (bear). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The tardigrade, which survives radiation, boiling and freezing; DREDGE's aberrant fish (Deovandski has played it). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Hifuna Lakes and the top of Lukewarm Lake. Shallows. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Kumurso Meat**
+
+    * **Isekai History**  
+      * Risky: the closer to Hifuna, the worse. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Kumurso Skin**
+
+    * **Isekai History**  
+      * Soaks up Hifuna's poison; sold for gloves and liners by adventurers. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Kumurso Glow**
+
+    * **Isekai History**  
+      * Scientists buy them. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Earthy, and faintly metallic. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * The green algae of Hifuna's lakes. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Simple fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Tens of young a year, born live. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Survives being frozen, dried out and nearly boiled. The most common Hash fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The belly scales, which soak up what's in the water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Soak: draws Hifuna's poison (and soul energy) out of the water around it into its scales. Shrug: survives what should kill it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 
 # 
 
@@ -1117,6 +1271,1309 @@
     * Jaw Clench.  
       * They cast attract once they attack their prey so they won’t let go.
 
+# **Luchuka**
+
+* **Website Description**  
+  * The **Luchuka** lies still in the reeds like a log with teeth, then it isn't a log anymore. Freeish grandmothers swear that if you catch one and let it go, it grants you a wish. Freeish fishermen swear that's how grandmothers lose fingers. It doesn't grant wishes. It does bite. Hard.  
+* **Isekai History**  
+  * The ambush hunter of the slow rivers. It waits in reeds and under banks, then strikes faster than the eye. Big ones take ducks, Wingas and the odd Karkoi as long as your arm. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Luchuka is 50 to 140 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day, best at dawn and dusk. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: spring ×1.3, fall ×1.2, winter ×0.8. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 4 to 25 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Freeish folk tale: let a Luchuka go and it owes you a wish. (Nobody has ever collected.) (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Northern pike, with a crocodile's snout and a row of armored scutes along its back. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Portuguese lúcio and Russian shchuka (both: pike). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The magic pike of the Russian tale 'By the Pike's Command' (Emelya's wish-granting pike); Sobek, the Egyptian crocodile god of the Nile; and the pike Deovandski pulled out of Lake of the Woods. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Forkwaters and Freeish Bay. Shore and shallows: reeds, banks, slow water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Luchuka Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Luchuka Jerky**
+
+    * **Isekai History**  
+      * Butcher prepared jerky. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Luchuka Scutes**
+
+    * **Isekai History**  
+      * The back plates, for buttons, knife grips and armor trim. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Luchuka Teeth**
+
+    * **Isekai History**  
+      * Trinkets, fish hooks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Luchuka Fish Meal**
+
+    * **Isekai History**  
+      * Unused parts of fish or fish not fit for human consumption are turned into fish meal. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Pike: white and firm, but full of Y-shaped bones. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Hotasol, Karkoi, frogs, small birds and Wingas, and smaller Luchukas. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Predatory fish. Patient. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Tens of thousands of eggs per female per year, laid in flooded grass in early spring. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Can lie motionless for hours. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The scutes (armored plates) along its back. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Stillwater: it stills the water around it so no ripple gives it away (a cloak in the water). Its strike ends the stillness. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Zanfuku**
+
+* **Website Description**  
+  * The **Zanfuku** stares at you with two huge glassy eyes that catch the lantern light like an owl's. Creepy? Yes. Delicious? Also yes. Mountain-lake folk fish it at night, through the ice in winter, and it's the best white fish you'll ever have deep-fried. Don't look into its eyes too long. Just eat it.  
+* **Isekai History**  
+  * A night hunter of the cold, clear lakes. Its huge eyes see in near-dark, and it glides up under prey without a sound. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Zanfuku is 30 to 90 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught at night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: spring ×1.1, fall ×1.3, winter ×1.4 (ice fishing season), summer ×0.7. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 3 to 10 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Walleye, with an owl's face disc and eyes. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from German Zander (pike-perch / walleye) and Japanese fukurō (owl). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The owl, the night hunter of European folklore; the walleye Deovandski fishes on the ice at Lake of the Woods. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Blood Lakes and Sweetlake. Open water, near the bottom by day, rising at night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Zanfuku Meat**
+
+    * **Isekai History**  
+      * The best fried fish of the mountain lakes. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Zanfuku Eyes**
+
+    * **Isekai History**  
+      * Dried and ground for night-sight nari gels. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Zanfuku Fish Meal**
+
+    * **Isekai History**  
+      * Unused parts of fish or fish not fit for human consumption are turned into fish meal. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Walleye: sweet, flaky and white. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Trutawa fry, Hotasol, crayfish and insects at the surface. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Predatory fish. Wary of light. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Tens of thousands of eggs per year, laid on rocky shallows in early spring. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Its eyes shine back in lantern light. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * Eyes (like the Sayna's ears, a sense organ). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Night Sight. Glare: it flashes the light back out of its eyes to blind whatever is close, then bolts. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Hotasol**
+
+* **Website Description**  
+  * At dusk, the shallows of Freeish Bay light up with little yellow sparks: that's the **Hotasol** looking for a date. Kids catch them by the bucket, couples watch them from the banks, and every predator in the river follows the glow straight to dinner. Romance is dangerous, kids.  
+* **Isekai History**  
+  * The small panfish of the lowland rivers. At dusk it lights its belly to find a mate, and the shallows glow. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Hotasol is 10 to 25 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day, and at dusk when it glows. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: spring ×1.2, summer ×1.4, winter ×0.6. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 1 to 2 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Sunfish (bluegill), with a firefly's glowing belly. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Japanese hotaru (firefly) and Portuguese peixe-sol (sunfish). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: Fireflies over Brazilian rivers; the sunfish Deovandski caught on the pontoon. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Freeish Bay, Forkwaters, Lukewarm Lake. Shore and shallows. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Hotasol Meat**
+
+    * **Isekai History**  
+      * Fried whole. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Live Hotasol**
+
+    * **Isekai History**  
+      * Lantern jars for festivals. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Hotasol Glow**
+
+    * **Isekai History**  
+      * The belly paste, for night lamps and nari gels. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Hotasol Bait**
+
+    * **Isekai History**  
+      * Cut up for bait. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Sunfish: sweet and mild. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Insects, larvae and small snails. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Small schooling fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Thousands of eggs per year; the males guard round nests in the sand. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Glows yellow at dusk. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The glowing belly. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Glow (light). A sudden bright flash to startle a predator. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Piratu**
+
+* **Website Description**  
+  * The **Piratu** coughs. Every twenty minutes, all over the Cruro swamps, you hear it: *hrrrk*. That's this armored monster coming up for air. It's as long as a boat, it's covered in plates, and when you finally drag one in, it curls up like a ball and laughs at your knife. The Cruros love them. Bring a saw.  
+* **Isekai History**  
+  * The giant of the swamps. It breathes air, so it surfaces with a loud cough. When threatened, it curls up inside its banded armor. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Piratu is 150 to 300 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.2 (low water), spring ×0.8 (floods). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 60 to 400 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Cruros barter hard for the armor bands. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Arapaima (pirarucu), with an armadillo's banded armor. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Portuguese/Tupi pirarucu (arapaima) and Portuguese tatu (armadillo). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The pirarucu of the Amazon, which breathes air; the armadillo of Brazil's backlands; Deovandski's Amazon fishing trip. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Cruro Swamps and the Shared Delta. Shallows. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Piratu Meat**
+
+    * **Isekai History**  
+      * The 'cod of the swamp', salted and dried. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Piratu Jerky**
+
+    * **Isekai History**  
+      * Butcher prepared jerky. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Piratu Bands**
+
+    * **Isekai History**  
+      * Armor plates for shields and boots; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Piratu Tongue**
+
+    * **Isekai History**  
+      * Bony, used as a grater. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Piratu Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Piratu Fish Meal**
+
+    * **Isekai History**  
+      * Unused parts of fish or fish not fit for human consumption are turned into fish meal. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Salt cod, when dried. Fresh, mild and meaty. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Fish (Piraspa, Bagnazu, Topiela), and the odd Crocus hatchling. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Predatory fish. Can't be bothered with you unless you're food. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * A few thousand eggs, once a year, in a nest guarded by both parents. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Breathes air: must surface every 10 to 20 minutes. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The armor bands. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Harden: its bands go hard as stone (a blade or a Crocus bite skids off). Curl up. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Piraspa**
+
+* **Website Description**  
+  * One **Piraspa** is a funny little fish with a stinger and an underbite. A thousand Piraspas is why the Cruros don't swim. The second one of them smells blood, the whole school knows, and they arrive like a cloud of wasps. Fish them with a long pole and a lot of respect.  
+* **Isekai History**  
+  * Small, mean and never alone. A school shares one sense of blood, so they hit together. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Piraspa is 15 to 30 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.5 (low water), winter ×0.7. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 1 to 3 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Piranha, with a wasp's banded colors and a stinging barb on the tail. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Portuguese/Tupi piranha and Portuguese vespa (wasp). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The piranha of the Amazon; wasp swarms; the Witcher 3 idea of small monsters that come in packs. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Cruro Swamps and Forkwaters. Shallows. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Piraspa Meat**
+
+    * **Isekai History**  
+      * Soup. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Piraspa Teeth**
+
+    * **Isekai History**  
+      * Sold as razors, saw blades and necklaces. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Piraspa Barbs**
+
+    * **Isekai History**  
+      * Venom for nari gels and hunters' darts. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Bony white fish; good in soup. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Anything that bleeds. Mostly fish, fins and scraps. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Schooling predator. Dumb alone, smart in a swarm. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Thousands of eggs per year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Its tail barb stings like a wasp. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The stinging barb on the tail. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Swarm Sense: one fish smells blood, the whole school knows it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Botoruka**
+
+* **Website Description**  
+  * Every Deltacross party has a story about a charming stranger who danced with everyone, left before dawn, and was never seen again. The locals blame the **Botoruka**. It's a pink, frilly river dolphin that makes you see what you want to see. Is it really turning into a man? Probably not. Is it making you *think* that? Damn right.  
+* **Isekai History**  
+  * A pink, clever river mammal of the delta. It hunts in pairs and plays with boats. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Delta folk tale: it comes ashore at night as a handsome stranger. What it really does is make people see what they want. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Botoruka is 150 to 250 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught day and night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * It bites the same all year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 40 to 150 Pearls for one; many delta fishermen won't kill one at all (bad luck). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Pink river dolphin (an aquatic mammal), with an axolotl's frilly gills and its knack for regrowing lost parts. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Portuguese boto (river dolphin) and Japanese iruka (dolphin). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The Boto of Brazilian folklore, the river dolphin who comes ashore at parties as a handsome stranger. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Shared Delta, Forkwaters and Deltamouth. Open water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Botoruka Meat**
+
+    * **Isekai History**  
+      * Rare; bad luck to eat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Botoruka Oil**
+
+    * **Isekai History**  
+      * Lamp oil; burns bright. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Botoruka Frills**
+
+    * **Isekai History**  
+      * Dried, sold as love charms in Deltacross. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Dark, rich meat, like a fatty Wooly. People who eat it don't talk about it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Fish: Karkoi, Hotasol, Bagnazu. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Clever, about a Bagarisa's level. Curious about people. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * One calf every two to three years. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Regrows a lost fin or flipper in a season. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The melon (the round forehead). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Glamour: makes the people around it see what they want to see. Echo Sense (sonar). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Topiela**
+
+* **Website Description**  
+  * Left your catch on the bank overnight? Gone. Bait bucket? Empty. Wet footprints that look almost like a child's hands? That's a **Topiela**. It crawls out of the swamp on its fin-legs, steals whatever's lying around, and sinks back into the mud before you wake up. The Cruros think it's hilarious. You won't.  
+* **Isekai History**  
+  * A swamp fish that walks. At night it crawls up the banks on its fins to steal food, and it can breathe out of the water for a while. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Topiela is 30 to 70 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught at night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.3, winter ×0.6. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 2 to 5 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Mudskipper and lungfish, with a frog's wide mouth and fin-legs it walks on. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Polish topielec (the drowned one; the Witcher's drowner) and Portuguese piaba (small river fish). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The utopiec/topielec of Slavic folklore (a drowned man who drags people under), the root of the Witcher 3's drowners; the mudskippers of Malaysian mangroves (Deovandski has fished in Langkawi). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Cruro Swamps and the banks of Lukewarm Lake. Shore. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Topiela Meat**
+
+    * **Isekai History**  
+      * Swamp stew. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Topiela Skin**
+
+    * **Isekai History**  
+      * Slimy; tanned into waterproof pouches. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Topiela Fish Meal**
+
+    * **Isekai History**  
+      * Unused parts of fish or fish not fit for human consumption are turned into fish meal. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Muddy catfish, with a frog-leg texture. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Scavenger: stolen catch, bait, carrion, insects, crabs. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Sneaky. Remembers which camps leave food out. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Hundreds of eggs in a burrow in the mud. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Breathes air; walks on land for an hour or two. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The fin-legs. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Mud Meld: sinks into mud and vanishes from sight and from sense (a cloak in mud). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Rusiara**
+
+* **Website Description**  
+  * If you hear a woman singing over Sweetlake at dusk, it isn't a woman. It's the **Rusiara**, humming through its swim bladder to call in birds, Wingas, and the occasional drunk who thinks he's about to get lucky. Its veil fins are gorgeous. Its mouth is enormous. Keep walking, buddy.  
+* **Isekai History**  
+  * A lake predator that sings. At dusk it hums through its swim bladder with a sound like a woman singing, and birds and Wingas come down to the water. Then it eats them. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Rusiara is 60 to 140 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught at dusk and at night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: spring ×1.2, summer ×1.2, winter ×0.7. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 20 to 80 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * People say it has lured drunks off the docks. Nobody has proven it ate one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * A lake anglerfish, with a songbird's voice (a singing swim bladder) and long veil fins. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Russian rusalka (water spirit) and Tupi Iara (the lady of the waters). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The rusalka of Slavic folklore and the Iara of Brazilian folklore: both lure people into the water with song. The Witcher 3's sirens draw on the same idea. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Sweetlake and Freeish Bay. Open water, near the surface at dusk. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Rusiara Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Rusiara Bladder**
+
+    * **Isekai History**  
+      * Dried, it still hums when blown into; sold as a musical whistle. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Rusiara Fins**
+
+    * **Isekai History**  
+      * Veil fins for dyes and fans. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Rusiara Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Monkfish: sweet, like lobster. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Wingas, waterbirds, Hotasol, Zanfuku. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Predatory fish. Learns which songs work. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Hundreds of eggs in a floating jelly mass, once a year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Its song carries across a whole lake. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The swim bladder. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Song: a hum that draws birds, beasts and people to the water, in a mild trance. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Trutawa**
+
+* **Website Description**  
+  * Fishermen up in the Tolerideme Sea tell you to watch the sky, not the water. The **Trutawa** leaps out with wing-fins spread, snatches a bug, a bird or your lure out of the air, and glides back down. It's the prettiest fish two kilometers up, and in Fost Run it even gets shiny. Forway's markets go crazy for those.  
+* **Isekai History**  
+  * The trout of the high lakes. It leaps from the water on wide, wing-like fins and glides to catch insects and small birds in the air. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Trutawa is 30 to 70 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: spring ×1.3, summer ×1.2, winter ×0.5. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 3 to 9 Pearls for one (Fost Run's shiny ones fetch more: see Land › Water Regions). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Trout, with an eagle's wing-like pectoral fins and hooked jaw. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Portuguese truta (trout) and Japanese washi (eagle). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: Eagles in Norse myth (the eagle at the top of Yggdrasil); trout leaping waterfalls. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Tolerideme Sea and Fost Run. Shallows and open water; leaps at the surface. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Trutawa Meat**
+
+    * **Isekai History**  
+      * Pink, prized in Tolerideme with Domar Carbey. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Smoked Trutawa**
+
+    * **Isekai History**  
+      * None yet. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Trutawa Roe**
+
+    * **Isekai History**  
+      * Orange pearls of roe; a Forway treat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Trutawa Fish Meal**
+
+    * **Isekai History**  
+      * Unused parts of fish or fish not fit for human consumption are turned into fish meal. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Trout: delicate, pink and clean. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Insects, small Wingas, and fry. Food for Zanfuku and Nykuma. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Predatory fish. Quick. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Thousands of eggs per year, in gravel beds. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Leaps several times its length out of the water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The wing-like fins. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Gravity Repel (light): a short glide above the water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Gufajira**
+
+* **Website Description**  
+  * If you see a pair of rocks out in Newland Crossing where there weren't rocks yesterday, row away. That's the **Gufajira**'s jaws, open at the surface, breathing out a sweet-smelling steam that brings every fish for miles swimming right into its mouth. Whalers call it the island that eats. Everyone else calls it *nope*.  
+* **Isekai History**  
+  * The biggest thing in the open sea. It lies at the surface with its mouth open, breathes out a sweet-smelling steam, and waits for the fish to swim in. Sailors have mistaken its jaws for rocks, and its back for an island. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Gufajira is 12 to 25 m long. Seen by day; it can't be caught with a rod: whalers hunt it, rarely. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * It feeds most in summer. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A whale crew is paid 2,000 to 8,000 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * A trap-feeding whale (an aquatic mammal), with an anglerfish's lure (here a scent). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Old Norse hafgufa (sea-steam) and Japanese kujira (whale). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The Hafgufa of the Norse King's Mirror: a sea monster so big it was mistaken for islands, which belches food to draw fish into its open mouth. Modern science reads it as a trap-feeding whale. God of War Ragnarök has one too. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Newland Crossing and the open sea. Open water and the Deep. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Gufajira Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Gufajira Blubber and Oil**
+
+    * **Isekai History**  
+      * Enough lamp oil for a town. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Gufajira Baleen**
+
+    * **Isekai History**  
+      * Bows, corsets, springs; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Gufajira Ambergris**
+
+    * **Isekai History**  
+      * Perfume for Forway's rich; Tier IV. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Whale: dark, beefy and a little like liver. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Whole schools: Tobilula, Sabala, squid. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Whale. Patient. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * One calf every three or four years. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Its breath makes fog banks around it on cold mornings. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The blowhole. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Sea Steam: breathes out a scented steam that draws fish to its mouth, and fog to hide in. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Ambiru**
+
+* **Website Description**  
+  * Sanbi sailors keep a live **Ambiru** in a barrel on deck. When it starts thrashing and sticking its little beak up out of the water, they turn back to port. Two days later, the storm hits. Fishermen who laugh at that are fishermen nobody has seen in a while. It's cute, too. Three tails!  
+* **Isekai History**  
+  * A small, three-tailed, beaked fish that feels storms coming. It rises to the surface and thrashes a day or two before a storm. Sailors keep them alive on deck to read the weather. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Ambiru is 25 to 55 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: fall ×1.3 (storm season), summer ×1.0. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 3 to 8 Pearls for one dead, 15 to 40 alive. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * A fish with a storm petrel's beak and three tails. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Japanese Amabie (a prophetic sea creature) and Japanese tori (bird). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The Amabie of Japanese folklore: a beaked, three-tailed sea creature that rose from the sea to foretell harvests and plagues. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Stormwater and Otherside Strait. Open water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Live Ambiru**
+
+    * **Isekai History**  
+      * Weather fish for ships; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Ambiru Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Ambiru Scales**
+
+    * **Isekai History**  
+      * White, for paint. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Light and flaky, like sea bream. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Tobilula fry, shrimp and plankton. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Simple fish, but skittish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Thousands of eggs, laid in calm weather. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Thrashes before storms. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The three tails. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Storm Sense: feels the weather change days ahead. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Bozumola**
+
+* **Website Description**  
+  * On a calm night out in the Whiteland Sea, you might see a huge, dark, bald head rise next to your boat and just... stare. Relax. It's a **Bozumola**, a giant flat sunfish basking at the surface. It eats jellyfish. Mostly. If it decides to get heavy, though, and grabs your hull with its sucker cheeks, start bailing.  
+* **Isekai History**  
+  * A giant, round, flat fish that basks at the surface at night like a huge bald head. Calm unless bothered. When it is, it squirts ink and grabs a boat with its sucker cheeks, and makes itself heavy. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Bozumola is 150 to 300 cm long (and as tall). Caught at night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.3, winter ×0.7. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 30 to 200 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Ocean sunfish (mola), with an octopus's ink and sucker cheeks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Japanese umibōzu (sea monk) and Latin mola (millstone: the ocean sunfish). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The Umibōzu of Japanese folklore, a giant dark bald head that rises from the sea and sinks ships; the sea-monk of medieval bestiaries. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Whiteland Sea and Stormwater. Open water; at the surface at night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Bozumola Meat**
+
+    * **Isekai History**  
+      * White, jelly-soft. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Bozumola Ink**
+
+    * **Isekai History**  
+      * Black ink for scribes and tattoo artists. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Bozumola Skin**
+
+    * **Isekai History**  
+      * Thick and rough: sandpaper. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Soft and white, like jellied chicken. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Jellyfish, mostly. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Simple fish. Curious about boats. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Hundreds of millions of tiny eggs. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Basks on its side at the surface. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The sucker cheeks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Heavy Soul: makes itself so heavy (gravity) that what it holds onto gets dragged down. Ink cloud. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Galokamp**
+
+* **Website Description**  
+  * Deltacross has fish fights. Yes, really. Two **Galokamps** go in a bowl, the combs go up, the fins flare, and the whole tavern starts throwing Pearls on the table. It's tiny, it's gorgeous, and it has the attitude of a Gandew duelist. Never put two males in one bucket. You'll have one male.  
+* **Isekai History**  
+  * A tiny reef fish with a rooster's comb and wattle, and a temper. Males fight anything their color. In Deltacross and the docks of Midwater, people bet on Galokamp fights. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Galokamp is 6 to 15 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.2. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 1 Pearl for one dead, 5 to 30 for a good fighter alive. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Betta (fighting fish), with a rooster's comb and wattle. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Portuguese galo (rooster) and German Kampffisch (fighting fish). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: Betta fighting and cockfighting; Fanchaki (the four kingdoms' chicken) already uses a wattle interface. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Deltamouth and Sanbi Bay. Shallows: reefs and rocks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Live Galokamp**
+
+    * **Isekai History**  
+      * Fighting fish and pets; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Galokamp Fins**
+
+    * **Isekai History**  
+      * Dye. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Barely a bite. Nobody eats them. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Shrimp, larvae and other fish's eggs. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Territorial. Remembers rivals. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Hundreds of eggs in a bubble nest the male guards. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Males fight to the death. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * Wattle (like the Fanchaki's), and the comb. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Flare: flashes its colors so bright it startles whatever it faces. Speedy Reaction. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Serrame**
+
+* **Website Description**  
+  * Sailors in Midwater love a good race, and the **Serrame** loves one more. It spreads its huge wing-fins, launches out of the water, and races your ship, saw first, for as long as it can. Then it gets tired, gives up, and flops back into the sea. Sailors say it's a lesson about pride. Fishermen say it's a lesson about where to wait with a net.  
+* **Isekai History**  
+  * A sawfish with huge wing-fins. It loves to race ships, gliding beside them, until it tires and sinks back. Fishermen wait for it to tire. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Serrame is 100 to 300 cm long (with its saw). Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.3, winter ×0.6. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 20 to 150 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Sawfish, with a swallow's long wing-like fins and forked tail. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Latin serra (saw; the medieval saw-winged sea beast) and Japanese tsubame (swallow). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The Serra of medieval bestiaries: a sea beast with a saw crest and huge wings that races ships, then tires and sinks back. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Midwater and Eastreach. Open water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Serrame Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Serrame Saw**
+
+    * **Isekai History**  
+      * The toothed snout: saws, weapons and wall trophies; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Serrame Fins**
+
+    * **Isekai History**  
+      * Shark-fin soup's rival. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Serrame Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Like a mild shark: firm and white. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Sabala and Tobilula, slashed with its saw. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Predatory fish. Competitive (it races things). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Ten to twenty pups a year, born live. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Races ships. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The saw. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Gravity Repel: glides on its wing-fins above the water, as long as its soul energy lasts. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Nutaranha**
+
+* **Website Description**  
+  * Down in the Deep, where there's no light, something spins nets. The **Nutaranha** is a blind, eel-like slime spinner that hangs sticky webs in the dark water and waits. What gets caught gets eaten from the inside. When fishermen haul one up, the whole boat ends up covered in slime. Bring a bucket. Bring two.  
+* **Isekai History**  
+  * A blind eel of the Deep that spins nets of slime in the dark water and eats what gets stuck. It eats dead things that sink from above, too. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Nutaranha is 50 to 120 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught at night (it's always night down there). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * It bites the same all year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 3 to 10 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Hagfish, with a spider's habit of spinning nets. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Japanese nuta(unagi) (hagfish) and Portuguese aranha (spider). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: Hagfish slime; the spider; the Kraken's lair of the Norse deep; Subnautica's deep trenches (Deovandski has played both Subnautica games). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * The Deep: mid-Midwater, Otherside Strait, Newland Crossing. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Nutaranha Skin**
+
+    * **Isekai History**  
+      * 'eel skin' wallets and belts. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Nutaranha Slime**
+
+    * **Isekai History**  
+      * Dries into the strongest thread; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Nutaranha Meat**
+
+    * **Isekai History**  
+      * Gandew grills it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Chewy, like grilled eel skin. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Whatever its nets catch, and carcasses that sink from above (Gufajira falls feed hundreds). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Simple, but patient. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Tens of large eggs a year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Blind. Ties itself in knots to clean off its own slime. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The slime glands along its sides. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Web: spins slime nets that harden in water. Sense Surroundings (it feels the threads). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Samiena**
+
+* **Website Description**  
+  * Badwater is where the Hash things die. The **Samiena** is what eats them. This spotted, giggling scavenger shark cleans up corpses nothing else will touch, Hash and all, and it doesn't get sick. At night, sailors out there hear it laughing under the hull. It's not laughing at you. Probably.  
+* **Isekai History**  
+  * A spotted scavenger shark of Badwater. It eats the dead, Hash ones too, without getting sick. It clicks and giggles under the water at night, and sailors hear it through the hull. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Samiena is 150 to 350 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught at night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * It bites the same all year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 10 to 60 Pearls for one (for the parts; nobody eats it). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Shark, with a hyena's spots, bristly ridge and laugh. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Japanese same (shark) and Portuguese hiena (hyena). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: Hyenas; the eldritch, mutated fish of DREDGE (Deovandski has played it); Badwater, the Hash-poisoned sea east of Hifuna. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Badwater and Eastreach. Open water and shore. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Samiena Teeth**
+
+    * **Isekai History**  
+      * Weapons and trophies. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Samiena Skin**
+
+    * **Isekai History**  
+      * Sharkskin grips and sandpaper. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Samiena Liver Oil**
+
+    * **Isekai History**  
+      * Scientists study why it doesn't get sick. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Nobody eats it. It eats Hash. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Carcasses, Hash ones included; sick and slow fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Clever scavenger; follows ships for scraps. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * A few pups a year, born live. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Eats Hash meat without harm. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * Nose (like the Wozen's). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Super Smell (for the dead, from miles away). Iron Gut: eats Hash meat without harm. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Seijau**
+
+* **Website Description**  
+  * The colder it gets, the better the **Seijau** bites. This big, tusked, whiskery cod lives in the freezing Whiteland Sea and keeps warm under a layer of blubber. Salted and dried, it's the food that gets sailors through winter. Fresh, it's the best fish stew you'll ever eat. Watch the tusks when you land it.  
+* **Isekai History**  
+  * A big cod of the cold south with walrus tusks and whiskers. It keeps warm under blubber and bites best in winter. Salted and dried, it keeps for a year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Seijau is 60 to 180 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught day and night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: winter ×1.5, fall ×1.2, summer ×0.6. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 8 to 70 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Cod, with a walrus's tusks, whiskers and blubber. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Japanese seiuchi (walrus) and German Kabeljau (cod). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The walrus of Norse seas (the Vikings traded walrus ivory); the cod of the North Atlantic that fed the Viking world. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Whiteland Sea. Open water and the bottom. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Seijau Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Salted Seijau**
+
+    * **Isekai History**  
+      * Dried salt cod: the winter staple of sailors; travels well, Tier II. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Seijau Tusks**
+
+    * **Isekai History**  
+      * Ivory; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Seijau Liver Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Seijau Fish Meal**
+
+    * **Isekai History**  
+      * Unused parts of fish or fish not fit for human consumption are turned into fish meal. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Cod: white, flaky and mild. Salted, the best stew fish there is. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Clams dug up with its tusks, crabs, and small fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Bottom-feeder. Calm. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Millions of eggs, spawned in winter. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Bites best in the cold. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The whiskers. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Cold Ward: stays warm in freezing water (Elemental Ice resistance). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Selazara**
+
+* **Website Description**  
+  * Hunters in Fogwater have a running joke: you didn't catch a **Selazara**, you caught its coat. This big-eyed seal sheds its skin when grabbed and swims off naked, leaving you holding a perfectly good fur and looking like an idiot. Forway's tailors don't care. They'll pay for the coat either way.  
+* **Isekai History**  
+  * A big-eyed seal of the cold islets. When grabbed, it sheds its skin and slips away, and grows a new one over the next season. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Selazara is 100 to 200 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: winter ×1.3, summer ×0.8. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 30 to 120 Pearls for one (the fur is worth most of it). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Seal (an aquatic mammal), with the selkie's shed skin. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Old Norse/Scottish selkie (seal folk) and Japanese azarashi (seal). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The selkies of Norse-Scottish folklore: seals that shed their skin to walk on land. The Sanbi's own lip-and-tail decoy is a cousin of this trick. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Fogwater and the Whiteland Sea. Shore: rocks and islets. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Selazara Fur**
+
+    * **Isekai History**  
+      * Shed or taken: Forway's winter coats; Tier IV, high-quality fur. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Selazara Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Selazara Blubber and Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Dark and oily, like a fishy Wooly. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Seijau young, Sabala-like fish and squid. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Clever and playful, about a Bagarisa's level. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * One pup a year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Regrows its coat in a season. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The pelt. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Shed Skin: slips out of its skin when grabbed, leaving it behind as a decoy (like the Sanbi's lips). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Ormorea**
+
+* **Website Description**  
+  * The rocks under Forway's lighthouse are full of **Ormorea**: big, green, toothy eels that bite their own tails to roll with the current like a wheel. Kids dare each other to stick a hand in the cracks. Kids with fewer fingers dare each other less. Forway's fishermen catch them for their skin, and their bad attitude comes free.  
+* **Isekai History**  
+  * A big moray eel of the rocks. To travel, it bites its own tail and rolls with the current like a wheel. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Ormorea is 100 to 250 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught at night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.2, winter ×0.8. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 6 to 40 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Moray eel, rolling like the world serpent that bites its own tail. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Old Norse ormr (serpent; Jörmungandr's root) and Portuguese moreia (moray). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: Jörmungandr, the Norse world serpent that bites its own tail; the ouroboros of alchemy. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Midwater (the rocks under Forway's lighthouse) and Otherside Strait. Shore: rocks and reefs. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Ormorea Skin**
+
+    * **Isekai History**  
+      * Patterned leather for Forway's gothic fashion; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Ormorea Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Ormorea Teeth**
+
+    * **Isekai History**  
+      * None yet. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Eel: rich and fatty. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Sabala, Tainhamu, crabs and octopus. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Predatory eel. Territorial. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Thousands of eggs, once a year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Has a second set of jaws in its throat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The tail bite (the ring it makes). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Coil: bites its tail and rolls with the current. Locked Bite: once it bites, it can't be pried off. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Medgarupa**
+
+* **Website Description**  
+  * The **Medgarupa** is a grouper the size of a bear, with a bear's attitude and fins it uses like arms. It sits in its reef cave, opens its mouth, and the water just... goes in. Along with whatever was in the water. Divers in Otherside Strait have been sucked in up to the shoulders. They got out. Mostly.  
+* **Isekai History**  
+  * A huge grouper of the reefs that sits in a cave and vacuums prey in with its mouth. It grabs with its front fins like arms. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Medgarupa is 100 to 250 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.2, winter ×0.8. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 30 to 250 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Grouper, with a bear's bulk, small ears and arm-like fins. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Russian medved' (bear) and Portuguese garoupa (grouper). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The bear of Slavic folklore (the forest's master, like the leshy); the giant groupers of tropical reefs. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Otherside Strait and Aldemeri Reach. Shallows and open water: reefs and caves. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Medgarupa Meat**
+
+    * **Isekai History**  
+      * The best white fish of the reefs; Sanbi's nobles love it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Medgarupa Lips**
+
+    * **Isekai History**  
+      * A delicacy. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Medgarupa Skin**
+
+    * **Isekai History**  
+      * None yet. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Medgarupa Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Grouper: sweet, thick white flakes. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Anything that fits: fish, crabs, octopus, the odd Ambiru and young Dugoshi. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Predatory fish. Lazy until hungry, like a bear. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Millions of eggs; changes from female to male as it grows. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Lives in one cave for decades. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The front fins (its arms). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Pull: a current that sucks everything in front of it into its mouth. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Kasabodi**
+
+* **Website Description**  
+  * Of course the fish of Ganyrami Bay is a thief. The **Kasabodi** is a little black-and-white wrasse that steals anything shiny it can carry: rings, buttons, Pearls, lures. It hoards them in its rock nest. Ganyrami fishermen follow them home. Sometimes they find junk. Sometimes they find what someone else stole first.  
+* **Isekai History**  
+  * A little black-and-white reef fish that steals shiny things and hoards them in its nest in the rocks. Fishermen follow it to its nest. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Kasabodi is 10 to 25 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.2, winter ×0.8. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 1 to 3 Pearls for one (plus whatever its nest holds). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Wrasse, with a magpie's colors and hoarding. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Japanese kasasagi (magpie) and Portuguese bodião (wrasse). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The magpie that hoards shiny things; Ganyrami, the city of stolen goods. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Ganyrami Bay. Shore and shallows: rocks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Kasabodi Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Kasabodi Nest Finds**
+
+    * **Isekai History**  
+      * Junk and treasure. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Live Kasabodi**
+
+    * **Isekai History**  
+      * Sold to treasure hunters. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Sweet little reef fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Small crabs, snails and the parasites on bigger fish (it cleans them). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Clever for a fish. Remembers where it hid things. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Hundreds of eggs. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Hoards shiny things. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The lips. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Shine Sense: finds metal and gems, even buried in sand. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Sabala**
+
+* **Website Description**  
+  * The **Sabala** is the first fish most Sanbi kids ever land, and the first fish most Sanbi kids ever lose, because the whole school bolts the second one of them gets hooked. Oily, cheap and everywhere in the morning. If you can't catch a Sabala, maybe fishing isn't for you, and that's okay. Sanbi needs bakers too.  
+* **Isekai History**  
+  * Schools flash past the Sanbi docks every morning: the first fish most Sanbi fishers ever land. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+  * An adult Sabala is 20 to 45 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.3, winter ×0.8. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * A fisherman is paid 1 to 2 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * The bait of the Sanbi Kingdom: cut Sabala catches Sanbi, Magatum and anything else with teeth. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Mackerel. The name comes from Japanese saba and Portuguese cavala. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+* **Habitat**  
+  * The shores and sea of the Sanbi Kingdom: Sanbi, Tastyleaf, Triangle and Endlessfog. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
+
+* ## **Economic Value**
+
+  * ### **Sabala Meat**
+
+    * **Isekai History**  
+      * Cheap, eaten the same day: it spoils fast. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Salted/Smoked Sabala**
+
+    * **Isekai History**  
+      * The travel food of every Sanbi sailor. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Sabala Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Sabala Fish Meal**
+
+    * **Isekai History**  
+      * Unused parts of fish or fish not fit for human consumption are turned into fish meal. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Sabala Bait**
+
+    * **Isekai History**  
+      * Cut, sold by the bucket at every dock. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Mackerel: oily and strong. Better grilled than boiled. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Plankton and fry. Food for nearly everything bigger than it: Sanbi, Magatum, Serrame, Ormorea and the shore birds. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Schooling baitfish. One Sabala is dumb; a school is a little less dumb. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Hundreds of thousands of eggs per female per year, in spring. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * None  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The stripes on its back. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Flash School: the whole school flickers its stripes at once, so a predator loses which fish it was chasing. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Magatum**
+
+* **Website Description**  
+  * The **Magatum** hits like a runaway Egua wagon and fights like it owes you money. For about a minute. Then it's done, completely spent, and you can haul in two hundred centimeters of the best red meat in the sea. The trick is surviving that first minute. Bring friends, a strong rod and nari gels.  
+* **Isekai History**  
+  * Fast and strong, but it burns out. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+  * An adult Magatum is 60 to 200 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.5, fall ×1.2, winter ×0.4. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * A fisherman is paid 10 to 400 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * It burns out because its own skill overheats it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Tuna. The name comes from Japanese maguro and Portuguese atum. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+* **Habitat**  
+  * The ocean and the shore. It runs off Fostwater. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
+
+* ## **Economic Value**
+
+  * ### **Magatum Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Magatum Belly**
+
+    * **Isekai History**  
+      * The fatty cut; the most expensive part of any fish in Sanbi. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Magatum Jerky**
+
+    * **Isekai History**  
+      * Butcher prepared jerky. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Magatum Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Magatum Fish Meal**
+
+    * **Isekai History**  
+      * Unused parts of fish or fish not fit for human consumption are turned into fish meal. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Magatum Roe**
+
+    * **Isekai History**  
+      * A treat to some. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Tuna: rich and red. The belly melts. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Sabala, Tobilula and squid, hunted at speed. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Tuna/Shark. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Millions of eggs per female, spawned in summer. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * None  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The yellow finlets along its back and belly. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Burst: a sprint far faster than its size should allow. It burns its own soul energy as heat, so after a short run it has to stop and cool down (that's the burnout). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
 # **\--Omnivores--**
 
 # **Bagarisa**
@@ -1340,72 +2797,564 @@
   * **Skills**  
     * ?
 
-# **\--Fish Awaiting a Full Entry--**
+# **Nykuma**
 
-# **Sabala**
-
+* **Website Description**  
+  * Out on the mountain lakes at night, you might see a gray horse standing in the shallows. Don't. Touch. It. The **Nykuma** is a fish with a horse's head and a sticky mane, and anything that touches that mane gets glued on and dragged under. Blood's fishermen catch them with nets and long poles, and they never, ever ride them.  
 * **Isekai History**  
-  * Schools flash past the Sanbi docks every morning: the first fish most Sanbi fishers ever land. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
-  * An adult Sabala is 20 to 45 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
-  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
-  * Seasons, by how often it bites next to a normal day: summer ×1.3, winter ×0.8. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
-  * A fisherman is paid 1 to 2 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * A big gray fish of the cold lakes, with a horse-like head and a long mane. At night it rests in the shallows with its head up, looking like a horse standing in the water. Its mane is sticky. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Nykuma is 150 to 250 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught at night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: fall ×1.3, summer ×1.1, winter ×0.7. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 30 to 120 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Mountain folk tale: never ride a gray horse you find by a lake. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Scientific History**  
-  * Mackerel. The name comes from Japanese saba and Portuguese cavala. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+  * A seahorse grown huge (a pipefish's long head), with a horse's mane; the kelpie and the Nykur in fish form. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Old Norse/Icelandic nykur (water horse) and Japanese uma (horse). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The Nykur of Iceland and the Nøkk of Norway: a gray water horse whose rider sticks to its back and is dragged into the lake. Also the Witcher 3's Nekkers take their name from the Nøkk. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Habitat**  
-  * The shores and sea of the Sanbi Kingdom: Sanbi, Tastyleaf, Triangle and Endlessfog. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
+  * Blood Lakes and the Tolerideme Sea. Shore and shallows at night, open water by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Nykuma Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Nykuma Mane**
+
+    * **Isekai History**  
+      * The glue: boiled down into the strongest glue in the four kingdoms. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Nykuma Hide**
+
+    * **Isekai History**  
+      * Gray leather. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Nykuma Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Like a lean Egua steak that lived in a lake. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Water plants, snails, small fish, and anything that touches its mane. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * A beast's cunning: it knows to look like a horse. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * The male carries the eggs in a pouch: a few hundred young a year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * None  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The mane. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Sticky Mane: whatever touches the mane is bound to it until the Nykuma lets go. Then it dives. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Salauo**
+
+* **Website Description**  
+  * The top of Endlessboil is a lake you can boil eggs in, and something lives in it: the **Salauo**. Black and orange, hot to the touch, and it comes out of the water pre-cooked. Literally. You hook it, you pull it out, you eat it. Just don't grab it with your bare hands unless you want to be the one who's cooked.  
+* **Isekai History**  
+  * The only fish of the Boiling Lake. It lives in water that would cook anything else, and it's hot enough to burn a bare hand. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Salauo is 15 to 40 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught day and night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * It bites the same all year. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 6 to 20 Pearls for one (few go up the mountain to fish). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * A fish with a fire salamander's black-and-orange skin, living in boiling water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Portuguese salamandra (salamander) and Japanese uo (fish). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The salamander that lives in fire, from medieval bestiaries and alchemy. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Boiling Lake. All depths. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Salauo Meat**
+
+    * **Isekai History**  
+      * Comes out already cooked; a delicacy. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Salauo Skin**
+
+    * **Isekai History**  
+      * Heat-proof gloves and pot holders; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Salauo Oil**
+
+    * **Isekai History**  
+      * Burns hot; for forges and Gandew's blacksmiths. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Already cooked: like a boiled egg and smoked eel, with a hint of sulfur. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * The colored mats that grow on the lake's rocks, and whatever falls in and cooks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Simple fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Tens of eggs a year, laid in the hottest vents. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Dies of cold in water a normal fish would like. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The gills, which run hot. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Heat Bloom: boils the water around it (Elemental fire/heat). Heat Ward: doesn't burn. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Rakili**
+
+* **Website Description**  
+  * The ponds around Sundeath dry up every year, and every year the **Rakili** comes back anyway. This tough little humped fish lives off the fat in its hump, and its eggs can wait in dry mud for years until the rain comes. Sundeath kids keep them in jars, and Saynas eat them like candy.  
+* **Isekai History**  
+  * A small, tough fish of the desert ponds. It lives on the fat in its hump when food runs out, and when the pond dries up, its eggs wait in the mud for the next rain, sometimes for years. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Rakili is 8 to 20 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: spring ×1.5 (after the rains), summer ×0.6. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 1 Pearl for a handful. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Killifish, with a camel's fat hump. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Japanese rakuda (camel) and killi(fish). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The killifish whose eggs wait out the dry season in the mud; the camel. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Midridge Ponds. Shore and shallows. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Rakili Meat**
+
+    * **Isekai History**  
+      * Fried whole by the handful. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Rakili Fat**
+
+    * **Isekai History**  
+      * Rendered from the humps; a desert cooking fat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Rakili Eggs**
+
+    * **Isekai History**  
+      * Sold in dry mud cakes; add water, get fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Small, fatty and nutty, like fried whitebait. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Algae, mosquito larvae and insects. Food for the Sayna and the desert birds. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Simple fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Hundreds of eggs a year, which can wait dry in the mud for years. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Its eggs survive drought. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The hump. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Water Hoard: keeps water and soul energy in its hump to last a drought. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Tarukapa**
+
+* **Website Description**  
+  * If an Egua won't cross a river, there's probably a **Tarukapa** in it. This grabby snapping turtle drags drinking animals under, and it's strong as hell, until you make it bow. Bow to a Tarukapa and it bows back, spills the water from the dish on its head, and goes weak as a kitten. Freeish teamsters bow at every ford. Just in case.  
+* **Isekai History**  
+  * A snapping turtle with grabbing hands. It waits at fords and drags drinking animals (Eguas most of all) into the water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * It keeps water in a dish on its head. If the water spills, it loses its strength. It bows back when bowed to, and spills it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Tarukapa is 50 to 120 cm long (shell). Caught day and night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.3, winter ×0.4 (it sleeps in the mud). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 10 to 40 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Snapping turtle, with a macaque's grabbing hands and a water-filled dish on its head (the Kappa). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Portuguese tartaruga (turtle) and Japanese kappa (the river child). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The Kappa of Japanese folklore: a river creature with a water-filled dish on its head that drags horses into rivers, and loses its strength if the water spills. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Forkwaters and Freeish Bay. Shore: fords and crossings. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Tarukapa Meat**
+
+    * **Isekai History**  
+      * Turtle soup. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Tarukapa Shell**
+
+    * **Isekai History**  
+      * Shields, bowls, combs; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Tarukapa Dish**
+
+    * **Isekai History**  
+      * The head plate; a charm against drowning, Freeish folk say. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Turtle soup: rich, like a mix of Fanchaki and fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Fish, Eguas' legs, Fanchakis, carrion, and (folk say) cucumbers. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Cunning. Mimics a bow. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Twenty to forty eggs a year, buried on sandy banks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Loses its strength if the water in its head dish spills. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The head dish (the water it holds is its soul energy store). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Grip: hands that won't let go while the dish is full. Drag: pulls what it holds into deep water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Lyngame**
+
+* **Website Description**  
+  * Fogwater sailors have a rule: never cook on an island you didn't see yesterday. The **Lyngame** is a huge, slow sea turtle that floats so still its back grows seaweed, shellfish and the occasional bird's nest. Light a fire on it and it dives. Take you, your fire and your ship with it.  
+* **Isekai History**  
+  * A huge, slow sea turtle that floats still for days. Its back grows seaweed and shellfish until it looks like a little island. It dives if anything lands on it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Lyngame is 2 to 6 m long (shell). Caught day and night (the young; the big ones are left alone). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.2, winter ×0.8. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 40 to 900 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Sea turtle, with the island-whale's moss-and-shell back. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Old Norse lyngbakr (heather-back) and Japanese kame (turtle). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The Lyngbakr of the Örvar-Odds saga and the Aspidochelone of medieval bestiaries: a sea beast that looks like an island until sailors land on it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Fogwater and Aldemeri Reach. Shallows and open water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Lyngame Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Lyngame Shell**
+
+    * **Isekai History**  
+      * Whole shells as boats for the young ones' size, roofs, shields; Tier III. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Lyngame Back Shellfish**
+
+    * **Isekai History**  
+      * Sold with it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Lyngame Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Turtle: rich and gamey, between fish and beef. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Seagrass, jellyfish, and whatever shelters under it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Slow and old. Very patient. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * A hundred eggs every few years, buried on Fogwater's islet beaches. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Lives for centuries. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The shell. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Stillness: slows its soul until it feels like a rock to anything that senses soul energy (a cloak for the senses). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Tainhamu**
+
+* **Website Description**  
+  * The **Tainhamu** eats. That's it. That's the fish. It stuffs its cheek pouch until it's twice its own size, and then it keeps going, because it can shrink what it swallows to fit more. Sanbi's dock kids catch them bloated, cut them open, and sometimes find lost rings, Pearls and somebody's false teeth. Happy hunting.  
+* **Isekai History**  
+  * The greediest fish in the sea. It hangs around the docks and stuffs its pouch with anything it can fit, and it shrinks what it swallows to fit more. Lost things turn up inside. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Tainhamu is 30 to 70 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: fall ×1.3, winter ×1.1. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 2 to 5 Pearls for one (and whatever's inside). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Mullet, with a hamster's cheek pouch. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Portuguese tainha (mullet) and Japanese hamusutā (hamster). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: The Ahuna of medieval bestiaries: the greediest of all fish, a mullet that eats until its belly is bigger than itself. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Sanbi Bay and Midwater. Shore: docks and river mouths. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Tainhamu Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Tainhamu Roe**
+
+    * **Isekai History**  
+      * Dried and salted: 'Sanbi gold'. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Tainhamu Pouch Finds**
+
+    * **Isekai History**  
+      * Junk and treasure. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Tainhamu Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Mullet: rich and a little oily. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Everything: scraps, mud, algae, small fish, lost things. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Simple fish. Greedy. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Millions of eggs. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Its pouch can hold twice its size. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The cheek pouch. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * World Decrease (small): shrinks what it swallows, to fit more. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
+# **Tobilula**
+
+* **Website Description**  
+  * Out in the open sea, the waves sometimes explode into hundreds of little blue fish buzzing over the water on four clear wings. That's a school of **Tobilula** running from a Magatum. They land on deck by the dozen, and sailors fry them on the spot. Free lunch, delivered by air.  
+* **Isekai History**  
+  * A small, blue fish of the open sea with four clear wing-fins. Whole schools burst from the water and buzz over the waves to escape predators. They land on ships' decks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * An adult Tobilula is 15 to 35 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Seasons, by how often it bites next to a normal day: summer ×1.5, winter ×0.5. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * A fisherman is paid 1 to 2 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Scientific History**  
+  * Flying fish, with a dragonfly's four clear wings. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The name comes from Japanese tobiuo (flying fish) and Portuguese libélula (dragonfly). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Inspired by: Flying fish of the open ocean; the dragonfly. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Habitat**  
+  * Newland Crossing, Aldemeri Reach and Eastreach. Open water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* ## **Economic Value**
+
+  * ### **Tobilula Meat**
+
+    * **Isekai History**  
+      * Fried on deck. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Tobilula Roe**
+
+    * **Isekai History**  
+      * Crunchy, a sushi favorite in Sanbi. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Tobilula Wings**
+
+    * **Isekai History**  
+      * Clear, for lantern panes and fans. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Tobilula Bait**
+
+    * **Isekai History**  
+      * Cut up for bait. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Light and sweet, like sardine without the strong taste. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Plankton. Food for Magatum, Serrame, Ambiru, Gufajira and seabirds. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Schooling baitfish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Thousands of eggs, stuck to floating seaweed. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * Glides up to a hundred meters. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The four wing-fins. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Gravity Repel (light): glides over the water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
 
 # **Dock Sanbi**
 
+* **Website Description**  
+  * The **Dock Sanbi** (Rock Sanbi if your grandma raised you) is what happens when a Sanbi stops trying. Same big lips, same big eyes, none of the dignity. It hangs around the Dockyard eating whatever falls, and whatever gets dumped, and yes, we mean *that*. Food for the poor, and it tastes exactly like you'd expect from its diet.  
 * **Isekai History**  
   * Small enough to slip through the Dockyard's nets, and cheeky enough to steal the bait from them. It has the same big lips and eyes as the Sanbi. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
   * An adult Dock Sanbi is 25 to 45 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Caught day and night. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * It bites the same all year. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * A fisherman is paid 1 to 4 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * An offshoot of the Sanbi fish that grew smaller and lost most of its Sanbi quality: a meh fish, now basically food for the poor, because it kind of tastes like shit, partly because it literally eats a lot of human shit. (See World Lore Q&A › Sinoi the Fisherman, Q9.)  
+  * Also called Rock Sanbi: the name drifted as people said it. (See World Lore Q&A › Sinoi the Fisherman, Q9.)  
 * **Scientific History**  
   * A small Sanbi that keeps to the docks. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
 * **Habitat**  
   * The docks of Sanbi, Tastyleaf and Triangle. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
 
+* ## **Economic Value**
+
+  * ### **Dock Sanbi Meat**
+
+    * **Isekai History**  
+      * Cheap; boiled with strong herbs to hide the taste. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Dock Sanbi Fish Meal**
+
+    * **Isekai History**  
+      * Most of the catch ends up here. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Dock Sanbi Bait**
+
+    * **Isekai History**  
+      * It's the only thing it's really good for. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Muddy, sour tuna. Like a Sanbi that's been left in the harbor too long, which is what it is. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Scraps, waste and sewage from the docks, stolen bait, and the odd Sabala fry. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Cheeky bait thief. Smarter than it has any right to be about hooks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Hundreds per year: far more than a Sanbi, which is why the docks never run out. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * None  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * Hair on the head and chin, like the Sanbi, but thin and patchy. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * A weak Sense Surroundings (enough to feel a hook coming). A small version of the Sanbi's lip trick: it puffs its lips into fake bait and spits them off, so the hook takes the lips and the fish keeps the bait. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
 # **Karkoi**
 
+* **Website Description**  
+  * The **Karkoi** drifts, yawns, and gives up. It's the laziest fish in the four kingdoms, and somehow there are millions of them. Deltacross loves them because a kid with a stick can catch dinner. Forway's rich people love the colorful ones in their ponds, where they drift, yawn, and give up in style.  
 * **Isekai History**  
   * A lazy pond fish. It drifts about and gives up quickly. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
   * An adult Karkoi is 25 to 80 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Caught day and night. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Seasons, by how often it bites next to a normal day: spring ×1.3, summer ×1.2, winter ×0.6. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * A fisherman is paid 2 to 5 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * The patchy, colorful ones are kept alive in Forway's ponds as decoration, and sell for more alive than dead. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Scientific History**  
   * Carp. The name comes from German Karpfen and Japanese koi. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
 * **Habitat**  
   * Lakes and rivers. Thick around the Deltacross crossing. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
 
+* ## **Economic Value**
+
+  * ### **Karkoi Meat**
+
+    * **Isekai History**  
+      * Butcher cut meat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Karkoi Roe**
+
+    * **Isekai History**  
+      * A treat to some. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Karkoi Scales**
+
+    * **Isekai History**  
+      * The colorful ones, for buttons and trinkets. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Live Karkoi**
+
+    * **Isekai History**  
+      * Pond fish for the rich; Tier III, tamed/live fauna. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Carp: mild, a bit muddy, and full of tiny bones. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Water plants, larvae, snails and whatever sinks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Lazy. It learns where food falls and nothing else. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Hundreds of thousands of eggs per female per year, in spring floods. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * None  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The barbels (whiskers) by its mouth. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Drowse: calms the water around it, and fish nearby get as lazy as it is. (Why Karkoi ponds are so peaceful, and why a predator in one gets slow.) (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
+
 # **Bagnazu**
 
+* **Website Description**  
+  * The **Bagnazu** lives on the bottom, eats off the bottom, and has the personality of the bottom. Fishermen in Sanbi's swamps swear the mud shakes before a big one bites. The old Cruros say the really big ones cause the swamp to shake. They might be onto something.  
 * **Isekai History**  
   * A heavy bottom-feeder. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
   * An adult Bagnazu is 30 to 120 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Caught mostly at night, and by day too. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Seasons, by how often it bites next to a normal day: summer ×1.4, fall ×1.1, winter ×0.5. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * A fisherman is paid 2 to 6 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * The swamp's fishermen fish for it by the shaking of the mud. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Scientific History**  
   * Catfish. The name comes from Portuguese bagre and Japanese namazu. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
+  * Nod: Jishin-namazu, the Japanese catfish blamed for earthquakes. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Habitat**  
   * Rivers and lakes. Sanbi's swamps. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
 
-# **Magatum**
+* ## **Economic Value**
 
-* **Isekai History**  
-  * Fast and strong, but it burns out. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
-  * An adult Magatum is 60 to 200 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
-  * Caught by day. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
-  * Seasons, by how often it bites next to a normal day: summer ×1.5, fall ×1.2, winter ×0.4. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
-  * A fisherman is paid 10 to 400 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
-* **Scientific History**  
-  * Tuna. The name comes from Japanese maguro and Portuguese atum. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
-* **Habitat**  
-  * The ocean and the shore. It runs off Fostwater. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
+  * ### **Bagnazu Meat**
+
+    * **Isekai History**  
+      * The swamp's fried favorite. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Bagnazu Skin**
+
+    * **Isekai History**  
+      * Fried, like Fihi skin. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Bagnazu Oil**
+
+    * **Isekai History**  
+      * Oil rendered from the fish. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+  * ### **Bagnazu Fish Meal**
+
+    * **Isekai History**  
+      * Unused parts of fish or fish not fit for human consumption are turned into fish meal. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+* **Tastes Like**  
+  * Catfish: mild and a little sweet. Best fried. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Alimentation**  
+  * Snails, worms, dead things, small fish, and anything that sinks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Intelligence**  
+  * Patient bottom-feeder. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Stats**  
+  * **Reproduction**  
+    * Thousands of eggs per year; the male guards the nest. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Other**  
+    * None  
+* **Soul Energy Capabilities**  
+  * **Interface**  
+    * The long barbels (whiskers). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * **Skills**  
+    * Tremor: feels anything moving through the mud, and shakes the bottom to flush prey out of it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+
+# 
 
 # 
 
