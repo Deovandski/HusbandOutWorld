@@ -23,6 +23,7 @@ import mdtwin  # Markdown twins of translated pages (tools/mdtwin.py)
 import pwa  # the installable app: manifest, icons, service worker (tools/pwa.py)
 import chronology  # the Story Chronology and its tree grid component (tools/chronology.py)
 import time_keeper  # the Time Keeper pocket watch (tools/time_keeper.py)
+import families  # family ties on the Characters page and the family tree component (tools/families.py)
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1123,6 +1124,7 @@ class Builder:
         self.art = Art()
         self.pages = []
         self.glossary = []
+        self.families = None   # content/families.json, once the Characters page is built (#235)
         self.used_art = set()
         self.entry_info = {}  # (topic slug, entry title) -> {'anchor', 'img'}: lore entries other pages point at (Minari, #131)
         self.chapter_art = []  # the novel's subchapter illustrations, for What in the World Is That? (#151)
@@ -1200,6 +1202,14 @@ class Builder:
         return '\n'.join(out)
 
     # ---- lore topics
+    def family_source_link(self, key, path):
+        """(label, href) for a source a family tie cites: the novel's page for a published volume, else the file."""
+        for i, v in enumerate(CFG['volumes']):
+            if path.endswith(v['source']):
+                return f'Vol {i + 1}', f'/novel/{v["slug"]}/'
+        label = {'public': 'public text', 'lore': 'notes', 'qa': "author's ruling", 'draft3': "author's ruling"}.get(key, 'source')
+        return label, gh_link(os.path.join(ROOT, path))
+
     def build_topic(self, t):
         url = f'/lore/{t["slug"]}/'
         page = Page(url, t['title'], 'World Lore')
@@ -1299,6 +1309,12 @@ class Builder:
             leftovers.sort(key=lambda s_: alpha_key(s_['heading'] or s_['page']))
 
         body = []
+        fam = None
+        if t.get('families'):   # family ties, badge names and family trees (#235), from content/families.json
+            fam = families.Families(ROOT, os.path.join(CONTENT, t['families']), [e['title'] for e in ents],
+                                    [extract_website_description(e['body'])[0] for e in ents])
+            self.families = fam
+            page.extra_css = getattr(page, 'extra_css', []) + ['/css/family-tree.css']
         # intro
         intro_html_pub = ''.join(self.r.render(fix_typos(s['md'], s['file']), base=PUB, origin=s['file']) for s in public_intros)
         summ = SUMMARIES.get(t['slug'])
@@ -1313,6 +1329,18 @@ class Builder:
         for b in intro_bts:
             body.append(f'<div class="layer bts intro"><p class="bts-label">Behind the Scenes · notes</p>{self.md_bts_block(b["body"], b["refs"], b["origin"])}</div>')
             page.md_bts += b['body'] + '\n\n'
+        if fam:
+            body.append(f'<div class="layer public names-note" id="how-names-work">{self.r.render(fam.note_md())}</div>')
+            page.toc.append(('how-names-work', fam.words['how_names'], 'both', 'entry'))
+            page.md_public += f'## {fam.words["how_names"]}\n\n{fam.note_md()}\n\n'
+            page.md_bts += f'## {fam.words["how_names"]}\n\n{fam.note_md()}\n\n'
+            page.md_bts += f'## {fam.words["for_ai"]}\n\n' + '\n'.join(fam.for_ai()) + '\n\n'
+            page.md_public += f'## {fam.words["for_ai"]}\n\n' + '\n'.join(fam.for_ai()) + '\n\n'
+            anchor_of = lambda name: slugify(name)
+            body.append(f'<section class="layer bts family-trees" id="family-trees"><h2>{esc(fam.words["trees"])}</h2>'
+                        f'<p class="bts-label">Behind the Scenes · from content/families.json</p>'
+                        f'<p>{esc(fam.words["trees_intro"])}</p>{fam.trees_html(anchor_of)}</section>')
+            page.toc.append(('family-trees', fam.words['trees'], 'bts', 'entry'))
         hidden_count = 0
         for kind, b in flat:
             if kind == 'cat':
@@ -1365,6 +1393,8 @@ class Builder:
                 hidden_count += 1
             page.toc.append((anchor, e['title'], layer, 'entry'))
             h = [f'<section class="entry layer {layer}" id="{anchor}">', f'<h3>{esc(e["title"])}</h3>']
+            if fam and e['title'] in fam.badges:
+                h.append(fam.entry_html(e['title'], slugify, self.family_source_link))
             fig = self.figure(img_src)
             ids = {'prefix': anchor, 'used': set()}
             pub_html = bts_html = ''
@@ -1396,21 +1426,29 @@ class Builder:
                 h.append(f'<p class="play-link"><a href="/playground/#{play["id"]}">▶ Play {esc(play["title"])} on the Playground</a></p>')
             h.append('</section>')
             body.append('\n'.join(h))
+            kin_pub = fam.entry_md(e['title'], True) if fam and e['title'] in fam.badges else ''
+            kin_bts = fam.entry_md(e['title'], False) if fam and e['title'] in fam.badges else ''
             if pub_md:
-                page.md_public += f'### {e["title"]}\n\n{pub_md}\n\n'
-            page.md_bts += f'### {e["title"]}\n\n{e["body"]}\n\n'
+                page.md_public += f'### {e["title"]}\n\n{kin_pub}{pub_md}\n\n'
+            page.md_bts += f'### {e["title"]}\n\n{kin_bts}{e["body"]}\n\n'
             gl_desc = (first_sentences(prose_only(pub_md)) if pub_md   # public text, in the author's words
                        else first_sentences(bullets_as_sentences(prose_only(e.get('abridged') or rest))))   # else the abridged BTS text (#103)
             if not is_meta:
                 self.glossary.append({'term': e['title'], 'topic': t['title'], 'url': url + '#' + anchor,
                                       'public': bool(pub_md), 'desc': gl_desc,
-                                      'category': (e.get('category') or {}).get('title', '')})
+                                      'category': (e.get('category') or {}).get('title', ''),
+                                      **(fam.glossary_fields(e['title']) if fam and e['title'] in fam.badges else {})})
             page.search.append({'t': e['title'], 'u': url + '#' + anchor, 's': t['title'],
                                 'x': first_sentences(pub_md or '', 300), 'xb': first_sentences(e.get('abridged') or e['body'], 400),
                                 'b': layer == 'bts'})
             section = t['title'] if norm(e['title']) == norm(t['title']) else f'{t["title"]} · {e["title"]}'
             page.search.extend(sub_heading_search(pub_html, bts_html, url, section,
                                                   e['title'], layer == 'bts'))
+        if fam:   # schema.org: each public character, the guild as memberOf, family only where a public line states it
+            public_titles = {title for a_, title, lay, kind in page.toc if kind == 'entry' and lay == 'both'}
+            page.jsonld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': f'{t["title"]} · {CFG["title"]}',
+                           'url': CFG['base_url'] + url, 'description': fam.words['ld_page'],
+                           'hasPart': fam.jsonld(CFG['base_url'] + url, slugify, public_titles)}
         bts_now = False
         for s in leftovers:
             anchor = slugify(s['heading'] or s['page'])
@@ -2255,6 +2293,10 @@ class Builder:
         os.makedirs(os.path.join(self.out, 'data'), exist_ok=True)
         json.dump(idx, open(os.path.join(self.out, 'data', 'search.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
         json.dump(self.glossary, open(os.path.join(self.out, 'data', 'glossary.json'), 'w'), ensure_ascii=False, indent=1)
+        if self.families:   # every family tie with its layer and sources, and how names work (#235)
+            json.dump(self.families.data_json(), open(os.path.join(self.out, 'data', 'families.json'), 'w'), ensure_ascii=False, indent=1)
+            global LLMS_BEFORE
+            LLMS_BEFORE = self.families.for_ai()
         imgs = []
         for k, v in self.media.info.items():
             a = ALT.get(v['src'], {})
@@ -2692,6 +2734,8 @@ def write_lang_llms(out, lang_twins):
         made.append((code, name, len(items)))
     return made
 
+LLMS_BEFORE = []   # how names and families work, from content/families.json (#235)
+
 def write_llms(out, pages, lang_twins=None):
     pub_text, full_text, head = full_text_bundles(pages)
     open(os.path.join(out, 'llms-full.txt'), 'w', encoding='utf-8').write(pub_text)
@@ -2715,6 +2759,7 @@ def write_llms(out, pages, lang_twins=None):
              f'Copyright © {CFG["author"]}. "A Husband Out of This World" and "#HusbandOutWorld" are trademarks of {CFG["author"]}. '
              f'License: CC BY-NC-SA 4.0 (copyright only, no trademark rights). Monetized videos, streams and social media posts about the series are allowed with credit; '
              f'other commercial use needs approval (LinkedIn: https://www.linkedin.com/in/deovandski/, email: Deovandski@outlook.com). Built with AI assistance from the author\'s originals: {CFG["base_url"]}/about/ai-disclosure/', '',
+             *(['## Before you answer', '', *LLMS_BEFORE, ''] if LLMS_BEFORE else []),
              '## Full text bundles', '',
              'Many readers stop partway through a long file. If yours does, use the smaller files by section below, or each page\'s `index.md` twin.', '',
              f'- [Public layer, everything]({CFG["base_url"]}/llms-full.txt) ({size_label(sizes["pub"])}): the novel and the public lore in one file',

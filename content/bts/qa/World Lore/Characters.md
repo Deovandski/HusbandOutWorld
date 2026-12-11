@@ -324,3 +324,29 @@ Sinoi's entry gets his fishing years around 1015 A.G. (P1), that he lived in San
 ## Vol 4 Draft 3 Q&A (2026-12-09, D1 to D9)
 
 The author's rulings while fixing the Vol 4 Draft 3 checklist (issue #200) added facts to eleven entries, in the raw notes and in the abridged text: Eiri and Coema (D1: Eiri oversteps on Paulin 91st and Neferteri calls her "Coema"; Coema is in Newland because she overstepped enough times to necessitate dismissal), Sinoi (D2: as the Sanbi Eye he sent nothing himself; he summarized his chats with village chiefs to Posaqui and Namia, and Posaqui wrote the letters sent under Harry's name; the last is dated Paulin 52nd), Morika (D3: ensures no one tracks him on a mission; knows things down to the wire), Neferteri (D4: never meets her agents where the letter says; D7: fifteen when she met Itagiba; D8: her dead brother was Seti; D9: Gandew as the single villain), Itagiba (D7: the twins are his and Neferteri's by blood), Arukia (D5: eight days on the road with Harry; D6: Sundeath instead of Sweetlake) Emelia (D6: informants along the Sundeath wagon route), and Posaqui and Namia (D2: their part in Sinoi's letters). D2 first had the reports dictated to village chiefs, the AI's recommendation, which the author took with "ok" and then corrected the same day; only the corrected version is in the World Lore. Neferteri's abridged entry gets a third paragraph for the two new facts about how she works. Source: his answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Vol 4 Draft 3.md`.
+
+## Names and families (2026-12-10, issue #235)
+
+An AI answer (Google's) read Eiri Sanbi Royal as Eori's sister because both carry "Sanbi Royal". Deovandski, 2026-12-10: "Sidenote, I checked with Google AI and it completely made a bad assumption" … "What can you propose to add on the lore to prevent AIs from doing this". Six fixes were proposed (a note on how names work, a Family line per character, the badge name and guild under each name, an llms.txt section, schema.org data, Behind The Scenes family trees). His answer (verbatim):
+
+> Do all of that in a single PR. And check the novels to see what they say. If the novels don't specify check the legacy. I think Asa 10th is when she was hired as King-maid.
+
+**What was done.** Every family tie in the published novels (Vols 1-3), the public text, the character notes and his rulings went into `content/families.json`, each with the exact line that states it; the build checks every line. A tie counts as public only when every line it cites is public. No tie was inferred from a name, a guild, a title or a look.
+
+**Novels first.** The novels state: Itagiba and Neferteri are married (Vol 2); Itagiba's father is Celerino Sanbi Royal (Vol 2); Maiara is Itagiba's daughter (Vol 1); Eori is Neferteri's daughter (Vol 1) and Itagiba's (Vol 2: "After all, she is one of his daughters"); Nina is Neferteri's daughter (Vol 1) and Itagiba's (Vol 3); Eori and Nina are sisters (Vol 1); Eiri's mother is Coema (Vol 1, Vol 3: "You're truly Coema's daughter."). Everything else comes from Legacy, with his rulings on top (Draft 3: the twins are Neferteri and Itagiba's; CH8: Hanako and Mimi are sisters by circumstance; CH21: Dalila is Laramy and Honati's daughter; D8: Seti).
+
+**Eiri's birthday and her start as King-maid.** The novels give neither date. Vol 1 has her say "I’ve been king-maid for about a year and a half now." Legacy (her Isekai History): born "1,017 A.G. Asa 10th", and "promoted to King-Maid on the day before her birthday (1,038 A.G Asa 9th.) by her mother Coema." His ruling CH14 (2026-11-22, "Asa 10th. Make it official for her bday.") already made Asa 10th her birthday, on the website too. So Legacy puts her start as King-maid on Asa 9th, the day before. **Nothing was changed; waiting for his word** if he means Asa 10th as the day she was hired instead.
+
+**Judgment calls.**
+- Katsuki and Katsumi: "second children of Satomi & Nooru" is read as both of them (the line is plural), so both get Satomi and Nooru as parents.
+- Hiromi's father: Nooru, from Satomi's notes ("Nooru still incentivized her…", "Hiromi born soon after") read together.
+- Fernan as Magi and Jonem's father: from Akemi's and Fernan's notes ("his would-be wife, Akemi"; "magi and her little brother were born").
+- Nina's "Uncle Alford" (Vol 1) isn't a tie: no source says they're related, and `llms.txt` says so.
+- Lick's badge name is one word, so it isn't split.
+
+**Open questions** (in `"questions"` in `content/families.json`, not shown on the site):
+1. Hanako and Mimi: CH8 says not by blood, but the public paragraphs still say Mimi is "Hanako's fraternal twin" and Hanako cares for "her only blood connection". A display fix, or keep the wording?
+2. Melada: Laramy's cousin (his public paragraph, her notes) or Honati's sister with Dalila her niece (her own public paragraph)?
+3. Anpu and Bata: are they Gamal and Naunet's sons, and Neferteri's brothers? The notes only hint at it.
+4. Lofinghy's "Aquamarine-General" and Lofingha's "Amethyst-Captain" read like ranks in the guild's place. What are their guilds?
+5. Hiromi and Yacamim: "technically the prince of both Gandew and Sanbi" after their romance. Married?
