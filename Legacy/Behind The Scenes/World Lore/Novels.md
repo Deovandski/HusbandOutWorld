@@ -112,6 +112,7 @@
   * A legend tells that a young fisherman once claimed that they talked with a massive Sanbi Fish that told him, “Humans taste good”. He was about to soil himself as the fish kept getting closer to him. The fish then smiled and mentioned, “You look too young. Old humans taste the best\! Hmmm… chewy skin\! Give us chewy old people, and we give you our dumb young ones—yes\!”  The young fishermen faintly said, “Yes.” The massive Sanbi fish then disappeared into the depths.  
     * This fisherman told what happened, and some fishermen did just that, and it worked. The story spread like wildfire, but it seems only people related to that fisherman can fish Sanbi Fish with ease.   
     * That family is now the biggest family in Sanbi.
+    * The True Sanbi King despises the Dock Sanbi: a worthless fish, an off-branch from his genetics (See Fauna \> Dock Sanbi). (See World Lore Q&A › Sinoi the Fisherman, Q17.)
 
 # 
 

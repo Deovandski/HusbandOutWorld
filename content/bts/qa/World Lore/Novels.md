@@ -78,3 +78,8 @@ See NV1 to NV3.
 
 - Gabiro's book: the long passage from Vol 2 is summarized instead of quoted (it's already in the novel).
 - "Freeish Pauling" read as "Freeish Paulin" (the spelling everywhere else); "a cliff with failures" read as "a cliff with faults".
+
+## The True Sanbi King and the Dock Sanbi (issue #244, 2026-12-13)
+
+- **Filled gap:** "The True Sanbi King despises the Dock Sanbi: a worthless fish, an off-branch from his genetics." Source: Deovandski's answer on Sinoi the Fisherman's issue #690, kept word for word in World Lore Q&A › Sinoi the Fisherman, Q17: "Only Sanbi. True King despises Dock Sanbi because it's a worthless fish, off-branch from his genetics."
+- The same line is in the raw Novels.md and in Fauna.md › Dock Sanbi, each pointing to the other.
