@@ -3201,6 +3201,7 @@
   * A fisherman is paid 1 to 4 Pearls for one. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * An offshoot of the Sanbi fish that grew smaller and lost most of its Sanbi quality: a meh fish, now basically food for the poor, because it kind of tastes like shit, partly because it literally eats a lot of human shit. (See World Lore Q&A › Sinoi the Fisherman, Q9.)  
   * Also called Rock Sanbi: the name drifted as people said it. (See World Lore Q&A › Sinoi the Fisherman, Q9.)  
+  * The True Sanbi King despises it: a worthless fish, an off-branch from his genetics (See Novels \> The True Sanbi King). (See World Lore Q&A › Sinoi the Fisherman, Q17.)  
 * **Scientific History**  
   * A small Sanbi that keeps to the docks. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
 * **Habitat**  

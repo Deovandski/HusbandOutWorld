@@ -49,6 +49,9 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | Q12 | Sinoi's Fish sense and his Wozefaries blood | Applied |
 | Q13 | Ptaina and the 30 new fish | Answered: Ptaina already exists |
 | Q14 | The game's rule for new fish | Answered; the game's issue #268 |
+| Q15 | How fast Winga mail travels | Applied |
+| Q16 | Hash flora and Hash creatures that end up in the water | Applied |
+| Q17 | The True Sanbi King and the Dock Sanbi | Applied |
 | D1 to D9 | Discrepancies between the game and the World Lore | Answered; see the table |
 
 ---
@@ -1056,6 +1059,20 @@ The World Lore says any flora can get the Hash mutation and that Hash flora is u
 - Hash flora by the water is unfit to eat like all Hash flora, so only scientists buy it, as curios.
 - A piece of a drowned Hash creature counts as proof for an embassy's bounty on Hash creatures, like any other piece.
 - Applied: `Beasts.md` › Hash {X}, one new line under Isekai History and one under Extermination.
+
+---
+
+## Q17. The True Sanbi King and the Dock Sanbi
+
+Sinoi the Fisherman's True Sanbi King encounter (the game's issue #690) gives Sinoi a "True King's blessing" that raises his Sanbi's quality. The game asked whether the blessing also covers the Dock Sanbi and the Hash Sanbi, or only the Sanbi. The World Lore said nothing about how the True Sanbi King sees the Dock Sanbi (Fauna › Dock Sanbi: an offshoot of the Sanbi that grew smaller and lost most of its Sanbi quality, Q9).
+
+**Deovandski's answer** (2026-12-13, word for word, his comment on the game's issue #690)
+> 2)  Only Sanbi. True King despises Dock Sanbi because it's a worthless fish, off-branch from his genetics. Have a ticket on the Official lore to sync that up.
+
+**Answer**
+- The True Sanbi King despises the Dock Sanbi: a worthless fish, an off-branch from his genetics.
+- The blessing itself is the game's, not the lore's: it raises the quality of the Sanbi only, never the Dock Sanbi.
+- Applied (HusbandOutWorld issue #244): `Fauna.md` › Dock Sanbi › Isekai History and `Novels.md` › The True Sanbi King › Isekai History, one new line each, pointing to each other.
 
 ---
 
