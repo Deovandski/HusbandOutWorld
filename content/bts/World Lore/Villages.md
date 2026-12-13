@@ -17,7 +17,7 @@ A small village where the Ganyrami water meets the ocean. It has a lighthouse. I
 
 # Cocona Island
 
-A small village where the Ganyrami water meets the ocean. It has a lighthouse. It looks almost eerily identical to Cliffbay: people who visit one are often honestly confused by how much it looks like the other.
+A small village where the Ganyrami water meets the ocean. It has a lighthouse. It looks almost eerily identical to Cliffbay: people who visit one are often honestly confused by how much it looks like the other. Cocona Inn is the village's inn, a place to sleep at amethyst level (average lodging).
 
 ![][image3]
 
@@ -58,6 +58,10 @@ A small village on Ganyrami Bay. It has a lighthouse.
 A village not too far from Forway City, where Harry and Dalila got on a wagon. It's called Jack Wood because its early residents were famous for robbing travelers by blocking the road with trees (hijack, jack). Blocked Road Inn, on the road between Forway and Deltacross, leans into the area's thieving past. The family that runs it has notorious thieving roots; now it's all gone, and they became great hotel managers.
 
 ![][image7]
+
+# Midridge
+
+A village north-west of Freeish. Nothing special about it, other than being a good place for fishing enthusiasts.
 
 # Minala
 

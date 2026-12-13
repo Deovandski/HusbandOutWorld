@@ -45,6 +45,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M16 | The lanes off the map list every circle | Applied |
 | M17 | Places to sleep, and no Fuhrair Embassy | Applied |
 | M18 | The Dead Wozen to the east, and the missing Sanbi places | Applied; the X/Y are a first pass |
+| M19 | Midridge, a village north-west of Freeish | Applied |
 
 ---
 
@@ -541,3 +542,21 @@ GitHub issue #218. The World Lore numbers Sanbi's places on the author's trackin
 - First-pass X/Y, placed by the AI from the lore's words, for him to confirm or move with the X/Y picker: Half-Cruros (2462, 980), east of the fountain; Shaved Bagarisa (2437, 973), north of Sanbi Castle; Old Wharf (2466, 962), on the waterfront east of the dockyard and the river mouth; Ungandy's factory (2472, 967), not far from Old Wharf; Fish Gut Triage (2400, 970), the western outskirts, beside Fish Gut Hostel.
 - His two "TODO SYNC TO METADATA MAP" notes are left out of the website's text by a display-only fix (`content/fixes.json`); Kingdoms.md keeps them as written.
 - The Freeish and Gandew city-map views have their own ticket: GitHub issue #222.
+
+---
+
+## M19. Midridge, a village north-west of Freeish
+
+GitHub issue #240. On 2026-12-12 Deovandski added a village, with its point picked on the map.
+
+**His words** (2026-12-12, word for word)
+> New issue. I need you to create a village called Midridge.
+>
+> {"id": "", "name": "", "kind": "village", "x": 952, "y": 1239}
+>
+> It exists north west of Freeish, nothing special about it other being a good place for fishing enthusiasts!
+
+**Applied**
+- `content/world-map.json` › places: Midridge, a village, at his X/Y (952, 1239), with the id `midridge`. On the map it sits at the edge of the forest north-west of Freeish, near the small lakes to its west.
+- `Villages.md` › Freeish Region: a new entry, Midridge: "A village north-west of Freeish. Nothing special about it, other than being a good place for fishing enthusiasts." Like the other villages there, it has no Website Description, so the map's dialog says its entry is in Behind The Scenes.
+- In the same PR, at his word, Cocona Island got its inn, Cocona Inn (amethyst level), with a point on the map: see [Places to Sleep](Places%20to%20Sleep.md) › Q64.

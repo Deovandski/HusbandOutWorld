@@ -45,6 +45,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Pl
 | Q56 to Q59 | Gandew: Sandal Rack Hostel, Two-Handed Bowl Inn, Both Tusks Hotel, The Mountain Greeting | Applied |
 | Q60 to Q62 | Sundeath: Pathway Hostel, Fost Eye Inn, Drenched in Perfume Hotel | Applied |
 | Q63 | Endlessboil: Cloud Maker Camp | Applied |
+| Q64 | Cocona Island: Cocona Inn | Applied |
 | Q32 | Fuhrair: Tunnel Warmth Inn | Removed by him |
 | D1 | Fuhrair: no embassy, 2,500 people | Applied |
 | D2 | ForrDay is the 5th day of the week | Applied |
@@ -1257,6 +1258,19 @@ The positions are in the map's 4000 x 2000 pixels (`content/world-map.json`). A 
 - *Land.md › Endlessboil › Points Of Interests:* new entry, **Cloud Maker Camp**.
   - "A place to sleep at pearl level (a hostel or cheap hotel)."
   - "At the base of the mountain. Only locals, adventurers and the rare traveler camp there."
+
+---
+
+## Q64. Cocona Inn (Cocona Island, amethyst)
+
+GitHub issue #240. On 2026-12-12, while the AI was adding Midridge to the map, Deovandski added an inn to Cocona Island.
+
+**Deovandski's words** (2026-12-12, word for word)
+> Cocona Island that has a Cocona Inn, amethyst level. Add that on the same PR
+
+**Applied**
+- *Villages.md › Cocona Island:* "Cocona Inn is the village's inn: a place to sleep at amethyst level (average lodging)."
+- *The World Map:* Cocona Inn at (1280, 1892), on the island's wooded east side, across from the lighthouse. The X/Y are the AI's placing against the map art: his to confirm or move with the X/Y picker.
 
 ---
 
