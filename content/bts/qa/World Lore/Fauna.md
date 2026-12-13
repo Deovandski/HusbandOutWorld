@@ -114,3 +114,7 @@ The same day the author settled what the price analysis turned up: Sabala 1 to 2
 ## Sinoi the Fisherman Q&A (2026-12-10, P13, issue #233)
 
 Thirty new fish, full entries for Sabala, Dock Sanbi, Karkoi, Bagnazu and Magatum, and a Food Chains section. The author approved them all as written. They are not abridged: the website shows their raw text, which is already written as finished entries. Each has a Website Description, his approved website text, so it shows in Public like the other Fauna entries; the rest is Behind The Scenes. Food Chains is a note about the doc, like Documentation Notation, so it stays first and Behind The Scenes. The holding category "Fish Awaiting a Full Entry" is gone. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P13).
+
+## Sinoi the Fisherman Q&A (2026-12-12, Q15)
+
+The author set how fast Winga mail travels (saved word for word in the Q&A file, Q15): half the days a traveller takes on the road, about two road circles a day, and at least a day for a letter. The abridged Winga paragraph gets the same sentence.

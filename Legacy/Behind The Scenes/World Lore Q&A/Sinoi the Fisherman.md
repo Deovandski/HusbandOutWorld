@@ -963,6 +963,25 @@ The game's CLAUDE.md says: "New fish get flavour tied to canon places, not new c
 
 ---
 
+## Q15. How fast does Winga mail travel?
+
+The game sends every letter by Winga: a plea to a loan shark, a bank's Forway crosscheck, Forway's notices. A letter from Forway to Sanbi's loan shark took a day, whatever the distance. How long should a Winga take to fly between two places?
+
+**Deovandski's answers** (2026-12-12, word for word, in the chat for the game's issue #680)
+> Also Winga mail to/from Loan sharks is not accounting time properly. It said a winga in Forway to Sanbi's loan shark would take about a day... But it needs to account the travel time it takes for Wingas to get to and from Sanbi. See world lore and embassy on that and propose an official timing. My initial math in my head is that it would take half as many circles/days for a winga to travel the distance
+
+> Formalize everything communication wise to take into account Winga mail. Except Forway is always back to Forway for "crosscheck". For pleas, it is fine if they are slow if the user is too far away. It's part of the world map being being. It grounds realism.
+
+Asked whether the Winga's speed goes into this Q&A as his ruling: "Yes" (2026-12-12).
+
+**Answer**
+- A Winga flies a road in half the days a traveller walks it: two road circles a day, and never less than a day for a letter.
+- A crosscheck with Forway (Embassies & Guilds: Forway's specialized Wingas fly samples) always goes to Forway and back, from wherever it starts.
+- A letter sent from far away is slow, on purpose: it grounds the world map in realism.
+- Applied: `Fauna.md` › Winga/Pink Winga › Isekai History, one new line.
+
+---
+
 ## D1 to D9. Discrepancies between the game and the World Lore
 
 | # | The game | The World Lore | Question |
