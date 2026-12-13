@@ -37,6 +37,7 @@
 * **Isekai History**  
   * Small village off the Gynorami water that meets the ocean.  
   * Hosts a Lighthouse
+  * Cocona Inn is the village's inn: a place to sleep at amethyst level (average lodging). (See World Lore Q&A › Places to Sleep, Q64.)
 
 * ## **Food/Drink**
 
@@ -132,6 +133,19 @@
     * None  
 * **Visual Reference**  
 * ![][image7]
+
+# 
+
+# **Midridge**
+
+* **Isekai History**  
+  * A village north-west of Freeish. Nothing special about it, other than being a good place for fishing enthusiasts. (See World Lore Q&A › World Map, M19.)
+
+* ## **Food/Drink**
+
+  * ### None
+
+    * None  
 
 # 
 

@@ -66,3 +66,8 @@ River Court is a new entry under the Sanbi Region, between Rich Island and Sanbi
 ## Places to sleep (2026-12-10, issue #176)
 
 Banhia, Fostwater, Jack Wood, Long Bridge, Northpoint and Togame each get one sentence about the road inn beside them (Banhia Traveler's Inn, Glowing Harbor Inn, Blocked Road Inn, Long Bridge Rest, North Light Inn, To Bed Inn). His answers are saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Places to Sleep.md` (Q33 to Q36, Q39, Q40), and the same lines are in the raw notes. The other three road inns sit by no village and are under Flatland and Deltacross in City.md.
+
+## Midridge and Cocona Inn (2026-12-12, issue #240)
+
+- Midridge: a new village in the Freeish Region, in the author's words (World Lore Q&A › World Map, M19). The abridged entry says the same.
+- Cocona Island: the author added Cocona Inn, amethyst level (World Lore Q&A › Places to Sleep, Q64). The abridged entry gets the same sentence.
