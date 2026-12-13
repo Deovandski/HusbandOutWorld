@@ -599,7 +599,10 @@
   {"id": 262, "x": 2318, "y": 1941, "look": "grey"},
   {"id": 263, "x": 2673, "y": 1042, "look": "grey", "art": "hidden under the lighthouse south-east of Sanbi"},
   {"id": 264, "x": 1220, "y": 1628, "look": "grey", "art": "hidden under the lighthouse south of Freeish"},
-  {"id": 265, "x": 4012, "y": 1098, "look": "grey", "art": "cut off by the east edge of the map"}
+  {"id": 265, "x": 4012, "y": 1098, "look": "grey", "art": "cut off by the east edge of the map"},
+  {"id": 266, "x": 992, "y": 1206, "look": "white", "art": "added 2026-12-13 for the road to Midridge; not on the map's art yet"},
+  {"id": 267, "x": 1205, "y": 1884, "look": "grey", "art": "added 2026-12-13 for the sea lane to Cocona Island, between the sea and the tower; not on the map's art yet"},
+  {"id": 268, "x": 2618, "y": 1492, "look": "white", "art": "added 2026-12-13 for the road to Sandwich, off circle 221; not on the map's art yet"}
  ],
  "routes": [
   {"from": "forway", "to": "sanbi", "circles": 6, "look": "blue", "table": "Forway Plains & Roads", "ids": [112, 113, 114, 115, 124, 125]},
@@ -636,7 +639,11 @@
   {"from": "sanbi", "to": "tastyleaf", "circles": 26, "look": "green, grey, white, then grey up the east coast", "table": "Sea & Islands", "ids": [116, 107, 108, 117, 130, 263, 145, 146, 140, 136, 131, 126, 118, 109, 105, 100, 95, 84, 80, 76, 67, 62, 45, 39, 30, 17]},
   {"from": "triangle", "to": "endlessfog", "circles": 15, "look": "white, then grey", "table": "Sea & Islands", "ids": [234, 228, 211, 205, 193, 188, 180, 171, 165, 158, 159, 166, 173, 181, 190]},
   {"from": "tastyleaf", "to": "endlessfog", "circles": 21, "look": "grey, down the east coast", "table": "Sea & Islands", "ids": [17, 30, 39, 45, 62, 67, 76, 80, 84, 95, 100, 105, 109, 119, 132, 137, 147, 160, 167, 181, 190]},
-  {"from": "endlessfog", "to": "endlessboil", "circles": 2, "look": "grey", "table": "Sea & Islands", "ids": [206, 213]}
+  {"from": "endlessfog", "to": "endlessboil", "circles": 2, "look": "grey", "table": "Sea & Islands", "ids": [206, 213]},
+  {"from": "midridge", "to": "freeish", "circles": 5, "look": "white", "table": "Village roads (2026-12-13)", "ids": [266, 155, 169, 176, 184]},
+  {"from": "cocona-island", "to": "freeish", "circles": 8, "look": "grey", "table": "Village roads (2026-12-13)", "ids": [267, 259, 257, 249, 242, 239, 264, 224]},
+  {"from": "sandwich", "to": "endlessfog", "circles": 11, "look": "grey", "table": "Village roads (2026-12-13)", "ids": [268, 221, 212, 200, 194, 189, 172, 166, 173, 181, 190]},
+  {"from": "sandwich", "to": "sanbi", "circles": 17, "look": "grey", "table": "Village roads (2026-12-13)", "ids": [268, 221, 212, 200, 194, 189, 172, 166, 159, 158, 145, 263, 130, 117, 108, 107, 116]}
  ],
  "lanes": [
   {"from": "tastyleaf", "heading": "east, toward Newland", "circles": 7, "ids": [17, 18, 23, 31, 32, 33, 40]},
@@ -734,6 +741,7 @@
   "2026-12-09, Deovandski (World Lore Q&A › Vol 4 Draft 3, D11): River Court is a new village east of Sanbi, at x 2519, y 1042 (his coordinates). It has no banner on the art.",
   "2026-12-10, Deovandski (World Lore Q&A › Places to Sleep): the places to sleep of issue #176 are named, with him as their creator. The ones inside a town are landmarks of that town; the nine road inns are points of interest beside their road circle. Broken Knuckle (Forway) and Falling Rock Tavern (Old Fuhrair), already in the World Lore, are on the map too.",
   "2026-12-10, Deovandski (World Lore Q&A › Places to Sleep, D1): there is no Fuhrair Embassy. The landmark the GIMP file had at 1494, 184 is removed. Fuhrair keeps its population of 2,500: basically abandoned, but people do live there.",
-  "2026-12-10, Deovandski (World Lore Q&A › World Map, M18, issue #218): The Dead Wozen (#5) is to the east, on the 5 of the tracking map (\"It appears on Vol 2\"); the 6 by the fountain is Miirin's cookery, and the Half-Cruros guild gets a spot of its own; Old Wharf is #8 and Ungandy's factory #9. Fish Gut Triage, Shaved Bagarisa, Old Wharf, Ungandy's factory and Miirin's cookery are on the map."
+  "2026-12-10, Deovandski (World Lore Q&A › World Map, M18, issue #218): The Dead Wozen (#5) is to the east, on the 5 of the tracking map (\"It appears on Vol 2\"); the 6 by the fountain is Miirin's cookery, and the Half-Cruros guild gets a spot of its own; Old Wharf is #8 and Ungandy's factory #9. Fish Gut Triage, Shaved Bagarisa, Old Wharf, Ungandy's factory and Miirin's cookery are on the map.",
+  "2026-12-13, Deovandski (Sinoi the Fisherman's issue #711, after the village road circles were drawn for him): the three villages get roads of their own, counted in circles like the rest (the village itself is not counted). Three circles are added for them: 266, on the Old Fuhrair road's side, fills the gap to Midridge; 267 comes out of 259 and lands between the sea and Cocona Island's tower; 268 fills the gap from 221 to Sandwich. Midridge is 5 circles from Freeish, Cocona Island 8 by sea from Freeish, and Sandwich 11 from Endlessfog or 17 from Sanbi. They are not in the West March route table yet, so 'routes' marks them 'Village roads (2026-12-13)'."
  ]
 }
