@@ -59,6 +59,10 @@
   "en": "IBM Research, <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a>",
   "t": "IBM Research, <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a>"
  },
+ "3b5d2415dcbb": {
+  "en": "Written by the AI at his direct instruction. Each Vol 4 entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The Sinoi the Fisherman entries do the same with what the game says and his decision or answer. The World Map entries pair each question the AI asked (mostly as options to pick from) with his answer word for word. The Vol 4 Draft 3 entries do the same with the questions the AI asked while fixing that draft's checklist. The Places to Sleep entries (issue #176) are different in one way: <strong>the AI proposed each place's name</strong>, inferred from what his World Lore already says, and he approved them and asked for the credit to be his (\"since you just did inference on names on all the stuff I wrote\"); each backstory is his answer to one question, and the World Lore lines are those answers with the grammar polished. Where they sit on the map was placed by the AI and is his to confirm. <strong>The 30 new fish and the five game fish's full entries (P13, issue #233)</strong>: the ideas originate from Deovandski, from him, his life, the Vraki world, and different world lores mixed in the blender. Claude helped with the naming and the interfaces, based on the rules of the world and the rest of the sandbox Deovandski created, and with the economy balancing and revising, and proposed the food chains to help solidify and further ground the world of Vraki. He approved every entry as written, with nothing to correct. The prototype renders the AI drew for his review are not in this repo. <strong>Crafted from Junk (P14, issue #237)</strong>: the crafting and its rules are Deovandski's; Claude proposed the recipes from the lore's own Usage lines, the Rakuja Gel, the wording and the prices, and he approved them as written. <strong>Cleaning the catch, forage, more crafted items and junk, and the Nari Gel shops (P15, issue #248)</strong>: the same split; he approved the proposal (\"I agree with all of it.\"). The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
+  "t": "Ditulis oleh AI atas arahan langsungnya. Setiap entri Jilid 4 menggandingkan satu dua baris draf dengan komennya (kata demi kata) dan jawapannya, mencatat apa yang sudah dikatakan lore dunia, mencadangkan tambahan, dan merekodkan kelulusannya. Entri Sinoi the Fisherman melakukan perkara yang sama dengan apa yang dikatakan permainan dan keputusan atau jawapannya. Entri Peta Dunia menggandingkan setiap soalan yang ditanya AI (kebanyakannya sebagai pilihan) dengan jawapannya kata demi kata. Entri Draf 3 Jilid 4 melakukan perkara yang sama dengan soalan yang ditanya AI semasa membetulkan senarai semak draf itu. Entri Tempat Tidur (issue #176) berbeza dalam satu perkara: <strong>AI mencadangkan nama setiap tempat</strong>, disimpulkan daripada apa yang sudah dikatakan lore dunianya, dan dia meluluskannya serta meminta kreditnya menjadi miliknya (\"kerana kau cuma buat inferens nama daripada semua yang aku tulis\"); setiap latar belakang ialah jawapannya kepada satu soalan, dan baris lore dunia ialah jawapan itu dengan tatabahasa yang digilap. Kedudukannya di peta diletakkan oleh AI dan perlu disahkan olehnya. <strong>30 ikan baharu dan entri penuh lima ikan permainan (P13, issue #233)</strong>: idea berasal daripada Deovandski, daripada dirinya, hidupnya, dunia Vraki, dan lore pelbagai dunia yang dikisar bersama dalam pengisar. Claude membantu dengan penamaan dan antara muka, berdasarkan peraturan dunia dan seluruh kotak pasir yang dicipta Deovandski, serta dengan pengimbangan dan penyemakan ekonomi, dan mencadangkan rantai makanan untuk membantu mengukuhkan lagi dunia Vraki. Dia meluluskan setiap entri seperti yang ditulis, tanpa apa-apa untuk dibetulkan. Lakaran prototaip yang dilukis AI untuk semakannya tiada dalam repositori ini. <strong>Dibuat daripada Barang Buangan (P14, issue #237)</strong>: pembuatan dan peraturannya milik Deovandski; Claude mencadangkan resipi daripada baris Kegunaan lore itu sendiri, Gel Rakuja, kata-kata dan harga, dan dia meluluskannya seperti yang ditulis. <strong>Membersihkan tangkapan, mencari hasil, lebih banyak barang buatan dan barang buangan, dan kedai gel nari (P15, issue #248)</strong>: pembahagian yang sama; dia meluluskan cadangan itu (\"Aku setuju dengan semuanya.\"). Baris lore dunia yang ditambah dengan cara ini disenaraikan dalam bahagian \"Applied\" setiap entri, bukan di sini."
+ },
  "3f1e6d00f7b5": {
   "en": "AI Disclosure · #HusbandOutWorld",
   "t": "Pendedahan AI · #HusbandOutWorld"
@@ -83,17 +87,33 @@
   "en": "content/alt-text.json",
   "t": "content/alt-text.json"
  },
+ "43de76ff3543": {
+  "en": "<strong>Coded by the AI; nothing on it is written by the AI except the interface words.</strong> At every build it collects the dates already written in his files: the Story Chronology's subs, the characters' birthdays, every other date in the World Lore, dates said inside the novels, and lines that name a year. Each one is shown as his own line (or the sentence around it), with a link to where it is written. The months, weekdays and Earth dates come from his calendar workbook; the weekday of a date is counted, not written. A date with no year in the notes is shown in the story's year and says so.",
+  "t": "<strong>Dikodkan oleh AI; tiada apa-apa padanya ditulis oleh AI kecuali perkataan antara muka.</strong> Pada setiap binaan ia mengumpul tarikh yang sudah ditulis dalam fail-failnya: sub Kronologi Cerita, hari jadi watak, setiap tarikh lain dalam lore dunia, tarikh yang disebut dalam novel, dan baris yang menyebut tahun. Setiap satu ditunjukkan sebagai barisnya sendiri (atau ayat di sekelilingnya), dengan pautan ke tempat ia ditulis. Bulan, hari dalam minggu dan tarikh Bumi datang daripada buku kerja kalendarnya; hari dalam minggu bagi sesuatu tarikh dikira, bukan ditulis. Tarikh tanpa tahun dalam nota ditunjukkan pada tahun cerita dan dinyatakan begitu."
+ },
  "480d6113fe94": {
   "en": "<strong>Written by the AI:</strong> the app manifest, the icon generator (resizes and crops copies; the originals are only read), the service worker that keeps opened pages readable offline, and its offline notice.",
   "t": "<strong>Ditulis oleh AI:</strong> manifes aplikasi, penjana ikon (mengubah saiz dan memangkas salinan; fail asal hanya dibaca), service worker yang memastikan halaman yang dibuka kekal boleh dibaca di luar talian, dan notis luar taliannya."
+ },
+ "484bf26aaab7": {
+  "en": "<a href=\"content/world-map.json\">content/world-map.json</a> and the <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">Interactive World Map</a> page",
+  "t": "<a href=\"content/world-map.json\">content/world-map.json</a> dan halaman <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">Peta Dunia Interaktif</a>"
  },
  "4d3adbe367b3": {
   "en": "Written by the AI.",
   "t": "Ditulis oleh AI."
  },
+ "4d98198347e2": {
+  "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Which World Lore entry each point links to is looked up by name at build time. The page, the layer map component and <code>tools/world_map.py</code> are AI-written; the copy of the map published for other sites (<code>/data/world-map.html</code>, #196) is the same markup, written by the same build. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
+  "t": "<strong>Dibaca oleh AI, bukan ditulis olehnya.</strong> Nama, kedudukan dan nombor disalin daripada lapisan failnya seperti yang ditulisnya (termasuk salah taip, disenaraikan di bawah <code>questions</code>). Bulatan jalan ditemui pada gambarnya melalui warna dan dipadankan dengan jadual laluan oleh skrip. Skrip terlepas tiga bulatan (dua di bawah rumah api, satu terpotong oleh tepi peta), ditemui pada 2026-12-09 (issue #192); dengannya, 33 daripada 35 jalan sepadan dengan bilangan dalam jadual sebagai rantaian bulatan yang kemas. Dua lagi diputuskannya daripada gambar bernombor: Sanbi ke Tastyleaf ialah 26, dan Sundeath ke Sweetlake ialah 7 kerana pekan itu sendiri tidak dikira (7 itu bacaan AI terhadap jawapannya, perlu disahkan olehnya). Dua versi terdahulu baris ini salah: satu mengatakan kesemua 35 sepadan (skrip telah membengkokkan enam rantaian untuk mencapai nombor jadual), dan satu lagi memberi Sanbi ke Tastyleaf 25, Sanbi ke Endlessfog 12 dan Sanbi ke Triangle 18, yang diputuskannya daripada gambar yang masing-masing kekurangan satu bulatan tersembunyi. Wilayah ekonomi ialah garis luar yang dilukisnya dengan tangan, ditukar menjadi bentuk. Entri lore dunia yang dipautkan oleh setiap titik dicari mengikut nama semasa binaan. Halaman, komponen peta lapisan dan <code>tools/world_map.py</code> ditulis oleh AI; salinan peta yang diterbitkan untuk laman lain (<code>/data/world-map.html</code>, #196) ialah penanda yang sama, ditulis oleh binaan yang sama. Cara ia dibaca: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>."
+ },
  "4de224197151": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/blob/main/AI-DISCLOSURE.md\" rel=\"noopener\">Vraki West March Campaign's</a> disclosure.",
   "t": "Pendedahan <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/blob/main/AI-DISCLOSURE.md\" rel=\"noopener\">Vraki West March Campaign</a>."
+ },
+ "4ffdfa326f32": {
+  "en": "The world map (human, by the series' artists), the World Lore, and Deovandski's direction (issue #171).",
+  "t": "Peta dunia (manusia, oleh artis siri ini), lore dunia, dan arahan Deovandski (issue #171)."
  },
  "51377d5bbc17": {
   "en": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"site\">site/</a> (CSS and JavaScript)",
@@ -111,13 +131,25 @@
   "en": "Novel pages",
   "t": "Halaman novel"
  },
+ "5a3e1cece8b2": {
+  "en": "<a href=\"content/water-regions.json\">content/water-regions.json</a>, the Water regions layer of the World Map",
+  "t": "<a href=\"content/water-regions.json\">content/water-regions.json</a>, lapisan wilayah air Peta Dunia"
+ },
  "5ee612f77602": {
   "en": "Matched each blog section to its entry in the docs by name. Where an entry had no blog text, used the \"Website Description\" the author wrote inside the doc. Entries with neither stay in Behind The Scenes only.",
   "t": "Memadankan setiap bahagian blog dengan entrinya dalam dokumen mengikut nama. Apabila sesuatu entri tiada teks blog, menggunakan \"Website Description\" yang ditulis pengarang di dalam dokumen. Entri yang tiada kedua-duanya kekal dalam Di Sebalik Tabir sahaja."
  },
+ "5f94bba31f49": {
+  "en": "The <a href=\"https://www.husbandoutworld.com/lore/calendar/\" rel=\"noopener\">Vraki Calendar</a> (<a href=\"tools/vraki_calendar.py\">tools/vraki_calendar.py</a>)",
+  "t": "<a href=\"https://www.husbandoutworld.com/lore/calendar/\" rel=\"noopener\">Kalendar Vraki</a> (<a href=\"tools/vraki_calendar.py\">tools/vraki_calendar.py</a>)"
+ },
  "623045efd08b": {
   "en": "The old blog, from the Blogger export (human).",
   "t": "Blog lama, daripada eksport Blogger (manusia)."
+ },
+ "626984cf8c33": {
+  "en": "Deovandski's workbook: when and where every sub of Vol 1 to 4 happens (human).",
+  "t": "Buku kerja Deovandski: bila dan di mana setiap sub Jilid 1 hingga 4 berlaku (manusia)."
  },
  "63938d803ab3": {
   "en": "content/site.json",
@@ -135,13 +167,29 @@
   "en": "The AI read these for ideas. No text was copied from them.",
   "t": "AI membaca sumber ini untuk mendapatkan idea. Tiada teks yang disalin daripadanya."
  },
+ "6d66cbc157a7": {
+  "en": "<a href=\"Legacy/Behind%20The%20Scenes/Light%20Novel/Story%20Chronology.xlsx\">Story Chronology.xlsx</a> and the Story Chronology grid on each volume's page",
+  "t": "<a href=\"Legacy/Behind%20The%20Scenes/Light%20Novel/Story%20Chronology.xlsx\">Story Chronology.xlsx</a> dan grid Kronologi Cerita di halaman setiap jilid"
+ },
  "6e4375b0b100": {
   "en": "© Deovandski Skibinski Junior. Licensed under CC‑BY‑NC‑SA‑4.0.",
   "t": "© Deovandski Skibinski Junior. Dilesenkan di bawah CC‑BY‑NC‑SA‑4.0."
  },
+ "6e603c820a22": {
+  "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
+  "t": "Setiap satu daripada 33 halaman yang masih hidup ditukar daripada HTML kepada Markdown, kata demi kata, dengan <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Imej blog dihalakan ke fail yang sepadan dalam Di Sebalik Tabir apabila gambarnya sama. Pengecualiannya: kata akhir Jilid 4 dalam <code>afterwords.md</code> ialah teks akhir daripada Jilid 4 yang akan datang, ditampal tepat seperti yang diberi Deovandski."
+ },
  "70e52c0d9602": {
   "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, and his approval notes.",
   "t": "Komen semakan Deovandski pada draf Jilid 4 penulis bayangan, dan nota kelulusan beliau."
+ },
+ "761a90e6003f": {
+  "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",
+  "t": "Fail penjejakan GIMP Deovandski (World Map Metadata.xcf: kampung, tempat menarik, mercu tanda bandar, populasi, ketinggian, jarak jalan, wilayah ekonomi, grid), petanya dengan bulatan jalan, jadual laluan Vraki West March, dan arahannya (issue #171 dan #176)."
+ },
+ "781a68d0716e": {
+  "en": "Every issue, pull request or suggested code from anyone other than Deovandski is flagged (the <code>needs-deo-interview</code> label) for him to talk with you first. Nobody, human or agent, runs its code until he has reviewed and approved it.",
+  "t": "Setiap issue, pull request atau kod yang dicadangkan oleh sesiapa selain Deovandski ditanda (label <code>needs-deo-interview</code>) supaya dia bercakap dengan anda dahulu. Tiada sesiapa, manusia atau ejen, menjalankan kodnya sehingga dia telah menyemak dan meluluskannya."
  },
  "799d8f14e5b5": {
   "en": "Where it comes from",
@@ -199,9 +247,17 @@
   "en": "Written by the AI, for accessibility (see above).",
   "t": "Ditulis oleh AI, untuk kebolehcapaian (lihat di atas)."
  },
+ "962998685a9c": {
+  "en": "Deovandski's idea (#202), his Time Keeper illustration, and his workbook <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (human).",
+  "t": "Idea Deovandski (#202), ilustrasi Time Keeper miliknya, dan buku kerjanya <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (manusia)."
+ },
  "98412b1e23d5": {
   "en": "Written by the AI: the page map that says which blog page and which original doc make up each website page.",
   "t": "Ditulis oleh AI: peta halaman yang menyatakan halaman blog dan dokumen asal mana yang membentuk setiap halaman laman web."
+ },
+ "99ff35e3221f": {
+  "en": "<strong>The Vol 4 sheet was edited by the AI at his direction</strong> (December 2026): while fixing the Vol 4 Draft 3 checklist, he ruled on the dates and the AI typed them in, added the missing row for Chapter V sub 7, and filled in times and places from the draft. He then had the AI replace the older copy in Legacy with this one (\"it is now the correct version\"). Vol 1 to 3 are as he wrote them. The website reads the workbook at every build (<a href=\"tools/chronology.py\">tools/chronology.py</a>) and shows it as a grid with a tab per volume and a chapter tree (#202), in place of the blog's screenshots of the same tables. Nothing in the grid is written by the AI except the interface words (\"Expand all\", \"28 subs\").",
+  "t": "<strong>Helaian Jilid 4 disunting oleh AI atas arahannya</strong> (Disember 2026): semasa membetulkan senarai semak Draf 3 Jilid 4, dia memutuskan tarikh dan AI menaipnya, menambah baris yang hilang untuk Bab V sub 7, dan mengisi masa serta tempat daripada draf. Kemudian dia menyuruh AI menggantikan salinan lama dalam Legacy dengan yang ini (\"ini kini versi yang betul\"). Jilid 1 hingga 3 adalah seperti yang ditulisnya. Laman web membaca buku kerja itu pada setiap binaan (<a href=\"tools/chronology.py\">tools/chronology.py</a>) dan memaparkannya sebagai grid dengan tab bagi setiap jilid dan pokok bab (#202), menggantikan tangkapan skrin blog bagi jadual yang sama. Tiada apa-apa dalam grid ditulis oleh AI kecuali perkataan antara muka (\"Kembangkan semua\", \"28 sub\")."
  },
  "9b209c48afe9": {
   "en": "Legacy/Public",
@@ -226,6 +282,10 @@
  "a23a38130f69": {
   "en": "content/i18n",
   "t": "content/i18n"
+ },
+ "a3d5c50e1eed": {
+  "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
+  "t": "<strong>Didraf oleh AI, dengan perubahannya.</strong> Garis luar ialah data yang dilukis oleh halaman di atas peta dunia yang tidak diubah, bukan gambar baharu: tasik dan sungai dijejak mengikut air pada peta berdasarkan warna, sempadan laut ialah garis lurus di tengah-tengah antara wilayah, dan Tasik-tasik Hifuna ialah zon yang diterangkannya. Laut Tolerideme, Teluk Freeish, Kolam Midridge dan Tasik-tasik Hifuna ialah nama-namanya; nama lain yang belum ada dalam lore dunia, sempadan dan jalur Hash ialah cadangan AI, yang diluluskannya pada 2026-12-06 dengan perubahan (Aldemeri Reach, empat jalur dialihkan). Jawapannya ada dalam <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>."
  },
  "a4c92bca57be": {
   "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
@@ -259,6 +319,10 @@
   "en": "Legacy/README.md",
   "t": "Legacy/README.md"
  },
+ "b3d173948d19": {
+  "en": "Deovandski's idea and rulings (#204), his workbooks, his World Lore docs and the novels (human).",
+  "t": "Idea dan keputusan Deovandski (#204), buku kerjanya, dokumen lore dunianya, dan novel-novel (manusia)."
+ },
  "b7adb938bc6e": {
   "en": "AI-readable files (<code>llms.txt</code>, <code>llms-full.txt</code>, <code>llms-full-bts.txt</code>, a Markdown copy of every page, and <code>data/*.json</code>)",
   "t": "Fail yang boleh dibaca AI (<code>llms.txt</code>, <code>llms-full.txt</code>, <code>llms-full-bts.txt</code>, salinan Markdown setiap halaman, dan <code>data/*.json</code>)"
@@ -266,6 +330,10 @@
  "b94e00dc84fc": {
   "en": "Legacy/Behind The Scenes/World Lore Q&amp;A",
   "t": "Legacy/Behind The Scenes/World Lore Q&amp;A"
+ },
+ "beebd7043e2f": {
+  "en": "The Time Keeper in the corner of every page (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)",
+  "t": "Time Keeper di sudut setiap halaman (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
  },
  "c39f6c800ffc": {
   "en": "content/summaries.json",
@@ -291,6 +359,14 @@
   "en": "This repo's original files (human).",
   "t": "Fail asal repo ini (manusia)."
  },
+ "d63d5ddb5d2e": {
+  "en": "Moved them into this folder without editing them. The one exception: at Deovandski's request, the Vraki typeface license (<code>Logo and Font/LICENSE.md</code>) now names LinkedIn and email as the way to ask for commercial approval. Also at his request (\"Bypass due to content mod\", issue #79), two explicit pictures embedded in the story notes (Arc #2 and Arc #3, <code>[image4]</code> in each) were replaced with copies blurred by 50%. Also the World Lore additions Deovandski approved in <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (in the repo, each added line points back to its entry; the website leaves those pointers out). In December 2026, at his direction (issue #208), the AI corrected two slips he confirmed: in <code>Spreadsheets/World Calendar &amp; UOM.xlsx</code>, the Earth dates of the Asa table's Freeday and Tollday columns (five typed dates, three of them in 2020, a leap year, and one a day behind; the dates under them follow), and in <code>World Lore/World Timeline.md</code>, \"~855 B.C.\" to \"~855 B.G.\" and \"570 A. D.\" to \"570 A.G.\". In <code>Light Novel/Story Chronology.xlsx</code> it corrected two typos he confirmed: \"EItagiba\" to \"Eiri, Itagiba\" (Vol 1) and \"Moonilow\" to \"Monnilow\" (Vol 2, three cells).",
+  "t": "Dipindahkan ke folder ini tanpa disunting. Satu-satunya pengecualian: atas permintaan Deovandski, lesen fon Vraki (<code>Logo and Font/LICENSE.md</code>) kini menyebut LinkedIn dan e-mel sebagai cara memohon kelulusan komersial. Juga atas permintaannya (\"Pintasan kerana moderasi kandungan\", issue #79), dua gambar eksplisit yang terbenam dalam nota cerita (Arc #2 dan Arc #3, <code>[image4]</code> dalam setiap satu) digantikan dengan salinan yang dikaburkan 50%. Juga tambahan lore dunia yang diluluskan Deovandski dalam <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (dalam repositori, setiap baris yang ditambah merujuk kembali kepada entrinya; laman web meninggalkan rujukan itu). Pada Disember 2026, atas arahannya (issue #208), AI membetulkan dua kesilapan yang disahkannya: dalam <code>Spreadsheets/World Calendar &amp; UOM.xlsx</code>, tarikh Bumi bagi lajur Freeday dan Tollday dalam jadual Asa (lima tarikh yang ditaip, tiga daripadanya pada 2020, tahun lompat, dan satu terlewat sehari; tarikh di bawahnya mengikut), dan dalam <code>World Lore/World Timeline.md</code>, \"~855 B.C.\" kepada \"~855 B.G.\" dan \"570 A. D.\" kepada \"570 A.G.\". Dalam <code>Light Novel/Story Chronology.xlsx</code> ia membetulkan dua salah taip yang disahkannya: \"EItagiba\" kepada \"Eiri, Itagiba\" (Jilid 1) dan \"Moonilow\" kepada \"Monnilow\" (Jilid 2, tiga sel)."
+ },
+ "d70337e802ec": {
+  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web. On the World Map page, everything on top of the map is data the page draws from <code>content/world-map.json</code> and <code>content/water-regions.json</code> (see below): circles, outlines, labels and points. The banners-and-names layer is the series' own map with names, with every pixel that matches the map without names made see-through by the build; nothing in it is drawn by the AI. The two map pictures in Legacy are unchanged.",
+  "t": "<strong>Tiada imej yang dijana AI.</strong> Setiap gambar ialah seni sedia ada siri ini. AI hanya mengubah saiz dan menukar salinan untuk web. Di halaman Peta Dunia, semua yang berada di atas peta ialah data yang dilukis oleh halaman daripada <code>content/world-map.json</code> dan <code>content/water-regions.json</code> (lihat di bawah): bulatan, garis luar, label dan titik. Lapisan panji dan nama ialah peta bernama siri ini sendiri, dengan setiap piksel yang sepadan dengan peta tanpa nama dijadikan lut sinar oleh binaan; tiada apa-apa di dalamnya dilukis oleh AI. Dua gambar peta dalam Legacy tidak diubah."
+ },
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>Beberapa perkara ditulis oleh AI, dan ia dilabel.</strong> Kod laman web dan teksnya sendiri (menu, butang, bantuan), ringkasan pendek untuk lapan topik lore yang tidak pernah diliputi blog, teks alt yang menerangkan setiap ilustrasi, dan halaman ini."
@@ -299,6 +375,10 @@
   "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",
   "t": "Ditulis oleh AI: setiap pertalian berserta baris tepat yang menyatakannya (binaan menyemak setiap satu), nota tentang bagaimana nama dibentuk, baris \"Sebelum anda menjawab\" dalam <code>llms.txt</code>, dan kod yang melukis salasilah. Tiada apa-apa yang disimpulkan: pertalian yang hanya dibayangkan oleh sumber menjadi soalan untuk pengarang."
  },
+ "e2b8447ce8be": {
+  "en": "<strong>Coded by the AI.</strong> The half timehunks, the hours each compares to and their colours (sampled from the colour strips pictured in the workbook) are read from the workbook at every build. The picture is his own; the page only draws a light over the half timehunk it is showing and dims the rest, which is not part of the picture. Which half timehunk is \"now\" comes from the reader's own clock. The AI wrote the panel's words and the picture's alt text. At Deovandski's request (#216) the build also publishes it for his other sites (<code>/data/time-keeper.html</code>, one per language, and <code>/data/time-keeper.json</code>), from the same markup and workbook; the minute each half timehunk begins in the data file is worked out by the build (sixteen even parts from 6am), beside the workbook's own wording.",
+  "t": "<strong>Dikodkan oleh AI.</strong> Separuh timehunk, jam yang sepadan dengan setiap satu dan warnanya (diambil daripada jalur warna yang digambarkan dalam buku kerja) dibaca daripada buku kerja pada setiap binaan. Gambar itu miliknya sendiri; halaman hanya menyuluh cahaya pada separuh timehunk yang ditunjukkannya dan memalapkan selebihnya, yang bukan sebahagian daripada gambar. Separuh timehunk mana yang \"sekarang\" ditentukan oleh jam pembaca sendiri. AI menulis perkataan panel dan teks alternatif gambar. Atas permintaan Deovandski (#216), binaan juga menerbitkannya untuk laman-laman lain miliknya (<code>/data/time-keeper.html</code>, satu bagi setiap bahasa, dan <code>/data/time-keeper.json</code>), daripada penanda dan buku kerja yang sama; minit setiap separuh timehunk bermula dalam fail data dikira oleh binaan (enam belas bahagian sama rata dari pukul 6 pagi), di sebelah kata-kata buku kerja itu sendiri."
+ },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",
   "t": "Halaman bahasa Inggeris laman web ini, dibina daripada Legacy."
@@ -306,6 +386,10 @@
  "e8ebc8d12782": {
   "en": "<a href=\"https://schema.org/\" rel=\"noopener\">schema.org</a> (BookSeries, Book, Chapter), for the structured data in each page",
   "t": "<a href=\"https://schema.org/\" rel=\"noopener\">schema.org</a> (BookSeries, Book, Chapter), untuk data berstruktur dalam setiap halaman"
+ },
+ "ed1cda69e1ac": {
+  "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, his rulings while fixing the Vol 4 Draft 3 checklist, his decisions and answers about the world from the <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\" rel=\"noopener\">Sinoi the Fisherman</a> game, his answers about the World Map, his answers about the places to sleep, his approval of the 30 new fish (P13), and his approval notes.",
+  "t": "Komen semakan Deovandski pada draf Jilid 4 penulis bayangan, keputusannya semasa membetulkan senarai semak Draf 3 Jilid 4, keputusan dan jawapannya tentang dunia daripada permainan <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\" rel=\"noopener\">Sinoi the Fisherman</a>, jawapannya tentang Peta Dunia, jawapannya tentang tempat tidur, kelulusannya untuk 30 ikan baharu (P13), dan nota kelulusannya."
  },
  "f1afd477240d": {
   "en": "The raw Behind The Scenes notes in Legacy, the published novels, and the author's answers to the AI's questions.",
