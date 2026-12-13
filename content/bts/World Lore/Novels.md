@@ -71,6 +71,8 @@ A legend tells of a young fisherman who claimed a massive Sanbi fish talked to h
 
 He told everyone what had happened; some fishermen did just that, and it worked. The story spread like wildfire, but it seems only the fisherman's relatives can catch Sanbi fish with ease. That family is now the biggest family in Sanbi.
 
+The True Sanbi King despises the [Dock Sanbi](/lore/fauna/#dock-sanbi): a worthless fish, an off-branch from his genetics.
+
 - **Characters:** a young fisherman.
 - **Era:** ~60 A.G.
 
