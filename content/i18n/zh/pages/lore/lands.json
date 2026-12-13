@@ -3,6 +3,10 @@
   "en": "Buhraies Plains East Dip",
   "t": "布莱斯平原东洼地"
  },
+ "028bd463a38a": {
+  "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
+  "t": "<strong>怀特兰海</strong>：南面的外海，通往极地。"
+ },
  "04aaf03148bf": {
   "en": "Created by the Buhraies to change the island's climate and keep the Lishies at bay (which didn't work in the long run).",
   "t": "由布莱斯创造，用来改变岛上的气候，把利希斯挡在外面（从长远来看并没有奏效）。"
@@ -11,13 +15,37 @@
   "en": "See Sweet Sting.",
   "t": "见斯威特斯廷。"
  },
+ "09f0a988340e": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). At the base of the mountain. Only locals, adventurers and the rare traveler camp there.",
+  "t": "珀尔级的住处（旅舍或廉价旅馆）。在山脚下。只有本地人、冒险者和少见的旅人在那里扎营。"
+ },
  "0cad55d8c94a": {
   "en": "One of the largest chambers rumored to exist deep underground. Finding chunks of minerals, nari included, is a given there; getting there is the hardest and most dangerous part. The Queen Nari Worm is rumored to live there.",
   "t": "传说存在于地下深处的最大的洞室之一。在那里找到大块的矿物，包括纳里，是理所当然的事；到达那里才是最难、最危险的部分。传说纳里蠕虫女王就住在那里。"
  },
+ "0f7601a49e30": {
+  "en": "<strong>Depth</strong>: every water has up to four layers a fish can live in.\n<ul>\n<li><strong>Shore</strong>: Docks, banks, rocks, river mouths.</li>\n<li><strong>Shallows</strong>: Bays and near the coast: the pale blue on the map.</li>\n<li><strong>Open water</strong>: Away from land: the mid blue.</li>\n<li><strong>The Deep</strong>: The dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing.</li>\n</ul>\n",
+  "t": "<strong>深度</strong>：每片水域最多有四层可供鱼生活。\n<ul>\n<li><strong>岸边</strong>：码头、河岸、礁石、河口。</li>\n<li><strong>浅水</strong>：海湾和近岸：地图上的浅蓝色。</li>\n<li><strong>开阔水域</strong>：远离陆地：中蓝色。</li>\n<li><strong>迪普</strong>：深蓝色的海沟：米德沃特中部、阿瑟赛德海峡、纽兰航道。</li>\n</ul>"
+ },
+ "1581decf96dc": {
+  "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. The radiation poisoning also leeched into the ocean, mostly to the right (east) of Hifuna, and spread through the ecosystem over time; nothing controls who goes in or out of Hifuna (see Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>). It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
+  "t": "大约 5,215 B.G.，菲奈斯牺牲自己，在北大陆和南大陆之间造出了一道屏障：希富纳。放射性残留物渗入了当地的生态系统，改变了物种的 DNA，让当地的生命变得更具攻击性、不能食用。辐射毒也渗进了海洋，主要在希富纳的右边（东边），并随着时间在生态系统中扩散；没有任何东西管着谁进出希富纳（见<a href=\"/lore/beasts/\">魔兽</a>中的哈什 {X}）。这里也是沃金哈特石形成的地方：混在希富纳里的受辐射岩石，布莱斯在大约 2,450 B.G. 发现了它们。"
+ },
  "15e532445c62": {
   "en": "Woodland",
   "t": "伍德兰"
+ },
+ "163ce67f2045": {
+  "en": "<strong>Newland Crossing</strong>: The open ocean east, toward Newland.",
+  "t": "<strong>纽兰航道</strong>：东面的外海，通往纽兰。"
+ },
+ "183d09f04d3f": {
+  "en": "The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers.",
+  "t": "甘杜、弗拉特兰和桑德斯之间沙漠道路上的驿站：七座塔。"
+ },
+ "1c8d313e0e0d": {
+  "en": "The lakes, rivers, bays and seas of the map, each with its own name. The Interactive World Map shows where each one lies.",
+  "t": "地图上的湖泊、河流、海湾和海洋，各有自己的名字。互动世界地图标出了它们各自的位置。"
  },
  "1f5f1ae20689": {
   "en": "Snow Houses",
@@ -31,9 +59,41 @@
   "en": "Buhraies Plains",
   "t": "布莱斯平原"
  },
+ "263d5bcf1c5a": {
+  "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
+  "t": "<strong>阿尔德梅里水道</strong>：阿尔德梅里岬角与恩德莱斯福格之间的海，在桑比王国以东。"
+ },
  "29f9154f4ee6": {
   "en": "\"Today's Castle Mood\"",
   "t": "“今日城堡心情”"
+ },
+ "2bc13dd6bd78": {
+  "en": "Water Regions",
+  "t": "水域"
+ },
+ "2c4df779136b": {
+  "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
+  "t": "<strong>桑比湾</strong>：在桑比前方，从诺斯波因特经过索尔特沃特到法斯特沃特，以及通往福斯特沃特的海湾。"
+ },
+ "2f1983f64283": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.",
+  "t": "珀尔级的住处（旅舍或廉价旅馆）。一座旧雪屋，从隧道进去。一个古老又舒适的落脚处。它更像一个地标和路上歇脚的地方，就像珠穆朗玛峰上所有登山者都知道的那些营地。"
+ },
+ "3696a9c63511": {
+  "en": "Behind the Scenes · full notes",
+  "t": "幕后 · 完整笔记"
+ },
+ "383b4d18ef4d": {
+  "en": "<strong>Cruro Swamps</strong>: The swamps and channels of the Cruro lands, from Sanbi to Tastyleaf.",
+  "t": "<strong>克鲁罗沼泽</strong>：克鲁罗之地的沼泽与水道，从桑比到泰斯蒂利夫。"
+ },
+ "38fa4f6d34b3": {
+  "en": "<strong>Lishin Ruins:</strong> the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.",
+  "t": "<strong>利欣遗迹：</strong>利希斯古城的残骸，几乎没剩什么可看的。如今只是人们认路用的地标，通常还得提防躲在里面伏击旅人的强盗。大多是散落在福威周边土地上的古老遗物；人们进出时路上都会看到。"
+ },
+ "39ec4ee5ade5": {
+  "en": "About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.",
+  "t": "那里确实住着大约 2,500 人。说不好哪个更糟：弗莱尔的严寒但没有野兽的危险，还是天气好但周围全是希富纳的野兽。毒药任选一种，显然有足够多的人宁可选严寒。弗莱尔的人不全是罪犯，但两者绝对强相关。那里没有大使馆；类人种族用的是旧弗莱尔。"
  },
  "3e3eae749772": {
   "en": "A piece of land west of Sweetlake: a densely populated forest. Loads of Trunk People (see Beasts) are found here; they seem to grow more active the farther southwest you go, almost as if they'd been trained to keep humans out. Large flowers grow here too.",
@@ -43,9 +103,29 @@
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland…",
   "t": "世界的荒野和遗迹：阿尔德梅里、巴休姆、布莱斯平原、恩德莱斯博伊尔、弗莱尔、希富纳、卢克沃姆、利欣、纳里洞穴、纽兰……"
  },
+ "4298120cb23d": {
+  "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
+  "t": "<strong>巴德沃特</strong>：希富纳右边的海洋。"
+ },
+ "48e8912d9973": {
+  "en": "Points Of Interests",
+  "t": "景点"
+ },
+ "492e7a9cc380": {
+  "en": "<strong>Fogwater</strong>: The waters around Endlessfog's island and its eastern islets.",
+  "t": "<strong>福格沃特</strong>：恩德莱斯福格岛及其东边小岛周围的水域。"
+ },
+ "4a13b28a7806": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). The barn did not survive the fire, but it was rebuilt in the same place. No one runs it. Basically it's a group effort, so don't expect much out of it: it's more like a shared hippie community than anything.",
+  "t": "珀尔级的住处（旅舍或廉价旅馆）。谷仓没能在大火中幸存，但在原地重建了。没人经营。基本上是大家一起出力，所以别抱太大期望：它更像一个共享的嬉皮公社。"
+ },
  "4ad45a950d92": {
   "en": "In the mountains around Blood City (see Nari Worms for their history, and Blood City for more). Some humans come here to mine other minerals, but they have to be careful: too much noise irritates the worms and causes tremors.",
   "t": "在布拉德城周围的山里（它们的历史见纳里蠕虫，更多内容见布拉德城）。有些人类来这里开采其他矿物，但必须小心：太大的噪音会激怒蠕虫，引发震动。"
+ },
+ "4cdcf0eff821": {
+  "en": "Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks.\n<ul>\n<li>Forway's and Gandew's markets pay the most for a shiny fish, for the looks, and Freeish's pay more too, if less. Everywhere else it sells like any other fish. Cruros dislike them, and would rather have a Hash fish.\n<ul>\n<li>Roughly, depending on several factors: about 1 fish in 4 from Fost Run is shiny; Forway and Gandew pay double for one, Freeish one and a half times; a Cruro counts one at about a quarter of a plain fish.</li>\n</ul>\n</li>\n</ul>\n",
+  "t": "福斯特河的鱼会长成更闪亮的样子。只是外表更有光泽，不影响口感和肉质。有些商人和人纯粹因为好看而更喜欢它。\n<ul>\n<li>福威和甘杜的市场为闪光鱼出价最高，看中的是样子；弗里伊什的市场也多给一些，只是少一点。其他地方卖得和普通鱼一样。克鲁罗不喜欢它们，宁可要哈什鱼。\n<ul>\n<li>大致上，视几个因素而定：福斯特河的鱼大约每 4 条有 1 条是闪光的；福威和甘杜出双倍价，弗里伊什出 1.5 倍；克鲁罗只把一条算作普通鱼的四分之一左右。</li>\n</ul>\n</li>\n</ul>"
  },
  "4ec16ab22d74": {
   "en": "Lands",
@@ -54,6 +134,10 @@
  "5002c6587bc2": {
   "en": "No Door Lodge",
   "t": "诺多尔小屋"
+ },
+ "507a1998057b": {
+  "en": "A place to sleep at amethyst level (average lodging). In the nearby village. On a day the Moody Castle is in a bad mood, it's shut down.",
+  "t": "阿米西斯特级的住处（中等住宿）。在附近的村子里。喜怒无常的城堡心情不好的日子，它就关门。"
  },
  "520c94182da2": {
   "en": "Visual reference:",
@@ -67,6 +151,10 @@
   "en": "<strong>The Ancient Plaza:</strong> a small plaza surrounded by several buildings.",
   "t": "<strong>古老广场：</strong>一个被几座建筑环绕的小广场。"
  },
+ "5927767981b8": {
+  "en": "<strong>Sweetlake</strong>: The lake in the far west, and its streams along the roads near Blood.",
+  "t": "<strong>斯威特莱克</strong>：远西的湖，以及沿布拉德附近道路流淌的溪流。"
+ },
  "5940031df0c3": {
   "en": "Hifuna",
   "t": "希富纳"
@@ -78,6 +166,14 @@
  "5cb173bcde2b": {
   "en": "Moody Castle",
   "t": "喜怒无常的城堡"
+ },
+ "5d3f2f616a86": {
+  "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
+  "t": "<strong>托勒里德梅海</strong>：布莱斯平原顶上的湖群，海拔 2 公里，环绕托勒里德梅和温加雷斯特。其实不是海，只是名字叫海。"
+ },
+ "5e977000c556": {
+  "en": "<strong>Lukewarm Lake</strong>: Between Flatland and Bahyum; its north end meets Fuhrair and Hifuna.",
+  "t": "<strong>卢克沃姆湖</strong>：位于弗拉特兰与巴休姆之间；北端与弗莱尔和希富纳相接。"
  },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
@@ -95,9 +191,17 @@
   "en": "Boiling Lake",
   "t": "沸湖"
  },
+ "6af306bcf4c1": {
+  "en": "Forway's own fishing is the shore at Forway's lighthouse, on Midwater.",
+  "t": "福威自己的渔场，是米德沃特边上福威灯塔下的岸边。"
+ },
  "6e8f5967bab6": {
   "en": "An island with several Sweet Sting nests: extremely dangerous unless you're properly equipped (dressed in a Sweet Sting costume). Big flowers that evolved alongside the Sweet Sting live there.",
   "t": "一座有好几个斯威特斯廷巢的岛：除非你装备得当（穿上斯威特斯廷服装），否则极其危险。和斯威特斯廷一起进化的大花生长在那里。"
+ },
+ "6eef6648406c": {
+  "en": "None",
+  "t": "无"
  },
  "700976fe5825": {
   "en": "<strong>Visual references</strong> (much bigger):",
@@ -111,9 +215,33 @@
   "en": "Land (World Lore illustration)",
   "t": "大地（世界观插图）"
  },
+ "7466d8b053dd": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). The people that were shipped to Hifuna created the camp. Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity.",
+  "t": "珀尔级的住处（旅舍或廉价旅馆）。被送到希富纳的人建起了这个营地。有些人确实离开了：有的再也没人见过，有的回到了文明世界，却得一直抹着纳里凝胶来伪造身份。"
+ },
+ "750d02597290": {
+  "en": "Sunpathing",
+  "t": "桑帕辛"
+ },
  "79ff935c59da": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>",
   "t": "来源：<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>"
+ },
+ "7be7eba822b4": {
+  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, near Sundeath and in Flatland's oasis.",
+  "t": "<strong>米德里奇池塘</strong>：沙漠与树林交界处的池塘，在桑德斯附近和弗拉特兰的绿洲里。"
+ },
+ "7d31a36da82c": {
+  "en": "<strong>Freeish Bay</strong>: The rivers around Freeish, down to the coast.",
+  "t": "<strong>弗里伊什湾</strong>：弗里伊什周围、一直流到海岸的河流。"
+ },
+ "7ec2ebb7ad38": {
+  "en": "The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.",
+  "t": "最大的弗莱斯文明，如今基本已被废弃：对大多数人来说太冷太高，但仍有人为了那里的危险和散落的贵重物品冒险进去。福威派了搜索队去收集更多情报，一些地区还散布着隐蔽的科研站。"
+ },
+ "80dd19dce907": {
+  "en": "<strong>Fost Run</strong>: The river from the fall at Waterfall down to Fostwater's harbor.",
+  "t": "<strong>福斯特河</strong>：从沃特福尔的瀑布流到福斯特沃特港口的河。"
  },
  "82aae5e9862d": {
   "en": "The Buhraies built Bahyum as their biggest research station ever (about 1,500 to 855 B.G.), trying to create an automated army factory, but they struggled to control it: it always had a life of its own. Around 855 B.G., a coordinated attack by the Lishies and the Naked Bruntos (humans), plus sabotage inside the castle, put the Buhraies in a pinch. Now a moody castle is basically all that remains, after Wood People and humans destroyed or ransacked most things. A nearby village of the same name exists thanks to the flow of adventurers.",
@@ -123,6 +251,10 @@
   "en": "Around 3,150 B.G., the Great Sea War destroyed part of it: the East Dip lost the most land in that invasion, and the later repairs, by a different generation, didn't match the original ratios and practices. Around 1,650 B.G., the Naked Bruntos made it crumble, and Wood People fell and slowly began to spread. The humans the Buhraies brought onto the plains later found their way out through the unstable East Dip. Like this, but much bigger and taller:",
   "t": "大约 3,150 B.G.，大海战摧毁了它的一部分：东洼地在那次入侵中失去的土地最多，后来由另一代人进行的修复，和原来的比例和做法都不一样。大约 1,650 B.G.，裸布伦托斯让它崩塌了，伍德皮普尔掉了下去，慢慢开始扩散。布莱斯带上平原的人类后来通过不稳定的东洼地找到了出路。就像这样，但要大得多、高得多："
  },
+ "84687552fec5": {
+  "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
+  "t": "<strong>米德沃特</strong>：福威海岸、谢尔德三角洲和特赖安格尔岛之间的大海湾。"
+ },
  "854c9d12a90c": {
   "en": "Nari Caverns",
   "t": "纳里洞穴"
@@ -131,6 +263,10 @@
   "en": "Lands · #HusbandOutWorld",
   "t": "大地 · #HusbandOutWorld"
  },
+ "89b376914464": {
+  "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n</ul>\n",
+  "t": "<strong>哈什等级</strong>：每片水域中哈什变异有多常见，从 1（最多）到 5（最罕见）。离希富纳越远越罕见，水中的福斯特石还会在托勒里德梅海、福斯特河、桑比湾和阿尔德梅里水道把它压得更低。\n<ul>\n<li><strong>1，最多</strong>：希富纳湖群、巴德沃特。</li>\n<li><strong>2，常见</strong>：卢克沃姆湖、克鲁罗沼泽、伊斯特里奇。</li>\n<li><strong>3，有时</strong>：托勒里德梅海、福克沃特斯、纽兰航道。</li>\n<li><strong>4，罕见</strong>：谢尔德三角洲、米德里奇池塘、沸湖、桑比湾、阿尔德梅里水道、米德沃特、德尔塔茅斯、阿瑟赛德海峡、福格沃特。</li>\n<li><strong>5，最罕见</strong>：福斯特河、弗里伊什湾、布拉德湖群、斯威特莱克、加尼拉米湾、斯托姆沃特、怀特兰海。</li>\n</ul>"
+ },
  "8f0d529cfabf": {
   "en": "A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
   "t": "一座巨大的城堡废墟，是冒险者、强盗和研究者最喜欢探索的地方。那里有大量的敌人要打，时不时就有人发现一个等着被洗劫的新房间。几乎就像城堡本身还活着一样。村子里有一个每天更新的追踪板，记录城堡的心情有多糟（见自然与人造资源下的沃金哈特石）："
@@ -138,6 +274,10 @@
  "90be1de7cd5c": {
   "en": "Endlessboil",
   "t": "恩德莱斯博伊尔"
+ },
+ "954eaa717808": {
+  "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
+  "t": "<strong>阿瑟赛德海峡</strong>：在特赖安格尔岛与恩德莱斯福格之间。"
  },
  "9946f53c30b4": {
   "en": "Whiteland",
@@ -155,6 +295,10 @@
   "en": "Cloud Maker Camp",
   "t": "克劳德梅克营地"
  },
+ "a1598067c2cc": {
+  "en": "In Fost Run, only the big things stay away from the Fost stone: small fish live there. There is no Hash fish there at all.",
+  "t": "在福斯特河，只有大家伙才远离福斯特石：小鱼就住在那里。那里根本没有哈什鱼。"
+ },
  "a45a29ff09c6": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland, Sweetlake, Whiteland and Woodland. Each entry covers the land's history and its points of interest, such as Bahyum's moody castle ruins, a favorite of adventurers, bandits and researchers, and the Buhraies Plains, a cliff about 2 km high that erosion cannot wear down.",
   "t": "世界的荒野和遗迹：阿尔德梅里、巴休姆、布莱斯平原、恩德莱斯博伊尔、弗莱尔、希富纳、卢克沃姆、利欣、纳里洞穴、纽兰、斯威特莱克、怀特兰和伍德兰。每个条目都介绍了这片土地的历史及其值得一看的地方，比如巴休姆那座喜怒无常的城堡遗迹——冒险者、强盗和研究者的最爱，以及布莱斯平原——一道约 2 公里高、侵蚀也无法磨损的悬崖。"
@@ -167,9 +311,21 @@
   "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
   "t": "大约 5,215 B.G.，菲奈斯牺牲自己，在北大陆和南大陆之间造出了一道屏障：希富纳。放射性残留物渗入了当地的生态系统，改变了物种的 DNA，让当地的生命变得更具攻击性、不能食用。这里也是沃金哈特石形成的地方：混在希富纳里的受辐射岩石，布莱斯在大约 2,450 B.G. 发现了它们。"
  },
+ "a67a8a673827": {
+  "en": "<strong>Stormwater</strong>: South and east of Triangle.",
+  "t": "<strong>斯托姆沃特</strong>：特赖安格尔的南面和东面。"
+ },
+ "abc4c2d40ced": {
+  "en": "<strong>Hifuna Lakes</strong>: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
+  "t": "<strong>希富纳湖群</strong>：希富纳周围泛绿的湖群，从卢克沃姆湖的上游一直到巴德沃特。"
+ },
  "ace8bbbc3695": {
   "en": "Facing the Lishies' overwhelming numbers, the Buhraies terraformed a large section of the plains up off the ground, grinding Finaies bodies into the earth, to create a safe zone; extra earth came from where Lukewarm Lake is now. Around 5,215 B.G., the Finaies retreated after failing to bring the plains down, and humans took control of them when Ganyrami fell (about 0 B.G.). The plains are a cliff about 2 km high on average, which doesn't fall apart through erosion: erosion doesn't affect it, soul energy does.",
   "t": "面对利希斯压倒性的数量，布莱斯把平原的一大片区域从地面上抬了起来，把菲奈斯的尸体碾进土里，造出一片安全区；额外的土来自如今卢克沃姆湖所在的地方。大约 5,215 B.G.，菲奈斯没能攻破平原，撤退了，而人类在加尼拉米陷落时（大约 0 B.G.）控制了它。平原是一座平均约 2 公里高的悬崖，不会因侵蚀而崩塌：侵蚀影响不了它，灵魂能量才能。"
+ },
+ "aea4afebd2c4": {
+  "en": "<strong>Eastreach</strong>: The east coast, from the Aldemeri headland up to Tastyleaf.",
+  "t": "<strong>伊斯特里奇</strong>：东海岸，从阿尔德梅里岬角一直到泰斯蒂利夫。"
  },
  "af9606a955d7": {
   "en": "Fresh water",
@@ -179,13 +335,25 @@
   "en": "Deep Hole Chamber",
   "t": "深洞室"
  },
+ "bba70d77e374": {
+  "en": "The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it.",
+  "t": "托勒里德梅海为沃特福尔的瀑布供水，也为瀑布下的福斯特河供水。"
+ },
  "be7fc9de775e": {
   "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.",
   "t": "自从阿尔德梅里陷落以来，那里已经所剩无几了。一些强盗和克鲁罗住在这片平原周围，还有几个耕种这片肥沃土地的小村庄。这里曾经是附近最大的畜牧和农耕区之一，但大地吞没了剩下的一切。"
  },
+ "be9ff61efcef": {
+  "en": "<strong>Boiling Lake</strong>: The top of Endlessboil's mountain.",
+  "t": "<strong>沸湖</strong>：恩德莱斯博伊尔的山顶。"
+ },
  "c0ce1400926a": {
   "en": "The Lishies' central city: a large city with lots of big buildings, some a few stories tall. Its central location made it the humans' target for attacking any other civilization; around 525 B.G., they provoked an all-out war between Ganyrami and Lishin, and Lishin fell. Being so central, it became a hub for travelers, then for armies, before it became Forway City.",
   "t": "利希斯的中心城市：一座大城市，有许多大型建筑，有些有好几层高。它的中心位置让它成了人类进攻任何其他文明的目标；大约 525 B.G.，他们挑起了加尼拉米和利欣之间的一场全面战争，利欣陷落了。由于地处中心，它先是成了旅行者的枢纽，然后是军队的枢纽，最后成了福威城。"
+ },
+ "c3cf1b630210": {
+  "en": "<strong>Ganyrami Bay</strong>: Off Freeish's south coast, between Cliffbay and Cocona Island.",
+  "t": "<strong>加尼拉米湾</strong>：弗里伊什南部海岸外，在克利夫贝和科科纳岛之间。"
  },
  "c52791026800": {
   "en": "At the top of the mountain, always boiling and making clouds and mist.",
@@ -198,6 +366,10 @@
  "c83db8a6a1b7": {
   "en": "Aldemeri",
   "t": "阿尔德梅里"
+ },
+ "c9ca169cec72": {
+  "en": "<strong>Deltamouth</strong>: Where the Shared Delta meets Midwater, off Winga Beak.",
+  "t": "<strong>德尔塔茅斯</strong>：谢尔德三角洲与米德沃特相接之处，在温加比克外海。"
  },
  "cbfb6e5eccc2": {
   "en": "Salt water",
@@ -235,12 +407,32 @@
   "en": "Summary written by AI from the author's notes (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Land.md</a>). <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
   "t": "由 AI 根据作者笔记撰写的摘要（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Land.md</a>）。<a href=\"/about/ai-disclosure/\">AI 使用说明</a>"
  },
+ "e9588bd8e349": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Castle Mood\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
+  "t": "珀尔级的住处（旅舍或廉价旅馆）。在附近的村子里。它只是转达“今日城堡心情”告示上的消息。除了防御准备之外，它不会随心情变化。"
+ },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",
   "t": "古德穆德旅馆"
  },
+ "eb30eb629880": {
+  "en": "Getting to one, and then seeing the next one very far off in the distance and deciding to push forward one by one until you arrive at your destination is truly a test of one's willpower... Or brave stupidity.",
+  "t": "走到一座，又看见下一座远在天边，于是决定一座一座往前推，直到抵达目的地，这真是对意志力的考验……或者说是勇敢的愚蠢。"
+ },
  "ebcaff60b2e1": {
   "en": "Lishin",
   "t": "利欣"
+ },
+ "f8b2bbe31f89": {
+  "en": "<strong>Blood Lakes</strong>: The mountain lakes and streams around Blood, and the lakes to its south-west.",
+  "t": "<strong>布拉德湖群</strong>：布拉德周围的山间湖泊和溪流，以及它西南面的湖泊。"
+ },
+ "fb7731b57dc6": {
+  "en": "<strong>Forkwaters</strong>: The rivers through the forests west and south of Forway.",
+  "t": "<strong>福克沃特斯</strong>：流经福威西面和南面森林的河流。"
+ },
+ "fb77513c3d25": {
+  "en": "<strong>Shared Delta</strong>: Where those rivers reach the sea at Deltacross.",
+  "t": "<strong>谢尔德三角洲</strong>：这些河流在德尔塔克罗斯入海的地方。"
  }
 }

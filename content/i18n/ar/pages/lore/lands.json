@@ -3,6 +3,10 @@
   "en": "Buhraies Plains East Dip",
   "t": "المنحدر الشرقي لسهول البورايس"
  },
+ "028bd463a38a": {
+  "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
+  "t": "<strong>بحر وايت لاند</strong>: البحر المفتوح جنوبًا، نحو القطب."
+ },
  "04aaf03148bf": {
   "en": "Created by the Buhraies to change the island's climate and keep the Lishies at bay (which didn't work in the long run).",
   "t": "أنشأه البورايس لتغيير مناخ الجزيرة وإبعاد الليشيس (وهو ما لم ينجح على المدى الطويل)."
@@ -11,13 +15,37 @@
   "en": "See Sweet Sting.",
   "t": "انظر سويت ستينغ."
  },
+ "09f0a988340e": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). At the base of the mountain. Only locals, adventurers and the rare traveler camp there.",
+  "t": "مكان للنوم بمستوى البيرل (نُزل شبابي أو فندق رخيص). عند سفح الجبل. لا يخيّم فيه إلا أهل المكان والمغامرون والمسافر النادر."
+ },
  "0cad55d8c94a": {
   "en": "One of the largest chambers rumored to exist deep underground. Finding chunks of minerals, nari included, is a given there; getting there is the hardest and most dangerous part. The Queen Nari Worm is rumored to live there.",
   "t": "من أكبر الحجرات التي يُشاع وجودها في أعماق الأرض. العثور على قطع من المعادن، بما فيها الناري، أمر مضمون هناك؛ والوصول إليها هو الجزء الأصعب والأخطر. يُشاع أن ملكة ديدان الناري تعيش هناك."
  },
+ "0f7601a49e30": {
+  "en": "<strong>Depth</strong>: every water has up to four layers a fish can live in.\n<ul>\n<li><strong>Shore</strong>: Docks, banks, rocks, river mouths.</li>\n<li><strong>Shallows</strong>: Bays and near the coast: the pale blue on the map.</li>\n<li><strong>Open water</strong>: Away from land: the mid blue.</li>\n<li><strong>The Deep</strong>: The dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing.</li>\n</ul>\n",
+  "t": "<strong>العمق</strong>: لكل مياه حتى أربع طبقات يمكن أن تعيش فيها سمكة.\n<ul>\n<li><strong>الساحل</strong>: الأرصفة، والضفاف، والصخور، ومصابّ الأنهار.</li>\n<li><strong>المياه الضحلة</strong>: الخلجان وقرب الساحل: الأزرق الفاتح على الخريطة.</li>\n<li><strong>المياه المفتوحة</strong>: بعيدًا عن اليابسة: الأزرق المتوسّط.</li>\n<li><strong>ذا ديب</strong>: الخنادق الزرقاء الداكنة: وسط ميد ووتر، ومضيق أذرسايد، ومعبر نيولاند.</li>\n</ul>"
+ },
+ "1581decf96dc": {
+  "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. The radiation poisoning also leeched into the ocean, mostly to the right (east) of Hifuna, and spread through the ecosystem over time; nothing controls who goes in or out of Hifuna (see Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>). It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
+  "t": "نحو ⁦5,215 B.G.⁩، ضحّى الفينايس بأنفسهم لإنشاء حاجز بين القارتين الشمالية والجنوبية: هيفونا. تسربت البقايا المشعة إلى النظام البيئي المحلي، فغيّرت الحمض النووي للأنواع وجعلت الحياة المحلية أكثر عدوانية بكثير وغير صالحة للأكل. وتسرّب التسمّم الإشعاعي أيضًا إلى المحيط، غالبًا إلى يمين (شرق) هيفونا، وانتشر في النظام البيئي مع الوقت؛ ولا شيء يتحكّم فيمن يدخل هيفونا أو يخرج منها (انظر هاش {X} في <a href=\"/lore/beasts/\">الوحوش</a>). وهناك أيضًا تتكوّن أحجار الووكينغ هارت: صخور مشعة ممزوجة في هيفونا، اكتشفها البورايس نحو ⁦2,450 B.G.⁩."
+ },
  "15e532445c62": {
   "en": "Woodland",
   "t": "وودلاند"
+ },
+ "163ce67f2045": {
+  "en": "<strong>Newland Crossing</strong>: The open ocean east, toward Newland.",
+  "t": "<strong>معبر نيولاند</strong>: المحيط المفتوح شرقًا، نحو نيولاند."
+ },
+ "183d09f04d3f": {
+  "en": "The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers.",
+  "t": "محطّات الاستراحة على طرق الصحراء بين غانديو وفلاتلاند وصنديث: سبعة أبراج."
+ },
+ "1c8d313e0e0d": {
+  "en": "The lakes, rivers, bays and seas of the map, each with its own name. The Interactive World Map shows where each one lies.",
+  "t": "بحيرات الخريطة وأنهارها وخلجانها وبحارها، لكلٍّ اسمه. تُظهر خريطة العالم التفاعلية موقع كل منها."
  },
  "1f5f1ae20689": {
   "en": "Snow Houses",
@@ -31,9 +59,41 @@
   "en": "Buhraies Plains",
   "t": "سهول البورايس"
  },
+ "263d5bcf1c5a": {
+  "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
+  "t": "<strong>مياه ألديميري</strong>: البحر بين رأس ألديميري وإندلس فوغ، شرق مملكة سانبي."
+ },
  "29f9154f4ee6": {
   "en": "\"Today's Castle Mood\"",
   "t": "«مزاج القلعة اليوم»"
+ },
+ "2bc13dd6bd78": {
+  "en": "Water Regions",
+  "t": "المناطق المائية"
+ },
+ "2c4df779136b": {
+  "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
+  "t": "<strong>خليج سانبي</strong>: أمام سانبي، من نورثبوينت مرورًا بسولتووتر حتى فاستووتر، والخور الصاعد إلى فوستووتر."
+ },
+ "2f1983f64283": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.",
+  "t": "مكان للنوم بمستوى البيرل (نُزل شبابي أو فندق رخيص). أحد بيوت الثلج القديمة، يُدخل إليه عبر نفق. موضع عتيق دافئ للإقامة. هو أقرب إلى معلم ومكان للنوم يستعمله الناس في الطريق، مثل المحطات التي يعرفها كل متسلّقي إيفرست."
+ },
+ "3696a9c63511": {
+  "en": "Behind the Scenes · full notes",
+  "t": "خلف الكواليس · الملاحظات الكاملة"
+ },
+ "383b4d18ef4d": {
+  "en": "<strong>Cruro Swamps</strong>: The swamps and channels of the Cruro lands, from Sanbi to Tastyleaf.",
+  "t": "<strong>مستنقعات كرورو</strong>: مستنقعات أراضي الكرورو وقنواتها، من سانبي إلى تيستي ليف."
+ },
+ "38fa4f6d34b3": {
+  "en": "<strong>Lishin Ruins:</strong> the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.",
+  "t": "<strong>أطلال ليشين:</strong> بقايا مدن الـليشيس القديمة، ولم يبقَ منها ما يُرى تقريبًا. صارت الآن مجرّد معلم يهتدي به الناس، وعادةً ما يحذرون من قطّاع طرق يختبئون فيها لينقضّوا على المسافرين. معظمها أشياء قديمة متناثرة في الأراضي حول فورواي، يراها الناس في طريق الذهاب والإياب."
+ },
+ "39ec4ee5ade5": {
+  "en": "About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.",
+  "t": "يعيش هناك فعلًا نحو ⁦2,500⁩ شخص. لا أدري أيّهما أسوأ: برد فورير القارس بلا خطر من الوحوش، أم طقس لطيف ووحوش هيفونا من كل جانب. اختر سُمّك، ويبدو أن عددًا كافيًا من الناس يفضّل البرد القارس. ليس كل من في فورير مجرمين، لكن هناك ارتباطًا قويًا بالتأكيد. لا توجد سفارة؛ فالسفارة التي يستعملها البشريّون هي أولد فورير."
  },
  "3e3eae749772": {
   "en": "A piece of land west of Sweetlake: a densely populated forest. Loads of Trunk People (see Beasts) are found here; they seem to grow more active the farther southwest you go, almost as if they'd been trained to keep humans out. Large flowers grow here too.",
@@ -43,9 +103,29 @@
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland…",
   "t": "المناطق البرية وأطلال العالم: ألديميري وباهيوم وسهول بورايس وإندلس بويل وفورير وهيفونا ولوكوورم وليشين وكهوف ناري ونيولاند…"
  },
+ "4298120cb23d": {
+  "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
+  "t": "<strong>باد ووتر</strong>: المحيط إلى يمين هيفونا."
+ },
+ "48e8912d9973": {
+  "en": "Points Of Interests",
+  "t": "نقاط الاهتمام"
+ },
+ "492e7a9cc380": {
+  "en": "<strong>Fogwater</strong>: The waters around Endlessfog's island and its eastern islets.",
+  "t": "<strong>فوغ ووتر</strong>: المياه حول جزيرة إندلس فوغ وجزرها الصغيرة الشرقية."
+ },
+ "4a13b28a7806": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). The barn did not survive the fire, but it was rebuilt in the same place. No one runs it. Basically it's a group effort, so don't expect much out of it: it's more like a shared hippie community than anything.",
+  "t": "مكان للنوم بمستوى البيرل (نُزل شبابي أو فندق رخيص). لم تنجُ الحظيرة من الحريق، لكنها أُعيد بناؤها في المكان نفسه. لا أحد يديرها. هي في الأساس جهد جماعي، فلا تتوقّع منها الكثير: إنها أقرب إلى مجتمع هيبيز مشترك من أيّ شيء آخر."
+ },
  "4ad45a950d92": {
   "en": "In the mountains around Blood City (see Nari Worms for their history, and Blood City for more). Some humans come here to mine other minerals, but they have to be careful: too much noise irritates the worms and causes tremors.",
   "t": "في الجبال حول بلاد سيتي (انظر ناري وورم لتاريخها، وبلاد سيتي للمزيد). يأتي بعض البشر إلى هنا لتعدين معادن أخرى، لكن عليهم أن يكونوا حذرين: الضجيج الزائد يثير الديدان ويسبب الهزات."
+ },
+ "4cdcf0eff821": {
+  "en": "Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks.\n<ul>\n<li>Forway's and Gandew's markets pay the most for a shiny fish, for the looks, and Freeish's pay more too, if less. Everywhere else it sells like any other fish. Cruros dislike them, and would rather have a Hash fish.\n<ul>\n<li>Roughly, depending on several factors: about 1 fish in 4 from Fost Run is shiny; Forway and Gandew pay double for one, Freeish one and a half times; a Cruro counts one at about a quarter of a plain fish.</li>\n</ul>\n</li>\n</ul>\n",
+  "t": "تنمو أسماك فوست ران على هيئة أكثر لمعانًا. إنه مجرّد مظهر أكثر بريقًا، ولا يؤثّر في القوام ولا في اللحم. بعض التجّار والناس يفضّلونها لأجل الشكل فقط.\n<ul>\n<li>أسواق فورواي وغانديو تدفع أعلى سعر مقابل السمكة اللامعة لأجل شكلها، وأسواق فريئيش تدفع أكثر أيضًا، وإن كان أقل. وفي كل مكان آخر تُباع مثل أيّ سمكة. الكرورو يكرهونها، ويفضّلون عليها سمكة هاش.\n<ul>\n<li>على وجه التقريب، وبحسب عدّة عوامل: نحو سمكة من كل 4 من فوست ران لامعة؛ فورواي وغانديو تدفعان الضعف، وفريئيش مرّة ونصفًا؛ والكرورو يحسبها بنحو ربع سمكة عادية.</li>\n</ul>\n</li>\n</ul>"
  },
  "4ec16ab22d74": {
   "en": "Lands",
@@ -54,6 +134,10 @@
  "5002c6587bc2": {
   "en": "No Door Lodge",
   "t": "نُزل بلا باب"
+ },
+ "507a1998057b": {
+  "en": "A place to sleep at amethyst level (average lodging). In the nearby village. On a day the Moody Castle is in a bad mood, it's shut down.",
+  "t": "مكان للنوم بمستوى الأميثيست (سكن متوسط). في القرية القريبة. يُغلق في اليوم الذي تكون فيه القلعة المتقلبة المزاج في مزاج سيّئ."
  },
  "520c94182da2": {
   "en": "Visual reference:",
@@ -67,6 +151,10 @@
   "en": "<strong>The Ancient Plaza:</strong> a small plaza surrounded by several buildings.",
   "t": "<strong>الساحة القديمة:</strong> ساحة صغيرة تحيط بها عدة مبانٍ."
  },
+ "5927767981b8": {
+  "en": "<strong>Sweetlake</strong>: The lake in the far west, and its streams along the roads near Blood.",
+  "t": "<strong>سويت ليك</strong>: البحيرة في أقصى الغرب، وجداولها على طول الطرق قرب بلاد."
+ },
  "5940031df0c3": {
   "en": "Hifuna",
   "t": "هيفونا"
@@ -78,6 +166,14 @@
  "5cb173bcde2b": {
   "en": "Moody Castle",
   "t": "القلعة المتقلبة المزاج"
+ },
+ "5d3f2f616a86": {
+  "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
+  "t": "<strong>بحر توليريديمي</strong>: البحيرات فوق سهول البورايس، على ارتفاع 2 كم، حول توليريديمي ووينغاريست. ليست بحرًا حقًّا، بل بحر بالاسم."
+ },
+ "5e977000c556": {
+  "en": "<strong>Lukewarm Lake</strong>: Between Flatland and Bahyum; its north end meets Fuhrair and Hifuna.",
+  "t": "<strong>بحيرة لوكوورم</strong>: بين فلاتلاند وباهيوم؛ وطرفها الشمالي يلتقي بفورير وهيفونا."
  },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
@@ -95,9 +191,17 @@
   "en": "Boiling Lake",
   "t": "البحيرة المغلية"
  },
+ "6af306bcf4c1": {
+  "en": "Forway's own fishing is the shore at Forway's lighthouse, on Midwater.",
+  "t": "صيد فورواي الخاصّ بها هو الشاطئ عند منارة فورواي، على ميد ووتر."
+ },
  "6e8f5967bab6": {
   "en": "An island with several Sweet Sting nests: extremely dangerous unless you're properly equipped (dressed in a Sweet Sting costume). Big flowers that evolved alongside the Sweet Sting live there.",
   "t": "جزيرة فيها عدة أعشاش للسويت ستينغ: خطيرة للغاية ما لم تكن مجهزًا جيدًا (مرتديًا زي سويت ستينغ). تعيش هناك أزهار كبيرة تطورت إلى جانب السويت ستينغ."
+ },
+ "6eef6648406c": {
+  "en": "None",
+  "t": "لا شيء"
  },
  "700976fe5825": {
   "en": "<strong>Visual references</strong> (much bigger):",
@@ -111,9 +215,33 @@
   "en": "Land (World Lore illustration)",
   "t": "الأرض (رسم توضيحي من عالم القصة)"
  },
+ "7466d8b053dd": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). The people that were shipped to Hifuna created the camp. Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity.",
+  "t": "مكان للنوم بمستوى البيرل (نُزل شبابي أو فندق رخيص). أنشأ المخيّمَ الناسُ الذين شُحنوا إلى هيفونا. بعضهم يغادر فعلًا: منهم من لا يُرى بعدها أبدًا، ومنهم من يجد نفسه عائدًا إلى العمران لكن عليه أن يضع هلام ناري دائمًا ليزيّف هويّته."
+ },
+ "750d02597290": {
+  "en": "Sunpathing",
+  "t": "صن باثينغ"
+ },
  "79ff935c59da": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>",
   "t": "المصدر: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>"
+ },
+ "7be7eba822b4": {
+  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, near Sundeath and in Flatland's oasis.",
+  "t": "<strong>برك ميدريدج</strong>: البرك حيث تلتقي الصحراء بالأشجار، قرب صنديث وفي واحة فلاتلاند."
+ },
+ "7d31a36da82c": {
+  "en": "<strong>Freeish Bay</strong>: The rivers around Freeish, down to the coast.",
+  "t": "<strong>خليج فريئيش</strong>: الأنهار حول فريئيش، نزولًا إلى الساحل."
+ },
+ "7ec2ebb7ad38": {
+  "en": "The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.",
+  "t": "أكبر حضارات الـفورايس، وهي الآن شبه مهجورة: شديدة البرودة والارتفاع على معظم الناس، لكن بعضهم ما زال يغامر بدخولها من أجل أخطارها والنفائس الملقاة فيها. أرسلت فورواي فرق بحث لجمع مزيد من المعلومات، وتنتشر محطات علمية مخفية في بعض المناطق."
+ },
+ "80dd19dce907": {
+  "en": "<strong>Fost Run</strong>: The river from the fall at Waterfall down to Fostwater's harbor.",
+  "t": "<strong>فوست ران</strong>: النهر من الشلال في ووترفول نزولًا إلى ميناء فوستووتر."
  },
  "82aae5e9862d": {
   "en": "The Buhraies built Bahyum as their biggest research station ever (about 1,500 to 855 B.G.), trying to create an automated army factory, but they struggled to control it: it always had a life of its own. Around 855 B.G., a coordinated attack by the Lishies and the Naked Bruntos (humans), plus sabotage inside the castle, put the Buhraies in a pinch. Now a moody castle is basically all that remains, after Wood People and humans destroyed or ransacked most things. A nearby village of the same name exists thanks to the flow of adventurers.",
@@ -123,6 +251,10 @@
   "en": "Around 3,150 B.G., the Great Sea War destroyed part of it: the East Dip lost the most land in that invasion, and the later repairs, by a different generation, didn't match the original ratios and practices. Around 1,650 B.G., the Naked Bruntos made it crumble, and Wood People fell and slowly began to spread. The humans the Buhraies brought onto the plains later found their way out through the unstable East Dip. Like this, but much bigger and taller:",
   "t": "نحو ⁦3,150 B.G.⁩، دمّرت حرب البحر الكبرى جزءًا منه: خسر المنحدر الشرقي أكبر قدر من الأرض في ذلك الغزو، والإصلاحات اللاحقة، على يد جيل مختلف، لم تطابق النسب والممارسات الأصلية. ونحو ⁦1,650 B.G.⁩، جعله البرونتوس العراة ينهار، فسقط الوود بيبول وبدؤوا ينتشرون ببطء. والبشر الذين جلبهم البورايس إلى السهول وجدوا لاحقًا طريقهم للخروج عبر المنحدر الشرقي غير المستقر. مثل هذا، لكن أكبر وأعلى بكثير:"
  },
+ "84687552fec5": {
+  "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
+  "t": "<strong>ميد ووتر</strong>: الخليج الكبير بين ساحل فورواي والدلتا المشتركة وجزيرة ترايانغل."
+ },
  "854c9d12a90c": {
   "en": "Nari Caverns",
   "t": "كهوف ناري"
@@ -131,6 +263,10 @@
   "en": "Lands · #HusbandOutWorld",
   "t": "الأراضي · #HusbandOutWorld"
  },
+ "89b376914464": {
+  "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n</ul>\n",
+  "t": "<strong>نطاقات الهاش</strong>: مدى شيوع تحوّر الهاش في كل مياه، من 1 (الأكثر) إلى 5 (الأندر). يكون أندر كلما ابتعدت عن هيفونا، وأحجار فوست في الماء تخفّضه أكثر في بحر توليريديمي وفوست ران وخليج سانبي ومياه ألديميري.\n<ul>\n<li><strong>1، الأكثر</strong>: بحيرات هيفونا، باد ووتر.</li>\n<li><strong>2، غالبًا</strong>: بحيرة لوكوورم، مستنقعات كرورو، إيست ريتش.</li>\n<li><strong>3، أحيانًا</strong>: بحر توليريديمي، فورك ووترز، معبر نيولاند.</li>\n<li><strong>4، نادر</strong>: الدلتا المشتركة، برك ميدريدج، البحيرة المغلية، خليج سانبي، مياه ألديميري، ميد ووتر، دلتاماوث، مضيق أذرسايد، فوغ ووتر.</li>\n<li><strong>5، الأندر</strong>: فوست ران، خليج فريئيش، بحيرات بلاد، سويت ليك، غانيرامي باي، ستورم ووتر، بحر وايت لاند.</li>\n</ul>"
+ },
  "8f0d529cfabf": {
   "en": "A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
   "t": "قلعة هائلة في حالة خراب، مكان مفضل للمغامرين واللصوص والباحثين للاستكشاف. فيها أطنان من الأعداء للقتال، وبين حين وآخر يجد أحدهم غرفة جديدة جاهزة للنهب. كأن القلعة نفسها ما زالت حية. في القرية، يُحدَّث متتبع يوميًا بمدى تقلب مزاج القلعة (انظر حجر الووكينغ هارت في الموارد الطبيعية والمصنوعة):"
@@ -138,6 +274,10 @@
  "90be1de7cd5c": {
   "en": "Endlessboil",
   "t": "إندلس بويل"
+ },
+ "954eaa717808": {
+  "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
+  "t": "<strong>مضيق أذرسايد</strong>: بين جزيرة ترايانغل وإندلس فوغ."
  },
  "9946f53c30b4": {
   "en": "Whiteland",
@@ -155,6 +295,10 @@
   "en": "Cloud Maker Camp",
   "t": "مخيم صانع الغيوم"
  },
+ "a1598067c2cc": {
+  "en": "In Fost Run, only the big things stay away from the Fost stone: small fish live there. There is no Hash fish there at all.",
+  "t": "في فوست ران، الكائنات الكبيرة وحدها تبتعد عن حجر فوست: الأسماك الصغيرة تعيش هناك. لا يوجد هناك سمك هاش إطلاقًا."
+ },
  "a45a29ff09c6": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland, Sweetlake, Whiteland and Woodland. Each entry covers the land's history and its points of interest, such as Bahyum's moody castle ruins, a favorite of adventurers, bandits and researchers, and the Buhraies Plains, a cliff about 2 km high that erosion cannot wear down.",
   "t": "المناطق البرية وأطلال العالم: ألديميري وباهيوم وسهول بورايس وإندلس بويل وفورير وهيفونا ولوكوورم وليشين وكهوف ناري ونيولاند وسويت ليك ووايتلاند ووودلاند. يغطي كل مدخل تاريخ الأرض ومعالمها البارزة، مثل أطلال قلعة باهيوم الكئيبة، المفضلة لدى المغامرين وقطاع الطرق والباحثين، وسهول بورايس، وهي جرف بارتفاع نحو 2 كم لا تستطيع التعرية أن تبليه."
@@ -167,9 +311,21 @@
   "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
   "t": "نحو ⁦5,215 B.G.⁩، ضحّى الفينايس بأنفسهم لإنشاء حاجز بين القارتين الشمالية والجنوبية: هيفونا. تسربت البقايا المشعة إلى النظام البيئي المحلي، فغيّرت الحمض النووي للأنواع وجعلت الحياة المحلية أكثر عدوانية بكثير وغير صالحة للأكل. وهناك أيضًا تتكوّن أحجار الووكينغ هارت: صخور مشعة ممزوجة في هيفونا، اكتشفها البورايس نحو ⁦2,450 B.G.⁩."
  },
+ "a67a8a673827": {
+  "en": "<strong>Stormwater</strong>: South and east of Triangle.",
+  "t": "<strong>ستورم ووتر</strong>: جنوب ترايانغل وشرقها."
+ },
+ "abc4c2d40ced": {
+  "en": "<strong>Hifuna Lakes</strong>: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
+  "t": "<strong>بحيرات هيفونا</strong>: البحيرات المائلة إلى الخضرة حول هيفونا، من أعلى بحيرة لوكوورم حتى باد ووتر."
+ },
  "ace8bbbc3695": {
   "en": "Facing the Lishies' overwhelming numbers, the Buhraies terraformed a large section of the plains up off the ground, grinding Finaies bodies into the earth, to create a safe zone; extra earth came from where Lukewarm Lake is now. Around 5,215 B.G., the Finaies retreated after failing to bring the plains down, and humans took control of them when Ganyrami fell (about 0 B.G.). The plains are a cliff about 2 km high on average, which doesn't fall apart through erosion: erosion doesn't affect it, soul energy does.",
   "t": "في مواجهة أعداد الليشيس الساحقة، رفع البورايس جزءًا كبيرًا من السهول عن الأرض، طاحنين أجساد الفينايس في التربة، لإنشاء منطقة آمنة؛ وجاءت التربة الإضافية من حيث بحيرة لوكوورم الآن. ونحو ⁦5,215 B.G.⁩، انسحب الفينايس بعد أن فشلوا في إسقاط السهول، واستولى البشر عليها حين سقطت غانيرامي (نحو ⁦0 B.G.⁩). السهول جرف بارتفاع نحو 2 كم في المتوسط، لا ينهار بالتآكل: التآكل لا يؤثر فيه، بل طاقة الروح."
+ },
+ "aea4afebd2c4": {
+  "en": "<strong>Eastreach</strong>: The east coast, from the Aldemeri headland up to Tastyleaf.",
+  "t": "<strong>إيست ريتش</strong>: الساحل الشرقي، من رأس ألديميري حتى تيستي ليف."
  },
  "af9606a955d7": {
   "en": "Fresh water",
@@ -179,13 +335,25 @@
   "en": "Deep Hole Chamber",
   "t": "حجرة الحفرة العميقة"
  },
+ "bba70d77e374": {
+  "en": "The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it.",
+  "t": "يغذّي بحر توليريديمي الشلال في ووترفول، وفوست ران تحته."
+ },
  "be7fc9de775e": {
   "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.",
   "t": "لم يبقَ الكثير منذ سقوط ألديميري. يعيش بعض اللصوص والكرورو حول هذه السهول، إلى جانب بضع قرى صغيرة تزرع الأرض الخصبة. كانت يومًا من أكبر مناطق الماشية والزراعة على الإطلاق، لكن الأرض اكتسحت ما تبقى."
  },
+ "be9ff61efcef": {
+  "en": "<strong>Boiling Lake</strong>: The top of Endlessboil's mountain.",
+  "t": "<strong>البحيرة المغلية</strong>: قمة جبل إندلس بويل."
+ },
  "c0ce1400926a": {
   "en": "The Lishies' central city: a large city with lots of big buildings, some a few stories tall. Its central location made it the humans' target for attacking any other civilization; around 525 B.G., they provoked an all-out war between Ganyrami and Lishin, and Lishin fell. Being so central, it became a hub for travelers, then for armies, before it became Forway City.",
   "t": "المدينة المركزية لليشيس: مدينة كبيرة فيها مبانٍ ضخمة كثيرة، بعضها من عدة طوابق. جعلها موقعها المركزي هدف البشر لمهاجمة أي حضارة أخرى؛ ونحو ⁦525 B.G.⁩، أشعلوا حربًا شاملة بين غانيرامي وليشين، فسقطت ليشين. ولكونها مركزية جدًا، صارت محورًا للمسافرين، ثم للجيوش، قبل أن تصبح فورواي سيتي."
+ },
+ "c3cf1b630210": {
+  "en": "<strong>Ganyrami Bay</strong>: Off Freeish's south coast, between Cliffbay and Cocona Island.",
+  "t": "<strong>غانيرامي باي</strong>: قبالة الساحل الجنوبي لفريئيش، بين كليفباي وكوكونا آيلاند."
  },
  "c52791026800": {
   "en": "At the top of the mountain, always boiling and making clouds and mist.",
@@ -198,6 +366,10 @@
  "c83db8a6a1b7": {
   "en": "Aldemeri",
   "t": "ألديميري"
+ },
+ "c9ca169cec72": {
+  "en": "<strong>Deltamouth</strong>: Where the Shared Delta meets Midwater, off Winga Beak.",
+  "t": "<strong>دلتاماوث</strong>: حيث تلتقي الدلتا المشتركة بميد ووتر، قبالة وينغا بيك."
  },
  "cbfb6e5eccc2": {
   "en": "Salt water",
@@ -235,12 +407,32 @@
   "en": "Summary written by AI from the author's notes (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Land.md</a>). <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
   "t": "ملخص كتبه الذكاء الاصطناعي من ملاحظات المؤلف (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Land.md</a>). <a href=\"/about/ai-disclosure/\">الإفصاح عن استخدام الذكاء الاصطناعي</a>"
  },
+ "e9588bd8e349": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Castle Mood\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
+  "t": "مكان للنوم بمستوى البيرل (نُزل شبابي أو فندق رخيص). في القرية القريبة. ينقل فقط أخبار لوحة «مزاج القلعة اليوم». ولا يتغيّر فيه شيء مع المزاج سوى استعدادات الدفاع."
+ },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",
   "t": "نُزل المزاج الجيد"
  },
+ "eb30eb629880": {
+  "en": "Getting to one, and then seeing the next one very far off in the distance and deciding to push forward one by one until you arrive at your destination is truly a test of one's willpower... Or brave stupidity.",
+  "t": "أن تصل إلى واحد، ثم ترى التالي بعيدًا جدًا في الأفق، فتقرّر أن تمضي قُدمًا واحدًا تلو الآخر حتى تبلغ وجهتك، هو حقًا اختبار لقوة الإرادة... أو لحماقة شجاعة."
+ },
  "ebcaff60b2e1": {
   "en": "Lishin",
   "t": "ليشين"
+ },
+ "f8b2bbe31f89": {
+  "en": "<strong>Blood Lakes</strong>: The mountain lakes and streams around Blood, and the lakes to its south-west.",
+  "t": "<strong>بحيرات بلاد</strong>: بحيرات الجبال وجداولها حول بلاد، والبحيرات إلى جنوبها الغربي."
+ },
+ "fb7731b57dc6": {
+  "en": "<strong>Forkwaters</strong>: The rivers through the forests west and south of Forway.",
+  "t": "<strong>فورك ووترز</strong>: الأنهار التي تجري في الغابات غرب فورواي وجنوبها."
+ },
+ "fb77513c3d25": {
+  "en": "<strong>Shared Delta</strong>: Where those rivers reach the sea at Deltacross.",
+  "t": "<strong>الدلتا المشتركة</strong>: حيث تبلغ تلك الأنهار البحر عند دلتاكروس."
  }
 }

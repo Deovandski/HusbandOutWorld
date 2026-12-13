@@ -1,4 +1,16 @@
 {
+ "00170134e059": {
+  "en": "A Tarukapa head plate (See Fauna &gt; Tarukapa) tied to a braided rope (See Braided Rope).",
+  "t": "แผ่นหัวทารูกาปา (ดู สัตว์ › ทารูกาปา) ผูกกับเชือกถัก (ดู เชือกถัก)"
+ },
+ "009104d0f92e": {
+  "en": "The colorful Karkoi scales (See Fauna &gt; Karkoi), sorted by color and cut into buttons.",
+  "t": "เกล็ดคาร์คอยหลากสี (ดู สัตว์ › คาร์คอย) คัดตามสีแล้วตัดเป็นกระดุม"
+ },
+ "0132088cfd95": {
+  "en": "A dried Rusiara bladder (See Fauna &gt; Rusiara). It still hums when blown into.",
+  "t": "กระเพาะลมรูเซียราตากแห้ง (ดู สัตว์ › รูเซียรา) เป่าแล้วยังฮัมอยู่"
+ },
  "02b88522b961": {
   "en": "Bagarisa Fur Toothbrush",
   "t": "แปรงสีฟันขนบาการิซา"
@@ -7,17 +19,41 @@
   "en": "~20 Pearls for a simple one",
   "t": "~20 เพิร์ลสำหรับแบบเรียบๆ"
  },
+ "0bb18642b70b": {
+  "en": "Usage",
+  "t": "การใช้งาน"
+ },
  "0cacdf04aae4": {
   "en": "<strong>Tier I (Cheap Goods):</strong> natural resources; paper and vellum.",
   "t": "<strong>ระดับ I (สินค้าราคาถูก):</strong> ทรัพยากรธรรมชาติ กระดาษและหนังลูกวัว"
+ },
+ "0dc07c3675fd": {
+  "en": "Or cut from Sabala bait, sold by the bucket at every dock (See Fauna &gt; Sabala).",
+  "t": "หรือหั่นจากเหยื่อซาบาลา ที่ขายเป็นถังตามท่าเรือทุกแห่ง (ดู สัตว์ › ซาบาลา)"
+ },
+ "0df323dbf0d7": {
+  "en": "Keeps small things dry.",
+  "t": "เก็บของเล็กๆ ให้แห้ง"
  },
  "0f3899a6f453": {
   "en": "Fost Stone",
   "t": "หินฟอสต์"
  },
+ "10e25aee8120": {
+  "en": "Rakuja Vine",
+  "t": "เถาราคูจา"
+ },
+ "11e4a532f5b9": {
+  "en": "Rusiara Whistle",
+  "t": "นกหวีดรูเซียรา"
+ },
  "14f8d549c5d9": {
   "en": "~5 Pearls",
   "t": "~5 เพิร์ล"
+ },
+ "160cf8514284": {
+  "en": "Loose Fost Stone",
+  "t": "หินฟอสต์ร่วง"
  },
  "17770172fb8f": {
   "en": "~2 Pearls",
@@ -27,13 +63,25 @@
   "en": "Wood People sap",
   "t": "ยางวูดพีเพิล"
  },
+ "19ea17b6a2c4": {
+  "en": "Jewelry. Sold to jewelers.",
+  "t": "เครื่องประดับ ขายให้ร้านเพชรพลอย"
+ },
  "1a2ed0c8f120": {
   "en": "<strong>Where there's none:</strong> people burn animal-fat torches, though not usually inside homes. Gandew and Sundeath use more torches than anywhere else, because they're far from where fost stones are mined.",
   "t": "<strong>ที่ที่ไม่มี:</strong> ผู้คนจุดคบเพลิงไขมันสัตว์ แม้ปกติจะไม่ใช้ในบ้าน แกนดิวและซันเดธใช้คบเพลิงมากกว่าที่ใด เพราะอยู่ไกลจากที่ขุดหินฟอสต์"
  },
+ "1a4af89b42c1": {
+  "en": "Trinkets, or the glass of a hand-made Fost Lamp.",
+  "t": "ของจุกจิก หรือแก้วของตะเกียงฟอสต์ทำมือ"
+ },
  "1adb8bc81b63": {
   "en": "A custom-made weapon of chitin and finely crafted Bone Wood, with Winga beaks and claws for close-quarters combat (CQC). It works as a bow, but also as a melee weapon if needed.",
   "t": "อาวุธสั่งทำจากไคตินและไม้กระดูกที่ประณีต พร้อมจะงอยปากและกรงเล็บวิงกาสำหรับการต่อสู้ระยะประชิด (CQC) มันใช้เป็นธนูได้ แต่ก็เป็นอาวุธระยะประชิดได้ถ้าจำเป็น"
+ },
+ "1c9636b4898a": {
+  "en": "Send Away Collar",
+  "t": "สร้อยคอส่งวิญญาณ"
  },
  "1e5106d75f3c": {
   "en": "Wood ~10 Pearls; Bone Wood ~20 Pearls; chitin ~40 Pearls; iron ~85 Pearls; steel ~2 Amethysts; gold ~4 Aquamarines",
@@ -46,6 +94,14 @@
  "1f9c51d4d790": {
   "en": "<strong>Simple Journal</strong> (6×9, 50 pages)",
   "t": "<strong>สมุดบันทึกธรรมดา</strong> (6×9 50 หน้า)"
+ },
+ "1fd8cfa3550c": {
+  "en": "Jewelry",
+  "t": "เครื่องประดับ"
+ },
+ "22cfd65f1eef": {
+  "en": "Junk &amp; Treasure",
+  "t": "ขยะและสมบัติ"
  },
  "23f033a801a0": {
   "en": "Natural Resources",
@@ -63,9 +119,21 @@
   "en": "Toothpaste",
   "t": "ยาสีฟัน"
  },
+ "2dc3f6f72e3b": {
+  "en": "A tea that settles the stomach and the nerves.",
+  "t": "ชาที่ช่วยให้ท้องและประสาทสงบ"
+ },
+ "2ff701cb73e0": {
+  "en": "Nutaranha Line",
+  "t": "สายนูทารันยา"
+ },
  "3033ea8c6184": {
   "en": "<strong>Tier III (Expensive Goods):</strong> rare mineral resources (gold, titanium); higher-quality armor and weapons.",
   "t": "<strong>ระดับ III (สินค้าราคาแพง):</strong> ทรัพยากรแร่หายาก (ทอง ไทเทเนียม) ชุดเกราะและอาวุธคุณภาพสูง"
+ },
+ "318e8b8de554": {
+  "en": "A bead of glass the swamp channels have worn smooth. One of the Cruro treasures (See City &gt; Cruro &gt; Economy).",
+  "t": "ลูกปัดแก้วที่ร่องน้ำในหนองขัดจนเกลี้ยง หนึ่งในสมบัติของครูโร (ดู เมือง › ครูโร › เศรษฐกิจ)"
  },
  "31e653361e0e": {
   "en": "Made of Soul Wood or Black Wood.",
@@ -79,6 +147,10 @@
   "en": "~9 Pearls",
   "t": "~9 เพิร์ล"
  },
+ "33812694c594": {
+  "en": "White Coral",
+  "t": "ปะการังขาว"
+ },
  "33a29dab963f": {
   "en": "<strong>Ice Preserver</strong> (a fridge-freezer): made of wood and clay (~1 Amethyst), or iron, wood and clay (~1 Aquamarine).",
   "t": "<strong>ตู้ถนอมน้ำแข็ง</strong> (ตู้เย็น-ช่องแช่แข็ง): ทำจากไม้และดินเหนียว (~1 อเมทิสต์) หรือเหล็ก ไม้ และดินเหนียว (~1 อความารีน)"
@@ -86,6 +158,10 @@
  "37619fc13053": {
   "en": "White",
   "t": "ขาว"
+ },
+ "376dbb1fd956": {
+  "en": "A ring set with a pearl, lost to the water. A rare find.",
+  "t": "แหวนประดับไข่มุกที่ตกน้ำ ของหาได้ยาก"
  },
  "3862ac04f34f": {
   "en": "<strong>Sword:</strong> iron ~683–767; steel ~1,008–1,092; Bone Wood ~285–596; chitin ~185–521.",
@@ -95,6 +171,10 @@
   "en": "~1 Pearl",
   "t": "~1 เพิร์ล"
  },
+ "391304a327a9": {
+  "en": "Loose Pearl",
+  "t": "ไข่มุกร่วง"
+ },
  "394d220c45d2": {
   "en": "Cost a bottle",
   "t": "ราคาต่อขวด"
@@ -102,6 +182,14 @@
  "39a8bd07a18b": {
   "en": "Iron and steel cost the same everywhere except Tolerideme, where they're a little pricier. Bone Wood is cheapest in Freeish and Chitin in Gandew. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Weapon &amp; Household Price Calculator).",
   "t": "เหล็กและเหล็กกล้าราคาเท่ากันทุกที่ ยกเว้นโทเลอริดีม ที่แพงกว่าเล็กน้อย ไม้กระดูกถูกที่สุดในฟรีอิช และไคตินในแกนดิว ดู<a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">สเปรดชีตเศรษฐกิจ</a> (Weapon &amp; Household Price Calculator)"
+ },
+ "39aaaf18e520": {
+  "en": "Luchuka Tooth Hook",
+  "t": "ตะขอฟันลูชูกา"
+ },
+ "3ae4a8c301eb": {
+  "en": "Topiela Pouch",
+  "t": "กระเป๋าโทเปียลา"
  },
  "3c9be150028c": {
   "en": "Bathroom Related",
@@ -111,9 +199,29 @@
   "en": "Natural & Crafted Resources · #HusbandOutWorld",
   "t": "ทรัพยากรธรรมชาติและงานประดิษฐ์ · #HusbandOutWorld"
  },
+ "3f2b341c96b9": {
+  "en": "Fishing line that rarely snaps.",
+  "t": "สายเบ็ดที่แทบไม่ขาด"
+ },
+ "40c68f8927e4": {
+  "en": "Nutaranha slime (See Fauna &gt; Nutaranha) drawn out and dried into the strongest thread.",
+  "t": "เมือกนูทารันยา (ดู สัตว์ › นูทารันยา) ดึงยืดแล้วตากแห้งเป็นด้ายที่เหนียวที่สุด"
+ },
+ "42898003d3e3": {
+  "en": "Bozumola ink (See Fauna &gt; Bozumola) bottled in an empty nari gel vial (See Junk &amp; Treasure &gt; Empty Nari Gel Vial). The same black ink scribes and tattoo artists buy (See Inks/Dyes).",
+  "t": "หมึกโบซูโมลา (ดู สัตว์ › โบซูโมลา) บรรจุในขวดเจลนาริเปล่า (ดู ขยะและสมบัติ › ขวดเจลนาริเปล่า) หมึกดำแบบเดียวกับที่อาลักษณ์และช่างสักซื้อ (ดู หมึก/สีย้อม)"
+ },
+ "43c285ab2e38": {
+  "en": "Tarukapa Charm",
+  "t": "เครื่องรางทารูกาปา"
+ },
  "4424d0dd18ef": {
   "en": "Charcoal, sometimes wrapped in wood to look fancy (see <a href=\"/lore/characters/#kiko-sanbi-half-cruro\">Kiko</a>).",
   "t": "ถ่าน บางครั้งห่อด้วยไม้ให้ดูหรู (ดู <a href=\"/lore/characters/#kiko-sanbi-half-cruro\">คิโกะ</a>)"
+ },
+ "452431a9cab7": {
+  "en": "~5 Pearls a bottle",
+  "t": "ขวดละ ~5 เพิร์ล"
  },
  "4616570b68e6": {
   "en": "Walking Heart",
@@ -131,9 +239,25 @@
   "en": "<strong>Used for:</strong> weapons; tools.",
   "t": "<strong>ใช้สำหรับ:</strong> อาวุธ เครื่องมือ"
  },
+ "4ace18301426": {
+  "en": "~4 Pearls",
+  "t": "~4 เพิร์ล"
+ },
+ "4bff21f4b38e": {
+  "en": "Writing, once it dries. Worth about what a new one costs.",
+  "t": "ใช้เขียน เมื่อแห้งแล้ว มีค่าพอๆ กับอันใหม่"
+ },
  "4d76a703efd4": {
   "en": "Writing Stick",
   "t": "แท่งเขียน"
+ },
+ "4e1b41ea022a": {
+  "en": "None. A good story, and worth about nothing.",
+  "t": "ไม่มี เป็นเรื่องเล่าที่ดี แต่แทบไม่มีค่า"
+ },
+ "4ed067ee638a": {
+  "en": "Light for fishing at night.",
+  "t": "แสงสำหรับตกปลากลางคืน"
  },
  "4ef827bf0b4e": {
   "en": "Paper, leather and glue",
@@ -143,13 +267,41 @@
   "en": "A special chitin armor designed after the <a href=\"/lore/beasts/#sweet-sting\">Sweet Sting</a>, used for CQC and impaling. <a href=\"/lore/characters/#morika-tolerideme\">Morika</a> once wore a Sweet Sting costume to gather Black Honey and liked how empowering it felt, so he saved for about a year and a half to have it made. It makes up for his slow reflexes and hides his face. He becomes another persona in it, <a href=\"/lore/characters/#the-stinger\">The Stinger</a>, and kills with the spike of his Stinger helmet.",
   "t": "ชุดเกราะไคตินพิเศษที่ออกแบบตาม<a href=\"/lore/beasts/#sweet-sting\">สวีตสติง</a> ใช้สำหรับการต่อสู้ระยะประชิดและการเสียบแทง <a href=\"/lore/characters/#morika-tolerideme\">โมริกะ</a>เคยสวมชุดสวีตสติงไปเก็บน้ำผึ้งดำและชอบที่มันทำให้รู้สึกทรงพลัง เขาจึงเก็บเงินราวปีครึ่งเพื่อสั่งทำ มันชดเชยปฏิกิริยาที่ช้าของเขาและซ่อนใบหน้า เขากลายเป็นอีกตัวตนหนึ่งเมื่อสวมมัน <a href=\"/lore/characters/#the-stinger\">เดอะสติงเกอร์</a> และฆ่าด้วยเหล็กแหลมของหมวกเกราะสติงเกอร์"
  },
+ "5046e087a139": {
+  "en": "A love charm. Worth the most in Deltacross.",
+  "t": "เครื่องรางความรัก มีค่าที่สุดในเดลตาครอส"
+ },
+ "50ce16706183": {
+  "en": "Cut Bait",
+  "t": "เหยื่อหั่น"
+ },
+ "515e786f7a36": {
+  "en": "River Glass",
+  "t": "แก้วแม่น้ำ"
+ },
+ "51b1f59f8455": {
+  "en": "White ink. Worth a few pearls.",
+  "t": "หมึกขาว มีค่าไม่กี่เพิร์ล"
+ },
  "51c64938ac53": {
   "en": "The Tibou plant, with animal fat and other ingredients.",
   "t": "ต้นทีบู กับไขมันสัตว์และส่วนผสมอื่นๆ"
  },
+ "51fecfa14223": {
+  "en": "Braided Rope",
+  "t": "เชือกถัก"
+ },
  "52996fa554f2": {
   "en": "Household",
   "t": "ของใช้ในบ้าน"
+ },
+ "52d434dd077b": {
+  "en": "None. It can't be sold: a fisher who hooks one lets it go back to the sea, out of respect.",
+  "t": "ไม่มี ขายไม่ได้: ชาวประมงที่เกี่ยวได้จะปล่อยคืนสู่ทะเลด้วยความเคารพ"
+ },
+ "53ad5a4ee3f8": {
+  "en": "A Winga writing feather (See Writing Related) someone dropped in the water.",
+  "t": "ขนนกเขียนหนังสือของวิงกา (ดู เกี่ยวกับการเขียน) ที่ใครทำตกน้ำ"
  },
  "54076359fdc7": {
   "en": "Pink",
@@ -158,6 +310,10 @@
  "54132c44f968": {
   "en": "Tibou Soap",
   "t": "สบู่ทีบู"
+ },
+ "5743b7a74deb": {
+  "en": "Bait. Fish bite sooner on it for the next few casts.",
+  "t": "เหยื่อ ปลากินเบ็ดเร็วขึ้นในอีกไม่กี่ครั้งที่เหวี่ยง"
  },
  "5757b2155f92": {
   "en": "What the materials alone cost, shipping included, in Pearls. The range runs from the cheapest region to the most expensive; crafting costs come on top.",
@@ -171,9 +327,25 @@
   "en": "15 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "อีก 15 รายการในหน้านี้มีเฉพาะใน <button class=\"linklike\" data-go-bts>เบื้องหลัง</button>"
  },
+ "5b4142dffb38": {
+  "en": "A charm against drowning, Freeish folk say.",
+  "t": "เครื่องรางกันจมน้ำ ชาวฟรีอิชว่าอย่างนั้น"
+ },
+ "5c657b9fdddb": {
+  "en": "Girdol Tea",
+  "t": "ชาเกอร์ดอล"
+ },
+ "5c8559a3384d": {
+  "en": "White Ink",
+  "t": "หมึกขาว"
+ },
  "5ca532404946": {
   "en": "<strong>Wine/Mead Mug:</strong> gotta be fancy. Wood ~13 Pearls; Bone Wood ~16 Pearls; chitin ~23 Pearls; iron ~29 Pearls; steel ~2 Amethysts; gold ~3 Aquamarines.",
   "t": "<strong>แก้วไวน์/เหล้าน้ำผึ้ง:</strong> ต้องหรูหน่อย ไม้ ~13 เพิร์ล ไม้กระดูก ~16 เพิร์ล ไคติน ~23 เพิร์ล เหล็ก ~29 เพิร์ล เหล็กกล้า ~2 อเมทิสต์ ทอง ~3 อความารีน"
+ },
+ "5d309fe9bcdc": {
+  "en": "It is a nari gel, so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science - Nari Gels).",
+  "t": "มันเป็นเจลนาริ ชาวประมงจึงไม่ทำเอง ร้านเจลนาริเป็นคนทำ และถูกลงถ้าลูกค้าเอาเถามาเอง (ดู วิทยาศาสตร์ › เจลนาริ)"
  },
  "5d70259efbb0": {
   "en": "Inks/Dyes",
@@ -187,6 +359,22 @@
   "en": "A plain piece of charcoal ~0–2 Pearls; a charcoal stick ~7 Pearls; a refined charcoal stick ~30 Pearls",
   "t": "ถ่านธรรมดาหนึ่งชิ้น ~0–2 เพิร์ล แท่งถ่าน ~7 เพิร์ล แท่งถ่านชั้นดี ~30 เพิร์ล"
  },
+ "60819397e21c": {
+  "en": "Rope. Worth a pearl or two.",
+  "t": "เชือก มีค่าหนึ่งหรือสองเพิร์ล"
+ },
+ "60af67707e6c": {
+  "en": "Karkoi Scale Buttons",
+  "t": "กระดุมเกล็ดคาร์คอย"
+ },
+ "610d83257d90": {
+  "en": "Spent Nari Stone",
+  "t": "หินนาริที่ใช้แล้ว"
+ },
+ "619e9c02fc0a": {
+  "en": "A fish something bigger got to first. Its kind is whatever lives in the water it came from. Mostly an ocean find.",
+  "t": "ปลาที่ถูกอะไรที่ใหญ่กว่าชิงกินไปก่อน ชนิดของมันคืออะไรก็ตามที่อาศัยในน้ำที่มันมา ส่วนใหญ่เจอในทะเล"
+ },
  "635af13363af": {
   "en": "<strong>Bread Plate/Bowl:</strong> made of bread (~0–2 Pearls). It soaks up the juices of your food, and is given to the poor afterward.",
   "t": "<strong>จาน/ชามขนมปัง:</strong> ทำจากขนมปัง (~0–2 เพิร์ล) มันซับน้ำจากอาหาร และให้คนจนหลังจากนั้น"
@@ -194,6 +382,14 @@
  "64ae43e8fe76": {
   "en": "Cost",
   "t": "ราคา"
+ },
+ "66777a3566ad": {
+  "en": "~10 Pearls a bottle",
+  "t": "ขวดละ ~10 เพิร์ล"
+ },
+ "680af4953640": {
+  "en": "Jewelry, cheap but sellable.",
+  "t": "เครื่องประดับ ถูกแต่ขายได้"
  },
  "69f060ea9f2e": {
   "en": "Usually iron or another metal that can withstand the water pressure. Pull it, and water flows from the pipe.",
@@ -207,6 +403,14 @@
   "en": "Leather",
   "t": "หนัง"
  },
+ "6db928e70a71": {
+  "en": "Girdol flowers (See Flora &gt; Girdol) steeped at a road fire or an inn. Lemony and soothing for the stomach, but too much makes you sick.",
+  "t": "ดอกเกอร์ดอล (ดู พืช › เกอร์ดอล) แช่ชงที่กองไฟริมทางหรือที่โรงเตี๊ยม กลิ่นมะนาวและช่วยให้ท้องสงบ แต่กินมากไปจะไม่สบาย"
+ },
+ "6dc3c8bf30f4": {
+  "en": "The rarest find of all: someone's leather purse, lost to the water with the balls still inside.",
+  "t": "ของที่หายากที่สุด: กระเป๋าเงินหนังของใครสักคน ตกน้ำไปทั้งที่บอลยังอยู่ข้างใน"
+ },
  "6e66ce3ceef2": {
   "en": "53 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "อีก 53 รายการในหน้านี้มีเฉพาะใน <button class=\"linklike\" data-go-bts>เบื้องหลัง</button>"
@@ -218,6 +422,14 @@
  "6f557d075019": {
   "en": "Winga",
   "t": "วิงกา"
+ },
+ "6fb3db357385": {
+  "en": "A length of the Wood People's rubbery vine (See Beasts &gt; Wood People), which floated off. Used as rope.",
+  "t": "เถายางของวูดพีเพิลท่อนหนึ่ง (ดู สัตว์อสูร › วูดพีเพิล) ที่ลอยหลุดมา ใช้เป็นเชือก"
+ },
+ "726c92ad5c18": {
+  "en": "A fost stone (See Fost Stone) lying in the riverbed between Waterfall and Sanbi, where the rivers carry them down. It lights up near salt water.",
+  "t": "หินฟอสต์ (ดู หินฟอสต์) ที่อยู่บนท้องแม่น้ำระหว่างวอเตอร์ฟอลล์กับซันบี ที่แม่น้ำพัดมันลงมา มันเรืองแสงเมื่ออยู่ใกล้น้ำเค็ม"
  },
  "7414e4da6d8b": {
   "en": "Natural and Crafted Resources (World Lore illustration)",
@@ -239,6 +451,10 @@
   "en": "<strong>Picker:</strong> a two-pronged fork on one end and a spoon on the other. Each person commonly has their own and takes it with them; some decorate theirs or have their name carved on it to make it unique. Wood ~5 Pearls; Bone Wood ~10 Pearls; chitin ~17 Pearls; iron ~25 Pearls; steel ~1 Amethyst; gold ~1 Aquamarine.",
   "t": "<strong>พิกเกอร์:</strong> ส้อมสองง่ามที่ปลายข้างหนึ่งและช้อนที่อีกข้าง แต่ละคนมักมีของตัวเองและพกติดตัว บางคนตกแต่งหรือสลักชื่อไว้เพื่อให้เป็นของเฉพาะ ไม้ ~5 เพิร์ล ไม้กระดูก ~10 เพิร์ล ไคติน ~17 เพิร์ล เหล็ก ~25 เพิร์ล เหล็กกล้า ~1 อเมทิสต์ ทอง ~1 อความารีน"
  },
+ "7ca657654867": {
+  "en": "Somebody's own Picker, lost to the water. It is common for each person to have their own Picker and take it with them (See Picker), so it was likely missed.",
+  "t": "พิกเกอร์ส่วนตัวของใครสักคน ตกน้ำไป ปกติแต่ละคนจะมีพิกเกอร์ของตัวเองพกติดตัว (ดู พิกเกอร์) เจ้าของคงคิดถึงมันอยู่"
+ },
  "7d141a438f76": {
   "en": "<strong>Used for:</strong> construction and furniture; armor; weapons.",
   "t": "<strong>ใช้สำหรับ:</strong> การก่อสร้างและเฟอร์นิเจอร์ ชุดเกราะ อาวุธ"
@@ -254,6 +470,10 @@
  "7d8dcf0d9ced": {
   "en": "<strong>Longsword:</strong> iron ~1,464–1,644; steel ~2,160–2,340; Bone Wood ~611–1,277; chitin ~396–1,116.",
   "t": "<strong>ดาบยาว:</strong> เหล็ก ~1,464–1,644 เหล็กกล้า ~2,160–2,340 ไม้กระดูก ~611–1,277 ไคติน ~396–1,116"
+ },
+ "7fb508d22b77": {
+  "en": "Crafted from Junk",
+  "t": "ทำจากขยะ"
  },
  "80ae57ffe1d6": {
   "en": "~11 Pearls",
@@ -271,9 +491,17 @@
   "en": "Fost Lamp",
   "t": "ตะเกียงฟอสต์"
  },
+ "8421c22d4e5c": {
+  "en": "A torn strand of Rakuja vine, which grows only where it's cold (See Flora &gt; Rakuja). It turns up in cold waters, mostly in winter.",
+  "t": "เถาราคูจาที่ขาดมาเส้นหนึ่ง ซึ่งขึ้นเฉพาะที่ที่หนาว (ดู พืช › ราคูจา) พบในน้ำเย็น ส่วนใหญ่ในฤดูหนาว"
+ },
  "8564fe3b4b67": {
   "en": "Iron",
   "t": "เหล็ก"
+ },
+ "85782dc32441": {
+  "en": "Soggy Bread Plate",
+  "t": "จานขนมปังแฉะ"
  },
  "8613e2c6eb2d": {
   "en": "<strong>Tier II (Common Goods):</strong> expensive mineral resources (Nari stones, sapphires, aquamarines, amethysts); Black Honey; sigil rings; lower-quality armor and weapons; inks and dyes.",
@@ -283,6 +511,10 @@
   "en": "Wood, Bone Wood, chitin, iron, steel or gold",
   "t": "ไม้ ไม้กระดูก ไคติน เหล็ก เหล็กกล้า หรือทอง"
  },
+ "885e65033cd9": {
+  "en": "Gold Ring",
+  "t": "แหวนทอง"
+ },
  "8a2f4b2b3d66": {
   "en": "Chitin",
   "t": "ไคติน"
@@ -291,13 +523,33 @@
   "en": "Corals (Cruroland)",
   "t": "ปะการัง (ครูโรแลนด์)"
  },
+ "8f26361c584c": {
+  "en": "A lump of gold, washed into the water from who knows where. A rare find.",
+  "t": "ก้อนทองที่ถูกพัดลงน้ำมาจากไหนก็ไม่รู้ ของหาได้ยาก"
+ },
+ "8f34acda6a7f": {
+  "en": "A bottle of Sweetlake Bottled Water (See City &gt; Sweetlake Bottled Water), the snake oil salesman's water, still sealed.",
+  "t": "น้ำขวดสวีตเลกขวดหนึ่ง (ดู เมือง › น้ำขวดสวีตเลก) น้ำของพ่อค้ายาเถื่อน ยังไม่แกะซีล"
+ },
  "8fe87962b633": {
   "en": "Sweet Sting wax and ink dye",
   "t": "ขี้ผึ้งสวีตสติงและสีย้อมหมึก"
  },
+ "9003a102968d": {
+  "en": "A half-eaten fish (See Junk &amp; Treasure &gt; Half-eaten Fish) cut into strips on the spot.",
+  "t": "ปลาที่ถูกกินไปครึ่งตัว (ดู ขยะและสมบัติ › ปลาที่ถูกกินไปครึ่งตัว) หั่นเป็นเส้นตรงนั้นเลย"
+ },
  "91157d355643": {
   "en": "Wood People wood is very durable, with a dark red color, and gives off a strong, woody musk when soaked (see <a href=\"/lore/beasts/#wood-people\">Wood People</a>).",
   "t": "ไม้วูดพีเพิลทนทานมาก มีสีแดงเข้ม และส่งกลิ่นมัสก์ไม้แรงเมื่อแช่น้ำ (ดู <a href=\"/lore/beasts/#wood-people\">วูดพีเพิล</a>)"
+ },
+ "923c9200e9e6": {
+  "en": "A Bread Plate (See Bread Plate/Bowl) that ended up in the water instead of with the poor.",
+  "t": "จานขนมปัง (ดู จาน/ชามขนมปัง) ที่ไปจบในน้ำแทนที่จะไปถึงคนจน"
+ },
+ "929e5218c0e2": {
+  "en": "Topiela skin (See Fauna &gt; Topiela), tanned and laced with braided rope into a waterproof pouch.",
+  "t": "หนังโทเปียลา (ดู สัตว์ › โทเปียลา) ฟอกแล้วร้อยด้วยเชือกถักเป็นกระเป๋ากันน้ำ"
  },
  "92bf1c1e2196": {
   "en": "<strong>Beer Mug:</strong> getting drunk requires the proper tools. Wood ~15 Pearls; Bone Wood ~20 Pearls; chitin ~28 Pearls; iron ~35 Pearls; steel ~3 Amethysts; gold ~5 Aquamarines.",
@@ -311,21 +563,45 @@
   "en": "Plants mixed with salt and alcohol; some mix in wine, etc. A green syrup of mint, green tea and citrus that can numb your tongue if you use too much.",
   "t": "พืชผสมเกลือและแอลกอฮอล์ บางคนผสมไวน์ ฯลฯ น้ำเชื่อมสีเขียวรสมินต์ ชาเขียว และซิตรัส ที่อาจทำให้ลิ้นชาถ้าใช้มากเกินไป"
  },
+ "9392b80d0e94": {
+  "en": "None. Worth nothing, but the water is cleaner without it.",
+  "t": "ไม่มี ไม่มีค่าอะไร แต่ไม่มีมันน้ำก็สะอาดขึ้น"
+ },
  "9500b232835e": {
   "en": "A full set of armor (helmet, chest, arms and legs), materials alone, shipping included, in Pearls, from the cheapest region to the most expensive:",
   "t": "ชุดเกราะเต็มชุด (หมวก ลำตัว แขน และขา) วัสดุอย่างเดียว รวมค่าขนส่ง เป็นเพิร์ล จากภูมิภาคที่ถูกที่สุดถึงแพงที่สุด:"
+ },
+ "953ab9ab7ccb": {
+  "en": "Cocona Shell",
+  "t": "เปลือกโคโคนา"
+ },
+ "96e94b134f89": {
+  "en": "A copy of Forway and You, Forway's weekly journal (See City &gt; Forway and You), too soggy to read.",
+  "t": "ฟอร์เวย์แอนด์ยู วารสารรายสัปดาห์ของฟอร์เวย์ฉบับหนึ่ง (ดู เมือง › ฟอร์เวย์แอนด์ยู) เปียกจนอ่านไม่ได้"
  },
  "970e3bbf2f8b": {
   "en": "<strong>Dagger:</strong> iron ~293–329; steel ~432–468; Bone Wood ~122–255; chitin ~79–223.",
   "t": "<strong>มีดสั้น:</strong> เหล็ก ~293–329 เหล็กกล้า ~432–468 ไม้กระดูก ~122–255 ไคติน ~79–223"
  },
+ "99aab370b265": {
+  "en": "Hotasol Lantern",
+  "t": "ตะเกียงโฮตาซอล"
+ },
  "9a63061471e2": {
   "en": "Black Wood",
   "t": "ไม้ดำ"
  },
+ "9a9707be07da": {
+  "en": "None.",
+  "t": "ไม่มี"
+ },
  "9b445d328e30": {
   "en": "Natural &amp; Crafted Resources · #HusbandOutWorld",
   "t": "ทรัพยากรธรรมชาติและงานประดิษฐ์ · #HusbandOutWorld"
+ },
+ "9cb39c0f7a1e": {
+  "en": "Half-eaten Fish",
+  "t": "ปลาที่ถูกกินไปครึ่งตัว"
  },
  "9d680d4bfc10": {
   "en": "Wood People Paper",
@@ -343,6 +619,14 @@
   "en": "Keeps monsters at bay.",
   "t": "กันสัตว์ประหลาดให้ห่าง"
  },
+ "a4dc00b32312": {
+  "en": "None. Fishers toss it.",
+  "t": "ไม่มี ชาวประมงโยนทิ้ง"
+ },
+ "a646f119e945": {
+  "en": "Iron Ring",
+  "t": "แหวนเหล็ก"
+ },
  "a6c4186ee9cf": {
   "en": "~20–40 Pearls a bottle",
   "t": "~20–40 เพิร์ลต่อขวด"
@@ -355,13 +639,45 @@
   "en": "Bone Wood",
   "t": "ไม้กระดูก"
  },
+ "a8e2ab930230": {
+  "en": "The antifreeze gel squeezed from a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
+  "t": "เจลกันเยือกแข็งที่บีบจากเถาราคูจา (ดู พืช › ราคูจา และ ขยะและสมบัติ › เถาราคูจา) เถาสร้างมันขึ้นเมื่อรู้สึกถึงความหนาว เถาที่ดึงขึ้นจากน้ำเย็นจึงยังมีอยู่บ้าง"
+ },
+ "a9600f9a93f3": {
+  "en": "Everyone buys nari gels (See Science - Nari Gels), so their empty vials end up everywhere, the water included.",
+  "t": "ทุกคนซื้อเจลนาริ (ดู วิทยาศาสตร์ › เจลนาริ) ขวดเปล่าเลยไปโผล่ทุกที่ รวมทั้งในน้ำ"
+ },
+ "aa05656286d4": {
+  "en": "A plain iron ring someone lost to the water.",
+  "t": "แหวนเหล็กธรรมดาที่ใครทำหล่นน้ำ"
+ },
  "aae8079e464c": {
   "en": "The wood of the Black Sapphire Tree, a rare lone tree found between Flatland and Forway that looks dead and soaks up Soul Energy from its surroundings (see <a href=\"/lore/flora/#black-sapphire-tree\">Black Sapphire Tree</a>). Dark and dense, it keeps Soul Energy from leaking like no other wood, even better than Soul Wood; it's used with nari stones, sigils and Soul Energy containers to keep the Soul Energy from leaking. A single small or medium tree can cost a whole sapphire. Black wood badges are given to city officials, kingdom representatives and embassy representatives.",
   "t": "ไม้ของแบล็กแซฟไฟร์ทรี ต้นไม้เดี่ยวหายากที่พบระหว่างแฟลตแลนด์กับฟอร์เวย์ ซึ่งดูเหมือนตายแล้วและดูดซับพลังวิญญาณจากรอบตัว (ดู <a href=\"/lore/flora/#black-sapphire-tree\">แบล็กแซฟไฟร์ทรี</a>) ดำและหนาแน่น มันกันพลังวิญญาณรั่วไหลได้ไม่มีไม้ใดเทียบ ดีกว่าไม้โซลวูดเสียอีก ใช้กับหินนาริ ซิจิล และภาชนะพลังวิญญาณเพื่อไม่ให้พลังวิญญาณรั่วไหล ต้นเล็กหรือกลางต้นเดียวอาจราคาเท่าแซฟไฟร์ทั้งเม็ด บัตรประจำตัวไม้ดำมอบให้เจ้าหน้าที่เมือง ผู้แทนอาณาจักร และผู้แทนสถานทูต"
  },
+ "acf2e48ff225": {
+  "en": "~8 Pearls",
+  "t": "~8 เพิร์ล"
+ },
+ "ad4b77329ac7": {
+  "en": "Two lengths of the Wood People's rubbery vine (See Junk &amp; Treasure &gt; Rubbery Vine), braided by hand into a stronger rope. Fishers braid it from vines they pull out of the water.",
+  "t": "เถายางของวูดพีเพิลสองเส้น (ดู ขยะและสมบัติ › เถายาง) ถักด้วยมือเป็นเชือกที่เหนียวกว่า ชาวประมงถักจากเถาที่ดึงขึ้นจากน้ำ"
+ },
  "adbc3d28d91a": {
   "en": "<strong>Why gems are Tier II:</strong> sapphires, aquamarines and amethysts are the currency, and from a shipping and handling perspective, currency is a common good. Security is what makes it special: only Forway moves large amounts of currency between cities and kingdoms, in heavily fortified wagons, and for the bandits salivating over those wagons, it's basically Tier IV.",
   "t": "<strong>ทำไมอัญมณีอยู่ระดับ II:</strong> แซฟไฟร์ อความารีน และอเมทิสต์คือสกุลเงิน และในมุมการขนส่งและการจัดการ สกุลเงินคือสินค้าทั่วไป ความปลอดภัยต่างหากที่ทำให้มันพิเศษ: มีเพียงฟอร์เวย์ที่ขนสกุลเงินจำนวนมากระหว่างเมืองและอาณาจักร ในเกวียนที่ป้องกันแน่นหนา และสำหรับโจรที่น้ำลายไหลใส่เกวียนเหล่านั้น มันก็คือระดับ IV ดีๆ นี่เอง"
+ },
+ "ae4582a48f0f": {
+  "en": "Gold Nugget",
+  "t": "ก้อนทอง"
+ },
+ "ae77ca9c89ec": {
+  "en": "Rubbery Vine",
+  "t": "เถายาง"
+ },
+ "afafc05ed7d4": {
+  "en": "Rakuja Gel",
+  "t": "เจลราคูจา"
  },
  "b163ade34cf8": {
   "en": "Bagarisa fur and wood: a wooden toothbrush with stiff red bristles.",
@@ -375,17 +691,45 @@
   "en": "Armor",
   "t": "ชุดเกราะ"
  },
+ "b20e026f418f": {
+  "en": "Black Ink",
+  "t": "หมึกดำ"
+ },
  "b2602a6c00ce": {
   "en": "Made from",
   "t": "ทำจาก"
+ },
+ "b327ffbac23a": {
+  "en": "None. Some use it as a cup or a lantern's shell.",
+  "t": "ไม่มี บางคนใช้เป็นถ้วยหรือโคมตะเกียง"
+ },
+ "b37feb8a981b": {
+  "en": "A sharper fish hook.",
+  "t": "ตะขอตกปลาที่คมกว่า"
+ },
+ "b3a8933f3754": {
+  "en": "Somebody's False Teeth",
+  "t": "ฟันปลอมของใครสักคน"
  },
  "b406fb57b29f": {
   "en": "Black",
   "t": "ดำ"
  },
+ "b46ab3d658ab": {
+  "en": "Leather Bag of Balls",
+  "t": "ถุงหนังใส่ลูกบอล"
+ },
  "b569f8e73d21": {
   "en": "Winga beaks and claws, ground up with other beaks and claws. They all have to be strengthened by a Winga before they're removed, and the effect lasts for years before it starts to wear off (see <a href=\"/lore/fauna/#winga-pink-winga\">Winga</a>). Used to make tools that \"cut through anything\", since the dust makes them as hard as diamond: usually a coating is applied, then replaced every few years.",
   "t": "จะงอยปากและกรงเล็บวิงกา บดรวมกับจะงอยปากและกรงเล็บอื่นๆ ทั้งหมดต้องถูกวิงกาเสริมความแข็งไว้ก่อนถูกถอดออก และผลจะคงอยู่หลายปีก่อนเริ่มจางลง (ดู <a href=\"/lore/fauna/#winga-pink-winga\">วิงกา</a>) ใช้ทำเครื่องมือที่ “ตัดผ่านได้ทุกอย่าง” เพราะผงทำให้มันแข็งเท่าเพชร: ปกติจะเคลือบสาร แล้วเปลี่ยนใหม่ทุกไม่กี่ปี"
+ },
+ "bb107c68aa3e": {
+  "en": "Or set by hand: a loose pearl in a plain iron ring (See Crafted from Junk).",
+  "t": "หรือทำเอง: ไข่มุกร่วงหนึ่งเม็ดใส่แหวนเหล็กธรรมดา (ดู ทำจากขยะ)"
+ },
+ "bb819b149245": {
+  "en": "Sold to lamp makers, or set in a lamp by hand (See Fost Lamp).",
+  "t": "ขายให้ช่างทำตะเกียง หรือใส่ในตะเกียงเอง (ดู ตะเกียงฟอสต์)"
  },
  "bbfdc67480be": {
   "en": "<strong>Bow:</strong> iron ~586–658; steel ~864–936; Bone Wood ~244–511; chitin ~158–446.",
@@ -395,25 +739,85 @@
   "en": "Soul Wood ~22–102 Pearls; Black Wood ~62–158 Pearls (materials and shipping)",
   "t": "ไม้โซลวูด ~22–102 เพิร์ล ไม้ดำ ~62–158 เพิร์ล (วัสดุและค่าขนส่ง)"
  },
+ "be3b58cc65f3": {
+  "en": "Old Boot",
+  "t": "รองเท้าบูตเก่า"
+ },
+ "be6eb603dd00": {
+  "en": "Sold in bulk to be melted into glass. Stone buyers in the kingdoms' capitals pay the most for them.",
+  "t": "ขายเหมาไปหลอมเป็นแก้ว ผู้รับซื้อหินในเมืองหลวงของอาณาจักรให้ราคาสูงสุด"
+ },
  "c2f03233d800": {
   "en": "Lapis lazuli, mined just like amethyst",
   "t": "ลาพิสลาซูลี ขุดแบบเดียวกับอเมทิสต์"
+ },
+ "c42950c08f9a": {
+  "en": "Eating, once it's washed. Some decorate theirs to make it unique.",
+  "t": "ใช้กินข้าว หลังล้างแล้ว บางคนตกแต่งของตัวเองให้ไม่เหมือนใคร"
  },
  "c4b60d49642e": {
   "en": "Writing Related",
   "t": "เกี่ยวกับการเขียน"
  },
+ "c772f91a0427": {
+  "en": "Sold for its gold.",
+  "t": "ขายเป็นทอง"
+ },
+ "c86f63d0f921": {
+  "en": "Luchuka teeth (See Fauna &gt; Luchuka) tied to a braided rope (See Braided Rope) into a fish hook.",
+  "t": "ฟันลูชูกา (ดู สัตว์ › ลูชูกา) ผูกกับเชือกถัก (ดู เชือกถัก) ทำเป็นตะขอตกปลา"
+ },
+ "c9c422e62c76": {
+  "en": "A Nari stone that has been used up: clear and diamond-like once its blue hue fades (See Beasts &gt; Nari Stones). Some chuck them as waste, the water included.",
+  "t": "หินนาริที่ใช้หมดแล้ว ใสเหมือนเพชรเมื่อสีฟ้าจางไป (ดู สัตว์อสูร › หินนาริ) บางคนโยนทิ้งเป็นขยะ รวมทั้งในน้ำ"
+ },
  "ca06fcec99c8": {
   "en": "Water System Pull-Gate Handle",
   "t": "ด้ามดึงประตูน้ำของระบบน้ำ"
+ },
+ "ca555c7a1708": {
+  "en": "Jewelry. Sold to anyone who buys gold.",
+  "t": "เครื่องประดับ ขายให้ใครก็ได้ที่รับซื้อทอง"
+ },
+ "cbebb4b69f8b": {
+  "en": "Worn, or sold.",
+  "t": "สวมใส่ หรือขาย"
+ },
+ "cc3283496c5c": {
+  "en": "What fishers pull out of the water besides fish. Most of it is junk; now and then, something someone lost.",
+  "t": "สิ่งที่ชาวประมงดึงขึ้นมาจากน้ำนอกจากปลา ส่วนใหญ่เป็นขยะ นานๆ ทีก็เป็นของที่ใครทำหาย"
  },
  "ccbd5f06d3c9": {
   "en": "~10 Pearls",
   "t": "~10 เพิร์ล"
  },
+ "ce36c9f64d3b": {
+  "en": "Dried Botoruka frills (See Fauna &gt; Botoruka) tied with braided rope. Love charms like these sell in Deltacross.",
+  "t": "ระบายโบโทรูกาตากแห้ง (ดู สัตว์ › โบโทรูกา) มัดด้วยเชือกถัก เครื่องรางความรักแบบนี้ขายได้ในเดลตาครอส"
+ },
+ "d040986eaf83": {
+  "en": "A gold ring someone lost to the water. A rare find.",
+  "t": "แหวนทองที่ใครทำตกน้ำ ของหาได้ยาก"
+ },
+ "d08ed89b9c4b": {
+  "en": "A set of false teeth, found in a Tainhamu's pouch when the fish is cleaned (See Fauna &gt; Tainhamu).",
+  "t": "ฟันปลอมชุดหนึ่ง เจอในกระพุ้งแก้มของไทนยามูตอนทำความสะอาดปลา (ดู สัตว์ › ไทนยามู)"
+ },
  "d0ae9aaba06a": {
   "en": "Morika’s Armor",
   "t": "ชุดเกราะของโมริกะ"
+ },
+ "d1d5c77359d4": {
+  "en": "Money. Finders keepers.",
+  "t": "เงิน ใครเจอก็ได้ไป"
+ },
+ "d28be5b387ad": {
+  "en": "None. It was never worth its price anyway.",
+  "t": "ไม่มี ยังไงมันก็ไม่เคยคุ้มราคาอยู่แล้ว"
+ },
+ "d4788e303956": {
+  "en": "A Cocona shell someone let go into the stream after a drink, as Deltacross's Drink Floaters do (See City &gt; Deltacross). They drift down the rivers and the delta.",
+  "t": "เปลือกโคโคนาที่ใครสักคนปล่อยลงลำธารหลังดื่ม แบบที่คนลอยเครื่องดื่มของเดลตาครอสทำ (ดู เมือง › เดลตาครอส) มันลอยลงตามแม่น้ำและสามเหลี่ยมปากแม่น้ำ"
  },
  "d4b2c60f333d": {
   "en": "Black, fist-sized stones that form in the irradiated zones of Hifuna, with glowing colors inside that tell what powers they will likely grant. Whoever replaces their heart with one becomes undead, if they survive the binding. Forway has banned them. See <a href=\"/lore/walking-heart/\">Walking Heart Interface</a>.",
@@ -423,17 +827,49 @@
   "en": "Flowers",
   "t": "ดอกไม้"
  },
+ "d4ff813b5c93": {
+  "en": "Buttons and trinkets, sold to tailors.",
+  "t": "กระดุมและของจุกจิก ขายให้ช่างตัดเสื้อ"
+ },
  "d51ab0c09f09": {
   "en": "Soul Wood",
   "t": "ไม้โซลวูด"
+ },
+ "d51e11363c97": {
+  "en": "Soggy Forway and You",
+  "t": "ฟอร์เวย์แอนด์ยูที่เปียกโชก"
  },
  "d5a4bf79be82": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Legacy/Behind The Scenes/World Lore/Natural and Crafted Resources.md</a>",
   "t": "แหล่งที่มา: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Legacy/Behind The Scenes/World Lore/Natural and Crafted Resources.md</a>"
  },
+ "d5ae16eef501": {
+  "en": "A real pearl, not the coin, found loose in the mud.",
+  "t": "ไข่มุกแท้ ไม่ใช่เหรียญเพิร์ล หล่นอยู่ในโคลน"
+ },
+ "d7215bfb02d6": {
+  "en": "Someone's Picker",
+  "t": "ไม้จิ้มฟันของใครสักคน"
+ },
  "d8169782b57c": {
   "en": "Material",
   "t": "วัสดุ"
+ },
+ "d91dec598793": {
+  "en": "Writing, in black.",
+  "t": "ใช้เขียน สีดำ"
+ },
+ "d9723b0dde68": {
+  "en": "Sweetlake Bottled Water",
+  "t": "น้ำดื่มบรรจุขวดสวีตเลก"
+ },
+ "da970cfce379": {
+  "en": "None. Some take it for the glass.",
+  "t": "ไม่มี บางคนเก็บไปเพราะแก้ว"
+ },
+ "dacd4599988d": {
+  "en": "Scraps or bait. Worth very little.",
+  "t": "เศษหรือเหยื่อ แทบไม่มีค่า"
  },
  "db530238cd9e": {
   "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk.",
@@ -455,13 +891,41 @@
   "en": "Goods are sorted into four tiers, which set how much it costs to ship them (see <a href=\"/lore/economy/\">Economy</a>).",
   "t": "สินค้าถูกแบ่งเป็นสี่ระดับ ซึ่งกำหนดค่าขนส่ง (ดู <a href=\"/lore/economy/\">เศรษฐกิจ</a>)"
  },
+ "e7f966426e8f": {
+  "en": "Writing, in white.",
+  "t": "ใช้เขียน สีขาว"
+ },
+ "e885d09c6736": {
+  "en": "White coral (See Junk &amp; Treasure &gt; White Coral) ground fine and bottled in an empty nari gel vial (See Junk &amp; Treasure &gt; Empty Nari Gel Vial). The same ink an Ink/Wax Crafter makes from Cruroland corals (See Inks/Dyes), bottled in whatever glass is at hand.",
+  "t": "ปะการังขาว (ดู ขยะและสมบัติ › ปะการังขาว) บดละเอียดแล้วบรรจุในขวดเจลนาริเปล่า (ดู ขยะและสมบัติ › ขวดเจลนาริเปล่า) หมึกแบบเดียวกับที่ช่างทำหมึก/ครั่งทำจากปะการังครูโรแลนด์ (ดู หมึก/สีย้อม) บรรจุในขวดแก้วอะไรก็ได้ที่มี"
+ },
+ "e91e014ba04b": {
+  "en": "Rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.",
+  "t": "ทาที่รอกตกปลา ความหนาวจะไม่เข้าสาย ตกปลาในหิมะเลยไม่ยากกว่าปกติ"
+ },
  "e9a14adf2735": {
   "en": "Full set",
   "t": "ทั้งชุด"
  },
+ "e9bed021a880": {
+  "en": "Rope for mooring, nets and lashing. Worth more than the loose vines.",
+  "t": "เชือกผูกเรือ ทำแห เชือกมัด มีค่ามากกว่าเถาเดี่ยวๆ"
+ },
+ "ecd4c704f1a0": {
+  "en": "A boot someone lost to the water. Fishers pull one up now and then, more often in the ocean.",
+  "t": "รองเท้าบูตที่ใครทำตกน้ำ ชาวประมงดึงขึ้นมาได้เป็นครั้งคราว ในทะเลบ่อยกว่า"
+ },
  "ecdda59aea5e": {
   "en": "Item",
   "t": "สิ่งของ"
+ },
+ "ed2668e2c910": {
+  "en": "What fishers make on the road from what they pull out of the water, the parts of their catch and what they forage along the way (See Junk &amp; Treasure, Fauna, Flora, and Professions &gt; Fisherman). Nari gels aren't among them: a fisher brings the ingredients to a Nari Gel shop (See Science - Nari Gels).",
+  "t": "สิ่งที่ชาวประมงทำระหว่างทางจากของที่ดึงขึ้นจากน้ำ ชิ้นส่วนของปลาที่จับได้ และสิ่งที่หาได้ตามทาง (ดู ขยะและสมบัติ สัตว์ พืช และ อาชีพ › ชาวประมง) เจลนาริไม่อยู่ในนี้ ชาวประมงนำวัตถุดิบไปที่ร้านเจลนาริ (ดู วิทยาศาสตร์ › เจลนาริ)"
+ },
+ "ed60b957a19c": {
+  "en": "A musical whistle.",
+  "t": "นกหวีดดนตรี"
  },
  "ee432e447835": {
   "en": "~12 Pearls",
@@ -471,6 +935,10 @@
   "en": "~28 Pearls",
   "t": "~28 เพิร์ล"
  },
+ "f23cb9a86782": {
+  "en": "A necklace or a bracelet someone lost to the water. A rare find.",
+  "t": "สร้อยคอหรือกำไลที่ใครทำตกน้ำ ของหาได้ยาก"
+ },
  "f32d0645a833": {
   "en": "Weapons",
   "t": "อาวุธ"
@@ -479,9 +947,25 @@
   "en": "~20 Pearls, plus tubing",
   "t": "~20 เพิร์ล บวกท่อ"
  },
+ "f3addd70eeec": {
+  "en": "A collar of stones gathered from the bottom of the sea: Sanbi's Soul Send Away ritual puts one around the neck of the dead (See Kingdoms &gt; Sanbi &gt; Burial). Now and then the sea gives one back.",
+  "t": "สร้อยคอหินที่เก็บจากก้นทะเล: พิธีส่งวิญญาณของซันบีจะสวมให้ผู้ตายหนึ่งเส้น (ดู อาณาจักร › ซันบี › การฝังศพ) นานๆ ทีทะเลก็คืนมาสักเส้น"
+ },
+ "f3fce9fd7810": {
+  "en": "Empty Nari Gel Vial",
+  "t": "ขวดเจลนาริเปล่า"
+ },
+ "f4673655f803": {
+  "en": "Botoruka Love Charm",
+  "t": "เครื่องรางความรักโบโทรูกา"
+ },
  "f596d7e234c5": {
   "en": "A mixture of bone, iron, ground Nari and Greenbread fruit core. Less flexible than most wood, but it lasts much longer, and mixed with other materials, it can be made more flexible for armor and weapons.",
   "t": "ส่วนผสมของกระดูก เหล็ก นาริบด และแกนผลกรีนเบรด ยืดหยุ่นน้อยกว่าไม้ส่วนใหญ่ แต่ทนทานกว่ามาก และเมื่อผสมกับวัสดุอื่น ทำให้ยืดหยุ่นขึ้นสำหรับชุดเกราะและอาวุธได้"
+ },
+ "f6b32d5b0942": {
+  "en": "~60 Pearls",
+  "t": "~60 เพิร์ล"
  },
  "f709e0f9691d": {
   "en": "Winga Dust",
@@ -495,8 +979,24 @@
   "en": "Steel",
   "t": "เหล็กกล้า"
  },
+ "fa062b369682": {
+  "en": "A piece of white coral, the kind used for white ink (See Inks/Dyes). Found near Cruroland.",
+  "t": "ปะการังขาวชิ้นหนึ่ง ชนิดที่ใช้ทำหมึกขาว (ดู หมึก/สีย้อม) พบใกล้ครูโรแลนด์"
+ },
  "fb764acb28a3": {
   "en": "<strong>Light source:</strong> it needs water and salt to work. There's no wick, flame or smoke; the hissing a lit fost stone makes is the water and salt reacting with the stone, which gives off light and steam.",
   "t": "<strong>แหล่งแสง:</strong> มันต้องการน้ำและเกลือจึงจะทำงาน ไม่มีไส้ เปลวไฟ หรือควัน เสียงฉ่าที่หินฟอสต์ที่จุดอยู่ทำคือน้ำและเกลือทำปฏิกิริยากับหิน ซึ่งปล่อยแสงและไอน้ำออกมา"
+ },
+ "fcd9c710db45": {
+  "en": "Pearl Ring",
+  "t": "แหวนไข่มุก"
+ },
+ "fd3c27bbe56e": {
+  "en": "Worth a little to anyone who works with the vine.",
+  "t": "มีค่านิดหน่อยสำหรับคนที่ทำงานกับเถานี้"
+ },
+ "ffbf92d488f2": {
+  "en": "Hotasol glow, the belly paste for night lamps (See Fauna &gt; Hotasol), sealed in an empty nari gel vial or a Cocona shell. It glows without oil or flame.",
+  "t": "แสงของโฮตาซอล ครีมจากท้องสำหรับตะเกียงกลางคืน (ดู สัตว์ › โฮตาซอล) ปิดผนึกในขวดเจลนาริเปล่าหรือเปลือกโคโคนา เรืองแสงได้โดยไม่ต้องใช้น้ำมันหรือไฟ"
  }
 }

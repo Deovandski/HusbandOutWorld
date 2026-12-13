@@ -3,6 +3,10 @@
   "en": "Buhraies Plains East Dip",
   "t": "ブライエス平原イースト・ディップ"
  },
+ "028bd463a38a": {
+  "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
+  "t": "<strong>ホワイトランド海</strong>：南の外海、極へ向かう。"
+ },
  "04aaf03148bf": {
   "en": "Created by the Buhraies to change the island's climate and keep the Lishies at bay (which didn't work in the long run).",
   "t": "島の気候を変えてリシエスを寄せつけないために、ブライエスが作った（長い目で見るとうまくいかなかった）。"
@@ -11,13 +15,37 @@
   "en": "See Sweet Sting.",
   "t": "スイートスティングを参照。"
  },
+ "09f0a988340e": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). At the base of the mountain. Only locals, adventurers and the rare traveler camp there.",
+  "t": "パールランクの宿（ホステルや安ホテル）。山のふもとにある。野営するのは地元の人と冒険者、それにまれな旅人だけ。"
+ },
  "0cad55d8c94a": {
   "en": "One of the largest chambers rumored to exist deep underground. Finding chunks of minerals, nari included, is a given there; getting there is the hardest and most dangerous part. The Queen Nari Worm is rumored to live there.",
   "t": "地下深くに存在すると噂される最大級の空間のひとつ。ナリを含む鉱物の塊はそこで必ず見つかる。たどり着くことこそが最も難しく危険な部分だ。ナリワームの女王がそこに住んでいると噂されている。"
  },
+ "0f7601a49e30": {
+  "en": "<strong>Depth</strong>: every water has up to four layers a fish can live in.\n<ul>\n<li><strong>Shore</strong>: Docks, banks, rocks, river mouths.</li>\n<li><strong>Shallows</strong>: Bays and near the coast: the pale blue on the map.</li>\n<li><strong>Open water</strong>: Away from land: the mid blue.</li>\n<li><strong>The Deep</strong>: The dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing.</li>\n</ul>\n",
+  "t": "<strong>深さ</strong>：どの水域にも、魚が住める層が最大で四つある。\n<ul>\n<li><strong>岸</strong>：桟橋、土手、岩場、河口。</li>\n<li><strong>浅瀬</strong>：湾と海岸近く：地図の薄い青。</li>\n<li><strong>外洋</strong>：陸から離れた所：中くらいの青。</li>\n<li><strong>ザ・ディープ</strong>：濃い青の海溝：ミッドウォーターの中央、アザーサイド海峡、ニューランド・クロッシング。</li>\n</ul>"
+ },
+ "1581decf96dc": {
+  "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. The radiation poisoning also leeched into the ocean, mostly to the right (east) of Hifuna, and spread through the ecosystem over time; nothing controls who goes in or out of Hifuna (see Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>). It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
+  "t": "5,215 B.G. ごろ、フィナイエスは自らを犠牲にして、北と南の大陸の間に障壁を作った。ヒフナだ。放射性の残りかすが地元の生態系に染みこみ、種の DNA を変えて、地元の生き物をずっと攻撃的で食用に向かないものにした。放射線の毒は海にも染み出し、主にヒフナの右（東）へ広がって、時とともに生態系に行き渡った。ヒフナに出入りする者を管理するものは何もない（<a href=\"/lore/beasts/\">魔獣</a>のハッシュ {X} を参照）。ウォーキングハートの石ができるのもここだ。ヒフナに混ざり込んだ放射線を浴びた岩で、ブライエスが 2,450 B.G. ごろに発見した。"
+ },
  "15e532445c62": {
   "en": "Woodland",
   "t": "ウッドランド"
+ },
+ "163ce67f2045": {
+  "en": "<strong>Newland Crossing</strong>: The open ocean east, toward Newland.",
+  "t": "<strong>ニューランド・クロッシング</strong>：東の外海、ニューランドへ向かう。"
+ },
+ "183d09f04d3f": {
+  "en": "The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers.",
+  "t": "ガンデュー、フラットランド、サンデスを結ぶ砂漠の道の中継所：七つの塔。"
+ },
+ "1c8d313e0e0d": {
+  "en": "The lakes, rivers, bays and seas of the map, each with its own name. The Interactive World Map shows where each one lies.",
+  "t": "地図の湖、川、湾、海で、それぞれに名前がある。インタラクティブ世界地図で、それぞれの場所がわかる。"
  },
  "1f5f1ae20689": {
   "en": "Snow Houses",
@@ -31,9 +59,41 @@
   "en": "Buhraies Plains",
   "t": "ブライエス平原"
  },
+ "263d5bcf1c5a": {
+  "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
+  "t": "<strong>アルデメリ・リーチ</strong>：アルデメリの岬とエンドレスフォグの間、サンビ王国の東の海。"
+ },
  "29f9154f4ee6": {
   "en": "\"Today's Castle Mood\"",
   "t": "「今日の城の気分」"
+ },
+ "2bc13dd6bd78": {
+  "en": "Water Regions",
+  "t": "水域"
+ },
+ "2c4df779136b": {
+  "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
+  "t": "<strong>サンビ湾</strong>：サンビの前、ノースポイントからソルトウォーターを過ぎてファストウォーターまで、そしてフォストウォーターへ上る入り江。"
+ },
+ "2f1983f64283": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.",
+  "t": "パールランクの宿（ホステルや安ホテル）。トンネルから入る、古い雪の家のひとつ。居心地のいい古い場所だ。泊まる場所というより、道中で人が使う目印兼寝床で、エベレストの登山者なら誰もが知っている地点のようなものだ。"
+ },
+ "3696a9c63511": {
+  "en": "Behind the Scenes · full notes",
+  "t": "舞台裏 · 全ノート"
+ },
+ "383b4d18ef4d": {
+  "en": "<strong>Cruro Swamps</strong>: The swamps and channels of the Cruro lands, from Sanbi to Tastyleaf.",
+  "t": "<strong>クルロ湿地</strong>：サンビからテイスティリーフまで、クルロの地の湿地と水路。"
+ },
+ "38fa4f6d34b3": {
+  "en": "<strong>Lishin Ruins:</strong> the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.",
+  "t": "<strong>リシン遺跡：</strong>リシエスの古代都市の残骸で、見るべきものはほとんど残っていない。今では道を見つけるための目印でしかなく、たいてい中に隠れて旅人を襲う盗賊を警戒しながら使われる。ほとんどはフォーウェイのまわりの土地に散らばった古いもので、人は行き帰りの道中にそれを目にする。"
+ },
+ "39ec4ee5ade5": {
+  "en": "About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.",
+  "t": "そこには実際に 2,500 人ほどが暮らしている。フライアの凍える寒さで魔獣の危険がないのと、気候はいいがまわりじゅうヒフナの魔獣なのと、どっちがましかはわからない。毒はお好みでどうぞ。どうやら凍える寒さのほうがいい人も十分いるらしい。フライアにいるのが犯罪者ばかりというわけではないが、相関ははっきりある。大使館はない。人型の種族が使うのはオールド・フライアのほうだ。"
  },
  "3e3eae749772": {
   "en": "A piece of land west of Sweetlake: a densely populated forest. Loads of Trunk People (see Beasts) are found here; they seem to grow more active the farther southwest you go, almost as if they'd been trained to keep humans out. Large flowers grow here too.",
@@ -43,9 +103,29 @@
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland…",
   "t": "世界の未開の地と遺跡：アルデメリ、バヒュム、ブライエス・プレーンズ、エンドレスボイル、フライア、ヒフナ、ルークウォーム、リシン、ナリ・カヴァーンズ、ニューランド…"
  },
+ "4298120cb23d": {
+  "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
+  "t": "<strong>バッドウォーター</strong>：ヒフナの右手の海。"
+ },
+ "48e8912d9973": {
+  "en": "Points Of Interests",
+  "t": "見どころ"
+ },
+ "492e7a9cc380": {
+  "en": "<strong>Fogwater</strong>: The waters around Endlessfog's island and its eastern islets.",
+  "t": "<strong>フォグウォーター</strong>：エンドレスフォグの島と、その東の小島のまわりの海。"
+ },
+ "4a13b28a7806": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). The barn did not survive the fire, but it was rebuilt in the same place. No one runs it. Basically it's a group effort, so don't expect much out of it: it's more like a shared hippie community than anything.",
+  "t": "パールランクの宿（ホステルや安ホテル）。納屋は火事で焼け残らなかったが、同じ場所に建て直された。誰も運営していない。基本的にみんなで持ち寄って回しているので、多くは期待しないこと。何よりも、ヒッピーの共同生活みたいなものだ。"
+ },
  "4ad45a950d92": {
   "en": "In the mountains around Blood City (see Nari Worms for their history, and Blood City for more). Some humans come here to mine other minerals, but they have to be careful: too much noise irritates the worms and causes tremors.",
   "t": "ブラッド・シティの周りの山々にある（その歴史はナリワームを、詳しくはブラッド・シティを参照）。ほかの鉱物を掘りに来る人間もいるが、気をつけなければならない。音を立てすぎると虫たちがいら立ち、揺れが起きるのだ。"
+ },
+ "4cdcf0eff821": {
+  "en": "Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks.\n<ul>\n<li>Forway's and Gandew's markets pay the most for a shiny fish, for the looks, and Freeish's pay more too, if less. Everywhere else it sells like any other fish. Cruros dislike them, and would rather have a Hash fish.\n<ul>\n<li>Roughly, depending on several factors: about 1 fish in 4 from Fost Run is shiny; Forway and Gandew pay double for one, Freeish one and a half times; a Cruro counts one at about a quarter of a plain fish.</li>\n</ul>\n</li>\n</ul>\n",
+  "t": "フォスト・ランの魚は、自分のもっと光沢のある版に育つ。光沢のある見た目になるだけで、食感や身には影響しない。純粋に見た目のために、そちらを好む商人や人もいる。\n<ul>\n<li>いちばん高い値をつけるのはフォーウェイとガンデューの市場で、フリーイッシュの市場もそれよりは低いが高めに払う。ほかの場所ではふつうの魚と同じ値で売れる。クルロは色違いの魚を嫌い、ハッシュの魚のほうをほしがる。\n<ul>\n<li>おおよそで、いくつかの条件しだい：フォスト・ランの魚のおよそ4匹に1匹が色違い。フォーウェイとガンデューは倍額、フリーイッシュは1.5倍を払う。クルロは色違いをふつうの魚のおよそ4分の1に数える。</li>\n</ul>\n</li>\n</ul>"
  },
  "4ec16ab22d74": {
   "en": "Lands",
@@ -54,6 +134,10 @@
  "5002c6587bc2": {
   "en": "No Door Lodge",
   "t": "ノー・ドア・ロッジ"
+ },
+ "507a1998057b": {
+  "en": "A place to sleep at amethyst level (average lodging). In the nearby village. On a day the Moody Castle is in a bad mood, it's shut down.",
+  "t": "アメジストランクの宿（ふつうの宿）。近くの村にある。気分屋の城の機嫌が悪い日は閉まる。"
  },
  "520c94182da2": {
   "en": "Visual reference:",
@@ -67,6 +151,10 @@
   "en": "<strong>The Ancient Plaza:</strong> a small plaza surrounded by several buildings.",
   "t": "<strong>古代の広場：</strong>いくつかの建物に囲まれた小さな広場。"
  },
+ "5927767981b8": {
+  "en": "<strong>Sweetlake</strong>: The lake in the far west, and its streams along the roads near Blood.",
+  "t": "<strong>スイートレイク</strong>：遠い西の湖と、ブラッド近くの道沿いを流れるその小川。"
+ },
  "5940031df0c3": {
   "en": "Hifuna",
   "t": "ヒフナ"
@@ -78,6 +166,14 @@
  "5cb173bcde2b": {
   "en": "Moody Castle",
   "t": "気分屋の城"
+ },
+ "5d3f2f616a86": {
+  "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
+  "t": "<strong>トレリデメ海</strong>：ブライエス・プレーンズの上、標高2kmにある湖群で、トレリデメとウィンガレストのまわりに広がる。本当は海ではなく、名前だけの海。"
+ },
+ "5e977000c556": {
+  "en": "<strong>Lukewarm Lake</strong>: Between Flatland and Bahyum; its north end meets Fuhrair and Hifuna.",
+  "t": "<strong>ルークウォーム湖</strong>：フラットランドとバヒュムの間。北の端はフライアとヒフナに接する。"
  },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
@@ -95,9 +191,17 @@
   "en": "Boiling Lake",
   "t": "沸騰湖"
  },
+ "6af306bcf4c1": {
+  "en": "Forway's own fishing is the shore at Forway's lighthouse, on Midwater.",
+  "t": "フォーウェイ自身の釣り場は、ミッドウォーターに面したフォーウェイの灯台下の岸だ。"
+ },
  "6e8f5967bab6": {
   "en": "An island with several Sweet Sting nests: extremely dangerous unless you're properly equipped (dressed in a Sweet Sting costume). Big flowers that evolved alongside the Sweet Sting live there.",
   "t": "いくつものスイートスティングの巣がある島。ちゃんとした装備（スイートスティングの衣装を着ること）がなければきわめて危険だ。スイートスティングとともに進化した大きな花がそこに生えている。"
+ },
+ "6eef6648406c": {
+  "en": "None",
+  "t": "なし"
  },
  "700976fe5825": {
   "en": "<strong>Visual references</strong> (much bigger):",
@@ -111,9 +215,33 @@
   "en": "Land (World Lore illustration)",
   "t": "土地（世界観イラスト）"
  },
+ "7466d8b053dd": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). The people that were shipped to Hifuna created the camp. Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity.",
+  "t": "パールランクの宿（ホステルや安ホテル）。ヒフナに送られた人たちがこの野営地を作った。出ていく者もいる。二度と姿を見せない者もいれば、文明に戻っても、身元を偽るためにずっとナリジェルをつけていなければならない者もいる。"
+ },
+ "750d02597290": {
+  "en": "Sunpathing",
+  "t": "サンパシング"
+ },
  "79ff935c59da": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>",
   "t": "出典：<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>"
+ },
+ "7be7eba822b4": {
+  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, near Sundeath and in Flatland's oasis.",
+  "t": "<strong>ミッドリッジの池</strong>：砂漠と森の境、サンデスの近くとフラットランドのオアシスにある池。"
+ },
+ "7d31a36da82c": {
+  "en": "<strong>Freeish Bay</strong>: The rivers around Freeish, down to the coast.",
+  "t": "<strong>フリーイッシュ湾</strong>：フリーイッシュのまわりから海岸まで下る川。"
+ },
+ "7ec2ebb7ad38": {
+  "en": "The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.",
+  "t": "最大のフライエスの文明で、今はほぼ見捨てられている。たいていの者には寒すぎて高すぎるが、その危険と、そこに転がっている貴重品のために、今でも足を踏み入れる者がいる。フォーウェイはさらに情報を集めるために捜索隊を送っていて、いくつかの地域には隠された科学観測所が点在している。"
+ },
+ "80dd19dce907": {
+  "en": "<strong>Fost Run</strong>: The river from the fall at Waterfall down to Fostwater's harbor.",
+  "t": "<strong>フォスト・ラン</strong>：ウォーターフォールの滝から、フォストウォーターの港まで下る川。"
  },
  "82aae5e9862d": {
   "en": "The Buhraies built Bahyum as their biggest research station ever (about 1,500 to 855 B.G.), trying to create an automated army factory, but they struggled to control it: it always had a life of its own. Around 855 B.G., a coordinated attack by the Lishies and the Naked Bruntos (humans), plus sabotage inside the castle, put the Buhraies in a pinch. Now a moody castle is basically all that remains, after Wood People and humans destroyed or ransacked most things. A nearby village of the same name exists thanks to the flow of adventurers.",
@@ -123,6 +251,10 @@
   "en": "Around 3,150 B.G., the Great Sea War destroyed part of it: the East Dip lost the most land in that invasion, and the later repairs, by a different generation, didn't match the original ratios and practices. Around 1,650 B.G., the Naked Bruntos made it crumble, and Wood People fell and slowly began to spread. The humans the Buhraies brought onto the plains later found their way out through the unstable East Dip. Like this, but much bigger and taller:",
   "t": "3,150 B.G. ごろ、大海戦がその一部を破壊した。その侵攻でイースト・ディップが最も多くの土地を失い、のちの別の世代による修復は、元の比率とやり方に合っていなかった。1,650 B.G. ごろ、ネイキッド・ブルントスがそれを崩し、ウッドピープルが落ちて、ゆっくりと広がり始めた。ブライエスが平原に連れてきた人間は、のちに不安定なイースト・ディップを通って抜け出す道を見つけた。こんな感じだが、ずっと大きく高い："
  },
+ "84687552fec5": {
+  "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
+  "t": "<strong>ミッドウォーター</strong>：フォーウェイの海岸、シェアード・デルタ、トライアングルの島に囲まれた大きな湾。"
+ },
  "854c9d12a90c": {
   "en": "Nari Caverns",
   "t": "ナリ・カヴァーンズ"
@@ -131,6 +263,10 @@
   "en": "Lands · #HusbandOutWorld",
   "t": "土地 · #HusbandOutWorld"
  },
+ "89b376914464": {
+  "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n</ul>\n",
+  "t": "<strong>ハッシュ帯</strong>：それぞれの水域でハッシュの変異がどれくらいよくあるかを、1（いちばん多い）から5（いちばん珍しい）で示す。ヒフナから離れるほど珍しくなり、水中のフォスト石がトレリデメ海、フォスト・ラン、サンビ湾、アルデメリ・リーチでさらに押し下げる。\n<ul>\n<li><strong>1、最多</strong>：ヒフナ湖群、バッドウォーター。</li>\n<li><strong>2、よくある</strong>：ルークウォーム湖、クルロ湿地、イーストリーチ。</li>\n<li><strong>3、ときどき</strong>：トレリデメ海、フォークウォーターズ、ニューランド・クロッシング。</li>\n<li><strong>4、まれ</strong>：シェアード・デルタ、ミッドリッジの池、沸騰湖、サンビ湾、アルデメリ・リーチ、ミッドウォーター、デルタマウス、アザーサイド海峡、フォグウォーター。</li>\n<li><strong>5、最もまれ</strong>：フォスト・ラン、フリーイッシュ湾、ブラッド湖群、スイートレイク、ガニラミ湾、ストームウォーター、ホワイトランド海。</li>\n</ul>"
+ },
  "8f0d529cfabf": {
   "en": "A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
   "t": "廃墟になった巨大な城で、冒険者や盗賊や研究者が探索するお気に入りの場所だ。戦う敵がたっぷりいて、ときどき誰かが荒らしがいのある新しい部屋を見つける。まるで城そのものがまだ生きているかのようだ。村では、城がどれほど気分屋かが毎日更新される掲示がある（自然と加工の資源の「ウォーキングハートの石」を参照）："
@@ -138,6 +274,10 @@
  "90be1de7cd5c": {
   "en": "Endlessboil",
   "t": "エンドレスボイル"
+ },
+ "954eaa717808": {
+  "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
+  "t": "<strong>アザーサイド海峡</strong>：トライアングルの島とエンドレスフォグの間。"
  },
  "9946f53c30b4": {
   "en": "Whiteland",
@@ -155,6 +295,10 @@
   "en": "Cloud Maker Camp",
   "t": "クラウド・メーカー・キャンプ"
  },
+ "a1598067c2cc": {
+  "en": "In Fost Run, only the big things stay away from the Fost stone: small fish live there. There is no Hash fish there at all.",
+  "t": "フォスト・ランでは、フォスト石を避けるのは大きなものだけ。小さな魚はそこに住んでいる。ハッシュの魚はまったくいない。"
+ },
  "a45a29ff09c6": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland, Sweetlake, Whiteland and Woodland. Each entry covers the land's history and its points of interest, such as Bahyum's moody castle ruins, a favorite of adventurers, bandits and researchers, and the Buhraies Plains, a cliff about 2 km high that erosion cannot wear down.",
   "t": "世界の未開の地と遺跡：アルデメリ、バヒュム、ブライエス・プレーンズ、エンドレスボイル、フライア、ヒフナ、ルークウォーム、リシン、ナリ・カヴァーンズ、ニューランド、スイートレイク、ホワイトランド、ウッドランド。各項目では、その土地の歴史と見どころを紹介している。たとえば、冒険者や盗賊、研究者に人気の、気分屋なバヒュムの城跡や、浸食でもすり減らない高さ約2kmの断崖、ブライエス・プレーンズなどだ。"
@@ -167,9 +311,21 @@
   "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
   "t": "5,215 B.G. ごろ、フィナイエスは自らを犠牲にして、北と南の大陸の間に障壁を作った。ヒフナだ。放射性の残りかすが地元の生態系に染みこみ、種の DNA を変えて、地元の生き物をずっと攻撃的で食用に向かないものにした。ウォーキングハートの石ができるのもここだ。ヒフナに混ざり込んだ放射線を浴びた岩で、ブライエスが 2,450 B.G. ごろに発見した。"
  },
+ "a67a8a673827": {
+  "en": "<strong>Stormwater</strong>: South and east of Triangle.",
+  "t": "<strong>ストームウォーター</strong>：トライアングルの南と東。"
+ },
+ "abc4c2d40ced": {
+  "en": "<strong>Hifuna Lakes</strong>: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
+  "t": "<strong>ヒフナ湖群</strong>：ヒフナのまわりの緑がかった湖群。ルークウォーム湖の上手からバッドウォーターまで。"
+ },
  "ace8bbbc3695": {
   "en": "Facing the Lishies' overwhelming numbers, the Buhraies terraformed a large section of the plains up off the ground, grinding Finaies bodies into the earth, to create a safe zone; extra earth came from where Lukewarm Lake is now. Around 5,215 B.G., the Finaies retreated after failing to bring the plains down, and humans took control of them when Ganyrami fell (about 0 B.G.). The plains are a cliff about 2 km high on average, which doesn't fall apart through erosion: erosion doesn't affect it, soul energy does.",
   "t": "リシエスの圧倒的な数に直面して、ブライエスはフィナイエスの体を大地にすりつぶしながら、平原の広い一部を地面から持ち上げて地球化し、安全地帯を作った。余分な土は、今のルークウォーム湖のあたりから持ってきた。5,215 B.G. ごろ、フィナイエスは平原を崩すのに失敗して撤退し、ガニラミが陥落したとき（約 0 B.G.）、人間が平原を支配した。平原は平均約 2 km の高さの崖で、浸食で崩れることはない。浸食ではなく、魂のエネルギーが影響を与えるのだ。"
+ },
+ "aea4afebd2c4": {
+  "en": "<strong>Eastreach</strong>: The east coast, from the Aldemeri headland up to Tastyleaf.",
+  "t": "<strong>イーストリーチ</strong>：東の海岸、アルデメリの岬からテイスティリーフまで。"
  },
  "af9606a955d7": {
   "en": "Fresh water",
@@ -179,13 +335,25 @@
   "en": "Deep Hole Chamber",
   "t": "深穴の間"
  },
+ "bba70d77e374": {
+  "en": "The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it.",
+  "t": "トレリデメ海はウォーターフォールの滝と、その下のフォスト・ランに水を注ぐ。"
+ },
  "be7fc9de775e": {
   "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.",
   "t": "アルデメリの陥落以来、あまり残っていない。何人かの盗賊とクルロがこの平原のあたりに住んでいて、肥沃な土地を耕す小さな村もいくつかある。かつてはこのあたりで最大級の牧畜と農業の地域だったが、残ったものは大地に呑み込まれた。"
  },
+ "be9ff61efcef": {
+  "en": "<strong>Boiling Lake</strong>: The top of Endlessboil's mountain.",
+  "t": "<strong>沸騰湖</strong>：エンドレスボイルの山の頂。"
+ },
  "c0ce1400926a": {
   "en": "The Lishies' central city: a large city with lots of big buildings, some a few stories tall. Its central location made it the humans' target for attacking any other civilization; around 525 B.G., they provoked an all-out war between Ganyrami and Lishin, and Lishin fell. Being so central, it became a hub for travelers, then for armies, before it became Forway City.",
   "t": "リシエスの中心都市：大きな建物がたくさんある大きな都市で、何階建てかのものもある。中心に位置していたので、ほかのどんな文明を攻撃するにも人間の標的になった。525 B.G. ごろ、彼らはガニラミとリシンの間に総力戦を引き起こし、リシンは陥落した。あまりに中心にあったので、フォーウェイ・シティになる前に、旅人の、それから軍隊の拠点になった。"
+ },
+ "c3cf1b630210": {
+  "en": "<strong>Ganyrami Bay</strong>: Off Freeish's south coast, between Cliffbay and Cocona Island.",
+  "t": "<strong>ガニラミ湾</strong>：フリーイッシュの南の海岸沖、クリフベイとココナ島の間。"
  },
  "c52791026800": {
   "en": "At the top of the mountain, always boiling and making clouds and mist.",
@@ -198,6 +366,10 @@
  "c83db8a6a1b7": {
   "en": "Aldemeri",
   "t": "アルデメリ"
+ },
+ "c9ca169cec72": {
+  "en": "<strong>Deltamouth</strong>: Where the Shared Delta meets Midwater, off Winga Beak.",
+  "t": "<strong>デルタマウス</strong>：シェアード・デルタがミッドウォーターと出会う所、ウィンガ・ビークの沖。"
  },
  "cbfb6e5eccc2": {
   "en": "Salt water",
@@ -235,12 +407,32 @@
   "en": "Summary written by AI from the author's notes (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Land.md</a>). <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
   "t": "作者のメモから AI が書いた要約（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Land.md</a>）。<a href=\"/about/ai-disclosure/\">AI の利用について</a>"
  },
+ "e9588bd8e349": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Castle Mood\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
+  "t": "パールランクの宿（ホステルや安ホテル）。近くの村にある。「今日の城の機嫌」の掲示を伝えるだけ。機嫌によって変わるのは防備の準備くらいだ。"
+ },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",
   "t": "グッド・ムード・イン"
  },
+ "eb30eb629880": {
+  "en": "Getting to one, and then seeing the next one very far off in the distance and deciding to push forward one by one until you arrive at your destination is truly a test of one's willpower... Or brave stupidity.",
+  "t": "ひとつにたどり着き、次の塔がはるか遠くに見えて、目的地に着くまでひとつずつ進もうと決める。それは本当に意志の力の試練だ……あるいは勇敢な愚かさの。"
+ },
  "ebcaff60b2e1": {
   "en": "Lishin",
   "t": "リシン"
+ },
+ "f8b2bbe31f89": {
+  "en": "<strong>Blood Lakes</strong>: The mountain lakes and streams around Blood, and the lakes to its south-west.",
+  "t": "<strong>ブラッド湖群</strong>：ブラッドのまわりの山の湖と小川、そしてその南西の湖。"
+ },
+ "fb7731b57dc6": {
+  "en": "<strong>Forkwaters</strong>: The rivers through the forests west and south of Forway.",
+  "t": "<strong>フォークウォーターズ</strong>：フォーウェイの西と南の森を流れる川。"
+ },
+ "fb77513c3d25": {
+  "en": "<strong>Shared Delta</strong>: Where those rivers reach the sea at Deltacross.",
+  "t": "<strong>シェアード・デルタ</strong>：それらの川がデルタクロスで海に出る所。"
  }
 }

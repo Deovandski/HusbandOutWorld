@@ -11,6 +11,10 @@
   "en": "<strong>Clothing:</strong> warmer clothing for life at high altitude. Overdressed, on the threatening side, but it also helps cross the desert by reflecting sunlight.",
   "t": "<strong>เครื่องแต่งกาย:</strong> เสื้อผ้าที่อุ่นกว่าสำหรับชีวิตบนที่สูง แต่งตัวเกินพอดี ออกแนวข่มขู่ แต่ก็ช่วยข้ามทะเลทรายด้วยการสะท้อนแสงแดด"
  },
+ "0372dc729522": {
+  "en": "<strong>Grilled Fihi with Rakuja Sauce:</strong> Wozeefish prepped to tone down its strong taste, grilled, soaked in Rakuja juice for two hours, then boiled for a bit into a stew. 5 Pearls a bowl.",
+  "t": "<strong>ฟีฮีย่างซอสราคูจา:</strong> ปลาโวซีที่เตรียมเพื่อลดรสจัด นำไปย่าง แช่น้ำราคูจาสองชั่วโมง แล้วต้มอีกนิดจนเป็นสตูว์ ชามละ 5 เพิร์ล"
+ },
  "039409e11825": {
   "en": "Jimmie Tolerideme Whoop-Ass",
   "t": "จิมมี โทเลอริดีม วูป แอส"
@@ -46,6 +50,10 @@
  "0e7ebe2de170": {
   "en": "<strong>Culuim cuisine:</strong> common around the Freeish Kingdom, from fried to steamed; it has everything you can think of, and pairs well with Basi Pulp for a cheap meal. 1 to 10 Pearls depending on the meal and quantity.",
   "t": "<strong>อาหารคูลุอิม:</strong> พบทั่วไปรอบอาณาจักรฟรีอิช ตั้งแต่ทอดถึงนึ่ง มีทุกอย่างที่คุณนึกออก และเข้ากันดีกับเนื้อบาซีสำหรับมื้อราคาถูก 1 ถึง 10 เพิร์ล ขึ้นอยู่กับมื้อและปริมาณ"
+ },
+ "103f65903418": {
+  "en": "<strong>Fish Gut Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Out in Fish Gut Triage. All kinds of people sleep there, usually poor.",
+  "t": "<strong>โฮสเทลฟิชกัต:</strong> ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก) อยู่ชายขอบฟิชกัตไทรอาจ คนทุกแบบมานอนที่นี่ ส่วนใหญ่ยากจน"
  },
  "10d0002e163c": {
   "en": "Main House where the current elected leader lives. Not exactly as big as an entire village, but the entire state covers about 13 square km (~5 square miles) of a private island where all elected kingdom personnel live and work inside.",
@@ -86,6 +94,10 @@
  "13d096751fbb": {
   "en": "<strong>The Sanbi Fish Parade:</strong> every Adrian, people dress up in Sanbi fish costumes to celebrate the end of another year.",
   "t": "<strong>ขบวนแห่ปลาซันบี:</strong> ทุกเดือนเอเดรียน ผู้คนแต่งชุดปลาซันบีเพื่อฉลองการสิ้นสุดอีกปีหนึ่ง"
+ },
+ "174e28996d07": {
+  "en": "<strong>Economy:</strong> farming many kinds of flora, plus hunting for the Blood groups. Trade with Blood, Ganyrami, and Forway through Deltacross. Its markets pay more for a shiny fish from Fost Run, for the looks, though less than Forway's and Gandew's (see <a href=\"/lore/lands/#water-regions\">Land › Water Regions</a>).",
+  "t": "<strong>เศรษฐกิจ:</strong> ปลูกพืชหลายชนิด และล่าสัตว์ให้กลุ่มบลัด ค้าขายกับบลัด แกนีรามี และฟอร์เวย์ ผ่านเดลตาครอส ตลาดที่นี่ให้ราคาปลาแวววาวจากฟอสต์รันมากกว่า เพราะหน้าตา แต่น้อยกว่าฟอร์เวย์และแกนดิว (ดู <a href=\"/lore/lands/#water-regions\">ดินแดน › เขตน้ำ</a>)"
  },
  "188d1a6ab63b": {
   "en": "Kingdoms",
@@ -158,6 +170,10 @@
  "24c68ebe1d89": {
   "en": "<strong>Miirin's cookery (#6):</strong> a girly tea place turned dinner spot, serving a variety of tapas-sized dishes. Their desserts are to die for!",
   "t": "<strong>ร้านอาหารของมีริน (#6):</strong> ร้านน้ำชาสไตล์สาวหวานที่กลายเป็นร้านมื้อเย็น เสิร์ฟอาหารหลากหลายขนาดทาปาส ของหวานอร่อยจนยอมตาย!"
+ },
+ "25befb42fa99": {
+  "en": "<strong>Courtesan House (#2):</strong> a THICC house for people with certain desires. It used to be called the Voluptuous Sex House.",
+  "t": "<strong>บ้านนางคณิกา (#2):</strong> บ้านสายอวบสำหรับคนที่มีความปรารถนาบางอย่าง เมื่อก่อนชื่อบ้านเซ็กซ์ยั่วสวาท"
  },
  "25eaa06ec19c": {
   "en": "<strong>Clothing:</strong> exposed skin, for warmer weather. White clothing with accents or embroidery in other colors. Soil clothing is looser, for farming; Blood clothing is closer to adventurer or guard clothing.",
@@ -239,6 +255,10 @@
   "en": "<strong>Education:</strong> fundamental school focuses on three tracks: general, farmland and alcohol. Meals at fundamental school are free for citizens.",
   "t": "<strong>การศึกษา:</strong> โรงเรียนพื้นฐานเน้นสามสาย: ทั่วไป ไร่นา และแอลกอฮอล์ อาหารที่โรงเรียนพื้นฐานฟรีสำหรับพลเมือง"
  },
+ "35695cf85944": {
+  "en": "<strong>Half Face Hotel:</strong> a place to sleep at sapphire level. It faces Governor State: it just happens to be across the river from the governor's place. The governor does not have anything to do with it.",
+  "t": "<strong>โรงแรมฮาล์ฟเฟซ:</strong> ที่พักระดับแซฟไฟร์ หันหน้าไปทางกัฟเวอร์เนอร์สเตต: แค่บังเอิญอยู่ฝั่งตรงข้ามแม่น้ำกับจวนผู้ว่าการ ผู้ว่าการไม่เกี่ยวอะไรกับที่นี่เลย"
+ },
  "35ffbca9cea4": {
   "en": "No royal markings: everyone should know who the leader is. The king is decided by challenging the previous king to a duel at King Fest; whoever rips out both of the previous king's tusks becomes the new king. If the defeated king has a daughter, he must give her away in marriage. A king's sons can't challenge their father, to prevent despotism and quid pro quo. The king is also the courtroom scientist, unless he appoints someone else (if he wants to, or cares just enough about Soul Energy). There's no queen: women can't fight for the king's spot.",
   "t": "ไม่มีเครื่องหมายราชวงศ์: ทุกคนควรรู้ว่าใครเป็นผู้นำ กษัตริย์ตัดสินด้วยการท้ากษัตริย์องค์ก่อนดวลในเทศกาลราชา ใครถอนงาทั้งสองของกษัตริย์องค์ก่อนได้จะเป็นกษัตริย์องค์ใหม่ ถ้ากษัตริย์ที่แพ้มีลูกสาว เขาต้องยกเธอให้แต่งงาน ลูกชายของกษัตริย์ท้าพ่อไม่ได้ เพื่อป้องกันเผด็จการและการต่างตอบแทน กษัตริย์ยังเป็นนักวิทยาศาสตร์ประจำราชสำนักด้วย เว้นแต่เขาจะแต่งตั้งคนอื่น (ถ้าเขาอยาก หรือใส่ใจพลังวิญญาณพอประมาณ) ไม่มีราชินี: ผู้หญิงสู้ชิงตำแหน่งกษัตริย์ไม่ได้"
@@ -258,6 +278,10 @@
  "39c2f81bec4e": {
   "en": "The Sanbi Kingdom is one of the coolest and friendliest places to be. I mean, even the King himself will talk to you if you approach him on the streets. Sanbi shit! If he sees you having a good time, he will most likely drop whatever he's doing to hang out. Do visit the bars when night falls, as there is always stuff to do and fun people to drink with! Get ready to make friends and memories for a lifetime! Even the local Cruros will share a beer with you, and if you happen to drink all of your balls away, a helpful stranger might have a place for you to crash and sober up.",
   "t": "อาณาจักรซันบีเป็นหนึ่งในที่ที่ผ่อนคลายและเป็นมิตรที่สุด หมายถึง แม้แต่ราชาเองก็จะคุยกับคุณถ้าคุณเข้าไปหาบนถนน วิญญาณเฒ่าแห่งซันบีเอ๊ย! ถ้าพระองค์เห็นคุณสนุกอยู่ มีโอกาสสูงที่พระองค์จะทิ้งทุกอย่างที่กำลังทำอยู่มาร่วมแจม แวะบาร์ตอนค่ำ เพราะมีอะไรให้ทำเสมอและมีคนสนุกๆ ให้ดื่มด้วย! เตรียมได้เพื่อนและความทรงจำไปตลอดชีวิต! แม้แต่ครูโรท้องถิ่นยังจะแบ่งเบียร์ให้คุณ และถ้าคุณบังเอิญใช้บอลหมดไปกับการดื่ม คนแปลกหน้าใจดีอาจมีที่ให้คุณนอนสร่างเมา"
+ },
+ "3a1ff15fdc7e": {
+  "en": "<strong>Fixed Price Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). The name is both the owner's boast and what foreigners call it, but it started with the owner. Their breakfast tastes like shit, but hey, it's like what they say: \"an egua can't complain about free hay\".",
+  "t": "<strong>โฮสเทลฟิกซ์ทไพรซ์:</strong> ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก) ชื่อนี้เป็นทั้งคำคุยโวของเจ้าของและชื่อที่คนต่างถิ่นเรียก แต่เริ่มจากเจ้าของ อาหารเช้ารสชาติเหมือนขี้ แต่เอาเถอะ อย่างที่เขาว่า “เอกัวจะบ่นเรื่องฟางฟรีไม่ได้”"
  },
  "3a42db1cd8ab": {
   "en": "Kingdoms · #HusbandOutWorld",
@@ -303,6 +327,10 @@
   "en": "<strong>Carbey and Domar Carbey:</strong> see Flora.",
   "t": "<strong>คาร์บีย์และโดมาร์คาร์บีย์:</strong> ดู พืช"
  },
+ "4092f5b425d5": {
+  "en": "<strong>White Roundies Arrival:</strong> every winter the White Roundies arrive, and people party with them, since they behave like dogs but are the size of a human. People also try to trade them food for things they find in the deep sea: sometimes they get lucky and get gold, sometimes a half-eaten fish. The festival is held whenever the White Roundies start to show up, around the first days of Adrian.",
+  "t": "<strong>การมาถึงของไวต์ราวนดีส์:</strong> ทุกฤดูหนาว ไวต์ราวนดีส์จะมาถึง และผู้คนก็ปาร์ตี้กับพวกมัน เพราะพวกมันทำตัวเหมือนหมาแต่ตัวใหญ่เท่าคน ผู้คนยังพยายามแลกอาหารกับของที่พวกมันเจอในทะเลลึก: บางครั้งโชคดีได้ทอง บางครั้งได้ปลาที่ถูกกินไปครึ่งตัว เทศกาลจัดขึ้นเมื่อไวต์ราวนดีส์เริ่มปรากฏตัว ราวต้นเดือนเอเดรียน"
+ },
  "40cf753b9f4c": {
   "en": "<strong>Treetop (#4):</strong> named after the area's hunters, who often attack prey from the treetops.",
   "t": "<strong>ทรีท็อป (#4):</strong> ตั้งชื่อตามนักล่าในพื้นที่ ที่มักโจมตีเหยื่อจากยอดไม้"
@@ -310,6 +338,10 @@
  "43224d76b4fa": {
   "en": "<strong>South:</strong> the Monarchy department's living quarters; Eori's room is on the 3rd floor.",
   "t": "<strong>ใต้:</strong> ที่พักของกรมราชวงศ์ ห้องของเอโอรีอยู่ชั้น 3"
+ },
+ "4342c144e468": {
+  "en": "<strong>The Corkscrew &amp; Shovel:</strong> a place to sleep at sapphire level. Only named after the two Leaders' positions. Someone else owns it.",
+  "t": "<strong>เดอะคอร์กสกรู &amp; โชเวล:</strong> ที่พักระดับแซฟไฟร์ แค่ตั้งชื่อตามตำแหน่งของผู้นำทั้งสอง คนอื่นเป็นเจ้าของ"
  },
  "4361e9d63727": {
   "en": "<strong>The Dead Wozen (#5):</strong> a tavern.",
@@ -323,6 +355,10 @@
   "en": "<strong>Redtree Processing Center (#4):</strong> not named after the Wood People, for obvious reasons. The biggest place, but not the only one, to buy Wood People-related goods.",
   "t": "<strong>ศูนย์แปรรูปเรดทรี (#4):</strong> ไม่ได้ตั้งชื่อตามวูดพีเพิล ด้วยเหตุผลที่ชัดเจน สถานที่ที่ใหญ่ที่สุด แต่ไม่ใช่แห่งเดียว สำหรับซื้อสินค้าที่เกี่ยวกับวูดพีเพิล"
  },
+ "472cd075d605": {
+  "en": "<strong>Economy:</strong> trades Wooly milk, wool and Wooly beef jerky with the other kingdoms (especially Sanbi), and Domar Carbey from Tolerideme. Also grows Rakuja, though less of it, for lack of space. Mints Sapphire and Aquamarine balls. Minerals and blacksmithing. Its markets pay the most for a shiny fish from Fost Run, for the looks (see <a href=\"/lore/lands/#water-regions\">Land › Water Regions</a>).",
+  "t": "<strong>เศรษฐกิจ:</strong> ค้าขายนมวูลลี ขนแกะ และเนื้อวัววูลลีแห้งกับอาณาจักรอื่น (โดยเฉพาะซันบี) และโดมาร์คาร์บีย์จากโทเลอริดีม ยังปลูกราคูจาด้วย แม้น้อยกว่า เพราะขาดพื้นที่ ผลิตบอลแซฟไฟร์และอความารีน แร่และการตีเหล็ก ตลาดที่นี่ให้ราคาปลาแวววาวจากฟอสต์รันสูงที่สุด เพราะหน้าตา (ดู <a href=\"/lore/lands/#water-regions\">ดินแดน › เขตน้ำ</a>)"
+ },
  "4736fba8a794": {
   "en": "<strong>Sanbi's Fish Oil Extractor Factory (#4):</strong> a large factory that extracts fish oil before the fish go to the Drier Factory. Scientists are often hired to cast Elemental Ice with the Darfaries interface, to winterize the oil while extracting it with ethanol.",
   "t": "<strong>โรงงานสกัดน้ำมันปลาซันบี (#4):</strong> โรงงานใหญ่ที่สกัดน้ำมันปลาก่อนปลาจะไปโรงงานตาก มักจ้างนักวิทยาศาสตร์มาร่ายไอซ์ธาตุด้วยอินเทอร์เฟซดาร์แฟรีส์ เพื่อทำให้น้ำมันเย็นจัดขณะสกัดด้วยเอทานอล"
@@ -334,6 +370,10 @@
  "48be0a54e3b8": {
   "en": "Tolerideme (Toleridemian)",
   "t": "โทเลอริดีม (โทเลอริดีเมียน)"
+ },
+ "493d5dd18aa7": {
+  "en": "<strong>On Time Inn:</strong> a place to sleep at amethyst level (average lodging). Show up late and the door is shut. They have strict policy rules, and you have to clean up after yourself. It's a very clean place, so people put up with the bullshit from the owners.",
+  "t": "<strong>โรงเตี๊ยมออนไทม์:</strong> ที่พักระดับอเมทิสต์ (ที่พักทั่วไป) มาสายแล้วประตูปิด กฎเข้มงวด และต้องเก็บกวาดเอง ที่นี่สะอาดมาก คนเลยยอมทนเรื่องไร้สาระของเจ้าของ"
  },
  "4964a68e001a": {
   "en": "<strong>Bread beer:</strong> want to get drunk but don't have the money? Bread beer is the way to go, fermented from literally old bread. The taste varies wildly. About 3 Pearls a liter.",
@@ -386,6 +426,10 @@
  "517414900cb8": {
   "en": "A massive lone mountain in the desert holds the entire populace of Gandew, mainly composed of Darfaries and a few travelers passing by. You can stop here, but keep your hands and mouth to yourself unless you want to face off against a Darfaries citizen or a giant guard in heavy chitin armor in one of the dueling pits. Though, if fighting is your jam, then have at it! They love to crack the skull of troublemakers! Or you might score brownie points if you break their skull instead.",
   "t": "ภูเขาลูกเดียวขนาดใหญ่กลางทะเลทรายเป็นที่อยู่ของประชากรแกนดิวทั้งหมด ซึ่งส่วนใหญ่เป็นดาร์แฟรีส์และนักเดินทางผ่านทางบางส่วน คุณแวะได้ แต่ระวังมือและปากไว้ เว้นแต่คุณอยากเจอพลเมืองดาร์แฟรีส์หรือทหารยามยักษ์ในเกราะไคตินหนักในสนามต่อสู้สักแห่ง ถึงอย่างนั้น ถ้าการต่อสู้คือสิ่งที่คุณชอบ เชิญเลย! พวกเขาชอบทุบกะโหลกพวกก่อเรื่อง! หรือคุณอาจได้คะแนนถ้าคุณเป็นฝ่ายทุบกะโหลกพวกเขาแทน"
+ },
+ "521ce00f6295": {
+  "en": "<strong>FoodShare Inn:</strong> a place to sleep at amethyst level (average lodging). Run by the FoodShare community.",
+  "t": "<strong>โรงเตี๊ยมฟู้ดแชร์:</strong> ที่พักระดับอเมทิสต์ (ที่พักทั่วไป) ดำเนินการโดยชุมชนฟู้ดแชร์"
  },
  "5248c4dc6750": {
   "en": "Daily life",
@@ -495,6 +539,10 @@
   "en": "Sanbi (Sanbian)",
   "t": "ซันบี (ซันเบียน)"
  },
+ "62a2ba1fe97f": {
+  "en": "<strong>Broken Beak Hotel (#7):</strong> where Kibe met one of the Aquamarine adventurers and got the Amethyst Smelly Killer Bagarisa. Known for hosting adventurers disembarking from Tastyleaf. A place to sleep at amethyst level (average lodging).",
+  "t": "<strong>โรงแรมโบรเคนบีก (#7):</strong> ที่ที่คิเบะพบนักผจญภัยระดับอความารีนคนหนึ่งและได้บาการิซานักฆ่าตัวเหม็นระดับอเมทิสต์มา ขึ้นชื่อเรื่องรับนักผจญภัยที่ลงเรือมาจากเทสตีลีฟ ที่พักระดับอเมทิสต์ (ที่พักทั่วไป)"
+ },
  "62ef85c7e532": {
   "en": "A democratic approach. When a village leader dies, the residents hold a mass vote to elect the next one, and the current leader's sons and daughters can't be voted in. It went a bit sideways, though: for the last few generations, the vote in many villages has been between the four most powerful (non-royal) guilds of each group. When the governor dies, the village leaders elect the next one, with the Deltacross villages joining in through backdoor votes.",
   "t": "แนวทางประชาธิปไตย เมื่อผู้นำหมู่บ้านตาย ผู้อยู่อาศัยจะลงคะแนนเสียงครั้งใหญ่เพื่อเลือกคนต่อไป และลูกชายลูกสาวของผู้นำคนปัจจุบันไม่สามารถได้รับเลือก แต่มันก็เพี้ยนไปบ้าง: หลายรุ่นที่ผ่านมา การลงคะแนนในหลายหมู่บ้านเป็นการแข่งระหว่างสี่กิลด์ที่ทรงอำนาจที่สุด (ที่ไม่ใช่ราชวงศ์) ของแต่ละกลุ่ม เมื่อกัฟเวอร์เนอร์ตาย ผู้นำหมู่บ้านจะเลือกคนต่อไป โดยหมู่บ้านเดลตาครอสร่วมด้วยผ่านการลงคะแนนลับหลัง"
@@ -510,6 +558,10 @@
  "6468002e8fca": {
   "en": "People’s names in this democratic-focused kingdom sound similar to Brazilian names. Influences from other Kingdoms' names and cultures are not uncommon given this kingdom’s history. Rarely someone has a city name of Freeish, but rather one of the villages that makes up the kingdom.",
   "t": "ชื่อของผู้คนในอาณาจักรที่เน้นประชาธิปไตยนี้ฟังคล้ายชื่อบราซิล อิทธิพลของชื่อและวัฒนธรรมจากอาณาจักรอื่นไม่ใช่เรื่องแปลกเมื่อดูจากประวัติศาสตร์ของอาณาจักรนี้ หายากที่ใครจะมีชื่อเป็นเมืองของฟรีอิช แต่มักเป็นหมู่บ้านหนึ่งที่ประกอบเป็นอาณาจักรแทน"
+ },
+ "66761da0a9c7": {
+  "en": "<strong>The Biggest Catch:</strong> a place to sleep at sapphire level. A block away from Sanbi's Fountain. Anyone can stay if they have the balls.",
+  "t": "<strong>เดอะบิกเกสต์แคตช์:</strong> ที่พักระดับแซฟไฟร์ ห่างจากน้ำพุซันบีหนึ่งช่วงตึก ใครก็พักได้ถ้ามีบอลพอ"
  },
  "66aa0564738e": {
   "en": "<strong>Sanbi Castle:</strong> no marble; the walls are a fine white plaster, common across the Sanbi Kingdom. There's no war room, but there's a bar (Vol 2, Chapter 1) and the Monarchy office, where Neferteri prefers to negotiate. The castle maids are paid very well and it feels like family, so few walk away.",
@@ -550,6 +602,10 @@
  "6df6d7f6d8fd": {
   "en": "<strong>Old Wharf:</strong> an old dock, now mostly used to bring smaller boats ashore, and by some eguas entering or leaving the river. A common place for Soul Send Away ceremonies.",
   "t": "<strong>ท่าเรือเก่า:</strong> ท่าเรือเก่าแก่ ปัจจุบันส่วนใหญ่ใช้ลากเรือเล็กขึ้นฝั่ง และเอกัวบางตัวที่ลงหรือขึ้นจากแม่น้ำ เป็นที่นิยมสำหรับพิธีส่งวิญญาณ"
+ },
+ "6eb5468dbcaa": {
+  "en": "<strong>Empty Glass Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). A timeshare, tied to the Alcohol District.",
+  "t": "<strong>โรงแรมเอ็มตีกลาส:</strong> ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย) เป็นไทม์แชร์ ผูกอยู่กับย่านเหล้า"
  },
  "6f83e68b68ec": {
   "en": "Notable Kingdom Citizens",
@@ -635,6 +691,10 @@
   "en": "Citizen’s names often lean towards Asian Names, specifically Chinese/Japanese.",
   "t": "ชื่อพลเมืองมักเอนไปทางชื่อเอเชีย โดยเฉพาะจีน/ญี่ปุ่น"
  },
+ "84fed622bac7": {
+  "en": "<strong>Green Circle Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). Named after the village leader's tattoo.",
+  "t": "<strong>โรงแรมกรีนเซอร์เคิล:</strong> ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย) ตั้งชื่อตามรอยสักของผู้นำหมู่บ้าน"
+ },
  "850d36ec275d": {
   "en": "Public text: kingdom-gandew.md",
   "t": "ข้อความสาธารณะ: kingdom-gandew.md"
@@ -699,6 +759,10 @@
   "en": "Religion isn't a thing in Vraki: it's an agnostic world, built on science and soul energy. There are no churches or priests, no \"hell\", no witches and no curses. Each kingdom's Customs section lists traditions, not religion. Cults do exist, just like bandit groups. (World Lore Q&amp;A › Vol 4 Draft 2, Q6.)",
   "t": "ศาสนาไม่มีอยู่ในวรากี: มันเป็นโลกแบบอไญยนิยม สร้างบนวิทยาศาสตร์และพลังวิญญาณ ไม่มีโบสถ์หรือนักบวช ไม่มี “นรก” ไม่มีแม่มดและไม่มีคำสาป หัวข้อธรรมเนียมของแต่ละอาณาจักรระบุประเพณี ไม่ใช่ศาสนา ลัทธิมีอยู่จริง เหมือนกลุ่มโจร (ถามตอบตำนานโลก › เล่ม 4 ร่างที่ 2 ข้อ 6)"
  },
+ "8c3c37c96ce2": {
+  "en": "<strong>Sandal Rack Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). In Low Gandew. It is where visitors who aren't Darfaries end up.",
+  "t": "<strong>โฮสเทลแซนดัลแร็ก:</strong> ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก) อยู่ในโลว์แกนดิว ที่ที่ผู้มาเยือนซึ่งไม่ใช่ดาร์แฟรีส์ไปลงเอย"
+ },
  "8dbc73d84fc8": {
   "en": "Watching the sunset fall over a gyut or greenbread farms commonly found in the Soil group cities is a sight to watch. Just watch out for Trunk People! Even though they may be small and cute as they innocently light up the entire city, if enough of them turn on you, you could be burned down to a crisp. Falling greenbreads are fatal for their astounding human weight and size, so look up!",
   "t": "การชมพระอาทิตย์ตกเหนือไร่กยุตหรือกรีนเบรดที่พบได้ทั่วไปในเมืองของกลุ่มซอยล์เป็นภาพที่ควรค่าแก่การได้เห็น แค่ระวังทรังก์พีเพิลไว้! แม้พวกมันอาจตัวเล็กและน่ารักขณะส่องสว่างทั้งเมืองอย่างไร้เดียงสา แต่ถ้ามีพวกมันมากพอหันมาเล่นงานคุณ คุณอาจถูกเผาจนเกรียม กรีนเบรดที่ตกลงมาก็อันตรายถึงตายได้เพราะน้ำหนักและขนาดที่น่าทึ่งเท่าคน ดังนั้นมองขึ้นข้างบนไว้!"
@@ -743,6 +807,14 @@
   "en": "Contrary to all other kingdoms, residents vote on their city leader, and the leaders vote on the representative of Freeish. It seems to work for them, at least for the most part—",
   "t": "ต่างจากอาณาจักรอื่นทั้งหมด ประชาชนเลือกผู้นำเมืองของตน และผู้นำเหล่านั้นเลือกผู้แทนของฟรีอิช ดูเหมือนจะได้ผลสำหรับพวกเขา อย่างน้อยก็เกือบตลอดเวลา—"
  },
+ "956450c8a8a3": {
+  "en": "<strong>Wrong Feet Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Its owner was an old cruddy guy known in the village. His prices were determined by his mood, which was determined by which feet he woke up on.",
+  "t": "<strong>โฮสเทลรองฟีต:</strong> ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก) เจ้าของเป็นตาแก่ซกมกที่คนในหมู่บ้านรู้จักดี ราคาขึ้นอยู่กับอารมณ์ และอารมณ์ขึ้นอยู่กับว่าตื่นมาด้วยเท้าข้างไหน"
+ },
+ "96578c1894a3": {
+  "en": "<strong>The Mountain Greeting:</strong> a place to sleep at sapphire level. In Low Gandew. Anyone can stay.",
+  "t": "<strong>เดอะเมาน์เทนกรีตติง:</strong> ที่พักระดับแซฟไฟร์ อยู่ในโลว์แกนดิว ใครก็พักได้"
+ },
  "967e7b1a6160": {
   "en": "<strong>Local courier:</strong> the kingdom's own courier delivers anywhere in the kingdom for a flat 1 Pearl. It's not fast, since no Wingas are used (in emergencies, a human turns into a Large Winga and carries the message). Letters are one-way: if the address is wrong or the person isn't found, the mail goes to the castle, where it's stored for a while before being thrown out. Same postcard size as Winga mail, but the envelope is always white, to avoid confusion with Winga mail, and FROM and TO are written in uppercase.",
   "t": "<strong>ไปรษณีย์ท้องถิ่น:</strong> ไปรษณีย์ของอาณาจักรเองส่งได้ทุกที่ในอาณาจักรในราคาเดียว 1 เพิร์ล มันไม่เร็ว เพราะไม่ใช้วิงกา (ในยามฉุกเฉิน มนุษย์จะแปลงเป็นลาร์จวิงกาและนำสารไป) จดหมายเป็นแบบเที่ยวเดียว: ถ้าที่อยู่ผิดหรือหาตัวคนรับไม่พบ จดหมายจะไปที่ปราสาท ที่ซึ่งจะเก็บไว้สักพักก่อนทิ้ง ขนาดโปสการ์ดเท่าจดหมายวิงกา แต่ซองเป็นสีขาวเสมอ เพื่อไม่ให้สับสนกับจดหมายวิงกา และ FROM กับ TO เขียนด้วยตัวพิมพ์ใหญ่"
@@ -758,6 +830,10 @@
  "98eb3d90d1d1": {
   "en": "<strong>Guards:</strong> Gandew guards are the most physical, and they're brutal about it. If their blunt weapon touches you, you likely won't be going anywhere for a while. They tend to travel alone, by custom, but you'd be foolish to think they're easy pickings: their chitin armor is tough, and they earn their pay with the blood and tears of their enemies. Don't expect much conversation while their helmet is on: they're more reserved than other guards, and the helmet locks their large tusks in place, so they can't open their mouths. Some say, \"Pfff, it was a design flaw with the armor, but they won't admit it, because Darfaries being Darfaries, am I right?\" Scholars have proven it was made to create silent servitude, though: a feature, not a bug.",
   "t": "<strong>ทหารยาม:</strong> ทหารยามแกนดิวใช้กำลังมากที่สุด และโหดในเรื่องนี้ ถ้าอาวุธทื่อของพวกเขาแตะตัวคุณ คุณน่าจะไปไหนไม่ได้สักพัก พวกเขามักเดินทางคนเดียวตามธรรมเนียม แต่คุณจะโง่ถ้าคิดว่าพวกเขาเป็นเหยื่อง่ายๆ: ชุดเกราะไคตินของพวกเขาแข็งแรง และพวกเขาได้ค่าจ้างด้วยเลือดและน้ำตาของศัตรู อย่าหวังจะได้คุยมากขณะที่พวกเขาสวมหมวกเกราะ: พวกเขาเก็บตัวกว่าทหารยามอื่น และหมวกเกราะล็อกงาใหญ่ของพวกเขาไว้ จึงอ้าปากไม่ได้ บางคนบอกว่า “ชิ มันเป็นข้อบกพร่องในการออกแบบชุดเกราะ แต่พวกนั้นไม่ยอมรับหรอก เพราะดาร์แฟรีส์ก็คือดาร์แฟรีส์ ใช่ไหมล่ะ?” แต่นักวิชาการพิสูจน์แล้วว่ามันถูกสร้างมาเพื่อสร้างการรับใช้อย่างเงียบงัน: เป็นฟีเจอร์ ไม่ใช่บั๊ก"
+ },
+ "990a11de1d48": {
+  "en": "<strong>Two-Handed Bowl Inn:</strong> a place to sleep at amethyst level (average lodging). Known for a drink served in the two-handed bowls. The dungeon parties' bards work out of it.",
+  "t": "<strong>โรงเตี๊ยมทูแฮนเดดโบวล์:</strong> ที่พักระดับอเมทิสต์ (ที่พักทั่วไป) ขึ้นชื่อเรื่องเครื่องดื่มที่เสิร์ฟในชามสองมือ กวีของปาร์ตี้ดันเจี้ยนใช้ที่นี่เป็นฐาน"
  },
  "9b56eb75abb8": {
   "en": "Gandew Kingdom",
@@ -870,6 +946,10 @@
  "b5e256d5c2dc": {
   "en": "Sanbi Kingdom",
   "t": "อาณาจักรซันบี"
+ },
+ "b647028a59ee": {
+  "en": "<strong>Lime White Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). Owned by locals. Nothing sets it apart: it is so bland that people often struggle to find it.",
+  "t": "<strong>โรงแรมไลม์ไวต์:</strong> ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย) คนท้องถิ่นเป็นเจ้าของ ไม่มีอะไรโดดเด่นเลย จืดชืดจนคนมักหามันไม่เจอ"
  },
  "b6c43f896939": {
   "en": "If you come from Sanbi, you will notice they are less handy, but boy, they are brutally honest! Don't take offense; that's how things have rolled since the three smart sisters raised Tolerideme from nothing purely by intelligence, strong use of soul energy interfaces, and unapologetically sassiness.",
@@ -1035,6 +1115,10 @@
   "en": "Tolerideme Kingdom emblem: a glossy red disc with purple wheat stalks.",
   "t": "เครื่องหมายอาณาจักรโทเลอริดีม: แผ่นกลมสีแดงมันวาวที่มีรวงข้าวสาลีสีม่วง"
  },
+ "d8df856d2b7a": {
+  "en": "<strong>Both Tusks Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). It displays a former king's tusks, and it is packed during King Fest.",
+  "t": "<strong>โรงแรมโบธทัสก์:</strong> ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย) มีงาของอดีตกษัตริย์องค์หนึ่งจัดแสดงไว้ และคนแน่นช่วงเทศกาลราชา"
+ },
  "da14a48227ff": {
   "en": "<strong>Wooly Gyut Cheese:</strong> common throughout the kingdom, with an easy, slightly sweet flavor. Not everyone likes it.",
   "t": "<strong>ชีสวูลลีกยุต:</strong> พบทั่วไปทั่วอาณาจักร รสง่ายๆ หวานเล็กน้อย ไม่ใช่ทุกคนจะชอบ"
@@ -1158,6 +1242,10 @@
  "fa51c19e8afd": {
   "en": "Mostly humans, with a few Wozefaries, Sorefaries and Cruros.",
   "t": "ส่วนใหญ่เป็นมนุษย์ มีโวซแฟรีส์ ซอร์แฟรีส์ และครูโรไม่กี่คน"
+ },
+ "fa6c363c3422": {
+  "en": "<strong>Two Hearts (#15):</strong> a guild of adventurers from the region, famous for having Fernan Blood as a member. Named after the Bagarisa, which has two hearts. A famous local guild HQ.",
+  "t": "<strong>ทูฮาร์ตส์ (#15):</strong> กิลด์นักผจญภัยจากภูมิภาคนี้ ขึ้นชื่อว่ามีเฟอร์นัน บลัด เป็นสมาชิก ตั้งชื่อตามบาการิซา ซึ่งมีสองหัวใจ สำนักงานใหญ่กิลด์ที่มีชื่อเสียงในท้องถิ่น"
  },
  "fbc2d07cce25": {
   "en": "Gandew Guards are the most physical ones, and they’re brutal about it. If their blunt weapon touches you, you likely won’t be going anywhere for a while. They tend to travel alone for customary reasons, but you would be foolish to think they are easy pickings. Their chitin armor is tough, and they earn their paycheck with the blood and tears—of their enemies. Also, don’t expect to strike up many conversations with them when they have their helmet on; they are generally more reserved than other guards, but the issue is that their helmet locks their large tusks in place, preventing them from opening their mouths. Some still say, “Pfff—it was a design flaw with the armor, but they won’t admit it because Darfaries being Darfaries, am I right?” However, scholars proved already that it was to create a silent servitude, so it was a feature, not a bug.",

@@ -1,4 +1,16 @@
 {
+ "00170134e059": {
+  "en": "A Tarukapa head plate (See Fauna &gt; Tarukapa) tied to a braided rope (See Braided Rope).",
+  "t": "編んだロープ（編んだロープ を参照）に結んだ、タルカパの頭の板（動物 › タルカパ を参照）。"
+ },
+ "009104d0f92e": {
+  "en": "The colorful Karkoi scales (See Fauna &gt; Karkoi), sorted by color and cut into buttons.",
+  "t": "色とりどりのカルコイのうろこ（動物 › カルコイ を参照）を、色ごとに分けてボタンに切ったもの。"
+ },
+ "0132088cfd95": {
+  "en": "A dried Rusiara bladder (See Fauna &gt; Rusiara). It still hums when blown into.",
+  "t": "干したルシアラの浮き袋（動物 › ルシアラ を参照）。吹きこむとまだ音が鳴る。"
+ },
  "02b88522b961": {
   "en": "Bagarisa Fur Toothbrush",
   "t": "バガリサの毛の歯ブラシ"
@@ -7,17 +19,41 @@
   "en": "~20 Pearls for a simple one",
   "t": "簡単なもので約 20 パール"
  },
+ "0bb18642b70b": {
+  "en": "Usage",
+  "t": "使いみち"
+ },
  "0cacdf04aae4": {
   "en": "<strong>Tier I (Cheap Goods):</strong> natural resources; paper and vellum.",
   "t": "<strong>ティアI（安価な品）：</strong>自然の資源。紙と羊皮紙。"
+ },
+ "0dc07c3675fd": {
+  "en": "Or cut from Sabala bait, sold by the bucket at every dock (See Fauna &gt; Sabala).",
+  "t": "あるいは、どの桟橋でもバケツ単位で売られているサバラの餌から切ったもの（動物 › サバラ を参照）。"
+ },
+ "0df323dbf0d7": {
+  "en": "Keeps small things dry.",
+  "t": "小さなものを濡らさない。"
  },
  "0f3899a6f453": {
   "en": "Fost Stone",
   "t": "フォストストーン"
  },
+ "10e25aee8120": {
+  "en": "Rakuja Vine",
+  "t": "ラクジャのつる"
+ },
+ "11e4a532f5b9": {
+  "en": "Rusiara Whistle",
+  "t": "ルシアラの笛"
+ },
  "14f8d549c5d9": {
   "en": "~5 Pearls",
   "t": "約 5 パール"
+ },
+ "160cf8514284": {
+  "en": "Loose Fost Stone",
+  "t": "ばらのフォスト石"
  },
  "17770172fb8f": {
   "en": "~2 Pearls",
@@ -27,13 +63,25 @@
   "en": "Wood People sap",
   "t": "ウッドピープルの樹液"
  },
+ "19ea17b6a2c4": {
+  "en": "Jewelry. Sold to jewelers.",
+  "t": "装身具。宝石商に売れる。"
+ },
  "1a2ed0c8f120": {
   "en": "<strong>Where there's none:</strong> people burn animal-fat torches, though not usually inside homes. Gandew and Sundeath use more torches than anywhere else, because they're far from where fost stones are mined.",
   "t": "<strong>ない場所では：</strong>人々は動物の脂のたいまつを燃やすが、ふつう家の中では使わない。ガンデューとサンデスは、フォストストーンが採れる場所から遠いので、ほかのどこよりもたいまつを多く使う。"
  },
+ "1a4af89b42c1": {
+  "en": "Trinkets, or the glass of a hand-made Fost Lamp.",
+  "t": "小物、あるいは手作りのフォスト・ランプのガラス。"
+ },
  "1adb8bc81b63": {
   "en": "A custom-made weapon of chitin and finely crafted Bone Wood, with Winga beaks and claws for close-quarters combat (CQC). It works as a bow, but also as a melee weapon if needed.",
   "t": "キチンと精巧に作ったボーンウッドに、接近戦（CQC）用のウィンガのくちばしと爪を組み合わせた特注の武器。弓として使えるが、必要なら近接武器にもなる。"
+ },
+ "1c9636b4898a": {
+  "en": "Send Away Collar",
+  "t": "送りの首飾り"
  },
  "1e5106d75f3c": {
   "en": "Wood ~10 Pearls; Bone Wood ~20 Pearls; chitin ~40 Pearls; iron ~85 Pearls; steel ~2 Amethysts; gold ~4 Aquamarines",
@@ -46,6 +94,14 @@
  "1f9c51d4d790": {
   "en": "<strong>Simple Journal</strong> (6×9, 50 pages)",
   "t": "<strong>簡単な帳面</strong>（6×9、50 ページ）"
+ },
+ "1fd8cfa3550c": {
+  "en": "Jewelry",
+  "t": "装身具"
+ },
+ "22cfd65f1eef": {
+  "en": "Junk &amp; Treasure",
+  "t": "がらくたと宝物"
  },
  "23f033a801a0": {
   "en": "Natural Resources",
@@ -63,9 +119,21 @@
   "en": "Toothpaste",
   "t": "歯磨き粉"
  },
+ "2dc3f6f72e3b": {
+  "en": "A tea that settles the stomach and the nerves.",
+  "t": "胃と神経を落ち着かせるお茶。"
+ },
+ "2ff701cb73e0": {
+  "en": "Nutaranha Line",
+  "t": "ヌタランニャの糸"
+ },
  "3033ea8c6184": {
   "en": "<strong>Tier III (Expensive Goods):</strong> rare mineral resources (gold, titanium); higher-quality armor and weapons.",
   "t": "<strong>ティアIII（高価な品）：</strong>珍しい鉱物資源（金、チタン）。質の高い鎧と武器。"
+ },
+ "318e8b8de554": {
+  "en": "A bead of glass the swamp channels have worn smooth. One of the Cruro treasures (See City &gt; Cruro &gt; Economy).",
+  "t": "沼の水路にすり減らされてなめらかになったガラス玉。クルロの宝物のひとつ（都市 › クルロ › 経済 を参照）。"
  },
  "31e653361e0e": {
   "en": "Made of Soul Wood or Black Wood.",
@@ -79,6 +147,10 @@
   "en": "~9 Pearls",
   "t": "約 9 パール"
  },
+ "33812694c594": {
+  "en": "White Coral",
+  "t": "白いサンゴ"
+ },
  "33a29dab963f": {
   "en": "<strong>Ice Preserver</strong> (a fridge-freezer): made of wood and clay (~1 Amethyst), or iron, wood and clay (~1 Aquamarine).",
   "t": "<strong>アイスプリザーバー</strong>（冷凍冷蔵庫）：木と粘土製（約アメジスト 1 個）、または鉄と木と粘土製（約アクアマリン 1 個）。"
@@ -86,6 +158,10 @@
  "37619fc13053": {
   "en": "White",
   "t": "白"
+ },
+ "376dbb1fd956": {
+  "en": "A ring set with a pearl, lost to the water. A rare find.",
+  "t": "真珠をはめた指輪で、水に落ちたもの。めったに見つからない。"
  },
  "3862ac04f34f": {
   "en": "<strong>Sword:</strong> iron ~683–767; steel ~1,008–1,092; Bone Wood ~285–596; chitin ~185–521.",
@@ -95,6 +171,10 @@
   "en": "~1 Pearl",
   "t": "約 1 パール"
  },
+ "391304a327a9": {
+  "en": "Loose Pearl",
+  "t": "ばらの真珠"
+ },
  "394d220c45d2": {
   "en": "Cost a bottle",
   "t": "一瓶の値段"
@@ -102,6 +182,14 @@
  "39a8bd07a18b": {
   "en": "Iron and steel cost the same everywhere except Tolerideme, where they're a little pricier. Bone Wood is cheapest in Freeish and Chitin in Gandew. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Weapon &amp; Household Price Calculator).",
   "t": "鉄と鋼は、少し高めのトレリデメを除いて、どこでも同じ値段だ。ボーンウッドはフリーイッシュで、キチンはガンデューで最も安い。<a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">経済スプレッドシート</a>（武器&amp;家財道具の価格計算機）を参照。"
+ },
+ "39aaaf18e520": {
+  "en": "Luchuka Tooth Hook",
+  "t": "ルチュカの歯の釣り針"
+ },
+ "3ae4a8c301eb": {
+  "en": "Topiela Pouch",
+  "t": "トピエラの小袋"
  },
  "3c9be150028c": {
   "en": "Bathroom Related",
@@ -111,9 +199,29 @@
   "en": "Natural & Crafted Resources · #HusbandOutWorld",
   "t": "天然資源 & 加工品 · #HusbandOutWorld"
  },
+ "3f2b341c96b9": {
+  "en": "Fishing line that rarely snaps.",
+  "t": "めったに切れない釣り糸。"
+ },
+ "40c68f8927e4": {
+  "en": "Nutaranha slime (See Fauna &gt; Nutaranha) drawn out and dried into the strongest thread.",
+  "t": "ヌタランニャのぬめり（動物 › ヌタランニャ を参照）を引き伸ばして干し、いちばん丈夫な糸にしたもの。"
+ },
+ "42898003d3e3": {
+  "en": "Bozumola ink (See Fauna &gt; Bozumola) bottled in an empty nari gel vial (See Junk &amp; Treasure &gt; Empty Nari Gel Vial). The same black ink scribes and tattoo artists buy (See Inks/Dyes).",
+  "t": "空のナリジェルの小瓶（がらくたと宝物 › 空のナリジェルの小瓶 を参照）に詰めたボズモラのインク（動物 › ボズモラ を参照）。書記や彫師が買うのと同じ黒いインク（インク／染料 を参照）。"
+ },
+ "43c285ab2e38": {
+  "en": "Tarukapa Charm",
+  "t": "タルカパのお守り"
+ },
  "4424d0dd18ef": {
   "en": "Charcoal, sometimes wrapped in wood to look fancy (see <a href=\"/lore/characters/#kiko-sanbi-half-cruro\">Kiko</a>).",
   "t": "炭で、ときにはしゃれて見えるよう木で包まれている（<a href=\"/lore/characters/#kiko-sanbi-half-cruro\">キコ</a>を参照）。"
+ },
+ "452431a9cab7": {
+  "en": "~5 Pearls a bottle",
+  "t": "一瓶 ~5 パール"
  },
  "4616570b68e6": {
   "en": "Walking Heart",
@@ -131,9 +239,25 @@
   "en": "<strong>Used for:</strong> weapons; tools.",
   "t": "<strong>用途：</strong>武器。道具。"
  },
+ "4ace18301426": {
+  "en": "~4 Pearls",
+  "t": "~4 パール"
+ },
+ "4bff21f4b38e": {
+  "en": "Writing, once it dries. Worth about what a new one costs.",
+  "t": "乾けば書くのに使える。新品とほぼ同じ値打ち。"
+ },
  "4d76a703efd4": {
   "en": "Writing Stick",
   "t": "筆記用の棒"
+ },
+ "4e1b41ea022a": {
+  "en": "None. A good story, and worth about nothing.",
+  "t": "なし。いい話の種になるが、値打ちはほぼゼロ。"
+ },
+ "4ed067ee638a": {
+  "en": "Light for fishing at night.",
+  "t": "夜釣りの明かり。"
  },
  "4ef827bf0b4e": {
   "en": "Paper, leather and glue",
@@ -143,13 +267,41 @@
   "en": "A special chitin armor designed after the <a href=\"/lore/beasts/#sweet-sting\">Sweet Sting</a>, used for CQC and impaling. <a href=\"/lore/characters/#morika-tolerideme\">Morika</a> once wore a Sweet Sting costume to gather Black Honey and liked how empowering it felt, so he saved for about a year and a half to have it made. It makes up for his slow reflexes and hides his face. He becomes another persona in it, <a href=\"/lore/characters/#the-stinger\">The Stinger</a>, and kills with the spike of his Stinger helmet.",
   "t": "<a href=\"/lore/beasts/#sweet-sting\">スイートスティング</a>を模して設計された特別なキチンの鎧で、接近戦と串刺しに使われる。<a href=\"/lore/characters/#morika-tolerideme\">モリカ</a>はかつて黒蜜を集めるためにスイートスティングの衣装を着て、その力がみなぎる感じを気に入ったので、約一年半貯金してこれを作ってもらった。それは彼の遅い反射神経を補い、顔を隠してくれる。これを着ると彼は別の人格、<a href=\"/lore/characters/#the-stinger\">スティンガー</a>になり、スティンガーの兜の棘で殺す。"
  },
+ "5046e087a139": {
+  "en": "A love charm. Worth the most in Deltacross.",
+  "t": "恋のお守り。デルタクロスでいちばん値打ちがある。"
+ },
+ "50ce16706183": {
+  "en": "Cut Bait",
+  "t": "切ったエサ"
+ },
+ "515e786f7a36": {
+  "en": "River Glass",
+  "t": "川ガラス"
+ },
+ "51b1f59f8455": {
+  "en": "White ink. Worth a few pearls.",
+  "t": "白いインク。数パールの値打ち。"
+ },
  "51c64938ac53": {
   "en": "The Tibou plant, with animal fat and other ingredients.",
   "t": "ティブーの植物に、動物の脂やほかの材料を加えたもの。"
  },
+ "51fecfa14223": {
+  "en": "Braided Rope",
+  "t": "編んだロープ"
+ },
  "52996fa554f2": {
   "en": "Household",
   "t": "家財道具"
+ },
+ "52d434dd077b": {
+  "en": "None. It can't be sold: a fisher who hooks one lets it go back to the sea, out of respect.",
+  "t": "なし。売ることはできない。引っかけた釣り人は、敬意をこめて海へ返す。"
+ },
+ "53ad5a4ee3f8": {
+  "en": "A Winga writing feather (See Writing Related) someone dropped in the water.",
+  "t": "誰かが水に落としたウィンガの羽ペン（筆記まわり を参照）。"
  },
  "54076359fdc7": {
   "en": "Pink",
@@ -158,6 +310,10 @@
  "54132c44f968": {
   "en": "Tibou Soap",
   "t": "ティブーの石鹸"
+ },
+ "5743b7a74deb": {
+  "en": "Bait. Fish bite sooner on it for the next few casts.",
+  "t": "餌。次の数投のあいだ、魚が早く食いつく。"
  },
  "5757b2155f92": {
   "en": "What the materials alone cost, shipping included, in Pearls. The range runs from the cheapest region to the most expensive; crafting costs come on top.",
@@ -171,9 +327,25 @@
   "en": "15 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "このページの残り15項目は<button class=\"linklike\" data-go-bts>舞台裏</button>にのみあります。"
  },
+ "5b4142dffb38": {
+  "en": "A charm against drowning, Freeish folk say.",
+  "t": "溺れないお守りだとフリーイッシュの人々は言う。"
+ },
+ "5c657b9fdddb": {
+  "en": "Girdol Tea",
+  "t": "ギルドル茶"
+ },
+ "5c8559a3384d": {
+  "en": "White Ink",
+  "t": "白いインク"
+ },
  "5ca532404946": {
   "en": "<strong>Wine/Mead Mug:</strong> gotta be fancy. Wood ~13 Pearls; Bone Wood ~16 Pearls; chitin ~23 Pearls; iron ~29 Pearls; steel ~2 Amethysts; gold ~3 Aquamarines.",
   "t": "<strong>ワイン／蜂蜜酒のジョッキ：</strong>しゃれていなくちゃ。木 約 13 パール、ボーンウッド 約 16 パール、キチン 約 23 パール、鉄 約 29 パール、鋼 約アメジスト 2 個、金 約アクアマリン 3 個。"
+ },
+ "5d309fe9bcdc": {
+  "en": "It is a nari gel, so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science - Nari Gels).",
+  "t": "これはナリジェルなので、釣り人は自分では作らない。ナリジェルの店が作り、客がつるを持ちこめば安くなる（科学 › ナリジェル を参照）。"
  },
  "5d70259efbb0": {
   "en": "Inks/Dyes",
@@ -187,6 +359,22 @@
   "en": "A plain piece of charcoal ~0–2 Pearls; a charcoal stick ~7 Pearls; a refined charcoal stick ~30 Pearls",
   "t": "ただの炭のかけら 約 0〜2 パール、炭の棒 約 7 パール、上等な炭の棒 約 30 パール"
  },
+ "60819397e21c": {
+  "en": "Rope. Worth a pearl or two.",
+  "t": "ロープ。1～2パールの値打ち。"
+ },
+ "60af67707e6c": {
+  "en": "Karkoi Scale Buttons",
+  "t": "カルコイのうろこボタン"
+ },
+ "610d83257d90": {
+  "en": "Spent Nari Stone",
+  "t": "使い切ったナリストーン"
+ },
+ "619e9c02fc0a": {
+  "en": "A fish something bigger got to first. Its kind is whatever lives in the water it came from. Mostly an ocean find.",
+  "t": "もっと大きな何かに先に食べられた魚。種類は、それが来た水域にすむものなら何でも。ほとんどは海で見つかる。"
+ },
  "635af13363af": {
   "en": "<strong>Bread Plate/Bowl:</strong> made of bread (~0–2 Pearls). It soaks up the juices of your food, and is given to the poor afterward.",
   "t": "<strong>パンの皿／鉢：</strong>パンでできている（約 0〜2 パール）。料理の汁を吸い、あとで貧しい人々に与えられる。"
@@ -194,6 +382,14 @@
  "64ae43e8fe76": {
   "en": "Cost",
   "t": "費用"
+ },
+ "66777a3566ad": {
+  "en": "~10 Pearls a bottle",
+  "t": "一瓶 ~10 パール"
+ },
+ "680af4953640": {
+  "en": "Jewelry, cheap but sellable.",
+  "t": "装身具。安いが売れる。"
  },
  "69f060ea9f2e": {
   "en": "Usually iron or another metal that can withstand the water pressure. Pull it, and water flows from the pipe.",
@@ -207,6 +403,14 @@
   "en": "Leather",
   "t": "革"
  },
+ "6db928e70a71": {
+  "en": "Girdol flowers (See Flora &gt; Girdol) steeped at a road fire or an inn. Lemony and soothing for the stomach, but too much makes you sick.",
+  "t": "道端のたき火や宿で煎じたギルドルの花（植物 › ギルドル を参照）。レモンのような香りで胃を落ち着かせるが、飲みすぎると気分が悪くなる。"
+ },
+ "6dc3c8bf30f4": {
+  "en": "The rarest find of all: someone's leather purse, lost to the water with the balls still inside.",
+  "t": "いちばん珍しい拾いもの：ボールが入ったまま水に落ちた、誰かの革の財布。"
+ },
  "6e66ce3ceef2": {
   "en": "53 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "このページの残り53項目は<button class=\"linklike\" data-go-bts>舞台裏</button>にのみあります。"
@@ -218,6 +422,14 @@
  "6f557d075019": {
   "en": "Winga",
   "t": "ウィンガ"
+ },
+ "6fb3db357385": {
+  "en": "A length of the Wood People's rubbery vine (See Beasts &gt; Wood People), which floated off. Used as rope.",
+  "t": "流れ出た、ウッドピープルのゴムのようなつる（魔獣 › ウッドピープル を参照）。ロープとして使われる。"
+ },
+ "726c92ad5c18": {
+  "en": "A fost stone (See Fost Stone) lying in the riverbed between Waterfall and Sanbi, where the rivers carry them down. It lights up near salt water.",
+  "t": "ウォーターフォールとサンビの間の川床に転がっているフォスト石（フォスト石 を参照）。川がそこまで運んでくる。塩水の近くで光る。"
  },
  "7414e4da6d8b": {
   "en": "Natural and Crafted Resources (World Lore illustration)",
@@ -239,6 +451,10 @@
   "en": "<strong>Picker:</strong> a two-pronged fork on one end and a spoon on the other. Each person commonly has their own and takes it with them; some decorate theirs or have their name carved on it to make it unique. Wood ~5 Pearls; Bone Wood ~10 Pearls; chitin ~17 Pearls; iron ~25 Pearls; steel ~1 Amethyst; gold ~1 Aquamarine.",
   "t": "<strong>ピッカー：</strong>片方の端に二又のフォーク、もう片方にスプーンがついたもの。たいてい一人ひとりが自分のものを持ち歩く。飾りをつけたり、名前を彫ってもらったりして唯一無二のものにする人もいる。木 約 5 パール、ボーンウッド 約 10 パール、キチン 約 17 パール、鉄 約 25 パール、鋼 約アメジスト 1 個、金 約アクアマリン 1 個。"
  },
+ "7ca657654867": {
+  "en": "Somebody's own Picker, lost to the water. It is common for each person to have their own Picker and take it with them (See Picker), so it was likely missed.",
+  "t": "誰かが水に落とした、その人自身のピッカー。めいめいが自分のピッカーを持ち歩くのが普通なので（ピッカー を参照）、きっと困っているだろう。"
+ },
  "7d141a438f76": {
   "en": "<strong>Used for:</strong> construction and furniture; armor; weapons.",
   "t": "<strong>用途：</strong>建築と家具。鎧。武器。"
@@ -254,6 +470,10 @@
  "7d8dcf0d9ced": {
   "en": "<strong>Longsword:</strong> iron ~1,464–1,644; steel ~2,160–2,340; Bone Wood ~611–1,277; chitin ~396–1,116.",
   "t": "<strong>長剣：</strong>鉄 約 1,464〜1,644、鋼 約 2,160〜2,340、ボーンウッド 約 611〜1,277、キチン 約 396〜1,116。"
+ },
+ "7fb508d22b77": {
+  "en": "Crafted from Junk",
+  "t": "がらくたから作るもの"
  },
  "80ae57ffe1d6": {
   "en": "~11 Pearls",
@@ -271,9 +491,17 @@
   "en": "Fost Lamp",
   "t": "フォストランプ"
  },
+ "8421c22d4e5c": {
+  "en": "A torn strand of Rakuja vine, which grows only where it's cold (See Flora &gt; Rakuja). It turns up in cold waters, mostly in winter.",
+  "t": "ちぎれたラクジャのつる。寒い所にしか育たない（植物 › ラクジャ を参照）。冷たい水域で、主に冬に見つかる。"
+ },
  "8564fe3b4b67": {
   "en": "Iron",
   "t": "鉄"
+ },
+ "85782dc32441": {
+  "en": "Soggy Bread Plate",
+  "t": "ふやけたパン皿"
  },
  "8613e2c6eb2d": {
   "en": "<strong>Tier II (Common Goods):</strong> expensive mineral resources (Nari stones, sapphires, aquamarines, amethysts); Black Honey; sigil rings; lower-quality armor and weapons; inks and dyes.",
@@ -283,6 +511,10 @@
   "en": "Wood, Bone Wood, chitin, iron, steel or gold",
   "t": "木、ボーンウッド、キチン、鉄、鋼、または金"
  },
+ "885e65033cd9": {
+  "en": "Gold Ring",
+  "t": "金の指輪"
+ },
  "8a2f4b2b3d66": {
   "en": "Chitin",
   "t": "キチン"
@@ -291,13 +523,33 @@
   "en": "Corals (Cruroland)",
   "t": "珊瑚（クルロランド）"
  },
+ "8f26361c584c": {
+  "en": "A lump of gold, washed into the water from who knows where. A rare find.",
+  "t": "どこからともなく水に流れてきた金の塊。めったに見つからない。"
+ },
+ "8f34acda6a7f": {
+  "en": "A bottle of Sweetlake Bottled Water (See City &gt; Sweetlake Bottled Water), the snake oil salesman's water, still sealed.",
+  "t": "封の切られていない、スイートレイクのボトル入りの水（都市 › スイートレイクのボトル入りの水 を参照）。いかさま薬売りの水。"
+ },
  "8fe87962b633": {
   "en": "Sweet Sting wax and ink dye",
   "t": "スイートスティングの蝋とインクの染料"
  },
+ "9003a102968d": {
+  "en": "A half-eaten fish (See Junk &amp; Treasure &gt; Half-eaten Fish) cut into strips on the spot.",
+  "t": "食べかけの魚（がらくたと宝物 › 食べかけの魚 を参照）を、その場で細く切ったもの。"
+ },
  "91157d355643": {
   "en": "Wood People wood is very durable, with a dark red color, and gives off a strong, woody musk when soaked (see <a href=\"/lore/beasts/#wood-people\">Wood People</a>).",
   "t": "ウッドピープルの木はとても丈夫で、濃い赤色をしていて、濡らすと強い木の麝香を放つ（<a href=\"/lore/beasts/#wood-people\">ウッドピープル</a>を参照）。"
+ },
+ "923c9200e9e6": {
+  "en": "A Bread Plate (See Bread Plate/Bowl) that ended up in the water instead of with the poor.",
+  "t": "貧しい人の手に渡るはずが、水の中に行き着いたパンの皿（パンの皿／鉢 を参照）。"
+ },
+ "929e5218c0e2": {
+  "en": "Topiela skin (See Fauna &gt; Topiela), tanned and laced with braided rope into a waterproof pouch.",
+  "t": "トピエラの皮（動物 › トピエラ を参照）をなめし、編んだロープで綴じて防水の小袋にしたもの。"
  },
  "92bf1c1e2196": {
   "en": "<strong>Beer Mug:</strong> getting drunk requires the proper tools. Wood ~15 Pearls; Bone Wood ~20 Pearls; chitin ~28 Pearls; iron ~35 Pearls; steel ~3 Amethysts; gold ~5 Aquamarines.",
@@ -311,21 +563,45 @@
   "en": "Plants mixed with salt and alcohol; some mix in wine, etc. A green syrup of mint, green tea and citrus that can numb your tongue if you use too much.",
   "t": "植物を塩とアルコールと混ぜたもの。ワインなどを混ぜる人もいる。ミント、緑茶、柑橘の緑のシロップで、使いすぎると舌がしびれることがある。"
  },
+ "9392b80d0e94": {
+  "en": "None. Worth nothing, but the water is cleaner without it.",
+  "t": "なし。値打ちはないが、ないほうが水はきれいになる。"
+ },
  "9500b232835e": {
   "en": "A full set of armor (helmet, chest, arms and legs), materials alone, shipping included, in Pearls, from the cheapest region to the most expensive:",
   "t": "鎧一式（兜、胸当て、腕、脚）の、輸送費込みの材料だけの値段（パール）。最も安い地域から最も高い地域まで："
+ },
+ "953ab9ab7ccb": {
+  "en": "Cocona Shell",
+  "t": "ココナの殻"
+ },
+ "96e94b134f89": {
+  "en": "A copy of Forway and You, Forway's weekly journal (See City &gt; Forway and You), too soggy to read.",
+  "t": "フォーウェイの週刊誌『フォーウェイ・アンド・ユー』（都市 › フォーウェイ・アンド・ユー を参照）の一冊。ふやけすぎて読めない。"
  },
  "970e3bbf2f8b": {
   "en": "<strong>Dagger:</strong> iron ~293–329; steel ~432–468; Bone Wood ~122–255; chitin ~79–223.",
   "t": "<strong>短剣：</strong>鉄 約 293〜329、鋼 約 432〜468、ボーンウッド 約 122〜255、キチン 約 79〜223。"
  },
+ "99aab370b265": {
+  "en": "Hotasol Lantern",
+  "t": "ホタソルのランタン"
+ },
  "9a63061471e2": {
   "en": "Black Wood",
   "t": "ブラックウッド"
  },
+ "9a9707be07da": {
+  "en": "None.",
+  "t": "なし。"
+ },
  "9b445d328e30": {
   "en": "Natural &amp; Crafted Resources · #HusbandOutWorld",
   "t": "天然資源 &amp; 加工品 · #HusbandOutWorld"
+ },
+ "9cb39c0f7a1e": {
+  "en": "Half-eaten Fish",
+  "t": "食べかけの魚"
  },
  "9d680d4bfc10": {
   "en": "Wood People Paper",
@@ -343,6 +619,14 @@
   "en": "Keeps monsters at bay.",
   "t": "怪物を寄せつけない。"
  },
+ "a4dc00b32312": {
+  "en": "None. Fishers toss it.",
+  "t": "なし。釣り人は放り捨てる。"
+ },
+ "a646f119e945": {
+  "en": "Iron Ring",
+  "t": "鉄の指輪"
+ },
  "a6c4186ee9cf": {
   "en": "~20–40 Pearls a bottle",
   "t": "一瓶 約 20〜40 パール"
@@ -355,13 +639,45 @@
   "en": "Bone Wood",
   "t": "ボーンウッド"
  },
+ "a8e2ab930230": {
+  "en": "The antifreeze gel squeezed from a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
+  "t": "ラクジャのつるから絞り出した不凍のジェル（植物 › ラクジャ、そしてがらくたと宝物 › ラクジャのつる を参照）。つるは寒さを感じるとこれを作るので、冷たい水から引き上げたつるにはまだ少し残っている。"
+ },
+ "a9600f9a93f3": {
+  "en": "Everyone buys nari gels (See Science - Nari Gels), so their empty vials end up everywhere, the water included.",
+  "t": "誰もがナリジェルを買う（科学 › ナリジェル を参照）ので、空の小瓶は水の中も含め、どこにでも転がっている。"
+ },
+ "aa05656286d4": {
+  "en": "A plain iron ring someone lost to the water.",
+  "t": "誰かが水に落とした、ただの鉄の指輪。"
+ },
  "aae8079e464c": {
   "en": "The wood of the Black Sapphire Tree, a rare lone tree found between Flatland and Forway that looks dead and soaks up Soul Energy from its surroundings (see <a href=\"/lore/flora/#black-sapphire-tree\">Black Sapphire Tree</a>). Dark and dense, it keeps Soul Energy from leaking like no other wood, even better than Soul Wood; it's used with nari stones, sigils and Soul Energy containers to keep the Soul Energy from leaking. A single small or medium tree can cost a whole sapphire. Black wood badges are given to city officials, kingdom representatives and embassy representatives.",
   "t": "ブラックサファイア・ツリーの木材。フラットランドとフォーウェイの間に見られる、枯れたように見えて周囲から魂のエネルギーを吸い取る、珍しい一本立ちの木だ（<a href=\"/lore/flora/#black-sapphire-tree\">ブラックサファイア・ツリー</a>を参照）。黒く緻密で、ソウルウッドよりもさらに、ほかのどんな木よりも魂のエネルギーを漏らさない。ナリストーン、シジル、魂のエネルギーの容器に使われ、魂のエネルギーが漏れないようにする。小さいか中くらいの木一本でサファイア丸ごと一個もする。黒い木の身分証は、都市の役人、王国の代表者、大使館の代表者に与えられる。"
  },
+ "acf2e48ff225": {
+  "en": "~8 Pearls",
+  "t": "~8 パール"
+ },
+ "ad4b77329ac7": {
+  "en": "Two lengths of the Wood People's rubbery vine (See Junk &amp; Treasure &gt; Rubbery Vine), braided by hand into a stronger rope. Fishers braid it from vines they pull out of the water.",
+  "t": "ウッドピープルのゴムのつる（がらくたと宝物 › ゴムのつる を参照）を二本、手で編んで強くしたロープ。釣り人は水から引き上げたつるで編む。"
+ },
  "adbc3d28d91a": {
   "en": "<strong>Why gems are Tier II:</strong> sapphires, aquamarines and amethysts are the currency, and from a shipping and handling perspective, currency is a common good. Security is what makes it special: only Forway moves large amounts of currency between cities and kingdoms, in heavily fortified wagons, and for the bandits salivating over those wagons, it's basically Tier IV.",
   "t": "<strong>宝石がティア II である理由：</strong>サファイア、アクアマリン、アメジストは通貨であり、輸送と取り扱いの観点からすると、通貨は一般的な品だ。特別なのは警備だ。都市と王国の間で大量の通貨を動かすのはフォーウェイだけで、厳重に守られた荷馬車で運ばれる。そうした荷馬車によだれを垂らしている盗賊にとっては、事実上ティア IV だ。"
+ },
+ "ae4582a48f0f": {
+  "en": "Gold Nugget",
+  "t": "金塊"
+ },
+ "ae77ca9c89ec": {
+  "en": "Rubbery Vine",
+  "t": "ゴムのつる"
+ },
+ "afafc05ed7d4": {
+  "en": "Rakuja Gel",
+  "t": "ラクジャのジェル"
  },
  "b163ade34cf8": {
   "en": "Bagarisa fur and wood: a wooden toothbrush with stiff red bristles.",
@@ -375,17 +691,45 @@
   "en": "Armor",
   "t": "鎧"
  },
+ "b20e026f418f": {
+  "en": "Black Ink",
+  "t": "黒いインク"
+ },
  "b2602a6c00ce": {
   "en": "Made from",
   "t": "材料"
+ },
+ "b327ffbac23a": {
+  "en": "None. Some use it as a cup or a lantern's shell.",
+  "t": "なし。カップやランタンの殻に使う人もいる。"
+ },
+ "b37feb8a981b": {
+  "en": "A sharper fish hook.",
+  "t": "より鋭い釣り針。"
+ },
+ "b3a8933f3754": {
+  "en": "Somebody's False Teeth",
+  "t": "誰かの入れ歯"
  },
  "b406fb57b29f": {
   "en": "Black",
   "t": "黒"
  },
+ "b46ab3d658ab": {
+  "en": "Leather Bag of Balls",
+  "t": "ボールの入った革袋"
+ },
  "b569f8e73d21": {
   "en": "Winga beaks and claws, ground up with other beaks and claws. They all have to be strengthened by a Winga before they're removed, and the effect lasts for years before it starts to wear off (see <a href=\"/lore/fauna/#winga-pink-winga\">Winga</a>). Used to make tools that \"cut through anything\", since the dust makes them as hard as diamond: usually a coating is applied, then replaced every few years.",
   "t": "ウィンガのくちばしと爪を、ほかのくちばしや爪で挽いたもの。どれも取り外す前にウィンガが強化しておかなければならず、その効果は何年も続いてから薄れ始める（<a href=\"/lore/fauna/#winga-pink-winga\">ウィンガ</a>を参照）。粉が道具をダイヤモンドと同じくらい硬くするので、「何でも切り裂く」道具を作るのに使われる。ふつうは被膜を施し、数年ごとに付け直す。"
+ },
+ "bb107c68aa3e": {
+  "en": "Or set by hand: a loose pearl in a plain iron ring (See Crafted from Junk).",
+  "t": "あるいは手作りで：ただの鉄の指輪に、ばらの真珠をはめる（がらくたから作るもの を参照）。"
+ },
+ "bb819b149245": {
+  "en": "Sold to lamp makers, or set in a lamp by hand (See Fost Lamp).",
+  "t": "ランプ職人に売るか、自分でランプにはめこむ（フォスト・ランプ を参照）。"
  },
  "bbfdc67480be": {
   "en": "<strong>Bow:</strong> iron ~586–658; steel ~864–936; Bone Wood ~244–511; chitin ~158–446.",
@@ -395,25 +739,85 @@
   "en": "Soul Wood ~22–102 Pearls; Black Wood ~62–158 Pearls (materials and shipping)",
   "t": "ソウルウッド 約 22〜102 パール、ブラックウッド 約 62〜158 パール（材料と輸送費）"
  },
+ "be3b58cc65f3": {
+  "en": "Old Boot",
+  "t": "古いブーツ"
+ },
+ "be6eb603dd00": {
+  "en": "Sold in bulk to be melted into glass. Stone buyers in the kingdoms' capitals pay the most for them.",
+  "t": "まとめて売られ、溶かしてガラスにされる。王国の首都の石の買い手がいちばん高く払う。"
+ },
  "c2f03233d800": {
   "en": "Lapis lazuli, mined just like amethyst",
   "t": "ラピスラズリ。アメジストと同じように採掘される"
+ },
+ "c42950c08f9a": {
+  "en": "Eating, once it's washed. Some decorate theirs to make it unique.",
+  "t": "洗えば食事に使える。自分のものを飾って特別にする人もいる。"
  },
  "c4b60d49642e": {
   "en": "Writing Related",
   "t": "筆記まわり"
  },
+ "c772f91a0427": {
+  "en": "Sold for its gold.",
+  "t": "金として売れる。"
+ },
+ "c86f63d0f921": {
+  "en": "Luchuka teeth (See Fauna &gt; Luchuka) tied to a braided rope (See Braided Rope) into a fish hook.",
+  "t": "編んだロープ（編んだロープ を参照）にルチュカの歯（動物 › ルチュカ を参照）を結んで作った釣り針。"
+ },
+ "c9c422e62c76": {
+  "en": "A Nari stone that has been used up: clear and diamond-like once its blue hue fades (See Beasts &gt; Nari Stones). Some chuck them as waste, the water included.",
+  "t": "使い切ったナリストーン。青い色合いが消えると、透明でダイヤモンドのようになる（魔獣 › ナリストーン を参照）。ごみとして捨てる人もいて、水の中にも捨てられる。"
+ },
  "ca06fcec99c8": {
   "en": "Water System Pull-Gate Handle",
   "t": "水道の引き戸式取っ手"
+ },
+ "ca555c7a1708": {
+  "en": "Jewelry. Sold to anyone who buys gold.",
+  "t": "装身具。金を買う人なら誰にでも売れる。"
+ },
+ "cbebb4b69f8b": {
+  "en": "Worn, or sold.",
+  "t": "身につけるか、売る。"
+ },
+ "cc3283496c5c": {
+  "en": "What fishers pull out of the water besides fish. Most of it is junk; now and then, something someone lost.",
+  "t": "釣り人が魚のほかに水から引き上げるもの。ほとんどはがらくた。ときどき、誰かがなくしたもの。"
  },
  "ccbd5f06d3c9": {
   "en": "~10 Pearls",
   "t": "約 10 パール"
  },
+ "ce36c9f64d3b": {
+  "en": "Dried Botoruka frills (See Fauna &gt; Botoruka) tied with braided rope. Love charms like these sell in Deltacross.",
+  "t": "編んだロープで結んだ、干したボトルカのひだ（動物 › ボトルカ を参照）。こういう恋のお守りはデルタクロスで売れる。"
+ },
+ "d040986eaf83": {
+  "en": "A gold ring someone lost to the water. A rare find.",
+  "t": "誰かが水に落とした金の指輪。めったに見つからない。"
+ },
+ "d08ed89b9c4b": {
+  "en": "A set of false teeth, found in a Tainhamu's pouch when the fish is cleaned (See Fauna &gt; Tainhamu).",
+  "t": "魚をさばくときにタイニャムの袋から出てくる入れ歯（動物 › タイニャム を参照）。"
+ },
  "d0ae9aaba06a": {
   "en": "Morika’s Armor",
   "t": "モリカの鎧"
+ },
+ "d1d5c77359d4": {
+  "en": "Money. Finders keepers.",
+  "t": "お金。拾った者の勝ち。"
+ },
+ "d28be5b387ad": {
+  "en": "None. It was never worth its price anyway.",
+  "t": "なし。どのみち、値段に見合ったことは一度もない。"
+ },
+ "d4788e303956": {
+  "en": "A Cocona shell someone let go into the stream after a drink, as Deltacross's Drink Floaters do (See City &gt; Deltacross). They drift down the rivers and the delta.",
+  "t": "飲み終えたあと、デルタクロスのドリンク・フローターのように（都市 › デルタクロス を参照）、誰かが流れに放したココナの殻。川とデルタを漂い下る。"
  },
  "d4b2c60f333d": {
   "en": "Black, fist-sized stones that form in the irradiated zones of Hifuna, with glowing colors inside that tell what powers they will likely grant. Whoever replaces their heart with one becomes undead, if they survive the binding. Forway has banned them. See <a href=\"/lore/walking-heart/\">Walking Heart Interface</a>.",
@@ -423,17 +827,49 @@
   "en": "Flowers",
   "t": "花"
  },
+ "d4ff813b5c93": {
+  "en": "Buttons and trinkets, sold to tailors.",
+  "t": "ボタンと小物。仕立屋に売れる。"
+ },
  "d51ab0c09f09": {
   "en": "Soul Wood",
   "t": "ソウルウッド"
+ },
+ "d51e11363c97": {
+  "en": "Soggy Forway and You",
+  "t": "びしょぬれのフォーウェイ・アンド・ユー"
  },
  "d5a4bf79be82": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Legacy/Behind The Scenes/World Lore/Natural and Crafted Resources.md</a>",
   "t": "出典：<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Legacy/Behind The Scenes/World Lore/Natural and Crafted Resources.md</a>"
  },
+ "d5ae16eef501": {
+  "en": "A real pearl, not the coin, found loose in the mud.",
+  "t": "お金のパールじゃない、本物の真珠。泥の中に転がっていた。"
+ },
+ "d7215bfb02d6": {
+  "en": "Someone's Picker",
+  "t": "誰かのつまようじ"
+ },
  "d8169782b57c": {
   "en": "Material",
   "t": "素材"
+ },
+ "d91dec598793": {
+  "en": "Writing, in black.",
+  "t": "書くのに使う。黒で。"
+ },
+ "d9723b0dde68": {
+  "en": "Sweetlake Bottled Water",
+  "t": "スイートレイクのボトルウォーター"
+ },
+ "da970cfce379": {
+  "en": "None. Some take it for the glass.",
+  "t": "なし。ガラス目当てに持っていく人もいる。"
+ },
+ "dacd4599988d": {
+  "en": "Scraps or bait. Worth very little.",
+  "t": "くずか餌。ほとんど値打ちはない。"
  },
  "db530238cd9e": {
   "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk.",
@@ -455,13 +891,41 @@
   "en": "Goods are sorted into four tiers, which set how much it costs to ship them (see <a href=\"/lore/economy/\">Economy</a>).",
   "t": "品物は四つのティアに分けられ、それが輸送費を決める（<a href=\"/lore/economy/\">経済</a>を参照）。"
  },
+ "e7f966426e8f": {
+  "en": "Writing, in white.",
+  "t": "書くのに使う。白で。"
+ },
+ "e885d09c6736": {
+  "en": "White coral (See Junk &amp; Treasure &gt; White Coral) ground fine and bottled in an empty nari gel vial (See Junk &amp; Treasure &gt; Empty Nari Gel Vial). The same ink an Ink/Wax Crafter makes from Cruroland corals (See Inks/Dyes), bottled in whatever glass is at hand.",
+  "t": "白いサンゴ（がらくたと宝物 › 白いサンゴ を参照）を細かく砕き、空のナリジェルの小瓶（がらくたと宝物 › 空のナリジェルの小瓶 を参照）に詰めたもの。インク／蝋職人がクルロランドのサンゴから作るのと同じインク（インク／染料 を参照）を、手近なガラス瓶に詰めたもの。"
+ },
+ "e91e014ba04b": {
+  "en": "Rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.",
+  "t": "釣りのリールにすりこむと糸に寒さが入らなくなるので、雪の中の釣りもいつもと変わらない。"
+ },
  "e9a14adf2735": {
   "en": "Full set",
   "t": "一式"
  },
+ "e9bed021a880": {
+  "en": "Rope for mooring, nets and lashing. Worth more than the loose vines.",
+  "t": "係留、網、縛りつけ用のロープ。ばらのつるより値打ちがある。"
+ },
+ "ecd4c704f1a0": {
+  "en": "A boot someone lost to the water. Fishers pull one up now and then, more often in the ocean.",
+  "t": "誰かが水に落としたブーツ。釣り人はときどきこれを引き上げる。海のほうが多い。"
+ },
  "ecdda59aea5e": {
   "en": "Item",
   "t": "品物"
+ },
+ "ed2668e2c910": {
+  "en": "What fishers make on the road from what they pull out of the water, the parts of their catch and what they forage along the way (See Junk &amp; Treasure, Fauna, Flora, and Professions &gt; Fisherman). Nari gels aren't among them: a fisher brings the ingredients to a Nari Gel shop (See Science - Nari Gels).",
+  "t": "釣り人が道中で、水から引き上げたもの、獲物の部位、道すがら集めたものから作るもの（がらくたと宝物、動物、植物、職業 › 漁師 を参照）。ナリジェルはこれに含まれない。釣り人は材料をナリジェルの店に持ちこむ（科学 › ナリジェル を参照）。"
+ },
+ "ed60b957a19c": {
+  "en": "A musical whistle.",
+  "t": "音楽の笛。"
  },
  "ee432e447835": {
   "en": "~12 Pearls",
@@ -471,6 +935,10 @@
   "en": "~28 Pearls",
   "t": "約 28 パール"
  },
+ "f23cb9a86782": {
+  "en": "A necklace or a bracelet someone lost to the water. A rare find.",
+  "t": "誰かが水に落とした首飾りや腕輪。めったに見つからない。"
+ },
  "f32d0645a833": {
   "en": "Weapons",
   "t": "武器"
@@ -479,9 +947,25 @@
   "en": "~20 Pearls, plus tubing",
   "t": "約 20 パール、それに管"
  },
+ "f3addd70eeec": {
+  "en": "A collar of stones gathered from the bottom of the sea: Sanbi's Soul Send Away ritual puts one around the neck of the dead (See Kingdoms &gt; Sanbi &gt; Burial). Now and then the sea gives one back.",
+  "t": "海の底から集めた石の首飾り。サンビの魂送りの儀式では、死者の首にひとつかける（王国 › サンビ › 埋葬 を参照）。ときどき、海がひとつ返してくる。"
+ },
+ "f3fce9fd7810": {
+  "en": "Empty Nari Gel Vial",
+  "t": "空のナリジェルの小瓶"
+ },
+ "f4673655f803": {
+  "en": "Botoruka Love Charm",
+  "t": "ボトルカの恋のお守り"
+ },
  "f596d7e234c5": {
   "en": "A mixture of bone, iron, ground Nari and Greenbread fruit core. Less flexible than most wood, but it lasts much longer, and mixed with other materials, it can be made more flexible for armor and weapons.",
   "t": "骨、鉄、挽いたナリ、グリーンブレッドの実の芯を混ぜたもの。たいていの木より柔軟性は劣るが、ずっと長持ちし、ほかの素材と混ぜれば、鎧や武器のためにもっと柔軟にできる。"
+ },
+ "f6b32d5b0942": {
+  "en": "~60 Pearls",
+  "t": "~60 パール"
  },
  "f709e0f9691d": {
   "en": "Winga Dust",
@@ -495,8 +979,24 @@
   "en": "Steel",
   "t": "鋼"
  },
+ "fa062b369682": {
+  "en": "A piece of white coral, the kind used for white ink (See Inks/Dyes). Found near Cruroland.",
+  "t": "白いインクに使われる種類の、白いサンゴのかけら（インク／染料 を参照）。クルロランドの近くで見つかる。"
+ },
  "fb764acb28a3": {
   "en": "<strong>Light source:</strong> it needs water and salt to work. There's no wick, flame or smoke; the hissing a lit fost stone makes is the water and salt reacting with the stone, which gives off light and steam.",
   "t": "<strong>光源：</strong>働かせるには水と塩が必要だ。芯も炎も煙もない。光ったフォストストーンが立てるしゅうしゅうという音は、水と塩が石と反応する音で、それが光と蒸気を出している。"
+ },
+ "fcd9c710db45": {
+  "en": "Pearl Ring",
+  "t": "真珠の指輪"
+ },
+ "fd3c27bbe56e": {
+  "en": "Worth a little to anyone who works with the vine.",
+  "t": "つるを扱う人にとっては、少しは値打ちがある。"
+ },
+ "ffbf92d488f2": {
+  "en": "Hotasol glow, the belly paste for night lamps (See Fauna &gt; Hotasol), sealed in an empty nari gel vial or a Cocona shell. It glows without oil or flame.",
+  "t": "空のナリジェルの小瓶かココナの殻に封じた、夜のランプ用の腹のペースト、ホタソルの光（動物 › ホタソル を参照）。油も火もなしに光る。"
  }
 }

@@ -1,4 +1,16 @@
 {
+ "00170134e059": {
+  "en": "A Tarukapa head plate (See Fauna &gt; Tarukapa) tied to a braided rope (See Braided Rope).",
+  "t": "तारुकापा की सिर की प्लेट (जीव › तारुकापा देखो) गूँथी रस्सी (गूँथी रस्सी देखो) से बँधी।"
+ },
+ "009104d0f92e": {
+  "en": "The colorful Karkoi scales (See Fauna &gt; Karkoi), sorted by color and cut into buttons.",
+  "t": "रंग-बिरंगे कारकोई शल्क (जीव › कारकोई देखो), रंग के हिसाब से छाँटे और बटनों में काटे।"
+ },
+ "0132088cfd95": {
+  "en": "A dried Rusiara bladder (See Fauna &gt; Rusiara). It still hums when blown into.",
+  "t": "सूखा रुसियारा वायु-थैला (जीव › रुसियारा देखो)। फूँको तो अब भी गुनगुनाता है।"
+ },
  "02b88522b961": {
   "en": "Bagarisa Fur Toothbrush",
   "t": "बागरीसा फ़र का टूथब्रश"
@@ -7,17 +19,41 @@
   "en": "~20 Pearls for a simple one",
   "t": "एक सादे के लिए ~20 पर्ल"
  },
+ "0bb18642b70b": {
+  "en": "Usage",
+  "t": "उपयोग"
+ },
  "0cacdf04aae4": {
   "en": "<strong>Tier I (Cheap Goods):</strong> natural resources; paper and vellum.",
   "t": "<strong>स्तर I (सस्ता माल):</strong> प्राकृतिक संसाधन; काग़ज़ और चर्मपत्र।"
+ },
+ "0dc07c3675fd": {
+  "en": "Or cut from Sabala bait, sold by the bucket at every dock (See Fauna &gt; Sabala).",
+  "t": "या साबाला चारे से कटी, जो हर घाट पर बाल्टी के हिसाब से बिकता है (जीव › साबाला देखो)।"
+ },
+ "0df323dbf0d7": {
+  "en": "Keeps small things dry.",
+  "t": "छोटी चीज़ें सूखी रखती है।"
  },
  "0f3899a6f453": {
   "en": "Fost Stone",
   "t": "फ़ॉस्ट पत्थर"
  },
+ "10e25aee8120": {
+  "en": "Rakuja Vine",
+  "t": "राकूजा बेल"
+ },
+ "11e4a532f5b9": {
+  "en": "Rusiara Whistle",
+  "t": "रुसियारा सीटी"
+ },
  "14f8d549c5d9": {
   "en": "~5 Pearls",
   "t": "~5 पर्ल"
+ },
+ "160cf8514284": {
+  "en": "Loose Fost Stone",
+  "t": "खुला फ़ॉस्ट पत्थर"
  },
  "17770172fb8f": {
   "en": "~2 Pearls",
@@ -27,13 +63,25 @@
   "en": "Wood People sap",
   "t": "वुड पीपल का रस"
  },
+ "19ea17b6a2c4": {
+  "en": "Jewelry. Sold to jewelers.",
+  "t": "गहना। जौहरियों को बिकता है।"
+ },
  "1a2ed0c8f120": {
   "en": "<strong>Where there's none:</strong> people burn animal-fat torches, though not usually inside homes. Gandew and Sundeath use more torches than anywhere else, because they're far from where fost stones are mined.",
   "t": "<strong>जहाँ नहीं है:</strong> लोग जानवरों की चर्बी की मशालें जलाते हैं, हालाँकि आम तौर पर घरों के भीतर नहीं। गैंड्यू और सनडेथ कहीं और से ज़्यादा मशालें इस्तेमाल करते हैं, क्योंकि वे फ़ॉस्ट पत्थरों की खदानों से दूर हैं।"
  },
+ "1a4af89b42c1": {
+  "en": "Trinkets, or the glass of a hand-made Fost Lamp.",
+  "t": "छोटे गहने, या हाथ से बने फ़ॉस्ट दीये का काँच।"
+ },
  "1adb8bc81b63": {
   "en": "A custom-made weapon of chitin and finely crafted Bone Wood, with Winga beaks and claws for close-quarters combat (CQC). It works as a bow, but also as a melee weapon if needed.",
   "t": "काइटिन और बारीकी से बनी हड्डी-लकड़ी का एक ख़ास बनवाया हथियार, नज़दीकी लड़ाई (CQC) के लिए विंगा की चोंचों और पंजों के साथ। यह धनुष का काम करता है, पर ज़रूरत पड़े तो हाथापाई के हथियार का भी।"
+ },
+ "1c9636b4898a": {
+  "en": "Send Away Collar",
+  "t": "विदाई का हार"
  },
  "1e5106d75f3c": {
   "en": "Wood ~10 Pearls; Bone Wood ~20 Pearls; chitin ~40 Pearls; iron ~85 Pearls; steel ~2 Amethysts; gold ~4 Aquamarines",
@@ -46,6 +94,14 @@
  "1f9c51d4d790": {
   "en": "<strong>Simple Journal</strong> (6×9, 50 pages)",
   "t": "<strong>सादी डायरी</strong> (6×9, 50 पन्ने)"
+ },
+ "1fd8cfa3550c": {
+  "en": "Jewelry",
+  "t": "गहना"
+ },
+ "22cfd65f1eef": {
+  "en": "Junk &amp; Treasure",
+  "t": "कबाड़ और ख़ज़ाना"
  },
  "23f033a801a0": {
   "en": "Natural Resources",
@@ -63,9 +119,21 @@
   "en": "Toothpaste",
   "t": "टूथपेस्ट"
  },
+ "2dc3f6f72e3b": {
+  "en": "A tea that settles the stomach and the nerves.",
+  "t": "पेट और नसों को शांत करने वाली चाय।"
+ },
+ "2ff701cb73e0": {
+  "en": "Nutaranha Line",
+  "t": "नुटारान्या डोरी"
+ },
  "3033ea8c6184": {
   "en": "<strong>Tier III (Expensive Goods):</strong> rare mineral resources (gold, titanium); higher-quality armor and weapons.",
   "t": "<strong>स्तर III (महँगा माल):</strong> दुर्लभ खनिज संसाधन (सोना, टाइटेनियम); ज़्यादा गुणवत्ता वाले कवच और हथियार।"
+ },
+ "318e8b8de554": {
+  "en": "A bead of glass the swamp channels have worn smooth. One of the Cruro treasures (See City &gt; Cruro &gt; Economy).",
+  "t": "काँच का एक मनका जिसे दलदल की नालियों ने घिसकर चिकना कर दिया। क्रूरो के ख़ज़ानों में से एक (शहर › क्रूरो › अर्थव्यवस्था देखो)।"
  },
  "31e653361e0e": {
   "en": "Made of Soul Wood or Black Wood.",
@@ -79,6 +147,10 @@
   "en": "~9 Pearls",
   "t": "~9 पर्ल"
  },
+ "33812694c594": {
+  "en": "White Coral",
+  "t": "सफ़ेद मूंगा"
+ },
  "33a29dab963f": {
   "en": "<strong>Ice Preserver</strong> (a fridge-freezer): made of wood and clay (~1 Amethyst), or iron, wood and clay (~1 Aquamarine).",
   "t": "<strong>आइस प्रिज़र्वर</strong> (एक फ़्रिज-फ़्रीज़र): लकड़ी और मिट्टी का (~1 एमेथिस्ट), या लोहे, लकड़ी और मिट्टी का (~1 एक्वामरीन)।"
@@ -86,6 +158,10 @@
  "37619fc13053": {
   "en": "White",
   "t": "सफ़ेद"
+ },
+ "376dbb1fd956": {
+  "en": "A ring set with a pearl, lost to the water. A rare find.",
+  "t": "मोती जड़ी अँगूठी, पानी में खोई। दुर्लभ मिलन।"
  },
  "3862ac04f34f": {
   "en": "<strong>Sword:</strong> iron ~683–767; steel ~1,008–1,092; Bone Wood ~285–596; chitin ~185–521.",
@@ -95,6 +171,10 @@
   "en": "~1 Pearl",
   "t": "~1 पर्ल"
  },
+ "391304a327a9": {
+  "en": "Loose Pearl",
+  "t": "खुला मोती"
+ },
  "394d220c45d2": {
   "en": "Cost a bottle",
   "t": "क़ीमत प्रति बोतल"
@@ -102,6 +182,14 @@
  "39a8bd07a18b": {
   "en": "Iron and steel cost the same everywhere except Tolerideme, where they're a little pricier. Bone Wood is cheapest in Freeish and Chitin in Gandew. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Weapon &amp; Household Price Calculator).",
   "t": "लोहा और इस्पात टॉलरिडीम को छोड़कर हर जगह एक ही दाम के हैं, जहाँ वे थोड़े महँगे हैं। हड्डी-लकड़ी फ़्रीइश में सबसे सस्ती है और काइटिन गैंड्यू में। <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">अर्थव्यवस्था का स्प्रेडशीट</a> (Weapon &amp; Household Price Calculator) देखो।"
+ },
+ "39aaaf18e520": {
+  "en": "Luchuka Tooth Hook",
+  "t": "लुचुका दाँत का काँटा"
+ },
+ "3ae4a8c301eb": {
+  "en": "Topiela Pouch",
+  "t": "टोपिएला थैली"
  },
  "3c9be150028c": {
   "en": "Bathroom Related",
@@ -111,9 +199,29 @@
   "en": "Natural & Crafted Resources · #HusbandOutWorld",
   "t": "प्राकृतिक और बनाए गए संसाधन · #HusbandOutWorld"
  },
+ "3f2b341c96b9": {
+  "en": "Fishing line that rarely snaps.",
+  "t": "शायद ही टूटने वाली मछली पकड़ने की डोरी।"
+ },
+ "40c68f8927e4": {
+  "en": "Nutaranha slime (See Fauna &gt; Nutaranha) drawn out and dried into the strongest thread.",
+  "t": "नुटारान्या की लार (जीव › नुटारान्या देखो) खींचकर सुखाई, सबसे मज़बूत धागा बनाने को।"
+ },
+ "42898003d3e3": {
+  "en": "Bozumola ink (See Fauna &gt; Bozumola) bottled in an empty nari gel vial (See Junk &amp; Treasure &gt; Empty Nari Gel Vial). The same black ink scribes and tattoo artists buy (See Inks/Dyes).",
+  "t": "बोज़ुमोला की स्याही (जीव › बोज़ुमोला देखो) नरी जेल की ख़ाली शीशी में भरी (कबाड़ और ख़ज़ाना › नरी जेल की ख़ाली शीशी देखो)। वही काली स्याही जो मुंशी और गोदना कलाकार ख़रीदते हैं (स्याहियाँ/रंग देखो)।"
+ },
+ "43c285ab2e38": {
+  "en": "Tarukapa Charm",
+  "t": "तारुकापा ताबीज़"
+ },
  "4424d0dd18ef": {
   "en": "Charcoal, sometimes wrapped in wood to look fancy (see <a href=\"/lore/characters/#kiko-sanbi-half-cruro\">Kiko</a>).",
   "t": "कोयला, कभी-कभी शानदार दिखने के लिए लकड़ी में लिपटा (<a href=\"/lore/characters/#kiko-sanbi-half-cruro\">किको</a> देखो)।"
+ },
+ "452431a9cab7": {
+  "en": "~5 Pearls a bottle",
+  "t": "~5 पर्ल प्रति बोतल"
  },
  "4616570b68e6": {
   "en": "Walking Heart",
@@ -131,9 +239,25 @@
   "en": "<strong>Used for:</strong> weapons; tools.",
   "t": "<strong>उपयोग:</strong> हथियार; औज़ार।"
  },
+ "4ace18301426": {
+  "en": "~4 Pearls",
+  "t": "~4 पर्ल"
+ },
+ "4bff21f4b38e": {
+  "en": "Writing, once it dries. Worth about what a new one costs.",
+  "t": "सूखने पर लिखने के लिए। लगभग नए की क़ीमत का।"
+ },
  "4d76a703efd4": {
   "en": "Writing Stick",
   "t": "लिखने की छड़ी"
+ },
+ "4e1b41ea022a": {
+  "en": "None. A good story, and worth about nothing.",
+  "t": "कोई नहीं। अच्छी कहानी है, और क़ीमत लगभग कुछ नहीं।"
+ },
+ "4ed067ee638a": {
+  "en": "Light for fishing at night.",
+  "t": "रात में मछली पकड़ने की रोशनी।"
  },
  "4ef827bf0b4e": {
   "en": "Paper, leather and glue",
@@ -143,13 +267,41 @@
   "en": "A special chitin armor designed after the <a href=\"/lore/beasts/#sweet-sting\">Sweet Sting</a>, used for CQC and impaling. <a href=\"/lore/characters/#morika-tolerideme\">Morika</a> once wore a Sweet Sting costume to gather Black Honey and liked how empowering it felt, so he saved for about a year and a half to have it made. It makes up for his slow reflexes and hides his face. He becomes another persona in it, <a href=\"/lore/characters/#the-stinger\">The Stinger</a>, and kills with the spike of his Stinger helmet.",
   "t": "<a href=\"/lore/beasts/#sweet-sting\">स्वीट स्टिंग</a> की तर्ज़ पर बना एक ख़ास काइटिन कवच, नज़दीकी लड़ाई (CQC) और आर-पार भोंकने के लिए। <a href=\"/lore/characters/#morika-tolerideme\">मोरीका</a> ने एक बार काला शहद इकट्ठा करने के लिए स्वीट स्टिंग की पोशाक पहनी और उसे उसमें ताक़त का एहसास पसंद आया, तो उसने इसे बनवाने के लिए लगभग डेढ़ साल पैसे बचाए। यह उसकी धीमी प्रतिक्रियाओं की कमी पूरी करता है और उसका चेहरा छिपाता है। इसमें वह एक और व्यक्तित्व बन जाता है, <a href=\"/lore/characters/#the-stinger\">द स्टिंगर</a>, और अपने स्टिंगर टोप के काँटे से मारता है।"
  },
+ "5046e087a139": {
+  "en": "A love charm. Worth the most in Deltacross.",
+  "t": "प्रेम-ताबीज़। डेल्टाक्रॉस में सबसे क़ीमती।"
+ },
+ "50ce16706183": {
+  "en": "Cut Bait",
+  "t": "कटा चारा"
+ },
+ "515e786f7a36": {
+  "en": "River Glass",
+  "t": "नदी का काँच"
+ },
+ "51b1f59f8455": {
+  "en": "White ink. Worth a few pearls.",
+  "t": "सफ़ेद स्याही। कुछ पर्ल की।"
+ },
  "51c64938ac53": {
   "en": "The Tibou plant, with animal fat and other ingredients.",
   "t": "टीबू का पौधा, जानवरों की चर्बी और दूसरी सामग्रियों के साथ।"
  },
+ "51fecfa14223": {
+  "en": "Braided Rope",
+  "t": "गूँथी रस्सी"
+ },
  "52996fa554f2": {
   "en": "Household",
   "t": "घर-गृहस्थी"
+ },
+ "52d434dd077b": {
+  "en": "None. It can't be sold: a fisher who hooks one lets it go back to the sea, out of respect.",
+  "t": "कोई नहीं। इसे बेचा नहीं जा सकता: जिस मछुआरे के काँटे में यह फँसे, वह सम्मान से इसे वापस समुद्र में छोड़ देता है।"
+ },
+ "53ad5a4ee3f8": {
+  "en": "A Winga writing feather (See Writing Related) someone dropped in the water.",
+  "t": "विंगा का लिखने वाला पंख (लिखने से जुड़ी चीज़ें देखो) जो किसी ने पानी में गिरा दिया।"
  },
  "54076359fdc7": {
   "en": "Pink",
@@ -158,6 +310,10 @@
  "54132c44f968": {
   "en": "Tibou Soap",
   "t": "टीबू साबुन"
+ },
+ "5743b7a74deb": {
+  "en": "Bait. Fish bite sooner on it for the next few casts.",
+  "t": "चारा। अगले कुछ फेंकों में मछलियाँ इस पर जल्दी काटती हैं।"
  },
  "5757b2155f92": {
   "en": "What the materials alone cost, shipping included, in Pearls. The range runs from the cheapest region to the most expensive; crafting costs come on top.",
@@ -171,9 +327,25 @@
   "en": "15 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "इस पेज की 15 और प्रविष्टियाँ सिर्फ़ <button class=\"linklike\" data-go-bts>पर्दे के पीछे</button> में हैं।"
  },
+ "5b4142dffb38": {
+  "en": "A charm against drowning, Freeish folk say.",
+  "t": "फ़्रीइश के लोग कहते हैं डूबने से बचाने वाला ताबीज़।"
+ },
+ "5c657b9fdddb": {
+  "en": "Girdol Tea",
+  "t": "गर्डॉल चाय"
+ },
+ "5c8559a3384d": {
+  "en": "White Ink",
+  "t": "सफ़ेद स्याही"
+ },
  "5ca532404946": {
   "en": "<strong>Wine/Mead Mug:</strong> gotta be fancy. Wood ~13 Pearls; Bone Wood ~16 Pearls; chitin ~23 Pearls; iron ~29 Pearls; steel ~2 Amethysts; gold ~3 Aquamarines.",
   "t": "<strong>वाइन/मीड का मग:</strong> शान तो दिखानी ही है। लकड़ी ~13 पर्ल; हड्डी-लकड़ी ~16 पर्ल; काइटिन ~23 पर्ल; लोहा ~29 पर्ल; इस्पात ~2 एमेथिस्ट; सोना ~3 एक्वामरीन।"
+ },
+ "5d309fe9bcdc": {
+  "en": "It is a nari gel, so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science - Nari Gels).",
+  "t": "यह नरी जेल है, इसलिए मछुआरे इसे ख़ुद नहीं बनाते: नरी जेल की दुकान बनाती है, और ग्राहक बेल लाए तो सस्ता (विज्ञान › नरी जेल देखो)।"
  },
  "5d70259efbb0": {
   "en": "Inks/Dyes",
@@ -187,6 +359,22 @@
   "en": "A plain piece of charcoal ~0–2 Pearls; a charcoal stick ~7 Pearls; a refined charcoal stick ~30 Pearls",
   "t": "कोयले का एक सादा टुकड़ा ~0–2 पर्ल; कोयले की एक छड़ी ~7 पर्ल; एक निखरी कोयले की छड़ी ~30 पर्ल"
  },
+ "60819397e21c": {
+  "en": "Rope. Worth a pearl or two.",
+  "t": "रस्सी। एक-दो पर्ल की।"
+ },
+ "60af67707e6c": {
+  "en": "Karkoi Scale Buttons",
+  "t": "कारकोई शल्क के बटन"
+ },
+ "610d83257d90": {
+  "en": "Spent Nari Stone",
+  "t": "इस्तेमाल हुआ नरी पत्थर"
+ },
+ "619e9c02fc0a": {
+  "en": "A fish something bigger got to first. Its kind is whatever lives in the water it came from. Mostly an ocean find.",
+  "t": "एक मछली जिस तक कोई बड़ी चीज़ पहले पहुँच गई। इसकी क़िस्म वही जो उस पानी में रहती हो जहाँ से यह आई। ज़्यादातर समुद्र में मिलती है।"
+ },
  "635af13363af": {
   "en": "<strong>Bread Plate/Bowl:</strong> made of bread (~0–2 Pearls). It soaks up the juices of your food, and is given to the poor afterward.",
   "t": "<strong>ब्रेड की थाली/कटोरा:</strong> ब्रेड से बना (~0–2 पर्ल)। यह तुम्हारे खाने का रस सोख लेता है, और बाद में ग़रीबों को दे दिया जाता है।"
@@ -194,6 +382,14 @@
  "64ae43e8fe76": {
   "en": "Cost",
   "t": "क़ीमत"
+ },
+ "66777a3566ad": {
+  "en": "~10 Pearls a bottle",
+  "t": "~10 पर्ल प्रति बोतल"
+ },
+ "680af4953640": {
+  "en": "Jewelry, cheap but sellable.",
+  "t": "गहना, सस्ता पर बिक जाता है।"
  },
  "69f060ea9f2e": {
   "en": "Usually iron or another metal that can withstand the water pressure. Pull it, and water flows from the pipe.",
@@ -207,6 +403,14 @@
   "en": "Leather",
   "t": "चमड़ा"
  },
+ "6db928e70a71": {
+  "en": "Girdol flowers (See Flora &gt; Girdol) steeped at a road fire or an inn. Lemony and soothing for the stomach, but too much makes you sick.",
+  "t": "सड़क की आग या सराय में भिगोए गर्डॉल के फूल (वनस्पति › गर्डॉल देखो)। नींबू जैसे और पेट के लिए आरामदेह, पर ज़्यादा पीने से तबीयत ख़राब होती है।"
+ },
+ "6dc3c8bf30f4": {
+  "en": "The rarest find of all: someone's leather purse, lost to the water with the balls still inside.",
+  "t": "सबसे दुर्लभ मिलन: किसी का चमड़े का बटुआ, जो गेंदों समेत पानी में खो गया।"
+ },
  "6e66ce3ceef2": {
   "en": "53 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "इस पेज की 53 और प्रविष्टियाँ सिर्फ़ <button class=\"linklike\" data-go-bts>पर्दे के पीछे</button> में हैं।"
@@ -218,6 +422,14 @@
  "6f557d075019": {
   "en": "Winga",
   "t": "विंगा"
+ },
+ "6fb3db357385": {
+  "en": "A length of the Wood People's rubbery vine (See Beasts &gt; Wood People), which floated off. Used as rope.",
+  "t": "वुड पीपल की रबर जैसी बेल का एक टुकड़ा (दरिंदे › वुड पीपल देखो), जो बह निकला। रस्सी की तरह काम आता है।"
+ },
+ "726c92ad5c18": {
+  "en": "A fost stone (See Fost Stone) lying in the riverbed between Waterfall and Sanbi, where the rivers carry them down. It lights up near salt water.",
+  "t": "वॉटरफ़ॉल और सनबी के बीच नदी तल में पड़ा फ़ॉस्ट पत्थर (फ़ॉस्ट पत्थर देखो), जहाँ नदियाँ इन्हें बहा लाती हैं। खारे पानी के पास चमकता है।"
  },
  "7414e4da6d8b": {
   "en": "Natural and Crafted Resources (World Lore illustration)",
@@ -239,6 +451,10 @@
   "en": "<strong>Picker:</strong> a two-pronged fork on one end and a spoon on the other. Each person commonly has their own and takes it with them; some decorate theirs or have their name carved on it to make it unique. Wood ~5 Pearls; Bone Wood ~10 Pearls; chitin ~17 Pearls; iron ~25 Pearls; steel ~1 Amethyst; gold ~1 Aquamarine.",
   "t": "<strong>पिकर:</strong> एक सिरे पर दो-दाँतों वाला काँटा और दूसरे पर एक चम्मच। आम तौर पर हर व्यक्ति का अपना होता है और वह उसे साथ ले जाता है; कुछ अपना सजाते हैं या उसे अनोखा बनाने के लिए उस पर अपना नाम खुदवाते हैं। लकड़ी ~5 पर्ल; हड्डी-लकड़ी ~10 पर्ल; काइटिन ~17 पर्ल; लोहा ~25 पर्ल; इस्पात ~1 एमेथिस्ट; सोना ~1 एक्वामरीन।"
  },
+ "7ca657654867": {
+  "en": "Somebody's own Picker, lost to the water. It is common for each person to have their own Picker and take it with them (See Picker), so it was likely missed.",
+  "t": "किसी का अपना पिकर, पानी में खोया। हर किसी का अपना पिकर होना और उसे साथ रखना आम है (पिकर देखो), इसलिए शायद उसकी कमी खल रही होगी।"
+ },
  "7d141a438f76": {
   "en": "<strong>Used for:</strong> construction and furniture; armor; weapons.",
   "t": "<strong>उपयोग:</strong> निर्माण और फ़र्नीचर; कवच; हथियार।"
@@ -254,6 +470,10 @@
  "7d8dcf0d9ced": {
   "en": "<strong>Longsword:</strong> iron ~1,464–1,644; steel ~2,160–2,340; Bone Wood ~611–1,277; chitin ~396–1,116.",
   "t": "<strong>लंबी तलवार:</strong> लोहा ~1,464–1,644; इस्पात ~2,160–2,340; हड्डी-लकड़ी ~611–1,277; काइटिन ~396–1,116।"
+ },
+ "7fb508d22b77": {
+  "en": "Crafted from Junk",
+  "t": "कबाड़ से बनी चीज़ें"
  },
  "80ae57ffe1d6": {
   "en": "~11 Pearls",
@@ -271,9 +491,17 @@
   "en": "Fost Lamp",
   "t": "फ़ॉस्ट लैंप"
  },
+ "8421c22d4e5c": {
+  "en": "A torn strand of Rakuja vine, which grows only where it's cold (See Flora &gt; Rakuja). It turns up in cold waters, mostly in winter.",
+  "t": "राकूजा बेल का एक टूटा रेशा, जो सिर्फ़ ठंडी जगहों पर उगती है (वनस्पति › राकूजा देखो)। ठंडे पानी में मिलता है, ज़्यादातर सर्दियों में।"
+ },
  "8564fe3b4b67": {
   "en": "Iron",
   "t": "लोहा"
+ },
+ "85782dc32441": {
+  "en": "Soggy Bread Plate",
+  "t": "गीली ब्रेड की प्लेट"
  },
  "8613e2c6eb2d": {
   "en": "<strong>Tier II (Common Goods):</strong> expensive mineral resources (Nari stones, sapphires, aquamarines, amethysts); Black Honey; sigil rings; lower-quality armor and weapons; inks and dyes.",
@@ -283,6 +511,10 @@
   "en": "Wood, Bone Wood, chitin, iron, steel or gold",
   "t": "लकड़ी, हड्डी-लकड़ी, काइटिन, लोहा, इस्पात या सोना"
  },
+ "885e65033cd9": {
+  "en": "Gold Ring",
+  "t": "सोने की अंगूठी"
+ },
  "8a2f4b2b3d66": {
   "en": "Chitin",
   "t": "काइटिन"
@@ -291,13 +523,33 @@
   "en": "Corals (Cruroland)",
   "t": "मूँगे (क्रूरोलैंड)"
  },
+ "8f26361c584c": {
+  "en": "A lump of gold, washed into the water from who knows where. A rare find.",
+  "t": "सोने का एक डला, न जाने कहाँ से पानी में बह आया। दुर्लभ मिलन।"
+ },
+ "8f34acda6a7f": {
+  "en": "A bottle of Sweetlake Bottled Water (See City &gt; Sweetlake Bottled Water), the snake oil salesman's water, still sealed.",
+  "t": "स्वीटलेक की बोतलबंद पानी की एक बोतल (शहर › स्वीटलेक बोतलबंद पानी देखो), नीम-हकीम का पानी, अब भी सीलबंद।"
+ },
  "8fe87962b633": {
   "en": "Sweet Sting wax and ink dye",
   "t": "स्वीट स्टिंग का मोम और स्याही का रंग"
  },
+ "9003a102968d": {
+  "en": "A half-eaten fish (See Junk &amp; Treasure &gt; Half-eaten Fish) cut into strips on the spot.",
+  "t": "एक आधी खाई मछली (कबाड़ और ख़ज़ाना › आधी खाई मछली देखो), वहीं पट्टियों में कटी।"
+ },
  "91157d355643": {
   "en": "Wood People wood is very durable, with a dark red color, and gives off a strong, woody musk when soaked (see <a href=\"/lore/beasts/#wood-people\">Wood People</a>).",
   "t": "वुड पीपल की लकड़ी बहुत टिकाऊ है, गहरे लाल रंग की, और भीगने पर एक तेज़, लकड़ी जैसी कस्तूरी गंध देती है (<a href=\"/lore/beasts/#wood-people\">वुड पीपल</a> देखो)।"
+ },
+ "923c9200e9e6": {
+  "en": "A Bread Plate (See Bread Plate/Bowl) that ended up in the water instead of with the poor.",
+  "t": "एक ब्रेड की थाली (ब्रेड की थाली/कटोरा देखो) जो ग़रीबों के पास जाने के बजाय पानी में जा पहुँची।"
+ },
+ "929e5218c0e2": {
+  "en": "Topiela skin (See Fauna &gt; Topiela), tanned and laced with braided rope into a waterproof pouch.",
+  "t": "टोपिएला की खाल (जीव › टोपिएला देखो), पकाकर गूँथी रस्सी से सिली, वॉटरप्रूफ़ थैली बनाने को।"
  },
  "92bf1c1e2196": {
   "en": "<strong>Beer Mug:</strong> getting drunk requires the proper tools. Wood ~15 Pearls; Bone Wood ~20 Pearls; chitin ~28 Pearls; iron ~35 Pearls; steel ~3 Amethysts; gold ~5 Aquamarines.",
@@ -311,21 +563,45 @@
   "en": "Plants mixed with salt and alcohol; some mix in wine, etc. A green syrup of mint, green tea and citrus that can numb your tongue if you use too much.",
   "t": "नमक और शराब में मिलाए पौधे; कुछ वाइन वग़ैरह मिलाते हैं। पुदीने, हरी चाय और खट्टे फलों का एक हरा शरबत, जो ज़्यादा इस्तेमाल करने पर तुम्हारी जीभ सुन्न कर सकता है।"
  },
+ "9392b80d0e94": {
+  "en": "None. Worth nothing, but the water is cleaner without it.",
+  "t": "कोई नहीं। कोई क़ीमत नहीं, पर इसके बिना पानी ज़्यादा साफ़ है।"
+ },
  "9500b232835e": {
   "en": "A full set of armor (helmet, chest, arms and legs), materials alone, shipping included, in Pearls, from the cheapest region to the most expensive:",
   "t": "कवच का एक पूरा सेट (टोप, सीना, बाँहें और टाँगें), सिर्फ़ सामग्रियाँ, ढुलाई समेत, पर्ल में, सबसे सस्ते इलाक़े से सबसे महँगे तक:"
+ },
+ "953ab9ab7ccb": {
+  "en": "Cocona Shell",
+  "t": "कोकोना का खोल"
+ },
+ "96e94b134f89": {
+  "en": "A copy of Forway and You, Forway's weekly journal (See City &gt; Forway and You), too soggy to read.",
+  "t": "फ़ॉरवे की साप्ताहिक पत्रिका फ़ॉरवे एंड यू की एक प्रति (शहर › फ़ॉरवे एंड यू देखो), पढ़ने लायक़ नहीं, इतनी भीगी।"
  },
  "970e3bbf2f8b": {
   "en": "<strong>Dagger:</strong> iron ~293–329; steel ~432–468; Bone Wood ~122–255; chitin ~79–223.",
   "t": "<strong>ख़ंजर:</strong> लोहा ~293–329; इस्पात ~432–468; हड्डी-लकड़ी ~122–255; काइटिन ~79–223।"
  },
+ "99aab370b265": {
+  "en": "Hotasol Lantern",
+  "t": "होटासोल लालटेन"
+ },
  "9a63061471e2": {
   "en": "Black Wood",
   "t": "ब्लैक वुड"
  },
+ "9a9707be07da": {
+  "en": "None.",
+  "t": "कोई नहीं।"
+ },
  "9b445d328e30": {
   "en": "Natural &amp; Crafted Resources · #HusbandOutWorld",
   "t": "प्राकृतिक &amp; बनाए गए संसाधन · #HusbandOutWorld"
+ },
+ "9cb39c0f7a1e": {
+  "en": "Half-eaten Fish",
+  "t": "आधी खाई मछली"
  },
  "9d680d4bfc10": {
   "en": "Wood People Paper",
@@ -343,6 +619,14 @@
   "en": "Keeps monsters at bay.",
   "t": "राक्षसों को दूर रखता है।"
  },
+ "a4dc00b32312": {
+  "en": "None. Fishers toss it.",
+  "t": "कोई नहीं। मछुआरे फेंक देते हैं।"
+ },
+ "a646f119e945": {
+  "en": "Iron Ring",
+  "t": "लोहे की अंगूठी"
+ },
  "a6c4186ee9cf": {
   "en": "~20–40 Pearls a bottle",
   "t": "~20–40 पर्ल प्रति बोतल"
@@ -355,13 +639,45 @@
   "en": "Bone Wood",
   "t": "हड्डी-लकड़ी"
  },
+ "a8e2ab930230": {
+  "en": "The antifreeze gel squeezed from a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
+  "t": "राकूजा बेल से निचोड़ा जमने-रोधी जेल (वनस्पति › राकूजा, और कबाड़ और ख़ज़ाना › राकूजा बेल देखो)। बेल ठंड भाँपने पर इसे बनाती है, इसलिए ठंडे पानी से निकाली बेल में अब भी कुछ बचा रहता है।"
+ },
+ "a9600f9a93f3": {
+  "en": "Everyone buys nari gels (See Science - Nari Gels), so their empty vials end up everywhere, the water included.",
+  "t": "हर कोई नरी जेल ख़रीदता है (विज्ञान › नरी जेल देखो), इसलिए उनकी ख़ाली शीशियाँ हर जगह पहुँच जाती हैं, पानी में भी।"
+ },
+ "aa05656286d4": {
+  "en": "A plain iron ring someone lost to the water.",
+  "t": "किसी की पानी में गिरी सादी लोहे की अंगूठी।"
+ },
  "aae8079e464c": {
   "en": "The wood of the Black Sapphire Tree, a rare lone tree found between Flatland and Forway that looks dead and soaks up Soul Energy from its surroundings (see <a href=\"/lore/flora/#black-sapphire-tree\">Black Sapphire Tree</a>). Dark and dense, it keeps Soul Energy from leaking like no other wood, even better than Soul Wood; it's used with nari stones, sigils and Soul Energy containers to keep the Soul Energy from leaking. A single small or medium tree can cost a whole sapphire. Black wood badges are given to city officials, kingdom representatives and embassy representatives.",
   "t": "ब्लैक सफ़ायर ट्री की लकड़ी, फ़्लैटलैंड और फ़ॉरवे के बीच मिलने वाला एक दुर्लभ अकेला पेड़, जो मरा हुआ लगता है और अपने आसपास से आत्मा-ऊर्जा सोख लेता है (<a href=\"/lore/flora/#black-sapphire-tree\">ब्लैक सफ़ायर ट्री</a> देखो)। गहरी और घनी, यह किसी भी दूसरी लकड़ी की तरह नहीं, सोल वुड से भी बेहतर, आत्मा-ऊर्जा को रिसने से रोकती है; इसे नरी पत्थरों, मुहरों और आत्मा-ऊर्जा के पात्रों के साथ इस्तेमाल किया जाता है ताकि आत्मा-ऊर्जा रिसे नहीं। एक छोटे या मझोले पेड़ की क़ीमत एक पूरा सफ़ायर हो सकती है। ब्लैक वुड के बैज शहर के अधिकारियों, राज्य के प्रतिनिधियों और दूतावास के प्रतिनिधियों को दिए जाते हैं।"
  },
+ "acf2e48ff225": {
+  "en": "~8 Pearls",
+  "t": "~8 पर्ल"
+ },
+ "ad4b77329ac7": {
+  "en": "Two lengths of the Wood People's rubbery vine (See Junk &amp; Treasure &gt; Rubbery Vine), braided by hand into a stronger rope. Fishers braid it from vines they pull out of the water.",
+  "t": "वुड पीपल की रबर बेल के दो टुकड़े (कबाड़ और ख़ज़ाना › रबर बेल देखो), हाथ से गूँथकर ज़्यादा मज़बूत रस्सी बने। मछुआरे इसे पानी से निकाली बेलों से गूँथते हैं।"
+ },
  "adbc3d28d91a": {
   "en": "<strong>Why gems are Tier II:</strong> sapphires, aquamarines and amethysts are the currency, and from a shipping and handling perspective, currency is a common good. Security is what makes it special: only Forway moves large amounts of currency between cities and kingdoms, in heavily fortified wagons, and for the bandits salivating over those wagons, it's basically Tier IV.",
   "t": "<strong>रत्न स्तर II क्यों हैं:</strong> सफ़ायर, एक्वामरीन और एमेथिस्ट ही मुद्रा हैं, और ढुलाई और रख-रखाव के नज़रिए से, मुद्रा एक आम माल है। सुरक्षा उसे ख़ास बनाती है: सिर्फ़ फ़ॉरवे ही शहरों और राज्यों के बीच बड़ी मात्रा में मुद्रा ले जाता है, भारी क़िलेबंद गाड़ियों में, और उन गाड़ियों पर लार टपकाते डाकुओं के लिए, यह असल में स्तर IV है।"
+ },
+ "ae4582a48f0f": {
+  "en": "Gold Nugget",
+  "t": "सोने की डली"
+ },
+ "ae77ca9c89ec": {
+  "en": "Rubbery Vine",
+  "t": "रबर बेल"
+ },
+ "afafc05ed7d4": {
+  "en": "Rakuja Gel",
+  "t": "राकूजा जेल"
  },
  "b163ade34cf8": {
   "en": "Bagarisa fur and wood: a wooden toothbrush with stiff red bristles.",
@@ -375,17 +691,45 @@
   "en": "Armor",
   "t": "कवच"
  },
+ "b20e026f418f": {
+  "en": "Black Ink",
+  "t": "काली स्याही"
+ },
  "b2602a6c00ce": {
   "en": "Made from",
   "t": "किससे बनी"
+ },
+ "b327ffbac23a": {
+  "en": "None. Some use it as a cup or a lantern's shell.",
+  "t": "कोई नहीं। कुछ लोग इसे कप या लालटेन के खोल की तरह इस्तेमाल करते हैं।"
+ },
+ "b37feb8a981b": {
+  "en": "A sharper fish hook.",
+  "t": "ज़्यादा पैना मछली का काँटा।"
+ },
+ "b3a8933f3754": {
+  "en": "Somebody's False Teeth",
+  "t": "किसी के नक़ली दाँत"
  },
  "b406fb57b29f": {
   "en": "Black",
   "t": "काला"
  },
+ "b46ab3d658ab": {
+  "en": "Leather Bag of Balls",
+  "t": "गेंदों से भरा चमड़े का बटुआ"
+ },
  "b569f8e73d21": {
   "en": "Winga beaks and claws, ground up with other beaks and claws. They all have to be strengthened by a Winga before they're removed, and the effect lasts for years before it starts to wear off (see <a href=\"/lore/fauna/#winga-pink-winga\">Winga</a>). Used to make tools that \"cut through anything\", since the dust makes them as hard as diamond: usually a coating is applied, then replaced every few years.",
   "t": "विंगा की चोंचें और पंजे, दूसरी चोंचों और पंजों के साथ पीसे हुए। निकाले जाने से पहले इन सबको किसी विंगा से मज़बूत करवाना पड़ता है, और असर बरसों टिकता है, फिर फीका पड़ने लगता है (<a href=\"/lore/fauna/#winga-pink-winga\">विंगा</a> देखो)। ऐसे औज़ार बनाने में इस्तेमाल होती है जो \"कुछ भी काट दें\", क्योंकि यह धूल उन्हें हीरे जितना सख़्त बना देती है: आम तौर पर एक परत चढ़ाई जाती है, फिर हर कुछ साल में बदली जाती है।"
+ },
+ "bb107c68aa3e": {
+  "en": "Or set by hand: a loose pearl in a plain iron ring (See Crafted from Junk).",
+  "t": "या हाथ से जड़ा जाए: एक सादी लोहे की अँगूठी में खुला मोती (कबाड़ से बनी चीज़ें देखो)।"
+ },
+ "bb819b149245": {
+  "en": "Sold to lamp makers, or set in a lamp by hand (See Fost Lamp).",
+  "t": "दीया बनाने वालों को बिकता है, या हाथ से दीये में जड़ा जाता है (फ़ॉस्ट दीया देखो)।"
  },
  "bbfdc67480be": {
   "en": "<strong>Bow:</strong> iron ~586–658; steel ~864–936; Bone Wood ~244–511; chitin ~158–446.",
@@ -395,25 +739,85 @@
   "en": "Soul Wood ~22–102 Pearls; Black Wood ~62–158 Pearls (materials and shipping)",
   "t": "सोल वुड ~22–102 पर्ल; ब्लैक वुड ~62–158 पर्ल (सामग्रियाँ और ढुलाई)"
  },
+ "be3b58cc65f3": {
+  "en": "Old Boot",
+  "t": "पुराना बूट"
+ },
+ "be6eb603dd00": {
+  "en": "Sold in bulk to be melted into glass. Stone buyers in the kingdoms' capitals pay the most for them.",
+  "t": "थोक में बिकते हैं ताकि पिघलाकर काँच बने। राज्यों की राजधानियों के पत्थर ख़रीदार सबसे ज़्यादा देते हैं।"
+ },
  "c2f03233d800": {
   "en": "Lapis lazuli, mined just like amethyst",
   "t": "लाजवर्द, एमेथिस्ट की तरह ही खोदा जाता है"
+ },
+ "c42950c08f9a": {
+  "en": "Eating, once it's washed. Some decorate theirs to make it unique.",
+  "t": "धोने के बाद खाने के लिए। कुछ लोग अपने वाले को सजाते हैं ताकि वह अनोखा लगे।"
  },
  "c4b60d49642e": {
   "en": "Writing Related",
   "t": "लिखने से जुड़ी चीज़ें"
  },
+ "c772f91a0427": {
+  "en": "Sold for its gold.",
+  "t": "सोने के भाव बिकता है।"
+ },
+ "c86f63d0f921": {
+  "en": "Luchuka teeth (See Fauna &gt; Luchuka) tied to a braided rope (See Braided Rope) into a fish hook.",
+  "t": "लुचुका के दाँत (जीव › लुचुका देखो) गूँथी रस्सी (गूँथी रस्सी देखो) से बाँधकर बना मछली का काँटा।"
+ },
+ "c9c422e62c76": {
+  "en": "A Nari stone that has been used up: clear and diamond-like once its blue hue fades (See Beasts &gt; Nari Stones). Some chuck them as waste, the water included.",
+  "t": "इस्तेमाल हो चुका नरी पत्थर: नीली आभा मिटने पर साफ़ और हीरे जैसा (दरिंदे › नरी पत्थर देखो)। कुछ लोग इन्हें कचरे की तरह फेंक देते हैं, पानी में भी।"
+ },
  "ca06fcec99c8": {
   "en": "Water System Pull-Gate Handle",
   "t": "जल-व्यवस्था का खींचने वाला फाटक-हत्था"
+ },
+ "ca555c7a1708": {
+  "en": "Jewelry. Sold to anyone who buys gold.",
+  "t": "गहना। सोना ख़रीदने वाले किसी को भी बिकता है।"
+ },
+ "cbebb4b69f8b": {
+  "en": "Worn, or sold.",
+  "t": "पहना जाता है, या बेचा जाता है।"
+ },
+ "cc3283496c5c": {
+  "en": "What fishers pull out of the water besides fish. Most of it is junk; now and then, something someone lost.",
+  "t": "मछली के सिवा जो कुछ मछुआरे पानी से निकालते हैं। ज़्यादातर कबाड़; कभी-कभार, किसी की खोई कोई चीज़।"
  },
  "ccbd5f06d3c9": {
   "en": "~10 Pearls",
   "t": "~10 पर्ल"
  },
+ "ce36c9f64d3b": {
+  "en": "Dried Botoruka frills (See Fauna &gt; Botoruka) tied with braided rope. Love charms like these sell in Deltacross.",
+  "t": "सूखी बोटोरुका झालरें (जीव › बोटोरुका देखो) गूँथी रस्सी से बँधी। ऐसे प्रेम-ताबीज़ डेल्टाक्रॉस में बिकते हैं।"
+ },
+ "d040986eaf83": {
+  "en": "A gold ring someone lost to the water. A rare find.",
+  "t": "किसी की पानी में खोई सोने की अँगूठी। दुर्लभ मिलन।"
+ },
+ "d08ed89b9c4b": {
+  "en": "A set of false teeth, found in a Tainhamu's pouch when the fish is cleaned (See Fauna &gt; Tainhamu).",
+  "t": "नक़ली दाँतों का एक सेट, मछली साफ़ करते समय ताइन्यामू की थैली में मिला (जीव › ताइन्यामू देखो)।"
+ },
  "d0ae9aaba06a": {
   "en": "Morika’s Armor",
   "t": "मोरीका का कवच"
+ },
+ "d1d5c77359d4": {
+  "en": "Money. Finders keepers.",
+  "t": "पैसा। जिसे मिले, उसी का।"
+ },
+ "d28be5b387ad": {
+  "en": "None. It was never worth its price anyway.",
+  "t": "कोई नहीं। वैसे भी यह कभी अपनी क़ीमत के लायक़ नहीं था।"
+ },
+ "d4788e303956": {
+  "en": "A Cocona shell someone let go into the stream after a drink, as Deltacross's Drink Floaters do (See City &gt; Deltacross). They drift down the rivers and the delta.",
+  "t": "किसी ने पीने के बाद धारा में छोड़ा कोकोना का खोल, जैसे डेल्टाक्रॉस के ड्रिंक फ़्लोटर करते हैं (शहर › डेल्टाक्रॉस देखो)। ये नदियों और डेल्टा में बहते आते हैं।"
  },
  "d4b2c60f333d": {
   "en": "Black, fist-sized stones that form in the irradiated zones of Hifuna, with glowing colors inside that tell what powers they will likely grant. Whoever replaces their heart with one becomes undead, if they survive the binding. Forway has banned them. See <a href=\"/lore/walking-heart/\">Walking Heart Interface</a>.",
@@ -423,17 +827,49 @@
   "en": "Flowers",
   "t": "फूल"
  },
+ "d4ff813b5c93": {
+  "en": "Buttons and trinkets, sold to tailors.",
+  "t": "बटन और छोटी चीज़ें, दर्ज़ियों को बिकते हैं।"
+ },
  "d51ab0c09f09": {
   "en": "Soul Wood",
   "t": "सोल वुड"
+ },
+ "d51e11363c97": {
+  "en": "Soggy Forway and You",
+  "t": "भीगा हुआ फ़ॉरवे एंड यू"
  },
  "d5a4bf79be82": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Legacy/Behind The Scenes/World Lore/Natural and Crafted Resources.md</a>",
   "t": "स्रोत: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Legacy/Behind The Scenes/World Lore/Natural and Crafted Resources.md</a>"
  },
+ "d5ae16eef501": {
+  "en": "A real pearl, not the coin, found loose in the mud.",
+  "t": "असली मोती, पर्ल सिक्का नहीं, कीचड़ में पड़ा मिला।"
+ },
+ "d7215bfb02d6": {
+  "en": "Someone's Picker",
+  "t": "किसी का टूथपिक"
+ },
  "d8169782b57c": {
   "en": "Material",
   "t": "सामग्री"
+ },
+ "d91dec598793": {
+  "en": "Writing, in black.",
+  "t": "लिखने के लिए, काले में।"
+ },
+ "d9723b0dde68": {
+  "en": "Sweetlake Bottled Water",
+  "t": "स्वीटलेक बोतलबंद पानी"
+ },
+ "da970cfce379": {
+  "en": "None. Some take it for the glass.",
+  "t": "कोई नहीं। कुछ लोग काँच के लिए ले जाते हैं।"
+ },
+ "dacd4599988d": {
+  "en": "Scraps or bait. Worth very little.",
+  "t": "जूठन या चारा। बहुत कम क़ीमत।"
  },
  "db530238cd9e": {
   "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk.",
@@ -455,13 +891,41 @@
   "en": "Goods are sorted into four tiers, which set how much it costs to ship them (see <a href=\"/lore/economy/\">Economy</a>).",
   "t": "माल को चार स्तरों में बाँटा जाता है, जो तय करते हैं कि उन्हें भेजने में कितना ख़र्च आता है (<a href=\"/lore/economy/\">अर्थव्यवस्था</a> देखो)।"
  },
+ "e7f966426e8f": {
+  "en": "Writing, in white.",
+  "t": "लिखने के लिए, सफ़ेद में।"
+ },
+ "e885d09c6736": {
+  "en": "White coral (See Junk &amp; Treasure &gt; White Coral) ground fine and bottled in an empty nari gel vial (See Junk &amp; Treasure &gt; Empty Nari Gel Vial). The same ink an Ink/Wax Crafter makes from Cruroland corals (See Inks/Dyes), bottled in whatever glass is at hand.",
+  "t": "सफ़ेद मूंगा (कबाड़ और ख़ज़ाना › सफ़ेद मूंगा देखो) बारीक पीसकर नरी जेल की ख़ाली शीशी (कबाड़ और ख़ज़ाना › नरी जेल की ख़ाली शीशी देखो) में भरा। वही स्याही जो स्याही/मोम बनाने वाला क्रूरोलैंड के मूंगों से बनाता है (स्याहियाँ/रंग देखो), जो भी काँच हाथ में हो उसमें भरी।"
+ },
+ "e91e014ba04b": {
+  "en": "Rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.",
+  "t": "मछली पकड़ने की रील पर मलो तो डोरी में ठंड नहीं घुसती, इसलिए बर्फ़ में मछली पकड़ना आम दिनों से ज़्यादा मुश्किल नहीं।"
+ },
  "e9a14adf2735": {
   "en": "Full set",
   "t": "पूरा सेट"
  },
+ "e9bed021a880": {
+  "en": "Rope for mooring, nets and lashing. Worth more than the loose vines.",
+  "t": "बाँधने, जाल और कसने के लिए रस्सी। खुली बेलों से ज़्यादा क़ीमती।"
+ },
+ "ecd4c704f1a0": {
+  "en": "A boot someone lost to the water. Fishers pull one up now and then, more often in the ocean.",
+  "t": "किसी का पानी में खोया जूता। मछुआरे कभी-कभार एक निकाल लाते हैं, समुद्र में ज़्यादा।"
+ },
  "ecdda59aea5e": {
   "en": "Item",
   "t": "चीज़"
+ },
+ "ed2668e2c910": {
+  "en": "What fishers make on the road from what they pull out of the water, the parts of their catch and what they forage along the way (See Junk &amp; Treasure, Fauna, Flora, and Professions &gt; Fisherman). Nari gels aren't among them: a fisher brings the ingredients to a Nari Gel shop (See Science - Nari Gels).",
+  "t": "वह जो मछुआरे रास्ते में बनाते हैं, पानी से निकाली चीज़ों, अपनी पकड़ के हिस्सों और राह में बटोरी चीज़ों से (कबाड़ और ख़ज़ाना, जीव, वनस्पति, और पेशे › मछुआरा देखो)। नरी जेल इनमें नहीं हैं: मछुआरा सामग्री नरी जेल की दुकान ले जाता है (विज्ञान › नरी जेल देखो)।"
+ },
+ "ed60b957a19c": {
+  "en": "A musical whistle.",
+  "t": "संगीत वाली सीटी।"
  },
  "ee432e447835": {
   "en": "~12 Pearls",
@@ -471,6 +935,10 @@
   "en": "~28 Pearls",
   "t": "~28 पर्ल"
  },
+ "f23cb9a86782": {
+  "en": "A necklace or a bracelet someone lost to the water. A rare find.",
+  "t": "किसी का पानी में खोया हार या कंगन। दुर्लभ मिलन।"
+ },
  "f32d0645a833": {
   "en": "Weapons",
   "t": "हथियार"
@@ -479,9 +947,25 @@
   "en": "~20 Pearls, plus tubing",
   "t": "~20 पर्ल, साथ में नलियाँ"
  },
+ "f3addd70eeec": {
+  "en": "A collar of stones gathered from the bottom of the sea: Sanbi's Soul Send Away ritual puts one around the neck of the dead (See Kingdoms &gt; Sanbi &gt; Burial). Now and then the sea gives one back.",
+  "t": "समुद्र तल से बटोरे पत्थरों का हार: सनबी की आत्मा-विदाई रस्म में मृतक के गले में एक डाला जाता है (राज्य › सनबी › दफ़न देखो)। कभी-कभार समुद्र एक लौटा देता है।"
+ },
+ "f3fce9fd7810": {
+  "en": "Empty Nari Gel Vial",
+  "t": "नरी जेल की ख़ाली शीशी"
+ },
+ "f4673655f803": {
+  "en": "Botoruka Love Charm",
+  "t": "बोटोरुका प्रेम-ताबीज़"
+ },
  "f596d7e234c5": {
   "en": "A mixture of bone, iron, ground Nari and Greenbread fruit core. Less flexible than most wood, but it lasts much longer, and mixed with other materials, it can be made more flexible for armor and weapons.",
   "t": "हड्डी, लोहे, पिसे नरी और ग्रीनब्रेड फल के गूदे का मिश्रण। ज़्यादातर लकड़ी से कम लचीली, पर कहीं ज़्यादा टिकती है, और दूसरी सामग्रियों के साथ मिलाकर, कवच और हथियारों के लिए ज़्यादा लचीली बनाई जा सकती है।"
+ },
+ "f6b32d5b0942": {
+  "en": "~60 Pearls",
+  "t": "~60 पर्ल"
  },
  "f709e0f9691d": {
   "en": "Winga Dust",
@@ -495,8 +979,24 @@
   "en": "Steel",
   "t": "इस्पात"
  },
+ "fa062b369682": {
+  "en": "A piece of white coral, the kind used for white ink (See Inks/Dyes). Found near Cruroland.",
+  "t": "सफ़ेद मूंगे का एक टुकड़ा, उस क़िस्म का जो सफ़ेद स्याही में लगता है (स्याहियाँ/रंग देखो)। क्रूरोलैंड के पास मिलता है।"
+ },
  "fb764acb28a3": {
   "en": "<strong>Light source:</strong> it needs water and salt to work. There's no wick, flame or smoke; the hissing a lit fost stone makes is the water and salt reacting with the stone, which gives off light and steam.",
   "t": "<strong>रोशनी का स्रोत:</strong> इसे काम करने के लिए पानी और नमक चाहिए। कोई बत्ती, लौ या धुआँ नहीं; जलते फ़ॉस्ट पत्थर की सनसनाहट पानी और नमक की पत्थर से प्रतिक्रिया है, जो रोशनी और भाप देती है।"
+ },
+ "fcd9c710db45": {
+  "en": "Pearl Ring",
+  "t": "मोती की अंगूठी"
+ },
+ "fd3c27bbe56e": {
+  "en": "Worth a little to anyone who works with the vine.",
+  "t": "बेल से काम करने वाले के लिए थोड़ी क़ीमत का।"
+ },
+ "ffbf92d488f2": {
+  "en": "Hotasol glow, the belly paste for night lamps (See Fauna &gt; Hotasol), sealed in an empty nari gel vial or a Cocona shell. It glows without oil or flame.",
+  "t": "होटासोल की चमक, रात के दीयों वाला पेट का लेप (जीव › होटासोल देखो), नरी जेल की ख़ाली शीशी या कोकोना के खोल में बंद। बिना तेल या लौ के चमकती है।"
  }
 }
