@@ -51,6 +51,10 @@
   "en": "Lands",
   "t": "ดินแดน"
  },
+ "5002c6587bc2": {
+  "en": "No Door Lodge",
+  "t": "ลอดจ์โนดอร์"
+ },
  "520c94182da2": {
   "en": "Visual reference:",
   "t": "ภาพอ้างอิง:"
@@ -74,6 +78,10 @@
  "5cb173bcde2b": {
   "en": "Moody Castle",
   "t": "ปราสาทอารมณ์แปรปรวน"
+ },
+ "5ff4f48f1f1d": {
+  "en": "Burnt Barn Too Inn",
+  "t": "โรงเตี๊ยมเบิร์นต์บาร์นทู"
  },
  "61f2901031be": {
   "en": "The Buhraies took earth from here to build up the Buhraies Plains, and made an underground structure that pipes the lake's water into Wingarest. Also known as Lukewarm Lake, Buhraies Lake or Buhraies Lukewarm Lake. Known for its Fihi, which developed a taste for human flesh.",
@@ -139,6 +147,14 @@
   "en": "Sweet Sting Nest",
   "t": "รังสวีตสติง"
  },
+ "9d9e4041ed2d": {
+  "en": "One Way Camp",
+  "t": "แคมป์วันเวย์"
+ },
+ "9e1bafcb29cc": {
+  "en": "Cloud Maker Camp",
+  "t": "แคมป์คลาวด์เมกเกอร์"
+ },
  "a45a29ff09c6": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland, Sweetlake, Whiteland and Woodland. Each entry covers the land's history and its points of interest, such as Bahyum's moody castle ruins, a favorite of adventurers, bandits and researchers, and the Buhraies Plains, a cliff about 2 km high that erosion cannot wear down.",
   "t": "ดินแดนป่าเถื่อนและซากปรักหักพังของโลก: อัลเดเมรี บาฮยุม ที่ราบบูไรส์ เอนด์เลสบอยล์ ฟูแรร์ ฮิฟูนา ลุคแวร์ม ลิชิน ถ้ำนาริ นิวแลนด์ สวีตเลก ไวต์แลนด์ และวูดแลนด์ แต่ละรายการครอบคลุมประวัติศาสตร์ของดินแดนนั้นและสถานที่น่าสนใจ เช่น ซากปราสาทบาฮยุมที่ลมแรง ซึ่งเป็นที่โปรดของนักผจญภัย โจร และนักวิจัย และที่ราบบูไรส์ หน้าผาสูงราว 2 กม. ที่ไม่ถูกกัดเซาะ"
@@ -154,6 +170,10 @@
  "ace8bbbc3695": {
   "en": "Facing the Lishies' overwhelming numbers, the Buhraies terraformed a large section of the plains up off the ground, grinding Finaies bodies into the earth, to create a safe zone; extra earth came from where Lukewarm Lake is now. Around 5,215 B.G., the Finaies retreated after failing to bring the plains down, and humans took control of them when Ganyrami fell (about 0 B.G.). The plains are a cliff about 2 km high on average, which doesn't fall apart through erosion: erosion doesn't affect it, soul energy does.",
   "t": "เผชิญกับจำนวนมหาศาลของลิชีส์ บูไรส์ปรับสภาพพื้นที่ส่วนใหญ่ของที่ราบให้ยกขึ้นจากพื้นดิน บดร่างฟิเนส์ลงไปในดิน เพื่อสร้างเขตปลอดภัย ดินเพิ่มเติมมาจากที่ที่ปัจจุบันเป็นทะเลสาบลุคแวร์ม ราว 5,215 B.G. ฟิเนส์ล่าถอยหลังล้มเหลวในการทลายที่ราบ และมนุษย์ก็ได้ควบคุมมันเมื่อแกนีรามีล่มสลาย (ราว 0 B.G.) ที่ราบเป็นหน้าผาสูงเฉลี่ยราว 2 กม. ซึ่งไม่พังทลายจากการกัดกร่อน: การกัดกร่อนไม่มีผลกับมัน พลังวิญญาณต่างหากที่มีผล"
+ },
+ "af9606a955d7": {
+  "en": "Fresh water",
+  "t": "น้ำจืด"
  },
  "b5aea5e475f3": {
   "en": "Deep Hole Chamber",
@@ -171,9 +191,17 @@
   "en": "At the top of the mountain, always boiling and making clouds and mist.",
   "t": "บนยอดเขา เดือดตลอดเวลาและสร้างเมฆและหมอก"
  },
+ "c5e4c6b18f90": {
+  "en": "Castle Mood Hostel",
+  "t": "โฮสเทลคาสเซิลมูด"
+ },
  "c83db8a6a1b7": {
   "en": "Aldemeri",
   "t": "อัลเดเมรี"
+ },
+ "cbfb6e5eccc2": {
+  "en": "Salt water",
+  "t": "น้ำเค็ม"
  },
  "cfde7b38384e": {
   "en": "The planet's south pole. White Roundies live there, alongside some other mammals, most of the year. Humans don't really visit, unless they're running from everyone.",
@@ -206,6 +234,10 @@
  "e6e8d987ac35": {
   "en": "Summary written by AI from the author's notes (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Land.md</a>). <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
   "t": "สรุปโดย AI จากบันทึกของผู้เขียน (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Land.md</a>) <a href=\"/about/ai-disclosure/\">การเปิดเผยการใช้ AI</a>"
+ },
+ "ea6b2d8777a7": {
+  "en": "Good Mood Inn",
+  "t": "โรงเตี๊ยมกู๊ดมูด"
  },
  "ebcaff60b2e1": {
   "en": "Lishin",

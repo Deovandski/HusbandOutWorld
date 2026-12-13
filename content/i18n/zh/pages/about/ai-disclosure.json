@@ -59,6 +59,10 @@
   "en": "IBM Research, <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a>",
   "t": "IBM Research，<a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a>"
  },
+ "3b5d2415dcbb": {
+  "en": "Written by the AI at his direct instruction. Each Vol 4 entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The Sinoi the Fisherman entries do the same with what the game says and his decision or answer. The World Map entries pair each question the AI asked (mostly as options to pick from) with his answer word for word. The Vol 4 Draft 3 entries do the same with the questions the AI asked while fixing that draft's checklist. The Places to Sleep entries (issue #176) are different in one way: <strong>the AI proposed each place's name</strong>, inferred from what his World Lore already says, and he approved them and asked for the credit to be his (\"since you just did inference on names on all the stuff I wrote\"); each backstory is his answer to one question, and the World Lore lines are those answers with the grammar polished. Where they sit on the map was placed by the AI and is his to confirm. <strong>The 30 new fish and the five game fish's full entries (P13, issue #233)</strong>: the ideas originate from Deovandski, from him, his life, the Vraki world, and different world lores mixed in the blender. Claude helped with the naming and the interfaces, based on the rules of the world and the rest of the sandbox Deovandski created, and with the economy balancing and revising, and proposed the food chains to help solidify and further ground the world of Vraki. He approved every entry as written, with nothing to correct. The prototype renders the AI drew for his review are not in this repo. <strong>Crafted from Junk (P14, issue #237)</strong>: the crafting and its rules are Deovandski's; Claude proposed the recipes from the lore's own Usage lines, the Rakuja Gel, the wording and the prices, and he approved them as written. <strong>Cleaning the catch, forage, more crafted items and junk, and the Nari Gel shops (P15, issue #248)</strong>: the same split; he approved the proposal (\"I agree with all of it.\"). The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
+  "t": "由 AI 在他的直接指示下撰写。第 4 卷的每个条目，都把草稿中的一两行与他的评论（逐字）和回答配对，注明世界观已有的说法，提出补充，并记录他的批准。Sinoi the Fisherman 的条目也一样，对照游戏的说法和他的决定或回答。世界地图的条目把 AI 提出的每个问题（大多是选项）与他逐字的回答配对。第 4 卷第 3 稿的条目，对 AI 在修那份稿子的检查清单时提出的问题也这样处理。住宿地点的条目（issue #176）有一点不同：<strong>每个地点的名字是 AI 提议的</strong>，根据他的世界观已经写下的内容推断而来，他批准了，并要求署名归他（“因为你只是对我写的所有东西做了名字推断”）；每段来历都是他对一个问题的回答，世界观里的那些行是润色过语法的回答。它们在地图上的位置是 AI 放的，由他确认。<strong>30 种新鱼和五种游戏鱼的完整条目（P13，issue #233）</strong>：点子源自 Deovandski，来自他本人、他的人生、弗拉基世界，以及各种世界传说丢进搅拌机里混在一起。Claude 依据他所创造的世界规则和沙盒其余部分，帮忙起名和设计界面，帮忙做经济平衡与修订，并提出了食物链，好让弗拉基的世界更加稳固、更加脚踏实地。他按原样批准了每个条目，没有任何要改的。AI 为他审阅而画的原型图不在这个仓库里。<strong>废物制品（P14，issue #237）</strong>：制作及其规则是 Deovandski 的；Claude 根据设定自己的用途行提出了配方、拉库贾凝胶、措辞和价格，他按原样批准。<strong>清理渔获、采集、更多制品与废物，以及纳里凝胶店（P15，issue #248）</strong>：同样的分工；他批准了提案（“我全部同意。”）。以这种方式新增的世界观行，列在各条目的 “Applied” 一节里，而不是这里。"
+ },
  "3f1e6d00f7b5": {
   "en": "AI Disclosure · #HusbandOutWorld",
   "t": "AI 使用说明 · #HusbandOutWorld"
@@ -83,17 +87,33 @@
   "en": "content/alt-text.json",
   "t": "content/alt-text.json"
  },
+ "43de76ff3543": {
+  "en": "<strong>Coded by the AI; nothing on it is written by the AI except the interface words.</strong> At every build it collects the dates already written in his files: the Story Chronology's subs, the characters' birthdays, every other date in the World Lore, dates said inside the novels, and lines that name a year. Each one is shown as his own line (or the sentence around it), with a link to where it is written. The months, weekdays and Earth dates come from his calendar workbook; the weekday of a date is counted, not written. A date with no year in the notes is shown in the story's year and says so.",
+  "t": "<strong>由 AI 编写代码；上面除了界面用语，没有任何内容是 AI 写的。</strong>每次构建时，它会收集他文件里已经写下的日期：故事年表的小节、角色的生日、世界观中所有其他日期、小说里提到的日期，以及提到某一年的行。每一项都显示为他自己的那一行（或它所在的句子），并链接到写着它的地方。月份、星期和地球日期来自他的历法工作簿；日期是星期几是数出来的，不是写出来的。笔记里没有年份的日期，会显示在故事所在的年份，并注明这一点。"
+ },
  "480d6113fe94": {
   "en": "<strong>Written by the AI:</strong> the app manifest, the icon generator (resizes and crops copies; the originals are only read), the service worker that keeps opened pages readable offline, and its offline notice.",
   "t": "<strong>由 AI 撰写：</strong>应用清单、图标生成器（调整副本的大小并裁剪；原图只读取）、让已打开的页面在离线时仍可阅读的 service worker，以及它的离线提示。"
+ },
+ "484bf26aaab7": {
+  "en": "<a href=\"content/world-map.json\">content/world-map.json</a> and the <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">Interactive World Map</a> page",
+  "t": "<a href=\"content/world-map.json\">content/world-map.json</a> 和<a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">互动世界地图</a>页面"
  },
  "4d3adbe367b3": {
   "en": "Written by the AI.",
   "t": "由 AI 撰写。"
  },
+ "4d98198347e2": {
+  "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Which World Lore entry each point links to is looked up by name at build time. The page, the layer map component and <code>tools/world_map.py</code> are AI-written; the copy of the map published for other sites (<code>/data/world-map.html</code>, #196) is the same markup, written by the same build. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
+  "t": "<strong>由 AI 读取，而不是由 AI 撰写。</strong>名称、位置和数字按他文件图层里写的原样抄录（包括错字，列在 <code>questions</code> 下）。道路圆圈是按颜色在他的图上找到的，再由脚本与路线表对应。脚本漏掉了三个圆圈（两个在灯塔下面，一个被地图边缘切断），于 2026-12-09 找到（issue #192）；加上它们后，35 条道路中有 33 条以一串完整相连的圆圈与表中的数目吻合。另外两条由他根据编号图片裁定：桑比到泰斯蒂利夫是 26，桑德斯到斯威特莱克是 7，因为城镇本身不算（这个 7 是 AI 对他回答的理解，由他确认）。这一行之前的两个版本都错了：一个说 35 条全部吻合（脚本为了凑表中的数，把六串圆圈扭弯了），另一个给出桑比到泰斯蒂利夫 25、桑比到恩德莱斯福格 12、桑比到特赖安格尔 18，那是他根据各自缺了一个隐藏圆圈的图片裁定的。经济区是把他手绘的轮廓转成形状。每个点链接到哪个世界观条目，是在构建时按名字查找的。页面、图层地图组件和 <code>tools/world_map.py</code> 由 AI 编写；发布给其他网站使用的地图副本（<code>/data/world-map.html</code>，#196）是同一份标记，由同一次构建写出。读取方法：<a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>。"
+ },
  "4de224197151": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/blob/main/AI-DISCLOSURE.md\" rel=\"noopener\">Vraki West March Campaign's</a> disclosure.",
   "t": "<a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/blob/main/AI-DISCLOSURE.md\" rel=\"noopener\">Vraki West March Campaign</a> 的 AI 使用说明。"
+ },
+ "4ffdfa326f32": {
+  "en": "The world map (human, by the series' artists), the World Lore, and Deovandski's direction (issue #171).",
+  "t": "世界地图（人工绘制，出自系列的画师）、世界观，以及 Deovandski 的指示（issue #171）。"
  },
  "51377d5bbc17": {
   "en": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"site\">site/</a> (CSS and JavaScript)",
@@ -111,13 +131,25 @@
   "en": "Novel pages",
   "t": "小说页面"
  },
+ "5a3e1cece8b2": {
+  "en": "<a href=\"content/water-regions.json\">content/water-regions.json</a>, the Water regions layer of the World Map",
+  "t": "<a href=\"content/water-regions.json\">content/water-regions.json</a>，世界地图的水域图层"
+ },
  "5ee612f77602": {
   "en": "Matched each blog section to its entry in the docs by name. Where an entry had no blog text, used the \"Website Description\" the author wrote inside the doc. Entries with neither stay in Behind The Scenes only.",
   "t": "按名称将博客的每个部分与文档中的条目对应起来。如果某个条目没有博客文字，就使用作者在文档中写的“Website Description”。两者都没有的条目只保留在幕后。"
  },
+ "5f94bba31f49": {
+  "en": "The <a href=\"https://www.husbandoutworld.com/lore/calendar/\" rel=\"noopener\">Vraki Calendar</a> (<a href=\"tools/vraki_calendar.py\">tools/vraki_calendar.py</a>)",
+  "t": "<a href=\"https://www.husbandoutworld.com/lore/calendar/\" rel=\"noopener\">弗拉基历</a>（<a href=\"tools/vraki_calendar.py\">tools/vraki_calendar.py</a>）"
+ },
  "623045efd08b": {
   "en": "The old blog, from the Blogger export (human).",
   "t": "旧博客，来自 Blogger 导出（人类）。"
+ },
+ "626984cf8c33": {
+  "en": "Deovandski's workbook: when and where every sub of Vol 1 to 4 happens (human).",
+  "t": "Deovandski 的工作簿：第 1 到 4 卷每个小节在何时何地发生（人工）。"
  },
  "63938d803ab3": {
   "en": "content/site.json",
@@ -135,13 +167,29 @@
   "en": "The AI read these for ideas. No text was copied from them.",
   "t": "AI 阅读这些内容以获取思路，没有从中复制任何文字。"
  },
+ "6d66cbc157a7": {
+  "en": "<a href=\"Legacy/Behind%20The%20Scenes/Light%20Novel/Story%20Chronology.xlsx\">Story Chronology.xlsx</a> and the Story Chronology grid on each volume's page",
+  "t": "<a href=\"Legacy/Behind%20The%20Scenes/Light%20Novel/Story%20Chronology.xlsx\">Story Chronology.xlsx</a> 以及每卷页面上的故事年表网格"
+ },
  "6e4375b0b100": {
   "en": "© Deovandski Skibinski Junior. Licensed under CC‑BY‑NC‑SA‑4.0.",
   "t": "© Deovandski Skibinski Junior。依据 CC‑BY‑NC‑SA‑4.0 授权。"
  },
+ "6e603c820a22": {
+  "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
+  "t": "用 <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a> 把 33 个在线页面逐字从 HTML 转成 Markdown。图片相同时，把博客图片指向幕后中对应的文件。例外：<code>afterwords.md</code> 里的第 4 卷后记，是即将出版的第 4 卷的定稿，按 Deovandski 给的原样粘贴。"
+ },
  "70e52c0d9602": {
   "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, and his approval notes.",
   "t": "Deovandski 对代笔第 4 卷草稿的审阅批注，以及他的批准说明。"
+ },
+ "761a90e6003f": {
+  "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",
+  "t": "Deovandski 的 GIMP 追踪文件（World Map Metadata.xcf：村庄、景点、城市地标、人口、高度、道路距离、经济区、网格）、他带道路圆圈的地图、弗拉基西进的路线表，以及他的指示（issue #171 和 #176）。"
+ },
+ "781a68d0716e": {
+  "en": "Every issue, pull request or suggested code from anyone other than Deovandski is flagged (the <code>needs-deo-interview</code> label) for him to talk with you first. Nobody, human or agent, runs its code until he has reviewed and approved it.",
+  "t": "凡是来自 Deovandski 以外任何人的 issue、拉取请求或建议的代码，都会被标记（<code>needs-deo-interview</code> 标签），由他先和你谈。在他审阅并批准之前，无论是人还是代理，都没有人会运行其中的代码。"
  },
  "799d8f14e5b5": {
   "en": "Where it comes from",
@@ -199,9 +247,17 @@
   "en": "Written by the AI, for accessibility (see above).",
   "t": "由 AI 撰写，为了无障碍访问（见上文）。"
  },
+ "962998685a9c": {
+  "en": "Deovandski's idea (#202), his Time Keeper illustration, and his workbook <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (human).",
+  "t": "Deovandski 的点子（#202）、他的泰姆基珀插画，以及他的工作簿 <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a>（人工）。"
+ },
  "98412b1e23d5": {
   "en": "Written by the AI: the page map that says which blog page and which original doc make up each website page.",
   "t": "由 AI 撰写：页面地图，说明网站的每个页面由哪个博客页面和哪个原始文档组成。"
+ },
+ "99ff35e3221f": {
+  "en": "<strong>The Vol 4 sheet was edited by the AI at his direction</strong> (December 2026): while fixing the Vol 4 Draft 3 checklist, he ruled on the dates and the AI typed them in, added the missing row for Chapter V sub 7, and filled in times and places from the draft. He then had the AI replace the older copy in Legacy with this one (\"it is now the correct version\"). Vol 1 to 3 are as he wrote them. The website reads the workbook at every build (<a href=\"tools/chronology.py\">tools/chronology.py</a>) and shows it as a grid with a tab per volume and a chapter tree (#202), in place of the blog's screenshots of the same tables. Nothing in the grid is written by the AI except the interface words (\"Expand all\", \"28 subs\").",
+  "t": "<strong>第 4 卷的工作表是 AI 在他的指示下编辑的</strong>（2026 年 12 月）：修第 4 卷第 3 稿检查清单时，他裁定日期，AI 输入，补上了第 V 章第 7 小节缺的那一行，并根据草稿填入时间和地点。然后他让 AI 用这一份替换 Legacy 中较旧的副本（“现在这是正确的版本”）。第 1 到 3 卷保持他写的原样。网站每次构建都会读取工作簿（<a href=\"tools/chronology.py\">tools/chronology.py</a>），并显示为每卷一个标签页、带章节树的网格（#202），取代博客上同一批表格的截图。网格里除了界面用语（“全部展开”“28 个小节”）之外，没有任何内容是 AI 写的。"
  },
  "9b209c48afe9": {
   "en": "Legacy/Public",
@@ -226,6 +282,10 @@
  "a23a38130f69": {
   "en": "content/i18n",
   "t": "content/i18n"
+ },
+ "a3d5c50e1eed": {
+  "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
+  "t": "<strong>由 AI 起草，经他修改。</strong>轮廓是页面在未改动的世界地图上绘制的数据，不是一张新图：湖泊和河流是按颜色沿着地图上的水描出来的，海域边界是各区之间的中线，希富纳湖群是他描述的一个区域。托勒里德梅海、弗里伊什湾、米德里奇池塘和希富纳湖群是他起的名字；世界观中原本没有的其他名字、边界和哈什带是 AI 的提议，他在 2026-12-06 带修改批准了（阿尔德梅里水道、移动了四个带）。他的回答在 <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>。"
  },
  "a4c92bca57be": {
   "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
@@ -259,6 +319,10 @@
   "en": "Legacy/README.md",
   "t": "Legacy/README.md"
  },
+ "b3d173948d19": {
+  "en": "Deovandski's idea and rulings (#204), his workbooks, his World Lore docs and the novels (human).",
+  "t": "Deovandski 的点子和裁定（#204）、他的工作簿、他的世界观文档和小说（人工）。"
+ },
  "b7adb938bc6e": {
   "en": "AI-readable files (<code>llms.txt</code>, <code>llms-full.txt</code>, <code>llms-full-bts.txt</code>, a Markdown copy of every page, and <code>data/*.json</code>)",
   "t": "供 AI 读取的文件（<code>llms.txt</code>、<code>llms-full.txt</code>、<code>llms-full-bts.txt</code>、每个页面的 Markdown 副本，以及 <code>data/*.json</code>）"
@@ -266,6 +330,10 @@
  "b94e00dc84fc": {
   "en": "Legacy/Behind The Scenes/World Lore Q&amp;A",
   "t": "Legacy/Behind The Scenes/World Lore Q&amp;A"
+ },
+ "beebd7043e2f": {
+  "en": "The Time Keeper in the corner of every page (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)",
+  "t": "每个页面角落里的泰姆基珀（<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>）"
  },
  "c39f6c800ffc": {
   "en": "content/summaries.json",
@@ -291,6 +359,14 @@
   "en": "This repo's original files (human).",
   "t": "本仓库的原始文件（人类）。"
  },
+ "d63d5ddb5d2e": {
+  "en": "Moved them into this folder without editing them. The one exception: at Deovandski's request, the Vraki typeface license (<code>Logo and Font/LICENSE.md</code>) now names LinkedIn and email as the way to ask for commercial approval. Also at his request (\"Bypass due to content mod\", issue #79), two explicit pictures embedded in the story notes (Arc #2 and Arc #3, <code>[image4]</code> in each) were replaced with copies blurred by 50%. Also the World Lore additions Deovandski approved in <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (in the repo, each added line points back to its entry; the website leaves those pointers out). In December 2026, at his direction (issue #208), the AI corrected two slips he confirmed: in <code>Spreadsheets/World Calendar &amp; UOM.xlsx</code>, the Earth dates of the Asa table's Freeday and Tollday columns (five typed dates, three of them in 2020, a leap year, and one a day behind; the dates under them follow), and in <code>World Lore/World Timeline.md</code>, \"~855 B.C.\" to \"~855 B.G.\" and \"570 A. D.\" to \"570 A.G.\". In <code>Light Novel/Story Chronology.xlsx</code> it corrected two typos he confirmed: \"EItagiba\" to \"Eiri, Itagiba\" (Vol 1) and \"Moonilow\" to \"Monnilow\" (Vol 2, three cells).",
+  "t": "原样移入此文件夹，没有编辑。唯一的例外：应 Deovandski 的要求，弗拉基字体的许可（<code>Logo and Font/LICENSE.md</code>）现在写明以 LinkedIn 和电子邮件作为申请商业授权的方式。同样应他的要求（“因内容审核而绕开”，issue #79），故事笔记中嵌入的两张露骨图片（Arc #2 和 Arc #3 中各自的 <code>[image4]</code>）被替换为模糊 50% 的副本。还有 Deovandski 批准的世界观补充，见 <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a>（在仓库里，每一条新增的行都指回它的条目；网站省略了这些指引）。2026 年 12 月，在他的指示下（issue #208），AI 改正了两处经他确认的笔误：在 <code>Spreadsheets/World Calendar &amp; UOM.xlsx</code> 中，阿萨表格里自由日和托尔日两列的地球日期（五个手打的日期，其中三个在闰年 2020 年，一个差了一天；其下的日期随之顺延）；在 <code>World Lore/World Timeline.md</code> 中，把“~855 B.C.”改为“~855 B.G.”、把“570 A. D.”改为“570 A.G.”。在 <code>Light Novel/Story Chronology.xlsx</code> 中，它改正了两处经他确认的错字：“EItagiba”改为“Eiri, Itagiba”（第 1 卷），“Moonilow”改为“Monnilow”（第 2 卷，三个单元格）。"
+ },
+ "d70337e802ec": {
+  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web. On the World Map page, everything on top of the map is data the page draws from <code>content/world-map.json</code> and <code>content/water-regions.json</code> (see below): circles, outlines, labels and points. The banners-and-names layer is the series' own map with names, with every pixel that matches the map without names made see-through by the build; nothing in it is drawn by the AI. The two map pictures in Legacy are unchanged.",
+  "t": "<strong>没有 AI 生成的图片。</strong>每张图都是系列现有的美术作品。AI 只为网页调整了副本的大小和格式。在世界地图页面上，地图之上的一切都是页面根据 <code>content/world-map.json</code> 和 <code>content/water-regions.json</code> 绘制的数据（见下文）：圆圈、轮廓、标签和点。旗帜与名称图层是系列自己带名称的地图，构建时把与无名称地图相同的每个像素都设为透明；其中没有任何东西是 AI 画的。Legacy 中的两张地图图片没有改动。"
+ },
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>少数内容由 AI 撰写，并已标明。</strong>网站的代码和网站自身的文字（菜单、按钮、帮助）、博客从未涉及的八个世界观主题的简短摘要、描述每张插图的替代文本，以及本页。"
@@ -299,6 +375,10 @@
   "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",
   "t": "由 AI 撰写：每一条关系都附上写明它的原句（构建时逐条检查），关于名字构成的说明，<code>llms.txt</code> 中“回答之前”那几行，以及绘制家谱的代码。没有任何推测：资料只是暗示的关系，都作为问题交给作者。"
  },
+ "e2b8447ce8be": {
+  "en": "<strong>Coded by the AI.</strong> The half timehunks, the hours each compares to and their colours (sampled from the colour strips pictured in the workbook) are read from the workbook at every build. The picture is his own; the page only draws a light over the half timehunk it is showing and dims the rest, which is not part of the picture. Which half timehunk is \"now\" comes from the reader's own clock. The AI wrote the panel's words and the picture's alt text. At Deovandski's request (#216) the build also publishes it for his other sites (<code>/data/time-keeper.html</code>, one per language, and <code>/data/time-keeper.json</code>), from the same markup and workbook; the minute each half timehunk begins in the data file is worked out by the build (sixteen even parts from 6am), beside the workbook's own wording.",
+  "t": "<strong>由 AI 编写代码。</strong>半时块、它们各自对应的时刻及其颜色（取自工作簿中画出的色条）每次构建都从工作簿读取。图是他自己的；页面只在所显示的半时块上叠一层光并调暗其余部分，那不是图的一部分。哪个半时块是“现在”，由读者自己的时钟决定。面板的文字和图片的替代文字是 AI 写的。应 Deovandski 的要求（#216），构建也会从同一份标记和工作簿为他的其他网站发布它（<code>/data/time-keeper.html</code>，每种语言一份，以及 <code>/data/time-keeper.json</code>）；数据文件中每个半时块开始的分钟数由构建算出（从早上 6 点起平分为十六份），与工作簿本身的措辞并列。"
+ },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",
   "t": "网站的英文页面，由 Legacy 生成。"
@@ -306,6 +386,10 @@
  "e8ebc8d12782": {
   "en": "<a href=\"https://schema.org/\" rel=\"noopener\">schema.org</a> (BookSeries, Book, Chapter), for the structured data in each page",
   "t": "<a href=\"https://schema.org/\" rel=\"noopener\">schema.org</a>（BookSeries、Book、Chapter），用于每个页面的结构化数据"
+ },
+ "ed1cda69e1ac": {
+  "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, his rulings while fixing the Vol 4 Draft 3 checklist, his decisions and answers about the world from the <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\" rel=\"noopener\">Sinoi the Fisherman</a> game, his answers about the World Map, his answers about the places to sleep, his approval of the 30 new fish (P13), and his approval notes.",
+  "t": "Deovandski 对代笔第 4 卷草稿的审阅意见、他在修第 4 卷第 3 稿检查清单时的裁定、他从 <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\" rel=\"noopener\">Sinoi the Fisherman</a> 游戏中得出的关于世界的决定和回答、他关于世界地图的回答、关于住宿地点的回答、他对 30 种新鱼的批准（P13），以及他的批准记录。"
  },
  "f1afd477240d": {
   "en": "The raw Behind The Scenes notes in Legacy, the published novels, and the author's answers to the AI's questions.",
