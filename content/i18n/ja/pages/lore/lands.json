@@ -11,9 +11,17 @@
   "en": "See Sweet Sting.",
   "t": "スイートスティングを参照。"
  },
+ "09f0a988340e": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). At the base of the mountain. Only locals, adventurers and the rare traveler camp there.",
+  "t": "パールランクの宿（ホステルや安ホテル）。山のふもとにある。野営するのは地元の人と冒険者、それにまれな旅人だけ。"
+ },
  "0cad55d8c94a": {
   "en": "One of the largest chambers rumored to exist deep underground. Finding chunks of minerals, nari included, is a given there; getting there is the hardest and most dangerous part. The Queen Nari Worm is rumored to live there.",
   "t": "地下深くに存在すると噂される最大級の空間のひとつ。ナリを含む鉱物の塊はそこで必ず見つかる。たどり着くことこそが最も難しく危険な部分だ。ナリワームの女王がそこに住んでいると噂されている。"
+ },
+ "1581decf96dc": {
+  "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. The radiation poisoning also leeched into the ocean, mostly to the right (east) of Hifuna, and spread through the ecosystem over time; nothing controls who goes in or out of Hifuna (see Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>). It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
+  "t": "5,215 B.G. ごろ、フィナイエスは自らを犠牲にして、北と南の大陸の間に障壁を作った。ヒフナだ。放射性の残りかすが地元の生態系に染みこみ、種の DNA を変えて、地元の生き物をずっと攻撃的で食用に向かないものにした。放射線の毒は海にも染み出し、主にヒフナの右（東）へ広がって、時とともに生態系に行き渡った。ヒフナに出入りする者を管理するものは何もない（<a href=\"/lore/beasts/\">魔獣</a>のハッシュ {X} を参照）。ウォーキングハートの石ができるのもここだ。ヒフナに混ざり込んだ放射線を浴びた岩で、ブライエスが 2,450 B.G. ごろに発見した。"
  },
  "15e532445c62": {
   "en": "Woodland",
@@ -35,6 +43,22 @@
   "en": "\"Today's Castle Mood\"",
   "t": "「今日の城の気分」"
  },
+ "2bc13dd6bd78": {
+  "en": "Water Regions",
+  "t": "水域"
+ },
+ "2f1983f64283": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.",
+  "t": "パールランクの宿（ホステルや安ホテル）。トンネルから入る、古い雪の家のひとつ。居心地のいい古い場所だ。泊まる場所というより、道中で人が使う目印兼寝床で、エベレストの登山者なら誰もが知っている地点のようなものだ。"
+ },
+ "38fa4f6d34b3": {
+  "en": "<strong>Lishin Ruins:</strong> the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.",
+  "t": "<strong>リシン遺跡：</strong>リシエスの古代都市の残骸で、見るべきものはほとんど残っていない。今では道を見つけるための目印でしかなく、たいてい中に隠れて旅人を襲う盗賊を警戒しながら使われる。ほとんどはフォーウェイのまわりの土地に散らばった古いもので、人は行き帰りの道中にそれを目にする。"
+ },
+ "39ec4ee5ade5": {
+  "en": "About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.",
+  "t": "そこには実際に 2,500 人ほどが暮らしている。フライアの凍える寒さで魔獣の危険がないのと、気候はいいがまわりじゅうヒフナの魔獣なのと、どっちがましかはわからない。毒はお好みでどうぞ。どうやら凍える寒さのほうがいい人も十分いるらしい。フライアにいるのが犯罪者ばかりというわけではないが、相関ははっきりある。大使館はない。人型の種族が使うのはオールド・フライアのほうだ。"
+ },
  "3e3eae749772": {
   "en": "A piece of land west of Sweetlake: a densely populated forest. Loads of Trunk People (see Beasts) are found here; they seem to grow more active the farther southwest you go, almost as if they'd been trained to keep humans out. Large flowers grow here too.",
   "t": "スイートレイクの西にある土地：密に生い茂った森。トランクピープル（魔獣を参照）がたくさん見られる。南西へ行くほど活発になるようで、まるで人間を締め出すよう訓練されたかのようだ。大きな花もここに育っている。"
@@ -42,6 +66,10 @@
  "4206bf1e1515": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland…",
   "t": "世界の未開の地と遺跡：アルデメリ、バヒュム、ブライエス・プレーンズ、エンドレスボイル、フライア、ヒフナ、ルークウォーム、リシン、ナリ・カヴァーンズ、ニューランド…"
+ },
+ "4a13b28a7806": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). The barn did not survive the fire, but it was rebuilt in the same place. No one runs it. Basically it's a group effort, so don't expect much out of it: it's more like a shared hippie community than anything.",
+  "t": "パールランクの宿（ホステルや安ホテル）。納屋は火事で焼け残らなかったが、同じ場所に建て直された。誰も運営していない。基本的にみんなで持ち寄って回しているので、多くは期待しないこと。何よりも、ヒッピーの共同生活みたいなものだ。"
  },
  "4ad45a950d92": {
   "en": "In the mountains around Blood City (see Nari Worms for their history, and Blood City for more). Some humans come here to mine other minerals, but they have to be careful: too much noise irritates the worms and causes tremors.",
@@ -54,6 +82,10 @@
  "5002c6587bc2": {
   "en": "No Door Lodge",
   "t": "ノー・ドア・ロッジ"
+ },
+ "507a1998057b": {
+  "en": "A place to sleep at amethyst level (average lodging). In the nearby village. On a day the Moody Castle is in a bad mood, it's shut down.",
+  "t": "アメジストランクの宿（ふつうの宿）。近くの村にある。気分屋の城の機嫌が悪い日は閉まる。"
  },
  "520c94182da2": {
   "en": "Visual reference:",
@@ -111,9 +143,21 @@
   "en": "Land (World Lore illustration)",
   "t": "土地（世界観イラスト）"
  },
+ "7466d8b053dd": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). The people that were shipped to Hifuna created the camp. Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity.",
+  "t": "パールランクの宿（ホステルや安ホテル）。ヒフナに送られた人たちがこの野営地を作った。出ていく者もいる。二度と姿を見せない者もいれば、文明に戻っても、身元を偽るためにずっとナリジェルをつけていなければならない者もいる。"
+ },
+ "750d02597290": {
+  "en": "Sunpathing",
+  "t": "サンパシング"
+ },
  "79ff935c59da": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>",
   "t": "出典：<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>"
+ },
+ "7ec2ebb7ad38": {
+  "en": "The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.",
+  "t": "最大のフライエスの文明で、今はほぼ見捨てられている。たいていの者には寒すぎて高すぎるが、その危険と、そこに転がっている貴重品のために、今でも足を踏み入れる者がいる。フォーウェイはさらに情報を集めるために捜索隊を送っていて、いくつかの地域には隠された科学観測所が点在している。"
  },
  "82aae5e9862d": {
   "en": "The Buhraies built Bahyum as their biggest research station ever (about 1,500 to 855 B.G.), trying to create an automated army factory, but they struggled to control it: it always had a life of its own. Around 855 B.G., a coordinated attack by the Lishies and the Naked Bruntos (humans), plus sabotage inside the castle, put the Buhraies in a pinch. Now a moody castle is basically all that remains, after Wood People and humans destroyed or ransacked most things. A nearby village of the same name exists thanks to the flow of adventurers.",
@@ -234,6 +278,10 @@
  "e6e8d987ac35": {
   "en": "Summary written by AI from the author's notes (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Land.md</a>). <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
   "t": "作者のメモから AI が書いた要約（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Land.md</a>）。<a href=\"/about/ai-disclosure/\">AI の利用について</a>"
+ },
+ "e9588bd8e349": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Castle Mood\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
+  "t": "パールランクの宿（ホステルや安ホテル）。近くの村にある。「今日の城の機嫌」の掲示を伝えるだけ。機嫌によって変わるのは防備の準備くらいだ。"
  },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",
