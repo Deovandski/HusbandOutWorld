@@ -35,6 +35,10 @@
   "en": "<strong>Interface:</strong> Hair on the head and chin.",
   "t": "<strong>Giao diện:</strong> Lông trên đầu và cằm."
  },
+ "02fea9223b84": {
+  "en": "Dark and oily, like a fishy Wooly.",
+  "t": "Sẫm màu và nhiều dầu, như thịt Wooly có mùi cá."
+ },
  "03600c526b7b": {
   "en": "Inspired by: The rusalka of Slavic folklore and the Iara of Brazilian folklore: both lure people into the water with song. The Witcher 3's sirens draw on the same idea.",
   "t": "Lấy cảm hứng từ: rusalka trong văn hóa dân gian Slav và Iara trong văn hóa dân gian Brazil: cả hai đều dùng tiếng hát dụ người xuống nước. Những nàng siren trong The Witcher 3 cũng lấy từ cùng ý tưởng đó."
@@ -54,6 +58,10 @@
  "03c7c9747373": {
   "en": "Tobilula Meat",
   "t": "Thịt Tobilula"
+ },
+ "03de52e5977a": {
+  "en": "Catfish. The name comes from Portuguese bagre and Japanese namazu.",
+  "t": "Cá trê. Tên lấy từ tiếng Bồ Đào Nha bagre và tiếng Nhật namazu."
  },
  "0469898a5d6d": {
   "en": "<strong>Ptaina Oil</strong>: Used in beer, in food, for greasing things, etc.",
@@ -75,9 +83,17 @@
   "en": "<strong>Legunia Egg</strong>: More of an upscale culinary ingredient than everyday food, because of its stronger taste and smell.",
   "t": "<strong>Trứng Legunia</strong>: Là nguyên liệu ẩm thực cao cấp hơn là món ăn hằng ngày, vì vị và mùi đậm hơn."
  },
+ "050b8b57da97": {
+  "en": "Ivory; Tier III.",
+  "t": "Ngà; Bậc III."
+ },
  "0513a0b1efb0": {
   "en": "Kasabodi Meat",
   "t": "Thịt Kasabodi"
+ },
+ "052277f8b815": {
+  "en": "Hundreds of eggs in a burrow in the mud.",
+  "t": "Hàng trăm trứng trong hang dưới bùn."
  },
  "053d9599488e": {
   "en": "<strong>Skills:</strong> Its carapace can flip between Walking Heart modes at will, activating the Walking Heart by inflating it with blood, though it can't seem to keep that up for long.",
@@ -98,6 +114,10 @@
  "06051c61df2d": {
   "en": "<strong>Skills:</strong> Gravity Down; Oil Up.",
   "t": "<strong>Kỹ năng:</strong> Gravity Down; Oil Up."
+ },
+ "062ae09539f5": {
+  "en": "Salted Seijau",
+  "t": "Seijau muối"
  },
  "0658a4d6291b": {
   "en": "<strong>Interface:</strong> Spikes on back; See Races &gt; Cruro.",
@@ -122,6 +142,10 @@
  "07435648d9f3": {
   "en": "Cinikas, meanwhile, are not exactly as extraordinary unless there's a swarm of them and you're a sweaty Wozefaries or Sorefaries; then you're big trouble as they will swarm you, paralyze you, and lick your sweet sweat. The soul energy interface of a single Cinika is not that powerful, but when there's a swarm of them, they might overwhelm even a Hifuna beast. They also behave distinctly differently in reaction to pressure and humidity changes—actually, that is extraordinary! If you see them make a tight-closed swarm and flutter around like they are seeking shelter, then for sure, there's a nasty storm brewing on the horizon.",
   "t": "Trong khi đó, Cinika không hẳn phi thường như vậy trừ khi có cả một đàn và bạn là một Wozefaries hay Sorefaries đẫm mồ hôi; khi đó bạn gặp rắc rối to vì chúng sẽ bu quanh bạn, làm bạn tê liệt và liếm mồ hôi ngọt ngào của bạn. Giao diện năng lượng linh hồn của một con Cinika không mạnh lắm, nhưng khi có cả một đàn, chúng có thể áp đảo cả một quái thú Hifuna. Chúng cũng cư xử khác hẳn khi phản ứng với thay đổi áp suất và độ ẩm—thật ra điều đó mới phi thường! Nếu bạn thấy chúng tụ thành một đàn khít chặt và bay lượn như đang tìm chỗ trú, thì chắc chắn một cơn bão dữ đang hình thành ở chân trời."
+ },
+ "0743d3a24935": {
+  "en": "Sawfish, with a swallow's long wing-like fins and forked tail.",
+  "t": "Cá đao, với vây dài như cánh và đuôi chẻ của chim én."
  },
  "0753b4a20179": {
   "en": "~35 km",
@@ -267,6 +291,14 @@
   "en": "The name comes from Japanese nuta(unagi) (hagfish) and Portuguese aranha (spider).",
   "t": "Tên lấy từ tiếng Nhật nuta(unagi) (cá mút đá myxin) và tiếng Bồ Đào Nha aranha (nhện)."
  },
+ "0f18aae81f51": {
+  "en": "Blood Lakes and Sweetlake. Open water, near the bottom by day, rising at night.",
+  "t": "Blood Lakes và Sweetlake. Vùng nước mở, ban ngày ở gần đáy, ban đêm nổi lên."
+ },
+ "0fe6cf66cd15": {
+  "en": "Nod: Jishin-namazu, the Japanese catfish blamed for earthquakes.",
+  "t": "Gợi nhắc: Jishin-namazu, con cá trê Nhật Bản bị đổ lỗi gây ra động đất."
+ },
  "10235a6e66af": {
   "en": "People say it has lured drunks off the docks. Nobody has proven it ate one.",
   "t": "Người ta nói nó đã dụ những gã say rượu rơi khỏi bến. Chưa ai chứng minh được nó từng ăn ai."
@@ -335,6 +367,10 @@
   "en": "The travel food of every Sanbi sailor.",
   "t": "Lương khô đi đường của mọi thủy thủ Sanbi."
  },
+ "1441aa675707": {
+  "en": "Midwater and Eastreach. Open water.",
+  "t": "Midwater và Eastreach. Vùng nước mở."
+ },
  "151d88477aac": {
   "en": "<strong>Tastes like:</strong> Chicken meat near the bone, fattier and stronger.",
   "t": "<strong>Vị giống:</strong> Thịt gà gần xương, béo hơn và đậm vị hơn."
@@ -346,6 +382,10 @@
  "156f9472499f": {
   "en": "The slime glands along its sides.",
   "t": "Các tuyến nhờn dọc hai bên thân."
+ },
+ "1595830299de": {
+  "en": "Selazara Blubber and Oil",
+  "t": "Mỡ và dầu Selazara"
  },
  "15b9a9374c5a": {
   "en": "At dusk, the shallows of Freeish Bay light up with little yellow sparks: that's the <strong>Hotasol</strong> looking for a date. Kids catch them by the bucket, couples watch them from the banks, and every predator in the river follows the glow straight to dinner. Romance is dangerous, kids.",
@@ -379,6 +419,10 @@
   "en": "The stinging barb on the tail.",
   "t": "Ngạnh độc ở đuôi."
  },
+ "170b52ee521b": {
+  "en": "Muddy catfish, with a frog-leg texture.",
+  "t": "Cá trê mùi bùn, kết cấu như đùi ếch."
+ },
  "17d4b0096fcf": {
   "en": "Lansha",
   "t": "Lansha"
@@ -387,6 +431,10 @@
   "en": "Food Chains",
   "t": "Chuỗi thức ăn"
  },
+ "18072af2dbab": {
+  "en": "Carp. The name comes from German Karpfen and Japanese koi.",
+  "t": "Cá chép. Tên lấy từ tiếng Đức Karpfen và tiếng Nhật koi."
+ },
  "180d2f094292": {
   "en": "These worms ate soil infused with Walking Heart, and over time the constant feeding and forced use altered their souls.",
   "t": "Những con giun này ăn đất thấm Walking Heart, và theo thời gian, việc ăn liên tục và bị buộc phải dùng đã làm thay đổi linh hồn của chúng."
@@ -394,6 +442,10 @@
  "181b89d5dd1d": {
   "en": "Bagnazu Meat",
   "t": "Thịt Bagnazu"
+ },
+ "183b74cf6b6e": {
+  "en": "The trout of the high lakes. It leaps from the water on wide, wing-like fins and glides to catch insects and small birds in the air.",
+  "t": "Cá hồi của những hồ trên cao. Nó nhảy khỏi mặt nước bằng vây rộng như cánh rồi lướt đi bắt côn trùng và chim nhỏ trên không."
  },
  "18cdee0fdb32": {
   "en": "Ptaina",
@@ -430,6 +482,10 @@
  "1aa84a886f00": {
   "en": "Trutawa Fish Meal",
   "t": "Bột cá Trutawa"
+ },
+ "1afec402f4df": {
+  "en": "Leaps several times its length out of the water.",
+  "t": "Nhảy khỏi mặt nước cao gấp mấy lần thân mình."
  },
  "1b00bcc07773": {
   "en": "Winga is famous for being a social companion with a remarkable memory of landscapes and people's faces; they are the backbone of the interkingdom Winga mail courier services. Some, on the other hand, find its sweet meat a delicacy! Even the wild ones taste just as great too! Watch out for their interface if you decide to hunt them yourself—they will shriek so loud to make your ears bleed to strengthen their beak and claws to cut through anything to break free. Oh! Almost forgot! You will be in deep shit if you hunt down a Winga working for Forway.",
@@ -474,6 +530,14 @@
  "1ee37fbe724d": {
   "en": "<strong>Habitat:</strong> Nowadays they only live in the Gandew Kingdom, and in the wild in the high mountains that border the desert (Old Fuhrair), at about 4 to 6 km. They would suffocate in their own fur at altitudes &lt; 4km, or the humidity would spoil their fur. They were meant for high altitudes.",
   "t": "<strong>Môi trường sống:</strong> Ngày nay chúng chỉ sống ở Vương quốc Gandew, và hoang dã trên những ngọn núi cao giáp sa mạc (Old Fuhrair), ở độ cao khoảng 4 đến 6 km. Chúng sẽ chết ngạt trong chính bộ lông của mình ở độ cao &lt; 4km, hoặc độ ẩm sẽ làm hỏng bộ lông. Chúng sinh ra là để sống ở độ cao lớn."
+ },
+ "1eec57ddcbdb": {
+  "en": "A fisherman is paid 30 to 120 Pearls for one (the fur is worth most of it).",
+  "t": "Ngư dân được trả 30 đến 120 Pearl cho một con (phần lớn là giá bộ lông)."
+ },
+ "1f2870382cc1": {
+  "en": "Ten to twenty pups a year, born live.",
+  "t": "Mười đến hai mươi con non mỗi năm, đẻ con."
  },
  "1f8108977f44": {
   "en": "Big flying birds that eat Gyut berries, and their meat tastes sweet. They settle high in the trees to rest and breed, and may attack humans who come too close, depending on past encounters. They're famous for flying fast and high, which makes them hard to hunt. Tamed, they make loyal companions, and since they recognize people's faces and places, they make a great courier service. A Winga flies a road in half the days a traveller walks it, about two road circles a day, and a letter takes at least a day. Pink Wingas, which some call Tolerideme Wingas, are incredibly hard to find, since they camouflage themselves really well.",
@@ -523,9 +587,17 @@
   "en": "Gufajira Baleen",
   "t": "Tấm sừng hàm Gufajira"
  },
+ "2259a55cf90e": {
+  "en": "Cruro Swamps and the banks of Lukewarm Lake. Shore.",
+  "t": "Cruro Swamps và bờ Lukewarm Lake. Bờ."
+ },
  "22ae8bca0cdd": {
   "en": "<strong>Interface:</strong> Eyes/Ears.",
   "t": "<strong>Giao diện:</strong> Mắt/Tai."
+ },
+ "22f8789d1f20": {
+  "en": "Millions of eggs, spawned in winter.",
+  "t": "Hàng triệu trứng, đẻ vào mùa đông."
  },
  "23207f73ac71": {
   "en": "Tainhamu Roe",
@@ -534,6 +606,10 @@
  "23318faf8ee4": {
   "en": "Seasons, by how often it bites next to a normal day: fall ×1.3 (storm season), summer ×1.0.",
   "t": "Theo mùa, mức độ cắn câu so với ngày thường: mùa thu ×1,3 (storm season), mùa hè ×1,0."
+ },
+ "2386ca02c2b3": {
+  "en": "Thousands of eggs per year, in gravel beds.",
+  "t": "Hàng nghìn trứng mỗi năm, trên những bãi sỏi."
  },
  "239d426ec6d7": {
   "en": "Seasons, by how often it bites next to a normal day: spring ×1.2, summer ×1.2, winter ×0.7.",
@@ -591,6 +667,10 @@
   "en": "<strong>Sanbi Fish Roe</strong>: A treat for some.",
   "t": "<strong>Trứng cá Sanbi</strong>: Món khoái khẩu của một số người."
  },
+ "26cafcb9af57": {
+  "en": "One pup a year.",
+  "t": "Mỗi năm một con non."
+ },
  "273cbb67b872": {
   "en": "A lake predator that sings. At dusk it hums through its swim bladder with a sound like a woman singing, and birds and Wingas come down to the water. Then it eats them.",
   "t": "Một kẻ săn mồi ở hồ biết hát. Lúc chạng vạng nó ngân nga qua bong bóng bơi, nghe như tiếng một người phụ nữ đang hát, và chim cùng Winga sà xuống mặt nước. Rồi nó ăn thịt chúng."
@@ -635,6 +715,14 @@
   "en": "Gufajira Ambergris",
   "t": "Long diên hương Gufajira"
  },
+ "2936aeb3800a": {
+  "en": "An adult Serrame is 100 to 300 cm long (with its saw). Caught by day.",
+  "t": "Một con Serrame trưởng thành dài 100 đến 300 cm (tính cả cưa). Câu được vào ban ngày."
+ },
+ "2a492ec34e7d": {
+  "en": "Shark-fin soup's rival.",
+  "t": "Đối thủ của súp vi cá mập."
+ },
  "2a7af64964aa": {
   "en": "Tobilula Bait",
   "t": "Mồi Tobilula"
@@ -671,6 +759,10 @@
   "en": "The <strong>Bagnazu</strong> lives on the bottom, eats off the bottom, and has the personality of the bottom. Fishermen in Sanbi's swamps swear the mud shakes before a big one bites. The old Cruros say the really big ones cause the swamp to shake. They might be onto something.",
   "t": "<strong>Bagnazu</strong> sống ở đáy, ăn ở đáy và có tính cách y như đáy. Ngư dân đầm lầy Sanbi thề rằng bùn rung lên trước khi một con to cắn câu. Mấy người Cruro già bảo những con thật sự to làm cả đầm lầy rung chuyển. Có khi họ nói đúng."
  },
+ "2cf34e077134": {
+  "en": "Rivers and lakes. Sanbi's swamps.",
+  "t": "Sông và hồ. Các đầm lầy của Sanbi."
+ },
  "2cfe92e3936d": {
   "en": "A trap-feeding whale (an aquatic mammal), with an anglerfish's lure (here a scent).",
   "t": "Một loài cá voi ăn bằng bẫy (thú sống dưới nước), với mồi nhử của cá vây chân (ở đây là một mùi hương)."
@@ -686,6 +778,10 @@
  "2e209a1ec5e9": {
   "en": "Sweetlake and Freeish Bay. Open water, near the surface at dusk.",
   "t": "Sweetlake và Freeish Bay. Vùng nước mở, gần mặt nước lúc chạng vạng."
+ },
+ "2e46b66cd0b5": {
+  "en": "Walleye: sweet, flaky and white.",
+  "t": "Walleye: ngọt, tơi thành mảng và trắng."
  },
  "2e64c6eed313": {
   "en": "Every Deltacross party has a story about a charming stranger who danced with everyone, left before dawn, and was never seen again. The locals blame the <strong>Botoruka</strong>. It's a pink, frilly river dolphin that makes you see what you want to see. Is it really turning into a man? Probably not. Is it making you <em>think</em> that? Damn right.",
@@ -775,6 +871,10 @@
   "en": "Whiteland Sea and Stormwater. Open water; at the surface at night.",
   "t": "Whiteland Sea và Stormwater. Vùng nước mở; ban đêm ở trên mặt nước."
  },
+ "329872e23952": {
+  "en": "The docks of Sanbi, Tastyleaf and Triangle.",
+  "t": "Các bến tàu của Sanbi, Tastyleaf và Triangle."
+ },
  "32a256c5b234": {
   "en": "Nutaranha",
   "t": "Nutaranha"
@@ -815,6 +915,10 @@
   "en": "Tarukapa Shell",
   "t": "Mai Tarukapa"
  },
+ "350d4d690a03": {
+  "en": "Predatory fish. Competitive (it races things).",
+  "t": "Cá săn mồi. Hiếu thắng (đua với mọi thứ)."
+ },
  "35530b2001f3": {
   "en": "Eel: rich and fatty.",
   "t": "Lươn: béo ngậy."
@@ -847,6 +951,10 @@
   "en": "None yet.",
   "t": "Chưa có."
  },
+ "36bfaf4a7095": {
+  "en": "Insects, small Wingas, and fry. Food for Zanfuku and Nykuma.",
+  "t": "Côn trùng, Winga nhỏ và cá con. Là thức ăn của Zanfuku và Nykuma."
+ },
  "37159f18c553": {
   "en": "Monikas are loner butterflies tightly associated with death and decay. Their interface is considered the best at identifying corpses, especially if the corpse is tied to a soul pool with a lot of soul energy. They also have the ability to turn desired volatile compounds of scents into a visual representation that aids in understanding its concentration and source—known as Monika sight, a nari gel concoction customized with the desired volatile compound, turned even exceptional if paired with Wozen Smell for both finding things like dead adventurers, detect poisonous things like traps, or even track down live animals or humans by using the droppings or sweat. Adventurers on the brink of death often implore to be found by these peaceful-looking butterflies—at least some do until they remember the cost of revival.",
   "t": "Monika là loài bướm sống đơn độc gắn liền với cái chết và sự phân hủy. Giao diện của chúng được coi là giỏi nhất trong việc nhận diện xác chết, đặc biệt nếu xác đó gắn với một bể linh hồn có nhiều năng lượng linh hồn. Chúng còn có khả năng biến các hợp chất mùi dễ bay hơi mong muốn thành hình ảnh trực quan giúp hiểu được nồng độ và nguồn gốc của chúng—được gọi là Monika sight, một loại gel nari pha chế tùy chỉnh theo hợp chất dễ bay hơi mong muốn, càng trở nên xuất sắc nếu kết hợp với Wozen Smell để tìm những thứ như nhà mạo hiểm đã chết, phát hiện những thứ độc hại như bẫy, hoặc thậm chí lần theo động vật hay con người còn sống nhờ phân hoặc mồ hôi. Những nhà mạo hiểm cận kề cái chết thường van xin được những chú bướm trông hiền hòa này tìm thấy—ít nhất là một số người, cho đến khi họ nhớ ra chi phí hồi sinh."
@@ -878,6 +986,14 @@
  "3866f1ec044e": {
   "en": "~30 km/h",
   "t": "~30 km/h"
+ },
+ "387c86af2832": {
+  "en": "The long barbels (whiskers).",
+  "t": "Những sợi râu dài."
+ },
+ "38da3d30e72e": {
+  "en": "Seijau Liver Oil",
+  "t": "Dầu gan Seijau"
  },
  "391145eeec3d": {
   "en": "<strong>Cold mountain lakes</strong> (the Tolerideme Sea, Blood Lakes, Sweetlake and Fost Run)\n<ul>\n<li>Insects and small Wingas → Trutawa → Zanfuku and Nykuma.</li>\n<li>Rusiara sings down Wingas and waterbirds.</li>\n</ul>\n",
@@ -1015,6 +1131,10 @@
   "en": "An adult Dock Sanbi is 25 to 45 cm long.",
   "t": "Dock Sanbi trưởng thành dài 25 đến 45 cm."
  },
+ "446bcd781c8a": {
+  "en": "The name comes from Portuguese truta (trout) and Japanese washi (eagle).",
+  "t": "Tên lấy từ tiếng Bồ Đào Nha truta (cá hồi) và tiếng Nhật washi (đại bàng)."
+ },
  "44cf1f58bfbd": {
   "en": "Magatum Roe",
   "t": "Trứng Magatum"
@@ -1038,6 +1158,10 @@
  "457144cb30ca": {
   "en": "Fish: Karkoi, Hotasol, Bagnazu.",
   "t": "Cá: Karkoi, Hotasol, Bagnazu."
+ },
+ "45887eb0859d": {
+  "en": "Mudskipper and lungfish, with a frog's wide mouth and fin-legs it walks on.",
+  "t": "Cá thòi lòi và cá phổi, với cái miệng rộng của ếch và chân vây để đi."
  },
  "4601561fb556": {
   "en": "A few thousand eggs, once a year, in a nest guarded by both parents.",
@@ -1075,9 +1199,17 @@
   "en": "<strong>Inspired by:</strong> Gopher/Gerbil; Hops around like a gerbil.",
   "t": "<strong>Lấy cảm hứng từ:</strong> Chuột túi má/Chuột nhảy; Nhảy tưng tưng như chuột nhảy."
  },
+ "48a88ab3810e": {
+  "en": "Dried and ground for night-sight nari gels.",
+  "t": "Phơi khô và nghiền làm gel nari nhìn đêm."
+ },
  "48d70d293c4a": {
   "en": "An adult Gufajira is 12 to 25 m long. Seen by day; it can't be caught with a rod: whalers hunt it, rarely.",
   "t": "Một con Gufajira trưởng thành dài 12 đến 25 m. Thấy được vào ban ngày; không câu bằng cần được: thợ săn cá voi săn nó, hiếm khi thôi."
+ },
+ "49dce727dbdd": {
+  "en": "Cod: white, flaky and mild. Salted, the best stew fish there is.",
+  "t": "Cá tuyết: trắng, thịt tơi thành mảng và nhạt vị. Ướp muối thì là loại cá nấu hầm ngon nhất."
  },
  "49f7f83c107f": {
   "en": "Song: a hum that draws birds, beasts and people to the water, in a mild trance.",
@@ -1119,6 +1251,10 @@
   "en": "Sayna",
   "t": "Sayna"
  },
+ "4a71e0e619b1": {
+  "en": "Gravity Repel: glides on its wing-fins above the water, as long as its soul energy lasts.",
+  "t": "Đẩy lùi trọng lực: lướt trên mặt nước bằng vây cánh, chừng nào năng lượng linh hồn còn đủ."
+ },
  "4b2ba23dfadb": {
   "en": "Schooling baitfish. One Sabala is dumb; a school is a little less dumb.",
   "t": "Cá mồi sống theo đàn. Một con Sabala thì ngốc; cả đàn thì bớt ngốc một chút."
@@ -1158,6 +1294,10 @@
  "4d0a0eed90cb": {
   "en": "<strong>Tamed Adult Soreno</strong>: They take a while to train properly, but they can relay conversations over long distances without other humans hearing, because of their high pitch. A secret trick of the Hidden Sorenos gang.",
   "t": "<strong>Soreno trưởng thành đã thuần hóa</strong>: Chúng mất một thời gian mới huấn luyện được đúng cách, nhưng chúng có thể truyền các cuộc trò chuyện qua khoảng cách xa mà người khác không nghe thấy, nhờ giọng cao. Một mẹo bí mật của băng Hidden Sorenos."
+ },
+ "4d578e288171": {
+  "en": "Small enough to slip through the Dockyard's nets, and cheeky enough to steal the bait from them. It has the same big lips and eyes as the Sanbi.",
+  "t": "Đủ nhỏ để lọt qua lưới của xưởng đóng tàu, và đủ lì lợm để trộm mồi từ đó. Nó có đôi môi to và đôi mắt y như Sanbi."
  },
  "4d7055021ed1": {
   "en": "<strong>Inspired by:</strong> Cow &amp; Sheep.",
@@ -1215,6 +1355,10 @@
   "en": "Yuyta",
   "t": "Yuyta"
  },
+ "52e5b514e319": {
+  "en": "Clever and playful, about a Bagarisa's level.",
+  "t": "Khôn và ham chơi, cỡ ngang một con Bagarisa."
+ },
  "536ad969c584": {
   "en": "A little black-and-white reef fish that steals shiny things and hoards them in its nest in the rocks. Fishermen follow it to its nest.",
   "t": "Một loài cá rạn nhỏ đen trắng chuyên trộm đồ lấp lánh và tích trữ trong tổ giữa đá. Ngư dân bám theo nó tới tổ."
@@ -1222,6 +1366,10 @@
  "537cb6b2bdbc": {
   "en": "Breathes air: must surface every 10 to 20 minutes.",
   "t": "Thở bằng không khí: cứ 10 đến 20 phút phải nổi lên một lần."
+ },
+ "5458a4abdd1f": {
+  "en": "The name comes from Latin serra (saw; the medieval saw-winged sea beast) and Japanese tsubame (swallow).",
+  "t": "Tên lấy từ tiếng Latin serra (cưa; con thú biển cánh cưa thời trung cổ) và tiếng Nhật tsubame (chim én)."
  },
  "549f59556ea9": {
   "en": "Ptaina’s gelatinous thingy in its head has rays of purplish light coming out within that will never send you good vibes. In the opposite, actually. It can send ultrasonic vibrations that can tear your insides—if you’re in the water, of course. It’s not as powerful on land except you’re dumb enough to touch it. Plus, they can mess with your compass and your sense of orientation, and give you a nasty headache, too! The raw meat has a more pungent taste and rougher texture, kinda like shark meat, so people usually season and stew the fuck out of it. Or you’re too poor to buy good stuff and have to eat Ptaina to survive. Or you’re so goddam rich that you think it’s a delicacy.",
@@ -1283,6 +1431,10 @@
   "en": "Load and strain",
   "t": "Tải trọng và sức căng"
  },
+ "587eec455559": {
+  "en": "Dried salt cod: the winter staple of sailors; travels well, Tier II.",
+  "t": "Cá tuyết muối phơi khô: món chính mùa đông của thủy thủ; mang đi xa tốt, Bậc II."
+ },
  "588de5d4b3ab": {
   "en": "Wooly",
   "t": "Wooly"
@@ -1303,6 +1455,10 @@
   "en": "A treat to some.",
   "t": "Món khoái khẩu với một số người."
  },
+ "599923481af6": {
+  "en": "Tolerideme Sea and Fost Run. Shallows and open water; leaps at the surface.",
+  "t": "Tolerideme Sea và Fost Run. Vùng nước nông và nước mở; nhảy lên ở mặt nước."
+ },
  "59e4166dc684": {
   "en": "Freeish Bay, Forkwaters, Lukewarm Lake. Shore and shallows.",
   "t": "Freeish Bay, Forkwaters, Lukewarm Lake. Bờ và vùng nước nông."
@@ -1311,6 +1467,10 @@
   "en": "Caught by day.",
   "t": "Câu được vào ban ngày."
  },
+ "5a26c55342ae": {
+  "en": "An offshoot of the Sanbi fish that grew smaller and lost most of its Sanbi quality: a meh fish, now basically food for the poor, because it kind of tastes like shit, partly because it literally eats a lot of human shit.",
+  "t": "Một nhánh tách ra từ cá Sanbi, nhỏ lại và mất gần hết phẩm chất Sanbi: một loài cá xoàng, giờ về cơ bản là đồ ăn của người nghèo, vì vị nó hơi giống cứt, một phần vì nó đúng là ăn rất nhiều cứt người."
+ },
  "5a394a4e9858": {
   "en": "Sabala, Tainhamu, crabs and octopus.",
   "t": "Sabala, Tainhamu, cua và bạch tuộc."
@@ -1318,6 +1478,10 @@
  "5a7c65baed2c": {
   "en": "Mackerel: oily and strong. Better grilled than boiled.",
   "t": "Cá thu: nhiều dầu và đậm vị. Nướng ngon hơn luộc."
+ },
+ "5a84571c52b3": {
+  "en": "Trout: delicate, pink and clean.",
+  "t": "Cá hồi: mềm, hồng và vị thanh."
  },
  "5a885eabee3b": {
   "en": "Whale: dark, beefy and a little like liver.",
@@ -1343,6 +1507,10 @@
   "en": "A fisherman is paid 50 to 250 Pearls for one.",
   "t": "Ngư dân được trả 50 đến 250 Pearl cho mỗi con."
  },
+ "5c3ea1af2814": {
+  "en": "Gravity Repel (light): a short glide above the water.",
+  "t": "Đẩy lùi trọng lực (nhẹ): lướt một quãng ngắn trên mặt nước."
+ },
  "5c5e75bed6b1": {
   "en": "Piratu Bands",
   "t": "Dải giáp Piratu"
@@ -1362,6 +1530,10 @@
  "5d030efdbb7a": {
   "en": "Magatum",
   "t": "Magatum"
+ },
+ "5d03e0c3c70d": {
+  "en": "Most of the catch ends up here.",
+  "t": "Phần lớn mẻ cá đều đến đây."
  },
  "5d11f12d5446": {
   "en": "<strong>Tastes like:</strong> Deer with notes of olive oil.",
@@ -1451,6 +1623,10 @@
   "en": "Seasons, by how often it bites next to a normal day: spring ×1.1, fall ×1.3, winter ×1.4 (ice fishing season), summer ×0.7.",
   "t": "Theo mùa, mức độ cắn câu so với ngày thường: mùa xuân ×1,1, mùa thu ×1,3, mùa đông ×1,4 (ice fishing season), mùa hè ×0,7."
  },
+ "634f000e5e9f": {
+  "en": "A swamp fish that walks. At night it crawls up the banks on its fins to steal food, and it can breathe out of the water for a while.",
+  "t": "Một loài cá đầm lầy biết đi. Ban đêm nó dùng vây bò lên bờ để trộm đồ ăn, và có thể thở ngoài nước một lúc."
+ },
  "635b22872a45": {
   "en": "Botoruka Meat",
   "t": "Thịt Botoruka"
@@ -1470,6 +1646,10 @@
  "640820e7cb76": {
   "en": "Fanchaki is a mutation from Chaki and is proof of one of the first, if not the first, successful Buhraies soul tampering, according to historians. Their capability of breeding quicker, growing stronger and better using their interface for defense must have been fundamental to somehow survive the savage Lishies and then humans—because the Chakis are long extinct. Their marbled, tender purple meat became a staple on everyone's menu after The Prosperity Treaty brought more substantial trading across the kingdoms and even turned some adventurers away from adventuring into just hunting these fat bastards to keep up with demand.",
   "t": "Fanchaki là đột biến từ Chaki và là bằng chứng cho một trong những, nếu không phải là, lần can thiệp linh hồn thành công đầu tiên của Buhraies, theo các sử gia. Khả năng sinh sản nhanh hơn, lớn mạnh hơn và dùng giao diện để phòng thủ tốt hơn hẳn đã là nền tảng giúp chúng bằng cách nào đó sống sót qua Lishies man rợ rồi đến con người—vì Chaki đã tuyệt chủng từ lâu. Thịt tím mềm có vân mỡ của chúng trở thành món chủ lực trên thực đơn của mọi người sau khi Hiệp ước Thịnh vượng mang lại giao thương đáng kể hơn giữa các vương quốc và thậm chí khiến một số nhà mạo hiểm bỏ nghề chỉ để săn lũ mập ú này cho kịp nhu cầu."
+ },
+ "647b3bc5a592": {
+  "en": "Predatory fish. Wary of light.",
+  "t": "Cá săn mồi. Cảnh giác với ánh sáng."
  },
  "64cb840b7713": {
   "en": "A fisherman is paid 3 to 8 Pearls for one dead, 15 to 40 alive.",
@@ -1494,6 +1674,10 @@
  "66b05cbe7782": {
   "en": "Down in the Deep, where there's no light, something spins nets. The <strong>Nutaranha</strong> is a blind, eel-like slime spinner that hangs sticky webs in the dark water and waits. What gets caught gets eaten from the inside. When fishermen haul one up, the whole boat ends up covered in slime. Bring a bucket. Bring two.",
   "t": "Dưới vực sâu, nơi không có ánh sáng, có thứ gì đó đang giăng lưới. <strong>Nutaranha</strong> là một kẻ nhả nhớt mù lòa giống lươn, giăng những tấm mạng dính trong làn nước tối rồi chờ. Thứ gì mắc vào sẽ bị ăn từ bên trong. Khi ngư dân kéo được một con lên, cả con thuyền dính đầy nhớt. Mang theo một cái xô. Mang hai cái."
+ },
+ "66e462ead796": {
+  "en": "It's the only thing it's really good for.",
+  "t": "Đó là thứ duy nhất nó thật sự dùng được."
  },
  "67025f33d24b": {
   "en": "The <strong>Magatum</strong> hits like a runaway Egua wagon and fights like it owes you money. For about a minute. Then it's done, completely spent, and you can haul in two hundred centimeters of the best red meat in the sea. The trick is surviving that first minute. Bring friends, a strong rod and nari gels.",
@@ -1599,6 +1783,10 @@
   "en": "Other",
   "t": "Khác"
  },
+ "6eaefb207743": {
+  "en": "Inspired by: The Serra of medieval bestiaries: a sea beast with a saw crest and huge wings that races ships, then tires and sinks back.",
+  "t": "Lấy cảm hứng từ: Serra trong các sách thú vật thời trung cổ: một con thú biển có mào cưa và đôi cánh khổng lồ, đua với tàu rồi mệt và chìm xuống."
+ },
  "6f0b9e37f6c2": {
   "en": "Seagrass and roots, dug up with its tusks.",
   "t": "Cỏ biển và rễ, đào lên bằng nanh."
@@ -1627,6 +1815,10 @@
   "en": "Serrame Saw",
   "t": "Lưỡi cưa Serrame"
  },
+ "6fb3619cbc51": {
+  "en": "Eyes (like the Sayna's ears, a sense organ).",
+  "t": "Đôi mắt (như tai của Sayna, một cơ quan cảm giác)."
+ },
  "6fd493e507b5": {
   "en": "Sold to treasure hunters.",
   "t": "Bán cho người săn báu vật."
@@ -1639,9 +1831,17 @@
   "en": "Topiela Fish Meal",
   "t": "Bột cá Topiela"
  },
+ "704407ce8e5e": {
+  "en": "Regrows its coat in a season.",
+  "t": "Lông mọc lại trong một mùa."
+ },
  "704878f30003": {
   "en": "The name comes from Japanese hotaru (firefly) and Portuguese peixe-sol (sunfish).",
   "t": "Tên lấy từ tiếng Nhật hotaru (đom đóm) và tiếng Bồ Đào Nha peixe-sol (cá thái dương)."
+ },
+ "711c618b4128": {
+  "en": "Fried, like Fihi skin.",
+  "t": "Chiên lên, như da Fihi."
  },
  "7145cb7811f3": {
   "en": "Dugoshi Bacon",
@@ -1663,9 +1863,17 @@
   "en": "Scientists study why it doesn't get sick.",
   "t": "Các nhà khoa học nghiên cứu vì sao nó không bị bệnh."
  },
+ "71c99ff4d544": {
+  "en": "A weak Sense Surroundings (enough to feel a hook coming). A small version of the Sanbi's lip trick: it puffs its lips into fake bait and spits them off, so the hook takes the lips and the fish keeps the bait.",
+  "t": "Cảm nhận xung quanh yếu (đủ để biết lưỡi câu đang tới). Bản thu nhỏ của mánh đôi môi của Sanbi: nó phồng môi thành mồi giả rồi nhổ ra, nên lưỡi câu lấy đôi môi còn con cá giữ lại mồi."
+ },
  "71db737f8e64": {
   "en": "A fisherman is paid 6 to 40 Pearls for one.",
   "t": "Ngư dân được trả 6 đến 40 Pearl cho mỗi con."
+ },
+ "71e1f8d62911": {
+  "en": "Cheap; boiled with strong herbs to hide the taste.",
+  "t": "Rẻ; luộc với thảo mộc nặng mùi để át vị."
  },
  "723775adbce4": {
   "en": "Dark, rich meat, like a fatty Wooly. People who eat it don't talk about it.",
@@ -1686,6 +1894,10 @@
  "72da73949ddc": {
   "en": "Tainhamu Meat",
   "t": "Thịt Tainhamu"
+ },
+ "72f8b97b2800": {
+  "en": "Smoked Trutawa",
+  "t": "Trutawa hun khói"
  },
  "743db4fd1c7e": {
   "en": "The <strong>Zanfuku</strong> stares at you with two huge glassy eyes that catch the lantern light like an owl's. Creepy? Yes. Delicious? Also yes. Mountain-lake folk fish it at night, through the ice in winter, and it's the best white fish you'll ever have deep-fried. Don't look into its eyes too long. Just eat it.",
@@ -1719,6 +1931,10 @@
   "en": "Seijau Tusks",
   "t": "Ngà Seijau"
  },
+ "7656935c3b8f": {
+  "en": "Hundreds per year: far more than a Sanbi, which is why the docks never run out.",
+  "t": "Hàng trăm con mỗi năm: nhiều hơn Sanbi rất nhiều, nên bến không bao giờ hết."
+ },
  "765abf6a9224": {
   "en": "Trutawa Meat",
   "t": "Thịt Trutawa"
@@ -1734,6 +1950,10 @@
  "76f92f7d37d3": {
   "en": "Its breath makes fog banks around it on cold mornings.",
   "t": "Những sáng lạnh, hơi thở của nó tạo thành dải sương mù quanh mình."
+ },
+ "775f0bf749e1": {
+  "en": "Walleye, with an owl's face disc and eyes.",
+  "t": "Cá vược mắt thủy tinh (walleye), với đĩa mặt và đôi mắt của cú."
  },
  "7761adf35cbc": {
   "en": "Cinika: a bright turquoise butterfly with black-veined wings and long tail streamers.",
@@ -1839,9 +2059,17 @@
   "en": "Winga/Pink Winga",
   "t": "Winga/Pink Winga"
  },
+ "7e22a4484a45": {
+  "en": "Inspired by: The owl, the night hunter of European folklore; the walleye Deovandski fishes on the ice at Lake of the Woods.",
+  "t": "Lấy cảm hứng từ: con cú, thợ săn đêm trong văn hóa dân gian châu Âu; cá walleye mà Deovandski câu trên băng ở Lake of the Woods."
+ },
  "7e747e6ac50b": {
   "en": "Hash corpses → Samiena.",
   "t": "Xác Hash → Samiena."
+ },
+ "7e74b4abba25": {
+  "en": "A night hunter of the cold, clear lakes. Its huge eyes see in near-dark, and it glides up under prey without a sound.",
+  "t": "Thợ săn đêm của những hồ lạnh và trong. Đôi mắt khổng lồ của nó nhìn được trong gần như bóng tối, và nó lướt lên dưới con mồi không một tiếng động."
  },
  "7e7c079b6564": {
   "en": "Thousands of eggs per year.",
@@ -1867,6 +2095,14 @@
   "en": "<strong>Skills:</strong> Super Smell; Sound Bounce (makes them impossible to hear); Light Bounce (makes them darker than their surroundings); Super Jump; Jaw Clench (they cast Attract once they bite their prey, so they won't let go).",
   "t": "<strong>Kỹ năng:</strong> Super Smell; Sound Bounce (khiến không thể nghe thấy chúng); Light Bounce (khiến chúng tối hơn môi trường xung quanh); Super Jump; Jaw Clench (chúng thi triển Attract ngay khi cắn con mồi, để không nhả ra)."
  },
+ "812f61ab4709": {
+  "en": "Like a mild shark: firm and white.",
+  "t": "Như cá mập vị nhẹ: chắc và trắng."
+ },
+ "81308e4a9e0e": {
+  "en": "Whiteland Sea. Open water and the bottom.",
+  "t": "Whiteland Sea. Vùng nước mở và đáy biển."
+ },
  "8131f07358fb": {
   "en": "Regrows a lost fin or flipper in a season.",
   "t": "Mọc lại vây hoặc chân chèo bị mất trong một mùa."
@@ -1886,6 +2122,10 @@
  "82201008e67c": {
   "en": "One calf every three or four years.",
   "t": "Ba hoặc bốn năm một con non."
+ },
+ "8254397b8ccc": {
+  "en": "The patchy, colorful ones are kept alive in Forway's ponds as decoration, and sell for more alive than dead.",
+  "t": "Những con lốm đốm sặc sỡ được nuôi sống trong các ao của Forway làm cảnh, và bán con sống được giá hơn con chết."
  },
  "826ed576dfc9": {
   "en": "A fisherman is paid 2 to 6 Pearls for one.",
@@ -1943,6 +2183,10 @@
   "en": "Samiena Liver Oil",
   "t": "Dầu gan Samiena"
  },
+ "85419b044522": {
+  "en": "A fisherman is paid 3 to 9 Pearls for one (Fost Run's shiny ones fetch more: see Land › Water Regions).",
+  "t": "Ngư dân được trả 3 đến 9 Pearl cho một con (cá lấp lánh của Fost Run được giá hơn: xem Vùng đất › Vùng nước)."
+ },
  "8561960acacb": {
   "en": "Crocus",
   "t": "Crocus"
@@ -1990,6 +2234,10 @@
  "885cd7219ff1": {
   "en": "<strong>Wooly Meat</strong>: Meat cut by a butcher.",
   "t": "<strong>Thịt Wooly</strong>: Thịt do người bán thịt xẻ."
+ },
+ "888c693646d7": {
+  "en": "Also called Rock Sanbi: the name drifted as people said it.",
+  "t": "Còn gọi là Rock Sanbi: cái tên bị trại đi theo lời người ta nói."
  },
  "88eaf8a4d441": {
   "en": "Ptaina: a red fish with a huge toothy grin and a glowing bubble on its head, about 45 cm long.",
@@ -2167,6 +2415,10 @@
   "en": "Inspired by: Hagfish slime; the spider; the Kraken's lair of the Norse deep; Subnautica's deep trenches (Deovandski has played both Subnautica games).",
   "t": "Lấy cảm hứng từ: chất nhờn của cá mút đá myxin; loài nhện; hang ổ của Kraken dưới đáy sâu Bắc Âu; những rãnh sâu trong Subnautica (Deovandski đã chơi cả hai game Subnautica)."
  },
+ "92507049ff25": {
+  "en": "A small Sanbi that keeps to the docks.",
+  "t": "Một con Sanbi nhỏ chỉ quanh quẩn ở bến."
+ },
  "92597139721e": {
   "en": "Fish (Piraspa, Bagnazu, Topiela), and the odd Crocus hatchling.",
   "t": "Cá (Piraspa, Bagnazu, Topiela), và thỉnh thoảng một con Crocus mới nở."
@@ -2207,6 +2459,14 @@
   "en": "Fish are caught young, adult or legend. A young fish is about half an adult in size, strength and price. How much of a school is young changes by place, by day, and between day and night. Legends are a handful: see The True Sanbi King in <a href=\"/lore/in-world-books/\">Books of Vraki</a> and Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>.",
   "t": "Cá câu được là cá non, cá trưởng thành hoặc huyền thoại. Một con cá non có kích thước, sức mạnh và giá khoảng một nửa cá trưởng thành. Tỉ lệ cá non trong một đàn thay đổi theo nơi chốn, theo ngày, và giữa ngày với đêm. Huyền thoại chỉ có một nhúm: Xem The True Sanbi King trong <a href=\"/lore/in-world-books/\">Sách của Vraki</a> và Hash {X} trong <a href=\"/lore/beasts/\">Quái thú</a>."
  },
+ "942769bb86ea": {
+  "en": "Swamp stew.",
+  "t": "Món hầm đầm lầy."
+ },
+ "946782469be9": {
+  "en": "The whiskers.",
+  "t": "Bộ ria."
+ },
  "946d428956f8": {
   "en": "Soak: draws Hifuna's poison (and soul energy) out of the water around it into its scales. Shrug: survives what should kill it.",
   "t": "Hút: kéo chất độc của Hifuna (và năng lượng linh hồn) từ nước xung quanh vào vảy. Chịu đòn: sống sót qua những thứ lẽ ra phải giết nó."
@@ -2219,9 +2479,17 @@
   "en": "<strong>Intelligence:</strong> Tuna/Shark.",
   "t": "<strong>Trí thông minh:</strong> Cá ngừ/Cá mập."
  },
+ "953258ab824b": {
+  "en": "Fogwater and the Whiteland Sea. Shore: rocks and islets.",
+  "t": "Fogwater và Whiteland Sea. Bờ: ghềnh đá và đảo nhỏ."
+ },
  "9589326262be": {
   "en": "<strong>Coast and bays</strong> (Sanbi Bay, Midwater, Ganyrami Bay and Deltamouth)\n<ul>\n<li>Plankton and seagrass → Sabala, Tainhamu, Kasabodi, Galokamp and Dugoshi → Magatum, Serrame, Ormorea, Sanbi and Medgarupa.</li>\n<li>Ptaina hunts near the deltas. Dock Sanbi lives off the docks' waste.</li>\n<li>In winter, White Roundies come up to the shores, from Freeish to as far as Sanbi, to eat tons of fish.</li>\n</ul>\n",
   "t": "<strong>Bờ biển và vịnh</strong> (Sanbi Bay, Midwater, Ganyrami Bay và Deltamouth)\n<ul>\n<li>Sinh vật phù du và cỏ biển → Sabala, Tainhamu, Kasabodi, Galokamp và Dugoshi → Magatum, Serrame, Ormorea, Sanbi và Medgarupa.</li>\n<li>Ptaina săn mồi gần các châu thổ. Dock Sanbi sống nhờ rác thải ở bến.</li>\n<li>Vào mùa đông, White Roundies lên bờ, từ Freeish tới tận Sanbi, để ăn hàng tấn cá.</li>\n</ul>"
+ },
+ "95c619898458": {
+  "en": "Mud Meld: sinks into mud and vanishes from sight and from sense (a cloak in mud).",
+  "t": "Hòa vào bùn: chìm xuống bùn và biến mất khỏi tầm mắt lẫn giác quan (áo choàng tàng hình trong bùn)."
  },
  "95d1550b230b": {
   "en": "<strong>Winga Egg</strong>: A treat for many, thanks to its sweet taste.",
@@ -2238,6 +2506,10 @@
  "96551ac7d0d4": {
   "en": "Kumurso",
   "t": "Kumurso"
+ },
+ "96766a60f750": {
+  "en": "The name comes from Polish topielec (the drowned one; the Witcher's drowner) and Portuguese piaba (small river fish).",
+  "t": "Tên lấy từ tiếng Ba Lan topielec (người chết đuối; drowner trong The Witcher) và tiếng Bồ Đào Nha piaba (cá sông nhỏ)."
  },
  "9680f5da517c": {
   "en": "Delta folk tale: it comes ashore at night as a handsome stranger. What it really does is make people see what they want.",
@@ -2283,6 +2555,14 @@
   "en": "Cinikas, meanwhile, are not exactly as extraordinary unless there's a swarm of them and you're a sweaty Wozefaries or Sorefaries; then you're big trouble as…",
   "t": "Trong khi đó, Cinika không hẳn phi thường như vậy trừ khi có cả một đàn và bạn là một Wozefaries hay Sorefaries đẫm mồ hôi; khi đó bạn gặp rắc rối to vì…"
  },
+ "98dc9142f0c9": {
+  "en": "Bottom-feeder. Calm.",
+  "t": "Cá kiếm ăn ở đáy. Hiền lành."
+ },
+ "98e9b63d4f18": {
+  "en": "The fin-legs.",
+  "t": "Chân vây."
+ },
  "98f053fc3f5b": {
   "en": "The colored mats on its rocks → Salauo, alone.",
   "t": "Những lớp tảo đủ màu trên đá → Salauo, một mình."
@@ -2315,6 +2595,10 @@
   "en": "<strong>Sayna Meat</strong>: Meat cut by a butcher. A delicacy for some rich folks, and nourishment for some in the desert.",
   "t": "<strong>Thịt Sayna</strong>: Thịt do người bán thịt xẻ. Một món cao lương với một số người giàu, và nguồn dinh dưỡng cho một số người ở sa mạc."
  },
+ "9a0f659102f1": {
+  "en": "The name comes from Old Norse/Scottish selkie (seal folk) and Japanese azarashi (seal).",
+  "t": "Tên lấy từ tiếng Bắc Âu cổ/Scotland selkie (tộc hải cẩu) và tiếng Nhật azarashi (hải cẩu)."
+ },
  "9a16f0c5c7d1": {
   "en": "Lyngame Shell",
   "t": "Mai Lyngame"
@@ -2322,6 +2606,10 @@
  "9a3f2812acb1": {
   "en": "Piratu Tongue",
   "t": "Lưỡi Piratu"
+ },
+ "9a5fbb631bd6": {
+  "en": "The toothed snout: saws, weapons and wall trophies; Tier III.",
+  "t": "Cái mõm có răng: làm cưa, vũ khí và chiến lợi phẩm treo tường; Bậc III."
  },
  "9bb90fb73f19": {
   "en": "<strong>Food:</strong> Mainly fish, but any other animal that passes by.",
@@ -2358,6 +2646,14 @@
  "9dfd01727122": {
   "en": "<strong>Inspired by:</strong> Worms (average).",
   "t": "<strong>Lấy cảm hứng từ:</strong> Giun (loại trung bình)."
+ },
+ "9e0b1d40a42b": {
+  "en": "Muddy, sour tuna. Like a Sanbi that's been left in the harbor too long, which is what it is.",
+  "t": "Cá ngừ mùi bùn và chua. Như một con Sanbi để quá lâu ở cảng, và nó đúng là như thế."
+ },
+ "9e0c18df2e4f": {
+  "en": "Slimy; tanned into waterproof pouches.",
+  "t": "Nhớt; thuộc thành túi nhỏ chống nước."
  },
  "9e3441475fe9": {
   "en": "<strong>Pulling a cart:</strong> strain = (cart + cargo + driver) × road factor ÷ 900 kg. The road factor is 0.05 on a good, hard road, 0.10 on a dirt road and 0.15 on soft ground, mud or sand. A full day at 10% strain means about 1,800 kg on a good road, 900 kg on a dirt road or 600 kg in sand.",
@@ -2443,6 +2739,10 @@
   "en": "An adult Hotasol is 10 to 25 cm long.",
   "t": "Hotasol trưởng thành dài 10 đến 25 cm."
  },
+ "a3c7a2f0372b": {
+  "en": "A lazy pond fish. It drifts about and gives up quickly.",
+  "t": "Một loài cá ao lười biếng. Nó trôi lờ đờ và bỏ cuộc nhanh."
+ },
  "a3d78fd02198": {
   "en": "Blind. Ties itself in knots to clean off its own slime.",
   "t": "Mù. Tự thắt mình thành nút để lau sạch chất nhờn của chính mình."
@@ -2478,6 +2778,10 @@
  "a7f2528d3d03": {
   "en": "Hundreds of millions of tiny eggs.",
   "t": "Hàng trăm triệu quả trứng tí hon."
+ },
+ "a8087521e4b6": {
+  "en": "Night Sight. Glare: it flashes the light back out of its eyes to blind whatever is close, then bolts.",
+  "t": "Nhìn đêm. Lóa mắt: hắt ánh sáng ra khỏi mắt để làm lóa thứ gì ở gần, rồi phóng đi."
  },
  "a8477ec34d48": {
   "en": "Piratu",
@@ -2555,6 +2859,10 @@
   "en": "The name comes from Portuguese galo (rooster) and German Kampffisch (fighting fish).",
   "t": "Tên lấy từ tiếng Bồ Đào Nha galo (gà trống) và tiếng Đức Kampffisch (cá chọi)."
  },
+ "acb88f55b96b": {
+  "en": "Tens of thousands of eggs per year, laid on rocky shallows in early spring.",
+  "t": "Hàng chục nghìn trứng mỗi năm, đẻ ở vùng nước nông nhiều đá vào đầu xuân."
+ },
  "ad62f3d8d856": {
   "en": "Sanbi sailors keep a live <strong>Ambiru</strong> in a barrel on deck. When it starts thrashing and sticking its little beak up out of the water, they turn back to port. Two days later, the storm hits. Fishermen who laugh at that are fishermen nobody has seen in a while. It's cute, too. Three tails!",
   "t": "Thủy thủ Sanbi nuôi một con <strong>Ambiru</strong> sống trong thùng trên boong. Khi nó bắt đầu quẫy đạp và thò cái mỏ nhỏ lên khỏi mặt nước, họ quay về cảng. Hai ngày sau, bão ập tới. Những ngư dân cười cợt chuyện đó là những ngư dân đã lâu không ai thấy mặt. Nó còn dễ thương nữa. Ba cái đuôi!"
@@ -2603,9 +2911,17 @@
   "en": "An adult Kumurso is 30 to 80 cm long.",
   "t": "Kumurso trưởng thành dài 30 đến 80 cm."
  },
+ "b094fec7b1bf": {
+  "en": "Sneaky. Remembers which camps leave food out.",
+  "t": "Lén lút. Nhớ trại nào để đồ ăn bên ngoài."
+ },
  "b0b1059b7340": {
   "en": "Tens of thousands of eggs per female per year, laid in flooded grass in early spring.",
   "t": "Hàng chục ngàn trứng mỗi con cái mỗi năm, đẻ trong cỏ ngập nước đầu mùa xuân."
+ },
+ "b1080228b575": {
+  "en": "Sabala and Tobilula, slashed with its saw.",
+  "t": "Sabala và Tobilula, bị nó chém bằng cưa."
  },
  "b138d719e821": {
   "en": "Cheap, eaten the same day: it spoils fast.",
@@ -2614,6 +2930,10 @@
  "b14a3a047e09": {
   "en": "Big flying birds that eat Gyut berries, and their meat tastes sweet. They settle high in the trees to rest and breed, and may attack humans who come too close, depending on past encounters. They're famous for flying fast and high, which makes them hard to hunt. Tamed, they make loyal companions, and since they recognize people's faces and places, they make a great courier service. Pink Wingas, which some call Tolerideme Wingas, are incredibly hard to find, since they camouflage themselves really well.",
   "t": "Những con chim lớn biết bay ăn quả Gyut, và thịt của chúng có vị ngọt. Chúng đậu trên cao trong các cây để nghỉ ngơi và sinh sản, và có thể tấn công người đến quá gần, tùy vào những lần chạm trán trước đó. Chúng nổi tiếng bay nhanh và cao, khiến chúng khó săn. Khi được thuần hóa, chúng là những người bạn đồng hành trung thành, và vì nhận ra được mặt người và địa điểm, chúng làm dịch vụ chuyển thư rất tốt. Winga hồng, mà một số người gọi là Winga Tolerideme, cực kỳ khó tìm, vì chúng ngụy trang rất giỏi."
+ },
+ "b14dbf4c9816": {
+  "en": "Trutawa fry, Hotasol, crayfish and insects at the surface.",
+  "t": "Cá con Trutawa, Hotasol, tôm càng và côn trùng trên mặt nước."
  },
  "b22b64caba9b": {
   "en": "Trutawa Roe",
@@ -2631,6 +2951,10 @@
   "en": "Shark, with a hyena's spots, bristly ridge and laugh.",
   "t": "Cá mập, với đốm, bờm lởm chởm và tiếng cười của linh cẩu."
  },
+ "b2f186a74637": {
+  "en": "Seal (an aquatic mammal), with the selkie's shed skin.",
+  "t": "Hải cẩu (một loài thú có vú sống dưới nước), với lớp da lột được của selkie."
+ },
  "b31876f752d9": {
   "en": "Distance at 10% strain (~90 kg)",
   "t": "Quãng đường ở sức căng 10% (~90 kg)"
@@ -2647,9 +2971,17 @@
   "en": "<strong>Sanbi Scales</strong>: Scales, prepared by a butcher for artisans to work on.",
   "t": "<strong>Vảy Sanbi</strong>: Vảy, do người bán thịt sơ chế cho thợ thủ công gia công."
  },
+ "b3dc62b71ff0": {
+  "en": "The swamp's fried favorite.",
+  "t": "Món chiên được ưa nhất của đầm lầy."
+ },
  "b484ccb3e4be": {
   "en": "The small panfish of the lowland rivers. At dusk it lights its belly to find a mate, and the shallows glow.",
   "t": "Loài cá chảo nhỏ của sông vùng thấp. Lúc chạng vạng nó thắp sáng bụng để tìm bạn đời, và vùng nước nông bừng sáng."
+ },
+ "b4a3ec14e15c": {
+  "en": "Trout, with an eagle's wing-like pectoral fins and hooked jaw.",
+  "t": "Cá hồi, với vây ngực như cánh đại bàng và hàm khoằm."
  },
  "b4cba6aca367": {
   "en": "The name comes from Russian medved' (bear) and Portuguese garoupa (grouper).",
@@ -2663,6 +2995,10 @@
   "en": "<strong>Food:</strong> Organic matter, dead things, etc.",
   "t": "<strong>Thức ăn:</strong> Chất hữu cơ, xác chết, v.v."
  },
+ "b5d0211d0e40": {
+  "en": "Scraps, waste and sewage from the docks, stolen bait, and the odd Sabala fry.",
+  "t": "Đồ thừa, rác và nước thải từ bến, mồi câu trộm được, và thỉnh thoảng cá con Sabala."
+ },
  "b60fe204bf03": {
   "en": "Badwater",
   "t": "Badwater"
@@ -2670,6 +3006,10 @@
  "b6440b2c0bd2": {
   "en": "Small mammals that eat insects and grain. They prefer insects, so in small numbers they're great pest control; in large numbers, they become pests themselves. Hunters and Pearl adventurers are constantly hired to keep them in check.",
   "t": "Những loài thú có vú nhỏ ăn côn trùng và ngũ cốc. Chúng thích côn trùng hơn, nên khi ít, chúng kiểm soát sâu bọ rất tốt; khi nhiều, chính chúng trở thành sâu bọ. Thợ săn và nhà mạo hiểm Pearl liên tục được thuê để kiềm chế chúng."
+ },
+ "b66e1e67d6e7": {
+  "en": "The swamp's fishermen fish for it by the shaking of the mud.",
+  "t": "Ngư dân đầm lầy câu nó bằng cách theo dõi bùn rung."
  },
  "b674ee1dc68e": {
   "en": "Small crabs, snails and the parasites on bigger fish (it cleans them).",
@@ -2707,6 +3047,10 @@
   "en": "<strong>Inspired by:</strong> Rats &amp; Shrews.",
   "t": "<strong>Lấy cảm hứng từ:</strong> Chuột &amp; Chuột chù."
  },
+ "b90e72a55437": {
+  "en": "Catfish: mild and a little sweet. Best fried.",
+  "t": "Cá trê: nhạt và hơi ngọt. Chiên là ngon nhất."
+ },
  "b952669231be": {
   "en": "Legunia",
   "t": "Legunia"
@@ -2718,6 +3062,10 @@
  "b9b9a4a1470a": {
   "en": "Super Smell (for the dead, from miles away). Iron Gut: eats Hash meat without harm.",
   "t": "Siêu khứu giác (đánh hơi xác chết từ cách xa hàng dặm). Dạ dày sắt: ăn thịt Hash mà không hại gì."
+ },
+ "b9cdfdcfebb6": {
+  "en": "Predatory fish. Quick.",
+  "t": "Cá săn mồi. Nhanh nhẹn."
  },
  "ba86c5147701": {
   "en": "<strong>Egua Hoof/Leg hair</strong>: Used in nari gels. Taken from dead Eguas, or sometimes from damaged hooves before healing is cast.",
@@ -2734,6 +3082,14 @@
  "bb0f2ffcac47": {
   "en": "An adult Piraspa is 15 to 30 cm long.",
   "t": "Piraspa trưởng thành dài 15 đến 30 cm."
+ },
+ "bb7eb7fea318": {
+  "en": "Orange pearls of roe; a Forway treat.",
+  "t": "Trứng cá như những hạt ngọc cam; món ngon của Forway."
+ },
+ "bc178c429d36": {
+  "en": "Caught mostly at night, and by day too.",
+  "t": "Chủ yếu câu được vào ban đêm, ban ngày cũng có."
  },
  "bc1fbaf827db": {
   "en": "A fisherman is paid 2 to 5 Pearls for one.",
@@ -2763,6 +3119,10 @@
   "en": "An adult Ormorea is 100 to 250 cm long.",
   "t": "Ormorea trưởng thành dài 100 đến 250 cm."
  },
+ "bdc9ad4a92e4": {
+  "en": "A heavy bottom-feeder.",
+  "t": "Một con cá đáy nặng nề."
+ },
  "bdd0e53e27c7": {
   "en": "Monikas are loner butterflies tightly associated with death and decay. Their interface is considered the best at identifying corpses, especially if the corpse is tied to a soul pooled with lots of soul energy. They also have the ability to turn desired volatile compounds of scents into a visual representation that aids in understanding its concentration and source—known as Monika sight, a nari gel concoction customized with the desired volatile compound, turned even exceptional if paired with Wozen Smell for both finding things like dead adventurers, detect poisonous things like traps, or even track down live animals or humans by using the droppings or sweat. Adventurers on the brink of death often implore to be found by these peaceful-looking butterflies—at least some do until they remember the cost of revival.",
   "t": "Monika là loài bướm sống đơn độc gắn liền với cái chết và sự phân hủy. Giao diện của chúng được coi là giỏi nhất trong việc nhận diện xác chết, đặc biệt nếu xác đó gắn với một bể linh hồn có nhiều năng lượng linh hồn. Chúng còn có khả năng biến các hợp chất mùi dễ bay hơi mong muốn thành hình ảnh trực quan giúp hiểu được nồng độ và nguồn gốc của chúng—được gọi là Monika sight, một loại gel nari pha chế tùy chỉnh theo hợp chất dễ bay hơi mong muốn, càng trở nên xuất sắc nếu kết hợp với Wozen Smell để tìm những thứ như nhà mạo hiểm đã chết, phát hiện những thứ độc hại như bẫy, hoặc thậm chí lần theo động vật hay con người còn sống nhờ phân hoặc mồ hôi. Những nhà mạo hiểm cận kề cái chết thường van xin được những chú bướm trông hiền hòa này tìm thấy—ít nhất là một số người, cho đến khi họ nhớ ra chi phí hồi sinh."
@@ -2782,6 +3142,10 @@
  "be7b971aef88": {
   "en": "Yuyta meat",
   "t": "Thịt Yuyta"
+ },
+ "bea6f1d398ee": {
+  "en": "Hair on the head and chin, like the Sanbi, but thin and patchy.",
+  "t": "Có lông trên đầu và cằm, như Sanbi, nhưng thưa và lởm chởm."
  },
  "bf1eb67d4792": {
   "en": "Nose (like the Wozen's).",
@@ -2807,6 +3171,14 @@
   "en": "The front fins (its arms).",
   "t": "Hai vây trước (cánh tay của nó)."
  },
+ "c07ba91dba05": {
+  "en": "The wing-like fins.",
+  "t": "Vây như cánh."
+ },
+ "c14246a3265c": {
+  "en": "The best fried fish of the mountain lakes.",
+  "t": "Món cá chiên ngon nhất của các hồ trên núi."
+ },
  "c14f52736e12": {
   "en": "Ormorea Skin",
   "t": "Da Ormorea"
@@ -2830,6 +3202,10 @@
  "c23faeb9b685": {
   "en": "Topiela Skin",
   "t": "Da Topiela"
+ },
+ "c2b37ed75ee1": {
+  "en": "Cheeky bait thief. Smarter than it has any right to be about hooks.",
+  "t": "Kẻ trộm mồi lì lợm. Khôn với lưỡi câu hơn mức nó đáng được."
  },
  "c2d5e9d12b16": {
   "en": "The Sanbi Kingdom is named after this fish, its main food source and economy. It's famous for taking all of a normal human's strength to reel in: even muscular fishermen catch at most 2 adults a day, if they're lucky, unless they tap into nari gels and the like. More in the novel The True Sanbi King.",
@@ -2855,9 +3231,17 @@
   "en": "<strong>Tastes like:</strong> Lamb/Goat.",
   "t": "<strong>Vị giống:</strong> Cừu/Dê."
  },
+ "c4174cc1a77e": {
+  "en": "Clams dug up with its tusks, crabs, and small fish.",
+  "t": "Nghêu đào lên bằng ngà, cua và cá nhỏ."
+ },
  "c42130ff5cc3": {
   "en": "A native of the Cruro lands, sometimes found as far south as Waterfall, or as far up as Tastyleaf.",
   "t": "Một loài bản địa của vùng đất Cruro, đôi khi được tìm thấy xa về phía nam đến tận Waterfall, hoặc xa về phía bắc đến tận Tastyleaf."
+ },
+ "c4436b401e5c": {
+  "en": "Thousands of eggs per year; the male guards the nest.",
+  "t": "Hàng nghìn trứng mỗi năm; con đực canh tổ."
  },
  "c4bbfa074f02": {
   "en": "If you hear a woman singing over Sweetlake at dusk, it isn't a woman. It's the <strong>Rusiara</strong>, humming through its swim bladder to call in birds, Wingas, and the occasional drunk who thinks he's about to get lucky. Its veil fins are gorgeous. Its mouth is enormous. Keep walking, buddy.",
@@ -2883,6 +3267,10 @@
   "en": "<strong>Inspired by:</strong> Frog.",
   "t": "<strong>Lấy cảm hứng từ:</strong> Ếch."
  },
+ "c55557a48036": {
+  "en": "Cold Ward: stays warm in freezing water (Elemental Ice resistance).",
+  "t": "Chống rét: vẫn ấm trong nước buốt giá (kháng băng nguyên tố)."
+ },
  "c571c8aaec73": {
   "en": "<strong>Tastes like:</strong> Beef with a slight note of mutton.",
   "t": "<strong>Vị giống:</strong> Thịt bò thoang thoảng vị thịt cừu."
@@ -2894,6 +3282,10 @@
  "c5fc286d6a04": {
   "en": "A fisherman is paid 4 to 25 Pearls for one.",
   "t": "Ngư dân được trả 4 đến 25 Pearl cho mỗi con."
+ },
+ "c62f6d9f4219": {
+  "en": "Snails, worms, dead things, small fish, and anything that sinks.",
+  "t": "Ốc, giun, xác chết, cá nhỏ, và bất cứ thứ gì chìm xuống."
  },
  "c643a9a65315": {
   "en": "<strong>Bagarisa Meat</strong>: Meat cut by a butcher.",
@@ -2935,6 +3327,14 @@
   "en": "Inspired by: The Boto of Brazilian folklore, the river dolphin who comes ashore at parties as a handsome stranger.",
   "t": "Lấy cảm hứng từ: Boto trong văn hóa dân gian Brazil, con cá heo sông lên bờ dự tiệc trong dáng một chàng lạ mặt đẹp trai."
  },
+ "c88af42c69ff": {
+  "en": "Shed or taken: Forway's winter coats; Tier IV, high-quality fur.",
+  "t": "Da lột ra hay da lấy được: áo khoác mùa đông của Forway; Bậc IV, lông thú hảo hạng."
+ },
+ "c8c57d19d87e": {
+  "en": "The name comes from German Zander (pike-perch / walleye) and Japanese fukurō (owl).",
+  "t": "Tên lấy từ tiếng Đức Zander (cá vược pike-perch / walleye) và tiếng Nhật fukurō (cú)."
+ },
  "c8cdebaf733c": {
   "en": "<strong>Intelligence:</strong> Frog.",
   "t": "<strong>Trí thông minh:</strong> Ếch."
@@ -2950,6 +3350,10 @@
  "c96606e6ab4e": {
   "en": "Insects, larvae and small snails.",
   "t": "Côn trùng, ấu trùng và ốc nhỏ."
+ },
+ "c99dca74105b": {
+  "en": "Its eyes shine back in lantern light.",
+  "t": "Mắt nó ánh lên dưới ánh đèn lồng."
  },
  "c9b04316ba1a": {
   "en": "Public text: fauna.md",
@@ -3003,6 +3407,10 @@
   "en": "Armor plates for shields and boots; Tier III.",
   "t": "Tấm giáp cho khiên và ủng; Bậc III."
  },
+ "cd2254bf81c1": {
+  "en": "Inspired by: Eagles in Norse myth (the eagle at the top of Yggdrasil); trout leaping waterfalls.",
+  "t": "Lấy cảm hứng từ: đại bàng trong thần thoại Bắc Âu (con đại bàng trên đỉnh Yggdrasil); cá hồi nhảy qua thác."
+ },
  "cd5c8dbd9c7e": {
   "en": "A pig- and deer-like mammal whose meat isn't too gamy: a bit earthy, with hints of mushroom. Famous for shrugging off arrows, since an instant kill means shooting both of its hearts: one in the chest, and another in the gut, which has its own pathways that can also power the hind legs. Its musk smells like shrimp brine.",
   "t": "Một loài thú có vú giống lợn và hươu mà thịt không quá hăng mùi thú hoang: hơi có mùi đất, thoang thoảng vị nấm. Nổi tiếng là trúng tên vẫn trơ ra, vì muốn giết ngay phải bắn trúng cả hai quả tim của nó: một ở ngực, và một ở bụng, quả tim có hệ mạch riêng cũng có thể cấp sức cho hai chân sau. Mùi xạ của nó giống nước muối ngâm tôm."
@@ -3018,6 +3426,10 @@
  "cdd36d3fbf12": {
   "en": "<strong>Open sea</strong> (Newland Crossing, Aldemeri Reach, Eastreach and Stormwater)\n<ul>\n<li>Plankton → Tobilula and Ambiru → Magatum and Serrame.</li>\n<li>Gufajira eats whole schools; Bozumola eats jellyfish; Lyngame grazes and shelters fish.</li>\n</ul>\n",
   "t": "<strong>Biển khơi</strong> (Newland Crossing, Aldemeri Reach, Eastreach và Stormwater)\n<ul>\n<li>Sinh vật phù du → Tobilula và Ambiru → Magatum và Serrame.</li>\n<li>Gufajira ăn cả đàn; Bozumola ăn sứa; Lyngame gặm cỏ và che chở cho cá.</li>\n</ul>"
+ },
+ "ce4645dea8fc": {
+  "en": "Scavenger: stolen catch, bait, carrion, insects, crabs.",
+  "t": "Ăn xác: cá trộm được, mồi câu, xác thối, côn trùng, cua."
  },
  "ceb3008882ba": {
   "en": "<strong>Ptaina Fish Roe</strong>: A treat for some.",
@@ -3087,6 +3499,14 @@
   "en": "A fisherman is paid 1 Pearl for one dead, 5 to 30 for a good fighter alive.",
   "t": "Ngư dân được trả 1 Pearl cho một con chết, 5 đến 30 cho một chiến binh giỏi còn sống."
  },
+ "d2ba06e7ff0f": {
+  "en": "Pink, prized in Tolerideme with Domar Carbey.",
+  "t": "Màu hồng, được chuộng ở Tolerideme khi ăn cùng Domar Carbey."
+ },
+ "d3afaf6a9d9a": {
+  "en": "The pelt.",
+  "t": "Bộ da lông."
+ },
  "d3bcf0b1ac65": {
   "en": "An adult Medgarupa is 100 to 250 cm long.",
   "t": "Medgarupa trưởng thành dài 100 đến 250 cm."
@@ -3102,6 +3522,10 @@
  "d4d4721c833c": {
   "en": "<strong>Inspired by:</strong> Black Drum Fish.",
   "t": "<strong>Lấy cảm hứng từ:</strong> Cá đù đen."
+ },
+ "d515d1cd2a6c": {
+  "en": "Tremor: feels anything moving through the mud, and shakes the bottom to flush prey out of it.",
+  "t": "Rung chuyển: cảm nhận mọi thứ di chuyển trong bùn, và lắc đáy để lùa con mồi ra."
  },
  "d54541b61ec3": {
   "en": "Rare; bad luck to eat.",
@@ -3227,6 +3651,10 @@
   "en": "An adult Samiena is 150 to 350 cm long.",
   "t": "Samiena trưởng thành dài 150 đến 350 cm."
  },
+ "dbcc21d92a65": {
+  "en": "The saw.",
+  "t": "Cái cưa."
+ },
  "dc93e9630185": {
   "en": "Rusiara Oil",
   "t": "Dầu Rusiara"
@@ -3347,6 +3775,10 @@
   "en": "Tusks (like the Bagarisa's).",
   "t": "Nanh (như của Bagarisa)."
  },
+ "e5273505a0ad": {
+  "en": "Inspired by: The utopiec/topielec of Slavic folklore (a drowned man who drags people under), the root of the Witcher 3's drowners; the mudskippers of Malaysian mangroves (Deovandski has fished in Langkawi).",
+  "t": "Lấy cảm hứng từ: utopiec/topielec trong văn hóa dân gian Slav (người chết đuối kéo người khác xuống nước), gốc của drowner trong The Witcher 3; cá thòi lòi ở rừng ngập mặn Malaysia (Deovandski từng câu cá ở Langkawi)."
+ },
  "e544d6844904": {
   "en": "The Deep: mid-Midwater, Otherside Strait, Newland Crossing.",
   "t": "The Deep: giữa Midwater, Otherside Strait, Newland Crossing."
@@ -3399,6 +3831,10 @@
   "en": "Inspired by: The Hafgufa of the Norse King's Mirror: a sea monster so big it was mistaken for islands, which belches food to draw fish into its open mouth. Modern science reads it as a trap-feeding whale. God of War Ragnarök has one too.",
   "t": "Lấy cảm hứng từ: Hafgufa trong Gương Nhà Vua của Bắc Âu, một quái vật biển to đến mức bị nhầm là đảo, ợ thức ăn ra để dụ cá vào cái miệng há sẵn. Khoa học hiện đại hiểu nó là một loài cá voi ăn bằng bẫy. God of War Ragnarök cũng có một con."
  },
+ "e75e3d4f8f65": {
+  "en": "Shed Skin: slips out of its skin when grabbed, leaving it behind as a decoy (like the Sanbi's lips).",
+  "t": "Lột da: tuột khỏi lớp da khi bị tóm, để lại nó làm mồi nhử (như đôi môi của Sanbi)."
+ },
  "e76195943c36": {
   "en": "A Buhraies subjugation experiment: the Buhraies took a few chakis (chickens) and transformed them into fanchakis. As usual, both escaped containment, but the chakis went extinct, eaten up by the fauna and the Lishies. Fanchakis breed fast (like rats), so they survived and spread like wildfire, even with the Lishies hunting them by the thousands.",
   "t": "Một thí nghiệm khuất phục của người Buhraies: người Buhraies lấy vài con chaki (gà) và biến chúng thành fanchaki. Như thường lệ, cả hai đều thoát khỏi nơi giam giữ, nhưng chaki tuyệt chủng, bị động vật và Lishy ăn sạch. Fanchaki sinh sản nhanh (như chuột), nên chúng sống sót và lan nhanh như cháy rừng, kể cả khi Lishy săn chúng hàng nghìn con."
@@ -3414,6 +3850,14 @@
  "e80edef60f16": {
   "en": "Lansha is a Cruro favorite! So much so, you often can trade anything you want from them with a simple succulent chunk of grilled Lansha—or if the cruro is pretty savage, it will just snatch it from you, and your hand too! The meat's flavor is akin to goat or lamb. It takes getting used to, but once you do, it goes well with anything. Catching one and cooking it can be tricky if you don’t know what you’re doing. Their main defense is coating their bodies with a sour secretion that makes biting them impossible to stomach. Hunting them down requires skill to one-shot their brain, and even more skill to skin them and their sour glands.",
   "t": "Lansha là món khoái khẩu của Cruro! Khoái đến mức bạn thường có thể đổi bất cứ thứ gì bạn muốn từ họ chỉ bằng một miếng Lansha nướng mọng nước—hoặc nếu cruro khá man rợ, nó sẽ giật luôn từ tay bạn, và cả bàn tay bạn nữa! Vị thịt giống thịt dê hoặc cừu. Cần thời gian để quen, nhưng một khi quen rồi, nó hợp với mọi thứ. Bắt một con và nấu nó có thể khó nếu bạn không biết mình đang làm gì. Cách tự vệ chính của chúng là phủ lên người một chất tiết chua khiến không ai nuốt nổi khi cắn chúng. Săn chúng đòi hỏi kỹ năng một phát trúng não, và còn nhiều kỹ năng hơn để lột da và tuyến chua của chúng."
+ },
+ "e81a9d290a3c": {
+  "en": "Races ships.",
+  "t": "Đua với tàu."
+ },
+ "e83d3407d1be": {
+  "en": "Breathes air; walks on land for an hour or two.",
+  "t": "Thở bằng không khí; đi trên cạn được một hai tiếng."
  },
  "e8614463f660": {
   "en": "Clever scavenger; follows ships for scraps.",
@@ -3547,6 +3991,10 @@
   "en": "Clever, about a Bagarisa's level. Curious about people.",
   "t": "Thông minh, khoảng mức của Bagarisa. Tò mò về con người."
  },
+ "ef4aa716fbdb": {
+  "en": "A big-eyed seal of the cold islets. When grabbed, it sheds its skin and slips away, and grows a new one over the next season.",
+  "t": "Một con hải cẩu mắt to ở những đảo nhỏ lạnh giá. Khi bị tóm, nó lột bỏ lớp da rồi tuột đi, và mọc da mới trong mùa kế tiếp."
+ },
  "ef97b49d1a9a": {
   "en": "<strong>Inspired by:</strong> Butterfly.",
   "t": "<strong>Lấy cảm hứng từ:</strong> Bướm."
@@ -3554,6 +4002,10 @@
  "efb494ff2203": {
   "en": "Dugong (an aquatic mammal), with a wild boar's tusks and snout.",
   "t": "Bò biển (một loài thú sống dưới nước), với nanh và mõm của lợn rừng."
+ },
+ "efbef4eda5f3": {
+  "en": "Patient bottom-feeder.",
+  "t": "Cá đáy kiên nhẫn."
  },
  "efeba4d06d1f": {
   "en": "The <strong>Dugoshi</strong> is basically the sea's Bagarisa: a chubby, tusked sea-pig that roots up seagrass beds in Ganyrami Bay. It's gentle, it's slow, and it tastes amazing, which is a terrible combination if you're a Dugoshi. Ganyrami's fishermen guard their seagrass meadows like farmers guard their pigs. Ganyrami's thieves steal them like it, too.",
@@ -3583,6 +4035,10 @@
   "en": "<strong>Interface:</strong> Hair on legs.",
   "t": "<strong>Giao diện:</strong> Lông ở chân."
  },
+ "f0a73100429c": {
+  "en": "Lakes and rivers. Thick around the Deltacross crossing.",
+  "t": "Hồ và sông. Dày đặc quanh bến vượt Deltacross."
+ },
  "f0dc41e61097": {
   "en": "Unused parts of fish or fish not fit for human consumption are turned into fish meal.",
   "t": "Phần cá không dùng tới hoặc cá không hợp cho người ăn được làm thành bột cá."
@@ -3603,13 +4059,29 @@
   "en": "Lyngame",
   "t": "Lyngame"
  },
+ "f193741a51dd": {
+  "en": "Inspired by: The selkies of Norse-Scottish folklore: seals that shed their skin to walk on land. The Sanbi's own lip-and-tail decoy is a cousin of this trick.",
+  "t": "Lấy cảm hứng từ: selkie trong văn hóa dân gian Bắc Âu - Scotland: những con hải cẩu cởi da để đi trên đất liền. Mồi nhử bằng môi và đuôi của chính Sanbi là họ hàng của mánh này."
+ },
+ "f21f6e2a5cc1": {
+  "en": "Seijau young, Sabala-like fish and squid.",
+  "t": "Seijau non, cá giống Sabala và mực."
+ },
  "f31a6e290b27": {
   "en": "Carcasses, Hash ones included; sick and slow fish.",
   "t": "Xác chết, kể cả xác Hash; cá ốm và cá chậm."
  },
+ "f40537044294": {
+  "en": "The colorful ones, for buttons and trinkets.",
+  "t": "Những con sặc sỡ, để làm cúc áo và đồ trang sức nhỏ."
+ },
  "f44a0eda178d": {
   "en": "Flash School: the whole school flickers its stripes at once, so a predator loses which fish it was chasing.",
   "t": "Đàn chớp lóe: cả đàn cùng nhấp nháy sọc một lúc, khiến kẻ săn mồi mất dấu con cá nó đang đuổi."
+ },
+ "f45f3935d4d0": {
+  "en": "A sawfish with huge wing-fins. It loves to race ships, gliding beside them, until it tires and sinks back. Fishermen wait for it to tire.",
+  "t": "Một con cá đao có vây cánh khổng lồ. Nó thích đua với tàu, lướt song song bên cạnh cho đến khi mệt rồi chìm xuống. Ngư dân chờ nó mệt."
  },
  "f46e4c42c737": {
   "en": "Shrimp, larvae and other fish's eggs.",
@@ -3675,6 +4147,10 @@
   "en": "An adult Salauo is 15 to 40 cm long.",
   "t": "Salauo trưởng thành dài 15 đến 40 cm."
  },
+ "f7b273b531cc": {
+  "en": "Bites best in the cold.",
+  "t": "Cắn câu tốt nhất khi trời lạnh."
+ },
  "f8bfebcf4201": {
   "en": "<strong>Habitat:</strong> Throughout the four kingdoms; wild ones live on the plains around Forway City.",
   "t": "<strong>Môi trường sống:</strong> Khắp bốn vương quốc; những con hoang sống trên các đồng bằng quanh thành phố Forway."
@@ -3702,6 +4178,10 @@
  "fafa015fc122": {
   "en": "Simple fish.",
   "t": "Cá đơn giản."
+ },
+ "fb1408875cbf": {
+  "en": "Inspired by: The walrus of Norse seas (the Vikings traded walrus ivory); the cod of the North Atlantic that fed the Viking world.",
+  "t": "Lấy cảm hứng từ: hải mã ở các vùng biển Bắc Âu (người Viking buôn ngà hải mã); cá tuyết Bắc Đại Tây Dương đã nuôi sống thế giới Viking."
  },
  "fb4053bcebed": {
   "en": "Dried, it still hums when blown into; sold as a musical whistle.",
