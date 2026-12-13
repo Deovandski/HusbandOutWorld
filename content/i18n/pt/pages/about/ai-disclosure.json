@@ -59,6 +59,10 @@
   "en": "IBM Research, <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a>",
   "t": "IBM Research, <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a>"
  },
+ "3b5d2415dcbb": {
+  "en": "Written by the AI at his direct instruction. Each Vol 4 entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The Sinoi the Fisherman entries do the same with what the game says and his decision or answer. The World Map entries pair each question the AI asked (mostly as options to pick from) with his answer word for word. The Vol 4 Draft 3 entries do the same with the questions the AI asked while fixing that draft's checklist. The Places to Sleep entries (issue #176) are different in one way: <strong>the AI proposed each place's name</strong>, inferred from what his World Lore already says, and he approved them and asked for the credit to be his (\"since you just did inference on names on all the stuff I wrote\"); each backstory is his answer to one question, and the World Lore lines are those answers with the grammar polished. Where they sit on the map was placed by the AI and is his to confirm. <strong>The 30 new fish and the five game fish's full entries (P13, issue #233)</strong>: the ideas originate from Deovandski, from him, his life, the Vraki world, and different world lores mixed in the blender. Claude helped with the naming and the interfaces, based on the rules of the world and the rest of the sandbox Deovandski created, and with the economy balancing and revising, and proposed the food chains to help solidify and further ground the world of Vraki. He approved every entry as written, with nothing to correct. The prototype renders the AI drew for his review are not in this repo. <strong>Crafted from Junk (P14, issue #237)</strong>: the crafting and its rules are Deovandski's; Claude proposed the recipes from the lore's own Usage lines, the Rakuja Gel, the wording and the prices, and he approved them as written. <strong>Cleaning the catch, forage, more crafted items and junk, and the Nari Gel shops (P15, issue #248)</strong>: the same split; he approved the proposal (\"I agree with all of it.\"). The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
+  "t": "Escrito pela IA por instrução direta dele. Cada entrada do Vol 4 junta uma ou duas linhas do rascunho com os comentários dele (palavra por palavra) e a resposta, anota o que o lore do mundo já diz, propõe acréscimos e registra a aprovação dele. As entradas de Sinoi the Fisherman fazem o mesmo com o que o jogo diz e a decisão ou resposta dele. As entradas do Mapa do mundo juntam cada pergunta que a IA fez (quase sempre como opções para escolher) com a resposta dele palavra por palavra. As entradas do terceiro rascunho do Vol 4 fazem o mesmo com as perguntas que a IA fez ao corrigir a checklist daquele rascunho. As entradas de Lugares para dormir (issue #176) são diferentes em um ponto: <strong>a IA propôs o nome de cada lugar</strong>, deduzido do que o lore do mundo dele já diz, e ele aprovou e pediu que o crédito fosse dele (\"já que você só fez inferência de nomes em tudo que eu escrevi\"); cada história de fundo é a resposta dele a uma pergunta, e as linhas do lore do mundo são essas respostas com a gramática polida. A posição no mapa foi definida pela IA e cabe a ele confirmar. <strong>Os 30 peixes novos e as entradas completas dos cinco peixes do jogo (P13, issue #233)</strong>: as ideias vêm de Deovandski, dele, da vida dele, do mundo de Vraki e de lores de mundos diferentes batidos no liquidificador. Claude ajudou com os nomes e as interfaces, com base nas regras do mundo e no resto do sandbox que Deovandski criou, e com o balanceamento e a revisão da economia, e propôs as cadeias alimentares para ajudar a solidificar e ancorar ainda mais o mundo de Vraki. Ele aprovou cada entrada como estava escrita, sem nada a corrigir. Os renders de protótipo que a IA desenhou para a revisão dele não estão neste repositório. <strong>Feitos de Sucata (P14, issue #237)</strong>: a fabricação e suas regras são de Deovandski; Claude propôs as receitas a partir das próprias linhas de Uso do lore, o Gel de Rakuja, a redação e os preços, e ele aprovou como estava escrito. <strong>Limpar a pesca, coleta, mais itens fabricados e sucata, e as lojas de géis nari (P15, issue #248)</strong>: a mesma divisão; ele aprovou a proposta (\"Concordo com tudo.\"). As linhas do lore do mundo adicionadas desse jeito estão listadas na seção \"Applied\" de cada entrada, não aqui."
+ },
  "3f1e6d00f7b5": {
   "en": "AI Disclosure · #HusbandOutWorld",
   "t": "Uso de IA · #HusbandOutWorld"
@@ -83,17 +87,33 @@
   "en": "content/alt-text.json",
   "t": "content/alt-text.json"
  },
+ "43de76ff3543": {
+  "en": "<strong>Coded by the AI; nothing on it is written by the AI except the interface words.</strong> At every build it collects the dates already written in his files: the Story Chronology's subs, the characters' birthdays, every other date in the World Lore, dates said inside the novels, and lines that name a year. Each one is shown as his own line (or the sentence around it), with a link to where it is written. The months, weekdays and Earth dates come from his calendar workbook; the weekday of a date is counted, not written. A date with no year in the notes is shown in the story's year and says so.",
+  "t": "<strong>Programado pela IA; nada nele é escrito pela IA além das palavras da interface.</strong> A cada build ele reúne as datas já escritas nos arquivos dele: os subs da Cronologia da História, os aniversários dos personagens, toda outra data do lore do mundo, as datas ditas dentro dos romances e as linhas que citam um ano. Cada uma aparece como a própria linha dele (ou a frase em volta), com um link para onde está escrita. Os meses, os dias da semana e as datas terrestres vêm da planilha de calendário dele; o dia da semana de uma data é contado, não escrito. Uma data sem ano nas notas aparece no ano da história e avisa isso."
+ },
  "480d6113fe94": {
   "en": "<strong>Written by the AI:</strong> the app manifest, the icon generator (resizes and crops copies; the originals are only read), the service worker that keeps opened pages readable offline, and its offline notice.",
   "t": "<strong>Escrito pela IA:</strong> o manifesto do app, o gerador de ícones (redimensiona e recorta cópias; os originais só são lidos), o service worker que mantém as páginas abertas legíveis offline, e o aviso de offline dele."
+ },
+ "484bf26aaab7": {
+  "en": "<a href=\"content/world-map.json\">content/world-map.json</a> and the <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">Interactive World Map</a> page",
+  "t": "<a href=\"content/world-map.json\">content/world-map.json</a> e a página do <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">Mapa do mundo interativo</a>"
  },
  "4d3adbe367b3": {
   "en": "Written by the AI.",
   "t": "Escrito pela IA."
  },
+ "4d98198347e2": {
+  "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Which World Lore entry each point links to is looked up by name at build time. The page, the layer map component and <code>tools/world_map.py</code> are AI-written; the copy of the map published for other sites (<code>/data/world-map.html</code>, #196) is the same markup, written by the same build. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
+  "t": "<strong>Lido pela IA, não escrito por ela.</strong> Nomes, posições e números foram copiados das camadas do arquivo dele exatamente como ele escreveu (com os erros de digitação, listados em <code>questions</code>). Os círculos das estradas foram encontrados na imagem dele pelas cores e casados com a tabela de rotas por um script. O script deixou passar três círculos (dois embaixo de faróis, um cortado pela borda do mapa), encontrados em 2026-12-09 (issue #192); com eles, 33 das 35 estradas batem com o número da tabela como uma corrente limpa de círculos. As outras duas ele decidiu a partir de imagens numeradas: de Sanbi a Tastyleaf são 26, e de Sundeath a Sweetlake são 7 porque a cidade em si não conta (o 7 é a leitura da IA da resposta dele, cabe a ele confirmar). Duas versões anteriores desta linha estavam erradas: uma dizia que as 35 batiam (o script tinha entortado seis correntes para chegar ao número da tabela), e outra dava 25 de Sanbi a Tastyleaf, 12 de Sanbi a Endlessfog e 18 de Sanbi a Triangle, que ele tinha decidido a partir de imagens em que faltava um círculo escondido em cada uma. As regiões econômicas são os contornos desenhados à mão por ele, transformados em formas. A qual entrada do lore cada ponto leva é buscado pelo nome na hora da build. A página, o componente do mapa em camadas e <code>tools/world_map.py</code> foram escritos pela IA; a cópia do mapa publicada para outros sites (<code>/data/world-map.html</code>, #196) é o mesmo markup, escrito pela mesma build. Como foi lido: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>."
+ },
  "4de224197151": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/blob/main/AI-DISCLOSURE.md\" rel=\"noopener\">Vraki West March Campaign's</a> disclosure.",
   "t": "A declaração de uso de IA da <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/blob/main/AI-DISCLOSURE.md\" rel=\"noopener\">Vraki West March Campaign</a>."
+ },
+ "4ffdfa326f32": {
+  "en": "The world map (human, by the series' artists), the World Lore, and Deovandski's direction (issue #171).",
+  "t": "O mapa do mundo (humano, das artistas da série), o lore do mundo e a orientação de Deovandski (issue #171)."
  },
  "51377d5bbc17": {
   "en": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"site\">site/</a> (CSS and JavaScript)",
@@ -111,13 +131,25 @@
   "en": "Novel pages",
   "t": "Páginas do romance"
  },
+ "5a3e1cece8b2": {
+  "en": "<a href=\"content/water-regions.json\">content/water-regions.json</a>, the Water regions layer of the World Map",
+  "t": "<a href=\"content/water-regions.json\">content/water-regions.json</a>, a camada de regiões de água do Mapa do mundo"
+ },
  "5ee612f77602": {
   "en": "Matched each blog section to its entry in the docs by name. Where an entry had no blog text, used the \"Website Description\" the author wrote inside the doc. Entries with neither stay in Behind The Scenes only.",
   "t": "Associou cada seção do blog à sua entrada nos documentos pelo nome. Quando uma entrada não tinha texto no blog, usou a “Website Description” que o autor escreveu dentro do documento. Entradas sem nenhum dos dois ficam só nos Bastidores."
  },
+ "5f94bba31f49": {
+  "en": "The <a href=\"https://www.husbandoutworld.com/lore/calendar/\" rel=\"noopener\">Vraki Calendar</a> (<a href=\"tools/vraki_calendar.py\">tools/vraki_calendar.py</a>)",
+  "t": "O <a href=\"https://www.husbandoutworld.com/lore/calendar/\" rel=\"noopener\">Calendário Vraki</a> (<a href=\"tools/vraki_calendar.py\">tools/vraki_calendar.py</a>)"
+ },
  "623045efd08b": {
   "en": "The old blog, from the Blogger export (human).",
   "t": "O blog antigo, da exportação do Blogger (humano)."
+ },
+ "626984cf8c33": {
+  "en": "Deovandski's workbook: when and where every sub of Vol 1 to 4 happens (human).",
+  "t": "A planilha de Deovandski: quando e onde acontece cada sub dos Vol 1 a 4 (humano)."
  },
  "63938d803ab3": {
   "en": "content/site.json",
@@ -135,13 +167,29 @@
   "en": "The AI read these for ideas. No text was copied from them.",
   "t": "A IA leu estas fontes em busca de ideias. Nenhum texto foi copiado delas."
  },
+ "6d66cbc157a7": {
+  "en": "<a href=\"Legacy/Behind%20The%20Scenes/Light%20Novel/Story%20Chronology.xlsx\">Story Chronology.xlsx</a> and the Story Chronology grid on each volume's page",
+  "t": "<a href=\"Legacy/Behind%20The%20Scenes/Light%20Novel/Story%20Chronology.xlsx\">Story Chronology.xlsx</a> e a grade da Cronologia da História na página de cada volume"
+ },
  "6e4375b0b100": {
   "en": "© Deovandski Skibinski Junior. Licensed under CC‑BY‑NC‑SA‑4.0.",
   "t": "© Deovandski Skibinski Junior. Licenciado sob CC‑BY‑NC‑SA‑4.0."
  },
+ "6e603c820a22": {
+  "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
+  "t": "Converti cada uma das 33 páginas no ar de HTML para Markdown, palavra por palavra, com <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. As imagens do blog apontam para o arquivo correspondente nos Bastidores quando as imagens eram as mesmas. A exceção: o posfácio do Vol 4 em <code>afterwords.md</code> é o texto final do próximo Vol 4, colado exatamente como Deovandski entregou."
+ },
  "70e52c0d9602": {
   "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, and his approval notes.",
   "t": "Os comentários de revisão de Deovandski sobre os rascunhos do Vol 4 do ghostwriter, e as notas de aprovação dele."
+ },
+ "761a90e6003f": {
+  "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",
+  "t": "O arquivo de acompanhamento do GIMP de Deovandski (World Map Metadata.xcf: vilas, pontos de interesse, pontos marcantes das cidades, populações, altitudes, distâncias das estradas, regiões econômicas, a grade), o mapa dele com os círculos das estradas, a tabela de rotas de Vraki West March e a orientação dele (issues #171 e #176)."
+ },
+ "781a68d0716e": {
+  "en": "Every issue, pull request or suggested code from anyone other than Deovandski is flagged (the <code>needs-deo-interview</code> label) for him to talk with you first. Nobody, human or agent, runs its code until he has reviewed and approved it.",
+  "t": "Toda issue, pull request ou código sugerido por qualquer pessoa que não seja Deovandski é sinalizado (com o rótulo <code>needs-deo-interview</code>) para que ele converse com você primeiro. Ninguém, humano ou agente, roda esse código até que ele tenha revisado e aprovado."
  },
  "799d8f14e5b5": {
   "en": "Where it comes from",
@@ -199,9 +247,17 @@
   "en": "Written by the AI, for accessibility (see above).",
   "t": "Escrito pela IA, para acessibilidade (veja acima)."
  },
+ "962998685a9c": {
+  "en": "Deovandski's idea (#202), his Time Keeper illustration, and his workbook <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (human).",
+  "t": "A ideia de Deovandski (#202), a ilustração dele do Time Keeper e a planilha dele <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (humano)."
+ },
  "98412b1e23d5": {
   "en": "Written by the AI: the page map that says which blog page and which original doc make up each website page.",
   "t": "Escrito pela IA: o mapa de páginas que diz qual página do blog e qual documento original compõem cada página do site."
+ },
+ "99ff35e3221f": {
+  "en": "<strong>The Vol 4 sheet was edited by the AI at his direction</strong> (December 2026): while fixing the Vol 4 Draft 3 checklist, he ruled on the dates and the AI typed them in, added the missing row for Chapter V sub 7, and filled in times and places from the draft. He then had the AI replace the older copy in Legacy with this one (\"it is now the correct version\"). Vol 1 to 3 are as he wrote them. The website reads the workbook at every build (<a href=\"tools/chronology.py\">tools/chronology.py</a>) and shows it as a grid with a tab per volume and a chapter tree (#202), in place of the blog's screenshots of the same tables. Nothing in the grid is written by the AI except the interface words (\"Expand all\", \"28 subs\").",
+  "t": "<strong>A aba do Vol 4 foi editada pela IA por orientação dele</strong> (dezembro de 2026): ao corrigir a checklist do terceiro rascunho do Vol 4, ele decidiu as datas e a IA as digitou, acrescentou a linha que faltava do Capítulo V, sub 7, e preencheu horários e lugares a partir do rascunho. Depois ele pediu que a IA substituísse a cópia mais antiga em Legacy por esta (\"agora é a versão correta\"). Os Vol 1 a 3 estão como ele escreveu. O site lê a planilha a cada build (<a href=\"tools/chronology.py\">tools/chronology.py</a>) e mostra como uma grade com uma aba por volume e uma árvore de capítulos (#202), no lugar das capturas de tela do blog dessas mesmas tabelas. Nada na grade é escrito pela IA, a não ser as palavras da interface (\"Expandir tudo\", \"28 subs\")."
  },
  "9b209c48afe9": {
   "en": "Legacy/Public",
@@ -226,6 +282,10 @@
  "a23a38130f69": {
   "en": "content/i18n",
   "t": "content/i18n"
+ },
+ "a3d5c50e1eed": {
+  "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
+  "t": "<strong>Rascunhado pela IA, com as mudanças dele.</strong> Os contornos são dados que a página desenha sobre o mapa do mundo sem alterações, não uma imagem nova: lagos e rios foram traçados seguindo a água do mapa pela cor, as divisas do mar são linhas retas no meio do caminho entre as regiões, e os Lagos de Hifuna são uma zona que ele descreveu. O Mar de Tolerideme, a Baía de Freeish, as Lagoas de Midridge e os Lagos de Hifuna são nomes dele; os outros nomes que o lore ainda não tinha, as divisas e as faixas Hash foram propostas da IA, que ele aprovou em 2026-12-06 com mudanças (Aldemeri Reach, quatro faixas mudadas). As respostas dele estão em <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>."
  },
  "a4c92bca57be": {
   "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
@@ -259,6 +319,10 @@
   "en": "Legacy/README.md",
   "t": "Legacy/README.md"
  },
+ "b3d173948d19": {
+  "en": "Deovandski's idea and rulings (#204), his workbooks, his World Lore docs and the novels (human).",
+  "t": "A ideia e as decisões de Deovandski (#204), as planilhas dele, os documentos do lore do mundo dele e os romances (humano)."
+ },
  "b7adb938bc6e": {
   "en": "AI-readable files (<code>llms.txt</code>, <code>llms-full.txt</code>, <code>llms-full-bts.txt</code>, a Markdown copy of every page, and <code>data/*.json</code>)",
   "t": "Arquivos legíveis por IA (<code>llms.txt</code>, <code>llms-full.txt</code>, <code>llms-full-bts.txt</code>, uma cópia em Markdown de cada página e <code>data/*.json</code>)"
@@ -266,6 +330,10 @@
  "b94e00dc84fc": {
   "en": "Legacy/Behind The Scenes/World Lore Q&amp;A",
   "t": "Legacy/Behind The Scenes/World Lore Q&amp;A"
+ },
+ "beebd7043e2f": {
+  "en": "The Time Keeper in the corner of every page (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)",
+  "t": "O Time Keeper no canto de cada página (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
  },
  "c39f6c800ffc": {
   "en": "content/summaries.json",
@@ -291,6 +359,14 @@
   "en": "This repo's original files (human).",
   "t": "Os arquivos originais deste repositório (humanos)."
  },
+ "d63d5ddb5d2e": {
+  "en": "Moved them into this folder without editing them. The one exception: at Deovandski's request, the Vraki typeface license (<code>Logo and Font/LICENSE.md</code>) now names LinkedIn and email as the way to ask for commercial approval. Also at his request (\"Bypass due to content mod\", issue #79), two explicit pictures embedded in the story notes (Arc #2 and Arc #3, <code>[image4]</code> in each) were replaced with copies blurred by 50%. Also the World Lore additions Deovandski approved in <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (in the repo, each added line points back to its entry; the website leaves those pointers out). In December 2026, at his direction (issue #208), the AI corrected two slips he confirmed: in <code>Spreadsheets/World Calendar &amp; UOM.xlsx</code>, the Earth dates of the Asa table's Freeday and Tollday columns (five typed dates, three of them in 2020, a leap year, and one a day behind; the dates under them follow), and in <code>World Lore/World Timeline.md</code>, \"~855 B.C.\" to \"~855 B.G.\" and \"570 A. D.\" to \"570 A.G.\". In <code>Light Novel/Story Chronology.xlsx</code> it corrected two typos he confirmed: \"EItagiba\" to \"Eiri, Itagiba\" (Vol 1) and \"Moonilow\" to \"Monnilow\" (Vol 2, three cells).",
+  "t": "Movidos para esta pasta sem edição. A única exceção: a pedido de Deovandski, a licença da fonte Vraki (<code>Logo and Font/LICENSE.md</code>) agora indica o LinkedIn e o e-mail como forma de pedir aprovação comercial. Também a pedido dele (\"Contornar por moderação de conteúdo\", issue #79), duas imagens explícitas embutidas nas notas da história (Arc #2 e Arc #3, <code>[image4]</code> em cada uma) foram substituídas por cópias desfocadas em 50%. Também as adições ao lore do mundo que Deovandski aprovou em <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (no repositório, cada linha adicionada aponta de volta para sua entrada; o site omite essas indicações). Em dezembro de 2026, por orientação dele (issue #208), a IA corrigiu dois deslizes que ele confirmou: em <code>Spreadsheets/World Calendar &amp; UOM.xlsx</code>, as datas terrestres das colunas de Freeday e Tollday da tabela de Asa (cinco datas digitadas, três delas em 2020, ano bissexto, e uma com um dia de atraso; as datas abaixo acompanham), e em <code>World Lore/World Timeline.md</code>, \"~855 B.C.\" para \"~855 B.G.\" e \"570 A. D.\" para \"570 A.G.\". Em <code>Light Novel/Story Chronology.xlsx</code> ela corrigiu dois erros de digitação que ele confirmou: \"EItagiba\" para \"Eiri, Itagiba\" (Vol 1) e \"Moonilow\" para \"Monnilow\" (Vol 2, três células)."
+ },
+ "d70337e802ec": {
+  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web. On the World Map page, everything on top of the map is data the page draws from <code>content/world-map.json</code> and <code>content/water-regions.json</code> (see below): circles, outlines, labels and points. The banners-and-names layer is the series' own map with names, with every pixel that matches the map without names made see-through by the build; nothing in it is drawn by the AI. The two map pictures in Legacy are unchanged.",
+  "t": "<strong>Nenhuma imagem gerada por IA.</strong> Toda imagem é arte já existente da série. A IA só redimensionou e converteu cópias pra web. Na página do Mapa do mundo, tudo que fica em cima do mapa são dados que a página desenha a partir de <code>content/world-map.json</code> e <code>content/water-regions.json</code> (veja abaixo): círculos, contornos, rótulos e pontos. A camada de estandartes e nomes é o próprio mapa com nomes da série, em que a build deixou transparente cada pixel igual ao mapa sem nomes; nada nela foi desenhado pela IA. As duas imagens do mapa em Legacy não foram alteradas."
+ },
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>Algumas coisas foram escritas pela IA, e estão identificadas.</strong> O código do site e o texto do próprio site (menus, botões, ajuda), os resumos curtos de oito tópicos da lore que o blog nunca cobriu, o texto alternativo que descreve cada ilustração, e esta página."
@@ -299,6 +375,10 @@
   "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",
   "t": "Escrito pela IA: cada laço com a linha exata que o afirma (o build confere cada uma), a nota sobre como funcionam os nomes, as linhas \"Antes de responder\" do <code>llms.txt</code> e o código que desenha as árvores. Nada é deduzido: laços que as fontes só insinuam viram perguntas para o autor."
  },
+ "e2b8447ce8be": {
+  "en": "<strong>Coded by the AI.</strong> The half timehunks, the hours each compares to and their colours (sampled from the colour strips pictured in the workbook) are read from the workbook at every build. The picture is his own; the page only draws a light over the half timehunk it is showing and dims the rest, which is not part of the picture. Which half timehunk is \"now\" comes from the reader's own clock. The AI wrote the panel's words and the picture's alt text. At Deovandski's request (#216) the build also publishes it for his other sites (<code>/data/time-keeper.html</code>, one per language, and <code>/data/time-keeper.json</code>), from the same markup and workbook; the minute each half timehunk begins in the data file is worked out by the build (sixteen even parts from 6am), beside the workbook's own wording.",
+  "t": "<strong>Programado pela IA.</strong> Os meios timehunks, as horas a que cada um corresponde e suas cores (tiradas das faixas de cor desenhadas na planilha) são lidos da planilha a cada build. A imagem é dele; a página só põe uma luz sobre o meio timehunk que está mostrando e escurece o resto, o que não faz parte da imagem. Qual meio timehunk é \"agora\" vem do relógio do próprio leitor. A IA escreveu as palavras do painel e o texto alternativo da imagem. A pedido de Deovandski (#216), a build também publica o Time Keeper para os outros sites dele (<code>/data/time-keeper.html</code>, um por idioma, e <code>/data/time-keeper.json</code>), a partir do mesmo markup e da mesma planilha; o minuto em que cada meio timehunk começa no arquivo de dados é calculado pela build (dezesseis partes iguais a partir das 6h), ao lado da redação da própria planilha."
+ },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",
   "t": "As páginas do site em inglês, geradas a partir da Legacy."
@@ -306,6 +386,10 @@
  "e8ebc8d12782": {
   "en": "<a href=\"https://schema.org/\" rel=\"noopener\">schema.org</a> (BookSeries, Book, Chapter), for the structured data in each page",
   "t": "<a href=\"https://schema.org/\" rel=\"noopener\">schema.org</a> (BookSeries, Book, Chapter), para os dados estruturados de cada página"
+ },
+ "ed1cda69e1ac": {
+  "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, his rulings while fixing the Vol 4 Draft 3 checklist, his decisions and answers about the world from the <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\" rel=\"noopener\">Sinoi the Fisherman</a> game, his answers about the World Map, his answers about the places to sleep, his approval of the 30 new fish (P13), and his approval notes.",
+  "t": "Os comentários de revisão de Deovandski nos rascunhos do Vol 4 do escritor fantasma, suas decisões ao corrigir a checklist do terceiro rascunho do Vol 4, suas decisões e respostas sobre o mundo a partir do jogo <a href=\"https://github.com/Deovandski/Sinoi-the-fisherman\" rel=\"noopener\">Sinoi the Fisherman</a>, suas respostas sobre o Mapa do mundo, suas respostas sobre os lugares para dormir, sua aprovação dos 30 peixes novos (P13) e suas notas de aprovação."
  },
  "f1afd477240d": {
   "en": "The raw Behind The Scenes notes in Legacy, the published novels, and the author's answers to the AI's questions.",
