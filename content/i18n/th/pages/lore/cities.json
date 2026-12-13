@@ -35,6 +35,10 @@
   "en": "<strong>Crime and law:</strong> similar to Forway Law, but with the presumption of guilt until proven innocent. Many people avoid the city because of this law, and how easily locals abuse it over trivial matters.",
   "t": "<strong>อาชญากรรมและกฎหมาย:</strong> คล้ายกฎหมายฟอร์เวย์ แต่ถือว่ามีความผิดจนกว่าจะพิสูจน์ได้ว่าบริสุทธิ์ หลายคนหลีกเลี่ยงเมืองนี้เพราะกฎหมายนี้ และเพราะคนท้องถิ่นใช้มันในทางที่ผิดได้ง่ายแค่ไหนในเรื่องเล็กน้อย"
  },
+ "0416bc8e31cd": {
+  "en": "<strong>Above the Clouds Hotel (#2):</strong> a rich hotel with spectacular views of the clouds. A place to sleep at aquamarine level (a fancier hotel).",
+  "t": "<strong>โรงแรมอะบัฟเดอะคลาวด์ส (#2):</strong> โรงแรมหรูที่มีวิวเมฆน่าทึ่ง ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย)"
+ },
  "05d6b2b74b9e": {
   "en": "<strong>Waterfall Grand Race:</strong> every summer, a race to see who reaches Sanbi fastest after jumping off the docks at the foot of the waterfall and swimming downstream. Soul Energy of any kind and intensity is allowed, and so is any clothing; you can't harm others, and your body is yours to enhance as you like. The record holder is a female Darfaries, at 13.5 hours.",
   "t": "<strong>การแข่งขันใหญ่วอเตอร์ฟอลล์:</strong> ทุกฤดูร้อน การแข่งขันว่าใครถึงซันบีเร็วที่สุดหลังกระโดดจากท่าเรือที่เชิงน้ำตกแล้วว่ายตามน้ำลงไป อนุญาตให้ใช้พลังวิญญาณทุกชนิดทุกความเข้ม และสวมเสื้อผ้าอะไรก็ได้ ห้ามทำร้ายคนอื่น และร่างกายเป็นของคุณจะเสริมพลังอย่างไรก็ได้ เจ้าของสถิติคือดาร์แฟรีส์หญิง ด้วยเวลา 13.5 ชั่วโมง"
@@ -175,6 +179,10 @@
   "en": "<strong>Marriage:</strong> mixed. Some marry by their own customs, going to the palace to speak with their kingdom or city representative. A growing trend is contract marriage between money-hungry people.",
   "t": "<strong>การแต่งงาน:</strong> หลากหลาย บางคนแต่งงานตามธรรมเนียมของตัวเอง ไปที่พระราชวังเพื่อคุยกับผู้แทนอาณาจักรหรือเมืองของตน กระแสที่กำลังเติบโตคือการแต่งงานตามสัญญาระหว่างคนที่กระหายเงิน"
  },
+ "22d4f970062e": {
+  "en": "<strong>Lazy Morning Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). It uses Sleepy Jona's beds. There's no hard check-in or check-out: just make sure to leave before the other guests check in in the afternoon. If you overstay, you will get charged extra.",
+  "t": "<strong>โรงแรมเลซีมอร์นิง:</strong> ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย) ใช้เตียงของสลีปปีโจนา ไม่มีเวลาเช็กอินหรือเช็กเอาต์ตายตัว: แค่ออกไปก่อนแขกคนอื่นเช็กอินตอนบ่าย ถ้าอยู่เกิน จะถูกเก็บเงินเพิ่ม"
+ },
  "24504900d644": {
   "en": "<strong>Education:</strong> like Forway.",
   "t": "<strong>การศึกษา:</strong> เหมือนฟอร์เวย์"
@@ -194,6 +202,14 @@
  "27bbd2aa3731": {
   "en": "<strong>Economy:</strong> mining.",
   "t": "<strong>เศรษฐกิจ:</strong> การทำเหมือง"
+ },
+ "2865e8b9900b": {
+  "en": "<strong>Hive View Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). Owned by the Bloody Honey guild.",
+  "t": "<strong>โรงแรมไฮฟ์วิว:</strong> ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย) เป็นของกิลด์บลัดดีฮันนี"
+ },
+ "28d14e096da0": {
+  "en": "<strong>Longing for Sun Hotel (#3):</strong> one of the cheapest hotels around: no windows, just a rough painting of the sun where the windows used to be. A place to sleep at pearl level (a hostel or cheap hotel).",
+  "t": "<strong>โรงแรมลองกิงฟอร์ซัน (#3):</strong> หนึ่งในโรงแรมที่ถูกที่สุดแถวนี้: ไม่มีหน้าต่าง มีแค่ภาพวาดดวงอาทิตย์หยาบๆ ตรงที่เคยเป็นหน้าต่าง ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก)"
  },
  "290979e4143a": {
   "en": "<strong>Clothing:</strong> similar to Tolerideme.",
@@ -219,13 +235,25 @@
   "en": "<strong>Threats:</strong> the occasional drunk, pervert or bandit, or all three in one person; and adventurers investigating something a Flatland guild didn't hide well enough.",
   "t": "<strong>ภัยคุกคาม:</strong> คนเมา คนวิตถาร หรือโจรเป็นครั้งคราว หรือทั้งสามอย่างในคนเดียว และนักผจญภัยที่สืบสวนบางอย่างที่กิลด์แฟลตแลนด์ซ่อนไว้ไม่มิดพอ"
  },
+ "2c1a5e6de77d": {
+  "en": "<strong>Same Hour Inn:</strong> a place to sleep at amethyst level (average lodging). Everything is synced for guests. It's a tradition of sorts: you don't have to follow it, but some go out of their way to visit because of the novelty.",
+  "t": "<strong>โรงเตี๊ยมเซมอาวร์:</strong> ที่พักระดับอเมทิสต์ (ที่พักทั่วไป) ทุกอย่างตั้งให้ตรงเวลาเดียวกันสำหรับแขก เป็นธรรมเนียมแบบหนึ่ง: ไม่ต้องทำตามก็ได้ แต่บางคนก็ตั้งใจมาเพราะความแปลกใหม่"
+ },
  "2ca032c0016d": {
   "en": "<strong>Marriage:</strong> made official by the village leader. Then the couple (who must buy or build a house first) goes to the House of Bruntos to bond with one and bring it home.",
   "t": "<strong>การแต่งงาน:</strong> ผู้นำหมู่บ้านทำให้เป็นทางการ จากนั้นคู่สมรส (ซึ่งต้องซื้อหรือสร้างบ้านก่อน) ไปที่บ้านบรุนโตสเพื่อผูกพันกับตัวหนึ่งและพากลับบ้าน"
  },
+ "2df3f8d35e24": {
+  "en": "<strong>Fallen Leaf Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). On South Ground. Only busy in the fall.",
+  "t": "<strong>โฮสเทลฟอลเลนลีฟ:</strong> ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก) อยู่ที่เซาท์กราวด์ คนแน่นแค่ช่วงฤดูใบไม้ร่วง"
+ },
  "2fbb374b68bd": {
   "en": "Statues of the land's beasts and fauna stand around, with eyes of pure Fost stone and bodies of mud. The Sayna is one of the most powerful humanoids. Most people wear simple, plain clothing, and richer people wear gold accessories. They're shy by nature, especially with foreigners, very clean, and drenched in perfume. Pharaohs can only marry their brothers or sisters. Boots and sandals are left outside the home.",
   "t": "รูปปั้นสัตว์อสูรและสัตว์ของดินแดนตั้งอยู่รอบๆ ด้วยดวงตาที่ทำจากหินฟอสต์บริสุทธิ์และร่างที่ทำจากโคลน ไซนาเป็นหนึ่งในฮิวแมนอยด์ที่ทรงพลังที่สุด ผู้คนส่วนใหญ่สวมเสื้อผ้าเรียบง่ายธรรมดา และคนรวยสวมเครื่องประดับทอง พวกเขาขี้อายโดยธรรมชาติ โดยเฉพาะกับคนต่างชาติ สะอาดมาก และชุ่มไปด้วยน้ำหอม ฟาโรห์แต่งงานได้เฉพาะกับพี่น้องของตัวเอง รองเท้าบูทและรองเท้าแตะถอดไว้นอกบ้าน"
+ },
+ "2fc37aeebf4f": {
+  "en": "<strong>Spent Sapphire Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). Built with the large sapphire the Big Rock guild found and spent.",
+  "t": "<strong>โรงแรมสเปนต์แซฟไฟร์:</strong> ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย) สร้างด้วยแซฟไฟร์ก้อนใหญ่ที่กิลด์บิ๊กร็อกพบแล้วใช้ไป"
  },
  "305e211fa391": {
   "en": "<strong>Clothing:</strong> simple things, for the dense, muggy forest.",
@@ -243,6 +271,10 @@
   "en": "<strong>The Fivs:</strong> the transportation guild that moves the Lonllows. It has no proper name: \"Fivs\" became the shorthand because they were the last (fifth) guild welcomed in, and the farming guilds kind of put themselves above them.",
   "t": "<strong>เดอะฟิฟส์:</strong> กิลด์ขนส่งที่ขนลอนโลว์ ไม่มีชื่อจริงจัง: “ฟิฟส์” กลายเป็นชื่อเรียกสั้นๆ เพราะพวกเขาเป็นกิลด์สุดท้าย (ที่ห้า) ที่ได้รับเข้ามา และกิลด์เกษตรก็ทำตัวเหนือกว่าพวกเขาอยู่บ้าง"
  },
+ "33366376bd94": {
+  "en": "<strong>Black Mead Inn:</strong> a place to sleep at amethyst level (average lodging). It makes its own black mead, and it is a stop on the Drunken Sweet Sting Festival's bar-hop.",
+  "t": "<strong>โรงเตี๊ยมแบล็กมีด:</strong> ที่พักระดับอเมทิสต์ (ที่พักทั่วไป) ทำเหล้าน้ำผึ้งดำเอง และเป็นจุดแวะหนึ่งในการตระเวนบาร์ของเทศกาลสวีตสติงขี้เมา"
+ },
  "33d99825d022": {
   "en": "<strong>Marriage and names:</strong> like the Freeish Kingdom, but a marriage proposal is made with the game they're proudest of instead of fruit.",
   "t": "<strong>การแต่งงานและชื่อ:</strong> เหมือนอาณาจักรฟรีอิช แต่การขอแต่งงานทำด้วยสัตว์ล่าที่ภาคภูมิใจที่สุดแทนผลไม้"
@@ -254,6 +286,10 @@
  "358ad909843a": {
   "en": "<strong>Marriage:</strong> in the Triangle Cathedral, with both people's guilds present.",
   "t": "<strong>การแต่งงาน:</strong> ในมหาวิหารไทรแองเกิล โดยมีกิลด์ของทั้งสองฝ่ายอยู่ด้วย"
+ },
+ "35ab0207b90f": {
+  "en": "<strong>Upper Docks:</strong> the upper half of Waterfall city, connecting to Tolerideme by boat. A famous fact: if you miss the docks, you'll have the longest thrill ride of your life, as your boat goes down the nearby waterfall and splats a long way down.",
+  "t": "<strong>ท่าเรือบน:</strong> ครึ่งบนของเมืองวอเตอร์ฟอลล์ เชื่อมกับโทเลอริดีมทางเรือ เรื่องที่รู้กันดี: ถ้าคุณพลาดท่าเรือ คุณจะได้นั่งเครื่องเล่นหวาดเสียวที่ยาวที่สุดในชีวิต เพราะเรือของคุณจะไหลลงน้ำตกข้างๆ แล้วไปแหลกอยู่ไกลลิบข้างล่าง"
  },
  "35b259290ec3": {
   "en": "Food",
@@ -334,6 +370,10 @@
  "41fa99625841": {
   "en": "<strong>End Lake (a.k.a. the Shitter):</strong> a man-made lake south of the city center where Forway's sewage is dumped, since there's too much to handle with Soul Energy alone.",
   "t": "<strong>ทะเลสาบเอนด์ (หรือที่รู้จักกันในชื่อ ไอ้ส้วม):</strong> ทะเลสาบที่มนุษย์สร้างขึ้นทางใต้ของใจกลางเมือง ที่ซึ่งสิ่งปฏิกูลของฟอร์เวย์ถูกทิ้งลงไป เพราะมีมากเกินกว่าจะจัดการด้วยพลังวิญญาณอย่างเดียว"
+ },
+ "43a1578d35d2": {
+  "en": "<strong>Glowing Tree Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). The rooms face the tree, to watch it light up in the rain. The four guilds have equal control of it, to prevent the in-fighting from ruining this source of income.",
+  "t": "<strong>โรงแรมโกลว์อิงทรี:</strong> ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย) ห้องพักหันหน้าไปทางต้นไม้ เพื่อดูมันเรืองแสงยามฝนตก สี่กิลด์ควบคุมที่นี่เท่าๆ กัน เพื่อไม่ให้การทะเลาะกันเองทำลายแหล่งรายได้นี้"
  },
  "4410418c5bee": {
   "en": "Mostly humans, some Darfaries, and some adventurers who settled here for Winga hunting. No real beliefs, just respect for their food source. They have Tolerideme's laziness: everything is chill and calm, and everyone is sleepy all the time, without a care in the world. It feels like a dreamy little town lost in time, a remote corner at the end of the road, a long ride from anywhere, where the days drift by, people linger at the market, and nobody hurries for anything.",
@@ -575,6 +615,10 @@
   "en": "<strong>Pickled Winga Eggs:</strong> Wingarest's famous food: fresh Winga eggs pickled with special seasonings. About 1 Pearl an egg pickled for half a year, about 2 Pearls for a year.",
   "t": "<strong>ไข่วิงกาดอง:</strong> อาหารชื่อดังของวิงกาเรสต์: ไข่วิงกาสดดองกับเครื่องปรุงพิเศษ ราว 1 เพิร์ลต่อฟองสำหรับดองครึ่งปี ราว 2 เพิร์ลสำหรับหนึ่งปี"
  },
+ "69e1b82de853": {
+  "en": "<strong>Mud Hole Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Inside the Great Cluster's old mud houses, shared with the Wingas. It tends to be noisy all day long, and some Wingas can be like cats, just dropping their weight on you and expecting you to behave like a warm bed for them (and if you are a dick to them, you will get kicked out).",
+  "t": "<strong>โฮสเทลมัดโฮล:</strong> ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก) อยู่ในบ้านดินเก่าของเกรตคลัสเตอร์ ใช้ร่วมกับวิงกา มักจะเสียงดังทั้งวัน และวิงกาบางตัวก็เหมือนแมว ทิ้งตัวลงมาทับคุณเฉยๆ แล้วหวังให้คุณทำตัวเป็นเตียงอุ่นๆ ให้ (และถ้าคุณทำตัวไม่ดีใส่พวกมัน คุณจะถูกไล่ออก)"
+ },
  "6a904b823b54": {
   "en": "Forway city emblem: a silver-ringed disc split into tan, red, blue and green sections with a mountain, wheat, a fish and a branching line around a pearl.",
   "t": "ตราประจำเมืองฟอร์เวย์: แผ่นกลมขอบเงินแบ่งเป็นส่วนสีน้ำตาลอ่อน แดง ฟ้า และเขียว มีภูเขา รวงข้าวสาลี ปลา และเส้นแตกกิ่งรอบไข่มุก"
@@ -646,6 +690,10 @@
  "73d3ae245f3c": {
   "en": "Triangle",
   "t": "ไทรแองเกิล"
+ },
+ "743c3b5c48f2": {
+  "en": "<strong>Drenched in Perfume Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). The place smells of perfume, and they sell a great collection of them.",
+  "t": "<strong>โรงแรมเดรนช์ทอินเพอร์ฟูม:</strong> ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย) ที่นี่หอมกลิ่นน้ำหอม และขายคอลเลกชันน้ำหอมชั้นเยี่ยม"
  },
  "7493b9bf6414": {
   "en": "<strong>Names:</strong> Egyptian.",
@@ -819,6 +867,10 @@
   "en": "<strong>All In Inn:</strong> a place to sleep at amethyst level (average lodging). Tied to the Falling Rock Tavern. A guest can gamble for the room.",
   "t": "<strong>โรงเตี๊ยมออลอิน:</strong> ที่พักระดับอเมทิสต์ (ที่พักทั่วไป) เชื่อมกับโรงเตี๊ยมฟอลลิงร็อก แขกพนันเอาห้องพักได้"
  },
+ "916d1a9db0dd": {
+  "en": "<strong>WhiteLeaf Hotel/Tavern (#6):</strong> one of the area's first hotels. It expanded, added a tavern, and set itself apart with Wozefaries and humans dancing around wearing nothing but preserved white leaves. A place to sleep at amethyst level (average lodging).",
+  "t": "<strong>โรงแรม/โรงเตี๊ยมไวต์ลีฟ (#6):</strong> หนึ่งในโรงแรมแรกๆ ของพื้นที่ มันขยายตัว เพิ่มโรงเตี๊ยม และสร้างความแตกต่างด้วยโวซแฟรีส์และมนุษย์ที่เต้นไปมาโดยสวมแค่ใบไม้ขาวที่ถนอมไว้ ที่พักระดับอเมทิสต์ (ที่พักทั่วไป)"
+ },
  "926dbe8a1db4": {
   "en": "<strong>Hot in the Cold:</strong> every Asa, a food festival around the Skin Peeler Geyser.",
   "t": "<strong>ร้อนในความหนาว:</strong> ทุกเดือนอาซา เทศกาลอาหารรอบน้ำพุร้อนสกินพีลเลอร์"
@@ -895,6 +947,10 @@
   "en": "<strong>House of Bruntos (#1):</strong> a house that unbonded Bruntos have all to themselves, where humans and Bruntos come to bond. If a bond forms, the Brunto moves into the human's home. Adventurers can do the same, and if they bond with a Brunto, they can take it along as a companion for free (a decision made to boost tourism, though it rarely happens). Inside stands a 20-meter wooden statue of the Bruntos who taught them to plant Lonllows and hide from the Lishies.",
   "t": "<strong>บ้านบรุนโตส (#1):</strong> บ้านที่บรุนโตสที่ยังไม่ผูกพันกับใครได้ใช้เป็นของตัวเอง ที่ซึ่งมนุษย์และบรุนโตสมาผูกพันกัน ถ้าเกิดสายสัมพันธ์ บรุนโตจะย้ายเข้าบ้านของมนุษย์ นักผจญภัยทำแบบเดียวกันได้ และถ้าผูกพันกับบรุนโตได้ ก็พาไปเป็นเพื่อนร่วมทางได้ฟรี (การตัดสินใจเพื่อกระตุ้นการท่องเที่ยว แม้จะไม่ค่อยเกิดขึ้น) ข้างในมีรูปปั้นไม้สูง 20 เมตรของบรุนโตสที่สอนพวกเขาปลูกลอนโลว์และซ่อนจากลิชีส์"
  },
+ "9af9ed5762b8": {
+  "en": "<strong>Fost Eye Inn:</strong> a place to sleep at amethyst level (average lodging). Its mud protectors are Saynas: mud figures with Fost stone eyes.",
+  "t": "<strong>โรงเตี๊ยมฟอสต์อาย:</strong> ที่พักระดับอเมทิสต์ (ที่พักทั่วไป) ผู้พิทักษ์ดินโคลนของที่นี่คือไซนา: รูปปั้นดินโคลนที่มีตาเป็นหินฟอสต์"
+ },
  "9c79e21f0d65": {
   "en": "If you are unfamiliar with Forway, then take a friend when you visit! Not that it's that violent, but like any big city, tourists can be easy pickings for people with bad intentions and suave speech, especially if they go to know sketchier parts. Also, don't be alarmed by how much nari gel people use. Fashion trends come and go, so if you have the money, why not participate as well? It might be the ticket to get into bed, and the pockets, of a socialite.",
   "t": "ถ้าคุณไม่คุ้นกับฟอร์เวย์ ก็พาเพื่อนไปด้วยตอนไปเยือน! ไม่ใช่ว่ามันรุนแรงขนาดนั้น แต่เหมือนเมืองใหญ่ทั่วไป นักท่องเที่ยวอาจเป็นเหยื่ออ่อนๆ ของคนที่มีเจตนาร้ายและปากหวาน โดยเฉพาะถ้าไปส่วนที่น่าสงสัย และไม่ต้องตกใจว่าผู้คนใช้เจลนาริกันเยอะแค่ไหน เทรนด์แฟชั่นมาแล้วก็ไป ถ้ามีเงินก็ร่วมด้วยสิ ไม่แน่อาจเป็นตั๋วขึ้นเตียง และเข้ากระเป๋า ของคนชั้นสูงสักคน"
@@ -914,6 +970,10 @@
  "9df882bae139": {
   "en": "Flatland",
   "t": "แฟลตแลนด์"
+ },
+ "9e29c265eb05": {
+  "en": "<strong>Third Corner Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Belongs to one of the royal guilds. Nothing special, other than being a popular place.",
+  "t": "<strong>โฮสเทลเธิร์ดคอร์เนอร์:</strong> ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก) เป็นของกิลด์หลวงกิลด์หนึ่ง ไม่มีอะไรพิเศษนอกจากเป็นที่นิยม"
  },
  "9e97bca20e52": {
   "en": "<strong>Flatland Bathhouses:</strong> OutBalls and InBalls are the two most famous bathhouses, but there are a few more around.",
@@ -995,6 +1055,10 @@
   "en": "<strong>Rainy Waterfalls:</strong> when the Buhraies Plains were created, a double waterfall appeared, splitting the land between them into a spot the Wood People couldn't reach. The waterfalls are so big and tall they create clouds over the whole region.",
   "t": "<strong>เรนนีวอเตอร์ฟอลส์:</strong> เมื่อที่ราบบูไรส์ถูกสร้างขึ้น น้ำตกคู่ก็ปรากฏขึ้น แยกผืนดินระหว่างมันออกเป็นจุดที่วูดพีเพิลเข้าไม่ถึง น้ำตกใหญ่และสูงมากจนสร้างเมฆปกคลุมทั้งภูมิภาค"
  },
+ "af37cd0aaa15": {
+  "en": "<strong>Lower Docks:</strong> the lower half of the city, connecting to the Sanbi Kingdom. Wet: if 1000% humidity were a thing, this place would be it. And the background noise of the waterfalls is something you either get used to, or it will drive you insane.",
+  "t": "<strong>ท่าเรือล่าง:</strong> ครึ่งล่างของเมือง เชื่อมกับอาณาจักรซันบี ชื้น: ถ้าความชื้น 1000% มีจริง ก็คือที่นี่ และเสียงน้ำตกที่ดังอยู่ตลอดนั้น ถ้าไม่ชินก็จะเป็นบ้าไปเลย"
+ },
  "af979cdc023d": {
   "en": "<strong>Picking Festival:</strong> every fall, when the Tastyleaf tree begins to shed its leaves, people from the four guilds compete to gather the most leaves, using wind Soul Energy to move them.",
   "t": "<strong>เทศกาลเก็บใบไม้:</strong> ทุกฤดูใบไม้ร่วง เมื่อต้นเทสตีลีฟเริ่มผลัดใบ คนจากสี่กิลด์แข่งกันเก็บใบไม้ให้ได้มากที่สุด โดยใช้พลังวิญญาณลมเคลื่อนย้ายมัน"
@@ -1046,6 +1110,10 @@
  "b7e9ec668ed5": {
   "en": "<strong>Names:</strong> like Tolerideme.",
   "t": "<strong>ชื่อ:</strong> เหมือนโทเลอริดีม"
+ },
+ "b828b8128245": {
+  "en": "<strong>Storm-Proof Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). One of the original triangle buildings that survived the storms.",
+  "t": "<strong>โรงแรมสตอร์มพรูฟ:</strong> ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย) หนึ่งในอาคารสามเหลี่ยมดั้งเดิมที่รอดจากพายุ"
  },
  "ba6c9519c9f6": {
   "en": "<strong>Burial:</strong> the dead are shoved into the furnace: in their mindset, people are no different from animals.",
@@ -1159,6 +1227,10 @@
   "en": "<strong>Marriage and names:</strong> like the Freeish Kingdom, but the proposal is made with liters of Black Honey instead of fruit.",
   "t": "<strong>การแต่งงานและชื่อ:</strong> เหมือนอาณาจักรฟรีอิช แต่การขอแต่งงานทำด้วยน้ำผึ้งดำเป็นลิตรๆ แทนผลไม้"
  },
+ "ce563b3c1912": {
+  "en": "<strong>Red Winga Statue:</strong> the only thing to see in Wingarest if you're a tourist, other than the small waterfall and the weird rocky formation Wingas love...",
+  "t": "<strong>รูปปั้นเรดวิงกา:</strong> สิ่งเดียวที่นักท่องเที่ยวจะได้ดูในวิงกาเรสต์ นอกจากน้ำตกเล็กๆ กับหินรูปร่างประหลาดที่วิงกาชอบ..."
+ },
  "d196cab74753": {
   "en": "<strong>Clothing:</strong> like Tolerideme.",
   "t": "<strong>เครื่องแต่งกาย:</strong> เหมือนโทเลอริดีม"
@@ -1202,6 +1274,10 @@
  "d959a5281641": {
   "en": "Cities · #HusbandOutWorld",
   "t": "เมือง · #HusbandOutWorld"
+ },
+ "d999dad69c62": {
+  "en": "<strong>Pathway Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Inside one of the two Pathway tunnels, closer to the entrance.",
+  "t": "<strong>โฮสเทลพาทเวย์:</strong> ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก) อยู่ในอุโมงค์ทางผ่านหนึ่งในสองอุโมงค์ ใกล้ทางเข้า"
  },
  "d9d40930fd92": {
   "en": "The village elders keep things afloat, since Forway doesn't seem to care much. <strong>Threats:</strong> not really, apart from the Wood People.",
@@ -1279,6 +1355,10 @@
   "en": "<strong>Economy:</strong> farming and selling desert goods. It's something of an adventurer town, with hotels, healers, etc.",
   "t": "<strong>เศรษฐกิจ:</strong> ทำการเกษตรและขายสินค้าจากทะเลทราย เป็นเหมือนเมืองนักผจญภัยอยู่บ้าง มีโรงแรม หมอรักษา ฯลฯ"
  },
+ "eb9b8cfc9b3f": {
+  "en": "<strong>Sleepy Jona:</strong> famous for crafting the most comfortable beds in the kingdoms. Its beds are a place to sleep at amethyst level (average lodging).",
+  "t": "<strong>สลีปปีโจนา:</strong> ขึ้นชื่อเรื่องทำเตียงที่นุ่มสบายที่สุดในอาณาจักรต่างๆ เตียงของที่นี่เทียบเท่าที่พักระดับอเมทิสต์ (ที่พักทั่วไป)"
+ },
  "ed52520d2d75": {
   "en": "In a way, it can be considered its own Kingdom, but its officials would vehemently deny that's the case. For them, Forway is a common ground for all kingdoms to trade freely, communicate clearly, and peacefully settle any issues. To that extent, Forway also keeps the peace by managing all cities outside a given Kingdom's permanently fixed sphere of influence.",
   "t": "ในแง่หนึ่ง ที่นี่ถือเป็นอาณาจักรของตัวเองได้ แต่เจ้าหน้าที่ของที่นี่จะปฏิเสธอย่างแข็งขันว่าไม่ใช่ สำหรับพวกเขา ฟอร์เวย์คือพื้นที่ร่วมที่ทุกอาณาจักรค้าขายได้อย่างเสรี สื่อสารได้อย่างชัดเจน และยุติปัญหาได้อย่างสันติ ด้วยเหตุนี้ ฟอร์เวย์จึงรักษาสันติภาพด้วยการดูแลเมืองทั้งหมดที่อยู่นอกเขตอิทธิพลถาวรของอาณาจักรใดๆ"
@@ -1314,6 +1394,10 @@
  "f5211427144b": {
   "en": "<strong>Dry Wagon Inn:</strong> a road inn past the crossing, on the road to Freeish, run by a local family. Dry Wagon is just a name. Nothing special about it, other than they have great appetizers and Cocona dishes.",
   "t": "<strong>โรงเตี๊ยมดรายแวกอน:</strong> โรงเตี๊ยมริมทางหลังท่าข้าม บนถนนไปฟรีอิช ดำเนินการโดยครอบครัวท้องถิ่น ดรายแวกอนเป็นแค่ชื่อ ไม่มีอะไรพิเศษ นอกจากอาหารเรียกน้ำย่อยกับเมนูโคโคนาที่ยอดเยี่ยม"
+ },
+ "f53cde86066a": {
+  "en": "<strong>Sticky Floor Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). The name is just a reference to black honey. The actual floor is surprisingly clean, as everyone is forced to remove their boots and wash their stuff at the entrance hall.",
+  "t": "<strong>โฮสเทลสติกกีฟลอร์:</strong> ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก) ชื่อนี้แค่อ้างถึงน้ำผึ้งดำ พื้นจริงๆ สะอาดอย่างน่าประหลาดใจ เพราะทุกคนต้องถอดรองเท้าบูตและล้างข้าวของที่โถงทางเข้า"
  },
  "f5d6c7063c2a": {
   "en": "<strong>Forway Palace:</strong> also known as the Black Tower: the giant tower at the city center, where all business and administration flows through. People casually call it the Forway castle. Entering requires a badge. The lower floors are the embassy, the upper floors are restricted to Sapphire adventurers and kingdom and city officials, and underground is research and experimentation. They cross-check names against books and other people if they suspect someone.",
@@ -1358,6 +1442,10 @@
  "fe2c69944d77": {
   "en": "<strong>Crime and law:</strong> sorted out among the people. When things get hairy, Sapphire adventurers are sent in to stop it, and Amethysts are sent regularly to help the guards rotating through the city.",
   "t": "<strong>อาชญากรรมและกฎหมาย:</strong> จัดการกันเองในหมู่ผู้คน เมื่อเรื่องเริ่มวุ่น จะส่งนักผจญภัยระดับแซฟไฟร์เข้ามาหยุด และส่งระดับอเมทิสต์มาเป็นประจำเพื่อช่วยทหารยามที่หมุนเวียนมาประจำเมือง"
+ },
+ "fe4c6ee23f85": {
+  "en": "<strong>Halfway Inn (#5):</strong> a cheap inn and restaurant with a couples' discount for taking the stairs together. A place to sleep at amethyst level (average lodging).",
+  "t": "<strong>โรงเตี๊ยมฮาล์ฟเวย์ (#5):</strong> โรงเตี๊ยมและร้านอาหารราคาถูกที่มีส่วนลดสำหรับคู่รักที่ขึ้นบันไดด้วยกัน ที่พักระดับอเมทิสต์ (ที่พักทั่วไป)"
  },
  "ffe789ac0469": {
   "en": "The tree is massive, so at first everyone shared it. But as the city grew, so did the number of people who wanted to own and profit from it, and people from different guilds banded together into new guilds to seize control of the tree. Forway kind of turns a blind eye, as long as the tree isn't harmed.",

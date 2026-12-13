@@ -35,6 +35,10 @@
   "en": "<strong>Crime and law:</strong> similar to Forway Law, but with the presumption of guilt until proven innocent. Many people avoid the city because of this law, and how easily locals abuse it over trivial matters.",
   "t": "<strong>अपराध और क़ानून:</strong> फ़ॉरवे क़ानून जैसा, पर बेगुनाही साबित होने तक दोषी मानने के साथ। बहुत-से लोग इस क़ानून की वजह से शहर से बचते हैं, और इस वजह से भी कि स्थानीय लोग छोटी-छोटी बातों पर कितनी आसानी से इसका दुरुपयोग करते हैं।"
  },
+ "0416bc8e31cd": {
+  "en": "<strong>Above the Clouds Hotel (#2):</strong> a rich hotel with spectacular views of the clouds. A place to sleep at aquamarine level (a fancier hotel).",
+  "t": "<strong>बादलों के ऊपर होटल (#2):</strong> बादलों के शानदार नज़ारों वाला एक अमीर होटल। एक्वामरीन स्तर का ठहरने का ठिकाना (थोड़ा शानदार होटल)।"
+ },
  "05d6b2b74b9e": {
   "en": "<strong>Waterfall Grand Race:</strong> every summer, a race to see who reaches Sanbi fastest after jumping off the docks at the foot of the waterfall and swimming downstream. Soul Energy of any kind and intensity is allowed, and so is any clothing; you can't harm others, and your body is yours to enhance as you like. The record holder is a female Darfaries, at 13.5 hours.",
   "t": "<strong>वॉटरफ़ॉल महा-दौड़:</strong> हर गर्मी, यह देखने की दौड़ कि झरने के तले के घाटों से कूदकर और धारा के साथ तैरकर सबसे तेज़ सनबी कौन पहुँचता है। किसी भी तरह और तीव्रता की आत्मा-ऊर्जा की इजाज़त है, और किसी भी कपड़े की भी; तुम दूसरों को नुक़सान नहीं पहुँचा सकते, और तुम्हारा शरीर तुम्हारा है, जैसे चाहो बढ़ाओ। रिकॉर्ड एक मादा डारफ़ेरीज़ के नाम है, 13.5 घंटे का।"
@@ -175,6 +179,10 @@
   "en": "<strong>Marriage:</strong> mixed. Some marry by their own customs, going to the palace to speak with their kingdom or city representative. A growing trend is contract marriage between money-hungry people.",
   "t": "<strong>शादी:</strong> मिली-जुली। कुछ अपने रिवाजों से शादी करते हैं, महल जाकर अपने राज्य या शहर के प्रतिनिधि से बात करते हुए। पैसों के भूखे लोगों के बीच अनुबंध-विवाह का चलन बढ़ रहा है।"
  },
+ "22d4f970062e": {
+  "en": "<strong>Lazy Morning Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). It uses Sleepy Jona's beds. There's no hard check-in or check-out: just make sure to leave before the other guests check in in the afternoon. If you overstay, you will get charged extra.",
+  "t": "<strong>लेज़ी मॉर्निंग होटल:</strong> एक्वामरीन स्तर का ठहरने का ठिकाना (थोड़ा शानदार होटल)। यह स्लीपी जोना के बिस्तर इस्तेमाल करता है। चेक-इन या चेक-आउट का कोई पक्का समय नहीं: बस दोपहर में दूसरे मेहमानों के चेक-इन से पहले निकल जाओ। ज़्यादा रुके तो अतिरिक्त पैसे लगेंगे।"
+ },
  "24504900d644": {
   "en": "<strong>Education:</strong> like Forway.",
   "t": "<strong>शिक्षा:</strong> फ़ॉरवे जैसी।"
@@ -194,6 +202,14 @@
  "27bbd2aa3731": {
   "en": "<strong>Economy:</strong> mining.",
   "t": "<strong>अर्थव्यवस्था:</strong> खनन।"
+ },
+ "2865e8b9900b": {
+  "en": "<strong>Hive View Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). Owned by the Bloody Honey guild.",
+  "t": "<strong>हाइव व्यू होटल:</strong> एक्वामरीन स्तर का ठहरने का ठिकाना (थोड़ा शानदार होटल)। ब्लडी हनी गिल्ड का।"
+ },
+ "28d14e096da0": {
+  "en": "<strong>Longing for Sun Hotel (#3):</strong> one of the cheapest hotels around: no windows, just a rough painting of the sun where the windows used to be. A place to sleep at pearl level (a hostel or cheap hotel).",
+  "t": "<strong>धूप की तड़प होटल (#3):</strong> आसपास के सबसे सस्ते होटलों में से एक: कोई खिड़की नहीं, बस जहाँ खिड़कियाँ हुआ करती थीं वहाँ सूरज की एक भद्दी पेंटिंग। पर्ल स्तर का ठहरने का ठिकाना (हॉस्टल या सस्ता होटल)।"
  },
  "290979e4143a": {
   "en": "<strong>Clothing:</strong> similar to Tolerideme.",
@@ -219,13 +235,25 @@
   "en": "<strong>Threats:</strong> the occasional drunk, pervert or bandit, or all three in one person; and adventurers investigating something a Flatland guild didn't hide well enough.",
   "t": "<strong>ख़तरे:</strong> कभी-कभार कोई शराबी, विकृत या डाकू, या तीनों एक ही इंसान में; और ऐसे साहसी जो किसी ऐसी चीज़ की जाँच कर रहे हों जिसे फ़्लैटलैंड की किसी गिल्ड ने ठीक से नहीं छिपाया।"
  },
+ "2c1a5e6de77d": {
+  "en": "<strong>Same Hour Inn:</strong> a place to sleep at amethyst level (average lodging). Everything is synced for guests. It's a tradition of sorts: you don't have to follow it, but some go out of their way to visit because of the novelty.",
+  "t": "<strong>सेम आवर इन:</strong> एमेथिस्ट स्तर का ठहरने का ठिकाना (औसत ठहराव)। मेहमानों के लिए सब कुछ एक ही समय पर मिलाया गया है। यह एक तरह की परंपरा है: मानना ज़रूरी नहीं, पर कुछ लोग इस अनोखेपन के लिए ख़ास तौर पर आते हैं।"
+ },
  "2ca032c0016d": {
   "en": "<strong>Marriage:</strong> made official by the village leader. Then the couple (who must buy or build a house first) goes to the House of Bruntos to bond with one and bring it home.",
   "t": "<strong>शादी:</strong> गाँव का मुखिया इसे आधिकारिक बनाता है। फिर जोड़ा (जिसे पहले घर ख़रीदना या बनाना होता है) ब्रुंटोस के घर जाता है ताकि किसी एक से बंधन बनाकर उसे घर ला सके।"
  },
+ "2df3f8d35e24": {
+  "en": "<strong>Fallen Leaf Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). On South Ground. Only busy in the fall.",
+  "t": "<strong>फ़ॉलन लीफ़ हॉस्टल:</strong> पर्ल स्तर का ठहरने का ठिकाना (हॉस्टल या सस्ता होटल)। साउथ ग्राउंड पर। भीड़ सिर्फ़ पतझड़ में होती है।"
+ },
  "2fbb374b68bd": {
   "en": "Statues of the land's beasts and fauna stand around, with eyes of pure Fost stone and bodies of mud. The Sayna is one of the most powerful humanoids. Most people wear simple, plain clothing, and richer people wear gold accessories. They're shy by nature, especially with foreigners, very clean, and drenched in perfume. Pharaohs can only marry their brothers or sisters. Boots and sandals are left outside the home.",
   "t": "ज़मीन के दरिंदों और जीव-जंतुओं की मूर्तियाँ इधर-उधर खड़ी हैं, शुद्ध फ़ॉस्ट पत्थर की आँखों और मिट्टी के शरीरों के साथ। सायना सबसे ताक़तवर ह्यूमनॉइड में से एक है। ज़्यादातर लोग सादे, सीधे-सादे कपड़े पहनते हैं, और अमीर लोग सोने की एक्सेसरीज़ पहनते हैं। वे स्वभाव से शर्मीले हैं, ख़ासकर परदेसियों के साथ, बहुत साफ़-सुथरे, और इत्र में सराबोर। फ़ैरो सिर्फ़ अपने भाइयों या बहनों से शादी कर सकते हैं। जूते और चप्पलें घर के बाहर छोड़े जाते हैं।"
+ },
+ "2fc37aeebf4f": {
+  "en": "<strong>Spent Sapphire Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). Built with the large sapphire the Big Rock guild found and spent.",
+  "t": "<strong>स्पेंट सफ़ायर होटल:</strong> एक्वामरीन स्तर का ठहरने का ठिकाना (थोड़ा शानदार होटल)। उस बड़े सफ़ायर से बना जिसे बिग रॉक गिल्ड ने ढूँढा और ख़र्च किया।"
  },
  "305e211fa391": {
   "en": "<strong>Clothing:</strong> simple things, for the dense, muggy forest.",
@@ -243,6 +271,10 @@
   "en": "<strong>The Fivs:</strong> the transportation guild that moves the Lonllows. It has no proper name: \"Fivs\" became the shorthand because they were the last (fifth) guild welcomed in, and the farming guilds kind of put themselves above them.",
   "t": "<strong>द फ़िव्स:</strong> ढुलाई वाली गिल्ड जो लॉनलो ले जाती है। इसका कोई ठीक-ठाक नाम नहीं: \"फ़िव्स\" छोटा नाम बन गया क्योंकि वे आख़िरी (पाँचवीं) गिल्ड थे जिसका स्वागत हुआ, और खेती वाली गिल्डें ख़ुद को कुछ हद तक उनसे ऊपर रखती हैं।"
  },
+ "33366376bd94": {
+  "en": "<strong>Black Mead Inn:</strong> a place to sleep at amethyst level (average lodging). It makes its own black mead, and it is a stop on the Drunken Sweet Sting Festival's bar-hop.",
+  "t": "<strong>ब्लैक मीड इन:</strong> एमेथिस्ट स्तर का ठहरने का ठिकाना (औसत ठहराव)। यह अपना ब्लैक मीड ख़ुद बनाता है, और नशे में धुत स्वीट स्टिंग उत्सव के शराबख़ाना-भ्रमण का एक पड़ाव है।"
+ },
  "33d99825d022": {
   "en": "<strong>Marriage and names:</strong> like the Freeish Kingdom, but a marriage proposal is made with the game they're proudest of instead of fruit.",
   "t": "<strong>शादी और नाम:</strong> फ़्रीइश राज्य जैसे, पर शादी का प्रस्ताव फल के बजाय उस शिकार से किया जाता है जिस पर उन्हें सबसे ज़्यादा गर्व हो।"
@@ -254,6 +286,10 @@
  "358ad909843a": {
   "en": "<strong>Marriage:</strong> in the Triangle Cathedral, with both people's guilds present.",
   "t": "<strong>शादी:</strong> त्रिकोण गिरजाघर में, दोनों लोगों की गिल्डों की मौजूदगी में।"
+ },
+ "35ab0207b90f": {
+  "en": "<strong>Upper Docks:</strong> the upper half of Waterfall city, connecting to Tolerideme by boat. A famous fact: if you miss the docks, you'll have the longest thrill ride of your life, as your boat goes down the nearby waterfall and splats a long way down.",
+  "t": "<strong>ऊपरी घाट:</strong> वॉटरफ़ॉल शहर का ऊपरी आधा हिस्सा, जो नाव से टॉलरिडीम से जुड़ता है। मशहूर बात: अगर घाट छूट गया, तो तुम्हारी ज़िंदगी का सबसे लंबा रोमांच होगा, क्योंकि तुम्हारी नाव पास के झरने से नीचे जाती है और बहुत नीचे जाकर चकनाचूर हो जाती है।"
  },
  "35b259290ec3": {
   "en": "Food",
@@ -334,6 +370,10 @@
  "41fa99625841": {
   "en": "<strong>End Lake (a.k.a. the Shitter):</strong> a man-made lake south of the city center where Forway's sewage is dumped, since there's too much to handle with Soul Energy alone.",
   "t": "<strong>एंड झील (उर्फ़ पख़ाना):</strong> शहर के केंद्र के दक्षिण में एक मानव-निर्मित झील जहाँ फ़ॉरवे का मल-जल डाला जाता है, क्योंकि यह सिर्फ़ आत्मा-ऊर्जा से सँभालने के लिए बहुत ज़्यादा है।"
+ },
+ "43a1578d35d2": {
+  "en": "<strong>Glowing Tree Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). The rooms face the tree, to watch it light up in the rain. The four guilds have equal control of it, to prevent the in-fighting from ruining this source of income.",
+  "t": "<strong>ग्लोइंग ट्री होटल:</strong> एक्वामरीन स्तर का ठहरने का ठिकाना (थोड़ा शानदार होटल)। कमरों का मुँह पेड़ की ओर है, ताकि बारिश में उसे जगमगाते देखा जा सके। चारों गिल्डों का इस पर बराबर नियंत्रण है, ताकि आपसी झगड़े कमाई के इस ज़रिए को बर्बाद न करें।"
  },
  "4410418c5bee": {
   "en": "Mostly humans, some Darfaries, and some adventurers who settled here for Winga hunting. No real beliefs, just respect for their food source. They have Tolerideme's laziness: everything is chill and calm, and everyone is sleepy all the time, without a care in the world. It feels like a dreamy little town lost in time, a remote corner at the end of the road, a long ride from anywhere, where the days drift by, people linger at the market, and nobody hurries for anything.",
@@ -575,6 +615,10 @@
   "en": "<strong>Pickled Winga Eggs:</strong> Wingarest's famous food: fresh Winga eggs pickled with special seasonings. About 1 Pearl an egg pickled for half a year, about 2 Pearls for a year.",
   "t": "<strong>विंगा के अचारी अंडे:</strong> विंगारेस्ट का मशहूर खाना: ख़ास मसालों के साथ अचार में डाले ताज़ा विंगा अंडे। आधे साल के अचारी अंडे के लगभग 1 पर्ल, एक साल वाले के लगभग 2 पर्ल।"
  },
+ "69e1b82de853": {
+  "en": "<strong>Mud Hole Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Inside the Great Cluster's old mud houses, shared with the Wingas. It tends to be noisy all day long, and some Wingas can be like cats, just dropping their weight on you and expecting you to behave like a warm bed for them (and if you are a dick to them, you will get kicked out).",
+  "t": "<strong>मड होल हॉस्टल:</strong> पर्ल स्तर का ठहरने का ठिकाना (हॉस्टल या सस्ता होटल)। ग्रेट क्लस्टर के पुराने मिट्टी के घरों के अंदर, विंगा के साथ साझा। यहाँ दिन भर शोर रहता है, और कुछ विंगा बिल्लियों जैसे होते हैं, बस अपना वज़न तुम पर डाल देते हैं और उम्मीद करते हैं कि तुम उनके लिए गरम बिस्तर बन जाओ (और अगर तुमने उनसे बदतमीज़ी की, तो तुम्हें निकाल दिया जाएगा)।"
+ },
  "6a904b823b54": {
   "en": "Forway city emblem: a silver-ringed disc split into tan, red, blue and green sections with a mountain, wheat, a fish and a branching line around a pearl.",
   "t": "फ़ॉरवे शहर का प्रतीक-चिह्न: चाँदी के घेरे वाली एक तश्तरी, भूरे, लाल, नीले और हरे हिस्सों में बँटी, एक मोती के चारों ओर पहाड़, गेहूँ, मछली और एक शाखाओं वाली रेखा के साथ।"
@@ -646,6 +690,10 @@
  "73d3ae245f3c": {
   "en": "Triangle",
   "t": "ट्राइएंगल"
+ },
+ "743c3b5c48f2": {
+  "en": "<strong>Drenched in Perfume Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). The place smells of perfume, and they sell a great collection of them.",
+  "t": "<strong>ड्रेंच्ड इन परफ़्यूम होटल:</strong> एक्वामरीन स्तर का ठहरने का ठिकाना (थोड़ा शानदार होटल)। जगह इत्र से महकती है, और वे इत्रों का एक शानदार संग्रह बेचते हैं।"
  },
  "7493b9bf6414": {
   "en": "<strong>Names:</strong> Egyptian.",
@@ -819,6 +867,10 @@
   "en": "<strong>All In Inn:</strong> a place to sleep at amethyst level (average lodging). Tied to the Falling Rock Tavern. A guest can gamble for the room.",
   "t": "<strong>ऑल इन इन:</strong> एमेथिस्ट स्तर का ठहरने का ठिकाना (औसत ठहराव)। फ़ॉलिंग रॉक सराय से जुड़ा। मेहमान कमरे के लिए जुआ खेल सकता है।"
  },
+ "916d1a9db0dd": {
+  "en": "<strong>WhiteLeaf Hotel/Tavern (#6):</strong> one of the area's first hotels. It expanded, added a tavern, and set itself apart with Wozefaries and humans dancing around wearing nothing but preserved white leaves. A place to sleep at amethyst level (average lodging).",
+  "t": "<strong>व्हाइटलीफ़ होटल/सराय (#6):</strong> इलाक़े के पहले होटलों में से एक। यह फैला, एक सराय जोड़ी, और ख़ुद को अलग पहचान दी वोज़फ़ेरीज़ और इंसानों से, जो सहेजी हुई सफ़ेद पत्तियों के सिवा कुछ पहने बिना नाचते हैं। एमेथिस्ट स्तर का ठहरने का ठिकाना (औसत ठहराव)।"
+ },
  "926dbe8a1db4": {
   "en": "<strong>Hot in the Cold:</strong> every Asa, a food festival around the Skin Peeler Geyser.",
   "t": "<strong>हॉट इन द कोल्ड:</strong> हर आसा, स्किन पीलर गीज़र के आसपास एक खाने का उत्सव।"
@@ -895,6 +947,10 @@
   "en": "<strong>House of Bruntos (#1):</strong> a house that unbonded Bruntos have all to themselves, where humans and Bruntos come to bond. If a bond forms, the Brunto moves into the human's home. Adventurers can do the same, and if they bond with a Brunto, they can take it along as a companion for free (a decision made to boost tourism, though it rarely happens). Inside stands a 20-meter wooden statue of the Bruntos who taught them to plant Lonllows and hide from the Lishies.",
   "t": "<strong>ब्रुंटोस का घर (#1):</strong> एक घर जो बिना बंधन वाले ब्रुंटोस का अपना है, जहाँ इंसान और ब्रुंटोस बंधन बनाने आते हैं। अगर बंधन बन जाए, तो ब्रुंटो इंसान के घर चला जाता है। साहसी भी ऐसा कर सकते हैं, और अगर उनका किसी ब्रुंटो से बंधन बन जाए, तो वे उसे मुफ़्त में साथी बनाकर ले जा सकते हैं (पर्यटन बढ़ाने के लिए लिया गया फ़ैसला, हालाँकि ऐसा कम ही होता है)। अंदर उन ब्रुंटोस की 20 मीटर ऊँची लकड़ी की मूर्ति खड़ी है जिन्होंने उन्हें लॉनलो लगाना और लिशीज़ से छिपना सिखाया।"
  },
+ "9af9ed5762b8": {
+  "en": "<strong>Fost Eye Inn:</strong> a place to sleep at amethyst level (average lodging). Its mud protectors are Saynas: mud figures with Fost stone eyes.",
+  "t": "<strong>फ़ॉस्ट आई इन:</strong> एमेथिस्ट स्तर का ठहरने का ठिकाना (औसत ठहराव)। इसके मिट्टी के रखवाले सायना हैं: फ़ॉस्ट पत्थर की आँखों वाली मिट्टी की मूर्तियाँ।"
+ },
  "9c79e21f0d65": {
   "en": "If you are unfamiliar with Forway, then take a friend when you visit! Not that it's that violent, but like any big city, tourists can be easy pickings for people with bad intentions and suave speech, especially if they go to know sketchier parts. Also, don't be alarmed by how much nari gel people use. Fashion trends come and go, so if you have the money, why not participate as well? It might be the ticket to get into bed, and the pockets, of a socialite.",
   "t": "अगर तुम फ़ॉरवे को नहीं जानते, तो वहाँ जाते समय किसी दोस्त को साथ ले जाओ! ऐसा नहीं कि वह बहुत हिंसक है, पर हर बड़े शहर की तरह, सैलानी मीठी ज़ुबान वाले बुरी नीयत के लोगों का आसान शिकार हो सकते हैं, ख़ासकर अगर वे संदिग्ध कोनों में भटक जाएँ। और लोग जितनी नरी जेल इस्तेमाल करते हैं, उससे घबराना मत। फ़ैशन आते-जाते रहते हैं, तो अगर तुम्हारे पास पैसा है, तो तुम भी मज़ा क्यों न लो? यह किसी रईस औरत के बिस्तर, और जेब, तक तुम्हारा टिकट हो सकता है।"
@@ -914,6 +970,10 @@
  "9df882bae139": {
   "en": "Flatland",
   "t": "फ़्लैटलैंड"
+ },
+ "9e29c265eb05": {
+  "en": "<strong>Third Corner Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Belongs to one of the royal guilds. Nothing special, other than being a popular place.",
+  "t": "<strong>थर्ड कॉर्नर हॉस्टल:</strong> पर्ल स्तर का ठहरने का ठिकाना (हॉस्टल या सस्ता होटल)। शाही गिल्डों में से एक का है। लोकप्रिय होने के सिवा कुछ ख़ास नहीं।"
  },
  "9e97bca20e52": {
   "en": "<strong>Flatland Bathhouses:</strong> OutBalls and InBalls are the two most famous bathhouses, but there are a few more around.",
@@ -995,6 +1055,10 @@
   "en": "<strong>Rainy Waterfalls:</strong> when the Buhraies Plains were created, a double waterfall appeared, splitting the land between them into a spot the Wood People couldn't reach. The waterfalls are so big and tall they create clouds over the whole region.",
   "t": "<strong>बरसाती झरने:</strong> जब बुरेज़ मैदान बनाए गए, तो एक दोहरा झरना प्रकट हुआ, जिसने उनके बीच की ज़मीन को एक ऐसी जगह में बाँट दिया जहाँ वुड पीपल नहीं पहुँच सकते थे। झरने इतने बड़े और ऊँचे हैं कि पूरे इलाक़े पर बादल बना देते हैं।"
  },
+ "af37cd0aaa15": {
+  "en": "<strong>Lower Docks:</strong> the lower half of the city, connecting to the Sanbi Kingdom. Wet: if 1000% humidity were a thing, this place would be it. And the background noise of the waterfalls is something you either get used to, or it will drive you insane.",
+  "t": "<strong>निचले घाट:</strong> शहर का निचला आधा हिस्सा, जो सनबी राज्य से जुड़ता है। गीला: अगर 1000% नमी जैसी कोई चीज़ होती, तो वह यही जगह होती। और झरनों का पीछे चलता शोर, या तो उसकी आदत पड़ जाती है, या वह तुम्हें पागल कर देगा।"
+ },
  "af979cdc023d": {
   "en": "<strong>Picking Festival:</strong> every fall, when the Tastyleaf tree begins to shed its leaves, people from the four guilds compete to gather the most leaves, using wind Soul Energy to move them.",
   "t": "<strong>चुनाई उत्सव:</strong> हर पतझड़, जब टेस्टीलीफ़ पेड़ पत्तियाँ गिराने लगता है, चारों गिल्डों के लोग हवा की आत्मा-ऊर्जा से पत्तियाँ खिसकाते हुए सबसे ज़्यादा पत्तियाँ इकट्ठा करने की होड़ करते हैं।"
@@ -1046,6 +1110,10 @@
  "b7e9ec668ed5": {
   "en": "<strong>Names:</strong> like Tolerideme.",
   "t": "<strong>नाम:</strong> टॉलरिडीम जैसे।"
+ },
+ "b828b8128245": {
+  "en": "<strong>Storm-Proof Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). One of the original triangle buildings that survived the storms.",
+  "t": "<strong>स्टॉर्म-प्रूफ़ होटल:</strong> एक्वामरीन स्तर का ठहरने का ठिकाना (थोड़ा शानदार होटल)। तूफ़ानों से बची मूल त्रिकोण इमारतों में से एक।"
  },
  "ba6c9519c9f6": {
   "en": "<strong>Burial:</strong> the dead are shoved into the furnace: in their mindset, people are no different from animals.",
@@ -1159,6 +1227,10 @@
   "en": "<strong>Marriage and names:</strong> like the Freeish Kingdom, but the proposal is made with liters of Black Honey instead of fruit.",
   "t": "<strong>शादी और नाम:</strong> फ़्रीइश राज्य जैसे, पर प्रस्ताव फल के बजाय लीटरों काले शहद से किया जाता है।"
  },
+ "ce563b3c1912": {
+  "en": "<strong>Red Winga Statue:</strong> the only thing to see in Wingarest if you're a tourist, other than the small waterfall and the weird rocky formation Wingas love...",
+  "t": "<strong>रेड विंगा की मूर्ति:</strong> अगर तुम पर्यटक हो तो विंगारेस्ट में देखने लायक़ बस यही एक चीज़ है, छोटे झरने और उस अजीब चट्टानी बनावट के सिवा जो विंगा को बहुत पसंद है..."
+ },
  "d196cab74753": {
   "en": "<strong>Clothing:</strong> like Tolerideme.",
   "t": "<strong>कपड़े:</strong> टॉलरिडीम जैसे।"
@@ -1202,6 +1274,10 @@
  "d959a5281641": {
   "en": "Cities · #HusbandOutWorld",
   "t": "शहर · #HusbandOutWorld"
+ },
+ "d999dad69c62": {
+  "en": "<strong>Pathway Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Inside one of the two Pathway tunnels, closer to the entrance.",
+  "t": "<strong>पाथवे हॉस्टल:</strong> पर्ल स्तर का ठहरने का ठिकाना (हॉस्टल या सस्ता होटल)। दो रास्ता-सुरंगों में से एक के अंदर, प्रवेश के पास।"
  },
  "d9d40930fd92": {
   "en": "The village elders keep things afloat, since Forway doesn't seem to care much. <strong>Threats:</strong> not really, apart from the Wood People.",
@@ -1279,6 +1355,10 @@
   "en": "<strong>Economy:</strong> farming and selling desert goods. It's something of an adventurer town, with hotels, healers, etc.",
   "t": "<strong>अर्थव्यवस्था:</strong> खेती और रेगिस्तानी माल बेचना। यह कुछ-कुछ साहसियों का क़स्बा है, होटलों, वैद्यों वग़ैरह के साथ।"
  },
+ "eb9b8cfc9b3f": {
+  "en": "<strong>Sleepy Jona:</strong> famous for crafting the most comfortable beds in the kingdoms. Its beds are a place to sleep at amethyst level (average lodging).",
+  "t": "<strong>स्लीपी जोना:</strong> राज्यों के सबसे आरामदेह पलंग बनाने के लिए मशहूर। इसके बिस्तर एमेथिस्ट स्तर के ठहरने के ठिकाने (औसत ठहराव) जैसे हैं।"
+ },
  "ed52520d2d75": {
   "en": "In a way, it can be considered its own Kingdom, but its officials would vehemently deny that's the case. For them, Forway is a common ground for all kingdoms to trade freely, communicate clearly, and peacefully settle any issues. To that extent, Forway also keeps the peace by managing all cities outside a given Kingdom's permanently fixed sphere of influence.",
   "t": "एक तरह से इसे अपने आप में एक राज्य माना जा सकता है, पर इसके अधिकारी ज़ोर देकर इससे इनकार करेंगे। उनके लिए फ़ॉरवे एक साझी ज़मीन है जहाँ सारे राज्य खुलकर व्यापार कर सकें, साफ़-साफ़ बात कर सकें और हर विवाद शांति से सुलझा सकें। इसी सोच के साथ, फ़ॉरवे हर राज्य के स्थायी रूप से तय प्रभाव-क्षेत्र से बाहर के सभी शहरों का प्रबंधन करके शांति भी बनाए रखता है।"
@@ -1314,6 +1394,10 @@
  "f5211427144b": {
   "en": "<strong>Dry Wagon Inn:</strong> a road inn past the crossing, on the road to Freeish, run by a local family. Dry Wagon is just a name. Nothing special about it, other than they have great appetizers and Cocona dishes.",
   "t": "<strong>ड्राई वैगन इन:</strong> पार-घाट के आगे, फ़्रीइश की सड़क पर एक सड़क-किनारे की सराय, जिसे एक स्थानीय परिवार चलाता है। ड्राई वैगन बस एक नाम है। कुछ ख़ास नहीं, सिवाय इसके कि इनके ऐपेटाइज़र और कोकोना के पकवान ज़बरदस्त हैं।"
+ },
+ "f53cde86066a": {
+  "en": "<strong>Sticky Floor Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). The name is just a reference to black honey. The actual floor is surprisingly clean, as everyone is forced to remove their boots and wash their stuff at the entrance hall.",
+  "t": "<strong>स्टिकी फ़्लोर हॉस्टल:</strong> पर्ल स्तर का ठहरने का ठिकाना (हॉस्टल या सस्ता होटल)। नाम बस काले शहद की ओर इशारा है। असली फ़र्श हैरानी की हद तक साफ़ है, क्योंकि हर किसी को प्रवेश-कक्ष में अपने जूते उतारने और सामान धोने पड़ते हैं।"
  },
  "f5d6c7063c2a": {
   "en": "<strong>Forway Palace:</strong> also known as the Black Tower: the giant tower at the city center, where all business and administration flows through. People casually call it the Forway castle. Entering requires a badge. The lower floors are the embassy, the upper floors are restricted to Sapphire adventurers and kingdom and city officials, and underground is research and experimentation. They cross-check names against books and other people if they suspect someone.",
@@ -1358,6 +1442,10 @@
  "fe2c69944d77": {
   "en": "<strong>Crime and law:</strong> sorted out among the people. When things get hairy, Sapphire adventurers are sent in to stop it, and Amethysts are sent regularly to help the guards rotating through the city.",
   "t": "<strong>अपराध और क़ानून:</strong> लोगों के बीच सुलझाए जाते हैं। जब बात बिगड़ जाए, तो उसे रोकने के लिए सफ़ायर साहसी भेजे जाते हैं, और शहर में बारी-बारी से आने वाले पहरेदारों की मदद के लिए एमेथिस्ट नियमित रूप से भेजे जाते हैं।"
+ },
+ "fe4c6ee23f85": {
+  "en": "<strong>Halfway Inn (#5):</strong> a cheap inn and restaurant with a couples' discount for taking the stairs together. A place to sleep at amethyst level (average lodging).",
+  "t": "<strong>आधे रास्ते की सराय (#5):</strong> एक सस्ती सराय और भोजनालय, साथ में सीढ़ियाँ चढ़ने वाले जोड़ों के लिए छूट के साथ। एमेथिस्ट स्तर का ठहरने का ठिकाना (औसत ठहराव)।"
  },
  "ffe789ac0469": {
   "en": "The tree is massive, so at first everyone shared it. But as the city grew, so did the number of people who wanted to own and profit from it, and people from different guilds banded together into new guilds to seize control of the tree. Forway kind of turns a blind eye, as long as the tree isn't harmed.",

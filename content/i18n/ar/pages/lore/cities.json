@@ -35,6 +35,10 @@
   "en": "<strong>Crime and law:</strong> similar to Forway Law, but with the presumption of guilt until proven innocent. Many people avoid the city because of this law, and how easily locals abuse it over trivial matters.",
   "t": "<strong>الجريمة والقانون:</strong> شبيهة بقانون فورواي، لكن مع افتراض الإدانة حتى تثبت البراءة. يتجنب كثيرون المدينة بسبب هذا القانون، وسهولة إساءة السكان المحليين استخدامه في أمور تافهة."
  },
+ "0416bc8e31cd": {
+  "en": "<strong>Above the Clouds Hotel (#2):</strong> a rich hotel with spectacular views of the clouds. A place to sleep at aquamarine level (a fancier hotel).",
+  "t": "<strong>فندق فوق السحاب (#2):</strong> فندق فاخر بإطلالات مذهلة على السحب. مكان للنوم بمستوى الأكوامارين (فندق أفخم)."
+ },
  "05d6b2b74b9e": {
   "en": "<strong>Waterfall Grand Race:</strong> every summer, a race to see who reaches Sanbi fastest after jumping off the docks at the foot of the waterfall and swimming downstream. Soul Energy of any kind and intensity is allowed, and so is any clothing; you can't harm others, and your body is yours to enhance as you like. The record holder is a female Darfaries, at 13.5 hours.",
   "t": "<strong>سباق ووترفول الكبير:</strong> في كل صيف، سباق لمعرفة من يصل إلى سانبي أسرع بعد القفز من الأرصفة عند سفح الشلال والسباحة مع التيار. يُسمح بطاقة الروح بأي نوع وشدة، وبأي ملابس؛ لا يجوز لك إيذاء الآخرين، وجسدك ملكك تعززه كما تشاء. حاملة الرقم القياسي دارفاريس أنثى، بـ13.5 ساعة."
@@ -175,6 +179,10 @@
   "en": "<strong>Marriage:</strong> mixed. Some marry by their own customs, going to the palace to speak with their kingdom or city representative. A growing trend is contract marriage between money-hungry people.",
   "t": "<strong>الزواج:</strong> مختلط. يتزوج بعضهم بعاداتهم، ذاهبين إلى القصر للتحدث مع ممثل مملكتهم أو مدينتهم. والاتجاه المتنامي هو زواج العقود بين الطامعين في المال."
  },
+ "22d4f970062e": {
+  "en": "<strong>Lazy Morning Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). It uses Sleepy Jona's beds. There's no hard check-in or check-out: just make sure to leave before the other guests check in in the afternoon. If you overstay, you will get charged extra.",
+  "t": "<strong>فندق الصباح الكسول:</strong> مكان للنوم بمستوى الأكوامارين (فندق أفخم). يستعمل أسرّة جونا الناعس. لا موعد صارم لتسجيل الدخول أو الخروج: فقط احرص على المغادرة قبل أن يسجّل النزلاء الآخرون دخولهم بعد الظهر. وإن أطلت الإقامة، تدفع رسومًا إضافية."
+ },
  "24504900d644": {
   "en": "<strong>Education:</strong> like Forway.",
   "t": "<strong>التعليم:</strong> مثل فورواي."
@@ -194,6 +202,14 @@
  "27bbd2aa3731": {
   "en": "<strong>Economy:</strong> mining.",
   "t": "<strong>الاقتصاد:</strong> التعدين."
+ },
+ "2865e8b9900b": {
+  "en": "<strong>Hive View Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). Owned by the Bloody Honey guild.",
+  "t": "<strong>فندق إطلالة الخلية:</strong> مكان للنوم بمستوى الأكوامارين (فندق أفخم). تملكه نقابة بلودي هوني."
+ },
+ "28d14e096da0": {
+  "en": "<strong>Longing for Sun Hotel (#3):</strong> one of the cheapest hotels around: no windows, just a rough painting of the sun where the windows used to be. A place to sleep at pearl level (a hostel or cheap hotel).",
+  "t": "<strong>فندق الحنين إلى الشمس (#3):</strong> من أرخص الفنادق على الإطلاق: بلا نوافذ، فقط رسم خشن للشمس حيث كانت النوافذ. مكان للنوم بمستوى البيرل (نُزل شبابي أو فندق رخيص)."
  },
  "290979e4143a": {
   "en": "<strong>Clothing:</strong> similar to Tolerideme.",
@@ -219,13 +235,25 @@
   "en": "<strong>Threats:</strong> the occasional drunk, pervert or bandit, or all three in one person; and adventurers investigating something a Flatland guild didn't hide well enough.",
   "t": "<strong>التهديدات:</strong> السكران أو المنحرف أو اللص بين حين وآخر، أو الثلاثة في شخص واحد؛ والمغامرون الذين يحققون في شيء لم تخفه نقابة من فلاتلاند جيدًا بما يكفي."
  },
+ "2c1a5e6de77d": {
+  "en": "<strong>Same Hour Inn:</strong> a place to sleep at amethyst level (average lodging). Everything is synced for guests. It's a tradition of sorts: you don't have to follow it, but some go out of their way to visit because of the novelty.",
+  "t": "<strong>نُزل الساعة نفسها:</strong> مكان للنوم بمستوى الأميثيست (سكن متوسط). كل شيء مضبوط على الساعة نفسها للنزلاء. إنه تقليد من نوع ما: لست مضطرًا لاتباعه، لكن بعضهم يتكبد عناء زيارته من أجل الطرافة."
+ },
  "2ca032c0016d": {
   "en": "<strong>Marriage:</strong> made official by the village leader. Then the couple (who must buy or build a house first) goes to the House of Bruntos to bond with one and bring it home.",
   "t": "<strong>الزواج:</strong> يجعله رسميًا زعيم القرية. ثم يذهب الزوجان (اللذان يجب أن يشتريا بيتًا أو يبنياه أولًا) إلى بيت البرونتوس ليرتبطا بواحد ويأخذاه إلى البيت."
  },
+ "2df3f8d35e24": {
+  "en": "<strong>Fallen Leaf Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). On South Ground. Only busy in the fall.",
+  "t": "<strong>نُزل الورقة الساقطة:</strong> مكان للنوم بمستوى البيرل (نُزل شبابي أو فندق رخيص). في الأرض الجنوبية. لا يزدحم إلا في الخريف."
+ },
  "2fbb374b68bd": {
   "en": "Statues of the land's beasts and fauna stand around, with eyes of pure Fost stone and bodies of mud. The Sayna is one of the most powerful humanoids. Most people wear simple, plain clothing, and richer people wear gold accessories. They're shy by nature, especially with foreigners, very clean, and drenched in perfume. Pharaohs can only marry their brothers or sisters. Boots and sandals are left outside the home.",
   "t": "تنتصب تماثيل وحوش الأرض وحيواناتها في الأرجاء، بعيون من حجر فوست الخالص وأجساد من الطين. الساينا من أقوى أشباه البشر. يرتدي معظم الناس ملابس بسيطة عادية، ويرتدي الأثرياء إكسسوارات ذهبية. خجولون بطبعهم، خاصة مع الأجانب، نظيفون جدًا، ومغمورون بالعطر. لا يستطيع الفراعنة الزواج إلا من إخوتهم أو أخواتهم. تُترك الأحذية والصنادل خارج البيت."
+ },
+ "2fc37aeebf4f": {
+  "en": "<strong>Spent Sapphire Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). Built with the large sapphire the Big Rock guild found and spent.",
+  "t": "<strong>فندق السافاير المنفَق:</strong> مكان للنوم بمستوى الأكوامارين (فندق أفخم). بُني بالسافاير الكبيرة التي وجدتها نقابة بيغ روك وأنفقتها."
  },
  "305e211fa391": {
   "en": "<strong>Clothing:</strong> simple things, for the dense, muggy forest.",
@@ -243,6 +271,10 @@
   "en": "<strong>The Fivs:</strong> the transportation guild that moves the Lonllows. It has no proper name: \"Fivs\" became the shorthand because they were the last (fifth) guild welcomed in, and the farming guilds kind of put themselves above them.",
   "t": "<strong>ذا فيفز:</strong> نقابة النقل التي تنقل اللونلو. ليس لها اسم حقيقي: صار «فيفز» الاختصار لأنهم كانوا آخر نقابة (الخامسة) تُقبل، وجعلت النقابات الزراعية نفسها فوقهم نوعًا ما."
  },
+ "33366376bd94": {
+  "en": "<strong>Black Mead Inn:</strong> a place to sleep at amethyst level (average lodging). It makes its own black mead, and it is a stop on the Drunken Sweet Sting Festival's bar-hop.",
+  "t": "<strong>نُزل شراب العسل الأسود:</strong> مكان للنوم بمستوى الأميثيست (سكن متوسط). يصنع شراب البلاك ميد الخاص به، وهو محطة في جولة الحانات لمهرجان السويت ستينغ السكران."
+ },
  "33d99825d022": {
   "en": "<strong>Marriage and names:</strong> like the Freeish Kingdom, but a marriage proposal is made with the game they're proudest of instead of fruit.",
   "t": "<strong>الزواج والأسماء:</strong> مثل مملكة فريئيش، لكن طلب الزواج يُقدَّم بالطريدة التي يفخرون بها أكثر بدلًا من الفاكهة."
@@ -254,6 +286,10 @@
  "358ad909843a": {
   "en": "<strong>Marriage:</strong> in the Triangle Cathedral, with both people's guilds present.",
   "t": "<strong>الزواج:</strong> في كاتدرائية المثلث، بحضور نقابتي الطرفين."
+ },
+ "35ab0207b90f": {
+  "en": "<strong>Upper Docks:</strong> the upper half of Waterfall city, connecting to Tolerideme by boat. A famous fact: if you miss the docks, you'll have the longest thrill ride of your life, as your boat goes down the nearby waterfall and splats a long way down.",
+  "t": "<strong>الأرصفة العليا:</strong> النصف العلوي من مدينة ووترفول، يتصل بتوليريديمي بالقارب. حقيقة شهيرة: إن فاتتك الأرصفة، ستخوض أطول رحلة إثارة في حياتك، إذ ينزل قاربك الشلال القريب ويرتطم بعيدًا في الأسفل."
  },
  "35b259290ec3": {
   "en": "Food",
@@ -334,6 +370,10 @@
  "41fa99625841": {
   "en": "<strong>End Lake (a.k.a. the Shitter):</strong> a man-made lake south of the city center where Forway's sewage is dumped, since there's too much to handle with Soul Energy alone.",
   "t": "<strong>إند ليك (المعروفة أيضًا بالمرحاض):</strong> بحيرة من صنع الإنسان جنوب مركز المدينة تُلقى فيها مجاري فورواي، لأنها أكثر من أن تُعالج بطاقة الروح وحدها."
+ },
+ "43a1578d35d2": {
+  "en": "<strong>Glowing Tree Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). The rooms face the tree, to watch it light up in the rain. The four guilds have equal control of it, to prevent the in-fighting from ruining this source of income.",
+  "t": "<strong>فندق الشجرة المضيئة:</strong> مكان للنوم بمستوى الأكوامارين (فندق أفخم). الغرف تطل على الشجرة، لمشاهدتها تتوهج تحت المطر. النقابات الأربع تتحكم فيه بالتساوي، كي لا تدمر الخلافات الداخلية مصدر الدخل هذا."
  },
  "4410418c5bee": {
   "en": "Mostly humans, some Darfaries, and some adventurers who settled here for Winga hunting. No real beliefs, just respect for their food source. They have Tolerideme's laziness: everything is chill and calm, and everyone is sleepy all the time, without a care in the world. It feels like a dreamy little town lost in time, a remote corner at the end of the road, a long ride from anywhere, where the days drift by, people linger at the market, and nobody hurries for anything.",
@@ -575,6 +615,10 @@
   "en": "<strong>Pickled Winga Eggs:</strong> Wingarest's famous food: fresh Winga eggs pickled with special seasonings. About 1 Pearl an egg pickled for half a year, about 2 Pearls for a year.",
   "t": "<strong>بيض الوينغا المخلل:</strong> طعام وينغاريست الشهير: بيض وينغا طازج مخلل بتوابل خاصة. نحو 1 بيرل للبيضة المخللة نصف عام، ونحو 2 بيرل لعام."
  },
+ "69e1b82de853": {
+  "en": "<strong>Mud Hole Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Inside the Great Cluster's old mud houses, shared with the Wingas. It tends to be noisy all day long, and some Wingas can be like cats, just dropping their weight on you and expecting you to behave like a warm bed for them (and if you are a dick to them, you will get kicked out).",
+  "t": "<strong>نُزل حفرة الطين:</strong> مكان للنوم بمستوى البيرل (نُزل شبابي أو فندق رخيص). داخل بيوت الطين القديمة في التجمع الكبير، مشتركًا مع الوينغا. يميل إلى الضجيج طوال اليوم، وبعض الوينغا يشبهون القطط، يلقون بثقلهم عليك ويتوقعون أن تتصرف كسرير دافئ لهم (وإن كنت وغدًا معهم، ستُطرد)."
+ },
  "6a904b823b54": {
   "en": "Forway city emblem: a silver-ringed disc split into tan, red, blue and green sections with a mountain, wheat, a fish and a branching line around a pearl.",
   "t": "شعار مدينة فورواي: قرص بحلقة فضية مقسّم إلى أقسام سمراء وحمراء وزرقاء وخضراء، فيها جبل وقمح وسمكة وخط متفرع حول لؤلؤة."
@@ -646,6 +690,10 @@
  "73d3ae245f3c": {
   "en": "Triangle",
   "t": "ترايانغل"
+ },
+ "743c3b5c48f2": {
+  "en": "<strong>Drenched in Perfume Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). The place smells of perfume, and they sell a great collection of them.",
+  "t": "<strong>فندق الغارق في العطر:</strong> مكان للنوم بمستوى الأكوامارين (فندق أفخم). تفوح من المكان رائحة العطور، ويبيعون تشكيلة رائعة منها."
  },
  "7493b9bf6414": {
   "en": "<strong>Names:</strong> Egyptian.",
@@ -819,6 +867,10 @@
   "en": "<strong>All In Inn:</strong> a place to sleep at amethyst level (average lodging). Tied to the Falling Rock Tavern. A guest can gamble for the room.",
   "t": "<strong>نُزل الكل أو لا شيء:</strong> مكان للنوم بمستوى الأميثيست (سكن متوسط). مرتبط بحانة الصخرة الساقطة. يستطيع النزيل أن يقامر على غرفته."
  },
+ "916d1a9db0dd": {
+  "en": "<strong>WhiteLeaf Hotel/Tavern (#6):</strong> one of the area's first hotels. It expanded, added a tavern, and set itself apart with Wozefaries and humans dancing around wearing nothing but preserved white leaves. A place to sleep at amethyst level (average lodging).",
+  "t": "<strong>فندق/حانة وايت ليف (#6):</strong> من أوائل فنادق المنطقة. توسّع، وأضاف حانة، وتميّز بووزيفاريس وبشر يرقصون في الأرجاء لا يرتدون إلا أوراقًا بيضاء محفوظة. مكان للنوم بمستوى الأميثيست (سكن متوسط)."
+ },
  "926dbe8a1db4": {
   "en": "<strong>Hot in the Cold:</strong> every Asa, a food festival around the Skin Peeler Geyser.",
   "t": "<strong>حار في البرد:</strong> في كل آسا، مهرجان طعام حول نبع سكين بيلر الحار."
@@ -895,6 +947,10 @@
   "en": "<strong>House of Bruntos (#1):</strong> a house that unbonded Bruntos have all to themselves, where humans and Bruntos come to bond. If a bond forms, the Brunto moves into the human's home. Adventurers can do the same, and if they bond with a Brunto, they can take it along as a companion for free (a decision made to boost tourism, though it rarely happens). Inside stands a 20-meter wooden statue of the Bruntos who taught them to plant Lonllows and hide from the Lishies.",
   "t": "<strong>بيت البرونتوس (#1):</strong> بيت للبرونتوس غير المرتبطين وحدهم، يأتيه البشر والبرونتوس ليرتبطوا. إن تكوّنت رابطة، ينتقل البرونتو إلى بيت الإنسان. ويستطيع المغامرون فعل الشيء نفسه، وإن ارتبطوا ببرونتو، يمكنهم أخذه رفيقًا مجانًا (قرار اتُّخذ لتنشيط السياحة، وإن كان نادرًا ما يحدث). في الداخل يقف تمثال خشبي بارتفاع 20 مترًا للبرونتوس الذين علّموهم زراعة اللونلو والاختباء من الليشيس."
  },
+ "9af9ed5762b8": {
+  "en": "<strong>Fost Eye Inn:</strong> a place to sleep at amethyst level (average lodging). Its mud protectors are Saynas: mud figures with Fost stone eyes.",
+  "t": "<strong>نُزل عين فوست:</strong> مكان للنوم بمستوى الأميثيست (سكن متوسط). حُرّاسه الطينيون هم الساينا: تماثيل طينية بعيون من حجر فوست."
+ },
  "9c79e21f0d65": {
   "en": "If you are unfamiliar with Forway, then take a friend when you visit! Not that it's that violent, but like any big city, tourists can be easy pickings for people with bad intentions and suave speech, especially if they go to know sketchier parts. Also, don't be alarmed by how much nari gel people use. Fashion trends come and go, so if you have the money, why not participate as well? It might be the ticket to get into bed, and the pockets, of a socialite.",
   "t": "إن لم تكن تعرف فورواي، فخذ صديقًا معك حين تزورها! ليست عنيفة إلى هذا الحد، لكن مثل أي مدينة كبيرة، قد يكون السياح فريسة سهلة لذوي النوايا السيئة والكلام المعسول، خاصة إن تعرّفوا على الأجزاء الأكثر ريبة. ولا تنزعج من كثرة استخدام الناس لهلام ناري. صيحات الموضة تأتي وتذهب، فإن كان لديك المال، فلماذا لا تشارك أيضًا؟ قد تكون تذكرتك إلى فراش أحد وجهاء المجتمع وجيوبه."
@@ -914,6 +970,10 @@
  "9df882bae139": {
   "en": "Flatland",
   "t": "فلاتلاند"
+ },
+ "9e29c265eb05": {
+  "en": "<strong>Third Corner Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Belongs to one of the royal guilds. Nothing special, other than being a popular place.",
+  "t": "<strong>نُزل الركن الثالث:</strong> مكان للنوم بمستوى البيرل (نُزل شبابي أو فندق رخيص). يعود لإحدى النقابات الملكية. لا شيء مميز فيه سوى أنه مكان رائج."
  },
  "9e97bca20e52": {
   "en": "<strong>Flatland Bathhouses:</strong> OutBalls and InBalls are the two most famous bathhouses, but there are a few more around.",
@@ -995,6 +1055,10 @@
   "en": "<strong>Rainy Waterfalls:</strong> when the Buhraies Plains were created, a double waterfall appeared, splitting the land between them into a spot the Wood People couldn't reach. The waterfalls are so big and tall they create clouds over the whole region.",
   "t": "<strong>الشلالات الممطرة:</strong> حين أُنشئت سهول البورايس، ظهر شلال مزدوج، قسّم الأرض بينهما إلى بقعة لا يصل إليها الوود بيبول. الشلالات كبيرة وعالية لدرجة أنها تصنع سحبًا فوق المنطقة كلها."
  },
+ "af37cd0aaa15": {
+  "en": "<strong>Lower Docks:</strong> the lower half of the city, connecting to the Sanbi Kingdom. Wet: if 1000% humidity were a thing, this place would be it. And the background noise of the waterfalls is something you either get used to, or it will drive you insane.",
+  "t": "<strong>الأرصفة السفلى:</strong> النصف السفلي من المدينة، يتصل بمملكة سانبي. رطب: لو كان هناك شيء اسمه رطوبة 1000%، لكان هذا المكان. وضجيج الشلالات في الخلفية إما أن تعتاده، أو سيصيبك بالجنون."
+ },
  "af979cdc023d": {
   "en": "<strong>Picking Festival:</strong> every fall, when the Tastyleaf tree begins to shed its leaves, people from the four guilds compete to gather the most leaves, using wind Soul Energy to move them.",
   "t": "<strong>مهرجان القطف:</strong> في كل خريف، حين تبدأ شجرة التيستي ليف بإسقاط أوراقها، يتنافس الناس من النقابات الأربع على جمع أكبر عدد من الأوراق، مستخدمين طاقة روح الريح لتحريكها."
@@ -1046,6 +1110,10 @@
  "b7e9ec668ed5": {
   "en": "<strong>Names:</strong> like Tolerideme.",
   "t": "<strong>الأسماء:</strong> مثل توليريديمي."
+ },
+ "b828b8128245": {
+  "en": "<strong>Storm-Proof Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). One of the original triangle buildings that survived the storms.",
+  "t": "<strong>فندق الصامد للعواصف:</strong> مكان للنوم بمستوى الأكوامارين (فندق أفخم). أحد المباني المثلثة الأصلية التي نجت من العواصف."
  },
  "ba6c9519c9f6": {
   "en": "<strong>Burial:</strong> the dead are shoved into the furnace: in their mindset, people are no different from animals.",
@@ -1159,6 +1227,10 @@
   "en": "<strong>Marriage and names:</strong> like the Freeish Kingdom, but the proposal is made with liters of Black Honey instead of fruit.",
   "t": "<strong>الزواج والأسماء:</strong> مثل مملكة فريئيش، لكن الطلب يُقدَّم بلترات من العسل الأسود بدلًا من الفاكهة."
  },
+ "ce563b3c1912": {
+  "en": "<strong>Red Winga Statue:</strong> the only thing to see in Wingarest if you're a tourist, other than the small waterfall and the weird rocky formation Wingas love...",
+  "t": "<strong>تمثال ريد وينغا:</strong> الشيء الوحيد الذي يُرى في وينغاريست إن كنت سائحًا، سوى الشلال الصغير والتكوين الصخري الغريب الذي يعشقه الوينغا..."
+ },
  "d196cab74753": {
   "en": "<strong>Clothing:</strong> like Tolerideme.",
   "t": "<strong>الملابس:</strong> مثل توليريديمي."
@@ -1202,6 +1274,10 @@
  "d959a5281641": {
   "en": "Cities · #HusbandOutWorld",
   "t": "المدن · #HusbandOutWorld"
+ },
+ "d999dad69c62": {
+  "en": "<strong>Pathway Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Inside one of the two Pathway tunnels, closer to the entrance.",
+  "t": "<strong>نُزل الممر:</strong> مكان للنوم بمستوى البيرل (نُزل شبابي أو فندق رخيص). داخل أحد نفقَي الممر، قريبًا من المدخل."
  },
  "d9d40930fd92": {
   "en": "The village elders keep things afloat, since Forway doesn't seem to care much. <strong>Threats:</strong> not really, apart from the Wood People.",
@@ -1279,6 +1355,10 @@
   "en": "<strong>Economy:</strong> farming and selling desert goods. It's something of an adventurer town, with hotels, healers, etc.",
   "t": "<strong>الاقتصاد:</strong> الزراعة وبيع سلع الصحراء. إنها أشبه ببلدة مغامرين، فيها فنادق ومعالجون وغير ذلك."
  },
+ "eb9b8cfc9b3f": {
+  "en": "<strong>Sleepy Jona:</strong> famous for crafting the most comfortable beds in the kingdoms. Its beds are a place to sleep at amethyst level (average lodging).",
+  "t": "<strong>جونا الناعس:</strong> مشهور بصنع أكثر الأسرّة راحة في الممالك. أسرّته بمستوى مكان للنوم من الأميثيست (سكن متوسط)."
+ },
  "ed52520d2d75": {
   "en": "In a way, it can be considered its own Kingdom, but its officials would vehemently deny that's the case. For them, Forway is a common ground for all kingdoms to trade freely, communicate clearly, and peacefully settle any issues. To that extent, Forway also keeps the peace by managing all cities outside a given Kingdom's permanently fixed sphere of influence.",
   "t": "يمكن اعتبارها بمعنى ما مملكة قائمة بذاتها، لكن مسؤوليها سينكرون ذلك بشدة. فبالنسبة لهم، فورواي أرض مشتركة لكل الممالك لتتاجر بحرية وتتواصل بوضوح وتحل أي مشكلات سلميًا. وفي هذا الإطار، تحفظ فورواي السلام أيضًا بإدارة كل المدن الواقعة خارج نطاق النفوذ الثابت الدائم لكل مملكة."
@@ -1314,6 +1394,10 @@
  "f5211427144b": {
   "en": "<strong>Dry Wagon Inn:</strong> a road inn past the crossing, on the road to Freeish, run by a local family. Dry Wagon is just a name. Nothing special about it, other than they have great appetizers and Cocona dishes.",
   "t": "<strong>نُزل العربة الجافة:</strong> نُزل طريق بعد المعبر، على الطريق إلى فريئيش، تديره عائلة محلية. «العربة الجافة» مجرد اسم. لا شيء مميز فيه، سوى أن لديهم مقبلات رائعة وأطباق كوكونا."
+ },
+ "f53cde86066a": {
+  "en": "<strong>Sticky Floor Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). The name is just a reference to black honey. The actual floor is surprisingly clean, as everyone is forced to remove their boots and wash their stuff at the entrance hall.",
+  "t": "<strong>نُزل الأرضية اللزجة:</strong> مكان للنوم بمستوى البيرل (نُزل شبابي أو فندق رخيص). الاسم مجرد إشارة إلى العسل الأسود. أما الأرضية الحقيقية فنظيفة على نحو مدهش، لأن الجميع مجبرون على خلع أحذيتهم وغسل أغراضهم في قاعة المدخل."
  },
  "f5d6c7063c2a": {
   "en": "<strong>Forway Palace:</strong> also known as the Black Tower: the giant tower at the city center, where all business and administration flows through. People casually call it the Forway castle. Entering requires a badge. The lower floors are the embassy, the upper floors are restricted to Sapphire adventurers and kingdom and city officials, and underground is research and experimentation. They cross-check names against books and other people if they suspect someone.",
@@ -1358,6 +1442,10 @@
  "fe2c69944d77": {
   "en": "<strong>Crime and law:</strong> sorted out among the people. When things get hairy, Sapphire adventurers are sent in to stop it, and Amethysts are sent regularly to help the guards rotating through the city.",
   "t": "<strong>الجريمة والقانون:</strong> يُسوّى بين الناس. وحين تتعقد الأمور، يُرسل مغامرو السافاير لإيقافها، ويُرسل مغامرو الأميثيست بانتظام لمساعدة الحراس المتناوبين على المدينة."
+ },
+ "fe4c6ee23f85": {
+  "en": "<strong>Halfway Inn (#5):</strong> a cheap inn and restaurant with a couples' discount for taking the stairs together. A place to sleep at amethyst level (average lodging).",
+  "t": "<strong>نُزل منتصف الطريق (#5):</strong> نُزل ومطعم رخيص مع خصم للأزواج لصعود الدرج معًا. مكان للنوم بمستوى الأميثيست (سكن متوسط)."
  },
  "ffe789ac0469": {
   "en": "The tree is massive, so at first everyone shared it. But as the city grew, so did the number of people who wanted to own and profit from it, and people from different guilds banded together into new guilds to seize control of the tree. Forway kind of turns a blind eye, as long as the tree isn't harmed.",

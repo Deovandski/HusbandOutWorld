@@ -35,6 +35,10 @@
   "en": "<strong>Crime and law:</strong> similar to Forway Law, but with the presumption of guilt until proven innocent. Many people avoid the city because of this law, and how easily locals abuse it over trivial matters.",
   "t": "<strong>犯罪と法：</strong>フォーウェイ法に似ているが、無実が証明されるまでは有罪と推定される。この法律と、地元民がささいなことでそれをいとも簡単に悪用するせいで、多くの人々がこの街を避けている。"
  },
+ "0416bc8e31cd": {
+  "en": "<strong>Above the Clouds Hotel (#2):</strong> a rich hotel with spectacular views of the clouds. A place to sleep at aquamarine level (a fancier hotel).",
+  "t": "<strong>アバブ・ザ・クラウズ・ホテル（#2）：</strong>雲の壮観な眺めが楽しめる、豪華なホテル。アクアマリンランクの宿（高めのホテル）。"
+ },
  "05d6b2b74b9e": {
   "en": "<strong>Waterfall Grand Race:</strong> every summer, a race to see who reaches Sanbi fastest after jumping off the docks at the foot of the waterfall and swimming downstream. Soul Energy of any kind and intensity is allowed, and so is any clothing; you can't harm others, and your body is yours to enhance as you like. The record holder is a female Darfaries, at 13.5 hours.",
   "t": "<strong>ウォーターフォール・グランドレース：</strong>毎年夏に、滝のふもとの船着き場から飛び込んで下流へ泳ぎ、誰がいちばん速くサンビにたどり着くかを競うレース。どんな種類と強さの魂のエネルギーも使ってよく、どんな服装でもいい。ほかの人を傷つけてはいけないが、自分の体は好きなように強化してかまわない。記録保持者はダルファリエスの女性で、13.5 時間だ。"
@@ -175,6 +179,10 @@
   "en": "<strong>Marriage:</strong> mixed. Some marry by their own customs, going to the palace to speak with their kingdom or city representative. A growing trend is contract marriage between money-hungry people.",
   "t": "<strong>結婚：</strong>さまざま。自分たちの習わしで結婚する者もいて、宮殿へ行って自分の王国か都市の代表者と話す。増えつつある流行は、金に飢えた者同士の契約結婚だ。"
  },
+ "22d4f970062e": {
+  "en": "<strong>Lazy Morning Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). It uses Sleepy Jona's beds. There's no hard check-in or check-out: just make sure to leave before the other guests check in in the afternoon. If you overstay, you will get charged extra.",
+  "t": "<strong>レイジー・モーニング・ホテル：</strong>アクアマリンランクの宿（高めのホテル）。スリーピー・ジョナのベッドを使っている。チェックインやチェックアウトの決まった時刻はない。午後にほかの客がチェックインする前に出ればいいだけだ。長居しすぎると追加料金を取られる。"
+ },
  "24504900d644": {
   "en": "<strong>Education:</strong> like Forway.",
   "t": "<strong>教育：</strong>フォーウェイと同じ。"
@@ -194,6 +202,14 @@
  "27bbd2aa3731": {
   "en": "<strong>Economy:</strong> mining.",
   "t": "<strong>経済：</strong>採掘。"
+ },
+ "2865e8b9900b": {
+  "en": "<strong>Hive View Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). Owned by the Bloody Honey guild.",
+  "t": "<strong>ハイブ・ビュー・ホテル：</strong>アクアマリンランクの宿（高めのホテル）。ブラッディ・ハニー・ギルドの持ち物。"
+ },
+ "28d14e096da0": {
+  "en": "<strong>Longing for Sun Hotel (#3):</strong> one of the cheapest hotels around: no windows, just a rough painting of the sun where the windows used to be. A place to sleep at pearl level (a hostel or cheap hotel).",
+  "t": "<strong>ロンギング・フォー・サン・ホテル（#3）：</strong>このあたりで最も安いホテルのひとつ。窓はなく、かつて窓があったところに太陽の雑な絵が描いてあるだけだ。パールランクの宿（ホステルや安ホテル）。"
  },
  "290979e4143a": {
   "en": "<strong>Clothing:</strong> similar to Tolerideme.",
@@ -219,13 +235,25 @@
   "en": "<strong>Threats:</strong> the occasional drunk, pervert or bandit, or all three in one person; and adventurers investigating something a Flatland guild didn't hide well enough.",
   "t": "<strong>脅威：</strong>ときどき現れる酔っぱらい、変態、盗賊、あるいはその三つを兼ねた一人。それに、フラットランドのギルドが隠しきれなかった何かを調べている冒険者たち。"
  },
+ "2c1a5e6de77d": {
+  "en": "<strong>Same Hour Inn:</strong> a place to sleep at amethyst level (average lodging). Everything is synced for guests. It's a tradition of sorts: you don't have to follow it, but some go out of their way to visit because of the novelty.",
+  "t": "<strong>セイム・アワー・イン：</strong>アメジストランクの宿（ふつうの宿）。客のためにすべてが同じ時刻に合わせてある。一種の伝統で、従わなくてもいいが、物珍しさからわざわざ訪れる人もいる。"
+ },
  "2ca032c0016d": {
   "en": "<strong>Marriage:</strong> made official by the village leader. Then the couple (who must buy or build a house first) goes to the House of Bruntos to bond with one and bring it home.",
   "t": "<strong>結婚：</strong>村の長によって正式なものになる。それから夫婦（先に家を買うか建てなければならない）はハウス・オブ・ブルントスへ行き、一匹と絆を結んで家に連れて帰る。"
  },
+ "2df3f8d35e24": {
+  "en": "<strong>Fallen Leaf Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). On South Ground. Only busy in the fall.",
+  "t": "<strong>フォールン・リーフ・ホステル：</strong>パールランクの宿（ホステルや安ホテル）。サウス・グラウンドにある。混むのは秋だけ。"
+ },
  "2fbb374b68bd": {
   "en": "Statues of the land's beasts and fauna stand around, with eyes of pure Fost stone and bodies of mud. The Sayna is one of the most powerful humanoids. Most people wear simple, plain clothing, and richer people wear gold accessories. They're shy by nature, especially with foreigners, very clean, and drenched in perfume. Pharaohs can only marry their brothers or sisters. Boots and sandals are left outside the home.",
   "t": "この地の魔獣や動物の像があちこちに立っていて、目は純粋なフォストストーン、体は泥でできている。サイナは最も強力な人型の一種だ。ほとんどの人は簡素で地味な服を着ていて、裕福な人々は金の装飾品を身につける。生まれつき内気で、とくによそ者には内気で、とても清潔で、香水をたっぷりつけている。ファラオは兄弟姉妹としか結婚できない。ブーツやサンダルは家の外に置いておく。"
+ },
+ "2fc37aeebf4f": {
+  "en": "<strong>Spent Sapphire Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). Built with the large sapphire the Big Rock guild found and spent.",
+  "t": "<strong>スペント・サファイア・ホテル：</strong>アクアマリンランクの宿（高めのホテル）。ビッグ・ロック・ギルドが見つけて使った大きなサファイアで建てられた。"
  },
  "305e211fa391": {
   "en": "<strong>Clothing:</strong> simple things, for the dense, muggy forest.",
@@ -243,6 +271,10 @@
   "en": "<strong>The Fivs:</strong> the transportation guild that moves the Lonllows. It has no proper name: \"Fivs\" became the shorthand because they were the last (fifth) guild welcomed in, and the farming guilds kind of put themselves above them.",
   "t": "<strong>ザ・ファイヴズ：</strong>ロンロウを運ぶ輸送ギルド。正式な名前はない。最後に（五番目に）迎え入れられたギルドなので「ファイヴズ」が略称になり、農業ギルドたちはなんとなく自分たちを彼らより上に置いている。"
  },
+ "33366376bd94": {
+  "en": "<strong>Black Mead Inn:</strong> a place to sleep at amethyst level (average lodging). It makes its own black mead, and it is a stop on the Drunken Sweet Sting Festival's bar-hop.",
+  "t": "<strong>ブラック・ミード・イン：</strong>アメジストランクの宿（ふつうの宿）。自家製の黒い蜂蜜酒を造っていて、酔いどれスイートスティング祭のはしご酒の立ち寄り先になっている。"
+ },
  "33d99825d022": {
   "en": "<strong>Marriage and names:</strong> like the Freeish Kingdom, but a marriage proposal is made with the game they're proudest of instead of fruit.",
   "t": "<strong>結婚と名前：</strong>フリーイッシュ王国と同じだが、求婚には果物のかわりに、いちばん自慢の獲物を使う。"
@@ -254,6 +286,10 @@
  "358ad909843a": {
   "en": "<strong>Marriage:</strong> in the Triangle Cathedral, with both people's guilds present.",
   "t": "<strong>結婚：</strong>トライアングル大聖堂で、二人のギルドが立ち会って行う。"
+ },
+ "35ab0207b90f": {
+  "en": "<strong>Upper Docks:</strong> the upper half of Waterfall city, connecting to Tolerideme by boat. A famous fact: if you miss the docks, you'll have the longest thrill ride of your life, as your boat goes down the nearby waterfall and splats a long way down.",
+  "t": "<strong>上の港：</strong>ウォーターフォールの街の上半分で、船でトレリデメとつながっている。有名な話：港を乗り過ごすと、船ごと近くの滝を落ちてはるか下でぺしゃんこになる、人生で最も長いスリルを味わうことになる。"
  },
  "35b259290ec3": {
   "en": "Food",
@@ -334,6 +370,10 @@
  "41fa99625841": {
   "en": "<strong>End Lake (a.k.a. the Shitter):</strong> a man-made lake south of the city center where Forway's sewage is dumped, since there's too much to handle with Soul Energy alone.",
   "t": "<strong>エンドレイク（通称「便所」）：</strong>街の中心の南にある人工の湖で、魂のエネルギーだけでは処理しきれないほど多いフォーウェイの下水が捨てられている。"
+ },
+ "43a1578d35d2": {
+  "en": "<strong>Glowing Tree Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). The rooms face the tree, to watch it light up in the rain. The four guilds have equal control of it, to prevent the in-fighting from ruining this source of income.",
+  "t": "<strong>グローイング・ツリー・ホテル：</strong>アクアマリンランクの宿（高めのホテル）。部屋は木のほうを向いていて、雨の中で木が光るのを眺められる。内輪もめでこの収入源が台無しにならないよう、四つのギルドが平等に管理している。"
  },
  "4410418c5bee": {
   "en": "Mostly humans, some Darfaries, and some adventurers who settled here for Winga hunting. No real beliefs, just respect for their food source. They have Tolerideme's laziness: everything is chill and calm, and everyone is sleepy all the time, without a care in the world. It feels like a dreamy little town lost in time, a remote corner at the end of the road, a long ride from anywhere, where the days drift by, people linger at the market, and nobody hurries for anything.",
@@ -575,6 +615,10 @@
   "en": "<strong>Pickled Winga Eggs:</strong> Wingarest's famous food: fresh Winga eggs pickled with special seasonings. About 1 Pearl an egg pickled for half a year, about 2 Pearls for a year.",
   "t": "<strong>ウィンガの卵の漬物：</strong>ウィンガレスト名物の食べ物で、新鮮なウィンガの卵を特製の調味料で漬けたもの。半年漬けた卵はひとつ約 1 パール、一年なら約 2 パール。"
  },
+ "69e1b82de853": {
+  "en": "<strong>Mud Hole Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Inside the Great Cluster's old mud houses, shared with the Wingas. It tends to be noisy all day long, and some Wingas can be like cats, just dropping their weight on you and expecting you to behave like a warm bed for them (and if you are a dick to them, you will get kicked out).",
+  "t": "<strong>マッド・ホール・ホステル：</strong>パールランクの宿（ホステルや安ホテル）。グレート・クラスターの古い泥の家の中にあり、ウィンガと共用。一日じゅう騒がしく、ウィンガの中には猫みたいなのもいて、体重をどすんと預けてきては、温かいベッドになってくれるのを当然だと思っている（そして意地悪をしたら追い出される）。"
+ },
  "6a904b823b54": {
   "en": "Forway city emblem: a silver-ringed disc split into tan, red, blue and green sections with a mountain, wheat, a fish and a branching line around a pearl.",
   "t": "フォーウェイ市の紋章：銀の縁取りの円盤が黄褐色、赤、青、緑に分かれ、真珠を囲んで山、麦、魚、枝分かれした線が描かれている。"
@@ -646,6 +690,10 @@
  "73d3ae245f3c": {
   "en": "Triangle",
   "t": "トライアングル"
+ },
+ "743c3b5c48f2": {
+  "en": "<strong>Drenched in Perfume Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). The place smells of perfume, and they sell a great collection of them.",
+  "t": "<strong>ドレンチト・イン・パフューム・ホテル：</strong>アクアマリンランクの宿（高めのホテル）。香水の匂いが漂い、すばらしい香水のコレクションを売っている。"
  },
  "7493b9bf6414": {
   "en": "<strong>Names:</strong> Egyptian.",
@@ -819,6 +867,10 @@
   "en": "<strong>All In Inn:</strong> a place to sleep at amethyst level (average lodging). Tied to the Falling Rock Tavern. A guest can gamble for the room.",
   "t": "<strong>オール・イン・イン：</strong>アメジストランクの宿（ふつうの宿）。フォーリング・ロック酒場とつながっている。客は部屋代を賭けることができる。"
  },
+ "916d1a9db0dd": {
+  "en": "<strong>WhiteLeaf Hotel/Tavern (#6):</strong> one of the area's first hotels. It expanded, added a tavern, and set itself apart with Wozefaries and humans dancing around wearing nothing but preserved white leaves. A place to sleep at amethyst level (average lodging).",
+  "t": "<strong>ホワイトリーフ・ホテル／酒場（#6）：</strong>この地域で最初のホテルのひとつ。店を広げて酒場を加え、保存加工した白い葉だけを身にまとったウォゼファリエスと人間が踊り回ることで、ほかとの違いを打ち出した。アメジストランクの宿（ふつうの宿）。"
+ },
  "926dbe8a1db4": {
   "en": "<strong>Hot in the Cold:</strong> every Asa, a food festival around the Skin Peeler Geyser.",
   "t": "<strong>ホット・イン・ザ・コールド：</strong>毎年アサに、スキン・ピーラー間欠泉の周りで開かれる食の祭り。"
@@ -895,6 +947,10 @@
   "en": "<strong>House of Bruntos (#1):</strong> a house that unbonded Bruntos have all to themselves, where humans and Bruntos come to bond. If a bond forms, the Brunto moves into the human's home. Adventurers can do the same, and if they bond with a Brunto, they can take it along as a companion for free (a decision made to boost tourism, though it rarely happens). Inside stands a 20-meter wooden statue of the Bruntos who taught them to plant Lonllows and hide from the Lishies.",
   "t": "<strong>ハウス・オブ・ブルントス（#1）：</strong>絆を結んでいないブルントスが独り占めしている家で、人間とブルントスが絆を結びに来る。絆ができると、そのブルントは人間の家に移り住む。冒険者も同じことができ、ブルントと絆を結べば、相棒として無料で連れていける（観光を盛り上げるために決められたことだが、めったに起きない）。中には、ロンロウの植え方とリシエスからの隠れ方を教えてくれたブルントスの、高さ 20 メートルの木像が立っている。"
  },
+ "9af9ed5762b8": {
+  "en": "<strong>Fost Eye Inn:</strong> a place to sleep at amethyst level (average lodging). Its mud protectors are Saynas: mud figures with Fost stone eyes.",
+  "t": "<strong>フォスト・アイ・イン：</strong>アメジストランクの宿（ふつうの宿）。泥の守り神はサイナ。フォスト石の目をした泥の像だ。"
+ },
  "9c79e21f0d65": {
   "en": "If you are unfamiliar with Forway, then take a friend when you visit! Not that it's that violent, but like any big city, tourists can be easy pickings for people with bad intentions and suave speech, especially if they go to know sketchier parts. Also, don't be alarmed by how much nari gel people use. Fashion trends come and go, so if you have the money, why not participate as well? It might be the ticket to get into bed, and the pockets, of a socialite.",
   "t": "フォーウェイに不慣れなら、訪れるときは友達を連れて行こう！ それほど物騒なわけじゃないが、どんな大都市でもそうであるように、観光客は悪意と口のうまさを持つ連中の格好の獲物になりかねない。特に、怪しい地区に足を踏み入れたらな。それから、人々がナリジェルをたくさん使っているのを見ても驚くな。流行は移り変わるものだし、お金があるなら一緒に楽しんでみたらどうだ？ 上流階級の人間のベッドに、そして財布に入り込むための切符になるかもしれない。"
@@ -914,6 +970,10 @@
  "9df882bae139": {
   "en": "Flatland",
   "t": "フラットランド"
+ },
+ "9e29c265eb05": {
+  "en": "<strong>Third Corner Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Belongs to one of the royal guilds. Nothing special, other than being a popular place.",
+  "t": "<strong>サード・コーナー・ホステル：</strong>パールランクの宿（ホステルや安ホテル）。王家のギルドのひとつのもの。人気があること以外、とくに変わったところはない。"
  },
  "9e97bca20e52": {
   "en": "<strong>Flatland Bathhouses:</strong> OutBalls and InBalls are the two most famous bathhouses, but there are a few more around.",
@@ -995,6 +1055,10 @@
   "en": "<strong>Rainy Waterfalls:</strong> when the Buhraies Plains were created, a double waterfall appeared, splitting the land between them into a spot the Wood People couldn't reach. The waterfalls are so big and tall they create clouds over the whole region.",
   "t": "<strong>雨の滝：</strong>ブライエス平原ができたとき、二重の滝が現れ、その間の土地を、ウッドピープルの届かない場所に切り分けた。滝はとても大きく高いので、地域全体に雲を作り出している。"
  },
+ "af37cd0aaa15": {
+  "en": "<strong>Lower Docks:</strong> the lower half of the city, connecting to the Sanbi Kingdom. Wet: if 1000% humidity were a thing, this place would be it. And the background noise of the waterfalls is something you either get used to, or it will drive you insane.",
+  "t": "<strong>下の港：</strong>街の下半分で、サンビ王国とつながっている。じめじめしている。湿度 1000% というものがあるなら、ここがそれだ。それに滝の絶え間ない音は、慣れるか、気が狂うかのどちらかだ。"
+ },
  "af979cdc023d": {
   "en": "<strong>Picking Festival:</strong> every fall, when the Tastyleaf tree begins to shed its leaves, people from the four guilds compete to gather the most leaves, using wind Soul Energy to move them.",
   "t": "<strong>葉拾い祭：</strong>毎年秋、テイスティリーフの木が葉を落とし始めると、四つのギルドの人々が、風の魂のエネルギーで葉を動かして、誰がいちばん多く集められるかを競う。"
@@ -1046,6 +1110,10 @@
  "b7e9ec668ed5": {
   "en": "<strong>Names:</strong> like Tolerideme.",
   "t": "<strong>名前：</strong>トレリデメと同じ。"
+ },
+ "b828b8128245": {
+  "en": "<strong>Storm-Proof Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). One of the original triangle buildings that survived the storms.",
+  "t": "<strong>ストームプルーフ・ホテル：</strong>アクアマリンランクの宿（高めのホテル）。嵐を生き延びた、もともとの三角形の建物のひとつ。"
  },
  "ba6c9519c9f6": {
   "en": "<strong>Burial:</strong> the dead are shoved into the furnace: in their mindset, people are no different from animals.",
@@ -1159,6 +1227,10 @@
   "en": "<strong>Marriage and names:</strong> like the Freeish Kingdom, but the proposal is made with liters of Black Honey instead of fruit.",
   "t": "<strong>結婚と名前：</strong>フリーイッシュ王国と同じだが、求婚には果物のかわりに、何リットルもの黒蜜を使う。"
  },
+ "ce563b3c1912": {
+  "en": "<strong>Red Winga Statue:</strong> the only thing to see in Wingarest if you're a tourist, other than the small waterfall and the weird rocky formation Wingas love...",
+  "t": "<strong>レッドウィンガ像：</strong>観光客がウィンガレストで見るものといえばこれだけ。あとは小さな滝と、ウィンガが大好きな奇妙な岩の地形くらい……"
+ },
  "d196cab74753": {
   "en": "<strong>Clothing:</strong> like Tolerideme.",
   "t": "<strong>服装：</strong>トレリデメと同じ。"
@@ -1202,6 +1274,10 @@
  "d959a5281641": {
   "en": "Cities · #HusbandOutWorld",
   "t": "都市 · #HusbandOutWorld"
+ },
+ "d999dad69c62": {
+  "en": "<strong>Pathway Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). Inside one of the two Pathway tunnels, closer to the entrance.",
+  "t": "<strong>パスウェイ・ホステル：</strong>パールランクの宿（ホステルや安ホテル）。二本ある通路トンネルの片方の中、入口寄りにある。"
  },
  "d9d40930fd92": {
   "en": "The village elders keep things afloat, since Forway doesn't seem to care much. <strong>Threats:</strong> not really, apart from the Wood People.",
@@ -1279,6 +1355,10 @@
   "en": "<strong>Economy:</strong> farming and selling desert goods. It's something of an adventurer town, with hotels, healers, etc.",
   "t": "<strong>経済：</strong>農業と砂漠の品の販売。ホテルや治療師などがある、ある種の冒険者の町でもある。"
  },
+ "eb9b8cfc9b3f": {
+  "en": "<strong>Sleepy Jona:</strong> famous for crafting the most comfortable beds in the kingdoms. Its beds are a place to sleep at amethyst level (average lodging).",
+  "t": "<strong>スリーピー・ジョナ：</strong>王国で最も寝心地のいいベッドを作ることで有名。そのベッドはアメジストランクの宿（ふつうの宿）並みだ。"
+ },
  "ed52520d2d75": {
   "en": "In a way, it can be considered its own Kingdom, but its officials would vehemently deny that's the case. For them, Forway is a common ground for all kingdoms to trade freely, communicate clearly, and peacefully settle any issues. To that extent, Forway also keeps the peace by managing all cities outside a given Kingdom's permanently fixed sphere of influence.",
   "t": "ある意味では独立した王国と言えるが、当局者たちはそれを激しく否定するだろう。彼らにとってフォーウェイは、すべての王国が自由に取引し、明確に意思を伝え合い、どんな問題も平和的に解決するための共通の場だ。その意味で、フォーウェイは、各王国の恒久的に定められた勢力圏の外にあるすべての都市を管理することでも平和を保っている。"
@@ -1314,6 +1394,10 @@
  "f5211427144b": {
   "en": "<strong>Dry Wagon Inn:</strong> a road inn past the crossing, on the road to Freeish, run by a local family. Dry Wagon is just a name. Nothing special about it, other than they have great appetizers and Cocona dishes.",
   "t": "<strong>ドライ・ワゴン・イン：</strong>渡し場を過ぎたフリーイッシュへの道沿いにある、地元の一家が営む街道の宿。ドライ・ワゴンはただの名前。とくに変わったところはないが、前菜とココナ料理が絶品。"
+ },
+ "f53cde86066a": {
+  "en": "<strong>Sticky Floor Hostel:</strong> a place to sleep at pearl level (a hostel or cheap hotel). The name is just a reference to black honey. The actual floor is surprisingly clean, as everyone is forced to remove their boots and wash their stuff at the entrance hall.",
+  "t": "<strong>スティッキー・フロア・ホステル：</strong>パールランクの宿（ホステルや安ホテル）。名前は黒い蜂蜜にかけただけ。実際の床は驚くほどきれいで、誰もが入口ホールでブーツを脱ぎ、持ち物を洗わされる。"
  },
  "f5d6c7063c2a": {
   "en": "<strong>Forway Palace:</strong> also known as the Black Tower: the giant tower at the city center, where all business and administration flows through. People casually call it the Forway castle. Entering requires a badge. The lower floors are the embassy, the upper floors are restricted to Sapphire adventurers and kingdom and city officials, and underground is research and experimentation. They cross-check names against books and other people if they suspect someone.",
@@ -1358,6 +1442,10 @@
  "fe2c69944d77": {
   "en": "<strong>Crime and law:</strong> sorted out among the people. When things get hairy, Sapphire adventurers are sent in to stop it, and Amethysts are sent regularly to help the guards rotating through the city.",
   "t": "<strong>犯罪と法：</strong>人々の間で始末をつける。事態がやばくなると、サファイアの冒険者が止めるために送り込まれ、アメジストは街を交代で回る衛兵を助けるために定期的に送られる。"
+ },
+ "fe4c6ee23f85": {
+  "en": "<strong>Halfway Inn (#5):</strong> a cheap inn and restaurant with a couples' discount for taking the stairs together. A place to sleep at amethyst level (average lodging).",
+  "t": "<strong>ハーフウェイ・イン（#5）：</strong>安い宿屋兼食堂で、一緒に階段を使うカップルには割引がある。アメジストランクの宿（ふつうの宿）。"
  },
  "ffe789ac0469": {
   "en": "The tree is massive, so at first everyone shared it. But as the city grew, so did the number of people who wanted to own and profit from it, and people from different guilds banded together into new guilds to seize control of the tree. Forway kind of turns a blind eye, as long as the tree isn't harmed.",
