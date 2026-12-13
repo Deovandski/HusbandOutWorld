@@ -479,7 +479,7 @@ See [Badges, Embassies & Guilds](/lore/embassies-and-guilds/).
 
 **History:** one of the earliest jobs in existence.
 
-**Duties:** prepare for fishing, fish, clean the fish and carry it off the boat. On the road, fishers make do with what the water gives: they braid rope, cut bait and squeeze Rakuja gel, and in a pinch bottle white ink or set a pearl in a ring (see Natural & Crafted Resources › Crafted from Junk).
+**Duties:** prepare for fishing, fish, clean the fish and carry it off the boat. On the road, fishers make do with what the water and the road give: they braid rope, cut bait, clean the catch into its parts and turn them into simple gear, road food and goods, and in a pinch bottle ink, set a pearl in a ring or a fost stone in a lamp (see Natural & Crafted Resources › Crafted from Junk). Nari gels are a shop's craft: a fisher brings the Rakuja vine or the Zanfuku eyes to a Nari Gel shop (see Science - Nari Gels).
 
 **Training:** learn on the job; no reading required.
 

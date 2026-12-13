@@ -14,6 +14,8 @@ Scientists, usually alongside businesspeople, try to outperform each other with 
 
 Everyone buys these gels, with adventurers usually buying more than commoners. A wise adventurer will always have a nari refresher ready to be consumed to reset all afflictions caused by other nari gels—unless said adventurer is using fake body nari gels to alter their personality, which is not unheard of, but definitely not recommended.
 
+**Nari Gel shops:** every kingdom (Freeish, Gandew, Sanbi and Tolerideme) and Forway has Nari Gel shops. A shop sells its gels at full price, and makes one for less when the customer brings its ingredient: Zanfuku eyes for a night-sight gel, Hotasol glow, or a Rakuja vine for Rakuja Gel. Making a gel is the shop's craft, not a fisher's. (See World Lore Q&A › Sinoi the Fisherman, P15.)
+
 # **\--Distance Cost Tier--**
 
 * **Tier I (Cheap Goods)**  

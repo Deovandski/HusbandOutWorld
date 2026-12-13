@@ -82,3 +82,7 @@ A new group, Junk & Treasure: what fishers pull out of the water besides fish (1
 ## Sinoi the Fisherman Q&A (2026-12-11, P14, issue #237)
 
 A new group after Junk & Treasure, Crafted from Junk: Braided Rope, Cut Bait, Rakuja Gel and White Ink, plus a hand-set line and a cost (~60 Pearls) on Junk & Treasure › Pearl Ring. Approved as written by the author. There is no abridged copy of these entries yet, so the page shows them as written.
+
+## Sinoi the Fisherman Q&A (2026-12-13, P15, issue #248)
+
+New Junk & Treasure entries (Cocona Shell, Loose Fost Stone, River Glass, Send Away Collar, Somebody's False Teeth, Someone's Picker, Soggy Bread Plate) and new Crafted from Junk entries (Black Ink, Botoruka Love Charm, Girdol Tea, Hotasol Lantern, Karkoi Scale Buttons, Luchuka Tooth Hook, Nutaranha Line, Rusiara Whistle, Tarukapa Charm, Topiela Pouch). Rakuja Gel is now made by a Nari Gel shop. No abridged copy of these entries yet; the page shows them as written. "Loose Fost Stone" is the AI's name for a found fost stone, to keep it apart from the Fost Stone entry.

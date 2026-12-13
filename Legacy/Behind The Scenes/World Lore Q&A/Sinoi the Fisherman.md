@@ -34,6 +34,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P12 | Who likes the shiny fish of Fost Run | Applied |
 | P13 | The 30 new fish, the five game fish in full, and the Food Chains | Applied |
 | P14 | Crafted from Junk: Braided Rope, Cut Bait, Rakuja Gel, White Ink and the hand-set Pearl Ring | Applied |
+| P15 | Cleaning the catch, land forage, new crafted items, new line junk with the Send Away Collar, and the Nari Gel shops | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -578,6 +579,57 @@ The ideas originate from Deovandski: from him, his life, the Vraki world, and di
 - *Professions.md › Fisherman:* "Makes do with what the water gives: braids rope, cuts bait and squeezes Rakuja gel, and in a pinch bottles white ink or sets a pearl in a ring (See Natural & Crafted Resources > Crafted from Junk)."
 - The abridged copy of Professions follows, with a note in `content/bts/qa`.
 - The game follows: Deovandski/Sinoi-the-fisherman#351.
+
+---
+
+## P15. Cleaning the catch, land forage, new crafted items, new line junk with the Send Away Collar, and the Nari Gel shops
+
+GitHub issue #248, from the approved proposal "Sinoi junk and craftable items" (2026-12-13). The game's tickets are Deovandski/Sinoi-the-fisherman#745, #747, #749, #750, #753, #755, #757 and #759.
+
+**Deovandski's decisions** (2026-12-13, word for word)
+> I agree with all of it. Seems interesting.
+>
+> Q1) yes. He can craft and sell.
+> Q2) no oil is used for oil lamps. Oils can be used for lube, cooking etc. If something slip through the documentation, we need to get that patched. Do the research and make the tickets.
+> Q3) Let's make it so he cannot craft Nari gels, but he can bring these items for a Nari Gel Shop to get them to craft it for him at a cheaper price than just buying the gel. House we're going to add Nari Gel shop on all kingdoms and Forway
+> Q4) goods only.
+> Q5) yes.
+> Q6) add it.
+
+The questions they answer:
+- Q1: Is it fine for Sinoi to make charms, buttons and toothbrushes, or should goods be sold as raw parts and only fishing gear be crafted?
+- Q2: Fauna calls Botoruka Oil "lamp oil", but Natural and Crafted Resources says "Oil lamps don't exist in Vraki." (Fixed under P13, issue #247.)
+- Q3: Zanfuku Eyes are ground for night-sight nari gels. Should Sinoi make one, or is gel-making a Nari craft he can't do?
+- Q4: Is there a poison or hangover in the game for Lehuj to cure, or is it goods only?
+- Q5: Should crafted buffs stay smaller than gear from gear.json?
+- Q6: Sanbi burial uses a collar of sea-bottom stones. Add it as a rare line junk?
+
+**And later** (2026-12-13, word for word, on whether Rakuja Gel is a nari gel)
+> And yes for Rakuja Gel as well.
+
+**The two questions left open in #248** (2026-12-13, asked in the chat)
+
+| Asked | His answer |
+|---|---|
+| Send Away Collar (Sanbi burial, stones from the sea bottom around the neck): what does Sinoi do when he hooks one? | Can't sell it; back to the sea (Recommended) |
+| Gufajira oil: keep "the fat also feeds the torches where there's no fost stone"? | Keep the torch part (Recommended) |
+
+"(Recommended)" marks an option the AI had recommended; he picked it.
+
+**Already in the World Lore** (P15 only records that a fisher can do these)
+- *Cleaning the catch:* the parts are Fauna.md's products (P13): Fish Meal, Fish Oil, Sanbi and Karkoi scales, Sabala bait, Luchuka teeth, Nutaranha slime, Hotasol glow, Bozumola ink, Topiela skin, Nykuma mane, Ambiru scales, Rusiara bladder, Botoruka frills, the Tarukapa dish, Piraspa teeth, the Piratu tongue, Zanfuku eyes, the Magatum belly and Tainhamu roe. *Professions.md › Fisherman* already says "clean fish".
+- *Land forage:* Greenbread core and beans, Cocona, Gosutam, Girdol, Lehuj and Emerenthy (Flora.md), and Bagarisa fur (Fauna.md, and the Bagarisa Fur Toothbrush in Natural and Crafted Resources). Lehuj is goods only (Q4).
+- *Crafted items that already have an entry:* Salted/Smoked Sabala (Fauna › Sabala), dried and salted Tainhamu roe, "Sanbi gold" (Fauna › Tainhamu), Greenbread Roasted Beans (Flora › Greenbread), the Fost Lamp and the Bagarisa Fur Toothbrush (Natural and Crafted Resources).
+
+**Applied**
+- *Natural and Crafted Resources.md › Junk & Treasure*, new entries: Cocona Shell, Loose Fost Stone, River Glass, Send Away Collar ("It can't be sold: a fisher who hooks one lets it go back to the sea, out of respect."), Somebody's False Teeth, Someone's Picker and Soggy Bread Plate. Each points to the lore it comes from (Deltacross's Drink Floaters, Fost Stone, the Cruro treasures, Sanbi's Burial, Tainhamu, Picker, Bread Plate/Bowl).
+- *Natural and Crafted Resources.md › Crafted from Junk:* the intro now takes in the catch's parts and forage, and says nari gels go to a Nari Gel shop. New entries: Black Ink, Botoruka Love Charm, Girdol Tea, Hotasol Lantern, Karkoi Scale Buttons, Luchuka Tooth Hook, Nutaranha Line, Rusiara Whistle, Tarukapa Charm and Topiela Pouch, each with its source in Fauna or Flora. Cut Bait adds "Or cut from Sabala bait". Rakuja Gel adds that it is a nari gel, made by a Nari Gel shop, for less when the customer brings the vine. That changes P14, where a fisher squeezed it himself.
+- *Science - Nari Gels.md:* a Nari Gel shops note: in every kingdom (Freeish, Gandew, Sanbi and Tolerideme) and Forway; full price, or less when the customer brings the ingredient (Zanfuku eyes for a night-sight gel, Hotasol glow, a Rakuja vine for Rakuja Gel); making a gel is the shop's craft, not a fisher's.
+- *Professions.md › Fisherman:* the P14 line now reads "Makes do with what the water and the road give: braids rope, cuts bait, cleans the catch into its parts and turns them into simple gear, road food and goods, and in a pinch bottles ink, sets a pearl in a ring or a fost stone in a lamp (See Natural & Crafted Resources > Crafted from Junk). Nari gels are a shop's craft: a fisher brings the Rakuja vine or the Zanfuku eyes to a Nari Gel shop (See Science - Nari Gels)."
+- The abridged copies of Professions and Science - Nari Gels follow.
+- Prices are the game tickets' first guesses, rounded to one figure, beside the lore's own (black ink ~5, white ink ~10, a toothbrush ~12). Q5 keeps the game's crafted buffs smaller than gear; the lore lines describe what each thing is, not its game numbers.
+
+**Credit:** the crafting, its rules and the World Lore it draws on are Deovandski's. Claude proposed the items from the lore's own lines, the wording and the prices, and he approved them.
 
 ---
 

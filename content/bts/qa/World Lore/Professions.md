@@ -60,3 +60,7 @@ None found.
 ## Sinoi the Fisherman Q&A (2026-12-11, P14, issue #237)
 
 Fisherman: the author approved a new line, that fishers make do with what the water gives (rope, bait, Rakuja gel, and in a pinch white ink or a pearl ring). The abridged Duties line says the same, pointing to Natural & Crafted Resources › Crafted from Junk.
+
+## Sinoi the Fisherman Q&A (2026-12-13, P15, issue #248)
+
+Fisherman: the line widened to cleaning the catch and making simple gear, road food and goods, with nari gels left to a Nari Gel shop. The abridged Duties line says the same.
