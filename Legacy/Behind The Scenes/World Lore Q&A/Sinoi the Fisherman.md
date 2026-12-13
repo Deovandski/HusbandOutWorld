@@ -534,6 +534,14 @@ The ideas originate from Deovandski: from him, his life, the Vraki world, and di
 - *Fauna.md*: a new **Food Chains** section after Distance Cost Tier: who eats whom, by water, taking in the fish and creatures already in the World Lore (Sanbi, Fihi, Ptaina, Crocus, Barina, the Sayna, Eguas and Fanchakis, Wingas, and the White Roundies from Beasts).
 - The prototype renders are **not** in this repo, by his ruling. They went to Sinoi the Fisherman's issue #484 (Deovandski/Sinoi-the-fisherman#484), on a branch there that is not for its main, for prototype game art; his illustrator combs over the whole thing.
 
+**Correction** (2026-12-13, issue #247)
+- Two lines tied fish oil to lamps, which broke the rule "Oil lamps don't exist in Vraki" (*Natural and Crafted Resources.md › Fost Lamp*; *Vol 4 Draft 2*, Q1).
+- Deovandski's ruling (2026-12-13, word for word): "no oil is used for oil lamps. Oils can be used for lube, cooking etc. If something slip through the documentation, we need to get that patched."
+- And on the torch line (2026-12-13, the question the AI asked him in the chat): "Gufajira oil: keep 'the fat also feeds the torches where there's no fost stone' (from your Vol 4 Q1 ruling that torches burn animal fat)?" His answer: "Keep the torch part (Recommended)".
+- *Fauna.md › Botoruka › Botoruka Oil:* was "Lamp oil; burns bright.", now "Cooking oil and grease; it keeps well."
+- *Fauna.md › Gufajira › Gufajira Blubber and Oil:* was "Enough lamp oil for a town.", now "Enough oil to cook and grease for a town; the fat also feeds the torches where there's no fost stone."
+- Searched: no other line in the lore, the translations or the game ties oil to lamps or light.
+
 ---
 
 ## P14. Crafted from Junk: Braided Rope, Cut Bait, Rakuja Gel, White Ink and the hand-set Pearl Ring

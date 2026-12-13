@@ -1597,7 +1597,7 @@
   * ### **Botoruka Oil**
 
     * **Isekai History**  
-      * Lamp oil; burns bright. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+      * Cooking oil and grease; it keeps well. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 
   * ### **Botoruka Frills**
 
@@ -1819,7 +1819,7 @@
   * ### **Gufajira Blubber and Oil**
 
     * **Isekai History**  
-      * Enough lamp oil for a town. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+      * Enough oil to cook and grease for a town; the fat also feeds the torches where there's no fost stone. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 
   * ### **Gufajira Baleen**
 
