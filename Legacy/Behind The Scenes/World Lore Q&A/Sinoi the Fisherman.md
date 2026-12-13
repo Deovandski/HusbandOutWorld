@@ -1076,6 +1076,25 @@ Sinoi the Fisherman's True Sanbi King encounter (the game's issue #690) gives Si
 
 ---
 
+## Q18. Where do the Karkoi, the Bagnazu and the Magatum live?
+
+The game's first fish (Q8: their full Fauna entries are still to come) had no Habitat line, so the game let them live in every water of their kind: a Karkoi, said to be thick around the Deltacross ferry, could be caught as far off as Cruro and Tolerideme. Sinoi the Fisherman proposed waters for each from its own line: the Karkoi around the Deltacross ferry (Shared Delta, Freeish Bay, Forkwaters), the Bagnazu in Sanbi's swamps where Cruros harvest pearls (Cruro Swamps, Fost Run), and the Magatum off Fostwater's harbor, where salt water meets fresh (Sanbi Bay, Aldemeri Reach). It also asked where Fostwater is, and which water Forway's lake is.
+
+**Deovandski's answers** (2026-12-13, word for word, in the game's chat)
+> 1) Yes.
+> 2) mostly between waterfall and Sanbi.
+> 3) Forway End lake and the sea near Forway to the south
+
+**Answer**
+- **Karkoi:** the Shared Delta, Freeish Bay and the Forkwaters, around the Deltacross ferry.
+- **Bagnazu:** the Cruro Swamps and Fost Run, Sanbi's swamps. It also cleans the bottom of End Lake, Forway's sewage lake (Fauna › Food Chains: mud, snails and carrion feed the Bagnazu).
+- **Magatum:** Sanbi Bay and the Aldemeri Reach, off Fostwater, which lies mostly between Waterfall and Sanbi, where Fost Run's fresh water meets the sea.
+- **Forway's waters** are End Lake and the sea near Forway to the south (Midwater).
+- **Ptaina:** unchanged. Fauna › Ptaina › Habitat already says "Oceans, but mostly near Deltas", so it lives in every ocean and bites most near the deltas.
+- Each Habitat goes into its Fauna entry when that entry is written (Q8). Until then, this answer is where the game takes them from.
+
+---
+
 ## D1 to D9. Discrepancies between the game and the World Lore
 
 | # | The game | The World Lore | Question |
