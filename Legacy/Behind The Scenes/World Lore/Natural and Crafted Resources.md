@@ -274,6 +274,55 @@
 * **Usage**  
   * Money. Finders keepers.
 
+# **Cocona Shell**
+
+* **Isekai History**  
+  * A Cocona shell someone let go into the stream after a drink, as Deltacross's Drink Floaters do (See City \> Deltacross). They drift down the rivers and the delta. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * None. Some use it as a cup or a lantern's shell.
+
+# **Loose Fost Stone**
+
+* **Isekai History**  
+  * A fost stone (See Fost Stone) lying in the riverbed between Waterfall and Sanbi, where the rivers carry them down. It lights up near salt water. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * Sold to lamp makers, or set in a lamp by hand (See Fost Lamp).
+
+# **River Glass**
+
+* **Isekai History**  
+  * A bead of glass the swamp channels have worn smooth. One of the Cruro treasures (See City \> Cruro \> Economy). (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * Trinkets, or the glass of a hand-made Fost Lamp.
+
+# **Send Away Collar**
+
+* **Isekai History**  
+  * A collar of stones gathered from the bottom of the sea: Sanbi's Soul Send Away ritual puts one around the neck of the dead (See Kingdoms \> Sanbi \> Burial). Now and then the sea gives one back. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * None. It can't be sold: a fisher who hooks one lets it go back to the sea, out of respect.
+
+# **Somebody's False Teeth**
+
+* **Isekai History**  
+  * A set of false teeth, found in a Tainhamu's pouch when the fish is cleaned (See Fauna \> Tainhamu). (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * None. A good story, and worth about nothing.
+
+# **Someone's Picker**
+
+* **Isekai History**  
+  * Somebody's own Picker, lost to the water. It is common for each person to have their own Picker and take it with them (See Picker), so it was likely missed. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * Eating, once it's washed. Some decorate theirs to make it unique.
+
+# **Soggy Bread Plate**
+
+* **Isekai History**  
+  * A Bread Plate (See Bread Plate/Bowl) that ended up in the water instead of with the poor. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * None. Worth nothing, but the water is cleaner without it.
+
 # **Loose Pearl**
 
 * **Isekai History**  
@@ -351,7 +400,7 @@
 
 # **\--Crafted from Junk--**
 
-## What fishers make on the road from what they pull out of the water (See Junk & Treasure, and Professions \> Fisherman). (See World Lore Q&A › Sinoi the Fisherman, P14.)
+## What fishers make on the road from what they pull out of the water, the parts of their catch and what they forage along the way (See Junk & Treasure, Fauna, Flora, and Professions \> Fisherman). Nari gels aren't among them: a fisher brings the ingredients to a Nari Gel shop (See Science \- Nari Gels). (See World Lore Q&A › Sinoi the Fisherman, P14 and P15.)
 
 # **Braided Rope**
 
@@ -366,6 +415,7 @@
 
 * **Isekai History**  
   * A half-eaten fish (See Junk & Treasure \> Half-eaten Fish) cut into strips on the spot.  
+  * Or cut from Sabala bait, sold by the bucket at every dock (See Fauna \> Sabala). (See World Lore Q&A › Sinoi the Fisherman, P15.)  
 * **Usage**  
   * Bait. Fish bite sooner on it for the next few casts.  
 * **Cost**  
@@ -375,10 +425,99 @@
 
 * **Isekai History**  
   * The antifreeze gel squeezed from a Rakuja vine (See Flora \> Rakuja, and Junk & Treasure \> Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.  
+  * It is a nari gel, so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science \- Nari Gels). (See World Lore Q&A › Sinoi the Fisherman, P15.)  
 * **Usage**  
   * Rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.  
 * **Cost**  
   * \~8 Pearls
+
+# **Black Ink**
+
+* **Isekai History**  
+  * Bozumola ink (See Fauna \> Bozumola) bottled in an empty nari gel vial (See Junk & Treasure \> Empty Nari Gel Vial). The same black ink scribes and tattoo artists buy (See Inks/Dyes). (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * Writing, in black.  
+* **Cost**  
+  * \~5 Pearls a bottle
+
+# **Botoruka Love Charm**
+
+* **Isekai History**  
+  * Dried Botoruka frills (See Fauna \> Botoruka) tied with braided rope. Love charms like these sell in Deltacross. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * A love charm. Worth the most in Deltacross.  
+* **Cost**  
+  * \~12 Pearls
+
+# **Girdol Tea**
+
+* **Isekai History**  
+  * Girdol flowers (See Flora \> Girdol) steeped at a road fire or an inn. Lemony and soothing for the stomach, but too much makes you sick. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * A tea that settles the stomach and the nerves.  
+* **Cost**  
+  * \~4 Pearls
+
+# **Hotasol Lantern**
+
+* **Isekai History**  
+  * Hotasol glow, the belly paste for night lamps (See Fauna \> Hotasol), sealed in an empty nari gel vial or a Cocona shell. It glows without oil or flame. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * Light for fishing at night.  
+* **Cost**  
+  * \~12 Pearls
+
+# **Karkoi Scale Buttons**
+
+* **Isekai History**  
+  * The colorful Karkoi scales (See Fauna \> Karkoi), sorted by color and cut into buttons. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * Buttons and trinkets, sold to tailors.  
+* **Cost**  
+  * \~12 Pearls
+
+# **Luchuka Tooth Hook**
+
+* **Isekai History**  
+  * Luchuka teeth (See Fauna \> Luchuka) tied to a braided rope (See Braided Rope) into a fish hook. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * A sharper fish hook.  
+* **Cost**  
+  * \~10 Pearls
+
+# **Nutaranha Line**
+
+* **Isekai History**  
+  * Nutaranha slime (See Fauna \> Nutaranha) drawn out and dried into the strongest thread. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * Fishing line that rarely snaps.  
+* **Cost**  
+  * \~15 Pearls
+
+# **Rusiara Whistle**
+
+* **Isekai History**  
+  * A dried Rusiara bladder (See Fauna \> Rusiara). It still hums when blown into. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * A musical whistle.  
+* **Cost**  
+  * \~10 Pearls
+
+# **Tarukapa Charm**
+
+* **Isekai History**  
+  * A Tarukapa head plate (See Fauna \> Tarukapa) tied to a braided rope (See Braided Rope). (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * A charm against drowning, Freeish folk say.  
+* **Cost**  
+  * \~15 Pearls
+
+# **Topiela Pouch**
+
+* **Isekai History**  
+  * Topiela skin (See Fauna \> Topiela), tanned and laced with braided rope into a waterproof pouch. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+* **Usage**  
+  * Keeps small things dry.
 
 # **White Ink**
 

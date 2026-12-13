@@ -51,3 +51,7 @@ Both were still showing the raw notes; now abridged, so every section of this do
 - Website Descriptions are left out of the abridged gels: they're the public text (the old blog's 14 gels), shown above the notes; the other 16 gels have empty Website Descriptions.
 - Placeholders: Monika Sight's "A.G. Scientists Named ?" → "names unknown"; Tickly Skin's "Subversions: ?" → "not known yet"; Sore Mind's inventor "?" → "unknown"; Taste Foul (all "?") → "Not filled in yet."
 - Polished: "grinded Nari" → "ground nari"; "Lose of speech" → "Loss of speech"; "ow penis changes" → "how the penis changes"; "Time Slown" / "Time Slow" → Time Slower; "father distances" → "farther distances"; "breath" → "breathe" (verb); "hoofs" → "hooves"; "Woolly" → "Wooly"; "Fisherman" → "Fishermen"; "Blackmarkets" → "black markets". The Moist Breath note to self about Harry's hair became a plain explanation.
+
+## Sinoi the Fisherman Q&A (2026-12-13, P15, issue #248)
+
+The author's decision: Nari Gel shops in every kingdom and Forway, which make a gel for less when the customer brings its ingredient; a fisher doesn't make gels. The abridged intro gets the same note, after "Everyone buys these gels".

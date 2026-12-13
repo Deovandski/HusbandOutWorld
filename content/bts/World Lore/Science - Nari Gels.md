@@ -18,6 +18,8 @@ Scientists, usually alongside businesspeople, try to outdo each other with the l
 
 Everyone buys these gels, adventurers usually more than commoners. A wise adventurer always keeps a Nari Refresher ready, to reset every affliction caused by other nari gels—unless that adventurer is using fake-body nari gels to alter their personality, which isn't unheard of, but definitely isn't recommended.
 
+**Nari Gel shops:** every kingdom (Freeish, Gandew, Sanbi and Tolerideme) and Forway has Nari Gel shops. A shop sells its gels at full price, and makes one for less when the customer brings its ingredient: Zanfuku eyes for a night-sight gel, Hotasol glow, or a Rakuja vine for Rakuja Gel. Making a gel is the shop's craft, not a fisher's.
+
 # Distance Cost Tier
 
 Goods are sorted into four tiers by how they look to a common person in Vraki: from cheap things anyone buys, to things only the very rich can afford (a common person might buy something as expensive as one sapphire once in their lifetime; for a really rich person, that's ordinary). The boundaries between tiers are blurry on purpose: it's a spectrum, and the tiers just help picture it.

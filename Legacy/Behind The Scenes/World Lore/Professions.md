@@ -659,7 +659,7 @@
   * One of the earliest jobs in existence.  
 * **Requirements**  
   * Fishing prep, Fish, clean fish & carry out of boat.  
-  * Makes do with what the water gives: braids rope, cuts bait and squeezes Rakuja gel, and in a pinch bottles white ink or sets a pearl in a ring (See Natural & Crafted Resources \> Crafted from Junk). (See World Lore Q&A › Sinoi the Fisherman, P14.)  
+  * Makes do with what the water and the road give: braids rope, cuts bait, cleans the catch into its parts and turns them into simple gear, road food and goods, and in a pinch bottles ink, sets a pearl in a ring or a fost stone in a lamp (See Natural & Crafted Resources \> Crafted from Junk). Nari gels are a shop's craft: a fisher brings the Rakuja vine or the Zanfuku eyes to a Nari Gel shop (See Science \- Nari Gels). (See World Lore Q&A › Sinoi the Fisherman, P14 and P15.)  
 * **Skill Cost**  
   * Learn on-the-job  
   * No reading required
