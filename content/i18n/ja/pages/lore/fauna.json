@@ -87,6 +87,10 @@
   "en": "<strong>Food:</strong> Berries &amp; Fruits.",
   "t": "<strong>食べ物：</strong>ベリー&amp;果物。"
  },
+ "06d653d6491d": {
+  "en": "<strong>Cold south</strong> (Whiteland Sea and Fogwater)\n<ul>\n<li>Clams and crabs → Seijau → Selazara. White Roundies eat fish there most of the year, and Bozumola basks.</li>\n</ul>\n",
+  "t": "<strong>寒い南</strong>（ホワイトランド海とフォグウォーター）\n<ul>\n<li>二枚貝とカニ → セイヤウ → セラザラ。ホワイトラウンディーズは一年のほとんどをそこで魚を食べて過ごし、ボズモラはひなたぼっこをする。</li>\n</ul>\n"
+ },
  "07435648d9f3": {
   "en": "Cinikas, meanwhile, are not exactly as extraordinary unless there's a swarm of them and you're a sweaty Wozefaries or Sorefaries; then you're big trouble as they will swarm you, paralyze you, and lick your sweet sweat. The soul energy interface of a single Cinika is not that powerful, but when there's a swarm of them, they might overwhelm even a Hifuna beast. They also behave distinctly differently in reaction to pressure and humidity changes—actually, that is extraordinary! If you see them make a tight-closed swarm and flutter around like they are seeking shelter, then for sure, there's a nasty storm brewing on the horizon.",
   "t": "一方シニカは、それほど特別というわけじゃない。ただし群れで現れて、こっちが汗だくのウォゼファリエスかソレファリエスなら話は別だ。その場合は大変なことになる。群れで取り囲み、体を麻痺させて、甘い汗をなめるからだ。シニカ1匹の魂のエネルギー・インターフェースはそれほど強力ではないが、群れになるとヒフナの魔獣さえ圧倒しかねない。気圧と湿度の変化に対して、まったく違うふるまいを見せることもある——実は、これこそ特別なことだ！ ぎゅっと固まった群れを作って、身を隠す場所を探すようにひらひら飛び回っていたら、地平線の向こうでひどい嵐が近づいているのは間違いない。"
@@ -131,9 +135,21 @@
   "en": "Barina",
   "t": "バリナ"
  },
+ "08f437680661": {
+  "en": "Hifuna Lakes and the top of Lukewarm Lake. Shallows.",
+  "t": "ヒフナ湖群とルークウォーム湖の上の端。浅瀬。"
+ },
+ "096b03ce6f97": {
+  "en": "Soul Energy Capabilities",
+  "t": "魂のエネルギーの能力"
+ },
  "09e67a91dd53": {
   "en": "<strong>Reproduction:</strong> Every spring.",
   "t": "<strong>繁殖：</strong>毎年春。"
+ },
+ "0a4f6159d1f8": {
+  "en": "Storm Sense: feels the weather change days ahead.",
+  "t": "嵐の感知：何日も先の天気の変化を感じ取る。"
  },
  "0a79c52db09d": {
   "en": "Crocus is the progenitor species of the Cruros. Nothing exactly special about them other than they look hella cute, chunky, and bite like a mean motherfucker. Someone said they tamed one and got it as a pet, but there's no recorded proof. If any crazy scientists figure it out, Forway will have a new pet craze.",
@@ -155,6 +171,10 @@
   "en": "<strong>Food:</strong> Flower nectar.",
   "t": "<strong>食べ物：</strong>花の蜜。"
  },
+ "0c33496bef90": {
+  "en": "Survives being frozen, dried out and nearly boiled. The most common Hash fish.",
+  "t": "凍っても、干からびても、ほとんど煮えても生き延びる。いちばんよくいるハッシュの魚。"
+ },
  "0c35fdd125b8": {
   "en": "Topiela Meat",
   "t": "トピエラの肉"
@@ -175,6 +195,14 @@
   "en": "<strong>Reproduction:</strong> Tens of Sanbi fish a year.",
   "t": "<strong>繁殖：</strong>年に何十匹ものサンビ。"
  },
+ "0e65656fe955": {
+  "en": "Stormwater and Otherside Strait. Open water.",
+  "t": "ストームウォーターとアザーサイド海峡。外洋。"
+ },
+ "0e8c1ee49646": {
+  "en": "The belly scales, which soak up what's in the water.",
+  "t": "水の中のものを吸い込む腹のうろこ。"
+ },
  "1036eeaa7c70": {
   "en": "The top of Endlessboil is a lake you can boil eggs in, and something lives in it: the <strong>Salauo</strong>. Black and orange, hot to the touch, and it comes out of the water pre-cooked. Literally. You hook it, you pull it out, you eat it. Just don't grab it with your bare hands unless you want to be the one who's cooked.",
   "t": "エンドレスボイルの頂は卵がゆでられる湖で、そこに住むものがいる。<strong>サラウオ</strong>だ。黒とオレンジで、さわると熱く、水から出てきたときにはもう火が通っている。文字どおりに。釣って、引き上げて、食べる。ただし素手でつかむな。料理されるのがお前のほうになりたくなければ。"
@@ -182,6 +210,10 @@
  "105bd97b1d1c": {
   "en": "Dugoshi",
   "t": "ドゥゴシ"
+ },
+ "10c414108572": {
+  "en": "Breathes air.",
+  "t": "空気を呼吸する。"
  },
  "10c82926397c": {
   "en": "A fisherman is paid 1 to 4 Pearls for one.",
@@ -202,6 +234,18 @@
  "128ffeb49119": {
   "en": "<strong>Wooly Dried Milk</strong>: Milk often dried for transport to the rest of the kingdoms.",
   "t": "<strong>ウーリーの粉乳</strong>：ほかの王国へ運ぶために、よく乾燥させた乳。"
+ },
+ "1306ccfebac2": {
+  "en": "Live Ambiru",
+  "t": "生きたアンビル"
+ },
+ "13836df64d12": {
+  "en": "White, for paint.",
+  "t": "白。絵の具用。"
+ },
+ "13a2fe0469bc": {
+  "en": "A giant, round, flat fish that basks at the surface at night like a huge bald head. Calm unless bothered. When it is, it squirts ink and grabs a boat with its sucker cheeks, and makes itself heavy.",
+  "t": "巨大で丸く平たい魚で、夜に水面で大きなはげ頭のようにひなたぼっこをする。邪魔されなければおとなしい。邪魔されると墨を噴き、吸盤のついた頬で船にしがみつき、自分を重くする。"
  },
  "14092b7b91cc": {
   "en": "An adult Nykuma is 150 to 250 cm long.",
@@ -239,6 +283,10 @@
   "en": "Lansha",
   "t": "ランシャ"
  },
+ "17e33533d5e4": {
+  "en": "Food Chains",
+  "t": "食物連鎖"
+ },
  "180d2f094292": {
   "en": "These worms ate soil infused with Walking Heart, and over time the constant feeding and forced use altered their souls.",
   "t": "これらの虫はウォーキングハートが染みこんだ土を食べ、時がたつにつれて、絶え間ない摂取と強制的な使用が魂を変えてしまった。"
@@ -263,6 +311,14 @@
   "en": "<strong>Inspired by:</strong> Fennec Fox; Horned Lizard.",
   "t": "<strong>モデル：</strong>フェネック、ツノトカゲ。"
  },
+ "19cc31dc237e": {
+  "en": "Inspired by: The Amabie of Japanese folklore: a beaked, three-tailed sea creature that rose from the sea to foretell harvests and plagues.",
+  "t": "インスピレーション：日本の民間伝承のアマビエ。海から現れて豊作や疫病を予言した、くちばしと三本の尾を持つ海の生き物。"
+ },
+ "1a5611f85ec5": {
+  "en": "Shared Delta, Forkwaters and Deltamouth. Open water.",
+  "t": "シェアード・デルタ、フォークウォーターズ、デルタマウス。外洋。"
+ },
  "1a705d073f31": {
   "en": "<strong>Intelligence:</strong> Alligator.",
   "t": "<strong>知能：</strong>ワニ。"
@@ -278,6 +334,10 @@
  "1b24bb431e26": {
   "en": "<strong>Habitat:</strong> Throughout the four kingdoms and their cities, and in the wild, mostly in open fields.",
   "t": "<strong>生息地：</strong>四つの王国とその都市の全域、そして野外、主に開けた野原。"
+ },
+ "1b62acfc8236": {
+  "en": "Hifuna Lakes",
+  "t": "ヒフナ湖群"
  },
  "1c953d053f5f": {
   "en": "Bagnazu",
@@ -295,17 +355,33 @@
   "en": "Dock Sanbi Meat",
   "t": "桟橋サンビの肉"
  },
+ "1eb76c96fba9": {
+  "en": "Hotasol, Karkoi and other smaller fish → Fihi, whose much bigger ones on Lukewarm Lake eat humans.",
+  "t": "ホタソル、カルコイ、そのほかの小魚 → フィヒ。ルークウォーム湖のずっと大きなフィヒは人間を食べる。"
+ },
  "1ee37fbe724d": {
   "en": "<strong>Habitat:</strong> Nowadays they only live in the Gandew Kingdom, and in the wild in the high mountains that border the desert (Old Fuhrair), at about 4 to 6 km. They would suffocate in their own fur at altitudes &lt; 4km, or the humidity would spoil their fur. They were meant for high altitudes.",
   "t": "<strong>生息地：</strong>今ではガンデュー王国と、砂漠に接する高い山々（オールド・フライア）の約 4〜6 km の高さの野生にしか住んでいない。&lt; 4km の高さでは自分の毛で窒息するか、湿気で毛がだめになってしまう。高地のために作られたのだ。"
+ },
+ "1f8108977f44": {
+  "en": "Big flying birds that eat Gyut berries, and their meat tastes sweet. They settle high in the trees to rest and breed, and may attack humans who come too close, depending on past encounters. They're famous for flying fast and high, which makes them hard to hunt. Tamed, they make loyal companions, and since they recognize people's faces and places, they make a great courier service. A Winga flies a road in half the days a traveller walks it, about two road circles a day, and a letter takes at least a day. Pink Wingas, which some call Tolerideme Wingas, are incredibly hard to find, since they camouflage themselves really well.",
+  "t": "ギュットのベリーを食べる大きな飛ぶ鳥で、その肉は甘い味がする。休んだり繁殖したりするために木の高いところに落ち着き、過去の出会いによっては、近づきすぎた人間を襲うこともある。速く高く飛ぶことで有名で、そのせいで狩るのが難しい。飼いならせば忠実な相棒になり、人の顔や場所を覚えるので、すばらしい郵便配達になる。ウィンガは旅人が歩くのにかかる日数の半分で道を飛ぶ。一日におよそ二つの道の円で、手紙は少なくとも一日かかる。トレリデメ・ウィンガとも呼ばれるピンク・ウィンガは、擬態がとてもうまいので、見つけるのが信じられないほど難しい。"
  },
  "1f8d8cfc6c6c": {
   "en": "An adult Dugoshi is 150 to 300 cm long.",
   "t": "成魚のドゥゴシは体長150～300 cm。"
  },
+ "205da87b6d07": {
+  "en": "The green algae of Hifuna's lakes.",
+  "t": "ヒフナの湖の緑の藻。"
+ },
  "205eb12c794b": {
   "en": "<strong>Skills:</strong> Shooting the spikes off their back in self-defense; Harden Skin; Invisibility (bending light around themselves, slightly distorted), which often lasts for hours, since they usually stay still.",
   "t": "<strong>スキル：</strong>身を守るために背中のトゲを撃ち出す、皮膚の硬化、透明化（自分の周りの光を曲げるので、少しゆがんで見える）。たいていじっとしているので、何時間も続くことが多い。"
+ },
+ "20ba018d4b03": {
+  "en": "Oil rendered from the fish.",
+  "t": "魚から取った油。"
  },
  "20c0fb61694d": {
   "en": "<strong>Ptaina Meat</strong>: Meat cut by a butcher.",
@@ -463,6 +539,10 @@
   "en": "<strong>Skills:</strong> Launching themselves at a target; Air Buoyancy.",
   "t": "<strong>スキル：</strong>標的に向かって体を発射する、空中浮力。"
  },
+ "2fbaeabc428c": {
+  "en": "Green algae → Kumurso, the most common Hash fish → whatever Hash thing eats it.",
+  "t": "緑の藻 → いちばんよくいるハッシュの魚、クムルソ → それを食べるハッシュの何か。"
+ },
  "305016cbc048": {
   "en": "<strong>Sayna Hide/Carapace</strong>: Hide/fur, prepared by a butcher for artisans to work on. Rare to find.",
   "t": "<strong>サイナの皮／甲羅</strong>：職人が加工できるよう肉屋が下処理した皮／毛皮。めったに見つからない。"
@@ -471,6 +551,10 @@
   "en": "Fogwater sailors have a rule: never cook on an island you didn't see yesterday. The <strong>Lyngame</strong> is a huge, slow sea turtle that floats so still its back grows seaweed, shellfish and the occasional bird's nest. Light a fire on it and it dives. Take you, your fire and your ship with it.",
   "t": "フォグウォーターの船乗りには掟がある。昨日見なかった島で料理をするな。<strong>リンガメ</strong>は巨大でのろいウミガメで、あまりにじっと浮かんでいるので、背中に海藻や貝や、ときには鳥の巣まで生える。その上で火をおこすと潜る。お前も、火も、船も一緒にだ。"
  },
+ "30c5b96ed161": {
+  "en": "<strong>Desert ponds</strong> (Midridge Ponds)\n<ul>\n<li>Algae and larvae → Rakili → the Sayna and the desert birds.</li>\n</ul>\n",
+  "t": "<strong>砂漠の池</strong>（ミッドリッジの池）\n<ul>\n<li>藻と幼虫 → ラキリ → サイナと砂漠の鳥。</li>\n</ul>\n"
+ },
  "3105ba0cdecb": {
   "en": "Wozens are pests that wander mostly in the denser forests around Freeish, but it is not unusual to see them attack people at night in the plains close to Forway. They are predators, so their interface usage makes them near impossible to be seen or heard as they prowl around. Once they decide on a victim, they can jump several times their height, and once their jaw shuts tight on your flesh, there's no letting go as it casts attraction on its teeth. Their pelt and some body parts like eyes are certainly valuable, but its incredibly tough and gamey meat is not—except for people in the slums, or poorer villages, so if you have space to haul it to your nearest butcher, then do so! Some places even consider it as charitable tax write-offs!",
   "t": "ウォゼンは主にフリーイッシュ周辺の深い森をうろつく厄介者だが、フォーウェイ近くの平原で夜に人を襲うのも珍しくない。捕食者なので、インターフェースを使って、うろついている間はほとんど姿も音もわからない。獲物を決めると、自分の背丈の何倍も跳び上がることができ、一度お前の肉に顎をがっちり閉じたら、歯に引き寄せの力をかけるので絶対に離さない。毛皮や目などの体の一部は確かに価値があるが、ものすごく固くてクセの強い肉には価値がない——スラムや貧しい村の人たちを除いてはな。だから、近くの肉屋まで運ぶ余裕があるなら、そうしてやれ！ 慈善のための税控除とみなしてくれる場所まである！"
@@ -478,6 +562,14 @@
  "310784f56d1f": {
   "en": "Nutaranha Meat",
   "t": "ヌタランニャの肉"
+ },
+ "3145280c828b": {
+  "en": "The three tails.",
+  "t": "三本の尾。"
+ },
+ "318b8cdf1392": {
+  "en": "The name comes from Portuguese boto (river dolphin) and Japanese iruka (dolphin).",
+  "t": "名前はポルトガル語の boto（カワイルカ）と日本語の「イルカ」から。"
  },
  "31cef8928785": {
   "en": "<strong>Food:</strong> Primarily Gyut Berries.",
@@ -539,6 +631,14 @@
   "en": "Rusiara Meat",
   "t": "ルシアラの肉"
  },
+ "35ad1250d5ee": {
+  "en": "Weather fish for ships; Tier III.",
+  "t": "船の天気予報魚。ティア III。"
+ },
+ "35fce67bebda": {
+  "en": "Scientific History",
+  "t": "学術的な来歴"
+ },
  "3632354ec830": {
   "en": "Karkoi Meat",
   "t": "カルコイの肉"
@@ -546,6 +646,10 @@
  "366666134f3d": {
   "en": "An adult Galokamp is 6 to 15 cm long.",
   "t": "成魚のガロカンプは体長6～15 cm。"
+ },
+ "36a9b94c01ec": {
+  "en": "None yet.",
+  "t": "まだない。"
  },
  "37159f18c553": {
   "en": "Monikas are loner butterflies tightly associated with death and decay. Their interface is considered the best at identifying corpses, especially if the corpse is tied to a soul pool with a lot of soul energy. They also have the ability to turn desired volatile compounds of scents into a visual representation that aids in understanding its concentration and source—known as Monika sight, a nari gel concoction customized with the desired volatile compound, turned even exceptional if paired with Wozen Smell for both finding things like dead adventurers, detect poisonous things like traps, or even track down live animals or humans by using the droppings or sweat. Adventurers on the brink of death often implore to be found by these peaceful-looking butterflies—at least some do until they remember the cost of revival.",
@@ -563,6 +667,10 @@
   "en": "~30 km/h",
   "t": "約 30 km/h"
  },
+ "391145eeec3d": {
+  "en": "<strong>Cold mountain lakes</strong> (the Tolerideme Sea, Blood Lakes, Sweetlake and Fost Run)\n<ul>\n<li>Insects and small Wingas → Trutawa → Zanfuku and Nykuma.</li>\n<li>Rusiara sings down Wingas and waterbirds.</li>\n</ul>\n",
+  "t": "<strong>冷たい山の湖</strong>（トレリデメ海、ブラッド湖群、スイートレイク、フォスト・ラン）\n<ul>\n<li>虫と小さなウィンガ → トルタワ → ザンフクとニュクマ。</li>\n<li>ルシアラが歌でウィンガや水鳥をおびき寄せる。</li>\n</ul>\n"
+ },
  "39374a0b82c0": {
   "en": "Selazara Meat",
   "t": "セラザラの肉"
@@ -571,6 +679,10 @@
   "en": "Seasons, by how often it bites next to a normal day: fall ×1.3, winter ×1.1.",
   "t": "季節ごとの食いつき（ふだんの日と比べて）：秋 ×1.3、冬 ×1.1。"
  },
+ "3b3ccf33edf6": {
+  "en": "Tastes Like",
+  "t": "味"
+ },
  "3ba25d3a3411": {
   "en": "Created by a Buhraies who fell in love with a Lishie and had to prove himself, with something that would help the Lishies, to be accepted into the mountains. A hybrid of cow and sheep DNA that only thrives at high altitudes, where it's colder and drier. Its milk and wool are a staple of Gandew's economy, and so is its meat, from older females, or males without the best genes or health. When dying or giving birth, it lets out a massive scream that can be heard for kilometers.",
   "t": "リシエスに恋をしたブライエスが、山に受け入れてもらうために、リシエスの役に立つもので自分を証明しなければならなくなって作り出した。牛と羊の DNA の混成種で、寒くて乾いた高地でしか育たない。その乳と毛はガンデューの経済の柱で、年老いたメスや、最良の遺伝子や健康を持たないオスの肉もそうだ。死ぬときや出産するとき、何キロ先まで聞こえる大きな叫び声を上げる。"
@@ -578,6 +690,14 @@
  "3c194790829e": {
   "en": "<strong>Inspired by:</strong> Kushlukia.",
   "t": "<strong>モデル：</strong>クシュルキア。"
+ },
+ "3c3d408a524b": {
+  "en": "The fish that Hifuna can't kill. It grazes the greenish lakes, soaks up the poison in the water, and glows faintly green at night. More of them turn Hash than any other fish.",
+  "t": "ヒフナに殺せない魚。緑がかった湖で草をはみ、水の毒を吸い込み、夜にはかすかに緑に光る。ほかのどの魚よりも多くがハッシュになる。"
+ },
+ "3c8d1c0ba1dc": {
+  "en": "Tens of young a year, born live.",
+  "t": "一年に何十匹もの子を、胎生で産む。"
  },
  "3cd1c71de2fe": {
   "en": "<strong>Wozen Meat</strong>: Meat cut by a butcher. Not very desirable, so it's mostly sold as a by-product of killing Wozens for their pelts.",
@@ -635,6 +755,14 @@
   "en": "<strong>Reproduction:</strong> Every year; ~3 eggs laid, of which only a few reach adulthood.",
   "t": "<strong>繁殖：</strong>毎年。卵を約 3 個産むが、成体になるのはわずかだ。"
  },
+ "42b96b58c90f": {
+  "en": "Inspired by: The Icelandic svínhvalur (pig-whale) and the medieval sea-pig; the dugongs of Malaysian seagrass beds (Deovandski has been to Langkawi).",
+  "t": "インスピレーション：アイスランドの svínhvalur（豚クジラ）と中世の海豚（うみぶた）、そしてマレーシアの海草藻場のジュゴン（Deovandski はランカウイに行ったことがある）。"
+ },
+ "439362fb7992": {
+  "en": "Ptaina, from the deeper ocean, stuns other fish for food.",
+  "t": "もっと深い海から来るプタイナは、ほかの魚をしびれさせて食べる。"
+ },
  "43e690dc089d": {
   "en": "Serrame Meat",
   "t": "セラメの肉"
@@ -655,9 +783,17 @@
   "en": "<strong>Tastes like:</strong> Dirt. Very earthy.",
   "t": "<strong>味：</strong>土。とても土っぽい。"
  },
+ "4535ece5e572": {
+  "en": "A slow, chubby sea mammal with boar tusks. It roots up the seagrass beds for food, like a Bagarisa digs in the forest.",
+  "t": "猪の牙を持つ、のろくてずんぐりした海の哺乳類。森でバガリサが土を掘るように、海草の茂みを掘り返して餌にする。"
+ },
  "4556ee6c7b54": {
   "en": "<strong>Food:</strong> Rodents.",
   "t": "<strong>食べ物：</strong>齧歯類。"
+ },
+ "457144cb30ca": {
+  "en": "Fish: Karkoi, Hotasol, Bagnazu.",
+  "t": "魚：カルコイ、ホタソル、バグナズ。"
  },
  "4647df281022": {
   "en": "An adult Egua weighs about 900 kg. <strong>Strain</strong> is the share of that body weight it's working against: more weight means more strain, and so does going faster. Up to 10% strain is comfortable all day; 20% is the maximum.",
@@ -670,6 +806,10 @@
  "46698ab0fa79": {
   "en": "<strong>Tamed Winga</strong>: A great hunter companion, or pet.",
   "t": "<strong>飼いならされたウィンガ</strong>：すばらしい狩りの相棒、あるいはペット。"
+ },
+ "46dec84bc225": {
+  "en": "One calf every two to three years.",
+  "t": "二、三年に一頭の子を産む。"
  },
  "4715562a4ce8": {
   "en": "Left your catch on the bank overnight? Gone. Bait bucket? Empty. Wet footprints that look almost like a child's hands? That's a <strong>Topiela</strong>. It crawls out of the swamp on its fin-legs, steals whatever's lying around, and sinks back into the mud before you wake up. The Cruros think it's hilarious. You won't.",
@@ -686,6 +826,10 @@
  "4a0b4c2ccf85": {
   "en": "<strong>Intelligence:</strong> Parrot.",
   "t": "<strong>知能：</strong>オウム。"
+ },
+ "4a0c494eef78": {
+  "en": "The melon (the round forehead).",
+  "t": "メロン（丸いおでこ）。"
  },
  "4a6203e8226d": {
   "en": "<strong>Skills:</strong> Cloak (temperature and vision); Hearing; Long-distance communication; Imitating animal voices; Shooting themselves in any direction with a quick motion.",
@@ -751,6 +895,10 @@
   "en": "<strong>Egua Hide/Fur</strong>: Hide/fur, prepared by a butcher for artisans to work on.",
   "t": "<strong>エグアの皮／毛皮</strong>：職人が加工できるよう肉屋が下処理した皮／毛皮。"
  },
+ "50d44ed9212c": {
+  "en": "The name comes from Malay duyung (dugong) and Japanese inoshishi (wild boar).",
+  "t": "名前はマレー語の duyung（ジュゴン）と日本語の「いのしし」から。"
+ },
  "511cd3a52f97": {
   "en": "Seasons, by how often it bites next to a normal day: spring ×1.5 (after the rains), summer ×0.6.",
   "t": "季節ごとの食いつき（ふだんの日と比べて）：春 ×1.5 (after the rains)、夏 ×0.6。"
@@ -763,6 +911,10 @@
   "en": "Ptaina’s gelatinous thingy in its head has rays of purplish light coming out within that will never send you good vibes. In the opposite, actually. It can send ultrasonic vibrations that can tear your insides—if you’re in the water, of course. It’s not as powerful on land except you’re dumb enough to touch it. Plus, they can mess with your compass and your sense of orientation, and give you a nasty headache, too! The raw meat has a more pungent taste and rougher texture, kinda like shark meat, so people usually season and stew the fuck out of it. Or you’re too poor to buy good stuff and have to eat Ptaina to survive. Or you’re so goddam rich that you think it’s a delicacy.",
   "t": "プタイナの頭にあるゼリー状のものからは、紫がかった光の筋が出ていて、決していい気分にはさせてくれない。むしろ逆だ。内臓を引き裂く超音波の振動を送ってくる——もちろん、水中にいればの話だが。陸の上ではそれほど強くない。ただし、触るほどバカでなければな。それに、方位磁石や方向感覚を狂わせ、ひどい頭痛まで起こさせる！ 生の肉は匂いがきつく、サメの肉のように食感が粗いので、たいていは味付けして徹底的に煮込む。あるいは、貧しくていいものが買えず、生き延びるためにプタイナを食べるしかないか。あるいは、金持ちすぎてこれをごちそうだと思っているかだ。"
  },
+ "54f39001692d": {
+  "en": "Who eats whom, by water. Each creature's entry in Fauna and Beasts says more.",
+  "t": "水域ごとの、誰が誰を食べるか。くわしくは動物と魔獣の各生き物の項目を参照。"
+ },
  "55b2034d4d36": {
   "en": "<strong>Inspired by:</strong> Elephant with Hippopotamus.",
   "t": "<strong>モデル：</strong>ゾウとカバ。"
@@ -771,9 +923,17 @@
   "en": "<strong>Legunia Feathers</strong>: Feathers, prepared by a butcher for artisans to work on.",
   "t": "<strong>レグニアの羽</strong>：職人が加工できるよう肉屋が下処理した羽。"
  },
+ "55ef49f5a480": {
+  "en": "The name comes from Japanese Amabie (a prophetic sea creature) and Japanese tori (bird).",
+  "t": "名前は日本語の「アマビエ」（予言する海の生き物）と「鳥」から。"
+ },
  "55f513d86654": {
   "en": "<strong>Tier I (Cheap Goods):</strong> freshly killed animals, plus elemental Soul Energy interface actions for storage.",
   "t": "<strong>ティアI（安価な品）：</strong>仕留めたばかりの動物。保存のための元素の魂のエネルギーのインターフェースの処置つき。"
+ },
+ "56335379567b": {
+  "en": "A fisherman is paid 40 to 150 Pearls for one; many delta fishermen won't kill one at all (bad luck).",
+  "t": "漁師には一頭 40 から 150 パール支払われる。三角州の漁師の多くは、決して殺そうとしない（縁起が悪い）。"
  },
  "56500fb78d75": {
   "en": "<strong>Reproduction:</strong> Hundreds of Ptainas per year, but most become food for other fish along the way.",
@@ -803,6 +963,14 @@
   "en": "Night hunters, known for snacking on humans when given the chance. They run fast and are skilled in close combat with their claws. They tend to be defensive, except at night, when they come out to hunt.",
   "t": "夜の狩人で、機会があれば人間をつまみ食いすることで知られている。足が速く、爪を使った接近戦に長けている。夜に狩りに出てくるとき以外は、守りに入る傾向がある。"
  },
+ "5a01b58f395b": {
+  "en": "Caught by day.",
+  "t": "昼に釣れる。"
+ },
+ "5a9190b468c6": {
+  "en": "The 'sea Bagarisa'.",
+  "t": "「海のバガリサ」。"
+ },
  "5b6f20dad83c": {
   "en": "<strong>Fihi Oil</strong>: Used in beer, in food, for greasing things, etc.",
   "t": "<strong>フィヒの油</strong>：ビールや食べ物、物の潤滑などに使われる。"
@@ -826,6 +994,10 @@
  "5c95bb7c976f": {
   "en": "Fihi looks closer to a mammal than a fish, but I assure you it's a fish. It's even kinda cute, except when it opens its beak and reveals an esophagus that looks closer to turtles that will hunt you in your nightmares. They are commonly found on Buhraies plains, but much bigger ones have been spotted on Lukewarm Lake, and the bigger they get, the more aggressive they become. It's a fun catch, with meat akin to catfish, so special preparation is needed to tame the fishy taste. Or you can sell it! Fihis are used for nari gels to extract their ability to control elemental energy, whether absorbing, creating, or releasing it.",
   "t": "フィヒは魚というより哺乳類に見えるが、間違いなく魚だ。ちょっとかわいいくらいだが、くちばしを開けると、悪夢の中まで追いかけてきそうなカメのような食道が見える。ブライエス・プレーンズでよく見られるが、ルークウォーム湖ではずっと大きなものが目撃されていて、大きくなるほど攻撃的になる。釣るのは楽しく、肉はナマズに似ているので、生臭さを抑えるには特別な下ごしらえが必要だ。あるいは売ってもいい！ フィヒは、吸収、創造、放出を問わず、元素のエネルギーを操る能力を引き出すためにナリジェルに使われる。"
+ },
+ "5cfd5ea060b0": {
+  "en": "Dried, sold as love charms in Deltacross.",
+  "t": "干して、デルタクロスで恋のお守りとして売られる。"
  },
  "5d030efdbb7a": {
   "en": "Magatum",
@@ -854,6 +1026,10 @@
  "5df2e403a4af": {
   "en": "Seasons, by how often it bites next to a normal day: summer ×1.5 (low water), winter ×0.7.",
   "t": "季節ごとの食いつき（ふだんの日と比べて）：夏 ×1.5 (low water)、冬 ×0.7。"
+ },
+ "5eebcbb355a7": {
+  "en": "Earthy, and faintly metallic.",
+  "t": "土っぽく、かすかに金属の味。"
  },
  "5ef2142ac7d3": {
   "en": "<strong>Habitat:</strong> Mainly in the ocean to the east of the Sanbi Kingdom.",
@@ -915,9 +1091,17 @@
   "en": "<strong>Interface:</strong> Nose.",
   "t": "<strong>インターフェース：</strong>鼻。"
  },
+ "63fc0f60ad8b": {
+  "en": "Soaks up Hifuna's poison; sold for gloves and liners by adventurers.",
+  "t": "ヒフナの毒を吸い込む。冒険者向けの手袋や裏地として売られる。"
+ },
  "640820e7cb76": {
   "en": "Fanchaki is a mutation from Chaki and is proof of one of the first, if not the first, successful Buhraies soul tampering, according to historians. Their capability of breeding quicker, growing stronger and better using their interface for defense must have been fundamental to somehow survive the savage Lishies and then humans—because the Chakis are long extinct. Their marbled, tender purple meat became a staple on everyone's menu after The Prosperity Treaty brought more substantial trading across the kingdoms and even turned some adventurers away from adventuring into just hunting these fat bastards to keep up with demand.",
   "t": "ファンチャキはチャキの突然変異で、歴史家によれば、ブライエスによる魂の改変が成功した最初期の、あるいは最初の例の証拠だ。より速く繁殖し、より強く育ち、身を守るためにインターフェースをうまく使う能力は、野蛮なリシエス、そして人間をどうにか生き延びるうえで欠かせなかったに違いない——チャキはとっくに絶滅しているからだ。霜降りで柔らかい紫色の肉は、プロスペリティ・トリーティによって王国間の交易が盛んになったあと誰の食卓にも欠かせない定番になり、需要に追いつくために、冒険をやめてこの太ったクソ野郎どもを狩るだけになった冒険者まで出てきた。"
+ },
+ "64cb840b7713": {
+  "en": "A fisherman is paid 3 to 8 Pearls for one dead, 15 to 40 alive.",
+  "t": "漁師には、死んだものなら一匹 3 から 8 パール、生きたものなら 15 から 40 パール支払われる。"
  },
  "654f356a5f3f": {
   "en": "Fihi",
@@ -947,9 +1131,21 @@
   "en": "Nykuma Mane",
   "t": "ニュクマのたてがみ"
  },
+ "67a939282186": {
+  "en": "Butcher cut meat.",
+  "t": "肉屋で切り分けた肉。"
+ },
+ "687eca45db09": {
+  "en": "Glamour: makes the people around it see what they want to see. Echo Sense (sonar).",
+  "t": "魅了：まわりの人々に、見たいものを見せる。反響感知（ソナー）。"
+ },
  "68e5d6c7ae9b": {
   "en": "<strong>Tastes like:</strong> Earthy and sandy, like fox meat, with a minty taste similar to lamb, but not as tough as you'd imagine. A delicacy, eaten only by some people, since most think they're too cute to eat. Sundeath worships them.",
   "t": "<strong>味：</strong>キツネの肉のように土っぽく砂っぽい味で、ラムに似たミントの風味があるが、想像するほど硬くない。ほとんどの人がかわいすぎて食べられないと思っているので、食べるのは一部の人だけの珍味だ。サンデスは彼らを崇めている。"
+ },
+ "6a402c208d13": {
+  "en": "Tobilula fry, shrimp and plankton.",
+  "t": "トビルラの稚魚、エビ、プランクトン。"
  },
  "6a9782185aab": {
   "en": "<strong>Skills:</strong> Sense Lifeforms; Generate Air Shield; Louder-than-usual shriek; strengthening the beak and claws to diamond level, so they cut through anything.",
@@ -970,6 +1166,10 @@
  "6b75b1784232": {
   "en": "<strong>Distance a day:</strong> ≈ the distance at 10% strain × (10% ÷ strain), never more than ~65 km.",
   "t": "<strong>一日に進める距離：</strong>≈ 負担 10% での距離 ×（10% ÷ 負担）。ただし約 65 km を超えることはない。"
+ },
+ "6bca290040e7": {
+  "en": "Simple fish, but skittish.",
+  "t": "単純な魚だが、臆病。"
  },
  "6c15c7acc9d2": {
   "en": "Ormorea Teeth",
@@ -994,6 +1194,14 @@
  "6e4159fbe1fe": {
   "en": "Distance at 20% strain (~180 kg)",
   "t": "負担 20%（約 180 kg）での距離"
+ },
+ "6e6a6f2086bb": {
+  "en": "Other",
+  "t": "その他"
+ },
+ "6f0b9e37f6c2": {
+  "en": "Seagrass and roots, dug up with its tusks.",
+  "t": "牙で掘り出した海草と根。"
  },
  "6f203f6dcc34": {
   "en": "Their antennae always glow blue. They gather near rotting bodies, usually a sign that a predator is nearby. They prefer bodies with more soul energy, so they can also lead people to dead adventurers. Monica is the usual spelling, though some people, usually in and around Freeish, spell it Monika.",
@@ -1047,6 +1255,10 @@
   "en": "A fisherman is paid 6 to 40 Pearls for one.",
   "t": "漁師は1匹につき6～40パールを受け取る。"
  },
+ "723775adbce4": {
+  "en": "Dark, rich meat, like a fatty Wooly. People who eat it don't talk about it.",
+  "t": "脂ののったウーリーのような、色の濃い濃厚な肉。食べた人はそのことを話さない。"
+ },
  "72434835401f": {
   "en": "Male and female Bagarisas: boar-like animals with downward tusks and red-tipped manes.",
   "t": "オスとメスのバガリサ：下向きの牙と先の赤いたてがみを持つ、イノシシのような動物。"
@@ -1075,6 +1287,10 @@
   "en": "<strong>Food:</strong> Omnivore: mostly grass, but likes to snack on Sorenos once in a while.",
   "t": "<strong>食べ物：</strong>雑食：主に草だが、ときどきソレノをつまみ食いするのが好き。"
  },
+ "74db1e930eb7": {
+  "en": "It bites the same all year.",
+  "t": "一年じゅう同じように食いつく。"
+ },
  "7587330b1bca": {
   "en": "Seijau Tusks",
   "t": "セイヤウの牙"
@@ -1094,6 +1310,10 @@
  "7761adf35cbc": {
   "en": "Cinika: a bright turquoise butterfly with black-veined wings and long tail streamers.",
   "t": "シニカ：黒い脈の入った翅と長い尾を持つ、鮮やかなターコイズ色の蝶。"
+ },
+ "7771d996b311": {
+  "en": "Scientists buy them.",
+  "t": "科学者が買う。"
  },
  "77934e38268c": {
   "en": "<strong>Winga Jerky</strong>: Jerky prepared by a butcher.",
@@ -1139,6 +1359,10 @@
   "en": "<strong>Fihi Jerky</strong>: Jerky prepared by a butcher.",
   "t": "<strong>フィヒのジャーキー</strong>：肉屋が作ったジャーキー。"
  },
+ "7b4db7ef1fa2": {
+  "en": "Interface",
+  "t": "インターフェース"
+ },
  "7b9856128610": {
   "en": "Wingas: male and female blue parrot-like birds with colorful wing bands, next to a larger pink Tolerideme Winga.",
   "t": "ウィンガ：カラフルな翼の帯を持つ、オスとメスの青いオウムのような鳥。そばには、より大きなピンクのトレリデメのウィンガ。"
@@ -1159,6 +1383,10 @@
   "en": "Winga/Pink Winga",
   "t": "ウィンガ／ピンクウィンガ"
  },
+ "7e747e6ac50b": {
+  "en": "Hash corpses → Samiena.",
+  "t": "ハッシュの死骸 → サミエナ。"
+ },
  "7fd94ebdff7a": {
   "en": "Fauna (World Lore illustration)",
   "t": "動物（世界観イラスト）"
@@ -1174,6 +1402,10 @@
  "81096b8135bd": {
   "en": "<strong>Skills:</strong> Super Smell; Sound Bounce (makes them impossible to hear); Light Bounce (makes them darker than their surroundings); Super Jump; Jaw Clench (they cast Attract once they bite their prey, so they won't let go).",
   "t": "<strong>スキル：</strong>超嗅覚、音の反射（音が聞こえなくなる）、光の反射（周りより暗くなる）、超跳躍、あごの食いしばり（獲物に噛みつくとアトラクトを唱えるので、放さない）。"
+ },
+ "8131f07358fb": {
+  "en": "Regrows a lost fin or flipper in a season.",
+  "t": "失ったひれや足びれを、一季節で再生する。"
  },
  "8133019cc5c3": {
   "en": "Hotasol",
@@ -1231,9 +1463,17 @@
   "en": "Seasons, by how often it bites next to a normal day: winter ×1.3, summer ×0.8.",
   "t": "季節ごとの食いつき（ふだんの日と比べて）：冬 ×1.3、夏 ×0.8。"
  },
+ "85804bf0b8b8": {
+  "en": "Pink river dolphin (an aquatic mammal), with an axolotl's frilly gills and its knack for regrowing lost parts.",
+  "t": "アマゾンカワイルカ（水生の哺乳類）に、ウーパールーパーのひらひらしたえらと、失った部分を再生する特技をつけたもの。"
+ },
  "85a05be55b0e": {
   "en": "<strong>Skills:</strong> Sense Surroundings.",
   "t": "<strong>スキル：</strong>周囲の感知。"
+ },
+ "85dc6f1d36ae": {
+  "en": "An adult Bozumola is 150 to 300 cm long (and as tall). Caught at night.",
+  "t": "成魚のボズモラは体長 150 から 300 cm（体高も同じくらい）。夜に釣れる。"
  },
  "85dd7e93abf9": {
   "en": "<strong>Reproduction:</strong> Lays one egg every day; fertilized eggs hatch in about 21 days.",
@@ -1267,6 +1507,10 @@
   "en": "Botoruka Oil",
   "t": "ボトルカの油"
  },
+ "8afd026640f1": {
+  "en": "Any fauna, fish included, can mutate into a Hash variant; it's rarer the farther away you are from Hifuna (see Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>).",
+  "t": "魚を含むどんな動物も、ハッシュ変異体に変異しうる。ヒフナから離れるほど珍しくなる（<a href=\"/lore/beasts/\">魔獣</a>のハッシュ {X} を参照）。"
+ },
  "8afd1457616b": {
   "en": "<strong>Legunia Meat</strong>: Meat cut by a butcher. Same price as Winga, since there's more meat per body, and a stronger taste.",
   "t": "<strong>レグニアの肉</strong>：肉屋が切り分けた肉。体あたりの肉が多く、味も濃いので、ウィンガと同じ値段だ。"
@@ -1274,6 +1518,10 @@
  "8b2f54e29e08": {
   "en": "Kumurso Meat",
   "t": "クムルソの肉"
+ },
+ "8c19e1323945": {
+  "en": "Pork, with a hint of the sea. Close to Bagarisa.",
+  "t": "豚肉に、ほのかな海の風味。バガリサに近い。"
  },
  "8cd22c540fdb": {
   "en": "Public text: Website Description in Legacy/Behind The Scenes/World Lore/Fauna.md",
@@ -1299,6 +1547,10 @@
   "en": "Monika: a pale-blue butterfly with rounded wings.",
   "t": "モニカ：丸い翅を持つ淡い青色の蝶。"
  },
+ "8e295c133af9": {
+  "en": "Caught day and night.",
+  "t": "昼も夜も釣れる。"
+ },
  "8e756c99fadf": {
   "en": "<strong>Food:</strong> Loves eating Bagarisa, and snacks on humans given the chance.",
   "t": "<strong>食べ物：</strong>バガリサを食べるのが大好きで、機会があれば人間をつまみ食いする。"
@@ -1307,6 +1559,10 @@
   "en": "A fisherman is paid 8 to 70 Pearls for one.",
   "t": "漁師は1匹につき8～70パールを受け取る。"
  },
+ "8f5b031d0e12": {
+  "en": "<strong>Lowland rivers</strong> (Forkwaters, Freeish Bay and the Shared Delta)\n<ul>\n<li>Water plants and insects → Hotasol, Karkoi and Barina → Luchuka, Rusiara, Botoruka and Tarukapa (which also takes Eguas and Fanchakis at the fords).</li>\n<li>Bagnazu and Topiela clean the bottom and the banks.</li>\n</ul>\n",
+  "t": "<strong>低地の川</strong>（フォークウォーターズ、フリーイッシュ湾、シェアード・デルタ）\n<ul>\n<li>水草と虫 → ホタソル、カルコイ、バリナ → ルチュカ、ルシアラ、ボトルカ、タルカパ（浅瀬ではエグアやファンチャキも襲う）。</li>\n<li>バグナズとトピエラが川底と岸を掃除する。</li>\n</ul>\n"
+ },
  "9004aef13e49": {
   "en": "It has existed since recorded history began. Nothing too special about them.",
   "t": "記録された歴史の始まりから存在している。特に変わったところはない。"
@@ -1314,6 +1570,10 @@
  "905cb9e91514": {
   "en": "Salauo Skin",
   "t": "サラウオの皮"
+ },
+ "910cc5e433bd": {
+  "en": "<strong>Cruro Swamps</strong> (the swamps from Sanbi to Tastyleaf)\n<ul>\n<li>Mud, snails and carrion → Bagnazu and Topiela → Piraspa (in swarms) → Piratu.</li>\n<li>Crocus eats the fish, and any other animal that passes by.</li>\n</ul>\n",
+  "t": "<strong>クルロの沼</strong>（サンビからテイスティリーフまでの沼）\n<ul>\n<li>泥、巻き貝、腐肉 → バグナズとトピエラ → ピラスパ（群れで）→ ピラトゥ。</li>\n<li>クロッカスは魚を食べ、通りかかるほかの動物も何でも食べる。</li>\n</ul>\n"
  },
  "914b8e28a156": {
   "en": "Egua",
@@ -1326,6 +1586,10 @@
  "914f88c2c326": {
   "en": "Fatupari: a two-headed green sea serpent with pink fins and red eyes.",
   "t": "ファトゥパリ：ピンクのヒレと赤い目を持つ、双頭の緑の海蛇。"
+ },
+ "9151d42e66b3": {
+  "en": "The Deep",
+  "t": "ザ・ディープ"
  },
  "91593e4c2e4f": {
   "en": "~65 km",
@@ -1359,6 +1623,14 @@
   "en": "<strong>Inspired by:</strong> Protorohippus; Hippopotamus; Ardennes Heavy Horse Breed.",
   "t": "<strong>モデル：</strong>プロトロヒップス、カバ、アルデンネ（重種馬の品種）。"
  },
+ "94026c5ba7d5": {
+  "en": "Fish are caught young, adult or legend. A young fish is about half an adult in size, strength and price. How much of a school is young changes by place, by day, and between day and night. Legends are a handful: see The True Sanbi King in <a href=\"/lore/in-world-books/\">Books of Vraki</a> and Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>.",
+  "t": "魚は若魚、成魚、伝説のどれかで釣れる。若魚は大きさ、強さ、値段が成魚の約半分。群れのうちどれだけが若魚かは、場所や日によって、また昼と夜で変わる。伝説はほんの一握りだ。<a href=\"/lore/in-world-books/\">ヴラキの本</a>のトゥルー・サンビ・キングと、<a href=\"/lore/beasts/\">魔獣</a>のハッシュ {X} を参照。"
+ },
+ "946d428956f8": {
+  "en": "Soak: draws Hifuna's poison (and soul energy) out of the water around it into its scales. Shrug: survives what should kill it.",
+  "t": "吸収：まわりの水からヒフナの毒（と魂のエネルギー）をうろこに引き込む。受け流し：死ぬはずのことを生き延びる。"
+ },
  "94c0af4386c3": {
   "en": "<strong>Wooly Milk</strong>: Females fed only Carbey produce about 8 liters of milk a day, tasting somewhere between cow's and sheep's milk. Mostly available only in Gandew.",
   "t": "<strong>ウーリーの乳</strong>：カーベイだけを与えたメスは一日約 8 リットルの乳を出し、牛乳と羊乳の中間の味がする。ほとんどガンデューでしか手に入らない。"
@@ -1366,6 +1638,10 @@
  "95086f8a6bfa": {
   "en": "<strong>Intelligence:</strong> Tuna/Shark.",
   "t": "<strong>知能：</strong>マグロ／サメ。"
+ },
+ "9589326262be": {
+  "en": "<strong>Coast and bays</strong> (Sanbi Bay, Midwater, Ganyrami Bay and Deltamouth)\n<ul>\n<li>Plankton and seagrass → Sabala, Tainhamu, Kasabodi, Galokamp and Dugoshi → Magatum, Serrame, Ormorea, Sanbi and Medgarupa.</li>\n<li>Ptaina hunts near the deltas. Dock Sanbi lives off the docks' waste.</li>\n<li>In winter, White Roundies come up to the shores, from Freeish to as far as Sanbi, to eat tons of fish.</li>\n</ul>\n",
+  "t": "<strong>海岸と湾</strong>（サンビ湾、ミッドウォーター、ガニラミ湾、デルタマウス）\n<ul>\n<li>プランクトンと海草 → サバラ、タイニャム、カサボディ、ガロカンプ、ドゥゴシ → マガトゥム、セラメ、オルモレア、サンビ、メドガルパ。</li>\n<li>プタイナは三角州の近くで狩りをする。桟橋サンビは桟橋のごみで生きている。</li>\n<li>冬にはホワイトラウンディーズが、フリーイッシュからサンビのあたりまで岸に上がってきて、大量の魚を食べる。</li>\n</ul>\n"
  },
  "95d1550b230b": {
   "en": "<strong>Winga Egg</strong>: A treat for many, thanks to its sweet taste.",
@@ -1379,6 +1655,10 @@
   "en": "Kumurso",
   "t": "クムルソ"
  },
+ "9680f5da517c": {
+  "en": "Delta folk tale: it comes ashore at night as a handsome stranger. What it really does is make people see what they want.",
+  "t": "三角州の昔話：夜になると、ハンサムな見知らぬ男として岸に上がってくる。本当にしていることは、人々に見たいものを見せることだ。"
+ },
  "9708252a5a88": {
   "en": "A fisherman is paid 3 to 10 Pearls for one.",
   "t": "漁師は1匹につき3～10パールを受け取る。"
@@ -1386,6 +1666,10 @@
  "97268c91b00b": {
   "en": "<strong>Habitat:</strong> Deep forests in the south.",
   "t": "<strong>生息地：</strong>南の深い森。"
+ },
+ "9739a87870d5": {
+  "en": "A pink, clever river mammal of the delta. It hunts in pairs and plays with boats.",
+  "t": "三角州に住む、ピンク色の賢い川の哺乳類。二頭一組で狩りをし、船とじゃれ合う。"
  },
  "974b626235ec": {
   "en": "<strong>Interface:</strong> Tail.",
@@ -1406,6 +1690,10 @@
  "98c1c7d6f123": {
   "en": "Cinikas, meanwhile, are not exactly as extraordinary unless there's a swarm of them and you're a sweaty Wozefaries or Sorefaries; then you're big trouble as…",
   "t": "一方シニカは、それほど特別というわけじゃない。ただし群れで現れて、こっちが汗だくのウォゼファリエスかソレファリエスなら話は別だ。その場合は大変なことになる。というのも…"
+ },
+ "98f053fc3f5b": {
+  "en": "The colored mats on its rocks → Salauo, alone.",
+  "t": "岩の上の色とりどりの藻の膜 → サラウオ、ただ一種。"
  },
  "995ddefb7edb": {
   "en": "Sailors in Midwater love a good race, and the <strong>Serrame</strong> loves one more. It spreads its huge wing-fins, launches out of the water, and races your ship, saw first, for as long as it can. Then it gets tired, gives up, and flops back into the sea. Sailors say it's a lesson about pride. Fishermen say it's a lesson about where to wait with a net.",
@@ -1483,6 +1771,10 @@
   "en": "An adult Trutawa is 30 to 70 cm long.",
   "t": "成魚のトルタワは体長30～70 cm。"
  },
+ "a07ac1c391cf": {
+  "en": "Root Sense: feels food buried under the seabed.",
+  "t": "根の感知：海底に埋まった食べ物を感じ取る。"
+ },
  "a0f9018b2064": {
   "en": "<strong>Fanchaki Jerky</strong>: Jerky prepared by a butcher.",
   "t": "<strong>ファンチャキのジャーキー</strong>：肉屋が作ったジャーキー。"
@@ -1527,6 +1819,10 @@
   "en": "Rakili Meat",
   "t": "ラキリの肉"
  },
+ "a4c2d0237c5b": {
+  "en": "Gentle grazer, about a Wooly's level.",
+  "t": "おとなしい草食動物で、ウーリーくらいの知能。"
+ },
  "a5b90fee98b4": {
   "en": "Seasons, by how often it bites next to a normal day: winter ×1.5, fall ×1.2, summer ×0.6.",
   "t": "季節ごとの食いつき（ふだんの日と比べて）：冬 ×1.5、秋 ×1.2、夏 ×0.6。"
@@ -1567,6 +1863,10 @@
   "en": "<strong>Earth animals that don't exist in Vraki</strong> (for writers): no goats (use Legunia), no dogs or cats (use a Bagarisa where a dog would go), no pigeons (use wild Wingas). (World Lore Q&amp;A › Vol 4 Draft 2, Q8.)",
   "t": "<strong>ヴラキに存在しない地球の動物</strong>（書き手向け）：ヤギはいない（レグニアを使う）、犬や猫はいない（犬がいそうなところにはバガリサを使う）、ハトはいない（野生のウィンガを使う）。（世界観 Q&amp;A › Vol 4 第 2 稿、Q8。）"
  },
+ "aadb6098bd92": {
+  "en": "Ivory carving; Tier III.",
+  "t": "象牙細工。ティア III。"
+ },
  "ab44bcf4ec19": {
   "en": "<strong>Winga Meat</strong>: Meat cut by a butcher.",
   "t": "<strong>ウィンガの肉</strong>：肉屋が切り分けた肉。"
@@ -1603,6 +1903,10 @@
   "en": "Sanbi sailors keep a live <strong>Ambiru</strong> in a barrel on deck. When it starts thrashing and sticking its little beak up out of the water, they turn back to port. Two days later, the storm hits. Fishermen who laugh at that are fishermen nobody has seen in a while. It's cute, too. Three tails!",
   "t": "サンビの船乗りは、生きた<strong>アンビル</strong>を甲板の樽に入れておく。暴れだして小さなくちばしを水から突き出したら、港へ引き返す。二日後、嵐が来る。それを笑い飛ばす漁師は、しばらく誰も姿を見ていない漁師だ。おまけにかわいい。しっぽが三本！"
  },
+ "adbc4442728e": {
+  "en": "A fisherman is paid 2 to 6 Pearls for one (as a curiosity; most won't eat it).",
+  "t": "漁師には一匹 2 から 6 パール支払われる（珍品として。ほとんどの人は食べない）。"
+ },
  "adebdf04e687": {
   "en": "A fish famous for controlling elemental energy: absorbing, creating or releasing it.",
   "t": "元素のエネルギーを操ること、つまり吸収し、作り出し、放つことで有名な魚。"
@@ -1618,6 +1922,10 @@
  "aee505e6f5ae": {
   "en": "If you see a pair of rocks out in Newland Crossing where there weren't rocks yesterday, row away. That's the <strong>Gufajira</strong>'s jaws, open at the surface, breathing out a sweet-smelling steam that brings every fish for miles swimming right into its mouth. Whalers call it the island that eats. Everyone else calls it <em>nope</em>.",
   "t": "ニューランド・クロッシングで、昨日はなかった岩が二つ並んでいたら、漕いで逃げろ。それは<strong>グファジラ</strong>の顎で、水面で開いたまま甘い匂いの湯気を吐き、何マイルも先の魚をみんな口の中へ泳がせる。捕鯨船乗りは「食べる島」と呼ぶ。ほかのみんなは<em>無理</em>と呼ぶ。"
+ },
+ "af370b7edbb4": {
+  "en": "Carcasses sinking from above (a Gufajira feeds hundreds) and whatever drifts into its nets → Nutaranha.",
+  "t": "上から沈んでくる死骸（グファジラ一頭で何百もの生き物が食べられる）と、網に流れ込んでくるもの → ヌタランニャ。"
  },
  "b0511dd76414": {
   "en": "An adult Kumurso is 30 to 80 cm long.",
@@ -1662,6 +1970,10 @@
  "b5013d989d78": {
   "en": "<strong>Food:</strong> Organic matter, dead things, etc.",
   "t": "<strong>食べ物：</strong>有機物、死んだものなど。"
+ },
+ "b60fe204bf03": {
+  "en": "Badwater",
+  "t": "バッドウォーター"
  },
  "b6440b2c0bd2": {
   "en": "Small mammals that eat insects and grain. They prefer insects, so in small numbers they're great pest control; in large numbers, they become pests themselves. Hunters and Pearl adventurers are constantly hired to keep them in check.",
@@ -1726,6 +2038,10 @@
  "be5152504706": {
   "en": "Soreno is favored by scientists who avoid human experimentation or can't contract one to experiment on. It is not exactly a close match to the real thing, but it's good enough to iterate through experiments quickly and cheaply,  publish papers, and make a name for yourself! Some are on the other spectrum—with often pearl adventurers tasked to keep the Soreno population in cities, especially in grain silos, on the delicate balance between pest control and being a pest themselves. Plus, it's cheap meat for these pearl adventurers who are probably in so much debt that any single pearl they can avoid wasting now is amethysts off their loan due to their jacked-up interests. The caveat is that the meat smells and tastes like stale piss and that you will likely need to heal yourself if you slip up and don't cook it well done—or have difficulty catching them as they cloak themselves in both sight and heat signatures, and talk to one another in such a high pitch tone you will either need a Sayna or use nari gel to alter your ears to a Soreno. They also imitate other animals and can dash an arm's length as quickly as a blink of an eye in almost any direction a few times too.",
   "t": "ソレノは、人体実験を避けたい科学者や、実験に使う人間と契約できない科学者に好まれている。本物そっくりというわけではないが、実験を素早く安く繰り返し、論文を発表して名を上げるには十分だ！ 逆の立場の者もいる——パールの冒険者は、都市、特に穀物サイロのソレノの数を、害獣駆除と自分たちが害獣になることの微妙なバランスの中で保つよう任されることが多い。それに、パールの冒険者にとっては安い肉になる。彼らはたぶん借金まみれで、今無駄にせずに済んだパール1枚1枚が、法外な利息のおかげでローンのアメジスト何枚分にもなる。問題は、肉が古い小便のような匂いと味がすることと、うっかりよく焼かずに食べたら、たぶん自分を治療しなければならなくなることだ——あるいは捕まえるのに苦労することだ。姿も熱の痕跡も隠してしまうし、仲間同士でものすごく高い音で話すので、サイナを連れていくか、ナリジェルで耳をソレノのものに変えるしかない。他の動物のまねもするし、ほぼどの方向にも、腕の長さほどの距離を瞬きする間に何度か移動できる。"
+ },
+ "be763e9aba2a": {
+  "en": "Stats",
+  "t": "ステータス"
  },
  "be7b971aef88": {
   "en": "Yuyta meat",
@@ -1847,6 +2163,10 @@
   "en": "Zanfuku Fish Meal",
   "t": "ザンフクの魚粉"
  },
+ "c74fceb583ce": {
+  "en": "Inspired by: The Boto of Brazilian folklore, the river dolphin who comes ashore at parties as a handsome stranger.",
+  "t": "インスピレーション：ブラジルの民間伝承のボト。パーティーにハンサムな見知らぬ男として上がってくるカワイルカ。"
+ },
  "c8cdebaf733c": {
   "en": "<strong>Intelligence:</strong> Frog.",
   "t": "<strong>知能：</strong>カエル。"
@@ -1875,6 +2195,10 @@
   "en": "Tobilula Roe",
   "t": "トビルラの卵"
  },
+ "cae1fe8d87fd": {
+  "en": "Reproduction",
+  "t": "繁殖"
+ },
  "cb12447e99fc": {
   "en": "Seasons, by how often it bites next to a normal day: summer ×1.2 (low water), spring ×0.8 (floods).",
   "t": "季節ごとの食いつき（ふだんの日と比べて）：夏 ×1.2 (low water)、春 ×0.8 (floods)。"
@@ -1894,6 +2218,10 @@
  "cdc33f89de3c": {
   "en": "Ormorea Meat",
   "t": "オルモレアの肉"
+ },
+ "cdd36d3fbf12": {
+  "en": "<strong>Open sea</strong> (Newland Crossing, Aldemeri Reach, Eastreach and Stormwater)\n<ul>\n<li>Plankton → Tobilula and Ambiru → Magatum and Serrame.</li>\n<li>Gufajira eats whole schools; Bozumola eats jellyfish; Lyngame grazes and shelters fish.</li>\n</ul>\n",
+  "t": "<strong>外海</strong>（ニューランド・クロッシング、アルデメリ・リーチ、イーストリーチ、ストームウォーター）\n<ul>\n<li>プランクトン → トビルラとアンビル → マガトゥムとセラメ。</li>\n<li>グファジラは群れを丸ごと食べる。ボズモラはクラゲを食べる。リンガメは草をはみ、魚をかくまう。</li>\n</ul>\n"
  },
  "ceb3008882ba": {
   "en": "<strong>Ptaina Fish Roe</strong>: A treat for some.",
@@ -1947,6 +2275,10 @@
   "en": "<strong>Inspired by:</strong> Black Drum Fish.",
   "t": "<strong>モデル：</strong>ブラックドラム。"
  },
+ "d54541b61ec3": {
+  "en": "Rare; bad luck to eat.",
+  "t": "珍しい。食べると縁起が悪い。"
+ },
  "d5ac19f2411a": {
   "en": "<strong>Inspired by:</strong> Flamingo with Winga mix.",
   "t": "<strong>モデル：</strong>フラミンゴとウィンガの混ざったもの。"
@@ -1966,6 +2298,10 @@
  "d73ce8370633": {
   "en": "Egua became the foundation of trading across the four Kingdoms, and if you think more about it, the core reason why the prosperity treaty is prosperous. Sure, Gravity Repel is still used to decrease the weight of goods, but then you have to deal with volume too through World Decrease. The cost alone would make things prohibitively expensive to trade, but that's not all! The fact that not every good can handle having its density altered by factors of ten, if not hundreds, makes using Soul Energy for everything a pain in the ass. All of this brings back the point that with its interface that allows it to walk on water, endurance to carry a lot of weight, and friction control over muddy terrain, it truly is an essential asset in keeping the balls flowing by enriching trading and making wars unlikely. Some people, mostly Forway and Freeish folks, plus some adventurers here and there still like to indulge in Egua's meat for its meatier notes and low-fat content that makes tasty beef jerky. Just beware of its capabilities to eject its intestines from its bunghole when in self-defense—it's entertainingly bizarre to watch a Wozen, or anything for that matter, give up chasing an Egua when the shower of shit and guts starts to rain towards them.",
   "t": "エグアは四王国の交易の基盤になった。よく考えれば、プロスペリティ・トリーティが繁栄している根本的な理由でもある。確かに、品物の重さを減らすためにグラビティ・リペルは今も使われているが、そうするとワールド・ディクリースで体積にも対処しなければならない。そのコストだけで取引はとてつもなく高くつくが、それだけじゃない！ すべての品物が密度を10倍、いや何百倍も変えられることに耐えられるわけではないので、何でも魂のエネルギーで済ませるのは面倒くさいことこのうえない。こうしたことからも、水の上を歩けるインターフェース、重い荷物を運ぶ持久力、ぬかるんだ地面での摩擦の制御を備えたエグアは、交易を豊かにして戦争を起きにくくし、ボールを回し続けるうえで本当に欠かせない存在だと言える。一部の人々、主にフォーウェイとフリーイッシュの人たち、それにあちこちの冒険者は、肉の旨みが強く脂肪が少ないので、おいしいビーフジャーキーになるエグアの肉を今も好んで食べる。ただし、身を守るときに肛門から腸を噴き出す能力には気をつけろ——ウォゼンでも何でも、クソと内臓の雨が降り始めた途端にエグアを追いかけるのを諦めるのは、奇妙で笑える光景だ。"
+ },
+ "d76698c68962": {
+  "en": "Inspired by: The tardigrade, which survives radiation, boiling and freezing; DREDGE's aberrant fish (Deovandski has played it).",
+  "t": "インスピレーション：放射線にも沸騰にも凍結にも耐えるクマムシ。それと DREDGE の異形の魚（Deovandski はプレイしたことがある）。"
  },
  "d7ab86229282": {
   "en": "An adult Tainhamu is 30 to 70 cm long.",
@@ -2035,6 +2371,18 @@
   "en": "Seasons, by how often it bites next to a normal day: spring ×1.2, summer ×1.4, winter ×0.6.",
   "t": "季節ごとの食いつき（ふだんの日と比べて）：春 ×1.2、夏 ×1.4、冬 ×0.6。"
  },
+ "dd629c4eb595": {
+  "en": "A chunky lake fish with a tardigrade's (water bear's) toughness and wrinkled skin.",
+  "t": "クマムシ（緩歩動物）のしぶとさと、しわだらけの皮膚を持つ、ずんぐりした湖の魚。"
+ },
+ "de7f5f6c55c2": {
+  "en": "Thrashes before storms.",
+  "t": "嵐の前にのたうち回る。"
+ },
+ "dee85d893dbe": {
+  "en": "Cooking oil and grease; it keeps well.",
+  "t": "料理用の油と脂。日持ちする。"
+ },
  "df6851020f86": {
   "en": "Dugoshi Meat",
   "t": "ドゥゴシの肉"
@@ -2042,6 +2390,14 @@
  "df9fc21a1989": {
   "en": "Bozumola Meat",
   "t": "ボズモラの肉"
+ },
+ "e005c97b0fe4": {
+  "en": "Economic Value",
+  "t": "経済的価値"
+ },
+ "e09212c7d3ea": {
+  "en": "Skills",
+  "t": "スキル"
  },
  "e096ca9e3833": {
   "en": "<strong>Intelligence:</strong> Rats.",
@@ -2083,6 +2439,10 @@
   "en": "Selazara Fur",
   "t": "セラザラの毛皮"
  },
+ "e38c4dc54cbe": {
+  "en": "Thousands of eggs, laid in calm weather.",
+  "t": "穏やかな天気のときに、何千もの卵を産む。"
+ },
  "e4458abb5e21": {
   "en": "A fisherman is paid 10 to 40 Pearls for one.",
   "t": "漁師は1匹につき10～40パールを受け取る。"
@@ -2099,6 +2459,10 @@
   "en": "Dugoshi Hide",
   "t": "ドゥゴシの皮革"
  },
+ "e4b7c16d79b5": {
+  "en": "Tusks (like the Bagarisa's).",
+  "t": "牙（バガリサと同じ）。"
+ },
  "e54948829158": {
   "en": "<strong>Tastes like:</strong> Gamy and tough.",
   "t": "<strong>味：</strong>野性味が強くて硬い。"
@@ -2107,6 +2471,14 @@
   "en": "<strong>Interface:</strong> Its skin is tougher than normal fish skin, including being able to dissipate elemental energy—or rather, absorb it like a shield.",
   "t": "<strong>インターフェース：</strong>皮はふつうの魚の皮より丈夫で、元素のエネルギーを散らすこと、いや、盾のように吸収することもできる。"
  },
+ "e598724f53e5": {
+  "en": "Kumurso grazes its top end, and Topiela works its banks.",
+  "t": "クムルソが上の端で草をはみ、トピエラが岸をうろつく。"
+ },
+ "e60745c4a908": {
+  "en": "A legend is 150% to 200% of an adult as the norm. Some are the legend of legends, like the True Sanbi King.",
+  "t": "伝説は、ふつう成魚の 150% から 200%。中にはトゥルー・サンビ・キングのように、伝説の中の伝説もいる。"
+ },
  "e63dffd3984a": {
   "en": "The ponds around Sundeath dry up every year, and every year the <strong>Rakili</strong> comes back anyway. This tough little humped fish lives off the fat in its hump, and its eggs can wait in dry mud for years until the rain comes. Sundeath kids keep them in jars, and Saynas eat them like candy.",
   "t": "サンデスのまわりの池は毎年干上がるが、<strong>ラキリ</strong>はそれでも毎年戻ってくる。このたくましい小さなこぶのある魚はこぶの脂肪で生き延び、卵は雨が降るまで乾いた泥の中で何年も待てる。サンデスの子どもは瓶で飼い、サイナはお菓子みたいに食べる。"
@@ -2114,6 +2486,10 @@
  "e6431f6bf11c": {
   "en": "Yuyta: a white rodent with big front teeth, shown from the front, the back and as a head close-up.",
   "t": "ユイタ：大きな前歯を持つ白いネズミ。正面、背面、頭部のアップ。"
+ },
+ "e66dbbd7c4e0": {
+  "en": "A small, three-tailed, beaked fish that feels storms coming. It rises to the surface and thrashes a day or two before a storm. Sailors keep them alive on deck to read the weather.",
+  "t": "嵐が来るのを感じ取る、三本の尾とくちばしを持つ小さな魚。嵐の一、二日前に水面に上がってきてのたうち回る。船乗りは天気を読むために、生きたまま甲板で飼っている。"
  },
  "e76195943c36": {
   "en": "A Buhraies subjugation experiment: the Buhraies took a few chakis (chickens) and transformed them into fanchakis. As usual, both escaped containment, but the chakis went extinct, eaten up by the fauna and the Lishies. Fanchakis breed fast (like rats), so they survived and spread like wildfire, even with the Lishies hunting them by the thousands.",
@@ -2151,6 +2527,10 @@
   "en": "<strong>Tastes like:</strong> Bitter; only goes down in a heavily seasoned soup, though some people swear by its taste.",
   "t": "<strong>味：</strong>苦い。たっぷり味つけしたスープでしか喉を通らないが、その味を絶賛する人もいる。"
  },
+ "e98d3a3006e1": {
+  "en": "Ganyrami Bay and Midwater. Shallows: seagrass meadows.",
+  "t": "ガニラミ湾とミッドウォーター。浅瀬：海草の草原。"
+ },
  "e98e294b8c11": {
   "en": "<strong>Tastes like:</strong> Bitter, and smells like urine. The meat is given to wild animals or used as fertilizer, though some Pearl adventurers still eat it, because it's free meat.",
   "t": "<strong>味：</strong>苦く、小便の匂いがする。肉は野生動物に与えるか肥料に使われるが、ただの肉なので、それでも食べるパールの冒険者もいる。"
@@ -2183,6 +2563,14 @@
   "en": "An adult Botoruka is 150 to 250 cm long.",
   "t": "成魚のボトルカは体長150～250 cm。"
  },
+ "eb82eb8fd44d": {
+  "en": "Risky: the closer to Hifuna, the worse.",
+  "t": "危険：ヒフナに近いほど悪い。"
+ },
+ "ecd1c8581a73": {
+  "en": "Light and flaky, like sea bream.",
+  "t": "軽くてほろほろ、タイのよう。"
+ },
  "ecdf079af633": {
   "en": "The rocks under Forway's lighthouse are full of <strong>Ormorea</strong>: big, green, toothy eels that bite their own tails to roll with the current like a wheel. Kids dare each other to stick a hand in the cracks. Kids with fewer fingers dare each other less. Forway's fishermen catch them for their skin, and their bad attitude comes free.",
   "t": "フォーウェイの灯台の下の岩場は<strong>オルモレア</strong>だらけだ。大きくて緑で歯だらけのウナギで、自分のしっぽを噛んで車輪みたいに流れに乗って転がる。子どもたちは割れ目に手を突っ込めと度胸試しをする。指が減った子どもは、あまり度胸試しをしなくなる。フォーウェイの漁師は皮を目当てに捕まえ、ひねくれた性格はおまけでついてくる。"
@@ -2203,9 +2591,25 @@
   "en": "Magatum Meat",
   "t": "マガトゥムの肉"
  },
+ "eeb4137f7baf": {
+  "en": "A fish with a storm petrel's beak and three tails.",
+  "t": "ウミツバメのくちばしと三本の尾を持つ魚。"
+ },
+ "eebe662bd840": {
+  "en": "Habitat",
+  "t": "生息地"
+ },
+ "eee9ee187c75": {
+  "en": "Clever, about a Bagarisa's level. Curious about people.",
+  "t": "賢く、バガリサくらいの知能。人に興味津々。"
+ },
  "ef97b49d1a9a": {
   "en": "<strong>Inspired by:</strong> Butterfly.",
   "t": "<strong>モデル：</strong>蝶。"
+ },
+ "efb494ff2203": {
+  "en": "Dugong (an aquatic mammal), with a wild boar's tusks and snout.",
+  "t": "ジュゴン（水生の哺乳類）に、イノシシの牙と鼻をつけたもの。"
  },
  "efeba4d06d1f": {
   "en": "The <strong>Dugoshi</strong> is basically the sea's Bagarisa: a chubby, tusked sea-pig that roots up seagrass beds in Ganyrami Bay. It's gentle, it's slow, and it tastes amazing, which is a terrible combination if you're a Dugoshi. Ganyrami's fishermen guard their seagrass meadows like farmers guard their pigs. Ganyrami's thieves steal them like it, too.",
@@ -2247,6 +2651,10 @@
   "en": "Lyngame",
   "t": "リンガメ"
  },
+ "f4a2da9d7eae": {
+  "en": "Botoruka Frills",
+  "t": "ボトルカのひだ"
+ },
  "f51acb6d62e5": {
   "en": "Medgarupa Skin",
   "t": "メドガルパの皮"
@@ -2266,6 +2674,10 @@
  "f6d3622fd37d": {
   "en": "Dock Sanbi",
   "t": "桟橋サンビ"
+ },
+ "f6d9e8169f77": {
+  "en": "The name comes from Japanese kumamushi (water bear: tardigrade) and Portuguese urso (bear).",
+  "t": "名前は日本語の「クマムシ」（緩歩動物）とポルトガル語の urso（クマ）から。"
  },
  "f6fab71bb866": {
   "en": "Of course the fish of Ganyrami Bay is a thief. The <strong>Kasabodi</strong> is a little black-and-white wrasse that steals anything shiny it can carry: rings, buttons, Pearls, lures. It hoards them in its rock nest. Ganyrami fishermen follow them home. Sometimes they find junk. Sometimes they find what someone else stole first.",
@@ -2287,9 +2699,17 @@
   "en": "The <strong>Luchuka</strong> lies still in the reeds like a log with teeth, then it isn't a log anymore. Freeish grandmothers swear that if you catch one and let it go, it grants you a wish. Freeish fishermen swear that's how grandmothers lose fingers. It doesn't grant wishes. It does bite. Hard.",
   "t": "<strong>ルチュカ</strong>は葦の中で、歯の生えた丸太みたいにじっとしている。そして次の瞬間、丸太じゃなくなる。フリーイッシュのおばあちゃんたちは、捕まえて逃がしてやれば願いをかなえてくれると言い張る。フリーイッシュの漁師たちは、おばあちゃんが指をなくすのはそのせいだと言い張る。願いはかなえない。噛みはする。強く。"
  },
+ "fa6170f4dd6d": {
+  "en": "Alimentation",
+  "t": "食性"
+ },
  "faacfbb4d60d": {
   "en": "<strong>Reproduction:</strong> Females give birth to 2 or 3 babies every 3 months.",
   "t": "<strong>繁殖：</strong>メスは 3 か月ごとに 2〜3 頭の子を産む。"
+ },
+ "fafa015fc122": {
+  "en": "Simple fish.",
+  "t": "単純な魚。"
  },
  "fb53a27c3daf": {
   "en": "<strong>Reproduction:</strong> 3 or 4 Winga couples get together for a swing party, then build a shared nest to care for the eggs, which hatch in less than a month. About 20 Winga eggs are laid every year.",
