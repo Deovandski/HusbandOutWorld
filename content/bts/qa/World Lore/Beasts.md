@@ -87,3 +87,7 @@ Hash {X} gets one line: a Hash fish is about twice the size of the plain fish (t
 ## Sinoi the Fisherman Q&A (2026-12-06, Q7 follow-up)
 
 Hash {X}: the Hash fish line also says they bite the same all year (the approved list, with the author's "With the numbers" answer on seasons).
+
+## Sinoi the Fisherman Q&A (2026-12-13, Q16)
+
+Hash {X} gets two lines: the Hash flora fishermen pull up by the water (the Hash Rakuja vine, the Hash Cocona, the Hash Steen stick and the Hash Lakata cap), which only scientists buy, as curios; and the pieces of drowned Hash creatures (a Hash Wooly tuft, a Hash Winga feather, a Hash Egua hoof), which count as proof for an embassy's bounty. Source: the author's answers on Sinoi the Fisherman's issue #691, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (Q16). Also added to the raw notes.

@@ -982,6 +982,23 @@ Asked whether the Winga's speed goes into this Q&A as his ruling: "Yes" (2026-12
 
 ---
 
+## Q16. Hash flora and Hash creatures that end up in the water
+
+The World Lore says any flora can get the Hash mutation and that Hash flora is unfit to eat (Q6), and that hunters bring back one piece of a Hash creature as proof for an embassy's bounty. Sinoi the Fisherman proposed what a fisherman pulls up on his line besides fish (the game's issue #691): four Hash plants that grow by the water (a Hash Rakuja vine, a Hash Cocona, a Hash Steen stick, a Hash Lakata cap), three pieces of drowned Hash creatures (a Hash Wooly tuft, a Hash Winga feather, a Hash Egua hoof), and a Kumurso's glow. Are these right, does an embassy pay a bounty on the pieces, and do they take room like any other find?
+
+**Deovandski's answers** (2026-12-13, word for word, his comment on the game's issue #691)
+> 1) It's a good start. It tracks to the lore
+> 2) If there is a bounty, then sure.
+> 3) Yes.
+
+**Answer**
+- The four Hash plants and the three Hash pieces are kept, with the Kumurso's glow (Fauna › Kumurso already says scientists buy it).
+- Hash flora by the water is unfit to eat like all Hash flora, so only scientists buy it, as curios.
+- A piece of a drowned Hash creature counts as proof for an embassy's bounty on Hash creatures, like any other piece.
+- Applied: `Beasts.md` › Hash {X}, one new line under Isekai History and one under Extermination.
+
+---
+
 ## D1 to D9. Discrepancies between the game and the World Lore
 
 | # | The game | The World Lore | Question |
