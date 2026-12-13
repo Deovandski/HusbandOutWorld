@@ -35,6 +35,10 @@
   "en": "<strong>Interface:</strong> Hair on the head and chin.",
   "t": "<strong>الواجهة:</strong> الشعر على الرأس والذقن."
  },
+ "02fea9223b84": {
+  "en": "Dark and oily, like a fishy Wooly.",
+  "t": "داكن ودهني، مثل وولي بطعم السمك."
+ },
  "03600c526b7b": {
   "en": "Inspired by: The rusalka of Slavic folklore and the Iara of Brazilian folklore: both lure people into the water with song. The Witcher 3's sirens draw on the same idea.",
   "t": "مُستلهم من: الروسالكا في الفولكلور السلافي والإيارا في الفولكلور البرازيلي: كلتاهما تستدرج الناس إلى الماء بالغناء. وحوريات البحر في The Witcher 3 تستقي من الفكرة نفسها."
@@ -54,6 +58,10 @@
  "03c7c9747373": {
   "en": "Tobilula Meat",
   "t": "لحم توبيلولا"
+ },
+ "03de52e5977a": {
+  "en": "Catfish. The name comes from Portuguese bagre and Japanese namazu.",
+  "t": "سلّور. الاسم من البرتغالية bagre واليابانية namazu."
  },
  "0469898a5d6d": {
   "en": "<strong>Ptaina Oil</strong>: Used in beer, in food, for greasing things, etc.",
@@ -75,9 +83,17 @@
   "en": "<strong>Legunia Egg</strong>: More of an upscale culinary ingredient than everyday food, because of its stronger taste and smell.",
   "t": "<strong>بيضة الليغونيا</strong>: مكوّن طهي فاخر أكثر منه طعامًا يوميًا، بسبب طعمها ورائحتها الأقوى."
  },
+ "050b8b57da97": {
+  "en": "Ivory; Tier III.",
+  "t": "عاج؛ المستوى III."
+ },
  "0513a0b1efb0": {
   "en": "Kasabodi Meat",
   "t": "لحم كاسابودي"
+ },
+ "052277f8b815": {
+  "en": "Hundreds of eggs in a burrow in the mud.",
+  "t": "مئات البيوض في جحر في الطين."
  },
  "053d9599488e": {
   "en": "<strong>Skills:</strong> Its carapace can flip between Walking Heart modes at will, activating the Walking Heart by inflating it with blood, though it can't seem to keep that up for long.",
@@ -98,6 +114,10 @@
  "06051c61df2d": {
   "en": "<strong>Skills:</strong> Gravity Down; Oil Up.",
   "t": "<strong>المهارات:</strong> خفض الجاذبية؛ إفراز الزيت."
+ },
+ "062ae09539f5": {
+  "en": "Salted Seijau",
+  "t": "سيياو مملّح"
  },
  "0658a4d6291b": {
   "en": "<strong>Interface:</strong> Spikes on back; See Races &gt; Cruro.",
@@ -122,6 +142,10 @@
  "07435648d9f3": {
   "en": "Cinikas, meanwhile, are not exactly as extraordinary unless there's a swarm of them and you're a sweaty Wozefaries or Sorefaries; then you're big trouble as they will swarm you, paralyze you, and lick your sweet sweat. The soul energy interface of a single Cinika is not that powerful, but when there's a swarm of them, they might overwhelm even a Hifuna beast. They also behave distinctly differently in reaction to pressure and humidity changes—actually, that is extraordinary! If you see them make a tight-closed swarm and flutter around like they are seeking shelter, then for sure, there's a nasty storm brewing on the horizon.",
   "t": "أما السينيكا فليست استثنائية تمامًا، إلا إن كانت سربًا وكنت ووزيفاريس أو سوريفاريس متعرقًا؛ عندها تكون في ورطة كبيرة لأنها ستحتشد حولك وتشلّك وتلعق عرقك الحلو. واجهة طاقة الروح لسينيكا واحدة ليست قوية جدًا، لكن حين تكون سربًا قد تطغى حتى على وحش من هيفونا. كما تتصرف بشكل مختلف تمامًا استجابةً لتغيرات الضغط والرطوبة، وهذا في الحقيقة أمر استثنائي! إن رأيتها تشكّل سربًا متراصًا وترفرف كأنها تبحث عن مأوى، فمن المؤكد أن عاصفة شديدة تختمر في الأفق."
+ },
+ "0743d3a24935": {
+  "en": "Sawfish, with a swallow's long wing-like fins and forked tail.",
+  "t": "سمكة منشار، بزعانف طويلة كأجنحة السنونو وذيل مشقوق."
  },
  "0753b4a20179": {
   "en": "~35 km",
@@ -267,6 +291,14 @@
   "en": "The name comes from Japanese nuta(unagi) (hagfish) and Portuguese aranha (spider).",
   "t": "الاسم من اليابانية nuta(unagi) (الجريث المخاطي) والبرتغالية aranha (عنكبوت)."
  },
+ "0f18aae81f51": {
+  "en": "Blood Lakes and Sweetlake. Open water, near the bottom by day, rising at night.",
+  "t": "بحيرات بلاد وسويت ليك. المياه المفتوحة، قرب القاع نهارًا، ويصعد ليلًا."
+ },
+ "0fe6cf66cd15": {
+  "en": "Nod: Jishin-namazu, the Japanese catfish blamed for earthquakes.",
+  "t": "تحية إلى: جيشين-نامازو، السلّور الياباني الذي يُنسب إليه وقوع الزلازل."
+ },
  "10235a6e66af": {
   "en": "People say it has lured drunks off the docks. Nobody has proven it ate one.",
   "t": "يقول الناس إنه استدرج سكارى عن الأرصفة. لم يثبت أحد أنه أكل واحدًا."
@@ -335,6 +367,10 @@
   "en": "The travel food of every Sanbi sailor.",
   "t": "زاد سفر كل بحار من سانبي."
  },
+ "1441aa675707": {
+  "en": "Midwater and Eastreach. Open water.",
+  "t": "ميد ووتر وإيست ريتش. المياه المفتوحة."
+ },
  "151d88477aac": {
   "en": "<strong>Tastes like:</strong> Chicken meat near the bone, fattier and stronger.",
   "t": "<strong>الطعم:</strong> لحم دجاج قرب العظم، أدسم وأقوى."
@@ -346,6 +382,10 @@
  "156f9472499f": {
   "en": "The slime glands along its sides.",
   "t": "غدد اللزوجة على جانبيه."
+ },
+ "1595830299de": {
+  "en": "Selazara Blubber and Oil",
+  "t": "شحم سيلازارا وزيتها"
  },
  "15b9a9374c5a": {
   "en": "At dusk, the shallows of Freeish Bay light up with little yellow sparks: that's the <strong>Hotasol</strong> looking for a date. Kids catch them by the bucket, couples watch them from the banks, and every predator in the river follows the glow straight to dinner. Romance is dangerous, kids.",
@@ -379,6 +419,10 @@
   "en": "The stinging barb on the tail.",
   "t": "الشوكة اللاسعة في الذيل."
  },
+ "170b52ee521b": {
+  "en": "Muddy catfish, with a frog-leg texture.",
+  "t": "سلّور بطعم الطين، بقوام أرجل الضفادع."
+ },
  "17d4b0096fcf": {
   "en": "Lansha",
   "t": "لانشا"
@@ -387,6 +431,10 @@
   "en": "Food Chains",
   "t": "السلاسل الغذائية"
  },
+ "18072af2dbab": {
+  "en": "Carp. The name comes from German Karpfen and Japanese koi.",
+  "t": "شبّوط. الاسم من الألمانية Karpfen واليابانية koi."
+ },
  "180d2f094292": {
   "en": "These worms ate soil infused with Walking Heart, and over time the constant feeding and forced use altered their souls.",
   "t": "أكلت هذه الديدان تربة مشبعة بالووكينغ هارت، ومع الوقت غيّر الأكل المستمر والاستخدام القسري أرواحها."
@@ -394,6 +442,10 @@
  "181b89d5dd1d": {
   "en": "Bagnazu Meat",
   "t": "لحم باغنازو"
+ },
+ "183b74cf6b6e": {
+  "en": "The trout of the high lakes. It leaps from the water on wide, wing-like fins and glides to catch insects and small birds in the air.",
+  "t": "سلمون مرقّط البحيرات العالية. يقفز من الماء بزعانف عريضة كالأجنحة وينزلق ليصطاد الحشرات والطيور الصغيرة في الهواء."
  },
  "18cdee0fdb32": {
   "en": "Ptaina",
@@ -430,6 +482,10 @@
  "1aa84a886f00": {
   "en": "Trutawa Fish Meal",
   "t": "مسحوق سمك تروتاوا"
+ },
+ "1afec402f4df": {
+  "en": "Leaps several times its length out of the water.",
+  "t": "يقفز من الماء أضعاف طوله."
  },
  "1b00bcc07773": {
   "en": "Winga is famous for being a social companion with a remarkable memory of landscapes and people's faces; they are the backbone of the interkingdom Winga mail courier services. Some, on the other hand, find its sweet meat a delicacy! Even the wild ones taste just as great too! Watch out for their interface if you decide to hunt them yourself—they will shriek so loud to make your ears bleed to strengthen their beak and claws to cut through anything to break free. Oh! Almost forgot! You will be in deep shit if you hunt down a Winga working for Forway.",
@@ -474,6 +530,14 @@
  "1ee37fbe724d": {
   "en": "<strong>Habitat:</strong> Nowadays they only live in the Gandew Kingdom, and in the wild in the high mountains that border the desert (Old Fuhrair), at about 4 to 6 km. They would suffocate in their own fur at altitudes &lt; 4km, or the humidity would spoil their fur. They were meant for high altitudes.",
   "t": "<strong>الموطن:</strong> لا تعيش اليوم إلا في مملكة غانديو، وفي البرية في الجبال العالية المتاخمة للصحراء (أولد فورير)، على ارتفاع نحو 4 إلى 6 كم. كانت ستختنق في فرائها على ارتفاعات &lt; 4 كم، أو كانت الرطوبة ستفسد فراءها. خُلقت للارتفاعات العالية."
+ },
+ "1eec57ddcbdb": {
+  "en": "A fisherman is paid 30 to 120 Pearls for one (the fur is worth most of it).",
+  "t": "يُدفع للصياد من 30 إلى 120 بيرل للواحدة (الفراء يساوي معظم ذلك)."
+ },
+ "1f2870382cc1": {
+  "en": "Ten to twenty pups a year, born live.",
+  "t": "عشرة إلى عشرين صغيرًا في السنة، تولد حيّة."
  },
  "1f8108977f44": {
   "en": "Big flying birds that eat Gyut berries, and their meat tastes sweet. They settle high in the trees to rest and breed, and may attack humans who come too close, depending on past encounters. They're famous for flying fast and high, which makes them hard to hunt. Tamed, they make loyal companions, and since they recognize people's faces and places, they make a great courier service. A Winga flies a road in half the days a traveller walks it, about two road circles a day, and a letter takes at least a day. Pink Wingas, which some call Tolerideme Wingas, are incredibly hard to find, since they camouflage themselves really well.",
@@ -523,9 +587,17 @@
   "en": "Gufajira Baleen",
   "t": "صفائح غوفاجيرا البالينية"
  },
+ "2259a55cf90e": {
+  "en": "Cruro Swamps and the banks of Lukewarm Lake. Shore.",
+  "t": "مستنقعات كرورو وضفاف بحيرة لوكوورم. الساحل."
+ },
  "22ae8bca0cdd": {
   "en": "<strong>Interface:</strong> Eyes/Ears.",
   "t": "<strong>الواجهة:</strong> العينان/الأذنان."
+ },
+ "22f8789d1f20": {
+  "en": "Millions of eggs, spawned in winter.",
+  "t": "ملايين البيوض، تُوضع في الشتاء."
  },
  "23207f73ac71": {
   "en": "Tainhamu Roe",
@@ -534,6 +606,10 @@
  "23318faf8ee4": {
   "en": "Seasons, by how often it bites next to a normal day: fall ×1.3 (storm season), summer ×1.0.",
   "t": "المواسم، بحسب كثرة العضّ مقارنةً بيوم عادي: الخريف ×1.3 (storm season)، الصيف ×1.0."
+ },
+ "2386ca02c2b3": {
+  "en": "Thousands of eggs per year, in gravel beds.",
+  "t": "آلاف البيوض في السنة، في مهاد الحصى."
  },
  "239d426ec6d7": {
   "en": "Seasons, by how often it bites next to a normal day: spring ×1.2, summer ×1.2, winter ×0.7.",
@@ -591,6 +667,10 @@
   "en": "<strong>Sanbi Fish Roe</strong>: A treat for some.",
   "t": "<strong>بطارخ السانبي</strong>: متعة لبعضهم."
  },
+ "26cafcb9af57": {
+  "en": "One pup a year.",
+  "t": "صغير واحد في السنة."
+ },
  "273cbb67b872": {
   "en": "A lake predator that sings. At dusk it hums through its swim bladder with a sound like a woman singing, and birds and Wingas come down to the water. Then it eats them.",
   "t": "مفترس بحيرات يغني. عند الغسق يدندن عبر مثانة السباحة بصوت كغناء امرأة، فتنزل الطيور والوينغا إلى الماء. ثم يأكلها."
@@ -635,6 +715,14 @@
   "en": "Gufajira Ambergris",
   "t": "عنبر غوفاجيرا"
  },
+ "2936aeb3800a": {
+  "en": "An adult Serrame is 100 to 300 cm long (with its saw). Caught by day.",
+  "t": "يبلغ طول سيرامي البالغ من 100 إلى 300 سم (مع منشاره). يُصطاد نهارًا."
+ },
+ "2a492ec34e7d": {
+  "en": "Shark-fin soup's rival.",
+  "t": "منافس حساء زعانف القرش."
+ },
  "2a7af64964aa": {
   "en": "Tobilula Bait",
   "t": "طُعم توبيلولا"
@@ -671,6 +759,10 @@
   "en": "The <strong>Bagnazu</strong> lives on the bottom, eats off the bottom, and has the personality of the bottom. Fishermen in Sanbi's swamps swear the mud shakes before a big one bites. The old Cruros say the really big ones cause the swamp to shake. They might be onto something.",
   "t": "تعيش <strong>الباغنازو</strong> في القاع، وتأكل من القاع، ولها شخصية القاع. يقسم صيادو مستنقعات سانبي أن الطين يرتجّ قبل أن تعضّ واحدة كبيرة. ويقول الكرورو العجائز إن الكبيرة حقًّا تجعل المستنقع يرتجّ. ربما هم على حق."
  },
+ "2cf34e077134": {
+  "en": "Rivers and lakes. Sanbi's swamps.",
+  "t": "الأنهار والبحيرات. مستنقعات سانبي."
+ },
  "2cfe92e3936d": {
   "en": "A trap-feeding whale (an aquatic mammal), with an anglerfish's lure (here a scent).",
   "t": "حوت يتغذى بالفخ (حيوان ثديي مائي)، بطُعم سمكة أبو الشص (وهنا رائحة)."
@@ -686,6 +778,10 @@
  "2e209a1ec5e9": {
   "en": "Sweetlake and Freeish Bay. Open water, near the surface at dusk.",
   "t": "سويت ليك وخليج فريئيش. المياه المفتوحة، قرب السطح عند الغسق."
+ },
+ "2e46b66cd0b5": {
+  "en": "Walleye: sweet, flaky and white.",
+  "t": "وولاي: حلو، يتفتّت رقائق، أبيض."
  },
  "2e64c6eed313": {
   "en": "Every Deltacross party has a story about a charming stranger who danced with everyone, left before dawn, and was never seen again. The locals blame the <strong>Botoruka</strong>. It's a pink, frilly river dolphin that makes you see what you want to see. Is it really turning into a man? Probably not. Is it making you <em>think</em> that? Damn right.",
@@ -775,6 +871,10 @@
   "en": "Whiteland Sea and Stormwater. Open water; at the surface at night.",
   "t": "بحر وايت لاند وستورم ووتر. المياه المفتوحة؛ على السطح ليلًا."
  },
+ "329872e23952": {
+  "en": "The docks of Sanbi, Tastyleaf and Triangle.",
+  "t": "أرصفة سانبي وتيستي ليف وترايانغل."
+ },
  "32a256c5b234": {
   "en": "Nutaranha",
   "t": "نوتارانيا"
@@ -815,6 +915,10 @@
   "en": "Tarukapa Shell",
   "t": "صدفة تاروكابا"
  },
+ "350d4d690a03": {
+  "en": "Predatory fish. Competitive (it races things).",
+  "t": "سمكة مفترسة. تحبّ المنافسة (تسابق كل شيء)."
+ },
  "35530b2001f3": {
   "en": "Eel: rich and fatty.",
   "t": "ثعبان بحر: غني ودهني."
@@ -847,6 +951,10 @@
   "en": "None yet.",
   "t": "لا شيء بعد."
  },
+ "36bfaf4a7095": {
+  "en": "Insects, small Wingas, and fry. Food for Zanfuku and Nykuma.",
+  "t": "الحشرات، والوينغا الصغيرة، واليرقات. غذاء لـزانفوكو ونيكوما."
+ },
  "37159f18c553": {
   "en": "Monikas are loner butterflies tightly associated with death and decay. Their interface is considered the best at identifying corpses, especially if the corpse is tied to a soul pool with a lot of soul energy. They also have the ability to turn desired volatile compounds of scents into a visual representation that aids in understanding its concentration and source—known as Monika sight, a nari gel concoction customized with the desired volatile compound, turned even exceptional if paired with Wozen Smell for both finding things like dead adventurers, detect poisonous things like traps, or even track down live animals or humans by using the droppings or sweat. Adventurers on the brink of death often implore to be found by these peaceful-looking butterflies—at least some do until they remember the cost of revival.",
   "t": "المونيكا فراشات منعزلة ترتبط ارتباطًا وثيقًا بالموت والتحلل. تُعد واجهتها الأفضل في التعرف على الجثث، خاصة إن كانت الجثة مرتبطة ببركة روح فيها كثير من طاقة الروح. كما تملك القدرة على تحويل المركبات العطرية المتطايرة المطلوبة إلى تمثيل مرئي يساعد على فهم تركيزها ومصدرها، ويُعرف ذلك بـ «مونيكا سايت»، وهو مزيج من هلام ناري مخصص بالمركب المتطاير المطلوب، ويصبح استثنائيًا إن اقترن بـ «ووزن سميل» للعثور على أشياء مثل المغامرين الموتى، وكشف الأشياء السامة كالفخاخ، بل وتعقّب الحيوانات أو البشر الأحياء باستخدام الفضلات أو العرق. كثيرًا ما يتوسل المغامرون على شفا الموت أن تعثر عليهم هذه الفراشات الوديعة المظهر، أو بعضهم على الأقل، إلى أن يتذكروا تكلفة الإحياء."
@@ -878,6 +986,14 @@
  "3866f1ec044e": {
   "en": "~30 km/h",
   "t": "~30 كم/س"
+ },
+ "387c86af2832": {
+  "en": "The long barbels (whiskers).",
+  "t": "المجسّات الطويلة (الشوارب)."
+ },
+ "38da3d30e72e": {
+  "en": "Seijau Liver Oil",
+  "t": "زيت كبد سيياو"
  },
  "391145eeec3d": {
   "en": "<strong>Cold mountain lakes</strong> (the Tolerideme Sea, Blood Lakes, Sweetlake and Fost Run)\n<ul>\n<li>Insects and small Wingas → Trutawa → Zanfuku and Nykuma.</li>\n<li>Rusiara sings down Wingas and waterbirds.</li>\n</ul>\n",
@@ -1015,6 +1131,10 @@
   "en": "An adult Dock Sanbi is 25 to 45 cm long.",
   "t": "يبلغ طول سانبي الرصيف البالغ من 25 إلى 45 سم."
  },
+ "446bcd781c8a": {
+  "en": "The name comes from Portuguese truta (trout) and Japanese washi (eagle).",
+  "t": "الاسم من البرتغالية truta (سلمون مرقّط) واليابانية washi (نسر)."
+ },
  "44cf1f58bfbd": {
   "en": "Magatum Roe",
   "t": "بطارخ ماغاتوم"
@@ -1038,6 +1158,10 @@
  "457144cb30ca": {
   "en": "Fish: Karkoi, Hotasol, Bagnazu.",
   "t": "السمك: كاركوي، هوتاسول، باغنازو."
+ },
+ "45887eb0859d": {
+  "en": "Mudskipper and lungfish, with a frog's wide mouth and fin-legs it walks on.",
+  "t": "نطّاط الطين والسمك الرئوي، بفم ضفدع واسع وأرجل زعنفية تمشي عليها."
  },
  "4601561fb556": {
   "en": "A few thousand eggs, once a year, in a nest guarded by both parents.",
@@ -1075,9 +1199,17 @@
   "en": "<strong>Inspired by:</strong> Gopher/Gerbil; Hops around like a gerbil.",
   "t": "<strong>مستوحى من:</strong> الغوفر/الجربوع؛ يقفز كالجربوع."
  },
+ "48a88ab3810e": {
+  "en": "Dried and ground for night-sight nari gels.",
+  "t": "تُجفّف وتُطحن لصنع هلامات ناري لرؤية الليل."
+ },
  "48d70d293c4a": {
   "en": "An adult Gufajira is 12 to 25 m long. Seen by day; it can't be caught with a rod: whalers hunt it, rarely.",
   "t": "طول غوفاجيرا البالغة من 12 إلى 25 م. تُرى نهارًا؛ لا يمكن صيدها بالصنارة: يصطادها صائدو الحيتان، ونادرًا."
+ },
+ "49dce727dbdd": {
+  "en": "Cod: white, flaky and mild. Salted, the best stew fish there is.",
+  "t": "قدّ: أبيض، يتفتّت رقائق، خفيف الطعم. مملّحًا، هو أفضل سمك للطواجن على الإطلاق."
  },
  "49f7f83c107f": {
   "en": "Song: a hum that draws birds, beasts and people to the water, in a mild trance.",
@@ -1119,6 +1251,10 @@
   "en": "Sayna",
   "t": "ساينا"
  },
+ "4a71e0e619b1": {
+  "en": "Gravity Repel: glides on its wing-fins above the water, as long as its soul energy lasts.",
+  "t": "دفع الجاذبية: تنزلق بزعانفها الجناحية فوق الماء ما دامت طاقة روحها باقية."
+ },
  "4b2ba23dfadb": {
   "en": "Schooling baitfish. One Sabala is dumb; a school is a little less dumb.",
   "t": "سمكة طُعم تعيش في أسراب. سابالا واحدة غبية؛ والسرب أقل غباءً بقليل."
@@ -1158,6 +1294,10 @@
  "4d0a0eed90cb": {
   "en": "<strong>Tamed Adult Soreno</strong>: They take a while to train properly, but they can relay conversations over long distances without other humans hearing, because of their high pitch. A secret trick of the Hidden Sorenos gang.",
   "t": "<strong>السورينو البالغ المروّض</strong>: يستغرق وقتًا ليُدرّب كما ينبغي، لكنه يستطيع نقل الأحاديث عبر مسافات طويلة دون أن يسمعها بشر آخرون، بسبب حدة صوته. حيلة سرية لعصابة هيدن سورينوس."
+ },
+ "4d578e288171": {
+  "en": "Small enough to slip through the Dockyard's nets, and cheeky enough to steal the bait from them. It has the same big lips and eyes as the Sanbi.",
+  "t": "صغيرة بما يكفي لتنسلّ من شباك حوض السفن، ووقحة بما يكفي لتسرق الطُّعم منها. لها شفتان كبيرتان وعينان كبيرتان تمامًا مثل سانبي."
  },
  "4d7055021ed1": {
   "en": "<strong>Inspired by:</strong> Cow &amp; Sheep.",
@@ -1215,6 +1355,10 @@
   "en": "Yuyta",
   "t": "يويتا"
  },
+ "52e5b514e319": {
+  "en": "Clever and playful, about a Bagarisa's level.",
+  "t": "ذكية ولعوب، في مستوى باغاريسا تقريبًا."
+ },
  "536ad969c584": {
   "en": "A little black-and-white reef fish that steals shiny things and hoards them in its nest in the rocks. Fishermen follow it to its nest.",
   "t": "سمكة شعاب صغيرة بالأبيض والأسود تسرق الأشياء اللامعة وتكدّسها في عشها بين الصخور. يتبعها الصيادون إلى عشها."
@@ -1222,6 +1366,10 @@
  "537cb6b2bdbc": {
   "en": "Breathes air: must surface every 10 to 20 minutes.",
   "t": "يتنفس الهواء: عليه أن يصعد إلى السطح كل 10 إلى 20 دقيقة."
+ },
+ "5458a4abdd1f": {
+  "en": "The name comes from Latin serra (saw; the medieval saw-winged sea beast) and Japanese tsubame (swallow).",
+  "t": "الاسم من اللاتينية serra (منشار؛ وحش البحر ذو الأجنحة المنشارية في العصور الوسطى) واليابانية tsubame (سنونو)."
  },
  "549f59556ea9": {
   "en": "Ptaina’s gelatinous thingy in its head has rays of purplish light coming out within that will never send you good vibes. In the opposite, actually. It can send ultrasonic vibrations that can tear your insides—if you’re in the water, of course. It’s not as powerful on land except you’re dumb enough to touch it. Plus, they can mess with your compass and your sense of orientation, and give you a nasty headache, too! The raw meat has a more pungent taste and rougher texture, kinda like shark meat, so people usually season and stew the fuck out of it. Or you’re too poor to buy good stuff and have to eat Ptaina to survive. Or you’re so goddam rich that you think it’s a delicacy.",
@@ -1283,6 +1431,10 @@
   "en": "Load and strain",
   "t": "الحمل والإجهاد"
  },
+ "587eec455559": {
+  "en": "Dried salt cod: the winter staple of sailors; travels well, Tier II.",
+  "t": "قدّ مملّح مجفّف: قوت البحّارة في الشتاء؛ يتحمّل السفر، المستوى II."
+ },
  "588de5d4b3ab": {
   "en": "Wooly",
   "t": "وولي"
@@ -1303,6 +1455,10 @@
   "en": "A treat to some.",
   "t": "متعة لبعضهم."
  },
+ "599923481af6": {
+  "en": "Tolerideme Sea and Fost Run. Shallows and open water; leaps at the surface.",
+  "t": "بحر توليريديمي وفوست ران. المياه الضحلة والمفتوحة؛ يقفز عند السطح."
+ },
  "59e4166dc684": {
   "en": "Freeish Bay, Forkwaters, Lukewarm Lake. Shore and shallows.",
   "t": "خليج فريئيش وفورك ووترز وبحيرة لوكوورم. الشاطئ والمياه الضحلة."
@@ -1311,6 +1467,10 @@
   "en": "Caught by day.",
   "t": "يُصطاد نهارًا."
  },
+ "5a26c55342ae": {
+  "en": "An offshoot of the Sanbi fish that grew smaller and lost most of its Sanbi quality: a meh fish, now basically food for the poor, because it kind of tastes like shit, partly because it literally eats a lot of human shit.",
+  "t": "فرع من سمك سانبي صغر حجمه وفقد معظم جودة سانبي: سمكة عادية لا أكثر، صارت الآن في الأساس طعام الفقراء، لأن طعمها نوعًا ما مثل الخراء، ويعود ذلك جزئيًا إلى أنها تأكل حرفيًا الكثير من خراء البشر."
+ },
  "5a394a4e9858": {
   "en": "Sabala, Tainhamu, crabs and octopus.",
   "t": "سابالا وتاينيامو والسرطانات والأخطبوط."
@@ -1318,6 +1478,10 @@
  "5a7c65baed2c": {
   "en": "Mackerel: oily and strong. Better grilled than boiled.",
   "t": "ماكريل: دهني وقوي الطعم. مشويًا أفضل منه مسلوقًا."
+ },
+ "5a84571c52b3": {
+  "en": "Trout: delicate, pink and clean.",
+  "t": "سلمون مرقّط: رقيق، وردي، ونظيف الطعم."
  },
  "5a885eabee3b": {
   "en": "Whale: dark, beefy and a little like liver.",
@@ -1343,6 +1507,10 @@
   "en": "A fisherman is paid 50 to 250 Pearls for one.",
   "t": "يتقاضى الصياد من 50 إلى 250 بيرل عن الواحدة."
  },
+ "5c3ea1af2814": {
+  "en": "Gravity Repel (light): a short glide above the water.",
+  "t": "دفع الجاذبية (خفيف): انزلاق قصير فوق الماء."
+ },
  "5c5e75bed6b1": {
   "en": "Piratu Bands",
   "t": "أحزمة بيراتو"
@@ -1362,6 +1530,10 @@
  "5d030efdbb7a": {
   "en": "Magatum",
   "t": "ماغاتوم"
+ },
+ "5d03e0c3c70d": {
+  "en": "Most of the catch ends up here.",
+  "t": "معظم الصيد ينتهي هنا."
  },
  "5d11f12d5446": {
   "en": "<strong>Tastes like:</strong> Deer with notes of olive oil.",
@@ -1451,6 +1623,10 @@
   "en": "Seasons, by how often it bites next to a normal day: spring ×1.1, fall ×1.3, winter ×1.4 (ice fishing season), summer ×0.7.",
   "t": "المواسم، بحسب كثرة العضّ مقارنةً بيوم عادي: الربيع ×1.1، الخريف ×1.3، الشتاء ×1.4 (ice fishing season)، الصيف ×0.7."
  },
+ "634f000e5e9f": {
+  "en": "A swamp fish that walks. At night it crawls up the banks on its fins to steal food, and it can breathe out of the water for a while.",
+  "t": "سمكة مستنقعات تمشي. في الليل تزحف على الضفاف بزعانفها لتسرق الطعام، وتستطيع التنفّس خارج الماء لبعض الوقت."
+ },
  "635b22872a45": {
   "en": "Botoruka Meat",
   "t": "لحم بوتوروكا"
@@ -1470,6 +1646,10 @@
  "640820e7cb76": {
   "en": "Fanchaki is a mutation from Chaki and is proof of one of the first, if not the first, successful Buhraies soul tampering, according to historians. Their capability of breeding quicker, growing stronger and better using their interface for defense must have been fundamental to somehow survive the savage Lishies and then humans—because the Chakis are long extinct. Their marbled, tender purple meat became a staple on everyone's menu after The Prosperity Treaty brought more substantial trading across the kingdoms and even turned some adventurers away from adventuring into just hunting these fat bastards to keep up with demand.",
   "t": "الفانتشاكي طفرة من التشاكي، ودليل على واحدة من أوائل عمليات العبث الناجحة بالروح لدى البورايس، إن لم تكن الأولى، بحسب المؤرخين. فقدرتها على التكاثر أسرع والنمو أقوى واستخدام واجهتها للدفاع بشكل أفضل لا بد أنها كانت أساسية لنجاتها بطريقة ما من الليشيس المتوحشين ثم البشر، لأن التشاكي انقرضت منذ زمن طويل. أصبح لحمها البنفسجي الطري المرمري أساسيًا في قائمة طعام الجميع بعد أن جلبت معاهدة الازدهار تجارة أكبر بين الممالك، بل وجعلت بعض المغامرين يتركون المغامرة ليصطادوا هذه الأوغاد السمينة فقط لمواكبة الطلب."
+ },
+ "647b3bc5a592": {
+  "en": "Predatory fish. Wary of light.",
+  "t": "سمكة مفترسة. تحذر الضوء."
  },
  "64cb840b7713": {
   "en": "A fisherman is paid 3 to 8 Pearls for one dead, 15 to 40 alive.",
@@ -1494,6 +1674,10 @@
  "66b05cbe7782": {
   "en": "Down in the Deep, where there's no light, something spins nets. The <strong>Nutaranha</strong> is a blind, eel-like slime spinner that hangs sticky webs in the dark water and waits. What gets caught gets eaten from the inside. When fishermen haul one up, the whole boat ends up covered in slime. Bring a bucket. Bring two.",
   "t": "في الأعماق، حيث لا ضوء، شيء ما يغزل الشباك. <strong>النوتارانيا</strong> غازلة لزوجة عمياء تشبه الأنقليس، تعلّق شباكًا دبقة في الماء المظلم وتنتظر. وما يعلق فيها يُؤكل من الداخل. حين يسحب الصيادون واحدة، يتغطى القارب كله باللزوجة. أحضر دلوًا. أحضر اثنين."
+ },
+ "66e462ead796": {
+  "en": "It's the only thing it's really good for.",
+  "t": "هذا هو الشيء الوحيد الذي تصلح له فعلًا."
  },
  "67025f33d24b": {
   "en": "The <strong>Magatum</strong> hits like a runaway Egua wagon and fights like it owes you money. For about a minute. Then it's done, completely spent, and you can haul in two hundred centimeters of the best red meat in the sea. The trick is surviving that first minute. Bring friends, a strong rod and nari gels.",
@@ -1599,6 +1783,10 @@
   "en": "Other",
   "t": "أخرى"
  },
+ "6eaefb207743": {
+  "en": "Inspired by: The Serra of medieval bestiaries: a sea beast with a saw crest and huge wings that races ships, then tires and sinks back.",
+  "t": "مُستلهم من: السيرّا في كتب الحيوان في العصور الوسطى: وحش بحري بعرف منشاري وأجنحة ضخمة يسابق السفن، ثم يتعب ويغوص عائدًا."
+ },
  "6f0b9e37f6c2": {
   "en": "Seagrass and roots, dug up with its tusks.",
   "t": "أعشاب بحرية وجذور، يحفرها بأنيابه."
@@ -1627,6 +1815,10 @@
   "en": "Serrame Saw",
   "t": "منشار سيرامي"
  },
+ "6fb3619cbc51": {
+  "en": "Eyes (like the Sayna's ears, a sense organ).",
+  "t": "العينان (مثل أذني ساينا، عضو حسّ)."
+ },
  "6fd493e507b5": {
   "en": "Sold to treasure hunters.",
   "t": "تُباع لصائدي الكنوز."
@@ -1639,9 +1831,17 @@
   "en": "Topiela Fish Meal",
   "t": "مسحوق سمك توبييلا"
  },
+ "704407ce8e5e": {
+  "en": "Regrows its coat in a season.",
+  "t": "ينمو فراؤها من جديد في موسم."
+ },
  "704878f30003": {
   "en": "The name comes from Japanese hotaru (firefly) and Portuguese peixe-sol (sunfish).",
   "t": "الاسم من اليابانية hotaru (يراعة) والبرتغالية peixe-sol (سمكة الشمس)."
+ },
+ "711c618b4128": {
+  "en": "Fried, like Fihi skin.",
+  "t": "مقليًا، مثل جلد فيهي."
  },
  "7145cb7811f3": {
   "en": "Dugoshi Bacon",
@@ -1663,9 +1863,17 @@
   "en": "Scientists study why it doesn't get sick.",
   "t": "يدرس العلماء سبب عدم مرضه."
  },
+ "71c99ff4d544": {
+  "en": "A weak Sense Surroundings (enough to feel a hook coming). A small version of the Sanbi's lip trick: it puffs its lips into fake bait and spits them off, so the hook takes the lips and the fish keeps the bait.",
+  "t": "استشعار ضعيف للمحيط (يكفي لتحسّ باقتراب الصنارة). نسخة صغيرة من حيلة شفتي سانبي: تنفخ شفتيها طُعمًا زائفًا ثم تلفظهما، فتأخذ الصنارة الشفتين وتحتفظ السمكة بالطُّعم."
+ },
  "71db737f8e64": {
   "en": "A fisherman is paid 6 to 40 Pearls for one.",
   "t": "يتقاضى الصياد من 6 إلى 40 بيرل عن الواحدة."
+ },
+ "71e1f8d62911": {
+  "en": "Cheap; boiled with strong herbs to hide the taste.",
+  "t": "رخيصة؛ تُسلق مع أعشاب قوية لإخفاء الطعم."
  },
  "723775adbce4": {
   "en": "Dark, rich meat, like a fatty Wooly. People who eat it don't talk about it.",
@@ -1686,6 +1894,10 @@
  "72da73949ddc": {
   "en": "Tainhamu Meat",
   "t": "لحم تاينيامو"
+ },
+ "72f8b97b2800": {
+  "en": "Smoked Trutawa",
+  "t": "تروتاوا مدخّن"
  },
  "743db4fd1c7e": {
   "en": "The <strong>Zanfuku</strong> stares at you with two huge glassy eyes that catch the lantern light like an owl's. Creepy? Yes. Delicious? Also yes. Mountain-lake folk fish it at night, through the ice in winter, and it's the best white fish you'll ever have deep-fried. Don't look into its eyes too long. Just eat it.",
@@ -1719,6 +1931,10 @@
   "en": "Seijau Tusks",
   "t": "أنياب سيياو"
  },
+ "7656935c3b8f": {
+  "en": "Hundreds per year: far more than a Sanbi, which is why the docks never run out.",
+  "t": "المئات في السنة: أكثر بكثير من سانبي، ولهذا لا تنفد من الأرصفة أبدًا."
+ },
  "765abf6a9224": {
   "en": "Trutawa Meat",
   "t": "لحم تروتاوا"
@@ -1734,6 +1950,10 @@
  "76f92f7d37d3": {
   "en": "Its breath makes fog banks around it on cold mornings.",
   "t": "في الصباحات الباردة، يصنع نَفَسها ضفاف ضباب حولها."
+ },
+ "775f0bf749e1": {
+  "en": "Walleye, with an owl's face disc and eyes.",
+  "t": "سمك الوولاي (الزاندر الأمريكي)، بقرص وجه البومة وعينيها."
  },
  "7761adf35cbc": {
   "en": "Cinika: a bright turquoise butterfly with black-veined wings and long tail streamers.",
@@ -1839,9 +2059,17 @@
   "en": "Winga/Pink Winga",
   "t": "وينغا/وينغا الوردية"
  },
+ "7e22a4484a45": {
+  "en": "Inspired by: The owl, the night hunter of European folklore; the walleye Deovandski fishes on the ice at Lake of the Woods.",
+  "t": "مُستلهم من: البومة، صيّاد الليل في الفولكلور الأوروبي؛ والوولاي الذي يصطاده Deovandski على الجليد في بحيرة الغابات (Lake of the Woods)."
+ },
  "7e747e6ac50b": {
   "en": "Hash corpses → Samiena.",
   "t": "جثث الهاش ← ساميينا."
+ },
+ "7e74b4abba25": {
+  "en": "A night hunter of the cold, clear lakes. Its huge eyes see in near-dark, and it glides up under prey without a sound.",
+  "t": "صيّاد ليلي في البحيرات الباردة الصافية. عيناه الضخمتان تبصران في شبه الظلام، وينزلق من تحت فريسته بلا صوت."
  },
  "7e7c079b6564": {
   "en": "Thousands of eggs per year.",
@@ -1867,6 +2095,14 @@
   "en": "<strong>Skills:</strong> Super Smell; Sound Bounce (makes them impossible to hear); Light Bounce (makes them darker than their surroundings); Super Jump; Jaw Clench (they cast Attract once they bite their prey, so they won't let go).",
   "t": "<strong>المهارات:</strong> الشم الفائق؛ ارتداد الصوت (يجعل سماعه مستحيلًا)؛ ارتداد الضوء (يجعله أغمق من محيطه)؛ القفز الفائق؛ إطباق الفك (يلقي التجاذب حين يعض فريسته، فلا يفلتها)."
  },
+ "812f61ab4709": {
+  "en": "Like a mild shark: firm and white.",
+  "t": "مثل قرش خفيف الطعم: متماسك وأبيض."
+ },
+ "81308e4a9e0e": {
+  "en": "Whiteland Sea. Open water and the bottom.",
+  "t": "بحر وايت لاند. المياه المفتوحة والقاع."
+ },
  "8131f07358fb": {
   "en": "Regrows a lost fin or flipper in a season.",
   "t": "يعيد إنماء زعنفة أو طرف مفقود في موسم."
@@ -1886,6 +2122,10 @@
  "82201008e67c": {
   "en": "One calf every three or four years.",
   "t": "عجل واحد كل ثلاث أو أربع سنوات."
+ },
+ "8254397b8ccc": {
+  "en": "The patchy, colorful ones are kept alive in Forway's ponds as decoration, and sell for more alive than dead.",
+  "t": "المرقّطة الملوّنة تُربّى حيّة في برك فورواي للزينة، وتُباع حيّة بأكثر ممّا تُباع ميتة."
  },
  "826ed576dfc9": {
   "en": "A fisherman is paid 2 to 6 Pearls for one.",
@@ -1943,6 +2183,10 @@
   "en": "Samiena Liver Oil",
   "t": "زيت كبد ساميينا"
  },
+ "85419b044522": {
+  "en": "A fisherman is paid 3 to 9 Pearls for one (Fost Run's shiny ones fetch more: see Land › Water Regions).",
+  "t": "يُدفع للصياد من 3 إلى 9 بيرل للواحدة (السمك اللامع من فوست ران يجلب أكثر: انظر الأراضي › المناطق المائية)."
+ },
  "8561960acacb": {
   "en": "Crocus",
   "t": "كروكوس"
@@ -1990,6 +2234,10 @@
  "885cd7219ff1": {
   "en": "<strong>Wooly Meat</strong>: Meat cut by a butcher.",
   "t": "<strong>لحم الوولي</strong>: لحم قطّعه جزّار."
+ },
+ "888c693646d7": {
+  "en": "Also called Rock Sanbi: the name drifted as people said it.",
+  "t": "تُسمّى أيضًا «روك سانبي» (Rock Sanbi): انحرف الاسم على ألسنة الناس."
  },
  "88eaf8a4d441": {
   "en": "Ptaina: a red fish with a huge toothy grin and a glowing bubble on its head, about 45 cm long.",
@@ -2167,6 +2415,10 @@
   "en": "Inspired by: Hagfish slime; the spider; the Kraken's lair of the Norse deep; Subnautica's deep trenches (Deovandski has played both Subnautica games).",
   "t": "مُستلهم من: لزوجة الجريث المخاطي؛ والعنكبوت؛ ووكر الكراكن في الأعماق النوردية؛ وخنادق Subnautica العميقة (لعب Deovandski لعبتَي Subnautica كلتيهما)."
  },
+ "92507049ff25": {
+  "en": "A small Sanbi that keeps to the docks.",
+  "t": "سانبي صغيرة تلازم الأرصفة."
+ },
  "92597139721e": {
   "en": "Fish (Piraspa, Bagnazu, Topiela), and the odd Crocus hatchling.",
   "t": "السمك (بيراسبا وباغنازو وتوبييلا)، وأحيانًا فرخ كروكوس."
@@ -2207,6 +2459,14 @@
   "en": "Fish are caught young, adult or legend. A young fish is about half an adult in size, strength and price. How much of a school is young changes by place, by day, and between day and night. Legends are a handful: see The True Sanbi King in <a href=\"/lore/in-world-books/\">Books of Vraki</a> and Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>.",
   "t": "يُصطاد السمك صغيرًا أو بالغًا أو أسطورة. السمكة الصغيرة نحو نصف البالغة حجمًا وقوةً وثمنًا. نسبة الصغار في السرب تتغير بحسب المكان واليوم، وبين النهار والليل. الأساطير حفنة قليلة: انظر «ملك سانبي الحقيقي» في <a href=\"/lore/in-world-books/\">كتب فراكي</a> وهاش {X} في <a href=\"/lore/beasts/\">الوحوش</a>."
  },
+ "942769bb86ea": {
+  "en": "Swamp stew.",
+  "t": "طاجن المستنقع."
+ },
+ "946782469be9": {
+  "en": "The whiskers.",
+  "t": "الشوارب."
+ },
  "946d428956f8": {
   "en": "Soak: draws Hifuna's poison (and soul energy) out of the water around it into its scales. Shrug: survives what should kill it.",
   "t": "الامتصاص: يسحب سم هيفونا (وطاقة الروح) من الماء حوله إلى حراشفه. التحمّل: ينجو مما كان يجب أن يقتله."
@@ -2219,9 +2479,17 @@
   "en": "<strong>Intelligence:</strong> Tuna/Shark.",
   "t": "<strong>الذكاء:</strong> التونة/القرش."
  },
+ "953258ab824b": {
+  "en": "Fogwater and the Whiteland Sea. Shore: rocks and islets.",
+  "t": "فوغ ووتر وبحر وايت لاند. الساحل: صخور وجزر صغيرة."
+ },
  "9589326262be": {
   "en": "<strong>Coast and bays</strong> (Sanbi Bay, Midwater, Ganyrami Bay and Deltamouth)\n<ul>\n<li>Plankton and seagrass → Sabala, Tainhamu, Kasabodi, Galokamp and Dugoshi → Magatum, Serrame, Ormorea, Sanbi and Medgarupa.</li>\n<li>Ptaina hunts near the deltas. Dock Sanbi lives off the docks' waste.</li>\n<li>In winter, White Roundies come up to the shores, from Freeish to as far as Sanbi, to eat tons of fish.</li>\n</ul>\n",
   "t": "<strong>الساحل والخلجان</strong> (خليج سانبي وميد ووتر وغانيرامي باي ودلتاماوث)\n<ul>\n<li>العوالق والأعشاب البحرية ← سابالا وتاينيامو وكاسابودي وغالوكامب ودوغوشي ← ماغاتوم وسيرامي وأورموريا وسانبي وميدغاروبا.</li>\n<li>بتاينا يصطاد قرب الدلتاوات. سانبي الرصيف يعيش على فضلات الأرصفة.</li>\n<li>في الشتاء، تأتي وايت راونديز إلى الشواطئ، من فريئيش حتى سانبي، لتأكل أطنانًا من السمك.</li>\n</ul>"
+ },
+ "95c619898458": {
+  "en": "Mud Meld: sinks into mud and vanishes from sight and from sense (a cloak in mud).",
+  "t": "الذوبان في الطين: تغوص في الطين فتختفي عن الأنظار وعن الحواسّ (عباءة إخفاء في الطين)."
  },
  "95d1550b230b": {
   "en": "<strong>Winga Egg</strong>: A treat for many, thanks to its sweet taste.",
@@ -2238,6 +2506,10 @@
  "96551ac7d0d4": {
   "en": "Kumurso",
   "t": "كومورسو"
+ },
+ "96766a60f750": {
+  "en": "The name comes from Polish topielec (the drowned one; the Witcher's drowner) and Portuguese piaba (small river fish).",
+  "t": "الاسم من البولندية topielec (الغريق؛ «الغريق» في ذا ويتشر) والبرتغالية piaba (سمكة نهرية صغيرة)."
  },
  "9680f5da517c": {
   "en": "Delta folk tale: it comes ashore at night as a handsome stranger. What it really does is make people see what they want.",
@@ -2283,6 +2555,14 @@
   "en": "Cinikas, meanwhile, are not exactly as extraordinary unless there's a swarm of them and you're a sweaty Wozefaries or Sorefaries; then you're big trouble as…",
   "t": "أما السينيكا فليست استثنائية تمامًا، إلا إن كانت سربًا وكنت ووزيفاريس أو سوريفاريس متعرقًا؛ عندها تكون في ورطة كبيرة لأنها…"
  },
+ "98dc9142f0c9": {
+  "en": "Bottom-feeder. Calm.",
+  "t": "يتغذّى في القاع. هادئ."
+ },
+ "98e9b63d4f18": {
+  "en": "The fin-legs.",
+  "t": "الأرجل الزعنفية."
+ },
  "98f053fc3f5b": {
   "en": "The colored mats on its rocks → Salauo, alone.",
   "t": "الحصائر الملوّنة على صخورها ← سالاوو وحده."
@@ -2315,6 +2595,10 @@
   "en": "<strong>Sayna Meat</strong>: Meat cut by a butcher. A delicacy for some rich folks, and nourishment for some in the desert.",
   "t": "<strong>لحم الساينا</strong>: لحم قطّعه جزّار. طعام شهي لبعض الأثرياء، وغذاء لبعضهم في الصحراء."
  },
+ "9a0f659102f1": {
+  "en": "The name comes from Old Norse/Scottish selkie (seal folk) and Japanese azarashi (seal).",
+  "t": "الاسم من النوردية القديمة/الإسكتلندية selkie (قوم الفقمة) واليابانية azarashi (فقمة)."
+ },
  "9a16f0c5c7d1": {
   "en": "Lyngame Shell",
   "t": "صدفة لينغامي"
@@ -2322,6 +2606,10 @@
  "9a3f2812acb1": {
   "en": "Piratu Tongue",
   "t": "لسان بيراتو"
+ },
+ "9a5fbb631bd6": {
+  "en": "The toothed snout: saws, weapons and wall trophies; Tier III.",
+  "t": "الخطم المسنّن: مناشير وأسلحة وتذكارات تُعلّق على الجدران؛ المستوى III."
  },
  "9bb90fb73f19": {
   "en": "<strong>Food:</strong> Mainly fish, but any other animal that passes by.",
@@ -2358,6 +2646,14 @@
  "9dfd01727122": {
   "en": "<strong>Inspired by:</strong> Worms (average).",
   "t": "<strong>مستوحى من:</strong> الديدان (العادية)."
+ },
+ "9e0b1d40a42b": {
+  "en": "Muddy, sour tuna. Like a Sanbi that's been left in the harbor too long, which is what it is.",
+  "t": "تونة بطعم الطين وحامضة. مثل سانبي تُركت في الميناء أكثر من اللازم، وهذا بالضبط ما هي عليه."
+ },
+ "9e0c18df2e4f": {
+  "en": "Slimy; tanned into waterproof pouches.",
+  "t": "لزج؛ يُدبغ ليصير أكياسًا لا ينفذ منها الماء."
  },
  "9e3441475fe9": {
   "en": "<strong>Pulling a cart:</strong> strain = (cart + cargo + driver) × road factor ÷ 900 kg. The road factor is 0.05 on a good, hard road, 0.10 on a dirt road and 0.15 on soft ground, mud or sand. A full day at 10% strain means about 1,800 kg on a good road, 900 kg on a dirt road or 600 kg in sand.",
@@ -2443,6 +2739,10 @@
   "en": "An adult Hotasol is 10 to 25 cm long.",
   "t": "يبلغ طول هوتاسول البالغ من 10 إلى 25 سم."
  },
+ "a3c7a2f0372b": {
+  "en": "A lazy pond fish. It drifts about and gives up quickly.",
+  "t": "سمكة برك كسولة. تنجرف هنا وهناك وتستسلم بسرعة."
+ },
  "a3d78fd02198": {
   "en": "Blind. Ties itself in knots to clean off its own slime.",
   "t": "أعمى. يعقد نفسه عُقدًا لينظف لزوجته عن جسمه."
@@ -2478,6 +2778,10 @@
  "a7f2528d3d03": {
   "en": "Hundreds of millions of tiny eggs.",
   "t": "مئات الملايين من البيوض الصغيرة."
+ },
+ "a8087521e4b6": {
+  "en": "Night Sight. Glare: it flashes the light back out of its eyes to blind whatever is close, then bolts.",
+  "t": "رؤية ليلية. وهج: يعكس الضوء من عينيه ليعمي ما يقترب منه، ثم يفرّ."
  },
  "a8477ec34d48": {
   "en": "Piratu",
@@ -2555,6 +2859,10 @@
   "en": "The name comes from Portuguese galo (rooster) and German Kampffisch (fighting fish).",
   "t": "الاسم من البرتغالية galo (ديك) والألمانية Kampffisch (سمكة مقاتلة)."
  },
+ "acb88f55b96b": {
+  "en": "Tens of thousands of eggs per year, laid on rocky shallows in early spring.",
+  "t": "عشرات الآلاف من البيوض في السنة، تُوضع في المياه الضحلة الصخرية في أوائل الربيع."
+ },
  "ad62f3d8d856": {
   "en": "Sanbi sailors keep a live <strong>Ambiru</strong> in a barrel on deck. When it starts thrashing and sticking its little beak up out of the water, they turn back to port. Two days later, the storm hits. Fishermen who laugh at that are fishermen nobody has seen in a while. It's cute, too. Three tails!",
   "t": "يحتفظ بحّارة سانبي بسمكة <strong>أمبيرو</strong> حيّة في برميل على سطح السفينة. حين تبدأ بالتخبّط وتُخرج منقارها الصغير من الماء، يعودون إلى الميناء. وبعد يومين تضرب العاصفة. والصيادون الذين يضحكون من ذلك هم صيادون لم يرهم أحد منذ مدة. وهي لطيفة أيضًا. ثلاثة ذيول!"
@@ -2603,9 +2911,17 @@
   "en": "An adult Kumurso is 30 to 80 cm long.",
   "t": "يبلغ طول كومورسو البالغ من 30 إلى 80 سم."
  },
+ "b094fec7b1bf": {
+  "en": "Sneaky. Remembers which camps leave food out.",
+  "t": "متسلّلة. تتذكّر أيّ المخيّمات تترك الطعام في الخارج."
+ },
  "b0b1059b7340": {
   "en": "Tens of thousands of eggs per female per year, laid in flooded grass in early spring.",
   "t": "عشرات الآلاف من البيوض لكل أنثى في السنة، توضع في العشب المغمور مطلع الربيع."
+ },
+ "b1080228b575": {
+  "en": "Sabala and Tobilula, slashed with its saw.",
+  "t": "سابالا وتوبيلولا، يقطّعها بمنشاره."
  },
  "b138d719e821": {
   "en": "Cheap, eaten the same day: it spoils fast.",
@@ -2614,6 +2930,10 @@
  "b14a3a047e09": {
   "en": "Big flying birds that eat Gyut berries, and their meat tastes sweet. They settle high in the trees to rest and breed, and may attack humans who come too close, depending on past encounters. They're famous for flying fast and high, which makes them hard to hunt. Tamed, they make loyal companions, and since they recognize people's faces and places, they make a great courier service. Pink Wingas, which some call Tolerideme Wingas, are incredibly hard to find, since they camouflage themselves really well.",
   "t": "طيور كبيرة طائرة تأكل توت الغيوت، ولحمها حلو الطعم. تستقر عاليًا في الأشجار لترتاح وتتكاثر، وقد تهاجم البشر الذين يقتربون أكثر من اللازم، بحسب مواجهات سابقة. مشهورة بالطيران السريع والعالي، مما يجعل صيدها صعبًا. وحين تُروَّض، تصبح رفاقًا أوفياء، ولأنها تتعرف على وجوه الناس والأماكن، فهي خدمة بريد رائعة. الوينغا الوردية، التي يسميها بعضهم وينغا توليريديمي، صعبة العثور عليها بشكل لا يُصدق، لأنها تتموّه جيدًا جدًا."
+ },
+ "b14dbf4c9816": {
+  "en": "Trutawa fry, Hotasol, crayfish and insects at the surface.",
+  "t": "صغار تروتاوا، وهوتاسول، وجراد البحر النهري، والحشرات على السطح."
  },
  "b22b64caba9b": {
   "en": "Trutawa Roe",
@@ -2631,6 +2951,10 @@
   "en": "Shark, with a hyena's spots, bristly ridge and laugh.",
   "t": "قرش، ببقع الضبع وعُرفه الخشن وضحكته."
  },
+ "b2f186a74637": {
+  "en": "Seal (an aquatic mammal), with the selkie's shed skin.",
+  "t": "فقمة (حيوان ثديي مائي)، بجلد السِّلكي الذي يُخلع."
+ },
  "b31876f752d9": {
   "en": "Distance at 10% strain (~90 kg)",
   "t": "المسافة بإجهاد 10% (~90 كغ)"
@@ -2647,9 +2971,17 @@
   "en": "<strong>Sanbi Scales</strong>: Scales, prepared by a butcher for artisans to work on.",
   "t": "<strong>حراشف السانبي</strong>: حراشف، أعدّها جزّار ليعمل عليها الحرفيون."
  },
+ "b3dc62b71ff0": {
+  "en": "The swamp's fried favorite.",
+  "t": "المقلي المفضّل في المستنقع."
+ },
  "b484ccb3e4be": {
   "en": "The small panfish of the lowland rivers. At dusk it lights its belly to find a mate, and the shallows glow.",
   "t": "سمكة مسطحة صغيرة من أنهار الأراضي المنخفضة. عند الغسق تُضيء بطنها لتجد شريكًا، فتتوهج المياه الضحلة."
+ },
+ "b4a3ec14e15c": {
+  "en": "Trout, with an eagle's wing-like pectoral fins and hooked jaw.",
+  "t": "سلمون مرقّط، بزعانف صدرية كأجنحة النسر وفكّ معقوف."
  },
  "b4cba6aca367": {
   "en": "The name comes from Russian medved' (bear) and Portuguese garoupa (grouper).",
@@ -2663,6 +2995,10 @@
   "en": "<strong>Food:</strong> Organic matter, dead things, etc.",
   "t": "<strong>الغذاء:</strong> المواد العضوية، والأشياء الميتة، وغيرها."
  },
+ "b5d0211d0e40": {
+  "en": "Scraps, waste and sewage from the docks, stolen bait, and the odd Sabala fry.",
+  "t": "فضلات الأرصفة ونفاياتها ومجاريها، وطُعم مسروق، وأحيانًا صغار سابالا."
+ },
  "b60fe204bf03": {
   "en": "Badwater",
   "t": "باد ووتر"
@@ -2670,6 +3006,10 @@
  "b6440b2c0bd2": {
   "en": "Small mammals that eat insects and grain. They prefer insects, so in small numbers they're great pest control; in large numbers, they become pests themselves. Hunters and Pearl adventurers are constantly hired to keep them in check.",
   "t": "ثدييات صغيرة تأكل الحشرات والحبوب. تفضّل الحشرات، لذا فهي بأعداد قليلة رائعة لمكافحة الآفات؛ وبأعداد كبيرة، تصبح هي نفسها آفات. يُستأجر الصيادون ومغامرو البيرل باستمرار لإبقائها تحت السيطرة."
+ },
+ "b66e1e67d6e7": {
+  "en": "The swamp's fishermen fish for it by the shaking of the mud.",
+  "t": "يصطاده صيادو المستنقع بتتبّع ارتجاج الطين."
  },
  "b674ee1dc68e": {
   "en": "Small crabs, snails and the parasites on bigger fish (it cleans them).",
@@ -2707,6 +3047,10 @@
   "en": "<strong>Inspired by:</strong> Rats &amp; Shrews.",
   "t": "<strong>مستوحى من:</strong> الفئران والزبابات."
  },
+ "b90e72a55437": {
+  "en": "Catfish: mild and a little sweet. Best fried.",
+  "t": "سلّور: خفيف الطعم وحلو قليلًا. أفضل مقليًا."
+ },
  "b952669231be": {
   "en": "Legunia",
   "t": "ليغونيا"
@@ -2718,6 +3062,10 @@
  "b9b9a4a1470a": {
   "en": "Super Smell (for the dead, from miles away). Iron Gut: eats Hash meat without harm.",
   "t": "شمّ خارق (للموتى، من على بُعد أميال). معدة حديدية: يأكل لحم الهاش دون أذى."
+ },
+ "b9cdfdcfebb6": {
+  "en": "Predatory fish. Quick.",
+  "t": "سمكة مفترسة. سريعة."
  },
  "ba86c5147701": {
   "en": "<strong>Egua Hoof/Leg hair</strong>: Used in nari gels. Taken from dead Eguas, or sometimes from damaged hooves before healing is cast.",
@@ -2734,6 +3082,14 @@
  "bb0f2ffcac47": {
   "en": "An adult Piraspa is 15 to 30 cm long.",
   "t": "يبلغ طول بيراسبا البالغ من 15 إلى 30 سم."
+ },
+ "bb7eb7fea318": {
+  "en": "Orange pearls of roe; a Forway treat.",
+  "t": "لآلئ برتقالية من البطارخ؛ متعة من متع فورواي."
+ },
+ "bc178c429d36": {
+  "en": "Caught mostly at night, and by day too.",
+  "t": "يُصطاد غالبًا ليلًا، ونهارًا أيضًا."
  },
  "bc1fbaf827db": {
   "en": "A fisherman is paid 2 to 5 Pearls for one.",
@@ -2763,6 +3119,10 @@
   "en": "An adult Ormorea is 100 to 250 cm long.",
   "t": "يبلغ طول أورموريا البالغ من 100 إلى 250 سم."
  },
+ "bdc9ad4a92e4": {
+  "en": "A heavy bottom-feeder.",
+  "t": "سمكة قاع ثقيلة."
+ },
  "bdd0e53e27c7": {
   "en": "Monikas are loner butterflies tightly associated with death and decay. Their interface is considered the best at identifying corpses, especially if the corpse is tied to a soul pooled with lots of soul energy. They also have the ability to turn desired volatile compounds of scents into a visual representation that aids in understanding its concentration and source—known as Monika sight, a nari gel concoction customized with the desired volatile compound, turned even exceptional if paired with Wozen Smell for both finding things like dead adventurers, detect poisonous things like traps, or even track down live animals or humans by using the droppings or sweat. Adventurers on the brink of death often implore to be found by these peaceful-looking butterflies—at least some do until they remember the cost of revival.",
   "t": "المونيكا فراشات منعزلة ترتبط ارتباطًا وثيقًا بالموت والتحلل. تُعد واجهتها الأفضل في التعرف على الجثث، خاصة إن كانت الجثة مرتبطة بروح تجمّع فيها كثير من طاقة الروح. كما تملك القدرة على تحويل المركبات العطرية المتطايرة المطلوبة إلى تمثيل مرئي يساعد على فهم تركيزها ومصدرها، ويُعرف ذلك بـ «مونيكا سايت»، وهو مزيج من هلام ناري مخصص بالمركب المتطاير المطلوب، ويصبح استثنائيًا إن اقترن بـ «ووزن سميل» للعثور على أشياء مثل المغامرين الموتى، وكشف الأشياء السامة كالفخاخ، بل وتعقّب الحيوانات أو البشر الأحياء باستخدام الفضلات أو العرق. كثيرًا ما يتوسل المغامرون على شفا الموت أن تعثر عليهم هذه الفراشات الوديعة المظهر، أو بعضهم على الأقل، إلى أن يتذكروا تكلفة الإحياء."
@@ -2782,6 +3142,10 @@
  "be7b971aef88": {
   "en": "Yuyta meat",
   "t": "لحم اليويتا"
+ },
+ "bea6f1d398ee": {
+  "en": "Hair on the head and chin, like the Sanbi, but thin and patchy.",
+  "t": "شعر على الرأس والذقن، مثل سانبي، لكنه خفيف ومتقطّع."
  },
  "bf1eb67d4792": {
   "en": "Nose (like the Wozen's).",
@@ -2807,6 +3171,14 @@
   "en": "The front fins (its arms).",
   "t": "الزعنفتان الأماميتان (ذراعاها)."
  },
+ "c07ba91dba05": {
+  "en": "The wing-like fins.",
+  "t": "الزعانف الشبيهة بالأجنحة."
+ },
+ "c14246a3265c": {
+  "en": "The best fried fish of the mountain lakes.",
+  "t": "أفضل سمك مقلي في بحيرات الجبال."
+ },
  "c14f52736e12": {
   "en": "Ormorea Skin",
   "t": "جلد أورموريا"
@@ -2830,6 +3202,10 @@
  "c23faeb9b685": {
   "en": "Topiela Skin",
   "t": "جلد توبييلا"
+ },
+ "c2b37ed75ee1": {
+  "en": "Cheeky bait thief. Smarter than it has any right to be about hooks.",
+  "t": "لصّة طُعم وقحة. أذكى ممّا يحقّ لها فيما يخصّ الصنانير."
  },
  "c2d5e9d12b16": {
   "en": "The Sanbi Kingdom is named after this fish, its main food source and economy. It's famous for taking all of a normal human's strength to reel in: even muscular fishermen catch at most 2 adults a day, if they're lucky, unless they tap into nari gels and the like. More in the novel The True Sanbi King.",
@@ -2855,9 +3231,17 @@
   "en": "<strong>Tastes like:</strong> Lamb/Goat.",
   "t": "<strong>الطعم:</strong> لحم الضأن/الماعز."
  },
+ "c4174cc1a77e": {
+  "en": "Clams dug up with its tusks, crabs, and small fish.",
+  "t": "محار يحفره بأنيابه، وسرطانات، وأسماك صغيرة."
+ },
  "c42130ff5cc3": {
   "en": "A native of the Cruro lands, sometimes found as far south as Waterfall, or as far up as Tastyleaf.",
   "t": "من سكان أراضي الكرورو الأصليين، ويوجد أحيانًا جنوبًا حتى ووترفول، أو شمالًا حتى تيستي ليف."
+ },
+ "c4436b401e5c": {
+  "en": "Thousands of eggs per year; the male guards the nest.",
+  "t": "آلاف البيوض في السنة؛ الذكر يحرس العشّ."
  },
  "c4bbfa074f02": {
   "en": "If you hear a woman singing over Sweetlake at dusk, it isn't a woman. It's the <strong>Rusiara</strong>, humming through its swim bladder to call in birds, Wingas, and the occasional drunk who thinks he's about to get lucky. Its veil fins are gorgeous. Its mouth is enormous. Keep walking, buddy.",
@@ -2883,6 +3267,10 @@
   "en": "<strong>Inspired by:</strong> Frog.",
   "t": "<strong>مستوحى من:</strong> الضفدع."
  },
+ "c55557a48036": {
+  "en": "Cold Ward: stays warm in freezing water (Elemental Ice resistance).",
+  "t": "حارس البرد: يبقى دافئًا في الماء المتجمّد (مقاومة لجليد العناصر)."
+ },
  "c571c8aaec73": {
   "en": "<strong>Tastes like:</strong> Beef with a slight note of mutton.",
   "t": "<strong>الطعم:</strong> لحم البقر بلمسة خفيفة من لحم الضأن."
@@ -2894,6 +3282,10 @@
  "c5fc286d6a04": {
   "en": "A fisherman is paid 4 to 25 Pearls for one.",
   "t": "يتقاضى الصياد من 4 إلى 25 بيرل عن الواحدة."
+ },
+ "c62f6d9f4219": {
+  "en": "Snails, worms, dead things, small fish, and anything that sinks.",
+  "t": "حلزونات، وديدان، وأشياء ميتة، وأسماك صغيرة، وأيّ شيء يغرق."
  },
  "c643a9a65315": {
   "en": "<strong>Bagarisa Meat</strong>: Meat cut by a butcher.",
@@ -2935,6 +3327,14 @@
   "en": "Inspired by: The Boto of Brazilian folklore, the river dolphin who comes ashore at parties as a handsome stranger.",
   "t": "مُستلهم من: البوتو في الفولكلور البرازيلي، الدلفين النهري الذي يخرج إلى الحفلات في هيئة غريب وسيم."
  },
+ "c88af42c69ff": {
+  "en": "Shed or taken: Forway's winter coats; Tier IV, high-quality fur.",
+  "t": "مخلوعًا أو مأخوذًا: معاطف فورواي الشتوية؛ المستوى IV، فراء عالي الجودة."
+ },
+ "c8c57d19d87e": {
+  "en": "The name comes from German Zander (pike-perch / walleye) and Japanese fukurō (owl).",
+  "t": "الاسم من الألمانية Zander (الكرّاكي الفرخي/الوولاي) واليابانية fukurō (بومة)."
+ },
  "c8cdebaf733c": {
   "en": "<strong>Intelligence:</strong> Frog.",
   "t": "<strong>الذكاء:</strong> الضفدع."
@@ -2950,6 +3350,10 @@
  "c96606e6ab4e": {
   "en": "Insects, larvae and small snails.",
   "t": "الحشرات واليرقات والحلزونات الصغيرة."
+ },
+ "c99dca74105b": {
+  "en": "Its eyes shine back in lantern light.",
+  "t": "تلمع عيناه عاكستين ضوء الفانوس."
  },
  "c9b04316ba1a": {
   "en": "Public text: fauna.md",
@@ -3003,6 +3407,10 @@
   "en": "Armor plates for shields and boots; Tier III.",
   "t": "صفائح درع للتروس والأحذية؛ المستوى III."
  },
+ "cd2254bf81c1": {
+  "en": "Inspired by: Eagles in Norse myth (the eagle at the top of Yggdrasil); trout leaping waterfalls.",
+  "t": "مُستلهم من: النسور في الأساطير النوردية (النسر على قمّة يغدراسيل)؛ والسلمون المرقّط الذي يقفز الشلالات."
+ },
  "cd5c8dbd9c7e": {
   "en": "A pig- and deer-like mammal whose meat isn't too gamy: a bit earthy, with hints of mushroom. Famous for shrugging off arrows, since an instant kill means shooting both of its hearts: one in the chest, and another in the gut, which has its own pathways that can also power the hind legs. Its musk smells like shrimp brine.",
   "t": "ثديي يشبه الخنزير والغزال، لحمه ليس زفرًا جدًا: ترابي قليلًا، بلمسات من الفطر. مشهور بأنه لا يكترث للسهام، لأن القتل الفوري يعني إصابة قلبيه كليهما: واحد في الصدر، وآخر في البطن، له مساراته الخاصة التي يمكنها أيضًا تغذية الساقين الخلفيتين. رائحة مسكه كرائحة ماء الروبيان المالح."
@@ -3018,6 +3426,10 @@
  "cdd36d3fbf12": {
   "en": "<strong>Open sea</strong> (Newland Crossing, Aldemeri Reach, Eastreach and Stormwater)\n<ul>\n<li>Plankton → Tobilula and Ambiru → Magatum and Serrame.</li>\n<li>Gufajira eats whole schools; Bozumola eats jellyfish; Lyngame grazes and shelters fish.</li>\n</ul>\n",
   "t": "<strong>البحر المفتوح</strong> (معبر نيولاند ومياه ألديميري وإيست ريتش وستورم ووتر)\n<ul>\n<li>العوالق ← توبيلولا وأمبيرو ← ماغاتوم وسيرامي.</li>\n<li>غوفاجيرا تأكل أسرابًا كاملة؛ وبوزومولا تأكل قناديل البحر؛ ولينغامي ترعى وتؤوي السمك.</li>\n</ul>"
+ },
+ "ce4645dea8fc": {
+  "en": "Scavenger: stolen catch, bait, carrion, insects, crabs.",
+  "t": "قمّام: صيد مسروق، وطُعم، وجيف، وحشرات، وسرطانات."
  },
  "ceb3008882ba": {
   "en": "<strong>Ptaina Fish Roe</strong>: A treat for some.",
@@ -3087,6 +3499,14 @@
   "en": "A fisherman is paid 1 Pearl for one dead, 5 to 30 for a good fighter alive.",
   "t": "يُدفع للصياد بيرل واحد للميتة، ومن 5 إلى 30 لمقاتلة جيدة حيّة."
  },
+ "d2ba06e7ff0f": {
+  "en": "Pink, prized in Tolerideme with Domar Carbey.",
+  "t": "وردي، يُقدَّر في توليريديمي مع دومار كاربي."
+ },
+ "d3afaf6a9d9a": {
+  "en": "The pelt.",
+  "t": "الفراء."
+ },
  "d3bcf0b1ac65": {
   "en": "An adult Medgarupa is 100 to 250 cm long.",
   "t": "يبلغ طول ميدغاروبا البالغ من 100 إلى 250 سم."
@@ -3102,6 +3522,10 @@
  "d4d4721c833c": {
   "en": "<strong>Inspired by:</strong> Black Drum Fish.",
   "t": "<strong>مستوحى من:</strong> سمكة الطبل السوداء."
+ },
+ "d515d1cd2a6c": {
+  "en": "Tremor: feels anything moving through the mud, and shakes the bottom to flush prey out of it.",
+  "t": "رجفة: يحسّ بأيّ شيء يتحرّك في الطين، ويهزّ القاع ليُخرج الفريسة منه."
  },
  "d54541b61ec3": {
   "en": "Rare; bad luck to eat.",
@@ -3227,6 +3651,10 @@
   "en": "An adult Samiena is 150 to 350 cm long.",
   "t": "يبلغ طول ساميينا البالغ من 150 إلى 350 سم."
  },
+ "dbcc21d92a65": {
+  "en": "The saw.",
+  "t": "المنشار."
+ },
  "dc93e9630185": {
   "en": "Rusiara Oil",
   "t": "زيت روسيارا"
@@ -3347,6 +3775,10 @@
   "en": "Tusks (like the Bagarisa's).",
   "t": "الأنياب (مثل أنياب باغاريسا)."
  },
+ "e5273505a0ad": {
+  "en": "Inspired by: The utopiec/topielec of Slavic folklore (a drowned man who drags people under), the root of the Witcher 3's drowners; the mudskippers of Malaysian mangroves (Deovandski has fished in Langkawi).",
+  "t": "مُستلهم من: الأوتوبييتس/التوبييليتس في الفولكلور السلافي (غريق يجرّ الناس إلى الأعماق)، أصل الغرقى في ذا ويتشر 3؛ ونطّاطات الطين في غابات المانغروف الماليزية (اصطاد Deovandski في لنكاوي)."
+ },
  "e544d6844904": {
   "en": "The Deep: mid-Midwater, Otherside Strait, Newland Crossing.",
   "t": "ذا ديب: وسط ميد ووتر، ومضيق أذرسايد، ومعبر نيولاند."
@@ -3399,6 +3831,10 @@
   "en": "Inspired by: The Hafgufa of the Norse King's Mirror: a sea monster so big it was mistaken for islands, which belches food to draw fish into its open mouth. Modern science reads it as a trap-feeding whale. God of War Ragnarök has one too.",
   "t": "مُستلهم من: الهافغوفا في «مرآة الملك» النوردية: وحش بحري هائل حتى ظُنّ جُزرًا، يتقيأ الطعام ليجذب السمك إلى فمه المفتوح. يقرؤه العلم الحديث حوتًا يتغذى بالفخ. وفي God of War Ragnarök واحد أيضًا."
  },
+ "e75e3d4f8f65": {
+  "en": "Shed Skin: slips out of its skin when grabbed, leaving it behind as a decoy (like the Sanbi's lips).",
+  "t": "خلع الجلد: تنسلّ من جلدها إذا أُمسكت، وتتركه خلفها طُعمًا (مثل شفتي سانبي)."
+ },
  "e76195943c36": {
   "en": "A Buhraies subjugation experiment: the Buhraies took a few chakis (chickens) and transformed them into fanchakis. As usual, both escaped containment, but the chakis went extinct, eaten up by the fauna and the Lishies. Fanchakis breed fast (like rats), so they survived and spread like wildfire, even with the Lishies hunting them by the thousands.",
   "t": "تجربة إخضاع من البورايس: أخذ البورايس بضع تشاكي (دجاج) وحوّلوها إلى فانتشاكي. وكالعادة، هرب الاثنان من الاحتواء، لكن التشاكي انقرضت، التهمتها الحيوانات والليشيس. الفانتشاكي تتكاثر بسرعة (كالفئران)، فنجت وانتشرت كالنار في الهشيم، رغم أن الليشيس كانوا يصطادونها بالآلاف."
@@ -3414,6 +3850,14 @@
  "e80edef60f16": {
   "en": "Lansha is a Cruro favorite! So much so, you often can trade anything you want from them with a simple succulent chunk of grilled Lansha—or if the cruro is pretty savage, it will just snatch it from you, and your hand too! The meat's flavor is akin to goat or lamb. It takes getting used to, but once you do, it goes well with anything. Catching one and cooking it can be tricky if you don’t know what you’re doing. Their main defense is coating their bodies with a sour secretion that makes biting them impossible to stomach. Hunting them down requires skill to one-shot their brain, and even more skill to skin them and their sour glands.",
   "t": "اللانشا المفضلة لدى الكرورو! لدرجة أنك كثيرًا ما تستطيع مقايضة أي شيء تريده منهم بقطعة شهية من اللانشا المشوية، أو إن كان الكرورو متوحشًا جدًا، فسينتزعها منك، ويدك معها! نكهة اللحم تشبه لحم الماعز أو الضأن. تحتاج إلى وقت لتعتاد عليها، لكن ما إن تعتاد حتى تناسب أي شيء. قد يكون صيدها وطبخها صعبًا إن لم تكن تعرف ما تفعله. دفاعها الرئيسي أن تغطي أجسامها بإفراز حامض يجعل عضّها أمرًا لا يُطاق. صيدها يتطلب مهارة لإصابة دماغها بطلقة واحدة، ومهارة أكبر لسلخها وإزالة غددها الحامضة."
+ },
+ "e81a9d290a3c": {
+  "en": "Races ships.",
+  "t": "تسابق السفن."
+ },
+ "e83d3407d1be": {
+  "en": "Breathes air; walks on land for an hour or two.",
+  "t": "تتنفّس الهواء؛ تمشي على اليابسة ساعة أو ساعتين."
  },
  "e8614463f660": {
   "en": "Clever scavenger; follows ships for scraps.",
@@ -3547,6 +3991,10 @@
   "en": "Clever, about a Bagarisa's level. Curious about people.",
   "t": "ذكي، بمستوى باغاريسا تقريبًا. فضولي تجاه الناس."
  },
+ "ef4aa716fbdb": {
+  "en": "A big-eyed seal of the cold islets. When grabbed, it sheds its skin and slips away, and grows a new one over the next season.",
+  "t": "فقمة كبيرة العينين تعيش في الجزر الباردة الصغيرة. إذا أُمسكت، تخلع جلدها وتنسلّ هاربة، ثم ينمو لها جلد جديد خلال الموسم التالي."
+ },
  "ef97b49d1a9a": {
   "en": "<strong>Inspired by:</strong> Butterfly.",
   "t": "<strong>مستوحى من:</strong> الفراشة."
@@ -3554,6 +4002,10 @@
  "efb494ff2203": {
   "en": "Dugong (an aquatic mammal), with a wild boar's tusks and snout.",
   "t": "أطوم (حيوان ثديي مائي)، بأنياب الخنزير البري وخطمه."
+ },
+ "efbef4eda5f3": {
+  "en": "Patient bottom-feeder.",
+  "t": "سمكة قاع صبورة."
  },
  "efeba4d06d1f": {
   "en": "The <strong>Dugoshi</strong> is basically the sea's Bagarisa: a chubby, tusked sea-pig that roots up seagrass beds in Ganyrami Bay. It's gentle, it's slow, and it tastes amazing, which is a terrible combination if you're a Dugoshi. Ganyrami's fishermen guard their seagrass meadows like farmers guard their pigs. Ganyrami's thieves steal them like it, too.",
@@ -3583,6 +4035,10 @@
   "en": "<strong>Interface:</strong> Hair on legs.",
   "t": "<strong>الواجهة:</strong> الشعر على الأرجل."
  },
+ "f0a73100429c": {
+  "en": "Lakes and rivers. Thick around the Deltacross crossing.",
+  "t": "البحيرات والأنهار. كثيرة حول معبر دلتاكروس."
+ },
  "f0dc41e61097": {
   "en": "Unused parts of fish or fish not fit for human consumption are turned into fish meal.",
   "t": "الأجزاء غير المستعملة من السمك أو السمك غير الصالح للأكل البشري تُحوَّل إلى مسحوق سمك."
@@ -3603,13 +4059,29 @@
   "en": "Lyngame",
   "t": "لينغامي"
  },
+ "f193741a51dd": {
+  "en": "Inspired by: The selkies of Norse-Scottish folklore: seals that shed their skin to walk on land. The Sanbi's own lip-and-tail decoy is a cousin of this trick.",
+  "t": "مُستلهم من: السِّلكي في الفولكلور النوردي الإسكتلندي: فقمات تخلع جلدها لتمشي على اليابسة. وطُعم الشفتين والذيل لدى سانبي نفسه ابن عمّ لهذه الحيلة."
+ },
+ "f21f6e2a5cc1": {
+  "en": "Seijau young, Sabala-like fish and squid.",
+  "t": "صغار سيياو، وأسماك تشبه سابالا، وحبّار."
+ },
  "f31a6e290b27": {
   "en": "Carcasses, Hash ones included; sick and slow fish.",
   "t": "الجثث، والهاش منها؛ السمك المريض والبطيء."
  },
+ "f40537044294": {
+  "en": "The colorful ones, for buttons and trinkets.",
+  "t": "الملوّنة منها، للأزرار والحُليّ الصغيرة."
+ },
  "f44a0eda178d": {
   "en": "Flash School: the whole school flickers its stripes at once, so a predator loses which fish it was chasing.",
   "t": "سرب الوميض: يومض السرب كله بخطوطه دفعة واحدة، فيضيّع المفترس السمكة التي كان يطاردها."
+ },
+ "f45f3935d4d0": {
+  "en": "A sawfish with huge wing-fins. It loves to race ships, gliding beside them, until it tires and sinks back. Fishermen wait for it to tire.",
+  "t": "سمكة منشار بزعانف جناحية ضخمة. تحبّ مسابقة السفن، فتنزلق بجانبها حتى تتعب وتغوص عائدة. ينتظر الصيادون أن تتعب."
  },
  "f46e4c42c737": {
   "en": "Shrimp, larvae and other fish's eggs.",
@@ -3675,6 +4147,10 @@
   "en": "An adult Salauo is 15 to 40 cm long.",
   "t": "يبلغ طول سالاوو البالغ من 15 إلى 40 سم."
  },
+ "f7b273b531cc": {
+  "en": "Bites best in the cold.",
+  "t": "يعضّ أفضل ما يكون في البرد."
+ },
  "f8bfebcf4201": {
   "en": "<strong>Habitat:</strong> Throughout the four kingdoms; wild ones live on the plains around Forway City.",
   "t": "<strong>الموطن:</strong> في أنحاء الممالك الأربع؛ وتعيش البرية منها في السهول حول فورواي سيتي."
@@ -3702,6 +4178,10 @@
  "fafa015fc122": {
   "en": "Simple fish.",
   "t": "سمكة بسيطة."
+ },
+ "fb1408875cbf": {
+  "en": "Inspired by: The walrus of Norse seas (the Vikings traded walrus ivory); the cod of the North Atlantic that fed the Viking world.",
+  "t": "مُستلهم من: فظّ البحار الإسكندنافية (تاجر الفايكنغ بعاج الفظّ)؛ وسمك القد في شمال الأطلسي الذي أطعم عالم الفايكنغ."
  },
  "fb4053bcebed": {
   "en": "Dried, it still hums when blown into; sold as a musical whistle.",
