@@ -45,6 +45,7 @@
   * A Hash fish is about twice the size of the plain fish, and it bites the same all year. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Some markets buy one as a trophy. A Cruro will barter for a Hash fish, at about half the worth of the plain fish: not every Cruro wants to eat it.  
   * A handful of Hash fish and creatures get to legend status for a reason. The True Sanbi King is a legend of its own. (See World Lore Q&A › Sinoi the Fisherman, P5.)  
+  * Hash Flora that grows by the water ends up in it, and fishermen pull it up on their lines: the Hash Rakuja vine, the Hash Cocona, the Hash Steen stick and the Hash Lakata cap. Unfit to eat like all Hash Flora, so only scientists buy them, as curios. (See World Lore Q&A › Sinoi the Fisherman, Q16.)  
 * **Scientific History**  
   * Radiation Mutation  
 * **Habitat**  
@@ -58,6 +59,7 @@
       * Usually, single pieces of it (often the head) are torn off and brought back to prove the hunt was completed, because the meat and other body parts are usually too irradiated to be of any use.  
       * Hash creatures damage the ecology. One of the main reasons Forway pays for Hash fish, and for getting rid of Hash land creatures, is to preserve the peace and the ecology so that hunters and fishermen can continue their thing.  
       * Each embassy posts its own bounties on Hash creatures every day, paid on proof. It's not uncommon that adventurers also fish for Hash fish, especially the big ones lurking. (See World Lore Q&A › Sinoi the Fisherman, P2 and P5.)  
+      * A piece of a drowned Hash creature snagged on a fishing line, such as a Hash Wooly tuft, a Hash Winga feather or a Hash Egua hoof, counts as proof for those bounties like any other piece. (See World Lore Q&A › Sinoi the Fisherman, Q16.)  
     * **Cost**  
       * See Embassy Quests for more details.  
     * **Visual Reference**  
