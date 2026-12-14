@@ -4,7 +4,7 @@ in content/i18n/<lang>/. English stays the source; nothing in Legacy/ changes.
 How it works
 - After the build makes an English page, translate_page() splits it into segments: every element that holds text
   directly (a paragraph, heading, list item, button, label, caption, ...) plus a few attributes (alt, title,
-  aria-label, placeholder, the page description). Each segment is keyed by a short hash of its English HTML.
+  aria-label, placeholder, the photo viewer's data-caption/data-alt/data-date-label, the page description). Each segment is keyed by a short hash of its English HTML.
 - The translation of a segment is looked up by that hash. A segment with no translation stays in English, so a
   half-translated language still works.
 - English that doesn't change keeps its hash, so it is never translated twice. Only new or edited segments show up
@@ -37,7 +37,9 @@ CACHE = os.path.join(ROOT, '.i18n-cache')
 INVENTORY = os.path.join(CACHE, 'segments.json')
 
 SKIP_TAGS = {'script', 'style', 'svg', 'noscript', 'template', 'code', 'pre', 'textarea'}
-ATTRS = ('alt', 'title', 'aria-label', 'placeholder')
+# data-caption, data-alt, data-date-label: what the photo viewer shows as a gallery photo's caption (Blog), and a quiz picture's alt
+# (Deovandski/Deovandski#577).
+ATTRS = ('alt', 'title', 'aria-label', 'placeholder', 'data-caption', 'data-alt', 'data-date-label')
 SHARED_MIN_PAGES = 5          # a segment on at least this many pages lives in _shared.json
 INDEX_COVERAGE = 0.9          # a language version is offered (auto-select, search engines) once this much is translated
 ASSET_DIRS = ('media', 'css', 'js', 'fonts', 'data', 'icons')
