@@ -654,7 +654,7 @@ The game's issue #839: Itanema waits at home in Sanbi, and Sinoi sends her gifts
 
 **Answer**
 - Two toys, made all over Vraki: a **carved fish**, carved and painted like a fish from the waters where it was made, and a **rag doll**, dressed in the clothing of where it was made.
-- Each place's fish comes from its Fauna Habitat line (P13): Sanbi (Sanbi, Tastyleaf, Triangle), Karkoi (Deltacross), Kasabodi (Ganyrami Bay), Hotasol (Freeish), Zanfuku (Blood, Sweetlake), Trutawa (the Tolerideme Sea: Tolerideme, Wingarest, Waterfall), Rakili (Midridge).
+- Each place's fish comes from its Fauna Habitat line (P13): Sanbi (Sanbi, Tastyleaf, Triangle, Endlessfog), Karkoi (Deltacross), Kasabodi (Ganyrami Bay), Hotasol (Freeish), Zanfuku (Blood, Sweetlake), Trutawa (the Tolerideme Sea: Tolerideme, Wingarest, Waterfall), Rakili (Midridge).
 - Each doll's clothes come from the place's Clothing line in City.md or Kingdoms.md: Sanbi, Tastyleaf, Triangle, Freeish, Tolerideme, Blood, Forway, Ganyrami, Gandew and Sundeath.
 - Prices are the game's: ~12 Pearls for a carved fish, ~18 for a rag doll ("Itanema numbers looks good").
 
