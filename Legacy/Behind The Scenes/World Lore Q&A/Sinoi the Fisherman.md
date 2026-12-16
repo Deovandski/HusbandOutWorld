@@ -35,6 +35,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P13 | The 30 new fish, the five game fish in full, and the Food Chains | Applied |
 | P14 | Crafted from Junk: Braided Rope, Cut Bait, Rakuja Gel, White Ink and the hand-set Pearl Ring | Applied |
 | P15 | Cleaning the catch, land forage, new crafted items, new line junk with the Send Away Collar, and the Nari Gel shops | Applied |
+| P16 | Toys: carved fish and rag dolls from different places | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -641,6 +642,26 @@ The questions they answer:
 - Prices are the game tickets' first guesses, rounded to one figure, beside the lore's own (black ink ~5, white ink ~10, a toothbrush ~12). Q5 keeps the game's crafted buffs smaller than gear; the lore lines describe what each thing is, not its game numbers.
 
 **Credit:** the crafting, its rules and the World Lore it draws on are Deovandski's. Claude proposed the items from the lore's own lines, the wording and the prices, and he approved them.
+
+---
+
+## P16. Toys: carved fish and rag dolls from different places
+
+The game's issue #839: Itanema waits at home in Sanbi, and Sinoi sends her gifts by Winga mail from the towns he fishes. The first gift list was the AI's (a hair ribbon, a kite, a music box…), with nothing in the World Lore behind it.
+
+**Deovandski's decision** (2026-12-16, word for word, in the game's chat)
+> claim the lore. Carved fishes from different places. Rag dolls in different clothing. Itanema numbers looks good.
+
+**Answer**
+- Two toys, made all over Vraki: a **carved fish**, carved and painted like a fish from the waters where it was made, and a **rag doll**, dressed in the clothing of where it was made.
+- Each place's fish comes from its Fauna Habitat line (P13): Sanbi (Sanbi, Tastyleaf, Triangle), Karkoi (Deltacross), Kasabodi (Ganyrami Bay), Hotasol (Freeish), Zanfuku (Blood, Sweetlake), Trutawa (the Tolerideme Sea: Tolerideme, Wingarest, Waterfall), Rakili (Midridge).
+- Each doll's clothes come from the place's Clothing line in City.md or Kingdoms.md: Sanbi, Tastyleaf, Triangle, Freeish, Tolerideme, Blood, Forway, Ganyrami, Gandew and Sundeath.
+- Prices are the game's: ~12 Pearls for a carved fish, ~18 for a rag doll ("Itanema numbers looks good").
+
+**Applied**
+- *Natural and Crafted Resources.md › Household*, a new group after Kitchen/Dining Table, **Toys**: Carved Fish and Rag Doll, each with where its look comes from.
+
+**Credit:** the toys are Deovandski's call. Claude matched each place to its fish and its clothing from the lore's own lines, and wrote the wording.
 
 ---
 
