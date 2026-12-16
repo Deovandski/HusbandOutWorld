@@ -86,3 +86,7 @@ A new group after Junk & Treasure, Crafted from Junk: Braided Rope, Cut Bait, Ra
 ## Sinoi the Fisherman Q&A (2026-12-13, P15, issue #248)
 
 New Junk & Treasure entries (Cocona Shell, Loose Fost Stone, River Glass, Send Away Collar, Somebody's False Teeth, Someone's Picker, Soggy Bread Plate) and new Crafted from Junk entries (Black Ink, Botoruka Love Charm, Girdol Tea, Hotasol Lantern, Karkoi Scale Buttons, Luchuka Tooth Hook, Nutaranha Line, Rusiara Whistle, Tarukapa Charm, Topiela Pouch). Rakuja Gel is now made by a Nari Gel shop. No abridged copy of these entries yet; the page shows them as written. "Loose Fost Stone" is the AI's name for a found fost stone, to keep it apart from the Fost Stone entry.
+
+## Sinoi the Fisherman Q&A (2026-12-16, P16)
+
+A new group under Household, after Kitchen/Dining Table: Toys, with the Carved Fish and the Rag Doll (the author's answer on the game's issue #839). There is no abridged copy of these entries yet, so the page shows them as written. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P16).

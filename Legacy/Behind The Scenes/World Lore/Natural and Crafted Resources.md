@@ -221,6 +221,15 @@
 
 # 
 
+# **Toys**
+
+| Item | Isekai History | Cost/Item |
+| :---: | ----- | :---: |
+| **Carved Fish** A wooden fish, carved and painted like a fish from the waters where it was made: a Sanbi in Sanbi, Tastyleaf, Triangle and Endlessfog, a Karkoi in Deltacross, a Kasabodi around Ganyrami Bay, a Hotasol in Freeish, a Zanfuku in Blood and Sweetlake, a Trutawa in Tolerideme, Waterfall and Wingarest, a Rakili in Midridge. Children collect them from every place their parents go. (See World Lore Q&A › Sinoi the Fisherman, P16.) | **Wood, Ink/Dye** | \~12 Pearls |
+| **Rag Doll** A cloth doll dressed in the clothing of where it was made (see each city's and kingdom's Clothing): fish leather and a sailor bandana in Sanbi, Croro leather in Tastyleaf, triangle cuts in Triangle, white with colored embroidery in Freeish, colorful layers and a hat in Tolerideme, warm-weather hunting clothes in Blood, light and simple clothes for the muggy forest in Ganyrami, a heavy overdress in Gandew, Egyptian-themed clothes in Sundeath, a mix of every kingdom in Forway. (See World Lore Q&A › Sinoi the Fisherman, P16.) | **Cloth, Thread, Stuffing** | \~18 Pearls |
+
+# 
+
 # **\--Junk & Treasure--**
 
 ## What fishers pull out of the water besides fish. Most of it is junk; now and then, something someone lost. (See World Lore Q&A › Sinoi the Fisherman, P9.)
