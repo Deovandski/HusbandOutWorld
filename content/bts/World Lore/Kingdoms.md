@@ -366,7 +366,7 @@ They mastered building two- and three-story buildings, but techniques kept evolv
 - **Lime White Hotel:** a place to sleep at aquamarine level (a fancier hotel). Owned by locals. Nothing sets it apart: it is so bland that people often struggle to find it.
 - **The Biggest Catch:** a place to sleep at sapphire level. A block away from Sanbi's Fountain. Anyone can stay if they have the balls.
 
-**Sanbi's Castle:** three floors tall (one is the roof). A castle with three towers around it, equally spaced, surrounded by walls. The only known way in or out is in front of Sanbi's Fountain, and the door only opens when the guards outside open it. Above the guards in the Monarchy Room there's a drawing of the world map, and there's a bathroom somewhere on the first floor. The Forway clerk assigned to sketch Sanbi Castle had too much to drink the night he stayed.
+**Sanbi's Castle:** three floors tall (one is the roof). A castle with three towers, equally spaced in a row along its south side (Southwest, South and Southeast, as in Vol 1), all inside its walls. The only known way in or out is in front of Sanbi's Fountain, and the door only opens when the guards outside open it. Above the guards in the Monarchy Room there's a drawing of the world map, and there's a bathroom somewhere on the first floor. The Forway clerk assigned to sketch Sanbi Castle had too much to drink the night he stayed.
 
 ![][image43]
 
@@ -380,11 +380,11 @@ Eiri's office:
 
 ![][image47]
 
-**Sanbi's Castle Towers:** five floors tall (the fifth is the triangular top). All three stand inside the castle grounds.
+**Sanbi's Castle Towers:** five floors tall (the fifth is the triangular top). All three stand inside the castle grounds, in a row along the castle's south side.
 
 - **West** (also called the Southwest tower): the Soul Energy department's living quarters, offices and testing sites.
-- **South** (also called the Southeast tower): the Monarchy department's living quarters; Eori's room is on the 3rd floor.
-- **East:** guest bedrooms and storage. The main floor is a well-decorated living room of sorts, with toys, games, couches and boards scribbled with children's paintings.
+- **South** (the middle tower, Vol 1's south tower): the Monarchy department's living quarters; Eori's room is on the 3rd floor.
+- **East** (also called the Southeast tower, where Harry stays): guest bedrooms and storage. The main floor is a well-decorated living room of sorts, with toys, games, couches and boards scribbled with children's paintings.
 
 ![][image48]
 

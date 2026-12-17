@@ -1024,6 +1024,7 @@
 
 * **Isekai History**  
   * The main western city of the kingdom. Used as the frontier of exploration into the villages out west and unknown lands.  
+  * The town is split between the island in the center of the lake and the shore by the road. Lots of boats go back and forth between the two; there are no bridges, because of how big the lake is. (See World Lore Q&A › Lore Consistency, #298.)  
 * **Royalty/Politics**  
   * Similar to Blood  
 * **Relationships/Threats**  

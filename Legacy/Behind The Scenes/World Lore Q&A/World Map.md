@@ -47,7 +47,8 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M18 | The Dead Wozen to the east, and the missing Sanbi places | Applied; the X/Y are a first pass |
 | M19 | Midridge, a village north-west of Freeish | Applied |
 | M20 | Sanbi East, Dead Fish and Green Sea follow Vol 3's signpost | Applied; the X/Y are a first pass |
-| M21 | Sweetlake's points move to the town | Applied; the X/Y are a first pass |
+| M21 | Sweetlake's points: the town is split between the island and the road | Applied; the X/Y are a first pass |
+| M22 | The numbered lore places with no point yet | Applied; the X/Y are a first pass |
 
 ---
 
@@ -578,7 +579,7 @@ Lore Consistency, GitHub issue #278 (item 1). Vol 3's signpost (Paulin 83rd, Aru
 
 ---
 
-## M21. Sweetlake's points move to the town
+## M21. Sweetlake's points: the town is split between the island and the road
 
 Lore Consistency, GitHub issue #298 (item 1). Every landmark and inn marked `"in": "sweetlake"` sat on the lake's eastern shore by road circle 202 (around 372-396, 1408-1440), about 240 px (180+ km) east of the town at (150, 1520).
 
@@ -588,3 +589,23 @@ Lore Consistency, GitHub issue #298 (item 1). Every landmark and inn marked `"in
 - `content/world-map.json` › places, on the island's land just south of the town point (the town point sits on the bee): Sweetlake Embassy (205, 1585), Black Gold Trading (215, 1593), Sticky Floor Hostel (219, 1604), Black Mead Inn (195, 1575), Hive View Hotel (190, 1566), facing the hive. The same layout as before, kept clear of the water.
 - Places to Sleep › positions: rows 15 to 17 updated; Sticky Floor's "The road south of Black Gold Trading" became "South of Black Gold Trading", since no road reaches the island.
 - The X/Y are a first pass by the AI; move them with the X/Y picker if the town sits elsewhere on the art.
+
+**His follow-up** (2026-12-17, in the chat): "Let's have the town kind of be split between the center point in the island and by the road. It makes sense because there is a connection between the center and the road with lots of boat going back and forth. There are no Bridges because of how big the lake is."
+
+**Applied**
+- The town point stays on the island; the Embassy, Black Gold Trading, Sticky Floor Hostel, Black Mead Inn and Hive View Hotel go back to their first spots on the eastern shore, by the road. The Sweetlake Sting Hive (#1) gets its own point on the island (see the first-pass points below).
+
+---
+
+## M22. The numbered lore places with no point yet
+
+Lore Consistency, GitHub issue #308 (follow-up). The lore numbers places that the map file had no point for: Freeish's farms #1 to #14 (three of them already on the map without their numbers), Sundeath's Pharaohs #2, the Sweetlake Sting Hive #1, Tastyleaf's four Grounds and Old Fuhrair's Big Rock #2.
+
+**His answer** (2026-12-17, in the chat): place a first pass.
+
+**Applied**
+- `content/world-map.json` › places, each read off the number the author wrote on his tracking map (World Map Metadata.png): Governor State #1, Gyut Farming Guild #13 and Greenbread Farming Guild #14 get their numbers (the points already sat on them); Carbeyland #2 (1141, 1464), Farplace #3 (1094, 1458), Treetop #4 (1130, 1446), The Mill #5 (1178, 1427), Big Gyut #6 (1183, 1386), Sweet Siguash #7 (1241, 1396), Peaceful Life #8 (1219, 1425), Endland #9 (1200, 1454), Crossroads #10 (1291, 1404), Carbeyland #11 (1301, 1428), Lishies Eater #12 (1286, 1460); Tastyleaf's East Ground #1 (3271, 285), South Ground #2 (3259, 295), West Ground #3 (3245, 285); Pharaohs #2 (369, 998); Sweetlake Sting Hive #1 (185, 1533), on the island; Big Rock #2 (1338, 615).
+- Tastyleaf's North Ground #4 has no number on the tracking map: placed north of the tree (3258, 273).
+- Still open: the lore names two Freeish farms "Carbeyland" (#2 and #11).
+- The X/Y are a first pass; move them with the X/Y picker if needed.
+

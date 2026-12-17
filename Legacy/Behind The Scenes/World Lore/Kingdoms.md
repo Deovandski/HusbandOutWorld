@@ -657,6 +657,7 @@
 
 * \*Glass on the side ends too. No balcony.  
   * A castle with three adjacent towers around it. Separated by an equal amount of space.  
+    * The three towers stand in a row along the castle's south side, inside the walls: Southwest, South (the middle one) and Southeast, as in Vol 1. (See World Lore Q&A › Lore Consistency, #304.)  
     * Surrounded by walls   
     * The only known way in/out is in front of Sanbi’s Fountain. The door only opens when guards from the outside open it.  
     * Interior looks.  
@@ -677,9 +678,10 @@
     * West: Soul Energy department Living quarters \+ Offices \+ Testing sites.  
       * Also called the Southwest tower (Vol 1). (See World Lore Q&A › Lore Consistency, #304.)  
     * South: Monarchy department living quarters  
-      * Also called the Southeast tower (Vol 1). (See World Lore Q&A › Lore Consistency, #304.)  
+      * The middle tower: Vol 1's south tower. (See World Lore Q&A › Lore Consistency, #304.)  
       * Eori’s room \- 3rd floor.  
     * East: Guest bedrooms \+ Storage. Main Floor is a well-decorated living room of sorts, with toys, games, couches, scribbled-on boards with children's paintings, etc.  
+      * Also called the Southeast tower (Vol 1), where Harry stays. (See World Lore Q&A › Lore Consistency, #304.)  
     * ![][image48]
 
   * ### **Sanbi’s Fountain**

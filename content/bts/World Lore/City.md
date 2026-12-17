@@ -503,7 +503,7 @@ Statues of the land's beasts and fauna stand around, with eyes of pure Fost ston
 
 # Sweetlake
 
-The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands.
+The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands. The town is split between the island in the center of the lake and the shore by the road, with lots of boats going back and forth; there are no bridges, because of how big the lake is.
 
 #### Politics, society and culture
 
