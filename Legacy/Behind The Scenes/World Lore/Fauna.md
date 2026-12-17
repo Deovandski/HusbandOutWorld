@@ -341,7 +341,7 @@
 # **Lansha**
 
 * **Website Description**  
-  * **Lansha** is a Cruro favorite\! So much so, you often can trade anything you want from them with a simple succulent chunk of grilled Lansha—or if the cruro is pretty savage, it will just snatch it from you, and your hand too\! The meat's flavor is akin to goat or lamb. It takes getting used to, but once you do, it goes well with anything. Catching one and cooking it can be tricky if you don’t know what you’re doing. Their main defense is coating their bodies with a sour secretion that makes biting them impossible to stomach. Hunting them down requires skill to one-shot their brain, and even more skill to skin them and their sour glands.   
+  * **Lansha** is a Cruro favorite\! So much so, you often can trade anything you want from them with a simple succulent chunk of grilled Lansha—or if the cruro is pretty savage, it will just snatch it from you, and your hand too\! The meat's flavor is akin to Legunia or lamb. It takes getting used to, but once you do, it goes well with anything. Catching one and cooking it can be tricky if you don’t know what you’re doing. Their main defense is coating their bodies with a sour secretion that makes biting them impossible to stomach. Hunting them down requires skill to one-shot their brain, and even more skill to skin them and their sour glands.   
 * **Isekai History**  
   * A native of the cruro lands, sometimes found as far west as Waterfall, and up to Tastyleaf's hills. (See World Lore Q&A › Lore Consistency, #278.)  
 * **Scientific History**  
@@ -358,7 +358,7 @@
     * **Visual Reference**  
       * ![][image8]  
 * **Tastes Like**  
-  * Lamb/Goat  
+  * Lamb/Legunia (See World Lore Q&A › Lore Consistency, #271.)  
 * **Alimentation**  
   * Tree, leaves, and plants.  
 * **Intelligence**  
@@ -1119,7 +1119,7 @@
     * **Visual Reference**  
       * ![][image32]  
 * **Tastes Like**  
-  * Tuna  
+  * Shark: pungent, with a rougher texture. (See World Lore Q&A › Lore Consistency, #271.)  
 * **Alimentation**  
   * Gulps down smaller fish  
 * **Intelligence**  
@@ -1131,9 +1131,9 @@
     * None  
 * **Soul Energy Capabilities**  
   * **Interface**  
-    * Hair on head and chin  
+    * The gelatinous light organ in its head. (See World Lore Q&A › Lore Consistency, #271.)  
   * **Skills**  
-    * Sense Surroundings
+    * Ultrasonic vibrations that can tear your insides in the water; disrupting compasses and the sense of orientation; causing headaches. (See World Lore Q&A › Lore Consistency, #271.)
 
 # 
 
@@ -1281,7 +1281,7 @@
 * **Website Description**  
   * The **Luchuka** lies still in the reeds like a log with teeth, then it isn't a log anymore. Freeish grandmothers swear that if you catch one and let it go, it grants you a wish. Freeish fishermen swear that's how grandmothers lose fingers. It doesn't grant wishes. It does bite. Hard.  
 * **Isekai History**  
-  * The ambush hunter of the slow rivers. It waits in reeds and under banks, then strikes faster than the eye. Big ones take ducks, Wingas and the odd Karkoi as long as your arm. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * The ambush hunter of the slow rivers. It waits in reeds and under banks, then strikes faster than the eye. Big ones take waterbirds, Wingas and the odd Karkoi as long as your arm. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * An adult Luchuka is 50 to 140 cm long. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Caught by day, best at dawn and dusk. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Seasons, by how often it bites next to a normal day: spring ×1.3, fall ×1.2, winter ×0.8. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
@@ -2589,7 +2589,8 @@
   * A pork-deer-like mammal known for its meat not being too gamy. Tastes a bit earthy, with hints of mushroom.  
   * Famous for being resistant to bow attacks, as you need to shoot both of its hearts if you are going for an instant kill.  
     * One in the chest. Another in the gut as the gut has its special pathways that can also power the hind legs.  
-  * Musk that smells like a shrimp brine.  
+  * Musk that smells like a shrimp brine while it's alive; dead or rotting, it smells like a wet dog (Vols 1-2). (See World Lore Q&A › Lore Consistency, #271.)  
+  * A dark red mane runs down its back, with the musk glands at its base; the red crest at the tip of the tail is where the hot gust for its fireball builds up. (See World Lore Q&A › Lore Consistency, #271.)  
 * **Scientific History**  
   * Babirusa  
 * **Habitat**  
@@ -2765,7 +2766,7 @@
 # **Yuyta**
 
 * **Website Description**  
-  * Yuytas might look friendly to some, but they are not keen on human contact. If you poach a baby one from its mother, you might get a solid companion, but you wouldn't count on it. They are not as intelligent as cats, yet just as finicky. Their most desirable trait, aside from their tuna-like meat that has a faint freshly cut grass rather than oceanic notes, is the whiskers for nari gels, as with those, it allows you to see or feel stuff behind walls. They hang out in groups, and you can see them jumping about, enjoying their lives with their big plumpy butts for all to see. Hunters, and villagers at large, use these creatures' butts as a barometer for harvest quality. It's like what they say, "Winter's gonna suck ass when you see a flappy butt flapping on Fall\!"   
+  * Yuytas might look friendly to some, but they are not keen on human contact. If you poach a baby one from its mother, you might get a solid companion, but you wouldn't count on it. They are not as intelligent as Bagarisas, yet just as finicky. Their most desirable trait, aside from their tuna-like meat that has a faint freshly cut grass rather than oceanic notes, is the whiskers for nari gels, as with those, it allows you to see or feel stuff behind walls. They hang out in groups, and you can see them jumping about, enjoying their lives with their big plumpy butts for all to see. Hunters, and villagers at large, use these creatures' butts as a barometer for harvest quality. It's like what they say, "Winter's gonna suck ass when you see a flappy butt flapping on Fall\!"   
 * **Isekai History**  
   * A classic case of convergent evolution.  
 * **Scientific History**  
@@ -2781,10 +2782,10 @@
   * ### ![][image41]
 
 * **Tastes Like**  
-  * Chicken. Hard meat, only good for stew. Doesn’t freeze well.  
+  * Tuna. Hard meat, only good for stew. Doesn’t freeze well. (See World Lore Q&A › Lore Consistency, #271.)  
   * The smell was clean, mild, almost like fresh tuna, but lacking that distinct oceanic smell. Rather, it took a faint wet grass smell like being downwind from someone cutting grass.  
 * **Alimentation**  
-  * Grass  
+  * Grass, plus insects and grubs. (See World Lore Q&A › Lore Consistency, #271.)  
 * **Intelligence**  
   * Like a rabbit or so. Tends to be in groups.  
   * Tends to be defensive/run away. When you get close to it, it tends to hiss.   
@@ -2800,7 +2801,7 @@
     * Microwave detection (whiskers)  
       * Can spot objects in the walls/dirt. It’s like an infrared camera of sorts.  
   * **Skills**  
-    * ?
+    * Microwave detection: sees through walls and dirt. (See World Lore Q&A › Lore Consistency, #271.)
 
 # **Nykuma**
 
@@ -2970,7 +2971,7 @@
 # **Tarukapa**
 
 * **Website Description**  
-  * If an Egua won't cross a river, there's probably a **Tarukapa** in it. This grabby snapping turtle drags drinking animals under, and it's strong as hell, until you make it bow. Bow to a Tarukapa and it bows back, spills the water from the dish on its head, and goes weak as a kitten. Freeish teamsters bow at every ford. Just in case.  
+  * If an Egua won't cross a river, there's probably a **Tarukapa** in it. This grabby snapping turtle drags drinking animals under, and it's strong as hell, until you make it bow. Bow to a Tarukapa and it bows back, spills the water from the dish on its head, and goes weak as a newborn Bagarisa. Freeish teamsters bow at every ford. Just in case.  
 * **Isekai History**  
   * A snapping turtle with grabbing hands. It waits at fords and drags drinking animals (Eguas most of all) into the water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * It keeps water in a dish on its head. If the water spills, it loses its strength. It bows back when bowed to, and spills it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  

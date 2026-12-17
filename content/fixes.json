@@ -546,5 +546,17 @@
       "replace": "Cruroland",
       "why": "Spelling of Cruroland (World Lore Q&A › Lore Consistency, #270); a display fix so this line doesn't collide with #266's edit of it."
     }
+  ],
+  "Legacy/Public/fauna.md": [
+    {
+      "find": "akin to goat or lamb",
+      "replace": "akin to Legunia or lamb",
+      "why": "No goats or cats in Vraki (Vol 4 Draft 2, Q8); the author's ruling, World Lore Q&A › Lore Consistency, #271."
+    },
+    {
+      "find": "not as intelligent as cats, yet just as finicky",
+      "replace": "not as intelligent as Bagarisas, yet just as finicky",
+      "why": "No goats or cats in Vraki (Vol 4 Draft 2, Q8); the author's ruling, World Lore Q&A › Lore Consistency, #271."
+    }
   ]
 }

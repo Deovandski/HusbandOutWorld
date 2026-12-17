@@ -1,0 +1,16 @@
+# #271 Creatures: copied fields, smells, sizes and Earth animals
+
+Asked and answered 2026-12-17, in the chat. Issue: https://github.com/Deovandski/HusbandOutWorld/issues/271
+
+| # | Asked | His answer | Applied |
+|---|---|---|---|
+| 1 | Ptaina's Tastes Like, Intelligence, Interface and Skills were copied from the Sanbi and contradict its own description. | As proposed: tastes like shark (pungent, rough); Interface: a gel light organ in the head; Skills: ultrasonic vibrations, compass disruption, headaches. | Fauna › Ptaina. |
+| 2 | The Monica Swarm copies the Cinika's storm swarm ("Monarch"), against the loner, carrion-eating Monica. | As proposed: the swarm gathers at a large corpse; the storm-warning line goes back to Cinika; Reproduction points to Fauna › Monica. | Beasts › Monica Swarm. |
+| 3 | Sweet Sting: sexes, attack and diet told two ways; Black Mead missing from its products. | As proposed: females are the workers gathering pollen and sap, the smaller males have the stingers; adds the poisonous spit, nectar/pollen/sap, and Black Mead as a product. | Beasts › Sweet Sting. |
+| 4 | Bagarisa musk "wet dog" with glands at the "red mane" (Vols 1-2) vs Fauna's shrimp brine and tail crest. | Both smells: wet dog when dead or rotting, shrimp brine when alive; and mane and tail crest: Fauna gets the novels' dark red mane with the musk glands at its base, and the tail crest stays for the fireball. | Fauna › Bagarisa. |
+| 5 | Koalin is a Beast in Beasts.md but a Fauna herbivore in the spreadsheets. | Beast; move the sheets into the Beasts (Defensive) soul sheet and the Beast price sheet. | Formulas - Economy.xlsx: Koalin's price block moved to the Beast Base Price Calculator (Defensive). Formulas - Soul Energy.xlsx: with that workbook's other fixes (#280, #282), in one PR. |
+| 6 | Yuyta: tuna or chicken meat, an omnivore that eats only grass, "?" for skills it has. | Tastes like tuna; eats grass plus insects and grubs; Skills: microwave detection that sees through walls and dirt. | Fauna › Yuyta. |
+| 7 | Sucker Lady's habitat is "Hifuna", but it hunts in towns at night and comes from the shapeshifters west of Blood. | As proposed: towns and roads west of Blood into Freeish, at night. | Beasts › Sucker Lady. |
+| 8 | Sand Worms and Nari Worms "stop growing at this size", with no size. | His words: "From memory nari worms are bigger than sand worms. Propose numbers". Then truly massive Nari: Sand Worm ~4 m and ~300 kg, Nari Worm ~10 m and ~1,500 kg; the Adventurer sheet is updated to match. | Beasts › Sand Worms, Nari Worms; BeastFauna Adventurer Calculator (weights; Pearls/Body scaled with the weight, so the price per kg stays). |
+| 9 | Book 5 Bagarisas revive each other and "curse" fruit down with a spell. | Use their listed skills: "revives" becomes "Blood Heals the wounded one back up", and the fruit drop is a fireball or hot gust at the branches. | Arc #2 notes. |
+| 10 | Earth animals in in-world text after the "no goats, dogs, cats" ruling (Vol 4 Draft 2, Q8). | Swap the comparisons: Legunia for goat, Bagarisa for cat and kitten; Vol 3:809 stays as Harry's Earth memory. And no ducks either: "waterbirds" instead. | Fauna › Lansha, Yuyta, Tarukapa, Luchuka; the public Fauna page through content/fixes.json. |

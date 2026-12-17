@@ -135,7 +135,7 @@
     * Worms have both sexes.  
     * Every year, several worms are born  
   * **Other**  
-    * Grows indefinitely at about \~10cm/Year, but most stop growing at this size due to caloric intake restrictions versus energy to predate.   
+    * Grows indefinitely at about \~10cm/Year, but most stop growing at this size (about 4 m long and 300 kg) due to caloric intake restrictions versus energy to predate. (See World Lore Q&A › Lore Consistency, #271.)   
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Shell  
@@ -538,6 +538,11 @@
     * **Visual Reference**  
       * **![][image10]**
 
+  * ### **Black Mead**
+
+    * **Isekai History**  
+      * Mead brewed from Black Honey, drunk around Blood and Sweetlake. (See World Lore Q&A › Lore Consistency, #271.)  
+
   * ### **Sweet Sting Poison**
 
     * **Isekai History**  
@@ -547,19 +552,20 @@
 * **Tastes Like**  
   * Nutty, smoky, slightly sweet.  
 * **Alimentation**  
-  * Nectar  
+  * Nectar, pollen and tree sap. (See World Lore Q&A › Lore Consistency, #271.)  
 * **Intelligence**  
   * Instinctual and highly defensive of their natural spots.  
 * **Stats**  
   * **Reproduction**  
-    * Males are much smaller than females, and they do most of the work. Females defend the colony and gather pollen.  
+    * Females are the workers and gather pollen and sap; the smaller males have the stingers. (See World Lore Q&A › Lore Consistency, #271.)  
   * **Other**  
     * None.  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Mouth pinchers. Black flame emerges from the black stripes in the pinches.  
   * **Skills**  
-    * Launch a copy of the pinchers forward.
+    * Launch a copy of the pinchers forward.  
+    * Poisonous spit, accelerated to near-sonic speeds. (See World Lore Q&A › Lore Consistency, #271.)
 
 # 
 
@@ -610,7 +616,7 @@
 * **Scientific History**  
   * ?  
 * **Habitat**  
-  * Hifuna
+  * Towns and roads west of Blood into Freeish, at night. (See World Lore Q&A › Lore Consistency, #271.)
 
 * ## **Economic Value**
 
@@ -812,7 +818,7 @@
 * **Website Description**  
   * ?  
 * **Isekai History**  
-  * A swarm of Monarch butterflies that groups up and flees away from bad weather. The combination of their blue lights creates a wall of blue in the distance, signaling to anyone in the way to protect themselves from the incoming storm.  
+  * A swarm of Monica butterflies that gathers at a large corpse. (The storm-warning swarm is the Cinika's: see Fauna \> Cinika.) (See World Lore Q&A › Lore Consistency, #271.)  
   * They can devour a rotting corpse in a few hours, depending on the size of the swarm.  
 * **Scientific History**  
   * Butterfly Swarm  
@@ -830,7 +836,7 @@
   * Butterfly  
 * **Stats**  
   * **Reproduction**  
-    * Attacking certain trees for their sap.  
+    * See Fauna \> Monica. (See World Lore Q&A › Lore Consistency, #271.)  
   * **Other**  
     * None.  
 * **Soul Energy Capabilities**  
@@ -985,7 +991,7 @@
   * **Reproduction**  
     * Due to their size and longevity they rarely reproduce and generate offspring. When they do, it is at most three or four and it takes months for them to hatch.  
   * **Other**  
-    * Grows indefinitely, but seems to stop around this height due to caloric requirements.  
+    * Grows indefinitely, but seems to stop around this height (about 10 m long and 1,500 kg) due to caloric requirements. (See World Lore Q&A › Lore Consistency, #271.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Shell  
