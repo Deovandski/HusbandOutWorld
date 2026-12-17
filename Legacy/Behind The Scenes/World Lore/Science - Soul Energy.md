@@ -46,6 +46,7 @@ Website info triumphs here.
 * Soul Energy Quantity Detection  
   * See the Embassy badge for more information on how to find out how much Soul Energy they currently have.   
   * Touching the badge does not drain Soul Energy.  
+  * The badge shows the Soul Energy someone has right now, not their capacity: right after his summoning, Harry's reservoir was nearly empty, so his badge read low. (See World Lore Q&A › Lore Consistency, #261.)  
 * Soul Energy Recharge  
   * Soul energy is recharged through emotions & eating.  
   * On average, a single Nari’s worth of soul energy is replenished a day  
@@ -55,6 +56,8 @@ Website info triumphs here.
   * It varies by species/interface used. Some species can use their organs to sense soul energy, such as Darfaries/Wozefaries/Sorefaries.  
 * Soul Energy Tiers  
   * See Formulas \- Soul Energy
+  * Nobody alive today reaches Tier X on their own reservoir. Nari stones can push a caster past it, at a ruinous cost and risk (Gabiro fed his entire budget into the eleven balls of Vol 1). The formula sheets' "years to reach tier" is a theoretical capacity, not what someone can cast. (See World Lore Q&A › Lore Consistency, #261.)
+  * The ball on the soul ring is only a visual counter of the tier. For an elemental Create spell, General Power Effects is kg of element ×1000: about 100 kg at Tier I, 200 kg at Tier II, doubling every tier. (See World Lore Q&A › Lore Consistency, #261.)
 
 # 
 

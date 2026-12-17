@@ -212,6 +212,7 @@ Body Manipulation soul energy interface actions are rather easier to perform, bu
   * See General Power Effects  
     * \*Kg of mass affected  
   * Overall:  
+    * A rough guide for healing the whole body: a single localized injury can take less (Eiri set Kibe's broken neck at Tier III in Vol 1). (See World Lore Q&A › Lore Consistency, #261.)  
     * **Tier I:**   
       * Useful for bruises  
     * **Tier II:**    
@@ -326,7 +327,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image11]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # **Water VERB**
 
@@ -343,7 +344,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image12]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # 
 
@@ -362,7 +363,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image13]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
   
 
@@ -382,7 +383,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image14]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # **Steam VERB**
 
@@ -399,7 +400,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image15]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # 
 
@@ -418,7 +419,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image16]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # **Earth VERB**
 
@@ -435,7 +436,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image17]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # **Frozen Earth VERB**
 
@@ -452,7 +453,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image18]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # 
 
@@ -471,7 +472,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image19]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # 
 
@@ -490,7 +491,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image20]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # **Shock VERB**
 
@@ -507,7 +508,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image21]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # 
 
@@ -526,7 +527,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image22]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # **Ash VERB**
 
@@ -543,7 +544,7 @@ Material Manipulation is an experimental research branch from Darfaries with the
   * ![][image23]  
 * **Tiers**  
   * See General Power Effects  
-    * \*Cm
+    * \*Kg of element ×1000 (See World Lore Q&A › Lore Consistency, #261.)
 
 # 
 

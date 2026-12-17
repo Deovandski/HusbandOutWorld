@@ -99,14 +99,14 @@ Average recharge, in soul units a day:
 
 #### Measuring and sensing
 
-- **Your badge** shows how much soul energy you have right now: press your thumb on the base of its two thermometer-like gauges, and a red light rises along their scale. The numbers are soul energy tiers: 1 to 5 on the thin gauge, 6 to 10 on the thick one, spaced logarithmically, and the light maxes out at 10. Touching the badge doesn't drain any soul energy. Most people don't even check their soul reservoir on their badge day to day, and hardly anyone stops to think about what Tier X truly means. The curious ones usually become scientists.
+- **Your badge** shows how much soul energy you have right now: press your thumb on the base of its two thermometer-like gauges, and a red light rises along their scale. The numbers are soul energy tiers: 1 to 5 on the thin gauge, 6 to 10 on the thick one, spaced logarithmically, and the light maxes out at 10. Touching the badge doesn't drain any soul energy. Most people don't even check their soul reservoir on their badge day to day, and hardly anyone stops to think about what Tier X truly means. The curious ones usually become scientists. The badge shows what you have right now, not your capacity: right after his summoning, Harry's reservoir was nearly empty, so his badge read low.
 - **Sensing spells** depends on the species and the interface. Darfaries, Wozefaries and Sorefaries can sense soul energy with their own bodies, through their Darfaries veins.
 
 #### Tiers
 
-Spells come in tiers, from Tier I to Tier XVII, and each tier doubles the one before it: twice the power, twice as long (one hour at Tier I, two at Tier II, and so on), and twice the cost, in soul energy or in nari stones (one stone at Tier I, two at Tier II, four at Tier III…). Moving up to the next tier takes 20 casts at the current one.
+Spells come in tiers, from Tier I to Tier XVII, and each tier doubles the one before it: twice the power, twice as long (one hour at Tier I, two at Tier II, and so on), and twice the cost, in soul energy or in nari stones (one stone at Tier I, two at Tier II, four at Tier III…). Moving up to the next tier takes 20 casts at the current one. The ball that appears on the soul ring is only a visual counter of the tier.
 
-No Darfaries or human alive today can cast a Tier X spell, except maybe the Black Sapphires. The enormous soul energy of the upper tiers, especially Tier XV and above, belonged to the ancient species. What's left today is a leftover of it.
+No Darfaries or human alive today can cast a Tier X spell on their own reservoir, except maybe the Black Sapphires. Nari stones can push a caster past it, at a ruinous cost and risk: Gabiro fed his entire budget into the eleven balls of Vol 1. The formula sheets' "years to reach a tier" is a theoretical capacity, not what someone can cast. The enormous soul energy of the upper tiers, especially Tier XV and above, belonged to the ancient species. What's left today is a leftover of it.
 
 # Interfaces
 
