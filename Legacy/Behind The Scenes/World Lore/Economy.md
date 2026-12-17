@@ -13,25 +13,31 @@
 
 # **Economical Regions**
 
+* Cruro, Aldemeri and Hifuna belong to no region. (See World Lore Q&A › Lore Consistency, #300.)
+
 * ## **Freeish Region**
 
   * This region consists of Forway, Triangle, Deltacross, Freeish, Blood, Sweetlake, Sundeath, and any other village within its shared boundaries.  
+    * Also Ganyrami, Cocona Island and Midridge. (See World Lore Q&A › Lore Consistency, #300.)  
   * Members of this region focus on exporting a ton of flora and fauna.
 
 * ## **Gandew Region**
 
   * This region consists of Forway, Flatland, Gandew, Sundeath, and any other village within its shared boundaries.  
+    * Also Fuhrair and Old Fuhrair. (See World Lore Q&A › Lore Consistency, #300.)  
   * Members of this region focus on exporting minerals, Wooly, and chitin.
   * Sundeath is a border city: it trades at home price in both the Freeish and the Gandew regions, so the Sayna it exports pays no shipping into either. (See World Lore Q&A › Lore Consistency, #258.)
 
 * ## **Sanbi Region**
 
   * This region consists of Forway, Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, and any other village within its shared boundaries.  
+    * Also Endlessboil and Sandwich. (See World Lore Q&A › Lore Consistency, #300.)  
   * Members of this region focus on exporting Sanbi, fish-related products, etc.
 
 * ## **Tolerideme Region**
 
   * This region consists of Forway, Tolerideme, Waterfall, Tastyleaf, Wingarest, and any other village within its shared boundaries.  
+    * Also Bahyum. (See World Lore Q&A › Lore Consistency, #300.)  
   * Members of this region focus on exporting Domar Carbey, Wood People, and Wingas.
 
 # 

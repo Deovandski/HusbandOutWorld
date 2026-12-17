@@ -32,14 +32,14 @@ The full numbers are in the [Economy spreadsheet](Legacy/Behind%20The%20Scenes/S
 
 # Economical Regions
 
-Forway is part of all four regions, and so is any village within a region's shared boundaries. A few cities sit in two. Sundeath is a border city: it trades at home price in both the Freeish and the Gandew regions, so the Sayna it exports pays no shipping into either.
+Forway is part of all four regions, and so is any village within a region's shared boundaries. A few cities sit in two (Waterfall, Tastyleaf, Sundeath and Triangle), and Cruro, Aldemeri and Hifuna belong to none. Sundeath is a border city: it trades at home price in both the Freeish and the Gandew regions, so the Sayna it exports pays no shipping into either.
 
 | Region | Members | Mainly exports |
 |---|---|---|
-| Freeish | Forway, Triangle, Deltacross, Freeish, Blood, Sweetlake, Sundeath | A ton of flora and fauna |
-| Gandew | Forway, Flatland, Gandew, Sundeath | Minerals, Wooly and chitin |
-| Sanbi | Forway, Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog | Sanbi, fish-related products, etc. |
-| Tolerideme | Forway, Tolerideme, Waterfall, Tastyleaf, Wingarest | Domar Carbey, Wood People and Wingas |
+| Freeish | Forway, Triangle, Deltacross, Freeish, Blood, Sweetlake, Sundeath, Ganyrami, Cocona Island, Midridge | A ton of flora and fauna |
+| Gandew | Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair | Minerals, Wooly and chitin |
+| Sanbi | Forway, Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich | Sanbi, fish-related products, etc. |
+| Tolerideme | Forway, Tolerideme, Waterfall, Tastyleaf, Wingarest, Bahyum | Domar Carbey, Wood People and Wingas |
 
 # Balls Currency › Isekai History
 
