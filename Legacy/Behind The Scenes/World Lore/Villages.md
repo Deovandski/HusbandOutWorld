@@ -1,3 +1,52 @@
+# **\--Forway Villages--**
+
+# **Lakeeye**
+
+* **Isekai History**  
+  * Village Southeast of Forway, near Likenia.
+
+* ## **Food/Drink**
+
+  * ### None
+
+    * None  
+* **Visual Reference**  
+  * ![][image21]
+
+# 
+
+# **Likenia**
+
+* **Isekai History**  
+  * Village to the west of Northpoint. Founded by a would-be food of the Lishies, but the village never exploded in size for whatever reason  
+  * Hosts a lighthouse
+
+* ## **Food/Drink**
+
+  * ### None
+
+    * None  
+* **Visual Reference**  
+  * ![][image2]
+
+# **Long Bridge**
+
+* **Isekai History**  
+  * Village between Sanbi and Forway. Back in the day, traversing the river was a necessity, so a village was formed around this resting point.  
+  * The Village Elder is Tomanius. Caring type of older guy.
+  * Long Bridge Rest is the original resting point the village formed around, now a road inn on the Forway to Sanbi road. Elder Tomanius has a hand in it, by owning a small percentage of it. (See World Lore Q&A › Places to Sleep, Q33.)
+
+* ## **Food/Drink**
+
+  * ### None
+
+    * None  
+* **Visual Reference**  
+  * Four times as long as the ref. Kinda close to the one from Skyrim.  
+  * ![][image22]
+
+# 
+
 # **\--Freeish Region--**
 
 # **Banhia**
@@ -604,53 +653,6 @@
     * None  
 * **Visual Reference**  
   * ![][image21]
-
-# 
-
-# **Lakeeye**
-
-* **Isekai History**  
-  * Village Southeast of Forway, near Likenia.
-
-* ## **Food/Drink**
-
-  * ### None
-
-    * None  
-* **Visual Reference**  
-  * ![][image21]
-
-# 
-
-# **Likenia**
-
-* **Isekai History**  
-  * Village to the west of Northpoint. Founded by a would-be food of the Lishies, but the village never exploded in size for whatever reason  
-  * Hosts a lighthouse
-
-* ## **Food/Drink**
-
-  * ### None
-
-    * None  
-* **Visual Reference**  
-  * ![][image2]
-
-# **Long Bridge**
-
-* **Isekai History**  
-  * Village between Sanbi and Forway. Back in the day, traversing the river was a necessity, so a village was formed around this resting point.  
-  * The Village Elder is Tomanius. Caring type of older guy.
-  * Long Bridge Rest is the original resting point the village formed around, now a road inn on the Forway to Sanbi road. Elder Tomanius has a hand in it, by owning a small percentage of it. (See World Lore Q&A › Places to Sleep, Q33.)
-
-* ## **Food/Drink**
-
-  * ### None
-
-    * None  
-* **Visual Reference**  
-  * Four times as long as the ref. Kinda close to the one from Skyrim.  
-  * ![][image22]
 
 # **Northpoint**
 
