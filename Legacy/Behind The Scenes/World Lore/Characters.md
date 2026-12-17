@@ -3418,7 +3418,7 @@
   * Loves Steen way too much.  
   * He likes fried foods, and Greenbread beans like nobody else.  
 * **Isekai History (Prior to Story)**  
-  * A simple man, with a simple life. His wife died early on, and without much resources, he decided that he wanted more for his only daughter. He seeked an audience with Nefeterteri and she arranged for Itanema to have a better life at the cost of Sinoi doing anything she wanted.  
+  * A simple man, with a simple life. His wife died early on, and without much resources, he decided that he wanted more for his only daughter. He seeked an audience with Neferteri and she arranged for Itanema to have a better life at the cost of Sinoi doing anything she wanted.  
   * He lived in Sanbi East. (See World Lore Q&A › Sinoi the Fisherman, Q1.)  
   * Around 1015 A.G., when Itanema was 3, Sinoi made his living as a fisherman out of Sanbi, with a light rod and 25 Pearls to his name.  
   * He fished from the docks first, then bought his way up: a rowboat, a sail skiff, then a Sanbi fishing boat for the open sea and the islands.  
@@ -3448,7 +3448,7 @@
 # **Perderhora Endlessfog**
 
 * **Website Description**  
-  * **Perderhora (?)** is an unknown person or a passive beast. The jury is still out because even catching a glimpse of him nowadays is rare. Like a scaredy cat, he avoids contact at all costs. If you see a pair of feet sticking out of the ground as you hike around deep in the forests northwest of Forway, then you likely spotted a dead person disposed of by a gang or him sleeping in a burrow. Either way, better leave him be as the few people who still know him, or more likely know of him from hearing or reading recorded history, is that he was a famous attraction of Manhia’s Crazy Circus. Focus on “was” because a group of members from Pussy Power attacked the caravan as it was passing near Dealtacross.  
+  * **Perderhora (?)** is an unknown person or a passive beast. The jury is still out because even catching a glimpse of him nowadays is rare. Like a scaredy cat, he avoids contact at all costs. If you see a pair of feet sticking out of the ground as you hike around deep in the forests northwest of Forway, then you likely spotted a dead person disposed of by a gang or him sleeping in a burrow. Either way, better leave him be as the few people who still know him, or more likely know of him from hearing or reading recorded history, is that he was a famous attraction of Manhia’s Crazy Circus. Focus on “was” because a group of members from Pussy Power attacked the caravan as it was passing near Deltacross.  
 * **Race**  
   * Buhraies  
 * **Birthday**  

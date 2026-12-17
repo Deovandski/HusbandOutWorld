@@ -755,7 +755,7 @@ The game-over ending can't be canon either way, since Itanema is alive in 1039 A
 - That is how Sinoi ended up working for Queen Neferteri: it was a way for him to pay up the debt and give the best future for his daughter.
 
 **Already in the World Lore**
-- *Characters.md › Sinoi › Isekai History:* "He seeked an audience with Nefeterteri and she arranged for Itanema to have a better life at the cost of Sinoi doing anything she wanted."
+- *Characters.md › Sinoi › Isekai History:* "He seeked an audience with Nefeterteri [sic] and she arranged for Itanema to have a better life at the cost of Sinoi doing anything she wanted."
 - *Characters.md › Itanema › Isekai History:* "Went to school due to Sinoi signing a contract with Neferteri in exchange to him becoming a close informant/contractor with sealed lips."
 
 **Proposal**

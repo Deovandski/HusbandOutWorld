@@ -22,7 +22,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * Huneo is torn in his morality: on the one hand, he was invading her privacy, but on the other, he found a hint of Gabiro’s research and that she was trying to hide it.  
   * Huneo ends up talking to Neferteri about it; she sees it as an opportunity to get rid of him.
 
-* ## Juno Triangle Amethyst-Adventurer
+* ## Juno Triangle Trader (he poses as an adventurer at times) (See World Lore Q&A › Lore Consistency, #270.)
 
   * Itagiba might have sired children under a fake name a long time ago (before he met Neferteri) He wants to find out who they are and how they are.
 
@@ -62,7 +62,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
       * Another girl takes the entire bag and walks out of the room. “Your money stays; you two get out right now.”  
   * Harry & Embassy Guy waiting out in the city for Forway guards to pass by  
   * The guy teaches Harry the power of Forway.  
-  * Forway Guards pass by and take them by horseback to Sanbi  
+  * Forway Guards pass by and take them by egua-back to Sanbi  
   * Has to find his way back to Sanbi.  
   * Forway Guards were attacked by Wozen because of Harry’s BO  
   * The guards & Harry defeat the wozens and cook it for dinner to save money.  
