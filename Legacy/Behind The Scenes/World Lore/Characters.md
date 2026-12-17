@@ -725,7 +725,7 @@
   * Magi’s Little Brother  
   * Looks like a Wozefaries, but younger  
   * Born and raised in Blood City, wants to become a historian (instead of hunter as Fernan’s adventuring stories were not as interesting as Akemi’s history lessons.), especially when it came to the blood and guts aspect.  
-  * Currently at Fundamental School getting ready to specialize in becoming a Historian.  
+  * Currently at Fundamental School getting ready to specialize in becoming a Historian. He tells people bookkeeping, the safe job. (See World Lore Q&A › Lore Consistency, #274.)  
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
@@ -1505,8 +1505,7 @@
   * Her capacity was not up to expectation, but with her manipulation abilities, she was able to squeeze through her education top of the class.  
   * One day Eiri saw her (still early on in her career), and hired her on the spot for her abilities as a near perfect maid for Sanbi.  
     * 1038 A.G. Asa 77th Eiri found and hired her.  
-    * 1038 A.G. Asa 83th she passed through her parents' place to sleep on the way to Sanbi Kingdom.  
-    * It turned out to be a bit more complicated than that but oh well.  
+    * 1038 A.G. Asa 83th she passed through Long Bridge on the way to Sanbi Kingdom, without visiting her parents. (See World Lore Q&A › Lore Consistency, #274.)  
   * In Vol 4 she carries Harry from the hideout near Dead Fish to Forway South in eight days (1039 A.G. Paulin 83rd to 91st). (See World Lore Q&A › Vol 4 Draft 3, D5.) 65 km a day is a merchant's pace: she goes at a forced march, changing to fresh eguas at relays, and takes a river boat for part of the way. (See World Lore Q&A › Lore Consistency, #262.)  
   * Laura had her down for Sweetlake (Vol 3), but Emelia posts her to Sundeath instead: Emelia is giving her more trust to tackle a more lucrative info gathering. (See World Lore Q&A › Vol 4 Draft 3, D6.)  
 * **Stats**  
@@ -1570,12 +1569,12 @@
 * **Isekai History (Prior to Story)**  
   * Similar story to Arukia, but it was Laura herself that took an interest in her.   
     * Laura gave her flexibility, so she created a front for her true real business to assist with her dealings with Red Winga.  
-  * The name of her floral shop is Emelia’s Flowery Paradise in downtown Forway.  
+  * The name of her floral shop is Emelia’s Flowery Paradise in Southwest Forway. (See World Lore Q&A › Lore Consistency, #274.)  
   * Has informants along the Sundeath wagon route. In Vol 4 that is how she learns that Arukia, in her new Red Winga face, never passed. (See World Lore Q&A › Vol 4 Draft 3, D6.)  
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: 157cm  
+    * **Height**: 175cm (See World Lore Q&A › Lore Consistency, #274.)  
     * **Weight**: 66kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1757,7 +1756,7 @@
 # **Clodoveu Big-Gyut**
 
 * **Website Description**  
-  * **Clodoveu (984 A.G. Moacir 24th)** is the leader of Blue Wozen’s second squadron and more of a babysitter of two unruly kids than a bandit. He grew up with Clodoveu and Wilson back in Gyut. He was making his way to be just another apprentice after his parents sweated blood to pay to enroll him in fundamental education—but his constant daydreaming got him kicked out. His parents then kicked him out of the home soon after, and he stumbled through life, discovering himself as he did naughtier and naughtier things until Kozaku found and hired him. Feel free to say hi if you encounter him on his day off\! He is quite the gentleman to everyone. However, if you met him during his work *activities* then kiss your ass goodbye (in the literal sense if you're a twink, as he knows what he likes.)  
+  * **Clodoveu (984 A.G. Moacir 24th)** is the leader of Blue Wozen’s second squadron and more of a babysitter of two unruly kids than a bandit. He grew up with Marcus back in Gyut. He was making his way to be just another apprentice after his parents sweated blood to pay to enroll him in fundamental education—but his constant daydreaming got him kicked out of his apprenticeship. His parents then kicked him out of the home soon after, and he stumbled through life, discovering himself as he did naughtier and naughtier things until Kozaku found and hired him. Feel free to say hi if you encounter him on his day off\! He is quite the gentleman to everyone. However, if you met him during his work *activities* then kiss your ass goodbye (in the literal sense if you're a twink, as he knows what he likes.)  
 * **Race**  
   * Human & Darfaries  
 * **Birthday**  
@@ -1798,7 +1797,7 @@
   * He really likes putting food on the bodies of twinks and licking off it.  
 * **Isekai History (Prior to Story)**  
   * His mother is from Tolerideme, and his father is from Gandew. They had him in Freeish (Big-Gyut), so he experienced three different cultures, and ended up creating what he decides is best for himself.  
-  * He had fundamental education, but his constant daydreaming forced him into job hop, and was stuck in an apprentice role.  
+  * He had fundamental education, but his constant daydreaming forced him into job hop, and was stuck in an apprentice role. Wilson joined him later, in the Blue Wozens. (See World Lore Q&A › Lore Consistency, #274.)  
   * His parents kicked him off-home to experience the world, and maybe mature a bit. He quickly went hungry, and that was when Kozaku Forway noticed him, and brought him into the Blue Wozens. However, his daydream meant that he is basically a body in the team rather than someone who can bring forth tons of loot.  
 * **Stats**  
   * **Book \-**  
@@ -2821,7 +2820,7 @@
   * While at school, she took a few off-the-clock cooking lessons on how to warm up boy’s sausages, and one of them was an accountant.  
   * She fell in love with accounting instead of the boy, so she double graduated (1,036 A.G.).  
   * Coema knew she would grow into the role of King-maid, and gave her a chance as maid (1,036 A.G.).  
-  * Due to her outstanding knowledge, looks, and playfulness, she was promoted to King-Maid on the day before her birthday (1,038 A.G Asa 9th.) by her mother Coema.  
+  * Due to her outstanding knowledge, looks, and playfulness, she was promoted to King-Maid on the day before her birthday (1,038 A.G Asa 9th.): her mother Coema nominated her, and the royals voted. (See World Lore Q&A › Lore Consistency, #274.)  
   * 1038 A.G. Asa 77th Eiri found and hired Arukia on the drop of the hat when she passed by Forway.  
   * Since Vol 1, she is no longer as subservient. She has more sass and pushes back, and would do it again to protect the people she cares for. Neferteri can still get her to comply with sweet talk and moves that seem good for her maids (and Harry).  
   * As King-maid, she has no control over the general or the city guard.  
@@ -2847,7 +2846,7 @@
 
 # **Coema Sanbi Half-Cruro**
 
-(Coema Sanbi Like-Fish)
+(Coema Sanbi Like-Fish: Like-Fish is her birth guild; she took Half-Cruro later. (See World Lore Q&A › Lore Consistency, #274.))
 
 * **Website Description**  
   * **Coema (987 A.G. Paulin 29th)** was the previous Sanbi's King-maid. Under her ruling, the populace seemed to love her direct, no-bullshit attitude. Visiting male officers from other kingdoms also sang very high praises of the hospitality offered at Sanbi Castle. On the other, tax evaders hated her guts as she furiously found and punished them, possibly being able to do so due to her peculiar close relationship with Cruros throughout the years. Instead of retiring, she decided to sail away to Newland, presumably because she's a busybody.  
@@ -2890,11 +2889,11 @@
   * Does not like fatty foods.  
 * **Isekai History (Prior to Story)**  
   * Grew up in Sanbi.  
-  * Previous King-Maid before giving her position to Eiri.  
+  * Previous King-Maid before Eiri took her position.  
     * She was the one who created and standardized the Sanbi maid uniform.  
     * She met a lovely gentleman from Forway, and had Eiri. But time passed and their love extinguished.  
     * She was rather carefree with her maids, but to her credit it helped form a league of maids that are very loyal to Sanbi Kingdom.  
-  * Now she is retired, and helps out the city, and people, that she loves. Especially Cruros.  
+  * She was dismissed, then left for Newland; the story told in public is that she sailed away instead of retiring. Before that, she helped out the city, and people, that she loves. Especially Cruros. (See World Lore Q&A › Lore Consistency, #274.)  
   * Neferteri passionately dislikes her: Coema often challenged her authority and dismantled her mind games, more directly and intensely than Neferteri's cold, superior style.  
   * Moved to Newland. (See World Lore Q&A › Vol 4 Draft 2, Q23.)  
   * She is in Newland for a reason: she overstepped with Neferteri enough times to necessitate dismissal. (See World Lore Q&A › Vol 4 Draft 3, D1.)  
@@ -3606,7 +3605,7 @@
     * Fixed  
     * Calculating  
     * Uncharitable  
-    * Attached to her birth place. Does not like to travel  
+    * Attached to her birth place. Does not like to travel: she goes to Gandew only on business, and hates it. (See World Lore Q&A › Lore Consistency, #274.)  
 * **Likes/Dislikes**  
   * Prefers Sundeath over anything else. Hates being too humid, cold.  
   * Loves Lolish, specially preserved in sugar.  
@@ -4355,6 +4354,7 @@
   * Likes to be with her family, and do things together. Her wanderlust is not as strong as Laramy’s.  
   * She hates seafood ,or anything with a fishy taste. It makes her gag profusely.  
 * **Isekai History (Prior to Story)**  
+  * Alive and traveling with Dalila until the accident at the Magina farm: Harry, in his Hifuna beast form, killed them. (See World Lore Q&A › Lore Consistency, #274.)  
   * Grew up in Forway to several brothers and sisters. Parents were never home as they worked their asses off, so she developed a “figure it out” and “roll with the punches” instinct. She worked at a bar when she met Laramy, and the thought of traveling around with such a lovely man sparked her interested  
     * Also her worry of him being taken advantage of was part of it.  
 * **Stats**  
@@ -4414,6 +4414,7 @@
   * He loves meeting people.  
   * Hates arguments/fights.  
 * **Isekai History (Prior to Story)**  
+  * Alive and traveling with Dalila until the accident at the Magina farm: Harry, in his Hifuna beast form, killed them. (See World Lore Q&A › Lore Consistency, #274.)  
   * Born and raised in Broken-Tree to a family of friendly traveling merchants. Spent his life traveling around, and met Honati later in life in Forway.  
 * **Stats**  
   * **Book \-**  
