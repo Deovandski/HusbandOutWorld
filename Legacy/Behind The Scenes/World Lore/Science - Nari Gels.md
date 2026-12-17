@@ -324,7 +324,7 @@ Everyone buys these gels, with adventurers usually buying more than commoners. A
 * **Cost**  
   * **25\~35 Pearls for \~200g**
 
-## **Fake Skin (or Fake Eye or another body part)**
+## **Fake Skin, also called Fake Body (or Fake Eye or another body part)**
 
 **![image.png][image14]\*Replace feather with different blobs of human meat & skin**
 

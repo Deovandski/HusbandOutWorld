@@ -247,7 +247,7 @@ Made from ground nari with Wooly skin and Wooly gyut milk.
 | III (Regional) | Most of the body is covered. |
 | IV (Whole Body) | Full body coverage. Nails and fingertips become small hooves, and a tail appears. |
 
-## Fake Skin (or Fake Eye or another body part)
+## Fake Skin, also called Fake Body (or Fake Eye or another body part)
 
 Made from ground nari with human skin and meat from the target.
 

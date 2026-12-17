@@ -107,7 +107,7 @@ A village next to Bahyum; see Bahyum under Land for more, including the castle m
 
 # Broken Redtree
 
-North of Tolerideme. Wood People are forced into place, forming a wall with Fost Stone.
+North of Tolerideme. Broken-Tree is its short and badge form (Dalila Broken-Tree). Wood People are forced into place, forming a wall with Fost Stone.
 
 ![][image14]
 

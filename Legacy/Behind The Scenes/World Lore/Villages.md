@@ -262,6 +262,7 @@
 
 * **Isekai History**  
   * North of Tolerideme  
+  * Broken-Tree is its short and badge form (Dalila Broken-Tree). (See World Lore Q&A › Lore Consistency, #270.)  
   * Wood People are forced into place, creating a wall using Fost Stone.
 
 * ## **Food/Drink**

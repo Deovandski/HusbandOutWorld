@@ -44,6 +44,11 @@
       "find": "\nVol 4 Afterword - 2027\n",
       "replace": "\n## Vol 4 Afterword - 2027\n",
       "why": "Make the Vol 4 afterword a heading like the other three (requested by the author)."
+    },
+    {
+      "find": "Mitsuken ",
+      "replace": "Mitsukiven ",
+      "why": "Name typo: the illustrator is Mitsukiven (World Lore Q&A › Lore Consistency, #270)."
     }
   ],
   "Legacy/Behind The Scenes/Light Novel/Arc #1 - Dubious Contract/Vol 2 - Lab Soreno.md": [
@@ -56,6 +61,21 @@
       "find": "**\\[INSERT WORLD MAP HERE – WILL BE THE SAME EXACT SAME AS BOOK 1 AS IN EXPANDING THROUGH TWO PAGES, AND HAVING THE FOUR KINGDOMS WORLD MAP TITLE ABOVE IT\\]**\n\n",
       "replace": "",
       "why": "A layout note for the print edition, not part of the story (requested by the author)."
+    },
+    {
+      "find": "Darfaires handshake",
+      "replace": "Darfaries handshake",
+      "why": "Typo in the published novel, fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
+    },
+    {
+      "find": "Ceralin",
+      "replace": "Cerelin",
+      "why": "Typo in the published novel, fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
+    },
+    {
+      "find": "Nefeteri as she",
+      "replace": "Neferteri as she",
+      "why": "Typo in the published novel, fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
     }
   ],
   "Legacy/Public/graphiclight-novels.md": [
@@ -484,6 +504,47 @@
       "find": "Sorefaries can control their attitude at will.",
       "replace": "Sorefaries can control their altitude at will.",
       "why": "Typo (Races Q&A R4; World Lore Q&A › Lore Consistency, #259): altitude, not attitude."
+    }
+  ],
+  "Legacy/Behind The Scenes/Light Novel/Arc #1 - Dubious Contract/Vol 1 - Failed Experiment.md": [
+    {
+      "find": "Sora Sanbi Blue-glass",
+      "replace": "Sora Sanbi Blue-Glass",
+      "why": "Typo in the published novel, fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
+    },
+    {
+      "find": "Sora Sanbi Blue-Grass",
+      "replace": "Sora Sanbi Blue-Glass",
+      "why": "Typo in the published novel, fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
+    },
+    {
+      "find": "Yacamin’s husband",
+      "replace": "Yacamim’s husband",
+      "why": "Typo in the published novel, fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
+    },
+    {
+      "find": "Nefeteri’s footing",
+      "replace": "Neferteri’s footing",
+      "why": "Typo in the published novel, fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
+    }
+  ],
+  "Legacy/Behind The Scenes/Light Novel/Arc #1 - Dubious Contract/Vol 3 - Third Wheel.md": [
+    {
+      "find": "rotting away at Long-Bridge",
+      "replace": "rotting away at Long Bridge",
+      "why": "The village is Long Bridge (Long-Bridge is Arukia's badge name); fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
+    },
+    {
+      "find": "WHEN YOU GET TO LONG-BRIDGE",
+      "replace": "WHEN YOU GET TO LONG BRIDGE",
+      "why": "The village is Long Bridge (Long-Bridge is Arukia's badge name); fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
+    }
+  ],
+  "Legacy/Behind The Scenes/Light Novel/Arc #2 - Hifuna Beast.md": [
+    {
+      "find": "Curoland",
+      "replace": "Cruroland",
+      "why": "Spelling of Cruroland (World Lore Q&A › Lore Consistency, #270); a display fix so this line doesn't collide with #266's edit of it."
     }
   ]
 }

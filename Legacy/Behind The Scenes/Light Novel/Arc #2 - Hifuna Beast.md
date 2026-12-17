@@ -263,7 +263,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * Hiromi “Damm brohta\! Haven’t seen you since retired\!”  
   * “Still living the life? I’m good with adventure. Found whatI wanted.”  
   * “For fucking real? You actually found the juiciest pussy of the four kingdoms? Damm, brotha. Proud of ya\!”  
-  * They clash the hands, while further exchanging stories. Meanwhile, a sexually deflated Yacamin rolls her eyes, puts her hand on her pocket and throws a few amethyst in the table as she leaves.
+  * They clash the hands, while further exchanging stories. Meanwhile, a sexually deflated Yacamim rolls her eyes, puts her hand on her pocket and throws a few amethyst in the table as she leaves.
 
 # **Chapter 1 \- Black Magina**
 
