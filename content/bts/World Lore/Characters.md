@@ -556,11 +556,11 @@ The son of [Nailah](#nailah-rebula) and [Severino](#severino-rebula), raised in 
 
 # Clodoveu Big-Gyut
 
-His mother is from Tolerideme and his father from Gandew, and they had him in Freeish (in Big-Gyut), so he grew up with three cultures, and made his own mix of what he decided was best for him. He had a fundamental education, but his constant daydreaming kept him job-hopping, stuck as an apprentice. His parents kicked him out to see the world and maybe mature a bit. He went hungry fast, and that's when [Kozaku](#kozaku-forway) noticed him and brought him into the Blue Wozens. His daydreaming means he's basically just a body on the team, rather than someone who brings in lots of loot.
+His mother is from Tolerideme and his father from Gandew, and they had him in Freeish (in Big-Gyut), so he grew up with three cultures, and made his own mix of what he decided was best for him. He had a fundamental education, but his constant daydreaming kept him job-hopping, stuck as an apprentice. His parents kicked him out to see the world and maybe mature a bit. He went hungry fast, and ended up the older one, the minder, running with two kids, [Marcus](#marcus-big-gyut) and [Wilson](#wilson-big-gyut), for 5 to 7 years, until [Kozaku](#kozaku-forway)'s Blue Wozens poached the three of them together. His daydreaming means he's basically just a body on the team, rather than someone who brings in lots of loot.
 
 - **Race:** human and Darfaries.
 - **Birthday:** 984 A.G. Moacir 24th.
-- **Attracted to:** gay, into human and Wozefaries twinks.
+- **Attracted to:** gay, into human and Wozefaries twinks, and Woolies (burly, hairy men).
 - **Myers-Briggs:** INFP.
 - **Intelligence:** smart, but since he lives in his own world, he often fails to make himself heard.
 - **Habits:** neutral, despite his large, imposing build; often looks people up and down, sizing them up, and gets close to smell them too; keeps a straight face.
@@ -572,7 +572,7 @@ His mother is from Tolerideme and his father from Gandew, and they had him in Fr
 
 # Marcus Big-Gyut
 
-From Big-Gyut. He grew up in a poor household and ended up in a life of crime, since that seemed like the only option. A friend of [Clodoveu](#clodoveu-big-gyut)'s.
+From Big-Gyut. He grew up in a poor household and ended up in a life of crime, since that seemed like the only option. A friend of [Clodoveu](#clodoveu-big-gyut)'s: he and [Wilson](#wilson-big-gyut) ran with Clodoveu, the older one, for 5 to 7 years before the Blue Wozens poached the three of them together.
 
 - **Race:** human.
 - **Birthday:** 997 A.G. Moacir 49th.
@@ -588,7 +588,7 @@ From Big-Gyut. He grew up in a poor household and ended up in a life of crime, s
 
 # Wilson Big-Gyut
 
-The middle child of parents too busy with the younger kids and work to give him attention. A neighborhood friend talked him into stealing something, and he thought it was pretty cool: money for doing basically nothing (other than stealing). He was barely making ends meet when [Clodoveu](#clodoveu-big-gyut) got in touch and brought him into the Blue Wozens. One day he crossed paths with [Fernan](#fernan-blood-blue-flower-red-bone) and his Black Sapphire colleagues, and tried to steal Fernan's bow. He got his face punched to oblivion and back for it, so he used his memory, and his money, to recreate the bow as closely as he could.
+The middle child of parents too busy with the younger kids and work to give him attention. A neighborhood friend talked him into stealing something, and he thought it was pretty cool: money for doing basically nothing (other than stealing). He was barely making ends meet, running with [Marcus](#marcus-big-gyut) and [Clodoveu](#clodoveu-big-gyut) (the older one, their minder) for 5 to 7 years, when the Blue Wozens poached the three of them together. One day he crossed paths with [Fernan](#fernan-blood-blue-flower-red-bone) and his Black Sapphire colleagues, and tried to steal Fernan's bow. He got his face punched to oblivion and back for it, so he used his memory, and his money, to recreate the bow as closely as he could.
 
 - **Race:** human.
 - **Birthday:** 1019 A.G. Moacir 19th.

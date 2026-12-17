@@ -611,7 +611,7 @@ Not written yet: they talk about Eori.
 #### {WIP-maginafarmBoss}, the farm's boss, gets up after being slammed into the wall; Harry, seen from behind, is nearly spent
 
 - Everything is on fire. {WIP-maginafarmBoss} stands. "What the fuck are you?" Someone in the background: "Watch out!" A spell launches at Harry and {WIP-maginafarmBoss}, blinding them both for a moment. "You fucking arsehole!" His sight comes back, and he sees people stabbing Harry, driving him back.
-- "Hold him back!" He readies a Body Destroy spell. "GET OUT!" He launches it at Harry; it splashes on his belly, sending waves of liquefying flesh, bone and skin to the floor, surrounded by soul flame.
+- "Hold him back!" He readies a paralysis attack. "GET OUT!" He launches it at Harry; it splashes on his belly, and Harry's body locks up and drops to the floor, paralyzed, surrounded by soul flame. This farm boss breaks Black Magina's never-kill creed (the swords, the arrows), which is why Ryo can work out a deal with him.
 - Everyone steps back. {WIP-maginafarmBoss} stabs his sword into the floor. "Find out who sent—" Harry's soul flame lights up amid the pool of liquefied flesh. They see the pool splitting evenly. "There's something there!"
 
 #### A Bagarisa's body rises from the pile of goo
@@ -655,6 +655,8 @@ Not written yet: they talk about Eori.
 - Severino turns serious. He hears the forest fauna going crazy, and sees birds and other animals fleeing something to the north. "Dad?" Severino kneels to his son's level and grabs his shoulder. "Son, I need your help." Vitor puffs out his chest, ready. "Bring the bell to the center of the village and pound on it. Tell people to gather their fost stones and weapons."
 
 #### Rebula: men posted with weapons and fost stones; Takeo rides up on an Egua
+
+Takeo acts out of character in this book (cursing, joking, angling for credit) because he has been eating Hifuna Yabuca.
 
 - [Takeo](/lore/characters/#takeo-forway-tea-drinkers): "You guys playing fort, or what?" Severino: "You didn't hear?" Takeo's eyebrows bounce around as his day replays in his head. "Something about bandits?" "No! There was this loud screech, once, in the afternoon! We think it came from the north."
 - "That explains it, then. I came from Deltacross. Do you guys have any food to sell? I couldn't catch anything today." "Are the animals too spooked?" "Yeah! How did you know?" "Because I saw them fleeing." "So you guys are getting ready to flee too?"

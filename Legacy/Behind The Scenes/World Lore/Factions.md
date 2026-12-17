@@ -73,7 +73,7 @@
   * Black Magina: Whenever there's a demand for banned drugs, there will always be a business-savvy somebody to supply it. These people are the ones whose expertise is so great that they created an entire franchising model from it\! Whoever is at the top keeps collecting their cut from the back end while helping to set up new franchises in the countryside every year. Meanwhile, Forway has to issue quests to shut them down constantly, which is an excuse to allocate more taxpayer dollars to the quest system. That, in turn, are quests Aquamarine adventurers can expect to get yearly. It's a well-oiled machine, and everyone wins from it—except those who want to get high off Magina because it's too fucking expensive.  
 * **Isekai History**  
   * The most well-known faction behind Mind Enabler was banned by Forway.  
-  * They rose to “success” by never killing anyone. Rather, all their attacks are carried out through Nari gels, using Nagina to put everyone to sleep.  
+  * They rose to “success” by never killing anyone. Rather, all their attacks are carried out through Nari gels, using Magina to put everyone to sleep. (See World Lore Q&A › Lore Consistency, #292.)  
   * They have a strong credence of never killing anyone—no matter how problematic the person is.  
   * They operate on a Franchise Model to ensure a constant supply and to prevent other gangs from supplying Magina.  
 * **Area of operation**  
