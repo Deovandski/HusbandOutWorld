@@ -66,7 +66,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 - A new game starts in Sanbi with 25 Pearls (Deovandski, 2026-12-02) and a light rod.
 - Sinoi fishes from the shore, then from a rowboat, a sail skiff and a Sanbi fishing boat (a game proposal that is still open, its issue #43).
 - Travel is paid by the circle, at the Vraki campaign's price of passage on a merchant boat.
-- Places Sinoi never goes (Deovandski, 2026-12-03, its issues #131, #200, #204): Hifuna, Bahyum and Aldemeri are too dangerous for him; Fuhrair and Old Fuhrair too cold; Gandew, Sundeath and Endlessboil too hot.
+- Places Sinoi never goes (Deovandski, 2026-12-03, its issues #131, #200, #204): Hifuna, Bahyum and Aldemeri are too dangerous for him; Fuhrair and Old Fuhrair too cold; Gandew too hot. (Sundeath and Endlessboil were dropped from this list on 2026-12-12, the game's issue #708, so he can fish the Rakili and the Salauo; Lore Consistency #286.)
 
 **Already in the World Lore**
 - *Characters.md › Sinoi › Website Description:* "works miscellaneous jobs as he enjoys his retirement, but perhaps he is still paying off his debts after raising his daughter, Itanema, to have a better life."
@@ -789,6 +789,7 @@ In *Characters.md › Itanema › Isekai History*, add:
 - Things got bad enough that Itanema was captured closer to 1025 A.G.
 - Neferteri paid everything off around 1030 A.G.
 - The game still has the sharks take her at 3, in 1015 A.G. Whether the game changes to match is on the game's issue #268.
+- Resolved (Lore Consistency #286): the game changed (its issue #274, option B) to a threat in 1015 A.G., with the taking as the bad ending. In the lore, Neferteri freed Itanema when Sinoi signed (closer to 1025 A.G.) and paid the rest off around 1030 A.G.
 
 **Approval notes**
 - [x] Approved as written · [ ] Approved with changes · [ ] Rejected
