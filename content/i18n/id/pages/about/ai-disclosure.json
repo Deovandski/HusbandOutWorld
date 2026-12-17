@@ -89,7 +89,7 @@
  },
  "43de76ff3543": {
   "en": "<strong>Coded by the AI; nothing on it is written by the AI except the interface words.</strong> At every build it collects the dates already written in his files: the Story Chronology's subs, the characters' birthdays, every other date in the World Lore, dates said inside the novels, and lines that name a year. Each one is shown as his own line (or the sentence around it), with a link to where it is written. The months, weekdays and Earth dates come from his calendar workbook; the weekday of a date is counted, not written. A date with no year in the notes is shown in the story's year and says so.",
-  "t": "<strong>Dikodekan oleh AI; tidak ada yang ditulis AI di sana selain kata-kata antarmuka.</strong> Setiap kali build, ia mengumpulkan tanggal yang sudah tertulis di berkas-berkasnya: sub Kronologi Cerita, ulang tahun para tokoh, setiap tanggal lain di lore dunia, tanggal yang disebut di dalam novel, dan baris yang menyebut tahun. Masing-masing ditampilkan sebagai barisnya sendiri (atau kalimat di sekitarnya), dengan tautan ke tempat ia ditulis. Bulan, hari dalam seminggu, dan tanggal Bumi berasal dari buku kerja kalendernya; hari dari suatu tanggal dihitung, bukan ditulis. Tanggal tanpa tahun di catatan ditampilkan di tahun cerita dan disebutkan demikian."
+  "t": "<strong>Dikodekan oleh AI; tidak ada yang ditulis AI di sana selain kata-kata antarmuka.</strong> Setiap kali build, ia mengumpulkan tanggal yang sudah tertulis di berkas-berkasnya: subbab Kronologi Cerita, ulang tahun para tokoh, setiap tanggal lain di lore dunia, tanggal yang disebut di dalam novel, dan baris yang menyebut tahun. Masing-masing ditampilkan sebagai barisnya sendiri (atau kalimat di sekitarnya), dengan tautan ke tempat ia ditulis. Bulan, hari dalam seminggu, dan tanggal Bumi berasal dari buku kerja kalendernya; hari dari suatu tanggal dihitung, bukan ditulis. Tanggal tanpa tahun di catatan ditampilkan di tahun cerita dan disebutkan demikian."
  },
  "480d6113fe94": {
   "en": "<strong>Written by the AI:</strong> the app manifest, the icon generator (resizes and crops copies; the originals are only read), the service worker that keeps opened pages readable offline, and its offline notice.",
@@ -149,7 +149,7 @@
  },
  "626984cf8c33": {
   "en": "Deovandski's workbook: when and where every sub of Vol 1 to 4 happens (human).",
-  "t": "Buku kerja Deovandski: kapan dan di mana setiap sub Jilid 1 sampai 4 terjadi (manusia)."
+  "t": "Buku kerja Deovandski: kapan dan di mana setiap subbab Jilid 1 sampai 4 terjadi (manusia)."
  },
  "63938d803ab3": {
   "en": "content/site.json",
@@ -249,7 +249,7 @@
  },
  "962998685a9c": {
   "en": "Deovandski's idea (#202), his Time Keeper illustration, and his workbook <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (human).",
-  "t": "Ide Deovandski (#202), ilustrasi Time Keeper miliknya, dan buku kerjanya <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (manusia)."
+  "t": "Ide Deovandski (#202), ilustrasi penunjuk waktu miliknya, dan buku kerjanya <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (manusia)."
  },
  "98412b1e23d5": {
   "en": "Written by the AI: the page map that says which blog page and which original doc make up each website page.",
@@ -257,7 +257,7 @@
  },
  "99ff35e3221f": {
   "en": "<strong>The Vol 4 sheet was edited by the AI at his direction</strong> (December 2026): while fixing the Vol 4 Draft 3 checklist, he ruled on the dates and the AI typed them in, added the missing row for Chapter V sub 7, and filled in times and places from the draft. He then had the AI replace the older copy in Legacy with this one (\"it is now the correct version\"). Vol 1 to 3 are as he wrote them. The website reads the workbook at every build (<a href=\"tools/chronology.py\">tools/chronology.py</a>) and shows it as a grid with a tab per volume and a chapter tree (#202), in place of the blog's screenshots of the same tables. Nothing in the grid is written by the AI except the interface words (\"Expand all\", \"28 subs\").",
-  "t": "<strong>Lembar Jilid 4 disunting oleh AI atas arahannya</strong> (Desember 2026): saat membereskan daftar periksa Draf 3 Jilid 4, ia memutuskan tanggalnya dan AI mengetiknya, menambahkan baris yang hilang untuk Bab V sub 7, serta mengisi waktu dan tempat dari draf. Lalu ia menyuruh AI mengganti salinan lama di Legacy dengan yang ini (\"sekarang ini versi yang benar\"). Jilid 1 sampai 3 tetap seperti yang ia tulis. Situs web membaca buku kerja itu setiap kali build (<a href=\"tools/chronology.py\">tools/chronology.py</a>) dan menampilkannya sebagai kisi dengan satu tab per jilid dan pohon bab (#202), menggantikan tangkapan layar blog dari tabel yang sama. Tidak ada yang ditulis AI di kisi itu selain kata-kata antarmuka (\"Bentangkan semua\", \"28 sub\")."
+  "t": "<strong>Lembar Jilid 4 disunting oleh AI atas arahannya</strong> (Desember 2026): saat membereskan daftar periksa Draf 3 Jilid 4, ia memutuskan tanggalnya dan AI mengetiknya, menambahkan baris yang hilang untuk Bab V subbab 7, serta mengisi waktu dan tempat dari draf. Lalu ia menyuruh AI mengganti salinan lama di Legacy dengan yang ini (\"sekarang ini versi yang benar\"). Jilid 1 sampai 3 tetap seperti yang ia tulis. Situs web membaca buku kerja itu setiap kali build (<a href=\"tools/chronology.py\">tools/chronology.py</a>) dan menampilkannya sebagai kisi dengan satu tab per jilid dan pohon bab (#202), menggantikan tangkapan layar blog dari tabel yang sama. Tidak ada yang ditulis AI di kisi itu selain kata-kata antarmuka (\"Bentangkan semua\", \"28 subbab\")."
  },
  "9b209c48afe9": {
   "en": "Legacy/Public",
@@ -285,7 +285,7 @@
  },
  "a3d5c50e1eed": {
   "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
-  "t": "<strong>Dibuat drafnya oleh AI, dengan perubahan darinya.</strong> Garis tepi adalah data yang digambar halaman di atas peta dunia yang tidak diubah, bukan gambar baru: danau dan sungai ditelusuri mengikuti air di peta berdasarkan warna, batas laut adalah garis lurus di tengah-tengah antarwilayah, dan Danau-danau Hifuna adalah zona yang ia jelaskan. Laut Tolerideme, Teluk Freeish, Kolam Midridge, dan Danau-danau Hifuna adalah nama darinya; nama lain yang belum ada di lore dunia, batas, dan pita Hash adalah usulan AI, yang ia setujui pada 2026-12-06 dengan perubahan (Aldemeri Reach, empat pita dipindah). Jawabannya ada di <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>."
+  "t": "<strong>Dibuat drafnya oleh AI, dengan perubahan darinya.</strong> Garis tepi adalah data yang digambar halaman di atas peta dunia yang tidak diubah, bukan gambar baru: danau dan sungai ditelusuri mengikuti air di peta berdasarkan warna, batas laut adalah garis lurus di tengah-tengah antarwilayah, dan Danau-danau Hifuna adalah zona yang ia jelaskan. Laut Tolerideme, Teluk Freeish, Kolam Midridge, dan Danau-danau Hifuna adalah nama darinya; nama lain yang belum ada di lore dunia, batas, dan pita Hash adalah usulan AI, yang ia setujui pada 2026-12-06 dengan perubahan (Lengan Aldemeri, empat pita dipindah). Jawabannya ada di <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>."
  },
  "a4c92bca57be": {
   "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
@@ -309,7 +309,7 @@
  },
  "b0c09d55383e": {
   "en": "The palette comes from the Forway city emblem, the headings' Vraki script from the Vraki font (human). Body font: TeX Gyre Schola (GUST Font License), the same as the <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> site, cut down to the characters the site uses and renamed HOOW Schola by <a href=\"tools/fonts.py\">tools/fonts.py</a> (see <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>).",
-  "t": "Palet warna berasal dari lambang kota Forway, aksara Vraki pada judul dari fon Vraki (manusia). Fon isi: TeX Gyre Schola (GUST Font License), sama seperti situs <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>, dipangkas menjadi karakter yang dipakai situs ini dan diganti nama menjadi HOOW Schola oleh <a href=\"tools/fonts.py\">tools/fonts.py</a> (lihat <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>)."
+  "t": "Palet warna berasal dari lambang kota Forway, tulisan Vraki pada judul dari fon Vraki (manusia). Fon isi: TeX Gyre Schola (GUST Font License), sama seperti situs <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>, dipangkas menjadi karakter yang dipakai situs ini dan diganti nama menjadi HOOW Schola oleh <a href=\"tools/fonts.py\">tools/fonts.py</a> (lihat <a href=\"site/fonts/MANIFEST-hoow.txt\">site/fonts/MANIFEST-hoow.txt</a>)."
  },
  "b1a4d2780b07": {
   "en": "A short list of display-only corrections the build applies when it reads Legacy (for example, replacing dead Google Drive links and dropping a print-only table of contents). Each one says why. Legacy itself stays untouched.",
@@ -333,7 +333,7 @@
  },
  "beebd7043e2f": {
   "en": "The Time Keeper in the corner of every page (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)",
-  "t": "Time Keeper di pojok setiap halaman (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
+  "t": "Penunjuk waktu di pojok setiap halaman (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
  },
  "c39f6c800ffc": {
   "en": "content/summaries.json",
