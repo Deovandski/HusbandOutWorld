@@ -329,7 +329,7 @@
     * He still had to kill the adventurer to save face with the population, but he then began building connections and establishing a new base in what is now the Freeish Kingdom, as Paulin gave him all his connections.  
     * The king entrusted one of his closest allies (and mistresses) to spearhead the organization and granted her the position of Courtroom Scientist in the guise of “better war preparations.”  
   * In 650 A.G., the courtroom scientists of Gandew, Tolerideme, & Sanbi Kingdoms meet on this hidden base to discuss an overthrow plan.  
-    * Gandew: Asa the Powerful  
+    * Gandew: Asa the Powerful (the king's mistress; she was never crowned, so Gandew's no-women rule holds). (See World Lore Q&A › Lore Consistency, #294.)  
     * Tolerideme: Adrian From North Tolerideme  
     * Sanbi: Bijura Moacir  
     * They slowly conditioned the populace to accept what they were trying to do in order to instigate revolts.  

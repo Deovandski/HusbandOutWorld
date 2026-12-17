@@ -126,4 +126,4 @@ Created and iterated upon by the vanguard Gandew Kings to formalize trial by com
 
 * It must be decided through Gandew Duel, with only natural-born Darfaries being able to participate.  
 * The current King shall be healed between duels, but he is not responsible for healing any Darfaries who decide to stand up to the King during the festival.  
-* If a given Darfaries is able to kill the King, then he must rip out both tusks from the dead King to finalize the transition of power.
+* If a given Darfaries is able to beat the King, then he must rip out both of the King's tusks (killing is allowed) to finalize the transition of power. (See World Lore Q&A › Lore Consistency, #294.)

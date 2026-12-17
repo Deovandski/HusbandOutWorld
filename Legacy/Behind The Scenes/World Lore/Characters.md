@@ -2045,7 +2045,7 @@
   * Born and raised in Gandew Kingdom. One of the few to go outside based on self-interest, but his desire was to frolic with Wozefaries which is unusual for people like him.  
   * Rumors started to appear, and in order to quelch them, he decided to become King in order to do as he pleases.  
     * Specifically because the previous king was overly xenophobic.  
-  * He fought the previous king in the pit and barely won. King also gave the hand of his beautiful daughter for him to marry. He accepted to keep face, but deep inside he knew he wanted a Wozefaries to play with.  
+  * He fought the previous king in the King Fest and barely won. (See World Lore Q&A › Lore Consistency, #294.). King also gave the hand of his beautiful daughter for him to marry. He accepted to keep face, but deep inside he knew he wanted a Wozefaries to play with.  
   * As the years passed, he enacted rules more favorably to Darfaries such as allowing marriage to other species if they move out and never return.  
   * Satomi Gandew Queen grew suspicions of his “business encounters”, and eventually found him frolicing with lolis.   
   * She now always punches and breaks one of his tusks every time he is healed.  

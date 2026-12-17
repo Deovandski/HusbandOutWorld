@@ -148,7 +148,7 @@ Gandew Mountain is about 6 km tall. You have to travel above ground to Sundeath:
 
 #### Royalty and politics
 
-No royal markings: everyone should know who the leader is. The king is decided by challenging the previous king to a duel at King Fest; whoever rips out both of the previous king's tusks becomes the new king. If the defeated king has a daughter, he must give her away in marriage. A king's sons can't challenge their father, to prevent despotism and quid pro quo. The king is also the courtroom scientist, unless he appoints someone else (if he wants to, or cares just enough about Soul Energy). There's no queen: women can't fight for the king's spot.
+No royal markings: everyone should know who the leader is. The king is decided by challenging the previous king to a duel at King Fest; whoever rips out both of the previous king's tusks becomes the new king (killing is allowed, not required). If the defeated king has a daughter, he must give her away in marriage. A king's sons can't challenge their father, to prevent despotism and quid pro quo. The king is also the courtroom scientist, unless he appoints someone else (if he wants to, or cares just enough about Soul Energy). There's no ruling queen (the king's wife carries the title Queen), and women can't fight for the king's spot.
 
 #### Society
 
@@ -260,7 +260,7 @@ Names often lean toward Asian names, especially Chinese and Japanese. City names
 #### Festivals
 
 - **Weapon Fest:** every Adrian, to see who makes the toughest weapon in each category.
-- **King Fest:** every Asa, a major trial by combat among everyone who thinks they're worthy of the king's position. In ordinary fights, for fun or to the death, everyone is healed before every fight, and the loser has to "lick his wounds", or get someone to lick them. Challenging the king for the throne is different: there can be several challengers, so the king is healed between all their fights, but the challengers aren't. That stops an endless torrent of challenges from forcing the king off his throne by sheer attrition, breaking his spirit instead of beating him in a fair fight. The winner faces the king, and must rip out both of his tusks after killing him.
+- **King Fest:** every Asa, a major trial by combat among everyone who thinks they're worthy of the king's position. In ordinary fights, for fun or to the death, everyone is healed before every fight, and the loser has to "lick his wounds", or get someone to lick them. Challenging the king for the throne is different: there can be several challengers, so the king is healed between all their fights, but the challengers aren't. That stops an endless torrent of challenges from forcing the king off his throne by sheer attrition, breaking his spirit instead of beating him in a fair fight. The winner faces the king, and must rip out both of his tusks (killing is allowed).
 
 #### Burial
 
