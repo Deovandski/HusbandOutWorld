@@ -54,7 +54,7 @@ Their customs revolve around fauna, flora, beasts and nature in general: basical
 
   ![][image5]
 
-- **Cadioca with Fried Fish & Domar Gyut** (more common in the Soil group): fish breaded in Domar Gyut and fried, eaten with Cadioca and Basi Pulp. About 14 Pearls a meal.
+- **Cadioca with Fried Fish & Domar Gyut** (more common in the Soil group): fish breaded in Domar flour and fried, eaten with Cadioca and Basi Pulp. About 14 Pearls a meal.
 
   ![][image6]
 
@@ -396,7 +396,7 @@ Eiri's office:
 
 - **Sanbi's Dockyard (#1):** where ships are built and repaired.
 - **Old Wharf:** an old dock, now mostly used to bring smaller boats ashore, and by some eguas entering or leaving the river. A common place for Soul Send Away ceremonies.
-- **Ungandy's factory:** not far from the Old Wharf, best known for making deep blue, non-explosive nari bombs.
+- **Ungady's factory:** not far from the Old Wharf, best known for making deep blue, non-explosive nari bombs.
 - **Sanbi's Main Street Market (#2):** a thriving market on the main street, for trading all kinds of goods.
 - **Sanbi's Fish Drier Factory (#3):** a large factory with tons of glass greenhouses, where fish are dried in the sun, to make dried fish or to send to Waterfall City for fish meal. Scientists are often hired to speed up the drying.
 - **Sanbi's Fish Oil Extractor Factory (#4):** a large factory that extracts fish oil before the fish go to the Drier Factory. Scientists are often hired to cast Elemental Ice with the Darfaries interface, to winterize the oil while extracting it with ethanol.

@@ -162,7 +162,7 @@ The Buhraies created them by altering the souls of Yabuca trees, then confined t
 
   ![][image7]
 
-# Hifuna People
+# Hifuna Wood People
 
 See World Timeline. A variant of the Wood People that mutated enough, and became widespread enough, that it became its own thing. Scientists mostly agree that it got its own species name because what was once a Hash variant started to reproduce: that is when it grew distinct.
 
@@ -286,7 +286,7 @@ Much larger Wingas that lived in Wingarest: physically altered Wingas the Buhrai
 
 # Trunk People
 
-A mutated tree branch that sparked to life. They're very protective of their surroundings and will use their interface if they feel threatened. They communicate only by casting different colors of light, since they can't hear, and their hair is pollen. They live in the trunks of Live Wood trees. In and around the Freeish Kingdom, people often use them as public lights on large Soul Wood trees, and some use them inside their homes too. They can also be used as a seed, to plant the tree wherever the owner wants.
+A mutated tree branch that sparked to life. They're very protective of their surroundings and will use their interface if they feel threatened. They communicate only by casting different colors of light, since they can't hear, and their hair is pollen. They live in the trunks of Soul Wood trees. In and around the Freeish Kingdom, people often use them as public lights on large Soul Wood trees, and some use them inside their homes too. They can also be used as a seed, to plant the tree wherever the owner wants.
 
 - **Inspired by:** Mutated tree branches.
 - **Habitat:** The southwest.

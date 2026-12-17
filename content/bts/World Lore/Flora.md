@@ -603,7 +603,7 @@ Used to make beer, bread, and everything in between.
 
 # Domar Carbey
 
-A version of Carbey that one of the three smart sisters created by crossbreeding it with Wood People. Used to make beer, bread and everything in between, and more nutritious and tastier than Carbey.
+A version of Carbey that one of the three smart sisters created by crossbreeding it with Wood People. Used to make beer, bread and everything in between, and more nutritious and tastier than Carbey. Colloquially it's called Domar wheat, and Domar barley when hulled.
 
 - **Inspired by:** Wheat.
 - **Habitat:** The Buhraies Plains, in the Tolerideme Kingdom.

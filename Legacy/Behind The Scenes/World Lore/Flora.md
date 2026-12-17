@@ -519,7 +519,7 @@
 # **Hifuna Yabuca**
 
 * **Website Description**  
-  * See Beasts \-\> Hifuna People  
+  * See Beasts \-\> Hifuna Wood People  
 * **Isekai History**  
   * A further mutation from Wood Yabuca. Some call it the random fruit, since eating it can cause unpredictable effects on the user from the Walking Heartstone. Can send the person on a moody trip with emotions growing untamed. Can help in a desperate situation.  
     * If the person hits a “good” one, they will go berserk and rampage for days on before they pass out, if they don’t just drop dead. People who have done it in the past say the berserker feeling was like being in a trance, far better than any other nari gel.  
@@ -1260,6 +1260,7 @@
   * A version of the Carbey created by one of the three smart sisters by crossbreeding with Wood People.  
   * Used to make beer, bread, and everything in between.  
   * More nutritional than Carbey, and tastes better as well.  
+  * Colloquially called Domar wheat, and Domar barley when hulled. (See World Lore Q&A › Lore Consistency, #307.)  
 * **Scientific History**  
   * Wheat  
 * **Habitat**  

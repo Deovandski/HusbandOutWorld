@@ -177,7 +177,7 @@
   * Depends on experiment. Mindless\~Wolf  
 * **Stats**  
   * **Reproduction**  
-    * Through Soul Energy. All depends on Bayhum Castle  
+    * Through Soul Energy. All depends on Bahyum Castle (See World Lore Q&A › Lore Consistency, #307.)  
   * **Other**  
     * None  
 * **Soul Energy Capabilities**  
@@ -351,7 +351,7 @@
 
 # 
 
-# **Hifuna People**
+# **Hifuna Wood People**
 
 * **Website Description**  
   * **Hifuna People** are like the crazy cousin and are proof that Hifuna will fuck anyone up, including something as sturdy as a tree. They will slice and beat everything in their sight, including their own, to a mashed-potato consistency, then squat on top of it to absorb its nutrients. Wood People could also do that, but no one has seen them do it. It's a grim fate fighting these beasts; a Sapphire adventurer will have to be quick on its feet to evade how much soul energy Hifuna People pour into their interface—their attacks are much stronger than Wood People's, plus additional skills in the vines like making sonic booms, creating razor-sharp edges, and creating spikes that it launches towards you, not to be scoffed at. Don't forget the exploding branches too\! It can tear them off itself and chuck them toward you in desperation. On the plus side, Hifuna Yabucas sells well on the black market\! Not that we condone doing so, of course—  
@@ -731,7 +731,7 @@
   * A mutated tree branch that sparkled life. They are very protective of their surroundings and will use their interface if they feel threatened.  
   * They communicate only by casting different colors of light. They cannot hear.  
   * Their hair is pollen.  
-  * They live in trunks of Live Wood trees.  
+  * They live in trunks of Soul Wood trees. (See World Lore Q&A › Lore Consistency, #307.)  
   * Often used by people in the Freeish kingdom and around as a public light source on large Soul Wood trees.  
   * Some use it inside their homes as well.  
   * \*Usage as a seed to plant wherever the owner wants the tree.  

@@ -2739,7 +2739,7 @@
 
     * **Isekai History**  
       * It takes a while for them to be trained properly, but they are able to relay conversation over long distances without other humans hearing them due to their high pitched nature.  
-      * A hidden trick of the Hidden Sorenos gang.  
+      * A hidden trick of the Hidden Soreno gang.  
     * **Visual Reference**  
       * See above  
 * **Tastes Like**  

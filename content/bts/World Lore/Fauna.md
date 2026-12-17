@@ -572,7 +572,7 @@ Small mammals that eat insects and grain. They prefer insects, so in small numbe
 #### Economic value
 
 - **Hide/Fur**: Hide/fur, prepared by a butcher for artisans to work on; incredibly flexible to work with.
-- **Tamed Adult Soreno**: They take a while to train properly, but they can relay conversations over long distances without other humans hearing, because of their high pitch. A secret trick of the Hidden Sorenos gang.
+- **Tamed Adult Soreno**: They take a while to train properly, but they can relay conversations over long distances without other humans hearing, because of their high pitch. A secret trick of the Hidden Soreno gang.
 
 # Yuyta
 
