@@ -292,6 +292,8 @@ A kingdom, but with power split among four players in three departments:
 
 The department meeting is held every Freeday, or more often if needed. Like a standup, it brings together Neferteri, Itagiba, Eiri and Kibe: the King-Maid pre-writes the topics, reads them out and records the votes, and the Queen dismisses the meeting. Any of the four can be expelled if the other three agree, and any can retire whenever they want.
 
+**Succession:** the oldest child is heir by default, but the monarchy can pass over the heir.
+
 **Royal markings:** blue strands of hair.
 
 #### Relationships and threats

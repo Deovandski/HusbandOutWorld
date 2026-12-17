@@ -270,7 +270,7 @@
     * 1038 A.G. Paulin 98th Sunnulow  
   * Upon reaching the male, he put his drunken hand on her shoulder and congratulated him while asking for more tips.  
   * Yacamim was pissed beyond belief when he blurted it out he thought she was a man, and immediately tried to punch him. He ducked with his amazing reflex which led to a massive bar brawl. It ended in a draw, which under Gandew's duel law is a lifelong bond. (See World Lore Q&A › Lore Consistency, #295.) As he went to pick her up, they fell in love with each other’s awesomeness.  
-  * Will become the next King of Sanbi since Yacamim will be the queen. However, neither of them has such desire.  
+  * Expects to become the next King of Sanbi, since he expects Yacamim to be the queen. However, neither of them has such desire. (See World Lore Q&A › Lore Consistency, #296.)  
 * **Stats**  
   * **Book 2**  
     * **Age**: 45  
@@ -2405,7 +2405,7 @@
   * She loves to go out exploring and fighting.  
   * Currently engaged to Hiromi High-Gandew Tough-Hammer (See World Lore Q&A › Lore Consistency, #285.) after their duel during a The Dead Wozen Tavern brawl between the two ended in a draw. (See World Lore Q&A › Lore Consistency, #295.)  
     * 1038 A.G. Paulin 98th Sunnulow  
-  * Will become the next Sanbi Queen, but it is currently known as the “Manly Princess”  
+  * Expects to become the next Sanbi Queen, as the oldest, but it is currently known as the “Manly Princess”. (See World Lore Q&A › Lore Consistency, #296.)  
 * **Stats**  
   * **Book 2**  
     * **Age**: 24  
@@ -2537,7 +2537,7 @@
   * Due to her feminine appeal, she was slightly pressured by her mother to show more of a princess behavior  
     * This bottled up some of her inner demons that can still come out at a time, and because of Eiri it became a half-breed between Lewdness and anger  
     * As she grew up, she also took an interest in dissecting animals, and studying them. She then began creating Nari gels, but finding people to test was harder than before, especially without creating a fuss. Her mother aided this side of her by having her do this non-princess stuff far from the public eye.  
-  * She is pursuing to become a Courtroom Scientist since she loves Soul Energy interfaces, and has an innate ability for it. Will likely become the next Courtroom-Scientist-Apprentice. However, her mother wants her to become the next Queen instead.  
+  * She is pursuing to become a Courtroom Scientist since she loves Soul Energy interfaces, and has an innate ability for it. Will likely become the next Courtroom-Scientist-Apprentice. However, her mother wanted her to become the next Queen instead, until Vol 4 / Book 7, when Neferteri gave up and pushed the apprenticeship instead. (See World Lore Q&A › Lore Consistency, #296.)  
   * Purple hair. Doesn't wear gloves.  
   * Painted royal blue strands in her hair, the Sanbi royalty's marking, and pink eyes (Vols 1 and 3). (See World Lore Q&A › Lore Consistency, #276.)  
   * OCD and controlling like her mother, but far more into sexual perversion and self-indulgence, while Neferteri is into controlling people's minds. Vulgar.  

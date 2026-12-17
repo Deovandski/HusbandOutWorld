@@ -520,6 +520,7 @@
         * Eiri always meets up with Sora on Tollday and Sannday to get caught up on the incoming flux of paperwork.  
   * Department meeting is held every Freeday, or more times if necessary.  
   * One of the power players can be expelled if the other three power players agree. They can also retire at any point if they so desire.  
+  * Succession: the oldest child is heir by default, but the monarchy can pass over the heir. (See World Lore Q&A › Lore Consistency, #296.)  
   * Royalty Markings  
     * Blue strands of hair  
 * **Relationship/Threats**  
