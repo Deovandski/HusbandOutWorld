@@ -38,6 +38,7 @@ Status: **open** until answered. An open question means the abridged text leaves
 - **Answer (verbatim):**
   > Darfaries Veins for any race that came after the ancient species: Darfaries, Wozefaries, sorefaries and humans.
 - **Change to the abridged text:** "the Darfaries veins in their hand light up … (every race that came after the ancient species has them: Darfaries, Wozefaries, Sorefaries and humans)".
+- **Reworded 2026-12-17** (Lore Consistency #289): in humans the nerves are inside, enough to cast, but don't show as veins (Vol 1's Eiri, Takeo's entry, the public page); an Arm Light gel brings them out.
 
 ### D4. White Hole or White Fire? (answered)
 - **Asked:** 2026-11-21

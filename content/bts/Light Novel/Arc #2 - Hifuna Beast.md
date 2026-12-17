@@ -588,7 +588,7 @@ Not written yet: they talk about Eori.
 
 - [Dalila](/lore/characters/#dalila-broken-tree)'s father, [Laramy](/lore/characters/#laramy-broken-tree), is an older gentleman. Dalila: "Mom! Can we stop by [Jack Wood](/lore/villages/#jack-wood)?" Her mom, [Honati](/lore/characters/#honati-broken-tree), squeezes her round cheeks. "Anything for my little chubby." Dalila, flustered, pushes her hands away. "You're embarrassing me!"
 - A scream echoes through the air, silencing everyone. Birds take flight and the Egua spooks; her dad calms it down. Adventurer: "What was that?" The other: "Who knows. Can we speed up?" Her dad does. "Let's make the delivery in [Banhia](/lore/villages/#banhia) and stay the night before heading to [Rebula](/lore/villages/#rebula)."
-- An adventurer sends the Winga up. It flies above the trees, looks around, and barks over and over as it heads back. "Speed it up! Something dangerous is coming!" "I can't go any faster!" "I'm gonna Create Hail." The other adventurer: "All right. I'll Decrease Gravity on the cart, then get a shock ready." They do; the Winga's barking grows louder and faster.
+- An adventurer sends the Winga up. It flies above the trees, looks around, and barks over and over as it heads back. "Speed it up! Something dangerous is coming!" "I can't go any faster!" "I'm gonna Ice Create." The other adventurer: "All right. I'll Gravity Decrease on the cart, then get a shock ready." They do; the Winga's barking grows louder and faster.
 - Dalila readies a sigil ring. "I wanna do Ice!" "Fine by me. Just release it after us!" She prepares the spell. They all see something rush through the forest and leap at them.
 
 #### Dalila comes face to face with Harry #11 as she releases her spell

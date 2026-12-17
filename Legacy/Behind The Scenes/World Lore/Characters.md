@@ -217,7 +217,7 @@
     * **Weight**: \-  
 * **Soul Energy Capabilities**  
   * **Interface**  
-    * **Cannot use Darfaries interface because he does not have any Finaies/Buhraies blood.**  
+    * **Cannot use Darfaries interface because he does not have any Finaies/Buhraies blood.** Fernan is a rare pure breed. (See World Lore Q&A › Lore Consistency, #289.)  
   * **Additional Skills**  
     * None
 

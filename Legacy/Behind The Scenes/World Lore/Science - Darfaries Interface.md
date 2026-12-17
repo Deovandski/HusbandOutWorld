@@ -44,6 +44,7 @@
   * ## Compound
 
     * This is where some progress has been made in extending the interface framework\! Nobody has successfully transformed the OBJECT and VERB structure of the interface—but they have been able to increase the information density of the object while retaining consistent casting.  
+    * In casual speech people say a spell either way round ("CREATE FIRE" for FIRE CREATE, Vol 3); the logogram is always OBJECT VERB. (See World Lore Q&A › Lore Consistency, #289.)  
     * It has been a while since Forway approved a new compound object for sigil rings. There is a single requirement, but succeeding is incredibly tough\!   
     * It is a simple trial in which random passersby are asked to use the experimental sigil ring. If any result is a miscast, the compound object is not approved.
 

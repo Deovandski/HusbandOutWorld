@@ -121,7 +121,7 @@ A new race (see the World Timeline): Homo sapiens.
 - **Intelligence:** the same as in our world.
 - **Language:** Vraki.
 - **Reproduction:** about 9 months' gestation, 1 to 5 kids per birth.
-- **Interface:** the Darfaries Interface.
+- **Interface:** the Darfaries Interface. Humans have the Darfaries nerves inside, enough to cast, but no visible veins (an Arm Light gel makes them show). A rare pure-breed human with no Finaies or Buhraies ancestry, like [Fernan](/lore/characters/#fernan-blood-blue-flower-red-bone), can't use it.
 - **Skills:** none.
 
 # Cruros

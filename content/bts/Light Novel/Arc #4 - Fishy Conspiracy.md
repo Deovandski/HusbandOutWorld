@@ -187,7 +187,7 @@ She'll appear more, to instigate Eori and Eiri onto a "good" path… (still open
 #### Magi, bloodied, is confused by Harry's appearance
 
 - "His appearance barely changed!" Magi grabs the badge: *Harry Sanbi*. She touches the badge to him again, but it doesn't light up at all. She touches the fully healed, but dead, Harry. "What's going on?"
-- She uses the Create Shock spell on him. As Harry comes back to life with a huge gasp, Magi quickly readies her bow, arrow drawn on him. He cowers in fear. "Who are you?" "De—Desmond?" She draws further. "Who are you?"
+- She uses the Shock Create spell on him. As Harry comes back to life with a huge gasp, Magi quickly readies her bow, arrow drawn on him. He cowers in fear. "Who are you?" "De—Desmond?" She draws further. "Who are you?"
 - Harry feels the arrow is about to fly. He cowers, hands up, protecting his face. "I'm sorry! I'm sorry!—HARRY! My name is Harry!" He says the name he's been avoiding for so long. It sounds strange, almost foreign, but somehow a relief, even with a pointy arrow ready to tear his flesh. "Tell Dalila and everyone I'm sorry."
 - Magi sees how much he's cowering. She looks at where she's hidden his badge, and lowers her bow with a defeated expression. "An older guy in the same uniform as you gave me the key to the restaurant and asked me to take you there." Harry looks at his uniform and touches it in disbelief. "Oh no. He's gonna punish me!" Magi feels like an asshole. "I'm sorry about the arrow, but Princess Eori did most of it."
 - Harry's memory snaps back. He looks around for her, ready to run. "Where's Eori?" "She left already. A guy named Morika took her away." Harry sighs in relief, then his mind clicks. *Wait. Why didn't my badge light up?*

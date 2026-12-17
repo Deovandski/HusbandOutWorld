@@ -25,7 +25,7 @@
 ![][image1]
 
 * **Isekai History**  
-  * Used to signal stuff between adventurers. Used alongside CREATE MIST and firing an upward shoot. Or submerged in water.  
+  * Used to signal stuff between adventurers. Used alongside WATER CREATE (a mist) and firing an upward shoot. Or submerged in water. (See World Lore Q&A › Lore Consistency, #289.)  
     * Water or an infusion of soul energy sets a bomb off: infusing soul energy acts similar to water. (See World Lore Q&A › Lore Consistency, #283.)  
     * Forway Law officialized these colors. Misuse of it means punishment.  
     * **Red**: Help  

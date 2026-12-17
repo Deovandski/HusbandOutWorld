@@ -112,6 +112,11 @@
       "find": "Video versions\n\nApplying command\n\n  \n\nFeeding energy\n\n  \n  \n  \n\n## Using The Interface - Release\n\nTo release the spell, unclench the fingers. To add motion to the spell, cock your arm, then throw it towards the target to transfer the inertia into the spell.\n",
       "replace": "## Using The Interface - Release\n\nTo release the spell, unclench the fingers. To add motion to the spell, cock your arm, then throw it towards the target to transfer the inertia into the spell.\n\n#### Darfaries Interface Video showcase\n\n![Full Darfaries Interface - Sigil and Nari stone mode](Videos/Full%20Darfaries%20Interface%20-Sigil%20and%20Nari%20stone%20mode%20.mp4)\n\n![Full Darfaries Interface - scribling and soul energy stone mode](Videos/Full%20Darfaries%20Interface%20-%20scribling%20and%20soul%20energy%20stone%20mode.mp4)\n",
       "why": "The blog's videos never made it into the doc (only their labels did). The author supplied them (issue #78): the empty \"Video versions\" labels are removed and the two videos get their own section after Using The Interface - Release. It is a level-4 heading so it stays right under that section instead of being matched to the \"Darfaries Interface\" entry."
+    },
+    {
+      "find": "Interbreed humans can use this interface despite all lacking the same protruding nerves.",
+      "replace": "Interbreed humans can use this interface despite all lacking the same protruding nerves: they have the nerves inside, but no visible veins.",
+      "why": "Humans have the nerves inside, enough to cast, but no visible veins (the author's ruling, World Lore Q&A › Lore Consistency, #289)."
     }
   ],
   "Legacy/Behind The Scenes/World Lore/Economy.md": [
@@ -677,6 +682,11 @@
       "find": "processed nari worm scales",
       "replace": "processed nari worm shell",
       "why": "Nari stones are made from the worm's shell (the author's ruling, World Lore Q&A › Lore Consistency, #283)."
+    },
+    {
+      "find": "use Create Mist instead, you dumbhead!",
+      "replace": "use Water Create instead, you dumbhead!",
+      "why": "Spells are named OBJECT VERB, from the listed elements; mist is Water Create (the author's ruling, World Lore Q&A › Lore Consistency, #289)."
     }
   ],
   "Legacy/Public/time-calendar.md": [
