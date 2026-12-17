@@ -8,6 +8,7 @@ note: each character gets their backstory first, then a list of facts (race, bir
 
 - **Backstory ("Isekai History (Prior to Story)"):** up to 1039 A.G. Paulin 14th. For what happens after, see the book outline.
 - **When the books are set:** Books 1 to 4 all take place in 1039 A.G.
+- **Ages:** a stated age is a calendar-year age, 1039 minus the birth year, whether or not the birthday has come yet that year.
 - **Lifespan, Soul Energy capacity and so on:** in the [Soul Energy spreadsheet for characters](Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Soul%20Energy%20-%20Characters.xlsx).
 
 # Harry Sanbi
@@ -775,7 +776,7 @@ The second of [Itagiba](#itagiba-sanbi-royal) and [Neferteri](#neferteri-sanbi-r
 She's working toward becoming Courtroom Scientist, since she loves Soul Energy interfaces and has an innate talent for them, and will likely become the next Courtroom Scientist Apprentice; her mother, though, wants her to become the next queen instead. Purple hair; doesn't wear gloves. OCD and controlling like her mother, but far more into sexual perversion and self-indulgence, where [Neferteri](#neferteri-sanbi-royal) is into controlling people's minds. Vulgar. Her favorite pajamas are pink.
 
 - **Race:** human.
-- **Birthday:** 1021 A.G. Moacir 47th.
+- **Birthday:** 1021 A.G. Asa 47th.
 - **Attracted to:** defenseless, weak men she can whip into shape (her idea of shape).
 - **Myers-Briggs:** ISTJ.
 - **Intelligence:** very smart and systematic in her nari gel experiments, but she needs a catalyst to push her mind and will forward, or she stalls and barely progresses. She can cook like no other and likes it, but Neferteri suppressed that, since a princess shouldn't be making food; having others cook for her became natural. So having [Harry](#harry-sanbi) under her control, doing everything to please her (he did the cooking in the lab), was very enticing to her narcissistic brain. She needs an outlet for her creativity.

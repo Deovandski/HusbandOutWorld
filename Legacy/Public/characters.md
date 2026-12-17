@@ -104,7 +104,7 @@ Emelia (1018 A.G. Asa 44th) is a successful owner of Emelia’s Flowery Paradise
 
 ![](../Behind%20The%20Scenes/Illustrations/Characters/Eori%20Sanbi%20Royal.png)
 
-Eori (1021 A.G. Moacir 47th) is the third princess of Sanbi and the sharpest princess of the bunch. The populace assumes Sanbi's monarchy will select her to ascend the throne and continue Neferteri's wishes specifically as she laid out, giving her soul to ensure the kingdom will forever be prosperous—that's what Eori presumes of her future looming on the horizon. Safe to say there's no escape, but nobody knows what's cooking in her mind. Her tabula rasa and distant treatment of everyone seem almost as if she's trying to hide something under the face. Only a few ever have seen her genuinely smile, and if you ask them what it looked like, they will likely say "a viciously ear-to-ear grin" and then shake their heads to try to forget ever seeing it.
+Eori (1021 A.G. Asa 47th) is the third princess of Sanbi and the sharpest princess of the bunch. The populace assumes Sanbi's monarchy will select her to ascend the throne and continue Neferteri's wishes specifically as she laid out, giving her soul to ensure the kingdom will forever be prosperous—that's what Eori presumes of her future looming on the horizon. Safe to say there's no escape, but nobody knows what's cooking in her mind. Her tabula rasa and distant treatment of everyone seem almost as if she's trying to hide something under the face. Only a few ever have seen her genuinely smile, and if you ask them what it looked like, they will likely say "a viciously ear-to-ear grin" and then shake their heads to try to forget ever seeing it.
 
 ## Fernan Blood Blue-Flower-Red-Bone
 
