@@ -1492,7 +1492,7 @@
   * Her willingness to do anything to get ahead, and her capacity to hide her secrets proved her right, and she became one of the youngest agents of Red Winga.  
     * Arukia had some tough memories in Forway before Emelia found her.  
     * Emelia saw how manipulative she was, and took an interest in her as she saw her getting a fair chunk of money out of begging. She brought her into the Flower shop, and started to give her increasingly difficult tasks to test her capacity as an agent.   
-    * She did so well that Emelia paid for her School education in tailor, cooking and accounting for the sake of becoming an agent within a rich person’s household (if not a kingdom.)  
+    * She did so well that Emelia paid for her School education in tailor, cooking and accounting (short courses, some taken at the same time) (See World Lore Q&A › Lore Consistency, #260.) for the sake of becoming an agent within a rich person’s household (if not a kingdom.)  
       * Contract:  
       * Provide info for Red Winga. The better the info, the more it goes to repay the investment Red Winga placed on her.  
       * NDA. If she mentions this contract to anybody other than Red Winga.  
@@ -2247,6 +2247,7 @@
     * There is likely a chance that there are at least a few bastards out there in the world.  
   * Made some friends along the way, but he still never told them who he was. Traveled under the fake name of “Juno Triangle Trader”  
     * Met Gabiro on 1,013 A.G while visiting a brewery. Gabiro worked there.  
+      * Neferteri came along on a second visit, in 1,014-1,015 A.G., before Gabiro moved to Sanbi in 1,015 A.G. (Vol 3). (See World Lore Q&A › Lore Consistency, #260.)  
   * When he was 20 years old, he met his destiny while passing by Sundeath. The most exotic and beautiful girl he had ever seen. They had some troubles since she was going to become the next pharaoh, but she decided to flee it all and live in Sanbi with her true love.   
     * Became King on 1,015 A.G.  
   * He loves them all equally, but wishes had at least one prince.  
@@ -2603,6 +2604,13 @@
 
 # 
 
+# **Nuru**
+
+* **Isekai History (Prior to Story)**  
+  * Sanbi's courtroom scientist before Gabiro. In one of Itagiba's first weeks as king, twenty-four years before Vol 3 (1015 A.G.), Itagiba asked Nuru to replace his apprentice with Gabiro (Vol 3, Chapter 1). (See World Lore Q&A › Lore Consistency, #260.)
+
+# 
+
 # **Gabiro Sanbi Royal**
 
 * **Website Description**  
@@ -2724,9 +2732,9 @@
   * Loves peace, and quiet.  
   * Likes to eat dinner by himself or with Gabiro while they research.  
 * **Isekai History (Prior to Story)**  
-  * Left at an orphanage in Sanbi. He became dependent on Gabiro as he also became quick to make decisions without properly thinking.  
+  * Left at an orphanage in Sanbi. He grew up there, and still lived and worked there at 26 when Gabiro hired him (1015 A.G.). (See World Lore Q&A › Lore Consistency, #260.) He became dependent on Gabiro as he also became quick to make decisions without properly thinking.  
     * The carefree air to him is too much.  
-    * Gabiro one day noticed his spell power being high for his age, and decided to hire him as an apprentice.  
+    * Gabiro one day noticed his spell power being high for someone with no schooling, and decided to hire him as an apprentice. (See World Lore Q&A › Lore Consistency, #260.)  
   * Since then he is the apprentice, but he has not learned as much as an apprentice should. Part is that just doesn't care about anything in particular enough.  
   * Stays silent and only speaks when spoken to, like a doormat. His usual reply is "Eh" (mild interest or mild disinterest, you can't tell).  
   * Conveniently forgets tasks, or stops thinking of them as tasks at all.  
@@ -4061,7 +4069,7 @@
   * Due to his charismatic attitude and depth of knowledge in farming, he ended up as Farm King when he was 20 years old which is rather young  
   * He met his partner (Luny) when she began working as the new Courtroom Scientist ten years ago, but he still participates in orgies here and there in secret. Luny does not appear to want kinds perhaps because of the “wife”  thingy not being a thing in Tolerideme.  
     * He saw a depth of knowledge and farming appreciation that nobody else had.  
-  * Had an affair with Aurora which led to Aurora having a kid about 8 years ago, and worked out a deal with Itagiba & Eiri, so that Luny does not discover.  
+  * Had an affair with Aurora which led to Aurora having a kid about 8 years ago, and worked out a deal with Itagiba & Coema, so that Luny does not discover. Eiri inherited the secret when she became King-maid. (See World Lore Q&A › Lore Consistency, #260.)  
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  

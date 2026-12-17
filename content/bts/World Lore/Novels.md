@@ -96,6 +96,8 @@ The first book from [Gabiro](/lore/characters/#gabiro-sanbi-royal)'s Buhraies so
 
 A second book covers using Buhraies soul analysis to identify soul markers of different species, testing standards and so on. Gabiro also suggested using it for paternity tests or finding missing people, and maybe fingerprinting everyone for an alternate badge system. It just didn't fly.
 
+In Vol 2, a flustered Kibe calls it "thirty-something years old": he's wrong, since it dates from about 986 A.G., some 53 years before the story.
+
 - **Characters:** Gabiro.
 - **Era:** ~986 A.G.
 
