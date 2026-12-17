@@ -109,7 +109,7 @@
     * Roughly, half a percent a day, with no fee and no limit. Money taken out is ready at that embassy about two days later. (See World Lore Q&A › Sinoi the Fisherman, P10.)  
   * A stranger on the road may ask to borrow balls for a sure thing, on a contract signed in blood, swearing to pay back three times over. Some do, through any embassy; most are never seen again. (See World Lore Q&A › Sinoi the Fisherman, P10.)  
   * Loan sharks are private lenders, not a faction of their own. They can also be people involved in factions, and often they are; some are just private lenders. They are found wherever there is a market. They lend more than Forway, ask no questions and take no share of your sales.  
-    * Interest is added daily: from about 7% a day around Sanbi, and more the farther you go. A loan has a short deadline, and is paid to a shark in the same region it was taken in.  
+    * Interest is added daily: from about 7% a day around Sanbi, and more the farther you go. A loan has a short deadline, and is paid to a shark in the same region it was taken in. A shark may also buy another shark's debt, at a discount, and collect it himself. (See World Lore Q&A › Lore Consistency, #286.)  
     * Once a loan is late, they go after the borrower's family rather than the borrower, and hold them until every shark is paid. (See World Lore Q&A › Sinoi the Fisherman, P3.)  
     * Roughly, depending on several factors: loans of 100, 250 or 500 Pearls, due in 10 days, at 7% to 10% a day by region. (See World Lore Q&A › Sinoi the Fisherman, Q4.)  
   * Investments can be done through there as well, but it is all focused on Forway-backed projects. Individual-backed projects are done through direct contracts.
