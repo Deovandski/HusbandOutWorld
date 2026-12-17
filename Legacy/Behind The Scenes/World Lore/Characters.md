@@ -2753,6 +2753,7 @@
   * Doesn't like how Time Quicken feels.  
   * Neferteri passes orders to the guards through him.  
   * In Vol 3, Itagiba sentences him, as Gabiro's accomplice, to three years of isolation at Fastwater Lighthouse. (See World Lore Q&A › Lore Consistency, #276.)  
+  * Acting courtroom scientist from Paulin 15th (Vol 2), formally named at Gabiro's Soul Send Away (Vol 3). He keeps the title while in isolation at Fastwater, and retires early afterwards. Huneo, his apprentice, runs things while Kibe keeps the title until Huneo's training is done. (See World Lore Q&A › Lore Consistency, #305.)  
   * Itagiba never thought highly of him: in his view, of all the crap Gabiro did, getting Kibe as his apprentice was probably the worst one. (See World Lore Q&A › Vol 4 Draft 2, Q25.)  
 * **Stats**  
   * **Book 1**  
