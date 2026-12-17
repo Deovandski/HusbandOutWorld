@@ -154,7 +154,10 @@
 
 * ## **Points Of Interests**
 
-  * None  
+  * ### Shore Cast Inn
+
+    * A road inn on the lake shore, along the road from Forway, at road circle 69. (See World Lore Q&A › Lore Consistency, #308.)  
+    * Guests fish from the shore, and yes, the Fihi has taken someone nearby. The hotel has houses above the water, so you can fish from your room. (See World Lore Q&A › Places to Sleep, Q37.)
 * **Visual References**
 
 # ![][image12]

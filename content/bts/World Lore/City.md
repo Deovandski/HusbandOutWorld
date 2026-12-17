@@ -284,7 +284,6 @@ Mostly Wozefaries, with some Sorefaries, a few humans, and some humans from Sund
 - **Abandoned Dock (#3):** fishing isn't considered viable on the massive lake, even though Fihi is its specialty: the Fihi there developed a taste for humans and figured out how to sink them into the water. Usually adventurers fish there, or people cast from the shore; most people catch their Fihi on the Buhraies Plains instead.
 - **Sorefaries Line (#4):** a really fast zip line from the mountain down to the base of the Skin Peeler Geyser.
 - **Grand Miner (#5):** the region's biggest mining operation, specializing in Amethysts for minting.
-- **Shore Cast Inn:** a road inn on the lake shore, along the road from Forway. Guests fish from the shore, and yes, the Fihi has taken someone nearby. The hotel has houses above the water, so you can fish from your room.
 - **First Steam Inn:** a road inn where the road from Forway reaches Flatland, named for the first geyser steam a traveler from Forway sees. It has hot water of its own.
 - **Geyser Side Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). By the Skin Peeler Geyser. And yes, a guest has been caught by it. Shit happens.
 - **Boiling Ramen Inn:** a place to sleep at amethyst level (average lodging). Owned by locals. Guests cook their own ramen in the hot water, like the locals do: there is a shared kitchen hall.

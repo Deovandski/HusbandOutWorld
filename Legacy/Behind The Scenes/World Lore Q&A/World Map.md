@@ -487,6 +487,7 @@ On the circles picture a fourth shape looked like a missed circle: an orange one
 - The town itself is not counted as a circle. There is no circle under Sweetlake in the map file.
 - Sundeath to Sweetlake is the seven circles between the two towns (154, 162, 175, 183, 191, 195, 201). The table says 8; the file had reached 8 by adding circle 215, which is west of the town, on the far side from Sundeath (the first circle of the lane west). **The AI's reading of his answer, for him to confirm:** with no eighth circle, the road is 7.
 - Sweetlake to Blood is unchanged: 8 circles, from circle 201.
+- **Confirmed 2026-12-17:** 7 circles, Sundeath to Sweetlake. Deovandski's ruling on the lore-consistency issue #308; the campaign table's 8 is the one to change.
 
 ---
 

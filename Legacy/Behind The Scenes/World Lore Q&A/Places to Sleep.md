@@ -262,7 +262,7 @@ Sweetlake's three (15 to 17) moved from the eastern shore (around 372-396, 1408-
 | 41 | Dry Wagon Inn | 1422 | 1262 | Deltacross–Freeish, circle 177 |
 | 42 | Fish Gut Hostel | 2394 | 964 | Outside the wall, to the west |
 | 43 | Lime White Hotel | 2428 | 974 | Between the Fish Oil Extractor and the fountain |
-| 44 | The Biggest Catch | 2448 | 988 | A block from Sanbi's Fountain |
+| 44 | The Biggest Catch | 2444 | 981 | A block from Sanbi's Fountain |
 | 45 | Fallen Leaf Hostel | 3298 | 292 | South of the tree |
 | 46 | Glowing Tree Hotel | 3326 | 262 | Between the docking and the tree |
 | 47 | Mud Hole Hostel | 2644 | 240 | North of the statue |
@@ -281,9 +281,11 @@ Sweetlake's three (15 to 17) moved from the eastern shore (around 372-396, 1408-
 | 60 | Pathway Hostel | 356 | 1050 | The west Pathway |
 | 61 | Fost Eye Inn | 398 | 1040 | Above the east Pathway |
 | 62 | Drenched in Perfume Hotel | 362 | 1034 | Sundeath Embassy |
-| 63 | Cloud Maker Camp | 3296 | 1574 | The base of the mountain |
+| 63 | Cloud Maker Camp | 3255 | 1645 | The base of the mountain |
 | | Broken Knuckle (already in the lore, not yet on the map) | 1726 | 884 | Outside Forway's ring, where no badge is needed |
 | | Falling Rock Tavern (already in the lore, not yet on the map) | 1312 | 646 | By the Mining Entry Points |
+
+The Biggest Catch and Cloud Maker Camp were moved on 2026-12-17 (the first was 12 px from the fountain, the second on the summit's rim), and Shore Cast Inn's entry moved from City.md › Flatland to Land.md › Lukewarm: Deovandski's ruling on the lore-consistency issue #308.
 
 **Approval notes**
 - The positions are the AI's, for him to confirm or move on the World Map page (its X/Y picker gives the line to paste). Two are guesses the lore does not settle: Mud Hole Hostel (the Great Cluster is not on the map) and Fish Gut Hostel (Fish Gut Triage is not on the map yet, issue #218).
