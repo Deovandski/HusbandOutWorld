@@ -257,7 +257,7 @@
   * A group of individuals within Forway’s administration seeks to rise in power by unifying Forway into a single nation, then toppling all leaders into their command.  
     * Started by three Sapphire adventurers, now expanded to a couple of Forway city officials as well.  
   * They are specializing in research into eternal life since their plans are going very slowly.  
-    * Their goal is to usher in a new age of prosperity by finishing what the courtroom scientist started, but did not have the balls to finish—topple all the kingdoms.  
+    * Their formal goal is to finish what the courtroom scientists started: abolish the kingdoms altogether, one nation under Forway. The scientists toppled the kings in 680 A.G. but stopped short. Forway ended up a controller between the kingdoms, more a united council than a crown, and the Black Sapphires still mean to go all the way. (See World Lore Q&A › Lore Consistency, #263.)  
   * Not the same as Hidden Sorenos, but somewhat similar goals.  
   * To most people they are an urban legend. The core people are few and far between, but they still have pull through the Forway ranks.  
   * Whoever is left is mostly focused on research into keeping their souls alive for as long as possible, while some are trying to crack the truth about, establish contact with, if not dominate, the ancient species above Hifuna (another urban legend, but based in truth).  

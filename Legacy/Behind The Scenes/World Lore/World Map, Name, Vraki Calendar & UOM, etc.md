@@ -78,7 +78,7 @@
 * **Gannday**  
   * **4th day of the week.**  
   * **Work Day.**  
-  * **Gandew Kingdom was the last kingdom to join.**  
+  * **Gandew Kingdom was the last kingdom to sign the treaty.** (See World Lore Q&A › Lore Consistency, #263.)  
 * **ForrDay**  
   * **5th day of the week.**  
   * **Forward Day.**  

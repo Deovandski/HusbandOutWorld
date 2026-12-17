@@ -1,0 +1,10 @@
+# #263 Forway's founding: the overthrow, Freeish Paulin and the Black Sapphires
+
+Asked and answered 2026-12-17, in the chat. Issue: https://github.com/Deovandski/HusbandOutWorld/issues/263
+
+| # | Asked | His answer | Applied |
+|---|---|---|---|
+| 1 | "The courtroom scientists became the new kings", yet every kingdom picks its rulers its own way today. | Founders, not crowned: "became the new kings" means they became the treaty's founders and overseers, never crowned rulers. | World Timeline; Novels (the same line in an in-world book). |
+| 2 | Freeish Paulin died in 648 A.G., but the treaty preamble has him overthrowing the kingdoms in 680 A.G. | Carrying on his rebellion: "…when three brave courtroom scientists, carrying on the rebellion Freeish Paulin started, overthrew…" | Laws and Treaties (the preamble); the public page through content/fixes.json. |
+| 2b | Gannday: "Gandew was the last kingdom to join", but Gandew's king was the first to back the rebellion. | Last to sign: "last kingdom to sign the treaty". | World Map, Name, Vraki Calendar & UOM › Gannday. |
+| 3 | The Black Sapphires say the courtroom scientists "did not have the balls to finish" toppling the kingdoms, but the Timeline says they toppled all three. | "I do like the idea of black sapphires wanting to abolish all kingdoms and just having one nation under Forway. Making that their formal desire they still are trying to make it happen, but failed to go all the way as Forway does act more like a "controller" and "United nations" rather than full on putting an end to kingdoms all together. Propose a tweaked version with this on mind." He approved Claude's wording as written: "Their formal goal is to finish what the courtroom scientists started: abolish the kingdoms altogether, one nation under Forway. The scientists toppled the kings in 680 A.G. but stopped short. Forway ended up a controller between the kingdoms, more a united council than a crown, and the Black Sapphires still mean to go all the way." | Factions › Black Sapphires. |
