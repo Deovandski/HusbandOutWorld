@@ -43,7 +43,7 @@ This foundational treaty was introduced in 680 A.G. when three brave courtroom s
 
 **Section \#7**
 
-* **Sub 1\)** Every year during Paulin, a gathering will be held at the Forway Palace with each king and city representative to discuss Economic & Populace Health alongside Threats. Any disagreement must be resolved before the meeting is finished.
+* **Sub 1\)** Every year during Paulin, a gathering will be held at the Forway Palace with each king and city representative to discuss Economic & Populace Health alongside Threats. Any disagreement must be resolved before the meeting is finished. A king may also send a representative: in 1039 A.G., Neferteri stayed in Sanbi Castle and Itagiba went for Sanbi. (See World Lore Q&A › Lore Consistency, #284.)
 
 **Section \#8**
 

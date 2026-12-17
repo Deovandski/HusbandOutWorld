@@ -688,7 +688,7 @@ The only son of the Royal guild of the Sanbi Kingdom; his father, Celerino, and 
 
 At 20, passing through Sundeath, he met his destiny: [Neferteri](#neferteri-sanbi-royal), the most exotic and beautiful girl he had ever seen. They had some trouble, since she was to become the next Pharaoh, but she chose to flee it all and live in Sanbi with her true love. He became king in 1015 A.G. He loves his daughters all equally, but wishes he'd had at least one prince. [Yacamim](#yacamim-sanbi-royal) and [Maiara](#maiara-sanbi-royal) are his and Neferteri's by blood. He wears a white cape, with no beard, maybe fine stubble.
 
-He knows [Harry](#harry-sanbi) only as the Sanbi Eye, and nothing about the experiments or [Eori](#eori-sanbi-royal). He approved Gabiro's project because [Maiara](#maiara-sanbi-royal) wanted a husband "to her specifications".
+He knows [Harry](#harry-sanbi) only as the Sanbi Eye, and nothing about the experiments or [Eori](#eori-sanbi-royal). He approved Gabiro's project because [Maiara](#maiara-sanbi-royal) wanted a husband "to her specifications". In 1039 A.G. he goes to Forway Palace for the yearly Paulin gathering of kings, since Neferteri can't leave Sanbi Castle: he leaves after Vol 3's Monarchy Department meeting (Chapter II) and is back by Vol 4's royal suite scene, so he is away for Vol 3, Chapters III to VI, and Vol 4's opening scenes.
 
 - **Race:** human.
 - **Birthday:** 994 A.G. Paulin 5th.

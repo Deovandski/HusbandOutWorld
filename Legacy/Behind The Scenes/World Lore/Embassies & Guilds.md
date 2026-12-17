@@ -63,7 +63,7 @@
           * Most of them, at least.  
         * They are also reticent, especially when it comes to Forway private matters.  
           * A handful of them, though.  
-        * Requires going to adventurer school to become a Sapphire, plus many years of loyal service.  
+        * Requires going to adventurer school to become a Sapphire, plus many years of loyal service. Forway pays the admission of Aquamarines it picks for promotion. (See World Lore Q&A › Lore Consistency, #284.)  
       * **Tier III \- Aquamarine:**   
         * Tackles more dangerous quests such as elimination of bandit camps, dangerous beasts, and Hifuna control.  
         * Requires attending fundamental school or taking a test to determine whether the person passes.  
@@ -157,7 +157,7 @@
 * # News
 
 One of the official business of the Embassies is to relay official communication as well. Every day right about at Monnalow, the local Forway captain ends his shift by going to the local public square and shouting out the daily news from Forway.   
-They also have weekly printouts available on every Forday that cover the week available at every embassy, which is more of a thing on Tolerideme and Forway due to the higher number of people that can read. The rest prefer the shouting (shout casting or shoutcast ) or word-of-mouth version.
+They also have weekly printouts covering the week, posted outside the door of every embassy on every Forrday, when the embassies are closed to the public (See World Lore Q&A › Lore Consistency, #284.), which is more of a thing on Tolerideme and Forway due to the higher number of people that can read. The rest prefer the shouting (shout casting or shoutcast ) or word-of-mouth version.
 
 * **Type 1: General**  
   * The cheapest one. Usually done by people looking for specific things or just wanting to brag about something. Kinda turned into a marketplace for odd things over the years. Your info will be posted on the general board and the weekly Forway News printout. Whoever wants to read it or ask a guard for info will have an opportunity to see whatever you posted. Sometimes Pearl Adventurers will check this board, but don’t count on it.   
@@ -172,7 +172,7 @@ They also have weekly printouts available on every Forday that cover the week av
       * Posting might be delayed a bit while they investigate before releasing it to adventurers.  
     * Once shoutcast, it can't be taken back. The embassy can only soft-de-escalate a posted search, not shut it down. Whoever posted it can withdraw it, but has to announce the withdrawal publicly, and embarrassment follows, plus likely punishment from Forway depending on what they did. A kingdom that issues an emergency "for the lolz" is heavily punished by Forway, given the power of the other kingdoms, with sanctions and the withdrawal of "comparative advantage" rulings. (See World Lore Q&A › Vol 4 Draft 2, Q11.)  
   * **Type 4: Emergency**  
-    * For when shits the fan, such as an external invasion or an army of Hifuna monsters, somehow decides to march down towards Forway. This has never happened since Forway was established, so it’s just a news type in theory. Some higher-ups in Forway even pushed for the removal of it since it costs resources, keeping every embassy at the ready for an emergency level of alert (which most likely isn’t.) It includes being able to staff at least a hundred adventurers with lodging, food, and fighting resources within three days, being able to defend itself from a Tier X spell, etc
+    * For when shits the fan, such as an external invasion or an army of Hifuna monsters, somehow decides to march down towards Forway. It can be requested by any payer for a hostage or kingdom-scale case too, but it has never been paid for since Forway was established (the Sapphire price), so it’s just a news type in theory. The lore calls these Types, and people also call them Levels (a Level 4 Emergency). (See World Lore Q&A › Lore Consistency, #284.) Some higher-ups in Forway even pushed for the removal of it since it costs resources, keeping every embassy at the ready for an emergency level of alert (which most likely isn’t.) It includes being able to staff at least a hundred adventurers with lodging, food, and fighting resources within three days, being able to defend itself from a Tier X spell, etc
 
     * **Cost:** 1 Sapphire to post \+ rewards
 

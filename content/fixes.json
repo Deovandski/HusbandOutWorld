@@ -537,6 +537,11 @@
       "find": "prosperity treaty came into effect in 671 A.G.",
       "replace": "prosperity treaty came into effect in 680 A.G.",
       "why": "The author's decision (issue #103, W3): the World Timeline's 680 A.G. is the official year the Prosperity Treaty came into effect. The Behind The Scenes copy already had this fix; the public page didn't (found in #235)."
+    },
+    {
+      "find": "This has never happened since Forway was established, so it’s just a news type in theory.",
+      "replace": "Any payer can also request it for a hostage or kingdom-scale case, but it has never been paid for since Forway was established, so it’s just a news type in theory.",
+      "why": "Vol 3 has Lofinghy offer a Level four emergency for Harry's search. The author's ruling, World Lore Q&A › Lore Consistency, #284."
     }
   ],
   "Legacy/Public/races.md": [
@@ -679,6 +684,13 @@
       "find": "Let’s meet at Moonahigh for some fun time.",
       "replace": "Let’s meet at Monnahigh for some fun time.",
       "why": "Monnahigh, like every other night timehunk (the author's ruling, World Lore Q&A › Lore Consistency, #307)."
+    }
+  ],
+  "Legacy/Public/adventurers-guilds.md": [
+    {
+      "find": "Plus, Forway itself trusts them with fully paid admission to Adventurer School if they haven't done so already, plus access to",
+      "replace": "Forway paid their admission to Adventurer School when it picked them for promotion as Aquamarines, and trusts them with access to",
+      "why": "Adventurer School is required to become a Sapphire, so Forway pays for the Aquamarines it picks for promotion. The author's ruling, World Lore Q&A › Lore Consistency, #284."
     }
   ]
 }

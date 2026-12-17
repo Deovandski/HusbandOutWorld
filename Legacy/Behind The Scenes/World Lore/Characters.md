@@ -2246,6 +2246,7 @@
   * Competing with people  
 * **Isekai History (Prior to Story)**  
   * Royal Guild of Sanbi’s Kingdom.   
+  * In 1039 A.G. he goes to Forway Palace for the yearly Paulin gathering of kings (Neferteri can't leave Sanbi Castle): he leaves after the Monarchy Department meeting of Vol 3, Chapter II, and is back by Vol 4's royal suite scene, so he is away for Vol 3, Chapters III to VI, and Vol 4's opening scenes. (See World Lore Q&A › Lore Consistency, #284.)  
     * Father (Celerino) & Mother passed away some time ago. They were extremely jokey & free spirit.  
     * He is the only son.  
   * Spent a good chunk of his teen years exploring instead of going to school to become a better leader.   
