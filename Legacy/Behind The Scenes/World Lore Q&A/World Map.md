@@ -47,6 +47,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M18 | The Dead Wozen to the east, and the missing Sanbi places | Applied; the X/Y are a first pass |
 | M19 | Midridge, a village north-west of Freeish | Applied |
 | M20 | Sanbi East, Dead Fish and Green Sea follow Vol 3's signpost | Applied; the X/Y are a first pass |
+| M21 | Sweetlake's points move to the town | Applied; the X/Y are a first pass |
 
 ---
 
@@ -574,3 +575,15 @@ Lore Consistency, GitHub issue #278 (item 1). Vol 3's signpost (Paulin 83rd, Aru
 - `content/world-map.json` › places, measured from the signpost's fork just outside Sanbi's east wall, at 1.5 km a pixel: Sanbi East (2500, 977), 2 km ahead; Dead Fish (2500, 957), 25 km back to the north; Green Sea (2511, 974), 16 km to the left (east). Sanbi's wall is about 11 km to the right (west). They were at (2507, 972), (2510, 949) and (2526, 987).
 - The X/Y are a first pass by the AI; move them with the X/Y picker if the villages sit elsewhere on the art.
 
+---
+
+## M21. Sweetlake's points move to the town
+
+Lore Consistency, GitHub issue #298 (item 1). Every landmark and inn marked `"in": "sweetlake"` sat on the lake's eastern shore by road circle 202 (around 372-396, 1408-1440), about 240 px (180+ km) east of the town at (150, 1520).
+
+**His answer** (2026-12-17, in the chat): the town is right. The Sweetlake landmarks and inns move to the town at (150, 1520), with the Places to Sleep positions; the roads, the lane and "no circle under Sweetlake" stay.
+
+**Applied**
+- `content/world-map.json` › places, on the island's land just south of the town point (the town point sits on the bee): Sweetlake Embassy (205, 1585), Black Gold Trading (215, 1593), Sticky Floor Hostel (219, 1604), Black Mead Inn (195, 1575), Hive View Hotel (190, 1566), facing the hive. The same layout as before, kept clear of the water.
+- Places to Sleep › positions: rows 15 to 17 updated; Sticky Floor's "The road south of Black Gold Trading" became "South of Black Gold Trading", since no road reaches the island.
+- The X/Y are a first pass by the AI; move them with the X/Y picker if the town sits elsewhere on the art.

@@ -1055,7 +1055,7 @@
 * **Education**  
   * None provided, for now. Some people move into Blood for education.  
 * **Crime/Law**  
-  * Follows Forway Law, but the lack of an embassy means people sort it out amongst themselves, as guards rarely come by.  
+  * Follows Forway Law. Its embassy is the same as those built everywhere, made for a city expected to grow a lot, but it is very short-staffed: with the dangers and how far it is from everything, it is still not really occupied, so people sort things out amongst themselves, as guards rarely come by. Maybe one day it will grow. (See World Lore Q&A › Lore Consistency, #298.)  
 * **Local Embassy Quests**  
   * See Blood
 

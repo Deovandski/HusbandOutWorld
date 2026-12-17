@@ -524,7 +524,7 @@ Similar to Blood, but with more adventurers living around here as they seek out 
 
 - **Clothing:** similar to Blood.
 - **Education:** none provided, for now; some people move to Blood for schooling.
-- **Crime and law:** follows Forway Law, but with no embassy, people sort things out among themselves, since guards rarely come by.
+- **Crime and law:** follows Forway Law. Its embassy is the same as those built everywhere, made for a city expected to grow a lot, but it's very short-staffed: with the dangers and how far it is from everything, it's still not really occupied, so people sort things out among themselves, since guards rarely come by. Maybe one day it will grow.
 - **Local embassy quests:** like Blood.
 - **Economy:** Black Honey, mead, and being the western front for exploration.
 - **Marriage and names:** like the Freeish Kingdom, but the proposal is made with liters of Black Honey instead of fruit.

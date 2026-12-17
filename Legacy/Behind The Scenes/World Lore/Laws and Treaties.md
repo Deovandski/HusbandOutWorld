@@ -32,6 +32,7 @@ This foundational treaty was introduced in 680 A.G. when three brave courtroom s
 
 * **Sub 1\)** Forway shall own all territory outside a Kingdom’s sphere of influence in perpetuity and determine what classifies as a village or city.  
 * **Sub 2\)** All Forway cities must have an Embassy and follow the Forway Law. Controlled cities must pay a 20% tax, and villages must pay 15% on all the wealth they generate. Forway will be required to send a battalion to reclaim control of a city or village and institute new leadership if its debt to Forway reaches 50% of its estimated GDP.  
+  * Forway tolerates a few negotiated exceptions: Sundeath's pharaoh deal (with its presumption of guilt) and Blood's council during Forway's slow takeover. (See World Lore Q&A › Lore Consistency, #298.)  
 * **Sub 3\)** All Kingdoms’ rulings are within the discretion of their rulers and their set of laws. Within each kingdom, a Forway embassy must be allowed to be built, operated, and maintained under a piece of land controlled by Forway’s jurisdiction. All kingdoms must pay a 10% tax on all the wealth they generate.  
 * **Sub 4\)** All embassies have the right to issue emergency calls throughout their managed region to summon adventurers to comply with the emergency orders. If given authority by the local kingdom, Forway can also summon kingdom guards to cooperate with Forway guards.
 
