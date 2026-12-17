@@ -80,7 +80,7 @@ He died on an expedition, killed by his Black Sapphire colleagues on Fuhrair: he
 
 Born and raised in the Gandew Kingdom as the First Prince of [Nooru](#nooru-high-gandew-tough-hammer) and [Satomi](#satomi-high-gandew-tough-hammer). He read books and asked his mother about the world, but she brushed him off, busy with her blacksmithing. So he went back to the books, and the more he read, the more he wanted to see things with his own eyes. People from other places told him stories that captivated him to no end, and he decided to go exploring; his mother tried to stop him, but it was too late. Like his father, he had an adventurous spirit, and people rarely recognized him as a First Prince. He made many wonderful memories exploring, and loved telling other adventurers about them in taverns.
 
-On 1038 A.G. Paulin 98th (Sunnulow), after many adventures, he got way too drunk at The Dead Wozen bar and decided to ask a man about his awesome, voluptuous hair. He put a drunken hand on the man's shoulder, congratulated him and asked for tips. That "man" was [Yacamim](#yacamim-sanbi-royal), who was pissed beyond belief when he blurted out that he'd thought she was a man, and immediately tried to punch him. He ducked with his amazing reflexes, which set off a massive bar brawl. Hiromi won fair and square, and as he went to pick her up, they fell in love with each other's awesomeness. He'll become the next King of Sanbi, since Yacamim will be queen, though neither of them wants it.
+On 1038 A.G. Paulin 98th (Sunnulow), after many adventures, he got way too drunk at The Dead Wozen bar and decided to ask a man about his awesome, voluptuous hair. He put a drunken hand on the man's shoulder, congratulated him and asked for tips. That "man" was [Yacamim](#yacamim-sanbi-royal), who was pissed beyond belief when he blurted out that he'd thought she was a man, and immediately tried to punch him. He ducked with his amazing reflexes, which set off a massive bar brawl. It ended in a draw, which under Gandew's duel law is a lifelong bond, and as he went to pick her up, they fell in love with each other's awesomeness. He'll become the next King of Sanbi, since Yacamim will be queen, though neither of them wants it.
 
 - **Race:** Darfaries.
 - **Birthday:** 994 A.G. Asa 44th.
@@ -734,7 +734,7 @@ Her own reason for approving Gabiro's project differed from [Itagiba](#itagiba-s
 
 # Yacamim Sanbi Royal
 
-The first of [Itagiba](#itagiba-sanbi-royal) and [Neferteri](#neferteri-sanbi-royal)'s identical twins. She looks a lot like her father: a bit too literally, though. She loves going out exploring and fighting. She's engaged to [Hiromi](#hiromi-high-gandew-tough-hammer), First Prince of Gandew, after he defeated her in a duel during a brawl between the two at The Dead Wozen tavern, on 1038 A.G. Paulin 98th (Sunnulow). She'll be the next Queen of Sanbi, but for now she's known as the "Manly Princess".
+The first of [Itagiba](#itagiba-sanbi-royal) and [Neferteri](#neferteri-sanbi-royal)'s identical twins. She looks a lot like her father: a bit too literally, though. She loves going out exploring and fighting. She's engaged to [Hiromi](#hiromi-high-gandew-tough-hammer), First Prince of Gandew, after their duel during a brawl between the two at The Dead Wozen tavern ended in a draw, on 1038 A.G. Paulin 98th (Sunnulow). She'll be the next Queen of Sanbi, but for now she's known as the "Manly Princess".
 
 - **Race:** human.
 - **Birthday:** 1015 A.G. Moacir 6th.

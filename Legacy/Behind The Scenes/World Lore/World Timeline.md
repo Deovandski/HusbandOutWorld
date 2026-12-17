@@ -215,7 +215,7 @@
 * **Isolated Period (\~270 A.G \- \~570 A.G.)**  
   * During this period, Gandew kept out of human affairs, while making use of Goodbye Cliff.  
     * Flatland City came to be during this time.  
-  * \~375 A.G. Gandew Common Duel Rights & Law was established. Evolved over the years.  
+  * \~375 A.G. Gandew Common Duel Rights & Duties was established. Evolved over the years.  
 * **Greedy Humans Period (\~570 A.G \- \~671 A.G.)**  
   * See Humans \> The Greed Period.  
 * **The Prosperity Treaty Period (\~671 A.G. \- Current)**  

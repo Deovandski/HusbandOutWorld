@@ -44,7 +44,7 @@
 * **Isekai History**  
   * Often, duels occur between Gandew residents, as that is how they resolve their disputes.  
 * **Rules**  
-  * See Gandew Kingdom. No Soul Energy tampering allowed
+  * See Gandew Kingdom. No hidden Soul Energy tampering: anything in effect must be revealed and agreed. (See World Lore Q&A › Lore Consistency, #295.)
 
 # Territory Snipping
 

@@ -149,7 +149,7 @@ Small changes started around ~805 B.G., but the new species really began to form
 
 #### Gandew Time (~270 A.G. to today)
 
-- **Isolated Period (~270 to ~570 A.G.):** Gandew kept out of human affairs while making use of the Goodbye Cliff. Flatland City came to be in this period. ~375 A.G.: the Gandew Common Duel Rights & Law was established, and it evolved over the years.
+- **Isolated Period (~270 to ~570 A.G.):** Gandew kept out of human affairs while making use of the Goodbye Cliff. Flatland City came to be in this period. ~375 A.G.: the Gandew Common Duel Rights & Duties was established, and it evolved over the years.
 - **Greedy Humans Period (~570 to ~680 A.G.):** Tolerideme, winning its war against Sanbi, marched on Gandew in 570 A.G., and a great war between the three kingdoms began. The Darfaries were now as flexible as humans in warfare, so it wasn't easy, and war after war mostly ended in stalemate (see The Greed Period under Humans).
 - **The Prosperity Treaty Period (~680 A.G. to today):** the Darfaries, Wozefaries and Sorefaries became equal to humans under the law, but kept some traditions, which was allowed, since each kingdom could have its own laws as long as they obeyed the Prosperity Treaty (see The Prosperity Treaty Period under Humans).
 

@@ -364,7 +364,7 @@
 * **Crime/Law**  
   * Every punishment is done by combat.
 
-  * ### **Gandew Common Duel Rights & Law** 
+  * ### **Gandew Common Duel Rights & Duties** 
 
     * \~375 A.G. first iterations of it were implemented.  
     * See Laws/Treaties  
