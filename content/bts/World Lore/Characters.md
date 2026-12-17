@@ -944,7 +944,7 @@ A new maid at Sanbi Castle, on the night shift. She was called "Meya" in an earl
 A big, tough-looking and intelligent Cruro who fled Cruroland for a new life. Forway culture seeped into him, and with his drive, he made a fortune with other Cruros when he founded the Half-Cruro guild. His friend [Coema](#coema-sanbi-half-cruro) helped the guild shine. (His name follows the Name Schema: Sanbi, his place, and Half-Cruro, his guild.)
 
 - **Race:** Cruro.
-- **Birthday:** 1018 A.G. Adrian 37th.
+- **Birthday:** 995 A.G. Adrian 37th.
 - **Attracted to:** THICC Cruro girls.
 - **Myers-Briggs:** ENTJ.
 - **Intelligence:** average human intelligence, with street smarts, especially for sniffing out good deals.
@@ -960,8 +960,8 @@ A big, tough-looking and intelligent Cruro who fled Cruroland for a new life. Fo
 He grew up in a village where he was almost culled. His mother fled with him, but she was killed by bandits, and the kid found his way to a village where he became the village pet, of sorts. Word spread, and [Kiko](#kiko-sanbi-half-cruro) eventually brought him under the Half-Cruro guild's care. Zico still visits that village every so often to say hi.
 
 - **Race:** Cruro.
-- **Birthday:** 1023 A.G. Asa 69th.
-- **Fascinated by:** cute Cruro girls, and Wozefaries.
+- **Birthday:** 1000 A.G. Asa 69th.
+- **Attracted to:** cute Cruro girls, and Wozefaries.
 - **Myers-Briggs:** ESFJ.
 - **Intelligence:** still wet behind the ears, with tons to learn working under Kiko, and can't quite manage on his own yet. A bit dumb, in other words.
 - **Habits:** writes while others talk, and waves his notebook around for attention if nobody is "listening" to him.

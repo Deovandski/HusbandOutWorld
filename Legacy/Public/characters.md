@@ -224,7 +224,7 @@ Kibe (989 A.G. Adrian 20th) was raised at an orphanage and received an opportuni
 
 ![](../Behind%20The%20Scenes/Illustrations/Characters/Kiko%20Sanbi%20Half-Cruro.png)
 
-Kiko (1018 A.G. Adrian 37th) is an entrepreneur known for founding the Half-cruro and bringing it from nothing into one of the biggest, at least in terms of raw size, guilds in the Sanbi kingdom. Some have accused his guild contracts of violating The Prosperity Treaty Section #4 Sub 1 & 3 for making the contract lopsided in benefitting the guild. However, Forway officials have stated that the fact it grants a pathway for Cruros to flee the tribes and become proper kingdom citizens is a fair exchange for lifelong servitude at cheap rates.
+Kiko (995 A.G. Adrian 37th) is an entrepreneur known for founding the Half-cruro and bringing it from nothing into one of the biggest, at least in terms of raw size, guilds in the Sanbi kingdom. Some have accused his guild contracts of violating The Prosperity Treaty Section #4 Sub 1 & 3 for making the contract lopsided in benefitting the guild. However, Forway officials have stated that the fact it grants a pathway for Cruros to flee the tribes and become proper kingdom citizens is a fair exchange for lifelong servitude at cheap rates.
 
 ## Kozaku Forway
 
@@ -434,4 +434,4 @@ Yosuke (959 A.G. Adrian 8th) is a connoisseur of food. He took the opportunity h
 
 ![](../Behind%20The%20Scenes/Illustrations/Characters/Zico%20Sanbi%20Half-Cruro.png)
 
-Zico (1023 A.G. Asa 69th) works for Kiko or is perhaps an assistant to him. He's like the village dog, walking about Sanbi every single day, grunting away something akin to words as he scribbles away on his journal to communicate with anyone willing to give him an ear. Some say you haven't visited Sanbi until you have spotted and said hi to Zico.
+Zico (1000 A.G. Asa 69th) works for Kiko or is perhaps an assistant to him. He's like the village dog, walking about Sanbi every single day, grunting away something akin to words as he scribbles away on his journal to communicate with anyone willing to give him an ear. Some say you haven't visited Sanbi until you have spotted and said hi to Zico.

@@ -384,3 +384,8 @@ So she became King-maid on 1038 A.G. Asa 9th, the day before her Asa 10th birthd
 3. Anpu and Bata: are they Gamal and Naunet's sons, and Neferteri's brothers? The notes only hint at it.
 4. Lofinghy's "Aquamarine-General" and Lofingha's "Amethyst-Captain" read like ranks in the guild's place. What are their guilds?
 5. Hiromi and Yacamim: "technically the prince of both Gandew and Sanbi" after their romance. Married?
+
+## Zico and Kiko born earlier (2026-12-17, Sinoi the Fisherman P18)
+Zico appears in the first days of the game Sinoi the Fisherman (1015 A.G.), so the author moved his birth to 1000 A.G. Asa 69th, and Kiko's to 995 A.G. Adrian 37th so Half-Cruro is founded and Zico is in his care by then. His decision and answers, word for word, are in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` › P18.
+- **Change to the abridged text:** both Birthday lines. Zico is now 39 in 1039, an adult, so his "Fascinated by" line (the minors' wording from batch 5) reads "Attracted to", the adults' wording.
+- **Kept as written, at the author's word:** "young in his ears" (his nature, not his age) and the backstory of the kid who became a village's pet.
