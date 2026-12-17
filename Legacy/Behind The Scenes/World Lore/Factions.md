@@ -207,7 +207,7 @@
 * **Isekai History**  
   * Created by “boss”. See Kozaku Forway for more information.  
 * **Area of operation**  
-  * Between Forway City and Sanbi Kingdom. Mostly attacking specific travelers, but sometimes stealing loot from houses when the chance arises.  
+  * Around Forway, mostly the Forway–Sanbi road. (See World Lore Q&A › Lore Consistency, #278.) Mostly attacking specific travelers, but sometimes stealing loot from houses when the chance arises.  
 * **Recruitment**  
   * Mostly done by bandits who know other bandits.  
 * **Identification**  

@@ -656,7 +656,7 @@ Only humans may live in the city; any other species must wear a triangle amulet 
 
 # Waterfall
 
-Over time, smart people saw the potential of using the waterfall to grind grain, and the city flourished. With the Prosperity Treaty, it became the center for producing fish meal (from Sanbi's dried fish) and flour (from Tolerideme's Domar wheat), and for tourists who come to see its beauty.
+It began as a war measure: a Sanbi King built the city on the Waterfall, then a small village, to flood Tolerideme's farmland (see [World Timeline](/lore/history/)). Over time, smart people saw the potential of using the waterfall to grind grain, and the city flourished. With the Prosperity Treaty, it became the center for producing fish meal (from Sanbi's dried fish) and flour (from Tolerideme's Domar wheat), and for tourists who come to see its beauty.
 
 #### Politics
 

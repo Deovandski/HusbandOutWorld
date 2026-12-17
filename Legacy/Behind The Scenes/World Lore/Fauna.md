@@ -343,7 +343,7 @@
 * **Website Description**  
   * **Lansha** is a Cruro favorite\! So much so, you often can trade anything you want from them with a simple succulent chunk of grilled Lansha—or if the cruro is pretty savage, it will just snatch it from you, and your hand too\! The meat's flavor is akin to goat or lamb. It takes getting used to, but once you do, it goes well with anything. Catching one and cooking it can be tricky if you don’t know what you’re doing. Their main defense is coating their bodies with a sour secretion that makes biting them impossible to stomach. Hunting them down requires skill to one-shot their brain, and even more skill to skin them and their sour glands.   
 * **Isekai History**  
-  * A native of the cruro lands, sometimes found as far south as Waterfall. Sometimes as high up as Tastyleaf.  
+  * A native of the cruro lands, sometimes found as far west as Waterfall, and up to Tastyleaf's hills. (See World Lore Q&A › Lore Consistency, #278.)  
 * **Scientific History**  
   * Elephant with Hippothamus  
 * **Habitat**  

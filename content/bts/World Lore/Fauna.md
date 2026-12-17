@@ -146,7 +146,7 @@ Birds native to the deserts, where they spend most of their lives; they come dow
 
 # Lansha
 
-A native of the Cruro lands, sometimes found as far south as Waterfall, or as far up as Tastyleaf.
+A native of the Cruro lands, sometimes found as far west as Waterfall, and up to Tastyleaf's hills.
 
 - **Inspired by:** Elephant with Hippopotamus.
 - **Habitat:** Cruro lands.

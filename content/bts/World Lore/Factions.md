@@ -115,7 +115,7 @@ A group of fat men who turned to banditry for extra beer money. They were mocked
 
 Created by "the boss": see Kozaku Forway.
 
-**Area of operation:** between Forway City and the Sanbi Kingdom, mostly attacking specific travelers, but sometimes looting houses when the chance arises.
+**Area of operation:** around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises.
 
 **Recruitment:** mostly bandits who know other bandits.
 

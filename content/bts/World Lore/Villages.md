@@ -83,7 +83,7 @@ A village quite far from Forway City, which Harry and Dalila passed through. Nai
 
 # Winga Beak
 
-A small village off Deltacross. It has a Gandew lighthouse.
+A small village off Deltacross. It has a Forway lighthouse.
 
 ![][image2]
 
@@ -205,7 +205,7 @@ A village east of Sanbi, not far from where Eori kept Harry hostage. The basemen
 
 # Fastwater
 
-A village south of Sanbi. It has a lighthouse.
+A village east of Sanbi. It has a lighthouse. Fastwater and [Fostwater](#fostwater) are paired names on purpose: two lighthouse villages, one east of Sanbi and one north.
 
 ![][image17]
 
