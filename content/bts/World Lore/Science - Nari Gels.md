@@ -501,5 +501,16 @@ Not filled in yet.
 
 Made from ground nari mixed with the sap of a Rakuja vine: the vine's own antifreeze, which it makes when it senses the cold. A Nari Gel shop makes it, for less when the customer brings the vine.
 
-- **Usage:** rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.
-- **Cost:** ~8 Pearls.
+On gear, the vine's sap does the work; the nari carries it into the body for Tiers II to IV.
+
+- **Inventor:** Ice fishers at the foot of Gandew and Fuhrair, where the vine grows wild, after watching it keep its host trees from freezing.
+- **Subversions:** How long it holds, and how far below freezing it still works.
+- **Usage:** Rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.
+- **Cost:** ~8 Pearls for a Tier I dose.
+
+| Tier | Effect |
+|---|---|
+| I (Cosmetic) | Rubbed on gear (a reel, a line, a lock), it keeps frost and ice off it for about a day. Hands that rub it smell of passion fruit. |
+| II (Localized) | Rubbed on hands or feet, they stay nimble in the snow, with no numbness or frostbite. The skin there turns faintly yellow-green. |
+| III (Regional) | Swallowed, the chest and limbs shrug off cold water: a person can swim in winter water for a while. Lips and nails turn yellow. |
+| IV (Whole Body) | The whole body takes no harm from the cold for about a day, even in ice water. The skin goes passion-fruit yellow, and the person sweats a sticky, sweet sap. |

@@ -102,7 +102,7 @@ Names in this democratic kingdom sound like Brazilian names, and influences from
 #### Points of interest
 
 - **Governor State (#1):** the main house, where the current elected leader lives. Not as big as a whole village, but the whole state covers about 13 km² (about 5 square miles) of a private island where all the elected kingdom personnel live and work.
-- **Carbeyland (#2):** the "original" village, some say, where Carbey was first planted en masse. The other Carbeyland (#11) says the same: both call themselves the original, the first true village that founded what is now Freeish, and they resent each other to this day.
+- **Carbeyland (#2):** the "original" village, some say, where Carbey was first planted en masse. The other Carbeyland (#11) says the same: both call themselves the original, the first true village that founded what is now Freeish, and they resent each other to this day. Both keep the name: they fight over which one is really Carbeyland, and neither side will bend the knee.
 - **Farplace (#3):** it was, and still is, kind of far from everything.
 - **Treetop (#4):** named after the area's hunters, who often attack prey from the treetops.
 - **The Mill (#5):** the name stuck after it became the center of water-powered grain milling.

@@ -159,6 +159,7 @@
   * ### **Carbeyland (\#2)**
 
     * The “Original” village, as some say, where Carbey was planted in mass.
+    * Both farms keep the name: they fight over which one is really called Carbeyland, and neither side will bend the knee. (See World Lore Q&A › Lore Consistency, #308.)
 
   * ### **Farplace (\#3)**
 
