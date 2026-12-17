@@ -19,6 +19,7 @@
   * **Harry (?)** is a stranger born somewhere in the western part of our world. He was living a mundane life until he had a heart attack and dropped dead. He was on his way to becoming nothingness in his eternal rest, but suddenly at 1039 A.G. Paulin 14th, he was summoned. Now his memories of past life got jumbled. He doesn't even know who he truly is or what he is capable of, but that's not all of his woes, for his supposed new home does not feel familiar at all—surely, a long, rough journey is now ahead of him.  
 * **Race**  
   * Mostly Human, Some Bagarisa.  
+    * Until Arc 3: the soul explosion leading up to it at the Magina farm separated the tangled souls, so the Bagarisa/Gabiro remains came apart from his (the tangled pile of goo on the farm), and Harry became "purebred", as Takeo's taste test says. (See World Lore Q&A › Lore Consistency, #259.)  
 * **Birthday**  
   * 1039 A.G. Paulin 14th (He regards it as birthday, since he does not know his actual birthday)  
 * **Sexuality**  
@@ -859,7 +860,8 @@
 * **Website Description**  
   * **Ryo (974 A.G. Paulin 69th)** became an extremely wealthy merchant after his parents taught him the ropes\! Well, that is, if you do not count all the failed ventures he's still paying off after signing contracts. Somehow the mounds of debts still haven't deterred him from being spotted all over the kingdoms, doing even more business. He loves to brag about his motto to his close friends, *Gotta spend someone else's balls to make yourself some balls\!*  
 * **Race**  
-  * Wozefaries  
+  * Hybrid (Human \+ Wozefaries), passes as Wozefaries  
+    * Son of a human & Wozefaries, so by Races he is a human-like hybrid; everyone takes him for a Wozefaries (Vol 3's "so-called wealthiest Wozefaries"). (See World Lore Q&A › Lore Consistency, #259.)  
 * **Birthday**  
   * 974 A.G. Paulin 69th.  
 * **Sexuality**  
@@ -1011,7 +1013,7 @@
   * Loves to help.  
   * She doesn’t like getting called on something she should know but forget about. Can flip into crying her heart out if people keep prodding her.  
 * **Isekai History (Prior to Story)**  
-  * Born to Darfaries parents which threw her off the Goodbye Cliff. Rescued by Flatland, and they lived a simple life working for the town and local taverns when they met Yosuke on his travels. She bonded with him, and because Hanako wouldn’t leave her on her own, she came along, and now they work together as a family.  
+  * Born in Gandew and thrown off the Goodbye Cliff; no one knows her parents. (See World Lore Q&A › Lore Consistency, #259.) Rescued by Flatland, and they lived a simple life working for the town and local taverns when they met Yosuke on his travels. She bonded with him, and because Hanako wouldn’t leave her on her own, she came along, and now they work together as a family.  
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
@@ -1366,7 +1368,8 @@
 * **Website Description**  
   * **Lofingha** is one of the youngest Amethyst captains in Forway, one in a blue moon seen visiting her father in Sanbi. If you think she got to where she's at because of her father Lofinghy greasing the wheels, then you better keep that thought in your brain and not let it slip out of your mouth. Why so? She is just as strong-willed and has a strong sense of conviction in her morals, but her patience is likely a tenth of her father's. It's no joke; if you see a vein popping in her head, it's too late. You're fucked, but at least you're going to learn that she is just as capable as her father in getting anyone to fall in line—in her ways, that is, often starting with "bond" and ending with "age." You should also avoid asking too much about her Darfaries appearance, specifically her chopped ears or her chopping her ears as soon as she heals herself; a strong hint as to why is that her mother separated her father when she was a small kid. On the other hand, she stated previously that she just hates the floppiness of the ears, so nobody but herself knows exactly why.  
 * **Race**  
-  * Human  
+  * Human (half Darfaries)  
+    * Some hybrids keep Darfaries features, like her ears. (See World Lore Q&A › Lore Consistency, #259.)  
 * **Birthday**  
   * 1007 A.G. Asa 84th  
 * **Sexuality**  
