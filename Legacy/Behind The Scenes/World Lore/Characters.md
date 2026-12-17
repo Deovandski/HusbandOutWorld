@@ -1757,13 +1757,13 @@
 # **Clodoveu Big-Gyut**
 
 * **Website Description**  
-  * **Clodoveu (984 A.G. Moacir 24th)** is the leader of Blue Wozen’s second squadron and more of a babysitter of two unruly kids than a bandit. He grew up with Marcus back in Gyut. He was making his way to be just another apprentice after his parents sweated blood to pay to enroll him in fundamental education—but his constant daydreaming got him kicked out of his apprenticeship. His parents then kicked him out of the home soon after, and he stumbled through life, discovering himself as he did naughtier and naughtier things until Kozaku found and hired him. Feel free to say hi if you encounter him on his day off\! He is quite the gentleman to everyone. However, if you met him during his work *activities* then kiss your ass goodbye (in the literal sense if you're a twink, as he knows what he likes.)  
+  * **Clodoveu (984 A.G. Moacir 24th)** is the leader of Blue Wozen’s second squadron and more of a babysitter of two unruly kids than a bandit. He looked after Marcus and Wilson, two kids, back in Gyut. (See World Lore Q&A › Lore Consistency, #292.). He was making his way to be just another apprentice after his parents sweated blood to pay to enroll him in fundamental education—but his constant daydreaming got him kicked out of his apprenticeship. His parents then kicked him out of the home soon after, and he stumbled through life, discovering himself as he did naughtier and naughtier things until Kozaku found and hired him. Feel free to say hi if you encounter him on his day off\! He is quite the gentleman to everyone. However, if you met him during his work *activities* then kiss your ass goodbye (in the literal sense if you're a twink, as he knows what he likes.)  
 * **Race**  
   * Human & Darfaries  
 * **Birthday**  
   * 984 A.G. Moacir 24th  
 * **Sexuality**  
-  * Gay, but for Humans & Wozefaries twinks.  
+  * Gay, but for Humans & Wozefaries twinks, and Woolies (burly, hairy men). (See World Lore Q&A › Lore Consistency, #292.)  
 * **Myers-Briggs Type**  
   * INFP  
 * **Intelligence**  
@@ -1798,8 +1798,9 @@
   * He really likes putting food on the bodies of twinks and licking off it.  
 * **Isekai History (Prior to Story)**  
   * His mother is from Tolerideme, and his father is from Gandew. They had him in Freeish (Big-Gyut), so he experienced three different cultures, and ended up creating what he decides is best for himself.  
-  * He had fundamental education, but his constant daydreaming forced him into job hop, and was stuck in an apprentice role. Wilson joined him later, in the Blue Wozens. (See World Lore Q&A › Lore Consistency, #274.)  
-  * His parents kicked him off-home to experience the world, and maybe mature a bit. He quickly went hungry, and that was when Kozaku Forway noticed him, and brought him into the Blue Wozens. However, his daydream meant that he is basically a body in the team rather than someone who can bring forth tons of loot.  
+  * He had fundamental education, but his constant daydreaming forced him into job hop, and was stuck in an apprentice role.  
+  * He is the older one, the minder: he ran with Marcus and Wilson, two kids, for 5 to 7 years from Big-Gyut, before the Blue Wozens poached the three of them together. (See World Lore Q&A › Lore Consistency, #292.)  
+  * His parents kicked him off-home to experience the world, and maybe mature a bit. He quickly went hungry, and ended up running with Marcus and Wilson until Kozaku Forway's Blue Wozens poached the three of them. (See World Lore Q&A › Lore Consistency, #292.). However, his daydream meant that he is basically a body in the team rather than someone who can bring forth tons of loot.  
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
@@ -1856,7 +1857,7 @@
   * He hates people above him, or who tries to make their position as being above him clear.  
   * He likes most foods aside from the stuff that clearly tastes funky, but specially raw things.  
 * **Isekai History (Prior to Story)**  
-  * From Big-Gyut. Grown up in a poor household, and ended up in a life of crime as that seemed like the only option. Friend of Clodoveu  
+  * From Big-Gyut. Grown up in a poor household, and ended up in a life of crime as that seemed like the only option. Friend of Clodoveu: he and Wilson ran with Clodoveu, the older one, for 5 to 7 years before the Blue Wozens poached the three of them together. (See World Lore Q&A › Lore Consistency, #292.)  
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
@@ -1915,7 +1916,7 @@
 * **Isekai History (Prior to Story)**  
   * Grew up in a normal household as the middle child of parents who were too busy dealing with the younger kids and work to give attention.  
   * A friend of his neighborhood talked him into stealing something, and he thought that was pretty cool as he got some money basically from doing nothing (other than stealing.)   
-  * He was barely making ends meet when Clodoveu got in touch and brought him into Blue Wozens.  
+  * He was barely making ends meet, running with Marcus and Clodoveu (the older one, their minder) for 5 to 7 years, when the Blue Wozens poached the three of them together. (See World Lore Q&A › Lore Consistency, #292.)  
   * One day he crossed paths with Fernan, alongside his black Sapphire colleagues, and tried to steal his bow. He got his face punched to oblivion and back for trying, so he used his memory, and money, to recreate the bow as close as he could.   
 * **Stats**  
   * **Book \-**  

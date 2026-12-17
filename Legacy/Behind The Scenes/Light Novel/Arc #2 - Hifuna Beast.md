@@ -1189,8 +1189,9 @@ TODO: HAVE SOMEONE IN THE WOZEN PARTY THAT BOUNDS WITH HARRY OVER SOME OF THE ST
   * Someone on the bg “Magina guy\! Watch out\!”  
   * A spell launches towards Harry, and magina guy, blinding both temporarily.   
   * Magina guy “You fucing arsehole\!” His vision comes back ,and he sees people stabbing Harry, as he is driven back.  
-  * Magina guy. “Hold him back\!” He prepares a Body destroy spell.  
-  * Magina guy. “GET OUT\! ” he launches the spell against Harry. It splashes on his belly, and creates waves of liquifying flesh, bones & skin falling into the floor, with soul Flame around.  
+  * Magina guy. “Hold him back\!” He prepares a paralysis attack.  
+  * This farm boss breaks Black Magina's never-kill creed (the swords, the arrows), which is why Ryo can work out a deal with him. (See World Lore Q&A › Lore Consistency, #292.)  
+  * Magina guy. “GET OUT\! ” he launches the spell against Harry. It splashes on his belly, and Harry's body locks up and drops to the floor, paralysed, with soul Flame around. (See World Lore Q&A › Lore Consistency, #292.)  
   * Everyone sits back. The Magina guy stabs his sword on the floor. “Find who sent—”  
   * Harry's soul flame amidst the pool of liquified flesh lit up in Soul flame.   
   * They see the pool splitting up evenly.  
@@ -1285,6 +1286,8 @@ TODO: HAVE SOMEONE IN THE WOZEN PARTY THAT BOUNDS WITH HARRY OVER SOME OF THE ST
   * Severino. “I need you to bring the bell, and pound on it at the center of the village. Tell people to gather their Fost stone, and weapons.”
 
 * ## Rebula, with several men with their weapons, and Fost stone posted. Takeo in Egua horseback near them.
+
+  * Takeo acts out of character in this book (cursing, joking, angling for credit) because he has been eating Hifuna Yabuca (see Characters › Takeo). (See World Lore Q&A › Lore Consistency, #292.)  
 
   * Takeo “You guys playing fort, or what?”  
   * Severino “You didn’t hear?”  
