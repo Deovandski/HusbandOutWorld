@@ -125,6 +125,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * Kibe. “Sure. How do I do that?”  
   * The whole room goes silent, and look at each other. Murmurs over each other, about what needs to happen, slowly fills the room. A distinct voice, perhaps because it is the only one with confidence, speaks in the back of the room, but does not reach everyone. A sudden sharp clear of the throat, from that same voice, cuts through all the arguments. “According to Sanbi Law, only an apprentice can replace a courtroom scientist.”  
   * {JWK} Name  
+  * He is Huneo, the apprentice Lofinghy lined up for Kibe in Vol 3. (See World Lore Q&A › Lore Consistency, #276.)  
   * Kibe. “All right then, you’re now my apprentice.” Kibe glances at the moving clouds in the distance, then back at the young, confident man. “Now you're the courtroom scientist.”  
   * Everyone in the room turns to the new courtroom scientist. He slowly shakes his head. “You’re missing a few steps. First, the 3 others need to approve a new apprentice. Second, a public hair paint must occur. Third. you need to train me to be up to par. Fourth, You resign publicly, then I take over the cargo in a public event too. That one can be the same.”  
   * Kibe “Let’s do that then. Let’s go get the approval. Everyone else, just go already.”  

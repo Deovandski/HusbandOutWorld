@@ -41,6 +41,10 @@ A point of interest on the World Map, not a village. The main bandit hideout, wh
 
 A point of interest on the World Map, not a village. An off-the-books, clandestine farm that grows Magina; it appears in the book series.
 
+# Forway's Lighthouse
+
+A point of interest on the World Map, not a village. Forway's own fishing shore, on Midwater; the sea lane to Triangle runs past it.
+
 # Fork Point
 
 A village near where two rivers meet, for people who wanted a peaceful life, but not too far from civilization.

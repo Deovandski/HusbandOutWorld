@@ -361,7 +361,7 @@ def build(b, m):
     pics = _pictures(b, m, data)
     lore = Lore(b, m)
     T = {'more': 'Read more', 'bts': 'Heads-up: this place\'s notes are only in Behind The Scenes, the author\'s full notes, with spoilers.',
-         'pop': 'Population', 'xy': 'On the map', 'inside': 'Inside', 'no_notes': 'No notes on the website yet.',
+         'pop': 'Population', 'ruins': 'Ruins', 'no_pop': 'None: only ruins are left', 'xy': 'On the map', 'inside': 'Inside', 'no_notes': 'No notes on the website yet.',
          'zoom': 'The world map, zoomed in on this place.',
          'in_city': 'In', 'map_no': 'Number on the city map', 'bts_tag': 'Behind The Scenes'}
     places = data['places']
@@ -404,8 +404,11 @@ def build(b, m):
         for p in sorted((p for p in places if p['kind'] == kind), key=lambda p: m.alpha_key(p['name'])):
             link = links[p['id']]
             facts = f'<div><dt>{esc(T["pop"])}</dt><dd>{p["pop"]:,}</dd></div>' if p.get('pop') else ''
+            if p.get('ruins'):   # a city that is only ruins now, with no population (Aldemeri, #276)
+                facts = f'<div><dt>{esc(T["pop"])}</dt><dd>{esc(T["no_pop"])}</dd></div>'
             inside = ''
-            md_line = f'- **{p["name"]}** (X {p["x"]}, Y {p["y"]})' + (f', population {p["pop"]:,}' if p.get('pop') else '')
+            md_line = (f'- **{p["name"]}** (X {p["x"]}, Y {p["y"]})' + (f', population {p["pop"]:,}' if p.get('pop') else '')
+                       + (', ruins, no population' if p.get('ruins') else ''))
             if link:
                 md_line += f'. [{link["label"]}]({link["url"]})' + (' (Behind The Scenes)' if link['bts'] else '')
             md.append(md_line)
@@ -436,7 +439,8 @@ def build(b, m):
             if p['id'] in cities:
                 city_btn = (f'<p class="layer-map__sub-line"><button type="button" class="layer-map__sub-open" data-sub-open="{esc(p["id"])}">'
                             f'{esc(CITY_WORDS["button"])}</button> <span>{esc(CITY_WORDS["button_note"])}</span></p>')
-            panels[p['id']] = (f'<h3><span>{esc(p["name"])}</span>{xy(p)}</h3><p class="layer-map__kind">{esc(KIND[kind])}</p>{zoom(p)}'
+            kind_label = f'{KIND[kind]} · {T["ruins"]}' if p.get('ruins') else KIND[kind]
+            panels[p['id']] = (f'<h3><span>{esc(p["name"])}</span>{xy(p)}</h3><p class="layer-map__kind">{esc(kind_label)}</p>{zoom(p)}'
                                + (f'<dl class="layer-map__facts">{facts}</dl>' if facts else '') + city_btn + f'{inside}'
                                + (_more(link, T['more'], T['bts']) if link else f'<p class="layer-map__none">{esc(T["no_notes"])}</p>'))
             pins.append({'id': p['id'], 'x': p['x'], 'y': p['y'], 'label': p['name'], 'cls': kind, 'layer': 'places'})

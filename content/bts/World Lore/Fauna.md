@@ -528,6 +528,8 @@ A pig- and deer-like mammal whose meat isn't too gamy: a bit earthy, with hints 
 
 A Buhraies subjugation experiment: the Buhraies took a few chakis (chickens) and transformed them into fanchakis. As usual, both escaped containment, but the chakis went extinct, eaten up by the fauna and the Lishies. Fanchakis breed fast (like rats), so they survived and spread like wildfire, even with the Lishies hunting them by the thousands.
 
+**Fanbiro** (Vols 1 and 2): Princess Nina's fanchaki and "trusted mount". It holds the rest of [Gabiro](/lore/characters/#gabiro-sanbi-royal)'s split soul. At Sanbi's experimental farm it bred an entire flock; their fertilized eggs have a blood-red yolk that tastes like veal steak and eggs. Neferteri ruled it must no longer be named Fanbiro, and its eggs and meat are to be sold as an interspecies breeding experiment; Kibe butchered it in the lab (Vol 2).
+
 - **Inspired by:** Chicken.
 - **Habitat:** Most common in the dense forests along the coast and around Freeish and Blood.
 - **Tastes like:** Fatty chicken, very tender.

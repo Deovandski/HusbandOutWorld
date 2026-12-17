@@ -2648,6 +2648,7 @@
   * Buhraies' subjugation experiment.   
   * Buhairs got a few chakis (chickens) and transformed them into fanchakis. As usual, both of them fled their containment, but chakis grew extinct as the fauna/Lishies ate it all up.  
   * Fanchakis are quick to breed (like rats) so they survived and spread around like wildfire, even though Lishies were hunting them in the thousands.  
+  * **Fanbiro** (Vols 1 and 2): Princess Nina's fanchaki and "tru-ted mount". It holds the rest of Gabiro's split soul (see Characters › Gabiro). At Sanbi's experimental farm it bred an entire flock; their fertilized eggs have a blood-red yolk that tastes like veal steak and eggs. Neferteri ruled it must no longer be named Fanbiro, and its eggs and meat are to be sold as an interspecies breeding experiment; Kibe butchered it in the lab (Vol 2). (See World Lore Q&A › Lore Consistency, #276.)  
 * **Scientific History**  
   * Chicken  
 * **Habitat**  

@@ -92,7 +92,7 @@ If enough people ever harass Deo into finishing the story, these notes are the b
 
 - [Kibe](/lore/characters/#kibe-sanbi-royal): "That's it. You can all go now." The captains stand up, refusing to leave. "What? We're done with the city safety debriefing."
 - One of them steps forward. "We want you to retire." "Sure. How do I do that?"
-- The room goes silent, then fills with murmurs about what needs to happen. One confident voice in the back cuts through with a sharp clearing of the throat: "According to Sanbi law, only an apprentice can replace a courtroom scientist." It's [Huneo](/lore/characters/#huneo-sanbi-royal).
+- The room goes silent, then fills with murmurs about what needs to happen. One confident voice in the back cuts through with a sharp clearing of the throat: "According to Sanbi law, only an apprentice can replace a courtroom scientist." It's [Huneo](/lore/characters/#huneo-sanbi-royal), the apprentice [Lofinghy](/lore/characters/#lofinghy-sanbi-forway-aquamarine-general) lined up for Kibe in Vol 3.
 - "All right then, you're now my apprentice." Kibe glances at the clouds, then back at the young man. "Now you're the courtroom scientist."
 - Huneo shakes his head. "You're missing a few steps. First, the three others need to approve a new apprentice. Second, a public hair paint must happen. Third, you need to train me up to par. Fourth, you resign publicly, and I take over the post at a public event, too. Those last two can be the same event."
 - "Let's do that, then. Let's go get the approval. Everyone else, just go already." "Not so easy. You need to write a letter summarizing all my qualities, and why I'm the one." Kibe groans. "How do I write this letter?" "I can show you."
