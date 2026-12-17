@@ -333,7 +333,7 @@
 
 * **Isekai History**  
   * Piece west of Sweetlake. Densely populated forest.  
-  * Loads of Tree Trunks are found here. They seem to grow more active the farther southwest you go, almost as if they were trained to keep humans at bay.  
+  * Loads of Trunk People are found here. They seem to grow more active the farther southwest you go, almost as if they were trained to keep humans at bay. (See World Lore Q&A › Lore Consistency, #307.)  
   * Large flowers can also be found here.
 
 * ## **Points Of Interests**

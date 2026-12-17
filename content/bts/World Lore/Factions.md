@@ -53,7 +53,7 @@ Magina (a drug that's smoked) is how they got into the black market business; th
 
 # Wood People
 
-Once a famous guild of Wood People killers, it fell apart when some bad Wood Yabuca (apples) joined and steered it into banditry. Adventurers went after their heads, and they now seem disbanded, though some say otherwise. They act like the Blue Wozens but blame the Wood People instead, and their motive is simply easy money, not revenge. They often harass villagers for protection money against the Wood People, or deliberately set the Wood People on the village to attack it mindlessly.
+Once a famous guild of Wood People killers, it fell apart when some bad Wood Yabuca (apples) joined and steered it into banditry. Adventurers went after their heads, and they now seem disbanded, though some say otherwise. They act like the Blue Wozens but blame the Wood People instead, and their motive is simply easy money, not revenge. They often harass villagers for protection money against the Wood People, or deliberately set the Wood People on the village to attack it mindlessly. The name is ironic on purpose: a guild of Wood People killers that now lives off the Wood People.
 
 **Area of operation:** mostly Tolerideme to Forway.
 
@@ -63,7 +63,7 @@ Once a famous guild of Wood People killers, it fell apart when some bad Wood Yab
 
 **Members:** 5 masters, 15+ apprentices.
 
-# Bagarisas Brothers
+# Bagarisa Brothers
 
 Brothers who lost their families to bandits from another faction and became vigilantes. Their belief in "guilty until proven innocent" goes against Forway Law, so they're always on the run.
 
@@ -128,7 +128,7 @@ Created by "the boss": see Kozaku Forway.
 | Second Squadron | Marcus Big-Gyut, Wilson Big-Gyut, Clodoveu Big-Gyut |
 | Third Squadron | 3 |
 
-# Hidden Sorenos
+# Hidden Soreno
 
 Built by a small group of Forway's richest people to do all kinds of crazy deeds in the background, especially to curb their enemies' success without leaving a paper or blood trail: a way around the bureaucracy and those in power. They're slow to plan and act, but extremely precise when they strike.
 
@@ -146,7 +146,7 @@ Built by a small group of Forway's richest people to do all kinds of crazy deeds
 
 There's no official artwork; some people assume this would be it.
 
-A group inside Forway's administration that seeks power by unifying Forway into a single nation, then bringing every leader under its command. Their formal goal is to finish what the courtroom scientists started: abolish the kingdoms altogether, one nation under Forway. The scientists toppled the kings in 680 A.G. but stopped short: Forway ended up a controller between the kingdoms, more a united council than a crown, and the Black Sapphires still mean to go all the way. Not the same as the Hidden Sorenos, but with somewhat similar goals.
+A group inside Forway's administration that seeks power by unifying Forway into a single nation, then bringing every leader under its command. Their formal goal is to finish what the courtroom scientists started: abolish the kingdoms altogether, one nation under Forway. The scientists toppled the kings in 680 A.G. but stopped short: Forway ended up a controller between the kingdoms, more a united council than a crown, and the Black Sapphires still mean to go all the way. Not the same as the Hidden Soreno, but with somewhat similar goals.
 
 It was started by three Sapphire adventurers and has since grown to include a couple of Forway City officials. Since their plans move very slowly, they specialize in research into eternal life: whoever is left is mostly focused on keeping their souls alive as long as possible, while some try to crack the truth about the ancient species above Hifuna, make contact with them, or even dominate them (another urban legend, but based in truth).
 

@@ -59,7 +59,7 @@
   * ### **Cadioca With Fried Fish & Domar Gyut**
 
     * Available more on the soil group.  
-    * Fried Fish breaded in Domar Gyut and eaten with Cadioca and Basi Pulp.  
+    * Fried Fish breaded in Domar flour and eaten with Cadioca and Basi Pulp. (See World Lore Q&A › Lore Consistency, #307.)  
     * \~14 Pearls/Meal  
     * ![][image6]
 
@@ -694,7 +694,7 @@
     * Old dock, now used chiefly by smaller boats to be taken ashore and some Eguas as they enter/leave the river.  
     * Common place for Soul Send Away ceremonies.
 
-  * ### **Ungandy’s factory (\#?)**
+  * ### **Ungady’s factory (\#?)**
 
     * Not far from Old Wharf. Most are known for making Deep blue non-explosive nari bombs.
 

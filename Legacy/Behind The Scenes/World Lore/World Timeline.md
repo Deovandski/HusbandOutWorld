@@ -48,7 +48,7 @@
   * Their attempts at negotiation never worked.  
   * \~3,150 B.G. Finaies invaded through the sea, but Fuhraies were too far away to have been impacted by them, as Buhraies and Lishies killed everyone.  
 * **Red Snow Period (\~3,000 B.G \- \~2,100 B.G.)**  
-  * Lishins began fighting, or rather, bullying the Fuhraies as well, since the battle with the Buhraies was a stalemate. However, this battle also ended in a stalemate.  
+  * Lishies began fighting, or rather, bullying the Fuhraies as well, since the battle with the Buhraies was a stalemate. However, this battle also ended in a stalemate.  
     * Negotiations never went anywhere either.  
   * Some of the Fuhraies fled old Fuhrair north to the biggest mountain to create Fuhrair, as they were sick of the skirmishes.  
   * \~2,650 B.G. The Buhraies mounted a secret assault through the desert, but the desert took care of most of them, leaving the Fuhraies to easily defend themselves.  
@@ -122,7 +122,7 @@
 * **Blood Feast Period (\~15,000 B.G \- \~10,000 B.G.)**  
   * The Finaies near what is now Tolerideme began to feast on fauna/beasts for blood & bone marrow. The variety of blood consumed triggered a mutation of their bodies. In other words, the creation of Buhraies.  
 * **Blood & Soul Energy Period (\~10,000 B.G \- \~6,000 B.G.)**  
-  * The Buhraies developed their own interface with blood. Its hunger for more power led it to clash with the Finnaies from the north and the Lishins from the South at the same time.  
+  * The Buhraies developed their own interface with blood. Its hunger for more power led it to clash with the Finnaies from the north and the Lishies from the South at the same time.  
   * The constant battling led them to further flesh out their capabilities. At the same time, Lishies began to grow resistant to it, resulting in a stalemate.  
 * **Landscaping Period (\~6,000 B.G \- \~5,000 B.G.)**  
   * With a looming threat of Lishies' overwhelming numbers, Buhraies began terraforming a large section of the plains off the ground using Finaies' bodies ground into the ground to create a safe zone from the Lishies called Buhraies Plains.  
@@ -167,7 +167,7 @@
     * Some of the Wood People became unchained.  
 * **Bahyum Castle Period (\~1,500 B.G \- \~855 B.G.)**  
   * They built the biggest research station ever, called Bahyum, where they attempted to create an automated army factory, but they struggled to control it—it always had a life of its own.  
-  * \~855 B.G. With a coordinated attack from the Lishies, Naked Bruntos, and a sudden turn for the worse within the Bahyum castle (sabotage), the Buhraies were in a pinch. However, they were too stubborn to fight together, and they began to lose ground against Naked Bruntos and Lishins.  
+  * \~855 B.G. With a coordinated attack from the Lishies, Naked Bruntos, and a sudden turn for the worse within the Bahyum castle (sabotage), the Buhraies were in a pinch. However, they were too stubborn to fight together, and they began to lose ground against Naked Bruntos and Lishies.  
   * \~855 B.G. The Buhraies activated their last defenses by unchaining Wood People, but they mindlessly attacked everyone and everything.  
     * \*Unchaining as in removing the Fost Stone from the top of the Wood People  
     * Over the years, it rapidly multiplied, and as it expanded, it killed countless humans. However, humans figured out how to use the Fost Stone to their advantage and built villages with Wood People surrounding it.  

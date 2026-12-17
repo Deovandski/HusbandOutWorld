@@ -571,6 +571,11 @@
       "find": "Nefeteri’s footing",
       "replace": "Neferteri’s footing",
       "why": "Typo in the published novel, fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
+    },
+    {
+      "find": "Monno, Munnu, Sunna",
+      "replace": "Monno, Monnu, Sunna",
+      "why": "The author's ruling (World Lore Q&A › Lore Consistency, #307): Monnu, like Monnulow and Monnuhigh; the published novel stays as it is."
     }
   ],
   "Legacy/Behind The Scenes/Light Novel/Arc #1 - Dubious Contract/Vol 3 - Third Wheel.md": [
@@ -583,6 +588,16 @@
       "find": "WHEN YOU GET TO LONG-BRIDGE",
       "replace": "WHEN YOU GET TO LONG BRIDGE",
       "why": "The village is Long Bridge (Long-Bridge is Arukia's badge name); fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
+    },
+    {
+      "find": "the colored, fleshy yyuta meat",
+      "replace": "the colored, fleshy Yuyta meat",
+      "why": "The author's ruling (World Lore Q&A › Lore Consistency, #307): Yuyta, as the rest of Vol 3 spells it; the published novel stays as it is."
+    },
+    {
+      "find": "a curious Yyuta was snooping",
+      "replace": "a curious Yuyta was snooping",
+      "why": "The author's ruling (World Lore Q&A › Lore Consistency, #307): Yuyta, as the rest of Vol 3 spells it; the published novel stays as it is."
     }
   ],
   "Legacy/Behind The Scenes/Light Novel/Arc #2 - Hifuna Beast.md": [
@@ -657,6 +672,13 @@
       "find": "processed nari worm scales",
       "replace": "processed nari worm shell",
       "why": "Nari stones are made from the worm's shell (the author's ruling, World Lore Q&A › Lore Consistency, #283)."
+    }
+  ],
+  "Legacy/Public/time-calendar.md": [
+    {
+      "find": "Let’s meet at Moonahigh for some fun time.",
+      "replace": "Let’s meet at Monnahigh for some fun time.",
+      "why": "Monnahigh, like every other night timehunk (the author's ruling, World Lore Q&A › Lore Consistency, #307)."
     }
   ]
 }

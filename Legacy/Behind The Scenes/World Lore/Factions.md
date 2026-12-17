@@ -101,6 +101,7 @@
 * **Isekai History**  
   * Once a famous guild of Wood People killers that fell apart once some bad Wood Yabuca (apples) entered the group and steered them into banditry. Adventurers sought their head, and now they seem to be disbanded, but some say otherwise. They act similarly to Blue Wozens but blame Wood People instead. However, their motive is simply to make easy money rather than to seek revenge.  
   * They often harass villagers for protection money against Wood People, or they purposely set them to mindlessly attack the village in question.  
+  * The name is ironic on purpose: a guild of Wood People killers that now lives off the Wood People. (See World Lore Q&A › Lore Consistency, #307.)  
 * **Area of operation**  
   * Mostly Tolerideme to Forway.  
 * **Recruitment**  
@@ -115,7 +116,7 @@
 
 # 
 
-# **Bagarisas Brothers**
+# **Bagarisa Brothers**
 
 # **![][image5]**
 
@@ -226,7 +227,7 @@
 
 # 
 
-# **Hidden Sorenos**
+# **Hidden Soreno**
 
 # **![][image10]**
 
@@ -259,7 +260,7 @@
     * Started by three Sapphire adventurers, now expanded to a couple of Forway city officials as well.  
   * They are specializing in research into eternal life since their plans are going very slowly.  
     * Their formal goal is to finish what the courtroom scientists started: abolish the kingdoms altogether, one nation under Forway. The scientists toppled the kings in 680 A.G. but stopped short. Forway ended up a controller between the kingdoms, more a united council than a crown, and the Black Sapphires still mean to go all the way. (See World Lore Q&A › Lore Consistency, #263.)  
-  * Not the same as Hidden Sorenos, but somewhat similar goals.  
+  * Not the same as Hidden Soreno, but somewhat similar goals.  
   * To most people they are an urban legend. The core people are few and far between, but they still have pull through the Forway ranks.  
   * Whoever is left is mostly focused on research into keeping their souls alive for as long as possible, while some are trying to crack the truth about, establish contact with, if not dominate, the ancient species above Hifuna (another urban legend, but based in truth).  
   * If you are under their gaze, you can disappear without a trace and never be seen again. Some of what people blame on them is true; some is wrongly attributed to them. (See World Lore Q&A › Vol 4 Draft 2, Q7.)  
