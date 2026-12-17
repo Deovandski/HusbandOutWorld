@@ -202,10 +202,11 @@ Body Manipulation soul energy interface actions are rather easier to perform, bu
     * Five bottles of Black Honey are like eating tens of 2,000-calorie junk food meals. It is expensive, but there is plenty to go around.  
     * Body parts for later use are kept in jars of a viscous red jelly: finely ground nari stone mixed with blood.  
     * A piece of someone's flesh can be grown with Body Restore to see their real body (e.g., to identify a disguised intruder). (See World Lore Q&A › Vol 4 Draft 2, Q20.)  
+    * Restore on existing flesh keeps other interfaces' changes, but flesh regrown from a scrap is built from the soul's genes, so it shows the real body. (See World Lore Q&A › Lore Consistency, #287.)  
     * Disassembly attempts to explode the body.  
   * **CREATE/DESTROY**  
-    * Creates attempts to recreate the body of the target, born at the site where the spell was initiated.   
-      * Black Honey needs to be fed to clone it. It will be lifeless unless the original is killed, since only one entity can connect to a respective soul. Cloning yourself reduces lifespan and increases cancer rates due to linkage to the soul being forced to decrease in density, so it is heavily discouraged.  
+    * Originally, Create attempted to recreate the body of the target, born at the site where the spell was initiated. (See World Lore Q&A › Lore Consistency, #287.)   
+      * Originally, Black Honey needed to be fed to clone it. (See World Lore Q&A › Lore Consistency, #287.). It will be lifeless unless the original is killed, since only one entity can connect to a respective soul. Cloning yourself reduces lifespan and increases cancer rates due to linkage to the soul being forced to decrease in density, so it is heavily discouraged.  
     * Attempt to destroy the whole body of the target by explosion. Only causes internal/external bleeding on lower tiers. Medium tiers can cause convulsions, and on higher tiers, it causes an explosion.  
 * **Interface**  
   * ![][image9]  
