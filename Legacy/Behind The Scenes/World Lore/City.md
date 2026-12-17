@@ -12,11 +12,11 @@
   * Beasts/Forway probing around.  
 * **Society Composition**  
   * Mostly humans. A handful of Darfaries, a few Wozefaries, and tons of Sorefaries. A handful of adventurers with Bruntos or Sorefaries.  
-* **Religion**  
+* **Customs**  
   * Hunting totems made from bones, stone, Fost stone, and wood that are placed and maintained around town.  
   * They also believe in eating bone meal to keep one’s soul strong.  
 * **Culture**  
-  * See Religion. They are rather tribalistic in nature but welcoming to non-authoritative-looking people. They are always willing to fight and compete to be the best while also preserving their hunting secrets through guild generations.  
+  * See Customs. They are rather tribalistic in nature but welcoming to non-authoritative-looking people. They are always willing to fight and compete to be the best while also preserving their hunting secrets through guild generations.  
     * Some families actively avoid using any Forway Embassy services.
 
 * ## **Food/Drink**
@@ -164,7 +164,7 @@
   * Some Sabi citizens still hold a grudge against Cruro as they took away an easy job of collecting Pearls.  
 * **Society Composition**  
   * Mostly crocus, dumb crocus, a few intelligent ones, and rarely a highly intelligent one that stays around.  
-* **Religion**  
+* **Customs**  
   * None  
 * **Culture**  
   * Tribal. A rite of passage for a young Cruru is to kill one Wood Person, bring the body over to build a hut, and tame a crocu.
@@ -259,8 +259,8 @@
 * **Society Composition**  
   * Mostly human, some Wozefaries, and a few other species.  
     * A significant number of richer older humans.  
-* **Religion**  
-  * Same as freeish. No overarching religion, all but random ones through the mix of people.  
+* **Customs**  
+  * Same as freeish. No overarching customs, just random superstitions and traditions through the mix of people. (See World Lore Q&A › Lore Consistency, #291.)  
 * **Culture**  
   * Melting-pot-like ForWay City, but they are not as cold as they are because fewer people live there.
 
@@ -383,7 +383,7 @@
 * **Society Composition**  
   * Mostly Bruntos with humans coordinating with them.  
   * People are often whiter than usual due to reduced sun exposure.  
-* **Religion**  
+* **Customs**  
   * They are nature-minded people. They even began burying people in the land and planting banana trees on top of them at some point.  
 * **Culture**  
   * Colder to foreigners, and outright violent if they bring any harm to them or Bruntos.
@@ -489,7 +489,7 @@
   * Mostly Wozefaries, with some Sorefaries. A few humans.  
     * Some humans from Sundeath as well.  
   * \*Lots of tourists here, pending far more on the male side of things.  
-* **Religion**  
+* **Customs**  
   * “Flatland is here to satisfy you.”  
 * **Culture**  
   * They are very open-minded and warm. However, step out of the line or try to pry into their private matters, and they will kill you to protect their town and citizens.  
@@ -632,7 +632,7 @@
   * If someone were to try to overthrow the current balance of power, or plant false information between leaders to provoke arguments.  
 * **Society Composition**  
   * Mixed as well.  
-* **Religion**  
+* **Customs**  
   * Mixed as well, but money is becoming the religion.  
 * **Culture**  
   * Big city. People don’t really talk to strangers.   
@@ -771,7 +771,7 @@
   * Cold Snaps, themselves  
 * **Society Composition**  
   * Mixed. More Darfaries than humans.  
-* **Religion**  
+* **Customs**  
   * Mixed, but pending to the individualist side.  
 * **Culture**  
   * Widespread gambling. People are trying to make as much money as possible.
@@ -849,7 +849,7 @@
   * Forway decides to take firm action.  
 * **Society Composition**  
   * Of all kinds. Some shady characters can be found here.  
-* **Religion**  
+* **Customs**  
   * Of all kinds.  
 * **Culture**  
   * Believe the past is the past, and people don’t talk about it. You deal with your own shit.  
@@ -939,7 +939,7 @@
 
   ![][image28]![][image29]
 
-* **Religion**  
+* **Customs**  
   * Beasts and Fauna of the land are erected around. Their eyes are pure Fost stone, and their bodies are made from mud.  
   * Sayna is one of the most powerful humanoids.  
 * **Culture**  
@@ -1033,7 +1033,7 @@
   * Similar to Blood  
 * **Relationships/Threats**  
   * Beasts/Disorganization from within.  
-* **Religion**  
+* **Customs**  
   * Similar to Blood  
 * **Culture**  
   * Similar to Blood, but more adventurers are living around here as they seek out new lands.
@@ -1125,8 +1125,8 @@
     * Beasts when they stray south and meet people traveling around.  
 * **Society Composition**  
   * Mostly humans, a significant number of Wozefaries from back in the days when they were slaves.  
-* **Religion**  
-  * People worship the tree for its natural protection against the beasts,  
+* **Customs**  
+  * People revere the tree, out of superstition, for its natural protection against the beasts, (See World Lore Q&A › Lore Consistency, #291.)  
 * **Culture**  
   * Similar to Sanbi, but more wary of strangers.  
     * However, they constantly argue over the tree's grounds but will take action if someone dares to harm it.
@@ -1232,12 +1232,12 @@
     * Tsunamis  
 * **Society Composition**  
   * Only humans can live in the city. Any other species must wear a triangle amulet for the duration of the stay.   
-* **Religion**  
+* **Customs**  
   * The triangle gave them new life, protecting them from the elements. It started off as people; now it has become something above and beyond people. A thing. A concept.  
 * **Culture**  
   * Similar to Sanbi, but not as warm and friendly if you don’t believe in the power of the triangle.  
     * Not exactly friendly to other species either. Pets are frowned upon.  
-    * Worships triangles. Specifically, the original triangle is held in the Triangle Cathedral. People come here to touch it in hopes of good luck and health. In some cases, people from other places come here in hopes of solving issues caused by their DNA, as Soul Energy can’t seem to solve those.
+    * Holds triangles in superstitious reverence. Specifically, the original triangle is held in the Triangle Hall. (See World Lore Q&A › Lore Consistency, #291.) People come here to touch it in hopes of good luck and health. In some cases, people from other places come here in hopes of solving issues caused by their DNA, as Soul Energy can’t seem to solve those.
 
 * ## **Food/Drink**
 
@@ -1249,7 +1249,7 @@
 * **Clothing**  
   * Like Sanbi Kingdom, but with Triangle cuts in their shirts and other things revolving around the triangle craziness.  
 * **Education**  
-  * Based on Forway, but with emphasis on Triangle teachings to force people into their cult from early on.  
+  * Based on Forway, but with emphasis on Triangle teachings to force people into their tradition from early on. (See World Lore Q&A › Lore Consistency, #291.)  
 * **Crime/Law**  
   * See Sanbi Kingdom  
 * **Local Embassy Quests**  
@@ -1272,7 +1272,7 @@
   * Tenderthrough  
     * Bridge between Freeish and Sanbi trading on the south end of the region.  
 * **Marriage**  
-  * Within the Triangle cathedral, with the guild of both persons present.  
+  * Within the Triangle Hall, with the guild of both persons present.  
 * **Name Influence**  
   * See Sanbi Kingdom
 
@@ -1305,7 +1305,7 @@
 
   * ### **Triangle Fest**
 
-    * Hold every Moacir. A bunch of people playing the triangle at the same rhythm around the cathedral in hopes of increasing the power of the triangle in keeping enemies at bay.
+    * Hold every Moacir. A bunch of people playing the triangle at the same rhythm around the Triangle Hall in hopes of increasing the power of the triangle in keeping enemies at bay.
 
   * ### **White Roundies Arrival**
 
@@ -1335,8 +1335,8 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
   * Not really.  
 * **Society Composition**  
   * Mostly humans, a decent number of fat people due to Tolerideme being nearby, and high carb consumption since fresh-baked bread is cheap. Darfaries can be seen as well, but they also tend to be slightly overweight. Not many Wozefaries/Sorefaries due to colder climates.  
-* **Religion**  
-  * Mixed between respecting “Sea” god & reverence towards the “Three Smart Ladies”  
+* **Customs**  
+  * Mixed between respect for the Sea & reverence towards the “Three Smart Ladies” (See World Lore Q&A › Lore Consistency, #291.)  
 * **Culture**  
   * Kinda keep to themselves but still not unwelcoming of strangers. Except to Tolerideme citizens who tend to get the “you wait in line longer” treatment.  
   * Kinda on the lazy side since they have so much job stability. They shit on Tolerideme citizens, but they don’t see their own laziness apparently
@@ -1484,7 +1484,7 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
   * Not really, but Wood People.  
 * **Society Composition**  
   * Mostly humans, some Darfaries. Some adventurers who settled around for winga hunting.  
-* **Religion**  
+* **Customs**  
   * Nothing really. More of a respect for their food source than anything.  
 * **Culture**  
   * The laziness of Tolerideme people. Everything is chill. Calm. Everyone is sleepy all the time, and without a care in the world.  

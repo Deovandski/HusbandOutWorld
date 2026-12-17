@@ -783,9 +783,9 @@
 * **Royalty/Politics**  
   * Royalty Marking  
     * They carry a Wood shovel on their hip passed down by the generations, if coordinating farmland. The shovel doesn’t seem to have anything special on its marking.  
-      * Booze King. Alcohol King.  
+      * Farm King. Dirt King. (See World Lore Q&A › Lore Consistency, #291.)  
     * They carry a corkscrew on their hip if coordinating the alcohol district. There does not seem to be anything special about it either, other than that it’s the same one passed down by generations.  
-      * Farm King. Dirt King.  
+      * Booze King. Alcohol King. (See World Lore Q&A › Lore Consistency, #291.)  
 * **Relationship/Threats**  
   * Some Waterfall City residents mistreat them for shunning physical work in favor of over-relience on magic. Also, Waterfall residents much rather negotiate prices and be more flexible compared to Toelridemians, who do not care for negotiating.  
   * Wood People present a threat, but they don’t seem to care  
