@@ -89,7 +89,7 @@
  },
  "43de76ff3543": {
   "en": "<strong>Coded by the AI; nothing on it is written by the AI except the interface words.</strong> At every build it collects the dates already written in his files: the Story Chronology's subs, the characters' birthdays, every other date in the World Lore, dates said inside the novels, and lines that name a year. Each one is shown as his own line (or the sentence around it), with a link to where it is written. The months, weekdays and Earth dates come from his calendar workbook; the weekday of a date is counted, not written. A date with no year in the notes is shown in the story's year and says so.",
-  "t": "<strong>Programado pela IA; nada nele é escrito pela IA além das palavras da interface.</strong> A cada build ele reúne as datas já escritas nos arquivos dele: os subs da Cronologia da História, os aniversários dos personagens, toda outra data do lore do mundo, as datas ditas dentro dos romances e as linhas que citam um ano. Cada uma aparece como a própria linha dele (ou a frase em volta), com um link para onde está escrita. Os meses, os dias da semana e as datas terrestres vêm da planilha de calendário dele; o dia da semana de uma data é contado, não escrito. Uma data sem ano nas notas aparece no ano da história e avisa isso."
+  "t": "<strong>Programado pela IA; nada nele é escrito pela IA além das palavras da interface.</strong> A cada build ele reúne as datas já escritas nos arquivos dele: os subcapítulos da Cronologia da História, os aniversários dos personagens, toda outra data do lore do mundo, as datas ditas dentro dos romances e as linhas que citam um ano. Cada uma aparece como a própria linha dele (ou a frase em volta), com um link para onde está escrita. Os meses, os dias da semana e as datas terrestres vêm da planilha de calendário dele; o dia da semana de uma data é contado, não escrito. Uma data sem ano nas notas aparece no ano da história e avisa isso."
  },
  "480d6113fe94": {
   "en": "<strong>Written by the AI:</strong> the app manifest, the icon generator (resizes and crops copies; the originals are only read), the service worker that keeps opened pages readable offline, and its offline notice.",
@@ -149,7 +149,7 @@
  },
  "626984cf8c33": {
   "en": "Deovandski's workbook: when and where every sub of Vol 1 to 4 happens (human).",
-  "t": "A planilha de Deovandski: quando e onde acontece cada sub dos Vol 1 a 4 (humano)."
+  "t": "A planilha de Deovandski: quando e onde acontece cada subcapítulo dos Vol 1 a 4 (humano)."
  },
  "63938d803ab3": {
   "en": "content/site.json",
@@ -249,7 +249,7 @@
  },
  "962998685a9c": {
   "en": "Deovandski's idea (#202), his Time Keeper illustration, and his workbook <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (human).",
-  "t": "A ideia de Deovandski (#202), a ilustração dele do Time Keeper e a planilha dele <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (humano)."
+  "t": "A ideia de Deovandski (#202), a ilustração dele do relógio e a planilha dele <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (humano)."
  },
  "98412b1e23d5": {
   "en": "Written by the AI: the page map that says which blog page and which original doc make up each website page.",
@@ -257,7 +257,7 @@
  },
  "99ff35e3221f": {
   "en": "<strong>The Vol 4 sheet was edited by the AI at his direction</strong> (December 2026): while fixing the Vol 4 Draft 3 checklist, he ruled on the dates and the AI typed them in, added the missing row for Chapter V sub 7, and filled in times and places from the draft. He then had the AI replace the older copy in Legacy with this one (\"it is now the correct version\"). Vol 1 to 3 are as he wrote them. The website reads the workbook at every build (<a href=\"tools/chronology.py\">tools/chronology.py</a>) and shows it as a grid with a tab per volume and a chapter tree (#202), in place of the blog's screenshots of the same tables. Nothing in the grid is written by the AI except the interface words (\"Expand all\", \"28 subs\").",
-  "t": "<strong>A aba do Vol 4 foi editada pela IA por orientação dele</strong> (dezembro de 2026): ao corrigir a checklist do terceiro rascunho do Vol 4, ele decidiu as datas e a IA as digitou, acrescentou a linha que faltava do Capítulo V, sub 7, e preencheu horários e lugares a partir do rascunho. Depois ele pediu que a IA substituísse a cópia mais antiga em Legacy por esta (\"agora é a versão correta\"). Os Vol 1 a 3 estão como ele escreveu. O site lê a planilha a cada build (<a href=\"tools/chronology.py\">tools/chronology.py</a>) e mostra como uma grade com uma aba por volume e uma árvore de capítulos (#202), no lugar das capturas de tela do blog dessas mesmas tabelas. Nada na grade é escrito pela IA, a não ser as palavras da interface (\"Expandir tudo\", \"28 subs\")."
+  "t": "<strong>A aba do Vol 4 foi editada pela IA por orientação dele</strong> (dezembro de 2026): ao corrigir a checklist do terceiro rascunho do Vol 4, ele decidiu as datas e a IA as digitou, acrescentou a linha que faltava do Capítulo V, subcapítulo 7, e preencheu horários e lugares a partir do rascunho. Depois ele pediu que a IA substituísse a cópia mais antiga em Legacy por esta (\"agora é a versão correta\"). Os Vol 1 a 3 estão como ele escreveu. O site lê a planilha a cada build (<a href=\"tools/chronology.py\">tools/chronology.py</a>) e mostra como uma grade com uma aba por volume e uma árvore de capítulos (#202), no lugar das capturas de tela do blog dessas mesmas tabelas. Nada na grade é escrito pela IA, a não ser as palavras da interface (\"Expandir tudo\", \"28 subcapítulos\")."
  },
  "9b209c48afe9": {
   "en": "Legacy/Public",
@@ -265,7 +265,7 @@
  },
  "9ca69d320cf2": {
   "en": "<a href=\"content/families.json\">content/families.json</a>, the badge names, Family lines and family trees on the <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Characters</a> page",
-  "t": "<a href=\"content/families.json\">content/families.json</a>, os nomes no crachá, as linhas de Família e as árvores genealógicas na página <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Personagens</a>"
+  "t": "<a href=\"content/families.json\">content/families.json</a>, os nomes no distintivo, as linhas de Família e as árvores genealógicas na página <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Personagens</a>"
  },
  "9e5e679f9117": {
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
@@ -285,7 +285,7 @@
  },
  "a3d5c50e1eed": {
   "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
-  "t": "<strong>Rascunhado pela IA, com as mudanças dele.</strong> Os contornos são dados que a página desenha sobre o mapa do mundo sem alterações, não uma imagem nova: lagos e rios foram traçados seguindo a água do mapa pela cor, as divisas do mar são linhas retas no meio do caminho entre as regiões, e os Lagos de Hifuna são uma zona que ele descreveu. O Mar de Tolerideme, a Baía de Freeish, as Lagoas de Midridge e os Lagos de Hifuna são nomes dele; os outros nomes que o lore ainda não tinha, as divisas e as faixas Hash foram propostas da IA, que ele aprovou em 2026-12-06 com mudanças (Aldemeri Reach, quatro faixas mudadas). As respostas dele estão em <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>."
+  "t": "<strong>Rascunhado pela IA, com as mudanças dele.</strong> Os contornos são dados que a página desenha sobre o mapa do mundo sem alterações, não uma imagem nova: lagos e rios foram traçados seguindo a água do mapa pela cor, as divisas do mar são linhas retas no meio do caminho entre as regiões, e os Lagos de Hifuna são uma zona que ele descreveu. O Mar de Tolerideme, a Baía de Freeish, as Lagoas de Midridge e os Lagos de Hifuna são nomes dele; os outros nomes que o lore ainda não tinha, as divisas e as faixas Hash foram propostas da IA, que ele aprovou em 2026-12-06 com mudanças (Braço de Aldemeri, quatro faixas mudadas). As respostas dele estão em <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>."
  },
  "a4c92bca57be": {
   "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
@@ -333,7 +333,7 @@
  },
  "beebd7043e2f": {
   "en": "The Time Keeper in the corner of every page (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)",
-  "t": "O Time Keeper no canto de cada página (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
+  "t": "O relógio no canto de cada página (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
  },
  "c39f6c800ffc": {
   "en": "content/summaries.json",
@@ -377,7 +377,7 @@
  },
  "e2b8447ce8be": {
   "en": "<strong>Coded by the AI.</strong> The half timehunks, the hours each compares to and their colours (sampled from the colour strips pictured in the workbook) are read from the workbook at every build. The picture is his own; the page only draws a light over the half timehunk it is showing and dims the rest, which is not part of the picture. Which half timehunk is \"now\" comes from the reader's own clock. The AI wrote the panel's words and the picture's alt text. At Deovandski's request (#216) the build also publishes it for his other sites (<code>/data/time-keeper.html</code>, one per language, and <code>/data/time-keeper.json</code>), from the same markup and workbook; the minute each half timehunk begins in the data file is worked out by the build (sixteen even parts from 6am), beside the workbook's own wording.",
-  "t": "<strong>Programado pela IA.</strong> Os meios timehunks, as horas a que cada um corresponde e suas cores (tiradas das faixas de cor desenhadas na planilha) são lidos da planilha a cada build. A imagem é dele; a página só põe uma luz sobre o meio timehunk que está mostrando e escurece o resto, o que não faz parte da imagem. Qual meio timehunk é \"agora\" vem do relógio do próprio leitor. A IA escreveu as palavras do painel e o texto alternativo da imagem. A pedido de Deovandski (#216), a build também publica o Time Keeper para os outros sites dele (<code>/data/time-keeper.html</code>, um por idioma, e <code>/data/time-keeper.json</code>), a partir do mesmo markup e da mesma planilha; o minuto em que cada meio timehunk começa no arquivo de dados é calculado pela build (dezesseis partes iguais a partir das 6h), ao lado da redação da própria planilha."
+  "t": "<strong>Programado pela IA.</strong> Os meios timehunks, as horas a que cada um corresponde e suas cores (tiradas das faixas de cor desenhadas na planilha) são lidos da planilha a cada build. A imagem é dele; a página só põe uma luz sobre o meio timehunk que está mostrando e escurece o resto, o que não faz parte da imagem. Qual meio timehunk é \"agora\" vem do relógio do próprio leitor. A IA escreveu as palavras do painel e o texto alternativo da imagem. A pedido de Deovandski (#216), a build também publica o relógio para os outros sites dele (<code>/data/time-keeper.html</code>, um por idioma, e <code>/data/time-keeper.json</code>), a partir do mesmo markup e da mesma planilha; o minuto em que cada meio timehunk começa no arquivo de dados é calculado pela build (dezesseis partes iguais a partir das 6h), ao lado da redação da própria planilha."
  },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",
