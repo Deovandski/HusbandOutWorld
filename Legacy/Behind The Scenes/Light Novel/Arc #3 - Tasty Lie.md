@@ -3,7 +3,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
 
 # **//TODO**
 
-* ## Harry loses the ability to understand anything in the Vraki language and to learn stuff from the beginning after he separated the soul.
+* ## ~~Harry loses the ability to understand anything in the Vraki language and to learn stuff from the beginning after he separated the soul.~~ Dropped: he keeps Vraki, "but he notices like he struggles to understand people more, so in a sense it's like the fundamentals stuck after he was summoned from him leaning and interacting". (See World Lore Q&A › Lore Consistency, #265.)
 
 # **\--Book 9 \- A Forced Restart--**
 
@@ -682,7 +682,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
 * ## Eori does not find the time to research Soul.
 
   * She is searching for books on the soul, but there is absolutely nothing, almost as if someone is hiding info from the public.  
-  * Her teacher appears and asks what she wants. Eori says Soul by Gabiro. Teacher is slightly flustered. She guides her to a smaller section at the end, kinda dusty on the soul. “Gabiro publishes many things, but never about the soul.”  
+  * Her teacher appears and asks what she wants. Eori says Soul by Gabiro. Teacher is slightly flustered. She guides her to a smaller section at the end, kinda dusty on the soul. “Gabiro publishes many things, but never openly about the soul. It’s buried in his other books.” (See World Lore Q&A › Lore Consistency, #265.)  
   * Eori reads books, and it’s people trying all kinds of shit, but all going wrong one way or another.  
   * The teacher “I strongly advise picking another subject field as a career goal.”
 

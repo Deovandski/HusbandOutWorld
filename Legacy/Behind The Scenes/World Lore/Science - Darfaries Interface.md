@@ -163,6 +163,7 @@
   * In the white hole event, a nearly decayed soul (Harry) was bound by pure chance.  
   * Gabiro was trying to bind a specific soul, but another soul (Harry's) was bound instead. What was left of the soul tied to the bagarisa corpse used in the "summoning ritual" (Vol 1, Chapter 1) was wildly different from Harry's soul.  
   * When the explosion happened, Gabiro's own soul was fused into the mix, and Harry's soul absorbed the capacity of all three. That is how Harry woke up able to speak Vraki, the common language, and why he later develops a custom interface (Vol 4). (See World Lore Q&A › Vol 4 Draft 2, Q5.)  
+    * Gabiro's soul was split: part went into Harry (his language and capacity), and the rest into the fanchaki Fanbiro, which is why Fanbiro is only bird-like. The soul explosion at the Magina farm (Arc 2) later separated Harry's part from him. (See World Lore Q&A › Lore Consistency, #265.)  
   * White Fire events are not quite an urban legend: they are known among scientists and in research. They were better known in the old times, before Forway really became a thing and resentment against messing with the soul became commonplace. (See World Lore Q&A › Vol 4 Draft 2, Q30.)  
 * **Interface**  
   * ![][image8]  

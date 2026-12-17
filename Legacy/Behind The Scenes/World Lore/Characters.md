@@ -2670,6 +2670,7 @@
   *   
   * A loud-mouthed prick who only cared about himself. Harry never met him.  
   * After the "silent" explosion in one of the castle towers, he later turned into a Fanchaki during a White Fire event.  
+    * His soul was split: part went into Harry, and the rest into the fanchaki Fanbiro (Vol 2). (See World Lore Q&A › Lore Consistency, #265.)  
   * Researchers are digging through his published works to understand his soul research. Some have figured out he was trying to reshape a soul to behave and look exactly as wanted, and suspect Neferteri directed it. (See World Lore Q&A › Vol 4 Draft 2, Q30.)  
 * **Stats**  
   * **Book 1**  

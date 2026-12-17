@@ -12,7 +12,7 @@ If enough people ever harass Deo into finishing the story, these notes are the b
 
 # //TODO
 
-Author's to-do: after his soul splits, Harry loses the ability to understand anything in the Vraki language, and has to learn everything again from the beginning.
+Author's to-do, dropped: Harry was going to lose the Vraki language after his soul splits. He keeps it, but he notices he struggles more to understand people: the fundamentals he picked up after the summoning, by learning and talking with people, stuck.
 
 # Book 9 - A Forced Restart › Prologue
 
@@ -383,7 +383,7 @@ Author's to-do: after his soul splits, Harry loses the ability to understand any
 
 #### Eori can't find a way to research the Soul
 
-- She searches for books on the soul, but there's absolutely nothing, almost as if someone is hiding the information from the public. {WIP-eoriTeacher} appears and asks what she's after. Eori: "Soul, by Gabiro." The teacher, slightly flustered, leads her to a small, kind of dusty soul section at the very end. "Gabiro published many things, but never about the soul."
+- She searches for books on the soul, but there's absolutely nothing, almost as if someone is hiding the information from the public. {WIP-eoriTeacher} appears and asks what she's after. Eori: "Soul, by Gabiro." The teacher, slightly flustered, leads her to a small, kind of dusty soul section at the very end. "Gabiro published many things, but never openly about the soul. It's buried in his other books."
 - Eori reads the books: people trying all kinds of shit, and all of it going wrong one way or another. The teacher: "I strongly advise picking another field as a career goal."
 
 #### Eori, bored at dinner; her roommate asks what she wants to do, and Eori says nothing, since she wants to research more
