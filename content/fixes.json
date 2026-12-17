@@ -590,5 +590,27 @@
       "replace": "Carbey is another staple food.",
       "why": "Gyut is the one currency anchor, 1 Pearl a kg (the author's ruling, World Lore Q&A › Lore Consistency, #273)."
     }
+  ],
+  "Legacy/Public/webcomic.md": [
+    {
+      "find": "Chapter III - Fake Eye",
+      "replace": "Chapter III - Fake Harry",
+      "why": "The author's ruling (World Lore Q&A › Lore Consistency, #293): the published Vol 2's chapter title."
+    },
+    {
+      "find": "Chapter III - PTO\n\nChapter IV - Scientific Child-making\n\nChapter V - Cockblock\n\nChapter VI - Big Momma",
+      "replace": "Chapter III - Scientific Childmaking\n\nChapter IV - Unwanted PTO\n\nChapter V - Big Momma\n\nChapter VI - Cockblock",
+      "why": "The author's ruling (World Lore Q&A › Lore Consistency, #293): the published Vol 3's chapter titles and order."
+    },
+    {
+      "find": "~59,000 words, 213 pages with 30 full-page color illustrations.\n\n**Store Links**\n\n[Amazon](https://www.amazon.com/dp/B0BT5XM4QC?binding=kindle_edition&qid=1656361003&sr=8-1&ref=dbs_dp_rwt_sb_pc_tkin) | [Bookbaby Shop](https://store.bookbaby.com/book/a-husband-out-of-this-world-failed-experiment)",
+      "replace": "~59,000 words, 213 pages with 30 full-page color illustrations.\n\n**Store Links**\n\n[Amazon](https://www.amazon.com/gp/product/B0CBMZNKKS)",
+      "why": "The author's ruling (World Lore Q&A › Lore Consistency, #293): Vol 2's own Amazon link; it had Vol 1's, and Vol 1's BookBaby page."
+    },
+    {
+      "find": "~39,000, 184 pages with 31 full-page color illustrations.\n\n**Store Links**\n\n[Amazon](https://www.amazon.com/dp/B0BT5XM4QC?binding=kindle_edition&qid=1656361003&sr=8-1&ref=dbs_dp_rwt_sb_pc_tkin)",
+      "replace": "~39,000, 184 pages with 31 full-page color illustrations.\n\n**Store Links**\n\n[Amazon](https://www.amazon.com/gp/product/B0GP3HL8CG)",
+      "why": "The author's ruling (World Lore Q&A › Lore Consistency, #293): Vol 3's own Amazon link; it had Vol 1's."
+    }
   ]
 }
