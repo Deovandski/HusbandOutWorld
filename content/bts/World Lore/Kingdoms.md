@@ -232,7 +232,7 @@ When two Darfaries like each other, they duel to see if it ends in a draw. If it
 
 #### Names
 
-Names often lean toward Asian names, especially Chinese and Japanese. City names are usually "High-Gandew", "Medium-Gandew" or "Low-Gandew". For all intents and purposes, that's the law of the land, and you'll likely be ostracized if it isn't on your badge. The culture has relaxed a bit, though: people shorten "Medium-Gandew" to "Mid-Gandew" on badges and get away with it, and at this rate "Mid-Gandew" may become official with the guards and kingdom staff.
+Names often lean toward Asian names, especially Chinese and Japanese. City names are usually "High-Gandew", "Medium-Gandew" or "Low-Gandew". For all intents and purposes, that's the law of the land, and you'll likely be ostracized if it isn't on your badge. The culture has relaxed a bit, though: people shorten "Medium-Gandew" to "Mid-Gandew" on badges and get away with it, and at this rate "Mid-Gandew" may become official with the guards and kingdom staff. Gandew folk may also drop the "High-" informally: in Vol 2, [Hiromi](/lore/characters/#hiromi-high-gandew-tough-hammer) shouts both "HIROMI GANDEW TOUGH-HAMMER" and "HIROMI HIGH-GANDEW TOUGH-HAMMER".
 
 #### Points of interest
 

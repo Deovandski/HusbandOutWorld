@@ -397,7 +397,7 @@
 * **Name Influence**  
   * Citizens’ names often lean towards Asian Names, specifically Chinese/Japanese.   
   * Usually, people have “High-Gandew”, “Medium-Gandew”, and “Low-Gandew” as the city names.   
-  * For all intents and purposes, that’s the law of the land, and you will likely be ostracized if you don’t have that on your badge. However, it seems that the culture has relaxed a bit on that front, with people shortening “Medium-Gandew” to “Mid-Gandew” on badges and getting away with it. At this rate, they might officially accept “Mid-Gandew” when talking with the guards or kingdom personnel.
+  * For all intents and purposes, that’s the law of the land, and you will likely be ostracized if you don’t have that on your badge. However, it seems that the culture has relaxed a bit on that front, with people shortening “Medium-Gandew” to “Mid-Gandew” on badges and getting away with it. At this rate, they might officially accept “Mid-Gandew” when talking with the guards or kingdom personnel. Gandew folk may also drop the “High-” informally (Hiromi shouts both “HIROMI GANDEW TOUGH-HAMMER” and “HIROMI HIGH-GANDEW TOUGH-HAMMER” in Vol 2). (See World Lore Q&A › Lore Consistency, #285.)
 
 * ## **Points Of Interests**
 

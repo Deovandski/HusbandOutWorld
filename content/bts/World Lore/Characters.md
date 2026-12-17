@@ -163,7 +163,7 @@ You can fully trust her as a party member, but don't pry into her past or try to
 
 # Kaiana Forway Cliff-Jumper
 
-A bit sassy and straightforward, like [Itagiba](#itagiba-sanbi-royal): she's his illegitimate child, after all. She has no idea, and her mother, now dead, didn't know who the father was; it happened while Itagiba was exploring the world under a fake name. With no family, she forged her own path, and is now an adventurer who stumbles from party to party, complaining until each one disbands and she has to find another. Her big bust comes from sigil rings, though she refuses to admit it.
+A bit sassy and straightforward, like [Itagiba](#itagiba-sanbi-royal): she's his illegitimate child, after all. She has no idea, and her mother, now dead, didn't know who the father was; it happened while Itagiba was exploring the world under a fake name. She was born and raised in Deltacross and still calls it her place ("KAIANA DELTACROSS!", Vol 2), though she's registered as Forway Cliff-Jumper. With no family, she forged her own path, and is now an adventurer who stumbles from party to party, complaining until each one disbands and she has to find another. Her big bust comes from sigil rings, though she refuses to admit it.
 
 - **Race:** human.
 - **Birthday:** 1014 A.G. Asa 15th.
