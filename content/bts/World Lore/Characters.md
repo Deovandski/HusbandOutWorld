@@ -120,7 +120,7 @@ He's very subservient to [Neferteri](#neferteri-sanbi-royal) and models himself 
   - **Habits:** avoidant; quiet.
   - **Speech:** avoidant; beats around the bush, if he speaks at all. Very respectful, to the point of sounding robotic; serious, like a leader. Never cracks a joke, and doesn't take charge of the conversation.
   - **Strengths:** serious; reserved; meticulous; shy; tidy; dogmatic; orderly.
-  - **Flaws:** mute (completely); dull; tense; boring; slight OCD issues; jealous; avoids fights.
+  - **Flaws:** near-mute (speaks only when needed); dull; tense; boring; slight OCD issues; jealous; avoids fights.
 - **Likes and dislikes:** fish and light-tasting food; not really fond of jerky; loves bread. Cleans his armor after taking it off.
 - **Interface:** Darfaries.
 

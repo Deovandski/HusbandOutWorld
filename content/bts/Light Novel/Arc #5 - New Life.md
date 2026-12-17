@@ -22,6 +22,7 @@ Ideas for the arc, not yet in order.
 #### Harry becomes a Pearl adventurer
 
 - A small ceremony, then drinks with Eiri, [Sora](/lore/characters/#sora-sanbi-blue-glass), [Itagiba](/lore/characters/#itagiba-sanbi-royal), the other maids and [Morika](/lore/characters/#morika-tolerideme). [Neferteri](/lore/characters/#neferteri-sanbi-royal) is nowhere to be seen.
+- Morika apologizes to Harry for Arc 4: he was acting under his debt contract.
 - Itagiba gets drunk and asks Harry a favor: find out whether he had any children under the name Juno Triangle. He also tells him to just enjoy his life as an adventurer.
 
 #### Morika gets promoted to Amethyst (or Aquamarine) by claiming Harry's search quest

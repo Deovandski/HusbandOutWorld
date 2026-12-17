@@ -344,7 +344,7 @@
       * Blunt  
       * Crazy (rarely)  
     * **Without Stinger Armor:**   
-      * Mute (Completely.)  
+      * Near-mute: speaks only when needed. (See World Lore Q&A › Lore Consistency, #303.)  
       * Dull  
       * Tense  
       * Boring  
