@@ -370,7 +370,7 @@ A local fruit from the dense forests and both islands. Its ancient-species name 
 
 # Lonllow
 
-Brought over by the Buhraies while working on summoning, after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).
+Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).
 
 - **Inspired by:** Banana, with a caramel flavor.
 - **Tastes like:** Banana.

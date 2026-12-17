@@ -1,6 +1,6 @@
 # **\--Vraki Language--**
 
-The Common language inherited from Finaies.
+The Common language inherited from Finaies. It started as the Finaies' script; the Buhraies then pushed to unify language across species, and it became the official language at the Mountain Pact. (See World Lore Q&A › Lore Consistency, #272.)
 
 Because of Buhraies bringing English-speaking humans into the mix, but removing the language aspect. However, not everything was removed, so over time, when humans took over, the fundamental basis of creating an alphabet stuck around, and the order in which words were placed in such an alphabet was naturally the same as in English.
 

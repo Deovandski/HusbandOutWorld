@@ -63,7 +63,7 @@ note: the timeline keeps its structure (each people, its Times, and their Period
 #### Clashing Time (~4,500 B.G. to ~0 A.G.)
 
 - **Resisting Subjugation Period (~4,500 to ~3,500 B.G.):**
-  - The Lishies clashed with the Buhraies again and discovered how to use Buhraies bodies as a Soul Energy interface to fly up onto the Buhraies Plains, since the plains were far too high to climb, and carving a path always led to a skirmish that took too long.
+  - The Lishies clashed with the Buhraies again, and literally climbed the cliff up onto the Buhraies Plains; carving a path always led to a skirmish that took too long.
   - They kept up constant skirmishes and raids to collect more bodies for an all-out war. ~3,575 B.G.: the Lishies launched a war against the Buhraies, and both sides were decimated as the battle raged on.
 - **Overtaking Subjugation Period (~3,500 to ~2,100 B.G.):**
   - The Lishies realized the Buhraies were trying to subjugate the Fuhraies, so they tried to kill the Fuhraies off first to prevent it. They seemed stuck in a fruitless battle when they suddenly realized they had lost Endlessfog Island.
@@ -133,7 +133,7 @@ note: the timeline keeps its structure (each people, its Times, and their Period
   - ~495 B.G.: they all fled into the desert to build a mountain to protect themselves from what they called a plague of Naked Bruntos.
   - The remnants of the Buhraies, Lishies and Fuhraies now shared a single mountain and interbred, so more and more Darfaries, Wozefaries and Sorefaries were born, and Vraki became the official language. (The Fuhraies couldn't interbreed with the others, since all the other species are fleshy.) The Buhraies developed the Darfaries interface in this period, trying to control the Darfaries as foot soldiers.
   - ~97 A.G.: they fended off an assault from the Naked Bruntos.
-- **Expulsion Period (~250 to ~270 A.G.):** ~250 A.G.: the remaining Buhraies attempted a coup, but it failed. The Lishies tried too, but there were so few of them that the Darfaries easily defended themselves. The Darfaries wiped out every other species on the mountain. Some fled farther west, but all likely met their end.
+- **Expulsion Period (~250 to ~270 A.G.):** ~250 A.G.: the remaining Buhraies attempted a coup, but it failed. The Lishies tried too, but there were so few of them that the Darfaries easily defended themselves. The Darfaries wiped out every other species on the mountain. Some fled south; most met their end.
 - **Sundeath Period (~270 to ~380 A.G.):** a group of ancient species gathered and created a second mountain, now known as Sundeath. They summoned Naked Bruntos again, but the humans soon rebelled and, with the help of other humans who taught them Vraki and about the world, wiped out the ancient species.
 
 # Darfaries
@@ -192,12 +192,12 @@ The same as the Darfaries': born from the crossbreeding of Lishies and Buhraies 
   - ~338 B.G.: nari gels were discovered, though mostly used to poison enemies rather than to heal.
   - ~0 B.G.: Ganyrami fell. The lower plains and the Buhraies Plains were now under human control.
 
-#### After Ganyrami Time (0 to 939 A.G.)
+#### After Ganyrami Time (0 A.G. to today)
 
 - **The Indulgence Period (0 to 120 A.G.):**
   - With Ganyrami fallen, and the desert treacherous and offering few resources, humans slowed their attacks and shifted toward daily life. For a brief time, humans were so spread out that conflicts were rare, and the use of Walking Heart stones faded as times grew peaceful.
-  - Some human settlements grew into villages, then cities. As the population grew, bandits showed up, so the Sanbi and Tolerideme Kingdoms formed around the mighty adventurers who protected them (not the same as Forway adventurers); at this point, both were cities rather than villages. Roads began to connect these places, including one of the first roads up the Buhraies Plains South Dip into Tolerideme.
-  - Rumors of ancient species look-alikes began to float around. At the time, the Gandew Kingdom killed any human who wandered too close to the mountain. ~97 A.G.: humans mounted an assault, but the mountain was so well protected that they gave up.
+  - Some human settlements grew into villages, then cities. As the population grew, bandits showed up, so the Sanbi and Tolerideme Kingdoms formed around the mighty adventurers who protected them (not the same as Forway adventurers); at this point, both were cities rather than villages. Tolerideme was founded by those adventurers in this period. Roads began to connect these places, including one of the first roads up the Buhraies Plains South Dip into Tolerideme.
+  - Rumors of ancient species look-alikes began to float around. At the time, the mountain's inhabitants (later the Gandew Kingdom) killed any human who wandered too close to the mountain. ~97 A.G.: humans mounted an assault, but the mountain was so well protected that they gave up.
   - The kingdoms began competing with each other.
 - **The Greed Period (120 to 680 A.G.):**
   - The sons and daughters of those adventurers were born into lives of luxury and serenity, so they grew greedy for even more, and killing over it was no big deal. Wars between the two kingdoms began; Walking Heart stones came back into use, especially in the armies, and there was carnage everywhere.
@@ -217,5 +217,6 @@ The same as the Darfaries': born from the crossbreeding of Lishies and Buhraies 
   - The plan succeeded, and the courtroom scientists became the founders and overseers of the new treaty, never crowned rulers. They wrote the Prosperity Treaty and Forway law so that no more wars over greed would break out.
   - They created a common currency, formalized a calendar starting from the year Ganyrami fell (Adrian helped drive both the calendar and the units of measurement), and built other tools to put everyone on the same page and make trade easier.
   - Embassies were founded soon after, and all ruins and major cities became Forway property. Sundeath tried to stay out of it all, but gave in under the sheer pressure from Forway; in exchange, it has Pharaohs as city leaders.
+  - ~750 to ~810 A.G.: the three sisters came to Tolerideme and grew it into what it is today, revolutionizing farming with Soul Energy. Later still, Tolerideme's oligarchy taxed alcohol until an uprising happened, which set up its two Leaders (Farm and Alcohol).
   - **1039 A.G., Paulin 14th (Gannday): Harry is summoned.**
   - 1039 A.G.: Flingas are seen flying around in winter, something that hasn't happened in quite a while.
