@@ -17,7 +17,7 @@ Goods are sorted into four tiers, which set how much it costs to ship them (see 
 
 # Fost Stone
 
-A stone found in the sediment of the Buhraies lake, on the Buhraies Plains, and all the way from Waterfall City to the Sanbi Kingdom. Closer to the ocean, the riverbed lights up where the rocks get too close to salt water. Fauna, and beasts especially, seem to avoid places where it lies underwater.
+A stone found in the sediment of the Tolerideme Sea up on the Buhraies Plains, in Fost Run, and all the way from Waterfall City to the Sanbi Kingdom. Closer to the ocean, the riverbed lights up where the rocks get too close to salt water. Fauna, and beasts especially, seem to avoid places where it lies underwater.
 
 - **Light source:** it needs water and salt to work. There's no wick, flame or smoke; the hissing a lit fost stone makes is the water and salt reacting with the stone, which gives off light and steam.
 - **Salt and water together:** neither works alone. Ocean water already holds both, so filling a lamp with seawater is the quickest way to get a fost stone glowing.
