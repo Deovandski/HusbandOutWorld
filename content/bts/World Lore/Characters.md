@@ -429,7 +429,7 @@ He grew up in Gandew as your usual Gandew-proud Darfaries, until a booze-filled 
 - **Speech:** hangs when he's supposed to start a conversation, usually thinking about something. If you talk to him while he's doing something, he doesn't reply until he has finished it, like a queue of actions, and the same goes for whatever he's thinking about. Likes striking up conversations with adventurers to fund them.
 - **Strengths:** stable; strong; mature; independent; generous, investing in adventurers; resourceful; a delegator; persuasive, sometimes a bit much.
 - **Flaws:** inefficient; cunning; overthinks; tasteless; materialistic; predatory.
-- **Likes and dislikes:** cigars and Steen.
+- **Likes and dislikes:** rolled Steen leaves (smoked), and Steen.
 - **Interface:** Darfaries.
 
 # Lofingha Forway Amethyst-Captain

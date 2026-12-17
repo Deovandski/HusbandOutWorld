@@ -44,7 +44,7 @@
   * The salt and the water together set the stone off; neither works alone. Ocean water already holds both, so filling a lamp with seawater is the quick way to get a fost stone glowing. (See World Lore Q&A › Sinoi the Fisherman, P17.)  
   * No wick, flame or smoke. The hissing a lit fost stone makes comes from the water and salt reacting with the stone, which gives off light and steam.  
   * There's no "turning off the lights". To put one out, you pour out the water to stop the reaction.  
-  * Where there's no fost stone, people use torches burning animal fat. Torches aren't usually used inside homes. Gandew and Sundeath use more torches than elsewhere because they are far from where fost stones are mined. (See World Lore Q&A › Vol 4 Draft 2, Q1.)  
+  * Where there's no fost stone, people use torches burning animal fat. Torches aren't usually used inside homes. Gandew and Sundeath use more torches than elsewhere because they are far from where fost stones are mined. (See World Lore Q&A › Vol 4 Draft 2, Q1.) All three reasons hold: fost stones cost more there (shipping from the mines), they are scarce there, and burning torches is part of their culture too. (See World Lore Q&A › Lore Consistency, #290.)  
   * There are no candles in Vraki. Wax exists, but it is for stamping letters (like the Winga mail Forway provides). (See World Lore Q&A › Vol 4 Draft 2, Q19.)  
   * Keep monsters at bay.  
 * **Visual Reference**  
@@ -164,7 +164,7 @@
 | Item | Isekai History | Cost/Item |
 | :---: | ----- | :---: |
 | **Sigil Rings** | **Soul Wood Black Wood** | See Economy Calculator |
-| **Fost Lamp** ![][image7] ![][image8] | A fost stone about the size of a fist encased in glass and wood with an opening on top. They glow brighter than a candle (just for the sake of comparison: candles as we know them are not a thing in Vraki) when in contact with saltwater. The fist-sized stone lasts a year or so when used primarily at night. Oil lamps don't exist in Vraki. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. It is lit by the salt and the water together, so a splash of ocean water is the quickest way to get one going, and like the stone in water, a lit lamp keeps beasts away wherever it is carried. (See World Lore Q&A › Sinoi the Fisherman, P17.) | \~20 Pearls/simple one |
+| **Fost Lamp** ![][image7] ![][image8] | One or more fost stones (about a fist's worth) encased in glass and wood, with a small opening on top for the salt water. (See World Lore Q&A › Lore Consistency, #290.) They glow brighter than a candle (just for the sake of comparison: candles as we know them are not a thing in Vraki) when in contact with saltwater. The stone lasts a year or so when used primarily at night. Oil lamps don't exist in Vraki. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. It is lit by the salt and the water together, so a splash of ocean water is the quickest way to get one going, and like the stone in water, a lit lamp keeps beasts away wherever it is carried. (See World Lore Q&A › Sinoi the Fisherman, P17.) | \~20 Pearls/simple one |
 
 # 
 
