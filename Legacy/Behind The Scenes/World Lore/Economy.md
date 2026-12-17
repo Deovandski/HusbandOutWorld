@@ -36,7 +36,7 @@
 
 * ## **Tolerideme Region**
 
-  * This region consists of Forway, Tolerideme, Waterfall, Tastyleaf, Wingarest, and any other village within its shared boundaries.  
+  * This region consists of Forway, Tolerideme, Waterfall, Wingarest, and any other village within its shared boundaries. Tolerideme has no control over Tastyleaf: the region ends right at the cliff. (See World Lore Q&A › Lore Consistency, #300.)  
     * Also Bahyum. (See World Lore Q&A › Lore Consistency, #300.)  
   * Members of this region focus on exporting Domar Carbey, Wood People, and Wingas.
 
