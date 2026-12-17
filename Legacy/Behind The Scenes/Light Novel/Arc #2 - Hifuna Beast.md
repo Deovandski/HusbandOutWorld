@@ -514,7 +514,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * Itanema “I did just like I told you.”  
   * Neferteri. “And did Eiri’s behavior match my expectations?”  
   * Itanema “It did. Now where’s Sinoi? He hasn’t contacted me in weeks\!”  
-  * Neferteri hands her a map containing quite a few X marks around Sanbi, Curoland, Sundeath & Freeish. “Sinoi was helping Harry move around, while closely watching his movements. He disappeared at the same time as Harry.”  
+  * Neferteri hands her a map containing quite a few X marks around Sanbi, Curoland, Sundeath & Freeish. “Sinoi was helping Harry move around, while closely watching his movements. He disappeared at the same time as Harry.” (Her cover story: Itanema doesn't know Sinoi wore Harry's fake skin.) (See World Lore Q&A › Lore Consistency, #266.)  
   * Itanema grows angry “Why didn't you tell me?”  
   * Neferteri. “I still do not know who, or why, would do such a thing against Harry & Sinoi. I wanted to have a conversation with you, but with at least something tangible to inform, but I am afraid I haven;t found anything of value yet.”  
   * Itanema “Then issue a search quest\!”  

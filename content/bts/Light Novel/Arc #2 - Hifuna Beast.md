@@ -310,7 +310,7 @@ If enough people ever harass Deo into finishing the story, these notes are the b
 #### Itanema and Neferteri talk
 
 - Itanema: "I did just like I told you." [Neferteri](/lore/characters/#neferteri-sanbi-royal): "And did Eiri's behavior match my expectations?" "It did. Now where's Sinoi? He hasn't contacted me in weeks!"
-- Neferteri hands her a map with X marks around Sanbi, Cruroland, Sundeath and Freeish. "[Sinoi](/lore/characters/#sinoi-sanbi-east) was helping Harry move around, while keeping a close eye on him. He disappeared at the same time as Harry."
+- Neferteri hands her a map with X marks around Sanbi, Cruroland, Sundeath and Freeish. "[Sinoi](/lore/characters/#sinoi-sanbi-east) was helping Harry move around, while keeping a close eye on him. He disappeared at the same time as Harry." (Her cover story: Itanema doesn't know Sinoi wore Harry's fake skin.)
 - "Why didn't you tell me?" "I still don't know who would do such a thing to Harry and Sinoi, or why. I wanted to talk to you once I had something tangible, but I'm afraid I haven't found anything of value yet." "Then issue a search quest!" "And put his only possible excuse in jeopardy? If I don't invoke the clauses of our contract, Sinoi has a chance to convince whoever captured him that he has no ties to us."
 - Itanema, disappointed, excuses herself. Neferteri: "Furthermore, I foresee Aurora leaking the secret. If that comes true, I want you to talk to Eori and push her to punish Aurora publicly." "As you wish, my queen."
 - Alone, Neferteri closes her eyes. *This should further stabilize the situation. Princess Eori. Daughter. Why must you keep acting this way? How should I proceed? How can I speed up the healing?*
