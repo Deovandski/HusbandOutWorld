@@ -36,6 +36,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P14 | Crafted from Junk: Braided Rope, Cut Bait, Rakuja Gel, White Ink and the hand-set Pearl Ring | Applied |
 | P15 | Cleaning the catch, land forage, new crafted items, new line junk with the Send Away Collar, and the Nari Gel shops | Applied |
 | P16 | Toys: carved fish and rag dolls from different places | Applied |
+| P17 | The Fost Lamp: lit with salt water, keeping beasts away anywhere | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -662,6 +663,26 @@ The game's issue #839: Itanema waits at home in Sanbi, and Sinoi sends her gifts
 - *Natural and Crafted Resources.md › Household*, a new group after Kitchen/Dining Table, **Toys**: Carved Fish and Rag Doll, each with where its look comes from.
 
 **Credit:** the toys are Deovandski's call. Claude matched each place to its fish and its clothing from the lore's own lines, and wrote the wording.
+
+---
+
+## P17. The Fost Lamp: lit with salt water, keeping beasts away anywhere
+
+The game's issue #750: Sinoi sets a fost stone in glass and wood (the Fost Lamp). The game first had it keep beasts away only when he camps by salt water, reading the Fost Stone entry ("Requires water & salt to work"; beasts avoid it "when it is submerged in water").
+
+**Deovandski's decision** (2026-12-17, word for word, in the game's chat)
+> Fost lamp keeps beasts away anywhere. The idea here is that the salt and the water catalysis with the stone to create light. Using ocean water is a quick way to get a fodt lamp working. Update lore as well to make this clear
+
+**Answer**
+- The salt and the water together set the stone off; neither works alone.
+- Ocean water holds both, so it's the quick way to get a fost lamp glowing.
+- A lit lamp keeps beasts away wherever it's carried, as the stone does in water.
+
+**Applied**
+- *Natural and Crafted Resources.md › Fost Stone › Usage*: a line on the salt and the water, and on ocean water.
+- *Natural and Crafted Resources.md › Household › Fost Lamp*: the same, and that a lit lamp keeps beasts away wherever it's carried.
+
+**Credit:** the answer is Deovandski's. Claude wrote the wording.
 
 ---
 

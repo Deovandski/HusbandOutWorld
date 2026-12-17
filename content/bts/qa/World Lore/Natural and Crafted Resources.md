@@ -90,3 +90,7 @@ New Junk & Treasure entries (Cocona Shell, Loose Fost Stone, River Glass, Send A
 ## Sinoi the Fisherman Q&A (2026-12-16, P16)
 
 A new group under Household, after Kitchen/Dining Table: Toys, with the Carved Fish and the Rag Doll (the author's answer on the game's issue #839). There is no abridged copy of these entries yet, so the page shows them as written. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P16).
+
+## Sinoi the Fisherman Q&A (2026-12-17, P17, issue #327)
+
+Fost Stone gains a line under Usage: the salt and the water together set the stone off, and ocean water, holding both, is the quick way to get it glowing. The Fost Lamp's row in Household says the same, and that a lit lamp keeps beasts away wherever it's carried (the author's answer on the game's #750). No abridged copy of these lines yet. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P17).
