@@ -25,7 +25,7 @@
  },
  "0f7601a49e30": {
   "en": "<strong>Depth</strong>: every water has up to four layers a fish can live in.\n<ul>\n<li><strong>Shore</strong>: Docks, banks, rocks, river mouths.</li>\n<li><strong>Shallows</strong>: Bays and near the coast: the pale blue on the map.</li>\n<li><strong>Open water</strong>: Away from land: the mid blue.</li>\n<li><strong>The Deep</strong>: The dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing.</li>\n</ul>\n",
-  "t": "<strong>깊이</strong>: 모든 수역에는 물고기가 살 수 있는 층이 최대 넷 있다.\n<ul>\n<li><strong>물가</strong>: 부두, 둑, 바위, 강어귀.</li>\n<li><strong>얕은 물</strong>: 만과 해안 가까이: 지도의 옅은 파랑.</li>\n<li><strong>먼바다</strong>: 뭍에서 떨어진 곳: 중간 파랑.</li>\n<li><strong>더 딥</strong>: 짙은 파랑의 해구: 미드워터 한가운데, 아더사이드 해협, 뉴랜드 크로싱.</li>\n</ul>"
+  "t": "<strong>깊이</strong>: 모든 수역에는 물고기가 살 수 있는 층이 최대 넷 있다.\n<ul>\n<li><strong>물가</strong>: 부두, 둑, 바위, 강어귀.</li>\n<li><strong>얕은 물</strong>: 만과 해안 가까이: 지도의 옅은 파랑.</li>\n<li><strong>먼바다</strong>: 뭍에서 떨어진 곳: 중간 파랑.</li>\n<li><strong>더 딥</strong>: 짙은 파랑의 해구: 가운데 물 한가운데, 건너편 해협, 뉴랜드 나루.</li>\n</ul>"
  },
  "1581decf96dc": {
   "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. The radiation poisoning also leeched into the ocean, mostly to the right (east) of Hifuna, and spread through the ecosystem over time; nothing controls who goes in or out of Hifuna (see Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>). It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
@@ -37,7 +37,7 @@
  },
  "163ce67f2045": {
   "en": "<strong>Newland Crossing</strong>: The open ocean east, toward Newland.",
-  "t": "<strong>뉴랜드 크로싱</strong>: 동쪽의 먼바다, 뉴랜드 방향."
+  "t": "<strong>뉴랜드 나루</strong>: 동쪽의 먼바다, 뉴랜드 방향."
  },
  "183d09f04d3f": {
   "en": "The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers.",
@@ -61,7 +61,7 @@
  },
  "263d5bcf1c5a": {
   "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
-  "t": "<strong>알데메리 리치</strong>: 알데메리 곶과 엔들리스포그 사이, 산비 왕국 동쪽의 바다."
+  "t": "<strong>알데메리 물길</strong>: 알데메리 곶과 엔들리스포그 사이, 산비 왕국 동쪽의 바다."
  },
  "29f9154f4ee6": {
   "en": "\"Today's Castle Mood\"",
@@ -101,11 +101,11 @@
  },
  "4206bf1e1515": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland…",
-  "t": "세계의 야생 지대와 유적: 알데메리, 바혐, 부라이에스 평원, 엔들리스보일, 푸레어, 히푸나, 루크웜, 리신, 나리 동굴, 뉴랜드…"
+  "t": "세계의 야생 지대와 유적: 알데메리, 바흄, 부라이에스 평원, 엔들리스보일, 푸레어, 히푸나, 루크웜, 리신, 나리 동굴, 뉴랜드…"
  },
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
-  "t": "<strong>배드워터</strong>: 히푸나 오른쪽의 바다."
+  "t": "<strong>나쁜 물</strong>: 히푸나 오른쪽의 바다."
  },
  "48e8912d9973": {
   "en": "Points Of Interests",
@@ -113,7 +113,7 @@
  },
  "492e7a9cc380": {
   "en": "<strong>Fogwater</strong>: The waters around Endlessfog's island and its eastern islets.",
-  "t": "<strong>포그워터</strong>: 엔들리스포그 섬과 그 동쪽 작은 섬들 둘레의 바다."
+  "t": "<strong>안개 물</strong>: 엔들리스포그 섬과 그 동쪽 작은 섬들 둘레의 바다."
  },
  "4a13b28a7806": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). The barn did not survive the fire, but it was rebuilt in the same place. No one runs it. Basically it's a group effort, so don't expect much out of it: it's more like a shared hippie community than anything.",
@@ -125,7 +125,7 @@
  },
  "4cdcf0eff821": {
   "en": "Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks.\n<ul>\n<li>Forway's and Gandew's markets pay the most for a shiny fish, for the looks, and Freeish's pay more too, if less. Everywhere else it sells like any other fish. Cruros dislike them, and would rather have a Hash fish.\n<ul>\n<li>Roughly, depending on several factors: about 1 fish in 4 from Fost Run is shiny; Forway and Gandew pay double for one, Freeish one and a half times; a Cruro counts one at about a quarter of a plain fish.</li>\n</ul>\n</li>\n</ul>\n",
-  "t": "포스트 런의 물고기는 더 반짝이는 모습으로 자란다. 겉모습이 더 반짝일 뿐, 식감이나 살에는 영향이 없다. 순전히 겉모습 때문에 이쪽을 더 좋아하는 상인과 사람들이 있다.\n<ul>\n<li>포웨이와 간듀의 시장이 겉모습 때문에 반짝이 물고기에 가장 높은 값을 쳐주고, 프리이시의 시장도 그보단 덜하지만 더 쳐준다. 다른 곳에서는 여느 물고기처럼 팔린다. 크루로는 이것을 싫어하고 차라리 해시 물고기를 원한다.\n<ul>\n<li>대략, 여러 요인에 따라: 포스트 런의 물고기 4마리 중 1마리쯤이 반짝이다. 포웨이와 간듀는 두 배, 프리이시는 1.5배를 낸다. 크루로는 한 마리를 보통 물고기의 4분의 1쯤으로 친다.</li>\n</ul>\n</li>\n</ul>"
+  "t": "포스트 개울의 물고기는 더 반짝이는 모습으로 자란다. 겉모습이 더 반짝일 뿐, 식감이나 살에는 영향이 없다. 순전히 겉모습 때문에 이쪽을 더 좋아하는 상인과 사람들이 있다.\n<ul>\n<li>포웨이와 간듀의 시장이 겉모습 때문에 반짝이 물고기에 가장 높은 값을 쳐주고, 프리이시의 시장도 그보단 덜하지만 더 쳐준다. 다른 곳에서는 여느 물고기처럼 팔린다. 크루로는 이것을 싫어하고 차라리 해시 물고기를 원한다.\n<ul>\n<li>대략, 여러 요인에 따라: 포스트 개울의 물고기 4마리 중 1마리쯤이 반짝이다. 포웨이와 간듀는 두 배, 프리이시는 1.5배를 낸다. 크루로는 한 마리를 보통 물고기의 4분의 1쯤으로 친다.</li>\n</ul>\n</li>\n</ul>"
  },
  "4ec16ab22d74": {
   "en": "Lands",
@@ -173,15 +173,15 @@
  },
  "5e977000c556": {
   "en": "<strong>Lukewarm Lake</strong>: Between Flatland and Bahyum; its north end meets Fuhrair and Hifuna.",
-  "t": "<strong>루크웜 호수</strong>: 플랫랜드와 바혐 사이. 북쪽 끝은 푸레어와 히푸나에 닿는다."
+  "t": "<strong>미지근한 호수</strong>: 플랫랜드와 바흄 사이. 북쪽 끝은 푸레어와 히푸나에 닿는다."
  },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
-  "t": "불탄 헛간 투 여관"
+  "t": "불탄 헛간 2호 여관"
  },
  "61f2901031be": {
   "en": "The Buhraies took earth from here to build up the Buhraies Plains, and made an underground structure that pipes the lake's water into Wingarest. Also known as Lukewarm Lake, Buhraies Lake or Buhraies Lukewarm Lake. Known for its Fihi, which developed a taste for human flesh.",
-  "t": "부라이에스가 부라이에스 평원을 쌓으려고 여기서 흙을 가져왔고, 호수의 물을 윙가레스트로 끌어가는 지하 구조물을 만들었다. 루크웜 호수, 부라이에스 호수, 부라이에스 루크웜 호수라고도 한다. 사람 고기 맛을 들인 피히로 유명하다."
+  "t": "부라이에스가 부라이에스 평원을 쌓으려고 여기서 흙을 가져왔고, 호수의 물을 윙가레스트로 끌어가는 지하 구조물을 만들었다. 미지근한 호수, 부라이에스 호수, 부라이에스 미지근한 호수라고도 한다. 사람 고기 맛을 들인 피히로 유명하다."
  },
  "6646dfd846ca": {
   "en": "Fuhrair",
@@ -193,7 +193,7 @@
  },
  "6af306bcf4c1": {
   "en": "Forway's own fishing is the shore at Forway's lighthouse, on Midwater.",
-  "t": "포웨이 자체의 낚시터는 미드워터에 면한 포웨이 등대 아래 물가다."
+  "t": "포웨이 자체의 낚시터는 가운데 물에 면한 포웨이 등대 아래 물가다."
  },
  "6e8f5967bab6": {
   "en": "An island with several Sweet Sting nests: extremely dangerous unless you're properly equipped (dressed in a Sweet Sting costume). Big flowers that evolved alongside the Sweet Sting live there.",
@@ -241,11 +241,11 @@
  },
  "80dd19dce907": {
   "en": "<strong>Fost Run</strong>: The river from the fall at Waterfall down to Fostwater's harbor.",
-  "t": "<strong>포스트 런</strong>: 워터폴의 폭포에서 포스트워터의 항구까지 흘러내리는 강."
+  "t": "<strong>포스트 개울</strong>: 워터폴의 폭포에서 포스트워터의 항구까지 흘러내리는 강."
  },
  "82aae5e9862d": {
   "en": "The Buhraies built Bahyum as their biggest research station ever (about 1,500 to 855 B.G.), trying to create an automated army factory, but they struggled to control it: it always had a life of its own. Around 855 B.G., a coordinated attack by the Lishies and the Naked Bruntos (humans), plus sabotage inside the castle, put the Buhraies in a pinch. Now a moody castle is basically all that remains, after Wood People and humans destroyed or ransacked most things. A nearby village of the same name exists thanks to the flow of adventurers.",
-  "t": "부라이에스는 사상 최대의 연구 기지로 바혐을 지었다(1,500 ~ 855 B.G.쯤). 자동화된 군대 공장을 만들려 했지만, 통제하는 데 애를 먹었다: 그곳은 늘 제멋대로 살아 움직였다. 855 B.G.쯤, 리시에스와 털 없는 브룬토스(인간)의 합동 공격에 성 안의 사보타주까지 겹쳐 부라이에스는 궁지에 몰렸다. 우드 피플과 인간이 대부분을 부수거나 약탈한 지금, 남은 건 사실상 변덕스러운 성 하나뿐이다. 근처에는 모험가들의 발길 덕분에 같은 이름의 마을이 있다."
+  "t": "부라이에스는 사상 최대의 연구 기지로 바흄을 지었다(1,500 ~ 855 B.G.쯤). 자동화된 군대 공장을 만들려 했지만, 통제하는 데 애를 먹었다: 그곳은 늘 제멋대로 살아 움직였다. 855 B.G.쯤, 리시에스와 털 없는 브룬토스(인간)의 합동 공격에 성 안의 사보타주까지 겹쳐 부라이에스는 궁지에 몰렸다. 우드 피플과 인간이 대부분을 부수거나 약탈한 지금, 남은 건 사실상 변덕스러운 성 하나뿐이다. 근처에는 모험가들의 발길 덕분에 같은 이름의 마을이 있다."
  },
  "8377970d1782": {
   "en": "Around 3,150 B.G., the Great Sea War destroyed part of it: the East Dip lost the most land in that invasion, and the later repairs, by a different generation, didn't match the original ratios and practices. Around 1,650 B.G., the Naked Bruntos made it crumble, and Wood People fell and slowly began to spread. The humans the Buhraies brought onto the plains later found their way out through the unstable East Dip. Like this, but much bigger and taller:",
@@ -253,7 +253,7 @@
  },
  "84687552fec5": {
   "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
-  "t": "<strong>미드워터</strong>: 포웨이 해안, 셰어드 델타, 트라이앵글 섬 사이의 큰 만."
+  "t": "<strong>가운데 물</strong>: 포웨이 해안, 함께 쓰는 삼각주, 트라이앵글 섬 사이의 큰 만."
  },
  "854c9d12a90c": {
   "en": "Nari Caverns",
@@ -265,7 +265,7 @@
  },
  "89b376914464": {
   "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n</ul>\n",
-  "t": "<strong>해시 등급</strong>: 각 수역에서 해시 변이가 얼마나 흔한지를 1(가장 많음)부터 5(가장 드묾)까지 나타낸다. 히푸나에서 멀수록 드물고, 물속의 포스트 돌이 톨레리데메 바다, 포스트 런, 산비 만, 알데메리 리치에서 더 낮춘다.\n<ul>\n<li><strong>1, 가장 많음</strong>: 히푸나 호수들, 배드워터.</li>\n<li><strong>2, 자주</strong>: 루크웜 호수, 크루로 늪, 이스트리치.</li>\n<li><strong>3, 가끔</strong>: 톨레리데메 바다, 포크워터스, 뉴랜드 크로싱.</li>\n<li><strong>4, 드묾</strong>: 셰어드 델타, 미드리지 연못, 끓는 호수, 산비 만, 알데메리 리치, 미드워터, 델타마우스, 아더사이드 해협, 포그워터.</li>\n<li><strong>5, 가장 드묾</strong>: 포스트 런, 프리이시 만, 블러드 호수들, 스위트레이크, 가니라미 베이, 스톰워터, 화이트랜드 바다.</li>\n</ul>"
+  "t": "<strong>해시 등급</strong>: 각 수역에서 해시 변이가 얼마나 흔한지를 1(가장 많음)부터 5(가장 드묾)까지 나타낸다. 히푸나에서 멀수록 드물고, 물속의 포스트 돌이 톨레리데메 바다, 포스트 개울, 산비 만, 알데메리 물길에서 더 낮춘다.\n<ul>\n<li><strong>1, 가장 많음</strong>: 히푸나 호수들, 나쁜 물.</li>\n<li><strong>2, 자주</strong>: 미지근한 호수, 크루로 늪, 동쪽 물길.</li>\n<li><strong>3, 가끔</strong>: 톨레리데메 바다, 갈래물, 뉴랜드 나루.</li>\n<li><strong>4, 드묾</strong>: 함께 쓰는 삼각주, 미드리지 연못, 끓는 호수, 산비 만, 알데메리 물길, 가운데 물, 삼각주 어귀, 건너편 해협, 안개 물.</li>\n<li><strong>5, 가장 드묾</strong>: 포스트 개울, 프리이시 만, 피의 호수들, 스위트레이크, 가니라미 베이, 폭풍 물, 화이트랜드 바다.</li>\n</ul>"
  },
  "8f0d529cfabf": {
   "en": "A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
@@ -277,7 +277,7 @@
  },
  "954eaa717808": {
   "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
-  "t": "<strong>아더사이드 해협</strong>: 트라이앵글 섬과 엔들리스포그 사이."
+  "t": "<strong>건너편 해협</strong>: 트라이앵글 섬과 엔들리스포그 사이."
  },
  "9946f53c30b4": {
   "en": "Whiteland",
@@ -297,11 +297,11 @@
  },
  "a1598067c2cc": {
   "en": "In Fost Run, only the big things stay away from the Fost stone: small fish live there. There is no Hash fish there at all.",
-  "t": "포스트 런에서는 큰 것들만 포스트 돌을 피한다. 작은 물고기들은 거기 산다. 해시 물고기는 전혀 없다."
+  "t": "포스트 개울에서는 큰 것들만 포스트 돌을 피한다. 작은 물고기들은 거기 산다. 해시 물고기는 전혀 없다."
  },
  "a45a29ff09c6": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland, Sweetlake, Whiteland and Woodland. Each entry covers the land's history and its points of interest, such as Bahyum's moody castle ruins, a favorite of adventurers, bandits and researchers, and the Buhraies Plains, a cliff about 2 km high that erosion cannot wear down.",
-  "t": "세계의 야생 지대와 유적: 알데메리, 바혐, 부라이에스 평원, 엔들리스보일, 푸레어, 히푸나, 루크웜, 리신, 나리 동굴, 뉴랜드, 스위트레이크, 화이트랜드, 우드랜드. 각 항목은 그 땅의 역사와 볼거리를 다룬다. 모험가, 산적, 연구자들이 사랑하는 바혐의 변덕스러운 성 유적이나, 침식으로도 깎이지 않는 약 2km 높이의 절벽인 부라이에스 평원 같은 것들이다."
+  "t": "세계의 야생 지대와 유적: 알데메리, 바흄, 부라이에스 평원, 엔들리스보일, 푸레어, 히푸나, 루크웜, 리신, 나리 동굴, 뉴랜드, 스위트레이크, 화이트랜드, 우드랜드. 각 항목은 그 땅의 역사와 볼거리를 다룬다. 모험가, 산적, 연구자들이 사랑하는 바흄의 변덕스러운 성 유적이나, 침식으로도 깎이지 않는 약 2km 높이의 절벽인 부라이에스 평원 같은 것들이다."
  },
  "a50574365e16": {
   "en": "Several houses high up the mountain, with no doors, just holes for windows. Underground tunnels connect everything.",
@@ -313,19 +313,19 @@
  },
  "a67a8a673827": {
   "en": "<strong>Stormwater</strong>: South and east of Triangle.",
-  "t": "<strong>스톰워터</strong>: 트라이앵글의 남쪽과 동쪽."
+  "t": "<strong>폭풍 물</strong>: 트라이앵글의 남쪽과 동쪽."
  },
  "abc4c2d40ced": {
   "en": "<strong>Hifuna Lakes</strong>: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
-  "t": "<strong>히푸나 호수들</strong>: 히푸나 둘레의 푸르스름한 호수들로, 루크웜 호수 위쪽에서 배드워터까지 이어진다."
+  "t": "<strong>히푸나 호수들</strong>: 히푸나 둘레의 푸르스름한 호수들로, 미지근한 호수 위쪽에서 나쁜 물까지 이어진다."
  },
  "ace8bbbc3695": {
   "en": "Facing the Lishies' overwhelming numbers, the Buhraies terraformed a large section of the plains up off the ground, grinding Finaies bodies into the earth, to create a safe zone; extra earth came from where Lukewarm Lake is now. Around 5,215 B.G., the Finaies retreated after failing to bring the plains down, and humans took control of them when Ganyrami fell (about 0 B.G.). The plains are a cliff about 2 km high on average, which doesn't fall apart through erosion: erosion doesn't affect it, soul energy does.",
-  "t": "압도적인 수의 리시에스에 맞서, 부라이에스는 피나이에스의 시체를 땅속에 갈아 넣으며 평원의 넓은 부분을 땅에서 들어 올리는 테라포밍으로 안전지대를 만들었다. 모자란 흙은 지금의 루크웜 호수 자리에서 가져왔다. 5,215 B.G.쯤 평원을 무너뜨리는 데 실패한 피나이에스가 물러났고, 가니라미가 무너졌을 때(0 B.G.쯤) 인간들이 평원을 차지했다. 평원은 평균 높이 2km쯤의 절벽으로, 침식으로 무너지지 않는다: 침식은 영향을 주지 못하고, 영혼 에너지는 준다."
+  "t": "압도적인 수의 리시에스에 맞서, 부라이에스는 피나이에스의 시체를 땅속에 갈아 넣으며 평원의 넓은 부분을 땅에서 들어 올리는 테라포밍으로 안전지대를 만들었다. 모자란 흙은 지금의 미지근한 호수 자리에서 가져왔다. 5,215 B.G.쯤 평원을 무너뜨리는 데 실패한 피나이에스가 물러났고, 가니라미가 무너졌을 때(0 B.G.쯤) 인간들이 평원을 차지했다. 평원은 평균 높이 2km쯤의 절벽으로, 침식으로 무너지지 않는다: 침식은 영향을 주지 못하고, 영혼 에너지는 준다."
  },
  "aea4afebd2c4": {
   "en": "<strong>Eastreach</strong>: The east coast, from the Aldemeri headland up to Tastyleaf.",
-  "t": "<strong>이스트리치</strong>: 동쪽 해안으로, 알데메리 곶에서 테이스티리프까지."
+  "t": "<strong>동쪽 물길</strong>: 동쪽 해안으로, 알데메리 곶에서 테이스티리프까지."
  },
  "af9606a955d7": {
   "en": "Fresh water",
@@ -337,7 +337,7 @@
  },
  "bba70d77e374": {
   "en": "The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it.",
-  "t": "톨레리데메 바다는 워터폴의 폭포와 그 아래 포스트 런에 물을 댄다."
+  "t": "톨레리데메 바다는 워터폴의 폭포와 그 아래 포스트 개울에 물을 댄다."
  },
  "be7fc9de775e": {
   "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.",
@@ -369,7 +369,7 @@
  },
  "c9ca169cec72": {
   "en": "<strong>Deltamouth</strong>: Where the Shared Delta meets Midwater, off Winga Beak.",
-  "t": "<strong>델타마우스</strong>: 셰어드 델타가 미드워터와 만나는 곳, 윙가 비크 앞바다."
+  "t": "<strong>삼각주 어귀</strong>: 함께 쓰는 삼각주가 가운데 물과 만나는 곳, 윙가 비크 앞바다."
  },
  "cbfb6e5eccc2": {
   "en": "Salt water",
@@ -425,14 +425,14 @@
  },
  "f8b2bbe31f89": {
   "en": "<strong>Blood Lakes</strong>: The mountain lakes and streams around Blood, and the lakes to its south-west.",
-  "t": "<strong>블러드 호수들</strong>: 블러드 둘레의 산속 호수와 개울, 그리고 그 남서쪽의 호수들."
+  "t": "<strong>피의 호수들</strong>: 블러드 둘레의 산속 호수와 개울, 그리고 그 남서쪽의 호수들."
  },
  "fb7731b57dc6": {
   "en": "<strong>Forkwaters</strong>: The rivers through the forests west and south of Forway.",
-  "t": "<strong>포크워터스</strong>: 포웨이 서쪽과 남쪽의 숲을 지나는 강들."
+  "t": "<strong>갈래물</strong>: 포웨이 서쪽과 남쪽의 숲을 지나는 강들."
  },
  "fb77513c3d25": {
   "en": "<strong>Shared Delta</strong>: Where those rivers reach the sea at Deltacross.",
-  "t": "<strong>셰어드 델타</strong>: 그 강들이 델타크로스에서 바다에 닿는 곳."
+  "t": "<strong>함께 쓰는 삼각주</strong>: 그 강들이 델타크로스에서 바다에 닿는 곳."
  }
 }
