@@ -538,6 +538,7 @@
   * Hates people who don’t follow the plan.  
 * **Isekai History (Prior to Story)**  
   * She is a bit sassy, and straight forward like Itagiba. She is a bastard child after all. She has no idea, and her mother, now dead, didn’t know who the father was. It happened while Itagiba was exploring the world under a fake name.   
+  * She was born and raised in Deltacross and still calls it her place ("KAIANA DELTACROSS!", Vol 2), though she is registered as Forway Cliff-Jumper. (See World Lore Q&A › Lore Consistency, #285.)  
   * With no family, she charged her own path and is now an adventurer that stumbles through parties, bitching so much until it disbands, and she has to find another party.  
   * Boobage because of Sigil Rings. She refuses to say that is the case  
 * **Stats**  
@@ -2400,7 +2401,7 @@
   * First identical twin of Itagiba & Neferteri.  
   * She looks a lot like her father. A bit too literal though.  
   * She loves to go out exploring and fighting.  
-  * Currently engaged to Hiromi Gandew First-Prince after he was able to defeat her in a duel during a The Dead Wozen Tavern brawl between the two.  
+  * Currently engaged to Hiromi High-Gandew Tough-Hammer (See World Lore Q&A › Lore Consistency, #285.) after he was able to defeat her in a duel during a The Dead Wozen Tavern brawl between the two.  
     * 1038 A.G. Paulin 98th Sunnulow  
   * Will become the next Sanbi Queen, but it is currently known as the “Manly Princess”  
 * **Stats**  
@@ -3264,7 +3265,7 @@
 {ALC} 
 
 * **Website Description**  
-  * **Lofinghy (993 A.G Adrian 51th)** is a well-known Forway General on the entire East Coast. The armor and general cap are a dead giveaway, yes, but many people will still recognize him when he is dressed in plain clothes. He was born and raised in the fish-smelling Sanbi Kingdom, but at the tender age of fifteen, he suddenly skipped town and went to Forway to grind away. It was an odd decision, but he knew that's where the money was. He was on the grind until he eventually rose to become an aquamarine captain at Forway. However, the more time passed, the more he longed for Sanbi Kingdom, its laid-back vibe, and tasty, homely meals. With more power, there's a greater ability to bend fate to your will, so he created an opportunity to move back to Sanbi while remaining a top dog. Now the Captain of the Forway embassy in Sanbi, he works—and drinks—closely with Sanbi Royals to push for better Sanbi policies. If you want to get cozy with him, make sure to buy a Purply Smart Lambic Beer, and say “I don’t agree with you” in something random he said before in public. Just do that and he will debate you for the rest of the day.  
+  * **Lofinghy (993 A.G Adrian 51th)** is a well-known Forway General on the entire East Coast. The armor and general cap are a dead giveaway, yes, but many people will still recognize him when he is dressed in plain clothes. He was born and raised in the fish-smelling Sanbi Kingdom, but at the tender age of fifteen, he suddenly skipped town and went to Forway to grind away. It was an odd decision, but he knew that's where the money was. He was on the grind until he eventually rose to become an aquamarine captain at Forway. However, the more time passed, the more he longed for Sanbi Kingdom, its laid-back vibe, and tasty, homely meals. With more power, there's a greater ability to bend fate to your will, so he created an opportunity to move back to Sanbi while remaining a top dog. Now the General of the Forway embassy in Sanbi (See World Lore Q&A › Lore Consistency, #285.), he works—and drinks—closely with Sanbi Royals to push for better Sanbi policies. If you want to get cozy with him, make sure to buy a Purply Smart Lambic Beer, and say “I don’t agree with you” in something random he said before in public. Just do that and he will debate you for the rest of the day.  
 * **Race**  
   * Human  
 * **Birthday**  
