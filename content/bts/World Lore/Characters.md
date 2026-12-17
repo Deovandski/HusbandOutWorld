@@ -462,7 +462,7 @@ Her abilities weren't quite up to expectations, but her manipulation skills got 
 
 Her badge kept her birth name, Arukia Long-Bridge, because the Red Winga wanted her to have a solid backstory in case they needed that framing for a big job. The Sanbi Kingdom job was that job, so her badge was updated to **Arukia Sanbi**.
 
-In Vol 4 she carries [Harry](#harry-sanbi) from the hideout near Dead Fish to Forway South in eight days (1039 A.G. Paulin 83rd to 91st). [Laura](#laura-forway-white-bell) had her down for Sweetlake (Vol 3), but Emelia posts her to Sundeath instead, trusting her with a more lucrative info gathering.
+In Vol 4 she carries [Harry](#harry-sanbi) from the hideout near Dead Fish to Forway South in eight days (1039 A.G. Paulin 83rd to 91st): 65 km a day is a merchant's pace, so she goes at a forced march, changing to fresh eguas at relays, and takes a river boat for part of the way. [Laura](#laura-forway-white-bell) had her down for Sweetlake (Vol 3), but Emelia posts her to Sundeath instead, trusting her with a more lucrative info gathering.
 
 - **Race:** human.
 - **Birthday:** 1021 A.G. Paulin 11th.

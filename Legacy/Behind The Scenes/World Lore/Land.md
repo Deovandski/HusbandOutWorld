@@ -234,6 +234,7 @@
 * **Isekai History**  
   * The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers. (See World Lore Q&A › World Map, M11.)  
   * Getting to one, and then seeing the next one very far off in the distance and deciding to push forward one by one until you arrive at your destination is truly a test of one's willpower... Or brave stupidity. (See World Lore Q&A › World Map, M11.)  
+  * What you see far off is the next tower's signal fire by night or its mirror flash by day, not the tower itself. The long last leg to Flatland, with no tower, is the dangerous one. (See World Lore Q&A › Lore Consistency, #262.)  
 
 * ## **Points Of Interests**
 

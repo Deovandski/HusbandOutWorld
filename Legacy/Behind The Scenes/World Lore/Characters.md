@@ -1500,7 +1500,7 @@
     * 1038 A.G. Asa 77th Eiri found and hired her.  
     * 1038 A.G. Asa 83th she passed through her parents' place to sleep on the way to Sanbi Kingdom.  
     * It turned out to be a bit more complicated than that but oh well.  
-  * In Vol 4 she carries Harry from the hideout near Dead Fish to Forway South in eight days (1039 A.G. Paulin 83rd to 91st). (See World Lore Q&A › Vol 4 Draft 3, D5.)  
+  * In Vol 4 she carries Harry from the hideout near Dead Fish to Forway South in eight days (1039 A.G. Paulin 83rd to 91st). (See World Lore Q&A › Vol 4 Draft 3, D5.) 65 km a day is a merchant's pace: she goes at a forced march, changing to fresh eguas at relays, and takes a river boat for part of the way. (See World Lore Q&A › Lore Consistency, #262.)  
   * Laura had her down for Sweetlake (Vol 3), but Emelia posts her to Sundeath instead: Emelia is giving her more trust to tackle a more lucrative info gathering. (See World Lore Q&A › Vol 4 Draft 3, D6.)  
 * **Stats**  
   * **Book 1**  
