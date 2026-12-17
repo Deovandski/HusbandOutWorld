@@ -672,8 +672,11 @@
   * ### **Sanbi’s Castle Towers**
 
     * 5 Floor tall (5th floor is the triangle top.)  
+    * The 3 Sanbi towers stand inside the castle ground. (See World Lore Q&A › Lore Consistency, #304.)  
     * West: Soul Energy department Living quarters \+ Offices \+ Testing sites.  
+      * Also called the Southwest tower (Vol 1). (See World Lore Q&A › Lore Consistency, #304.)  
     * South: Monarchy department living quarters  
+      * Also called the Southeast tower (Vol 1). (See World Lore Q&A › Lore Consistency, #304.)  
       * Eori’s room \- 3rd floor.  
     * East: Guest bedrooms \+ Storage. Main Floor is a well-decorated living room of sorts, with toys, games, couches, scribbled-on boards with children's paintings, etc.  
     * ![][image48]

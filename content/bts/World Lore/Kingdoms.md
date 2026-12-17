@@ -380,10 +380,10 @@ Eiri's office:
 
 ![][image47]
 
-**Sanbi's Castle Towers:** five floors tall (the fifth is the triangular top).
+**Sanbi's Castle Towers:** five floors tall (the fifth is the triangular top). All three stand inside the castle grounds.
 
-- **West:** the Soul Energy department's living quarters, offices and testing sites.
-- **South:** the Monarchy department's living quarters; Eori's room is on the 3rd floor.
+- **West** (also called the Southwest tower): the Soul Energy department's living quarters, offices and testing sites.
+- **South** (also called the Southeast tower): the Monarchy department's living quarters; Eori's room is on the 3rd floor.
 - **East:** guest bedrooms and storage. The main floor is a well-decorated living room of sorts, with toys, games, couches and boards scribbled with children's paintings.
 
 ![][image48]
