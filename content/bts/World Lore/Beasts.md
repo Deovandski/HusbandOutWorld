@@ -258,7 +258,7 @@ Much larger Wingas that lived in Wingarest: physically altered Wingas the Buhrai
 - **Habitat:** Rarely seen throughout the four kingdoms; now they often live in Wingarest.
 - **Uses:** Forway guards ride them to fly around without needing a nari gel themselves (the Big Winga under them is often another guard transformed with one). They're used for quick transportation of goods, scouting and flyovers.
 - **Tastes like:** Same as Winga.
-- **Food:** Same as Winga, but they also eat bigger fruits, especially greenbread.
+- **Food:** Same as Winga, but they also eat bigger fruits, especially greenbread, and meat.
 - **Intelligence:** Same as Winga.
 - **Reproduction:** Somewhere between Wingas and Flingas: about 3 or 4 couples get together for a swing party, then build a shared nest to care for the eggs, which take the whole summer to hatch. Around 5 Big Winga eggs are laid each year (Wingas lay about 20, Flingas about 2).
 - **Interface:** Head feathers.
@@ -377,11 +377,11 @@ With no predators, this worm grew large and specialized in burrowing and eating 
 
 #### Economic value
 
-- **Nari Worm Meat**: Meat cut by a butcher. It tastes horrible.
+- **Nari Worm Meat**: Meat cut by a butcher. It tastes horrible. Black-market goods only: killing Nari Worms is prohibited by Forway and Blood law, so it's sold under the counter, at black-market prices.
 
   ![][image15]
 
-- **Nari Worm Jerky**: Jerky prepared by a butcher. Not really desirable.
+- **Nari Worm Jerky**: Jerky prepared by a butcher. Not really desirable. Black-market goods only, like the meat.
 
   ![][image3]
 
@@ -389,7 +389,7 @@ With no predators, this worm grew large and specialized in burrowing and eating 
 
   ![][image16]
 
-- **Nari Worm Egg**: A rare find, packed with Soul Energy. It replenishes about Tier III and also works as a Nari Refresher. Somewhat delicate, and it may hatch into a tiny Nari Worm at random.
+- **Nari Worm Egg**: A rare find, packed with Soul Energy. It replenishes about Tier III and also works as a Nari Refresher. Somewhat delicate, and it may hatch into a tiny Nari Worm at random. Black-market goods only, like the meat.
 
   ![][image17]
 

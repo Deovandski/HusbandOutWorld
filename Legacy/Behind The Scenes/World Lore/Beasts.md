@@ -693,7 +693,7 @@
 * **Tastes Like**  
   * Same as Winga  
 * **Alimentation**  
-  * Same as Winga, but they also eat bigger fruits, specifically green bread.  
+  * Same as Winga, but they also eat bigger fruits, specifically green bread, and meat. (See World Lore Q&A › Lore Consistency, #258.)  
 * **Intelligence**  
   * Same as Winga  
 * **Stats**  
@@ -933,6 +933,7 @@
 
     * **Isekai History**  
       * Butcher cut meat. Horrible taste.   
+      * Black-market goods only: killing Nari Worms is prohibited by Forway/Blood law, so it is sold under the counter, at black-market prices. (See World Lore Q&A › Lore Consistency, #258.)  
     * **Visual Reference**  
       * ![][image15]
 
@@ -940,6 +941,7 @@
 
     * **Isekai History**  
       * Butcher prepared jerky. Not really desirable.  
+      * Black-market goods only, like the meat. (See World Lore Q&A › Lore Consistency, #258.)  
     * **Visual Reference**  
       * ![][image3]
 
@@ -957,6 +959,7 @@
       * A rare find with tons of Soul Energy built into it.   
       * It replenishes about Tier III while acting as Nari Refresher as well.  
       * Is somewhat delicate and will rather randomly hatch to a tiny Nari worm.  
+      * Black-market goods only, like the meat. (See World Lore Q&A › Lore Consistency, #258.)  
     * **Visual Reference**  
       * ![][image17]
 

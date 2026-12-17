@@ -128,7 +128,7 @@ Birds native to the deserts, where they spend most of their lives; they come dow
 
 #### Economic value
 
-- **Legunia Meat**: Meat cut by a butcher. Same price as Winga, since there's more meat per body, and a stronger taste.
+- **Legunia Meat**: Meat cut by a butcher. Dearer than Winga: more meat per body, plus a stronger taste.
 
   ![][image5]
 

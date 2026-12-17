@@ -30,7 +30,7 @@ The full numbers are in the [Economy spreadsheet](Legacy/Behind%20The%20Scenes/S
 
 # Economical Regions
 
-Forway is part of all four regions, and so is any village within a region's shared boundaries. A few cities sit in two.
+Forway is part of all four regions, and so is any village within a region's shared boundaries. A few cities sit in two. Sundeath is a border city: it trades at home price in both the Freeish and the Gandew regions, so the Sayna it exports pays no shipping into either.
 
 | Region | Members | Mainly exports |
 |---|---|---|
