@@ -36,7 +36,7 @@
 # **Fost Stone**
 
 * **Isekai History**  
-  * A stone found in the sediment of the Buhraies lake, Buhraies Plains, and throughout Waterfall city up to Sanbi Kingdom.   
+  * A stone found in the sediment of the Tolerideme Sea up on the Buhraies Plains, in Fost Run, and throughout Waterfall city up to Sanbi Kingdom. (See World Lore Q&A › Lore Consistency, #299.)   
   * Closer to the ocean, the bottom of the river lights up with rocks that get too close to salt water.  
   * Fauna, especially beasts, seem to avoid places containing it when it is submerged in water.  
 * **Usage**  

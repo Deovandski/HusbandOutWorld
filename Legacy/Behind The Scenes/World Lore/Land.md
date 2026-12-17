@@ -266,16 +266,16 @@
 * **Isekai History**  
   * The lakes, rivers, bays and seas of the map, each with its own name. The Interactive World Map shows where each one lies. (See World Lore Q&A › World Map, W1.)  
   * **Fresh water**  
-    * **Lukewarm Lake**: Between Flatland and Bahyum; its north end meets Fuhrair and Hifuna. (See World Lore Q&A › World Map, W1.)  
+    * **Lukewarm Lake**: Between Flatland and Bahyum; its north end reaches toward Fuhrair and Hifuna. (See World Lore Q&A › World Map, W1.) (See World Lore Q&A › Lore Consistency, #299.)  
     * **Tolerideme Sea**: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name. (See World Lore Q&A › World Map, W1.)  
     * **Fost Run**: The river from the fall at Waterfall down to Fostwater's harbor. (See World Lore Q&A › World Map, W1.)  
-    * **Cruro Swamps**: The swamps and channels of the Cruro lands, from Sanbi to Tastyleaf. (See World Lore Q&A › World Map, W1.)  
+    * **Cruro Swamps**: The swamps and channels of the Cruro lands, toward Sanbi and up to Tastyleaf. (See World Lore Q&A › World Map, W1.) (See World Lore Q&A › Lore Consistency, #299.)  
     * **Forkwaters**: The rivers through the forests west and south of Forway. (See World Lore Q&A › World Map, W1.)  
     * **Shared Delta**: Where those rivers reach the sea at Deltacross. (See World Lore Q&A › World Map, W1.)  
-    * **Freeish Bay**: The rivers around Freeish, down to the coast. (See World Lore Q&A › World Map, W1.)  
+    * **Freeish Bay**: The rivers around Freeish, down to the coast, flowing into Ganyrami Bay. (See World Lore Q&A › World Map, W1.) (See World Lore Q&A › Lore Consistency, #299.)  
     * **Blood Lakes**: The mountain lakes and streams around Blood, and the lakes to its south-west. (See World Lore Q&A › World Map, W1.)  
     * **Sweetlake**: The lake in the far west, and its streams along the roads near Blood. (See World Lore Q&A › World Map, W1.)  
-    * **Midridge Ponds**: The ponds where the desert meets the trees, near Sundeath and in Flatland's oasis. (See World Lore Q&A › World Map, W1.)  
+    * **Midridge Ponds**: The ponds where the desert meets the trees, toward Sundeath, and in Flatland's oasis. (See World Lore Q&A › World Map, W1.) (See World Lore Q&A › Lore Consistency, #299.)  
     * **Boiling Lake**: The top of Endlessboil's mountain. (See World Lore Q&A › World Map, W1.)  
     * **Hifuna Lakes**: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater. (See World Lore Q&A › World Map, W10.)  
   * **Salt water**  
