@@ -957,7 +957,7 @@
   * ### **Nari Worm Chitin**
 
     * **Isekai History**  
-      * Chitin from when Nari worms shed their skin.   
+      * Chitin from when Nari worms shed their skin (the same shed shell nari stones are made from). (See World Lore Q&A › Lore Consistency, #283.)   
       * When heated, the smell coming from it is slightly oily, with a mildewy, earthy finish—like a distant cousin of cockroaches.  
     * **Visual Reference**  
       * ![][image16]
@@ -977,7 +977,7 @@
     * **Isekai History**  
       * See Nari Caverns  
       * Because some species do not have enough Soul Energy within their bodies for higher tier spells, they use the energy stored within the Nari stones to cast Soul Energy.  
-      * Forway considers this stone of utmost importance to the balance of life. Transport costs are waived, as adventurers take responsibility to move such important goods.  
+      * Forway considers this stone of utmost importance to the balance of life. Forway subsidises their transport, as adventurers take responsibility to move such important goods; they still ship as Tier II goods. (See World Lore Q&A › Lore Consistency, #283.)  
       * Upon grinding the Nari worm shell, it is heated up into small stones that recombine into a crystalline, diamond-like shape. It is then inserted into Soul wood and polished to give it a pointed edge for easier stacking.  
       * Nari Stones can be chained into one another to hasten spell cast time, and storage.  
       * Upon use, the stone becomes diamond-like as the blue hue fades. Some chuck it in the ground as waste, but most people sell it in bulk for it to be melted into alternative glass that feels somewhat plasticky and is less translucent.  

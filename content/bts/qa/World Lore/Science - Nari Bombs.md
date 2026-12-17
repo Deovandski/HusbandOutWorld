@@ -29,6 +29,7 @@ Status: **open** until answered. An open question means the abridged text leaves
 - **Answer (verbatim):**
   > Yes. Water is the catalyst to start the smoke.
 - **Change to the abridged text:** Added: water is the catalyst that starts the smoke.
+- **Updated 2026-12-17** (Lore Consistency #283, his words: "Both. Infusing soul energy acts similar to water, setting it off."): water or an infusion of soul energy sets a bomb off; the Intense line keeps that infusing one hurts whoever infuses it. The public page gets the same by a display fix.
 
 ### NB3. Which cost tier are nari bombs? (answered)
 - **Asked:** 2026-11-21

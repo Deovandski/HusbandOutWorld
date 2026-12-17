@@ -16,7 +16,7 @@
   * Blank sigil rings are forbidden to prevent accidents.  
   * \*Except Courtroom scientists, and Aquamarine/Sapphire Adventurers who can experiment with new Soul Energy interfaces.
   * A sigil ring has one spell carved into it, such as Body Restore or Shock Create.  
-  * Nari sticks (nari stones chained together) are the fuel for the spell. A single-use nari stick is spent in one cast. Nari sticks are not cheap. (See World Lore Q&A › Vol 4 Draft 2, Q2.)
+  * Nari sticks (nari stones chained together) are the fuel for the spell. Each stone in a stick is spent once; a cast can drain part of a stick or several sticks, and whatever stones are left stay usable. Nari sticks are not cheap. (See World Lore Q&A › Vol 4 Draft 2, Q2.) (See World Lore Q&A › Lore Consistency, #283.)
 
 * # Interface Shells
 

@@ -199,7 +199,7 @@ Gills develop on the back near the lungs, if the nari gel is good quality.
 |---|---|
 | I (Cosmetic) | Malformed gills. Unable to properly breathe air or water. Unable to eat properly either. |
 | II (Localized) | Better water breathing. Unable to eat. Skin might become slightly scaly. Must swim to breathe. Unable to breathe air. |
-| III (Regional) | Perfect water breathing. Scaly skin as a side effect. Can stay still and breathe underwater. Unable to breathe air. The person has to keep swimming to breathe. |
+| III (Regional) | Perfect water breathing. Scaly skin as a side effect. Can't stay still: has to keep swimming to breathe, like a shark. Unable to breathe air. |
 | IV (Whole Body) | A person can breathe while standing still in water. Can breathe in less oxygenated water. |
 
 ## Winga Flight

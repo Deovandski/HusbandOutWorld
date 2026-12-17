@@ -641,5 +641,17 @@
       "replace": "mixed with a pinch of ground Nari stone",
       "why": "One nari stone is worth an Amethyst, so the Refresher's price fits a pinch, not tons (the author's ruling, World Lore Q&A › Lore Consistency, #282)."
     }
+  ],
+  "Legacy/Public/science-nari-bombs-stones.md": [
+    {
+      "find": "they can be made to explode violently when in direct contact with water,",
+      "replace": "they can be made to explode violently when in direct contact with water (or when soul energy is infused into them, which acts similar to water),",
+      "why": "The author's ruling (World Lore Q&A › Lore Consistency, #283): \"Both. Infusing soul energy acts similar to water, setting it off.\""
+    },
+    {
+      "find": "processed nari worm scales",
+      "replace": "processed nari worm shell",
+      "why": "Nari stones are made from the worm's shell (the author's ruling, World Lore Q&A › Lore Consistency, #283)."
+    }
   ]
 }
