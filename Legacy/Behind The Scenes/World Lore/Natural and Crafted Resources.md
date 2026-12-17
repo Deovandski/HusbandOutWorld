@@ -201,7 +201,7 @@
 
 | Color | Isekai History | Cost/Bottle |
 | :---: | :---: | :---: |
-| **Black** | **Trees** | \~5 Pearls |
+| **Black** | **Tree soot** (cheap ink), or **Bozumola ink** (a pricier grade) (See World Lore Q&A › Lore Consistency, #273.) | \~5 Pearls (soot) |
 | **Red** | **Flowers** | \~11 Pearls |
 | **Pink** | **Wood People Sap** | \~15 Pearls |
 | **White** | **Corals (Cruroland)** | \~10 Pearls |
@@ -329,7 +329,7 @@
 # **Soggy Bread Plate**
 
 * **Isekai History**  
-  * A Bread Plate (See Bread Plate/Bowl) that ended up in the water instead of with the poor. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+  * A Bread Plate (See Bread Plate/Bowl, and Flora \> Breadplate) (See World Lore Q&A › Lore Consistency, #273.) that ended up in the water instead of with the poor. (See World Lore Q&A › Sinoi the Fisherman, P15.)  
 * **Usage**  
   * None. Worth nothing, but the water is cleaner without it.
 

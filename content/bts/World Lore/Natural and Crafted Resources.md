@@ -132,7 +132,7 @@ A special chitin armor designed after the [Sweet Sting](/lore/beasts/#sweet-stin
 
 | Color | Made from | Cost a bottle |
 |---|---|---|
-| **Black** | Trees | ~5 Pearls |
+| **Black** | Tree soot (cheap ink), or Bozumola ink (a pricier grade) | ~5 Pearls (soot) |
 | **Red** | Flowers | ~11 Pearls |
 | **Pink** | Wood People sap | ~15 Pearls |
 | **White** | Corals (Cruroland) | ~10 Pearls |

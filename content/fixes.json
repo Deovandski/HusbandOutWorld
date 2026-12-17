@@ -558,5 +558,12 @@
       "replace": "not as intelligent as Bagarisas, yet just as finicky",
       "why": "No goats or cats in Vraki (Vol 4 Draft 2, Q8); the author's ruling, World Lore Q&A › Lore Consistency, #271."
     }
+  ],
+  "Legacy/Public/flora.md": [
+    {
+      "find": "Carbey is another staple food Forway uses to establish the base value of a single pearl ball.",
+      "replace": "Carbey is another staple food.",
+      "why": "Gyut is the one currency anchor, 1 Pearl a kg (the author's ruling, World Lore Q&A › Lore Consistency, #273)."
+    }
   ]
 }
