@@ -62,6 +62,7 @@
   * In 978 A.G. Desmond (in a previous universe) died from a heart attack after drinking too much coffee, eating too much tacos, and working long hours.  
   * 1039 A.G. His decaying soul was bound back to flesh in another universe, of which he woke up without having any idea of where he was…  
   * Publicly, people know he came out of one of the castle towers after the "silent" explosion, but nobody saw him being brought into the castle. He is the "missing piece" for understanding what Gabiro was up to. The official story is that his worth is being the Sanbi Eye, and Sanbi blamed Gabiro for the soul mess, but rumors persist. (See World Lore Q&A › Vol 4 Draft 2, Q30.)  
+  * In Vol 1 he signs for a 500-sapphire debt. Eiri's "thirty-nine years" to pay it off is her own wrong math, and she assumed he would be paid more, too: at his pay the real contract runs far longer than she thinks. (See World Lore Q&A › Lore Consistency, #264.)  
 * **Stats**  
   * **Book 1**  
     * **Age**: 20\. \*In Soul Capacity: 1  

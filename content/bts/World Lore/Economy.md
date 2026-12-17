@@ -41,7 +41,7 @@ Forway is part of all four regions, and so is any village within a region's shar
 
 # Balls Currency › Isekai History
 
-Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Balls are made throughout the kingdom, and the city or kingdom's embassy oversees their manufacturing.
+Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Balls are made throughout the kingdom, and the city or kingdom's embassy oversees their manufacturing. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint.
 
 There are four balls. From the most valuable:
 
