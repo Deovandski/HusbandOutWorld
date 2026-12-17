@@ -376,7 +376,7 @@ A fish famous for controlling elemental energy: absorbing, creating or releasing
 
 # Sanbi
 
-The Sanbi Kingdom is named after this fish, its main food source and economy. It's famous for taking all of a normal human's strength to reel in: even muscular fishermen catch at most 2 adults a day, if they're lucky, unless they tap into nari gels and the like. An adult Sanbi is 40 to 110 cm long. It's caught day and night; by how often it bites next to a normal day, spring is ×0.9 and winter ×1.4. More in the novel The True Sanbi King.
+The Sanbi Kingdom is named after this fish, its main food source and economy. It's famous for taking all of a normal human's strength to reel in: even muscular fishermen catch at most 2 adults a day, if they're lucky, unless they tap into nari gels and the like. An adult Sanbi is 40 to 110 cm long. It's caught day and night; by how often it bites next to a normal day, spring is ×0.9 and winter ×1.4. Younger Sanbi keep by the Sanbi Kingdom's shore, with the Dock Sanbi; adults are out in the ocean. More in the novel The True Sanbi King.
 
 - **Inspired by:** Kushlukia.
 - **Habitat:** Mainly in the ocean to the east of the Sanbi Kingdom.
@@ -453,7 +453,7 @@ Looks like a fox, but is as rocky as a horned lizard. Very friendly with humans,
 - **Inspired by:** Fennec Fox; Horned Lizard.
 - **Habitat:** Desert.
 - **Tastes like:** Earthy and sandy, like fox meat, with a minty taste similar to lamb, but not as tough as you'd imagine. A delicacy, eaten only by some people, since most think they're too cute to eat. Sundeath worships them.
-- **Food:** Insects and small rodents.
+- **Food:** Insects, small rodents, and Rakili from the ponds.
 - **Intelligence:** Dog, great for a companion. Golden Retriever. Goofy.
 - **Reproduction:** Every fall, 2 or 3 Saynas are born.
 - **Interface:** Eyes/Ears.
