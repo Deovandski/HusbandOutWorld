@@ -11,6 +11,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
 * ## Harry becomes a Pearl Adventurer
 
   * Receives a small ceremony. Drinks with Eiri, Sora, Itagiba & the other maids \+ Morika. Neferteri is nowhere to be seen.  
+  * Morika apologizes to Harry for Arc 4: he was acting under his debt contract. (See World Lore Q&A › Lore Consistency, #303.)  
   * Itagiba gets drunk and asks Harry for a favor. Find out if he had any children under the name of Juno Triangle… He also tells him to enjoy life as an adventurer a bit before meeting up with 
 
 * ## Morika gets promoted to Amethyst (or Aquamarine) by claiming Harry’s search quest.
