@@ -39,7 +39,7 @@ Most scientists concur with this part of the theory primarily because what has b
 
 Perhaps it is for that exact reason that older people pass away or young ones suffer from SID, with resurrection attempts failing despite applying healing magic to their bodies.
 
-Decrypted Buhraies research has shown that even they could not rebind soul and body once it disconnected. However, they could create new souls, most often with unspeakable results that not even fringe scientists today would dare to talk about in public.
+Decrypted Buhraies research has shown that souls are never created: the Buhraies pulled disconnected souls into new flesh, and some of them could reconnect their own soul with new flesh, most often with unspeakable results that not even fringe scientists today would dare to talk about in public.
 
 ## Death vs Soul Death
 

@@ -168,7 +168,7 @@
 * **Interface**  
   * ![][image8]  
 * **Tiers**  
-  * Increase the soul qualities of the summon according to the power used, and flesh. The % increase is divided by multiple skills. Also, de-age the target soul.
+  * Increase the soul qualities of the summon according to the power used, and flesh. The % increase is divided by multiple skills. Also, de-age the target soul (the Black Sapphires' costly lead toward longer life). (See World Lore Q&A › Lore Consistency, #288.)
 
 # **\--Cat. Body--**
 
