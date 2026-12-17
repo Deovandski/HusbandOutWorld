@@ -278,7 +278,7 @@
   * ### **Legunia Meat**
 
     * **Isekai History**  
-      * Butcher-cut meat. Same price as Winga due to more meat per body, plus a stronger taste.  
+      * Butcher-cut meat. Dearer than Winga: more meat per body, plus a stronger taste. (See World Lore Q&A › Lore Consistency, #258.)  
     * **Visual Reference**  
       * ![][image5]
 

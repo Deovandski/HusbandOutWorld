@@ -21,6 +21,7 @@
 
   * This region consists of Forway, Flatland, Gandew, Sundeath, and any other village within its shared boundaries.  
   * Members of this region focus on exporting minerals, Wooly, and chitin.
+  * Sundeath is a border city: it trades at home price in both the Freeish and the Gandew regions, so the Sayna it exports pays no shipping into either. (See World Lore Q&A › Lore Consistency, #258.)
 
 * ## **Sanbi Region**
 
