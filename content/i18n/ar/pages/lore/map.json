@@ -97,7 +97,7 @@
  },
  "0c0791a1236f": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S9</span> Badwater",
-  "t": "<span class=\"layer-map__code\" translate=\"no\">S9</span> باد ووتر"
+  "t": "<span class=\"layer-map__code\" translate=\"no\">S9</span> المياه الرديئة"
  },
  "0c385a10344a": {
   "en": "Inside Freeish",
@@ -173,7 +173,7 @@
  },
  "15e7566e04a3": {
   "en": "S7 Fogwater",
-  "t": "S7 فوغ ووتر"
+  "t": "S7 مياه الضباب"
  },
  "15efeb792fba": {
   "en": "S10 Newland Crossing",
@@ -237,7 +237,7 @@
  },
  "1bde132e25f1": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S11</span> Stormwater",
-  "t": "<span class=\"layer-map__code\" translate=\"no\">S11</span> ستورم ووتر"
+  "t": "<span class=\"layer-map__code\" translate=\"no\">S11</span> مياه العواصف"
  },
  "1be3c783278a": {
   "en": "Village",
@@ -309,7 +309,7 @@
  },
  "24178ff6e591": {
   "en": "Shaved Bagarisa",
-  "t": "شيفد باغاريسا"
+  "t": "الباغاريسا المحلوق"
  },
  "25baad5439db": {
   "en": "Written in Vraki on the city map; here in plain letters.",
@@ -349,7 +349,7 @@
  },
  "28daacc5f4e0": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">F5</span> Forkwaters",
-  "t": "<span class=\"layer-map__code\" translate=\"no\">F5</span> فورك ووترز"
+  "t": "<span class=\"layer-map__code\" translate=\"no\">F5</span> المياه المتفرّعة"
  },
  "29b257841130": {
   "en": "Freeish to Triangle: 15 circles <span class=\"layer-map__look\">(grey, along the south coast)</span>",
@@ -397,7 +397,7 @@
  },
  "2fbf4f9bc66c": {
   "en": "Scale, from the author's tracking map: one grid square is <span translate=\"no\">15x15 Km</span> (<span translate=\"no\">225km sq.</span>, <span translate=\"no\">~5,000 pop</span>), so the whole map is about 3,000 by 1,500 Km. *Symbolic Points sizes are not representative.",
-  "t": "المقياس من خريطة التتبّع لدى المؤلف: كل مربع في الشبكة <span translate=\"no\">15x15 Km</span> (<span translate=\"no\">225km sq.</span>، <span translate=\"no\">~5,000 pop</span>)، فالخريطة كلها نحو 3,000 في 1,500 كم. *أحجام النقاط الرمزية لا تمثّل الواقع."
+  "t": "المقياس من خريطة التتبّع لدى المؤلف: كل مربع في الشبكة <span translate=\"no\">15 × 15 كم</span> (<span translate=\"no\">225 كم²</span>، <span translate=\"no\">~5,000 نسمة</span>)، فالخريطة كلها نحو 3,000 في 1,500 كم. *أحجام النقاط الرمزية لا تمثّل الواقع."
  },
  "2fd0a06c0878": {
   "en": "Name: From the lore",
@@ -509,7 +509,7 @@
  },
  "3abf43ac56ce": {
   "en": "Tough Hammer",
-  "t": "تاف هامر"
+  "t": "المطرقة الصلبة"
  },
  "3bba0bbbdbd4": {
   "en": "Read more: Villages › River Court",
@@ -517,7 +517,7 @@
  },
  "3bbc83bfe3a7": {
   "en": "F1 Lukewarm Lake",
-  "t": "F1 بحيرة لوكوورم"
+  "t": "F1 البحيرة الفاترة"
  },
  "3bd08c41a0ab": {
   "en": "Press the city map to read a spot's X and Y on this picture, ready to paste into a landmark in content/world-map.json.",
@@ -525,7 +525,7 @@
  },
  "3bfc0e010d63": {
   "en": "Long Bridge Rest",
-  "t": "استراحة لونغ بريدج"
+  "t": "استراحة الجسر الطويل"
  },
  "3cbfccc34bbb": {
   "en": "Read more: Villages › Sanbi East",
@@ -601,7 +601,7 @@
  },
  "45c9a6308300": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S3</span> Midwater",
-  "t": "<span class=\"layer-map__code\" translate=\"no\">S3</span> ميد ووتر"
+  "t": "<span class=\"layer-map__code\" translate=\"no\">S3</span> المياه الوسطى"
  },
  "4675ec7566db": {
   "en": "#7 Broken Beak Hotel",
@@ -613,7 +613,7 @@
  },
  "46c3de5c8064": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">F1</span> Lukewarm Lake",
-  "t": "<span class=\"layer-map__code\" translate=\"no\">F1</span> بحيرة لوكوورم"
+  "t": "<span class=\"layer-map__code\" translate=\"no\">F1</span> البحيرة الفاترة"
  },
  "4719e4654d5c": {
   "en": "Read more: Villages › Otherside",
@@ -633,7 +633,7 @@
  },
  "488a9f52002f": {
   "en": "Grand Miner",
-  "t": "غراند ماينر"
+  "t": "المنقّب الكبير"
  },
  "48c1d5dba9a3": {
   "en": "grey, along the south coast",
@@ -921,7 +921,7 @@
  },
  "663072cf76c3": {
   "en": "Tastyleaf Docking",
-  "t": "مرسى تيستي ليف"
+  "t": "مرسى الورقة اللذيذة"
  },
  "663e6eb17adc": {
   "en": "Warm Ash Hostel",
@@ -961,7 +961,7 @@
  },
  "6bd4eaf29ac1": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S6</span> Otherside Strait",
-  "t": "<span class=\"layer-map__code\" translate=\"no\">S6</span> مضيق أذرسايد"
+  "t": "<span class=\"layer-map__code\" translate=\"no\">S6</span> مضيق الضفة الأخرى"
  },
  "6bdd4d710885": {
   "en": "Name: From a canon village",
@@ -985,7 +985,7 @@
  },
  "6e6b4f9bf7b3": {
   "en": "The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
-  "t": "البحيرات المائلة إلى الخضرة حول هيفونا، من أعلى بحيرة لوكوورم حتى باد ووتر."
+  "t": "البحيرات المائلة إلى الخضرة حول هيفونا، من أعلى البحيرة الفاترة حتى المياه الرديئة."
  },
  "6ee37b02fa8d": {
   "en": "Sorefaries Line",
@@ -1001,7 +1001,7 @@
  },
  "71ad7354e044": {
   "en": "S6 Otherside Strait",
-  "t": "S6 مضيق أذرسايد"
+  "t": "S6 مضيق الضفة الأخرى"
  },
  "71aeaf8964c9": {
   "en": "Blood to Freeish",
@@ -1045,7 +1045,7 @@
  },
  "7572a850eff0": {
   "en": "Red Winga Statue",
-  "t": "تمثال ريد وينغا"
+  "t": "تمثال الوينغا الأحمر"
  },
  "76051e1a1064": {
   "en": "Inside Ganyrami",
@@ -1069,7 +1069,7 @@
  },
  "795107619f8f": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">F3</span> Fost Run",
-  "t": "<span class=\"layer-map__code\" translate=\"no\">F3</span> فوست ران"
+  "t": "<span class=\"layer-map__code\" translate=\"no\">F3</span> مجرى فوست"
  },
  "7a03ff790ff5": {
   "en": "Banners and city names",
@@ -1077,7 +1077,7 @@
  },
  "7aca189e5608": {
   "en": "F3 Fost Run",
-  "t": "F3 فوست ران"
+  "t": "F3 مجرى فوست"
  },
  "7aeaef479b94": {
   "en": "Read more: Villages › Bagarisa Hut",
@@ -1093,7 +1093,7 @@
  },
  "7c1c440d2cfd": {
   "en": "Life 'n' Oasis Resort",
-  "t": "منتجع لايف آن أويسس"
+  "t": "منتجع الحياة والواحة"
  },
  "7cd12d00e2b0": {
   "en": "Read more: Villages › Fork Point",
@@ -1233,7 +1233,7 @@
  },
  "8c0ab1ecc5c7": {
   "en": "The Dead Wozen",
-  "t": "ديد ووزن"
+  "t": "الووزن الميت"
  },
  "8c92640d3421": {
   "en": "Inside Fuhrair",
@@ -1245,7 +1245,7 @@
  },
  "8eecc3c94645": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S4</span> Deltamouth",
-  "t": "<span class=\"layer-map__code\" translate=\"no\">S4</span> دلتاماوث"
+  "t": "<span class=\"layer-map__code\" translate=\"no\">S4</span> مصبّ الدلتا"
  },
  "8ef7f3f5b626": {
   "en": "Triangle to Endlessfog: 15 circles <span class=\"layer-map__look\">(white, then grey)</span>",
@@ -1253,7 +1253,7 @@
  },
  "907b53153055": {
   "en": "Read more: Sanbi › Shaved Bagarisa",
-  "t": "اقرأ المزيد: سانبي › شيفد باغاريسا"
+  "t": "اقرأ المزيد: سانبي › الباغاريسا المحلوق"
  },
  "9154fe8b6f2d": {
   "en": "Read more: Kingdoms › Sanbi (Sanbian)",
@@ -1445,7 +1445,7 @@
  },
  "a327d476f28d": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S7</span> Fogwater",
-  "t": "<span class=\"layer-map__code\" translate=\"no\">S7</span> فوغ ووتر"
+  "t": "<span class=\"layer-map__code\" translate=\"no\">S7</span> مياه الضباب"
  },
  "a32904c575be": {
   "en": "Flatland to Gandew",
@@ -1469,7 +1469,7 @@
  },
  "a40a07c253d3": {
   "en": "Calm Water Resort",
-  "t": "منتجع كالم ووتر"
+  "t": "منتجع الماء الهادئ"
  },
  "a4498937baf2": {
   "en": "Name: New",
@@ -1477,7 +1477,7 @@
  },
  "a46c1d42dd97": {
   "en": "Broken Knuckle",
-  "t": "بروكن ناكل"
+  "t": "المفصل المكسور"
  },
  "a4ae4b24a1f5": {
   "en": "Zoom out",
@@ -1497,7 +1497,7 @@
  },
  "a581af4a4de9": {
   "en": "Black Gold Trading",
-  "t": "بلاك غولد تريدينغ"
+  "t": "تجارة الذهب الأسود"
  },
  "a5b0d3112ea4": {
   "en": "Read more: Villages › Tosame",
@@ -1561,7 +1561,7 @@
  },
  "ab832e12f94f": {
   "en": "Lukewarm's water is piped underground into Wingarest. Tolerideme's villages sit on its islands. Most people catch their Fihi up here. It feeds the fall at Waterfall and Fost Run below it.",
-  "t": "تُنقل مياه لوكوورم في أنابيب تحت الأرض إلى وينغاريست. تقع قرى توليريديمي على جزرها. يصطاد معظم الناس الفيهي هنا في الأعلى. تغذّي شلال ووترفول وفوست ران أسفله."
+  "t": "تُنقل مياه لوكوورم في أنابيب تحت الأرض إلى وينغاريست. تقع قرى توليريديمي على جزرها. يصطاد معظم الناس الفيهي هنا في الأعلى. تغذّي شلال ووترفول ومجرى فوست أسفله."
  },
  "aba4b81cbc50": {
   "en": "Sanbi to Triangle: 17 circles <span class=\"layer-map__look\">(green, grey, then white)</span>",
@@ -1569,7 +1569,7 @@
  },
  "abafcc15379b": {
   "en": "S3 Midwater",
-  "t": "S3 ميد ووتر"
+  "t": "S3 المياه الوسطى"
  },
  "ac3df5f617dc": {
   "en": "Broken Beak Hotel",
@@ -1633,7 +1633,7 @@
  },
  "b2518faadfec": {
   "en": "Read more: Kingdoms › Tolerideme (Toleridemian)",
-  "t": "اقرأ المزيد: الممالك › توليريديمي (توليريديميان)"
+  "t": "اقرأ المزيد: الممالك › توليريديمي (أهل توليريديمي)"
  },
  "b270f68780c5": {
   "en": "Bahyum to Tolerideme",
@@ -1725,7 +1725,7 @@
  },
  "bbb73125593a": {
   "en": "Sand Sea",
-  "t": "ساند سي"
+  "t": "بحر الرمال"
  },
  "bc48045d19ea": {
   "en": "Sleepy Jona",
@@ -1793,7 +1793,7 @@
  },
  "c240d81a007f": {
   "en": "F5 Forkwaters",
-  "t": "F5 فورك ووترز"
+  "t": "F5 المياه المتفرّعة"
  },
  "c27702a7e7c8": {
   "en": "Angry-Jin",
@@ -1829,7 +1829,7 @@
  },
  "c4efafd2feb3": {
   "en": "#5 The Dead Wozen",
-  "t": "#5 ديد ووزن"
+  "t": "#5 الووزن الميت"
  },
  "c5266fec659a": {
   "en": "The Floating Egua Hotel",
@@ -1853,7 +1853,7 @@
  },
  "c5f29a2575fe": {
   "en": "Governor State",
-  "t": "غافرنر ستيت"
+  "t": "ولاية الحاكم"
  },
  "c64e0baaa7ca": {
   "en": "Read more: Sanbi › Fish Gut Triage",
@@ -1873,7 +1873,7 @@
  },
  "c7ec53942114": {
   "en": "Where the Shared Delta meets Midwater, off Winga Beak.",
-  "t": "حيث تلتقي الدلتا المشتركة بميد ووتر، قبالة وينغا بيك."
+  "t": "حيث تلتقي الدلتا المشتركة بالمياه الوسطى، قبالة وينغا بيك."
  },
  "c82c2dd97564": {
   "en": "Sundeath to Blood",
@@ -2017,7 +2017,7 @@
  },
  "d41d4a075c8d": {
   "en": "Two Hearts",
-  "t": "تو هارتس"
+  "t": "القلبان"
  },
  "d4ceac26b7f2": {
   "en": "Read more: Cities › Tastyleaf",
@@ -2041,7 +2041,7 @@
  },
  "d71b86acc82b": {
   "en": "S8 Eastreach",
-  "t": "S8 إيست ريتش"
+  "t": "S8 المياه الشرقية"
  },
  "d75d53a1ea65": {
   "en": "Off Freeish's south coast, between Cliffbay and Cocona Island.",
@@ -2141,7 +2141,7 @@
  },
  "dfadd79ceff2": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S8</span> Eastreach",
-  "t": "<span class=\"layer-map__code\" translate=\"no\">S8</span> إيست ريتش"
+  "t": "<span class=\"layer-map__code\" translate=\"no\">S8</span> المياه الشرقية"
  },
  "e0003f334285": {
   "en": "Sandal Rack Hostel",
@@ -2161,7 +2161,7 @@
  },
  "e18c1a00ae80": {
   "en": "Read more: Sanbi › The Dead Wozen",
-  "t": "اقرأ المزيد: سانبي › ديد ووزن"
+  "t": "اقرأ المزيد: سانبي › الووزن الميت"
  },
  "e193d6867387": {
   "en": "Tastyleaf to Hifuna",
@@ -2193,11 +2193,11 @@
  },
  "e355c3aade18": {
   "en": "WhiteLeaf Hotel/Tavern",
-  "t": "فندق/حانة وايت ليف"
+  "t": "فندق/حانة الورقة البيضاء"
  },
  "e35651c042e0": {
   "en": "White Bell",
-  "t": "وايت بيل"
+  "t": "الجرس الأبيض"
  },
  "e3cd488fce77": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">F7</span> Freeish Bay",
@@ -2229,7 +2229,7 @@
  },
  "e54dbe5e8c63": {
   "en": "F8 Blood Lakes",
-  "t": "F8 بحيرات بلاد"
+  "t": "F8 بحيرات الدم"
  },
  "e757298afc38": {
   "en": "Low Pit",
@@ -2257,7 +2257,7 @@
  },
  "ea231d86c4ad": {
   "en": "Two Pearl Hostel",
-  "t": "نُزل البيرلين"
+  "t": "نُزل اللؤلؤتين"
  },
  "ea4e4cf36215": {
   "en": "Lime White Hotel",
@@ -2285,7 +2285,7 @@
  },
  "ec04ef3bfbed": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">F8</span> Blood Lakes",
-  "t": "<span class=\"layer-map__code\" translate=\"no\">F8</span> بحيرات بلاد"
+  "t": "<span class=\"layer-map__code\" translate=\"no\">F8</span> بحيرات الدم"
  },
  "ed583b9b611e": {
   "en": "Read more: Villages › Tocame",
@@ -2321,7 +2321,7 @@
  },
  "f1db596c95b5": {
   "en": "S9 Badwater",
-  "t": "S9 باد ووتر"
+  "t": "S9 المياه الرديئة"
  },
  "f28563a477a9": {
   "en": "Colour",
@@ -2337,7 +2337,7 @@
  },
  "f3c23cac067f": {
   "en": "S11 Stormwater",
-  "t": "S11 ستورم ووتر"
+  "t": "S11 مياه العواصف"
  },
  "f3f42c9ea4f3": {
   "en": "Empty Glass Hotel",
@@ -2405,7 +2405,7 @@
  },
  "f852d0e4eec2": {
   "en": "S4 Deltamouth",
-  "t": "S4 دلتاماوث"
+  "t": "S4 مصبّ الدلتا"
  },
  "f868d1ee1822": {
   "en": "On these roads",
