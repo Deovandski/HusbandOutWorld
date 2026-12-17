@@ -1102,6 +1102,7 @@ In *Characters.md › Eori*, add:
 **Answer**
 - While the real Harry was being experimented on, Sinoi, one of Neferteri's agents, wore Harry's fake skin (nari gel) and walked around as the Sanbi Eye, representing the kingdom.
 - Only Neferteri knew, until she revealed it to her agents.
+  - *Corrected 2026-12-17 (Lore Consistency, #269), since published Vol 2 has Morika and Eori in on it: only Neferteri and her inner circle (Morika, Eori) knew; Itagiba and the castle staff did not. Deo: "I will fix vol 4 so that Morika knew about Sinoi."*
 - Sinoi has gone missing. Neferteri presumes a third party, or that he soul-died without anyone noticing (he's old).
 - His daughter Itanema (Sanbi-East) is quietly worried but refuses to ask. She's always silent, almost invisible in the background.
 
