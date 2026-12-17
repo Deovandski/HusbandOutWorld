@@ -240,6 +240,8 @@ If one day enough people harasses Deo to finish the story, we will base of these
 
 # **\--Book 6 \- Sabbatical--**
 
+* Winter passes across Books 6 and 7: Harry winters with the Bagarisas, and Sinoi stays missing for months, so Book 7's meeting falls in 1040. (See World Lore Q&A › Lore Consistency, #281.)  
+
 # **Prologue**
 
 * ## Hiromi & Yacamim in a small bar in the road between Forway & Sanbi
@@ -247,7 +249,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * They talk about their adventures and exploits, and such. Hiromi cheers when a kinda drunk female adventurer just sits by Hiromi and starts talking “Hey\! You two\! Wanna buy me a beer in exchange for awesome gossip\!”  
   * Yacamim “How about my foot on your ass? Huh?”  
   * Hiromi hugs the guy and clashes beers “Shhhhh lady\! Let the guy peddle his stuff. Alright bud, what kind of gossip are we talking about?”  
-  * Like a certain missing person that a certain someone is paying ten sapphires.  
+  * Like a certain missing person that a certain someone opened a quest for, and now the Queen herself raised it to ten sapphires. (See World Lore Q&A › Lore Consistency, #281.)  
   * Hiromi makes a circular finger motion to the bartender. The bartender gives a thumbs up. “Lemme guess—a rich merchant’s kid was abducted by Blue Wozens again?”  
   * The female adventurer “Not even close, you giant feller\! Sanbi Royal posted a quest a few days ago calling all adventurers to find a guy called Harry. I think Eori is on heat or something like that over him too.”  
   * The bartender slaps three full beers at the table. Yacamim has an air of doubt to her, but she ignores it as she drowns herself in a large beer.  
@@ -347,7 +349,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * Maiara continued to ignore Aurora “But that does not mean he is yours\!”  
   * Aurora affirms her voice “Princesses\! Please\!”  
   * Both princesses stare at Aurora with a penetrating gaze. Aurora feels like she is going to crumble at any moment. “Princess Maiara, how did you ask for Harry?”  
-  * The princesses glanced at each other as if they suddenly realized something about the question at hand. Eori crossed her arms. “Maiara asked for a husband that could match her in combat, and Gabiro found someone from the outskirts that apparently had great innate power.”  
+  * The princesses glanced at each other as if they suddenly realized something about the question at hand. Eori crossed her arms. “Maiara asked for a husband that could match her in combat, and the guards found someone in the slums that apparently had great innate power.” (See World Lore Q&A › Lore Consistency, #281.)  
   * Aurora “So who did he sign a contract with?”  
   * The princess replied in unison. “The Queen”  
   * Aurora “Can’t you ask her to decide, then?”  
@@ -365,7 +367,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * Eiri “I guess that’s a thing. Maybe all those girly novels rotted her brain.”  
   * Sora’s puffed expression tells Eiri something. “Okay\! I know you like them too, but you are not screaming out someone’s name out of the window\!—yet\!”  
   * Sora turns her head away.  
-  * Eiri laughs as she pets Sora’s head. *I guess love does make people do all kinds of crazy shit—* Eiri stops on her tracks. She was reminded of how pushy Neferteri was to get Harry to sign the contract, and how much money she placed on the search quest. *Did the Queen already know Eori loved Harry? But then why—*“Oh Crap\! Harry & Eori were having a love affair all this time\!”  
+  * Eiri laughs as she pets Sora’s head. *I guess love does make people do all kinds of crazy shit—* Eiri stops on her tracks. She was reminded of how pushy Neferteri was to get Harry to sign the contract, and how much money she later added to the search quest Eiri had opened and paid for. (See World Lore Q&A › Lore Consistency, #281.) *Did the Queen already know Eori loved Harry? But then why—*“Oh Crap\! Harry & Eori were having a love affair all this time\!”  
   * A loud gasp came out of Sora. “Then how did she have time to create all those Nari gels when you are this lovey dovey?”  
   * Eiri “It’s all about love—of which you lost your chance as he is not coming back for a maid.”  
   * Sora reddens in shame.  
@@ -390,7 +392,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
 
 * ## Maids in Sora dormitory rooms. Everything is clean and girly.
 
-  * Arukia “Did Eori really say that? That’s so sweet\!”  
+  * Ukim “Did Eori really say that? That’s so sweet\!” (See World Lore Q&A › Lore Consistency, #281.)  
   * Sora shakes her head. “There’s something wrong\! I know it\!”  
   * Itanema “You guys only noticed now?”  
   * Everyone stops.  
@@ -436,7 +438,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
 
 * ## Eiri, widened eyes, having listened to all the maids. Sora is sleeping against Aurora. Itanema sitting. Eiri, thinking strangely.
 
-  * Eiri. “I just can’t believe it. I want to believe it, but I don’t. Hmmmm. It also makes sense as to why Neferteri was so willingly to call a search quest for Harry, and to even ask me to get him to sign the contract in the first place. She loves Eori the most after all.”  
+  * Eiri. “I just can’t believe it. I want to believe it, but I don’t. Hmmmm. It also makes sense as to why Neferteri was so willingly to take over and raise the search quest I opened for Harry, and to even ask me to get him to sign the contract in the first place. She loves Eori the most after all.” (See World Lore Q&A › Lore Consistency, #281.)  
   * EIEI SPILLS THE BEANS ON ALL THAT SHE KNOWS.  
   * Itanema. “That contract was not for Maiara, but for Eori?”  
   * Eiri. “Wasn’t she always on those excursion trips—oh SHE WAS NOT\! She was fucking Harry in the down low\! Wow\! It all makes sense now\!”  
@@ -514,7 +516,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
 
   * Itanema “I did just like I told you.”  
   * Neferteri. “And did Eiri’s behavior match my expectations?”  
-  * Itanema “It did. Now where’s Sinoi? He hasn’t contacted me in weeks\!”  
+  * Itanema “It did. Now where’s Sinoi? He hasn’t contacted me in months\!” (See World Lore Q&A › Lore Consistency, #281.)  
   * Neferteri hands her a map containing quite a few X marks around Sanbi, Curoland, Sundeath & Freeish. “Sinoi was helping Harry move around, while closely watching his movements. He disappeared at the same time as Harry.” (Her cover story: Itanema doesn't know Sinoi wore Harry's fake skin.) (See World Lore Q&A › Lore Consistency, #266.)  
   * Itanema grows angry “Why didn't you tell me?”  
   * Neferteri. “I still do not know who, or why, would do such a thing against Harry & Sinoi. I wanted to have a conversation with you, but with at least something tangible to inform, but I am afraid I haven;t found anything of value yet.”  
@@ -1217,7 +1219,7 @@ TODO: HAVE SOMEONE IN THE WOZEN PARTY THAT BOUNDS WITH HARRY OVER SOME OF THE ST
   * She falls on the ground.  
   * Ryo “Hey X\! No need to get aggressive.”  
   * The adventurer does not reply.  
-  * Ryo extends his hand to the short-hair sister. “I’m willing to help a stranger, if you pay me back in full.”  
+  * Ryo extends his hand to the short-hair sister. He knows her: one of the Red Winga's Flatland twins. “I’m willing to help one of the twins, if you pay me back in full.” (See World Lore Q&A › Lore Consistency, #281.)  
   * Katsumi. “I don't’ have balls”  
   * Ryo “Who said I need money?”  
   * Katsumi “So what? You gonna fuck me in the ass, while calling me a whore like the others?”  

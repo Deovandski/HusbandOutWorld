@@ -8,7 +8,7 @@
 
 * The ability of members of an economical region to carry out a particular economic activity more efficiently than members of another economical region  
 * \*D.T.C must be accounted for when claiming in favor of or against.
-* Example: fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis (like Sanbi's experimental farm) costs more than their meat sells for. (See World Lore Q&A › Vol 4 Draft 2, Q12.)  
+* Example: fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis costs more than their meat sells for: at Sanbi's experimental farm, only the newest, larger batch loses money, and the farm as a whole is still slightly in profit. (See World Lore Q&A › Vol 4 Draft 2, Q12.) (See World Lore Q&A › Lore Consistency, #281.)  
 * Example: Tolerideme holds the comparative advantage on beer, but Forway gave Sanbi an exemption to produce its own Sanbi Beer, for its uniqueness: Gabiro persuaded them (Vol 3). (See World Lore Q&A › Lore Consistency, #276.)  
 
 # **Economical Regions**

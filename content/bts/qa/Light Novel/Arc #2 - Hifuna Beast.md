@@ -146,3 +146,14 @@ Applied:
 - B8-4: Quick Think noted as the Time Quicken gel, linked to /lore/nari-gels/#nari-gels--time-quicken.
 - B8-5: prologue: "they started out young and dumb, a mix of peer pressure, rebellion and immaturity."
 - B8-6: kept "Scared Forest".
+
+## Lore Consistency #281 (2026-12-17)
+
+Deovandski's rulings on GitHub issue #281, recorded in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/281 - Arc 2.md`. Applied to the Arc 2 draft and this abridged copy:
+- Book 7 stays in 1040: winter passes across Books 6 and 7 (Harry with the Bagarisas, Sinoi missing for months), and Itanema's "in weeks" becomes "in months".
+- Eiri opened and paid for Harry's search quest; Neferteri later took it over and raised it (Book 6's gossip, and Eiri's two thoughts about it).
+- Ryo knows Katsumi as one of the Red Winga's Flatland twins.
+- Eori tells the Vol 1 slums story, not "the outskirts".
+- The dorm line stays Ukim's (B6-1); his #281 pick said Aurora, which is flagged to him.
+- Item 5 (how Harry left the wagon) is pending: "Leave the note open, you will absorb it when Vol 4 is ingested into the website."
+
