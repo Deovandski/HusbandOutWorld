@@ -1,0 +1,29 @@
+{
+ "_about": "What every language's glossary.json has in common (#310). Read it with the language's own glossary.json before translating. The rules below are the author's rulings of 2026-12-17 on issue #310; each language's glossary.json gives the exact forms.",
+ "keep_as_is": ["A Husband Out of This World", "#HusbandOutWorld", "Deovandski", "Deovandski Skibinski Junior", "Mitsukiven", "Feiourm", "A.G.", "B.G.", "timehunk", "Peeta", "Fluffy", "Maddog", "Webtoons"],
+ "rules": {
+  "profanity": "Keep the profanity, crude humour and sexual content at the English strength (the author's 'keep the sass and spice' ruling). Write it in the language's own idiom, never word for word: 'what the fuck' is the language's own strong phrase, not a calque. 'mongoloid beast' keeps the slur in every language.",
+  "reader": "The lore and blog speak to the reader in the casual 'you' each glossary names (du, tu, tú, você, kau, तुम, 你…), one form throughout.",
+  "dates": "Write dates in the order each glossary gives; the month and day names stay as in English (Adrian, Forrday).",
+  "misspellings": "English misspellings stay as written: translate the meaning, don't fix or flag the author's spelling in the text."
+ },
+ "names": {
+  "glossary": "Every 'names' entry is a whole name as it appears in the story (Wood People, July). No one-word fragments of longer names (World, From, Water).",
+  "coined": "Coined names (Sanbi, Cruro, Bagarisa, Forway, Pearl) are written by sound in zh, ja, ko, ar, th and hi, and unchanged in pt, es, ms, de, vi, it, fr and id. Cities and villages are coined place names, even when made of English words (Waterfall, Sweetlake, Long Bridge).",
+  "plain_words": "Names made of plain English words are translated: landmarks, businesses, guild halls, hotels, inns and hostels on the map (Boiling Lake, High Pit, Above the Clouds Hotel), in-world book titles, water regions' plain words (Lukewarm Lake, Fogwater; Tolerideme Sea keeps Tolerideme and translates Sea), Black Honey, Soul Wood, Goodbye Cliff and Nari Bombs. A coined part inside stays coined (Halfway Inn, but Cocona Inn keeps Cocona).",
+  "guilds": "A guild inside a person's name (NAME PLACE GUILD, #235) always stays the guild name: Sanbi Royal, Half-Cruro. Never 'Royaux de Sanbi' or 'Mezzi-Cruro'.",
+  "plurals": "Coined nouns are listed in the singular. The plural follows the language's grammar (i Cruro, 7 Pearl; no -s where the language has none)."
+ },
+ "terms": {
+  "object_words": "Ordinary words around a name are translated, in the form each glossary gives: Sanbi Castle, Bahyum Castle, fost lamp, nari stone, nari gel, sigil ring, balls (the currency), Pharaoh.",
+  "timehunk": "'timehunk' is written in Latin letters in every language; its size word is translated (Half, Small, Quarter, Tiny Timehunk).",
+  "Time Keeper": "The everyday device (the novels' 'timekeeper', the lore's 'Time Keepers'): one translated word per language.",
+  "Prosperity Treaty": "Translated as a treaty name.",
+  "Section / Sub": "Treaty citations (Section #2, Sub 3) use the same words as the treaty page.",
+  "sub": "The Story Chronology's 'sub' is the language's word for subchapter.",
+  "Toleridemian": "A native word for people from Tolerideme.",
+  "Badge": "Harry's badge is his ID (NAME PLACE GUILD): the language's word for an ID, not an insignia.",
+  "Sanbi shit": "Two entries in every glossary: the exclamation ('Sanbi shit!', the form each language used in Phase 1, PR #80) and the noun ('this Sanbi shit', 'eat Sanbi shit'), with the language's word for shit. The Language and Glossary pages name both.",
+  "page titles": "A cross-reference ('See Fauna ›') uses the lore page's exact translated title; each glossary lists the titles."
+ }
+}
