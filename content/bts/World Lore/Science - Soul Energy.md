@@ -22,11 +22,11 @@ Soul energy is a mysterious energy that can shape reality according to the spell
 - **For programmers:** the soul is the database, genes are the class, and the body is an object built from that class.
 - **For everyone else:** the soul is an architect's archive, genes are the blueprint drawn from it, and the body is the house built from that blueprint. Damage the house, and it can be rebuilt from the blueprint; change the archive, and the blueprint changes with it.
 
-Soul energy itself is also quantum foam, stored inside the soul. When two beings procreate, their bodies release some of their energy, which prompts nearby quantum foam to coalesce into a new being. That is why a baby's emotional character seems random.
+Soul energy itself is also quantum foam, stored inside the soul. When two beings procreate, their bodies release some of their energy, which prompts nearby quantum foam to coalesce into a new being: the parents' energy seeds the foam, so a baby's traits mix the parents' with randomness. That is why a baby's emotional character seems random.
 
 #### Lifespan and aging
 
-Lifespan depends on how strongly the flesh is connected to the soul, and on how many of those connections there are (their density). Aging is those connections weakening or thinning out. No published breakthrough has found a way to renew them and extend life. Rumor has it the Black Sapphires are pouring a lot into cracking it, and making progress, at a huge cost. They aren't sharing.
+Lifespan depends on how strongly the flesh is connected to the soul, and on how many of those connections there are (their density). Aging is those connections weakening or thinning out. No published breakthrough has found a way to renew them and extend life. Rumor has it the Black Sapphires are pouring a lot into cracking it, and making progress, at a huge cost. They aren't sharing. Soul Create's de-aging (Darfaries Interface) is their costly lead toward longer life.
 
 Every time someone loses a limb and regrows it, the density of their soul connections drops, shortening their potential lifespan. Reattaching the lost limb before healing avoids that extra aging.
 
@@ -75,7 +75,7 @@ That a soul lingers after a failed revival is partly why some people are so keen
 
 #### Growing your soul energy
 
-Soul energy expansion means training your soul to store more energy. A newborn (or a summoned being) starts with a soul whose size is a portion of its parents'. Like any exercise it is tiring and slow to show results, but those who keep at it can store more energy and become more resilient against detachment.
+Soul energy expansion means training your soul to store more energy. A newborn starts with a soul whose size is a portion of its parents'; a summoned being's soul size comes from the souls and energy used to summon it. Like any exercise it is tiring and slow to show results, but those who keep at it can store more energy and become more resilient against detachment.
 
 Still, grabbing a nari stick to power a spell is far easier than putting your own energy into it. So, coincidentally, the more affluent tend to have less soul energy: they can just throw a couple of balls at someone else to deal with it.
 

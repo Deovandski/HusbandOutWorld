@@ -12,7 +12,7 @@ source: Blogger export (Google Takeout), converted from HTML to Markdown without
 
 ![](../Behind%20The%20Scenes/Light%20Novel/Arc%20%231%20-%20Dubious%20Contract/Vol1/0_2.png)
 
-This widely-known interface came up as a merger between the ancient species Fuhraies’s, Buhraies’s, and Lishies’s genetics and their own interfaces. One would assume that would lead to one of the most potent, versatile interfaces that would be as, if not more, powerful than Buhraies interface. In some ways, it is as it gels incredibly well with sigil rings or drawing logograms on it, as you don’t even have to think about it once you get the hand coordination just right. However, this came at the expense that if you do not draw a logogram, it is nearly impossible to control it.
+This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species Fuhraies’s, Buhraies’s, and Lishies’s genetics and their own interfaces. One would assume that would lead to one of the most potent, versatile interfaces that would be as, if not more, powerful than Buhraies interface. In some ways, it is as it gels incredibly well with sigil rings or drawing logograms on it, as you don’t even have to think about it once you get the hand coordination just right. However, this came at the expense that if you do not draw a logogram, it is nearly impossible to control it.
 
 The interface itself is broken down into two logograms: OBJECT and VERB.
 

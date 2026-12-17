@@ -13,7 +13,7 @@ Website info triumphs here.
   * **Soul** is a group of virtual particles (quantum foam) that merge and form a being. This is where the conscience and Soul Energy lives when not linked to a physical body.  
     * Database in OOP.  
     * Soul energy is also quantum foam that is stored within one’s soul.  
-    * When procreating, the male and female bodies release some of their energy to prompt nearby quantum foam to coalesce and form a new being. That is why the emotional character of babies looks random.  
+    * When procreating, the male and female bodies release some of their energy to prompt nearby quantum foam to coalesce and form a new being: the parents' energy seeds the foam, so a baby's traits mix the parents' with randomness. That is why the emotional character of babies looks random. (See World Lore Q&A › Lore Consistency, #288.)  
   * **Memories** are stored within the soul.  
     * The stronger the emotion felt, the longer lasting the memory will be.  
     * The physical body can alter memories through interference with thought processes.  
@@ -22,6 +22,7 @@ Website info triumphs here.
   * Lifespan is determined by how strong or weak the flesh is connected to the soul, and the number of said connections (as in density) there are.  
   * Aging is the process of connections deteriorating or their density decreasing. As it stands, there has been no scientific breakthrough to renew the connection, or in other words, extend life.  
     * Maybe someone cracked it, but they aren’t sharing details.  
+    * Soul Create's de-aging (Darfaries Interface) is the Black Sapphires' costly lead toward longer life; the line above is the public state of science. (See World Lore Q&A › Lore Consistency, #288.)  
     * Every time a person loses a limb and then regrows it, the density of soul connections decreases, thereby reducing the person's potential lifespan. Reconnecting the lost limb before healing is a must to reduce unnecessary aging.  
   * Soul strength also follows a Bell Curve profile, with early adulthood having the most resilience, making revival virtually guaranteed. The same cannot be said for infants and the elderly. The exact reason is not fully known, but there are theories that memories play a part, alongside the soul infused by parents (for infants) and how fulfilling you lived your life (for the elderly).![Bell Curve - Overview, Characteristics, Uses][image1]  
 * Soul Life Cycle & Soul Death  
@@ -40,7 +41,7 @@ Website info triumphs here.
   * See Soul Bind for additional info, including side effects of resuscitation  
 * Soul Energy Expansion  
   * The ability to expand one’s soul's ability to store more soul energy.   
-  * When a child is born/individual is summoned, the Soul size is a portion of the parent's size.  
+  * When a child is born, the Soul size is a portion of the parent's size. A summoned individual's soul size comes from the souls and energy used to summon it. (See World Lore Q&A › Lore Consistency, #288.)  
   * Although, like any exercise, it is tiring and time-consuming to see any effects, those who persevere will be more resilient against detachment (a.k.a. the technical term for soul death) and able to store more energy.   
   * Still, it’s far easier to grab a nari stick to power up spells than to put your own energy into it, so coincidentally, there’s a trend between more affluent people having less soul energy since they can chuck a couple of balls for someone else to deal with it.  
 * Soul Energy Quantity Detection  
