@@ -37,6 +37,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P15 | Cleaning the catch, land forage, new crafted items, new line junk with the Send Away Collar, and the Nari Gel shops | Applied |
 | P16 | Toys: carved fish and rag dolls from different places | Applied |
 | P17 | The Fost Lamp: lit with salt water, keeping beasts away anywhere | Applied |
+| P18 | Zico and Kiko are born earlier, so Zico is in the game's 1015 A.G. | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -683,6 +684,38 @@ The game's issue #750: Sinoi sets a fost stone in glass and wood (the Fost Lamp)
 - *Natural and Crafted Resources.md › Household › Fost Lamp*: the same, and that a lit lamp keeps beasts away wherever it's carried.
 
 **Credit:** the answer is Deovandski's. Claude wrote the wording.
+
+---
+
+## P18. Zico and Kiko are born earlier, so Zico is in the game's 1015 A.G.
+
+The game's issue #887: Zico Half-Cruro says hi and brings a gift for Itanema in the first days of the game, which starts on Adrian 39th, 1015 A.G. Zico was born 1023 A.G. Asa 69th, after the game's start, and Kiko, who founded Half-Cruro and took Zico in, was born 1018 A.G.
+
+**Deovandski's decision** (2026-12-17, word for word, in the chat)
+> Zico is making an appearance on Sinoi the game on the first days of the game time, so we need to shift Zico to be at least 15 years old or so by the game start.
+
+**His answers to the questions that followed** (2026-12-17, in the chat)
+
+| Asked | His answer |
+|---|---|
+| Which new birthday should Zico have? | 1000 A.G. Asa 69th (Recommended) |
+| Kiko founds Half-Cruro and takes Zico in, but is born 1018; the game's 1015 already has Zico "Half-Cruro" and the Half-Cruro Guest Hut. How should that line up? | Move Kiko earlier (Recommended) |
+| Cruros live about 50 years and are adults at about 11 (Race Soul Average sheet), so Kiko at 985 would be 54 in 1039. Which birth year for Kiko? | 995 A.G. Adrian 37th (Recommended) |
+| Zico is 39 in the 1039 novels, late in a 50-year life, while the lore calls him "young in his ears". How should that read? | Keep the words (Recommended) |
+
+"(Recommended)" marks an option the AI had recommended; he picked it.
+
+**Answer**
+- Zico is born 1000 A.G. Asa 69th: 15 when the game starts, 39 in 1039.
+- Kiko is born 995 A.G. Adrian 37th: 20 when the game starts, with Half-Cruro founded and Zico in his care by then; 44 in 1039.
+- "Young in his ears" stays as written: it's Zico's nature, not his age.
+
+**Applied**
+- *Characters.md › Zico Sanbi Half-Cruro*: the Website Description and the Birthday, with a pointer to this entry.
+- *Characters.md › Kiko Sanbi Half-Cruro*: the same.
+- *Public/characters.md*: the dates in both descriptions.
+
+**Credit:** the decision is Deovandski's. Claude wrote the wording.
 
 ---
 

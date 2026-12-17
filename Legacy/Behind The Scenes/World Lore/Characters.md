@@ -3012,11 +3012,12 @@
 # **Kiko Sanbi Half-Cruro**
 
 * **Website Description**  
-  * **Kiko (1018 A.G. Adrian 37th)** is an entrepreneur known for founding the Half-cruro and bringing it from nothing into one of the biggest, at least in terms of raw size, guilds in the Sanbi kingdom. Some have accused his guild contracts of violating The Prosperity Treaty Section \#4 Sub 1 & 3 for making the contract lopsided in benefitting the guild. However, Forway officials have stated that the fact it grants a pathway for Cruros to flee the tribes and become proper kingdom citizens is a fair exchange for lifelong servitude at cheap rates.  
+  * **Kiko (995 A.G. Adrian 37th)** is an entrepreneur known for founding the Half-cruro and bringing it from nothing into one of the biggest, at least in terms of raw size, guilds in the Sanbi kingdom. Some have accused his guild contracts of violating The Prosperity Treaty Section \#4 Sub 1 & 3 for making the contract lopsided in benefitting the guild. However, Forway officials have stated that the fact it grants a pathway for Cruros to flee the tribes and become proper kingdom citizens is a fair exchange for lifelong servitude at cheap rates.  
 * **Race**  
   * Cruro  
 * **Birthday**  
-  * 1018 A.G. Adrian 37th  
+  * 995 A.G. Adrian 37th  
+  * Moved so Half-Cruro is founded, and he can take Zico in, before 1015 A.G. (See World Lore Q&A › Sinoi the Fisherman, P18.)
 * **Sexuality**  
   * Prefers THICC Cruro girls.  
 * **Myers-Briggs Type**  
@@ -3069,11 +3070,12 @@
 # **Zico Sanbi Half-Cruro**
 
 * **Website Description**  
-  * **Zico (1023 A.G. Asa 69th)** works for Kiko or is perhaps an assistant to him. He's like the village dog, walking about Sanbi every single day, grunting away something akin to words as he scribbles away on his journal to communicate with anyone willing to give him an ear. Some say you haven't visited Sanbi until you have spotted and said hi to Zico.  
+  * **Zico (1000 A.G. Asa 69th)** works for Kiko or is perhaps an assistant to him. He's like the village dog, walking about Sanbi every single day, grunting away something akin to words as he scribbles away on his journal to communicate with anyone willing to give him an ear. Some say you haven't visited Sanbi until you have spotted and said hi to Zico.  
 * **Race**  
   * Cruro  
 * **Birthday**  
-  * 1023 A.G. Asa 69th  
+  * 1000 A.G. Asa 69th  
+  * Moved so he is in Sinoi the Fisherman's 1015 A.G. (See World Lore Q&A › Sinoi the Fisherman, P18.)
 * **Sexuality**  
   * Cute Cruro girls/Wozefaries.  
 * **Myers-Briggs Type**  
