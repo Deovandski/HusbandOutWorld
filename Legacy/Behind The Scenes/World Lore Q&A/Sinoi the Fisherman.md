@@ -387,6 +387,7 @@ In *City.md › Cruro › Economy*, add:
 - *Embassies & Guilds.md › Banking Services*, its own line: "A stranger on the road may ask to borrow balls for a sure thing, on a contract signed in blood, swearing to pay back three times over. Some do, through any embassy; most are never seen again."
 - The abridged copy (`content/bts/World Lore/Embassies & Guilds.md`) follows, with a note in `content/bts/qa`.
 - The game already has them: Deovandski/Sinoi-the-fisherman#470.
+- **Changed 2026-12-17:** the interest is half a percent a **month**, not a day (0.5% a day made savers rich within a year). Deovandski's ruling on the lore-consistency issue #302; the game follows in Deovandski/Sinoi-the-fisherman#893.
 
 ---
 
