@@ -249,7 +249,7 @@
  },
  "962998685a9c": {
   "en": "Deovandski's idea (#202), his Time Keeper illustration, and his workbook <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (human).",
-  "t": "ไอเดียของ Deovandski (#202) ภาพประกอบไทม์คีปเปอร์ของเขา และสมุดงานของเขา <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (มนุษย์)"
+  "t": "ไอเดียของ Deovandski (#202) ภาพประกอบเครื่องบอกเวลาของเขา และสมุดงานของเขา <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (มนุษย์)"
  },
  "98412b1e23d5": {
   "en": "Written by the AI: the page map that says which blog page and which original doc make up each website page.",
@@ -285,7 +285,7 @@
  },
  "a3d5c50e1eed": {
   "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
-  "t": "<strong>AI ร่าง แล้วเขาแก้</strong> เส้นขอบคือข้อมูลที่หน้าเว็บวาดทับแผนที่โลกที่ไม่ได้แก้ไข ไม่ใช่ภาพใหม่: ทะเลสาบและแม่น้ำลากตามน้ำบนแผนที่ด้วยสี เขตแดนทะเลเป็นเส้นตรงกึ่งกลางระหว่างเขต และทะเลสาบฮิฟูนาเป็นโซนที่เขาบรรยาย ทะเลโทเลอริดีม อ่าวฟรีอิช สระมิดริดจ์ และทะเลสาบฮิฟูนาเป็นชื่อที่เขาตั้ง ชื่ออื่นที่ตำนานโลกยังไม่มี เขตแดน และแถบแฮช เป็นข้อเสนอของ AI ซึ่งเขาอนุมัติเมื่อ 2026-12-06 พร้อมแก้ไข (อัลเดเมรีรีช ย้ายสี่แถบ) คำตอบของเขาอยู่ใน <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>"
+  "t": "<strong>AI ร่าง แล้วเขาแก้</strong> เส้นขอบคือข้อมูลที่หน้าเว็บวาดทับแผนที่โลกที่ไม่ได้แก้ไข ไม่ใช่ภาพใหม่: ทะเลสาบและแม่น้ำลากตามน้ำบนแผนที่ด้วยสี เขตแดนทะเลเป็นเส้นตรงกึ่งกลางระหว่างเขต และทะเลสาบฮิฟูนาเป็นโซนที่เขาบรรยาย ทะเลโทเลอริดีม อ่าวฟรีอิช สระมิดริดจ์ และทะเลสาบฮิฟูนาเป็นชื่อที่เขาตั้ง ชื่ออื่นที่ตำนานโลกยังไม่มี เขตแดน และแถบแฮช เป็นข้อเสนอของ AI ซึ่งเขาอนุมัติเมื่อ 2026-12-06 พร้อมแก้ไข (ห้วงน้ำอัลเดเมรี ย้ายสี่แถบ) คำตอบของเขาอยู่ใน <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>"
  },
  "a4c92bca57be": {
   "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
@@ -333,7 +333,7 @@
  },
  "beebd7043e2f": {
   "en": "The Time Keeper in the corner of every page (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)",
-  "t": "ไทม์คีปเปอร์ที่มุมของทุกหน้า (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
+  "t": "เครื่องบอกเวลาที่มุมของทุกหน้า (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
  },
  "c39f6c800ffc": {
   "en": "content/summaries.json",
@@ -377,7 +377,7 @@
  },
  "e2b8447ce8be": {
   "en": "<strong>Coded by the AI.</strong> The half timehunks, the hours each compares to and their colours (sampled from the colour strips pictured in the workbook) are read from the workbook at every build. The picture is his own; the page only draws a light over the half timehunk it is showing and dims the rest, which is not part of the picture. Which half timehunk is \"now\" comes from the reader's own clock. The AI wrote the panel's words and the picture's alt text. At Deovandski's request (#216) the build also publishes it for his other sites (<code>/data/time-keeper.html</code>, one per language, and <code>/data/time-keeper.json</code>), from the same markup and workbook; the minute each half timehunk begins in the data file is worked out by the build (sixteen even parts from 6am), beside the workbook's own wording.",
-  "t": "<strong>AI เขียนโค้ด</strong> ครึ่งไทม์ฮังก์ ชั่วโมงที่แต่ละช่วงเทียบได้ และสีของมัน (เก็บจากแถบสีที่วาดไว้ในสมุดงาน) อ่านจากสมุดงานทุกครั้งที่บิลด์ ภาพเป็นของเขาเอง หน้าเว็บแค่ส่องแสงทับครึ่งไทม์ฮังก์ที่กำลังแสดงและหรี่ส่วนที่เหลือ ซึ่งไม่ใช่ส่วนหนึ่งของภาพ ครึ่งไทม์ฮังก์ไหนคือ \"ตอนนี้\" มาจากนาฬิกาของผู้อ่านเอง AI เขียนคำในแผงและข้อความแทนภาพ ตามคำขอของ Deovandski (#216) บิลด์ยังเผยแพร่มันให้เว็บอื่นๆ ของเขา (<code>/data/time-keeper.html</code> หนึ่งไฟล์ต่อภาษา และ <code>/data/time-keeper.json</code>) จากมาร์กอัปและสมุดงานเดียวกัน นาทีที่แต่ละครึ่งไทม์ฮังก์เริ่มในไฟล์ข้อมูลนั้นบิลด์คำนวณเอง (สิบหกส่วนเท่ากันตั้งแต่ 6 โมงเช้า) วางไว้ข้างถ้อยคำของสมุดงานเอง"
+  "t": "<strong>AI เขียนโค้ด</strong> ครึ่ง timehunk ชั่วโมงที่แต่ละช่วงเทียบได้ และสีของมัน (เก็บจากแถบสีที่วาดไว้ในสมุดงาน) อ่านจากสมุดงานทุกครั้งที่บิลด์ ภาพเป็นของเขาเอง หน้าเว็บแค่ส่องแสงทับครึ่ง timehunkที่กำลังแสดงและหรี่ส่วนที่เหลือ ซึ่งไม่ใช่ส่วนหนึ่งของภาพ ครึ่ง timehunkไหนคือ \"ตอนนี้\" มาจากนาฬิกาของผู้อ่านเอง AI เขียนคำในแผงและข้อความแทนภาพ ตามคำขอของ Deovandski (#216) บิลด์ยังเผยแพร่มันให้เว็บอื่นๆ ของเขา (<code>/data/time-keeper.html</code> หนึ่งไฟล์ต่อภาษา และ <code>/data/time-keeper.json</code>) จากมาร์กอัปและสมุดงานเดียวกัน นาทีที่แต่ละครึ่ง timehunkเริ่มในไฟล์ข้อมูลนั้นบิลด์คำนวณเอง (สิบหกส่วนเท่ากันตั้งแต่ 6 โมงเช้า) วางไว้ข้างถ้อยคำของสมุดงานเอง"
  },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",

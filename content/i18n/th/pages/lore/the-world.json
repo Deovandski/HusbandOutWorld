@@ -37,7 +37,7 @@
  },
  "09df91ed37ab": {
   "en": "To read the Time Keeper properly, start from the bottom (6 o’clock), where the separation between yellow and navy blue sections represents sunrise. The entire yellow chunk is Sunna, equivalent to a timehunk, or about three hours. The Vraki writing within it breaks down the timehunk into half timehunks called Sunnalow and Sunnahigh.",
-  "t": "การอ่านไทม์คีปเปอร์ให้ถูกต้อง ให้เริ่มจากด้านล่าง (ตำแหน่ง 6 นาฬิกา) ซึ่งเส้นแบ่งระหว่างส่วนสีเหลืองกับสีน้ำเงินเข้มแทนพระอาทิตย์ขึ้น ส่วนสีเหลืองทั้งหมดคือซันนา เท่ากับหนึ่งไทม์ฮังก์ หรือราวสามชั่วโมง อักษรวรากีข้างในแบ่งไทม์ฮังก์เป็นครึ่งไทม์ฮังก์ที่เรียกว่าซันนาโลว์และซันนาไฮ"
+  "t": "การอ่านเครื่องบอกเวลาให้ถูกต้อง ให้เริ่มจากด้านล่าง (ตำแหน่ง 6 นาฬิกา) ซึ่งเส้นแบ่งระหว่างส่วนสีเหลืองกับสีน้ำเงินเข้มแทนพระอาทิตย์ขึ้น ส่วนสีเหลืองทั้งหมดคือซันนา เท่ากับหนึ่ง timehunk หรือราวสามชั่วโมง อักษรวรากีข้างในแบ่ง timehunk เป็นครึ่ง timehunkที่เรียกว่าซันนาโลว์และซันนาไฮ"
  },
  "0a4171b127ab": {
   "en": "Weekend",
@@ -137,7 +137,7 @@
  },
  "25d38a0fc40a": {
   "en": "Half Timehunk",
-  "t": "ฮาล์ฟไทม์ฮังก์"
+  "t": "ครึ่ง timehunk"
  },
  "27cba1e2173f": {
   "en": "Tinyadi",
@@ -169,7 +169,7 @@
  },
  "32d4ee6d2347": {
   "en": "<strong>Guild:</strong> the guild's name; if they're in several guilds, any of them. If they're in no guild, this part is skipped. When the guild is named CITY-GUILD and the city is already the badge owner's place, the city isn't written twice: Itagiba Sanbi Royal, not Itagiba Sanbi Sanbi-Royal.",
-  "t": "<strong>กิลด์:</strong> ชื่อกิลด์ ถ้าอยู่หลายกิลด์ จะใช้กิลด์ไหนก็ได้ ถ้าไม่อยู่กิลด์ใด ส่วนนี้จะข้ามไป เมื่อกิลด์ชื่อแบบ CITY-GUILD และเมืองนั้นเป็นสถานที่ของเจ้าของบัตรอยู่แล้ว ก็ไม่เขียนชื่อเมืองซ้ำ: อิตากิบา ซันบี รอยัล ไม่ใช่ อิตากิบา ซันบี ซันบีรอยัล"
+  "t": "<strong>กิลด์:</strong> ชื่อกิลด์ ถ้าอยู่หลายกิลด์ จะใช้กิลด์ไหนก็ได้ ถ้าไม่อยู่กิลด์ใด ส่วนนี้จะข้ามไป เมื่อกิลด์ชื่อแบบ CITY-GUILD และเมืองนั้นเป็นสถานที่ของเจ้าของบัตรอยู่แล้ว ก็ไม่เขียนชื่อเมืองซ้ำ: อิตากิบา ซันบี รอยัล ไม่ใช่ อิตากิบา ซันบี ซันบี รอยัล"
  },
  "331b99f024a7": {
   "en": "<strong>Place:</strong> the city of origin or main residence, often where the person's main guild is.",
@@ -257,7 +257,7 @@
  },
  "473e4c41cb04": {
   "en": "The edge between red and light green (12 o’clock) represents sundown, and if you continue to read out clockwise, the half timehunks are:",
-  "t": "ขอบระหว่างสีแดงกับสีเขียวอ่อน (ตำแหน่ง 12 นาฬิกา) แทนพระอาทิตย์ตก และถ้าคุณอ่านตามเข็มนาฬิกาต่อไป ครึ่งไทม์ฮังก์คือ:"
+  "t": "ขอบระหว่างสีแดงกับสีเขียวอ่อน (ตำแหน่ง 12 นาฬิกา) แทนพระอาทิตย์ตก และถ้าคุณอ่านตามเข็มนาฬิกาต่อไป ครึ่ง timehunkคือ:"
  },
  "4b89709e3579": {
   "en": "Δ6 km",
@@ -269,7 +269,7 @@
  },
  "4d39b159c4d0": {
   "en": "Kingdom’s culture over how close they keep track of their Time Keepers varies substantially. The most common example is that Sanbians are rarely on time, while Toleridemians are unnecessarily punctual.",
-  "t": "วัฒนธรรมของแต่ละอาณาจักรเรื่องการทำตามไทม์คีปเปอร์ต่างกันอย่างเห็นได้ชัด ตัวอย่างที่พบบ่อยที่สุดคือชาวซันบีแทบไม่เคยตรงเวลา ขณะที่ชาวโทเลอริดีมตรงเวลาเกินไป"
+  "t": "วัฒนธรรมของแต่ละอาณาจักรเรื่องการทำตามเครื่องบอกเวลาต่างกันอย่างเห็นได้ชัด ตัวอย่างที่พบบ่อยที่สุดคือชาวซันบีแทบไม่เคยตรงเวลา ขณะที่ชาวโทเลอริดีมตรงเวลาเกินไป"
  },
  "4d8b36b2cab2": {
   "en": "Δ4 km",
@@ -501,7 +501,7 @@
  },
  "8d62793b7022": {
   "en": "Akin to a sundial, the Time Keeper tells the time of day by shining it with sunlight or moonlight. Shortly after, you will be able to tell the time based on which section is growing bioluminescent.",
-  "t": "เหมือนนาฬิกาแดด ไทม์คีปเปอร์บอกเวลาด้วยการส่องแสงอาทิตย์หรือแสงจันทร์ใส่มัน ไม่นาน คุณก็จะบอกเวลาได้จากส่วนที่เริ่มเรืองแสงชีวภาพ"
+  "t": "เหมือนนาฬิกาแดด เครื่องบอกเวลาบอกเวลาด้วยการส่องแสงอาทิตย์หรือแสงจันทร์ใส่มัน ไม่นาน คุณก็จะบอกเวลาได้จากส่วนที่เริ่มเรืองแสงชีวภาพ"
  },
  "91bdbe40263e": {
   "en": "Monnulow",
@@ -525,7 +525,7 @@
  },
  "98d4b5922c55": {
   "en": "Small Timehunk",
-  "t": "สมอลไทม์ฮังก์"
+  "t": "timehunk เล็ก"
  },
  "9a39d7403f0b": {
   "en": "A full name is <strong>NAME PLACE GUILD</strong>:",
@@ -541,7 +541,7 @@
  },
  "9b272e538a31": {
   "en": "Quarter Timehunk",
-  "t": "ควอเตอร์ไทม์ฮังก์"
+  "t": "เสี้ยว timehunk"
  },
  "9b9fdce88e1e": {
   "en": "10:30 am to noon",
@@ -561,7 +561,7 @@
  },
  "a42da8a6ed07": {
   "en": "Time can be further divided into quarter, small, and tiny timehunks, but one would use a Time Counter (akin to a sand clock) to do so, as day-to-day interactions are often expressed as “Let’s meet at Moonahigh for some fun time.”",
-  "t": "เวลายังแบ่งย่อยได้อีกเป็นเสี้ยว เล็ก และเล็กมากของไทม์ฮังก์ แต่จะต้องใช้ไทม์เคาน์เตอร์ (เหมือนนาฬิกาทราย) ในการทำแบบนั้น เพราะการพูดคุยในชีวิตประจำวันมักพูดว่า “เจอกันตอนมูนาไฮไปสนุกกันเถอะ”"
+  "t": "เวลายังแบ่งย่อยได้อีกเป็นเสี้ยว เล็ก และเล็กมากของ timehunk แต่จะต้องใช้ไทม์เคาน์เตอร์ (เหมือนนาฬิกาทราย) ในการทำแบบนั้น เพราะการพูดคุยในชีวิตประจำวันมักพูดว่า “เจอกันตอนมูนาไฮไปสนุกกันเถอะ”"
  },
  "a4fe01fec5dc": {
   "en": "Coldfeel",
@@ -709,7 +709,7 @@
  },
  "dd203b21dde6": {
   "en": "Vraki's sun behaves much like ours. The day is split into four timehunks, each divided in two: a low and a high half (times are approximate, since they shift with the seasons). Low and high refer to the ratio of nari crystals in the mixture for each chunk.",
-  "t": "ดวงอาทิตย์ของวรากีทำตัวคล้ายของเรามาก วันแบ่งเป็นสี่ไทม์ฮังก์ แต่ละอันแบ่งเป็นสองส่วน: ครึ่งโลว์และครึ่งไฮ (เวลาเป็นค่าประมาณ เพราะเลื่อนไปตามฤดูกาล) โลว์และไฮหมายถึงสัดส่วนผลึกนาริในส่วนผสมของแต่ละช่วง"
+  "t": "ดวงอาทิตย์ของวรากีทำตัวคล้ายของเรามาก วันแบ่งเป็นสี่ timehunk แต่ละอันแบ่งเป็นสองส่วน: ครึ่งโลว์และครึ่งไฮ (เวลาเป็นค่าประมาณ เพราะเลื่อนไปตามฤดูกาล) โลว์และไฮหมายถึงสัดส่วนผลึกนาริในส่วนผสมของแต่ละช่วง"
  },
  "e00ce628e70c": {
   "en": "-20 ºC",
@@ -721,7 +721,7 @@
  },
  "e3bce32d1813": {
   "en": "Tiny Timehunk",
-  "t": "ไทนีไทม์ฮังก์"
+  "t": "timehunk จิ๋ว"
  },
  "e4399bdb8eb0": {
   "en": "7:30 to 9:00 am",
@@ -741,11 +741,11 @@
  },
  "e89ad650b515": {
   "en": "The moon is like Earth's, except for its color. The night sky uses the moon's color palette (#61f878). See the Time Keeper for more.",
-  "t": "ดวงจันทร์เหมือนของโลก ยกเว้นสี ท้องฟ้ายามค่ำใช้จานสีของดวงจันทร์ (#61f878) ดู ไทม์คีปเปอร์ สำหรับข้อมูลเพิ่มเติม"
+  "t": "ดวงจันทร์เหมือนของโลก ยกเว้นสี ท้องฟ้ายามค่ำใช้จานสีของดวงจันทร์ (#61f878) ดู เครื่องบอกเวลา สำหรับข้อมูลเพิ่มเติม"
  },
  "eb49a60dd9eb": {
   "en": "Timehunk",
-  "t": "ไทม์ฮังก์"
+  "t": "timehunk"
  },
  "ee082afae4c5": {
   "en": "20 to 40 ºC",
@@ -757,7 +757,7 @@
  },
  "f3d2efd02782": {
   "en": "Time Keeper",
-  "t": "ไทม์คีปเปอร์"
+  "t": "เครื่องบอกเวลา"
  },
  "f45916418176": {
   "en": "-5 ºC",
