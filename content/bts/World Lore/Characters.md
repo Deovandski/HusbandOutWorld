@@ -221,7 +221,7 @@ To her surprise, that same adventurer, [Fernan](#fernan-blood-blue-flower-red-bo
 
 # Jonem Blood Blue-Flower-Red-Bone
 
-[Magi](#magi-blood-blue-flower-red-bone)'s little brother. He looks like a Wozefaries, only younger. Born and raised in Blood City, he wants to become a historian rather than a hunter, since [Fernan](#fernan-blood-blue-flower-red-bone)'s adventure stories were never as interesting as [Akemi](#akemi-blood-blue-flower-red-bone)'s history lessons, especially when they got to the blood and guts. He's in fundamental school, getting ready to specialize as a historian.
+[Magi](#magi-blood-blue-flower-red-bone)'s little brother. He looks like a Wozefaries, only younger. Born and raised in Blood City, he wants to become a historian rather than a hunter, since [Fernan](#fernan-blood-blue-flower-red-bone)'s adventure stories were never as interesting as [Akemi](#akemi-blood-blue-flower-red-bone)'s history lessons, especially when they got to the blood and guts. He's in fundamental school, getting ready to specialize as a historian, though he tells people bookkeeping, the safe job.
 
 - **Race:** human, with Wozefaries.
 - **Birthday:** 1029 A.G. Paulin 7th.
@@ -461,7 +461,7 @@ Her contract with the Red Winga:
 - The contract isn't legal as such, but some crooks in Forway will forge another contract on top of it to make Forway act if needed.
 - Anything spent on Arukia is split 50/50.
 
-Her abilities weren't quite up to expectations, but her manipulation skills got her through school at the top of her class. Still early in her career, [Eiri](#eiri-sanbi-royal) saw her and hired her on the spot as a near-perfect maid for Sanbi: Eiri found and hired her on 1038 A.G. Asa 77th, and on Asa 83rd Arukia stopped at her parents' place to sleep on the way to the Sanbi Kingdom. It turned out to be a bit more complicated than that, but oh well.
+Her abilities weren't quite up to expectations, but her manipulation skills got her through school at the top of her class. Still early in her career, [Eiri](#eiri-sanbi-royal) saw her and hired her on the spot as a near-perfect maid for Sanbi: Eiri found and hired her on 1038 A.G. Asa 77th, and on Asa 83rd Arukia passed through Long Bridge on the way to the Sanbi Kingdom, without visiting her parents.
 
 Her badge kept her birth name, Arukia Long-Bridge, because the Red Winga wanted her to have a solid backstory in case they needed that framing for a big job. The Sanbi Kingdom job was that job, so her badge was updated to **Arukia Sanbi**.
 
@@ -486,7 +486,7 @@ In Vol 4 she carries [Harry](#harry-sanbi) from the hideout near Dead Fish to Fo
 
 # Emelia Lakeeye Rich-Flower
 
-Her story is similar to [Arukia](#arukia-long-bridge)'s, except that it was [Laura](#laura-forway-white-bell) herself who took an interest in her. Laura gave her some freedom, so Emelia set up a front for her real business, to help with her dealings for the [Red Winga](/lore/factions/#red-winga): Emelia's Flowery Paradise, a flower shop in downtown Forway. She has informants along the Sundeath wagon route: in Vol 4, that's how she learns that Arukia, in her new Red Winga face, never passed.
+Her story is similar to [Arukia](#arukia-long-bridge)'s, except that it was [Laura](#laura-forway-white-bell) herself who took an interest in her. Laura gave her some freedom, so Emelia set up a front for her real business, to help with her dealings for the [Red Winga](/lore/factions/#red-winga): Emelia's Flowery Paradise, a flower shop in Southwest Forway. She has informants along the Sundeath wagon route: in Vol 4, that's how she learns that Arukia, in her new Red Winga face, never passed.
 
 - **Race:** human.
 - **Birthday:** 1018 A.G. Asa 44th.
@@ -502,7 +502,7 @@ Her story is similar to [Arukia](#arukia-long-bridge)'s, except that it was [Lau
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 157 cm | 66 kg |
+| ? | ? | 175 cm | 66 kg |
 
 # Nailah Rebula
 
@@ -865,7 +865,7 @@ Left at an orphanage in Sanbi, he grew up there, and still lived and worked ther
 
 # Eiri Sanbi Royal
 
-Born in Sanbi on 1017 A.G. Asa 10th and raised there by parents with a Tier III profession: her mother, [Coema](#coema-sanbi-half-cruro), was the King-maid before her. She loved helping in the kitchen and decided to become a chef (1028 A.G.). At school, she took a few off-the-clock "cooking lessons" on how to warm up boys' sausages, and one of the boys was an accountant: she fell in love with accounting instead of the boy, and graduated in both (1036 A.G.). Coema knew she would grow into the role of King-maid and gave her a chance as a maid (1036 A.G.). Thanks to her outstanding knowledge, looks and playfulness, Coema promoted her to King-maid on 1038 A.G. Asa 9th, the day before her birthday. On 1038 A.G. Asa 77th, passing through Forway, she found [Arukia](#arukia-long-bridge) and hired her at the drop of a hat.
+Born in Sanbi on 1017 A.G. Asa 10th and raised there by parents with a Tier III profession: her mother, [Coema](#coema-sanbi-half-cruro), was the King-maid before her. She loved helping in the kitchen and decided to become a chef (1028 A.G.). At school, she took a few off-the-clock "cooking lessons" on how to warm up boys' sausages, and one of the boys was an accountant: she fell in love with accounting instead of the boy, and graduated in both (1036 A.G.). Coema knew she would grow into the role of King-maid and gave her a chance as a maid (1036 A.G.). Thanks to her outstanding knowledge, looks and playfulness, Coema nominated her and the royals voted her in as King-maid on 1038 A.G. Asa 9th, the day before her birthday. On 1038 A.G. Asa 77th, passing through Forway, she found [Arukia](#arukia-long-bridge) and hired her at the drop of a hat.
 
 Since Vol 1, she's no longer as subservient: she has more sass, pushes back, and would do it again to protect the people she cares about. [Neferteri](#neferteri-sanbi-royal) can still get her to comply with sweet talk and moves that look good for her maids (and Harry). As King-maid, she has no control over the general or the city guard. Sanbi gossips that she's becoming "Coema 2.0", which is kind of true, and Neferteri hates it. She knows every maid's name, and even how to spell it. In Vol 4 (1039 A.G. Paulin 91st) she steps up a notch, being "Coema" even more than before, and demands the Kingdom Alert be raised to a Level Four: that's the moment she oversteps, and Neferteri puts her in her place and calls her "Coema".
 
@@ -888,7 +888,7 @@ Since Vol 1, she's no longer as subservient: she has more sass, pushes back, and
 
 # Coema Sanbi Half-Cruro
 
-Coema grew up in Sanbi and was King-maid before handing the position to [Eiri](#eiri-sanbi-royal). She created and standardized the Sanbi maid uniform. She met a lovely gentleman from Forway and had Eiri, but as time passed, their love burned out. She was rather carefree with her maids, but to her credit, it formed a league of maids very loyal to the Sanbi Kingdom. Now retired, she helps out the city and the people she loves, especially Cruros: she's a friend of [Kiko](#kiko-sanbi-half-cruro), and helped his Half-Cruro guild shine (hence the Half-Cruro in her name). [Neferteri](#neferteri-sanbi-royal) passionately dislikes her: Coema often challenged her authority and dismantled her mind games, more directly and intensely than Neferteri's cold, superior style. She has moved to Newland, and she's there for a reason: she overstepped with Neferteri enough times to necessitate dismissal.
+Coema grew up in Sanbi and was King-maid before [Eiri](#eiri-sanbi-royal). She created and standardized the Sanbi maid uniform. She met a lovely gentleman from Forway and had Eiri, but as time passed, their love burned out. She was rather carefree with her maids, but to her credit, it formed a league of maids very loyal to the Sanbi Kingdom. She helped out the city and the people she loves, especially Cruros: she's a friend of [Kiko](#kiko-sanbi-half-cruro), and helped his Half-Cruro guild shine (hence the Half-Cruro in her name; she was born a Like-Fish). [Neferteri](#neferteri-sanbi-royal) passionately dislikes her: Coema often challenged her authority and dismantled her mind games, more directly and intensely than Neferteri's cold, superior style. She has moved to Newland, and she's there for a reason: she overstepped with Neferteri enough times to necessitate dismissal. In public, the story is that she sailed away instead of retiring.
 
 - **Race:** human.
 - **Birthday:** 987 A.G. Paulin 29th.
@@ -1132,7 +1132,7 @@ The 9th Pharaoh's wife, and [Neferteri](#neferteri-sanbi-royal)'s mother. She gr
 - **Habits:** keeps her hands to herself, and hides her emotions behind a veil of elegance so no one can peek at her feelings or motives.
 - **Speech:** polite, distant and elegant; a calm, somewhat monotone voice, like her movements.
 - **Strengths:** innovative; creative; precise; logical; reserved.
-- **Flaws:** crafty; fixed; calculating; uncharitable; attached to her birthplace, and doesn't like to travel.
+- **Flaws:** crafty; fixed; calculating; uncharitable; attached to her birthplace, and doesn't like to travel: she goes to Gandew only on business, and hates it.
 - **Likes and dislikes:** prefers Sundeath to anything else. Hates humidity and cold. Loves Lolish, especially preserved in sugar.
 - **Interface:** Darfaries.
 
@@ -1333,7 +1333,7 @@ Born and raised north of Tolerideme, the daughter of traders, [Laramy](#laramy-b
 - **Habits:** sticks close to the people she wants to protect, and be protected by; affectionate, she likes physical closeness with the people she trusts.
 - **Speech:** not afraid to talk, but rarely the first to speak: somewhere between her mom and her dad. She doesn't drill people with questions, but asks the ones that bug her point-blank.
 - **Strengths:** protective; caring; fearless; brave; friendly, but she protects her interests; hardworking; self-aware; perceptive; mature for her age, thanks to her street smarts; doesn't gossip.
-- **Flaws:** intolerant; sometimes speaks her mind a bit too much; flippant; attached and dependent: losing her parents left her depressed for quite a while, since she was so attached to them.
+- **Flaws:** intolerant; sometimes speaks her mind a bit too much; flippant; attached and dependent: losing her parents left her depressed for quite a while, since she was so attached to them. They were alive and traveling with her until the accident at the Magina farm, when Harry, in his Hifuna beast form, killed them.
 - **Likes and dislikes:** loves food of all kinds and shapes; she'd eat her weight every day if she could. Dislikes people who try to take advantage of her, or of the people around her, and hates losing trust in someone she once trusted.
 - **Interface:** Darfaries.
 
@@ -1359,7 +1359,7 @@ Born in Broken-Tree, [Laramy](#laramy-broken-tree)'s sister and [Dalila](#dalila
 
 # Honati Broken-Tree
 
-She grew up in Forway with lots of brothers and sisters, and parents who were never home, working their asses off, so she developed a "figure it out", "roll with the punches" instinct. She was working at a bar when she met [Laramy](#laramy-broken-tree), and the thought of traveling around with such a lovely man sparked her interest, along with her worry that people would take advantage of him.
+She grew up in Forway with lots of brothers and sisters, and parents who were never home, working their asses off, so she developed a "figure it out", "roll with the punches" instinct. She was working at a bar when she met [Laramy](#laramy-broken-tree), and the thought of traveling around with such a lovely man sparked her interest, along with her worry that people would take advantage of him. She was alive and traveling with [Dalila](#dalila-broken-tree) until the accident at the Magina farm, when [Harry](#harry-sanbi), in his Hifuna beast form, killed her and Laramy.
 
 - **Race:** human.
 - **Birthday:** 998 A.G. Paulin 84th.
@@ -1375,7 +1375,7 @@ She grew up in Forway with lots of brothers and sisters, and parents who were ne
 
 # Laramy Broken-Tree
 
-Born and raised in Broken-Tree, in a family of friendly traveling merchants, he spent his life on the road, and met [Honati](#honati-broken-tree) later in life, in Forway.
+Born and raised in Broken-Tree, in a family of friendly traveling merchants, he spent his life on the road, and met [Honati](#honati-broken-tree) later in life, in Forway. He was alive and traveling with [Dalila](#dalila-broken-tree) until the accident at the Magina farm, when [Harry](#harry-sanbi), in his Hifuna beast form, killed him and Honati.
 
 - **Race:** human.
 - **Birthday:** 986 A.G. Paulin 34th.

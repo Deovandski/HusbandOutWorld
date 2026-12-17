@@ -76,6 +76,16 @@
       "find": "Nefeteri as she",
       "replace": "Neferteri as she",
       "why": "Typo in the published novel, fixed on the website only (World Lore Q&A › Lore Consistency, #270)."
+    },
+    {
+      "find": "the shaker Maiara had left behind",
+      "replace": "the shaker Yacamim had left behind",
+      "why": "The author's ruling, World Lore Q&A › Lore Consistency, #274: the narration had already named her Yacamim (line 121)."
+    },
+    {
+      "find": "Eiri had a mischievous, vicious smile looking at his erect worm",
+      "replace": "Eori had a mischievous, vicious smile looking at his erect worm",
+      "why": "The author's ruling, World Lore Q&A › Lore Consistency, #274: the scene is in Eori's hideout; Eiri is at the castle."
     }
   ],
   "Legacy/Public/graphiclight-novels.md": [
@@ -435,6 +445,16 @@
       "find": "Now the Captain of the Forway embassy in Sanbi,",
       "replace": "Now the General of the Forway embassy in Sanbi,",
       "why": "A kingdom embassy is headed by an Aquamarine-General (Vol 4 Draft 2); captain was his old rank (the author's ruling, World Lore Q&A › Lore Consistency, #285)."
+    },
+    {
+      "find": "He grew up with Clodoveu and Wilson back in Gyut.",
+      "replace": "He grew up with Marcus back in Gyut.",
+      "why": "He can't grow up with himself, and Wilson joined him later. The author's ruling, World Lore Q&A › Lore Consistency, #274."
+    },
+    {
+      "find": "but his constant daydreaming got him kicked out.",
+      "replace": "but his constant daydreaming got him kicked out of his apprenticeship.",
+      "why": "He finished fundamental education. The author's ruling, World Lore Q&A › Lore Consistency, #274."
     }
   ],
   "Legacy/Behind The Scenes/Light Novel/Arc #3 - Tasty Lie.md": [
