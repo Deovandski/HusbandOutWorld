@@ -103,13 +103,13 @@ A common plant, used for cooking.
 
 #### Economic value
 
-- **Magina Flowers**:
+- **Nica Seeds**:
 
 ![][image6]
 
 # Emerenthy
 
-A common plant, used for cooking.
+A common forest plant that gives off a bit of light at night, for people and animals in the forests of Freeish. Trunk People are said to use it to guide those they like.
 
 - **Inspired by:** Phalaenopsis orchid.
 - **Habitat:** ~0–1 km above sea level; more common toward the forests near Freeish.
@@ -151,7 +151,7 @@ Found on beaches all over the four kingdoms, since humans found it near Lukewarm
 
 A vine that only grows at higher altitudes, where it's slightly colder.
 
-- **Inspired by:** Maracuja (passion fruit), but the fruit is ~2× bigger.
+- **Inspired by:** Maracuja (passion fruit), but the fruit is ~2× bigger (about 15 cm, 150 g).
 - **Habitat:** ~2–4 km above sea level. Found naturally at the base of Fuhrair, Old Fuhrair and Gandew; sometimes in Tolerideme as well, though it rarely takes.
 - **Tastes like:** Tart, as if a banana were crossbred with a lime and an orange. The seeds inside don’t add much flavor, but their crunch adds to the experience and mellows the tartness a bit.
 - **Growth:** Produces Rakuja constantly, but each vine takes ~3 months to yield ~400 fruits. The vines need a lot of fertilizer, especially fish meal.
@@ -181,8 +181,8 @@ A wild tree whose fruit, if opened carefully, has a great inside.
 
 - **Inspired by:** Mangosteen.
 - **Habitat:** ~0–1 km above sea level. Wild ones grow in the deeper forests and in people’s backyards.
-- **Tastes like:** The shell is bitter; the fruit inside is milky caramel with earthy tones.
-- **Growth:** Fruits in the summer.
+- **Tastes like:** The shell is bitter; the fruit inside is mangosteen-like: vanilla and milky caramel, with earthy tones.
+- **Growth:** Small batches all year, heaviest in summer.
 - **Interface:** Tree.
 - **Skills:** Drop Fruit.
 
@@ -205,11 +205,11 @@ A wild tree whose fruit, if opened carefully, has a great inside.
 
 # Yabuca
 
-A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is still the most popular and the hardiest; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas.
+A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas.
 
 - **Inspired by:** Cosmic apples (the main variety).
 - **Habitat:** ~0–1 km above sea level. Some variety grows everywhere, but the Yabuca people want (the Yabuca variety, also called the traditional variety) is only found in the south, where it is farmed intensively in the Freeish Kingdom.
-- **Tastes like:** Slightly sweet and fleshy, with carrot notes.
+- **Tastes like:** Sweet, appley, crisp (wild types vary, some with carrot notes).
 - **Growth:** Throughout the year.
 - **Skills:** Adrenaline Inducer.
 
@@ -396,6 +396,8 @@ Brought over by the Buhraies while working on summoning, after Yabucas, but it d
 
 # Buzeta
 
+A mango-like fruit, about 9 cm and 150 g, 80% of it edible.
+
 - **Inspired by:** Mango Buceta.
 - **Tastes like:** Mango.
 - **Growth:** About 10 months to a harvest.
@@ -439,10 +441,10 @@ An incredibly thick, tall tree: 104 meters tall and about 45 meters across. Its 
 Deep green inside, with rather metallic, shiny bark. It's an example of flora that somehow escaped Vraki and ended up in our world: the Buhraies were messing around with sending things into the soul realm, and that's how this tree made its way here. Trunk People love this tree!
 
 - **Inspired by:** Eucalyptus deglupta.
-- **Habitat:** Around Blood City and Freeish, and hardly anywhere else in the kingdoms. They are lone trees that sprout from small, colorful seeds. Trunk People love to live on them.
-- **Tastes like:** Lettuce with black pepper, salt, garlic, onion and jalapeño.
-- **Growth:** Its leaves drop every fall, and the tree grows slightly each year.
-- **Skills:** Barrier Shield; Light Up; Absorb water.
+- **Habitat:** Wild mostly around Blood City and Freeish; nurseries across Freeish supply the rest of the kingdoms. They are lone trees that sprout from small, colorful seeds. Trunk People love to live on them.
+- **Tastes like:** Its seeds: bitter at first, then sweet, with nutmeg and vanilla.
+- **Growth:** A slow-growing lone tree that sprouts from small, colorful seeds.
+- **Skills:** Soul-leak prevention: its wood keeps Soul Energy from leaking.
 
 #### Economic value
 
@@ -520,7 +522,7 @@ A bushy plant that grows in the wild.
 
 #### Economic value
 
-- **Siguash Berries**: Each bush has less fruit than a Gyut bush, so harvesting 1 kg of berries takes ~60 minutes. A staple good, used to set the value of the Balls currency. Each berry is about the size of a fingertip.
+- **Siguash Berries**: Each bush has less fruit than a Gyut bush, so harvesting 1 kg of berries takes ~60 minutes. A staple good (Gyut is the one that sets the value of the Pearl). Each berry is about the size of a fingertip.
 - **Dried Siguash**: Made for food stocks, to sell to other kingdoms, for baking, or as an on-the-road snack. (Visual reference: like cherry tomatoes, but yellowish.)
 
   ![][image64]

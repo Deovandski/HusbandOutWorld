@@ -190,7 +190,7 @@
 
 * ## **Economic Value**
 
-  * ### **Magina Flowers**
+  * ### **Nica Seeds** (See World Lore Q&A › Lore Consistency, #273.)
 
     * **Isekai History**  
       * See above  
@@ -215,7 +215,7 @@
 * **Website Description**  
   * **Emerenthy** or methyl for some, is a common plant in the forests of Freeish. Mostly known for offering a bit of light at night for people and animals in the forest. Some say that if Trunk people like you, they will get the methyl to guide you. Others think it's egua shit and that they only exist to attract insects to feed on their sweet nectar. You can also rip them off the ground and shake them as an emergency torch, but they don’t last that long. But if you collect enough of them, you can use them as a fibrous addition to any meal, like celery.  
 * **Isekai History**  
-  * A common plant that is commonly used for cooking.  
+  * A common forest plant that gives off a bit of light at night, for people and animals in the forests of Freeish. Trunk people are said to use it to guide those they like. (See World Lore Q&A › Lore Consistency, #273.)  
 * **Scientific History**  
   * Phalaenopsis orchid  
 * **Habitat**  
@@ -301,7 +301,7 @@
   * Vine that grows only at higher altitudes due to slightly colder climates.  
 * **Scientific History**  
   * Maracuja  
-  * Fruit is \~2x bigger  
+  * Fruit is \~2x bigger (about 15 cm, 150 g) (See World Lore Q&A › Lore Consistency, #273.)  
 * **Habitat**  
   * \~2km \- \~4km  
   * Found naturally on the base of Fuhrair, Old Fuhrair, & Gandew. Sometimes Tolerideme as well, but it rarely works.
@@ -391,9 +391,9 @@
       * ![][image18]  
 * **Tastes Like**  
   * Shell is bitter  
-  * Inner fruit is milky caramel with earthy tones.  
+  * Mangosteen-like: vanilla and milky caramel, with earthy tones. (See World Lore Q&A › Lore Consistency, #273.)  
 * **Growth**  
-  * It is produced during the Summer.  
+  * Small batches all year, heaviest in summer. (See World Lore Q&A › Lore Consistency, #273.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Tree  
@@ -411,7 +411,7 @@
   * The highly coveted variety Jonabuca is farmed intensively in the Freeish kingdom for its consistently sweet, appley flavor and crispy texture. Some of the other types are still considered tasty, with some people swearing they are better than Jonabuca\! These different variants often have multiple tastes or textures, are inconsistent in their yields, or look or are straight-up unappetizing—with a notorious Yabuca tree being the perfect example after it sprouted by an outhouse and began producing Yabucas that literally tasted like shit. Regardless, anyone with extra balls in their pocket will fork over to get the coveted variety rather than sink their teeth into it. It's just like the ad plastered over the fruit shop that says, "If it ain't Jonabuca, then it ain't Yabuca\!"  
 * **Isekai History**  
   * A wild fruit popular among adventurers, known for its tendency to mutate in the wild and create some variants. Its flavor is unlike anything else in this world, almost as if it didn’t belong there.  
-  * Buhraies brought it to life using genetic engineering. The main variety they brought remains the most popular and most resistant. The second is Wood Yabuca. Many species exist in the wild, but some fear it will eventually reduce the fruit variety to only Yabucas.  
+  * Buhraies brought it to life using genetic engineering. The main variety they brought is the ancestor of Jonabuca, the modern graft that is now the most popular. (See World Lore Q&A › Lore Consistency, #273.) The second is Wood Yabuca. Many species exist in the wild, but some fear it will eventually reduce the fruit variety to only Yabucas.  
 * **Scientific History**  
   * Cosmic apples (the main variety)  
 * **Habitat**  
@@ -449,7 +449,7 @@
     * **Visual Reference**  
     * ![][image22]  
 * **Tastes Like**  
-  * Slightly sweet, fleshy, with carrot notes.  
+  * Sweet, appley, crisp (wild types vary, some with carrot notes). (See World Lore Q&A › Lore Consistency, #273.)  
 * **Growth**  
   * Throughout the year.  
 * **Soul Energy Capabilities**  
@@ -807,7 +807,7 @@
 * **Website Description**  
   * ?  
 * **Isekai History**  
-  * ?  
+  * A mango-like fruit, about 9 cm and 150 g, 80% of it edible. (See World Lore Q&A › Lore Consistency, #273.)  
 * **Scientific History**  
   * Mango Buceta  
 * **Habitat**  
@@ -916,7 +916,7 @@
 * **Scientific History**  
   * Eucalyptus deglupta  
 * **Habitat**  
-  * Found around Blood City and Freeish. Not really found elsewhere in the kingdoms. They are lone trees that sprout up from small colorful seeds. Tunk people love to live on them. 
+  * Wild mostly around Blood City and Freeish; nurseries across Freeish supply the rest of the kingdoms. (See World Lore Q&A › Lore Consistency, #273.) They are lone trees that sprout up from small colorful seeds. Tunk people love to live on them. 
 
 * ## **Economic Value**
 
@@ -943,16 +943,14 @@
       * **Visual Reference**  
       * **![][image52]**  
 * **Tastes Like**  
-  * Lettuce with black pepper, salt, garlic, onion & jalapeno  
+  * Its seeds: bitter at first, then sweet, with nutmeg and vanilla. (See World Lore Q&A › Lore Consistency, #273.)  
 * **Growth**  
-  * Leaves fall every Fall. Tree grows slightly as well.  
+  * A slow-growing lone tree that sprouts from small, colorful seeds. (See World Lore Q&A › Lore Consistency, #273.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * None  
   * **Skills**  
-    * Barrier Shield  
-    * Light Up  
-    * Absorb water  
+    * Soul-leak prevention: its wood keeps Soul Energy from leaking. (See World Lore Q&A › Lore Consistency, #273.)  
 * **Visual Reference**  
   * ![][image54]
 
@@ -1075,7 +1073,7 @@
 
     * **Isekai History**  
       * It takes \~60 minutes to harvest 1 kg of berries, giving each bush less fruit than Gyut.   
-      * It is a staple good, and is used to determine the value of Ball currency.  
+      * It is a staple good (Gyut is the one that sets the value of the Pearl). (See World Lore Q&A › Lore Consistency, #273.)  
       * Each berry is about the size of a fingertip.  
     * **Visual Reference**  
       * See Item Visual Reference
@@ -1162,7 +1160,7 @@
 # **Carbey**
 
 * **Website Description**  
-  * **Carbey** was annoying grass everyone hated it, at least until they discovered how tasty it is to mix it with water and yeast and then shove it in a wood stove. Farmed intensively in Freeish, like most other things, but some holdouts in Tolerideme insist their Carbey yields taste far better, specifically when used for spirits, despite it being much harder to cultivate over there. Carbey is another staple food Forway uses to establish the base value of a single pearl ball.  
+  * **Carbey** was annoying grass everyone hated it, at least until they discovered how tasty it is to mix it with water and yeast and then shove it in a wood stove. Farmed intensively in Freeish, like most other things, but some holdouts in Tolerideme insist their Carbey yields taste far better, specifically when used for spirits, despite it being much harder to cultivate over there. Carbey is another staple food (Gyut is the one that sets the value of the Pearl). (See World Lore Q&A › Lore Consistency, #273.)  
 * **Isekai History**  
   * Used to make beer, bread, and everything in between.  
 * **Scientific History**  
@@ -1381,7 +1379,7 @@
 # **Lakata**
 
 * **Website Description**  
-  * **Lakata** tastes like roasted grapes, but don't let that pleasant taste fool you\! It is good at slowing the sympathetic nervous system, and if you're not careful, your heart will stop. Many adventurers and gatherers alike spent endless hours searching for them around rotting trees as they are considered the bread and butter of many nari gels.  
+  * **Lakata** tastes like roasted grapes, but don't let that pleasant taste fool you\! It is good at overdriving the parasympathetic nervous system, and if you're not careful, your heart will stop. Many adventurers and gatherers alike spent endless hours searching for them around rotting trees as they are considered the bread and butter of many nari gels.  
 * **Isekai History**  
   * A fungus is often used for slowing down the heartbeat. Found in rotting trees  
 * **Scientific History**  
