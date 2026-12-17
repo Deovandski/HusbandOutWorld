@@ -16,7 +16,7 @@ Nari bombs by tier:
 
 # Signal/Smoke Bombs
 
-Adventurers use smoke bombs to signal each other. A bomb is set off alongside a Mist Create spell and fired upward, or dropped in water: water is the catalyst that starts the smoke. Forway Law made the colors official, and misusing them is punished:
+Adventurers use smoke bombs to signal each other. A bomb is set off alongside a Mist Create spell and fired upward, or dropped in water: water is the catalyst that starts the smoke. Infusing soul energy acts similar to water, setting a bomb off too. Forway Law made the colors official, and misusing them is punished:
 
 | Color | Meaning |
 |---|---|

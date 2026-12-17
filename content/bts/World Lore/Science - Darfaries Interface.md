@@ -18,7 +18,7 @@ A sigil ring brings forth a spell: its logograms make soul energy mutate and do 
 - Each ring has one spell carved into it, such as Body Restore or Shock Create.
 - The best-known spells (healing, reviving, elemental and more) can be bought at any Soul Energy shop.
 - Blank sigil rings are forbidden, to prevent accidents. Only courtroom scientists and Aquamarine or Sapphire adventurers may use them, to experiment with new spells.
-- Nari sticks (nari stones chained together) fuel the spell. A single-use nari stick is spent in one cast, and they aren't cheap.
+- Nari sticks (nari stones chained together) fuel the spell. Each stone in a stick is spent once; a cast can drain part of a stick or several sticks, and whatever stones are left stay usable. They aren't cheap.
 
 #### Interface shells
 

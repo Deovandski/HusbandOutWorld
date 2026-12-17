@@ -388,7 +388,7 @@ With no predators, this worm grew large and specialized in burrowing and eating 
 
   ![][image3]
 
-- **Nari Worm Chitin**: Chitin from when Nari Worms shed their skin. When heated, it smells slightly oily, with a mildewy, earthy finish, like a distant cousin of cockroaches.
+- **Nari Worm Chitin**: Chitin from when Nari Worms shed their skin: the same shed shell nari stones are made from. When heated, it smells slightly oily, with a mildewy, earthy finish, like a distant cousin of cockroaches.
 
   ![][image16]
 
@@ -396,7 +396,7 @@ With no predators, this worm grew large and specialized in burrowing and eating 
 
   ![][image17]
 
-- **Nari Stones**: See Nari Caverns. Some species don’t have enough Soul Energy in their bodies for higher-tier spells, so they cast with the energy stored in Nari stones. Forway considers the stone of the utmost importance to the balance of life, and waives its transport costs, since adventurers take on the responsibility of moving such important goods. To make one, the Nari Worm shell is ground and heated into small stones that recombine into a crystalline, diamond-like shape, which is set into Soul Wood and polished to a point for easier stacking. Nari stones can be chained together to speed up casting and to store more. Once used, the blue hue fades and the stone turns diamond-like. Some people toss the spent stones on the ground as waste, but most sell them in bulk, to be melted into a glass that feels somewhat plasticky and is less translucent.
+- **Nari Stones**: See Nari Caverns. Some species don’t have enough Soul Energy in their bodies for higher-tier spells, so they cast with the energy stored in Nari stones. Forway considers the stone of the utmost importance to the balance of life, and subsidises its transport, since adventurers take on the responsibility of moving such important goods; it still ships as a Tier II good. To make one, the Nari Worm shell is ground and heated into small stones that recombine into a crystalline, diamond-like shape, which is set into Soul Wood and polished to a point for easier stacking. Nari stones can be chained together to speed up casting and to store more. Once used, the blue hue fades and the stone turns diamond-like. Some people toss the spent stones on the ground as waste, but most sell them in bulk, to be melted into a glass that feels somewhat plasticky and is less translucent.
 
   ![][image18]
 

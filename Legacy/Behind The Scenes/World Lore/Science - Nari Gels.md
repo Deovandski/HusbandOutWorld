@@ -255,7 +255,7 @@ Everyone buys these gels, with adventurers usually buying more than commoners. A
   * **Gills develop on the back near the lungs, that is, if the Nari gel is of good quality.**  
   * **Tier I (Cosmetic): Malformed gills on a person. Unable to properly breathe air or water. Unable to eat properly either.**  
   * **Tier II (Localized): Better water breathing. Unable to eat. Skin might become slightly scaly. Must swim to breath. Unable to breath air**  
-  * **Tier III (Regional): Perfect water breathing. Scaly skin as a side effect. Can stay still and waterbreath. Unable to breathe air. The person has to keep swimming to breathe.**  
+  * **Tier III (Regional): Perfect water breathing. Scaly skin as a side effect. Cannot stay still: has to keep swimming to breathe (shark-like). Unable to breathe air.** (See World Lore Q&A › Lore Consistency, #283.)  
   * **Tier IV (Whole Body): A person can breathe while standing still in water. Can breathe in less oxygenated water.**  
 * **Cost**  
   * **35\~105 Pearls for \~200g**
