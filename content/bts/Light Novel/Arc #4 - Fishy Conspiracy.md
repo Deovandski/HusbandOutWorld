@@ -198,7 +198,7 @@ She'll appear more, to instigate Eori and Eiri onto a "good" path… (still open
 - Harry eats a nari gel to improve his eyes. It hurts. Magi keeps to herself.
 - As the bloodied couple walks, people give them strange looks, mostly wondering what they did to end up like that. Rumors in the background: "Hey! That's a uniform from The Wood People Picker!" "That's one of the servers!" Harry tries to cover the restaurant's logo with his hand, but the uniform gives him away easily.
 - Magi, frustrated: "Okay, I'm sorry. I didn't want to shoot you, but you left me no choice when you took off running. I was within my rights, you know?" Harry remembers seeing her earlier that day. "So you were following me too?" "Yeah, but you're not Harry."
-- Harry looks back down the road he's walked so many times carrying wares for the restaurant. *Who the fuck am I, then? I clearly stole the name Desmond from that Wozen bandit girl. I clearly remember waking up in Sanbi, and everything in between—except nothing from after I ate the Bagarisa nari gel until I woke up in Rebula—if I'm not Harry, then who am I?*
+- Harry looks back down the road he's walked so many times carrying wares for the restaurant. *Who the fuck am I, then? Desmond was my old name, from before Sanbi; that Wozen bandit girl's Desmond only jogged it. I clearly remember waking up in Sanbi, and everything in between—except nothing from after I ate the Bagarisa nari gel until I woke up in Rebula—if I'm not Harry, then who am I?*
 - Meanwhile, Magi glances at Harry, lost in thought. He was afraid of Eori. *Nari Refresher barely changed his appearance, and he clearly fled from Eori. There's clearly something going on here.* She touches the pocket where the badge is hidden. *What if this badge is fake?* She pictures being hanged for saying that out loud.
 - They turn the corner to the restaurant. Magi takes out the key and hands it to Harry, looking away. "I did my part." Harry sees the bloodied Magi turn to leave with a sad expression. "Hey, pink adventurer, don't you want to come in and wash your clothes? You did heal me, right?" Magi, slightly blushing, points to the holes in her uniform. "I can't, or I'll wear them out even more." Harry, seeing her cute face: "I can make you supper too." Magi's stomach growls. She has no choice but to accept.
 
@@ -220,8 +220,8 @@ She'll appear more, to instigate Eori and Eiri onto a "good" path… (still open
 
 #### Magi, tired, returns the badge to the clerk
 
-- {WIP-embassyClerk}, the sweet old clerk from that morning: "You look terrible, honey." "I just want to return this badge, and deposit these Pearls into the guild." Magi shows her own badge next. "Blue-Flower-Red-Bone? Oh! What a delight! How's your father? He was quite the gentleman, even back when he was an Amethyst, like you."
-- Magi tries to hold back her emotions, but sadness peeks through. "You know him?" "But of course, my dear. I was at the Blood branch of the Embassy for twenty-some years before I was promoted to manage this branch. Say, it's been a while since I heard about him. Did he retire?" "He—he disappeared."
+- {WIP-embassyClerk}, the sweet old clerk from that morning: "You look terrible, honey." "I just want to return this badge, and deposit these Pearls into the guild." Magi shows her own badge next. "Blue-Flower-Red-Bone? Oh! What a delight! How's your father? He was quite the gentleman, even back when he was a Pearl, like you."
+- Magi tries to hold back her emotions, but sadness peeks through. "You know him?" "But of course, my dear. I was at the Blood branch of the Embassy for twenty-some years before I was promoted to manage this branch. I heard about the Hifuna mission, I'm so sorry." "He—he disappeared." She refuses to accept the official death.
 - The sweet old clerk, now voiding the contract: "That's terrible. I hope he's proud of you, fighting to become a Sapphire adventurer too. Sign here." Magi signs. "Anything else, Adventurer Magi?" Magi looks at her, reminded of her late grandma on her father's side, who was just as sweet. "Do you have any easy-money quests?" The clerk offers some, and Magi accepts a few more boring ones.
 
 #### Magi gets ready to sleep somewhere, close to midnight
@@ -238,6 +238,8 @@ She'll appear more, to instigate Eori and Eiri onto a "good" path… (still open
 - Magi doesn't respond; she seems dissatisfied too, and starts to think it over. Did she just stumble into a conspiracy? What should she do? Could it be the same one that made her father disappear? Hanako: "Fine! We'll find him on our own!"
 
 # Book 14 - Nari Gel Bait › Prologue
+
+Some time has passed since Book 13. The Harry nari gels on sale in this book come from Eori's old research recipes (her journals from Vol 3), which is why they show his old, fat face; Neferteri's order in Book 15 scales them up with fresh blood.
 
 #### Eori has an altercation with Morika, who has basically put her under house arrest
 
@@ -373,7 +375,7 @@ She'll appear more, to instigate Eori and Eiri onto a "good" path… (still open
 
 #### Morika, in full armor, and Neferteri come to see Harry
 
-- [Neferteri](/lore/characters/#neferteri-sanbi-royal) has Morika use Harry's blood to make nari gel of his face and spread it to the four corners of the world. "That way, Eori will realize we have Harry, and she'll come back to me."
+- [Neferteri](/lore/characters/#neferteri-sanbi-royal) has Morika use Harry's blood to make nari gel of his face and spread it to the four corners of the world. "That way, Eori will realize we have Harry, and she'll come back to me." This scales up, with fresh blood, the gels already on sale from Eori's old recipes (Book 14).
 - Harry tries to talk. Neferteri: "Please shut this monster up!" She leaves. Morika grabs a weapon, slashes Harry near his groin, and starts collecting his blood. Harry, furious, tries to break free and use the fire, but nothing comes out. He passes out.
 
 #### Harry wakes up again, alone

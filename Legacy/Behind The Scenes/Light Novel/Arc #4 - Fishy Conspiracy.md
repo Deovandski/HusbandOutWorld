@@ -317,7 +317,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * Magi sounds frustrated. “Okay, I’m sorry. I didn’t want to shoot you, but you left me no choice when you took off running. I was within my rights, you know?”  
   * Harry looks at Magi as he now remembers seeing her earlier that day. “So you were following me too?”  
   * Magi “Yeah, but you’re not Harry.”  
-  * Harry looks back the road he walked plenty of times carrying wares for the restaurant. *Who the fuck I am, then? I clearly stole the name Desmond from that Wozen bandit girl. I clearly remember waking up at Sanbi, and everything in-between—except I have nothing from what happened after I ate the Bagarisa Nari Gel and waking up in Rebula—if I am not Harry, then who am I?*  
+  * Harry looks back the road he walked plenty of times carrying wares for the restaurant. *Who the fuck I am, then? Desmond was my old name, from before Sanbi; that Wozen bandit girl’s Desmond only jogged it. (See World Lore Q&A › Lore Consistency, #279.) I clearly remember waking up at Sanbi, and everything in-between—except I have nothing from what happened after I ate the Bagarisa Nari Gel and waking up in Rebula—if I am not Harry, then who am I?*  
   * Meanwhile, Magi glanced at Harry, lost in thought. He was afraid of Eori, *Nari Refresher didn’t alter his appearance by much, and he clearly fled from Eori. There’s clearly something going on here.* Magi touches the pocket where the badge is hidden away. *What if this badge is fake?* She pictures being hanged down for saying that out loud.  
   * They turn a corner, approaching the restaurant. Magi pulls out a key, and hands it to Harry as she looks away. “I did my part.”  
   * Harry sees a bloodied Magi turned around to leave with a saddened expression. “Hey pink adventurer, don’t you want to come inside, and wash your clothes? You did heal me, right?”  
@@ -365,10 +365,10 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * Sweet old Clerk “You look terrible, honey”  
   * Magi. “I just want to deliver back this badge, and deposit these pearls on the guild”  
   * Magi shows her badge next.  
-  * Sweet old clerk “Blue-Flower-Red-Bone? Oh\! What a delight\! How’s your father? He was quite the gentleman, even when he was an Amethyst like yourself..”  
+  * Sweet old clerk “Blue-Flower-Red-Bone? Oh\! What a delight\! How’s your father? He was quite the gentleman, even when he was a Pearl like yourself..” (See World Lore Q&A › Lore Consistency, #279.)  
   * Magi tries to hold back her emotions, but saddened peeks through. “You know him?”  
-  * Sweet old clerk “But of course, my dear. I was at the Blood branch of the embassy for 20 and some years before I got promoted to manage this branch instead. Say, it has been a while since I heard about him. Did he retire?”  
-  * Magi. “He—he disappeared.”  
+  * Sweet old clerk “But of course, my dear. I was at the Blood branch of the embassy for 20 and some years before I got promoted to manage this branch instead. I heard about the Hifuna mission, I’m so sorry.” (See World Lore Q&A › Lore Consistency, #279.)  
+  * Magi. “He—he disappeared.” She refuses to accept the official death. (See World Lore Q&A › Lore Consistency, #279.)  
   * Sweet old clerk, now voiding the contract. “That’s terrible. I hope he is proud of you fighting to be a sapphire adventurer as well. Sign here.”  
   * Magi signs the paper.  
   * Sweet old clerk “Anything else, Adventurer Magi?”  
@@ -397,6 +397,8 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * Hanako: Fine\! We will find him on our own\!
 
 # **\--Book 14 \- Nari Gel Bait--**
+
+* Some time has passed since Book 13. The Harry nari gels on sale in this book come from Eori's old research recipes (her journals from Vol 3), which is why they show his old, fat face; Neferteri's order in Book 15 scales them up with fresh blood. (See World Lore Q&A › Lore Consistency, #279.)  
 
 # **Prologue**
 
@@ -632,6 +634,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
 * ## Harry notices Morika in full armor, and Neferteri coming to see him.
 
   * Neferteri asks Morika to use Harry's blood, and make Nari gel off his face and spread to the four corners of the world. That way Eori will realize we have Harry, and she will come back to me.  
+    * This scales up, with fresh blood, the gels already on sale from Eori's old recipes (Book 14). (See World Lore Q&A › Lore Consistency, #279.)  
   * Harry tries to talk.  
   * Neferteri. “Please shut up this monster\!”  
   * Neferteri leaves, Morika grabs a weapon, slashes Harry near his groin, and starts collecting his blood.  

@@ -166,3 +166,11 @@ Applied: Book 16, Chapter 2's scene heading is now "Neferteri, Morika, Arukia, a
 
 
 Made official (2026-11-23, "Make it official on the two rulings"): A4-6's 3 Sapphires now shows in the raw display too ("how much 3 Sapphires would screw her over", `content/fixes.json`).
+
+## Lore Consistency #279 (2026-12-17)
+
+Deovandski's rulings on GitHub issue #279, recorded in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/279 - Arcs 4 and 5.md`. Applied to the Arc 4 draft and this abridged copy:
+- Book 14 opens with a time note: its Harry gels come from Eori's old research recipes (her Vol 3 journals), which is why they show his old, fat face; Neferteri's Book 15 order scales them up with fresh blood.
+- Magi is a Pearl: the clerk says "a Pearl like yourself" and "I heard about the Hifuna mission, I'm so sorry"; Magi's "He disappeared" is her refusing to accept the official death.
+- Desmond is Harry's Earth name: his Book 13 thought now remembers it, and the Wozen lady's line only jogged it (B7-2 kept).
+- Neferteri's warrior line (Book 16) stands: it is her hidden motive, added to Characters › Neferteri.

@@ -74,3 +74,10 @@ See A5-1 and A5-2.
 
 - "# **Prologue** › ?" under "Book ? - Pearl Adventurer": shown as "Not written yet."
 - Typos read as meant: "Huneu" as Huneo; "weird partner of behavior" as odd behavior; "Prince #2" as the second princess (the rest of the note says Princess #2).
+
+## Lore Consistency #279 (2026-12-17)
+
+Deovandski's rulings on GitHub issue #279, recorded in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/279 - Arcs 4 and 5.md`. Applied to the Arc 5 draft and this abridged copy:
+- "Sora finds Arukia on Endlessfog", in his approved wording: "After the rescue, Arukia flees back to Endlessfog. Sora, still caring for her baby Bruntos, finds her there and brings him back. Arukia decides to take vengeance on Red Winga."
+- The sisters: "Harry will find the sisters in post. Not actual sisters, but Katsuki and Katsumi. That's how Harry finds them". Katsuki is the pregnant one (Ryo's, A4-13), apologizing for Katsumi's actions.
+- The Tolerideme royal family's visit (Arc 3) sets up Nina's trip to Tolerideme.

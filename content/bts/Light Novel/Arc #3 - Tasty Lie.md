@@ -206,7 +206,7 @@ Author's to-do, dropped: Harry was going to lose the Vraki language after his so
 #### Sora talks with the other maids in the kitchen
 
 - [Aurora](/lore/characters/#aurora-tolerideme): "Why is Eiri so down lately?" [Sora](/lore/characters/#sora-sanbi-blue-glass) explains that Huneo won't fund Harry's search quest. [Itanema](/lore/characters/#itanema-sanbi-east): "Why don't we hold a burial for Harry and put an end to it?" Sora: "I'm not telling her that!"
-- They bicker until [Eiri](/lore/characters/#eiri-sanbi-royal) walks in. After a tangent, Eiri tells them the Tolerideme family is coming to visit, and that Eori is leaving for Forway, so they need to wash all her clothes and have everything ready for when she arrives. The maids ask why. Eiri: "Neferteri decided it was best for her."
+- They bicker until [Eiri](/lore/characters/#eiri-sanbi-royal) walks in. After a tangent, Eiri tells them the Tolerideme family is coming to visit, and that Eori is leaving for Forway, so they need to wash all her clothes and have everything ready for when she arrives. The maids ask why. Eiri: "Neferteri decided it was best for her." (The visit sets up Arc 5's beat where Nina is taken to Tolerideme.)
 
 # Book 10 - Peonage › Chapter 1 - The Wood People Picker
 

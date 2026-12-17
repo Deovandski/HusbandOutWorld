@@ -75,6 +75,7 @@ Ideas for the arc, not yet in order.
 
 #### Nina brings a request from Neferteri to take her to Tolerideme
 
+- The Tolerideme royal family's visit to Sanbi, announced in Arc 3, sets this up.
 - [Nina](/lore/characters/#nina-sanbi-royal) acts up like the princesses before her, but her "wildness" is just wanting to walk around town without Neferteri breathing down her neck: running around like a child, eating and drinking whatever she wants. So she fakes Neferteri's stamp to make Harry do her bidding, as if Neferteri had approved it.
 - Guards hunt Harry down, until Neferteri shows up to sort it out.
 - Harry ends the ordeal by spanking Nina in front of everyone.
@@ -86,13 +87,14 @@ Ideas for the arc, not yet in order.
 
 #### Harry finds the sisters through a poster of Katsumi in Forway
 
+- Not actual sisters of his, but [Katsuki](/lore/characters/#katsuki-flatland-long-blue) and Katsumi: they went their own way after the Book 16 rescue, and Katsumi's poster is how Harry finds them.
 - He'll meet them in Flatland, and help take down the [Red Winga](/lore/factions/#red-winga).
-- [Katsumi](/lore/characters/#katsumi-flatland-long-blue) is pregnant and wants a peaceful life. She apologizes to Harry for her sister's actions, and Harry is just glad they found a new life.
+- Katsuki is pregnant (Ryo's) and wants a peaceful life. She apologizes to Harry for her sister [Katsumi](/lore/characters/#katsumi-flatland-long-blue)'s actions, and Harry is just glad they found a new life.
 - Harry meets [Ryo](/lore/characters/#ryo-flatland-long-blue), who connects the dots: "So you were the flame that made Eori pump out nari gel like crazy! Are you going back to her? If you do, I want to make a deal right now. Her nari gel was awesome!"
 
-#### Harry finds Arukia on Endlessfog
+#### Sora finds Arukia on Endlessfog
 
-- [Arukia](/lore/characters/#arukia-long-bridge) is hiding out with her Bruntos. She decides to take revenge on the Red Winga.
+- After the rescue, [Arukia](/lore/characters/#arukia-long-bridge) flees back to Endlessfog. [Sora](/lore/characters/#sora-sanbi-blue-glass), still caring for her baby Bruntos, finds her there and brings him back. Arukia decides to take revenge on the Red Winga.
 
 #### The Blue Wozens attack Harry
 
