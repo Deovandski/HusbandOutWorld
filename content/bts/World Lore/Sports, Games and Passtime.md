@@ -33,7 +33,7 @@ Held in a few places, but usually in Sanbi.
 
 Duels are common between Gandew residents, since that's how they resolve their disputes.
 
-**Rules:** see the Gandew Common Duel Rights & Law on [Laws & Treaties](/lore/laws-and-treaties/). No Soul Energy tampering allowed.
+**Rules:** see the Gandew Common Duel Rights & Duties on [Laws & Treaties](/lore/laws-and-treaties/). No hidden Soul Energy tampering: anything in effect must be revealed and agreed.
 
 # Territory Snipping
 

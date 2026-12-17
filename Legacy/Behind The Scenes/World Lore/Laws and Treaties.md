@@ -82,7 +82,7 @@ The core law governing how guards and leaders within all Forway territories must
 * For the gravest crimes, a criminal can be exiled to Hifuna if approved by at least four authorities.  
 * If consent is not reached in local courts, Forway leaders will decide the outcome of a given punishment at the next Prosperity Treaty Section \#7 meetings.
 
-# **Gandew Common Duel Rights & Law**
+# **Gandew Common Duel Rights & Duties**
 
 Created and iterated upon by the vanguard Gandew Kings to formalize trial by combat due to constant spats between two parties evolving into public brawls. Historians believe the first iterations of this law were created as far back as 375 A.G.
 
@@ -93,7 +93,7 @@ Created and iterated upon by the vanguard Gandew Kings to formalize trial by com
 **Pre-Duel**
 
 * The two participating duelers must state the reason for their duel and what they will lose or win.  
-* For marriage duels, a “win” is establishing a lifelong bond, and a “loss” is determining they aren’t meant for each other.  
+* For marriage duels, a “win” is establishing a lifelong bond, and a “loss” is determining they aren’t meant for each other: if both are still standing after the agreed rounds, it is a draw, and a draw is a lifelong bond. (See World Lore Q&A › Lore Consistency, #295.)  
 * The witnesses decide who will be the attacker and the defender for the first turn.  
   * Suppose one of the duelers intends to defend his honor, wife, etc. Then he shall have priority in starting the first turn in the defensive.  
 * For marriage duels, the female partner must be the initial attacker.  
@@ -104,7 +104,8 @@ Created and iterated upon by the vanguard Gandew Kings to formalize trial by com
 
 * A chosen witness will check both the attacker and the defender. They must smell the entire body and taste the junction of the Darfaries' veins located at the base between the middle and ring fingers.  
 * The standard practice is to stand with your feet apart and your arms at your sides while the witness conducts the check. The duelers cannot interfere with the check, or it will result in an immediate loss.  
-* If any mind or body altering is in effect, they must be revealed, and both the duelers and the witnesses must agree to continue with the duel.  
+* If any mind or body altering is in effect, they must be revealed, and both the duelers and the witnesses must agree to continue with the duel.
+  * Most formal duels, like Harry's duel contract, agree to none, so nari gels are forbidden there. (See World Lore Q&A › Lore Consistency, #295.)  
 * Fleeing or asking to postpone the duel is considered an automatic loss and punishable by death at the hands of the witnesses.
 
 **Duel**
@@ -118,6 +119,7 @@ Created and iterated upon by the vanguard Gandew Kings to formalize trial by com
 **Loser vs. Winner**
 
 * A ‘winner’ is decided by the last dueler alive and breathing. The winner must resuscitate the loser, while the loser must abide by the terms laid out in the Pre-duel.  
+* A winner who refuses to resuscitate the loser is executed by the witnesses. (See World Lore Q&A › Lore Consistency, #295.)
 * If the loser refuses to abide by this law, the witnesses must execute the loser and deliver the body to the winner to do with it as they please. This includes being able to purge the loser through the Goodbye Cliff.
 
 **King-Fest Addendum**

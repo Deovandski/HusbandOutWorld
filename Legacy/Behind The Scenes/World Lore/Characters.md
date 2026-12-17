@@ -269,7 +269,7 @@
   * After many adventures, he once got way too drunk at The Dead Wozen bar and decided to ask a man about his awesome voluptuous hair.  
     * 1038 A.G. Paulin 98th Sunnulow  
   * Upon reaching the male, he put his drunken hand on her shoulder and congratulated him while asking for more tips.  
-  * Yacamim was pissed beyond belief when he blurted it out he thought she was a man, and immediately tried to punch him. He ducked with his amazing reflex which led to a massive bar brawl. Hiromi won fair-and-square at the end. As he went to pick her up, they fell in love with each other’s awesomeness.  
+  * Yacamim was pissed beyond belief when he blurted it out he thought she was a man, and immediately tried to punch him. He ducked with his amazing reflex which led to a massive bar brawl. It ended in a draw, which under Gandew's duel law is a lifelong bond. (See World Lore Q&A › Lore Consistency, #295.) As he went to pick her up, they fell in love with each other’s awesomeness.  
   * Will become the next King of Sanbi since Yacamim will be the queen. However, neither of them has such desire.  
 * **Stats**  
   * **Book 2**  
@@ -2402,7 +2402,7 @@
   * First identical twin of Itagiba & Neferteri.  
   * She looks a lot like her father. A bit too literal though.  
   * She loves to go out exploring and fighting.  
-  * Currently engaged to Hiromi High-Gandew Tough-Hammer (See World Lore Q&A › Lore Consistency, #285.) after he was able to defeat her in a duel during a The Dead Wozen Tavern brawl between the two.  
+  * Currently engaged to Hiromi High-Gandew Tough-Hammer (See World Lore Q&A › Lore Consistency, #285.) after their duel during a The Dead Wozen Tavern brawl between the two ended in a draw. (See World Lore Q&A › Lore Consistency, #295.)  
     * 1038 A.G. Paulin 98th Sunnulow  
   * Will become the next Sanbi Queen, but it is currently known as the “Manly Princess”  
 * **Stats**  
