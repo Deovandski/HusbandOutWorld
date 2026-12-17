@@ -138,7 +138,7 @@ On the surface, like the other cities; on the down low, like the villages of the
 
 #### Society and culture
 
-Mostly humans, some Wozefaries and a few other species, with a significant number of richer, older humans. Like Freeish, no overarching religion, just a random mix from all the people. A melting pot like Forway City, but not as cold, since fewer people live there.
+Mostly humans, some Wozefaries and a few other species, with a significant number of richer, older humans. Like Freeish, no overarching customs, just random superstitions and traditions from all the people. A melting pot like Forway City, but not as cold, since fewer people live there.
 
 #### Food
 
@@ -559,7 +559,7 @@ The tree is massive, so at first everyone shared it. But as the city grew, so di
 
 #### Society and culture
 
-Mostly humans, plus a significant number of Wozefaries, from back when they were slaves. People worship the tree for its natural protection against the beasts. Similar to Sanbi, but warier of strangers; they constantly argue over the tree's grounds, but will act if anyone dares to harm it.
+Mostly humans, plus a significant number of Wozefaries, from back when they were slaves. People revere the tree, out of superstition, for its natural protection against the beasts. Similar to Sanbi, but warier of strangers; they constantly argue over the tree's grounds, but will act if anyone dares to harm it.
 
 #### Food
 
@@ -612,7 +612,7 @@ A triangle on the forehead marks the three royal guilds, which control everythin
 
 #### Society and culture
 
-Only humans may live in the city; any other species must wear a triangle amulet for the length of their stay. The triangle gave them new life, protecting them from the elements; it started with people, and has become something above and beyond people: a thing, a concept. Similar to Sanbi, but not as warm and friendly if you don't believe in the power of the triangle, and not exactly friendly to other species either; pets are frowned upon. They worship triangles, especially the original triangle, kept in the Triangle Cathedral. People come to touch it for good luck and health, and some come from elsewhere hoping it will fix problems caused by their DNA, since Soul Energy can't seem to.
+Only humans may live in the city; any other species must wear a triangle amulet for the length of their stay. The triangle gave them new life, protecting them from the elements; it started with people, and has become something above and beyond people: a thing, a concept. Similar to Sanbi, but not as warm and friendly if you don't believe in the power of the triangle, and not exactly friendly to other species either; pets are frowned upon. They hold triangles in superstitious reverence, especially the original triangle, kept in the Triangle Hall. People come to touch it for good luck and health, and some come from elsewhere hoping it will fix problems caused by their DNA, since Soul Energy can't seem to.
 
 #### Food
 
@@ -623,10 +623,10 @@ Only humans may live in the city; any other species must wear a triangle amulet 
 #### Daily life
 
 - **Clothing:** like the Sanbi Kingdom, but with triangle cuts in their shirts, and everything else revolving around the triangle craziness.
-- **Education:** based on Forway, but with an emphasis on Triangle teachings, to pull people into the cult from early on.
+- **Education:** based on Forway, but with an emphasis on Triangle teachings, to pull people into the tradition from early on.
 - **Crime and law:** like the Sanbi Kingdom.
 - **Economy:** Tenderthrough, and serving as the trade bridge between Freeish and Sanbi at the south end of the region.
-- **Marriage:** in the Triangle Cathedral, with both people's guilds present.
+- **Marriage:** in the Triangle Hall, with both people's guilds present.
 - **Names:** like the Sanbi Kingdom.
 
 #### Guilds
@@ -643,7 +643,7 @@ Only humans may live in the city; any other species must wear a triangle amulet 
 
 #### Festivals
 
-- **Triangle Fest:** every Moacir, a crowd plays the triangle to the same rhythm around the cathedral, hoping to boost the triangle's power to keep enemies at bay.
+- **Triangle Fest:** every Moacir, a crowd plays the triangle to the same rhythm around the Triangle Hall, hoping to boost the triangle's power to keep enemies at bay.
 - **White Roundies Arrival:** every winter the White Roundies arrive, and people elsewhere party with them, since they behave like dogs but are the size of a human, and try to trade them food for things they find in the deep sea: sometimes gold, sometimes a half-eaten fish. Triangle citizens tend to keep them at a distance.
 
 **Burial:** like Sanbi, but the stones here are triangle-shaped.
@@ -666,7 +666,7 @@ It began as a war measure: a Sanbi King built the city on the Waterfall, then a 
 
 #### Society and culture
 
-Mostly humans, with a decent number of fat people, since Tolerideme is nearby and fresh-baked bread is cheap. Darfaries are around too, also slightly overweight; not many Wozefaries or Sorefaries, because of the colder climate. Beliefs mix respect for the "Sea" god with reverence for the "Three Smart Ladies". They keep to themselves but aren't unwelcoming to strangers, except Tolerideme citizens, who get the "you wait in line longer" treatment. They're on the lazy side, with so much job stability; they shit on Tolerideme citizens, but apparently don't see their own laziness.
+Mostly humans, with a decent number of fat people, since Tolerideme is nearby and fresh-baked bread is cheap. Darfaries are around too, also slightly overweight; not many Wozefaries or Sorefaries, because of the colder climate. Beliefs mix respect for the Sea with reverence for the "Three Smart Ladies". They keep to themselves but aren't unwelcoming to strangers, except Tolerideme citizens, who get the "you wait in line longer" treatment. They're on the lazy side, with so much job stability; they shit on Tolerideme citizens, but apparently don't see their own laziness.
 
 #### Food
 

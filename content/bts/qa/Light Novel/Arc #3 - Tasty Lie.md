@@ -128,5 +128,6 @@ Author's answer:
 
 Applied (A3-20):
 - Official name: **Forway Palace**; nickname: the Black Tower; casual: the Forway castle (Vol 1 stays as published).
+- Also a nickname: **the Black Castle** (the public Forway page and the site's trivia), added 2026-12-17 by his ruling on Lore Consistency #291.
 - Book 11: "the Black Tower (Forway Palace, …)", linked to Cities › Forway › Points of interest.
 - Made official in World Lore › City: the abridged Forway Palace entry, and the raw display via `content/fixes.json` ("Also known as the Black Tower… People casually call it the Forway castle.").
