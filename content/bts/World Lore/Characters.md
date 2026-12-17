@@ -36,6 +36,8 @@ In Vol 1 he signs for a 500-sapphire debt. Eiri's "thirty-nine years" to pay it 
 | 1 | 20 (soul capacity: 1) | 177 cm | ~108 → ~85 kg over the book |
 | 2 | 20 (soul capacity: 1) | 177 cm | ~85 → ~60 kg over the book |
 
+Before Vol 2 opens, [Aurora](#aurora-tolerideme) had given him a dose of Nari Refresher to clear the poison, which also undid the Fake Eye (Eiri's "Aurora gave you Nari Refresher"). His weight loss wasn't a gel change, so it stayed.
+
 # Magi Blood Blue-Flower-Red-Bone
 
 Magi grew up with loving parents and would likely have become a historian, but the sudden disappearance of her father, [Fernan](#fernan-blood-blue-flower-red-bone), forced her to become an adventurer to pay off guild debts. She wants to find him, or at least his bow. She inherited her father's hunting talent, but she has narcolepsy and is rather distrustful of people. She always carries hunting gear in her bag, especially traps and camouflage for hiding.
@@ -1045,7 +1047,7 @@ Born to a simple family, she got to go to school because her father, [Sinoi](#si
 - **Speech:** direct; somewhat polite, but not the politest ("C'mon, I received an order to follow. You gotta dance to that as well."). A bit like [Kibe](#kibe-sanbi-royal), but less narcissistic and more goal-focused.
 - **Strengths:** outgoing; realistic and pragmatic; doesn't care about others, especially gossip and such; a strong, independent lady who doesn't take shit from anyone.
 - **Flaws:** uncaring; self-indulgent; narcissistic; charmless.
-- **Likes and dislikes:** likes silence. Loves Tolerideme cooking, and boiling-hot food, extremely hot or spicy: the pain of the burn excites her.
+- **Likes and dislikes:** likes silence. Loves Tolerideme cooking, and boiling-hot food, extremely hot or spicy: the pain of the burn excites her. She has built up a burn tolerance with Nari Refresher, so her burnt fingers heal at once (Vol 2).
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |

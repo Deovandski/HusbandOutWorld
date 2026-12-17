@@ -122,7 +122,7 @@ The mass affected follows the General Power Effects: 0.1 kg at Tier I, doubling 
 - **Repel/Attract:** the target repels or attracts other bodies. With no target, the soul flame simply evaporates.
 - **Restore:** soul energy uses the target's soul genetic information to find what's out of place in their body, and corrects it using stored energy to fuel the changes. More below.
 - **Disassemble:** tries to explode the body.
-- **Create:** tries to recreate the target's body, born where the spell was started. It must be fed Black Honey to grow the clone, and it stays lifeless unless the original is killed, since only one being can connect to a soul. Cloning yourself shortens your lifespan and raises your cancer risk, because the soul's link is forced to thin out, so it's heavily discouraged.
+- **Create:** originally, it tried to recreate the target's body, born where the spell was started. It must be fed Black Honey to grow the clone, and it stays lifeless unless the original is killed, since only one being can connect to a soul. Cloning yourself shortens your lifespan and raises your cancer risk, because the soul's link is forced to thin out, so it's heavily discouraged.
 - **Destroy:** tries to destroy the target's whole body. At low tiers it only causes internal or external bleeding; medium tiers can cause convulsions; high tiers cause an explosion.
 
 ![][image9]
@@ -134,7 +134,7 @@ The mass affected follows the General Power Effects: 0.1 kg at Tier I, doubling 
 - It only restores the base genetic information; it doesn't deal with whatever is causing the damage, such as worms.
 - If healing isn't happening, the target must be fed Black Honey or another energy-dense food. Five bottles of Black Honey are like eating tens of 2,000-calorie junk food meals. It's expensive, but there's plenty to go around.
 - Healing matches the flesh to how the soul looks, so old scars don't exist in Vraki unless someone is too poor for nari gels or the Darfaries Interface. Tattoos are removed as soon as Body Restore is used.
-- A piece of someone's flesh can be grown with Body Restore to see their real body (to identify a disguised intruder, for example).
+- A piece of someone's flesh can be grown with Body Restore to see their real body (to identify a disguised intruder, for example): Restore on existing flesh keeps other interfaces' changes, but flesh regrown from a scrap is built from the soul's genes, so it shows the real body.
 - Body parts for later use are kept in jars of a viscous red jelly: finely ground nari stone mixed with blood.
 
 **Revival, step by step** (as Morika does it in Vol 4):

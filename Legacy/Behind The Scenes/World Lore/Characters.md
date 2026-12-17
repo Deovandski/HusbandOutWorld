@@ -74,6 +74,7 @@
     * **Age**: 20\. \*In Soul Capacity: 1  
     * **Height**: 177 cm  
     * **Weight**: \~85 kg to \~60 kg over the course of the book.  
+    * Before Vol 2 opens, Aurora had given him a dose of Nari Refresher to clear the poison, which also undid the Fake Eye (Eiri's "Aurora gave you Nari Refresher"). His weight loss wasn't a gel change, so it stayed. (See World Lore Q&A › Lore Consistency, #287.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Bagarisa  
@@ -3399,6 +3400,7 @@
   * She likes silence.  
   * She loves Tolerideme cooking.  
   * She loves hot food, boiling. Like extreme hot or spicy. The pain of burning is akin is exciting to her  
+  * She has built up a burn tolerance with Nari Refresher, so her burnt fingers heal at once (Vol 2). (See World Lore Q&A › Lore Consistency, #287.)  
 * **Isekai History (Prior to Story)**  
   * Born to a simple family. Went to school due to Sinoi signing a contract with Neferteri in exchange to him becoming a close informant/contractor with sealed lips.  
   * Neferteri pushed Eiri towards Itanema, and she hired her.  
