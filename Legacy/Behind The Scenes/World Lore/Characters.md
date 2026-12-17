@@ -2325,6 +2325,7 @@
   * She doesn't like when something interferes with her plans. Especially if Itagiba gets too drunk in his speeches.  
   * Part of her hates the fishery smell all over Sanbi, but she learned to put up with it. Her perfume is popular in Sundeath. (See World Lore Q&A › Vol 4 Draft 2, Q21.)  
 * **Isekai History (Prior to Story)**  
+  * Her own reason for approving Gabiro's project differed from Itagiba's (a husband for Maiara, to her specifications): privately, she wanted a warrior to help Sanbi defend against Forway (Arc 4). (See World Lore Q&A › Lore Consistency, #279.)  
   * Grew up to become the next pharaoh until she met the love of her life.  
     * She disliked the idea because it would mean she could only marry one of her brothers, and she kinda disliked all of them to begin with.  
   * The more Gamal resisted her love, the more intense it grew until she fled to Sanbi with Itagiba. Soon after Itagiba was given the throne and her experience and education immensely helped him and Sanbi kingdom  

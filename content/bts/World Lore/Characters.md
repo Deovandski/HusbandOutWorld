@@ -711,7 +711,7 @@ She grew up to become the next Pharaoh, until she met the love of her life. She 
 
 As Queen of Sanbi, she gathered a group of loyal followers who do her bidding, mainly to keep her image, and her children's, in check, though she has mostly given up on [Yacamim](#yacamim-sanbi-royal) and [Maiara](#maiara-sanbi-royal). Her siblings, the twins [Anpu](#anpu-sundeath-pharaohs) and [Bata](#bata-sundeath-pharaohs) among them, still hold a grudge: one of her brothers recently died, not of old age, but because she didn't marry him, and he stayed stuck in limerence for decades. His name was Seti. She thinks little of [Harry](#harry-sanbi) as a person.
 
-She never meets her agents at the place her letter names: she catches them on the approach road. For the explosion, she blames Gandew as the single villain, out of her grievance against anyone outside her version of reality.
+Her own reason for approving Gabiro's project differed from [Itagiba](#itagiba-sanbi-royal)'s (a husband for [Maiara](#maiara-sanbi-royal), to her specifications): privately, she wanted a warrior to help Sanbi defend against Forway (Arc 4). She never meets her agents at the place her letter names: she catches them on the approach road. For the explosion, she blames Gandew as the single villain, out of her grievance against anyone outside her version of reality.
 
 - **Race:** human.
 - **Birthday:** 999 A.G. Moacir 42nd.

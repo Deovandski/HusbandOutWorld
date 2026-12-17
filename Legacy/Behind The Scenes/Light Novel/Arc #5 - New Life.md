@@ -72,6 +72,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
 
 * ## Nina presents a request from Neferteri to take Nina to Tolerideme.
 
+  * The Tolerideme royal family's visit to Sanbi, announced in Arc 3, sets this up. (See World Lore Q&A › Lore Consistency, #279.)  
   * The stamp was a fake. Harry is hunted down by guards, then Neferteri shows up to resolve the situation.  
   * Harry ends the ordeal by slapping her butt in front of everyone.
 
@@ -83,12 +84,13 @@ If one day enough people harasses Deo to finish the story, we will base of these
 * ## Harry finds his sisters by seeing a poster of Katsumi on Forway.
 
   * Will meet them at Flatland, and help take down Red Winga.  
-  * Katsumi is pregnant. She wants to have a peaceful life. Apologizes to Harry for her sister’s actions. Harry is just glad that they found a new life.  
+  * Not actual sisters of his, but Katsuki and Katsumi: they went their own way after the Book 16 rescue, and Katsumi's poster is how Harry finds them. (See World Lore Q&A › Lore Consistency, #279.)  
+  * Katsuki is pregnant (Ryo's). She wants to have a peaceful life. Apologizes to Harry for her sister Katsumi’s actions. Harry is just glad that they found a new life. (See World Lore Q&A › Lore Consistency, #279.)  
   * Meets Ryo. Ryo connects the dots. “So you were the flame that made Eori pump out Nari gel like crazy\! Are you coming back to her? I want to make a deal right now if you do as her Nari gel was awesome\!”
 
-* ## Harry finds Arukia on EndlessFog
+* ## Sora finds Arukia on Endlessfog
 
-  * Arukia is hidden away with her Bruntos. She decides to take vengeance on Red Winga.
+  * After the rescue, Arukia flees back to Endlessfog. Sora, still caring for her baby Bruntos, finds her there and brings him back. Arukia decides to take vengeance on Red Winga. (See World Lore Q&A › Lore Consistency, #279.)
 
 * ## Blue Wozens (Kozaku) attacks Harry.
 

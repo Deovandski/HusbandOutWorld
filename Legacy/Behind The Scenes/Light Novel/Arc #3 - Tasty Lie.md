@@ -363,7 +363,8 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * Itanema. “Why don’t we have a burial and put an end to it?” \*For Harry  
   * Sora “I’m not telling her that\!‘  
   * They bicker with each other until Eiri comes into the room. They go off on a tangent, Eiri tells them the Tolerideme Family is coming over to visit, and that Eori will be leaving for Forway, so wash all her clothes, and have it all ready for when she arrives.  
-  * The maids enquiry why. Eiri. “Neferteri decided it was the best for her.”
+  * The maids enquiry why. Eiri. “Neferteri decided it was the best for her.”  
+  * The Tolerideme family's visit sets up Arc 5's beat where Nina is taken to Tolerideme. (See World Lore Q&A › Lore Consistency, #279.)
 
 # **Chapter 1 \- The Wood People Picker** 
 
