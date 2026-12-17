@@ -3426,6 +3426,7 @@
   * Does not dwell in the why of doing something. Is not probing at all as he simply does not care.  
   * While the real Harry was being experimented on, Sinoi wore Harry's fake skin (Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom. Only Neferteri knew.  
   * In Vol 4 he has gone missing. Neferteri presumes a third party, or that he soul-died without anyone noticing, since he is old. (See World Lore Q&A › Vol 4 Draft 2, Q27.)  
+    * In truth, the Red Winga captured him near Green Sea (Vol 3), and Laura ordered a brain flush. Neferteri doesn't know who did it (Arc 2), and in Book 6 she covers it up to Itanema. (See World Lore Q&A › Lore Consistency, #266.)  
   * He can't write, and as the Sanbi Eye he himself did not send anything. He would just chit chat with village chiefs and then summarize to Posaqui and Namia. The letters sent to Sanbi Castle under Harry's name were Posaqui writing instead. The last one is dated 1039 A.G. Paulin 52nd (Vol 3, Chapter V). (See World Lore Q&A › Vol 4 Draft 3, D2.)  
 * **Stats**  
   * **Book 2**  

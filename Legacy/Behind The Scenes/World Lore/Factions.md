@@ -20,6 +20,7 @@
   * A sick worker is healed and put back to work.  
   * Hired mercenaries are not members and don't wear the choker. They carry a metallic square badge stamped with Red Winga. (See World Lore Q&A › Vol 4 Draft 2, Q17.)  
 * **Area of operation**  
+  * In Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. (See World Lore Q&A › Lore Consistency, #266.)  
   * Their entertainment houses are centered around Forway, where they serve an upscale clientele and gather information on targets.  
   * Their proxies are often side businesses that agents interact with.   
 * **Recruitment**  

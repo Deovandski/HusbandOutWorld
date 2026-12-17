@@ -14,7 +14,7 @@ Laura Forway White-Bell's faction (see Characters). Red Winga has a strong sense
 
 **Upkeep:** upper-class by design. That's how Laura attracts high-interest clients and extracts information to sell on the black market or hold as blackmail. A sick worker is healed and put back to work. Hired mercenaries aren't members and don't wear the choker; they carry a metallic square badge stamped with Red Winga.
 
-**Area of operation:** their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with.
+**Area of operation:** in Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. Their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with.
 
 **Recruitment:** they "recruit" Wozefaries by acquiring them in the desert before the Flatland people do, or pick young humans who are hired by a proxy of their own will. They're raised inside the proxy's business (brothels, flower shops, etc.), and when they come of age, Laura gives them contracts to sign. Then the proxy and the Madam decide whether each becomes an Agent or an Entertainer, depending on how much they trust them and whether they'd fit Laura's other "business" endeavors. All agents are raised through the proxies, and anyone who disobeys the proxy or Laura is forced into "entertainment" and dirty jobs. Young people are lured in by all kinds of promises, especially a richer life. After working very loyally as an entertainer, someone might be promoted to proxy; some agents become proxies too.
 
