@@ -88,6 +88,14 @@
 
 # 
 
+# **Forway's Lighthouse**
+
+* **Isekai History**  
+  * A point of interest on the World Map, not a village. (See World Lore Q&A › Lore Consistency, #276.)  
+  * Forway's own fishing shore, on Midwater; the sea lane to Triangle runs past it. (See World Lore Q&A › Lore Consistency, #276.)  
+
+# 
+
 # **Fork Point**
 
 * **Isekai History**  

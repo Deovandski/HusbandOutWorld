@@ -55,6 +55,10 @@ One of the first roads was built up the South Dip into Tolerideme. In 572 A.G., 
 
 ![][image5]
 
+#### Cliff Road
+
+New roads were built into the cliff side, near where the old roads once existed. The Forway to Bahyum road climbs the cliff here, and it's on the World Map.
+
 **Visual references:**
 
 ![][image6]
@@ -77,19 +81,15 @@ A place to sleep at pearl level (a hostel or cheap hotel). At the base of the mo
 
 # Fuhrair
 
-The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.
+The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas (hidden, so they're not on the World Map).
 
 About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.
 
-#### Snow Houses
-
-Several houses high up the mountain, with no doors, just holes for windows. Underground tunnels connect everything.
-
-![][image9]
-
 #### No Door Lodge
 
-A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.
+A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel: several houses high up the mountain, with no doors, just holes for windows, and underground tunnels connecting everything. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.
+
+![][image9]
 
 # Hifuna
 

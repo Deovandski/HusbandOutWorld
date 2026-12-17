@@ -560,6 +560,7 @@
   * ### Sanbi Beer
 
     * A beer made with Carbey with a small addition of fish oil. Supposedly very aphrodisiac.  
+    * Made by Gabiro, who had been the researcher at the brewery that made Gydy beer, a famous beer that went to shit. Itagiba built Sanbi Beer after him. Tolerideme holds the comparative advantage on beer, but Gabiro persuaded Forway to give Sanbi an exemption for its uniqueness (Vol 3). (See World Lore Q&A › Lore Consistency, #276.)  
     * 1L \~6 Pearls  
     * **![][image39]**
 

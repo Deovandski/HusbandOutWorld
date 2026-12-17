@@ -70,6 +70,10 @@
 
     * See World Timeline  
     * ![][image5]  
+
+  * ### **Cliff Road**
+
+    * New roads were built into the cliff side, near where the old roads once existed. The Forway to Bahyum road climbs the cliff here, and it is on the World Map. (See World Lore Q&A › Lore Consistency, #276.)  
 * **Visual References**
 
 # ![][image6]
@@ -104,21 +108,18 @@
 
 * **Isekai History**  
   * The largest Fuhraies civilization is now empty. Too cold and tall for anyone to live in, but some still venture for its dangers and valuables lying there.  
-  * Forway also deployed search parties to gather more information. Hidden scientific stations also permeate some areas.
+  * Forway also deployed search parties to gather more information. Hidden scientific stations also permeate some areas (hidden, so they are not on the World Map). (See World Lore Q&A › Lore Consistency, #276.)
   * Fuhrair is basically abandoned, but about 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. (See World Lore Q&A › Places to Sleep, D1.)  
   * It's not all criminals out in Fuhrair, but there is definitely a strong correlation. (See World Lore Q&A › Places to Sleep, D1.)  
   * There is no embassy in Fuhrair. Old Fuhrair is the one used by humanoids. (See World Lore Q&A › Places to Sleep, D1.)
 
 * ## **Points Of Interests**
 
-  * ### Snow Houses
-
-    * Several houses exist up high in the mountain, but with no doors. Just holes acting as windows. Several underground tunnels interconnect everything.  
-
   * ### No Door Lodge
 
     * A place to sleep at pearl level (a hostel or cheap hotel).  
     * One of the old snow houses, entered by tunnel. An ancient spot that is cozy to stay in.  
+    * The snow houses: several houses exist up high in the mountain, but with no doors. Just holes acting as windows. Several underground tunnels interconnect everything. (See World Lore Q&A › Lore Consistency, #276.)  
     * It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know. (See World Lore Q&A › Places to Sleep, Q31.)
 * **Visual References**  
   * **![][image9]**

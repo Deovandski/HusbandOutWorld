@@ -316,7 +316,7 @@ Sanbi people are closer to Brazilians on a random weekend than to ancient Greeks
 
   ![][image38]
 
-- **Sanbi Beer:** made with Carbey and a little fish oil. Supposedly a strong aphrodisiac. About 6 Pearls a liter.
+- **Sanbi Beer:** made with Carbey and a little fish oil. Supposedly a strong aphrodisiac. About 6 Pearls a liter. Made by Gabiro, who had been the researcher at the brewery that made Gydy beer, a famous beer that went to shit. Tolerideme holds the comparative advantage on beer, but Gabiro persuaded Forway to give Sanbi an exemption for its uniqueness (Vol 3).
 
   ![][image39]
 

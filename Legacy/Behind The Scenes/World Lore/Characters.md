@@ -2536,6 +2536,7 @@
     * As she grew up, she also took an interest in dissecting animals, and studying them. She then began creating Nari gels, but finding people to test was harder than before, especially without creating a fuss. Her mother aided this side of her by having her do this non-princess stuff far from the public eye.  
   * She is pursuing to become a Courtroom Scientist since she loves Soul Energy interfaces, and has an innate ability for it. Will likely become the next Courtroom-Scientist-Apprentice. However, her mother wants her to become the next Queen instead.  
   * Purple hair. Doesn't wear gloves.  
+  * Painted royal blue strands in her hair, the Sanbi royalty's marking, and pink eyes (Vols 1 and 3). (See World Lore Q&A › Lore Consistency, #276.)  
   * OCD and controlling like her mother, but far more into sexual perversion and self-indulgence, while Neferteri is into controlling people's minds. Vulgar.  
   * Favorite pajamas are pink. (See World Lore Q&A › Vol 4 Draft 2, Q26.)  
   * Funima (Funima Sanbi) is her undercover alias: Morika calls her disguise that in Vol 1, and the Vol 2 fish-oil letter to the Queen of Sanbi is hers, to her mother. (See World Lore Q&A › Lore Consistency, #267.)  
@@ -2669,6 +2670,7 @@
     * 987 A.G, the one and only Gabiro Sanbi Royal, landed the formalization of Darfaries interface verbs and the addition of both Transmute and Entangle by creating a new version from the older interfaces. You could say he stole Right, Up, Down, Left, & Rolls from other scientists claiming it, but he was the one who created a uniformity that no other scientists had in mind, so he took home all the glory.  
   * He stumbled his way to work on a brewery and that’s when Itagiba approached him to talk after seeing his crazy setup. One thing leads to another and Gabiro decides to seek a new life in Sanbi kingdom.  
     * Met Itagiba on 1,013 A.G. Moved to Sanbi on 1,015 A.G.  
+    * The brewery made Gydy beer, famous and tasty until the place went to shit (not his fault: he was the researcher, and the beer came out perfect). In Sanbi he made Sanbi Beer, even though he hated alcohol, and persuaded Forway to give Sanbi an exemption from Tolerideme's comparative advantage on beer, for its uniqueness (Vol 3). (See World Lore Q&A › Lore Consistency, #276.)  
   * He grew to be one of the greatest Scientists in the past centuries at the cost of keeping everyone at a distance.  
     * He has been researching into the Soul to recreate the same Wozefaries person, but manipulate her memories so that she loves him.  
   * He never had a wife/kids, and has no desire to do so as there is only one person he loves.  
@@ -2746,6 +2748,7 @@
   * Conveniently forgets tasks, or stops thinking of them as tasks at all.  
   * Doesn't like how Time Quicken feels.  
   * Neferteri passes orders to the guards through him.  
+  * In Vol 3, Itagiba sentences him, as Gabiro's accomplice, to three years of isolation at Fastwater Lighthouse. (See World Lore Q&A › Lore Consistency, #276.)  
   * Itagiba never thought highly of him: in his view, of all the crap Gabiro did, getting Kibe as his apprentice was probably the worst one. (See World Lore Q&A › Vol 4 Draft 2, Q25.)  
 * **Stats**  
   * **Book 1**  
@@ -3183,6 +3186,7 @@
 * **Isekai History (Prior to Story)**  
   * From a rich family in Forway that had deep ties, and history, with Sanbi Kingdom.  
     * Sandour Guild. Sanbi Dock Four.  
+  * He is the apprentice Lofinghy lined up for Kibe in Vol 3: "He's a nitpicky asshole, but he's a good kid\! He will fix these lazy guards of yours." (See World Lore Q&A › Lore Consistency, #276.)  
   * His family had many brothers/sisters, which led to his parents being carefree with their children due to the lack of time.  
   * Due to his raising environment, he always thought that the laid back, carefree approach of Sanbi Royals was something that needed to be changed. He had no means of getting into them, so he did the next best thing: become a Sanbi Guard, and due to his righteousness, he quickly became the best Captain guard of Sanbi Kingdom.  
 * **Stats**  
@@ -3324,6 +3328,39 @@
     * None
 
 # 
+
+# **Atiena**
+
+* **Isekai History**  
+  * Named in Vol 2: she runs factories (fish oil, judging by Itagiba's line). Itagiba talked with her: "she complained that sea storms are worse than last year", and someone forged letters making people believe her factories had to stop for a few weeks because of broken machinery. (See World Lore Q&A › Lore Consistency, #276.)  
+* **Race**  
+  * WIP  
+* **Birthday**  
+  * WIP  
+* **Interface**  
+  * WIP  
+
+# **Cerelin**
+
+* **Isekai History**  
+  * Named in Vol 2 (once spelled Ceralin there), an outside party Neferteri avoids: "she is a peculiar woman", and contacting her "will place us at the peril of further gossip and misinformation", so Neferteri reaches out to Luny instead. (See World Lore Q&A › Lore Consistency, #276.)  
+* **Race**  
+  * WIP  
+* **Birthday**  
+  * WIP  
+* **Interface**  
+  * WIP  
+
+# **Gony**
+
+* **Isekai History**  
+  * Named in Vol 2: he works at Sanbi's experimental farm, where Fanbiro bred a flock of fanchakis. "The eggs looked healthy, according to Gony", and he swore on his soul they weren't fried in lard. (See World Lore Q&A › Lore Consistency, #276.)  
+* **Race**  
+  * WIP  
+* **Birthday**  
+  * WIP  
+* **Interface**  
+  * WIP  
 
 # **\--Sanbi Villages--**
 
