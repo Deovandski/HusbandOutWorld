@@ -55,6 +55,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | Q15 | How fast Winga mail travels | Applied |
 | Q16 | Hash flora and Hash creatures that end up in the water | Applied |
 | Q17 | The True Sanbi King and the Dock Sanbi | Applied |
+| Q18 | Where the Karkoi, the Bagnazu and the Magatum live | Applied, widened to the Food Chains (Lore Consistency #275) |
 | D1 to D9 | Discrepancies between the game and the World Lore | Answered; see the table |
 
 ---
@@ -1167,6 +1168,7 @@ The game's first fish (Q8: their full Fauna entries are still to come) had no Ha
 - **Forway's waters** are End Lake and the sea near Forway to the south (Midwater).
 - **Ptaina:** unchanged. Fauna › Ptaina › Habitat already says "Oceans, but mostly near Deltas", so it lives in every ocean and bites most near the deltas.
 - Each Habitat goes into its Fauna entry when that entry is written (Q8). Until then, this answer is where the game takes them from.
+- **Widened** (2026-12-17, Lore Consistency #275, Deovandski's ruling "Widen Q18"): the three Habitat lines grow to match the waters the Food Chains give them, and the chains stay as they are. The Karkoi also lives in Lukewarm Lake; the Bagnazu also in the lowland rivers (the Forkwaters, Freeish Bay and the Shared Delta), and the ones in Fost Run are young, small ones (Land: only small fish live there); the Magatum also along the coast and bays (Midwater, Ganyrami Bay, Deltamouth) and in the open sea (Newland Crossing, Eastreach, Stormwater). Applied in Fauna › Karkoi, Bagnazu and Magatum › Habitat. The game follows (its issue #893).
 
 ---
 
@@ -1211,7 +1213,7 @@ The game's first fish (Q8: their full Fauna entries are still to come) had no Ha
 | D1 | The sharks' message to Sinoi is a drawing, since he can't read | The game's issue #268 |
 | D2 | The game's gel follows the World Lore: Fake Skin, its price and how it is made | The game's issue #268 |
 | D3 | The World Lore stands; "nothing there, just danger" is how Sinoi sees Aldemeri | Nothing to change |
-| D4 | Younger Sanbi and the Dock Sanbi ("Rock Sanbi" is another way people say Dock Sanbi; see Q9) by the Sanbi Kingdom's shore, adult Sanbi in the ocean, Hash at night. An adult Sanbi's size is with Q7 | The game's issue #268; GitHub issue #177 |
+| D4 | Younger Sanbi and the Dock Sanbi ("Rock Sanbi" is another way people say Dock Sanbi; see Q9) by the Sanbi Kingdom's shore, adult Sanbi in the ocean, Hash at night. An adult Sanbi's size is with Q7 | The game's issue #268; GitHub issue #177; Fauna › Sanbi › Isekai History (Lore Consistency #275) |
 | D5 | "Catfish" in Freeish's Grilled Fihi with Rakuja Sauce was a leftover. It is replaced by "Wozeefish", for good (see "D5, settled" above) | Applied (GitHub issue #178) |
 | D6 | Placeholder art. A few more loan shark sprites, not tied to anyone | The game's issue #268 |
 | D7 | The game's price regions follow the World Lore's Economical Regions | The game's issue #268 |

@@ -41,19 +41,22 @@
 
 * Who eats whom, by water. Each creature's entry in Fauna and Beasts says more. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Lowland rivers** (Forkwaters, Freeish Bay and the Shared Delta)  
-  * Water plants and insects → Hotasol, Karkoi and Barina → Luchuka, Rusiara, Botoruka and Tarukapa (which also takes Eguas and Fanchakis at the fords). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
-  * Bagnazu and Topiela clean the bottom and the banks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Water plants and insects → Hotasol and Karkoi → Luchuka, Rusiara, Botoruka and Tarukapa (which also takes Eguas and Fanchakis at the fords). (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › Lore Consistency, #275.)  
+  * Bagnazu clean the bottom and the banks. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › Lore Consistency, #275.)  
 * **Lukewarm Lake**  
   * Hotasol, Karkoi and other smaller fish → Fihi, whose much bigger ones on Lukewarm Lake eat humans. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Kumurso grazes its top end, and Topiela works its banks. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Cruro Swamps** (the swamps from Sanbi to Tastyleaf)  
   * Mud, snails and carrion → Bagnazu and Topiela → Piraspa (in swarms) → Piratu. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Crocus eats the fish, and any other animal that passes by. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
-* **Cold mountain lakes** (the Tolerideme Sea, Blood Lakes, Sweetlake and Fost Run)  
+* **Cold mountain lakes** (the Tolerideme Sea, Blood Lakes and Sweetlake) (See World Lore Q&A › Lore Consistency, #275.)  
   * Insects and small Wingas → Trutawa → Zanfuku and Nykuma. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Rusiara sings down Wingas and waterbirds. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+* **Fost Run** (the river from the fall at Waterfall down to Fostwater's harbor) (See World Lore Q&A › Lore Consistency, #275.)  
+  * Only small fish: the big things stay away from the Fost stone. Trutawa leap there, and the Bagnazu there are young, small ones. (See World Lore Q&A › Lore Consistency, #275.)  
 * **Desert ponds** (Midridge Ponds)  
   * Algae and larvae → Rakili → the Sayna and the desert birds. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Insects → Barina. Culuim worms eat the ground of the banks. (See World Lore Q&A › Lore Consistency, #275.)  
 * **Hifuna Lakes**  
   * Green algae → Kumurso, the most common Hash fish → whatever Hash thing eats it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Boiling Lake**  
@@ -983,6 +986,7 @@
   * Sanbi is the staple of which kingdom? If you didn't answer Sanbi, then oh boy, you might have been smoking too much Magina. If you plan to visit, then give "The True Sanbi King" novel a read first, or you might be baffled as to why people put the dead old people in small boats and push them off their docks (sometimes not quite so dead if the fishing is weak but that's neither here nor there.) Either way, only that fisherman's family seems to have the prowess or pure luck to catch these darn tasty fish\! You're welcome to try, though\! But you'll likely only catch meat from their lips as they swell and shed it off, or suffer a massive headache as it's always keen to tap into its soul energy interface to fend off predators.  
 * **Isekai History**  
   * Gave the name Sanbi Kingdom for being its main food source and economy  
+  * Younger Sanbi keep by the Sanbi Kingdom's shore, with the Dock Sanbi; adults are out in the ocean. (See World Lore Q&A › Sinoi the Fisherman, D4.) (See World Lore Q&A › Lore Consistency, #275.)  
   * Are famous for requiring all of a normal human’s strength to reel in. Many muscular fishermen can capture at most 2 adults per day, if lucky—unless they tap into nari gels and such to capture more.  
   * An adult Sanbi is 40 to 110 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Caught day and night. Seasons, by how often it bites next to a normal day: spring ×0.9, winter ×1.4. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
@@ -1179,7 +1183,7 @@
   * Earthy, sandy like fox meat. Minty tastes similar to lamb but not as tough as one would imagine. A delicacy  
   * Eaten by some specific people as most people think they are too cute to eat. Sundeath worships them.  
 * **Alimentation**  
-  * Insects, small rodents.  
+  * Insects, small rodents, and Rakili from the ponds. (See World Lore Q&A › Lore Consistency, #275.)  
 * **Intelligence**  
   * Dog, great for a companion  
     * Golden Retriever. Goofy.  
@@ -1373,7 +1377,7 @@
 * **Tastes Like**  
   * Walleye: sweet, flaky and white. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Alimentation**  
-  * Trutawa fry, Hotasol, crayfish and insects at the surface. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Trutawa fry, young Rusiara, crayfish and insects at the surface. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › Lore Consistency, #275.)  
 * **Intelligence**  
   * Predatory fish. Wary of light. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Stats**  
@@ -1750,7 +1754,7 @@
   * The name comes from Portuguese truta (trout) and Japanese washi (eagle). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Inspired by: Eagles in Norse myth (the eagle at the top of Yggdrasil); trout leaping waterfalls. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Habitat**  
-  * Tolerideme Sea and Fost Run. Shallows and open water; leaps at the surface. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Tolerideme Sea, Fost Run, Blood Lakes and Sweetlake. Shallows and open water; leaps at the surface. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › Lore Consistency, #275.)  
 
 * ## **Economic Value**
 
@@ -2350,7 +2354,7 @@
   * The name comes from Russian medved' (bear) and Portuguese garoupa (grouper). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Inspired by: The bear of Slavic folklore (the forest's master, like the leshy); the giant groupers of tropical reefs. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Habitat**  
-  * Otherside Strait and Aldemeri Reach. Shallows and open water: reefs and caves. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Otherside Strait, Aldemeri Reach and Midwater. Shallows and open water: reefs and caves. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › Lore Consistency, #275.)  
 
 * ## **Economic Value**
 
@@ -2522,7 +2526,7 @@
 * **Scientific History**  
   * Tuna. The name comes from Japanese maguro and Portuguese atum. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
 * **Habitat**  
-  * The ocean and the shore. It runs off Fostwater. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
+  * The ocean and the shore. It runs off Fostwater: Sanbi Bay and the Aldemeri Reach most of all, and along the coast and bays (Midwater, Ganyrami Bay, Deltamouth) and the open sea (Newland Crossing, Eastreach, Stormwater). (See World Lore Q&A › Sinoi the Fisherman, P6, Q7 and Q18.) (See World Lore Q&A › Lore Consistency, #275.)  
 
 * ## **Economic Value**
 
@@ -3146,7 +3150,7 @@
   * The name comes from Japanese tobiuo (flying fish) and Portuguese libélula (dragonfly). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Inspired by: Flying fish of the open ocean; the dragonfly. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Habitat**  
-  * Newland Crossing, Aldemeri Reach and Eastreach. Open water. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Newland Crossing, Aldemeri Reach, Eastreach and Stormwater. Open water. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › Lore Consistency, #275.)  
 
 * ## **Economic Value**
 
@@ -3257,7 +3261,7 @@
 * **Scientific History**  
   * Carp. The name comes from German Karpfen and Japanese koi. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
 * **Habitat**  
-  * Lakes and rivers. Thick around the Deltacross crossing. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
+  * Lakes and rivers: the Shared Delta, Freeish Bay and the Forkwaters, thick around the Deltacross crossing, and Lukewarm Lake. (See World Lore Q&A › Sinoi the Fisherman, P6, Q7 and Q18.) (See World Lore Q&A › Lore Consistency, #275.)  
 
 * ## **Economic Value**
 
@@ -3315,7 +3319,7 @@
   * Catfish. The name comes from Portuguese bagre and Japanese namazu. (See World Lore Q&A › Sinoi the Fisherman, P6.)  
   * Nod: Jishin-namazu, the Japanese catfish blamed for earthquakes. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Habitat**  
-  * Rivers and lakes. Sanbi's swamps. (See World Lore Q&A › Sinoi the Fisherman, P6 and Q7.)  
+  * Rivers and lakes. Sanbi's swamps (the Cruro Swamps), Fost Run (only young, small ones), the bottom of End Lake, and the lowland rivers: the Forkwaters, Freeish Bay and the Shared Delta. (See World Lore Q&A › Sinoi the Fisherman, P6, Q7 and Q18.) (See World Lore Q&A › Lore Consistency, #275.)  
 
 * ## **Economic Value**
 
