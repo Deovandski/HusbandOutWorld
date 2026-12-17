@@ -260,11 +260,11 @@
 * **Royalty/Politics**  
   * Royalty Markings  
     * None. Everyone should know who the leader is.  
-  * The king is decided by challenging the previous king to a duel in the King Fest. If the person rips both tusks from the previous King, he will become the new king.  
+  * The king is decided by challenging the previous king to a duel in the King Fest. If the person rips both tusks from the previous King, he will become the new king (killing is allowed, not required). (See World Lore Q&A › Lore Consistency, #294.)  
     * If the king who lost has a daughter, he must give her away in marriage.  
     * King's sons cannot challenge their father. This is to prevent despotism or Quid Pro Quo.  
   * The king is also the courtroom Scientist unless they appoint someone else for that role (if they wish, or care just enough for Soul Energy)  
-  * There is no queen. Women cannot fight for a King’s spot.  
+  * There is no ruling queen: the king's wife carries the title Queen. Women cannot fight for a King’s spot. (See World Lore Q&A › Lore Consistency, #294.)  
 * **Society Composition**  
   * Gandew Kingdom only accepts Darfaries to live permanently. Wozefaries and Sorefaries are thrown out of the Goodbye Cliff.  
     * For Gandew, perfection is being Darfaries.  
@@ -483,7 +483,7 @@
 
     * Held every Asa. A major trial by combat is held amongst all who think they are worthy of the king's position.   
     * The king is healed alongside the fighters before every fight. The loser has to “lick his wounds” or get someone to lick them.  
-      * Both tusks must be ripped out after killing the previous king  
+      * Both tusks must be ripped out of the previous king (killing is allowed). (See World Lore Q&A › Lore Consistency, #294.)  
     * The winner faces the king.  
 * **Burial**  
   * Cremation, then bones are washed with sand from the mountain, and then stored in an urn alongside the ashes for the family to keep.  
