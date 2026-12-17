@@ -773,7 +773,7 @@ The second of [Itagiba](#itagiba-sanbi-royal) and [Neferteri](#neferteri-sanbi-r
 
 [Itagiba](#itagiba-sanbi-royal) kept wanting a prince, and so Eori came into this world. She inherited a far more feminine appeal than her two older sisters, so her mother pressured her a bit to behave more like a princess. That bottled up some inner demons that can still come out at times, and thanks to [Eiri](#eiri-sanbi-royal), they became a cross between lewdness and anger. Growing up, she also took an interest in dissecting and studying animals, then began making nari gels, though finding test subjects without creating a fuss got harder. Her mother supported that side of her by having her do the non-princess stuff far from the public eye.
 
-She's working toward becoming Courtroom Scientist, since she loves Soul Energy interfaces and has an innate talent for them, and will likely become the next Courtroom Scientist Apprentice; her mother, though, wants her to become the next queen instead. Purple hair; doesn't wear gloves. OCD and controlling like her mother, but far more into sexual perversion and self-indulgence, where [Neferteri](#neferteri-sanbi-royal) is into controlling people's minds. Vulgar. Her favorite pajamas are pink.
+She's working toward becoming Courtroom Scientist, since she loves Soul Energy interfaces and has an innate talent for them, and will likely become the next Courtroom Scientist Apprentice; her mother, though, wants her to become the next queen instead. Purple hair; doesn't wear gloves. OCD and controlling like her mother, but far more into sexual perversion and self-indulgence, where [Neferteri](#neferteri-sanbi-royal) is into controlling people's minds. Vulgar. Her favorite pajamas are pink. Funima (Funima Sanbi) is her undercover alias: Morika calls her disguise that in Vol 1, and the Vol 2 fish-oil letter to the Queen of Sanbi is hers, to her mother.
 
 - **Race:** human.
 - **Birthday:** 1021 A.G. Asa 47th.
@@ -992,7 +992,7 @@ His parents had many children, which left them carefree with them, for lack of t
 
 # Namia Sundeath
 
-Born in Sundeath and raised in one of the Pharaoh's servant families, she crossed paths with [Neferteri](#neferteri-sanbi-royal) on one of her visits and decided to follow her instead. She has worked in Sanbi ever since. Not an adventurer. With [Posaqui](#posaqui-sanbi), she took the summaries of [Sinoi](#sinoi-sanbi-east), who as the Sanbi Eye would chitchat with village chiefs; Posaqui wrote them into the letters sent to Sanbi Castle under Harry's name.
+Born in Sundeath and raised in one of the Pharaoh's servant families, she crossed paths with [Neferteri](#neferteri-sanbi-royal) on one of her visits and decided to follow her instead. She has worked in Sanbi ever since. Not an adventurer. With [Posaqui](#posaqui-sanbi), she took the summaries of [Sinoi](#sinoi-sanbi-east), who as the Sanbi Eye would chitchat with village chiefs; Posaqui wrote them into the letters sent to Sanbi Castle under Harry's name. She is not the "Namia" Arukia calls herself on the wagon in Vol 3: that alias is an unrelated coincidence.
 
 - **Race:** human.
 - **Birthday:** 1015 A.G. Paulin 27th.

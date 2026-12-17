@@ -2537,6 +2537,7 @@
   * Purple hair. Doesn't wear gloves.  
   * OCD and controlling like her mother, but far more into sexual perversion and self-indulgence, while Neferteri is into controlling people's minds. Vulgar.  
   * Favorite pajamas are pink. (See World Lore Q&A › Vol 4 Draft 2, Q26.)  
+  * Funima (Funima Sanbi) is her undercover alias: Morika calls her disguise that in Vol 1, and the Vol 2 fish-oil letter to the Queen of Sanbi is hers, to her mother. (See World Lore Q&A › Lore Consistency, #267.)  
 * **Stats**  
   * **Book 1**  
     * **Age**: 18  
@@ -3239,6 +3240,7 @@
 * **Isekai History (Prior to Story)**  
   * Born in Sundeath, and raised as a member of the servant families of the pharaoh. She crossed paths with Neferteri in one of her visits, and decided to follow her instead. Has been working on Sanbi ever since. Not adventurer  
   * With Posaqui, she took the summaries of Sinoi, who as the Sanbi Eye would chit chat with village chiefs; Posaqui wrote them into the letters sent to Sanbi Castle under Harry's name. (See World Lore Q&A › Vol 4 Draft 3, D2.)  
+  * Not the "Namia" Arukia calls herself on the wagon in Vol 3: that alias is an unrelated coincidence. (See World Lore Q&A › Lore Consistency, #267.)  
 * **Stats**  
   * **Book ?**  
     * **Age**: ?  

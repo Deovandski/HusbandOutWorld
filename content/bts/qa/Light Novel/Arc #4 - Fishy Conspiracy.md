@@ -36,7 +36,7 @@ Applied:
 ## Book 13 - A Fateful Day (batch 2)
 
 Filled from Legacy:
-- Chapter 2: "Morika XX" → Morika Tolerideme (Characters); Namia and Posaqui (Eori's kidnappers, Vol 3) link to Characters. Homeegg and Maiara link out. The writer's notes ("Explain the game, and how intense Maiara's play is", "Show Maiara scoring a goal", "Talk more about the game") became one line.
+- Chapter 2: "Morika XX" → Morika Tolerideme (Characters); Namia and Posaqui (Eori's kidnappers, Vol 4) link to Characters. *(Corrected 2026-12-17, #267: Vol 4, not Vol 3.)* Homeegg and Maiara link out. The writer's notes ("Explain the game, and how intense Maiara's play is", "Show Maiara scoring a goal", "Talk more about the game") became one line.
 - Chapter 2: "Hanako, Mimi come to the rescue of Eori" → to Harry's rescue (they apologize to Eori). After Eori walks away, "she glances at the Citizen, puts the badge away… takes out a pouch of balls" → Morika (he's the one with the badge and the pouch).
 - Chapter 3: "Desmond from Rubela" → Rebula. Harry says he took the name Desmond "from that Wozen bandit girl" (fits B7-2: her "You're just like Desmond!").
 - Polished: "cooked/cocked/uncooks the bow" → drawn/nocked/eased; Dalila's "Harry let his new girlfriend" → "Desmond" (as A3-12); "freighting" → "frightening"; "Hanako;s" → "Hanako's".
