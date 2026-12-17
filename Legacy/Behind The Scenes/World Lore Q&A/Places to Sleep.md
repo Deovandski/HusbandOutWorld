@@ -232,9 +232,9 @@ The positions are in the map's 4000 x 2000 pixels (`content/world-map.json`). A 
 | 12 | Warm Ash Hostel | 716 | 1602 | The Fireplaces |
 | 13 | Bone Meal Inn | 760 | 1612 | Animal Part Extraction Facility |
 | 14 | Great Hunter Hotel | 736 | 1578 | Blue-Flower-Red-Bone |
-| 15 | Sticky Floor Hostel | 396 | 1440 | The road south of Black Gold Trading |
-| 16 | Black Mead Inn | 372 | 1408 | North of the embassy |
-| 17 | Hive View Hotel | 376 | 1436 | The shore, facing the hive |
+| 15 | Sticky Floor Hostel | 219 | 1604 | South of Black Gold Trading |
+| 16 | Black Mead Inn | 195 | 1575 | North of the embassy |
+| 17 | Hive View Hotel | 190 | 1566 | The shore, facing the hive |
 | 18 | No Badge Hostel | 1446 | 1612 | The hut's east wall |
 | 19 | New Name Inn | 1452 | 1584 | The hut's east side |
 | 20 | Never Robbed Hotel | 1414 | 1570 | Buna's Fishery |
@@ -250,6 +250,8 @@ The positions are in the map's 4000 x 2000 pixels (`content/world-map.json`). A 
 | 30 | One Way Camp | 2352 | 62 | The way in, south of the tree |
 | 31 | No Door Lodge | 1462 | 100 | Under the stone head |
 | 33 | Long Bridge Rest | 2048 | 938 | Forway–Sanbi, circle 114 |
+
+Sweetlake's three (15 to 17) moved from the eastern shore (around 372-396, 1408-1440) to the town, on 2026-12-17, by his ruling. (See World Lore Q&A › Lore Consistency, #298.)
 | 34 | North Light Inn | 2252 | 958 | Forway–Sanbi, circle 124 |
 | 35 | Glowing Harbor Inn | 2500 | 836 | Sanbi–Waterfall, circle 103 |
 | 36 | To Bed Inn | 2262 | 388 | Waterfall–Tolerideme, circle 36 |
