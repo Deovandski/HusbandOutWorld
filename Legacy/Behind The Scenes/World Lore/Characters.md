@@ -6,6 +6,8 @@
   * Book 1: **1039 A.G.**  
   * Book 2: **1039 A.G.**  
   * Book 3: **1039 A.G.**  
+* **Ages**  
+  * A stated age is a calendar-year age: 1039 minus the birth year, whether or not the birthday has come yet that year. (See World Lore Q&A › Lore Consistency, #268.)  
 * **Lifespan/Soul Energy Capacity, etc.**  
   * Found on Character’s Soul Energy Spreadsheet.
 
@@ -2478,11 +2480,12 @@
 # **Eori Sanbi Royal**
 
 * **Website Description**  
-  * **Eori (1021 A.G. Moacir 47th)** is the third princess of Sanbi and the sharpest princess of the bunch. The populace assumes Sanbi's monarchy will select her to ascend the throne and continue Neferteri's wishes specifically as she laid out, giving her soul to ensure the kingdom will forever be prosperous—that's what Eori presumes of her future looming on the horizon. Safe to say there's no escape, but nobody knows what's cooking in her mind. Her tabula rasa and distant treatment of everyone seem almost as if she's trying to hide something under the face. Only a few ever have seen her genuinely smile, and if you ask them what it looked like, they will likely say "a viciously ear-to-ear grin" and then shake their heads to try to forget ever seeing it.  
+  * **Eori (1021 A.G. Asa 47th)** is the third princess of Sanbi and the sharpest princess of the bunch. The populace assumes Sanbi's monarchy will select her to ascend the throne and continue Neferteri's wishes specifically as she laid out, giving her soul to ensure the kingdom will forever be prosperous—that's what Eori presumes of her future looming on the horizon. Safe to say there's no escape, but nobody knows what's cooking in her mind. Her tabula rasa and distant treatment of everyone seem almost as if she's trying to hide something under the face. Only a few ever have seen her genuinely smile, and if you ask them what it looked like, they will likely say "a viciously ear-to-ear grin" and then shake their heads to try to forget ever seeing it.  
 * **Race**  
   * Human  
 * **Birthday**  
-  * 1021 A.G. Moacir 47th  
+  * 1021 A.G. Asa 47th  
+    * Moved from Moacir to Asa, so she is 18 throughout Vols 2-3 by any counting. (See World Lore Q&A › Lore Consistency, #268.)  
 * **Sexuality**  
   * Defenseless man, weak that can be whipped into shape  
     * Her idea of shape.  
