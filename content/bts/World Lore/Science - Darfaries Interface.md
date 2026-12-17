@@ -144,7 +144,7 @@ The mass affected follows the General Power Effects: 0.1 kg at Tier I, doubling 
 3. When the body runs out of fuel, Black Honey finishes the healing, so the target doesn't turn skeletal from undernourishment.
 4. Shock Create restarts the heart. Storm Create at Tier II or more also works (higher the fatter the person), but it creates a localized storm that harms the skin, so it's more of a "punishment revival".
 
-**What each tier can heal:**
+**What each tier can heal** (a rough guide for healing the whole body: a single localized injury can take less, as when Eiri set Kibe's broken neck at Tier III in Vol 1):
 
 | Tier | Heals |
 |---|---|
@@ -209,7 +209,7 @@ Every elemental spell works the same way:
 - **Restore/Disassemble:** draws the element into the target from its surroundings, or explodes it out of the target into its surroundings.
 - **Create/Destroy:** Create makes a ball of the element for a ranged attack; Destroy turns the target's element back into virtual particles. With no target, the soul flame simply evaporates.
 
-The ball's size follows the General Power Effects: 0.1 cm at Tier I, doubling with every tier (51.2 cm at Tier X).
+The ball on the soul ring is only a visual counter. What a Create spell makes follows the General Power Effects, as kg of element ×1000: about 100 kg at Tier I, 200 kg at Tier II, doubling with every tier (51,200 kg at Tier X).
 
 # Fire VERB
 

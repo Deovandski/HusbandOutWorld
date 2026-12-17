@@ -27,27 +27,27 @@ In short: draw the spell in the air, hold to charge it, then release.
 
 Spells in this category are released in the air, or as a projectile if you cock your arm back and release the spell as you push it forward.
 
-The ball's size follows the General Power Effects: 0.1 cm at Tier I, doubling with every tier.
+The ball on the soul ring is only a visual counter. What a Create spell makes follows the General Power Effects, as kg of element ×1000: about 100 kg at Tier I, doubling with every tier.
 
-| Tier | Ball size (cm) |
+| Tier | Element (kg) |
 |---|---|
-| I | 0.1 |
-| II | 0.2 |
-| III | 0.4 |
-| IV | 0.8 |
-| V | 1.6 |
-| VI | 3.2 |
-| VII | 6.4 |
-| VIII | 12.8 |
-| IX | 25.6 |
-| X | 51.2 |
-| XI | 102.4 |
-| XII | 204.8 |
-| XIII | 409.6 |
-| XIV | 819.2 |
-| XV | 1,638.4 |
-| XVI | 3,276.8 |
-| XVII | 6,553.6 |
+| I | 100 |
+| II | 200 |
+| III | 400 |
+| IV | 800 |
+| V | 1,600 |
+| VI | 3,200 |
+| VII | 6,400 |
+| VIII | 12,800 |
+| IX | 25,600 |
+| X | 51,200 |
+| XI | 102,400 |
+| XII | 204,800 |
+| XIII | 409,600 |
+| XIV | 819,200 |
+| XV | 1,638,400 |
+| XVI | 3,276,800 |
+| XVII | 6,553,600 |
 
 # Fire
 
