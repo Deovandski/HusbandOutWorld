@@ -60,7 +60,7 @@ A worm that burrows into the ground and attacks passersby, a relative of the Nar
 - **Food:** Smaller people, mammals, etc.: anything that moves and steps too close.
 - **Intelligence:** Instinctual, bee-like.
 - **Reproduction:** Each worm has both sexes; several worms are born every year.
-- **Other:** Grows indefinitely, about ~10 cm a year, but most stop around this size, because they can’t eat enough to make up for the energy hunting takes.
+- **Other:** Grows indefinitely, about ~10 cm a year, but most stop around this size (about 4 m long and 300 kg), because they can’t eat enough to make up for the energy hunting takes.
 - **Interface:** Shell.
 - **Skills:** Harden parts of their bodies; Generate Acid; Cloak; Increase Size.
 
@@ -226,15 +226,16 @@ A few Shapeshifters assimilated bees and began building hives west of Blood City
 - **Inspired by:** Megachile pluto.
 - **Habitat:** The biggest nest is in Sweetlake.
 - **Tastes like:** Nutty, smoky and slightly sweet.
-- **Food:** Nectar.
+- **Food:** Nectar, pollen and tree sap.
 - **Intelligence:** Instinctual, and highly defensive of their spots.
-- **Reproduction:** Males are much smaller than females, and they do most of the work. Females defend the colony and gather pollen.
+- **Reproduction:** Females are the workers and gather pollen and sap; the smaller males have the stingers.
 - **Interface:** Mouth pincers; a black flame comes out of the black stripes on them.
-- **Skills:** Launch a copy of their pincers forward.
+- **Skills:** Launch a copy of their pincers forward; poisonous spit, accelerated to near-sonic speeds.
 
 #### Economic value
 
 - **Black Honey**: One of the best-tasting honeys in the kingdoms. Very high in calories; some even say it’s addictive. Often used to speed up Body Heal.
+- **Black Mead**: Mead brewed from Black Honey, drunk around Blood and Sweetlake.
 
   ![][image10]
 
@@ -247,7 +248,7 @@ A few Shapeshifters assimilated bees and began building hives west of Blood City
 
 # Sucker Lady
 
-- **Habitat:** Hifuna.
+- **Habitat:** Towns and roads west of Blood into Freeish, at night.
 
 
 # Big Wingas
@@ -319,7 +320,7 @@ One of the last ancient-species experiments still in the world, from when one of
 
 # Monica Swarm
 
-A swarm of Monica butterflies that groups up and flees bad weather. Their blue lights together make a wall of blue in the distance, warning anyone in the way to take cover from the coming storm. Depending on the size of the swarm, they can devour a rotting corpse in a few hours.
+A swarm of Monica butterflies that gathers at a large corpse (the storm-warning swarm is the Cinika's: see Fauna > Cinika). Depending on the size of the swarm, they can devour a rotting corpse in a few hours.
 
 None. See Fauna › Monica.
 
@@ -328,7 +329,7 @@ None. See Fauna › Monica.
 - **Tastes like:** See Fauna > Monica.
 - **Food:** See Fauna > Monica.
 - **Intelligence:** Butterfly.
-- **Reproduction:** By attacking certain trees for their sap.
+- **Reproduction:** See Fauna > Monica.
 - **Interface:** See Fauna > Monica.
 
 # Flinga
@@ -371,7 +372,7 @@ With no predators, this worm grew large and specialized in burrowing and eating 
 - **Food:** Rocks.
 - **Intelligence:** Comparable to a snake: mostly instinctual, but they respond to certain foods. They communicate through pheromones and sound.
 - **Reproduction:** Because of their size and long lives, they rarely reproduce; when they do, it’s three or four eggs at most, which take months to hatch.
-- **Other:** Grows indefinitely, but seems to stop around this size because of how much it would need to eat.
+- **Other:** Grows indefinitely, but seems to stop around this size (about 10 m long and 1,500 kg) because of how much it would need to eat.
 - **Interface:** Shell.
 - **Skills:** Harden parts of their bodies; Generate Acid.
 

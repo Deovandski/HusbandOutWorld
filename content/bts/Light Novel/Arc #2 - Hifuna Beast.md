@@ -69,7 +69,7 @@ If enough people ever harass Deo into finishing the story, these notes are the b
 
 - Harry wakes to a Bagarisa kissing him and pushes it away, screaming: they kind of stink. It oinks at him, as if complaining about the bad treatment.
 - He's against the same tree, his shirt in tatters. Everything is back where it belongs, but he's even thinner now, and so are two of the Bagarisas. *They healed me!* He hugs the two underweight ones. "I'm sorry! I'm sorry! I didn't know!" Understanding oinks, if such a thing can be inferred.
-- The others, a female among them, cast a spell at the foliage to curse the fruit down. One crashes onto Harry's hand and lands by his groin. Remembering the last fruit, he watches the Bagarisas eat first, only the white inside, then follows suit, and almost cums from how good it is. Together, they strip the tree bare.
+- The others, a female among them, shoot a fireball at the branches above, knocking the fruit down. One crashes onto Harry's hand and lands by his groin. Remembering the last fruit, he watches the Bagarisas eat first, only the white inside, then follows suit, and almost cums from how good it is. Together, they strip the tree bare.
 
 #### Harry and the Bagarisas settle in to sleep, full
 
@@ -115,7 +115,7 @@ If enough people ever harass Deo into finishing the story, these notes are the b
 
 #### Harry #8-B fights wildlife alongside the Bagarisas
 
-- Harry and the Bagarisas are getting each other's rhythm. Two Bagarisas die in the fight, and the others revive them. Harry uses the Bagarisas' exploding forward power.
+- Harry and the Bagarisas are getting each other's rhythm. Two Bagarisas go down in the fight, and the others Blood Heal the wounded ones back up. Harry uses the Bagarisas' exploding forward power.
 - A Bagarisa heals Harry, and he cuddles it. "Thank you! I love you guys!" Happy oinks. Then he gets sad again: he's still stuck in the forest.
 
 #### Harry #8-B stumbles onto an abandoned shack

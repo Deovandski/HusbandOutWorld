@@ -150,7 +150,7 @@ A native of the Cruro lands, sometimes found as far west as Waterfall, and up to
 
 - **Inspired by:** Elephant with Hippopotamus.
 - **Habitat:** Cruro lands.
-- **Tastes like:** Lamb/Goat.
+- **Tastes like:** Lamb/Legunia.
 - **Food:** Trees, leaves and plants.
 - **Intelligence:** Like elephants or Hippos. By themselves, they are chill and timid, but in a group, they are more aggressive and territorial.
 - **Reproduction:** Every 6 months.
@@ -416,12 +416,12 @@ A fish from the deeper ocean that stuns and messes with other fish, for food and
 
 - **Inspired by:** Black Drum Fish.
 - **Habitat:** Oceans, mostly near deltas.
-- **Tastes like:** Tuna.
+- **Tastes like:** Shark: pungent, with a rougher texture.
 - **Food:** Gulps down smaller fish.
 - **Intelligence:** Tuna/Shark.
 - **Reproduction:** Hundreds of Ptainas per year, but most become food for other fish along the way.
-- **Interface:** Hair on head and chin.
-- **Skills:** Sense Surroundings.
+- **Interface:** The gelatinous light organ in its head.
+- **Skills:** Ultrasonic vibrations that can tear your insides in the water; disrupting compasses and the sense of orientation; causing headaches.
 
 #### Economic value
 
@@ -501,7 +501,7 @@ Night hunters, known for snacking on humans when given the chance. They run fast
 
 # Bagarisa
 
-A pig- and deer-like mammal whose meat isn't too gamy: a bit earthy, with hints of mushroom. Famous for shrugging off arrows, since an instant kill means shooting both of its hearts: one in the chest, and another in the gut, which has its own pathways that can also power the hind legs. Its musk smells like shrimp brine.
+A pig- and deer-like mammal whose meat isn't too gamy: a bit earthy, with hints of mushroom. Famous for shrugging off arrows, since an instant kill means shooting both of its hearts: one in the chest, and another in the gut, which has its own pathways that can also power the hind legs. Its musk smells like shrimp brine while it's alive; dead or rotting, it smells like a wet dog. A dark red mane runs down its back, with the musk glands at its base; the red crest at the tip of the tail is where the hot gust for its fireball builds up.
 
 - **Inspired by:** Babirusa.
 - **Habitat:** Throughout the lower region.
@@ -584,8 +584,9 @@ A classic case of convergent evolution.
 
 - **Inspired by:** Gopher/Gerbil; Hops around like a gerbil.
 - **Habitat:** Mostly the forests of the Sanbi region and up the coast.
-- **Tastes like:** Chicken, but hard, only good for stew, and it doesn't freeze well. It smells clean and mild, almost like fresh tuna without the ocean smell: more like faint wet grass, like being downwind of someone cutting grass.
-- **Food:** Grass.
+- **Tastes like:** Tuna, but hard, only good for stew, and it doesn't freeze well. It smells clean and mild, almost like fresh tuna without the ocean smell: more like faint wet grass, like being downwind of someone cutting grass.
+- **Food:** Grass, plus insects and grubs.
+- **Skills:** Microwave detection: sees through walls and dirt.
 - **Intelligence:** Like a rabbit or so. Tends to be in groups. Tends to be defensive/run away. When you get close to it, it tends to hiss. If attacked, it screams like a dying human.
 - **Reproduction:** Every few months.
 - **Interface:** Jumping Feet; Microwave detection (whiskers); Can spot objects in the walls/dirt. It’s like an infrared camera of sorts.

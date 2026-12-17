@@ -86,7 +86,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * Harry sees Bagarisa kissing him. He pushes it away, screaming. They kinda stink.  
   * The bagarisas oinks at hin, as if complaining of the bad treatment.  
   * Sounds of animals in the distance, the smell of rotting leaves in the bg. He glances at his shirt, or what is left of it. He sits up against the same tree as before, and touches his body. Everything is back where it is supposed to bem but his even thinner now. As a matter of fact, two of the Bagarisas are also quite lean compared to the rest of them. *They healed me\!* Harry moves towards the underweight bagarisas, and hugs them “I’m sorry\! I’m sorry\! I didn’t know\!”  
-  * Oinks of understanding, if such a thing can be inferred, came from the two Bagarisas. The others, including a female one, threw a spell against the foliage above,  cursing fruits to fall over, Harry protected his head, and sure enough a fruit came crashing down against his hand, then fell by his groin.  
+  * Oinks of understanding, if such a thing can be inferred, came from the two Bagarisas. The others, including a female one, shot a fireball at the branches above, knocking fruits down (See World Lore Q&A › Lore Consistency, #271.), Harry protected his head, and sure enough a fruit came crashing down against his hand, then fell by his groin.  
   * Harry rubbed the pain, then picked up the fruit, and was about to jam into his mouth when he remembered his last encounter. He watched the Bagarisa eat it first, specifically that they were just eating the white interior.  
   * Harry followed suit, and he almost cummed from how good it was.  
   * He, and the bagarisas, stripped the tree of all its fruits.
@@ -162,7 +162,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
 
 * ## Harry 8-B Fighting with wildlife. Bagarisas participates as well.
 
-  * Fight happens. Harry with Bagarisas seems to be getting the rhythm of each other better. Two Bagarisas die during the fight, then the other revives it.  
+  * Fight happens. Harry with Bagarisas seems to be getting the rhythm of each other better. Two Bagarisas go down during the fight, then the other Blood Heals the wounded one back up. (See World Lore Q&A › Lore Consistency, #271.)  
   * Harry uses the exploding forward power of Bagarisa.  
   * A bagarisa heals Harry. Harry cuddles with it. “Thank you\! I love you guys\!”  
   * Happy oinks.  

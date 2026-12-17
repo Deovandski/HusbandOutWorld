@@ -195,8 +195,8 @@
   ],
   "Legacy/Behind The Scenes/World Lore/Fauna.md": [
     {
-      "find": "  * ### **Ptaina Fish Roe**\n\n    * **Isekai History**  \n      * A treat to some.  \n    * **Visual Reference**  \n      * ![][image32]  \n* **Tastes Like**  \n  * Tuna  \n* **Alimentation**  \n  * Gulps down smaller fish  \n* **Intelligence**  \n  * Tuna/Shark  \n* **Stats**  \n  * **Reproduction**  \n    * Tens of Sanbies per year.",
-      "replace": "  * ### **Ptaina Fish Roe**\n\n    * **Isekai History**  \n      * A treat to some.  \n    * **Visual Reference**  \n      * ![][image32]  \n* **Tastes Like**  \n  * Tuna  \n* **Alimentation**  \n  * Gulps down smaller fish  \n* **Intelligence**  \n  * Tuna/Shark  \n* **Stats**  \n  * **Reproduction**  \n    * Hundreds of Ptainas per year, but most become food for other fish along the way.",
+      "find": "  * ### **Ptaina Fish Roe**\n\n    * **Isekai History**  \n      * A treat to some.  \n    * **Visual Reference**  \n      * ![][image32]  \n* **Tastes Like**  \n  * Shark: pungent, with a rougher texture. (See World Lore Q&A › Lore Consistency, #271.)  \n* **Alimentation**  \n  * Gulps down smaller fish  \n* **Intelligence**  \n  * Tuna/Shark  \n* **Stats**  \n  * **Reproduction**  \n    * Tens of Sanbies per year.",
+      "replace": "  * ### **Ptaina Fish Roe**\n\n    * **Isekai History**  \n      * A treat to some.  \n    * **Visual Reference**  \n      * ![][image32]  \n* **Tastes Like**  \n  * Shark: pungent, with a rougher texture. (See World Lore Q&A › Lore Consistency, #271.)  \n* **Alimentation**  \n  * Gulps down smaller fish  \n* **Intelligence**  \n  * Tuna/Shark  \n* **Stats**  \n  * **Reproduction**  \n    * Hundreds of Ptainas per year, but most become food for other fish along the way.",
       "why": "Ptaina's reproduction was copied from the Sanbi entry; the author's correction, made official (issue #103)."
     },
     {
@@ -545,6 +545,18 @@
       "find": "Curoland",
       "replace": "Cruroland",
       "why": "Spelling of Cruroland (World Lore Q&A › Lore Consistency, #270); a display fix so this line doesn't collide with #266's edit of it."
+    }
+  ],
+  "Legacy/Public/fauna.md": [
+    {
+      "find": "akin to goat or lamb",
+      "replace": "akin to Legunia or lamb",
+      "why": "No goats or cats in Vraki (Vol 4 Draft 2, Q8); the author's ruling, World Lore Q&A › Lore Consistency, #271."
+    },
+    {
+      "find": "not as intelligent as cats, yet just as finicky",
+      "replace": "not as intelligent as Bagarisas, yet just as finicky",
+      "why": "No goats or cats in Vraki (Vol 4 Draft 2, Q8); the author's ruling, World Lore Q&A › Lore Consistency, #271."
     }
   ]
 }
