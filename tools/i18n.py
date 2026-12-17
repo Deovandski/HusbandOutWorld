@@ -13,6 +13,7 @@ How it works
 Store layout (content/i18n/<lang>/)
   meta.json         the language's name, the banner and other strings the build writes itself
   glossary.json     how names and recurring terms are written in this language (read by whoever translates)
+  ../glossary-shared.json  the rules and keep-as-is list every language shares (#310); read it with glossary.json
   _shared.json      segments that appear on many pages (menu, footer, settings, ...)
   pages/<url>.json  everything else, one file per page: {"<hash>": {"en": "<English HTML>", "t": "<translation>"}}
 
@@ -376,8 +377,9 @@ def cmd_todo(a):
         budget -= s['words']
         items.append({'h': h, 'page': s['pages'][0], 'layer': s['layer'], 'en': s['en'], 't': ''})
     json.dump({'lang': a.lang, 'glossary': f'content/i18n/{a.lang}/glossary.json',
+               'shared_glossary': 'content/i18n/glossary-shared.json',
                'rules': 'Translate "en" into "t". Keep every HTML tag and attribute exactly (only translate visible text and alt/title text). '
-                        'Write names as glossary.json says. Leave "t" empty to skip.',
+                        'Write names as glossary.json and glossary-shared.json say. Leave "t" empty to skip.',
                'items': items}, sys.stdout, ensure_ascii=False, indent=1)
     sys.stdout.write('\n')
     print(f'{len(items)} segments, {sum(text_words(i["en"]) for i in items):,} words', file=sys.stderr)
