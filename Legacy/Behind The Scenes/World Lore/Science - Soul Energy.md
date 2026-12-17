@@ -50,9 +50,10 @@ Website info triumphs here.
   * The badge shows the Soul Energy someone has right now, not their capacity: right after his summoning, Harry's reservoir was nearly empty, so his badge read low. (See World Lore Q&A › Lore Consistency, #261.)  
 * Soul Energy Recharge  
   * Soul energy is recharged through emotions & eating.  
-  * On average, a single Nari’s worth of soul energy is replenished a day  
+  * How much is replenished a day depends on the race: see the per-race table in the Soul Energy spreadsheet (Race Soul Avg). Humans recharge 3–40 a day. (See World Lore Q&A › Lore Consistency, #280.)  
     * More or less depending on the intensity of emotions and an individual’s ability.  
   * Eating a living being causes some of its soul energy to be sucked into the person eating it.  
+  * Recharge is not the reservoir: each race also has a top tier its body can hold, Sorefaries VIII; Humans and Wozefaries IX (X only with nari stones); Darfaries X; Lishies XIV; Finaies XV; Buhraies and Fuhraies XVI. (See World Lore Q&A › Lore Consistency, #280.)  
 * Soul Energy Spells Detection  
   * It varies by species/interface used. Some species can use their organs to sense soul energy, such as Darfaries/Wozefaries/Sorefaries.  
 * Soul Energy Tiers  

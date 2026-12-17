@@ -12,6 +12,8 @@ note: the Website Description of each race is the public text, shown above the B
 
 Elves and the other Tolkien races don't exist in Vraki. Growth, lifespan, soul recharge per day and tier averages per race are in the [Soul Energy spreadsheet](Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Soul%20Energy.xlsx) (Race Soul Avg).
 
+Each race also has a **reservoir**: the most soul energy a body can hold, apart from how fast it recharges. Top tier: Sorefaries VIII; Humans and Wozefaries IX (X only with nari stones); Darfaries X; Lishies XIV; Finaies XV; Buhraies and Fuhraies XVI. A Buhraies fills its reservoir from shells, interfaces and harvested souls, not from its own 4–8 a day.
+
 # Finaies
 
 The primordial race (see the World Timeline). Inspired by trees.

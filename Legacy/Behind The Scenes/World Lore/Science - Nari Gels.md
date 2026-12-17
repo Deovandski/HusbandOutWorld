@@ -159,9 +159,9 @@ Everyone buys these gels, with adventurers usually buying more than commoners. A
 **![image.png][image6]**
 
 * **Website Description**  
-  * **Molten Nari worm shells mixed with tons of ground Nari stone and sweet lake water. It serves as an antidote or reset to cleanse the body of any effects caused by this interface. As you drink it, you can feel a distinct gasification reaction in your mouth, down your throat, and in your stomach. The bubbly feeling disappears once it has finished reacting with the salt in the body and has reset and restored your current flesh genes to match your soul genes—though the restoring part is not as efficient as Body Restore from the Darfaries Interface.**  
+  * **Molten Nari worm shells mixed with a pinch of ground Nari stone and sweet lake water. (See World Lore Q&A › Lore Consistency, #282.) It serves as an antidote or reset to cleanse the body of any effects caused by this interface. As you drink it, you can feel a distinct gasification reaction in your mouth, down your throat, and in your stomach. The bubbly feeling disappears once it has finished reacting with the salt in the body and has reset and restored your current flesh genes to match your soul genes—though the restoring part is not as efficient as Body Restore from the Darfaries Interface.**  
 * **Isekai History**  
-  * **Molten Nari shells mixed with tons of ground Nari stone and sweet lake water. It reacts upon drinking due to the salt in the human body.**  
+  * **Molten Nari shells mixed with a pinch of ground Nari stone and sweet lake water. (See World Lore Q&A › Lore Consistency, #282.) It reacts upon drinking due to the salt in the human body.**  
 * **Inventor**  
   * **Hunters at some point during B.G.**  
 * **Subversions**  

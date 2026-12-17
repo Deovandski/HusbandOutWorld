@@ -385,6 +385,7 @@
   * Their antenna always has a blue glow.  
   * They can be found near rotting bodies, usually a sign that a predator is nearby.  
   * They prefer bodies with higher soul energy, so they can also be used to guide towards dead adventurers.  
+  * Long-lived on purpose: Monicas live long, about 50 years, by feeding on soul-rich corpses. (See World Lore Q&A › Lore Consistency, #280.)  
 * **Scientific History**  
   * Butterfly  
 * **Habitat**  
