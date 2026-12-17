@@ -11,7 +11,7 @@ Economic activity in Vraki comes from fauna, flora and beasts, and the goods and
 
 A region has a comparative advantage when its members can carry out a particular economic activity more efficiently than another region's. The Distance Cost Tier (D.C.T, the cost of moving goods) must be accounted for before claiming one either way.
 
-**Example:** fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis (like Sanbi's experimental farm) costs more than their meat sells for.
+**Example:** fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis costs more than their meat sells for: at Sanbi's experimental farm, only the newest, larger batch loses money, and the farm as a whole is still slightly in profit.
 
 **Example:** Tolerideme holds the comparative advantage on beer, but Forway gave Sanbi an exemption to produce its own Sanbi Beer, for its uniqueness: [Gabiro](/lore/characters/#gabiro-sanbi-royal) persuaded them (Vol 3).
 

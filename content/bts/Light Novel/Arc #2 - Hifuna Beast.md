@@ -163,10 +163,12 @@ If enough people ever harass Deo into finishing the story, these notes are the b
 
 # Book 6 - Sabbatical › Prologue
 
+Winter passes across Books 6 and 7: Harry winters with the Bagarisas, and Sinoi stays missing for months, so Book 7's meeting falls in 1040.
+
 #### Hiromi and Yacamim at a small roadside bar between Forway and Sanbi
 
 - They're swapping stories about their adventures and exploits when a tipsy female adventurer plops down next to [Hiromi](/lore/characters/#hiromi-high-gandew-tough-hammer). "Hey! You two! Wanna buy me a beer in exchange for some awesome gossip?"
-- [Yacamim](/lore/characters/#yacamim-sanbi-royal): "How about my foot up your ass? Huh?" Hiromi hugs the adventurer and clinks beers. "Shhhhh, lady! Let her peddle her stuff. All right, what kind of gossip are we talking about?" Like a certain missing person a certain someone is offering ten Sapphires for.
+- [Yacamim](/lore/characters/#yacamim-sanbi-royal): "How about my foot up your ass? Huh?" Hiromi hugs the adventurer and clinks beers. "Shhhhh, lady! Let her peddle her stuff. All right, what kind of gossip are we talking about?" Like a certain missing person a certain someone opened a quest for, and now the Queen herself raised it to ten Sapphires for.
 - Hiromi twirls a finger at the bartender, who gives a thumbs-up. "Lemme guess: the Blue Wozens kidnapped a rich merchant's kid again?" "Not even close, you giant feller! The Sanbi Royals posted a quest a few days ago, calling every adventurer to find a guy called Harry. I think Eori's in heat over him or something, too."
 - Three full beers slap onto the table. Yacamim looks doubtful, but drowns it in a large beer. Hiromi: "When did your sister get that frisky?" Yacamim spit-takes all over the table and chokes, turning heads in the bar. "You fucking cunt. Why would you put it like that?"
 - Hiromi laughs it off. "My bad, I guess. I just remember her being innocent. I haven't really talked to her in years." "If you laid off the booze every time we went to the castle, you'd probably remember something, you fat cunt." "You're drinking too, cut the crap." "Fuck you! You're the one emptying our home stockpile!" "Fuck that! Fuck you!" He stands and pumps his arm, calling her out for a throwdown.
@@ -227,14 +229,14 @@ If enough people ever harass Deo into finishing the story, these notes are the b
 
 - Eori shuts down. "I need to find Harry first." Maiara loses it. "All right, that's it! He was supposed to be MY husband!" "He's not!" "Yeah? Then why are you so obsessed with him?" "I AM NOT! HE'S A NO—I WANT HIM AS A RESEARCH ASSISTANT!"
 - Aurora slowly backs away. "OH NO! You come back here!" "I'm sorry, Princess, but I'm not sure what to say about this." "What? It's dead simple! I asked for Harry! He's mine!" "Asked?" Eori: "No! He's mine! You won the battle, which means you lost Harry!" "But that doesn't mean he's yours!"
-- "Princesses! Please!" Both stare at Aurora so hard she feels she might crumble. "Princess Maiara, how did you ask for Harry?" The princesses glance at each other, as if suddenly realizing something. Eori crosses her arms. "Maiara asked for a husband who could match her in combat, and [Gabiro](/lore/characters/#gabiro-sanbi-royal) found someone from the outskirts who apparently had great innate power."
+- "Princesses! Please!" Both stare at Aurora so hard she feels she might crumble. "Princess Maiara, how did you ask for Harry?" The princesses glance at each other, as if suddenly realizing something. Eori crosses her arms. "Maiara asked for a husband who could match her in combat, and the guards found someone in the slums who apparently had great innate power."
 - "So who did he sign a contract with?" In unison: "The Queen." "Can't you ask her to decide, then?" They avoid each other's eyes, and Maiara leaves without a word. Aurora smiles. *A princess lovers' quarrel over a slum boy? I need to tell the girls right now!*
 
 #### Sora and Eiri, out with the guards, hear Eori scream
 
 - "HAAARRRRYYY!!!! I LLLLOOOOOVVEEE YOOOUU!" echoes through the bustling city night, and the city goes quiet as everyone tries to figure out what just happened.
 - [Eiri](/lore/characters/#eiri-sanbi-royal) bursts out laughing, looking up at the castle towers. "Did Eori just say she loves Harry?" [Sora](/lore/characters/#sora-sanbi-blue-glass): "That was her, without a doubt." "Hmmm. Good that she broke out of her shell, I guess, but where did that come from?" "Love at first sight?" Eiri suspects something fishy. "I guess that's a thing. Maybe all those girly novels rotted her brain." Sora's puffed cheeks give her away. "Okay! I know you like them too, but you're not screaming someone's name out the window!—yet!"
-- Eiri pets Sora's head. *I guess love does make people do all kinds of crazy shit—* She stops in her tracks, remembering how pushy Neferteri was about getting Harry to sign the contract, and how much she put on the search quest. *Did the Queen already know Eori loved Harry? But then why—* "Oh crap! Harry and Eori were having a love affair this whole time!"
+- Eiri pets Sora's head. *I guess love does make people do all kinds of crazy shit—* She stops in her tracks, remembering how pushy Neferteri was about getting Harry to sign the contract, and how much she later added to the search quest Eiri had opened and paid for. *Did the Queen already know Eori loved Harry? But then why—* "Oh crap! Harry and Eori were having a love affair this whole time!"
 - Sora gasps. "Then how did she have time to make all those nari gels, being that lovey-dovey?" "It's all about love—and you lost your chance, since he's not coming back for a maid." Sora turns red with shame. "Still rubs you the wrong way? Then ask him to rub you the right way." Eiri laughs, but it ends in a sad smile, remembering how she coerced Harry into signing the contract. *I'm sorry, Harry. I hope you decided to flee it all instead…* She has a guard escort Sora back to the dormitory: she has a few things to talk about with Eori.
 
 #### Eori, alone in her tower, watches Sanbi bustle below
@@ -262,7 +264,7 @@ If enough people ever harass Deo into finishing the story, these notes are the b
 
 #### Eiri hears the maids out
 
-- Wide-eyed, Eiri has listened to everything; Sora is asleep against Aurora. "I just can't believe it. I want to, but I don't. Hmmmm. It does explain why Neferteri was so willing to call a search quest for Harry, and even to have me get him to sign the contract. She loves Eori the most, after all." Eiri spills everything she knows.
+- Wide-eyed, Eiri has listened to everything; Sora is asleep against Aurora. "I just can't believe it. I want to, but I don't. Hmmmm. It does explain why Neferteri was so willing to take over and raise the search quest I opened for Harry, and even to have me get him to sign the contract. She loves Eori the most, after all." Eiri spills everything she knows.
 - Itanema: "So that contract wasn't for Maiara, but for Eori?" "Wasn't she always off on those excursions—oh, SHE WAS NOT! She was fucking Harry on the down low! Wow! It all makes sense now!" "See? I told ya. Remember how frisky Arukia was with Harry?" Aurora laughs. "The poor guy had just been revived, and she was already all up in his business."
 - Eiri: "This would even explain why Neferteri demanded that all of Harry's letters go through her. I really want to tell Itagiba, but if I do, it might just crumble the entire guild." She stands. "Girls. This conversation dies here, with us. Don't tell anyone else, or we'll be in a world of trouble."
 
@@ -309,7 +311,7 @@ If enough people ever harass Deo into finishing the story, these notes are the b
 
 #### Itanema and Neferteri talk
 
-- Itanema: "I did just like I told you." [Neferteri](/lore/characters/#neferteri-sanbi-royal): "And did Eiri's behavior match my expectations?" "It did. Now where's Sinoi? He hasn't contacted me in weeks!"
+- Itanema: "I did just like I told you." [Neferteri](/lore/characters/#neferteri-sanbi-royal): "And did Eiri's behavior match my expectations?" "It did. Now where's Sinoi? He hasn't contacted me in months!"
 - Neferteri hands her a map with X marks around Sanbi, Cruroland, Sundeath and Freeish. "[Sinoi](/lore/characters/#sinoi-sanbi-east) was helping Harry move around, while keeping a close eye on him. He disappeared at the same time as Harry." (Her cover story: Itanema doesn't know Sinoi wore Harry's fake skin.)
 - "Why didn't you tell me?" "I still don't know who would do such a thing to Harry and Sinoi, or why. I wanted to talk to you once I had something tangible, but I'm afraid I haven't found anything of value yet." "Then issue a search quest!" "And put his only possible excuse in jeopardy? If I don't invoke the clauses of our contract, Sinoi has a chance to convince whoever captured him that he has no ties to us."
 - Itanema, disappointed, excuses herself. Neferteri: "Furthermore, I foresee Aurora leaking the secret. If that comes true, I want you to talk to Eori and push her to punish Aurora publicly." "As you wish, my queen."
@@ -625,7 +627,7 @@ Not written yet: they talk about Eori.
 
 - [Ryo](/lore/characters/#ryo-flatland-long-blue) stops the wagon and tries to talk to her, but she only calls for her sister before collapsing on him. "Get me some nari gel. ASAP!"
 - [Katsumi](/lore/characters/#katsumi-flatland-long-blue) wakes up, pushes herself away from Ryo and takes off running. "KATSUMI!" She stops, comes back and goes to punch him in the face, but his adventurer guard, {WIP-rioAdventGuard}, stops her, and she falls to the ground. Ryo: "Hey, {WIP-rioAdventGuard}! No need to get aggressive." The adventurer doesn't reply.
-- Ryo holds out his hand to the short-haired sister. "I'm willing to help a stranger, if you pay me back in full." "I don't have balls." "Who said I need money?" "So what? You gonna fuck me in the ass while calling me a whore, like the others?"
+- Ryo holds out his hand to the short-haired sister; he knows her, one of the Red Winga's Flatland twins. "I'm willing to help one of the twins, if you pay me back in full." "I don't have balls." "Who said I need money?" "So what? You gonna fuck me in the ass while calling me a whore, like the others?"
 - Ryo puts on a lewd smile. "I don't like calling people names. I guess I'm the silent type. Plus, you could just start with your hand, and then we move on to the others." He holds his hand out further. Katsumi smiles back slightly and takes it. "I'm Ryo Flatland Long-Blue. Pleasure to be of service." "I'm Katsumi. I need help saving my sister from a Magina field."
 
 #### Katsumi and Ryo, in the afternoon
