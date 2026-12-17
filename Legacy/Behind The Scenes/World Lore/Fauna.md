@@ -428,7 +428,7 @@
   * Are famous for being able to fly fast and high, which makes hunting not as easy.  
   * When tamed, they make loyal companions.   
   * They recognize People’s faces and places, so they make a great message courier service.  
-  * A Winga flies a road in half the days a traveller walks it: about two road circles a day, and a letter takes at least a day. (See World Lore Q&A › Sinoi the Fisherman, Q15.)  
+  * A Winga flies about twice as far in a day as a rider: about 130 km a day (a ride is about 65 km a day), and a letter takes at least a day. (See World Lore Q&A › Lore Consistency, #262.) (See World Lore Q&A › Sinoi the Fisherman, Q15.)  
   * Pink Wingas are also referred to as Tolerideme Wingas by some. They are incredibly hard to find as they camouflage themselves really well.  
 * **Scientific History**  
   * Macaw  
