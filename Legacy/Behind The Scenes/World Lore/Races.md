@@ -155,6 +155,7 @@
   * They can naturally be born with a wide range of hair and eye colors.  
     * Females tend to have lighter hues while males tend to have darker ones.  
   * Both men and women are tall & muscular  
+    * Adults vary widely in height, from about 2.2 m to 3.4 m: some stand nearly twice as tall as a human, while Hiromi (232 cm) and Tarou (240 cm) are at the short end. (See World Lore Q&A › Lore Consistency, #259.)  
 * **Scientific History**  
   * Lishies \+ Buhraies  
 * **Habitat**  
@@ -168,8 +169,10 @@
 * **Stats**  
   * **Reproduction**  
     * When bred with other Darfaries, a Wozefaries might be born instead.  
+      * Rarely, two Darfaries have a Sorefaries. (See World Lore Q&A › Lore Consistency, #259.)  
     * When interbreeding with Humans, they are born Human-like, but with Soul Energy Capabilities of Darfaries.  
       * Sometimes with energy closer to humans. The presence or absence of the darfaries interface indicates the tendency of their genes and magical capabilities.  
+      * Some hybrids keep Darfaries features, like Lofingha's ears. (See World Lore Q&A › Lore Consistency, #259.)  
     * When interbreeding with a Wozefaries, a Sorefaries is born  
     * \~15 Months gestation  
     * 1 to 3 babies  
@@ -179,9 +182,8 @@
   * **Interface**  
     * Darfaries Interface.  
   * **Skills**  
-    * The entire species shows the markings of controlled flight through these Soul Energy-specialized organs in the form of veins (they are actually nerves) throughout the upper body. However, due to their size, they can’t fly, nor dampen their fall, so it’s pretty useless.  
+    * The entire species shows the markings of controlled flight through these Soul Energy-specialized organs in the form of veins (they are actually nerves) throughout the upper body. However, due to their size, they can’t fly, and it only dampens their fall a bit: if they are not too heavy, they take about 80% of the fall damage instead of 100%. (See World Lore Q&A › Lore Consistency, #259.)  
       * When dampening their fall, a black flame appears on their Darfaries' veins, while the veins themselves have a base white flame to directly convert Soul Energy.  
-        * Due to their size, Darfaries cannot fly, but they can somewhat dampen their fall from approximately three-story buildings.  
       * \*The black flame itself will auto-change its strength if the person thinks of it like a jetpack or monopropellant of a spaceship. Their feet will be dangling. So they use their entire arms to control their motion.  
         ![][image1]  
     * They can also feel any remaining Soul Energy signature as a tingling sensation by smelling, licking, or within their sexual organs.  
@@ -254,7 +256,7 @@
     * Females tend to have lighter hues while males tend to have darker ones.  
   * Considered an abomination by Darfaries. Genetically speaking, they are the result of the different genes conflicting with each other  
   * Small Kid-like loli capable of flight.  
-    * When flying, a red flame appears on their Darfaries tattoo.  
+    * When flying, a black flame appears on their Darfaries tattoo. (See World Lore Q&A › Lore Consistency, #259.)  
       * It is not a real tattoo: Sorefaries have Darfaries veins. It's in the soul itself, like Wozefaries and Darfaries. (See World Lore Q&A › Vol 4 Draft 2, Q3.)  
     * They fly by using the interface itself as lift, with their feet free-floating to help with their center of mass. (See World Lore Q&A › Vol 4 Draft 2, Q18.)  
   * Their sweat produces an odor that is floristic  
@@ -283,7 +285,7 @@
     * Darfaries Interface.  
   * **Skills**  
     * When flying, a black flame appears on their Darfaries' veins (they are actually nerves), while the veins themselves have a base white flame to convert Soul Energy directly.  
-      * While Sorefaries can control their attitude at will.  
+      * While Sorefaries can control their altitude at will. (See World Lore Q&A › Lore Consistency, #259.)  
     * \*The black flame itself will auto-change its strength if the person thinks of it like a jetpack or monopropellant of a spaceship. Their feet will be dangling. So they use their entire arms to control their motion.
 
       ![][image1]

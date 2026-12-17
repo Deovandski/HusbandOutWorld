@@ -468,5 +468,17 @@
       "replace": "prosperity treaty came into effect in 680 A.G.",
       "why": "The author's decision (issue #103, W3): the World Timeline's 680 A.G. is the official year the Prosperity Treaty came into effect. The Behind The Scenes copy already had this fix; the public page didn't (found in #235)."
     }
+  ],
+  "Legacy/Public/races.md": [
+    {
+      "find": "Due to their size, Darfaries cannot fly, but they can somewhat dampen their fall from approximately three-story buildings.",
+      "replace": "Due to their size, Darfaries cannot fly, and dampening their fall only helps a bit: if they are not too heavy, they take about 80% of the fall damage instead of 100%.",
+      "why": "The author's ruling (Races Q&A R2; World Lore Q&A › Lore Consistency, #259): Darfaries take about 80% of the fall damage."
+    },
+    {
+      "find": "Sorefaries can control their attitude at will.",
+      "replace": "Sorefaries can control their altitude at will.",
+      "why": "Typo (Races Q&A R4; World Lore Q&A › Lore Consistency, #259): altitude, not attitude."
+    }
   ]
 }

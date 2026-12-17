@@ -16,7 +16,7 @@ In his previous life, Harry was Desmond. In 978 A.G., in another universe, Desmo
 
 Publicly, people know he came out of one of the castle towers after the "silent" explosion, but nobody saw him being brought into the castle. He's the "missing piece" for understanding what [Gabiro](#gabiro-sanbi-royal) was up to. The official story is that his worth lies in being the Sanbi Eye, and Sanbi blamed Gabiro for the soul mess, but rumors persist.
 
-- **Race:** mostly human, with some Bagarisa.
+- **Race:** mostly human, with some Bagarisa, until Arc 3: the soul explosion leading up to it at the Magina farm separated the tangled souls, so the Bagarisa/Gabiro remains came apart from his (the tangled pile of goo on the farm), and Harry became "purebred", as Takeo's taste test says.
 - **Birthday:** 1039 A.G. Paulin 14th (he counts it as his birthday, since he doesn't know his real one).
 - **Attracted to:** Wozefaries girls: kawaii, dependent.
 - **Myers-Briggs:** ENFJ.
@@ -276,7 +276,7 @@ Her story starts like her twin [Katsuki](#katsuki-flatland-long-blue)'s, but her
 
 The son of a human and a Wozefaries, merchants who taught him the ropes. He took after them and made a fair amount of money through various ventures, but also lost a decent amount on failed projects. What matters is that he's adaptable, and will eventually take on whatever business proposal someone brings him.
 
-- **Race:** Wozefaries.
+- **Race:** hybrid (human + Wozefaries), passing as Wozefaries: by Races, the son of a human and a Wozefaries is a human-like hybrid, but everyone takes him for a Wozefaries (Vol 3's "so-called wealthiest Wozefaries").
 - **Birthday:** 979 A.G. Paulin 69th.
 - **Attracted to:** Wozefaries, especially ones with a high sex drive.
 - **Myers-Briggs:** INFJ.
@@ -310,7 +310,7 @@ Born to Darfaries parents who threw her off the Goodbye Cliff, she was rescued b
 
 # Mimi Flatland
 
-Born to Darfaries parents who threw her off the Goodbye Cliff, she was rescued by Flatland. She and [Hanako](#hanako-flatland) lived a simple life working for the town and its taverns, until they met [Yosuke](#yosuke-forway-wood-people-picker) on his travels. Mimi bonded with him, and since Hanako wouldn't leave her on her own, she came along too; now they work together as a family. Mimi and Hanako aren't related by blood: both were thrown off the Goodbye Cliff, and they became sisters through circumstance. No one knows who their parents are, except the parents themselves.
+Born in Gandew and thrown off the Goodbye Cliff (no one knows her parents), she was rescued by Flatland. She and [Hanako](#hanako-flatland) lived a simple life working for the town and its taverns, until they met [Yosuke](#yosuke-forway-wood-people-picker) on his travels. Mimi bonded with him, and since Hanako wouldn't leave her on her own, she came along too; now they work together as a family. Mimi and Hanako aren't related by blood: both were thrown off the Goodbye Cliff, and they became sisters through circumstance. No one knows who their parents are, except the parents themselves.
 
 - **Race:** Sorefaries.
 - **Birthday:** 1024 A.G. Asa 12th.
@@ -431,7 +431,7 @@ He grew up in Gandew as your usual Gandew-proud Darfaries, until a booze-filled 
 
 When she was a kid, her mother seemed to be a lazy, uncaring Darfaries, the woman her father, [Lofinghy](#lofinghy-sanbi-forway-aquamarine-general), had fallen in love with. They clashed more and more until things couldn't work anymore, and they separated. She took it to heart and set out to root out laziness in people, and she'll fight to make it happen, even if it pushes people away in the end. She cares about her people and her kingdom.
 
-- **Race:** human.
+- **Race:** human (half Darfaries); some hybrids keep Darfaries features, like her ears.
 - **Birthday:** 1007 A.G. Asa 84th.
 - **Attracted to:** women. She likes to control men in bondage: a sadist, a dominatrix.
 - **Myers-Briggs:** ESFJ.

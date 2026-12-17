@@ -60,13 +60,13 @@ An ancient race (see the World Timeline), split off from the Finaies. After gain
 
 # Darfaries
 
-A new race (see the World Timeline), from Lishies + Buhraies. They can be born with a wide range of hair and eye colors; females tend to have lighter hues and males darker ones. Both men and women are tall and muscular.
+A new race (see the World Timeline), from Lishies + Buhraies. They can be born with a wide range of hair and eye colors; females tend to have lighter hues and males darker ones. Both men and women are tall and muscular, and adults vary widely in height, from about 2.2 m to 3.4 m: some stand nearly twice as tall as a human, while Hiromi (232 cm) and Tarou (240 cm) are at the short end.
 
 - **Habitat:** mostly the Gandew Kingdom, but some live elsewhere, since not every Darfaries agrees with the Gandew rules.
 - **Food:** omnivores.
 - **Intelligence:** 1.5 times humans' in every faculty.
 - **Language:** Vraki.
-- **Reproduction:** about 15 months' gestation, 1 to 3 babies. Two Darfaries may have a Wozefaries instead. With a Wozefaries, a Sorefaries is born. With a human, the baby is born human-like but with the Darfaries' soul energy capabilities, sometimes with energy closer to a human's: whether they have the Darfaries interface shows which way their genes and magic lean.
+- **Reproduction:** about 15 months' gestation, 1 to 3 babies. Two Darfaries may have a Wozefaries instead, and rarely a Sorefaries. With a Wozefaries, a Sorefaries is born. With a human, the baby is born human-like but with the Darfaries' soul energy capabilities, sometimes with energy closer to a human's: whether they have the Darfaries interface shows which way their genes and magic lean. Some hybrids keep Darfaries features, like Lofingha's ears.
 - **Interface:** the Darfaries Interface.
 
 #### Darfaries veins
