@@ -25,7 +25,7 @@
  },
  "0f7601a49e30": {
   "en": "<strong>Depth</strong>: every water has up to four layers a fish can live in.\n<ul>\n<li><strong>Shore</strong>: Docks, banks, rocks, river mouths.</li>\n<li><strong>Shallows</strong>: Bays and near the coast: the pale blue on the map.</li>\n<li><strong>Open water</strong>: Away from land: the mid blue.</li>\n<li><strong>The Deep</strong>: The dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing.</li>\n</ul>\n",
-  "t": "<strong>深さ</strong>：どの水域にも、魚が住める層が最大で四つある。\n<ul>\n<li><strong>岸</strong>：桟橋、土手、岩場、河口。</li>\n<li><strong>浅瀬</strong>：湾と海岸近く：地図の薄い青。</li>\n<li><strong>外洋</strong>：陸から離れた所：中くらいの青。</li>\n<li><strong>ザ・ディープ</strong>：濃い青の海溝：ミッドウォーターの中央、アザーサイド海峡、ニューランド・クロッシング。</li>\n</ul>"
+  "t": "<strong>深さ</strong>：どの水域にも、魚が住める層が最大で四つある。\n<ul>\n<li><strong>岸</strong>：桟橋、土手、岩場、河口。</li>\n<li><strong>浅瀬</strong>：湾と海岸近く：地図の薄い青。</li>\n<li><strong>外洋</strong>：陸から離れた所：中くらいの青。</li>\n<li><strong>ザ・ディープ</strong>：濃い青の海溝：中の水の中央、向こう岸海峡、ニューランド渡し。</li>\n</ul>"
  },
  "1581decf96dc": {
   "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. The radiation poisoning also leeched into the ocean, mostly to the right (east) of Hifuna, and spread through the ecosystem over time; nothing controls who goes in or out of Hifuna (see Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>). It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
@@ -37,7 +37,7 @@
  },
  "163ce67f2045": {
   "en": "<strong>Newland Crossing</strong>: The open ocean east, toward Newland.",
-  "t": "<strong>ニューランド・クロッシング</strong>：東の外海、ニューランドへ向かう。"
+  "t": "<strong>ニューランド渡し</strong>：東の外海、ニューランドへ向かう。"
  },
  "183d09f04d3f": {
   "en": "The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers.",
@@ -61,7 +61,7 @@
  },
  "263d5bcf1c5a": {
   "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
-  "t": "<strong>アルデメリ・リーチ</strong>：アルデメリの岬とエンドレスフォグの間、サンビ王国の東の海。"
+  "t": "<strong>アルデメリ水域</strong>：アルデメリの岬とエンドレスフォグの間、サンビ王国の東の海。"
  },
  "29f9154f4ee6": {
   "en": "\"Today's Castle Mood\"",
@@ -101,11 +101,11 @@
  },
  "4206bf1e1515": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland…",
-  "t": "世界の未開の地と遺跡：アルデメリ、バヒュム、ブライエス・プレーンズ、エンドレスボイル、フライア、ヒフナ、ルークウォーム、リシン、ナリ・カヴァーンズ、ニューランド…"
+  "t": "世界の未開の地と遺跡：アルデメリ、バヒュム、ブライエス平原、エンドレスボイル、フライア、ヒフナ、ルークウォーム、リシン、ナリ・カヴァーンズ、ニューランド…"
  },
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
-  "t": "<strong>バッドウォーター</strong>：ヒフナの右手の海。"
+  "t": "<strong>悪い水</strong>：ヒフナの右手の海。"
  },
  "48e8912d9973": {
   "en": "Points Of Interests",
@@ -113,7 +113,7 @@
  },
  "492e7a9cc380": {
   "en": "<strong>Fogwater</strong>: The waters around Endlessfog's island and its eastern islets.",
-  "t": "<strong>フォグウォーター</strong>：エンドレスフォグの島と、その東の小島のまわりの海。"
+  "t": "<strong>霧の水</strong>：エンドレスフォグの島と、その東の小島のまわりの海。"
  },
  "4a13b28a7806": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). The barn did not survive the fire, but it was rebuilt in the same place. No one runs it. Basically it's a group effort, so don't expect much out of it: it's more like a shared hippie community than anything.",
@@ -125,7 +125,7 @@
  },
  "4cdcf0eff821": {
   "en": "Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks.\n<ul>\n<li>Forway's and Gandew's markets pay the most for a shiny fish, for the looks, and Freeish's pay more too, if less. Everywhere else it sells like any other fish. Cruros dislike them, and would rather have a Hash fish.\n<ul>\n<li>Roughly, depending on several factors: about 1 fish in 4 from Fost Run is shiny; Forway and Gandew pay double for one, Freeish one and a half times; a Cruro counts one at about a quarter of a plain fish.</li>\n</ul>\n</li>\n</ul>\n",
-  "t": "フォスト・ランの魚は、自分のもっと光沢のある版に育つ。光沢のある見た目になるだけで、食感や身には影響しない。純粋に見た目のために、そちらを好む商人や人もいる。\n<ul>\n<li>いちばん高い値をつけるのはフォーウェイとガンデューの市場で、フリーイッシュの市場もそれよりは低いが高めに払う。ほかの場所ではふつうの魚と同じ値で売れる。クルロは色違いの魚を嫌い、ハッシュの魚のほうをほしがる。\n<ul>\n<li>おおよそで、いくつかの条件しだい：フォスト・ランの魚のおよそ4匹に1匹が色違い。フォーウェイとガンデューは倍額、フリーイッシュは1.5倍を払う。クルロは色違いをふつうの魚のおよそ4分の1に数える。</li>\n</ul>\n</li>\n</ul>"
+  "t": "フォスト川の魚は、自分のもっと光沢のある版に育つ。光沢のある見た目になるだけで、食感や身には影響しない。純粋に見た目のために、そちらを好む商人や人もいる。\n<ul>\n<li>いちばん高い値をつけるのはフォーウェイとガンデューの市場で、フリーイッシュの市場もそれよりは低いが高めに払う。ほかの場所ではふつうの魚と同じ値で売れる。クルロは色違いの魚を嫌い、ハッシュの魚のほうをほしがる。\n<ul>\n<li>おおよそで、いくつかの条件しだい：フォスト川の魚のおよそ4匹に1匹が色違い。フォーウェイとガンデューは倍額、フリーイッシュは1.5倍を払う。クルロは色違いをふつうの魚のおよそ4分の1に数える。</li>\n</ul>\n</li>\n</ul>"
  },
  "4ec16ab22d74": {
   "en": "Lands",
@@ -133,7 +133,7 @@
  },
  "5002c6587bc2": {
   "en": "No Door Lodge",
-  "t": "ノー・ドア・ロッジ"
+  "t": "扉なしの山小屋"
  },
  "507a1998057b": {
   "en": "A place to sleep at amethyst level (average lodging). In the nearby village. On a day the Moody Castle is in a bad mood, it's shut down.",
@@ -169,19 +169,19 @@
  },
  "5d3f2f616a86": {
   "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
-  "t": "<strong>トレリデメ海</strong>：ブライエス・プレーンズの上、標高2kmにある湖群で、トレリデメとウィンガレストのまわりに広がる。本当は海ではなく、名前だけの海。"
+  "t": "<strong>トレリデメ海</strong>：ブライエス平原の上、標高2kmにある湖群で、トレリデメとウィンガレストのまわりに広がる。本当は海ではなく、名前だけの海。"
  },
  "5e977000c556": {
   "en": "<strong>Lukewarm Lake</strong>: Between Flatland and Bahyum; its north end meets Fuhrair and Hifuna.",
-  "t": "<strong>ルークウォーム湖</strong>：フラットランドとバヒュムの間。北の端はフライアとヒフナに接する。"
+  "t": "<strong>ぬるま湖</strong>：フラットランドとバヒュムの間。北の端はフライアとヒフナに接する。"
  },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
-  "t": "バーント・バーン・トゥー・イン"
+  "t": "焼けた納屋もう一軒の宿"
  },
  "61f2901031be": {
   "en": "The Buhraies took earth from here to build up the Buhraies Plains, and made an underground structure that pipes the lake's water into Wingarest. Also known as Lukewarm Lake, Buhraies Lake or Buhraies Lukewarm Lake. Known for its Fihi, which developed a taste for human flesh.",
-  "t": "ブライエスはここから土を取ってブライエス平原を盛り上げ、湖の水をウィンガレストへ引く地下構造物を作った。ルークウォーム湖、ブライエス湖、ブライエス・ルークウォーム湖とも呼ばれる。人肉の味を覚えたフィヒで知られている。"
+  "t": "ブライエスはここから土を取ってブライエス平原を盛り上げ、湖の水をウィンガレストへ引く地下構造物を作った。ぬるま湖、ブライエス湖、ブライエス・ぬるま湖とも呼ばれる。人肉の味を覚えたフィヒで知られている。"
  },
  "6646dfd846ca": {
   "en": "Fuhrair",
@@ -193,7 +193,7 @@
  },
  "6af306bcf4c1": {
   "en": "Forway's own fishing is the shore at Forway's lighthouse, on Midwater.",
-  "t": "フォーウェイ自身の釣り場は、ミッドウォーターに面したフォーウェイの灯台下の岸だ。"
+  "t": "フォーウェイ自身の釣り場は、中の水に面したフォーウェイの灯台下の岸だ。"
  },
  "6e8f5967bab6": {
   "en": "An island with several Sweet Sting nests: extremely dangerous unless you're properly equipped (dressed in a Sweet Sting costume). Big flowers that evolved alongside the Sweet Sting live there.",
@@ -241,7 +241,7 @@
  },
  "80dd19dce907": {
   "en": "<strong>Fost Run</strong>: The river from the fall at Waterfall down to Fostwater's harbor.",
-  "t": "<strong>フォスト・ラン</strong>：ウォーターフォールの滝から、フォストウォーターの港まで下る川。"
+  "t": "<strong>フォスト川</strong>：ウォーターフォールの滝から、フォストウォーターの港まで下る川。"
  },
  "82aae5e9862d": {
   "en": "The Buhraies built Bahyum as their biggest research station ever (about 1,500 to 855 B.G.), trying to create an automated army factory, but they struggled to control it: it always had a life of its own. Around 855 B.G., a coordinated attack by the Lishies and the Naked Bruntos (humans), plus sabotage inside the castle, put the Buhraies in a pinch. Now a moody castle is basically all that remains, after Wood People and humans destroyed or ransacked most things. A nearby village of the same name exists thanks to the flow of adventurers.",
@@ -253,7 +253,7 @@
  },
  "84687552fec5": {
   "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
-  "t": "<strong>ミッドウォーター</strong>：フォーウェイの海岸、シェアード・デルタ、トライアングルの島に囲まれた大きな湾。"
+  "t": "<strong>中の水</strong>：フォーウェイの海岸、共有の三角州、トライアングルの島に囲まれた大きな湾。"
  },
  "854c9d12a90c": {
   "en": "Nari Caverns",
@@ -265,7 +265,7 @@
  },
  "89b376914464": {
   "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n</ul>\n",
-  "t": "<strong>ハッシュ帯</strong>：それぞれの水域でハッシュの変異がどれくらいよくあるかを、1（いちばん多い）から5（いちばん珍しい）で示す。ヒフナから離れるほど珍しくなり、水中のフォスト石がトレリデメ海、フォスト・ラン、サンビ湾、アルデメリ・リーチでさらに押し下げる。\n<ul>\n<li><strong>1、最多</strong>：ヒフナ湖群、バッドウォーター。</li>\n<li><strong>2、よくある</strong>：ルークウォーム湖、クルロ湿地、イーストリーチ。</li>\n<li><strong>3、ときどき</strong>：トレリデメ海、フォークウォーターズ、ニューランド・クロッシング。</li>\n<li><strong>4、まれ</strong>：シェアード・デルタ、ミッドリッジの池、沸騰湖、サンビ湾、アルデメリ・リーチ、ミッドウォーター、デルタマウス、アザーサイド海峡、フォグウォーター。</li>\n<li><strong>5、最もまれ</strong>：フォスト・ラン、フリーイッシュ湾、ブラッド湖群、スイートレイク、ガニラミ湾、ストームウォーター、ホワイトランド海。</li>\n</ul>"
+  "t": "<strong>ハッシュ帯</strong>：それぞれの水域でハッシュの変異がどれくらいよくあるかを、1（いちばん多い）から5（いちばん珍しい）で示す。ヒフナから離れるほど珍しくなり、水中のフォスト石がトレリデメ海、フォスト川、サンビ湾、アルデメリ水域でさらに押し下げる。\n<ul>\n<li><strong>1、最多</strong>：ヒフナ湖群、悪い水。</li>\n<li><strong>2、よくある</strong>：ぬるま湖、クルロ湿地、東の水域。</li>\n<li><strong>3、ときどき</strong>：トレリデメ海、分かれ水、ニューランド渡し。</li>\n<li><strong>4、まれ</strong>：共有の三角州、ミッドリッジの池、沸騰湖、サンビ湾、アルデメリ水域、中の水、三角州の河口、向こう岸海峡、霧の水。</li>\n<li><strong>5、最もまれ</strong>：フォスト川、フリーイッシュ湾、血の湖群、スイートレイク、ガニラミ湾、嵐の水、ホワイトランド海。</li>\n</ul>"
  },
  "8f0d529cfabf": {
   "en": "A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
@@ -277,7 +277,7 @@
  },
  "954eaa717808": {
   "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
-  "t": "<strong>アザーサイド海峡</strong>：トライアングルの島とエンドレスフォグの間。"
+  "t": "<strong>向こう岸海峡</strong>：トライアングルの島とエンドレスフォグの間。"
  },
  "9946f53c30b4": {
   "en": "Whiteland",
@@ -289,19 +289,19 @@
  },
  "9d9e4041ed2d": {
   "en": "One Way Camp",
-  "t": "ワン・ウェイ・キャンプ"
+  "t": "片道キャンプ"
  },
  "9e1bafcb29cc": {
   "en": "Cloud Maker Camp",
-  "t": "クラウド・メーカー・キャンプ"
+  "t": "雲作りのキャンプ"
  },
  "a1598067c2cc": {
   "en": "In Fost Run, only the big things stay away from the Fost stone: small fish live there. There is no Hash fish there at all.",
-  "t": "フォスト・ランでは、フォスト石を避けるのは大きなものだけ。小さな魚はそこに住んでいる。ハッシュの魚はまったくいない。"
+  "t": "フォスト川では、フォスト石を避けるのは大きなものだけ。小さな魚はそこに住んでいる。ハッシュの魚はまったくいない。"
  },
  "a45a29ff09c6": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland, Sweetlake, Whiteland and Woodland. Each entry covers the land's history and its points of interest, such as Bahyum's moody castle ruins, a favorite of adventurers, bandits and researchers, and the Buhraies Plains, a cliff about 2 km high that erosion cannot wear down.",
-  "t": "世界の未開の地と遺跡：アルデメリ、バヒュム、ブライエス・プレーンズ、エンドレスボイル、フライア、ヒフナ、ルークウォーム、リシン、ナリ・カヴァーンズ、ニューランド、スイートレイク、ホワイトランド、ウッドランド。各項目では、その土地の歴史と見どころを紹介している。たとえば、冒険者や盗賊、研究者に人気の、気分屋なバヒュムの城跡や、浸食でもすり減らない高さ約2kmの断崖、ブライエス・プレーンズなどだ。"
+  "t": "世界の未開の地と遺跡：アルデメリ、バヒュム、ブライエス平原、エンドレスボイル、フライア、ヒフナ、ルークウォーム、リシン、ナリ・カヴァーンズ、ニューランド、スイートレイク、ホワイトランド、ウッドランド。各項目では、その土地の歴史と見どころを紹介している。たとえば、冒険者や盗賊、研究者に人気の、気分屋なバヒュムの城跡や、浸食でもすり減らない高さ約2kmの断崖、ブライエス平原などだ。"
  },
  "a50574365e16": {
   "en": "Several houses high up the mountain, with no doors, just holes for windows. Underground tunnels connect everything.",
@@ -313,19 +313,19 @@
  },
  "a67a8a673827": {
   "en": "<strong>Stormwater</strong>: South and east of Triangle.",
-  "t": "<strong>ストームウォーター</strong>：トライアングルの南と東。"
+  "t": "<strong>嵐の水</strong>：トライアングルの南と東。"
  },
  "abc4c2d40ced": {
   "en": "<strong>Hifuna Lakes</strong>: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
-  "t": "<strong>ヒフナ湖群</strong>：ヒフナのまわりの緑がかった湖群。ルークウォーム湖の上手からバッドウォーターまで。"
+  "t": "<strong>ヒフナ湖群</strong>：ヒフナのまわりの緑がかった湖群。ぬるま湖の上手から悪い水まで。"
  },
  "ace8bbbc3695": {
   "en": "Facing the Lishies' overwhelming numbers, the Buhraies terraformed a large section of the plains up off the ground, grinding Finaies bodies into the earth, to create a safe zone; extra earth came from where Lukewarm Lake is now. Around 5,215 B.G., the Finaies retreated after failing to bring the plains down, and humans took control of them when Ganyrami fell (about 0 B.G.). The plains are a cliff about 2 km high on average, which doesn't fall apart through erosion: erosion doesn't affect it, soul energy does.",
-  "t": "リシエスの圧倒的な数に直面して、ブライエスはフィナイエスの体を大地にすりつぶしながら、平原の広い一部を地面から持ち上げて地球化し、安全地帯を作った。余分な土は、今のルークウォーム湖のあたりから持ってきた。5,215 B.G. ごろ、フィナイエスは平原を崩すのに失敗して撤退し、ガニラミが陥落したとき（約 0 B.G.）、人間が平原を支配した。平原は平均約 2 km の高さの崖で、浸食で崩れることはない。浸食ではなく、魂のエネルギーが影響を与えるのだ。"
+  "t": "リシエスの圧倒的な数に直面して、ブライエスはフィナイエスの体を大地にすりつぶしながら、平原の広い一部を地面から持ち上げて地球化し、安全地帯を作った。余分な土は、今のぬるま湖のあたりから持ってきた。5,215 B.G. ごろ、フィナイエスは平原を崩すのに失敗して撤退し、ガニラミが陥落したとき（約 0 B.G.）、人間が平原を支配した。平原は平均約 2 km の高さの崖で、浸食で崩れることはない。浸食ではなく、魂のエネルギーが影響を与えるのだ。"
  },
  "aea4afebd2c4": {
   "en": "<strong>Eastreach</strong>: The east coast, from the Aldemeri headland up to Tastyleaf.",
-  "t": "<strong>イーストリーチ</strong>：東の海岸、アルデメリの岬からテイスティリーフまで。"
+  "t": "<strong>東の水域</strong>：東の海岸、アルデメリの岬からテイスティリーフまで。"
  },
  "af9606a955d7": {
   "en": "Fresh water",
@@ -337,7 +337,7 @@
  },
  "bba70d77e374": {
   "en": "The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it.",
-  "t": "トレリデメ海はウォーターフォールの滝と、その下のフォスト・ランに水を注ぐ。"
+  "t": "トレリデメ海はウォーターフォールの滝と、その下のフォスト川に水を注ぐ。"
  },
  "be7fc9de775e": {
   "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.",
@@ -361,7 +361,7 @@
  },
  "c5e4c6b18f90": {
   "en": "Castle Mood Hostel",
-  "t": "キャッスル・ムード・ホステル"
+  "t": "城の気分ホステル"
  },
  "c83db8a6a1b7": {
   "en": "Aldemeri",
@@ -369,7 +369,7 @@
  },
  "c9ca169cec72": {
   "en": "<strong>Deltamouth</strong>: Where the Shared Delta meets Midwater, off Winga Beak.",
-  "t": "<strong>デルタマウス</strong>：シェアード・デルタがミッドウォーターと出会う所、ウィンガ・ビークの沖。"
+  "t": "<strong>三角州の河口</strong>：共有の三角州が中の水と出会う所、ウィンガ・ビークの沖。"
  },
  "cbfb6e5eccc2": {
   "en": "Salt water",
@@ -413,7 +413,7 @@
  },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",
-  "t": "グッド・ムード・イン"
+  "t": "上機嫌の宿"
  },
  "eb30eb629880": {
   "en": "Getting to one, and then seeing the next one very far off in the distance and deciding to push forward one by one until you arrive at your destination is truly a test of one's willpower... Or brave stupidity.",
@@ -425,14 +425,14 @@
  },
  "f8b2bbe31f89": {
   "en": "<strong>Blood Lakes</strong>: The mountain lakes and streams around Blood, and the lakes to its south-west.",
-  "t": "<strong>ブラッド湖群</strong>：ブラッドのまわりの山の湖と小川、そしてその南西の湖。"
+  "t": "<strong>血の湖群</strong>：ブラッドのまわりの山の湖と小川、そしてその南西の湖。"
  },
  "fb7731b57dc6": {
   "en": "<strong>Forkwaters</strong>: The rivers through the forests west and south of Forway.",
-  "t": "<strong>フォークウォーターズ</strong>：フォーウェイの西と南の森を流れる川。"
+  "t": "<strong>分かれ水</strong>：フォーウェイの西と南の森を流れる川。"
  },
  "fb77513c3d25": {
   "en": "<strong>Shared Delta</strong>: Where those rivers reach the sea at Deltacross.",
-  "t": "<strong>シェアード・デルタ</strong>：それらの川がデルタクロスで海に出る所。"
+  "t": "<strong>共有の三角州</strong>：それらの川がデルタクロスで海に出る所。"
  }
 }
