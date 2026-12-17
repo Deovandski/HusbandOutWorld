@@ -290,7 +290,7 @@ A kingdom, but with power split among four players in three departments:
 - **Soul Energy Department:** the Courtroom Scientist handles security (investigations, guards, etc.).
 - **Economic Department:** the King-Maid handles economic affairs and bookkeeping, oversees the castle maids, and implements deals and writes up their minutes. Frugality is the name of the game. Eiri always meets Sora on Tollday and Sannday to catch up on the incoming flood of paperwork.
 
-The department meeting is held every Freeday, or more often if needed. Like a standup, it brings together Neferteri, Itagiba, Eiri and Kibe: the King-Maid pre-writes the topics, reads them out and records the votes, and the Queen dismisses the meeting. Any of the four can be expelled if the other three agree, and any can retire whenever they want.
+The department meeting is held every Freeday, or more often if needed. Like a standup, it brings together Neferteri, Itagiba, Eiri and Kibe: the King-Maid pre-writes the topics, reads them out and records the votes, and the Queen dismisses the meeting. Any of the four can be expelled if the other three agree, and any can retire whenever they want. By Sanbi Law, only an apprentice can replace a courtroom scientist.
 
 **Succession:** the oldest child is heir by default, but the monarchy can pass over the heir.
 

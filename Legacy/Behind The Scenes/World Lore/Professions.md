@@ -55,7 +55,9 @@
 * **Skill Cost**  
   * Fundamental School  
   * Soul Energy Specialized School  
-  * Tier VI Soul Energy Capabilities.
+  * Tier VI Soul Energy Capabilities.  
+* **Succession**  
+  * Only an apprentice can replace a courtroom scientist. An apprentice can run things while the courtroom scientist keeps the title until the apprentice's training is done (Huneo under Kibe, in Sanbi). A newly named courtroom scientist can act as head before being formally named, and keeps the title while away (Kibe, at Fastwater). (See World Lore Q&A › Lore Consistency, #305.)
 
 # 
 

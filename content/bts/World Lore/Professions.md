@@ -45,6 +45,8 @@ How much of this applies depends on how the kingdom is organized.
 
 **Training:** Fundamental School, Soul Energy School, and Tier VI Soul Energy capabilities.
 
+**Succession:** only an apprentice can replace a courtroom scientist. An apprentice can run things while the courtroom scientist keeps the title until the apprentice's training is done (Huneo under Kibe, in Sanbi). A newly named courtroom scientist can act as head before being formally named, and keeps the title while away (Kibe, at Fastwater).
+
 # King-Maid
 
 **History:** the job started in the Sanbi Kingdom, when great adventurers built castles and needed someone they trusted to help run them.
