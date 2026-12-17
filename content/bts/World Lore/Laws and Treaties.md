@@ -6,7 +6,7 @@ note: a plain-words summary of each law. The full text stays one click away ("Sh
 
 # The Prosperity Treaty (Prosperity Law)
 
-The founding treaty, from 680 A.G., when Paulin of Freeish and three courtroom scientists (Asa the Powerful of Gandew, Adrian of North Tolerideme and Bijura Moacir of Sanbi) overthrew their kingdoms to end the Greed Period. It's built on the Sanbi Kingdom's laws of the time, adapted to create Forway: one administrative body between all the kingdoms, to grow trade, steady relations and share resources against threats from outside and within.
+The founding treaty, from 680 A.G., when three courtroom scientists (Asa the Powerful of Gandew, Adrian of North Tolerideme and Bijura Moacir of Sanbi), carrying on the rebellion Paulin of Freeish started, overthrew their kingdoms to end the Greed Period. It's built on the Sanbi Kingdom's laws of the time, adapted to create Forway: one administrative body between all the kingdoms, to grow trade, steady relations and share resources against threats from outside and within.
 
 In short:
 

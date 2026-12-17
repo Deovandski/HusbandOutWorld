@@ -221,7 +221,7 @@
       * Gandew King was executed in front of everyone. He had a calm, relieved demeanor despite what had happened to him. Only a few people know of his true actions.  
       * Tolerideme King was starved to death  
       * Sanbi King was humiliated in public by being spanked by multiple people. He was then dropped alive into the ocean.  
-  * The overthrow plan succeeded, and the courtroom scientist became the new king.  
+  * The overthrow plan succeeded, and the courtroom scientists became the founders and overseers of the new treaty, never crowned rulers. (See World Lore Q&A › Lore Consistency, #263.)  
   * They crafted the Prosperity Treaty and Forway law to ensure that no more wars would occur between them over greed.  
   * They created a common currency, formalized a calendar that began in the year Ganyrami fell, and developed other tools to bring everyone on the same page and make trading easier.   
   * Embassies were founded soon after, and all ruins/major cities became property of Forway.  

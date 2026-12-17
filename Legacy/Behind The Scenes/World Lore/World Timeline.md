@@ -339,7 +339,7 @@
       * Tolerideme King was starved to death.  
       * Sanbi King was humiliated by being publicly spanked, then dropped alive in the ocean.  
 * **The Prosperity Treaty Period (680 A.G. \- Current)**  
-  * The overthrow plan succeeded, and the courtroom scientists became the new kings.  
+  * The overthrow plan succeeded, and the courtroom scientists became the founders and overseers of the new treaty, never crowned rulers. (See World Lore Q&A › Lore Consistency, #263.)  
   * They crafted the Prosperity Treaty and Forway law to ensure that no more wars would occur over greed.  
   * They created a common currency, formalized a calendar that began in the year Ganyrami fell, and introduced other tools to bring everyone onto the same page and make trade easier.  
     * Adrian helped spur both the Calendar & UOMs.  

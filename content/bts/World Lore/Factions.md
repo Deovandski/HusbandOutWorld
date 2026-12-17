@@ -146,7 +146,7 @@ Built by a small group of Forway's richest people to do all kinds of crazy deeds
 
 There's no official artwork; some people assume this would be it.
 
-A group inside Forway's administration that seeks power by unifying Forway into a single nation, then bringing every leader under its command. Their goal is to usher in a new age of prosperity by finishing what the courtroom scientists started but didn't have the balls to finish: toppling all the kingdoms. Not the same as the Hidden Sorenos, but with somewhat similar goals.
+A group inside Forway's administration that seeks power by unifying Forway into a single nation, then bringing every leader under its command. Their formal goal is to finish what the courtroom scientists started: abolish the kingdoms altogether, one nation under Forway. The scientists toppled the kings in 680 A.G. but stopped short: Forway ended up a controller between the kingdoms, more a united council than a crown, and the Black Sapphires still mean to go all the way. Not the same as the Hidden Sorenos, but with somewhat similar goals.
 
 It was started by three Sapphire adventurers and has since grown to include a couple of Forway City officials. Since their plans move very slowly, they specialize in research into eternal life: whoever is left is mostly focused on keeping their souls alive as long as possible, while some try to crack the truth about the ancient species above Hifuna, make contact with them, or even dominate them (another urban legend, but based in truth).
 

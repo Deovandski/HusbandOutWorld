@@ -102,7 +102,7 @@ Forway City created and standardized the calendar (see the World Timeline). Ever
 | 1. Freeday | Work day | The Freeish Kingdom, which gets the first day of the working week because the rebellion began there |
 | 2. Tollday | Work day | Tolerideme, the second kingdom to join |
 | 3. Sannday | Work day | Sanbi, the third |
-| 4. Gannday | Work day | The Gandew Kingdom, the last kingdom to join |
+| 4. Gannday | Work day | The Gandew Kingdom, the last kingdom to sign the treaty |
 | 5. Forrday | Weekend | Forway ("Forward Day"): all embassies are closed to the public |
 
 The whole calendar, with a day-by-day comparison to the Gregorian calendar, is in the [World Calendar & UOM spreadsheet](Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx).

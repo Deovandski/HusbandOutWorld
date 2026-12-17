@@ -1,6 +1,6 @@
 # **The Prosperity Treaty (Prosperity Law)**
 
-This foundational treaty was introduced in 680 A.G. when Freeish Paulin, alongside three brave courtroom scientists from Gandew (Asa The Powerful), Tolerideme (Adrian from North Tolerideme), & Sanbi (Bijura Moacir) Kingdoms, overthrew their respective kingdoms to stop what is now known as The Greed Period. The law itself was inherited from Sanbi Kingdom’s laws at the time and modified to accommodate the creation of a new administrative entity that would serve as the interface among all kingdoms to increase trade, stabilize relationships, and share resources to combat external and internal threats.
+This foundational treaty was introduced in 680 A.G. when three brave courtroom scientists from Gandew (Asa The Powerful), Tolerideme (Adrian from North Tolerideme), & Sanbi (Bijura Moacir) Kingdoms, carrying on the rebellion Freeish Paulin started, overthrew their respective kingdoms to stop what is now known as The Greed Period. The law itself was inherited from Sanbi Kingdom’s laws at the time and modified to accommodate the creation of a new administrative entity that would serve as the interface among all kingdoms to increase trade, stabilize relationships, and share resources to combat external and internal threats. (See World Lore Q&A › Lore Consistency, #263.)
 
 **Section \#1**
 
