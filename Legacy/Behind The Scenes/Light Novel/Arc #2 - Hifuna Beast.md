@@ -1149,8 +1149,8 @@ TODO: HAVE SOMEONE IN THE WOZEN PARTY THAT BOUNDS WITH HARRY OVER SOME OF THE ST
   * Dad does so. “Let’s deliver to Banhia, and stay the night before making ways to Rebula.”  
   * Adventurer let’s Winga go up. It flies above the trees, looks around, and starts barking repeatedly as it makes its way back. “Speed it up\! There’s something dangerous coming\!”  
   * Dad “I can’t go any faster\!”  
-  * Adventurer “I’m gonna Create Hail.”  
-  * Other adventurer “All right. I will do Decrease Gravity on the cart, then prepare a shock.”  
+  * Adventurer “I’m gonna Ice Create.” (See World Lore Q&A › Lore Consistency, #289.)  
+  * Other adventurer “All right. I will do Gravity Decrease on the cart, then prepare a shock.” (See World Lore Q&A › Lore Consistency, #289.)  
   * They do so. Winga’s voice grows louder, and faster.  
   * Dalila readies a sigil ring. “I wanna do Ice\!”  
   * Adventurer “Fine by me. Make sure to release it after us\!”  

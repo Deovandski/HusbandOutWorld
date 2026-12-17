@@ -323,6 +323,7 @@
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries Interface.  
+    * Humans have the Darfaries nerves inside (enough to cast), but no visible veins; an Arm Light gel makes them show. A rare pure-breed human with no Finaies/Buhraies ancestry, like Fernan, can't use the interface. (See World Lore Q&A › Lore Consistency, #289.)  
   * **Skills**  
     * None
 

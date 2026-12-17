@@ -34,7 +34,7 @@ When a spell is cast, five rings appear around the hand holding it. Each shell h
 
 #### Compound objects
 
-This is where some progress has been made in extending the interface. Nobody has managed to change its OBJECT and VERB structure, but people have packed more information into the object while keeping the casting consistent. Forway hasn't approved a new compound object for sigil rings in a while: there's a single requirement, but it's incredibly tough to meet. Random passersby are asked to use the experimental sigil ring, and if any of them miscasts, the compound object isn't approved.
+This is where some progress has been made in extending the interface. In casual speech people say a spell either way round ("CREATE FIRE" for FIRE CREATE, Vol 3), but the logogram is always OBJECT VERB, and nobody has managed to change that structure, but people have packed more information into the object while keeping the casting consistent. Forway hasn't approved a new compound object for sigil rings in a while: there's a single requirement, but it's incredibly tough to meet. Random passersby are asked to use the experimental sigil ring, and if any of them miscasts, the compound object isn't approved.
 
 #### Casting a spell
 
@@ -62,7 +62,7 @@ Either way, a miscast explodes in soul flame in the caster's hands.
    ![][image4]
 
 3. **Infuse soul energy.** The casting hand takes in energy when the caster "eats" with it. A spell is only stable at a soul energy tier, so energy always fills up to the next tier (after a partial charge, it adds the difference). The energy can come from:
-   - **Someone's soul energy:** when the person touches their middle and ring fingers, the Darfaries veins in their hand light up with soul flame (every race that came after the ancient species has them: Darfaries, Wozefaries, Sorefaries and humans), and the caster's other hand "eats" the flames.
+   - **Someone's soul energy:** when the person touches their middle and ring fingers, the Darfaries veins in their hand light up with soul flame (every race that came after the ancient species has them: Darfaries, Wozefaries, Sorefaries and humans; in humans the nerves are inside, enough to cast, but don't show as veins unless an Arm Light gel brings them out), and the caster's other hand "eats" the flames.
 
      ![][image5]
 

@@ -292,7 +292,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
 
   * “His appearance barely changed\!” Magi grabbed the badge. *Harry Sanbi.*  
   * She touched the badge on him again, but it did not light up at all. She touches a fully healed, but dead Harry. “What’s going on?”  
-  * Magi grabbed the Create Shock spell, and applied on Harry. As Harry came back to life with a large gasp, Magi was quickly getting her bow ready with a cooked arrow towards Harry.   
+  * Magi grabbed the Shock Create spell (See World Lore Q&A › Lore Consistency, #289.), and applied on Harry. As Harry came back to life with a large gasp, Magi was quickly getting her bow ready with a cooked arrow towards Harry.   
   * Magi cooks bow at Harry, He cowers in fear.  
   * Magi “Who are you?”  
   * “De—desmond?”  

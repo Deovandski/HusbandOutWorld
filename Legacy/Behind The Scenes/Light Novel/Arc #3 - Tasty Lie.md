@@ -580,7 +580,7 @@ If one day enough people harasses Deo to finish the story, we will base of these
   * // Describe the busy Forway. People going places, doing things. Harry remembers what July said regarding opportunities out in the world. *What am I even doing here?*  
   * “You fell outta bed or something? Close the window\!” Dalila covers herself with a blanket.  
   * Harry looked at the covered, now near obese Dalila. She moved her hand around, and uncovered her buttocks from underneath the sheets, and laid a massive loud, ripping stencher, then quickly tucked her buttocks back into the sheets, creating a pocket of warmer air untouched by the viles from within a human’s guts.  
-  * “Oww fucking disgusting\!” Hanako quickly woke up, and threw a Create Air Spell towards the window, Harry laughing his ass off, sat down in his bed, and appreciated the moment.   
+  * “Oww fucking disgusting\!” Hanako quickly woke up, and threw a Wind Create Spell towards the window (See World Lore Q&A › Lore Consistency, #289.), Harry laughing his ass off, sat down in his bed, and appreciated the moment.   
   * Mimi, holding a cloth to filter air thus far, looked at the clock shimmering from being hit by sun rays  “SUNNA\!” She took off towards the bathroom, but Hanako caught her midway. “It’s my turn this time\!”  
   * “Lemme go\! Lemme go\!” Mimi is kicking her tiny feet at Hanako’s face.  
   * Suddenly, a sheet went flying up in the air, and Dalila, looking very focused, ran , as fast as she could, towards the bathroom, winning the daily rush. “SUCKERS\!” Dalila’s strained voice propagated through the wall.  
