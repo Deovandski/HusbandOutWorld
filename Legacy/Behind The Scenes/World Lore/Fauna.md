@@ -520,7 +520,8 @@
 * **Habitat**  
   * Nowadays, they only exist within the Gandew Kingdom and out in the wild in the high up mountains that separate the desert (Old Fuhrair)  
   * \~4 km-\~6 km.   
-  * They would suffocate in their own fur at altitudes \< 4km, or the humidity would spoil their fur. They were meant for high altitudes.
+  * They would suffocate in their own fur at altitudes \< 4km, or the humidity would spoil their fur. They were meant for high altitudes.  
+  * Hash Woolies, bigger and tougher, sometimes stray down and drown in the mountain rivers. (See World Lore Q&A › Lore Consistency, #297.)
 
 * ## **Economic Value**
 

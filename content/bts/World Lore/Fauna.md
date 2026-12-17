@@ -219,7 +219,7 @@ Big flying birds that eat Gyut berries, and their meat tastes sweet. They settle
 Created by a Buhraies who fell in love with a Lishie and had to prove himself, with something that would help the Lishies, to be accepted into the mountains. A hybrid of cow and sheep DNA that only thrives at high altitudes, where it's colder and drier. Its milk and wool are a staple of Gandew's economy, and so is its meat, from older females, or males without the best genes or health. When dying or giving birth, it lets out a massive scream that can be heard for kilometers.
 
 - **Inspired by:** Cow & Sheep.
-- **Habitat:** Nowadays they only live in the Gandew Kingdom, and in the wild in the high mountains that border the desert (Old Fuhrair), at about 4 to 6 km. They would suffocate in their own fur at altitudes < 4km, or the humidity would spoil their fur. They were meant for high altitudes.
+- **Habitat:** Nowadays they only live in the Gandew Kingdom, and in the wild in the high mountains that border the desert (Old Fuhrair), at about 4 to 6 km. They would suffocate in their own fur at altitudes < 4km, or the humidity would spoil their fur. They were meant for high altitudes. Hash Woolies, bigger and tougher, sometimes stray down and drown in the mountain rivers.
 - **Tastes like:** Beef with a slight note of mutton.
 - **Food:** About 18 kg of Domar Carbey a day, plus about 2 kg of Gyut berries for richer milk; about 20 kg of Carbey a day for meat production.
 - **Intelligence:** Cow.

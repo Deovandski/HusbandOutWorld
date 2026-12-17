@@ -36,11 +36,12 @@
 * **Website Description**  
   * ?  
 * **Isekai History**  
-  * Bigger & more veracious version of {Fauna}, {Beasts}, {Races} that lived in the Hifuna for long enough.  
+  * Bigger & more veracious version of {Fauna}, {Beasts}, {Races} that lived in or near the Hifuna, or picked up its radiation through the water and food chain. (See World Lore Q&A › Lore Consistency, #297.)  
   * Usually with fallen hair, bigger size, some body parts bigger/smaller than others.  
   * Radiation poisoning on Hifuna land leeched into the ocean, mostly the ocean to the right (east) of Hifuna, and over time it spread through the ecosystem. Nothing controls who goes in or out of Hifuna, so Hifuna is in part responsible for species developing Hash variants far from it.  
   * Any Fauna, fish included, and Flora too, can get the mutation. It is more rare the farther away you are from Hifuna. (See World Lore Q&A › Sinoi the Fisherman, Q6.)  
   * Hash Flora is unfit to eat, like Hash meat. (See World Lore Q&A › Sinoi the Fisherman, Q6.)  
+  * Old, heavily irradiated Hash creatures can detonate at the end of their life. Adventurers call them "Hifuna beasts". (See World Lore Q&A › Lore Consistency, #297.)  
   * Hash fish keep to the night, and nobody buys them as food.  
   * A Hash fish is about twice the size of the plain fish, and it bites the same all year. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * Some markets buy one as a trophy. A Cruro will barter for a Hash fish, at about half the worth of the plain fish: not every Cruro wants to eat it.  
@@ -49,7 +50,8 @@
 * **Scientific History**  
   * Radiation Mutation  
 * **Habitat**  
-  * Hifuna, while some make their way down to lower terrains and cause havoc
+  * Hifuna, while some make their way down to lower terrains and cause havoc  
+  * The waters too, by Land › Water Regions' Hash bands: rarer the farther from Hifuna. (See World Lore Q&A › Lore Consistency, #297.)
 
 * ## **Economic Value**
 
@@ -60,6 +62,7 @@
       * Hash creatures damage the ecology. One of the main reasons Forway pays for Hash fish, and for getting rid of Hash land creatures, is to preserve the peace and the ecology so that hunters and fishermen can continue their thing.  
       * Each embassy posts its own bounties on Hash creatures every day, paid on proof. It's not uncommon that adventurers also fish for Hash fish, especially the big ones lurking. (See World Lore Q&A › Sinoi the Fisherman, P2 and P5.)  
       * A piece of a drowned Hash creature snagged on a fishing line, such as a Hash Wooly tuft, a Hash Winga feather or a Hash Egua hoof, counts as proof for those bounties like any other piece. (See World Lore Q&A › Sinoi the Fisherman, Q16.)  
+      * Hash Woolies, bigger and tougher, sometimes stray down and drown in the mountain rivers. (See World Lore Q&A › Lore Consistency, #297.)  
     * **Cost**  
       * See Embassy Quests for more details.  
     * **Visual Reference**  
