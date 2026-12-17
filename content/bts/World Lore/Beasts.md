@@ -26,16 +26,18 @@ Beasts by tier:
 
 # Hash {X}
 
-A bigger, more voracious version of any fauna, beast or race that has lived in Hifuna long enough: usually with hair fallen out, a bigger size, and some body parts bigger or smaller than others.
+A bigger, more voracious version of any fauna, beast or race that has lived in or near Hifuna, or picked up its radiation through the water and food chain: usually with hair fallen out, a bigger size, and some body parts bigger or smaller than others.
 
 Radiation poisoning on Hifuna land also leeched into the ocean, mostly the ocean to the right (east) of Hifuna, and over time it spread through the ecosystem. Nothing controls who goes in or out of Hifuna, so Hifuna is in part responsible for species developing Hash variants far from it. Any fauna, fish included, and flora too, can get the mutation; it's rarer the farther away you are from Hifuna. Hash flora is unfit to eat, like Hash meat.
+
+Old, heavily irradiated Hash creatures can detonate at the end of their life; adventurers call them "Hifuna beasts".
 
 Hash fish keep to the night, are about twice the size of the plain fish, bite the same all year, and nobody buys them as food. Some markets buy one as a trophy, and a Cruro will barter for a Hash fish at about half the worth of the plain fish: not every Cruro wants to eat it. A handful of Hash fish and creatures get to legend status for a reason; the True Sanbi King is a legend of its own.
 
 Hash flora that grows by the water ends up in it, and fishermen pull it up on their lines: the Hash Rakuja vine, the Hash Cocona, the Hash Steen stick and the Hash Lakata cap. They're unfit to eat like all Hash flora, so only scientists buy them, as curios.
 
 - **Inspired by:** Radiation mutation.
-- **Habitat:** Hifuna, though some make their way down to lower ground and cause havoc.
+- **Habitat:** Hifuna, though some make their way down to lower ground and cause havoc; and the waters, by the Hash bands of [Land › Water Regions](/lore/lands/#water-regions): rarer the farther from Hifuna.
 - **Tastes like:** The originating species, gone bad: it smells rotten, metallic, bloody, burnt, grassy and generally off, and tastes of sulfur, singed hair, burnt feathers, burnt oil and rancid fat. The meat can turn green, brown, red or yellow, and some gives off a yellow, saliva-like ooze. (Real-world comparison: this is how irradiated food has been described; see the [Center for Food Safety report](https://www.centerforfoodsafety.org/files/food_irradiation_gross_failure.pdf).)
 - **Food:** The same as the originating species; often other Hifuna species, which build up radiation.
 - **Intelligence:** Often ~50% of the original intelligence, but far more dangerous. They are also more aggressive, even species that are usually defensive or friendly.
@@ -46,7 +48,7 @@ Hash flora that grows by the water ends up in it, and fishermen pull it up on th
 
 #### Economic value
 
-- **Extermination**: Usually one piece (often the head) is torn off and brought back as proof of the hunt, because the meat and other body parts are usually too irradiated to be of any use. Hash creatures damage the ecology: one of the main reasons Forway pays for Hash fish, and for getting rid of Hash land creatures, is to preserve the peace and the ecology so that hunters and fishermen can continue their thing. Each embassy posts its own bounties on Hash creatures every day, paid on proof, and it's not uncommon for adventurers to fish for Hash fish too, especially the big ones lurking. A piece of a drowned Hash creature snagged on a fishing line, such as a Hash Wooly tuft, a Hash Winga feather or a Hash Egua hoof, counts as proof for those bounties like any other piece. See Embassy Quests for more details.
+- **Extermination**: Usually one piece (often the head) is torn off and brought back as proof of the hunt, because the meat and other body parts are usually too irradiated to be of any use. Hash creatures damage the ecology: one of the main reasons Forway pays for Hash fish, and for getting rid of Hash land creatures, is to preserve the peace and the ecology so that hunters and fishermen can continue their thing. Each embassy posts its own bounties on Hash creatures every day, paid on proof, and it's not uncommon for adventurers to fish for Hash fish too, especially the big ones lurking. A piece of a drowned Hash creature snagged on a fishing line, such as a Hash Wooly tuft, a Hash Winga feather or a Hash Egua hoof, counts as proof for those bounties like any other piece (Hash Woolies, bigger and tougher, sometimes stray down and drown in the mountain rivers). See Embassy Quests for more details.
 
   ![][image1]
 
