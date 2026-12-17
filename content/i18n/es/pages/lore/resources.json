@@ -115,6 +115,10 @@
   "en": "A Tier I worker (master level) saving half their pay needs, on average, about 450 working days for a full iron set, 660 for steel, 310 for Bone Wood, 260 for chitin and about 150 for Tibou or leather. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Equipment Price Calculator).",
   "t": "Un trabajador de Nivel I (de nivel maestro) que ahorre la mitad de su paga necesita, de media, unos 450 días de trabajo para una armadura completa de hierro, 660 para la de acero, 310 para la de Bone Wood, 260 para la de quitina y unos 150 para la de Tibou o de cuero. Ver la <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">hoja de cálculo de Economía</a> (Equipment Price Calculator)."
  },
+ "28bd38d3650b": {
+  "en": "<strong>Carved Fish</strong> A wooden fish, carved and painted like a fish from the waters where it was made: a Sanbi in Sanbi, Tastyleaf, Triangle and Endlessfog, a Karkoi in Deltacross, a Kasabodi around Ganyrami Bay, a Hotasol in Freeish, a Zanfuku in Blood and Sweetlake, a Trutawa in Tolerideme, Waterfall and Wingarest, a Rakili in Midridge. Children collect them from every place their parents go.",
+  "t": "<strong>Pez tallado</strong> Un pez de madera, tallado y pintado como un pez de las aguas donde se hizo: un Sanbi en Sanbi, Tastyleaf, Triangle y Endlessfog, un Karkoi en Deltacross, un Kasabodi alrededor de la bahía de Ganyrami, un Hotasol en Freeish, un Zanfuku en Blood y Sweetlake, un Trutawa en Tolerideme, Waterfall y Wingarest, un Rakili en Midridge. Los niños los coleccionan de cada lugar al que van sus padres."
+ },
  "2ac93d2e4e96": {
   "en": "Toothpaste",
   "t": "Pasta de dientes"
@@ -250,6 +254,10 @@
  "4d76a703efd4": {
   "en": "Writing Stick",
   "t": "Writing Stick"
+ },
+ "4d80541c1dd4": {
+  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. It's lit by the salt and the water together, so a splash of ocean water is the quickest way to get one going, and, like the stone in water, a lit lamp keeps beasts away wherever it's carried.",
+  "t": "Una fost stone del tamaño de un puño en una caja de cristal y madera con una abertura arriba. En contacto con agua salada, brilla más que una vela (en Vraki no existen las velas, ni tampoco las lámparas de aceite). La piedra dura cerca de un año si se usa sobre todo de noche. Una lámpara de fost grande y nueva es inusualmente brillante (como la consulta de un dentista) y puede costar tanto como un puñado de amethysts, un precio muy alto para la gente corriente. Se enciende con la sal y el agua juntas, así que un chorro de agua de mar es la forma más rápida de ponerla en marcha y, como la piedra en el agua, una lámpara encendida aleja a las bestias allá donde se lleve."
  },
  "4e1b41ea022a": {
   "en": "None. A good story, and worth about nothing.",
@@ -391,6 +399,14 @@
   "en": "Jewelry, cheap but sellable.",
   "t": "Joya, barata pero vendible."
  },
+ "68a9f56b2362": {
+  "en": "Cost/Item",
+  "t": "Coste/unidad"
+ },
+ "68fd25690aaf": {
+  "en": "~18 Pearls",
+  "t": "~18 Pearls"
+ },
  "69f060ea9f2e": {
   "en": "Usually iron or another metal that can withstand the water pressure. Pull it, and water flows from the pipe.",
   "t": "Normalmente de hierro u otro metal que aguante la presión del agua. Tiras de ella, y el agua sale de la tubería."
@@ -402,6 +418,10 @@
  "6b0c0b7d6913": {
   "en": "Leather",
   "t": "Cuero"
+ },
+ "6c9fce1f654b": {
+  "en": "Cloth, Thread, Stuffing",
+  "t": "Tela, hilo, relleno"
  },
  "6db928e70a71": {
   "en": "Girdol flowers (See Flora &gt; Girdol) steeped at a road fire or an inn. Lemony and soothing for the stomach, but too much makes you sick.",
@@ -567,6 +587,10 @@
   "en": "None. Worth nothing, but the water is cleaner without it.",
   "t": "Nada. No vale nada, pero el agua está más limpia sin él."
  },
+ "93a0749ac499": {
+  "en": "<strong>Rag Doll</strong> A cloth doll dressed in the clothing of where it was made (see each city's and kingdom's Clothing): fish leather and a sailor bandana in Sanbi, Croro leather in Tastyleaf, triangle cuts in Triangle, white with colored embroidery in Freeish, colorful layers and a hat in Tolerideme, warm-weather hunting clothes in Blood, light and simple clothes for the muggy forest in Ganyrami, a heavy overdress in Gandew, Egyptian-themed clothes in Sundeath, a mix of every kingdom in Forway.",
+  "t": "<strong>Muñeca de trapo</strong> Una muñeca de tela vestida con la ropa del lugar donde se hizo (ver la Ropa de cada ciudad y reino): cuero de pescado y un pañuelo de marinero en Sanbi, cuero de Croro en Tastyleaf, cortes triangulares en Triangle, blanco con bordados de colores en Freeish, capas de colores y un sombrero en Tolerideme, ropa de caza para el calor en Blood, ropa ligera y sencilla para el bosque bochornoso en Ganyrami, un sobrevestido pesado en Gandew, ropa de estilo egipcio en Sundeath, una mezcla de todos los reinos en Forway."
+ },
  "9500b232835e": {
   "en": "A full set of armor (helmet, chest, arms and legs), materials alone, shipping included, in Pearls, from the cheapest region to the most expensive:",
   "t": "Una armadura completa (casco, pecho, brazos y piernas), solo los materiales, envío incluido, en Pearls, de la región más barata a la más cara:"
@@ -599,6 +623,10 @@
   "en": "Natural &amp; Crafted Resources · #HusbandOutWorld",
   "t": "Recursos naturales &amp; fabricados · #HusbandOutWorld"
  },
+ "9b4f3b06db02": {
+  "en": "54 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "Hay 54 entradas más de esta página que solo están en <button class=\"linklike\" data-go-bts>Entre bastidores</button>."
+ },
  "9cb39c0f7a1e": {
   "en": "Half-eaten Fish",
   "t": "Pez a medio comer"
@@ -630,6 +658,10 @@
  "a6c4186ee9cf": {
   "en": "~20–40 Pearls a bottle",
   "t": "~20–40 Pearls la botella"
+ },
+ "a6f099cb8b75": {
+  "en": "<strong>Salt and water together:</strong> neither works alone. Ocean water already holds both, so filling a lamp with seawater is the quickest way to get a fost stone glowing.",
+  "t": "<strong>Sal y agua juntas:</strong> ninguna funciona sola. El agua del mar ya tiene ambas, así que llenar una lámpara con agua de mar es la forma más rápida de hacer brillar una piedra fost."
  },
  "a709ff5b2aa3": {
   "en": "~35 Pearls",
@@ -803,6 +835,10 @@
   "en": "A set of false teeth, found in a Tainhamu's pouch when the fish is cleaned (See Fauna &gt; Tainhamu).",
   "t": "Una dentadura postiza, encontrada en la bolsa de una Tainhamu al limpiar el pez (Ver Fauna › Tainhamu)."
  },
+ "d0aade7c3048": {
+  "en": "Wood, Ink/Dye",
+  "t": "Madera, tinta/tinte"
+ },
  "d0ae9aaba06a": {
   "en": "Morika’s Armor",
   "t": "La armadura de Morika"
@@ -902,6 +938,10 @@
  "e91e014ba04b": {
   "en": "Rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.",
   "t": "Untado en un carrete de pesca, mantiene el frío fuera del sedal, así que pescar en la nieve no es más difícil de lo normal."
+ },
+ "e97de8446607": {
+  "en": "Toys",
+  "t": "Juguetes"
  },
  "e9a14adf2735": {
   "en": "Full set",
