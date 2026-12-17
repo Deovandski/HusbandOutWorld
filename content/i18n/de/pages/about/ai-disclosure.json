@@ -249,7 +249,7 @@
  },
  "962998685a9c": {
   "en": "Deovandski's idea (#202), his Time Keeper illustration, and his workbook <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (human).",
-  "t": "Deovandskis Idee (#202), seine Time-Keeper-Illustration und seine Arbeitsmappe <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (menschlich)."
+  "t": "Deovandskis Idee (#202), seine Zeitmesser-Illustration und seine Arbeitsmappe <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (menschlich)."
  },
  "98412b1e23d5": {
   "en": "Written by the AI: the page map that says which blog page and which original doc make up each website page.",
@@ -265,7 +265,7 @@
  },
  "9ca69d320cf2": {
   "en": "<a href=\"content/families.json\">content/families.json</a>, the badge names, Family lines and family trees on the <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Characters</a> page",
-  "t": "<a href=\"content/families.json\">content/families.json</a>, die Namen auf den Marken, die Familienzeilen und die Stammbäume auf der Seite <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Figuren</a>"
+  "t": "<a href=\"content/families.json\">content/families.json</a>, die Namen auf den Ausweisen, die Familienzeilen und die Stammbäume auf der Seite <a href=\"https://www.husbandoutworld.com/lore/characters/\" rel=\"noopener\">Figuren</a>"
  },
  "9e5e679f9117": {
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
@@ -285,7 +285,7 @@
  },
  "a3d5c50e1eed": {
   "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
-  "t": "<strong>Von der KI entworfen, mit seinen Änderungen.</strong> Die Umrisse sind Daten, die die Seite über die unveränderte Weltkarte zeichnet, kein neues Bild: Seen und Flüsse wurden anhand der Farbe am Wasser der Karte nachgezogen, die Meeresgrenzen sind gerade Linien auf halbem Weg zwischen den Regionen, und die Hifuna-Seen sind eine Zone, die er beschrieben hat. Tolerideme-Meer, Freeish-Bucht, Midridge-Teiche und Hifuna-Seen sind seine Namen; die übrigen Namen, die die Weltlore noch nicht hatte, die Grenzen und die Hash-Bänder waren Vorschläge der KI, die er am 2026-12-06 mit Änderungen genehmigt hat (Aldemeri Reach, vier verschobene Bänder). Seine Antworten stehen in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>."
+  "t": "<strong>Von der KI entworfen, mit seinen Änderungen.</strong> Die Umrisse sind Daten, die die Seite über die unveränderte Weltkarte zeichnet, kein neues Bild: Seen und Flüsse wurden anhand der Farbe am Wasser der Karte nachgezogen, die Meeresgrenzen sind gerade Linien auf halbem Weg zwischen den Regionen, und die Hifuna-Seen sind eine Zone, die er beschrieben hat. Tolerideme-Meer, Freeish-Bucht, Midridge-Teiche und Hifuna-Seen sind seine Namen; die übrigen Namen, die die Weltlore noch nicht hatte, die Grenzen und die Hash-Bänder waren Vorschläge der KI, die er am 2026-12-06 mit Änderungen genehmigt hat (Aldemeri-Arm, vier verschobene Bänder). Seine Antworten stehen in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>."
  },
  "a4c92bca57be": {
   "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
@@ -333,7 +333,7 @@
  },
  "beebd7043e2f": {
   "en": "The Time Keeper in the corner of every page (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)",
-  "t": "Der Time Keeper in der Ecke jeder Seite (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
+  "t": "Der Zeitmesser in der Ecke jeder Seite (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
  },
  "c39f6c800ffc": {
   "en": "content/summaries.json",
@@ -377,7 +377,7 @@
  },
  "e2b8447ce8be": {
   "en": "<strong>Coded by the AI.</strong> The half timehunks, the hours each compares to and their colours (sampled from the colour strips pictured in the workbook) are read from the workbook at every build. The picture is his own; the page only draws a light over the half timehunk it is showing and dims the rest, which is not part of the picture. Which half timehunk is \"now\" comes from the reader's own clock. The AI wrote the panel's words and the picture's alt text. At Deovandski's request (#216) the build also publishes it for his other sites (<code>/data/time-keeper.html</code>, one per language, and <code>/data/time-keeper.json</code>), from the same markup and workbook; the minute each half timehunk begins in the data file is worked out by the build (sixteen even parts from 6am), beside the workbook's own wording.",
-  "t": "<strong>Von der KI programmiert.</strong> Die halben Timehunks, die Stunden, denen jede entspricht, und ihre Farben (aus den in der Arbeitsmappe abgebildeten Farbstreifen entnommen) werden bei jedem Build aus der Arbeitsmappe gelesen. Das Bild ist sein eigenes; die Seite legt nur ein Licht über die halbe Timehunk, die sie zeigt, und dunkelt den Rest ab, was nicht Teil des Bildes ist. Welche halbe Timehunk „jetzt“ ist, ergibt sich aus der eigenen Uhr der Lesenden. Die Wörter des Panels und den Alternativtext des Bildes hat die KI geschrieben. Auf Deovandskis Wunsch (#216) veröffentlicht der Build ihn auch für seine anderen Seiten (<code>/data/time-keeper.html</code>, eine pro Sprache, und <code>/data/time-keeper.json</code>), aus demselben Markup und derselben Arbeitsmappe; die Minute, zu der jede halbe Timehunk in der Datendatei beginnt, berechnet der Build (sechzehn gleiche Teile ab 6 Uhr morgens), neben der Formulierung der Arbeitsmappe selbst."
+  "t": "<strong>Von der KI programmiert.</strong> Die halben Timehunks, die Stunden, denen jede entspricht, und ihre Farben (aus den in der Arbeitsmappe abgebildeten Farbstreifen entnommen) werden bei jedem Build aus der Arbeitsmappe gelesen. Das Bild ist sein eigenes; die Seite legt nur ein Licht über den halben Timehunk, die sie zeigt, und dunkelt den Rest ab, was nicht Teil des Bildes ist. Welcher halbe Timehunk „jetzt“ ist, ergibt sich aus der eigenen Uhr der Lesenden. Die Wörter des Panels und den Alternativtext des Bildes hat die KI geschrieben. Auf Deovandskis Wunsch (#216) veröffentlicht der Build ihn auch für seine anderen Seiten (<code>/data/time-keeper.html</code>, eine pro Sprache, und <code>/data/time-keeper.json</code>), aus demselben Markup und derselben Arbeitsmappe; die Minute, zu der jeder halbe Timehunk in der Datendatei beginnt, berechnet der Build (sechzehn gleiche Teile ab 6 Uhr morgens), neben der Formulierung der Arbeitsmappe selbst."
  },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",
@@ -397,7 +397,7 @@
  },
  "f5234aaefa0e": {
   "en": "Eight Behind The Scenes docs: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (human).",
-  "t": "Acht Dokumente aus Behind The Scenes: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (menschlich)."
+  "t": "Acht Dokumente aus Hinter den Kulissen: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (menschlich)."
  },
  "f7dd5c66e939": {
   "en": "The short version",
