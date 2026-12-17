@@ -821,7 +821,7 @@ He worked in Sundeath for a while and published a few books nobody seemed to car
 
 He stumbled into work at a brewery, where [Itagiba](#itagiba-sanbi-royal) came over to talk after seeing his crazy setup; one thing led to another, and Gabiro decided to start a new life in the Sanbi Kingdom (he met Itagiba in 1013 A.G. and moved to Sanbi in 1015 A.G.). He became one of the greatest scientists of the past centuries, at the cost of keeping everyone at a distance. He has been researching the soul to recreate that same Wozefaries, Asuka, but with her memories manipulated so that she loves him. He never had a wife or kids, and has no wish to, since there's only one person he loves.
 
-A loud-mouthed prick who only cared about himself; [Harry](#harry-sanbi) never met him. After the "silent" explosion in one of the castle towers, he later turned into a Fanchaki during a White Fire event. Researchers are digging through his published works to understand his soul research; some have figured out he was trying to reshape a soul to behave and look exactly as wanted, and suspect [Neferteri](#neferteri-sanbi-royal) directed it.
+A loud-mouthed prick who only cared about himself; [Harry](#harry-sanbi) never met him. After the "silent" explosion in one of the castle towers, he later turned into a Fanchaki during a White Fire event: his soul was split, part going into Harry and the rest into the fanchaki Fanbiro (Vol 2). Researchers are digging through his published works to understand his soul research; some have figured out he was trying to reshape a soul to behave and look exactly as wanted, and suspect [Neferteri](#neferteri-sanbi-royal) directed it.
 
 - **Race:** human, with Wozefaries.
 - **Birthday:** 937 A.G. Paulin 78th.
