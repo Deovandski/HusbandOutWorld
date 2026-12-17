@@ -689,12 +689,12 @@
 
     * Where ships get built & repaired
 
-  * ### **Old Wharf (\#?)**
+  * ### **Old Wharf (\#8)**
 
     * Old dock, now used chiefly by smaller boats to be taken ashore and some Eguas as they enter/leave the river.  
     * Common place for Soul Send Away ceremonies.
 
-  * ### **Ungady’s factory (\#?)**
+  * ### **Ungady’s factory (\#9)**
 
     * Not far from Old Wharf. Most are known for making Deep blue non-explosive nari bombs.
 

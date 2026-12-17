@@ -107,6 +107,10 @@ A place to sleep at pearl level (a hostel or cheap hotel). The people that were 
 
 The Buhraies took earth from here to build up the Buhraies Plains, and made an underground structure that pipes the lake's water into Wingarest. Also known as Lukewarm Lake, Buhraies Lake or Buhraies Lukewarm Lake. Known for its Fihi, which developed a taste for human flesh.
 
+**Points of interest:**
+
+- **Shore Cast Inn:** a road inn on the lake shore, along the road from Forway, at road circle 69. Guests fish from the shore, and yes, the Fihi has taken someone nearby. The hotel has houses above the water, so you can fish from your room.
+
 **Visual reference:**
 
 ![][image12]
