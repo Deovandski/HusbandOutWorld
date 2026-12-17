@@ -249,7 +249,7 @@
  },
  "962998685a9c": {
   "en": "Deovandski's idea (#202), his Time Keeper illustration, and his workbook <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (human).",
-  "t": "Deovandski का विचार (#202), उनका टाइम कीपर चित्र, और उनकी वर्कबुक <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (मानवीय)।"
+  "t": "Deovandski का विचार (#202), उनका समयपाल चित्र, और उनकी वर्कबुक <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\">World Calendar &amp; UOM.xlsx</a> (मानवीय)।"
  },
  "98412b1e23d5": {
   "en": "Written by the AI: the page map that says which blog page and which original doc make up each website page.",
@@ -285,7 +285,7 @@
  },
  "a3d5c50e1eed": {
   "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
-  "t": "<strong>AI ने मसौदा बनाया, उनके बदलावों के साथ।</strong> रूपरेखाएँ वह डेटा हैं जो पेज बिना बदले विश्व नक़्शे के ऊपर बनाता है, कोई नई तस्वीर नहीं: झीलें और नदियाँ नक़्शे के पानी को रंग से रेखांकित करके बनाई गईं, समुद्री सीमाएँ क्षेत्रों के बीचोबीच सीधी रेखाएँ हैं, और हिफ़ूना झीलें उनका बताया एक क्षेत्र है। टॉलरिडीम सागर, फ़्रीइश खाड़ी, मिडरिज तालाब और हिफ़ूना झीलें उनके नाम हैं; बाक़ी नाम जो दुनिया की कहानी में पहले से नहीं थे, सीमाएँ और हैश पट्टियाँ AI के प्रस्ताव थे, जिन्हें उन्होंने 2026-12-06 को बदलावों के साथ मंज़ूर किया (अल्डेमेरी रीच, चार पट्टियाँ खिसकाई गईं)। उनके जवाब <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code> में हैं।"
+  "t": "<strong>AI ने मसौदा बनाया, उनके बदलावों के साथ।</strong> रूपरेखाएँ वह डेटा हैं जो पेज बिना बदले विश्व नक़्शे के ऊपर बनाता है, कोई नई तस्वीर नहीं: झीलें और नदियाँ नक़्शे के पानी को रंग से रेखांकित करके बनाई गईं, समुद्री सीमाएँ क्षेत्रों के बीचोबीच सीधी रेखाएँ हैं, और हिफ़ूना झीलें उनका बताया एक क्षेत्र है। टॉलरिडीम सागर, फ़्रीइश खाड़ी, मिडरिज तालाब और हिफ़ूना झीलें उनके नाम हैं; बाक़ी नाम जो दुनिया की कहानी में पहले से नहीं थे, सीमाएँ और हैश पट्टियाँ AI के प्रस्ताव थे, जिन्हें उन्होंने 2026-12-06 को बदलावों के साथ मंज़ूर किया (अल्डेमेरी पाट, चार पट्टियाँ खिसकाई गईं)। उनके जवाब <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code> में हैं।"
  },
  "a4c92bca57be": {
   "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
@@ -333,7 +333,7 @@
  },
  "beebd7043e2f": {
   "en": "The Time Keeper in the corner of every page (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)",
-  "t": "हर पेज के कोने में टाइम कीपर (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
+  "t": "हर पेज के कोने में समयपाल (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
  },
  "c39f6c800ffc": {
   "en": "content/summaries.json",
@@ -377,7 +377,7 @@
  },
  "e2b8447ce8be": {
   "en": "<strong>Coded by the AI.</strong> The half timehunks, the hours each compares to and their colours (sampled from the colour strips pictured in the workbook) are read from the workbook at every build. The picture is his own; the page only draws a light over the half timehunk it is showing and dims the rest, which is not part of the picture. Which half timehunk is \"now\" comes from the reader's own clock. The AI wrote the panel's words and the picture's alt text. At Deovandski's request (#216) the build also publishes it for his other sites (<code>/data/time-keeper.html</code>, one per language, and <code>/data/time-keeper.json</code>), from the same markup and workbook; the minute each half timehunk begins in the data file is worked out by the build (sixteen even parts from 6am), beside the workbook's own wording.",
-  "t": "<strong>कोड AI ने लिखा।</strong> आधे टाइमहंक, हर एक जिन घंटों से मेल खाता है, और उनके रंग (वर्कबुक में बनी रंग-पट्टियों से लिए गए) हर बिल्ड पर वर्कबुक से पढ़े जाते हैं। तस्वीर उनकी अपनी है; पेज बस जो आधा टाइमहंक दिखा रहा है उस पर रोशनी डालता है और बाक़ी को धीमा करता है, जो तस्वीर का हिस्सा नहीं है। कौन-सा आधा टाइमहंक \"अभी\" है, यह पाठक की अपनी घड़ी से तय होता है। पैनल के शब्द और तस्वीर का वैकल्पिक पाठ AI ने लिखा। Deovandski के अनुरोध पर (#216) बिल्ड इसे उनकी दूसरी साइटों के लिए भी उसी मार्कअप और वर्कबुक से प्रकाशित करता है (<code>/data/time-keeper.html</code>, हर भाषा के लिए एक, और <code>/data/time-keeper.json</code>); डेटा फ़ाइल में हर आधा टाइमहंक जिस मिनट शुरू होता है, वह बिल्ड ने निकाला है (सुबह 6 बजे से सोलह बराबर हिस्से), वर्कबुक के अपने शब्दों के साथ।"
+  "t": "<strong>कोड AI ने लिखा।</strong> आधे timehunk, हर एक जिन घंटों से मेल खाता है, और उनके रंग (वर्कबुक में बनी रंग-पट्टियों से लिए गए) हर बिल्ड पर वर्कबुक से पढ़े जाते हैं। तस्वीर उनकी अपनी है; पेज बस जो आधा timehunk दिखा रहा है उस पर रोशनी डालता है और बाक़ी को धीमा करता है, जो तस्वीर का हिस्सा नहीं है। कौन-सा आधा timehunk \"अभी\" है, यह पाठक की अपनी घड़ी से तय होता है। पैनल के शब्द और तस्वीर का वैकल्पिक पाठ AI ने लिखा। Deovandski के अनुरोध पर (#216) बिल्ड इसे उनकी दूसरी साइटों के लिए भी उसी मार्कअप और वर्कबुक से प्रकाशित करता है (<code>/data/time-keeper.html</code>, हर भाषा के लिए एक, और <code>/data/time-keeper.json</code>); डेटा फ़ाइल में हर आधा timehunk जिस मिनट शुरू होता है, वह बिल्ड ने निकाला है (सुबह 6 बजे से सोलह बराबर हिस्से), वर्कबुक के अपने शब्दों के साथ।"
  },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",
