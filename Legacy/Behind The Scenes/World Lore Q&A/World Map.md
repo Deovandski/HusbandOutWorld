@@ -46,6 +46,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M17 | Places to sleep, and no Fuhrair Embassy | Applied |
 | M18 | The Dead Wozen to the east, and the missing Sanbi places | Applied; the X/Y are a first pass |
 | M19 | Midridge, a village north-west of Freeish | Applied |
+| M20 | Sanbi East, Dead Fish and Green Sea follow Vol 3's signpost | Applied; the X/Y are a first pass |
 
 ---
 
@@ -560,3 +561,16 @@ GitHub issue #240. On 2026-12-12 Deovandski added a village, with its point pick
 - `content/world-map.json` › places: Midridge, a village, at his X/Y (952, 1239), with the id `midridge`. On the map it sits at the edge of the forest north-west of Freeish, near the small lakes to its west.
 - `Villages.md` › Freeish Region: a new entry, Midridge: "A village north-west of Freeish. Nothing special about it, other than being a good place for fishing enthusiasts." Like the other villages there, it has no Website Description, so the map's dialog says its entry is in Behind The Scenes.
 - In the same PR, at his word, Cocona Island got its inn, Cocona Inn (amethyst level), with a point on the map: see [Places to Sleep](Places%20to%20Sleep.md) › Q64.
+
+---
+
+## M20. Sanbi East, Dead Fish and Green Sea follow Vol 3's signpost
+
+Lore Consistency, GitHub issue #278 (item 1). Vol 3's signpost (Paulin 83rd, Arukia riding from the hideout near Dead Fish) says: "She would reach Sanbi East in two largeadis if she kept going forward. Turning right would take her to Sanbi in eleven largeadis. Turning back would take her back to Dead Fish, now twenty-five largeadis away. Turning left would take her to Green Sea, a whopping sixteen largeadis away." On the map, Sanbi East was about 112 pixels from Sanbi, and Dead Fish lay north of Sanbi East rather than behind it on one road.
+
+**His answer** (2026-12-17, in the chat): move the points. Vol 3 wins, so the three sit within ~40 km of Sanbi along one road, in the signpost's order. The text stays.
+
+**Applied**
+- `content/world-map.json` › places, measured from the signpost's fork just outside Sanbi's east wall, at 1.5 km a pixel: Sanbi East (2500, 977), 2 km ahead; Dead Fish (2500, 957), 25 km back to the north; Green Sea (2511, 974), 16 km to the left (east). Sanbi's wall is about 11 km to the right (west). They were at (2507, 972), (2510, 949) and (2526, 987).
+- The X/Y are a first pass by the AI; move them with the X/Y picker if the villages sit elsewhere on the art.
+

@@ -204,7 +204,7 @@ The same as the Darfaries': born from the crossbreeding of Lishies and Buhraies 
   - ~150 A.G.: Whiteland was discovered.
   - 270 to 380 A.G.: humans helped free Sundeath from the ancient species, and it became a refuge from the skirmishes between the human kingdoms. Wozefaries and Sorefaries slowly spread through the kingdoms, though many people were racist toward them and most were slaves; some began changing public opinion by using their abilities and Soul Energy to help.
   - ~420 A.G.: Newland was discovered.
-  - ~470 A.G.: a past Sanbi King decided to build a city at the Waterfall, then a small village, as a war measure against Tolerideme: flooding them, which somewhat worked.
+  - ~470 A.G.: a past Sanbi King decided to build a city at the Waterfall, then a small village, as a war measure against Tolerideme: flooding them, which somewhat worked. The works upstream forced the river around Tolerideme to act like a reservoir and flood their farmland.
   - ~490 A.G.: Old Fuhrair became a mining town.
   - 570 A.G.: the Kingdom of Tolerideme was winning its war against Sanbi, so it marched on Gandew, and a great war between the three kingdoms began. Flatland became a resting spot for soldiers, especially for exchanging information. The Darfaries were now as flexible as humans in warfare, so it wasn't easy; wars kept coming one after another, mostly ending in stalemates.
   - ~570 A.G.: Endlessfog and Triangle City grew with all the people fleeing the wars, and so did what is now the Freeish Kingdom. Blood City grew out of a village full of hunters, and Deltacross grew from the constant flow of people traveling toward Freeish.

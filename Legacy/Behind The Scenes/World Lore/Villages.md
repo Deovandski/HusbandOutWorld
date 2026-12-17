@@ -199,7 +199,7 @@
 
 * **Isekai History**  
   * Small village off Deltacross.  
-  * Hosts a Gandew lighthouse
+  * Hosts a Forway lighthouse (See World Lore Q&A › Lore Consistency, #278.)
 
 * ## **Food/Drink**
 
@@ -501,7 +501,8 @@
 # **Fastwater**
 
 * **Isekai History**  
-  * Village south of Sanbi.  
+  * Village east of Sanbi. (See World Lore Q&A › Lore Consistency, #278.)  
+  * Fastwater and Fostwater are paired names on purpose: two lighthouse villages, one east of Sanbi and one north. (See World Lore Q&A › Lore Consistency, #278.)  
   * Hosts a lighthouse
 
 * ## **Food/Drink**

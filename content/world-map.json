@@ -66,10 +66,10 @@
   {"id": "broken-tip", "name": "Broken Tip", "kind": "village", "x": 1263, "y": 408},
   {"id": "lakeeye", "name": "Lakeeye", "kind": "village", "x": 1860, "y": 1043},
   {"id": "depoint", "name": "Depoint", "kind": "village", "x": 2549, "y": 1012},
-  {"id": "green-sea", "name": "Green Sea", "kind": "village", "x": 2526, "y": 987},
+  {"id": "green-sea", "name": "Green Sea", "kind": "village", "x": 2511, "y": 974},
   {"id": "fishing-tree", "name": "Fishing Tree", "kind": "village", "x": 2537, "y": 960},
-  {"id": "dead-fish", "name": "Dead Fish", "kind": "village", "x": 2510, "y": 949},
-  {"id": "sanbi-east", "name": "Sanbi East", "kind": "village", "x": 2507, "y": 972},
+  {"id": "dead-fish", "name": "Dead Fish", "kind": "village", "x": 2500, "y": 957},
+  {"id": "sanbi-east", "name": "Sanbi East", "kind": "village", "x": 2500, "y": 977},
   {"id": "river-court", "name": "River Court", "kind": "village", "x": 2519, "y": 1042},
   {"id": "new-freeish", "name": "New Freeish", "kind": "village", "x": 1371, "y": 1012},
   {"id": "banhia", "name": "Banhia", "kind": "village", "x": 1603, "y": 950},
@@ -742,6 +742,7 @@
   "2026-12-10, Deovandski (World Lore Q&A › Places to Sleep): the places to sleep of issue #176 are named, with him as their creator. The ones inside a town are landmarks of that town; the nine road inns are points of interest beside their road circle. Broken Knuckle (Forway) and Falling Rock Tavern (Old Fuhrair), already in the World Lore, are on the map too.",
   "2026-12-10, Deovandski (World Lore Q&A › Places to Sleep, D1): there is no Fuhrair Embassy. The landmark the GIMP file had at 1494, 184 is removed. Fuhrair keeps its population of 2,500: basically abandoned, but people do live there.",
   "2026-12-10, Deovandski (World Lore Q&A › World Map, M18, issue #218): The Dead Wozen (#5) is to the east, on the 5 of the tracking map (\"It appears on Vol 2\"); the 6 by the fountain is Miirin's cookery, and the Half-Cruros guild gets a spot of its own; Old Wharf is #8 and Ungandy's factory #9. Fish Gut Triage, Shaved Bagarisa, Old Wharf, Ungandy's factory and Miirin's cookery are on the map.",
-  "2026-12-13, Deovandski (Sinoi the Fisherman's issue #711, after the village road circles were drawn for him): the three villages get roads of their own, counted in circles like the rest (the village itself is not counted). Three circles are added for them: 266, on the Old Fuhrair road's side, fills the gap to Midridge; 267 comes out of 259 and lands between the sea and Cocona Island's tower; 268 fills the gap from 221 to Sandwich. Midridge is 5 circles from Freeish, Cocona Island 8 by sea from Freeish, and Sandwich 11 from Endlessfog or 17 from Sanbi. They are not in the West March route table yet, so 'routes' marks them 'Village roads (2026-12-13)'."
+  "2026-12-13, Deovandski (Sinoi the Fisherman's issue #711, after the village road circles were drawn for him): the three villages get roads of their own, counted in circles like the rest (the village itself is not counted). Three circles are added for them: 266, on the Old Fuhrair road's side, fills the gap to Midridge; 267 comes out of 259 and lands between the sea and Cocona Island's tower; 268 fills the gap from 221 to Sandwich. Midridge is 5 circles from Freeish, Cocona Island 8 by sea from Freeish, and Sandwich 11 from Endlessfog or 17 from Sanbi. They are not in the West March route table yet, so 'routes' marks them 'Village roads (2026-12-13)'.",
+  "2026-12-17, Deovandski (World Lore Q&A › Lore Consistency, #278; World Map, M20): Vol 3 wins over the map for Sanbi East, Dead Fish and Green Sea. At the signpost (Vol 3, Paulin 83rd) Sanbi East is 2 largeadis ahead, Sanbi 11 to the right, Dead Fish 25 back and Green Sea 16 to the left, so the three sit within ~40 km of Sanbi's walls along one road, in that order (was Sanbi East 2507/972, Dead Fish 2510/949, Green Sea 2526/987)."
  ]
 }

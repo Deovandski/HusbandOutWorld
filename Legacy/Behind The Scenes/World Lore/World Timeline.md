@@ -312,7 +312,7 @@
   * 270\~380 A.G Humans helped free Sundeath from the ancient species. It also became a sort of refuge from all the skirmishes between human kingdoms.  
     * Wozefaries & Sorefaries slowly began to spread through the kingdoms, albeit with many being racist against them. Most were slaves. Some began to change public opinion by using their abilities and Soul Energy to help.  
   * \~420 A.G. Newland was discovered.  
-  * \~470 A.G a previous Sanbi King decided to build a city on the Waterfall, which was a small village at this point, as a war measure against Tolerideme by flooding them, which did somewhat work.  
+  * \~470 A.G a previous Sanbi King decided to build a city on the Waterfall, which was a small village at this point, as a war measure against Tolerideme by flooding them, which did somewhat work: the works upstream forced the river around Tolerideme to act like a reservoir and flood their farmland. (See World Lore Q&A › Lore Consistency, #278.)  
   * \~490 A.G. Old Fuhrair became a mining town.  
   * In 570 A.G., the Kingdom of Tolerideme was winning the war against Sanbi, and so it decided to march on Gandew, and a great war between the three kingdoms began.  
     * Flatland became a resting spot for the soldiers, especially to exchange information.  

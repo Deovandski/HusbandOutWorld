@@ -1324,6 +1324,7 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
 
 * **Isekai History**  
   * See World Timeline.  
+  * It began as a war measure: a Sanbi King built the city on the Waterfall, then a small village, to flood Tolerideme's farmland (see World Timeline). (See World Lore Q&A › Lore Consistency, #278.)  
   * As time passed, smart people saw the potential of using the waterfall to grind grain, and the city flourished.  
   * With the prosperity treaty, this city became the central point for producing fishmeal (dried fish from Sanbi) and flour (Domar wheat from Tolerideme). Also, tourists who want to see its beauty  
 * **Royalty/Politics**  
