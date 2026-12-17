@@ -389,7 +389,7 @@
   * Domar Carbey from Tolerideme  
   * Also harvests Rakuja Fruit, albeit a lower amount due to space.  
   * Trades Wooly Beef Jerky with other kingdoms, especially Sanbi.  
-  * Minting Sapphire & Aquamarine balls.  
+  * Cutting Sapphire & Aquamarine balls for Forway's mint. (See World Lore Q&A › Lore Consistency, #264.)  
   * Minerals, Blacksmithing.  
   * Its markets pay the most for a shiny fish from Fost Run, for the looks. See Land › Water Regions. (See World Lore Q&A › Sinoi the Fisherman, P12.)  
 * **Marriage**  

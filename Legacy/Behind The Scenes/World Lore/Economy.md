@@ -46,6 +46,7 @@
   * Gandew Kingdom  
   * All participants' cities around  
 * Currency is created throughout the kingdom, and the respective city/kingdom embassy oversees its manufacturing.
+  * Forway mints every ball. Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint. (See World Lore Q&A › Lore Consistency, #264.)
 
   # 
 

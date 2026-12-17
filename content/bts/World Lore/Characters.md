@@ -17,6 +17,8 @@ In his previous life, Harry was Desmond. In 978 A.G., in another universe, Desmo
 
 Publicly, people know he came out of one of the castle towers after the "silent" explosion, but nobody saw him being brought into the castle. He's the "missing piece" for understanding what [Gabiro](#gabiro-sanbi-royal) was up to. The official story is that his worth lies in being the Sanbi Eye, and Sanbi blamed Gabiro for the soul mess, but rumors persist.
 
+In Vol 1 he signs for a 500-sapphire debt. Eiri's "thirty-nine years" to pay it off is her own wrong math, and she assumed he would be paid more, too: at his pay the real contract runs far longer than she thinks.
+
 - **Race:** mostly human, with some Bagarisa, until Arc 3: the soul explosion leading up to it at the Magina farm separated the tangled souls, so the Bagarisa/Gabiro remains came apart from his (the tangled pile of goo on the farm), and Harry became "purebred", as Takeo's taste test says.
 - **Birthday:** 1039 A.G. Paulin 14th (he counts it as his birthday, since he doesn't know his real one).
 - **Attracted to:** Wozefaries girls: kawaii, dependent.
