@@ -95,7 +95,7 @@ Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier V
 - **Where it comes from:** mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).
 - **Size:** slightly bigger than a fingernail, about 2 cm across.
 - **Worth:** 10 Amethyst or 500 Pearls.
-- **What it buys:** custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier VI to VIII Soul Energy. For some people, it's their entire life savings.
+- **What it buys:** custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.
 
 # Amethyst
 
@@ -103,7 +103,7 @@ Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier V
 - **Where it comes from:** mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).
 - **Size:** slightly bigger than a fingernail, about 2 cm across.
 - **Worth:** 50 Pearls.
-- **What it buys:** 1 nari stone; common household items like a table or fost lamps; fancier food and drinks; average armor and weapons; a better travel experience; maps (more complex ones cost an Aquamarine); average lodging, often with breakfast; new cheap clothing, or somewhat more refined clothing; most nari gels at higher effect tiers; Tier IV to VI Soul Energy; sigil rings; a Winga companion.
+- **What it buys:** 1 nari stone; common household items like a table or fost lamps; fancier food and drinks; average armor and weapons; a better travel experience; maps (more complex ones cost an Aquamarine); average lodging, often with breakfast; new cheap clothing, or somewhat more refined clothing; most nari gels at higher effect tiers; Tier I to IV Soul Energy; sigil rings; a Winga companion.
 
 # Pearl
 
@@ -111,4 +111,4 @@ Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier V
 - **Where it comes from:** fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.
 - **Size:** slightly bigger than a fingernail, about 2 cm across.
 - **Worth:** the lowest ball; the others are counted in Pearls.
-- **What it buys:** common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; Tier I to III Soul Energy; paper, ink, etc.
+- **What it buys:** common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.

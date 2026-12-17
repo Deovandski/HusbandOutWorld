@@ -165,7 +165,7 @@ A native of the Cruro lands, sometimes found as far west as Waterfall, and up to
 
 # Monica
 
-Their antennae always glow blue. They gather near rotting bodies, usually a sign that a predator is nearby. They prefer bodies with more soul energy, so they can also lead people to dead adventurers. Monica is the usual spelling, though some people, usually in and around Freeish, spell it Monika.
+Their antennae always glow blue. They gather near rotting bodies, usually a sign that a predator is nearby. They prefer bodies with more soul energy, so they can also lead people to dead adventurers. They live long, about 50 years, by feeding on soul-rich corpses. Monica is the usual spelling, though some people, usually in and around Freeish, spell it Monika.
 
 - **Inspired by:** Butterfly.
 - **Habitat:** Lower plains.

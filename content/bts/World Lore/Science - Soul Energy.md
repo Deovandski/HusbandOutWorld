@@ -97,6 +97,8 @@ Average recharge, in soul units a day:
 | Buhraies | 4 | 8 |
 | Lishies | 1 | 5 |
 
+Recharge is not the **reservoir**, the most soul energy a body can hold. Top tier: Sorefaries VIII; Humans and Wozefaries IX (X only with nari stones); Darfaries X; Lishies XIV; Finaies XV; Buhraies and Fuhraies XVI. A Buhraies fills its reservoir from shells, interfaces and harvested souls, not from its own 4–8 a day.
+
 #### Measuring and sensing
 
 - **Your badge** shows how much soul energy you have right now: press your thumb on the base of its two thermometer-like gauges, and a red light rises along their scale. The numbers are soul energy tiers: 1 to 5 on the thin gauge, 6 to 10 on the thick one, spaced logarithmically, and the light maxes out at 10. Touching the badge doesn't drain any soul energy. Most people don't even check their soul reservoir on their badge day to day, and hardly anyone stops to think about what Tier X truly means. The curious ones usually become scientists. The badge shows what you have right now, not your capacity: right after his summoning, Harry's reservoir was nearly empty, so his badge read low.

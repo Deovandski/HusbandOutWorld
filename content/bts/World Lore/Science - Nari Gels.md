@@ -125,7 +125,7 @@ It affects people differently. Some might even remember what happened after keyw
 
 ## Nari Refresher
 
-Molten nari shells mixed with tons of ground nari stone and sweet lake water. It reacts upon drinking due to the salt in the human body.
+Molten nari shells mixed with a pinch of ground nari stone and sweet lake water. It reacts upon drinking due to the salt in the human body.
 
 - **Inventor:** Hunters, at some point during B.G.
 - **Subversions:** Taste, how quickly it reacts, potency.

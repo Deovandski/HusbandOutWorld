@@ -5,6 +5,7 @@
 * See **Fauna** for low-intelligence species.  
 * Elves and the other Tolkien races don't exist in Vraki. (See World Lore Q&A › Vol 4 Draft 2, Q8.)  
 * See [Race Soul Average](https://docs.google.com/spreadsheets/d/1q9UrwKl55S2Re40Ll8fPAq2Hu42qh93gK2v6FgDcSy0/edit#gid=1088297602) for Growth, Lifespan, Soul Recharge/Day & Tier Average. 
+* Each race also has a reservoir: the most soul energy a body can hold, apart from how fast it recharges. Top tier: Sorefaries VIII; Humans and Wozefaries IX (X only with nari stones); Darfaries X; Lishies XIV; Finaies XV; Buhraies and Fuhraies XVI. A Buhraies fills its reservoir from shells, interfaces and harvested souls, not from its own 4–8 a day. (See World Lore Q&A › Lore Consistency, #280.)  
 
 # 
 

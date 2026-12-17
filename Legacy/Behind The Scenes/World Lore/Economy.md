@@ -108,7 +108,7 @@
     * Some people’s entire life savings.  
     * Buy fundamental education.  
     * Fancy clothing, usually with gold or precious metals details  
-    * Tier VI \~ VIII Soul Energy.
+    * Tier V \~ VIII Soul Energy. (See World Lore Q&A › Lore Consistency, #282.)
 
 # 
 
@@ -132,7 +132,7 @@
     * Buy new, cheap clothing or some more refined clothing.  
     * Maps are usually priced at this rate for Aquamarine for more complex ones.  
     * Most Nari Gels, if desiring higher effect tiers.  
-    * Tier IV \~ VI Soul Energy  
+    * Tier I \~ IV Soul Energy (See World Lore Q&A › Lore Consistency, #282.)  
     * Sigil Rings  
     * Winga companion.
 
@@ -155,6 +155,5 @@
     * Utensils.  
     * Buy used clothing, sometimes with wear and tear to some very cheap clothing.  
     * Most Nari Gels, if seeking weak-effect tiers.  
-    * Tier I \~ III Soul Energy  
     * Paper, ink, etc.
 
