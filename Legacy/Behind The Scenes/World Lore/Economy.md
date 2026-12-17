@@ -13,7 +13,7 @@
 
 # **Economical Regions**
 
-* Cruro, Aldemeri and Hifuna belong to no region. (See World Lore Q&A › Lore Consistency, #300.)
+* Hifuna belongs to no region. (See World Lore Q&A › Lore Consistency, #300.)
 
 * ## **Freeish Region**
 
@@ -31,7 +31,7 @@
 * ## **Sanbi Region**
 
   * This region consists of Forway, Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, and any other village within its shared boundaries.  
-    * Also Endlessboil and Sandwich. (See World Lore Q&A › Lore Consistency, #300.)  
+    * Also Endlessboil, Sandwich, Cruro and Aldemeri. (See World Lore Q&A › Lore Consistency, #300.)  
   * Members of this region focus on exporting Sanbi, fish-related products, etc.
 
 * ## **Tolerideme Region**
