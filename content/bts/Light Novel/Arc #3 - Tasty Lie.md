@@ -274,7 +274,7 @@ Author's to-do, dropped: Harry was going to lose the Vraki language after his so
 
 - Neferteri: "Oh, dear daughter, I knew you would accomplish this wonderful goal." Eori doesn't look happy. "From here we're heading to Forway, where you shall focus on your studies and clear your mind of past events." Eori looks even less happy.
 - Neferteri adds that in Forway, Eori will have more freedom as well. Eori fights her off for being controlling, and that's how the carrot comes out.
-- Neferteri dangles the carrot: if Eori doesn't go, she'll throw out Harry's search quest. Eori has no choice but to concede, until a lightbulb goes off in her head: what if she can recreate Harry? Gabiro did it, so why can't she? Neferteri: *I suspect she'll dive right into Soul research, just like Gabiro. I'll have to talk with the teachers and steer her away.*
+- Neferteri dangles the carrot: if Eori doesn't go, she'll stop funding and stop pushing Harry's search quest (it stays posted). Eori has no choice but to concede, until a lightbulb goes off in her head: what if she can recreate Harry? Gabiro did it, so why can't she? Neferteri: *I suspect she'll dive right into Soul research, just like Gabiro. I'll have to talk with the teachers and steer her away.*
 - Author's note: Eori is growing a spine, going through the same process [Maiara](/lore/characters/#maiara-sanbi-royal) and [Yacamim](/lore/characters/#yacamim-sanbi-royal) went through. Neferteri tries to control the cycle, and is even growing self-aware of it, but part of her can't seem to stop trying to break the cycle in her favor. Eori, meanwhile, is going through the cycle in her own way, and has grown up in some sense, though her negative tendencies build toward emancipation more than just seeking freedom… In a sense, that's an attempt at control as well.
 
 # Book 10 - Peonage › Chapter 3 - Impromptu Date
@@ -491,5 +491,5 @@ Author's to-do, dropped: Harry was going to lose the Vraki language after his so
 
 #### Neferteri, Itagiba, Huneo and Eiri meet
 
-- Eori comes up in the conversation. Huneo proposes canceling Harry's search quest. Eiri votes no, Neferteri yes, Itagiba no: they reach an impasse. Eiri doesn't like that Neferteri is now voting against it.
-- Itagiba questions Neferteri. "Eori is in a new environment now. It's time to let her move on from the past." "Yeah, but that's a dick move, after you told her to go there." "It was for her own good." Itagiba disagrees. "I dunno. That's gonna backfire." Neferteri: "I digress. Eori will be a true princess once she puts Harry in the past."
+- Huneo stands in as captain, since Kibe is away with Eori. Eori comes up in the conversation. Huneo proposes defunding Harry's search quest (it stays posted). Eiri votes no, Neferteri yes, Itagiba no: they reach an impasse. Eiri doesn't like that Neferteri is now voting against it.
+- Itagiba questions Neferteri. "Eori is in a new environment now. It's time to let her move on from the past." "Yeah, but that's a dick move, after you told her to go there." "It was for her own good." Itagiba disagrees. "I dunno. That's gonna backfire." Neferteri: "I digress. Eori will be a true princess once she moves on from the past."

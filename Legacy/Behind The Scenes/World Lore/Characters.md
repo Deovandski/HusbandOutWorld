@@ -2748,6 +2748,7 @@
     * Gabiro one day noticed his spell power being high for someone with no schooling, and decided to hire him as an apprentice. (See World Lore Q&A › Lore Consistency, #260.)  
   * Since then he is the apprentice, but he has not learned as much as an apprentice should. Part is that just doesn't care about anything in particular enough.  
   * Stays silent and only speaks when spoken to, like a doormat. His usual reply is "Eh" (mild interest or mild disinterest, you can't tell).  
+    * He loosens up as he grows, away from the castle and its doormat role (Arc 3). (See World Lore Q&A › Lore Consistency, #301.)  
   * Conveniently forgets tasks, or stops thinking of them as tasks at all.  
   * Doesn't like how Time Quicken feels.  
   * Neferteri passes orders to the guards through him.  
