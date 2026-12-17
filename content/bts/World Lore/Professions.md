@@ -269,7 +269,7 @@ See [Badges, Embassies & Guilds](/lore/embassies-and-guilds/).
 
 # Sanbi Eye
 
-**History:** created by the Sanbi Kingdom as a plot device to hide what actually happened to Harry. Neferteri created the whole thing so Eori would have Harry exclusively for herself. The public Sanbi Eye was Sinoi wearing Harry's fake skin; only Neferteri knew.
+**History:** created by the Sanbi Kingdom as a plot device to hide what actually happened to Harry. Neferteri created the whole thing so Eori would have Harry exclusively for herself. The public Sanbi Eye was Sinoi wearing Harry's fake skin; only Neferteri and her inner circle (Morika, Eori) knew, while Itagiba and the castle staff did not.
 
 **Duties:** listen to people's requests and relay them to the Sanbi Kingdom as official requests. Basically, an on-the-go stand-in for the King and Queen, so everyone is heard.
 
