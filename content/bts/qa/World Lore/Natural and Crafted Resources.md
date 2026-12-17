@@ -93,4 +93,4 @@ A new group under Household, after Kitchen/Dining Table: Toys, with the Carved F
 
 ## Sinoi the Fisherman Q&A (2026-12-17, P17, issue #327)
 
-Fost Stone gains a line under Usage: the salt and the water together set the stone off, and ocean water, holding both, is the quick way to get it glowing. The Fost Lamp's row in Household says the same, and that a lit lamp keeps beasts away wherever it's carried (the author's answer on the game's #750). No abridged copy of these lines yet. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P17).
+Fost Stone gains a line under Usage: the salt and the water together set the stone off, and ocean water, holding both, is the quick way to get it glowing. The Fost Lamp's row in Household says the same, and that a lit lamp keeps beasts away wherever it's carried (the author's answer on the game's #750). The abridged copy now has both: a "Salt and water together" line under Fost Stone, and the same lines at the end of the Fost Lamp row, grammar polished. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P17).

@@ -20,6 +20,7 @@ Goods are sorted into four tiers, which set how much it costs to ship them (see 
 A stone found in the sediment of the Buhraies lake, on the Buhraies Plains, and all the way from Waterfall City to the Sanbi Kingdom. Closer to the ocean, the riverbed lights up where the rocks get too close to salt water. Fauna, and beasts especially, seem to avoid places where it lies underwater.
 
 - **Light source:** it needs water and salt to work. There's no wick, flame or smoke; the hissing a lit fost stone makes is the water and salt reacting with the stone, which gives off light and steam.
+- **Salt and water together:** neither works alone. Ocean water already holds both, so filling a lamp with seawater is the quickest way to get a fost stone glowing.
 - **No switch:** there's no "turning off the lights". To put one out, you pour out the water to stop the reaction.
 - **Where there's none:** people burn animal-fat torches, though not usually inside homes. Gandew and Sundeath use more torches than anywhere else, because they're far from where fost stones are mined.
 - **No candles:** there are no candles in Vraki. Wax exists, but it's for sealing letters (like the Winga mail Forway provides).
@@ -104,7 +105,7 @@ A special chitin armor designed after the [Sweet Sting](/lore/beasts/#sweet-stin
 | Item | What it is | Cost |
 |---|---|---|
 | **Sigil Rings** | Made of Soul Wood or Black Wood. | Soul Wood ~22–102 Pearls; Black Wood ~62–158 Pearls (materials and shipping) |
-| **Fost Lamp** ![][image7] ![][image8] | A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. | ~20 Pearls for a simple one |
+| **Fost Lamp** ![][image7] ![][image8] | A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. It's lit by the salt and the water together, so a splash of ocean water is the quickest way to get one going, and, like the stone in water, a lit lamp keeps beasts away wherever it's carried. | ~20 Pearls for a simple one |
 
 # Bathroom Related
 

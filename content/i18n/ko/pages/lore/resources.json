@@ -115,6 +115,10 @@
   "en": "A Tier I worker (master level) saving half their pay needs, on average, about 450 working days for a full iron set, 660 for steel, 310 for Bone Wood, 260 for chitin and about 150 for Tibou or leather. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Equipment Price Calculator).",
   "t": "급여의 절반을 모으는 I등급 노동자(장인 수준)는 평균적으로 철 한 벌에 일하는 날 450일쯤, 강철은 660일, 본 우드는 310일, 키틴은 260일, 티부나 가죽은 150일쯤이 필요하다. <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">경제 스프레드시트</a>(장비 가격 계산기) 참조."
  },
+ "28bd38d3650b": {
+  "en": "<strong>Carved Fish</strong> A wooden fish, carved and painted like a fish from the waters where it was made: a Sanbi in Sanbi, Tastyleaf, Triangle and Endlessfog, a Karkoi in Deltacross, a Kasabodi around Ganyrami Bay, a Hotasol in Freeish, a Zanfuku in Blood and Sweetlake, a Trutawa in Tolerideme, Waterfall and Wingarest, a Rakili in Midridge. Children collect them from every place their parents go.",
+  "t": "<strong>조각 물고기</strong> 만들어진 곳의 물에 사는 물고기처럼 깎고 색칠한 나무 물고기. 산비, 테이스티리프, 트라이앵글, 엔들리스포그에서는 산비, 델타크로스에서는 카르코이, 가니라미 만 주변에서는 카사보디, 프리이시에서는 호타솔, 블러드와 스위트레이크에서는 잔후쿠, 톨레리데메, 워터폴, 윙가레스트에서는 트루타와, 미드리지에서는 라킬리. 아이들은 부모가 가는 곳마다 하나씩 모은다."
+ },
  "2ac93d2e4e96": {
   "en": "Toothpaste",
   "t": "치약"
@@ -250,6 +254,10 @@
  "4d76a703efd4": {
   "en": "Writing Stick",
   "t": "필기 막대"
+ },
+ "4d80541c1dd4": {
+  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. It's lit by the salt and the water together, so a splash of ocean water is the quickest way to get one going, and, like the stone in water, a lit lamp keeps beasts away wherever it's carried.",
+  "t": "유리와 나무로 된 케이스에 위가 뚫려 있고, 그 안에 주먹만 한 포스트석이 들어 있다. 소금물에 닿으면 양초보다 밝게 빛난다(브라키에는 양초도 기름 램프도 없다). 주로 밤에 쓰면 돌은 1년쯤 간다. 크고 새 포스트 램프는 유난히 밝고(치과처럼) 애머시스트 한 줌만큼 비쌀 수 있어서, 평민에게는 부담스러운 값이다. 소금과 물이 함께 있어야 켜지므로, 바닷물을 조금 붓는 것이 가장 빨리 켜는 방법이고, 물속의 돌처럼 켜진 램프는 어디로 들고 가든 마수를 쫓아낸다."
  },
  "4e1b41ea022a": {
   "en": "None. A good story, and worth about nothing.",
@@ -391,6 +399,14 @@
   "en": "Jewelry, cheap but sellable.",
   "t": "장신구, 싸지만 팔린다."
  },
+ "68a9f56b2362": {
+  "en": "Cost/Item",
+  "t": "개당 값"
+ },
+ "68fd25690aaf": {
+  "en": "~18 Pearls",
+  "t": "~18펄"
+ },
  "69f060ea9f2e": {
   "en": "Usually iron or another metal that can withstand the water pressure. Pull it, and water flows from the pipe.",
   "t": "보통 수압을 견딜 수 있는 철이나 다른 금속. 당기면 관에서 물이 나온다."
@@ -402,6 +418,10 @@
  "6b0c0b7d6913": {
   "en": "Leather",
   "t": "가죽"
+ },
+ "6c9fce1f654b": {
+  "en": "Cloth, Thread, Stuffing",
+  "t": "천, 실, 속"
  },
  "6db928e70a71": {
   "en": "Girdol flowers (See Flora &gt; Girdol) steeped at a road fire or an inn. Lemony and soothing for the stomach, but too much makes you sick.",
@@ -567,6 +587,10 @@
   "en": "None. Worth nothing, but the water is cleaner without it.",
   "t": "없음. 값어치는 없지만, 없으면 물이 더 깨끗하다."
  },
+ "93a0749ac499": {
+  "en": "<strong>Rag Doll</strong> A cloth doll dressed in the clothing of where it was made (see each city's and kingdom's Clothing): fish leather and a sailor bandana in Sanbi, Croro leather in Tastyleaf, triangle cuts in Triangle, white with colored embroidery in Freeish, colorful layers and a hat in Tolerideme, warm-weather hunting clothes in Blood, light and simple clothes for the muggy forest in Ganyrami, a heavy overdress in Gandew, Egyptian-themed clothes in Sundeath, a mix of every kingdom in Forway.",
+  "t": "<strong>헝겊 인형</strong> 만들어진 곳의 옷을 입힌 천 인형(각 도시와 왕국의 옷차림 참고). 산비에서는 물고기 가죽과 선원 반다나, 테이스티리프에서는 크로로 가죽, 트라이앵글에서는 삼각형 재단, 프리이시에서는 색실 자수를 놓은 흰옷, 톨레리데메에서는 알록달록한 겹옷과 모자, 블러드에서는 더운 날씨용 사냥복, 가니라미에서는 후텁지근한 숲에 맞는 가볍고 소박한 옷, 간듀에서는 무거운 겉옷, 선데스에서는 이집트풍 옷, 포웨이에서는 모든 왕국을 섞은 옷."
+ },
  "9500b232835e": {
   "en": "A full set of armor (helmet, chest, arms and legs), materials alone, shipping included, in Pearls, from the cheapest region to the most expensive:",
   "t": "갑옷 한 벌(투구, 가슴, 팔, 다리)의 운송비를 포함한 재료값만, 펄로, 가장 싼 지역부터 가장 비싼 지역까지:"
@@ -599,6 +623,10 @@
   "en": "Natural &amp; Crafted Resources · #HusbandOutWorld",
   "t": "천연 자원과 가공품 · #HusbandOutWorld"
  },
+ "9b4f3b06db02": {
+  "en": "54 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "이 페이지의 항목 54개는 <button class=\"linklike\" data-go-bts>비하인드</button>에서만 볼 수 있습니다."
+ },
  "9cb39c0f7a1e": {
   "en": "Half-eaten Fish",
   "t": "반쯤 먹힌 물고기"
@@ -630,6 +658,10 @@
  "a6c4186ee9cf": {
   "en": "~20–40 Pearls a bottle",
   "t": "한 병에 ~20~40펄"
+ },
+ "a6f099cb8b75": {
+  "en": "<strong>Salt and water together:</strong> neither works alone. Ocean water already holds both, so filling a lamp with seawater is the quickest way to get a fost stone glowing.",
+  "t": "<strong>소금과 물이 함께:</strong> 어느 하나만으로는 안 된다. 바닷물에는 둘 다 들어 있으니, 램프에 바닷물을 채우는 것이 포스트석을 빛나게 하는 가장 빠른 방법이다."
  },
  "a709ff5b2aa3": {
   "en": "~35 Pearls",
@@ -803,6 +835,10 @@
   "en": "A set of false teeth, found in a Tainhamu's pouch when the fish is cleaned (See Fauna &gt; Tainhamu).",
   "t": "생선을 손질할 때 타이냐무의 주머니에서 나온 틀니 한 벌(동물 › 타이냐무 참조)."
  },
+ "d0aade7c3048": {
+  "en": "Wood, Ink/Dye",
+  "t": "나무, 잉크/염료"
+ },
  "d0ae9aaba06a": {
   "en": "Morika’s Armor",
   "t": "모리카의 갑옷"
@@ -902,6 +938,10 @@
  "e91e014ba04b": {
   "en": "Rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.",
   "t": "낚시 릴에 문질러 바르면 줄에 냉기가 들지 않아, 눈 속 낚시도 평소보다 어렵지 않다."
+ },
+ "e97de8446607": {
+  "en": "Toys",
+  "t": "장난감"
  },
  "e9a14adf2735": {
   "en": "Full set",
