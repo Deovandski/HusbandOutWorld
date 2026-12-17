@@ -83,7 +83,7 @@
 ## **Clashing Time (\~4,500 B.G. \- \~0 A.G.)**
 
 * **Resisting Subjugation Period (\~4,500 B.G \- \~3,500 B.G.)**  
-  * The lishies once again clashed with the Buhraies and discovered how to use the Buhraies' bodies as a Soul Energy interface to fly into the Buhraies' plains, since climbing was not enough due to the sheer height. Carving a path always leads to a skirmish, which would simply take too long.  
+  * The lishies once again clashed with the Buhraies, and literally climbed the cliff into the Buhraies' plains. (See World Lore Q&A › Lore Consistency, #272.) Carving a path always leads to a skirmish, which would simply take too long.  
   * They often had constant skirmishes and swoops to acquire more bodies to mount an all-out war.  
   * \~3,575 B.G. Lishies launched a war against Buhraies, wiping each other's populace as the battle raged on.  
 * **Overtaking Subjugation Period (\~3,500 B.G \- \~2,100 B.G.)**  
@@ -194,7 +194,7 @@
   * \~97 A.G. They defended against an assault from Naked Bruntos.  
 * **Expulsion Period (\~250 A.G \- \~270 A.G.)**  
   * \~250 A.G. The remnants of Buhraies tried a coup, but it failed. Lishies then tried as well, but their very few numbers meant the Darfaries had a leg up in defending themselves.  
-  * Darfaries wiped out all the other species in the mountain. Some kept on fleeing West, but all likely met their demise.  
+  * Darfaries wiped out all the other species in the mountain. Some fled south; most met their demise. (See World Lore Q&A › Lore Consistency, #272.)  
 * **Sundeath Period (\~270 A.G \- \~380 A.G.)**  
   * A group of ancient species gathered and created a secondary mountain now known as Sundeath. They summoned Naked Bruntos again, but they soon rebelled and wiped out the ancient species with the help of other humans, who taught them Vraki and about the world.
   
@@ -289,7 +289,7 @@
   * \~338 B.G. Nari Gels were discovered, but mostly for poisoning enemies rather than healing.  
   * \~0 B.G Ganyrami fell. The Lower & Buhraies plains were now under human control.
 
-## **After Ganyrami Time (0 \- 939 A.G.)**
+## **After Ganyrami Time (0 A.G. \- Current)**
 
 * **The Indulgence Period (0 \- 120 A.G.)**  
   * With the fall of Ganyrami and the desert offering few resources, given how treacherous it is, humans slowed their attacks and shifted more toward daily life.  
@@ -298,9 +298,10 @@
   * Some human settlements began to become villages, then cities.  
   * With an increase in population, bandits started to show up, and so Sanbi & Tolerideme Kingdoms formed from mighty adventurers (Not the same as Forway adventurers) that protected them.  
     * \*Both at this point cities instead of villages.  
+    * Tolerideme was founded by those adventurers in this period (0 \- 120 A.G.). (See World Lore Q&A › Lore Consistency, #272.)  
   * Roads interconnecting these places began to be built. Including one of the first roads that goes up on the Buhraies Plains South Dip into Tolerideme.  
   * Rumors about ancient species look-alikes began to float around.  
-    * At that time, the Gandew Kingdom was killing any Humans who dared to wander too close to the mountain.  
+    * At that time, the mountain's inhabitants (later the Gandew Kingdom) were killing any Humans who dared to wander too close to the mountain. (See World Lore Q&A › Lore Consistency, #272.)  
     * \~97 A.G. Humans mounted an assault, but the mountain was so protected that they gave up.  
   * Kingdoms began competing with each other.  
 * **The Greed Period (120 \- 680 A.G.)**  
@@ -345,6 +346,8 @@
     * Adrian helped spur both the Calendar & UOMs.  
   * Embassies were founded soon after, and all ruins/major cities became property of Forway.  
     * Sundeath tried to stay out of everything, but failed due to the sheer pressure from Forway. In exchange, they have Pharaohs that serve as city leaders.  
+  * \~750 \- \~810 A.G. The three sisters came to Tolerideme and grew it into what it is today, revolutionizing farming with Soul Energy. (See World Lore Q&A › Lore Consistency, #272.)  
+  * Later still, Tolerideme's oligarchy taxed alcohol until an uprising happened, which set up its two Leaders (Farm and Alcohol). (See World Lore Q&A › Lore Consistency, #272.)  
   * **Harry is summoned in 1039 A.G. Paulin 14th (Gannday)**  
   * 1039 A.G. Flingas are seen flying around during winter—something that hasn’t happened in quite a while.  
   * 

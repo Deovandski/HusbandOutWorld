@@ -144,7 +144,7 @@ Also reverts tattoos. (See World Lore Q&A › Vol 4 Draft 2, Q3.)
 
 Made from ground nari with Girdol flowers mixed with seawater and sap from Wood People. This item (in higher potencies than Tier I) is forbidden by Forway. Found on black markets.
 
-- **Inventor:** Someone in Tolerideme, around 140 B.G.
+- **Inventor:** Someone in what is now Tolerideme, around 140 B.G.
 - **Subversions:** Blister size, pain intensity, or how long it takes to kick in.
 - **Cost:** 30–60 Pearls for ~200 g.
 

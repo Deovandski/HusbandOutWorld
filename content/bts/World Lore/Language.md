@@ -6,7 +6,7 @@ note: every section is abridged; the glyph tables keep the original pictures. Vr
 
 # Vraki Language
 
-The common language, inherited from the Finaies.
+The common language, inherited from the Finaies. It started as the Finaies' script; the Buhraies then pushed to unify language across species, and it became the official language at the Mountain Pact.
 
 The Buhraies brought English-speaking humans into the mix and used memory and mind manipulation to take away their language. But language is such an embedded part of the soul that some of it kept on: when humans took over, the basic idea of building an alphabet stuck around, and its letters naturally fell in the same order as in English.
 

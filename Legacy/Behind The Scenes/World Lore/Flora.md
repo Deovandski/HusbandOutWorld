@@ -752,7 +752,7 @@
 * **Website Description**  
   * **Lonllow** is like Yabucas, which are prone to mutations, but instead of creating new variants, these mutations all result in the plant withering away. The Buhraies' ancient species gave the name Lonllow after they made it by tampering with their soul interface and mixing it with different species. Scientists believe they were trying to create a plant with high energetic content and palatable to their taste, but it failed harshly, leaving it a highly finicky plant to grow and farm. Now only a few families have figured out what is needed to produce them at a scale. However, they can't meet demand. Sorefaries alone seem to nearly go berserk and spend all their balls just to get a taste of the caramelly banana flavor from the small-looking bluish-looking fruit.  
 * **Isekai History**  
-  * Brought over by Buhraies while working with Summoning. Came after Yabucas, but it didn’t seem to be as successful. It is extremely finicky and picky to grow in farmland. Also, fragile even in the wild. Maybe that’s partly why Buhraies created a special environment for it by creating the endlessfog island.  
+  * Brought over by Buhraies while working with Summoning, then tampered with through their soul interface and mixed with different species, until every mutation killed it. (See World Lore Q&A › Lore Consistency, #272.) Came after Yabucas, but it didn’t seem to be as successful. It is extremely finicky and picky to grow in farmland. Also, fragile even in the wild. Maybe that’s partly why Buhraies created a special environment for it by creating the endlessfog island.  
   * See Endlessfog for more info.  
 * **Scientific History**  
   * Banana \+ Caramel flavor.  

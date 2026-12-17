@@ -187,7 +187,7 @@ Everyone buys these gels, with adventurers usually buying more than commoners. A
   * **Made from ground Nari with Girdol flowers mixed with seawater and sap from Wood People**  
   * **This item (in higher potencies than Tier I) is forbidden by Forway. Found on Blackmarkets**  
 * **Inventor**  
-  * **Someone on Tolerideme around 140 B.G.**  
+  * **Someone in what is now Tolerideme around 140 B.G.** (See World Lore Q&A › Lore Consistency, #272.)  
 * **Subversions**  
   * **Blister size, pain intensity, or how long it takes for the thing to take effect.**  
 * **Usage**  

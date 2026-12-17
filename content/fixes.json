@@ -627,5 +627,12 @@
       "replace": "~39,000, 184 pages with 31 full-page color illustrations.\n\n**Store Links**\n\n[Amazon](https://www.amazon.com/gp/product/B0GP3HL8CG)",
       "why": "The author's ruling (World Lore Q&A › Lore Consistency, #293): Vol 3's own Amazon link; it had Vol 1's."
     }
+  ],
+  "Legacy/Public/kingdom-tolerideme.md": [
+    {
+      "find": "since the three smart sisters raised Tolerideme from nothing",
+      "replace": "since the three smart sisters turned Tolerideme into what it is today",
+      "why": "The sisters came later and grew Tolerideme (Novels Q&A NV1; the author's ruling, World Lore Q&A › Lore Consistency, #272)."
+    }
   ]
 }
