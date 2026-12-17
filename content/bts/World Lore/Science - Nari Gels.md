@@ -496,3 +496,10 @@ Used to treat depression and some other brain disorders. Effects are spotty at b
 ## Taste Foul
 
 Not filled in yet.
+
+## Rakuja Gel
+
+Made from ground nari mixed with the sap of a Rakuja vine: the vine's own antifreeze, which it makes when it senses the cold. A Nari Gel shop makes it, for less when the customer brings the vine.
+
+- **Usage:** rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.
+- **Cost:** ~8 Pearls.

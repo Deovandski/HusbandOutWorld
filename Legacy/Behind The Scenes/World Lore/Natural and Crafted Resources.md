@@ -434,8 +434,8 @@
 # **Rakuja Gel**
 
 * **Isekai History**  
-  * The antifreeze gel squeezed from a Rakuja vine (See Flora \> Rakuja, and Junk & Treasure \> Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.  
-  * It is a nari gel, so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science \- Nari Gels). (See World Lore Q&A › Sinoi the Fisherman, P15.)  
+  * The antifreeze gel made with the sap of a Rakuja vine (See Flora \> Rakuja, and Junk & Treasure \> Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.  
+  * It is a nari gel (ground nari mixed with the vine's sap), so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science \- Nari Gels). (See World Lore Q&A › Sinoi the Fisherman, P15.) (See World Lore Q&A › Lore Consistency, #306.)  
 * **Usage**  
   * Rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.  
 * **Cost**  
