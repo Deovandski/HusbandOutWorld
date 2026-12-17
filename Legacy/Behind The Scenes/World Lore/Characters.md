@@ -1352,7 +1352,7 @@
     * Materialistic  
     * Predatory  
 * **Likes/Dislikes**  
-  * Cigars, and Steen.  
+  * Rolled Steen leaves (smoked), and Steen. (See World Lore Q&A › Lore Consistency, #290.)  
 * **Isekai History (Prior to Story)**  
   * Born in Forway to parents who lived paycheck to paycheck. Had to start working early in life, and figuring out what he wants to do with his own life. He never sensed adventuring being his thing, so he worked his ass off to a desk job doing grunt work in the black castle.  
   * He accumulated enough wealth to open a guild to get adventurers and invest in them in exchange for 30% of every quest they do, with at least 2 quests a week (exceptions granted depending on the quest being taken and payout.)  
