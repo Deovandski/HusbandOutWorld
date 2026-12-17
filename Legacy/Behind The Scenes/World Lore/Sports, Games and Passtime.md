@@ -173,7 +173,7 @@
 # Drinking/Eating/Tavern-Hopping
 
 * **Isekai History**  
-  * Getting drunk is fun. Most people tend to have a favorite tavern that becomes like a second home. Dedicated restaurants are a strange concept. Some taverns require memberships, usually in Forway city, to maintain their standing as high-class establishments.  
+  * Getting drunk is fun. Most people tend to have a favorite tavern that becomes like a second home. Restaurants exist, but most people still eat at their favourite tavern. (See World Lore Q&A › Lore Consistency, #284.) Some taverns require memberships, usually in Forway city, to maintain their standing as high-class establishments.  
   * Tavern-hopping is a common trend for adventurers/travelers to taste different things.
 
 # 

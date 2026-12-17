@@ -121,7 +121,7 @@ Music is still medieval, but with some vibes from today's notes and rhythms; no 
 
 # Drinking/Eating/Tavern-Hopping
 
-Getting drunk is fun. Most people have a favorite tavern that becomes a second home, and dedicated restaurants are a strange concept. Some taverns, usually in Forway City, require memberships to keep their standing as high-class establishments. Tavern-hopping is a common trend for adventurers and travelers wanting to taste different things.
+Getting drunk is fun. Most people have a favorite tavern that becomes a second home, and while restaurants exist, most people still eat at their favorite tavern. Some taverns, usually in Forway City, require memberships to keep their standing as high-class establishments. Tavern-hopping is a common trend for adventurers and travelers wanting to taste different things.
 
 # Brothels
 
