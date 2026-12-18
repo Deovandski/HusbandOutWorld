@@ -984,6 +984,7 @@
 
     * **Isekai History**  
       * A treat to some.  
+      * A fisher who'd rather catch than eat baits a hook with it: it draws more of its own kind. (See World Lore Q&A › Sinoi the Fisherman, P19.)  
     * **Visual Reference**  
       * ![][image29]  
 * **Tastes Like**  
@@ -1065,6 +1066,7 @@
 
     * **Isekai History**  
       * A treat to some.  
+      * A fisher who'd rather catch than eat baits a hook with it: it draws more of its own kind. (See World Lore Q&A › Sinoi the Fisherman, P19.)  
     * **Visual Reference**  
       * ![][image32]  
 * **Tastes Like**  
@@ -1145,6 +1147,7 @@
 
     * **Isekai History**  
       * A treat to some.  
+      * A fisher who'd rather catch than eat baits a hook with it: it draws more of its own kind. (See World Lore Q&A › Sinoi the Fisherman, P19.)  
     * **Visual Reference**  
       * ![][image32]  
 * **Tastes Like**  
@@ -1466,6 +1469,7 @@
 
     * **Isekai History**  
       * Cut up for bait. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+      * Sold by the jar at Deltacross's docks, and nowhere else. It draws the fish that eat Hotasol: Luchuka, Rusiara, Botoruka and Tarukapa, and Fihi on Lukewarm Lake. (See World Lore Q&A › Sinoi the Fisherman, P19.)  
 
 * **Tastes Like**  
   * Sunfish: sweet and mild. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
@@ -1807,6 +1811,7 @@
 
     * **Isekai History**  
       * Orange pearls of roe; a Forway treat. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+      * A fisher who'd rather catch than eat baits a hook with it: it draws more of its own kind. (See World Lore Q&A › Sinoi the Fisherman, P19.)  
 
   * ### **Trutawa Fish Meal**
 
@@ -2594,6 +2599,7 @@
 
     * **Isekai History**  
       * A treat to some. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+      * A fisher who'd rather catch than eat baits a hook with it: it draws more of its own kind. (See World Lore Q&A › Sinoi the Fisherman, P19.)  
 
 * **Tastes Like**  
   * Tuna: rich and red. The belly melts. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
@@ -3218,6 +3224,7 @@
 
     * **Isekai History**  
       * Cut up for bait. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+      * It draws the open sea's hunters: Magatum, Serrame and Ambiru. (See World Lore Q&A › Sinoi the Fisherman, P19.)  
 
 * **Tastes Like**  
   * Light and sweet, like sardine without the strong taste. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
@@ -3272,6 +3279,7 @@
 
     * **Isekai History**  
       * It's the only thing it's really good for. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+      * It draws the swamp's mud and carrion eaters, Bagnazu and Topiela, and the Piraspa and Piratu that hunt them. (See World Lore Q&A › Sinoi the Fisherman, P19.)  
 
 * **Tastes Like**  
   * Muddy, sour tuna. Like a Sanbi that's been left in the harbor too long, which is what it is. (See World Lore Q&A › Sinoi the Fisherman, P13.)  

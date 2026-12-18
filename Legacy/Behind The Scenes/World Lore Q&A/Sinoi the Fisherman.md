@@ -38,7 +38,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P16 | Toys: carved fish and rag dolls from different places | Applied |
 | P17 | The Fost Lamp: lit with salt water, keeping beasts away anywhere | Applied |
 | P18 | Zico and Kiko are born earlier, so Zico is in the game's 1015 A.G. | Applied |
-| P19 | Bait: what each bait draws, Hotasol Bait at Deltacross, Grubs, and roe as bait | Proposed |
+| P19 | Bait: what each bait draws, Hotasol Bait at Deltacross, Grubs, and roe as bait | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -741,7 +741,7 @@ How much a bait raises the odds (three times) and lines set with bait are game r
 - *Fauna.md › Tobilula › Tobilula Bait › Isekai History*: "It draws the open sea's hunters: Magatum, Serrame and Ambiru. (See World Lore Q&A › Sinoi the Fisherman, P19.)"
 - *Fauna.md › Dock Sanbi › Dock Sanbi Bait › Isekai History*: "It draws the swamp's mud and carrion eaters, Bagnazu and Topiela, and the Piraspa and Piratu that hunt them. (See World Lore Q&A › Sinoi the Fisherman, P19.)"
 - *Fauna.md › Sabala › Sabala Bait*: nothing new; "cut Sabala catches Sanbi, Magatum and anything else with teeth" already says it.
-- *Natural and Crafted Resources.md › Crafted from Junk*, a new entry, **Grubs** (name to confirm): "Fat grubs and larvae dug from riverbanks and the forest floor, kept in a jar of wet moss. They draw the insect eaters: Hotasol, Karkoi, Trutawa and Rakili. Sold by the jar in lake and river towns, and a forager turns them up on the road. (See World Lore Q&A › Sinoi the Fisherman, P19.)"
+- *Natural and Crafted Resources.md*, a new **Bait** group after Crafted from Junk, with one entry, **Grubs** (name to confirm): "Fat grubs and larvae dug from riverbanks and the forest floor, kept in a jar of wet moss. They draw the insect eaters: Hotasol, Karkoi, Trutawa and Rakili. Sold by the jar in lake and river towns, and a forager turns them up on the road. (See World Lore Q&A › Sinoi the Fisherman, P19.)"
 - *Fauna.md*, each roe (Fihi Fish Roe, Sanbi Fish Roe, Ptaina Fish Roe, Trutawa Roe, Magatum Roe, Tainhamu Roe), one line after its Isekai History: "A fisher who'd rather catch than eat baits a hook with it: it draws more of its own kind. (See World Lore Q&A › Sinoi the Fisherman, P19.)"
 
 **Questions for Deovandski**
@@ -749,9 +749,18 @@ How much a bait raises the odds (three times) and lines set with bait are game r
 - Where are Grubs sold: every lake and river town, or only some (Freeish's forests, Flatland)?
 - Roe as bait for every roe, or only the common ones (not Tainhamu Roe, "Sanbi gold")?
 
-**Approval notes**
+**Approval notes** (2026-12-18, word for word, in the game's chat)
+> 1) grubs is fine.
+> 2) everywhere.
+> 3) every row except tainhamu roe
 
-*(Waiting for Deovandski.)*
+("row" is roe.) So the name is Grubs, they're sold in every town, and every roe is bait except Tainhamu Roe.
+
+**Applied**
+- *Fauna.md › Hotasol › Hotasol Bait*, *Tobilula › Tobilula Bait* and *Dock Sanbi › Dock Sanbi Bait*: the lines above, as proposed.
+- *Fauna.md*, Fihi Fish Roe, Sanbi Fish Roe, Ptaina Fish Roe, Trutawa Roe and Magatum Roe: the roe line above. Tainhamu Roe stays as it was.
+- *Natural and Crafted Resources.md*, a new **Bait** group after Crafted from Junk, with **Grubs**: "Fat grubs and larvae dug from riverbanks and the forest floor, kept in a jar of wet moss. Sold by the jar in every town, and a forager turns them up on the road." and, under Usage, "Bait. They draw the insect eaters: Hotasol, Karkoi, Trutawa and Rakili."
+- The abridged Fauna (`content/bts/World Lore/Fauna.md`): the roe line on the Fihi, Sanbi and Ptaina Fish Roe, with a note in `content/bts/qa`.
 
 **Credit:** the decisions are Deovandski's. Claude wrote the wording.
 
