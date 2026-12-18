@@ -2010,6 +2010,7 @@ class Builder:
     <a class="home-link" href="/about/ai-disclosure/"><strong>AI Disclosure</strong><span>What a human made, what an AI made, and how they fit.</span></a>
     <a class="home-link ext" href="{CFG["dnd_url"]}" rel="noopener"><strong>D&amp;D West March Campaign</strong><span>A West Marches D&amp;D 5e campaign set in the world of #HusbandOutWorld.</span></a>
     <a class="home-link ext" href="{CFG["vraki_url"]}" rel="noopener"><strong>Vraki Language app</strong><span>The 2017 Windows app the Vraki writing grew from.</span></a>
+    <a class="home-link ext" href="{CFG["soundalike_url"]}" rel="noopener"><strong>Sound-Alike</strong><span>Type something and get it back in Gabiro's, Eiri's or Sinoi's voice.</span></a>
     <a class="home-link ext" href="{CFG["repo_url"]}" rel="noopener"><strong>GitHub repository</strong><span>Every original: manuscripts, notes, art and spreadsheets.</span></a>
   </div>
 </section>
@@ -2031,6 +2032,7 @@ class Builder:
                        + (f'- [{CFG["playground"]["title"]}](/playground/index.md): {CFG["playground"]["blurb"]}\n' if CFG.get('playground') else '')
                        + '- [AI Disclosure](/about/ai-disclosure/index.md)\n'
                        f'- [D&D West March Campaign]({CFG["dnd_url"]})\n- [Vraki Language app]({CFG["vraki_url"]})\n'
+                       f'- [Sound-Alike]({CFG["soundalike_url"]}): type something and get it back in Gabiro\'s, Eiri\'s or Sinoi\'s voice.\n'
                        f'- [GitHub repository]({CFG["repo_url"]})\n')
         p.desc = blurb[:160]
         p.jsonld = {'@context': 'https://schema.org', '@type': 'BookSeries', 'name': CFG['title'],
@@ -2094,8 +2096,13 @@ class Builder:
                 css += ['/css/pixel-bagarisa.css']
             elif kind == 'stroke-practice':
                 inner, about = self.vraki_practice_html(g), ''
-            comp = {'picture-quiz': 'quiz-card', 'trivia': 'quiz-card'}.get(kind, kind)
-            css.append(f'/css/{comp}.css'); js.append(f'/js/{comp}.js')
+            elif kind == 'link':  # a game on a site of its own (#398): the intro and a button out, nothing saved here
+                url = CFG[g['url']]
+                inner = f'<p class="playground-out"><a class="btn primary" href="{esc(url)}" rel="noopener">{esc(g["button"])} ↗</a></p>'
+                about = f'[{g["button"]}]({url})'
+            if kind != 'link':
+                comp = {'picture-quiz': 'quiz-card', 'trivia': 'quiz-card'}.get(kind, kind)
+                css.append(f'/css/{comp}.css'); js.append(f'/js/{comp}.js')
             tabs.append(fast_tab_html(g['title'], f'<p class="playground-intro">{intro}</p>{inner}', id=g['id'], bit=g['n']))
             md += [f'## {g["title"]}', '', re.sub(r'<a href="([^"]+)">([^<]+)</a>', r'[\2](\1)', intro), '']
             if about:
