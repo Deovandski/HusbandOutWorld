@@ -99,6 +99,10 @@
   "en": "<strong>Identification:</strong> a blue square badge with a Wozen drawn in the middle.",
   "t": "<strong>การระบุตัว:</strong> บัตรสี่เหลี่ยมสีฟ้าที่มีรูปโวเซนวาดไว้ตรงกลาง"
  },
+ "3c56e23bfce3": {
+  "en": "Hidden Soreno insignia: a line drawing of a small round rodent in a black square frame.",
+  "t": "เครื่องหมายฮิดเดนโซเรโน: ภาพลายเส้นสัตว์ฟันแทะกลมๆ ตัวเล็กในกรอบสี่เหลี่ยมสีดำ"
+ },
  "4516505b3eb9": {
   "en": "Two brothers turned passionately violent vigilantes after their entire family disappeared on the road because of scum bandits that robbed them, then buried their bodies never to be found, and revived—that’s the story they tell and convince others to join their growing ranks, but officials and scholars differ. The fact that their family was never found means it could have been beasts or a pack of wild animals, so assuming someone did it without proof is dangerous. The faction spits on that statement as they strongly believe Forway Law is outdated and wants to implement Sundeath law, where someone is not innocent until proven guilty. They believe that so much they sometimes go as far as pulling public stunts from banners to displaying corpses of bandits or even trying to kill public speakers denouncing them. Not to say they are pure evil, as they can act faster than Forway under specific scenarios, but they have wrongly punished far more than they avenged.",
   "t": "สองพี่น้องผู้กลายเป็นศาลเตี้ยที่รุนแรงและมุ่งมั่น หลังจากทั้งครอบครัวหายไปบนถนนเพราะโจรสารเลวที่ปล้นพวกเขา แล้วฝังศพไม่ให้ใครพบและชุบชีวิตได้—นั่นคือเรื่องที่พวกเขาเล่าเพื่อชักชวนคนอื่นให้เข้าร่วมกลุ่มที่ขยายตัว แต่เจ้าหน้าที่และนักวิชาการเห็นต่าง การที่ไม่เคยพบครอบครัวของพวกเขาหมายความว่าอาจเป็นสัตว์อสูรหรือฝูงสัตว์ป่า ดังนั้นการสันนิษฐานว่ามีคนทำโดยไม่มีหลักฐานจึงอันตราย กลุ่มนี้ถุยใส่คำกล่าวนั้น เพราะพวกเขาเชื่ออย่างแรงกล้าว่ากฎหมายฟอร์เวย์ล้าสมัย และอยากใช้กฎหมายซันเดธ ที่ซึ่งคนไม่ได้บริสุทธิ์จนกว่าจะพิสูจน์ได้ว่ามีความผิด พวกเขาเชื่อเรื่องนี้มากจนบางครั้งถึงขั้นจัดฉากต่อหน้าสาธารณะ ตั้งแต่ป้ายผ้าไปจนถึงการแสดงศพโจร หรือแม้แต่พยายามฆ่าผู้ปราศรัยที่ประณามพวกเขา ไม่ใช่ว่าพวกเขาชั่วร้ายล้วนๆ เพราะพวกเขาลงมือได้เร็วกว่าฟอร์เวย์ในบางสถานการณ์ แต่พวกเขาลงโทษผิดคนมากกว่าที่แก้แค้นได้ถูกตัวเสียอีก"
@@ -154,6 +158,10 @@
  "6cbabddebdff": {
   "en": "Entertainer",
   "t": "นักให้ความบันเทิง"
+ },
+ "71c8aec02787": {
+  "en": "A group inside Forway's administration that seeks power by unifying Forway into a single nation, then bringing every leader under its command. Their formal goal is to finish what the courtroom scientists started: abolish the kingdoms altogether, one nation under Forway. The scientists toppled the kings in 680 A.G. but stopped short: Forway ended up a controller between the kingdoms, more a united council than a crown, and the Black Sapphires still mean to go all the way. Not the same as the Hidden Soreno, but with somewhat similar goals.",
+  "t": "กลุ่มหนึ่งภายในฝ่ายบริหารของฟอร์เวย์ที่แสวงหาอำนาจด้วยการรวมฟอร์เวย์เป็นชาติเดียว แล้วนำผู้นำทุกคนมาอยู่ใต้คำสั่งของตน เป้าหมายอย่างเป็นทางการของพวกเขาคือสานต่องานที่นักวิทยาศาสตร์ประจำราชสำนักเริ่มไว้ให้จบ: ยกเลิกอาณาจักรทั้งหมด เหลือชาติเดียวภายใต้ฟอร์เวย์ นักวิทยาศาสตร์โค่นกษัตริย์ใน 680 A.G. แต่หยุดไว้กลางทาง: ฟอร์เวย์จึงกลายเป็นผู้ควบคุมระหว่างอาณาจักร เป็นสภาที่รวมกันมากกว่าจะเป็นราชบัลลังก์ และแบล็กแซฟไฟร์ยังตั้งใจจะไปให้สุดทาง ไม่ใช่กลุ่มเดียวกับฮิดเดนโซเรโน แต่มีเป้าหมายคล้ายกันอยู่บ้าง"
  },
  "764f21af36e8": {
   "en": "<strong>Area of operation:</strong> all regions, since Sapphires are accepted everywhere.",
@@ -283,9 +291,17 @@
   "en": "<strong>Identification:</strong> a small paper drawing they hide away, as a badge of their honor and intentions.",
   "t": "<strong>การระบุตัว:</strong> ภาพวาดเล็กๆ บนกระดาษที่พวกเขาซ่อนไว้ เป็นตราแห่งเกียรติและเจตนาของพวกเขา"
  },
+ "a66352080479": {
+  "en": "<strong>Area of operation:</strong> around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises.",
+  "t": "<strong>พื้นที่ปฏิบัติการ:</strong> รอบฟอร์เวย์ ส่วนใหญ่บนถนนฟอร์เวย์–ซันบี ส่วนใหญ่โจมตีนักเดินทางเฉพาะราย แต่บางครั้งก็ปล้นบ้านเมื่อมีโอกาส"
+ },
  "a67663ee5a07": {
   "en": "<strong>Recruitment:</strong> the rich aristocrats' most trusted people are enrolled as Sorenos.",
   "t": "<strong>การรับสมาชิก:</strong> คนที่ไว้ใจที่สุดของขุนนางผู้มั่งคั่งถูกรับเข้าเป็นโซเรโน"
+ },
+ "a6c2dcf7f26a": {
+  "en": "<strong>Area of operation:</strong> in Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. Their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with.",
+  "t": "<strong>พื้นที่ปฏิบัติการ:</strong> ในเล่ม 3 พวกเขาจับตัวซีนอยไว้ใกล้กรีนซี และลอราสั่งให้ล้างสมอง สถานบันเทิงของพวกเขาตั้งอยู่รอบฟอร์เวย์ ให้บริการลูกค้าระดับบน และรวบรวมข้อมูลเกี่ยวกับเป้าหมาย ตัวแทนของพวกเขามักเป็นธุรกิจข้างเคียงที่สายลับติดต่อด้วย"
  },
  "a9b60159a172": {
   "en": "Katsuki Flatland, Katsumi Flatland, and 80+",
@@ -470,6 +486,10 @@
  "f65205b49e80": {
   "en": "Ex-adventurers who fell from grace after growing fed up with the Adventurer's guild's predatory revival fees. They turned to banditry, targeting Forway treasuries specifically. Most of their attempts so far were uncovered or fought off, and the ex-adventurers who were caught were tortured in hidden places. The rest are on the run, surviving day to day by targeting Forway guards and any small Forway fish they can sink their teeth into.",
   "t": "อดีตนักผจญภัยที่ตกต่ำหลังเอือมระอากับค่าชุบชีวิตแบบเอาเปรียบของกิลด์นักผจญภัย พวกเขาหันไปเป็นโจร เล็งคลังของฟอร์เวย์โดยเฉพาะ ความพยายามส่วนใหญ่จนถึงตอนนี้ถูกเปิดโปงหรือถูกต้านไว้ได้ และอดีตนักผจญภัยที่ถูกจับได้ถูกทรมานในที่ลับ ที่เหลือหนีอยู่ เอาตัวรอดไปวันๆ โดยเล็งทหารยามฟอร์เวย์และปลาเล็กปลาน้อยของฟอร์เวย์ที่พวกเขาฝังเขี้ยวได้"
+ },
+ "f6c0a732d0cf": {
+  "en": "Once a famous guild of Wood People killers, it fell apart when some bad Wood Yabuca (apples) joined and steered it into banditry. Adventurers went after their heads, and they now seem disbanded, though some say otherwise. They act like the Blue Wozens but blame the Wood People instead, and their motive is simply easy money, not revenge. They often harass villagers for protection money against the Wood People, or deliberately set the Wood People on the village to attack it mindlessly. The name is ironic on purpose: a guild of Wood People killers that now lives off the Wood People.",
+  "t": "ครั้งหนึ่งเคยเป็นกิลด์นักฆ่าวูดพีเพิลชื่อดัง แต่ล่มสลายเมื่อวูดยาบูกา (แอปเปิล) เน่าๆ บางตัวเข้าร่วมและพามันไปสู่การเป็นโจร นักผจญภัยตามล่าหัวพวกเขา และตอนนี้ดูเหมือนจะสลายตัวไปแล้ว แม้บางคนจะบอกว่าไม่ พวกเขาทำตัวเหมือนบลูโวเซน แต่โทษวูดพีเพิลแทน และแรงจูงใจก็แค่เงินง่ายๆ ไม่ใช่การแก้แค้น พวกเขามักรีดไถชาวบ้านเป็นค่าคุ้มครองจากวูดพีเพิล หรือจงใจปล่อยวูดพีเพิลให้โจมตีหมู่บ้านอย่างไร้สติ ชื่อนี้ประชดโดยตั้งใจ: กิลด์นักฆ่าวูดพีเพิลที่ตอนนี้หากินกับวูดพีเพิล"
  },
  "f9946253fa37": {
   "en": "Black Sapphires insignia: a dark-blue faceted disc with golden swirling arms.",
