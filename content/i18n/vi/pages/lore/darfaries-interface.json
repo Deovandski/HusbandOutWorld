@@ -235,6 +235,10 @@
   "en": "<strong>Increase/Decrease:</strong> behaves like Create/Destroy.",
   "t": "<strong>Increase/Decrease:</strong> hoạt động như Create/Destroy."
  },
+ "47e4c6272f1b": {
+  "en": "This is where some progress has been made in extending the interface. In casual speech people say a spell either way round (\"CREATE FIRE\" for FIRE CREATE, Vol 3), but the logogram is always OBJECT VERB, and nobody has managed to change that structure, but people have packed more information into the object while keeping the casting consistent. Forway hasn't approved a new compound object for sigil rings in a while: there's a single requirement, but it's incredibly tough to meet. Random passersby are asked to use the experimental sigil ring, and if any of them miscasts, the compound object isn't approved.",
+  "t": "Đây là nơi đã có một số tiến bộ trong việc mở rộng giao diện. Khi nói, người ta đọc phép theo thứ tự nào cũng được (\"CREATE FIRE\" cho FIRE CREATE, Tập 3), nhưng ký tự luôn là OBJECT VERB, và chưa ai thay đổi được điều đó, nhưng người ta đã nhồi thêm thông tin vào đối tượng mà vẫn giữ cho việc thi triển nhất quán. Đã lâu rồi Forway chưa phê duyệt một đối tượng ghép mới nào cho nhẫn ấn: chỉ có một yêu cầu duy nhất, nhưng cực kỳ khó đáp ứng. Những người qua đường ngẫu nhiên được mời dùng chiếc nhẫn ấn thử nghiệm, và nếu bất kỳ ai trong số họ thi triển hỏng, đối tượng ghép đó không được phê duyệt."
+ },
  "47fb12785962": {
   "en": "A missing head",
   "t": "Mất đầu"
@@ -343,6 +347,10 @@
   "en": "The Buhraies either were more efficient with this interface or used something else that gave them a leg up. Forway made the Transmute symbol official purely to help research.",
   "t": "Người Buhraies hoặc dùng giao diện này hiệu quả hơn, hoặc dùng một thứ khác giúp họ chiếm ưu thế. Forway chính thức hóa ký hiệu Transmute hoàn toàn để giúp nghiên cứu."
  },
+ "625922f19758": {
+  "en": "The ball on the soul ring is only a visual counter. What a Create spell makes follows the General Power Effects, as kg of element ×1000: about 100 kg at Tier I, 200 kg at Tier II, doubling with every tier (51,200 kg at Tier X).",
+  "t": "Quả cầu trên vòng linh hồn chỉ là bộ đếm trực quan. Những gì một phép Create tạo ra theo Hiệu ứng Sức mạnh Chung, tính bằng kg nguyên tố ×1000: khoảng 100 kg ở Bậc I, 200 kg ở Bậc II, gấp đôi qua mỗi bậc (51.200 kg ở Bậc X)."
+ },
  "6462a34fdd62": {
   "en": "Put lost limbs close to the body, so regrowing them doesn't take as much energy. Severe damage makes the body use a lot of energy to heal.",
   "t": "Đặt các chi bị mất gần cơ thể, để việc mọc lại không tốn nhiều năng lượng. Tổn thương nặng khiến cơ thể dùng rất nhiều năng lượng để lành."
@@ -402,6 +410,10 @@
  "6fadfb89a110": {
   "en": "<strong>Verb:</strong> the change being applied. With no verb, the soul energy falls back on the caster's own idea of what it should do.",
   "t": "<strong>Động từ:</strong> sự thay đổi được áp dụng. Không có động từ, năng lượng linh hồn quay về theo ý niệm của chính người thi triển về điều nó nên làm."
+ },
+ "702f9cc86590": {
+  "en": "A piece of someone's flesh can be grown with Body Restore to see their real body (to identify a disguised intruder, for example): Restore on existing flesh keeps other interfaces' changes, but flesh regrown from a scrap is built from the soul's genes, so it shows the real body.",
+  "t": "Một mẩu thịt của ai đó có thể được nuôi lớn bằng Body Restore để thấy cơ thể thật của họ (chẳng hạn để nhận ra một kẻ đột nhập cải trang): Restore trên phần thịt sẵn có giữ lại những thay đổi từ các giao diện khác, nhưng thịt mọc lại từ một mẩu vụn được tạo từ gen của linh hồn, nên nó cho thấy cơ thể thật."
  },
  "703d02d20cde": {
   "en": "In short: choose the spell, put energy into it, and release it. A spell has two parts:",
@@ -475,6 +487,10 @@
   "en": "Ring #2: 8",
   "t": "Vòng #2: 8"
  },
+ "7f4115970b77": {
+  "en": "<strong>What each tier can heal</strong> (a rough guide for healing the whole body: a single localized injury can take less, as when Eiri set Kibe's broken neck at Tier III in Vol 1):",
+  "t": "<strong>Mỗi bậc chữa được gì</strong> (hướng dẫn sơ bộ để chữa toàn thân: một vết thương khu trú có thể cần ít hơn, như khi Eiri nắn lại cái cổ gãy của Kibe ở Bậc III trong Tập 1):"
+ },
  "804cb96bfdea": {
   "en": "To release the spell, unclench the fingers. To add motion to the spell, cock your arm, then throw it towards the target to transfer the inertia into the spell.",
   "t": "Để giải phóng phép, hãy mở các ngón tay ra. Để thêm chuyển động cho phép, hãy co tay lại, rồi ném về phía mục tiêu để truyền quán tính vào phép."
@@ -530,6 +546,14 @@
  "930585f35c72": {
   "en": "<strong>Choose the spell</strong> (see Language › Darfaries Interface Language). Either put on a sigil ring:",
   "t": "<strong>Chọn phép</strong> (xem Ngôn ngữ › Ngôn ngữ Giao diện Darfaries). Hoặc đeo một chiếc nhẫn ấn:"
+ },
+ "933a2dd12966": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species Fuhraies’s, Buhraies’s, and Lishies’s genetics and their own interfaces. One would assume that would lead to one of the most potent, versatile interfaces that would be as, if not more, powerful than Buhraies interface. In some ways, it is as it gels incredibly well with sigil rings or drawing logograms on it, as you don’t even have to think about it once you get the hand coordination just right. However, this came at the expense that if you do not draw a logogram, it is nearly impossible to control it.",
+  "t": "Giao diện nổi tiếng này được Buhraies xây dựng trên bộ gen pha trộn của hậu duệ Hiệp ước Núi, sự hợp nhất giữa bộ gen của các chủng loài cổ đại Fuhraies, Buhraies và Lishies cùng các giao diện của chính họ. Người ta sẽ cho rằng điều đó dẫn đến một trong những giao diện mạnh mẽ, đa năng nhất, mạnh ngang, nếu không hơn, giao diện Buhraies. Ở một số mặt thì đúng vậy, vì nó kết hợp cực kỳ tốt với nhẫn ấn hoặc vẽ ký tự lên đó, vì bạn thậm chí không cần nghĩ đến nữa khi đã phối hợp tay thuần thục. Tuy nhiên, cái giá là nếu bạn không vẽ ký tự, gần như không thể điều khiển được nó."
+ },
+ "93c8517b73a4": {
+  "en": "<strong>Create:</strong> originally, it tried to recreate the target's body, born where the spell was started. It must be fed Black Honey to grow the clone, and it stays lifeless unless the original is killed, since only one being can connect to a soul. Cloning yourself shortens your lifespan and raises your cancer risk, because the soul's link is forced to thin out, so it's heavily discouraged.",
+  "t": "<strong>Create:</strong> ban đầu cố tái tạo cơ thể của mục tiêu, sinh ra tại nơi phép được bắt đầu. Nó phải được cho ăn mật đen để bản sao lớn lên, và nó vẫn vô hồn trừ khi bản gốc bị giết, vì chỉ một thực thể có thể kết nối với một linh hồn. Tự nhân bản bản thân làm giảm tuổi thọ và tăng nguy cơ ung thư, vì liên kết của linh hồn bị buộc phải mỏng đi, nên việc này bị khuyến cáo mạnh mẽ."
  },
  "95ca95757aa4": {
   "en": "Cat. Soul",
@@ -607,6 +631,10 @@
   "en": "Cobalt → Nickel",
   "t": "Coban → Niken"
  },
+ "b1e8eea6f392": {
+  "en": "Nari sticks (nari stones chained together) fuel the spell. Each stone in a stick is spent once; a cast can drain part of a stick or several sticks, and whatever stones are left stay usable. They aren't cheap.",
+  "t": "Que nari (các viên đá nari xâu thành chuỗi) cung cấp năng lượng cho phép. Mỗi viên đá trong một que chỉ dùng được một lần; một lần thi triển có thể tiêu hao một phần que hoặc nhiều que, và những viên còn lại vẫn dùng được. Chúng chẳng rẻ chút nào."
+ },
  "b325204b56ca": {
   "en": "The best-known spells (healing, reviving, elemental and more) can be bought at any Soul Energy shop.",
   "t": "Những phép nổi tiếng nhất (chữa thương, hồi sinh, nguyên tố và hơn thế nữa) có thể mua ở bất kỳ cửa hàng Năng lượng linh hồn nào."
@@ -634,6 +662,10 @@
  "bc6f4bc6da01": {
   "en": "Heals",
   "t": "Chữa được"
+ },
+ "bd854cbd995b": {
+  "en": "Most humans living in the new millennium of 1000 A.G. can be considered a new subspecies of intermixing Darfaries and Wozefaries with Naked Bruntos—a.k.a humans according to Darfaries. Interbreed humans can use this interface despite all lacking the same protruding nerves: they have the nerves inside, but no visible veins. Some show characteristics of the distinct Darfaries’ floppy ears and more prominent tusks, but only in sporadic cases. This has created friction in the past and still does to this day as Darfaries, especially ones living in Gandew, refuse to interbreed with humans to avoid losing the traits that are so part of their racial identity.",
+  "t": "Hầu hết con người sống trong thiên niên kỷ mới năm 1000 A.G. có thể được coi là một phân loài mới từ việc lai giữa Darfaries và Wozefaries với Naked Bruntos—hay con người theo cách gọi của Darfaries. Con người lai có thể dùng giao diện này dù tất cả đều không có những dây thần kinh nổi lên như vậy: dây thần kinh nằm bên trong, nhưng không có gân máu nào lộ ra. Một số có đặc điểm đôi tai cụp đặc trưng của Darfaries và ngà nổi rõ hơn, nhưng chỉ trong những trường hợp lẻ tẻ. Điều này đã tạo ra xích mích trong quá khứ và đến nay vẫn vậy, vì Darfaries, đặc biệt là những người sống ở Gandew, từ chối lai với con người để tránh mất đi những đặc điểm gắn liền với bản sắc chủng tộc của họ."
  },
  "bdc1fd5d3c0f": {
   "en": "Shell",
@@ -663,6 +695,10 @@
   "en": "<strong>Repel/Attract:</strong> the target repels or attracts the element. With no target, the soul flame simply evaporates.",
   "t": "<strong>Repel/Attract:</strong> mục tiêu đẩy hoặc hút nguyên tố. Không có mục tiêu, lửa linh hồn đơn giản là bốc hơi."
  },
+ "c7c2fe167406": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species…",
+  "t": "Giao diện nổi tiếng này được Buhraies xây dựng trên bộ gen pha trộn của hậu duệ Hiệp ước Núi, sự hợp nhất giữa các chủng loài cổ đại…"
+ },
  "c7e54ecd4ad8": {
   "en": "The ball's size follows the General Power Effects: 0.1 cm at Tier I, doubling with every tier (51.2 cm at Tier X).",
   "t": "Kích thước quả cầu theo Hiệu ứng Sức mạnh Chung: 0,1 cm ở Bậc I, gấp đôi qua mỗi bậc (51,2 cm ở Bậc X)."
@@ -682,6 +718,10 @@
  "caca7f199089": {
   "en": "The elemental verbs, with frozen earth.",
   "t": "Các động từ nguyên tố, với đất đóng băng."
+ },
+ "cb5de37d9f4f": {
+  "en": "<strong>Someone's soul energy:</strong> when the person touches their middle and ring fingers, the Darfaries veins in their hand light up with soul flame (every race that came after the ancient species has them: Darfaries, Wozefaries, Sorefaries and humans; in humans the nerves are inside, enough to cast, but don't show as veins unless an Arm Light gel brings them out), and the caster's other hand \"eats\" the flames.",
+  "t": "<strong>Năng lượng linh hồn của một người:</strong> khi người đó chạm ngón giữa và ngón áp út, các mạch Darfaries trên bàn tay họ bừng sáng lửa linh hồn (mọi chủng tộc xuất hiện sau các loài cổ đại đều có chúng: Darfaries, Wozefaries, Sorefaries và loài người; ở loài người các dây thần kinh nằm bên trong, đủ để thi triển, nhưng không hiện ra như gân máu trừ khi một gel Arm Light làm chúng nổi lên), và bàn tay kia của người thi triển “ăn” ngọn lửa."
  },
  "cb864e0c3c67": {
   "en": "Keeping your fingers clenched on the hand you used the logograms on, you must now trap the fingers, or nari stone stick, then reverse the motion while keeping the fingers clenched. This sort of “eating“ motion will suck the power and create a ball into one of the rings that will temporarily hold power. Do not worry about how fast it zips around. The rings will keep it in check until you release the spell in the final step.",
@@ -738,6 +778,10 @@
  "dcc44733ccdb": {
   "en": "Minor broken bones and medium blood loss",
   "t": "Gãy xương nhẹ và mất máu vừa"
+ },
+ "dd9d94018605": {
+  "en": "<strong>Tiers:</strong> the more soul energy (and flesh) put in, the higher the chance of getting a soul to your specifications. The more things you seek in a soul, the more its power is diluted across those skills: ask for someone good at singing, baking and herding, and the energy poured in will most likely be spread evenly among the three. At times the distribution comes out erratic, because the spell \"captures\" and summons a soul in decay that happens to match the summoner's requirements. It also de-ages the target soul: the Black Sapphires' costly lead toward longer life.",
+  "t": "<strong>Bậc:</strong> càng nhiều năng lượng linh hồn (và thịt) được đưa vào, cơ hội có được một linh hồn đúng yêu cầu càng cao. Bạn tìm càng nhiều thứ ở một linh hồn, sức mạnh của nó càng bị pha loãng qua các kỹ năng đó: yêu cầu một người giỏi hát, làm bánh và chăn gia súc, và năng lượng đổ vào nhiều khả năng sẽ được chia đều cho cả ba. Đôi khi sự phân bổ ra thất thường, vì phép “bắt” và triệu hồi một linh hồn đang phân rã tình cờ khớp với yêu cầu của người triệu hồi. Nó cũng làm trẻ lại linh hồn mục tiêu: con đường tốn kém của Black Sapphires để sống lâu hơn."
  },
  "ddf5082031ec": {
   "en": "Each ring has one spell carved into it, such as Body Restore or Shock Create.",
@@ -802,6 +846,10 @@
  "f7e4312c3e9b": {
   "en": "Body parts for later use are kept in jars of a viscous red jelly: finely ground nari stone mixed with blood.",
   "t": "Các bộ phận cơ thể để dùng sau được giữ trong lọ thạch đỏ sệt: đá nari nghiền mịn trộn với máu."
+ },
+ "f81197a11fe5": {
+  "en": "<strong>What happened in Vol 1, Chapter 1:</strong> Gabiro was trying to bind a specific soul. A lack of proper concentration and not enough nari power made all the soul and body genetic information suddenly meld, triggering a White Hole event, and the soul energy of everyone involved fused into a single being. In that event, a nearly decayed soul (Harry's) was bound by pure chance. What was left of the soul tied to the bagarisa corpse used in the \"summoning ritual\" was wildly different from Harry's. When the explosion happened, Gabiro's own soul was fused into the mix too, and Harry's soul absorbed the capacity of all three. That's how Harry woke up able to speak Vraki, the common language, and why he later develops a custom interface (Vol 4). Gabiro's soul was split: part went into Harry (his language and capacity), and the rest into the fanchaki Fanbiro, which is why Fanbiro is only bird-like. The soul explosion at the Magina farm (Arc 2) later separated Harry's part from him.",
+  "t": "<strong>Chuyện gì đã xảy ra ở Tập 1, Chương 1:</strong> Gabiro đang cố liên kết một linh hồn cụ thể. Thiếu sự tập trung đúng mức và không đủ sức mạnh nari khiến toàn bộ thông tin di truyền của linh hồn và cơ thể đột ngột hòa vào nhau, gây ra một sự kiện Hố Trắng, và năng lượng linh hồn của tất cả những người liên quan hợp nhất thành một thực thể duy nhất. Trong sự kiện đó, một linh hồn gần như đã phân rã (của Harry) được liên kết hoàn toàn do tình cờ. Những gì còn lại của linh hồn gắn với xác bagarisa dùng trong “nghi lễ triệu hồi” khác hẳn với linh hồn của Harry. Khi vụ nổ xảy ra, chính linh hồn của Gabiro cũng bị hợp nhất vào, và linh hồn của Harry hấp thụ năng lực của cả ba. Đó là lý do Harry tỉnh dậy đã nói được tiếng Vraki, ngôn ngữ chung, và vì sao về sau anh phát triển một giao diện tùy chỉnh (Tập 4). Linh hồn của Gabiro bị tách đôi: một phần vào Harry (ngôn ngữ và năng lực của ông), và phần còn lại vào con fanchaki Fanbiro, vì thế Fanbiro chỉ trông giống một con chim. Vụ nổ linh hồn ở trang trại Magina (Arc 2) về sau đã tách phần của Harry ra khỏi nó."
  },
  "ff5ced0ff9c1": {
   "en": "Wind VERB",
