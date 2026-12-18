@@ -2297,6 +2297,7 @@
     * She likes to sit by herself, and think. She tends to occupy her hands with something, usually adjusting her bracelets as she ponders on.  
     * Doesn't wear sleeves. (See World Lore Q&A › Vol 4 Draft 2, Q21.)  
     * Never wears rings: her jewelry is her bracelets. (See World Lore Q&A › Vol 4 Lore Review, R1.)  
+    * Errata: Vol 1's "metallic golden rings in her hands" at Harry's first dinner means her wrists: those are her bracelets. (See World Lore Q&A › Vol 4 Lore Review, R1.)  
     * Start sub with “1039 A.G. Paulin 21st, Freeday at about Sunnuhigh—”  
   * **Verbal**  
     * Kind, neutral tone with well enunciated words with no pauses between words, but rather sentences. She thinks through what she wants to say, but most things she thinks through her head never comes out.  

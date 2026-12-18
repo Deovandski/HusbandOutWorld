@@ -38,7 +38,12 @@ And, the same day:
 
 **Applied**
 - *Characters.md › Neferteri:* the rings are gone from the Q21 line, and a new line says she never wears rings: her jewelry is her bracelets.
-- The Vol 1 line is left as published, as the Lore Consistency README says for published volumes. It still mentions her rings; whether the website should show it differently is his call.
+- **Errata, Vol 1:** "the metallic golden rings in her hands clashed on it" was a slip for her wrists: those golden rings are her bracelets. His words (2026-12-18):
+  > Gotcha. That was a slip up. Should have said "wrists" instead of hands.
+
+  > Add the errata note
+
+  The published Vol 1 text stays as it is, as the Lore Consistency README says for published volumes.
 
 ---
 
