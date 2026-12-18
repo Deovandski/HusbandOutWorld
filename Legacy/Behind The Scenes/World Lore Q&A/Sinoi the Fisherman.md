@@ -38,6 +38,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P16 | Toys: carved fish and rag dolls from different places | Applied |
 | P17 | The Fost Lamp: lit with salt water, keeping beasts away anywhere | Applied |
 | P18 | Zico and Kiko are born earlier, so Zico is in the game's 1015 A.G. | Applied |
+| P19 | Bait: what each bait draws, Hotasol Bait at Deltacross, Grubs, and roe as bait | Proposed |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -718,6 +719,41 @@ The game's issue #887: Zico Half-Cruro says hi and brings a gift for Itanema in 
 - *Public/characters.md*: the dates in both descriptions.
 
 **Credit:** the decision is Deovandski's. Claude wrote the wording.
+
+---
+
+## P19. Bait: what each bait draws, Hotasol Bait at Deltacross, Grubs, and roe as bait
+
+The game's issue #938 (Deovandski/Sinoi-the-fisherman#938): bait that picks the fish. The idea is that a fish bites what it eats, so each bait draws the fish one step up its food chain (Fauna › Food Chains, P13). Four baits are already in the World Lore: Sabala Bait ("Cut, sold by the bucket at every dock"), Hotasol Bait, Tobilula Bait and Dock Sanbi Bait ("Cut up for bait"; "It's the only thing it's really good for"). What most of them draw, and where some are found, isn't written yet.
+
+**Deovandski's decisions** (2026-12-18, his picks from the options the AI offered in the game's chat; "(Recommended)" marks the AI's suggestion)
+
+| Asked | His answer |
+|---|---|
+| Which baits should the game have? | The four lore baits (Recommended), grubs for the insect eaters, and roe as targeted bait |
+| Where should you get each bait? | As proposed (Recommended): Sabala at every dock market, Hotasol sold only at Deltacross, Tobilula and Dock Sanbi only from cleaning the catch |
+
+How much a bait raises the odds (three times) and lines set with bait are game rules, so they stay in the game repo.
+
+**Proposed lines** (nothing goes in until the approval notes below are filled in)
+
+- *Fauna.md › Hotasol › Hotasol Bait › Isekai History*: "Sold by the jar at Deltacross's docks, and nowhere else. It draws the fish that eat Hotasol: Luchuka, Rusiara, Botoruka and Tarukapa, and Fihi on Lukewarm Lake. (See World Lore Q&A › Sinoi the Fisherman, P19.)"
+- *Fauna.md › Tobilula › Tobilula Bait › Isekai History*: "It draws the open sea's hunters: Magatum, Serrame and Ambiru. (See World Lore Q&A › Sinoi the Fisherman, P19.)"
+- *Fauna.md › Dock Sanbi › Dock Sanbi Bait › Isekai History*: "It draws the swamp's mud and carrion eaters, Bagnazu and Topiela, and the Piraspa and Piratu that hunt them. (See World Lore Q&A › Sinoi the Fisherman, P19.)"
+- *Fauna.md › Sabala › Sabala Bait*: nothing new; "cut Sabala catches Sanbi, Magatum and anything else with teeth" already says it.
+- *Natural and Crafted Resources.md › Crafted from Junk*, a new entry, **Grubs** (name to confirm): "Fat grubs and larvae dug from riverbanks and the forest floor, kept in a jar of wet moss. They draw the insect eaters: Hotasol, Karkoi, Trutawa and Rakili. Sold by the jar in lake and river towns, and a forager turns them up on the road. (See World Lore Q&A › Sinoi the Fisherman, P19.)"
+- *Fauna.md*, each roe (Fihi Fish Roe, Sanbi Fish Roe, Ptaina Fish Roe, Trutawa Roe, Magatum Roe, Tainhamu Roe), one line after its Isekai History: "A fisher who'd rather catch than eat baits a hook with it: it draws more of its own kind. (See World Lore Q&A › Sinoi the Fisherman, P19.)"
+
+**Questions for Deovandski**
+- Is "Grubs" the name? Something of the world's own would be written by sound in every translation.
+- Where are Grubs sold: every lake and river town, or only some (Freeish's forests, Flatland)?
+- Roe as bait for every roe, or only the common ones (not Tainhamu Roe, "Sanbi gold")?
+
+**Approval notes**
+
+*(Waiting for Deovandski.)*
+
+**Credit:** the decisions are Deovandski's. Claude wrote the wording.
 
 ---
 
