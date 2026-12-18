@@ -23,6 +23,10 @@
   "en": "Removes hair, pimples, blackheads and so on, along with tattoos.",
   "t": "Remove pelos, espinhas, cravos e assim por diante, junto com as tatuagens."
  },
+ "04d02c504ca7": {
+  "en": "Rubbed on hands or feet, they stay nimble in the snow, with no numbness or frostbite. The skin there turns faintly yellow-green.",
+  "t": "Esfregado nas mãos ou nos pés, eles continuam ágeis na neve, sem dormência nem queimadura de frio. A pele ali fica levemente verde-amarelada."
+ },
  "06a815bb69e8": {
   "en": "This one is pretty straightforward. Fish gills mixed with ground nari and water, and there you go! You can breathe underwater! Well, it's more complex, actually. Depending on the quality of the nari gel, gills develop on the back, near the lungs, or on the sides of the neck, impacting efficiency. Tier I (Cosmetic) usually results in Malformed gills on the person slurping this gel, causing them to be unable to breathe air or water quite right or eat properly. Tier II (Localized) does come with better water breathing. The skin might become slightly scaly, and the person must swim to breathe underwater while no longer being able to breathe air. Some custom versions figured out a way to still allow people to breathe air, though expect to pay top balls for it. Meanwhile, Tier III (Regional) gives you far more efficient water breathing while costing you any remaining air-breathing, with some versions allowing you to eat again. Some nari gels worsen scaly skin or give core temperature regulation issues, while other variants will enable you to stand still while the gills and other structures pump the water through. Tier IV (Whole Body) typically allows one to breathe even in swampy, less oxygenated water, but you might become more fish than human... In other words, your breath goes glub glub.",
   "t": "Este é bem direto. Guelras de peixe misturadas com nari moído e água, e pronto! Você consegue respirar debaixo d’água! Bom, na verdade é mais complexo. Dependendo da qualidade do gel nari, as guelras se desenvolvem nas costas, perto dos pulmões, ou nas laterais do pescoço, o que afeta a eficiência. O Nível I (Cosmético) geralmente resulta em guelras malformadas em quem engole este gel, fazendo com que a pessoa não consiga respirar ar ou água direito, nem comer direito. O Nível II (Localizado) vem com uma respiração debaixo d’água melhor. A pele pode ficar levemente escamosa, e a pessoa precisa nadar para respirar debaixo d’água, sem conseguir mais respirar ar. Algumas versões personalizadas descobriram um jeito de ainda permitir respirar ar, mas espere pagar muitas bolas por isso. Já o Nível III (Regional) te dá uma respiração debaixo d’água muito mais eficiente, ao custo de qualquer respiração de ar que restasse, com algumas versões permitindo que você volte a comer. Alguns géis nari pioram a pele escamosa ou causam problemas de regulação da temperatura corporal, enquanto outras variantes permitem que você fique parado enquanto as guelras e outras estruturas bombeiam a água. O Nível IV (Corpo inteiro) normalmente permite respirar até em água de pântano, com menos oxigênio, mas você pode virar mais peixe do que humano... Em outras palavras, a sua respiração vira glub glub."
@@ -167,6 +171,10 @@
   "en": "Molten Nari worm shells mixed with tons of ground Nari stone and sweet lake water. It serves as an antidote or reset to cleanse any effects caused by this interface on the body. As you drink it, you can feel a particular gasification reaction in your mouth, going down your throat and continuing on your stomach. The bubbly feeling disappears once it finishes reacting with the salt in the body and resetting and restoring your current flesh genes to match your soul genes—albeit the restoring part is not as efficient as Body Restore from the Darfaries Interface.",
   "t": "Cascas derretidas de Nari worm misturadas com toneladas de pedra nari moída e água de Sweet Lake. Ele serve como antídoto ou como reset para limpar qualquer efeito causado por esta interface no corpo. Ao bebê-lo, você sente uma reação de gaseificação peculiar na boca, descendo pela garganta e continuando no estômago. A sensação borbulhante desaparece depois que ele termina de reagir com o sal do corpo, resetando e restaurando os seus genes da carne atuais para corresponderem aos seus genes da alma — embora a parte da restauração não seja tão eficiente quanto o Body Restore da Interface Darfaries."
  },
+ "24e3581f6b52": {
+  "en": "Perfect water breathing. Scaly skin as a side effect. Can't stay still: has to keep swimming to breathe, like a shark. Unable to breathe air.",
+  "t": "Respiração perfeita debaixo d'água. Pele escamosa como efeito colateral. Não consegue ficar parado: precisa continuar nadando para respirar, como um tubarão. Incapaz de respirar ar."
+ },
  "24f63a91437d": {
   "en": "Causes a groggy response. The person ends up falling unconscious. This item (in higher potencies than Tier I) is forbidden by Forway. Found on black markets.",
   "t": "Causa uma reação de grogue. A pessoa acaba perdendo a consciência. Este item (em potências maiores que o Nível I) é proibido por Forway. Encontrado nos mercados negros."
@@ -255,6 +263,10 @@
   "en": "Wozen Smell nari gel: a corked jar holding red gel with dark pointed pieces.",
   "t": "Gel nari Wozen Smell: um pote com rolha com gel vermelho e pedaços escuros pontudos."
  },
+ "35e2177aaa1a": {
+  "en": "<strong>Inventor:</strong> Ice fishers at the foot of Gandew and Fuhrair, where the vine grows wild, after watching it keep its host trees from freezing.",
+  "t": "<strong>Inventor:</strong> Pescadores no gelo ao pé de Gandew e de Fuhrair, onde o cipó cresce solto, depois de vê-lo impedir que as árvores hospedeiras congelassem."
+ },
  "364c7faec449": {
   "en": "<strong>Cost:</strong> 42–84 Pearls for ~200 g.",
   "t": "<strong>Custo:</strong> 42–84 Pearls por ~200 g."
@@ -294,6 +306,14 @@
  "3af64c701f49": {
   "en": "Made from ground nari with Trunk People's blood and arms. Darfaries veins light up and change according to their emotions. Some have slightly more control over it. Often for party tricks, but also helps in Bahyum or other dark places where the person themselves lights up instead of relying on items that could be stolen or destroyed. In humans, the Darfaries veins appear too, but not as bright as in Darfaries and related species.",
   "t": "Feito de nari moído com sangue e braços do Trunk People. As veias Darfaries se acendem e mudam de acordo com as emoções da pessoa. Alguns têm um pouco mais de controle sobre isso. Muitas vezes para truques de festa, mas também ajuda em Bahyum ou em outros lugares escuros, onde a própria pessoa se ilumina em vez de depender de itens que poderiam ser roubados ou destruídos. Nos humanos, as veias Darfaries também aparecem, mas não tão brilhantes quanto nos Darfaries e nas espécies aparentadas."
+ },
+ "3b257aba7c5d": {
+  "en": "<strong>Inventor:</strong> Someone in what is now Tolerideme, around 140 B.G.",
+  "t": "<strong>Inventor:</strong> Alguém do que hoje é Tolerideme, por volta de 140 B.G."
+ },
+ "3ba9a95d8ea1": {
+  "en": "Made from ground nari mixed with the sap of a Rakuja vine: the vine's own antifreeze, which it makes when it senses the cold. A Nari Gel shop makes it, for less when the customer brings the vine.",
+  "t": "Feito de nari moída misturada com a seiva de um cipó de Rakuja: o anticongelante do próprio cipó, que ele produz quando sente frio. Uma loja de géis nari faz, e sai mais barato se o cliente trouxer o cipó."
  },
  "3d527f9690d4": {
   "en": "Made from ground nari with human skin and meat from the target.",
@@ -342,6 +362,10 @@
  "472f6c40d42e": {
   "en": "Made from ground nari with Steen mixed with cocona water.",
   "t": "Feito de nari moído com Steen misturado com água de cocona."
+ },
+ "4762f5bbe430": {
+  "en": "<strong>Subversions:</strong> How long it holds, and how far below freezing it still works.",
+  "t": "<strong>Variações:</strong> Quanto tempo dura, e quão abaixo de zero ainda funciona."
  },
  "4884e1fd0cb4": {
   "en": "Internal hemorrhage. Death.",
@@ -463,6 +487,10 @@
   "en": "Taste Foul",
   "t": "Taste Foul"
  },
+ "6486739519dc": {
+  "en": "<strong>Cost:</strong> ~8 Pearls for a Tier I dose.",
+  "t": "<strong>Custo:</strong> ~8 Pearls por uma dose de Nível I."
+ },
  "64cf20661a08": {
   "en": "<strong>Inventor:</strong> Bandits, at some point.",
   "t": "<strong>Inventor:</strong> Bandidos, em algum momento."
@@ -559,6 +587,10 @@
   "en": "Perfect water breathing. Scaly skin as a side effect. Can stay still and breathe underwater. Unable to breathe air. The person has to keep swimming to breathe.",
   "t": "Respiração na água perfeita. Pele escamosa como efeito colateral. Consegue ficar parado e respirar debaixo d'água. Não consegue respirar o ar. A pessoa tem que continuar nadando para respirar."
  },
+ "7a45ab0ee9af": {
+  "en": "Swallowed, the chest and limbs shrug off cold water: a person can swim in winter water for a while. Lips and nails turn yellow.",
+  "t": "Engolido, o peito e os membros aguentam a água fria: dá para nadar na água de inverno por um tempo. Os lábios e as unhas ficam amarelos."
+ },
  "7b0d0c1febcc": {
   "en": "Better water breathing. Unable to eat. Skin might become slightly scaly. Must swim to breathe. Unable to breathe air.",
   "t": "Respiração na água melhor. Não consegue comer. A pele pode ficar levemente escamosa. Precisa nadar para respirar. Não consegue respirar o ar."
@@ -578,6 +610,10 @@
  "7d8aece5a50e": {
   "en": "Most people have a very bad trip on this level. Often the emotions spiral out of control, to the point that the person's self-awareness goes insane or detaches. A split personality can happen too, or the person takes on the emotions and fears of the Sorefaries whose amygdala was used.",
   "t": "A maioria das pessoas tem uma viagem bem ruim neste nível. Muitas vezes as emoções saem do controle, a ponto de a consciência de si da pessoa enlouquecer ou se soltar. Também pode surgir uma dupla personalidade, ou a pessoa assume as emoções e os medos do Sorefaries cuja amígdala foi usada."
+ },
+ "7ea74e33e751": {
+  "en": "On gear, the vine's sap does the work; the nari carries it into the body for Tiers II to IV.",
+  "t": "Em equipamentos, quem faz o trabalho é a seiva do cipó; a nari a leva para dentro do corpo nos Níveis II a IV."
  },
  "7eaa9799a891": {
   "en": "Body hair turns into Wooly hair.",
@@ -614,6 +650,10 @@
  "8b26fc2a7cd6": {
   "en": "<strong>Subversions:</strong> Based on a person's flesh. Eyes, or any other part, can be used instead, to change that specific body part. People are researching how to make this less painful.",
   "t": "<strong>Variações:</strong> Baseado na carne de uma pessoa. Olhos, ou qualquer outra parte, podem ser usados no lugar, para mudar aquela parte específica do corpo. Há gente pesquisando como deixar isso menos doloroso."
+ },
+ "8b63b440013c": {
+  "en": "Fake Skin, also called Fake Body (or Fake Eye or another body part)",
+  "t": "Fake Skin, também chamada de Fake Body (ou Fake Eye, ou outra parte do corpo)"
  },
  "8bd828caf675": {
   "en": "Antidote for Tier III changes.",
@@ -811,6 +851,10 @@
   "en": "Death, coma.",
   "t": "Morte, coma."
  },
+ "af50e5c26eaf": {
+  "en": "Rubbed on gear (a reel, a line, a lock), it keeps frost and ice off it for about a day. Hands that rub it smell of passion fruit.",
+  "t": "Esfregado em equipamentos (um molinete, uma linha, um cadeado), mantém a geada e o gelo longe dele por cerca de um dia. As mãos que o esfregam ficam com cheiro de maracujá."
+ },
  "af8c27501014": {
   "en": "Lower alertness; slower heartbeat and reflexes.",
   "t": "Menos atenção; batimentos e reflexos mais lentos."
@@ -967,6 +1011,10 @@
   "en": "<strong>Subversions:</strong> Whether the person can still speak, or how long they can stay underwater. Making the skin carry oxygen too (which might buy a minute or two if paired with Time Slower).",
   "t": "<strong>Variações:</strong> Se a pessoa ainda consegue falar, ou quanto tempo consegue ficar debaixo d'água. Fazer a pele também transportar oxigênio (o que pode render um ou dois minutos se combinado com Time Slower)."
  },
+ "ca28680c7f64": {
+  "en": "The whole body takes no harm from the cold for about a day, even in ice water. The skin goes passion-fruit yellow, and the person sweats a sticky, sweet sap.",
+  "t": "O corpo inteiro não sofre dano do frio por cerca de um dia, nem na água gelada. A pele fica amarelo-maracujá, e a pessoa sua uma seiva doce e grudenta."
+ },
  "cb7c45f0daea": {
   "en": "Body Paralysis nari gel: a corked jar holding turquoise gel full of bubbles and seeds.",
   "t": "Gel nari Body Paralysis: um pote com rolha com gel turquesa cheio de bolhas e sementes."
@@ -1055,6 +1103,10 @@
   "en": "The urge to breathe is gone. Skin gets slightly slimy. Skin is extra sensitive.",
   "t": "A vontade de respirar some. A pele fica levemente pegajosa. A pele fica supersensível."
  },
+ "daa1a3f0cf54": {
+  "en": "Molten Nari worm shells mixed with a pinch of ground Nari stone and sweet lake water. It serves as an antidote or reset to cleanse any effects caused by this interface on the body. As you drink it, you can feel a particular gasification reaction in your mouth, going down your throat and continuing on your stomach. The bubbly feeling disappears once it finishes reacting with the salt in the body and resetting and restoring your current flesh genes to match your soul genes—albeit the restoring part is not as efficient as Body Restore from the Darfaries Interface.",
+  "t": "Cascas derretidas de Nari worm misturadas com uma pitada de pedra nari moída e água de Sweet Lake. Ele serve como antídoto ou como reset para limpar qualquer efeito causado por esta interface no corpo. Ao bebê-lo, você sente uma reação de gaseificação peculiar na boca, descendo pela garganta e continuando no estômago. A sensação borbulhante desaparece depois que ele termina de reagir com o sal do corpo, resetando e restaurando os seus genes da carne atuais para corresponderem aos seus genes da alma — embora a parte da restauração não seja tão eficiente quanto o Body Restore da Interface Darfaries."
+ },
  "dbfa8d106c3e": {
   "en": "Made from ground Nari with Soul wood seeds mixed with Cocona water. The seeds are not ground on most offered versions because most people prefer slowly releasing their effects on the body. From a warm \"wake-up coffee without the need to poop\" feeling to get through a busy day, to triggering a constant fight or flight, to having the feel that time around you slows down, or to extremes of tearing your body apart and triggering a brain aneurysm, this nari gel can overclock your body to the point your brain quite literally explodes. Plenty of custom versions exist to tweak what needs to be overclocked or compensate for any downsides of it. Virtually every adventurer depended on one of these to get through a tough battle.",
   "t": "Feito de Nari moído com sementes de Soul wood misturadas com água de Cocona. Na maioria das versões oferecidas, as sementes não são moídas, porque a maioria das pessoas prefere que os efeitos sejam liberados devagar no corpo. De uma sensação quentinha de “café da manhã sem precisar fazer cocô” para aguentar um dia corrido, a provocar um estado constante de luta ou fuga, a ter a sensação de que o tempo ao seu redor desacelera, ou aos extremos de despedaçar o seu corpo e provocar um aneurisma cerebral, este gel nari consegue fazer um overclock no seu corpo a ponto de o seu cérebro literalmente explodir. Existem muitas versões personalizadas para ajustar o que precisa de overclock ou compensar qualquer desvantagem. Praticamente todo aventureiro dependeu de um desses para sobreviver a uma batalha difícil."
@@ -1110,6 +1162,10 @@
  "e9a3300bcfc2": {
   "en": "Smooth Skin",
   "t": "Smooth Skin"
+ },
+ "e9c00143f8b2": {
+  "en": "Molten nari shells mixed with a pinch of ground nari stone and sweet lake water. It reacts upon drinking due to the salt in the human body.",
+  "t": "Cascas de nari derretidas misturadas com uma pitada de pedra nari moída e água doce de lago. Reage ao ser bebido por causa do sal no corpo humano."
  },
  "ea4083109bc8": {
   "en": "<strong>Inventor:</strong> Adventurers.",
@@ -1210,6 +1266,10 @@
  "fb860c264852": {
   "en": "Nari soul a day",
   "t": "Alma nari por dia"
+ },
+ "fe3571c81762": {
+  "en": "<strong>Usage:</strong> Rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.",
+  "t": "<strong>Uso:</strong> Esfregado num molinete, mantém o frio longe da linha, então pescar na neve não fica mais difícil que o normal."
  },
  "ffdb718e284a": {
   "en": "Fight-or-flight is switched on. If left untreated, it can cause the person to collapse within a few hours.",
