@@ -383,7 +383,7 @@ A fish famous for controlling elemental energy: absorbing, creating or releasing
 
   ![][image28]
 
-- **Fihi Fish Roe**: A treat for some.
+- **Fihi Fish Roe**: A treat for some. A fisher who'd rather catch than eat baits a hook with it: it draws more of its own kind.
 
   ![][image29]
 
@@ -420,7 +420,7 @@ The Sanbi Kingdom is named after this fish, its main food source and economy. It
 
   ![][image28]
 
-- **Sanbi Fish Roe**: A treat for some.
+- **Sanbi Fish Roe**: A treat for some. A fisher who'd rather catch than eat baits a hook with it: it draws more of its own kind.
 
   ![][image32]
 
@@ -457,7 +457,7 @@ A fish from the deeper ocean that stuns and messes with other fish, for food and
 
   ![][image28]
 
-- **Ptaina Fish Roe**: A treat for some.
+- **Ptaina Fish Roe**: A treat for some. A fisher who'd rather catch than eat baits a hook with it: it draws more of its own kind.
 
   ![][image32]
 

@@ -118,3 +118,7 @@ Thirty new fish, full entries for Sabala, Dock Sanbi, Karkoi, Bagnazu and Magatu
 ## Sinoi the Fisherman Q&A (2026-12-12, Q15)
 
 The author set how fast Winga mail travels (saved word for word in the Q&A file, Q15): half the days a traveller takes on the road, about two road circles a day, and at least a day for a letter. The abridged Winga paragraph gets the same sentence.
+
+## Sinoi the Fisherman Q&A (2026-12-18, P19)
+
+Bait for the game (Deovandski/Sinoi-the-fisherman#938). The author approved the bait lines and answered three questions (saved word for word in the Q&A file, P19): Grubs is the name, Grubs are sold everywhere, and every roe is bait except Tainhamu Roe. The abridged Fihi, Sanbi and Ptaina Fish Roe lines get the same sentence as the raw text. Hotasol, Tobilula and Dock Sanbi Bait aren't abridged, so the website shows their raw text. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P19).
