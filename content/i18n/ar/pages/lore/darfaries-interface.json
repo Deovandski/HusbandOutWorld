@@ -235,6 +235,10 @@
   "en": "<strong>Increase/Decrease:</strong> behaves like Create/Destroy.",
   "t": "<strong>الزيادة/الإنقاص:</strong> تتصرف مثل الخلق/التدمير."
  },
+ "47e4c6272f1b": {
+  "en": "This is where some progress has been made in extending the interface. In casual speech people say a spell either way round (\"CREATE FIRE\" for FIRE CREATE, Vol 3), but the logogram is always OBJECT VERB, and nobody has managed to change that structure, but people have packed more information into the object while keeping the casting consistent. Forway hasn't approved a new compound object for sigil rings in a while: there's a single requirement, but it's incredibly tough to meet. Random passersby are asked to use the experimental sigil ring, and if any of them miscasts, the compound object isn't approved.",
+  "t": "هنا أُحرز بعض التقدم في توسيع الواجهة. حين يتكلم الناس يقولون التعويذة بأي ترتيب («CREATE FIRE» بدلًا من FIRE CREATE، المجلد 3)، لكن الرمز الكتابي دائمًا OBJECT VERB، ولم ينجح أحد في تغييره، لكن الناس حشروا مزيدًا من المعلومات في المفعول مع إبقاء الإلقاء متسقًا. لم توافق فورواي على مفعول مركّب جديد لخواتم السيجيل منذ مدة: هناك شرط واحد، لكن استيفاءه صعب بشكل لا يُصدق. يُطلب من مارة عشوائيين استخدام خاتم السيجيل التجريبي، وإن فشل أي منهم في الإلقاء، لا يُوافق على المفعول المركّب."
+ },
  "47fb12785962": {
   "en": "A missing head",
   "t": "الرأس المفقود"
@@ -343,6 +347,10 @@
   "en": "The Buhraies either were more efficient with this interface or used something else that gave them a leg up. Forway made the Transmute symbol official purely to help research.",
   "t": "إما أن البورايس كانوا أكفأ في استخدام هذه الواجهة أو أنهم استخدموا شيئًا آخر أعطاهم الأفضلية. جعلت فورواي رمز Transmute رسميًا لمساعدة البحث فقط."
  },
+ "625922f19758": {
+  "en": "The ball on the soul ring is only a visual counter. What a Create spell makes follows the General Power Effects, as kg of element ×1000: about 100 kg at Tier I, 200 kg at Tier II, doubling with every tier (51,200 kg at Tier X).",
+  "t": "الكرة على حلقة الروح مجرد عدّاد مرئي. ما تصنعه تعويذة كرييت يتبع التأثيرات العامة للقوة، بالكيلوغرام من العنصر ×1000: نحو 100 كغ في المستوى I، و200 كغ في المستوى II، ويتضاعف مع كل مستوى (⁦51,200⁩ كغ في المستوى X)."
+ },
  "6462a34fdd62": {
   "en": "Put lost limbs close to the body, so regrowing them doesn't take as much energy. Severe damage makes the body use a lot of energy to heal.",
   "t": "ضع الأطراف المفقودة قرب الجسد، كي لا يستهلك إعادة نموها طاقة كثيرة. الضرر الشديد يجعل الجسد يستهلك طاقة كثيرة ليشفى."
@@ -402,6 +410,10 @@
  "6fadfb89a110": {
   "en": "<strong>Verb:</strong> the change being applied. With no verb, the soul energy falls back on the caster's own idea of what it should do.",
   "t": "<strong>الفعل:</strong> التغيير المطبَّق. من دون فعل، ترجع طاقة الروح إلى فكرة الملقي نفسه عما يجب أن تفعله."
+ },
+ "702f9cc86590": {
+  "en": "A piece of someone's flesh can be grown with Body Restore to see their real body (to identify a disguised intruder, for example): Restore on existing flesh keeps other interfaces' changes, but flesh regrown from a scrap is built from the soul's genes, so it shows the real body.",
+  "t": "يمكن إنماء قطعة من لحم شخص ما ببودي ريستور لرؤية جسده الحقيقي (للتعرف على متسلل متنكر، مثلًا): الريستور على لحم موجود يحتفظ بتغييرات الواجهات الأخرى، لكن اللحم المُعاد إنماؤه من قصاصة يُبنى من جينات الروح، فيُظهر الجسد الحقيقي."
  },
  "703d02d20cde": {
   "en": "In short: choose the spell, put energy into it, and release it. A spell has two parts:",
@@ -475,6 +487,10 @@
   "en": "Ring #2: 8",
   "t": "الحلقة رقم 2: 8"
  },
+ "7f4115970b77": {
+  "en": "<strong>What each tier can heal</strong> (a rough guide for healing the whole body: a single localized injury can take less, as when Eiri set Kibe's broken neck at Tier III in Vol 1):",
+  "t": "<strong>ما يستطيع كل مستوى شفاءه</strong> (دليل تقريبي لشفاء الجسد كله: الإصابة الموضعية الواحدة قد تحتاج أقل، كما حين جبرت إيري عنق كيبي المكسور في المستوى III في المجلد 1):"
+ },
  "804cb96bfdea": {
   "en": "To release the spell, unclench the fingers. To add motion to the spell, cock your arm, then throw it towards the target to transfer the inertia into the spell.",
   "t": "لإطلاق التعويذة، افتح أصابعك المقبوضة. ولإضافة حركة إلى التعويذة، اسحب ذراعك إلى الخلف ثم ارمها نحو الهدف لتنقل القصور الذاتي إلى التعويذة."
@@ -530,6 +546,14 @@
  "930585f35c72": {
   "en": "<strong>Choose the spell</strong> (see Language › Darfaries Interface Language). Either put on a sigil ring:",
   "t": "<strong>اختر التعويذة</strong> (انظر اللغة › لغة واجهة دارفاريس). إما أن ترتدي خاتم سيجيل:"
+ },
+ "933a2dd12966": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species Fuhraies’s, Buhraies’s, and Lishies’s genetics and their own interfaces. One would assume that would lead to one of the most potent, versatile interfaces that would be as, if not more, powerful than Buhraies interface. In some ways, it is as it gels incredibly well with sigil rings or drawing logograms on it, as you don’t even have to think about it once you get the hand coordination just right. However, this came at the expense that if you do not draw a logogram, it is nearly impossible to control it.",
+  "t": "بنى البورايس هذه الواجهة المعروفة على نطاق واسع فوق الجينات المختلطة لذرية ميثاق الجبل، وهي اندماج جينات الأعراق القديمة فورايس وبورايس وليشيس مع واجهاتهم الخاصة. قد يفترض المرء أن ذلك سيؤدي إلى واحدة من أقوى الواجهات وأكثرها تنوعًا، تضاهي واجهة بورايس قوةً إن لم تتفوق عليها. وهي كذلك من بعض النواحي، إذ تتناغم بشكل مذهل مع خواتم السيجيل أو رسم الرموز الكتابية عليها، فلا تحتاج حتى إلى التفكير فيها بمجرد أن تتقن تنسيق اليد. لكن ذلك جاء على حساب أنك إن لم ترسم رمزًا كتابيًا، يكاد يستحيل التحكم فيها."
+ },
+ "93c8517b73a4": {
+  "en": "<strong>Create:</strong> originally, it tried to recreate the target's body, born where the spell was started. It must be fed Black Honey to grow the clone, and it stays lifeless unless the original is killed, since only one being can connect to a soul. Cloning yourself shortens your lifespan and raises your cancer risk, because the soul's link is forced to thin out, so it's heavily discouraged.",
+  "t": "<strong>الخلق:</strong> كان في الأصل يحاول إعادة خلق جسد الهدف، مولودًا حيث بدأت التعويذة. يجب إطعامه العسل الأسود لتنمو النسخة، ويبقى بلا حياة ما لم يُقتل الأصل، لأن كائنًا واحدًا فقط يستطيع الاتصال بروح. استنساخ نفسك يقصّر عمرك ويرفع خطر إصابتك بالسرطان، لأن صلة الروح تُجبر على الترقق، لذا يُثبَّط ذلك بشدة."
  },
  "95ca95757aa4": {
   "en": "Cat. Soul",
@@ -607,6 +631,10 @@
   "en": "Cobalt → Nickel",
   "t": "الكوبالت ← النيكل"
  },
+ "b1e8eea6f392": {
+  "en": "Nari sticks (nari stones chained together) fuel the spell. Each stone in a stick is spent once; a cast can drain part of a stick or several sticks, and whatever stones are left stay usable. They aren't cheap.",
+  "t": "أعواد ناري (أحجار ناري مربوطة معًا) تغذي التعويذة. كل حجر في العود يُستهلك مرة واحدة؛ وقد تستنزف رمية واحدة جزءًا من عود أو عدة أعواد، وما يتبقى من أحجار يظل صالحًا للاستعمال. وليست رخيصة."
+ },
  "b325204b56ca": {
   "en": "The best-known spells (healing, reviving, elemental and more) can be bought at any Soul Energy shop.",
   "t": "أشهر التعاويذ (الشفاء، والإحياء، والعناصر وغيرها) يمكن شراؤها من أي متجر لطاقة الروح."
@@ -634,6 +662,10 @@
  "bc6f4bc6da01": {
   "en": "Heals",
   "t": "يشفي"
+ },
+ "bd854cbd995b": {
+  "en": "Most humans living in the new millennium of 1000 A.G. can be considered a new subspecies of intermixing Darfaries and Wozefaries with Naked Bruntos—a.k.a humans according to Darfaries. Interbreed humans can use this interface despite all lacking the same protruding nerves: they have the nerves inside, but no visible veins. Some show characteristics of the distinct Darfaries’ floppy ears and more prominent tusks, but only in sporadic cases. This has created friction in the past and still does to this day as Darfaries, especially ones living in Gandew, refuse to interbreed with humans to avoid losing the traits that are so part of their racial identity.",
+  "t": "يمكن اعتبار معظم البشر الذين يعيشون في الألفية الجديدة لعام ⁦1000 A.G.⁩ نوعًا فرعيًا جديدًا من اختلاط الدارفاريس والووزيفاريس بالبرونتوس العراة، أي البشر بحسب الدارفاريس. يستطيع البشر المهجّنون استخدام هذه الواجهة رغم أنهم جميعًا يفتقرون إلى الأعصاب البارزة نفسها: فالأعصاب في الداخل، لكن لا عروق ظاهرة. يُظهر بعضهم سمات آذان الدارفاريس المتدلية المميزة وأنيابًا أبرز، لكن في حالات متفرقة فقط. وقد خلق ذلك احتكاكًا في الماضي وما زال حتى اليوم، إذ يرفض الدارفاريس، خاصة من يعيشون في غانديو، التزاوج مع البشر لتجنب فقدان السمات التي تشكّل جزءًا كبيرًا من هويتهم العرقية."
  },
  "bdc1fd5d3c0f": {
   "en": "Shell",
@@ -663,6 +695,10 @@
   "en": "<strong>Repel/Attract:</strong> the target repels or attracts the element. With no target, the soul flame simply evaporates.",
   "t": "<strong>التنافر/التجاذب:</strong> ينفّر الهدف العنصر أو يجذبه. ومن دون هدف، يتبخر لهب الروح ببساطة."
  },
+ "c7c2fe167406": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species…",
+  "t": "بنى البورايس هذه الواجهة المعروفة على نطاق واسع فوق الجينات المختلطة لذرية ميثاق الجبل، وهي اندماج بين الأعراق القديمة…"
+ },
  "c7e54ecd4ad8": {
   "en": "The ball's size follows the General Power Effects: 0.1 cm at Tier I, doubling with every tier (51.2 cm at Tier X).",
   "t": "حجم الكرة يتبع التأثيرات العامة للقوة: 0.1 سم في المستوى I، ويتضاعف مع كل مستوى (51.2 سم في المستوى X)."
@@ -682,6 +718,10 @@
  "caca7f199089": {
   "en": "The elemental verbs, with frozen earth.",
   "t": "أفعال العناصر، مع التراب المتجمد."
+ },
+ "cb5de37d9f4f": {
+  "en": "<strong>Someone's soul energy:</strong> when the person touches their middle and ring fingers, the Darfaries veins in their hand light up with soul flame (every race that came after the ancient species has them: Darfaries, Wozefaries, Sorefaries and humans; in humans the nerves are inside, enough to cast, but don't show as veins unless an Arm Light gel brings them out), and the caster's other hand \"eats\" the flames.",
+  "t": "<strong>طاقة روح شخص ما:</strong> حين يلمس الشخص إصبعيه الوسطى والبنصر، تضيء عروق الدارفاريس في يده بلهب الروح (كل عرق جاء بعد الأنواع القديمة يملكها: الدارفاريس، والووزيفاريس، والسوريفاريس، والبشر؛ وأعصاب البشر في الداخل، تكفي للإلقاء، لكنها لا تُرى عروقًا ما لم يُبرزها هلام آرم لايت)، و«تأكل» يد الملقي الأخرى النيران."
  },
  "cb864e0c3c67": {
   "en": "Keeping your fingers clenched on the hand you used the logograms on, you must now trap the fingers, or nari stone stick, then reverse the motion while keeping the fingers clenched. This sort of “eating“ motion will suck the power and create a ball into one of the rings that will temporarily hold power. Do not worry about how fast it zips around. The rings will keep it in check until you release the spell in the final step.",
@@ -738,6 +778,10 @@
  "dcc44733ccdb": {
   "en": "Minor broken bones and medium blood loss",
   "t": "كسور عظام طفيفة وفقدان دم متوسط"
+ },
+ "dd9d94018605": {
+  "en": "<strong>Tiers:</strong> the more soul energy (and flesh) put in, the higher the chance of getting a soul to your specifications. The more things you seek in a soul, the more its power is diluted across those skills: ask for someone good at singing, baking and herding, and the energy poured in will most likely be spread evenly among the three. At times the distribution comes out erratic, because the spell \"captures\" and summons a soul in decay that happens to match the summoner's requirements. It also de-ages the target soul: the Black Sapphires' costly lead toward longer life.",
+  "t": "<strong>المستويات:</strong> كلما وُضع مزيد من طاقة الروح (واللحم)، ارتفعت فرصة الحصول على روح بمواصفاتك. وكلما طلبت أشياء أكثر في الروح، تشتتت قوتها أكثر عبر تلك المهارات: اطلب شخصًا بارعًا في الغناء والخَبز والرعي، والطاقة المصبوبة ستتوزع على الأرجح بالتساوي بين الثلاث. وأحيانًا يأتي التوزيع غير منتظم، لأن التعويذة «تلتقط» وتستدعي روحًا في طور التحلل يصادف أنها تطابق متطلبات المستدعي. وهي أيضًا تعيد الروح المستهدفة إلى سن أصغر: طريق البلاك سافايرز الباهظ نحو حياة أطول."
  },
  "ddf5082031ec": {
   "en": "Each ring has one spell carved into it, such as Body Restore or Shock Create.",
@@ -802,6 +846,10 @@
  "f7e4312c3e9b": {
   "en": "Body parts for later use are kept in jars of a viscous red jelly: finely ground nari stone mixed with blood.",
   "t": "تُحفظ أجزاء الجسد للاستخدام لاحقًا في جرار من هلام أحمر لزج: حجر ناري مطحون ناعمًا ممزوج بالدم."
+ },
+ "f81197a11fe5": {
+  "en": "<strong>What happened in Vol 1, Chapter 1:</strong> Gabiro was trying to bind a specific soul. A lack of proper concentration and not enough nari power made all the soul and body genetic information suddenly meld, triggering a White Hole event, and the soul energy of everyone involved fused into a single being. In that event, a nearly decayed soul (Harry's) was bound by pure chance. What was left of the soul tied to the bagarisa corpse used in the \"summoning ritual\" was wildly different from Harry's. When the explosion happened, Gabiro's own soul was fused into the mix too, and Harry's soul absorbed the capacity of all three. That's how Harry woke up able to speak Vraki, the common language, and why he later develops a custom interface (Vol 4). Gabiro's soul was split: part went into Harry (his language and capacity), and the rest into the fanchaki Fanbiro, which is why Fanbiro is only bird-like. The soul explosion at the Magina farm (Arc 2) later separated Harry's part from him.",
+  "t": "<strong>ما حدث في المجلد 1، الفصل 1:</strong> كان غابيرو يحاول ربط روح محددة. أدى نقص التركيز السليم وعدم كفاية قوة الناري إلى اندماج كل المعلومات الوراثية للروح والجسد فجأة، مما أطلق حدث وايت هول، فاندمجت طاقة روح كل المعنيين في كائن واحد. وفي ذلك الحدث، رُبطت روح متحللة تقريبًا (روح هاري) بمحض الصدفة. ما تبقى من الروح المرتبطة بجثة الباغاريسا المستخدمة في «طقس الاستدعاء» كان مختلفًا جذريًا عن روح هاري. وحين وقع الانفجار، اندمجت روح غابيرو نفسها في المزيج أيضًا، وامتصت روح هاري سعة الثلاثة كلها. وهكذا استيقظ هاري قادرًا على التحدث بالفراكي، اللغة المشتركة، ولهذا يطوّر لاحقًا واجهة مخصصة (المجلد 4). انقسمت روح غابيرو: ذهب جزء منها إلى هاري (لغته وسعته)، والباقي إلى الفانتشاكي فانبيرو، ولهذا لا يشبه فانبيرو إلا طائرًا. ثم فصل انفجار الروح في مزرعة ماجينا (القوس 2) جزء هاري عنه."
  },
  "ff5ced0ff9c1": {
   "en": "Wind VERB",
