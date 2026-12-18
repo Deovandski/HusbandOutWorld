@@ -12,6 +12,7 @@
   "i18n_issue_url": "https://github.com/Deovandski/HusbandOutWorld/issues/50",
   "dnd_url": "https://deovandski.github.io/Vraki-West-March-Campaign-D-D/",
   "vraki_url": "https://deovandski.github.io/vraki-windows/",
+  "soundalike_url": "https://deovandski.github.io/HusbandOutWorld-SoundAlike/",
   "webtoon_url": "https://www.webtoons.com/en/canvas/a-failed-experiment-husbandoutworld-prologue/list?title_no=963210",
   "license": "CC-BY-NC-SA-4.0",
   "volumes": [
@@ -794,6 +795,17 @@
           "tipGood": "Nicely done.",
           "summary": "{n} characters mastered"
         }
+      },
+      {
+        "id": "sound-alike",
+        "n": 6,
+        "title": "Sound-Alike",
+        "component": "link",
+        "_link": "A game that lives on its own site (#398): the FastTab holds the intro and a button out. No save here.",
+        "url": "soundalike_url",
+        "lore": "/lore/characters/",
+        "intro": "Type something and get it back in a character's voice: <a href=\"{lore}#gabiro-sanbi-royal\">Gabiro</a>, <a href=\"{lore}#eiri-sanbi-royal\">Eiri</a> or <a href=\"{lore}#sinoi-sanbi-east\">Sinoi</a>, from their real lines in Vols 1 to 3. It runs on its own site, in your browser.",
+        "button": "Open Sound-Alike"
       }
     ],
     "bagarisa": {
