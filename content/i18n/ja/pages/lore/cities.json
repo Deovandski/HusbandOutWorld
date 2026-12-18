@@ -163,6 +163,14 @@
   "en": "<strong>Threats:</strong> the desert, and Forway deciding to take over completely.",
   "t": "<strong>脅威：</strong>砂漠と、フォーウェイが完全に乗っ取ると決めること。"
  },
+ "1de43b469cec": {
+  "en": "Mostly humans, some Wozefaries and a few other species, with a significant number of richer, older humans. Like Freeish, no overarching customs, just random superstitions and traditions from all the people. A melting pot like Forway City, but not as cold, since fewer people live there.",
+  "t": "主に人間で、ウォゼファリエスが何人か、ほかの種族が少しいて、裕福で年配の人間がかなりの数いる。フリーイッシュと同じく、全体を貫く風習はなく、いろいろな人々の迷信や伝統が雑多にあるだけだ。フォーウェイ・シティのような人種のるつぼだが、住む人が少ないので、それほど冷たくはない。"
+ },
+ "1ecf05f16f67": {
+  "en": "<strong>Crime and law:</strong> follows Forway Law. Its embassy is the same as those built everywhere, made for a city expected to grow a lot, but it's very short-staffed: with the dangers and how far it is from everything, it's still not really occupied, so people sort things out among themselves, since guards rarely come by. Maybe one day it will grow.",
+  "t": "<strong>犯罪と法：</strong>フォーウェイの法に従う。大使館はどこにでも建てられているものと同じで、大きく発展すると見込まれた都市向けに作られているが、ひどい人手不足だ。危険が多く、どこからも遠いので、まだほとんど人が配置されておらず、衛兵がめったに来ないため、人々は自分たちで問題を片づけている。いつか大きくなるかもしれない。"
+ },
  "1f2ead0d49db": {
   "en": "City (World Lore illustration)",
   "t": "都市（世界観イラスト）"
@@ -194,6 +202,14 @@
  "248b50d50631": {
   "en": "<strong>Local embassy quests:</strong> exploring the west and the desert.",
   "t": "<strong>地元の大使館の依頼：</strong>西方と砂漠の探索。"
+ },
+ "263cffa0631f": {
+  "en": "The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands. The town is split between the island in the center of the lake and the shore by the road, with lots of boats going back and forth; there are no bridges, because of how big the lake is.",
+  "t": "王国の西の主要都市で、西の村々や未知の土地を探検するための最前線。町は湖の中央の島と道沿いの岸に分かれていて、たくさんの舟が行き来している。湖がとても大きいので、橋はない。"
+ },
+ "269879a1aaac": {
+  "en": "Only humans may live in the city; any other species must wear a triangle amulet for the length of their stay. The triangle gave them new life, protecting them from the elements; it started with people, and has become something above and beyond people: a thing, a concept. Similar to Sanbi, but not as warm and friendly if you don't believe in the power of the triangle, and not exactly friendly to other species either; pets are frowned upon. They hold triangles in superstitious reverence, especially the original triangle, kept in the Triangle Hall. People come to touch it for good luck and health, and some come from elsewhere hoping it will fix problems caused by their DNA, since Soul Energy can't seem to.",
+  "t": "街に住めるのは人間だけで、ほかの種族は滞在中ずっと三角形のお守りを身につけなければならない。三角形は彼らに新しい命を与え、自然の猛威から守った。それは人々から始まり、人々を超えたもの、ひとつの物、ひとつの概念になった。サンビに似ているが、三角形の力を信じない者にはそれほど温かくも人なつっこくもなく、ほかの種族にもあまり友好的ではない。ペットは嫌がられる。彼らは三角形、とくにトライアングル・ホールに保管されている最初の三角形に、迷信的な畏敬の念を抱いている。人々は幸運と健康を願ってそれに触れに来て、魂のエネルギーでは治せないらしい DNA に起因する問題を治してくれることを願って、よそからやってくる者もいる。"
  },
  "26e56d809f79": {
   "en": "<strong>Visual references:</strong> like the Sanbi Kingdom, but smaller.",
@@ -238,6 +254,10 @@
  "2c1a5e6de77d": {
   "en": "<strong>Same Hour Inn:</strong> a place to sleep at amethyst level (average lodging). Everything is synced for guests. It's a tradition of sorts: you don't have to follow it, but some go out of their way to visit because of the novelty.",
   "t": "<strong>同じ時刻の宿：</strong>アメジストランクの宿（ふつうの宿）。客のためにすべてが同じ時刻に合わせてある。一種の伝統で、従わなくてもいいが、物珍しさからわざわざ訪れる人もいる。"
+ },
+ "2c95436da868": {
+  "en": "<strong>Triangle Fest:</strong> every Moacir, a crowd plays the triangle to the same rhythm around the Triangle Hall, hoping to boost the triangle's power to keep enemies at bay.",
+  "t": "<strong>トライアングル祭：</strong>毎年モアシルに、群衆がトライアングル・ホールの周りで同じリズムでトライアングルを鳴らす。敵を寄せつけないよう、三角形の力を高めることを願ってだ。"
  },
  "2ca032c0016d": {
   "en": "<strong>Marriage:</strong> made official by the village leader. Then the couple (who must buy or build a house first) goes to the House of Bruntos to bond with one and bring it home.",
@@ -703,6 +723,10 @@
   "en": "<strong>Clothing:</strong> like the Sanbi Kingdom, but with triangle cuts in their shirts, and everything else revolving around the triangle craziness.",
   "t": "<strong>服装：</strong>サンビ王国と同じだが、シャツに三角形の切り込みがあり、ほかのすべても三角形狂いを中心に回っている。"
  },
+ "74f784197fd6": {
+  "en": "It began as a war measure: a Sanbi King built the city on the Waterfall, then a small village, to flood Tolerideme's farmland (see <a href=\"/lore/history/\">World Timeline</a>). Over time, smart people saw the potential of using the waterfall to grind grain, and the city flourished. With the Prosperity Treaty, it became the center for producing fish meal (from Sanbi's dried fish) and flour (from Tolerideme's Domar wheat), and for tourists who come to see its beauty.",
+  "t": "始まりは戦争の策だった。あるサンビの王が、当時は小さな村だったウォーターフォールに街を築き、トレリデメの農地を水浸しにしようとしたのだ（<a href=\"/lore/history/\">世界年表</a>を参照）。時がたつにつれ、賢い人々が穀物を挽くのに滝を使える可能性に気づき、街は栄えた。繁栄条約によって、ここは魚粉（サンビの干し魚から）と小麦粉（トレリデメのドマー小麦から）を生産する中心地となり、その美しさを見に来る観光客の中心地にもなった。"
+ },
  "75e9b2db66d6": {
   "en": "<strong>Threats:</strong> the dumb ones, or their pets, attack passersby once in a while, and if the population grows too large, adventurers could invade to thin it out. Some Sanbi citizens still hold a grudge against the Cruros for taking away the easy job of collecting pearls.",
   "t": "<strong>脅威：</strong>頭の悪い者たちや、そのペットがときどき通りがかりの人を襲う。人口が増えすぎれば、冒険者たちが間引きのために攻め込んでくるかもしれない。サンビの市民の中には、真珠集めという楽な仕事を奪われたことで、今でもクルロたちを恨んでいる者がいる。"
@@ -995,6 +1019,10 @@
   "en": "All kinds of people and beliefs, including some shady characters. The past is the past, and nobody talks about it: you deal with your own shit. Badges are rarely used, since they mean showing your true self, and contracts are mostly made outside the normal contract system, so you have to enforce them yourself if needed.",
   "t": "あらゆる種類の人々と信仰がいて、怪しい連中もいる。過去は過去で、誰もそれを話さない。自分のクソは自分で始末するのだ。身分証は本当の自分をさらすことになるのでめったに使われず、契約はたいてい通常の契約制度の外で結ばれるので、必要なら自分で守らせなければならない。"
  },
+ "a187a9af7d2e": {
+  "en": "<strong>Marriage:</strong> in the Triangle Hall, with both people's guilds present.",
+  "t": "<strong>結婚：</strong>トライアングル・ホールで、二人のギルドが立ち会って行う。"
+ },
  "a31c9c6ed462": {
   "en": "<strong>Economy:</strong> Black Honey, mead, and being the western front for exploration.",
   "t": "<strong>経済：</strong>黒蜜、蜂蜜酒、そして探索の西の最前線であること。"
@@ -1211,6 +1239,10 @@
   "en": "Over time, smart people saw the potential of using the waterfall to grind grain, and the city flourished. With the Prosperity Treaty, it became the center for producing fish meal (from Sanbi's dried fish) and flour (from Tolerideme's Domar wheat), and for tourists who come to see its beauty.",
   "t": "時がたつにつれ、賢い人々が穀物を挽くのに滝を使える可能性に気づき、街は栄えた。繁栄条約によって、ここは魚粉（サンビの干し魚から）と小麦粉（トレリデメのドマー小麦から）を生産する中心地となり、その美しさを見に来る観光客の中心地にもなった。"
  },
+ "cc9c28f910f5": {
+  "en": "Mostly humans, plus a significant number of Wozefaries, from back when they were slaves. People revere the tree, out of superstition, for its natural protection against the beasts. Similar to Sanbi, but warier of strangers; they constantly argue over the tree's grounds, but will act if anyone dares to harm it.",
+  "t": "主に人間で、それに加えて、奴隷だったころからのウォゼファリエスがかなりの数いる。人々は、魔獣から自然に守ってくれる木を、迷信から敬っている。サンビに似ているが、よそ者にはもっと用心深い。木の土地をめぐって絶えず言い争っているが、誰かが木を傷つけようものなら行動を起こす。"
+ },
  "cd31a7679f24": {
   "en": "<strong>#3, #4, #5 and #6:</strong> the oldest, in a constant power struggle.",
   "t": "<strong>#3、#4、#5、#6：</strong>最も古い部族で、絶えず権力争いをしている。"
@@ -1234,6 +1266,10 @@
  "d196cab74753": {
   "en": "<strong>Clothing:</strong> like Tolerideme.",
   "t": "<strong>服装：</strong>トレリデメと同じ。"
+ },
+ "d19b9b76a1a5": {
+  "en": "<strong>Education:</strong> based on Forway, but with an emphasis on Triangle teachings, to pull people into the tradition from early on.",
+  "t": "<strong>教育：</strong>フォーウェイを基にしているが、早いうちから人々を伝統に引き込むために、トライアングルの教えに重点を置いている。"
  },
  "d1c3420915fb": {
   "en": "\"Those who control the water mills control the city.\" They're kind of lazy about the controlling part, though, and unwilling to deal with anything that doesn't affect them directly, so Forway City usually has to bring in someone to run the embassy, which also runs the city. Some citizens still treat Sanbi citizens better than Tolerideme's, since Toleridemians are seen as lazy for relying on Soul Energy for everything. Part of it is that Tolerideme is always fair on pay and straight in negotiation, which leaves the more Sanbian, flexible Waterfall in a tough spot.",
@@ -1282,6 +1318,10 @@
  "d9d40930fd92": {
   "en": "The village elders keep things afloat, since Forway doesn't seem to care much. <strong>Threats:</strong> not really, apart from the Wood People.",
   "t": "フォーウェイはあまり気にしていないようなので、村の長老たちが物事を回している。<strong>脅威：</strong>ウッドピープルを除けば、特にない。"
+ },
+ "da9698aa7041": {
+  "en": "Mostly humans, with a decent number of fat people, since Tolerideme is nearby and fresh-baked bread is cheap. Darfaries are around too, also slightly overweight; not many Wozefaries or Sorefaries, because of the colder climate. Beliefs mix respect for the Sea with reverence for the \"Three Smart Ladies\". They keep to themselves but aren't unwelcoming to strangers, except Tolerideme citizens, who get the \"you wait in line longer\" treatment. They're on the lazy side, with so much job stability; they shit on Tolerideme citizens, but apparently don't see their own laziness.",
+  "t": "主に人間で、トレリデメが近く焼きたてのパンが安いので、太った人がそれなりにいる。ダルファリエスもいて、こちらもやや太り気味だ。寒い気候のせいで、ウォゼファリエスやソレファリエスはあまりいない。信仰は、海への敬意と「三人の賢い淑女」への崇敬が混ざっている。身内で固まっているがよそ者を歓迎しないわけではない。ただしトレリデメの市民は別で、「列で長く待たされる」扱いを受ける。仕事が安定しすぎているので怠け者寄りで、トレリデメの市民をこき下ろすが、どうやら自分たちの怠惰には気づいていない。"
  },
  "dbb968710c5d": {
   "en": "<strong>Economy:</strong> revolves around the Tastyleaf tree in the fall, when the major shipments come and go. The rest of the year it trades with the Cruros and serves as a town for the adventurers working the area.",
