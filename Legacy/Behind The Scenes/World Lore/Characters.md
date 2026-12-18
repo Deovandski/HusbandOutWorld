@@ -2295,7 +2295,8 @@
 * **Tags**  
   * **Action**  
     * She likes to sit by herself, and think. She tends to occupy her hands with something, usually adjusting her bracelets as she ponders on.  
-    * Doesn't wear sleeves; wears metallic rings. (See World Lore Q&A › Vol 4 Draft 2, Q21.)  
+    * Doesn't wear sleeves. (See World Lore Q&A › Vol 4 Draft 2, Q21.)  
+    * Never wears rings: her jewelry is her bracelets. (See World Lore Q&A › Vol 4 Lore Review, R1.)  
     * Start sub with “1039 A.G. Paulin 21st, Freeday at about Sunnuhigh—”  
   * **Verbal**  
     * Kind, neutral tone with well enunciated words with no pauses between words, but rather sentences. She thinks through what she wants to say, but most things she thinks through her head never comes out.  
@@ -2754,6 +2755,8 @@
   * Doesn't like how Time Quicken feels.  
   * Neferteri passes orders to the guards through him.  
   * In Vol 3, Itagiba sentences him, as Gabiro's accomplice, to three years of isolation at Fastwater Lighthouse. (See World Lore Q&A › Lore Consistency, #276.)  
+  * He is not shipped to Fastwater right away: through Vol 4 he stays at Sanbi Castle, still running the guards, and the Moacir 7th meeting (Vol 4, Chapter VI.2) is his last before the wagon takes him there. Itagiba jokes about whether he is ready for the trip. (See World Lore Q&A › Vol 4 Lore Review, R2.)  
+  * The three years never happen: not many weeks later, Neferteri drags him back to do her bidding. Sending him away was her move for control, letting things cool down after using him as the scapegoat, and by the time he is back most people have forgotten about him. It is one of the cycles she keeps coming back to repeat. (See World Lore Q&A › Vol 4 Lore Review, R2.)  
   * Acting courtroom scientist from Paulin 15th (Vol 2), formally named at Gabiro's Soul Send Away (Vol 3). He keeps the title while in isolation at Fastwater, and retires early afterwards. Huneo, his apprentice, runs things while Kibe keeps the title until Huneo's training is done. (See World Lore Q&A › Lore Consistency, #305.)  
   * Itagiba never thought highly of him: in his view, of all the crap Gabiro did, getting Kibe as his apprentice was probably the worst one. (See World Lore Q&A › Vol 4 Draft 2, Q25.)  
 * **Stats**  
