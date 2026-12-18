@@ -552,7 +552,7 @@ Her story is similar to [Arukia](#arukia-long-bridge)'s, except that it was [Lau
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 160 cm | 66 kg |
+| ? | ? | 175 cm | 66 kg |
 
 # Nailah Rebula
 

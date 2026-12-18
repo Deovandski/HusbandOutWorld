@@ -1575,7 +1575,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: 160cm (See World Lore Q&A › Lore Consistency, #415.)  
+    * **Height**: 175cm (See World Lore Q&A › Lore Consistency, #274.)  
     * **Weight**: 66kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
