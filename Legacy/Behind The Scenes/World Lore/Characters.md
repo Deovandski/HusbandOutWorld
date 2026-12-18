@@ -213,7 +213,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-  
+    * **Height**: 181cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -428,7 +428,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-  
+    * **Height**: 244cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -487,7 +487,7 @@
 * **Stats**  
   * **Book 1**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 163cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -669,7 +669,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 150cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -730,7 +730,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 130cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -964,7 +964,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 139cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1022,7 +1022,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 70cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1078,7 +1078,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 207cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1194,7 +1194,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 143cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1251,7 +1251,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 183cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1302,7 +1302,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 278cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1360,7 +1360,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 180cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1418,7 +1418,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: 193cm  
+    * **Height**: 197cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: 104kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1575,7 +1575,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: 175cm (See World Lore Q&A › Lore Consistency, #274.)  
+    * **Height**: 160cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: 66kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1630,7 +1630,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 171cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1690,7 +1690,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 181cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1742,7 +1742,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 106cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1804,7 +1804,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 207cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1861,7 +1861,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 167cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1921,7 +1921,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 167cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -1987,7 +1987,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 157cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -2054,7 +2054,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 245cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -2120,7 +2120,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 248cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -2183,7 +2183,7 @@
 * **Stats**  
   * **Book 2**  
     * **Age**: 140  
-    * **Height**: 240cm  
+    * **Height**: 228cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: 130kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -2909,7 +2909,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 168cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -3083,7 +3083,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 136cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -3137,7 +3137,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 127cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -3198,7 +3198,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 154cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -3325,7 +3325,7 @@
 * **Stats**  
   * **Book 3**  
     * **Age**: 46  
-    * **Height**: 175cm.  
+    * **Height**: 179cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: 90kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -3481,7 +3481,7 @@
 * **Stats**  
   * **Book 2**  
     * **Age**: 74  
-    * **Height**: 151cm  
+    * **Height**: 165cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: 57kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -3555,7 +3555,7 @@
 * **Stats**  
   * **Book ? (Arc 2 inset)**  
     * **Age**: 70 (against 1039 A.G)  
-    * **Height**: 140cm  
+    * **Height**: 150cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: 35kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -3609,7 +3609,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 180cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -3659,7 +3659,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 169cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -3834,7 +3834,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 178cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -3884,7 +3884,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 178cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -3932,7 +3932,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 176cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -4025,7 +4025,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 124cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -4072,7 +4072,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 113cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -4125,7 +4125,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 175cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -4282,7 +4282,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 126cm in Arc 2, 139cm in Arc 3, 146cm in Arcs 4 and 5 (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -4404,7 +4404,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 156cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  
@@ -4463,7 +4463,7 @@
 * **Stats**  
   * **Book \-**  
     * **Age**: \-  
-    * **Height**: \-cm  
+    * **Height**: 171cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
   * **Interface**  

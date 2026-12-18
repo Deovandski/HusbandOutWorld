@@ -76,6 +76,10 @@ He died on an expedition, killed by his Black Sapphire colleagues on Fuhrair: he
 - **Likes and dislikes:** loved jerky, and tiny girls. Loved tasting new dishes and drinks, and being at the center of a crowd, talking with people and building relationships.
 - **Interface:** none; he couldn't use the Darfaries interface, since he had no Finaies or Buhraies blood.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 181 cm | ? |
+
 # Hiromi High-Gandew Tough-Hammer
 
 Born and raised in the Gandew Kingdom as the First Prince of [Nooru](#nooru-high-gandew-tough-hammer) and [Satomi](#satomi-high-gandew-tough-hammer). He read books and asked his mother about the world, but she brushed him off, busy with her blacksmithing. So he went back to the books, and the more he read, the more he wanted to see things with his own eyes. People from other places told him stories that captivated him to no end, and he decided to go exploring; his mother tried to stop him, but it was too late. Like his father, he had an adventurous spirit, and people rarely recognized him as a First Prince. He made many wonderful memories exploring, and loved telling other adventurers about them in taverns.
@@ -145,6 +149,10 @@ He's very subservient to [Neferteri](#neferteri-sanbi-royal) and models himself 
 - **Likes and dislikes:** hates lies; hates suspicion.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 244 cm | ? |
+
 # July Forway Tea-Drinkers
 
 July fled Freeish and found her way to Forway, where she became the youngest member ever accepted into the Tea-Drinkers. She left because her parents, back in the village where she grew up, didn't take kindly to "him" being her: they thought it was an excuse to get out of farming, and didn't believe she was serious. Her close-quarters combat skills are unmatched in the guild, but there's a good chance her charisma, and making men feel good, helped her get in: she sucked off pretty much every man in the guild who wanted to be sucked.
@@ -162,6 +170,10 @@ You can fully trust her as a party member, but don't pry into her past or try to
 - **Flaws:** pushy; secretive; easily bored, especially with men; aggressive when someone intrudes on her memories or boundaries.
 - **Likes and dislikes:** having fun with men; dating; exploring. She doesn't like [Takeo](#takeo-forway-tea-drinkers), since he found out she was born male.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 163 cm | ? |
 
 # Kaiana Forway Cliff-Jumper
 
@@ -221,6 +233,10 @@ To her surprise, that same adventurer, [Fernan](#fernan-blood-blue-flower-red-bo
 - **Likes and dislikes:** loves books and tea, and slowly munches on Waterfall finger cakes whenever she can. Hates being out in the wild, especially near or in forests, because of her past.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 150 cm | ? |
+
 # Jonem Blood Blue-Flower-Red-Bone
 
 [Magi](#magi-blood-blue-flower-red-bone)'s little brother. He looks like a Wozefaries, only younger. Born and raised in Blood City, he wants to become a historian rather than a hunter, since [Fernan](#fernan-blood-blue-flower-red-bone)'s adventure stories were never as interesting as [Akemi](#akemi-blood-blue-flower-red-bone)'s history lessons, especially when they got to the blood and guts. He's in fundamental school, getting ready to specialize as a historian, though he tells people bookkeeping, the safe job.
@@ -236,6 +252,10 @@ To her surprise, that same adventurer, [Fernan](#fernan-blood-blue-flower-red-bo
 - **Flaws:** argumentative: he loves pointing out the flaws in other people's facts, and can be a bit much; judgmental; moody; petulant; cowardly; thinks he's smarter than he is; sanctimonious at times, like thinking historians are better than adventurers.
 - **Likes and dislikes:** hates blood, guts and anything dirty or messy. Loves reading and writing, and arguing and correcting people whenever he can. Loves sweets and baked goods. Hates Bagarisa nose with cheese.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 130 cm | ? |
 
 # Katsuki Flatland Long-Blue
 
@@ -313,6 +333,10 @@ Born to Darfaries parents who threw her off the Goodbye Cliff, she was rescued b
 - **Likes and dislikes:** likes cleaning, especially her own things. Hates people poking around her stuff, especially borrowing without asking (usually Mimi). She expects people to do better and improve, and when they don't, she can be a bit too harsh.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 139 cm | ? |
+
 # Mimi Flatland
 
 Born in Gandew and thrown off the Goodbye Cliff (no one knows her parents), she was rescued by Flatland. She and [Hanako](#hanako-flatland) lived a simple life working for the town and its taverns, until they met [Yosuke](#yosuke-forway-wood-people-picker) on his travels. Mimi bonded with him, and since Hanako wouldn't leave her on her own, she came along too; now they work together as a family. Mimi and Hanako aren't related by blood: both were thrown off the Goodbye Cliff, and they became sisters through circumstance. No one knows who their parents are, except the parents themselves.
@@ -328,6 +352,10 @@ Born in Gandew and thrown off the Goodbye Cliff (no one knows her parents), she 
 - **Flaws:** a slow learner; dim-witted; disobedient; forgetful; superficial; quick-tempered; impulsive; gets frustrated over things she can't control.
 - **Likes and dislikes:** loves sweets, playing with people's hair, and helping. Doesn't like being called out on something she should know but forgot, and can burst into tears if people keep prodding her.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 70 cm | ? |
 
 # Kozaku Forway
 
@@ -347,6 +375,10 @@ He plunged into a life of crime, and one day found a Walking Heart stone that me
 - **Likes and dislikes:** likes obedience, and following the plan; hoarding more stuff. Hates disobedience, insubordination, and above all any attempt to tarnish his image.
 - **Interface:** Darfaries, plus a Walking Heart stone.
 - **Skills:** his muscles tense and his veins pop, and then he can rip someone's head off with a single punch. He can keep punching without stopping, but he could easily die if no one stops him before he spends all his Soul Energy.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 207 cm | ? |
 
 # Laura Forway White-Bell
 
@@ -384,6 +416,10 @@ Born in Forway to a Sundeath mother and a well-off Wozefaries father. He grew up
 - **Likes and dislikes:** loves food, and above all its variety.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 143 cm | ? |
+
 # Rimir Forway
 
 A true Forway boy, meaning he grew up on the streets. You'd expect him to be street-smart and quick-witted, but he's the opposite: he doesn't seem to have strong motivations, or he'll just do his own thing. [Yosuke](#yosuke-forway-wood-people-picker) saw a chance to make him the restaurant's next chef by introducing him to lots of different food, but maybe he doesn't have the skills to be an innovator, just a doer.
@@ -399,6 +435,10 @@ A true Forway boy, meaning he grew up on the streets. You'd expect him to be str
 - **Flaws:** hesitant; fanatical; finicky; insistent; passive; inflexible; aimless.
 - **Likes and dislikes:** dislikes vagueness and room for interpretation. Loves a sense of order, and a queue of things to do.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 183 cm | ? |
 
 # Francisco Forway Tea-Drinkers
 
@@ -416,6 +456,10 @@ He grew up in Gandew as your usual Gandew-proud Darfaries, until a booze-filled 
 - **Likes and dislikes:** drinks tea, after developing a taste for it, and fruit too. Doesn't eat as much meat as other Darfaries.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 278 cm | ? |
+
 # Biny Forway Cliff-Jumper
 
 **Binaata** is his full name; Biny is a nickname. Born in Forway to parents who lived paycheck to paycheck, he had to start working early and figure out what he wanted to do with his life. He never felt adventuring was his thing, so he worked his ass off at a desk job doing grunt work in the black castle. He saved enough to open a guild that takes on adventurers and invests in them, in exchange for 30% of every quest they do, with at least 2 quests a week (exceptions depend on the quest and its payout). He can advise on what quests a given adventurer should or can take, or even give insider tips on the best quests about to become available.
@@ -431,6 +475,10 @@ He grew up in Gandew as your usual Gandew-proud Darfaries, until a booze-filled 
 - **Flaws:** inefficient; cunning; overthinks; tasteless; materialistic; predatory.
 - **Likes and dislikes:** rolled Steen leaves (smoked), and Steen.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 180 cm | ? |
 
 # Lofingha Forway Amethyst-Captain
 
@@ -450,7 +498,7 @@ When she was a kid, her mother seemed to be a lazy, uncaring Darfaries, the woma
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 193 cm | 104 kg |
+| ? | ? | 197 cm | 104 kg |
 
 # Arukia Long-Bridge
 
@@ -504,7 +552,7 @@ Her story is similar to [Arukia](#arukia-long-bridge)'s, except that it was [Lau
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 175 cm | 66 kg |
+| ? | ? | 160 cm | 66 kg |
 
 # Nailah Rebula
 
@@ -522,6 +570,10 @@ Her parents came from Sundeath and ended up in a village nearby. She married a m
 - **Likes and dislikes:** likes her village, her friends and her family. Dislikes mess, especially at home.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 171 cm | ? |
+
 # Severino Rebula
 
 He grew up in the nearby villages with strict, hardworking parents, followed in their footsteps and became a woodcutter. He lives in Rebula with [Nailah](#nailah-rebula) and their son, [Vitor](#vitor-rebula).
@@ -537,6 +589,10 @@ He grew up in the nearby villages with strict, hardworking parents, followed in 
 - **Flaws:** protective; judgmental, since he's idealistic to a fault; tense; demanding; punishing.
 - **Likes and dislikes:** loves working; goal-focused. Despite his tone, he helps those in need, but hates anyone who thinks they can take advantage of him or his family. Loves pies.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 181 cm | ? |
 
 # Vitor Rebula
 
@@ -554,6 +610,10 @@ The son of [Nailah](#nailah-rebula) and [Severino](#severino-rebula), raised in 
 - **Likes and dislikes:** loves pies too, especially fruity ones for dessert.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 106 cm | ? |
+
 # Clodoveu Big-Gyut
 
 His mother is from Tolerideme and his father from Gandew, and they had him in Freeish (in Big-Gyut), so he grew up with three cultures, and made his own mix of what he decided was best for him. He had a fundamental education, but his constant daydreaming kept him job-hopping, stuck as an apprentice. His parents kicked him out to see the world and maybe mature a bit. He went hungry fast, and ended up the older one, the minder, running with two kids, [Marcus](#marcus-big-gyut) and [Wilson](#wilson-big-gyut), for 5 to 7 years, until [Kozaku](#kozaku-forway)'s Blue Wozens poached the three of them together. His daydreaming means he's basically just a body on the team, rather than someone who brings in lots of loot.
@@ -569,6 +629,10 @@ His mother is from Tolerideme and his father from Gandew, and they had him in Fr
 - **Flaws:** a killjoy; a procrastinator; boring; detached; daydreams too much, especially about what-ifs, and ends up not doing anything; shameless.
 - **Likes and dislikes:** likes harmony. Really likes putting food on twinks' bodies and licking it off.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 207 cm | ? |
 
 # Marcus Big-Gyut
 
@@ -586,6 +650,10 @@ From Big-Gyut. He grew up in a poor household and ended up in a life of crime, s
 - **Likes and dislikes:** hates people above him, or anyone who makes a point of being above him. Likes most food, except what clearly tastes funky, and especially raw things.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 167 cm | ? |
+
 # Wilson Big-Gyut
 
 The middle child of parents too busy with the younger kids and work to give him attention. A neighborhood friend talked him into stealing something, and he thought it was pretty cool: money for doing basically nothing (other than stealing). He was barely making ends meet, running with [Marcus](#marcus-big-gyut) and [Clodoveu](#clodoveu-big-gyut) (the older one, their minder) for 5 to 7 years, when the Blue Wozens poached the three of them together. One day he crossed paths with [Fernan](#fernan-blood-blue-flower-red-bone) and his Black Sapphire colleagues, and tried to steal Fernan's bow. He got his face punched to oblivion and back for it, so he used his memory, and his money, to recreate the bow as closely as he could.
@@ -602,6 +670,10 @@ The middle child of parents too busy with the younger kids and work to give him 
 - **Likes and dislikes:** bows, arrows, nari gels, cool or exotic Soul Energy items and the like. He likes food, but nothing ever really tickles his fancy.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 167 cm | ? |
+
 # Maicon Forway Black-Dove
 
 Born in Crossroads as Maicon Crossroads Black-Dove (he updated his badge to Forway Black-Dove as an adult), he grew up among the city's elite and their way of life, and now tries to raise his status and wealth by any means possible. He's infamous at the [Red Winga](/lore/factions/#red-winga) as a "twink" kind of guy. They hate his guts, but every time he surfaces he has new information on someone, so he's quite useful.
@@ -617,6 +689,10 @@ Born in Crossroads as Maicon Crossroads Black-Dove (he updated his badge to Forw
 - **Flaws:** greedy; lustful; uncharitable; narcissistic; naughty; a killjoy; intrusive, sometimes far too intrusive; fixed on his objectives; superficial.
 - **Likes and dislikes:** fine dining and drinks; loves fancy fruity drinks. Hates being mistaken for a Toleridemian, yet loves being big, since it gives him a sense of a barrier between himself and others (not that he's aware of it): food as a source of security and feeling good. For some reason, he doesn't like thirty-smalladi-long subs.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 157 cm | ? |
 
 # Nooru High-Gandew Tough-Hammer
 
@@ -636,6 +712,10 @@ Over the years, he enacted rules more favorable to the Darfaries, like allowing 
 - **Likes and dislikes:** likes nice people, especially those who aren't hellbent on tradition, or who like Wozefaries. Loves meat and Gyut milk, though he rarely drinks it, since it makes him the butt of jokes: Gyut milk is free for infants.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 245 cm | ? |
+
 # Satomi High-Gandew Tough-Hammer
 
 The first and only child of the previous king, and one of the most beautiful Darfaries around: in other words, YUGE! MUSCULAR! Still kind of cute, though! She was set on becoming a blacksmith, but her plans were foiled when her father gave her away in marriage to [Nooru](#nooru-high-gandew-tough-hammer). Nooru still encouraged her to blacksmith in her free time, and she loves it more than him. [Hiromi](#hiromi-high-gandew-tough-hammer) was born soon after, but she doesn't really care for him compared to blacksmithing. She always respected and appreciated Nooru for encouraging her passion, until she discovered it was his way of making time to frolic with Wozefaries. Now she punishes him every time he heals.
@@ -651,6 +731,10 @@ The first and only child of the previous king, and one of the most beautiful Dar
 - **Flaws:** narrow-minded; charmless; dogmatic about Gandew's ways and culture, and quixotic about it; xenophobic; pompous and patronizing toward non-Darfaries.
 - **Likes and dislikes:** loves Gandew and its people. Hates her husband's "dark side", but doesn't want to disturb the status quo, so she keeps it hidden. Loves strong beer; hates milk.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 248 cm | ? |
 
 # Tarou Mid-Gandew Strong-Leg
 
@@ -670,7 +754,7 @@ Born in Forway to a middle-class family, he's a man with a long history of conne
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| 2 | 140 | 240 cm | 130 kg |
+| 2 | 140 | 228 cm | 130 kg |
 
 # Lick
 
@@ -904,6 +988,10 @@ Coema grew up in Sanbi and was King-maid before [Eiri](#eiri-sanbi-royal). She c
 - **Likes and dislikes:** loves relaxing, talking with people and socializing in general; loves prying into her daughter's affairs; loves helping people, especially if it bothers the people she hates. Doesn't like fatty foods.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 168 cm | ? |
+
 # Sora Sanbi Blue-Glass
 
 Born in the Sanbi Kingdom to Wozefaries parents from Flatland City, who built a soap shop that paid for Sora's education, and she became a maid at the kingdom. She's extremely good with finances and cooking, so [Eiri](#eiri-sanbi-royal) grabbed her before anyone else could sink their fangs in. Sora accepted, finished school earlier than everyone, and went back to the Sanbi Kingdom.
@@ -960,6 +1048,10 @@ A big, tough-looking and intelligent Cruro who fled Cruroland for a new life. Fo
 - **Likes and dislikes:** loves seafood, meat and anything else that ever walked this earth. Doesn't care much for vegetables or fruit.
 - **Interface:** Cruro.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 136 cm | ? |
+
 # Zico Sanbi Half-Cruro
 
 He grew up in a village where he was almost culled. His mother fled with him, but she was killed by bandits, and the kid found his way to a village where he became the village pet, of sorts. Word spread, and [Kiko](#kiko-sanbi-half-cruro) eventually brought him under the Half-Cruro guild's care. Zico still visits that village every so often to say hi.
@@ -975,6 +1067,10 @@ He grew up in a village where he was almost culled. His mother fled with him, bu
 - **Flaws:** guarded; sometimes too eager to pull the trigger on deals; hurried; forgetful; foolish; innocent; neglectful.
 - **Likes and dislikes:** loves meat, especially seared over coal with Tastyleaf sprinkled on top.
 - **Interface:** Cruro.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 127 cm | ? |
 
 # Huneo Sanbi Royal
 
@@ -993,6 +1089,10 @@ His parents had many children, which left them carefree with them, for lack of t
 - **Flaws:** uptight; too idealistic; self-important; black and white, with no gray zone.
 - **Likes and dislikes:** honesty from people; frank conversations.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 154 cm | ? |
 
 # Namia Sundeath
 
@@ -1032,7 +1132,7 @@ He has worked closely with the Sanbi Royals a great deal. He's the one who got [
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| 3 | 46 | 175 cm | 90 kg |
+| 3 | 46 | 179 cm | 90 kg |
 
 # Itanema Sanbi-East
 
@@ -1077,7 +1177,7 @@ He doesn't dwell on why he's doing something, and doesn't probe at all: he simpl
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| 2 | 74 | 151 cm | 57 kg |
+| 2 | 74 | 165 cm | 57 kg |
 
 # Perderhora Endlessfog
 
@@ -1104,7 +1204,7 @@ Manhia, an exotic-food farmer from Forway, wanted to bring back the recipes he c
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| Arc 2 inset | 270 in 1039 A.G. (looks 70) | 140 cm | 35 kg |
+| Arc 2 inset | 270 in 1039 A.G. (looks 70) | 150 cm | 35 kg |
 
 # Gamal Sundeath Pharaohs
 
@@ -1122,6 +1222,10 @@ The 9th Pharaoh, and [Neferteri](#neferteri-sanbi-royal)'s father.
 - **Likes and dislikes:** loves Sand Worm, and even Sayna. Loves fish, but says he hates it to jab at Neferteri.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 180 cm | ? |
+
 # Naunet Sundeath Pharaohs
 
 The 9th Pharaoh's wife, and [Neferteri](#neferteri-sanbi-royal)'s mother. She grew up close to her brother, [Gamal](#gamal-sundeath-pharaohs), now her husband of many years.
@@ -1137,6 +1241,10 @@ The 9th Pharaoh's wife, and [Neferteri](#neferteri-sanbi-royal)'s mother. She gr
 - **Flaws:** crafty; fixed; calculating; uncharitable; attached to her birthplace, and doesn't like to travel: she goes to Gandew only on business, and hates it.
 - **Likes and dislikes:** prefers Sundeath to anything else. Hates humidity and cold. Loves Lolish, especially preserved in sugar.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 169 cm | ? |
 
 # Anpu Sundeath Pharaohs
 
@@ -1191,6 +1299,10 @@ Born and raised in Tolerideme, in a lower farming guild. He had a taste for alco
 - **Likes and dislikes:** loves beer and fat poontang.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 178 cm | ? |
+
 # Kianna Tolerideme Whoop-Ass
 
 She grew up in Tolerideme in a family of alcohol makers, and met [Jimmie](#jimmie-tolerideme-whoop-ass) along the way, becoming his first mate for life. She's always open to new business opportunities, even bad ones, since she's gullible.
@@ -1207,6 +1319,10 @@ She grew up in Tolerideme in a family of alcohol makers, and met [Jimmie](#jimmi
 - **Likes and dislikes:** likes people with power. Doesn't like dealing with petty things, especially petty people.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 178 cm | ? |
+
 # Isabel Tolerideme Whoop-Ass
 
 She grew up in a family of Domar producers, met [Jimmie](#jimmie-tolerideme-whoop-ass), and became his second mate for life the second time he lucked out with his spirit recipes.
@@ -1222,6 +1338,10 @@ She grew up in a family of Domar producers, met [Jimmie](#jimmie-tolerideme-whoo
 - **Flaws:** cowardly; mechanical about her chores; gloomy, since she tends to be pessimistic.
 - **Likes and dislikes:** loves caring for the three children, and helping the business any way she can. Loves Domar recipes and Sanbi fish.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 176 cm | ? |
 
 # Brandi Tolerideme Whoop-Ass
 
@@ -1251,6 +1371,10 @@ An orgy led to [Isabel](#isabel-tolerideme-whoop-ass) giving birth to Brandi. A 
 - **Likes and dislikes:** loves food, and being with her mother to copy her behavior. Hates [Nina](#nina-sanbi-royal), but has to put up with her, or she'd get in trouble.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 124 cm | ? |
+
 # Amelia Tolerideme Whoop-Ass
 
 [Kianna](#kianna-tolerideme-whoop-ass) and [Jimmie](#jimmie-tolerideme-whoop-ass)'s second daughter.
@@ -1267,6 +1391,10 @@ An orgy led to [Isabel](#isabel-tolerideme-whoop-ass) giving birth to Brandi. A 
 - **Likes and dislikes:** loves reading, and helping [Isabel](#isabel-tolerideme-whoop-ass) with the Whoop-Ass tasks she can manage.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 113 cm | ? |
+
 # Alford Tolerideme Dirt-Lover
 
 Born and raised in Tolerideme, in one of the best and largest farming guilds. Thanks to his charisma and deep knowledge of farming, he became Farm King at 20, which is rather young. He met his partner, [Luny](#luny-tolerideme-dirt-lover), when she started as the new Courtroom Scientist ten years ago: he saw in her a depth of knowledge and an appreciation for farming nobody else had. Still, he joins orgies here and there in secret. Luny doesn't seem to want kids, perhaps because the "wife" thing isn't a thing in Tolerideme. He had an affair with [Aurora](#aurora-tolerideme), which led to her having a child about 8 years ago (1031 A.G.), and worked out a deal with [Itagiba](#itagiba-sanbi-royal) and [Coema](#coema-sanbi-half-cruro) so Luny wouldn't find out; [Eiri](#eiri-sanbi-royal) inherited the secret when she became King-maid.
@@ -1282,6 +1410,10 @@ Born and raised in Tolerideme, in one of the best and largest farming guilds. Th
 - **Flaws:** shy about relationships; lazy about everything else; narrow-minded.
 - **Likes and dislikes:** loves farming and everything to do with it, including the food that comes out of it.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 175 cm | ? |
 
 # Luny Tolerideme Dirt-Lover
 
@@ -1339,6 +1471,12 @@ Born and raised north of Tolerideme, the daughter of traders, [Laramy](#laramy-b
 - **Likes and dislikes:** loves food of all kinds and shapes; she'd eat her weight every day if she could. Dislikes people who try to take advantage of her, or of the people around her, and hates losing trust in someone she once trusted.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| Arc 2 | ? | 126 cm | ? |
+| Arc 3 | ? | 139 cm | ? |
+| Arcs 4 and 5 | ? | 146 cm | ? |
+
 # Melada Tolerideme
 
 Born in Broken-Tree, [Laramy](#laramy-broken-tree)'s sister and [Dalila](#dalila-broken-tree)'s aunt, she made her way to Tolerideme, then to Forway once she got a bit rich. But she lost all her money gambling and ended up back in Broken-Tree, and now she's looking for ways to get back to the city and regain her old life.
@@ -1375,6 +1513,10 @@ She grew up in Forway with lots of brothers and sisters, and parents who were ne
 - **Likes and dislikes:** likes being with her family and doing things together; her wanderlust isn't as strong as Laramy's. Hates seafood, or anything that tastes fishy: it makes her gag profusely.
 - **Interface:** Darfaries.
 
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 156 cm | ? |
+
 # Laramy Broken-Tree
 
 Born and raised in Broken-Tree, in a family of friendly traveling merchants, he spent his life on the road, and met [Honati](#honati-broken-tree) later in life, in Forway. He was alive and traveling with [Dalila](#dalila-broken-tree) until the accident at the Magina farm, when [Harry](#harry-sanbi), in his Hifuna beast form, killed him and Honati.
@@ -1390,3 +1532,7 @@ Born and raised in Broken-Tree, in a family of friendly traveling merchants, he 
 - **Flaws:** unambitious; wanderlust (he can't sit still in one place for long); a procrastinator; indecisive; boring (to some); too touchy (to some).
 - **Likes and dislikes:** anything he hasn't tasted or drunk before is an immediate yes. Loves meeting people; hates arguments and fights.
 - **Interface:** Darfaries.
+
+| Book | Age | Height | Weight |
+|---|---|---|---|
+| ? | ? | 171 cm | ? |
