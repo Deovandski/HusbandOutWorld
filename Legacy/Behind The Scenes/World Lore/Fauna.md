@@ -9,6 +9,7 @@
 * Fish are caught young, adult or legend. A young fish is about half an adult in size, strength and price. How much of a school is young changes by place, by day, and between day and night. Legends are a handful: see The True Sanbi King (Novels) and Beasts › Hash {X}. (See World Lore Q&A › Sinoi the Fisherman, P4, P5 and Q5.)  
 * A legend is 150% to 200% of an adult as the norm. Some are the legend of legends, like the True Sanbi King. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
 * Adventurers hunting Fauna/Beats butcher the corpses prior to hauling them in order to reduce cost.   
+* **Sizes in the pictures:** every picture here carries the Harry Height Ruler, so each entry notes the size its picture shows. Sizes vary, and some pictures show a younger adult, so a picture can fall below an entry's size range. (See World Lore Q&A › Lore Consistency, #415.)  
 * See Economy Calculator for Prices.
 
 # **\--Distance Cost Tier--**
@@ -112,6 +113,8 @@
     * Every Spring.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 22 cm tall, with a wingspan of about 26 cm. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Antenna  
@@ -160,6 +163,8 @@
     * By themselves or with other Culuim  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 18 cm high when arched and about 34 cm across; the picture marks it 30 cm. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Walking Heart  
@@ -254,6 +259,8 @@
     * Gait (\~7 km/h)  
       * 65km @ \~10% Load (Max Load of \~90 kilos)  
       * 35km @ \~20% Load (Max Load of \~180 kilos)  
+  * **Size in its picture**  
+    * About 2.1 to 2.2 m to the top of the head (the male about 214 cm, the female about 220 cm). (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Hair on legs  
@@ -331,6 +338,8 @@
     * \~3 Eggs laid, only a few reach adulthood.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 89 cm tall, to its head plume. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Feet & beak  
@@ -368,6 +377,8 @@
     * Every 6 months  
   * **Other**  
     * \-  
+  * **Size in its picture**  
+    * The male about 38 cm tall; the female about 53 cm, standing on her hind legs. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Ears  
@@ -410,6 +421,8 @@
     * Every Spring.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 24 cm tall, with a wingspan of about 31 cm. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Antenna  
@@ -496,6 +509,8 @@
     * Every year \~20 Winga eggs are laid.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * A Winga about 49 cm tall (male and female, perched); a Pink Winga about 80 cm. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Head feathers  
@@ -596,6 +611,8 @@
     * One-Three Woolies per year.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * The male's horns reach about 3 m up, the female's about 2.4 m. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Horns  
@@ -768,6 +785,8 @@
     * 25 Eggs laid, only a few reach adulthood.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 15 cm tall and 17 cm long. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Tail  
@@ -831,6 +850,8 @@
     * \~30 Eggs laid, only a few reach adulthood.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * The male about 171 cm to the top of its back spikes, the female about 156 cm; their heads about 140 to 145 cm. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Spikes on back  
@@ -888,6 +909,8 @@
     * 7 Eggs laid, only a few reach adulthood.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * Its tallest head about 3.55 m up, its fin up to about 4 m. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Fins on sides  
@@ -974,6 +997,8 @@
     * Tens of Fihi per year.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 55 cm long, as the picture marks: below the adult range above. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Its skin is tougher than normal fish skin, including being able to dissipate elemental energy—or rather, absorb it like a shield.  
@@ -1053,6 +1078,8 @@
     * Tens of Sanbies per year.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 100 cm long, as the picture marks, and about 88 cm tall with its fins. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Hair on the head and chin  
@@ -1131,6 +1158,8 @@
     * Tens of Sanbies per year.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 34 cm tall and 54 cm long. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * The gelatinous light organ in its head. (See World Lore Q&A › Lore Consistency, #271.)  
@@ -1194,6 +1223,8 @@
     * Every Fall 2-3 Saynas are born  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 25 cm tall, to the ear tips. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Eyes/Ears  
@@ -1265,6 +1296,8 @@
     * Every year, they tend to have \~2 or 3 woozies.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 145 cm tall, to the ear tips. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Nose  
@@ -2632,6 +2665,8 @@
     * Female Bagarise gives birth every 3 months to 2-3 babies.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * The male about 74 cm to the top of its spines; the female a little lower. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Hair on Back/Tusks on fronts  
@@ -2705,6 +2740,8 @@
     * Fertilized eggs will hatch in \~21 days  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * The male about 49 cm with its tail feathers, the female about 40 cm. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Wattle  
@@ -2754,6 +2791,8 @@
     * Every few months \~10 are born.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * The male about 13 cm, the female about 19 cm. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Tail/Ears/Mouth  
@@ -2798,6 +2837,8 @@
     * Every few months.  
   * **Other**  
     * ?  
+  * **Size in its picture**  
+    * About 43 cm tall. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Jumping Feet  

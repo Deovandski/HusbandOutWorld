@@ -11,6 +11,7 @@ note: entries are restructured into one layout (description, a list of facts, th
 - [Fauna](/lore/fauna/): low-intelligence species.
 - The list isn't complete: it covers the species that matter most to the economy and the story.
 - Adventurers hunting fauna or beasts butcher the corpses before hauling them, to cut costs.
+- **Sizes in the pictures:** every picture carries the Harry Height Ruler, so each entry notes the size its picture shows. Sizes vary, and some pictures show a younger adult, so a picture can fall below an entry's size range.
 - Prices: see [Economy](/lore/economy/).
 
 # Distance Cost Tier
@@ -63,6 +64,7 @@ A worm that burrows into the ground and attacks passersby, a relative of the Nar
 - **Intelligence:** Instinctual, bee-like.
 - **Reproduction:** Each worm has both sexes; several worms are born every year.
 - **Other:** Grows indefinitely, about ~10 cm a year, but most stop around this size (about 4 m long and 300 kg), because they can’t eat enough to make up for the energy hunting takes.
+- **Size in its picture:** About 176 cm tall with its head raised, its body coiled over about 2.6 m.
 - **Interface:** Shell.
 - **Skills:** Harden parts of their bodies; Generate Acid; Cloak; Increase Size.
 
@@ -88,6 +90,7 @@ Endless experiments with what's now known as the Walking Heart stone left tons o
 - **Food:** Soul Energy from Bahyum Castle.
 - **Intelligence:** Depends on the experiment: from mindless to wolf.
 - **Reproduction:** Through Soul Energy; it all depends on Bahyum Castle.
+- **Size in its picture:** About 180 cm tall.
 - **Interface:** Walking Heart.
 - **Skills:** Slow Regen; Halted Decomposition; Decompose Target; Steal Soul Energy; plus the original skills.
 
@@ -122,6 +125,7 @@ Endless experiments with what's now known as the Walking Heart stone left a few 
 - **Food:** Soul Energy from Bahyum Castle.
 - **Intelligence:** Lion.
 - **Reproduction:** By attacking flesh animals and laying worms in them.
+- **Size in its picture:** About 228 cm tall, standing.
 - **Interface:** Flat head.
 - **Skills:** Slow Regen; Halted Decomposition; See the Soul Energy of creatures.
 
@@ -141,6 +145,7 @@ The Buhraies created them by altering the souls of Yabuca trees, then confined t
 - **Intelligence:** Rather mindless; they act purely on instinct and only use their vines to defend themselves. They are drawn to Fost stones, but shoving a Fost stone into the top of the trunk paralyzes them.
 - **Reproduction:** They clone themselves by splitting right down the middle, but usually only when there is enough space around them.
 - **Other:** Grows ~30 cm.
+- **Size in its picture:** About 8.9 m tall, to the top of its canopy.
 - **Interface:** Vines.
 - **Skills:** Fast Strike (punches a hole in the target’s flesh) by altering the physical properties of their vines.
 
@@ -173,6 +178,7 @@ See World Timeline. A variant of the Wood People that mutated enough, and became
 - **Intelligence:** Rather mindless; they act purely on instinct and go out of their way to attack anything they see, even other Hifuna People. Shoving a Fost stone into the top of the trunk paralyzes them.
 - **Reproduction:** They clone themselves by splitting right down the middle, but usually only when there is enough space around them.
 - **Other:** Grows ~30 cm.
+- **Size in its picture:** About 8.8 m tall, to the top of its canopy.
 - **Interface:** Vines.
 - **Skills:** Fast Strike (punches a hole in the target’s flesh) by altering the physical properties of their vines. Their attacks are much stronger than Wood People’s, and their vines have more skills: sonic booms, razor-sharp edges, and even spikes they launch at you.
 - **Interface:** Branches, too.
@@ -191,6 +197,7 @@ See World Timeline. A variant of the Wood People that mutated enough, and became
 # Teefyro
 
 - **Habitat:** Hifuna.
+- **Size in its picture:** About 3.35 m tall, to the spikes on its head.
 - **Interface:** Teeth.
 - **Skills:** Launches its teeth forward.
 
@@ -205,6 +212,7 @@ A cousin of the Soreno, rarely tamed. Usually a hunter takes a baby away from it
 - **Food:** Grass and some other plants.
 - **Intelligence:** Capybara/Golden Retriever.
 - **Reproduction:** Females give birth to 5–7 babies every year.
+- **Size in its picture:** An adult about 113 cm tall to the ears; a young one about 86 cm.
 - **Interface:** Beard (males only).
 - **Skills:** Eye Catch; Bigger Looking; Hypnosis.
 
@@ -231,6 +239,7 @@ A few Shapeshifters assimilated bees and began building hives west of Blood City
 - **Food:** Nectar, pollen and tree sap.
 - **Intelligence:** Instinctual, and highly defensive of their spots.
 - **Reproduction:** Females are the workers and gather pollen and sap; the smaller males have the stingers.
+- **Size in its picture:** Its body about 140 cm tall, its wings up to about 2 m; the picture marks it 200 cm long, and a smaller one 69 cm.
 - **Interface:** Mouth pincers; a black flame comes out of the black stripes on them.
 - **Skills:** Launch a copy of their pincers forward; poisonous spit, accelerated to near-sonic speeds.
 
@@ -246,11 +255,13 @@ A few Shapeshifters assimilated bees and began building hives west of Blood City
 # Crazed Muckman
 
 - **Habitat:** From west of Blood into Freeish; rarely seen much farther east, near Forway.
+- **Size in its picture:** About 3.5 m tall, hunched.
 
 
 # Sucker Lady
 
 - **Habitat:** Towns and roads west of Blood into Freeish, at night.
+- **Size in its picture:** About 155 cm tall.
 
 
 # Big Wingas
@@ -264,6 +275,7 @@ Much larger Wingas that lived in Wingarest: physically altered Wingas the Buhrai
 - **Food:** Same as Winga, but they also eat bigger fruits, especially greenbread, and meat.
 - **Intelligence:** Same as Winga.
 - **Reproduction:** Somewhere between Wingas and Flingas: about 3 or 4 couples get together for a swing party, then build a shared nest to care for the eggs, which take the whole summer to hatch. Around 5 Big Winga eggs are laid each year (Wingas lay about 20, Flingas about 2).
+- **Size in its picture:** About 2.9 m tall to the head, 3.5 m to the crest.
 - **Interface:** Head feathers.
 - **Skills:** The same as Wingas: Sense Lifeforms; Generate Air Shield; Louder-than-usual shriek; strengthening the beak and claws to diamond level, so they cut through anything.
 
@@ -313,6 +325,7 @@ One of the last ancient-species experiments still in the world, from when one of
 - **Intelligence:** Rather instinctual, but slowly developing a sense of self. Some of these rocks are smart enough to understand a few words from adventurers.
 - **Reproduction:** They can duplicate themselves at the cost of half their mass, but most rocks first combine with other rocks and then split, so they can share their life experiences.
 - **Other:** Maybe it’s a single life form, with each piece acting independently to gather information.
+- **Size in its picture:** About as high as Harry's knee (42 cm), as its picture marks.
 - **Interface:** Internal organs.
 - **Skills:** Transmogrify.
 
@@ -344,6 +357,7 @@ Big birds only ever seen flying high in the air, except during winter (most year
 - **Food:** Large berries and fruits.
 - **Intelligence:** Dolphin.
 - **Reproduction:** Around 2 Flinga eggs are laid each year.
+- **Size in its picture:** Its head about 3.4 to 3.5 m up; the two tall points above it reach about 6 m.
 - **Interface:** Head feathers.
 - **Skills:** Generate Light; Sense Lifeforms; Generate Air Shield.
 
@@ -375,6 +389,7 @@ With no predators, this worm grew large and specialized in burrowing and eating 
 - **Intelligence:** Comparable to a snake: mostly instinctual, but they respond to certain foods. They communicate through pheromones and sound.
 - **Reproduction:** Because of their size and long lives, they rarely reproduce; when they do, it’s three or four eggs at most, which take months to hatch.
 - **Other:** Grows indefinitely, but seems to stop around this size (about 10 m long and 1,500 kg) because of how much it would need to eat.
+- **Size in its picture:** About 3.1 m tall with its head raised, its body coiled over about 6.5 m.
 - **Interface:** Shell.
 - **Skills:** Harden parts of their bodies; Generate Acid.
 
@@ -410,6 +425,7 @@ Brought over by the Buhraies as summoning experiments, then soon left to their f
 - **Food:** Omnivores: insects, fruits, etc.
 - **Intelligence:** Chimpanzee. They haven’t discovered fire yet, but they use some tools, especially if trained by humans. Great for adventurers who need a cargo mate on very rough terrain.
 - **Reproduction:** Throughout the year, more in the summer.
+- **Size in its picture:** About 140 cm tall, male and female.
 
 #### Economic value
 
@@ -427,6 +443,7 @@ A seal-like mammal that lives in the far south most of the year. They're often k
 - **Food:** Fish.
 - **Intelligence:** Much higher than a dog’s, and of a very specific kind. They have their own cultures and social norms. They can’t speak or understand Vraki, but they understand actions, like pointing to the sea while holding a big slice of meat. Their trades might seem random, but the better the meat, the more likely they are to pay back the kindness. Sometimes they make odd sounds that sound like Vraki, as if they were trying to learn, or at least repeat what they heard people say.
 - **Reproduction:** Every spring, after fattening up in the warmer waters during the winter.
+- **Size in its picture:** The male about 4.6 m to the top of the head, the female about 4.1 m.
 - **Interface:** The hair around their necks, which vibrates and makes a rumbling sound above water.
 - **Skills:** Use Soul Energy to detect things around them; Create sound blast waves that can deafen anyone nearby, which they use to stun their prey.
 

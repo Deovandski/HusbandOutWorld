@@ -15,6 +15,7 @@ note: entries are restructured into one layout (description, a list of facts, th
 - Fish are caught young, adult or legend. A young fish is about half an adult in size, strength and price. How much of a school is young changes by place, by day, and between day and night. Legends are a handful: see The True Sanbi King in [Books of Vraki](/lore/in-world-books/) and Hash {X} in [Beasts](/lore/beasts/).
 - A legend is 150% to 200% of an adult as the norm. Some are the legend of legends, like the True Sanbi King.
 - Adventurers hunting fauna or beasts butcher the corpses before hauling them, to cut costs.
+- **Sizes in the pictures:** every picture carries the Harry Height Ruler, so each entry notes the size its picture shows. Sizes vary, and some pictures show a younger adult, so a picture can fall below an entry's size range.
 - Prices: see [Economy](/lore/economy/).
 
 # Distance Cost Tier
@@ -38,6 +39,7 @@ A small cyan butterfly that spreads everywhere every spring. Known for attacking
 - **Food:** Flower nectar.
 - **Intelligence:** Butterfly.
 - **Reproduction:** Every spring.
+- **Size in its picture:** About 22 cm tall, with a wingspan of about 26 cm.
 - **Interface:** Antenna.
 - **Skills:** Detect Pressure; Detect Humidity; Detect Temperature; Paralyze.
 
@@ -55,6 +57,7 @@ These worms ate soil infused with Walking Heart, and over time the constant feed
 - **Food:** Ground.
 - **Intelligence:** Worm.
 - **Reproduction:** By themselves or with other Culuim.
+- **Size in its picture:** About 18 cm high when arched and about 34 cm across; the picture marks it 30 cm.
 - **Interface:** Walking Heart.
 - **Skills:** Its carapace can flip between Walking Heart modes at will, activating the Walking Heart by inflating it with blood, though it can't seem to keep that up for long.
 
@@ -76,6 +79,7 @@ A heavy horse with a hippopotamus-like head. Herbivores that didn't mind being a
 - **Food:** Mainly about 20 kg of grass, hay or Carbey a day.
 - **Intelligence:** Horse.
 - **Reproduction:** Females give birth once a year.
+- **Size in its picture:** About 2.1 to 2.2 m to the top of the head (the male about 214 cm, the female about 220 cm).
 - **Interface:** Hair on legs.
 - **Skills:** Water Walk; Dirt Repel; Increase/decrease size of legs; Eject their privates or intestines through their asshole (very specific, but that's how they got away from certain predators).
 
@@ -123,6 +127,7 @@ Birds native to the deserts, where they spend most of their lives; they come dow
 - **Food:** Berries & Fruits.
 - **Intelligence:** Cockatoo.
 - **Reproduction:** Every year; ~3 eggs laid, of which only a few reach adulthood.
+- **Size in its picture:** About 89 cm tall, to its head plume.
 - **Interface:** Feet & beak.
 - **Skills:** High Jump; Super Speed.
 
@@ -154,6 +159,7 @@ A native of the Cruro lands, sometimes found as far west as Waterfall, and up to
 - **Food:** Trees, leaves and plants.
 - **Intelligence:** Like elephants or Hippos. By themselves, they are chill and timid, but in a group, they are more aggressive and territorial.
 - **Reproduction:** Every 6 months.
+- **Size in its picture:** The male about 38 cm tall; the female about 53 cm, standing on her hind legs.
 - **Interface:** Ears.
 - **Skills:** Gravity Down; Oil Up.
 
@@ -173,6 +179,7 @@ Their antennae always glow blue. They gather near rotting bodies, usually a sign
 - **Food:** Organic matter, dead things, etc.
 - **Intelligence:** Butterfly.
 - **Reproduction:** Every spring.
+- **Size in its picture:** About 24 cm tall, with a wingspan of about 31 cm.
 - **Interface:** Antenna.
 - **Skills:** Detect Temperature; Detect Soul Energy; Enhance Smell/Turn certain smells visible.
 
@@ -190,6 +197,7 @@ Big flying birds that eat Gyut berries, and their meat tastes sweet. They settle
 - **Food:** Primarily Gyut Berries.
 - **Intelligence:** Parrot.
 - **Reproduction:** 3 or 4 Winga couples get together for a swing party, then build a shared nest to care for the eggs, which hatch in less than a month. About 20 Winga eggs are laid every year.
+- **Size in its picture:** A Winga about 49 cm tall (male and female, perched); a Pink Winga about 80 cm.
 - **Interface:** Head feathers.
 - **Skills:** Sense Lifeforms; Generate Air Shield; Louder-than-usual shriek; strengthening the beak and claws to diamond level, so they cut through anything.
 
@@ -224,6 +232,7 @@ Created by a Buhraies who fell in love with a Lishie and had to prove himself, w
 - **Food:** About 18 kg of Domar Carbey a day, plus about 2 kg of Gyut berries for richer milk; about 20 kg of Carbey a day for meat production.
 - **Intelligence:** Cow.
 - **Reproduction:** One to three Woolies a year.
+- **Size in its picture:** The male's horns reach about 3 m up, the female's about 2.4 m.
 - **Interface:** Horns.
 - **Skills:** Reverberate Voice; Create Light.
 
@@ -265,6 +274,7 @@ A frog known for staying underwater for a long time and for the toxins on its ba
 - **Food:** Insects.
 - **Intelligence:** Frog.
 - **Reproduction:** Every summer; 25 eggs laid, of which only a few reach adulthood.
+- **Size in its picture:** About 15 cm tall and 17 cm long.
 - **Interface:** Tail.
 - **Skills:** Cloak; Toxin Air Diffusion.
 
@@ -294,6 +304,7 @@ See Cruro for more information!
 - **Food:** Mainly fish, but any other animal that passes by.
 - **Intelligence:** Alligator.
 - **Reproduction:** Every spring; ~30 eggs laid, of which only a few reach adulthood.
+- **Size in its picture:** The male about 171 cm to the top of its back spikes, the female about 156 cm; their heads about 140 to 145 cm.
 - **Interface:** Spikes on back; See Races > Cruro.
 - **Skills:** Shooting the spikes off their back in self-defense; Harden Skin; Invisibility (bending light around themselves, slightly distorted), which often lasts for hours, since they usually stay still.
 
@@ -322,6 +333,7 @@ One of the most terrifying snakes around for its size... but looks aren't everyt
 - **Food:** Rodents.
 - **Intelligence:** Anaconda.
 - **Reproduction:** Every year; 7 eggs laid, of which only a few reach adulthood.
+- **Size in its picture:** Its tallest head about 3.55 m up, its fin up to about 4 m.
 - **Interface:** Fins on sides.
 - **Skills:** Launching themselves at a target; Air Buoyancy.
 
@@ -347,6 +359,7 @@ A fish famous for controlling elemental energy: absorbing, creating or releasing
 - **Food:** Gulps down smaller fish.
 - **Intelligence:** Predatory Fish/Eel.
 - **Reproduction:** Tens of Fihi a year.
+- **Size in its picture:** About 55 cm long, as the picture marks: below the adult range above.
 - **Interface:** Its skin is tougher than normal fish skin, including being able to dissipate elemental energy—or rather, absorb it like a shield.
 - **Skills:** Shocking targets in front of them.
 
@@ -384,6 +397,7 @@ The Sanbi Kingdom is named after this fish, its main food source and economy. It
 - **Food:** Gulps down smaller fish.
 - **Intelligence:** Tuna/Shark.
 - **Reproduction:** Tens of Sanbi fish a year.
+- **Size in its picture:** About 100 cm long, as the picture marks, and about 88 cm tall with its fins.
 - **Interface:** Hair on the head and chin.
 - **Skills:** Sense Surroundings; Communicate in radio waves; Emit strong radio waves that cause migraines in most people; Inflate/expand their lips, then rupture them out of their bodies as fake prey. Usually as an escape maneuver; They can do the same with their tails and grow them extra long to evade beasts/hunters.
 
@@ -420,6 +434,7 @@ A fish from the deeper ocean that stuns and messes with other fish, for food and
 - **Food:** Gulps down smaller fish.
 - **Intelligence:** Tuna/Shark.
 - **Reproduction:** Hundreds of Ptainas per year, but most become food for other fish along the way.
+- **Size in its picture:** About 34 cm tall and 54 cm long.
 - **Interface:** The gelatinous light organ in its head.
 - **Skills:** Ultrasonic vibrations that can tear your insides in the water; disrupting compasses and the sense of orientation; causing headaches.
 
@@ -456,6 +471,7 @@ Looks like a fox, but is as rocky as a horned lizard. Very friendly with humans,
 - **Food:** Insects, small rodents, and Rakili from the ponds.
 - **Intelligence:** Dog, great for a companion. Golden Retriever. Goofy.
 - **Reproduction:** Every fall, 2 or 3 Saynas are born.
+- **Size in its picture:** About 25 cm tall, to the ear tips.
 - **Interface:** Eyes/Ears.
 - **Skills:** Distant Hearing; Cloak detection; Blood Shield (self-defense only).
 
@@ -482,6 +498,7 @@ Night hunters, known for snacking on humans when given the chance. They run fast
 - **Food:** Loves eating Bagarisa, and snacks on humans given the chance.
 - **Intelligence:** Leopard.
 - **Reproduction:** Every year, they tend to have about 2 or 3 baby Wozens.
+- **Size in its picture:** About 145 cm tall, to the ear tips.
 - **Interface:** Nose.
 - **Skills:** Super Smell; Sound Bounce (makes them impossible to hear); Light Bounce (makes them darker than their surroundings); Super Jump; Jaw Clench (they cast Attract once they bite their prey, so they won't let go).
 
@@ -509,6 +526,7 @@ A pig- and deer-like mammal whose meat isn't too gamy: a bit earthy, with hints 
 - **Food:** Omnivore: mostly grass, but likes to snack on Sorenos once in a while.
 - **Intelligence:** Wild Boar.
 - **Reproduction:** Females give birth to 2 or 3 babies every 3 months.
+- **Size in its picture:** The male about 74 cm to the top of its spines; the female a little lower.
 - **Interface:** Hair on Back/Tusks on fronts.
 - **Skills:** Blood Heal; Flaming Tusks (balls of flame created between the tusks); a gust of hot air, built up from the tail and shot through the hair crest, which combined with the flame creates a flamethrower effect.
 
@@ -536,6 +554,7 @@ A Buhraies subjugation experiment: the Buhraies took a few chakis (chickens) and
 - **Food:** Mainly seeds and insects.
 - **Intelligence:** Chicken.
 - **Reproduction:** Lays one egg every day; fertilized eggs hatch in about 21 days.
+- **Size in its picture:** The male about 49 cm with its tail feathers, the female about 40 cm.
 - **Interface:** Wattle.
 - **Skills:** Speedy Reaction; Fake Body.
 
@@ -566,6 +585,7 @@ Small mammals that eat insects and grain. They prefer insects, so in small numbe
 - **Food:** Insects and grain.
 - **Intelligence:** Rats.
 - **Reproduction:** About 10 are born every few months.
+- **Size in its picture:** The male about 13 cm, the female about 19 cm.
 - **Interface:** Tail/Ears/Mouth.
 - **Skills:** Cloak (temperature and vision); Hearing; Long-distance communication; Imitating animal voices; Shooting themselves in any direction with a quick motion.
 
@@ -588,6 +608,7 @@ A classic case of convergent evolution.
 - **Habitat:** Mostly the forests of the Sanbi region and up the coast.
 - **Tastes like:** Tuna, but hard, only good for stew, and it doesn't freeze well. It smells clean and mild, almost like fresh tuna without the ocean smell: more like faint wet grass, like being downwind of someone cutting grass.
 - **Food:** Grass, plus insects and grubs.
+- **Size in its picture:** About 43 cm tall.
 - **Skills:** Microwave detection: sees through walls and dirt.
 - **Intelligence:** Like a rabbit or so. Tends to be in groups. Tends to be defensive/run away. When you get close to it, it tends to hiss. If attacked, it screams like a dying human.
 - **Reproduction:** Every few months.
