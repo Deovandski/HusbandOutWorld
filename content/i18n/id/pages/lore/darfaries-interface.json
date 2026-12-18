@@ -235,6 +235,10 @@
   "en": "<strong>Increase/Decrease:</strong> behaves like Create/Destroy.",
   "t": "<strong>Increase/Decrease:</strong> berperilaku seperti Create/Destroy."
  },
+ "47e4c6272f1b": {
+  "en": "This is where some progress has been made in extending the interface. In casual speech people say a spell either way round (\"CREATE FIRE\" for FIRE CREATE, Vol 3), but the logogram is always OBJECT VERB, and nobody has managed to change that structure, but people have packed more information into the object while keeping the casting consistent. Forway hasn't approved a new compound object for sigil rings in a while: there's a single requirement, but it's incredibly tough to meet. Random passersby are asked to use the experimental sigil ring, and if any of them miscasts, the compound object isn't approved.",
+  "t": "Di sinilah ada sedikit kemajuan dalam memperluas antarmuka. Saat berbicara, orang menyebut mantra dalam urutan mana pun (\"CREATE FIRE\" untuk FIRE CREATE, Jilid 3), tapi logogramnya selalu OBJECT VERB, dan belum ada yang berhasil mengubahnya, tapi orang sudah menjejalkan lebih banyak informasi ke dalam objeknya sambil menjaga perapalan tetap konsisten. Forway sudah lama tidak menyetujui objek gabungan baru untuk cincin sigil: syaratnya hanya satu, tapi luar biasa sulit dipenuhi. Orang-orang yang kebetulan lewat diminta memakai cincin sigil eksperimental itu, dan kalau ada satu saja yang gagal merapal, objek gabungan itu tidak disetujui."
+ },
  "47fb12785962": {
   "en": "A missing head",
   "t": "Kepala yang hilang"
@@ -343,6 +347,10 @@
   "en": "The Buhraies either were more efficient with this interface or used something else that gave them a leg up. Forway made the Transmute symbol official purely to help research.",
   "t": "Para Buhraies entah lebih efisien dengan antarmuka ini atau memakai sesuatu yang lain yang memberi mereka keunggulan. Forway meresmikan simbol Transmute semata-mata untuk membantu riset."
  },
+ "625922f19758": {
+  "en": "The ball on the soul ring is only a visual counter. What a Create spell makes follows the General Power Effects, as kg of element ×1000: about 100 kg at Tier I, 200 kg at Tier II, doubling with every tier (51,200 kg at Tier X).",
+  "t": "Bola di cincin jiwa hanyalah penghitung visual. Apa yang dihasilkan mantra Create mengikuti Efek Kekuatan Umum, sebagai kg elemen ×1000: sekitar 100 kg di Tingkat I, 200 kg di Tingkat II, berlipat dua setiap tingkat (51.200 kg di Tingkat X)."
+ },
  "6462a34fdd62": {
   "en": "Put lost limbs close to the body, so regrowing them doesn't take as much energy. Severe damage makes the body use a lot of energy to heal.",
   "t": "Taruh anggota tubuh yang hilang dekat dengan tubuh, agar menumbuhkannya kembali tidak memakan banyak energi. Kerusakan parah membuat tubuh memakai banyak energi untuk sembuh."
@@ -402,6 +410,10 @@
  "6fadfb89a110": {
   "en": "<strong>Verb:</strong> the change being applied. With no verb, the soul energy falls back on the caster's own idea of what it should do.",
   "t": "<strong>Verb:</strong> perubahan yang diterapkan. Tanpa verb, energi jiwa kembali mengikuti gagasan pelempar mantra sendiri tentang apa yang harus dilakukannya."
+ },
+ "702f9cc86590": {
+  "en": "A piece of someone's flesh can be grown with Body Restore to see their real body (to identify a disguised intruder, for example): Restore on existing flesh keeps other interfaces' changes, but flesh regrown from a scrap is built from the soul's genes, so it shows the real body.",
+  "t": "Sepotong daging seseorang bisa ditumbuhkan dengan Body Restore untuk melihat tubuh aslinya (untuk mengenali penyusup yang menyamar, misalnya): Restore pada daging yang ada mempertahankan perubahan dari antarmuka lain, tapi daging yang ditumbuhkan ulang dari secuil dibangun dari gen jiwa, jadi menunjukkan tubuh yang asli."
  },
  "703d02d20cde": {
   "en": "In short: choose the spell, put energy into it, and release it. A spell has two parts:",
@@ -475,6 +487,10 @@
   "en": "Ring #2: 8",
   "t": "Cincin #2: 8"
  },
+ "7f4115970b77": {
+  "en": "<strong>What each tier can heal</strong> (a rough guide for healing the whole body: a single localized injury can take less, as when Eiri set Kibe's broken neck at Tier III in Vol 1):",
+  "t": "<strong>Apa yang bisa disembuhkan tiap tingkat</strong> (panduan kasar untuk menyembuhkan seluruh tubuh: satu cedera setempat bisa butuh lebih sedikit, seperti saat Eiri memperbaiki leher Kibe yang patah di Tingkat III di Jilid 1):"
+ },
  "804cb96bfdea": {
   "en": "To release the spell, unclench the fingers. To add motion to the spell, cock your arm, then throw it towards the target to transfer the inertia into the spell.",
   "t": "Untuk melepaskan mantra, lepaskan genggaman jari. Untuk memberi gerakan pada mantra, tarik lenganmu ke belakang, lalu ayunkan ke arah sasaran untuk memindahkan inersia ke dalam mantra."
@@ -530,6 +546,14 @@
  "930585f35c72": {
   "en": "<strong>Choose the spell</strong> (see Language › Darfaries Interface Language). Either put on a sigil ring:",
   "t": "<strong>Pilih mantranya</strong> (lihat Bahasa › Bahasa Antarmuka Darfaries). Entah pakai cincin sigil:"
+ },
+ "933a2dd12966": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species Fuhraies’s, Buhraies’s, and Lishies’s genetics and their own interfaces. One would assume that would lead to one of the most potent, versatile interfaces that would be as, if not more, powerful than Buhraies interface. In some ways, it is as it gels incredibly well with sigil rings or drawing logograms on it, as you don’t even have to think about it once you get the hand coordination just right. However, this came at the expense that if you do not draw a logogram, it is nearly impossible to control it.",
+  "t": "Antarmuka terkenal ini dibangun oleh Buhraies di atas genetika campuran keturunan Perjanjian Gunung, perpaduan genetik spesies purba Fuhraies, Buhraies, dan Lishies dengan antarmuka mereka sendiri. Orang akan mengira ini menghasilkan salah satu antarmuka paling kuat dan serbaguna, sama kuatnya, atau bahkan lebih kuat, daripada antarmuka Buhraies. Dalam beberapa hal, memang begitu, karena antarmuka ini sangat cocok dengan cincin sigil atau menggambar logogram di atasnya, karena kamu bahkan tidak perlu memikirkannya begitu koordinasi tanganmu tepat. Namun, harganya adalah: kalau kamu tidak menggambar logogram, antarmuka ini hampir mustahil dikendalikan."
+ },
+ "93c8517b73a4": {
+  "en": "<strong>Create:</strong> originally, it tried to recreate the target's body, born where the spell was started. It must be fed Black Honey to grow the clone, and it stays lifeless unless the original is killed, since only one being can connect to a soul. Cloning yourself shortens your lifespan and raises your cancer risk, because the soul's link is forced to thin out, so it's heavily discouraged.",
+  "t": "<strong>Create:</strong> awalnya berusaha menciptakan ulang tubuh target, lahir di tempat mantra dimulai. Klon itu harus diberi madu hitam agar tumbuh, dan tetap tak bernyawa kecuali yang asli dibunuh, karena hanya satu makhluk yang bisa terhubung dengan satu jiwa. Mengklon dirimu sendiri memperpendek umurmu dan meningkatkan risiko kankermu, karena tautan jiwa dipaksa menipis, jadi sangat tidak dianjurkan."
  },
  "95ca95757aa4": {
   "en": "Cat. Soul",
@@ -607,6 +631,10 @@
   "en": "Cobalt → Nickel",
   "t": "Kobalt → Nikel"
  },
+ "b1e8eea6f392": {
+  "en": "Nari sticks (nari stones chained together) fuel the spell. Each stone in a stick is spent once; a cast can drain part of a stick or several sticks, and whatever stones are left stay usable. They aren't cheap.",
+  "t": "Batang nari (batu nari yang dirangkai) menjadi bahan bakar mantra itu. Setiap batu dalam satu batang terpakai sekali; satu perapalan bisa menghabiskan sebagian batang atau beberapa batang, dan batu yang tersisa tetap bisa dipakai. Harganya tidak murah."
+ },
  "b325204b56ca": {
   "en": "The best-known spells (healing, reviving, elemental and more) can be bought at any Soul Energy shop.",
   "t": "Mantra-mantra paling terkenal (penyembuhan, penghidupan kembali, elemen, dan lainnya) bisa dibeli di toko Energi Jiwa mana pun."
@@ -634,6 +662,10 @@
  "bc6f4bc6da01": {
   "en": "Heals",
   "t": "Menyembuhkan"
+ },
+ "bd854cbd995b": {
+  "en": "Most humans living in the new millennium of 1000 A.G. can be considered a new subspecies of intermixing Darfaries and Wozefaries with Naked Bruntos—a.k.a humans according to Darfaries. Interbreed humans can use this interface despite all lacking the same protruding nerves: they have the nerves inside, but no visible veins. Some show characteristics of the distinct Darfaries’ floppy ears and more prominent tusks, but only in sporadic cases. This has created friction in the past and still does to this day as Darfaries, especially ones living in Gandew, refuse to interbreed with humans to avoid losing the traits that are so part of their racial identity.",
+  "t": "Sebagian besar manusia yang hidup di milenium baru tahun 1000 A.G. bisa dianggap subspesies baru hasil percampuran Darfaries dan Wozefaries dengan Naked Bruntos—alias manusia menurut Darfaries. Manusia campuran bisa memakai antarmuka ini, meski tidak semuanya punya saraf menonjol yang sama: sarafnya ada di dalam, tapi tidak ada urat yang terlihat. Sebagian menunjukkan telinga terkulai khas Darfaries dan gading yang lebih menonjol, tapi hanya dalam kasus sporadis. Hal ini menimbulkan gesekan di masa lalu dan masih terjadi hingga hari ini, karena Darfaries, terutama yang tinggal di Gandew, menolak kawin campur dengan manusia agar tidak kehilangan ciri-ciri yang begitu lekat dengan identitas ras mereka."
  },
  "bdc1fd5d3c0f": {
   "en": "Shell",
@@ -663,6 +695,10 @@
   "en": "<strong>Repel/Attract:</strong> the target repels or attracts the element. With no target, the soul flame simply evaporates.",
   "t": "<strong>Repel/Attract:</strong> target menolak atau menarik elemen itu. Tanpa target, api jiwa langsung menguap."
  },
+ "c7c2fe167406": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species…",
+  "t": "Antarmuka terkenal ini dibangun oleh Buhraies di atas genetika campuran keturunan Perjanjian Gunung, perpaduan antara spesies purba…"
+ },
  "c7e54ecd4ad8": {
   "en": "The ball's size follows the General Power Effects: 0.1 cm at Tier I, doubling with every tier (51.2 cm at Tier X).",
   "t": "Ukuran bolanya mengikuti Efek Kekuatan Umum: 0,1 cm di Tingkat I, berlipat dua setiap tingkat (51,2 cm di Tingkat X)."
@@ -682,6 +718,10 @@
  "caca7f199089": {
   "en": "The elemental verbs, with frozen earth.",
   "t": "Verb-verb elemen, dengan tanah beku."
+ },
+ "cb5de37d9f4f": {
+  "en": "<strong>Someone's soul energy:</strong> when the person touches their middle and ring fingers, the Darfaries veins in their hand light up with soul flame (every race that came after the ancient species has them: Darfaries, Wozefaries, Sorefaries and humans; in humans the nerves are inside, enough to cast, but don't show as veins unless an Arm Light gel brings them out), and the caster's other hand \"eats\" the flames.",
+  "t": "<strong>Energi jiwa seseorang:</strong> saat orang itu menyentuhkan jari tengah dan jari manisnya, urat Darfaries di tangannya menyala dengan api jiwa (setiap ras yang datang setelah spesies purba memilikinya: Darfaries, Wozefaries, Sorefaries, dan manusia; pada manusia sarafnya ada di dalam, cukup untuk merapal, tapi tidak terlihat sebagai urat kecuali gel Arm Light memunculkannya), dan tangan pelempar mantra yang lain \"memakan\" api itu."
  },
  "cb864e0c3c67": {
   "en": "Keeping your fingers clenched on the hand you used the logograms on, you must now trap the fingers, or nari stone stick, then reverse the motion while keeping the fingers clenched. This sort of “eating“ motion will suck the power and create a ball into one of the rings that will temporarily hold power. Do not worry about how fast it zips around. The rings will keep it in check until you release the spell in the final step.",
@@ -738,6 +778,10 @@
  "dcc44733ccdb": {
   "en": "Minor broken bones and medium blood loss",
   "t": "Patah tulang ringan dan kehilangan darah sedang"
+ },
+ "dd9d94018605": {
+  "en": "<strong>Tiers:</strong> the more soul energy (and flesh) put in, the higher the chance of getting a soul to your specifications. The more things you seek in a soul, the more its power is diluted across those skills: ask for someone good at singing, baking and herding, and the energy poured in will most likely be spread evenly among the three. At times the distribution comes out erratic, because the spell \"captures\" and summons a soul in decay that happens to match the summoner's requirements. It also de-ages the target soul: the Black Sapphires' costly lead toward longer life.",
+  "t": "<strong>Tingkat:</strong> makin banyak energi jiwa (dan daging) yang dimasukkan, makin besar peluang mendapatkan jiwa sesuai spesifikasimu. Makin banyak hal yang kamu cari dalam sebuah jiwa, makin terencerkan kekuatannya di antara kemampuan-kemampuan itu: minta seseorang yang pandai bernyanyi, memanggang, dan menggembala, dan energi yang dicurahkan kemungkinan besar terbagi rata di antara ketiganya. Kadang pembagiannya kacau, karena mantra itu \"menangkap\" dan memanggil jiwa yang sedang membusuk yang kebetulan cocok dengan syarat si pemanggil. Mantra ini juga memudakan jiwa target: jalan mahal Black Sapphires menuju umur yang lebih panjang."
  },
  "ddf5082031ec": {
   "en": "Each ring has one spell carved into it, such as Body Restore or Shock Create.",
@@ -802,6 +846,10 @@
  "f7e4312c3e9b": {
   "en": "Body parts for later use are kept in jars of a viscous red jelly: finely ground nari stone mixed with blood.",
   "t": "Bagian tubuh untuk dipakai nanti disimpan dalam toples berisi jeli merah kental: batu nari yang digiling halus dicampur darah."
+ },
+ "f81197a11fe5": {
+  "en": "<strong>What happened in Vol 1, Chapter 1:</strong> Gabiro was trying to bind a specific soul. A lack of proper concentration and not enough nari power made all the soul and body genetic information suddenly meld, triggering a White Hole event, and the soul energy of everyone involved fused into a single being. In that event, a nearly decayed soul (Harry's) was bound by pure chance. What was left of the soul tied to the bagarisa corpse used in the \"summoning ritual\" was wildly different from Harry's. When the explosion happened, Gabiro's own soul was fused into the mix too, and Harry's soul absorbed the capacity of all three. That's how Harry woke up able to speak Vraki, the common language, and why he later develops a custom interface (Vol 4). Gabiro's soul was split: part went into Harry (his language and capacity), and the rest into the fanchaki Fanbiro, which is why Fanbiro is only bird-like. The soul explosion at the Magina farm (Arc 2) later separated Harry's part from him.",
+  "t": "<strong>Apa yang terjadi di Jilid 1, Bab 1:</strong> Gabiro sedang berusaha mengikat jiwa tertentu. Kurangnya konsentrasi yang tepat dan kekuatan nari yang tidak cukup membuat semua informasi genetik jiwa dan tubuh tiba-tiba melebur, memicu peristiwa White Hole, dan energi jiwa semua yang terlibat menyatu menjadi satu makhluk. Dalam peristiwa itu, jiwa yang nyaris membusuk (milik Harry) terikat secara kebetulan belaka. Sisa jiwa yang terikat pada bangkai bagarisa yang dipakai dalam \"ritual pemanggilan\" sangat berbeda dari jiwa Harry. Saat ledakan terjadi, jiwa Gabiro sendiri juga ikut melebur ke dalam campuran itu, dan jiwa Harry menyerap kapasitas ketiganya. Itulah sebabnya Harry terbangun bisa berbicara Vraki, bahasa umum, dan kenapa ia kemudian mengembangkan antarmuka khusus (Jilid 4). Jiwa Gabiro terbelah: sebagian masuk ke Harry (bahasa dan kapasitasnya), dan sisanya ke fanchaki Fanbiro, karena itulah Fanbiro hanya mirip seekor burung. Ledakan jiwa di peternakan Magina (Arc 2) kemudian memisahkan bagian Harry darinya."
  },
  "ff5ced0ff9c1": {
   "en": "Wind VERB",
