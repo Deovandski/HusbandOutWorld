@@ -235,6 +235,10 @@
   "en": "<strong>Increase/Decrease:</strong> behaves like Create/Destroy.",
   "t": "<strong>증가/감소:</strong> 생성/파괴처럼 작동한다."
  },
+ "47e4c6272f1b": {
+  "en": "This is where some progress has been made in extending the interface. In casual speech people say a spell either way round (\"CREATE FIRE\" for FIRE CREATE, Vol 3), but the logogram is always OBJECT VERB, and nobody has managed to change that structure, but people have packed more information into the object while keeping the casting consistent. Forway hasn't approved a new compound object for sigil rings in a while: there's a single requirement, but it's incredibly tough to meet. Random passersby are asked to use the experimental sigil ring, and if any of them miscasts, the compound object isn't approved.",
+  "t": "인터페이스 확장에서 어느 정도 진전이 있었던 부분이 여기다. 말로 할 때는 주문을 어느 순서로든 말하지만(FIRE CREATE를 \"CREATE FIRE\"로, 3권), 표어 문자는 언제나 OBJECT VERB이고 그걸 바꾼 사람은 아무도 없다. 그래도 시전은 일관되게 유지하면서 대상에 더 많은 정보를 담아냈다. 포웨이는 한동안 시질 링용 새 복합 대상을 승인하지 않았다: 요건은 하나뿐인데, 충족하기가 엄청나게 어렵다. 지나가는 아무 사람에게나 실험용 시질 링을 쓰게 해서, 그중 한 명이라도 잘못 시전하면 그 복합 대상은 승인되지 않는다."
+ },
  "47fb12785962": {
   "en": "A missing head",
   "t": "잃은 머리"
@@ -343,6 +347,10 @@
   "en": "The Buhraies either were more efficient with this interface or used something else that gave them a leg up. Forway made the Transmute symbol official purely to help research.",
   "t": "부라이에스는 이 인터페이스를 더 효율적으로 썼거나, 우위를 주는 다른 걸 썼다. 포웨이가 트랜스뮤트 기호를 공식으로 정한 건 순전히 연구를 돕기 위해서다."
  },
+ "625922f19758": {
+  "en": "The ball on the soul ring is only a visual counter. What a Create spell makes follows the General Power Effects, as kg of element ×1000: about 100 kg at Tier I, 200 kg at Tier II, doubling with every tier (51,200 kg at Tier X).",
+  "t": "영혼 고리 위의 공은 시각적 계수기일 뿐이다. 생성 주문이 만들어 내는 양은 일반 위력 효과를 따르며, 원소 kg ×1000으로 I등급에 약 100kg, II등급에 200kg, 등급마다 두 배가 된다(X등급에 51,200kg)."
+ },
  "6462a34fdd62": {
   "en": "Put lost limbs close to the body, so regrowing them doesn't take as much energy. Severe damage makes the body use a lot of energy to heal.",
   "t": "잃은 팔다리를 몸 가까이 두면 다시 자라게 하는 데 에너지가 덜 든다. 심한 손상은 몸이 치유하는 데 에너지를 많이 쓰게 한다."
@@ -402,6 +410,10 @@
  "6fadfb89a110": {
   "en": "<strong>Verb:</strong> the change being applied. With no verb, the soul energy falls back on the caster's own idea of what it should do.",
   "t": "<strong>동사:</strong> 가하는 변화. 동사가 없으면 영혼 에너지는 시전자 자신이 생각하는 할 일로 되돌아간다."
+ },
+ "702f9cc86590": {
+  "en": "A piece of someone's flesh can be grown with Body Restore to see their real body (to identify a disguised intruder, for example): Restore on existing flesh keeps other interfaces' changes, but flesh regrown from a scrap is built from the soul's genes, so it shows the real body.",
+  "t": "누군가의 살 한 조각을 보디 리스토어로 키우면 그 사람의 진짜 몸을 볼 수 있다(예컨대 변장한 침입자를 가려낼 때). 기존의 살에 리스토어를 쓰면 다른 인터페이스의 변화가 유지되지만, 조각에서 다시 자란 살은 영혼의 유전자로 지어지므로 진짜 몸을 보여 준다."
  },
  "703d02d20cde": {
   "en": "In short: choose the spell, put energy into it, and release it. A spell has two parts:",
@@ -475,6 +487,10 @@
   "en": "Ring #2: 8",
   "t": "고리 2번: 8"
  },
+ "7f4115970b77": {
+  "en": "<strong>What each tier can heal</strong> (a rough guide for healing the whole body: a single localized injury can take less, as when Eiri set Kibe's broken neck at Tier III in Vol 1):",
+  "t": "<strong>등급별로 고칠 수 있는 것</strong>(온몸을 치유할 때의 대략적인 기준이다. 국소 부상 하나는 덜 들 수 있다. 1권에서 에이리가 III등급으로 키베의 부러진 목을 맞춘 것처럼):"
+ },
  "804cb96bfdea": {
   "en": "To release the spell, unclench the fingers. To add motion to the spell, cock your arm, then throw it towards the target to transfer the inertia into the spell.",
   "t": "주문을 발동하려면 움켜쥔 손가락을 펴면 된다. 주문에 움직임을 더하려면 팔을 뒤로 젖혔다가 목표를 향해 던지듯 휘둘러 관성을 주문에 실어 보낸다."
@@ -530,6 +546,14 @@
  "930585f35c72": {
   "en": "<strong>Choose the spell</strong> (see Language › Darfaries Interface Language). Either put on a sigil ring:",
   "t": "<strong>주문을 고른다</strong> (언어 › 다르파리에스 인터페이스 언어 참조). 시질 링을 끼거나:"
+ },
+ "933a2dd12966": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species Fuhraies’s, Buhraies’s, and Lishies’s genetics and their own interfaces. One would assume that would lead to one of the most potent, versatile interfaces that would be as, if not more, powerful than Buhraies interface. In some ways, it is as it gels incredibly well with sigil rings or drawing logograms on it, as you don’t even have to think about it once you get the hand coordination just right. However, this came at the expense that if you do not draw a logogram, it is nearly impossible to control it.",
+  "t": "이 널리 알려진 인터페이스는 부라이에스가 산의 협정 후손들의 섞인 유전자 위에 만든 것으로, 고대 종족인 푸라이에스, 부라이에스, 리시에스의 유전자와 그들 자신의 인터페이스가 합쳐진 것이다. 그렇다면 부라이에스 인터페이스만큼, 아니 그 이상으로 강력하고 다재다능한 인터페이스가 됐을 거라고 생각하겠지. 어떤 면에서는 그렇다. 시질 링이나 표어 문자를 그려 넣는 것과 엄청나게 잘 맞아서, 손의 협응만 제대로 익히면 생각조차 할 필요가 없다. 하지만 그 대가로, 표어 문자를 그리지 않으면 제어하는 게 거의 불가능하다."
+ },
+ "93c8517b73a4": {
+  "en": "<strong>Create:</strong> originally, it tried to recreate the target's body, born where the spell was started. It must be fed Black Honey to grow the clone, and it stays lifeless unless the original is killed, since only one being can connect to a soul. Cloning yourself shortens your lifespan and raises your cancer risk, because the soul's link is forced to thin out, so it's heavily discouraged.",
+  "t": "<strong>생성:</strong> 원래는 주문을 시작한 곳에서 대상의 몸을 다시 만들어 내려 했다. 복제체를 키우려면 검은 꿀을 먹여야 하고, 하나의 영혼에는 하나의 존재만 연결될 수 있으므로 원본이 죽지 않는 한 생명 없이 남는다. 자기 자신을 복제하면 영혼의 연결이 억지로 가늘어져서 수명이 줄고 암 위험이 높아지므로, 강하게 말린다."
  },
  "95ca95757aa4": {
   "en": "Cat. Soul",
@@ -607,6 +631,10 @@
   "en": "Cobalt → Nickel",
   "t": "코발트 → 니켈"
  },
+ "b1e8eea6f392": {
+  "en": "Nari sticks (nari stones chained together) fuel the spell. Each stone in a stick is spent once; a cast can drain part of a stick or several sticks, and whatever stones are left stay usable. They aren't cheap.",
+  "t": "나리 막대(나리석을 이어 붙인 것)가 주문의 연료가 된다. 막대의 돌 하나하나는 한 번씩 쓰인다. 한 번 시전에 막대 일부나 여러 막대가 소모될 수 있고, 남은 돌은 계속 쓸 수 있다. 싸지 않다."
+ },
  "b325204b56ca": {
   "en": "The best-known spells (healing, reviving, elemental and more) can be bought at any Soul Energy shop.",
   "t": "가장 잘 알려진 주문(치유, 부활, 원소 등)은 어느 영혼 에너지 상점에서나 살 수 있다."
@@ -634,6 +662,10 @@
  "bc6f4bc6da01": {
   "en": "Heals",
   "t": "치유"
+ },
+ "bd854cbd995b": {
+  "en": "Most humans living in the new millennium of 1000 A.G. can be considered a new subspecies of intermixing Darfaries and Wozefaries with Naked Bruntos—a.k.a humans according to Darfaries. Interbreed humans can use this interface despite all lacking the same protruding nerves: they have the nerves inside, but no visible veins. Some show characteristics of the distinct Darfaries’ floppy ears and more prominent tusks, but only in sporadic cases. This has created friction in the past and still does to this day as Darfaries, especially ones living in Gandew, refuse to interbreed with humans to avoid losing the traits that are so part of their racial identity.",
+  "t": "1000 A.G.라는 새 천년에 사는 인간 대부분은 다르파리에스와 워제파리에스가 털 없는 브룬토스—다르파리에스의 말로는 인간—와 섞여 생긴 새로운 아종으로 볼 수 있다. 혼혈 인간들은 모두 그 튀어나온 신경이 없는데도 이 인터페이스를 쓸 수 있다. 신경은 안에 있지만, 겉으로 보이는 핏줄은 없다. 다르파리에스 특유의 축 늘어진 귀와 더 두드러진 엄니 같은 특징을 보이는 사람도 있지만, 아주 드문 경우뿐이다. 이 때문에 과거에 마찰이 있었고 지금도 그렇다. 다르파리에스, 특히 간듀에 사는 이들은 자기 종족 정체성의 큰 부분인 특징을 잃지 않으려고 인간과의 혼혈을 거부하니까."
  },
  "bdc1fd5d3c0f": {
   "en": "Shell",
@@ -663,6 +695,10 @@
   "en": "<strong>Repel/Attract:</strong> the target repels or attracts the element. With no target, the soul flame simply evaporates.",
   "t": "<strong>밀어냄/끌어당김:</strong> 대상이 그 원소를 밀어내거나 끌어당긴다. 대상이 없으면 영혼의 불꽃은 그냥 증발한다."
  },
+ "c7c2fe167406": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species…",
+  "t": "이 널리 알려진 인터페이스는 부라이에스가 산의 협정 후손들의 섞인 유전자 위에 만든 것으로, 고대 종족…"
+ },
  "c7e54ecd4ad8": {
   "en": "The ball's size follows the General Power Effects: 0.1 cm at Tier I, doubling with every tier (51.2 cm at Tier X).",
   "t": "공의 크기는 일반 위력 효과를 따른다: I등급에 0.1cm, 등급마다 두 배(X등급에 51.2cm)."
@@ -682,6 +718,10 @@
  "caca7f199089": {
   "en": "The elemental verbs, with frozen earth.",
   "t": "원소 동사, 언 흙 버전."
+ },
+ "cb5de37d9f4f": {
+  "en": "<strong>Someone's soul energy:</strong> when the person touches their middle and ring fingers, the Darfaries veins in their hand light up with soul flame (every race that came after the ancient species has them: Darfaries, Wozefaries, Sorefaries and humans; in humans the nerves are inside, enough to cast, but don't show as veins unless an Arm Light gel brings them out), and the caster's other hand \"eats\" the flames.",
+  "t": "<strong>누군가의 영혼 에너지:</strong> 그 사람이 가운뎃손가락과 약손가락을 맞대면 손의 다르파리에스 혈관이 영혼의 불꽃으로 빛나고(고대 종 이후에 나온 모든 종족에게 있다: 다르파리에스, 워제파리에스, 소레파리에스, 인간. 인간의 신경은 안쪽에 있어 시전에는 충분하지만, 암 라이트 젤로 떠올리지 않는 한 핏줄처럼 보이지는 않는다), 시전자의 다른 손이 그 불꽃을 ‘먹는다’."
  },
  "cb864e0c3c67": {
   "en": "Keeping your fingers clenched on the hand you used the logograms on, you must now trap the fingers, or nari stone stick, then reverse the motion while keeping the fingers clenched. This sort of “eating“ motion will suck the power and create a ball into one of the rings that will temporarily hold power. Do not worry about how fast it zips around. The rings will keep it in check until you release the spell in the final step.",
@@ -738,6 +778,10 @@
  "dcc44733ccdb": {
   "en": "Minor broken bones and medium blood loss",
   "t": "가벼운 골절과 중간 정도의 출혈"
+ },
+ "dd9d94018605": {
+  "en": "<strong>Tiers:</strong> the more soul energy (and flesh) put in, the higher the chance of getting a soul to your specifications. The more things you seek in a soul, the more its power is diluted across those skills: ask for someone good at singing, baking and herding, and the energy poured in will most likely be spread evenly among the three. At times the distribution comes out erratic, because the spell \"captures\" and summons a soul in decay that happens to match the summoner's requirements. It also de-ages the target soul: the Black Sapphires' costly lead toward longer life.",
+  "t": "<strong>등급:</strong> 영혼 에너지(와 살)를 많이 넣을수록 원하는 사양의 영혼을 얻을 확률이 높아진다. 영혼에 바라는 게 많을수록 그 힘이 그 능력들에 나뉘어 묽어진다: 노래, 빵 굽기, 가축 몰기를 잘하는 사람을 바라면, 부은 에너지는 십중팔구 셋에 골고루 나뉜다. 가끔 분배가 들쭉날쭉하게 나오는데, 주문이 소환자의 요구에 마침 들어맞는 썩어 가는 영혼을 ‘붙잡아’ 소환하기 때문이다. 대상 영혼의 나이를 되돌리기도 한다. 더 긴 삶을 향한 블랙 사파이어스의 값비싼 길이다."
  },
  "ddf5082031ec": {
   "en": "Each ring has one spell carved into it, such as Body Restore or Shock Create.",
@@ -802,6 +846,10 @@
  "f7e4312c3e9b": {
   "en": "Body parts for later use are kept in jars of a viscous red jelly: finely ground nari stone mixed with blood.",
   "t": "나중에 쓸 신체 부위는 끈적한 빨간 젤리 병에 보관한다: 곱게 간 나리석을 피와 섞은 것이다."
+ },
+ "f81197a11fe5": {
+  "en": "<strong>What happened in Vol 1, Chapter 1:</strong> Gabiro was trying to bind a specific soul. A lack of proper concentration and not enough nari power made all the soul and body genetic information suddenly meld, triggering a White Hole event, and the soul energy of everyone involved fused into a single being. In that event, a nearly decayed soul (Harry's) was bound by pure chance. What was left of the soul tied to the bagarisa corpse used in the \"summoning ritual\" was wildly different from Harry's. When the explosion happened, Gabiro's own soul was fused into the mix too, and Harry's soul absorbed the capacity of all three. That's how Harry woke up able to speak Vraki, the common language, and why he later develops a custom interface (Vol 4). Gabiro's soul was split: part went into Harry (his language and capacity), and the rest into the fanchaki Fanbiro, which is why Fanbiro is only bird-like. The soul explosion at the Magina farm (Arc 2) later separated Harry's part from him.",
+  "t": "<strong>1권 1장에서 일어난 일:</strong> 가비로는 특정한 영혼을 묶으려 하고 있었다. 제대로 집중하지 못한 데다 나리의 힘도 모자라서, 모든 영혼과 몸의 유전 정보가 갑자기 녹아 합쳐지며 화이트홀 사건을 일으켰고, 관련된 모두의 영혼 에너지가 하나의 존재로 융합됐다. 그 사건에서 거의 썩어 버린 영혼(해리의 영혼)이 순전히 우연으로 묶였다. ‘소환 의식’에 쓰인 바가리사 시체에 묶여 있던 영혼의 남은 부분은 해리의 영혼과 전혀 달랐다. 폭발이 일어났을 때 가비로 자신의 영혼도 함께 융합됐고, 해리의 영혼은 셋 모두의 역량을 흡수했다. 그래서 해리는 깨어났을 때 공용어인 브라키어를 할 수 있었고, 나중에 맞춤 인터페이스를 만들게 된다(4권). 가비로의 영혼은 갈라져, 일부는 해리에게(그의 언어와 역량), 나머지는 판차키 판비로에게 들어갔다. 판비로가 새를 닮기만 한 것도 그래서다. 이후 마지나 농장의 영혼 폭발(아크 2)이 해리의 몫을 그에게서 떼어 냈다."
  },
  "ff5ced0ff9c1": {
   "en": "Wind VERB",
