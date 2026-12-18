@@ -163,6 +163,14 @@
   "en": "<strong>Threats:</strong> the desert, and Forway deciding to take over completely.",
   "t": "<strong>威胁：</strong>沙漠，以及福威决定完全接管。"
  },
+ "1de43b469cec": {
+  "en": "Mostly humans, some Wozefaries and a few other species, with a significant number of richer, older humans. Like Freeish, no overarching customs, just random superstitions and traditions from all the people. A melting pot like Forway City, but not as cold, since fewer people live there.",
+  "t": "主要是人类，有一些沃泽法里斯和少数其他物种，还有相当多较富裕的年长人类。和弗里伊什一样，没有统一的习俗，只有来自各色人等的随意的迷信和传统。像福威城一样是个大熔炉，但没那么冷漠，因为住在那里的人少一些。"
+ },
+ "1ecf05f16f67": {
+  "en": "<strong>Crime and law:</strong> follows Forway Law. Its embassy is the same as those built everywhere, made for a city expected to grow a lot, but it's very short-staffed: with the dangers and how far it is from everything, it's still not really occupied, so people sort things out among themselves, since guards rarely come by. Maybe one day it will grow.",
+  "t": "<strong>犯罪与法律：</strong>遵循福威法律。它的大使馆和到处建的那些一样，是为预计会大规模发展的城市修建的，但人手严重不足：由于危险重重、离哪里都远，它至今还没有真正有人驻守，所以人们自己解决问题，因为卫兵很少来。也许有一天它会发展起来。"
+ },
  "1f2ead0d49db": {
   "en": "City (World Lore illustration)",
   "t": "城市（世界观插图）"
@@ -194,6 +202,14 @@
  "248b50d50631": {
   "en": "<strong>Local embassy quests:</strong> exploring the west and the desert.",
   "t": "<strong>当地大使馆任务：</strong>探索西部和沙漠。"
+ },
+ "263cffa0631f": {
+  "en": "The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands. The town is split between the island in the center of the lake and the shore by the road, with lots of boats going back and forth; there are no bridges, because of how big the lake is.",
+  "t": "各王国在西部的主要城市，是探索西边村庄和未知土地的前线。城镇被分成湖中央的岛和路边的湖岸两部分，船只来来往往；因为湖太大，所以没有桥。"
+ },
+ "269879a1aaac": {
+  "en": "Only humans may live in the city; any other species must wear a triangle amulet for the length of their stay. The triangle gave them new life, protecting them from the elements; it started with people, and has become something above and beyond people: a thing, a concept. Similar to Sanbi, but not as warm and friendly if you don't believe in the power of the triangle, and not exactly friendly to other species either; pets are frowned upon. They hold triangles in superstitious reverence, especially the original triangle, kept in the Triangle Hall. People come to touch it for good luck and health, and some come from elsewhere hoping it will fix problems caused by their DNA, since Soul Energy can't seem to.",
+  "t": "只有人类可以住在这座城市里；任何其他物种在逗留期间都必须戴上三角形护身符。三角形给了他们新生，保护他们免受自然之力的侵袭；它始于人，如今已经变成了某种超越人的东西：一个物件，一个概念。和桑比类似，但如果你不相信三角形的力量，他们就没那么热情友好了，对其他物种也不怎么友好；养宠物是被人看不起的。他们对三角形怀有迷信般的敬畏，尤其是保存在三角堂里的那个最初的三角形。人们来摸它，祈求好运和健康，有些人从别的地方赶来，希望它能治好由他们的 DNA 引起的问题，因为灵魂能量似乎治不了。"
  },
  "26e56d809f79": {
   "en": "<strong>Visual references:</strong> like the Sanbi Kingdom, but smaller.",
@@ -238,6 +254,10 @@
  "2c1a5e6de77d": {
   "en": "<strong>Same Hour Inn:</strong> a place to sleep at amethyst level (average lodging). Everything is synced for guests. It's a tradition of sorts: you don't have to follow it, but some go out of their way to visit because of the novelty.",
   "t": "<strong>同一时辰旅馆：</strong>阿米西斯特级的住处（中等住宿）。一切都为客人对齐到同一时刻。这算是一种传统：你不必遵守，但有人专门为了这份新奇来住。"
+ },
+ "2c95436da868": {
+  "en": "<strong>Triangle Fest:</strong> every Moacir, a crowd plays the triangle to the same rhythm around the Triangle Hall, hoping to boost the triangle's power to keep enemies at bay.",
+  "t": "<strong>特赖安格尔节：</strong>每年莫阿西尔月，一大群人围着三角堂以同样的节奏敲三角铁，希望增强三角形的力量，把敌人挡在外面。"
  },
  "2ca032c0016d": {
   "en": "<strong>Marriage:</strong> made official by the village leader. Then the couple (who must buy or build a house first) goes to the House of Bruntos to bond with one and bring it home.",
@@ -703,6 +723,10 @@
   "en": "<strong>Clothing:</strong> like the Sanbi Kingdom, but with triangle cuts in their shirts, and everything else revolving around the triangle craziness.",
   "t": "<strong>服装：</strong>和桑比王国一样，但衬衫上有三角形的剪裁，其他一切也都围绕着三角形的疯狂转。"
  },
+ "74f784197fd6": {
+  "en": "It began as a war measure: a Sanbi King built the city on the Waterfall, then a small village, to flood Tolerideme's farmland (see <a href=\"/lore/history/\">World Timeline</a>). Over time, smart people saw the potential of using the waterfall to grind grain, and the city flourished. With the Prosperity Treaty, it became the center for producing fish meal (from Sanbi's dried fish) and flour (from Tolerideme's Domar wheat), and for tourists who come to see its beauty.",
+  "t": "它起初是一项战争手段：一位桑比国王在当时还是小村庄的沃特福尔建城，为的是淹没托勒里德梅的农田（见<a href=\"/lore/history/\">世界年表</a>）。随着时间推移，聪明人看到了利用瀑布磨谷的潜力，于是这座城市繁荣起来。有了繁荣条约，它成了生产鱼粉（用桑比的鱼干）和面粉（用托勒里德梅的多马尔小麦）的中心，也成了来观赏它美景的游客的中心。"
+ },
  "75e9b2db66d6": {
   "en": "<strong>Threats:</strong> the dumb ones, or their pets, attack passersby once in a while, and if the population grows too large, adventurers could invade to thin it out. Some Sanbi citizens still hold a grudge against the Cruros for taking away the easy job of collecting pearls.",
   "t": "<strong>威胁：</strong>笨的克鲁罗或它们的宠物偶尔会袭击路人，如果数量增长得太多，冒险者可能会入侵来削减数量。一些桑比市民至今仍对克鲁罗抢走了采珍珠这份轻松活儿怀恨在心。"
@@ -995,6 +1019,10 @@
   "en": "All kinds of people and beliefs, including some shady characters. The past is the past, and nobody talks about it: you deal with your own shit. Badges are rarely used, since they mean showing your true self, and contracts are mostly made outside the normal contract system, so you have to enforce them yourself if needed.",
   "t": "各种各样的人和信仰，包括一些可疑人物。过去的就过去了，没人谈论它：你自己的烂事自己处理。身份牌很少用，因为那意味着暴露真实的自己，合同大多是在正常的合同体系之外订立的，所以必要时你得自己去执行。"
  },
+ "a187a9af7d2e": {
+  "en": "<strong>Marriage:</strong> in the Triangle Hall, with both people's guilds present.",
+  "t": "<strong>婚姻：</strong>在三角堂举行，双方的公会都要在场。"
+ },
  "a31c9c6ed462": {
   "en": "<strong>Economy:</strong> Black Honey, mead, and being the western front for exploration.",
   "t": "<strong>经济：</strong>黑蜜、蜂蜜酒，以及作为探索的西部前线。"
@@ -1211,6 +1239,10 @@
   "en": "Over time, smart people saw the potential of using the waterfall to grind grain, and the city flourished. With the Prosperity Treaty, it became the center for producing fish meal (from Sanbi's dried fish) and flour (from Tolerideme's Domar wheat), and for tourists who come to see its beauty.",
   "t": "随着时间推移，聪明人看到了利用瀑布磨谷的潜力，于是这座城市繁荣起来。有了繁荣条约，它成了生产鱼粉（用桑比的鱼干）和面粉（用托勒里德梅的多马尔小麦）的中心，也成了来观赏它美景的游客的中心。"
  },
+ "cc9c28f910f5": {
+  "en": "Mostly humans, plus a significant number of Wozefaries, from back when they were slaves. People revere the tree, out of superstition, for its natural protection against the beasts. Similar to Sanbi, but warier of strangers; they constantly argue over the tree's grounds, but will act if anyone dares to harm it.",
+  "t": "主要是人类，还有相当多的沃泽法里斯，那是他们还是奴隶的时候留下来的。人们出于迷信敬重这棵树，因为它能天然地抵御魔兽。和桑比类似，但对陌生人更警惕；他们为了树的地盘吵个不停，但谁敢伤害它，他们就会采取行动。"
+ },
  "cd31a7679f24": {
   "en": "<strong>#3, #4, #5 and #6:</strong> the oldest, in a constant power struggle.",
   "t": "<strong>#3、#4、#5 和 #6：</strong>最古老的部落，一直在争夺权力。"
@@ -1234,6 +1266,10 @@
  "d196cab74753": {
   "en": "<strong>Clothing:</strong> like Tolerideme.",
   "t": "<strong>服装：</strong>和托勒里德梅一样。"
+ },
+ "d19b9b76a1a5": {
+  "en": "<strong>Education:</strong> based on Forway, but with an emphasis on Triangle teachings, to pull people into the tradition from early on.",
+  "t": "<strong>教育：</strong>以福威为基础，但强调三角教义，好从小把人拉进这个传统。"
  },
  "d1c3420915fb": {
   "en": "\"Those who control the water mills control the city.\" They're kind of lazy about the controlling part, though, and unwilling to deal with anything that doesn't affect them directly, so Forway City usually has to bring in someone to run the embassy, which also runs the city. Some citizens still treat Sanbi citizens better than Tolerideme's, since Toleridemians are seen as lazy for relying on Soul Energy for everything. Part of it is that Tolerideme is always fair on pay and straight in negotiation, which leaves the more Sanbian, flexible Waterfall in a tough spot.",
@@ -1282,6 +1318,10 @@
  "d9d40930fd92": {
   "en": "The village elders keep things afloat, since Forway doesn't seem to care much. <strong>Threats:</strong> not really, apart from the Wood People.",
   "t": "村里的长老们维持着运转，因为福威似乎不怎么在乎。<strong>威胁：</strong>没什么，除了伍德皮普尔。"
+ },
+ "da9698aa7041": {
+  "en": "Mostly humans, with a decent number of fat people, since Tolerideme is nearby and fresh-baked bread is cheap. Darfaries are around too, also slightly overweight; not many Wozefaries or Sorefaries, because of the colder climate. Beliefs mix respect for the Sea with reverence for the \"Three Smart Ladies\". They keep to themselves but aren't unwelcoming to strangers, except Tolerideme citizens, who get the \"you wait in line longer\" treatment. They're on the lazy side, with so much job stability; they shit on Tolerideme citizens, but apparently don't see their own laziness.",
+  "t": "主要是人类，有相当多的胖子，因为托勒里德梅就在附近，新鲜出炉的面包很便宜。达尔法里斯也有，同样有点超重；沃泽法里斯和索雷法里斯不多，因为气候比较冷。信仰混合了对大海的尊敬和对“三位聪明女士”的崇敬。他们不爱与人来往，但也不排斥陌生人，除了托勒里德梅的市民，他们会受到“你多排会儿队”的待遇。他们偏懒，因为工作太稳定了；他们瞧不起托勒里德梅的市民，却显然看不到自己的懒惰。"
  },
  "dbb968710c5d": {
   "en": "<strong>Economy:</strong> revolves around the Tastyleaf tree in the fall, when the major shipments come and go. The rest of the year it trades with the Cruros and serves as a town for the adventurers working the area.",

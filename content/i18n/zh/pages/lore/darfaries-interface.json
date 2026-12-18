@@ -235,6 +235,10 @@
   "en": "<strong>Increase/Decrease:</strong> behaves like Create/Destroy.",
   "t": "<strong>增大/缩小：</strong>和创造/毁灭的效果一样。"
  },
+ "47e4c6272f1b": {
+  "en": "This is where some progress has been made in extending the interface. In casual speech people say a spell either way round (\"CREATE FIRE\" for FIRE CREATE, Vol 3), but the logogram is always OBJECT VERB, and nobody has managed to change that structure, but people have packed more information into the object while keeping the casting consistent. Forway hasn't approved a new compound object for sigil rings in a while: there's a single requirement, but it's incredibly tough to meet. Random passersby are asked to use the experimental sigil ring, and if any of them miscasts, the compound object isn't approved.",
+  "t": "这就是在扩展界面方面取得了一些进展的地方。日常说话时，人们两种顺序都说（第 3 卷里把 FIRE CREATE 说成“CREATE FIRE”），但语标文字总是“对象 动词”，没人能改变这一点，但人们已经在保持施法稳定的同时，往对象里塞进了更多信息。福威已经有一段时间没批准过新的印戒复合对象了：要求只有一个，却极难满足。随机找来的路人会被要求使用实验性的印戒，只要其中任何一个人施法失误，这个复合对象就不会获批。"
+ },
  "47fb12785962": {
   "en": "A missing head",
   "t": "失去头"
@@ -343,6 +347,10 @@
   "en": "The Buhraies either were more efficient with this interface or used something else that gave them a leg up. Forway made the Transmute symbol official purely to help research.",
   "t": "布莱斯要么在使用这种界面时更有效率，要么用了别的东西让他们占了上风。福威把嬗变符号正式化，纯粹是为了帮助研究。"
  },
+ "625922f19758": {
+  "en": "The ball on the soul ring is only a visual counter. What a Create spell makes follows the General Power Effects, as kg of element ×1000: about 100 kg at Tier I, 200 kg at Tier II, doubling with every tier (51,200 kg at Tier X).",
+  "t": "灵魂戒指上的球只是一个直观的计数器。克里埃特咒语造出的东西遵循一般力量效果，以元素公斤数 ×1000 计：I 级约 100 公斤，II 级 200 公斤，每升一级翻一倍（X 级 51,200 公斤）。"
+ },
  "6462a34fdd62": {
   "en": "Put lost limbs close to the body, so regrowing them doesn't take as much energy. Severe damage makes the body use a lot of energy to heal.",
   "t": "把断掉的肢体放在身体附近，这样再生时不会消耗那么多能量。严重的损伤会让身体消耗大量能量来愈合。"
@@ -402,6 +410,10 @@
  "6fadfb89a110": {
   "en": "<strong>Verb:</strong> the change being applied. With no verb, the soul energy falls back on the caster's own idea of what it should do.",
   "t": "<strong>动词：</strong>施加的变化。没有动词时，灵魂能量会退回到施法者自己对它该做什么的想象上。"
+ },
+ "702f9cc86590": {
+  "en": "A piece of someone's flesh can be grown with Body Restore to see their real body (to identify a disguised intruder, for example): Restore on existing flesh keeps other interfaces' changes, but flesh regrown from a scrap is built from the soul's genes, so it shows the real body.",
+  "t": "用博迪里斯托尔可以把某人的一块肉养大，看到他的真实身体（比如用来识别伪装的入侵者）：对现有血肉施放里斯托尔会保留其他界面造成的改变，但从碎块重新长出的血肉是按灵魂的基因构建的，所以显示的是真实的身体。"
  },
  "703d02d20cde": {
   "en": "In short: choose the spell, put energy into it, and release it. A spell has two parts:",
@@ -475,6 +487,10 @@
   "en": "Ring #2: 8",
   "t": "第 2 环：8"
  },
+ "7f4115970b77": {
+  "en": "<strong>What each tier can heal</strong> (a rough guide for healing the whole body: a single localized injury can take less, as when Eiri set Kibe's broken neck at Tier III in Vol 1):",
+  "t": "<strong>每个等级能治好什么</strong>（治疗全身的大致参考：单处局部伤可能要求更低，比如第 1 卷里艾莉用 III 级接好了基贝断掉的脖子）："
+ },
  "804cb96bfdea": {
   "en": "To release the spell, unclench the fingers. To add motion to the spell, cock your arm, then throw it towards the target to transfer the inertia into the spell.",
   "t": "要释放法术，松开手指即可。要给法术加上运动，就把手臂向后拉，然后朝目标一甩，把惯性传给法术。"
@@ -530,6 +546,14 @@
  "930585f35c72": {
   "en": "<strong>Choose the spell</strong> (see Language › Darfaries Interface Language). Either put on a sigil ring:",
   "t": "<strong>选择咒语</strong>（见语言 › 达尔法里斯界面语言）。要么戴上一枚印戒："
+ },
+ "933a2dd12966": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species Fuhraies’s, Buhraies’s, and Lishies’s genetics and their own interfaces. One would assume that would lead to one of the most potent, versatile interfaces that would be as, if not more, powerful than Buhraies interface. In some ways, it is as it gels incredibly well with sigil rings or drawing logograms on it, as you don’t even have to think about it once you get the hand coordination just right. However, this came at the expense that if you do not draw a logogram, it is nearly impossible to control it.",
+  "t": "这种广为人知的界面，是布莱斯在山之盟约后代混杂的基因之上建立的，融合了古老种族弗莱斯、布莱斯和利希斯的基因与他们自己的界面。人们会以为，这将造就一种最强大、最多用途的界面，和布莱斯界面一样强大，甚至更强。在某些方面确实如此，因为它与印戒或在上面画语标文字配合得非常好，一旦手部协调做对了，你甚至都不用去想。然而，代价是如果你不画语标文字，就几乎不可能控制它。"
+ },
+ "93c8517b73a4": {
+  "en": "<strong>Create:</strong> originally, it tried to recreate the target's body, born where the spell was started. It must be fed Black Honey to grow the clone, and it stays lifeless unless the original is killed, since only one being can connect to a soul. Cloning yourself shortens your lifespan and raises your cancer risk, because the soul's link is forced to thin out, so it's heavily discouraged.",
+  "t": "<strong>创造：</strong>原本是试图在咒语启动的地方重新创造出目标的身体。必须喂它黑蜜来让克隆体长大，而且除非原体被杀，否则它始终没有生命，因为只有一个生命体能连接一个灵魂。克隆自己会缩短寿命、增加患癌风险，因为灵魂的连接被迫变得稀薄，所以强烈不建议这么做。"
  },
  "95ca95757aa4": {
   "en": "Cat. Soul",
@@ -607,6 +631,10 @@
   "en": "Cobalt → Nickel",
   "t": "钴 → 镍"
  },
+ "b1e8eea6f392": {
+  "en": "Nari sticks (nari stones chained together) fuel the spell. Each stone in a stick is spent once; a cast can drain part of a stick or several sticks, and whatever stones are left stay usable. They aren't cheap.",
+  "t": "纳里棒（串在一起的纳里石）为咒语提供能量。棒上的每块石头只能用一次；一次施法可以耗掉一根棒的一部分或好几根棒，剩下的石头还能用。它们可不便宜。"
+ },
  "b325204b56ca": {
   "en": "The best-known spells (healing, reviving, elemental and more) can be bought at any Soul Energy shop.",
   "t": "最有名的咒语（治疗、复活、元素等等）在任何灵魂能量商店都能买到。"
@@ -634,6 +662,10 @@
  "bc6f4bc6da01": {
   "en": "Heals",
   "t": "治疗"
+ },
+ "bd854cbd995b": {
+  "en": "Most humans living in the new millennium of 1000 A.G. can be considered a new subspecies of intermixing Darfaries and Wozefaries with Naked Bruntos—a.k.a humans according to Darfaries. Interbreed humans can use this interface despite all lacking the same protruding nerves: they have the nerves inside, but no visible veins. Some show characteristics of the distinct Darfaries’ floppy ears and more prominent tusks, but only in sporadic cases. This has created friction in the past and still does to this day as Darfaries, especially ones living in Gandew, refuse to interbreed with humans to avoid losing the traits that are so part of their racial identity.",
+  "t": "生活在 1000 A.G. 新千年的大多数人类，都可以被视为达尔法里斯和沃泽法里斯与裸布伦托斯——按达尔法里斯的说法也就是人类——混血产生的一个新亚种。混血人类都没有那种凸起的神经，但仍然可以使用这种界面：他们的神经在体内，只是看不到血管。有些人显示出达尔法里斯那独特的软耳朵和更突出的獠牙等特征，但只是零星的情况。这在过去造成过摩擦，至今仍然如此，因为达尔法里斯——尤其是住在甘杜的——拒绝与人类通婚，以免失去那些作为他们种族身份重要组成部分的特征。"
  },
  "bdc1fd5d3c0f": {
   "en": "Shell",
@@ -663,6 +695,10 @@
   "en": "<strong>Repel/Attract:</strong> the target repels or attracts the element. With no target, the soul flame simply evaporates.",
   "t": "<strong>排斥/吸引：</strong>目标排斥或吸引这种元素。没有目标时，灵魂之火就会直接蒸发。"
  },
+ "c7c2fe167406": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species…",
+  "t": "这种广为人知的界面，是布莱斯在山之盟约后代混杂的基因之上建立的，融合了古老种族……"
+ },
  "c7e54ecd4ad8": {
   "en": "The ball's size follows the General Power Effects: 0.1 cm at Tier I, doubling with every tier (51.2 cm at Tier X).",
   "t": "球的大小遵循一般威力效果：I 级 0.1 厘米，每升一级翻一倍（X 级 51.2 厘米）。"
@@ -682,6 +718,10 @@
  "caca7f199089": {
   "en": "The elemental verbs, with frozen earth.",
   "t": "元素动词，用于冻土。"
+ },
+ "cb5de37d9f4f": {
+  "en": "<strong>Someone's soul energy:</strong> when the person touches their middle and ring fingers, the Darfaries veins in their hand light up with soul flame (every race that came after the ancient species has them: Darfaries, Wozefaries, Sorefaries and humans; in humans the nerves are inside, enough to cast, but don't show as veins unless an Arm Light gel brings them out), and the caster's other hand \"eats\" the flames.",
+  "t": "<strong>某人的灵魂能量：</strong>当这个人触碰中指和无名指时，他手上的达尔法里斯脉络就会亮起灵魂之火（古老物种之后出现的每个种族都有：达尔法里斯、沃泽法里斯、索雷法里斯和人类；人类的神经在体内，足以施法，但不会显现为脉络，除非用阿姆莱特凝胶把它们显出来），施法者的另一只手就会“吃”掉这些火焰。"
  },
  "cb864e0c3c67": {
   "en": "Keeping your fingers clenched on the hand you used the logograms on, you must now trap the fingers, or nari stone stick, then reverse the motion while keeping the fingers clenched. This sort of “eating“ motion will suck the power and create a ball into one of the rings that will temporarily hold power. Do not worry about how fast it zips around. The rings will keep it in check until you release the spell in the final step.",
@@ -738,6 +778,10 @@
  "dcc44733ccdb": {
   "en": "Minor broken bones and medium blood loss",
   "t": "轻微骨折和中度失血"
+ },
+ "dd9d94018605": {
+  "en": "<strong>Tiers:</strong> the more soul energy (and flesh) put in, the higher the chance of getting a soul to your specifications. The more things you seek in a soul, the more its power is diluted across those skills: ask for someone good at singing, baking and herding, and the energy poured in will most likely be spread evenly among the three. At times the distribution comes out erratic, because the spell \"captures\" and summons a soul in decay that happens to match the summoner's requirements. It also de-ages the target soul: the Black Sapphires' costly lead toward longer life.",
+  "t": "<strong>等级：</strong>投入的灵魂能量（和血肉）越多，得到一个符合你规格的灵魂的几率就越高。你在一个灵魂身上追求的东西越多，它的力量就越会被分散到这些技能上：如果你要一个擅长唱歌、烘焙和放牧的人，注入的能量很可能会平均分配到这三项上。有时分配会变得很不稳定，因为咒语“捕获”并召唤了一个恰好符合召唤者要求的正在腐朽的灵魂。它还会让目标灵魂变年轻：这是布莱克萨菲尔斯通往更长寿命的昂贵线索。"
  },
  "ddf5082031ec": {
   "en": "Each ring has one spell carved into it, such as Body Restore or Shock Create.",
@@ -802,6 +846,10 @@
  "f7e4312c3e9b": {
   "en": "Body parts for later use are kept in jars of a viscous red jelly: finely ground nari stone mixed with blood.",
   "t": "留着以后用的身体部位保存在装满粘稠红色果冻的罐子里：磨得很细的纳里石混合血液。"
+ },
+ "f81197a11fe5": {
+  "en": "<strong>What happened in Vol 1, Chapter 1:</strong> Gabiro was trying to bind a specific soul. A lack of proper concentration and not enough nari power made all the soul and body genetic information suddenly meld, triggering a White Hole event, and the soul energy of everyone involved fused into a single being. In that event, a nearly decayed soul (Harry's) was bound by pure chance. What was left of the soul tied to the bagarisa corpse used in the \"summoning ritual\" was wildly different from Harry's. When the explosion happened, Gabiro's own soul was fused into the mix too, and Harry's soul absorbed the capacity of all three. That's how Harry woke up able to speak Vraki, the common language, and why he later develops a custom interface (Vol 4). Gabiro's soul was split: part went into Harry (his language and capacity), and the rest into the fanchaki Fanbiro, which is why Fanbiro is only bird-like. The soul explosion at the Magina farm (Arc 2) later separated Harry's part from him.",
+  "t": "<strong>第 1 卷第一章发生了什么：</strong>加比罗当时试图绑定一个特定的灵魂。由于注意力不够集中，纳里的能量也不足，所有的灵魂和身体遗传信息突然融合在一起，引发了一次白洞事件，所有参与者的灵魂能量融合成了一个生命体。在这次事件中，一个几乎已经腐朽的灵魂（哈利的）纯粹出于偶然被绑定了。“召唤仪式”中使用的巴加里萨尸体所连着的残余灵魂，和哈利的截然不同。爆炸发生时，加比罗自己的灵魂也被融了进去，而哈利的灵魂吸收了这三者的容量。这就是为什么哈利醒来时能说弗拉基语这种通用语言，也是为什么他后来发展出了一个定制的界面（第 4 卷）。加比罗的灵魂被分开了：一部分进了哈利（他的语言和容量），其余的进了凡查基凡比罗，所以凡比罗只是像鸟。后来玛吉纳农场的灵魂爆炸（第 2 弧）又把哈利身上的那部分分离了出去。"
  },
  "ff5ced0ff9c1": {
   "en": "Wind VERB",
