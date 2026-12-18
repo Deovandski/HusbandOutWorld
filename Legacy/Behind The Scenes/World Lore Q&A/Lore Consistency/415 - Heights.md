@@ -1,0 +1,13 @@
+# #415 Heights from the Harry Height Ruler
+
+Asked and answered 2026-12-18, in the chat. Issue: https://github.com/Deovandski/HusbandOutWorld/issues/415
+
+Every character picture carries the Harry Height Ruler (`Illustrations/Harry Height Ruler.png`) at its own zoom. Each picture's scale was worked out from the ruler's level lines (½ knee 25, knee 42, shoulder 141, Harry 178, 2x 356, 3x 534 cm), and each head was read on a 2 cm grid, about ±3 cm. The full readings, with the races, beasts and fauna, are on the issue.
+
+| # | Asked | His answer | Applied |
+|---|---|---|---|
+| 1 | Does Height measure to the top of the head with the hair down, without hats, crests, spikes or buns? | "yes" | Every height below is read that way. |
+| 2 | Sinoi is 151 cm in his stats but ~165 in his picture, and Emelia is 175 cm (#274) but ~160 in hers. Should the stats follow the pictures? | "yes. Pictures of the characters is source of truth." | Sinoi 165 cm, Tarou 228 cm (was 240), Perderhora 150 cm (was 140; drawn hanging upside down, so the roughest reading), Lofingha 197 cm (was 193), Lofinghy 179 cm (was 175). Heights within ~3 cm of their picture are left as they were, since that's within the reading's error. |
+| 3 | Fill the blank heights from the pictures? | "yes." | Akemi 150, Alford 175, Amelia 113, Ariana 124, Biny 180, Clodoveu 207, Coema 168, Dalila 126 (Arc 2) / 139 (Arc 3) / 146 (Arcs 4 and 5), Fernan 181, Francisco 278, Gamal 180, Hanako 139, Honati 156, Huneo 154, Isabel 176, Jimmie 178, Jonem 130, July 163, Kianna 178, Kiko 136, Kozaku 207, Laramy 171, Maicon 157, Marcus 167, Mimi 70, Nailah 171, Naunet 169, Nooru 245, Rimir 183, Satomi 248, Severino 181, Takeo 244, Vitor 106, Wilson 167, Yosuke 143, Zico 127 (all cm). Brandi stays blank: her picture's arrow marks the baby Isabel holds. |
+| 4 | The pictures are named "Binaata Forway Cliff-Jumper" and "Marcos Big-Gyut"; are they Biny and Marcus? | "pull up their pics. I think so" | Yes: Binaata is Biny's full name (his CH10 answer, `content/bts/qa/World Lore/Characters.md`), and the website already maps Marcos to Marcus (`content/site.json`). Their heights go on Biny's and Marcus's entries. |
+| 5 | Emelia is the exception: Vol 3 calls her "tall" (175 cm since #274), but her picture shows ~160. | "Emelia. Create a ticket for me to resize her pic to match the book series." | Her height stays 175 cm; her picture is to be redrawn to match (issue #417). |
