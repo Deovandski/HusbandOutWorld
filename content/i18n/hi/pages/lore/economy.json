@@ -119,6 +119,10 @@
   "en": "Forway, Flatland, Gandew, Sundeath",
   "t": "फ़ॉरवे, फ़्लैटलैंड, गैंड्यू, सनडेथ"
  },
+ "3fe6800aa0e0": {
+  "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
+  "t": "फ़ॉरवे, फ़्लैटलैंड, गैंड्यू, सनडेथ, फ़ुरेयर, ओल्ड फ़ुरेयर"
+ },
  "438a2a268b29": {
   "en": "Tier IV",
   "t": "स्तर IV"
@@ -151,6 +155,10 @@
   "en": "Public text: economy-uoms.md",
   "t": "सार्वजनिक पाठ: economy-uoms.md"
  },
+ "4fe69ac0de54": {
+  "en": "Forway, Tolerideme, Waterfall, Wingarest, Bahyum",
+  "t": "फ़ॉरवे, टॉलरिडीम, वॉटरफ़ॉल, विंगारेस्ट, बाह्युम"
+ },
  "50870d79e6f4": {
   "en": "Tier I",
   "t": "स्तर I"
@@ -175,9 +183,21 @@
   "en": "Master, per hour",
   "t": "उस्ताद, प्रति घंटा"
  },
+ "6100b9b6618a": {
+  "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
+  "t": "<strong>इससे क्या ख़रीदा जा सकता है:</strong> ख़ास बनवाए कवच और हथियार, या आम तौर पर अच्छा साज़ो-सामान; एक जवान पालतू एगुआ; एक बड़ा पालतू बिग विंगा; अच्छी हिफ़ाज़त वाला, पहरे में सफ़र; शानदार होटल; बुनियादी शिक्षा; शानदार कपड़े, आम तौर पर सोने या क़ीमती धातु की बारीकियों के साथ; स्तर V से VIII आत्मा-ऊर्जा। कुछ लोगों के लिए, यह उनकी ज़िंदगी भर की बचत है।"
+ },
  "634a223bb76e": {
   "en": "Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Balls are made throughout the kingdom, and the city or kingdom's embassy oversees their manufacturing.",
   "t": "गेंदें चार राज्यों (टॉलरिडीम, सनबी राज्य, फ़्रीइश राज्य और गैंड्यू राज्य) और उनके आसपास के सभी भागीदार शहरों की आम मुद्रा हैं। समृद्धि संधि ने उन्हें धारा #3 में शुरू किया, क्योंकि संधि के पक्षों के बीच अदला-बदली मना है। गेंदें पूरे राज्य में बनती हैं, और शहर या राज्य का दूतावास उनके निर्माण की निगरानी करता है।"
+ },
+ "643610046e69": {
+  "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
+  "t": "<strong>इससे क्या ख़रीदा जा सकता है:</strong> आम खाना और बीयर; किसी धर्मशाला या सस्ते होटल में एक दिन ठहरना; सस्ते कवच और हथियार; एगुआ के लिए भूसा; वैगन से सफ़र (कम आरामदेह और कम हिफ़ाज़त वाला); बर्तन; पुराने कपड़े (कभी-कभी घिसे-फटे) या बेहद सस्ते कपड़े; कमज़ोर असर-स्तरों पर ज़्यादातर नरी जेल; काग़ज़, स्याही वग़ैरह।"
+ },
+ "64ff9f5e0f0e": {
+  "en": "<strong>Example:</strong> fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis costs more than their meat sells for: at Sanbi's experimental farm, only the newest, larger batch loses money, and the farm as a whole is still slightly in profit.",
+  "t": "<strong>उदाहरण:</strong> फ़ानचाकी के फ़ार्म हर जगह फैले हैं, पर बड़े पैमाने की खेती के लिए फ़्रीइश और ब्लड के पास तुलनात्मक बढ़त है। बड़े फ़ानचाकी पालना उनके मांस की बिक्री से ज़्यादा महँगा पड़ता है: सनबी के प्रयोगात्मक फ़ार्म पर सिर्फ़ सबसे नया, बड़ा झुंड घाटे में है, और फ़ार्म कुल मिलाकर अब भी थोड़े मुनाफ़े में है।"
  },
  "6ab35da38a12": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>",
@@ -271,6 +291,10 @@
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
   "t": "अगर तुम पचास पर्ल जमा कर लो, तो उन्हें एक एमेथिस्ट से बदल सकते हो। कुछ किताबें सिर्फ़ एक एमेथिस्ट की भी हो सकती हैं अगर फ़ॉरवे की खड़खड़ाती छपाई मशीनें ठीक चल रही हों, पर ज़्यादातर लोग अपना एमेथिस्ट फ़ॉस्ट लैंप जैसी घरेलू चीज़ें या पालतू विंगा जैसे ज़िंदा जानवर ख़रीदने, या किराया देने में ख़र्च करेंगे। कुछ कपड़े कुछ एमेथिस्ट में मिल सकते हैं, पर उनसे चूत (या लंड) खिंचे आने की उम्मीद मत करना। तुम चापलूसी छोड़कर कुछ बीयर के बाद सीधे कोठे पर जा सकते हो, इसके बजाय कि ज़्यादा ध्यान न दो कि तुम किसमें घुसा रहे हो या कौन तुममें घुसा रहा है। अगर तुम अपनी गेंदें किसी और चीज़ में लगाना चाहो, तो नरी जेल, नरी पत्थर या बेहतर घर ख़रीदो!"
  },
+ "9d91ace48904": {
+  "en": "<strong>Example:</strong> Tolerideme holds the comparative advantage on beer, but Forway gave Sanbi an exemption to produce its own Sanbi Beer, for its uniqueness: <a href=\"/lore/characters/#gabiro-sanbi-royal\">Gabiro</a> persuaded them (Vol 3).",
+  "t": "<strong>उदाहरण:</strong> बीयर पर टॉलरिडीम के पास तुलनात्मक बढ़त है, पर फ़ॉरवे ने सनबी को उसकी अनोखेपन की वजह से अपनी सनबी बीयर बनाने की छूट दी: <a href=\"/lore/characters/#gabiro-sanbi-royal\">गबीरो</a> ने उन्हें मनाया (खंड 3)।"
+ },
  "9e1b38d9dd9c": {
   "en": "<strong>What it buys:</strong> 1 nari stone; common household items like a table or fost lamps; fancier food and drinks; average armor and weapons; a better travel experience; maps (more complex ones cost an Aquamarine); average lodging, often with breakfast; new cheap clothing, or somewhat more refined clothing; most nari gels at higher effect tiers; Tier IV to VI Soul Energy; sigil rings; a Winga companion.",
   "t": "<strong>इससे क्या ख़रीदा जा सकता है:</strong> 1 नरी पत्थर; आम घरेलू चीज़ें जैसे मेज़ या फ़ॉस्ट लैंप; बढ़िया खाना और पेय; औसत कवच और हथियार; बेहतर सफ़र का अनुभव; नक़्शे (ज़्यादा जटिल वाले एक एक्वामरीन के); औसत ठहरने की जगह, अक्सर नाश्ते के साथ; नए सस्ते कपड़े, या कुछ ज़्यादा सलीक़ेदार कपड़े; ऊँचे असर-स्तरों पर ज़्यादातर नरी जेल; स्तर IV से VI आत्मा-ऊर्जा; मुहर वाली अँगूठियाँ; एक विंगा साथी।"
@@ -303,6 +327,10 @@
   "en": "Sanbi, fish-related products, etc.",
   "t": "सनबी, मछली से जुड़े उत्पाद वग़ैरह"
  },
+ "bbd2bee6b2a9": {
+  "en": "Forway is part of all four regions, and so is any village within a region's shared boundaries. A few cities sit in two (Waterfall, Sundeath and Triangle), and Hifuna belongs to none. Sundeath is a border city: it trades at home price in both the Freeish and the Gandew regions, so the Sayna it exports pays no shipping into either.",
+  "t": "फ़ॉरवे चारों क्षेत्रों का हिस्सा है, और किसी क्षेत्र की साझा सीमाओं के भीतर का हर गाँव भी। कुछ शहर दो में आते हैं (वॉटरफ़ॉल, सनडेथ और ट्राइएंगल), और हिफ़ूना किसी में नहीं आता। सनडेथ एक सरहदी शहर है: वह फ़्रीइश और गैंड्यू दोनों क्षेत्रों में घरेलू दाम पर व्यापार करता है, इसलिए उसकी निर्यात की गई सायना किसी में भी ढुलाई नहीं चुकाती।"
+ },
  "bca7fc3d041e": {
   "en": "Tier III",
   "t": "स्तर III"
@@ -310,6 +338,10 @@
  "c0d962e3dfae": {
   "en": "You somehow got ten Aquamarines? Damm. You could trade that in for shiny Saphire. This is the scale of balls where you can obtain specialized education for you or your children. Depending on their worth, you can have someone bend to your will with life-long contracts in the tens if not hundreds of sapphires. Or you can buy properties and even guilds! The world is yours! But depending on where you go, you will need to hire adventurers to serve you as bodyguards, as some miscreants will love to have a chat with you. Or wear fake skin, and none would be the wiser.",
   "t": "तुमने दस एक्वामरीन जुटा लिए? वाह भई। तुम उन्हें एक चमचमाते सफ़ायर से बदल सकते हो। गेंदों के इसी पैमाने पर तुम अपने या अपने बच्चों के लिए ख़ास शिक्षा पा सकते हो। उनके मूल्य के हिसाब से, तुम दसियों या सैकड़ों सफ़ायर के उम्र भर के अनुबंधों से किसी को अपनी मर्ज़ी के आगे झुका सकते हो। या तुम जायदाद, और गिल्ड भी ख़रीद सकते हो! दुनिया तुम्हारी है! पर तुम कहाँ जाते हो उसके हिसाब से, तुम्हें अंगरक्षकों के तौर पर साहसी रखने होंगे, क्योंकि कुछ बदमाश तुमसे दो बातें करना बहुत पसंद करेंगे। या कोई नक़ली खाल पहन लो, और किसी को भनक भी नहीं लगेगी।"
+ },
+ "c36060c57286": {
+  "en": "Forway, Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri",
+  "t": "फ़ॉरवे, सनबी, वॉटरफ़ॉल, ट्राइएंगल, टेस्टीलीफ़, एंडलेसफ़ॉग, एंडलेसबॉइल, सैंडविच, क्रूरो, अल्डेमेरी"
  },
  "c41e76f92f1b": {
   "en": "And if you somehow saved ten amethysts, then you can trade for a single aquamarine. You fancy! Don’t walk around showing it off, or some miscreant might request a “compulsory loan to keep you alive! You could buy a small egua for that price! Or even a tamed Big Winga! Or you can invest in yourself by enrolling at a local fundamental education school to open the door to new opportunities. If that’s not your thing, then you could do all the things amethysts can, but fancier. Fancier clothing, fancier hoes, and fancier beer too. Some people’s life savings amounts to one or a couple of aquamarines, so",
@@ -331,6 +363,10 @@
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "अर्थव्यवस्था और इकाइयाँ · #HusbandOutWorld"
  },
+ "dab9247c4dac": {
+  "en": "Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Balls are made throughout the kingdom, and the city or kingdom's embassy oversees their manufacturing. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint.",
+  "t": "गेंदें चार राज्यों (टॉलरिडीम, सनबी राज्य, फ़्रीइश राज्य और गैंड्यू राज्य) और उनके आसपास के सभी भागीदार शहरों की आम मुद्रा हैं। समृद्धि संधि ने उन्हें धारा #3 में शुरू किया, क्योंकि संधि के पक्षों के बीच अदला-बदली मना है। गेंदें पूरे राज्य में बनती हैं, और शहर या राज्य का दूतावास उनके निर्माण की निगरानी करता है। हर गेंद फ़ॉरवे ढालता है; गैंड्यू बस फ़ॉरवे की टकसाल के लिए सफ़ायर और एक्वामरीन गेंदें तराशता है।"
+ },
  "db19b0df6fcb": {
   "en": "Forway is part of all four regions, and so is any village within a region's shared boundaries. A few cities sit in two.",
   "t": "फ़ॉरवे चारों क्षेत्रों का हिस्सा है, और किसी क्षेत्र की साझा सीमाओं के भीतर का हर गाँव भी। कुछ शहर दो में आते हैं।"
@@ -342,6 +378,10 @@
  "dedff028b5cd": {
   "en": "<strong>Where it comes from:</strong> fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.",
   "t": "<strong>कहाँ से मिलता है:</strong> शुरू में सनबी के मछुआरे इन्हें इकट्ठा करते थे, पर जब क्रूरो आ गए, तो यह उनका काम बन गया, क्योंकि यह लगभग मुफ़्त की मज़दूरी थी।"
+ },
+ "e025bd537df9": {
+  "en": "Forway, Triangle, Deltacross, Freeish, Blood, Sweetlake, Sundeath, Ganyrami, Cocona Island, Midridge",
+  "t": "फ़ॉरवे, ट्राइएंगल, डेल्टाक्रॉस, फ़्रीइश, ब्लड, स्वीटलेक, सनडेथ, गैनीरामी, कोकोना आइलैंड, मिडरिज"
  },
  "e159c87db02d": {
   "en": "Balls are the standardized currency as determined by the Prosperity Treaty.",
@@ -362,6 +402,10 @@
  "e68b25011dad": {
   "en": "The average weekly pay assumes pay for every work day: 4 a week, with Forrday off. Some professions don't accrue pay on days off.",
   "t": "औसत हफ़्ते की तनख़्वाह हर कामकाजी दिन की तनख़्वाह मानकर है: हफ़्ते में 4, फ़ॉरडे की छुट्टी के साथ। कुछ पेशों में छुट्टी के दिनों की तनख़्वाह नहीं जुड़ती।"
+ },
+ "e6f412d3c8cd": {
+  "en": "<strong>What it buys:</strong> 1 nari stone; common household items like a table or fost lamps; fancier food and drinks; average armor and weapons; a better travel experience; maps (more complex ones cost an Aquamarine); average lodging, often with breakfast; new cheap clothing, or somewhat more refined clothing; most nari gels at higher effect tiers; Tier I to IV Soul Energy; sigil rings; a Winga companion.",
+  "t": "<strong>इससे क्या ख़रीदा जा सकता है:</strong> 1 नरी पत्थर; आम घरेलू चीज़ें जैसे मेज़ या फ़ॉस्ट लैंप; बढ़िया खाना और पेय; औसत कवच और हथियार; बेहतर सफ़र का अनुभव; नक़्शे (ज़्यादा जटिल वाले एक एक्वामरीन के); औसत ठहरने की जगह, अक्सर नाश्ते के साथ; नए सस्ते कपड़े, या कुछ ज़्यादा सलीक़ेदार कपड़े; ऊँचे असर-स्तरों पर ज़्यादातर नरी जेल; स्तर I से IV आत्मा-ऊर्जा; मुहर वाली अँगूठियाँ; एक विंगा साथी।"
  },
  "e752de704b66": {
   "en": "Mainly exports",
