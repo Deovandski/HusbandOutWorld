@@ -235,6 +235,10 @@
   "en": "<strong>Increase/Decrease:</strong> behaves like Create/Destroy.",
   "t": "<strong>เพิ่ม/ลด (Increase/Decrease):</strong> ทำงานเหมือนสร้าง/ทำลาย"
  },
+ "47e4c6272f1b": {
+  "en": "This is where some progress has been made in extending the interface. In casual speech people say a spell either way round (\"CREATE FIRE\" for FIRE CREATE, Vol 3), but the logogram is always OBJECT VERB, and nobody has managed to change that structure, but people have packed more information into the object while keeping the casting consistent. Forway hasn't approved a new compound object for sigil rings in a while: there's a single requirement, but it's incredibly tough to meet. Random passersby are asked to use the experimental sigil ring, and if any of them miscasts, the compound object isn't approved.",
+  "t": "นี่คือจุดที่มีความก้าวหน้าบางอย่างในการขยายอินเทอร์เฟซ ในการพูดทั่วไป ผู้คนพูดคาถาได้ทั้งสองลำดับ (\"CREATE FIRE\" แทน FIRE CREATE ในเล่ม 3) แต่อักษรภาพเป็น OBJECT VERB เสมอ และยังไม่มีใครเปลี่ยนโครงสร้างนั้นได้ แต่ผู้คนอัดข้อมูลเข้าไปในวัตถุได้มากขึ้น ขณะที่การร่ายยังคงสม่ำเสมอ ฟอร์เวย์ไม่ได้อนุมัติวัตถุผสมใหม่สำหรับแหวนตรามาพักใหญ่แล้ว: มีข้อกำหนดเพียงข้อเดียว แต่ทำให้ได้ยากอย่างเหลือเชื่อ คนที่เดินผ่านไปมาแบบสุ่มจะถูกขอให้ใช้แหวนตราทดลอง และถ้ามีใครร่ายพลาด วัตถุผสมนั้นจะไม่ได้รับการอนุมัติ"
+ },
  "47fb12785962": {
   "en": "A missing head",
   "t": "หัวขาด"
@@ -343,6 +347,10 @@
   "en": "The Buhraies either were more efficient with this interface or used something else that gave them a leg up. Forway made the Transmute symbol official purely to help research.",
   "t": "บูไรส์อาจใช้อินเทอร์เฟซนี้ได้มีประสิทธิภาพกว่า หรือใช้อย่างอื่นที่ทำให้ได้เปรียบ ฟอร์เวย์ทำให้สัญลักษณ์ทรานสมิวต์เป็นทางการเพียงเพื่อช่วยการวิจัย"
  },
+ "625922f19758": {
+  "en": "The ball on the soul ring is only a visual counter. What a Create spell makes follows the General Power Effects, as kg of element ×1000: about 100 kg at Tier I, 200 kg at Tier II, doubling with every tier (51,200 kg at Tier X).",
+  "t": "ลูกบอลบนวงแหวนวิญญาณเป็นเพียงตัวนับที่มองเห็นได้ สิ่งที่คาถาครีเอตสร้างขึ้นเป็นไปตามผลพลังทั่วไป เป็นกิโลกรัมของธาตุ ×1000: ราว 100 กก. ที่ระดับ I 200 กก. ที่ระดับ II และเพิ่มเป็นสองเท่าทุกระดับ (51,200 กก. ที่ระดับ X)"
+ },
  "6462a34fdd62": {
   "en": "Put lost limbs close to the body, so regrowing them doesn't take as much energy. Severe damage makes the body use a lot of energy to heal.",
   "t": "วางแขนขาที่ขาดไว้ใกล้ร่างกาย การงอกใหม่จะได้ไม่ใช้พลังมาก ความเสียหายรุนแรงทำให้ร่างกายใช้พลังมากในการรักษา"
@@ -402,6 +410,10 @@
  "6fadfb89a110": {
   "en": "<strong>Verb:</strong> the change being applied. With no verb, the soul energy falls back on the caster's own idea of what it should do.",
   "t": "<strong>กริยา:</strong> การเปลี่ยนแปลงที่ถูกใช้ ถ้าไม่มีกริยา พลังวิญญาณจะหันไปใช้ความคิดของผู้ร่ายเองว่ามันควรทำอะไร"
+ },
+ "702f9cc86590": {
+  "en": "A piece of someone's flesh can be grown with Body Restore to see their real body (to identify a disguised intruder, for example): Restore on existing flesh keeps other interfaces' changes, but flesh regrown from a scrap is built from the soul's genes, so it shows the real body.",
+  "t": "เนื้อชิ้นหนึ่งของใครสักคนสามารถงอกขึ้นใหม่ด้วยบอดีรีสโตร์เพื่อดูร่างจริงของเขาได้ (เช่น เพื่อระบุตัวผู้บุกรุกที่ปลอมตัว): รีสโตร์บนเนื้อที่มีอยู่จะคงการเปลี่ยนแปลงจากอินเทอร์เฟซอื่นไว้ แต่เนื้อที่งอกใหม่จากเศษชิ้นเล็กๆ ถูกสร้างจากยีนของวิญญาณ จึงแสดงร่างจริง"
  },
  "703d02d20cde": {
   "en": "In short: choose the spell, put energy into it, and release it. A spell has two parts:",
@@ -475,6 +487,10 @@
   "en": "Ring #2: 8",
   "t": "วงแหวน #2: 8"
  },
+ "7f4115970b77": {
+  "en": "<strong>What each tier can heal</strong> (a rough guide for healing the whole body: a single localized injury can take less, as when Eiri set Kibe's broken neck at Tier III in Vol 1):",
+  "t": "<strong>สิ่งที่แต่ละระดับรักษาได้</strong> (แนวทางคร่าวๆ สำหรับการรักษาทั้งร่างกาย: การบาดเจ็บเฉพาะจุดเพียงแห่งเดียวอาจใช้น้อยกว่านี้ เช่นตอนที่เอรีต่อคอที่หักของคิเบะที่ระดับ III ในเล่ม 1):"
+ },
  "804cb96bfdea": {
   "en": "To release the spell, unclench the fingers. To add motion to the spell, cock your arm, then throw it towards the target to transfer the inertia into the spell.",
   "t": "เพื่อปล่อยคาถา ให้คลายนิ้วที่กำอยู่ เพื่อเพิ่มการเคลื่อนที่ให้คาถา ให้ง้างแขนแล้วขว้างไปยังเป้าหมายเพื่อถ่ายแรงเฉื่อยเข้าสู่คาถา"
@@ -530,6 +546,14 @@
  "930585f35c72": {
   "en": "<strong>Choose the spell</strong> (see Language › Darfaries Interface Language). Either put on a sigil ring:",
   "t": "<strong>เลือกคาถา</strong> (ดู ภาษา › ภาษาอินเทอร์เฟซดาร์แฟรีส์) จะสวมแหวนตรา:"
+ },
+ "933a2dd12966": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species Fuhraies’s, Buhraies’s, and Lishies’s genetics and their own interfaces. One would assume that would lead to one of the most potent, versatile interfaces that would be as, if not more, powerful than Buhraies interface. In some ways, it is as it gels incredibly well with sigil rings or drawing logograms on it, as you don’t even have to think about it once you get the hand coordination just right. However, this came at the expense that if you do not draw a logogram, it is nearly impossible to control it.",
+  "t": "อินเทอร์เฟซอันเป็นที่รู้จักกว้างขวางนี้ บูไรส์สร้างขึ้นบนพันธุกรรมผสมของลูกหลานแห่งสัญญาภูเขา เป็นการผสานพันธุกรรมของเผ่าพันธุ์โบราณฟูไรส์ บูไรส์ และลิชีส์ เข้ากับอินเทอร์เฟซของพวกเขาเอง ใครๆ ก็คงคิดว่ามันจะกลายเป็นอินเทอร์เฟซที่ทรงพลังและอเนกประสงค์ที่สุดอันหนึ่ง ทรงพลังเท่าหรือมากกว่าอินเทอร์เฟซบูไรส์ ในบางแง่ก็ใช่ เพราะมันเข้ากันได้ดีมากกับแหวนตราหรือการวาดโลโกแกรมลงไป จนคุณไม่ต้องคิดเลยเมื่อประสานมือได้ถูกต้องแล้ว แต่สิ่งนี้แลกมาด้วยการที่ถ้าคุณไม่วาดโลโกแกรม แทบจะควบคุมมันไม่ได้เลย"
+ },
+ "93c8517b73a4": {
+  "en": "<strong>Create:</strong> originally, it tried to recreate the target's body, born where the spell was started. It must be fed Black Honey to grow the clone, and it stays lifeless unless the original is killed, since only one being can connect to a soul. Cloning yourself shortens your lifespan and raises your cancer risk, because the soul's link is forced to thin out, so it's heavily discouraged.",
+  "t": "<strong>สร้าง (Create):</strong> เดิมทีพยายามสร้างร่างของเป้าหมายขึ้นใหม่ ให้เกิดขึ้นตรงที่เริ่มคาถา ต้องป้อนน้ำผึ้งดำเพื่อให้ร่างโคลนเติบโต และมันจะไร้ชีวิตจนกว่าร่างต้นฉบับจะถูกฆ่า เพราะมีเพียงสิ่งมีชีวิตเดียวที่เชื่อมกับวิญญาณได้ การโคลนตัวเองทำให้อายุสั้นลงและเพิ่มความเสี่ยงมะเร็ง เพราะการเชื่อมต่อของวิญญาณถูกบังคับให้บางลง จึงไม่แนะนำอย่างยิ่ง"
  },
  "95ca95757aa4": {
   "en": "Cat. Soul",
@@ -607,6 +631,10 @@
   "en": "Cobalt → Nickel",
   "t": "โคบอลต์ → นิกเกิล"
  },
+ "b1e8eea6f392": {
+  "en": "Nari sticks (nari stones chained together) fuel the spell. Each stone in a stick is spent once; a cast can drain part of a stick or several sticks, and whatever stones are left stay usable. They aren't cheap.",
+  "t": "แท่งนาริ (หินนาริที่ต่อกันเป็นสาย) เป็นเชื้อเพลิงของคาถา หินแต่ละก้อนในแท่งใช้ได้ครั้งเดียว การร่ายหนึ่งครั้งอาจใช้แท่งไปบางส่วนหรือหลายแท่ง และหินที่เหลือยังใช้ได้ต่อ มันไม่ถูกเลย"
+ },
  "b325204b56ca": {
   "en": "The best-known spells (healing, reviving, elemental and more) can be bought at any Soul Energy shop.",
   "t": "คาถาที่รู้จักกันดีที่สุด (รักษา ชุบชีวิต ธาตุ และอื่นๆ) ซื้อได้ที่ร้านพลังวิญญาณทุกร้าน"
@@ -634,6 +662,10 @@
  "bc6f4bc6da01": {
   "en": "Heals",
   "t": "รักษา"
+ },
+ "bd854cbd995b": {
+  "en": "Most humans living in the new millennium of 1000 A.G. can be considered a new subspecies of intermixing Darfaries and Wozefaries with Naked Bruntos—a.k.a humans according to Darfaries. Interbreed humans can use this interface despite all lacking the same protruding nerves: they have the nerves inside, but no visible veins. Some show characteristics of the distinct Darfaries’ floppy ears and more prominent tusks, but only in sporadic cases. This has created friction in the past and still does to this day as Darfaries, especially ones living in Gandew, refuse to interbreed with humans to avoid losing the traits that are so part of their racial identity.",
+  "t": "มนุษย์ส่วนใหญ่ที่อาศัยอยู่ในสหัสวรรษใหม่ 1000 A.G. ถือเป็นชนิดย่อยใหม่ที่เกิดจากการผสมระหว่างดาร์แฟรีส์และโวซแฟรีส์กับเนกเคดบรุนโตส—หรือที่ดาร์แฟรีส์เรียกว่ามนุษย์ มนุษย์ลูกผสมใช้อินเทอร์เฟซนี้ได้ แม้ทุกคนจะไม่มีเส้นประสาทนูนเด่นแบบเดียวกัน: มีเส้นประสาทอยู่ข้างใน แต่ไม่มีเส้นเลือดให้เห็น บางคนมีลักษณะหูตกและงาที่เด่นกว่าแบบดาร์แฟรีส์ แต่เฉพาะในกรณีที่หายาก เรื่องนี้เคยสร้างความขัดแย้งในอดีตและยังคงอยู่จนทุกวันนี้ เพราะดาร์แฟรีส์ โดยเฉพาะที่อาศัยในแกนดิว ปฏิเสธการผสมพันธุ์กับมนุษย์เพื่อไม่ให้สูญเสียลักษณะที่เป็นส่วนหนึ่งของอัตลักษณ์เผ่าพันธุ์"
  },
  "bdc1fd5d3c0f": {
   "en": "Shell",
@@ -663,6 +695,10 @@
   "en": "<strong>Repel/Attract:</strong> the target repels or attracts the element. With no target, the soul flame simply evaporates.",
   "t": "<strong>ผลัก/ดึง (Repel/Attract):</strong> เป้าหมายผลักหรือดึงธาตุนั้น ถ้าไม่มีเป้าหมาย ไฟวิญญาณจะระเหยไปเฉยๆ"
  },
+ "c7c2fe167406": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species…",
+  "t": "อินเทอร์เฟซอันเป็นที่รู้จักกว้างขวางนี้ บูไรส์สร้างขึ้นบนพันธุกรรมผสมของลูกหลานแห่งสัญญาภูเขา เป็นการผสานระหว่างเผ่าพันธุ์โบราณ…"
+ },
  "c7e54ecd4ad8": {
   "en": "The ball's size follows the General Power Effects: 0.1 cm at Tier I, doubling with every tier (51.2 cm at Tier X).",
   "t": "ขนาดของลูกบอลเป็นไปตามผลพลังทั่วไป: 0.1 ซม. ที่ระดับ I และเพิ่มเป็นสองเท่าในทุกระดับ (51.2 ซม. ที่ระดับ X)"
@@ -682,6 +718,10 @@
  "caca7f199089": {
   "en": "The elemental verbs, with frozen earth.",
   "t": "คำกริยาธาตุ กับดินเยือกแข็ง"
+ },
+ "cb5de37d9f4f": {
+  "en": "<strong>Someone's soul energy:</strong> when the person touches their middle and ring fingers, the Darfaries veins in their hand light up with soul flame (every race that came after the ancient species has them: Darfaries, Wozefaries, Sorefaries and humans; in humans the nerves are inside, enough to cast, but don't show as veins unless an Arm Light gel brings them out), and the caster's other hand \"eats\" the flames.",
+  "t": "<strong>พลังวิญญาณของใครสักคน:</strong> เมื่อคนนั้นแตะนิ้วกลางกับนิ้วนาง เส้นเลือดดาร์แฟรีส์ในมือจะเรืองด้วยไฟวิญญาณ (ทุกเผ่าพันธุ์ที่มาหลังสปีชีส์โบราณมีมัน: ดาร์แฟรีส์ โวซแฟรีส์ ซอร์แฟรีส์ และมนุษย์ ในมนุษย์ เส้นประสาทอยู่ข้างใน พอสำหรับการร่าย แต่ไม่ปรากฏเป็นเส้นเลือดให้เห็น เว้นแต่เจลอาร์มไลต์จะทำให้มันปรากฏ) และมืออีกข้างของผู้ร่ายจะ “กิน” เปลวไฟนั้น"
  },
  "cb864e0c3c67": {
   "en": "Keeping your fingers clenched on the hand you used the logograms on, you must now trap the fingers, or nari stone stick, then reverse the motion while keeping the fingers clenched. This sort of “eating“ motion will suck the power and create a ball into one of the rings that will temporarily hold power. Do not worry about how fast it zips around. The rings will keep it in check until you release the spell in the final step.",
@@ -738,6 +778,10 @@
  "dcc44733ccdb": {
   "en": "Minor broken bones and medium blood loss",
   "t": "กระดูกหักเล็กน้อยและเสียเลือดปานกลาง"
+ },
+ "dd9d94018605": {
+  "en": "<strong>Tiers:</strong> the more soul energy (and flesh) put in, the higher the chance of getting a soul to your specifications. The more things you seek in a soul, the more its power is diluted across those skills: ask for someone good at singing, baking and herding, and the energy poured in will most likely be spread evenly among the three. At times the distribution comes out erratic, because the spell \"captures\" and summons a soul in decay that happens to match the summoner's requirements. It also de-ages the target soul: the Black Sapphires' costly lead toward longer life.",
+  "t": "<strong>ระดับ:</strong> ยิ่งใส่พลังวิญญาณ (และเนื้อ) มากเท่าไร ยิ่งมีโอกาสได้วิญญาณตามที่ต้องการมากเท่านั้น ยิ่งต้องการหลายอย่างในวิญญาณ พลังของมันก็ยิ่งเจือจางไปตามทักษะเหล่านั้น: ขอคนที่เก่งร้องเพลง อบขนม และต้อนสัตว์ พลังที่ใส่เข้าไปก็น่าจะถูกแบ่งเท่าๆ กันในสามอย่าง บางครั้งการกระจายก็ออกมาไม่แน่นอน เพราะคาถา “จับ” และอัญเชิญวิญญาณที่กำลังผุพังซึ่งบังเอิญตรงกับข้อกำหนดของผู้อัญเชิญ มันยังทำให้วิญญาณเป้าหมายอายุน้อยลงด้วย นี่คือหนทางราคาแพงของแบล็กแซฟไฟร์สู่ชีวิตที่ยืนยาวขึ้น"
  },
  "ddf5082031ec": {
   "en": "Each ring has one spell carved into it, such as Body Restore or Shock Create.",
@@ -802,6 +846,10 @@
  "f7e4312c3e9b": {
   "en": "Body parts for later use are kept in jars of a viscous red jelly: finely ground nari stone mixed with blood.",
   "t": "ชิ้นส่วนร่างกายที่เก็บไว้ใช้ภายหลังถูกเก็บในโหลเจลลีสีแดงข้นหนืด: หินนาริบดละเอียดผสมเลือด"
+ },
+ "f81197a11fe5": {
+  "en": "<strong>What happened in Vol 1, Chapter 1:</strong> Gabiro was trying to bind a specific soul. A lack of proper concentration and not enough nari power made all the soul and body genetic information suddenly meld, triggering a White Hole event, and the soul energy of everyone involved fused into a single being. In that event, a nearly decayed soul (Harry's) was bound by pure chance. What was left of the soul tied to the bagarisa corpse used in the \"summoning ritual\" was wildly different from Harry's. When the explosion happened, Gabiro's own soul was fused into the mix too, and Harry's soul absorbed the capacity of all three. That's how Harry woke up able to speak Vraki, the common language, and why he later develops a custom interface (Vol 4). Gabiro's soul was split: part went into Harry (his language and capacity), and the rest into the fanchaki Fanbiro, which is why Fanbiro is only bird-like. The soul explosion at the Magina farm (Arc 2) later separated Harry's part from him.",
+  "t": "<strong>สิ่งที่เกิดขึ้นในเล่ม 1 บทที่ 1:</strong> กาบีโรพยายามผูกวิญญาณดวงหนึ่งที่เฉพาะเจาะจง การขาดสมาธิที่เหมาะสมและพลังนาริไม่พอทำให้ข้อมูลพันธุกรรมวิญญาณและร่างกายทั้งหมดหลอมรวมกันกะทันหัน จุดชนวนเหตุการณ์ไวต์โฮล และพลังวิญญาณของทุกคนที่เกี่ยวข้องหลอมรวมเป็นสิ่งมีชีวิตเดียว ในเหตุการณ์นั้น วิญญาณที่เกือบผุพัง (ของแฮร์รี) ถูกผูกไว้โดยบังเอิญล้วนๆ สิ่งที่เหลือของวิญญาณที่ผูกกับซากบาการิซาที่ใช้ใน “พิธีอัญเชิญ” ต่างจากของแฮร์รีอย่างสิ้นเชิง เมื่อเกิดการระเบิด วิญญาณของกาบีโรเองก็ถูกหลอมเข้าไปด้วย และวิญญาณของแฮร์รีก็ดูดซับขีดความสามารถของทั้งสาม นั่นคือเหตุที่แฮร์รีตื่นขึ้นมาพูดวรากี ภาษากลาง ได้ และเหตุที่ต่อมาเขาพัฒนาอินเทอร์เฟซเฉพาะตัว (เล่ม 4) วิญญาณของกาบีโรแตกออก ส่วนหนึ่งเข้าไปในแฮร์รี (ภาษาและขีดความสามารถของเขา) และที่เหลือเข้าไปในฟานชากิ ฟานบีโร ซึ่งเป็นเหตุที่ฟานบีโรแค่คล้ายนก ต่อมาการระเบิดของวิญญาณที่ฟาร์มมาจีนา (ภาค 2) ได้แยกส่วนของแฮร์รีออกจากเขา"
  },
  "ff5ced0ff9c1": {
   "en": "Wind VERB",
