@@ -119,6 +119,10 @@
   "en": "Forway, Flatland, Gandew, Sundeath",
   "t": "فورواي، فلاتلاند، غانديو، صنديث"
  },
+ "3fe6800aa0e0": {
+  "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
+  "t": "فورواي، فلاتلاند، غانديو، صنديث، فورير، أولد فورير"
+ },
  "438a2a268b29": {
   "en": "Tier IV",
   "t": "المستوى IV"
@@ -151,6 +155,10 @@
   "en": "Public text: economy-uoms.md",
   "t": "النص العام: economy-uoms.md"
  },
+ "4fe69ac0de54": {
+  "en": "Forway, Tolerideme, Waterfall, Wingarest, Bahyum",
+  "t": "فورواي، توليريديمي، ووترفول، وينغاريست، باهيوم"
+ },
  "50870d79e6f4": {
   "en": "Tier I",
   "t": "المستوى I"
@@ -175,9 +183,21 @@
   "en": "Master, per hour",
   "t": "المعلّم، في الساعة"
  },
+ "6100b9b6618a": {
+  "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
+  "t": "<strong>ما تشتريه:</strong> دروع وأسلحة مصنوعة حسب الطلب، أو عدة جيدة عمومًا؛ إيغوا مروّضة صغيرة؛ بيغ وينغا مروّضة بالغة؛ سفر محمي جيدًا بحراسة؛ فنادق أفخم؛ التعليم الأساسي؛ ملابس فاخرة، عادةً بتفاصيل من الذهب أو المعادن الثمينة؛ طاقة روح من المستوى V إلى VIII. وهي عند بعض الناس مدخرات حياتهم كلها."
+ },
  "634a223bb76e": {
   "en": "Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Balls are made throughout the kingdom, and the city or kingdom's embassy oversees their manufacturing.",
   "t": "الكرات هي العملة المشتركة للممالك الأربع (توليريديمي ومملكة سانبي ومملكة فريئيش ومملكة غانديو) ولكل المدن المشاركة حولها. قدّمتها معاهدة الرخاء في البند #3، لأن المقايضة محظورة بين أطراف المعاهدة. تُصنع الكرات في أنحاء المملكة، وتشرف سفارة المدينة أو المملكة على تصنيعها."
+ },
+ "643610046e69": {
+  "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
+  "t": "<strong>ما تشتريه:</strong> الطعام والجعة الشائعان؛ إقامة يوم في نُزل أو فندق رخيص؛ دروع وأسلحة بأسعار زهيدة؛ تبن للإيغوا؛ السفر بالعربة (أقل راحة وأقل حماية)؛ الأواني؛ ملابس مستعملة (أحيانًا مع بلى) أو ملابس رخيصة جدًا؛ معظم هلام ناري بمستويات تأثير ضعيفة؛ الورق، والحبر، وغيرها."
+ },
+ "64ff9f5e0f0e": {
+  "en": "<strong>Example:</strong> fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis costs more than their meat sells for: at Sanbi's experimental farm, only the newest, larger batch loses money, and the farm as a whole is still slightly in profit.",
+  "t": "<strong>مثال:</strong> مزارع الفانتشاكي منتشرة في كل مكان، لكن فريئيش وبلاد تملكان الميزة النسبية للتربية على نطاق واسع. تربية فانتشاكي أكبر تكلف أكثر مما يباع به لحمها: في مزرعة سانبي التجريبية، الدفعة الأحدث والأكبر وحدها تخسر، والمزرعة ككل ما زالت تربح قليلًا."
  },
  "6ab35da38a12": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>",
@@ -271,6 +291,10 @@
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
   "t": "إن جمعت خمسين بيرل، يمكنك مقايضتها بأميثيست واحدة. قد يكون ثمن بعض الكتب أميثيست واحدة فقط إن عملت مطابع فورواي المتهالكة جيدًا، لكن معظم الناس يستخدمون الأميثيست لشراء الأدوات المنزلية مثل مصابيح فوست أو الحيوانات الحية مثل وينغا مروّضة، أو لدفع الإيجار. يمكن العثور على بعض الملابس ببضع أميثيست، لكن لا تتوقع أن تجذب لك النساء (أو الرجال). يمكنك أن تتخطى التملق وتذهب مباشرة إلى بيت دعارة بعد بضع كؤوس جعة، دون أن تكترث كثيرًا لما تُدخله أو ما يُدخَل فيك. وإن أردت إنفاق كراتك على شيء آخر، فاشترِ بعض هلام ناري أو أحجار ناري أو مسكنًا أفضل!"
  },
+ "9d91ace48904": {
+  "en": "<strong>Example:</strong> Tolerideme holds the comparative advantage on beer, but Forway gave Sanbi an exemption to produce its own Sanbi Beer, for its uniqueness: <a href=\"/lore/characters/#gabiro-sanbi-royal\">Gabiro</a> persuaded them (Vol 3).",
+  "t": "<strong>مثال:</strong> تملك توليريديمي الميزة النسبية في الجعة، لكن فورواي منحت سانبي استثناءً لإنتاج جعة سانبي الخاصة بها، لتفرّدها: فقد أقنعهم <a href=\"/lore/characters/#gabiro-sanbi-royal\">غابيرو</a> (المجلد 3)."
+ },
  "9e1b38d9dd9c": {
   "en": "<strong>What it buys:</strong> 1 nari stone; common household items like a table or fost lamps; fancier food and drinks; average armor and weapons; a better travel experience; maps (more complex ones cost an Aquamarine); average lodging, often with breakfast; new cheap clothing, or somewhat more refined clothing; most nari gels at higher effect tiers; Tier IV to VI Soul Energy; sigil rings; a Winga companion.",
   "t": "<strong>ما تشتريه:</strong> حجر ناري واحد؛ أغراض منزلية شائعة كطاولة أو مصابيح فوست؛ طعام ومشروبات أفخم؛ دروع وأسلحة متوسطة؛ تجربة سفر أفضل؛ خرائط (المعقدة منها تكلف أكوامارين)؛ إقامة متوسطة، غالبًا مع فطور؛ ملابس جديدة رخيصة، أو ملابس أرقى قليلًا؛ معظم هلام ناري بمستويات تأثير أعلى؛ طاقة روح من المستوى IV إلى VI؛ خواتم السيجيل؛ رفيق وينغا."
@@ -303,6 +327,10 @@
   "en": "Sanbi, fish-related products, etc.",
   "t": "السانبي، ومنتجات السمك، وغيرها"
  },
+ "bbd2bee6b2a9": {
+  "en": "Forway is part of all four regions, and so is any village within a region's shared boundaries. A few cities sit in two (Waterfall, Sundeath and Triangle), and Hifuna belongs to none. Sundeath is a border city: it trades at home price in both the Freeish and the Gandew regions, so the Sayna it exports pays no shipping into either.",
+  "t": "فورواي جزء من المناطق الأربع كلها، وكذلك أي قرية داخل الحدود المشتركة لمنطقة. وبضع مدن تقع في اثنتين (ووترفول وصنديث وترايانغل)، وهيفونا لا تنتمي إلى أي منطقة. صنديث مدينة حدودية: تتاجر بالسعر المحلي في منطقتي فريئيش وغانديو كلتيهما، فلا تدفع الساينا التي تصدّرها شحنًا في أي منهما."
+ },
  "bca7fc3d041e": {
   "en": "Tier III",
   "t": "المستوى III"
@@ -310,6 +338,10 @@
  "c0d962e3dfae": {
   "en": "You somehow got ten Aquamarines? Damm. You could trade that in for shiny Saphire. This is the scale of balls where you can obtain specialized education for you or your children. Depending on their worth, you can have someone bend to your will with life-long contracts in the tens if not hundreds of sapphires. Or you can buy properties and even guilds! The world is yours! But depending on where you go, you will need to hire adventurers to serve you as bodyguards, as some miscreants will love to have a chat with you. Or wear fake skin, and none would be the wiser.",
   "t": "حصلت بطريقة ما على عشر أكوامارين؟ يا للهول. يمكنك مقايضتها بسافاير لامعة. هذا هو مستوى الكرات الذي يمكنك عنده الحصول على تعليم متخصص لك أو لأطفالك. وحسب قيمة الشخص، يمكنك أن تُخضع أحدًا لإرادتك بعقود مدى الحياة بعشرات إن لم يكن مئات السافاير. أو يمكنك شراء العقارات بل والنقابات! العالم ملكك! لكن حسب المكان الذي تذهب إليه، ستحتاج إلى استئجار مغامرين ليخدموك حراسًا شخصيين، فبعض الأوغاد سيحبون «الدردشة» معك. أو ارتدِ جلدًا مزيفًا ولن يعرف أحد."
+ },
+ "c36060c57286": {
+  "en": "Forway, Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri",
+  "t": "فورواي، سانبي، ووترفول، ترايانغل، تيستي ليف، إندلس فوغ، إندلس بويل، ساندويتش، كرورو، ألديميري"
  },
  "c41e76f92f1b": {
   "en": "And if you somehow saved ten amethysts, then you can trade for a single aquamarine. You fancy! Don’t walk around showing it off, or some miscreant might request a “compulsory loan to keep you alive! You could buy a small egua for that price! Or even a tamed Big Winga! Or you can invest in yourself by enrolling at a local fundamental education school to open the door to new opportunities. If that’s not your thing, then you could do all the things amethysts can, but fancier. Fancier clothing, fancier hoes, and fancier beer too. Some people’s life savings amounts to one or a couple of aquamarines, so",
@@ -331,6 +363,10 @@
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "الاقتصاد والوحدات · #HusbandOutWorld"
  },
+ "dab9247c4dac": {
+  "en": "Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Balls are made throughout the kingdom, and the city or kingdom's embassy oversees their manufacturing. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint.",
+  "t": "الكرات هي العملة المشتركة للممالك الأربع (توليريديمي ومملكة سانبي ومملكة فريئيش ومملكة غانديو) ولكل المدن المشاركة حولها. قدّمتها معاهدة الرخاء في البند #3، لأن المقايضة محظورة بين أطراف المعاهدة. تُصنع الكرات في أنحاء المملكة، وتشرف سفارة المدينة أو المملكة على تصنيعها. فورواي تسكّ كل كرة؛ وغانديو لا تقطع إلا كرات السافاير والأكوامارين لدار سكّ فورواي."
+ },
  "db19b0df6fcb": {
   "en": "Forway is part of all four regions, and so is any village within a region's shared boundaries. A few cities sit in two.",
   "t": "فورواي جزء من المناطق الأربع كلها، وكذلك أي قرية داخل الحدود المشتركة لمنطقة. وبضع مدن تقع في اثنتين."
@@ -342,6 +378,10 @@
  "dedff028b5cd": {
   "en": "<strong>Where it comes from:</strong> fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.",
   "t": "<strong>المصدر:</strong> جمعها صيادو سانبي في البداية، لكن حين ظهر الكرورو صارت مهمتهم، لأنها كانت أقرب إلى عمالة شبه مجانية."
+ },
+ "e025bd537df9": {
+  "en": "Forway, Triangle, Deltacross, Freeish, Blood, Sweetlake, Sundeath, Ganyrami, Cocona Island, Midridge",
+  "t": "فورواي، ترايانغل، دلتاكروس، فريئيش، بلاد، سويت ليك، صنديث، غانيرامي، كوكونا آيلاند، ميدريدج"
  },
  "e159c87db02d": {
   "en": "Balls are the standardized currency as determined by the Prosperity Treaty.",
@@ -362,6 +402,10 @@
  "e68b25011dad": {
   "en": "The average weekly pay assumes pay for every work day: 4 a week, with Forrday off. Some professions don't accrue pay on days off.",
   "t": "يفترض متوسط الأجر الأسبوعي أجرًا عن كل يوم عمل: 4 في الأسبوع، مع عطلة يوم فورداي. بعض المهن لا تحتسب أجرًا عن أيام العطلة."
+ },
+ "e6f412d3c8cd": {
+  "en": "<strong>What it buys:</strong> 1 nari stone; common household items like a table or fost lamps; fancier food and drinks; average armor and weapons; a better travel experience; maps (more complex ones cost an Aquamarine); average lodging, often with breakfast; new cheap clothing, or somewhat more refined clothing; most nari gels at higher effect tiers; Tier I to IV Soul Energy; sigil rings; a Winga companion.",
+  "t": "<strong>ما تشتريه:</strong> حجر ناري واحد؛ أغراض منزلية شائعة كطاولة أو مصابيح فوست؛ طعام ومشروبات أفخم؛ دروع وأسلحة متوسطة؛ تجربة سفر أفضل؛ خرائط (المعقدة منها تكلف أكوامارين)؛ إقامة متوسطة، غالبًا مع فطور؛ ملابس جديدة رخيصة، أو ملابس أرقى قليلًا؛ معظم هلام ناري بمستويات تأثير أعلى؛ طاقة روح من المستوى I إلى IV؛ خواتم السيجيل؛ رفيق وينغا."
  },
  "e752de704b66": {
   "en": "Mainly exports",
