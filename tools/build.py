@@ -2008,6 +2008,7 @@ class Builder:
     <a class="home-link" href="/about/afterwords/"><strong>Afterwords</strong><span>The author's notes at the end of each volume.</span></a>
     {playground_link}
     <a class="home-link" href="/about/ai-disclosure/"><strong>AI Disclosure</strong><span>What a human made, what an AI made, and how they fit.</span></a>
+    <a class="home-link ext" href="{CFG["sinoi_url"]}" rel="noopener"><strong>Sinoi the Fisherman</strong><span>An active, touch-first pixel-art fishing game set in the world of #HusbandOutWorld.</span></a>
     <a class="home-link ext" href="{CFG["dnd_url"]}" rel="noopener"><strong>D&amp;D West March Campaign</strong><span>A West Marches D&amp;D 5e campaign set in the world of #HusbandOutWorld.</span></a>
     <a class="home-link ext" href="{CFG["vraki_url"]}" rel="noopener"><strong>Vraki Language app</strong><span>The 2017 Windows app the Vraki writing grew from.</span></a>
     <a class="home-link ext" href="{CFG["soundalike_url"]}" rel="noopener"><strong>Sound-Alike</strong><span>Type something and get it back in Gabiro's, Eiri's or Sinoi's voice.</span></a>
@@ -2031,6 +2032,7 @@ class Builder:
                        '\n## About the series\n\n- [FAQ](/about/faq/index.md)\n- [Afterwords](/about/afterwords/index.md)\n'
                        + (f'- [{CFG["playground"]["title"]}](/playground/index.md): {CFG["playground"]["blurb"]}\n' if CFG.get('playground') else '')
                        + '- [AI Disclosure](/about/ai-disclosure/index.md)\n'
+                       f'- [Sinoi the Fisherman]({CFG["sinoi_url"]}): an active, touch-first pixel-art fishing game set in the world of #HusbandOutWorld.\n'
                        f'- [D&D West March Campaign]({CFG["dnd_url"]})\n- [Vraki Language app]({CFG["vraki_url"]})\n'
                        f'- [Sound-Alike]({CFG["soundalike_url"]}): type something and get it back in Gabiro\'s, Eiri\'s or Sinoi\'s voice.\n'
                        f'- [GitHub repository]({CFG["repo_url"]})\n')
