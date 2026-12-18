@@ -5,6 +5,7 @@
 * See **Fauna** for low-intelligence species.  
 * This list is not complete; rather, it includes species that impact the economy/story to a greater extent.  
 * Adventurers hunting Fauna/Beats butchers the corpses prior to hauling in order to reduce cost.   
+* **Sizes in the pictures:** every picture here carries the Harry Height Ruler, so each entry notes the size its picture shows. Sizes vary, and some pictures show a younger adult, so a picture can fall below an entry's size range. (See World Lore Q&A › Lore Consistency, #415.)  
 * See Economy Calculator for Prices.
 
 # **\--Distance Cost Tier--**
@@ -139,6 +140,8 @@
     * Every year, several worms are born  
   * **Other**  
     * Grows indefinitely at about \~10cm/Year, but most stop growing at this size (about 4 m long and 300 kg) due to caloric intake restrictions versus energy to predate. (See World Lore Q&A › Lore Consistency, #271.)   
+  * **Size in its picture**  
+    * About 176 cm tall with its head raised, its body coiled over about 2.6 m. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Shell  
@@ -180,6 +183,8 @@
     * Through Soul Energy. All depends on Bahyum Castle (See World Lore Q&A › Lore Consistency, #307.)  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 180 cm tall. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Walking Heart  
@@ -273,6 +278,8 @@
     * Attacking Flesh animals and laying worms on them.  
   * **Other**  
     * None.  
+  * **Size in its picture**  
+    * About 228 cm tall, standing. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Flat Head  
@@ -343,6 +350,8 @@
     * Through cloning themselves by splitting right down the middle. However, they only tend to do it when there is enough space around them.  
   * **Other**  
     * Growth at \~30cm  
+  * **Size in its picture**  
+    * About 8.9 m tall, to the top of its canopy. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Vines  
@@ -406,6 +415,8 @@
     * Through cloning themselves by splitting right down the middle. However, they only tend to do it when there is enough space around them.  
   * **Other**  
     * Growth at \~30cm  
+  * **Size in its picture**  
+    * About 8.8 m tall, to the top of its canopy. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Vines  
@@ -447,6 +458,8 @@
     * ?  
   * **Other**  
     * ?  
+  * **Size in its picture**  
+    * About 3.35 m tall, to the spikes on its head. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Teeth  
@@ -508,6 +521,8 @@
     * Female Koalins give birth every year to 5-7 babies.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * An adult about 113 cm tall to the ears; a young one about 86 cm. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Beard (Male only)  
@@ -563,6 +578,8 @@
     * Females are the workers and gather pollen and sap; the smaller males have the stingers. (See World Lore Q&A › Lore Consistency, #271.)  
   * **Other**  
     * None.  
+  * **Size in its picture**  
+    * Its body about 140 cm tall, its wings up to about 2 m; the picture marks it 200 cm long, and a smaller one 69 cm. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Mouth pinchers. Black flame emerges from the black stripes in the pinches.  
@@ -602,6 +619,8 @@
     * ?  
   * **Other**  
     * ?  
+  * **Size in its picture**  
+    * About 3.5 m tall, hunched. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * ?  
@@ -640,6 +659,8 @@
     * ?  
   * **Other**  
     * ?  
+  * **Size in its picture**  
+    * About 155 cm tall. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * ?  
@@ -711,6 +732,8 @@
     * Every year around 5 Big Winga eggs are laid.  
   * **Other**  
     * None.  
+  * **Size in its picture**  
+    * About 2.9 m tall to the head, 3.5 m to the crest. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Head feathers  
@@ -808,6 +831,8 @@
     * They can duplicate themselves at the cost of halving their mass, but most rocks combine themselves with other rocks first then halve their mass. That way they can share their life experiences.  
   * **Other**  
     * Maybe it is a single life-form entity, but each piece is trying to act independently to gather information.  
+  * **Size in its picture**  
+    * About as high as Harry's knee (42 cm), as its picture marks. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Internal Organs  
@@ -912,6 +937,8 @@
     * Every year around 2 macaws eggs are laid.  
   * **Other**  
     * None.  
+  * **Size in its picture**  
+    * Its head about 3.4 to 3.5 m up; the two tall points above it reach about 6 m. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Head feathers  
@@ -995,6 +1022,8 @@
     * Due to their size and longevity they rarely reproduce and generate offspring. When they do, it is at most three or four and it takes months for them to hatch.  
   * **Other**  
     * Grows indefinitely, but seems to stop around this height (about 10 m long and 1,500 kg) due to caloric requirements. (See World Lore Q&A › Lore Consistency, #271.)  
+  * **Size in its picture**  
+    * About 3.1 m tall with its head raised, its body coiled over about 6.5 m. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Shell  
@@ -1039,6 +1068,8 @@
     * Throughout the year, more during Summer.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 140 cm tall, male and female. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * None  
@@ -1088,6 +1119,8 @@
     * Every year in Spring after they fatten up on the warmer water during winter.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * The male about 4.6 m to the top of the head, the female about 4.1 m. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * The hair around their necks vibrates, creating a rumbling sound when above water.  
