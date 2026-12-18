@@ -99,6 +99,10 @@
   "en": "<strong>Identification:</strong> a blue square badge with a Wozen drawn in the middle.",
   "t": "<strong>識別：</strong>真ん中にウォゼンが描かれた青い四角い身分証。"
  },
+ "3c56e23bfce3": {
+  "en": "Hidden Soreno insignia: a line drawing of a small round rodent in a black square frame.",
+  "t": "ヒドゥン・ソレノの記章：黒い四角い枠の中の、小さな丸いネズミの線画。"
+ },
  "4516505b3eb9": {
   "en": "Two brothers turned passionately violent vigilantes after their entire family disappeared on the road because of scum bandits that robbed them, then buried their bodies never to be found, and revived—that’s the story they tell and convince others to join their growing ranks, but officials and scholars differ. The fact that their family was never found means it could have been beasts or a pack of wild animals, so assuming someone did it without proof is dangerous. The faction spits on that statement as they strongly believe Forway Law is outdated and wants to implement Sundeath law, where someone is not innocent until proven guilty. They believe that so much they sometimes go as far as pulling public stunts from banners to displaying corpses of bandits or even trying to kill public speakers denouncing them. Not to say they are pure evil, as they can act faster than Forway under specific scenarios, but they have wrongly punished far more than they avenged.",
   "t": "家族全員が道中で姿を消したのをきっかけに、情熱的で暴力的な自警団になった兄弟だ。クズの盗賊どもに襲われ、遺体は見つからないよう埋められ、蘇生もできなかった——それが彼らの語る話で、そうやって増え続ける仲間を勧誘しているが、当局者や学者の見方は違う。家族が見つかっていないということは、魔獣や野生動物の群れの仕業だった可能性もあるので、証拠もなく誰かがやったと決めつけるのは危険だ。この派閥はその意見に唾を吐く。フォーウェイの法は時代遅れだと強く信じていて、有罪が証明されるまで無罪とはみなさないサンデスの法を導入したがっているからだ。その信念は強く、横断幕から盗賊の死体のさらしものまで公然と見せつけたり、自分たちを非難する演説者を殺そうとしたりすることさえある。純粋な悪というわけではない。特定の状況ではフォーウェイより早く動けるからだ。だが、彼らが復讐を果たした数よりも、誤って罰した数のほうがはるかに多い。"
@@ -154,6 +158,10 @@
  "6cbabddebdff": {
   "en": "Entertainer",
   "t": "エンターテイナー"
+ },
+ "71c8aec02787": {
+  "en": "A group inside Forway's administration that seeks power by unifying Forway into a single nation, then bringing every leader under its command. Their formal goal is to finish what the courtroom scientists started: abolish the kingdoms altogether, one nation under Forway. The scientists toppled the kings in 680 A.G. but stopped short: Forway ended up a controller between the kingdoms, more a united council than a crown, and the Black Sapphires still mean to go all the way. Not the same as the Hidden Soreno, but with somewhat similar goals.",
+  "t": "フォーウェイの行政の内部にいる集団で、フォーウェイをひとつの国家に統一し、それからすべての指導者を自分たちの指揮下に置くことで権力を求めている。表向きの目標は、宮廷科学者たちが始めたことを終わらせること、つまり王国を完全に廃止し、フォーウェイのもとにひとつの国家を作ることだ。科学者たちは 680 A.G. に王たちを倒したが、途中で止まった。フォーウェイは王国の間の調整役になり、王冠というより統一された評議会になった。ブラックサファイアズは今も最後までやり遂げるつもりだ。ヒドゥン・ソレノとは同じではないが、目標はいくらか似ている。"
  },
  "764f21af36e8": {
   "en": "<strong>Area of operation:</strong> all regions, since Sapphires are accepted everywhere.",
@@ -283,9 +291,17 @@
   "en": "<strong>Identification:</strong> a small paper drawing they hide away, as a badge of their honor and intentions.",
   "t": "<strong>識別：</strong>名誉と意図の証として隠し持っている、小さな紙の絵。"
  },
+ "a66352080479": {
+  "en": "<strong>Area of operation:</strong> around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises.",
+  "t": "<strong>活動地域：</strong>フォーウェイの周辺、主にフォーウェイ–サンビ街道。主に特定の旅人を襲うが、機会があれば家を荒らすこともある。"
+ },
  "a67663ee5a07": {
   "en": "<strong>Recruitment:</strong> the rich aristocrats' most trusted people are enrolled as Sorenos.",
   "t": "<strong>勧誘：</strong>裕福な貴族たちが最も信頼する者が、ソレノとして登録される。"
+ },
+ "a6c2dcf7f26a": {
+  "en": "<strong>Area of operation:</strong> in Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. Their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with.",
+  "t": "<strong>活動地域：</strong>彼女たちの娯楽の館はフォーウェイを中心に、上流の客層を相手にし、標的の情報を集めている。第3巻では、グリーン・シーの近くでシノイを捕らえ、ラウラが脳の洗浄を命じた。代理人はたいてい、エージェントが関わる副業だ。"
  },
  "a9b60159a172": {
   "en": "Katsuki Flatland, Katsumi Flatland, and 80+",
@@ -470,6 +486,10 @@
  "f65205b49e80": {
   "en": "Ex-adventurers who fell from grace after growing fed up with the Adventurer's guild's predatory revival fees. They turned to banditry, targeting Forway treasuries specifically. Most of their attempts so far were uncovered or fought off, and the ex-adventurers who were caught were tortured in hidden places. The rest are on the run, surviving day to day by targeting Forway guards and any small Forway fish they can sink their teeth into.",
   "t": "冒険者ギルドの略奪的な蘇生料金にうんざりして、身を持ち崩した元冒険者たち。彼らは盗賊になり、とくにフォーウェイの金庫を狙った。これまでの企てのほとんどは見破られるか撃退され、捕まった元冒険者たちは隠された場所で拷問された。残りは逃亡中で、フォーウェイの衛兵や、牙を立てられるフォーウェイの小物を誰でも狙って、その日暮らしで生き延びている。"
+ },
+ "f6c0a732d0cf": {
+  "en": "Once a famous guild of Wood People killers, it fell apart when some bad Wood Yabuca (apples) joined and steered it into banditry. Adventurers went after their heads, and they now seem disbanded, though some say otherwise. They act like the Blue Wozens but blame the Wood People instead, and their motive is simply easy money, not revenge. They often harass villagers for protection money against the Wood People, or deliberately set the Wood People on the village to attack it mindlessly. The name is ironic on purpose: a guild of Wood People killers that now lives off the Wood People.",
+  "t": "かつてはウッドピープル殺しの有名なギルドだったが、悪いウッド・ヤブカ（リンゴ）が何人か加わって盗賊稼業へと引き込んだことで崩壊した。冒険者たちが彼らの首を狙い、今では解散したようだが、そうではないと言う者もいる。彼らはブルーウォゼンズのように振る舞うが、かわりにウッドピープルのせいにし、動機は復讐ではなく、単に楽に稼げる金だ。よく村人からウッドピープルに対する用心棒代をゆすり取るか、わざとウッドピープルをけしかけて、何も考えずに村を襲わせる。名前はわざと皮肉になっている。ウッドピープル殺しのギルドが、今ではウッドピープルで食べているのだ。"
  },
  "f9946253fa37": {
   "en": "Black Sapphires insignia: a dark-blue faceted disc with golden swirling arms.",
