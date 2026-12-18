@@ -45,6 +45,20 @@
   * Four times as long as the ref. Kinda close to the one from Skyrim.  
   * ![][image22]
 
+# **Rebula**
+
+* **Isekai History**  
+  * Village kinda far from Forway city, where Harry and Dalila passed through. Nailah, Severino & Vitor live here.
+
+* ## **Food/Drink**
+
+  * ### None
+
+    * None  
+* **Visual Reference**  
+  * Since it is deep in the forest, the village is fortified by walls.  
+  * ![][image10]
+
 # 
 
 # **\--Freeish Region--**
@@ -233,22 +247,6 @@
     * None  
 * **Visual Reference**  
   * ![][image9]
-
-# 
-
-# **Rebula**
-
-* **Isekai History**  
-  * Village kinda far from Forway city, where Harry and Dalila passed through. Nailah, Severino & Vitor live here.
-
-* ## **Food/Drink**
-
-  * ### None
-
-    * None  
-* **Visual Reference**  
-  * Since it is deep in the forest, the village is fortified by walls.  
-  * ![][image10]
 
 # 
 
