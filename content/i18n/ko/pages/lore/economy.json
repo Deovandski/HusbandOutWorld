@@ -119,6 +119,10 @@
   "en": "Forway, Flatland, Gandew, Sundeath",
   "t": "포웨이, 플랫랜드, 간듀, 선데스"
  },
+ "3fe6800aa0e0": {
+  "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
+  "t": "포웨이, 플랫랜드, 간듀, 선데스, 푸레어, 옛 푸레어"
+ },
  "438a2a268b29": {
   "en": "Tier IV",
   "t": "IV등급"
@@ -151,6 +155,10 @@
   "en": "Public text: economy-uoms.md",
   "t": "공개 텍스트: economy-uoms.md"
  },
+ "4fe69ac0de54": {
+  "en": "Forway, Tolerideme, Waterfall, Wingarest, Bahyum",
+  "t": "포웨이, 톨레리데메, 워터폴, 윙가레스트, 바흄"
+ },
  "50870d79e6f4": {
   "en": "Tier I",
   "t": "I등급"
@@ -175,9 +183,21 @@
   "en": "Master, per hour",
   "t": "장인, 시간당"
  },
+ "6100b9b6618a": {
+  "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
+  "t": "<strong>살 수 있는 것:</strong> 맞춤 제작 갑옷과 무기, 또는 대체로 좋은 장비. 어린 길들인 에구아. 다 자란 길들인 빅 윙가. 경호가 잘 붙은 안전한 여행. 더 고급 호텔. 기초 교육. 대개 금이나 귀금속 장식이 들어간 고급 옷. V~VIII등급 영혼 에너지. 누군가에게는 평생 모은 돈 전부다."
+ },
  "634a223bb76e": {
   "en": "Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Balls are made throughout the kingdom, and the city or kingdom's embassy oversees their manufacturing.",
   "t": "볼은 네 왕국(톨레리데메, 산비 왕국, 프리이시 왕국, 간듀 왕국)과 그 주변의 모든 참여 도시의 공용 화폐다. 조약 당사자끼리는 물물교환이 금지되어 있어서 《번영 조약》 제3조가 볼을 도입했다. 볼은 왕국 전역에서 만들어지고, 그 도시나 왕국의 대사관이 제조를 감독한다."
+ },
+ "643610046e69": {
+  "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
+  "t": "<strong>살 수 있는 것:</strong> 흔한 음식과 맥주. 호스텔이나 싼 호텔 하룻밤. 헐값 갑옷과 무기. 에구아 먹일 건초. 짐마차 여행(덜 편하고 덜 안전하다). 식기. 헌 옷(가끔 해지고 닳은 것)이나 아주 싼 옷. 약한 효과 등급의 나리 젤 대부분. 종이, 잉크 등."
+ },
+ "64ff9f5e0f0e": {
+  "en": "<strong>Example:</strong> fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis costs more than their meat sells for: at Sanbi's experimental farm, only the newest, larger batch loses money, and the farm as a whole is still slightly in profit.",
+  "t": "<strong>예:</strong> 판차키 농장은 어디에나 퍼져 있지만, 대규모 사육의 비교 우위는 프리이시와 블러드에 있다. 더 큰 판차키를 키우는 건 고기를 판 값보다 돈이 더 든다. 산비의 실험 농장에서는 가장 새로 들인 더 큰 무리만 손해를 보고, 농장 전체로는 아직 약간 이익이다."
  },
  "6ab35da38a12": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>",
@@ -271,6 +291,10 @@
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
   "t": "펄을 50개 모으면 애머시스트 하나로 바꿀 수 있다. 포웨이의 그 허접한 인쇄기들이 제대로 돌아가면 어떤 책은 애머시스트 하나면 살 수 있지만, 대부분의 사람들은 애머시스트를 포스트 등불 같은 생활용품이나 길들인 윙가 같은 살아 있는 동물을 사거나 집세를 내는 데 쓴다. 애머시스트 몇 개면 살 수 있는 옷도 있지만, 보지(아니면 자지) 자석이 될 거라고는 기대하지 마. 아부는 건너뛰고 맥주 몇 잔 마신 뒤 그냥 사창가에 가서, 뭘 쑤셔 넣는지 혹은 뭐에 쑤셔지는지 크게 신경 쓰지 않아도 된다. 볼을 다른 데 쓰고 싶다면 나리 젤, 나리석, 아니면 더 좋은 숙소를 사라!"
  },
+ "9d91ace48904": {
+  "en": "<strong>Example:</strong> Tolerideme holds the comparative advantage on beer, but Forway gave Sanbi an exemption to produce its own Sanbi Beer, for its uniqueness: <a href=\"/lore/characters/#gabiro-sanbi-royal\">Gabiro</a> persuaded them (Vol 3).",
+  "t": "<strong>예:</strong> 맥주의 비교 우위는 톨레리데메에 있지만, 포웨이는 산비가 그 독특함을 이유로 자체 산비 맥주를 만들 수 있도록 예외를 줬다. <a href=\"/lore/characters/#gabiro-sanbi-royal\">가비로</a>가 그들을 설득했다(3권)."
+ },
  "9e1b38d9dd9c": {
   "en": "<strong>What it buys:</strong> 1 nari stone; common household items like a table or fost lamps; fancier food and drinks; average armor and weapons; a better travel experience; maps (more complex ones cost an Aquamarine); average lodging, often with breakfast; new cheap clothing, or somewhat more refined clothing; most nari gels at higher effect tiers; Tier IV to VI Soul Energy; sigil rings; a Winga companion.",
   "t": "<strong>살 수 있는 것:</strong> 나리석 1개. 탁자나 포스트 램프 같은 흔한 살림살이. 더 고급 음식과 음료. 평범한 갑옷과 무기. 더 나은 여행. 지도(더 복잡한 건 아쿠아마린 하나). 대개 아침이 딸린 평범한 숙소. 싼 새 옷, 또는 좀 더 세련된 옷. 높은 효과 등급의 나리 젤 대부분. IV~VI등급 영혼 에너지. 시질 링. 윙가 동반자."
@@ -303,6 +327,10 @@
   "en": "Sanbi, fish-related products, etc.",
   "t": "산비, 생선 관련 상품 등"
  },
+ "bbd2bee6b2a9": {
+  "en": "Forway is part of all four regions, and so is any village within a region's shared boundaries. A few cities sit in two (Waterfall, Sundeath and Triangle), and Hifuna belongs to none. Sundeath is a border city: it trades at home price in both the Freeish and the Gandew regions, so the Sayna it exports pays no shipping into either.",
+  "t": "포웨이는 네 지역 모두에 속하고, 지역들이 공유하는 경계 안의 마을도 마찬가지다. 두 지역에 걸친 도시도 몇 곳 있고(워터폴, 선데스, 트라이앵글), 히푸나는 어느 지역에도 속하지 않는다. 선데스는 경계 도시라서 프리이시 지역과 간듀 지역 양쪽에서 현지 가격으로 거래하므로, 수출하는 사이나는 어느 쪽에서도 운송비를 내지 않는다."
+ },
  "bca7fc3d041e": {
   "en": "Tier III",
   "t": "III등급"
@@ -310,6 +338,10 @@
  "c0d962e3dfae": {
   "en": "You somehow got ten Aquamarines? Damm. You could trade that in for shiny Saphire. This is the scale of balls where you can obtain specialized education for you or your children. Depending on their worth, you can have someone bend to your will with life-long contracts in the tens if not hundreds of sapphires. Or you can buy properties and even guilds! The world is yours! But depending on where you go, you will need to hire adventurers to serve you as bodyguards, as some miscreants will love to have a chat with you. Or wear fake skin, and none would be the wiser.",
   "t": "어떻게 아쿠아마린을 10개나 모았어? 젠장. 그걸 반짝이는 사파이어로 바꿀 수 있다. 이 정도 볼이면 너나 네 자식을 위한 전문 교육을 받을 수 있다. 상대의 몸값에 따라, 사파이어 수십, 수백 개로 평생 계약을 맺어 누군가를 네 뜻대로 굽히게 할 수도 있다. 아니면 부동산을, 심지어 길드도 살 수 있다! 세상이 네 것이다! 하지만 어디에 가느냐에 따라 경호원으로 일할 모험가를 고용해야 할 거다. 어떤 불량배들은 너와 “대화”하길 아주 좋아할 테니까. 아니면 가짜 피부를 입어라. 그러면 아무도 모를 거다."
+ },
+ "c36060c57286": {
+  "en": "Forway, Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri",
+  "t": "포웨이, 산비, 워터폴, 트라이앵글, 테이스티리프, 엔들리스포그, 엔들리스보일, 샌드위치, 크루로, 알데메리"
  },
  "c41e76f92f1b": {
   "en": "And if you somehow saved ten amethysts, then you can trade for a single aquamarine. You fancy! Don’t walk around showing it off, or some miscreant might request a “compulsory loan to keep you alive! You could buy a small egua for that price! Or even a tamed Big Winga! Or you can invest in yourself by enrolling at a local fundamental education school to open the door to new opportunities. If that’s not your thing, then you could do all the things amethysts can, but fancier. Fancier clothing, fancier hoes, and fancier beer too. Some people’s life savings amounts to one or a couple of aquamarines, so",
@@ -331,6 +363,10 @@
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "경제와 단위 · #HusbandOutWorld"
  },
+ "dab9247c4dac": {
+  "en": "Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Balls are made throughout the kingdom, and the city or kingdom's embassy oversees their manufacturing. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint.",
+  "t": "볼은 네 왕국(톨레리데메, 산비 왕국, 프리이시 왕국, 간듀 왕국)과 그 주변의 모든 참여 도시의 공용 화폐다. 조약 당사자끼리는 물물교환이 금지되어 있어서 《번영 조약》 제3조가 볼을 도입했다. 볼은 왕국 전역에서 만들어지고, 그 도시나 왕국의 대사관이 제조를 감독한다. 볼은 모두 포웨이가 주조하고, 간듀는 포웨이 조폐소를 위해 사파이어와 아쿠아마린 볼만 깎는다."
+ },
  "db19b0df6fcb": {
   "en": "Forway is part of all four regions, and so is any village within a region's shared boundaries. A few cities sit in two.",
   "t": "포웨이는 네 지역 모두에 속하고, 지역들이 공유하는 경계 안의 마을도 마찬가지다. 두 지역에 걸친 도시도 몇 곳 있다."
@@ -342,6 +378,10 @@
  "dedff028b5cd": {
   "en": "<strong>Where it comes from:</strong> fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.",
   "t": "<strong>산지:</strong> 처음에는 산비의 어부들이 모았지만, 크루로가 나타난 뒤로는 거의 공짜 노동이라 그들의 일이 됐다."
+ },
+ "e025bd537df9": {
+  "en": "Forway, Triangle, Deltacross, Freeish, Blood, Sweetlake, Sundeath, Ganyrami, Cocona Island, Midridge",
+  "t": "포웨이, 트라이앵글, 델타크로스, 프리이시, 블러드, 스위트레이크, 선데스, 가니라미, 코코나 아일랜드, 미드리지"
  },
  "e159c87db02d": {
   "en": "Balls are the standardized currency as determined by the Prosperity Treaty.",
@@ -362,6 +402,10 @@
  "e68b25011dad": {
   "en": "The average weekly pay assumes pay for every work day: 4 a week, with Forrday off. Some professions don't accrue pay on days off.",
   "t": "주간 평균 급여는 일하는 날마다 급여를 받는다고 가정한다: 주 4일, 포데이는 쉰다. 쉬는 날에는 급여가 쌓이지 않는 직업도 있다."
+ },
+ "e6f412d3c8cd": {
+  "en": "<strong>What it buys:</strong> 1 nari stone; common household items like a table or fost lamps; fancier food and drinks; average armor and weapons; a better travel experience; maps (more complex ones cost an Aquamarine); average lodging, often with breakfast; new cheap clothing, or somewhat more refined clothing; most nari gels at higher effect tiers; Tier I to IV Soul Energy; sigil rings; a Winga companion.",
+  "t": "<strong>살 수 있는 것:</strong> 나리석 1개. 탁자나 포스트 램프 같은 흔한 살림살이. 더 고급 음식과 음료. 평범한 갑옷과 무기. 더 나은 여행. 지도(더 복잡한 건 아쿠아마린 하나). 대개 아침이 딸린 평범한 숙소. 싼 새 옷, 또는 좀 더 세련된 옷. 높은 효과 등급의 나리 젤 대부분. I~IV등급 영혼 에너지. 시질 링. 윙가 동반자."
  },
  "e752de704b66": {
   "en": "Mainly exports",
