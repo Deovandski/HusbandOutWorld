@@ -235,6 +235,10 @@
   "en": "<strong>Increase/Decrease:</strong> behaves like Create/Destroy.",
   "t": "<strong>Increase/Decrease:</strong> verhält sich wie Create/Destroy."
  },
+ "47e4c6272f1b": {
+  "en": "This is where some progress has been made in extending the interface. In casual speech people say a spell either way round (\"CREATE FIRE\" for FIRE CREATE, Vol 3), but the logogram is always OBJECT VERB, and nobody has managed to change that structure, but people have packed more information into the object while keeping the casting consistent. Forway hasn't approved a new compound object for sigil rings in a while: there's a single requirement, but it's incredibly tough to meet. Random passersby are asked to use the experimental sigil ring, and if any of them miscasts, the compound object isn't approved.",
+  "t": "Hier gab es einige Fortschritte bei der Erweiterung des Interfaces. Im Alltag sagen die Leute einen Zauber in beliebiger Reihenfolge („CREATE FIRE“ für FIRE CREATE, Band 3), aber das Logogramm ist immer OBJEKT VERB, und niemand hat es geschafft, das zu ändern, aber man hat mehr Information in das Objekt gepackt und dabei das Zaubern einheitlich gehalten. Forway hat schon eine Weile kein neues zusammengesetztes Objekt für Siegelringe genehmigt: Es gibt eine einzige Anforderung, aber sie ist unglaublich schwer zu erfüllen. Zufällige Passanten werden gebeten, den experimentellen Siegelring zu benutzen, und wenn einer von ihnen falsch zaubert, wird das zusammengesetzte Objekt nicht genehmigt."
+ },
  "47fb12785962": {
   "en": "A missing head",
   "t": "Ein fehlender Kopf"
@@ -343,6 +347,10 @@
   "en": "The Buhraies either were more efficient with this interface or used something else that gave them a leg up. Forway made the Transmute symbol official purely to help research.",
   "t": "Die Buhraies waren mit diesem Interface entweder effizienter oder nutzten etwas anderes, das ihnen einen Vorsprung gab. Forway machte das Transmute-Symbol rein zur Unterstützung der Forschung offiziell."
  },
+ "625922f19758": {
+  "en": "The ball on the soul ring is only a visual counter. What a Create spell makes follows the General Power Effects, as kg of element ×1000: about 100 kg at Tier I, 200 kg at Tier II, doubling with every tier (51,200 kg at Tier X).",
+  "t": "Die Kugel am Seelenring ist nur ein sichtbarer Zähler. Was ein Create-Zauber erschafft, folgt den Allgemeinen Kraftwirkungen, als kg Element ×1000: etwa 100 kg auf Stufe I, 200 kg auf Stufe II, mit jeder Stufe verdoppelt (51.200 kg auf Stufe X)."
+ },
  "6462a34fdd62": {
   "en": "Put lost limbs close to the body, so regrowing them doesn't take as much energy. Severe damage makes the body use a lot of energy to heal.",
   "t": "Lege verlorene Gliedmaßen nahe an den Körper, damit ihr Nachwachsen nicht so viel Energie kostet. Schwere Schäden lassen den Körper viel Energie zum Heilen verbrauchen."
@@ -402,6 +410,10 @@
  "6fadfb89a110": {
   "en": "<strong>Verb:</strong> the change being applied. With no verb, the soul energy falls back on the caster's own idea of what it should do.",
   "t": "<strong>Verb:</strong> die angewandte Veränderung. Ohne Verb greift die Seelenenergie auf die eigene Vorstellung des Zaubernden zurück, was sie tun soll."
+ },
+ "702f9cc86590": {
+  "en": "A piece of someone's flesh can be grown with Body Restore to see their real body (to identify a disguised intruder, for example): Restore on existing flesh keeps other interfaces' changes, but flesh regrown from a scrap is built from the soul's genes, so it shows the real body.",
+  "t": "Ein Stück vom Fleisch einer Person kann mit Body Restore nachgezüchtet werden, um ihren echten Körper zu sehen (etwa um einen verkleideten Eindringling zu erkennen): Restore an vorhandenem Fleisch behält die Veränderungen anderer Interfaces, aber aus einem Fetzen nachgewachsenes Fleisch wird aus den Genen der Seele gebaut und zeigt daher den echten Körper."
  },
  "703d02d20cde": {
   "en": "In short: choose the spell, put energy into it, and release it. A spell has two parts:",
@@ -475,6 +487,10 @@
   "en": "Ring #2: 8",
   "t": "Ring #2: 8"
  },
+ "7f4115970b77": {
+  "en": "<strong>What each tier can heal</strong> (a rough guide for healing the whole body: a single localized injury can take less, as when Eiri set Kibe's broken neck at Tier III in Vol 1):",
+  "t": "<strong>Was jede Stufe heilen kann</strong> (ein grober Anhaltspunkt für die Heilung des ganzen Körpers: eine einzelne örtliche Verletzung kann weniger brauchen, wie als Eiri in Band 1 Kibes gebrochenes Genick mit Stufe III richtete):"
+ },
  "804cb96bfdea": {
   "en": "To release the spell, unclench the fingers. To add motion to the spell, cock your arm, then throw it towards the target to transfer the inertia into the spell.",
   "t": "Um den Zauber freizugeben, öffne die Finger. Um dem Zauber Bewegung zu verleihen, hol mit dem Arm aus und wirf ihn dann in Richtung des Ziels, um die Trägheit auf den Zauber zu übertragen."
@@ -530,6 +546,14 @@
  "930585f35c72": {
   "en": "<strong>Choose the spell</strong> (see Language › Darfaries Interface Language). Either put on a sigil ring:",
   "t": "<strong>Den Zauber wählen</strong> (siehe Sprache › Darfaries Interface Language). Entweder einen Siegelring anlegen:"
+ },
+ "933a2dd12966": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species Fuhraies’s, Buhraies’s, and Lishies’s genetics and their own interfaces. One would assume that would lead to one of the most potent, versatile interfaces that would be as, if not more, powerful than Buhraies interface. In some ways, it is as it gels incredibly well with sigil rings or drawing logograms on it, as you don’t even have to think about it once you get the hand coordination just right. However, this came at the expense that if you do not draw a logogram, it is nearly impossible to control it.",
+  "t": "Dieses weithin bekannte Interface bauten die Buhraies auf der gemischten Genetik der Nachkommen des Bergpakts auf, eine Verschmelzung der Genetik der uralten Spezies Fuhraies, Buhraies und Lishies und ihrer eigenen Interfaces. Man würde annehmen, dass daraus eines der stärksten und vielseitigsten Interfaces hervorgehen würde, das so mächtig wäre wie das Buhraies-Interface, wenn nicht mächtiger. In mancher Hinsicht ist es das auch, denn es harmoniert unglaublich gut mit Siegelringe oder mit darauf gezeichneten Logogrammen, da man nicht einmal darüber nachdenken muss, sobald man die Handkoordination richtig hinbekommt. Das ging jedoch auf Kosten dessen, dass es fast unmöglich ist, es zu kontrollieren, wenn man kein Logogramm zeichnet."
+ },
+ "93c8517b73a4": {
+  "en": "<strong>Create:</strong> originally, it tried to recreate the target's body, born where the spell was started. It must be fed Black Honey to grow the clone, and it stays lifeless unless the original is killed, since only one being can connect to a soul. Cloning yourself shortens your lifespan and raises your cancer risk, because the soul's link is forced to thin out, so it's heavily discouraged.",
+  "t": "<strong>Create:</strong> ursprünglich versuchte er, den Körper des Ziels neu zu erschaffen, geboren dort, wo der Zauber begonnen wurde. Er muss mit Schwarzem Honig gefüttert werden, damit der Klon wächst, und er bleibt leblos, es sei denn, das Original wird getötet, da nur ein Wesen mit einer Seele verbunden sein kann. Sich selbst zu klonen verkürzt die Lebensspanne und erhöht das Krebsrisiko, weil die Verbindung der Seele gezwungen wird, sich zu verdünnen, daher wird davon dringend abgeraten."
  },
  "95ca95757aa4": {
   "en": "Cat. Soul",
@@ -607,6 +631,10 @@
   "en": "Cobalt → Nickel",
   "t": "Kobalt → Nickel"
  },
+ "b1e8eea6f392": {
+  "en": "Nari sticks (nari stones chained together) fuel the spell. Each stone in a stick is spent once; a cast can drain part of a stick or several sticks, and whatever stones are left stay usable. They aren't cheap.",
+  "t": "Nari-Stäbe (aneinandergekettete Nari-Steine) speisen den Zauber. Jeder Stein in einem Stab wird einmal verbraucht; ein Zauber kann einen Teil eines Stabs oder mehrere Stäbe leeren, und die übrigen Steine bleiben nutzbar. Billig sind sie nicht."
+ },
  "b325204b56ca": {
   "en": "The best-known spells (healing, reviving, elemental and more) can be bought at any Soul Energy shop.",
   "t": "Die bekanntesten Zauber (Heilung, Wiederbelebung, Elementarzauber und mehr) kann man in jedem Seelenenergie-Laden kaufen."
@@ -634,6 +662,10 @@
  "bc6f4bc6da01": {
   "en": "Heals",
   "t": "Heilt"
+ },
+ "bd854cbd995b": {
+  "en": "Most humans living in the new millennium of 1000 A.G. can be considered a new subspecies of intermixing Darfaries and Wozefaries with Naked Bruntos—a.k.a humans according to Darfaries. Interbreed humans can use this interface despite all lacking the same protruding nerves: they have the nerves inside, but no visible veins. Some show characteristics of the distinct Darfaries’ floppy ears and more prominent tusks, but only in sporadic cases. This has created friction in the past and still does to this day as Darfaries, especially ones living in Gandew, refuse to interbreed with humans to avoid losing the traits that are so part of their racial identity.",
+  "t": "Die meisten Menschen, die im neuen Jahrtausend von 1000 A.G. leben, können als neue Unterart aus der Vermischung von Darfaries und Wozefaries mit Naked Bruntos betrachtet werden – also mit Menschen, wie die Darfaries sagen. Gemischte Menschen können dieses Interface benutzen, obwohl ihnen allen dieselben hervortretenden Nerven fehlen: Sie haben die Nerven im Inneren, aber keine sichtbaren Adern. Manche zeigen Merkmale der markanten Schlappohren und ausgeprägteren Hauer der Darfaries, aber nur in vereinzelten Fällen. Das hat in der Vergangenheit für Reibereien gesorgt und tut es bis heute, denn Darfaries, besonders die in Gandew lebenden, weigern sich, sich mit Menschen zu vermischen, um die Merkmale nicht zu verlieren, die so sehr zu ihrer Identität als Volk gehören."
  },
  "bdc1fd5d3c0f": {
   "en": "Shell",
@@ -663,6 +695,10 @@
   "en": "<strong>Repel/Attract:</strong> the target repels or attracts the element. With no target, the soul flame simply evaporates.",
   "t": "<strong>Repel/Attract:</strong> Das Ziel stößt das Element ab oder zieht es an. Ohne Ziel verdampft die Seelenflamme einfach."
  },
+ "c7c2fe167406": {
+  "en": "This widely-known interface was built by the Buhraies on top of the mixed genetics of the Mountain Pact offspring, a merger between the ancient species…",
+  "t": "Dieses weithin bekannte Interface bauten die Buhraies auf der gemischten Genetik der Nachkommen des Bergpakts auf, eine Verschmelzung der uralten Spezies…"
+ },
  "c7e54ecd4ad8": {
   "en": "The ball's size follows the General Power Effects: 0.1 cm at Tier I, doubling with every tier (51.2 cm at Tier X).",
   "t": "Die Größe der Kugel folgt den General Power Effects: 0,1 cm auf Stufe I, mit jeder Stufe verdoppelt (51,2 cm auf Stufe X)."
@@ -682,6 +718,10 @@
  "caca7f199089": {
   "en": "The elemental verbs, with frozen earth.",
   "t": "Die Elementarverben, mit gefrorener Erde."
+ },
+ "cb5de37d9f4f": {
+  "en": "<strong>Someone's soul energy:</strong> when the person touches their middle and ring fingers, the Darfaries veins in their hand light up with soul flame (every race that came after the ancient species has them: Darfaries, Wozefaries, Sorefaries and humans; in humans the nerves are inside, enough to cast, but don't show as veins unless an Arm Light gel brings them out), and the caster's other hand \"eats\" the flames.",
+  "t": "<strong>Der Seelenenergie einer Person:</strong> Berührt die Person ihren Mittel- und Ringfinger, leuchten die Darfaries-Adern in ihrer Hand mit Seelenflamme auf (jedes Volk, das nach den uralten Spezies kam, hat sie: Darfaries, Wozefaries, Sorefaries und Menschen; bei Menschen liegen die Nerven innen, genug zum Zaubern, zeigen sich aber nicht als Adern, außer ein Arm-Light-Gel holt sie hervor), und die andere Hand des Zaubernden „isst“ die Flammen."
  },
  "cb864e0c3c67": {
   "en": "Keeping your fingers clenched on the hand you used the logograms on, you must now trap the fingers, or nari stone stick, then reverse the motion while keeping the fingers clenched. This sort of “eating“ motion will suck the power and create a ball into one of the rings that will temporarily hold power. Do not worry about how fast it zips around. The rings will keep it in check until you release the spell in the final step.",
@@ -738,6 +778,10 @@
  "dcc44733ccdb": {
   "en": "Minor broken bones and medium blood loss",
   "t": "Kleinere Knochenbrüche und mittlerer Blutverlust"
+ },
+ "dd9d94018605": {
+  "en": "<strong>Tiers:</strong> the more soul energy (and flesh) put in, the higher the chance of getting a soul to your specifications. The more things you seek in a soul, the more its power is diluted across those skills: ask for someone good at singing, baking and herding, and the energy poured in will most likely be spread evenly among the three. At times the distribution comes out erratic, because the spell \"captures\" and summons a soul in decay that happens to match the summoner's requirements. It also de-ages the target soul: the Black Sapphires' costly lead toward longer life.",
+  "t": "<strong>Stufen:</strong> Je mehr Seelenenergie (und Fleisch) hineingegeben wird, desto höher die Chance, eine Seele nach deinen Vorgaben zu bekommen. Je mehr Dinge du in einer Seele suchst, desto mehr verdünnt sich ihre Kraft über diese Fähigkeiten: Verlangst du jemanden, der gut singen, backen und hüten kann, wird die hineingegossene Energie höchstwahrscheinlich gleichmäßig auf die drei verteilt. Manchmal fällt die Verteilung unberechenbar aus, weil der Zauber eine zerfallende Seele „einfängt“ und beschwört, die zufällig den Anforderungen des Beschwörers entspricht. Er verjüngt auch die Zielseele: die kostspielige Spur der Black Sapphires zu einem längeren Leben."
  },
  "ddf5082031ec": {
   "en": "Each ring has one spell carved into it, such as Body Restore or Shock Create.",
@@ -802,6 +846,10 @@
  "f7e4312c3e9b": {
   "en": "Body parts for later use are kept in jars of a viscous red jelly: finely ground nari stone mixed with blood.",
   "t": "Körperteile für später werden in Gläsern mit einem zähflüssigen roten Gelee aufbewahrt: fein gemahlener Nari-Stein, mit Blut vermischt."
+ },
+ "f81197a11fe5": {
+  "en": "<strong>What happened in Vol 1, Chapter 1:</strong> Gabiro was trying to bind a specific soul. A lack of proper concentration and not enough nari power made all the soul and body genetic information suddenly meld, triggering a White Hole event, and the soul energy of everyone involved fused into a single being. In that event, a nearly decayed soul (Harry's) was bound by pure chance. What was left of the soul tied to the bagarisa corpse used in the \"summoning ritual\" was wildly different from Harry's. When the explosion happened, Gabiro's own soul was fused into the mix too, and Harry's soul absorbed the capacity of all three. That's how Harry woke up able to speak Vraki, the common language, and why he later develops a custom interface (Vol 4). Gabiro's soul was split: part went into Harry (his language and capacity), and the rest into the fanchaki Fanbiro, which is why Fanbiro is only bird-like. The soul explosion at the Magina farm (Arc 2) later separated Harry's part from him.",
+  "t": "<strong>Was in Band 1, Kapitel 1 geschah:</strong> Gabiro versuchte, eine bestimmte Seele zu binden. Mangelnde Konzentration und zu wenig Nari-Kraft ließen alle genetischen Informationen von Seele und Körper plötzlich verschmelzen, was ein White-Hole-Ereignis auslöste, und die Seelenenergie aller Beteiligten verschmolz zu einem einzigen Wesen. Bei diesem Ereignis wurde eine fast zerfallene Seele (die von Harry) durch reinen Zufall gebunden. Was von der Seele übrig war, die an den bei dem „Beschwörungsritual“ verwendeten Bagarisa-Kadaver gebunden war, unterschied sich stark von Harrys. Als die Explosion geschah, wurde auch Gabiros eigene Seele mit hineingemischt, und Harrys Seele absorbierte die Kapazität aller drei. Deshalb erwachte Harry und konnte Vraki sprechen, die gemeinsame Sprache, und deshalb entwickelt er später ein eigenes Interface (Band 4). Gabiros Seele wurde geteilt: Ein Teil ging in Harry (seine Sprache und Kapazität), der Rest in den Fanchaki Fanbiro, weshalb Fanbiro nur vogelähnlich ist. Die Seelenexplosion auf der Magina-Farm (Arc 2) trennte Harrys Teil später von ihm."
  },
  "ff5ced0ff9c1": {
   "en": "Wind VERB",
