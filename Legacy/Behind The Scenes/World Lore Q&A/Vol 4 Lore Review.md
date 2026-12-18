@@ -17,7 +17,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Vo
 |---|---|---|
 | R1 | Neferteri never wears rings | Applied |
 | R2 | Kibe's Fastwater sentence lasts weeks, not years | Applied |
-| R3 | Sixteen days at sea: III.4 moves to Moacir 13th | Applied; the dates after it are still open |
+| R3 | Sixteen days at sea: III.4 moves to Moacir 13th, and VI.2 to the Epilogue move after it | Applied |
 
 ---
 
@@ -53,7 +53,7 @@ And, the same day:
 The AI found nothing in the World Lore against it, but noted that Arc 2 has Kibe back at Sanbi meetings, resigning there, and Arc 3 has him "away with Eori", which don't fit three years at Fastwater. His answer (2026-12-18):
 > Also for Kibe, let's fill the Gap that he will go to Fast water but it's not gonna be multiple years thing. Neferteri will drag him back not many weeks after to do her bidding as she keeps coming back to repeat some of her cycles... Plus a lost people forget Kibe too so it's the matter that Kibe going to fast water was basically an act by Neferteri for control and letting things cool after using him as escape gost
 
-"6-4" is the Vol 4 chapter and sub numbering of the review; the Moacir 7th meeting at Sanbi Castle is Chapter VI.2 in the Story Chronology.
+"6-4" is the Vol 4 chapter and sub numbering of the review: Chapter VI.2 in the Story Chronology, the meeting at Sanbi Castle, which R3 moves from Moacir 7th to Moacir 17th.
 
 **Already in the World Lore**
 - *Vol 3 (published):* Itagiba sentences Kibe to "ISOLATION AT FASTWATER LIGHTHOUSE FOR THE NEXT THREE YEARS".
@@ -62,7 +62,7 @@ The AI found nothing in the World Lore against it, but noted that Arc 2 has Kibe
 - *Arc #3:* "Huneo stands in as captain, since Kibe is away with Eori." (#301.)
 
 **Applied**
-- *Characters.md › Kibe* (and the abridged text): he is not shipped right away. Through Vol 4 he stays at Sanbi Castle, still running the guards; the Moacir 7th meeting (VI.2) is his last before the wagon takes him to Fastwater, and Itagiba jokes about whether he is ready for the trip. The three years never happen: not many weeks later, Neferteri drags him back to do her bidding. Sending him away was her move for control, letting things cool down after using him as the scapegoat, and by the time he is back most people have forgotten about him. It is one of the cycles she keeps coming back to repeat.
+- *Characters.md › Kibe* (and the abridged text): he is not shipped right away. Through Vol 4 he stays at Sanbi Castle, still running the guards; the Moacir 17th meeting (VI.2) is his last before the wagon takes him to Fastwater, and Itagiba jokes about whether he is ready for the trip. The three years never happen: not many weeks later, Neferteri drags him back to do her bidding. Sending him away was her move for control, letting things cool down after using him as the scapegoat, and by the time he is back most people have forgotten about him. It is one of the cycles she keeps coming back to repeat.
 - That puts him back in Sanbi for Arc 2 and free to be away with Eori in Arc 3, so neither arc changes. Vol 3's sentence stands as said: it is the sentence, not the time he served.
 - *Story Chronology.xlsx, Vol 4:* VI.2 already lists Kibe. Nothing changes there.
 
@@ -86,7 +86,11 @@ The AI found nothing in the World Lore against it, but noted that Arc 2 has Kibe
 - *Story Chronology.xlsx, Vol 4:* III.4 moves from Paulin 106th to Moacir 13th (a Sannday). Nothing else in the row changes.
 - In the Vol 4 text: seven days on the wagons to Likenia, sixteen days at sea, and III.4 opens "Moacir 13th, Sannday! Twenty-five days out of Forway, and sixteen of them at sea."
 
-**Still open:** III.4 now comes after VI.2 (Moacir 7th), VI.3 (Moacir 9th) and the Epilogue (Moacir 11th). Whether those dates move, or III.4 stays where it is in the book as a scene ahead of its time, is his call.
+That put III.4 after VI.2 (Moacir 7th), VI.3 (Moacir 9th) and the Epilogue (Moacir 11th). Asked (2026-12-18): keep those dates, with III.4 as a scene ahead of its time, or move them after Moacir 13th? His answer (2026-12-18):
+> Move them later
+
+- *Story Chronology.xlsx, Vol 4:* VI.2 moves to Moacir 17th, VI.3 to Moacir 19th and the Epilogue to Moacir 21st. That is ten days later each (two weeks of five days), so the two-day spacing and each scene's weekday stay the same: VI.2 on a Tollday, VI.3 on a Gannday (when the embassy is open, Vol 4 Draft 3), the Epilogue on a Freeday. Times and places don't change.
+- In the Vol 4 text: the VI.2 and VI.3 headings read Moacir 17th and Moacir 19th. The Epilogue's text names no date.
 
 ---
 
