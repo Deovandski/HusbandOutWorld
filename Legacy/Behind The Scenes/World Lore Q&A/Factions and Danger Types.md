@@ -4,13 +4,14 @@ On 2026-12-19 Deovandski asked for a new layer on the Interactive World Map, ban
 
 He answered in the chat with the AI. Many answers came with a screenshot of the proposal page with an area circled in black; the comments on #426 say what each circled area was.
 
-There are three kinds of entry:
+There are four kinds of entry:
 
 - **F (factions):** where each faction works, and what changed about the factions themselves.
 - **D (danger):** the danger levels for travellers: bandits, beasts and nature.
 - **R (roads):** a new road on the map.
+- **H (Hash):** the Hash danger type, which replaced beasts (GitHub issue #435).
 
-Every World Lore line added from this file ends with "(See World Lore Q&A › Factions and Danger Types, F#.)" (or D#, R#) so it can be traced back here. The website leaves these pointers out.
+Every World Lore line added from this file ends with "(See World Lore Q&A › Factions and Danger Types, F#.)" (or D#, R#, H#) so it can be traced back here. The website leaves these pointers out.
 
 The layers' data is in `content/world-map.json` (`factions` and `danger`); the World Map page draws them.
 
@@ -38,6 +39,10 @@ The layers' data is in `content/world-map.json` (`factions` and `danger`); the W
 | D6 | Cruros keep the beasts down | Applied |
 | D7 | Every other level, as drawn | Applied |
 | R1 | Triangle to Endlessfog by Sandwich | Applied |
+| H1 | Hash replaces Beasts | Applied |
+| H2 | Land takes its nearest water's band; Tolerideme's cliffs | Applied |
+| H3 | The beasts rulings carry over; Fuhrair is band 2 | Applied |
+| H4 | The barriers, as drawn | Applied |
 
 ---
 
@@ -329,3 +334,78 @@ The AI proposed the road south past Sandwich, along the existing lane, with one 
 **Applied**
 - `content/world-map.json`: circle 269 at {x:2382;y:1797}, and the road Triangle to Endlessfog by Sandwich: 258, 269, 248, 244, 241, 238, 229, 221, 212, 200, 194, 189, 172, 166, 173, 181, 190 (17 circles).
 - The West March route table and *Sinoi the Fisherman* read roads by their two ends, so they keep the northern Triangle to Endlessfog road (15) until they add this one.
+
+---
+
+## H1. Hash replaces Beasts
+
+**Deovandski** (2026-12-19, word for word, GitHub issue #435)
+> Hash bands is not appearing on the map, unless you select water regions first. Actually, hash bands should be removed from region and also remove "Danger Types > Beasts" and instead we create a new "Danger Types > Hash" that display the bands on both water and land zones. Make an artifact proposing this change first
+
+The AI proposed it on a private page: Danger types becomes Bandits, Hash and Nature; Hash shows the water's five bands (1 Most to 5 Rarest) on the water and on the land; the Hash bands option leaves Regions; the levels of beasts go.
+
+**Applied**
+- `content/world-map.json`: the Danger types layer is Bandits, Hash and Nature; the beasts levels are gone from every place and road circle; the Hash bands option is gone from Regions.
+
+---
+
+## H2. Land takes its nearest water's band; Tolerideme's cliffs
+
+**Asked:** Does land take the band of the water nearest to it, measured over land?
+
+**Deovandski's answer** (2026-12-19, word for word)
+> 1) Correct. Only difference here is Tolerideme where its massive cliff right near Hifuna act as a massive wall of so there is no gradual band of Hash but rather a more distinct separation. See attached for the drawing of the cliffs marked in black. Append an internal layer for you to know about it.
+
+**Applied**
+- `content/world-map.json` › `danger` › `hash` › `barriers`: Tolerideme's cliffs, traced from his drawing. Hash doesn't cross them, so the Tolerideme plateau takes the Tolerideme Sea's band 3, with a sharp edge against Hifuna. The barriers are an internal layer: never drawn on the website.
+
+---
+
+## H3. The beasts rulings carry over; Fuhrair is band 2
+
+**Asked:** Do the beasts rulings (D4 to D6) carry over into Hash?
+
+**Deovandski's answer** (2026-12-19, word for word)
+> 2) Carry over. Fuhrair will be at 2 as it is not directly influenced by Hifuna, but rather it has its own Hash issues. I also attached a "mountain" drawing following the base of the mountains as they act as natural barriers.
+
+**Applied**
+- `content/world-map.json` › `danger` › `hash`: the beasts levels he ruled become Hash bands where they differ from the band worked out, Low as band 4 (Rare) and Watch out as band 3 (Sometimes): Forway and its roads, Cruro, Aldemeri, Tastyleaf and 36 road circles.
+- A zone (`zones`): Fuhrair and its pass to Flatland are band 2.
+- The base of the mountains, from his drawing, is a barrier too.
+
+---
+
+## H4. The barriers, as drawn
+
+He then retraced the barriers over several rounds, each on a screenshot of the proposal page (from 2026-12-19, word for word):
+
+> Mostly correct .SouthEast of Tolerideme the placement is wrong. I added more contours south west of the map.
+
+> Few more tweaks on the tolerideme cliff lines (I drew in yellow)
+
+> Few more tweaks on the face of the cliff. I drew in yellow, but if you look at the raw image you can see the base of the cliff and the differences between green and brows
+
+> Few more tweaking on the west side of the cliff
+
+> I also traced the desert, and semi-arid regions for your awareness
+
+> Mountain by forway I retraced the base of the mountain in yellow
+
+> I also retraced the mountains to the south of the map by freeish
+
+> Now can you go ahead and update the bands to also follow the new internal layers we did?
+
+> Near waterfall we need to correct the band (highlited in green)
+
+> good. Another one for you near Fuhrair
+
+> Also near hifuna there are two bands not fully touching each other
+
+**Deovandski's answer** (2026-12-19, word for word)
+> all good. can I merge?
+
+**Applied**
+- `content/world-map.json` › `danger` › `hash`: the barriers (Tolerideme's cliffs; the mountains from Fuhrair down by Forway; the mountains between Blood and Freeish, and the hill by Blood; the south-west edge) and the terrain edges (the Gandew desert's and the semi-arid land's), as he traced them. The desert and semi-arid edges stop the bands too.
+- A water region shapes only its own side of a closed barrier, the side where most of it lies, so Fost Run, which starts at the falls inside the cliffs, gives its band below them (the fix near Waterfall).
+- The website's build works out every band from these and the water regions, and the published `/data/world-map.json` carries each city's and road circle's band for *Sinoi the Fisherman* and the Vraki West March campaign.
+

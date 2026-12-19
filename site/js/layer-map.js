@@ -41,7 +41,7 @@
 // full addresses for its pictures and links, so it works from anywhere; /data/world-map-example.html shows it running).
 // Only load a map from a site you trust: its HTML goes into the page as it is. Options on the tag:
 //   data-on="roads places"       the layers that start on (left out: as the map's own switches say)
-//   data-options="show-numbers"  options that start on: the data-class of a tool's checkbox (show-numbers, is-bands)
+//   data-options="show-numbers"  options that start on: the data-class of a tool's checkbox (show-numbers)
 //   data-without="picker lists"  parts to leave out: the X/Y picker, the lists of every point under the map
 //   data-remember="my-site-map"  keep the reader's layer tree (order, switches, see-through) in local storage under this key,
 //                                for their next visit; left out, nothing is kept. Name the key in your privacy page.
@@ -162,6 +162,12 @@
       Object.keys(s.on || {}).forEach(function (k) {
         var b = tree.querySelector('[data-layer-switch="' + k + '"]') || tree.querySelector('[data-class="' + k + '"]');
         if (b) b.checked = !!s.on[k];
+      });
+      tree.querySelectorAll('input[type="radio"]').forEach(function (r) {   // a kept pick that is gone (Beasts, #435): the default again
+        var set = tree.querySelectorAll('input[name="' + r.name + '"]');
+        if (!Array.prototype.some.call(set, function (x) { return x.checked; })) {
+          set.forEach(function (x) { x.checked = x.defaultChecked; });
+        }
       });
       root.querySelectorAll('.layer-map__tree, .layer-map__kids').forEach(function (ul) {
         var key = ul === tree ? '' : ul.closest('[data-node]').dataset.node;
