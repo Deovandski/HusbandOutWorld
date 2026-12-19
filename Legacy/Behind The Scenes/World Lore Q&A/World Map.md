@@ -609,3 +609,20 @@ Lore Consistency, GitHub issue #308 (follow-up). The lore numbers places that th
 - Still open: the lore names two Freeish farms "Carbeyland" (#2 and #11).
 - The X/Y are a first pass; move them with the X/Y picker if needed.
 
+---
+
+## M23. The road south past Sandwich, and where the circles come from
+
+GitHub issue #429 (from #426, Vraki-West-March-Campaign-D-D#64 and Sinoi-the-fisherman#987). The second Triangle to Endlessfog road (17 circles, by Sandwich) is longer than the northern one (15), so a trip to Endlessfog never takes it. The question was how a player would choose it.
+
+**His answer** (2026-12-19, in the chat): "Sandwich is a village so players don't pick the road, but the destination"
+
+**The count.** The road from Triangle to Sandwich was put to him as #258 … #229, #221, then #268 into the village (9 circles). **His answer** (2026-12-19, in the chat): "269, 248, 244, 241, 238, 229, 221, 268"
+
+**His follow-up** (2026-12-19, in the chat): "And for circles themselves, it's now all handled by code on #husbandOutWorld repo as the source of truth. We no longer rely on the hand drawn circles on the map."
+
+**Applied**
+- `content/world-map.json` › routes: the village road Sandwich to Triangle, **8 circles**, from the village: 268, 221, 229, 238, 241, 244, 248, 269. Circle 258 isn't counted, and 268 is the gap circle into the village, as on Sandwich's other two roads. Each circle touches the next (61 to 71 px apart, as on every other road). Marked "Village roads (2026-12-19)".
+- `decided`: the three rulings above.
+- Circle 269's `art` note and the `_about`: the circles are drawn by code from `content/world-map.json`, their source of truth; the hand-drawn circles on the map's art are no longer relied on.
+- The Vraki West March campaign's route table and Sinoi the Fisherman read the new road from this file.
