@@ -39,6 +39,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P17 | The Fost Lamp: lit with salt water, keeping beasts away anywhere | Applied |
 | P18 | Zico and Kiko are born earlier, so Zico is in the game's 1015 A.G. | Applied |
 | P19 | Bait: what each bait draws, Hotasol Bait at Deltacross, Grubs, and roe as bait | Applied |
+| P20 | Lure Glow Gel: Hotasol glow on a lure | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -763,6 +764,28 @@ How much a bait raises the odds (three times) and lines set with bait are game r
 - The abridged Fauna (`content/bts/World Lore/Fauna.md`): the roe line on the Fihi, Sanbi and Ptaina Fish Roe, with a note in `content/bts/qa`.
 
 **Credit:** the decisions are Deovandski's. Claude wrote the wording.
+
+---
+
+## P20. Lure Glow Gel: Hotasol glow on a lure
+
+The game's issue #966 (Deovandski/Sinoi-the-fisherman#966). The World Lore already has the ingredient: *Fauna.md › Hotasol › Hotasol Glow*, "The belly paste, for night lamps and nari gels", and the Hotasol's own line, "every predator in the river follows the glow straight to dinner". The Nari Gel shops note (P15) names Hotasol glow as an ingredient a customer can bring, but no gel uses it yet.
+
+**Deovandski's decisions** (2026-12-18 and 2026-12-19, his picks from the options the AI offered in the game's chat)
+
+| Asked | His answer |
+|---|---|
+| What should a Hotasol glow gel do? (2026-12-18) | A glowing lure |
+| What should the new Nari Gel be called? (2026-12-19) | Lure Glow Gel (the AI had recommended "Hotasol Glow Gel") |
+
+How much more often the fish bite (twice as often in the game), and the gel's price, are game rules, so they stay in the game repo.
+
+**Applied**
+- *Science - Nari Gels.md*, a new **Lure Glow Gel** entry after Rakuja Gel: made by a Nari Gel shop from ground nari and Hotasol glow, for less when the customer brings the glow; rubbed on a lure, it glows like a courting Hotasol, and at dusk and at night the fish that eat Hotasol (Food Chains: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa) follow it. Inventor, Subversions, Tiers II to IV and Cost are left as "?" for Deovandski.
+- *Fauna.md › Hotasol › Hotasol Glow*, a second line: "A Nari Gel shop grinds it into Lure Glow Gel. (See World Lore Q&A › Sinoi the Fisherman, P20.)"
+- The abridged Science - Nari Gels (`content/bts/World Lore/`) follows.
+
+**Credit:** the gel and its name are Deovandski's. Claude wrote the wording from the lore's own Hotasol lines.
 
 ---
 

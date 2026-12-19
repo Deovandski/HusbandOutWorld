@@ -1464,6 +1464,7 @@
 
     * **Isekai History**  
       * The belly paste, for night lamps and nari gels. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+      * A Nari Gel shop grinds it into Lure Glow Gel. (See World Lore Q&A › Sinoi the Fisherman, P20.)  
 
   * ### **Hotasol Bait**
 
