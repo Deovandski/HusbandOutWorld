@@ -2,7 +2,7 @@
    Markup: layer_map_html() in tools/world_map.py. Script: site/js/layer-map.js.
    Theme it with these custom properties (each has a fallback):
      --layer-map-card, --layer-map-line, --layer-map-ink, --layer-map-muted, --layer-map-accent, --layer-map-warn,
-     --layer-map-ring, --layer-map-marked
+     --layer-map-ring, --layer-map-marked, --layer-map-grip (the layer tree's grip on phones and small windows)
    It needs no other stylesheet: another site copies this file and layer-map.js as they are (see the top of the script). */
 .layer-map { --_card: var(--layer-map-card, #fff); --_line: var(--layer-map-line, #cfd4dc); --_ink: var(--layer-map-ink, #1c2330);
   --_muted: var(--layer-map-muted, #5b6472); --_accent: var(--layer-map-accent, #b0762c); --_warn: var(--layer-map-warn, #8a5a00); color: var(--_ink); }
@@ -88,35 +88,38 @@
 .layer-map__sliders input { accent-color: var(--_accent); width: 1.05rem; height: 1.05rem; margin: 0; }
 .layer-map.is-tree .layer-map__bar { justify-content: flex-end; }
 .layer-map:not(.is-ready) .layer-map__tree-wrap { display: none; }
-/* an upright phone: the tree is a sheet that pulls up from the bottom, its handle always there while the map is in view */
+/* an upright phone: the tree is a sheet that slides up from the bottom (to 80% of the screen), its grip always there while
+   the map is in view. Pull the grip, or tap it */
 @media (max-width: 700px) and (orientation: portrait) {
   .layer-map.is-tree .layer-map__tree-wrap { position: fixed; z-index: 60; left: 0; right: 0; bottom: 0; max-width: none; height: 3.6rem;
-    display: none; flex-direction: column; border: 1px solid var(--_line); border-bottom: 0; border-radius: 1rem 1rem 0 0; background: var(--_card);
-    box-shadow: 0 -8px 24px rgba(0, 0, 0, .4); transition: height .25s ease; }
+    display: none; flex-direction: column; border: 1px solid var(--_line); border-top: 3px solid var(--layer-map-grip, #8b1e24); border-bottom: 0;
+    border-radius: 1rem 1rem 0 0; background: var(--_card); box-shadow: 0 -8px 24px rgba(0, 0, 0, .4); transition: height .25s ease; }
   .layer-map.is-tree.is-in-view .layer-map__tree-wrap { display: flex; }
-  .layer-map.is-tree .layer-map__tree-wrap[data-sheet="half"] { height: 55vh; }
-  .layer-map.is-tree .layer-map__tree-wrap[data-sheet="full"] { height: 88vh; }
-  .layer-map__handle { display: flex; flex: none; flex-direction: column; align-items: center; justify-content: center; gap: .3rem; height: 3.6rem;
-    border: 0; border-radius: 1rem 1rem 0 0; background: transparent; color: var(--_ink); font: inherit; font-weight: 700; cursor: pointer; }
-  .layer-map__handle-bar { width: 2.75rem; height: .3rem; border-radius: 1rem; background: var(--_muted); }
+  .layer-map.is-tree .layer-map__tree-wrap[data-sheet="open"] { height: 80vh; }
+  .layer-map.is-tree .layer-map__tree-wrap.is-pulling { transition: none; }
+  .layer-map__handle { display: flex; flex: none; flex-direction: column; align-items: center; justify-content: center; gap: .35rem; height: 3.6rem;
+    border: 0; border-radius: 1rem 1rem 0 0; background: transparent; color: var(--_ink); font: inherit; font-weight: 700; cursor: grab; touch-action: none; }
+  .layer-map__handle-bar { width: 3.5rem; height: .4rem; border-radius: 1rem; background: var(--layer-map-grip, #8b1e24); }
   .layer-map__handle-n { font-weight: 400; color: var(--_muted); }
   .layer-map__treebox { flex: 1; min-height: 0; max-height: none; border: 0; border-radius: 0; }
-  .layer-map__tree-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* the handle says it */
+  .layer-map__tree-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* the grip says it */
 }
-/* a phone on its side: a panel from the left, with a tab that stays */
-@media (max-height: 540px) and (max-width: 960px) and (orientation: landscape) {
+/* narrower than 1200px otherwise (a tablet, a small window, a phone on its side): a panel from the left, with a tab that stays */
+@media (min-width: 701px) and (max-width: 1199px), (max-width: 1199px) and (orientation: landscape) {
   .layer-map.is-tree .layer-map__tree-wrap { position: fixed; z-index: 60; top: 0; bottom: 0; left: 0; width: 2.75rem; max-width: none;
     display: none; flex-direction: row-reverse; border-right: 1px solid var(--_line); background: var(--_card); box-shadow: 8px 0 24px rgba(0, 0, 0, .4);
     transition: width .25s ease; }
   .layer-map.is-tree.is-in-view .layer-map__tree-wrap { display: flex; }
-  .layer-map.is-tree .layer-map__tree-wrap[data-sheet="full"], .layer-map.is-tree .layer-map__tree-wrap[data-sheet="half"] { width: 21rem; }
+  .layer-map.is-tree .layer-map__tree-wrap[data-sheet="open"] { width: min(22rem, 90vw); }
   .layer-map__tree-wrap[data-sheet="peek"] .layer-map__treebox { display: none; }
   .layer-map__handle { display: flex; flex: none; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; width: 2.75rem;
-    border: 0; border-left: 1px solid var(--_line); background: transparent; color: var(--_ink); font: inherit; font-weight: 700; cursor: pointer; writing-mode: vertical-rl; }
-  .layer-map__handle-bar { width: .3rem; height: 2.75rem; border-radius: 1rem; background: var(--_muted); }
+    border: 0; border-left: 3px solid var(--layer-map-grip, #8b1e24); background: transparent; color: var(--_ink); font: inherit; font-weight: 700;
+    cursor: pointer; writing-mode: vertical-rl; }
+  .layer-map__handle-bar { width: .4rem; height: 3.5rem; border-radius: 1rem; background: var(--layer-map-grip, #8b1e24); }
   .layer-map__handle-n { font-weight: 400; color: var(--_muted); }
   .layer-map__treebox { flex: 1; min-width: 0; max-height: none; border: 0; border-radius: 0; }
   .layer-map__tree-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .layer-map.is-tree .layer-map__stage { padding-inline-start: 2.75rem; }   /* the tab never covers the map's edge */
 }
 
 /* the map: a frame that scrolls, and a picture as wide as the zoom says */

@@ -20,8 +20,9 @@
 //   data-start="0.6,0.5"   on the map: where a phone's closer first view is centred, as fractions of the picture
 //   the layer tree (#432): when the map's layers come in groups, layer_map_html() writes .layer-map__tree: groups and
 //                          layers to switch, reorder (drag the grip, Alt+Up/Down, or the ⋯ menu; higher is drawn on top),
-//                          make see-through, find, and keep (data-remember="key" on the map). On a phone held upright it's
-//                          a sheet that pulls up from the bottom; on its side, a panel from the left
+//                          make see-through, find, and keep (data-remember="key" on the map). On an upright phone it's a
+//                          sheet that slides up from the bottom (to 80% of the screen); elsewhere under 1200px, a panel
+//                          from the left with a tab
 //   data-sub-open="name"   inside a panel: opens the sub map called name (a city map, issue #219). A sub map is another
 //                          layer map in <dialog class="layer-map-sub" data-for="<this map's data-uid>" data-sub="name">,
 //                          right after this map in the markup (layer_map_html(subs=…) writes it). It is set up the first
@@ -269,17 +270,47 @@
         drawOrder(); apply();
       });
     }
-    if (wrap) {   // on a phone: a sheet from the bottom (upright) or a panel from the left (on its side), shown while the map is in view
+    if (wrap) {   // narrower than 1200px: an upright phone's sheet from the bottom, else a panel from the left; shown while the map is in view
       var handle = wrap.querySelector('[data-handle]');
-      var STOPS = ['peek', 'half', 'full'];
-      handle.addEventListener('click', function () {
-        var side = window.matchMedia('(orientation: landscape)').matches;
-        var next = side ? (wrap.dataset.sheet === 'peek' ? 'full' : 'peek') : STOPS[(STOPS.indexOf(wrap.dataset.sheet) + 1) % STOPS.length];
-        wrap.dataset.sheet = next;
-        handle.setAttribute('aria-expanded', next === 'peek' ? 'false' : 'true');
-        handle.setAttribute('aria-label', next === 'full' ? handle.dataset.lower : handle.dataset.raise);
+      var sheetMode = window.matchMedia('(max-width: 700px) and (orientation: portrait)');
+      function setSheet(open) {
+        wrap.dataset.sheet = open ? 'open' : 'peek';
+        wrap.style.height = '';
+        handle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        handle.setAttribute('aria-label', open ? handle.dataset.lower : handle.dataset.raise);
+      }
+      var pull = null, pulled = false;   // the sheet follows a finger (or mouse) on its grip, then settles open (80%) or closed
+      handle.addEventListener('pointerdown', function (e) {
+        if (!sheetMode.matches) return;
+        pull = { y: e.clientY, h: wrap.getBoundingClientRect().height, t: Date.now() };
+        pulled = false;
+        try { handle.setPointerCapture(e.pointerId); } catch (x) { /* fine without */ }
       });
-      handle.setAttribute('aria-label', handle.dataset.raise);
+      handle.addEventListener('pointermove', function (e) {
+        if (!pull) return;
+        var dy = pull.y - e.clientY;
+        if (Math.abs(dy) > 6) pulled = true;
+        if (!pulled) return;
+        var peek = handle.getBoundingClientRect().height, top = window.innerHeight * 0.8;
+        wrap.classList.add('is-pulling');
+        wrap.style.height = Math.max(peek, Math.min(top, pull.h + dy)) + 'px';
+      });
+      function letGo(e) {
+        if (!pull) return;
+        var p = pull; pull = null;
+        wrap.classList.remove('is-pulling');
+        if (!pulled) return;
+        var h = wrap.getBoundingClientRect().height, peek = handle.getBoundingClientRect().height, top = window.innerHeight * 0.8;
+        var speed = (p.y - e.clientY) / Math.max(1, Date.now() - p.t);   // px per ms, up is positive: a flick decides
+        setSheet(Math.abs(speed) > 0.5 ? speed > 0 : h > (peek + top) / 2);
+      }
+      handle.addEventListener('pointerup', letGo);
+      handle.addEventListener('pointercancel', letGo);
+      handle.addEventListener('click', function () {
+        if (pulled) { pulled = false; return; }   // that was a pull, not a tap
+        setSheet(wrap.dataset.sheet !== 'open');
+      });
+      setSheet(false);
       if ('IntersectionObserver' in window) {
         new IntersectionObserver(function (es) { root.classList.toggle('is-in-view', es[0].isIntersecting); }, { threshold: 0.05 })
           .observe(scroll);

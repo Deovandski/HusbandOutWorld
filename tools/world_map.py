@@ -96,8 +96,8 @@ def layer_tree_html(uid, layers, words):
     'target' is a CSS selector for what it shows, when that isn't [data-layer="<id>"]; 'swatch' a colour for the key), or
     {'class', 'title', 'on'} for an option (a class on the map, like show-numbers). A group is {'id', 'title', 'on',
     'open', 'items': [...]} ('pick': true makes its items one-at-a-time, like Bandits / Beasts / Nature); a group's switch
-    is a layer switch too. On a phone held upright the tree is a sheet that pulls up from the bottom; on its side, a panel
-    from the left."""
+    is a layer switch too. Under 1200px wide it leaves the page: on an upright phone a sheet that slides up from the bottom
+    (to 80% of the screen), elsewhere a panel from the left with a tab."""
     w = words
 
     def node(it, group=None):
