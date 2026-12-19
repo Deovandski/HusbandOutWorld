@@ -101,6 +101,8 @@ A really old village in the middle of nowhere. There's a fair amount of inbreedi
 
 A village near Flatland, where a bandit group used broken weapons in their attacks, until adventurers flattened them a long time ago.
 
+The bandits of Broken Tip weren't even that special or big, but adventurers still gloat about it to this day that it became public knowledge. In their day they worked Flatland, Sundeath and the roads into Forway.
+
 ![][image12]
 
 # Bahyum
@@ -196,6 +198,8 @@ A village under Tolerideme's "protection", acting like an extension of the kingd
 # Totame
 
 A village under Tolerideme's "protection", acting like an extension of the kingdom.
+
+Totame was the Fallen Tree's HQ, until Forway took it over. The Fallen Tree are still a presence in the Tolerideme region and Tastyleaf.
 
 ![][image15]
 

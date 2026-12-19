@@ -284,7 +284,8 @@
 # **Broken Tip**
 
 * **Isekai History**  
-  * Village close to Flatland where a bandit group used broken weapons to perform assaults. That is, until it got flattened by adventurers a long time ago.
+  * Village close to Flatland where a bandit group used broken weapons to perform assaults. That is, until it got flattened by adventurers a long time ago.  
+  * The bandits of Broken Tip were not even that special or big, but adventurers still gloat about it to this day that it became public knowledge. In their day they worked Flatland, Sundeath and the roads into Forway. (See World Lore Q&A › Factions and Danger Types, F9.)
 
 * ## **Food/Drink**
 
@@ -527,7 +528,8 @@
 # **Totame**
 
 * **Isekai History**  
-  * A village under the “protection” of Tolerideme. Acts like an extended version of the kingdom.
+  * A village under the “protection” of Tolerideme. Acts like an extended version of the kingdom.  
+  * Totame was the Fallen Tree’s HQ, until Forway took it over. The Fallen Tree are still a presence in the Tolerideme region and Tastyleaf. (See World Lore Q&A › Factions and Danger Types, F4.)
 
 * ## **Food/Drink**
 

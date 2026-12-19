@@ -14,7 +14,7 @@ Laura Forway White-Bell's faction (see Characters). Red Winga has a strong sense
 
 **Upkeep:** upper-class by design. That's how Laura attracts high-interest clients and extracts information to sell on the black market or hold as blackmail. A sick worker is healed and put back to work. Hired mercenaries aren't members and don't wear the choker; they carry a metallic square badge stamped with Red Winga.
 
-**Area of operation:** in Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. Their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with.
+**Area of operation:** in Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. Their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with. On the map they're a presence in the cities and kingdoms: heavy in Forway and Flatland, medium in Freeish and Deltacross, some in Sanbi and the other cities, little in Endlessfog, barely any in Tastyleaf, and none in Gandew, Fuhrair, Cruro or Ganyrami.
 
 **Recruitment:** they "recruit" Wozefaries by acquiring them in the desert before the Flatland people do, or pick young humans who are hired by a proxy of their own will. They're raised inside the proxy's business (brothels, flower shops, etc.), and when they come of age, Laura gives them contracts to sign. Then the proxy and the Madam decide whether each becomes an Agent or an Entertainer, depending on how much they trust them and whether they'd fit Laura's other "business" endeavors. All agents are raised through the proxies, and anyone who disobeys the proxy or Laura is forced into "entertainment" and dirty jobs. Young people are lured in by all kinds of promises, especially a richer life. After working very loyally as an entertainer, someone might be promoted to proxy; some agents become proxies too.
 
@@ -27,11 +27,17 @@ Laura Forway White-Bell's faction (see Characters). Red Winga has a strong sense
 | Agent | Infiltrates other places to gather information, manipulate, steal | Arukia Long-Bridge, and 10+ |
 | Entertainer | Sex, gathering information, etc. | Katsuki Flatland, Katsumi Flatland, and 80+ |
 
-# Pussy Power
+# PPs (formerly Pussy Power)
 
 Guilds of women adventurers who banded together into a super guild to help each other out. But with too many chefs in the kitchen, things quickly turn to shit. Forway hasn't put them on the wanted list like the Bagarisa Brothers; only the minority that apparently grew too empowered, disturbing the peace and acting as if they were Forway guards. They mostly help women and children they see in harm's way, but sometimes misjudge the situation and cause unnecessary grief, like beating a father to a pulp after his child said something stupid about not getting the promised candy.
 
-**Area of operation:** decentralized.
+The PPs, once Pussy Power, went through a rebranding, a mix of politics and drama, after the infighting got really big; Pussy Power belongs to the old name. The insignia above is the official one. Their old insignia, below, is from when they were at their peak size, before the infighting got really big.
+
+**Old insignia (Pussy Power):**
+
+![][image2]
+
+**Area of operation:** decentralized. On the map, wherever Black Magina, the Blue Wozens, Hidden Soreno, the Triangle Lovers and the Wood People are, and from Forway to Flatland.
 
 **Recruitment:** woman to woman.
 
@@ -43,7 +49,7 @@ Guilds of women adventurers who banded together into a super guild to help each 
 
 Magina (a drug that's smoked) is how they got into the black market business; they then expanded naturally into banned nari gels to diversify, and they're the best-known faction behind Mind Enabler, which Forway banned. They're criminals, but they're not stupid. They rose to "success" by never killing anyone: all their attacks are carried out with nari gels, using Magina to put everyone to sleep. They hold firmly to never killing anyone, no matter how problematic the person is. They run on a franchise model, to keep a constant supply and stop other gangs from supplying Magina.
 
-**Area of operation:** the Freeish outskirts.
+**Area of operation:** the Freeish outskirts. On the map, a band of woods from Freeish to Forway, hugging the mountains west of Forway down to the shores by the river, and reaching half-way towards Sanbi.
 
 **Recruitment:** mostly villagers looking for more money in life.
 
@@ -55,7 +61,7 @@ Magina (a drug that's smoked) is how they got into the black market business; th
 
 Once a famous guild of Wood People killers, it fell apart when some bad Wood Yabuca (apples) joined and steered it into banditry. Adventurers went after their heads, and they now seem disbanded, though some say otherwise. They act like the Blue Wozens but blame the Wood People instead, and their motive is simply easy money, not revenge. They often harass villagers for protection money against the Wood People, or deliberately set the Wood People on the village to attack it mindlessly. The name is ironic on purpose: a guild of Wood People killers that now lives off the Wood People.
 
-**Area of operation:** mostly Tolerideme to Forway.
+**Area of operation:** mostly Tolerideme to Forway. On the map, from Tolerideme reaching into Forway, plus Bahyum Castle, whose bandits are folded under them.
 
 **Recruitment:** bandit-to-bandit word of mouth.
 
@@ -67,7 +73,7 @@ Once a famous guild of Wood People killers, it fell apart when some bad Wood Yab
 
 Brothers who lost their families to bandits from another faction and became vigilantes. Their belief in "guilty until proven innocent" goes against Forway Law, so they're always on the run.
 
-**Area of operation:** all over, seeking out injustices and solving them with their bare fists.
+**Area of operation:** all over, seeking out injustices and solving them with their bare fists. On the map, the whole south, Sundeath included, and into Forway.
 
 **Recruitment:** bars, and people who lost family to bandits.
 
@@ -79,7 +85,7 @@ Brothers who lost their families to bandits from another faction and became vigi
 
 Three small bandit groups in Triangle City joined forces to control the city from the shadows, which worked, given the city's shady past. They're few compared to the city's size, but they work hand in hand with city officials to keep as tight a grip as possible on people's opinions and actions.
 
-**Area of operation:** Triangle City.
+**Area of operation:** Triangle City. On the map, Triangle City's underbelly.
 
 **Recruitment:** bandit to bandit, or exceptionally well-behaved citizens.
 
@@ -91,7 +97,7 @@ Three small bandit groups in Triangle City joined forces to control the city fro
 
 Ex-adventurers who fell from grace after growing fed up with the Adventurer's guild's predatory revival fees. They turned to banditry, targeting Forway treasuries specifically. Most of their attempts so far were uncovered or fought off, and the ex-adventurers who were caught were tortured in hidden places. The rest are on the run, surviving day to day by targeting Forway guards and any small Forway fish they can sink their teeth into.
 
-**Area of operation:** on the run.
+**Area of operation:** on the run. Their old HQ was Totame, until Forway took it over, and they're still a presence in the Tolerideme region and Tastyleaf.
 
 **Recruitment:** adventurer to adventurer.
 
@@ -103,7 +109,7 @@ Ex-adventurers who fell from grace after growing fed up with the Adventurer's gu
 
 A group of fat men who turned to banditry for extra beer money. They were mocked and brought to justice on their first heist. Other bandit groups now use the name to move around more easily, using the joke as cover for their conversations and plans, while officials are still trying to work out how many impersonating groups there are and how they differ.
 
-**Area of operation:** local, depending on the impersonating group.
+**Area of operation:** local, depending on the impersonating group. On the map, as Beer Balls (and alike): the Deltacross trails, the Ganyrami ruins, the Aldemeri plains down the paths to the upper part of Triangle's island (not into Triangle City), the sea routes from the island to Endlessfog, and Tastyleaf. Nothing in Cruro.
 
 **Recruitment:** bandit to bandit, or bars.
 
@@ -115,7 +121,7 @@ A group of fat men who turned to banditry for extra beer money. They were mocked
 
 Created by "the boss": see Kozaku Forway.
 
-**Area of operation:** around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises.
+**Area of operation:** around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises. On the map, the wilds between Forway and Sanbi: alongside Deltacross and up its river, the shore towards Sanbi, and north of Sanbi along the cliff and the river by Waterfall.
 
 **Recruitment:** mostly bandits who know other bandits.
 
@@ -132,7 +138,7 @@ Created by "the boss": see Kozaku Forway.
 
 Built by a small group of Forway's richest people to do all kinds of crazy deeds in the background, especially to curb their enemies' success without leaving a paper or blood trail: a way around the bureaucracy and those in power. They're slow to plan and act, but extremely precise when they strike.
 
-**Area of operation:** from Forway throughout the rest of the kingdoms, through their agents.
+**Area of operation:** from Forway throughout the rest of the kingdoms, through their agents. On the map, they act out of Forway, and Flatland's bandit guilds are folded under them.
 
 **Recruitment:** the rich aristocrats' most trusted people are enrolled as Sorenos.
 
@@ -152,7 +158,7 @@ It was started by three Sapphire adventurers and has since grown to include a co
 
 To most people, they're an urban legend. The core members are few and far between, but they still have pull through the Forway ranks. If you're under their gaze, you can disappear without a trace and never be seen again. Some of what people blame on them is true; some is wrongly pinned on them.
 
-**Area of operation:** all regions, since Sapphires are accepted everywhere.
+**Area of operation:** all regions, since Sapphires are accepted everywhere. On the map, a small presence in Old Fuhrair, Fuhrair, Flatland and Forway.
 
 **Recruitment:** only trustworthy Sapphire adventurers.
 
