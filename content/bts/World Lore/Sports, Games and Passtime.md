@@ -138,3 +138,7 @@ Common in Forway City. Theaters recreate novels or tell entirely different stori
 # Tourism
 
 Usually for adventurers or richer folks: exploring points of interest in different cities and enjoying the scenery.
+
+# Keeping Fish
+
+People keep live fish at home to look at: a barrel of water at first, then a bigger barrel, and a glass tank for those who can afford one. Some build ponds for their fish too.

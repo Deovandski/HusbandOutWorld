@@ -40,6 +40,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P18 | Zico and Kiko are born earlier, so Zico is in the game's 1015 A.G. | Applied |
 | P19 | Bait: what each bait draws, Hotasol Bait at Deltacross, Grubs, and roe as bait | Applied |
 | P20 | Lure Glow Gel: Hotasol glow on a lure | Applied |
+| P21 | Keeping fish at home: barrels, glass tanks and ponds | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -786,6 +787,27 @@ How much more often the fish bite (twice as often in the game), and the gel's pr
 - The abridged Science - Nari Gels (`content/bts/World Lore/`) follows.
 
 **Credit:** the gel and its name are Deovandski's. Claude wrote the wording from the lore's own Hotasol lines.
+
+---
+
+## P21. Keeping fish at home: barrels, glass tanks and ponds
+
+The game's issue #951 (Deovandski/Sinoi-the-fisherman#951): Sinoi keeps the fish he catches alive at home for Itanema to look at. The World Lore had no fish tanks.
+
+**Deovandski's decisions** (2026-12-19, his pick and his words in the game's chat)
+
+| Asked | His answer |
+|---|---|
+| What does Sinoi keep live fish in at home in Sanbi? | Water barrel, then tank: it starts as a barrel of water, upgrades are bigger barrels, then a glass tank (the option the AI recommended) |
+| Should the water barrel and tank go into the World Lore? | "yes for #951, including some people building ponds for fish too." |
+
+The sizes, prices and how happy a full tank makes Itanema are game rules, so they stay in the game repo.
+
+**Applied**
+- *Sports, Games and Passtime.md*, a new Passtime entry, **Keeping Fish**, after Tourism: people keep live fish at home to look at, a barrel of water at first, then a bigger barrel, and a glass tank for those who can afford one; some build ponds for their fish too.
+- The abridged Sports, Games and Passtime (`content/bts/World Lore/`) follows.
+
+**Credit:** keeping fish at home, the barrels and tanks, and the ponds are Deovandski's. Claude wrote the wording.
 
 ---
 
