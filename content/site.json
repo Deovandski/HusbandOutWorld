@@ -864,6 +864,7 @@
   "saves": [
     {"key": "hoow", "label": "Settings", "holds": "Public or Behind The Scenes, language, theme, text size, Vraki mode"},
     {"key": "hoow-webcomic", "label": "Webcomic", "holds": "the episode you were reading and the ones you finished"},
+    {"key": "hoow-world-map", "label": "Interactive World Map", "holds": "the layers you switched on, their order and how see-through each is"},
     {"key": "hoow-territory-snipping", "label": "Territory Snipping", "holds": "rounds won, lost and drawn, best score", "game": true},
     {"key": "hoow-minari", "label": "Minari", "holds": "matches won, lost and drawn against each opponent", "game": true},
     {"key": "hoow-picture-quiz", "label": "What in the World Is That?", "holds": "best score, games played", "game": true},

@@ -18,6 +18,10 @@
 //   data-picker-line='"cx": {x}, "cy": {y}'   on the map: what the X/Y picker gives ({x} and {y} filled in); left out,
 //                          a whole line for content/world-map.json's "places"
 //   data-start="0.6,0.5"   on the map: where a phone's closer first view is centred, as fractions of the picture
+//   the layer tree (#432): when the map's layers come in groups, layer_map_html() writes .layer-map__tree: groups and
+//                          layers to switch, reorder (drag the grip, Alt+Up/Down, or the ⋯ menu; higher is drawn on top),
+//                          make see-through, find, and keep (data-remember="key" on the map). On a phone held upright it's
+//                          a sheet that pulls up from the bottom; on its side, a panel from the left
 //   data-sub-open="name"   inside a panel: opens the sub map called name (a city map, issue #219). A sub map is another
 //                          layer map in <dialog class="layer-map-sub" data-for="<this map's data-uid>" data-sub="name">,
 //                          right after this map in the markup (layer_map_html(subs=…) writes it). It is set up the first
@@ -38,6 +42,8 @@
 //   data-on="roads places"       the layers that start on (left out: as the map's own switches say)
 //   data-options="show-numbers"  options that start on: the data-class of a tool's checkbox (show-numbers, is-bands)
 //   data-without="picker lists"  parts to leave out: the X/Y picker, the lists of every point under the map
+//   data-remember="my-site-map"  keep the reader's layer tree (order, switches, see-through) in local storage under this key,
+//                                for their next visit; left out, nothing is kept. Name the key in your privacy page.
 // A page drawn by script calls LayerMap.mountAll(container) after adding the tag, or LayerMap.load(el, url), which
 // returns a promise. When the map is in, the tag gets the event "layer-map:ready".
 //
@@ -71,27 +77,219 @@
     var picker = root.querySelector('[data-picker]');
     var zoom = 1, selected = null, dragged = false;
 
-    // ---- layers
+    // ---- layers: switches (a row of them, or the layer tree of #432: groups, order, see-through, find, remember)
+    var tree = root.querySelector('.layer-map__tree');
+    var wrap = root.querySelector('.layer-map__tree-wrap');
+    var store = root.dataset.remember || '';
     function needs() {
       root.querySelectorAll('[data-needs]').forEach(function (el) {
         el.hidden = root.classList.contains('hide-' + el.dataset.needs);
       });
     }
-    root.querySelectorAll('[data-layer-switch]').forEach(function (box) {
-      function apply() { root.classList.toggle('hide-' + box.dataset.layerSwitch, !box.checked); needs(); }
-      box.addEventListener('change', apply);
-      apply();
-    });
-    root.querySelectorAll('[data-class]').forEach(function (box) {
-      function apply() {
-        if (box.type !== 'radio') { root.classList.toggle(box.dataset.class, box.checked); return; }
-        root.querySelectorAll('input[type="radio"][data-class]').forEach(function (other) {   // one of a set: only the picked one's class
-          if (other.name === box.name) root.classList.toggle(other.dataset.class, other.checked);
+    function groupBox(el) {   // the switch of the group an item is in, if any
+      var g = el.closest('.layer-map__group');
+      return g ? g.querySelector('[data-group]') : null;
+    }
+    function targets(box) {   // what a layer switch shows: its data-target, else [data-layer="<id>"] (inside the picture)
+      var sel = box.dataset.target || '[data-layer="' + box.dataset.layerSwitch + '"]';
+      return inner.querySelectorAll(sel);
+    }
+    function apply() {
+      root.querySelectorAll('[data-layer-switch]').forEach(function (box) {
+        var g = box.hasAttribute('data-group') ? null : groupBox(box);
+        var on = box.checked && (!g || g.checked);
+        root.classList.toggle('hide-' + box.dataset.layerSwitch, !on);
+        targets(box).forEach(function (el) { if (on) el.removeAttribute('data-off'); else el.setAttribute('data-off', ''); });
+      });
+      root.querySelectorAll('[data-class]').forEach(function (box) {
+        var g = groupBox(box);
+        if (box.type === 'radio') root.classList.toggle(box.dataset.class, box.checked);
+        else root.classList.toggle(box.dataset.class, box.checked && (!g || g.checked));
+      });
+      needs();
+      if (tree) tally();
+    }
+    function tally() {   // "2 of 3" beside each group, the picked one in a pick group, the count on the phone's handle
+      var shown = 0;
+      tree.querySelectorAll('.layer-map__group').forEach(function (g) {
+        var boxes = g.querySelectorAll('.layer-map__kids input[data-layer-switch], .layer-map__kids input[data-class]');
+        var on = 0, picked = '';
+        boxes.forEach(function (b) { if (b.checked) { on++; picked = b.closest('label').textContent.trim(); } });
+        var t = g.querySelector('.layer-map__tally');
+        if (t) { t.textContent = g.classList.contains('is-pick') ? picked : on + ' / ' + boxes.length; t.dir = g.classList.contains('is-pick') ? 'auto' : 'ltr'; }
+        if (g.querySelector('[data-group]').checked) shown += on;
+      });
+      var n = root.querySelector('.layer-map__handle-n');
+      if (n) n.textContent = '· ' + shown + ' ' + n.dataset.onWord;
+    }
+    function opacity(key, v) {
+      root.querySelectorAll('[data-opacity="' + key + '"]').forEach(function (r) {
+        r.value = v;
+        var o = r.parentNode.querySelector('output');
+        if (o) o.textContent = v + '%';
+      });
+      var box = root.querySelector('[data-layer-switch="' + key + '"]');
+      if (box) targets(box).forEach(function (el) { el.style.opacity = v >= 100 ? '' : String(v / 100); });
+    }
+    function drawOrder() {   // higher in the tree is drawn on top: sort each set of sibling layers in the picture
+      if (!tree) return;
+      var rank = {}, n = 0;
+      tree.querySelectorAll('[data-node]').forEach(function (li) { rank[li.dataset.node] = n++; });
+      var parents = [];
+      inner.querySelectorAll('svg [data-layer]').forEach(function (el) { if (parents.indexOf(el.parentNode) < 0) parents.push(el.parentNode); });
+      parents.forEach(function (par) {
+        Array.prototype.filter.call(par.children, function (c) { return c.dataset && rank[c.dataset.layer] != null; })
+          .sort(function (a, b) { return rank[b.dataset.layer] - rank[a.dataset.layer]; })
+          .forEach(function (c) { par.appendChild(c); });
+      });
+    }
+    function save() {
+      if (!store || !tree) return;
+      var s = { on: {}, order: {}, op: {}, shut: {}, sliders: root.classList.contains('show-sliders') };
+      root.querySelectorAll('.layer-map__tree input[data-layer-switch], .layer-map__tree input[data-class]').forEach(function (b) {
+        s.on[b.dataset.layerSwitch || b.dataset.class] = b.checked;
+      });
+      root.querySelectorAll('.layer-map__tree, .layer-map__kids').forEach(function (ul) {
+        var key = ul === tree ? '' : ul.closest('[data-node]').dataset.node;
+        s.order[key] = Array.prototype.map.call(ul.children, function (li) { return li.dataset.node; });
+      });
+      root.querySelectorAll('.layer-map__more [data-opacity]').forEach(function (r) { if (+r.value < 100) s.op[r.dataset.opacity] = +r.value; });
+      tree.querySelectorAll('.layer-map__group').forEach(function (g) { s.shut[g.dataset.node] = g.hasAttribute('data-shut'); });
+      try { localStorage.setItem(store, JSON.stringify(s)); } catch (e) { /* private mode: nothing kept */ }
+    }
+    function load(s) {
+      Object.keys(s.on || {}).forEach(function (k) {
+        var b = tree.querySelector('[data-layer-switch="' + k + '"]') || tree.querySelector('[data-class="' + k + '"]');
+        if (b) b.checked = !!s.on[k];
+      });
+      root.querySelectorAll('.layer-map__tree, .layer-map__kids').forEach(function (ul) {
+        var key = ul === tree ? '' : ul.closest('[data-node]').dataset.node;
+        (s.order && s.order[key] || []).forEach(function (id) {
+          var li = Array.prototype.find.call(ul.children, function (x) { return x.dataset.node === id; });
+          if (li) ul.appendChild(li);
         });
-      }
-      box.addEventListener('change', apply);
-      if (box.type === 'radio' && box.checked) apply();
+      });
+      Object.keys(s.op || {}).forEach(function (k) { opacity(k, s.op[k]); });
+      Object.keys(s.shut || {}).forEach(function (k) { var g = tree.querySelector('.layer-map__group[data-node="' + k + '"]'); if (g) shut(g, s.shut[k]); });
+      sliders(!!s.sliders);
+    }
+    function shut(g, closed) {
+      g.toggleAttribute('data-shut', closed);
+      var c = g.querySelector('[data-caret]');
+      if (c) c.setAttribute('aria-expanded', closed ? 'false' : 'true');
+    }
+    function sliders(on) {
+      root.classList.toggle('show-sliders', on);
+      var b = root.querySelector('[data-sliders]');
+      if (b) b.checked = on;
+    }
+    function move(li, d) {   // one step up (-1) or down (1) among its siblings
+      var sib = d < 0 ? li.previousElementSibling : li.nextElementSibling;
+      if (!sib) return;
+      li.parentNode.insertBefore(li, d < 0 ? sib : sib.nextElementSibling);
+      drawOrder(); save();
+    }
+    var defaults = null;
+    if (tree) {
+      defaults = [];
+      root.querySelectorAll('.layer-map__tree, .layer-map__kids').forEach(function (ul) { defaults.push([ul, Array.prototype.slice.call(ul.children)]); });
+      var kept = null;
+      try { kept = store && JSON.parse(localStorage.getItem(store) || 'null'); } catch (e) { kept = null; }
+      if (kept) load(kept);
+      var note = root.querySelector('.layer-map__kept');
+      if (note) note.hidden = !store;
+      tree.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (!b) return;
+        var li = b.closest('[data-node]');
+        if (b.hasAttribute('data-caret')) { shut(li, !li.hasAttribute('data-shut')); save(); }
+        else if (b.hasAttribute('data-step')) { move(li, +b.dataset.step); b.focus(); }
+        else if (b.hasAttribute('data-solo')) {   // only this layer: its group alone, and in it this one alone
+          var mine = li.closest('.layer-map__group');
+          tree.querySelectorAll('[data-group]').forEach(function (g) { g.checked = g.closest('.layer-map__group') === mine; });
+          (mine || tree).querySelectorAll('input[data-layer-switch]:not([data-group])').forEach(function (x) { x.checked = x.closest('[data-node]') === li; });
+          apply(); save();
+        }
+      });
+      tree.addEventListener('keydown', function (e) {   // Alt+Up / Alt+Down on a grip moves it
+        var b = e.target.closest('[data-grip]');
+        if (!b || !e.altKey || (e.key !== 'ArrowUp' && e.key !== 'ArrowDown')) return;
+        e.preventDefault();
+        move(b.closest('[data-node]'), e.key === 'ArrowUp' ? -1 : 1);
+        b.focus();
+      });
+      var dragging = null;   // drag a grip to reorder (a mouse; a phone uses the ⋯ menu's Move up / Move down)
+      tree.addEventListener('pointerdown', function (e) { var b = e.target.closest('[data-grip]'); if (b) b.closest('[data-node]').draggable = true; });
+      tree.addEventListener('dragstart', function (e) {
+        dragging = e.target.closest && e.target.closest('[data-node]');
+        if (!dragging || !dragging.draggable) { dragging = null; return; }
+        e.dataTransfer.effectAllowed = 'move';
+        try { e.dataTransfer.setData('text/plain', dragging.dataset.node); } catch (x) { /* old browsers */ }
+        dragging.classList.add('is-dragged');
+      });
+      tree.addEventListener('dragover', function (e) {
+        var over = dragging && e.target.closest('[data-node]');
+        while (over && over.parentNode !== dragging.parentNode) over = over.parentNode.closest('[data-node]');
+        if (!over || over === dragging) return;
+        e.preventDefault();
+        var r = over.getBoundingClientRect();
+        over.parentNode.insertBefore(dragging, e.clientY < r.top + r.height / 2 ? over : over.nextElementSibling);
+      });
+      tree.addEventListener('dragend', function () {
+        if (!dragging) return;
+        dragging.classList.remove('is-dragged'); dragging.draggable = false; dragging = null;
+        drawOrder(); save();
+      });
+      tree.addEventListener('input', function (e) {
+        if (e.target.dataset.opacity) { opacity(e.target.dataset.opacity, +e.target.value); save(); }
+      });
+      var find = root.querySelector('[data-tree-find]');
+      if (find) find.addEventListener('input', function () {   // keep the layers (and groups) whose name has the words
+        var q = find.value.trim().toLowerCase();
+        tree.classList.toggle('is-finding', !!q);
+        tree.querySelectorAll('.layer-map__group').forEach(function (g) {
+          var title = g.querySelector('.layer-map__node--group').textContent.toLowerCase(), any = false;
+          g.querySelectorAll('.layer-map__leaf').forEach(function (li) {
+            var hit = !q || title.indexOf(q) >= 0 || li.textContent.toLowerCase().indexOf(q) >= 0;
+            li.hidden = !hit; any = any || hit;
+          });
+          g.hidden = !any;
+        });
+      });
+      var sl = root.querySelector('[data-sliders]');
+      if (sl) sl.addEventListener('change', function () { sliders(sl.checked); save(); });
+      var reset = root.querySelector('[data-tree-reset]');
+      if (reset) reset.addEventListener('click', function () {
+        root.querySelectorAll('.layer-map__tree-wrap input[data-default]').forEach(function (b) { b.checked = b.dataset.default === '1'; });
+        defaults.forEach(function (d) { d[1].forEach(function (li) { d[0].appendChild(li); }); });
+        root.querySelectorAll('.layer-map__more [data-opacity]').forEach(function (r) { opacity(r.dataset.opacity, 100); });
+        tree.querySelectorAll('.layer-map__group').forEach(function (g) { shut(g, !g.hasAttribute('data-open-default')); });
+        sliders(false);
+        try { if (store) localStorage.removeItem(store); } catch (e) { /* nothing kept anyway */ }
+        drawOrder(); apply();
+      });
+    }
+    if (wrap) {   // on a phone: a sheet from the bottom (upright) or a panel from the left (on its side), shown while the map is in view
+      var handle = wrap.querySelector('[data-handle]');
+      var STOPS = ['peek', 'half', 'full'];
+      handle.addEventListener('click', function () {
+        var side = window.matchMedia('(orientation: landscape)').matches;
+        var next = side ? (wrap.dataset.sheet === 'peek' ? 'full' : 'peek') : STOPS[(STOPS.indexOf(wrap.dataset.sheet) + 1) % STOPS.length];
+        wrap.dataset.sheet = next;
+        handle.setAttribute('aria-expanded', next === 'peek' ? 'false' : 'true');
+        handle.setAttribute('aria-label', next === 'full' ? handle.dataset.lower : handle.dataset.raise);
+      });
+      handle.setAttribute('aria-label', handle.dataset.raise);
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (es) { root.classList.toggle('is-in-view', es[0].isIntersecting); }, { threshold: 0.05 })
+          .observe(scroll);
+      } else root.classList.add('is-in-view');
+    }
+    root.querySelectorAll('[data-layer-switch], [data-class]').forEach(function (box) {
+      box.addEventListener('change', function () { apply(); save(); });
     });
+    drawOrder();
+    apply();
 
     // ---- zoom: the picture gets wider than its frame, and the frame scrolls
     function setZoom(z, cx, cy) {
@@ -320,12 +518,21 @@
       if (el.id && root.id === el.id) root.removeAttribute('id');
       if (el.hasAttribute('data-on')) {
         var on = words(el, 'data-on');
-        root.querySelectorAll('[data-layer-switch]').forEach(function (box) { box.checked = on.indexOf(box.dataset.layerSwitch) >= 0; });
+        root.querySelectorAll('[data-layer-switch]').forEach(function (box) {
+          var listed = on.indexOf(box.dataset.layerSwitch) >= 0;
+          if (box.hasAttribute('data-group') || !box.closest('.layer-map__group')) box.checked = listed;   // a group, or a plain switch
+          else if (listed) box.checked = true;   // a layer in a group: named, it starts on; not named, it keeps its own default
+        });
+        root.querySelectorAll('[data-layer-switch]:checked:not([data-group])').forEach(function (box) {   // a layer named turns its group on
+          var g = box.closest('.layer-map__group');
+          if (g && on.indexOf(box.dataset.layerSwitch) >= 0) g.querySelector('[data-group]').checked = true;
+        });
       }
       words(el, 'data-options').forEach(function (name) {
         root.querySelectorAll('[data-class]').forEach(function (box) { if (box.dataset.class === name) { box.checked = true; root.classList.add(name); } });
       });
       words(el, 'data-without').forEach(function (part) { root.classList.add('without-' + part); });
+      if (el.hasAttribute('data-remember')) root.dataset.remember = el.getAttribute('data-remember');   // the site's own key, named in its privacy page
       el.textContent = '';
       parts.forEach(function (node) { el.appendChild(node); });
       el.layerMap = setup(root);

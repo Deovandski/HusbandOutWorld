@@ -31,6 +31,94 @@
 .layer-map__picked-line { display: inline-block; margin: .15rem 0; font-size: .85rem; overflow-wrap: anywhere; }
 .layer-map__help, .layer-map__caption, .layer-map__scale { margin: .4rem 0 0; font-size: .85rem; color: var(--_muted); }
 
+/* the layer tree (#432): beside the map on a wide screen, a sheet from the bottom on an upright phone, a panel from the left
+   on a phone on its side. Rows: a grip to reorder, the switch, a ⋯ menu (see-through, Only this, Move up/down) */
+.layer-map [data-off] { display: none !important; }
+.layer-map__frame { display: flex; flex-wrap: wrap; gap: .75rem; align-items: flex-start; }
+.layer-map__stage { flex: 999 1 30rem; min-width: 0; }
+.layer-map__tree-wrap { flex: 1 1 22rem; max-width: 26rem; min-width: 0; font-size: .95rem; }
+.layer-map__treebox { display: flex; flex-direction: column; gap: .5rem; max-height: min(78vh, 60rem); overflow: auto; padding: .7rem .6rem;
+  border: 1px solid var(--_line); border-radius: .6rem; background: var(--_card); overscroll-behavior: contain; }
+.layer-map__handle { display: none; }
+.layer-map__tree-head { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; padding: 0 .3rem; }
+.layer-map__tree-title { margin: 0; font-size: 1.15rem; }
+.layer-map__reset, .layer-map__more-btns button { min-height: 2.25rem; padding: .2rem .7rem; border: 1px solid var(--_line); border-radius: .5rem;
+  background: transparent; color: inherit; font: inherit; font-size: .85rem; cursor: pointer; }
+.layer-map__reset:hover, .layer-map__more-btns button:hover { border-color: var(--_accent); }
+.layer-map__find { display: flex; flex-direction: column; gap: .2rem; padding: 0 .3rem; font-size: .8rem; color: var(--_muted); }
+.layer-map__find input { min-height: 2.5rem; padding: .3rem .7rem; border: 1px solid var(--_line); border-radius: .5rem; background: transparent;
+  color: var(--_ink); font: inherit; font-size: .95rem; }
+.layer-map__tree-help, .layer-map__pick-note { margin: 0; padding: 0 .3rem; font-size: .78rem; line-height: 1.45; color: var(--_muted); }
+.layer-map__pick-note { padding: 0 .3rem; padding-inline-start: 3.6rem; }
+.layer-map__tree, .layer-map__kids { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .3rem; }
+.layer-map__kids { gap: 0; padding: 0 .2rem .35rem; padding-inline-start: 2.1rem; }
+.layer-map__group { border: 1px solid var(--_line); border-radius: .55rem; }
+.layer-map__group[data-shut] > .layer-map__kids, .layer-map__group[data-shut] > .layer-map__pick-note { display: none; }
+.layer-map__tree.is-finding .layer-map__group > .layer-map__kids { display: flex; }
+.layer-map__node { display: flex; align-items: center; gap: .15rem; min-height: 2.6rem; padding: 0 .25rem; border-radius: .5rem; }
+.layer-map__node:hover { background: color-mix(in srgb, var(--_accent) 10%, transparent); }
+.layer-map__node--group .layer-map__name { font-weight: 700; }
+.layer-map__name { flex: 1; min-width: 0; display: flex; align-items: center; gap: .45rem; min-height: 2.6rem; padding: 0 .2rem; cursor: pointer; }
+.layer-map__name input { accent-color: var(--_accent); width: 1.05rem; height: 1.05rem; margin: 0; flex: none; }
+.layer-map__name .layer-map__swatch { margin: 0; flex: none; }
+.layer-map__tally { font-size: .75rem; color: var(--_muted); white-space: nowrap; padding-inline-end: .2rem; }
+.layer-map__grip, .layer-map__caret, .layer-map__more summary { display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 1.9rem; height: 2.2rem; border: 0; border-radius: .4rem; background: transparent; color: var(--_muted); cursor: pointer; list-style: none; }
+.layer-map__more summary::-webkit-details-marker { display: none; }
+.layer-map__grip { cursor: grab; width: 1.5rem; }
+.layer-map__grip:hover, .layer-map__caret:hover, .layer-map__more summary:hover { color: var(--_ink); background: color-mix(in srgb, var(--_accent) 14%, transparent); }
+.layer-map__grip:focus-visible, .layer-map__caret:focus-visible, .layer-map__more summary:focus-visible, .layer-map__reset:focus-visible,
+.layer-map__more-btns button:focus-visible, .layer-map__handle:focus-visible { outline: 2px solid var(--_accent); outline-offset: 1px; }
+.layer-map__caret svg { transform: rotate(90deg); transition: transform .15s; }
+.layer-map__group[data-shut] .layer-map__caret svg { transform: none; }
+[dir="rtl"] .layer-map__group[data-shut] .layer-map__caret svg { transform: scaleX(-1); }
+.layer-map__leaf.is-dragged { opacity: .45; }
+.layer-map__more { position: relative; }
+.layer-map__more-box { position: absolute; z-index: 5; inset-inline-end: 0; top: 100%; width: 15rem; display: flex; flex-direction: column; gap: .5rem;
+  padding: .6rem .7rem; border: 1px solid var(--_line); border-radius: .5rem; background: var(--_card); box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }
+.layer-map__more-btns { display: flex; flex-wrap: wrap; gap: .3rem; }
+.layer-map__op { display: flex; align-items: center; gap: .5rem; font-size: .8rem; color: var(--_muted); }
+.layer-map__op output { min-width: 2.6rem; font-variant-numeric: tabular-nums; }
+.layer-map__op input { flex: 1; min-width: 0; accent-color: var(--_accent); }
+.layer-map__op--inline { display: none; padding: 0 .4rem .3rem; padding-inline-start: 2rem; }
+.layer-map.show-sliders .layer-map__op--inline { display: flex; }
+.layer-map.show-sliders .layer-map__more .layer-map__op { display: none; }
+.layer-map__sliders { display: flex; align-items: center; gap: .5rem; min-height: 2.5rem; padding: .3rem .3rem 0; border-top: 1px solid var(--_line);
+  font-size: .85rem; cursor: pointer; }
+.layer-map__sliders input { accent-color: var(--_accent); width: 1.05rem; height: 1.05rem; margin: 0; }
+.layer-map.is-tree .layer-map__bar { justify-content: flex-end; }
+.layer-map:not(.is-ready) .layer-map__tree-wrap { display: none; }
+/* an upright phone: the tree is a sheet that pulls up from the bottom, its handle always there while the map is in view */
+@media (max-width: 700px) and (orientation: portrait) {
+  .layer-map.is-tree .layer-map__tree-wrap { position: fixed; z-index: 60; left: 0; right: 0; bottom: 0; max-width: none; height: 3.6rem;
+    display: none; flex-direction: column; border: 1px solid var(--_line); border-bottom: 0; border-radius: 1rem 1rem 0 0; background: var(--_card);
+    box-shadow: 0 -8px 24px rgba(0, 0, 0, .4); transition: height .25s ease; }
+  .layer-map.is-tree.is-in-view .layer-map__tree-wrap { display: flex; }
+  .layer-map.is-tree .layer-map__tree-wrap[data-sheet="half"] { height: 55vh; }
+  .layer-map.is-tree .layer-map__tree-wrap[data-sheet="full"] { height: 88vh; }
+  .layer-map__handle { display: flex; flex: none; flex-direction: column; align-items: center; justify-content: center; gap: .3rem; height: 3.6rem;
+    border: 0; border-radius: 1rem 1rem 0 0; background: transparent; color: var(--_ink); font: inherit; font-weight: 700; cursor: pointer; }
+  .layer-map__handle-bar { width: 2.75rem; height: .3rem; border-radius: 1rem; background: var(--_muted); }
+  .layer-map__handle-n { font-weight: 400; color: var(--_muted); }
+  .layer-map__treebox { flex: 1; min-height: 0; max-height: none; border: 0; border-radius: 0; }
+  .layer-map__tree-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* the handle says it */
+}
+/* a phone on its side: a panel from the left, with a tab that stays */
+@media (max-height: 540px) and (max-width: 960px) and (orientation: landscape) {
+  .layer-map.is-tree .layer-map__tree-wrap { position: fixed; z-index: 60; top: 0; bottom: 0; left: 0; width: 2.75rem; max-width: none;
+    display: none; flex-direction: row-reverse; border-right: 1px solid var(--_line); background: var(--_card); box-shadow: 8px 0 24px rgba(0, 0, 0, .4);
+    transition: width .25s ease; }
+  .layer-map.is-tree.is-in-view .layer-map__tree-wrap { display: flex; }
+  .layer-map.is-tree .layer-map__tree-wrap[data-sheet="full"], .layer-map.is-tree .layer-map__tree-wrap[data-sheet="half"] { width: 21rem; }
+  .layer-map__tree-wrap[data-sheet="peek"] .layer-map__treebox { display: none; }
+  .layer-map__handle { display: flex; flex: none; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; width: 2.75rem;
+    border: 0; border-left: 1px solid var(--_line); background: transparent; color: var(--_ink); font: inherit; font-weight: 700; cursor: pointer; writing-mode: vertical-rl; }
+  .layer-map__handle-bar { width: .3rem; height: 2.75rem; border-radius: 1rem; background: var(--_muted); }
+  .layer-map__handle-n { font-weight: 400; color: var(--_muted); }
+  .layer-map__treebox { flex: 1; min-width: 0; max-height: none; border: 0; border-radius: 0; }
+  .layer-map__tree-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+
 /* the map: a frame that scrolls, and a picture as wide as the zoom says */
 .layer-map__scroll { overflow: auto; max-height: min(78vh, 60rem); border: 1px solid var(--_line); border-radius: .6rem; background: #1b2a3a;
   direction: ltr; overscroll-behavior: contain; cursor: grab; }
