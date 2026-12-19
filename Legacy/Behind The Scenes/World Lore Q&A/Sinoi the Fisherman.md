@@ -1216,6 +1216,10 @@ The game's first fish (Q8: their full Fauna entries are still to come) had no Ha
 - **Ptaina:** unchanged. Fauna › Ptaina › Habitat already says "Oceans, but mostly near Deltas", so it lives in every ocean and bites most near the deltas.
 - Each Habitat goes into its Fauna entry when that entry is written (Q8). Until then, this answer is where the game takes them from.
 - **Widened** (2026-12-17, Lore Consistency #275, Deovandski's ruling "Widen Q18"): the three Habitat lines grow to match the waters the Food Chains give them, and the chains stay as they are. The Karkoi also lives in Lukewarm Lake; the Bagnazu also in the lowland rivers (the Forkwaters, Freeish Bay and the Shared Delta), and the ones in Fost Run are young, small ones (Land: only small fish live there); the Magatum also along the coast and bays (Midwater, Ganyrami Bay, Deltamouth) and in the open sea (Newland Crossing, Eastreach, Stormwater). Applied in Fauna › Karkoi, Bagnazu and Magatum › Habitat. The game follows (its issue #893).
+- **Confirmed** (2026-12-18, in the game's chat, asked again from its white paper): the Bagnazu cleaning the bottom of End Lake was the AI's reading of the Food Chains, waiting for his word. Deovandski, word for word:
+  > yes. End Lake is basically a lake filled with sewage and shit so nothing really survives much there.
+
+  So the Bagnazu stays End Lake's only fish, and the game keeps End Lake as a spot where nearly everything on the line is junk (P9).
 
 ---
 
