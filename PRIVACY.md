@@ -4,7 +4,7 @@
 
 The website at https://www.husbandoutworld.com/ has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you the page.
 
-**Settings.** The Settings menu (the gear, top right) saves your choices (Public or Behind The Scenes, Language, Theme, Text size and Vraki mode) in your browser's local storage, under the key `hoow`, so they are remembered next time. The webcomic reader remembers the episode you were reading, and the ones you finished, under `hoow-webcomic`, so the Webcomic page can offer "Continue". None of this leaves your device; clearing the site's data removes it.
+**Settings.** The Settings menu (the gear, top right) saves your choices (Public or Behind The Scenes, Language, Theme, Text size and Vraki mode) in your browser's local storage, under the key `hoow`, so they are remembered next time. The webcomic reader remembers the episode you were reading, and the ones you finished, under `hoow-webcomic`, so the Webcomic page can offer "Continue". The Interactive World Map remembers its layers (which are on, their order and how see-through each is) under `hoow-world-map`. None of this leaves your device; clearing the site's data removes it.
 
 **Games.** The games on the [Playground](https://www.husbandoutworld.com/playground/) keep what's worth keeping (best scores, progress, their own settings) in your browser's local storage, in this browser only: never in a cookie, never sent anywhere. Today that's:
 - Territory Snipping's rounds won, lost and drawn, and its best score (`hoow-territory-snipping`);

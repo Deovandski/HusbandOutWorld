@@ -20,7 +20,8 @@ Reusable component: layer_map_html() (script site/js/layer-map.js, styles site/c
     layer_map_html(uid='world-map', size=(4000, 2000), title='World Map',
                    images=[{'src': '/media/map.webp', 'alt': 'The map'},                      # the picture underneath
                            {'src': '/media/names.webp', 'alt': '', 'layer': 'names'}],        # a picture that is a layer
-                   layers=[{'id': 'names', 'title': 'Names', 'on': True}, ...],              # the switches, in order
+                   layers=[{'id': 'names', 'title': 'Names', 'on': True}, ...],              # the switches, in order; groups with
+                                                                                            # 'items' make the layer tree (#432)
                    svg='<g data-layer="roads">…</g>',      # shapes in the map's own pixels; data-open="<panel id>" opens a panel
                    pins=[{'id': 'sanbi', 'x': 2403, 'y': 1013, 'label': 'Sanbi', 'cls': 'city', 'layer': 'places'}],
                    panels={'sanbi': '<h3>Sanbi</h3>…'},    # what the dialog shows for each id
@@ -29,7 +30,8 @@ Reusable component: layer_map_html() (script site/js/layer-map.js, styles site/c
                    extra_tools='', note='', after='',      # more markup: beside the zoom buttons, above the map, under it
                    picker_line='"cx": {x}, "cy": {y}',     # what the X/Y picker gives (default: a whole "places" line)
                    subs=[{'id': 'sanbi', 'title': 'Sanbi city map', 'html': layer_map_html(...)}],
-                   start='0.47,0.5')                       # where a phone's first, closer view is centred (fractions)
+                   start='0.47,0.5',                       # where a phone's first, closer view is centred (fractions)
+                   remember='my-key')                      # keep the reader's layer tree in local storage under this key
                                                            # more maps, each in its own dialog: a panel opens one with
                                                            # <button data-sub-open="sanbi">; pins with 'n' show that number
 
@@ -57,6 +59,13 @@ WORDS = {
     'picker': 'X/Y picker', 'picker_help': 'Press the map to read a spot\'s X and Y, ready to paste into content/world-map.json.',
     'picker_copy': 'Copy', 'picker_copied': 'Copied', 'map_help': 'Scroll or drag to move around. Press a point for what is known about it.',
     'all_points': 'Everything on the map', 'show_on_map': 'Show on the map',
+    # the layer tree (#432)
+    'find': 'Find a layer', 'find_hint': 'Bandits, Red Winga, water…', 'reset': 'Reset',
+    'tree_help': 'Drag ⠿ to reorder: what sits higher is drawn on top. Groups and the layers inside them both move.',
+    'move': 'Move {name}: Alt+Up or Alt+Down', 'open_group': 'Show the layers in {name}', 'more_for': 'More for {name}',
+    'see_through': 'See-through', 'only_this': 'Only this', 'move_up': 'Move up', 'move_down': 'Move down',
+    'sliders': 'Show a see-through slider on every layer', 'kept': 'Your order and switches are kept on this device for your next visit.',
+    'handle': 'Layers', 'on_count': 'on', 'raise': 'Raise the layers', 'lower': 'Lower the layers', 'one_at_a_time': 'One at a time.',
 }
 CITY_WORDS = {
     'button': 'City map', 'button_note': 'The streets in detail, with the numbered places.',
@@ -74,17 +83,93 @@ def esc(s):
 KIND = {'city': 'City', 'village': 'Village', 'poi': 'Point of interest', 'landmark': 'Landmark'}
 
 
+GRIP = ('<svg width="12" height="16" viewBox="0 0 12 16" aria-hidden="true" focusable="false" fill="currentColor"><circle cx="3" cy="3" r="1.6"/>'
+        '<circle cx="9" cy="3" r="1.6"/><circle cx="3" cy="8" r="1.6"/><circle cx="9" cy="8" r="1.6"/><circle cx="3" cy="13" r="1.6"/><circle cx="9" cy="13" r="1.6"/></svg>')
+CARET = ('<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M5 3l4 4-4 4" fill="none" stroke="currentColor" '
+         'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+DOTS = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="currentColor"><circle cx="3" cy="8" r="1.5"/><circle cx="8" cy="8" r="1.5"/><circle cx="13" cy="8" r="1.5"/></svg>'
+
+
+def layer_tree_html(uid, layers, words):
+    """The layer tree (#432): groups of layers the reader switches on and off, reorders (what sits higher is drawn on
+    top), filters and makes see-through. A layer is {'id', 'title', 'on'} (its switch adds hide-<id> to the map when off;
+    'target' is a CSS selector for what it shows, when that isn't [data-layer="<id>"]; 'swatch' a colour for the key), or
+    {'class', 'title', 'on'} for an option (a class on the map, like show-numbers). A group is {'id', 'title', 'on',
+    'open', 'items': [...]} ('pick': true makes its items one-at-a-time, like Bandits / Beasts / Nature); a group's switch
+    is a layer switch too. On a phone held upright the tree is a sheet that pulls up from the bottom; on its side, a panel
+    from the left."""
+    w = words
+
+    def node(it, group=None):
+        name = esc(it['title'])
+        if it.get('class'):
+            kind = 'radio' if group and group.get('pick') else 'checkbox'
+            box = (f'<input type="{kind}" data-class="{esc(it["class"])}"' + (f' name="{esc(uid)}-{esc(group["id"])}"' if kind == 'radio' else '')
+                   + (' checked' if it.get('on') else '') + f' data-default="{1 if it.get("on") else 0}">')
+            key, layer = it['class'], False
+        else:
+            box = (f'<input type="checkbox" data-layer-switch="{esc(it["id"])}"' + (' checked' if it.get('on') else '')
+                   + f' data-default="{1 if it.get("on") else 0}"' + (f' data-target="{esc(it["target"])}"' if it.get('target') else '') + '>')
+            key, layer = it['id'], True
+        swatch = f'<span class="layer-map__swatch" style="--band:{esc(it["swatch"])}" aria-hidden="true"></span>' if it.get('swatch') else ''
+        more = ''
+        if layer:
+            more = (f'<details class="layer-map__more"><summary aria-label="{esc(w["more_for"].format(name=it["title"]))}">{DOTS}</summary><div class="layer-map__more-box">'
+                    f'<label class="layer-map__op">{esc(w["see_through"])} <output>100%</output>'
+                    f'<input type="range" min="10" max="100" step="5" value="100" data-opacity="{esc(key)}"></label>'
+                    f'<div class="layer-map__more-btns"><button type="button" data-solo>{esc(w["only_this"])}</button>'
+                    f'<button type="button" data-step="-1">{esc(w["move_up"])}</button><button type="button" data-step="1">{esc(w["move_down"])}</button></div>'
+                    '</div></details>')
+        inline = (f'<label class="layer-map__op layer-map__op--inline"><output>100%</output><input type="range" min="10" max="100" step="5" value="100" '
+                  f'data-opacity="{esc(key)}" aria-label="{esc(w["see_through"])}: {name}"></label>') if layer else ''
+        return (f'<li class="layer-map__leaf" data-node="{esc(key)}"><div class="layer-map__node">'
+                f'<button type="button" class="layer-map__grip" data-grip aria-label="{esc(w["move"].format(name=it["title"]))}">{GRIP}</button>'
+                f'<label class="layer-map__name">{box}{swatch}<span>{name}</span></label>{more}</div>{inline}</li>')
+
+    rows = ''
+    for l in layers:
+        if not l.get('items'):
+            rows += node(l)
+            continue
+        kids = ''.join(node(it, l) for it in l['items'])
+        name = esc(l['title'])
+        rows += (f'<li class="layer-map__group{" is-pick" if l.get("pick") else ""}" data-node="{esc(l["id"])}"' + (' data-open-default' if l.get('open') else ' data-shut') + '>'
+                 f'<div class="layer-map__node layer-map__node--group">'
+                 f'<button type="button" class="layer-map__grip" data-grip aria-label="{esc(w["move"].format(name=l["title"]))}">{GRIP}</button>'
+                 f'<button type="button" class="layer-map__caret" data-caret aria-expanded="{"true" if l.get("open") else "false"}" '
+                 f'aria-label="{esc(w["open_group"].format(name=l["title"]))}">{CARET}</button>'
+                 f'<label class="layer-map__name"><input type="checkbox" data-layer-switch="{esc(l["id"])}" data-group'
+                 + (' checked' if l.get('on') else '') + f' data-default="{1 if l.get("on") else 0}"><span>{name}</span></label>'
+                 f'<span class="layer-map__tally" aria-hidden="true"></span></div>'
+                 + (f'<p class="layer-map__pick-note">{esc(w["one_at_a_time"])}</p>' if l.get('pick') else '')
+                 + f'<ul class="layer-map__kids">{kids}</ul></li>')
+    return (f'<div class="layer-map__tree-wrap" data-sheet="peek">'
+            f'<button type="button" class="layer-map__handle" data-handle aria-expanded="false" data-raise="{esc(w["raise"])}" data-lower="{esc(w["lower"])}">'
+            f'<span class="layer-map__handle-bar" aria-hidden="true"></span><span>{esc(w["handle"])} <span class="layer-map__handle-n" data-on-word="{esc(w["on_count"])}"></span></span></button>'
+            f'<div class="layer-map__treebox" role="group" aria-label="{esc(w["layers"])}">'
+            f'<div class="layer-map__tree-head"><h2 class="layer-map__tree-title">{esc(w["layers"])}</h2>'
+            f'<button type="button" class="layer-map__reset" data-tree-reset>{esc(w["reset"])}</button></div>'
+            f'<label class="layer-map__find">{esc(w["find"])}<input type="search" data-tree-find placeholder="{esc(w["find_hint"])}" autocomplete="off"></label>'
+            f'<p class="layer-map__tree-help">{esc(w["tree_help"])}</p>'
+            f'<ul class="layer-map__tree">{rows}</ul>'
+            f'<label class="layer-map__sliders"><input type="checkbox" data-sliders> {esc(w["sliders"])}</label>'
+            f'<p class="layer-map__tree-help layer-map__kept" hidden>{esc(w["kept"])}</p></div></div>')
+
+
 def layer_map_html(uid, size, title, images, layers, svg='', pins=(), panels=None, lists=(), words=None, extra_tools='', note='', after='',
-                   picker_line='', subs=(), start=''):
+                   picker_line='', subs=(), start='', remember=''):
     """A picture with layers the reader switches on and off, points that open a dialog, zoom, and an X/Y picker.
     See the top of this file for the options."""
     w, h = size
     words = dict(WORDS, **(words or {}))
     panels = panels or {}
-    switches = ''.join(
+    tree = any(l.get('items') for l in layers)   # groups: the layer tree (#432); a plain list: the switches in a row
+    switches = '' if tree else ''.join(
         f'<label class="layer-map__switch"><input type="checkbox" data-layer-switch="{esc(l["id"])}"{" checked" if l.get("on") else ""}>'
         f'<span>{esc(l["title"])}</span></label>' for l in layers)
-    off = ' '.join(f'hide-{l["id"]}' for l in layers if not l.get('on'))
+    flat = [x for l in layers for x in ([l] + list(l.get('items') or []))]
+    off = ' '.join(f'hide-{l["id"]}' for l in flat if l.get('id') and not l.get('on'))
+    off += ''.join(f' {l["class"]}' for l in flat if l.get('class') and l.get('on'))
     imgs = ''.join(
         f'<img class="layer-map__img" src="{i["src"]}"' + (f' srcset="{i["srcset"]}" sizes="{i.get("sizes", "100vw")}"' if i.get('srcset') else '')
         + f' alt="{esc(i.get("alt", ""))}" width="{w}" height="{h}" decoding="async"' + (f' data-layer="{esc(i["layer"])}"' if i.get('layer') else '')
@@ -108,24 +193,27 @@ def layer_map_html(uid, size, title, images, layers, svg='', pins=(), panels=Non
         f'<form method="dialog"><button class="layer-map__close" aria-label="{esc(words["close"])}">×</button></form></div>'
         f'{sb["html"]}</dialog>' for sb in subs)
     return (
-        f'<div class="layer-map {off}" id="{esc(uid)}" data-uid="{esc(uid)}" data-layer-map data-w="{w}" data-h="{h}"'
-        + (f' data-picker-line="{esc(picker_line)}"' if picker_line else '') + (f' data-start="{esc(start)}"' if start else '') + '>'
+        f'<div class="layer-map{" is-tree" if tree else ""} {off}" id="{esc(uid)}" data-uid="{esc(uid)}" data-layer-map data-w="{w}" data-h="{h}"'
+        + (f' data-picker-line="{esc(picker_line)}"' if picker_line else '') + (f' data-start="{esc(start)}"' if start else '')
+        + (f' data-remember="{esc(remember)}"' if remember else '') + '>'
         f'{note}'
-        f'<div class="layer-map__bar"><fieldset class="layer-map__layers"><legend>{esc(words["layers"])}</legend>{switches}</fieldset>'
-        f'<div class="layer-map__tools">{extra_tools}'
+        + ('<div class="layer-map__bar">' if tree else f'<div class="layer-map__bar"><fieldset class="layer-map__layers"><legend>{esc(words["layers"])}</legend>{switches}</fieldset>')
+        + f'<div class="layer-map__tools">{extra_tools}'
         f'<label class="layer-map__switch layer-map__switch--tool"><input type="checkbox" data-picker><span>{esc(words["picker"])}</span></label>'
         f'<span class="layer-map__zoom" role="group" aria-label="Zoom">'
         f'<button type="button" data-zoom="out" aria-label="{esc(words["zoom_out"])}">−</button>'
         f'<output class="layer-map__zoom-now" aria-live="polite">100%</output>'
         f'<button type="button" data-zoom="in" aria-label="{esc(words["zoom_in"])}">+</button>'
         f'<button type="button" data-zoom="fit">{esc(words["fit"])}</button></span></div></div>'
-        f'<p class="layer-map__picked" hidden><span>{esc(words["picker_help"])}</span> <code class="layer-map__picked-line" translate="no"></code> '
+        + (f'<div class="layer-map__frame">{layer_tree_html(uid, layers, words)}<div class="layer-map__stage">' if tree else '')
+        + f'<p class="layer-map__picked" hidden><span>{esc(words["picker_help"])}</span> <code class="layer-map__picked-line" translate="no"></code> '
         f'<button type="button" class="layer-map__copy" data-copied="{esc(words["picker_copied"])}" hidden>{esc(words["picker_copy"])}</button></p>'
         f'<div class="layer-map__scroll" tabindex="0" role="group" aria-label="{esc(title)}"><div class="layer-map__inner" style="aspect-ratio:{w}/{h}">'
         f'{imgs}<svg class="layer-map__svg" viewBox="0 0 {w} {h}" aria-hidden="true" focusable="false">{svg}</svg>'
         f'<div class="layer-map__pins">{pin_html}</div><span class="layer-map__cross" hidden></span></div></div>'
         f'<p class="layer-map__help">{esc(words["map_help"])}</p>{after}'
-        f'<dialog class="layer-map__dialog" aria-label="{esc(title)}"><form method="dialog"><button class="layer-map__close" aria-label="{esc(words["close"])}">×</button></form>'
+        + ('</div></div>' if tree else '')
+        + f'<dialog class="layer-map__dialog" aria-label="{esc(title)}"><form method="dialog"><button class="layer-map__close" aria-label="{esc(words["close"])}">×</button></form>'
         f'<div class="layer-map__dialog-body"></div></dialog>'
         f'<h2 class="layer-map__all">{esc(words["all_points"])}</h2><div class="layer-map__lists">{list_html}</div>'
         f'<div class="layer-map__panels">{panel_html}</div></div>{sub_html}')
@@ -150,7 +238,7 @@ def _share(b, m, data, markup):
     credit = (f'<p class="layer-map__from">From the <a href="{base}/lore/map/">{esc(data["title"])}</a> of '
               f'<span translate="no">#HusbandOutWorld</span>.</p>')
     with open(os.path.join(b.out, 'data', 'world-map.html'), 'w', encoding='utf-8') as f:
-        f.write(absolute(markup, base) + credit + '\n')
+        f.write(absolute(re.sub(r' data-remember="[^"]*"', '', markup), base) + credit + '\n')   # another site decides whether to remember (#432)
     title = esc(data['title'])
     with open(os.path.join(b.out, 'data', 'world-map-example.html'), 'w', encoding='utf-8') as f:
         f.write(f'''<!doctype html>
@@ -580,7 +668,7 @@ def build(b, m):
             ring = a['shapes'][0]
             cx = sum(x for x, _ in ring) / len(ring); cy = sum(y for _, y in ring) / len(ring)
             paths += (f'<path class="{cls}" data-open="{pid}" data-x="{cx:.0f}" data-y="{cy:.0f}" style="{style}" d="{d_path(a["shapes"])}"/>')
-        fac_svg += f'<g data-faction="{esc(f["id"])}">{paths}</g>'
+        fac_svg += f'<g data-layer="faction-{esc(f["id"])}" data-faction="{esc(f["id"])}">{paths}</g>'
         kind = T['faction_gone'] if f.get('gone') else T['faction']
         panels[pid] = (f'<h3>{esc(f["name"])}</h3><p class="layer-map__kind">{esc(kind)}</p>'
                        f'<dl class="layer-map__facts"><div><dt>{esc(T["where"])}</dt><dd>{esc(f["where"])}</dd></div></dl>' + _more(link, T['more'], T['bts']))
@@ -646,17 +734,12 @@ def build(b, m):
     if pics:
         images = [{'src': pics['plain'], 'srcset': f'{pics["plain_s"]} 1200w, {pics["plain"]} {pics["w"]}w', 'sizes': '(min-width: 900px) 200vw, 300vw', 'alt': alt},
                   {'src': pics['names'], 'alt': '', 'layer': 'names'}]
-    numbers_tool = ('<label class="layer-map__switch layer-map__switch--tool" data-needs="roads"><input type="checkbox" data-class="show-numbers">'
-                    '<span>Circle numbers</span></label>')
-    bands_tool = ''
-    if bands:
-        bands_tool = (f'<label class="layer-map__switch layer-map__switch--tool" data-needs="water"><input type="checkbox" data-class="is-bands">'
-                      f'<span>{esc(water.get("bands_title", "Bands"))}</span></label>')
-    danger_tool = ''
-    if d_types:   # the Danger types layer shows one type at a time (#426)
-        danger_tool = (f'<fieldset class="layer-map__pick" data-needs="danger"><legend>{esc(T["danger_type"])}</legend>'
-                       + ''.join(f'<label class="layer-map__switch layer-map__switch--tool"><input type="radio" name="world-map-danger" data-class="danger-{esc(ty["id"])}"'
-                                 + (' checked' if k == 0 else '') + f'><span>{esc(ty["title"])}</span></label>' for k, ty in enumerate(d_types)) + '</fieldset>')
+    layers = []   # the layer tree (#432): a group can take its items from another part of the file (the factions)
+    for l in data['layers']:
+        l = dict(l)
+        if l.get('items_from') == 'factions':
+            l['items'] = [{'id': f'faction-{f["id"]}', 'title': f['name'], 'on': True, 'swatch': f['color']} for f in data.get('factions', [])]
+        layers.append(l)
     key = ''.join(f'<li><span class="layer-map__swatch" style="--band:{x["color"]}"></span>{esc(water.get("band_label", "Band"))} {x["n"]}: {esc(x["name"])}</li>'
                   for x in water.get('bands', []))
     note = ''
@@ -683,7 +766,7 @@ def build(b, m):
         p_src = cm['picture']
         if p_src not in data['pictures'].values():
             extra_sources.append(p_src)
-    html = layer_map_html('world-map', (W, H), data['title'], images, data['layers'], svg, pins, panels, lists, extra_tools=numbers_tool + bands_tool + danger_tool, note=note, after=after,
+    html = layer_map_html('world-map', (W, H), data['title'], images, layers, svg, pins, panels, lists, note=note, after=after, remember='hoow-world-map',
                           subs=subs)
 
     p = m.Page('/lore/map/', data['title'], 'World Lore', desc=data['blurb'])
