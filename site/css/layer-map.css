@@ -50,7 +50,9 @@
 /* layers: hide-<id> on the map hides everything in that layer (list every layer id your map uses in its own markup) */
 .layer-map.hide-roads [data-layer="roads"], .layer-map.hide-names [data-layer="names"], .layer-map.hide-places [data-layer="places"],
 .layer-map.hide-water [data-layer="water"], .layer-map.hide-economy [data-layer="economy"], .layer-map.hide-measures [data-layer="measures"],
-.layer-map.hide-unnamed [data-layer="unnamed"], .layer-map.hide-water [data-needs="water"], .layer-map.hide-exits [data-layer="exits"] { display: none; }
+.layer-map.hide-unnamed [data-layer="unnamed"], .layer-map.hide-water [data-needs="water"], .layer-map.hide-exits [data-layer="exits"],
+.layer-map.hide-factions [data-layer="factions"], .layer-map.hide-danger [data-layer="danger"],
+.layer-map.hide-factions [data-needs="factions"], .layer-map.hide-danger [data-needs="danger"] { display: none; }
 
 .layer-map__circle { stroke: #111; stroke-width: 4; opacity: .9; cursor: pointer; }
 .layer-map__circle:hover, .layer-map__circle.is-selected { stroke: #fff; stroke-width: 7; opacity: 1; }
@@ -76,6 +78,25 @@
 .layer-map__badge.is-selected rect { fill: var(--layer-map-accent, #b0762c); }
 .layer-map__eco { fill: var(--region); fill-opacity: .22; stroke: var(--region); stroke-width: 10; stroke-linejoin: round; cursor: pointer; }
 .layer-map__eco:hover, .layer-map__eco.is-selected { fill-opacity: .4; }
+/* factions (#426): each faction's areas in its colour; overlapping factions mix. --faction-fill is how strong it is there */
+.layer-map__faction { fill: var(--faction); fill-opacity: var(--faction-fill, .36); fill-rule: evenodd; stroke: var(--faction); stroke-width: 6; stroke-linejoin: round; cursor: pointer; }
+.layer-map__faction.is-faint { fill-opacity: var(--faction-fill, .16); }
+.layer-map__faction.is-hatched { fill: url(#world-map-hatch); fill-opacity: 1; }
+.layer-map__faction:hover, .layer-map__faction.is-selected { fill-opacity: .58; stroke-width: 10; }
+.layer-map__faction.is-hatched:hover, .layer-map__faction.is-hatched.is-selected { stroke-width: 12; }
+/* danger types (#426): one type at a time (the radio buttons' danger-<type> class), coloured by level */
+.layer-map [data-danger] { display: none; }
+.layer-map.danger-bandits [data-danger="bandits"], .layer-map.danger-beasts [data-danger="beasts"], .layer-map.danger-nature [data-danger="nature"] { display: inline; }
+.layer-map__danger-area { fill: var(--level); fill-opacity: .38; stroke: var(--level); stroke-width: 5; stroke-linejoin: round; pointer-events: none; }
+.layer-map__danger-road { stroke: var(--level); stroke-width: 40; stroke-linecap: round; stroke-opacity: .85; pointer-events: none; }
+.layer-map__danger-city { fill: var(--level); fill-opacity: .55; stroke: var(--level); stroke-width: 8; cursor: pointer; }
+.layer-map__danger-city:hover, .layer-map__danger-city.is-selected { fill-opacity: .75; }
+.layer-map__danger-edge { fill: var(--level); font: 800 44px/1 system-ui, -apple-system, "Segoe UI", sans-serif; stroke: #111; stroke-width: 8px; paint-order: stroke; pointer-events: none; }
+.layer-map__pick { display: inline-flex; flex-wrap: wrap; gap: .3rem; margin: 0; padding: 0; border: 0; }
+.layer-map__pick legend { float: inline-start; margin-inline-end: .4rem; font-size: .85rem; }
+.layer-map__key-btn { all: unset; cursor: pointer; }
+.layer-map__key-btn:hover, .layer-map__key-btn:focus-visible { text-decoration: underline; outline: revert; }
+.layer-map__swatch.is-hatched { background: repeating-linear-gradient(45deg, #3b4447 0 3px, #b8c0c4 3px 6px); }
 .layer-map__km, .layer-map__height { font: 700 34px/1 system-ui, sans-serif; paint-order: stroke; stroke: #fff; stroke-width: 8px; stroke-linejoin: round; fill: #111; pointer-events: none; }
 .layer-map__height { fill: #0b6b75; font-size: 30px; }
 

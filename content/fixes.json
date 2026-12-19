@@ -707,5 +707,12 @@
       "replace": "Anyone can end up owing Forway (a revival is enough), but big Forway loans are for Aquamarines and Sapphires, and debts are part of life.",
       "why": "Any revived adventurer owes Forway (the author's ruling, World Lore Q&A › Lore Consistency, #302)."
     }
+  ],
+  "Legacy/Public/factions.md": [
+    {
+      "find": "## Pussy Power\n\n![](../Behind%20The%20Scenes/Illustrations/Insignias/Insignia%2010%20Pussy%20Power.png)",
+      "replace": "## PPs (formerly Pussy Power)\n\n![](../Behind%20The%20Scenes/Illustrations/Insignias/Insignia%2010%20PPs.png)",
+      "why": "Pussy Power rebranded as the PPs, and the new insignia is the official one (the author's ruling, World Lore Q&A › Factions and Danger Types, F12, #426). The blog's text is kept; the old insignia is in the Behind The Scenes notes."
+    }
   ]
 }

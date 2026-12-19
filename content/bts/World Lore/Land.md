@@ -21,7 +21,7 @@ The Buhraies built Bahyum as their biggest research station ever (about 1,500 to
 
 #### Moody Castle
 
-A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural & Crafted Resources):
+Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural & Crafted Resources):
 
 "Today's Castle Mood"
 
@@ -83,7 +83,9 @@ A place to sleep at pearl level (a hostel or cheap hotel). At the base of the mo
 
 The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas (hidden, so they're not on the World Map).
 
-About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.
+About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair, where the beasts keep to the cold as if guarding something, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.
+
+Leftover experiments and the lack of people make it a strange land where Hash develops more. But those beasts don't really seem to leave the cold region, almost as if they're protective of something.
 
 #### No Door Lodge
 

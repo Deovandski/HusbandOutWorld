@@ -6,6 +6,8 @@
 // Everything it needs is in the markup:
 //   data-layer-switch="id"  a checkbox; unchecked adds the class hide-<id> to the map, which hides [data-layer="id"]
 //   data-class="name"       a checkbox that toggles a class on the map (e.g. another way to colour a layer)
+//                          or a set of radio buttons (one name): the picked one's class is on, the others' off
+//                          (the Danger types layer's Bandits / Beasts / Nature, #426)
 //   data-needs="id"         shown only while layer id is on
 //   data-open="panel"       pressing it opens that panel in the dialog; with data-goto the map scrolls to it first
 //   data-x / data-y         where it is, in the picture's own pixels (data-w × data-h)
@@ -81,7 +83,14 @@
       apply();
     });
     root.querySelectorAll('[data-class]').forEach(function (box) {
-      box.addEventListener('change', function () { root.classList.toggle(box.dataset.class, box.checked); });
+      function apply() {
+        if (box.type !== 'radio') { root.classList.toggle(box.dataset.class, box.checked); return; }
+        root.querySelectorAll('input[type="radio"][data-class]').forEach(function (other) {   // one of a set: only the picked one's class
+          if (other.name === box.name) root.classList.toggle(other.dataset.class, other.checked);
+        });
+      }
+      box.addEventListener('change', apply);
+      if (box.type === 'radio' && box.checked) apply();
     });
 
     // ---- zoom: the picture gets wider than its frame, and the frame scrolls

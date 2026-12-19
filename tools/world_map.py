@@ -264,7 +264,7 @@ def city_map_html(uid, cm, city, marks, hits, pic, alt, words=None):
 class Lore:
     """Finds the World Lore entry a place on the map points at, and whether that entry is only in Behind The Scenes."""
     ORDER = {'city': ('Cities', 'Kingdoms', 'Lands', 'Villages'), 'village': ('Villages', 'Lands', 'Cities'),
-             'poi': ('Lands', 'Cities', 'Villages')}
+             'poi': ('Lands', 'Cities', 'Villages'), 'faction': ('Factions', 'Villages')}
 
     def __init__(self, b, m):
         self.m = m
@@ -363,7 +363,19 @@ def build(b, m):
     T = {'more': 'Read more', 'bts': 'Heads-up: this place\'s notes are only in Behind The Scenes, the author\'s full notes, with spoilers.',
          'pop': 'Population', 'ruins': 'Ruins', 'no_pop': 'None: only ruins are left', 'xy': 'On the map', 'inside': 'Inside', 'no_notes': 'No notes on the website yet.',
          'zoom': 'The world map, zoomed in on this place.',
-         'in_city': 'In', 'map_no': 'Number on the city map', 'bts_tag': 'Behind The Scenes'}
+         'in_city': 'In', 'map_no': 'Number on the city map', 'bts_tag': 'Behind The Scenes',
+         'danger': 'Danger', 'faction': 'Faction', 'faction_gone': 'Faction, gone now', 'where': 'Where', 'by': 'by',
+         'danger_note': 'How dangerous the land is for travellers, as the author rules it: 1 Low, 2 Watch out, 3 High.',
+         'factions_note': 'Where each bandit and black-market faction works. Factions share ground, so their colours overlap; '
+                          'hatched ground is a faction\'s old ground. Press an area for the faction.',
+         'danger_type': 'Danger type', 'off_map': 'off the map'}
+    danger = data.get('danger') or {}
+    d_types = danger.get('types', [])
+    d_levels = {lv['n']: lv for lv in danger.get('levels', [])}
+
+    def danger_text(levels):
+        """'Bandits: 2 Watch out · Beasts: 1 Low · Nature: 1 Low' for [bandits, beasts, nature]."""
+        return ' · '.join(f'{ty["title"]}: {n} {d_levels[n]["title"]}' for ty, n in zip(d_types, levels))
     places = data['places']
     by_id = {p['id']: p for p in places}
     landmarks = {}
@@ -406,9 +418,13 @@ def build(b, m):
             facts = f'<div><dt>{esc(T["pop"])}</dt><dd>{p["pop"]:,}</dd></div>' if p.get('pop') else ''
             if p.get('ruins'):   # a city that is only ruins now, with no population (Aldemeri, #276)
                 facts = f'<div><dt>{esc(T["pop"])}</dt><dd>{esc(T["no_pop"])}</dd></div>'
+            dp = danger.get('places', {}).get(p['id'])
+            if dp:   # the Danger types layer (#426): the city's own levels
+                facts += f'<div><dt>{esc(T["danger"])}</dt><dd>{esc(danger_text([dp[ty["id"]] for ty in d_types]))}</dd></div>'
             inside = ''
             md_line = (f'- **{p["name"]}** (X {p["x"]}, Y {p["y"]})' + (f', population {p["pop"]:,}' if p.get('pop') else '')
-                       + (', ruins, no population' if p.get('ruins') else ''))
+                       + (', ruins, no population' if p.get('ruins') else '')
+                       + (f'; danger: {danger_text([dp[ty["id"]] for ty in d_types])}' if dp else ''))
             if link:
                 md_line += f'. [{link["label"]}]({link["url"]})' + (' (Behind The Scenes)' if link['bts'] else '')
             md.append(md_line)
@@ -460,14 +476,15 @@ def build(b, m):
         rid = f'r{i + 1}'
         for c in r['ids']:
             on_routes.setdefault(c, []).append(rid)
-        text = f'{names[r["from"]]} to {names[r["to"]]}: {r["circles"]} circles'
+        road = f'{names[r["from"]]} to {names[r["to"]]}' + (f' {T["by"]} {names[r["via"]]}' if r.get('via') else '')   # a second road (#426)
+        text = f'{road}: {r["circles"]} circles'
         route_li += f'<li data-route="{rid}">{esc(text)} <span class="layer-map__look">({esc(r["look"])})</span></li>'
         md.append(f'- {text} ({r["look"]})')
         first = next((c for c in data['circles'] if r['ids'] and c['id'] == r['ids'][len(r['ids']) // 2]), None)
-        panels[rid] = (f'<h3>{esc(names[r["from"]])} to {esc(names[r["to"]])}</h3><p class="layer-map__kind">Road or sea lane</p>'
+        panels[rid] = (f'<h3>{esc(road)}</h3><p class="layer-map__kind">Road or sea lane</p>'
                        f'<dl class="layer-map__facts"><div><dt>Circles</dt><dd>{r["circles"]}</dd></div>'
                        f'<div><dt>On the map</dt><dd>{esc(r["look"])}</dd></div></dl>')
-        route_rows.append((rid, f'{names[r["from"]]} to {names[r["to"]]} ({r["circles"]})', first))
+        route_rows.append((rid, f'{road} ({r["circles"]})', first))
     for i, l in enumerate(data.get('lanes', [])):
         rid = f'l{i + 1}'
         for c in l['ids']:
@@ -482,14 +499,16 @@ def build(b, m):
         rs = ' '.join(on_routes.get(c['id'], []))
         circles_svg += (f'<ellipse class="layer-map__circle" cx="{c["x"]}" cy="{c["y"]}" rx="46" ry="36" fill="{looks[c["look"]]}" '
                         f'data-open="circle" data-n="{c["id"]}" data-look="{esc(c["look"])}" data-routes="{rs}" data-x="{c["x"]}" data-y="{c["y"]}"'
-                        + (f' data-art="On the map\'s art this circle is {esc(c["art"])}."' if c.get('art') else '') + '/>')
+                        + (f' data-art="On the map\'s art this circle is {esc(c["art"])}."' if c.get('art') else '')
+                        + (f' data-danger="{esc(danger_text(danger["circles"][str(c["id"])]))}"' if str(c['id']) in danger.get('circles', {}) else '') + '/>')
     # every circle's number, over the circles: an option the reader switches on ("Circle numbers")
     circles_svg += ''.join(f'<text class="layer-map__circle-n" x="{c["x"]}" y="{c["y"]}">{c["id"]}</text>' for c in data['circles'])
     panels['circle'] = (
         '<h3>Road circle <span data-fill="n" translate="no"></span></h3>'
         '<p class="layer-map__kind">A step of travel on the road tracking map</p>'
         '<dl class="layer-map__facts"><div><dt>Colour</dt><dd data-fill="look"></dd></div>'
-        f'<div><dt>{esc(T["xy"])}</dt><dd translate="no">X <span data-fill="x"></span>, Y <span data-fill="y"></span></dd></div></dl>'
+        f'<div><dt>{esc(T["xy"])}</dt><dd translate="no">X <span data-fill="x"></span>, Y <span data-fill="y"></span></dd></div>'
+        f'<div><dt>{esc(T["danger"])}</dt><dd data-fill="danger"></dd></div></dl>'
         '<p class="layer-map__art" data-fill="art"></p>'
         f'<h4>On these roads</h4><ul class="layer-map__routes">{route_li}</ul>'
         '<p class="layer-map__none" data-no-routes hidden>Not on a road in the route table yet.</p>'
@@ -546,6 +565,62 @@ def build(b, m):
         eco_rows.append((pid, e['name']))
         md.append(f'- {e["name"]}')
     md.append('')
+    # ---- factions (#426): where each bandit and black-market faction works, A to Z as in the map file
+    fac_svg, fac_rows, fac_key = '', [], ''
+    if data.get('factions'):
+        md += ['## Factions', '', T['factions_note'], '']
+    for f in data.get('factions', []):
+        pid = f'f-{f["id"]}'
+        base = re.sub(r'\s*\([^)]*\)', '', f['name'])   # "Beer Balls (and alike)" is the Beer Balls entry
+        link = lore.entry(f['name'], 'faction') or lore.entry(f.get('lore', base).split(' › ')[-1], 'faction')
+        paths = ''
+        for a in f['areas']:
+            style = f'--faction:{f["color"]}' + (f';--faction-fill:{a["opacity"]:g}' if 'opacity' in a else '')
+            cls = 'layer-map__faction' + (' is-hatched' if a.get('hatched') else '') + (' is-faint' if f.get('faint') else '')
+            ring = a['shapes'][0]
+            cx = sum(x for x, _ in ring) / len(ring); cy = sum(y for _, y in ring) / len(ring)
+            paths += (f'<path class="{cls}" data-open="{pid}" data-x="{cx:.0f}" data-y="{cy:.0f}" style="{style}" d="{d_path(a["shapes"])}"/>')
+        fac_svg += f'<g data-faction="{esc(f["id"])}">{paths}</g>'
+        kind = T['faction_gone'] if f.get('gone') else T['faction']
+        panels[pid] = (f'<h3>{esc(f["name"])}</h3><p class="layer-map__kind">{esc(kind)}</p>'
+                       f'<dl class="layer-map__facts"><div><dt>{esc(T["where"])}</dt><dd>{esc(f["where"])}</dd></div></dl>' + _more(link, T['more'], T['bts']))
+        fac_rows.append((pid, f['name']))
+        fac_key += (f'<li><button type="button" class="layer-map__key-btn" data-open="{pid}"><span class="layer-map__swatch'
+                    + (' is-hatched' if all(a.get('hatched') for a in f['areas']) else '') + f'" style="--band:{f["color"]}"></span>{esc(f["name"])}</button></li>')
+        md.append(f'- **{f["name"]}**: {f["where"]}.' + (f' [{link["label"]}]({link["url"]})' + (' (Behind The Scenes)' if link['bts'] else '') if link else ''))
+    if data.get('factions'):
+        md.append('')
+    # ---- danger types (#426): for the chosen type, the nature areas, each road painted circle by circle, each city's round area
+    danger_svg = ''
+    if danger:
+        md += ['## Danger types', '', T['danger_note'], '']
+        circ = {c['id']: c for c in data['circles']}
+        for i, ty in enumerate(d_types):
+            g = ''
+            if ty['id'] == 'nature':
+                for a in danger.get('areas', []):
+                    g += f'<path class="layer-map__danger-area" style="--level:{d_levels[a["nature"]]["color"]}" d="{d_path(a["shapes"])}"/>'
+                for o in danger.get('off_map', []):
+                    g += (f'<text class="layer-map__danger-edge" x="{o["x"]}" y="{o["y"]}" text-anchor="{"end" if o["toward"] == "east" else "middle"}" '
+                          f'style="--level:{d_levels[o["nature"]]["color"]}">' + ('▼ ' if o['toward'] == 'south' else '') + f'{esc(o["name"])}'
+                          + (' ▶' if o['toward'] == 'east' else '') + f' ({esc(T["off_map"])}, {o["nature"]})</text>')
+            for r in data['routes']:
+                ids = [c for c in r['ids'] if str(c) in danger['circles'] and c in circ]
+                for c1, c2 in zip(ids, ids[1:]):
+                    lv = max(danger['circles'][str(c1)][i], danger['circles'][str(c2)][i])
+                    g += (f'<line class="layer-map__danger-road" x1="{circ[c1]["x"]}" y1="{circ[c1]["y"]}" x2="{circ[c2]["x"]}" y2="{circ[c2]["y"]}" '
+                          f'style="--level:{d_levels[lv]["color"]}"/>')
+            for pid, dp in danger.get('places', {}).items():
+                pl = by_id.get(pid)
+                if pl:
+                    g += (f'<circle class="layer-map__danger-city" data-open="{esc(pid)}" data-x="{pl["x"]}" data-y="{pl["y"]}" cx="{pl["x"]}" cy="{pl["y"]}" '
+                          f'r="{dp["r"]}" style="--level:{d_levels[dp[ty["id"]]]["color"]}"/>')
+            danger_svg += f'<g data-danger="{esc(ty["id"])}">{g}</g>'
+        for pid, dp in sorted(danger.get('places', {}).items(), key=lambda kv: m.alpha_key(by_id[kv[0]]['name']) if kv[0] in by_id else ''):
+            if pid in by_id:
+                md.append(f'- {by_id[pid]["name"]}: {danger_text([dp[ty["id"]] for ty in d_types])}')
+        md += ['', 'Each road circle has its own levels; the map file lists them (`danger` › `circles`, in the order bandits, beasts, nature).']
+        md.append('')
     # ---- distance and height labels
     measures = ''
     for dd in data.get('distances', []):
@@ -555,8 +630,14 @@ def build(b, m):
     sc = data.get('scale', {})
 
     svg = (f'<g data-layer="water"><svg viewBox="0 0 {ww} {wh}" width="{W}" height="{H}" preserveAspectRatio="none">{water_svg}</svg>{labels_svg}</g>'
-           f'<g data-layer="economy">{eco_svg}</g><g data-layer="roads">{circles_svg}</g><g data-layer="measures">{measures}</g>')
+           f'<g data-layer="economy">{eco_svg}</g>'
+           f'<defs><pattern id="world-map-hatch" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+           f'<rect width="40" height="40" fill="#8b9599" fill-opacity=".25"/><rect width="14" height="40" fill="#3b4447" fill-opacity=".55"/></pattern></defs>'
+           f'<g data-layer="factions">{fac_svg}</g><g data-layer="danger">{danger_svg}</g>'
+           f'<g data-layer="roads">{circles_svg}</g><g data-layer="measures">{measures}</g>')
     lists += [('Roads and sea lanes', [(rid, t) for rid, t, _ in route_rows]), ('Water regions', water_rows), ('Economic regions', eco_rows)]
+    if fac_rows:
+        lists.append(('Factions', fac_rows))
     for rid, _, mid in route_rows:  # a road's row scrolls to the middle of the road
         if mid:
             panels[rid] += f'<span data-at="{mid["x"]},{mid["y"]}" hidden></span>'
@@ -571,6 +652,11 @@ def build(b, m):
     if bands:
         bands_tool = (f'<label class="layer-map__switch layer-map__switch--tool" data-needs="water"><input type="checkbox" data-class="is-bands">'
                       f'<span>{esc(water.get("bands_title", "Bands"))}</span></label>')
+    danger_tool = ''
+    if d_types:   # the Danger types layer shows one type at a time (#426)
+        danger_tool = (f'<fieldset class="layer-map__pick" data-needs="danger"><legend>{esc(T["danger_type"])}</legend>'
+                       + ''.join(f'<label class="layer-map__switch layer-map__switch--tool"><input type="radio" name="world-map-danger" data-class="danger-{esc(ty["id"])}"'
+                                 + (' checked' if k == 0 else '') + f'><span>{esc(ty["title"])}</span></label>' for k, ty in enumerate(d_types)) + '</fieldset>')
     key = ''.join(f'<li><span class="layer-map__swatch" style="--band:{x["color"]}"></span>{esc(water.get("band_label", "Band"))} {x["n"]}: {esc(x["name"])}</li>'
                   for x in water.get('bands', []))
     note = ''
@@ -580,6 +666,12 @@ def build(b, m):
              f'(<span translate="no">{esc(sc.get("grid_area", ""))}</span>, <span translate="no">{esc(sc.get("grid_pop", ""))}</span>), so the whole map is about '
              f'{W * sc["km_per_px"]:,.0f} by {H * sc["km_per_px"]:,.0f} Km. {esc(sc.get("note", ""))}</p>') if sc.get('km_per_px') else ''
     after = (f'<div data-needs="water"><ul class="layer-map__key">{key}</ul><p class="layer-map__caption">{esc(water.get("bands_note", ""))}</p></div>') if key else ''
+    if fac_key:
+        after += f'<div data-needs="factions"><p class="layer-map__caption">{esc(T["factions_note"])}</p><ul class="layer-map__key">{fac_key}</ul></div>'
+    if d_levels:
+        after += (f'<div data-needs="danger"><ul class="layer-map__key">'
+                  + ''.join(f'<li><span class="layer-map__swatch" style="--band:{lv["color"]}"></span>{lv["n"]} {esc(lv["title"])}</li>' for lv in d_levels.values())
+                  + f'</ul><p class="layer-map__caption">{esc(T["danger_note"])}</p></div>')
     subs = []
     for cid, cm in cities.items():   # each city map (#219): the same component, over the city's own picture
         pic = _city_picture(b, m, cm['picture'])
@@ -591,7 +683,7 @@ def build(b, m):
         p_src = cm['picture']
         if p_src not in data['pictures'].values():
             extra_sources.append(p_src)
-    html = layer_map_html('world-map', (W, H), data['title'], images, data['layers'], svg, pins, panels, lists, extra_tools=numbers_tool + bands_tool, note=note, after=after,
+    html = layer_map_html('world-map', (W, H), data['title'], images, data['layers'], svg, pins, panels, lists, extra_tools=numbers_tool + bands_tool + danger_tool, note=note, after=after,
                           subs=subs)
 
     p = m.Page('/lore/map/', data['title'], 'World Lore', desc=data['blurb'])

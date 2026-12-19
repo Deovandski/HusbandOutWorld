@@ -32,6 +32,7 @@
   * ### Moody Castle
 
     * A massive castle in ruins that is a favorite place for adventurers, bandits, and researchers to explore. There are tons of enemies to fight, and once in a while, someone finds a new room ready for ransacking. It is almost as if the castle itself is still alive.   
+    * Moody Castle is another name for Bahyum Castle. Its bandits are folded under the Wood People. (See World Lore Q&A › Factions and Danger Types, F2.)  
     * In the nearby village (of the same name), a tracker is updated daily with how moody the castle is. See Walking Heart Stone under Natural & Crafted Resources for more information.  
       * “Today’s Castle Mood”  
       * ![][image2]  
@@ -109,8 +110,9 @@
 * **Isekai History**  
   * The largest Fuhraies civilization is now empty. Too cold and tall for anyone to live in, but some still venture for its dangers and valuables lying there.  
   * Forway also deployed search parties to gather more information. Hidden scientific stations also permeate some areas (hidden, so they are not on the World Map). (See World Lore Q&A › Lore Consistency, #276.)
-  * Fuhrair is basically abandoned, but about 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. (See World Lore Q&A › Places to Sleep, D1.)  
+  * Fuhrair is basically abandoned, but about 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair, where the beasts keep to the cold as if guarding something, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. (See World Lore Q&A › Places to Sleep, D1.) (See World Lore Q&A › Factions and Danger Types, D5.)  
   * It's not all criminals out in Fuhrair, but there is definitely a strong correlation. (See World Lore Q&A › Places to Sleep, D1.)  
+  * Leftover experiments and the lack of people make it a strange land where Hash develops more. But those beasts don't really seem to leave the cold region, almost as if they are protective of something. (See World Lore Q&A › Factions and Danger Types, D5.)  
   * There is no embassy in Fuhrair. Old Fuhrair is the one used by humanoids. (See World Lore Q&A › Places to Sleep, D1.)
 
 * ## **Points Of Interests**
