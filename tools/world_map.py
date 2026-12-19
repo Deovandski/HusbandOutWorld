@@ -291,6 +291,21 @@ def _pictures(b, m, data):
     return out
 
 
+def _hash_picture(b, m, data, water, picture_of):
+    """The land's Hash bands as a see-through picture (#435), cached by what it is made from."""
+    colors = {x['n']: tuple(int(x['color'][i:i + 2], 16) for i in (1, 3, 5)) for x in water.get('bands', [])}
+    src = json.dumps([data['danger']['hash'], water['regions'], water.get('bands'), data['pictures']['plain'],
+                      os.path.getsize(os.path.join(m.ROOT, data['pictures']['plain'])),
+                      open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hash_bands.py'), encoding='utf-8').read()], sort_keys=True)
+    name = f'world-map-hash-{hashlib.sha1((VERSION + src).encode()).hexdigest()[:12]}.png'
+    cache = os.path.join(b.media.cache, name)
+    if not os.path.exists(cache):
+        picture_of(colors).save(cache, 'PNG')
+    os.makedirs(os.path.join(b.out, 'media'), exist_ok=True)
+    shutil.copyfile(cache, os.path.join(b.out, 'media', name))
+    return f'/media/{name}'
+
+
 def _city_picture(b, m, path):
     """A web copy of a city map (issue #219), put on white so its black lines show on a dark page. The Legacy picture is
     never changed. Cached by the source's size."""
@@ -456,14 +471,46 @@ def build(b, m):
          'danger_note': 'How dangerous the land is for travellers, as the author rules it: 1 Low, 2 Watch out, 3 High.',
          'factions_note': 'Where each bandit and black-market faction works. Factions share ground, so their colours overlap; '
                           'hatched ground is a faction\'s old ground. Press an area for the faction.',
-         'danger_type': 'Danger type', 'off_map': 'off the map'}
+         'danger_type': 'Danger type', 'off_map': 'off the map', 'band': 'band',
+         'hash_note': 'Land takes the band of its nearest water, never across a cliff or a mountain range; a few places follow the author\'s rulings.'}
     danger = data.get('danger') or {}
     d_types = danger.get('types', [])
     d_levels = {lv['n']: lv for lv in danger.get('levels', [])}
+    w_bands = {x['n']: x for x in water.get('bands', [])}
+    hash_at, hash_picture = (None, None)
+    if danger.get('hash') and os.path.exists(os.path.join(m.ROOT, data['pictures']['plain'])):   # Danger types › Hash (#435)
+        import hash_bands
+        hash_at, hash_picture = hash_bands.compute(data, water, os.path.join(m.ROOT, data['pictures']['plain']))
+    circ_xy = {c['id']: c for c in data['circles']}
 
-    def danger_text(levels):
-        """'Bandits: 2 Watch out · Beasts: 1 Low · Nature: 1 Low' for [bandits, beasts, nature]."""
-        return ' · '.join(f'{ty["title"]}: {n} {d_levels[n]["title"]}' for ty, n in zip(d_types, levels))
+    def hash_band(kind, key, x, y):
+        """A city's or circle's Hash band: the author's ruling when there is one, else the band of the spot (#435)."""
+        ruled = (danger.get('hash') or {}).get(kind, {}).get(str(key))
+        return ruled or (hash_at(x, y) if hash_at else None)
+
+    def levels(kind, key):
+        """{type id: level or band} for a place or a road circle. Stored: bandits and nature; Hash is worked out."""
+        if kind == 'places':
+            dp, pl = danger['places'][key], by_id.get(key, {})
+            out = {'bandits': dp.get('bandits'), 'nature': dp.get('nature')}
+            out['hash'] = hash_band('places', key, pl.get('x', 0), pl.get('y', 0))
+        else:
+            v, c = danger['circles'][str(key)], circ_xy.get(int(key), {})
+            out = {'bandits': v[0], 'nature': v[1], 'hash': hash_band('circles', key, c.get('x', 0), c.get('y', 0))}
+        return out
+
+    def danger_text(lv):
+        """'Bandits: 2 Watch out · Hash: band 4 Rare · Nature: 1 Low'."""
+        parts = []
+        for ty in d_types:
+            n = lv.get(ty['id'])
+            if n is None:
+                continue
+            if ty.get('bands'):
+                parts.append(f'{ty["title"]}: {T["band"]} {n} {w_bands[n]["name"]}' if n in w_bands else '')
+            else:
+                parts.append(f'{ty["title"]}: {n} {d_levels[n]["title"]}')
+        return ' · '.join(x for x in parts if x)
     places = data['places']
     by_id = {p['id']: p for p in places}
     landmarks = {}
@@ -508,11 +555,11 @@ def build(b, m):
                 facts = f'<div><dt>{esc(T["pop"])}</dt><dd>{esc(T["no_pop"])}</dd></div>'
             dp = danger.get('places', {}).get(p['id'])
             if dp:   # the Danger types layer (#426): the city's own levels
-                facts += f'<div><dt>{esc(T["danger"])}</dt><dd>{esc(danger_text([dp[ty["id"]] for ty in d_types]))}</dd></div>'
+                facts += f'<div><dt>{esc(T["danger"])}</dt><dd>{esc(danger_text(levels("places", p["id"])))}</dd></div>'
             inside = ''
             md_line = (f'- **{p["name"]}** (X {p["x"]}, Y {p["y"]})' + (f', population {p["pop"]:,}' if p.get('pop') else '')
                        + (', ruins, no population' if p.get('ruins') else '')
-                       + (f'; danger: {danger_text([dp[ty["id"]] for ty in d_types])}' if dp else ''))
+                       + (f'; danger: {danger_text(levels("places", p["id"]))}' if dp else ''))
             if link:
                 md_line += f'. [{link["label"]}]({link["url"]})' + (' (Behind The Scenes)' if link['bts'] else '')
             md.append(md_line)
@@ -588,7 +635,7 @@ def build(b, m):
         circles_svg += (f'<ellipse class="layer-map__circle" cx="{c["x"]}" cy="{c["y"]}" rx="46" ry="36" fill="{looks[c["look"]]}" '
                         f'data-open="circle" data-n="{c["id"]}" data-look="{esc(c["look"])}" data-routes="{rs}" data-x="{c["x"]}" data-y="{c["y"]}"'
                         + (f' data-art="On the map\'s art this circle is {esc(c["art"])}."' if c.get('art') else '')
-                        + (f' data-danger="{esc(danger_text(danger["circles"][str(c["id"])]))}"' if str(c['id']) in danger.get('circles', {}) else '') + '/>')
+                        + (f' data-danger="{esc(danger_text(levels("circles", c["id"])))}"' if str(c['id']) in danger.get('circles', {}) else '') + '/>')
     # every circle's number, over the circles: an option the reader switches on ("Circle numbers")
     circles_svg += ''.join(f'<text class="layer-map__circle-n" x="{c["x"]}" y="{c["y"]}">{c["id"]}</text>' for c in data['circles'])
     panels['circle'] = (
@@ -683,31 +730,43 @@ def build(b, m):
     if danger:
         md += ['## Danger types', '', T['danger_note'], '']
         circ = {c['id']: c for c in data['circles']}
-        for i, ty in enumerate(d_types):
-            g = ''
-            if ty['id'] == 'nature':
+        circ_lv = {int(cid): levels('circles', cid) for cid in danger.get('circles', {})}
+        place_lv = {pid: levels('places', pid) for pid in danger.get('places', {}) if pid in by_id}
+        hash_src = _hash_picture(b, m, data, water, hash_picture) if hash_picture else None
+        for ty in d_types:
+            g, tid = '', ty['id']
+            color = (lambda n: w_bands[n]['color']) if ty.get('bands') else (lambda n: d_levels[n]['color'])
+            if ty.get('bands'):   # Hash: the land's bands as a picture under the water's own bands
+                if hash_src:
+                    g += f'<image class="layer-map__danger-land" href="{hash_src}" x="0" y="0" width="{W}" height="{H}" preserveAspectRatio="none"/>'
+                g += (f'<svg viewBox="0 0 {ww} {wh}" width="{W}" height="{H}" preserveAspectRatio="none">'
+                      + ''.join(f'<path class="layer-map__danger-water" style="--level:{w_bands[r["band"]]["color"]}" d="{d_path(r["shapes"])}"/>'
+                                for r in water['regions'] if r.get('band') in w_bands) + '</svg>')
+            if tid == 'nature':
                 for a in danger.get('areas', []):
                     g += f'<path class="layer-map__danger-area" style="--level:{d_levels[a["nature"]]["color"]}" d="{d_path(a["shapes"])}"/>'
                 for o in danger.get('off_map', []):
                     g += (f'<text class="layer-map__danger-edge" x="{o["x"]}" y="{o["y"]}" text-anchor="{"end" if o["toward"] == "east" else "middle"}" '
                           f'style="--level:{d_levels[o["nature"]]["color"]}">' + ('▼ ' if o['toward'] == 'south' else '') + f'{esc(o["name"])}'
                           + (' ▶' if o['toward'] == 'east' else '') + f' ({esc(T["off_map"])}, {o["nature"]})</text>')
+            pick = min if ty.get('bands') else max   # a road piece shows the worse of its two circles (band 1 is the most Hash)
             for r in data['routes']:
-                ids = [c for c in r['ids'] if str(c) in danger['circles'] and c in circ]
+                ids = [c for c in r['ids'] if c in circ_lv and c in circ and circ_lv[c].get(tid)]
                 for c1, c2 in zip(ids, ids[1:]):
-                    lv = max(danger['circles'][str(c1)][i], danger['circles'][str(c2)][i])
+                    lv = pick(circ_lv[c1][tid], circ_lv[c2][tid])
                     g += (f'<line class="layer-map__danger-road" x1="{circ[c1]["x"]}" y1="{circ[c1]["y"]}" x2="{circ[c2]["x"]}" y2="{circ[c2]["y"]}" '
-                          f'style="--level:{d_levels[lv]["color"]}"/>')
-            for pid, dp in danger.get('places', {}).items():
-                pl = by_id.get(pid)
-                if pl:
+                          f'style="--level:{color(lv)}"/>')
+            for pid, lv in place_lv.items():
+                pl, dp = by_id[pid], danger['places'][pid]
+                if lv.get(tid):
                     g += (f'<circle class="layer-map__danger-city" data-open="{esc(pid)}" data-x="{pl["x"]}" data-y="{pl["y"]}" cx="{pl["x"]}" cy="{pl["y"]}" '
-                          f'r="{dp["r"]}" style="--level:{d_levels[dp[ty["id"]]]["color"]}"/>')
+                          f'r="{dp["r"]}" style="--level:{color(lv[tid])}"/>')
             danger_svg += f'<g data-danger="{esc(ty["id"])}">{g}</g>'
         for pid, dp in sorted(danger.get('places', {}).items(), key=lambda kv: m.alpha_key(by_id[kv[0]]['name']) if kv[0] in by_id else ''):
             if pid in by_id:
-                md.append(f'- {by_id[pid]["name"]}: {danger_text([dp[ty["id"]] for ty in d_types])}')
-        md += ['', 'Each road circle has its own levels; the map file lists them (`danger` › `circles`, in the order bandits, beasts, nature).']
+                md.append(f'- {by_id[pid]["name"]}: {danger_text(place_lv[pid])}')
+        md += ['', 'Each road circle has its own levels: bandits and nature are in the map file (`danger` › `circles`), and Hash is worked out '
+               'from the water\'s bands, the cliffs and mountains and the author\'s rulings (`danger` › `hash`).']
         md.append('')
     # ---- distance and height labels
     measures = ''
@@ -748,13 +807,16 @@ def build(b, m):
     scale = (f'<p class="layer-map__scale">Scale, from the author\'s tracking map: one grid square is <span translate="no">{esc(sc.get("grid", ""))}</span> '
              f'(<span translate="no">{esc(sc.get("grid_area", ""))}</span>, <span translate="no">{esc(sc.get("grid_pop", ""))}</span>), so the whole map is about '
              f'{W * sc["km_per_px"]:,.0f} by {H * sc["km_per_px"]:,.0f} Km. {esc(sc.get("note", ""))}</p>') if sc.get('km_per_px') else ''
-    after = (f'<div data-needs="water"><ul class="layer-map__key">{key}</ul><p class="layer-map__caption">{esc(water.get("bands_note", ""))}</p></div>') if key else ''
+    after = ''   # the Hash bands' key is under Danger types › Hash now (#435)
     if fac_key:
         after += f'<div data-needs="factions"><p class="layer-map__caption">{esc(T["factions_note"])}</p><ul class="layer-map__key">{fac_key}</ul></div>'
     if d_levels:
-        after += (f'<div data-needs="danger"><ul class="layer-map__key">'
+        after += (f'<div data-needs="danger"><div class="layer-map__key-levels"><ul class="layer-map__key">'
                   + ''.join(f'<li><span class="layer-map__swatch" style="--band:{lv["color"]}"></span>{lv["n"]} {esc(lv["title"])}</li>' for lv in d_levels.values())
                   + f'</ul><p class="layer-map__caption">{esc(T["danger_note"])}</p></div>')
+        if key:
+            after += (f'<div class="layer-map__key-bands"><ul class="layer-map__key">{key}</ul><p class="layer-map__caption">{esc((water.get("bands_note", "") + " " + T["hash_note"]).strip())}</p></div>')
+        after += '</div>'
     subs = []
     for cid, cm in cities.items():   # each city map (#219): the same component, over the city's own picture
         pic = _city_picture(b, m, cm['picture'])
@@ -786,8 +848,17 @@ def build(b, m):
     for r in water['regions']:
         p.search.append({'t': r['name'], 'u': f'/lore/map/#w-{r["id"]}', 's': data['title'], 'x': f'{r["where"]} {r["lore"]}', 'b': False})
     os.makedirs(os.path.join(b.out, 'data'), exist_ok=True)
-    for name in ('world-map.json', data['water']):
-        shutil.copyfile(os.path.join(m.CONTENT, name), os.path.join(b.out, 'data', name))
+    shutil.copyfile(os.path.join(m.CONTENT, data['water']), os.path.join(b.out, 'data', data['water']))
+    if danger.get('hash'):   # the published copy also carries the Hash bands the build worked out (#435), for the game and the campaign
+        out = json.loads(open(path, encoding='utf-8').read())
+        out['danger']['hash']['bands'] = {
+            '_about': 'Worked out by the build from the rest of "hash" and the water regions: every city\'s and road circle\'s Hash band, 1 Most to 5 Rarest.',
+            'places': {pid: lv['hash'] for pid, lv in place_lv.items() if lv.get('hash')},
+            'circles': {str(c): lv['hash'] for c, lv in sorted(circ_lv.items()) if lv.get('hash')}}
+        with open(os.path.join(b.out, 'data', 'world-map.json'), 'w', encoding='utf-8') as f:
+            json.dump(out, f, ensure_ascii=False, indent=1)
+    else:
+        shutil.copyfile(path, os.path.join(b.out, 'data', 'world-map.json'))
     _share(b, m, data, html + scale)
     b.add(p)
     b.world_map = {'links': links, 'pics': pics, 'differ': lore.differ}
