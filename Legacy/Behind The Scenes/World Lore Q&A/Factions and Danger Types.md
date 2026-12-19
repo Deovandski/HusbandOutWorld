@@ -141,8 +141,13 @@ His later answer, folding its bandits under the Wood People, is in F8.
 **Deovandski's answer** (2026-12-19, word for word)
 > 1) Red Winga. Remove fuhrair, cruro, ganyrami. Increase in Deltacross.
 
+**Asked:** "Heavy in Forway" was the AI's reading of their entry (their houses are centred on Forway). Is it right?
+
+**Deovandski's answer** (2026-12-19, word for word)
+> Red Winga is heavy in Forway.
+
 **Applied**
-- `Factions.md` › Red Winga › Area of operation: heavy in Forway and Flatland, medium in Freeish and Deltacross, some in Sanbi and the other cities, little in Endlessfog, barely any in Tastyleaf, none in Gandew, Fuhrair, Cruro or Ganyrami. Forway's "heavy" is the AI's reading of their entry (their houses are centred on Forway).
+- `Factions.md` › Red Winga › Area of operation: heavy in Forway and Flatland, medium in Freeish and Deltacross, some in Sanbi and the other cities, little in Endlessfog, barely any in Tastyleaf, none in Gandew, Fuhrair, Cruro or Ganyrami.
 
 ---
 
