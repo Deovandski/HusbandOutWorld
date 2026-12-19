@@ -514,3 +514,13 @@ On gear, the vine's sap does the work; the nari carries it into the body for Tie
 | II (Localized) | Rubbed on hands or feet, they stay nimble in the snow, with no numbness or frostbite. The skin there turns faintly yellow-green. |
 | III (Regional) | Swallowed, the chest and limbs shrug off cold water: a person can swim in winter water for a while. Lips and nails turn yellow. |
 | IV (Whole Body) | The whole body takes no harm from the cold for about a day, even in ice water. The skin goes passion-fruit yellow, and the person sweats a sticky, sweet sap. |
+
+## Lure Glow Gel
+
+Made from ground nari mixed with Hotasol glow, the belly paste a courting Hotasol lights the shallows with. A Nari Gel shop makes it, for less when the customer brings the glow.
+
+- **Usage:** Rubbed on a lure, it glows like a courting Hotasol. At dusk and at night, the fish that eat Hotasol follow the glow straight to the hook: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa.
+
+| Tier | Effect |
+|---|---|
+| I (Cosmetic) | Rubbed on a lure, it glows yellow through the night. |
