@@ -302,3 +302,18 @@
   .layer-map__scroll { max-height: 70vh; }
 }
 @media (prefers-reduced-motion: reduce) { .layer-map * { scroll-behavior: auto !important; transition: none !important; } }
+
+/* Fauna, Flora and Beasts and the land regions (#445): an entry draws its areas (one <use> each of a path in <defs>);
+   where it lives is solid, where it is also found fainter and dashed. A heading line sits between a group's layers. */
+.layer-map g[data-life] { display: none; cursor: pointer; }
+.layer-map__life { fill: var(--life); stroke: var(--life); }
+.layer-map__life--main { fill-opacity: .5; stroke-width: 2.5; }
+.layer-map__life--also { fill-opacity: .25; stroke-width: 2; stroke-dasharray: 10 7; }
+.layer-map__land { fill: var(--land); fill-opacity: .42; stroke: var(--land); stroke-width: 2.5; cursor: pointer; }
+.layer-map__land:hover { fill-opacity: .62; }
+.layer-map__land-label { font: 700 64px/1 system-ui, -apple-system, "Segoe UI", sans-serif; fill: #fff; stroke: #111; stroke-width: 9px; paint-order: stroke; cursor: pointer; }
+.layer-map__subhead { margin: .5rem 0 .1rem; padding-inline-start: .3rem; font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; opacity: .7; list-style: none; }
+.layer-map__tree.is-finding .layer-map__subhead { display: none; }
+.layer-map__life-key { display: none; margin: .4rem 0; }
+.layer-map__life-key .layer-map__swatch { margin-inline-end: .35rem; }
+.layer-map__life-tags { opacity: .8; font-size: .9em; }

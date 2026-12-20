@@ -1,0 +1,253 @@
+# Fauna, Flora and Beasts: World Lore Q&A
+
+On 2026-12-19 Deovandski asked for a new section of the Interactive World Map showing where the fauna, flora and beasts live (GitHub issue #445). The AI (Claude) proposed every entry's areas on a private page, from each entry's Habitat line, and he corrected them over the evening, often on a screenshot with an area circled or a line drawn in black. This file keeps his answers word for word and where they went.
+
+The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora and Beasts, and Regions › Forests, Highlands, Lowlands, Open Land and Swamps).
+
+## Contents
+
+| # | Topic | Status |
+|---|---|---|
+| L1 | A new section: Fauna, Flora and Beasts | Applied |
+| L2 | The lower region and heights | Applied |
+| L3 | The desert, tags, one at a time, no Hash | Applied |
+| L4 | Legunia and the plains | Applied |
+| L5 | Winga and Pink Winga | Applied |
+| L6 | Lakes, Lukewarm Lake, the waters around | Applied |
+| L7 | Two strips are mountain | Applied |
+| L8 | Flatland Lakes | Applied |
+| L9 | Egua | Applied |
+| L10 | Magina, Nica, Yabuca, Culuim, Wooly, Barina, Sweetlake | Applied |
+| L11 | Wozen | Applied |
+| L12 | The seven forests | Applied |
+| L13 | Tags cover their whole area | Applied |
+| L14 | Monica Swarm, Flinga, White Roundies | Applied |
+| L15 | Yuyta, the Sanbi fish, Midridge, the edge | Applied |
+| L16 | Regions | Applied |
+| L17 | Names and outlines | Applied |
+| L18 | Built | Applied |
+
+---
+
+## L1. A new section: Fauna, Flora and Beasts
+
+**Deovandski** (2026-12-19, word for word)
+> Actually, just realized that we do still have beasts. We should create a new Major section (like Travel, Place) for Fauna, Flora and Beasts.
+> That we are showing their inhabit in the world. Create an artifact for us to work on that
+
+**Applied**
+- A new group in the layer tree, Fauna, Flora and Beasts, drawn from each entry's Habitat line in the World Lore (`content/habitats.json`).
+
+---
+
+## L2. The lower region and heights
+
+**Deovandski** (2026-12-19, word for word)
+> Lower region: is "lower" everything below Tolerideme's cliffs, as opposed to the plateau? below Tolerideme cliffs.
+> Heights: many plants give only a height, like "~0 to ~1 km". Is the Gandew desert under 1 km too? Yes, but not every plant will be there.
+
+**Applied**
+- The lowlands are all the land below Tolerideme's cliffs, the desert included (not the mountains or Hifuna).
+
+---
+
+## L3. The desert, tags, one at a time, no Hash
+
+**Deovandski** (2026-12-19, word for word)
+> Bagarisas for sure would stay out of the desert. I believe I give enough hints as to what is on the desert vs not. Crawl through and decide and let me know the list for things you are unsure. Also use chips on the fauna, flora, beast name for "Desert", "Florest", or "Multi" etc
+> Let's do one at time on the layer picker.
+> move all of those behind the scenes new fish into public. there's no reason to keep any of them hidden.
+> No hash on this view.
+
+**Applied**
+- Each entry's desert, decided from its whole entry; the ones the AI was unsure of went back to him (L11, L10).
+- Tags beside every name; one entry at a time; Hash {X} is left out (Danger types › Hash shows it).
+- The new fish were already public (each has a Website Description).
+
+---
+
+## L4. Legunia and the plains
+
+**Deovandski** (2026-12-19, word for word)
+> 1) Just desert but does expand a bit towards Forway and down to sweet lake. Like it also lives in the open plains near forway and towards Sanbi.
+> Monica is also tagged plains. Attached is the definition of the plains region
+
+**Applied**
+- Legunia: the desert, also found on its fringe and the plains.
+- The plains are his outline.
+
+---
+
+## L5. Winga and Pink Winga
+
+**Deovandski** (2026-12-19, word for word)
+> Pink winga is Plateau only. Winga spreads into plains, and wooded areas
+
+**Applied**
+- Winga/Pink Winga is drawn as two entries.
+
+---
+
+## L6. Lakes, Lukewarm Lake, the waters around
+
+**Deovandski** (2026-12-19, word for word)
+> Sweetlake is also a lake. Also, let's separate two distinctons.
+> "Freeish Lakes" and "Lukewarm Lake" as Lukewarm Lake is more of its own biome.
+> Also for all sea creatures, let's have a "Where it lives" which is the current data, and surrounding water will get the "Also found fewer, sometimes" tags
+
+**Applied**
+- Lukewarm Lake and the Freeish Lakes are tags of their own; a water creature is also found in the waters touching its own (sea fish only in the sea, lake and river fish only in fresh water).
+
+---
+
+## L7. Two strips are mountain
+
+**Deovandski** (2026-12-19, word for word)
+> For lowlands, remove the two regions I crossed with X as they are mountain region (Fuhrair and Old Fuhrair)
+
+**Applied**
+- The strips by Fuhrair and Old Fuhrair are part of the Fuhrair Mountains.
+
+---
+
+## L8. Flatland Lakes
+
+**Deovandski** (2026-12-19, word for word)
+> The lake area I circled will no longer be Freeish Lakes, but instead "Flatland Lakes"
+
+**Applied**
+- See World Map W11: Flatland Lakes became a water region of its own.
+
+---
+
+## L9. Egua
+
+**Deovandski** (2026-12-19, word for word)
+> For eguas, remove the desert as that is not their natural habitat
+
+**Applied**
+- Egua's also found leaves the desert out.
+
+---
+
+## L10. Magina, Nica, Yabuca, Culuim, Wooly, Barina, Sweetlake
+
+**Deovandski** (2026-12-19, word for word)
+> * Magina and Nica: their entries only give a height. Do they grow in the desert? No.
+> * Yabuca: do wild breeds grow in the desert? Yes! One with tough shell and sour taste, but it has tons of water inside.
+> Also remove Culuim from Flatland lakes.
+> Wooly. Tag Gandew as a location and remove them from the desert.
+> Barina also add in coastal areas.
+> Luchuka, it's tagged Freeish Lakes but it is not on sweet lake. Have SweetLake be its own tag, and let's have all current freeish Lakes also tag Sweet Lake.
+
+**Applied**
+- Yabuca is also found in the desert (the wild breed is not in its World Lore entry yet).
+- Wooly: the Fuhrair Mountains and Gandew itself; Barina: also the coast; Sweetlake is its own tag.
+
+---
+
+## L11. Wozen
+
+**Deovandski** (2026-12-19, word for word)
+> Also for Wozens, have it expand as "also found" on plains, and other forests. It is also common on forests all the way to bottom left of the map
+
+**Applied**
+- Wozen: the Freeish Forests and Woodland, also found on the plains and in the other forests.
+
+---
+
+## L12. The seven forests
+
+**Deovandski** (2026-12-19, word for word)
+> I see "Forest" meaning a lot of different areas. I think we need to define better the Forest regions. There's Freeish Forests, Woodland, Triangle Forests, Delta Forests, Sanbi Forests, Cruro Forests, and Endless Forest. Retag Appropriately
+> Also remove Multi. Let's be explicit and allow more tagging.
+
+**Applied**
+- The wooded lowlands split into his seven forests; every tag is shown.
+
+---
+
+## L13. Tags cover their whole area
+
+**Deovandski** (2026-12-19, word for word)
+> Have winga "also found" on woodland and freeish forest and plains.
+> On Piratu, on the "Where it lives" right by the deltacross, let's tweak that area to "Delta" or another appropriate name for fresh/salty water mix. Piratu is not found upstream at all.
+> Also instead of "Sea" tag use the corresponding sea area tags.
+> See attached. For Freeish forest, there is a slinky small band near sundeath appearing. No. Deatach from the tag.
+> Fanchaki: Set it to "Also found" on freeish forest.
+> For "Desert" tag we need to separate actual desert from the transitional oasis like section near Sundeath and west of Flatland.
+> Black Sapphire Tree has Plains tagged but it does not cover the same area as Cinika. Fix the tag to cover properly.
+> Shapeshifter has Freeish Forest tag but its coverage is not correct. fix the tag
+
+**Applied**
+- A tag covers its whole area; the Shared Delta is tagged Delta, and Piratu lives only at its mouth by Deltacross; seas are tagged by name.
+
+---
+
+## L14. Monica Swarm, Flinga, White Roundies
+
+**Deovandski** (2026-12-19, word for word)
+> Have Monica Swarm no longer be BTS.
+> Flinga, set it to Hifuna as that's where they come from, but they never seen to land anywhere.
+> Set tag of "Whiteland" for White roundies as well
+
+**Applied**
+- Monica Swarm and Buzeta got Website Descriptions (GitHub #441).
+- Flinga: Hifuna, also found everywhere; White Roundies light up Whiteland at the map's edge.
+
+---
+
+## L15. Yuyta, the Sanbi fish, Midridge, the edge
+
+**Deovandski** (2026-12-19, word for word)
+> Check Yuyta tag. It says Sanbi Forest but its mappings seems off, mostly mapping towards Tastyleaf instead.
+> * Which waters do the Sanbi fish and Sabala live in? Check the lore or Sinoi game. Should be defined there.
+> Two tags it is. And yes for the lands past the edge.
+
+**Applied**
+- The Sanbi fish and Sabala live in the waters Sinoi the Fisherman fishes them from (Sanbi, Tastyleaf, Triangle and Endlessfog).
+- The in-between land is two tags: Midridge (by Sundeath) and Flatland's Oasis.
+
+---
+
+## L16. Regions
+
+**Deovandski** (2026-12-19, word for word)
+> Also, Under Regions, Can you propose a way to show the tags there? Like, Maybe have a "Forest" region that then highlight with names all the different forest regions.
+> Something akin to the water regions but for the new areas we tagged
+> For your question: (Forests, Open land, Highlands.) Those will be the 3 new regions within the Region Dropdown.
+> Also remove the "regions" from Water and Economic. That way it will be, Forest, Open Land, Highlands, Water & Economic (do alphabetize for me.)
+> Also we are missing Swamp on the regions.
+> And replace coastal forest with the proper forest tags we did.
+> Also let's have a region option for "Lowlands" that shows how extensive it is.
+
+**Applied**
+- Regions: Economic, Forests, Highlands, Lowlands, Open Land, Swamps and Water, A to Z.
+
+---
+
+## L17. Names and outlines
+
+**Deovandski** (2026-12-19, word for word)
+> Let's rename "Highlands > The mountains by the desert" to "Fuhrair Mountains" and "mountains of Blood" to "Nari Mountains"
+> Attached. In black this is now going to be Sanbi Forests.
+> Plains is going to lose its "south" chunk as I drew a black line through it
+> In Cruro forest there's two small isolated circles. remove them.
+> Open Land > Flatland Pass. Remove it. That is part of the Fuhrair Mountains.
+> Open Land > The grasslands to the east. Remove it. The small highlighted piece will become part of Sanbi forest.
+> Fuhrair mountains end its south marking on the black contour I placed
+> Koalin: Sanbi and Cruro Forest.
+> Revised the swamp
+
+**Applied**
+- Every outline he drew is in `content/habitats.json` (marked drawn by him, or by Claude and corrected by him).
+
+---
+
+## L18. Built
+
+**Deovandski** (2026-12-19, word for word)
+> Approved. Build it.
+
+**Applied**
+- GitHub issue #445.

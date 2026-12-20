@@ -132,7 +132,8 @@ def layer_tree_html(uid, layers, words):
         if not l.get('items'):
             rows += node(l)
             continue
-        kids = ''.join(node(it, l) for it in l['items'])
+        kids = ''.join(f'<li class="layer-map__subhead" aria-hidden="true">{esc(it["heading"])}</li>' if it.get('heading') else node(it, l)
+                       for it in l['items'])   # a heading is a quiet line between a group's layers (Fauna · Herbivores, #445)
         name = esc(l['title'])
         rows += (f'<li class="layer-map__group{" is-pick" if l.get("pick") else ""}" data-node="{esc(l["id"])}"' + (' data-open-default' if l.get('open') else ' data-shut') + '>'
                  f'<div class="layer-map__node layer-map__node--group">'
@@ -240,6 +241,7 @@ def _share(b, m, data, markup):
     credit = (f'<p class="layer-map__from">From the <a href="{base}/lore/map/">{esc(data["title"])}</a> of '
               f'<span translate="no">#HusbandOutWorld</span>.</p>')
     with open(os.path.join(b.out, 'data', 'world-map.html'), 'w', encoding='utf-8') as f:
+        markup = re.sub(r'<div class="layer bts">.*?</div>', '', markup, flags=re.S)   # Behind The Scenes text stays on this site (#445)
         f.write(absolute(re.sub(r' data-remember="[^"]*"', '', markup), base) + credit + '\n')   # another site decides whether to remember (#432)
     title = esc(data['title'])
     with open(os.path.join(b.out, 'data', 'world-map-example.html'), 'w', encoding='utf-8') as f:
@@ -369,7 +371,7 @@ def city_map_html(uid, cm, city, marks, hits, pic, alt, words=None):
 class Lore:
     """Finds the World Lore entry a place on the map points at, and whether that entry is only in Behind The Scenes."""
     ORDER = {'city': ('Cities', 'Kingdoms', 'Lands', 'Villages'), 'village': ('Villages', 'Lands', 'Cities'),
-             'poi': ('Lands', 'Cities', 'Villages'), 'faction': ('Factions', 'Villages')}
+             'poi': ('Lands', 'Cities', 'Villages'), 'faction': ('Factions', 'Villages'), 'life': ('Fauna', 'Flora', 'Beasts')}
 
     def __init__(self, b, m):
         self.m = m
@@ -474,7 +476,12 @@ def build(b, m):
          'factions_note': 'Where each bandit and black-market faction works. Factions share ground, so their colours overlap; '
                           'hatched ground is a faction\'s old ground. Press an area for the faction.',
          'danger_type': 'Danger type', 'off_map': 'off the map', 'off_map_kind': 'Off the map', 'band': 'band',
-         'hash_note': 'Land takes the band of its nearest water, never across a cliff or a mountain range; a few places follow the author\'s rulings.'}
+         'hash_note': 'Land takes the band of its nearest water, never across a cliff or a mountain range; a few places follow the author\'s rulings.',
+         'life_note': 'Where each creature and plant of the World Lore lives, as the author rules it: where it lives is solid, where it is also found (fewer, sometimes) is fainter and dashed.',
+         'lives': 'Where it lives', 'also': 'Also found', 'edge': 'Past the map\'s edge', 'habitat': 'Habitat, in the World Lore:', 'about': 'About it',
+         'lives_here': 'Lives here', 'also_here': 'Also found here', 'drawn': 'Drawn', 'none': 'None',
+         'bts_life': 'Heads-up: its notes are only in Behind The Scenes, the author\'s full notes, with spoilers.',
+         'drawn_deo': 'By the author.', 'drawn_claude': 'By Claude, corrected by the author.', 'drawn_data': 'From what the map already had: the water regions, the economic regions, the cliffs and mountains.'}
     danger = data.get('danger') or {}
     d_types = danger.get('types', [])
     d_levels = {lv['n']: lv for lv in danger.get('levels', [])}
@@ -736,6 +743,16 @@ def build(b, m):
         md.append(f'- **{f["name"]}**: {f["where"]}.' + (f' [{link["label"]}]({link["url"]})' + (' (Behind The Scenes)' if link['bts'] else '') if link else ''))
     if data.get('factions'):
         md.append('')
+    # ---- Fauna, Flora and Beasts and the land regions (#445)
+    habs = None
+    hab_path = os.path.join(m.CONTENT, 'habitats.json')
+    if os.path.exists(hab_path):
+        import habitats
+        hab = json.load(open(hab_path, encoding='utf-8'))
+        habs = habitats.build(hab, water, (W, H), lore, esc, lambda link: _more(link, T['more'], T['bts_life']), T,
+                              os.path.join(m.ROOT, 'Legacy', 'Behind The Scenes', 'World Lore'))
+        panels.update(habs['panels'])
+        md += habs['md']
     # ---- danger types (#426): for the chosen type, the nature areas, each road painted circle by circle, each city's round area
     danger_svg = ''
     if danger:
@@ -787,11 +804,17 @@ def build(b, m):
            f'<g data-layer="economy">{eco_svg}</g>'
            f'<defs><pattern id="world-map-hatch" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
            f'<rect width="40" height="40" fill="#8b9599" fill-opacity=".25"/><rect width="14" height="40" fill="#3b4447" fill-opacity=".55"/></pattern></defs>'
+           + (f'<defs>{habs["defs"]}</defs>' + ''.join(f'<g data-layer="land-{k}">{v}</g>' for k, v in habs['regions'].items())
+              + f'<g data-layer="life">{habs["life"]}</g>' if habs else '') +
            f'<g data-layer="factions">{fac_svg}</g><g data-layer="danger">{danger_svg}</g>'
            f'<g data-layer="roads">{circles_svg}</g><g data-layer="measures">{measures}</g>')
     lists += [('Roads and sea lanes', [(rid, t) for rid, t, _ in route_rows]), ('Water regions', water_rows), ('Economic regions', eco_rows)]
     if fac_rows:
         lists.append(('Factions', fac_rows))
+    if habs:
+        lists.append(('Fauna, Flora and Beasts', habs['rows']))
+        for kid, title in habitats.REGIONS:
+            lists.append((title, habs['region_rows'][kid]))
     for rid, _, mid in route_rows:  # a road's row scrolls to the middle of the road
         if mid:
             panels[rid] += f'<span data-at="{mid["x"]},{mid["y"]}" hidden></span>'
@@ -805,6 +828,10 @@ def build(b, m):
         l = dict(l)
         if l.get('items_from') == 'factions':
             l['items'] = [{'id': f'faction-{f["id"]}', 'title': f['name'], 'on': True, 'swatch': f['color']} for f in data.get('factions', [])]
+        if l.get('items_from') == 'habitats':
+            if not habs:
+                continue
+            l['items'] = habs['items']
         layers.append(l)
     key = ''.join(f'<li><span class="layer-map__swatch" style="--band:{x["color"]}"></span>{esc(water.get("band_label", "Band"))} {x["n"]}: {esc(x["name"])}</li>'
                   for x in water.get('bands', []))
@@ -824,6 +851,9 @@ def build(b, m):
         if key:
             after += (f'<div class="layer-map__key-bands"><ul class="layer-map__key">{key}</ul><p class="layer-map__caption">{esc((water.get("bands_note", "") + " " + T["hash_note"]).strip())}</p></div>')
         after += '</div>'
+    if habs:
+        after += (f'<div data-needs="life"><p class="layer-map__caption">{esc(T["life_note"])}</p>{habs["keys"]}</div>'
+                  f'<style>{habs["style"]}</style>')
     subs = []
     for cid, cm in cities.items():   # each city map (#219): the same component, over the city's own picture
         pic = _city_picture(b, m, cm['picture'])
@@ -856,6 +886,8 @@ def build(b, m):
         p.search.append({'t': r['name'], 'u': f'/lore/map/#w-{r["id"]}', 's': data['title'], 'x': f'{r["where"]} {r["lore"]}', 'b': False})
     os.makedirs(os.path.join(b.out, 'data'), exist_ok=True)
     shutil.copyfile(os.path.join(m.CONTENT, data['water']), os.path.join(b.out, 'data', data['water']))
+    if habs:
+        shutil.copyfile(hab_path, os.path.join(b.out, 'data', 'habitats.json'))
     if danger.get('hash'):   # the published copy also carries the Hash bands the build worked out (#435), for the game and the campaign
         out = json.loads(open(path, encoding='utf-8').read())
         out['danger']['hash']['bands'] = {
