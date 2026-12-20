@@ -645,3 +645,28 @@ GitHub issue #429 (from #426, Vraki-West-March-Campaign-D-D#64 and Sinoi-the-fis
 - `decided`: the three rulings above.
 - Circle 269's `art` note and the `_about`: the circles are drawn by code from `content/world-map.json`, their source of truth; the hand-drawn circles on the map's art are no longer relied on.
 - The Vraki West March campaign's route table and Sinoi the Fisherman read the new road from this file.
+
+## M24. Waterways in deep blue, and the boat lanes from Deltacross to Minala to Fork Point
+
+GitHub issue #447. Worked out on a proposal page in the chat, with the circles drawn at their real size over the map.
+
+**His request** (2026-12-19, in the chat): "Then afterwards proposing adding the circles from Deltacross to Minala village. I think 4 circles should be it, and it will follow the river. I am asking that so that I can then plug it into Sinoi the game. Then add path from Minala to Banhia (I believe 2 or 3 circles) so that it allows connect to Forway without going through crossroad"
+
+**His change** (2026-12-19, in the chat): "Instead of Minala to Banhia, let's do to Fork Point! And let's focus on water ways instead. In terms of danger, set it to 2 for bandit."
+
+**Colour, nature, Fork Point to Forway, boat or bank** (2026-12-19, in the chat): "1) Make it gray to match the sea lanes. 2) Yep. 3) One circle between 277-111 and it is a road. 4) boat."
+
+**At the real size** (2026-12-19, in the chat): "Actually, can you render the actual circles on the artifact? Maybe we won't need a circle from Forkpoint to Forway"
+
+**His follow-up** (2026-12-19, in the chat): "Shift to 3 circles per route. Also let's go ahead and standardize all waterways with a deep blue color since some roads do use gray as well. And if any roads use deep blue, shift to another color. Have the circle number of sea routes also be in blue instead of black"
+
+**The water parts of roads** (2026-12-19, in the chat): "201, 195, 163 are sea/water routes", then "Also sea/water routes: 36, 54, 61, 37, 38, 28, 56, 55, 88, 93, 103, 107, 116, 104, 94, 89, 83, 79, 74, 75, 70, 66, 57, 44, 29, 22"
+
+**The last three** (2026-12-19, in the chat): "1) Instead of pink, could we do cyan? 2) you are right. 52, 43, 26, 20, 14, 12, 6 are water/ sea as well. 3) Remove 276 and space out the other circles to close the gap", then "Go for it."
+
+**Applied**
+- `content/world-map.json` › looks: a new look, **deep blue** (#1c3a9e), for every waterway, and **cyan** (#00e5e5) for Forway to Sanbi, which was the one road in blue (the blue look is gone). `numbers` gives deep blue circles blue numbers (#3f8cff).
+- Deep blue: every circle on the sea lanes, the lanes off the edge and the boat lanes to Cocona Island and Sandwich, and the circles he named on roads: the Sanbi to Waterfall, Sanbi to Cruro, Waterfall to Cruro and Cruro to Tastyleaf routes, and Tolerideme to Wingarest, Tolerideme to Waterfall and Waterfall to Wingarest, all on the water; 52, 43, 26, 20, 14, 12 and 6 across Lukewarm Lake (Flatland to Hifuna, as the route table already said: "across the lake"); 195 and 201 across SweetLake; 163 into Deltacross; 22 on Tastyleaf to Hifuna. 164 at Deltacross and 231 at Ganyrami, where a road meets a sea lane, keep their road's colour. Each route's "On the map" words follow its circles.
+- New circles 270 to 275, three per lane, evenly spaced along the line he marked on the rivers: **Deltacross to Minala**, 270, 271, 272, and **Minala to Fork Point**, 273, 274, 275 (spread so 275 lands at Fork Point and touches 111, the gaps from Minala to 111 all the same). Bandits 2, nature 1. Marked "Village roads (2026-12-19)".
+- **Fork Point to Forway**, a road of 1 circle: 111. No new circle (276 was proposed and removed).
+- `decided`: the rulings above. Sinoi the Fisherman and the Vraki West March campaign read the colours and the new lanes from this file.

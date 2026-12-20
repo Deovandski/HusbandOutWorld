@@ -630,7 +630,7 @@ def build(b, m):
         for c in r['ids']:
             on_routes.setdefault(c, []).append(rid)
         road = f'{names[r["from"]]} to {names[r["to"]]}' + (f' {T["by"]} {names[r["via"]]}' if r.get('via') else '')   # a second road (#426)
-        text = f'{road}: {r["circles"]} circles'
+        text = f'{road}: {r["circles"]} circle' + ('' if r["circles"] == 1 else 's')
         route_li += f'<li data-route="{rid}">{esc(text)} <span class="layer-map__look">({esc(r["look"])})</span></li>'
         md.append(f'- {text} ({r["look"]})')
         first = next((c for c in data['circles'] if r['ids'] and c['id'] == r['ids'][len(r['ids']) // 2]), None)
@@ -655,7 +655,10 @@ def build(b, m):
                         + (f' data-art="On the map\'s art this circle is {esc(c["art"])}."' if c.get('art') else '')
                         + (f' data-danger="{esc(danger_text(levels("circles", c["id"])))}"' if str(c['id']) in danger.get('circles', {}) else '') + '/>')
     # every circle's number, over the circles: an option the reader switches on ("Circle numbers")
-    circles_svg += ''.join(f'<text class="layer-map__circle-n" x="{c["x"]}" y="{c["y"]}">{c["id"]}</text>' for c in data['circles'])
+    # a look can give its numbers a colour of their own ('numbers': deep blue's are blue, #447)
+    nums = data.get('numbers', {})
+    circles_svg += ''.join(f'<text class="layer-map__circle-n" x="{c["x"]}" y="{c["y"]}"'
+                           + (f' style="fill:{nums[c["look"]]}"' if c['look'] in nums else '') + f'>{c["id"]}</text>' for c in data['circles'])
     panels['circle'] = (
         '<h3>Road circle <span data-fill="n" translate="no"></span></h3>'
         '<p class="layer-map__kind">A step of travel on the road tracking map</p>'
