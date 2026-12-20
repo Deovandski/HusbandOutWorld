@@ -280,7 +280,8 @@
     * **Freeish Bay**: The rivers around Freeish, down to the coast, flowing into Ganyrami Bay. (See World Lore Q&A › World Map, W1.) (See World Lore Q&A › Lore Consistency, #299.)  
     * **Blood Lakes**: The mountain lakes and streams around Blood, and the lakes to its south-west. (See World Lore Q&A › World Map, W1.)  
     * **Sweetlake**: The lake in the far west, and its streams along the roads near Blood. (See World Lore Q&A › World Map, W1.)  
-    * **Midridge Ponds**: The ponds where the desert meets the trees, toward Sundeath, and in Flatland's oasis. (See World Lore Q&A › World Map, W1.) (See World Lore Q&A › Lore Consistency, #299.)  
+    * **Midridge Ponds**: The ponds where the desert meets the trees, toward Sundeath. (See World Lore Q&A › World Map, W1 and W11.) (See World Lore Q&A › Lore Consistency, #299.)  
+    * **Flatland Lakes**: The ponds in Flatland's oasis. (See World Lore Q&A › World Map, W11.)  
     * **Boiling Lake**: The top of Endlessboil's mountain. (See World Lore Q&A › World Map, W1.)  
     * **Hifuna Lakes**: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater. (See World Lore Q&A › World Map, W10.)  
   * **Salt water**  
@@ -311,7 +312,7 @@
     * **1, Most**: Hifuna Lakes, Badwater.  
     * **2, Often**: Lukewarm Lake, Cruro Swamps, Eastreach.  
     * **3, Sometimes**: Tolerideme Sea, Forkwaters, Newland Crossing.  
-    * **4, Rare**: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.  
+    * **4, Rare**: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.  
     * **5, Rarest**: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.  
 
 * ## **Points Of Interests**

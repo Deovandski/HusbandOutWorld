@@ -27,6 +27,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | W8 | Forway's fishing | Applied |
 | W9 | The sea borders | Approved as drawn |
 | W10 | Hifuna Lakes | Applied |
+| W11 | Flatland Lakes | Applied |
 | M1 | The page's name and where it is linked | Applied |
 | M2 | The economic regions layer | Kept, off by default |
 | M3 | The "pop 22,000" label | Left out |
@@ -215,6 +216,24 @@ He added this region himself (see W1).
 
 **Applied**
 - `Land.md` › Water Regions: "Hifuna Lakes: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater."
+
+---
+
+## W11. Flatland Lakes
+
+The Midridge Ponds had three ponds: two where the desert meets the trees toward Sundeath, and one in Flatland's oasis. While tagging where the fauna and flora live (the Fauna, Flora and Beasts proposal), he made the Flatland one its own kind of lake.
+
+**Deovandski** (2026-12-19, word for word)
+> The lake area I circled will no longer be Freeish Lakes, but instead "Flatland Lakes"
+
+**Asked:** Should the pond by Flatland become a water region of its own?
+
+**Deovandski's answer** (2026-12-19, word for word)
+> Yes. Flatland Lakes
+
+**Applied**
+- `content/water-regions.json`: F13 Flatland Lakes, the Midridge Ponds' pond in Flatland's oasis, in Hash band 4 like the Midridge Ponds it came from. F10 Midridge Ponds keeps its two ponds toward Sundeath.
+- `Land.md` › Water Regions: "Flatland Lakes: The ponds in Flatland's oasis." Midridge Ponds no longer names Flatland's oasis, and the Hash bands list Flatland Lakes in band 4.
 
 ---
 
