@@ -80,6 +80,7 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
+EDGE_ARROWS = {'east': '▶', 'west': '◀', 'south': '▼', 'north': '▲', 'south-west': '↙', 'north-west': '↖', 'south-east': '↘', 'north-east': '↗'}   # #439
 KIND = {'city': 'City', 'village': 'Village', 'poi': 'Point of interest', 'landmark': 'Landmark'}
 
 
@@ -175,8 +176,9 @@ def layer_map_html(uid, size, title, images, layers, svg='', pins=(), panels=Non
         + f' alt="{esc(i.get("alt", ""))}" width="{w}" height="{h}" decoding="async"' + (f' data-layer="{esc(i["layer"])}"' if i.get('layer') else '')
         + ' data-no-zoom>' for i in images)
     pin_html = ''.join(
-        f'<button type="button" class="layer-map__pin layer-map__pin--{esc(p.get("cls", "point"))}" data-layer="{esc(p.get("layer", ""))}" '
-        f'data-open="{esc(p["id"])}" data-x="{p["x"]}" data-y="{p["y"]}" style="left:{p["x"] / w * 100:.3f}%;top:{p["y"] / h * 100:.3f}%"'
+        f'<button type="button" class="layer-map__pin layer-map__pin--{esc(p.get("cls", "point"))}{" layer-map__pin--edge" if p.get("edge") else ""}" data-layer="{esc(p.get("layer", ""))}" '
+        + (f'data-edge="{esc(p["edge"])}" ' if p.get('edge') else '')
+        + f'data-open="{esc(p["id"])}" data-x="{p["x"]}" data-y="{p["y"]}" style="left:{p["x"] / w * 100:.3f}%;top:{p["y"] / h * 100:.3f}%"'
         + (f' data-n="{esc(p["n"])}"' if p.get('n') else '')
         + (f' aria-label="{esc(p["label"])}"' if p.get('label') else ' tabindex="-1" aria-hidden="true"')
         + '>' + (f'<span class="layer-map__pin-n" translate="no" aria-hidden="true">{esc(p["n"])}</span>' if p.get('n') else '')
@@ -471,7 +473,7 @@ def build(b, m):
          'danger_note': 'How dangerous the land is for travellers, as the author rules it: 1 Low, 2 Watch out, 3 High.',
          'factions_note': 'Where each bandit and black-market faction works. Factions share ground, so their colours overlap; '
                           'hatched ground is a faction\'s old ground. Press an area for the faction.',
-         'danger_type': 'Danger type', 'off_map': 'off the map', 'band': 'band',
+         'danger_type': 'Danger type', 'off_map': 'off the map', 'off_map_kind': 'Off the map', 'band': 'band',
          'hash_note': 'Land takes the band of its nearest water, never across a cliff or a mountain range; a few places follow the author\'s rulings.'}
     danger = data.get('danger') or {}
     d_types = danger.get('types', [])
@@ -554,12 +556,17 @@ def build(b, m):
             if p.get('ruins'):   # a city that is only ruins now, with no population (Aldemeri, #276)
                 facts = f'<div><dt>{esc(T["pop"])}</dt><dd>{esc(T["no_pop"])}</dd></div>'
             dp = danger.get('places', {}).get(p['id'])
+            edge = (danger.get('off_map') or {}).get(p['id']) if p.get('off_map') else None
+            if edge and edge.get('nature') in d_levels:   # a land past the edge (#439): its nature level, in its dialog only
+                facts += f'<div><dt>{esc(T["danger"])}</dt><dd>{esc(danger_text({"nature": edge["nature"]}))}</dd></div>'
             if dp:   # the Danger types layer (#426): the city's own levels
                 facts += f'<div><dt>{esc(T["danger"])}</dt><dd>{esc(danger_text(levels("places", p["id"])))}</dd></div>'
             inside = ''
             md_line = (f'- **{p["name"]}** (X {p["x"]}, Y {p["y"]})' + (f', population {p["pop"]:,}' if p.get('pop') else '')
                        + (', ruins, no population' if p.get('ruins') else '')
-                       + (f'; danger: {danger_text(levels("places", p["id"]))}' if dp else ''))
+                       + (f'; danger: {danger_text(levels("places", p["id"]))}' if dp else '')
+                       + (f', off the map to the {p["off_map"]}' if p.get('off_map') else '')
+                       + (f'; danger: {danger_text({"nature": edge["nature"]})}' if edge and edge.get('nature') in d_levels else ''))
             if link:
                 md_line += f'. [{link["label"]}]({link["url"]})' + (' (Behind The Scenes)' if link['bts'] else '')
             md.append(md_line)
@@ -591,10 +598,14 @@ def build(b, m):
                 city_btn = (f'<p class="layer-map__sub-line"><button type="button" class="layer-map__sub-open" data-sub-open="{esc(p["id"])}">'
                             f'{esc(CITY_WORDS["button"])}</button> <span>{esc(CITY_WORDS["button_note"])}</span></p>')
             kind_label = f'{KIND[kind]} · {T["ruins"]}' if p.get('ruins') else KIND[kind]
+            if p.get('off_map'):
+                kind_label = f'{KIND[kind]} · {T["off_map_kind"]}'
             panels[p['id']] = (f'<h3><span>{esc(p["name"])}</span>{xy(p)}</h3><p class="layer-map__kind">{esc(kind_label)}</p>{zoom(p)}'
                                + (f'<dl class="layer-map__facts">{facts}</dl>' if facts else '') + city_btn + f'{inside}'
                                + (_more(link, T['more'], T['bts']) if link else f'<p class="layer-map__none">{esc(T["no_notes"])}</p>'))
-            pins.append({'id': p['id'], 'x': p['x'], 'y': p['y'], 'label': p['name'], 'cls': kind, 'layer': 'places'})
+            arrow = EDGE_ARROWS.get(p.get('off_map'))
+            label = (f'{p["name"]} {arrow}' if p.get('off_map') == 'east' else f'{arrow} {p["name"]}') if arrow else p['name']
+            pins.append({'id': p['id'], 'x': p['x'], 'y': p['y'], 'label': label, 'cls': kind, 'layer': 'places', 'edge': p.get('off_map') if arrow else ''})
             rows.append((p['id'], p['name']))
         md.append('')
         lists.append((heading, rows))
@@ -745,10 +756,6 @@ def build(b, m):
             if tid == 'nature':
                 for a in danger.get('areas', []):
                     g += f'<path class="layer-map__danger-area" style="--level:{d_levels[a["nature"]]["color"]}" d="{d_path(a["shapes"])}"/>'
-                for o in danger.get('off_map', []):
-                    g += (f'<text class="layer-map__danger-edge" x="{o["x"]}" y="{o["y"]}" text-anchor="{"end" if o["toward"] == "east" else "middle"}" '
-                          f'style="--level:{d_levels[o["nature"]]["color"]}">' + ('▼ ' if o['toward'] == 'south' else '') + f'{esc(o["name"])}'
-                          + (' ▶' if o['toward'] == 'east' else '') + f' ({esc(T["off_map"])}, {o["nature"]})</text>')
             pick = min if ty.get('bands') else max   # a road piece shows the worse of its two circles (band 1 is the most Hash)
             for r in data['routes']:
                 ids = [c for c in r['ids'] if c in circ_lv and c in circ and circ_lv[c].get(tid)]
