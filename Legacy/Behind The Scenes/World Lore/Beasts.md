@@ -844,7 +844,7 @@
 # **Monica Swarm**
 
 * **Website Description**  
-  * ?  
+  * A **Monica Swarm** is what you get when Monica butterflies find something big that died out on the lower plains. They gather on the corpse and can devour the whole thing in a few hours, depending on how big the swarm is. Beautiful from afar, gruesome up close, and worth absolutely nothing to anyone. And no, the swarm that warns you a storm is coming isn't them: that's the Cinikas.  
 * **Isekai History**  
   * A swarm of Monica butterflies that gathers at a large corpse. (The storm-warning swarm is the Cinika's: see Fauna \> Cinika.) (See World Lore Q&A › Lore Consistency, #271.)  
   * They can devour a rotting corpse in a few hours, depending on the size of the swarm.  

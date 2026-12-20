@@ -805,7 +805,7 @@
 # **Buzeta**
 
 * **Website Description**  
-  * ?  
+  * **Buzeta** is the mango of the forests in the south: a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste. It's dried for food stocks, road snacks, baking and selling to the other kingdoms, pressed into a juice that's even better in a vitamin shake, or fermented into Buzeta Hard Juice.  
 * **Isekai History**  
   * A mango-like fruit, about 9 cm and 150 g, 80% of it edible. (See World Lore Q&A › Lore Consistency, #273.)  
 * **Scientific History**  
