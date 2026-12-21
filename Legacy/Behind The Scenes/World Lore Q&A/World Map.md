@@ -50,6 +50,8 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M20 | Sanbi East, Dead Fish and Green Sea follow Vol 3's signpost | Applied; the X/Y are a first pass |
 | M21 | Sweetlake's points: the town is split between the island and the road | Applied; the X/Y are a first pass |
 | M22 | The numbered lore places with no point yet | Applied; the X/Y are a first pass |
+| M23 | The road south past Sandwich, and where the circles come from | Applied: Triangle to Sandwich, 8 circles; the circles are drawn from world-map.json |
+| M24 | Waterways in deep blue, and the boat lanes from Deltacross to Minala to Fork Point | Applied |
 
 ---
 
@@ -625,7 +627,7 @@ Lore Consistency, GitHub issue #308 (follow-up). The lore numbers places that th
 **Applied**
 - `content/world-map.json` › places, each read off the number the author wrote on his tracking map (World Map Metadata.png): Governor State #1, Gyut Farming Guild #13 and Greenbread Farming Guild #14 get their numbers (the points already sat on them); Carbeyland #2 (1141, 1464), Farplace #3 (1094, 1458), Treetop #4 (1130, 1446), The Mill #5 (1178, 1427), Big Gyut #6 (1183, 1386), Sweet Siguash #7 (1241, 1396), Peaceful Life #8 (1219, 1425), Endland #9 (1200, 1454), Crossroads #10 (1291, 1404), Carbeyland #11 (1301, 1428), Lishies Eater #12 (1286, 1460); Tastyleaf's East Ground #1 (3271, 285), South Ground #2 (3259, 295), West Ground #3 (3245, 285); Pharaohs #2 (369, 998); Sweetlake Sting Hive #1 (185, 1533), on the island; Big Rock #2 (1338, 615).
 - Tastyleaf's North Ground #4 has no number on the tracking map: placed north of the tree (3258, 273).
-- Still open: the lore names two Freeish farms "Carbeyland" (#2 and #11).
+- The lore names two Freeish farms "Carbeyland" (#2 and #11). Settled 2026-12-17: both keep the name; see [Lore Consistency › 308](Lore%20Consistency/308%20-%20Map%20records.md), item 5.
 - The X/Y are a first pass; move them with the X/Y picker if needed.
 
 ---
@@ -645,6 +647,8 @@ GitHub issue #429 (from #426, Vraki-West-March-Campaign-D-D#64 and Sinoi-the-fis
 - `decided`: the three rulings above.
 - Circle 269's `art` note and the `_about`: the circles are drawn by code from `content/world-map.json`, their source of truth; the hand-drawn circles on the map's art are no longer relied on.
 - The Vraki West March campaign's route table and Sinoi the Fisherman read the new road from this file.
+
+---
 
 ## M24. Waterways in deep blue, and the boat lanes from Deltacross to Minala to Fork Point
 
