@@ -902,6 +902,10 @@ A happy accident one night ;). Unlike all the other girls, she's pure sweetness:
 |---|---|---|---|
 | 1 | 7 | 105 cm | 24 kg |
 
+# Nuru
+
+Sanbi's courtroom scientist before [Gabiro](#gabiro-sanbi-royal). In one of [Itagiba](#itagiba-sanbi-royal)'s first weeks as king, in 1015 A.G. (twenty-four years before Vol 3), Itagiba asked Nuru to take Gabiro as apprentice in place of the one Nuru had (Vol 3, Chapter 1).
+
 # Gabiro Sanbi Royal
 
 Left to die as a baby in Flatland City, to unknown parents assumed to be from Sundeath, he was raised by the city among the Sorefaries, and worked his hardest to help the city that raised him: he wanted to repay everyone's help, never wanting to be in anyone's debt. As a teen, he loved a Wozefaries named Asuka, who never loved him back and turned him down in front of everyone. He fled, and decided to get his revenge by becoming the best scientist ever.
@@ -1133,6 +1137,18 @@ He has worked closely with the Sanbi Royals a great deal. He's the one who got [
 | Book | Age | Height | Weight |
 |---|---|---|---|
 | 3 | 46 | 179 cm | 90 kg |
+
+# Atiena
+
+Named in Vol 2: she runs factories (fish oil, judging by Itagiba's line). [Itagiba](#itagiba-sanbi-royal) talked with her, and "she complained that sea storms are worse than last year". She also mentioned that someone had forged letters to make people believe her factories had to stop for a few weeks because of broken machinery.
+
+# Cerelin
+
+Named in Vol 2 (spelled Ceralin once there): an outside party [Neferteri](#neferteri-sanbi-royal) avoids. "She is a peculiar woman", and contacting her "will place us at the peril of further gossip and misinformation", so Neferteri reaches out to [Luny](#luny-tolerideme-dirt-lover) instead.
+
+# Gony
+
+Named in Vol 2: he works at Sanbi's experimental farm, where Fanbiro bred a flock of fanchakis. "The eggs looked healthy, according to Gony", and he swore on his soul they weren't fried in lard.
 
 # Itanema Sanbi-East
 

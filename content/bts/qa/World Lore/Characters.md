@@ -393,3 +393,9 @@ Zico appears in the first days of the game Sinoi the Fisherman (1015 A.G.), so t
 ## Vol 4 Lore Review Q&A (2026-12-18, R1 and R2)
 
 The author's rulings while reviewing the Vol 4 manuscript against the World Lore changed two entries, in the raw notes and in the abridged text (saved in `Legacy/Behind The Scenes/World Lore Q&A/Vol 4 Lore Review.md`). Neferteri (R1): "Neferteri never had rings", so the rings are gone and her jewelry is her bracelets; the published Vol 1 line that mentions her rings is left as published, with an errata note that it means her wrists ("That was a slip up. Should have said "wrists" instead of hands."). Kibe (R2): he stays at Sanbi Castle through Vol 4, and the Moacir 17th meeting is his last before Fastwater, with Itagiba joking about the trip; the three years never happen, because Neferteri drags him back not many weeks later, having sent him away for control and to let things cool after using him as the scapegoat. "Escape gost" in his answer is read as scapegoat. The "(See World Lore Q&A › Vol 4 Lore Review, R#.)" pointers are dropped in the abridged text.
+
+## Nuru, Atiena, Cerelin and Gony (2026-12-21, issue #463)
+
+Four characters added to the raw notes by the lore-consistency PRs (Nuru from #260; Atiena, Cerelin and Gony from #276) get abridged entries, from their Isekai History lines only. No question for the author.
+- **Filled from the novels:** Atiena "also mentioned" the forged letters (Itagiba's words in `Vol 2 - Lab Soreno.md`: "she did mention something about someone forging letters"), which the raw line runs into the same sentence. Nuru's line says "replace his apprentice with Gabiro" (Vol 3, Chapter 1); the abridged text reads it as Itagiba asking Nuru to take Gabiro as apprentice in place of the one Nuru had.
+- **Left out:** the Race, Birthday and Interface lines, which only say WIP. The lore gives none of them family ties, so `content/families.json` doesn't change.
