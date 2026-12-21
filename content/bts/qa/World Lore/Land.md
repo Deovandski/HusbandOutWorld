@@ -70,3 +70,7 @@ Aldemeri, Bahyum, Endlessboil, Fuhrair and Hifuna each get the place to sleep th
 **Fuhrair, a discrepancy the author settled (D1).** The raw notes say the place "is now empty. Too cold and tall for anyone to live in". On 2026-12-10 he ruled that it is basically abandoned but about 2,500 people do live there, that there is no Fuhrair Embassy, and that Old Fuhrair is the one humanoids use. His decision comes first, so the abridged text now reads "now basically abandoned: too cold and too high for most" and carries his new lines; the raw line is left as he wrote it, with the new lines added under it.
 
 Polished from his answers: "rebuild" reads "rebuilt", "some people do love there" reads "live there", "adventures" reads "adventurers".
+
+## Sunland (2026-12-21, World Map M25, issue #458)
+
+**Sunland** is a new entry, from the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M25): "It is basically nothing but desert as far as people have seen. Very harsh to the body." Where it lies (past the map's north-west edge) is its point on the Interactive World Map (`content/world-map.json`, `off_map`). Polished in the abridged text only ("harsh on the body"). Its Nature level (3) and Woodland's (2) are in the map's data, not in the lore text, like Newland's and Whiteland's.

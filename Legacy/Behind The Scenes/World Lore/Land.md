@@ -235,6 +235,17 @@
 
 # 
 
+# **\--Sunland--**
+
+* **Isekai History**  
+  * Past the map's north-west edge. It is basically nothing but desert, as far as people have seen. Very harsh to the body. (See World Lore Q&A › World Map, M25.)  
+
+* ## **Points Of Interests**
+
+  * None  
+
+# 
+
 # **\--Sunpathing--**
 
 * **Isekai History**  

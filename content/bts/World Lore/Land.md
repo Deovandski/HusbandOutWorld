@@ -144,6 +144,10 @@ The land of big mammals, with tons of resources to explore and things to eat. Gi
 
 ![][image14]
 
+# Sunland
+
+Past the map's north-west edge: basically nothing but desert, as far as anyone has seen, and very harsh on the body.
+
 # Sweetlake
 
 See Sweet Sting.
