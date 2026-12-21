@@ -26,6 +26,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L16 | Regions | Applied |
 | L17 | Names and outlines | Applied |
 | L18 | Built | Applied |
+| L19 | Land regions in the World Lore | Applied |
 
 ---
 
@@ -251,3 +252,23 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 
 **Applied**
 - GitHub issue #445.
+
+---
+
+## L19. Land regions in the World Lore
+
+GitHub issue #452. The land regions of L12, L16 and L17 were only in `content/habitats.json` and this file; the World Lore named none of them.
+
+**Asked** (2026-12-21): "Land regions (#452): add a Land Regions part to Land.md with each region's name and where it lies?"
+
+**Deovandski** (2026-12-21, word for word)
+> yes
+
+**Asked** (2026-12-21, for the translations, GitHub issue #459): '"Endless Forest" (#459): coined name or plain words?'
+
+**Deovandski** (2026-12-21, word for word)
+> coinamed name. It refers to the endlessFog forest.
+
+**Applied**
+- `Land.md` › Land Regions (a new entry): every land region by name, in the Water Regions' shape, each with where it lies, from its outline in `content/habitats.json` and his rulings above (L2, L4, L7, L12, L13, L15, L16, L17). Endless Forest says it refers to the Endlessfog forest.
+- `content/habitats.json` and Land.md › Land Regions name the same regions: change both together.
