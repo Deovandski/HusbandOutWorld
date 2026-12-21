@@ -281,7 +281,7 @@
 * **Scientific History**  
   * Flamingo with Winga mix  
 * **Habitat**  
-  * Lower plains
+  * The desert, but it does expand a bit toward Forway and down to Sweetlake: it also lives in the open plains near Forway and toward Sanbi. (See World Lore Q&A › Fauna, Flora and Beasts, L4.)  
 
 * ## **Economic Value**
 
@@ -450,7 +450,8 @@
 * **Scientific History**  
   * Macaw  
 * **Habitat**  
-  * Present throughout the Lower & Buhraies Plains.  
+  * Winga spreads into the plains and wooded areas. It lives in the Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, and is also found in Woodland, the Freeish Forests and the plains. (See World Lore Q&A › Fauna, Flora and Beasts, L5, L12 and L13.)  
+  * Pink Winga lives on the plateau only (the Buhraies Plains). (See World Lore Q&A › Fauna, Flora and Beasts, L5.)  
   * Larger population on Wingarest.
 
 * ## **Economic Value**
@@ -749,7 +750,8 @@
 * **Scientific History**  
   * Frog  
 * **Habitat**  
-  * Ponds
+  * Ponds: the Freeish Lakes, Sweetlake and the Flatland Lakes. (See World Lore Q&A › Fauna, Flora and Beasts, L8 and L10.) (See World Lore Q&A › World Map, W11.)  
+  * Also in coastal areas. (See World Lore Q&A › Fauna, Flora and Beasts, L10.)  
 
 * ## **Economic Value**
 
@@ -1022,7 +1024,8 @@
 * **Scientific History**  
   * Kushlukia  
 * **Habitat**  
-  * Mainly on the ocean to the right of Sanbi Kingdom.
+  * Mainly on the ocean to the right of Sanbi Kingdom.  
+  * Like Sabala, it lives in the waters Sinoi the Fisherman fishes it from: the shores and sea of the Sanbi Kingdom (Sanbi, Tastyleaf, Triangle and Endlessfog). (See World Lore Q&A › Fauna, Flora and Beasts, L15.)  
 
 * ## **Economic Value**
 
@@ -1249,7 +1252,8 @@
 * **Scientific History**  
   * Vulpes Vulpes  
 * **Habitat**  
-  * Mostly in the dense forests around Blood City and the Freeish Kingdom
+  * Mostly in the dense forests around Blood City and the Freeish Kingdom.  
+  * Also found on the plains and in the other forests. It is also common in the forests all the way to the bottom left of the map (Woodland). (See World Lore Q&A › Fauna, Flora and Beasts, L11.)  
 
 * ## **Economic Value**
 
@@ -1507,7 +1511,7 @@
   * The name comes from Portuguese/Tupi pirarucu (arapaima) and Portuguese tatu (armadillo). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Inspired by: The pirarucu of the Amazon, which breathes air; the armadillo of Brazil's backlands; Deovandski's Amazon fishing trip. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Habitat**  
-  * Cruro Swamps and the Shared Delta. Shallows. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Cruro Swamps and the Shared Delta, only at its mouth by Deltacross, never upstream. Shallows. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › Fauna, Flora and Beasts, L13 and L21.)  
 
 * ## **Economic Value**
 

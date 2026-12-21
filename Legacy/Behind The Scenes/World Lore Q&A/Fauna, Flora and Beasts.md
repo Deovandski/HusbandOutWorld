@@ -26,6 +26,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L16 | Regions | Applied |
 | L17 | Names and outlines | Applied |
 | L18 | Built | Applied |
+| L21 | Piratu only at the Delta's mouth | Applied |
 
 ---
 
@@ -251,3 +252,18 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 
 **Applied**
 - GitHub issue #445.
+
+---
+
+## L21. Piratu only at the Delta's mouth
+
+After the map was built, the Habitat lines in Fauna.md still said what they said before it (GitHub issue #449). Piratu's read "Cruro Swamps and the Shared Delta. Shallows.", while L13 put it only at the Delta's mouth by Deltacross.
+
+**Asked** (2026-12-21): Piratu: add "only at its mouth by Deltacross, never upstream" to its Habitat line?
+
+**Deovandski's answer** (2026-12-21, word for word)
+> yes
+
+**Applied**
+- Fauna.md › Piratu › Habitat: "Cruro Swamps and the Shared Delta, only at its mouth by Deltacross, never upstream. Shallows."
+- The same issue brought the Habitat lines of Winga and Pink Winga (L5, L12, L13), Legunia (L4), Barina (L8, L10), Wozen (L11) and the Sanbi fish (L15) in line with his rulings above, so the map's dialogs quote lines that agree with the map.

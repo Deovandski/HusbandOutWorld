@@ -122,3 +122,7 @@ The author set how fast Winga mail travels (saved word for word in the Q&A file,
 ## Sinoi the Fisherman Q&A (2026-12-18, P19)
 
 Bait for the game (Deovandski/Sinoi-the-fisherman#938). The author approved the bait lines and answered three questions (saved word for word in the Q&A file, P19): Grubs is the name, Grubs are sold everywhere, and every roe is bait except Tainhamu Roe. The abridged Fihi, Sanbi and Ptaina Fish Roe lines get the same sentence as the raw text. Hotasol, Tobilula and Dock Sanbi Bait aren't abridged, so the website shows their raw text. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P19).
+
+## Fauna, Flora and Beasts Q&A (2026-12-21, issue #449)
+
+The Habitat lines of Winga/Pink Winga, Legunia, Barina, Wozen, Piratu and Sanbi now follow the author's map rulings (L4, L5, L8, L10, L11, L12, L13 and L15 in `Legacy/Behind The Scenes/World Lore Q&A/Fauna, Flora and Beasts.md`), and his answer on Piratu, word for word there as L21 ("yes" to "only at its mouth by Deltacross, never upstream"). The raw notes carry the rulings with their pointers; the abridged Habitat lines of Winga/Pink Winga, Legunia, Barina, Wozen and Sanbi say the same without them. Piratu isn't abridged, so the website shows its raw text.
