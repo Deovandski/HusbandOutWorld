@@ -339,9 +339,10 @@ A huge tree in the large forests around the Freeish Kingdom and Blood City. Its 
 
 # Tenderthrough
 
-A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you.
+A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you. It tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production (see Economy › Comparative Advantage).
 
 - **Inspired by:** Papaya.
+- **Habitat:** On both islands, Endlessfog's and Triangle's, and in the coastal forests.
 - **Tastes like:** Papaya.
 - **Growth:** Takes a few years to bear fruit, then fruits every summer.
 
@@ -370,9 +371,10 @@ A local fruit from the dense forests and both islands. Its ancient-species name 
 
 # Lonllow
 
-Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).
+Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog). As with Tenderthrough, it tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production.
 
 - **Inspired by:** Banana, with a caramel flavor.
+- **Habitat:** Primarily Endlessfog.
 - **Tastes like:** Banana.
 - **Growth:** About 6 months to a harvest.
 - **Visual reference:** Exterior only; the inside is the same as a normal banana.
@@ -399,6 +401,7 @@ Brought over by the Buhraies while working on summoning, then tampered with thro
 A mango-like fruit, about 9 cm and 150 g, 80% of it edible.
 
 - **Inspired by:** Mango Buceta.
+- **Habitat:** The forests in the south.
 - **Tastes like:** Mango.
 - **Growth:** About 10 months to a harvest.
 

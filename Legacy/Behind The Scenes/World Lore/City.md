@@ -480,6 +480,7 @@
 * **Royalty/Politics**  
   * There are a few dominant guilds. They are tied to the leftover bandits and their children. They basically control Flatland, and so they select the representative for the Embassy  
     * They pick the cutest Wozefaries from their guilds in order to put up a facade for their suspicious activities.  
+    * Flatland's bandit guilds are folded under Hidden Soreno. (See World Lore Q&A › Factions and Danger Types, F8.)  
   * They are very strict with people who make false accusations or are negative about the royal guilds. They will find ways to punish people saying bad things about the guilds.  
     * \*A la royal family of Thailand.  
 * **Relationship/Threats**  
@@ -565,6 +566,7 @@
   * ### **Life ‘n’ Oasis Resort (\#2)**
 
     * A large resort frequented by rich people. Owned and operated by one of the bandit guilds. It is rumored that this guild still operates underground 
+    * Flatland's bandit guilds are folded under Hidden Soreno. (See World Lore Q&A › Factions and Danger Types, F8.)  
     * A place to sleep at aquamarine level (a fancier hotel). (See World Lore Q&A › Places to Sleep, P3.)
 
   * ### **Abandoned Docker (\#3)**
@@ -837,6 +839,7 @@
 * **Isekai History**  
   * See World Timeline.  
   * Since the fall of Ganyrami, some humans have chosen to make the ruins their new home.  Some bandits also live in the refuge, but they seem to live symbiotically with the locals. This made Forway interested in placing an embassy for the sake of changing this vibe, but it was, and still is, pretty tough to do so.  
+  * Ganyrami's bandits are folded under the Beer Balls. (See World Lore Q&A › Factions and Danger Types, F8.)  
 * **Royalty/Politics**  
   * Somewhat detached from everyone. Freeish leaders have some shady dealings with people here, so they are left alone. Forway is trying to intervene, but they are finding it difficult.  
 * **Relationship/Threats**  

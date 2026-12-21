@@ -82,3 +82,7 @@ None found.
 ## Sinoi the Fisherman Q&A (2026-12-06, D9)
 
 Cruros gets one line: they trade Hash, both ways, pointing at City › Cruro › Economy where the detail lives (the author asked for a line in Races too). Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (D9). Also added to the raw notes.
+
+## Lore Consistency Q&A (2026-12-21, #415 Q2 and Q9, issue #454)
+
+Darfaries' height line gives Tarou at 228 cm (was 240), as Characters now does (#415, Q2: the pictures are the source of truth). Each pictured race gets a "Size in its picture" line from the #415 readings, after the author said "yes" to Q9 (saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/415 - Heights.md`). Humans have no picture of their own, so they get none. Also added to the raw notes, with the pointers.

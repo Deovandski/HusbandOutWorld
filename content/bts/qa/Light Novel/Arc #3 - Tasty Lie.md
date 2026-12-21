@@ -131,3 +131,7 @@ Applied (A3-20):
 - Also a nickname: **the Black Castle** (the public Forway page and the site's trivia), added 2026-12-17 by his ruling on Lore Consistency #291.
 - Book 11: "the Black Tower (Forway Palace, …)", linked to Cities › Forway › Points of interest.
 - Made official in World Lore › City: the abridged Forway Palace entry, and the raw display via `content/fixes.json` ("Also known as the Black Tower… People casually call it the Forway castle.").
+
+## The PPs' link (2026-12-21, issue #456)
+
+The faction's World Lore entry is now titled "PPs" (World Lore Q&A › Factions and Danger Types, F14), so Ryo's "Pussy Power" links to `/lore/factions/#pps`. His words stay as written: they are the story's dialogue, so whether they change is left to the author.

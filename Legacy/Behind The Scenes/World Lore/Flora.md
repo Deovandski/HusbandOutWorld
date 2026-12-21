@@ -691,10 +691,11 @@
 * **Isekai History**  
   * A local fruit that is found in the dense forests and on both islands.  
   * The name from Ancient Species got lost. So this name stuck because it is tender and goes right through.  
+  * It tastes far better on Endlessfog, so people pay extra for them. There is an official comparative advantage set for them as well, for the mass production of Tenderthrough (see Economy › Comparative Advantage). (See World Lore Q&A › Fauna, Flora and Beasts, L19.)  
 * **Scientific History**  
   * Papaya  
 * **Habitat**  
-  * See above.
+  * On both islands, Endlessfog's and Triangle's, and in the coastal forests. (See World Lore Q&A › Fauna, Flora and Beasts, L19.)
 
 * ## **Economic Value**
 
@@ -754,10 +755,11 @@
 * **Isekai History**  
   * Brought over by Buhraies while working with Summoning, then tampered with through their soul interface and mixed with different species, until every mutation killed it. (See World Lore Q&A › Lore Consistency, #272.) Came after Yabucas, but it didn’t seem to be as successful. It is extremely finicky and picky to grow in farmland. Also, fragile even in the wild. Maybe that’s partly why Buhraies created a special environment for it by creating the endlessfog island.  
   * See Endlessfog for more info.  
+  * The same case as Tenderthrough: it tastes far better on Endlessfog, so people pay extra for them, and there is an official comparative advantage set for its mass production (see Economy › Comparative Advantage). (See World Lore Q&A › Fauna, Flora and Beasts, L19.)  
 * **Scientific History**  
   * Banana \+ Caramel flavor.  
 * **Habitat**  
-  * See above.
+  * Endlessfog primarily. (See World Lore Q&A › Fauna, Flora and Beasts, L19.)
 
 * ## **Economic Value**
 
@@ -811,7 +813,7 @@
 * **Scientific History**  
   * Mango Buceta  
 * **Habitat**  
-  * See above.
+  * The forests in the south. (See World Lore Q&A › Fauna, Flora and Beasts, L19.)
 
 * ## **Economic Value**
 

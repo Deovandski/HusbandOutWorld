@@ -399,3 +399,7 @@ The author's rulings while reviewing the Vol 4 manuscript against the World Lore
 Four characters added to the raw notes by the lore-consistency PRs (Nuru from #260; Atiena, Cerelin and Gony from #276) get abridged entries, from their Isekai History lines only. No question for the author.
 - **Filled from the novels:** Atiena "also mentioned" the forged letters (Itagiba's words in `Vol 2 - Lab Soreno.md`: "she did mention something about someone forging letters"), which the raw line runs into the same sentence. Nuru's line says "replace his apprentice with Gabiro" (Vol 3, Chapter 1); the abridged text reads it as Itagiba asking Nuru to take Gabiro as apprentice in place of the one Nuru had.
 - **Left out:** the Race, Birthday and Interface lines, which only say WIP. The lore gives none of them family ties, so `content/families.json` doesn't change.
+
+## Factions and Danger Types Q&A (2026-12-21, F14, issue #456)
+
+Perderhora's story names the faction that attacked the caravan as the PPs, with the link pointing at the PPs' entry: the author's ruling that mentions call them the PPs and only the faction's own text tells the Pussy Power back lore (saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Factions and Danger Types.md`, F14). The raw notes and the public text (through `content/fixes.json`) say the same.
