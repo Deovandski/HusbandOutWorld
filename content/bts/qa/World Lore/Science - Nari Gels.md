@@ -59,3 +59,7 @@ The author's decision: Nari Gel shops in every kingdom and Forway, which make a 
 ## Sinoi the Fisherman Q&A (2026-12-21, P22, issue #462)
 
 Lure Glow Gel gets an Inventor and Subversions line from the author's answer, word for word in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P22): "let's have it as fisherman, but nobody knows exactly where as multiple stories tells multiple fisherman invented it. [...] Because this was a convergence evolution type of thing, there are many, many different subversions from how big it flows, type of light, etc". Polished: "multiple stories tells multiple fisherman" → "many stories tell of many fishermen"; "a convergence evolution type of thing" → "invented many times over"; "how big it flows" read as "how big it glows". Tiers II to IV and the Cost are still "?" in the raw notes (a proposal for them waits for the author in P22), so the abridged table keeps Tier I only and no Cost line, as before.
+
+## Lure Glow Gel tiers and cost (2026-12-21, P22, pull request #480)
+
+Tiers II to IV and the Cost come from the P22 proposal, which the author approved on pull request #480, word for word in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` › P22 ("Proposal tracks perfectly with the rules of the world. Basically what I would written down").

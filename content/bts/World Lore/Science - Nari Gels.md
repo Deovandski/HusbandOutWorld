@@ -526,3 +526,8 @@ Made from ground nari mixed with Hotasol glow, the belly paste a courting Hotaso
 | Tier | Effect |
 |---|---|
 | I (Cosmetic) | Rubbed on a lure, it glows yellow through the night. |
+| II (Localized) | Rubbed on the hands, they glow yellow through the night, enough to tie a knot, bait a hook or read a chart without a lamp. The skin there stays faintly yellow by day. |
+| III (Regional) | Swallowed, the belly and chest glow through the skin at dusk and at night, like a courting Hotasol, lighting the water around a swimmer. The glow can't be put out, and it draws the fish that eat Hotasol, and bigger hunters too. |
+| IV (Whole Body) | The whole body glows yellow for about a day, bright enough to light a boat's deck or the shallows around it. Anything that hunts by sight at night finds the person: every predator in the river follows the glow straight to dinner. |
+
+**Cost:** about 6 Pearls for a Tier I dose.

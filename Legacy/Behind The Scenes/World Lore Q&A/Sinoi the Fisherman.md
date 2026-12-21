@@ -60,7 +60,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | Q17 | The True Sanbi King and the Dock Sanbi | Applied |
 | Q18 | Where the Karkoi, the Bagnazu and the Magatum live | Applied, widened to the Food Chains (Lore Consistency #275) |
 | D1 to D9 | Discrepancies between the game and the World Lore | Answered; see the table |
-| P22 | Lure Glow Gel: its inventor and subversions, and a proposal for Tiers II to IV and its cost | Inventor and Subversions applied; Tiers II to IV and Cost proposed, awaiting Deovandski |
+| P22 | Lure Glow Gel: its inventor and subversions, and a proposal for Tiers II to IV and its cost | Applied (proposal approved 2026-12-21) |
 
 ---
 
@@ -1355,9 +1355,9 @@ Follows P20, whose Applied list left the Lure Glow Gel's Inventor, Subversions, 
 **Applied**
 - *Science - Nari Gels.md › Lure Glow Gel › Inventor:* "A fisherman, but nobody knows exactly where: multiple stories tell of multiple fishermen inventing it."
 - *Science - Nari Gels.md › Lure Glow Gel › Subversions:* "Because it was invented many times over (convergent evolution), there are many, many different subversions, from how big it glows to the type of light." ("how big it flows" read as "how big it glows".)
-- Tiers II to IV and Cost stay "?" in the doc, pointing here, until he approves the proposal below.
+- Tiers II to IV and Cost: written into the doc from the proposal below, once he approved it.
 
-**Proposal, awaiting Deovandski** (Claude's, from how the doc's other gels work: each tier moves from gear or skin to the whole body and carries the source creature's look, as Rakuja Gel and Wozen Eyesight do; and from the Hotasol's own lines in *Fauna.md*: it lights its belly at dusk to find a mate, the shallows glow, and "every predator in the river follows the glow straight to dinner")
+**Proposal** (approved, see below) (Claude's, from how the doc's other gels work: each tier moves from gear or skin to the whole body and carries the source creature's look, as Rakuja Gel and Wozen Eyesight do; and from the Hotasol's own lines in *Fauna.md*: it lights its belly at dusk to find a mate, the shallows glow, and "every predator in the river follows the glow straight to dinner")
 
 In *Science - Nari Gels.md › Lure Glow Gel › Usage*, in place of the three "?":
 ```
@@ -1372,4 +1372,9 @@ In *Science - Nari Gels.md › Lure Glow Gel › Cost*, in place of "?":
 ```
 Why ~6: it is written the way Rakuja Gel's is ("~8 Pearls for a Tier I dose", the other gel made for fishing gear), a little below it because its ingredient is cheaper and easier to get: a Hotasol is a 1 to 2 Pearl fish of the lowland rivers that kids catch by the bucket, while the Rakuja vine grows wild only at the foot of Gandew and Fuhrair. If he'd rather keep the two gels level, the line is "~8 Pearls for a Tier I dose". The game's own price is a game rule (P20) and stays in the game repo.
 
-**Approval notes:** (for Deovandski)
+**Deovandski** (2026-12-21, on GitHub pull request #480, word for word)
+> Proposal tracks perfectly with the rules of the world. Basically what I would written down
+
+**Applied**
+- *Science - Nari Gels.md › Lure Glow Gel › Usage:* Tiers II, III and IV as proposed above.
+- *Science - Nari Gels.md › Lure Glow Gel › Cost:* "~6 Pearls for a Tier I dose".
