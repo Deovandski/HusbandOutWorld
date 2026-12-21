@@ -151,3 +151,7 @@ Forway › End Lake gets one line: fishers who try it pull up mostly junk, and n
 ## Sinoi the Fisherman Q&A (2026-12-10, P12, issue #231)
 
 Forway's Economy line gets that its markets pay the most for a shiny fish from Fost Run, for the looks; Cruro's gets that Cruros dislike the shiny fish and would rather have a Hash fish, bartering for a shiny one at less than a Hash one. The author picked the numbers for the game on 2026-12-10 and approved the lines for the World Lore the same day, as written, with the rough numbers in Land.md. The same lines are in the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P12).
+
+## Factions and Danger Types Q&A (2026-12-21, F8, issue #456)
+
+Flatland and Ganyrami say which faction their bandits are folded under, from the author's F8 rulings saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Factions and Danger Types.md` ("Fold Flatland bandit guilds under Hidden Soreno.", "Fold Ganyrami bandits under Beer balls."). Flatland's Royalty/Politics and the Life 'n' Oasis Resort name Hidden Soreno; Ganyrami's Isekai History names the Beer Balls. The same lines are in the raw notes, with their pointers.
