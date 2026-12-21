@@ -152,11 +152,11 @@
 # **\--Land Regions--**
 
 * **Isekai History**  
-  * The forests, highlands, lowlands, open land and swamps of the map, each with its own name, as the waters have their Water Regions. The Interactive World Map shows where each one lies, and which fauna, flora and beasts live there. (See World Lore Q&A › Fauna, Flora and Beasts, L16 and L19.)  
+  * The forests, highlands, lowlands, open land and swamps of the map, each with its own name, as the waters have their Water Regions. The Interactive World Map shows where each one lies, and which fauna, flora and beasts live there. (See World Lore Q&A › Fauna, Flora and Beasts, L16 and L23.)  
   * **Forests**: the wooded lower land, split into seven forests, each the wooded land nearest the place it is named after, measured over land. (See World Lore Q&A › Fauna, Flora and Beasts, L12.)  
     * **Cruro Forests**: The wooded lower land nearest Cruro. (See World Lore Q&A › Fauna, Flora and Beasts, L12 and L17.)  
     * **Delta Forests**: The wooded lower land nearest Deltacross and the Shared Delta. (See World Lore Q&A › Fauna, Flora and Beasts, L12.)  
-    * **Endless Forest**: The wooded lower land nearest Endlessfog. The name refers to the Endlessfog forest. (See World Lore Q&A › Fauna, Flora and Beasts, L12 and L19.)  
+    * **Endless Forest**: The wooded lower land nearest Endlessfog. The name refers to the Endlessfog forest. (See World Lore Q&A › Fauna, Flora and Beasts, L12 and L23.)  
     * **Freeish Forests**: The wooded lower land nearest Freeish; not the small band near Sundeath. (See World Lore Q&A › Fauna, Flora and Beasts, L12 and L13.)  
     * **Sanbi Forests**: The wooded lower land nearest Sanbi, as Deovandski drew it. (See World Lore Q&A › Fauna, Flora and Beasts, L12 and L17.)  
     * **Triangle Forests**: The wooded lower land nearest Triangle. (See World Lore Q&A › Fauna, Flora and Beasts, L12.)  
