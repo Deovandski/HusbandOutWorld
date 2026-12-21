@@ -106,7 +106,7 @@
   border: 1px solid #d8342c; border-inline-start-width: 5px; border-radius: 8px; background: rgba(216, 52, 44, .12); }
 .castle-mood__foot { margin: .5rem 0 0; text-align: center; font-size: .9rem; }
 .castle-mood__foot:empty { display: none; }
-.castle-mood__note, .castle-mood__from { margin: .5rem 0 0; color: var(--cm-muted); font-size: .78rem; text-align: center; }
+.castle-mood__from { margin: .5rem 0 0; color: var(--cm-muted); font-size: .78rem; text-align: center; }
 
 /* data-place="inline": the sign where the tag is, the panel under it */
 .castle-mood--inline { position: relative; display: inline-block; }

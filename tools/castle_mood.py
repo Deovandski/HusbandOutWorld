@@ -56,7 +56,6 @@ WORDS = {
     'level': 'Band {n} of {total}',
     'bad': 'A bad mood day: the Good Mood Inn is shut.',
     'date': '{weekday}, {year} A.G. {month} {day}',
-    'note': 'The same for everyone, everywhere: it goes by today’s Vraki date (in UTC), not by your clock. Nothing is saved or sent.',
 }
 COLORS = ['#3aa655', '#2f7fd8', '#f2d02e', '#f08a24', '#d8342c']
 NAMES = ['Good Mood', 'Restless', 'Moody', 'Bad Mood', 'Furious']   # Deovandski's names, calmest first (#464)
@@ -158,7 +157,7 @@ def castle_mood_html(months, weekdays, colors=COLORS, epoch=(2019, 1093), more=N
             '<p class="castle-mood__say" aria-live="polite"><strong data-cm-name></strong> <span data-cm-level></span> <span data-cm-date></span></p>'
             + (f'<p class="castle-mood__bad" data-cm-bad hidden>{esc(w["bad"])}</p>' if bad_from else '') +
             f'<p class="castle-mood__foot">{more_html}</p>'
-            f'<p class="castle-mood__note">{esc(w["note"])}</p>' + (f'<p class="castle-mood__from">{credit}</p>' if credit else '')
+            + (f'<p class="castle-mood__from">{credit}</p>' if credit else '')
             + f'<template data-cm-words><span data-w="level">{esc(w["level"])}</span><span data-w="date">{esc(w["date"])}</span></template>'
             f'{name_list}<ol class="castle-mood__months" hidden>{month_list}</ol><ol class="castle-mood__weekdays" hidden>{day_list}</ol>'
             '</div></div>')
