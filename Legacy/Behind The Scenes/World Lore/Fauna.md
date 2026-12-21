@@ -1162,7 +1162,7 @@
   * **Other**  
     * None  
   * **Size in its picture**  
-    * About 34 cm tall and 54 cm long. (See World Lore Q&A › Lore Consistency, #415.)  
+    * About 45 cm long, roughly, as the arrow in its picture marks. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * The gelatinous light organ in its head. (See World Lore Q&A › Lore Consistency, #271.)  

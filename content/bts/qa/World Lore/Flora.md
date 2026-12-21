@@ -65,3 +65,6 @@ Steen gets a price under Economic Value › Steen Sticks: a day's bundle for a h
 ## Fauna, Flora and Beasts Q&A (2026-12-21, L10, issue #462)
 
 Yabuca's description gets the wild desert breed in the author's words (L10, `Legacy/Behind The Scenes/World Lore Q&A/Fauna, Flora and Beasts.md`: "Yes! One with tough shell and sour taste, but it has tons of water inside."): "A wild breed grows in the desert too: a tough shell and a sour taste, but tons of water inside." Also added to the raw notes.
+## Fauna, Flora and Beasts Q&A (2026-12-21, L19)
+
+Tenderthrough, Lonllow and Buzeta had "See above." as their Habitat, so the abridged entries left it out. The author's answers (GitHub #450, recorded word for word in `Legacy/Behind The Scenes/World Lore Q&A/Fauna, Flora and Beasts.md`, L19) were written into the raw notes, and the abridged entries now have a Habitat line each: Tenderthrough on both islands, Endlessfog's and Triangle's, and in the coastal forests; Lonllow primarily Endlessfog; Buzeta the forests in the south. Tenderthrough's and Lonllow's descriptions add that they taste far better on Endlessfog, so people pay extra for those, and that an official comparative advantage is set for their mass production. Polished: "for mass production of tender through" → "for its mass production". The Q&A pointers are dropped, as elsewhere.

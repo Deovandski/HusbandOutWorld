@@ -205,3 +205,7 @@
    `Legacy/Public/flora.md`: "by crossbreeding with Wood People"
 100. **What must you do before cooking Cadioca?** Soak it in a river for two days, then dry it in the sun for three  
    `Legacy/Public/flora.md`: "soak it in a river for two days and then let it dry in the sun for three days"
+
+## Changes
+
+- 2026-12-21 (#456): in question 80, the wrong answer "Pussy Power" now reads "PPs", the faction's name since its rebranding. The public text calls them the PPs (World Lore Q&A › Factions and Danger Types, F12 and F14). The right answer and its line are unchanged.

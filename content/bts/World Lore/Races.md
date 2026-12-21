@@ -23,6 +23,7 @@ The primordial race (see the World Timeline). Inspired by trees.
 - **Nature:** emotionally charged, somewhat childish, territorial and long-lived.
 - **Language:** an old version of Vraki, like really old English, hard to understand.
 - **Reproduction:** pollination between females, by rubbing on one another.
+- **Size in its picture:** About 114 cm tall.
 - **Interface:** the Finaies Interface. Like the Darfaries interface, but weaker and simpler; it works like a nerve spreading through their body, letting them sense their surroundings and make up for their poor eyesight.
 - **Skills:** elemental control.
 
@@ -35,6 +36,7 @@ An ancient race (see the World Timeline). Inspired by snow elves and trees.
 - **Nature:** highly intelligent, risen above the common issues between mortals. Their bodies run on literal cold fluids with antifreeze.
 - **Language:** Vraki.
 - **Reproduction:** pollination between females, by rubbing on one another.
+- **Size in its picture:** About 171 cm tall.
 - **Interface:** the Fuhraies Interface. Like a nerve, closer to the Darfaries interface than the Finaies one, and more "animal" in nature. They could use their bodies to send out waves to sense their surroundings, and even to talk to each other over distances.
 - **Skills:** elemental control.
 
@@ -47,6 +49,7 @@ An ancient race (see the World Timeline), focused on battling and hunting. They 
 - **Nature:** brutes; everything was solved through violence.
 - **Language:** Vraki.
 - **Reproduction:** about 6 months' gestation, 1 to 3 babies. Lishies + humans = nothing.
+- **Size in its picture:** About 211 cm tall.
 - **Interface and skills:** none.
 
 # Buhraies
@@ -57,18 +60,20 @@ An ancient race (see the World Timeline), split off from the Finaies. After gain
 - **Food:** blood and bone marrow.
 - **Language:** Vraki.
 - **Reproduction:** about 14 months' gestation, 1 baby. Buhraies + humans = a baby that dies within a few months of birth.
+- **Size in its picture:** About 127 cm tall, all three.
 - **Interface:** the Finaies Interface and the Buhraies Interface.
 - **Skills:** a powerful soul energy interface, with extensive experimentation. Because they focused so much on controlling the soul itself, some gained control over their own soul: they could shape-shift, reattach their soul to another living body, and even talk to someone else through a kind of quantum entanglement, on a soul level. It was very tricky, though, and they had an incredibly hard time teaching and spreading these skills, because each soul is unique.
 
 # Darfaries
 
-A new race (see the World Timeline), from Lishies + Buhraies. They can be born with a wide range of hair and eye colors; females tend to have lighter hues and males darker ones. Both men and women are tall and muscular, and adults vary widely in height, from about 2.2 m to 3.4 m: some stand nearly twice as tall as a human, while Hiromi (232 cm) and Tarou (240 cm) are at the short end.
+A new race (see the World Timeline), from Lishies + Buhraies. They can be born with a wide range of hair and eye colors; females tend to have lighter hues and males darker ones. Both men and women are tall and muscular, and adults vary widely in height, from about 2.2 m to 3.4 m: some stand nearly twice as tall as a human, while Hiromi (232 cm) and Tarou (228 cm) are at the short end.
 
 - **Habitat:** mostly the Gandew Kingdom, but some live elsewhere, since not every Darfaries agrees with the Gandew rules.
 - **Food:** omnivores.
 - **Intelligence:** 1.5 times humans' in every faculty.
 - **Language:** Vraki.
 - **Reproduction:** about 15 months' gestation, 1 to 3 babies. Two Darfaries may have a Wozefaries instead, and rarely a Sorefaries. With a Wozefaries, a Sorefaries is born. With a human, the baby is born human-like but with the Darfaries' soul energy capabilities, sometimes with energy closer to a human's: whether they have the Darfaries interface shows which way their genes and magic lean. Some hybrids keep Darfaries features, like Lofingha's ears.
+- **Size in its picture:** The woman about 226 cm tall, the man about 234 cm: both at the short end of the race.
 - **Interface:** the Darfaries Interface.
 
 #### Darfaries veins
@@ -95,6 +100,7 @@ A new race (see the World Timeline), from Lishies + Buhraies. Several recessive 
 - **Intelligence:** similar to humans, but slightly more emotional.
 - **Language:** Vraki.
 - **Reproduction:** about 7 months' gestation, 1 to 2 babies. Wozefaries + Darfaries = Sorefaries. Wozefaries + Wozefaries = Wozefaries, with a chance of Sorefaries. Wozefaries + human = a hybrid, born human-like but with soul energy capabilities closer to a Wozefaries', including their soul energy senses; whether they have the Darfaries interface shows which way their genes and magic lean.
+- **Size in its picture:** About 145 to 149 cm tall, all three.
 - **Interface:** the Darfaries Interface.
 - **Skills:** the Darfaries veins (see Darfaries), with the same black flame, senses and saliva. They glide longer than Darfaries and can dampen a fall from up to ten stories.
 
@@ -109,6 +115,7 @@ What looks like a tattoo isn't one: Sorefaries have Darfaries veins, in the soul
 - **Intelligence:** like a 5-year-old's. Energetic by nature and highly emotional; they can control some of their emotional outbursts, but not all. Great companions if trained in Flatland City, and their keen hearing makes them great for adventurers and hunters.
 - **Language:** Vraki.
 - **Reproduction:** sterile, because of a conflict between some recessive genes.
+- **Size in its picture:** About 75 to 78 cm tall, all three.
 - **Interface:** the Darfaries Interface.
 - **Skills:** the Darfaries veins (see Darfaries), with the same flames, senses and saliva. Sorefaries can control their altitude at will.
 
@@ -133,5 +140,6 @@ See the World Timeline and Cruro. Crocus became their pets. They make weird thro
 - **Intelligence:** most are about as smart as a dog and act mostly on instinct. The few intelligent ones communicate through drawings, and some become tribe leaders. A few highly intelligent ones go out to explore and mingle with humans, and understand concepts like money, law and work. Most Cruros aren't deaf: the smarter ones hear Vraki just fine but struggle to enunciate anything, so they scribble it down (a group of Cruros writing in their journals and showing each other, in Vol 2) or use head movements. Some people communicate with them through different noises that stand for different things, depending on how much friendship and history they share. Guardedness is a universal trait.
 - **Language:** Vraki, through writing. Otherwise none, though some grunts work among themselves as generic cues (happy, sad).
 - **Reproduction:** every year, a female lays a dozen or so eggs.
+- **Size in its picture:** The male about 153 cm to the top of the crest, the female about 129 cm.
 - **Interface:** the Cruros Interface, inherited from the Crocus (see Fauna › Crocus), but using their hair: it lifts into the air like static and waves as soul fire envelops it, rushing through their body into the target, or through their own body to physically tweak them. They still have the invisibility skill, but most can't hold it for more than a few minutes, unlike the Crocus.
 - **Skills:** they detect soul energy as an itchy back.
