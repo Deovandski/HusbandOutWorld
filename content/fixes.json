@@ -247,11 +247,6 @@
   ],
   "Legacy/Behind The Scenes/World Lore/Beasts.md": [
     {
-      "find": "  * Forway uses them for \n",
-      "replace": "  * Forway guards ride them to fly around without having to use a nari gel themselves to achieve flight. They are used for quick transportation of goods, scouting and flyovers.  \n",
-      "why": "Finishes the sentence with the author's answer (issue #103, Beasts Q&A B1), made official."
-    },
-    {
       "find": "      * Due to how hard it is to get,   \n",
       "replace": "      * Due to how hard it is to get: Flingas usually don't land south of Hifuna, fly high, and are evasive too.  \n",
       "why": "Finishes the sentence with the author's answer (issue #103, Beasts Q&A B1), made official."

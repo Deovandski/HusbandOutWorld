@@ -95,3 +95,10 @@ Hash {X} gets two lines: the Hash flora fishermen pull up by the water (the Hash
 ## Factions and Danger Types Q&A (2026-12-19, H2 and H3)
 
 Hash {X} › Habitat gets the land: by the band of its nearest water, measured over land. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Factions and Danger Types.md` (H2: "Correct", to land taking its nearest water's band, measured over land; H3: the beasts rulings carry over, Fuhrair is at 2, and the base of the mountains acts as a natural barrier) (issue #457). The rest (Tolerideme's cliffs, Fuhrair, Forway, Cruro and Aldemeri) went into Land.md › Water Regions › Hash bands, which has no abridged entry, so the raw text shows there. Also added to the raw notes.
+
+## Fauna, Flora and Beasts Q&A (2026-12-21, L14, L17 and L20)
+
+The author's map rulings and answers (GitHub #451, recorded word for word in `Legacy/Behind The Scenes/World Lore Q&A/Fauna, Flora and Beasts.md`) were written into the raw notes, and two abridged Habitat lines follow them:
+- **Koalin:** "Throughout the lowlands; most often spotted in the grasslands to the east" → "Lives in the Sanbi and Cruro Forests, and is also found throughout the lowlands." (L17: "Open Land > The grasslands to the east. Remove it." and "Koalin: Sanbi and Cruro Forest."; L20: "yes" to keeping "throughout the lower lands" as where it's also found.)
+- **Flinga:** adds "They come from Hifuna, but they are never seen landing anywhere." (L14: "Flinga, set it to Hifuna as that's where they come from, but they never seen to land anywhere."). It stays Behind The Scenes; the public Website Description still says nobody knows where they nest.
+- **Big Wingas:** the raw half bullet "Forway uses them for" now ends with his L20 answer ("yes. Often as a bird for guards to mount on and fly around."). The raw line keeps B1's words too (they were a display fix in `content/fixes.json` until now; that fix is removed). The abridged entry's Uses line (from B1 above) already says Forway guards ride them, so it is unchanged.
