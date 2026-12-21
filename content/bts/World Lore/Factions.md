@@ -27,7 +27,7 @@ Laura Forway White-Bell's faction (see Characters). Red Winga has a strong sense
 | Agent | Infiltrates other places to gather information, manipulate, steal | Arukia Long-Bridge, and 10+ |
 | Entertainer | Sex, gathering information, etc. | Katsuki Flatland, Katsumi Flatland, and 80+ |
 
-# PPs (formerly Pussy Power)
+# PPs
 
 Guilds of women adventurers who banded together into a super guild to help each other out. But with too many chefs in the kitchen, things quickly turn to shit. Forway hasn't put them on the wanted list like the Bagarisa Brothers; only the minority that apparently grew too empowered, disturbing the peace and acting as if they were Forway guards. They mostly help women and children they see in harm's way, but sometimes misjudge the situation and cause unnecessary grief, like beating a father to a pulp after his child said something stupid about not getting the promised candy.
 
@@ -121,7 +121,7 @@ A group of fat men who turned to banditry for extra beer money. They were mocked
 
 Created by "the boss": see Kozaku Forway.
 
-**Area of operation:** around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises. On the map, the wilds between Forway and Sanbi: alongside Deltacross and up its river, the shore towards Sanbi, and north of Sanbi along the cliff and the river by Waterfall.
+**Area of operation:** around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises. On the map, the wilds between Forway and Sanbi: alongside Deltacross and up its river, the shore towards Sanbi, and north of Sanbi along the cliff and the river by Waterfall. The bandits in the Lishin Ruins around Forway are mostly the Blue Wozens, with smaller factions too.
 
 **Recruitment:** mostly bandits who know other bandits.
 

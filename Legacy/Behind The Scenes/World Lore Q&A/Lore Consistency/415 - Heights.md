@@ -20,4 +20,12 @@ Asked and answered 2026-12-18, in the chat.
 |---|---|---|---|
 | 6 | Add the beasts' and fauna's sizes from their pictures? | "go for Beasts and Fauna too" | Each pictured beast and fauna in Beasts.md and Fauna.md gets a "Size in its picture" line under its Stats. Trunk People and the Tolerideme Winga have no ruler lines in their pictures, so they get none. |
 | 7 | Fihi's picture shows ~55 cm, below the approved adult 80 to 300 cm. How should a picture outside a range be handled? | "For fauna/beasts, sizes vary, and some of the pics are younger adults so we can have that discrepancy. Note that" | The approved ranges stay as they are. Both docs' Documentation Notation now says sizes vary and a picture can show a younger adult. |
-| 8 | Ptaina: the arrow in its picture says 45 cm long, but the ruler in the same picture gives ~54 cm. Which one? | Not answered. | The ruler (~54 cm), the same way as every other reading. The arrow is left as drawn. |
+| 8 | Ptaina: the arrow in its picture says 45 cm long, but the ruler in the same picture gives ~54 cm. Which one? | "45cm, roughly." (2026-12-21, issue #454) | First the ruler (~54 cm) was used, the same way as every other reading. Since his answer: about 45 cm long, roughly, as the arrow marks (Fauna.md, its abridged twin and the alt text). |
+
+## Races
+
+Asked and answered 2026-12-21, in the chat (issue #454).
+
+| # | Asked | His answer | Applied |
+|---|---|---|---|
+| 9 | Races: give each race a "Size in its picture" line, like Beasts and Fauna? | "yes" | Each pictured race in Races.md gets a "Size in its picture" line under its Stats, from the readings on issue #415: Buhraies 127, Cruros 153 (the male, to the crest) and 129 (the female), Darfaries 226 (the woman) and 234 (the man), Finaies 114, Fuhraies 171, Lishies 211, Sorefaries 75 to 78, Wozefaries 145 to 149 (all cm). Humans have no picture of their own, so they get none. Races.md also gets Tarou's height from #2 (228 cm, was 240). |

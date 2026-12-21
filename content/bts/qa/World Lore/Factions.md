@@ -58,3 +58,10 @@ None found.
 - "See characters - " (an empty pointer under Red Winga).
 - "Marcus Byg-Gyut" read as "Marcus Big-Gyut" (typo; Big-Gyut everywhere else in Legacy).
 - The doubled "Members" label under Black Sapphires.
+
+## Factions and Danger Types Q&A (2026-12-21, F13 to F15, issue #456)
+
+From the author's answers, saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Factions and Danger Types.md`:
+- **PPs** (F14): the entry's title is now "PPs", the name used on the map and in mentions. The Pussy Power back lore stays in the entry's text, the old insignia and the members' numbers.
+- **Blue Wozens** (F13): the bandits in the Lishin Ruins around Forway are mostly theirs, with smaller factions too.
+- **Fallen Tree** (F15): its Website Description now says they "grow in size to a formidable scale". It is public text, shown on the Public layer, so the abridged entry doesn't change.

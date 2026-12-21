@@ -126,3 +126,6 @@ Bait for the game (Deovandski/Sinoi-the-fisherman#938). The author approved the 
 ## Fauna, Flora and Beasts Q&A (2026-12-21, issue #449)
 
 The Habitat lines of Winga/Pink Winga, Legunia, Barina, Wozen, Piratu and Sanbi now follow the author's map rulings (L4, L5, L8, L10, L11, L12, L13 and L15 in `Legacy/Behind The Scenes/World Lore Q&A/Fauna, Flora and Beasts.md`), and his answer on Piratu, word for word there as L21 ("yes" to "only at its mouth by Deltacross, never upstream"). The raw notes carry the rulings with their pointers; the abridged Habitat lines of Winga/Pink Winga, Legunia, Barina, Wozen and Sanbi say the same without them. Piratu isn't abridged, so the website shows its raw text.
+## Lore Consistency Q&A (2026-12-21, #415 Q8, issue #454)
+
+Ptaina's size in its picture is about 45 cm long, roughly, as the arrow in the picture marks: the author's answer, "45cm, roughly.", saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/415 - Heights.md` (Q8). The ruler's ~54 cm and the ~34 cm height read with it are dropped. Also changed in the raw notes. The alt text for Fihi now gives the 55 cm its size line gives.

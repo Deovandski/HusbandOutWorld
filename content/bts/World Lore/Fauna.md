@@ -434,7 +434,7 @@ A fish from the deeper ocean that stuns and messes with other fish, for food and
 - **Food:** Gulps down smaller fish.
 - **Intelligence:** Tuna/Shark.
 - **Reproduction:** Hundreds of Ptainas per year, but most become food for other fish along the way.
-- **Size in its picture:** About 34 cm tall and 54 cm long.
+- **Size in its picture:** About 45 cm long, roughly, as the arrow in its picture marks.
 - **Interface:** The gelatinous light organ in its head.
 - **Skills:** Ultrasonic vibrations that can tear your insides in the water; disrupting compasses and the sense of orientation; causing headaches.
 
