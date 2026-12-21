@@ -31,6 +31,9 @@ The layers' data is in `content/world-map.json` (`factions` and `danger`); the W
 | F10 | The Blue Wozens, Beer Balls, Black Sapphires and PPs areas, and the colours | Applied |
 | F11 | No more faction sizes | Applied |
 | F12 | Pussy Power is now the PPs | Applied |
+| F13 | Who the Lishin Ruins bandits are | Applied |
+| F14 | PPs everywhere; Pussy Power only in the back lore | Applied |
+| F15 | Fallen Tree grew to a formidable scale | Applied |
 | D1 | How the levels are set | Applied |
 | D2 | Flatland's nature is 1 | Applied |
 | D3 | Triangle's bandits are 1 | Applied |
@@ -409,3 +412,51 @@ He then retraced the barriers over several rounds, each on a screenshot of the p
 - A water region shapes only its own side of a closed barrier, the side where most of it lies, so Fost Run, which starts at the falls inside the cliffs, gives its band below them (the fix near Waterfall).
 - The website's build works out every band from these and the water regions, and the published `/data/world-map.json` carries each city's and road circle's band for *Sinoi the Fisherman* and the Vraki West March campaign.
 
+---
+
+## F13. Who the Lishin Ruins bandits are
+
+GitHub issue #456. F1's answer ("Yep, but also smaller factions too, including Black Magina and Bagarisa Brothers") had reached `Factions.md` but not Land.md › Lishin › Lishin Ruins.
+
+**Asked** (2026-12-21): "Lishin Ruins (#456): should the line say the bandits are “mostly the Blue Wozens, with smaller factions too, Black Magina and the Bagarisa Brothers among them”?"
+
+**Deovandski's answer** (2026-12-21, word for word)
+> yes, but do look up the recent map changes. I think PPs also appears there.
+
+**On the map:** the Lishin Ruins' point (1750, 839, inside Forway) lies inside the PPs' area, which F10 copies from Black Magina, the Blue Wozens, Hidden Soreno, the Triangle Lovers and the Wood People. The Blue Wozens', Black Magina's and the Bagarisa Brothers' areas cover it too (and, since it is in Forway, Hidden Soreno's, Red Winga's and the others that reach into Forway).
+
+**Applied**
+- `Land.md` › Lishin › Lishin Ruins: the bandits there are mostly the Blue Wozens, with smaller factions too, Black Magina and the Bagarisa Brothers among them, and the PPs appear there too.
+- `Factions.md` › Blue Wozens › Area of operation: the Lishin Ruins around Forway.
+
+---
+
+## F14. PPs everywhere; Pussy Power only in the back lore
+
+GitHub issue #456. After F12, the faction's entry was "PPs (formerly Pussy Power)", but its public text still opened "Pussy Power:".
+
+**Asked** (2026-12-21): "PPs (#456): should the public text open with “The PPs (formerly Pussy Power)”?"
+
+**Deovandski's answer** (2026-12-21, word for word)
+> Just have as PPs on world map, mentions etc. In the more info within the faction text then we present the "Pussy Power" back lore.
+
+**Applied**
+- `Factions.md`: the entry is "PPs"; its Website Description says "PPs" (the public page, through `content/fixes.json`, too). The Isekai History, the old insignia and the members' numbers keep the Pussy Power back lore.
+- The map's Factions layer names them "PPs" (`content/world-map.json`).
+- Mentions: `Characters.md` › Perderhora (the caravan the PPs attacked), on the public page too.
+- The trivia's wrong answer reads "PPs", and the old insignia's alt text says it is the PPs' old insignia, from when they were called Pussy Power.
+- Not changed: the novel drafts (Arc #3), where characters say "Pussy Power" in the story.
+
+---
+
+## F15. Fallen Tree grew to a formidable scale
+
+GitHub issue #456. After F11 dropped the faction sizes, Fallen Tree's Website Description still said "That promise led them to grow their rank into a medium-sized faction."
+
+**Asked** (2026-12-21): "Fallen Tree (#456): keep “grew into a medium-sized faction”, now that factions have no sizes?"
+
+**Deovandski's answer** (2026-12-21, word for word)
+> rename to "grew in size to a formidable scale"
+
+**Applied**
+- `Factions.md` › Fallen Tree › Website Description (the public page, through `content/fixes.json`, too): "That promise led them to grow in size to a formidable scale."
