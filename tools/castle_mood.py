@@ -38,6 +38,7 @@ Reusable component: castle_mood_html() (script site/js/castle-mood.js, styles si
                      bad_from=4,                                      # from this band on it's a bad mood day ('bad' in words)
                      epoch=(2019, 1093),                              # the Earth year that lines up with that Vraki year
                      more=('/lore/lands/#bahyum--moody-castle', 'The Moody Castle'),
+                     how=('/tech-specs/#castle-mood', 'How it works'),          # a second link beside it
                      words={…},                                       # the interface words (WORDS below has them all)
                      place='inline',                                  # where it is written, not in the corner
                      layer='bts',                                     # data-layer on the root: the site hides a bts one in Public (left out: shown in both)
@@ -131,7 +132,7 @@ def _dial(colors, uid):
 
 
 def castle_mood_html(months, weekdays, colors=COLORS, epoch=(2019, 1093), more=None, words=None, place=None, layer=None, credit='', uid='castle-mood',
-                     names=None, bad_from=None):
+                     names=None, bad_from=None, how=None):
     """Reusable component: Today's Castle Mood, its small sign in the corner and its panel. See the top of this file
     and of site/js/castle-mood.js."""
     w = dict(WORDS, **(words or {}))
@@ -142,7 +143,9 @@ def castle_mood_html(months, weekdays, colors=COLORS, epoch=(2019, 1093), more=N
     if names and len(names) != len(colors):
         raise SystemExit(f'castle mood: {len(names)} band names for {len(colors)} bands')
     name_list = f'<ol class="castle-mood__names" hidden>' + ''.join(f'<li>{esc(n)}</li>' for n in names) + '</ol>' if names else ''
-    more_html = f'<a class="castle-mood__more" href="{esc(more[0])}">{esc(more[1])}</a>' if more else ''
+    links = ([f'<a class="castle-mood__more" href="{esc(more[0])}">{esc(more[1])}</a>'] if more else []) + \
+            ([f'<a class="castle-mood__how" href="{esc(how[0])}">{esc(how[1])}</a>'] if how else [])
+    more_html = ' · '.join(links)
     attrs = (f' data-epoch="{int(epoch[0])},{int(epoch[1])}"' + (f' data-place="{esc(place)}"' if place else '')
              + (f' data-layer="{esc(layer)}"' if layer else '') + (f' data-bad-from="{int(bad_from)}"' if bad_from else ''))
     return (f'<div class="castle-mood" data-castle-mood-root{attrs} data-no-zoom>'
@@ -165,7 +168,7 @@ def castle_mood_html(months, weekdays, colors=COLORS, epoch=(2019, 1093), more=N
 
 # --------------------------------------------------------------------------- the meter for other sites (as the Time Keeper's share(), #216)
 
-def share(out, base, months, weekdays, colors=COLORS, epoch=(2019, 1093), more=None, words=None, langs=(), source='', names=None, bad_from=None):
+def share(out, base, months, weekdays, colors=COLORS, epoch=(2019, 1093), more=None, words=None, langs=(), source='', names=None, bad_from=None, how=None):
     """Publishes Today's Castle Mood for other sites, from the same markup as the pages' (one source):
       /data/castle-mood.html           the finished meter with full addresses, for <div data-castle-mood-src="…">
       /data/castle-mood.<code>.html    the same in each of the website's languages (langs: [(code, meta, store)])
@@ -176,7 +179,7 @@ def share(out, base, months, weekdays, colors=COLORS, epoch=(2019, 1093), more=N
     data = os.path.join(out, 'data')
     os.makedirs(data, exist_ok=True)
     credit = '<a href="/" translate="no">#HusbandOutWorld</a>'
-    markup = castle_mood_html(months, weekdays, colors, epoch, more=more, words=words, credit=credit, names=names, bad_from=bad_from)
+    markup = castle_mood_html(months, weekdays, colors, epoch, more=more, words=words, credit=credit, names=names, bad_from=bad_from, how=how)
     with open(os.path.join(data, 'castle-mood.html'), 'w', encoding='utf-8') as f:
         f.write(absolute(markup, base) + '\n')
     examples = []

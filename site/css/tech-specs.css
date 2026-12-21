@@ -1,0 +1,52 @@
+/* The Tech Specs page (/tech-specs/, #485): the stats and blueprint paper for each spec.
+   Adapted from Sinoi the Fisherman's site/tech-specs.css (#314 there), itself from Deovandski/Deovandski's
+   src/pages/tech-specs.astro; coloured from this site's own colours (site.css), so it follows the light and dark themes.
+   The flowcharts themselves are flow-chart.css. */
+.specs {
+  --fc-line: var(--accent);
+  --fc-node: var(--card);
+  --fc-ink: var(--ink);
+  --fc-muted: var(--ink2);
+  --fc-accent: var(--accent);
+  --fc-decision: color-mix(in srgb, var(--accent) 16%, transparent);
+  --fc-warn: var(--bts);
+  --bp-line: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+.specs__kicker, .spec__n {
+  margin: 0;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 13px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent);
+}
+/* Letter spacing pulls Arabic letters apart (they join) and breaks the line over Hindi and Thai words. */
+html:is([lang|="ar"], [lang|="hi"], [lang|="th"]) .specs__kicker { letter-spacing: normal; }
+.specs__head h1 { margin: .2rem 0 .6rem; }
+.specs__lede { font-size: 1.15em; }
+.specs__stats {
+  list-style: none; margin: 1.4rem 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 10px;
+}
+.specs__stats li {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 11px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--card);
+}
+.specs__stats b { font-size: 28px; line-height: 1; font-variant-numeric: tabular-nums; }
+.specs__stats span { font-size: 14px; color: var(--ink2); line-height: 1.3; }
+/* each spec on blueprint paper: a faint grid behind the chart and the words */
+.spec {
+  margin: 2rem 0; padding: 1rem 1.2rem 1.2rem;
+  border: 1px solid var(--line); border-radius: 8px;
+  background-color: var(--card);
+  background-image: linear-gradient(var(--bp-line) 1px, transparent 1px), linear-gradient(90deg, var(--bp-line) 1px, transparent 1px);
+  background-size: 24px 24px;
+  scroll-margin-top: 5rem;
+}
+.spec h2 { margin: .2rem 0 .4rem; }
+.spec__code {
+  margin: 1rem 0; padding: .8rem 1rem; overflow-x: auto;
+  border: 1px solid var(--line); border-radius: 6px; background: var(--bg, rgba(0, 0, 0, .2));
+  font-size: .9rem; line-height: 1.5; direction: ltr; text-align: left;
+}
+.spec__why { margin: 1rem 0 0; }
+.spec__why dt { font-weight: 700; margin-top: .6rem; }
+.spec__why dd { margin: .15rem 0 0; color: var(--ink2); }

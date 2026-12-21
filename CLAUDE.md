@@ -120,6 +120,12 @@ Bahyum's mood meter ("a tracker is updated daily with how moody the castle is", 
 - **UTC to Vraki:** 2019 is 1093 A.G. (#464), day by day as the "Gregorian Calendar Comparison" sheet of `World Calendar & UOM.xlsx` lines them up; February 29 is February 28's day. The months and weekdays come from that sheet (the Vraki Calendar's), never typed in.
 - **The component** is the reusable `castle_mood_html()` (`site/js/castle-mood.js`, `site/css/castle-mood.css`); its settings are `"castle_mood"` in `content/site.json`. Other sites take it from `/data/` (`share()`), as the Time Keeper (#216): a new need is a new option there, never a copy in another repo. It saves nothing and sends nothing; PRIVACY.md says so.
 
+## Tech Specs (`/tech-specs/`, #485)
+How the website and its gadgets work, and why, one spec per topic, each opening with a flowchart (Deo, 2026-12-21: "create a Tech Spec page for stuff like that", in place of how-it-works notes on the gadgets themselves). Linked from the footer and from the Castle Mood's "How it works".
+- **One source:** [content/tech-specs.json](content/tech-specs.json) (its `_about` explains the blocks), built by `tools/tech_specs.py`. The stats are counted at the build, never typed; keep numbers that change out of the text.
+- **When something a spec describes changes** (the build, the layers, translations, the map, the Time Keeper, the Castle Mood, the calendar, the shared gadgets, privacy), change the spec in the same PR. Reasons only from the record; one we worked out ourselves says so.
+- The flowcharts are the reusable FlowChart (`tools/flow_chart.py`, `site/css/flow-chart.css`), copied from Sinoi the Fisherman: a fix goes to its copies too.
+
 ## Vraki Calendar (`/lore/calendar/`, #204)
 The Vraki Calendar puts everything dated on its day, in Behind The Scenes: its own page (linked from Time, Calendar & Units) and the fifth tab of the Story Chronology on each volume's page, which loads it from that page the first time the tab is opened.
 - **Nothing is typed in.** `tools/vraki_calendar.py` gathers the dates at every build: the Story Chronology's subs, each Characters entry's Birthday line, every other month-and-day in the docs named by `"calendar"` › `"docs"` in `content/site.json`, every date said inside the novels' text, and every World Lore line that names a year but no day. Each item shows the author's own line and links back to it. To change what the calendar says, change the doc (at the author's word), never the calendar.

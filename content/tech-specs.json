@@ -1,0 +1,122 @@
+{
+ "_about": [
+  "The Tech Specs page (/tech-specs/, issue #485, modelled on Sinoi the Fisherman's and Deovandski.com's): how the website and its gadgets work, and why. tools/tech_specs.py builds it from this file; edit it here, never in the page.",
+  "Each spec has an id, a title and a body of blocks: {'chart': …} (a FlowChart, tools/flow_chart.py), {'p': '…'} (a paragraph, HTML allowed), {'why': [[term, '…'], …]} (a list of reasons), {'code': '…'} (a few lines of code or steps, kept as written).",
+  "The stats over the specs are counted by the build, never typed (tools/tech_specs.py, stats()). Keep numbers that change out of the text: they would make the translations stale.",
+  "When something a spec describes changes, change the spec in the same pull request. The reasons come from CLAUDE.md, the issues named, PRIVACY.md and AI-DISCLOSURE.md; one we worked out ourselves says so."
+ ],
+ "kicker": "Under the hood",
+ "title": "Tech Specs",
+ "lede": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
+ "intro": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
+ "stats": [["languages", "languages"], ["pages", "pages in English"], ["places", "places on the map"], ["circles", "road circles"], ["gadgets", "gadgets other sites can use"], ["zero", "cookies, analytics and ads"]],
+ "specs": [
+  {"id": "big-picture", "title": "The big picture", "body": [
+   {"chart": {"title": "From the author's notes to your screen", "across": true, "steps": [
+    {"kind": "start", "icon": "✍️", "title": "Deovandski writes", "text": "the novels, the lore and the art, in Legacy/"},
+    {"icon": "🐍", "title": "The build", "text": "reads them and writes every page", "code": "tools/build.py"},
+    {"icon": "🔍", "title": "Pull request", "text": "the build runs on every change"},
+    {"kind": "store", "icon": "🌐", "title": "GitHub Pages", "text": "a static website"},
+    {"kind": "end", "icon": "📖", "title": "You", "text": "in a browser, or installed as an app"}
+   ]}},
+   {"p": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site."},
+   {"why": [
+    ["The originals stay as written", "Legacy/ holds the author's files and the website only reads them. A correction for the website goes in content/fixes.json, so the notes stay his."],
+    ["One source", "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files."],
+    ["Never invented", "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers."]
+   ]}
+  ]},
+  {"id": "layers", "title": "Public and Behind The Scenes", "body": [
+   {"chart": {"title": "One note, two views", "steps": [
+    {"kind": "start", "icon": "📄", "title": "A World Lore note", "text": "in the author's own words"},
+    {"kind": "decision", "title": "Was it public on the old blog, or does it have a Website Description?", "branches": [
+     {"label": "Yes", "steps": [{"title": "Public", "text": "what everyone sees"}]},
+     {"label": "No", "steps": [{"kind": "warn", "title": "Behind The Scenes", "text": "behind the spoiler switch"}]}
+    ]},
+    {"kind": "end", "title": "The switch at the top", "text": "shows one view or both"}
+   ]}},
+   {"p": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies."}
+  ]},
+  {"id": "translations", "title": "Translations", "body": [
+   {"chart": {"title": "How a page reaches another language", "across": true, "steps": [
+    {"kind": "start", "icon": "🇬🇧", "title": "An English page", "text": "the source"},
+    {"icon": "✂️", "title": "Cut into pieces", "text": "each paragraph, heading or button, named by a hash of its English"},
+    {"icon": "🤖", "title": "Translated ahead of time", "text": "by Claude, in batches"},
+    {"kind": "store", "title": "The translation store", "code": "content/i18n/<lang>/"},
+    {"kind": "end", "icon": "🌏", "title": "The same page", "text": "in each language"}
+   ]}},
+   {"why": [
+    ["English never waits", "A new or changed piece shows in English on the translated pages until the next batch, so a change to the English is never held back."],
+    ["Nothing translated twice", "English that doesn't change keeps its hash, so a piece is translated once."],
+    ["Names by sound", "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated."]
+   ]}
+  ]},
+  {"id": "world-map", "title": "The Interactive World Map", "body": [
+   {"chart": {"title": "One map, three projects", "steps": [
+    {"kind": "store", "icon": "🗺️", "title": "The map file", "text": "every place, road circle, route and label", "code": "content/world-map.json"},
+    {"icon": "🐍", "title": "The build", "text": "draws the layers and works out the Hash bands"},
+    {"kind": "decision", "title": "Who reads it?", "branches": [
+     {"label": "This site", "steps": [{"kind": "end", "title": "The Interactive World Map"}]},
+     {"label": "Sinoi the Fisherman", "steps": [{"kind": "end", "title": "Its roads and waters"}]},
+     {"label": "Vraki West March", "steps": [{"kind": "end", "title": "Its travel map"}]}
+    ]}
+   ]}},
+   {"p": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule."}
+  ]},
+  {"id": "time-keeper", "title": "The Time Keeper", "body": [
+   {"chart": {"title": "From your clock to a half timehunk", "across": true, "steps": [
+    {"kind": "start", "icon": "🕰️", "title": "Your device's clock"},
+    {"title": "Minutes since 6am", "text": "when the first half timehunk begins"},
+    {"title": "Sixteen half timehunks", "text": "an hour and a half each"},
+    {"kind": "end", "title": "One lit up", "text": "on the author's own Time Keeper"}
+   ]}},
+   {"p": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit."}
+  ]},
+  {"id": "castle-mood", "title": "Today's Castle Mood", "body": [
+   {"chart": {"title": "From today's date to the castle's mood", "steps": [
+    {"kind": "start", "icon": "📅", "title": "Today's date in UTC", "text": "not your clock or your time zone"},
+    {"title": "The Vraki date", "text": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28"},
+    {"title": "The Vraki week", "text": "each week of five days gets a fixed value from its number"},
+    {"title": "Ease into the next week", "text": "so a mood builds and lingers for a few days"},
+    {"kind": "decision", "title": "Which band?", "branches": [
+     {"label": "1 to 3", "steps": [{"kind": "end", "title": "Good Mood, Restless or Moody"}]},
+     {"label": "4 or 5", "steps": [{"kind": "warn", "title": "Bad Mood or Furious", "text": "the Good Mood Inn is shut"}]}
+    ]}
+   ]}},
+   {"p": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood."},
+   {"code": "day  = year × 365 + (day of the year − 1)\nweek = floor(day ÷ 5),  f = (day − week × 5) ÷ 5\nmood = h(week) + (h(week + 1) − h(week)) × f × f × (3 − 2f)\nband = min(5, floor(mood × 5) + 1)"},
+   {"p": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood."},
+   {"why": [
+    ["The same for everyone", "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at."],
+    ["It lingers", "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading)."]
+   ]}
+  ]},
+  {"id": "calendar", "title": "The Vraki Calendar", "body": [
+   {"chart": {"title": "Where the calendar's dates come from", "across": true, "steps": [
+    {"kind": "start", "icon": "📚", "title": "The author's files", "text": "the Story Chronology, the birthdays, the lore and the novels"},
+    {"title": "Every date found", "text": "a month and a day, or a year"},
+    {"kind": "end", "icon": "📆", "title": "On its day", "text": "with the author's own line and a link back"}
+   ]}},
+   {"p": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with."}
+  ]},
+  {"id": "other-sites", "title": "Gadgets on other sites", "body": [
+   {"chart": {"title": "One tag on another site", "across": true, "steps": [
+    {"kind": "store", "title": "The finished gadget", "text": "one piece of HTML", "code": "/data/*.html"},
+    {"title": "Its script and styles", "code": "/js/ · /css/"},
+    {"kind": "end", "title": "One tag", "text": "on Deovandski.com, Sinoi the Fisherman or Vraki West March"}
+   ]}},
+   {"p": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget."},
+   {"why": [
+    ["Never a copy", "A new need on another site is a new option here, never a second copy of the gadget there, so they all stay the same."]
+   ]}
+  ]},
+  {"id": "privacy", "title": "Privacy", "body": [
+   {"chart": {"title": "What stays on your device", "steps": [
+    {"kind": "start", "icon": "🔒", "title": "Your choices", "text": "the switch, the language, game scores, the map's layers"},
+    {"kind": "store", "title": "Your browser's local storage", "text": "every key listed in the privacy policy"},
+    {"kind": "end", "title": "Nothing sent anywhere", "text": "no cookies, no analytics, no ads"}
+   ]}},
+   {"p": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't."}
+  ]}
+ ]
+}
