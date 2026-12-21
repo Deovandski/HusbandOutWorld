@@ -3496,7 +3496,7 @@
 # **Perderhora Endlessfog**
 
 * **Website Description**  
-  * **Perderhora (?)** is an unknown person or a passive beast. The jury is still out because even catching a glimpse of him nowadays is rare. Like a scaredy cat, he avoids contact at all costs. If you see a pair of feet sticking out of the ground as you hike around deep in the forests northwest of Forway, then you likely spotted a dead person disposed of by a gang or him sleeping in a burrow. Either way, better leave him be as the few people who still know him, or more likely know of him from hearing or reading recorded history, is that he was a famous attraction of Manhia’s Crazy Circus. Focus on “was” because a group of members from Pussy Power attacked the caravan as it was passing near Deltacross.  
+  * **Perderhora (?)** is an unknown person or a passive beast. The jury is still out because even catching a glimpse of him nowadays is rare. Like a scaredy cat, he avoids contact at all costs. If you see a pair of feet sticking out of the ground as you hike around deep in the forests northwest of Forway, then you likely spotted a dead person disposed of by a gang or him sleeping in a burrow. Either way, better leave him be as the few people who still know him, or more likely know of him from hearing or reading recorded history, is that he was a famous attraction of Manhia’s Crazy Circus. Focus on “was” because a group of members from the PPs attacked the caravan as it was passing near Deltacross. (See World Lore Q&A › Factions and Danger Types, F14.)  
 * **Race**  
   * Buhraies  
 * **Birthday**  
@@ -3555,7 +3555,7 @@
       * At this point he began to be spotted by the Endlessfog locals as the “hole guy” or “weird hands holey” as he would be spotted in caverns and other holes with his back, or lower extremities poking out of the hole.  
     * A exotic Forway farmer (Manhia) wanted to resurrect those recipes he so much craved, and he sought out the family, only to find Perderhora was the last remaining thing. Trying it nicely did not work, so he instead captured him and brought to Gabiro (because he shared some interest with Gabiro’s soul search and became friends with him through letters.) Gabiro performed all kinds of experiments on him to “fix” his soul, only made it worse and now he is unable to talk. At least he did gain further interfaces and grew in power.  
     * The exotic farmer guy (Manhia)  then instead decided to parade Perderhora on freakshows after forcing him to get a badge and sign a contract (of which some have raised saying it’s not legal.)  
-    * During one of those transports passing close to Deltacross, some of the pussy power faction members pounced on it, and freed all the freak show members. During it, Perderhora escaped, and to this day has never been seen again.  
+    * During one of those transports passing close to Deltacross, some of the PPs faction members pounced on it, and freed all the freak show members. During it, Perderhora escaped, and to this day has never been seen again. (See World Lore Q&A › Factions and Danger Types, F14.)  
 * **Stats**  
   * **Book ? (Arc 2 inset)**  
     * **Age**: 70 (against 1039 A.G)  
