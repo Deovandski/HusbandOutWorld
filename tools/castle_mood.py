@@ -34,6 +34,8 @@ Reusable component: castle_mood_html() (script site/js/castle-mood.js, styles si
     castle_mood_html(months=[{'name': 'Asa', 'days': 85}, …],       # the Vraki year, in order (365 days)
                      weekdays=['Freeday', …],                         # in order; Asa 1 of 0 A.G. is the first
                      colors=['#3aa655', '#2f7fd8', '#f2d02e', '#f08a24', '#d8342c'],   # the bands, calmest first
+                     names=['Good Mood', 'Restless', 'Moody', 'Bad Mood', 'Furious'],  # their names (left out: only "Band N of 5")
+                     bad_from=4,                                      # from this band on it's a bad mood day ('bad' in words)
                      epoch=(2019, 1093),                              # the Earth year that lines up with that Vraki year
                      more=('/lore/lands/#bahyum--moody-castle', 'The Moody Castle'),
                      words={…},                                       # the interface words (WORDS below has them all)
@@ -52,10 +54,12 @@ WORDS = {
     'open': 'Today’s Castle Mood at Bahyum’s Moody Castle',
     'close': 'Close',
     'level': 'Band {n} of {total}',
+    'bad': 'A bad mood day: the Good Mood Inn is shut.',
     'date': '{weekday}, {year} A.G. {month} {day}',
     'note': 'The same for everyone, everywhere: it goes by today’s Vraki date (in UTC), not by your clock. Nothing is saved or sent.',
 }
 COLORS = ['#3aa655', '#2f7fd8', '#f2d02e', '#f08a24', '#d8342c']
+NAMES = ['Good Mood', 'Restless', 'Moody', 'Bad Mood', 'Furious']   # Deovandski's names, calmest first (#464)
 
 
 def esc(s):
@@ -127,7 +131,8 @@ def _dial(colors, uid):
             f'<circle cx="{cx - 2.5}" cy="{cy - 2.5}" r="2" fill="#bdbdbd" opacity=".55"/></svg>')
 
 
-def castle_mood_html(months, weekdays, colors=COLORS, epoch=(2019, 1093), more=None, words=None, place=None, layer=None, credit='', uid='castle-mood'):
+def castle_mood_html(months, weekdays, colors=COLORS, epoch=(2019, 1093), more=None, words=None, place=None, layer=None, credit='', uid='castle-mood',
+                     names=None, bad_from=None):
     """Reusable component: Today's Castle Mood, its small sign in the corner and its panel. See the top of this file
     and of site/js/castle-mood.js."""
     w = dict(WORDS, **(words or {}))
@@ -135,9 +140,12 @@ def castle_mood_html(months, weekdays, colors=COLORS, epoch=(2019, 1093), more=N
         raise SystemExit(f'castle mood: the Vraki months add up to {sum(m["days"] for m in months)} days, not 365')
     month_list = ''.join(f'<li data-days="{int(m["days"])}">{esc(m["name"])}</li>' for m in months)
     day_list = ''.join(f'<li>{esc(d)}</li>' for d in weekdays)
+    if names and len(names) != len(colors):
+        raise SystemExit(f'castle mood: {len(names)} band names for {len(colors)} bands')
+    name_list = f'<ol class="castle-mood__names" hidden>' + ''.join(f'<li>{esc(n)}</li>' for n in names) + '</ol>' if names else ''
     more_html = f'<a class="castle-mood__more" href="{esc(more[0])}">{esc(more[1])}</a>' if more else ''
     attrs = (f' data-epoch="{int(epoch[0])},{int(epoch[1])}"' + (f' data-place="{esc(place)}"' if place else '')
-             + (f' data-layer="{esc(layer)}"' if layer else ''))
+             + (f' data-layer="{esc(layer)}"' if layer else '') + (f' data-bad-from="{int(bad_from)}"' if bad_from else ''))
     return (f'<div class="castle-mood" data-castle-mood-root{attrs} data-no-zoom>'
             f'<button type="button" class="castle-mood__btn" aria-expanded="false" aria-controls="{uid}-panel" '
             f'aria-label="{esc(w["open"])}" title="{esc(w["title"])}">'
@@ -147,17 +155,18 @@ def castle_mood_html(months, weekdays, colors=COLORS, epoch=(2019, 1093), more=N
             '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4 6.4 5Z"/></svg></button></div>'
             f'<div class="castle-mood__board"><h2 class="castle-mood__title">{esc(w["title"])}</h2>{_dial(colors, uid + "-b")}'
             '</div>'
-            '<p class="castle-mood__say" aria-live="polite"><strong data-cm-level></strong> <span data-cm-date></span></p>'
+            '<p class="castle-mood__say" aria-live="polite"><strong data-cm-name></strong> <span data-cm-level></span> <span data-cm-date></span></p>'
+            + (f'<p class="castle-mood__bad" data-cm-bad hidden>{esc(w["bad"])}</p>' if bad_from else '') +
             f'<p class="castle-mood__foot">{more_html}</p>'
             f'<p class="castle-mood__note">{esc(w["note"])}</p>' + (f'<p class="castle-mood__from">{credit}</p>' if credit else '')
             + f'<template data-cm-words><span data-w="level">{esc(w["level"])}</span><span data-w="date">{esc(w["date"])}</span></template>'
-            f'<ol class="castle-mood__months" hidden>{month_list}</ol><ol class="castle-mood__weekdays" hidden>{day_list}</ol>'
+            f'{name_list}<ol class="castle-mood__months" hidden>{month_list}</ol><ol class="castle-mood__weekdays" hidden>{day_list}</ol>'
             '</div></div>')
 
 
 # --------------------------------------------------------------------------- the meter for other sites (as the Time Keeper's share(), #216)
 
-def share(out, base, months, weekdays, colors=COLORS, epoch=(2019, 1093), more=None, words=None, langs=(), source=''):
+def share(out, base, months, weekdays, colors=COLORS, epoch=(2019, 1093), more=None, words=None, langs=(), source='', names=None, bad_from=None):
     """Publishes Today's Castle Mood for other sites, from the same markup as the pages' (one source):
       /data/castle-mood.html           the finished meter with full addresses, for <div data-castle-mood-src="…">
       /data/castle-mood.<code>.html    the same in each of the website's languages (langs: [(code, meta, store)])
@@ -168,7 +177,7 @@ def share(out, base, months, weekdays, colors=COLORS, epoch=(2019, 1093), more=N
     data = os.path.join(out, 'data')
     os.makedirs(data, exist_ok=True)
     credit = '<a href="/" translate="no">#HusbandOutWorld</a>'
-    markup = castle_mood_html(months, weekdays, colors, epoch, more=more, words=words, credit=credit)
+    markup = castle_mood_html(months, weekdays, colors, epoch, more=more, words=words, credit=credit, names=names, bad_from=bad_from)
     with open(os.path.join(data, 'castle-mood.html'), 'w', encoding='utf-8') as f:
         f.write(absolute(markup, base) + '\n')
     examples = []
@@ -176,7 +185,8 @@ def share(out, base, months, weekdays, colors=COLORS, epoch=(2019, 1093), more=N
         d = datetime.date.fromisoformat(day)
         v = vraki_date(d, months, epoch)
         m, band = mood(v['year'], v['doy'], bands=len(colors))
-        examples.append({'utc': day, 'vraki': {k: v[k] for k in ('year', 'month', 'name', 'day', 'doy')}, 'mood': round(m, 6), 'band': band})
+        examples.append({'utc': day, 'vraki': {k: v[k] for k in ('year', 'month', 'name', 'day', 'doy')}, 'mood': round(m, 6), 'band': band,
+                         'name': names[band - 1] if names else None})
     w = dict(WORDS, **(words or {}))
     info = {
         '_about': ['Today’s Castle Mood of #HusbandOutWorld as data (issue #464), for other sites and games. Written by the build (tools/castle_mood.py), never by hand.',
@@ -186,7 +196,7 @@ def share(out, base, months, weekdays, colors=COLORS, epoch=(2019, 1093), more=N
                    "It goes by the UTC date, so everyone sees the same meter on the same day; it changes at midnight UTC. 'files' are what a website needs to show the same meter (how: the top of the script)."],
         'title': w['title'], 'epoch': {'earth': int(epoch[0]), 'vraki': int(epoch[1])},
         'months': [{'name': m['name'], 'days': int(m['days'])} for m in months], 'weekdays': list(weekdays),
-        'colors': list(colors),
+        'colors': list(colors), 'names': list(names) if names else None, 'bad_from': bad_from,
         'mood': {'day': 'year * 365 + (day of the year - 1)', 'week': 'floor(day / 5)', 'f': '(day - week * 5) / 5',
                  'h': 'lowbias32(k mod 2^32) / 2^32; lowbias32(x): x ^= x >> 16; x *= 0x7feb352d; x ^= x >> 15; x *= 0x846ca68b; x ^= x >> 16 (32-bit unsigned)',
                  'mood': 'h(week) + (h(week + 1) - h(week)) * f * f * (3 - 2 * f)',

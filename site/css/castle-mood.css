@@ -99,8 +99,11 @@
 .castle-mood__close { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border-radius: 50%; border: 0; background: none; cursor: pointer; }
 .castle-mood__close:hover { background: rgba(127, 127, 127, .18); }
 .castle-mood__say { margin: .65rem 0 .1rem; text-align: center; }
-.castle-mood__say strong { display: block; font-size: 1.05rem; }
-.castle-mood__say span { color: var(--cm-muted); font-size: .9rem; }
+.castle-mood__say strong { display: block; }
+.castle-mood__say strong { font-size: 1.2rem; }
+.castle-mood__say span { display: block; color: var(--cm-muted); font-size: .9rem; }
+.castle-mood__bad { margin: .45rem 0 0; padding: .3rem .6rem; text-align: center; font-weight: 600; font-size: .9rem;
+  border: 1px solid #d8342c; border-inline-start-width: 5px; border-radius: 8px; background: rgba(216, 52, 44, .12); }
 .castle-mood__foot { margin: .5rem 0 0; text-align: center; font-size: .9rem; }
 .castle-mood__foot:empty { display: none; }
 .castle-mood__note, .castle-mood__from { margin: .5rem 0 0; color: var(--cm-muted); font-size: .78rem; text-align: center; }

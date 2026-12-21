@@ -2875,7 +2875,8 @@ def main():
         C = CFG['castle_mood']
         import vraki_calendar  # its months and weekdays, from the same workbook sheet as the Vraki Calendar
         cm_months, cm_days, _ = vraki_calendar.spec(os.path.join(ROOT, C['workbook']), C.get('sheet', 'Gregorian Calendar Comparison'))
-        cm_args = dict(colors=C['colors'], epoch=tuple(C['epoch']), more=(C['more'], C['more_label']) if C.get('more') else None)
+        cm_args = dict(colors=C['colors'], epoch=tuple(C['epoch']), more=(C['more'], C['more_label']) if C.get('more') else None,
+                       names=C.get('names'), bad_from=C.get('bad_from'))
         CASTLE_MOOD_HTML = castle_mood.castle_mood_html(cm_months, cm_days, layer=C.get('layer'), **cm_args)
         # the same meter for other sites, under /data/ (as the Time Keeper's, #216)
         castle_mood.share(b.out, CFG['base_url'], cm_months, cm_days, **cm_args,

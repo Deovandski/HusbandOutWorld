@@ -13,8 +13,10 @@
 //     <button class="castle-mood__btn" aria-expanded="false" aria-controls="castle-mood-panel"> the small sign </button>
 //     <div class="castle-mood__panel" id="castle-mood-panel" role="dialog" hidden>
 //       … <div class="castle-mood__board"><h2>Today's Castle Mood</h2><svg class="castle-mood__dial">…</svg></div>
-//       <p class="castle-mood__say"><strong data-cm-level></strong> <span data-cm-date></span></p>
+//       <p class="castle-mood__say"><strong data-cm-name></strong> <span data-cm-level></span> <span data-cm-date></span></p>
+//       <p class="castle-mood__bad" data-cm-bad hidden>A bad mood day: the Good Mood Inn is shut.</p>   (with bad_from)
 //       <template data-cm-words><span data-w="level">Band {n} of {total}</span><span data-w="date">{weekday}, {year} A.G. {month} {day}</span></template>
+//       <ol class="castle-mood__names" hidden><li>Good Mood</li> …</ol>   (the bands' names, calmest first)
 //       <ol class="castle-mood__months" hidden><li data-days="85">Asa</li> …</ol>
 //       <ol class="castle-mood__weekdays" hidden><li>Freeday</li> …</ol>
 //     </div></div>
@@ -38,9 +40,10 @@
 // Options (data attributes on the .castle-mood):
 //   data-epoch="2019,1093"           the Earth year that lines up day by day with that Vraki year (A.G.)
 //   data-place="inline"              as above
+//   data-bad-from="4"               from this band on it's a bad mood day: the data-cm-bad line shows
 // From anywhere on the page:
 //   window.CastleMood.vraki(date)    a Date (its UTC day) as {year, month, name, day, doy, weekday}
-//   window.CastleMood.mood(date)     {mood (0 calmest to 1 worst), band (1 to the number of bands), vraki}
+//   window.CastleMood.mood(date)     {mood (0 calmest to 1 worst), band (1 to the number of bands), name, vraki}
 //   window.CastleMood.open(), .close()
 // Privacy: it reads the device's date and nothing else. Nothing is saved and nothing is sent.
 // Theme: --castle-mood-bg, --castle-mood-ink, --castle-mood-line, --castle-mood-accent, --castle-mood-muted,
@@ -104,6 +107,10 @@
       return el ? el.textContent : fallback;
     }
     var label = btn.getAttribute('aria-label') || '';
+    var names = Array.prototype.map.call(root.querySelectorAll('.castle-mood__names li'), function (li) { return li.textContent.trim(); });
+    var badFrom = parseInt(root.getAttribute('data-bad-from') || '0', 10);
+    var elName = root.querySelector('[data-cm-name]');
+    var elBad = root.querySelector('[data-cm-bad]');
     var elLevel = root.querySelector('[data-cm-level]');
     var elDate = root.querySelector('[data-cm-date]');
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -131,9 +138,12 @@
       var level = fill(word('level', 'Band {n} of {total}'), { n: t.band, total: bands });
       var date = fill(word('date', '{weekday}, {year} A.G. {month} {day}'),
         { weekday: t.vraki.weekday, year: t.vraki.year, month: t.vraki.name, day: t.vraki.day });
-      if (elLevel) elLevel.textContent = level;
+      var name = names[t.band - 1] || '';
+      if (elName) { elName.textContent = name || level; elName.hidden = false; }
+      if (elLevel) { elLevel.textContent = level; elLevel.hidden = !name; }
       if (elDate) elDate.textContent = date;
-      btn.setAttribute('aria-label', label + ': ' + level);
+      if (elBad) elBad.hidden = !(badFrom && t.band >= badFrom);
+      btn.setAttribute('aria-label', label + ': ' + (name ? name + ' (' + level + ')' : level));
       root.setAttribute('data-band', t.band);
       shown = key;
     }
@@ -173,7 +183,13 @@
     current = root.castleMood = {
       open: function () { open(); }, close: close,
       vraki: function (date) { return vraki(date || new Date(), months, weekdays, epoch); },
-      mood: function (date) { var v = vraki(date || new Date(), months, weekdays, epoch); return v ? mood(v, bands) : null; }
+      mood: function (date) {
+        var v = vraki(date || new Date(), months, weekdays, epoch);
+        if (!v) return null;
+        var r = mood(v, bands);
+        r.name = names[r.band - 1] || null;
+        return r;
+      }
     };
     return current;
   }

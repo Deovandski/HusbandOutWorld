@@ -23,7 +23,7 @@
 # **\--Bahyum--**
 
 * **Website Description**  
-  * **Bahyum** is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The **Moody Castle** (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: "Today's Castle Mood". The **Castle Mood Hostel** (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the **Good Mood Inn** (amethyst) shuts down on a day the castle is in a bad mood.  
+  * **Bahyum** is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The **Moody Castle** (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: "Today's Castle Mood", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The **Castle Mood Hostel** (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the **Good Mood Inn** (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).  
 * **Isekai History**  
   * See World Timeline.   
   * Now, a moody castle is basically all that remains after Wood People and humans destroyed/ransacked most things.  
@@ -37,6 +37,7 @@
     * Moody Castle is another name for Bahyum Castle. Its bandits are folded under the Wood People. (See World Lore Q&A › Factions and Danger Types, F2.)  
     * In the nearby village (of the same name), a tracker is updated daily with how moody the castle is. See Walking Heart Stone under Natural & Crafted Resources for more information.  
       * “Today’s Castle Mood”  
+      * Its five bands, calmest first: Good Mood, Restless, Moody, Bad Mood, Furious. A Bad Mood or Furious day is a bad mood day. (See World Lore Q&A › Lore Consistency, #464.)  
       * ![][image2]  
 
   * ### Castle Mood Hostel
