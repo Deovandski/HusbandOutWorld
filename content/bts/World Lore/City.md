@@ -243,7 +243,7 @@ Mostly Bruntos, with humans coordinating with them. People are often paler than 
 
 #### Politics
 
-A few dominant guilds, tied to the leftover bandits and their children, basically control Flatland, so they pick the embassy representative. They put the most charming Wozefaries from their guilds out front as a facade for their suspicious activities. They're very strict with anyone who makes false accusations or speaks badly of the royal guilds, and find ways to punish them (real-world comparison: Thailand's royal family).
+A few dominant guilds, tied to the leftover bandits and their children (Flatland's bandit guilds are folded under Hidden Soreno), basically control Flatland, so they pick the embassy representative. They put the most charming Wozefaries from their guilds out front as a facade for their suspicious activities. They're very strict with anyone who makes false accusations or speaks badly of the royal guilds, and find ways to punish them (real-world comparison: Thailand's royal family).
 
 **Threats:** the occasional drunk, pervert or bandit, or all three in one person; and adventurers investigating something a Flatland guild didn't hide well enough.
 
@@ -280,7 +280,7 @@ Mostly Wozefaries, with some Sorefaries, a few humans, and some humans from Sund
 
   ![][image18]
 
-- **Life 'n' Oasis Resort (#2):** a large resort for rich people, owned and run by one of the bandit guilds, which is rumored to still operate underground. A place to sleep at aquamarine level (a fancier hotel).
+- **Life 'n' Oasis Resort (#2):** a large resort for rich people, owned and run by one of the bandit guilds (folded under Hidden Soreno), which is rumored to still operate underground. A place to sleep at aquamarine level (a fancier hotel).
 - **Abandoned Dock (#3):** fishing isn't considered viable on the massive lake, even though Fihi is its specialty: the Fihi there developed a taste for humans and figured out how to sink them into the water. Usually adventurers fish there, or people cast from the shore; most people catch their Fihi on the Buhraies Plains instead.
 - **Sorefaries Line (#4):** a really fast zip line from the mountain down to the base of the Skin Peeler Geyser.
 - **Grand Miner (#5):** the region's biggest mining operation, specializing in Amethysts for minting.
@@ -400,7 +400,7 @@ Mixed, with more Darfaries than humans, and beliefs leaning toward the individua
 
 # Ganyrami
 
-Since the fall of Ganyrami, some humans have made the ruins their home. Some bandits live in the refuge too, but they seem to live in symbiosis with the locals. That made Forway want to place an embassy here to change the vibe, but it was, and still is, pretty tough.
+Since the fall of Ganyrami, some humans have made the ruins their home. Some bandits live in the refuge too (they are folded under the Beer Balls), but they seem to live in symbiosis with the locals. That made Forway want to place an embassy here to change the vibe, but it was, and still is, pretty tough.
 
 #### Politics
 

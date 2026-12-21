@@ -26,6 +26,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L16 | Regions | Applied |
 | L17 | Names and outlines | Applied |
 | L18 | Built | Applied |
+| L19 | Tenderthrough, Lonllow and Buzeta | Applied |
 
 ---
 
@@ -251,3 +252,24 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 
 **Applied**
 - GitHub issue #445.
+
+---
+
+## L19. Tenderthrough, Lonllow and Buzeta
+
+Asked on 2026-12-21 (GitHub #450), after the map's Fauna, Flora and Beasts layer showed the three fruit trees' Habitat lines as "See above."
+
+**Questions** (numbered as in that day's batch)
+2. Tenderthrough: are "both islands" Endlessfog's and Triangle's? Does it also grow in the coastal forests?
+3. Lonllow: Endlessfog's island, the southern forests, or both?
+4. Buzeta: should its Habitat say "the forests in the south", from its own description?
+
+**Deovandski** (2026-12-21, word for word)
+> 2. yes, yes. Although it tastes far better on Endlessfog, so people pay extra for them. There is official comparative advantage set for them as well  for mass production of tender through.
+> 3. Endlessfog primarily. Similar case to #2.
+> 4. yes
+
+**Applied**
+- Flora › Tenderthrough: Habitat "On both islands, Endlessfog's and Triangle's, and in the coastal forests."; its Isekai History adds the price people pay for Endlessfog's and the comparative advantage for mass production (see Economy › Comparative Advantage). Map: lives in the Endless Forest and the Triangle Forests (each island's land), also found in the Delta, Freeish and Sanbi Forests and Woodland.
+- Flora › Lonllow: Habitat "Endlessfog primarily."; its Isekai History says it is the same case as Tenderthrough. Map: lives in the Endless Forest, also found in the Freeish Forests and Woodland, as before.
+- Flora › Buzeta: Habitat "The forests in the south." (the map already had the Freeish Forests and Woodland).

@@ -74,3 +74,6 @@ Polished from his answers: "rebuild" reads "rebuilt", "some people do love there
 ## Sunland (2026-12-21, World Map M25, issue #458)
 
 **Sunland** is a new entry, from the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M25): "It is basically nothing but desert as far as people have seen. Very harsh to the body." Where it lies (past the map's north-west edge) is its point on the Interactive World Map (`content/world-map.json`, `off_map`). Polished in the abridged text only ("harsh on the body"). Its Nature level (3) and Woodland's (2) are in the map's data, not in the lore text, like Newland's and Whiteland's.
+## Factions and Danger Types Q&A (2026-12-21, F8 and F13, issue #456)
+
+From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Factions and Danger Types.md`: Aldemeri's bandits are folded under the Beer Balls (F8, "Fold Aldemeri bandits under Beer Balls."), and the bandits in the Lishin Ruins are mostly the Blue Wozens, with smaller factions too, Black Magina and the Bagarisa Brothers among them, and the PPs appear there too (F13, his "yes" to that wording, and the map's PPs area over the ruins). The same lines are in the raw notes, with their pointers.

@@ -35,6 +35,8 @@
     * Pollinating between girls by rubbing on one another.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 114 cm tall. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Finaies Interface  
@@ -68,6 +70,8 @@
     * Polinizing between girls by rubbing on one another.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 171 cm tall. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Fuhraies Interface  
@@ -104,6 +108,8 @@
     * Buhraies \+ Humans \= Nothing.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 211 cm tall. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * None  
@@ -135,6 +141,8 @@
     * Buhraies \+ Humans \= Baby that perishes within a few months of being born.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 127 cm tall, all three. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Finaies Interface  
@@ -156,7 +164,7 @@
   * They can naturally be born with a wide range of hair and eye colors.  
     * Females tend to have lighter hues while males tend to have darker ones.  
   * Both men and women are tall & muscular  
-    * Adults vary widely in height, from about 2.2 m to 3.4 m: some stand nearly twice as tall as a human, while Hiromi (232 cm) and Tarou (240 cm) are at the short end. (See World Lore Q&A › Lore Consistency, #259.)  
+    * Adults vary widely in height, from about 2.2 m to 3.4 m: some stand nearly twice as tall as a human, while Hiromi (232 cm) and Tarou (228 cm) are at the short end. (See World Lore Q&A › Lore Consistency, #259 and #415.)  
 * **Scientific History**  
   * Lishies \+ Buhraies  
 * **Habitat**  
@@ -179,6 +187,8 @@
     * 1 to 3 babies  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * The woman about 226 cm tall, the man about 234 cm: both at the short end of the race. (See World Lore Q&A › Lore Consistency, #259.) (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries Interface.  
@@ -228,6 +238,8 @@
     * 1 to 2 babies  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 145 to 149 cm tall, all three. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries Interface.  
@@ -281,6 +293,8 @@
     * They are sterile due to a conflict between some recessive genes.  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * About 75 to 78 cm tall, all three. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries Interface.  
@@ -359,6 +373,8 @@
     * Every year, a dozen or so eggs are laid by a female  
   * **Other**  
     * None  
+  * **Size in its picture**  
+    * The male about 153 cm to the top of the crest, the female about 129 cm. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Cruros Interface.  
