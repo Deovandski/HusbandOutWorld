@@ -38,7 +38,7 @@ Reusable component: castle_mood_html() (script site/js/castle-mood.js, styles si
                      more=('/lore/lands/#bahyum--moody-castle', 'The Moody Castle'),
                      words={…},                                       # the interface words (WORDS below has them all)
                      place='inline',                                  # where it is written, not in the corner
-                     layer='bts',                                     # data-layer on the root (the site hides it in Public)
+                     layer='bts',                                     # data-layer on the root: the site hides a bts one in Public (left out: shown in both)
                      credit='<a href="…">…</a>')                      # one more small line at the foot of the panel
 
 Other sites: share() below publishes the finished meter under /data/ (castle-mood.html, castle-mood.<code>.html,

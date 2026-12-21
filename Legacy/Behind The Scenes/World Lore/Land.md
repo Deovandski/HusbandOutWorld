@@ -22,6 +22,8 @@
 
 # **\--Bahyum--**
 
+* **Website Description**  
+  * **Bahyum** is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The **Moody Castle** (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: "Today's Castle Mood". The **Castle Mood Hostel** (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the **Good Mood Inn** (amethyst) shuts down on a day the castle is in a bad mood.  
 * **Isekai History**  
   * See World Timeline.   
   * Now, a moody castle is basically all that remains after Wood People and humans destroyed/ransacked most things.  
