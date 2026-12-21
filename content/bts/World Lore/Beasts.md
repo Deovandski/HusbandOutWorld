@@ -38,7 +38,7 @@ Hash fish keep to the night, are about twice the size of the plain fish, bite th
 Hash flora that grows by the water ends up in it, and fishermen pull it up on their lines: the Hash Rakuja vine, the Hash Cocona, the Hash Steen stick and the Hash Lakata cap. They're unfit to eat like all Hash flora, so only scientists buy them, as curios.
 
 - **Inspired by:** Radiation mutation.
-- **Habitat:** Hifuna, though some make their way down to lower ground and cause havoc; and the waters, by the Hash bands of [Land › Water Regions](/lore/lands/#water-regions): rarer the farther from Hifuna.
+- **Habitat:** Hifuna, though some make their way down to lower ground and cause havoc; the waters, by the Hash bands of [Land › Water Regions](/lore/lands/#water-regions): rarer the farther from Hifuna; and the land, by the band of its nearest water, measured over land.
 - **Tastes like:** The originating species, gone bad: it smells rotten, metallic, bloody, burnt, grassy and generally off, and tastes of sulfur, singed hair, burnt feathers, burnt oil and rancid fat. The meat can turn green, brown, red or yellow, and some gives off a yellow, saliva-like ooze. (Real-world comparison: this is how irradiated food has been described; see the [Center for Food Safety report](https://www.centerforfoodsafety.org/files/food_irradiation_gross_failure.pdf).)
 - **Food:** The same as the originating species; often other Hifuna species, which build up radiation.
 - **Intelligence:** Often ~50% of the original intelligence, but far more dangerous. They are also more aggressive, even species that are usually defensive or friendly.

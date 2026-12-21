@@ -52,7 +52,8 @@
   * Radiation Mutation  
 * **Habitat**  
   * Hifuna, while some make their way down to lower terrains and cause havoc  
-  * The waters too, by Land › Water Regions' Hash bands: rarer the farther from Hifuna. (See World Lore Q&A › Lore Consistency, #297.)
+  * The waters too, by Land › Water Regions' Hash bands: rarer the farther from Hifuna. (See World Lore Q&A › Lore Consistency, #297.)  
+  * The land too, by the band of its nearest water, measured over land: see Land › Water Regions' Hash bands. (See World Lore Q&A › Factions and Danger Types, H2 and H3.)
 
 * ## **Economic Value**
 

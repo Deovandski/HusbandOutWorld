@@ -314,6 +314,10 @@
     * **3, Sometimes**: Tolerideme Sea, Forkwaters, Newland Crossing.  
     * **4, Rare**: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.  
     * **5, Rarest**: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.  
+    * **On land**: a place takes the band of the water nearest to it, measured over land. (See World Lore Q&A › Factions and Danger Types, H2.)  
+      * Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too. (See World Lore Q&A › Factions and Danger Types, H2 and H3.)  
+      * Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues. (See World Lore Q&A › Factions and Danger Types, H3.)  
+      * Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too. (See World Lore Q&A › Factions and Danger Types, D4, D6 and H3.)  
 
 * ## **Points Of Interests**
 
