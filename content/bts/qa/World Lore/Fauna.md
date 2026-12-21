@@ -126,6 +126,7 @@ Bait for the game (Deovandski/Sinoi-the-fisherman#938). The author approved the 
 ## Fauna, Flora and Beasts Q&A (2026-12-21, L22, issue #455)
 
 The Rakili lives in the Flatland Lakes too, and the Food Chains' "Desert ponds" covers both the Midridge Ponds and the Flatland Lakes: the Rakili chain and the Barina in both, Culuim in the Midridge Ponds only (L10). Source: the author's answer, word for word in `Legacy/Behind The Scenes/World Lore Q&A/Fauna, Flora and Beasts.md` (L22). Rakili and Food Chains aren't abridged, so the website shows their raw text.
+
 ## Lore Consistency Q&A (2026-12-21, #415 Q8, issue #454)
 
 Ptaina's size in its picture is about 45 cm long, roughly, as the arrow in the picture marks: the author's answer, "45cm, roughly.", saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/415 - Heights.md` (Q8). The ruler's ~54 cm and the ~34 cm height read with it are dropped. Also changed in the raw notes. The alt text for Fihi now gives the 55 cm its size line gives.
