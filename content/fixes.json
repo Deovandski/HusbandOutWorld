@@ -475,6 +475,11 @@
       "find": "but his constant daydreaming got him kicked out.",
       "replace": "but his constant daydreaming got him kicked out of his apprenticeship.",
       "why": "He finished fundamental education. The author's ruling, World Lore Q&A › Lore Consistency, #274."
+    },
+    {
+      "find": "a group of members from Pussy Power attacked the caravan",
+      "replace": "a group of members from the PPs attacked the caravan",
+      "why": "Mentions of the faction call them the PPs (the author's ruling, World Lore Q&A › Factions and Danger Types, F14, #456)."
     }
   ],
   "Legacy/Behind The Scenes/Light Novel/Arc #3 - Tasty Lie.md": [
@@ -706,8 +711,18 @@
   "Legacy/Public/factions.md": [
     {
       "find": "## Pussy Power\n\n![](../Behind%20The%20Scenes/Illustrations/Insignias/Insignia%2010%20Pussy%20Power.png)",
-      "replace": "## PPs (formerly Pussy Power)\n\n![](../Behind%20The%20Scenes/Illustrations/Insignias/Insignia%2010%20PPs.png)",
-      "why": "Pussy Power rebranded as the PPs, and the new insignia is the official one (the author's ruling, World Lore Q&A › Factions and Danger Types, F12, #426). The blog's text is kept; the old insignia is in the Behind The Scenes notes."
+      "replace": "## PPs\n\n![](../Behind%20The%20Scenes/Illustrations/Insignias/Insignia%2010%20PPs.png)",
+      "why": "Pussy Power rebranded as the PPs, and the new insignia is the official one (the author's ruling, World Lore Q&A › Factions and Danger Types, F12, #426). The public text calls them the PPs, and the Pussy Power back lore is told in the faction's Behind The Scenes notes (F14, #456), where the old insignia is too."
+    },
+    {
+      "find": "At least Pussy Power members are easy to spot",
+      "replace": "At least PPs members are easy to spot",
+      "why": "The public text calls them the PPs; Pussy Power is the old name, told in the faction's Behind The Scenes notes (the author's ruling, World Lore Q&A › Factions and Danger Types, F14, #456)."
+    },
+    {
+      "find": "That promise led them to grow their rank into a medium-sized faction.",
+      "replace": "That promise led them to grow in size to a formidable scale.",
+      "why": "Factions no longer have sizes (F11); the author reworded the line (World Lore Q&A › Factions and Danger Types, F15, #456)."
     }
   ]
 }
