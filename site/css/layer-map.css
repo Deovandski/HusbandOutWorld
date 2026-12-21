@@ -2,7 +2,8 @@
    Markup: layer_map_html() in tools/world_map.py. Script: site/js/layer-map.js.
    Theme it with these custom properties (each has a fallback):
      --layer-map-card, --layer-map-line, --layer-map-ink, --layer-map-muted, --layer-map-accent, --layer-map-warn,
-     --layer-map-ring, --layer-map-marked, --layer-map-grip (the layer tree's grip on phones and small windows)
+     --layer-map-ring, --layer-map-marked, --layer-map-grip (the layer tree's grip on phones and small windows),
+     --layer-map-low, --layer-map-mid, --layer-map-high (the dialog's danger boxes: green, yellow, red)
    It needs no other stylesheet: another site copies this file and layer-map.js as they are (see the top of the script). */
 .layer-map { --_card: var(--layer-map-card, #fff); --_line: var(--layer-map-line, #cfd4dc); --_ink: var(--layer-map-ink, #1c2330);
   --_muted: var(--layer-map-muted, #5b6472); --_accent: var(--layer-map-accent, #b0762c); --_warn: var(--layer-map-warn, #8a5a00); color: var(--_ink); }
@@ -249,6 +250,28 @@
 .layer-map__facts div { display: grid; grid-template-columns: 8.5rem 1fr; gap: .5rem; }
 .layer-map__facts dt { font-size: .85rem; color: var(--_muted); }
 .layer-map__facts dd { margin: 0; }
+/* the dialog's danger (#470): Bandits [] [] [], Hash [] [] [], Nature [] [] []; green, yellow, red, an X in the level's box.
+   The boxes keep their order (low to high, mirrored right to left), so the X tells the level without the colours too. */
+.layer-map__danger-grid { display: grid; gap: .3rem; margin: 0; padding: 0; list-style: none; }
+.layer-map__danger-row { display: flex; align-items: center; gap: .6rem; }
+.layer-map__danger-type { min-width: 4.5rem; }
+.layer-map__danger-boxes { display: inline-flex; gap: .3rem; }
+.layer-map__danger-box { position: relative; display: inline-block; width: 1.35rem; height: 1.35rem; border: 2px solid color-mix(in srgb, var(--_ink) 55%, transparent);
+  border-radius: .2rem; background: var(--_box); opacity: .4; }
+.layer-map__danger-box--1 { --_box: var(--layer-map-low, #3fa34d); }
+.layer-map__danger-box--2 { --_box: var(--layer-map-mid, #f2c43c); }
+.layer-map__danger-box--3 { --_box: var(--layer-map-high, #c8231a); }
+.layer-map__danger-box.is-picked { opacity: 1; border-color: var(--_ink); }
+.layer-map__danger-box.is-picked::after { content: "\2715"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font: 700 .95rem/1 system-ui, -apple-system, "Segoe UI", sans-serif; color: #fff; text-shadow: 0 0 2px #000, 0 0 1px #000; }
+.layer-map__danger-box--2.is-picked::after { color: #1c2330; text-shadow: 0 0 2px #fff; }
+.layer-map__danger-word { display: none; }
+.layer-map__danger-word.is-picked { display: inline; position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (forced-colors: active) {   /* high contrast: the colours go, the boxes' borders and the X stay */
+  .layer-map__danger-box { opacity: 1; border-color: CanvasText; }
+  .layer-map__danger-box.is-picked { background: Highlight; }
+  .layer-map__danger-box.is-picked::after { color: HighlightText; text-shadow: none; }
+}
 .layer-map__pills { display: flex; flex-wrap: wrap; gap: .3rem; margin: 0 0 .7rem; padding: 0; list-style: none; }
 .layer-map__pills li { padding: .1rem .55rem; border: 1px solid var(--_line); border-radius: 999px; font-size: .8rem; }
 .layer-map__code { font-variant-numeric: tabular-nums; color: var(--_accent); }
