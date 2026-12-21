@@ -630,6 +630,16 @@
     "more": "/lore/the-world/",
     "more_label": "How to read a Time Keeper"
   },
+  "castle_mood": {
+    "_about": "Today's Castle Mood (#464, tools/castle_mood.py): Bahyum's mood meter in the bottom left corner of every page, a green wood board and a black metal pointer (Deovandski's look, from the sign pictured in World Lore › Land › Bahyum › Moody Castle). 'workbook' and 'sheet' give the Vraki months and weekdays (the Vraki Calendar's); 'epoch' lines an Earth year up with a Vraki year (2019 is 1093 A.G., #464); 'colors' are the bands, calmest first, as on the sign; 'more' is the lore it links to; 'layer' is the layer it belongs to (bts: shown with Behind The Scenes on, as the Moody Castle's tracker is only in Behind The Scenes).",
+    "workbook": "Legacy/Behind The Scenes/Spreadsheets/World Calendar & UOM.xlsx",
+    "sheet": "Gregorian Calendar Comparison",
+    "epoch": [2019, 1093],
+    "colors": ["#3aa655", "#2f7fd8", "#f2d02e", "#f08a24", "#d8342c"],
+    "more": "/lore/lands/#bahyum--moody-castle",
+    "more_label": "The Moody Castle, Bahyum",
+    "layer": "bts"
+  },
   "gallery_exclude": [
     "Illustrations/Harry Height Ruler.png"
   ],

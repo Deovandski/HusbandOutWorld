@@ -23,6 +23,7 @@ import mdtwin  # Markdown twins of translated pages (tools/mdtwin.py)
 import pwa  # the installable app: manifest, icons, service worker (tools/pwa.py)
 import chronology  # the Story Chronology and its tree grid component (tools/chronology.py)
 import time_keeper  # the Time Keeper pocket watch (tools/time_keeper.py)
+import castle_mood  # Today's Castle Mood, Bahyum's mood meter (tools/castle_mood.py)
 import families  # family ties on the Characters page and the family tree component (tools/families.py)
 
 Image.MAX_IMAGE_PIXELS = None
@@ -2519,6 +2520,7 @@ def lang_options():
 
 LOADER_HTML = ''  # set in main() from "loader" in content/site.json (#149)
 TIME_KEEPER_HTML = ''  # set in main() from "time_keeper" in content/site.json (#202): the pocket watch on every page
+CASTLE_MOOD_HTML = ''  # set in main() from "castle_mood" in content/site.json (#464): the mood meter on every page
 TIME_HUNKS = set()  # the half timehunks' names, so the Story Chronology's Time cells can open the Time Keeper
 
 def page_html(p):
@@ -2566,6 +2568,7 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
 <link rel="stylesheet" href="{asset('/css/share-page.css')}">
 <link rel="stylesheet" href="{asset('/css/nav-menu.css')}">
 {f'<link rel="stylesheet" href="{asset("/css/time-keeper.css")}">' if TIME_KEEPER_HTML else ''}
+{f'<link rel="stylesheet" href="{asset("/css/castle-mood.css")}">' if CASTLE_MOOD_HTML else ''}
 {f'<link rel="stylesheet" href="{asset("/css/pixel-loader.css")}">' if CFG.get('loader') else ''}
 {''.join(f'<link rel="stylesheet" href="{asset(c)}">' for c in getattr(p, 'extra_css', []) + (['/css/video.css'] if 'class="hv-video"' in p.html else []))}
 {jsonld}
@@ -2623,12 +2626,14 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
 </dialog>
 {photo_viewer_html()}
 {TIME_KEEPER_HTML}
+{CASTLE_MOOD_HTML}
 <script src="{asset('/js/app.js')}" defer></script>
 <script src="{asset('/js/photo-viewer.js')}" defer></script>
 <script src="{asset('/js/install-app.js')}" defer></script>
 <script src="{asset('/js/share-page.js')}" defer></script>
 <script src="{asset('/js/nav-menu.js')}" defer></script>
 {f'<script src="{asset("/js/time-keeper.js")}" defer></script>' if TIME_KEEPER_HTML else ''}
+{f'<script src="{asset("/js/castle-mood.js")}" defer></script>' if CASTLE_MOOD_HTML else ''}
 {''.join(f'<script src="{asset(j)}" defer></script>' for j in getattr(p, 'extra_js', []))}
 </body>
 </html>
@@ -2851,7 +2856,7 @@ def main():
         LOADER_HTML = pixel_loader_html(L['text'], L.get('label', 'Loading'), shapes=L.get('shapes'),
                                         image=L.get('image'), spin=L.get('spin', False))
     b = Builder(a.out, a.cache, not a.no_images)
-    global TIME_KEEPER_HTML, TIME_HUNKS
+    global TIME_KEEPER_HTML, TIME_HUNKS, CASTLE_MOOD_HTML
     if CFG.get('time_keeper'):
         T = CFG['time_keeper']
         hunks, heads = time_keeper.read(os.path.join(ROOT, T['workbook']), T.get('sheet', 'UOM'))
@@ -2866,6 +2871,16 @@ def main():
         time_keeper.share(b.out, CFG['base_url'], hunks, tk_picture, T['dial'], start=T.get('start', 360), more=tk_more, words=heads,
                           langs=[(l['code'], i18n.load_meta(l['code']), i18n.load_store(l['code'])) for l in i18n.languages(CFG)],
                           source=f'{T["workbook"]} › {T.get("sheet", "UOM")}')
+    if CFG.get('castle_mood'):
+        C = CFG['castle_mood']
+        import vraki_calendar  # its months and weekdays, from the same workbook sheet as the Vraki Calendar
+        cm_months, cm_days, _ = vraki_calendar.spec(os.path.join(ROOT, C['workbook']), C.get('sheet', 'Gregorian Calendar Comparison'))
+        cm_args = dict(colors=C['colors'], epoch=tuple(C['epoch']), more=(C['more'], C['more_label']) if C.get('more') else None)
+        CASTLE_MOOD_HTML = castle_mood.castle_mood_html(cm_months, cm_days, layer=C.get('layer'), **cm_args)
+        # the same meter for other sites, under /data/ (as the Time Keeper's, #216)
+        castle_mood.share(b.out, CFG['base_url'], cm_months, cm_days, **cm_args,
+                          langs=[(l['code'], i18n.load_meta(l['code']), i18n.load_store(l['code'])) for l in i18n.languages(CFG)],
+                          source=f'{C["workbook"]} › {C.get("sheet", "Gregorian Calendar Comparison")}')
     b.build_home()
     b.build_novel()
     import webcomic  # the vertical-scroll webcomic reader (tools/webcomic.py)

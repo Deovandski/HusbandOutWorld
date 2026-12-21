@@ -1,0 +1,220 @@
+// Today's Castle Mood (reusable component, issue #464): the mood meter of Bahyum's Moody Castle, a small green wood
+// sign with a black metal pointer in the bottom left corner of the page. Pressing it opens a bigger sign with today's
+// band and today's Vraki date. Made like the Time Keeper (site/js/time-keeper.js), from the lore: "a tracker is
+// updated daily with how moody the castle is", "Today's Castle Mood" (World Lore › Land › Bahyum › Moody Castle).
+//
+// The same meter for everyone, everywhere: it goes by today's UTC date turned into a Vraki date, never the reader's
+// clock or time zone, so it changes at midnight UTC. The steps (UTC date to Vraki date, then the mood) are at the top
+// of tools/castle_mood.py, which the build uses for the same numbers; /data/castle-mood.json has them as data, with
+// worked examples for checking a port.
+//
+// Usage: castle_mood_html(months, weekdays, colors=…, epoch=(2019, 1093), more=…, words=…) in tools/castle_mood.py writes
+//   <div class="castle-mood" data-castle-mood-root data-epoch="2019,1093">
+//     <button class="castle-mood__btn" aria-expanded="false" aria-controls="castle-mood-panel"> the small sign </button>
+//     <div class="castle-mood__panel" id="castle-mood-panel" role="dialog" hidden>
+//       … <div class="castle-mood__board"><h2>Today's Castle Mood</h2><svg class="castle-mood__dial">…</svg></div>
+//       <p class="castle-mood__say"><strong data-cm-level></strong> <span data-cm-date></span></p>
+//       <template data-cm-words><span data-w="level">Band {n} of {total}</span><span data-w="date">{weekday}, {year} A.G. {month} {day}</span></template>
+//       <ol class="castle-mood__months" hidden><li data-days="85">Asa</li> …</ol>
+//       <ol class="castle-mood__weekdays" hidden><li>Freeday</li> …</ol>
+//     </div></div>
+// and the page loads this script and site/css/castle-mood.css. One per page. The months, weekdays and words are in
+// the markup, so the website's translations reach them.
+//
+// ON ANOTHER SITE (no build step needed; the same way as the Time Keeper): the build publishes the finished meter as
+// one piece of HTML, so a site copies two files (or reads them where they are) and writes one tag:
+//
+//   <link rel="stylesheet" href="castle-mood.css">
+//   <div data-castle-mood-src="castle-mood.html"></div>
+//   <script src="castle-mood.js"></script>
+//
+// The files: /data/castle-mood.html, /js/castle-mood.js and /css/castle-mood.css on www.husbandoutworld.com
+// (/data/castle-mood-example.html shows it running; /data/castle-mood.<code>.html in each of the website's languages).
+// Only load it from a site you trust: its HTML goes into the page as it is. Options on the tag:
+//   data-place="inline"              the sign sits where the tag is, in the page's flow, not in the corner
+// A page drawn by script calls CastleMood.mountAll(container) after adding the tag, or CastleMood.load(el, url),
+// which returns a promise; the tag then gets the event "castle-mood:ready".
+//
+// Options (data attributes on the .castle-mood):
+//   data-epoch="2019,1093"           the Earth year that lines up day by day with that Vraki year (A.G.)
+//   data-place="inline"              as above
+// From anywhere on the page:
+//   window.CastleMood.vraki(date)    a Date (its UTC day) as {year, month, name, day, doy, weekday}
+//   window.CastleMood.mood(date)     {mood (0 calmest to 1 worst), band (1 to the number of bands), vraki}
+//   window.CastleMood.open(), .close()
+// Privacy: it reads the device's date and nothing else. Nothing is saved and nothing is sent.
+// Theme: --castle-mood-bg, --castle-mood-ink, --castle-mood-line, --castle-mood-accent, --castle-mood-muted,
+//   --castle-mood-link, --castle-mood-size (the small sign's width), --castle-mood-gap (its distance from the corner),
+//   --castle-mood-wood (the board's green), --castle-mood-paint (the letters on it). See castle-mood.css.
+// Accessible: the sign is a button that says expanded or collapsed and names today's band; the panel is a labelled
+//   dialog that takes focus, closes with Escape or a press outside it and hands focus back. Reduced motion: the
+//   pointer doesn't swing, it is simply where it belongs.
+(function () {
+  'use strict';
+  var current = null;
+  var LENGTH = 365, WEEK = 5;
+
+  function lowbias32(x) {
+    x = x >>> 0;
+    x ^= x >>> 16; x = Math.imul(x, 0x7feb352d) >>> 0;
+    x ^= x >>> 15; x = Math.imul(x, 0x846ca68b) >>> 0;
+    x ^= x >>> 16;
+    return x >>> 0;
+  }
+  // a UTC day as a Vraki date (the steps: the top of tools/castle_mood.py)
+  function vraki(date, months, weekdays, epoch) {
+    var d = date || new Date();
+    var y = d.getUTCFullYear();
+    var doy = Math.round((Date.UTC(y, d.getUTCMonth(), d.getUTCDate()) - Date.UTC(y, 0, 1)) / 86400000) + 1;
+    var leap = (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+    if (leap && doy >= 60) doy -= 1;   // February 29 is February 28's day
+    var left = doy;
+    for (var i = 0; i < months.length; i++) {
+      if (left <= months[i].days) {
+        return { year: epoch[1] + (y - epoch[0]), month: i + 1, name: months[i].name, day: left, doy: doy,
+                 weekday: weekdays.length ? weekdays[(doy - 1) % weekdays.length] : '' };
+      }
+      left -= months[i].days;
+    }
+    return null;
+  }
+  function mood(v, bands) {
+    var day = v.year * LENGTH + (v.doy - 1);
+    var k = Math.floor(day / WEEK), f = (day - k * WEEK) / WEEK;
+    var a = lowbias32(k) / 4294967296, b = lowbias32(k + 1) / 4294967296;
+    var m = a + (b - a) * f * f * (3 - 2 * f);
+    return { mood: m, band: Math.min(bands, Math.floor(m * bands) + 1), vraki: v };
+  }
+
+  function setup(root) {
+    if (root.castleMood) return root.castleMood;
+    if (current) return null;   // one per page
+    var btn = root.querySelector('.castle-mood__btn');
+    var panel = root.querySelector('.castle-mood__panel');
+    if (!btn || !panel) return null;
+    var months = Array.prototype.map.call(root.querySelectorAll('.castle-mood__months li'), function (li) {
+      return { name: li.textContent.trim(), days: parseInt(li.getAttribute('data-days'), 10) };
+    });
+    var weekdays = Array.prototype.map.call(root.querySelectorAll('.castle-mood__weekdays li'), function (li) { return li.textContent.trim(); });
+    var epoch = (root.getAttribute('data-epoch') || '2019,1093').split(',').map(Number);
+    var bands = root.querySelector('.castle-mood__bands') ? root.querySelector('.castle-mood__bands').children.length : 5;
+    var tpl = root.querySelector('[data-cm-words]');
+    function word(name, fallback) {
+      var el = tpl && (tpl.content || tpl).querySelector('[data-w="' + name + '"]');
+      return el ? el.textContent : fallback;
+    }
+    var label = btn.getAttribute('aria-label') || '';
+    var elLevel = root.querySelector('[data-cm-level]');
+    var elDate = root.querySelector('[data-cm-date]');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var opener = null, shown = null, timer = null;
+
+    function fill(s, map) { return s.replace(/\{(\w+)\}/g, function (all, k) { return k in map ? map[k] : all; }); }
+    function today() { var v = vraki(new Date(), months, weekdays, epoch); return v ? mood(v, bands) : null; }
+    function draw(swing) {
+      var t = today();
+      if (!t) return;
+      var key = t.vraki.year + ':' + t.vraki.doy;
+      var angle = -90 + 180 * t.mood;
+      Array.prototype.forEach.call(root.querySelectorAll('.castle-mood__pointer'), function (p) {
+        if (swing && !reduce) {
+          p.style.transition = 'none';
+          p.style.transform = 'rotate(-90deg)';
+          void p.getBoundingClientRect();
+          p.style.transition = '';
+        }
+        p.style.transform = 'rotate(' + angle.toFixed(2) + 'deg)';
+      });
+      Array.prototype.forEach.call(root.querySelectorAll('[data-cm-band]'), function (b) {
+        b.classList.toggle('is-now', +b.getAttribute('data-cm-band') === t.band);
+      });
+      var level = fill(word('level', 'Band {n} of {total}'), { n: t.band, total: bands });
+      var date = fill(word('date', '{weekday}, {year} A.G. {month} {day}'),
+        { weekday: t.vraki.weekday, year: t.vraki.year, month: t.vraki.name, day: t.vraki.day });
+      if (elLevel) elLevel.textContent = level;
+      if (elDate) elDate.textContent = date;
+      btn.setAttribute('aria-label', label + ': ' + level);
+      root.setAttribute('data-band', t.band);
+      shown = key;
+    }
+    function open(from) {
+      opener = from || document.activeElement;
+      panel.hidden = false;
+      btn.setAttribute('aria-expanded', 'true');
+      draw(true);
+      var c = panel.querySelector('.castle-mood__close');
+      if (c) c.focus({ preventScroll: true });
+    }
+    function close(refocus) {
+      if (panel.hidden) return;
+      panel.hidden = true;
+      btn.setAttribute('aria-expanded', 'false');
+      if (refocus !== false && opener && opener.focus && document.contains(opener)) opener.focus({ preventScroll: true });
+      opener = null;
+    }
+    btn.addEventListener('click', function () { if (panel.hidden) open(btn); else close(); });
+    var x = panel.querySelector('.castle-mood__close');
+    if (x) x.addEventListener('click', function () { close(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !panel.hidden) { e.stopPropagation(); close(); }
+    });
+    document.addEventListener('click', function (e) {
+      if (!panel.hidden && !root.contains(e.target)) close(false);
+    });
+    // the day changes at midnight UTC: look once a minute (a page left open overnight moves on by itself)
+    timer = setInterval(function () {
+      var t = today();
+      if (t && t.vraki.year + ':' + t.vraki.doy !== shown) draw(false);
+    }, 60000);
+
+    if (root.getAttribute('data-place') === 'inline') root.classList.add('castle-mood--inline');
+    draw(false);
+    root.classList.add('castle-mood--ready');
+    current = root.castleMood = {
+      open: function () { open(); }, close: close,
+      vraki: function (date) { return vraki(date || new Date(), months, weekdays, epoch); },
+      mood: function (date) { var v = vraki(date || new Date(), months, weekdays, epoch); return v ? mood(v, bands) : null; }
+    };
+    return current;
+  }
+
+  // ---- a meter published as one piece of HTML, loaded into a tag (see "ON ANOTHER SITE" at the top)
+  function load(el, url) {
+    if (el.castleMoodLoading) return el.castleMoodLoading;
+    el.castleMoodLoading = fetch(url).then(function (r) {
+      if (!r.ok) throw new Error('Castle Mood: ' + url + ' answered ' + r.status);
+      return r.text();
+    }).then(function (text) {
+      var found = new DOMParser().parseFromString(text, 'text/html').querySelector('[data-castle-mood-root]');
+      if (!found) throw new Error('Castle Mood: no meter in ' + url);
+      if (current) throw new Error('Castle Mood: this page already has one');
+      var root = document.importNode(found, true);
+      if (el.hasAttribute('data-place')) root.setAttribute('data-place', el.getAttribute('data-place'));
+      el.textContent = '';
+      el.appendChild(root);
+      el.castleMood = setup(root);
+      el.dispatchEvent(new CustomEvent('castle-mood:ready', { bubbles: true }));
+      return el.castleMood;
+    });
+    el.castleMoodLoading.catch(function () { el.castleMoodLoading = null; });
+    return el.castleMoodLoading;
+  }
+  function mountAll(container) {
+    var within = container || document;
+    var root = within.querySelector('[data-castle-mood-root]');
+    if (root) setup(root);
+    var el = within.querySelector('[data-castle-mood-src]');
+    if (el && !current && !el.castleMood) load(el, el.getAttribute('data-castle-mood-src')).catch(function (e) { if (window.console) console.warn(e.message); });
+  }
+  window.CastleMood = {
+    open: function () { if (current) current.open(); },
+    close: function () { if (current) current.close(); },
+    vraki: function (date) { return current ? current.vraki(date) : null; },
+    mood: function (date) { return current ? current.mood(date) : null; },
+    setup: setup, load: load, mountAll: mountAll
+  };
+
+  function begin() { mountAll(document); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', begin);
+  else begin();
+})();
