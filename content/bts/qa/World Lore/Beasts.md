@@ -91,3 +91,7 @@ Hash {X}: the Hash fish line also says they bite the same all year (the approved
 ## Sinoi the Fisherman Q&A (2026-12-13, Q16)
 
 Hash {X} gets two lines: the Hash flora fishermen pull up by the water (the Hash Rakuja vine, the Hash Cocona, the Hash Steen stick and the Hash Lakata cap), which only scientists buy, as curios; and the pieces of drowned Hash creatures (a Hash Wooly tuft, a Hash Winga feather, a Hash Egua hoof), which count as proof for an embassy's bounty. Source: the author's answers on Sinoi the Fisherman's issue #691, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (Q16). Also added to the raw notes.
+
+## Factions and Danger Types Q&A (2026-12-19, H2 and H3)
+
+Hash {X} › Habitat gets the land: by the band of its nearest water, measured over land. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Factions and Danger Types.md` (H2: "Correct", to land taking its nearest water's band, measured over land; H3: the beasts rulings carry over, Fuhrair is at 2, and the base of the mountains acts as a natural barrier) (issue #457). The rest (Tolerideme's cliffs, Fuhrair, Forway, Cruro and Aldemeri) went into Land.md › Water Regions › Hash bands, which has no abridged entry, so the raw text shows there. Also added to the raw notes.
