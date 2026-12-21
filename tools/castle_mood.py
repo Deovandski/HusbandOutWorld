@@ -158,7 +158,7 @@ def castle_mood_html(months, weekdays, colors=COLORS, epoch=(2019, 1093), more=N
             + (f'<p class="castle-mood__bad" data-cm-bad hidden>{esc(w["bad"])}</p>' if bad_from else '') +
             f'<p class="castle-mood__foot">{more_html}</p>'
             + (f'<p class="castle-mood__from">{credit}</p>' if credit else '')
-            + f'<template data-cm-words><span data-w="level">{esc(w["level"])}</span><span data-w="date">{esc(w["date"])}</span></template>'
+            + f'<div data-cm-words hidden><span data-w="level">{esc(w["level"])}</span><span data-w="date">{esc(w["date"])}</span></div>'
             f'{name_list}<ol class="castle-mood__months" hidden>{month_list}</ol><ol class="castle-mood__weekdays" hidden>{day_list}</ol>'
             '</div></div>')
 

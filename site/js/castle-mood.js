@@ -15,7 +15,7 @@
 //       … <div class="castle-mood__board"><h2>Today's Castle Mood</h2><svg class="castle-mood__dial">…</svg></div>
 //       <p class="castle-mood__say"><strong data-cm-name></strong> <span data-cm-level></span> <span data-cm-date></span></p>
 //       <p class="castle-mood__bad" data-cm-bad hidden>A bad mood day: the Good Mood Inn is shut.</p>   (with bad_from)
-//       <template data-cm-words><span data-w="level">Band {n} of {total}</span><span data-w="date">{weekday}, {year} A.G. {month} {day}</span></template>
+//       <div data-cm-words hidden><span data-w="level">Band {n} of {total}</span><span data-w="date">{weekday}, {year} A.G. {month} {day}</span></div>   (a div, not a <template>: translations skip those)
 //       <ol class="castle-mood__names" hidden><li>Good Mood</li> …</ol>   (the bands' names, calmest first)
 //       <ol class="castle-mood__months" hidden><li data-days="85">Asa</li> …</ol>
 //       <ol class="castle-mood__weekdays" hidden><li>Freeday</li> …</ol>
