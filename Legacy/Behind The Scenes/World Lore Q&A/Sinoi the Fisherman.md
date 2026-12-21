@@ -60,6 +60,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | Q17 | The True Sanbi King and the Dock Sanbi | Applied |
 | Q18 | Where the Karkoi, the Bagnazu and the Magatum live | Applied, widened to the Food Chains (Lore Consistency #275) |
 | D1 to D9 | Discrepancies between the game and the World Lore | Answered; see the table |
+| P22 | Lure Glow Gel: its inventor and subversions, and a proposal for Tiers II to IV and its cost | Inventor and Subversions applied; Tiers II to IV and Cost proposed, awaiting Deovandski |
 
 ---
 
@@ -782,7 +783,7 @@ The game's issue #966 (Deovandski/Sinoi-the-fisherman#966). The World Lore alrea
 How much more often the fish bite (twice as often in the game), and the gel's price, are game rules, so they stay in the game repo.
 
 **Applied**
-- *Science - Nari Gels.md*, a new **Lure Glow Gel** entry after Rakuja Gel: made by a Nari Gel shop from ground nari and Hotasol glow, for less when the customer brings the glow; rubbed on a lure, it glows like a courting Hotasol, and at dusk and at night the fish that eat Hotasol (Food Chains: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa) follow it. Inventor, Subversions, Tiers II to IV and Cost are left as "?" for Deovandski.
+- *Science - Nari Gels.md*, a new **Lure Glow Gel** entry after Rakuja Gel: made by a Nari Gel shop from ground nari and Hotasol glow, for less when the customer brings the glow; rubbed on a lure, it glows like a courting Hotasol, and at dusk and at night the fish that eat Hotasol (Food Chains: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa) follow it. Inventor, Subversions, Tiers II to IV and Cost are left as "?" for Deovandski. (Inventor and Subversions answered in P22, which proposes Tiers II to IV and the Cost.)
 - *Fauna.md › Hotasol › Hotasol Glow*, a second line: "A Nari Gel shop grinds it into Lure Glow Gel. (See World Lore Q&A › Sinoi the Fisherman, P20.)"
 - The abridged Science - Nari Gels (`content/bts/World Lore/`) follows.
 
@@ -1339,3 +1340,36 @@ The game's first fish (Q8: their full Fauna entries are still to come) had no Ha
 - `City.md` › Cruro › Economy: the first line now says any Hash creature, fish most of all, and both ways, and two lines follow: what the Cruros who won't eat it do with it, and his line about the rituals.
 - `Races.md` › Cruros › Isekai History: "Cruros trade Hash, both ways. See City › Cruro › Economy."
 - The rate stays where it was (Beasts › Hash {X}).
+
+---
+
+## P22. Lure Glow Gel: its inventor and subversions, and a proposal for Tiers II to IV and its cost
+
+Follows P20, whose Applied list left the Lure Glow Gel's Inventor, Subversions, Tiers II to IV and Cost as "?" for Deovandski (GitHub #462).
+
+**Asked** (2026-12-21, question 18 of that day's batch): Lure Glow Gel (#462): inventor, subversions, Tiers II-IV, cost? Or Tier I only?
+
+**Deovandski** (2026-12-21, word for word)
+> let's have it as fisherman, but nobody knows exactly where as multiple stories tells multiple fisherman invented it. Make the proposal on the rest. Because this was a convergence evolution type of thing, there are many, many different subversions from how big it flows, type of light, etc
+
+**Applied**
+- *Science - Nari Gels.md › Lure Glow Gel › Inventor:* "A fisherman, but nobody knows exactly where: multiple stories tell of multiple fishermen inventing it."
+- *Science - Nari Gels.md › Lure Glow Gel › Subversions:* "Because it was invented many times over (convergent evolution), there are many, many different subversions, from how big it glows to the type of light." ("how big it flows" read as "how big it glows".)
+- Tiers II to IV and Cost stay "?" in the doc, pointing here, until he approves the proposal below.
+
+**Proposal, awaiting Deovandski** (Claude's, from how the doc's other gels work: each tier moves from gear or skin to the whole body and carries the source creature's look, as Rakuja Gel and Wozen Eyesight do; and from the Hotasol's own lines in *Fauna.md*: it lights its belly at dusk to find a mate, the shallows glow, and "every predator in the river follows the glow straight to dinner")
+
+In *Science - Nari Gels.md › Lure Glow Gel › Usage*, in place of the three "?":
+```
+Tier II (Localized): Rubbed on the hands, they glow yellow through the night, enough to tie a knot, bait a hook or read a chart without a lamp. The skin there stays faintly yellow by day.
+Tier III (Regional): Swallowed, the belly and chest glow through the skin at dusk and at night, like a courting Hotasol, lighting the water around a swimmer. The glow can't be put out, and it draws the fish that eat Hotasol, and bigger hunters too.
+Tier IV (Whole Body): The whole body glows yellow for about a day, bright enough to light a boat's deck or the shallows around it. Anything that hunts by sight at night finds the person: every predator in the river follows the glow straight to dinner.
+```
+
+In *Science - Nari Gels.md › Lure Glow Gel › Cost*, in place of "?":
+```
+~6 Pearls for a Tier I dose
+```
+Why ~6: it is written the way Rakuja Gel's is ("~8 Pearls for a Tier I dose", the other gel made for fishing gear), a little below it because its ingredient is cheaper and easier to get: a Hotasol is a 1 to 2 Pearl fish of the lowland rivers that kids catch by the bucket, while the Rakuja vine grows wild only at the foot of Gandew and Fuhrair. If he'd rather keep the two gels level, the line is "~8 Pearls for a Tier I dose". The game's own price is a game rule (P20) and stays in the game repo.
+
+**Approval notes:** (for Deovandski)

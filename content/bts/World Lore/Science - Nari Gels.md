@@ -519,6 +519,8 @@ On gear, the vine's sap does the work; the nari carries it into the body for Tie
 
 Made from ground nari mixed with Hotasol glow, the belly paste a courting Hotasol lights the shallows with. A Nari Gel shop makes it, for less when the customer brings the glow.
 
+- **Inventor:** A fisherman, but nobody knows exactly where: many stories tell of many fishermen inventing it.
+- **Subversions:** Since it was invented many times over, there are many, many different subversions, from how big it glows to the type of light.
 - **Usage:** Rubbed on a lure, it glows like a courting Hotasol. At dusk and at night, the fish that eat Hotasol follow the glow straight to the hook: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa.
 
 | Tier | Effect |

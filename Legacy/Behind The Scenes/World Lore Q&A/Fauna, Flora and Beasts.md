@@ -141,7 +141,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 > Luchuka, it's tagged Freeish Lakes but it is not on sweet lake. Have SweetLake be its own tag, and let's have all current freeish Lakes also tag Sweet Lake.
 
 **Applied**
-- Yabuca is also found in the desert (the wild breed is not in its World Lore entry yet).
+- Yabuca is also found in the desert. The wild breed was written into Flora › Yabuca › Isekai History on 2026-12-21 (GitHub #462).
 - Wooly: the Fuhrair Mountains and Gandew itself; Barina: also the coast; Sweetlake is its own tag.
 
 ---

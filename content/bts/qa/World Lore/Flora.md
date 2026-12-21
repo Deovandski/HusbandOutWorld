@@ -61,3 +61,7 @@ Documentation Notation gets one line: any flora can mutate into a Hash variant t
 ## Sinoi the Fisherman Q&A (2026-12-09, P8)
 
 Steen gets a price under Economic Value › Steen Sticks: a day's bundle for a heavy chewer costs about 3 Pearls in the Sanbi and Freeish regions, about 4 in Tolerideme and 5 to 6 in Gandew. The 3 Pearls is the author's number (the game's issue #435); the other regions follow the ratios of his own Steen block in `Legacy/Behind The Scenes/Spreadsheets/Formulas - Economy.xlsx` (Flora Base Price Calculator: leaves at 34 Pearls a Kg in Freeish and Sanbi, 43 in Tolerideme, 62 in Gandew), which he chose over the game's first numbers. Recorded in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P8). Also added to the raw notes.
+
+## Fauna, Flora and Beasts Q&A (2026-12-21, L10, issue #462)
+
+Yabuca's description gets the wild desert breed in the author's words (L10, `Legacy/Behind The Scenes/World Lore Q&A/Fauna, Flora and Beasts.md`: "Yes! One with tough shell and sour taste, but it has tons of water inside."): "A wild breed grows in the desert too: a tough shell and a sour taste, but tons of water inside." Also added to the raw notes.

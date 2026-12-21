@@ -412,6 +412,7 @@
 * **Isekai History**  
   * A wild fruit popular among adventurers, known for its tendency to mutate in the wild and create some variants. Its flavor is unlike anything else in this world, almost as if it didn’t belong there.  
   * Buhraies brought it to life using genetic engineering. The main variety they brought is the ancestor of Jonabuca, the modern graft that is now the most popular. (See World Lore Q&A › Lore Consistency, #273.) The second is Wood Yabuca. Many species exist in the wild, but some fear it will eventually reduce the fruit variety to only Yabucas.  
+  * A wild breed grows in the desert too: a tough shell and a sour taste, but tons of water inside. (See World Lore Q&A › Fauna, Flora and Beasts, L10.)  
 * **Scientific History**  
   * Cosmic apples (the main variety)  
 * **Habitat**  

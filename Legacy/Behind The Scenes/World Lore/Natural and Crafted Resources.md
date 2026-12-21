@@ -439,7 +439,7 @@
 * **Usage**  
   * Rubbed on a fishing reel, it keeps the cold out of the line, so fishing in the snow is no harder than usual.  
 * **Cost**  
-  * \~8 Pearls
+  * \~8 Pearls for a Tier I dose (See Science \- Nari Gels \> Rakuja Gel)
 
 # **Black Ink**
 
