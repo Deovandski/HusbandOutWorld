@@ -52,7 +52,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M22 | The numbered lore places with no point yet | Applied; the X/Y are a first pass |
 | M23 | The road south past Sandwich, and where the circles come from | Applied: Triangle to Sandwich, 8 circles; the circles are drawn from world-map.json |
 | M24 | Waterways in deep blue, and the boat lanes from Deltacross to Minala to Fork Point | Applied |
-| M25 | The lands the lanes off the map lead to, and new lanes to Woodland and Sunland | Applied; the new lanes' circle counts are his to rule |
+| M26 | The lands the lanes off the map lead to, and new lanes to Woodland and Sunland | Applied; the new lanes' circle counts are his to rule |
 
 ---
 
@@ -678,7 +678,7 @@ GitHub issue #447. Worked out on a proposal page in the chat, with the circles d
 
 ---
 
-## M25. The lands the lanes off the map lead to, and new lanes to Woodland and Sunland
+## M26. The lands the lanes off the map lead to, and new lanes to Woodland and Sunland
 
 GitHub issue #471, from the Vraki West March campaign's question on the lanes off the map (Vraki-West-March-Campaign-D-D#93): which lanes lead to Whiteland, Woodland and Sunland, and which nature level a trip past the edge takes.
 
