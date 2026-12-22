@@ -53,6 +53,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M23 | The road south past Sandwich, and where the circles come from | Applied: Triangle to Sandwich, 8 circles; the circles are drawn from world-map.json |
 | M24 | Waterways in deep blue, and the boat lanes from Deltacross to Minala to Fork Point | Applied |
 | M27 | Byblood and Bysun, Sweetlake's two villages by the shore | Applied; the roads are unchanged |
+| M26 | The lands the lanes off the map lead to, and new lanes to Woodland and Sunland | Applied; the new lanes' circle counts are his to rule |
 
 ---
 
@@ -680,7 +681,7 @@ GitHub issue #447. Worked out on a proposal page in the chat, with the circles d
 
 ## M27. Byblood and Bysun, Sweetlake's two villages by the shore
 
-GitHub issue #487, from the Vraki West March campaign's lanes off the map (Vraki-West-March-Campaign-D-D#93). The second lane to Woodland leaves circle 216 on the Sweetlake to Blood road (M26, not yet merged), not a town.
+GitHub issue #487, from the Vraki West March campaign's lanes off the map (Vraki-West-March-Campaign-D-D#93). The second lane to Woodland leaves circle 216 on the Sweetlake to Blood road (M26), not a town.
 
 **Asked** (in the chat): "The second Woodland lane starts at circle 216 on the Sweetlake to Blood road, not at a town. Should West March list it from Sweetlake or from Blood?"
 
@@ -702,4 +703,20 @@ GitHub issue #487, from the Vraki West March campaign's lanes off the map (Vraki
 - `content/world-map.json` › places: **Byblood** (437, 1545) and **Bysun** (334, 1368), villages, at his coordinates (spelled as in his quotes, "Byblood" and "Bysun"). Their dialogs link to City › Sweetlake, since he calls them "maybe a district of sweetlake".
 - City › Sweetlake › Isekai History: the shore has the two villages, the connecting points between the road and the islands, a sparser city, maybe a district of Sweetlake; Byblood's name is another point of connection between the Sweetlake islands and Blood; Bysun, on the other side, is no different. In his words, with the grammar polished ("between road the islands" reads "between the road and the islands", "more sparser" reads "a sparser").
 - The roads: Bysun sits on circle 191, where the boat crossing over the lake (195, 201) meets the land, on the Sundeath to Sweetlake, Sundeath to Blood and Sweetlake to Blood roads. Byblood sits at the edge of circle 216, on the Sweetlake to Blood and Sundeath to Blood roads, where the second lane to Woodland (M26) leaves the road. No road's chain changes: the villages are on roads that already pass them.
+- `content/world-map.json` › lanes: M26's second lane to Woodland now leaves from Byblood (`"from": "byblood"`), the village his answer put there, so its dialog and the Vraki West March route table name it by the village.
 - `decided`: the ruling above. The Vraki West March campaign lists the second lane to Woodland from Byblood.
+## M26. The lands the lanes off the map lead to, and new lanes to Woodland and Sunland
+
+GitHub issue #471, from the Vraki West March campaign's question on the lanes off the map (Vraki-West-March-Campaign-D-D#93): which lanes lead to Whiteland, Woodland and Sunland, and which nature level a trip past the edge takes.
+
+**His answer** (2026-12-21, in the chat): "circle 40 and 265 goes to Newland. 262 and 261 goes to white and. 1 and 3 goes to Hifuna. 214 goes to West of Sweet lake (woodland.) we need to add another towards woodland coming out of 216 going southwest following the lake and going straight south west off the map. We also need another coming out of South West of Gandew (x 177, y 309) and going straight northwest towards Sunland. And use the nature numbers from those places (Sunland, whitepand, etc) to mark the road"
+
+("white and" and "whitepand" are read as Whiteland.) The nature numbers are his answer of the same day on issue #458: "Sunland gets nature 3 for desert. It is basically nothing but desert as far as people have seen. Very harsh to the body. Woodland gets a 2 ok nature by the way." Newland is 3 and Whiteland 2 (`danger` › `off_map`, #439).
+
+**Applied**
+- `content/world-map.json` › lanes: each lane names its land with `"to"`. Tastyleaf's lane east (ending at 40) and Endlessfog's (ending at 265) go to **Newland**; Triangle's lane south (262) and Freeish's along the coast (261) to **Whiteland**; Sweetlake's lane west (214) to **Woodland**. Circles 1 and 3 already end the two Hifuna roads (Flatland to Hifuna, Tastyleaf to Hifuna), so nothing changed there.
+- A new lane to **Woodland**: out of 216 on the Sweetlake to Blood road, along the lake's south shore (276 to 280), then straight south-west to the edge (281 to 284). That's 10 circles with 216. Orange, like the road it leaves. 276 is a new circle: the 276 proposed in M24 was never added.
+- A new lane to **Sunland**: out of Gandew's south-west side at his X 177, Y 309 (285, just outside the south-west gate, as 24 is outside the south-east one), then straight north-west to the edge (286 to 288). That's 4 circles. Yellow, like Gandew's desert roads.
+- Each circle touches the next, as on every other road. The counts (10 and 4) are the AI's drawing and are his to rule.
+- Marking the roads: the new circles take their land's nature (the Woodland lane's 2, the Sunland lane's 3), with bandits as on the road or town they leave (2 by Sweetlake and Blood, 1 by Gandew). Every lane's line on the map, and each land's dialog, now says which land it leads to and that land's nature.
+- `decided`: the rulings above.

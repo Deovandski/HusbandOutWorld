@@ -101,6 +101,7 @@ html[data-mode="bts"] .mode-switch .knob::after { transform: translateX(16px); }
 
 /* ---------- layers: the heart of Public vs Behind The Scenes */
 html[data-mode="public"] .layer.bts { display: none !important; }
+html[data-mode="public"] .castle-mood[data-layer="bts"] { display: none !important; }   /* Today's Castle Mood is Behind The Scenes lore (#464) */
 html[data-mode="bts"] .layer.public-only { display: none !important; }
 .layer.bts:not(.entry):not(h2):not(li):not(ul):not(.topic-card):not(.mode-banner):not(.toc) {
   border-left: 3px solid var(--red); background: var(--bts-bg); padding: .6rem 1rem; border-radius: 0 var(--radius) var(--radius) 0; margin: .8rem 0;
@@ -464,7 +465,7 @@ html[data-theme="light"] .pixel-loader { --loader-bubble: var(--ink); --loader-i
 .page-map .content { max-width: none; }
 .page-map main { max-width: 96rem; }
 /* the map page under 1200px (#432): the top bar scrolls away and the Time Keeper steps aside, so the map gets the screen */
-@media (max-width: 1199px) { .page-map .topbar { position: static; } .page-map .time-keeper { display: none !important; } }
+@media (max-width: 1199px) { .page-map .topbar { position: static; } .page-map .time-keeper, .page-map .castle-mood { display: none !important; } }
 .layer-map, .layer-map-sub { --layer-map-card: var(--card); --layer-map-line: var(--line); --layer-map-ink: var(--ink); --layer-map-muted: var(--ink2); --layer-map-accent: var(--tan); }
 .stroke-practice__pick, .stroke-practice__pick option, .stroke-practice__pick optgroup { background: var(--bg); color: var(--ink); }
 .playground-deleted { color: var(--green); font-weight: 700; }
