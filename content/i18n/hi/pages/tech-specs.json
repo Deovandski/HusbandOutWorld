@@ -1,0 +1,518 @@
+{
+ "0265a28be8ae": {
+  "en": "languages",
+  "t": "भाषाएँ"
+ },
+ "02729f751764": {
+  "en": "Legacy/ holds the author's files and the website only reads them. A correction for the website goes in content/fixes.json, so the notes stay his.",
+  "t": "Legacy/ में लेखक की फ़ाइलें हैं और वेबसाइट उन्हें सिर्फ़ पढ़ती है। वेबसाइट के लिए कोई सुधार content/fixes.json में जाता है, ताकि नोट्स उनके ही रहें।"
+ },
+ "02f1600bbe43": {
+  "en": "Its roads and waters",
+  "t": "इसकी सड़कें और पानी"
+ },
+ "03304bfc14dd": {
+  "en": "A new need on another site is a new option here, never a second copy of the gadget there, so they all stay the same.",
+  "t": "दूसरी साइट पर कोई नई ज़रूरत यहाँ एक नया विकल्प बनती है, वहाँ गैजेट की दूसरी प्रति कभी नहीं, ताकि सब एक जैसे रहें।"
+ },
+ "033da0c84a8e": {
+  "en": "Its script and styles",
+  "t": "इसकी स्क्रिप्ट और स्टाइल"
+ },
+ "0366b4f335f9": {
+  "en": "the Story Chronology, the birthdays, the lore and the novels",
+  "t": "कहानी का कालक्रम, जन्मदिन, संसार और उपन्यास"
+ },
+ "094090718404": {
+  "en": "Choice: ",
+  "t": "चुनाव:"
+ },
+ "0ab1dd8aab17": {
+  "en": "The Vraki date",
+  "t": "व्राकी तारीख़"
+ },
+ "0ca934e4b7af": {
+  "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
+  "t": "<code translate=\"no\">h</code> हफ़्ते की संख्या का एक तय 32-बिट हैश है, 0 से 1 तक मापा गया। यही चरण बिल्ड में और बोर्ड की स्क्रिप्ट में हैं, और <a href=\"/data/castle-mood.json\">castle-mood.json</a> में ये हल किए गए उदाहरणों के साथ हैं, ताकि कोई खेल वही मूड दिखा सके।"
+ },
+ "0f2cb58d817a": {
+  "en": "The Vraki week",
+  "t": "व्राकी हफ़्ता"
+ },
+ "13a11f615f10": {
+  "en": "Bad Mood or Furious",
+  "t": "बुरा मूड या आगबबूला"
+ },
+ "15ccbd3af3a1": {
+  "en": "in a browser, or installed as an app",
+  "t": "ब्राउज़र में, या ऐप की तरह इंस्टॉल करके"
+ },
+ "1624c48f66ac": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
+  "t": "कैलेंडर में कुछ भी हाथ से नहीं लिखा जाता: बिल्ड हर बार हर तारीख़ जमा करता है। महीने, उनकी लंबाई और हफ़्ते के दिन World Calendar स्प्रेडशीट से आते हैं, वही शीट जिससे क़िले का मिज़ाज गिना जाता है।"
+ },
+ "19b6251f5125": {
+  "en": "Nothing translated twice",
+  "t": "कुछ भी दो बार अनुवादित नहीं"
+ },
+ "1d4b0d7039db": {
+  "en": "one piece of HTML",
+  "t": "HTML का एक टुकड़ा"
+ },
+ "20d3af378790": {
+  "en": "From your clock to a half timehunk",
+  "t": "तुम्हारी घड़ी से आधे timehunk तक"
+ },
+ "218f37ac7c7d": {
+  "en": "Under the hood",
+  "t": "अंदर की मशीनरी"
+ },
+ "21c19a46c704": {
+  "en": "pages in English",
+  "t": "अंग्रेज़ी में पेज"
+ },
+ "264c21d963aa": {
+  "en": "Names by sound",
+  "t": "नाम उच्चारण से"
+ },
+ "28a08e3fd6ec": {
+  "en": "Cut into pieces",
+  "t": "टुकड़ों में काटा जाता है"
+ },
+ "2bbcbca0fd74": {
+  "en": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
+  "t": "नक़्शे की फ़ाइल वह जगह है जहाँ हर बिंदु दर्ज होता है। बिल्ड तैयार नक़्शा और वही डेटा /data/ के तहत प्रकाशित करता है, और खेल और अभियान उसे वहीं से पढ़ते हैं, इसलिए एक सड़क एक जगह बदलती है और हर जगह एक साथ। सड़कों की गिनती लेखक तय करते हैं।"
+ },
+ "2c99ddb3731d": {
+  "en": "the novels, the lore and the art, in Legacy/",
+  "t": "उपन्यास, संसार और चित्र, Legacy/ में"
+ },
+ "2f1498745e2b": {
+  "en": "This site",
+  "t": "यह साइट"
+ },
+ "2f4540b8e60d": {
+  "en": "what everyone sees",
+  "t": "जो सब देखते हैं"
+ },
+ "320110ca7070": {
+  "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
+  "t": "जो कुछ एक से ज़्यादा जगह दिखता है, वह एक ही स्रोत से आता है और कभी दो बार चिपकाया नहीं जाता: उपन्यास, संसार, शब्दावली, खोज, Markdown प्रतियाँ और अनुवाद, सब उन्हीं फ़ाइलों से बनते हैं।"
+ },
+ "33c93b0fe80c": {
+  "en": "so a mood builds and lingers for a few days",
+  "t": "ताकि मूड बनता है और कुछ दिन टिका रहता है"
+ },
+ "38efd2acf825": {
+  "en": "Saved to: ",
+  "t": "यहाँ सहेजा जाता है:"
+ },
+ "3b50aad9dd12": {
+  "en": "GitHub Pages",
+  "t": "GitHub Pages"
+ },
+ "3bc3f433611b": {
+  "en": "The Time Keeper",
+  "t": "समयपाल"
+ },
+ "3bf7325aef8e": {
+  "en": "The finished gadget",
+  "t": "तैयार गैजेट"
+ },
+ "3ff98aa64ca7": {
+  "en": "The build",
+  "t": "बिल्ड"
+ },
+ "444413d9b07f": {
+  "en": "every key listed in the privacy policy",
+  "t": "हर कुंजी निजता नीति में दर्ज"
+ },
+ "4c8f23bbbd6e": {
+  "en": "The translation store",
+  "t": "अनुवाद भंडार"
+ },
+ "4fc22d61e228": {
+  "en": "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers.",
+  "t": "वेबसाइट संसार को छोटा कर सकती है, फिर से सजा सकती है या उस पर शीर्षक लगा सकती है, पर हर तथ्य लेखक की फ़ाइलों या उनके जवाबों से आता है।"
+ },
+ "52ca2dd117e5": {
+  "en": "Today's date in UTC",
+  "t": "UTC में आज की तारीख़"
+ },
+ "536680efc51f": {
+  "en": "An English page",
+  "t": "एक अंग्रेज़ी पेज"
+ },
+ "5397e0583f14": {
+  "en": "Yes",
+  "t": "हाँ"
+ },
+ "5534df930aa9": {
+  "en": "Never a copy",
+  "t": "कभी कोई प्रति नहीं"
+ },
+ "578d35f4e3b4": {
+  "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
+  "t": "सार्वजनिक वह है जो पुराना ब्लॉग दिखाता था, साथ में हर वह प्रविष्टि जिसे लेखक ने Website Description दिया। पर्दे के पीछे उनके पूरे नोट्स जोड़ता है, स्पॉइलर समेत, और हर पेज के ऊपर वाले स्विच के पीछे रहता है। दोनों एक ही नोट के रूप हैं, कभी दो प्रतियाँ नहीं।"
+ },
+ "592405ccd13f": {
+  "en": "an hour and a half each",
+  "t": "हर एक डेढ़ घंटे का"
+ },
+ "59f31d3d71d8": {
+  "en": "It lingers",
+  "t": "यह टिका रहता है"
+ },
+ "5b75ee62a416": {
+  "en": "Who reads it?",
+  "t": "इसे कौन पढ़ता है?"
+ },
+ "60e136b4d43d": {
+  "en": "Vraki West March",
+  "t": "Vraki West March"
+ },
+ "61b4210404f4": {
+  "en": "How a page reaches another language",
+  "t": "एक पेज दूसरी भाषा तक कैसे पहुँचता है"
+ },
+ "6315ef1208bf": {
+  "en": "1 to 3",
+  "t": "1 से 3"
+ },
+ "63816cd13de3": {
+  "en": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood.",
+  "t": "नीचे बाएँ कोने का बोर्ड बाह्युम के गाँव में रखा सूचक है। यह सिर्फ़ तारीख़ से चलता है, इसलिए सब एक ही दिन एक ही मूड देखते हैं, चाहे कहीं भी हों, और यह UTC आधी रात को बदलता है। कुछ भी बेतरतीब नहीं: एक ही दिन को हमेशा एक ही मूड मिलता है।"
+ },
+ "641b3d449f58": {
+  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "इंटरैक्टिव विश्व मानचित्र, समयपाल और आज क़िले का मिज़ाज, हर एक /data/ के तहत हर भाषा में प्रकाशित है, एक सादे उदाहरण पेज के साथ। दूसरी साइट स्क्रिप्ट और स्टाइल लोड करती है और एक टैग लिखती है, और उसे वही गैजेट मिल जाता है।"
+ },
+ "66d55b75e16f": {
+  "en": "behind the spoiler switch",
+  "t": "स्पॉइलर स्विच के पीछे"
+ },
+ "67d78c5893dc": {
+  "en": "Ease into the next week",
+  "t": "धीरे-धीरे अगले हफ़्ते में"
+ },
+ "6d66a21a731e": {
+  "en": "Your device's clock",
+  "t": "तुम्हारे डिवाइस की घड़ी"
+ },
+ "6dffa3d3e1de": {
+  "en": "Which band?",
+  "t": "कौन-सी पट्टी?"
+ },
+ "71d4065349c4": {
+  "en": "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at.",
+  "t": "Deovandski का फ़ैसला (#464): मूड तारीख़ तय करती है, पाठक नहीं, इसलिए मीटर एक जैसा रहता है, उसे कहीं से भी देखा जाए।"
+ },
+ "72578174293e": {
+  "en": "One note, two views",
+  "t": "एक नोट, दो रूप"
+ },
+ "799e08fa8df7": {
+  "en": "Tech Specs · #HusbandOutWorld",
+  "t": "तकनीकी ब्योरा · #HusbandOutWorld"
+ },
+ "7a5bb06500b2": {
+  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
+  "t": "यह वेबसाइट कैसे जोड़ी गई है: इसके शब्द कहाँ से आते हैं, दो परतें और अनुवाद कैसे काम करते हैं, और हर पेज के गैजेट (समयपाल और आज क़िले का मिज़ाज) कैसे जानते हैं कि क्या दिखाना है। पहले फ़्लोचार्ट, फिर शब्द।"
+ },
+ "7cdb69706e73": {
+  "en": "Deovandski writes",
+  "t": "Deovandski लिखते हैं"
+ },
+ "7ced89cb3284": {
+  "en": "Public and Behind The Scenes",
+  "t": "सार्वजनिक और पर्दे के पीछे"
+ },
+ "7d0f89e685fe": {
+  "en": "Good Mood, Restless or Moody",
+  "t": "अच्छा मूड, बेचैन या मूडी"
+ },
+ "7ec42b5750e8": {
+  "en": "in the author's own words",
+  "t": "लेखक के अपने शब्दों में"
+ },
+ "7f277bbf89c4": {
+  "en": "on the author's own Time Keeper",
+  "t": "लेखक के अपने समयपाल पर"
+ },
+ "80528fcb25b0": {
+  "en": "every place, road circle, route and label",
+  "t": "हर जगह, सड़क का घेरा, रास्ता और नाम-पट्टी"
+ },
+ "816c52fd2bdd": {
+  "en": "No",
+  "t": "नहीं"
+ },
+ "82d0fd3b0c49": {
+  "en": "Minutes since 6am",
+  "t": "सुबह 6 बजे से बीते मिनट"
+ },
+ "837f88c28d3f": {
+  "en": "English never waits",
+  "t": "अंग्रेज़ी कभी इंतज़ार नहीं करती"
+ },
+ "85580a1d0c1a": {
+  "en": "not your clock or your time zone",
+  "t": "न तुम्हारी घड़ी, न तुम्हारा समय क्षेत्र"
+ },
+ "8636deb37fc5": {
+  "en": "The same for everyone",
+  "t": "सबके लिए एक जैसा"
+ },
+ "86f428c90934": {
+  "en": "a static website",
+  "t": "एक स्थिर वेबसाइट"
+ },
+ "8753ff4bd858": {
+  "en": "A new or changed piece shows in English on the translated pages until the next batch, so a change to the English is never held back.",
+  "t": "नया या बदला हुआ टुकड़ा अगली खेप तक अनुवादित पेजों पर अंग्रेज़ी में दिखता है, इसलिए अंग्रेज़ी में कोई बदलाव कभी रोका नहीं जाता।"
+ },
+ "87614b5306a3": {
+  "en": "The map file",
+  "t": "नक़्शे की फ़ाइल"
+ },
+ "881e7431f916": {
+  "en": "Pull request",
+  "t": "पुल रिक्वेस्ट"
+ },
+ "8a98d314cbaa": {
+  "en": "The big picture",
+  "t": "बड़ी तस्वीर"
+ },
+ "8ad8302d110b": {
+  "en": "Translations",
+  "t": "अनुवाद"
+ },
+ "8f6061d86493": {
+  "en": "From the author's notes to your screen",
+  "t": "लेखक के नोट्स से तुम्हारी स्क्रीन तक"
+ },
+ "95354975d161": {
+  "en": "each paragraph, heading or button, named by a hash of its English",
+  "t": "हर पैराग्राफ़, शीर्षक या बटन, अपनी अंग्रेज़ी के हैश से नामित"
+ },
+ "968030ff101e": {
+  "en": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28",
+  "t": "2019 है 1093 A.G., दिन-ब-दिन मिलाया गया; 29 फ़रवरी को 28 फ़रवरी गिना जाता है"
+ },
+ "9694acc4be40": {
+  "en": "Was it public on the old blog, or does it have a Website Description?",
+  "t": "क्या यह पुराने ब्लॉग पर सार्वजनिक था, या इसका Website Description है?"
+ },
+ "99229c8771ad": {
+  "en": "Translated ahead of time",
+  "t": "पहले से अनुवादित"
+ },
+ "99560da1c3d2": {
+  "en": "reads them and writes every page",
+  "t": "उन्हें पढ़ता है और हर पेज लिखता है"
+ },
+ "9ae489d58c3a": {
+  "en": "shows one view or both",
+  "t": "एक रूप या दोनों दिखाता है"
+ },
+ "9b164ce1904f": {
+  "en": "Your choices",
+  "t": "तुम्हारे चुनाव"
+ },
+ "9babe285a49f": {
+  "en": "One lit up",
+  "t": "एक जलता है"
+ },
+ "9bb44aa2c263": {
+  "en": "One source",
+  "t": "एक स्रोत"
+ },
+ "9c3a7e63722a": {
+  "en": "in each language",
+  "t": "हर भाषा में"
+ },
+ "a05fb425e0f0": {
+  "en": "the switch, the language, game scores, the map's layers",
+  "t": "स्विच, भाषा, खेलों के स्कोर, नक़्शे की परतें"
+ },
+ "a2d26e9c6fbd": {
+  "en": "with the author's own line and a link back",
+  "t": "लेखक की अपनी पंक्ति और वापसी के लिंक के साथ"
+ },
+ "a50f03efb42b": {
+  "en": "Every date found",
+  "t": "मिली हर तारीख़"
+ },
+ "a6b56d6740f1": {
+  "en": "The author's files",
+  "t": "लेखक की फ़ाइलें"
+ },
+ "a92045c202a6": {
+  "en": "The originals stay as written",
+  "t": "मूल रचनाएँ जैसी लिखी गईं, वैसी रहती हैं"
+ },
+ "b432e84d7b74": {
+  "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
+  "t": "इस साइट की हर चीज़ रिपॉज़िटरी में रखी लेखक की मूल रचनाओं से बनती है: उपन्यास, संसार के नोट्स, स्प्रेडशीट और चित्र। बिल्ड उन्हें पेजों में बदलता है, और GitHub Pages उन्हें सादी फ़ाइलों की तरह परोसता है। साइट के पीछे न कोई डेटाबेस है, न किसी सर्वर पर चलता कोई कोड।"
+ },
+ "b58d4a22ec44": {
+  "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
+  "t": "इसी बिल्ड के लाइव आँकड़े चाहिए (कमिट, पेजों की गिनती, अनुवाद की प्रगति, तुम्हारे ब्राउज़र का ब्योरा)? वे <a href=\"/debug/\">तकनीकी आँकड़े</a> में हैं। यह पेज \"क्यों\" बताता है। वह \"क्या\" बताता है।"
+ },
+ "b6bc0d876b0e": {
+  "en": "Gadgets on other sites",
+  "t": "दूसरी साइटों पर गैजेट"
+ },
+ "b8d3b9b2301e": {
+  "en": "Its travel map",
+  "t": "इसका सफ़र का नक़्शा"
+ },
+ "bbbb14e2e1c3": {
+  "en": "a month and a day, or a year",
+  "t": "एक महीना और एक दिन, या एक साल"
+ },
+ "be5410b4fab4": {
+  "en": "One map, three projects",
+  "t": "एक नक़्शा, तीन प्रोजेक्ट"
+ },
+ "c015c4e85c71": {
+  "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
+  "t": "सीरीज़ के अपने नाम हर लिपि में उच्चारण से लिखे जाते हैं, कभी अनुवादित नहीं, ताकि पाठक उन्हें बोल सके; सादे अंग्रेज़ी शब्दों से बने नामों का अनुवाद होता है।"
+ },
+ "c1e1753cc8d4": {
+  "en": "the source",
+  "t": "स्रोत"
+ },
+ "c35864af007c": {
+  "en": "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading).",
+  "t": "आर्क #5 कहता है कि क़िले का मूड कुछ दिन पहले चरम पर पहुँचा, और गिरा नहीं; एक हफ़्ते से अगले में धीरे-धीरे जाने से बुरा मूड कुछ दिन टिकता है (हमारी समझ)।"
+ },
+ "c4fc66de0eec": {
+  "en": "The Vraki Calendar",
+  "t": "व्राकी कैलेंडर"
+ },
+ "c639fabbc0de": {
+  "en": "road circles",
+  "t": "सड़क के घेरे"
+ },
+ "c6f57b450bc3": {
+  "en": "no cookies, no analytics, no ads",
+  "t": "न कुकीज़, न एनालिटिक्स, न विज्ञापन"
+ },
+ "c81bc3cc80d9": {
+  "en": "when the first half timehunk begins",
+  "t": "जब पहला आधा timehunk शुरू होता है"
+ },
+ "c8c01815f1a1": {
+  "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
+  "t": "नीचे दाएँ कोने की जेब घड़ी तुम्हारी अपनी घड़ी के पीछे चलती है, इसलिए वह तुम्हारे दिन का समय आधे timehunk में बताती है। वह घड़ी पढ़ती है और कुछ नहीं: न कुछ सहेजा जाता है, न कुछ भेजा जाता है। नाम, घंटे और रंग लेखक की World Calendar स्प्रेडशीट से आते हैं; घड़ी उनका चित्र है, जिसमें सिर्फ़ मौजूदा आधा timehunk जलता है।"
+ },
+ "c8e0921fc60a": {
+  "en": "the Good Mood Inn is shut",
+  "t": "अच्छा मूड सराय बंद है"
+ },
+ "ce071ebc13aa": {
+  "en": "cookies, analytics and ads",
+  "t": "कुकीज़, एनालिटिक्स और विज्ञापन"
+ },
+ "ce741c5d9416": {
+  "en": "One tag",
+  "t": "एक टैग"
+ },
+ "cf01481f626d": {
+  "en": "Privacy",
+  "t": "निजता"
+ },
+ "d07e4a7f056e": {
+  "en": "The same page",
+  "t": "वही पेज"
+ },
+ "d1f54ba162f5": {
+  "en": "On its day",
+  "t": "अपने दिन पर"
+ },
+ "d21e24c3e494": {
+  "en": "Sixteen half timehunks",
+  "t": "सोलह आधे timehunk"
+ },
+ "d2696637bea7": {
+  "en": "Nothing sent anywhere",
+  "t": "कहीं कुछ नहीं भेजा जाता"
+ },
+ "d2ab26cbbde3": {
+  "en": "on Deovandski.com, Sinoi the Fisherman or Vraki West March",
+  "t": "Deovandski.com, Sinoi the Fisherman या Vraki West March पर"
+ },
+ "d4231bb27ecd": {
+  "en": "The Interactive World Map",
+  "t": "इंटरैक्टिव विश्व मानचित्र"
+ },
+ "d489a657688d": {
+  "en": "English that doesn't change keeps its hash, so a piece is translated once.",
+  "t": "जो अंग्रेज़ी नहीं बदलती, उसका हैश वही रहता है, इसलिए एक टुकड़े का अनुवाद एक ही बार होता है।"
+ },
+ "d57aa624207f": {
+  "en": "draws the layers and works out the Hash bands",
+  "t": "परतें बनाता है और हैश पट्टियाँ निकालता है"
+ },
+ "d783b5281af7": {
+  "en": "the build runs on every change",
+  "t": "हर बदलाव पर बिल्ड चलता है"
+ },
+ "de46e9a3f08b": {
+  "en": "One tag on another site",
+  "t": "दूसरी साइट पर एक टैग"
+ },
+ "dea977090f25": {
+  "en": "gadgets other sites can use",
+  "t": "गैजेट जिन्हें दूसरी साइटें इस्तेमाल कर सकती हैं"
+ },
+ "e1ce7804b181": {
+  "en": "Never invented",
+  "t": "कभी गढ़ा नहीं गया"
+ },
+ "e4dd65ffb7e6": {
+  "en": "each week of five days gets a fixed value from its number",
+  "t": "पाँच दिनों के हर हफ़्ते को उसकी संख्या से एक तय मान मिलता है"
+ },
+ "ed9e45a6370f": {
+  "en": "by Claude, in batches",
+  "t": "Claude द्वारा, खेपों में"
+ },
+ "edb70bb0e364": {
+  "en": "places on the map",
+  "t": "नक़्शे पर जगहें"
+ },
+ "ef0410d3a8f3": {
+  "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
+  "t": "साइट तुम्हारे ब्राउज़र में कुछ चुनाव रखती है, और तुम्हारे खोले पेजों की प्रतियाँ ताकि वह ऑफ़लाइन चले, और कुछ नहीं। GitHub, जो इसे होस्ट करता है, तुम्हें पेज भेजते समय तुम्हारा IP पता देखता है। गैजेट तुम्हारे डिवाइस की घड़ी या तारीख़ पढ़ते हैं और कुछ नहीं सहेजते। साइट जो भी कुंजी सहेजती है, वह <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">निजता नीति</a> में दर्ज है, और अगर कोई दर्ज न हो तो बिल्ड रुक जाता है।"
+ },
+ "f010a59eb667": {
+  "en": "What stays on your device",
+  "t": "तुम्हारे डिवाइस पर क्या रहता है"
+ },
+ "f2a5877d8cd0": {
+  "en": "4 or 5",
+  "t": "4 या 5"
+ },
+ "f33cea5d9e28": {
+  "en": "Where the calendar's dates come from",
+  "t": "कैलेंडर की तारीख़ें कहाँ से आती हैं"
+ },
+ "f594f30ef172": {
+  "en": "Your browser's local storage",
+  "t": "तुम्हारे ब्राउज़र का लोकल स्टोरेज"
+ },
+ "f6b4863031e0": {
+  "en": "The switch at the top",
+  "t": "ऊपर का स्विच"
+ },
+ "f7148a1c3c78": {
+  "en": "From today's date to the castle's mood",
+  "t": "आज की तारीख़ से क़िले के मूड तक"
+ },
+ "ff8e6b923496": {
+  "en": "A World Lore note",
+  "t": "संसार का एक नोट"
+ }
+}

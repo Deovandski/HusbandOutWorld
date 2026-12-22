@@ -15,10 +15,6 @@
   "en": "The <a href=\"https://llmstxt.org/\" rel=\"noopener\">llms.txt proposal</a>, for the AI-readable index",
   "t": "AI के पढ़ने लायक़ सूची के लिए <a href=\"https://llmstxt.org/\" rel=\"noopener\">llms.txt प्रस्ताव</a>"
  },
- "1fc1a617cc5f": {
-  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (originals stay untouched in Legacy, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
-  "t": "<strong>फ़ैसला इंसान करता है।</strong> Deovandski ने काम का निर्देशन किया, नियम तय किए (मूल रचनाएँ Legacy में अछूती रहती हैं, वेबसाइट कभी संसार की बातें गढ़ती नहीं), और चुना कि क्या कमिट होगा। अगर वेबसाइट पर कुछ Legacy से टकराता है, तो <strong>Legacy मान्य है</strong>: कृपया एक issue खोलो या PR भेजो।"
- },
  "20b6d42dfaea": {
   "en": "PRs are welcome, with or without AI help. If you used AI for a contribution, say so in the PR description and add a line to the table above.",
   "t": "PR का स्वागत है, AI की मदद के साथ या उसके बिना। अगर तुमने किसी योगदान के लिए AI इस्तेमाल किया, तो PR के विवरण में बताओ और ऊपर की तालिका में एक पंक्ति जोड़ो।"
@@ -42,10 +38,6 @@
  "2d82a4b27a4b": {
   "en": "Contributing",
   "t": "योगदान"
- },
- "2d88e0a6c449": {
-  "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
-  "t": "AI द्वारा उनके सीधे निर्देश पर लिखा गया। हर प्रविष्टि मसौदे की एक-दो पंक्तियों को उनकी टिप्पणियों (शब्दशः) और जवाब के साथ रखती है, बताती है कि संसार में पहले से क्या लिखा है, जोड़ सुझाती है, और उनकी मंज़ूरी दर्ज करती है। इस तरह जोड़ी गई संसार की पंक्तियाँ यहाँ नहीं, बल्कि हर प्रविष्टि के \"Applied\" भाग में दी गई हैं।"
  },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
@@ -155,10 +147,6 @@
   "en": "content/site.json",
   "t": "content/site.json"
  },
- "666710df8f45": {
-  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web.",
-  "t": "<strong>कोई AI-निर्मित चित्र नहीं।</strong> हर तस्वीर सीरीज़ का मौजूदा चित्र है। AI ने बस वेब के लिए उनकी कॉपियों का आकार बदला और उन्हें बदला।"
- },
  "66e75d6dafb0": {
   "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
   "t": "प्रकाशित उपन्यास, लेखक के पात्र-नोट्स और उसके फ़ैसले (इंसान); और उसका अनुरोध (#235), जब एक AI ने साझा गिल्ड को परिवार समझ लिया।"
@@ -178,10 +166,6 @@
  "6e603c820a22": {
   "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
   "t": "<a href=\"tools/import_blogger.py\">tools/import_blogger.py</a> से 33 चालू पेजों में से हर एक को HTML से Markdown में शब्दशः बदला। जहाँ तस्वीरें वही थीं, वहाँ ब्लॉग की तस्वीरों को पर्दे के पीछे की मेल खाती फ़ाइल की ओर मोड़ा। अपवाद: <code>afterwords.md</code> में खंड 4 का उपसंहार आने वाले खंड 4 का अंतिम पाठ है, ठीक वैसा ही चिपकाया गया जैसा Deovandski ने दिया।"
- },
- "70e52c0d9602": {
-  "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, and his approval notes.",
-  "t": "खंड 4 के लिए घोस्टराइटर के मसौदों पर Deovandski की समीक्षा टिप्पणियाँ, और उनके मंज़ूरी के नोट्स।"
  },
  "761a90e6003f": {
   "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",
@@ -239,10 +223,6 @@
   "en": "<strong>Translated by the AI</strong> into each language in the Settings list, paragraph by paragraph, with <a href=\"tools/i18n.py\">tools/i18n.py</a>. The name spellings in each <code>glossary.json</code> follow the author's rule (by sound, never translated). Every translated page is labeled as AI-translated.",
   "t": "सेटिंग्स की सूची की हर भाषा में <strong>AI द्वारा अनुवादित</strong>, अनुच्छेद दर अनुच्छेद, <a href=\"tools/i18n.py\">tools/i18n.py</a> के साथ। हर <code>glossary.json</code> में नामों की वर्तनी लेखक के नियम का पालन करती है (ध्वनि के अनुसार, कभी अनुवादित नहीं)। हर अनूदित पेज पर AI-अनूदित का लेबल है।"
  },
- "94cb765d473b": {
-  "en": "Moved them into this folder without editing them. The one exception: at Deovandski's request, the Vraki typeface license (<code>Logo and Font/LICENSE.md</code>) now names LinkedIn and email as the way to ask for commercial approval. Also at his request (\"Bypass due to content mod\", issue #79), two explicit pictures embedded in the story notes (Arc #2 and Arc #3, <code>[image4]</code> in each) were replaced with copies blurred by 50%. Also the World Lore additions Deovandski approved in <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (in the repo, each added line points back to its entry; the website leaves those pointers out).",
-  "t": "उन्हें बिना बदले इस फ़ोल्डर में ले गया। एकमात्र अपवाद: Deovandski के अनुरोध पर, व्राकी टाइपफ़ेस लाइसेंस (<code>Logo and Font/LICENSE.md</code>) अब व्यावसायिक अनुमति माँगने के तरीक़े के रूप में LinkedIn और ईमेल बताता है। उन्हीं के अनुरोध पर (\"Bypass due to content mod\", इश्यू #79), कहानी के नोट्स में लगी दो स्पष्ट तस्वीरें (Arc #2 और Arc #3, दोनों में <code>[image4]</code>) 50% धुँधली की गई प्रतियों से बदली गईं। साथ ही संसार में वे जोड़ भी, जिन्हें Deovandski ने <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> में मंज़ूरी दी (रिपॉज़िटरी में हर जोड़ी गई पंक्ति अपनी प्रविष्टि की ओर इशारा करती है; वेबसाइट वे इशारे हटा देती है)।"
- },
  "94f64ad638e3": {
   "en": "Written by the AI, for accessibility (see above).",
   "t": "AI द्वारा लिखा गया, सुलभता के लिए (ऊपर देखो)।"
@@ -286,10 +266,6 @@
  "a3d5c50e1eed": {
   "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
   "t": "<strong>AI ने मसौदा बनाया, उनके बदलावों के साथ।</strong> रूपरेखाएँ वह डेटा हैं जो पेज बिना बदले विश्व नक़्शे के ऊपर बनाता है, कोई नई तस्वीर नहीं: झीलें और नदियाँ नक़्शे के पानी को रंग से रेखांकित करके बनाई गईं, समुद्री सीमाएँ क्षेत्रों के बीचोबीच सीधी रेखाएँ हैं, और हिफ़ूना झीलें उनका बताया एक क्षेत्र है। टॉलरिडीम सागर, फ़्रीइश खाड़ी, मिडरिज तालाब और हिफ़ूना झीलें उनके नाम हैं; बाक़ी नाम जो दुनिया की कहानी में पहले से नहीं थे, सीमाएँ और हैश पट्टियाँ AI के प्रस्ताव थे, जिन्हें उन्होंने 2026-12-06 को बदलावों के साथ मंज़ूर किया (अल्डेमेरी पाट, चार पट्टियाँ खिसकाई गईं)। उनके जवाब <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code> में हैं।"
- },
- "a4c92bca57be": {
-  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
-  "t": "<strong>कहानी और दुनिया इंसान की बनाई हुई हैं।</strong> लाइट नॉवेल, कहानी के नोट्स, संसार, स्प्रेडशीट, व्राकी फ़ॉन्ट और पुराना ब्लॉग Deovandski Skibinski Junior के हैं, और चित्र सीरीज़ की कलाकारों, <strong>Mitsukiven</strong> और <strong>Feiourm</strong>, के हैं। यह सब बिना बदलाव के <a href=\"Legacy\">Legacy</a> फ़ोल्डर में रखा है।"
  },
  "a650240a0c40": {
   "en": "Everything above.",
@@ -407,8 +383,16 @@
   "en": "Legacy/Behind The Scenes",
   "t": "Legacy/Behind The Scenes"
  },
+ "fa0d13a609e7": {
+  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives in the <a href=\"Legacy\">Legacy</a> folder, which changes only at his word (see the Legacy rows below).",
+  "t": "<strong>कहानी और दुनिया इंसान की बनाई हुई हैं।</strong> लाइट नॉवेल, कहानी के नोट्स, संसार, स्प्रेडशीट, व्राकी फ़ॉन्ट और पुराना ब्लॉग Deovandski Skibinski Junior के हैं, और चित्र सीरीज़ की कलाकारों, <strong>Mitsukiven</strong> और <strong>Feiourm</strong>, के हैं। यह सब <a href=\"Legacy\">Legacy</a> फ़ोल्डर में रखा है, जो सिर्फ़ उनके कहने पर बदलता है (नीचे Legacy वाली पंक्तियाँ देखो)।"
+ },
  "fc8a209e30ee": {
   "en": "<strong>Designed and coded by the AI:</strong> the layout and look, the Public and Behind The Scenes layers and the spoiler warning, dark and light themes, text size, Vraki mode, search, the glossary, the gallery, the chapter reader and the lightbox. The website's own text (menus, buttons, notices) is AI-written.",
   "t": "<strong>AI ने डिज़ाइन और कोड किया:</strong> लेआउट और रूप-रंग, सार्वजनिक और पर्दे के पीछे वाली परतें और स्पॉइलर चेतावनी, गहरी और हल्की थीम, अक्षरों का आकार, व्राकी मोड, खोज, शब्दावली, गैलरी, अध्याय-रीडर और चित्र-दर्शक। वेबसाइट का अपना पाठ (मेन्यू, बटन, सूचनाएँ) AI ने लिखा है।"
+ },
+ "febab47a787c": {
+  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (the originals in Legacy change only at his word, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
+  "t": "<strong>फ़ैसला इंसान करता है।</strong> Deovandski ने काम का निर्देशन किया, नियम तय किए (Legacy की मूल रचनाएँ सिर्फ़ उनके कहने पर बदलती हैं, वेबसाइट कभी संसार की बातें गढ़ती नहीं), और चुना कि क्या कमिट होगा। अगर वेबसाइट पर कुछ Legacy से टकराता है, तो <strong>Legacy मान्य है</strong>: कृपया एक issue खोलो या PR भेजो।"
  }
 }

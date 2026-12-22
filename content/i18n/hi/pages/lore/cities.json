@@ -3,10 +3,6 @@
   "en": "<strong>Old Kick in the Ass:</strong> a mix of a bunch of different shit, just to clear out stock. Guaranteed to taste funky, and to kick your ass.",
   "t": "<strong>ओल्ड किक इन द ऐस:</strong> ढेर सारी अलग-अलग चीज़ों का मिश्रण, बस माल ख़ाली करने के लिए। अजीब स्वाद की गारंटी, और तुम्हारी गांड पर लात की भी।"
  },
- "00484c295d5e": {
-  "en": "<strong>Triangle Fest:</strong> every Moacir, a crowd plays the triangle to the same rhythm around the cathedral, hoping to boost the triangle's power to keep enemies at bay.",
-  "t": "<strong>त्रिकोण उत्सव:</strong> हर मोआसीर, एक भीड़ गिरजाघर के चारों ओर एक ही ताल पर ट्राइएंगल बजाती है, इस उम्मीद में कि दुश्मनों को दूर रखने के लिए त्रिकोण की शक्ति बढ़े।"
- },
  "00b4bdc0d8d8": {
   "en": "<strong>Visual references:</strong> houses with a medieval mix of sharp angles, plus a concrete-and-glass look.",
   "t": "<strong>दृश्य संदर्भ:</strong> नुकीले कोणों के मध्ययुगीन मेल वाले घर, साथ में कंक्रीट-और-काँच वाला रूप।"
@@ -75,9 +71,9 @@
   "en": "<strong>Black Mead:</strong> mead made from Black Honey.",
   "t": "<strong>ब्लैक मीड:</strong> काले शहद से बनी मधु-मदिरा।"
  },
- "0c7ef40c21bb": {
-  "en": "Mostly humans, plus a significant number of Wozefaries, from back when they were slaves. People worship the tree for its natural protection against the beasts. Similar to Sanbi, but warier of strangers; they constantly argue over the tree's grounds, but will act if anyone dares to harm it.",
-  "t": "ज़्यादातर इंसान, साथ में वोज़फ़ेरीज़ की अच्छी-ख़ासी तादाद, उस ज़माने से जब वे ग़ुलाम थे। लोग दरिंदों से कुदरती हिफ़ाज़त के लिए पेड़ की पूजा करते हैं। सनबी जैसे, पर अजनबियों से ज़्यादा चौकन्ने; वे पेड़ की ज़मीन को लेकर लगातार झगड़ते हैं, पर अगर कोई उसे नुक़सान पहुँचाने की हिम्मत करे तो कार्रवाई करेंगे।"
+ "0bfcf4fac6c1": {
+  "en": "<strong>Life 'n' Oasis Resort (#2):</strong> a large resort for rich people, owned and run by one of the bandit guilds (folded under Hidden Soreno), which is rumored to still operate underground. A place to sleep at aquamarine level (a fancier hotel).",
+  "t": "<strong>ज़िंदगी 'न' नख़लिस्तान रिज़ॉर्ट (#2):</strong> अमीरों के लिए एक बड़ा रिज़ॉर्ट, जिसका मालिक और संचालक डाकू गिल्डों में से एक है (हिडन सोरेनो के अधीन गिनी जाने वाली), जिसके बारे में अफ़वाह है कि वह अब भी चोरी-छिपे काम करती है। एक्वामरीन स्तर का ठहरने का ठिकाना (थोड़ा शानदार होटल)।"
  },
  "0cdeb9641aef": {
   "en": "<strong>Clothing:</strong> warm-weather hunting clothes.",
@@ -143,13 +139,9 @@
   "en": "A badge is required to access the Black Castle and the innermost maze of Forway's cityscape. It's all for security and trading purposes since that's where the balls and contracts flow the most.",
   "t": "काला क़िला और फ़ॉरवे के शहरी नज़ारे की सबसे अंदरूनी भूलभुलैया तक पहुँचने के लिए बैज ज़रूरी है। यह पूरी तरह सुरक्षा और व्यापार के कारणों से है, क्योंकि वहीं सबसे ज़्यादा गेंदें और अनुबंध घूमते हैं।"
  },
- "19f6469ba817": {
-  "en": "<strong>Broken Knuckle:</strong> the tavern where Honati worked.",
-  "t": "<strong>टूटी गाँठ:</strong> वह सराय जहाँ होनाटी काम करती थी।"
- },
- "1aab7a1b1159": {
-  "en": "<strong>Halfway Inn (#5):</strong> a cheap inn and restaurant with a couples' discount for taking the stairs together.",
-  "t": "<strong>आधे रास्ते की सराय (#5):</strong> एक सस्ती सराय और भोजनालय, साथ में सीढ़ियाँ चढ़ने वाले जोड़ों के लिए छूट के साथ।"
+ "1aaa6c11abcb": {
+  "en": "The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands. The town is split between the island in the center of the lake and the shore by the road, with lots of boats going back and forth; there are no bridges, because of how big the lake is. The shore has two villages, Byblood and Bysun, if you can technically call them villages: basically the connecting points between the road and the islands, so this is a sparser city, maybe a district of Sweetlake. Byblood's name came as it was, and still is, another point of connection between the Sweetlake islands and Blood; nothing is really different on the other side, at Bysun, which is named so because of being closer to Sundeath. Byblood has its own boat crossing to the islands, like Bysun, and the road to Blood crosses the lake there.",
+  "t": "राज्यों का मुख्य पश्चिमी शहर, पश्चिम के गाँवों और अनजान भूमियों की खोज का मोर्चा। शहर झील के बीच के द्वीप और सड़क के पास वाले किनारे में बँटा है, जहाँ ढेरों नावें आती-जाती रहती हैं; पुल नहीं हैं, क्योंकि झील बहुत बड़ी है। किनारे पर दो गाँव हैं, बायब्लड और बायसन, अगर उन्हें तकनीकी रूप से गाँव कहा जा सके: असल में ये सड़क और द्वीपों को जोड़ने वाले ठिकाने हैं, इसलिए यह एक बिखरा हुआ शहर है, शायद स्वीटलेक का एक मोहल्ला। बायब्लड का नाम इसलिए पड़ा क्योंकि यह स्वीटलेक के द्वीपों और ब्लड के बीच एक और जुड़ाव-बिंदु था, और अब भी है; दूसरी तरफ़, बायसन में, असल में कुछ अलग नहीं, जिसका नाम सनडेथ के ज़्यादा पास होने की वजह से पड़ा। बायब्लड का द्वीपों तक अपना नाव-पारघाट है, बायसन की तरह, और ब्लड जाने वाली सड़क वहीं झील पार करती है।"
  },
  "1bde74afd9fd": {
   "en": "<strong>Education:</strong> barely any.",
@@ -202,10 +194,6 @@
  "248b50d50631": {
   "en": "<strong>Local embassy quests:</strong> exploring the west and the desert.",
   "t": "<strong>स्थानीय दूतावास के मिशन:</strong> पश्चिम और रेगिस्तान की खोज।"
- },
- "263cffa0631f": {
-  "en": "The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands. The town is split between the island in the center of the lake and the shore by the road, with lots of boats going back and forth; there are no bridges, because of how big the lake is.",
-  "t": "राज्यों का मुख्य पश्चिमी शहर, पश्चिम के गाँवों और अनजान ज़मीनों की खोज का सरहदी ठिकाना। शहर झील के बीच के टापू और सड़क वाले किनारे के बीच बँटा है, और ढेरों नावें आती-जाती रहती हैं; कोई पुल नहीं, क्योंकि झील बहुत बड़ी है।"
  },
  "269879a1aaac": {
   "en": "Only humans may live in the city; any other species must wear a triangle amulet for the length of their stay. The triangle gave them new life, protecting them from the elements; it started with people, and has become something above and beyond people: a thing, a concept. Similar to Sanbi, but not as warm and friendly if you don't believe in the power of the triangle, and not exactly friendly to other species either; pets are frowned upon. They hold triangles in superstitious reverence, especially the original triangle, kept in the Triangle Hall. People come to touch it for good luck and health, and some come from elsewhere hoping it will fix problems caused by their DNA, since Soul Energy can't seem to.",
@@ -303,10 +291,6 @@
   "en": "<strong>Names:</strong> they don't have names. The highly intelligent ones get one from the Sanbi or Tastyleaf embassy, through the Half-Cruro guild.",
   "t": "<strong>नाम:</strong> उनके नाम नहीं होते। बेहद बुद्धिमान वालों को हाफ़-क्रूरो गिल्ड के ज़रिए सनबी या टेस्टीलीफ़ दूतावास से नाम मिलता है।"
  },
- "358ad909843a": {
-  "en": "<strong>Marriage:</strong> in the Triangle Cathedral, with both people's guilds present.",
-  "t": "<strong>शादी:</strong> त्रिकोण गिरजाघर में, दोनों लोगों की गिल्डों की मौजूदगी में।"
- },
  "35ab0207b90f": {
   "en": "<strong>Upper Docks:</strong> the upper half of Waterfall city, connecting to Tolerideme by boat. A famous fact: if you miss the docks, you'll have the longest thrill ride of your life, as your boat goes down the nearby waterfall and splats a long way down.",
   "t": "<strong>ऊपरी घाट:</strong> वॉटरफ़ॉल शहर का ऊपरी आधा हिस्सा, जो नाव से टॉलरिडीम से जुड़ता है। मशहूर बात: अगर घाट छूट गया, तो तुम्हारी ज़िंदगी का सबसे लंबा रोमांच होगा, क्योंकि तुम्हारी नाव पास के झरने से नीचे जाती है और बहुत नीचे जाकर चकनाचूर हो जाती है।"
@@ -387,10 +371,6 @@
   "en": "<strong>Burial:</strong> mummies placed at great depths, for people who are worthy, or who paid large sums. Anyone with a shady or dark past is most likely thrown out into the desert, so they don't taint the others' \"after-living\" space.",
   "t": "<strong>अंतिम संस्कार:</strong> बहुत गहराई में रखी ममियाँ, उन लोगों के लिए जो इसके लायक़ हों, या जिन्होंने बड़ी रक़में दीं। संदिग्ध या काले अतीत वाले किसी को भी ज़्यादातर रेगिस्तान में फेंक दिया जाता है, ताकि वे दूसरों की \"मरणोपरांत-जीवन\" वाली जगह को दूषित न करें।"
  },
- "41fa99625841": {
-  "en": "<strong>End Lake (a.k.a. the Shitter):</strong> a man-made lake south of the city center where Forway's sewage is dumped, since there's too much to handle with Soul Energy alone.",
-  "t": "<strong>एंड झील (उर्फ़ पख़ाना):</strong> शहर के केंद्र के दक्षिण में एक मानव-निर्मित झील जहाँ फ़ॉरवे का मल-जल डाला जाता है, क्योंकि यह सिर्फ़ आत्मा-ऊर्जा से सँभालने के लिए बहुत ज़्यादा है।"
- },
  "43a1578d35d2": {
   "en": "<strong>Glowing Tree Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). The rooms face the tree, to watch it light up in the rain. The four guilds have equal control of it, to prevent the in-fighting from ruining this source of income.",
   "t": "<strong>चमकता पेड़ होटल:</strong> एक्वामरीन स्तर का ठहरने का ठिकाना (थोड़ा शानदार होटल)। कमरों का मुँह पेड़ की ओर है, ताकि बारिश में उसे जगमगाते देखा जा सके। चारों गिल्डों का इस पर बराबर नियंत्रण है, ताकि आपसी झगड़े कमाई के इस ज़रिए को बर्बाद न करें।"
@@ -402,10 +382,6 @@
  "44a35f8e72d5": {
   "en": "<strong>End Lake (a.k.a. the Shitter):</strong> a man-made lake south of the city center where Forway's sewage is dumped, since there's too much to handle with Soul Energy alone. Some fishers try it anyway. Nearly everything they pull up is junk, but now and then it's something someone lost: a ring, a pearl, jewelry, and once in a long while a leather bag with balls still inside.",
   "t": "<strong>एंड झील (उर्फ़ पाख़ाना):</strong> शहर के बीच के दक्षिण में एक मानव-निर्मित झील, जहाँ फ़ॉरवे का गंदा पानी डाला जाता है, क्योंकि वह इतना है कि अकेली आत्मा-ऊर्जा से नहीं सँभलता। फिर भी कुछ मछुआरे यहाँ आज़माते हैं। जो कुछ वे खींचते हैं वह लगभग सब कबाड़ होता है, पर कभी-कभी कोई खोई चीज़ निकलती है: अँगूठी, मोती, गहना, और बहुत कभी-कभार गेंदों समेत चमड़े का बटुआ।"
- },
- "44f9fb0aa7cd": {
-  "en": "<strong>The Floating Egua Hotel (#2):</strong> one of the oldest hotels, with entertainment for all tastes.",
-  "t": "<strong>तैरता एगुआ होटल (#2):</strong> सबसे पुराने होटलों में से एक, हर स्वाद के मनोरंजन के साथ।"
  },
  "455c3c95a6b7": {
   "en": "<strong>Education:</strong> Forway provides basic education free to citizens who sign a contract to stay on Tastyleaf for the rest of their lives, to give the tree some protection, at least until someone figures out how to clone it.",
@@ -438,14 +414,6 @@
  "4bac92960c37": {
   "en": "Similar to Blood, but with more adventurers living around here as they seek out new lands. <strong>Threats:</strong> beasts, and disorganization from within.",
   "t": "ब्लड जैसा, पर यहाँ ज़्यादा साहसी रहते हैं, क्योंकि वे नई ज़मीनों की तलाश में हैं। <strong>ख़तरे:</strong> दरिंदे, और भीतर की अव्यवस्था।"
- },
- "4c4f75d2ead3": {
-  "en": "<strong>Longing for Sun Hotel (#3):</strong> one of the cheapest hotels around: no windows, just a rough painting of the sun where the windows used to be.",
-  "t": "<strong>धूप की तड़प होटल (#3):</strong> आसपास के सबसे सस्ते होटलों में से एक: कोई खिड़की नहीं, बस जहाँ खिड़कियाँ हुआ करती थीं वहाँ सूरज की एक भद्दी पेंटिंग।"
- },
- "4c6e94b4bb23": {
-  "en": "<strong>WhiteLeaf Hotel/Tavern (#6):</strong> one of the area's first hotels. It expanded, added a tavern, and set itself apart with Wozefaries and humans dancing around wearing nothing but preserved white leaves.",
-  "t": "<strong>सफ़ेदपत्ती होटल/सराय (#6):</strong> इलाक़े के पहले होटलों में से एक। यह फैला, एक सराय जोड़ी, और ख़ुद को अलग पहचान दी वोज़फ़ेरीज़ और इंसानों से, जो सहेजी हुई सफ़ेद पत्तियों के सिवा कुछ पहने बिना नाचते हैं।"
  },
  "4c896db0ae12": {
   "en": "<strong>Names:</strong> like the Sanbi Kingdom.",
@@ -486,10 +454,6 @@
  "4f7d34c78a73": {
   "en": "Society and culture",
   "t": "समाज और संस्कृति"
- },
- "509462978535": {
-  "en": "<strong>Crime and law:</strong> follows Forway Law, but with no embassy, people sort things out among themselves, since guards rarely come by.",
-  "t": "<strong>अपराध और क़ानून:</strong> फ़ॉरवे क़ानून के मुताबिक़, पर कोई दूतावास न होने से, लोग मामले आपस में सुलझाते हैं, क्योंकि पहरेदार कम ही आते हैं।"
  },
  "50948c24ec90": {
   "en": "<strong>Burial:</strong> bodies are often buried in the desert; Wozefaries and Sorefaries grew used to being buried at the same spot where they landed.",
@@ -575,10 +539,6 @@
   "en": "<strong>Boiling Ramen:</strong> ramen (from Tolerideme) cooked on the hottest geyser, with seasonings found only here, served with meat, wild game or fish. 7 to 30 Pearls a bowl.",
   "t": "<strong>उबलता रामेन:</strong> सबसे गर्म गीज़र पर पका रामेन (टॉलरिडीम से), सिर्फ़ यहीं मिलने वाले मसालों के साथ, मांस, जंगली शिकार या मछली के साथ परोसा जाता है। एक कटोरा 7 से 30 पर्ल।"
  },
- "5cb004d2a689": {
-  "en": "Only humans may live in the city; any other species must wear a triangle amulet for the length of their stay. The triangle gave them new life, protecting them from the elements; it started with people, and has become something above and beyond people: a thing, a concept. Similar to Sanbi, but not as warm and friendly if you don't believe in the power of the triangle, and not exactly friendly to other species either; pets are frowned upon. They worship triangles, especially the original triangle, kept in the Triangle Cathedral. People come to touch it for good luck and health, and some come from elsewhere hoping it will fix problems caused by their DNA, since Soul Energy can't seem to.",
-  "t": "शहर में सिर्फ़ इंसान रह सकते हैं; किसी भी दूसरी प्रजाति को रुकने की पूरी अवधि में त्रिकोण वाला ताबीज़ पहनना होता है। त्रिकोण ने उन्हें नई ज़िंदगी दी, उन्हें मौसम की मार से बचाते हुए; यह लोगों से शुरू हुआ, और लोगों से ऊपर कुछ बन गया है: एक चीज़, एक धारणा। सनबी जैसे, पर उतने गर्मजोश और दोस्ताना नहीं अगर तुम त्रिकोण की शक्ति में यक़ीन नहीं रखते, और दूसरी प्रजातियों के साथ भी ठीक-ठाक दोस्ताना नहीं; पालतू जानवर बुरे माने जाते हैं। वे त्रिकोणों की पूजा करते हैं, ख़ासकर मूल त्रिकोण की, जो त्रिकोण गिरजाघर में रखा है। लोग अच्छी क़िस्मत और सेहत के लिए उसे छूने आते हैं, और कुछ दूसरी जगहों से इस उम्मीद में आते हैं कि यह उनके DNA से हुई समस्याएँ ठीक कर देगा, क्योंकि आत्मा-ऊर्जा से नहीं हो पातीं।"
- },
  "5d890006ed85": {
   "en": "<strong>Finger Cake Maker:</strong> controls Waterfall's famous finger cakes.",
   "t": "<strong>फ़िंगर केक मेकर:</strong> वॉटरफ़ॉल के मशहूर फ़िंगर केक नियंत्रित करती है।"
@@ -599,10 +559,6 @@
   "en": "<strong>Local embassy quests:</strong> Sweetlake assistance, Woodland exploration, Nari Caves assistance.",
   "t": "<strong>स्थानीय दूतावास के मिशन:</strong> स्वीटलेक में मदद, वुडलैंड की खोज, नरी गुफाओं में मदद।"
  },
- "61ebe18228e5": {
-  "en": "<strong>Falling Rock Tavern (#1):</strong> a famous tavern where people fresh from underground go to get lit!",
-  "t": "<strong>गिरती चट्टान सराय (#1):</strong> एक मशहूर सराय जहाँ ज़मीन के नीचे से ताज़ा निकले लोग टल्ली होने जाते हैं!"
- },
  "623fffd32004": {
   "en": "<strong>The Great Hunter/Huntress competition:</strong> every Asa, a two-week competition for the strongest hunters: tree cutting, hunting, skinning, wrestling, survival, honey gathering, etc.",
   "t": "<strong>महान शिकारी प्रतियोगिता:</strong> हर आसा, सबसे ताक़तवर शिकारियों के लिए दो हफ़्ते की प्रतियोगिता: पेड़ काटना, शिकार, खाल उतारना, कुश्ती, जीवित रहना, शहद इकट्ठा करना वग़ैरह।"
@@ -610,14 +566,6 @@
  "624719895c87": {
   "en": "<strong>Drunk Step Bar (#4):</strong> a bar so old it once had another name, but so many people came here to get loaded before climbing the massive stairs that it got renamed.",
   "t": "<strong>नशे वाली सीढ़ी बार (#4):</strong> इतना पुराना बार कि कभी इसका दूसरा नाम था, पर इतने सारे लोग विशाल सीढ़ियाँ चढ़ने से पहले यहाँ टुन्न होने आते थे कि इसका नाम बदल गया।"
- },
- "62e85c43993e": {
-  "en": "Mostly humans, with a decent number of fat people, since Tolerideme is nearby and fresh-baked bread is cheap. Darfaries are around too, also slightly overweight; not many Wozefaries or Sorefaries, because of the colder climate. Beliefs mix respect for the \"Sea\" god with reverence for the \"Three Smart Ladies\". They keep to themselves but aren't unwelcoming to strangers, except Tolerideme citizens, who get the \"you wait in line longer\" treatment. They're on the lazy side, with so much job stability; they shit on Tolerideme citizens, but apparently don't see their own laziness.",
-  "t": "ज़्यादातर इंसान, अच्छी-ख़ासी तादाद में मोटे लोगों के साथ, क्योंकि टॉलरिडीम पास है और ताज़ी बनी ब्रेड सस्ती है। डारफ़ेरीज़ भी आसपास हैं, वे भी थोड़े ज़्यादा वज़न वाले; ठंडी जलवायु की वजह से वोज़फ़ेरीज़ या सोरफ़ेरीज़ ज़्यादा नहीं। आस्थाएँ \"समुद्र\" देवता के आदर को \"तीन स्मार्ट लेडीज़\" की श्रद्धा के साथ मिलाती हैं। वे अपने तक रहते हैं पर अजनबियों के प्रति बेरुख़े नहीं, सिवाय टॉलरिडीम के नागरिकों के, जिन्हें \"तुम क़तार में ज़्यादा देर रुको\" वाला सलूक मिलता है। इतनी नौकरी की स्थिरता के साथ, वे आलस की ओर झुके हैं; वे टॉलरिडीम के नागरिकों पर थूकते हैं, पर ज़ाहिर है अपना आलस नहीं देखते।"
- },
- "6450ad627cc1": {
-  "en": "<strong>Economy:</strong> trade and tourism.",
-  "t": "<strong>अर्थव्यवस्था:</strong> व्यापार और पर्यटन।"
  },
  "66f944432277": {
   "en": "<strong>Threats:</strong> not really.",
@@ -663,6 +611,10 @@
   "en": "<strong>Burial:</strong> no widely followed ritual. Some throw the bodies into the delta so they're carried out to sea; others follow the customs of where they came from.",
   "t": "<strong>अंतिम संस्कार:</strong> कोई व्यापक रूप से माना जाने वाला रिवाज नहीं। कुछ लाशों को डेल्टा में फेंक देते हैं ताकि वे समुद्र में बह जाएँ; दूसरे जहाँ से आए वहाँ के रिवाज मानते हैं।"
  },
+ "6e469685c579": {
+  "en": "Since the fall of Ganyrami, some humans have made the ruins their home. Some bandits live in the refuge too (they are folded under the Beer Balls), but they seem to live in symbiosis with the locals. That made Forway want to place an embassy here to change the vibe, but it was, and still is, pretty tough.",
+  "t": "गैनीरामी के पतन के बाद से, कुछ इंसानों ने खंडहरों को अपना घर बना लिया है। कुछ डाकू भी इस पनाहगाह में रहते हैं (वे बियर बॉल्स के अधीन गिने जाते हैं), पर लगता है वे स्थानीय लोगों के साथ मिल-जुलकर रहते हैं। इससे फ़ॉरवे यहाँ माहौल बदलने के लिए एक दूतावास बनाना चाहता था, पर यह मुश्किल था, और अब भी है।"
+ },
  "6e5c2fcb518a": {
   "en": "Politics",
   "t": "राजनीति"
@@ -674,10 +626,6 @@
  "6f0c1ed249de": {
   "en": "One of the first tribes to become a city after Aldemeri fell, though its one-of-a-kind economy keeps it distant from everything. Humans found a giant tree in a hidden garden whose leaves make most things incredibly tasty; the story diverges on whether humans killed the garden's owners or found it abandoned. The tree also lights up when it rains, and helps keep Hifuna's beasts away from the settlement.",
   "t": "अल्डेमेरी के पतन के बाद शहर बनने वाले पहले क़बीलों में से एक, हालाँकि उसकी अनोखी अर्थव्यवस्था उसे हर चीज़ से दूर रखती है। इंसानों को एक छिपे हुए बाग़ में एक विशाल पेड़ मिला जिसकी पत्तियाँ ज़्यादातर चीज़ों को बेहद स्वादिष्ट बना देती हैं; कहानी इस पर बँट जाती है कि इंसानों ने बाग़ के मालिकों को मार डाला या उसे वीरान पाया। बारिश होने पर पेड़ जगमगा भी उठता है, और हिफ़ूना के दरिंदों को बस्ती से दूर रखने में मदद करता है।"
- },
- "6f4a9745dca7": {
-  "en": "<strong>Fireplaces:</strong> the stone fireplaces the city grew around.",
-  "t": "<strong>चूल्हे:</strong> पत्थर के वे चूल्हे जिनके चारों ओर शहर बसा।"
  },
  "6f733814d5f4": {
   "en": "<strong>Marriage:</strong> no commonly accepted official way, and guilds rarely form, since people don't talk about their pasts.",
@@ -734,10 +682,6 @@
  "7735fd308fce": {
   "en": "Cities",
   "t": "शहर"
- },
- "794f7fa35c0f": {
-  "en": "<strong>Above the Clouds Hotel (#2):</strong> a rich hotel with spectacular views of the clouds.",
-  "t": "<strong>बादलों के ऊपर होटल (#2):</strong> बादलों के शानदार नज़ारों वाला एक अमीर होटल।"
  },
  "7a9bf2cea653": {
   "en": "<strong>Fashion Show:</strong> at the start of every month, for artists to show off their work.",
@@ -855,17 +799,9 @@
   "en": "<strong>Flatland Darfaries Market (#1):</strong> the city's center, where many products to and from the Gandew Kingdom are found.",
   "t": "<strong>फ़्लैटलैंड डारफ़ेरीज़ बाज़ार (#1):</strong> शहर का केंद्र, जहाँ गैंड्यू राज्य से आने-जाने वाले बहुत-से उत्पाद मिलते हैं।"
  },
- "8b2f4dfa1378": {
-  "en": "<strong>Life 'n' Oasis Resort (#2):</strong> a large resort for rich people, owned and run by one of the bandit guilds, which is rumored to still operate underground.",
-  "t": "<strong>ज़िंदगी 'न' नख़लिस्तान रिज़ॉर्ट (#2):</strong> अमीरों के लिए एक बड़ा रिज़ॉर्ट, जिसका मालिक और संचालक डाकू गिल्डों में से एक है, जिसके बारे में अफ़वाह है कि वह अब भी चोरी-छिपे काम करती है।"
- },
  "8d1c86cf78f8": {
   "en": "<strong>#1 and #10:</strong> too busy dealing with the Wood People to care what happens around them.",
   "t": "<strong>#1 और #10:</strong> वुड पीपल से निपटने में इतने व्यस्त कि आसपास क्या हो रहा है इसकी परवाह नहीं।"
- },
- "8d5b45bda887": {
-  "en": "<strong>Sleepy Jona:</strong> famous for crafting the most comfortable beds in the kingdoms.",
-  "t": "<strong>ऊँघती जोना:</strong> राज्यों के सबसे आरामदेह पलंग बनाने के लिए मशहूर।"
  },
  "8d9e36c67cfe": {
   "en": "A tribe leader's word is final. To become tribe leader, you fight the current one; when another Cruro wins, all the previous leader's infants are killed and eaten. Highly intelligent Cruros don't take part in the tribal fights.",
@@ -874,14 +810,6 @@
  "8e734b362b58": {
   "en": "<strong>Economy:</strong> trade and tourism. Its markets pay the most for a shiny fish from Fost Run, for the looks (see <a href=\"/lore/lands/#water-regions\">Land › Water Regions</a>).",
   "t": "<strong>अर्थव्यवस्था:</strong> व्यापार और पर्यटन। फ़ॉस्ट धारा की चमकीली मछली का सबसे ऊँचा दाम यहीं के बाज़ार देते हैं, उसकी सूरत के लिए (<a href=\"/lore/lands/#water-regions\">भूमियाँ › जल क्षेत्र</a> देखो)।"
- },
- "8f531231a807": {
-  "en": "<strong>Education:</strong> based on Forway, but with an emphasis on Triangle teachings, to pull people into the cult from early on.",
-  "t": "<strong>शिक्षा:</strong> फ़ॉरवे पर आधारित, पर त्रिकोण की शिक्षाओं पर ज़ोर के साथ, ताकि लोगों को शुरू से पंथ में खींचा जाए।"
- },
- "8fe3d6c8f66f": {
-  "en": "Since the fall of Ganyrami, some humans have made the ruins their home. Some bandits live in the refuge too, but they seem to live in symbiosis with the locals. That made Forway want to place an embassy here to change the vibe, but it was, and still is, pretty tough.",
-  "t": "गैनीरामी के पतन के बाद से, कुछ इंसानों ने खंडहरों को अपना घर बना लिया है। कुछ डाकू भी इस पनाहगाह में रहते हैं, पर लगता है वे स्थानीय लोगों के साथ मिल-जुलकर रहते हैं। इससे फ़ॉरवे यहाँ माहौल बदलने के लिए एक दूतावास बनाना चाहता था, पर यह मुश्किल था, और अब भी है।"
  },
  "9127946cf126": {
   "en": "<strong>Ronaldo Lazyeye (#1), Purple-Magina (#2) and Angry-Jin (#3):</strong> the mansions of the three guilds controlling the island; their colors are yellow, purple and red.",
@@ -1051,10 +979,6 @@
   "en": "Places to sleep",
   "t": "ठहरने की जगहें"
  },
- "a6850928e87d": {
-  "en": "<strong>Shore Cast Inn:</strong> a road inn on the lake shore, along the road from Forway. Guests fish from the shore, and yes, the Fihi has taken someone nearby. The hotel has houses above the water, so you can fish from your room.",
-  "t": "<strong>किनारे का काँटा सराय:</strong> फ़ॉरवे से आने वाली सड़क पर, झील के किनारे एक सड़क-किनारे की सराय। मेहमान किनारे से मछली पकड़ते हैं, और हाँ, पास में फ़ीही किसी को ले जा चुकी है। होटल में पानी के ऊपर घर हैं, तो तुम अपने कमरे से मछली पकड़ सकते हो।"
- },
  "a7699e862ba7": {
   "en": "<strong>Central Hut:</strong> one of the biggest Lishies huts ever seen. It stood the test of time and somehow survived the fall of Ganyrami (mostly because the human who conquered it took the throne for himself). There's no leader, but people take turns keeping the hut's fire lit and having someone there to act as leader, since Forway demanded someone answer for the city. The leader is basically whoever feels like keeping the fire going. The catch: Forway requires that person's badge, and they always say they don't have one. It infuriates the Forway representatives, but they don't want to overstep and cause unrest.",
   "t": "<strong>केंद्रीय झोपड़ी:</strong> अब तक देखी गई सबसे बड़ी लिशीज़ झोपड़ियों में से एक। यह वक़्त की कसौटी पर खरी उतरी और किसी तरह गैनीरामी के पतन से बच गई (ज़्यादातर इसलिए कि उसे जीतने वाले इंसान ने गद्दी अपने लिए ले ली)। कोई नेता नहीं है, पर लोग बारी-बारी से झोपड़ी की आग जलाए रखते हैं और वहाँ नेता का काम करने के लिए किसी को रखते हैं, क्योंकि फ़ॉरवे ने माँग की थी कि शहर के लिए कोई जवाब दे। नेता असल में वही है जिसका मन आग जलाए रखने का हो। पेच: फ़ॉरवे उस व्यक्ति का बैज माँगता है, और वे हमेशा कहते हैं कि उनके पास नहीं है। इससे फ़ॉरवे के प्रतिनिधि आगबबूला हो जाते हैं, पर वे हद पार करके अशांति नहीं फैलाना चाहते।"
@@ -1062,10 +986,6 @@
  "a7a2530ec39f": {
   "en": "Wingarest",
   "t": "विंगारेस्ट"
- },
- "aae103719859": {
-  "en": "<strong>The Sunken Egua Hotel (#3):</strong> another famous hotel.",
-  "t": "<strong>डूबा एगुआ होटल (#3):</strong> एक और मशहूर होटल।"
  },
  "ade9183d9189": {
   "en": "<strong>Visual reference:</strong> Brazil's Pantanal.",
@@ -1126,6 +1046,10 @@
  "b69c6a5b80db": {
   "en": "The central command for all the kingdoms and cities. Security is tightened to show the Forway leaders' power, especially at the time of the Prosperity Treaty meeting (Section #7).",
   "t": "सभी राज्यों और शहरों की केंद्रीय कमान। फ़ॉरवे के नेताओं की ताक़त दिखाने के लिए सुरक्षा कड़ी की जाती है, ख़ासकर समृद्धि संधि की बैठक के वक़्त (धारा #7)।"
+ },
+ "b7359c97ea2b": {
+  "en": "A few dominant guilds, tied to the leftover bandits and their children (Flatland's bandit guilds are folded under Hidden Soreno), basically control Flatland, so they pick the embassy representative. They put the most charming Wozefaries from their guilds out front as a facade for their suspicious activities. They're very strict with anyone who makes false accusations or speaks badly of the royal guilds, and find ways to punish them (real-world comparison: Thailand's royal family).",
+  "t": "कुछ हावी गिल्ड, जो बचे-खुचे डाकुओं और उनके बच्चों से जुड़ी हैं (फ़्लैटलैंड की डाकू गिल्डें हिडन सोरेनो के अधीन गिनी जाती हैं), असल में फ़्लैटलैंड को चलाती हैं, तो दूतावास का प्रतिनिधि वही चुनती हैं। वे अपनी संदिग्ध गतिविधियों के मुखौटे के तौर पर अपनी गिल्डों की सबसे मनमोहक वोज़फ़ेरीज़ को आगे रखती हैं। वे उस हर किसी के साथ बहुत सख़्त हैं जो झूठे इल्ज़ाम लगाए या शाही गिल्डों के बारे में बुरा बोले, और उन्हें सज़ा देने के तरीक़े ढूँढ लेती हैं (असल दुनिया से तुलना: थाईलैंड का शाही परिवार)।"
  },
  "b7860700fe2a": {
   "en": "<strong>Sorefaries Line (#4):</strong> a really fast zip line from the mountain down to the base of the Skin Peeler Geyser.",
@@ -1191,10 +1115,6 @@
   "en": "<strong>Bagarisa Nose with Cheese:</strong> chewy, but delicious! Hunters created it to use every bit of the meat, and now it's a peculiar dish. 15 Pearls a nose.",
   "t": "<strong>पनीर के साथ बागरीसा की नाक:</strong> चबाने में सख़्त, पर लज़ीज़! शिकारियों ने मांस का हर टुकड़ा इस्तेमाल करने के लिए इसे बनाया, और अब यह एक अनोखा पकवान है। एक नाक 15 पर्ल।"
  },
- "c42cace3196d": {
-  "en": "<strong>Economy:</strong> they don't use balls, but they can barter, since they aren't citizens of the four kingdoms (highly intelligent Cruros are the exception). They trade the bodies of their dead and their pets, pearls from the swamp, and corals for making lime, for Wooly beef jerky and other food.",
-  "t": "<strong>अर्थव्यवस्था:</strong> वे गेंदें इस्तेमाल नहीं करते, पर अदला-बदली कर सकते हैं, क्योंकि वे चार राज्यों के नागरिक नहीं हैं (बेहद बुद्धिमान क्रूरो अपवाद हैं)। वे अपने मुर्दों और अपने पालतुओं की लाशें, दलदल के मोती, और चूना बनाने के लिए मूँगे, वूली के सूखे मांस और दूसरे खाने के बदले देते हैं।"
- },
  "c4a210de10b6": {
   "en": "Also, if someone asks you if you want to go to the End Lake—just don't. Trust me. You don't even want to know, but you might have smelled its shittiness if the wind blew it over to you while passing by the South main roads.",
   "t": "और अगर कोई तुमसे पूछे कि क्या तुम एंड झील जाना चाहोगे—मत जाना। मेरा भरोसा करो। तुम जानना भी नहीं चाहोगे, पर अगर दक्षिण की बड़ी सड़कों से गुज़रते हुए हवा उसे तुम तक ले आई हो, तो तुमने शायद उसकी गंदी बदबू पहले ही सूँघ ली होगी।"
@@ -1235,10 +1155,6 @@
   "en": "<strong>Sweetlake Bottled Water:</strong> created by a snake-oil salesman to get money out of rich people. 30 Pearls a liter.",
   "t": "<strong>स्वीटलेक बोतलबंद पानी:</strong> एक ठग सौदागर ने अमीरों से पैसे ऐंठने के लिए बनाया। एक लीटर 30 पर्ल।"
  },
- "ca21798a09d0": {
-  "en": "Over time, smart people saw the potential of using the waterfall to grind grain, and the city flourished. With the Prosperity Treaty, it became the center for producing fish meal (from Sanbi's dried fish) and flour (from Tolerideme's Domar wheat), and for tourists who come to see its beauty.",
-  "t": "वक़्त के साथ, समझदार लोगों ने अनाज पीसने के लिए झरने के इस्तेमाल की संभावना देखी, और शहर फला-फूला। समृद्धि संधि के साथ, यह मछली के चूरे (सनबी की सूखी मछली से) और आटे (टॉलरिडीम के डोमार गेहूँ से) के उत्पादन का केंद्र बन गया, और उन सैलानियों का भी जो इसकी सुंदरता देखने आते हैं।"
- },
  "cc9c28f910f5": {
   "en": "Mostly humans, plus a significant number of Wozefaries, from back when they were slaves. People revere the tree, out of superstition, for its natural protection against the beasts. Similar to Sanbi, but warier of strangers; they constantly argue over the tree's grounds, but will act if anyone dares to harm it.",
   "t": "ज़्यादातर इंसान, साथ में वोज़फ़ेरीज़ की अच्छी-ख़ासी तादाद, उस ज़माने से जब वे ग़ुलाम थे। लोग अंधविश्वास के चलते, दरिंदों से कुदरती हिफ़ाज़त के लिए, पेड़ को पूजते हैं। सनबी जैसे, पर अजनबियों से ज़्यादा चौकन्ने; वे पेड़ की ज़मीन को लेकर लगातार झगड़ते हैं, पर अगर कोई उसे नुक़सान पहुँचाने की हिम्मत करे तो कार्रवाई करेंगे।"
@@ -1275,10 +1191,6 @@
   "en": "\"Those who control the water mills control the city.\" They're kind of lazy about the controlling part, though, and unwilling to deal with anything that doesn't affect them directly, so Forway City usually has to bring in someone to run the embassy, which also runs the city. Some citizens still treat Sanbi citizens better than Tolerideme's, since Toleridemians are seen as lazy for relying on Soul Energy for everything. Part of it is that Tolerideme is always fair on pay and straight in negotiation, which leaves the more Sanbian, flexible Waterfall in a tough spot.",
   "t": "\"जो पनचक्कियों को नियंत्रित करता है, वह शहर को नियंत्रित करता है।\" हालाँकि वे नियंत्रण वाले हिस्से को लेकर कुछ आलसी हैं, और ऐसी किसी चीज़ से निपटने को तैयार नहीं जिसका उन पर सीधा असर न हो, तो फ़ॉरवे सिटी को आम तौर पर दूतावास चलाने के लिए किसी को लाना पड़ता है, जो शहर भी चलाता है। कुछ नागरिक अब भी सनबी के नागरिकों से टॉलरिडीम वालों से बेहतर बर्ताव करते हैं, क्योंकि टॉलरिडीमियन हर चीज़ के लिए आत्मा-ऊर्जा पर निर्भर रहने के कारण आलसी माने जाते हैं। इसका एक हिस्सा यह है कि टॉलरिडीम भुगतान में हमेशा निष्पक्ष और मोलभाव में सीधा होता है, जो ज़्यादा सनबी जैसे, लचीले वॉटरफ़ॉल को मुश्किल में डाल देता है।"
  },
- "d2bee21aab22": {
-  "en": "<strong>Life 'n' Oasis Resort (#2):</strong> a large resort for rich people, owned and run by one of the bandit guilds, which is rumored to still operate underground. A place to sleep at aquamarine level (a fancier hotel).",
-  "t": "<strong>ज़िंदगी 'न' नख़लिस्तान रिज़ॉर्ट (#2):</strong> अमीरों के लिए एक बड़ा रिज़ॉर्ट, जिसका मालिक और संचालक डाकू गिल्डों में से एक है, जिसके बारे में अफ़वाह है कि वह अब भी चोरी-छिपे काम करती है। एक्वामरीन स्तर का ठहरने का ठिकाना (थोड़ा शानदार होटल)।"
- },
  "d461d21cd50a": {
   "en": "<strong>Finger Cake:</strong> after someone lost a finger in the cogs, they saw a cool cake possibility and created dense finger cakes, great for adventuring. Famous flavors include Domar, Gyut Domar, Lonllow Domar, Purplebread Domar, Fishmeal with Tastyleaf Domar, Black Honey Domar, Rakuja Gyut Domar, Cadioca and Tastyleaf Cadioca. About 7 Pearls each, about the size of a fist; a refillable leather pack of 6 costs 68 Pearls, and a refill alone 42. From Vol 2: \"From the same crochet bag, she dug around, pulled out a rectangular thatch box, and slid it open, revealing a yellowish color with red dots along the width and girth of a finger inside.\"",
   "t": "<strong>फ़िंगर केक:</strong> जब किसी की उँगली गरारियों में कट गई, तो उन्हें एक बढ़िया केक की संभावना दिखी और उन्होंने घने फ़िंगर केक बनाए, जो साहसिक सफ़र के लिए बढ़िया हैं। मशहूर स्वादों में डोमार, ग्युट डोमार, लॉनलो डोमार, पर्पलब्रेड डोमार, टेस्टीलीफ़ डोमार के साथ मछली का चूरा, काला शहद डोमार, राकूजा ग्युट डोमार, कैडियोका और टेस्टीलीफ़ कैडियोका शामिल हैं। हर एक लगभग 7 पर्ल, लगभग मुट्ठी के आकार का; 6 का दोबारा भरा जा सकने वाला चमड़े का पैक 68 पर्ल का, और सिर्फ़ भराई 42 की। खंड 2 से: \"उसी क्रोशिया के थैले में लौटकर उसने खोजबीन की और फूस का एक आयताकार डिब्बा निकालकर खिसकाकर खोला, जिसके भीतर उँगली जितना चौड़ा और मोटा, पीला-सा, लाल टुकड़ों वाला एक केक था।\""
@@ -1290,10 +1202,6 @@
  "d5cbbf11e272": {
   "en": "<strong>Local embassy quests:</strong> like Blood.",
   "t": "<strong>स्थानीय दूतावास के मिशन:</strong> ब्लड जैसे।"
- },
- "d657bdeff661": {
-  "en": "A few dominant guilds, tied to the leftover bandits and their children, basically control Flatland, so they pick the embassy representative. They put the most charming Wozefaries from their guilds out front as a facade for their suspicious activities. They're very strict with anyone who makes false accusations or speaks badly of the royal guilds, and find ways to punish them (real-world comparison: Thailand's royal family).",
-  "t": "कुछ हावी गिल्ड, जो बचे-खुचे डाकुओं और उनके बच्चों से जुड़ी हैं, असल में फ़्लैटलैंड को चलाती हैं, तो दूतावास का प्रतिनिधि वही चुनती हैं। वे अपनी संदिग्ध गतिविधियों के मुखौटे के तौर पर अपनी गिल्डों की सबसे मनमोहक वोज़फ़ेरीज़ को आगे रखती हैं। वे उस हर किसी के साथ बहुत सख़्त हैं जो झूठे इल्ज़ाम लगाए या शाही गिल्डों के बारे में बुरा बोले, और उन्हें सज़ा देने के तरीक़े ढूँढ लेती हैं (असल दुनिया से तुलना: थाईलैंड का शाही परिवार)।"
  },
  "d696385c367a": {
   "en": "<strong>Crime and law:</strong> a variant of Forway Law. Minor punishments are paid by replacement; for a major one, the criminal becomes prey for the hunters.",
@@ -1378,10 +1286,6 @@
  "e63a9caff074": {
   "en": "<strong>Threats:</strong> a Brunto overpopulation, especially if they start a war against humans.",
   "t": "<strong>ख़तरे:</strong> ब्रुंटोस की अधिक आबादी, ख़ासकर अगर वे इंसानों के ख़िलाफ़ जंग छेड़ दें।"
- },
- "e6d91bc91b63": {
-  "en": "Mostly humans, some Wozefaries and a few other species, with a significant number of richer, older humans. Like Freeish, no overarching religion, just a random mix from all the people. A melting pot like Forway City, but not as cold, since fewer people live there.",
-  "t": "ज़्यादातर इंसान, कुछ वोज़फ़ेरीज़ और कुछ दूसरी प्रजातियाँ, अमीर, बुज़ुर्ग इंसानों की अच्छी-ख़ासी तादाद के साथ। फ़्रीइश की तरह, कोई सर्वव्यापी धर्म नहीं, बस सब लोगों का एक बेतरतीब मेल। फ़ॉरवे सिटी जैसा मिला-जुला, पर उतना ठंडा नहीं, क्योंकि वहाँ कम लोग रहते हैं।"
  },
  "e9b6317b2403": {
   "en": "<strong>Fireplaces:</strong> the stone fireplaces the city grew around: the main fireplaces in the city center, where the fire burns non-stop.",
