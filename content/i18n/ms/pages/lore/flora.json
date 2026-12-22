@@ -43,10 +43,6 @@
   "en": "<strong>Greenbread Hard Juice</strong>: Fermented juice: a fizzy drink with a light melon flavor, made by cutting the greenbread breadfruit’s crust and fermenting it for a few days.",
   "t": "<strong>Jus Keras Greenbread</strong>: Jus yang ditapai: minuman bergas dengan rasa tembikai yang ringan, dibuat dengan memotong kulit buah sukun greenbread dan menapainya selama beberapa hari."
  },
- "0ac389967d17": {
-  "en": "<strong>Habitat:</strong> Around Blood City and Freeish, and hardly anywhere else in the kingdoms. They are lone trees that sprout from small, colorful seeds. Trunk People love to live on them.",
-  "t": "<strong>Habitat:</strong> Sekitar Blood City dan Freeish, dan hampir tiada di tempat lain dalam kerajaan-kerajaan. Ia pokok tunggal yang tumbuh daripada biji kecil yang berwarna-warni. Trunk People suka tinggal di atasnya."
- },
  "0ba6664b41ca": {
   "en": "<strong>Dried Gyut</strong>: Made for food stocks, to sell to other kingdoms, for baking, or as an on-the-road snack.",
   "t": "<strong>Gyut Kering</strong>: Dibuat untuk stok makanan, untuk dijual ke kerajaan lain, untuk membakar kuih, atau sebagai snek dalam perjalanan."
@@ -62,6 +58,14 @@
  "0eedd9df4c48": {
   "en": "<strong>Steen sticks:</strong> a bundle lasts a heavy chewer like Sinoi one day. It costs about 3 Pearls in the Sanbi and Freeish regions, about 4 in the Tolerideme region, and 5 to 6 in the Gandew region, where it has to be carried.",
   "t": "<strong>Batang Steen:</strong> seberkas cukup untuk pengunyah tegar seperti Sinoi sehari. Harganya kira-kira 3 Pearl di wilayah Sanbi dan Freeish, kira-kira 4 di wilayah Tolerideme, dan 5 hingga 6 di wilayah Gandew, ke mana ia perlu dipikul."
+ },
+ "0f336455711f": {
+  "en": "<strong>Habitat:</strong> On both islands, Endlessfog's and Triangle's, and in the coastal forests.",
+  "t": "<strong>Habitat:</strong> Di kedua-dua pulau, pulau Endlessfog dan pulau Triangle, dan di hutan pantai."
+ },
+ "10ae87f526a6": {
+  "en": "<strong>Buzeta</strong> is the mango of the forests in the south: a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste. It's dried for food stocks, road snacks, baking and selling to the other kingdoms, pressed into a juice that's even better in a vitamin shake, or fermented into Buzeta Hard Juice.",
+  "t": "<strong>Buzeta</strong> ialah mangga bagi hutan-hutan di selatan: buah kira-kira 9 cm dan 150 g, 80% daripadanya boleh dimakan. Sepokok mengambil masa kira-kira sepuluh bulan untuk berbuah, jadi tiada satu pun yang dibazirkan. Ia dikeringkan untuk stok makanan, snek perjalanan, membakar kuih dan dijual kepada kerajaan lain, diperah menjadi jus yang lebih sedap lagi dalam syeik vitamin, atau ditapai menjadi Jus Keras Buzeta."
  },
  "10b51080bea5": {
   "en": "<strong>Domar Child Beer</strong>: A weak, mildly sweet and very nutritious beer meant for children. (Real-world comparison: <a href=\"https://en.wikipedia.org/wiki/Small_beer\" rel=\"noopener\">small beer</a>, the weak beer once drunk daily by children and adults alike.)",
@@ -151,10 +155,6 @@
   "en": "<strong>Growth:</strong> One bush gives ~1 kg of berries per harvest season.",
   "t": "<strong>Pertumbuhan:</strong> Satu semak memberi ~1 kg beri setiap musim tuai."
  },
- "21c2978be963": {
-  "en": "Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).",
-  "t": "Dibawa oleh Buhraies semasa mengusahakan seruan, kemudian diubah melalui antara muka jiwa mereka dan dicampur dengan spesies lain, sehingga setiap mutasi membunuhnya. Ia datang selepas Yabuca, tetapi ia nampaknya tidak begitu berjaya: ia sangat cerewet untuk ditanam di tanah ladang, dan rapuh walaupun di alam liar. Mungkin itu sebahagian sebab Buhraies mencipta persekitaran khas untuknya: pulau Endlessfog (lihat Endlessfog)."
- },
  "22ee8bfd082b": {
   "en": "<strong>Tastes like:</strong> Blood Oranges.",
   "t": "<strong>Rasa seperti:</strong> Oren Darah."
@@ -162,10 +162,6 @@
  "2304e6e254bf": {
   "en": "Greenbread Fruit",
   "t": "Buah Greenbread"
- },
- "23a22a6d0c0c": {
-  "en": "A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you.",
-  "t": "Buah tempatan dari hutan tebal dan kedua-dua pulau. Nama spesies purbanya hilang, jadi nama ini yang melekat, kerana ia lembut dan terus lalu dalam perut kau."
  },
  "256ff48a2483": {
   "en": "Black Sapphire tree: a leafless black tree with twisting branches, beside Harry.",
@@ -223,10 +219,6 @@
   "en": "Lolish Roots",
   "t": "Akar Lolish"
  },
- "2d2f23c3ef96": {
-  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is still the most popular and the hardiest; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas.",
-  "t": "Buah liar yang popular dalam kalangan pengembara, terkenal kerana bermutasi di alam liar menjadi varian baharu. Rasanya tidak seperti apa-apa lain di dunia ini, hampir seolah-olah ia bukan milik dunia itu. Buhraies menghidupkannya dengan kejuruteraan genetik, dan varieti utama yang mereka buat masih yang paling popular dan paling tahan lasak; yang kedua ialah Wood Yabuca. Banyak spesies wujud di alam liar, dan ada yang takut ia akhirnya akan menyingkirkan setiap buah kecuali Yabuca."
- },
  "2d335e785d0f": {
   "en": "<strong>Tastes like:</strong> Neutral, watery or mildly fresh.",
   "t": "<strong>Rasa seperti:</strong> Neutral, berair atau sedikit segar."
@@ -258,10 +250,6 @@
  "30ecc7ee77c3": {
   "en": "Gosutam",
   "t": "Gosutam"
- },
- "30f9503bb450": {
-  "en": "<strong>Growth:</strong> Fruits in the summer.",
-  "t": "<strong>Pertumbuhan:</strong> Berbuah pada musim panas."
  },
  "3203b1b33db2": {
   "en": "<strong>Carbey Flour</strong>: See Carbey.",
@@ -387,10 +375,6 @@
   "en": "<strong>Skills:</strong> Melt and Bleed (both when damaged).",
   "t": "<strong>Kemahiran:</strong> Melt dan Bleed (kedua-duanya apabila rosak)."
  },
- "466485e34c0b": {
-  "en": "<strong>Inspired by:</strong> Maracuja (passion fruit), but the fruit is ~2× bigger.",
-  "t": "<strong>Diilhamkan daripada:</strong> Markisa (buah passion), tetapi buahnya ~2× lebih besar."
- },
  "471d8e2249a3": {
   "en": "Cadioca is poisonous if eaten raw! One must soak it in a river for two days and then let it dry in the sun for three days before it can be used for cooking. How people discovered it? Pure hunger from back on Ganyrami days. The taste is pretty close to cassava, with most people consuming it either grounded and roasted into coarse grains or fried like fresh fries, but chunkier and with skin on for that extra crispy taste. The latter is a favorite across the four kingdoms, but they must pay a premium for transport from Freeish, where it is farmed intensively.",
   "t": "Cadioca beracun jika dimakan mentah! Seseorang mesti merendamnya di sungai selama dua hari dan kemudian menjemurnya di bawah matahari selama tiga hari sebelum boleh digunakan untuk memasak. Bagaimana orang menemuinya? Kelaparan semata-mata sejak zaman Ganyrami. Rasanya agak hampir dengan ubi kayu, dengan kebanyakan orang memakannya sama ada dikisar dan dipanggang menjadi butiran kasar atau digoreng seperti kentang goreng, tetapi lebih tebal dan berkulit untuk rasa yang lebih rangup. Yang kedua itu kegemaran di serata empat kerajaan, tetapi mereka perlu membayar lebih untuk pengangkutan dari Freeish, di mana ia diusahakan secara intensif."
@@ -427,10 +411,6 @@
   "en": "<strong>Interface:</strong> Tree.",
   "t": "<strong>Antara muka:</strong> Pokok."
  },
- "4aea4c6f3ad0": {
-  "en": "<strong>Tastes like:</strong> The shell is bitter; the fruit inside is milky caramel with earthy tones.",
-  "t": "<strong>Rasa seperti:</strong> Kulitnya pahit; buah di dalamnya karamel bersusu dengan nada rasa tanah."
- },
  "4b4f45ab2d53": {
   "en": "<strong>Inspired by:</strong> Coconut.",
   "t": "<strong>Diilhamkan daripada:</strong> Kelapa."
@@ -443,10 +423,6 @@
   "en": "<strong>Tastes like:</strong> Açaí: earthy and slightly bitter, like pomegranate mixed with strong dark chocolate.",
   "t": "<strong>Rasa seperti:</strong> Açaí: rasa tanah dan sedikit pahit, seperti delima bercampur coklat gelap yang pekat."
  },
- "4d2672e0d47a": {
-  "en": "<strong>Tastes like:</strong> Lettuce with black pepper, salt, garlic, onion and jalapeño.",
-  "t": "<strong>Rasa seperti:</strong> Salad dengan lada hitam, garam, bawang putih, bawang dan jalapeño."
- },
  "4d75f82a946c": {
   "en": "Tenderthrough",
   "t": "Tenderthrough"
@@ -454,10 +430,6 @@
  "4d78ec7d1178": {
   "en": "Roots",
   "t": "Akar"
- },
- "4d894879ab9d": {
-  "en": "<strong>Tastes like:</strong> Slightly sweet and fleshy, with carrot notes.",
-  "t": "<strong>Rasa seperti:</strong> Sedikit manis dan berisi, dengan nota lobak merah."
  },
  "4d8aee38d258": {
   "en": "Magina Flowers",
@@ -526,10 +498,6 @@
  "578c42cf3b94": {
   "en": "<strong>Inspired by:</strong> Mangosteen.",
   "t": "<strong>Diilhamkan daripada:</strong> Manggis."
- },
- "5790265cf726": {
-  "en": "<strong>Siguash Berries</strong>: Each bush has less fruit than a Gyut bush, so harvesting 1 kg of berries takes ~60 minutes. A staple good, used to set the value of the Balls currency. Each berry is about the size of a fingertip.",
-  "t": "<strong>Beri Siguash</strong>: Setiap semak ada kurang buah berbanding semak Gyut, jadi menuai 1 kg beri mengambil ~60 minit. Barangan ruji, digunakan untuk menetapkan nilai mata wang Bola. Setiap biji kira-kira sebesar hujung jari."
  },
  "58841083b43d": {
   "en": "Girdol: a tall spike of purple flowers with white bell-like blooms rising from spiky leaves.",
@@ -687,6 +655,10 @@
   "en": "Deep green inside, with rather metallic, shiny bark. It's an example of flora that somehow escaped Vraki and ended up in our world: the Buhraies were messing around with sending things into the soul realm, and that's how this tree made its way here. Trunk People love this tree!",
   "t": "Hijau pekat di dalam, dengan kulit kayu yang agak berkilat seperti logam. Ia contoh flora yang entah bagaimana terlepas dari Vraki dan berakhir di dunia kita: Buhraies bermain-main dengan menghantar benda ke alam jiwa, dan begitulah pokok ini sampai ke sini. Trunk People suka pokok ini!"
  },
+ "7489a62ad07e": {
+  "en": "Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog). As with Tenderthrough, it tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production.",
+  "t": "Dibawa masuk oleh Buhraies semasa mengusahakan pemanggilan, kemudian diubah melalui antara muka jiwa mereka dan dicampur dengan spesies lain, sehingga setiap mutasi membunuhnya. Ia datang selepas Yabuca, tetapi nampaknya tidak sejaya itu: ia sangat cerewet untuk ditanam di ladang, dan rapuh walaupun di alam liar. Mungkin sebahagiannya sebab itulah Buhraies mencipta persekitaran khas untuknya: pulau Endlessfog (lihat Endlessfog). Sama seperti Tenderthrough, rasanya jauh lebih sedap di Endlessfog, jadi orang sanggup bayar lebih untuknya, dan kelebihan bandingan rasmi ditetapkan untuk pengeluaran besar-besarannya."
+ },
  "74f803414b7b": {
   "en": "<strong>Growth:</strong> Several months.",
   "t": "<strong>Pertumbuhan:</strong> Beberapa bulan."
@@ -730,10 +702,6 @@
  "7acb0944473f": {
   "en": "<strong>Tastes like:</strong> Strawberry or raspberry.",
   "t": "<strong>Rasa seperti:</strong> Strawberi atau raspberi."
- },
- "7bb45a150f7b": {
-  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas.",
-  "t": "Buah liar yang popular dalam kalangan pengembara, terkenal kerana bermutasi di alam liar menjadi varian baharu. Rasanya tidak seperti apa-apa lain di dunia ini, hampir seolah-olah ia bukan milik dunia itu. Buhraies menghidupkannya dengan kejuruteraan genetik, dan varieti utama yang mereka buat ialah nenek moyang Jonabuca, kacukan moden yang kini paling popular; yang kedua ialah Wood Yabuca. Banyak spesies wujud di alam liar, dan ada yang takut ia akhirnya akan menyingkirkan setiap buah kecuali Yabuca."
  },
  "7c0cde09b7a0": {
   "en": "<strong>Man Beer</strong>: An incredibly strong beer.",
@@ -818,10 +786,6 @@
  "89f128d08f70": {
   "en": "Yabuca Fruit",
   "t": "Buah Yabuca"
- },
- "8a0cc6bcccbf": {
-  "en": "Brought over by the Buhraies while working on summoning, after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).",
-  "t": "Dibawa oleh Buhraies semasa mengusahakan seruan, selepas Yabuca, tetapi ia nampaknya tidak begitu berjaya: ia sangat cerewet untuk ditanam di tanah ladang, dan rapuh walaupun di alam liar. Mungkin itu sebahagian sebab Buhraies mencipta persekitaran khas untuknya: pulau Endlessfog (lihat Endlessfog)."
  },
  "8b159a087c00": {
   "en": "A wild plant often chewed like gum or used in teas and nari gels, with a calming effect. Set on fire, it smells strongly of weed. Nobody has figured out how to domesticate it yet. It's high in fiber and can be used for clothing.",
@@ -914,10 +878,6 @@
  "9889b8b563d8": {
   "en": "<strong>Habitat:</strong> Buried in the desert, closer to the transitional zones.",
   "t": "<strong>Habitat:</strong> Tertanam di padang pasir, lebih dekat dengan zon peralihan."
- },
- "98a95112463e": {
-  "en": "See Beasts -&gt; Hifuna People",
-  "t": "Lihat Makhluk Buas -&gt; Hifuna People"
  },
  "996642ed3eb7": {
   "en": "<strong>Tastes like:</strong> The seeds taste like black pepper mixed with cumin: more black pepper the older they get (deep wine), more cumin the younger they are (pink).",
@@ -1195,10 +1155,6 @@
   "en": "<strong>Tenderthrough Seed</strong>: Used to get rid of all kinds of worms and other ailments.",
   "t": "<strong>Biji Tenderthrough</strong>: Digunakan untuk membuang pelbagai jenis cacing dan penyakit lain."
  },
- "c2be6580f865": {
-  "en": "Carbey was annoying grass everyone hated it, at least until they discovered how tasty it is to mix it with water and yeast and then shove it in a wood stove. Farmed intensively in Freeish, like most other things, but some holdouts in Tolerideme insist their Carbey yields taste far better, specifically when used for spirits, despite it being much harder to cultivate over there. Carbey is another staple food Forway uses to establish the base value of a single pearl ball.",
-  "t": "Carbey dahulunya rumput menjengkelkan yang dibenci semua orang, sekurang-kurangnya sehingga mereka mendapati betapa sedapnya ia apabila dicampur dengan air dan yis lalu disumbat ke dalam dapur kayu. Diusahakan secara intensif di Freeish, seperti kebanyakan perkara lain, tetapi sesetengah yang masih berdegil di Tolerideme berkeras hasil Carbey mereka lebih sedap, khususnya apabila digunakan untuk minuman keras, walaupun ia jauh lebih sukar ditanam di sana. Carbey satu lagi makanan ruji yang digunakan Forway untuk menetapkan nilai asas satu bola pearl."
- },
  "c3e9d579f4af": {
   "en": "<strong>Growth:</strong> ~300 kg per acre (an acre here is 20 m × 200 m), which makes ~250 kg of flour.",
   "t": "<strong>Pertumbuhan:</strong> ~300 kg seekar (seekar di sini ialah 20 m × 200 m), yang menghasilkan ~250 kg tepung."
@@ -1235,6 +1191,10 @@
   "en": "Greenbread",
   "t": "Greenbread"
  },
+ "c9791e0459f6": {
+  "en": "<strong>Habitat:</strong> Primarily Endlessfog.",
+  "t": "<strong>Habitat:</strong> Terutamanya Endlessfog."
+ },
  "c9ec38441c16": {
   "en": "Rakuja",
   "t": "Rakuja"
@@ -1263,6 +1223,10 @@
   "en": "<strong>Interface:</strong> Black wood.",
   "t": "<strong>Antara muka:</strong> Black wood."
  },
+ "d3582f94acde": {
+  "en": "<strong>Habitat:</strong> The forests in the south.",
+  "t": "<strong>Habitat:</strong> Hutan-hutan di selatan."
+ },
  "d38c17c49dc5": {
   "en": "<strong>Tenderthrough Hard Juice</strong>: Fermented juice.",
   "t": "<strong>Jus Keras Tenderthrough</strong>: Jus yang ditapai."
@@ -1290,6 +1254,10 @@
  "d8907f78e340": {
   "en": "Tenderthrough Fruit",
   "t": "Buah Tenderthrough"
+ },
+ "d8b474065d4c": {
+  "en": "A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you. It tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production (see Economy › Comparative Advantage).",
+  "t": "Buah tempatan dari hutan tebal dan kedua-dua pulau. Nama spesies purbanya hilang, jadi nama ini yang melekat, kerana ia lembut dan terus lalu dalam perut kau. Rasanya jauh lebih sedap di Endlessfog, jadi orang sanggup bayar lebih untuknya, dan kelebihan bandingan rasmi ditetapkan untuk pengeluaran besar-besarannya (lihat Ekonomi › Kelebihan Bandingan)."
  },
  "d9198890ff1c": {
   "en": "<strong>Cadioca Coarse Flour</strong>: Eaten with all kinds of things. (Real-world comparison: farinha, the toasted cassava flour of Brazilian cooking.)",
@@ -1443,10 +1411,6 @@
   "en": "Domar Carbey is a version of Carbey created by one of the three smart sisters by crossbreeding with Wood People. It only grows in the Tolerideme region, as it is de facto the base of the Tolerideme economy. From spirits, food export, clothing, etc! Everything comes from Domar Carbey. The wheat itself tastes slightly cheesy, like parmesan, with a rich grain smell that gives an extra oompf to whatever you bake! Although it only goes well with desserts if you're talking about specific ones like Gyut bread or other deserts where it's on the citrusy spectrum. Something like creme brule, pudding, or anything with more yolk taste doesn't seem to work.",
   "t": "Domar Carbey ialah versi Carbey yang dicipta oleh salah seorang daripada tiga beradik perempuan yang bijak dengan mengacukkannya dengan Wood People. Ia hanya tumbuh di wilayah Tolerideme, kerana ia secara de facto asas ekonomi Tolerideme. Daripada minuman keras, eksport makanan, pakaian, dan lain-lain! Semuanya datang daripada Domar Carbey. Gandum itu sendiri berasa sedikit berkeju, seperti parmesan, dengan bau bijirin yang kaya yang memberi tolakan tambahan kepada apa sahaja yang kau bakar! Walaupun begitu, ia hanya sesuai dengan pencuci mulut jika kau bercakap tentang yang tertentu seperti roti Gyut atau pencuci mulut lain yang berada dalam spektrum sitrus. Sesuatu seperti creme brule, puding, atau apa sahaja yang lebih berasa kuning telur nampaknya tidak menjadi."
  },
- "f384b379f2b6": {
-  "en": "A version of Carbey that one of the three smart sisters created by crossbreeding it with Wood People. Used to make beer, bread and everything in between, and more nutritious and tastier than Carbey.",
-  "t": "Versi Carbey yang dicipta salah seorang daripada tiga beradik perempuan yang bijak dengan mengacukkannya dengan Wood People. Digunakan untuk membuat bir, roti dan segala di antaranya, dan lebih berkhasiat dan sedap daripada Carbey."
- },
  "f3a03e9ecd73": {
   "en": "Soul Tree",
   "t": "Soul Tree"
@@ -1494,6 +1458,10 @@
  "fdb2cfd851c3": {
   "en": "Highly sought after: a single small or medium tree can cost a whole sapphire, so it's been driven to near extinction. Some believe the Buhraies made it to screw with the Lishies, the humans hiding in the forest, or both. Some scientists believe it was a soul energy storage device instead, seeded around by the Buhraies for a full-force invasion that never happened, since it looks like a dead tree and soaks up soul energy from its surroundings. Today it's better known as black wood.",
   "t": "Sangat dicari: sepokok kecil atau sederhana boleh berharga sebiji sapphire, jadi ia hampir pupus. Ada yang percaya Buhraies membuatnya untuk mempermainkan Lishies, manusia yang bersembunyi di hutan, atau kedua-duanya. Sesetengah saintis percaya ia sebaliknya alat penyimpanan tenaga jiwa, ditanam di sana sini oleh Buhraies untuk pencerobohan habis-habisan yang tidak pernah berlaku, kerana ia kelihatan seperti pokok mati dan menyerap tenaga jiwa dari sekelilingnya. Hari ini ia lebih dikenali sebagai black wood."
+ },
+ "fdd281eaf296": {
+  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas. A wild breed grows in the desert too: a tough shell and a sour taste, but tons of water inside.",
+  "t": "Buah liar yang popular dalam kalangan pengembara, terkenal kerana bermutasi di alam liar menjadi varian baharu. Rasanya tidak sama dengan apa-apa lagi di dunia ini, seolah-olah ia bukan milik dunia itu. Buhraies menghidupkannya dengan kejuruteraan genetik, dan varieti utama yang mereka cipta ialah moyang Jonabuca, cantuman moden yang kini paling popular; yang kedua ialah Wood Yabuca. Banyak spesies wujud di alam liar, dan ada yang takut ia akhirnya akan menghimpit semua buah lain kecuali Yabuca. Baka liar juga tumbuh di padang pasir: kulit keras dan rasa masam, tetapi penuh air di dalamnya."
  },
  "fffedb3cfb35": {
   "en": "<strong>Inspired by:</strong> Açaí, but as a bush.",
