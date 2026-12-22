@@ -2602,7 +2602,7 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
   <p>© {CFG['author']}. Art by {' and '.join(CFG['artists'])}. <em>A Husband Out of This World</em> and #HusbandOutWorld are trademarks of {CFG['author']}. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
   Vraki typeface © 2024 Deovandski Skibinski Junior, https://husbandoutworld.com/ (<a href="/fonts/VRAKI-FONT-LICENSE.md">font license</a>).</p>
   <p>Monetized videos and posts about the series are welcome; other commercial use needs approval: <a href="https://www.linkedin.com/in/deovandski/">LinkedIn</a> or <a href="mailto:Deovandski@outlook.com">Deovandski@outlook.com</a>. <a href="{CFG['repo_url']}/blob/main/LICENSE.md#permissions-beyond-the-license">Permissions</a></p>
-  <p><span>This site was built with AI assistance from the author's originals.</span> <a href="/about/ai-disclosure/">AI disclosure</a> · <a href="{CFG['repo_url']}">GitHub</a> · <a href="/llms.txt">llms.txt</a> · <a href="{p.url if listed(p) else '/'}index.md">This page as Markdown</a></p>
+  <p><span>This site was built with AI assistance from the author's originals.</span> <a href="/about/ai-disclosure/">AI disclosure</a> · <a href="/tech-specs/">Tech Specs</a> · <a href="{CFG['repo_url']}">GitHub</a> · <a href="/llms.txt">llms.txt</a> · <a href="{p.url if listed(p) else '/'}index.md">This page as Markdown</a></p>
   <p class="ai-files">Full text for AI tools: <a href="/llms-full.txt">llms-full.txt</a> · <a href="/llms-full-bts.txt">llms-full-bts.txt</a> (spoilers)</p>
 </footer>
 <dialog id="spoiler-dialog" class="keep-latin">
@@ -2866,9 +2866,10 @@ def main():
         TIME_HUNKS = {x['name'] for x in hunks}
         tk_picture = {'src': info['thumb'], 'full': info['url'], 'w': w, 'h': h, 'alt': ALT.get(rel(pic), {}).get('alt', 'The Time Keeper')}
         tk_more = (T['more'], T['more_label']) if T.get('more') else None
-        TIME_KEEPER_HTML = time_keeper.time_keeper_html(hunks, tk_picture, T['dial'], start=T.get('start', 360), more=tk_more, words=heads)
+        tk_how = (T['how'], T['how_label']) if T.get('how') else None
+        TIME_KEEPER_HTML = time_keeper.time_keeper_html(hunks, tk_picture, T['dial'], start=T.get('start', 360), more=tk_more, words=heads, how=tk_how)
         # the same Time Keeper for other sites, under /data/ (#216: Deovandski.com, Sinoi the Fisherman, Vraki West March)
-        time_keeper.share(b.out, CFG['base_url'], hunks, tk_picture, T['dial'], start=T.get('start', 360), more=tk_more, words=heads,
+        time_keeper.share(b.out, CFG['base_url'], hunks, tk_picture, T['dial'], start=T.get('start', 360), more=tk_more, words=heads, how=tk_how,
                           langs=[(l['code'], i18n.load_meta(l['code']), i18n.load_store(l['code'])) for l in i18n.languages(CFG)],
                           source=f'{T["workbook"]} › {T.get("sheet", "UOM")}')
     if CFG.get('castle_mood'):
@@ -2876,6 +2877,7 @@ def main():
         import vraki_calendar  # its months and weekdays, from the same workbook sheet as the Vraki Calendar
         cm_months, cm_days, _ = vraki_calendar.spec(os.path.join(ROOT, C['workbook']), C.get('sheet', 'Gregorian Calendar Comparison'))
         cm_args = dict(colors=C['colors'], epoch=tuple(C['epoch']), more=(C['more'], C['more_label']) if C.get('more') else None,
+                       how=(C['how'], C['how_label']) if C.get('how') else None,
                        names=C.get('names'), bad_from=C.get('bad_from'))
         CASTLE_MOOD_HTML = castle_mood.castle_mood_html(cm_months, cm_days, layer=C.get('layer'), **cm_args)
         # the same meter for other sites, under /data/ (as the Time Keeper's, #216)
@@ -2899,6 +2901,8 @@ def main():
     b.build_about()
     b.build_playground()
     b.add(debug_page())
+    import tech_specs  # the Tech Specs page (tools/tech_specs.py, #485): after the other pages, so its page count is whole
+    tech_specs.build(b, sys.modules[__name__])
     b.build_search_page()
     b.build_404()
     b.media.process()
