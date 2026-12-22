@@ -15,6 +15,10 @@
   "en": "Bagarisa Fur Toothbrush",
   "t": "바가리사 털 칫솔"
  },
+ "03e94974fe71": {
+  "en": "Bait",
+  "t": "미끼"
+ },
  "040b31cd656b": {
   "en": "The antifreeze gel made with the sap of a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
   "t": "라쿠자 덩굴의 수액으로 만든 부동 젤(식물 &gt; 라쿠자, 그리고 잡동사니와 보물 &gt; 라쿠자 덩굴 참조). 덩굴은 추위를 느끼면 이것을 만들어서, 차가운 물에서 건진 덩굴에는 아직 조금 남아 있다."
@@ -55,6 +59,10 @@
   "en": "~5 Pearls",
   "t": "~5펄"
  },
+ "15af714f33bf": {
+  "en": "~8 Pearls for a Tier I dose (See Science - Nari Gels &gt; Rakuja Gel)",
+  "t": "I등급 한 회분에 ~8펄(과학 - 나리 젤 &gt; 라쿠자 젤 참조)"
+ },
  "160cf8514284": {
   "en": "Loose Fost Stone",
   "t": "굴러다니는 포스트 돌"
@@ -70,10 +78,6 @@
  "19ea17b6a2c4": {
   "en": "Jewelry. Sold to jewelers.",
   "t": "장신구. 보석상에게 팔린다."
- },
- "1a2ed0c8f120": {
-  "en": "<strong>Where there's none:</strong> people burn animal-fat torches, though not usually inside homes. Gandew and Sundeath use more torches than anywhere else, because they're far from where fost stones are mined.",
-  "t": "<strong>없는 곳에서는:</strong> 동물 기름 횃불을 태우지만, 보통 집 안에서는 쓰지 않는다. 간듀와 선데스는 포스트석을 캐는 곳에서 멀어서 다른 어디보다 횃불을 많이 쓴다."
  },
  "1a4af89b42c1": {
   "en": "Trinkets, or the glass of a hand-made Fost Lamp.",
@@ -259,10 +263,6 @@
   "en": "Writing Stick",
   "t": "필기 막대"
  },
- "4d80541c1dd4": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. It's lit by the salt and the water together, so a splash of ocean water is the quickest way to get one going, and, like the stone in water, a lit lamp keeps beasts away wherever it's carried.",
-  "t": "유리와 나무로 된 케이스에 위가 뚫려 있고, 그 안에 주먹만 한 포스트석이 들어 있다. 소금물에 닿으면 양초보다 밝게 빛난다(브라키에는 양초도 기름 램프도 없다). 주로 밤에 쓰면 돌은 1년쯤 간다. 크고 새 포스트 램프는 유난히 밝고(치과처럼) 애머시스트 한 줌만큼 비쌀 수 있어서, 평민에게는 부담스러운 값이다. 소금과 물이 함께 있어야 켜지므로, 바닷물을 조금 붓는 것이 가장 빨리 켜는 방법이고, 물속의 돌처럼 켜진 램프는 어디로 들고 가든 마수를 쫓아낸다."
- },
  "4e1b41ea022a": {
   "en": "None. A good story, and worth about nothing.",
   "t": "없음. 좋은 이야깃거리지만 값어치는 거의 없다."
@@ -335,10 +335,6 @@
   "en": "Seal Stamp",
   "t": "인장"
  },
- "59cb822763ff": {
-  "en": "15 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "이 페이지의 항목 15개는 <button class=\"linklike\" data-go-bts>비하인드</button>에서만 볼 수 있습니다."
- },
  "5b4142dffb38": {
   "en": "A charm against drowning, Freeish folk say.",
   "t": "프리이시 사람들 말로는 물에 빠지지 않는 부적이다."
@@ -355,17 +351,13 @@
   "en": "<strong>Wine/Mead Mug:</strong> gotta be fancy. Wood ~13 Pearls; Bone Wood ~16 Pearls; chitin ~23 Pearls; iron ~29 Pearls; steel ~2 Amethysts; gold ~3 Aquamarines.",
   "t": "<strong>와인/미드 잔:</strong> 좀 폼 나야지. 나무 ~13펄, 본 우드 ~16펄, 키틴 ~23펄, 철 ~29펄, 강철 ~애머시스트 2개, 금 ~아쿠아마린 3개."
  },
- "5d309fe9bcdc": {
-  "en": "It is a nari gel, so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science - Nari Gels).",
-  "t": "나리 젤이라서 어부가 직접 만들지는 않는다. 나리 젤 가게가 만들고, 손님이 덩굴을 가져오면 더 싸다(과학 › 나리 젤 참조)."
+ "5cb60df4286c": {
+  "en": "Bait. They draw the insect eaters: Hotasol, Karkoi, Trutawa and Rakili.",
+  "t": "미끼. 곤충을 먹는 물고기를 끌어들인다: 호타솔, 카르코이, 트루타와, 라킬리."
  },
  "5d70259efbb0": {
   "en": "Inks/Dyes",
   "t": "잉크/염료"
- },
- "5e49b52715ce": {
-  "en": "A stone found in the sediment of the Buhraies lake, on the Buhraies Plains, and all the way from Waterfall City to the Sanbi Kingdom. Closer to the ocean, the riverbed lights up where the rocks get too close to salt water. Fauna, and beasts especially, seem to avoid places where it lies underwater.",
-  "t": "부라이에스 평원의 부라이에스 호수 퇴적층에서, 그리고 워터폴 시에서 산비 왕국까지 내내 발견되는 돌. 바다에 가까운 곳에서는 바위가 소금물에 너무 가까이 닿는 강바닥이 빛난다. 동물, 특히 마수는 이 돌이 물속에 있는 곳을 피하는 듯하다."
  },
  "5f5a2affd95f": {
   "en": "A plain piece of charcoal ~0–2 Pearls; a charcoal stick ~7 Pearls; a refined charcoal stick ~30 Pearls",
@@ -398,6 +390,10 @@
  "66777a3566ad": {
   "en": "~10 Pearls a bottle",
   "t": "한 병에 ~10펄"
+ },
+ "66b67b5ad76f": {
+  "en": "Grubs",
+  "t": "굼벵이"
  },
  "680af4953640": {
   "en": "Jewelry, cheap but sellable.",
@@ -435,10 +431,6 @@
   "en": "The rarest find of all: someone's leather purse, lost to the water with the balls still inside.",
   "t": "가장 드문 발견: 볼이 든 채로 물에 빠진 누군가의 가죽 지갑."
  },
- "6e66ce3ceef2": {
-  "en": "53 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "이 페이지의 항목 53개는 <button class=\"linklike\" data-go-bts>비하인드</button>에서만 볼 수 있습니다."
- },
  "6e97b1eafd0e": {
   "en": "The materials and goods of Vraki, from natural resources like Fost Stone (a stone that lights up in salt water and keeps beasts away) and Bone Wood, to…",
   "t": "브라키의 재료와 물건. 포스트석(소금물에서 빛나고 마수를 쫓아내는 돌)과 본 우드 같은 천연 자원부터…"
@@ -458,6 +450,10 @@
  "7414e4da6d8b": {
   "en": "Natural and Crafted Resources (World Lore illustration)",
   "t": "천연 자원과 제작 자원 (세계관 삽화)"
+ },
+ "74f8c555e312": {
+  "en": "55 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "이 페이지의 항목 55개는 <button class=\"linklike\" data-go-bts>비하인드</button>에서만 볼 수 있습니다."
  },
  "756046544fb1": {
   "en": "Summary written by AI from the author's notes (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Natural and Crafted Resources.md</a>). <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
@@ -575,10 +571,6 @@
   "en": "Wood People wood is very durable, with a dark red color, and gives off a strong, woody musk when soaked (see <a href=\"/lore/beasts/#wood-people\">Wood People</a>).",
   "t": "우드 피플의 나무는 아주 튼튼하고, 짙은 붉은색이며, 물에 적시면 강한 나무 사향 냄새가 난다(<a href=\"/lore/beasts/#wood-people\">우드 피플</a> 참조)."
  },
- "923c9200e9e6": {
-  "en": "A Bread Plate (See Bread Plate/Bowl) that ended up in the water instead of with the poor.",
-  "t": "가난한 이들에게 가는 대신 물속에 들어간 빵 접시(빵 접시/그릇 참조)."
- },
  "929e5218c0e2": {
   "en": "Topiela skin (See Fauna &gt; Topiela), tanned and laced with braided rope into a waterproof pouch.",
   "t": "토피엘라 가죽(동물 › 토피엘라 참조)을 무두질해 꼰 밧줄로 꿰어 만든 방수 주머니."
@@ -639,10 +631,6 @@
   "en": "Natural &amp; Crafted Resources · #HusbandOutWorld",
   "t": "천연 자원과 가공품 · #HusbandOutWorld"
  },
- "9b4f3b06db02": {
-  "en": "54 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "이 페이지의 항목 54개는 <button class=\"linklike\" data-go-bts>비하인드</button>에서만 볼 수 있습니다."
- },
  "9cb39c0f7a1e": {
   "en": "Half-eaten Fish",
   "t": "반쯤 먹힌 물고기"
@@ -687,10 +675,6 @@
   "en": "Bone Wood",
   "t": "본 우드"
  },
- "a8e2ab930230": {
-  "en": "The antifreeze gel squeezed from a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
-  "t": "라쿠자 덩굴에서 짜낸 부동 젤(식물 › 라쿠자, 그리고 잡동사니와 보물 › 라쿠자 덩굴 참조). 덩굴은 추위를 느끼면 이것을 만들기 때문에, 차가운 물에서 건진 덩굴에는 아직 조금 남아 있다."
- },
  "a9600f9a93f3": {
   "en": "Everyone buys nari gels (See Science - Nari Gels), so their empty vials end up everywhere, the water included.",
   "t": "누구나 나리 젤을 사기 때문에(과학 › 나리 젤 참조), 빈 병은 물속까지 사방에 굴러다닌다."
@@ -702,10 +686,6 @@
  "aae8079e464c": {
   "en": "The wood of the Black Sapphire Tree, a rare lone tree found between Flatland and Forway that looks dead and soaks up Soul Energy from its surroundings (see <a href=\"/lore/flora/#black-sapphire-tree\">Black Sapphire Tree</a>). Dark and dense, it keeps Soul Energy from leaking like no other wood, even better than Soul Wood; it's used with nari stones, sigils and Soul Energy containers to keep the Soul Energy from leaking. A single small or medium tree can cost a whole sapphire. Black wood badges are given to city officials, kingdom representatives and embassy representatives.",
   "t": "플랫랜드와 포웨이 사이에서 발견되는, 죽은 것처럼 보이며 주변의 영혼 에너지를 빨아들이는 드문 홀로 선 나무, 블랙 사파이어 트리의 목재(<a href=\"/lore/flora/#black-sapphire-tree\">블랙 사파이어 트리</a> 참조). 어둡고 촘촘해서, 영혼 나무보다도 더, 어떤 나무보다도 영혼 에너지가 새지 않게 막는다. 영혼 에너지가 새지 않도록 나리석, 시질, 영혼 에너지 용기와 함께 쓴다. 작거나 중간 크기의 나무 한 그루가 사파이어 하나 값이다. 검은 나무 신분패는 도시 관리, 왕국 대표, 대사관 대표에게 준다."
- },
- "acf2e48ff225": {
-  "en": "~8 Pearls",
-  "t": "~8펄"
  },
  "ad4b77329ac7": {
   "en": "Two lengths of the Wood People's rubbery vine (See Junk &amp; Treasure &gt; Rubbery Vine), braided by hand into a stronger rope. Fishers braid it from vines they pull out of the water.",
@@ -790,6 +770,10 @@
  "bd7eac52298a": {
   "en": "Soul Wood ~22–102 Pearls; Black Wood ~62–158 Pearls (materials and shipping)",
   "t": "영혼 나무 ~22~102펄, 검은 나무 ~62~158펄(재료와 운송비)"
+ },
+ "bdad70d83119": {
+  "en": "Fat grubs and larvae dug from riverbanks and the forest floor, kept in a jar of wet moss. Sold by the jar in every town, and a forager turns them up on the road.",
+  "t": "강둑과 숲 바닥에서 파낸 통통한 굼벵이와 유충으로, 젖은 이끼를 채운 병에 담아 둔다. 모든 마을에서 병 단위로 팔고, 채집꾼은 길에서도 찾아낸다."
  },
  "be3b58cc65f3": {
   "en": "Old Boot",
@@ -926,10 +910,6 @@
  "dacd4599988d": {
   "en": "Scraps or bait. Worth very little.",
   "t": "찌꺼기나 미끼. 거의 값어치가 없다."
- },
- "db530238cd9e": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk.",
-  "t": "유리와 나무로 된 케이스에 위가 뚫려 있고, 그 안에 주먹만 한 포스트석이 들어 있다. 소금물에 닿으면 양초보다 밝게 빛난다(브라키에는 양초도 기름 램프도 없다). 주로 밤에 쓰면 돌은 1년쯤 간다. 크고 새 포스트 램프는 유난히 밝고(치과처럼) 애머시스트 한 줌만큼 비쌀 수 있어서, 평민에게는 부담스러운 값이다."
  },
  "df27099ccaf2": {
   "en": "~5 Pearls (soot)",
