@@ -15,10 +15,6 @@
   "en": "The <a href=\"https://llmstxt.org/\" rel=\"noopener\">llms.txt proposal</a>, for the AI-readable index",
   "t": "La <a href=\"https://llmstxt.org/\" rel=\"noopener\">propuesta llms.txt</a>, para el índice legible por IA"
  },
- "1fc1a617cc5f": {
-  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (originals stay untouched in Legacy, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
-  "t": "<strong>Decide un humano.</strong> Deovandski dirigió el trabajo, fijó las reglas (los originales se quedan intactos en Legacy y la web nunca inventa lore) y eligió qué entraba en cada commit. Si algo de la web contradice a Legacy, <strong>manda Legacy</strong>: abre una issue o envía un PR."
- },
  "20b6d42dfaea": {
   "en": "PRs are welcome, with or without AI help. If you used AI for a contribution, say so in the PR description and add a line to the table above.",
   "t": "Los PR son bienvenidos, con o sin ayuda de IA. Si usaste IA en una contribución, dilo en la descripción del PR y añade una línea a la tabla de arriba."
@@ -42,10 +38,6 @@
  "2d82a4b27a4b": {
   "en": "Contributing",
   "t": "Cómo contribuir"
- },
- "2d88e0a6c449": {
-  "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
-  "t": "Escrito por la IA siguiendo sus instrucciones directas. Cada entrada empareja una o dos líneas del borrador con sus comentarios (palabra por palabra) y su respuesta, anota lo que ya dice la lore del mundo, propone añadidos y deja constancia de su aprobación. Las líneas de la lore del mundo añadidas así aparecen en la sección «Applied» de cada entrada, no aquí."
  },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
@@ -155,10 +147,6 @@
   "en": "content/site.json",
   "t": "content/site.json"
  },
- "666710df8f45": {
-  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web.",
-  "t": "<strong>Ninguna imagen generada por IA.</strong> Todas las imágenes son arte ya existente de la serie. La IA solo redimensionó y convirtió copias para la web."
- },
  "66e75d6dafb0": {
   "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
   "t": "Las novelas publicadas, las notas de personajes del autor y sus decisiones (humano); su petición (#235) después de que una IA confundiera un gremio compartido con una familia."
@@ -178,10 +166,6 @@
  "6e603c820a22": {
   "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
   "t": "Se convirtió cada una de las 33 páginas publicadas de HTML a Markdown, palabra por palabra, con <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Las imágenes del blog apuntan al archivo correspondiente de Entre bastidores cuando las imágenes eran las mismas. La excepción: el epílogo del Vol 4 en <code>afterwords.md</code> es el texto final del próximo Vol 4, pegado exactamente como lo dio Deovandski."
- },
- "70e52c0d9602": {
-  "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, and his approval notes.",
-  "t": "Los comentarios de revisión de Deovandski sobre los borradores del Vol 4 del escritor fantasma, y sus notas de aprobación."
  },
  "761a90e6003f": {
   "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",
@@ -239,10 +223,6 @@
   "en": "<strong>Translated by the AI</strong> into each language in the Settings list, paragraph by paragraph, with <a href=\"tools/i18n.py\">tools/i18n.py</a>. The name spellings in each <code>glossary.json</code> follow the author's rule (by sound, never translated). Every translated page is labeled as AI-translated.",
   "t": "<strong>Traducido por la IA</strong> a cada idioma de la lista de Ajustes, párrafo a párrafo, con <a href=\"tools/i18n.py\">tools/i18n.py</a>. La grafía de los nombres en cada <code>glossary.json</code> sigue la regla del autor (según cómo suenan, nunca traducidos). Cada página traducida está señalada como traducida por IA."
  },
- "94cb765d473b": {
-  "en": "Moved them into this folder without editing them. The one exception: at Deovandski's request, the Vraki typeface license (<code>Logo and Font/LICENSE.md</code>) now names LinkedIn and email as the way to ask for commercial approval. Also at his request (\"Bypass due to content mod\", issue #79), two explicit pictures embedded in the story notes (Arc #2 and Arc #3, <code>[image4]</code> in each) were replaced with copies blurred by 50%. Also the World Lore additions Deovandski approved in <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (in the repo, each added line points back to its entry; the website leaves those pointers out).",
-  "t": "Los movió a esta carpeta sin editarlos. La única excepción: a petición de Deovandski, la licencia de la fuente Vraki (<code>Logo and Font/LICENSE.md</code>) ahora indica LinkedIn y el correo electrónico como vía para pedir la aprobación comercial. También a petición suya («Bypass due to content mod», issue #79), dos imágenes explícitas incrustadas en las notas de la historia (Arc #2 y Arc #3, <code>[image4]</code> en cada una) se sustituyeron por copias difuminadas al 50 %. También las adiciones a la lore del mundo que Deovandski aprobó en <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (en el repo, cada línea añadida remite a su entrada; la web omite esas referencias)."
- },
  "94f64ad638e3": {
   "en": "Written by the AI, for accessibility (see above).",
   "t": "Escrito por la IA, para la accesibilidad (ver arriba)."
@@ -286,10 +266,6 @@
  "a3d5c50e1eed": {
   "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
   "t": "<strong>Borrador de la IA, con sus cambios.</strong> Los contornos son datos que la página dibuja sobre el mapa del mundo sin cambios, no una imagen nueva: los lagos y ríos se trazaron siguiendo el agua del mapa por su color, los límites del mar son líneas rectas a medio camino entre regiones, y los Lagos de Hifuna son una zona que él describió. El Mar de Tolerideme, la Bahía de Freeish, los Estanques de Midridge y los Lagos de Hifuna son nombres suyos; los demás nombres que el lore aún no tenía, los límites y las bandas Hash fueron propuestas de la IA, que él aprobó el 2026-12-06 con cambios (Brazo de Aldemeri, cuatro bandas movidas). Sus respuestas están en <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>."
- },
- "a4c92bca57be": {
-  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
-  "t": "<strong>La historia y el mundo son obra humana.</strong> La light novel, las notas de la historia, la Lore del mundo, las hojas de cálculo, la fuente Vraki y el blog antiguo son de Deovandski Skibinski Junior, y las ilustraciones son de las artistas de la serie, <strong>Mitsukiven</strong> y <strong>Feiourm</strong>. Todo ello está, sin cambios, en la carpeta <a href=\"Legacy\">Legacy</a>."
  },
  "a650240a0c40": {
   "en": "Everything above.",
@@ -407,8 +383,16 @@
   "en": "Legacy/Behind The Scenes",
   "t": "Legacy/Behind The Scenes"
  },
+ "fa0d13a609e7": {
+  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives in the <a href=\"Legacy\">Legacy</a> folder, which changes only at his word (see the Legacy rows below).",
+  "t": "<strong>La historia y el mundo están hechos por humanos.</strong> La light novel, las notas de la historia, el Lore del mundo, las hojas de cálculo, la fuente Vraki y el antiguo blog son de Deovandski Skibinski Junior, y las ilustraciones son de los artistas de la serie, <strong>Mitsukiven</strong> y <strong>Feiourm</strong>. Todo ello vive en la carpeta <a href=\"Legacy\">Legacy</a>, que solo cambia cuando él lo dice (mira las filas de Legacy más abajo)."
+ },
  "fc8a209e30ee": {
   "en": "<strong>Designed and coded by the AI:</strong> the layout and look, the Public and Behind The Scenes layers and the spoiler warning, dark and light themes, text size, Vraki mode, search, the glossary, the gallery, the chapter reader and the lightbox. The website's own text (menus, buttons, notices) is AI-written.",
   "t": "<strong>Diseñado y programado por la IA:</strong> el diseño y el aspecto, las capas Pública y Entre bastidores y el aviso de spoilers, los temas oscuro y claro, el tamaño del texto, el modo Vraki, la búsqueda, el glosario, la galería, el lector de capítulos y el visor de imágenes. El propio texto de la web (menús, botones, avisos) está escrito por IA."
+ },
+ "febab47a787c": {
+  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (the originals in Legacy change only at his word, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
+  "t": "<strong>Decide un humano.</strong> Deovandski dirigió el trabajo, fijó las reglas (los originales de Legacy solo cambian cuando él lo dice, y la web nunca se inventa lore) y eligió lo que se subía. Si algo de la web contradice a Legacy, <strong>gana Legacy</strong>: por favor, abre una issue o envía un PR."
  }
 }

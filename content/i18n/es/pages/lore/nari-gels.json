@@ -19,6 +19,10 @@
   "en": "A wide range of nari gels covers most poisons, and body and mental status changes: from swapping your eyeballs for those of someone with better vision, to turning yourself completely into a Big Winga so you can soar the skies freely! Because they're tiered, the difference between smoothing your skin and melting it off (as you suffer the worst imaginable pain and scream for someone to end your life) can be just three scoops.",
   "t": "Una amplia gama de geles nari cubre casi todos los venenos, y los cambios del estado físico y mental: desde cambiarte los globos oculares por los de alguien con mejor vista, ¡hasta convertirte por completo en una Big Winga para surcar los cielos a tus anchas! Como van por niveles, la diferencia entre suavizarte la piel y derretírtela (mientras sufres el peor dolor imaginable y gritas para que alguien acabe con tu vida) pueden ser solo tres cucharadas."
  },
+ "03cb3cf1aba9": {
+  "en": "Swallowed, the belly and chest glow through the skin at dusk and at night, like a courting Hotasol, lighting the water around a swimmer. The glow can't be put out, and it draws the fish that eat Hotasol, and bigger hunters too.",
+  "t": "Tragado, el vientre y el pecho brillan a través de la piel al atardecer y de noche, como un Hotasol en celo, iluminando el agua alrededor de quien nada. El brillo no se puede apagar, y atrae a los peces que comen Hotasol, y también a cazadores más grandes."
+ },
  "040de5acff43": {
   "en": "Removes hair, pimples, blackheads and so on, along with tattoos.",
   "t": "Elimina el vello, los granos, los puntos negros y demás, junto con los tatuajes."
@@ -95,10 +99,6 @@
   "en": "Feet turn into hooves. Water-walking for heavier bodies (Darfaries).",
   "t": "Los pies se convierten en cascos. Caminar sobre el agua para cuerpos más pesados (Darfaries)."
  },
- "136ea0eb8a13": {
-  "en": "<strong>Inventor:</strong> Someone in Tolerideme, around 140 B.G.",
-  "t": "<strong>Inventor:</strong> alguien de Tolerideme, hacia el 140 B.G."
- },
  "141509960bce": {
   "en": "<strong>Cost:</strong> 35–105 Pearls for ~200 g.",
   "t": "<strong>Coste:</strong> 35–105 Pearls por ~200 g."
@@ -151,6 +151,10 @@
   "en": "Makes you puke, melts hair, and can cause skin irritation.",
   "t": "Te hace vomitar, derrite el pelo, y puede irritar la piel."
  },
+ "21e5280b582e": {
+  "en": "Rubbed on the hands, they glow yellow through the night, enough to tie a knot, bait a hook or read a chart without a lamp. The skin there stays faintly yellow by day.",
+  "t": "Frotado en las manos, estas brillan amarillo toda la noche, lo bastante para hacer un nudo, cebar un anzuelo o leer una carta náutica sin lámpara. La piel de ahí se queda ligeramente amarilla de día."
+ },
  "21fabae5d2d6": {
   "en": "<strong>Subversions:</strong> How good the perception is, how well the brain adapts to it, etc. Gabiro helped make it more sensitive for Bagarisas.",
   "t": "<strong>Variantes:</strong> lo buena que es la percepción, lo bien que se adapta el cerebro a ella, etc. Gabiro ayudó a hacerlo más sensible para las Bagarisas."
@@ -166,10 +170,6 @@
  "2404380f429c": {
   "en": "<strong>Inventor:</strong> Eori, in 1039 A.G.",
   "t": "<strong>Inventor:</strong> Eori, en el 1039 A.G."
- },
- "2472662902a3": {
-  "en": "Molten Nari worm shells mixed with tons of ground Nari stone and sweet lake water. It serves as an antidote or reset to cleanse any effects caused by this interface on the body. As you drink it, you can feel a particular gasification reaction in your mouth, going down your throat and continuing on your stomach. The bubbly feeling disappears once it finishes reacting with the salt in the body and resetting and restoring your current flesh genes to match your soul genes—albeit the restoring part is not as efficient as Body Restore from the Darfaries Interface.",
-  "t": "Caparazones fundidos de Nari worm mezclados con toneladas de piedra nari molida y agua de Sweet Lake. Sirve como antídoto o como reinicio para limpiar cualquier efecto que esta interfaz haya causado en el cuerpo. Al beberlo, notas una curiosa reacción de gasificación en la boca, que baja por la garganta y sigue en el estómago. La sensación burbujeante desaparece cuando termina de reaccionar con la sal del cuerpo, reiniciando y restaurando tus genes de la carne actuales para que coincidan con tus genes del alma, aunque la parte de la restauración no es tan eficaz como el Body Restore de la Interfaz Darfaries."
  },
  "24e3581f6b52": {
   "en": "Perfect water breathing. Scaly skin as a side effect. Can't stay still: has to keep swimming to breathe, like a shark. Unable to breathe air.",
@@ -198,6 +198,10 @@
  "29151552823d": {
   "en": "Hair transforms into feathers. Not full body coverage.",
   "t": "El pelo se transforma en plumas. No cubre todo el cuerpo."
+ },
+ "2a1c2ba2be96": {
+  "en": "<strong>Usage:</strong> Rubbed on a lure, it glows like a courting Hotasol. At dusk and at night, the fish that eat Hotasol follow the glow straight to the hook: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa.",
+  "t": "<strong>Uso:</strong> Frotado en un señuelo, brilla como un Hotasol en celo. Al atardecer y de noche, los peces que comen Hotasol siguen el brillo directos al anzuelo: Fihi, Luchuka, Rusiara, Botoruka y Tarukapa."
  },
  "2cd0e89b7bae": {
   "en": "A lot of folds. Skin becomes irritated. Moving becomes harder, and the moistness will make noises that remove the benefit of not breathing. The sagging skin hurts, and breath is hard and noisy as the inside of the mouth and throat gets saggy too. Body heat is lost at a higher rate.",
@@ -234,6 +238,10 @@
  "30f55e80df6d": {
   "en": "Death.",
   "t": "Muerte."
+ },
+ "31390049048f": {
+  "en": "Made from ground nari mixed with Hotasol glow, the belly paste a courting Hotasol lights the shallows with. A Nari Gel shop makes it, for less when the customer brings the glow.",
+  "t": "Hecho de nari molido mezclado con brillo de Hotasol, la pasta del vientre con la que un Hotasol en celo ilumina las aguas someras. Lo hace una tienda de geles nari, más barato si el cliente trae el brillo."
  },
  "314d14616c01": {
   "en": "Not filled in yet.",
@@ -571,6 +579,10 @@
   "en": "<strong>Subversions:</strong> Poison control, flush-out capabilities, acidic control, etc. Making you puke instead of giving you diarrhea.",
   "t": "<strong>Variantes:</strong> control de venenos, capacidad de limpieza, control de la acidez, etc. Hacerte vomitar en vez de darte diarrea."
  },
+ "73b9c54143ec": {
+  "en": "<strong>Cost:</strong> about 6 Pearls for a Tier I dose.",
+  "t": "<strong>Coste:</strong> unas 6 Pearls por una dosis de Nivel I."
+ },
  "74c75b21c5f7": {
   "en": "Mixing Cruro's hair and skin will give a nari gel that, depending on how much is consumed, will provide you with something as simple as thicker greenish skin to a scaly lizardy skin that hampers agility. At least mosquito bites will be a thing of the past. Some subversions exist where it doesn’t tinge your skin green.",
   "t": "Mezclar pelo y piel de Cruro da un gel nari que, según cuánto se consuma, te dará desde algo tan simple como una piel más gruesa y verdosa hasta una piel escamosa de lagarto que resta agilidad. Al menos las picaduras de mosquito serán cosa del pasado. Existen algunas subversiones que no te tiñen la piel de verde."
@@ -579,13 +591,13 @@
   "en": "Reddish skin. ~1 min.",
   "t": "Piel rojiza. ~1 min."
  },
+ "76eff5faa86d": {
+  "en": "<strong>Inventor:</strong> A fisherman, but nobody knows exactly where: many stories tell of many fishermen inventing it.",
+  "t": "<strong>Inventor:</strong> Un pescador, pero nadie sabe exactamente dónde: muchas historias hablan de muchos pescadores que lo inventaron."
+ },
  "784a3ce6a617": {
   "en": "Sayna hearing. Some people find it impossible: their brains can't cope with the overstimulation. Sometimes, using it with Time Slower might help.",
   "t": "Oído de Sayna. A algunas personas les resulta imposible: su cerebro no soporta la sobreestimulación. A veces, usarlo con Time Slower puede ayudar."
- },
- "78979fedba76": {
-  "en": "Perfect water breathing. Scaly skin as a side effect. Can stay still and breathe underwater. Unable to breathe air. The person has to keep swimming to breathe.",
-  "t": "Respiración perfecta en el agua. Piel escamosa como efecto secundario. Puede quedarse quieto y respirar bajo el agua. Incapaz de respirar aire. La persona tiene que seguir nadando para respirar."
  },
  "7a45ab0ee9af": {
   "en": "Swallowed, the chest and limbs shrug off cold water: a person can swim in winter water for a while. Lips and nails turn yellow.",
@@ -887,10 +899,6 @@
   "en": "Nari Refresher nari gel: a corked jar holding dark-blue gel with crystal shards.",
   "t": "Gel nari Nari Refresher: un tarro con corcho con gel azul oscuro y esquirlas de cristal."
  },
- "b3941abb6036": {
-  "en": "Molten nari shells mixed with tons of ground nari stone and sweet lake water. It reacts upon drinking due to the salt in the human body.",
-  "t": "Caparazones de nari fundidos mezclados con muchísima piedra nari molida y agua de sweet lake. Reacciona al beberlo por la sal del cuerpo humano."
- },
  "b3f2780e3dc7": {
   "en": "<strong>Cost:</strong> 55–75 Pearls for ~200 g.",
   "t": "<strong>Coste:</strong> 55–75 Pearls por ~200 g."
@@ -906,6 +914,10 @@
  "b68199eddfa4": {
   "en": "<strong>Subversions:</strong> How powerful the sex drive is, and how the penis changes without turning into an Egua's.",
   "t": "<strong>Variantes:</strong> lo potente que es el deseo sexual, y cómo cambia el pene sin convertirse en el de una Egua."
+ },
+ "b86278c86ccb": {
+  "en": "<strong>Subversions:</strong> Since it was invented many times over, there are many, many different subversions, from how big it glows to the type of light.",
+  "t": "<strong>Variantes:</strong> Como se inventó muchas veces, hay muchísimas variantes distintas, desde cuánto brilla hasta el tipo de luz."
  },
  "b940f2efc60a": {
   "en": "Smooths out the skin and complexion.",
@@ -958,10 +970,6 @@
  "c16b6bb8956b": {
   "en": "<strong>Inventor:</strong> Hunters, at some point during B.G.",
   "t": "<strong>Inventor:</strong> los cazadores, en algún momento durante el B.G."
- },
- "c1723dd02015": {
-  "en": "Fake Skin (or Fake Eye or another body part)",
-  "t": "Fake Skin (o Fake Eye u otra parte del cuerpo)"
  },
  "c1ff7b2a797d": {
   "en": "Improved vision, or worsened depending on the eyeball used. Eyes are darkened to appear like a Wozen’s eyes.",
@@ -1035,6 +1043,10 @@
   "en": "<strong>Subversions:</strong> Skin does not turn green, facial changes are avoided, and muscle strength is not affected.",
   "t": "<strong>Variantes:</strong> la piel no se vuelve verde, se evitan los cambios faciales, y la fuerza muscular no se ve afectada."
  },
+ "ced9273ce091": {
+  "en": "Lure Glow Gel",
+  "t": "Lure Glow Gel"
+ },
  "d029dd1bb9d9": {
   "en": "Made from ground Nari with Wozen nose and whiskers. It's a simple but effective nari gel, also officially known as one of the first nari gels ever created at some point during BG (Before Ganyrami's fall.) Still, customizations do exist, such as creating spatial reasoning of the smells, preventing brain overload by narrowing the range, or tampering with the sensitivity, usually done to find a specific someone or something. Other customizations cost a lot more; in exchange, your brain becomes fully adapted to the flood of info the Wozen nose can pick up, making you a formidable predator. Whether you go cheap or expensive, you must be careful as you can become too sensitive to things like perfume that can cause you to have nosebleeds, be sickened, vomit, or even go into comatose.",
   "t": "Hecho de Nari molido con nariz y bigotes de Wozen. Es un gel nari sencillo pero eficaz, también conocido oficialmente como uno de los primeros geles nari que se crearon, en algún momento del BG (Before Ganyrami’s fall.) Aun así, existen personalizaciones, como crear un razonamiento espacial de los olores, evitar que el cerebro se sature estrechando el alcance o ajustar la sensibilidad, normalmente para encontrar a alguien o algo concreto. Otras personalizaciones cuestan mucho más; a cambio, tu cerebro se adapta por completo a la avalancha de información que capta la nariz de Wozen, lo que te convierte en un depredador formidable. Elijas lo barato o lo caro, tienes que tener cuidado, porque podrías volverte demasiado sensible a cosas como el perfume, que pueden hacerte sangrar por la nariz, marearte, vomitar o incluso entrar en coma."
@@ -1058,6 +1070,10 @@
  "d24cbb02fceb": {
   "en": "Antidote for Tier II changes.",
   "t": "Antídoto para los cambios de Nivel II."
+ },
+ "d42b32a646c6": {
+  "en": "Rubbed on a lure, it glows yellow through the night.",
+  "t": "Frotado en un señuelo, brilla amarillo toda la noche."
  },
  "d591e3cddd52": {
   "en": "Hair grows around the feet. Water-walking for heavier bodies (humans).",
@@ -1238,6 +1254,10 @@
  "f7bb797911e5": {
   "en": "Made from ground nari with Soul wood seeds mixed with cocona water. Most versions don't grind the seeds, so they're released slowly in the body. (Its taste is in Fauna.) It's legal: anyone can buy it at the nari shops across towns, and it's free for kingdom back-office staff. It's like a powerful nicotine. (See World Lore Q&amp;A › Vol 4 Draft 2, Q14.)",
   "t": "Se hace con nari molido con semillas de Soul wood mezcladas con agua de cocona. La mayoría de las versiones no muelen las semillas, para que se liberen poco a poco en el cuerpo. (Su sabor está en Fauna.) Es legal: cualquiera puede comprarlo en las tiendas de nari de los pueblos, y es gratis para el personal administrativo de los reinos. Es como una nicotina potente. (Ver World Lore Q&amp;A › Vol 4 Draft 2, Q14.)"
+ },
+ "f85e4eada273": {
+  "en": "The whole body glows yellow for about a day, bright enough to light a boat's deck or the shallows around it. Anything that hunts by sight at night finds the person: every predator in the river follows the glow straight to dinner.",
+  "t": "Todo el cuerpo brilla amarillo durante más o menos un día, lo bastante fuerte para iluminar la cubierta de un barco o las aguas someras a su alrededor. Cualquier cosa que cace con la vista de noche encuentra a la persona: todos los depredadores del río siguen el brillo directos a la cena."
  },
  "f8c91c2820f2": {
   "en": "Lets you sense the Soul Energy of creatures themselves.",
