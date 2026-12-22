@@ -88,6 +88,8 @@
   {"id": "minala", "name": "Minala", "kind": "village", "x": 1410, "y": 932},
   {"id": "rebula", "name": "Rebula", "kind": "village", "x": 1475, "y": 986},
   {"id": "midridge", "name": "Midridge", "kind": "village", "x": 952, "y": 1239},
+  {"id": "byblood", "name": "Byblood", "kind": "village", "x": 437, "y": 1545, "lore": "/lore/cities/#sweetlake"},
+  {"id": "bysun", "name": "Bysun", "kind": "village", "x": 334, "y": 1368, "lore": "/lore/cities/#sweetlake"},
   {"id": "blue-wozen-den", "name": "Blue Wozen Den", "kind": "poi", "x": 1516, "y": 864},
   {"id": "magina-farm", "name": "Magina Farm", "kind": "poi", "x": 1449, "y": 956},
   {"id": "bagarisa-hut", "name": "Bagarisa Hut", "kind": "poi", "x": 1425, "y": 778},
@@ -655,7 +657,9 @@
   {"id": 285, "x": 177, "y": 309, "look": "yellow", "art": "not drawn: it was added 2026-12-21 for the lane to Sunland (#471), out of Gandew's south-west side, straight north-west off the map; drawn by the map's code from this file, like every circle (World Lore Q&A › World Map, M26)"},
   {"id": 286, "x": 124, "y": 256, "look": "yellow", "art": "not drawn: it was added 2026-12-21 for the lane to Sunland (#471), out of Gandew's south-west side, straight north-west off the map; drawn by the map's code from this file, like every circle (World Lore Q&A › World Map, M26)"},
   {"id": 287, "x": 71, "y": 203, "look": "yellow", "art": "not drawn: it was added 2026-12-21 for the lane to Sunland (#471), out of Gandew's south-west side, straight north-west off the map; drawn by the map's code from this file, like every circle (World Lore Q&A › World Map, M26)"},
-  {"id": 288, "x": 18, "y": 150, "look": "yellow", "art": "not drawn: it was added 2026-12-21 for the lane to Sunland (#471), out of Gandew's south-west side, straight north-west off the map; drawn by the map's code from this file, like every circle (World Lore Q&A › World Map, M26)"}
+  {"id": 288, "x": 18, "y": 150, "look": "yellow", "art": "not drawn: it was added 2026-12-21 for the lane to Sunland (#471), out of Gandew's south-west side, straight north-west off the map; drawn by the map's code from this file, like every circle (World Lore Q&A › World Map, M26)"},
+  {"id": 289, "x": 383, "y": 1526, "look": "deep blue", "art": "not drawn: it was added 2026-12-22 for Byblood's boat crossing to the Sweetlake islands (#487), west over the lake from Byblood to the island's east shore; drawn by the map's code from this file, like every circle (World Lore Q&A › World Map, M27)"},
+  {"id": 290, "x": 292, "y": 1530, "look": "deep blue", "art": "not drawn: it was added 2026-12-22 for Byblood's boat crossing to the Sweetlake islands (#487), west over the lake from Byblood to the island's east shore; drawn by the map's code from this file, like every circle (World Lore Q&A › World Map, M27)"}
  ],
  "routes": [
   {"from": "forway", "to": "sanbi", "circles": 6, "look": "cyan", "table": "Forway Plains & Roads", "ids": [112, 113, 114, 115, 124, 125]},
@@ -701,7 +705,8 @@
   {"from": "sandwich", "to": "triangle", "circles": 8, "look": "deep blue", "table": "Village roads (2026-12-19)", "ids": [268, 221, 229, 238, 241, 244, 248, 269]},
   {"from": "deltacross", "to": "minala", "circles": 3, "look": "deep blue, up the river", "table": "Village roads (2026-12-19)", "ids": [270, 271, 272]},
   {"from": "minala", "to": "fork-point", "circles": 3, "look": "deep blue, up the river", "table": "Village roads (2026-12-19)", "ids": [273, 274, 275]},
-  {"from": "fork-point", "to": "forway", "circles": 1, "look": "grey", "table": "Village roads (2026-12-19)", "ids": [111]}
+  {"from": "fork-point", "to": "forway", "circles": 1, "look": "grey", "table": "Village roads (2026-12-19)", "ids": [111]},
+  {"from": "byblood", "to": "sweetlake", "circles": 2, "look": "deep blue across SweetLake", "table": "Village roads (2026-12-22)", "ids": [289, 290]}
  ],
  "lanes": [
   {"from": "tastyleaf", "to": "newland", "heading": "east, toward Newland", "circles": 7, "ids": [17, 18, 23, 31, 32, 33, 40]},
@@ -710,7 +715,7 @@
   {"from": "freeish", "to": "whiteland", "heading": "south-west, along the coast", "circles": 8, "ids": [224, 264, 239, 242, 249, 257, 259, 261]},
   {"from": "sweetlake", "to": "woodland", "heading": "west", "circles": 2, "ids": [215, 214]},
   {"from": null, "heading": "south from the Sanbi to Endlessfog lane, where it meets the Triangle lane; it ends in open sea", "circles": 11, "ids": [172, 189, 194, 200, 212, 221, 229, 238, 241, 244, 248]},
-  {"from": null, "to": "woodland", "heading": "south-west from circle 216 on the Sweetlake to Blood road, along the lake's south shore, then straight south-west", "circles": 10, "ids": [216, 276, 277, 278, 279, 280, 281, 282, 283, 284]},
+  {"from": "byblood", "to": "woodland", "heading": "south-west, by circle 216 on the Sweetlake to Blood road, along the lake's south shore, then straight south-west", "circles": 10, "ids": [216, 276, 277, 278, 279, 280, 281, 282, 283, 284]},
   {"from": "gandew", "to": "sunland", "heading": "north-west, out of Gandew's south-west side", "circles": 4, "ids": [285, 286, 287, 288]}
  ],
  "distances": [
@@ -856,7 +861,8 @@
    "265": [1, 1], "266": [1, 1], "267": [2, 1], "268": [2, 1], "269": [2, 1],
    "270": [2, 1], "271": [2, 1], "272": [2, 1], "273": [2, 1], "274": [2, 1], "275": [2, 1],
    "276": [2, 2], "277": [2, 2], "278": [2, 2], "279": [2, 2], "280": [2, 2], "281": [2, 2], "282": [2, 2], "283": [2, 2], "284": [2, 2],
-   "285": [1, 3], "286": [1, 3], "287": [1, 3], "288": [1, 3]
+   "285": [1, 3], "286": [1, 3], "287": [1, 3], "288": [1, 3],
+   "289": [2, 2], "290": [2, 2]
   },
   "hash": {
    "_about": "Danger types › Hash (issue #435): the Hash band (1 Most to 5 Rarest, the water's bands and colours) on water and land. The build works it out: water keeps its region's band; land takes the band of its nearest water, measured over land, never across a barrier or a terrain edge; a water region shapes only its own side of a closed barrier (the side where most of it lies, so Fost Run stays below Tolerideme's cliffs); a zone is ground the author ruled a band for; places and circles listed here are his rulings, carried over from the beasts levels (Low is band 4, Watch out band 3). Barriers, terrain and zones are internal: never drawn on the site. The published copy (/data/world-map.json) adds 'bands', every city's and road circle's band as worked out. Recorded in World Lore Q&A › Factions and Danger Types, H1 to H4.",
@@ -906,7 +912,8 @@
   "The X/Y of the places to sleep (issue #176) are the AI's placing against the map art (World Lore Q&A › Places to Sleep, P4): the author's to confirm or move. Two are guesses the lore does not settle: Mud Hole Hostel (the Great Cluster is not on the map) and Fish Gut Hostel (placed beside Fish Gut Triage, itself a first pass, issue #218).",
   "The X/Y of the Sanbi places added for issue #218 (Miirin's cookery, Old Wharf, Ungandy's factory, Fish Gut Triage, Shaved Bagarisa) and Half-Cruros's new spot are the AI's first pass from the lore's words (World Lore Q&A › World Map, M18): the author's to confirm or move. Half-Cruros has no number on the city map for now: the lore's #6 is its place in the Guilds list, and the map's 6 is Miirin's cookery.",
   "The X/Y of Sanbi East (2500, 977), Dead Fish (2500, 957) and Green Sea (2511, 974), moved to follow Vol 3's signpost (issue #278, World Lore Q&A › World Map, M20), are the AI's first pass: the author's to confirm or move with the X/Y picker if the villages sit elsewhere on the art.",
-  "The Sanbi landmarks' positions on the Sanbi city map ('cx', 'cy', issue #219) are a first pass: a straight fit of the tracking map's freehand copy of the streets onto the city picture, which lands points about 90 px off on average. The author's to confirm or move with the city map's X/Y picker."
+  "The Sanbi landmarks' positions on the Sanbi city map ('cx', 'cy', issue #219) are a first pass: a straight fit of the tracking map's freehand copy of the streets onto the city picture, which lands points about 90 px off on average. The author's to confirm or move with the city map's X/Y picker.",
+  "Byblood's boat crossing to the Sweetlake islands (issue #487, World Lore Q&A › World Map, M27): its 2 circles (289 and 290, west over the lake from Byblood to the island's east shore) are the AI's drawing, the author's to rule or move. And the Sweetlake to Blood road still crosses by Bysun (201, 195, 191, 202, 207, 216, 217, 222: 8 circles); by Byblood it would be 290, 289, 216, 217, 222 (5). Whether that road should cross by Byblood, or keep both crossings as two roads, is his to rule; neither road changes until he does."
  ],
  "decided": [
   "2026-12-06, Deovandski (World Lore Q&A › World Map): the page is the Interactive World Map; the economic regions layer stays, off by default; the 'pop 22,000' label off the GIMP canvas is left out; Tolerideme is 70,000;",
@@ -925,6 +932,8 @@
   "2026-12-19, Deovandski (World Lore Q&A › World Map, M23; GitHub issue #429): Sandwich is a village, so players don't pick the road but the destination: the road south past Sandwich is how Triangle reaches Sandwich, and Triangle to Sandwich is its own village road of 8 circles (269, 248, 244, 241, 238, 229, 221, 268; 258 not counted). The circles are drawn by code from this file, their source of truth; the hand-drawn circles on the map's art are no longer relied on.",
   "2026-12-19, Deovandski (World Lore Q&A › World Map, M24; GitHub issue #447): every waterway is deep blue, with blue circle numbers, \"since some roads do use gray as well\"; a road that used blue (Forway to Sanbi) is cyan. The water parts of roads are his to name (Sanbi Coast & Swamps, the routes by Waterfall, Lukewarm Lake, SweetLake, into Deltacross). New boat lanes on the rivers, 3 circles each: Deltacross to Minala (270, 271, 272) and Minala to Fork Point (273, 274, 275), bandits 2 and nature 1; Fork Point to Forway is a road of 1 circle (111).",
   "2026-12-21, Deovandski (World Lore Q&A › World Map, M25; GitHub issue #458): Sunland, past the map's north-west edge, is basically nothing but desert, as far as people have seen, very harsh to the body: Nature 3 for the desert. Woodland gets Nature 2. Land.md has a Sunland entry, so its dialog links to it.",
-  "2026-12-21, Deovandski (World Lore Q&A › World Map, M26; GitHub issue #471, from Vraki-West-March-Campaign-D-D#93): the lanes off the map lead to lands: the lanes ending at 40 and 265 go to Newland, at 262 and 261 to Whiteland, at 214 to Woodland (\"West of Sweet lake\"); 1 and 3 are the ends of the two Hifuna roads. Two new lanes: to Woodland out of 216, along the lake, then straight south-west off the map (216 and 276 to 284); to Sunland out of Gandew's south-west side at X 177, Y 309, straight north-west off the map (285 to 288). The roads are marked with the nature of their land (Sunland 3, Woodland 2): the new circles take it."
+  "2026-12-21, Deovandski (World Lore Q&A › World Map, M26; GitHub issue #471, from Vraki-West-March-Campaign-D-D#93): the lanes off the map lead to lands: the lanes ending at 40 and 265 go to Newland, at 262 and 261 to Whiteland, at 214 to Woodland (\"West of Sweet lake\"); 1 and 3 are the ends of the two Hifuna roads. Two new lanes: to Woodland out of 216, along the lake, then straight south-west off the map (216 and 276 to 284); to Sunland out of Gandew's south-west side at X 177, Y 309, straight north-west off the map (285 to 288). The roads are marked with the nature of their land (Sunland 3, Woodland 2): the new circles take it.",
+  "2026-12-22, Deovandski (World Lore Q&A › World Map, M27; GitHub issue #487, from Vraki-West-March-Campaign-D-D#93): two new villages by Sweetlake's shore, at his coordinates: Byblood (437, 1545), whose name \"came as it was, and still is, another point of connection between the sweetLake islands and blood\", and Bysun (334, 1368), on the other side. They are \"basically the connecting points between road the islands\", a sparser part of the city, \"maybe a district of sweetlake\", so their dialogs link to Sweetlake's entry. Byblood sits by circle 216 and Bysun on circle 191; the roads' chains are unchanged.",
+  "2026-12-22, Deovandski (World Lore Q&A › World Map, M27, follow-up; GitHub issue #487): Byblood gets its own boat crossing to the Sweetlake islands (\"Yes!\"): a village road of 2 deep blue circles over the lake, 289 and 290, the AI's drawing for his OK. No other roads for the villages (\"No because the villages are right on a circle.\"). Bysun's name: \"Bysun is because of being closer to Sundeath.\""
  ]
 }

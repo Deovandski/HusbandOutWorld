@@ -54,6 +54,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M24 | Waterways in deep blue, and the boat lanes from Deltacross to Minala to Fork Point | Applied |
 | M25 | Sunland, and the Nature levels of Sunland and Woodland | Applied |
 | M26 | The lands the lanes off the map lead to, and new lanes to Woodland and Sunland | Applied; the new lanes' circle counts are his to rule |
+| M27 | Byblood and Bysun, Sweetlake's two villages by the shore | Applied; Byblood's boat crossing (2 circles) is the AI's drawing, his to rule |
 
 ---
 
@@ -705,4 +706,50 @@ GitHub issue #471, from the Vraki West March campaign's question on the lanes of
 - A new lane to **Sunland**: out of Gandew's south-west side at his X 177, Y 309 (285, just outside the south-west gate, as 24 is outside the south-east one), then straight north-west to the edge (286 to 288). That's 4 circles. Yellow, like Gandew's desert roads.
 - Each circle touches the next, as on every other road. The counts (10 and 4) are the AI's drawing and are his to rule.
 - Marking the roads: the new circles take their land's nature (the Woodland lane's 2, the Sunland lane's 3), with bandits as on the road or town they leave (2 by Sweetlake and Blood, 1 by Gandew). Every lane's line on the map, and each land's dialog, now says which land it leads to and that land's nature.
+- `decided`: the rulings above.
+
+---
+
+## M27. Byblood and Bysun, Sweetlake's two villages by the shore
+
+GitHub issue #487, from the Vraki West March campaign's lanes off the map (Vraki-West-March-Campaign-D-D#93). The second lane to Woodland leaves circle 216 on the Sweetlake to Blood road (M26), not a town.
+
+**Asked** (in the chat): "The second Woodland lane starts at circle 216 on the Sweetlake to Blood road, not at a town. Should West March list it from Sweetlake or from Blood?"
+
+**His answer** (2026-12-22, in the chat):
+
+> Let's create a new village by the shore. "Byblood" is the name, and the name came as it was, and still is, another point of connection between the sweetLake islands and blood. Nothing really different here compared to the other side of the village "Bysun"
+>
+> ByBlood
+> {"id": "", "name": "", "kind": "village", "x": 437, "y": 1545}
+>
+> BySun
+> {"id": "", "name": "", "kind": "village", "x": 334, "y": 1368}
+>
+> These two villages, if you can technically call it villages are basically the connecting points between road the islands, so this is more sparser city, maybe a district of sweetlake if you're being anal about.
+>
+> Make that official on HusbandOutWorld first, then port it over to Vraki West March
+
+**Applied**
+- `content/world-map.json` › places: **Byblood** (437, 1545) and **Bysun** (334, 1368), villages, at his coordinates (spelled as in his quotes, "Byblood" and "Bysun"). Their dialogs link to City › Sweetlake, since he calls them "maybe a district of sweetlake".
+- City › Sweetlake › Isekai History: the shore has the two villages, the connecting points between the road and the islands, a sparser city, maybe a district of Sweetlake; Byblood's name is another point of connection between the Sweetlake islands and Blood; Bysun, on the other side, is no different. In his words, with the grammar polished ("between road the islands" reads "between the road and the islands", "more sparser" reads "a sparser").
+- The roads: Bysun sits on circle 191, where the boat crossing over the lake (195, 201) meets the land, on the Sundeath to Sweetlake, Sundeath to Blood and Sweetlake to Blood roads. Byblood sits at the edge of circle 216, on the Sweetlake to Blood and Sundeath to Blood roads, where the second lane to Woodland (M26) leaves the road. No road's chain changes: the villages are on roads that already pass them.
+- `content/world-map.json` › lanes: M26's second lane to Woodland now leaves from Byblood (`"from": "byblood"`), the village his answer put there, so its dialog and the Vraki West March route table name it by the village.
+- `decided`: the ruling above. The Vraki West March campaign lists the second lane to Woodland from Byblood.
+
+**Asked** (2026-12-22, in the chat): "1 Byblood has no boat crossing to the islands, Bysun sits on the existing one (195, 201): should Byblood get its own? 2 Should both villages get short roads of their own, like Sandwich and Midridge? 3 Byblood is named for Blood; where does Bysun's name come from? 4 City.md says most people catch Fihi on the Buhraies Plains: should the Tolerideme Sea be a home water (main, full bite rate) rather than "also"?"
+
+**His answer** (2026-12-22, in the chat):
+
+> 1) Yes!
+> 2) No because the villages are right on a circle.
+> 3) Bysun is because of being closer to Sundeath.
+> 4) Yes for Fihi.
+
+**Applied**
+- 1, Byblood's boat crossing: `content/world-map.json` › routes gets **Byblood to Sweetlake**, 2 circles, deep blue across SweetLake, a village road (`"table": "Village roads (2026-12-22)"`), drawn the same way as the crossing by Bysun (195, 201). The new circles are 289 (383, 1526) and 290 (292, 1530), deep blue, west over the open water from Byblood, south of the small island, to the Sweetlake island's east shore, each touching the next; they take the crossing's danger levels (bandits 2, nature 2), and the build works out their Hash band. The count (2) is the AI's drawing and is his to rule. City › Sweetlake › Isekai History: "Byblood has its own boat crossing to the islands, like Bysun."
+- Left for him (in `questions`): the Sweetlake to Blood road still crosses by Bysun (201, 195, 191, 202, 207, 216, 217, 222: 8 circles); by Byblood it would be 290, 289, 216, 217, 222 (5). Whether it should cross by Byblood, or keep both as two roads, is his to rule; no road changes until he does.
+- 2, no village roads: neither village gets a road of its own on land; both sit right on a circle of the roads that pass them (Bysun on 191, Byblood by 216).
+- 3, Bysun's name: City › Sweetlake › Isekai History, in his words with the grammar polished: "at Bysun, which is named so because of being closer to Sundeath".
+- 4, the Fihi: not part of this issue (#487); it belongs with the Fihi's habitats, not this branch.
 - `decided`: the rulings above.
