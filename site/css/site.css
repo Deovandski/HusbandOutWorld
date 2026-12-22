@@ -467,6 +467,10 @@ html[data-theme="light"] .pixel-loader { --loader-bubble: var(--ink); --loader-i
 /* the map page under 1200px (#432): the top bar scrolls away and the Time Keeper steps aside, so the map gets the screen */
 @media (max-width: 1199px) { .page-map .topbar { position: static; } .page-map .time-keeper, .page-map .castle-mood { display: none !important; } }
 .layer-map, .layer-map-sub { --layer-map-card: var(--card); --layer-map-line: var(--line); --layer-map-ink: var(--ink); --layer-map-muted: var(--ink2); --layer-map-accent: var(--tan); }
+/* the travel planner above the map (#519) takes the site's colours too, dark or light, like the map's panels */
+.travel-planner { --travel-planner-card: var(--card); --travel-planner-field: var(--bg2); --travel-planner-line: var(--line); --travel-planner-ink: var(--ink);
+  --travel-planner-muted: var(--ink2); --travel-planner-accent: var(--tan); --travel-planner-on-accent: var(--bg); border-radius: var(--radius); }
+.travel-planner select option { background: var(--bg); color: var(--ink); }
 .stroke-practice__pick, .stroke-practice__pick option, .stroke-practice__pick optgroup { background: var(--bg); color: var(--ink); }
 .playground-deleted { color: var(--green); font-weight: 700; }
 
