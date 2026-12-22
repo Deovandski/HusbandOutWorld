@@ -149,6 +149,38 @@
 
 **![][image10]![][image11]**
 
+# **\--Land Regions--**
+
+* **Isekai History**  
+  * The forests, highlands, lowlands, open land and swamps of the map, each with its own name, as the waters have their Water Regions. The Interactive World Map shows where each one lies, and which fauna, flora and beasts live there. (See World Lore Q&A › Fauna, Flora and Beasts, L16 and L23.)  
+  * **Forests**: the wooded lower land, split into seven forests, each the wooded land nearest the place it is named after, measured over land. (See World Lore Q&A › Fauna, Flora and Beasts, L12.)  
+    * **Cruro Forests**: The wooded lower land nearest Cruro. (See World Lore Q&A › Fauna, Flora and Beasts, L12 and L17.)  
+    * **Delta Forests**: The wooded lower land nearest Deltacross and the Shared Delta. (See World Lore Q&A › Fauna, Flora and Beasts, L12.)  
+    * **Endless Forest**: The wooded lower land nearest Endlessfog. The name refers to the Endlessfog forest. (See World Lore Q&A › Fauna, Flora and Beasts, L12 and L23.)  
+    * **Freeish Forests**: The wooded lower land nearest Freeish; not the small band near Sundeath. (See World Lore Q&A › Fauna, Flora and Beasts, L12 and L13.)  
+    * **Sanbi Forests**: The wooded lower land nearest Sanbi, as Deovandski drew it. (See World Lore Q&A › Fauna, Flora and Beasts, L12 and L17.)  
+    * **Triangle Forests**: The wooded lower land nearest Triangle. (See World Lore Q&A › Fauna, Flora and Beasts, L12.)  
+    * **Woodland**: The wooded lower land in the south-west, nearest Woodland, the land past the map's edge (see Woodland). (See World Lore Q&A › Fauna, Flora and Beasts, L12.)  
+  * **Highlands** (See World Lore Q&A › Fauna, Flora and Beasts, L16.)  
+    * **Buhraies Plains**: The plateau inside Tolerideme's cliffs (see Buhraies Plains). (See World Lore Q&A › Fauna, Flora and Beasts, L2.)  
+    * **Fuhrair Mountains**: The mountains by the desert, with the strips by Fuhrair and Old Fuhrair and the Flatland pass. Not to be confused with Fuhrair, the place (see Fuhrair). (See World Lore Q&A › Fauna, Flora and Beasts, L7 and L17.)  
+    * **Hifuna**: The land of Hifuna (see Hifuna). (See World Lore Q&A › Fauna, Flora and Beasts, L16.)  
+    * **Nari Mountains**: The mountains between Blood and Freeish. (See World Lore Q&A › Fauna, Flora and Beasts, L17.)  
+  * **Lowlands**: All the land below Tolerideme's cliffs, as opposed to the plateau, the desert included; not the mountains or Hifuna. (See World Lore Q&A › Fauna, Flora and Beasts, L2, L7 and L16.)  
+  * **Open Land** (See World Lore Q&A › Fauna, Flora and Beasts, L16.)  
+    * **Flatland's Oasis**: The green land inside the desert, west of Flatland. (See World Lore Q&A › Fauna, Flora and Beasts, L13 and L15.)  
+    * **Midridge**: The land in between, where the desert meets the trees, by Sundeath. Not to be confused with Midridge, the village north-west of Freeish (see Villages). (See World Lore Q&A › Fauna, Flora and Beasts, L13 and L15.)  
+    * **The Gandew desert**: The desert itself, without Flatland's Oasis and Midridge. (See World Lore Q&A › Fauna, Flora and Beasts, L13.)  
+    * **The plains**: The open plains near Forway and toward Sanbi, as Deovandski drew them. (See World Lore Q&A › Fauna, Flora and Beasts, L4 and L17.)  
+  * **Swamps** (See World Lore Q&A › Fauna, Flora and Beasts, L16 and L17.)  
+    * **Cruro Swamps**: The swamps and their banks, from Sanbi to Tastyleaf: the land around the water region of the same name. (See World Lore Q&A › Fauna, Flora and Beasts, L16 and L17.)  
+
+* ## **Points Of Interests**
+
+  * None  
+
+# 
+
 # **\--Lukewarm--**
 
 * **Isekai History**  
