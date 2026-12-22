@@ -1,4 +1,8 @@
 {
+ "014bcd654c60": {
+  "en": "Links",
+  "t": "링크"
+ },
  "0265a28be8ae": {
   "en": "languages",
   "t": "언어"
@@ -182,6 +186,10 @@
  "2f4540b8e60d": {
   "en": "what everyone sees",
   "t": "모두가 보는 것"
+ },
+ "30dba22944b7": {
+  "en": "<code translate=\"no\">/data/search.&lt;lang&gt;.json</code>, the same index made from the translations its pages use; a title is found by its English name too",
+  "t": "<code translate=\"no\">/data/search.&lt;lang&gt;.json</code>, 그 언어의 페이지가 쓰는 번역으로 만든 같은 색인입니다. 제목은 영어 이름으로도 찾을 수 있습니다"
  },
  "30eb6b7c2b86": {
   "en": "From and to",
@@ -575,6 +583,10 @@
   "en": "Translations",
   "t": "번역"
  },
+ "8b326f4092da": {
+  "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/meta.json</code>: AI-translated, from the original works",
+  "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/meta.json</code>: 원작을 AI가 번역"
+ },
  "8bdb5bcedf1c": {
   "en": "Photos keep no location",
   "t": "사진에는 위치가 남지 않는다"
@@ -674,6 +686,10 @@
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "작가 자신의 문장과 돌아가는 링크와 함께"
+ },
+ "a4a610b121ca": {
+  "en": "Each language",
+  "t": "언어별"
  },
  "a50f03efb42b": {
   "en": "Every date found",
@@ -803,6 +819,10 @@
   "en": "The author's ruling (#156): no picture keeps a location, and none in Legacy/ is over 2400px on its long side. The checks warn when one does, and never block.",
   "t": "작가의 결정(#156): 어떤 그림에도 위치를 남기지 않으며, Legacy/의 그림은 긴 변이 2400px를 넘지 않습니다. 어긋나는 그림이 있으면 검사가 경고하지만, 막지는 않습니다."
  },
+ "c48391e3b144": {
+  "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language, with its glossary of names",
+  "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, 언어마다 폴더 하나, 이름 용어집 포함"
+ },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",
   "t": "브라키 달력"
@@ -814,6 +834,10 @@
  "c6f57b450bc3": {
   "en": "no cookies, no analytics, no ads",
   "t": "쿠키도, 분석도, 광고도 없음"
+ },
+ "c742366eb2fd": {
+  "en": "Both checks fail on a link inside the website that leads nowhere (<code translate=\"no\">tools/check_site.py</code>)",
+  "t": "웹사이트 안에 아무 데로도 이어지지 않는 링크가 있으면 두 검사 모두 실패합니다(<code translate=\"no\">tools/check_site.py</code>)"
  },
  "c7646ca8c7ba": {
   "en": "The search box",
@@ -906,6 +930,10 @@
  "d90cccc3496b": {
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">content/site.json</code>의 <code translate=\"no\">\"app\"</code>"
+ },
+ "dc812752b758": {
+  "en": "Movement",
+  "t": "움직임"
  },
  "dcb1e81df656": {
   "en": "<code translate=\"no\">content/travel.json</code>, stated in the World Lore's Economy › Travel",
@@ -1038,6 +1066,10 @@
  "fae0ac4a63da": {
   "en": "fares, ways to travel, nights, food and crossing fees",
   "t": "운임, 여행 수단, 숙박, 식비, 건너는 값"
+ },
+ "fba134d21b5d": {
+  "en": "The trip's lane moves only while the map is on screen, and holds still when the device asks for less motion",
+  "t": "여정의 길 표시는 지도가 화면에 보일 때만 움직이고, 기기가 움직임을 줄이라고 하면 멈춰 있습니다"
  },
  "fbee97d9117b": {
   "en": "its days and its cost, drawn on the map",

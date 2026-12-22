@@ -1,4 +1,8 @@
 {
+ "014bcd654c60": {
+  "en": "Links",
+  "t": "Enlaces"
+ },
  "0265a28be8ae": {
   "en": "languages",
   "t": "idiomas"
@@ -182,6 +186,10 @@
  "2f4540b8e60d": {
   "en": "what everyone sees",
   "t": "lo que ve todo el mundo"
+ },
+ "30dba22944b7": {
+  "en": "<code translate=\"no\">/data/search.&lt;lang&gt;.json</code>, the same index made from the translations its pages use; a title is found by its English name too",
+  "t": "<code translate=\"no\">/data/search.&lt;lang&gt;.json</code>, el mismo índice hecho con las traducciones que usan sus páginas; un título también se encuentra por su nombre en inglés"
  },
  "30eb6b7c2b86": {
   "en": "From and to",
@@ -575,6 +583,10 @@
   "en": "Translations",
   "t": "Traducciones"
  },
+ "8b326f4092da": {
+  "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/meta.json</code>: AI-translated, from the original works",
+  "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/meta.json</code>: traducido por IA a partir de las obras originales"
+ },
  "8bdb5bcedf1c": {
   "en": "Photos keep no location",
   "t": "Las fotos no guardan la ubicación"
@@ -674,6 +686,10 @@
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "con la propia frase del autor y un enlace de vuelta"
+ },
+ "a4a610b121ca": {
+  "en": "Each language",
+  "t": "Cada idioma"
  },
  "a50f03efb42b": {
   "en": "Every date found",
@@ -803,6 +819,10 @@
   "en": "The author's ruling (#156): no picture keeps a location, and none in Legacy/ is over 2400px on its long side. The checks warn when one does, and never block.",
   "t": "La decisión del autor (#156): ninguna imagen guarda la ubicación, y ninguna de Legacy/ pasa de 2400px en su lado largo. Las comprobaciones avisan cuando una lo hace, y nunca bloquean."
  },
+ "c48391e3b144": {
+  "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language, with its glossary of names",
+  "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, una carpeta por idioma, con su glosario de nombres"
+ },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",
   "t": "El Calendario Vraki"
@@ -814,6 +834,10 @@
  "c6f57b450bc3": {
   "en": "no cookies, no analytics, no ads",
   "t": "sin cookies, sin analíticas, sin anuncios"
+ },
+ "c742366eb2fd": {
+  "en": "Both checks fail on a link inside the website that leads nowhere (<code translate=\"no\">tools/check_site.py</code>)",
+  "t": "Las dos comprobaciones fallan si un enlace dentro del sitio web no lleva a ninguna parte (<code translate=\"no\">tools/check_site.py</code>)"
  },
  "c7646ca8c7ba": {
   "en": "The search box",
@@ -906,6 +930,10 @@
  "d90cccc3496b": {
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">\"app\"</code> en <code translate=\"no\">content/site.json</code>"
+ },
+ "dc812752b758": {
+  "en": "Movement",
+  "t": "Movimiento"
  },
  "dcb1e81df656": {
   "en": "<code translate=\"no\">content/travel.json</code>, stated in the World Lore's Economy › Travel",
@@ -1038,6 +1066,10 @@
  "fae0ac4a63da": {
   "en": "fares, ways to travel, nights, food and crossing fees",
   "t": "pasajes, formas de viajar, noches, comida y tarifas de cruce"
+ },
+ "fba134d21b5d": {
+  "en": "The trip's lane moves only while the map is on screen, and holds still when the device asks for less motion",
+  "t": "El carril del viaje solo se mueve mientras el mapa está en pantalla, y se queda quieto cuando el dispositivo pide menos movimiento"
  },
  "fbee97d9117b": {
   "en": "its days and its cost, drawn on the map",

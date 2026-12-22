@@ -1,4 +1,8 @@
 {
+ "014bcd654c60": {
+  "en": "Links",
+  "t": "リンク"
+ },
  "0265a28be8ae": {
   "en": "languages",
   "t": "言語"
@@ -182,6 +186,10 @@
  "2f4540b8e60d": {
   "en": "what everyone sees",
   "t": "誰もが見るもの"
+ },
+ "30dba22944b7": {
+  "en": "<code translate=\"no\">/data/search.&lt;lang&gt;.json</code>, the same index made from the translations its pages use; a title is found by its English name too",
+  "t": "<code translate=\"no\">/data/search.&lt;lang&gt;.json</code>。その言語のページが使う翻訳から作った同じ索引です。題名は英語名でも見つかります"
  },
  "30eb6b7c2b86": {
   "en": "From and to",
@@ -575,6 +583,10 @@
   "en": "Translations",
   "t": "翻訳"
  },
+ "8b326f4092da": {
+  "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/meta.json</code>: AI-translated, from the original works",
+  "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/meta.json</code>：原作からのAI翻訳"
+ },
  "8bdb5bcedf1c": {
   "en": "Photos keep no location",
   "t": "写真に位置情報を残さない"
@@ -674,6 +686,10 @@
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "作者自身の一文と、そこへ戻るリンクつきで"
+ },
+ "a4a610b121ca": {
+  "en": "Each language",
+  "t": "各言語"
  },
  "a50f03efb42b": {
   "en": "Every date found",
@@ -803,6 +819,10 @@
   "en": "The author's ruling (#156): no picture keeps a location, and none in Legacy/ is over 2400px on its long side. The checks warn when one does, and never block.",
   "t": "作者の裁定（#156）：どの画像にも位置情報を残さず、Legacy/ の画像は長辺2400px以内。違反があるとチェックは警告しますが、止めることはありません。"
  },
+ "c48391e3b144": {
+  "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language, with its glossary of names",
+  "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>。言語ごとに1つのフォルダで、名前の用語集つき"
+ },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",
   "t": "ヴラキ暦"
@@ -814,6 +834,10 @@
  "c6f57b450bc3": {
   "en": "no cookies, no analytics, no ads",
   "t": "クッキーなし、アクセス解析なし、広告なし"
+ },
+ "c742366eb2fd": {
+  "en": "Both checks fail on a link inside the website that leads nowhere (<code translate=\"no\">tools/check_site.py</code>)",
+  "t": "サイト内のリンクに行き先のないものがあると、どちらのチェックも失敗します（<code translate=\"no\">tools/check_site.py</code>）"
  },
  "c7646ca8c7ba": {
   "en": "The search box",
@@ -906,6 +930,10 @@
  "d90cccc3496b": {
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">content/site.json</code> の <code translate=\"no\">\"app\"</code>"
+ },
+ "dc812752b758": {
+  "en": "Movement",
+  "t": "動き"
  },
  "dcb1e81df656": {
   "en": "<code translate=\"no\">content/travel.json</code>, stated in the World Lore's Economy › Travel",
@@ -1038,6 +1066,10 @@
  "fae0ac4a63da": {
   "en": "fares, ways to travel, nights, food and crossing fees",
   "t": "運賃、旅の手段、宿泊、食費、渡り賃"
+ },
+ "fba134d21b5d": {
+  "en": "The trip's lane moves only while the map is on screen, and holds still when the device asks for less motion",
+  "t": "旅のレーンが動くのは地図が画面に出ている間だけです。端末が動きを減らす設定のときは止まったままです"
  },
  "fbee97d9117b": {
   "en": "its days and its cost, drawn on the map",
