@@ -16,6 +16,8 @@ from datetime import date as Date
 
 from PIL import Image, ImageOps
 
+from warn import WARN
+
 THUMB = 480       # px, square grid tile
 FULL = 1800       # px, longest side of the large view
 QUALITY = 82
@@ -136,7 +138,7 @@ def build(b, m):
             try:
                 make(src, cf, ct)
             except Exception as ex:  # one unreadable file shouldn't stop the build
-                print(f'warning: blog photo {p["src"]} could not be read, skipped: {ex}', file=sys.stderr)
+                print(f'{WARN}blog photo {p["src"]} could not be read, skipped: {ex}', file=sys.stderr)
                 p['broken'] = True
                 continue
         shutil.copyfile(cf, os.path.join(out_dir, p['name'] + '.webp'))

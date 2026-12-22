@@ -16,6 +16,8 @@ from concurrent.futures import ProcessPoolExecutor
 
 from PIL import Image
 
+from warn import WARN
+
 Image.MAX_IMAGE_PIXELS = None
 WIDTH = 1080          # px; sharp on phones and at the reader's 800 px column on desktop
 SLICE = 1440          # px tall per slice
@@ -52,7 +54,7 @@ def make_slices(job):
             part = im.crop((0, top, w, bottom)).resize((WIDTH, out_h), Image.LANCZOS)
             part.save(dst, 'WEBP', quality=QUALITY, method=4)
     except Exception as ex:  # keep the build going; the page just shows a gap
-        print('webcomic slice failed', src, ex, file=sys.stderr)
+        print(f'{WARN}webcomic slice failed: {src}: {ex}', file=sys.stderr)
 
 
 def discover(root):
@@ -183,7 +185,9 @@ def build(b, m):
              f'<h1>A Husband Out of This World</h1><p class="wc-tagline">{esc(tagline)}</p>'
              '<div class="hero-actions">'
              + (f'<a class="btn primary" href="{first["url"]}" data-wc-start>Start reading</a>'
-                '<a class="btn" href="#" data-wc-continue hidden>Continue</a>' if first else '<p class="muted">The first episode is on its way.</p>')
+                '<a class="btn" href="#" data-wc-continue hidden>Continue</a>'
+                '<span class="wc-words" hidden><span data-k="continue">Continue: {title}</span>'
+                '<span data-k="restart">Start from the beginning</span><span data-k="read">Read</span></span>' if first else '<p class="muted">The first episode is on its way.</p>')
              + (f'<a class="btn" href="{esc(webtoon)}" rel="noopener">Read on Webtoons</a>' if webtoon else '')
              + '</div><p class="muted wc-howto">Scroll down to read, like on Webtoons. On a phone, tap the comic to hide or show the menus.</p></div></section>']
     if eps:
