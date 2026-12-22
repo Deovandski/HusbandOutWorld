@@ -91,7 +91,23 @@
   "Webcomic Kickstarter backers": "网络漫画 Kickstarter 支持者",
   "What in the Sanbi": "桑比在上",
   "World Lore": "世界观",
-  "World Timeline": "世界年表"
+  "World Timeline": "世界年表",
+  "Forests": "森林",
+  "Highlands": "高地",
+  "Lowlands": "低地",
+  "Open Land": "开阔地",
+  "Swamps": "沼泽",
+  "Land Regions": "陆地区域",
+  "Danger types": "危险类型",
+  "Danger 1 Low / 2 Watch out / 3 High": "1 低 / 2 注意 / 3 高",
+  "Watch out": "注意",
+  "Bandits": "强盗",
+  "Hash": "哈什",
+  "Grubs": "蛴螬",
+  "Nica Seeds": "尼卡种子",
+  "Bait": "鱼饵",
+  "Keeping Fish": "养鱼",
+  "Fish Roe": "鱼籽 (Sanbi Fish Roe = 桑比鱼籽)"
  },
  "names": {
   "Adi": "阿迪",
@@ -237,7 +253,7 @@
   "Half": "哈夫",
   "Hanako": "花子",
   "Harry": "哈利",
-  "Hidden Sorenos": "希登索雷诺斯",
+  "Hidden Soreno": "希登索雷诺",
   "Hifuna": "希富纳",
   "Hifuna People": "希富纳皮普尔",
   "Hifuna Wood People": "希富纳伍德皮普尔",
@@ -363,7 +379,8 @@
   "Ptaina": "普泰纳",
   "Purplebread": "珀普尔布雷德",
   "Purply Smart Lambic Beer": "珀普利·斯马特·兰比克啤酒",
-  "Pussy Power": "普西帕瓦",
+  "Pussy Power": "普西帕瓦 (the PPs' former name)",
+  "PPs": "PPs (Latin letters in every language, Deo's ruling on #459; the faction's name since #307, formerly Pussy Power)",
   "Rakuja": "拉库贾",
   "Rebula": "雷布拉",
   "Red": "雷德",
@@ -731,7 +748,14 @@
   "Ice Create": "艾斯克里埃特",
   "Wind Create": "温德克里埃特",
   "Gravity Decrease": "格拉维蒂迪克里斯",
-  "Blood Heal": "布拉德希尔"
+  "Blood Heal": "布拉德希尔",
+  "Byblood": "拜布拉德",
+  "Bysun": "拜桑",
+  "Sunland": "桑兰",
+  "Endless Forest": "恩德莱斯福雷斯特 (coined, by sound like Endlessfog: Deo's ruling on #459)",
+  "Monica Swarm": "莫妮卡蝶群",
+  "Lure Glow Gel": "卢尔格洛凝胶",
+  "Rakuja Gel": "拉库贾凝胶"
  },
  "landmarks": {
   "Blue Wozen Den": "布鲁沃增巢",
@@ -923,11 +947,30 @@
   "West Ground": "西地",
   "North Ground": "北地",
   "Pharaohs": "法老们",
-  "Big Rock": "大石"
+  "Big Rock": "大石",
+  "Flatland Lakes": "弗拉特兰湖群",
+  "Flatland's Oasis": "弗拉特兰绿洲",
+  "Freeish Lakes": "弗里伊什湖群",
+  "Cruro Forests": "克鲁罗森林",
+  "Delta Forests": "三角洲森林",
+  "Freeish Forests": "弗里伊什森林",
+  "Sanbi Forests": "桑比森林",
+  "Triangle Forests": "特赖安格尔森林",
+  "Fuhrair Mountains": "弗莱尔山脉",
+  "Nari Mountains": "纳里山脉",
+  "Buhraies Plains": "布莱斯平原",
+  "The Gandew desert": "甘杜沙漠",
+  "The plains": "平原",
+  "Plateau": "高原",
+  "Lukewarm Buhraies Lake": "布莱斯温湖",
+  "Manhia’s Crazy Circus": "曼希娅的疯狂马戏团",
+  "Fastwater Lighthouse": "法斯特沃特灯塔",
+  "Walking Heart Stone": "沃金哈特石"
  },
  "notes": {
   "timehunk": "Deo's ruling (#324): Latin letters with a space on each side in Chinese text; the size word is Chinese.",
   "Tier": "Written 第 N 级.",
-  "landmarks": "Names on the map, in-world books and water regions, as the Chinese text writes them (#310)."
+  "landmarks": "Names on the map, in-world books and water regions, as the Chinese text writes them (#310).",
+  "PPs": "Deo's ruling on #459 (answer 15, \"latin\"): PPs stays in Latin letters. Pussy Power is the former name; keep 普西帕瓦 where the text uses the old name (the novels, the old insignia)."
  }
 }

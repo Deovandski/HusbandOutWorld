@@ -15,10 +15,6 @@
   "en": "The <a href=\"https://llmstxt.org/\" rel=\"noopener\">llms.txt proposal</a>, for the AI-readable index",
   "t": "<a href=\"https://llmstxt.org/\" rel=\"noopener\">llms.txt 提案</a>，用于供 AI 读取的索引"
  },
- "1fc1a617cc5f": {
-  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (originals stay untouched in Legacy, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
-  "t": "<strong>由人类做决定。</strong>Deovandski 指导了这项工作，制定了规则（原件原封不动地保存在 Legacy 中，网站绝不编造世界观），并决定了每次提交的内容。如果网站上有任何内容与 Legacy 矛盾，<strong>以 Legacy 为准</strong>：请提交 issue 或发送 PR。"
- },
  "20b6d42dfaea": {
   "en": "PRs are welcome, with or without AI help. If you used AI for a contribution, say so in the PR description and add a line to the table above.",
   "t": "欢迎提交 PR，无论是否借助 AI。如果你在贡献中使用了 AI，请在 PR 描述中说明，并在上表中添加一行。"
@@ -42,10 +38,6 @@
  "2d82a4b27a4b": {
   "en": "Contributing",
   "t": "参与贡献"
- },
- "2d88e0a6c449": {
-  "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
-  "t": "由 AI 按他的直接指示撰写。每个条目把草稿中的一两行与他的批注（逐字照录）和回答配对，记录世界观中已有的说法，提出补充，并记录他的批准。以这种方式补充的世界观内容列在每个条目的“Applied”部分，而不在这里。"
  },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
@@ -155,10 +147,6 @@
   "en": "content/site.json",
   "t": "content/site.json"
  },
- "666710df8f45": {
-  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web.",
-  "t": "<strong>没有 AI 生成的图片。</strong>每张图片都是本系列已有的美术作品。AI 只为网页调整了副本的尺寸和格式。"
- },
  "66e75d6dafb0": {
   "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
   "t": "已出版的小说、作者的角色笔记和他的裁定（人类）；在某个 AI 把同一个公会误当成一家人之后，他提出的请求（#235）。"
@@ -178,10 +166,6 @@
  "6e603c820a22": {
   "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
   "t": "用 <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a> 把 33 个在线页面逐字从 HTML 转成 Markdown。图片相同时，把博客图片指向幕后中对应的文件。例外：<code>afterwords.md</code> 里的第 4 卷后记，是即将出版的第 4 卷的定稿，按 Deovandski 给的原样粘贴。"
- },
- "70e52c0d9602": {
-  "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, and his approval notes.",
-  "t": "Deovandski 对代笔第 4 卷草稿的审阅批注，以及他的批准说明。"
  },
  "761a90e6003f": {
   "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",
@@ -239,10 +223,6 @@
   "en": "<strong>Translated by the AI</strong> into each language in the Settings list, paragraph by paragraph, with <a href=\"tools/i18n.py\">tools/i18n.py</a>. The name spellings in each <code>glossary.json</code> follow the author's rule (by sound, never translated). Every translated page is labeled as AI-translated.",
   "t": "<strong>由 AI 翻译</strong>成设置中列出的每种语言，使用 <a href=\"tools/i18n.py\">tools/i18n.py</a> 逐段翻译。每个 <code>glossary.json</code> 中的名字拼写都遵循作者的规则（按读音书写，从不意译）。每个翻译页面都标明是 AI 翻译。"
  },
- "94cb765d473b": {
-  "en": "Moved them into this folder without editing them. The one exception: at Deovandski's request, the Vraki typeface license (<code>Logo and Font/LICENSE.md</code>) now names LinkedIn and email as the way to ask for commercial approval. Also at his request (\"Bypass due to content mod\", issue #79), two explicit pictures embedded in the story notes (Arc #2 and Arc #3, <code>[image4]</code> in each) were replaced with copies blurred by 50%. Also the World Lore additions Deovandski approved in <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (in the repo, each added line points back to its entry; the website leaves those pointers out).",
-  "t": "未经编辑地移入此文件夹。唯一的例外：应 Deovandski 的要求，弗拉基字体的许可证（<code>Logo and Font/LICENSE.md</code>）现在注明以 LinkedIn 和电子邮件作为申请商业授权的方式。同样应他的要求（“Bypass due to content mod”，issue #79），故事笔记中嵌入的两张露骨图片（Arc #2 和 Arc #3 中各自的 <code>[image4]</code>）已替换为模糊 50% 的副本。另外还有 Deovandski 在 <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> 中批准的世界观补充（在仓库中，每一行补充都指回它的条目；网站会省略这些指引）。"
- },
  "94f64ad638e3": {
   "en": "Written by the AI, for accessibility (see above).",
   "t": "由 AI 撰写，为了无障碍访问（见上文）。"
@@ -286,10 +266,6 @@
  "a3d5c50e1eed": {
   "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
   "t": "<strong>由 AI 起草，经他修改。</strong>轮廓是页面在未改动的世界地图上绘制的数据，不是一张新图：湖泊和河流是按颜色沿着地图上的水描出来的，海域边界是各区之间的中线，希富纳湖群是他描述的一个区域。托勒里德梅海、弗里伊什湾、米德里奇池塘和希富纳湖群是他起的名字；世界观中原本没有的其他名字、边界和哈什带是 AI 的提议，他在 2026-12-06 带修改批准了（阿尔德梅里水道、移动了四个带）。他的回答在 <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>。"
- },
- "a4c92bca57be": {
-  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
-  "t": "<strong>故事和世界由人类创作。</strong>轻小说、故事笔记、世界观、表格、弗拉基字体和旧博客出自 Deovandski Skibinski Junior，插图则出自本系列的画师 <strong>Mitsukiven</strong> 和 <strong>Feiourm</strong>。所有这些都原封不动地保存在 <a href=\"Legacy\">Legacy</a> 文件夹中。"
  },
  "a650240a0c40": {
   "en": "Everything above.",
@@ -407,8 +383,16 @@
   "en": "Legacy/Behind The Scenes",
   "t": "Legacy/Behind The Scenes"
  },
+ "fa0d13a609e7": {
+  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives in the <a href=\"Legacy\">Legacy</a> folder, which changes only at his word (see the Legacy rows below).",
+  "t": "<strong>故事和世界是人类创作的。</strong>轻小说、故事笔记、世界观、电子表格、弗拉基字体和旧博客都出自 Deovandski Skibinski Junior 之手，插画则出自本系列的画师 <strong>Mitsukiven</strong> 和 <strong>Feiourm</strong>。这一切都保存在 <a href=\"Legacy\">Legacy</a> 文件夹中，只有经他同意才会改动（见下方的 Legacy 各行）。"
+ },
  "fc8a209e30ee": {
   "en": "<strong>Designed and coded by the AI:</strong> the layout and look, the Public and Behind The Scenes layers and the spoiler warning, dark and light themes, text size, Vraki mode, search, the glossary, the gallery, the chapter reader and the lightbox. The website's own text (menus, buttons, notices) is AI-written.",
   "t": "<strong>由 AI 设计和编写：</strong>布局和外观、公开层和幕后层以及剧透警告、深色和浅色主题、文字大小、弗拉基模式、搜索、词汇表、画廊、章节阅读器和灯箱。网站自身的文字（菜单、按钮、提示）由 AI 撰写。"
+ },
+ "febab47a787c": {
+  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (the originals in Legacy change only at his word, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
+  "t": "<strong>由人类做决定。</strong>Deovandski 指导了这项工作，制定了规则（Legacy 中的原稿只有经他同意才会改动，网站从不编造设定），并决定提交哪些内容。如果网站上的内容与 Legacy 相矛盾，<strong>以 Legacy 为准</strong>：请提交 issue 或发送 PR。"
  }
 }

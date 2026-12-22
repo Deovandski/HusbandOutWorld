@@ -1,0 +1,518 @@
+{
+ "0265a28be8ae": {
+  "en": "languages",
+  "t": "种语言"
+ },
+ "02729f751764": {
+  "en": "Legacy/ holds the author's files and the website only reads them. A correction for the website goes in content/fixes.json, so the notes stay his.",
+  "t": "Legacy/ 存放作者的文件，网站只读取它们。网站的更正放在 content/fixes.json 中，所以笔记始终是他的。"
+ },
+ "02f1600bbe43": {
+  "en": "Its roads and waters",
+  "t": "它的道路和水域"
+ },
+ "03304bfc14dd": {
+  "en": "A new need on another site is a new option here, never a second copy of the gadget there, so they all stay the same.",
+  "t": "其他网站上的新需求会变成这里的一个新选项，绝不会在那边复制出第二份小部件，所以它们始终保持一致。"
+ },
+ "033da0c84a8e": {
+  "en": "Its script and styles",
+  "t": "它的脚本和样式"
+ },
+ "0366b4f335f9": {
+  "en": "the Story Chronology, the birthdays, the lore and the novels",
+  "t": "故事年表、生日、设定和小说"
+ },
+ "094090718404": {
+  "en": "Choice: ",
+  "t": "选择："
+ },
+ "0ab1dd8aab17": {
+  "en": "The Vraki date",
+  "t": "弗拉基日期"
+ },
+ "0ca934e4b7af": {
+  "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
+  "t": "<code translate=\"no\">h</code> 是周编号的固定 32 位哈希值，缩放到 0 到 1 之间。构建过程和牌子的脚本中使用相同的步骤，<a href=\"/data/castle-mood.json\">castle-mood.json</a> 里有这些步骤以及计算示例，这样游戏也能显示同样的心情。"
+ },
+ "0f2cb58d817a": {
+  "en": "The Vraki week",
+  "t": "弗拉基周"
+ },
+ "13a11f615f10": {
+  "en": "Bad Mood or Furious",
+  "t": "坏心情或暴怒"
+ },
+ "15ccbd3af3a1": {
+  "en": "in a browser, or installed as an app",
+  "t": "在浏览器中，或作为应用安装"
+ },
+ "1624c48f66ac": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
+  "t": "历法里没有手动输入任何东西：每次构建时，构建过程都会收集所有日期。月份、各月长度和星期几来自世界历法电子表格，城堡心情计数用的也是这张表。"
+ },
+ "19b6251f5125": {
+  "en": "Nothing translated twice",
+  "t": "绝不重复翻译"
+ },
+ "1d4b0d7039db": {
+  "en": "one piece of HTML",
+  "t": "一段 HTML"
+ },
+ "20d3af378790": {
+  "en": "From your clock to a half timehunk",
+  "t": "从你的时钟到半 timehunk"
+ },
+ "218f37ac7c7d": {
+  "en": "Under the hood",
+  "t": "底层原理"
+ },
+ "21c19a46c704": {
+  "en": "pages in English",
+  "t": "个英文页面"
+ },
+ "264c21d963aa": {
+  "en": "Names by sound",
+  "t": "名字按读音"
+ },
+ "28a08e3fd6ec": {
+  "en": "Cut into pieces",
+  "t": "切分成片段"
+ },
+ "2bbcbca0fd74": {
+  "en": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
+  "t": "地图文件是记录每个点的地方。构建过程把完成的地图和同样的数据发布在 /data/ 下，游戏和战役从那里读取，所以一条路只需在一个地方修改，就会同时在所有地方生效。道路的圆圈数由作者裁定。"
+ },
+ "2c99ddb3731d": {
+  "en": "the novels, the lore and the art, in Legacy/",
+  "t": "小说、设定和美术，放在 Legacy/ 中"
+ },
+ "2f1498745e2b": {
+  "en": "This site",
+  "t": "本站"
+ },
+ "2f4540b8e60d": {
+  "en": "what everyone sees",
+  "t": "所有人都能看到的内容"
+ },
+ "320110ca7070": {
+  "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
+  "t": "凡是在多个地方显示的内容，都来自同一个来源，从不重复粘贴：小说、设定、术语表、搜索、Markdown 副本和翻译，全都由同样的文件构建。"
+ },
+ "33c93b0fe80c": {
+  "en": "so a mood builds and lingers for a few days",
+  "t": "这样心情会在几天内逐渐累积并持续"
+ },
+ "38efd2acf825": {
+  "en": "Saved to: ",
+  "t": "保存到："
+ },
+ "3b50aad9dd12": {
+  "en": "GitHub Pages",
+  "t": "GitHub Pages"
+ },
+ "3bc3f433611b": {
+  "en": "The Time Keeper",
+  "t": "时计"
+ },
+ "3bf7325aef8e": {
+  "en": "The finished gadget",
+  "t": "完成的小部件"
+ },
+ "3ff98aa64ca7": {
+  "en": "The build",
+  "t": "构建"
+ },
+ "444413d9b07f": {
+  "en": "every key listed in the privacy policy",
+  "t": "每个键都列在隐私政策中"
+ },
+ "4c8f23bbbd6e": {
+  "en": "The translation store",
+  "t": "翻译库"
+ },
+ "4fc22d61e228": {
+  "en": "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers.",
+  "t": "网站可以缩短、重新编排或标注设定，但每一个事实都来自作者的文件或他的回答。"
+ },
+ "52ca2dd117e5": {
+  "en": "Today's date in UTC",
+  "t": "UTC 时间的今天日期"
+ },
+ "536680efc51f": {
+  "en": "An English page",
+  "t": "一个英文页面"
+ },
+ "5397e0583f14": {
+  "en": "Yes",
+  "t": "是"
+ },
+ "5534df930aa9": {
+  "en": "Never a copy",
+  "t": "绝不复制"
+ },
+ "578d35f4e3b4": {
+  "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
+  "t": "“公开”是旧博客展示过的内容，加上作者写了 Website Description 的条目。“幕后”加入了他的完整笔记（含剧透），放在每个页面顶部的开关后面。两者是同一份笔记的两种视图，绝不是两份副本。"
+ },
+ "592405ccd13f": {
+  "en": "an hour and a half each",
+  "t": "每个一个半小时"
+ },
+ "59f31d3d71d8": {
+  "en": "It lingers",
+  "t": "心情会持续"
+ },
+ "5b75ee62a416": {
+  "en": "Who reads it?",
+  "t": "谁在读它？"
+ },
+ "60e136b4d43d": {
+  "en": "Vraki West March",
+  "t": "Vraki West March"
+ },
+ "61b4210404f4": {
+  "en": "How a page reaches another language",
+  "t": "一个页面如何变成另一种语言"
+ },
+ "6315ef1208bf": {
+  "en": "1 to 3",
+  "t": "1 到 3"
+ },
+ "63816cd13de3": {
+  "en": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood.",
+  "t": "左下角的牌子就是巴休姆村里的那块告示。它只根据日期计算，所以不管身在何处，每个人在同一天看到的都是同样的心情，并且它在 UTC 午夜变化。没有任何随机成分：同一天永远是同样的心情。"
+ },
+ "641b3d449f58": {
+  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "互动世界地图、时计和今日城堡心情都以每种语言发布在 /data/ 下，并附有一个简单的示例页面。其他网站只需加载脚本和样式、写一个标签，就能得到同样的小部件。"
+ },
+ "66d55b75e16f": {
+  "en": "behind the spoiler switch",
+  "t": "在剧透开关后面"
+ },
+ "67d78c5893dc": {
+  "en": "Ease into the next week",
+  "t": "平滑过渡到下一周"
+ },
+ "6d66a21a731e": {
+  "en": "Your device's clock",
+  "t": "你设备上的时钟"
+ },
+ "6dffa3d3e1de": {
+  "en": "Which band?",
+  "t": "哪一级？"
+ },
+ "71d4065349c4": {
+  "en": "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at.",
+  "t": "Deovandski 的裁定（#464）：决定心情的是日期，而不是读者，所以无论在哪里看，指示都一样。"
+ },
+ "72578174293e": {
+  "en": "One note, two views",
+  "t": "一份笔记，两种视图"
+ },
+ "799e08fa8df7": {
+  "en": "Tech Specs · #HusbandOutWorld",
+  "t": "技术规格 · #HusbandOutWorld"
+ },
+ "7a5bb06500b2": {
+  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
+  "t": "这个网站是怎么搭起来的：文字从哪里来，两个图层和翻译如何运作，以及每个页面上的小部件（时计和今日城堡心情）怎么知道该显示什么。先看流程图，再看文字。"
+ },
+ "7cdb69706e73": {
+  "en": "Deovandski writes",
+  "t": "Deovandski 撰写"
+ },
+ "7ced89cb3284": {
+  "en": "Public and Behind The Scenes",
+  "t": "公开与幕后"
+ },
+ "7d0f89e685fe": {
+  "en": "Good Mood, Restless or Moody",
+  "t": "好心情、躁动或喜怒无常"
+ },
+ "7ec42b5750e8": {
+  "en": "in the author's own words",
+  "t": "用作者自己的话"
+ },
+ "7f277bbf89c4": {
+  "en": "on the author's own Time Keeper",
+  "t": "在作者自己的时计上"
+ },
+ "80528fcb25b0": {
+  "en": "every place, road circle, route and label",
+  "t": "每个地点、道路圆圈、路线和标签"
+ },
+ "816c52fd2bdd": {
+  "en": "No",
+  "t": "否"
+ },
+ "82d0fd3b0c49": {
+  "en": "Minutes since 6am",
+  "t": "从早上 6 点起的分钟数"
+ },
+ "837f88c28d3f": {
+  "en": "English never waits",
+  "t": "英文从不等待"
+ },
+ "85580a1d0c1a": {
+  "en": "not your clock or your time zone",
+  "t": "不是你的时钟或你的时区"
+ },
+ "8636deb37fc5": {
+  "en": "The same for everyone",
+  "t": "对每个人都一样"
+ },
+ "86f428c90934": {
+  "en": "a static website",
+  "t": "一个静态网站"
+ },
+ "8753ff4bd858": {
+  "en": "A new or changed piece shows in English on the translated pages until the next batch, so a change to the English is never held back.",
+  "t": "新增或改动的片段在下一批翻译之前，会在翻译页面上以英文显示，所以英文的改动从不会被耽搁。"
+ },
+ "87614b5306a3": {
+  "en": "The map file",
+  "t": "地图文件"
+ },
+ "881e7431f916": {
+  "en": "Pull request",
+  "t": "拉取请求"
+ },
+ "8a98d314cbaa": {
+  "en": "The big picture",
+  "t": "全局"
+ },
+ "8ad8302d110b": {
+  "en": "Translations",
+  "t": "翻译"
+ },
+ "8f6061d86493": {
+  "en": "From the author's notes to your screen",
+  "t": "从作者的笔记到你的屏幕"
+ },
+ "95354975d161": {
+  "en": "each paragraph, heading or button, named by a hash of its English",
+  "t": "每个段落、标题或按钮，都以其英文的哈希值命名"
+ },
+ "968030ff101e": {
+  "en": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28",
+  "t": "2019 年是 1093 A.G.，逐日对应；2 月 29 日算作 2 月 28 日"
+ },
+ "9694acc4be40": {
+  "en": "Was it public on the old blog, or does it have a Website Description?",
+  "t": "它在旧博客上公开过吗，或者有 Website Description 吗？"
+ },
+ "99229c8771ad": {
+  "en": "Translated ahead of time",
+  "t": "提前翻译"
+ },
+ "99560da1c3d2": {
+  "en": "reads them and writes every page",
+  "t": "读取它们并生成每一个页面"
+ },
+ "9ae489d58c3a": {
+  "en": "shows one view or both",
+  "t": "显示其中一种视图或两种都显示"
+ },
+ "9b164ce1904f": {
+  "en": "Your choices",
+  "t": "你的选择"
+ },
+ "9babe285a49f": {
+  "en": "One lit up",
+  "t": "点亮一个"
+ },
+ "9bb44aa2c263": {
+  "en": "One source",
+  "t": "单一来源"
+ },
+ "9c3a7e63722a": {
+  "en": "in each language",
+  "t": "以每种语言呈现"
+ },
+ "a05fb425e0f0": {
+  "en": "the switch, the language, game scores, the map's layers",
+  "t": "开关、语言、游戏分数、地图图层"
+ },
+ "a2d26e9c6fbd": {
+  "en": "with the author's own line and a link back",
+  "t": "附上作者自己的原话和返回链接"
+ },
+ "a50f03efb42b": {
+  "en": "Every date found",
+  "t": "找到的每一个日期"
+ },
+ "a6b56d6740f1": {
+  "en": "The author's files",
+  "t": "作者的文件"
+ },
+ "a92045c202a6": {
+  "en": "The originals stay as written",
+  "t": "原稿保持原样"
+ },
+ "b432e84d7b74": {
+  "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
+  "t": "本站的一切都由仓库里作者的原稿构建而成：小说、世界观笔记、电子表格和美术。构建过程把它们变成页面，再由 GitHub Pages 作为普通文件提供。网站背后没有数据库，也没有在服务器上运行的代码。"
+ },
+ "b58d4a22ec44": {
+  "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
+  "t": "想看这次构建的实时数据（提交、页面数、翻译进度、你的浏览器规格）？那是<a href=\"/debug/\">详细统计信息</a>。本页讲的是“为什么”，那一页讲的是“是什么”。"
+ },
+ "b6bc0d876b0e": {
+  "en": "Gadgets on other sites",
+  "t": "其他网站上的小部件"
+ },
+ "b8d3b9b2301e": {
+  "en": "Its travel map",
+  "t": "它的旅行地图"
+ },
+ "bbbb14e2e1c3": {
+  "en": "a month and a day, or a year",
+  "t": "某月某日，或某一年"
+ },
+ "be5410b4fab4": {
+  "en": "One map, three projects",
+  "t": "一张地图，三个项目"
+ },
+ "c015c4e85c71": {
+  "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
+  "t": "本系列自己的名字在每种文字中都按读音书写，从不意译，这样读者就能念出来；由普通英文单词组成的名字则会翻译。"
+ },
+ "c1e1753cc8d4": {
+  "en": "the source",
+  "t": "来源"
+ },
+ "c35864af007c": {
+  "en": "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading).",
+  "t": "第 5 弧中说，城堡的心情在几天前达到了顶点，而且没有回落；从一周平滑过渡到下一周，能让坏心情持续几天（我们的解读）。"
+ },
+ "c4fc66de0eec": {
+  "en": "The Vraki Calendar",
+  "t": "弗拉基历"
+ },
+ "c639fabbc0de": {
+  "en": "road circles",
+  "t": "个道路圆圈"
+ },
+ "c6f57b450bc3": {
+  "en": "no cookies, no analytics, no ads",
+  "t": "无 Cookie、无分析、无广告"
+ },
+ "c81bc3cc80d9": {
+  "en": "when the first half timehunk begins",
+  "t": "第一个半 timehunk 开始的时刻"
+ },
+ "c8c01815f1a1": {
+  "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
+  "t": "右下角的怀表跟随你自己的时钟，所以它会用半 timehunk 告诉你一天中的时间。它只读取时钟，别的什么都不读：什么都不保存，什么都不发送。名称、时刻和颜色来自作者的世界历法电子表格；怀表是他画的图，只点亮当前的半 timehunk。"
+ },
+ "c8e0921fc60a": {
+  "en": "the Good Mood Inn is shut",
+  "t": "好心情旅馆关门"
+ },
+ "ce071ebc13aa": {
+  "en": "cookies, analytics and ads",
+  "t": "Cookie、分析和广告"
+ },
+ "ce741c5d9416": {
+  "en": "One tag",
+  "t": "一个标签"
+ },
+ "cf01481f626d": {
+  "en": "Privacy",
+  "t": "隐私"
+ },
+ "d07e4a7f056e": {
+  "en": "The same page",
+  "t": "同一个页面"
+ },
+ "d1f54ba162f5": {
+  "en": "On its day",
+  "t": "放在对应的日子上"
+ },
+ "d21e24c3e494": {
+  "en": "Sixteen half timehunks",
+  "t": "十六个半 timehunk"
+ },
+ "d2696637bea7": {
+  "en": "Nothing sent anywhere",
+  "t": "不向任何地方发送"
+ },
+ "d2ab26cbbde3": {
+  "en": "on Deovandski.com, Sinoi the Fisherman or Vraki West March",
+  "t": "在 Deovandski.com、Sinoi the Fisherman 或 Vraki West March 上"
+ },
+ "d4231bb27ecd": {
+  "en": "The Interactive World Map",
+  "t": "互动世界地图"
+ },
+ "d489a657688d": {
+  "en": "English that doesn't change keeps its hash, so a piece is translated once.",
+  "t": "没有改动的英文保持同样的哈希值，所以一个片段只翻译一次。"
+ },
+ "d57aa624207f": {
+  "en": "draws the layers and works out the Hash bands",
+  "t": "绘制图层并计算哈什带"
+ },
+ "d783b5281af7": {
+  "en": "the build runs on every change",
+  "t": "每次改动都会运行构建"
+ },
+ "de46e9a3f08b": {
+  "en": "One tag on another site",
+  "t": "在其他网站上只需一个标签"
+ },
+ "dea977090f25": {
+  "en": "gadgets other sites can use",
+  "t": "个其他网站可用的小部件"
+ },
+ "e1ce7804b181": {
+  "en": "Never invented",
+  "t": "绝不编造"
+ },
+ "e4dd65ffb7e6": {
+  "en": "each week of five days gets a fixed value from its number",
+  "t": "每个五天的周都会根据其编号得到一个固定值"
+ },
+ "ed9e45a6370f": {
+  "en": "by Claude, in batches",
+  "t": "由 Claude 分批完成"
+ },
+ "edb70bb0e364": {
+  "en": "places on the map",
+  "t": "个地图上的地点"
+ },
+ "ef0410d3a8f3": {
+  "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
+  "t": "本站只在你的浏览器里保存少量选择，以及你打开过的页面的副本以便离线使用，除此之外什么都不保存。托管本站的 GitHub 在向你发送页面时会看到你的 IP 地址。小部件只读取你设备的时钟或日期，不保存任何东西。本站保存的每个键都在<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">隐私政策</a>中列出，如果有一个没列出，构建就会停止。"
+ },
+ "f010a59eb667": {
+  "en": "What stays on your device",
+  "t": "留在你设备上的东西"
+ },
+ "f2a5877d8cd0": {
+  "en": "4 or 5",
+  "t": "4 或 5"
+ },
+ "f33cea5d9e28": {
+  "en": "Where the calendar's dates come from",
+  "t": "历法中的日期从哪里来"
+ },
+ "f594f30ef172": {
+  "en": "Your browser's local storage",
+  "t": "你浏览器的本地存储"
+ },
+ "f6b4863031e0": {
+  "en": "The switch at the top",
+  "t": "顶部的开关"
+ },
+ "f7148a1c3c78": {
+  "en": "From today's date to the castle's mood",
+  "t": "从今天的日期到城堡的心情"
+ },
+ "ff8e6b923496": {
+  "en": "A World Lore note",
+  "t": "一份世界观笔记"
+ }
+}

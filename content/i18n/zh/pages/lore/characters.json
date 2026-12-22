@@ -71,6 +71,10 @@
   "en": "<strong>Birthday:</strong> 965 A.G. Asa 12th.",
   "t": "<strong>生日：</strong>965 A.G. 阿萨 12日。"
  },
+ "03679bdfd011": {
+  "en": "130 cm",
+  "t": "130 厘米"
+ },
  "0371b6461b73": {
   "en": "<strong>Intelligence:</strong> knows alcohol very well, but years of drinking have dulled how much he takes in, even though he heals himself, since he spends most of his time drunk.",
   "t": "<strong>智力：</strong>对酒非常了解，但多年的饮酒让他的吸收能力变差了，尽管他会治疗自己，因为他大部分时间都醉着。"
@@ -90,10 +94,6 @@
  "042bfb54c555": {
   "en": "Named in Vol 2: he works at Sanbi's experimental farm, where Fanbiro bred a flock of fanchakis. \"The eggs looked healthy, according to Gony\", and he swore on his soul they weren't fried in lard.",
   "t": "在第 2 卷中被提到：他在桑比的实验农场工作，凡比罗在那里繁育了一群凡查基。“据戈尼说，那些蛋看起来很健康”，他还以自己的灵魂发誓，蛋没有用猪油炸过。"
- },
- "04ebb9cc3044": {
-  "en": "Manhia, an exotic-food farmer from Forway, wanted to bring back the recipes he craved so much and sought out the family, only to find Perderhora was all that was left. Asking nicely didn't work, so he captured him and brought him to <a href=\"#gabiro-sanbi-royal\">Gabiro</a>, who shared his interest in soul research and had become his pen pal. Gabiro ran all kinds of experiments to \"fix\" Perderhora's soul, but only made it worse: now he can't talk, though at least he gained more interfaces and grew in power. Manhia then decided to parade Perderhora around in freak shows instead, after forcing him to get a badge and sign a contract (some have said it isn't legal). During one of those trips, near Deltacross, members of the <a href=\"/lore/factions/#pussy-power\">Pussy Power</a> faction pounced on the caravan and freed all the freak show members. Perderhora escaped in the chaos, and has never been seen again.",
-  "t": "曼希娅是一个来自福威的异国美食农场主，想找回他朝思暮想的那些菜谱，于是去找这个家族，却发现只剩下佩尔德奥拉一个人。好言相求不管用，他就抓住了他，把他带到了<a href=\"#gabiro-sanbi-royal\">加比罗</a>那里，加比罗和他一样对灵魂研究感兴趣，成了他的笔友。加比罗做了各种实验想“修好”佩尔德奥拉的灵魂，却只让情况更糟：现在他不会说话了，不过至少他获得了更多界面，力量也增强了。曼希娅随后决定让佩尔德奥拉在畸形秀里巡回展出，之前还逼他办了身份牌、签了合同（有人说那不合法）。在其中一次巡演途中，在德尔塔克罗斯附近，<a href=\"/lore/factions/#pussy-power\">普西帕瓦</a>派系的成员突袭了车队，解放了畸形秀的所有成员。佩尔德奥拉趁乱逃走了，从此再也没人见过他。"
  },
  "054479dde7d2": {
   "en": "<strong>Strengths:</strong> Gabiro's caretaker, and a partner of sorts, though not as involved or helpful as you'd expect; sincere; agreeable; non-authoritarian; responsive; modest; clean.",
@@ -126,10 +126,6 @@
  "06c14b40f596": {
   "en": "<strong>Flaws:</strong> inefficient; cunning; overthinks; tasteless; materialistic; predatory.",
   "t": "<strong>缺点：</strong>效率低；狡猾；想太多；品味差；物质主义；掠夺成性。"
- },
- "06c57c05f1e2": {
-  "en": "Born in Sundeath and raised in one of the Pharaoh's servant families, she crossed paths with <a href=\"#neferteri-sanbi-royal\">Neferteri</a> on one of her visits and decided to follow her instead. She has worked in Sanbi ever since. Not an adventurer. With <a href=\"#posaqui-sanbi\">Posaqui</a>, she took the summaries of <a href=\"#sinoi-sanbi-east\">Sinoi</a>, who as the Sanbi Eye would chitchat with village chiefs; Posaqui wrote them into the letters sent to Sanbi Castle under Harry's name.",
-  "t": "她在桑德斯出生，在法老的一个仆人家族中长大，在<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>的一次来访中和她相遇，决定转而追随她。从那以后她一直在桑比工作。不是冒险者。她和<a href=\"#posaqui-sanbi\">波萨基</a>一起接收<a href=\"#sinoi-sanbi-east\">西诺伊</a>的总结，西诺伊以桑比之眼的身份和村长们闲聊；波萨基再把它们写进以哈利的名义寄往桑比城堡的信里。"
  },
  "06cf7144ac4f": {
   "en": "<small>place</small>Blood",
@@ -243,10 +239,6 @@
   "en": "<strong>Habits:</strong> sits around a lot, with a tired, old look and a resting-bitch face that doesn't express much; a wave of his hand is all the emotion he shows.",
   "t": "<strong>习惯：</strong>经常坐着，一副疲惫苍老的神情和一张没什么表情的天生臭脸；挥一挥手就是他表露的全部情绪。"
  },
- "0b851e292975": {
-  "en": "She grew up in Forway with lots of brothers and sisters, and parents who were never home, working their asses off, so she developed a \"figure it out\", \"roll with the punches\" instinct. She was working at a bar when she met <a href=\"#laramy-broken-tree\">Laramy</a>, and the thought of traveling around with such a lovely man sparked her interest, along with her worry that people would take advantage of him.",
-  "t": "她在福威长大，有很多兄弟姐妹，父母总是不在家，拼命工作，所以她养成了一种“自己想办法”“见招拆招”的本能。她在一家酒吧工作时认识了<a href=\"#laramy-broken-tree\">拉勒米</a>，和这样一个可爱的男人一起四处旅行的想法激起了她的兴趣，同时她也担心别人会占他便宜。"
- },
  "0b9cf15d21aa": {
   "en": "<strong>Looks up to:</strong> father figures, especially ones like her own father.",
   "t": "<strong>崇拜：</strong>父亲般的人，尤其是像她自己父亲那样的。"
@@ -266,10 +258,6 @@
  "0c4e0d1157fa": {
   "en": "<strong>Speech:</strong> a sweet grandma voice: loving and caring, making sure others are okay, and asking again to nudge people into her care. \"Honey\", \"Hon\".",
   "t": "<strong>说话方式：</strong>甜美的奶奶嗓：充满爱、体贴，确保别人都好，还会再问一遍，好把人拉进她的照顾范围。“亲爱的”“宝贝”。"
- },
- "0c55af991e78": {
-  "en": "Born and raised in the Gandew Kingdom, he was one of the few to go outside out of self-interest, but what he wanted was to frolic with Wozefaries, which is unusual for someone like him. When rumors started, he decided to become king so he could do as he pleased, especially since the previous king was overly xenophobic. He fought the previous king in the pit and barely won, and the king also gave him his beautiful daughter, <a href=\"#satomi-high-gandew-tough-hammer\">Satomi</a>, in marriage. He accepted to save face, but deep inside he knew he wanted a Wozefaries to play with.",
-  "t": "他在甘杜王国出生长大，是少数出于私心走出去的人之一，但他想要的是和沃泽法里斯寻欢作乐，这对他这样的人来说很少见。当流言开始传开时，他决定当国王，好随心所欲，尤其是因为前任国王过于排外。他在决斗场上和前任国王交手，险胜，国王还把他美丽的女儿<a href=\"#satomi-high-gandew-tough-hammer\">里美</a>许配给了他。为了保住面子他接受了，但内心深处他知道自己想要一个沃泽法里斯来玩。"
  },
  "0ca3ffc88c75": {
   "en": "<small>guild</small>Pharaohs",
@@ -383,10 +371,6 @@
   "en": "105 cm",
   "t": "105 厘米"
  },
- "10b2ccc1c7e5": {
-  "en": "Eori (1021 A.G. Moacir 47th) is the third princess of Sanbi and the sharpest princess of the bunch. The populace assumes Sanbi's monarchy will select her to ascend the throne and continue Neferteri's wishes specifically as she laid out, giving her soul to ensure the kingdom will forever be prosperous—that's what Eori presumes of her future looming on the horizon. Safe to say there's no escape, but nobody knows what's cooking in her mind. Her tabula rasa and distant treatment of everyone seem almost as if she's trying to hide something under the face. Only a few ever have seen her genuinely smile, and if you ask them what it looked like, they will likely say \"a viciously ear-to-ear grin\" and then shake their heads to try to forget ever seeing it.",
-  "t": "埃奥丽（1021 A.G. 莫阿西尔 47日）是桑比的三公主，也是几位公主中最聪明的一位。百姓们认为桑比王室会选她登上王位，并严格按照奈菲尔特丽的规划延续她的愿望，献出自己的灵魂来确保王国永远繁荣——这就是埃奥丽对自己那即将到来的未来的设想。可以肯定她逃不掉，但没人知道她脑子里在盘算什么。她那一张白纸般的表情和对每个人的疏远态度，简直像是在掩饰什么。只有极少数人见过她真心的笑容，如果你问他们那是什么样子，他们多半会说“一个咧到耳根的凶狠笑容”，然后摇摇头，努力忘掉自己见过它。"
- },
  "10e9b0d91334": {
   "en": "<strong>Intelligence:</strong> just like Neferteri: she replies smartly and takes part in conversations, with a strong presence of mind.",
   "t": "<strong>智力：</strong>和奈菲尔特丽一模一样：她回答得很聪明，积极参与谈话，非常有定力。"
@@ -451,10 +435,6 @@
   "en": "<strong>Attracted to:</strong> maybe a human girl as big as him; he wants to find someone in a situation like his.",
   "t": "<strong>喜欢的类型：</strong>也许是一个和他一样高大的人类女孩；他想找一个和他处境相似的人。"
  },
- "13cff0be8137": {
-  "en": "Left at an orphanage in Sanbi. One day <a href=\"#gabiro-sanbi-royal\">Gabiro</a> noticed his spell power was high for his age and took him on as an apprentice. Kibe came to depend on Gabiro, and also became quick to decide without thinking things through; the carefree air about him is too much. He has been the apprentice ever since, but hasn't learned as much as an apprentice should, partly because he doesn't care enough about anything in particular. He stays silent and only speaks when spoken to, like a doormat, and his usual reply is \"Eh\" (mild interest or mild disinterest; you can't tell). He conveniently forgets tasks, or stops thinking of them as tasks at all. He doesn't like how Time Quicken feels. <a href=\"#neferteri-sanbi-royal\">Neferteri</a> passes orders to the guards through him. <a href=\"#itagiba-sanbi-royal\">Itagiba</a> never thought highly of him: of all the crap Gabiro did, taking Kibe as his apprentice was probably the worst.",
-  "t": "被丢在桑比的一家孤儿院。有一天，<a href=\"#gabiro-sanbi-royal\">加比罗</a>注意到他的咒语威力在他这个年纪算高的，就收他做了学徒。基贝变得依赖加比罗，也变得做决定很快却不经思考；他身上那股无所谓的气息实在太过了。他从那时起一直是学徒，但学到的东西没有一个学徒该学的那么多，部分原因是他对任何特定的事都不够上心。他一言不发，只有别人跟他说话时才开口，像块门垫，他通常的回答是“嗯”（略感兴趣或略不感兴趣；你分辨不出来）。他会很方便地忘记任务，或者干脆不再把它们当作任务。他不喜欢泰姆奎肯的感觉。<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>通过他向卫兵下达命令。<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>从来没看得起他：在加比罗干过的所有烂事里，收基贝做学徒大概是最糟的。"
- },
  "13dc91c3f26b": {
   "en": "Laura (1009 A.G. Asa 72nd) is a telltale rag-to-riches story, or more precisely, from being fucked in the ass to being the one fucking people up their ass. She would never put her previous courtesan life in those words, but you get the point! She is now a major force behind the courtesan places around Forway, and has a lot of people by their private parts with how much information she gathered over the years. Frequent rumors say she is the one behind Red Winga, or at least helping them rise to power to the point of interfering with some Forway legislature power, but somehow nobody seems to want to take action about it, including Forway itself.",
   "t": "劳拉（1009 A.G. 阿萨 72日）是一个典型的白手起家的故事，或者更准确地说，从被人操屁股变成了操别人屁股的那个人。她绝不会用这种字眼来形容她以前的妓女生涯，但你懂的！如今她是福威周边妓院背后的一股主要力量，凭着多年来收集的大量情报，她抓着很多人的把柄。常有传言说她就是雷德温加的幕后主使，或者至少在帮他们崛起到能干预福威部分立法权的地步，但不知为何，似乎没有人想对此采取行动，包括福威自己。"
@@ -487,17 +467,9 @@
   "en": "<strong>Attracted to:</strong> slender women about his height, though he leans toward asexual: his material possessions bring him more comfort than the insides of a woman ever could.",
   "t": "<strong>喜欢的类型：</strong>和他差不多高的苗条女人，不过他偏向无性恋：他的物质财产给他的安慰比女人的身体内部能给的多得多。"
  },
- "157234cd8b0c": {
-  "en": "She's working toward becoming Courtroom Scientist, since she loves Soul Energy interfaces and has an innate talent for them, and will likely become the next Courtroom Scientist Apprentice; her mother, though, wants her to become the next queen instead. Purple hair; doesn't wear gloves. OCD and controlling like her mother, but far more into sexual perversion and self-indulgence, where <a href=\"#neferteri-sanbi-royal\">Neferteri</a> is into controlling people's minds. Vulgar. Her favorite pajamas are pink.",
-  "t": "她正在努力成为宫廷科学家，因为她热爱灵魂能量界面，在这方面也有天赋，很可能会成为下一任宫廷科学家学徒；不过她母亲希望她成为下一任王后。紫色头发；不戴手套。像她母亲一样有强迫症、控制欲强，但她更沉迷于性变态和放纵自己，而<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>沉迷的是控制别人的心智。粗俗。她最喜欢的睡衣是粉色的。"
- },
  "15939e244490": {
   "en": "<strong>Ages:</strong> a stated age is a calendar-year age, 1039 minus the birth year, whether or not the birthday has come yet that year.",
   "t": "<strong>年龄：</strong>所写的年龄是按日历年算的年龄，即 1039 减去出生年份，不管那一年的生日到没到。"
- },
- "15c4e316cae6": {
-  "en": "Born to Darfaries parents who threw her off the Goodbye Cliff, she was rescued by Flatland. She and <a href=\"#hanako-flatland\">Hanako</a> lived a simple life working for the town and its taverns, until they met <a href=\"#yosuke-forway-wood-people-picker\">Yosuke</a> on his travels. Mimi bonded with him, and since Hanako wouldn't leave her on her own, she came along too; now they work together as a family. Mimi and Hanako aren't related by blood: both were thrown off the Goodbye Cliff, and they became sisters through circumstance. No one knows who their parents are, except the parents themselves.",
-  "t": "她生于达尔法里斯父母，被他们扔下了再见悬崖，后被弗拉特兰救下。她和<a href=\"#hanako-flatland\">花子</a>过着简单的生活，在镇上和酒馆里打工，直到她们在<a href=\"#yosuke-forway-wood-people-picker\">洋介</a>旅行时遇见了他。咪咪和他建立了感情，而花子不肯丢下她一个人，于是也跟了过来；现在她们像一家人一样一起工作。咪咪和花子没有血缘关系：两人都被扔下了再见悬崖，因为境遇而成了姐妹。没人知道她们的父母是谁，除了父母自己。"
  },
  "15c81d874b04": {
   "en": "<span class=\"kin-k\">Family</span> Parents: <a href=\"#itagiba-sanbi-royal\">Itagiba</a> <span class=\"kin-src\">(<a href=\"/novel/vol-1/\">Vol 1</a>)</span>, <a href=\"#neferteri-sanbi-royal\">Neferteri</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>, <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A/Vol%204%20Draft%203.md\">author's ruling</a>)</span>; Identical twin: <a href=\"#yacamim-sanbi-royal\">Yacamim</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">public text</a>)</span>",
@@ -531,6 +503,10 @@
   "en": "Characters (World Lore illustration)",
   "t": "角色（世界观插图）"
  },
+ "177845aa1847": {
+  "en": "154 cm",
+  "t": "154 厘米"
+ },
  "179830db5e41": {
   "en": "<strong>Speech:</strong> takes long pauses, preferring to think a sentence through before saying it; avoids stating the obvious or making things awkward. A simple word from her implies a lot.",
   "t": "<strong>说话方式：</strong>会长时间停顿，宁愿把一句话想清楚再说出口；避免说显而易见的话或让场面尴尬。她一个简单的词就暗含很多意思。"
@@ -554,10 +530,6 @@
  "18e96ce7bda8": {
   "en": "In Vol 1 he signs for a 500-sapphire debt. Eiri's \"thirty-nine years\" to pay it off is her own wrong math, and she assumed he would be paid more, too: at his pay the real contract runs far longer than she thinks.",
   "t": "在第 1 卷中，他签下了 500 萨菲尔的债。艾莉说要“三十九年”才能还清，是她自己算错了，她还以为他的报酬会更高：按他的工资，真正的合同要比她以为的长得多。"
- },
- "18f6d44b5701": {
-  "en": "WIP",
-  "t": "WIP"
  },
  "1946370044c3": {
   "en": "Also in the Pharaohs guild: <a href=\"#anpu-sundeath-pharaohs\">Anpu</a>, <a href=\"#gamal-sundeath-pharaohs\">Gamal</a>, <a href=\"#naunet-sundeath-pharaohs\">Naunet</a>. A guild is a registered household, not a bloodline.",
@@ -594,6 +566,10 @@
  "1ab30fc1361f": {
   "en": "177 cm",
   "t": "177 厘米"
+ },
+ "1adecf617a1f": {
+  "en": "228 cm",
+  "t": "228 厘米"
  },
  "1ae606853a34": {
   "en": "<strong>Birthday:</strong> 980 A.G. Moacir 71st.",
@@ -647,10 +623,6 @@
   "en": "Mimi Flatland",
   "t": "咪咪·弗拉特兰"
  },
- "1cd4ec25179b": {
-  "en": "Born to a simple family, she got to go to school because her father, <a href=\"#sinoi-sanbi-east\">Sinoi</a>, signed a contract with <a href=\"#neferteri-sanbi-royal\">Neferteri</a> in exchange for becoming her close, tight-lipped informant and contractor. Neferteri nudged <a href=\"#eiri-sanbi-royal\">Eiri</a> toward Itanema, and Eiri hired her. She's always silent, almost invisible in the background.",
-  "t": "她生在一个普通家庭，之所以能上学，是因为她父亲<a href=\"#sinoi-sanbi-east\">西诺伊</a>和<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>签了一份合同，换来的条件是成为她亲近、守口如瓶的线人和承包人。奈菲尔特丽把伊塔内玛推荐给<a href=\"#eiri-sanbi-royal\">艾莉</a>，艾莉就雇了她。她总是沉默不语，在背景里几乎隐形。"
- },
  "1d5bb9595667": {
   "en": "Takeo Forway Tea-Drinkers",
   "t": "武雄·福威·蒂·德林克斯"
@@ -658,6 +630,10 @@
  "1d660a9189ed": {
   "en": "<span class=\"kin-k\">Family</span> Spouse: <a href=\"#itagiba-sanbi-royal\">Itagiba</a> <span class=\"kin-src\">(<a href=\"/novel/vol-2/\">Vol 2</a>)</span>; Children: <a href=\"#eori-sanbi-royal\">Eori</a> <span class=\"kin-src\">(<a href=\"/novel/vol-1/\">Vol 1</a>)</span>, <a href=\"#nina-sanbi-royal\">Nina</a> <span class=\"kin-src\">(<a href=\"/novel/vol-1/\">Vol 1</a>)</span>",
   "t": "<span class=\"kin-k\">家人</span> 配偶：<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a> <span class=\"kin-src\">（<a href=\"/novel/vol-2/\">第 2 卷</a>）</span>；子女：<a href=\"#eori-sanbi-royal\">埃奥丽</a> <span class=\"kin-src\">（<a href=\"/novel/vol-1/\">第 1 卷</a>）</span>、<a href=\"#nina-sanbi-royal\">妮娜</a> <span class=\"kin-src\">（<a href=\"/novel/vol-1/\">第 1 卷</a>）</span>"
+ },
+ "1d872657c158": {
+  "en": "167 cm",
+  "t": "167 厘米"
  },
  "1e3782cec64e": {
   "en": "<small>name</small>Wilson",
@@ -695,10 +671,6 @@
   "en": "<strong>Flaws:</strong> dull; listless; willful; vague.",
   "t": "<strong>缺点：</strong>无趣；无精打采；任性；含糊。"
  },
- "1fc066fca6f9": {
-  "en": "Coema grew up in Sanbi and was King-maid before handing the position to <a href=\"#eiri-sanbi-royal\">Eiri</a>. She created and standardized the Sanbi maid uniform. She met a lovely gentleman from Forway and had Eiri, but as time passed, their love burned out. She was rather carefree with her maids, but to her credit, it formed a league of maids very loyal to the Sanbi Kingdom. Now retired, she helps out the city and the people she loves, especially Cruros: she's a friend of <a href=\"#kiko-sanbi-half-cruro\">Kiko</a>, and helped his Half-Cruro guild shine (hence the Half-Cruro in her name). <a href=\"#neferteri-sanbi-royal\">Neferteri</a> passionately dislikes her: Coema often challenged her authority and dismantled her mind games, more directly and intensely than Neferteri's cold, superior style. She has moved to Newland.",
-  "t": "科埃玛在桑比长大，在把职位交给<a href=\"#eiri-sanbi-royal\">艾莉</a>之前一直是国王女仆。她设计并统一了桑比女仆的制服。她遇到了一位来自福威的可爱绅士，生下了艾莉，但随着时间流逝，他们的爱情燃尽了。她对手下的女仆们相当随意，但值得称道的是，这造就了一支对桑比王国非常忠诚的女仆联盟。如今退休了，她帮助这座城市和她爱的人们，尤其是克鲁罗：她是<a href=\"#kiko-sanbi-half-cruro\">基科</a>的朋友，帮助他的哈夫克鲁罗公会大放异彩（所以她的名字里有哈夫克鲁罗）。<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>极其讨厌她：科埃玛经常挑战她的权威，拆穿她的心理游戏，比奈菲尔特丽那种冷冰冰、高高在上的风格更直接、更猛烈。她已经搬到了纽兰。"
- },
  "1fd2f5a2b9bd": {
   "en": "Zico (1000 A.G. Asa 69th) works for Kiko or is perhaps an assistant to him. He's like the village dog, walking about Sanbi every single day, grunting away something akin to words as he scribbles away on his journal to communicate with anyone willing to give him an ear. Some say you haven't visited Sanbi until you have spotted and said hi to Zico.",
   "t": "济科（1000 A.G. 阿萨 69日）为基科工作，或者也许是他的助手。他就像村里的狗，每天都在桑比四处溜达，一边在日记本上涂涂写写，一边嘟囔着某种类似词语的声音，和任何愿意听他说话的人交流。有人说，没见过济科、没跟他打过招呼，就不算来过桑比。"
@@ -727,10 +699,6 @@
   "en": "<small>name</small>Neferteri",
   "t": "<small>名字</small>奈菲尔特丽"
  },
- "212065f929bc": {
-  "en": "Born in Broken-Tree, <a href=\"#laramy-broken-tree\">Laramy</a>'s cousin, she made her way to Tolerideme, then to Forway once she got a bit rich. But she lost all her money gambling and ended up back in Broken-Tree, and now she's looking for ways to get back to the city and regain her old life.",
-  "t": "她生在布罗肯·特里，是<a href=\"#laramy-broken-tree\">拉勒米</a>的表妹，她先去了托勒里德梅，有点钱以后又去了福威。但她赌博输光了所有的钱，最后回到了布罗肯·特里，如今她正在想办法回到城市，夺回她过去的生活。"
- },
  "2137513fad18": {
   "en": "<strong>Race:</strong> human; born male, effeminate.",
   "t": "<strong>种族：</strong>人类；生来是男性，有些女性化。"
@@ -755,10 +723,6 @@
   "en": "<span class=\"kin-k\">Family</span> Spouse: <a href=\"#naunet-sundeath-pharaohs\">Naunet</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">public text</a>)</span>",
   "t": "<span class=\"kin-k\">家人</span> 配偶：<a href=\"#naunet-sundeath-pharaohs\">瑙内特</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">公开文本</a>）</span>"
  },
- "230d2094c5ed": {
-  "en": "Her story is similar to <a href=\"#arukia-long-bridge\">Arukia</a>'s, except that it was <a href=\"#laura-forway-white-bell\">Laura</a> herself who took an interest in her. Laura gave her some freedom, so Emelia set up a front for her real business, to help with her dealings for the <a href=\"/lore/factions/#red-winga\">Red Winga</a>: Emelia's Flowery Paradise, a flower shop in downtown Forway.",
-  "t": "她的故事和<a href=\"#arukia-long-bridge\">阿露琪娅</a>的很像，只不过对她感兴趣的是<a href=\"#laura-forway-white-bell\">劳拉</a>本人。劳拉给了她一些自由，于是艾米莉娅为她真正的生意搭了一个幌子，好帮她处理为<a href=\"/lore/factions/#red-winga\">雷德温加</a>办的事：艾米莉娅的花之乐园，福威市中心的一家花店。"
- },
  "232c57dccfd6": {
   "en": "From Big-Gyut. He grew up in a poor household and ended up in a life of crime, since that seemed like the only option. A friend of <a href=\"#clodoveu-big-gyut\">Clodoveu</a>'s: he and <a href=\"#wilson-big-gyut\">Wilson</a> ran with Clodoveu, the older one, for 5 to 7 years before the Blue Wozens poached the three of them together.",
   "t": "来自比格久特。他在一个贫穷的家庭长大，最后走上了犯罪的道路，因为那似乎是唯一的选择。<a href=\"#clodoveu-big-gyut\">克洛多韦乌</a>的朋友：他和<a href=\"#wilson-big-gyut\">威尔逊</a>跟着年长的克洛多韦乌混了 5 到 7 年，之后布卢沃增斯把他们三个一起挖走了。"
@@ -770,6 +734,10 @@
  "23a5b8bcf7f8": {
   "en": "<strong>When the books are set:</strong> Books 1 to 4 all take place in 1039 A.G.",
   "t": "<strong>书中的时间：</strong>第 1 到 4 卷都发生在 1039 A.G.。"
+ },
+ "23c868841ba2": {
+  "en": "70 cm",
+  "t": "70 厘米"
  },
  "23e2e9c1d8f5": {
   "en": "twin of Yacamim",
@@ -915,10 +883,6 @@
   "en": "<strong>Habits:</strong> aggressive, imposing posture; eye contact (through the armor).",
   "t": "<strong>习惯：</strong>姿态咄咄逼人、气势压人；（隔着盔甲）直视对方。"
  },
- "2bed4d451658": {
-  "en": "Clodoveu (984 A.G. Moacir 24th) is the leader of Blue Wozen’s second squadron and more of a babysitter of two unruly kids than a bandit. He grew up with Clodoveu and Wilson back in Gyut. He was making his way to be just another apprentice after his parents sweated blood to pay to enroll him in fundamental education—but his constant daydreaming got him kicked out. His parents then kicked him out of the home soon after, and he stumbled through life, discovering himself as he did naughtier and naughtier things until Kozaku found and hired him. Feel free to say hi if you encounter him on his day off! He is quite the gentleman to everyone. However, if you met him during his work activities then kiss your ass goodbye (in the literal sense if you're a twink, as he knows what he likes.)",
-  "t": "克洛多韦乌（984 A.G. 莫阿西尔 24日）是布卢沃增斯第二小队的队长，与其说是强盗，不如说是两个不守规矩的孩子的保姆。他是和克洛多韦乌、威尔逊一起在久特长大的。在他父母流血流汗地付钱让他接受基础教育之后，他本来正要成为又一个普通学徒——可他总爱做白日梦，结果被赶了出去。不久之后，他父母也把他赶出了家门，他跌跌撞撞地过日子，在干的坏事越来越出格的过程中认识了自己，直到小作发现并雇用了他。如果你在他休息日碰到他，尽管打招呼！他对每个人都相当有绅士风度。然而，如果你是在他干活的时候遇到他，那就跟你的屁股说再见吧（如果你是个小鲜肉，那就是字面意思，因为他很清楚自己喜欢什么。）"
- },
  "2c934a063367": {
   "en": "<small>name</small>Biny",
   "t": "<small>名字</small>比尼"
@@ -931,17 +895,9 @@
   "en": "Coema Sanbi Half-Cruro",
   "t": "科埃玛·桑比·哈夫·克鲁罗"
  },
- "2d515531bb37": {
-  "en": "He knows <a href=\"#harry-sanbi\">Harry</a> only as the Sanbi Eye, and nothing about the experiments or <a href=\"#eori-sanbi-royal\">Eori</a>. He approved Gabiro's project because <a href=\"#maiara-sanbi-royal\">Maiara</a> wanted a husband \"to her specifications\".",
-  "t": "他只知道<a href=\"#harry-sanbi\">哈利</a>是桑比之眼，对那些实验或<a href=\"#eori-sanbi-royal\">埃奥丽</a>的事一无所知。他批准了加比罗的项目，因为<a href=\"#maiara-sanbi-royal\">迈阿拉</a>想要一个“按她的规格定制”的丈夫。"
- },
  "2d94015bb3aa": {
   "en": "In his previous life, Harry was Desmond. In 978 A.G., in another universe, Desmond died of a heart attack after drinking too much coffee, eating too many tacos and working long hours. In 1039 A.G., his decaying soul was bound back to flesh in this universe, and he woke up with no idea where he was…",
   "t": "上辈子，哈利是德斯蒙德。978 A.G.，在另一个宇宙里，德斯蒙德因为喝了太多咖啡、吃了太多塔可、工作时间太长，心脏病发作而死。1039 A.G.，他那正在腐朽的灵魂在这个宇宙中被重新绑回血肉，他醒来时完全不知道自己在哪儿……"
- },
- "2d9a1df0a79c": {
-  "en": "She grew up to become the next Pharaoh, until she met the love of her life. She disliked the idea of being Pharaoh anyway: she could only marry one of her brothers, and she more or less disliked all of them. She was sick of Sundeath, and fell in love with the fantasy the moment she saw <a href=\"#itagiba-sanbi-royal\">Itagiba</a>. The more <a href=\"#gamal-sundeath-pharaohs\">Gamal</a> resisted her love, the stronger it grew, until she fled to Sanbi with Itagiba. Soon after, Itagiba was given the throne, and her experience and education helped him and the Sanbi Kingdom immensely.",
-  "t": "她从小被培养成下一任法老，直到她遇见了一生的挚爱。反正她也不喜欢当法老这个主意：她只能嫁给她的一个兄弟，而她或多或少讨厌他们所有人。她受够了桑德斯，在看到<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>的那一刻就爱上了那个幻想。<a href=\"#gamal-sundeath-pharaohs\">贾迈勒</a>越是反对她的爱，那份爱就越强烈，直到她和伊塔吉巴一起逃到了桑比。不久之后，伊塔吉巴登上了王位，而她的经验和教养给了他和桑比王国巨大的帮助。"
  },
  "2de5f93a23f5": {
   "en": "<strong>Habits:</strong> leans in and probes: the intrusive, curious type. Bright, energetic movements; carries more than she should and refuses help.",
@@ -970,10 +926,6 @@
  "2e5cb2ec5788": {
   "en": "<strong>Myers-Briggs:</strong> ISFJ.",
   "t": "<strong>Myers-Briggs：</strong>ISFJ。"
- },
- "2e72f2b6c539": {
-  "en": "<strong>Birthday:</strong> 1021 A.G. Moacir 47th.",
-  "t": "<strong>生日：</strong>1021 A.G. 莫阿西尔 47日。"
  },
  "2e96b8a92f2e": {
   "en": "Born and raised in Tolerideme, in a lower farming guild. He had a taste for alcohol since his youth, so he slowly drifted into the alcohol business, lucked out with a recipe that went gangbusters, and founded his own guild and business, where he lucks out again every once in a while. He's the current Alcohol King.",
@@ -1022,10 +974,6 @@
  "30397a9a5cf7": {
   "en": "<strong>Intelligence:</strong> some street smarts; no formal education. A plan follower.",
   "t": "<strong>智力：</strong>有些街头智慧；没受过正规教育。按计划行事的人。"
- },
- "30a009f323b9": {
-  "en": "Isekai History (Prior to Story)",
-  "t": "异世界历史（故事之前）"
  },
  "3107eaee6449": {
   "en": "<strong>Intelligence:</strong> smart when given a mission or goal. When it comes to her own decisions, she's aimless: she wants a rich life, but that's so vague she can't find a path to it, so she ends up unhappy and blames everyone else for her own mistakes. She wants the money, not the hard path to it: unlike <a href=\"#kibe-sanbi-royal\">Kibe</a>, who just wants to spend money, Arukia wants to hoard it, to feel in control and free. She holds herself back more under her \"Arukia the maid\" disguise; under a fake skin, she feels freer to act on her own terms.",
@@ -1159,10 +1107,6 @@
   "en": "Yosuke (959 A.G. Adrian 8th) is a connoisseur of food. He took the opportunity his wealthy father gave to him to travel around the world to discover as much as he could about food by working in random kitchens. After returning to Forway, he created the Wood People Picker, where he likes to experiment with everything he has learned, sometimes to the detriment of the restaurant's success by not offering any “tried and true” recipes bothering to offer past success again. If you decide to visit the restaurant, DO NOT dare argue with him unless you want to pick an intense verbal fight. You might be the biggest Darfaries that ever lived, though you will not be able to out-scream Yosuke when he is pissed.",
   "t": "洋介（959 A.G. 阿德里安 8日）是个美食行家。他抓住富有的父亲给他的机会，周游世界，在各种厨房里打工，尽可能多地探索食物。回到福威后，他创办了伍德·皮普尔·皮克，在那里他喜欢用自己学到的一切做实验，有时甚至不惜损害餐馆的成功——他不提供任何“久经考验”的菜谱，也懒得再端出以往成功过的菜。如果你决定去那家餐馆，千万别跟他争论，除非你想挑起一场激烈的骂战。你也许是有史以来最魁梧的达尔法里斯，但洋介发火的时候，你也吼不过他。"
  },
- "367a60362228": {
-  "en": "<strong>Birthday:</strong> 1023 A.G. Asa 69th.",
-  "t": "<strong>生日：</strong>1023 A.G. 阿萨 69日。"
- },
  "36cee2cd6eed": {
   "en": "The Stinger (?) is an adventurer, or at least people who have seen it assume so. This person is found once in a while wandering around, often bloodied in beast or fauna guts. Nobody knows who that is and what it is doing, so most people avoid it—even Forway guards. One day Forway will issue an official investigation and figure out who's behind it! On the other hand, quite a few people think it's just an urban legend, and investigating it is a waste of balls as it is not negatively impacting the weekly new quest rate at the Forway embassies.",
   "t": "斯廷格（?）是一名冒险者，至少见过它的人是这么认为的。人们时不时会发现这个人四处游荡，身上常常沾满魔兽或动物的血和内脏。没人知道那是谁、在做什么，所以大多数人都避开它——就连福威卫兵也是。总有一天，福威会发起正式调查，查清楚是谁在背后！另一方面，相当多的人认为这只是个都市传说，调查它纯属浪费球，因为它并没有对福威大使馆每周的新任务数量造成负面影响。"
@@ -1227,6 +1171,10 @@
   "en": "<strong>Birthday:</strong> 998 A.G. Paulin 84th.",
   "t": "<strong>生日：</strong>998 A.G. 保林 84日。"
  },
+ "3b6bbef5d00f": {
+  "en": "278 cm",
+  "t": "278 厘米"
+ },
  "3ba7e1fec768": {
   "en": "Ariana: a short brown-haired girl in a pink gown with a tall pink pointed hat.",
   "t": "阿丽亚娜：一个棕色短发的女孩，身穿粉色长礼服，戴着高高的粉色尖帽。"
@@ -1234,10 +1182,6 @@
  "3bbb36b7d52e": {
   "en": "<span class=\"kin-k\">Family</span> Parents: <a href=\"#neferteri-sanbi-royal\">Neferteri</a> <span class=\"kin-src\">(<a href=\"/novel/vol-1/\">Vol 1</a>)</span>, <a href=\"#itagiba-sanbi-royal\">Itagiba</a> <span class=\"kin-src\">(<a href=\"/novel/vol-2/\">Vol 2</a>)</span>; Sibling: <a href=\"#nina-sanbi-royal\">Nina</a> <span class=\"kin-src\">(<a href=\"/novel/vol-1/\">Vol 1</a>)</span>",
   "t": "<span class=\"kin-k\">家人</span> 父母：<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a> <span class=\"kin-src\">（<a href=\"/novel/vol-1/\">第 1 卷</a>）</span>、<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a> <span class=\"kin-src\">（<a href=\"/novel/vol-2/\">第 2 卷</a>）</span>；兄弟姐妹：<a href=\"#nina-sanbi-royal\">妮娜</a> <span class=\"kin-src\">（<a href=\"/novel/vol-1/\">第 1 卷</a>）</span>"
- },
- "3bc2b17da333": {
-  "en": "Born in Sanbi and raised by a poor family in the slums, he talked his way into a better life, and landed a contract as one of <a href=\"#neferteri-sanbi-royal\">Neferteri</a>'s agents. He's a young starter, only 16 in 1039, but despite being so precocious, he's incredibly talented and serious about his contracts, which makes almost everyone think he's older. In Vol 3, as her agent, he's the random guy stirring things up in Chapter 1.",
-  "t": "他在桑比出生，在贫民窟一个贫穷的家庭长大，靠一张嘴混上了更好的生活，还拿到了一份合同，成为<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>的密探之一。他起步很早，1039 年才 16 岁，但尽管如此早熟，他才华横溢，对待合同非常认真，以至于几乎所有人都以为他年纪更大。在第 3 卷中，作为她的密探，他就是第一章里那个煽风点火的路人。"
  },
  "3bd32cbff800": {
   "en": "<small>name</small>Kianna",
@@ -1323,9 +1267,17 @@
   "en": "Coema grew up in Sanbi and was King-maid before <a href=\"#eiri-sanbi-royal\">Eiri</a>. She created and standardized the Sanbi maid uniform. She met a lovely gentleman from Forway and had Eiri, but as time passed, their love burned out. She was rather carefree with her maids, but to her credit, it formed a league of maids very loyal to the Sanbi Kingdom. She helped out the city and the people she loves, especially Cruros: she's a friend of <a href=\"#kiko-sanbi-half-cruro\">Kiko</a>, and helped his Half-Cruro guild shine (hence the Half-Cruro in her name; she was born a Like-Fish). <a href=\"#neferteri-sanbi-royal\">Neferteri</a> passionately dislikes her: Coema often challenged her authority and dismantled her mind games, more directly and intensely than Neferteri's cold, superior style. She has moved to Newland, and she's there for a reason: she overstepped with Neferteri enough times to necessitate dismissal. In public, the story is that she sailed away instead of retiring.",
   "t": "科埃玛在桑比长大，在<a href=\"#eiri-sanbi-royal\">艾莉</a>之前是国王女仆。她设计并统一了桑比女仆的制服。她遇到了一位来自福威的可爱绅士，生下了艾莉，但随着时间流逝，他们的爱情燃尽了。她对手下的女仆们相当随意，但值得称道的是，这造就了一支对桑比王国非常忠诚的女仆联盟。她帮助过这座城市和她爱的人们，尤其是克鲁罗：她是<a href=\"#kiko-sanbi-half-cruro\">基科</a>的朋友，帮助他的哈夫克鲁罗公会大放异彩（所以她的名字里有哈夫克鲁罗；她生来是莱克菲什）。<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>极其讨厌她：科埃玛经常挑战她的权威，拆穿她的心理游戏，比奈菲尔特丽那种冷冰冰、高高在上的风格更直接、更猛烈。她已经搬到了纽兰，而这是有原因的：她多次对奈菲尔特丽越界，到了不得不被免职的地步。对外的说法是，她是坐船远行了，而不是退休。"
  },
+ "3ff2b828439e": {
+  "en": "Named in Vol 2: she runs factories (fish oil, judging by Itagiba's line). <a href=\"#itagiba-sanbi-royal\">Itagiba</a> talked with her, and \"she complained that sea storms are worse than last year\". She also mentioned that someone had forged letters to make people believe her factories had to stop for a few weeks because of broken machinery.",
+  "t": "在第 2 卷中被提及：她经营工厂（从伊塔吉巴的台词来看是鱼油厂）。<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>和她谈过话，“她抱怨今年的海上风暴比去年还糟”。她还提到，有人伪造了信件，让人们相信她的工厂因为机器故障不得不停工几周。"
+ },
  "3ffae32f56ea": {
   "en": "Naunet: two outfits of a woman, a striped golden hooded cloak and a white top and skirt with gold jewelry.",
   "t": "瑙内特：一位女子的两套服装，一件条纹金色连帽斗篷，以及一套配金饰的白色上衣和裙子。"
+ },
+ "4008365c19c6": {
+  "en": "171 cm",
+  "t": "171 厘米"
  },
  "40618060e8ea": {
   "en": "<strong>Likes and dislikes:</strong> loves money, being the center of attention and being treated as superior. Hates being on the same level as others, especially when someone she considers \"lucky\" gets ahead of her in life, and hates losing her grip on someone she's persuading. Loves dressing up in expensive clothes, or at least ones that look it, and fine food and drinks.",
@@ -1363,6 +1315,10 @@
   "en": "<strong>Intelligence:</strong> focused on adventuring, but he knows a bit more about the world than most. Doesn't care for politics.",
   "t": "<strong>智力：</strong>专注于冒险，但他对世界的了解比大多数人多一点。不关心政治。"
  },
+ "41ed946a0560": {
+  "en": "Arc 3",
+  "t": "第 3 弧"
+ },
  "42aaa5cea1b1": {
   "en": "<strong>Attracted to:</strong> Wozefaries girls: kawaii, dependent.",
   "t": "<strong>喜欢的类型：</strong>沃泽法里斯女孩：卡哇伊、依赖人的那种。"
@@ -1394,10 +1350,6 @@
  "43f1ce5e3388": {
   "en": "Zico Sanbi Half-Cruro",
   "t": "济科·桑比·哈夫·克鲁罗"
- },
- "4422e2961e99": {
-  "en": "As Queen of Sanbi, she gathered a group of loyal followers who do her bidding, mainly to keep her image, and her children's, in check, though she has mostly given up on <a href=\"#yacamim-sanbi-royal\">Yacamim</a> and <a href=\"#maiara-sanbi-royal\">Maiara</a>. Her siblings still hold a grudge: one of her brothers recently died, not of old age, but because she didn't marry him, and he stayed stuck in limerence for decades. She thinks little of <a href=\"#harry-sanbi\">Harry</a> as a person.",
-  "t": "作为桑比的王后，她召集了一群忠实的追随者为她效力，主要是为了维护她和她孩子们的形象，不过她已经基本放弃了<a href=\"#yacamim-sanbi-royal\">娅卡敏</a>和<a href=\"#maiara-sanbi-royal\">迈阿拉</a>。她的兄弟姐妹至今仍怀恨在心：她的一个兄弟最近去世了，不是因为年老，而是因为她没有嫁给他，他在痴迷中困了几十年。她不怎么把<a href=\"#harry-sanbi\">哈利</a>当人看。"
  },
  "4479e6446fab": {
   "en": "<strong>Habits:</strong> tired and sleepy, from all the Steen he chews; not much body movement. He focuses on what he has to do, and that's it.",
@@ -1435,6 +1387,10 @@
   "en": "<strong>Likes and dislikes:</strong> loves trying different foods and drinks. Hates anyone trying to take her precious Alford.",
   "t": "<strong>喜好与厌恶：</strong>爱尝试不同的食物和饮品。讨厌任何想抢走她宝贝阿尔福德的人。"
  },
+ "45a4cac63a0a": {
+  "en": "181 cm",
+  "t": "181 厘米"
+ },
  "45b6bf5fa101": {
   "en": "<strong>When he grows up:</strong> a shy mama's boy in the making: warm and kind, a bit lazy, and forever saying \"My mom told me…\".",
   "t": "<strong>长大以后：</strong>一个正在成形的害羞妈宝男：温暖善良，有点懒，嘴边永远挂着“我妈妈跟我说……”。"
@@ -1451,10 +1407,6 @@
   "en": "<small>guild</small>Forway Aquamarine-General",
   "t": "<small>公会</small>福威·阿夸马林·杰纳勒尔"
  },
- "464bd618512a": {
-  "en": "She never meets her agents at the place her letter names: she catches them on the approach road. For the explosion, she blames Gandew as the single villain, out of her grievance against anyone outside her version of reality.",
-  "t": "她从不在信里写的地点和她的密探见面：她会在来路上截住他们。至于那场爆炸，她把甘杜当作唯一的恶人来怪罪，出于她对任何不在她那套现实版本里的人的怨恨。"
- },
  "466b45f353ff": {
   "en": "<strong>Habits:</strong> focuses on one thing at a time; likes to keep his mouth or hands busy.",
   "t": "<strong>习惯：</strong>一次只专注一件事；喜欢让嘴或手忙着。"
@@ -1462,6 +1414,10 @@
  "4679885fc217": {
   "en": "Born in the Sanbi Kingdom to Wozefaries parents from Flatland City, who built a soap shop that paid for Sora's education, and she became a maid at the kingdom. She's extremely good with finances and cooking, so <a href=\"#eiri-sanbi-royal\">Eiri</a> grabbed her before anyone else could sink their fangs in. Sora accepted, finished school earlier than everyone, and went back to the Sanbi Kingdom.",
   "t": "她生在桑比王国，父母是来自弗拉特兰城的沃泽法里斯，他们开了一家肥皂店，供索拉读书，后来她成了王国的女仆。她在财务和烹饪方面非常出色，所以<a href=\"#eiri-sanbi-royal\">艾莉</a>在别人下手之前就把她抢了过来。索拉接受了，比所有人都早完成学业，回到了桑比王国。"
+ },
+ "46905e7b4d95": {
+  "en": "124 cm",
+  "t": "124 厘米"
  },
  "46b40992ab2a": {
   "en": "<strong>Flaws:</strong> uptight; too idealistic; self-important; black and white, with no gray zone.",
@@ -1567,10 +1523,6 @@
   "en": "Laura started out as a prostitute, but she was astute: she built connections and pulled strings until she could open her own brothel. Over time she opened a few more, and started doing shadier business behind the scenes to expand into other sectors. She's now one of the richest businesswomen in Forway, and hardly anyone knows it, since her proxies \"own\" her businesses instead of her.",
   "t": "劳拉起初是个妓女，但她很精明：她积攒人脉、暗中运作，直到能开自己的妓院。后来她又开了几家，并开始在幕后做些更见不得光的生意，扩展到其他行业。如今她是福威最富有的女商人之一，却几乎没人知道，因为是她的代理人“拥有”她的生意，而不是她本人。"
  },
- "4a64f7dbbe80": {
-  "en": "A loud-mouthed prick who only cared about himself; <a href=\"#harry-sanbi\">Harry</a> never met him. After the \"silent\" explosion in one of the castle towers, he later turned into a Fanchaki during a White Fire event. Researchers are digging through his published works to understand his soul research; some have figured out he was trying to reshape a soul to behave and look exactly as wanted, and suspect <a href=\"#neferteri-sanbi-royal\">Neferteri</a> directed it.",
-  "t": "一个只在乎自己的大嘴巴混蛋；<a href=\"#harry-sanbi\">哈利</a>从没见过他。城堡一座塔里那次“无声”的爆炸之后，他后来在一次白火事件中变成了一只凡查基。研究者们正在翻阅他出版的作品，试图理解他的灵魂研究；有些人已经弄明白，他当时在试图重塑一个灵魂，让它的行为和外表完全符合要求，并怀疑是<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>在背后指使。"
- },
  "4abf5cad8eb5": {
   "en": "<small>name</small>Coema",
   "t": "<small>名字</small>科埃玛"
@@ -1591,10 +1543,6 @@
   "en": "<strong>Attracted to:</strong> Wozefaries, especially ones with a high sex drive.",
   "t": "<strong>喜欢的类型：</strong>沃泽法里斯，尤其是性欲强的。"
  },
- "4bd615229eaf": {
-  "en": "Born and raised in Tolerideme, in one of the best and largest farming guilds. Thanks to his charisma and deep knowledge of farming, he became Farm King at 20, which is rather young. He met his partner, <a href=\"#luny-tolerideme-dirt-lover\">Luny</a>, when she started as the new Courtroom Scientist ten years ago: he saw in her a depth of knowledge and an appreciation for farming nobody else had. Still, he joins orgies here and there in secret. Luny doesn't seem to want kids, perhaps because the \"wife\" thing isn't a thing in Tolerideme. He had an affair with <a href=\"#aurora-tolerideme\">Aurora</a>, which led to her having a child about 8 years ago (1031 A.G.), and worked out a deal with <a href=\"#itagiba-sanbi-royal\">Itagiba</a> and <a href=\"#eiri-sanbi-royal\">Eiri</a> so Luny wouldn't find out.",
-  "t": "他在托勒里德梅出生长大，出身于最好、最大的农业公会之一。凭借他的魅力和深厚的农业知识，他二十岁就成了农业之王，这相当年轻。十年前，当<a href=\"#luny-tolerideme-dirt-lover\">露妮</a>开始担任新任宫廷科学家时，他认识了这位伴侣：他在她身上看到了别人都没有的知识深度和对农业的欣赏。尽管如此，他还是会时不时偷偷参加群交派对。露妮似乎不想要孩子，也许是因为在托勒里德梅没有“妻子”这回事。他和<a href=\"#aurora-tolerideme\">奥萝拉</a>有过一段私情，导致她在大约 8 年前（1031 A.G.）生了一个孩子，他还和<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>以及<a href=\"#eiri-sanbi-royal\">艾莉</a>达成了一项协议，不让露妮发现。"
- },
  "4bd773400632": {
   "en": "<strong>Intelligence:</strong> very smart at accounting and anything maid-related. She can organize people like no other, and does her best to create a loving environment for her maids.",
   "t": "<strong>智力：</strong>在会计和一切与女仆有关的事情上非常聪明。她组织人的能力无人能比，并尽力为她的女仆们营造一个充满爱的环境。"
@@ -1602,10 +1550,6 @@
  "4bf296f130ed": {
   "en": "<strong>Likes and dislikes:</strong> loves books and tea, and slowly munches on Waterfall finger cakes whenever she can. Hates being out in the wild, especially near or in forests, because of her past.",
   "t": "<strong>喜好与厌恶：</strong>爱书和茶，只要有机会就慢慢啃沃特福尔手指蛋糕。讨厌待在野外，尤其是森林附近或森林里，因为她的过去。"
- },
- "4c1e66bf2608": {
-  "en": "His badge reads <strong>Huneo Sanbi Sandour</strong> as of Vol 4: he's from a rich Forway family with deep ties to, and history with, the Sanbi Kingdom, in the Sandour guild (Sanbi Dock Four). He gets the Royal \"treatment\" in the future books: as tradition goes, he starts as <a href=\"#kibe-sanbi-royal\">Kibe</a>'s apprentice, but with <a href=\"#neferteri-sanbi-royal\">Neferteri</a>'s blessing, he cracks the whip and takes charge.",
-  "t": "从第 4 卷起，他的身份牌上写着<strong>胡内奥·桑比·桑杜尔</strong>：他来自福威一个富有的家族，和桑比王国有很深的联系和渊源，属于桑杜尔公会（桑比四号码头）。在之后的书里，他得到了王室“待遇”：按照传统，他从<a href=\"#kibe-sanbi-royal\">基贝</a>的学徒做起，但在<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>的祝福下，他挥起鞭子，掌控了局面。"
  },
  "4c2fcd538f89": {
   "en": "Her contract with the Red Winga:",
@@ -1666,6 +1610,10 @@
  "4f052208ab55": {
   "en": "<span class=\"kin-k\">Family</span> Spouse: <a href=\"#naunet-sundeath-pharaohs\">Naunet</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">public text</a>)</span>; Sibling: <a href=\"#naunet-sundeath-pharaohs\">Naunet</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">public text</a>, <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>; Children: <a href=\"#neferteri-sanbi-royal\">Neferteri</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>, <a href=\"#anpu-sundeath-pharaohs\">Anpu</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/bts/qa/World%20Lore/Characters.md\">author's ruling</a>)</span>, <a href=\"#bata-sundeath-pharaohs\">Bata</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/bts/qa/World%20Lore/Characters.md\">author's ruling</a>)</span>",
   "t": "<span class=\"kin-k\">家人</span> 配偶：<a href=\"#naunet-sundeath-pharaohs\">瑙内特</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">公开文本</a>）</span>；兄弟姐妹：<a href=\"#naunet-sundeath-pharaohs\">瑙内特</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">公开文本</a>、<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">笔记</a>）</span>；子女：<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">笔记</a>）</span>、<a href=\"#anpu-sundeath-pharaohs\">安普</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/bts/qa/World%20Lore/Characters.md\">作者裁定</a>）</span>、<a href=\"#bata-sundeath-pharaohs\">巴塔</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/bts/qa/World%20Lore/Characters.md\">作者裁定</a>）</span>"
+ },
+ "4f0e4967116b": {
+  "en": "245 cm",
+  "t": "245 厘米"
  },
  "4f177338559d": {
   "en": "<strong>Harry (?)</strong> is a stranger born somewhere in the western part of our world. He was living a mundane life until he had a heart attack and dropped dead. He was on his way to becoming nothingness in his eternal rest, but suddenly at 1039 A.G. Paulin 14th, he was summoned. Now his memories of past life got jumbled. He doesn't even know who he truly is or what he is capable of, but that's not all of his woes, for his supposed new home does not feel familiar at all—surely, a long, rough journey is now ahead of him.",
@@ -1771,6 +1719,10 @@
   "en": "The middle child of parents too busy with the younger kids and work to give him attention. A neighborhood friend talked him into stealing something, and he thought it was pretty cool: money for doing basically nothing (other than stealing). He was barely making ends meet, running with <a href=\"#marcus-big-gyut\">Marcus</a> and <a href=\"#clodoveu-big-gyut\">Clodoveu</a> (the older one, their minder) for 5 to 7 years, when the Blue Wozens poached the three of them together. One day he crossed paths with <a href=\"#fernan-blood-blue-flower-red-bone\">Fernan</a> and his Black Sapphire colleagues, and tried to steal Fernan's bow. He got his face punched to oblivion and back for it, so he used his memory, and his money, to recreate the bow as closely as he could.",
   "t": "他是家里的老二，父母忙着照顾更小的孩子和工作，顾不上他。一个邻居朋友怂恿他去偷东西，他觉得这挺酷的：基本上什么都不用干（除了偷）就能拿到钱。他勉强糊口，和<a href=\"#marcus-big-gyut\">马库斯</a>、<a href=\"#clodoveu-big-gyut\">克洛多韦乌</a>（年长的那个，照看他们的人）混了 5 到 7 年，这时布卢沃增斯把他们三个一起挖走了。有一天他碰上了<a href=\"#fernan-blood-blue-flower-red-bone\">费尔南</a>和他的布莱克萨菲尔同僚，想偷费尔南的弓。结果他被一拳打得魂飞魄散又魂归原位，于是他凭着记忆，花了钱，尽可能还原了那把弓。"
  },
+ "522b23e321c4": {
+  "en": "197 cm",
+  "t": "197 厘米"
+ },
  "5264a162cce9": {
   "en": "Magi (1020 A.G. Asa 3rd) came from Blood and now wanders throughout the kingdoms after becoming a pearl adventurer. She knows her narcolepsy is the last trait someone in her position should have, but she has to find her father after his suspicious demise! Especially after the lies his supposed friends babbled to her family to soothe the pain. Plus, her family guild is being burdened by a fair amount of debt, so she has to help her mom keep things afloat and her young brother in school to have a better opportunity in life.",
   "t": "玛姬（1020 A.G. 阿萨 3日）来自布拉德，成为珀尔级冒险者后，如今在各王国之间四处游历。她知道，嗜睡症是她这种处境的人最不该有的特质，但她必须在父亲可疑地离世后找到他！尤其是在他那些所谓的朋友对她家人编了一堆谎话来抚平伤痛之后。再说，她家的公会背负着相当多的债务，所以她必须帮妈妈维持生计，还要让年幼的弟弟继续上学，好让他将来有更好的机会。"
@@ -1827,9 +1779,9 @@
   "en": "<strong>Habits:</strong> props herself against the wall for the real talks; gestures, with a big sister's condescending tone, but she means well; gets angry if people mess with her stuff.",
   "t": "<strong>习惯：</strong>说正经话时会靠在墙上；带着大姐姐式居高临下的语气比手画脚，但她是好意；如果有人乱动她的东西，她会生气。"
  },
- "54f4ec39470a": {
-  "en": "He's very subservient to <a href=\"#neferteri-sanbi-royal\">Neferteri</a> and models himself on her: he keeps no logbook, holding his notes and reports in his head, rehearsed to give the Queen just the right amount of information without wasting her time. He doesn't play mind games and isn't the experimental type: when he acts, he knows the outcome from practice. Very autistic, he's stuck doing things a certain way (killing with the spike of his Stinger helmet, for example). Even in disguise, he gives himself away by how instantly ready to fight and how aware of his surroundings he is.",
-  "t": "他对<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>极其顺从，并以她为榜样：他不记日志，把笔记和报告都记在脑子里，反复演练，好给王后恰到好处的信息量，不浪费她的时间。他不玩心理游戏，也不是爱尝试的类型：他行动时，靠练习就知道结果。他有很明显的自闭症特征，执着于用特定的方式做事（比如用他斯廷格头盔上的尖刺杀人）。即使伪装起来，他也会因为随时准备战斗、对周围环境高度警觉而暴露自己。"
+ "550b173f0fbb": {
+  "en": "Arc 2",
+  "t": "第 2 弧"
  },
  "5517cb28c24a": {
   "en": "Eori (1021 A.G. Asa 47th) is the third princess of Sanbi and the sharpest princess of the bunch. The populace assumes Sanbi's monarchy will select her to ascend the throne and continue Neferteri's wishes specifically as she laid out, giving her soul to ensure the kingdom will forever be prosperous—that's what Eori presumes of her future looming on the horizon. Safe to say there's no escape, but nobody knows what's cooking in her mind. Her tabula rasa and distant treatment of everyone seem almost as if she's trying to hide something under the face. Only a few ever have seen her genuinely smile, and if you ask them what it looked like, they will likely say \"a viciously ear-to-ear grin\" and then shake their heads to try to forget ever seeing it.",
@@ -1883,10 +1835,6 @@
   "en": "Maicon Crossroads Black-Dove",
   "t": "迈孔·克罗斯罗兹·布莱克·达夫"
  },
- "5789bca30109": {
-  "en": "Lofinghy (993 A.G Adrian 51th) is a well-known Forway General on the entire East Coast. The armor and general cap are a dead giveaway, yes, but many people will still recognize him when he is dressed in plain clothes. He was born and raised in the fish-smelling Sanbi Kingdom, but at the tender age of fifteen, he suddenly skipped town and went to Forway to grind away. It was an odd decision, but he knew that's where the money was. He was on the grind until he eventually rose to become an aquamarine captain at Forway. However, the more time passed, the more he longed for Sanbi Kingdom, its laid-back vibe, and tasty, homely meals. With more power, there's a greater ability to bend fate to your will, so he created an opportunity to move back to Sanbi while remaining a top dog. Now the Captain of the Forway embassy in Sanbi, he works—and drinks—closely with Sanbi Royals to push for better Sanbi policies. If you want to get cozy with him, make sure to buy a Purply Smart Lambic Beer, and say “I don’t agree with you” in something random he said before in public. Just do that and he will debate you for the rest of the day.",
-  "t": "洛芬吉（993 A.G 阿德里安 51日）是整个东海岸都知名的福威将军。盔甲和将军帽确实一眼就能认出来，但就算他穿着便服，很多人还是能认出他。他在满是鱼腥味的桑比王国出生长大，但在十五岁那年，他突然离开家乡，去福威打拼。这是个奇怪的决定，但他知道钱在那儿。他一直埋头苦干，最终升为福威的阿夸马林级队长。然而，时间过得越久，他就越怀念桑比王国、那里悠闲的氛围和美味的家常饭菜。权力越大，就越有能力让命运顺从自己的意愿，所以他创造了一个机会，在保持高位的同时搬回桑比。如今作为福威驻桑比大使馆的队长，他与桑比王室密切合作——也密切地一起喝酒——推动更好的桑比政策。如果你想和他套近乎，一定要买一杯珀普利·斯马特·兰比克啤酒，然后针对他以前在公开场合说过的随便什么话说一句“我不同意你的看法”。只要这么做，他就会和你辩论一整天。"
- },
  "57a33f86a2e6": {
   "en": "<strong>Intelligence:</strong> very smart with accounting and numbers in general, but her social skills took a hit. She also picked up cooking like a pro along the way.",
   "t": "<strong>智力：</strong>在会计和数字方面非常聪明，但社交能力受到了影响。一路上她还学会了一手专业级的厨艺。"
@@ -1930,10 +1878,6 @@
  "5928096f8e8b": {
   "en": "Alford (980 A.G Moacir 71th) is a sucker for anything farming related, so much so it landed him the Dirt King, also called Farm King, role when he was only twenty years old. He met his partner (Luny) when she began working as the new Courtroom Scientist ten years ago, getting fixated on her inventions and improvements in farming. But due to his narrow mind, or likely being in a sort of spectrum, any girl can effortlessly sweet talk him if they start blabbing about farming, leading him to still participates in orgies here and there in secret-ish, leading him on hot water now and then with Luny, and only her apparently since nobody else at Tolerideme cares what you so sexually as long as you take care of the children you make. Some faint rumors state Alford had a child already but refused to take care of it. Still, that rumor was created most likely to either light a fire under Luny’s butt to stop bitching and just have a child with him already or by someone interested in taking over Alford’s position.",
   "t": "阿尔福德（980 A.G 莫阿西尔 71日）对任何与农业相关的东西都毫无抵抗力，以至于他年仅二十岁就当上了泥土之王，也叫农业之王。十年前，当露妮开始担任新任宫廷科学家时，他认识了自己的伴侣（露妮），迷上了她在农业方面的发明和改进。但由于他心思单纯，或者很可能处于某种谱系上，任何女孩只要开始滔滔不绝地谈论农业，就能毫不费力地用甜言蜜语哄住他，这导致他至今仍然半偷偷摸摸地时不时参加群交，也时不时因此和露妮闹得不可开交——显然只有露妮在意，因为在托勒里德梅，只要你照顾好自己生的孩子，没人在乎你的性生活。有一些隐约的传言说，阿尔福德已经有过一个孩子，但拒绝抚养。不过，这个传言很可能是有人编出来的，要么是为了催一催露妮，让她别再抱怨，赶紧和他生个孩子，要么是某个想取代阿尔福德位置的人。"
- },
- "593223054a80": {
-  "en": "140 cm",
-  "t": "140 厘米"
  },
  "59565f352d3a": {
   "en": "<strong>Speech:</strong> lots of \"could\", \"would\", \"maybe\", \"hmm\" and \"ahh\"; tries not to be pushy; forgets names, so he tends not to use them.",
@@ -1987,6 +1931,10 @@
   "en": "78 kg",
   "t": "78 公斤"
  },
+ "5c6ef236c608": {
+  "en": "Arcs 4 and 5",
+  "t": "第 4、5 弧"
+ },
  "5c72b108f095": {
   "en": "<strong>Speech:</strong> quick to agree or disagree and move on as soon as he has heard the other person out. His voice is tired, raspy and detached, even though his words show he listened to every word.",
   "t": "<strong>说话方式：</strong>听完对方的话后，很快表示同意或反对，然后就转向下一件事。他的声音疲惫、沙哑、冷淡，尽管他的话表明他每个字都听进去了。"
@@ -1998,10 +1946,6 @@
  "5cf6d1f889ac": {
   "en": "Also in the Blue-Flower-Red-Bone guild: <a href=\"#fernan-blood-blue-flower-red-bone\">Fernan</a>, <a href=\"#akemi-blood-blue-flower-red-bone\">Akemi</a>, <a href=\"#jonem-blood-blue-flower-red-bone\">Jonem</a>. A guild is a registered household, not a bloodline.",
   "t": "同属布卢·弗劳尔·雷德·博恩公会的还有：<a href=\"#fernan-blood-blue-flower-red-bone\">费尔南</a>、<a href=\"#akemi-blood-blue-flower-red-bone\">明美</a>、<a href=\"#jonem-blood-blue-flower-red-bone\">乔内姆</a>。公会是登记在册的家户，不是血统。"
- },
- "5cfa1baed25f": {
-  "en": "Coema grew up in Sanbi and was King-maid before handing the position to <a href=\"#eiri-sanbi-royal\">Eiri</a>. She created and standardized the Sanbi maid uniform. She met a lovely gentleman from Forway and had Eiri, but as time passed, their love burned out. She was rather carefree with her maids, but to her credit, it formed a league of maids very loyal to the Sanbi Kingdom. Now retired, she helps out the city and the people she loves, especially Cruros: she's a friend of <a href=\"#kiko-sanbi-half-cruro\">Kiko</a>, and helped his Half-Cruro guild shine (hence the Half-Cruro in her name). <a href=\"#neferteri-sanbi-royal\">Neferteri</a> passionately dislikes her: Coema often challenged her authority and dismantled her mind games, more directly and intensely than Neferteri's cold, superior style. She has moved to Newland, and she's there for a reason: she overstepped with Neferteri enough times to necessitate dismissal.",
-  "t": "科埃玛在桑比长大，在把职位交给<a href=\"#eiri-sanbi-royal\">艾莉</a>之前一直是国王女仆。她设计并统一了桑比女仆的制服。她遇到了一位来自福威的可爱绅士，生下了艾莉，但随着时间流逝，他们的爱情燃尽了。她对手下的女仆们相当随意，但值得称道的是，这造就了一支对桑比王国非常忠诚的女仆联盟。如今退休了，她帮助这座城市和她爱的人们，尤其是克鲁罗：她是<a href=\"#kiko-sanbi-half-cruro\">基科</a>的朋友，帮助他的哈夫克鲁罗公会大放异彩（所以她的名字里有哈夫克鲁罗）。<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>极其讨厌她：科埃玛经常挑战她的权威，拆穿她的心理游戏，比奈菲尔特丽那种冷冰冰、高高在上的风格更直接、更猛烈。她已经搬到了纽兰，而这是有原因的：她多次对奈菲尔特丽越界，到了不得不被免职的地步。"
  },
  "5d320d5fded9": {
   "en": "Seti",
@@ -2075,10 +2019,6 @@
   "en": "Born and raised in Tolerideme, in one of the best and largest farming guilds. Thanks to his charisma and deep knowledge of farming, he became Farm King at 20, which is rather young. He met his partner, <a href=\"#luny-tolerideme-dirt-lover\">Luny</a>, when she started as the new Courtroom Scientist ten years ago: he saw in her a depth of knowledge and an appreciation for farming nobody else had. Still, he joins orgies here and there in secret. Luny doesn't seem to want kids, perhaps because the \"wife\" thing isn't a thing in Tolerideme. He had an affair with <a href=\"#aurora-tolerideme\">Aurora</a>, which led to her having a child about 8 years ago (1031 A.G.), and worked out a deal with <a href=\"#itagiba-sanbi-royal\">Itagiba</a> and <a href=\"#coema-sanbi-half-cruro\">Coema</a> so Luny wouldn't find out; <a href=\"#eiri-sanbi-royal\">Eiri</a> inherited the secret when she became King-maid.",
   "t": "他在托勒里德梅出生长大，出身于最好、最大的农业公会之一。凭借他的魅力和深厚的农业知识，他二十岁就成了农业之王，这相当年轻。十年前，当<a href=\"#luny-tolerideme-dirt-lover\">露妮</a>开始担任新任宫廷科学家时，他认识了这位伴侣：他在她身上看到了别人都没有的知识深度和对农业的欣赏。尽管如此，他还是会时不时偷偷参加群交派对。露妮似乎不想要孩子，也许是因为在托勒里德梅没有“妻子”这回事。他和<a href=\"#aurora-tolerideme\">奥萝拉</a>有过一段私情，导致她在大约 8 年前（1031 A.G.）生了一个孩子，他还和<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>以及<a href=\"#coema-sanbi-half-cruro\">科埃玛</a>达成了一项协议，不让露妮发现；<a href=\"#eiri-sanbi-royal\">艾莉</a>成为国王女仆时继承了这个秘密。"
  },
- "60905f3d276d": {
-  "en": "A simple man with a simple life. His wife died early, and with few resources, he wanted more for his only daughter, <a href=\"#itanema-sanbi-east\">Itanema</a>, so he sought an audience with <a href=\"#neferteri-sanbi-royal\">Neferteri</a>, who arranged a better life for Itanema in exchange for Sinoi doing anything she wanted. He lived in Sanbi East. Around 1015 A.G., when Itanema was 3, he made his living as a fisherman out of Sanbi, with a light rod and 25 Pearls to his name. He fished from the docks first, then bought his way up: a rowboat, a sail skiff, then a Sanbi fishing boat for the open sea and the islands. He followed the fish across the kingdoms, paying merchant boats for passage, and sold his catch at whichever market paid best that day. When the Pearls ran short, he borrowed: first from the Forway embassies, then from loan sharks. He never fished in or traveled to Hifuna, Bahyum or Aldemeri (too dangerous for him), Fuhrair or Old Fuhrair (too cold), or Gandew, Sundeath or Endlessboil (too hot).",
-  "t": "一个过着简单生活的简单男人。他的妻子早逝，资源又少，他想给独生女<a href=\"#itanema-sanbi-east\">伊塔内玛</a>更多，于是请求觐见<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>，奈菲尔特丽为伊塔内玛安排了更好的生活，条件是西诺伊做她想让他做的任何事。他住在桑比伊斯特。1015 A.G. 前后，伊塔内玛 3 岁时，他在桑比以打鱼为生，身上只有一根轻竿和 25 珀尔。他先在码头钓鱼，然后一点点买上去：一条划艇，一条帆船小舟，再到一艘能出远海、去各个岛屿的桑比渔船。他追着鱼穿越各个王国，付钱搭商船，把渔获卖给当天出价最高的市场。珀尔不够时，他就借钱：先向福威的各个大使馆借，后来向放高利贷的借。他从没在希富纳、巴休姆或阿尔德梅里（对他来说太危险）、弗莱尔或旧弗莱尔（太冷），或甘杜、桑德斯、恩德莱斯博伊尔（太热）钓过鱼或旅行过。"
- },
  "60b9da50fa3c": {
   "en": "Honati's family portrait for Arc 2: a gray-haired man, a pink-haired girl and an orange-haired woman (marked with an arrow).",
   "t": "霍娜蒂第 2 弧的全家福：一个灰发男人、一个粉发女孩和一个橙发女人（用箭头标出）。"
@@ -2110,10 +2050,6 @@
  "621dcbd29e84": {
   "en": "69 kg",
   "t": "69 公斤"
- },
- "623697aed885": {
-  "en": "<strong>Flaws:</strong> mute (completely); dull; tense; boring; slight OCD issues; jealous; avoids fights.",
-  "t": "<strong>缺点：</strong>（完全）沉默；无趣；紧绷；乏味；有轻微的强迫症问题；爱嫉妒；回避打斗。"
  },
  "62504dd2f6f2": {
   "en": "<strong>Flaws:</strong> narcissistic; looks calm, but his emotions drive him to figure things out without caring about others; careless of other people's feelings even while polite: his politeness is cold rather than sincere.",
@@ -2167,10 +2103,6 @@
   "en": "Automatic behaviors: she sometimes falls asleep while eating without even realizing it.",
   "t": "自动行为：她有时吃着饭就睡着了，自己都没意识到。"
  },
- "6431c228696e": {
-  "en": "A bit sassy and straightforward, like <a href=\"#itagiba-sanbi-royal\">Itagiba</a>: she's his illegitimate child, after all. She has no idea, and her mother, now dead, didn't know who the father was; it happened while Itagiba was exploring the world under a fake name. With no family, she forged her own path, and is now an adventurer who stumbles from party to party, complaining until each one disbands and she has to find another. Her big bust comes from sigil rings, though she refuses to admit it.",
-  "t": "有点毒舌、直来直去，就像<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>：毕竟她是他的私生女。她对此一无所知，而她已故的母亲也不知道父亲是谁；那是伊塔吉巴用假名周游世界时发生的事。没有家人，她自己闯出了一条路，现在是个在各个队伍之间跌跌撞撞的冒险者，一路抱怨，直到每个队伍都解散，她又得去找下一个。她的大胸是靠印戒弄出来的，尽管她拒绝承认。"
- },
  "645b7d5b6ddf": {
   "en": "<strong>Speech:</strong> confrontational and provocative; straight to the point.",
   "t": "<strong>说话方式：</strong>爱对抗、爱挑衅；开门见山。"
@@ -2182,10 +2114,6 @@
  "64a7063645e1": {
   "en": "<strong>Birthday:</strong> 995 A.G. Adrian 37th.",
   "t": "<strong>生日：</strong>995 A.G. 阿德里安 37日。"
- },
- "64b909b26f94": {
-  "en": "Born in Sundeath and raised in one of the Pharaoh's servant families, she crossed paths with <a href=\"#neferteri-sanbi-royal\">Neferteri</a> on one of her visits and decided to follow her instead. She has worked in Sanbi ever since. Not an adventurer.",
-  "t": "她在桑德斯出生，在法老的一个仆人家族中长大，在<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>的一次来访中和她相遇，决定转而追随她。从那以后她一直在桑比工作。不是冒险者。"
  },
  "64e4ffd39005": {
   "en": "<strong>Intelligence:</strong> above average; she knows a lot about history, fauna and flora. She strives to be independent, after all.",
@@ -2222,10 +2150,6 @@
  "6689407d78d8": {
   "en": "<strong>Speech:</strong> harsh in some of his analyses, especially to avoid blood and guts; judgy, especially about Magi's adventuring.",
   "t": "<strong>说话方式：</strong>有些分析很尖刻，尤其是为了避开血腥场面；爱评判，尤其是对玛姬的冒险。"
- },
- "66a74d148b73": {
-  "en": "Perderhora (?) is an unknown person or a passive beast. The jury is still out because even catching a glimpse of him nowadays is rare. Like a scaredy cat, he avoids contact at all costs. If you see a pair of feet sticking out of the ground as you hike around deep in the forests northwest of Forway, then you likely spotted a dead person disposed of by a gang or him sleeping in a burrow. Either way, better leave him be as the few people who still know him, or more likely know of him from hearing or reading recorded history, is that he was a famous attraction of Manhia’s Crazy Circus. Focus on “was” because a group of members from Pussy Power attacked the caravan as it was passing near Dealtacross.",
-  "t": "佩尔德奥拉（?）是一个身份不明的人，或者是一头被动的魔兽。目前还没有定论，因为如今就连瞥见他一眼都很罕见。他像只胆小的猫一样，不惜一切代价避免接触。如果你在福威西北的深林中远足时看到一双脚从地里伸出来，那你很可能是发现了一具被帮派处理掉的尸体，或者是他睡在洞穴里。不管怎样，最好别去打扰他，因为少数仍然认识他——或者更可能是通过听说或阅读史料而知道他——的人说，他曾是曼希娅疯狂马戏团的著名招牌。重点在“曾是”，因为普西帕瓦的一群成员在马戏团车队经过迪尔塔克罗斯附近时袭击了它。"
  },
  "66c985c38b06": {
   "en": "<strong>Speech:</strong> relaxed, like a father two beers in. Playful with his words, but not with profanity. He points out flaws in what others say, but with a counterpoint, so he doesn't come off as an asshole.",
@@ -2331,10 +2255,6 @@
   "en": "<strong>Speech:</strong> short and sweet. She strips the emotions out and leaves the cold, hard facts; doesn't use interjections, and says \"you\", \"he\" and \"she\" far more than \"I\". She pries for information and listens; her questions are like arrows into a Bagarisa's heart. Her \"hmm, hmm\" murmurs can go either way.",
   "t": "<strong>说话方式：</strong>简短扼要。她把情绪剥掉，只留下冷冰冰的事实；不用感叹词，说“你”“他”和“她”远比说“我”多。她会刺探信息并倾听；她的问题就像射进巴加里萨心脏的箭。她那“嗯，嗯”的低声回应可好可坏。"
  },
- "6c25a839bb09": {
-  "en": "Zico (1023 A.G. Asa 69th) works for Kiko or is perhaps an assistant to him. He's like the village dog, walking about Sanbi every single day, grunting away something akin to words as he scribbles away on his journal to communicate with anyone willing to give him an ear. Some say you haven't visited Sanbi until you have spotted and said hi to Zico.",
-  "t": "济科（1023 A.G. 阿萨 69日）为基科工作，或者也许是他的助手。他就像村里的狗，每天都在桑比四处溜达，一边在日记本上涂涂写写，一边嘟囔着某种类似词语的声音，和任何愿意听他说话的人交流。有人说，没见过济科、没跟他打过招呼，就不算来过桑比。"
- },
  "6c386279f205": {
   "en": "<strong>Flaws:</strong> uncaring; self-indulgent; narcissistic; charmless.",
   "t": "<strong>缺点：</strong>漠不关心；放纵自己；自恋；没有魅力。"
@@ -2370,6 +2290,10 @@
  "6e1ef6f8a81a": {
   "en": "<strong>Intelligence:</strong> emotionally intelligent, but never speaks up.",
   "t": "<strong>智力：</strong>情商高，但从不开口表达。"
+ },
+ "6e9aaddbcc4f": {
+  "en": "<strong>Habits:</strong> likes to sit alone and think, keeping her hands busy, usually adjusting her bracelets as she ponders. She doesn't wear sleeves, and never wears rings: her jewelry is her bracelets (the \"metallic golden rings in her hands\" in Vol 1 means her wrists).",
+  "t": "<strong>习惯：</strong>喜欢一个人坐着思考，手上不停，沉思时常常摆弄她的手镯。她不穿有袖子的衣服，也从不戴戒指：她的首饰就是手镯（第 1 卷里的“她手上金属般的金环”指的是她的手腕）。"
  },
  "6eac3685d9fe": {
   "en": "<strong>Likes and dislikes:</strong> his mother's milk, Domar barley, baby food.",
@@ -2418,10 +2342,6 @@
  "70e5483f4b3e": {
   "en": "<span class=\"kin-k\">Family</span> Child: a child of Aurora and Alford, not named <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>",
   "t": "<span class=\"kin-k\">家人</span> 子女：奥萝拉和阿尔福德的孩子，未具名 <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">笔记</a>）</span>"
- },
- "70f5073b4bad": {
-  "en": "At 20, passing through Sundeath, he met his destiny: <a href=\"#neferteri-sanbi-royal\">Neferteri</a>, the most exotic and beautiful girl he had ever seen. They had some trouble, since she was to become the next Pharaoh, but she chose to flee it all and live in Sanbi with her true love. He became king in 1015 A.G. He loves his daughters all equally, but wishes he'd had at least one prince. He wears a white cape, with no beard, maybe fine stubble.",
-  "t": "二十岁那年，他路过桑德斯，遇到了自己的命运：<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>，他见过的最有异国情调、最美的女孩。他们遇到了些麻烦，因为她要成为下一任法老，但她选择抛下一切，和她的真爱一起住到桑比。他在 1015 A.G. 成为国王。他平等地爱着所有女儿，但希望至少有一个王子。他穿一件白色披风，没有胡子，也许有点细细的胡茬。"
  },
  "7102ea3b563d": {
   "en": "<strong>Strengths:</strong> adventurous; empathetic; jovial; dynamic; relaxed and friendly with strangers; a teacher, especially about Darfaries and Gandew things; protective of what he holds dear.",
@@ -2495,6 +2415,10 @@
   "en": "Mimi (1024 A.G. Asa 12th) is Hanako's sister by circumstance, not by blood, and even though she lived the same life as her, most people wouldn't believe they grew up as sisters. After bounding to Yosuke, she left Flatland and now works at her master's restaurant! It's a popular place in the Forway's southern district. If you do visit it, then don't pay any mind to her zipping around doing random things. Also, don't bother asking her for anything! She will drop whatever she was doing to help you, but then she will forget what she was supposed to do, then go off a random tangent only to get yelled at by Hanako, then cry her heart out in the middle of the restaurant. Meanwhile, the kitchen grinds to a halt because Yosuke has to appear to console her, then scream at you for causing a mess, if not outright kicking you out.",
   "t": "咪咪（1024 A.G. 阿萨 12日）是花子因缘际会而成的姐妹，并非血亲；虽然她和花子过着同样的生活，但大多数人都不会相信她们是一起长大的姐妹。"
  },
+ "74f7c5e9a5b0": {
+  "en": "Left at an orphanage in Sanbi, he grew up there, and still lived and worked there at 26, when <a href=\"#gabiro-sanbi-royal\">Gabiro</a> noticed his spell power was high for someone with no schooling and took him on as an apprentice (1015 A.G.). Kibe came to depend on Gabiro, and also became quick to decide without thinking things through; the carefree air about him is too much. He has been the apprentice ever since, but hasn't learned as much as an apprentice should, partly because he doesn't care enough about anything in particular. He stays silent and only speaks when spoken to, like a doormat, and his usual reply is \"Eh\" (mild interest or mild disinterest; you can't tell). He loosens up as he grows, away from the castle and its doormat role (Arc 3). In Vol 3, <a href=\"#itagiba-sanbi-royal\">Itagiba</a> sentences him, as Gabiro's accomplice, to three years of isolation at Fastwater Lighthouse, but he stays at Sanbi Castle, still running the guards, through Vol 4: the Moacir 17th meeting (Chapter VI.2) is his last before the wagon takes him there, and Itagiba jokes about whether he is ready for the trip. The three years never happen. Not many weeks later, <a href=\"#neferteri-sanbi-royal\">Neferteri</a> drags him back to do her bidding: sending him away was her move for control, letting things cool down after using him as the scapegoat, and by then most people have forgotten about him. It is one of the cycles she keeps coming back to repeat. He's the acting courtroom scientist from Paulin 15th (Vol 2), formally named at Gabiro's Soul Send Away (Vol 3); he keeps the title while in isolation at Fastwater and retires early afterwards, while Huneo, his apprentice, runs things until his own training is done. He conveniently forgets tasks, or stops thinking of them as tasks at all. He doesn't like how Time Quicken feels. <a href=\"#neferteri-sanbi-royal\">Neferteri</a> passes orders to the guards through him. <a href=\"#itagiba-sanbi-royal\">Itagiba</a> never thought highly of him: of all the crap Gabiro did, taking Kibe as his apprentice was probably the worst.",
+  "t": "他被遗弃在桑比的一家孤儿院，在那里长大，26 岁时仍住在那里工作。那时<a href=\"#gabiro-sanbi-royal\">加比罗</a>注意到，以一个没受过教育的人来说，他的法术力量很高，便收他为学徒（1015 A.G.）。基贝变得依赖加比罗，也变得不假思索就迅速做决定；他身上那股满不在乎的劲儿太过了。从那以后他一直是学徒，却没学到一个学徒应该学的那么多，部分原因是他对任何事都不够上心。他沉默寡言，只有别人跟他说话时才开口，就像一块任人踩的门垫，他通常的回答是“呃”（轻微的兴趣还是轻微的冷淡，你分辨不出来）。随着成长，远离城堡和他那门垫般的角色后，他放松了下来（第 3 弧）。在第 3 卷中，<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>以加比罗同谋的身份判他在法斯特沃特灯塔隔离三年，但他直到第 4 卷都留在桑比城堡，仍然管着卫兵：莫阿西尔 17日的会议（第六章第 2 节）是马车把他送去那里之前的最后一次会议，伊塔吉巴还开玩笑问他准备好上路了没有。那三年从未发生。没过几周，<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>就把他拖了回来替她办事：把他送走是她掌控局面的一步棋，在把他当替罪羊之后让事情冷却下来，而到那时大多数人都已经忘了他。这是她一再重复的循环之一。他从保林 15日（第 2 卷）起担任代理宫廷科学家，在加比罗的灵魂送别仪式（第 3 卷）上被正式任命；在法斯特沃特隔离期间他保留了这个头衔，之后提早退休，而他的学徒胡内奥在完成自己的训练之前负责打理一切。他总是“方便地”忘记任务，或者干脆不再把它们当成任务。他不喜欢泰姆奎肯的感觉。<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>通过他向卫兵下达命令。<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>从来没看得起他：在加比罗干过的所有烂事里，收基贝当学徒大概是最糟的一件。"
+ },
  "753a4459cda3": {
   "en": "61 kg",
   "t": "61 公斤"
@@ -2531,6 +2455,10 @@
   "en": "Dalila Broken-Tree",
   "t": "达莉拉·布罗肯·特里"
  },
+ "774480f614f1": {
+  "en": "Perderhora (?) is an unknown person or a passive beast. The jury is still out because even catching a glimpse of him nowadays is rare. Like a scaredy cat, he avoids contact at all costs. If you see a pair of feet sticking out of the ground as you hike around deep in the forests northwest of Forway, then you likely spotted a dead person disposed of by a gang or him sleeping in a burrow. Either way, better leave him be as the few people who still know him, or more likely know of him from hearing or reading recorded history, is that he was a famous attraction of Manhia’s Crazy Circus. Focus on “was” because a group of members from the PPs attacked the caravan as it was passing near Dealtacross.",
+  "t": "佩尔德奥拉（？）是一个身份不明的人，或者一只温顺的魔兽。至今仍无定论，因为如今连瞥见他一眼都很难得。他像只胆小的猫，不惜一切代价避免接触。如果你在福威西北的森林深处徒步时，看到一双脚从地里伸出来，那你多半看到的是被帮派丢弃的死人，或者是在洞穴里睡觉的他。不管是哪种，最好都别去打扰他，因为少数还认识他的人，或者更可能是从传闻或史料中知道他的人，都说他曾是曼希娅的疯狂马戏团的著名看点。重点在“曾是”，因为当车队经过德尔塔克罗斯附近时，一群 PPs 成员袭击了它。"
+ },
  "776a8466e537": {
   "en": "<strong>Intelligence:</strong> smart enough to be an assistant, but not the best one around: his mind always drifts back to whatever he deems important, which rarely lines up 100% with his job.",
   "t": "<strong>智力：</strong>聪明到足以当个助手，但算不上最好的：他的心思总是飘回他认为重要的事情上，而那很少百分之百和他的工作对得上。"
@@ -2558,10 +2486,6 @@
  "7887c72f4228": {
   "en": "<small>name</small>Yacamim",
   "t": "<small>名字</small>娅卡敏"
- },
- "78b5205a981d": {
-  "en": "He doesn't dwell on why he's doing something, and doesn't probe at all: he simply doesn't care. While the real <a href=\"#harry-sanbi\">Harry</a> was being experimented on, Sinoi wore Harry's fake skin (the Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom; only Neferteri knew. He can't write, and as the Sanbi Eye he sent nothing himself: he would just chitchat with village chiefs and then summarize to <a href=\"#posaqui-sanbi\">Posaqui</a> and <a href=\"#namia-sundeath\">Namia</a>, and the letters sent to Sanbi Castle under Harry's name were Posaqui's writing. The last one is dated 1039 A.G. Paulin 52nd (Vol 3, Chapter V). In Vol 4 he has gone missing: Neferteri suspects a third party, or that he soul-died without anyone noticing, since he's old.",
-  "t": "他不纠结自己为什么要做某件事，也完全不打听：他就是不在乎。当真正的<a href=\"#harry-sanbi\">哈利</a>被拿去做实验时，西诺伊穿着哈利的假皮肤（费克斯金纳里凝胶），以桑比之眼的身份四处走动，代表王国；只有奈菲尔特丽知道。他不会写字，作为桑比之眼他自己什么也没寄：他只是和村长们闲聊，然后把要点总结给<a href=\"#posaqui-sanbi\">波萨基</a>和<a href=\"#namia-sundeath\">娜米娅</a>，以哈利的名义寄往桑比城堡的信都是波萨基写的。最后一封的日期是 1039 A.G. 保林 52日（第 3 卷，第 V 章）。在第 4 卷中他失踪了：奈菲尔特丽怀疑有第三方插手，或者他年纪大了，在没人注意的情况下灵魂死亡了。"
  },
  "79226898be54": {
   "en": "<span class=\"kin-k\">Family</span> Children: <a href=\"#ariana-tolerideme-whoop-ass\">Ariana</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">public text</a>)</span>, <a href=\"#amelia-tolerideme-whoop-ass\">Amelia</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">public text</a>)</span>",
@@ -2603,9 +2527,9 @@
   "en": "<strong>Strengths:</strong> focused; efficient; reliable; self-disciplined; upright; thorough; principled; quick.",
   "t": "<strong>优点：</strong>专注；高效；可靠；自律；正直；周全；有原则；手脚快。"
  },
- "7acfe2104b31": {
-  "en": "<strong>Attracted to:</strong> gay, into human and Wozefaries twinks.",
-  "t": "<strong>喜欢的类型：</strong>同性恋，喜欢人类和沃泽法里斯的小鲜肉。"
+ "7b8db57db088": {
+  "en": "127 cm",
+  "t": "127 厘米"
  },
  "7ba5f2d7cb11": {
   "en": "<strong>Birthday:</strong> 1015 A.G. Paulin 27th.",
@@ -2634,6 +2558,10 @@
  "7c14ed9f82d6": {
   "en": "<strong>Interface:</strong> Cruro.",
   "t": "<strong>界面：</strong>克鲁罗。"
+ },
+ "7c2159c22b5c": {
+  "en": "169 cm",
+  "t": "169 厘米"
  },
  "7c4220351b83": {
   "en": "130 kg",
@@ -2715,14 +2643,6 @@
   "en": "Francisco: a cheerful bearded man in a pink shirt and patterned shorts, flashing peace signs with both hands.",
   "t": "弗朗西斯科：一个快活的大胡子男人，穿着粉色衬衫和花纹短裤，双手比着剪刀手。"
  },
- "81126df0c83c": {
-  "en": "A simple man with a simple life. His wife died early, and with few resources, he wanted more for his only daughter, <a href=\"#itanema-sanbi-east\">Itanema</a>, so he sought an audience with <a href=\"#neferteri-sanbi-royal\">Neferteri</a>, who arranged a better life for Itanema in exchange for Sinoi doing anything she wanted. He doesn't dwell on why he's doing something, and doesn't probe at all: he simply doesn't care. While the real <a href=\"#harry-sanbi\">Harry</a> was being experimented on, Sinoi wore Harry's fake skin (the Fake Skin nari gel) and walked around as the Sanbi Eye, representing the kingdom; only Neferteri knew. In Vol 4 he has gone missing: Neferteri suspects a third party, or that he soul-died without anyone noticing, since he's old.",
-  "t": "一个过着简单生活的简单男人。他的妻子早逝，资源又少，他想给独生女<a href=\"#itanema-sanbi-east\">伊塔内玛</a>更多，于是请求觐见<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>，奈菲尔特丽为伊塔内玛安排了更好的生活，条件是西诺伊做她想让他做的任何事。他不纠结自己为什么要做某件事，也完全不打听：他就是不在乎。当真正的<a href=\"#harry-sanbi\">哈利</a>被拿去做实验时，西诺伊穿着哈利的假皮肤（费克斯金纳里凝胶），以桑比之眼的身份四处走动，代表王国；只有奈菲尔特丽知道。在第 4 卷中他失踪了：奈菲尔特丽怀疑有第三方插手，或者他年纪大了，在没人注意的情况下灵魂死亡了。"
- },
- "8132b2122067": {
-  "en": "The middle child of parents too busy with the younger kids and work to give him attention. A neighborhood friend talked him into stealing something, and he thought it was pretty cool: money for doing basically nothing (other than stealing). He was barely making ends meet when <a href=\"#clodoveu-big-gyut\">Clodoveu</a> got in touch and brought him into the Blue Wozens. One day he crossed paths with <a href=\"#fernan-blood-blue-flower-red-bone\">Fernan</a> and his Black Sapphire colleagues, and tried to steal Fernan's bow. He got his face punched to oblivion and back for it, so he used his memory, and his money, to recreate the bow as closely as he could.",
-  "t": "他是家里的老二，父母忙着照顾更小的孩子和工作，顾不上他。一个邻居朋友怂恿他去偷东西，他觉得这挺酷的：基本上什么都不用干（除了偷）就能拿到钱。就在他勉强糊口的时候，<a href=\"#clodoveu-big-gyut\">克洛多韦乌</a>联系了他，把他带进了布卢沃增斯。有一天他碰上了<a href=\"#fernan-blood-blue-flower-red-bone\">费尔南</a>和他的布莱克萨菲尔同僚，想偷费尔南的弓。结果他被一拳打得魂飞魄散又魂归原位，于是他凭着记忆，花了钱，尽可能还原了那把弓。"
- },
  "8166e5ac5ffc": {
   "en": "<strong>Speech:</strong> somewhat like <a href=\"#arukia-long-bridge\">Arukia</a>, but not as abusive: more jokey and friendly.",
   "t": "<strong>说话方式：</strong>有点像<a href=\"#arukia-long-bridge\">阿露琪娅</a>，但没那么刻薄：更爱开玩笑，更友好。"
@@ -2751,10 +2671,6 @@
   "en": "<strong>Strengths:</strong> highly intuitive; direct; perceptive; realistic; fair; impartial; loving toward her sister.",
   "t": "<strong>优点：</strong>直觉极强；直接；敏锐；现实；公正；不偏不倚；爱她的姐妹。"
  },
- "82d5ba659925": {
-  "en": "He stumbled into work at a brewery, where <a href=\"#itagiba-sanbi-royal\">Itagiba</a> came over to talk after seeing his crazy setup; one thing led to another, and Gabiro decided to start a new life in the Sanbi Kingdom (he met Itagiba in 1013 A.G. and moved to Sanbi in 1015 A.G.). He became one of the greatest scientists of the past centuries, at the cost of keeping everyone at a distance. He has been researching the soul to recreate that same Wozefaries, Asuka, but with her memories manipulated so that she loves him. He never had a wife or kids, and has no wish to, since there's only one person he loves.",
-  "t": "他误打误撞进了一家酿酒厂工作，<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>看到他那套疯狂的装置后过来和他聊天；一来二去，加比罗决定在桑比王国开始新的生活（他在 1013 A.G. 认识了伊塔吉巴，1015 A.G. 搬到了桑比）。他成了过去几个世纪最伟大的科学家之一，代价是和所有人保持距离。他一直在研究灵魂，想重造那个沃泽法里斯明日香，但要操纵她的记忆，让她爱上他。他从没有过妻子或孩子，也不想要，因为他只爱一个人。"
- },
  "8321f0bfe10a": {
   "en": "<strong>Habits:</strong> loving with her family, more neutral with strangers; likes to have her back to a wall, or to be seated, to feel protected.",
   "t": "<strong>习惯：</strong>对家人充满爱，对陌生人比较中立；喜欢背靠着墙，或者坐着，好觉得受到保护。"
@@ -2778,6 +2694,10 @@
  "8414f06fe0e5": {
   "en": "Kianna: a large woman with brown hair in a puffy pink gown and a tall white hat, hand on her chest.",
   "t": "琪安娜：一个棕发的高大女人，身穿蓬松的粉色长礼服，戴着高高的白帽子，一只手放在胸前。"
+ },
+ "841d4427b10a": {
+  "en": "146 cm",
+  "t": "146 厘米"
  },
  "843578ed4dd4": {
   "en": "<strong>Likes and dislikes:</strong> loves beer and fat poontang.",
@@ -2815,10 +2735,6 @@
   "en": "<small>name</small>Satomi",
   "t": "<small>名字</small>里美"
  },
- "8691ae272b3e": {
-  "en": "Mimi (1024 A.G. Asa 12th) is Hanako's fraternal twin, and even though she lived the same life as her, most people wouldn't believe they are even related unless they look carefully at their shared features. After bounding to Yosuke, she left Flatland and now works at her master's restaurant! It's a popular place in the Forway's southern district. If you do visit it, then don't pay any mind to her zipping around doing random things. Also, don't bother asking her for anything! She will drop whatever she was doing to help you, but then she will forget what she was supposed to do, then go off a random tangent only to get yelled at by Hanako, then cry her heart out in the middle of the restaurant. Meanwhile, the kitchen grinds to a halt because Yosuke has to appear to console her, then scream at you for causing a mess, if not outright kicking you out.",
-  "t": "咪咪（1024 A.G. 阿萨 12日）是花子的异卵双胞胎，虽然她和花子过着同样的生活，但除非仔细看她们共同的特征，大多数人都不会相信她们有血缘关系。和洋介结下契约后，她离开了弗拉特兰，如今在师父的餐馆里工作！那是福威南区一家很受欢迎的店。如果你去了，别在意她跑来跑去做些莫名其妙的事。还有，别费心请她帮忙！她会丢下手头的事来帮你，但随后就会忘了自己本来要做什么，接着扯到一个毫不相干的话题上，然后被花子吼，然后在餐馆中央哭得撕心裂肺。与此同时，厨房会陷入停顿，因为洋介不得不出来安慰她，然后冲你大吼大叫，怪你惹了乱子，甚至直接把你赶出去。"
- },
  "86a405270a08": {
   "en": "<strong>Attracted to:</strong> cute Wozefaries, on the down low; big, strong Darfaries, officially.",
   "t": "<strong>喜欢的类型：</strong>私下里是可爱的沃泽法里斯；官方说法是高大强壮的达尔法里斯。"
@@ -2850,10 +2766,6 @@
  "87e73c2998bf": {
   "en": "<strong>Attracted to:</strong> men.",
   "t": "<strong>喜欢的类型：</strong>男人。"
- },
- "882f0150a86b": {
-  "en": "<strong>Flaws:</strong> intolerant; sometimes speaks her mind a bit too much; flippant; attached and dependent: losing her parents left her depressed for quite a while, since she was so attached to them.",
-  "t": "<strong>缺点：</strong>偏狭；有时有点太心直口快；轻率；依恋和依赖：失去父母让她消沉了很长一段时间，因为她太依恋他们了。"
  },
  "88710ba93e65": {
   "en": "<strong>Strengths:</strong> outgoing; realistic and pragmatic; doesn't care about others, especially gossip and such; a strong, independent lady who doesn't take shit from anyone.",
@@ -2891,9 +2803,21 @@
   "en": "She grew up in Forway with lots of brothers and sisters, and parents who were never home, working their asses off, so she developed a \"figure it out\", \"roll with the punches\" instinct. She was working at a bar when she met <a href=\"#laramy-broken-tree\">Laramy</a>, and the thought of traveling around with such a lovely man sparked her interest, along with her worry that people would take advantage of him. She was alive and traveling with <a href=\"#dalila-broken-tree\">Dalila</a> until the accident at the Magina farm, when <a href=\"#harry-sanbi\">Harry</a>, in his Hifuna beast form, killed her and Laramy.",
   "t": "她在福威长大，有很多兄弟姐妹，父母总是不在家，拼命工作，所以她养成了一种“自己想办法”“见招拆招”的本能。她在一家酒吧工作时认识了<a href=\"#laramy-broken-tree\">拉勒米</a>，和这样一个可爱的男人一起四处旅行的想法激起了她的兴趣，同时她也担心别人会占他便宜。她一直活着，和<a href=\"#dalila-broken-tree\">达莉拉</a>一起旅行，直到玛吉纳农场的那场事故：化身希富纳魔兽的<a href=\"#harry-sanbi\">哈利</a>杀死了她和拉勒米。"
  },
+ "8a88b33012aa": {
+  "en": "156 cm",
+  "t": "156 厘米"
+ },
+ "8a9c049002ec": {
+  "en": "248 cm",
+  "t": "248 厘米"
+ },
  "8ae2db184d56": {
   "en": "Born and raised in Forway City to merchant parents, who sometimes took her on their travels; she fell in love with the countryside, especially Tolerideme. She had a knack for Soul Energy and wanted to become an adventurer, but her parents steered her toward becoming a courtroom scientist instead, enrolling her in the Soul Energy school. So she did, with her sights firmly set on moving to Tolerideme, since an opening would eventually come up there. When she arrived, she met a man so focused on farming that she fell in love with his personality: <a href=\"#alford-tolerideme-dirt-lover\">Alford</a>. They never had children, always too busy with farming and enjoying life.",
   "t": "她在福威城出生长大，父母是商人，有时会带她一起旅行；她爱上了乡村，尤其是托勒里德梅。她有灵魂能量的天赋，想成为冒险者，但她父母引导她去当宫廷科学家，让她进了灵魂能量学校。于是她照做了，并坚定地打算搬到托勒里德梅，因为那里迟早会有空缺。她到了那里后，遇到了一个一心扑在农业上的男人，爱上了他的个性：<a href=\"#alford-tolerideme-dirt-lover\">阿尔福德</a>。他们一直没有孩子，总是忙着种地、享受生活。"
+ },
+ "8afa29cd37b5": {
+  "en": "165 cm",
+  "t": "165 厘米"
  },
  "8b028c9687bc": {
   "en": "<span class=\"kin-k\">Family</span> Spouse: <a href=\"#nooru-high-gandew-tough-hammer\">Nooru</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">public text</a>, <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>; Children: <a href=\"#hiromi-high-gandew-tough-hammer\">Hiromi</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>, <a href=\"#katsuki-flatland-long-blue\">Katsuki</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>, <a href=\"#katsumi-flatland-long-blue\">Katsumi</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>",
@@ -2922,6 +2846,10 @@
  "8c38923df51a": {
   "en": "Kiko (995 A.G. Adrian 37th) is an entrepreneur known for founding the Half-cruro and bringing it from nothing into one of the biggest, at least in terms of raw size, guilds in the Sanbi kingdom. Some have accused his guild contracts of violating The Prosperity Treaty Section #4 Sub 1 &amp; 3 for making the contract lopsided in benefitting the guild. However, Forway officials have stated that the fact it grants a pathway for Cruros to flee the tribes and become proper kingdom citizens is a fair exchange for lifelong servitude at cheap rates.",
   "t": "基科（995 A.G. 阿德里安 37日）是一位企业家，以创立哈夫·克鲁罗公会并把它从无到有发展成桑比王国最大的公会之一（至少就纯规模而言）而闻名。有人指控他的公会契约违反了《繁荣条约》第 4 条第 1 款和第 3 款，因为契约内容一边倒地对公会有利。然而，福威官员表示，契约为克鲁罗提供了一条逃离部落、成为真正王国公民的途径，用廉价的终身劳役来交换是公平的。"
+ },
+ "8c462b75f854": {
+  "en": "136 cm",
+  "t": "136 厘米"
  },
  "8c571cf17a2e": {
   "en": "<strong>Birthday:</strong> 999 A.G. Moacir 42nd.",
@@ -2995,17 +2923,9 @@
   "en": "Also in the Long-Blue guild: <a href=\"#katsumi-flatland-long-blue\">Katsumi</a>, <a href=\"#ryo-flatland-long-blue\">Ryo</a>. A guild is a registered household, not a bloodline.",
   "t": "同属朗·布卢公会的还有：<a href=\"#katsumi-flatland-long-blue\">胜美</a>、<a href=\"#ryo-flatland-long-blue\">亮</a>。公会是登记在册的家户，不是血统。"
  },
- "8fe9b289bfbd": {
-  "en": "The first of <a href=\"#itagiba-sanbi-royal\">Itagiba</a> and <a href=\"#neferteri-sanbi-royal\">Neferteri</a>'s identical twins. She looks a lot like her father: a bit too literally, though. She loves going out exploring and fighting. She's engaged to <a href=\"#hiromi-high-gandew-tough-hammer\">Hiromi</a>, First Prince of Gandew, after he defeated her in a duel during a brawl between the two at The Dead Wozen tavern, on 1038 A.G. Paulin 98th (Sunnulow). She'll be the next Queen of Sanbi, but for now she's known as the \"Manly Princess\".",
-  "t": "<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>和<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>的同卵双胞胎中的老大。她长得很像她父亲：不过有点太像了。她爱出去探险、打架。她和甘杜的大王子<a href=\"#hiromi-high-gandew-tough-hammer\">弘美</a>订了婚，因为 1038 A.G. 保林 98日（Sunnulow），两人在死沃增酒馆的一场混战中，他在决斗里打败了她。她将成为桑比的下一任王后，但目前人们都叫她“男人婆公主”。"
- },
  "900f04b3a644": {
   "en": "<strong>Habits:</strong> points, laughs, throws her hands up. Very physically active, and not afraid to show her raw emotions.",
   "t": "<strong>习惯：</strong>指指点点、哈哈大笑、高举双手。身体非常好动，不怕表露最原始的情绪。"
- },
- "9052a09f81a8": {
-  "en": "Born to a simple family, she got to go to school because her father, <a href=\"#sinoi-sanbi-east\">Sinoi</a>, signed a contract with <a href=\"#neferteri-sanbi-royal\">Neferteri</a> in exchange for becoming her close, tight-lipped informant and contractor. Neferteri nudged <a href=\"#eiri-sanbi-royal\">Eiri</a> toward Itanema, and Eiri hired her. She's always silent, almost invisible in the background. Closer to 1025 A.G., loan sharks took her over her father's debts, which is how Sinoi ended up working for Queen Neferteri.",
-  "t": "她生在一个普通家庭，之所以能上学，是因为她父亲<a href=\"#sinoi-sanbi-east\">西诺伊</a>和<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>签了一份合同，换来的条件是成为她亲近、守口如瓶的线人和承包人。奈菲尔特丽把伊塔内玛推荐给<a href=\"#eiri-sanbi-royal\">艾莉</a>，艾莉就雇了她。她总是沉默不语，在背景里几乎隐形。临近 1025 A.G. 时，放高利贷的因为她父亲的债务把她带走了，西诺伊就是这样开始为奈菲尔特丽王后效力的。"
  },
  "9058789e54da": {
   "en": "<strong>Birthday:</strong> 1017 A.G. Asa 10th.",
@@ -3043,17 +2963,13 @@
   "en": "<strong>Strengths:</strong> liberal; pioneering; sympathetic; dynamic; friendly; quick-witted, especially at talking her and her sister out of trouble; positive; stoic.",
   "t": "<strong>优点：</strong>开放；开拓进取；富有同情心；有活力；友好；反应快，尤其是在帮自己和姐妹脱身的时候；积极；坚忍。"
  },
- "92506ad7ccd8": {
-  "en": "<strong>Flaws:</strong> crafty; fixed; calculating; uncharitable; attached to her birthplace, and doesn't like to travel.",
-  "t": "<strong>缺点：</strong>狡诈；固执；工于心计；不厚道；依恋出生地，不喜欢旅行。"
+ "92230984b310": {
+  "en": "207 cm",
+  "t": "207 厘米"
  },
  "926582abab1a": {
   "en": "<strong>Strengths:</strong> playful; friendly; enthusiastic; fearless, except with his wife; inventive; relaxed; discreet; sympathetic; not stuck in tradition, yet resolute in helping Gandew and its people, even those kicked down the mountain; helpful; communist.",
   "t": "<strong>优点：</strong>俏皮；友好；热情；无所畏惧，除了在他妻子面前；有创造力；放松；谨慎；富有同情心；不拘泥于传统，却坚定地帮助甘杜和它的人民，甚至是那些被踢下山的人；乐于助人；共产主义者。"
- },
- "926814da95f1": {
-  "en": "Kiko (1018 A.G. Adrian 37th) is an entrepreneur known for founding the Half-cruro and bringing it from nothing into one of the biggest, at least in terms of raw size, guilds in the Sanbi kingdom. Some have accused his guild contracts of violating The Prosperity Treaty Section #4 Sub 1 &amp; 3 for making the contract lopsided in benefitting the guild. However, Forway officials have stated that the fact it grants a pathway for Cruros to flee the tribes and become proper kingdom citizens is a fair exchange for lifelong servitude at cheap rates.",
-  "t": "基科（1018 A.G. 阿德里安 37日）是一位企业家，以创立哈夫·克鲁罗公会并把它从无到有发展成桑比王国最大的公会之一（至少就纯规模而言）而闻名。有人指控他的公会契约违反了《繁荣条约》第 4 条第 1 款和第 3 款，因为契约内容一边倒地对公会有利。然而，福威官员表示，契约为克鲁罗提供了一条逃离部落、成为真正王国公民的途径，用廉价的终身劳役来交换是公平的。"
  },
  "9305395d86a9": {
   "en": "<strong>Myers-Briggs:</strong> WIP.",
@@ -3103,14 +3019,6 @@
   "en": "<strong>Birthday:</strong> 993 A.G. Asa 64th (she had Magi at 26).",
   "t": "<strong>生日：</strong>993 A.G. 阿萨 64日（她 26 岁时生了玛姬）。"
  },
- "9670bdd2bb22": {
-  "en": "His mother is from Tolerideme and his father from Gandew, and they had him in Freeish (in Big-Gyut), so he grew up with three cultures, and made his own mix of what he decided was best for him. He had a fundamental education, but his constant daydreaming kept him job-hopping, stuck as an apprentice. His parents kicked him out to see the world and maybe mature a bit. He went hungry fast, and that's when <a href=\"#kozaku-forway\">Kozaku</a> noticed him and brought him into the Blue Wozens. His daydreaming means he's basically just a body on the team, rather than someone who brings in lots of loot.",
-  "t": "他母亲来自托勒里德梅，父亲来自甘杜，他们在弗里伊什（比格久特）生下了他，所以他在三种文化中长大，并把他认为对自己最好的东西混合成了自己的一套。他受过基础教育，但总是做白日梦，让他不停地换工作，一直当学徒。他的父母把他赶出家门去见见世面，也许能成熟一点。他很快就饿肚子了，就在那时<a href=\"#kozaku-forway\">小作</a>注意到了他，把他带进了布卢沃增斯。因为爱做白日梦，他在队里基本上只是凑个人头，而不是带回大量战利品的人。"
- },
- "9681ece3acb6": {
-  "en": "Left at an orphanage in Sanbi, he grew up there, and still lived and worked there at 26, when <a href=\"#gabiro-sanbi-royal\">Gabiro</a> noticed his spell power was high for someone with no schooling and took him on as an apprentice (1015 A.G.). Kibe came to depend on Gabiro, and also became quick to decide without thinking things through; the carefree air about him is too much. He has been the apprentice ever since, but hasn't learned as much as an apprentice should, partly because he doesn't care enough about anything in particular. He stays silent and only speaks when spoken to, like a doormat, and his usual reply is \"Eh\" (mild interest or mild disinterest; you can't tell). He loosens up as he grows, away from the castle and its doormat role (Arc 3). In Vol 3, <a href=\"#itagiba-sanbi-royal\">Itagiba</a> sentences him, as Gabiro's accomplice, to three years of isolation at Fastwater Lighthouse. He's the acting courtroom scientist from Paulin 15th (Vol 2), formally named at Gabiro's Soul Send Away (Vol 3); he keeps the title while in isolation at Fastwater and retires early afterwards, while Huneo, his apprentice, runs things until his own training is done. He conveniently forgets tasks, or stops thinking of them as tasks at all. He doesn't like how Time Quicken feels. <a href=\"#neferteri-sanbi-royal\">Neferteri</a> passes orders to the guards through him. <a href=\"#itagiba-sanbi-royal\">Itagiba</a> never thought highly of him: of all the crap Gabiro did, taking Kibe as his apprentice was probably the worst.",
-  "t": "被丢在桑比的一家孤儿院，在那里长大，26 岁时还住在那里工作，这时<a href=\"#gabiro-sanbi-royal\">加比罗</a>注意到，对一个没上过学的人来说，他的咒语威力算高的，就收他做了学徒（1015 A.G.）。基贝变得依赖加比罗，也变得做决定很快却不经思考；他身上那股无所谓的气息实在太过了。他从那时起一直是学徒，但学到的东西没有一个学徒该学的那么多，部分原因是他对任何特定的事都不够上心。他一言不发，只有别人跟他说话时才开口，像块门垫，他通常的回答是“嗯”（略感兴趣或略不感兴趣；你分辨不出来）。随着成长，远离城堡和那个门垫角色，他放松了下来（第 3 弧）。在第 3 卷中，<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>以加比罗同谋的身份判他在法斯特沃特灯塔隔离三年。他从保林 15日（第 2 卷）起代理宫廷科学家，在加比罗的灵魂送别（第 3 卷）上被正式任命；在法斯特沃特隔离期间他保留这个头衔，之后提前退休，而他的学徒胡内奥在自己完成训练之前主持事务。他会很方便地忘记任务，或者干脆不再把它们当作任务。他不喜欢泰姆奎肯的感觉。<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>通过他向卫兵下达命令。<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>从来没看得起他：在加比罗干过的所有烂事里，收基贝做学徒大概是最糟的。"
- },
  "9691f756d8e6": {
   "en": "<strong>Habits:</strong> moves his hands; pauses to think, still as a stone until his mind is resolute and absolute about what to say.",
   "t": "<strong>习惯：</strong>会动手；停下来思考，像石头一样一动不动，直到他心里对要说的话坚定、确信为止。"
@@ -3126,10 +3034,6 @@
  "96e4576bb977": {
   "en": "<strong>Myers-Briggs:</strong> ISTJ.",
   "t": "<strong>Myers-Briggs：</strong>ISTJ。"
- },
- "96e5819c8a21": {
-  "en": "Her abilities weren't quite up to expectations, but her manipulation skills got her through school at the top of her class. Still early in her career, <a href=\"#eiri-sanbi-royal\">Eiri</a> saw her and hired her on the spot as a near-perfect maid for Sanbi: Eiri found and hired her on 1038 A.G. Asa 77th, and on Asa 83rd Arukia stopped at her parents' place to sleep on the way to the Sanbi Kingdom. It turned out to be a bit more complicated than that, but oh well.",
-  "t": "她的能力并没有完全达到预期，但她操纵人的本事让她以全班第一的成绩毕了业。在她职业生涯的早期，<a href=\"#eiri-sanbi-royal\">艾莉</a>看到了她，当场就雇她做了桑比一名近乎完美的女仆：艾莉在 1038 A.G. 阿萨 77日发现并雇用了她，阿萨 83日，阿露琪娅在前往桑比王国的路上在父母家停下来过夜。后来发现事情比这要复杂一点，不过算了。"
  },
  "970ece271366": {
   "en": "<span class=\"kin-k\">Family</span> Parents: <a href=\"#nailah-rebula\">Nailah</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>, <a href=\"#severino-rebula\">Severino</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>",
@@ -3223,10 +3127,6 @@
   "en": "<strong>Birthday:</strong> 986 A.G. Paulin 34th.",
   "t": "<strong>生日：</strong>986 A.G. 保林 34日。"
  },
- "9bf8142446c0": {
-  "en": "Born in Sanbi on 1017 A.G. Asa 10th and raised there by parents with a Tier III profession: her mother, <a href=\"#coema-sanbi-half-cruro\">Coema</a>, was the King-maid before her. She loved helping in the kitchen and decided to become a chef (1028 A.G.). At school, she took a few off-the-clock \"cooking lessons\" on how to warm up boys' sausages, and one of the boys was an accountant: she fell in love with accounting instead of the boy, and graduated in both (1036 A.G.). Coema knew she would grow into the role of King-maid and gave her a chance as a maid (1036 A.G.). Thanks to her outstanding knowledge, looks and playfulness, Coema promoted her to King-maid on 1038 A.G. Asa 9th, the day before her birthday. On 1038 A.G. Asa 77th, passing through Forway, she found <a href=\"#arukia-long-bridge\">Arukia</a> and hired her at the drop of a hat.",
-  "t": "1017 A.G. 阿萨 10日生于桑比，在那里由从事 III 级职业的父母抚养长大：她母亲<a href=\"#coema-sanbi-half-cruro\">科埃玛</a>是她之前的国王女仆。她喜欢在厨房帮忙，决定当一名厨师（1028 A.G.）。在学校里，她上了几节课外的“烹饪课”，学怎么给男孩们热香肠，其中一个男孩是会计：她爱上的不是那个男孩而是会计，最后两门都毕了业（1036 A.G.）。科埃玛知道她会逐渐胜任国王女仆这个角色，给了她一个当女仆的机会（1036 A.G.）。凭借出色的学识、外貌和俏皮，科埃玛在 1038 A.G. 阿萨 9日，也就是她生日的前一天，把她提拔为国王女仆。1038 A.G. 阿萨 77日，她路过福威时发现了<a href=\"#arukia-long-bridge\">阿露琪娅</a>，二话不说就雇用了她。"
- },
  "9c4054841de9": {
   "en": "He has worked closely with the Sanbi Royals a great deal. He's the one who got <a href=\"#harry-sanbi\">Harry</a>'s badge for <a href=\"#itagiba-sanbi-royal\">Itagiba</a>, without knowing the details: all he knew was that a random hobo had been revived and needed a badge for the competition the next morning, and since he trusted Itagiba, he didn't require Harry to be present at the embassy. Very direct: he doesn't hesitate and doesn't back down. He has a quid pro quo contract with <a href=\"#neferteri-sanbi-royal\">Neferteri</a>: he gives her information, and she's bound to back his rise through the ranks, give him the information he asks for, and nudge the kingdoms with voting power to make him Sapphire General. His daughter is <a href=\"#lofingha-forway-amethyst-captain\">Lofingha</a>.",
   "t": "他和桑比王室密切合作过很多次。正是他为<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>弄到了<a href=\"#harry-sanbi\">哈利</a>的身份牌，却不知道其中的细节：他只知道有个流浪汉被复活了，第二天早上的比赛需要一个身份牌，而且因为他信任伊塔吉巴，他没有要求哈利本人到大使馆来。非常直接：他不犹豫，也不退缩。他和<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>有一份互惠合同：他给她情报，而她有义务支持他晋升，给他他要的情报，并用投票权推动各王国让他成为萨菲尔将军。他的女儿是<a href=\"#lofingha-forway-amethyst-captain\">洛芬嘉</a>。"
@@ -3235,9 +3135,9 @@
   "en": "When she was a kid, her mother seemed to be a lazy, uncaring Darfaries, the woman her father, <a href=\"#lofinghy-sanbi-forway-aquamarine-general\">Lofinghy</a>, had fallen in love with. They clashed more and more until things couldn't work anymore, and they separated. She took it to heart and set out to root out laziness in people, and she'll fight to make it happen, even if it pushes people away in the end. She cares about her people and her kingdom.",
   "t": "她小时候，她母亲似乎是个懒惰、冷漠的达尔法里斯，就是她父亲<a href=\"#lofinghy-sanbi-forway-aquamarine-general\">洛芬吉</a>爱上的那个女人。他们的冲突越来越多，直到再也过不下去，于是分开了。她把这件事放在了心上，立志要根除人们身上的懒惰，并且会为此奋斗到底，哪怕最后把人都推开。她关心她的人民和她的王国。"
  },
- "9d8904f2d544": {
-  "en": "<strong>Habits:</strong> likes to sit alone and think, keeping her hands busy, usually adjusting her bracelets as she ponders. She doesn't wear sleeves, and wears metal rings.",
-  "t": "<strong>习惯：</strong>喜欢独自坐着思考，手里不闲着，通常是一边沉思一边调整她的手镯。她不穿袖子，戴着金属戒指。"
+ "9cda57e95f1d": {
+  "en": "163 cm",
+  "t": "163 厘米"
  },
  "9d930e63cf64": {
   "en": "66 kg",
@@ -3250,10 +3150,6 @@
  "9e09773a3a92": {
   "en": "<small>name</small>Laramy",
   "t": "<small>名字</small>拉勒米"
- },
- "9e1b945a9bdf": {
-  "en": "Laramy (986 A.G. Paulin 34th) is a trader born north of Tolerideme in a village called Broken-tree. However, as soon as he was out of the uterus, he was in a wagon traveling around with his merchant parents. The merchant life led him to make friends across the four kingdoms, with some definitely using that friendship to make one-sided trades against him. He doesn't seem to pay much mind to it as he seems to enjoy that life more for the strong wanderlust he developed rather than purely for money. His wife and daughter also picked up the wanderlust, so you will never see them anywhere for more than a week, even at their physical address, which is just a bedroom at Melada's house—Laramy's cousin.",
-  "t": "拉勒米（986 A.G. 保林 34日）是一位商人，出生在托勒里德梅以北一个叫布罗肯·特里的村子。然而，他一离开子宫，就坐上马车跟着当商人的父母到处旅行。商人生活让他在四王国交到了朋友，其中有些人肯定利用这份友谊和他做了一边倒的交易。他似乎不太在意，因为他享受这种生活，更多是因为他养成的强烈漫游癖，而不纯粹是为了钱。他的妻子和女儿也染上了漫游癖，所以你永远不会看到她们在任何地方待超过一个星期，甚至在她们的实际住址也是如此——那只是拉勒米表亲梅拉达家里的一间卧室。"
  },
  "9e47ddcc1e0d": {
   "en": "<strong>Flaws:</strong> protective; judgmental, since he's idealistic to a fault; tense; demanding; punishing.",
@@ -3306,6 +3202,10 @@
  "a1a10cdc590d": {
   "en": "<strong>Speech:</strong> curses; asks questions, but gives up as soon as his mind catches up and works out the answer; choice words. Hates repeating himself.",
   "t": "<strong>说话方式：</strong>骂脏话；会提问，但一旦脑子跟上、想出了答案就不问了；措辞讲究。讨厌重复自己的话。"
+ },
+ "a1cdb3c4d447": {
+  "en": "139 cm",
+  "t": "139 厘米"
  },
  "a1cedb74eaed": {
   "en": "<strong>Attracted to:</strong> strong women in general.",
@@ -3382,10 +3282,6 @@
  "a45a0ad61523": {
   "en": "<span class=\"kin-k\">Family</span> Spouse: <a href=\"#gamal-sundeath-pharaohs\">Gamal</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">public text</a>)</span>; Sibling: <a href=\"#gamal-sundeath-pharaohs\">Gamal</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">public text</a>, <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>; Children: <a href=\"#neferteri-sanbi-royal\">Neferteri</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>, <a href=\"#anpu-sundeath-pharaohs\">Anpu</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/bts/qa/World%20Lore/Characters.md\">author's ruling</a>)</span>, <a href=\"#bata-sundeath-pharaohs\">Bata</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/bts/qa/World%20Lore/Characters.md\">author's ruling</a>)</span>",
   "t": "<span class=\"kin-k\">家人</span> 配偶：<a href=\"#gamal-sundeath-pharaohs\">贾迈勒</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">公开文本</a>）</span>；兄弟姐妹：<a href=\"#gamal-sundeath-pharaohs\">贾迈勒</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">公开文本</a>、<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">笔记</a>）</span>；子女：<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">笔记</a>）</span>、<a href=\"#anpu-sundeath-pharaohs\">安普</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/bts/qa/World%20Lore/Characters.md\">作者裁定</a>）</span>、<a href=\"#bata-sundeath-pharaohs\">巴塔</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/bts/qa/World%20Lore/Characters.md\">作者裁定</a>）</span>"
- },
- "a4a27728c00e": {
-  "en": "Hanako (1024 A.G. Asa 12th) was another victim of the Goodbye Cliff. She might not know who her dickhole parents are, but that doesn't matter anyways since she found herself in a better family—the Wood-People-Picker family. She might not officially be part of the guild yet, but that's neither here nor there! What matters is that the restaurant is now part of her soul! That's just paperwork collecting dust in a vault somewhere. What matters is that Mimi is at her side, sometimes annoying the living crap out of her, but she can't let that get in the way of caring for her only blood connection.",
-  "t": "花子（1024 A.G. 阿萨 12日）是“再见悬崖”的又一个受害者。她也许不知道自己那对混蛋父母是谁，但那反正无所谓，因为她找到了一个更好的家庭——伍德·皮普尔·皮克家族。她也许还没有正式加入公会，但那都无关紧要！重要的是，那家餐馆如今已是她灵魂的一部分！那不过是某个保险库里积灰的文件而已。重要的是咪咪在她身边，虽然有时烦得她要死，但她不能让这个妨碍她去照顾自己唯一的血亲。"
  },
  "a52cf1272db5": {
   "en": "<strong>Attracted to:</strong> Darfaries and human men, as long as they know how to please a woman's wavering heart.",
@@ -3499,6 +3395,10 @@
   "en": "<strong>Intelligence:</strong> good street smarts, and a very capable adventurer. Her emotions can get out of control if someone pushes the wrong buttons, but at least she warns you before exploding. Her pet, Mugi, is extremely cuddly and rather smart: like a cat, but more cooperative, and it understands basic actions.",
   "t": "<strong>智力：</strong>街头智慧很强，是个非常能干的冒险者。如果有人戳到她的痛处，她的情绪可能会失控，但至少她会在爆发前警告你。她的宠物麦吉特别黏人，也相当聪明：像猫，但更配合，还能理解基本的动作。"
  },
+ "aaafe7debc20": {
+  "en": "244 cm",
+  "t": "244 厘米"
+ },
  "aabdc5285a2b": {
   "en": "Forway Villages",
   "t": "福威村庄"
@@ -3510,10 +3410,6 @@
  "ab82d4255e3f": {
   "en": "<strong>Intelligence:</strong> a bookworm, but lacks street smarts, and he's not as sharp when it comes to verbal attacks: his sister wipes the floor with him in arguments, mainly because he's slow to respond.",
   "t": "<strong>智力：</strong>是个书虫，但缺乏街头智慧，在口头攻击方面也没那么犀利：他姐姐在争论中把他碾压得体无完肤，主要是因为他反应慢。"
- },
- "aba19e2aa158": {
-  "en": "<strong>Race:</strong> mostly human, with some Bagarisa.",
-  "t": "<strong>种族：</strong>主要是人类，带一些巴加里萨。"
  },
  "abc8ea9becdb": {
   "en": "<small>name</small>Katsuki",
@@ -3551,6 +3447,10 @@
   "en": "<strong>Strengths:</strong> playful; ecchi (unfazed by male genitals); friendly; flexible; personable; spontaneous; sympathetic; tidy; caring; trusting.",
   "t": "<strong>优点：</strong>俏皮；色（男性生殖器吓不倒她）；友好；灵活；讨人喜欢；随性；富有同情心；整洁；体贴；信任他人。"
  },
+ "ad0d3edb0fb1": {
+  "en": "Sanbi's courtroom scientist before <a href=\"#gabiro-sanbi-royal\">Gabiro</a>. In one of <a href=\"#itagiba-sanbi-royal\">Itagiba</a>'s first weeks as king, in 1015 A.G. (twenty-four years before Vol 3), Itagiba asked Nuru to take Gabiro as apprentice in place of the one Nuru had (Vol 3, Chapter 1).",
+  "t": "<a href=\"#gabiro-sanbi-royal\">加比罗</a>之前的桑比宫廷科学家。在<a href=\"#itagiba-sanbi-royal\">伊塔吉巴</a>登基为王的最初几周里，1015 A.G.（第 3 卷的二十四年前），伊塔吉巴请努鲁收加比罗为学徒，代替努鲁原来的那个学徒（第 3 卷，第一章）。"
+ },
  "ad7eae294cd2": {
   "en": "<strong>Birthday:</strong> 959 A.G. Adrian 8th.",
   "t": "<strong>生日：</strong>959 A.G. 阿德里安 8日。"
@@ -3582,10 +3482,6 @@
  "af258dd58550": {
   "en": "<strong>Strengths:</strong> funny; liberal; enthusiastic; curious; humorous; plucky and courageous; self-confident.",
   "t": "<strong>优点：</strong>搞笑；开放；热情；好奇；幽默；有胆量又勇敢；自信。"
- },
- "afa25203b3db": {
-  "en": "<strong>Likes and dislikes:</strong> cigars and Steen.",
-  "t": "<strong>喜好与厌恶：</strong>雪茄和斯廷。"
  },
  "afa3f9746f15": {
   "en": "232 cm",
@@ -3698,14 +3594,6 @@
  "b46eb2e49d59": {
   "en": "Aggressive",
   "t": "攻击型"
- },
- "b4778759ad26": {
-  "en": "In Vol 4 she carries <a href=\"#harry-sanbi\">Harry</a> from the hideout near Dead Fish to Forway South in eight days (1039 A.G. Paulin 83rd to 91st). <a href=\"#laura-forway-white-bell\">Laura</a> had her down for Sweetlake (Vol 3), but Emelia posts her to Sundeath instead, trusting her with a more lucrative info gathering.",
-  "t": "在第 4 卷中，她用八天把<a href=\"#harry-sanbi\">哈利</a>从德德菲什附近的藏身处送到福威南区（1039 A.G. 保林 83日至 91日）。<a href=\"#laura-forway-white-bell\">劳拉</a>原本把她安排在斯威特莱克（第 3 卷），但艾米莉娅改派她去桑德斯，把一项更有赚头的情报收集工作交给了她。"
- },
- "b483e81eff71": {
-  "en": "Since Vol 1, she's no longer as subservient: she has more sass, pushes back, and would do it again to protect the people she cares about. <a href=\"#neferteri-sanbi-royal\">Neferteri</a> can still get her to comply with sweet talk and moves that look good for her maids (and Harry). As King-maid, she has no control over the general or the city guard. Sanbi gossips that she's becoming \"Coema 2.0\", which is kind of true, and Neferteri hates it. She knows every maid's name, and even how to spell it.",
-  "t": "从第 1 卷开始，她就不再那么顺从了：她更泼辣，会反驳，为了保护她在乎的人会再这么做。<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>仍然可以用甜言蜜语和看起来对她的女仆们（以及哈利）有好处的举措让她就范。作为国王女仆，她对将军和城市卫兵没有管辖权。桑比人八卦说她正在变成“科埃玛 2.0”，这有点道理，而奈菲尔特丽讨厌这一点。她知道每个女仆的名字，甚至知道怎么拼。"
  },
  "b4b5e6750bc4": {
   "en": "<strong>Habits:</strong> cracks her knuckles, rubs her shoulders and so on, from constant blacksmithing and hard work; a neutral, almost resting-bitch face, though she isn't that bitchy: she just keeps her distance from people she doesn't care for (anyone who isn't Darfaries).",
@@ -3859,6 +3747,10 @@
   "en": "<strong>Speech:</strong> jovial, with a lazy tone; careless; clicks his tongue, says \"phew\" and the like; a cackling laugh; curses.",
   "t": "<strong>说话方式：</strong>快活，语气懒洋洋的；漫不经心；会咂舌、说“呼”之类的话；咯咯地笑；骂脏话。"
  },
+ "bcb977664ab3": {
+  "en": "150 cm",
+  "t": "150 厘米"
+ },
  "bcc4d40ef9c3": {
   "en": "<strong>Habits:</strong> usually flying around; loves sitting on people's shoulders, for a higher view of the world.",
   "t": "<strong>习惯：</strong>通常飞来飞去；爱坐在别人的肩膀上，好居高临下地看世界。"
@@ -3874,6 +3766,10 @@
  "bdc8920433de": {
   "en": "Also in the Whoop-Ass guild: <a href=\"#amelia-tolerideme-whoop-ass\">Amelia</a>, <a href=\"#ariana-tolerideme-whoop-ass\">Ariana</a>, <a href=\"#brandi-tolerideme-whoop-ass\">Brandi</a>, <a href=\"#isabel-tolerideme-whoop-ass\">Isabel</a>, <a href=\"#jimmie-tolerideme-whoop-ass\">Jimmie</a>. A guild is a registered household, not a bloodline.",
   "t": "同属胡普·阿斯公会的还有：<a href=\"#amelia-tolerideme-whoop-ass\">阿米莉娅</a>、<a href=\"#ariana-tolerideme-whoop-ass\">阿丽亚娜</a>、<a href=\"#brandi-tolerideme-whoop-ass\">布兰迪</a>、<a href=\"#isabel-tolerideme-whoop-ass\">伊莎贝尔</a>、<a href=\"#jimmie-tolerideme-whoop-ass\">吉米</a>。公会是登记在册的家户，不是血统。"
+ },
+ "bdcc6f23f005": {
+  "en": "126 cm",
+  "t": "126 厘米"
  },
  "bdd19fb85ea2": {
   "en": "Also in the Royal guild: <a href=\"#eiri-sanbi-royal\">Eiri</a>, <a href=\"#eori-sanbi-royal\">Eori</a>, <a href=\"#huneo-sanbi-royal\">Huneo</a>, <a href=\"#itagiba-sanbi-royal\">Itagiba</a>, <a href=\"#kibe-sanbi-royal\">Kibe</a>, <a href=\"#maiara-sanbi-royal\">Maiara</a>, <a href=\"#neferteri-sanbi-royal\">Neferteri</a>, <a href=\"#nina-sanbi-royal\">Nina</a>, <a href=\"#yacamim-sanbi-royal\">Yacamim</a>. A guild is a registered household, not a bloodline.",
@@ -3907,6 +3803,14 @@
   "en": "<strong>Intelligence:</strong> after many years of travel, he knows the roads like the back of his hand. He knows names and faces like no one else, and has friends all over (at least some who act friendly while sizing him up). He doesn't read people's intentions well. He can read contracts and roughly follow them, unless the language gets very detailed.",
   "t": "<strong>智力：</strong>经过多年旅行，他对道路了如指掌。他记名字和脸的本事无人能比，到处都有朋友（至少有些人表面友好、背地里在掂量他）。他不太会看穿别人的意图。他能读合同，大致能看懂，除非措辞非常细致。"
  },
+ "c03ab950df3e": {
+  "en": "180 cm",
+  "t": "180 厘米"
+ },
+ "c0432c8b8512": {
+  "en": "178 cm",
+  "t": "178 厘米"
+ },
  "c045a8b25c84": {
   "en": "<small>name</small>July",
   "t": "<small>名字</small>朱莉"
@@ -3935,14 +3839,6 @@
   "en": "<strong>Flaws:</strong> socially invisible and quiet, though she can push against it when she must; the spotlight effect, especially about other people's feelings; weak; too embarrassed at times; anxiety central.",
   "t": "<strong>缺点：</strong>在社交上没有存在感、很安静，不过必要时她能逼自己一把；聚光灯效应，尤其是在别人的感受方面；软弱；有时太容易害羞；焦虑的大本营。"
  },
- "c0e1d0557bf4": {
-  "en": "240 cm",
-  "t": "240 厘米"
- },
- "c12ec54b6699": {
-  "en": "<strong>Likes and dislikes:</strong> likes silence. Loves Tolerideme cooking, and boiling-hot food, extremely hot or spicy: the pain of the burn excites her.",
-  "t": "<strong>喜好与厌恶：</strong>喜欢安静。爱吃托勒里德梅菜，爱吃滚烫的食物，极烫或极辣的那种：灼烧的痛感让她兴奋。"
- },
  "c16b0aa381c1": {
   "en": "<strong>Flaws:</strong> self-indulgent; forgetful; belligerent; tense.",
   "t": "<strong>缺点：</strong>放纵自己；健忘；好斗；紧绷。"
@@ -3970,10 +3866,6 @@
  "c2fd4c54e7b6": {
   "en": "<small>guild</small>Black-Dove",
   "t": "<small>公会</small>布莱克·达夫"
- },
- "c3b1a57d33ce": {
-  "en": "Melada (1007 A.G. Paulin 101th) describes herself as an entrepreneur, always ready to be the first to smell blood in the water of her enemies and strike head first with her knowledge of many industries and her many, many connections through the four kingdoms. Others succinctly describe her as a lying, thieving cunt. Her makeup is as heavy as her jewelry, and she has been in and out of so many guilds, contracts, investigations, and punishments that it placed measurable stress on Forway's bookkeeping on her. She is also known for gambling away a lot, which might be why she is no longer in Forway. She says that's a lie, and she still goes there all the time, but Toleridemians say otherwise, as they now have to put up with all the crap she's trying to pull, including her sister Honati and niece Dalila who has to come to the rescue every now and then.",
-  "t": "梅拉达（1007 A.G. 保林 101日）自称是一位企业家，总是第一个嗅到敌人水中的血腥味，凭借对多个行业的了解和她在四王国那多得不得了的人脉，一头扎进去发起攻击。别人则简洁地形容她是一个撒谎成性、偷鸡摸狗的贱人。她的妆和她的首饰一样厚重，她进出过那么多公会、契约、调查和惩罚，以至于她给福威的账簿记录带来了可观的压力。她也以赌掉大笔钱财而出名，这也许就是她不再待在福威的原因。她说那是谎言，她还经常去那里，但托勒里德梅人可不这么说，因为他们现在得忍受她想耍的所有花招，包括她的妹妹霍娜蒂和外甥女达莉拉，她们时不时得出手救场。"
  },
  "c3b68a5911b9": {
   "en": "<small>name</small>Eiri",
@@ -4019,10 +3911,6 @@
   "en": "His badge reads <strong>Huneo Sanbi Sandour</strong> as of Vol 4: he's from a rich Forway family with deep ties to, and history with, the Sanbi Kingdom, in the Sandour guild (Sanbi Dock Four). He gets the Royal \"treatment\" in the future books: as tradition goes, he starts as <a href=\"#kibe-sanbi-royal\">Kibe</a>'s apprentice (the one <a href=\"#lofinghy-sanbi-forway-aquamarine-general\">Lofinghy</a> lined up for him in Vol 3: \"a nitpicky asshole, but a good kid\"), but with <a href=\"#neferteri-sanbi-royal\">Neferteri</a>'s blessing, he cracks the whip and takes charge.",
   "t": "从第 4 卷起，他的身份牌上写着<strong>胡内奥·桑比·桑杜尔</strong>：他来自福威一个富有的家族，和桑比王国有很深的联系和渊源，属于桑杜尔公会（桑比四号码头）。在之后的书里，他得到了王室“待遇”：按照传统，他从<a href=\"#kibe-sanbi-royal\">基贝</a>的学徒做起（就是第 3 卷里<a href=\"#lofinghy-sanbi-forway-aquamarine-general\">洛芬吉</a>为他物色的那个：“一个吹毛求疵的混蛋，但是个好孩子”），但在<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>的祝福下，他挥起鞭子，掌控了局面。"
  },
- "c4f8aaebcf9d": {
-  "en": "Born and raised in Broken-Tree, in a family of friendly traveling merchants, he spent his life on the road, and met <a href=\"#honati-broken-tree\">Honati</a> later in life, in Forway.",
-  "t": "他在布罗肯·特里出生长大，出身于一个友善的行商家庭，一辈子都在路上，后来在福威认识了<a href=\"#honati-broken-tree\">霍娜蒂</a>。"
- },
  "c547dab994fc": {
   "en": "<strong>Flaws:</strong> distrustful, putting up a barrier with people she doesn't know; immature, especially emotionally; secretive; cold, for the same reasons; hangry, especially after a bad night's sleep.",
   "t": "<strong>缺点：</strong>不信任人，对不认识的人筑起一道墙；不成熟，尤其是在情感上；守口如瓶；冷漠，原因同上；饿了就暴躁，尤其是没睡好的时候。"
@@ -4062,10 +3950,6 @@
  "c6da535ceb85": {
   "en": "<span class=\"kin-k\">Family</span> Parent: Celerino Sanbi Royal <span class=\"kin-src\">(<a href=\"/novel/vol-2/\">Vol 2</a>)</span>; Spouse: <a href=\"#neferteri-sanbi-royal\">Neferteri</a> <span class=\"kin-src\">(<a href=\"/novel/vol-2/\">Vol 2</a>)</span>; Children: <a href=\"#yacamim-sanbi-royal\">Yacamim</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>, <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A/Vol%204%20Draft%203.md\">author's ruling</a>)</span>, <a href=\"#maiara-sanbi-royal\">Maiara</a> <span class=\"kin-src\">(<a href=\"/novel/vol-1/\">Vol 1</a>)</span>, <a href=\"#eori-sanbi-royal\">Eori</a> <span class=\"kin-src\">(<a href=\"/novel/vol-2/\">Vol 2</a>)</span>, <a href=\"#nina-sanbi-royal\">Nina</a> <span class=\"kin-src\">(<a href=\"/novel/vol-3/\">Vol 3</a>)</span>, <a href=\"#kaiana-forway-cliff-jumper\">Kaiana</a> <span class=\"kin-note\">neither she nor her late mother knows</span> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">notes</a>)</span>",
   "t": "<span class=\"kin-k\">家人</span> 父母：塞莱里诺·桑比·罗亚尔 <span class=\"kin-src\">（<a href=\"/novel/vol-2/\">第 2 卷</a>）</span>；配偶：<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a> <span class=\"kin-src\">（<a href=\"/novel/vol-2/\">第 2 卷</a>）</span>；子女：<a href=\"#yacamim-sanbi-royal\">娅卡敏</a> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">笔记</a>、<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A/Vol%204%20Draft%203.md\">作者裁定</a>）</span>、<a href=\"#maiara-sanbi-royal\">迈阿拉</a> <span class=\"kin-src\">（<a href=\"/novel/vol-1/\">第 1 卷</a>）</span>、<a href=\"#eori-sanbi-royal\">埃奥丽</a> <span class=\"kin-src\">（<a href=\"/novel/vol-2/\">第 2 卷</a>）</span>、<a href=\"#nina-sanbi-royal\">妮娜</a> <span class=\"kin-src\">（<a href=\"/novel/vol-3/\">第 3 卷</a>）</span>、<a href=\"#kaiana-forway-cliff-jumper\">凯阿娜</a> <span class=\"kin-note\">她本人和她已故的母亲都不知道</span> <span class=\"kin-src\">（<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Characters.md\">笔记</a>）</span>"
- },
- "c6fe43f66896": {
-  "en": "Her story is similar to <a href=\"#arukia-long-bridge\">Arukia</a>'s, except that it was <a href=\"#laura-forway-white-bell\">Laura</a> herself who took an interest in her. Laura gave her some freedom, so Emelia set up a front for her real business, to help with her dealings for the <a href=\"/lore/factions/#red-winga\">Red Winga</a>: Emelia's Flowery Paradise, a flower shop in downtown Forway. She has informants along the Sundeath wagon route: in Vol 4, that's how she learns that Arukia, in her new Red Winga face, never passed.",
-  "t": "她的故事和<a href=\"#arukia-long-bridge\">阿露琪娅</a>的很像，只不过对她感兴趣的是<a href=\"#laura-forway-white-bell\">劳拉</a>本人。劳拉给了她一些自由，于是艾米莉娅为她真正的生意搭了一个幌子，好帮她处理为<a href=\"/lore/factions/#red-winga\">雷德温加</a>办的事：艾米莉娅的花之乐园，福威市中心的一家花店。她在通往桑德斯的马车路线上安插了线人：在第 4 卷中，她就是这样得知换上雷德温加新面孔的阿露琪娅从未经过。"
  },
  "c73bc6b59bb4": {
   "en": "144 cm",
@@ -4203,6 +4087,10 @@
   "en": "<small>name</small>Gabiro",
   "t": "<small>名字</small>加比罗"
  },
+ "ccf67e35410f": {
+  "en": "Manhia, an exotic-food farmer from Forway, wanted to bring back the recipes he craved so much and sought out the family, only to find Perderhora was all that was left. Asking nicely didn't work, so he captured him and brought him to <a href=\"#gabiro-sanbi-royal\">Gabiro</a>, who shared his interest in soul research and had become his pen pal. Gabiro ran all kinds of experiments to \"fix\" Perderhora's soul, but only made it worse: now he can't talk, though at least he gained more interfaces and grew in power. Manhia then decided to parade Perderhora around in freak shows instead, after forcing him to get a badge and sign a contract (some have said it isn't legal). During one of those trips, near Deltacross, members of the <a href=\"/lore/factions/#pps\">PPs</a> faction pounced on the caravan and freed all the freak show members. Perderhora escaped in the chaos, and has never been seen again.",
+  "t": "曼希娅是福威一个种植稀奇食材的农夫，他想找回自己朝思暮想的那些食谱，于是去找那一家人，结果发现只剩下佩尔德奥拉一个。好言相求不管用，他就把佩尔德奥拉抓起来，带到了<a href=\"#gabiro-sanbi-royal\">加比罗</a>那里。加比罗和他一样对灵魂研究感兴趣，两人已经成了笔友。加比罗做了各种各样的实验想“修好”佩尔德奥拉的灵魂，结果只让情况更糟：现在他说不了话了，不过至少多了几个界面，力量也变强了。于是曼希娅在逼他办了身份牌、签了合同（有人说那合同并不合法）之后，决定改让他在畸形秀里巡回展出。在其中一次巡演中，在德尔塔克罗斯附近，<a href=\"/lore/factions/#pps\">PPs</a> 派系的成员扑向车队，放走了畸形秀的所有成员。佩尔德奥拉趁乱逃走，从此再也没人见过他。"
+ },
  "cd1f7d60e438": {
   "en": "<strong>Birthday:</strong> 1025 A.G. Asa 2nd.",
   "t": "<strong>生日：</strong>1025 A.G. 阿萨 2日。"
@@ -4267,10 +4155,6 @@
   "en": "20 (soul capacity: 1)",
   "t": "20（灵魂容量：1）"
  },
- "cfdf56c937e9": {
-  "en": "<strong>Kiko (1018 A.G. Adrian 37th)</strong> is an entrepreneur known for founding the Half-cruro and bringing it from nothing into one of the biggest, at least in terms of raw size, guilds in the Sanbi kingdom. Some have accused his guild contracts of violating The Prosperity Treaty Section #4 Sub 1 &amp; 3 for making the contract lopsided in benefitting the guild. However, Forway officials have stated that the fact it grants a pathway for Cruros to flee the tribes and become proper kingdom citizens is a fair exchange for lifelong servitude at cheap rates.",
-  "t": "<strong>基科（1018 A.G. 阿德里安 37日）</strong>是一位企业家，以创立哈夫·克鲁罗公会并把它从无到有发展成桑比王国最大的公会之一（至少就纯规模而言）而闻名。有人指控他的公会契约违反了《繁荣条约》第 4 条第 1 款和第 3 款，因为契约内容一边倒地对公会有利。然而，福威官员表示，契约为克鲁罗提供了一条逃离部落、成为真正王国公民的途径，用廉价的终身劳役来交换是公平的。"
- },
  "d01c0b96ac95": {
   "en": "<strong>Intelligence:</strong> street smarts; she can haggle like nobody else, and knows a lot about the world from traveling with her parents.",
   "t": "<strong>智力：</strong>街头智慧；她讨价还价无人能比，跟着父母旅行让她对世界了解很多。"
@@ -4278,10 +4162,6 @@
  "d03383d21af7": {
   "en": "Her parents came from Sundeath and ended up in a village nearby. She married a man from a local village too, <a href=\"#severino-rebula\">Severino</a>, and they had a son, <a href=\"#vitor-rebula\">Vitor</a>. Life is simple, but good.",
   "t": "她的父母来自桑德斯，最后住到了附近的一个村子里。她也嫁给了一个本地村子里的男人<a href=\"#severino-rebula\">塞韦里诺</a>，他们有一个儿子<a href=\"#vitor-rebula\">维托尔</a>。生活简单，但很好。"
- },
- "d044ad5b1d66": {
-  "en": "193 cm",
-  "t": "193 厘米"
  },
  "d051c7e7ba59": {
   "en": "<small>name</small>Honati",
@@ -4399,10 +4279,6 @@
   "en": "Ariana (1034 A.G. Adrian 34th) is the spitting image of her mother, Kianna, down to her boastful confidence and gullibility. There does seem to be a single difference, though—she is far more hotheaded, appearing at noble and related high-class parties, always entertaining the guests at the cost of her mother’s image. Who knows how many people are on her shit list, but they can be sure they will pay the price once she grows and becomes as famous as The Smart Ladies.",
   "t": "阿丽亚娜（1034 A.G. 阿德里安 34日）简直是她母亲琪安娜的翻版，连那份自负和轻信都一模一样。不过，似乎确实有一个区别——她的脾气要火爆得多，常常出现在贵族及相关的上流派对上，总是以牺牲母亲形象为代价来娱乐宾客。谁知道有多少人上了她的黑名单，但他们可以确定，等她长大、变得像“聪明女士们”一样出名时，他们就要付出代价了。"
  },
- "d4d899eb9d4b": {
-  "en": "On 1038 A.G. Paulin 98th (Sunnulow), after many adventures, he got way too drunk at The Dead Wozen bar and decided to ask a man about his awesome, voluptuous hair. He put a drunken hand on the man's shoulder, congratulated him and asked for tips. That \"man\" was <a href=\"#yacamim-sanbi-royal\">Yacamim</a>, who was pissed beyond belief when he blurted out that he'd thought she was a man, and immediately tried to punch him. He ducked with his amazing reflexes, which set off a massive bar brawl. Hiromi won fair and square, and as he went to pick her up, they fell in love with each other's awesomeness. He'll become the next King of Sanbi, since Yacamim will be queen, though neither of them wants it.",
-  "t": "1038 A.G. 保林 98日（Sunnulow），经历了许多冒险之后，他在死沃增酒吧喝得烂醉，决定去问一个男人他那一头了不起的、丰盈的头发是怎么弄的。他醉醺醺地把手搭在那个男人的肩上，夸他，还向他讨教秘诀。那个“男人”就是<a href=\"#yacamim-sanbi-royal\">娅卡敏</a>，当他脱口说出他以为她是男人时，她气得难以置信，立刻就想揍他。他凭着惊人的反应躲开了，这引发了一场酒吧大混战。弘美光明正大地赢了，当他去扶她起来时，他们都为对方的了不起而坠入爱河。他将成为桑比的下一任国王，因为娅卡敏会成为女王，尽管他们俩谁都不想要这个位子。"
- },
  "d4e63bd96cb2": {
   "en": "41 kg",
   "t": "41 公斤"
@@ -4414,10 +4290,6 @@
  "d4f183de65a5": {
   "en": "<strong>Interface:</strong> Darfaries, plus a Walking Heart stone.",
   "t": "<strong>界面：</strong>达尔法里斯，外加一块沃金哈特石。"
- },
- "d5b938ce099c": {
-  "en": "From Big-Gyut. He grew up in a poor household and ended up in a life of crime, since that seemed like the only option. A friend of <a href=\"#clodoveu-big-gyut\">Clodoveu</a>'s.",
-  "t": "来自比格久特。他在一个贫穷的家庭长大，最后走上了犯罪的道路，因为那似乎是唯一的选择。<a href=\"#clodoveu-big-gyut\">克洛多韦乌</a>的朋友。"
  },
  "d6093553a004": {
   "en": "The only son of the Royal guild of the Sanbi Kingdom; his father, Celerino, and his mother, both extremely jokey free spirits, passed away some time ago. He spent a good chunk of his teens exploring instead of going to school to become a better leader, so there are likely at least a few illegitimate children of his out there. He made friends along the way, but never told them who he was: he traveled as an adventurer under a fake name, \"Juno Triangle Trader\", and a fake appearance (adventurers are the easiest people to spot in Vraki). In 1013 A.G. he met <a href=\"#gabiro-sanbi-royal\">Gabiro</a> while visiting a brewery where Gabiro worked; <a href=\"#neferteri-sanbi-royal\">Neferteri</a> came along on a second visit in 1014-1015, before Gabiro moved to Sanbi in 1015.",
@@ -4459,17 +4331,9 @@
   "en": "Also in the Royal guild: <a href=\"#eiri-sanbi-royal\">Eiri</a>, <a href=\"#eori-sanbi-royal\">Eori</a>, <a href=\"#gabiro-sanbi-royal\">Gabiro</a>, <a href=\"#huneo-sanbi-royal\">Huneo</a>, <a href=\"#kibe-sanbi-royal\">Kibe</a>, <a href=\"#maiara-sanbi-royal\">Maiara</a>, <a href=\"#neferteri-sanbi-royal\">Neferteri</a>, <a href=\"#nina-sanbi-royal\">Nina</a>, <a href=\"#yacamim-sanbi-royal\">Yacamim</a>. A guild is a registered household, not a bloodline.",
   "t": "同属罗亚尔公会的还有：<a href=\"#eiri-sanbi-royal\">艾莉</a>、<a href=\"#eori-sanbi-royal\">埃奥丽</a>、<a href=\"#gabiro-sanbi-royal\">加比罗</a>、<a href=\"#huneo-sanbi-royal\">胡内奥</a>、<a href=\"#kibe-sanbi-royal\">基贝</a>、<a href=\"#maiara-sanbi-royal\">迈阿拉</a>、<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>、<a href=\"#nina-sanbi-royal\">妮娜</a>、<a href=\"#yacamim-sanbi-royal\">娅卡敏</a>。公会是登记在册的家户，不是血统。"
  },
- "d7940a6c0f0e": {
-  "en": "<strong>Birthday:</strong> 1018 A.G. Adrian 37th.",
-  "t": "<strong>生日：</strong>1018 A.G. 阿德里安 37日。"
- },
  "d79af7a44f9e": {
   "en": "<strong>Speech:</strong> sometimes talks aloud, sometimes mumbles to himself. A husky voice that sounds like an ultimatum, though it likely isn't: good to listen to, like an old broadcaster. Loud and imperative, with clear enunciation; he likes to stand above others in a conversation and keep himself at its center. He doesn't talk much: direct and to the point, and he doesn't care for the minute details.",
   "t": "<strong>说话方式：</strong>有时大声说话，有时自言自语。沙哑的嗓音听起来像最后通牒，虽然很可能不是：听起来很舒服，像个老播音员。声音洪亮、语气命令式，吐字清晰；他喜欢在谈话中高人一等，让自己始终处于中心。他话不多：直接、切中要害，不在乎细枝末节。"
- },
- "d7f168f98efd": {
-  "en": "Born in Long-Bridge, Arukia had a peaceful but mundane and poor childhood. Wanting more of the world, and of herself, she ran away from her parents and ended up in Forway, like many girls do (see Vol 3, Chapter 4). She had some tough times in Forway before <a href=\"#emelia-lakeeye-rich-flower\">Emelia</a> found her. Emelia saw how manipulative she was, and how much money she squeezed out of begging, so she brought her into the flower shop and gave her harder and harder tasks to test her as an agent. Arukia did so well that Emelia paid for her schooling in tailoring, cooking and accounting, so she could become an agent inside a rich household, if not a kingdom. Her willingness to do anything to get ahead, and her knack for hiding her secrets, paid off: she became one of the youngest agents of the <a href=\"/lore/factions/#red-winga\">Red Winga</a>.",
-  "t": "阿露琪娅生在朗·布里奇，有一个平静但平淡、贫穷的童年。她想要更多的世界，也想要更多的自己，于是离开父母出走，最后来到了福威，许多女孩都是这样（见第 3 卷第四章）。在<a href=\"#emelia-lakeeye-rich-flower\">艾米莉娅</a>找到她之前，她在福威吃了些苦头。艾米莉娅看出她多会操纵人，靠乞讨能榨出多少钱，于是把她带进了花店，给她越来越难的任务，考验她能不能当密探。阿露琪娅干得太好了，艾米莉娅出钱让她去学裁缝、烹饪和会计，好让她能成为某个富贵人家、甚至某个王国里的密探。她为了出人头地什么都肯做，又善于隐藏秘密，这都得到了回报：她成了<a href=\"/lore/factions/#red-winga\">雷德温加</a>最年轻的密探之一。"
  },
  "d80eae1663d6": {
   "en": "<strong>Likes and dislikes:</strong> loves food, and above all its variety.",
@@ -4482,10 +4346,6 @@
  "d84c7a0d2a99": {
   "en": "<strong>Intelligence:</strong> keenly aware of the history of the Gandew Kingdom and its citizens. Nothing else matters to her.",
   "t": "<strong>智力：</strong>对甘杜王国及其公民的历史了如指掌。别的对她来说都不重要。"
- },
- "d85232c7acf3": {
-  "en": "Sanbi's courtroom scientist before Gabiro. In one of Itagiba's first weeks as king, twenty-four years before Vol 3 (1015 A.G.), Itagiba asked Nuru to replace his apprentice with Gabiro (Vol 3, Chapter 1).",
-  "t": "加比罗之前的桑比宫廷科学家。在伊塔吉巴当国王的头几个星期里的某一周，也就是第 3 卷的二十四年前（1015 A.G.），伊塔吉巴请努鲁把他的学徒换成加比罗（第 3 卷，第 1 章）。"
  },
  "d8784843c906": {
   "en": "<strong>Birthday:</strong> 997 A.G. Asa 64th.",
@@ -4522,6 +4382,10 @@
  "da618e3d258e": {
   "en": "<strong>Intelligence:</strong> not as smart as she seems, especially in math-heavy deals. She can bend people to her will, but her lack of foresight means she can be played like a fiddle; she thinks too highly of herself.",
   "t": "<strong>智力：</strong>没有看起来那么聪明，尤其是在涉及大量计算的交易中。她能让人对她言听计从，但缺乏远见意味着她可能被人玩弄于股掌之间；她太看得起自己了。"
+ },
+ "da86448c9a84": {
+  "en": "Named in Vol 2 (spelled Ceralin once there): an outside party <a href=\"#neferteri-sanbi-royal\">Neferteri</a> avoids. \"She is a peculiar woman\", and contacting her \"will place us at the peril of further gossip and misinformation\", so Neferteri reaches out to <a href=\"#luny-tolerideme-dirt-lover\">Luny</a> instead.",
+  "t": "在第 2 卷中被提及（那里有一处拼作 Ceralin）：<a href=\"#neferteri-sanbi-royal\">奈菲尔特丽</a>回避的一位外部人士。“她是个古怪的女人”，联系她“会让我们陷入更多流言和错误信息的危险”，所以奈菲尔特丽转而去找<a href=\"#luny-tolerideme-dirt-lover\">露妮</a>。"
  },
  "da8bfb6f0116": {
   "en": "<strong>Flaws:</strong> secretive and fake: she seems caring, but isn't; no foresight, only short-term goals; grumpy behind closed doors when her mascara isn't on; a gambler; greedy; lazy; narcissistic; ruthless; uncaring; extravagant; manipulative; cunning; calculating; dishonest; disloyal.",
@@ -4647,10 +4511,6 @@
   "en": "<strong>Likes and dislikes:</strong> dislikes vagueness and room for interpretation. Loves a sense of order, and a queue of things to do.",
   "t": "<strong>喜好与厌恶：</strong>不喜欢含糊和需要自己理解的余地。喜欢秩序感，喜欢有一串要做的事排着队。"
  },
- "df4985822e44": {
-  "en": "Born a twin, he grew very close to his brother, <a href=\"#bata-sundeath-pharaohs\">Bata</a>. From early childhood both were treated like deities, so they grew a profound narcissism: they were better than anyone else, and the only one as good as either was his twin. In time, that narcissism grew into sexual desire too, which helped the brothers' synchronicity, but left Sundeath's leadership at an impasse that lasts to this day: one of them is to be the new Pharaoh, but they refuse, since they both need to sit equally on the throne. That, plus the lack of girls in the family who could fulfill their desire, doesn't help matters.",
-  "t": "他生来是双胞胎，和他的兄弟<a href=\"#bata-sundeath-pharaohs\">巴塔</a>非常亲密。从小两人都被当作神一样对待，所以他们养成了深深的自恋：他们比任何人都好，唯一和他们一样好的就是自己的双胞胎兄弟。随着时间推移，这种自恋也发展成了性欲，这帮助了兄弟俩的同步，却让桑德斯的领导层陷入了至今未解的僵局：他们中的一个应该成为新的法老，但他们拒绝了，因为他们俩需要平等地坐在王座上。再加上家族里缺少能满足他们欲望的女孩，事情就更难办了。"
- },
  "dfbc85da4688": {
   "en": "Cerelin",
   "t": "塞雷琳"
@@ -4663,17 +4523,13 @@
   "en": "179 cm",
   "t": "179 厘米"
  },
- "e04c29c26032": {
-  "en": "Named in Vol 2 (once spelled Ceralin there), an outside party Neferteri avoids: \"she is a peculiar woman\", and contacting her \"will place us at the peril of further gossip and misinformation\", so Neferteri reaches out to Luny instead.",
-  "t": "在第 2 卷中被提到（那里有一次拼作塞拉琳），奈菲尔特丽回避的一个外部人士：“她是个古怪的女人”，联系她“会让我们面临更多流言蜚语和错误信息的风险”，所以奈菲尔特丽转而联系露妮。"
+ "e0556d60f36c": {
+  "en": "106 cm",
+  "t": "106 厘米"
  },
  "e075f56f1fd0": {
   "en": "<strong>Likes and dislikes:</strong> loves competing, and fruit. She doesn't get along with <a href=\"#eori-sanbi-royal\">Eori</a>.",
   "t": "<strong>喜好与厌恶：</strong>爱比赛，爱吃水果。她和<a href=\"#eori-sanbi-royal\">埃奥丽</a>合不来。"
- },
- "e0858568fc25": {
-  "en": "Things got bad enough that, closer to 1025 A.G., loan sharks took Itanema over those debts; that is how he ended up working for Queen Neferteri: it was a way for him to pay up the debt and give the best future for his daughter. Sinoi was in quite the debt: around 1030 A.G., Neferteri paid it all off, to both Forway and the loan sharks, and in exchange Sinoi is her pawn, to do with as she pleases. He can sense which fish are biting, and the weather days ahead: that is his Wozefaries blood, and in a sense his own interface to the soul. It is one of the reasons Neferteri began to rely on him, as he kept out of trouble and always survived whatever she requested of him.",
-  "t": "情况糟到临近 1025 A.G. 时，放高利贷的因为那些债务把伊塔内玛带走了；他就是这样开始为奈菲尔特丽王后效力的：这是他还清债务、给女儿最好未来的办法。西诺伊欠了不少债：1030 A.G. 前后，奈菲尔特丽把欠福威和放高利贷的债全都还清了，作为交换，西诺伊成了她的棋子，任她摆布。他能感觉到哪些鱼在咬钩，还能提前几天感知天气：那是他的沃泽法里斯血统，某种意义上也是他自己通向灵魂的接口。这也是奈菲尔特丽开始依赖他的原因之一，因为他从不惹麻烦，而且不管她要他做什么，他总能活着回来。"
  },
  "e0e335e9b1e9": {
   "en": "<strong>Habits:</strong> they keep eye contact to keep their speech and movements in sync.",
@@ -4915,6 +4771,10 @@
   "en": "<strong>Birthday:</strong> 1027 A.G. Asa 17th.",
   "t": "<strong>生日：</strong>1027 A.G. 阿萨 17日。"
  },
+ "ebf9d89eef87": {
+  "en": "113 cm",
+  "t": "113 厘米"
+ },
  "ec0ff2aa78dd": {
   "en": "Clodoveu (984 A.G. Moacir 24th) is the leader of Blue Wozen’s second squadron and more of a babysitter of two unruly kids than a bandit. He looked after Marcus and Wilson, two kids, back in Gyut. He was making his way to be just another apprentice after his parents sweated blood to pay to enroll him in fundamental education—but his constant daydreaming got him kicked out of his apprenticeship. His parents then kicked him out of the home soon after, and he stumbled through life, discovering himself as he did naughtier and naughtier things until Kozaku found and hired him. Feel free to say hi if you encounter him on his day off! He is quite the gentleman to everyone. However, if you met him during his work activities then kiss your ass goodbye (in the literal sense if you're a twink, as he knows what he likes.)",
   "t": "克洛多韦乌（984 A.G. 莫阿西尔 24日）是布卢沃增斯第二小队的队长，与其说是强盗，不如说是两个不守规矩的孩子的保姆。在久特时，他照看着马库斯和威尔逊这两个孩子。在他父母流血流汗地付钱让他接受基础教育之后，他本来正要成为又一个普通学徒——可他总爱做白日梦，结果学徒也被辞退了。不久之后，他父母也把他赶出了家门，他跌跌撞撞地过日子，在干的坏事越来越出格的过程中认识了自己，直到小作发现并雇用了他。如果你在他休息日碰到他，尽管打招呼！他对每个人都相当有绅士风度。然而，如果你是在他干活的时候遇到他，那就跟你的屁股说再见吧（如果你是个小鲜肉，那就是字面意思，因为他很清楚自己喜欢什么。）"
@@ -4954,10 +4814,6 @@
  "ede1ddc8160b": {
   "en": "<strong>Birthday:</strong> 899 A.G. Asa 56th.",
   "t": "<strong>生日：</strong>899 A.G. 阿萨 56日。"
- },
- "edea3a438bd6": {
-  "en": "Named in Vol 2: she runs factories (fish oil, judging by Itagiba's line). Itagiba talked with her: \"she complained that sea storms are worse than last year\", and someone forged letters making people believe her factories had to stop for a few weeks because of broken machinery.",
-  "t": "在第 2 卷中被提到：她经营着工厂（从伊塔吉巴的台词来看，是鱼油工厂）。伊塔吉巴和她谈过：“她抱怨海上的风暴比去年更糟”，还有人伪造信件，让人们相信她的工厂因为机器坏了不得不停工几个星期。"
  },
  "edf81dc3b792": {
   "en": "<span class=\"kin-k\">Family</span> Parent: <a href=\"#kianna-tolerideme-whoop-ass\">Kianna</a> <span class=\"kin-src\">(<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Public/characters.md\">public text</a>)</span>",
@@ -5003,10 +4859,6 @@
   "en": "151 cm",
   "t": "151 厘米"
  },
- "ef7d59c25d18": {
-  "en": "<strong>Zico (1023 A.G. Asa 69th)</strong> works for Kiko or is perhaps an assistant to him. He's like the village dog, walking about Sanbi every single day, grunting away something akin to words as he scribbles away on his journal to communicate with anyone willing to give him an ear. Some say you haven't visited Sanbi until you have spotted and said hi to Zico.",
-  "t": "<strong>济科（1023 A.G. 阿萨 69日）</strong>为基科工作，或者也许是他的助手。他就像村里的狗，每天都在桑比四处溜达，一边在日记本上涂涂写写，一边嘟囔着某种类似词语的声音，和任何愿意听他说话的人交流。有人说，没见过济科、没跟他打过招呼，就不算来过桑比。"
- },
  "effb4961c8b8": {
   "en": "<strong>Speech:</strong> innocent and caring, in simple language, but she turns fierce and protective if someone takes what's hers. Sometimes trips over words when excited.",
   "t": "<strong>说话方式：</strong>天真又体贴，用简单的语言，但如果有人拿了她的东西，她会变得凶猛、护食。兴奋时有时会说话打结。"
@@ -5026,10 +4878,6 @@
  "f0f744f347e7": {
   "en": "<strong>Birthday:</strong> 994 A.G. Adrian 6th.",
   "t": "<strong>生日：</strong>994 A.G. 阿德里安 6日。"
- },
- "f14fe7e2c5e7": {
-  "en": "<strong>Fascinated by:</strong> cute Cruro girls, and Wozefaries.",
-  "t": "<strong>着迷于：</strong>可爱的克鲁罗女孩，还有沃泽法里斯。"
  },
  "f1919f5c5740": {
   "en": "<small>guild</small>Amethyst-Captain",
@@ -5211,10 +5059,6 @@
   "en": "Sora Sanbi Blue-Glass",
   "t": "索拉·桑比·布卢·格拉斯"
  },
- "f9a6ff026a90": {
-  "en": "<a href=\"#magi-blood-blue-flower-red-bone\">Magi</a>'s little brother. He looks like a Wozefaries, only younger. Born and raised in Blood City, he wants to become a historian rather than a hunter, since <a href=\"#fernan-blood-blue-flower-red-bone\">Fernan</a>'s adventure stories were never as interesting as <a href=\"#akemi-blood-blue-flower-red-bone\">Akemi</a>'s history lessons, especially when they got to the blood and guts. He's in fundamental school, getting ready to specialize as a historian.",
-  "t": "<a href=\"#magi-blood-blue-flower-red-bone\">玛姬</a>的弟弟。他长得像沃泽法里斯，只是更年轻。他在布拉德城出生长大，想当历史学家而不是猎人，因为<a href=\"#fernan-blood-blue-flower-red-bone\">费尔南</a>的冒险故事从来没有<a href=\"#akemi-blood-blue-flower-red-bone\">明美</a>的历史课有意思，尤其是讲到血腥场面的时候。他在上基础学校，准备专攻历史。"
- },
  "f9b328fdf895": {
   "en": "<strong>Race:</strong> human, with Wozefaries.",
   "t": "<strong>种族：</strong>人类，带有沃泽法里斯血统。"
@@ -5274,10 +5118,6 @@
  "fd82ca87eba1": {
   "en": "Isabel: a large woman in a green gown with a tall veiled hat, holding a hooded baby (marked with an arrow).",
   "t": "伊莎贝尔：一个身穿绿色长礼服、戴着带面纱的高帽的高大女人（用箭头标出），抱着一个裹着兜帽的婴儿。"
- },
- "fe09fcabc697": {
-  "en": "The only son of the Royal guild of the Sanbi Kingdom; his father, Celerino, and his mother, both extremely jokey free spirits, passed away some time ago. He spent a good chunk of his teens exploring instead of going to school to become a better leader, so there are likely at least a few illegitimate children of his out there. He made friends along the way, but never told them who he was: he traveled as an adventurer under a fake name, \"Juno Triangle Trader\", and a fake appearance (adventurers are the easiest people to spot in Vraki). In 1013 A.G. he met <a href=\"#gabiro-sanbi-royal\">Gabiro</a> while visiting a brewery where Gabiro worked.",
-  "t": "桑比王国罗亚尔公会的独子；他的父亲塞莱里诺和他的母亲都是极爱开玩笑的自由灵魂，已经去世一段时间了。他十几岁时有一大段时间都在探险，而不是去上学成为更好的领导者，所以外面很可能至少有几个他的私生子女。他一路上交了朋友，但从没告诉他们自己是谁：他化名“朱诺·特赖安格尔·特雷德”、用假外貌以冒险者的身份旅行（在弗拉基，冒险者是最容易认出来的人）。1013 A.G.，他在参观一家酿酒厂时认识了在那里工作的<a href=\"#gabiro-sanbi-royal\">加比罗</a>。"
  },
  "fe195bb7007a": {
   "en": "<strong>Maicon (1011 A.G. Adrian 75th)</strong> is for sure a frequenter of many illegal establishments catering to peculiar tastes, yet he somehow doesn't like long sandwiches. He must have so much blackmail on him that if revealed, Forway would demand him to be carried so fast to Hifuna that he would be flown over there by guards using Winga nari gels rather than being taken by wagon. But then again, he does have a lot of dirt on people too, so if you ruffle that feather, shit will spread all the way to Newland.",

@@ -15,6 +15,10 @@
   "en": "Bagarisa Fur Toothbrush",
   "t": "巴加里萨毛牙刷"
  },
+ "03e94974fe71": {
+  "en": "Bait",
+  "t": "鱼饵"
+ },
  "040b31cd656b": {
   "en": "The antifreeze gel made with the sap of a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
   "t": "用拉库贾藤的汁液做成的防冻凝胶（见植物 &gt; 拉库贾，以及垃圾与宝物 &gt; 拉库贾藤）。藤感到冷时就会产生它，所以从冷水里拉上来的藤里还留着一些。"
@@ -55,6 +59,10 @@
   "en": "~5 Pearls",
   "t": "~5 颗珀尔"
  },
+ "15af714f33bf": {
+  "en": "~8 Pearls for a Tier I dose (See Science - Nari Gels &gt; Rakuja Gel)",
+  "t": "第 I 级一剂约 8 颗珀尔（见 科学 - 纳里凝胶 &gt; 拉库贾凝胶）"
+ },
  "160cf8514284": {
   "en": "Loose Fost Stone",
   "t": "散落的福斯特石"
@@ -70,10 +78,6 @@
  "19ea17b6a2c4": {
   "en": "Jewelry. Sold to jewelers.",
   "t": "首饰。卖给珠宝商。"
- },
- "1a2ed0c8f120": {
-  "en": "<strong>Where there's none:</strong> people burn animal-fat torches, though not usually inside homes. Gandew and Sundeath use more torches than anywhere else, because they're far from where fost stones are mined.",
-  "t": "<strong>没有福斯特石的地方：</strong>人们会烧动物油脂火把，不过通常不在家里烧。甘杜和桑德斯用的火把比其他任何地方都多，因为它们离开采福斯特石的地方很远。"
  },
  "1a4af89b42c1": {
   "en": "Trinkets, or the glass of a hand-made Fost Lamp.",
@@ -259,10 +263,6 @@
   "en": "Writing Stick",
   "t": "书写棒"
  },
- "4d80541c1dd4": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. It's lit by the salt and the water together, so a splash of ocean water is the quickest way to get one going, and, like the stone in water, a lit lamp keeps beasts away wherever it's carried.",
-  "t": "一块拳头大小的福斯特石，装在一个顶部开口的玻璃木盒里。接触到咸水后，它发出的光比蜡烛还亮（弗拉基没有蜡烛，也没有油灯）。主要在夜间使用的话，石头能用大约一年。一盏又大又新的福斯特灯亮得出奇（像牙科诊所一样），价格可能高达一把阿米西斯特，对普通人来说是个高价。它靠盐和水一起点亮，所以泼一点海水是让它亮起来最快的办法；而且就像水里的石头一样，点亮的灯无论带到哪里都能让魔兽远离。"
- },
  "4e1b41ea022a": {
   "en": "None. A good story, and worth about nothing.",
   "t": "无。是个好故事，但几乎不值钱。"
@@ -335,10 +335,6 @@
   "en": "Seal Stamp",
   "t": "封印章"
  },
- "59cb822763ff": {
-  "en": "15 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "本页另有 15 个条目仅在<button class=\"linklike\" data-go-bts>幕后</button>中提供。"
- },
  "5b4142dffb38": {
   "en": "A charm against drowning, Freeish folk say.",
   "t": "弗里伊什人说是防溺水的护身符。"
@@ -355,17 +351,13 @@
   "en": "<strong>Wine/Mead Mug:</strong> gotta be fancy. Wood ~13 Pearls; Bone Wood ~16 Pearls; chitin ~23 Pearls; iron ~29 Pearls; steel ~2 Amethysts; gold ~3 Aquamarines.",
   "t": "<strong>葡萄酒／蜂蜜酒杯：</strong>得讲究点。木头 ~13 颗珀尔；骨木 ~16 颗珀尔；几丁质 ~23 颗珀尔；铁 ~29 颗珀尔；钢 ~2 颗阿米西斯特；金 ~3 颗阿夸马林。"
  },
- "5d309fe9bcdc": {
-  "en": "It is a nari gel, so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science - Nari Gels).",
-  "t": "它是一种纳里凝胶，所以渔夫不自己做：由纳里凝胶店制作，顾客自带藤的话更便宜（见 科学 › 纳里凝胶）。"
+ "5cb60df4286c": {
+  "en": "Bait. They draw the insect eaters: Hotasol, Karkoi, Trutawa and Rakili.",
+  "t": "鱼饵。能引来吃虫的鱼：霍塔索尔、卡尔科伊、特鲁塔瓦和拉基利。"
  },
  "5d70259efbb0": {
   "en": "Inks/Dyes",
   "t": "墨水／染料"
- },
- "5e49b52715ce": {
-  "en": "A stone found in the sediment of the Buhraies lake, on the Buhraies Plains, and all the way from Waterfall City to the Sanbi Kingdom. Closer to the ocean, the riverbed lights up where the rocks get too close to salt water. Fauna, and beasts especially, seem to avoid places where it lies underwater.",
-  "t": "一种在布莱斯平原上的布莱斯湖沉积物中，以及从沃特福尔城一直到桑比王国一带发现的石头。越靠近海洋，石头离咸水太近的地方，河床就会亮起来。动物，尤其是魔兽，似乎会避开水下有这种石头的地方。"
  },
  "5f5a2affd95f": {
   "en": "A plain piece of charcoal ~0–2 Pearls; a charcoal stick ~7 Pearls; a refined charcoal stick ~30 Pearls",
@@ -398,6 +390,10 @@
  "66777a3566ad": {
   "en": "~10 Pearls a bottle",
   "t": "一瓶 ~10 珀尔"
+ },
+ "66b67b5ad76f": {
+  "en": "Grubs",
+  "t": "蛴螬"
  },
  "680af4953640": {
   "en": "Jewelry, cheap but sellable.",
@@ -435,10 +431,6 @@
   "en": "The rarest find of all: someone's leather purse, lost to the water with the balls still inside.",
   "t": "最罕见的收获：某人的皮钱袋，掉进水里时球还在里面。"
  },
- "6e66ce3ceef2": {
-  "en": "53 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "本页另有 53 个条目仅在<button class=\"linklike\" data-go-bts>幕后</button>中提供。"
- },
  "6e97b1eafd0e": {
   "en": "The materials and goods of Vraki, from natural resources like Fost Stone (a stone that lights up in salt water and keeps beasts away) and Bone Wood, to…",
   "t": "弗拉基的材料与物品，从福斯特石（一种在盐水中会发光、能驱赶魔兽的石头）和骨木等天然资源，到……"
@@ -458,6 +450,10 @@
  "7414e4da6d8b": {
   "en": "Natural and Crafted Resources (World Lore illustration)",
   "t": "自然与人造资源（世界观插图）"
+ },
+ "74f8c555e312": {
+  "en": "55 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "本页另有 55 个条目仅在<button class=\"linklike\" data-go-bts>幕后</button>中提供。"
  },
  "756046544fb1": {
   "en": "Summary written by AI from the author's notes (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Natural and Crafted Resources.md</a>). <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
@@ -575,10 +571,6 @@
   "en": "Wood People wood is very durable, with a dark red color, and gives off a strong, woody musk when soaked (see <a href=\"/lore/beasts/#wood-people\">Wood People</a>).",
   "t": "伍德皮普尔木非常耐用，颜色暗红，浸泡后会散发出浓郁的木质麝香味（见<a href=\"/lore/beasts/#wood-people\">伍德皮普尔</a>）。"
  },
- "923c9200e9e6": {
-  "en": "A Bread Plate (See Bread Plate/Bowl) that ended up in the water instead of with the poor.",
-  "t": "一只本该送到穷人手里、却落进水里的面包盘（见 面包盘／碗）。"
- },
  "929e5218c0e2": {
   "en": "Topiela skin (See Fauna &gt; Topiela), tanned and laced with braided rope into a waterproof pouch.",
   "t": "托皮耶拉的皮（见 动物 › 托皮耶拉），鞣制后用编绳缝成防水小袋。"
@@ -639,10 +631,6 @@
   "en": "Natural &amp; Crafted Resources · #HusbandOutWorld",
   "t": "天然与加工资源 · #HusbandOutWorld"
  },
- "9b4f3b06db02": {
-  "en": "54 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "本页另有 54 个条目仅在<button class=\"linklike\" data-go-bts>幕后</button>中提供。"
- },
  "9cb39c0f7a1e": {
   "en": "Half-eaten Fish",
   "t": "被吃掉一半的鱼"
@@ -687,10 +675,6 @@
   "en": "Bone Wood",
   "t": "骨木"
  },
- "a8e2ab930230": {
-  "en": "The antifreeze gel squeezed from a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
-  "t": "从拉库贾藤里挤出的防冻凝胶（见 植物 › 拉库贾，以及 垃圾与宝物 › 拉库贾藤）。藤感觉到寒冷时才会产生它，所以从冷水里拉上来的藤还留着一些。"
- },
  "a9600f9a93f3": {
   "en": "Everyone buys nari gels (See Science - Nari Gels), so their empty vials end up everywhere, the water included.",
   "t": "人人都买纳里凝胶（见 科学 › 纳里凝胶），所以空瓶到处都是，水里也有。"
@@ -702,10 +686,6 @@
  "aae8079e464c": {
   "en": "The wood of the Black Sapphire Tree, a rare lone tree found between Flatland and Forway that looks dead and soaks up Soul Energy from its surroundings (see <a href=\"/lore/flora/#black-sapphire-tree\">Black Sapphire Tree</a>). Dark and dense, it keeps Soul Energy from leaking like no other wood, even better than Soul Wood; it's used with nari stones, sigils and Soul Energy containers to keep the Soul Energy from leaking. A single small or medium tree can cost a whole sapphire. Black wood badges are given to city officials, kingdom representatives and embassy representatives.",
   "t": "布莱克萨菲尔树的木头，这是一种在弗拉特兰和福威之间发现的稀有孤树，看起来像死了一样，会吸收周围的灵魂能量（见<a href=\"/lore/flora/#black-sapphire-tree\">布莱克萨菲尔树</a>）。它颜色深、质地密，防止灵魂能量泄漏的能力是其他木头比不上的，甚至比灵魂木还好；它和纳里石、西吉尔以及灵魂能量容器一起使用，防止灵魂能量泄漏。一棵中小型的树就可能值一整颗萨菲尔。黑木身份牌发给城市官员、王国代表和大使馆代表。"
- },
- "acf2e48ff225": {
-  "en": "~8 Pearls",
-  "t": "~8 珀尔"
  },
  "ad4b77329ac7": {
   "en": "Two lengths of the Wood People's rubbery vine (See Junk &amp; Treasure &gt; Rubbery Vine), braided by hand into a stronger rope. Fishers braid it from vines they pull out of the water.",
@@ -790,6 +770,10 @@
  "bd7eac52298a": {
   "en": "Soul Wood ~22–102 Pearls; Black Wood ~62–158 Pearls (materials and shipping)",
   "t": "灵魂木 ~22–102 颗珀尔；黑木 ~62–158 颗珀尔（材料和运费）"
+ },
+ "bdad70d83119": {
+  "en": "Fat grubs and larvae dug from riverbanks and the forest floor, kept in a jar of wet moss. Sold by the jar in every town, and a forager turns them up on the road.",
+  "t": "从河岸和森林地面挖出来的肥蛴螬和幼虫，装在铺着湿苔藓的罐子里保存。每个城镇都按罐出售，路上的采集者也会找到它们。"
  },
  "be3b58cc65f3": {
   "en": "Old Boot",
@@ -926,10 +910,6 @@
  "dacd4599988d": {
   "en": "Scraps or bait. Worth very little.",
   "t": "残渣或鱼饵。几乎不值钱。"
- },
- "db530238cd9e": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk.",
-  "t": "一块拳头大小的福斯特石，装在一个顶部开口的玻璃木盒里。接触到咸水后，它发出的光比蜡烛还亮（弗拉基没有蜡烛，也没有油灯）。主要在夜间使用的话，石头能用大约一年。一盏又大又新的福斯特灯亮得出奇（像牙科诊所一样），价格可能高达一把阿米西斯特，对普通人来说是个高价。"
  },
  "df27099ccaf2": {
   "en": "~5 Pearls (soot)",
