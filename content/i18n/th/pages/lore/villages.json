@@ -151,10 +151,6 @@
   "en": "A small village where the Ganyrami water meets the ocean. It has a lighthouse. It looks almost eerily identical to Cliffbay: people who visit one are often honestly confused by how much it looks like the other. Cocona Inn is the village's inn, a place to sleep at amethyst level (average lodging).",
   "t": "หมู่บ้านเล็กๆ ตรงที่น้ำแกนีรามีบรรจบมหาสมุทร มีประภาคาร มันดูเหมือนคลิฟเบย์แทบทุกอย่างจนน่าขนลุก: คนที่ไปเยือนที่หนึ่งมักสับสนจริงๆ ว่ามันเหมือนอีกที่มากแค่ไหน โรงเตี๊ยมโคโคนา คือโรงเตี๊ยมของหมู่บ้าน เป็นที่พักระดับอเมทิสต์ (ที่พักทั่วไป)"
  },
- "6fc4cc7dea18": {
-  "en": "A village between Sanbi and Forway. Back in the day, crossing the river was a must, so a village grew around this resting point. The village elder, Tomanius, is a caring older guy. The bridge is four times as long as the reference, a bit like the one in Skyrim.",
-  "t": "หมู่บ้านระหว่างซันบีกับฟอร์เวย์ สมัยก่อน การข้ามแม่น้ำเป็นสิ่งที่ต้องทำ หมู่บ้านจึงเติบโตรอบจุดพักแห่งนี้ ผู้อาวุโสของหมู่บ้าน โทมาเนียส เป็นชายสูงวัยที่ใส่ใจผู้อื่น สะพานยาวกว่าภาพอ้างอิงสี่เท่า คล้ายสะพานใน Skyrim อยู่บ้าง"
- },
  "70306a42ee97": {
   "en": "Green Sea",
   "t": "กรีนซี"
@@ -175,9 +171,9 @@
   "en": "A village southeast of Forway, near Likenia.",
   "t": "หมู่บ้านทางตะวันออกเฉียงใต้ของฟอร์เวย์ ใกล้ไลกีเนีย"
  },
- "77eeb2f03e9d": {
-  "en": "45 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "อีก 45 รายการในหน้านี้มีเฉพาะใน <button class=\"linklike\" data-go-bts>เบื้องหลัง</button>"
+ "77cc110bd998": {
+  "en": "The bandits of Broken Tip weren't even that special or big, but adventurers still gloat about it to this day that it became public knowledge. In their day they worked Flatland, Sundeath and the roads into Forway.",
+  "t": "โจรแห่งโบรเคนทิปไม่ได้พิเศษหรือใหญ่โตอะไรเลย แต่นักผจญภัยยังโม้เรื่องนี้กันจนทุกวันนี้ จนกลายเป็นเรื่องที่ใครๆ ก็รู้ ในยุครุ่งเรืองพวกเขาออกปล้นในแฟลตแลนด์ ซันเดธ และถนนที่เข้าสู่ฟอร์เวย์"
  },
  "791607abd669": {
   "en": "Forway's Lighthouse",
@@ -211,10 +207,6 @@
   "en": "Jack Wood",
   "t": "แจ็กวูด"
  },
- "8e7c1c5547fc": {
-  "en": "North of Tolerideme. Wood People are forced into place, forming a wall with Fost Stone.",
-  "t": "ทางเหนือของโทเลอริดีม วูดพีเพิลถูกบังคับให้อยู่กับที่ ก่อตัวเป็นกำแพงด้วยหินฟอสต์"
- },
  "8f687d534f83": {
   "en": "A village near Flatland, where a bandit group used broken weapons in their attacks, until adventurers flattened them a long time ago.",
   "t": "หมู่บ้านใกล้แฟลตแลนด์ ที่กลุ่มโจรกลุ่มหนึ่งใช้อาวุธหักๆ ในการโจมตี จนนักผจญภัยบดขยี้พวกมันไปนานแล้ว"
@@ -235,14 +227,6 @@
   "en": "Bahyum",
   "t": "บาฮยุม"
  },
- "968f0599653f": {
-  "en": "A village south of Sanbi. It has a lighthouse.",
-  "t": "หมู่บ้านทางใต้ของซันบี มีประภาคาร"
- },
- "976739e9be2b": {
-  "en": "A small village off Deltacross. It has a Gandew lighthouse.",
-  "t": "หมู่บ้านเล็กๆ นอกเดลตาครอส มีประภาคารแบบแกนดิว"
- },
  "98c7cb4f62c5": {
   "en": "A village east of Sanbi.",
   "t": "หมู่บ้านทางตะวันออกของซันบี"
@@ -254,6 +238,10 @@
  "9b48dfad195b": {
   "en": "Broken Redtree",
   "t": "โบรเคนเรดทรี"
+ },
+ "a08b69d749fc": {
+  "en": "<strong>Bahyum</strong> is the village close to the Moody Castle, and it only exists because of the flux of adventurers heading there. It keeps the \"Today's Castle Mood\" tracker, updated every day, and has the Castle Mood Hostel and the Good Mood Inn. See Bahyum under Lands for more.",
+  "t": "<strong>บาฮยุม</strong>คือหมู่บ้านใกล้ปราสาทอารมณ์แปรปรวน ที่มีอยู่ได้ก็เพราะนักผจญภัยหลั่งไหลไปที่นั่น หมู่บ้านดูแลป้าย “อารมณ์ปราสาทวันนี้” ที่อัปเดตทุกวัน และมีโฮสเทลอารมณ์ปราสาทกับโรงเตี๊ยมอารมณ์ดี ดูบาฮยุมใต้หัวข้อดินแดนสำหรับข้อมูลเพิ่มเติม"
  },
  "a2bbd40f25a1": {
   "en": "A village north-west of Freeish. Nothing special about it, other than being a good place for fishing enthusiasts.",
@@ -291,6 +279,10 @@
   "en": "Blue Wozen Den",
   "t": "ถ้ำบลูโวเซน"
  },
+ "b778517a8b24": {
+  "en": "Totame was the Fallen Tree's HQ, until Forway took it over. The Fallen Tree are still a presence in the Tolerideme region and Tastyleaf.",
+  "t": "โททาเมเคยเป็นกองบัญชาการของฟอลเลนทรี จนกระทั่งฟอร์เวย์ยึดไป ฟอลเลนทรียังมีอิทธิพลอยู่ในภูมิภาคโทเลอริดีมและเทสตีลีฟ"
+ },
  "b86d05fc017c": {
   "en": "A village on the north point of the bay. It has a lighthouse. North Light Inn is a road inn on the Forway to Sanbi road, just above the village. It is named after the lighthouse's light.",
   "t": "หมู่บ้านบนแหลมทางเหนือของอ่าว มีประภาคาร โรงเตี๊ยมแสงเหนือ เป็นโรงเตี๊ยมริมทางบนถนนจากฟอร์เวย์ไปซันบี อยู่เหนือหมู่บ้านพอดี ตั้งชื่อตามแสงของประภาคาร"
@@ -303,10 +295,6 @@
   "en": "Tosame",
   "t": "โทซาเม"
  },
- "bfaff2cad3b8": {
-  "en": "A village on the north point of the bay. It has a lighthouse.",
-  "t": "หมู่บ้านบนแหลมทางเหนือของอ่าว มีประภาคาร"
- },
  "bfe6f52444a9": {
   "en": "Cliffbay",
   "t": "คลิฟเบย์"
@@ -314,10 +302,6 @@
  "c0651cd8deb1": {
   "en": "Toname",
   "t": "โทนาเม"
- },
- "c179f9097c96": {
-  "en": "51 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "อีก 51 รายการในหน้านี้มีเฉพาะใน <button class=\"linklike\" data-go-bts>เบื้องหลัง</button>"
  },
  "c19eb1696359": {
   "en": "The small places between the cities, grouped by region: Freeish, Gandew, Tolerideme, Sanbi and beyond.",
@@ -406,6 +390,10 @@
  "e033a9eeda62": {
   "en": "A small village where the Ganyrami water meets the ocean. It has a lighthouse. It looks almost eerily identical to Cliffbay: people who visit one are often honestly confused by how much it looks like the other.",
   "t": "หมู่บ้านเล็กๆ ตรงที่น้ำแกนีรามีบรรจบมหาสมุทร มีประภาคาร มันดูเหมือนคลิฟเบย์แทบทุกอย่างจนน่าขนลุก: คนที่ไปเยือนที่หนึ่งมักสับสนจริงๆ ว่ามันเหมือนอีกที่มากแค่ไหน"
+ },
+ "e0fe2f6c4a66": {
+  "en": "Public text: Website Description in Legacy/Behind The Scenes/World Lore/Villages.md",
+  "t": "ข้อความสาธารณะ: Website Description ใน Legacy/Behind The Scenes/World Lore/Villages.md"
  },
  "e3cea03807eb": {
   "en": "A village near the road between Forway and Deltacross, serving people traveling through. Lots of small restaurants sell tons of food to go. Banhia Traveler's Inn, on the road between Forway and Deltacross, is run by a family.",

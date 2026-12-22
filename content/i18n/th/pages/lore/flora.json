@@ -43,10 +43,6 @@
   "en": "<strong>Greenbread Hard Juice</strong>: Fermented juice: a fizzy drink with a light melon flavor, made by cutting the greenbread breadfruit’s crust and fermenting it for a few days.",
   "t": "<strong>น้ำกรีนเบรดหมัก</strong>: น้ำผลไม้หมัก: เครื่องดื่มซ่ารสเมลอนอ่อนๆ ทำโดยหั่นเปลือกขนุนสาลี่กรีนเบรดแล้วหมักไว้สองสามวัน"
  },
- "0ac389967d17": {
-  "en": "<strong>Habitat:</strong> Around Blood City and Freeish, and hardly anywhere else in the kingdoms. They are lone trees that sprout from small, colorful seeds. Trunk People love to live on them.",
-  "t": "<strong>ถิ่นที่อยู่:</strong> รอบเมืองบลัดและฟรีอิช และแทบไม่มีที่อื่นในอาณาจักร มันเป็นต้นเดี่ยวที่งอกจากเมล็ดเล็กๆ หลากสี ทรังก์พีเพิลชอบอาศัยบนมัน"
- },
  "0ba6664b41ca": {
   "en": "<strong>Dried Gyut</strong>: Made for food stocks, to sell to other kingdoms, for baking, or as an on-the-road snack.",
   "t": "<strong>กยุตอบแห้ง</strong>: ทำไว้เป็นเสบียงอาหาร ขายให้อาณาจักรอื่น ใช้อบขนม หรือเป็นของกินเล่นระหว่างทาง"
@@ -62,6 +58,14 @@
  "0eedd9df4c48": {
   "en": "<strong>Steen sticks:</strong> a bundle lasts a heavy chewer like Sinoi one day. It costs about 3 Pearls in the Sanbi and Freeish regions, about 4 in the Tolerideme region, and 5 to 6 in the Gandew region, where it has to be carried.",
   "t": "<strong>แท่งสตีน:</strong> มัดหนึ่งพอให้คนเคี้ยวหนักอย่างซีนอยใช้ได้หนึ่งวัน ราคาประมาณ 3 เพิร์ลในแถบซันบีและฟรีอิช ประมาณ 4 ในแถบโทเลอริดีม และ 5 ถึง 6 ในแถบแกนดิว ที่ต้องแบกขึ้นไป"
+ },
+ "0f336455711f": {
+  "en": "<strong>Habitat:</strong> On both islands, Endlessfog's and Triangle's, and in the coastal forests.",
+  "t": "<strong>ถิ่นที่อยู่:</strong> บนทั้งสองเกาะ คือเกาะของเอนด์เลสฟอกและของไทรแองเกิล และในป่าชายฝั่ง"
+ },
+ "10ae87f526a6": {
+  "en": "<strong>Buzeta</strong> is the mango of the forests in the south: a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste. It's dried for food stocks, road snacks, baking and selling to the other kingdoms, pressed into a juice that's even better in a vitamin shake, or fermented into Buzeta Hard Juice.",
+  "t": "<strong>บูเซตา</strong>คือมะม่วงแห่งป่าทางใต้: ผลยาวราว 9 ซม. หนัก 150 ก. กินได้ 80% ต้นหนึ่งใช้เวลาราวสิบเดือนกว่าจะให้ผลผลิต จึงไม่มีส่วนไหนถูกทิ้งเลย นำไปตากแห้งเป็นเสบียง ของว่างระหว่างเดินทาง ใช้ทำขนมอบ และขายให้อาณาจักรอื่น คั้นเป็นน้ำผลไม้ที่ยิ่งอร่อยเมื่อใส่ในวิตามินเชค หรือหมักเป็นบูเซตาฮาร์ดจูซ"
  },
  "10b51080bea5": {
   "en": "<strong>Domar Child Beer</strong>: A weak, mildly sweet and very nutritious beer meant for children. (Real-world comparison: <a href=\"https://en.wikipedia.org/wiki/Small_beer\" rel=\"noopener\">small beer</a>, the weak beer once drunk daily by children and adults alike.)",
@@ -151,10 +155,6 @@
   "en": "<strong>Growth:</strong> One bush gives ~1 kg of berries per harvest season.",
   "t": "<strong>การเติบโต:</strong> พุ่มหนึ่งให้เบอร์รี ~1 กก. ต่อฤดูเก็บเกี่ยว"
  },
- "21c2978be963": {
-  "en": "Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).",
-  "t": "บูไรส์นำเข้ามาระหว่างการทำงานด้านการอัญเชิญ แล้วดัดแปลงผ่านอินเทอร์เฟซวิญญาณของพวกเขาและผสมกับสปีชีส์อื่น จนการกลายพันธุ์ทุกครั้งฆ่ามันตาย มันมาหลังยาบูกา แต่ดูไม่ค่อยสำเร็จเท่า: มันปลูกยากมากบนพื้นที่เกษตร และเปราะบางแม้ในป่า บางทีนั่นอาจเป็นส่วนหนึ่งที่บูไรส์สร้างสภาพแวดล้อมพิเศษให้มัน: เกาะเอนด์เลสฟอก (ดู เอนด์เลสฟอก)"
- },
  "22ee8bfd082b": {
   "en": "<strong>Tastes like:</strong> Blood Oranges.",
   "t": "<strong>รสชาติเหมือน:</strong> ส้มสีเลือด"
@@ -162,10 +162,6 @@
  "2304e6e254bf": {
   "en": "Greenbread Fruit",
   "t": "ผลกรีนเบรด"
- },
- "23a22a6d0c0c": {
-  "en": "A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you.",
-  "t": "ผลไม้ท้องถิ่นจากป่าทึบและทั้งสองเกาะ ชื่อในภาษาสปีชีส์โบราณสูญหายไป ชื่อนี้จึงติดมา เพราะมันนุ่ม (tender) และผ่านตัวคุณไปทันที (through)"
  },
  "256ff48a2483": {
   "en": "Black Sapphire tree: a leafless black tree with twisting branches, beside Harry.",
@@ -223,10 +219,6 @@
   "en": "Lolish Roots",
   "t": "รากโลลิช"
  },
- "2d2f23c3ef96": {
-  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is still the most popular and the hardiest; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas.",
-  "t": "ผลไม้ป่าที่นักผจญภัยนิยม ขึ้นชื่อเรื่องกลายพันธุ์ในป่าเป็นสายพันธุ์ใหม่ รสชาติไม่เหมือนอะไรในโลกนี้ ราวกับว่ามันไม่ได้อยู่ที่นี่ บูไรส์ทำให้มันมีชีวิตด้วยพันธุวิศวกรรม และสายพันธุ์หลักที่พวกเขาสร้างยังคงเป็นที่นิยมที่สุดและทนทานที่สุด สายพันธุ์ที่สองคือวูดยาบูกา มีหลายสปีชีส์ในป่า และบางคนกลัวว่าในที่สุดมันจะเบียดผลไม้อื่นทุกชนิดจนเหลือแต่ยาบูกา"
- },
  "2d335e785d0f": {
   "en": "<strong>Tastes like:</strong> Neutral, watery or mildly fresh.",
   "t": "<strong>รสชาติเหมือน:</strong> กลางๆ ฉ่ำน้ำ หรือสดชื่นอ่อนๆ"
@@ -258,10 +250,6 @@
  "30ecc7ee77c3": {
   "en": "Gosutam",
   "t": "โกซูตัม"
- },
- "30f9503bb450": {
-  "en": "<strong>Growth:</strong> Fruits in the summer.",
-  "t": "<strong>การเติบโต:</strong> ออกผลในฤดูร้อน"
  },
  "3203b1b33db2": {
   "en": "<strong>Carbey Flour</strong>: See Carbey.",
@@ -387,10 +375,6 @@
   "en": "<strong>Skills:</strong> Melt and Bleed (both when damaged).",
   "t": "<strong>ทักษะ:</strong> ละลายและเลือดออก (ทั้งสองอย่างเมื่อเสียหาย)"
  },
- "466485e34c0b": {
-  "en": "<strong>Inspired by:</strong> Maracuja (passion fruit), but the fruit is ~2× bigger.",
-  "t": "<strong>ได้แรงบันดาลใจจาก:</strong> มาราคูจา (เสาวรส) แต่ผลใหญ่กว่า ~2 เท่า"
- },
  "471d8e2249a3": {
   "en": "Cadioca is poisonous if eaten raw! One must soak it in a river for two days and then let it dry in the sun for three days before it can be used for cooking. How people discovered it? Pure hunger from back on Ganyrami days. The taste is pretty close to cassava, with most people consuming it either grounded and roasted into coarse grains or fried like fresh fries, but chunkier and with skin on for that extra crispy taste. The latter is a favorite across the four kingdoms, but they must pay a premium for transport from Freeish, where it is farmed intensively.",
   "t": "คาดิโอกามีพิษถ้ากินดิบ! ต้องแช่ในแม่น้ำสองวัน แล้วตากแดดอีกสามวันก่อนนำไปปรุงอาหาร ผู้คนค้นพบมันได้อย่างไร? ความหิวล้วนๆ ตั้งแต่สมัยแกนีรามี รสชาติใกล้เคียงมันสำปะหลังมาก คนส่วนใหญ่กินแบบบดแล้วคั่วเป็นเม็ดหยาบ หรือทอดแบบเฟรนช์ฟรายส์แต่ชิ้นหนากว่าและทั้งเปลือกเพื่อความกรอบพิเศษ อย่างหลังเป็นที่ชื่นชอบทั่วสี่อาณาจักร แต่ต้องจ่ายแพงขึ้นค่าขนส่งจากฟรีอิชที่ปลูกอย่างเข้มข้น"
@@ -427,10 +411,6 @@
   "en": "<strong>Interface:</strong> Tree.",
   "t": "<strong>อินเทอร์เฟซ:</strong> ต้นไม้"
  },
- "4aea4c6f3ad0": {
-  "en": "<strong>Tastes like:</strong> The shell is bitter; the fruit inside is milky caramel with earthy tones.",
-  "t": "<strong>รสชาติเหมือน:</strong> เปลือกขม ผลข้างในเป็นคาราเมลนมที่มีโทนรสดิน"
- },
  "4b4f45ab2d53": {
   "en": "<strong>Inspired by:</strong> Coconut.",
   "t": "<strong>ได้แรงบันดาลใจจาก:</strong> มะพร้าว"
@@ -443,10 +423,6 @@
   "en": "<strong>Tastes like:</strong> Açaí: earthy and slightly bitter, like pomegranate mixed with strong dark chocolate.",
   "t": "<strong>รสชาติเหมือน:</strong> อาซาอี: รสดินและขมเล็กน้อย เหมือนทับทิมผสมดาร์กช็อกโกแลตเข้มข้น"
  },
- "4d2672e0d47a": {
-  "en": "<strong>Tastes like:</strong> Lettuce with black pepper, salt, garlic, onion and jalapeño.",
-  "t": "<strong>รสชาติเหมือน:</strong> ผักกาดหอมกับพริกไทยดำ เกลือ กระเทียม หัวหอม และฮาลาเปโญ"
- },
  "4d75f82a946c": {
   "en": "Tenderthrough",
   "t": "เทนเดอร์ทรู"
@@ -454,10 +430,6 @@
  "4d78ec7d1178": {
   "en": "Roots",
   "t": "ราก"
- },
- "4d894879ab9d": {
-  "en": "<strong>Tastes like:</strong> Slightly sweet and fleshy, with carrot notes.",
-  "t": "<strong>รสชาติเหมือน:</strong> หวานเล็กน้อยและเนื้อแน่น มีกลิ่นแครอท"
  },
  "4d8aee38d258": {
   "en": "Magina Flowers",
@@ -526,10 +498,6 @@
  "578c42cf3b94": {
   "en": "<strong>Inspired by:</strong> Mangosteen.",
   "t": "<strong>ได้แรงบันดาลใจจาก:</strong> มังคุด"
- },
- "5790265cf726": {
-  "en": "<strong>Siguash Berries</strong>: Each bush has less fruit than a Gyut bush, so harvesting 1 kg of berries takes ~60 minutes. A staple good, used to set the value of the Balls currency. Each berry is about the size of a fingertip.",
-  "t": "<strong>เบอร์รีซิกวอช</strong>: แต่ละพุ่มมีผลน้อยกว่าพุ่มกยุต การเก็บเบอร์รี 1 กก. จึงใช้เวลา ~60 นาที เป็นสินค้าหลัก ใช้กำหนดมูลค่าของสกุลเงินบอล แต่ละลูกขนาดราวปลายนิ้ว"
  },
  "58841083b43d": {
   "en": "Girdol: a tall spike of purple flowers with white bell-like blooms rising from spiky leaves.",
@@ -687,6 +655,10 @@
   "en": "Deep green inside, with rather metallic, shiny bark. It's an example of flora that somehow escaped Vraki and ended up in our world: the Buhraies were messing around with sending things into the soul realm, and that's how this tree made its way here. Trunk People love this tree!",
   "t": "ข้างในสีเขียวเข้ม เปลือกค่อนข้างเป็นโลหะและเงาวับ มันเป็นตัวอย่างของพืชที่หลุดออกจากวรากีอย่างไรไม่รู้และมาอยู่ในโลกของเรา: บูไรส์เล่นกับการส่งสิ่งต่างๆ เข้าสู่อาณาจักรวิญญาณ และนั่นคือวิธีที่ต้นไม้นี้มาถึงที่นี่ ทรังก์พีเพิลรักต้นไม้นี้!"
  },
+ "7489a62ad07e": {
+  "en": "Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog). As with Tenderthrough, it tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production.",
+  "t": "บูไรส์นำเข้ามาระหว่างการทำงานด้านการอัญเชิญ แล้วดัดแปลงผ่านอินเทอร์เฟซวิญญาณของพวกเขาและผสมกับสปีชีส์อื่น จนการกลายพันธุ์ทุกครั้งฆ่ามันตาย มันมาหลังยาบูกา แต่ดูไม่ค่อยสำเร็จเท่า: มันปลูกยากมากบนพื้นที่เกษตร และเปราะบางแม้ในป่า บางทีนั่นอาจเป็นส่วนหนึ่งที่บูไรส์สร้างสภาพแวดล้อมพิเศษให้มัน: เกาะเอนด์เลสฟอก (ดู เอนด์เลสฟอก) เช่นเดียวกับเทนเดอร์ทรู ที่ปลูกบนเอนด์เลสฟอกอร่อยกว่ามาก คนจึงยอมจ่ายแพงกว่า และมีการกำหนดความได้เปรียบเชิงเปรียบเทียบอย่างเป็นทางการสำหรับการผลิตจำนวนมาก"
+ },
  "74f803414b7b": {
   "en": "<strong>Growth:</strong> Several months.",
   "t": "<strong>การเติบโต:</strong> หลายเดือน"
@@ -730,10 +702,6 @@
  "7acb0944473f": {
   "en": "<strong>Tastes like:</strong> Strawberry or raspberry.",
   "t": "<strong>รสชาติเหมือน:</strong> สตรอว์เบอร์รีหรือราสป์เบอร์รี"
- },
- "7bb45a150f7b": {
-  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas.",
-  "t": "ผลไม้ป่าที่นักผจญภัยนิยม ขึ้นชื่อเรื่องกลายพันธุ์ในป่าเป็นสายพันธุ์ใหม่ รสชาติไม่เหมือนอะไรในโลกนี้ ราวกับว่ามันไม่ได้อยู่ที่นี่ บูไรส์ทำให้มันมีชีวิตด้วยพันธุวิศวกรรม และสายพันธุ์หลักที่พวกเขาสร้างคือบรรพบุรุษของโจนาบูกา สายพันธุ์ต่อกิ่งสมัยใหม่ที่นิยมที่สุดในวันนี้ สายพันธุ์ที่สองคือวูดยาบูกา มีหลายสปีชีส์ในป่า และบางคนกลัวว่าในที่สุดมันจะเบียดผลไม้อื่นทุกชนิดจนเหลือแต่ยาบูกา"
  },
  "7c0cde09b7a0": {
   "en": "<strong>Man Beer</strong>: An incredibly strong beer.",
@@ -818,10 +786,6 @@
  "89f128d08f70": {
   "en": "Yabuca Fruit",
   "t": "ผลยาบูกา"
- },
- "8a0cc6bcccbf": {
-  "en": "Brought over by the Buhraies while working on summoning, after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).",
-  "t": "บูไรส์นำเข้ามาระหว่างการทำงานด้านการอัญเชิญ หลังยาบูกา แต่ดูไม่ค่อยสำเร็จเท่า: มันปลูกยากมากบนพื้นที่เกษตร และเปราะบางแม้ในป่า บางทีนั่นอาจเป็นส่วนหนึ่งที่บูไรส์สร้างสภาพแวดล้อมพิเศษให้มัน: เกาะเอนด์เลสฟอก (ดู เอนด์เลสฟอก)"
  },
  "8b159a087c00": {
   "en": "A wild plant often chewed like gum or used in teas and nari gels, with a calming effect. Set on fire, it smells strongly of weed. Nobody has figured out how to domesticate it yet. It's high in fiber and can be used for clothing.",
@@ -914,10 +878,6 @@
  "9889b8b563d8": {
   "en": "<strong>Habitat:</strong> Buried in the desert, closer to the transitional zones.",
   "t": "<strong>ถิ่นที่อยู่:</strong> ฝังอยู่ในทะเลทราย ใกล้เขตรอยต่อ"
- },
- "98a95112463e": {
-  "en": "See Beasts -&gt; Hifuna People",
-  "t": "ดู สัตว์อสูร -&gt; ฮิฟูนาพีเพิล"
  },
  "996642ed3eb7": {
   "en": "<strong>Tastes like:</strong> The seeds taste like black pepper mixed with cumin: more black pepper the older they get (deep wine), more cumin the younger they are (pink).",
@@ -1195,10 +1155,6 @@
   "en": "<strong>Tenderthrough Seed</strong>: Used to get rid of all kinds of worms and other ailments.",
   "t": "<strong>เมล็ดเทนเดอร์ทรู</strong>: ใช้กำจัดพยาธิทุกชนิดและอาการเจ็บป่วยอื่นๆ"
  },
- "c2be6580f865": {
-  "en": "Carbey was annoying grass everyone hated it, at least until they discovered how tasty it is to mix it with water and yeast and then shove it in a wood stove. Farmed intensively in Freeish, like most other things, but some holdouts in Tolerideme insist their Carbey yields taste far better, specifically when used for spirits, despite it being much harder to cultivate over there. Carbey is another staple food Forway uses to establish the base value of a single pearl ball.",
-  "t": "คาร์บีย์เคยเป็นหญ้าน่ารำคาญที่ทุกคนเกลียด อย่างน้อยก็จนกระทั่งพวกเขาค้นพบว่ามันอร่อยแค่ไหนเมื่อผสมน้ำกับยีสต์แล้วยัดเข้าเตาฟืน ปลูกอย่างเข้มข้นในฟรีอิช เหมือนอย่างอื่นส่วนใหญ่ แต่พวกหัวแข็งบางคนในโทเลอริดีมยืนกรานว่าคาร์บีย์ของพวกเขาอร่อยกว่ามาก โดยเฉพาะเมื่อใช้ทำสุรา แม้จะปลูกที่นั่นยากกว่ามาก คาร์บีย์เป็นอาหารหลักอีกอย่างที่ฟอร์เวย์ใช้กำหนดมูลค่าพื้นฐานของบอลเพิร์ลหนึ่งลูก"
- },
  "c3e9d579f4af": {
   "en": "<strong>Growth:</strong> ~300 kg per acre (an acre here is 20 m × 200 m), which makes ~250 kg of flour.",
   "t": "<strong>การเติบโต:</strong> ~300 กก. ต่อเอเคอร์ (เอเคอร์ที่นี่คือ 20 ม. × 200 ม.) ซึ่งทำแป้งได้ ~250 กก."
@@ -1235,6 +1191,10 @@
   "en": "Greenbread",
   "t": "กรีนเบรด"
  },
+ "c9791e0459f6": {
+  "en": "<strong>Habitat:</strong> Primarily Endlessfog.",
+  "t": "<strong>ถิ่นที่อยู่:</strong> ส่วนใหญ่ที่เอนด์เลสฟอก"
+ },
  "c9ec38441c16": {
   "en": "Rakuja",
   "t": "ราคูจา"
@@ -1263,6 +1223,10 @@
   "en": "<strong>Interface:</strong> Black wood.",
   "t": "<strong>อินเทอร์เฟซ:</strong> ไม้ดำ"
  },
+ "d3582f94acde": {
+  "en": "<strong>Habitat:</strong> The forests in the south.",
+  "t": "<strong>ถิ่นที่อยู่:</strong> ป่าทางใต้"
+ },
  "d38c17c49dc5": {
   "en": "<strong>Tenderthrough Hard Juice</strong>: Fermented juice.",
   "t": "<strong>น้ำเทนเดอร์ทรูหมัก</strong>: น้ำผลไม้หมัก"
@@ -1290,6 +1254,10 @@
  "d8907f78e340": {
   "en": "Tenderthrough Fruit",
   "t": "ผลเทนเดอร์ทรู"
+ },
+ "d8b474065d4c": {
+  "en": "A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you. It tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production (see Economy › Comparative Advantage).",
+  "t": "ผลไม้ท้องถิ่นจากป่าทึบและทั้งสองเกาะ ชื่อในภาษาสปีชีส์โบราณสูญหายไป ชื่อนี้จึงติดมา เพราะมันนุ่ม (tender) และผ่านตัวคุณไปทันที (through) ที่ปลูกบนเอนด์เลสฟอกอร่อยกว่ามาก คนจึงยอมจ่ายแพงกว่า และมีการกำหนดความได้เปรียบเชิงเปรียบเทียบอย่างเป็นทางการสำหรับการผลิตจำนวนมาก (ดู เศรษฐกิจ › ความได้เปรียบเชิงเปรียบเทียบ)"
  },
  "d9198890ff1c": {
   "en": "<strong>Cadioca Coarse Flour</strong>: Eaten with all kinds of things. (Real-world comparison: farinha, the toasted cassava flour of Brazilian cooking.)",
@@ -1443,10 +1411,6 @@
   "en": "Domar Carbey is a version of Carbey created by one of the three smart sisters by crossbreeding with Wood People. It only grows in the Tolerideme region, as it is de facto the base of the Tolerideme economy. From spirits, food export, clothing, etc! Everything comes from Domar Carbey. The wheat itself tastes slightly cheesy, like parmesan, with a rich grain smell that gives an extra oompf to whatever you bake! Although it only goes well with desserts if you're talking about specific ones like Gyut bread or other deserts where it's on the citrusy spectrum. Something like creme brule, pudding, or anything with more yolk taste doesn't seem to work.",
   "t": "โดมาร์คาร์บีย์เป็นคาร์บีย์สายพันธุ์หนึ่งที่สาวฉลาดหนึ่งในสามพี่น้องสร้างขึ้นด้วยการผสมข้ามกับวูดพีเพิล มันขึ้นได้เฉพาะในภูมิภาคโทเลอริดีม เพราะเป็นรากฐานของเศรษฐกิจโทเลอริดีมโดยพฤตินัย ตั้งแต่สุรา อาหารส่งออก เสื้อผ้า ฯลฯ! ทุกอย่างมาจากโดมาร์คาร์บีย์ ตัวข้าวสาลีเองมีรสชีสเล็กน้อยเหมือนพาร์เมซาน พร้อมกลิ่นธัญพืชเข้มข้นที่เพิ่มความเด็ดให้ทุกอย่างที่คุณอบ! แต่มันเข้ากับของหวานเฉพาะบางอย่าง เช่น ขนมปังกยุตหรือของหวานรสเปรี้ยวอมส้ม อะไรอย่างครีมบรูเล พุดดิ้ง หรืออะไรที่รสไข่แดงเยอะดูจะไม่เข้ากัน"
  },
- "f384b379f2b6": {
-  "en": "A version of Carbey that one of the three smart sisters created by crossbreeding it with Wood People. Used to make beer, bread and everything in between, and more nutritious and tastier than Carbey.",
-  "t": "คาร์บีย์สายพันธุ์หนึ่งที่หนึ่งในสามพี่น้องสาวฉลาดสร้างขึ้นด้วยการผสมข้ามกับวูดพีเพิล ใช้ทำเบียร์ ขนมปัง และทุกอย่างในระหว่างนั้น และมีคุณค่าทางอาหารสูงกว่าและอร่อยกว่าคาร์บีย์"
- },
  "f3a03e9ecd73": {
   "en": "Soul Tree",
   "t": "โซลทรี"
@@ -1494,6 +1458,10 @@
  "fdb2cfd851c3": {
   "en": "Highly sought after: a single small or medium tree can cost a whole sapphire, so it's been driven to near extinction. Some believe the Buhraies made it to screw with the Lishies, the humans hiding in the forest, or both. Some scientists believe it was a soul energy storage device instead, seeded around by the Buhraies for a full-force invasion that never happened, since it looks like a dead tree and soaks up soul energy from its surroundings. Today it's better known as black wood.",
   "t": "เป็นที่ต้องการสูงมาก: ต้นเล็กหรือกลางต้นเดียวอาจราคาเท่าแซฟไฟร์ทั้งเม็ด มันจึงถูกล่าจนเกือบสูญพันธุ์ บางคนเชื่อว่าบูไรส์สร้างมันขึ้นเพื่อกวนลิชีส์ มนุษย์ที่ซ่อนอยู่ในป่า หรือทั้งสอง นักวิทยาศาสตร์บางคนเชื่อว่ามันเป็นอุปกรณ์เก็บพลังวิญญาณแทน ที่บูไรส์หว่านไว้รอบๆ สำหรับการรุกรานเต็มกำลังที่ไม่เคยเกิดขึ้น เพราะมันดูเหมือนต้นไม้ที่ตายแล้วและดูดซับพลังวิญญาณจากรอบตัว ทุกวันนี้มันเป็นที่รู้จักมากกว่าในชื่อไม้ดำ"
+ },
+ "fdd281eaf296": {
+  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas. A wild breed grows in the desert too: a tough shell and a sour taste, but tons of water inside.",
+  "t": "ผลไม้ป่าที่นักผจญภัยนิยม ขึ้นชื่อเรื่องกลายพันธุ์ในป่าเป็นสายพันธุ์ใหม่ รสชาติไม่เหมือนอะไรในโลกนี้ ราวกับว่ามันไม่ได้อยู่ที่นี่ บูไรส์ทำให้มันมีชีวิตด้วยพันธุวิศวกรรม และสายพันธุ์หลักที่พวกเขาสร้างคือบรรพบุรุษของโจนาบูกา สายพันธุ์ต่อกิ่งสมัยใหม่ที่นิยมที่สุดในวันนี้ สายพันธุ์ที่สองคือวูดยาบูกา มีหลายสปีชีส์ในป่า และบางคนกลัวว่าในที่สุดมันจะเบียดผลไม้อื่นทุกชนิดจนเหลือแต่ยาบูกา ยังมีสายพันธุ์ป่าที่ขึ้นในทะเลทรายด้วย: เปลือกแข็งและรสเปรี้ยว แต่ข้างในมีน้ำเยอะมาก"
  },
  "fffedb3cfb35": {
   "en": "<strong>Inspired by:</strong> Açaí, but as a bush.",

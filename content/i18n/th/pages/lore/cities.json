@@ -3,10 +3,6 @@
   "en": "<strong>Old Kick in the Ass:</strong> a mix of a bunch of different shit, just to clear out stock. Guaranteed to taste funky, and to kick your ass.",
   "t": "<strong>โอลด์คิกอินดิแอส:</strong> ของเหี้ยหลายอย่างผสมกัน แค่เพื่อเคลียร์สต็อก รับประกันว่ารสชาติประหลาด และถีบตูดคุณแน่"
  },
- "00484c295d5e": {
-  "en": "<strong>Triangle Fest:</strong> every Moacir, a crowd plays the triangle to the same rhythm around the cathedral, hoping to boost the triangle's power to keep enemies at bay.",
-  "t": "<strong>เทศกาลไทรแองเกิล:</strong> ทุกเดือนโมอาซีร์ ฝูงชนเล่นเครื่องดนตรีไทรแองเกิลด้วยจังหวะเดียวกันรอบมหาวิหาร หวังเพิ่มพลังของสามเหลี่ยมเพื่อกันศัตรูไว้ให้ห่าง"
- },
  "00b4bdc0d8d8": {
   "en": "<strong>Visual references:</strong> houses with a medieval mix of sharp angles, plus a concrete-and-glass look.",
   "t": "<strong>แหล่งอ้างอิงภาพ:</strong> บ้านที่ผสมมุมแหลมแบบยุคกลาง บวกกับลุคคอนกรีตและกระจก"
@@ -75,9 +71,9 @@
   "en": "<strong>Black Mead:</strong> mead made from Black Honey.",
   "t": "<strong>เหล้าน้ำผึ้งดำ:</strong> เหล้าน้ำผึ้งที่ทำจากน้ำผึ้งดำ"
  },
- "0c7ef40c21bb": {
-  "en": "Mostly humans, plus a significant number of Wozefaries, from back when they were slaves. People worship the tree for its natural protection against the beasts. Similar to Sanbi, but warier of strangers; they constantly argue over the tree's grounds, but will act if anyone dares to harm it.",
-  "t": "ส่วนใหญ่เป็นมนุษย์ บวกกับโวซแฟรีส์จำนวนมาก ตั้งแต่สมัยที่พวกเขาเป็นทาส ผู้คนบูชาต้นไม้เพราะการปกป้องตามธรรมชาติจากสัตว์อสูร คล้ายซันบี แต่ระแวงคนแปลกหน้ามากกว่า พวกเขาเถียงกันเรื่องพื้นที่ของต้นไม้ไม่หยุด แต่จะลงมือถ้าใครกล้าทำร้ายมัน"
+ "0bfcf4fac6c1": {
+  "en": "<strong>Life 'n' Oasis Resort (#2):</strong> a large resort for rich people, owned and run by one of the bandit guilds (folded under Hidden Soreno), which is rumored to still operate underground. A place to sleep at aquamarine level (a fancier hotel).",
+  "t": "<strong>รีสอร์ตชีวิตและโอเอซิส (#2):</strong> รีสอร์ตขนาดใหญ่สำหรับคนรวย เป็นเจ้าของและบริหารโดยกิลด์โจรกิลด์หนึ่ง (นับรวมอยู่ใต้ฮิดเดนโซเรโน) ซึ่งลือกันว่ายังดำเนินการใต้ดินอยู่ ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย)"
  },
  "0cdeb9641aef": {
   "en": "<strong>Clothing:</strong> warm-weather hunting clothes.",
@@ -143,13 +139,9 @@
   "en": "A badge is required to access the Black Castle and the innermost maze of Forway's cityscape. It's all for security and trading purposes since that's where the balls and contracts flow the most.",
   "t": "ต้องใช้บัตรประจำตัวเพื่อเข้าปราสาทดำและเขาวงกตชั้นในสุดของเมืองฟอร์เวย์ ทั้งหมดเพื่อความปลอดภัยและการค้า เพราะที่นั่นคือที่ที่บอลและสัญญาไหลเวียนมากที่สุด"
  },
- "19f6469ba817": {
-  "en": "<strong>Broken Knuckle:</strong> the tavern where Honati worked.",
-  "t": "<strong>ข้อนิ้วหัก:</strong> โรงเตี๊ยมที่โฮนาตีเคยทำงาน"
- },
- "1aab7a1b1159": {
-  "en": "<strong>Halfway Inn (#5):</strong> a cheap inn and restaurant with a couples' discount for taking the stairs together.",
-  "t": "<strong>โรงเตี๊ยมกลางทาง (#5):</strong> โรงเตี๊ยมและร้านอาหารราคาถูกที่มีส่วนลดสำหรับคู่รักที่ขึ้นบันไดด้วยกัน"
+ "1aaa6c11abcb": {
+  "en": "The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands. The town is split between the island in the center of the lake and the shore by the road, with lots of boats going back and forth; there are no bridges, because of how big the lake is. The shore has two villages, Byblood and Bysun, if you can technically call them villages: basically the connecting points between the road and the islands, so this is a sparser city, maybe a district of Sweetlake. Byblood's name came as it was, and still is, another point of connection between the Sweetlake islands and Blood; nothing is really different on the other side, at Bysun, which is named so because of being closer to Sundeath. Byblood has its own boat crossing to the islands, like Bysun, and the road to Blood crosses the lake there.",
+  "t": "เมืองหลักทางตะวันตกของอาณาจักร เป็นด่านหน้าสำหรับสำรวจหมู่บ้านทางตะวันตกและดินแดนที่ไม่มีใครรู้จัก ตัวเมืองแบ่งเป็นเกาะกลางทะเลสาบกับฝั่งริมถนน มีเรือแล่นไปมาไม่ขาดสาย ไม่มีสะพานเพราะทะเลสาบกว้างมาก ฝั่งมีหมู่บ้านสองแห่งคือบายบลัดและบายซัน ถ้าจะเรียกว่าหมู่บ้านได้จริงๆ: โดยพื้นฐานคือจุดเชื่อมระหว่างถนนกับเกาะ นี่จึงเป็นเมืองที่ค่อนข้างกระจัดกระจาย อาจนับเป็นเขตหนึ่งของสวีตเลกก็ได้ ชื่อบายบลัดมาจากการที่ที่นี่เคยเป็นและยังเป็นอีกจุดเชื่อมระหว่างเกาะสวีตเลกกับบลัด อีกฝั่งที่บายซันก็ไม่ได้ต่างอะไรนัก ชื่อนี้มาจากการที่อยู่ใกล้ซันเดธมากกว่า บายบลัดมีเรือข้ามไปเกาะของตัวเองเหมือนบายซัน และถนนไปบลัดข้ามทะเลสาบที่นั่น"
  },
  "1bde74afd9fd": {
   "en": "<strong>Education:</strong> barely any.",
@@ -202,10 +194,6 @@
  "248b50d50631": {
   "en": "<strong>Local embassy quests:</strong> exploring the west and the desert.",
   "t": "<strong>ภารกิจสถานทูตท้องถิ่น:</strong> สำรวจทางตะวันตกและทะเลทราย"
- },
- "263cffa0631f": {
-  "en": "The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands. The town is split between the island in the center of the lake and the shore by the road, with lots of boats going back and forth; there are no bridges, because of how big the lake is.",
-  "t": "เมืองหลักทางตะวันตกของอาณาจักร เป็นด่านหน้าสำหรับสำรวจหมู่บ้านทางตะวันตกและดินแดนที่ไม่รู้จัก ตัวเมืองแบ่งเป็นสองส่วน ระหว่างเกาะกลางทะเลสาบกับชายฝั่งริมถนน มีเรือแล่นไปมามากมาย และไม่มีสะพาน เพราะทะเลสาบใหญ่มาก"
  },
  "269879a1aaac": {
   "en": "Only humans may live in the city; any other species must wear a triangle amulet for the length of their stay. The triangle gave them new life, protecting them from the elements; it started with people, and has become something above and beyond people: a thing, a concept. Similar to Sanbi, but not as warm and friendly if you don't believe in the power of the triangle, and not exactly friendly to other species either; pets are frowned upon. They hold triangles in superstitious reverence, especially the original triangle, kept in the Triangle Hall. People come to touch it for good luck and health, and some come from elsewhere hoping it will fix problems caused by their DNA, since Soul Energy can't seem to.",
@@ -303,10 +291,6 @@
   "en": "<strong>Names:</strong> they don't have names. The highly intelligent ones get one from the Sanbi or Tastyleaf embassy, through the Half-Cruro guild.",
   "t": "<strong>ชื่อ:</strong> พวกมันไม่มีชื่อ ตัวที่ฉลาดมากได้ชื่อจากสถานทูตซันบีหรือเทสตีลีฟ ผ่านกิลด์ฮาล์ฟครูโร"
  },
- "358ad909843a": {
-  "en": "<strong>Marriage:</strong> in the Triangle Cathedral, with both people's guilds present.",
-  "t": "<strong>การแต่งงาน:</strong> ในมหาวิหารไทรแองเกิล โดยมีกิลด์ของทั้งสองฝ่ายอยู่ด้วย"
- },
  "35ab0207b90f": {
   "en": "<strong>Upper Docks:</strong> the upper half of Waterfall city, connecting to Tolerideme by boat. A famous fact: if you miss the docks, you'll have the longest thrill ride of your life, as your boat goes down the nearby waterfall and splats a long way down.",
   "t": "<strong>ท่าเรือบน:</strong> ครึ่งบนของเมืองวอเตอร์ฟอลล์ เชื่อมกับโทเลอริดีมทางเรือ เรื่องที่รู้กันดี: ถ้าคุณพลาดท่าเรือ คุณจะได้นั่งเครื่องเล่นหวาดเสียวที่ยาวที่สุดในชีวิต เพราะเรือของคุณจะไหลลงน้ำตกข้างๆ แล้วไปแหลกอยู่ไกลลิบข้างล่าง"
@@ -387,10 +371,6 @@
   "en": "<strong>Burial:</strong> mummies placed at great depths, for people who are worthy, or who paid large sums. Anyone with a shady or dark past is most likely thrown out into the desert, so they don't taint the others' \"after-living\" space.",
   "t": "<strong>การฝังศพ:</strong> มัมมี่ที่วางไว้ในที่ลึกมาก สำหรับคนที่คู่ควร หรือที่จ่ายเงินก้อนโต ใครก็ตามที่มีอดีตน่าสงสัยหรือดำมืดมักถูกโยนทิ้งในทะเลทราย เพื่อไม่ให้แปดเปื้อนพื้นที่ “หลังชีวิต” ของคนอื่น"
  },
- "41fa99625841": {
-  "en": "<strong>End Lake (a.k.a. the Shitter):</strong> a man-made lake south of the city center where Forway's sewage is dumped, since there's too much to handle with Soul Energy alone.",
-  "t": "<strong>ทะเลสาบเอนด์ (หรือที่รู้จักกันในชื่อ ไอ้ส้วม):</strong> ทะเลสาบที่มนุษย์สร้างขึ้นทางใต้ของใจกลางเมือง ที่ซึ่งสิ่งปฏิกูลของฟอร์เวย์ถูกทิ้งลงไป เพราะมีมากเกินกว่าจะจัดการด้วยพลังวิญญาณอย่างเดียว"
- },
  "43a1578d35d2": {
   "en": "<strong>Glowing Tree Hotel:</strong> a place to sleep at aquamarine level (a fancier hotel). The rooms face the tree, to watch it light up in the rain. The four guilds have equal control of it, to prevent the in-fighting from ruining this source of income.",
   "t": "<strong>โรงแรมต้นไม้เรืองแสง:</strong> ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย) ห้องพักหันหน้าไปทางต้นไม้ เพื่อดูมันเรืองแสงยามฝนตก สี่กิลด์ควบคุมที่นี่เท่าๆ กัน เพื่อไม่ให้การทะเลาะกันเองทำลายแหล่งรายได้นี้"
@@ -402,10 +382,6 @@
  "44a35f8e72d5": {
   "en": "<strong>End Lake (a.k.a. the Shitter):</strong> a man-made lake south of the city center where Forway's sewage is dumped, since there's too much to handle with Soul Energy alone. Some fishers try it anyway. Nearly everything they pull up is junk, but now and then it's something someone lost: a ring, a pearl, jewelry, and once in a long while a leather bag with balls still inside.",
   "t": "<strong>ทะเลสาบเอนด์ (หรือ ส้วม):</strong> ทะเลสาบที่มนุษย์สร้างทางใต้ของใจกลางเมือง ที่ทิ้งน้ำเสียของฟอร์เวย์ เพราะมันมากเกินกว่าพลังงานวิญญาณจะจัดการได้ลำพัง ถึงอย่างนั้นก็ยังมีคนตกปลาลองไปดู แทบทุกอย่างที่ดึงขึ้นมาเป็นขยะ แต่บางครั้งก็เป็นของที่มีคนทำหาย: แหวน ไข่มุก เครื่องประดับ และนานๆ ครั้งก็เป็นกระเป๋าหนังที่ยังมีบอลอยู่ข้างใน"
- },
- "44f9fb0aa7cd": {
-  "en": "<strong>The Floating Egua Hotel (#2):</strong> one of the oldest hotels, with entertainment for all tastes.",
-  "t": "<strong>โรงแรมเอกัวลอยน้ำ (#2):</strong> หนึ่งในโรงแรมที่เก่าแก่ที่สุด มีความบันเทิงสำหรับทุกรสนิยม"
  },
  "455c3c95a6b7": {
   "en": "<strong>Education:</strong> Forway provides basic education free to citizens who sign a contract to stay on Tastyleaf for the rest of their lives, to give the tree some protection, at least until someone figures out how to clone it.",
@@ -438,14 +414,6 @@
  "4bac92960c37": {
   "en": "Similar to Blood, but with more adventurers living around here as they seek out new lands. <strong>Threats:</strong> beasts, and disorganization from within.",
   "t": "คล้ายบลัด แต่มีนักผจญภัยอาศัยแถวนี้มากกว่า ขณะออกตามหาดินแดนใหม่ <strong>ภัยคุกคาม:</strong> สัตว์อสูร และความไม่เป็นระเบียบจากภายใน"
- },
- "4c4f75d2ead3": {
-  "en": "<strong>Longing for Sun Hotel (#3):</strong> one of the cheapest hotels around: no windows, just a rough painting of the sun where the windows used to be.",
-  "t": "<strong>โรงแรมโหยหาตะวัน (#3):</strong> หนึ่งในโรงแรมที่ถูกที่สุดแถวนี้: ไม่มีหน้าต่าง มีแค่ภาพวาดดวงอาทิตย์หยาบๆ ตรงที่เคยเป็นหน้าต่าง"
- },
- "4c6e94b4bb23": {
-  "en": "<strong>WhiteLeaf Hotel/Tavern (#6):</strong> one of the area's first hotels. It expanded, added a tavern, and set itself apart with Wozefaries and humans dancing around wearing nothing but preserved white leaves.",
-  "t": "<strong>โรงแรม/โรงเตี๊ยมใบไม้ขาว (#6):</strong> หนึ่งในโรงแรมแรกๆ ของพื้นที่ มันขยายตัว เพิ่มโรงเตี๊ยม และสร้างความแตกต่างด้วยโวซแฟรีส์และมนุษย์ที่เต้นไปมาโดยสวมแค่ใบไม้ขาวที่ถนอมไว้"
  },
  "4c896db0ae12": {
   "en": "<strong>Names:</strong> like the Sanbi Kingdom.",
@@ -486,10 +454,6 @@
  "4f7d34c78a73": {
   "en": "Society and culture",
   "t": "สังคมและวัฒนธรรม"
- },
- "509462978535": {
-  "en": "<strong>Crime and law:</strong> follows Forway Law, but with no embassy, people sort things out among themselves, since guards rarely come by.",
-  "t": "<strong>อาชญากรรมและกฎหมาย:</strong> ตามกฎหมายฟอร์เวย์ แต่เมื่อไม่มีสถานทูต ผู้คนจึงจัดการกันเอง เพราะทหารยามแทบไม่ผ่านมา"
  },
  "50948c24ec90": {
   "en": "<strong>Burial:</strong> bodies are often buried in the desert; Wozefaries and Sorefaries grew used to being buried at the same spot where they landed.",
@@ -575,10 +539,6 @@
   "en": "<strong>Boiling Ramen:</strong> ramen (from Tolerideme) cooked on the hottest geyser, with seasonings found only here, served with meat, wild game or fish. 7 to 30 Pearls a bowl.",
   "t": "<strong>ราเมงเดือด:</strong> ราเมง (จากโทเลอริดีม) ต้มบนน้ำพุร้อนที่ร้อนที่สุด ด้วยเครื่องปรุงที่หาได้ที่นี่เท่านั้น เสิร์ฟกับเนื้อ สัตว์ป่า หรือปลา 7 ถึง 30 เพิร์ลต่อชาม"
  },
- "5cb004d2a689": {
-  "en": "Only humans may live in the city; any other species must wear a triangle amulet for the length of their stay. The triangle gave them new life, protecting them from the elements; it started with people, and has become something above and beyond people: a thing, a concept. Similar to Sanbi, but not as warm and friendly if you don't believe in the power of the triangle, and not exactly friendly to other species either; pets are frowned upon. They worship triangles, especially the original triangle, kept in the Triangle Cathedral. People come to touch it for good luck and health, and some come from elsewhere hoping it will fix problems caused by their DNA, since Soul Energy can't seem to.",
-  "t": "มีแต่มนุษย์ที่อาศัยในเมืองได้ สปีชีส์อื่นต้องสวมเครื่องรางสามเหลี่ยมตลอดเวลาที่อยู่ สามเหลี่ยมให้ชีวิตใหม่แก่พวกเขา ปกป้องพวกเขาจากธรรมชาติ มันเริ่มจากผู้คน และกลายเป็นบางสิ่งที่อยู่เหนือผู้คน: เป็นสิ่งหนึ่ง เป็นแนวคิด คล้ายซันบี แต่ไม่อบอุ่นและเป็นมิตรเท่าถ้าคุณไม่เชื่อในพลังของสามเหลี่ยม และก็ไม่ค่อยเป็นมิตรกับสปีชีส์อื่นด้วย สัตว์เลี้ยงไม่เป็นที่ยอมรับ พวกเขาบูชาสามเหลี่ยม โดยเฉพาะสามเหลี่ยมดั้งเดิมที่เก็บไว้ในมหาวิหารไทรแองเกิล ผู้คนมาสัมผัสมันเพื่อโชคลาภและสุขภาพ และบางคนมาจากที่อื่นด้วยหวังว่ามันจะแก้ปัญหาที่เกิดจาก DNA ของพวกเขา ซึ่งพลังวิญญาณดูเหมือนจะแก้ไม่ได้"
- },
  "5d890006ed85": {
   "en": "<strong>Finger Cake Maker:</strong> controls Waterfall's famous finger cakes.",
   "t": "<strong>ฟิงเกอร์เค้กเมกเกอร์:</strong> ควบคุมฟิงเกอร์เค้กชื่อดังของวอเตอร์ฟอลล์"
@@ -599,10 +559,6 @@
   "en": "<strong>Local embassy quests:</strong> Sweetlake assistance, Woodland exploration, Nari Caves assistance.",
   "t": "<strong>ภารกิจสถานทูตท้องถิ่น:</strong> ช่วยเหลือสวีตเลก สำรวจวูดแลนด์ ช่วยเหลือถ้ำนาริ"
  },
- "61ebe18228e5": {
-  "en": "<strong>Falling Rock Tavern (#1):</strong> a famous tavern where people fresh from underground go to get lit!",
-  "t": "<strong>โรงเตี๊ยมหินร่วง (#1):</strong> โรงเตี๊ยมชื่อดังที่คนที่เพิ่งขึ้นมาจากใต้ดินไปเมาหัวราน้ำ!"
- },
  "623fffd32004": {
   "en": "<strong>The Great Hunter/Huntress competition:</strong> every Asa, a two-week competition for the strongest hunters: tree cutting, hunting, skinning, wrestling, survival, honey gathering, etc.",
   "t": "<strong>การแข่งขันนักล่ายอดฝีมือ:</strong> ทุกเดือนอาซา การแข่งขันสองสัปดาห์สำหรับนักล่าที่แข็งแกร่งที่สุด: ตัดต้นไม้ ล่าสัตว์ ถลกหนัง มวยปล้ำ เอาชีวิตรอด เก็บน้ำผึ้ง ฯลฯ"
@@ -610,14 +566,6 @@
  "624719895c87": {
   "en": "<strong>Drunk Step Bar (#4):</strong> a bar so old it once had another name, but so many people came here to get loaded before climbing the massive stairs that it got renamed.",
   "t": "<strong>บาร์ก้าวเมา (#4):</strong> บาร์เก่าแก่จนเคยมีชื่ออื่น แต่มีคนมาเมาหัวราน้ำที่นี่ก่อนปีนบันไดมหึมามากจนถูกเปลี่ยนชื่อ"
- },
- "62e85c43993e": {
-  "en": "Mostly humans, with a decent number of fat people, since Tolerideme is nearby and fresh-baked bread is cheap. Darfaries are around too, also slightly overweight; not many Wozefaries or Sorefaries, because of the colder climate. Beliefs mix respect for the \"Sea\" god with reverence for the \"Three Smart Ladies\". They keep to themselves but aren't unwelcoming to strangers, except Tolerideme citizens, who get the \"you wait in line longer\" treatment. They're on the lazy side, with so much job stability; they shit on Tolerideme citizens, but apparently don't see their own laziness.",
-  "t": "ส่วนใหญ่เป็นมนุษย์ มีคนอ้วนจำนวนพอสมควร เพราะโทเลอริดีมอยู่ใกล้และขนมปังอบสดก็ถูก มีดาร์แฟรีส์อยู่ด้วย ก็น้ำหนักเกินนิดๆ เหมือนกัน มีโวซแฟรีส์และซอร์แฟรีส์ไม่มาก เพราะอากาศหนาวกว่า ความเชื่อผสมการเคารพเทพ “ทะเล” กับการบูชา “สามสาวฉลาด” พวกเขาอยู่กันเอง แต่ไม่ได้ไม่ต้อนรับคนแปลกหน้า ยกเว้นพลเมืองโทเลอริดีม ที่ได้รับการปฏิบัติแบบ “คุณต้องรอคิวนานกว่า” พวกเขาค่อนข้างขี้เกียจ เพราะมีความมั่นคงทางงานมาก พวกเขาด่าพลเมืองโทเลอริดีมเละ แต่ดูเหมือนไม่เห็นความขี้เกียจของตัวเอง"
- },
- "6450ad627cc1": {
-  "en": "<strong>Economy:</strong> trade and tourism.",
-  "t": "<strong>เศรษฐกิจ:</strong> การค้าและการท่องเที่ยว"
  },
  "66f944432277": {
   "en": "<strong>Threats:</strong> not really.",
@@ -663,6 +611,10 @@
   "en": "<strong>Burial:</strong> no widely followed ritual. Some throw the bodies into the delta so they're carried out to sea; others follow the customs of where they came from.",
   "t": "<strong>การฝังศพ:</strong> ไม่มีพิธีที่ยึดถือกันแพร่หลาย บางคนโยนศพลงสามเหลี่ยมปากแม่น้ำให้ไหลออกทะเล บางคนทำตามธรรมเนียมของถิ่นที่มา"
  },
+ "6e469685c579": {
+  "en": "Since the fall of Ganyrami, some humans have made the ruins their home. Some bandits live in the refuge too (they are folded under the Beer Balls), but they seem to live in symbiosis with the locals. That made Forway want to place an embassy here to change the vibe, but it was, and still is, pretty tough.",
+  "t": "ตั้งแต่แกนีรามีล่มสลาย มนุษย์บางคนก็ยึดซากปรักหักพังเป็นบ้าน โจรบางคนก็อาศัยในที่หลบภัยนี้ด้วย (นับรวมอยู่ใต้เบียร์บอลส์) แต่ดูเหมือนจะอยู่ร่วมกับคนท้องถิ่นแบบพึ่งพาอาศัยกัน นั่นทำให้ฟอร์เวย์อยากตั้งสถานทูตที่นี่เพื่อเปลี่ยนบรรยากาศ แต่มันยากมาก และยังยากอยู่"
+ },
  "6e5c2fcb518a": {
   "en": "Politics",
   "t": "การเมือง"
@@ -674,10 +626,6 @@
  "6f0c1ed249de": {
   "en": "One of the first tribes to become a city after Aldemeri fell, though its one-of-a-kind economy keeps it distant from everything. Humans found a giant tree in a hidden garden whose leaves make most things incredibly tasty; the story diverges on whether humans killed the garden's owners or found it abandoned. The tree also lights up when it rains, and helps keep Hifuna's beasts away from the settlement.",
   "t": "หนึ่งในเผ่าแรกๆ ที่กลายเป็นเมืองหลังอัลเดเมรีล่มสลาย แม้เศรษฐกิจที่ไม่เหมือนใครจะทำให้มันห่างเหินจากทุกสิ่ง มนุษย์พบต้นไม้ยักษ์ในสวนลับ ที่ใบของมันทำให้ของส่วนใหญ่อร่อยอย่างเหลือเชื่อ เรื่องเล่าแยกเป็นสองทางว่ามนุษย์ฆ่าเจ้าของสวน หรือพบมันถูกทิ้งร้าง ต้นไม้ยังเรืองแสงเมื่อฝนตก และช่วยกันสัตว์อสูรของฮิฟูนาให้ห่างจากชุมชน"
- },
- "6f4a9745dca7": {
-  "en": "<strong>Fireplaces:</strong> the stone fireplaces the city grew around.",
-  "t": "<strong>เตาไฟ:</strong> เตาไฟหินที่เมืองเติบโตขึ้นมารอบๆ"
  },
  "6f733814d5f4": {
   "en": "<strong>Marriage:</strong> no commonly accepted official way, and guilds rarely form, since people don't talk about their pasts.",
@@ -734,10 +682,6 @@
  "7735fd308fce": {
   "en": "Cities",
   "t": "เมือง"
- },
- "794f7fa35c0f": {
-  "en": "<strong>Above the Clouds Hotel (#2):</strong> a rich hotel with spectacular views of the clouds.",
-  "t": "<strong>โรงแรมเหนือเมฆ (#2):</strong> โรงแรมหรูที่มีวิวเมฆน่าทึ่ง"
  },
  "7a9bf2cea653": {
   "en": "<strong>Fashion Show:</strong> at the start of every month, for artists to show off their work.",
@@ -855,17 +799,9 @@
   "en": "<strong>Flatland Darfaries Market (#1):</strong> the city's center, where many products to and from the Gandew Kingdom are found.",
   "t": "<strong>ตลาดดาร์แฟรีส์แฟลตแลนด์ (#1):</strong> ใจกลางเมือง ที่มีสินค้ามากมายเข้าออกอาณาจักรแกนดิว"
  },
- "8b2f4dfa1378": {
-  "en": "<strong>Life 'n' Oasis Resort (#2):</strong> a large resort for rich people, owned and run by one of the bandit guilds, which is rumored to still operate underground.",
-  "t": "<strong>รีสอร์ตชีวิตและโอเอซิส (#2):</strong> รีสอร์ตขนาดใหญ่สำหรับคนรวย เป็นเจ้าของและบริหารโดยกิลด์โจรกิลด์หนึ่ง ซึ่งลือกันว่ายังดำเนินการใต้ดินอยู่"
- },
  "8d1c86cf78f8": {
   "en": "<strong>#1 and #10:</strong> too busy dealing with the Wood People to care what happens around them.",
   "t": "<strong>#1 และ #10:</strong> ยุ่งกับการรับมือวูดพีเพิลเกินกว่าจะสนใจสิ่งที่เกิดขึ้นรอบตัว"
- },
- "8d5b45bda887": {
-  "en": "<strong>Sleepy Jona:</strong> famous for crafting the most comfortable beds in the kingdoms.",
-  "t": "<strong>โจนาขี้เซา:</strong> ขึ้นชื่อเรื่องทำเตียงที่นุ่มสบายที่สุดในอาณาจักรต่างๆ"
  },
  "8d9e36c67cfe": {
   "en": "A tribe leader's word is final. To become tribe leader, you fight the current one; when another Cruro wins, all the previous leader's infants are killed and eaten. Highly intelligent Cruros don't take part in the tribal fights.",
@@ -874,14 +810,6 @@
  "8e734b362b58": {
   "en": "<strong>Economy:</strong> trade and tourism. Its markets pay the most for a shiny fish from Fost Run, for the looks (see <a href=\"/lore/lands/#water-regions\">Land › Water Regions</a>).",
   "t": "<strong>เศรษฐกิจ:</strong> การค้าและการท่องเที่ยว ตลาดที่นี่จ่ายแพงที่สุดให้ปลาแวววาวจากธารฟอสต์ เพราะรูปลักษณ์ (ดู <a href=\"/lore/lands/#water-regions\">ดินแดน › เขตน้ำ</a>)"
- },
- "8f531231a807": {
-  "en": "<strong>Education:</strong> based on Forway, but with an emphasis on Triangle teachings, to pull people into the cult from early on.",
-  "t": "<strong>การศึกษา:</strong> อิงจากฟอร์เวย์ แต่เน้นคำสอนของไทรแองเกิล เพื่อดึงคนเข้าลัทธิตั้งแต่เด็ก"
- },
- "8fe3d6c8f66f": {
-  "en": "Since the fall of Ganyrami, some humans have made the ruins their home. Some bandits live in the refuge too, but they seem to live in symbiosis with the locals. That made Forway want to place an embassy here to change the vibe, but it was, and still is, pretty tough.",
-  "t": "ตั้งแต่แกนีรามีล่มสลาย มนุษย์บางคนก็ยึดซากปรักหักพังเป็นบ้าน โจรบางคนก็อาศัยในที่หลบภัยนี้ด้วย แต่ดูเหมือนจะอยู่ร่วมกับคนท้องถิ่นแบบพึ่งพาอาศัยกัน นั่นทำให้ฟอร์เวย์อยากตั้งสถานทูตที่นี่เพื่อเปลี่ยนบรรยากาศ แต่มันยากมาก และยังยากอยู่"
  },
  "9127946cf126": {
   "en": "<strong>Ronaldo Lazyeye (#1), Purple-Magina (#2) and Angry-Jin (#3):</strong> the mansions of the three guilds controlling the island; their colors are yellow, purple and red.",
@@ -1051,10 +979,6 @@
   "en": "Places to sleep",
   "t": "ที่พัก"
  },
- "a6850928e87d": {
-  "en": "<strong>Shore Cast Inn:</strong> a road inn on the lake shore, along the road from Forway. Guests fish from the shore, and yes, the Fihi has taken someone nearby. The hotel has houses above the water, so you can fish from your room.",
-  "t": "<strong>โรงเตี๊ยมเหวี่ยงเบ็ดริมฝั่ง:</strong> โรงเตี๊ยมริมทางบนฝั่งทะเลสาบ ตามถนนจากฟอร์เวย์ แขกตกปลาจากฝั่ง และใช่ ฟีฮีเคยฉุดคนแถวนั้นไป โรงแรมมีบ้านอยู่เหนือน้ำ คุณจึงตกปลาจากห้องได้"
- },
  "a7699e862ba7": {
   "en": "<strong>Central Hut:</strong> one of the biggest Lishies huts ever seen. It stood the test of time and somehow survived the fall of Ganyrami (mostly because the human who conquered it took the throne for himself). There's no leader, but people take turns keeping the hut's fire lit and having someone there to act as leader, since Forway demanded someone answer for the city. The leader is basically whoever feels like keeping the fire going. The catch: Forway requires that person's badge, and they always say they don't have one. It infuriates the Forway representatives, but they don't want to overstep and cause unrest.",
   "t": "<strong>กระท่อมกลาง:</strong> หนึ่งในกระท่อมลิชีส์ที่ใหญ่ที่สุดเท่าที่เคยเห็น มันผ่านกาลเวลามาได้และรอดจากการล่มสลายของแกนีรามีมาได้อย่างไม่รู้ว่าทำได้ไง (ส่วนใหญ่เพราะมนุษย์ที่พิชิตมันยึดบัลลังก์ไว้เอง) ไม่มีผู้นำ แต่ผู้คนผลัดกันดูแลไฟในกระท่อมไม่ให้ดับ และให้มีใครสักคนอยู่ที่นั่นทำหน้าที่เป็นผู้นำ เพราะฟอร์เวย์เรียกร้องให้มีคนรับผิดชอบเมือง ผู้นำก็คือใครก็ตามที่อยากดูแลไฟ ข้อแม้คือ: ฟอร์เวย์ต้องการบัตรประจำตัวของคนนั้น และพวกเขาก็บอกเสมอว่าไม่มี มันทำให้ผู้แทนฟอร์เวย์โมโหจัด แต่พวกเขาไม่อยากล้ำเส้นจนเกิดความไม่สงบ"
@@ -1062,10 +986,6 @@
  "a7a2530ec39f": {
   "en": "Wingarest",
   "t": "วิงกาเรสต์"
- },
- "aae103719859": {
-  "en": "<strong>The Sunken Egua Hotel (#3):</strong> another famous hotel.",
-  "t": "<strong>โรงแรมเอกัวจมน้ำ (#3):</strong> อีกโรงแรมที่มีชื่อเสียง"
  },
  "ade9183d9189": {
   "en": "<strong>Visual reference:</strong> Brazil's Pantanal.",
@@ -1126,6 +1046,10 @@
  "b69c6a5b80db": {
   "en": "The central command for all the kingdoms and cities. Security is tightened to show the Forway leaders' power, especially at the time of the Prosperity Treaty meeting (Section #7).",
   "t": "ศูนย์บัญชาการกลางของทุกอาณาจักรและทุกเมือง การรักษาความปลอดภัยถูกเพิ่มเข้มงวดเพื่อแสดงอำนาจของผู้นำฟอร์เวย์ โดยเฉพาะในช่วงการประชุมสนธิสัญญาแห่งความรุ่งเรือง (มาตรา #7)"
+ },
+ "b7359c97ea2b": {
+  "en": "A few dominant guilds, tied to the leftover bandits and their children (Flatland's bandit guilds are folded under Hidden Soreno), basically control Flatland, so they pick the embassy representative. They put the most charming Wozefaries from their guilds out front as a facade for their suspicious activities. They're very strict with anyone who makes false accusations or speaks badly of the royal guilds, and find ways to punish them (real-world comparison: Thailand's royal family).",
+  "t": "กิลด์ที่มีอิทธิพลไม่กี่กิลด์ ซึ่งเกี่ยวพันกับโจรที่หลงเหลือและลูกหลานของพวกเขา (กิลด์โจรของแฟลตแลนด์นับรวมอยู่ใต้ฮิดเดนโซเรโน) แทบจะควบคุมแฟลตแลนด์ไว้ทั้งหมด พวกเขาจึงเป็นผู้เลือกผู้แทนสถานทูต พวกเขาส่งโวซแฟรีส์ที่มีเสน่ห์ที่สุดจากกิลด์ออกหน้าเป็นฉากบังกิจกรรมน่าสงสัย พวกเขาเข้มงวดมากกับใครก็ตามที่กล่าวหาเท็จหรือพูดไม่ดีถึงกิลด์ราชวงศ์ และหาทางลงโทษ (เทียบกับโลกจริง: ราชวงศ์ของไทย)"
  },
  "b7860700fe2a": {
   "en": "<strong>Sorefaries Line (#4):</strong> a really fast zip line from the mountain down to the base of the Skin Peeler Geyser.",
@@ -1191,10 +1115,6 @@
   "en": "<strong>Bagarisa Nose with Cheese:</strong> chewy, but delicious! Hunters created it to use every bit of the meat, and now it's a peculiar dish. 15 Pearls a nose.",
   "t": "<strong>จมูกบาการิซาใส่ชีส:</strong> เหนียว แต่อร่อย! นักล่าคิดขึ้นเพื่อใช้เนื้อให้คุ้มทุกส่วน และตอนนี้กลายเป็นอาหารแปลกเฉพาะถิ่น จมูกละ 15 เพิร์ล"
  },
- "c42cace3196d": {
-  "en": "<strong>Economy:</strong> they don't use balls, but they can barter, since they aren't citizens of the four kingdoms (highly intelligent Cruros are the exception). They trade the bodies of their dead and their pets, pearls from the swamp, and corals for making lime, for Wooly beef jerky and other food.",
-  "t": "<strong>เศรษฐกิจ:</strong> พวกมันไม่ใช้บอล แต่แลกเปลี่ยนสิ่งของได้ เพราะไม่ใช่พลเมืองของสี่อาณาจักร (ยกเว้นครูโรที่ฉลาดมาก) พวกมันแลกศพของผู้ตายและสัตว์เลี้ยง ไข่มุกจากหนองน้ำ และปะการังสำหรับทำปูน กับเนื้อแห้งวูลลีและอาหารอื่น"
- },
  "c4a210de10b6": {
   "en": "Also, if someone asks you if you want to go to the End Lake—just don't. Trust me. You don't even want to know, but you might have smelled its shittiness if the wind blew it over to you while passing by the South main roads.",
   "t": "อีกอย่าง ถ้ามีใครถามว่าคุณอยากไปทะเลสาบเอนด์ไหม—อย่าไป เชื่อผม คุณไม่อยากรู้ด้วยซ้ำ แต่คุณอาจเคยได้กลิ่นความเน่าเหม็นของมันถ้าลมพัดมาตอนผ่านถนนสายหลักทางใต้"
@@ -1235,10 +1155,6 @@
   "en": "<strong>Sweetlake Bottled Water:</strong> created by a snake-oil salesman to get money out of rich people. 30 Pearls a liter.",
   "t": "<strong>น้ำขวดสวีตเลก:</strong> คิดขึ้นโดยพ่อค้ายาผีบอกเพื่อรีดเงินจากคนรวย ลิตรละ 30 เพิร์ล"
  },
- "ca21798a09d0": {
-  "en": "Over time, smart people saw the potential of using the waterfall to grind grain, and the city flourished. With the Prosperity Treaty, it became the center for producing fish meal (from Sanbi's dried fish) and flour (from Tolerideme's Domar wheat), and for tourists who come to see its beauty.",
-  "t": "เมื่อเวลาผ่านไป คนฉลาดเห็นศักยภาพในการใช้น้ำตกบดเมล็ดพืช และเมืองก็เจริญรุ่งเรือง ด้วยสนธิสัญญาแห่งความรุ่งเรือง มันกลายเป็นศูนย์กลางการผลิตปลาป่น (จากปลาแห้งของซันบี) และแป้ง (จากข้าวสาลีโดมาร์ของโทเลอริดีม) และของนักท่องเที่ยวที่มาชมความงามของมัน"
- },
  "cc9c28f910f5": {
   "en": "Mostly humans, plus a significant number of Wozefaries, from back when they were slaves. People revere the tree, out of superstition, for its natural protection against the beasts. Similar to Sanbi, but warier of strangers; they constantly argue over the tree's grounds, but will act if anyone dares to harm it.",
   "t": "ส่วนใหญ่เป็นมนุษย์ บวกกับโวซแฟรีส์จำนวนมาก ตั้งแต่สมัยที่พวกเขาเป็นทาส ผู้คนเคารพต้นไม้ด้วยความเชื่อโชคลาง เพราะการปกป้องตามธรรมชาติจากสัตว์อสูร คล้ายซันบี แต่ระแวงคนแปลกหน้ามากกว่า พวกเขาเถียงกันเรื่องพื้นที่ของต้นไม้ไม่หยุด แต่จะลงมือถ้าใครกล้าทำร้ายมัน"
@@ -1275,10 +1191,6 @@
   "en": "\"Those who control the water mills control the city.\" They're kind of lazy about the controlling part, though, and unwilling to deal with anything that doesn't affect them directly, so Forway City usually has to bring in someone to run the embassy, which also runs the city. Some citizens still treat Sanbi citizens better than Tolerideme's, since Toleridemians are seen as lazy for relying on Soul Energy for everything. Part of it is that Tolerideme is always fair on pay and straight in negotiation, which leaves the more Sanbian, flexible Waterfall in a tough spot.",
   "t": "“ใครคุมโรงสีน้ำ คนนั้นคุมเมือง” แต่พวกเขาค่อนข้างขี้เกียจในส่วนของการคุม และไม่ยอมจัดการอะไรที่ไม่กระทบพวกเขาโดยตรง เมืองฟอร์เวย์จึงมักต้องส่งใครสักคนมาบริหารสถานทูต ซึ่งก็บริหารเมืองไปด้วย พลเมืองบางคนยังปฏิบัติต่อพลเมืองซันบีดีกว่าของโทเลอริดีม เพราะชาวโทเลอริดีมถูกมองว่าขี้เกียจที่พึ่งพลังวิญญาณทำทุกอย่าง ส่วนหนึ่งเป็นเพราะโทเลอริดีมยุติธรรมเรื่องค่าจ้างและตรงไปตรงมาในการเจรจาเสมอ ซึ่งทำให้วอเตอร์ฟอลล์ที่ยืดหยุ่นแบบซันบีกว่าลำบาก"
  },
- "d2bee21aab22": {
-  "en": "<strong>Life 'n' Oasis Resort (#2):</strong> a large resort for rich people, owned and run by one of the bandit guilds, which is rumored to still operate underground. A place to sleep at aquamarine level (a fancier hotel).",
-  "t": "<strong>รีสอร์ตชีวิตและโอเอซิส (#2):</strong> รีสอร์ตขนาดใหญ่สำหรับคนรวย เป็นเจ้าของและบริหารโดยกิลด์โจรกิลด์หนึ่ง ซึ่งลือกันว่ายังดำเนินการใต้ดินอยู่ ที่พักระดับอความารีน (โรงแรมหรูขึ้นมาหน่อย)"
- },
  "d461d21cd50a": {
   "en": "<strong>Finger Cake:</strong> after someone lost a finger in the cogs, they saw a cool cake possibility and created dense finger cakes, great for adventuring. Famous flavors include Domar, Gyut Domar, Lonllow Domar, Purplebread Domar, Fishmeal with Tastyleaf Domar, Black Honey Domar, Rakuja Gyut Domar, Cadioca and Tastyleaf Cadioca. About 7 Pearls each, about the size of a fist; a refillable leather pack of 6 costs 68 Pearls, and a refill alone 42. From Vol 2: \"From the same crochet bag, she dug around, pulled out a rectangular thatch box, and slid it open, revealing a yellowish color with red dots along the width and girth of a finger inside.\"",
   "t": "<strong>ฟิงเกอร์เค้ก:</strong> หลังจากมีคนนิ้วขาดในเฟือง เขาเห็นโอกาสทำเค้กเท่ๆ และคิดค้นฟิงเกอร์เค้กเนื้อแน่น เหมาะกับการผจญภัย รสชาติดังได้แก่ โดมาร์ กยุตโดมาร์ ลอนโลว์โดมาร์ เพอร์เพิลเบรดโดมาร์ ปลาป่นกับเทสตีลีฟโดมาร์ น้ำผึ้งดำโดมาร์ ราคูจากยุตโดมาร์ คาดิโอกา และเทสตีลีฟคาดิโอกา ราว 7 เพิร์ลต่อชิ้น ขนาดประมาณกำปั้น ห่อหนังเติมได้บรรจุ 6 ชิ้นราคา 68 เพิร์ล และเติมอย่างเดียว 42 จากเล่ม 2: “จากถุงถักโครเชต์ใบเดิม เธอควานหา หยิบกล่องฟางสี่เหลี่ยมผืนผ้าออกมา และเลื่อนเปิด เผยให้เห็นสีเหลืองๆ ที่มีจุดสีแดงตามความกว้างและความหนาของนิ้วอยู่ข้างใน”"
@@ -1290,10 +1202,6 @@
  "d5cbbf11e272": {
   "en": "<strong>Local embassy quests:</strong> like Blood.",
   "t": "<strong>ภารกิจสถานทูตท้องถิ่น:</strong> เหมือนบลัด"
- },
- "d657bdeff661": {
-  "en": "A few dominant guilds, tied to the leftover bandits and their children, basically control Flatland, so they pick the embassy representative. They put the most charming Wozefaries from their guilds out front as a facade for their suspicious activities. They're very strict with anyone who makes false accusations or speaks badly of the royal guilds, and find ways to punish them (real-world comparison: Thailand's royal family).",
-  "t": "กิลด์ที่มีอิทธิพลไม่กี่กิลด์ ซึ่งเกี่ยวพันกับโจรที่หลงเหลือและลูกหลานของพวกเขา แทบจะควบคุมแฟลตแลนด์ไว้ทั้งหมด พวกเขาจึงเป็นผู้เลือกผู้แทนสถานทูต พวกเขาส่งโวซแฟรีส์ที่มีเสน่ห์ที่สุดจากกิลด์ออกหน้าเป็นฉากบังกิจกรรมน่าสงสัย พวกเขาเข้มงวดมากกับใครก็ตามที่กล่าวหาเท็จหรือพูดไม่ดีถึงกิลด์ราชวงศ์ และหาทางลงโทษ (เทียบกับโลกจริง: ราชวงศ์ของไทย)"
  },
  "d696385c367a": {
   "en": "<strong>Crime and law:</strong> a variant of Forway Law. Minor punishments are paid by replacement; for a major one, the criminal becomes prey for the hunters.",
@@ -1378,10 +1286,6 @@
  "e63a9caff074": {
   "en": "<strong>Threats:</strong> a Brunto overpopulation, especially if they start a war against humans.",
   "t": "<strong>ภัยคุกคาม:</strong> บรุนโตสที่มีประชากรมากเกินไป โดยเฉพาะถ้าพวกมันเริ่มสงครามกับมนุษย์"
- },
- "e6d91bc91b63": {
-  "en": "Mostly humans, some Wozefaries and a few other species, with a significant number of richer, older humans. Like Freeish, no overarching religion, just a random mix from all the people. A melting pot like Forway City, but not as cold, since fewer people live there.",
-  "t": "ส่วนใหญ่เป็นมนุษย์ มีโวซแฟรีส์บ้างและสปีชีส์อื่นไม่กี่ชนิด โดยมีมนุษย์สูงวัยที่ร่ำรวยกว่าจำนวนมาก เหมือนฟรีอิช ไม่มีศาสนาหลัก มีแค่ส่วนผสมแบบสุ่มจากผู้คนทั้งหมด เป็นเบ้าหลอมเหมือนเมืองฟอร์เวย์ แต่ไม่เย็นชาเท่า เพราะมีคนอยู่น้อยกว่า"
  },
  "e9b6317b2403": {
   "en": "<strong>Fireplaces:</strong> the stone fireplaces the city grew around: the main fireplaces in the city center, where the fire burns non-stop.",
