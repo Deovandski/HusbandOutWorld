@@ -99,7 +99,20 @@
   "Nari Bombs": "नरी बम",
   "Toleridemian": "टॉलरिडीमियन",
   "Fauna (cross-references)": "जीव-जंतु › …",
-  "mongoloid beast": "मंगोलॉइड दरिंदा"
+  "mongoloid beast": "मंगोलॉइड दरिंदा",
+  "Forests": "जंगल",
+  "Highlands": "ऊँची भूमि",
+  "Lowlands": "निचली भूमि",
+  "Open Land": "खुली भूमि",
+  "Swamps": "दलदल",
+  "Watch out (Danger level 2)": "सावधान (1 कम, 2 सावधान, 3 ऊँचा)",
+  "Grubs": "ग्रब",
+  "Bait": "चारा",
+  "Lure Glow Gel": "ल्यूर ग्लो जेल",
+  "Rakuja Gel": "राकूजा जेल",
+  "Today's Castle Mood": "आज क़िले का मिज़ाज",
+  "Castle moods (Good Mood, Restless, Moody, Bad Mood, Furious)": "अच्छा मूड, बेचैन, मूडी, बुरा मूड, आगबबूला",
+  "Harry Height Ruler": "हैरी का ऊँचाई-पैमाना"
  },
  "names": {
   "Adi": "आदी",
@@ -293,7 +306,7 @@
   "Half-cruro": "हाफ़-क्रूरो",
   "Hanako": "हनाको",
   "Harry": "हैरी",
-  "Hidden Sorenos": "हिडन सोरेनोस",
+  "Hidden Soreno": "हिडन सोरेनो",
   "Hifuna": "हिफ़ूना",
   "Hifuna People": "हिफ़ूना पीपल",
   "Hifuna Wood People": "हिफ़ूना वुड पीपल",
@@ -423,7 +436,8 @@
   "Purplebread": "पर्पलब्रेड",
   "Purply Smart Lambic Beer": "पर्पली स्मार्ट लैम्बिक बीयर",
   "Pussy": "पुसी",
-  "Pussy Power": "पुसी पावर",
+  "PPs": "PPs",
+  "Pussy Power (the PPs' former name)": "पुसी पावर",
   "Rakuja": "राकूजा",
   "Rakuja wine": "राकूजा वाइन",
   "Rebula": "रेबूला",
@@ -824,7 +838,13 @@
   "Ice Create": "आइस क्रिएट",
   "Wind Create": "विंड क्रिएट",
   "Gravity Decrease": "ग्रैविटी डिक्रीज़",
-  "Sound-Alike": "साउंड-अलाइक"
+  "Sound-Alike": "साउंड-अलाइक",
+  "Byblood": "बायब्लड",
+  "Bysun": "बायसन",
+  "Sunland": "सनलैंड",
+  "Endless Forest": "एंडलेस फ़ॉरेस्ट (coined, Deo's ruling #459: it refers to the Endlessfog forest, so written by sound like एंडलेसफ़ॉग)",
+  "Nica Seeds": "निका के बीज",
+  "Monica Swarm": "मोनिका झुंड"
  },
  "landmarks": {
   "Blue Wozen Den": "ब्लू वोज़ेन मांद",
@@ -1017,7 +1037,18 @@
   "North Ground": "उत्तरी मैदान",
   "Pharaohs": "फ़ैरो",
   "Big Rock": "बड़ी चट्टान",
-  "Triangle Hall": "त्रिकोण हॉल"
+  "Triangle Hall": "त्रिकोण हॉल",
+  "Flatland Lakes": "फ़्लैटलैंड झीलें",
+  "Flatland's Oasis": "फ़्लैटलैंड का नख़लिस्तान",
+  "Freeish Lakes": "फ़्रीइश झीलें",
+  "Cruro Forests": "क्रूरो जंगल",
+  "Delta Forests": "डेल्टा जंगल",
+  "Freeish Forests": "फ़्रीइश जंगल",
+  "Sanbi Forests": "सनबी जंगल",
+  "Triangle Forests": "ट्राइएंगल जंगल",
+  "Fuhrair Mountains": "फ़ुरेयर पहाड़",
+  "Nari Mountains": "नरी पहाड़",
+  "Lukewarm Buhraies Lake": "गुनगुनी बुरेज़ झील"
  },
  "notes": {
   "landmarks": "Names on the map, in-world books and water regions, as the Hindi text writes them (#310)."

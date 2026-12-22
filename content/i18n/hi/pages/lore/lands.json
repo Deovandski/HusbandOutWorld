@@ -7,6 +7,10 @@
   "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
   "t": "<strong>व्हाइटलैंड सागर</strong>: दक्षिण का खुला समुद्र, ध्रुव की ओर।"
  },
+ "03ec7afb361f": {
+  "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n<li><strong>On land</strong>: a place takes the band of the water nearest to it, measured over land.\n<ul>\n<li>Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too.</li>\n<li>Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues.</li>\n<li>Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too.</li>\n</ul>\n</li>\n</ul>\n",
+  "t": "<strong>हैश पट्टियाँ</strong>: हर पानी में हैश उत्परिवर्तन कितना आम है, 1 (सबसे ज़्यादा) से 5 (सबसे दुर्लभ) तक। हिफ़ूना से जितना दूर, यह उतना दुर्लभ है, और पानी में फ़ॉस्ट पत्थर इसे टॉलरिडीम सागर, फ़ॉस्ट धारा, सनबी खाड़ी और अल्डेमेरी पाट में और नीचे धकेलते हैं।\n<ul>\n<li><strong>1, सबसे ज़्यादा</strong>: हिफ़ूना झीलें, बुरा पानी।</li>\n<li><strong>2, अक्सर</strong>: गुनगुनी झील, क्रूरो दलदल, पूर्वी पाट।</li>\n<li><strong>3, कभी-कभी</strong>: टॉलरिडीम सागर, दोमुँही धाराएँ, न्यूलैंड पारघाट।</li>\n<li><strong>4, दुर्लभ</strong>: साझा डेल्टा, मिडरिज तालाब, फ़्लैटलैंड झीलें, उबलती झील, सनबी खाड़ी, अल्डेमेरी पाट, बीच का पानी, डेल्टा-मुहाना, उस पार जलडमरूमध्य, धुंध-जल।</li>\n<li><strong>5, सबसे दुर्लभ</strong>: फ़ॉस्ट धारा, फ़्रीइश खाड़ी, ख़ूनी झीलें, स्वीटलेक, गैनीरामी बे, तूफ़ानी पानी, व्हाइटलैंड सागर।</li>\n<li><strong>ज़मीन पर</strong>: कोई जगह अपने सबसे पास के पानी की पट्टी लेती है, ज़मीन के रास्ते नापकर।\n<ul>\n<li>यहाँ बस एक फ़र्क़ टॉलरिडीम है, जहाँ हिफ़ूना के बिल्कुल पास उसकी विशाल खड़ी चट्टान एक विशाल दीवार का काम करती है, इसलिए हैश की कोई धीरे-धीरे बदलती पट्टी नहीं बल्कि एक साफ़ बँटवारा है। पहाड़ों की तलहटी भी एक प्राकृतिक दीवार का काम करती है।</li>\n<li>फ़ुरेयर 2 पर है, क्योंकि उस पर हिफ़ूना का सीधा असर नहीं, बल्कि उसकी अपनी हैश की परेशानियाँ हैं।</li>\n<li>फ़ॉरवे और उसकी सड़कों के पास इसे कम रखा जाता है: वह फ़ॉरवे के पहरेदारों और साहसियों का केंद्र है, और फ़ॉरवे की कड़ी निगरानी में चीज़ें क़ाबू में रखी जाती हैं। क्रूरो अपने इलाक़े को लेकर बहुत कट्टर हैं, इसलिए क्रूरो और अल्डेमेरी के आसपास भी यह कम है।</li>\n</ul>\n</li>\n</ul>"
+ },
  "04aaf03148bf": {
   "en": "Created by the Buhraies to change the island's climate and keep the Lishies at bay (which didn't work in the long run).",
   "t": "बुरेज़ ने इसे द्वीप की जलवायु बदलने और लिशीज़ को दूर रखने के लिए बनाया (जो लंबे समय में काम नहीं आया)।"
@@ -27,6 +31,10 @@
   "en": "<strong>Depth</strong>: every water has up to four layers a fish can live in.\n<ul>\n<li><strong>Shore</strong>: Docks, banks, rocks, river mouths.</li>\n<li><strong>Shallows</strong>: Bays and near the coast: the pale blue on the map.</li>\n<li><strong>Open water</strong>: Away from land: the mid blue.</li>\n<li><strong>The Deep</strong>: The dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing.</li>\n</ul>\n",
   "t": "<strong>गहराई</strong>: हर पानी में ज़्यादा से ज़्यादा चार परतें होती हैं जिनमें मछली रह सकती है।\n<ul>\n<li><strong>किनारा</strong>: घाट, तट, चट्टानें, नदी के मुहाने।</li>\n<li><strong>उथला पानी</strong>: खाड़ियाँ और तट के पास: नक़्शे का हल्का नीला।</li>\n<li><strong>खुला पानी</strong>: ज़मीन से दूर: बीच का नीला।</li>\n<li><strong>द डीप</strong>: गहरे नीले गर्त: बीच का पानी का बीच, उस पार जलडमरूमध्य, न्यूलैंड पारघाट।</li>\n</ul>"
  },
+ "1424e5e46c1e": {
+  "en": "Sunland",
+  "t": "सनलैंड"
+ },
  "1581decf96dc": {
   "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. The radiation poisoning also leeched into the ocean, mostly to the right (east) of Hifuna, and spread through the ecosystem over time; nothing controls who goes in or out of Hifuna (see Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>). It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
   "t": "लगभग 5,215 B.G. में, फ़िनेज़ ने उत्तरी और दक्षिणी महाद्वीपों के बीच एक दीवार बनाने के लिए ख़ुद को बलिदान कर दिया: हिफ़ूना। रेडियोधर्मी अवशेष स्थानीय पारिस्थितिकी में रिस गए, प्रजातियों का DNA बदलते हुए और स्थानीय जीवन को कहीं ज़्यादा आक्रामक और खाने लायक़ न रहने वाला बनाते हुए। रेडियोधर्मी ज़हर समुद्र में भी रिस गया, ज़्यादातर हिफ़ूना के दाईं (पूरब) ओर, और समय के साथ पूरी पारिस्थितिकी में फैल गया; हिफ़ूना में कौन आता-जाता है, इस पर कोई रोक नहीं (<a href=\"/lore/beasts/\">दरिंदे</a> में हैश {X} देखो)। यहीं वॉकिंग हार्ट पत्थर भी बनते हैं: हिफ़ूना में मिली विकिरण-ग्रस्त चट्टानें, जिन्हें बुरेज़ ने लगभग 2,450 B.G. में खोजा।"
@@ -39,21 +47,29 @@
   "en": "<strong>Newland Crossing</strong>: The open ocean east, toward Newland.",
   "t": "<strong>न्यूलैंड पारघाट</strong>: पूर्व का खुला महासागर, न्यूलैंड की ओर।"
  },
+ "166d97b12778": {
+  "en": "<strong>Cruro Swamps:</strong> the swamps and their banks, from Sanbi to Tastyleaf: the land around the water region of the same name.",
+  "t": "<strong>क्रूरो दलदल:</strong> दलदल और उनके किनारे, सनबी से टेस्टीलीफ़ तक: उसी नाम के जल क्षेत्र के आसपास की ज़मीन।"
+ },
  "183d09f04d3f": {
   "en": "The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers.",
   "t": "गैंड्यू, फ़्लैटलैंड और सनडेथ के बीच रेगिस्तानी रास्तों के पड़ाव: सात मीनारें।"
+ },
+ "1890df49e56c": {
+  "en": "<strong>Delta Forests:</strong> nearest Deltacross and the Shared Delta.",
+  "t": "<strong>डेल्टा जंगल:</strong> डेल्टाक्रॉस और साझा डेल्टा के सबसे पास।"
  },
  "1c8d313e0e0d": {
   "en": "The lakes, rivers, bays and seas of the map, each with its own name. The Interactive World Map shows where each one lies.",
   "t": "नक़्शे की झीलें, नदियाँ, खाड़ियाँ और समुद्र, हर एक का अपना नाम। इंटरैक्टिव विश्व मानचित्र दिखाता है कि हर एक कहाँ है।"
  },
- "1f5f1ae20689": {
-  "en": "Snow Houses",
-  "t": "बर्फ़ के घर"
- },
  "212324c1037c": {
   "en": "The land of big mammals, with tons of resources to explore and things to eat. Giant sloths rule the place as the de facto kings of the land.",
   "t": "बड़े स्तनधारियों की ज़मीन, खोजने और खाने के लिए ढेरों संसाधनों के साथ। विशाल स्लॉथ ज़मीन के असल राजाओं की तरह उस जगह पर राज करते हैं।"
+ },
+ "21a9bfa28777": {
+  "en": "16 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "इस पेज की 16 और प्रविष्टियाँ सिर्फ़ <button class=\"linklike\" data-go-bts>पर्दे के पीछे</button> में हैं।"
  },
  "24047948dc2e": {
   "en": "Buhraies Plains",
@@ -75,33 +91,41 @@
   "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "<strong>सनबी खाड़ी</strong>: सनबी के सामने, नॉर्थपॉइंट से सॉल्टवॉटर होते हुए फ़ास्टवॉटर तक, और फ़ॉस्टवॉटर तक जाती खाड़ी।"
  },
- "2f1983f64283": {
-  "en": "A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.",
-  "t": "पर्ल स्तर का ठहरने का ठिकाना (हॉस्टल या सस्ता होटल)। पुराने बर्फ़-घरों में से एक, सुरंग से घुसते हैं। ठहरने के लिए एक आरामदेह पुरानी जगह। यह रास्ते में लोगों के काम आने वाला निशान और सोने की जगह ज़्यादा है, जैसे एवरेस्ट के वे पड़ाव जिन्हें हर पर्वतारोही जानता है।"
- },
  "3696a9c63511": {
   "en": "Behind the Scenes · full notes",
   "t": "पर्दे के पीछे · पूरे नोट्स"
  },
- "383b4d18ef4d": {
-  "en": "<strong>Cruro Swamps</strong>: The swamps and channels of the Cruro lands, from Sanbi to Tastyleaf.",
-  "t": "<strong>क्रूरो दलदल</strong>: क्रूरो की भूमि के दलदल और नहरें, सनबी से टेस्टीलीफ़ तक।"
+ "36c5e959a7e9": {
+  "en": "<strong>Nari Mountains:</strong> the mountains between Blood and Freeish.",
+  "t": "<strong>नरी पहाड़:</strong> ब्लड और फ़्रीइश के बीच के पहाड़।"
  },
- "38fa4f6d34b3": {
-  "en": "<strong>Lishin Ruins:</strong> the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.",
-  "t": "<strong>लिशिन खंडहर:</strong> लिशीज़ के प्राचीन नगरों के अवशेष, देखने को लगभग कुछ नहीं बचा। अब बस रास्ता पहचानने का एक निशान, जहाँ लोग अक्सर भीतर छिपकर मुसाफ़िरों पर टूट पड़ने वाले डाकुओं से चौकन्ने रहते हैं। ज़्यादातर फ़ॉरवे के आसपास की ज़मीनों में बिखरी पुरानी चीज़ें; लोग आते-जाते इन्हें देखते हैं।"
+ "372442fae15b": {
+  "en": "<strong>Sanbi Forests:</strong> nearest Sanbi, as Deovandski drew it.",
+  "t": "<strong>सनबी जंगल:</strong> सनबी के सबसे पास, जैसा Deovandski ने बनाया।"
+ },
+ "373523d40027": {
+  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, toward Sundeath.",
+  "t": "<strong>मिडरिज तालाब</strong>: तालाब जहाँ रेगिस्तान पेड़ों से मिलता है, सनडेथ की ओर।"
+ },
+ "38b4102782f7": {
+  "en": "<strong>Lowlands:</strong> all the land below Tolerideme's cliffs, as opposed to the plateau, the desert included; not the mountains or Hifuna.",
+  "t": "<strong>निचली भूमि:</strong> टॉलरिडीम की खड़ी चट्टानों के नीचे की सारी ज़मीन, पठार के उलट, रेगिस्तान समेत; पहाड़ या हिफ़ूना नहीं।"
  },
  "39d669496c1e": {
   "en": "The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas (hidden, so they're not on the World Map).",
   "t": "सबसे बड़ी फ़ुरेज़ सभ्यता, अब लगभग उजाड़: ज़्यादातर के लिए बहुत ठंडी और बहुत ऊँची, पर कुछ लोग अब भी इसके ख़तरों और वहाँ पड़ी क़ीमती चीज़ों के लिए भीतर जाते हैं। फ़ॉरवे ने और जानकारी जुटाने के लिए खोजी दल भेजे हैं, और कुछ इलाक़ों में छिपे वैज्ञानिक केंद्र बिखरे हैं (छिपे हैं, इसलिए विश्व मानचित्र पर नहीं)।"
  },
- "39ec4ee5ade5": {
-  "en": "About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.",
-  "t": "वहाँ सचमुच लगभग 2,500 लोग रहते हैं। पता नहीं क्या बदतर है: फ़ुरेयर की कड़ाके की ठंड पर जानवरों का कोई ख़तरा नहीं, या अच्छा मौसम पर चारों ओर हिफ़ूना के जानवर। अपना ज़हर चुन लो, और लगता है काफ़ी लोग कड़ाके की ठंड पसंद करते हैं। फ़ुरेयर में सब अपराधी नहीं हैं, पर दोनों में साफ़ गहरा संबंध है। कोई दूतावास नहीं; मानवाकार जीव ओल्ड फ़ुरेयर वाला इस्तेमाल करते हैं।"
+ "3a4385af84b2": {
+  "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
+  "t": "मूडी क़िला बाह्युम क़िले का दूसरा नाम है; इसके डाकू वुड पीपल के अधीन गिने जाते हैं। खंडहर में एक विशाल क़िला, साहसियों, डाकुओं और शोधकर्ताओं की खोजबीन की पसंदीदा जगह। लड़ने के लिए ढेरों दुश्मन हैं, और कभी-कभार किसी को लूटने के लिए तैयार एक नया कमरा मिल जाता है। लगभग मानो क़िला ख़ुद अब भी ज़िंदा हो। गाँव में, एक सूचक रोज़ अपडेट होता है कि क़िले का मूड कैसा है (प्राकृतिक &amp; बनाए गए संसाधन में वॉकिंग हार्ट पत्थर देखो):"
  },
  "3e3eae749772": {
   "en": "A piece of land west of Sweetlake: a densely populated forest. Loads of Trunk People (see Beasts) are found here; they seem to grow more active the farther southwest you go, almost as if they'd been trained to keep humans out. Large flowers grow here too.",
   "t": "स्वीटलेक के पश्चिम में ज़मीन का एक टुकड़ा: एक घना आबाद जंगल। यहाँ ढेरों ट्रंक पीपल (दरिंदे देखो) मिलते हैं; जितना दक्षिण-पश्चिम जाओ वे उतने ज़्यादा सक्रिय लगते हैं, लगभग मानो उन्हें इंसानों को दूर रखने के लिए सिखाया गया हो। यहाँ बड़े फूल भी उगते हैं।"
+ },
+ "413481bac428": {
+  "en": "Highlands:",
+  "t": "ऊँची भूमि:"
  },
  "4206bf1e1515": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland…",
@@ -110,6 +134,10 @@
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
   "t": "<strong>बुरा पानी</strong>: हिफ़ूना के दाईं ओर का महासागर।"
+ },
+ "487d17dbc538": {
+  "en": "<strong>Cruro Forests:</strong> the wooded lower land nearest Cruro.",
+  "t": "<strong>क्रूरो जंगल:</strong> क्रूरो के सबसे पास की पेड़ों से भरी निचली भूमि।"
  },
  "48e8912d9973": {
   "en": "Points Of Interests",
@@ -127,13 +155,21 @@
   "en": "In the mountains around Blood City (see Nari Worms for their history, and Blood City for more). Some humans come here to mine other minerals, but they have to be careful: too much noise irritates the worms and causes tremors.",
   "t": "ब्लड सिटी के आसपास के पहाड़ों में (उनके इतिहास के लिए नरी वर्म्स देखो, और ज़्यादा के लिए ब्लड सिटी)। कुछ इंसान दूसरे खनिज खोदने यहाँ आते हैं, पर उन्हें सावधान रहना पड़ता है: बहुत ज़्यादा शोर कीड़ों को चिढ़ाता है और झटके पैदा करता है।"
  },
- "4bdc521e2079": {
-  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, toward Sundeath, and in Flatland's oasis.",
-  "t": "<strong>मिडरिज तालाब</strong>: तालाब जहाँ रेगिस्तान पेड़ों से मिलता है, सनडेथ की ओर और फ़्लैटलैंड के नख़लिस्तान में।"
+ "4b87692a8796": {
+  "en": "<strong>Freeish Forests:</strong> nearest Freeish (not the small band near Sundeath).",
+  "t": "<strong>फ़्रीइश जंगल:</strong> फ़्रीइश के सबसे पास (सनडेथ के पास वाली छोटी पट्टी नहीं)।"
  },
  "4cdcf0eff821": {
   "en": "Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks.\n<ul>\n<li>Forway's and Gandew's markets pay the most for a shiny fish, for the looks, and Freeish's pay more too, if less. Everywhere else it sells like any other fish. Cruros dislike them, and would rather have a Hash fish.\n<ul>\n<li>Roughly, depending on several factors: about 1 fish in 4 from Fost Run is shiny; Forway and Gandew pay double for one, Freeish one and a half times; a Cruro counts one at about a quarter of a plain fish.</li>\n</ul>\n</li>\n</ul>\n",
   "t": "फ़ॉस्ट धारा की मछलियाँ अपना ज़्यादा चमकीला रूप पा लेती हैं। बस बनावट ज़्यादा चमकदार हो जाती है, उससे स्वाद-बनावट या मांस पर असर नहीं पड़ता। कुछ व्यापारी और लोग सिर्फ़ रूप के लिए इसे ज़्यादा पसंद करते हैं।\n<ul>\n<li>फ़ॉरवे और गैंड्यू के बाज़ार चमकीली मछली के लिए उसके रूप की वजह से सबसे ज़्यादा देते हैं, और फ़्रीइश के बाज़ार भी ज़्यादा देते हैं, भले कम। बाक़ी हर जगह यह आम मछली की तरह बिकती है। क्रूरो इन्हें नापसंद करते हैं, और हैश मछली लेना पसंद करेंगे।\n<ul>\n<li>मोटे तौर पर, कई बातों पर निर्भर: फ़ॉस्ट धारा की लगभग हर 4 में से 1 मछली चमकीली होती है; फ़ॉरवे और गैंड्यू एक के लिए दुगना देते हैं, फ़्रीइश डेढ़ गुना; क्रूरो एक को आम मछली के लगभग चौथाई के बराबर गिनता है।</li>\n</ul>\n</li>\n</ul>"
+ },
+ "4e0a03668d63": {
+  "en": "<strong>Lishin Ruins:</strong> the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers: mostly the Blue Wozens, with smaller factions too, Black Magina and the Bagarisa Brothers among them, and the PPs appear there too. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.",
+  "t": "<strong>लिशिन खंडहर:</strong> लिशीज़ के प्राचीन शहरों के अवशेष, जिनमें देखने को मुश्किल से कुछ बचा है। अब बस एक निशान जिससे लोग रास्ता पहचानते हैं, आमतौर पर वहाँ छिपकर मुसाफ़िरों पर झपटने वाले डाकुओं से चौकन्ने रहते हुए: ज़्यादातर ब्लू वोज़ेन्स, साथ में छोटे गुट भी, जिनमें ब्लैक मजीना और बागरीसा ब्रदर्स हैं, और PPs भी वहाँ दिखती हैं। ज़्यादातर प्राचीन चीज़ें फ़ॉरवे के आसपास की ज़मीनों में बिखरी हैं; लोग आते-जाते उन्हें देखते हैं।"
+ },
+ "4ebb26780eea": {
+  "en": "<strong>Flatland's Oasis:</strong> the green land inside the desert, west of Flatland.",
+  "t": "<strong>फ़्लैटलैंड का नख़लिस्तान:</strong> रेगिस्तान के अंदर की हरी ज़मीन, फ़्लैटलैंड के पश्चिम में।"
  },
  "4ec16ab22d74": {
   "en": "Lands",
@@ -143,6 +179,10 @@
   "en": "No Door Lodge",
   "t": "बिना दरवाज़े का लॉज"
  },
+ "507182573776": {
+  "en": "Open Land:",
+  "t": "खुली भूमि:"
+ },
  "507a1998057b": {
   "en": "A place to sleep at amethyst level (average lodging). In the nearby village. On a day the Moody Castle is in a bad mood, it's shut down.",
   "t": "एमेथिस्ट स्तर का ठहरने का ठिकाना (औसत ठहराव)। पास के गाँव में। जिस दिन मूडी क़िला का मूड ख़राब हो, यह बंद रहता है।"
@@ -150,6 +190,10 @@
  "520c94182da2": {
   "en": "Visual reference:",
   "t": "दृश्य संदर्भ:"
+ },
+ "525b49a7aa79": {
+  "en": "<strong>Buhraies Plains:</strong> the plateau inside Tolerideme's cliffs.",
+  "t": "<strong>बुरेज़ मैदान:</strong> टॉलरिडीम की खड़ी चट्टानों के अंदर का पठार।"
  },
  "5412d890e145": {
   "en": "Buhraies Plains South Dip",
@@ -167,6 +211,10 @@
   "en": "Hifuna",
   "t": "हिफ़ूना"
  },
+ "5c2ba6b0c48e": {
+  "en": "<strong>Fuhrair Mountains:</strong> the mountains by the desert, with the strips by Fuhrair and Old Fuhrair and the Flatland pass. Not to be confused with Fuhrair, the place.",
+  "t": "<strong>फ़ुरेयर पहाड़:</strong> रेगिस्तान के पास के पहाड़, फ़ुरेयर और ओल्ड फ़ुरेयर वाली पट्टियों और फ़्लैटलैंड दर्रे समेत। फ़ुरेयर, उस जगह, से इन्हें मत मिलाना।"
+ },
  "5c8f17d1827b": {
   "en": "One of the first roads was built up the South Dip into Tolerideme. In 572 A.G., Tolerideme blew the road up after losing too many men in the war against Sanbi.",
   "t": "पहली सड़कों में से एक दक्षिणी ढलान से टॉलरिडीम तक बनाई गई। 572 A.G. में, सनबी के ख़िलाफ़ जंग में बहुत ज़्यादा आदमी खोने के बाद टॉलरिडीम ने सड़क उड़ा दी।"
@@ -179,17 +227,21 @@
   "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
   "t": "<strong>टॉलरिडीम सागर</strong>: बुरेज़ मैदान के ऊपर की झीलें, 2 किमी ऊँचाई पर, टॉलरिडीम और विंगारेस्ट के चारों ओर। सचमुच समुद्र नहीं, बस नाम का समुद्र।"
  },
- "5e977000c556": {
-  "en": "<strong>Lukewarm Lake</strong>: Between Flatland and Bahyum; its north end meets Fuhrair and Hifuna.",
-  "t": "<strong>गुनगुनी झील</strong>: फ़्लैटलैंड और बाह्युम के बीच; इसका उत्तरी सिरा फ़ुरेयर और हिफ़ूना से मिलता है।"
- },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
   "t": "जला खलिहान भी सराय"
  },
+ "61db24c485c9": {
+  "en": "Public text: Website Description in Legacy/Behind The Scenes/World Lore/Land.md",
+  "t": "सार्वजनिक पाठ: Website Description in Legacy/Behind The Scenes/World Lore/Land.md"
+ },
  "61f2901031be": {
   "en": "The Buhraies took earth from here to build up the Buhraies Plains, and made an underground structure that pipes the lake's water into Wingarest. Also known as Lukewarm Lake, Buhraies Lake or Buhraies Lukewarm Lake. Known for its Fihi, which developed a taste for human flesh.",
   "t": "बुरेज़ ने बुरेज़ मैदानों को ऊँचा करने के लिए यहीं से मिट्टी ली, और एक भूमिगत ढाँचा बनाया जो झील का पानी विंगारेस्ट तक पहुँचाता है। इसे गुनगुनी झील, बुरेज़ झील या बुरेज़ गुनगुनी झील भी कहते हैं। अपनी फ़ीही के लिए जानी जाती है, जिन्हें इंसानी मांस का चस्का लग गया।"
+ },
+ "63af990b501d": {
+  "en": "<strong>Endless Forest:</strong> nearest Endlessfog; the name refers to the Endlessfog forest.",
+  "t": "<strong>एंडलेस फ़ॉरेस्ट:</strong> एंडलेसफ़ॉग के सबसे पास; यह नाम एंडलेसफ़ॉग के जंगल की ओर इशारा करता है।"
  },
  "6646dfd846ca": {
   "en": "Fuhrair",
@@ -202,6 +254,10 @@
  "6af306bcf4c1": {
   "en": "Forway's own fishing is the shore at Forway's lighthouse, on Midwater.",
   "t": "फ़ॉरवे का अपना मछली पकड़ने का ठिकाना बीच का पानी पर फ़ॉरवे के प्रकाशस्तंभ वाला किनारा है।"
+ },
+ "6d526922c497": {
+  "en": "Land Regions",
+  "t": "भूमि क्षेत्र"
  },
  "6e8f5967bab6": {
   "en": "An island with several Sweet Sting nests: extremely dangerous unless you're properly equipped (dressed in a Sweet Sting costume). Big flowers that evolved alongside the Sweet Sting live there.",
@@ -235,6 +291,10 @@
   "en": "Sunpathing",
   "t": "सनपाथिंग"
  },
+ "7555a6fb22ad": {
+  "en": "About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair, where the beasts keep to the cold as if guarding something, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.",
+  "t": "वहाँ सचमुच लगभग 2,500 लोग रहते हैं। पता नहीं क्या बदतर है: फ़ुरेयर की कड़ाके की ठंड, जहाँ दरिंदे ठंड में ही टिके रहते हैं मानो किसी चीज़ की रखवाली कर रहे हों, या अच्छा मौसम पर चारों ओर हिफ़ूना के दरिंदे। अपना ज़हर चुन लो, और लगता है काफ़ी लोग कड़ाके की ठंड पसंद करते हैं। फ़ुरेयर में सब अपराधी नहीं हैं, पर दोनों में साफ़ गहरा संबंध है। कोई दूतावास नहीं; मानवाकार जीव ओल्ड फ़ुरेयर वाला इस्तेमाल करते हैं।"
+ },
  "790ff2fb486d": {
   "en": "<strong>Cruro Swamps</strong>: The swamps and channels of the Cruro lands, toward Sanbi and up to Tastyleaf.",
   "t": "<strong>क्रूरो दलदल</strong>: क्रूरो की भूमि के दलदल और नहरें, सनबी की ओर और टेस्टीलीफ़ तक।"
@@ -243,21 +303,9 @@
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>",
   "t": "स्रोत: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>"
  },
- "7be7eba822b4": {
-  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, near Sundeath and in Flatland's oasis.",
-  "t": "<strong>मिडरिज तालाब</strong>: तालाब जहाँ रेगिस्तान पेड़ों से मिलता है, सनडेथ के पास और फ़्लैटलैंड के नख़लिस्तान में।"
- },
  "7cad4bfebeed": {
   "en": "<strong>Lukewarm Lake</strong>: Between Flatland and Bahyum; its north end reaches toward Fuhrair and Hifuna.",
   "t": "<strong>गुनगुनी झील</strong>: फ़्लैटलैंड और बाह्युम के बीच; इसका उत्तरी सिरा फ़ुरेयर और हिफ़ूना की ओर फैला है।"
- },
- "7d31a36da82c": {
-  "en": "<strong>Freeish Bay</strong>: The rivers around Freeish, down to the coast.",
-  "t": "<strong>फ़्रीइश खाड़ी</strong>: फ़्रीइश के आसपास की नदियाँ, तट तक नीचे।"
- },
- "7ec2ebb7ad38": {
-  "en": "The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.",
-  "t": "सबसे बड़ी फ़ुरेज़ सभ्यता, अब लगभग उजाड़: ज़्यादातर के लिए बहुत ठंडी और बहुत ऊँची, पर कुछ लोग अब भी इसके ख़तरों और वहाँ पड़ी क़ीमती चीज़ों के लिए भीतर जाते हैं। फ़ॉरवे ने और जानकारी जुटाने के लिए खोजी दल भेजे हैं, और कुछ इलाक़ों में छिपे वैज्ञानिक केंद्र बिखरे हैं।"
  },
  "80dd19dce907": {
   "en": "<strong>Fost Run</strong>: The river from the fall at Waterfall down to Fostwater's harbor.",
@@ -266,6 +314,10 @@
  "82aae5e9862d": {
   "en": "The Buhraies built Bahyum as their biggest research station ever (about 1,500 to 855 B.G.), trying to create an automated army factory, but they struggled to control it: it always had a life of its own. Around 855 B.G., a coordinated attack by the Lishies and the Naked Bruntos (humans), plus sabotage inside the castle, put the Buhraies in a pinch. Now a moody castle is basically all that remains, after Wood People and humans destroyed or ransacked most things. A nearby village of the same name exists thanks to the flow of adventurers.",
   "t": "बुरेज़ ने बाह्युम को अपना अब तक का सबसे बड़ा शोध केंद्र बनाया (लगभग 1,500 से 855 B.G.), एक स्वचालित सेना-फ़ैक्टरी बनाने की कोशिश में, पर उसे क़ाबू में रखना उनके लिए मुश्किल रहा: उसकी हमेशा अपनी ही ज़िंदगी थी। लगभग 855 B.G. में, लिशीज़ और नेकेड ब्रुंटोस (इंसानों) के एक तालमेल वाले हमले, साथ में क़िले के भीतर तोड़फोड़, ने बुरेज़ को मुश्किल में डाल दिया। अब असल में एक मूडी क़िला ही बचा है, जब वुड पीपल और इंसानों ने ज़्यादातर चीज़ें तबाह कर दीं या लूट लीं। साहसियों के बहाव की बदौलत उसी नाम का एक गाँव पास में है।"
+ },
+ "82e485a453c4": {
+  "en": "<strong>Midridge:</strong> the land in between, where the desert meets the trees, by Sundeath. Not to be confused with Midridge, the village north-west of Freeish.",
+  "t": "<strong>मिडरिज:</strong> बीच की ज़मीन, जहाँ रेगिस्तान पेड़ों से मिलता है, सनडेथ के पास। मिडरिज, फ़्रीइश के उत्तर-पश्चिम वाले गाँव, से इसे मत मिलाना।"
  },
  "8377970d1782": {
   "en": "Around 3,150 B.G., the Great Sea War destroyed part of it: the East Dip lost the most land in that invasion, and the later repairs, by a different generation, didn't match the original ratios and practices. Around 1,650 B.G., the Naked Bruntos made it crumble, and Wood People fell and slowly began to spread. The humans the Buhraies brought onto the plains later found their way out through the unstable East Dip. Like this, but much bigger and taller:",
@@ -283,17 +335,17 @@
   "en": "Lands · #HusbandOutWorld",
   "t": "भूमियाँ · #HusbandOutWorld"
  },
+ "87e844afc853": {
+  "en": "<strong>Forests:</strong> the wooded lower land, split into seven forests, each the wooded land nearest the place it's named after, measured over land.",
+  "t": "<strong>जंगल:</strong> पेड़ों से भरी निचली भूमि, सात जंगलों में बँटी, हर एक उस जगह के सबसे पास की जंगली ज़मीन जिसके नाम पर वह है, ज़मीन के रास्ते नापकर।"
+ },
  "898bb3b935b5": {
   "en": "<strong>Shore Cast Inn:</strong> a road inn on the lake shore, along the road from Forway, at road circle 69. Guests fish from the shore, and yes, the Fihi has taken someone nearby. The hotel has houses above the water, so you can fish from your room.",
   "t": "<strong>किनारे का काँटा सराय:</strong> फ़ॉरवे से आने वाली सड़क पर, सड़क-वृत्त 69 पर, झील के किनारे एक सड़क-किनारे की सराय। मेहमान किनारे से मछली पकड़ते हैं, और हाँ, पास में फ़ीही किसी को ले जा चुकी है। होटल में पानी के ऊपर घर हैं, तो तुम अपने कमरे से मछली पकड़ सकते हो।"
  },
- "89b376914464": {
-  "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n</ul>\n",
-  "t": "<strong>हैश पट्टियाँ</strong>: हर पानी में हैश उत्परिवर्तन कितना आम है, 1 (सबसे ज़्यादा) से 5 (सबसे दुर्लभ) तक। हिफ़ूना से जितना दूर, उतना दुर्लभ, और पानी में फ़ॉस्ट पत्थर इसे टॉलरिडीम सागर, फ़ॉस्ट धारा, सनबी खाड़ी और अल्डेमेरी पाट में और नीचे कर देते हैं।\n<ul>\n<li><strong>1, सबसे ज़्यादा</strong>: हिफ़ूना झीलें, बुरा पानी।</li>\n<li><strong>2, अक्सर</strong>: गुनगुनी झील, क्रूरो दलदल, पूर्वी पाट।</li>\n<li><strong>3, कभी-कभी</strong>: टॉलरिडीम सागर, दोमुँही धाराएँ, न्यूलैंड पारघाट।</li>\n<li><strong>4, दुर्लभ</strong>: साझा डेल्टा, मिडरिज तालाब, उबलती झील, सनबी खाड़ी, अल्डेमेरी पाट, बीच का पानी, डेल्टा-मुहाना, उस पार जलडमरूमध्य, धुंध-जल।</li>\n<li><strong>5, सबसे दुर्लभ</strong>: फ़ॉस्ट धारा, फ़्रीइश खाड़ी, ख़ूनी झीलें, स्वीटलेक, गैनीरामी बे, तूफ़ानी पानी, व्हाइटलैंड सागर।</li>\n</ul>"
- },
- "8f0d529cfabf": {
-  "en": "A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
-  "t": "खंडहर में एक विशाल क़िला, साहसियों, डाकुओं और शोधकर्ताओं की खोजबीन की पसंदीदा जगह। लड़ने के लिए ढेरों दुश्मन हैं, और कभी-कभार किसी को लूटने के लिए तैयार एक नया कमरा मिल जाता है। लगभग मानो क़िला ख़ुद अब भी ज़िंदा हो। गाँव में, एक सूचक रोज़ अपडेट होता है कि क़िले का मूड कैसा है (प्राकृतिक &amp; बनाए गए संसाधन में वॉकिंग हार्ट पत्थर देखो):"
+ "8f7001077f72": {
+  "en": "Swamps:",
+  "t": "दलदल:"
  },
  "90be1de7cd5c": {
   "en": "Endlessboil",
@@ -315,6 +367,10 @@
   "en": "Whiteland",
   "t": "व्हाइटलैंड"
  },
+ "99db5301623d": {
+  "en": "<strong>The Gandew desert:</strong> the desert itself, without Flatland's Oasis and Midridge.",
+  "t": "<strong>गैंड्यू का रेगिस्तान:</strong> ख़ुद रेगिस्तान, फ़्लैटलैंड के नख़लिस्तान और मिडरिज के बिना।"
+ },
  "9be48a55b3cc": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel: several houses high up the mountain, with no doors, just holes for windows, and underground tunnels connecting everything. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.",
   "t": "पर्ल स्तर का ठहरने का ठिकाना (हॉस्टल या सस्ता होटल)। पुराने बर्फ़-घरों में से एक, सुरंग से घुसते हैं: पहाड़ पर ऊँचे कई घर, बिना दरवाज़ों के, खिड़कियों की जगह बस छेद, और ज़मीन के नीचे सुरंगें सबको जोड़ती हैं। ठहरने के लिए एक आरामदेह पुरानी जगह। यह रास्ते में लोगों के काम आने वाला निशान और सोने की जगह ज़्यादा है, जैसे एवरेस्ट के वे पड़ाव जिन्हें हर पर्वतारोही जानता है।"
@@ -331,6 +387,10 @@
   "en": "Cloud Maker Camp",
   "t": "बादल बनाने वालों का कैंप"
  },
+ "a024d8319088": {
+  "en": "<strong>Triangle Forests:</strong> nearest Triangle.",
+  "t": "<strong>ट्राइएंगल जंगल:</strong> ट्राइएंगल के सबसे पास।"
+ },
  "a1598067c2cc": {
   "en": "In Fost Run, only the big things stay away from the Fost stone: small fish live there. There is no Hash fish there at all.",
   "t": "फ़ॉस्ट धारा में, सिर्फ़ बड़ी चीज़ें फ़ॉस्ट पत्थर से दूर रहती हैं: छोटी मछलियाँ वहाँ रहती हैं। वहाँ कोई हैश मछली बिल्कुल नहीं।"
@@ -339,17 +399,13 @@
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland, Sweetlake, Whiteland and Woodland. Each entry covers the land's history and its points of interest, such as Bahyum's moody castle ruins, a favorite of adventurers, bandits and researchers, and the Buhraies Plains, a cliff about 2 km high that erosion cannot wear down.",
   "t": "दुनिया के जंगली इलाक़े और खंडहर: अल्डेमेरी, बाह्युम, बुरेज़ मैदान, एंडलेसबॉइल, फ़ुरेयर, हिफ़ूना, ल्यूकवॉर्म, लिशिन, नरी गुफाएँ, न्यूलैंड, स्वीटलेक, व्हाइटलैंड और वुडलैंड। हर प्रविष्टि भूमि का इतिहास और उसकी देखने लायक़ जगहें बताती है, जैसे साहसियों, डाकुओं और शोधकर्ताओं को लुभाने वाले मूडी बाह्युम क़िले के खंडहर, या बुरेज़ मैदान, लगभग 2 किमी ऊँची एक चट्टान जिसे कटाव घिस नहीं पाता।"
  },
- "a50574365e16": {
-  "en": "Several houses high up the mountain, with no doors, just holes for windows. Underground tunnels connect everything.",
-  "t": "पहाड़ पर ऊँचे कई घर, बिना दरवाज़ों के, खिड़कियों की जगह बस छेद। भूमिगत सुरंगें सब कुछ जोड़ती हैं।"
- },
- "a586d1adc370": {
-  "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
-  "t": "लगभग 5,215 B.G. में, फ़िनेज़ ने उत्तरी और दक्षिणी महाद्वीपों के बीच एक दीवार बनाने के लिए ख़ुद को बलिदान कर दिया: हिफ़ूना। रेडियोधर्मी अवशेष स्थानीय पारिस्थितिकी में रिस गए, प्रजातियों का DNA बदलते हुए और स्थानीय जीवन को कहीं ज़्यादा आक्रामक और खाने लायक़ न रहने वाला बनाते हुए। यहीं वॉकिंग हार्ट पत्थर भी बनते हैं: हिफ़ूना में मिली विकिरण-ग्रस्त चट्टानें, जिन्हें बुरेज़ ने लगभग 2,450 B.G. में खोजा।"
- },
  "a67a8a673827": {
   "en": "<strong>Stormwater</strong>: South and east of Triangle.",
   "t": "<strong>तूफ़ानी पानी</strong>: ट्राइएंगल के दक्षिण और पूर्व में।"
+ },
+ "abb2d5d0b907": {
+  "en": "Leftover experiments and the lack of people make it a strange land where Hash develops more. But those beasts don't really seem to leave the cold region, almost as if they're protective of something.",
+  "t": "बचे-खुचे प्रयोग और लोगों की कमी इसे एक अजीब भूमि बनाते हैं जहाँ हैश ज़्यादा पनपता है। पर वे दरिंदे सचमुच ठंडे इलाक़े को छोड़ते नहीं लगते, मानो किसी चीज़ की हिफ़ाज़त कर रहे हों।"
  },
  "abc4c2d40ced": {
   "en": "<strong>Hifuna Lakes</strong>: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
@@ -367,6 +423,18 @@
   "en": "Fresh water",
   "t": "मीठा पानी"
  },
+ "b54e37cf915c": {
+  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Castle Mood\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
+  "t": "<strong>बाह्युम</strong> वह है जो वुड पीपल और इंसानों के इस जगह को लूट-पाटकर फ़ारिग़ होने के बाद बचा: खंडहर में एक विशाल, मूडी क़िला, और उसी नाम का एक गाँव जो सिर्फ़ इसलिए है क्योंकि साहसी आते ही रहते हैं। <strong>मूडी क़िला</strong> (औपचारिक होना हो तो बाह्युम क़िला) साहसियों, डाकुओं और शोधकर्ताओं, सबकी पसंदीदा जगह है। लड़ने के लिए ढेरों दुश्मन हैं, और कभी-कभार किसी को लूटने के लिए तैयार एक बिल्कुल नया कमरा मिल जाता है, मानो क़िला ख़ुद अब भी ज़िंदा हो। इसके डाकू वुड पीपल के अधीन हैं। नीचे गाँव में, एक सूचक रोज़ अपडेट होता है कि क़िले का मूड कैसा है: \"आज क़िले का मिज़ाज\", अच्छा मूड से बेचैन, मूडी और बुरा मूड होते हुए आगबबूला तक। <strong>क़िले का मिज़ाज हॉस्टल</strong> (पर्ल) बस सूचक को आगे बताता है, और मूड के साथ उसमें अपनी बचाव की तैयारियों के सिवा कुछ नहीं बदलता, जबकि <strong>अच्छा मूड सराय</strong> (एमेथिस्ट) उस दिन बंद रहती है जब क़िले का मूड ख़राब हो (बुरा मूड या आगबबूला)।"
+ },
+ "b58719d5c9d4": {
+  "en": "<strong>Flatland Lakes</strong>: The ponds in Flatland's oasis.",
+  "t": "<strong>फ़्लैटलैंड झीलें</strong>: फ़्लैटलैंड के नख़लिस्तान के तालाब।"
+ },
+ "b58a5e017d49": {
+  "en": "<strong>Woodland:</strong> the wooded lower land in the south-west, nearest Woodland, the land past the map's edge.",
+  "t": "<strong>वुडलैंड:</strong> दक्षिण-पश्चिम की पेड़ों से भरी निचली भूमि, वुडलैंड के सबसे पास, वह भूमि जो नक़्शे के किनारे के पार है।"
+ },
  "b5aea5e475f3": {
   "en": "Deep Hole Chamber",
   "t": "गहरे गड्ढे का कक्ष"
@@ -375,13 +443,13 @@
   "en": "The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it.",
   "t": "टॉलरिडीम सागर वॉटरफ़ॉल के झरने को, और उसके नीचे फ़ॉस्ट धारा को पानी देता है।"
  },
- "be7fc9de775e": {
-  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.",
-  "t": "अल्डेमेरी के पतन के बाद यहाँ ज़्यादा कुछ नहीं बचा। कुछ डाकू और क्रूरो इन मैदानों के आसपास रहते हैं, साथ में कुछ छोटे गाँव भी, जो उपजाऊ ज़मीन पर खेती करते हैं। यह कभी आसपास के सबसे बड़े पशुपालन और खेती वाले इलाक़ों में से एक था, पर जो बचा था उस पर ज़मीन ने क़ब्ज़ा कर लिया।"
- },
  "be9ff61efcef": {
   "en": "<strong>Boiling Lake</strong>: The top of Endlessboil's mountain.",
   "t": "<strong>उबलती झील</strong>: एंडलेसबॉइल के पहाड़ की चोटी।"
+ },
+ "bedc32c56940": {
+  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.",
+  "t": "अल्डेमेरी के पतन के बाद यहाँ ज़्यादा कुछ नहीं बचा। कुछ डाकू और क्रूरो इन मैदानों के आसपास रहते हैं, साथ में कुछ छोटे गाँव भी, जो उपजाऊ ज़मीन पर खेती करते हैं; डाकू बियर बॉल्स के अधीन गिने जाते हैं। यह कभी आसपास के सबसे बड़े पशुपालन और खेती वाले इलाक़ों में से एक था, पर जो बचा था उस पर ज़मीन ने क़ब्ज़ा कर लिया।"
  },
  "c0ce1400926a": {
   "en": "The Lishies' central city: a large city with lots of big buildings, some a few stories tall. Its central location made it the humans' target for attacking any other civilization; around 525 B.G., they provoked an all-out war between Ganyrami and Lishin, and Lishin fell. Being so central, it became a hub for travelers, then for armies, before it became Forway City.",
@@ -427,13 +495,17 @@
   "en": "Newland",
   "t": "न्यूलैंड"
  },
+ "dc4ad7c3bfa4": {
+  "en": "Past the map's north-west edge: basically nothing but desert, as far as anyone has seen, and very harsh on the body.",
+  "t": "नक़्शे के उत्तर-पश्चिमी किनारे के पार: जहाँ तक किसी ने देखा है, असल में रेगिस्तान के सिवा कुछ नहीं, और शरीर पर बहुत कठोर।"
+ },
  "dd6613bb92dc": {
   "en": "<strong>Visual reference:</strong> like Ganyrami, but rockier in its architecture.",
   "t": "<strong>दृश्य संदर्भ:</strong> गैनीरामी जैसे, पर वास्तुकला में ज़्यादा पथरीले।"
  },
- "dd6be2ed5532": {
-  "en": "The largest Fuhraies civilization, now empty: too cold and too high for anyone to live in, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.",
-  "t": "फ़ुरेज़ की सबसे बड़ी सभ्यता, अब ख़ाली: किसी के रहने के लिए बहुत ठंडी और बहुत ऊँची, पर कुछ लोग अब भी उसके ख़तरों और वहाँ पड़ी क़ीमती चीज़ों के लिए अंदर जाते हैं। फ़ॉरवे ने और जानकारी जुटाने के लिए खोजी दल भेजे हैं, और कुछ इलाक़ों में छिपे वैज्ञानिक केंद्र बिखरे हैं।"
+ "e32f82cca755": {
+  "en": "<strong>Hifuna:</strong> the land of Hifuna.",
+  "t": "<strong>हिफ़ूना:</strong> हिफ़ूना की भूमि।"
  },
  "e3a1868e1054": {
   "en": "<strong>Fighting Pits:</strong> a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.",
@@ -466,6 +538,14 @@
  "ebcaff60b2e1": {
   "en": "Lishin",
   "t": "लिशिन"
+ },
+ "f6852b621d73": {
+  "en": "The forests, highlands, lowlands, open land and swamps of the map each have their own name, just as the waters have their Water Regions. The Interactive World Map shows where each one lies, and which fauna, flora and beasts live there.",
+  "t": "नक़्शे के जंगलों, ऊँची भूमि, निचली भूमि, खुली भूमि और दलदलों, हर एक का अपना नाम है, जैसे पानी के अपने जल क्षेत्र हैं। इंटरैक्टिव विश्व मानचित्र दिखाता है कि हर एक कहाँ है, और वहाँ कौन-से जीव-जंतु, वनस्पति और दरिंदे रहते हैं।"
+ },
+ "f833814a1754": {
+  "en": "<strong>The plains:</strong> the open plains near Forway and toward Sanbi, as Deovandski drew them.",
+  "t": "<strong>मैदान:</strong> फ़ॉरवे के पास और सनबी की ओर के खुले मैदान, जैसा Deovandski ने बनाया।"
  },
  "f8b2bbe31f89": {
   "en": "<strong>Blood Lakes</strong>: The mountain lakes and streams around Blood, and the lakes to its south-west.",
