@@ -621,14 +621,29 @@
     "link_note": ": every story event, birthday and date in the notes, on its day (Behind The Scenes)."
   },
   "time_keeper": {
-    "_about": "The Time Keeper pocket watch in the corner of every page (#202, tools/time_keeper.py). 'workbook' and 'sheet' hold the half timehunks and what each compares to; 'picture' is the author's Time Keeper; 'dial' is where its coloured ring is inside that picture, in the picture's own pixels (centre, inner and outer edge); 'start' is the minute of the day the first half timehunk begins (6am); 'more' is the page that explains how to read it.",
+    "_about": "The Time Keeper pocket watch in the corner of every page (#202, tools/time_keeper.py). 'workbook' and 'sheet' hold the half timehunks and what each compares to; 'picture' is the author's Time Keeper; 'dial' is where its coloured ring is inside that picture, in the picture's own pixels (centre, inner and outer edge); 'start' is the minute of the day the first half timehunk begins (6am); 'more' is the page that explains how to read it, and 'how' the Tech Specs that explain how it works (#485, in place of the panel's old note).",
     "workbook": "Legacy/Behind The Scenes/Spreadsheets/World Calendar & UOM.xlsx",
     "sheet": "UOM",
     "picture": "Legacy/Public/images/048.png",
     "dial": {"cx": 795, "cy": 1267, "inner": 300, "outer": 739},
     "start": 360,
     "more": "/lore/the-world/",
-    "more_label": "How to read a Time Keeper"
+    "more_label": "How to read a Time Keeper",
+    "how": "/tech-specs/#time-keeper",
+    "how_label": "How it works"
+  },
+  "castle_mood": {
+    "_about": "Today's Castle Mood (#464, tools/castle_mood.py): Bahyum's mood meter in the bottom left corner of every page, a green wood board and a black metal pointer (Deovandski's look, from the sign pictured in World Lore › Land › Bahyum › Moody Castle). 'workbook' and 'sheet' give the Vraki months and weekdays (the Vraki Calendar's); 'epoch' lines an Earth year up with a Vraki year (2019 is 1093 A.G., #464); 'colors' are the bands, calmest first, as on the sign; 'names' are their names and 'bad_from' the first band of a bad mood day, when the Good Mood Inn shuts (Deovandski's picks of 2026-12-21, World Lore Q&A › Lore Consistency, #464); 'more' is the lore it links to and 'how' the Tech Specs that explain it (#485); 'layer': bts would show it only with Behind The Scenes on (left out: Bahyum is public, Deovandski's ruling of 2026-12-21).",
+    "workbook": "Legacy/Behind The Scenes/Spreadsheets/World Calendar & UOM.xlsx",
+    "sheet": "Gregorian Calendar Comparison",
+    "epoch": [2019, 1093],
+    "colors": ["#3aa655", "#2f7fd8", "#f2d02e", "#f08a24", "#d8342c"],
+    "names": ["Good Mood", "Restless", "Moody", "Bad Mood", "Furious"],
+    "bad_from": 4,
+    "more": "/lore/lands/#bahyum--moody-castle",
+    "more_label": "The Moody Castle, Bahyum",
+    "how": "/tech-specs/#castle-mood",
+    "how_label": "How it works"
   },
   "gallery_exclude": [
     "Illustrations/Harry Height Ruler.png"

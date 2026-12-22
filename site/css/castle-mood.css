@@ -1,0 +1,114 @@
+/* Today's Castle Mood (reusable component, #464): see site/js/castle-mood.js for usage.
+   Theme: --castle-mood-bg (panel), --castle-mood-ink (text), --castle-mood-line (borders), --castle-mood-accent
+   (focus rings), --castle-mood-muted (small print), --castle-mood-link (links), --castle-mood-size (the small sign's
+   width), --castle-mood-gap (its distance from the corner), --castle-mood-wood (the board's green),
+   --castle-mood-paint (the letters and the rim painted on it). They fall back to the page's own colours (--card,
+   --ink, --line, --accent, --ink2, --link, --sans), then to plain light ones.
+   Self-contained (other sites load it as it is): it must look right with no other stylesheet on the page. */
+.castle-mood {
+  --cm-bg: var(--castle-mood-bg, var(--card, #fff));
+  --cm-ink: var(--castle-mood-ink, var(--ink, #1d2b2c));
+  --cm-line: var(--castle-mood-line, var(--line, rgba(127, 127, 127, .35)));
+  --cm-accent: var(--castle-mood-accent, var(--accent, #3a62c4));
+  --cm-muted: var(--castle-mood-muted, var(--ink2, #6b7280));
+  --cm-link: var(--castle-mood-link, var(--link, var(--cm-accent)));
+  --cm-size: var(--castle-mood-size, 5.4rem);
+  --cm-gap: var(--castle-mood-gap, .9rem);
+  --cm-wood: var(--castle-mood-wood, #2f6a35);
+  --cm-paint: var(--castle-mood-paint, #f1e8cf);
+  font-family: var(--sans, system-ui, sans-serif);
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: start;
+}
+.castle-mood, .castle-mood *, .castle-mood *::before, .castle-mood *::after { box-sizing: border-box; }
+.castle-mood:not(.castle-mood--ready) { display: none; }
+.castle-mood [hidden] { display: none !important; }
+.castle-mood button { font: inherit; color: inherit; }
+.castle-mood__panel a { color: var(--cm-link); }
+.castle-mood :focus-visible { outline: 2px solid var(--cm-accent); outline-offset: 2px; }
+
+/* the green wood board: grain along the plank, a few knots, a darker frame and two bolts */
+.castle-mood__board {
+  position: relative; display: block;
+  padding: .55rem .7rem .5rem;
+  border: 3px solid color-mix(in srgb, var(--cm-wood) 55%, #000);
+  border-radius: 7px;
+  background-color: var(--cm-wood);
+  background-image:
+    radial-gradient(ellipse 9% 5% at 18% 72%, rgba(0, 0, 0, .32), rgba(0, 0, 0, .12) 55%, transparent 72%),
+    radial-gradient(ellipse 7% 4% at 83% 24%, rgba(0, 0, 0, .3), rgba(0, 0, 0, .1) 55%, transparent 72%),
+    repeating-linear-gradient(179.3deg, transparent 0 5px, rgba(0, 0, 0, .13) 5px 6px, rgba(255, 255, 255, .05) 6px 8px, transparent 8px 13px),
+    repeating-linear-gradient(180.6deg, transparent 0 9px, rgba(0, 0, 0, .1) 9px 10px, transparent 10px 21px),
+    linear-gradient(180deg, rgba(255, 255, 255, .1), transparent 35%, rgba(0, 0, 0, .22));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), inset 0 -2px 4px rgba(0, 0, 0, .35), 0 2px 6px rgba(0, 0, 0, .35);
+  color: var(--cm-paint);
+}
+.castle-mood__board::before, .castle-mood__board::after {
+  content: ""; position: absolute; top: .35rem; width: .42rem; height: .42rem; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #9a9a9a, #2b2b2b 60%, #050505);
+}
+.castle-mood__board::before { inset-inline-start: .35rem; }
+.castle-mood__board::after { inset-inline-end: .35rem; }
+.castle-mood__title {
+  margin: 0 0 .2rem; text-align: center;
+  font: 800 1.05rem/1.15 var(--castle-mood-title-font, Georgia, "Times New Roman", serif);
+  letter-spacing: .06em; text-transform: uppercase; color: var(--cm-paint);
+  text-shadow: 0 1px 0 rgba(0, 0, 0, .45);
+}
+.castle-mood__dial { display: block; width: 100%; height: auto; overflow: visible; }
+.castle-mood__rim { fill: var(--cm-paint); stroke: rgba(0, 0, 0, .55); stroke-width: 1.5; }
+.castle-mood__bands path { stroke: rgba(0, 0, 0, .55); stroke-width: 1.2; }
+.castle-mood__pointer {
+  transform-box: view-box; transform-origin: 100px 100px;
+  transition: transform 1.4s cubic-bezier(.3, 1.45, .45, 1);
+  filter: drop-shadow(1px 2px 1.5px rgba(0, 0, 0, .55));
+}
+@media (prefers-reduced-motion: reduce) { .castle-mood__pointer { transition: none; } }
+
+/* the small sign in the corner */
+.castle-mood__btn {
+  position: fixed; z-index: 40;
+  inset-inline-start: calc(var(--cm-gap) + env(safe-area-inset-left, 0px));
+  bottom: calc(var(--cm-gap) + env(safe-area-inset-bottom, 0px));
+  width: var(--cm-size);
+  padding: 0; border: 0; background: none; cursor: pointer;
+  transition: transform .15s;
+}
+.castle-mood__board--small { padding: .4rem .45rem .3rem; border-width: 2px; border-radius: 6px; }
+.castle-mood__board--small::before, .castle-mood__board--small::after { top: .2rem; width: .3rem; height: .3rem; }
+.castle-mood__board--small::before { inset-inline-start: .2rem; }
+.castle-mood__board--small::after { inset-inline-end: .2rem; }
+.castle-mood__btn:hover, .castle-mood__btn[aria-expanded="true"] { transform: scale(1.06); }
+
+/* the panel */
+.castle-mood__panel {
+  position: fixed; z-index: 41;
+  inset-inline-start: calc(var(--cm-gap) + env(safe-area-inset-left, 0px));
+  bottom: calc(var(--cm-gap) * 1.6 + var(--cm-size) * .72 + env(safe-area-inset-bottom, 0px));
+  width: min(20rem, calc(100vw - 2 * var(--cm-gap)));
+  max-height: calc(100vh - var(--cm-size) - 3.5 * var(--cm-gap));
+  max-height: calc(100dvh - var(--cm-size) - 3.5 * var(--cm-gap));
+  overflow-y: auto; overscroll-behavior: contain;
+  padding: .5rem .8rem .7rem;
+  color: var(--cm-ink); background: var(--cm-bg);
+  border: 1px solid var(--cm-line); border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+}
+.castle-mood__top { display: flex; justify-content: flex-end; margin: 0 -.3rem .1rem 0; }
+.castle-mood__close { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border-radius: 50%; border: 0; background: none; cursor: pointer; }
+.castle-mood__close:hover { background: rgba(127, 127, 127, .18); }
+.castle-mood__say { margin: .65rem 0 .1rem; text-align: center; }
+.castle-mood__say strong { display: block; }
+.castle-mood__say strong { font-size: 1.2rem; }
+.castle-mood__say span { display: block; color: var(--cm-muted); font-size: .9rem; }
+.castle-mood__bad { margin: .45rem 0 0; padding: .3rem .6rem; text-align: center; font-weight: 600; font-size: .9rem;
+  border: 1px solid #d8342c; border-inline-start-width: 5px; border-radius: 8px; background: rgba(216, 52, 44, .12); }
+.castle-mood__foot { margin: .5rem 0 0; text-align: center; font-size: .9rem; }
+.castle-mood__foot:empty { display: none; }
+.castle-mood__from { margin: .5rem 0 0; color: var(--cm-muted); font-size: .78rem; text-align: center; }
+
+/* data-place="inline": the sign where the tag is, the panel under it */
+.castle-mood--inline { position: relative; display: inline-block; }
+.castle-mood--inline .castle-mood__btn { position: static; }
+.castle-mood--inline .castle-mood__panel { position: absolute; inset-inline-start: 0; bottom: auto; top: calc(100% + .5rem); }

@@ -41,6 +41,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P19 | Bait: what each bait draws, Hotasol Bait at Deltacross, Grubs, and roe as bait | Applied |
 | P20 | Lure Glow Gel: Hotasol glow on a lure | Applied |
 | P21 | Keeping fish at home: barrels, glass tanks and ponds | Applied |
+| P23 | The Fihi in the Tolerideme Sea | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -60,6 +61,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | Q17 | The True Sanbi King and the Dock Sanbi | Applied |
 | Q18 | Where the Karkoi, the Bagnazu and the Magatum live | Applied, widened to the Food Chains (Lore Consistency #275) |
 | D1 to D9 | Discrepancies between the game and the World Lore | Answered; see the table |
+| P22 | Lure Glow Gel: its inventor and subversions, and a proposal for Tiers II to IV and its cost | Applied (proposal approved 2026-12-21) |
 
 ---
 
@@ -782,7 +784,7 @@ The game's issue #966 (Deovandski/Sinoi-the-fisherman#966). The World Lore alrea
 How much more often the fish bite (twice as often in the game), and the gel's price, are game rules, so they stay in the game repo.
 
 **Applied**
-- *Science - Nari Gels.md*, a new **Lure Glow Gel** entry after Rakuja Gel: made by a Nari Gel shop from ground nari and Hotasol glow, for less when the customer brings the glow; rubbed on a lure, it glows like a courting Hotasol, and at dusk and at night the fish that eat Hotasol (Food Chains: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa) follow it. Inventor, Subversions, Tiers II to IV and Cost are left as "?" for Deovandski.
+- *Science - Nari Gels.md*, a new **Lure Glow Gel** entry after Rakuja Gel: made by a Nari Gel shop from ground nari and Hotasol glow, for less when the customer brings the glow; rubbed on a lure, it glows like a courting Hotasol, and at dusk and at night the fish that eat Hotasol (Food Chains: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa) follow it. Inventor, Subversions, Tiers II to IV and Cost are left as "?" for Deovandski. (Inventor and Subversions answered in P22, which proposes Tiers II to IV and the Cost.)
 - *Fauna.md › Hotasol › Hotasol Glow*, a second line: "A Nari Gel shop grinds it into Lure Glow Gel. (See World Lore Q&A › Sinoi the Fisherman, P20.)"
 - The abridged Science - Nari Gels (`content/bts/World Lore/`) follows.
 
@@ -808,6 +810,36 @@ The sizes, prices and how happy a full tank makes Itanema are game rules, so the
 - The abridged Sports, Games and Passtime (`content/bts/World Lore/`) follows.
 
 **Credit:** keeping fish at home, the barrels and tanks, and the ponds are Deovandski's. Claude wrote the wording.
+
+---
+
+## P23. The Fihi in the Tolerideme Sea
+
+GitHub issue #489, from the game's issue #996 (Deovandski/Sinoi-the-fisherman#996): the game lets a fish also bite, a third as often, in the waters where `content/habitats.json` says it is also found, fewer, sometimes (World Lore Q&A › Fauna, Flora and Beasts, L6). The Fihi's entry named the Buhraies Plains there, a land area. Its Habitat line reads "Lukewarm Buhraies Lake and Buhraies Region", and its Website Description "They are commonly found on Buhraies plains". The water on the Buhraies Plains is the Tolerideme Sea: "The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest" (*Land.md › Water Regions*, World Map W1). *World Timeline.md* adds that the Buhraies "created an underground structure that pipes the water into Wingarest", from where Lukewarm Buhraies Lake now is.
+
+**Asked** (2026-12-21, in the game's issue #996)
+> Fihi: habitats.json lists the Buhraies Plains (`buhraies-plains`, the plateau, a land area) and F12 as also. [...] Does the Fihi also bite, rarely, in the Tolerideme Sea (F2: Tolerideme, Wingarest, Waterfall's upper docks)?
+
+**Deovandski's answer** (2026-12-21, word for word, to that issue's questions)
+> yes. For the world map chips, only where the f given is most prevalent it will appear. That way we avoid preventing showing too many chips.
+
+**Asked** (2026-12-22)
+> Your yes (the Fihi is also found in the Tolerideme Sea) is in the game only. Should the lore's habitats list name the Tolerideme Sea as an 'also' water too? Right now it names the Buhraies Plains there, which is land.
+
+**Deovandski's answer** (2026-12-22, word for word)
+> The game needs to obey the world lore always, if there is something discrepant we will need to fix on HusbandOutWorld
+
+**Applied**
+- *Fauna.md › Fihi › Habitat*, a new line: "Also found, fewer, sometimes, in the Tolerideme Sea, the lakes on top of the Buhraies Plains around Tolerideme and Wingarest. (See World Lore Q&A › Sinoi the Fisherman, P23.)"
+- `content/habitats.json` › Fihi: its `also` names the Tolerideme Sea (`water:F2`) in place of the Buhraies Plains (`buhraies-plains`), the land area that stood for the plateau's lakes. On the World Map, the Fihi now lights up the Tolerideme Sea instead of the Buhraies Plains.
+- The abridged Fauna (`content/bts/World Lore/`) follows.
+
+**Checked the same day:** where else the game puts a fish somewhere `content/habitats.json` doesn't name as a water.
+- The Rakili in the Flatland Lakes: Deovandski's answer of 2026-12-21 (World Lore Q&A › Fauna, Flora and Beasts, L22), applied in GitHub #482.
+- The Bagnazu at the bottom of End Lake: already in its Habitat line (Q18). End Lake isn't drawn on the World Map, so `content/habitats.json` has no area for it.
+- The Dock Sanbi at the docks of Sanbi, Tastyleaf and Triangle, and the Piratu at the Delta's mouth by Deltacross (Fauna, Flora and Beasts, L13): `content/habitats.json` names those as land areas (`docks`, `delta-mouth`), and the game fishes them at the same places.
+
+**Still open:** *City.md › Flatland › Abandoned Dock (#3)* says "Most people catch Fihi on the Buhraies Plains instead", which reads as more than "fewer, sometimes". Asked as a follow-up: should the Tolerideme Sea be where the Fihi lives, beside Lukewarm Lake?
 
 ---
 
@@ -1339,3 +1371,41 @@ The game's first fish (Q8: their full Fauna entries are still to come) had no Ha
 - `City.md` › Cruro › Economy: the first line now says any Hash creature, fish most of all, and both ways, and two lines follow: what the Cruros who won't eat it do with it, and his line about the rituals.
 - `Races.md` › Cruros › Isekai History: "Cruros trade Hash, both ways. See City › Cruro › Economy."
 - The rate stays where it was (Beasts › Hash {X}).
+
+---
+
+## P22. Lure Glow Gel: its inventor and subversions, and a proposal for Tiers II to IV and its cost
+
+Follows P20, whose Applied list left the Lure Glow Gel's Inventor, Subversions, Tiers II to IV and Cost as "?" for Deovandski (GitHub #462).
+
+**Asked** (2026-12-21, question 18 of that day's batch): Lure Glow Gel (#462): inventor, subversions, Tiers II-IV, cost? Or Tier I only?
+
+**Deovandski** (2026-12-21, word for word)
+> let's have it as fisherman, but nobody knows exactly where as multiple stories tells multiple fisherman invented it. Make the proposal on the rest. Because this was a convergence evolution type of thing, there are many, many different subversions from how big it flows, type of light, etc
+
+**Applied**
+- *Science - Nari Gels.md › Lure Glow Gel › Inventor:* "A fisherman, but nobody knows exactly where: multiple stories tell of multiple fishermen inventing it."
+- *Science - Nari Gels.md › Lure Glow Gel › Subversions:* "Because it was invented many times over (convergent evolution), there are many, many different subversions, from how big it glows to the type of light." ("how big it flows" read as "how big it glows".)
+- Tiers II to IV and Cost: written into the doc from the proposal below, once he approved it.
+
+**Proposal** (approved, see below) (Claude's, from how the doc's other gels work: each tier moves from gear or skin to the whole body and carries the source creature's look, as Rakuja Gel and Wozen Eyesight do; and from the Hotasol's own lines in *Fauna.md*: it lights its belly at dusk to find a mate, the shallows glow, and "every predator in the river follows the glow straight to dinner")
+
+In *Science - Nari Gels.md › Lure Glow Gel › Usage*, in place of the three "?":
+```
+Tier II (Localized): Rubbed on the hands, they glow yellow through the night, enough to tie a knot, bait a hook or read a chart without a lamp. The skin there stays faintly yellow by day.
+Tier III (Regional): Swallowed, the belly and chest glow through the skin at dusk and at night, like a courting Hotasol, lighting the water around a swimmer. The glow can't be put out, and it draws the fish that eat Hotasol, and bigger hunters too.
+Tier IV (Whole Body): The whole body glows yellow for about a day, bright enough to light a boat's deck or the shallows around it. Anything that hunts by sight at night finds the person: every predator in the river follows the glow straight to dinner.
+```
+
+In *Science - Nari Gels.md › Lure Glow Gel › Cost*, in place of "?":
+```
+~6 Pearls for a Tier I dose
+```
+Why ~6: it is written the way Rakuja Gel's is ("~8 Pearls for a Tier I dose", the other gel made for fishing gear), a little below it because its ingredient is cheaper and easier to get: a Hotasol is a 1 to 2 Pearl fish of the lowland rivers that kids catch by the bucket, while the Rakuja vine grows wild only at the foot of Gandew and Fuhrair. If he'd rather keep the two gels level, the line is "~8 Pearls for a Tier I dose". The game's own price is a game rule (P20) and stays in the game repo.
+
+**Deovandski** (2026-12-21, on GitHub pull request #480, word for word)
+> Proposal tracks perfectly with the rules of the world. Basically what I would written down
+
+**Applied**
+- *Science - Nari Gels.md › Lure Glow Gel › Usage:* Tiers II, III and IV as proposed above.
+- *Science - Nari Gels.md › Lure Glow Gel › Cost:* "~6 Pearls for a Tier I dose".
