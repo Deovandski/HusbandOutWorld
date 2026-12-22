@@ -121,7 +121,31 @@
   "Junk & Treasure": "Tralha e tesouro",
   "Fauna": "Fauna",
   "Sanbi Royal": "Sanbi Royal",
-  "mongoloid beast": "besta mongoloide"
+  "mongoloid beast": "besta mongoloide",
+  "Forests (region group)": "Florestas",
+  "Highlands": "Terras altas",
+  "Lowlands": "Terras baixas",
+  "Open Land": "Terra aberta",
+  "Swamps (region group)": "Pântanos",
+  "Land Regions": "Regiões de terra",
+  "Water Regions": "Regiões de água",
+  "Danger types": "Tipos de perigo",
+  "Danger levels (1 Low, 2 Watch out, 3 High)": "1 Baixo, 2 Atenção, 3 Alto",
+  "Watch out (Danger level)": "Atenção",
+  "Hash bands (Most, Often, Sometimes, Rare, Rarest)": "Muitíssimas, Frequentes, Às vezes, Raras, Raríssimas",
+  "Bait": "Isca",
+  "Grubs": "Larvas",
+  "X Fish Roe": "Ova de X (Ova de Sanbi, Ova de Fihi)",
+  "Keeping Fish": "Criação de peixes",
+  "Size in its picture": "Tamanho na imagem",
+  "Area of operation": "Área de atuação",
+  "folded under (a faction)": "ficar sob (os bandidos ficam sob os Beer Balls)",
+  "Lure Glow Gel": "Lure Glow Gel (a nari gel name: kept, like Time Quicken)",
+  "Rakuja Gel": "Gel de Rakuja",
+  "Nica Seeds": "sementes de Nica",
+  "Today's Castle Mood": "O Humor do Castelo Hoje",
+  "Castle moods (Good Mood, Restless, Moody, Bad Mood, Furious)": "Bom Humor, Inquieto, Temperamental, Mau Humor, Furioso",
+  "Tech Specs": "Especificações técnicas"
  },
  "names": {
   "Harry": "Harry",
@@ -148,7 +172,18 @@
   "Wozefaries": "Wozefaries",
   "Ganyrami": "Ganyrami",
   "Soreno": "Soreno",
-  "Ukim": "Ukim"
+  "Ukim": "Ukim",
+  "Byblood": "Byblood",
+  "Bysun": "Bysun",
+  "Sunland": "Sunland",
+  "Woodland": "Woodland",
+  "Whiteland": "Whiteland",
+  "Newland": "Newland",
+  "Midridge": "Midridge",
+  "Endless Forest": "Endless Forest",
+  "Hidden Soreno": "Hidden Soreno",
+  "PPs": "PPs (formerly Pussy Power: the old name stays as written where the text uses it)",
+  "Monica Swarm": "Monica Swarm"
  },
  "landmarks": {
   "Blue Wozen Den": "Toca do Wozen Azul",
@@ -340,7 +375,24 @@
   "West Ground": "Terreno Oeste",
   "North Ground": "Terreno Norte",
   "Pharaohs": "Faraós",
-  "Big Rock": "Pedra Grande"
+  "Big Rock": "Pedra Grande",
+  "Flatland Lakes": "Lagos de Flatland",
+  "Flatland's Oasis": "Oásis de Flatland",
+  "Freeish Lakes": "Lagos de Freeish",
+  "Cruro Forests": "Florestas de Cruro",
+  "Delta Forests": "Florestas do Delta",
+  "Freeish Forests": "Florestas de Freeish",
+  "Sanbi Forests": "Florestas de Sanbi",
+  "Triangle Forests": "Florestas de Triangle",
+  "Fuhrair Mountains": "Montanhas de Fuhrair",
+  "Nari Mountains": "Montanhas Nari",
+  "Buhraies Plains": "Planícies Buhraies",
+  "Lishin Ruins": "Ruínas de Lishin",
+  "Moody Castle": "Castelo Temperamental",
+  "Ganyrami Bay": "Baía de Ganyrami (the water region; the village keeps Ganyrami Bay)",
+  "Lukewarm Buhraies Lake": "Lago Morno Buhraies",
+  "The Gandew desert": "O deserto de Gandew",
+  "The plains": "As planícies"
  },
  "formats": {
   "dates": "994 A.G. Adrian 6th -> 994 A.G. Adrian 6 (month names and A.G./B.G. unchanged; no ordinal suffix)"
@@ -348,6 +400,7 @@
  "notes": {
   "Sanbi shit": "The author's ruling (PR #80): each language keeps whichever form its Phase 1 translation used. 'What in the Sanbi / old Sanbi' is a separate oath: 'Que diabos de Sanbi', 'que diabos de velha Sanbi'.",
   "Lab Soreno": "Deo's ruling on #315: Laboratório Soreno, like the other volume titles.",
-  "landmarks": "Names on the map, in-world books and water regions, as the Portuguese text writes them (#310). Articles agree and contract: do Wozen Morto, na Corredeira de Fost…"
+  "landmarks": "Names on the map, in-world books and water regions, as the Portuguese text writes them (#310). Articles agree and contract: do Wozen Morto, na Corredeira de Fost…",
+  "#459": "Rulings for the 2026-12-22 batch: PPs stays in Latin letters (answer 15); Endless Forest is coined, so it stays as in English here (answer 16); Byblood and Bysun are coined like Waterfall; region words (Forests, Mountains, Lakes, Oasis, Highlands, Lowlands, Open Land, Swamps, Watch out, Grubs) are translated (#310)."
  }
 }
