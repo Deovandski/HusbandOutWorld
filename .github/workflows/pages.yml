@@ -26,9 +26,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
 
@@ -42,7 +42,7 @@ jobs:
         run: python tools/strip_gps.py --check || echo "::warning::Some photos in Legacy/ still carry a location (GPS). Run python tools/strip_gps.py (#156)."
 
       # Web-sized images take a while to make, so keep them between runs.
-      - uses: actions/cache@v6
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .media-cache
           key: media-${{ github.run_id }}
@@ -51,7 +51,7 @@ jobs:
       # Tells the build where the site lives: the root of the custom domain set in Settings > Pages
       # (/HusbandOutWorld on github.io if the domain is ever removed).
       - id: pages
-        uses: actions/configure-pages@v6
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
       - name: Build the site
         run: >
@@ -68,14 +68,14 @@ jobs:
           --summary "$GITHUB_STEP_SUMMARY"
 
       # Each attempt uploads its own package, so "Re-run" never finds two with the same name.
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
           name: github-pages-${{ github.run_attempt }}
           include-hidden-files: true  # keep .nojekyll, as before
 
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
         continue-on-error: true
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
@@ -87,6 +87,6 @@ jobs:
         run: sleep 30
       - id: deployment-retry
         if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
         with:
           artifact_name: github-pages-${{ github.run_attempt }}

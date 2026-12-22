@@ -9,20 +9,22 @@
 
   // ---------- landing page: "Continue" button and read markers
   var cont = document.querySelector('[data-wc-continue]');
+  // its words are in the page (.wc-words), so the translations reach them
+  function word(k) { var el = document.querySelector('.wc-words [data-k="' + k + '"]'); return el ? el.textContent : ''; }
   if (cont) {
     var s = load();
     if (s.last && s.last.url) {
       cont.hidden = false;
       cont.href = BASE + s.last.url + (s.last.slice > 1 ? '#s-' + s.last.slice : '');
-      cont.textContent = 'Continue: ' + s.last.title;
+      cont.textContent = word('continue').replace('{title}', s.last.title);
       var start = document.querySelector('[data-wc-start]');
-      if (start) start.textContent = 'Start from the beginning';
+      if (start) start.textContent = word('restart');
     }
     (s.done || []).forEach(function (u) {
       document.querySelectorAll('.ep-list a.ep-card[href="' + BASE + u + '"]').forEach(function (a) {
         a.classList.add('read');
         var st = document.createElement('span');
-        st.className = 'ep-status'; st.textContent = 'Read';
+        st.className = 'ep-status'; st.textContent = word('read');
         a.querySelector('.ep-text').appendChild(st);
       });
     });

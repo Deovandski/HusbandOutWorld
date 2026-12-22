@@ -54,6 +54,7 @@
     ["Quick check", "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, what every pull request runs"],
     ["Pull request check", "<code translate=\"no\">.github/workflows/check.yml</code>"],
     ["Publish", "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main"],
+    ["Links", "Both checks fail on a link inside the website that leads nowhere (<code translate=\"no\">tools/check_site.py</code>)"],
     ["Tools", "<code translate=\"no\">tools/requirements.txt</code>"]
    ]},
    {"p": "Every pull request runs the build, so a broken page shows up before it is merged, not after. Once the author merges, the full build runs with every picture, checks them, and publishes the site. The live numbers for the build you are reading (its commit, its size) are on <a href=\"/debug/\">Stats for nerds</a>."},
@@ -90,8 +91,8 @@
    ]}},
    {"sheet": [
     ["Code", "<code translate=\"no\">tools/i18n.py</code>"],
-    ["Store", "<code translate=\"no\">content/i18n/<lang>/</code>, one folder per language, with its glossary of names"],
-    ["Banner", "<code translate=\"no\">content/i18n/<lang>/meta.json</code>: AI-translated, from the original works"],
+    ["Store", "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language, with its glossary of names"],
+    ["Banner", "<code translate=\"no\">content/i18n/&lt;lang&gt;/meta.json</code>: AI-translated, from the original works"],
     ["Search engines", "A language version is offered to them once a page is 90% translated"]
    ]},
    {"why": [
@@ -111,6 +112,7 @@
    ]}},
    {"sheet": [
     ["Search index", "<code translate=\"no\">/data/search.json</code>, read by <code translate=\"no\">site/js/app.js</code> in your browser"],
+    ["Each language", "<code translate=\"no\">/data/search.&lt;lang&gt;.json</code>, the same index made from the translations its pages use; a title is found by its English name too"],
     ["Markdown copies", "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages"],
     ["Plain text", "<code translate=\"no\">/llms.txt</code> (the index), <code translate=\"no\">/llms-full.txt</code> (Public) and <code translate=\"no\">/llms-full-bts.txt</code> (everything), also in smaller files by section"],
     ["Left out", "Stats for nerds and the 404 page"]
@@ -147,7 +149,8 @@
     ["Rules", "<code translate=\"no\">content/travel.json</code>, stated in the World Lore's Economy › Travel"],
     ["Roads and places", "<code translate=\"no\">content/world-map.json</code>, never copied"],
     ["Code", "<code translate=\"no\">tools/travel.py</code>, <code translate=\"no\">site/js/travel-planner.js</code>, <code translate=\"no\">site/css/travel-planner.css</code>"],
-    ["Publishes", "<code translate=\"no\">/data/travel.json</code>, <code translate=\"no\">/data/travel-planner.html</code>"]
+    ["Publishes", "<code translate=\"no\">/data/travel.json</code>, <code translate=\"no\">/data/travel-planner.html</code>"],
+    ["Movement", "The trip's lane moves only while the map is on screen, and holds still when the device asks for less motion"]
    ]},
    {"p": "The planner above the Interactive World Map works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed."},
    {"why": [

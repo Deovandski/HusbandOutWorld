@@ -50,6 +50,7 @@ The website is also published in fourteen languages (`/zh/`, `/ja/`, `/pt/`, `/e
 - **Variants:** Simplified Chinese, Brazilian Portuguese, Spain Spanish, Malaysian Malay, Germany German, standard Vietnamese, standard Italian, France French, standard Hindi, standard Indonesian. Arabic is right to left (`dir="rtl"`).
 - **Phases:** 1 = interface, home, About pages, Blog, Webcomic, Gallery, public World Lore; 2 = the novel (one PR per language with all its volumes); 3 = Glossary and Behind The Scenes. Behind The Scenes is translated too.
 - **The banner** on translated pages comes from `content/i18n/<lang>/meta.json`: "AI-Translated to <language> from Original works by Deovandski and Mitsukiven/Feiourm".
+- **Search in each language:** the build makes `/data/search.<lang>.json` from the same translations (`search_plan()` and `translate_search()` in tools/i18n.py), so there is nothing extra to translate. Words a script shows are written in the page's markup, never in the script, so the translations reach them.
 - A language version is offered to search engines and the browser-language auto-select only once a page is 90% translated (`INDEX_COVERAGE` in tools/i18n.py).
 
 ## Building

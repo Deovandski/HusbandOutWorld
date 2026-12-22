@@ -104,26 +104,48 @@
     var data = null;
     var q0 = new URLSearchParams(location.search).get('q') || '';
     box.value = q0;
-    fetch(BASE + '/data/search.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) { data = d; run(); });
-    box.addEventListener('input', run);
+    // Its words are in the page (.search-words), so the translations reach them.
+    var word = function (k) { var el = document.querySelector('.search-words [data-k="' + k + '"]'); return el ? el.textContent : ''; };
+    var get = function (name) { return fetch(BASE + '/data/' + name, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); };
+    var loading = null, failed = false;
+    var load = function () {   // the index in this page's language, or the English one
+      if (loading) return;
+      failed = false;
+      loading = (LANG ? get('search.' + LANG + '.json').catch(function () { return get('search.json'); }) : get('search.json'))
+        .then(function (d) { data = d; }, function () { failed = true; loading = null; }).then(run);
+    };
+    load();
+    box.addEventListener('input', function () { load(); run(); });
     document.addEventListener('modechange', run);
     function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    // About 220 letters of the text around the first word found in it ('' when none is).
+    function preview(text, words) {
+      var low = text.toLowerCase(), at = -1;
+      words.forEach(function (w) { var i = low.indexOf(w); if (i >= 0 && (at < 0 || i < at)) at = i; });
+      if (at < 0) return '';
+      var from = at < 160 ? 0 : text.lastIndexOf(' ', at - 60) + 1 || at - 60;
+      return (from ? '…' : '') + text.slice(from, from + 220) + (from + 220 < text.length ? '…' : '');
+    }
     function run() {
-      if (!data) return;
+      if (!data) {
+        list.innerHTML = '';
+        if (failed) { var no = document.createElement('li'); no.className = 'muted'; no.textContent = word('failed'); list.appendChild(no); }
+        return;
+      }
       var q = box.value.trim().toLowerCase();
       var bts = root.dataset.mode === 'bts';
       list.innerHTML = '';
-      if (q.length < 2) return;
+      if (q.length < (/[^\u0000-\u2fff]/.test(q) ? 1 : 2)) return;   // one Chinese, Japanese or Korean character can be a word
       var words = q.split(/\s+/);
       var hits = [];
       data.forEach(function (it) {
         if (it.b && !bts) return;
-        var title = (it.t || '').toLowerCase();
+        var title = ((it.t || '') + (it.e ? ' ' + it.e : '')).toLowerCase();   // e: its English title, on a translated page
         var text = ((it.x || '') + ' ' + (bts ? it.xb || '' : '')).toLowerCase();
         var score = 0;
         for (var i = 0; i < words.length; i++) {
           var w = words[i];
-          if (title.indexOf(w) >= 0) score += title === q ? 20 : 6;
+          if (title.indexOf(w) >= 0) score += (it.t || '').toLowerCase() === q || (it.e || '').toLowerCase() === q ? 20 : 6;
           else if (text.indexOf(w) >= 0) score += 1;
           else return;
         }
@@ -133,12 +155,12 @@
       hits.slice(0, 60).forEach(function (h) {
         var it = h[1];
         var li = document.createElement('li');
-        var snippet = it.x || (bts ? it.xb : '') || '';
+        var snippet = preview(it.x || '', words) || (bts && preview(it.xb || '', words)) || (it.x || (bts ? it.xb : '') || '').slice(0, 220);
         li.innerHTML = '<a href="' + esc(BASE + LP + it.u) + '">' + esc(it.t) + '</a> <span class="sr-sec">' + esc(it.s) + '</span>' +
-          (it.b ? '<span class="sr-bts">Behind the Scenes</span>' : '') + '<br><span class="muted">' + esc(snippet.slice(0, 220)) + '</span>';
+          (it.b ? '<span class="sr-bts">' + esc(word('bts')) + '</span>' : '') + '<br><span class="muted">' + esc(snippet) + '</span>';
         list.appendChild(li);
       });
-      if (!hits.length) list.innerHTML = '<li class="muted">No matches' + (bts ? '' : ' in Public pages') + '.</li>';
+      if (!hits.length) { var li = document.createElement('li'); li.className = 'muted'; li.textContent = word(bts ? 'none' : 'nonePublic'); list.appendChild(li); }
     }
   }
 })();

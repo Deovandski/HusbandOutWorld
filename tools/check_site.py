@@ -1,17 +1,19 @@
 """Check a built site: every picture shows, and how big the site is.
 
 Usage:
-    python tools/check_site.py _site [--base-path /HusbandOutWorld] [--summary FILE]
+    python tools/check_site.py _site [--base-path /HusbandOutWorld] [--summary FILE] [--no-images]
 
 - Reads every .html page in the folder and checks that each local picture it
   uses (<img src/srcset>, <source>, <video poster>, data-full, and links
   straight to an image file) is in the folder. Missing pictures fail the check.
-- Other local links that lead nowhere are counted and listed, but don't fail it.
+- Checks every other local link too: one that leads nowhere fails the check.
+- --no-images is for a build made with --no-images (every pull request): it has no pictures or
+  recordings (/media/), so only the other links are checked.
 - Prints the site's size by kind of file and by top folder, against GitHub
   Pages' 1 GB limit. --summary appends the same report as Markdown (in the
   workflow this is $GITHUB_STEP_SUMMARY, shown on the run's page).
 
-Exit code 1 when a picture is missing or the site is over 1 GB.
+Exit code 1 when a picture is missing, a link leads nowhere or the site is over 1 GB.
 """
 import argparse
 import collections
@@ -78,6 +80,7 @@ def main():
     ap.add_argument('site')
     ap.add_argument('--base-path', default='')
     ap.add_argument('--summary')
+    ap.add_argument('--no-images', action='store_true')
     args = ap.parse_args()
     root, base = os.path.abspath(args.site), args.base_path.rstrip('/')
 
@@ -103,7 +106,7 @@ def main():
         with open(page, encoding='utf-8') as fh:
             r.feed(fh.read())
         rel_page = os.path.relpath(page, root)
-        for url in r.pictures:
+        for url in () if args.no_images else r.pictures:
             t = local_target(root, page, url, base)
             if t:
                 checked += 1
@@ -111,6 +114,8 @@ def main():
                     missing[url].add(rel_page)
         for url in r.links:
             t = local_target(root, page, url, base)
+            if args.no_images and t and os.path.relpath(t, root).split(os.sep)[0] == 'media':
+                continue
             if t and not os.path.isfile(t):
                 dead[url].add(rel_page)
 
@@ -135,7 +140,7 @@ def main():
     if args.summary:
         with open(args.summary, 'a', encoding='utf-8') as fh:
             fh.write(report)
-    return 1 if missing or total > PAGES_LIMIT else 0
+    return 1 if missing or dead or total > PAGES_LIMIT else 0
 
 
 if __name__ == '__main__':
