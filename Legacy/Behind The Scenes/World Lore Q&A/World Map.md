@@ -56,6 +56,8 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M26 | The lands the lanes off the map lead to, and new lanes to Woodland and Sunland | Applied; the new lanes' circle counts are his to rule |
 | M27 | Byblood and Bysun, Sweetlake's two villages by the shore | Applied; Byblood's boat crossing (2 circles) is the AI's drawing, his to rule |
 | M28 | Three new roads: Saltwater to circle 193, Ganyrami Bay to Sanbi by sea, and Sundeath to Midridge | Applied; counts confirmed. The follow-up's sea roads from Ganyrami and Cliffbay are the AI's drawing, his to rule |
+| M29 | The desert's edge, and the Cliffbay roads confirmed | Applied |
+| M30 | A lake route from circle 35 to circle 36 over the Tolerideme Sea | Applied; the circles (324 to 328) and the count are the AI's drawing, his to rule |
 
 ---
 
@@ -840,3 +842,20 @@ The AI asked (2026-12-22, the project chat):
 - Circle 183 (Sundeath toward Sweetlake and Blood, after 175) was not in his list, so it stays yellow and out of the zone.
 - The encounter table: the Vraki West March campaign gives the desert's edge a table of its own (The Desert's Edge, from the Gandew Desert's and the Freeish Forests' rows that fit the edge) and rolls it on every circle of the zone, whatever the road's own table. Sundeath to Midridge takes it as its table. Sinoi the Fisherman follows the campaign.
 - `decided`: his rulings.
+
+---
+
+## M30. A lake route from circle 35 to circle 36
+
+**His words** (2026-12-22, in the chat, word for word):
+> Also connect circle 35 to 36 as a new sea route
+
+and right after:
+> *lake route.
+
+**Applied**
+- Circle 35 is the last circle of the Forway to Bahyum road, by Bahyum, on the Tolerideme Sea's west shore. Circle 36 is the first of the Tolerideme to Waterfall lane, on the islands south of Tolerideme. A straight line between them crosses the island in the middle, so the new circles go round its north side, over open water: 324 (2054, 354), 325 (2101, 318), 326 (2144, 278), 327 (2190, 282) and 328 (2226, 326), each touching the next.
+- The Tolerideme Sea is a lake ("Not really a sea, but a sea in name", W1), so this is a lake route. The map file has no lake route type of its own yet: it is a deep blue waterway like every other (M24), and the road's look says it is a lake route.
+- A road needs a place at each end (M28), so it is listed as **Bahyum to Waterfall**, going on down the Tolerideme to Waterfall lane: 35, 324, 325, 326, 327, 328, 36, 54, 61, **9 circles**, in the Buhraies Plains table like the other roads of the plateau.
+- `danger` › circles: each new circle takes the bandits and nature levels of circles 35 and 36 (bandits 2, nature 1).
+- `decided`: his request. The circles' spots, the count and the road's ends are the AI's drawing and his to rule, in `questions`.
