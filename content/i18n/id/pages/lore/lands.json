@@ -7,6 +7,10 @@
   "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
   "t": "<strong>Laut Whiteland</strong>: Laut terbuka di selatan, menuju kutub."
  },
+ "03ec7afb361f": {
+  "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n<li><strong>On land</strong>: a place takes the band of the water nearest to it, measured over land.\n<ul>\n<li>Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too.</li>\n<li>Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues.</li>\n<li>Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too.</li>\n</ul>\n</li>\n</ul>\n",
+  "t": "<strong>Pita Hash</strong>: seberapa umum mutasi Hash di setiap perairan, dari 1 (paling banyak) sampai 5 (paling jarang). Makin jauh dari Hifuna makin jarang, dan batu fost di dalam air menekannya lebih rendah lagi di Laut Tolerideme, Arus Fost, Teluk Sanbi, dan Lengan Aldemeri.\n<ul>\n<li><strong>1, Paling banyak</strong>: Danau-danau Hifuna, Perairan Buruk.</li>\n<li><strong>2, Sering</strong>: Danau Hangat, Rawa Cruro, Lengan Timur.</li>\n<li><strong>3, Kadang-kadang</strong>: Laut Tolerideme, Perairan Bercabang, Penyeberangan Newland.</li>\n<li><strong>4, Jarang</strong>: Delta Bersama, Kolam Midridge, Danau-danau Flatland, Danau Mendidih, Teluk Sanbi, Lengan Aldemeri, Perairan Tengah, Muara Delta, Selat Otherside, Perairan Kabut.</li>\n<li><strong>5, Paling jarang</strong>: Arus Fost, Teluk Freeish, Danau-danau Blood, Sweetlake, Ganyrami Bay, Perairan Badai, Laut Whiteland.</li>\n<li><strong>Di darat</strong>: sebuah tempat mengambil pita perairan yang paling dekat dengannya, diukur lewat darat.\n<ul>\n<li>Satu-satunya perbedaan di sini adalah Tolerideme, tempat tebingnya yang masif tepat di dekat Hifuna berfungsi sebagai tembok raksasa, jadi tidak ada pita Hash yang bertahap melainkan pemisahan yang lebih tegas. Kaki pegunungan juga berfungsi sebagai penghalang alami.</li>\n<li>Fuhrair ada di pita 2, karena tidak dipengaruhi langsung oleh Hifuna, melainkan punya masalah Hash-nya sendiri.</li>\n<li>Di dekat Forway dan jalan-jalannya pita ini dijaga lebih rendah: itulah pusat Pengawal Forway dan para petualang, dan keadaan dikendalikan dengan pengawasan ketat dari Forway. Cruro sangat teritorial, jadi di sekitar Cruro dan Aldemeri juga lebih rendah.</li>\n</ul>\n</li>\n</ul>"
+ },
  "04aaf03148bf": {
   "en": "Created by the Buhraies to change the island's climate and keep the Lishies at bay (which didn't work in the long run).",
   "t": "Diciptakan para Buhraies untuk mengubah iklim pulau dan menjauhkan para Lishies (yang tidak berhasil dalam jangka panjang)."
@@ -27,6 +31,10 @@
   "en": "<strong>Depth</strong>: every water has up to four layers a fish can live in.\n<ul>\n<li><strong>Shore</strong>: Docks, banks, rocks, river mouths.</li>\n<li><strong>Shallows</strong>: Bays and near the coast: the pale blue on the map.</li>\n<li><strong>Open water</strong>: Away from land: the mid blue.</li>\n<li><strong>The Deep</strong>: The dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing.</li>\n</ul>\n",
   "t": "<strong>Kedalaman</strong>: setiap perairan punya sampai empat lapisan tempat ikan bisa hidup.\n<ul>\n<li><strong>Pantai</strong>: Dermaga, tepian, bebatuan, muara sungai.</li>\n<li><strong>Perairan dangkal</strong>: Teluk dan dekat pantai: biru muda di peta.</li>\n<li><strong>Perairan terbuka</strong>: Jauh dari daratan: biru sedang.</li>\n<li><strong>The Deep</strong>: Palung biru tua: tengah Perairan Tengah, Selat Otherside, Penyeberangan Newland.</li>\n</ul>"
  },
+ "1424e5e46c1e": {
+  "en": "Sunland",
+  "t": "Sunland"
+ },
  "1581decf96dc": {
   "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. The radiation poisoning also leeched into the ocean, mostly to the right (east) of Hifuna, and spread through the ecosystem over time; nothing controls who goes in or out of Hifuna (see Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>). It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
   "t": "Sekitar 5.215 B.G., para Finaies mengorbankan diri untuk menciptakan penghalang antara benua utara dan selatan: Hifuna. Sisa-sisa radioaktif meresap ke ekosistem setempat, mengubah DNA spesies dan membuat kehidupan setempat jauh lebih agresif dan tidak layak dimakan. Keracunan radiasi juga merembes ke laut, sebagian besar ke sebelah kanan (timur) Hifuna, dan menyebar ke seluruh ekosistem seiring waktu; tidak ada yang mengendalikan siapa yang keluar-masuk Hifuna (Lihat Hash {X} di <a href=\"/lore/beasts/\">Makhluk Buas</a>). Di sinilah juga batu Walking Heart terbentuk: batu teradiasi yang bercampur di Hifuna, yang ditemukan para Buhraies sekitar 2.450 B.G."
@@ -39,21 +47,29 @@
   "en": "<strong>Newland Crossing</strong>: The open ocean east, toward Newland.",
   "t": "<strong>Penyeberangan Newland</strong>: Samudra terbuka di timur, menuju Newland."
  },
+ "166d97b12778": {
+  "en": "<strong>Cruro Swamps:</strong> the swamps and their banks, from Sanbi to Tastyleaf: the land around the water region of the same name.",
+  "t": "<strong>Rawa Cruro:</strong> rawa dan tepiannya, dari Sanbi ke Tastyleaf: tanah di sekitar wilayah perairan yang bernama sama."
+ },
  "183d09f04d3f": {
   "en": "The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers.",
   "t": "Tempat singgah di jalan-jalan gurun antara Gandew, Flatland, dan Sundeath: tujuh menara."
+ },
+ "1890df49e56c": {
+  "en": "<strong>Delta Forests:</strong> nearest Deltacross and the Shared Delta.",
+  "t": "<strong>Hutan Delta:</strong> paling dekat dengan Deltacross dan Delta Bersama."
  },
  "1c8d313e0e0d": {
   "en": "The lakes, rivers, bays and seas of the map, each with its own name. The Interactive World Map shows where each one lies.",
   "t": "Danau, sungai, teluk, dan laut di peta, masing-masing dengan namanya. Peta Dunia Interaktif menunjukkan letak masing-masing."
  },
- "1f5f1ae20689": {
-  "en": "Snow Houses",
-  "t": "Rumah Salju"
- },
  "212324c1037c": {
   "en": "The land of big mammals, with tons of resources to explore and things to eat. Giant sloths rule the place as the de facto kings of the land.",
   "t": "Negeri mamalia besar, dengan banyak sekali sumber daya untuk dijelajahi dan makanan untuk dimakan. Kungkang raksasa menguasai tempat itu sebagai raja-raja de facto negeri itu."
+ },
+ "21a9bfa28777": {
+  "en": "16 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "16 entri lagi di halaman ini hanya ada di <button class=\"linklike\" data-go-bts>Di Balik Layar</button>."
  },
  "24047948dc2e": {
   "en": "Buhraies Plains",
@@ -75,33 +91,41 @@
   "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "<strong>Teluk Sanbi</strong>: Di depan Sanbi, dari Northpoint melewati Saltwater sampai Fastwater, dan teluk kecil yang naik ke Fostwater."
  },
- "2f1983f64283": {
-  "en": "A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.",
-  "t": "Tempat tidur tingkat Pearl (hostel atau hotel murah). Salah satu rumah salju lama, masuknya lewat terowongan. Tempat kuno yang nyaman untuk menginap. Lebih mirip penanda dan tempat tidur yang dipakai orang di perjalanan, seperti titik-titik di Everest yang dikenal semua pendaki."
- },
  "3696a9c63511": {
   "en": "Behind the Scenes · full notes",
   "t": "Di Balik Layar · catatan lengkap"
  },
- "383b4d18ef4d": {
-  "en": "<strong>Cruro Swamps</strong>: The swamps and channels of the Cruro lands, from Sanbi to Tastyleaf.",
-  "t": "<strong>Rawa Cruro</strong>: Rawa dan kanal di tanah Cruro, dari Sanbi ke Tastyleaf."
+ "36c5e959a7e9": {
+  "en": "<strong>Nari Mountains:</strong> the mountains between Blood and Freeish.",
+  "t": "<strong>Pegunungan Nari:</strong> pegunungan di antara Blood dan Freeish."
  },
- "38fa4f6d34b3": {
-  "en": "<strong>Lishin Ruins:</strong> the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.",
-  "t": "<strong>Reruntuhan Lishin:</strong> sisa-sisa kota kuno bangsa Lishies, nyaris tak ada lagi yang bisa dilihat. Kini cuma jadi patokan orang mencari jalan, biasanya sambil waspada terhadap bandit yang bersembunyi di dalamnya untuk menerkam para pelancong. Kebanyakan barang kuno yang tersebar di tanah sekitar Forway; orang melihatnya saat datang dan pergi."
+ "372442fae15b": {
+  "en": "<strong>Sanbi Forests:</strong> nearest Sanbi, as Deovandski drew it.",
+  "t": "<strong>Hutan Sanbi:</strong> paling dekat dengan Sanbi, seperti yang digambar Deovandski."
+ },
+ "373523d40027": {
+  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, toward Sundeath.",
+  "t": "<strong>Kolam Midridge</strong>: Kolam-kolam tempat gurun bertemu pepohonan, ke arah Sundeath."
+ },
+ "38b4102782f7": {
+  "en": "<strong>Lowlands:</strong> all the land below Tolerideme's cliffs, as opposed to the plateau, the desert included; not the mountains or Hifuna.",
+  "t": "<strong>Dataran Rendah:</strong> semua tanah di bawah tebing Tolerideme, berlawanan dengan plato, termasuk gurun; bukan pegunungan atau Hifuna."
  },
  "39d669496c1e": {
   "en": "The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas (hidden, so they're not on the World Map).",
   "t": "Peradaban Fuhraies terbesar, kini nyaris ditinggalkan: terlalu dingin dan terlalu tinggi bagi kebanyakan orang, tapi sebagian masih nekat masuk demi bahayanya dan barang berharga yang tergeletak di sana. Forway telah mengirim tim pencari untuk mengumpulkan lebih banyak informasi, dan stasiun ilmiah tersembunyi tersebar di beberapa area (tersembunyi, jadi tidak ada di Peta Dunia)."
  },
- "39ec4ee5ade5": {
-  "en": "About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.",
-  "t": "Sekitar 2.500 orang memang tinggal di sana. Entah mana yang lebih buruk: dingin membeku Fuhrair tanpa bahaya binatang buas, atau cuaca enak tapi binatang buas Hifuna di mana-mana. Pilih sendiri racunmu, dan rupanya cukup banyak orang yang lebih memilih dingin membeku. Tidak semua orang di Fuhrair penjahat, tapi jelas ada korelasi yang kuat. Tidak ada kedutaan; yang dipakai para humanoid ada di Old Fuhrair."
+ "3a4385af84b2": {
+  "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
+  "t": "Kastil yang Moody adalah nama lain Kastil Bahyum; bandit-banditnya bernaung di bawah Wood People. Kastil raksasa yang runtuh, tempat favorit petualang, bandit, dan peneliti untuk dijelajahi. Ada banyak sekali musuh untuk dilawan, dan sesekali seseorang menemukan ruangan baru yang siap dijarah. Seolah-olah kastil itu sendiri masih hidup. Di desa, papan pantauan diperbarui setiap hari tentang suasana hati kastil itu (lihat Walking Heart Stone di bawah Sumber Daya Alam &amp; Buatan):"
  },
  "3e3eae749772": {
   "en": "A piece of land west of Sweetlake: a densely populated forest. Loads of Trunk People (see Beasts) are found here; they seem to grow more active the farther southwest you go, almost as if they'd been trained to keep humans out. Large flowers grow here too.",
   "t": "Sebidang tanah di barat Sweetlake: hutan yang padat penghuni. Banyak sekali Trunk People (lihat Makhluk Buas) ditemukan di sini; mereka tampaknya makin aktif makin jauh ke barat daya, nyaris seolah mereka dilatih untuk menjauhkan manusia. Bunga-bunga besar juga tumbuh di sini."
+ },
+ "413481bac428": {
+  "en": "Highlands:",
+  "t": "Dataran Tinggi:"
  },
  "4206bf1e1515": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland…",
@@ -110,6 +134,10 @@
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
   "t": "<strong>Perairan Buruk</strong>: Samudra di sebelah kanan Hifuna."
+ },
+ "487d17dbc538": {
+  "en": "<strong>Cruro Forests:</strong> the wooded lower land nearest Cruro.",
+  "t": "<strong>Hutan Cruro:</strong> dataran rendah berhutan yang paling dekat dengan Cruro."
  },
  "48e8912d9973": {
   "en": "Points Of Interests",
@@ -127,13 +155,21 @@
   "en": "In the mountains around Blood City (see Nari Worms for their history, and Blood City for more). Some humans come here to mine other minerals, but they have to be careful: too much noise irritates the worms and causes tremors.",
   "t": "Di pegunungan sekitar Blood City (lihat Nari Worm untuk sejarahnya, dan Blood City untuk selengkapnya). Sebagian manusia datang ke sini untuk menambang mineral lain, tapi mereka harus berhati-hati: terlalu banyak suara membuat cacing-cacing itu jengkel dan menyebabkan getaran."
  },
- "4bdc521e2079": {
-  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, toward Sundeath, and in Flatland's oasis.",
-  "t": "<strong>Kolam Midridge</strong>: Kolam-kolam tempat gurun bertemu pepohonan, ke arah Sundeath, dan di oasis Flatland."
+ "4b87692a8796": {
+  "en": "<strong>Freeish Forests:</strong> nearest Freeish (not the small band near Sundeath).",
+  "t": "<strong>Hutan Freeish:</strong> paling dekat dengan Freeish (bukan jalur kecil dekat Sundeath)."
  },
  "4cdcf0eff821": {
   "en": "Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks.\n<ul>\n<li>Forway's and Gandew's markets pay the most for a shiny fish, for the looks, and Freeish's pay more too, if less. Everywhere else it sells like any other fish. Cruros dislike them, and would rather have a Hash fish.\n<ul>\n<li>Roughly, depending on several factors: about 1 fish in 4 from Fost Run is shiny; Forway and Gandew pay double for one, Freeish one and a half times; a Cruro counts one at about a quarter of a plain fish.</li>\n</ul>\n</li>\n</ul>\n",
   "t": "Ikan di Arus Fost tumbuh menjadi versi diri yang lebih berkilau. Hanya teksturnya yang lebih berkilau, tapi tidak memengaruhi tekstur atau dagingnya. Sebagian pedagang dan orang lebih menyukainya semata-mata demi tampilannya.\n<ul>\n<li>Pasar Forway dan Gandew membayar paling tinggi untuk ikan berkilau, demi tampilannya, dan pasar Freeish juga membayar lebih, meski lebih sedikit. Di tempat lain ikan ini laku seperti ikan biasa. Cruro tidak suka, dan lebih memilih ikan Hash.\n<ul>\n<li>Kira-kira, tergantung beberapa faktor: sekitar 1 dari 4 ikan dari Arus Fost berkilau; Forway dan Gandew membayar dua kali lipat, Freeish satu setengah kali; seorang Cruro menghitung seekor kira-kira seperempat ikan biasa.</li>\n</ul>\n</li>\n</ul>"
+ },
+ "4e0a03668d63": {
+  "en": "<strong>Lishin Ruins:</strong> the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers: mostly the Blue Wozens, with smaller factions too, Black Magina and the Bagarisa Brothers among them, and the PPs appear there too. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.",
+  "t": "<strong>Reruntuhan Lishin:</strong> sisa-sisa kota kuno bangsa Lishies, nyaris tak ada lagi yang bisa dilihat. Kini cuma jadi patokan orang mencari jalan, biasanya sambil waspada terhadap bandit yang bersembunyi di dalamnya untuk menerkam para pelancong: kebanyakan Blue Wozens, dengan faksi-faksi yang lebih kecil juga, di antaranya Black Magina dan Bagarisa Brothers, dan PPs juga muncul di sana. Kebanyakan barang kuno yang tersebar di tanah sekitar Forway; orang melihatnya saat keluar masuk."
+ },
+ "4ebb26780eea": {
+  "en": "<strong>Flatland's Oasis:</strong> the green land inside the desert, west of Flatland.",
+  "t": "<strong>Oasis Flatland:</strong> tanah hijau di dalam gurun, di barat Flatland."
  },
  "4ec16ab22d74": {
   "en": "Lands",
@@ -143,6 +179,10 @@
   "en": "No Door Lodge",
   "t": "Pondokan Tanpa Pintu"
  },
+ "507182573776": {
+  "en": "Open Land:",
+  "t": "Lahan Terbuka:"
+ },
  "507a1998057b": {
   "en": "A place to sleep at amethyst level (average lodging). In the nearby village. On a day the Moody Castle is in a bad mood, it's shut down.",
   "t": "Tempat tidur tingkat Amethyst (penginapan biasa). Di desa terdekat. Di hari Kastil yang Moody sedang buruk suasana hatinya, tempat ini tutup."
@@ -150,6 +190,10 @@
  "520c94182da2": {
   "en": "Visual reference:",
   "t": "Referensi visual:"
+ },
+ "525b49a7aa79": {
+  "en": "<strong>Buhraies Plains:</strong> the plateau inside Tolerideme's cliffs.",
+  "t": "<strong>Buhraies Plains:</strong> plato di dalam tebing Tolerideme."
  },
  "5412d890e145": {
   "en": "Buhraies Plains South Dip",
@@ -167,6 +211,10 @@
   "en": "Hifuna",
   "t": "Hifuna"
  },
+ "5c2ba6b0c48e": {
+  "en": "<strong>Fuhrair Mountains:</strong> the mountains by the desert, with the strips by Fuhrair and Old Fuhrair and the Flatland pass. Not to be confused with Fuhrair, the place.",
+  "t": "<strong>Pegunungan Fuhrair:</strong> pegunungan di tepi gurun, dengan jalur dekat Fuhrair dan Old Fuhrair dan celah Flatland. Jangan tertukar dengan Fuhrair, tempatnya."
+ },
  "5c8f17d1827b": {
   "en": "One of the first roads was built up the South Dip into Tolerideme. In 572 A.G., Tolerideme blew the road up after losing too many men in the war against Sanbi.",
   "t": "Salah satu jalan pertama dibangun mendaki South Dip ke Tolerideme. Pada 572 A.G., Tolerideme meledakkan jalan itu setelah kehilangan terlalu banyak orang dalam perang melawan Sanbi."
@@ -179,17 +227,21 @@
   "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
   "t": "<strong>Laut Tolerideme</strong>: Danau-danau di puncak Buhraies Plains, setinggi 2 km, di sekitar Tolerideme dan Wingarest. Bukan laut sungguhan, hanya laut di nama."
  },
- "5e977000c556": {
-  "en": "<strong>Lukewarm Lake</strong>: Between Flatland and Bahyum; its north end meets Fuhrair and Hifuna.",
-  "t": "<strong>Danau Hangat</strong>: Di antara Flatland dan Bahyum; ujung utaranya bertemu Fuhrair dan Hifuna."
- },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
   "t": "Penginapan Lumbung Terbakar Dua"
  },
+ "61db24c485c9": {
+  "en": "Public text: Website Description in Legacy/Behind The Scenes/World Lore/Land.md",
+  "t": "Teks publik: Website Description di Legacy/Behind The Scenes/World Lore/Land.md"
+ },
  "61f2901031be": {
   "en": "The Buhraies took earth from here to build up the Buhraies Plains, and made an underground structure that pipes the lake's water into Wingarest. Also known as Lukewarm Lake, Buhraies Lake or Buhraies Lukewarm Lake. Known for its Fihi, which developed a taste for human flesh.",
   "t": "Para Buhraies mengambil tanah dari sini untuk membangun Buhraies Plains, dan membuat struktur bawah tanah yang mengalirkan air danau ke Wingarest. Juga dikenal sebagai Danau Hangat, Buhraies Lake, atau Buhraies Danau Hangat. Terkenal karena Fihi-nya, yang jadi doyan daging manusia."
+ },
+ "63af990b501d": {
+  "en": "<strong>Endless Forest:</strong> nearest Endlessfog; the name refers to the Endlessfog forest.",
+  "t": "<strong>Endless Forest:</strong> paling dekat dengan Endlessfog; namanya merujuk pada hutan Endlessfog."
  },
  "6646dfd846ca": {
   "en": "Fuhrair",
@@ -202,6 +254,10 @@
  "6af306bcf4c1": {
   "en": "Forway's own fishing is the shore at Forway's lighthouse, on Midwater.",
   "t": "Tempat memancing Forway sendiri adalah pantai di mercusuar Forway, di Perairan Tengah."
+ },
+ "6d526922c497": {
+  "en": "Land Regions",
+  "t": "Kawasan Darat"
  },
  "6e8f5967bab6": {
   "en": "An island with several Sweet Sting nests: extremely dangerous unless you're properly equipped (dressed in a Sweet Sting costume). Big flowers that evolved alongside the Sweet Sting live there.",
@@ -235,6 +291,10 @@
   "en": "Sunpathing",
   "t": "Sunpathing"
  },
+ "7555a6fb22ad": {
+  "en": "About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair, where the beasts keep to the cold as if guarding something, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.",
+  "t": "Sekitar 2.500 orang memang tinggal di sana. Entah mana yang lebih buruk: dingin membeku Fuhrair, tempat makhluk buas bertahan di dingin seolah menjaga sesuatu, atau cuaca bagus tapi dikelilingi makhluk buas Hifuna. Pilih racunmu, dan rupanya cukup banyak orang lebih memilih dingin membeku. Tidak semua orang di Fuhrair penjahat, tapi jelas ada korelasi yang kuat. Tidak ada kedutaan; Old Fuhrair yang dipakai para humanoid."
+ },
  "790ff2fb486d": {
   "en": "<strong>Cruro Swamps</strong>: The swamps and channels of the Cruro lands, toward Sanbi and up to Tastyleaf.",
   "t": "<strong>Rawa Cruro</strong>: Rawa dan kanal di tanah Cruro, ke arah Sanbi dan sampai ke Tastyleaf."
@@ -243,21 +303,9 @@
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>",
   "t": "Sumber: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>"
  },
- "7be7eba822b4": {
-  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, near Sundeath and in Flatland's oasis.",
-  "t": "<strong>Kolam Midridge</strong>: Kolam-kolam tempat gurun bertemu pepohonan, dekat Sundeath dan di oasis Flatland."
- },
  "7cad4bfebeed": {
   "en": "<strong>Lukewarm Lake</strong>: Between Flatland and Bahyum; its north end reaches toward Fuhrair and Hifuna.",
   "t": "<strong>Danau Hangat</strong>: Di antara Flatland dan Bahyum; ujung utaranya menjangkau ke arah Fuhrair dan Hifuna."
- },
- "7d31a36da82c": {
-  "en": "<strong>Freeish Bay</strong>: The rivers around Freeish, down to the coast.",
-  "t": "<strong>Teluk Freeish</strong>: Sungai-sungai di sekitar Freeish, turun sampai ke pantai."
- },
- "7ec2ebb7ad38": {
-  "en": "The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.",
-  "t": "Peradaban Fuhraies terbesar, kini nyaris ditinggalkan: terlalu dingin dan terlalu tinggi bagi kebanyakan orang, tapi sebagian masih nekat masuk demi bahayanya dan barang berharga yang tergeletak di sana. Forway telah mengirim tim pencari untuk mengumpulkan lebih banyak informasi, dan stasiun ilmiah tersembunyi tersebar di beberapa area."
  },
  "80dd19dce907": {
   "en": "<strong>Fost Run</strong>: The river from the fall at Waterfall down to Fostwater's harbor.",
@@ -266,6 +314,10 @@
  "82aae5e9862d": {
   "en": "The Buhraies built Bahyum as their biggest research station ever (about 1,500 to 855 B.G.), trying to create an automated army factory, but they struggled to control it: it always had a life of its own. Around 855 B.G., a coordinated attack by the Lishies and the Naked Bruntos (humans), plus sabotage inside the castle, put the Buhraies in a pinch. Now a moody castle is basically all that remains, after Wood People and humans destroyed or ransacked most things. A nearby village of the same name exists thanks to the flow of adventurers.",
   "t": "Para Buhraies membangun Bahyum sebagai stasiun riset terbesar mereka (sekitar 1.500 sampai 855 B.G.), berusaha menciptakan pabrik pasukan otomatis, tapi mereka kesulitan mengendalikannya: pabrik itu selalu punya kehendaknya sendiri. Sekitar 855 B.G., serangan terkoordinasi oleh para Lishies dan Naked Bruntos (manusia), ditambah sabotase di dalam kastil, membuat para Buhraies terdesak. Kini kastil yang moody pada dasarnya satu-satunya yang tersisa, setelah Wood People dan manusia menghancurkan atau menjarah sebagian besar isinya. Ada desa di dekatnya dengan nama yang sama berkat arus petualang."
+ },
+ "82e485a453c4": {
+  "en": "<strong>Midridge:</strong> the land in between, where the desert meets the trees, by Sundeath. Not to be confused with Midridge, the village north-west of Freeish.",
+  "t": "<strong>Midridge:</strong> tanah di antaranya, tempat gurun bertemu pepohonan, dekat Sundeath. Jangan tertukar dengan Midridge, desa di barat laut Freeish."
  },
  "8377970d1782": {
   "en": "Around 3,150 B.G., the Great Sea War destroyed part of it: the East Dip lost the most land in that invasion, and the later repairs, by a different generation, didn't match the original ratios and practices. Around 1,650 B.G., the Naked Bruntos made it crumble, and Wood People fell and slowly began to spread. The humans the Buhraies brought onto the plains later found their way out through the unstable East Dip. Like this, but much bigger and taller:",
@@ -283,17 +335,17 @@
   "en": "Lands · #HusbandOutWorld",
   "t": "Wilayah · #HusbandOutWorld"
  },
+ "87e844afc853": {
+  "en": "<strong>Forests:</strong> the wooded lower land, split into seven forests, each the wooded land nearest the place it's named after, measured over land.",
+  "t": "<strong>Hutan:</strong> dataran rendah berhutan, terbagi menjadi tujuh hutan, masing-masing tanah berhutan yang paling dekat dengan tempat yang menjadi namanya, diukur lewat darat."
+ },
  "898bb3b935b5": {
   "en": "<strong>Shore Cast Inn:</strong> a road inn on the lake shore, along the road from Forway, at road circle 69. Guests fish from the shore, and yes, the Fihi has taken someone nearby. The hotel has houses above the water, so you can fish from your room.",
   "t": "<strong>Penginapan Lempar dari Tepi:</strong> penginapan pinggir jalan di tepi danau, di sepanjang jalan dari Forway, di lingkaran jalan 69. Tamu memancing dari tepi, dan ya, Fihi pernah menyambar seseorang di dekat sana. Hotel ini punya rumah di atas air, jadi kamu bisa memancing dari kamarmu."
  },
- "89b376914464": {
-  "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n</ul>\n",
-  "t": "<strong>Pita Hash</strong>: seberapa umum mutasi Hash di tiap perairan, dari 1 (paling banyak) sampai 5 (paling langka). Makin jauh dari Hifuna makin langka, dan batu Fost di dalam air menekannya lebih rendah lagi di Laut Tolerideme, Arus Fost, Teluk Sanbi, dan Lengan Aldemeri.\n<ul>\n<li><strong>1, Paling banyak</strong>: Danau-danau Hifuna, Perairan Buruk.</li>\n<li><strong>2, Sering</strong>: Danau Hangat, Rawa Cruro, Lengan Timur.</li>\n<li><strong>3, Kadang-kadang</strong>: Laut Tolerideme, Perairan Bercabang, Penyeberangan Newland.</li>\n<li><strong>4, Langka</strong>: Delta Bersama, Kolam Midridge, Danau Mendidih, Teluk Sanbi, Lengan Aldemeri, Perairan Tengah, Muara Delta, Selat Otherside, Perairan Kabut.</li>\n<li><strong>5, Paling langka</strong>: Arus Fost, Teluk Freeish, Danau-danau Blood, Sweetlake, Ganyrami Bay, Perairan Badai, Laut Whiteland.</li>\n</ul>"
- },
- "8f0d529cfabf": {
-  "en": "A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
-  "t": "Kastil raksasa yang runtuh, tempat favorit petualang, bandit, dan peneliti untuk dijelajahi. Ada banyak sekali musuh untuk dilawan, dan sesekali seseorang menemukan ruangan baru yang siap dijarah. Seolah-olah kastil itu sendiri masih hidup. Di desa, papan pantauan diperbarui setiap hari tentang suasana hati kastil (lihat Batu Walking Heart di Sumber Daya Alam &amp; Buatan):"
+ "8f7001077f72": {
+  "en": "Swamps:",
+  "t": "Rawa:"
  },
  "90be1de7cd5c": {
   "en": "Endlessboil",
@@ -315,6 +367,10 @@
   "en": "Whiteland",
   "t": "Whiteland"
  },
+ "99db5301623d": {
+  "en": "<strong>The Gandew desert:</strong> the desert itself, without Flatland's Oasis and Midridge.",
+  "t": "<strong>Gurun Gandew:</strong> gurun itu sendiri, tanpa Oasis Flatland dan Midridge."
+ },
  "9be48a55b3cc": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel: several houses high up the mountain, with no doors, just holes for windows, and underground tunnels connecting everything. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.",
   "t": "Tempat tidur tingkat Pearl (hostel atau hotel murah). Salah satu rumah salju lama, masuknya lewat terowongan: beberapa rumah tinggi di gunung, tanpa pintu, hanya lubang sebagai jendela, dan terowongan bawah tanah yang menghubungkan semuanya. Tempat kuno yang nyaman untuk menginap. Lebih mirip penanda dan tempat tidur yang dipakai orang di perjalanan, seperti titik-titik di Everest yang dikenal semua pendaki."
@@ -331,6 +387,10 @@
   "en": "Cloud Maker Camp",
   "t": "Perkemahan Pembuat Awan"
  },
+ "a024d8319088": {
+  "en": "<strong>Triangle Forests:</strong> nearest Triangle.",
+  "t": "<strong>Hutan Triangle:</strong> paling dekat dengan Triangle."
+ },
  "a1598067c2cc": {
   "en": "In Fost Run, only the big things stay away from the Fost stone: small fish live there. There is no Hash fish there at all.",
   "t": "Di Arus Fost, hanya yang besar-besar yang menjauhi batu Fost: ikan kecil hidup di sana. Sama sekali tidak ada ikan Hash di sana."
@@ -339,17 +399,13 @@
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland, Sweetlake, Whiteland and Woodland. Each entry covers the land's history and its points of interest, such as Bahyum's moody castle ruins, a favorite of adventurers, bandits and researchers, and the Buhraies Plains, a cliff about 2 km high that erosion cannot wear down.",
   "t": "Wilayah liar dan reruntuhan dunia: Aldemeri, Bahyum, Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, Nari Caverns, Newland, Sweetlake, Whiteland, dan Woodland. Setiap entri membahas sejarah wilayah itu dan tempat-tempat menariknya, seperti reruntuhan kastel Bahyum yang moody, favorit para petualang, bandit, dan peneliti, serta Buhraies Plains, tebing setinggi sekitar 2 km yang tidak bisa terkikis."
  },
- "a50574365e16": {
-  "en": "Several houses high up the mountain, with no doors, just holes for windows. Underground tunnels connect everything.",
-  "t": "Beberapa rumah tinggi di gunung, tanpa pintu, hanya lubang sebagai jendela. Terowongan bawah tanah menghubungkan semuanya."
- },
- "a586d1adc370": {
-  "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
-  "t": "Sekitar 5.215 B.G., para Finaies mengorbankan diri untuk menciptakan penghalang antara benua utara dan selatan: Hifuna. Sisa-sisa radioaktif meresap ke ekosistem setempat, mengubah DNA spesies dan membuat kehidupan setempat jauh lebih agresif dan tidak layak dimakan. Di sinilah juga batu Walking Heart terbentuk: batu teradiasi yang bercampur di Hifuna, yang ditemukan para Buhraies sekitar 2.450 B.G."
- },
  "a67a8a673827": {
   "en": "<strong>Stormwater</strong>: South and east of Triangle.",
   "t": "<strong>Perairan Badai</strong>: Di selatan dan timur Triangle."
+ },
+ "abb2d5d0b907": {
+  "en": "Leftover experiments and the lack of people make it a strange land where Hash develops more. But those beasts don't really seem to leave the cold region, almost as if they're protective of something.",
+  "t": "Sisa-sisa eksperimen dan sedikitnya orang membuatnya jadi tanah aneh tempat Hash lebih berkembang. Tapi makhluk-makhluk buas itu tampaknya tidak benar-benar meninggalkan kawasan dingin itu, hampir seolah-olah mereka melindungi sesuatu."
  },
  "abc4c2d40ced": {
   "en": "<strong>Hifuna Lakes</strong>: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
@@ -367,6 +423,18 @@
   "en": "Fresh water",
   "t": "Air tawar"
  },
+ "b54e37cf915c": {
+  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Castle Mood\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
+  "t": "<strong>Bahyum</strong> adalah sisa setelah Wood People dan manusia selesai menjarah tempat itu: satu kastil raksasa yang runtuh dan moody, dan sebuah desa dengan nama yang sama yang ada hanya karena petualang terus berdatangan. <strong>Kastil yang Moody</strong> (Kastil Bahyum, kalau mau resmi) adalah tempat favorit petualang, bandit, dan peneliti. Ada banyak sekali musuh untuk dilawan, dan sesekali seseorang menemukan ruangan baru yang siap dijarah, seolah-olah kastil itu sendiri masih hidup. Bandit-banditnya tunduk pada Wood People. Di desa di bawah, papan pantauan diperbarui setiap hari tentang suasana hati kastil itu: “Suasana Hati Kastil Hari Ini”, dari Suasana Baik, Gelisah, Moody, dan Suasana Buruk sampai Murka. <strong>Hostel Suasana Kastil</strong> (pearl) hanya meneruskan papan itu, dan tidak ada yang berubah karena suasana hati selain persiapan pertahanannya, sedangkan <strong>Penginapan Suasana Baik</strong> (amethyst) tutup pada hari kastil sedang buruk suasana hatinya (Suasana Buruk atau Murka)."
+ },
+ "b58719d5c9d4": {
+  "en": "<strong>Flatland Lakes</strong>: The ponds in Flatland's oasis.",
+  "t": "<strong>Danau-danau Flatland</strong>: Kolam-kolam di oasis Flatland."
+ },
+ "b58a5e017d49": {
+  "en": "<strong>Woodland:</strong> the wooded lower land in the south-west, nearest Woodland, the land past the map's edge.",
+  "t": "<strong>Woodland:</strong> dataran rendah berhutan di barat daya, paling dekat dengan Woodland, tanah di luar tepi peta."
+ },
  "b5aea5e475f3": {
   "en": "Deep Hole Chamber",
   "t": "Ruang Lubang Dalam"
@@ -375,13 +443,13 @@
   "en": "The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it.",
   "t": "Laut Tolerideme mengaliri air terjun di Waterfall, dan Arus Fost di bawahnya."
  },
- "be7fc9de775e": {
-  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.",
-  "t": "Tidak banyak yang tersisa sejak jatuhnya Aldemeri. Sebagian bandit dan Cruro tinggal di sekitar dataran ini, bersama beberapa desa kecil yang bertani di tanah yang subur. Dulu ini salah satu area peternakan dan pertanian terbesar di sekitar, tapi alam mengambil alih apa yang tersisa."
- },
  "be9ff61efcef": {
   "en": "<strong>Boiling Lake</strong>: The top of Endlessboil's mountain.",
   "t": "<strong>Danau Mendidih</strong>: Puncak gunung Endlessboil."
+ },
+ "bedc32c56940": {
+  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.",
+  "t": "Tidak banyak yang tersisa sejak jatuhnya Aldemeri. Beberapa bandit dan Cruro tinggal di sekitar dataran ini, bersama beberapa desa kecil yang bertani di tanah yang subur; para banditnya bernaung di bawah Beer Balls. Dulu ini salah satu kawasan peternakan dan pertanian terbesar, tapi alam menelan apa yang tersisa."
  },
  "c0ce1400926a": {
   "en": "The Lishies' central city: a large city with lots of big buildings, some a few stories tall. Its central location made it the humans' target for attacking any other civilization; around 525 B.G., they provoked an all-out war between Ganyrami and Lishin, and Lishin fell. Being so central, it became a hub for travelers, then for armies, before it became Forway City.",
@@ -427,13 +495,17 @@
   "en": "Newland",
   "t": "Newland"
  },
+ "dc4ad7c3bfa4": {
+  "en": "Past the map's north-west edge: basically nothing but desert, as far as anyone has seen, and very harsh on the body.",
+  "t": "Di luar tepi barat laut peta: pada dasarnya tidak ada apa-apa selain gurun, sejauh yang pernah dilihat orang, dan sangat keras bagi tubuh."
+ },
  "dd6613bb92dc": {
   "en": "<strong>Visual reference:</strong> like Ganyrami, but rockier in its architecture.",
   "t": "<strong>Referensi visual:</strong> seperti Ganyrami, tapi arsitekturnya lebih berbatu."
  },
- "dd6be2ed5532": {
-  "en": "The largest Fuhraies civilization, now empty: too cold and too high for anyone to live in, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.",
-  "t": "Peradaban Fuhraies terbesar, kini kosong: terlalu dingin dan terlalu tinggi untuk ditinggali siapa pun, tapi sebagian masih berani masuk demi bahaya dan barang berharga yang tergeletak di sana. Forway sudah mengirim regu pencari untuk mengumpulkan lebih banyak informasi, dan stasiun ilmiah tersembunyi tersebar di beberapa area."
+ "e32f82cca755": {
+  "en": "<strong>Hifuna:</strong> the land of Hifuna.",
+  "t": "<strong>Hifuna:</strong> tanah Hifuna."
  },
  "e3a1868e1054": {
   "en": "<strong>Fighting Pits:</strong> a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.",
@@ -466,6 +538,14 @@
  "ebcaff60b2e1": {
   "en": "Lishin",
   "t": "Lishin"
+ },
+ "f6852b621d73": {
+  "en": "The forests, highlands, lowlands, open land and swamps of the map each have their own name, just as the waters have their Water Regions. The Interactive World Map shows where each one lies, and which fauna, flora and beasts live there.",
+  "t": "Hutan, dataran tinggi, dataran rendah, lahan terbuka, dan rawa di peta masing-masing punya nama sendiri, sama seperti perairan punya Wilayah perairan masing-masing. Peta Dunia Interaktif menunjukkan letak masing-masing, dan fauna, flora, serta makhluk buas apa saja yang hidup di sana."
+ },
+ "f833814a1754": {
+  "en": "<strong>The plains:</strong> the open plains near Forway and toward Sanbi, as Deovandski drew them.",
+  "t": "<strong>Dataran terbuka:</strong> dataran terbuka dekat Forway dan ke arah Sanbi, seperti yang digambar Deovandski."
  },
  "f8b2bbe31f89": {
   "en": "<strong>Blood Lakes</strong>: The mountain lakes and streams around Blood, and the lakes to its south-west.",

@@ -1,0 +1,518 @@
+{
+ "0265a28be8ae": {
+  "en": "languages",
+  "t": "bahasa"
+ },
+ "02729f751764": {
+  "en": "Legacy/ holds the author's files and the website only reads them. A correction for the website goes in content/fixes.json, so the notes stay his.",
+  "t": "Legacy/ menyimpan berkas penulis dan situs web hanya membacanya. Koreksi untuk situs web masuk ke content/fixes.json, supaya catatannya tetap miliknya."
+ },
+ "02f1600bbe43": {
+  "en": "Its roads and waters",
+  "t": "Jalan dan perairannya"
+ },
+ "03304bfc14dd": {
+  "en": "A new need on another site is a new option here, never a second copy of the gadget there, so they all stay the same.",
+  "t": "Kebutuhan baru di situs lain adalah opsi baru di sini, tidak pernah salinan kedua gawai itu di sana, jadi semuanya tetap sama."
+ },
+ "033da0c84a8e": {
+  "en": "Its script and styles",
+  "t": "Skrip dan gayanya"
+ },
+ "0366b4f335f9": {
+  "en": "the Story Chronology, the birthdays, the lore and the novels",
+  "t": "Kronologi Cerita, hari ulang tahun, lore, dan novel"
+ },
+ "094090718404": {
+  "en": "Choice: ",
+  "t": "Pilihan:"
+ },
+ "0ab1dd8aab17": {
+  "en": "The Vraki date",
+  "t": "Tanggal Vraki"
+ },
+ "0ca934e4b7af": {
+  "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
+  "t": "<code translate=\"no\">h</code> adalah hash 32-bit tetap dari nomor minggu itu, diskalakan dari 0 sampai 1. Langkah yang sama ada di build dan di skrip papan itu, dan <a href=\"/data/castle-mood.json\">castle-mood.json</a> memuatnya beserta contoh perhitungannya, supaya sebuah gim bisa menampilkan suasana hati yang sama."
+ },
+ "0f2cb58d817a": {
+  "en": "The Vraki week",
+  "t": "Minggu Vraki"
+ },
+ "13a11f615f10": {
+  "en": "Bad Mood or Furious",
+  "t": "Suasana Buruk atau Murka"
+ },
+ "15ccbd3af3a1": {
+  "en": "in a browser, or installed as an app",
+  "t": "di peramban, atau dipasang sebagai aplikasi"
+ },
+ "1624c48f66ac": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
+  "t": "Tidak ada yang diketik ke dalam kalender: build mengumpulkan setiap tanggal di setiap build. Bulan, panjangnya, dan hari-hari dalam seminggu berasal dari spreadsheet Kalender Dunia, lembar yang sama yang dipakai untuk menghitung Suasana Hati Kastil."
+ },
+ "19b6251f5125": {
+  "en": "Nothing translated twice",
+  "t": "Tidak ada yang diterjemahkan dua kali"
+ },
+ "1d4b0d7039db": {
+  "en": "one piece of HTML",
+  "t": "sepotong HTML"
+ },
+ "20d3af378790": {
+  "en": "From your clock to a half timehunk",
+  "t": "Dari jam Anda ke setengah timehunk"
+ },
+ "218f37ac7c7d": {
+  "en": "Under the hood",
+  "t": "Di balik kap mesin"
+ },
+ "21c19a46c704": {
+  "en": "pages in English",
+  "t": "halaman dalam bahasa Inggris"
+ },
+ "264c21d963aa": {
+  "en": "Names by sound",
+  "t": "Nama menurut bunyinya"
+ },
+ "28a08e3fd6ec": {
+  "en": "Cut into pieces",
+  "t": "Dipotong jadi kepingan"
+ },
+ "2bbcbca0fd74": {
+  "en": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
+  "t": "Berkas peta adalah tempat setiap titik dilacak. Build menerbitkan peta yang sudah jadi dan data yang sama di bawah /data/, dan gim serta kampanye membacanya dari sana, jadi sebuah jalan berubah di satu tempat dan di mana-mana sekaligus. Jumlah lingkaran jalan adalah hak penulis untuk ditetapkan."
+ },
+ "2c99ddb3731d": {
+  "en": "the novels, the lore and the art, in Legacy/",
+  "t": "novel, lore, dan seni, di Legacy/"
+ },
+ "2f1498745e2b": {
+  "en": "This site",
+  "t": "Situs ini"
+ },
+ "2f4540b8e60d": {
+  "en": "what everyone sees",
+  "t": "yang dilihat semua orang"
+ },
+ "320110ca7070": {
+  "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
+  "t": "Apa pun yang ditampilkan di lebih dari satu tempat berasal dari satu sumber dan tidak pernah ditempel dua kali: novel, lore, glosarium, pencarian, salinan Markdown, dan terjemahan semuanya dibangun dari berkas yang sama."
+ },
+ "33c93b0fe80c": {
+  "en": "so a mood builds and lingers for a few days",
+  "t": "supaya suasana hati terbangun dan bertahan beberapa hari"
+ },
+ "38efd2acf825": {
+  "en": "Saved to: ",
+  "t": "Disimpan ke:"
+ },
+ "3b50aad9dd12": {
+  "en": "GitHub Pages",
+  "t": "GitHub Pages"
+ },
+ "3bc3f433611b": {
+  "en": "The Time Keeper",
+  "t": "Penunjuk waktu"
+ },
+ "3bf7325aef8e": {
+  "en": "The finished gadget",
+  "t": "Gawai yang sudah jadi"
+ },
+ "3ff98aa64ca7": {
+  "en": "The build",
+  "t": "Build"
+ },
+ "444413d9b07f": {
+  "en": "every key listed in the privacy policy",
+  "t": "setiap kunci tercantum di kebijakan privasi"
+ },
+ "4c8f23bbbd6e": {
+  "en": "The translation store",
+  "t": "Gudang terjemahan"
+ },
+ "4fc22d61e228": {
+  "en": "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers.",
+  "t": "Situs web boleh memendekkan, menata ulang, atau memberi label pada lore, tetapi setiap fakta berasal dari berkas penulis atau jawabannya."
+ },
+ "52ca2dd117e5": {
+  "en": "Today's date in UTC",
+  "t": "Tanggal hari ini dalam UTC"
+ },
+ "536680efc51f": {
+  "en": "An English page",
+  "t": "Halaman bahasa Inggris"
+ },
+ "5397e0583f14": {
+  "en": "Yes",
+  "t": "Ya"
+ },
+ "5534df930aa9": {
+  "en": "Never a copy",
+  "t": "Tidak pernah salinan"
+ },
+ "578d35f4e3b4": {
+  "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
+  "t": "Publik adalah apa yang ditampilkan blog lama, ditambah entri mana pun yang diberi Website Description oleh penulis. Di Balik Layar menambahkan catatan lengkapnya, dengan spoiler, dan berada di balik sakelar di bagian atas setiap halaman. Keduanya adalah tampilan dari catatan yang sama, tidak pernah dua salinan."
+ },
+ "592405ccd13f": {
+  "en": "an hour and a half each",
+  "t": "masing-masing satu setengah jam"
+ },
+ "59f31d3d71d8": {
+  "en": "It lingers",
+  "t": "Ia bertahan"
+ },
+ "5b75ee62a416": {
+  "en": "Who reads it?",
+  "t": "Siapa yang membacanya?"
+ },
+ "60e136b4d43d": {
+  "en": "Vraki West March",
+  "t": "Vraki West March"
+ },
+ "61b4210404f4": {
+  "en": "How a page reaches another language",
+  "t": "Bagaimana sebuah halaman sampai ke bahasa lain"
+ },
+ "6315ef1208bf": {
+  "en": "1 to 3",
+  "t": "1 sampai 3"
+ },
+ "63816cd13de3": {
+  "en": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood.",
+  "t": "Papan di pojok kiri bawah adalah papan pantauan yang disimpan di desa Bahyum. Ia bekerja dari tanggal saja, jadi semua orang melihat suasana hati yang sama di hari yang sama, di mana pun mereka berada, dan berubah pada tengah malam UTC. Tidak ada yang acak: hari yang sama selalu mendapat suasana hati yang sama."
+ },
+ "641b3d449f58": {
+  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "Peta Dunia Interaktif, penunjuk waktu, dan Suasana Hati Kastil Hari Ini masing-masing diterbitkan di bawah /data/ dalam setiap bahasa, dengan halaman contoh sederhana. Situs lain memuat skrip dan gayanya lalu menulis satu tag, dan mendapat gawai yang sama."
+ },
+ "66d55b75e16f": {
+  "en": "behind the spoiler switch",
+  "t": "di balik sakelar spoiler"
+ },
+ "67d78c5893dc": {
+  "en": "Ease into the next week",
+  "t": "Bergeser perlahan ke minggu berikutnya"
+ },
+ "6d66a21a731e": {
+  "en": "Your device's clock",
+  "t": "Jam perangkat Anda"
+ },
+ "6dffa3d3e1de": {
+  "en": "Which band?",
+  "t": "Pita yang mana?"
+ },
+ "71d4065349c4": {
+  "en": "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at.",
+  "t": "Ketetapan Deovandski (#464): tanggal, bukan pembaca, yang menentukan suasana hati, jadi meterannya sama di mana pun dilihat."
+ },
+ "72578174293e": {
+  "en": "One note, two views",
+  "t": "Satu catatan, dua tampilan"
+ },
+ "799e08fa8df7": {
+  "en": "Tech Specs · #HusbandOutWorld",
+  "t": "Spesifikasi Teknis · #HusbandOutWorld"
+ },
+ "7a5bb06500b2": {
+  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
+  "t": "Bagaimana situs web ini disusun: dari mana kata-katanya berasal, bagaimana kedua lapisan dan terjemahannya bekerja, dan bagaimana gawai di setiap halaman (penunjuk waktu dan Suasana Hati Kastil Hari Ini) tahu apa yang harus ditampilkan. Diagram alir dulu, kata-kata kemudian."
+ },
+ "7cdb69706e73": {
+  "en": "Deovandski writes",
+  "t": "Deovandski menulis"
+ },
+ "7ced89cb3284": {
+  "en": "Public and Behind The Scenes",
+  "t": "Publik dan Di Balik Layar"
+ },
+ "7d0f89e685fe": {
+  "en": "Good Mood, Restless or Moody",
+  "t": "Suasana Baik, Gelisah, atau Moody"
+ },
+ "7ec42b5750e8": {
+  "en": "in the author's own words",
+  "t": "dengan kata-kata penulis sendiri"
+ },
+ "7f277bbf89c4": {
+  "en": "on the author's own Time Keeper",
+  "t": "pada penunjuk waktu milik penulis sendiri"
+ },
+ "80528fcb25b0": {
+  "en": "every place, road circle, route and label",
+  "t": "setiap tempat, lingkaran jalan, rute, dan label"
+ },
+ "816c52fd2bdd": {
+  "en": "No",
+  "t": "Tidak"
+ },
+ "82d0fd3b0c49": {
+  "en": "Minutes since 6am",
+  "t": "Menit sejak pukul 6 pagi"
+ },
+ "837f88c28d3f": {
+  "en": "English never waits",
+  "t": "Bahasa Inggris tidak pernah menunggu"
+ },
+ "85580a1d0c1a": {
+  "en": "not your clock or your time zone",
+  "t": "bukan jam atau zona waktu Anda"
+ },
+ "8636deb37fc5": {
+  "en": "The same for everyone",
+  "t": "Sama untuk semua orang"
+ },
+ "86f428c90934": {
+  "en": "a static website",
+  "t": "situs web statis"
+ },
+ "8753ff4bd858": {
+  "en": "A new or changed piece shows in English on the translated pages until the next batch, so a change to the English is never held back.",
+  "t": "Kepingan yang baru atau berubah tampil dalam bahasa Inggris di halaman terjemahan sampai tahap berikutnya, jadi perubahan pada bahasa Inggris tidak pernah tertahan."
+ },
+ "87614b5306a3": {
+  "en": "The map file",
+  "t": "Berkas peta"
+ },
+ "881e7431f916": {
+  "en": "Pull request",
+  "t": "Pull request"
+ },
+ "8a98d314cbaa": {
+  "en": "The big picture",
+  "t": "Gambaran besar"
+ },
+ "8ad8302d110b": {
+  "en": "Translations",
+  "t": "Terjemahan"
+ },
+ "8f6061d86493": {
+  "en": "From the author's notes to your screen",
+  "t": "Dari catatan penulis ke layar Anda"
+ },
+ "95354975d161": {
+  "en": "each paragraph, heading or button, named by a hash of its English",
+  "t": "setiap paragraf, judul, atau tombol, dinamai dengan hash bahasa Inggrisnya"
+ },
+ "968030ff101e": {
+  "en": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28",
+  "t": "2019 adalah 1093 A.G., disejajarkan hari demi hari; 29 Februari dihitung sebagai 28 Februari"
+ },
+ "9694acc4be40": {
+  "en": "Was it public on the old blog, or does it have a Website Description?",
+  "t": "Apakah ini publik di blog lama, atau punya Website Description?"
+ },
+ "99229c8771ad": {
+  "en": "Translated ahead of time",
+  "t": "Diterjemahkan lebih awal"
+ },
+ "99560da1c3d2": {
+  "en": "reads them and writes every page",
+  "t": "membacanya dan menulis setiap halaman"
+ },
+ "9ae489d58c3a": {
+  "en": "shows one view or both",
+  "t": "menampilkan satu tampilan atau keduanya"
+ },
+ "9b164ce1904f": {
+  "en": "Your choices",
+  "t": "Pilihan Anda"
+ },
+ "9babe285a49f": {
+  "en": "One lit up",
+  "t": "Satu menyala"
+ },
+ "9bb44aa2c263": {
+  "en": "One source",
+  "t": "Satu sumber"
+ },
+ "9c3a7e63722a": {
+  "en": "in each language",
+  "t": "dalam setiap bahasa"
+ },
+ "a05fb425e0f0": {
+  "en": "the switch, the language, game scores, the map's layers",
+  "t": "sakelar, bahasa, skor gim, lapisan peta"
+ },
+ "a2d26e9c6fbd": {
+  "en": "with the author's own line and a link back",
+  "t": "dengan kalimat penulis sendiri dan tautan kembali"
+ },
+ "a50f03efb42b": {
+  "en": "Every date found",
+  "t": "Setiap tanggal yang ditemukan"
+ },
+ "a6b56d6740f1": {
+  "en": "The author's files",
+  "t": "Berkas penulis"
+ },
+ "a92045c202a6": {
+  "en": "The originals stay as written",
+  "t": "Karya asli tetap seperti ditulis"
+ },
+ "b432e84d7b74": {
+  "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
+  "t": "Semua yang ada di situs ini dibangun dari karya asli penulis di repositori: novel, catatan Lore Dunia, spreadsheet, dan seni. Build mengubahnya menjadi halaman, dan GitHub Pages menyajikannya sebagai berkas biasa. Tidak ada basis data dan tidak ada kode yang berjalan di server di balik situs ini."
+ },
+ "b58d4a22ec44": {
+  "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
+  "t": "Mau angka langsung untuk build ini (commit, jumlah halaman, kemajuan terjemahan, spesifikasi peramban Anda)? Itu ada di <a href=\"/debug/\">Statistik untuk nerd</a>. Halaman ini menjelaskan mengapa. Halaman itu menjelaskan apa."
+ },
+ "b6bc0d876b0e": {
+  "en": "Gadgets on other sites",
+  "t": "Gawai di situs lain"
+ },
+ "b8d3b9b2301e": {
+  "en": "Its travel map",
+  "t": "Peta perjalanannya"
+ },
+ "bbbb14e2e1c3": {
+  "en": "a month and a day, or a year",
+  "t": "bulan dan hari, atau tahun"
+ },
+ "be5410b4fab4": {
+  "en": "One map, three projects",
+  "t": "Satu peta, tiga proyek"
+ },
+ "c015c4e85c71": {
+  "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
+  "t": "Nama-nama seri ini ditulis menurut bunyinya di setiap aksara, tidak pernah diterjemahkan, supaya pembaca bisa mengucapkannya; nama yang terdiri dari kata-kata bahasa Inggris biasa diterjemahkan."
+ },
+ "c1e1753cc8d4": {
+  "en": "the source",
+  "t": "sumbernya"
+ },
+ "c35864af007c": {
+  "en": "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading).",
+  "t": "Arc #5 menyebut suasana hati kastil naik ke maksimum beberapa hari sebelumnya, dan tidak turun; bergeser perlahan dari satu minggu ke minggu berikutnya membuat suasana buruk bisa bertahan beberapa hari (tafsiran kami)."
+ },
+ "c4fc66de0eec": {
+  "en": "The Vraki Calendar",
+  "t": "Kalender Vraki"
+ },
+ "c639fabbc0de": {
+  "en": "road circles",
+  "t": "lingkaran jalan"
+ },
+ "c6f57b450bc3": {
+  "en": "no cookies, no analytics, no ads",
+  "t": "tanpa cookie, tanpa analitik, tanpa iklan"
+ },
+ "c81bc3cc80d9": {
+  "en": "when the first half timehunk begins",
+  "t": "saat setengah timehunk pertama dimulai"
+ },
+ "c8c01815f1a1": {
+  "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
+  "t": "Jam saku di pojok kanan bawah mengikuti jam Anda sendiri, jadi ia menunjukkan waktu hari Anda dalam setengah timehunk. Ia membaca jam dan tidak ada yang lain: tidak ada yang disimpan dan tidak ada yang dikirim. Nama, jam, dan warnanya berasal dari spreadsheet Kalender Dunia milik penulis; jam saku itu adalah gambarnya, dengan hanya setengah timehunk saat ini yang menyala."
+ },
+ "c8e0921fc60a": {
+  "en": "the Good Mood Inn is shut",
+  "t": "Penginapan Suasana Baik tutup"
+ },
+ "ce071ebc13aa": {
+  "en": "cookies, analytics and ads",
+  "t": "cookie, analitik, dan iklan"
+ },
+ "ce741c5d9416": {
+  "en": "One tag",
+  "t": "Satu tag"
+ },
+ "cf01481f626d": {
+  "en": "Privacy",
+  "t": "Privasi"
+ },
+ "d07e4a7f056e": {
+  "en": "The same page",
+  "t": "Halaman yang sama"
+ },
+ "d1f54ba162f5": {
+  "en": "On its day",
+  "t": "Di harinya"
+ },
+ "d21e24c3e494": {
+  "en": "Sixteen half timehunks",
+  "t": "Enam belas setengah timehunk"
+ },
+ "d2696637bea7": {
+  "en": "Nothing sent anywhere",
+  "t": "Tidak ada yang dikirim ke mana pun"
+ },
+ "d2ab26cbbde3": {
+  "en": "on Deovandski.com, Sinoi the Fisherman or Vraki West March",
+  "t": "di Deovandski.com, Sinoi the Fisherman, atau Vraki West March"
+ },
+ "d4231bb27ecd": {
+  "en": "The Interactive World Map",
+  "t": "Peta Dunia Interaktif"
+ },
+ "d489a657688d": {
+  "en": "English that doesn't change keeps its hash, so a piece is translated once.",
+  "t": "Bahasa Inggris yang tidak berubah mempertahankan hash-nya, jadi sebuah kepingan diterjemahkan sekali saja."
+ },
+ "d57aa624207f": {
+  "en": "draws the layers and works out the Hash bands",
+  "t": "menggambar lapisan dan menghitung pita Hash"
+ },
+ "d783b5281af7": {
+  "en": "the build runs on every change",
+  "t": "build berjalan di setiap perubahan"
+ },
+ "de46e9a3f08b": {
+  "en": "One tag on another site",
+  "t": "Satu tag di situs lain"
+ },
+ "dea977090f25": {
+  "en": "gadgets other sites can use",
+  "t": "gawai yang bisa dipakai situs lain"
+ },
+ "e1ce7804b181": {
+  "en": "Never invented",
+  "t": "Tidak pernah dikarang"
+ },
+ "e4dd65ffb7e6": {
+  "en": "each week of five days gets a fixed value from its number",
+  "t": "setiap minggu lima hari mendapat nilai tetap dari nomornya"
+ },
+ "ed9e45a6370f": {
+  "en": "by Claude, in batches",
+  "t": "oleh Claude, secara bertahap"
+ },
+ "edb70bb0e364": {
+  "en": "places on the map",
+  "t": "tempat di peta"
+ },
+ "ef0410d3a8f3": {
+  "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
+  "t": "Situs ini menyimpan beberapa pilihan di peramban Anda, dan salinan halaman yang Anda buka supaya bisa berfungsi luring, dan tidak ada yang lain. GitHub, yang menghostingnya, melihat alamat IP Anda saat mengirimkan halaman kepada Anda. Gawai membaca jam atau tanggal perangkat Anda dan tidak menyimpan apa pun. Setiap kunci yang disimpan situs ini disebutkan di <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">kebijakan privasi</a>, dan build berhenti jika ada yang tidak disebutkan."
+ },
+ "f010a59eb667": {
+  "en": "What stays on your device",
+  "t": "Apa yang tetap di perangkat Anda"
+ },
+ "f2a5877d8cd0": {
+  "en": "4 or 5",
+  "t": "4 atau 5"
+ },
+ "f33cea5d9e28": {
+  "en": "Where the calendar's dates come from",
+  "t": "Dari mana tanggal kalender berasal"
+ },
+ "f594f30ef172": {
+  "en": "Your browser's local storage",
+  "t": "Penyimpanan lokal peramban Anda"
+ },
+ "f6b4863031e0": {
+  "en": "The switch at the top",
+  "t": "Sakelar di bagian atas"
+ },
+ "f7148a1c3c78": {
+  "en": "From today's date to the castle's mood",
+  "t": "Dari tanggal hari ini ke suasana hati kastil"
+ },
+ "ff8e6b923496": {
+  "en": "A World Lore note",
+  "t": "Sebuah catatan Lore Dunia"
+ }
+}
