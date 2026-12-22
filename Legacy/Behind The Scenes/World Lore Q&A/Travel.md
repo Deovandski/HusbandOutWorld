@@ -32,10 +32,10 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T6 | Food on the road | Ruled (Q6); applied |
 | T7 | Off the roads | Ruled (Q7); applied |
 | T8 | The Deltacross ferry | Already in City.md; which trips pay ruled (Q8); applied |
-| T9 | Waterfall's elevators | Already in City.md; which trips pay is Q12 |
+| T9 | Waterfall's elevators and the Cliff Walk | Already in City.md; which trips pay ruled (Q12); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
-| Q12 | Which trips pay Waterfall's elevators | Waiting on Deovandski |
+| Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
 
 ---
 
@@ -209,7 +209,19 @@ On 2026-12-22 Deovandski asked (word for word, the project chat):
 
 **Already in the World Lore** (*City.md › Waterfall*): the Upper Docks are "the upper half of the Waterfall city. Connecting Tolerideme by boat", the Lower Docks "the lower half of the city connecting to Sanbi Kingdom". The Elevators guild runs the elevators between them: "Per Person: 20 Pearls (if really fat, or Darfaries, they charge double. Sorefaries rides free.)", "Per weight: 1 Pearl for 3kg", at most 5,120 Kg. The Cliff Walk's 10,764 steps go up and down too, "now mostly used as a punishment or by some people, be it financial, law, or weight loss".
 
-**What the planner does** (until Q12 is answered, marked Proposed): a trip pays the elevator when it goes through Waterfall between the upper city (the roads to Tolerideme and Wingarest, which leave north of the fall) and the lower city (the roads to Sanbi and Cruro, which share their circles below it), 20 Pearls a traveller, as its own line of the trip's cost. A walker takes the Cliff Walk for free. A trip that starts or ends in Waterfall pays nothing. The double fare and the free Sorefaries are not counted, since the planner doesn't know who travels, and neither is cargo by weight: the boats on both sides stay on their own water, so no wagon goes up, and an Egua's weight isn't in the World Lore. See Q12.
+**What the planner does** (Q12, answered as suggested): a trip pays the elevator when it goes through Waterfall between the upper city (the roads to Tolerideme and Wingarest, which leave north of the fall) and the lower city (the roads to Sanbi and Cruro, which share their circles below it), 20 Pearls a traveller, as its own line of the trip's cost. A walker takes the Cliff Walk for free. A trip that starts or ends in Waterfall pays nothing. The double fare and the free Sorefaries are not counted, since the planner doesn't know who travels, and neither is cargo by weight: the boats on both sides stay on their own water, so no wagon goes up, and an Egua's weight isn't in the World Lore. See Q12.
+
+**The Cliff Walk's time.** Deovandski, answering Q12 (2026-12-22, word for word, the project chat):
+> Yes on this, with the stairs taking longer and costing energy (for sinoi game)
+>
+> I believe there is calculation of the stairs on the docs, so estipulate from thet
+
+The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's two halves, the game's issue #848, 2026-12-16): the 10,764 steps of 20 cm are about 2.15 km straight up, which the game makes **about 4 hours up and 2 and a half hours down** (Claude's estimate there, built in the game). The World Lore takes those times; the energy it costs is the game's own (3 bars up and 1 down, G1). The elevator takes about 12 minutes either way (City.md). The planner shows the Cliff Walk's hours on a walker's trip, beside its days; they add no day, since a circle is a day's stage.
+
+**Applied** (*Economy.md › Travel › Ferries and Elevators*)
+```
+* Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down. (See World Lore Q&A › Travel, T9.)
+```
 
 ---
 
@@ -273,3 +285,5 @@ So each of Q1 to Q11 is answered as suggested. Where the suggestion offered a ch
 **Answered** (2026-12-22): as suggested. The rules stay in Behind The Scenes and the planner stays public.
 
 **Q12. Waterfall's elevators.** Which trips pay the elevator's 20 Pearls a person (City.md), and who? *Suggested: a trip pays it when it goes through Waterfall between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro), each traveller 20 Pearls; a walker takes the Cliff Walk for free; a trip that starts or ends in Waterfall pays nothing; an Egua rides along with no charge until the World Lore gives an Egua's weight.*
+
+**Answered** (2026-12-22): yes, as suggested, with the stairs taking longer (and, in the game, costing energy). His words and the Cliff Walk's times are in T9.
