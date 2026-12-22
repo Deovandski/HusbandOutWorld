@@ -8,7 +8,7 @@
  "pictures": {"plain": "Legacy/Behind The Scenes/Illustrations/World Map/World Map (No Names).png", "names": "Legacy/Behind The Scenes/Illustrations/World Map/World Map (Final).png"},
  "layers": [
   {"id": "places", "title": "Places", "on": true, "open": true, "items": [{"id": "cities", "title": "Cities", "on": true, "target": ".layer-map__pin--city"}, {"id": "villages", "title": "Villages", "on": true, "target": ".layer-map__pin--village"}, {"id": "pois", "title": "Points of interest", "on": true, "target": ".layer-map__pin--poi"}, {"id": "unnamed", "title": "Unnamed villages", "on": false}]},
-  {"id": "travel", "title": "Travel", "on": true, "items": [{"id": "roads", "title": "Road circles", "on": true}, {"class": "show-numbers", "title": "Circle numbers", "on": false}, {"id": "measures", "title": "Distances and heights", "on": false}]},
+  {"id": "travel", "title": "Travel", "on": true, "items": [{"id": "roads", "title": "Road circles", "on": false}, {"class": "show-numbers", "title": "Circle numbers", "on": false}, {"id": "measures", "title": "Distances and heights", "on": false}]},
   {"id": "life", "title": "Fauna, Flora and Beasts", "on": false, "pick": true, "items_from": "habitats"},
   {"id": "danger", "title": "Danger types", "on": false, "pick": true, "items": [{"class": "danger-bandits", "title": "Bandits", "on": true}, {"class": "danger-hash", "title": "Hash", "on": false}, {"class": "danger-nature", "title": "Nature", "on": false}]},
   {"id": "factions", "title": "Factions", "on": false, "items_from": "factions"},

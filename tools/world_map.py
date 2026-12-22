@@ -5,7 +5,7 @@ regions it names (content/water-regions.json). That file replaced the GIMP file 
 build also publishes both as /data/world-map.json and /data/water-regions.json for Sinoi the Fisherman and the Vraki
 West March campaign to read.
 
-The page shows the Legacy world map in layers the reader switches on and off: road circles (drawn from their X/Y, on by
+The page shows the Legacy world map in layers the reader switches on and off: road circles (drawn from their X/Y, off by
 default), the kingdom banners and city names, every place, the water regions, the economic regions, the distance and
 height labels. Pressing a point opens a dialog with what the map file knows and a link to its World Lore entry. Every
 point is public; when the entry it links to is only in Behind The Scenes, the dialog says so first.

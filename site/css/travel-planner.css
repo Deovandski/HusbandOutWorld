@@ -1,12 +1,14 @@
 /* Travel planner (reusable component, issue #519): from/to on a layer map, with the days and the cost, and the route drawn
    on the map as a dark lane with white chevrons riding it. Markup: travel_planner_html() in tools/travel.py.
    Script: site/js/travel-planner.js. Theme it with these custom properties (each falls back to the layer map's, then a colour):
-     --travel-planner-card, --travel-planner-line, --travel-planner-ink, --travel-planner-muted, --travel-planner-accent,
+     --travel-planner-card, --travel-planner-field (the boxes to type in), --travel-planner-line, --travel-planner-ink,
+     --travel-planner-muted, --travel-planner-accent, --travel-planner-on-accent (text on the accent),
      --travel-planner-lane (the route's lane), --travel-planner-chevron (its chevrons), --travel-planner-from, --travel-planner-to
    It needs no other stylesheet: another site copies this file and travel-planner.js as they are (see the top of the script). */
 .travel-planner { --_card: var(--travel-planner-card, var(--layer-map-card, #fff)); --_line: var(--travel-planner-line, var(--layer-map-line, #cfd4dc));
   --_ink: var(--travel-planner-ink, var(--layer-map-ink, #1c2330)); --_muted: var(--travel-planner-muted, var(--layer-map-muted, #5b6472));
   --_accent: var(--travel-planner-accent, var(--layer-map-accent, #b0762c));
+  --_field: var(--travel-planner-field, var(--_card)); --_on-accent: var(--travel-planner-on-accent, #fff);
   color: var(--_ink); margin: 0 0 1rem; padding: .75rem 1rem 1rem; border: 1px solid var(--_line); border-radius: .6rem; background: var(--_card); }
 .travel-planner *, .travel-planner *::before { box-sizing: border-box; }
 .travel-planner [hidden] { display: none !important; }
@@ -19,22 +21,22 @@
   letter-spacing: .04em; text-transform: uppercase; color: var(--_muted); }
 .travel-planner__input { display: flex; gap: .3rem; }
 .travel-planner input[type="text"], .travel-planner input[type="number"], .travel-planner select {
-  min-height: 2.5rem; padding: .35rem .6rem; border: 1px solid var(--_line); border-radius: .45rem; background: var(--_card); color: inherit; font: inherit; min-width: 0; }
+  min-height: 2.5rem; padding: .35rem .6rem; border: 1px solid var(--_line); border-radius: .45rem; background: var(--_field); color: inherit; font: inherit; min-width: 0; }
 .travel-planner input[type="text"] { flex: 1 1 auto; width: 100%; }
 .travel-planner input[type="number"] { width: 5rem; }
 .travel-planner input:focus-visible, .travel-planner select:focus-visible, .travel-planner button:focus-visible { outline: 2px solid var(--_accent); outline-offset: 2px; }
 .travel-planner button { min-height: 2.5rem; min-width: 2.5rem; padding: .3rem .8rem; border: 1px solid var(--_line); border-radius: .45rem;
-  background: var(--_card); color: inherit; font: inherit; cursor: pointer; }
+  background: var(--_field); color: inherit; font: inherit; cursor: pointer; }
 .travel-planner button:hover { border-color: var(--_accent); }
 .travel-planner__pick { padding: .3rem !important; display: inline-grid; place-items: center; }
 .travel-planner__pick svg { width: 1.2rem; height: 1.2rem; fill: currentColor; }
-.travel-planner__pick[aria-pressed="true"] { background: var(--_accent); border-color: var(--_accent); color: #fff; }
+.travel-planner__pick[aria-pressed="true"] { background: var(--_accent); border-color: var(--_accent); color: var(--_on-accent); }
 .travel-planner__swap { font-size: 1.2rem; line-height: 1; }
 .travel-planner__opts { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: flex-end; margin: .75rem 0 0; }
 .travel-planner__check { display: inline-flex; gap: .4rem; align-items: center; min-height: 2.5rem; font-size: .9rem; }
 .travel-planner__check input { accent-color: var(--_accent); width: 1.05rem; height: 1.05rem; }
 .travel-planner__buttons { display: flex; flex-wrap: wrap; gap: .4rem; margin: .75rem 0 0; }
-.travel-planner__go { background: var(--_accent) !important; border-color: var(--_accent) !important; color: #fff !important; font-weight: 700 !important; }
+.travel-planner__go { background: var(--_accent) !important; border-color: var(--_accent) !important; color: var(--_on-accent) !important; font-weight: 700 !important; }
 
 .travel-planner__result { margin: .9rem 0 0; }
 .travel-planner__none { margin: 0; color: var(--_muted); font-size: .95rem; }
@@ -42,7 +44,7 @@
 /* the way there, as Sinoi the Fisherman writes it: Cruro ›››› Tastyleaf, with marching chevrons on a dark lane */
 .travel-planner__way-there { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; margin: 0 0 .6rem; font-size: 1.05rem; }
 .travel-planner__chev { display: inline-flex; align-items: center; gap: 2px; height: 1.1rem; padding: 0 .45rem; border-radius: 999px;
-  background: var(--travel-planner-lane, #1b1d22); overflow: hidden; }
+  background: var(--travel-planner-lane, #1b1d22); box-shadow: inset 0 0 0 1px var(--_line); overflow: hidden; }
 .travel-planner__chev i { display: block; width: .42rem; height: .42rem; border: solid var(--travel-planner-chevron, #fff); border-width: 2px 2px 0 0;
   transform: rotate(45deg); animation: travel-planner-march 1.2s linear infinite; }
 .travel-planner__chev i:nth-child(2) { animation-delay: .2s; }
