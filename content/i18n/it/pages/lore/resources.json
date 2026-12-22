@@ -15,6 +15,10 @@
   "en": "Bagarisa Fur Toothbrush",
   "t": "Spazzolino di pelo di Bagarisa"
  },
+ "03e94974fe71": {
+  "en": "Bait",
+  "t": "Esca"
+ },
  "040b31cd656b": {
   "en": "The antifreeze gel made with the sap of a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
   "t": "Gel antigelo fatto con la linfa del rampicante di Rakuja (Vedi Flora &gt; Rakuja, e Cianfrusaglie &amp; tesori &gt; Rampicante di Rakuja). Il rampicante lo produce quando sente freddo, così quello tirato su da acque fredde ne ha ancora un po'."
@@ -55,6 +59,10 @@
   "en": "~5 Pearls",
   "t": "~5 Pearl"
  },
+ "15af714f33bf": {
+  "en": "~8 Pearls for a Tier I dose (See Science - Nari Gels &gt; Rakuja Gel)",
+  "t": "~8 Pearl per una dose di Livello I (vedi Scienza - Gel nari &gt; Gel di Rakuja)"
+ },
  "160cf8514284": {
   "en": "Loose Fost Stone",
   "t": "Pietra Fost sciolta"
@@ -70,10 +78,6 @@
  "19ea17b6a2c4": {
   "en": "Jewelry. Sold to jewelers.",
   "t": "Gioiello. Venduta ai gioiellieri."
- },
- "1a2ed0c8f120": {
-  "en": "<strong>Where there's none:</strong> people burn animal-fat torches, though not usually inside homes. Gandew and Sundeath use more torches than anywhere else, because they're far from where fost stones are mined.",
-  "t": "<strong>Dove non ce n'è:</strong> la gente brucia torce di grasso animale, anche se di solito non dentro casa. Gandew e Sundeath usano più torce di qualsiasi altro posto, perché sono lontani da dove si estraggono le pietre fost."
  },
  "1a4af89b42c1": {
   "en": "Trinkets, or the glass of a hand-made Fost Lamp.",
@@ -259,10 +263,6 @@
   "en": "Writing Stick",
   "t": "Bastoncino da scrittura"
  },
- "4d80541c1dd4": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. It's lit by the salt and the water together, so a splash of ocean water is the quickest way to get one going, and, like the stone in water, a lit lamp keeps beasts away wherever it's carried.",
-  "t": "Una pietra fost grande come un pugno in una custodia di vetro e legno con un'apertura in cima. A contatto con l'acqua salata, brilla più di quanto farebbe una candela (su Vraki le candele non esistono, e nemmeno le lampade a olio). La pietra dura circa un anno se usata soprattutto di notte. Una lampada fost grande e nuova è insolitamente luminosa (come lo studio di un dentista) e può costare quanto una manciata di amethyst, un prezzo salato per la gente comune. Si accende con il sale e l'acqua insieme, quindi uno spruzzo d'acqua di mare è il modo più rapido per farla partire e, come la pietra nell'acqua, una lampada accesa tiene lontane le bestie ovunque la si porti."
- },
  "4e1b41ea022a": {
   "en": "None. A good story, and worth about nothing.",
   "t": "Nessuno. Una bella storia, e non vale quasi niente."
@@ -335,10 +335,6 @@
   "en": "Seal Stamp",
   "t": "Timbro per sigillo"
  },
- "59cb822763ff": {
-  "en": "15 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "Altre 15 voci di questa pagina sono solo in <button class=\"linklike\" data-go-bts>Dietro le quinte</button>."
- },
  "5b4142dffb38": {
   "en": "A charm against drowning, Freeish folk say.",
   "t": "Un amuleto contro l'annegamento, dice la gente di Freeish."
@@ -355,17 +351,13 @@
   "en": "<strong>Wine/Mead Mug:</strong> gotta be fancy. Wood ~13 Pearls; Bone Wood ~16 Pearls; chitin ~23 Pearls; iron ~29 Pearls; steel ~2 Amethysts; gold ~3 Aquamarines.",
   "t": "<strong>Coppa da vino/idromele:</strong> bisogna essere raffinati. Legno ~13 Pearl; Bone Legno ~16 Pearl; chitina ~23 Pearl; ferro ~29 Pearl; acciaio ~2 Amethyst; oro ~3 Aquamarine."
  },
- "5d309fe9bcdc": {
-  "en": "It is a nari gel, so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science - Nari Gels).",
-  "t": "È un gel nari, quindi i pescatori non lo fanno da sé: lo fa una bottega di gel nari, a meno se il cliente porta la liana (Vedi Scienza › Gel nari)."
+ "5cb60df4286c": {
+  "en": "Bait. They draw the insect eaters: Hotasol, Karkoi, Trutawa and Rakili.",
+  "t": "Esca. Attirano i mangiatori di insetti: Hotasol, Karkoi, Trutawa e Rakili."
  },
  "5d70259efbb0": {
   "en": "Inks/Dyes",
   "t": "Inchiostri/tinture"
- },
- "5e49b52715ce": {
-  "en": "A stone found in the sediment of the Buhraies lake, on the Buhraies Plains, and all the way from Waterfall City to the Sanbi Kingdom. Closer to the ocean, the riverbed lights up where the rocks get too close to salt water. Fauna, and beasts especially, seem to avoid places where it lies underwater.",
-  "t": "Una pietra che si trova nei sedimenti del lago Buhraies, sulle Buhraies Plains, e lungo tutto il tratto da Waterfall City al Regno di Sanbi. Più vicino all'oceano, il letto del fiume si illumina dove le rocce arrivano troppo vicino all'acqua salata. La fauna, e le bestie soprattutto, sembrano evitare i posti dove giace sott'acqua."
  },
  "5f5a2affd95f": {
   "en": "A plain piece of charcoal ~0–2 Pearls; a charcoal stick ~7 Pearls; a refined charcoal stick ~30 Pearls",
@@ -398,6 +390,10 @@
  "66777a3566ad": {
   "en": "~10 Pearls a bottle",
   "t": "~10 Pearl a bottiglia"
+ },
+ "66b67b5ad76f": {
+  "en": "Grubs",
+  "t": "Larve"
  },
  "680af4953640": {
   "en": "Jewelry, cheap but sellable.",
@@ -435,10 +431,6 @@
   "en": "The rarest find of all: someone's leather purse, lost to the water with the balls still inside.",
   "t": "Il ritrovamento più raro di tutti: il borsellino di cuoio di qualcuno, perso in acqua con le palle ancora dentro."
  },
- "6e66ce3ceef2": {
-  "en": "53 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "Altre 53 voci di questa pagina sono solo in <button class=\"linklike\" data-go-bts>Dietro le quinte</button>."
- },
  "6e97b1eafd0e": {
   "en": "The materials and goods of Vraki, from natural resources like Fost Stone (a stone that lights up in salt water and keeps beasts away) and Bone Wood, to…",
   "t": "I materiali e le merci di Vraki, dalle risorse naturali come la Fost Stone (una pietra che si illumina nell'acqua salata e tiene lontane le bestie) e il…"
@@ -458,6 +450,10 @@
  "7414e4da6d8b": {
   "en": "Natural and Crafted Resources (World Lore illustration)",
   "t": "Risorse naturali e lavorate (illustrazione della Lore del mondo)"
+ },
+ "74f8c555e312": {
+  "en": "55 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "Altre 55 voci di questa pagina sono solo in <button class=\"linklike\" data-go-bts>Dietro le quinte</button>."
  },
  "756046544fb1": {
   "en": "Summary written by AI from the author's notes (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Natural and Crafted Resources.md</a>). <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
@@ -575,10 +571,6 @@
   "en": "Wood People wood is very durable, with a dark red color, and gives off a strong, woody musk when soaked (see <a href=\"/lore/beasts/#wood-people\">Wood People</a>).",
   "t": "Il legno dei Wood People è molto resistente, di un colore rosso scuro, e quando è bagnato emana un forte odore muschiato di legno (vedi <a href=\"/lore/beasts/#wood-people\">Wood People</a>)."
  },
- "923c9200e9e6": {
-  "en": "A Bread Plate (See Bread Plate/Bowl) that ended up in the water instead of with the poor.",
-  "t": "Un piatto di pane (Vedi Piatto/ciotola di pane) finito in acqua invece che ai poveri."
- },
  "929e5218c0e2": {
   "en": "Topiela skin (See Fauna &gt; Topiela), tanned and laced with braided rope into a waterproof pouch.",
   "t": "Pelle di Topiela (Vedi Fauna › Topiela), conciata e allacciata con corda intrecciata in un borsello impermeabile."
@@ -639,10 +631,6 @@
   "en": "Natural &amp; Crafted Resources · #HusbandOutWorld",
   "t": "Risorse naturali &amp; lavorate · #HusbandOutWorld"
  },
- "9b4f3b06db02": {
-  "en": "54 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "Altre 54 voci di questa pagina sono solo in <button class=\"linklike\" data-go-bts>Dietro le quinte</button>."
- },
  "9cb39c0f7a1e": {
   "en": "Half-eaten Fish",
   "t": "Pesce mezzo mangiato"
@@ -687,10 +675,6 @@
   "en": "Bone Wood",
   "t": "Bone Wood"
  },
- "a8e2ab930230": {
-  "en": "The antifreeze gel squeezed from a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
-  "t": "Il gel antigelo spremuto da una liana di Rakuja (Vedi Flora › Rakuja, e Cianfrusaglie &amp; tesori › Liana di Rakuja). La liana lo produce quando sente il freddo, quindi una liana tirata fuori da acqua fredda ne conserva ancora un po'."
- },
  "a9600f9a93f3": {
   "en": "Everyone buys nari gels (See Science - Nari Gels), so their empty vials end up everywhere, the water included.",
   "t": "Tutti comprano i gel nari (Vedi Scienza › Gel nari), quindi le loro fiale vuote finiscono ovunque, acqua compresa."
@@ -702,10 +686,6 @@
  "aae8079e464c": {
   "en": "The wood of the Black Sapphire Tree, a rare lone tree found between Flatland and Forway that looks dead and soaks up Soul Energy from its surroundings (see <a href=\"/lore/flora/#black-sapphire-tree\">Black Sapphire Tree</a>). Dark and dense, it keeps Soul Energy from leaking like no other wood, even better than Soul Wood; it's used with nari stones, sigils and Soul Energy containers to keep the Soul Energy from leaking. A single small or medium tree can cost a whole sapphire. Black wood badges are given to city officials, kingdom representatives and embassy representatives.",
   "t": "Il legno del Black Sapphire Tree, un raro albero solitario che si trova tra Flatland e Forway, che sembra morto e assorbe l'Energia dell'anima da ciò che lo circonda (vedi <a href=\"/lore/flora/#black-sapphire-tree\">Black Sapphire Tree</a>). Scuro e denso, impedisce all'Energia dell'anima di fuoriuscire come nessun altro legno, perfino meglio del legno d'anima; si usa con pietre nari, sigilli e contenitori di Energia dell'anima per evitare che l'Energia dell'anima fuoriesca. Un solo albero piccolo o medio può costare un sapphire intero. I tesserini di black wood vengono dati ai funzionari delle città, ai rappresentanti dei regni e ai rappresentanti delle ambasciate."
- },
- "acf2e48ff225": {
-  "en": "~8 Pearls",
-  "t": "~8 Pearl"
  },
  "ad4b77329ac7": {
   "en": "Two lengths of the Wood People's rubbery vine (See Junk &amp; Treasure &gt; Rubbery Vine), braided by hand into a stronger rope. Fishers braid it from vines they pull out of the water.",
@@ -790,6 +770,10 @@
  "bd7eac52298a": {
   "en": "Soul Wood ~22–102 Pearls; Black Wood ~62–158 Pearls (materials and shipping)",
   "t": "legno d'anima ~22–102 Pearl; Black Wood ~62–158 Pearl (materiali e spedizione)"
+ },
+ "bdad70d83119": {
+  "en": "Fat grubs and larvae dug from riverbanks and the forest floor, kept in a jar of wet moss. Sold by the jar in every town, and a forager turns them up on the road.",
+  "t": "Grosse larve e vermi scavati dalle rive dei fiumi e dal sottobosco, tenuti in un barattolo di muschio bagnato. Si vendono a barattolo in ogni città, e chi raccoglie lungo la strada ne trova."
  },
  "be3b58cc65f3": {
   "en": "Old Boot",
@@ -926,10 +910,6 @@
  "dacd4599988d": {
   "en": "Scraps or bait. Worth very little.",
   "t": "Avanzi o esca. Vale pochissimo."
- },
- "db530238cd9e": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk.",
-  "t": "Una pietra fost grande come un pugno in una custodia di vetro e legno con un'apertura in cima. A contatto con l'acqua salata, brilla più di quanto farebbe una candela (su Vraki le candele non esistono, e nemmeno le lampade a olio). La pietra dura circa un anno se usata soprattutto di notte. Una lampada fost grande e nuova è insolitamente luminosa (come lo studio di un dentista) e può costare quanto una manciata di amethyst, un prezzo salato per la gente comune."
  },
  "df27099ccaf2": {
   "en": "~5 Pearls (soot)",
