@@ -221,7 +221,7 @@
     var food = opts.food ? d.food.per_day * days * people : 0;
     if (opts.food && d.food.status === 'proposed') proposed[d.food.q] = true;
     var fares = fare * people;
-    var crossings = crossingsOf(g, legsOf(g, path), way, people);
+    var crossings = crossingsOf(g, legsOf(g, path), way, people);   // a crossing's minutes stay hours, not a day
     crossings.forEach(function (x) { if (x.q) proposed[x.q] = true; });
     var cost = { fares: Math.round(fares), escort: escort, inns: Math.round(innCost), upkeep: upkeep, food: food,
       crossings: crossings.reduce(function (a, x) { return a + x.pearls; }, 0) };
@@ -248,7 +248,10 @@
         if (a < 0 || b < 0 || a === b) continue;
         var walk = x.walk_free && way.land_only && !way.fare;
         var wagon = x.wagon && (x.wagon_ways || []).indexOf(way.id) >= 0 ? x.wagon : 0;
+        // on foot the other way round (Waterfall's Cliff Walk): free, but it takes its minutes to reach that side
+        var mins = walk && x.walk_minutes_to ? +x.walk_minutes_to[b] || 0 : 0;
         out.push({ id: x.id, name: x.name, person: walk ? 0 : x.person, wagon: wagon, walk: walk, people: people,
+          walk_name: walk ? x.walk_name || '' : '', minutes: mins, up: walk && b < a,
           pearls: (walk ? 0 : x.person * people) + wagon,
           q: x.status === 'proposed' ? x.q : x.sides_status === 'proposed' ? x.sides_q : null });
       }
@@ -322,6 +325,7 @@
       if (parts.length) txt += ' (' + parts.concat(left ? [left + ' ' + (left === 1 ? W.pearl : W.pearls)] : []).join(', ') + ')';
       return txt + (each ? ' ' + each : '');
     }
+    function hours(m) { return (Math.round(m / 30) / 2).toLocaleString() + ' ' + W.hours; }   // 240 -> "4 h", 150 -> "2.5 h"
     function count(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
 
     function resolve(v) {   // what an end's text names: a place, or a spot
@@ -421,7 +425,7 @@
         [W.escort, t.cost.escort], [W.inns, t.cost.inns], [W.upkeep, t.cost.upkeep], [W.food_cost, t.cost.food]];
       // each fee at a place on the way is a line of its own, with its fare, even when it comes to nothing (a walker's stairs)
       t.crossings.forEach(function (x) {
-        var fare = [x.walk ? W.walk_free : money(x.person, W.each)];
+        var fare = [x.walk ? W.walk_free + (x.walk_name ? ', ' + x.walk_name + ': ' + hours(x.minutes) + ' ' + (x.up ? W.up : W.down) : '') : money(x.person, W.each)];
         if (x.wagon) fare.push(money(x.wagon) + ' ' + W.wagon);
         rows.push([esc(x.name) + (x.q ? ' *' : '') + ' <span class="travel-planner__fare">(' + esc(fare.join(', ')) + ')</span>', x.pearls, true]);
       });
@@ -431,6 +435,7 @@
       var facts = [count(t.nights, W.night, W.nights)];
       if (t.water) facts.push(t.water + ' ' + W.by_boat);
       if (t.km) facts.push(W.off_road + ': ' + t.km.toLocaleString() + ' ' + W.km);
+      t.crossings.forEach(function (x) { if (x.minutes) facts.push(x.walk_name + ': +' + hours(x.minutes)); });
       h += '<p class="travel-planner__facts">' + esc(facts.join(' · ')) + '</p>';
       if (t.way.land_only && t.water) h += '<p class="travel-planner__note">' + esc(W.water_walk) + '</p>';
       // the legs

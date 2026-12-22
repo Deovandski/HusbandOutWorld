@@ -43,7 +43,7 @@ WORDS = {
     'levels': {'1': 'Low', '2': 'Watch out', '3': 'High'},
     'inn_at': 'Road inn', 'proposed': 'Proposed: waits on the author\'s answer', 'rules': 'Travel rules',
     'free': 'free', 'pearls': 'pearls', 'pearl': 'pearl', 'each': 'each', 'party': 'for the party',
-    'water_walk': 'The water is crossed by the shared boat.', 'wagon': 'for the wagon', 'walk_free': 'free on foot',
+    'water_walk': 'The water is crossed by the shared boat.', 'wagon': 'for the wagon', 'walk_free': 'free on foot', 'hours': 'h', 'up': 'up', 'down': 'down',
     'spot': 'A spot on the map', 'here_x': 'X', 'here_y': 'Y',
     'noscript': 'The travel planner needs JavaScript. The roads and their circles are in the lists under the map.',
 }
@@ -57,7 +57,7 @@ def travel_planner_html(uid, map_id, src, title=None, words=None, rules_link='',
     script_words = ('circles', 'circle', 'days', 'day', 'nights', 'night', 'total', 'fares', 'escort', 'inns', 'upkeep',
                     'food_cost', 'ferry', 'stops', 'by_boat', 'by_land', 'main_road', 'off_road', 'km', 'edge', 'beyond',
                     'danger', 'bandits', 'nature', 'hash', 'band', 'inn_at', 'proposed', 'free', 'pearls', 'pearl', 'each',
-                    'party', 'water_walk', 'wagon', 'walk_free', 'none', 'no_way', 'spot', 'picking', 'pick', 'copied', 'share')
+                    'party', 'water_walk', 'wagon', 'walk_free', 'hours', 'up', 'down', 'none', 'no_way', 'spot', 'picking', 'pick', 'copied', 'share')
     # the words the script writes with, as text in the page (so the site's translations reach them), never shown
     said = ''.join(f'<span data-w="{k}">{esc(w[k])}</span>' for k in script_words)
     said += ''.join(f'<span data-w="level{n}">{esc(v)}</span>' for n, v in w['levels'].items())
