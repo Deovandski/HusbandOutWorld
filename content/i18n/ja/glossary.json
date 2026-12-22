@@ -109,7 +109,22 @@
   "Nari Bombs": "ナリ爆弾",
   "Goodbye Cliff": "さよならの崖",
   "Cruro Swamps": "クルロ湿地",
-  "mongoloid beast": "蒙古症の獣"
+  "mongoloid beast": "蒙古症の獣",
+  "Forests": "森林",
+  "Highlands": "高地",
+  "Lowlands": "低地",
+  "Open Land": "開けた土地",
+  "Swamps": "湿地",
+  "Land Regions": "土地の地域",
+  "Danger types": "危険の種類",
+  "Danger 1 Low / 2 Watch out / 3 High": "1 低 / 2 要注意 / 3 高",
+  "Watch out": "要注意",
+  "Bandits": "盗賊",
+  "Grubs": "地虫",
+  "Nica Seeds": "ニカの種",
+  "Bait": "餌",
+  "Keeping Fish": "魚を飼う",
+  "Fish Roe": "魚卵 (Sanbi Fish Roe = サンビの魚卵)"
  },
  "names": {
   "Adi": "アディ",
@@ -239,7 +254,7 @@
   "Half": "ハーフ",
   "Hanako": "ハナコ",
   "Harry": "ハリー",
-  "Hidden Sorenos": "ヒドゥン・ソレノズ",
+  "Hidden Soreno": "ヒドゥン・ソレノ",
   "Hifuna": "ヒフナ",
   "Hifuna People": "ヒフナピープル",
   "Hifuna Wood People": "ヒフナ・ウッドピープル",
@@ -352,7 +367,8 @@
   "Ptaina": "プタイナ",
   "Purplebread": "パープルブレッド",
   "Purply Smart Lambic Beer": "パープリー・スマート・ランビック・ビール",
-  "Pussy Power": "プッシーパワー",
+  "Pussy Power": "プッシーパワー (the PPs' former name)",
+  "PPs": "PPs (Latin letters in every language, Deo's ruling on #459; the faction's name since #307, formerly Pussy Power)",
   "Rakuja": "ラクジャ",
   "Rebula": "レブラ",
   "Red": "レッド",
@@ -688,7 +704,14 @@
   "Gony": "ゴニー",
   "Gydy": "ギディ",
   "Jonabuca": "ジョナブカ",
-  "Fanbiro": "ファンビロ"
+  "Fanbiro": "ファンビロ",
+  "Byblood": "バイブラッド",
+  "Bysun": "バイサン",
+  "Sunland": "サンランド",
+  "Endless Forest": "エンドレスフォレスト (coined, by sound like Endlessfog: Deo's ruling on #459)",
+  "Monica Swarm": "モニカ・スウォーム",
+  "Lure Glow Gel": "ルアー・グロウ・ジェル",
+  "Rakuja Gel": "ラクジャのジェル"
  },
  "landmarks": {
   "Blue Wozen Den": "青ウォゼンの巣窟",
@@ -880,10 +903,26 @@
   "West Ground": "西の地",
   "North Ground": "北の地",
   "Pharaohs": "ファラオたち",
-  "Big Rock": "大岩"
+  "Big Rock": "大岩",
+  "Flatland Lakes": "フラットランド湖群",
+  "Flatland's Oasis": "フラットランドのオアシス",
+  "Freeish Lakes": "フリーイッシュ湖群",
+  "Cruro Forests": "クルロの森",
+  "Delta Forests": "デルタの森",
+  "Freeish Forests": "フリーイッシュの森",
+  "Sanbi Forests": "サンビの森",
+  "Triangle Forests": "トライアングルの森",
+  "Fuhrair Mountains": "フライア山脈",
+  "Nari Mountains": "ナリ山脈",
+  "Buhraies Plains": "ブライエス平原",
+  "The Gandew desert": "ガンデュー砂漠",
+  "The plains": "平原",
+  "Plateau": "台地",
+  "Manhia’s Crazy Circus": "マニアの狂気のサーカス"
  },
  "notes": {
   "timehunk": "Deo's ruling (#310): Latin letters, no spaces around it in Japanese text; its size word is a kanji prefix.",
-  "landmarks": "Names on the map, in-world books and water regions, as the Japanese text writes them (#310)."
+  "landmarks": "Names on the map, in-world books and water regions, as the Japanese text writes them (#310).",
+  "PPs": "Deo's ruling on #459 (answer 15, \"latin\"): PPs stays in Latin letters. Pussy Power is the former name; keep プッシーパワー where the text uses the old name (the novels, the old insignia)."
  }
 }
