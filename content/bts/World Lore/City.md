@@ -503,7 +503,7 @@ Statues of the land's beasts and fauna stand around, with eyes of pure Fost ston
 
 # Sweetlake
 
-The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands. The town is split between the island in the center of the lake and the shore by the road, with lots of boats going back and forth; there are no bridges, because of how big the lake is. The shore has two villages, Byblood and Bysun, if you can technically call them villages: basically the connecting points between the road and the islands, so this is a sparser city, maybe a district of Sweetlake. Byblood's name came as it was, and still is, another point of connection between the Sweetlake islands and Blood; nothing is really different on the other side, at Bysun, which is named so because of being closer to Sundeath. Byblood has its own boat crossing to the islands, like Bysun.
+The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands. The town is split between the island in the center of the lake and the shore by the road, with lots of boats going back and forth; there are no bridges, because of how big the lake is. The shore has two villages, Byblood and Bysun, if you can technically call them villages: basically the connecting points between the road and the islands, so this is a sparser city, maybe a district of Sweetlake. Byblood's name came as it was, and still is, another point of connection between the Sweetlake islands and Blood; nothing is really different on the other side, at Bysun, which is named so because of being closer to Sundeath. Byblood has its own boat crossing to the islands, like Bysun, and the road to Blood crosses the lake there.
 
 #### Politics, society and culture
 

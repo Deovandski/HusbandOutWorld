@@ -753,3 +753,15 @@ GitHub issue #487, from the Vraki West March campaign's lanes off the map (Vraki
 - 3, Bysun's name: City › Sweetlake › Isekai History, in his words with the grammar polished: "at Bysun, which is named so because of being closer to Sundeath".
 - 4, the Fihi: not part of this issue (#487); it belongs with the Fihi's habitats, not this branch.
 - `decided`: the rulings above.
+
+**Asked** (2026-12-22, in the chat): "1. Crossing length: Byblood's crossing to the island is 2 circles over the water. Is that the right count? 2. Sweetlake to Blood road: it still crosses the lake by Bysun, which takes 8 circles. Going by Byblood would take 5. Should the road go by Byblood?"
+
+**His answer** (2026-12-22, in the chat):
+
+> 1) Yep
+> 2) Yes
+
+**Applied**
+- 1: the crossing stays 2 circles (289, 290).
+- 2: `content/world-map.json` › routes: **Sweetlake to Blood** crosses the lake by Byblood: 290, 289, 216, 217, 222, 5 circles (it was 201, 195, 191, 202, 207, 216, 217, 222 by Bysun, 8). The crossing is now that road's water part, so the separate Byblood to Sweetlake village road above is taken out again, in line with his answer that the villages sit right on a circle. Bysun's crossing (195, 201) stays on the Sundeath to Sweetlake road. The question is out of `questions`.
+- `decided`: the rulings above.
