@@ -43,7 +43,7 @@ WORDS = {
     'levels': {'1': 'Low', '2': 'Watch out', '3': 'High'},
     'inn_at': 'Road inn', 'proposed': 'Proposed: waits on the author\'s answer', 'rules': 'Travel rules',
     'free': 'free', 'pearls': 'pearls', 'pearl': 'pearl', 'each': 'each', 'party': 'for the party',
-    'water_walk': 'The water is crossed by the shared boat.', 'ferry_note': 'Not in the total: it depends on the bank.',
+    'water_walk': 'The water is crossed by the shared boat.', 'wagon': 'for the wagon', 'walk_free': 'free on foot',
     'spot': 'A spot on the map', 'here_x': 'X', 'here_y': 'Y',
     'noscript': 'The travel planner needs JavaScript. The roads and their circles are in the lists under the map.',
 }
@@ -57,7 +57,7 @@ def travel_planner_html(uid, map_id, src, title=None, words=None, rules_link='',
     script_words = ('circles', 'circle', 'days', 'day', 'nights', 'night', 'total', 'fares', 'escort', 'inns', 'upkeep',
                     'food_cost', 'ferry', 'stops', 'by_boat', 'by_land', 'main_road', 'off_road', 'km', 'edge', 'beyond',
                     'danger', 'bandits', 'nature', 'hash', 'band', 'inn_at', 'proposed', 'free', 'pearls', 'pearl', 'each',
-                    'party', 'water_walk', 'ferry_note', 'none', 'no_way', 'spot', 'picking', 'pick', 'copied', 'share')
+                    'party', 'water_walk', 'wagon', 'walk_free', 'none', 'no_way', 'spot', 'picking', 'pick', 'copied', 'share')
     # the words the script writes with, as text in the page (so the site's translations reach them), never shown
     said = ''.join(f'<span data-w="{k}">{esc(w[k])}</span>' for k in script_words)
     said += ''.join(f'<span data-w="level{n}">{esc(v)}</span>' for n, v in w['levels'].items())
@@ -107,9 +107,13 @@ def _check(rules, data):
             raise SystemExit(f'content/travel.json: main road {a}–{b} names a place content/world-map.json does not have')
         if frozenset((a, b)) not in ends:
             raise SystemExit(f'content/travel.json: main road {a}–{b} is not a road in content/world-map.json')
-    for f in rules.get('ferries', []):
+    for f in rules.get('crossings', []):
         if f['place'] not in ids:
-            raise SystemExit(f'content/travel.json: the ferry at {f["place"]} names a place content/world-map.json does not have')
+            raise SystemExit(f'content/travel.json: the {f["name"]} names a place content/world-map.json does not have')
+        for side in f.get('sides', []):
+            for other in side:
+                if frozenset((f['place'], other)) not in ends:
+                    raise SystemExit(f'content/travel.json: the {f["name"]} names a road {f["place"]}–{other} content/world-map.json does not have')
     if not any(w['id'] == 'shared' for w in rules['ways']):
         raise SystemExit('content/travel.json: the ways need "shared" (the water of a land-only way goes by it)')
 

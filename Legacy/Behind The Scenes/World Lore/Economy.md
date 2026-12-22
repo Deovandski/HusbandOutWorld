@@ -170,19 +170,37 @@
 # **Days on the Road**
 
 * A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights. (See World Lore Q&A › Travel, T2.)
+* Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day. (See World Lore Q&A › Travel, T2.)
 
 # **Fares by the Circle**
 
 * A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike. (See World Lore Q&A › Travel, T1.)
+* The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish. (See World Lore Q&A › Travel, T1.)
 
 # **Ways to Travel**
 
 * The Shared Wagon is the kingdom's public transport on the roads, with stops along the way; out on the water it is the Shared Boat. It is the plain fare. (See World Lore Q&A › Travel, T3.)
 * Walking is free, but slower, and more trouble finds you on the way. (See World Lore Q&A › Travel, T3.)
 * A Private Wagon comes with an escort. (See World Lore Q&A › Travel, T3.)
+* A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare. (See World Lore Q&A › Travel, T3.)
+* A Private Wagon, or a Private Boat on the water, costs 1.6 times the Shared Wagon's fare per traveller, plus 8 Pearls a circle for the party's escort, and has a bunk every night. (See World Lore Q&A › Travel, T3.)
 * An Egua often travels on boats with people. Keeping one costs about a Pearl a day. (See World Lore Q&A › Travel, T4.)
+* Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle. (See World Lore Q&A › Travel, T4.)
 
 # **Nights on the Road**
 
 * There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck. (See World Lore Q&A › Travel, T5.)
 * The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's. (See World Lore Q&A › Travel, T5.)
+* A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price. (See World Lore Q&A › Travel, T5.)
+
+# **Food on the Road**
+
+* Food on the road comes to about 3 Pearls a day per traveller. (See World Lore Q&A › Travel, T6.)
+
+# **Off the Roads**
+
+* Off the roads, a traveller makes about 30 Km a day, for free and sleeping outside. A place within 45 Km of a road circle counts as on the road. (See World Lore Q&A › Travel, T7.)
+
+# **Ferries and Elevators**
+
+* The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person and 15 Pearls a wagon, per passage. (See World Lore Q&A › Travel, T8.)
