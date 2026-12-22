@@ -7,6 +7,10 @@
   "en": "Red Wingas insignia: a red parrot head with a white face in a circle with a red border.",
   "t": "雷德温加斯徽章：圆圈里一个白脸的红色鹦鹉头，圆圈有红色边框。"
  },
+ "071ab46330a1": {
+  "en": "PPs insignia, the official one: three white lines meeting in a Y, with a short line rising between its arms.",
+  "t": "PPs 的官方徽章：三条白线交汇成一个 Y 字，Y 的两臂之间升起一条短线。"
+ },
  "0bf8ab96fc36": {
   "en": "<strong>Identification:</strong> a Magina petal hidden in their clothes.",
   "t": "<strong>识别：</strong>藏在衣服里的一片玛吉纳花瓣。"
@@ -14,18 +18,6 @@
  "0c167c2439bd": {
   "en": "<strong>Members:</strong> a handful of Forway City officials, plus some Black Sapphire adventurers.",
   "t": "<strong>成员：</strong>几位福威城官员，外加一些布莱克萨菲尔级冒险者。"
- },
- "0d17316c155d": {
-  "en": "<strong>Area of operation:</strong> local, depending on the impersonating group.",
-  "t": "<strong>活动区域：</strong>本地的，取决于冒名的团伙。"
- },
- "15399877b1e2": {
-  "en": "Hidden Sorenos",
-  "t": "希登索雷诺斯"
- },
- "1794ef59de36": {
-  "en": "<strong>Area of operation:</strong> from Forway throughout the rest of the kingdoms, through their agents.",
-  "t": "<strong>活动区域：</strong>通过他们的密探，从福威一直到其他各个王国。"
  },
  "18a547d903bd": {
   "en": "To most people, they're an urban legend. The core members are few and far between, but they still have pull through the Forway ranks. If you're under their gaze, you can disappear without a trace and never be seen again. Some of what people blame on them is true; some is wrongly pinned on them.",
@@ -55,10 +47,6 @@
   "en": "Created by \"the boss\": see Kozaku Forway.",
   "t": "由“老大”创立：见小作·福威。"
  },
- "20bc2f195116": {
-  "en": "<strong>Area of operation:</strong> between Forway City and the Sanbi Kingdom, mostly attacking specific travelers, but sometimes looting houses when the chance arises.",
-  "t": "<strong>活动区域：</strong>在福威城和桑比王国之间，主要袭击特定的旅人，但有机会时也会洗劫房屋。"
- },
  "20e4ecb55e72": {
   "en": "Their name is kind of known more for being a secret society of sorts rather than a faction. Interestingly enough, nobody knows why they are on this list, as no average citizen seems to have crossed paths with them. Still, apparently, they piss off Forway officials so much their insignia is permanently plastered on “TOP WANTED. “ Well—some scholars assume they are behind the worst gossip, which sometimes are actual truths shared about specific individuals.",
   "t": "他们的名字之所以为人所知，更多是因为他们是某种秘密社团，而不是一个派系。有趣的是，没人知道他们为什么会出现在这个名单上，因为似乎没有哪个普通市民和他们打过交道。不过，显然他们把福威官员气得不轻，以至于他们的徽章被永久地贴在“头号通缉”上。嗯——有些学者认为他们是最恶毒的流言的幕后推手，而那些流言有时是关于特定个人的真实情况。"
@@ -66,6 +54,14 @@
  "226ef32a6e74": {
   "en": "Public text: factions.md",
   "t": "公开文本：factions.md"
+ },
+ "242a7b0bb120": {
+  "en": "<strong>Area of operation:</strong> all regions, since Sapphires are accepted everywhere. On the map, a small presence in Old Fuhrair, Fuhrair, Flatland and Forway.",
+  "t": "<strong>活动区域：</strong>所有地区，因为萨菲尔到处都收。在地图上，在旧弗莱尔、弗莱尔、弗拉特兰和福威有少量势力。"
+ },
+ "24962549eda2": {
+  "en": "A group of ex-adventurers who fell from grace after growing discontent with the predatory revival fees from the Adventurer’s guild. They turned into banditry, explicitly aiming to steal money from Forway treasuries. That promise led them to grow in size to a formidable scale. Most of their actions have been thwarted, and the faction’s HQ taken over by Forway, but whenever you chop down a tree, another sprouts somewhere else. The main reason they have been on Forway’s kill-on-sight list was their successful robbery of three nari stone caches which market price would put it at tens of Sapphires—they did recover part of it after identifying one of the stealers after he hurt himself opening the vault, and bleed on the floor. Forway suspects they are still in the tens of members, and because there must be some adventurers amongst their ranks, exterminating them is proving impossible due to them spying on other adventurers taking quests.",
+  "t": "一群前冒险者，对冒险者公会掠夺性的复活费用越来越不满，最终堕落。他们干起了强盗的勾当，明确以偷取福威金库里的钱为目标。这个承诺让他们的规模壮大到了令人生畏的地步。他们的大多数行动都被挫败了，派系的总部也被福威夺走，但砍倒一棵树，别处又会冒出另一棵。他们之所以上了福威的格杀勿论名单，主要是因为他们成功抢走了三个纳里石储藏库，按市价算值几十个萨菲尔——在认出其中一个窃贼之后，福威确实追回了一部分，那人在打开金库时弄伤了自己，血流了一地。福威怀疑他们仍有几十名成员，而且他们中间肯定有一些冒险者，由于他们会监视其他接任务的冒险者，要把他们赶尽杀绝已被证明是不可能的。"
  },
  "30f603fa8426": {
   "en": "Keep track of your surroundings at all times.",
@@ -111,9 +107,13 @@
   "en": "Three small bandit groups in Triangle City joined forces to control the city from the shadows, which worked, given the city's shady past. They're few compared to the city's size, but they work hand in hand with city officials to keep as tight a grip as possible on people's opinions and actions.",
   "t": "特赖安格尔城的三个小强盗团伙联合起来，从幕后控制这座城市，鉴于这座城市不光彩的过去，这招奏效了。和城市的规模比起来他们人很少，但他们和城市官员携手合作，尽可能牢牢地掌控人们的观点和行为。"
  },
- "4935a261b954": {
-  "en": "<strong>Area of operation:</strong> all over, seeking out injustices and solving them with their bare fists.",
-  "t": "<strong>活动区域：</strong>到处都是，寻找不公并用赤手空拳解决。"
+ "481be93e464d": {
+  "en": "The PPs, once Pussy Power, went through a rebranding, a mix of politics and drama, after the infighting got really big; Pussy Power belongs to the old name. The insignia above is the official one. Their old insignia, below, is from when they were at their peak size, before the infighting got really big.",
+  "t": "PPs 原名普西帕瓦，在内讧闹得非常大之后，经历了一次政治与闹剧交织的品牌重塑；普西帕瓦是旧名字。上面的徽章是官方徽章。下面的旧徽章来自他们规模最盛、内讧还没闹大的时候。"
+ },
+ "487822e09982": {
+  "en": "<strong>Area of operation:</strong> all over, seeking out injustices and solving them with their bare fists. On the map, the whole south, Sundeath included, and into Forway.",
+  "t": "<strong>活动区域：</strong>到处寻找不公，用赤手空拳解决。在地图上，是包括桑德斯在内的整个南部，并延伸进福威。"
  },
  "49cf1ee2d841": {
   "en": "Sleep your way into becoming a proxy, and you shall no longer swallow. Otherwise, swallow like no other and rise until you become the next Madam (of a given brothel; still a proxy business under Laura).",
@@ -123,9 +123,9 @@
   "en": "<strong>Identification:</strong> varies. Some hide a paper stamp in their fat folds.",
   "t": "<strong>识别：</strong>各不相同。有些人把一张纸印章藏在自己的肥肉褶里。"
  },
- "4e3a5db34423": {
-  "en": "Small Factions",
-  "t": "小型派系"
+ "4f392a43933d": {
+  "en": "<strong>Area of operation:</strong> Triangle City. On the map, Triangle City's underbelly.",
+  "t": "<strong>活动区域：</strong>特赖安格尔城。在地图上，是特赖安格尔城的黑暗面。"
  },
  "4fcf50eb731e": {
   "en": "<strong>Recruitment:</strong> they \"recruit\" Wozefaries by acquiring them in the desert before the Flatland people do, or pick young humans who are hired by a proxy of their own will. They're raised inside the proxy's business (brothels, flower shops, etc.), and when they come of age, Laura gives them contracts to sign. Then the proxy and the Madam decide whether each becomes an Agent or an Entertainer, depending on how much they trust them and whether they'd fit Laura's other \"business\" endeavors. All agents are raised through the proxies, and anyone who disobeys the proxy or Laura is forced into \"entertainment\" and dirty jobs. Young people are lured in by all kinds of promises, especially a richer life. After working very loyally as an entertainer, someone might be promoted to proxy; some agents become proxies too.",
@@ -139,21 +139,17 @@
   "en": "Agent",
   "t": "密探"
  },
- "6094f7711352": {
-  "en": "Hidden Sorenos insignia: a line drawing of a small round rodent in a black square frame.",
-  "t": "希登索雷诺斯徽章：一幅线条画，画着一只圆滚滚的小啮齿动物，在一个黑色方框里。"
- },
- "62d9e04cc49e": {
-  "en": "Large Factions",
-  "t": "大型派系"
- },
- "67f55e0ee5b1": {
-  "en": "<strong>Area of operation:</strong> Triangle City.",
-  "t": "<strong>活动区域：</strong>特赖安格尔城。"
+ "61b77f315210": {
+  "en": "PPs",
+  "t": "PPs"
  },
  "68830797ca07": {
   "en": "163 (images illustration)",
   "t": "163（插图）"
+ },
+ "69c6df321a4a": {
+  "en": "<strong>Area of operation:</strong> from Forway throughout the rest of the kingdoms, through their agents. On the map, they act out of Forway, and Flatland's bandit guilds are folded under them.",
+  "t": "<strong>活动区域：</strong>从福威出发，通过他们的特工遍及其余各王国。在地图上，他们以福威为据点行动，弗拉特兰的强盗公会归入他们旗下。"
  },
  "6cbabddebdff": {
   "en": "Entertainer",
@@ -163,13 +159,13 @@
   "en": "A group inside Forway's administration that seeks power by unifying Forway into a single nation, then bringing every leader under its command. Their formal goal is to finish what the courtroom scientists started: abolish the kingdoms altogether, one nation under Forway. The scientists toppled the kings in 680 A.G. but stopped short: Forway ended up a controller between the kingdoms, more a united council than a crown, and the Black Sapphires still mean to go all the way. Not the same as the Hidden Soreno, but with somewhat similar goals.",
   "t": "福威行政体系内部的一个团体，想通过把福威统一成单一国家、再把每一位领袖都置于自己的指挥之下来谋取权力。他们正式的目标是完成宫廷科学家们开始的事业：彻底废除各王国，在福威之下建立一个国家。科学家们在 680 A.G. 推翻了国王，但没有做到底：福威最终成了各王国之间的协调者，更像一个联合议会而不是一顶王冠，而布莱克萨菲尔斯仍然打算走到最后。和希登索雷诺不是一回事，但目标有些相似。"
  },
- "764f21af36e8": {
-  "en": "<strong>Area of operation:</strong> all regions, since Sapphires are accepted everywhere.",
-  "t": "<strong>活动区域：</strong>所有地区，因为萨菲尔在哪里都被接纳。"
- },
  "7768bd231343": {
   "en": "Factions (World Lore illustration)",
   "t": "派系（世界观插图）"
+ },
+ "79f42ad0b2b2": {
+  "en": "<strong>Area of operation:</strong> decentralized. On the map, wherever Black Magina, the Blue Wozens, Hidden Soreno, the Triangle Lovers and the Wood People are, and from Forway to Flatland.",
+  "t": "<strong>活动区域：</strong>分散的。在地图上，凡是布莱克玛吉纳、布卢沃增斯、希登索雷诺、特赖安格尔洛弗斯和伍德皮普尔所在之处，以及从福威到弗拉特兰。"
  },
  "7b0a5f4efbd3": {
   "en": "A small group of Toleridemian men that turned into banditry to get extra beer money. They were swiftly brought to justice, but the name and insignia stuck, and like-minded people started to get behind this insignia to prove a point. They are a genuinely decentralized group of bandits that still share a single purpose of drinking beer with other people’s balls.",
@@ -195,10 +191,6 @@
   "en": "Three small bandit groups in Triangle city merged into a bigger one over time, perhaps with assistance from the ruling family to further micromanage everything. When The Prosperity Treaty was enacted, and Forway officials came to the city to set up the embassy and gather information, they were met with resistance. This resistance grew so fierce that the city turned on Forway to establish itself as a kingdom. Forway tried to be precise in its killings to crumble the organization, but people’s devotion to the “triangle way“ proved too problematic. To prevent a massacre, Forway made a special deal where their Triangle embassy would have less administrative powers over the city, and they opened an additional room in the city embassy dedicated to this faction for the sake of preventing a simple mistake on their end or from most likely an adventurer, from blowing into a hot mess.",
   "t": "特赖安格尔城的三个小强盗团伙随着时间的推移合并成了一个更大的团伙，也许是在统治家族的协助下，以便进一步事无巨细地掌控一切。当《繁荣条约》颁布、福威官员来到这座城市设立大使馆并收集信息时，他们遭到了抵抗。这种抵抗变得如此激烈，以至于这座城市与福威反目，想把自己建立成一个王国。福威试图精准地实施杀戮来瓦解这个组织，但事实证明人们对“三角之道”的忠诚太难对付了。为了防止一场屠杀，福威达成了一项特别协议，让特赖安格尔大使馆对这座城市的行政权力少一些，并在城市大使馆里专门为这个派系开辟了一个额外的房间，以防他们自己——或者更可能是某个冒险者——犯下一个简单的错误，最后闹得一发不可收拾。"
  },
- "817527e5d2f3": {
-  "en": "<strong>Area of operation:</strong> on the run.",
-  "t": "<strong>活动区域：</strong>逃亡中。"
- },
  "852c466805c9": {
   "en": "Red Winga",
   "t": "雷德温加"
@@ -223,6 +215,10 @@
   "en": "<strong>Members:</strong> 3 Trianglers, 30+ Lovers.",
   "t": "<strong>成员：</strong>3 名特赖安格勒斯，30 名以上的洛弗斯。"
  },
+ "897760ce5a6e": {
+  "en": "<strong>Area of operation:</strong> in Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. Their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with. On the map they're a presence in the cities and kingdoms: heavy in Forway and Flatland, medium in Freeish and Deltacross, some in Sanbi and the other cities, little in Endlessfog, barely any in Tastyleaf, and none in Gandew, Fuhrair, Cruro or Ganyrami.",
+  "t": "<strong>活动区域：</strong>在第 3 卷中，他们在格林西附近抓住了西诺伊，劳拉下令给他洗脑。他们的娱乐场所以福威为中心，服务高端客户，同时收集目标的情报。他们的代理人往往是特工们打交道的副业。在地图上，他们在各城市和王国都有势力：在福威和弗拉特兰很多，在弗里伊什和德尔塔克罗斯中等，在桑比和其他城市有一些，在恩德莱斯福格很少，在泰斯蒂利夫几乎没有，在甘杜、弗莱尔、克鲁罗或加尼拉米则完全没有。"
+ },
  "8a01060a4aac": {
   "en": "<strong>Members:</strong> 4 leaders, 15+ Sorenos.",
   "t": "<strong>成员：</strong>4 名首领，15 名以上的索雷诺。"
@@ -230,6 +226,14 @@
  "8ad4f7943bfe": {
   "en": "Blue Wozens",
   "t": "布卢沃增斯"
+ },
+ "8c0085c9b945": {
+  "en": "<strong>Area of operation:</strong> around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises. On the map, the wilds between Forway and Sanbi: alongside Deltacross and up its river, the shore towards Sanbi, and north of Sanbi along the cliff and the river by Waterfall. The bandits in the Lishin Ruins around Forway are mostly the Blue Wozens, with smaller factions too.",
+  "t": "<strong>活动区域：</strong>福威周边，主要是福威至桑比的道路，大多袭击特定的旅行者，但有机会时也会洗劫民宅。在地图上，是福威与桑比之间的荒野：德尔塔克罗斯沿岸及其河流上游、朝桑比方向的海岸，以及桑比以北沿着沃特福尔旁的悬崖和河流一带。福威周围利欣遗迹里的强盗大多是布卢沃增斯，也有一些较小的派系。"
+ },
+ "8d38eaea93a4": {
+  "en": "<strong>Area of operation:</strong> mostly Tolerideme to Forway. On the map, from Tolerideme reaching into Forway, plus Bahyum Castle, whose bandits are folded under them.",
+  "t": "<strong>活动区域：</strong>主要是托勒里德梅到福威。在地图上，从托勒里德梅延伸进福威，再加上巴休姆城堡，城堡的强盗归入他们旗下。"
  },
  "8d3ba9bc8bdf": {
   "en": "Built by a small group of Forway's richest people to do all kinds of crazy deeds in the background, especially to curb their enemies' success without leaving a paper or blood trail: a way around the bureaucracy and those in power. They're slow to plan and act, but extremely precise when they strike.",
@@ -247,10 +251,6 @@
   "en": "Fallen Tree",
   "t": "福伦特里"
  },
- "94a434667658": {
-  "en": "Medium Factions",
-  "t": "中型派系"
- },
  "960d797fa4af": {
   "en": "<strong>Recruitment:</strong> woman to woman.",
   "t": "<strong>招募：</strong>女人对女人。"
@@ -259,9 +259,9 @@
   "en": "You probably met and had to “donate” stuff to them if you traveled between Forway and Sanbi. They probably have a decent den hidden with a small but trusted cluster of bandits somewhere around the region, but adventurers and Forway guards can’t seem to find it. At least they know Kozaku Forway is the person behind it all, but he’s close to a legend as nobody has seen him in forever—maybe it’s for the best, too, for he is presumed to be as powerful as Hifuna beasts after tampering his soul with Walking Heart.",
   "t": "如果你在福威和桑比之间旅行过，你大概遇到过他们，还不得不向他们“捐”了些东西。他们大概在这一带的某个地方藏着一个像样的巢穴，有一小群可靠的强盗，但冒险者和福威卫兵似乎找不到它。至少他们知道小作·福威是这一切的幕后主使，但他差不多已经成了一个传说，因为已经很久没人见过他了——也许这样也好，因为据推测，他用沃金哈特改造了自己的灵魂之后，已经和希富纳魔兽一样强大了。"
  },
- "99c00d1f3664": {
-  "en": "Bagarisas Brothers",
-  "t": "巴加里萨兄弟"
+ "9cba702b8b79": {
+  "en": "Old insignia (Pussy Power):",
+  "t": "旧徽章（普西帕瓦）："
  },
  "9e15979ed1ee": {
   "en": "<strong>Identification:</strong> they wear their insignia on dog tags, and their badge proudly on their right arm.",
@@ -270,10 +270,6 @@
  "9ea022c24750": {
   "en": "If anyone asks, say \"We are here to please you.\"",
   "t": "如果有人问，就说“我们在这里取悦您。”"
- },
- "9eb601f2b941": {
-  "en": "Once a famous guild of Wood People killers, it fell apart when some bad Wood Yabuca (apples) joined and steered it into banditry. Adventurers went after their heads, and they now seem disbanded, though some say otherwise. They act like the Blue Wozens but blame the Wood People instead, and their motive is simply easy money, not revenge. They often harass villagers for protection money against the Wood People, or deliberately set the Wood People on the village to attack it mindlessly.",
-  "t": "曾经是一个有名的伍德皮普尔猎杀者公会，当一些坏伍德亚布卡（苹果）加入并把它带上强盗之路后，它就分崩离析了。冒险者们去取他们的首级，他们现在似乎已经解散，不过也有人不这么说。他们的行事方式像布卢沃增斯，但把锅甩给伍德皮普尔，而且他们的动机只是为了轻松赚钱，而不是报仇。他们常常骚扰村民，收取抵御伍德皮普尔的保护费，或者故意让伍德皮普尔去盲目地袭击村子。"
  },
  "9f9f45a942a5": {
   "en": "Hides communication, deals with agents",
@@ -291,17 +287,9 @@
   "en": "<strong>Identification:</strong> a small paper drawing they hide away, as a badge of their honor and intentions.",
   "t": "<strong>识别：</strong>他们藏起来的一张小纸画，作为他们荣誉和意图的身份牌。"
  },
- "a66352080479": {
-  "en": "<strong>Area of operation:</strong> around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises.",
-  "t": "<strong>活动区域：</strong>福威一带，主要在福威–桑比大道上，主要袭击特定的旅人，但有机会时也会洗劫房屋。"
- },
  "a67663ee5a07": {
   "en": "<strong>Recruitment:</strong> the rich aristocrats' most trusted people are enrolled as Sorenos.",
   "t": "<strong>招募：</strong>富有贵族最信任的人会被吸收为索雷诺。"
- },
- "a6c2dcf7f26a": {
-  "en": "<strong>Area of operation:</strong> in Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. Their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with.",
-  "t": "<strong>活动区域：</strong>她们的娱乐场所以福威为中心，服务高端客户，收集目标的情报。第 3 卷里，她们在格林西附近抓住了西诺伊，劳拉下令给他洗脑。她们的代理生意往往是密探们打交道的副业。"
  },
  "a9b60159a172": {
   "en": "Katsuki Flatland, Katsumi Flatland, and 80+",
@@ -310,6 +298,14 @@
  "a9deaa78b05d": {
   "en": "Sex, gathering information, etc.",
   "t": "性、收集情报等"
+ },
+ "aaa884ce1726": {
+  "en": "<strong>Area of operation:</strong> local, depending on the impersonating group. On the map, as Beer Balls (and alike): the Deltacross trails, the Ganyrami ruins, the Aldemeri plains down the paths to the upper part of Triangle's island (not into Triangle City), the sea routes from the island to Endlessfog, and Tastyleaf. Nothing in Cruro.",
+  "t": "<strong>活动区域：</strong>本地的，取决于冒名的团伙。在地图上，作为比尔博尔斯（及类似团伙）：德尔塔克罗斯的小径、加尼拉米遗迹、沿小路下到特赖安格尔岛北部的阿尔德梅里平原（不进入特赖安格尔城）、从岛上到恩德莱斯福格的海路，以及泰斯蒂利夫。克鲁罗没有。"
+ },
+ "b08d2d009ae0": {
+  "en": "A super guild of sorts after many smaller woman-led guilds banded together to help each other. Their latest self-reported size was 273 which would place them into one of the largest guilds ever. However, like many things in life, when there are too many chefs in the kitchen, things quickly turn to shit. Some members of this group began acting as if they were Forway guards and taking justice into their own hands. Adventurers are a decentralized army but can only pass judgment if authorized by a proper Forway or Kingdom representative under The Prosperity Treaty Section #2 Sub 3. Given they help more than harm as it stands, and their justice rampages have been kept in check by their members, Forway did not formally place them on the wanted list like Bagarisa Brothers. Although, Forway is not keen on promoting them either, as sometimes their misjudgment of the situation causes unnecessary grievances, such as beating a father to a pulp after his child said a stupid thing for not getting the promised candy. At least PPs members are easy to spot as they wear their insignia around their right arm, so keep communication with them at a minimum and report their actions to the nearest guard—be it good or bad.",
+  "t": "一种超级公会，由许多以女性为首的小公会联合起来互相帮助而成。他们最近自报的规模是 273 人，这会让他们跻身有史以来最大的公会之列。然而，就像生活中的许多事情一样，厨子太多，事情很快就会变成一坨屎。这个团体的一些成员开始表现得好像自己是福威卫兵一样，自行执法。冒险者是一支分散的军队，但根据《繁荣条约》第 2 条第 3 款，只有在得到福威或王国的正式代表授权时才能做出裁决。鉴于就目前而言他们帮的忙比惹的祸多，而且他们的“正义”暴走也被成员们控制住了，福威并没有像对待巴加里萨兄弟那样正式把他们列入通缉名单。不过，福威也并不热衷于推广他们，因为他们有时会误判形势，引起不必要的怨恨，比如因为一个孩子没拿到答应好的糖果说了句蠢话，就把孩子的父亲打得稀巴烂。至少 PPs 成员很好认，因为他们把徽章戴在右臂上，所以尽量少和他们打交道，并把他们的行为报告给最近的卫兵——不管是好是坏。"
  },
  "b3680c5eaf14": {
   "en": "Once a famous guild of Wood People killers turned into banditry. Luckily it did not grow out of control like the Bagarisa Brothers as they shifted their goals away from hard, honest work. They are a nuisance around the Tolerideme region, and their tactics always involve using Wood People to block roads, trap wagons and carriages, and let the trees wreak havoc. Afterward, they swoop in and pick up whatever is left.",
@@ -330,18 +326,6 @@
  "b7e269062400": {
   "en": "Boss",
   "t": "老大"
- },
- "b7fd57dcada2": {
-  "en": "A super guild of sorts after many smaller woman-led guilds banded together to help each other. Their latest self-reported size was 273 which would place them into one of the largest guilds ever. However, like many things in life, when there are too many chefs in the kitchen, things quickly turn to shit. Some members of this group began acting as if they were Forway guards and taking justice into their own hands. Adventurers are a decentralized army but can only pass judgment if authorized by a proper Forway or Kingdom representative under The Prosperity Treaty Section #2 Sub 3. Given they help more than harm as it stands, and their justice rampages have been kept in check by their members, Forway did not formally place them on the wanted list like Bagarisa Brothers. Although, Forway is not keen on promoting them either, as sometimes their misjudgment of the situation causes unnecessary grievances, such as beating a father to a pulp after his child said a stupid thing for not getting the promised candy. At least Pussy Power members are easy to spot as they wear their insignia around their right arm, so keep communication with them at a minimum and report their actions to the nearest guard—be it good or bad.",
-  "t": "这是许多由女性领导的小公会联合起来互相帮助后形成的一个超级公会。她们最近自报的规模是 273 人，这会让她们跻身有史以来最大的公会之列。然而，就像生活中的许多事情一样，厨房里的厨师太多，事情很快就会变得一团糟。这个团体的一些成员开始表现得好像自己是福威卫兵，私自执法。冒险者是一支分散的军队，但根据《繁荣条约》第 2 条第 3 款，只有在获得福威或王国正式代表授权的情况下才能做出裁决。鉴于就目前而言她们帮的忙多于造成的危害，而且她们的执法暴走被成员们控制住了，福威没有像对巴加里萨兄弟那样正式把她们列入通缉名单。不过，福威也不热衷于宣传她们，因为她们有时对情况的误判会造成不必要的冤屈，比如一个孩子因为没拿到答应好的糖果说了句蠢话，她们就把孩子的父亲打成了肉泥。至少普西帕瓦的成员很好认，因为她们把徽章戴在右臂上，所以尽量少和她们打交道，并把她们的行为报告给最近的卫兵——不管是好是坏。"
- },
- "b8ff4d1d242a": {
-  "en": "<strong>Area of operation:</strong> the Freeish outskirts.",
-  "t": "<strong>活动区域：</strong>弗里伊什郊外。"
- },
- "beafe21c5975": {
-  "en": "Pussy Power insignia: a simple drawing of a woman's hips and lower torso.",
-  "t": "普西帕瓦徽章：一幅女人臀部和下半身的简单线条画。"
  },
  "c0242e6983ca": {
   "en": "<strong>Identification:</strong> only certain agents who work as entertainers wear the Red Winga choker, as a sign of disobedience and distrust.",
@@ -383,10 +367,6 @@
   "en": "A group of fat men who turned to banditry for extra beer money. They were mocked and brought to justice on their first heist. Other bandit groups now use the name to move around more easily, using the joke as cover for their conversations and plans, while officials are still trying to work out how many impersonating groups there are and how they differ.",
   "t": "一群胖男人，为了多赚点啤酒钱而沦为强盗。他们第一次抢劫就被人嘲笑，然后被绳之以法。现在其他强盗团伙用这个名字来更方便地活动，把这个笑话当作谈话和计划的掩护，而官员们仍在设法弄清有多少冒名团伙、它们之间有什么区别。"
  },
- "d034f7d47843": {
-  "en": "<strong>Area of operation:</strong> their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with.",
-  "t": "<strong>活动区域：</strong>她们的娱乐场所以福威为中心，服务高端客户，收集目标的情报。她们的代理生意往往是密探们打交道的副业。"
- },
  "d1cea344353e": {
   "en": "Proxy",
   "t": "代理人"
@@ -407,10 +387,6 @@
   "en": "Beer Balls",
   "t": "比尔博尔斯"
  },
- "d9c743918189": {
-  "en": "A group inside Forway's administration that seeks power by unifying Forway into a single nation, then bringing every leader under its command. Their goal is to usher in a new age of prosperity by finishing what the courtroom scientists started but didn't have the balls to finish: toppling all the kingdoms. Not the same as the Hidden Sorenos, but with somewhat similar goals.",
-  "t": "福威行政部门内部的一个团体，通过把福威统一成一个单一的国家，然后把每个领导人都置于自己的指挥之下来谋求权力。他们的目标是完成宫廷科学家们开了头、却没胆子完成的事：推翻所有的王国，从而开启一个新的繁荣时代。和希登索雷诺斯不一样，但目标有点相似。"
- },
  "dc957b465934": {
   "en": "<strong>Recruitment:</strong> bars, and people who lost family to bandits.",
   "t": "<strong>招募：</strong>酒吧，以及被强盗夺走家人的人。"
@@ -419,13 +395,13 @@
   "en": "Blue Wozens insignia: a snarling red spotted cat-like face with a raised paw, in a blue square frame.",
   "t": "布卢沃增斯徽章：一张咆哮着、举起一只爪子的红色斑点猫科动物的脸，在一个蓝色方框里。"
  },
+ "dcc9428f17e1": {
+  "en": "<strong>Area of operation:</strong> the Freeish outskirts. On the map, a band of woods from Freeish to Forway, hugging the mountains west of Forway down to the shores by the river, and reaching half-way towards Sanbi.",
+  "t": "<strong>活动区域：</strong>弗里伊什郊外。在地图上，是从弗里伊什到福威的一条林带，紧贴福威以西的山脉一直延伸到河边的湖岸，并延伸到去桑比的半路。"
+ },
  "dd48a1149548": {
   "en": "Rank",
   "t": "等级"
- },
- "de2bdfa08047": {
-  "en": "<strong>Area of operation:</strong> mostly Tolerideme to Forway.",
-  "t": "<strong>活动区域：</strong>主要是从托勒里德梅到福威。"
  },
  "de51eaf1d4cf": {
   "en": "Bagarisa Brothers insignia: two mirrored white boar heads with red crests and curved tusks, in a red frame.",
@@ -442,6 +418,10 @@
  "e1c94bbbdbc1": {
   "en": "Laura Forway White-Bell's faction (see Characters). Red Winga has a strong sense of principles, which Laura requires:",
   "t": "劳拉·福威·怀特·贝尔的派系（见角色）。雷德温加有很强的原则意识，这是劳拉要求的："
+ },
+ "e1db4283d6df": {
+  "en": "<strong>Area of operation:</strong> on the run. Their old HQ was Totame, until Forway took it over, and they're still a presence in the Tolerideme region and Tastyleaf.",
+  "t": "<strong>活动区域：</strong>在逃。他们的旧总部是托塔梅，直到被福威接管，他们至今仍在托勒里德梅地区和泰斯蒂利夫有势力。"
  },
  "e6b4991b4108": {
   "en": "Infiltrates other places to gather information, manipulate, steal",
@@ -463,21 +443,9 @@
   "en": "Whenever there's a demand for banned drugs, there will always be a business-savvy somebody to supply it. These people are the ones whose expertise is so great they created an entire franchising model out of that! Whoever is at the top keeps collecting their cut from the backend while helping set up new franchises in the countryside every year. Meanwhile, Forway has to put out quests to shut them down constantly, which is an excuse to allocate more taxpayer balls into the quest system. That, in turn, are quests Aquamarine adventurers can expect they will get yearly. It's a well-oiled machine, and everyone wins from it—except those who want to get high off Magina because it's too fucking expensive.",
   "t": "只要有对违禁药物的需求，就总会有某个有生意头脑的人来供应。这些人的专业水平高到他们创造出了一整套特许经营模式！不管谁在顶层，都一边从后端不断收取分成，一边每年帮着在乡下开设新的加盟店。与此同时，福威不得不不断发布任务来取缔他们，这又成了把更多纳税人的球分配进任务系统的借口。而这又反过来成了阿夸马林级冒险者每年都能期待接到的任务。这是一台运转良好的机器，每个人都从中受益——除了那些想吸玛吉纳嗑嗨的人，因为它贵得要死。"
  },
- "f1758c238ae1": {
-  "en": "A group of ex-adventurers who fell from grace after growing discontent with the predatory revival fees from the Adventurer’s guild. They turned into banditry, explicitly aiming to steal money from Forway treasuries. That promise led them to grow their rank into a medium-sized faction. Most of their actions have been thwarted, and the faction’s HQ taken over by Forway, but whenever you chop down a tree, another sprouts somewhere else. The main reason they have been on Forway’s kill-on-sight list was their successful robbery of three nari stone caches which market price would put it at tens of Sapphires—they did recover part of it after identifying one of the stealers after he hurt himself opening the vault, and bleed on the floor. Forway suspects they are still in the tens of members, and because there must be some adventurers amongst their ranks, exterminating them is proving impossible due to them spying on other adventurers taking quests.",
-  "t": "这是一群因为越来越不满冒险者公会掠夺性的复活费用而堕落的前冒险者。他们转行当了强盗，明确以从福威国库偷钱为目标。这个承诺让他们的队伍壮大成了一个中型派系。他们的大部分行动都被挫败了，派系总部也被福威接管，但每当你砍倒一棵树，就会有另一棵在别处发芽。他们被列入福威见之即杀名单的主要原因，是他们成功抢劫了三处纳里石储藏库，按市场价计算价值几十颗萨菲尔——在其中一个盗贼打开金库时弄伤了自己、把血流在地上之后，福威查出了他的身份，确实追回了一部分。福威怀疑他们仍有几十名成员，而且因为他们的队伍里肯定有一些冒险者，他们会暗中监视其他接任务的冒险者，所以事实证明要消灭他们是不可能的。"
- },
- "f25488eadef3": {
-  "en": "<strong>Area of operation:</strong> decentralized.",
-  "t": "<strong>活动区域：</strong>分散。"
- },
  "f2945c3390b7": {
   "en": "<strong>Recruitment:</strong> bandit-to-bandit word of mouth.",
   "t": "<strong>招募：</strong>强盗之间的口口相传。"
- },
- "f45c797755cb": {
-  "en": "Pussy Power",
-  "t": "普西帕瓦"
  },
  "f4fa3d9cd4f7": {
   "en": "Magina (a drug that's smoked) is how they got into the black market business; they then expanded naturally into banned nari gels to diversify, and they're the best-known faction behind Mind Enabler, which Forway banned. They're criminals, but they're not stupid. They rose to \"success\" by never killing anyone: all their attacks are carried out with nari gels, using Magina to put everyone to sleep. They hold firmly to never killing anyone, no matter how problematic the person is. They run on a franchise model, to keep a constant supply and stop other gangs from supplying Magina.",
