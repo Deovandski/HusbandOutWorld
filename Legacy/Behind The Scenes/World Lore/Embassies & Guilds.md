@@ -37,7 +37,7 @@
 * # Badge
 
   * Official documentation that allows personal identification, especially for adventurers as they are promoted between tiers.  
-  * All badges are made of wood, with balls shaped to represent the adventurer tier, and iron-shaped balls represent a normal citizen.  
+  * All badges are made of wood, with balls at the corners shaped to represent the adventurer tier (pearl for a Pearl adventurer), and iron-shaped balls represent a normal citizen. (See World Lore Q&A › Lore Consistency, #533.)  
     * For instance, let’s say someone creates a badge in one embassy, then goes to create another badge in another embassy. How do you prevent such a thing from happening? Forway has specialized Wingas to fly samples of people’s blood, mixed with ground nari stone, from all corners of the world to Forway, where the central soul repository is located. Maintaining that alone is such a behemoth of a cost that it would burden a single kingdom far too much. Plus, a centralized repository allows identifying someone’s corpse mangled beyond recognition if they are found at the side of the road. They can lie about who they are, but their soul can’t. Well, that is if they had enough money to have a badge in the first place.  
   * Black wood badges are for city officials, kingdom representatives, & Embassy representatives.  
     * Example. In Sanbi, only Itagiba Sanbi Royal and Lofinghy Sanbi Forway General have it.  
@@ -109,9 +109,13 @@
     * Roughly, half a percent a month, with no fee and no limit. Money taken out is ready at that embassy about two days later. (See World Lore Q&A › Sinoi the Fisherman, P10.) (See World Lore Q&A › Lore Consistency, #302.)  
   * A stranger on the road may ask to borrow balls for a sure thing, on a contract signed in blood, swearing to pay back three times over. Some do, through any embassy; most are never seen again. (See World Lore Q&A › Sinoi the Fisherman, P10.)  
   * Loan sharks are private lenders, not a faction of their own. They can also be people involved in factions, and often they are; some are just private lenders. They are found wherever there is a market. They lend more than Forway, ask no questions and take no share of your sales.  
-    * Interest is added daily: from about 7% a day around Sanbi, and more the farther you go. A loan has a short deadline, and is paid to a shark in the same region it was taken in. A shark may also buy another shark's debt, at a discount, and collect it himself. (See World Lore Q&A › Lore Consistency, #286.)  
+    * They make it sound like no problem: the daily interest looks small and the deadline is a month away. But the interest is added daily on everything owed, so it compounds, and each extension leaves the borrower owing more. Around Sanbi it is the lowest, and it goes up the farther you go. (See World Lore Q&A › Lore Consistency, #533.)  
+    * A loan is paid to a shark in the same region it was taken in. (See World Lore Q&A › Lore Consistency, #533.)  
+    * A borrower who can't pay can buy time: pay the shark part of what is owed for another month, while the rest keeps growing. Each time, the shark asks for a bigger part. (See World Lore Q&A › Lore Consistency, #533.)  
+    * Or they can beg for more time by Winga mail. Sharks are tolerant at the start, but every yes only gives a few days and adds to the debt, and each time the shark is less likely to say yes. (See World Lore Q&A › Lore Consistency, #533.)  
+    * A shark may also buy another shark's debt, at a discount, and collect it himself. It feels like a way out, but do it a few times and the sharks start to talk with each other: the debts become one, any of them collects it, and neither letters nor deals work any more. (See World Lore Q&A › Lore Consistency, #286.) (See World Lore Q&A › Lore Consistency, #533.)  
     * Once a loan is late, they go after the borrower's family rather than the borrower, and hold them until every shark is paid. (See World Lore Q&A › Sinoi the Fisherman, P3.)  
-    * Roughly, depending on several factors: loans of 100, 250 or 500 Pearls, due in 10 days, at 7% to 10% a day by region. (See World Lore Q&A › Sinoi the Fisherman, Q4.)  
+    * Roughly, depending on several factors: loans of 100, 250 or 500 Pearls, due in 30 days, at 4% to 5.5% a day by region (4% around Sanbi, 4.5% around Tolerideme, 5% around Freeish, 5.5% around Gandew). Another month costs a fifth of what is owed the first time, then two fifths, three fifths and four fifths. A begged extension is about 5 days, and adds 10% to the debt the first time, 20% the second, and so on. (See World Lore Q&A › Sinoi the Fisherman, Q4.) (See World Lore Q&A › Lore Consistency, #533.)  
   * Investments can be done through there as well, but it is all focused on Forway-backed projects. Individual-backed projects are done through direct contracts.
 
 * # Guild Services

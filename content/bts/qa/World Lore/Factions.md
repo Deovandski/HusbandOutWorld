@@ -65,3 +65,7 @@ From the author's answers, saved word for word in `Legacy/Behind The Scenes/Worl
 - **PPs** (F14): the entry's title is now "PPs", the name used on the map and in mentions. The Pussy Power back lore stays in the entry's text, the old insignia and the members' numbers.
 - **Blue Wozens** (F13): the bandits in the Lishin Ruins around Forway are mostly theirs, with smaller factions too.
 - **Fallen Tree** (F15): its Website Description now says they "grow in size to a formidable scale". It is public text, shown on the Public layer, so the abridged entry doesn't change.
+
+## Lore Consistency Q&A (2026-12-22, #533)
+
+The PPs are 50+ now; 273 was their size as Pussy Power (replaces F2). They wore the insignia both ways as Pussy Power (F1); now it isn't as standardized. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/533 - Lore sync.md`. Also changed in the raw notes.

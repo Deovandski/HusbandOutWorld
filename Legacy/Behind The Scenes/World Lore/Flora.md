@@ -627,7 +627,7 @@
   * Produces a fruit that tastes like melon pan  
   * Only a few at a time, and it is hard to reach. Fruits are the size of humans.  
   * Its leaves have a tangy, chlorophyll-accented note.  
-  * A staple product from Freeish Kingdown on its Greenbread fields.   
+  * A staple product from Freeish Kingdom on its Greenbread fields.   
 * **Scientific History**  
   * Jackfruit.  
 * **Habitat**  

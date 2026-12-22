@@ -566,7 +566,7 @@ Mostly humans, plus a significant number of Wozefaries, from back when they were
 
 #### Daily life
 
-- **Clothing:** similar to Sanbi, but made from Crocus leather (the animal, not the Cruros, though some humans have done that too: killing and skinning too-smart-for-their-own-good Cruros who tried to swindle a far more cunning, or angrier, human, and wearing them).
+- **Clothing:** similar to Sanbi, but made from Crocus leather, or from Cruro leather: some humans have killed and skinned too-smart-for-their-own-good Cruros who tried to swindle a far more cunning, or angrier, human. Most people feel a bit weird using Cruro leather, since Cruros are quite humanoid and it's a bit like wearing human skin.
 - **Education:** Forway provides basic education free to citizens who sign a contract to stay on Tastyleaf for the rest of their lives, to give the tree some protection, at least until someone figures out how to clone it.
 - **Crime and law:** like Forway, but for major cases, the criminal is forced to go out and fight beasts; if they survive, their punishment is absolved.
 - **Local embassy quests:** Newland exploration, Crocus extermination, Cruro reconnaissance, checking on Hifuna.

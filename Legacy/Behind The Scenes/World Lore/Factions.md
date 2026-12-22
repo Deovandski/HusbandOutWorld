@@ -120,7 +120,7 @@
   * **First Squadron**  
     * 5  
   * **Second Squadron**  
-    * Marcus Byg-Gyut  
+    * Marcus Big-Gyut  
     * Wilson Big-Gyut  
     * Clodoveu Big-Gyut  
   * **Third Squadron**  
@@ -178,9 +178,9 @@
 # **![PPs insignia, the official one](../Illustrations/Insignias/Insignia%2010%20PPs.png)**
 
 * **Website Description**  
-  * PPs: A super guild of sorts after many smaller woman-led guilds banded together to help each other. Their latest self-reported size was 273, which would place them among the largest guilds ever. However, like many things in life, when there are too many chefs in the kitchen, things quickly turn to shit. Some members of this group began acting as if they were Forway guards and taking justice into their own hands. Adventurers are a decentralized army but can only pass judgment if authorized by a proper Forway or Kingdom representative under The Prosperity Treaty Section \#2 Sub 3\. Given they help more than harm as it stands, and their justice rampages have been kept in check by their members, Forway did not formally place them on the wanted list like Bagarisa Brothers. Although Forway is not keen on promoting them either, as sometimes their misjudgment of the situation causes unnecessary grievances, such as beating a father to a pulp after his child said a stupid thing for not getting the promised candy. At least PPs members are easy to spot as they wear their insignia around their right arm, so keep communication with them to a minimum and report their actions to the nearest guard—be it good or bad. (See World Lore Q&A › Factions and Danger Types, F14.)  
+  * PPs: A super guild of sorts after many smaller woman-led guilds banded together to help each other. At their peak, their self-reported size was 273, which would have placed them among the largest guilds ever; now they are 50+. However, like many things in life, when there are too many chefs in the kitchen, things quickly turn to shit. Some members of this group began acting as if they were Forway guards and taking justice into their own hands. Adventurers are a decentralized army but can only pass judgment if authorized by a proper Forway or Kingdom representative under The Prosperity Treaty Section \#2 Sub 3\. Given they help more than harm as it stands, and their justice rampages have been kept in check by their members, Forway did not formally place them on the wanted list like Bagarisa Brothers. Although Forway is not keen on promoting them either, as sometimes their misjudgment of the situation causes unnecessary grievances, such as beating a father to a pulp after his child said a stupid thing for not getting the promised candy. PPs members are not as easy to spot as they once were: the group kinda splintered into subgroups that are hard to track and separate, though they still seem to try to keep a coherent image. So keep communication with them to a minimum and report their actions to the nearest guard—be it good or bad. (See World Lore Q&A › Factions and Danger Types, F14.) (See World Lore Q&A › Lore Consistency, #533.)  
 * **Isekai History**  
-  * Guilds of women adventurers who banded together to create a super guild to help each other out, but when there are too many chefs in the kitchen, things will quickly turn into shit. Forway did not yet put them on the wanted list like Bagarisa Brothers, but rather the minority that apparently grew too empowered and started disturbing the peace and acting as if they were Forway guards. They are helpful, mostly to other females and children when they see they are in harm’s way, but sometimes their misjudgment of the situation causes unnecessary grievances like beating a father to a pulp after his child said a stupid thing for not getting the promised candy... At least Pussy Power members are easy to spot, as they wear their insignia on dog tags.  
+  * Guilds of women adventurers who banded together to create a super guild to help each other out, but when there are too many chefs in the kitchen, things will quickly turn into shit. Forway did not yet put them on the wanted list like Bagarisa Brothers, but rather the minority that apparently grew too empowered and started disturbing the peace and acting as if they were Forway guards. They are helpful, mostly to other females and children when they see they are in harm’s way, but sometimes their misjudgment of the situation causes unnecessary grievances like beating a father to a pulp after his child said a stupid thing for not getting the promised candy... Back when they were Pussy Power, members were easy to spot, as they wore their insignia on dog tags and on their right arm. (See World Lore Q&A › Lore Consistency, #533.)  
   * The PPs, once Pussy Power, went through a rebranding, a mix of politics and drama, after the infighting got really big. Pussy Power belongs to the old name. (See World Lore Q&A › Factions and Danger Types, F12.)  
   * The insignia above is the official one. Their old insignia, below, is from when they were at their peak size, before the infighting got really big. (See World Lore Q&A › Factions and Danger Types, F12.)  
 * **Old insignia (Pussy Power)**  
@@ -191,9 +191,9 @@
 * **Recruitment**  
   * Woman-to-woman  
 * **Identification**  
-  * They wear their badge proudly on their right arm.  
+  * As Pussy Power, they wore their insignia on dog tags, and proudly on their right arm. Now it isn't as standardized: the PPs kinda splintered off into subgroups that are hard to track and separate, though they still seem to try to keep a coherent image. (See World Lore Q&A › Lore Consistency, #533.)  
 * **Members**  
-  * 50+, and they all seem to have equal voices.
+  * 50+ now, and they all seem to have equal voices. When they were Pussy Power, it was 273. (See World Lore Q&A › Lore Consistency, #533.)
 
 # 
 

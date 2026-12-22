@@ -403,3 +403,7 @@ Four characters added to the raw notes by the lore-consistency PRs (Nuru from #2
 ## Factions and Danger Types Q&A (2026-12-21, F14, issue #456)
 
 Perderhora's story names the faction that attacked the caravan as the PPs, with the link pointing at the PPs' entry: the author's ruling that mentions call them the PPs and only the faction's own text tells the Pussy Power back lore (saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Factions and Danger Types.md`, F14). The raw notes and the public text (through `content/fixes.json`) say the same.
+
+## Lore Consistency Q&A (2026-12-22, #533)
+
+The Horane farm: "the Triangle cult" became "the Triangle tradition", as #291 ruled for Triangle. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/533 - Lore sync.md`. Also changed in the raw notes.

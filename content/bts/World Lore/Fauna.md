@@ -171,7 +171,7 @@ A native of the Cruro lands, sometimes found as far west as Waterfall, and up to
 
 # Monica
 
-Their antennae always glow blue. They gather near rotting bodies, usually a sign that a predator is nearby. They prefer bodies with more soul energy, so they can also lead people to dead adventurers. They live long, about 50 years, by feeding on soul-rich corpses. Monica is the usual spelling, though some people, usually in and around Freeish, spell it Monika.
+Their antennae always glow blue. They gather near rotting bodies, usually a sign that a predator is nearby. They prefer bodies with more soul energy, so they can also lead people to dead adventurers. They live long, about 50 years, by feeding on soul-rich corpses. Both spellings are official: Monica is the usual one, and Monika is the scientific one, which some people use too, usually in and around Freeish.
 
 - **Inspired by:** Butterfly.
 - **Habitat:** Lower plains.
@@ -351,7 +351,7 @@ One of the most terrifying snakes around for its size... but looks aren't everyt
 
 # Fihi
 
-A fish famous for controlling elemental energy: absorbing, creating or releasing it. An adult Fihi is 80 to 300 cm long. It's caught day and night, and bites ×1.2 as often in winter. Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long-nosed look.
+A fish famous for controlling elemental energy: absorbing, creating or releasing it. An adult Fihi is 80 to 300 cm long, and a fisherman is paid 8 to 20 Pearls for one. It's caught day and night, and bites ×1.2 as often in winter. Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long-nosed look.
 
 - **Inspired by:** Platypus, electric eel.
 - **Habitat:** Lukewarm Buhraies Lake and the Buhraies region. The Fihi in Lukewarm Buhraies Lake are much bigger, and they eat humans. It also lives in the Tolerideme Sea, the lakes on top of the Buhraies Plains around Tolerideme and Wingarest, where most people catch their Fihi.
@@ -389,7 +389,7 @@ A fish famous for controlling elemental energy: absorbing, creating or releasing
 
 # Sanbi
 
-The Sanbi Kingdom is named after this fish, its main food source and economy. It's famous for taking all of a normal human's strength to reel in: even muscular fishermen catch at most 2 adults a day, if they're lucky, unless they tap into nari gels and the like. An adult Sanbi is 40 to 110 cm long. It's caught day and night; by how often it bites next to a normal day, spring is ×0.9 and winter ×1.4. Younger Sanbi keep by the Sanbi Kingdom's shore, with the Dock Sanbi; adults are out in the ocean. More in the novel The True Sanbi King.
+The Sanbi Kingdom is named after this fish, its main food source and economy. It's famous for taking all of a normal human's strength to reel in: even muscular fishermen catch at most 2 adults a day, if they're lucky, unless they tap into nari gels and the like. An adult Sanbi is 40 to 110 cm long, and a fisherman is paid 10 to 25 Pearls for one. It's caught day and night; by how often it bites next to a normal day, spring is ×0.9 and winter ×1.4. Younger Sanbi keep by the Sanbi Kingdom's shore, with the Dock Sanbi; adults are out in the ocean. More in the novel The True Sanbi King.
 
 - **Inspired by:** Kushlukia.
 - **Habitat:** Mainly in the ocean to the east of the Sanbi Kingdom. Like Sabala, it lives in the waters Sinoi the Fisherman fishes it from: the shores and sea of the Sanbi Kingdom (Sanbi, Tastyleaf, Triangle and Endlessfog).
@@ -426,7 +426,7 @@ The Sanbi Kingdom is named after this fish, its main food source and economy. It
 
 # Ptaina
 
-A fish from the deeper ocean that stuns and messes with other fish, for food and maybe for fun.
+A fish from the deeper ocean that stuns and messes with other fish, for food and maybe for fun. An adult Ptaina is 50 to 120 cm long, and a fisherman is paid 4 to 80 Pearls for one.
 
 - **Inspired by:** Black Drum Fish.
 - **Habitat:** Oceans, mostly near deltas.
@@ -434,7 +434,7 @@ A fish from the deeper ocean that stuns and messes with other fish, for food and
 - **Food:** Gulps down smaller fish.
 - **Intelligence:** Tuna/Shark.
 - **Reproduction:** Hundreds of Ptainas per year, but most become food for other fish along the way.
-- **Size in its picture:** About 45 cm long, roughly, as the arrow in its picture marks.
+- **Size in its picture:** About 45 cm long, roughly, as the arrow in its picture marks: below the adult range above.
 - **Interface:** The gelatinous light organ in its head.
 - **Skills:** Ultrasonic vibrations that can tear your insides in the water; disrupting compasses and the sense of orientation; causing headaches.
 

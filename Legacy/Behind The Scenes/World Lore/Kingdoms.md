@@ -527,7 +527,7 @@
     * Blue strands of hair  
 * **Relationship/Threats**  
   * Cruro if they get too big  
-  * Some Sabi citizens still hold a grudge against Cruro as they took away an easy job of collecting Pearls.  
+  * Some Sanbi citizens still hold a grudge against Cruro as they took away an easy job of collecting Pearls.  
   * True Sanbi King, if the fish breaks the deal they have.  
 * **Society Composition**  
   * Mostly humans, and a few Wozefaries, Sorefaries & Cruros  

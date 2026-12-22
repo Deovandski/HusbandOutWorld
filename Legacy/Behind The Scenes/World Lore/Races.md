@@ -105,7 +105,7 @@
   * **Reproduction**  
     * \~6 Months gestation  
     * 1\~3 babies.  
-    * Buhraies \+ Humans \= Nothing.  
+    * Lishies \+ Humans \= Nothing.  
   * **Other**  
     * None  
   * **Size in its picture**  

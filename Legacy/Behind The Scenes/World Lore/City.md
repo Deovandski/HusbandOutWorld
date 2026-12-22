@@ -161,13 +161,13 @@
     * Highly intelligent Cruro are not partaking in the tribal fights.  
 * **Relationship/Threats**  
   * Dumb ones or their pets attack passersby once in a while. If the population grows too large, adventurers could invade to thin out the numbers.  
-  * Some Sabi citizens still hold a grudge against Cruro as they took away an easy job of collecting Pearls.  
+  * Some Sanbi citizens still hold a grudge against Cruro as they took away an easy job of collecting Pearls.  
 * **Society Composition**  
   * Mostly crocus, dumb crocus, a few intelligent ones, and rarely a highly intelligent one that stays around.  
 * **Customs**  
   * None  
 * **Culture**  
-  * Tribal. A rite of passage for a young Cruru is to kill one Wood Person, bring the body over to build a hut, and tame a crocu.
+  * Tribal. A rite of passage for a young Cruro is to kill one Wood Person, bring the body over to build a hut, and tame a crocu.
 
 * ## **Food/Drink**
 
@@ -435,7 +435,7 @@
 
     * A house where unbounded Bruntos have all to themselves. This is where humans and Bruntos come to bond over. If a bond is formed, the Bruntos start to live in their home.  
       * Adventurers can do the same, and if they bond with a Brunto, they can take it with them as a companion for free (a decision made to boost tourism, but it is rare for it to happen)  
-    * A statuette of the Bruntos who taught us to plant Lonllows and hide from Leshies is also present there. It is 20 meters tall and made out of wood.
+    * A statuette of the Bruntos who taught us to plant Lonllows and hide from Lishies is also present there. It is 20 meters tall and made out of wood.
 
   * ### **Damp Blanket Hostel**
 
@@ -1137,7 +1137,7 @@
 
     * Crocus meat with tasty leaf seasoning.  
 * **Clothing**  
-  * Similar to Sanbi, but made from Croro leather instead.  
+  * Similar to Sanbi, but made from Crocus or Cruro leather instead. Most people feel a bit weird using Cruro leather, since Cruros are quite humanoid and it is a bit like wearing human skin. (See World Lore Q&A › Lore Consistency, #533.)  
 * **Education**  
   * Basic education is provided to citizens by Forway for free if they sign a contract agreeing to stay on Tastyleaf for the rest of their lives. This is to provide some protection for the tree, at least until someone figures out how to clone it.  
 * **Crime/Law**  

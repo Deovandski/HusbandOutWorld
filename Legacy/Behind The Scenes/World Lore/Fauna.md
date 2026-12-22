@@ -399,6 +399,7 @@
   * Long-lived on purpose: Monicas live long, about 50 years, by feeding on soul-rich corpses. (See World Lore Q&A › Lore Consistency, #280.)  
 * **Scientific History**  
   * Butterfly  
+  * Both spellings, Monica and Monika, are official. Scientifically speaking, it is Monika. (See World Lore Q&A › Lore Consistency, #533.)  
 * **Habitat**  
   * Lower plains
 
@@ -744,7 +745,7 @@
 # **Barina**
 
 * **Website Description**  
-  * **Barina** is an amphibian notoriously known for its exploding tail that releases obnoxious gases that can toxify even an adult Wooly and spikes that can lodge deep even on a Cruru leathery skin. Despite that, their entire head-to-tail flesh is so damm valuable for nari gels many adventurers will put themselves in danger to grab a few from a pond to make some quick balls. They are easy to spot, but catching them is a whole different story.  
+  * **Barina** is an amphibian notoriously known for its exploding tail that releases obnoxious gases that can toxify even an adult Wooly and spikes that can lodge deep even on a Cruro's leathery skin. Despite that, their entire head-to-tail flesh is so damm valuable for nari gels many adventurers will put themselves in danger to grab a few from a pond to make some quick balls. They are easy to spot, but catching them is a whole different story.  
 * **Isekai History**  
   * A frog is known for its ability to stay underwater for a long time and for the toxins on its back. Plus, its tail is useful for Nari Gels as well.  
 * **Scientific History**  
@@ -930,6 +931,7 @@
   * A fish is famous for its capacity to control elemental energy, whether absorbing, creating, or releasing it.  
   * Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long nose look. (See World Lore Q&A › Sinoi the Fisherman, D5.)  
   * An adult Fihi is 80 to 300 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * A fisherman is paid 8 to 20 Pearls for one. (See World Lore Q&A › Lore Consistency, #533.)  
   * Caught day and night. Seasons, by how often it bites next to a normal day: winter ×1.2. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
 * **Scientific History**  
   * Platypus, electric eel  
@@ -1020,6 +1022,7 @@
   * Younger Sanbi keep by the Sanbi Kingdom's shore, with the Dock Sanbi; adults are out in the ocean. (See World Lore Q&A › Sinoi the Fisherman, D4.) (See World Lore Q&A › Lore Consistency, #275.)  
   * Are famous for requiring all of a normal human’s strength to reel in. Many muscular fishermen can capture at most 2 adults per day, if lucky—unless they tap into nari gels and such to capture more.  
   * An adult Sanbi is 40 to 110 cm long. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
+  * A fisherman is paid 10 to 25 Pearls for one. (See World Lore Q&A › Lore Consistency, #533.)  
   * Caught day and night. Seasons, by how often it bites next to a normal day: spring ×0.9, winter ×1.4. (See World Lore Q&A › Sinoi the Fisherman, Q7.)  
   * More info: The True Sanbi King Novel  
 * **Scientific History**  
@@ -1104,6 +1107,8 @@
   * **Ptaina’s** gelatinous thingy in its head has rays of purplish light coming out within that will never send you good vibes. In the opposite, actually. It can send ultrasonic vibrations that can tear your insides—if you’re in the water, of course. It’s not as powerful on land except you’re dumb enough to touch it. Plus, they can mess with your compass and your sense of orientation, and give you a nasty headache, too\! The raw meat has a more pungent taste and rougher texture, kinda like shark meat, so people usually season and stew the fuck out of it. Or you’re too poor to buy good stuff and have to eat Ptaina to survive. Or you’re so goddam rich that you think it’s a delicacy.  
 * **Isekai History**  
   * A fish grows in the deeper oceans that stuns and messes up with other fish for food, and maybe plays.  
+  * An adult Ptaina is 50 to 120 cm long. (See World Lore Q&A › Lore Consistency, #533.)  
+  * A fisherman is paid 4 to 80 Pearls for one. (See World Lore Q&A › Lore Consistency, #533.)  
 * **Scientific History**  
   * Black Drum Fish  
 * **Habitat**  
