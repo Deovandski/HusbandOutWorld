@@ -193,11 +193,14 @@ The planner goes from anywhere: a spot pressed on the map, or a place with no ro
 
 **Already in the World Lore** (*City.md › Deltacross*): 15 Pearls per wagon per passage, 2 Pearls per person per passage.
 
-**After Q8:** a trip pays the ferry when it goes through Deltacross from a road on the north bank (the roads to Forway and Minala) to one on the south bank (to Freeish and Triangle), or back. The planner shows it as its own line of the trip's cost, with its fare, and adds it to the total. Each traveller pays the 2 Pearls; the party pays the 15 for its wagon only on the Private Wagon, because the Shared Wagon's own crossing is the kingdom's, in its fare (the AI's reading of "per wagon"). A trip that starts or ends in Deltacross pays nothing.
+**After Q8:** a trip pays the ferry when it goes through Deltacross from a road on the north bank (the roads to Forway and Minala) to one on the south bank (to Freeish and Triangle), or back. The planner shows it as its own line of the trip's cost, with its fare, and adds it to the total. Each traveller pays the 2 Pearls; the party pays the 15 for its wagon only on the Private Wagon, because the Shared Wagon's own crossing is the kingdom's, in its fare. A trip that starts or ends in Deltacross pays nothing.
 
-**Applied** (*Economy.md › Travel › Ferries and Elevators*, new)
+**Ruled.** That reading of "per wagon" was the AI's; Deovandski kept it and made it lore (2026-12-22, word for word, the project chat, answering "the 15 pearls a wagon is charged only on the Private Wagon, since the Shared Wagon's fare covers its crossing. Keep that?"):
+> fair. Makes sense. Add to the official lore.
+
+**Applied** (*Economy.md › Travel › Ferries and Elevators*, updated 2026-12-22)
 ```
-* The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person and 15 Pearls a wagon, per passage. (See World Lore Q&A › Travel, T8.)
+* The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person per passage, and 15 Pearls a wagon per passage on a Private Wagon. The Shared Wagon's own crossing is in its fare. (See World Lore Q&A › Travel, T8.)
 ```
 
 ---
@@ -227,7 +230,7 @@ The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's tw
 
 ## G1. Game-only travel
 
-These stay in *Sinoi the Fisherman*, not in the World Lore: the road's energy (half a bar a circle), the odds of encounters and how each way and an Egua change them, the Merchant's Wagon and the merchant hearts, Danger sense, grilling a fish, the roads Sinoi himself never takes (#777) and Fork Point left off his map (#1019). The planner shows the danger of the land on the way from the map's Danger types instead (bandits, nature and the Hash band).
+These stay in *Sinoi the Fisherman*, not in the World Lore: the road's energy (half a bar a circle), the odds of encounters and how each way and an Egua change them, the Merchant's Wagon and the merchant hearts, Danger sense, grilling a fish, the roads Sinoi himself never takes (#777) and Fork Point left off his map (#1019). The Merchant's Wagon stays free through Waterfall, the merchant paying the elevator (Deovandski, 2026-12-22, the project chat, asked "Merchant's free ride: it stays free through Waterfall, with the merchant paying the elevator. Keep that?": "yes."). The planner shows the danger of the land on the way from the map's Danger types instead (bandits, nature and the Hash band).
 
 ---
 
