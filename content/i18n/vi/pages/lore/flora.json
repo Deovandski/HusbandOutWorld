@@ -43,10 +43,6 @@
   "en": "<strong>Greenbread Hard Juice</strong>: Fermented juice: a fizzy drink with a light melon flavor, made by cutting the greenbread breadfruit’s crust and fermenting it for a few days.",
   "t": "<strong>Nước ép lên men Greenbread</strong>: Nước ép lên men: một thức uống có ga với hương dưa nhẹ, làm bằng cách cắt vỏ quả greenbread và lên men vài ngày."
  },
- "0ac389967d17": {
-  "en": "<strong>Habitat:</strong> Around Blood City and Freeish, and hardly anywhere else in the kingdoms. They are lone trees that sprout from small, colorful seeds. Trunk People love to live on them.",
-  "t": "<strong>Môi trường sống:</strong> Quanh thành phố Blood và Freeish, và hầu như không có ở nơi nào khác trong các vương quốc. Chúng là những cây đơn độc mọc lên từ những hạt nhỏ nhiều màu sắc. Trunk People thích sống trên chúng."
- },
  "0ba6664b41ca": {
   "en": "<strong>Dried Gyut</strong>: Made for food stocks, to sell to other kingdoms, for baking, or as an on-the-road snack.",
   "t": "<strong>Gyut sấy khô</strong>: Làm để dự trữ lương thực, bán cho các vương quốc khác, làm bánh, hoặc làm đồ ăn vặt khi đi đường."
@@ -62,6 +58,14 @@
  "0eedd9df4c48": {
   "en": "<strong>Steen sticks:</strong> a bundle lasts a heavy chewer like Sinoi one day. It costs about 3 Pearls in the Sanbi and Freeish regions, about 4 in the Tolerideme region, and 5 to 6 in the Gandew region, where it has to be carried.",
   "t": "<strong>Que Steen:</strong> một bó đủ cho người nhai dữ như Sinoi dùng một ngày. Giá khoảng 3 Pearl ở vùng Sanbi và Freeish, khoảng 4 ở vùng Tolerideme, và 5 đến 6 ở vùng Gandew, nơi phải gánh lên."
+ },
+ "0f336455711f": {
+  "en": "<strong>Habitat:</strong> On both islands, Endlessfog's and Triangle's, and in the coastal forests.",
+  "t": "<strong>Môi trường sống:</strong> Trên cả hai hòn đảo, đảo của Endlessfog và đảo của Triangle, và trong các khu rừng ven biển."
+ },
+ "10ae87f526a6": {
+  "en": "<strong>Buzeta</strong> is the mango of the forests in the south: a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste. It's dried for food stocks, road snacks, baking and selling to the other kingdoms, pressed into a juice that's even better in a vitamin shake, or fermented into Buzeta Hard Juice.",
+  "t": "<strong>Buzeta</strong> là trái xoài của những khu rừng phương nam: một loại quả dài khoảng 9 cm và nặng 150 g, ăn được 80%. Một cái cây mất khoảng mười tháng mới cho thu hoạch, nên chẳng phần nào bị bỏ phí. Nó được sấy khô để dự trữ lương thực, làm đồ ăn vặt đi đường, làm bánh và bán cho các vương quốc khác, ép thành nước ép còn ngon hơn khi pha sinh tố vitamin, hoặc lên men thành Nước Buzeta lên men."
  },
  "10b51080bea5": {
   "en": "<strong>Domar Child Beer</strong>: A weak, mildly sweet and very nutritious beer meant for children. (Real-world comparison: <a href=\"https://en.wikipedia.org/wiki/Small_beer\" rel=\"noopener\">small beer</a>, the weak beer once drunk daily by children and adults alike.)",
@@ -151,10 +155,6 @@
   "en": "<strong>Growth:</strong> One bush gives ~1 kg of berries per harvest season.",
   "t": "<strong>Sinh trưởng:</strong> Một bụi cho ~1 kg quả mọng mỗi mùa thu hoạch."
  },
- "21c2978be963": {
-  "en": "Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).",
-  "t": "Được người Buhraies mang đến trong lúc nghiên cứu triệu hồi, rồi được biến đổi qua giao diện linh hồn của họ và lai với các loài khác, cho đến khi mọi đột biến đều giết chết nó. Nó đến sau Yabuca, nhưng có vẻ không thành công bằng: nó cực kỳ khó trồng trên đất nông nghiệp, và mỏng manh ngay cả ngoài tự nhiên. Có lẽ một phần vì thế mà người Buhraies tạo ra một môi trường đặc biệt cho nó: hòn đảo Endlessfog (xem Endlessfog)."
- },
  "22ee8bfd082b": {
   "en": "<strong>Tastes like:</strong> Blood Oranges.",
   "t": "<strong>Vị giống:</strong> Cam máu."
@@ -162,10 +162,6 @@
  "2304e6e254bf": {
   "en": "Greenbread Fruit",
   "t": "Quả Greenbread"
- },
- "23a22a6d0c0c": {
-  "en": "A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you.",
-  "t": "Một loại quả địa phương từ các khu rừng rậm và cả hai hòn đảo. Tên do các loài cổ đại đặt đã bị thất lạc, nên cái tên này được dùng luôn, vì nó mềm và đi thẳng qua người bạn."
  },
  "256ff48a2483": {
   "en": "Black Sapphire tree: a leafless black tree with twisting branches, beside Harry.",
@@ -223,10 +219,6 @@
   "en": "Lolish Roots",
   "t": "Củ Lolish"
  },
- "2d2f23c3ef96": {
-  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is still the most popular and the hardiest; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas.",
-  "t": "Một loại quả hoang được các nhà mạo hiểm ưa chuộng, nổi tiếng hay đột biến ngoài tự nhiên thành các biến thể mới. Hương vị của nó không giống bất cứ thứ gì khác trên thế giới này, gần như thể nó không thuộc về nơi đó. Người Buhraies đã tạo ra nó bằng kỹ thuật di truyền, và giống chính họ tạo ra đến nay vẫn được ưa chuộng nhất và cứng cáp nhất; giống thứ hai là Wood Yabuca. Ngoài tự nhiên có nhiều loài, và một số người lo rằng cuối cùng nó sẽ lấn át mọi loại quả trừ Yabuca."
- },
  "2d335e785d0f": {
   "en": "<strong>Tastes like:</strong> Neutral, watery or mildly fresh.",
   "t": "<strong>Vị giống:</strong> Trung tính, nhạt nước hoặc hơi tươi mát."
@@ -258,10 +250,6 @@
  "30ecc7ee77c3": {
   "en": "Gosutam",
   "t": "Gosutam"
- },
- "30f9503bb450": {
-  "en": "<strong>Growth:</strong> Fruits in the summer.",
-  "t": "<strong>Sinh trưởng:</strong> Ra quả vào mùa hè."
  },
  "3203b1b33db2": {
   "en": "<strong>Carbey Flour</strong>: See Carbey.",
@@ -387,10 +375,6 @@
   "en": "<strong>Skills:</strong> Melt and Bleed (both when damaged).",
   "t": "<strong>Kỹ năng:</strong> Melt và Bleed (cả hai khi bị tổn thương)."
  },
- "466485e34c0b": {
-  "en": "<strong>Inspired by:</strong> Maracuja (passion fruit), but the fruit is ~2× bigger.",
-  "t": "<strong>Lấy cảm hứng từ:</strong> Maracuja (chanh dây), nhưng quả to gấp ~2 lần."
- },
  "471d8e2249a3": {
   "en": "Cadioca is poisonous if eaten raw! One must soak it in a river for two days and then let it dry in the sun for three days before it can be used for cooking. How people discovered it? Pure hunger from back on Ganyrami days. The taste is pretty close to cassava, with most people consuming it either grounded and roasted into coarse grains or fried like fresh fries, but chunkier and with skin on for that extra crispy taste. The latter is a favorite across the four kingdoms, but they must pay a premium for transport from Freeish, where it is farmed intensively.",
   "t": "Cadioca có độc nếu ăn sống! Người ta phải ngâm nó dưới sông hai ngày rồi phơi nắng ba ngày trước khi dùng để nấu. Người ta phát hiện ra nó thế nào? Thuần túy là vì đói từ thời Ganyrami. Vị khá gần với sắn, hầu hết mọi người ăn nó hoặc xay rồi rang thành hạt thô, hoặc chiên như khoai tây chiên nhưng miếng to hơn và để cả vỏ cho thêm giòn. Món sau được yêu thích khắp bốn vương quốc, nhưng họ phải trả thêm phí vận chuyển từ Freeish, nơi nó được trồng thâm canh."
@@ -427,10 +411,6 @@
   "en": "<strong>Interface:</strong> Tree.",
   "t": "<strong>Giao diện:</strong> Cây."
  },
- "4aea4c6f3ad0": {
-  "en": "<strong>Tastes like:</strong> The shell is bitter; the fruit inside is milky caramel with earthy tones.",
-  "t": "<strong>Vị giống:</strong> Vỏ đắng; ruột quả có vị caramen sữa với hương đất."
- },
  "4b4f45ab2d53": {
   "en": "<strong>Inspired by:</strong> Coconut.",
   "t": "<strong>Lấy cảm hứng từ:</strong> Dừa."
@@ -443,10 +423,6 @@
   "en": "<strong>Tastes like:</strong> Açaí: earthy and slightly bitter, like pomegranate mixed with strong dark chocolate.",
   "t": "<strong>Vị giống:</strong> Açaí: vị đất và hơi đắng, như lựu trộn sô-cô-la đen đậm."
  },
- "4d2672e0d47a": {
-  "en": "<strong>Tastes like:</strong> Lettuce with black pepper, salt, garlic, onion and jalapeño.",
-  "t": "<strong>Vị giống:</strong> Rau diếp với tiêu đen, muối, tỏi, hành và ớt jalapeño."
- },
  "4d75f82a946c": {
   "en": "Tenderthrough",
   "t": "Tenderthrough"
@@ -454,10 +430,6 @@
  "4d78ec7d1178": {
   "en": "Roots",
   "t": "Củ rễ"
- },
- "4d894879ab9d": {
-  "en": "<strong>Tastes like:</strong> Slightly sweet and fleshy, with carrot notes.",
-  "t": "<strong>Vị giống:</strong> Hơi ngọt và nhiều thịt, thoang thoảng vị cà rốt."
  },
  "4d8aee38d258": {
   "en": "Magina Flowers",
@@ -526,10 +498,6 @@
  "578c42cf3b94": {
   "en": "<strong>Inspired by:</strong> Mangosteen.",
   "t": "<strong>Lấy cảm hứng từ:</strong> Măng cụt."
- },
- "5790265cf726": {
-  "en": "<strong>Siguash Berries</strong>: Each bush has less fruit than a Gyut bush, so harvesting 1 kg of berries takes ~60 minutes. A staple good, used to set the value of the Balls currency. Each berry is about the size of a fingertip.",
-  "t": "<strong>Quả mọng Siguash</strong>: Mỗi bụi có ít quả hơn bụi Gyut, nên thu hoạch 1 kg quả mất ~60 phút. Một mặt hàng chủ lực, dùng để định giá tiền tệ Bi. Mỗi quả to cỡ đầu ngón tay."
  },
  "58841083b43d": {
   "en": "Girdol: a tall spike of purple flowers with white bell-like blooms rising from spiky leaves.",
@@ -687,6 +655,10 @@
   "en": "Deep green inside, with rather metallic, shiny bark. It's an example of flora that somehow escaped Vraki and ended up in our world: the Buhraies were messing around with sending things into the soul realm, and that's how this tree made its way here. Trunk People love this tree!",
   "t": "Bên trong màu xanh lục đậm, với lớp vỏ cây sáng bóng khá giống kim loại. Đây là một ví dụ về thực vật bằng cách nào đó đã thoát khỏi Vraki và đến thế giới của chúng ta: người Buhraies đang nghịch ngợm việc gửi đồ vật vào cõi linh hồn, và đó là cách cái cây này đến được đây. Trunk People mê cái cây này!"
  },
+ "7489a62ad07e": {
+  "en": "Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog). As with Tenderthrough, it tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production.",
+  "t": "Được người Buhraies mang tới khi đang nghiên cứu triệu hồi, rồi bị can thiệp qua giao diện linh hồn của họ và lai với các loài khác, cho tới khi mọi đột biến đều giết chết nó. Nó ra đời sau Yabuca, nhưng có vẻ không thành công bằng: cực kỳ khó trồng trên đất nông nghiệp, và mỏng manh cả ngoài tự nhiên. Có lẽ một phần vì thế mà người Buhraies tạo ra một môi trường đặc biệt cho nó: đảo Endlessfog (xem Endlessfog). Cũng như Tenderthrough, nó ngon hơn hẳn ở Endlessfog, nên người ta trả thêm tiền cho loại đó, và một lợi thế so sánh chính thức được đặt ra cho việc sản xuất hàng loạt."
+ },
  "74f803414b7b": {
   "en": "<strong>Growth:</strong> Several months.",
   "t": "<strong>Sinh trưởng:</strong> Vài tháng."
@@ -730,10 +702,6 @@
  "7acb0944473f": {
   "en": "<strong>Tastes like:</strong> Strawberry or raspberry.",
   "t": "<strong>Vị giống:</strong> Dâu tây hoặc mâm xôi."
- },
- "7bb45a150f7b": {
-  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas.",
-  "t": "Một loại quả hoang được các nhà mạo hiểm ưa chuộng, nổi tiếng hay đột biến ngoài tự nhiên thành các biến thể mới. Hương vị của nó không giống bất cứ thứ gì khác trên thế giới này, gần như thể nó không thuộc về nơi đó. Người Buhraies đã tạo ra nó bằng kỹ thuật di truyền, và giống chính họ tạo ra là tổ tiên của Jonabuca, giống ghép hiện đại nay được ưa chuộng nhất; giống thứ hai là Wood Yabuca. Ngoài tự nhiên có nhiều loài, và một số người lo rằng cuối cùng nó sẽ lấn át mọi loại quả trừ Yabuca."
  },
  "7c0cde09b7a0": {
   "en": "<strong>Man Beer</strong>: An incredibly strong beer.",
@@ -818,10 +786,6 @@
  "89f128d08f70": {
   "en": "Yabuca Fruit",
   "t": "Quả Yabuca"
- },
- "8a0cc6bcccbf": {
-  "en": "Brought over by the Buhraies while working on summoning, after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).",
-  "t": "Được người Buhraies mang đến trong lúc nghiên cứu triệu hồi, sau Yabuca, nhưng có vẻ không thành công bằng: nó cực kỳ khó trồng trên đất nông nghiệp, và mỏng manh ngay cả ngoài tự nhiên. Có lẽ một phần vì thế mà người Buhraies tạo ra một môi trường đặc biệt cho nó: hòn đảo Endlessfog (xem Endlessfog)."
  },
  "8b159a087c00": {
   "en": "A wild plant often chewed like gum or used in teas and nari gels, with a calming effect. Set on fire, it smells strongly of weed. Nobody has figured out how to domesticate it yet. It's high in fiber and can be used for clothing.",
@@ -914,10 +878,6 @@
  "9889b8b563d8": {
   "en": "<strong>Habitat:</strong> Buried in the desert, closer to the transitional zones.",
   "t": "<strong>Môi trường sống:</strong> Vùi trong sa mạc, gần các vùng chuyển tiếp hơn."
- },
- "98a95112463e": {
-  "en": "See Beasts -&gt; Hifuna People",
-  "t": "Xem Quái thú -&gt; Hifuna People"
  },
  "996642ed3eb7": {
   "en": "<strong>Tastes like:</strong> The seeds taste like black pepper mixed with cumin: more black pepper the older they get (deep wine), more cumin the younger they are (pink).",
@@ -1195,10 +1155,6 @@
   "en": "<strong>Tenderthrough Seed</strong>: Used to get rid of all kinds of worms and other ailments.",
   "t": "<strong>Hạt Tenderthrough</strong>: Dùng để tống khứ đủ loại giun và các bệnh vặt khác."
  },
- "c2be6580f865": {
-  "en": "Carbey was annoying grass everyone hated it, at least until they discovered how tasty it is to mix it with water and yeast and then shove it in a wood stove. Farmed intensively in Freeish, like most other things, but some holdouts in Tolerideme insist their Carbey yields taste far better, specifically when used for spirits, despite it being much harder to cultivate over there. Carbey is another staple food Forway uses to establish the base value of a single pearl ball.",
-  "t": "Carbey từng là thứ cỏ phiền phức ai cũng ghét, ít nhất cho đến khi họ phát hiện nó ngon thế nào khi trộn với nước và men rồi tống vào lò củi. Được trồng thâm canh ở Freeish, như hầu hết mọi thứ khác, nhưng một số người cứng đầu ở Tolerideme khăng khăng Carbey của họ ngon hơn nhiều, đặc biệt khi dùng nấu rượu, dù ở đó khó trồng hơn nhiều. Carbey là một lương thực chủ lực khác mà Forway dùng để định giá cơ bản của một bi pearl."
- },
  "c3e9d579f4af": {
   "en": "<strong>Growth:</strong> ~300 kg per acre (an acre here is 20 m × 200 m), which makes ~250 kg of flour.",
   "t": "<strong>Sinh trưởng:</strong> ~300 kg mỗi mẫu (một mẫu ở đây là 20 m × 200 m), làm ra ~250 kg bột."
@@ -1235,6 +1191,10 @@
   "en": "Greenbread",
   "t": "Greenbread"
  },
+ "c9791e0459f6": {
+  "en": "<strong>Habitat:</strong> Primarily Endlessfog.",
+  "t": "<strong>Môi trường sống:</strong> Chủ yếu là Endlessfog."
+ },
  "c9ec38441c16": {
   "en": "Rakuja",
   "t": "Rakuja"
@@ -1263,6 +1223,10 @@
   "en": "<strong>Interface:</strong> Black wood.",
   "t": "<strong>Giao diện:</strong> Gỗ đen."
  },
+ "d3582f94acde": {
+  "en": "<strong>Habitat:</strong> The forests in the south.",
+  "t": "<strong>Môi trường sống:</strong> Những khu rừng phương nam."
+ },
  "d38c17c49dc5": {
   "en": "<strong>Tenderthrough Hard Juice</strong>: Fermented juice.",
   "t": "<strong>Nước ép lên men Tenderthrough</strong>: Nước ép lên men."
@@ -1290,6 +1254,10 @@
  "d8907f78e340": {
   "en": "Tenderthrough Fruit",
   "t": "Quả Tenderthrough"
+ },
+ "d8b474065d4c": {
+  "en": "A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you. It tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production (see Economy › Comparative Advantage).",
+  "t": "Một loại quả địa phương từ các khu rừng rậm và cả hai hòn đảo. Tên loài cổ của nó đã mất, nên cái tên này được giữ lại, vì nó mềm và đi thẳng qua người bạn. Nó ngon hơn hẳn ở Endlessfog, nên người ta trả thêm tiền cho loại đó, và một lợi thế so sánh chính thức được đặt ra cho việc sản xuất hàng loạt (xem Kinh tế › Lợi thế so sánh)."
  },
  "d9198890ff1c": {
   "en": "<strong>Cadioca Coarse Flour</strong>: Eaten with all kinds of things. (Real-world comparison: farinha, the toasted cassava flour of Brazilian cooking.)",
@@ -1443,10 +1411,6 @@
   "en": "Domar Carbey is a version of Carbey created by one of the three smart sisters by crossbreeding with Wood People. It only grows in the Tolerideme region, as it is de facto the base of the Tolerideme economy. From spirits, food export, clothing, etc! Everything comes from Domar Carbey. The wheat itself tastes slightly cheesy, like parmesan, with a rich grain smell that gives an extra oompf to whatever you bake! Although it only goes well with desserts if you're talking about specific ones like Gyut bread or other deserts where it's on the citrusy spectrum. Something like creme brule, pudding, or anything with more yolk taste doesn't seem to work.",
   "t": "Domar Carbey là một phiên bản Carbey do một trong ba chị em thông minh tạo ra bằng cách lai với Wood People. Nó chỉ mọc ở vùng Tolerideme, vì trên thực tế nó là nền tảng của nền kinh tế Tolerideme. Từ rượu, thực phẩm xuất khẩu, quần áo, v.v.! Mọi thứ đều đến từ Domar Carbey. Bản thân lúa mì có vị hơi giống phô mai, như parmesan, với mùi ngũ cốc đậm đà mang lại thêm điểm nhấn cho bất cứ thứ gì bạn nướng! Dù vậy nó chỉ hợp với đồ ngọt nếu là những món cụ thể như bánh mì Gyut hoặc các món tráng miệng thiên về vị cam chanh. Những thứ như crème brûlée, bánh pudding, hay bất cứ thứ gì nhiều vị lòng đỏ trứng có vẻ không hợp."
  },
- "f384b379f2b6": {
-  "en": "A version of Carbey that one of the three smart sisters created by crossbreeding it with Wood People. Used to make beer, bread and everything in between, and more nutritious and tastier than Carbey.",
-  "t": "Một phiên bản Carbey mà một trong ba chị em thông thái tạo ra bằng cách lai nó với Wood People. Dùng để làm bia, bánh mì và mọi thứ ở giữa, bổ dưỡng và ngon hơn Carbey."
- },
  "f3a03e9ecd73": {
   "en": "Soul Tree",
   "t": "Soul Tree"
@@ -1494,6 +1458,10 @@
  "fdb2cfd851c3": {
   "en": "Highly sought after: a single small or medium tree can cost a whole sapphire, so it's been driven to near extinction. Some believe the Buhraies made it to screw with the Lishies, the humans hiding in the forest, or both. Some scientists believe it was a soul energy storage device instead, seeded around by the Buhraies for a full-force invasion that never happened, since it looks like a dead tree and soaks up soul energy from its surroundings. Today it's better known as black wood.",
   "t": "Rất được săn lùng: một cây nhỏ hoặc vừa có thể có giá cả một viên sapphire, nên nó đã bị đẩy đến gần tuyệt chủng. Một số người tin rằng người Buhraies tạo ra nó để chơi khăm Lishy, những người trốn trong rừng, hoặc cả hai. Một số nhà khoa học tin rằng nó là một thiết bị lưu trữ năng lượng linh hồn, được người Buhraies gieo rải khắp nơi cho một cuộc xâm lược toàn lực chưa bao giờ xảy ra, vì nó trông như một cái cây chết và hút năng lượng linh hồn từ xung quanh. Ngày nay nó được biết đến nhiều hơn với tên gỗ đen."
+ },
+ "fdd281eaf296": {
+  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas. A wild breed grows in the desert too: a tough shell and a sour taste, but tons of water inside.",
+  "t": "Một loại quả dại được các nhà mạo hiểm ưa chuộng, nổi tiếng vì đột biến ngoài tự nhiên thành các biến thể mới. Hương vị của nó không giống bất cứ thứ gì khác trên thế giới này, gần như thể nó không thuộc về nơi đây. Người Buhraies tạo ra nó bằng kỹ thuật di truyền, và giống chính họ tạo ra là tổ tiên của Jonabuca, giống ghép hiện đại nay được ưa chuộng nhất; giống thứ hai là Wood Yabuca. Ngoài tự nhiên có nhiều loài, và một số người sợ rằng cuối cùng nó sẽ lấn át mọi loại quả trừ Yabuca. Một giống dại cũng mọc trong sa mạc: vỏ cứng và vị chua, nhưng bên trong đầy nước."
  },
  "fffedb3cfb35": {
   "en": "<strong>Inspired by:</strong> Açaí, but as a bush.",
