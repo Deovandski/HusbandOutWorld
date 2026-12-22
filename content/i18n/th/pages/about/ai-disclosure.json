@@ -15,10 +15,6 @@
   "en": "The <a href=\"https://llmstxt.org/\" rel=\"noopener\">llms.txt proposal</a>, for the AI-readable index",
   "t": "<a href=\"https://llmstxt.org/\" rel=\"noopener\">ข้อเสนอ llms.txt</a> สำหรับดัชนีที่ AI อ่านได้"
  },
- "1fc1a617cc5f": {
-  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (originals stay untouched in Legacy, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
-  "t": "<strong>มนุษย์เป็นผู้ตัดสินใจ</strong> Deovandski กำกับงาน วางกฎ (ต้นฉบับคงอยู่ใน Legacy โดยไม่ถูกแตะต้อง เว็บไซต์ไม่แต่งตำนานขึ้นเองเด็ดขาด) และเลือกว่าจะคอมมิตอะไร หากสิ่งใดบนเว็บไซต์ขัดแย้งกับ Legacy <strong>ให้ยึด Legacy</strong>: โปรดเปิด issue หรือส่ง PR"
- },
  "20b6d42dfaea": {
   "en": "PRs are welcome, with or without AI help. If you used AI for a contribution, say so in the PR description and add a line to the table above.",
   "t": "ยินดีรับ PR ทั้งที่ใช้และไม่ใช้ AI ช่วย ถ้าคุณใช้ AI ในการมีส่วนร่วม ให้ระบุในคำอธิบาย PR และเพิ่มหนึ่งบรรทัดในตารางด้านบน"
@@ -42,10 +38,6 @@
  "2d82a4b27a4b": {
   "en": "Contributing",
   "t": "การมีส่วนร่วม"
- },
- "2d88e0a6c449": {
-  "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
-  "t": "เขียนโดย AI ตามคำสั่งโดยตรงของเขา แต่ละรายการจับคู่บรรทัดหนึ่งหรือสองบรรทัดจากร่างกับความเห็นของเขา (คำต่อคำ) และคำตอบ บันทึกว่าตำนานโลกระบุอะไรไว้แล้ว เสนอส่วนเพิ่มเติม และบันทึกการอนุมัติของเขา บรรทัดตำนานโลกที่เพิ่มด้วยวิธีนี้ระบุไว้ในส่วน \"Applied\" ของแต่ละรายการแทนที่จะอยู่ที่นี่"
  },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
@@ -155,10 +147,6 @@
   "en": "content/site.json",
   "t": "content/site.json"
  },
- "666710df8f45": {
-  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web.",
-  "t": "<strong>ไม่มีภาพที่สร้างด้วย AI</strong> ทุกภาพเป็นงานศิลป์ของซีรีส์ที่มีอยู่แล้ว AI แค่ปรับขนาดและแปลงไฟล์สำเนาสำหรับเว็บ"
- },
  "66e75d6dafb0": {
   "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
   "t": "นิยายที่ตีพิมพ์แล้ว บันทึกตัวละครและคำตัดสินของผู้เขียน (มนุษย์) และคำขอของเขา (#235) หลังจาก AI ตัวหนึ่งเข้าใจผิดว่ากิลด์เดียวกันคือครอบครัวเดียวกัน"
@@ -178,10 +166,6 @@
  "6e603c820a22": {
   "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
   "t": "แปลงหน้าที่ยังเปิดอยู่ทั้ง 33 หน้าจาก HTML เป็น Markdown คำต่อคำด้วย <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a> ชี้รูปภาพในบล็อกไปยังไฟล์ที่ตรงกันในเบื้องหลังเมื่อเป็นภาพเดียวกัน ข้อยกเว้น: บทส่งท้ายเล่ม 4 ใน <code>afterwords.md</code> คือข้อความฉบับสุดท้ายจากเล่ม 4 ที่กำลังจะออก วางไว้ตรงตามที่ Deovandski ให้มา"
- },
- "70e52c0d9602": {
-  "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, and his approval notes.",
-  "t": "ความเห็นตรวจทานของ Deovandski ต่อร่างเล่ม 4 ของนักเขียนเงา และบันทึกการอนุมัติของเขา"
  },
  "761a90e6003f": {
   "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",
@@ -239,10 +223,6 @@
   "en": "<strong>Translated by the AI</strong> into each language in the Settings list, paragraph by paragraph, with <a href=\"tools/i18n.py\">tools/i18n.py</a>. The name spellings in each <code>glossary.json</code> follow the author's rule (by sound, never translated). Every translated page is labeled as AI-translated.",
   "t": "<strong>แปลโดย AI</strong> เป็นทุกภาษาในรายการการตั้งค่า ทีละย่อหน้า ด้วย <a href=\"tools/i18n.py\">tools/i18n.py</a> การสะกดชื่อในแต่ละ <code>glossary.json</code> เป็นไปตามกฎของผู้เขียน (ตามเสียง ไม่แปลความหมายเด็ดขาด) ทุกหน้าที่แปลแล้วระบุว่าแปลโดย AI"
  },
- "94cb765d473b": {
-  "en": "Moved them into this folder without editing them. The one exception: at Deovandski's request, the Vraki typeface license (<code>Logo and Font/LICENSE.md</code>) now names LinkedIn and email as the way to ask for commercial approval. Also at his request (\"Bypass due to content mod\", issue #79), two explicit pictures embedded in the story notes (Arc #2 and Arc #3, <code>[image4]</code> in each) were replaced with copies blurred by 50%. Also the World Lore additions Deovandski approved in <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (in the repo, each added line points back to its entry; the website leaves those pointers out).",
-  "t": "ย้ายเข้ามาในโฟลเดอร์นี้โดยไม่แก้ไข ข้อยกเว้นเดียว: ตามคำขอของ Deovandski สัญญาอนุญาตแบบอักษรวรากี (<code>Logo and Font/LICENSE.md</code>) ตอนนี้ระบุ LinkedIn และอีเมลเป็นช่องทางขออนุมัติเชิงพาณิชย์ ตามคำขอของเขาเช่นกัน (\"Bypass due to content mod\", issue #79) ภาพโจ่งแจ้งสองภาพที่ฝังอยู่ในบันทึกเรื่อง (Arc #2 และ Arc #3 คือ <code>[image4]</code> ในแต่ละไฟล์) ถูกแทนที่ด้วยสำเนาที่เบลอ 50% และยังรวมถึงส่วนที่เพิ่มในตำนานโลกที่ Deovandski อนุมัติใน <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (ใน repo แต่ละบรรทัดที่เพิ่มจะชี้กลับไปยังรายการของมัน ส่วนเว็บไซต์ตัดตัวชี้เหล่านั้นออก)"
- },
  "94f64ad638e3": {
   "en": "Written by the AI, for accessibility (see above).",
   "t": "เขียนโดย AI เพื่อการเข้าถึง (ดูด้านบน)"
@@ -286,10 +266,6 @@
  "a3d5c50e1eed": {
   "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
   "t": "<strong>AI ร่าง แล้วเขาแก้</strong> เส้นขอบคือข้อมูลที่หน้าเว็บวาดทับแผนที่โลกที่ไม่ได้แก้ไข ไม่ใช่ภาพใหม่: ทะเลสาบและแม่น้ำลากตามน้ำบนแผนที่ด้วยสี เขตแดนทะเลเป็นเส้นตรงกึ่งกลางระหว่างเขต และทะเลสาบฮิฟูนาเป็นโซนที่เขาบรรยาย ทะเลโทเลอริดีม อ่าวฟรีอิช สระมิดริดจ์ และทะเลสาบฮิฟูนาเป็นชื่อที่เขาตั้ง ชื่ออื่นที่ตำนานโลกยังไม่มี เขตแดน และแถบแฮช เป็นข้อเสนอของ AI ซึ่งเขาอนุมัติเมื่อ 2026-12-06 พร้อมแก้ไข (ห้วงน้ำอัลเดเมรี ย้ายสี่แถบ) คำตอบของเขาอยู่ใน <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>"
- },
- "a4c92bca57be": {
-  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
-  "t": "<strong>เรื่องราวและโลกเป็นผลงานของมนุษย์</strong> ไลต์โนเวล บันทึกเรื่องราว ตำนานโลก สเปรดชีต ฟอนต์วรากี และบล็อกเก่ามาจาก Deovandski Skibinski Junior ส่วนภาพประกอบเป็นผลงานของศิลปินประจำซีรีส์ <strong>Mitsukiven</strong> และ <strong>Feiourm</strong> ทั้งหมดเก็บไว้โดยไม่มีการแก้ไขในโฟลเดอร์ <a href=\"Legacy\">Legacy</a>"
  },
  "a650240a0c40": {
   "en": "Everything above.",
@@ -407,8 +383,16 @@
   "en": "Legacy/Behind The Scenes",
   "t": "Legacy/Behind The Scenes"
  },
+ "fa0d13a609e7": {
+  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives in the <a href=\"Legacy\">Legacy</a> folder, which changes only at his word (see the Legacy rows below).",
+  "t": "<strong>เรื่องราวและโลกเป็นผลงานของมนุษย์</strong> ไลต์โนเวล บันทึกเรื่องราว ตำนานโลก สเปรดชีต ฟอนต์วรากี และบล็อกเก่ามาจาก Deovandski Skibinski Junior ส่วนภาพประกอบเป็นผลงานของศิลปินประจำซีรีส์ <strong>Mitsukiven</strong> และ <strong>Feiourm</strong> ทั้งหมดอยู่ในโฟลเดอร์ <a href=\"Legacy\">Legacy</a> ซึ่งจะเปลี่ยนก็ต่อเมื่อเขาสั่งเท่านั้น (ดูแถว Legacy ด้านล่าง)"
+ },
  "fc8a209e30ee": {
   "en": "<strong>Designed and coded by the AI:</strong> the layout and look, the Public and Behind The Scenes layers and the spoiler warning, dark and light themes, text size, Vraki mode, search, the glossary, the gallery, the chapter reader and the lightbox. The website's own text (menus, buttons, notices) is AI-written.",
   "t": "<strong>ออกแบบและเขียนโค้ดโดย AI:</strong> เลย์เอาต์และหน้าตา ชั้นสาธารณะและเบื้องหลังพร้อมคำเตือนสปอยล์ ธีมมืดและสว่าง ขนาดตัวอักษร โหมดวรากี การค้นหา อภิธานศัพท์ แกลเลอรี ตัวอ่านบท และไลต์บ็อกซ์ ข้อความของเว็บไซต์เอง (เมนู ปุ่ม ประกาศ) เขียนโดย AI"
+ },
+ "febab47a787c": {
+  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (the originals in Legacy change only at his word, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
+  "t": "<strong>มนุษย์เป็นผู้ตัดสินใจ</strong> Deovandski กำกับงาน วางกฎ (ต้นฉบับใน Legacy จะเปลี่ยนก็ต่อเมื่อเขาสั่งเท่านั้น เว็บไซต์ไม่แต่งตำนานขึ้นเองเด็ดขาด) และเลือกว่าจะคอมมิตอะไร หากสิ่งใดบนเว็บไซต์ขัดแย้งกับ Legacy <strong>ให้ยึด Legacy</strong>: โปรดเปิด issue หรือส่ง PR"
  }
 }

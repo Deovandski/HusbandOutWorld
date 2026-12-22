@@ -7,6 +7,10 @@
   "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
   "t": "<strong>ทะเลไวต์แลนด์</strong>: ทะเลเปิดทางใต้ มุ่งสู่ขั้วโลก"
  },
+ "03ec7afb361f": {
+  "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n<li><strong>On land</strong>: a place takes the band of the water nearest to it, measured over land.\n<ul>\n<li>Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too.</li>\n<li>Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues.</li>\n<li>Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too.</li>\n</ul>\n</li>\n</ul>\n",
+  "t": "<strong>แถบแฮช</strong>: การกลายพันธุ์แบบแฮชพบบ่อยแค่ไหนในน้ำแต่ละแห่ง จาก 1 (มากที่สุด) ถึง 5 (หายากที่สุด) ยิ่งห่างจากฮิฟูนายิ่งหายาก และหินฟอสต์ในน้ำยังกดให้ต่ำลงอีกในทะเลโทเลอริดีม ธารฟอสต์ อ่าวซันบี และห้วงน้ำอัลเดเมรี\n<ul>\n<li><strong>1 มากที่สุด</strong>: ทะเลสาบฮิฟูนา, น่านน้ำร้าย</li>\n<li><strong>2 บ่อย</strong>: ทะเลสาบน้ำอุ่น, บึงครูโร, ห้วงน้ำตะวันออก</li>\n<li><strong>3 บางครั้ง</strong>: ทะเลโทเลอริดีม, ลำน้ำแยก, ทางข้ามนิวแลนด์</li>\n<li><strong>4 หายาก</strong>: สามเหลี่ยมปากแม่น้ำร่วม, สระมิดริดจ์, ทะเลสาบแฟลตแลนด์, ทะเลสาบเดือด, อ่าวซันบี, ห้วงน้ำอัลเดเมรี, น่านน้ำกลาง, ปากเดลตา, ช่องแคบฝั่งโน้น, น่านน้ำหมอก</li>\n<li><strong>5 หายากที่สุด</strong>: ธารฟอสต์, อ่าวฟรีอิช, ทะเลสาบเลือด, สวีตเลก, อ่าวแกนีรามี, น่านน้ำพายุ, ทะเลไวต์แลนด์</li>\n<li><strong>บนแผ่นดิน</strong>: สถานที่หนึ่งใช้แถบของน้ำที่ใกล้ที่สุด วัดทางบก\n<ul>\n<li>ที่เดียวที่ต่างออกไปคือโทเลอริดีม ซึ่งหน้าผามหึมาที่อยู่ติดฮิฟูนาทำหน้าที่เป็นกำแพงยักษ์ จึงไม่มีแถบแฮชที่ค่อยๆ ไล่ระดับ แต่แบ่งแยกกันชัดเจนกว่า เชิงเขาก็เป็นกำแพงธรรมชาติด้วย</li>\n<li>ฟูแรร์อยู่ที่ 2 เพราะไม่ได้รับอิทธิพลจากฮิฟูนาโดยตรง แต่มีปัญหาแฮชของตัวเอง</li>\n<li>ใกล้ฟอร์เวย์และถนนของมันจะถูกกดให้ต่ำกว่า: ที่นั่นเป็นศูนย์กลางของทหารยามฟอร์เวย์และนักผจญภัย และฟอร์เวย์คอยจับตาควบคุมอย่างใกล้ชิด ครูโรหวงถิ่นมาก รอบครูโรและอัลเดเมรีจึงต่ำกว่าด้วย</li>\n</ul>\n</li>\n</ul>"
+ },
  "04aaf03148bf": {
   "en": "Created by the Buhraies to change the island's climate and keep the Lishies at bay (which didn't work in the long run).",
   "t": "บูไรส์สร้างขึ้นเพื่อเปลี่ยนสภาพอากาศของเกาะและกันลิชีส์ให้ห่าง (ซึ่งในระยะยาวไม่ได้ผล)"
@@ -27,6 +31,10 @@
   "en": "<strong>Depth</strong>: every water has up to four layers a fish can live in.\n<ul>\n<li><strong>Shore</strong>: Docks, banks, rocks, river mouths.</li>\n<li><strong>Shallows</strong>: Bays and near the coast: the pale blue on the map.</li>\n<li><strong>Open water</strong>: Away from land: the mid blue.</li>\n<li><strong>The Deep</strong>: The dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing.</li>\n</ul>\n",
   "t": "<strong>ความลึก</strong>: น้ำทุกแห่งมีชั้นที่ปลาอาศัยได้มากสุดสี่ชั้น\n<ul>\n<li><strong>ริมฝั่ง</strong>: ท่าเรือ ตลิ่ง โขดหิน ปากแม่น้ำ</li>\n<li><strong>น้ำตื้น</strong>: อ่าวและใกล้ชายฝั่ง: สีฟ้าอ่อนบนแผนที่</li>\n<li><strong>น้ำเปิด</strong>: ห่างจากแผ่นดิน: สีฟ้ากลาง</li>\n<li><strong>เดอะดีป</strong>: ร่องลึกสีน้ำเงินเข้ม: กลางน่านน้ำกลาง ช่องแคบฝั่งโน้น ทางข้ามนิวแลนด์</li>\n</ul>"
  },
+ "1424e5e46c1e": {
+  "en": "Sunland",
+  "t": "ซันแลนด์"
+ },
  "1581decf96dc": {
   "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. The radiation poisoning also leeched into the ocean, mostly to the right (east) of Hifuna, and spread through the ecosystem over time; nothing controls who goes in or out of Hifuna (see Hash {X} in <a href=\"/lore/beasts/\">Beasts</a>). It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
   "t": "ราว 5,215 B.G. ฟิเนส์สละชีพเพื่อสร้างกำแพงกั้นระหว่างทวีปเหนือและใต้: ฮิฟูนา เศษกัมมันตรังสีที่เหลือซึมเข้าสู่ระบบนิเวศท้องถิ่น เปลี่ยน DNA ของสปีชีส์และทำให้สิ่งมีชีวิตในท้องถิ่นก้าวร้าวขึ้นมากและไม่เหมาะจะกิน พิษกัมมันตรังสียังซึมลงทะเล ส่วนใหญ่ไปทางขวา (ตะวันออก) ของฮิฟูนา และแพร่ไปทั่วระบบนิเวศเมื่อเวลาผ่านไป ไม่มีอะไรควบคุมว่าใครเข้าออกฮิฟูนา (ดู แฮช {X} ใน<a href=\"/lore/beasts/\">สัตว์อสูร</a>) มันยังเป็นที่ที่หินวอล์กกิงฮาร์ตก่อตัว: หินที่ถูกฉายรังสีที่ผสมอยู่ในฮิฟูนา ซึ่งบูไรส์ค้นพบราว 2,450 B.G."
@@ -39,21 +47,29 @@
   "en": "<strong>Newland Crossing</strong>: The open ocean east, toward Newland.",
   "t": "<strong>ทางข้ามนิวแลนด์</strong>: มหาสมุทรเปิดทางตะวันออก มุ่งสู่นิวแลนด์"
  },
+ "166d97b12778": {
+  "en": "<strong>Cruro Swamps:</strong> the swamps and their banks, from Sanbi to Tastyleaf: the land around the water region of the same name.",
+  "t": "<strong>บึงครูโร:</strong> บึงและตลิ่งของมันตั้งแต่ซันบีถึงเทสตีลีฟ: ผืนดินรอบเขตน้ำชื่อเดียวกัน"
+ },
  "183d09f04d3f": {
   "en": "The way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers.",
   "t": "จุดพักบนเส้นทางทะเลทรายระหว่างแกนดิว แฟลตแลนด์ และซันเดธ: หอคอยเจ็ดแห่ง"
+ },
+ "1890df49e56c": {
+  "en": "<strong>Delta Forests:</strong> nearest Deltacross and the Shared Delta.",
+  "t": "<strong>ป่าเดลตา:</strong> ใกล้เดลตาครอสและสามเหลี่ยมปากแม่น้ำร่วมที่สุด"
  },
  "1c8d313e0e0d": {
   "en": "The lakes, rivers, bays and seas of the map, each with its own name. The Interactive World Map shows where each one lies.",
   "t": "ทะเลสาบ แม่น้ำ อ่าว และทะเลบนแผนที่ แต่ละแห่งมีชื่อของตัวเอง แผนที่โลกแบบโต้ตอบแสดงว่าแต่ละแห่งอยู่ตรงไหน"
  },
- "1f5f1ae20689": {
-  "en": "Snow Houses",
-  "t": "บ้านหิมะ"
- },
  "212324c1037c": {
   "en": "The land of big mammals, with tons of resources to explore and things to eat. Giant sloths rule the place as the de facto kings of the land.",
   "t": "ดินแดนของสัตว์เลี้ยงลูกด้วยนมขนาดใหญ่ มีทรัพยากรให้สำรวจและของกินเพียบ สลอธยักษ์ครองที่นี่ในฐานะราชาแห่งแผ่นดินโดยพฤตินัย"
+ },
+ "21a9bfa28777": {
+  "en": "16 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "อีก 16 รายการในหน้านี้มีเฉพาะใน <button class=\"linklike\" data-go-bts>เบื้องหลัง</button>"
  },
  "24047948dc2e": {
   "en": "Buhraies Plains",
@@ -75,33 +91,41 @@
   "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "<strong>อ่าวซันบี</strong>: หน้าซันบี จากนอร์ทพอยต์ผ่านซอลต์วอเตอร์ไปถึงฟาสต์วอเตอร์ และอ่าวเล็กที่ขึ้นไปถึงฟอสต์วอเตอร์"
  },
- "2f1983f64283": {
-  "en": "A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.",
-  "t": "ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก) บ้านหิมะเก่าหลังหนึ่ง เข้าทางอุโมงค์ เป็นจุดโบราณที่พักแล้วอบอุ่น มันเหมือนจุดสังเกตและที่นอนที่คนใช้ระหว่างทางมากกว่า เหมือนจุดต่างๆ บนเอเวอเรสต์ที่นักปีนเขาทุกคนรู้จัก"
- },
  "3696a9c63511": {
   "en": "Behind the Scenes · full notes",
   "t": "เบื้องหลัง · บันทึกฉบับเต็ม"
  },
- "383b4d18ef4d": {
-  "en": "<strong>Cruro Swamps</strong>: The swamps and channels of the Cruro lands, from Sanbi to Tastyleaf.",
-  "t": "<strong>บึงครูโร</strong>: บึงและร่องน้ำในดินแดนครูโร จากซันบีถึงเทสตีลีฟ"
+ "36c5e959a7e9": {
+  "en": "<strong>Nari Mountains:</strong> the mountains between Blood and Freeish.",
+  "t": "<strong>เทือกเขานาริ:</strong> ภูเขาระหว่างบลัดกับฟรีอิช"
  },
- "38fa4f6d34b3": {
-  "en": "<strong>Lishin Ruins:</strong> the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.",
-  "t": "<strong>ซากปรักหักพังลิชิน:</strong> เศษซากของนครโบราณของลิชีส์ แทบไม่มีอะไรเหลือให้ดู ตอนนี้เป็นแค่จุดสังเกตที่คนใช้หาทาง และมักต้องระวังโจรที่ซ่อนอยู่ข้างในคอยดักปล้นนักเดินทาง ส่วนใหญ่เป็นของโบราณกระจายอยู่ตามดินแดนรอบฟอร์เวย์ คนเห็นมันระหว่างทางเข้าออก"
+ "372442fae15b": {
+  "en": "<strong>Sanbi Forests:</strong> nearest Sanbi, as Deovandski drew it.",
+  "t": "<strong>ป่าซันบี:</strong> ใกล้ซันบีที่สุด ตามที่ Deovandski วาด"
+ },
+ "373523d40027": {
+  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, toward Sundeath.",
+  "t": "<strong>สระมิดริดจ์</strong>: สระน้ำตรงที่ทะเลทรายพบกับต้นไม้ ไปทางซันเดธ"
+ },
+ "38b4102782f7": {
+  "en": "<strong>Lowlands:</strong> all the land below Tolerideme's cliffs, as opposed to the plateau, the desert included; not the mountains or Hifuna.",
+  "t": "<strong>ที่ราบต่ำ:</strong> แผ่นดินทั้งหมดใต้หน้าผาของโทเลอริดีม ตรงข้ามกับที่ราบสูง รวมทะเลทราย แต่ไม่รวมภูเขาหรือฮิฟูนา"
  },
  "39d669496c1e": {
   "en": "The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas (hidden, so they're not on the World Map).",
   "t": "อารยธรรมฟูไรส์ที่ใหญ่ที่สุด ตอนนี้แทบถูกทิ้งร้าง: หนาวเกินไปและสูงเกินไปสำหรับคนส่วนใหญ่ แต่ก็ยังมีคนบุกเข้าไปเพราะอันตรายและของมีค่าที่วางอยู่ ฟอร์เวย์ส่งหน่วยค้นหาไปรวบรวมข้อมูลเพิ่ม และมีสถานีวิทยาศาสตร์ลับกระจายอยู่ในบางพื้นที่ (ลับจึงไม่อยู่บนแผนที่โลก)"
  },
- "39ec4ee5ade5": {
-  "en": "About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair but no danger from beasts, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.",
-  "t": "มีคนอยู่ที่นั่นจริงๆ ประมาณ 2,500 คน ไม่แน่ใจว่าอะไรแย่กว่า: ความหนาวเหน็บของฟูแรร์แต่ไม่มีภัยจากสัตว์ร้าย หรืออากาศดีแต่รอบตัวมีแต่สัตว์ร้ายฮิฟูนา เลือกยาพิษเอาเอง และดูเหมือนจะมีคนมากพอที่เลือกความหนาวเหน็บ ในฟูแรร์ไม่ได้มีแต่อาชญากร แต่ก็มีความสัมพันธ์กันชัดเจน ไม่มีสถานทูต ที่เผ่าพันธุ์คล้ายมนุษย์ใช้คือโอลด์ฟูแรร์"
+ "3a4385af84b2": {
+  "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
+  "t": "ปราสาทอารมณ์แปรปรวนเป็นอีกชื่อหนึ่งของปราสาทบาฮยุม โจรที่นั่นนับรวมอยู่ใต้วูดพีเพิล ปราสาทมหึมาที่เป็นซากปรักหักพัง ที่โปรดของนักผจญภัย โจร และนักวิจัยที่จะสำรวจ มีศัตรูให้สู้มากมาย และนานๆ ครั้งก็มีคนเจอห้องใหม่ที่พร้อมให้ปล้น ราวกับว่าปราสาทยังมีชีวิตอยู่ ในหมู่บ้าน มีป้ายติดตามที่อัปเดตทุกวันว่าปราสาทอารมณ์แปรปรวนแค่ไหน (ดู หินวอล์กกิงฮาร์ต ใต้หัวข้อทรัพยากรธรรมชาติ &amp; ทรัพยากรที่ประดิษฐ์ขึ้น):"
  },
  "3e3eae749772": {
   "en": "A piece of land west of Sweetlake: a densely populated forest. Loads of Trunk People (see Beasts) are found here; they seem to grow more active the farther southwest you go, almost as if they'd been trained to keep humans out. Large flowers grow here too.",
   "t": "ผืนดินทางตะวันตกของสวีตเลก: ป่าที่หนาแน่น พบทรังก์พีเพิล (ดู สัตว์อสูร) เพียบที่นี่ พวกมันดูกระตือรือร้นขึ้นยิ่งไปทางตะวันตกเฉียงใต้ ราวกับถูกฝึกให้กันมนุษย์ออกไป ดอกไม้ใหญ่ก็ขึ้นที่นี่ด้วย"
+ },
+ "413481bac428": {
+  "en": "Highlands:",
+  "t": "ที่สูง:"
  },
  "4206bf1e1515": {
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland…",
@@ -110,6 +134,10 @@
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
   "t": "<strong>น่านน้ำร้าย</strong>: มหาสมุทรทางขวาของฮิฟูนา"
+ },
+ "487d17dbc538": {
+  "en": "<strong>Cruro Forests:</strong> the wooded lower land nearest Cruro.",
+  "t": "<strong>ป่าครูโร:</strong> ที่ต่ำที่มีป่าไม้ซึ่งใกล้ครูโรที่สุด"
  },
  "48e8912d9973": {
   "en": "Points Of Interests",
@@ -127,13 +155,21 @@
   "en": "In the mountains around Blood City (see Nari Worms for their history, and Blood City for more). Some humans come here to mine other minerals, but they have to be careful: too much noise irritates the worms and causes tremors.",
   "t": "ในภูเขารอบเมืองบลัด (ดู นาริเวิร์ม สำหรับประวัติ และเมืองบลัดสำหรับรายละเอียดเพิ่มเติม) มนุษย์บางคนมาที่นี่เพื่อขุดแร่อื่น แต่ต้องระวัง: เสียงดังเกินไปทำให้หนอนหงุดหงิดและเกิดแผ่นดินไหว"
  },
- "4bdc521e2079": {
-  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, toward Sundeath, and in Flatland's oasis.",
-  "t": "<strong>สระมิดริดจ์</strong>: สระน้ำตรงที่ทะเลทรายพบกับต้นไม้ ไปทางซันเดธและในโอเอซิสของแฟลตแลนด์"
+ "4b87692a8796": {
+  "en": "<strong>Freeish Forests:</strong> nearest Freeish (not the small band near Sundeath).",
+  "t": "<strong>ป่าฟรีอิช:</strong> ใกล้ฟรีอิชที่สุด (ไม่รวมแนวเล็กๆ ใกล้ซันเดธ)"
  },
  "4cdcf0eff821": {
   "en": "Fish in Fost Run develop a shinier version of themselves. It's just a shinier texture, but it does not affect texture or meat. Some merchants and people like it more purely for the looks.\n<ul>\n<li>Forway's and Gandew's markets pay the most for a shiny fish, for the looks, and Freeish's pay more too, if less. Everywhere else it sells like any other fish. Cruros dislike them, and would rather have a Hash fish.\n<ul>\n<li>Roughly, depending on several factors: about 1 fish in 4 from Fost Run is shiny; Forway and Gandew pay double for one, Freeish one and a half times; a Cruro counts one at about a quarter of a plain fish.</li>\n</ul>\n</li>\n</ul>\n",
   "t": "ปลาในธารฟอสต์โตมาเป็นเวอร์ชันที่แวววาวกว่า แค่ผิวดูเป็นประกายกว่า ไม่มีผลต่อเนื้อสัมผัสหรือเนื้อ พ่อค้าและคนบางคนชอบมากกว่าเพราะหน้าตาล้วนๆ\n<ul>\n<li>ตลาดฟอร์เวย์และแกนดิวให้ราคาปลาแวววาวสูงสุดเพราะหน้าตา และตลาดฟรีอิชก็ให้มากกว่าด้วยแม้จะน้อยกว่า ที่อื่นขายได้เหมือนปลาทั่วไป ครูโรไม่ชอบมัน อยากได้ปลาแฮชมากกว่า\n<ul>\n<li>คร่าวๆ ขึ้นกับหลายปัจจัย: ปลาจากธารฟอสต์ราว 1 ใน 4 ตัวแวววาว ฟอร์เวย์และแกนดิวจ่ายสองเท่า ฟรีอิชจ่ายหนึ่งเท่าครึ่ง ครูโรนับหนึ่งตัวเป็นราวหนึ่งในสี่ของปลาธรรมดา</li>\n</ul>\n</li>\n</ul>"
+ },
+ "4e0a03668d63": {
+  "en": "<strong>Lishin Ruins:</strong> the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers: mostly the Blue Wozens, with smaller factions too, Black Magina and the Bagarisa Brothers among them, and the PPs appear there too. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.",
+  "t": "<strong>ซากปรักหักพังลิชิน:</strong> เศษซากของนครโบราณของลิชีส์ แทบไม่มีอะไรเหลือให้ดู ตอนนี้เป็นแค่จุดสังเกตที่คนใช้หาทาง และมักต้องระวังโจรที่ซ่อนอยู่ข้างในคอยดักปล้นนักเดินทาง: ส่วนใหญ่เป็นบลูโวเซน มีกลุ่มเล็กๆ อื่นด้วย ซึ่งรวมถึงแบล็กมาจีนาและบาการิซาบราเธอร์ส และ PPs ก็โผล่มาที่นั่นด้วย ส่วนใหญ่เป็นของโบราณกระจายอยู่ตามดินแดนรอบฟอร์เวย์ คนเห็นมันระหว่างทางเข้าออก"
+ },
+ "4ebb26780eea": {
+  "en": "<strong>Flatland's Oasis:</strong> the green land inside the desert, west of Flatland.",
+  "t": "<strong>โอเอซิสแฟลตแลนด์:</strong> ผืนดินเขียวขจีกลางทะเลทราย ทางตะวันตกของแฟลตแลนด์"
  },
  "4ec16ab22d74": {
   "en": "Lands",
@@ -143,6 +179,10 @@
   "en": "No Door Lodge",
   "t": "ลอดจ์ไร้ประตู"
  },
+ "507182573776": {
+  "en": "Open Land:",
+  "t": "ที่โล่ง:"
+ },
  "507a1998057b": {
   "en": "A place to sleep at amethyst level (average lodging). In the nearby village. On a day the Moody Castle is in a bad mood, it's shut down.",
   "t": "ที่พักระดับอเมทิสต์ (ที่พักทั่วไป) อยู่ในหมู่บ้านใกล้ๆ วันที่ปราสาทอารมณ์แปรปรวนอารมณ์ไม่ดีจะปิด"
@@ -150,6 +190,10 @@
  "520c94182da2": {
   "en": "Visual reference:",
   "t": "ภาพอ้างอิง:"
+ },
+ "525b49a7aa79": {
+  "en": "<strong>Buhraies Plains:</strong> the plateau inside Tolerideme's cliffs.",
+  "t": "<strong>ที่ราบบูไรส์:</strong> ที่ราบสูงภายในหน้าผาของโทเลอริดีม"
  },
  "5412d890e145": {
   "en": "Buhraies Plains South Dip",
@@ -167,6 +211,10 @@
   "en": "Hifuna",
   "t": "ฮิฟูนา"
  },
+ "5c2ba6b0c48e": {
+  "en": "<strong>Fuhrair Mountains:</strong> the mountains by the desert, with the strips by Fuhrair and Old Fuhrair and the Flatland pass. Not to be confused with Fuhrair, the place.",
+  "t": "<strong>เทือกเขาฟูแรร์:</strong> ภูเขาข้างทะเลทราย รวมแนวแผ่นดินข้างฟูแรร์และโอลด์ฟูแรร์ และช่องเขาแฟลตแลนด์ อย่าสับสนกับฟูแรร์ที่เป็นสถานที่"
+ },
  "5c8f17d1827b": {
   "en": "One of the first roads was built up the South Dip into Tolerideme. In 572 A.G., Tolerideme blew the road up after losing too many men in the war against Sanbi.",
   "t": "ถนนสายแรกๆ สายหนึ่งถูกสร้างขึ้นตามที่ลาดใต้เข้าสู่โทเลอริดีม ใน 572 A.G. โทเลอริดีมระเบิดถนนหลังเสียทหารไปมากเกินไปในสงครามกับซันบี"
@@ -179,17 +227,21 @@
   "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
   "t": "<strong>ทะเลโทเลอริดีม</strong>: ทะเลสาบบนยอดที่ราบบูไรส์ สูง 2 กม. รอบโทเลอริดีมและวิงกาเรสต์ ไม่ใช่ทะเลจริงๆ เป็นทะเลแค่ในชื่อ"
  },
- "5e977000c556": {
-  "en": "<strong>Lukewarm Lake</strong>: Between Flatland and Bahyum; its north end meets Fuhrair and Hifuna.",
-  "t": "<strong>ทะเลสาบน้ำอุ่น</strong>: อยู่ระหว่างแฟลตแลนด์กับบาฮยุม ปลายด้านเหนือติดกับฟูแรร์และฮิฟูนา"
- },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
   "t": "โรงเตี๊ยมยุ้งไหม้ภาคสอง"
  },
+ "61db24c485c9": {
+  "en": "Public text: Website Description in Legacy/Behind The Scenes/World Lore/Land.md",
+  "t": "ข้อความสาธารณะ: Website Description ใน Legacy/Behind The Scenes/World Lore/Land.md"
+ },
  "61f2901031be": {
   "en": "The Buhraies took earth from here to build up the Buhraies Plains, and made an underground structure that pipes the lake's water into Wingarest. Also known as Lukewarm Lake, Buhraies Lake or Buhraies Lukewarm Lake. Known for its Fihi, which developed a taste for human flesh.",
   "t": "บูไรส์เอาดินจากที่นี่ไปสร้างที่ราบบูไรส์ และสร้างโครงสร้างใต้ดินที่ส่งน้ำของทะเลสาบไปยังวิงกาเรสต์ หรือที่รู้จักกันในชื่อทะเลสาบน้ำอุ่น ทะเลสาบบูไรส์ หรือทะเลสาบน้ำอุ่นบูไรส์ ขึ้นชื่อเรื่องฟีฮีที่ติดใจรสเนื้อมนุษย์"
+ },
+ "63af990b501d": {
+  "en": "<strong>Endless Forest:</strong> nearest Endlessfog; the name refers to the Endlessfog forest.",
+  "t": "<strong>เอนด์เลสฟอเรสต์:</strong> ใกล้เอนด์เลสฟอกที่สุด ชื่อนี้หมายถึงป่าของเอนด์เลสฟอก"
  },
  "6646dfd846ca": {
   "en": "Fuhrair",
@@ -202,6 +254,10 @@
  "6af306bcf4c1": {
   "en": "Forway's own fishing is the shore at Forway's lighthouse, on Midwater.",
   "t": "ที่ตกปลาของฟอร์เวย์เองคือริมฝั่งที่ประภาคารของฟอร์เวย์ บนน่านน้ำกลาง"
+ },
+ "6d526922c497": {
+  "en": "Land Regions",
+  "t": "เขตแผ่นดิน"
  },
  "6e8f5967bab6": {
   "en": "An island with several Sweet Sting nests: extremely dangerous unless you're properly equipped (dressed in a Sweet Sting costume). Big flowers that evolved alongside the Sweet Sting live there.",
@@ -235,6 +291,10 @@
   "en": "Sunpathing",
   "t": "ซันพาทธิง"
  },
+ "7555a6fb22ad": {
+  "en": "About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuhrair, where the beasts keep to the cold as if guarding something, or nice weather but Hifuna beasts all around. Take your poison, and apparently enough people prefer the frigid cold. It's not all criminals out in Fuhrair, but there is definitely a strong correlation. There is no embassy; Old Fuhrair is the one used by humanoids.",
+  "t": "มีคนอยู่ที่นั่นจริงๆ ประมาณ 2,500 คน ไม่แน่ใจว่าอะไรแย่กว่า: ความหนาวเหน็บของฟูแรร์ ที่สัตว์อสูรอยู่แต่ในความหนาวราวกับเฝ้าอะไรบางอย่าง หรืออากาศดีแต่รอบตัวมีแต่สัตว์อสูรฮิฟูนา เลือกยาพิษเอาเอง และดูเหมือนจะมีคนมากพอที่เลือกความหนาวเหน็บ ในฟูแรร์ไม่ได้มีแต่อาชญากร แต่ก็มีความสัมพันธ์กันชัดเจน ไม่มีสถานทูต ที่เผ่าพันธุ์คล้ายมนุษย์ใช้คือโอลด์ฟูแรร์"
+ },
  "790ff2fb486d": {
   "en": "<strong>Cruro Swamps</strong>: The swamps and channels of the Cruro lands, toward Sanbi and up to Tastyleaf.",
   "t": "<strong>บึงครูโร</strong>: บึงและร่องน้ำในดินแดนครูโร ไปทางซันบีและขึ้นไปถึงเทสตีลีฟ"
@@ -243,21 +303,9 @@
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>",
   "t": "แหล่งที่มา: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Land.md\">Legacy/Behind The Scenes/World Lore/Land.md</a>"
  },
- "7be7eba822b4": {
-  "en": "<strong>Midridge Ponds</strong>: The ponds where the desert meets the trees, near Sundeath and in Flatland's oasis.",
-  "t": "<strong>สระมิดริดจ์</strong>: สระน้ำตรงที่ทะเลทรายพบกับต้นไม้ ใกล้ซันเดธและในโอเอซิสของแฟลตแลนด์"
- },
  "7cad4bfebeed": {
   "en": "<strong>Lukewarm Lake</strong>: Between Flatland and Bahyum; its north end reaches toward Fuhrair and Hifuna.",
   "t": "<strong>ทะเลสาบน้ำอุ่น</strong>: อยู่ระหว่างแฟลตแลนด์กับบาฮยุม ปลายด้านเหนือทอดไปทางฟูแรร์และฮิฟูนา"
- },
- "7d31a36da82c": {
-  "en": "<strong>Freeish Bay</strong>: The rivers around Freeish, down to the coast.",
-  "t": "<strong>อ่าวฟรีอิช</strong>: แม่น้ำรอบฟรีอิช ไหลลงไปจนถึงชายฝั่ง"
- },
- "7ec2ebb7ad38": {
-  "en": "The largest Fuhraies civilization, now basically abandoned: too cold and too high for most, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.",
-  "t": "อารยธรรมฟูไรส์ที่ใหญ่ที่สุด ตอนนี้แทบถูกทิ้งร้าง: หนาวเกินไปและสูงเกินไปสำหรับคนส่วนใหญ่ แต่ก็ยังมีคนบุกเข้าไปเพราะอันตรายและของมีค่าที่วางอยู่ ฟอร์เวย์ส่งหน่วยค้นหาไปรวบรวมข้อมูลเพิ่ม และมีสถานีวิทยาศาสตร์ลับกระจายอยู่ในบางพื้นที่"
  },
  "80dd19dce907": {
   "en": "<strong>Fost Run</strong>: The river from the fall at Waterfall down to Fostwater's harbor.",
@@ -266,6 +314,10 @@
  "82aae5e9862d": {
   "en": "The Buhraies built Bahyum as their biggest research station ever (about 1,500 to 855 B.G.), trying to create an automated army factory, but they struggled to control it: it always had a life of its own. Around 855 B.G., a coordinated attack by the Lishies and the Naked Bruntos (humans), plus sabotage inside the castle, put the Buhraies in a pinch. Now a moody castle is basically all that remains, after Wood People and humans destroyed or ransacked most things. A nearby village of the same name exists thanks to the flow of adventurers.",
   "t": "บูไรส์สร้างบาฮยุมเป็นสถานีวิจัยที่ใหญ่ที่สุดเท่าที่เคยมี (ราว 1,500 ถึง 855 B.G.) พยายามสร้างโรงงานผลิตกองทัพอัตโนมัติ แต่ควบคุมมันได้ยาก: มันมีชีวิตของมันเองเสมอ ราว 855 B.G. การโจมตีประสานกันของลิชีส์และเนกเคดบรุนโตส (มนุษย์) บวกกับการก่อวินาศกรรมในปราสาท ทำให้บูไรส์ตกที่นั่งลำบาก ตอนนี้ปราสาทอารมณ์แปรปรวนคือแทบทั้งหมดที่เหลืออยู่ หลังวูดพีเพิลและมนุษย์ทำลายหรือปล้นสะดมเกือบทุกอย่าง หมู่บ้านใกล้ๆ ชื่อเดียวกันมีอยู่ได้เพราะกระแสนักผจญภัย"
+ },
+ "82e485a453c4": {
+  "en": "<strong>Midridge:</strong> the land in between, where the desert meets the trees, by Sundeath. Not to be confused with Midridge, the village north-west of Freeish.",
+  "t": "<strong>มิดริดจ์:</strong> ผืนดินตรงกลางที่ทะเลทรายพบกับต้นไม้ ข้างซันเดธ อย่าสับสนกับมิดริดจ์ หมู่บ้านทางตะวันตกเฉียงเหนือของฟรีอิช"
  },
  "8377970d1782": {
   "en": "Around 3,150 B.G., the Great Sea War destroyed part of it: the East Dip lost the most land in that invasion, and the later repairs, by a different generation, didn't match the original ratios and practices. Around 1,650 B.G., the Naked Bruntos made it crumble, and Wood People fell and slowly began to spread. The humans the Buhraies brought onto the plains later found their way out through the unstable East Dip. Like this, but much bigger and taller:",
@@ -283,17 +335,17 @@
   "en": "Lands · #HusbandOutWorld",
   "t": "ดินแดน · #HusbandOutWorld"
  },
+ "87e844afc853": {
+  "en": "<strong>Forests:</strong> the wooded lower land, split into seven forests, each the wooded land nearest the place it's named after, measured over land.",
+  "t": "<strong>ป่า:</strong> ที่ต่ำที่มีป่าไม้ แบ่งเป็นป่าเจ็ดผืน แต่ละผืนคือพื้นที่ป่าที่ใกล้สถานที่ซึ่งเป็นที่มาของชื่อมากที่สุด วัดทางบก"
+ },
  "898bb3b935b5": {
   "en": "<strong>Shore Cast Inn:</strong> a road inn on the lake shore, along the road from Forway, at road circle 69. Guests fish from the shore, and yes, the Fihi has taken someone nearby. The hotel has houses above the water, so you can fish from your room.",
   "t": "<strong>โรงเตี๊ยมเหวี่ยงเบ็ดริมฝั่ง:</strong> โรงเตี๊ยมริมทางบนฝั่งทะเลสาบ ตามถนนจากฟอร์เวย์ ที่วงกลมถนนที่ 69 แขกตกปลาจากฝั่ง และใช่ ฟีฮีเคยฉุดคนแถวนั้นไป โรงแรมมีบ้านอยู่เหนือน้ำ คุณจึงตกปลาจากห้องได้"
  },
- "89b376914464": {
-  "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n</ul>\n",
-  "t": "<strong>ระดับแฮช</strong>: การกลายพันธุ์แบบแฮชพบบ่อยแค่ไหนในน้ำแต่ละแห่ง จาก 1 (มากที่สุด) ถึง 5 (หายากที่สุด) ยิ่งห่างจากฮิฟูนายิ่งหายาก และหินฟอสต์ในน้ำยังกดให้ต่ำลงอีกในทะเลโทเลอริดีม ธารฟอสต์ อ่าวซันบี และห้วงน้ำอัลเดเมรี\n<ul>\n<li><strong>1 มากที่สุด</strong>: ทะเลสาบฮิฟูนา, น่านน้ำร้าย</li>\n<li><strong>2 บ่อย</strong>: ทะเลสาบน้ำอุ่น, บึงครูโร, ห้วงน้ำตะวันออก</li>\n<li><strong>3 บางครั้ง</strong>: ทะเลโทเลอริดีม, ลำน้ำแยก, ทางข้ามนิวแลนด์</li>\n<li><strong>4 หายาก</strong>: สามเหลี่ยมปากแม่น้ำร่วม, สระมิดริดจ์, ทะเลสาบเดือด, อ่าวซันบี, ห้วงน้ำอัลเดเมรี, น่านน้ำกลาง, ปากเดลตา, ช่องแคบฝั่งโน้น, น่านน้ำหมอก</li>\n<li><strong>5 หายากที่สุด</strong>: ธารฟอสต์, อ่าวฟรีอิช, ทะเลสาบเลือด, สวีตเลก, อ่าวแกนีรามี, น่านน้ำพายุ, ทะเลไวต์แลนด์</li>\n</ul>"
- },
- "8f0d529cfabf": {
-  "en": "A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
-  "t": "ปราสาทมหึมาที่เป็นซากปรักหักพัง ที่โปรดของนักผจญภัย โจร และนักวิจัยที่จะสำรวจ มีศัตรูให้สู้มากมาย และนานๆ ครั้งก็มีคนเจอห้องใหม่ที่พร้อมให้ปล้น ราวกับว่าปราสาทยังมีชีวิตอยู่ ในหมู่บ้าน มีป้ายติดตามที่อัปเดตทุกวันว่าปราสาทอารมณ์แปรปรวนแค่ไหน (ดู หินวอล์กกิงฮาร์ต ใต้หัวข้อทรัพยากรธรรมชาติ &amp; ทรัพยากรที่ประดิษฐ์ขึ้น):"
+ "8f7001077f72": {
+  "en": "Swamps:",
+  "t": "บึง:"
  },
  "90be1de7cd5c": {
   "en": "Endlessboil",
@@ -315,6 +367,10 @@
   "en": "Whiteland",
   "t": "ไวต์แลนด์"
  },
+ "99db5301623d": {
+  "en": "<strong>The Gandew desert:</strong> the desert itself, without Flatland's Oasis and Midridge.",
+  "t": "<strong>ทะเลทรายแกนดิว:</strong> ตัวทะเลทรายเอง ไม่รวมโอเอซิสแฟลตแลนด์และมิดริดจ์"
+ },
  "9be48a55b3cc": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel: several houses high up the mountain, with no doors, just holes for windows, and underground tunnels connecting everything. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.",
   "t": "ที่พักระดับเพิร์ล (โฮสเทลหรือโรงแรมราคาถูก) บ้านหิมะเก่าหลังหนึ่ง เข้าทางอุโมงค์: บ้านหลายหลังบนภูเขาสูง ไม่มีประตู มีแค่รูแทนหน้าต่าง และอุโมงค์ใต้ดินเชื่อมทุกหลังเข้าด้วยกัน เป็นจุดโบราณที่พักแล้วอบอุ่น มันเหมือนจุดสังเกตและที่นอนที่คนใช้ระหว่างทางมากกว่า เหมือนจุดต่างๆ บนเอเวอเรสต์ที่นักปีนเขาทุกคนรู้จัก"
@@ -331,6 +387,10 @@
   "en": "Cloud Maker Camp",
   "t": "แคมป์ผู้สร้างเมฆ"
  },
+ "a024d8319088": {
+  "en": "<strong>Triangle Forests:</strong> nearest Triangle.",
+  "t": "<strong>ป่าไทรแองเกิล:</strong> ใกล้ไทรแองเกิลที่สุด"
+ },
  "a1598067c2cc": {
   "en": "In Fost Run, only the big things stay away from the Fost stone: small fish live there. There is no Hash fish there at all.",
   "t": "ในธารฟอสต์ มีแต่ตัวใหญ่ที่เลี่ยงหินฟอสต์ ปลาเล็กอาศัยอยู่ที่นั่น ไม่มีปลาแฮชที่นั่นเลย"
@@ -339,17 +399,13 @@
   "en": "The wild regions and ruins of the world: Aldemeri, Bahyum, the Buhraies Plains, Endlessboil, Fuhrair, Hifuna, Lukewarm, Lishin, the Nari Caverns, Newland, Sweetlake, Whiteland and Woodland. Each entry covers the land's history and its points of interest, such as Bahyum's moody castle ruins, a favorite of adventurers, bandits and researchers, and the Buhraies Plains, a cliff about 2 km high that erosion cannot wear down.",
   "t": "ดินแดนป่าเถื่อนและซากปรักหักพังของโลก: อัลเดเมรี บาฮยุม ที่ราบบูไรส์ เอนด์เลสบอยล์ ฟูแรร์ ฮิฟูนา ลุคแวร์ม ลิชิน ถ้ำนาริ นิวแลนด์ สวีตเลก ไวต์แลนด์ และวูดแลนด์ แต่ละรายการครอบคลุมประวัติศาสตร์ของดินแดนนั้นและสถานที่น่าสนใจ เช่น ซากปราสาทบาฮยุมที่ลมแรง ซึ่งเป็นที่โปรดของนักผจญภัย โจร และนักวิจัย และที่ราบบูไรส์ หน้าผาสูงราว 2 กม. ที่ไม่ถูกกัดเซาะ"
  },
- "a50574365e16": {
-  "en": "Several houses high up the mountain, with no doors, just holes for windows. Underground tunnels connect everything.",
-  "t": "บ้านหลายหลังสูงบนภูเขา ไม่มีประตู มีแค่รูเป็นหน้าต่าง อุโมงค์ใต้ดินเชื่อมทุกอย่างเข้าด้วยกัน"
- },
- "a586d1adc370": {
-  "en": "Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between the northern and southern continents: Hifuna. Radioactive leftovers seeped into the local ecosystem, changing the species' DNA and making local life much more aggressive and unfit to eat. It's also where Walking Heart stones form: irradiated rocks mixed into Hifuna, which the Buhraies discovered around 2,450 B.G.",
-  "t": "ราว 5,215 B.G. ฟิเนส์สละชีพเพื่อสร้างกำแพงกั้นระหว่างทวีปเหนือและใต้: ฮิฟูนา เศษกัมมันตรังสีที่เหลือซึมเข้าสู่ระบบนิเวศท้องถิ่น เปลี่ยน DNA ของสปีชีส์และทำให้สิ่งมีชีวิตในท้องถิ่นก้าวร้าวขึ้นมากและไม่เหมาะจะกิน มันยังเป็นที่ที่หินวอล์กกิงฮาร์ตก่อตัว: หินที่ถูกฉายรังสีที่ผสมอยู่ในฮิฟูนา ซึ่งบูไรส์ค้นพบราว 2,450 B.G."
- },
  "a67a8a673827": {
   "en": "<strong>Stormwater</strong>: South and east of Triangle.",
   "t": "<strong>น่านน้ำพายุ</strong>: ทางใต้และตะวันออกของไทรแองเกิล"
+ },
+ "abb2d5d0b907": {
+  "en": "Leftover experiments and the lack of people make it a strange land where Hash develops more. But those beasts don't really seem to leave the cold region, almost as if they're protective of something.",
+  "t": "การทดลองที่หลงเหลือและการไม่มีผู้คนทำให้ที่นี่เป็นดินแดนแปลกประหลาดที่แฮชพัฒนามากกว่าที่อื่น แต่สัตว์อสูรพวกนั้นดูไม่ค่อยออกจากเขตหนาว ราวกับว่ากำลังปกป้องอะไรบางอย่าง"
  },
  "abc4c2d40ced": {
   "en": "<strong>Hifuna Lakes</strong>: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
@@ -367,6 +423,18 @@
   "en": "Fresh water",
   "t": "น้ำจืด"
  },
+ "b54e37cf915c": {
+  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Castle Mood\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
+  "t": "<strong>บาฮยุม</strong>คือสิ่งที่เหลืออยู่หลังวูดพีเพิลและมนุษย์ปล้นที่นี่จนเกลี้ยง: ปราสาทมหึมาอารมณ์แปรปรวนที่เป็นซากปรักหักพังหนึ่งหลัง กับหมู่บ้านชื่อเดียวกันที่มีอยู่ได้ก็เพราะนักผจญภัยแวะมาไม่ขาดสาย <strong>ปราสาทอารมณ์แปรปรวน</strong> (ถ้าจะให้เป็นทางการก็ปราสาทบาฮยุม) เป็นที่โปรดของนักผจญภัย โจร และนักวิจัยพอๆ กัน มีศัตรูให้สู้มากมาย และนานๆ ครั้งก็มีคนเจอห้องใหม่เอี่ยมที่พร้อมให้ปล้น ราวกับว่าปราสาทยังมีชีวิตอยู่ โจรที่นี่ขึ้นกับวูดพีเพิล ในหมู่บ้านด้านล่าง มีป้ายติดตามที่อัปเดตทุกวันว่าปราสาทอารมณ์แปรปรวนแค่ไหน: “อารมณ์ปราสาทวันนี้” ตั้งแต่อารมณ์ดี ผ่านกระสับกระส่าย แปรปรวน และอารมณ์ไม่ดี ไปจนถึงเดือดดาล <strong>โฮสเทลอารมณ์ปราสาท</strong> (เพิร์ล) แค่ส่งต่อข่าวจากป้าย และไม่มีอะไรเปลี่ยนตามอารมณ์นอกจากการเตรียมป้องกัน ส่วน<strong>โรงเตี๊ยมอารมณ์ดี</strong> (อเมทิสต์) จะปิดในวันที่ปราสาทอารมณ์ไม่ดี (อารมณ์ไม่ดีหรือเดือดดาล)"
+ },
+ "b58719d5c9d4": {
+  "en": "<strong>Flatland Lakes</strong>: The ponds in Flatland's oasis.",
+  "t": "<strong>ทะเลสาบแฟลตแลนด์</strong>: สระน้ำในโอเอซิสของแฟลตแลนด์"
+ },
+ "b58a5e017d49": {
+  "en": "<strong>Woodland:</strong> the wooded lower land in the south-west, nearest Woodland, the land past the map's edge.",
+  "t": "<strong>วูดแลนด์:</strong> ที่ต่ำที่มีป่าไม้ทางตะวันตกเฉียงใต้ ใกล้วูดแลนด์ซึ่งเป็นดินแดนเลยขอบแผนที่ที่สุด"
+ },
  "b5aea5e475f3": {
   "en": "Deep Hole Chamber",
   "t": "ห้องหลุมลึก"
@@ -375,13 +443,13 @@
   "en": "The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it.",
   "t": "ทะเลโทเลอริดีมไหลลงน้ำตกที่วอเตอร์ฟอลล์ และธารฟอสต์ที่อยู่ข้างล่าง"
  },
- "be7fc9de775e": {
-  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.",
-  "t": "เหลืออยู่ไม่มากตั้งแต่อัลเดเมรีล่มสลาย โจรและครูโรบางส่วนอาศัยรอบที่ราบเหล่านี้ ร่วมกับหมู่บ้านเล็กๆ ไม่กี่แห่งที่ทำการเกษตรบนผืนดินอุดมสมบูรณ์ ที่นี่เคยเป็นหนึ่งในพื้นที่ปศุสัตว์และเกษตรที่ใหญ่ที่สุด แต่ผืนดินกลืนสิ่งที่เหลืออยู่ไปแล้ว"
- },
  "be9ff61efcef": {
   "en": "<strong>Boiling Lake</strong>: The top of Endlessboil's mountain.",
   "t": "<strong>ทะเลสาบเดือด</strong>: ยอดภูเขาของเอนด์เลสบอยล์"
+ },
+ "bedc32c56940": {
+  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.",
+  "t": "เหลืออยู่ไม่มากตั้งแต่อัลเดเมรีล่มสลาย โจรและครูโรบางส่วนอาศัยรอบที่ราบเหล่านี้ ร่วมกับหมู่บ้านเล็กๆ ไม่กี่แห่งที่ทำการเกษตรบนผืนดินอุดมสมบูรณ์ โจรพวกนี้นับรวมอยู่ใต้เบียร์บอลส์ ที่นี่เคยเป็นหนึ่งในพื้นที่ปศุสัตว์และเกษตรที่ใหญ่ที่สุด แต่ผืนดินกลืนสิ่งที่เหลืออยู่ไปแล้ว"
  },
  "c0ce1400926a": {
   "en": "The Lishies' central city: a large city with lots of big buildings, some a few stories tall. Its central location made it the humans' target for attacking any other civilization; around 525 B.G., they provoked an all-out war between Ganyrami and Lishin, and Lishin fell. Being so central, it became a hub for travelers, then for armies, before it became Forway City.",
@@ -427,13 +495,17 @@
   "en": "Newland",
   "t": "นิวแลนด์"
  },
+ "dc4ad7c3bfa4": {
+  "en": "Past the map's north-west edge: basically nothing but desert, as far as anyone has seen, and very harsh on the body.",
+  "t": "เลยขอบแผนที่ทางตะวันตกเฉียงเหนือ: เท่าที่ใครเคยเห็น แทบไม่มีอะไรนอกจากทะเลทราย และโหดร้ายต่อร่างกายมาก"
+ },
  "dd6613bb92dc": {
   "en": "<strong>Visual reference:</strong> like Ganyrami, but rockier in its architecture.",
   "t": "<strong>ภาพอ้างอิง:</strong> เหมือนแกนีรามี แต่สถาปัตยกรรมเป็นหินมากกว่า"
  },
- "dd6be2ed5532": {
-  "en": "The largest Fuhraies civilization, now empty: too cold and too high for anyone to live in, but some still venture in for its dangers and the valuables lying there. Forway has sent search parties to gather more information, and hidden scientific stations are scattered around some areas.",
-  "t": "อารยธรรมฟูไรส์ที่ใหญ่ที่สุด ตอนนี้ว่างเปล่า: หนาวและสูงเกินกว่าจะมีใครอยู่ได้ แต่ก็ยังมีบางคนเสี่ยงเข้าไปเพราะอันตรายและของมีค่าที่วางอยู่ที่นั่น ฟอร์เวย์ส่งหน่วยค้นหาไปรวบรวมข้อมูลเพิ่มเติม และมีสถานีวิทยาศาสตร์ลับกระจายอยู่ในบางพื้นที่"
+ "e32f82cca755": {
+  "en": "<strong>Hifuna:</strong> the land of Hifuna.",
+  "t": "<strong>ฮิฟูนา:</strong> ดินแดนของฮิฟูนา"
  },
  "e3a1868e1054": {
   "en": "<strong>Fighting Pits:</strong> a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.",
@@ -466,6 +538,14 @@
  "ebcaff60b2e1": {
   "en": "Lishin",
   "t": "ลิชิน"
+ },
+ "f6852b621d73": {
+  "en": "The forests, highlands, lowlands, open land and swamps of the map each have their own name, just as the waters have their Water Regions. The Interactive World Map shows where each one lies, and which fauna, flora and beasts live there.",
+  "t": "ป่า ที่สูง ที่ราบต่ำ ที่โล่ง และบึงบนแผนที่ ต่างมีชื่อของตัวเอง เหมือนที่น้ำมีเขตน้ำ แผนที่โลกแบบโต้ตอบแสดงว่าแต่ละแห่งอยู่ตรงไหน และมีสัตว์ พืช และสัตว์อสูรอะไรอาศัยอยู่"
+ },
+ "f833814a1754": {
+  "en": "<strong>The plains:</strong> the open plains near Forway and toward Sanbi, as Deovandski drew them.",
+  "t": "<strong>ที่ราบ:</strong> ที่ราบโล่งใกล้ฟอร์เวย์และไปทางซันบี ตามที่ Deovandski วาด"
  },
  "f8b2bbe31f89": {
   "en": "<strong>Blood Lakes</strong>: The mountain lakes and streams around Blood, and the lakes to its south-west.",
