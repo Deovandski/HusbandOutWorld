@@ -15,6 +15,10 @@
   "en": "<strong>Where it comes from:</strong> mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).",
   "t": "<strong>De onde vem:</strong> minerada de Flatland City até Blood City, bem no fundo das montanhas (cerca de 1 km para baixo)."
  },
+ "01c008f2a396": {
+  "en": "Fares by the Circle",
+  "t": "Passagens por círculo"
+ },
  "022aabbee753": {
   "en": "Vraki UOMs",
   "t": "UOMs de Vraki"
@@ -38,6 +42,10 @@
  "0d5c49323965": {
   "en": "~3,300 km",
   "t": "~3.300 km"
+ },
+ "0de820395fe6": {
+  "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
+  "t": "Quem vai a pé não paga passagem, mas em terra leva uma noite a mais a cada dois círculos. Para atravessar a água, pega o Barco Compartilhado pelo preço da passagem."
  },
  "0f217179940c": {
   "en": "Region",
@@ -79,6 +87,14 @@
   "en": "~2,000 km",
   "t": "~2.000 km"
  },
+ "2282d7efe334": {
+  "en": "The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's.",
+  "t": "As estalagens de estrada são as citadas na Lore do Mundo. Só algumas são de qualidade superior, e são um pouco mais caras que as da cidade."
+ },
+ "2402fd8aa77c": {
+  "en": "A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights.",
+  "t": "Uma viagem é contada em círculos da estrada: cada círculo é a etapa de um dia e uma noite na estrada. De Forway a Sanbi, 6 círculos, são 6 dias e 6 noites."
+ },
  "26287b561096": {
   "en": "Economy &amp; Units",
   "t": "Economia &amp; Unidades"
@@ -95,9 +111,25 @@
   "en": "Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier VI apprentice or 52,560 for a Tier VI master. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Salary Calculator).",
   "t": "Ao longo de um ano (73 semanas), isso dá 3.504 Pearls no Nível I, até 35.040 para um aprendiz de Nível VI ou 52.560 para um mestre de Nível VI. Veja a <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">planilha de Economia</a> (Salary Calculator)."
  },
+ "2997fcb96def": {
+  "en": "The Shared Wagon is the kingdom's public transport on the roads, with stops along the way; out on the water it is the Shared Boat. It is the plain fare.",
+  "t": "A Carroça Compartilhada é o transporte público do reino nas estradas, com paradas pelo caminho; na água, ela é o Barco Compartilhado. É a passagem comum."
+ },
  "2a32ad9fccf0": {
   "en": "Freeish and Gandew regions",
   "t": "As regiões de Freeish e Gandew"
+ },
+ "2b7c8c465bac": {
+  "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
+  "t": "Os elevadores de Waterfall são pagos pelas viagens que vão entre a cidade alta (as estradas para Tolerideme e Wingarest) e a cidade baixa (as estradas para Sanbi e Cruro): 20 Pearls por pessoa. Quem vai a pé usa a Cliff Walk, grátis só que mais lenta: cerca de 4 horas para subir e 2 horas e meia para descer."
+ },
+ "303d5a27fd8f": {
+  "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
+  "t": "Onde duas estradas têm círculos em comum, o viajante pode passar de uma para a outra ali mesmo, sem entrar na cidade, quando isso poupa um dia."
+ },
+ "33a8522b7dab": {
+  "en": "Off the roads, a traveller makes about 30 Km a day, for free and sleeping outside. A place within 45 Km of a road circle counts as on the road.",
+  "t": "Fora das estradas, um viajante faz cerca de 30 km por dia, de graça e dormindo ao relento. Um lugar a até 45 km de um círculo da estrada conta como estando na estrada."
  },
  "33e4a381fa43": {
   "en": "<strong>Size:</strong> slightly bigger than a fingernail, about 2 cm across.",
@@ -107,9 +139,17 @@
   "en": "~3,000 km",
   "t": "~3.000 km"
  },
+ "38119de1c436": {
+  "en": "Off the Roads",
+  "t": "Fora das estradas"
+ },
  "392c485a6389": {
   "en": "~1,000 km",
   "t": "~1.000 km"
+ },
+ "3e6714334da5": {
+  "en": "Ways to Travel",
+  "t": "Formas de viajar"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -130,6 +170,14 @@
  "467122e96ae1": {
   "en": "Aquamarine ball: a light-blue faceted coin-like disc with golden swirling arms.",
   "t": "Bola Aquamarine: um disco facetado azul-claro parecido com uma moeda, com braços dourados em espiral."
+ },
+ "479e7512f3cd": {
+  "en": "Days on the Road",
+  "t": "Dias na estrada"
+ },
+ "480f7c15fd0d": {
+  "en": "Food on the Road",
+  "t": "Comida na estrada"
  },
  "484b801fd210": {
   "en": "<strong>Hardness:</strong> 7.5 to 8",
@@ -159,6 +207,18 @@
   "en": "Sapphire",
   "t": "Sapphire"
  },
+ "5487e59e83cb": {
+  "en": "A Private Wagon comes with an escort.",
+  "t": "Uma Carroça Particular vem com escolta."
+ },
+ "54c760186178": {
+  "en": "17 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "Mais 17 entradas desta página estão só nos <button class=\"linklike\" data-go-bts>Bastidores</button>."
+ },
+ "57932c521d17": {
+  "en": "Walking is free, but slower, and more trouble finds you on the way.",
+  "t": "Ir a pé é grátis, só que mais lento, e mais encrenca encontra você pelo caminho."
+ },
  "59eb58190849": {
   "en": "Gandew and Sanbi regions",
   "t": "As regiões de Gandew e Sanbi"
@@ -170,6 +230,14 @@
  "6100b9b6618a": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
   "t": "<strong>O que compra:</strong> armaduras e armas feitas sob medida, ou bom equipamento em geral; uma egua jovem domada; um Big Winga adulto domado; viagens bem protegidas, com escolta; hotéis mais chiques; educação fundamental; roupas chiques, geralmente com detalhes de ouro ou metais preciosos; Energia da Alma de Nível V a VIII. Para algumas pessoas, são as economias de uma vida inteira."
+ },
+ "615ec5974402": {
+  "en": "Ferries and Elevators",
+  "t": "Balsas e elevadores"
+ },
+ "61f4d0a8544a": {
+  "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
+  "t": "Uma noite em uma estalagem do nível Pearl custa 10 Pearls; os níveis melhores custam uma Amethyst, uma Aquamarine ou uma Sapphire. Na estrada, uma estalagem melhor custa 1,5 vez o preço da cidade."
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -219,6 +287,10 @@
   "en": "Balls Currency",
   "t": "A moeda de bolas"
  },
+ "7b165f17c95e": {
+  "en": "A Private Wagon, or a Private Boat on the water, costs 1.6 times the Shared Wagon's fare per traveller, plus 8 Pearls a circle for the party's escort, and has a bunk every night.",
+  "t": "Uma Carroça Particular, ou um Barco Particular na água, custa 1,6 vez a passagem da Carroça Compartilhada por viajante, mais 8 Pearls por círculo pela escolta do grupo, e tem um beliche toda noite."
+ },
  "7baec53c6c26": {
   "en": "Gandew and Tolerideme regions",
   "t": "As regiões de Gandew e Tolerideme"
@@ -230,6 +302,10 @@
  "7e8548c30fef": {
   "en": "Economy",
   "t": "Economia"
+ },
+ "7e9451d10c9a": {
+  "en": "Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle.",
+  "t": "Montando a própria Egua, quem monta uma Egua filhote paga metade da passagem e quem monta uma Egua adulta não paga nada. Uma escolta contratada para a cavalgada sai por 8 Pearls por círculo."
  },
  "7f5bd97d3d97": {
   "en": "Balls are the standardized currency as determined by the Prosperity Treaty. Each ball is about the size of a marble and is encrusted by the golden circular metallic decoration that protects the mineral inside and makes it harder to counterfeit or tamper with.",
@@ -263,6 +339,10 @@
   "en": "<strong>Worth:</strong> the lowest ball; the others are counted in Pearls.",
   "t": "<strong>Valor:</strong> a bola mais baixa; as outras são contadas em Pearls."
  },
+ "97ded7a9545b": {
+  "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
+  "t": "As rotas dos reinos são as estradas entre os reinos: de Forway a Sanbi, de Sanbi a Waterfall, de Waterfall a Tolerideme, de Forway a Flatland (a estrada de Gandew até Flatland), de Forway a Deltacross e de Deltacross a Freeish."
+ },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
   "t": "Se você juntar cinquenta Pearls, pode trocá-las por uma única Amethyst. Alguns livros podem custar só uma amethyst se as prensas de impressão porcarias lá de Forway funcionarem bem, mas a maioria das pessoas usaria a sua amethyst para comprar itens para a casa, como luminárias de fost, ou animais vivos, como uma Winga domada, ou para pagar o aluguel. Dá para encontrar algumas roupas por algumas amethysts, mas não espere que sejam um ímã de bucetas (ou de pintos). Em vez disso, você poderia pular os elogios e simplesmente ir a um bordel depois de algumas cervejas, sem prestar muita atenção em quem você está recheando ou por quem está sendo recheado. Se quiser usar as suas bolas em outra coisa, compre alguns géis nari, pedras nari ou uma hospedagem melhor!"
@@ -279,6 +359,10 @@
   "en": "Domar Carbey, Wood People and Wingas",
   "t": "Domar Carbey, Wood People e Wingas"
  },
+ "ab54cd9fa76a": {
+  "en": "There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck.",
+  "t": "Há uma fogueira ao longo de cada estrada em terra, grátis para qualquer um; na água, os viajantes dormem no convés."
+ },
  "af2c8b7ef70a": {
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "Bola Pearl: um disco creme-claro parecido com uma moeda, com braços dourados em espiral."
@@ -286,6 +370,10 @@
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "Pearls"
+ },
+ "b575857d9629": {
+  "en": "A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike.",
+  "t": "Um lugar na estrada é pago por círculo e por viajante: 3 Pearls por círculo nas rotas dos reinos, 5 Pearls por círculo em todo o resto, tanto por terra quanto de barco."
  },
  "b59f457aba63": {
   "en": "Sanbi, fish-related products, etc.",
@@ -335,6 +423,10 @@
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
   "t": "<strong>Transportando bens.</strong> O frete custa cerca de 1 Pearl por kg a cada 120 km para bens de Nível I (baratos), 84 km para os de Nível II (comuns), 58,8 km para os de Nível III (caros) e 29,4 km para os de Nível IV (nobreza)."
  },
+ "dd623b586811": {
+  "en": "The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person per passage, and 15 Pearls a wagon per passage on a Private Wagon. The Shared Wagon's own crossing is in its fare.",
+  "t": "A balsa de Deltacross é paga pelas viagens que cruzam o rio em Deltacross, entre as estradas da margem norte (para Forway e Minala) e as da margem sul (para Freeish e Triangle): 2 Pearls por pessoa por travessia, e 15 Pearls por carroça por travessia em uma Carroça Particular. A travessia da própria Carroça Compartilhada já está na passagem."
+ },
  "dedff028b5cd": {
   "en": "<strong>Where it comes from:</strong> fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.",
   "t": "<strong>De onde vem:</strong> no começo eram os pescadores de Sanbi que as juntavam, mas quando os Cruros apareceram, a tarefa virou deles, já que era quase mão de obra de graça."
@@ -371,6 +463,10 @@
   "en": "Mainly exports",
   "t": "Exporta principalmente"
  },
+ "e99a0b6d296c": {
+  "en": "Food on the road comes to about 3 Pearls a day per traveller.",
+  "t": "A comida na estrada sai por cerca de 3 Pearls por dia por viajante."
+ },
  "eb60618ad04c": {
   "en": "Sigil Rings",
   "t": "anéis de sigilo"
@@ -378,6 +474,10 @@
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "Um monte de flora e fauna"
+ },
+ "ef605cae7ef9": {
+  "en": "An Egua often travels on boats with people. Keeping one costs about a Pearl a day.",
+  "t": "Uma Egua costuma viajar em barcos com as pessoas. Manter uma custa cerca de um Pearl por dia."
  },
  "f0d211264deb": {
   "en": "Apprentice, per hour",
@@ -390,6 +490,10 @@
  "f2ddf5a1dc47": {
   "en": "Pay in Pearls, by Profession Tier:",
   "t": "Pagamento em Pearls, por Nível de Profissão:"
+ },
+ "f3c4d2cb62aa": {
+  "en": "Nights on the Road",
+  "t": "Noites na estrada"
  },
  "fb18d7612151": {
   "en": "Apprentice, per day",

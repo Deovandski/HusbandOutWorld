@@ -15,6 +15,10 @@
   "en": "<strong>Where it comes from:</strong> mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).",
   "t": "<strong>المصدر:</strong> يُستخرج من فلاتلاند سيتي إلى بلاد سيتي، في أعماق الجبال (نحو 1 كم تحت الأرض)."
  },
+ "01c008f2a396": {
+  "en": "Fares by the Circle",
+  "t": "الأجرة بحسب الدائرة"
+ },
  "022aabbee753": {
   "en": "Vraki UOMs",
   "t": "وحدات فراكي"
@@ -38,6 +42,10 @@
  "0d5c49323965": {
   "en": "~3,300 km",
   "t": "~⁦3,300⁩ كم"
+ },
+ "0de820395fe6": {
+  "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
+  "t": "لا يدفع الماشي أجرة، لكن دائرة من كل دائرتين على البر تستغرق ليلة إضافية. ولعبور الماء يستقل الماشي القارب المشترك بأجرته."
  },
  "0f217179940c": {
   "en": "Region",
@@ -79,6 +87,14 @@
   "en": "~2,000 km",
   "t": "~⁦2,000⁩ كم"
  },
+ "2282d7efe334": {
+  "en": "The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's.",
+  "t": "نُزل الطريق هي المذكورة بالاسم في عالم القصة. قليل منها فقط أعلى جودة، وهي أغلى قليلًا من نُزل المدينة."
+ },
+ "2402fd8aa77c": {
+  "en": "A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights.",
+  "t": "تُحسب الرحلة بدوائر الطريق: كل دائرة مرحلة يوم وليلة على الطريق. من فورواي إلى سانبي 6 دوائر، أي 6 أيام و6 ليالٍ."
+ },
  "26287b561096": {
   "en": "Economy &amp; Units",
   "t": "الاقتصاد والوحدات"
@@ -95,9 +111,25 @@
   "en": "Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier VI apprentice or 52,560 for a Tier VI master. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Salary Calculator).",
   "t": "على مدار عام (73 أسبوعًا)، هذا ⁦3,504⁩ بيرل في المستوى I، ويصل إلى ⁦35,040⁩ لمتدرّب المستوى VI أو ⁦52,560⁩ لمعلّم المستوى VI. انظر <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">جدول الاقتصاد</a> (حاسبة الرواتب)."
  },
+ "2997fcb96def": {
+  "en": "The Shared Wagon is the kingdom's public transport on the roads, with stops along the way; out on the water it is the Shared Boat. It is the plain fare.",
+  "t": "العربة المشتركة هي وسيلة النقل العام للمملكة على الطرق، ولها محطات على طول الطريق؛ وعلى الماء تصبح القارب المشترك. هذه هي الأجرة العادية."
+ },
  "2a32ad9fccf0": {
   "en": "Freeish and Gandew regions",
   "t": "منطقتي فريئيش وغانديو"
+ },
+ "2b7c8c465bac": {
+  "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
+  "t": "تدفع أجرةَ مصاعد ووترفول الرحلاتُ التي تنتقل بين المدينة العليا (الطرق إلى توليريديمي ووينغاريست) والمدينة السفلى (الطرق إلى سانبي وكرورو): 20 بيرل للشخص. أما الماشي فيسلك ممشى الجرف بدلًا منها، مجانًا لكن أبطأ: نحو 4 ساعات صعودًا وساعتان ونصف نزولًا."
+ },
+ "303d5a27fd8f": {
+  "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
+  "t": "حيث يشترك طريقان في دوائر، يمكن للمسافر أن ينتقل من أحدهما إلى الآخر هناك دون دخول المدينة، إذا وفّر ذلك يومًا."
+ },
+ "33a8522b7dab": {
+  "en": "Off the roads, a traveller makes about 30 Km a day, for free and sleeping outside. A place within 45 Km of a road circle counts as on the road.",
+  "t": "خارج الطرق يقطع المسافر نحو 30 كم في اليوم، مجانًا مع النوم في العراء. والمكان الواقع ضمن 45 كم من دائرة طريق يُعدّ على الطريق."
  },
  "33e4a381fa43": {
   "en": "<strong>Size:</strong> slightly bigger than a fingernail, about 2 cm across.",
@@ -107,9 +139,17 @@
   "en": "~3,000 km",
   "t": "~⁦3,000⁩ كم"
  },
+ "38119de1c436": {
+  "en": "Off the Roads",
+  "t": "خارج الطرق"
+ },
  "392c485a6389": {
   "en": "~1,000 km",
   "t": "~⁦1,000⁩ كم"
+ },
+ "3e6714334da5": {
+  "en": "Ways to Travel",
+  "t": "وسائل السفر"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -130,6 +170,14 @@
  "467122e96ae1": {
   "en": "Aquamarine ball: a light-blue faceted coin-like disc with golden swirling arms.",
   "t": "كرة أكوامارين: قرص أزرق فاتح متعدد الأوجه يشبه العملة بأذرع ذهبية ملتفة."
+ },
+ "479e7512f3cd": {
+  "en": "Days on the Road",
+  "t": "الأيام على الطريق"
+ },
+ "480f7c15fd0d": {
+  "en": "Food on the Road",
+  "t": "الطعام على الطريق"
  },
  "484b801fd210": {
   "en": "<strong>Hardness:</strong> 7.5 to 8",
@@ -159,6 +207,18 @@
   "en": "Sapphire",
   "t": "سافاير"
  },
+ "5487e59e83cb": {
+  "en": "A Private Wagon comes with an escort.",
+  "t": "تأتي العربة الخاصة مع حراسة."
+ },
+ "54c760186178": {
+  "en": "17 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "هناك 17 مدخلًا آخر في هذه الصفحة متاحة فقط في <button class=\"linklike\" data-go-bts>خلف الكواليس</button>."
+ },
+ "57932c521d17": {
+  "en": "Walking is free, but slower, and more trouble finds you on the way.",
+  "t": "السير مجاني، لكنه أبطأ، وتجدك فيه المتاعب أكثر على الطريق."
+ },
  "59eb58190849": {
   "en": "Gandew and Sanbi regions",
   "t": "منطقتي غانديو وسانبي"
@@ -170,6 +230,14 @@
  "6100b9b6618a": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
   "t": "<strong>ما تشتريه:</strong> دروع وأسلحة مصنوعة حسب الطلب، أو عدة جيدة عمومًا؛ إيغوا مروّضة صغيرة؛ بيغ وينغا مروّضة بالغة؛ سفر محمي جيدًا بحراسة؛ فنادق أفخم؛ التعليم الأساسي؛ ملابس فاخرة، عادةً بتفاصيل من الذهب أو المعادن الثمينة؛ طاقة روح من المستوى V إلى VIII. وهي عند بعض الناس مدخرات حياتهم كلها."
+ },
+ "615ec5974402": {
+  "en": "Ferries and Elevators",
+  "t": "العبّارات والمصاعد"
+ },
+ "61f4d0a8544a": {
+  "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
+  "t": "تكلّف الليلة في نُزل من فئة بيرل 10 بيرل؛ والفئات الأفضل تكلّف أميثيست واحدة أو أكوامارين واحدة أو سافاير واحدة. وعلى الطريق يكلّف النُزل الأفضل 1.5 ضعف سعر المدينة."
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -219,6 +287,10 @@
   "en": "Balls Currency",
   "t": "عملة الكرات"
  },
+ "7b165f17c95e": {
+  "en": "A Private Wagon, or a Private Boat on the water, costs 1.6 times the Shared Wagon's fare per traveller, plus 8 Pearls a circle for the party's escort, and has a bunk every night.",
+  "t": "تكلّف العربة الخاصة، أو القارب الخاص على الماء، 1.6 ضعف أجرة العربة المشتركة عن كل مسافر، إضافة إلى 8 بيرل للدائرة لحراسة المجموعة، وفيها سرير كل ليلة."
+ },
  "7baec53c6c26": {
   "en": "Gandew and Tolerideme regions",
   "t": "منطقتي غانديو وتوليريديمي"
@@ -230,6 +302,10 @@
  "7e8548c30fef": {
   "en": "Economy",
   "t": "الاقتصاد"
+ },
+ "7e9451d10c9a": {
+  "en": "Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle.",
+  "t": "عند ركوب الإيغوا الخاصة بك، يدفع راكب الإيغوا الصغيرة نصف الأجرة ولا يدفع راكب الإيغوا البالغة شيئًا. والحراسة المستأجرة للرحلة بـ 8 بيرل للدائرة."
  },
  "7f5bd97d3d97": {
   "en": "Balls are the standardized currency as determined by the Prosperity Treaty. Each ball is about the size of a marble and is encrusted by the golden circular metallic decoration that protects the mineral inside and makes it harder to counterfeit or tamper with.",
@@ -263,6 +339,10 @@
   "en": "<strong>Worth:</strong> the lowest ball; the others are counted in Pearls.",
   "t": "<strong>القيمة:</strong> أدنى كرة؛ والكرات الأخرى تُحسب بالبيرل."
  },
+ "97ded7a9545b": {
+  "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
+  "t": "طرق الممالك هي الطرق بين الممالك: من فورواي إلى سانبي، ومن سانبي إلى ووترفول، ومن ووترفول إلى توليريديمي، ومن فورواي إلى فلاتلاند (طريق غانديو حتى فلاتلاند)، ومن فورواي إلى دلتاكروس، ومن دلتاكروس إلى فريئيش."
+ },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
   "t": "إن جمعت خمسين بيرل، يمكنك مقايضتها بأميثيست واحدة. قد يكون ثمن بعض الكتب أميثيست واحدة فقط إن عملت مطابع فورواي المتهالكة جيدًا، لكن معظم الناس يستخدمون الأميثيست لشراء الأدوات المنزلية مثل مصابيح فوست أو الحيوانات الحية مثل وينغا مروّضة، أو لدفع الإيجار. يمكن العثور على بعض الملابس ببضع أميثيست، لكن لا تتوقع أن تجذب لك النساء (أو الرجال). يمكنك أن تتخطى التملق وتذهب مباشرة إلى بيت دعارة بعد بضع كؤوس جعة، دون أن تكترث كثيرًا لما تُدخله أو ما يُدخَل فيك. وإن أردت إنفاق كراتك على شيء آخر، فاشترِ بعض هلام ناري أو أحجار ناري أو مسكنًا أفضل!"
@@ -279,6 +359,10 @@
   "en": "Domar Carbey, Wood People and Wingas",
   "t": "دومار كاربي، والوود بيبول، والوينغا"
  },
+ "ab54cd9fa76a": {
+  "en": "There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck.",
+  "t": "توجد نار مخيم على امتداد كل طريق بري، مجانية للجميع؛ وعلى الماء ينام المسافرون على سطح القارب."
+ },
  "af2c8b7ef70a": {
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "كرة بيرل: قرص بلون الكريم الفاتح يشبه العملة بأذرع ذهبية ملتفة."
@@ -286,6 +370,10 @@
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "بيرل"
+ },
+ "b575857d9629": {
+  "en": "A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike.",
+  "t": "يُدفع ثمن المقعد على الطريق بحسب الدائرة عن كل مسافر: 3 بيرل للدائرة على طرق الممالك، و5 بيرل للدائرة على كل ما سواها، برًا أو بالقارب سواء."
  },
  "b59f457aba63": {
   "en": "Sanbi, fish-related products, etc.",
@@ -335,6 +423,10 @@
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
   "t": "<strong>نقل البضائع.</strong> يكلف الشحن نحو 1 بيرل لكل كغ لكل 120 كم لسلع المستوى I (الرخيصة)، و84 كم للمستوى II (الشائعة)، و58.8 كم للمستوى III (الغالية)، و29.4 كم للمستوى IV (سلع النبلاء)."
  },
+ "dd623b586811": {
+  "en": "The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person per passage, and 15 Pearls a wagon per passage on a Private Wagon. The Shared Wagon's own crossing is in its fare.",
+  "t": "تدفع أجرةَ عبّارة دلتاكروس الرحلاتُ التي تعبر النهر عند دلتاكروس، بين طرق الضفة الشمالية (إلى فورواي ومينالا) وطرق الضفة الجنوبية (إلى فريئيش وترايانغل): 2 بيرل للشخص في كل عبور، و15 بيرل للعربة في كل عبور عند السفر بعربة خاصة. أما عبور العربة المشتركة نفسها فمشمول في أجرتها."
+ },
  "dedff028b5cd": {
   "en": "<strong>Where it comes from:</strong> fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.",
   "t": "<strong>المصدر:</strong> جمعها صيادو سانبي في البداية، لكن حين ظهر الكرورو صارت مهمتهم، لأنها كانت أقرب إلى عمالة شبه مجانية."
@@ -371,6 +463,10 @@
   "en": "Mainly exports",
   "t": "صادراتها الرئيسية"
  },
+ "e99a0b6d296c": {
+  "en": "Food on the road comes to about 3 Pearls a day per traveller.",
+  "t": "يبلغ الطعام على الطريق نحو 3 بيرل في اليوم لكل مسافر."
+ },
  "eb60618ad04c": {
   "en": "Sigil Rings",
   "t": "خواتم السيجيل"
@@ -378,6 +474,10 @@
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "كمّ هائل من النباتات والحيوانات"
+ },
+ "ef605cae7ef9": {
+  "en": "An Egua often travels on boats with people. Keeping one costs about a Pearl a day.",
+  "t": "كثيرًا ما تسافر الإيغوا على القوارب مع الناس. وتكلّف رعاية الواحدة نحو بيرل واحد في اليوم."
  },
  "f0d211264deb": {
   "en": "Apprentice, per hour",
@@ -390,6 +490,10 @@
  "f2ddf5a1dc47": {
   "en": "Pay in Pearls, by Profession Tier:",
   "t": "الأجر بالبيرل، حسب مستوى المهنة:"
+ },
+ "f3c4d2cb62aa": {
+  "en": "Nights on the Road",
+  "t": "الليالي على الطريق"
  },
  "fb18d7612151": {
   "en": "Apprentice, per day",

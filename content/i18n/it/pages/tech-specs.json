@@ -23,21 +23,65 @@
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "la Story Chronology, i compleanni, il lore e i romanzi"
  },
+ "04f132f276bf": {
+  "en": "A pull request",
+  "t": "Una pull request"
+ },
+ "0553f187bd07": {
+  "en": "Your layers (which are on, their order and how see-through), in this browser only",
+  "t": "I tuoi livelli (quali sono attivi, il loro ordine e quanto sono trasparenti), solo in questo browser"
+ },
+ "077414246f60": {
+  "en": "The planner above the Interactive World Map works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed.",
+  "t": "Il pianificatore sopra la Mappa del mondo interattiva calcola un viaggio da qualsiasi posto a qualsiasi posto: i giorni e il costo, con ogni costo di attraversamento su una riga a sé. Le regole sono numeri in un unico file, e la Lore del mondo espone le stesse regole a parole. Un numero che l'autore non ha ancora deciso è segnato come Proposto."
+ },
  "094090718404": {
   "en": "Choice: ",
   "t": "Scelta:"
+ },
+ "0a463b4cdae6": {
+  "en": "Technical specification",
+  "t": "Specifica tecnica"
  },
  "0ab1dd8aab17": {
   "en": "The Vraki date",
   "t": "La data di Vraki"
  },
+ "0b4fc2f97783": {
+  "en": "Stats for nerds and the 404 page",
+  "t": "Statistiche per nerd e la pagina 404"
+ },
  "0ca934e4b7af": {
   "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
   "t": "<code translate=\"no\">h</code> è un hash fisso a 32 bit del numero della settimana, riportato tra 0 e 1. Gli stessi passaggi sono nella build e nello script dell'insegna, e <a href=\"/data/castle-mood.json\">castle-mood.json</a> li contiene con esempi svolti, così un gioco può mostrare lo stesso umore."
  },
+ "0d8a7046c8d3": {
+  "en": "Store",
+  "t": "Archivio"
+ },
+ "0e02c95fc1a6": {
+  "en": "The UOM sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
+  "t": "Il foglio UOM di <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>"
+ },
+ "0e19d581230f": {
+  "en": "every picture on every page is there, and the site fits in GitHub Pages' 1 GB",
+  "t": "tutte le immagini di tutte le pagine ci sono, e il sito sta nel limite di 1 GB di GitHub Pages"
+ },
  "0f2cb58d817a": {
   "en": "The Vraki week",
   "t": "La settimana di Vraki"
+ },
+ "0f77214ac098": {
+  "en": "The author's World Map, never edited: the layers are drawn over it",
+  "t": "La Mappa del mondo dell'autore, mai modificata: i livelli sono disegnati sopra"
+ },
+ "122706efc2aa": {
+  "en": "The roads",
+  "t": "Le strade"
+ },
+ "130e1e631b42": {
+  "en": "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)",
+  "t": "<code translate=\"no\">Legacy/</code>, gli originali dell'autore, e <code translate=\"no\">content/</code>, solo ciò che Legacy non ha (correzioni di visualizzazione, testo alternativo, riassunti, la mappa delle pagine)"
  },
  "13a11f615f10": {
   "en": "Bad Mood or Furious",
@@ -51,9 +95,25 @@
   "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
   "t": "Nel calendario non si scrive niente a mano: la build raccoglie ogni data a ogni build. I mesi, la loro durata e i giorni della settimana vengono dal foglio di calcolo World Calendar, lo stesso foglio con cui conta l'umore del castello."
  },
+ "16f8017907ec": {
+  "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
+  "t": "I percorsi dei file sono nel <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, a partire dalla radice. Gli indirizzi che iniziano con /data/ sono su questo sito. Quando una ragione l'abbiamo ricavata noi, e non l'ha data l'autore, il testo lo dice."
+ },
+ "183a3b22852f": {
+  "en": "The site can be installed on phones and computers from Settings › App. Pages always come from the server first, so a reader sees a new version on the very next visit; only styles and scripts with a version in their address are served from the saved copy first.",
+  "t": "Il sito si può installare su telefoni e computer da Impostazioni › App. Le pagine arrivano sempre prima dal server, quindi chi legge vede una nuova versione già alla visita successiva; solo gli stili e gli script con una versione nell'indirizzo vengono serviti prima dalla copia salvata."
+ },
  "19b6251f5125": {
   "en": "Nothing translated twice",
   "t": "Niente viene tradotto due volte"
+ },
+ "1a1cd2e85672": {
+  "en": "Pull request check",
+  "t": "Controllo della pull request"
+ },
+ "1c93b1b3dc79": {
+  "en": "The search index",
+  "t": "L'indice di ricerca"
  },
  "1d4b0d7039db": {
   "en": "one piece of HTML",
@@ -63,6 +123,10 @@
   "en": "From your clock to a half timehunk",
   "t": "Dal tuo orologio a un mezzo timehunk"
  },
+ "20eedf71b128": {
+  "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
+  "t": "<a href=\"/lore/calendar/\">Calendario Vraki</a> (Dietro le quinte), e una scheda della Cronologia della storia di ogni volume"
+ },
  "218f37ac7c7d": {
   "en": "Under the hood",
   "t": "Sotto il cofano"
@@ -70,6 +134,10 @@
  "21c19a46c704": {
   "en": "pages in English",
   "t": "pagine in inglese"
+ },
+ "234507bf3463": {
+  "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, regions, factions and danger), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
+  "t": "<code translate=\"no\">content/world-map.json</code> (luoghi, cerchi stradali, rotte, etichette, regioni, fazioni e pericolo), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"
  },
  "264c21d963aa": {
   "en": "Names by sound",
@@ -79,6 +147,18 @@
   "en": "Cut into pieces",
   "t": "Tagliata in pezzi"
  },
+ "29bb3d2f0d34": {
+  "en": "The pull request check runs the same build the site is published with, only without the pictures, so it is quick.",
+  "t": "Il controllo della pull request esegue la stessa build con cui il sito viene pubblicato, solo senza le immagini, quindi è veloce."
+ },
+ "2a6ae304bc3f": {
+  "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
+  "t": "Come viene costruito e pubblicato questo sito, da dove vengono le sue parole, come funzionano i due livelli, le traduzioni e la ricerca, e come fanno la mappa, il pianificatore di viaggio e i gadget di ogni pagina a sapere che cosa mostrare. Ogni specifica si apre con un diagramma di flusso, poi la sua scheda tecnica, poi le parole e le ragioni."
+ },
+ "2b59cd20728b": {
+  "en": "Broken builds show before merging",
+  "t": "Le build rotte si vedono prima del merge"
+ },
  "2bbcbca0fd74": {
   "en": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
   "t": "Il file della mappa è dove viene tracciato ogni punto. La build pubblica la mappa finita e gli stessi dati in /data/, e il gioco e la campagna li leggono da lì, così una strada cambia in un solo posto e ovunque nello stesso momento. Il conteggio delle strade spetta all'autore."
@@ -86,6 +166,14 @@
  "2c99ddb3731d": {
   "en": "the novels, the lore and the art, in Legacy/",
   "t": "i romanzi, il lore e le illustrazioni, in Legacy/"
+ },
+ "2eb56be3c2d9": {
+  "en": "Sources",
+  "t": "Fonti"
+ },
+ "2ef88eb05e2b": {
+  "en": "The travel rules",
+  "t": "Le regole di viaggio"
  },
  "2f1498745e2b": {
   "en": "This site",
@@ -95,6 +183,10 @@
   "en": "what everyone sees",
   "t": "ciò che vedono tutti"
  },
+ "30eb6b7c2b86": {
+  "en": "From and to",
+  "t": "Da e A"
+ },
  "320110ca7070": {
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "Tutto ciò che compare in più di un posto viene da una sola fonte e non viene mai incollato due volte: il romanzo, il lore, il glossario, la ricerca, le copie in Markdown e le traduzioni sono tutti costruiti dagli stessi file."
@@ -103,21 +195,69 @@
   "en": "so a mood builds and lingers for a few days",
   "t": "così un umore cresce e si trascina per qualche giorno"
  },
+ "34553a16b86c": {
+  "en": "any two places on the map",
+  "t": "due luoghi qualsiasi sulla mappa"
+ },
+ "35bbefb6dbd2": {
+  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
+  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: tradotto dall'IA, dalle opere originali"
+ },
+ "35f49dcfbfb2": {
+  "en": "Sent",
+  "t": "Invia"
+ },
  "38efd2acf825": {
   "en": "Saved to: ",
   "t": "Salvato in:"
+ },
+ "3941bab9e177": {
+  "en": "Publishes",
+  "t": "Pubblica"
+ },
+ "3960ec4ca5fb": {
+  "en": "Host",
+  "t": "Hosting"
+ },
+ "3a5ca649b7ee": {
+  "en": "Merged to main",
+  "t": "Merge su main"
+ },
+ "3af44813f89e": {
+  "en": "The Gregorian Calendar Comparison sheet of the World Calendar spreadsheet",
+  "t": "Il foglio Gregorian Calendar Comparison del file World Calendar"
  },
  "3b50aad9dd12": {
   "en": "GitHub Pages",
   "t": "GitHub Pages"
  },
+ "3b9d1d746630": {
+  "en": "Roads and places",
+  "t": "Strade e luoghi"
+ },
+ "3bc3d2053f50": {
+  "en": "Search index",
+  "t": "Indice di ricerca"
+ },
  "3bc3f433611b": {
   "en": "The Time Keeper",
   "t": "Il segnatempo"
  },
+ "3bd530868c6e": {
+  "en": "<code translate=\"no\">manifest.webmanifest</code>, <code translate=\"no\">sw.js</code> and the app icons, made from a logo",
+  "t": "<code translate=\"no\">manifest.webmanifest</code>, <code translate=\"no\">sw.js</code> e le icone dell'app, ricavate da un logo"
+ },
  "3bf7325aef8e": {
   "en": "The finished gadget",
   "t": "Il gadget finito"
+ },
+ "3c44023c341f": {
+  "en": "PRIVACY.md",
+  "t": "PRIVACY.md"
+ },
+ "3effd6a2d303": {
+  "en": "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main",
+  "t": "<code translate=\"no\">.github/workflows/pages.yml</code>, a ogni push su main"
  },
  "3ff98aa64ca7": {
   "en": "The build",
@@ -127,17 +267,45 @@
   "en": "every key listed in the privacy policy",
   "t": "ogni chiave elencata nella politica sulla privacy"
  },
+ "4481948392a8": {
+  "en": "Nothing",
+  "t": "Niente"
+ },
+ "4651a34e4df9": {
+  "en": "Scope",
+  "t": "Ambito"
+ },
+ "4bed336194a9": {
+  "en": "Output",
+  "t": "Risultato"
+ },
  "4c8f23bbbd6e": {
   "en": "The translation store",
   "t": "L'archivio delle traduzioni"
+ },
+ "4fa8cc860c52": {
+  "en": "Tools",
+  "t": "Strumenti"
  },
  "4fc22d61e228": {
   "en": "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers.",
   "t": "Il sito può accorciare, riordinare o etichettare il lore, ma ogni fatto viene dai file dell'autore o dalle sue risposte."
  },
+ "503827c24e7e": {
+  "en": "Markdown copies",
+  "t": "Copie Markdown"
+ },
+ "514ddd7e1094": {
+  "en": "Living document. When something a spec describes changes, its spec changes in the same pull request.",
+  "t": "Documento vivo. Quando cambia qualcosa che una specifica descrive, la specifica cambia nella stessa pull request."
+ },
  "52ca2dd117e5": {
   "en": "Today's date in UTC",
   "t": "La data di oggi in UTC"
+ },
+ "533987b2209c": {
+  "en": "so a change shows on the very next visit",
+  "t": "quindi una modifica si vede già alla visita successiva"
  },
  "536680efc51f": {
   "en": "An English page",
@@ -147,9 +315,25 @@
   "en": "Yes",
   "t": "Sì"
  },
+ "542c20e999eb": {
+  "en": "Search engines",
+  "t": "Motori di ricerca"
+ },
+ "54c803dc7af4": {
+  "en": "the new version is live",
+  "t": "la nuova versione è online"
+ },
  "5534df930aa9": {
   "en": "Never a copy",
   "t": "Mai una copia"
+ },
+ "5656400564f2": {
+  "en": "Publish",
+  "t": "Pubblicazione"
+ },
+ "56e5072a6d28": {
+  "en": "Saved keys",
+  "t": "Chiavi salvate"
  },
  "578d35f4e3b4": {
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
@@ -163,17 +347,41 @@
   "en": "It lingers",
   "t": "Si trascina"
  },
+ "5a86edfbc079": {
+  "en": "as the build writes it",
+  "t": "così come la scrive la build"
+ },
  "5b75ee62a416": {
   "en": "Who reads it?",
   "t": "Chi lo legge?"
+ },
+ "5f265b40ea4f": {
+  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
+  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, una cartella per lingua, con il suo glossario dei nomi"
+ },
+ "5f9b297bc73c": {
+  "en": "The calendar",
+  "t": "Il calendario"
  },
  "60e136b4d43d": {
   "en": "Vraki West March",
   "t": "Vraki West March"
  },
+ "611e189eb28f": {
+  "en": "Check website build",
+  "t": "Controllo della build del sito"
+ },
+ "61856b8c17a4": {
+  "en": "Conventions",
+  "t": "Convenzioni"
+ },
  "61b4210404f4": {
   "en": "How a page reaches another language",
   "t": "Come una pagina arriva in un'altra lingua"
+ },
+ "620d51d55a90": {
+  "en": "Gadgets",
+  "t": "Gadget"
  },
  "6315ef1208bf": {
   "en": "1 to 3",
@@ -183,25 +391,73 @@
   "en": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood.",
   "t": "L'insegna nell'angolo in basso a sinistra è il cartello tenuto nel villaggio di Bahyum. Funziona solo dalla data, quindi tutti vedono lo stesso umore nello stesso giorno, ovunque si trovino, e cambia a mezzanotte UTC. Niente è casuale: lo stesso giorno ha sempre lo stesso umore."
  },
+ "63e830bae158": {
+  "en": "The build checks the rules",
+  "t": "La build controlla le regole"
+ },
  "641b3d449f58": {
   "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
   "t": "La mappa interattiva del mondo, il segnatempo e L'umore del castello di oggi sono pubblicati ciascuno in /data/ in ogni lingua, con una pagina di esempio essenziale. Un altro sito carica lo script e gli stili e scrive un solo tag, e ottiene lo stesso gadget."
+ },
+ "64b80a0c0d6d": {
+  "en": "Installable app and offline",
+  "t": "App installabile e offline"
+ },
+ "65d0a8de9f08": {
+  "en": "installs once the page has loaded and the browser is idle",
+  "t": "si installa quando la pagina ha finito di caricarsi e il browser è inattivo"
+ },
+ "66b30a16d3e8": {
+  "en": "One build, three kinds of reader",
+  "t": "Una build, tre tipi di lettori"
  },
  "66d55b75e16f": {
   "en": "behind the spoiler switch",
   "t": "dietro l'interruttore degli spoiler"
  },
+ "6754d11312ad": {
+  "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
+  "t": "Sinoi the Fisherman e la campagna Vraki West March prendono i loro numeri di viaggio da /data/travel.json, quindi una discrepanza si corregge prima qui e poi si riporta là. Ciò che del viaggio esiste solo nel gioco resta nel gioco."
+ },
+ "67ae547e6d4a": {
+  "en": "Markdown copies and llms.txt",
+  "t": "Copie Markdown e llms.txt"
+ },
  "67d78c5893dc": {
   "en": "Ease into the next week",
   "t": "Passaggio graduale alla settimana successiva"
+ },
+ "688e5e62d78f": {
+  "en": "The build stops if a rule names a road or a place the map file doesn't have.",
+  "t": "La build si ferma se una regola nomina una strada o un luogo che il file della mappa non ha."
+ },
+ "6a29f08e06f5": {
+  "en": "Saves",
+  "t": "Salva"
+ },
+ "6d0f194d6b77": {
+  "en": "Check pictures and size",
+  "t": "Controllo di immagini e dimensioni"
  },
  "6d66a21a731e": {
   "en": "Your device's clock",
   "t": "L'orologio del tuo dispositivo"
  },
+ "6da13addb000": {
+  "en": "Source",
+  "t": "Fonte"
+ },
+ "6dd267494eed": {
+  "en": "The sitemap",
+  "t": "La mappa del sito"
+ },
  "6dffa3d3e1de": {
   "en": "Which band?",
   "t": "Quale fascia?"
+ },
+ "71460879d316": {
+  "en": "From a change to the live site",
+  "t": "Da una modifica al sito online"
  },
  "71d4065349c4": {
   "en": "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at.",
@@ -211,6 +467,18 @@
   "en": "One note, two views",
   "t": "Un appunto, due viste"
  },
+ "72b6940a9c98": {
+  "en": "The game follows the lore",
+  "t": "Il gioco segue la lore"
+ },
+ "754e970a24b5": {
+  "en": "The art programs' own files live on the author's home server, not in the repository (#156). The pull request check fails if one is committed.",
+  "t": "I file propri dei programmi di disegno stanno sul server di casa dell'autore, non nel repository (#156). Il controllo della pull request fallisce se ne viene inserito uno in un commit."
+ },
+ "76addf270af6": {
+  "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
+  "t": "<code translate=\"no\">index.md</code> all'indirizzo di ogni pagina; per le pagine tradotte le crea <code translate=\"no\">tools/mdtwin.py</code>"
+ },
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "Specifiche tecniche · #HusbandOutWorld"
@@ -218,6 +486,10 @@
  "7a5bb06500b2": {
   "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
   "t": "Come è costruito questo sito: da dove vengono le sue parole, come funzionano i due livelli e le traduzioni, e come i gadget presenti su ogni pagina (il segnatempo e L'umore del castello di oggi) sanno cosa mostrare. Prima i diagrammi, poi le parole."
+ },
+ "7cbb1c7c792e": {
+  "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
+  "t": "File semplici: le pagine, le immagini, una copia Markdown di ogni pagina e i dati sotto /data/"
  },
  "7cdb69706e73": {
   "en": "Deovandski writes",
@@ -243,6 +515,10 @@
   "en": "every place, road circle, route and label",
   "t": "ogni luogo, cerchio stradale, percorso ed etichetta"
  },
+ "80b245380ac3": {
+  "en": "every change comes in as one",
+  "t": "ogni modifica arriva sotto forma di una di queste"
+ },
  "816c52fd2bdd": {
   "en": "No",
   "t": "No"
@@ -254,6 +530,10 @@
  "837f88c28d3f": {
   "en": "English never waits",
   "t": "L'inglese non aspetta mai"
+ },
+ "848baab5ffa1": {
+  "en": "A saved text copy",
+  "t": "Una copia di testo salvata"
  },
  "85580a1d0c1a": {
   "en": "not your clock or your time zone",
@@ -275,9 +555,17 @@
   "en": "The map file",
   "t": "Il file della mappa"
  },
+ "87988da2d27e": {
+  "en": "Text copies of the pages you open, in this browser only; pictures are never saved",
+  "t": "Copie di testo delle pagine che apri, solo in questo browser; le immagini non vengono mai salvate"
+ },
  "881e7431f916": {
   "en": "Pull request",
   "t": "Pull request"
+ },
+ "89d911e4dc1e": {
+  "en": "Every page",
+  "t": "Ogni pagina"
  },
  "8a98d314cbaa": {
   "en": "The big picture",
@@ -287,13 +575,45 @@
   "en": "Translations",
   "t": "Traduzioni"
  },
+ "8bdb5bcedf1c": {
+  "en": "Photos keep no location",
+  "t": "Le foto non conservano la posizione"
+ },
+ "8ea68e94547e": {
+  "en": "Abridged notes",
+  "t": "Appunti ridotti"
+ },
  "8f6061d86493": {
   "en": "From the author's notes to your screen",
   "t": "Dagli appunti dell'autore al tuo schermo"
  },
+ "90d4aad0c32e": {
+  "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
+  "t": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, gli appunti completi dell'autore"
+ },
+ "92f49b374bb0": {
+  "en": "<code translate=\"no\">/data/castle-mood.html</code> (and one in each language), <code translate=\"no\">/data/castle-mood.json</code> with worked examples",
+  "t": "<code translate=\"no\">/data/castle-mood.html</code> (e uno in ogni lingua), <code translate=\"no\">/data/castle-mood.json</code> con esempi svolti"
+ },
+ "935edbe91f7d": {
+  "en": "Pictures",
+  "t": "Immagini"
+ },
+ "939b4cea1167": {
+  "en": "<code translate=\"no\">/data/time-keeper.html</code> (and one in each language), <code translate=\"no\">/data/time-keeper.json</code>",
+  "t": "<code translate=\"no\">/data/time-keeper.html</code> (e uno in ogni lingua), <code translate=\"no\">/data/time-keeper.json</code>"
+ },
+ "946abb5c5eaf": {
+  "en": "from the map file",
+  "t": "dal file della mappa"
+ },
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
   "t": "ogni paragrafo, titolo o pulsante, identificato da un hash del suo inglese"
+ },
+ "9580fcbce0c3": {
+  "en": "Plain text",
+  "t": "Testo semplice"
  },
  "968030ff101e": {
   "en": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28",
@@ -303,9 +623,17 @@
   "en": "Was it public on the old blog, or does it have a Website Description?",
   "t": "Era pubblico sul vecchio blog, o ha una Website Description?"
  },
+ "98731459b7f2": {
+  "en": "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, what every pull request runs",
+  "t": "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, quello che esegue ogni pull request"
+ },
  "99229c8771ad": {
   "en": "Translated ahead of time",
   "t": "Tradotta in anticipo"
+ },
+ "994dbc6a8c01": {
+  "en": "The service worker",
+  "t": "Il service worker"
  },
  "99560da1c3d2": {
   "en": "reads them and writes every page",
@@ -318,6 +646,10 @@
  "9b164ce1904f": {
   "en": "Your choices",
   "t": "Le tue scelte"
+ },
+ "9b1ff2c96b99": {
+  "en": "Writes",
+  "t": "Scrive"
  },
  "9babe285a49f": {
   "en": "One lit up",
@@ -335,6 +667,10 @@
   "en": "the switch, the language, game scores, the map's layers",
   "t": "l'interruttore, la lingua, i punteggi dei giochi, i livelli della mappa"
  },
+ "a0fb821bdaf9": {
+  "en": "Purpose",
+  "t": "Scopo"
+ },
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "con la riga dell'autore e un link di ritorno"
@@ -343,17 +679,49 @@
   "en": "Every date found",
   "t": "Ogni data trovata"
  },
+ "a62071a1e8c5": {
+  "en": "<code translate=\"no\">/llms.txt</code> (the index), <code translate=\"no\">/llms-full.txt</code> (Public) and <code translate=\"no\">/llms-full-bts.txt</code> (everything), also in smaller files by section",
+  "t": "<code translate=\"no\">/llms.txt</code> (l'indice), <code translate=\"no\">/llms-full.txt</code> (Pubblico) e <code translate=\"no\">/llms-full-bts.txt</code> (tutto), anche in file più piccoli per sezione"
+ },
+ "a69e98e004fd": {
+  "en": "in a browser, or the installed app",
+  "t": "in un browser, o nell'app installata"
+ },
  "a6b56d6740f1": {
   "en": "The author's files",
   "t": "I file dell'autore"
+ },
+ "a7437500814d": {
+  "en": "A visit",
+  "t": "Una visita"
+ },
+ "a7760a619e01": {
+  "en": "The page from the server",
+  "t": "La pagina dal server"
  },
  "a92045c202a6": {
   "en": "The originals stay as written",
   "t": "Gli originali restano come sono stati scritti"
  },
+ "ac787d78f368": {
+  "en": "The Gregorian Calendar Comparison sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
+  "t": "Il foglio Gregorian Calendar Comparison di <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>"
+ },
+ "adac69379a62": {
+  "en": "Code",
+  "t": "Codice"
+ },
+ "afcedcc90572": {
+  "en": "No art source files",
+  "t": "Nessun file sorgente artistico"
+ },
  "b432e84d7b74": {
   "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
   "t": "Tutto ciò che c'è su questo sito è costruito dagli originali dell'autore nel repository: i romanzi, gli appunti della Lore del mondo, i fogli di calcolo e le illustrazioni. La build li trasforma in pagine, e GitHub Pages le serve come semplici file. Non c'è nessun database e nessun codice che gira su un server dietro il sito."
+ },
+ "b53fc4b43e88": {
+  "en": "The search box looks through an index the build writes, in your browser, so nothing you type is sent anywhere. Every page also has a Markdown copy at its address plus index.md, and llms.txt lists the whole series as plain text, also in smaller files by section for readers that stop partway through a long file. Translated pages that are ready get a Markdown copy in their language too.",
+  "t": "La casella di ricerca guarda in un indice scritto dalla build, dentro il tuo browser, quindi niente di ciò che scrivi viene inviato da nessuna parte. Ogni pagina ha anche una copia Markdown al suo indirizzo più index.md, e llms.txt elenca tutta la serie in testo semplice, anche in file più piccoli per sezione per i lettori che si fermano a metà di un file lungo. Anche le pagine tradotte che sono pronte hanno una copia Markdown nella loro lingua."
  },
  "b58d4a22ec44": {
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
@@ -363,13 +731,49 @@
   "en": "Gadgets on other sites",
   "t": "Gadget su altri siti"
  },
+ "b6fb8ce8683a": {
+  "en": "The full build",
+  "t": "La build completa"
+ },
+ "b701bee0f884": {
+  "en": "Every pull request runs the build, so a broken page shows up before it is merged, not after. Once the author merges, the full build runs with every picture, checks them, and publishes the site. The live numbers for the build you are reading (its commit, its size) are on <a href=\"/debug/\">Stats for nerds</a>.",
+  "t": "Ogni pull request esegue la build, quindi una pagina rotta si vede prima del merge, non dopo. Quando l'autore fa il merge, la build completa gira con tutte le immagini, le controlla e pubblica il sito. I numeri reali della build che stai leggendo (il commit, le dimensioni) sono in <a href=\"/debug/\">Statistiche per nerd</a>."
+ },
  "b8d3b9b2301e": {
   "en": "Its travel map",
   "t": "La sua mappa di viaggio"
  },
+ "ba2214a2a655": {
+  "en": "From here to there, with the days and the cost",
+  "t": "Da qui a lì, con i giorni e il costo"
+ },
+ "ba43fa6f3ce8": {
+  "en": "Search and plain-text copies",
+  "t": "Ricerca e copie in testo semplice"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "Stato"
+ },
+ "bb11a8e3f871": {
+  "en": "Rules",
+  "t": "Regole"
+ },
+ "bb9cf1418089": {
+  "en": "Policy",
+  "t": "Informativa"
+ },
  "bbbb14e2e1c3": {
   "en": "a month and a day, or a year",
   "t": "un mese e un giorno, o un anno"
+ },
+ "bbd80cf7e2de": {
+  "en": "Build",
+  "t": "Build"
+ },
+ "bd86c88128aa": {
+  "en": "Building and publishing",
+  "t": "Costruzione e pubblicazione"
  },
  "be5410b4fab4": {
   "en": "One map, three projects",
@@ -379,6 +783,10 @@
   "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
   "t": "I nomi propri della serie si scrivono secondo il suono in ogni alfabeto, mai tradotti, così un lettore li può pronunciare; i nomi fatti di semplici parole inglesi si traducono."
  },
+ "c0c779970ce7": {
+  "en": "<code translate=\"no\">content/world-map.json</code>, never copied",
+  "t": "<code translate=\"no\">content/world-map.json</code>, mai copiato"
+ },
  "c1e1753cc8d4": {
   "en": "the source",
   "t": "la fonte"
@@ -386,6 +794,14 @@
  "c35864af007c": {
   "en": "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading).",
   "t": "L'Arc #5 dice che l'umore del castello era salito al massimo qualche giorno prima, e non era sceso; il passaggio graduale da una settimana all'altra fa durare un cattivo umore per qualche giorno (una nostra interpretazione)."
+ },
+ "c44de2fd31d8": {
+  "en": "A language version is offered to them once a page is 90% translated",
+  "t": "Una versione in un'altra lingua viene proposta loro solo quando la pagina è tradotta al 90%"
+ },
+ "c44eeefcb6ba": {
+  "en": "The author's ruling (#156): no picture keeps a location, and none in Legacy/ is over 2400px on its long side. The checks warn when one does, and never block.",
+  "t": "La decisione dell'autore (#156): nessuna immagine conserva una posizione, e nessuna in Legacy/ supera i 2400px sul lato lungo. I controlli avvisano quando succede, e non bloccano mai."
  },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",
@@ -399,9 +815,17 @@
   "en": "no cookies, no analytics, no ads",
   "t": "niente cookie, niente analytics, niente pubblicità"
  },
+ "c7646ca8c7ba": {
+  "en": "The search box",
+  "t": "La casella di ricerca"
+ },
  "c81bc3cc80d9": {
   "en": "when the first half timehunk begins",
   "t": "quando comincia il primo mezzo timehunk"
+ },
+ "c8af83fb4c1e": {
+  "en": "Banner",
+  "t": "Banner"
  },
  "c8c01815f1a1": {
   "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
@@ -410,6 +834,14 @@
  "c8e0921fc60a": {
   "en": "the Good Mood Inn is shut",
   "t": "la Locanda Buonumore è chiusa"
+ },
+ "c9698906ef77": {
+  "en": "Quick check",
+  "t": "Controllo rapido"
+ },
+ "cd70703df30d": {
+  "en": "AI tools",
+  "t": "Strumenti di IA"
  },
  "ce071ebc13aa": {
   "en": "cookies, analytics and ads",
@@ -422,6 +854,10 @@
  "cf01481f626d": {
   "en": "Privacy",
   "t": "Privacy"
+ },
+ "cf7d56d3866b": {
+  "en": "the build without pictures, plus the photo and art file checks",
+  "t": "la build senza immagini, più i controlli sulle foto e sui file artistici"
  },
  "d07e4a7f056e": {
   "en": "The same page",
@@ -443,6 +879,10 @@
   "en": "on Deovandski.com, Sinoi the Fisherman or Vraki West March",
   "t": "su Deovandski.com, Sinoi the Fisherman o Vraki West March"
  },
+ "d3fa55ef49a2": {
+  "en": "<code translate=\"no\">content/tech-specs.json</code>, built into this page by <code translate=\"no\">tools/tech_specs.py</code>",
+  "t": "<code translate=\"no\">content/tech-specs.json</code>, trasformato in questa pagina da <code translate=\"no\">tools/tech_specs.py</code>"
+ },
  "d4231bb27ecd": {
   "en": "The Interactive World Map",
   "t": "La mappa interattiva del mondo"
@@ -455,9 +895,25 @@
   "en": "draws the layers and works out the Hash bands",
   "t": "disegna i livelli e calcola le fasce Hash"
  },
+ "d67b2857ae70": {
+  "en": "Which view you chose, in this browser only",
+  "t": "Quale vista hai scelto, solo in questo browser"
+ },
  "d783b5281af7": {
   "en": "the build runs on every change",
   "t": "la build gira a ogni modifica"
+ },
+ "d90cccc3496b": {
+  "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>"
+ },
+ "dcb1e81df656": {
+  "en": "<code translate=\"no\">content/travel.json</code>, stated in the World Lore's Economy › Travel",
+  "t": "<code translate=\"no\">content/travel.json</code>, enunciato nella Lore del mondo, in Economia › Viaggio"
+ },
+ "dce145d23a52": {
+  "en": "with every picture",
+  "t": "con tutte le immagini"
  },
  "de46e9a3f08b": {
   "en": "One tag on another site",
@@ -467,13 +923,61 @@
   "en": "gadgets other sites can use",
   "t": "gadget che altri siti possono usare"
  },
+ "dece89b2a8ce": {
+  "en": "<code translate=\"no\">\"saves\"</code> in <code translate=\"no\">content/site.json</code>; the build stops if one isn't in the policy",
+  "t": "<code translate=\"no\">\"saves\"</code> in <code translate=\"no\">content/site.json</code>; la build si ferma se una non è nell'informativa"
+ },
+ "e19e268f267b": {
+  "en": "Online first, text copies offline",
+  "t": "Prima online, copie di testo offline"
+ },
  "e1ce7804b181": {
   "en": "Never invented",
   "t": "Mai inventato"
  },
+ "e3b33f3c31af": {
+  "en": "Left out",
+  "t": "Esclusi"
+ },
  "e4dd65ffb7e6": {
   "en": "each week of five days gets a fixed value from its number",
   "t": "ogni settimana di cinque giorni riceve un valore fisso dal suo numero"
+ },
+ "e4e13dd2bad8": {
+  "en": "<code translate=\"no\">\"time_keeper\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"time_keeper\"</code> in <code translate=\"no\">content/site.json</code>"
+ },
+ "e5e429bcc9c2": {
+  "en": "Data",
+  "t": "Dati"
+ },
+ "e78d414fe8df": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "La Mappa del mondo interattiva, il pianificatore di viaggio, il segnatempo e L'umore del castello di oggi sono pubblicati sotto /data/, ciascuno con una pagina di esempio spoglia, e il segnatempo e l'umore del castello sono disponibili in ogni lingua. Un altro sito carica lo script e gli stili, scrive un solo tag e ottiene lo stesso gadget."
+ },
+ "e7f0c83eb9f9": {
+  "en": "The trip",
+  "t": "Il viaggio"
+ },
+ "e8123723fc7c": {
+  "en": "<code translate=\"no\">content/bts/</code> (#103), labelled as AI-assisted, with the original notes behind a toggle",
+  "t": "<code translate=\"no\">content/bts/</code> (#103), segnalati come realizzati con l'aiuto dell'IA, con gli appunti originali dietro un interruttore"
+ },
+ "e848047cf31f": {
+  "en": "the home page and the pages you opened, without pictures",
+  "t": "la pagina iniziale e le pagine che hai aperto, senza immagini"
+ },
+ "ecc00cc35db9": {
+  "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
+  "t": "<code translate=\"no\">Legacy/Public/</code>, il vecchio blog, e ogni voce con una Descrizione per il sito"
+ },
+ "ed04f0b494f8": {
+  "en": "<code translate=\"no\">\"castle_mood\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"castle_mood\"</code> in <code translate=\"no\">content/site.json</code>"
+ },
+ "ed85a9712f07": {
+  "en": "The build, the published site, its data files and every gadget on it. The story and the lore themselves are in the novels and the <a href=\"/lore/\">World Lore</a>.",
+  "t": "La build, il sito pubblicato, i suoi file di dati e ogni gadget che contiene. La storia e la lore vere e proprie sono nei romanzi e nella <a href=\"/lore/\">Lore del mondo</a>."
  },
  "ed9e45a6370f": {
   "en": "by Claude, in batches",
@@ -487,9 +991,21 @@
   "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
   "t": "Il sito conserva alcune scelte nel tuo browser, e copie delle pagine che apri così funziona anche offline, e nient'altro. GitHub, che lo ospita, vede il tuo indirizzo IP quando ti invia una pagina. I gadget leggono l'orologio o la data del tuo dispositivo e non salvano niente. Ogni chiave che il sito salva è nominata nella <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">politica sulla privacy</a>, e la build si ferma se una non lo è."
  },
+ "effaa5d43f1c": {
+  "en": "The Story Chronology workbook, the Characters' birthdays, the docs named in <code translate=\"no\">\"calendar\"</code> in <code translate=\"no\">content/site.json</code>, and the novels",
+  "t": "La cartella di lavoro della Cronologia della storia, i compleanni dei Personaggi, i documenti indicati in <code translate=\"no\">\"calendar\"</code> in <code translate=\"no\">content/site.json</code>, e i romanzi"
+ },
  "f010a59eb667": {
   "en": "What stays on your device",
   "t": "Cosa resta sul tuo dispositivo"
+ },
+ "f1292378312f": {
+  "en": "by the author",
+  "t": "fatto dall'autore"
+ },
+ "f1db76926814": {
+  "en": "<code translate=\"no\">tools/build.py</code>, in Python",
+  "t": "<code translate=\"no\">tools/build.py</code>, in Python"
  },
  "f2a5877d8cd0": {
   "en": "4 or 5",
@@ -498,6 +1014,10 @@
  "f33cea5d9e28": {
   "en": "Where the calendar's dates come from",
   "t": "Da dove vengono le date del calendario"
+ },
+ "f500f3c233da": {
+  "en": "The travel planner",
+  "t": "Il pianificatore di viaggio"
  },
  "f594f30ef172": {
   "en": "Your browser's local storage",
@@ -510,6 +1030,38 @@
  "f7148a1c3c78": {
   "en": "From today's date to the castle's mood",
   "t": "Dalla data di oggi all'umore del castello"
+ },
+ "f9eaf74682f9": {
+  "en": "<code translate=\"no\">/data/search.json</code>, read by <code translate=\"no\">site/js/app.js</code> in your browser",
+  "t": "<code translate=\"no\">/data/search.json</code>, letto da <code translate=\"no\">site/js/app.js</code> nel tuo browser"
+ },
+ "fae0ac4a63da": {
+  "en": "fares, ways to travel, nights, food and crossing fees",
+  "t": "tariffe, modi di viaggiare, notti, cibo e costi di attraversamento"
+ },
+ "fbee97d9117b": {
+  "en": "its days and its cost, drawn on the map",
+  "t": "i suoi giorni e il suo costo, disegnati sulla mappa"
+ },
+ "fcf58c67deef": {
+  "en": "GitHub Pages, with no database and no code running on a server",
+  "t": "GitHub Pages, senza database e senza codice in esecuzione su un server"
+ },
+ "fd3ffd4eccca": {
+  "en": "Online?",
+  "t": "Online?"
+ },
+ "fdcea16782a3": {
+  "en": "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget",
+  "t": "<code translate=\"no\">/data/*-example.html</code>, una pagina spoglia per ogni gadget"
+ },
+ "ff80d55f8c0c": {
+  "en": "Full build",
+  "t": "Build completa"
+ },
+ "ff881587ec8c": {
+  "en": "Describes how the website and its tools work, and why they work that way.",
+  "t": "Descrive come funzionano il sito e i suoi strumenti, e perché funzionano così."
  },
  "ff8e6b923496": {
   "en": "A World Lore note",

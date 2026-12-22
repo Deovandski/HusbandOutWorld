@@ -15,6 +15,10 @@
   "en": "<strong>Where it comes from:</strong> mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).",
   "t": "<strong>産地：</strong>フラットランド・シティからブラッド・シティにかけての、山の奥深く（地下約 1 km）で採掘される。"
  },
+ "01c008f2a396": {
+  "en": "Fares by the Circle",
+  "t": "サークルごとの運賃"
+ },
  "022aabbee753": {
   "en": "Vraki UOMs",
   "t": "ヴラキの度量衡"
@@ -38,6 +42,10 @@
  "0d5c49323965": {
   "en": "~3,300 km",
   "t": "約 3,300 km"
+ },
+ "0de820395fe6": {
+  "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
+  "t": "徒歩の旅人は運賃を払いませんが、陸では1サークルおきに1泊余分にかかります。水を渡るときは、乗合船にその運賃で乗ります。"
  },
  "0f217179940c": {
   "en": "Region",
@@ -79,6 +87,14 @@
   "en": "~2,000 km",
   "t": "約 2,000 km"
  },
+ "2282d7efe334": {
+  "en": "The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's.",
+  "t": "街道の宿は、世界観に名前の出てくる宿です。質の高いところは数軒だけで、都市の宿より少し高くつきます。"
+ },
+ "2402fd8aa77c": {
+  "en": "A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights.",
+  "t": "旅は道のサークルで数えます。1サークルが1日分の道のりと道中の1泊です。フォーウェイからサンビまでは6サークルなので、6日と6泊です。"
+ },
  "26287b561096": {
   "en": "Economy &amp; Units",
   "t": "経済 &amp; 単位"
@@ -95,9 +111,25 @@
   "en": "Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier VI apprentice or 52,560 for a Tier VI master. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Salary Calculator).",
   "t": "一年（73 週）では、ティア I で 3,504 パール、ティア VI の見習いで最大 35,040 パール、ティア VI の親方で 52,560 パールになる。<a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">経済スプレッドシート</a>（給料計算機）を参照。"
  },
+ "2997fcb96def": {
+  "en": "The Shared Wagon is the kingdom's public transport on the roads, with stops along the way; out on the water it is the Shared Boat. It is the plain fare.",
+  "t": "乗合馬車は道を走る王国の公共交通で、途中に停車場があります。水の上では乗合船になります。これが普通の運賃です。"
+ },
  "2a32ad9fccf0": {
   "en": "Freeish and Gandew regions",
   "t": "フリーイッシュ地域とガンデュー地域"
+ },
+ "2b7c8c465bac": {
+  "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
+  "t": "ウォーターフォールの昇降機代は、上の街（トレリデメとウィンガレスト方面の道）と下の街（サンビとクルロ方面の道）を行き来する旅が払います。1人20パールです。徒歩の旅人は代わりに崖の道を行きます。無料ですが時間がかかり、上りは約4時間、下りは2時間半です。"
+ },
+ "303d5a27fd8f": {
+  "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
+  "t": "2本の道がサークルを共有しているところでは、1日短くなるなら、町に入らずにそこで一方からもう一方へ乗り換えられます。"
+ },
+ "33a8522b7dab": {
+  "en": "Off the roads, a traveller makes about 30 Km a day, for free and sleeping outside. A place within 45 Km of a road circle counts as on the road.",
+  "t": "道の外では、旅人は1日およそ30 km進み、費用はかからず、野宿になります。道のサークルから45 km以内の場所は、道の上にあるとみなします。"
  },
  "33e4a381fa43": {
   "en": "<strong>Size:</strong> slightly bigger than a fingernail, about 2 cm across.",
@@ -107,9 +139,17 @@
   "en": "~3,000 km",
   "t": "約 3,000 km"
  },
+ "38119de1c436": {
+  "en": "Off the Roads",
+  "t": "道の外"
+ },
  "392c485a6389": {
   "en": "~1,000 km",
   "t": "約 1,000 km"
+ },
+ "3e6714334da5": {
+  "en": "Ways to Travel",
+  "t": "旅の手段"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -130,6 +170,14 @@
  "467122e96ae1": {
   "en": "Aquamarine ball: a light-blue faceted coin-like disc with golden swirling arms.",
   "t": "アクアマリンのボール：金色の渦巻く腕が付いた、水色のカット面のある硬貨のような円盤。"
+ },
+ "479e7512f3cd": {
+  "en": "Days on the Road",
+  "t": "道中の日数"
+ },
+ "480f7c15fd0d": {
+  "en": "Food on the Road",
+  "t": "道中の食事"
  },
  "484b801fd210": {
   "en": "<strong>Hardness:</strong> 7.5 to 8",
@@ -159,6 +207,18 @@
   "en": "Sapphire",
   "t": "サファイア"
  },
+ "5487e59e83cb": {
+  "en": "A Private Wagon comes with an escort.",
+  "t": "貸切馬車には護衛がつきます。"
+ },
+ "54c760186178": {
+  "en": "17 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "このページの残り17項目は<button class=\"linklike\" data-go-bts>舞台裏</button>にのみあります。"
+ },
+ "57932c521d17": {
+  "en": "Walking is free, but slower, and more trouble finds you on the way.",
+  "t": "徒歩は無料ですが、時間がかかり、道中で厄介ごとに遭うことも増えます。"
+ },
  "59eb58190849": {
   "en": "Gandew and Sanbi regions",
   "t": "ガンデュー地域とサンビ地域"
@@ -170,6 +230,14 @@
  "6100b9b6618a": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
   "t": "<strong>買えるもの：</strong>特注の鎧と武器、あるいは全般的によい装備。飼いならされた若いエグア。飼いならされた成体のビッグウィンガ。しっかり守られ護衛のついた旅。高級なホテル。基礎教育。たいてい金や貴金属の飾りがついた、しゃれた服。ティア V〜VIII の魂のエネルギー。人によっては、これが一生分の貯金だ。"
+ },
+ "615ec5974402": {
+  "en": "Ferries and Elevators",
+  "t": "渡し船と昇降機"
+ },
+ "61f4d0a8544a": {
+  "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
+  "t": "パール級の宿は1泊10パール。上の級はアメジスト、アクアマリン、またはサファイア1枚です。街道では、良い宿は都市の1.5倍の値段です。"
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -219,6 +287,10 @@
   "en": "Balls Currency",
   "t": "ボール通貨"
  },
+ "7b165f17c95e": {
+  "en": "A Private Wagon, or a Private Boat on the water, costs 1.6 times the Shared Wagon's fare per traveller, plus 8 Pearls a circle for the party's escort, and has a bunk every night.",
+  "t": "貸切馬車、水の上なら貸切船は、旅人1人につき乗合馬車の運賃の1.6倍に、一行の護衛代として1サークル8パールが加わり、毎晩寝台があります。"
+ },
  "7baec53c6c26": {
   "en": "Gandew and Tolerideme regions",
   "t": "ガンデュー地域とトレリデメ地域"
@@ -230,6 +302,10 @@
  "7e8548c30fef": {
   "en": "Economy",
   "t": "経済"
+ },
+ "7e9451d10c9a": {
+  "en": "Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle.",
+  "t": "自分のエグアに乗る場合、子どものエグアの乗り手は運賃の半額、大人のエグアの乗り手は無料です。騎乗の旅に雇う護衛は1サークル8パールです。"
  },
  "7f5bd97d3d97": {
   "en": "Balls are the standardized currency as determined by the Prosperity Treaty. Each ball is about the size of a marble and is encrusted by the golden circular metallic decoration that protects the mineral inside and makes it harder to counterfeit or tamper with.",
@@ -263,6 +339,10 @@
   "en": "<strong>Worth:</strong> the lowest ball; the others are counted in Pearls.",
   "t": "<strong>価値：</strong>最も低いボール。ほかのボールはパールで数えられる。"
  },
+ "97ded7a9545b": {
+  "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
+  "t": "王国路線は王国どうしを結ぶ道です。フォーウェイからサンビ、サンビからウォーターフォール、ウォーターフォールからトレリデメ、フォーウェイからフラットランド（ガンデューの道のうちフラットランドまで）、フォーウェイからデルタクロス、デルタクロスからフリーイッシュ。"
+ },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
   "t": "パールを50枚集めれば、アメジスト1枚と交換できる。フォーウェイのポンコツ印刷機の調子がよければ、アメジスト1枚くらいで買える本もあるが、ほとんどの人はアメジストを、フォストランプのような家庭用品や、手なずけたウィンガのような生きた動物を買うのに使うか、家賃を払うのに使う。アメジスト数枚で手に入る服もあるが、女（あるいは男）を引き寄せる魔法みたいなものは期待するな。口説くのは省いて、ビールを何杯か飲んでから娼館に行き、何に突っ込んでいるのか、何に突っ込まれているのかなんて気にしないほうが早い。ボールを別のことに使いたいなら、ナリジェルやナリストーン、もっといい宿を買えばいい！"
@@ -279,6 +359,10 @@
   "en": "Domar Carbey, Wood People and Wingas",
   "t": "ドマー・カーベイ、ウッドピープル、ウィンガ"
  },
+ "ab54cd9fa76a": {
+  "en": "There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck.",
+  "t": "陸の道にはどこも沿道に焚き火があり、誰でも無料で使えます。水の上では旅人は甲板で眠ります。"
+ },
  "af2c8b7ef70a": {
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "パールのボール：金色の渦巻く腕が付いた、淡いクリーム色の硬貨のような円盤。"
@@ -286,6 +370,10 @@
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "パール"
+ },
+ "b575857d9629": {
+  "en": "A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike.",
+  "t": "道中の座席はサークルごと、旅人1人ごとに払います。王国路線は1サークル3パール、それ以外はすべて1サークル5パールで、陸でも船でも同じです。"
  },
  "b59f457aba63": {
   "en": "Sanbi, fish-related products, etc.",
@@ -335,6 +423,10 @@
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
   "t": "<strong>品物を運ぶ。</strong>輸送費は、ティア I（安価）の品で 120 km ごとに 1 kg あたり約 1 パール、ティア II（一般的）で 84 km ごと、ティア III（高価）で 58.8 km ごと、ティア IV（貴族向け）で 29.4 km ごとだ。"
  },
+ "dd623b586811": {
+  "en": "The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person per passage, and 15 Pearls a wagon per passage on a Private Wagon. The Shared Wagon's own crossing is in its fare.",
+  "t": "デルタクロスの渡し賃は、デルタクロスで川を渡る旅が払います。北岸の道（フォーウェイとミナラ方面）と南岸の道（フリーイッシュとトライアングル方面）の間で、1回の渡りにつき1人2パール、貸切馬車なら1回につき馬車1台15パールが加わります。乗合馬車自体の渡り賃は運賃に含まれています。"
+ },
  "dedff028b5cd": {
   "en": "<strong>Where it comes from:</strong> fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.",
   "t": "<strong>産地：</strong>最初はサンビの漁師たちが集めていたが、クルロが現れると、ほとんどただ同然の労働力だったので、彼らの仕事になった。"
@@ -371,6 +463,10 @@
   "en": "Mainly exports",
   "t": "主な輸出品"
  },
+ "e99a0b6d296c": {
+  "en": "Food on the road comes to about 3 Pearls a day per traveller.",
+  "t": "道中の食費は旅人1人につき1日およそ3パールです。"
+ },
  "eb60618ad04c": {
   "en": "Sigil Rings",
   "t": "印章指輪"
@@ -378,6 +474,10 @@
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "大量の植物と動物"
+ },
+ "ef605cae7ef9": {
+  "en": "An Egua often travels on boats with people. Keeping one costs about a Pearl a day.",
+  "t": "エグアはよく人と一緒に船で旅をします。1頭の世話には1日およそ1パールかかります。"
  },
  "f0d211264deb": {
   "en": "Apprentice, per hour",
@@ -390,6 +490,10 @@
  "f2ddf5a1dc47": {
   "en": "Pay in Pearls, by Profession Tier:",
   "t": "職業ティア別の、パールでの給料："
+ },
+ "f3c4d2cb62aa": {
+  "en": "Nights on the Road",
+  "t": "道中の夜"
  },
  "fb18d7612151": {
   "en": "Apprentice, per day",

@@ -15,6 +15,10 @@
   "en": "<strong>Where it comes from:</strong> mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).",
   "t": "<strong>कहाँ से मिलता है:</strong> फ़्लैटलैंड सिटी से ब्लड सिटी तक, पहाड़ों के भीतर गहराई में (लगभग 1 km नीचे) खोदकर निकाला जाता है।"
  },
+ "01c008f2a396": {
+  "en": "Fares by the Circle",
+  "t": "घेरे के हिसाब से किराया"
+ },
  "022aabbee753": {
   "en": "Vraki UOMs",
   "t": "व्राकी माप की इकाइयाँ"
@@ -38,6 +42,10 @@
  "0d5c49323965": {
   "en": "~3,300 km",
   "t": "~3,300 km"
+ },
+ "0de820395fe6": {
+  "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
+  "t": "पैदल चलने वाला किराया नहीं देता, पर ज़मीन पर हर दूसरे घेरे में एक रात ज़्यादा लगती है। पानी पार करने के लिए वह साझा नाव उसके किराए पर लेता है।"
  },
  "0f217179940c": {
   "en": "Region",
@@ -79,6 +87,14 @@
   "en": "~2,000 km",
   "t": "~2,000 km"
  },
+ "2282d7efe334": {
+  "en": "The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's.",
+  "t": "सड़क-किनारे की सरायें वही हैं जिनका नाम संसार में आया है। उनमें से कुछ ही बेहतर दर्जे की हैं, और वे शहर की सरायों से थोड़ी महँगी हैं।"
+ },
+ "2402fd8aa77c": {
+  "en": "A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights.",
+  "t": "सफ़र सड़क के घेरों में गिना जाता है: हर घेरा एक दिन का पड़ाव और सड़क पर एक रात है। फ़ॉरवे से सनबी, 6 घेरे, यानी 6 दिन और 6 रातें।"
+ },
  "26287b561096": {
   "en": "Economy &amp; Units",
   "t": "अर्थव्यवस्था और इकाइयाँ"
@@ -95,9 +111,25 @@
   "en": "Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier VI apprentice or 52,560 for a Tier VI master. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Salary Calculator).",
   "t": "एक साल में (73 हफ़्ते), यह स्तर I पर 3,504 पर्ल बनता है, स्तर VI के शागिर्द के लिए 35,040 तक या स्तर VI के उस्ताद के लिए 52,560। <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">अर्थव्यवस्था के स्प्रेडशीट</a> (तनख़्वाह कैलकुलेटर) देखो।"
  },
+ "2997fcb96def": {
+  "en": "The Shared Wagon is the kingdom's public transport on the roads, with stops along the way; out on the water it is the Shared Boat. It is the plain fare.",
+  "t": "साझा गाड़ी सड़कों पर राज्य का सार्वजनिक परिवहन है, जिसके रास्ते में पड़ाव हैं; पानी पर वही साझा नाव है। यही सामान्य किराया है।"
+ },
  "2a32ad9fccf0": {
   "en": "Freeish and Gandew regions",
   "t": "फ़्रीइश और गैंड्यू क्षेत्र"
+ },
+ "2b7c8c465bac": {
+  "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
+  "t": "वॉटरफ़ॉल की लिफ़्टों का शुल्क वे सफ़र देते हैं जो ऊपरी शहर (टॉलरिडीम और विंगारेस्ट की सड़कें) और निचले शहर (सनबी और क्रूरो की सड़कें) के बीच जाते हैं: प्रति व्यक्ति 20 पर्ल। पैदल चलने वाला इसके बजाय चट्टान की सीढ़ी लेता है, जो मुफ़्त है पर धीमी: ऊपर जाने में क़रीब 4 घंटे और नीचे आने में ढाई घंटे।"
+ },
+ "303d5a27fd8f": {
+  "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
+  "t": "जहाँ दो सड़कों के घेरे साझा हों, वहाँ मुसाफ़िर शहर में जाए बिना एक से दूसरी पर जा सकता है, जब इससे एक दिन बचता हो।"
+ },
+ "33a8522b7dab": {
+  "en": "Off the roads, a traveller makes about 30 Km a day, for free and sleeping outside. A place within 45 Km of a road circle counts as on the road.",
+  "t": "सड़कों से हटकर मुसाफ़िर रोज़ क़रीब 30 किमी चलता है, मुफ़्त में और खुले में सोते हुए। जो जगह सड़क के किसी घेरे से 45 किमी के अंदर हो, वह सड़क पर ही मानी जाती है।"
  },
  "33e4a381fa43": {
   "en": "<strong>Size:</strong> slightly bigger than a fingernail, about 2 cm across.",
@@ -107,9 +139,17 @@
   "en": "~3,000 km",
   "t": "~3,000 km"
  },
+ "38119de1c436": {
+  "en": "Off the Roads",
+  "t": "सड़कों से हटकर"
+ },
  "392c485a6389": {
   "en": "~1,000 km",
   "t": "~1,000 km"
+ },
+ "3e6714334da5": {
+  "en": "Ways to Travel",
+  "t": "सफ़र के तरीक़े"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -130,6 +170,14 @@
  "467122e96ae1": {
   "en": "Aquamarine ball: a light-blue faceted coin-like disc with golden swirling arms.",
   "t": "एक्वामरीन गेंद: सर्पिल सुनहरी भुजाओं वाली एक हल्की नीली, पहलूदार, सिक्के जैसी तश्तरी।"
+ },
+ "479e7512f3cd": {
+  "en": "Days on the Road",
+  "t": "सड़क पर दिन"
+ },
+ "480f7c15fd0d": {
+  "en": "Food on the Road",
+  "t": "सड़क पर खाना"
  },
  "484b801fd210": {
   "en": "<strong>Hardness:</strong> 7.5 to 8",
@@ -159,6 +207,18 @@
   "en": "Sapphire",
   "t": "सफ़ायर"
  },
+ "5487e59e83cb": {
+  "en": "A Private Wagon comes with an escort.",
+  "t": "निजी गाड़ी के साथ रक्षक दल आता है।"
+ },
+ "54c760186178": {
+  "en": "17 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "इस पेज की 17 और प्रविष्टियाँ सिर्फ़ <button class=\"linklike\" data-go-bts>पर्दे के पीछे</button> में हैं।"
+ },
+ "57932c521d17": {
+  "en": "Walking is free, but slower, and more trouble finds you on the way.",
+  "t": "पैदल चलना मुफ़्त है, पर धीमा है, और रास्ते में ज़्यादा मुसीबतें तुम्हें ढूँढ लेती हैं।"
+ },
  "59eb58190849": {
   "en": "Gandew and Sanbi regions",
   "t": "गैंड्यू और सनबी क्षेत्र"
@@ -170,6 +230,14 @@
  "6100b9b6618a": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
   "t": "<strong>इससे क्या ख़रीदा जा सकता है:</strong> ख़ास बनवाए कवच और हथियार, या आम तौर पर अच्छा साज़ो-सामान; एक जवान पालतू एगुआ; एक बड़ा पालतू बिग विंगा; अच्छी हिफ़ाज़त वाला, पहरे में सफ़र; शानदार होटल; बुनियादी शिक्षा; शानदार कपड़े, आम तौर पर सोने या क़ीमती धातु की बारीकियों के साथ; स्तर V से VIII आत्मा-ऊर्जा। कुछ लोगों के लिए, यह उनकी ज़िंदगी भर की बचत है।"
+ },
+ "615ec5974402": {
+  "en": "Ferries and Elevators",
+  "t": "फ़ेरियाँ और लिफ़्टें"
+ },
+ "61f4d0a8544a": {
+  "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
+  "t": "पर्ल दर्जे की सराय में एक रात के 10 पर्ल लगते हैं; बेहतर दर्जों में एक एमेथिस्ट, एक एक्वामरीन या एक सफ़ायर लगता है। सड़क पर बेहतर सराय का दाम शहर से 1.5 गुना होता है।"
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -219,6 +287,10 @@
   "en": "Balls Currency",
   "t": "गेंदों वाली मुद्रा"
  },
+ "7b165f17c95e": {
+  "en": "A Private Wagon, or a Private Boat on the water, costs 1.6 times the Shared Wagon's fare per traveller, plus 8 Pearls a circle for the party's escort, and has a bunk every night.",
+  "t": "निजी गाड़ी, या पानी पर निजी नाव, का ख़र्च प्रति मुसाफ़िर साझा गाड़ी के किराए का 1.6 गुना है, साथ में पूरे दल के रक्षकों के लिए 8 पर्ल प्रति घेरा, और उसमें हर रात सोने की जगह मिलती है।"
+ },
  "7baec53c6c26": {
   "en": "Gandew and Tolerideme regions",
   "t": "गैंड्यू और टॉलरिडीम क्षेत्र"
@@ -230,6 +302,10 @@
  "7e8548c30fef": {
   "en": "Economy",
   "t": "अर्थव्यवस्था"
+ },
+ "7e9451d10c9a": {
+  "en": "Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle.",
+  "t": "अपनी एगुआ पर सवार होने पर, बच्ची एगुआ का सवार आधा किराया देता है और वयस्क एगुआ का सवार कुछ नहीं देता। सवारी के लिए किराए पर लिया रक्षक दल 8 पर्ल प्रति घेरा है।"
  },
  "7f5bd97d3d97": {
   "en": "Balls are the standardized currency as determined by the Prosperity Treaty. Each ball is about the size of a marble and is encrusted by the golden circular metallic decoration that protects the mineral inside and makes it harder to counterfeit or tamper with.",
@@ -263,6 +339,10 @@
   "en": "<strong>Worth:</strong> the lowest ball; the others are counted in Pearls.",
   "t": "<strong>मूल्य:</strong> सबसे निचली गेंद; बाक़ी पर्ल में गिनी जाती हैं।"
  },
+ "97ded7a9545b": {
+  "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
+  "t": "राज्यों के रास्ते वे सड़कें हैं जो राज्यों के बीच हैं: फ़ॉरवे से सनबी, सनबी से वॉटरफ़ॉल, वॉटरफ़ॉल से टॉलरिडीम, फ़ॉरवे से फ़्लैटलैंड (गैंड्यू की सड़क, फ़्लैटलैंड तक), फ़ॉरवे से डेल्टाक्रॉस और डेल्टाक्रॉस से फ़्रीइश।"
+ },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
   "t": "अगर तुम पचास पर्ल जमा कर लो, तो उन्हें एक एमेथिस्ट से बदल सकते हो। कुछ किताबें सिर्फ़ एक एमेथिस्ट की भी हो सकती हैं अगर फ़ॉरवे की खड़खड़ाती छपाई मशीनें ठीक चल रही हों, पर ज़्यादातर लोग अपना एमेथिस्ट फ़ॉस्ट लैंप जैसी घरेलू चीज़ें या पालतू विंगा जैसे ज़िंदा जानवर ख़रीदने, या किराया देने में ख़र्च करेंगे। कुछ कपड़े कुछ एमेथिस्ट में मिल सकते हैं, पर उनसे चूत (या लंड) खिंचे आने की उम्मीद मत करना। तुम चापलूसी छोड़कर कुछ बीयर के बाद सीधे कोठे पर जा सकते हो, इसके बजाय कि ज़्यादा ध्यान न दो कि तुम किसमें घुसा रहे हो या कौन तुममें घुसा रहा है। अगर तुम अपनी गेंदें किसी और चीज़ में लगाना चाहो, तो नरी जेल, नरी पत्थर या बेहतर घर ख़रीदो!"
@@ -279,6 +359,10 @@
   "en": "Domar Carbey, Wood People and Wingas",
   "t": "डोमार कार्बी, वुड पीपल और विंगा"
  },
+ "ab54cd9fa76a": {
+  "en": "There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck.",
+  "t": "ज़मीन की हर सड़क के साथ-साथ अलाव हैं, सबके लिए मुफ़्त; पानी पर मुसाफ़िर डेक पर सोते हैं।"
+ },
  "af2c8b7ef70a": {
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "पर्ल गेंद: सर्पिल सुनहरी भुजाओं वाली एक हल्की क्रीम रंग की, सिक्के जैसी तश्तरी।"
@@ -286,6 +370,10 @@
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "पर्ल"
+ },
+ "b575857d9629": {
+  "en": "A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike.",
+  "t": "सड़क पर सीट का पैसा हर घेरे के हिसाब से, प्रति मुसाफ़िर लगता है: राज्यों के रास्तों पर 3 पर्ल प्रति घेरा, बाक़ी सब पर 5 पर्ल प्रति घेरा, चाहे ज़मीन से जाओ या नाव से।"
  },
  "b59f457aba63": {
   "en": "Sanbi, fish-related products, etc.",
@@ -335,6 +423,10 @@
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
   "t": "<strong>माल की ढुलाई।</strong> भेजने का ख़र्च लगभग 1 पर्ल प्रति kg होता है, स्तर I (सस्ते) माल के लिए हर 120 km पर, स्तर II (आम) के लिए 84 km, स्तर III (महँगे) के लिए 58.8 km और स्तर IV (कुलीनों के) के लिए 29.4 km पर।"
  },
+ "dd623b586811": {
+  "en": "The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person per passage, and 15 Pearls a wagon per passage on a Private Wagon. The Shared Wagon's own crossing is in its fare.",
+  "t": "डेल्टाक्रॉस की फ़ेरी का शुल्क वे सफ़र देते हैं जो डेल्टाक्रॉस पर नदी पार करते हैं, उत्तरी किनारे की सड़कों (फ़ॉरवे और मिनाला की ओर) और दक्षिणी किनारे की सड़कों (फ़्रीइश और ट्राइएंगल की ओर) के बीच: हर बार प्रति व्यक्ति 2 पर्ल, और निजी गाड़ी में हर बार प्रति गाड़ी 15 पर्ल। साझा गाड़ी का अपना पार करने का शुल्क उसके किराए में शामिल है।"
+ },
  "dedff028b5cd": {
   "en": "<strong>Where it comes from:</strong> fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.",
   "t": "<strong>कहाँ से मिलता है:</strong> शुरू में सनबी के मछुआरे इन्हें इकट्ठा करते थे, पर जब क्रूरो आ गए, तो यह उनका काम बन गया, क्योंकि यह लगभग मुफ़्त की मज़दूरी थी।"
@@ -371,6 +463,10 @@
   "en": "Mainly exports",
   "t": "मुख्य निर्यात"
  },
+ "e99a0b6d296c": {
+  "en": "Food on the road comes to about 3 Pearls a day per traveller.",
+  "t": "सड़क पर खाने का ख़र्च प्रति मुसाफ़िर रोज़ क़रीब 3 पर्ल आता है।"
+ },
  "eb60618ad04c": {
   "en": "Sigil Rings",
   "t": "मुहर वाली अँगूठियाँ"
@@ -378,6 +474,10 @@
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "ढेरों वनस्पति और जीव-जंतु"
+ },
+ "ef605cae7ef9": {
+  "en": "An Egua often travels on boats with people. Keeping one costs about a Pearl a day.",
+  "t": "एगुआ अक्सर लोगों के साथ नावों पर सफ़र करती है। एक को पालने में रोज़ क़रीब एक पर्ल लगता है।"
  },
  "f0d211264deb": {
   "en": "Apprentice, per hour",
@@ -390,6 +490,10 @@
  "f2ddf5a1dc47": {
   "en": "Pay in Pearls, by Profession Tier:",
   "t": "पेशे के स्तर के हिसाब से पर्ल में तनख़्वाह:"
+ },
+ "f3c4d2cb62aa": {
+  "en": "Nights on the Road",
+  "t": "सड़क पर रातें"
  },
  "fb18d7612151": {
   "en": "Apprentice, per day",
