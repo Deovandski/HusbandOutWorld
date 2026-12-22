@@ -104,9 +104,9 @@
    {"chart": {"title": "One build, three kinds of reader", "steps": [
     {"kind": "start", "icon": "📄", "title": "Every page", "text": "as the build writes it"},
     {"kind": "decision", "title": "Who reads it?", "branches": [
-     {"label": "The search box", "steps": [{"kind": "end", "title": "The search index", "code": "/data/search.json"}]},
+     {"label": "The search box", "steps": [{"kind": "end", "title": "The search index"}]},
      {"label": "AI tools", "steps": [{"kind": "end", "title": "Markdown copies and llms.txt"}]},
-     {"label": "Search engines", "steps": [{"kind": "end", "title": "The sitemap", "code": "/sitemap.xml"}]}
+     {"label": "Search engines", "steps": [{"kind": "end", "title": "The sitemap"}]}
     ]}
    ]}},
    {"sheet": [
