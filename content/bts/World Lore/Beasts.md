@@ -207,7 +207,7 @@ See World Timeline. A variant of the Wood People that mutated enough, and became
 A cousin of the Soreno, rarely tamed. Usually a hunter takes a baby away from its mother; it bonds with them and becomes a pet. Getting it to bond with someone else is nearly impossible.
 
 - **Inspired by:** Capybara.
-- **Habitat:** Throughout the lowlands; most often spotted in the grasslands to the east.
+- **Habitat:** Lives in the Sanbi and Cruro Forests, and is also found throughout the lowlands.
 - **Tastes like:** Pork.
 - **Food:** Grass and some other plants.
 - **Intelligence:** Capybara/Golden Retriever.
@@ -352,7 +352,7 @@ None. See Fauna › Monica.
 Big birds only ever seen flying high in the air, except during winter (most years). Nobody knows how they eat, sleep, etc. Nobody except the Finaies, who made a pact with the Flingas to watch over the south and plan a comeback. In 1039 A.G., Flingas were seen flying around in winter, something that hadn't happened in quite a while.
 
 - **Inspired by:** Pteranodon.
-- **Habitat:** Seen flying all over the region.
+- **Habitat:** Seen flying all over the region. They come from Hifuna, but they are never seen landing anywhere.
 - **Tastes like:** Tough chicken.
 - **Food:** Large berries and fruits.
 - **Intelligence:** Dolphin.

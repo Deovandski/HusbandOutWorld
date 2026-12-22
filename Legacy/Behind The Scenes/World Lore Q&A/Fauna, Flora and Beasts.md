@@ -28,6 +28,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L18 | Built | Applied |
 | L19 | Tenderthrough, Lonllow and Buzeta | Applied |
 | L21 | Piratu only at the Delta's mouth | Applied |
+| L20 | Koalin and Big Wingas | Applied |
 | L23 | Land regions in the World Lore | Applied |
 
 ---
@@ -290,6 +291,22 @@ After the map was built, the Habitat lines in Fauna.md still said what they said
 **Applied**
 - Fauna.md › Piratu › Habitat: "Cruro Swamps and the Shared Delta, only at its mouth by Deltacross, never upstream. Shallows."
 - The same issue brought the Habitat lines of Winga and Pink Winga (L5, L12, L13), Legunia (L4), Barina (L8, L10), Wozen (L11) and the Sanbi fish (L15) in line with his rulings above, so the map's dialogs quote lines that agree with the map.
+## L20. Koalin and Big Wingas
+
+Asked on 2026-12-21 (GitHub #451), after the map's Fauna, Flora and Beasts layer showed Koalin's Habitat line still naming the grasslands to the East (removed in L17) and Big Wingas' stopping at "Forway uses them for".
+
+**Questions** (numbered as in that day's batch)
+5. Koalin: keep "throughout the lower lands" as where it's also found?
+6. Big Wingas: does "Forway uses them for" end with "guards"?
+
+**Deovandski** (2026-12-21, word for word)
+> 5. yes
+> 6. yes. Often as a bird for guards to mount on and fly around.
+
+**Applied**
+- Beasts › Koalin: Habitat "Lives in the Sanbi and Cruro Forests, and is also found throughout the lower lands." (his L17: "Koalin: Sanbi and Cruro Forest."; the grasslands to the East are gone). The map already had this.
+- Beasts › Big Wingas: the half bullet now reads "Forway uses them for guards: often as a bird for guards to mount on and fly around, without the guards themselves having to use a nari gel to achieve flight. They are used for quick transportation of goods, scouting and flyovers." The second half is his earlier answer B1 (2026-11-22, in `content/bts/qa/World Lore/Beasts.md`: "Big winga are used by Forway guard to fly around withoit the forest guard themselves having to use nari gel to achieve flight. They are used for quick transportation of goods, scout, fly overs."), which a display fix in `content/fixes.json` used to add; the fix is gone now that the doc says it.
+- Beasts › Flinga: his L14 words were added to the Habitat bullet: "They come from Hifuna, but they are never seen landing anywhere." (Behind The Scenes; the public Website Description still says nobody knows where they nest.)
 
 ---
 
