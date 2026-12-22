@@ -74,10 +74,18 @@ def travel_planner_html(uid, map_id, src, title=None, words=None, rules_link='',
         f'<button type="button" class="travel-planner__pick" data-pick="{k}" aria-label="{esc(w["pick"])}: {esc(w[k])}" title="{esc(w["pick"])}">'
         f'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>'
         f'</button></div></div>')
+    # a FastTab, as the site's other collapsible sections (fast_tab_html() in tools/build.py), but its own markup and
+    # styles, so the component still needs no other stylesheet: collapsed to start, the title and the trip's summary
+    # in its header, a chevron that flips. It opens by itself for a trip in the page's address, #<uid> or .plan().
     return (
         f'<section class="travel-planner" id="{esc(uid)}" data-travel-planner data-src="{esc(src)}" data-map="#{esc(map_id)}" '
         f'aria-labelledby="{esc(uid)}-title">'
+        f'<details class="travel-planner__tab" data-tab><summary class="travel-planner__head">'
         f'<h2 class="travel-planner__title" id="{esc(uid)}-title">{t}</h2>'
+        f'<span class="travel-planner__sum" data-sum></span>'
+        f'<svg class="travel-planner__chevron" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">'
+        f'<path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+        f'</summary><div class="travel-planner__body">'
         f'<p class="travel-planner__lead">{esc(w["lead"])}</p>'
         f'<form class="travel-planner__form" novalidate>'
         f'<div class="travel-planner__ends">{field("from")}'
@@ -96,7 +104,7 @@ def travel_planner_html(uid, map_id, src, title=None, words=None, rules_link='',
         f'<button type="button" class="travel-planner__share" data-share hidden>{esc(w["share"])}</button></div>'
         f'</form>'
         f'<div class="travel-planner__result" aria-live="polite"><p class="travel-planner__none">{esc(w["none"])}</p></div>'
-        f'{links}<div class="travel-planner__words" hidden>{said}</div><noscript><p>{esc(w["noscript"])}</p></noscript></section>')
+        f'{links}</div></details><div class="travel-planner__words" hidden>{said}</div><noscript><p>{esc(w["noscript"])}</p></noscript></section>')
 
 
 def _check(rules, data):
