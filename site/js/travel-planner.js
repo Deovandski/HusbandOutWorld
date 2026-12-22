@@ -80,7 +80,7 @@
       var road = { from: l.from, to: l.to, ids: l.ids, lane: true, nature: l.nature, heading: l.heading, n: g.roads.length };
       g.roads.push(road);
       // each lane ends at an edge of its own (e:whiteland@3): two lanes to the same land past the edge don't meet there,
-      // or a trip could leave the map by one lane and come back by the other (Ganyrami to Sanbi by Whiteland, #NNN)
+      // or a trip could leave the map by one lane and come back by the other (Ganyrami to Sanbi by Whiteland, #525)
       var edge = 'e:' + l.to + '@' + road.n;
       var chain = ['p:' + l.from].concat(l.ids.map(function (c) { return 'c:' + c; }), [edge]);
       for (var i = 1; i < chain.length; i++) link(chain[i - 1], chain[i], road);
