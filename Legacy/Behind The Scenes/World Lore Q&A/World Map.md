@@ -53,7 +53,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M23 | The road south past Sandwich, and where the circles come from | Applied: Triangle to Sandwich, 8 circles; the circles are drawn from world-map.json |
 | M24 | Waterways in deep blue, and the boat lanes from Deltacross to Minala to Fork Point | Applied |
 | M26 | The lands the lanes off the map lead to, and new lanes to Woodland and Sunland | Applied; the new lanes' circle counts are his to rule |
-| M27 | Byblood and Bysun, Sweetlake's two villages by the shore | Applied; the roads are unchanged |
+| M27 | Byblood and Bysun, Sweetlake's two villages by the shore | Applied; Byblood's boat crossing (2 circles) is the AI's drawing, his to rule |
 
 ---
 
@@ -723,3 +723,20 @@ GitHub issue #487, from the Vraki West March campaign's lanes off the map (Vraki
 - The roads: Bysun sits on circle 191, where the boat crossing over the lake (195, 201) meets the land, on the Sundeath to Sweetlake, Sundeath to Blood and Sweetlake to Blood roads. Byblood sits at the edge of circle 216, on the Sweetlake to Blood and Sundeath to Blood roads, where the second lane to Woodland (M26) leaves the road. No road's chain changes: the villages are on roads that already pass them.
 - `content/world-map.json` › lanes: M26's second lane to Woodland now leaves from Byblood (`"from": "byblood"`), the village his answer put there, so its dialog and the Vraki West March route table name it by the village.
 - `decided`: the ruling above. The Vraki West March campaign lists the second lane to Woodland from Byblood.
+
+**Asked** (2026-12-22, in the chat): "1 Byblood has no boat crossing to the islands, Bysun sits on the existing one (195, 201): should Byblood get its own? 2 Should both villages get short roads of their own, like Sandwich and Midridge? 3 Byblood is named for Blood; where does Bysun's name come from? 4 City.md says most people catch Fihi on the Buhraies Plains: should the Tolerideme Sea be a home water (main, full bite rate) rather than "also"?"
+
+**His answer** (2026-12-22, in the chat):
+
+> 1) Yes!
+> 2) No because the villages are right on a circle.
+> 3) Bysun is because of being closer to Sundeath.
+> 4) Yes for Fihi.
+
+**Applied**
+- 1, Byblood's boat crossing: `content/world-map.json` › routes gets **Byblood to Sweetlake**, 2 circles, deep blue across SweetLake, a village road (`"table": "Village roads (2026-12-22)"`), drawn the same way as the crossing by Bysun (195, 201). The new circles are 289 (383, 1526) and 290 (292, 1530), deep blue, west over the open water from Byblood, south of the small island, to the Sweetlake island's east shore, each touching the next; they take the crossing's danger levels (bandits 2, nature 2), and the build works out their Hash band. The count (2) is the AI's drawing and is his to rule. City › Sweetlake › Isekai History: "Byblood has its own boat crossing to the islands, like Bysun."
+- Left for him (in `questions`): the Sweetlake to Blood road still crosses by Bysun (201, 195, 191, 202, 207, 216, 217, 222: 8 circles); by Byblood it would be 290, 289, 216, 217, 222 (5). Whether it should cross by Byblood, or keep both as two roads, is his to rule; no road changes until he does.
+- 2, no village roads: neither village gets a road of its own on land; both sit right on a circle of the roads that pass them (Bysun on 191, Byblood by 216).
+- 3, Bysun's name: City › Sweetlake › Isekai History, in his words with the grammar polished: "at Bysun, which is named so because of being closer to Sundeath".
+- 4, the Fihi: not part of this issue (#487); it belongs with the Fihi's habitats, not this branch.
+- `decided`: the rulings above.
