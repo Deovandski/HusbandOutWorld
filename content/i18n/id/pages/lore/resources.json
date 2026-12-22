@@ -15,6 +15,10 @@
   "en": "Bagarisa Fur Toothbrush",
   "t": "Sikat Gigi Bulu Bagarisa"
  },
+ "03e94974fe71": {
+  "en": "Bait",
+  "t": "Umpan"
+ },
  "040b31cd656b": {
   "en": "The antifreeze gel made with the sap of a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
   "t": "Gel antibeku yang dibuat dengan getah sulur Rakuja (Lihat Flora &gt; Rakuja, dan Rongsokan &amp; Harta &gt; Sulur Rakuja). Sulur itu membuatnya saat merasa dingin, jadi sulur yang ditarik dari air dingin masih menyimpan sedikit."
@@ -55,6 +59,10 @@
   "en": "~5 Pearls",
   "t": "~5 Pearl"
  },
+ "15af714f33bf": {
+  "en": "~8 Pearls for a Tier I dose (See Science - Nari Gels &gt; Rakuja Gel)",
+  "t": "~8 Pearl untuk satu dosis Tingkat I (Lihat Sains - gel nari &gt; Gel Rakuja)"
+ },
  "160cf8514284": {
   "en": "Loose Fost Stone",
   "t": "Batu Fost Lepas"
@@ -70,10 +78,6 @@
  "19ea17b6a2c4": {
   "en": "Jewelry. Sold to jewelers.",
   "t": "Perhiasan. Dijual ke tukang perhiasan."
- },
- "1a2ed0c8f120": {
-  "en": "<strong>Where there's none:</strong> people burn animal-fat torches, though not usually inside homes. Gandew and Sundeath use more torches than anywhere else, because they're far from where fost stones are mined.",
-  "t": "<strong>Di tempat yang tidak ada batunya:</strong> orang membakar obor lemak hewan, meski biasanya tidak di dalam rumah. Gandew dan Sundeath memakai obor lebih banyak daripada tempat lain, karena mereka jauh dari tempat batu fost ditambang."
  },
  "1a4af89b42c1": {
   "en": "Trinkets, or the glass of a hand-made Fost Lamp.",
@@ -259,10 +263,6 @@
   "en": "Writing Stick",
   "t": "Tongkat Tulis"
  },
- "4d80541c1dd4": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. It's lit by the salt and the water together, so a splash of ocean water is the quickest way to get one going, and, like the stone in water, a lit lamp keeps beasts away wherever it's carried.",
-  "t": "Batu fost seukuran kepalan tangan dalam wadah kaca dan kayu dengan bukaan di atasnya. Saat bersentuhan dengan air asin, batu ini menyala lebih terang daripada lilin (lilin tidak dikenal di Vraki, begitu pula lampu minyak). Batunya bertahan sekitar setahun kalau kebanyakan dipakai di malam hari. Lampu fost yang besar dan baru luar biasa terang (seperti ruang praktik dokter gigi) dan bisa seharga segenggam amethyst, harga yang mahal bagi rakyat biasa. Lampu ini dinyalakan oleh garam dan air bersama, jadi sedikit air laut adalah cara tercepat untuk menyalakannya, dan seperti batu di dalam air, lampu yang menyala menjauhkan binatang buas ke mana pun dibawa."
- },
  "4e1b41ea022a": {
   "en": "None. A good story, and worth about nothing.",
   "t": "Tidak ada. Cerita yang bagus, dan nyaris tak bernilai."
@@ -335,10 +335,6 @@
   "en": "Seal Stamp",
   "t": "Cap Segel"
  },
- "59cb822763ff": {
-  "en": "15 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "15 entri lain di halaman ini hanya ada di <button class=\"linklike\" data-go-bts>Di Balik Layar</button>."
- },
  "5b4142dffb38": {
   "en": "A charm against drowning, Freeish folk say.",
   "t": "Jimat penangkal tenggelam, kata orang Freeish."
@@ -355,17 +351,13 @@
   "en": "<strong>Wine/Mead Mug:</strong> gotta be fancy. Wood ~13 Pearls; Bone Wood ~16 Pearls; chitin ~23 Pearls; iron ~29 Pearls; steel ~2 Amethysts; gold ~3 Aquamarines.",
   "t": "<strong>Gelas Anggur/Mead:</strong> harus berkelas. Kayu ~13 Pearl; Bone Wood ~16 Pearl; kitin ~23 Pearl; besi ~29 Pearl; baja ~2 Amethyst; emas ~3 Aquamarine."
  },
- "5d309fe9bcdc": {
-  "en": "It is a nari gel, so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science - Nari Gels).",
-  "t": "Ini gel nari, jadi nelayan tidak membuatnya sendiri: toko gel nari yang membuatnya, lebih murah kalau pelanggan membawa sulurnya (Lihat Sains › gel nari)."
+ "5cb60df4286c": {
+  "en": "Bait. They draw the insect eaters: Hotasol, Karkoi, Trutawa and Rakili.",
+  "t": "Umpan. Ini menarik pemakan serangga: Hotasol, Karkoi, Trutawa, dan Rakili."
  },
  "5d70259efbb0": {
   "en": "Inks/Dyes",
   "t": "Tinta/Pewarna"
- },
- "5e49b52715ce": {
-  "en": "A stone found in the sediment of the Buhraies lake, on the Buhraies Plains, and all the way from Waterfall City to the Sanbi Kingdom. Closer to the ocean, the riverbed lights up where the rocks get too close to salt water. Fauna, and beasts especially, seem to avoid places where it lies underwater.",
-  "t": "Batu yang ditemukan di endapan danau Buhraies, di Buhraies Plains, dan sepanjang jalan dari Waterfall City sampai Kerajaan Sanbi. Makin dekat ke laut, dasar sungai menyala di tempat batu-batunya terlalu dekat dengan air asin. Fauna, dan terutama makhluk buas, tampaknya menghindari tempat-tempat batu ini berada di bawah air."
  },
  "5f5a2affd95f": {
   "en": "A plain piece of charcoal ~0–2 Pearls; a charcoal stick ~7 Pearls; a refined charcoal stick ~30 Pearls",
@@ -398,6 +390,10 @@
  "66777a3566ad": {
   "en": "~10 Pearls a bottle",
   "t": "~10 Pearl sebotol"
+ },
+ "66b67b5ad76f": {
+  "en": "Grubs",
+  "t": "Ulat"
  },
  "680af4953640": {
   "en": "Jewelry, cheap but sellable.",
@@ -435,10 +431,6 @@
   "en": "The rarest find of all: someone's leather purse, lost to the water with the balls still inside.",
   "t": "Temuan paling langka dari semuanya: dompet kulit seseorang, hilang di air dengan bola masih di dalamnya."
  },
- "6e66ce3ceef2": {
-  "en": "53 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "53 entri lain di halaman ini hanya ada di <button class=\"linklike\" data-go-bts>Di Balik Layar</button>."
- },
  "6e97b1eafd0e": {
   "en": "The materials and goods of Vraki, from natural resources like Fost Stone (a stone that lights up in salt water and keeps beasts away) and Bone Wood, to…",
   "t": "Bahan dan barang di Vraki, dari sumber daya alam seperti Fost Stone (batu yang bercahaya di air asin dan mengusir makhluk buas) dan Bone Wood, sampai…"
@@ -458,6 +450,10 @@
  "7414e4da6d8b": {
   "en": "Natural and Crafted Resources (World Lore illustration)",
   "t": "Sumber Daya Alam dan Buatan (ilustrasi Lore Dunia)"
+ },
+ "74f8c555e312": {
+  "en": "55 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "55 entri lagi di halaman ini hanya ada di <button class=\"linklike\" data-go-bts>Di Balik Layar</button>."
  },
  "756046544fb1": {
   "en": "Summary written by AI from the author's notes (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Natural and Crafted Resources.md</a>). <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
@@ -575,10 +571,6 @@
   "en": "Wood People wood is very durable, with a dark red color, and gives off a strong, woody musk when soaked (see <a href=\"/lore/beasts/#wood-people\">Wood People</a>).",
   "t": "Kayu Wood People sangat awet, berwarna merah tua, dan mengeluarkan aroma kayu yang kuat saat basah (lihat <a href=\"/lore/beasts/#wood-people\">Wood People</a>)."
  },
- "923c9200e9e6": {
-  "en": "A Bread Plate (See Bread Plate/Bowl) that ended up in the water instead of with the poor.",
-  "t": "Piring Roti (Lihat Piring/Mangkuk Roti) yang berakhir di air alih-alih sampai ke orang miskin."
- },
  "929e5218c0e2": {
   "en": "Topiela skin (See Fauna &gt; Topiela), tanned and laced with braided rope into a waterproof pouch.",
   "t": "Kulit Topiela (Lihat Fauna › Topiela), disamak dan dijalin dengan tali anyaman menjadi kantong kedap air."
@@ -639,10 +631,6 @@
   "en": "Natural &amp; Crafted Resources · #HusbandOutWorld",
   "t": "Sumber Daya Alam &amp; Buatan · #HusbandOutWorld"
  },
- "9b4f3b06db02": {
-  "en": "54 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "54 entri lain di halaman ini hanya ada di <button class=\"linklike\" data-go-bts>Di Balik Layar</button>."
- },
  "9cb39c0f7a1e": {
   "en": "Half-eaten Fish",
   "t": "Ikan setengah dimakan"
@@ -687,10 +675,6 @@
   "en": "Bone Wood",
   "t": "Bone Wood"
  },
- "a8e2ab930230": {
-  "en": "The antifreeze gel squeezed from a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
-  "t": "Gel antibeku yang diperas dari sulur Rakuja (Lihat Flora › Rakuja, dan Rongsokan &amp; Harta › Sulur Rakuja). Sulur itu membuatnya saat merasakan dingin, jadi sulur yang ditarik dari air dingin masih menyimpan sedikit."
- },
  "a9600f9a93f3": {
   "en": "Everyone buys nari gels (See Science - Nari Gels), so their empty vials end up everywhere, the water included.",
   "t": "Semua orang membeli gel nari (Lihat Sains › gel nari), jadi botol kosongnya berakhir di mana-mana, termasuk di air."
@@ -702,10 +686,6 @@
  "aae8079e464c": {
   "en": "The wood of the Black Sapphire Tree, a rare lone tree found between Flatland and Forway that looks dead and soaks up Soul Energy from its surroundings (see <a href=\"/lore/flora/#black-sapphire-tree\">Black Sapphire Tree</a>). Dark and dense, it keeps Soul Energy from leaking like no other wood, even better than Soul Wood; it's used with nari stones, sigils and Soul Energy containers to keep the Soul Energy from leaking. A single small or medium tree can cost a whole sapphire. Black wood badges are given to city officials, kingdom representatives and embassy representatives.",
   "t": "Kayu dari Black Sapphire Tree, pohon tunggal langka yang ditemukan antara Flatland dan Forway yang tampak mati dan menyerap Energi Jiwa dari sekitarnya (lihat <a href=\"/lore/flora/#black-sapphire-tree\">Black Sapphire Tree</a>). Gelap dan padat, kayu ini mencegah Energi Jiwa bocor seperti tak ada kayu lain, bahkan lebih baik daripada kayu jiwa; kayu ini dipakai bersama batu nari, sigil, dan wadah Energi Jiwa agar Energi Jiwanya tidak bocor. Satu pohon kecil atau sedang bisa seharga satu sapphire. Lencana kayu hitam diberikan kepada pejabat kota, perwakilan kerajaan, dan perwakilan kedutaan."
- },
- "acf2e48ff225": {
-  "en": "~8 Pearls",
-  "t": "~8 Pearl"
  },
  "ad4b77329ac7": {
   "en": "Two lengths of the Wood People's rubbery vine (See Junk &amp; Treasure &gt; Rubbery Vine), braided by hand into a stronger rope. Fishers braid it from vines they pull out of the water.",
@@ -790,6 +770,10 @@
  "bd7eac52298a": {
   "en": "Soul Wood ~22–102 Pearls; Black Wood ~62–158 Pearls (materials and shipping)",
   "t": "kayu jiwa ~22–102 Pearl; Kayu Hitam ~62–158 Pearl (bahan dan pengiriman)"
+ },
+ "bdad70d83119": {
+  "en": "Fat grubs and larvae dug from riverbanks and the forest floor, kept in a jar of wet moss. Sold by the jar in every town, and a forager turns them up on the road.",
+  "t": "Ulat gemuk dan larva yang digali dari tepi sungai dan lantai hutan, disimpan dalam toples berisi lumut basah. Dijual per toples di setiap kota, dan pengumpul hasil hutan menemukannya di jalan."
  },
  "be3b58cc65f3": {
   "en": "Old Boot",
@@ -926,10 +910,6 @@
  "dacd4599988d": {
   "en": "Scraps or bait. Worth very little.",
   "t": "Sisa atau umpan. Nilainya sangat kecil."
- },
- "db530238cd9e": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk.",
-  "t": "Batu fost seukuran kepalan tangan dalam wadah kaca dan kayu dengan bukaan di atasnya. Saat bersentuhan dengan air asin, batu ini menyala lebih terang daripada lilin (lilin tidak dikenal di Vraki, begitu pula lampu minyak). Batunya bertahan sekitar setahun kalau kebanyakan dipakai di malam hari. Lampu fost yang besar dan baru luar biasa terang (seperti ruang praktik dokter gigi) dan bisa seharga segenggam amethyst, harga yang mahal bagi rakyat biasa."
  },
  "df27099ccaf2": {
   "en": "~5 Pearls (soot)",
