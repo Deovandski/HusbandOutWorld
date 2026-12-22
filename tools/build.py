@@ -1111,6 +1111,54 @@ class Page:
         self.noindex = False    # kept out of search engines, the sitemap, llms.txt and the Markdown twins (/debug/)
         self.body_class = ''
 
+LINK_PREVIEW = '/media/link-preview.jpg'
+LINK_PREVIEW_SIZE = (1200, 630)
+
+
+def link_preview_tags():
+    """#513: the shared link's picture (og:image, with its size and alt text) and a large Twitter/X card. Every page gets
+    the same picture, from "link_preview" in content/site.json; tools/i18n.py translates the alt text and points
+    og:url at the translated page, like its canonical link."""
+    lp = CFG.get('link_preview')
+    if not lp:
+        return ''
+    w, h = LINK_PREVIEW_SIZE
+    alt = esc(lp.get('alt', ''))
+    return (f'<meta property="og:image" content="{CFG["base_url"]}{LINK_PREVIEW}">'
+            f'<meta property="og:image:type" content="image/jpeg">'
+            f'<meta property="og:image:width" content="{w}"><meta property="og:image:height" content="{h}">'
+            f'<meta property="og:image:alt" content="{alt}">'
+            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image:alt" content="{alt}">')
+
+
+def write_link_preview(out):
+    """#513: /media/link-preview.jpg, 1200 x 630 and under 300 KB: "picture" scaled to cover the frame (centred), with
+    "emblem" and a soft shadow in the bottom-right corner. Made at every build from Legacy, so a new pick is one line
+    in content/site.json."""
+    lp = CFG.get('link_preview')
+    if not lp:
+        return
+    W, H = LINK_PREVIEW_SIZE
+    pic = Image.open(os.path.join(ROOT, lp['picture'])).convert('RGB')
+    k = max(W / pic.width, H / pic.height)
+    pic = pic.resize((round(pic.width * k), round(pic.height * k)), Image.LANCZOS)
+    x0, y0 = (pic.width - W) // 2, (pic.height - H) // 2
+    img = pic.crop((x0, y0, x0 + W, y0 + H)).convert('RGBA')
+    if lp.get('emblem'):
+        size = 190
+        em = Image.open(os.path.join(ROOT, lp['emblem'])).convert('RGBA').resize((size, size), Image.LANCZOS)
+        x, y = W - size - 26, H - size - 22
+        shadow = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        dark = Image.new('RGBA', (size, size), (0, 0, 0, 255))
+        dark.putalpha(em.split()[3].point(lambda v: int(v * 0.55)))
+        shadow.paste(dark, (x + 4, y + 6), dark)
+        img = Image.alpha_composite(img, shadow.filter(ImageFilter.GaussianBlur(8)))
+        img.alpha_composite(em, (x, y))
+    path = os.path.join(out, LINK_PREVIEW.lstrip('/'))
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    img.convert('RGB').save(path, 'JPEG', quality=82, optimize=True, progressive=True)
+
+
 def listed(p):
     """Pages that search engines, the sitemap, llms.txt, data/pages.json and the Markdown twins list: not the 404 page
     (or other .html files) and not noindex pages like /debug/ ("Stats for nerds", #146)."""
@@ -2589,6 +2637,9 @@ def page_html(p):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(p.desc)}">
 <meta property="og:type" content="{'book' if p.section == 'Light Novel' else 'website'}">
+<meta property="og:url" content="{CFG['base_url']}{p.url}">
+<meta property="og:site_name" content="{esc(CFG['short_title'])}">
+{link_preview_tags()}
 <link rel="canonical" href="{CFG['base_url']}{p.url}">
 {md_link}
 <link rel="icon" href="/media/favicon.png">
@@ -2947,6 +2998,7 @@ def main():
         im.thumbnail((64, 64)); im.save(os.path.join(a.out, 'media', 'favicon.png'))
     except Exception as ex:
         print('favicon failed', ex)
+    write_link_preview(a.out)  # the shared link's picture (#513)
     app = CFG.get('app')
     if app:  # installable app (PWA): manifest, icons, service worker
         pwa.write(a.out, base=BASE, name=app['name'], short_name=app['short_name'], description=app['description'],

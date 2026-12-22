@@ -886,6 +886,12 @@
     {"key": "hoow-trivia", "label": "Trivia", "holds": "best score, games played, questions already seen", "game": true},
     {"key": "hoow-vraki-writing", "label": "Vraki Writing Practice", "holds": "best rating per character or word, Trace or From memory", "game": true}
   ],
+  "link_preview": {
+    "_about": "Link previews (#513): the picture a shared link shows on LinkedIn, WhatsApp, Discord and the like, one for the whole site. tools/build.py (write_link_preview) makes it at every build: 'picture' cropped to 1200 x 630 with 'emblem' in the corner, saved as /media/link-preview.jpg. Public material only (a shared link has no spoiler switch), and Deo's own art, never AI-made. 'alt' is translated with the page.",
+    "picture": "Legacy/Behind The Scenes/Illustrations/World Map/World Map (Final).png",
+    "emblem": "Legacy/Behind The Scenes/Illustrations/Emblems/Forway city emblem.png",
+    "alt": "The world map of #HusbandOutWorld, with the Four Kingdoms and Forway, and the Forway city emblem in the corner"
+  },
   "loader": {
     "_about": "The loading screen (#149): the Forway city emblem (Legacy/Behind The Scenes/Illustrations/Emblems), the same picture as the menu's logo, turning slowly under a speech bubble. A tiny timehunk is the smallest unit of time in the Vraki UOM (World Calendar & UOM.xlsx, about 11.25 minutes), so it stands in for \"a sec\". To use a pixel-art sprite instead (like Peeta on deovandski.com), drop \"image\" and give 32 x 32 \"shapes\" (see pixel_loader_html() in tools/build.py).",
     "text": "Please wait a tiny timehunk",
