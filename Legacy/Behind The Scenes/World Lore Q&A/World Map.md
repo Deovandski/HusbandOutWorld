@@ -58,7 +58,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M28 | Three new roads: Saltwater to circle 193, Ganyrami Bay to Sanbi by sea, and Sundeath to Midridge | Applied; counts confirmed. The follow-up's sea roads from Ganyrami and Cliffbay are the AI's drawing, his to rule |
 | M29 | The desert's edge, and the Cliffbay roads confirmed | Applied |
 | M30 | A lake route from circle 35 to circle 36 over the Tolerideme Sea | Applied; the circles (324 to 328) and the count are the AI's drawing, his to rule |
-| M31 | The southern sea lanes cleaned up, the north coast lane, and sea and lake routes told apart | Applied; the new circles' spots (329 to 344) and 319's new spot are the AI's drawing, his to move |
+| M31 | The southern sea lanes cleaned up, the north coast lane, and sea, lake and swamp routes told apart | Applied; the new circles' spots (329 to 344) and 319's new spot are the AI's drawing, his to move |
 
 ---
 
@@ -902,3 +902,16 @@ and to the five picks:
 - The travel planner says "by sea" or "by lake or river" for each leg and counts the two apart.
 - Villages.md: the lane calls at Winga Beak and Northpoint, and ends at Fastwater.
 - `decided`: his request and answers. The new circles' spots and 319's new spot are the AI's drawing and his to move, in `questions`.
+
+**Follow-up: the Cruro swamps** (2026-12-22, in the chat). The AI noted that the Cruro swamps are fresh water, so their boat circles would roll Lakes & Rivers instead of the West March's Cruro Swamps & Sanbi Coast table, and asked whether they should keep their own. His answers, word for word:
+> Keep the swamp table
+
+and right after:
+> I'd say can you paint the swamp circles with its own colors? Like a deep green?
+
+**Applied**
+- A new look, deep green (#1d6b34, numbers #3fbf5f), on the 11 boat circles in the Cruro Swamps water region (F4): 29, 44, 57, 66, 70, 74, 75, 79, 83 and 89, and 22 on Tastyleaf to Hifuna, read by its nearest water. Fost Run (F3), from Sanbi up to Waterfall, stays teal.
+- `zones`: "swamps" (those 11 circles), whose West March table is Cruro Swamps & Sanbi Coast; they leave "lakes-rivers".
+- Each road's "On the map" words say where it turns deep green: Sanbi to Cruro, Waterfall to Cruro, Cruro to Tastyleaf and Tastyleaf to Hifuna.
+- The travel planner says "through the swamps" for those circles.
+

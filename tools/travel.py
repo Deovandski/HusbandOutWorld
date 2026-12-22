@@ -37,7 +37,7 @@ WORDS = {
     'no_way': 'No road or lane joins these two places.',
     'circles': 'circles', 'circle': 'circle', 'days': 'days', 'day': 'day', 'nights': 'nights', 'night': 'night',
     'total': 'Total', 'fares': 'Fares', 'escort': 'Escort', 'inns': 'Road inns', 'upkeep': 'Egua upkeep', 'food_cost': 'Food',
-    'ferry': 'Ferry', 'stops': 'The way', 'by_boat': 'by boat', 'by_sea': 'by sea', 'by_lake': 'by lake or river', 'by_land': 'by land', 'main_road': 'main road',
+    'ferry': 'Ferry', 'stops': 'The way', 'by_boat': 'by boat', 'by_sea': 'by sea', 'by_lake': 'by lake or river', 'by_swamp': 'through the swamps', 'by_land': 'by land', 'main_road': 'main road',
     'off_road': 'Off the road', 'km': 'Km', 'edge': 'past the map\'s edge', 'beyond': 'Beyond the map\'s edge: no one has counted the way.',
     'danger': 'On the way', 'bandits': 'Bandits', 'nature': 'Nature', 'hash': 'Hash', 'band': 'band',
     'levels': {'1': 'Low', '2': 'Watch out', '3': 'High'},
@@ -55,7 +55,7 @@ def travel_planner_html(uid, map_id, src, title=None, words=None, rules_link='',
     reach them."""
     w = dict(WORDS, **(words or {}))
     script_words = ('circles', 'circle', 'days', 'day', 'nights', 'night', 'total', 'fares', 'escort', 'inns', 'upkeep',
-                    'food_cost', 'ferry', 'stops', 'by_boat', 'by_sea', 'by_lake', 'by_land', 'main_road', 'off_road', 'km', 'edge', 'beyond',
+                    'food_cost', 'ferry', 'stops', 'by_boat', 'by_sea', 'by_lake', 'by_swamp', 'by_land', 'main_road', 'off_road', 'km', 'edge', 'beyond',
                     'danger', 'bandits', 'nature', 'hash', 'band', 'inn_at', 'proposed', 'free', 'pearls', 'pearl', 'each',
                     'party', 'water_walk', 'wagon', 'walk_free', 'hours', 'up', 'down', 'none', 'no_way', 'spot', 'picking', 'pick', 'copied', 'share')
     # the words the script writes with, as text in the page (so the site's translations reach them), never shown
@@ -149,7 +149,7 @@ def published(rules, data, levels):
     circ_lv = levels.get('circles', {})
     place_lv = levels.get('places', {})
     # by boat: deep blue at sea, teal on a lake or a river (World Lore Q&A › World Map, M31)
-    water = {'deep blue': 'sea', 'teal': 'lake'}
+    water = {'deep blue': 'sea', 'teal': 'lake', 'deep green': 'swamp'}
     circles = []
     for c in data['circles']:
         if c['id'] not in on_road:
@@ -189,7 +189,7 @@ def published(rules, data, levels):
     out = {'_about': rules['_about'] + [
         'Published by the build (tools/travel.py) from content/travel.json and content/world-map.json. "map": the size of the '
         'map in pixels and its scale. "places", "circles", "routes" and "lanes" are the map file\'s, cut to what the planner '
-        'needs: a circle\'s "water" marks a circle travelled by boat: "sea" (deep blue) or "lake" (teal, a lake or a river); "d" is [bandits, nature, Hash band] (0 for '
+        'needs: a circle\'s "water" marks a circle travelled by boat: "sea" (deep blue), "lake" (teal, a lake or a river) or "swamp" (deep green, the Cruro swamps); "d" is [bandits, nature, Hash band] (0 for '
         'none); a route\'s "main" marks a main road. "road_inns" are the road inns the World Lore names, by their nearest circle.']}
     out.update({k: v for k, v in rules.items() if k != '_about'})
     out['map'] = {'w': data['size'][0], 'h': data['size'][1], 'km_per_px': (data.get('scale') or {}).get('km_per_px', 1.5)}
