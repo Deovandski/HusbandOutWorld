@@ -1,0 +1,518 @@
+{
+ "0265a28be8ae": {
+  "en": "languages",
+  "t": "langues"
+ },
+ "02729f751764": {
+  "en": "Legacy/ holds the author's files and the website only reads them. A correction for the website goes in content/fixes.json, so the notes stay his.",
+  "t": "Legacy/ contient les fichiers de l'auteur, et le site ne fait que les lire. Une correction pour le site va dans content/fixes.json, pour que les notes restent les siennes."
+ },
+ "02f1600bbe43": {
+  "en": "Its roads and waters",
+  "t": "Ses routes et ses eaux"
+ },
+ "03304bfc14dd": {
+  "en": "A new need on another site is a new option here, never a second copy of the gadget there, so they all stay the same.",
+  "t": "Un nouveau besoin sur un autre site devient une nouvelle option ici, jamais une deuxième copie du gadget là-bas, pour qu'ils restent tous identiques."
+ },
+ "033da0c84a8e": {
+  "en": "Its script and styles",
+  "t": "Son script et ses styles"
+ },
+ "0366b4f335f9": {
+  "en": "the Story Chronology, the birthdays, the lore and the novels",
+  "t": "la Story Chronology, les anniversaires, l'univers et les romans"
+ },
+ "094090718404": {
+  "en": "Choice: ",
+  "t": "Choix :"
+ },
+ "0ab1dd8aab17": {
+  "en": "The Vraki date",
+  "t": "La date vraki"
+ },
+ "0ca934e4b7af": {
+  "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
+  "t": "<code translate=\"no\">h</code> est un hash fixe de 32 bits du numéro de la semaine, ramené entre 0 et 1. Les mêmes étapes sont dans le build et dans le script du panneau, et <a href=\"/data/castle-mood.json\">castle-mood.json</a> les contient avec des exemples détaillés, pour qu'un jeu puisse afficher la même humeur."
+ },
+ "0f2cb58d817a": {
+  "en": "The Vraki week",
+  "t": "La semaine vraki"
+ },
+ "13a11f615f10": {
+  "en": "Bad Mood or Furious",
+  "t": "Mauvaise humeur ou Furieux"
+ },
+ "15ccbd3af3a1": {
+  "en": "in a browser, or installed as an app",
+  "t": "dans un navigateur, ou installé comme application"
+ },
+ "1624c48f66ac": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
+  "t": "Rien n'est tapé dans le calendrier : le build rassemble chaque date à chaque build. Les mois, leur durée et les jours de la semaine viennent du tableur World Calendar, le même tableur avec lequel L'humeur du château fait ses calculs."
+ },
+ "19b6251f5125": {
+  "en": "Nothing translated twice",
+  "t": "Rien de traduit deux fois"
+ },
+ "1d4b0d7039db": {
+  "en": "one piece of HTML",
+  "t": "un seul morceau de HTML"
+ },
+ "20d3af378790": {
+  "en": "From your clock to a half timehunk",
+  "t": "De ton horloge à un demi-timehunk"
+ },
+ "218f37ac7c7d": {
+  "en": "Under the hood",
+  "t": "Sous le capot"
+ },
+ "21c19a46c704": {
+  "en": "pages in English",
+  "t": "pages en anglais"
+ },
+ "264c21d963aa": {
+  "en": "Names by sound",
+  "t": "Les noms par le son"
+ },
+ "28a08e3fd6ec": {
+  "en": "Cut into pieces",
+  "t": "Découpée en morceaux"
+ },
+ "2bbcbca0fd74": {
+  "en": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
+  "t": "C'est dans le fichier de la carte que chaque point est suivi. Le build publie la carte finie et les mêmes données sous /data/, et le jeu et la campagne les lisent de là, si bien qu'une route change à un seul endroit et partout à la fois. Les nombres de cercles des routes, c'est l'auteur qui en décide."
+ },
+ "2c99ddb3731d": {
+  "en": "the novels, the lore and the art, in Legacy/",
+  "t": "les romans, l'univers et les illustrations, dans Legacy/"
+ },
+ "2f1498745e2b": {
+  "en": "This site",
+  "t": "Ce site"
+ },
+ "2f4540b8e60d": {
+  "en": "what everyone sees",
+  "t": "ce que tout le monde voit"
+ },
+ "320110ca7070": {
+  "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
+  "t": "Tout ce qui est affiché à plus d'un endroit vient d'une seule source et n'est jamais collé deux fois : le roman, l'univers, le glossaire, la recherche, les copies en Markdown et les traductions sont tous construits à partir des mêmes fichiers."
+ },
+ "33c93b0fe80c": {
+  "en": "so a mood builds and lingers for a few days",
+  "t": "pour qu'une humeur monte et s'attarde quelques jours"
+ },
+ "38efd2acf825": {
+  "en": "Saved to: ",
+  "t": "Enregistré dans :"
+ },
+ "3b50aad9dd12": {
+  "en": "GitHub Pages",
+  "t": "GitHub Pages"
+ },
+ "3bc3f433611b": {
+  "en": "The Time Keeper",
+  "t": "Le garde-temps"
+ },
+ "3bf7325aef8e": {
+  "en": "The finished gadget",
+  "t": "Le gadget fini"
+ },
+ "3ff98aa64ca7": {
+  "en": "The build",
+  "t": "Le build"
+ },
+ "444413d9b07f": {
+  "en": "every key listed in the privacy policy",
+  "t": "chaque clé est listée dans la politique de confidentialité"
+ },
+ "4c8f23bbbd6e": {
+  "en": "The translation store",
+  "t": "Le stock de traductions"
+ },
+ "4fc22d61e228": {
+  "en": "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers.",
+  "t": "Le site peut raccourcir, réorganiser ou étiqueter l'univers, mais chaque fait vient des fichiers de l'auteur ou de ses réponses."
+ },
+ "52ca2dd117e5": {
+  "en": "Today's date in UTC",
+  "t": "La date du jour en UTC"
+ },
+ "536680efc51f": {
+  "en": "An English page",
+  "t": "Une page en anglais"
+ },
+ "5397e0583f14": {
+  "en": "Yes",
+  "t": "Oui"
+ },
+ "5534df930aa9": {
+  "en": "Never a copy",
+  "t": "Jamais une copie"
+ },
+ "578d35f4e3b4": {
+  "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
+  "t": "Public, c'est ce que montrait l'ancien blog, plus toute entrée à laquelle l'auteur a donné une Website Description. Les coulisses ajoutent ses notes complètes, avec spoilers, et se trouvent derrière l'interrupteur en haut de chaque page. Ce sont deux vues de la même note, jamais deux copies."
+ },
+ "592405ccd13f": {
+  "en": "an hour and a half each",
+  "t": "une heure et demie chacun"
+ },
+ "59f31d3d71d8": {
+  "en": "It lingers",
+  "t": "Elle s'attarde"
+ },
+ "5b75ee62a416": {
+  "en": "Who reads it?",
+  "t": "Qui le lit ?"
+ },
+ "60e136b4d43d": {
+  "en": "Vraki West March",
+  "t": "Vraki West March"
+ },
+ "61b4210404f4": {
+  "en": "How a page reaches another language",
+  "t": "Comment une page arrive dans une autre langue"
+ },
+ "6315ef1208bf": {
+  "en": "1 to 3",
+  "t": "1 à 3"
+ },
+ "63816cd13de3": {
+  "en": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood.",
+  "t": "Le panneau en bas à gauche est le tableau tenu au village de Bahyum. Il ne se sert que de la date, donc tout le monde voit la même humeur le même jour, où qu'il soit, et elle change à minuit UTC. Rien n'est aléatoire : le même jour a toujours la même humeur."
+ },
+ "641b3d449f58": {
+  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "La Carte du monde interactive, le garde-temps et L'humeur du château aujourd'hui sont chacun publiés sous /data/ dans chaque langue, avec une page d'exemple dépouillée. Un autre site charge le script et les styles, écrit une balise, et obtient le même gadget."
+ },
+ "66d55b75e16f": {
+  "en": "behind the spoiler switch",
+  "t": "derrière l'interrupteur des spoilers"
+ },
+ "67d78c5893dc": {
+  "en": "Ease into the next week",
+  "t": "Glisser vers la semaine suivante"
+ },
+ "6d66a21a731e": {
+  "en": "Your device's clock",
+  "t": "L'horloge de ton appareil"
+ },
+ "6dffa3d3e1de": {
+  "en": "Which band?",
+  "t": "Quel niveau ?"
+ },
+ "71d4065349c4": {
+  "en": "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at.",
+  "t": "Décision de Deovandski (#464) : c'est la date, et non le lecteur, qui décide de l'humeur, donc la jauge est la même où qu'on la regarde."
+ },
+ "72578174293e": {
+  "en": "One note, two views",
+  "t": "Une note, deux vues"
+ },
+ "799e08fa8df7": {
+  "en": "Tech Specs · #HusbandOutWorld",
+  "t": "Fiche technique · #HusbandOutWorld"
+ },
+ "7a5bb06500b2": {
+  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
+  "t": "Comment ce site est assemblé : d'où viennent ses mots, comment fonctionnent les deux couches et les traductions, et comment les gadgets de chaque page (le garde-temps et L'humeur du château aujourd'hui) savent quoi afficher. Les organigrammes d'abord, les mots ensuite."
+ },
+ "7cdb69706e73": {
+  "en": "Deovandski writes",
+  "t": "Deovandski écrit"
+ },
+ "7ced89cb3284": {
+  "en": "Public and Behind The Scenes",
+  "t": "Public et Les coulisses"
+ },
+ "7d0f89e685fe": {
+  "en": "Good Mood, Restless or Moody",
+  "t": "Bonne humeur, Agité ou Lunatique"
+ },
+ "7ec42b5750e8": {
+  "en": "in the author's own words",
+  "t": "dans les mots de l'auteur"
+ },
+ "7f277bbf89c4": {
+  "en": "on the author's own Time Keeper",
+  "t": "sur le garde-temps de l'auteur"
+ },
+ "80528fcb25b0": {
+  "en": "every place, road circle, route and label",
+  "t": "chaque lieu, cercle de route, itinéraire et étiquette"
+ },
+ "816c52fd2bdd": {
+  "en": "No",
+  "t": "Non"
+ },
+ "82d0fd3b0c49": {
+  "en": "Minutes since 6am",
+  "t": "Minutes depuis 6 h"
+ },
+ "837f88c28d3f": {
+  "en": "English never waits",
+  "t": "L'anglais n'attend jamais"
+ },
+ "85580a1d0c1a": {
+  "en": "not your clock or your time zone",
+  "t": "pas ton horloge ni ton fuseau horaire"
+ },
+ "8636deb37fc5": {
+  "en": "The same for everyone",
+  "t": "La même pour tout le monde"
+ },
+ "86f428c90934": {
+  "en": "a static website",
+  "t": "un site statique"
+ },
+ "8753ff4bd858": {
+  "en": "A new or changed piece shows in English on the translated pages until the next batch, so a change to the English is never held back.",
+  "t": "Un morceau nouveau ou modifié s'affiche en anglais sur les pages traduites jusqu'au lot suivant, pour qu'une modification de l'anglais ne soit jamais retardée."
+ },
+ "87614b5306a3": {
+  "en": "The map file",
+  "t": "Le fichier de la carte"
+ },
+ "881e7431f916": {
+  "en": "Pull request",
+  "t": "Pull request"
+ },
+ "8a98d314cbaa": {
+  "en": "The big picture",
+  "t": "Vue d'ensemble"
+ },
+ "8ad8302d110b": {
+  "en": "Translations",
+  "t": "Traductions"
+ },
+ "8f6061d86493": {
+  "en": "From the author's notes to your screen",
+  "t": "Des notes de l'auteur à ton écran"
+ },
+ "95354975d161": {
+  "en": "each paragraph, heading or button, named by a hash of its English",
+  "t": "chaque paragraphe, titre ou bouton, nommé d'après un hash de son anglais"
+ },
+ "968030ff101e": {
+  "en": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28",
+  "t": "2019 correspond à 1093 A.G., aligné jour par jour ; le 29 février compte comme le 28 février"
+ },
+ "9694acc4be40": {
+  "en": "Was it public on the old blog, or does it have a Website Description?",
+  "t": "Était-elle publique sur l'ancien blog, ou a-t-elle une Website Description ?"
+ },
+ "99229c8771ad": {
+  "en": "Translated ahead of time",
+  "t": "Traduite à l'avance"
+ },
+ "99560da1c3d2": {
+  "en": "reads them and writes every page",
+  "t": "les lit et écrit chaque page"
+ },
+ "9ae489d58c3a": {
+  "en": "shows one view or both",
+  "t": "affiche une vue ou les deux"
+ },
+ "9b164ce1904f": {
+  "en": "Your choices",
+  "t": "Tes choix"
+ },
+ "9babe285a49f": {
+  "en": "One lit up",
+  "t": "Un seul allumé"
+ },
+ "9bb44aa2c263": {
+  "en": "One source",
+  "t": "Une seule source"
+ },
+ "9c3a7e63722a": {
+  "en": "in each language",
+  "t": "dans chaque langue"
+ },
+ "a05fb425e0f0": {
+  "en": "the switch, the language, game scores, the map's layers",
+  "t": "l'interrupteur, la langue, les scores des jeux, les calques de la carte"
+ },
+ "a2d26e9c6fbd": {
+  "en": "with the author's own line and a link back",
+  "t": "avec la ligne de l'auteur et un lien retour"
+ },
+ "a50f03efb42b": {
+  "en": "Every date found",
+  "t": "Chaque date trouvée"
+ },
+ "a6b56d6740f1": {
+  "en": "The author's files",
+  "t": "Les fichiers de l'auteur"
+ },
+ "a92045c202a6": {
+  "en": "The originals stay as written",
+  "t": "Les originaux restent tels quels"
+ },
+ "b432e84d7b74": {
+  "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
+  "t": "Tout ce qui est sur ce site est construit à partir des originaux de l'auteur dans le dépôt : les romans, les notes de l'Univers, les tableurs et les illustrations. Le build les transforme en pages, et GitHub Pages les sert comme de simples fichiers. Il n'y a ni base de données ni code qui tourne sur un serveur derrière le site."
+ },
+ "b58d4a22ec44": {
+  "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
+  "t": "Tu veux les chiffres en direct de ce build précis (commit, nombre de pages, avancement des traductions, caractéristiques de ton navigateur) ? C'est dans <a href=\"/debug/\">Statistiques pour les geeks</a>. Cette page-ci, c'est le pourquoi. L'autre, c'est le quoi."
+ },
+ "b6bc0d876b0e": {
+  "en": "Gadgets on other sites",
+  "t": "Gadgets sur d'autres sites"
+ },
+ "b8d3b9b2301e": {
+  "en": "Its travel map",
+  "t": "Sa carte de voyage"
+ },
+ "bbbb14e2e1c3": {
+  "en": "a month and a day, or a year",
+  "t": "un mois et un jour, ou une année"
+ },
+ "be5410b4fab4": {
+  "en": "One map, three projects",
+  "t": "Une carte, trois projets"
+ },
+ "c015c4e85c71": {
+  "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
+  "t": "Les noms propres de la série s'écrivent selon leur son dans chaque écriture, jamais traduits, pour qu'un lecteur puisse les prononcer ; les noms faits de mots anglais ordinaires sont traduits."
+ },
+ "c1e1753cc8d4": {
+  "en": "the source",
+  "t": "la source"
+ },
+ "c35864af007c": {
+  "en": "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading).",
+  "t": "L'Arc #5 dit que l'humeur du château était montée au maximum quelques jours avant, et n'était pas redescendue ; glisser d'une semaine à l'autre permet à une mauvaise humeur de durer quelques jours (notre lecture)."
+ },
+ "c4fc66de0eec": {
+  "en": "The Vraki Calendar",
+  "t": "Le Calendrier Vraki"
+ },
+ "c639fabbc0de": {
+  "en": "road circles",
+  "t": "cercles de route"
+ },
+ "c6f57b450bc3": {
+  "en": "no cookies, no analytics, no ads",
+  "t": "pas de cookies, pas de statistiques, pas de publicités"
+ },
+ "c81bc3cc80d9": {
+  "en": "when the first half timehunk begins",
+  "t": "quand commence le premier demi-timehunk"
+ },
+ "c8c01815f1a1": {
+  "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
+  "t": "La montre de poche en bas à droite suit ta propre horloge, et t'indique donc l'heure de la journée en demi-timehunks. Elle lit l'horloge et rien d'autre : rien n'est enregistré et rien n'est envoyé. Les noms, les heures et les couleurs viennent du tableur World Calendar de l'auteur ; la montre est son dessin, avec seulement le demi-timehunk actuel allumé."
+ },
+ "c8e0921fc60a": {
+  "en": "the Good Mood Inn is shut",
+  "t": "l'Auberge de la Bonne Humeur est fermée"
+ },
+ "ce071ebc13aa": {
+  "en": "cookies, analytics and ads",
+  "t": "cookies, statistiques et publicités"
+ },
+ "ce741c5d9416": {
+  "en": "One tag",
+  "t": "Une balise"
+ },
+ "cf01481f626d": {
+  "en": "Privacy",
+  "t": "Confidentialité"
+ },
+ "d07e4a7f056e": {
+  "en": "The same page",
+  "t": "La même page"
+ },
+ "d1f54ba162f5": {
+  "en": "On its day",
+  "t": "À son jour"
+ },
+ "d21e24c3e494": {
+  "en": "Sixteen half timehunks",
+  "t": "Seize demi-timehunks"
+ },
+ "d2696637bea7": {
+  "en": "Nothing sent anywhere",
+  "t": "Rien n'est envoyé nulle part"
+ },
+ "d2ab26cbbde3": {
+  "en": "on Deovandski.com, Sinoi the Fisherman or Vraki West March",
+  "t": "sur Deovandski.com, Sinoi the Fisherman ou Vraki West March"
+ },
+ "d4231bb27ecd": {
+  "en": "The Interactive World Map",
+  "t": "La Carte du monde interactive"
+ },
+ "d489a657688d": {
+  "en": "English that doesn't change keeps its hash, so a piece is translated once.",
+  "t": "L'anglais qui ne change pas garde son hash, donc un morceau n'est traduit qu'une fois."
+ },
+ "d57aa624207f": {
+  "en": "draws the layers and works out the Hash bands",
+  "t": "dessine les calques et calcule les bandes Hash"
+ },
+ "d783b5281af7": {
+  "en": "the build runs on every change",
+  "t": "le build tourne à chaque modification"
+ },
+ "de46e9a3f08b": {
+  "en": "One tag on another site",
+  "t": "Une balise sur un autre site"
+ },
+ "dea977090f25": {
+  "en": "gadgets other sites can use",
+  "t": "gadgets que d'autres sites peuvent utiliser"
+ },
+ "e1ce7804b181": {
+  "en": "Never invented",
+  "t": "Jamais inventé"
+ },
+ "e4dd65ffb7e6": {
+  "en": "each week of five days gets a fixed value from its number",
+  "t": "chaque semaine de cinq jours reçoit une valeur fixe tirée de son numéro"
+ },
+ "ed9e45a6370f": {
+  "en": "by Claude, in batches",
+  "t": "par Claude, par lots"
+ },
+ "edb70bb0e364": {
+  "en": "places on the map",
+  "t": "lieux sur la carte"
+ },
+ "ef0410d3a8f3": {
+  "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
+  "t": "Le site garde quelques choix dans ton navigateur, et des copies des pages que tu ouvres pour fonctionner hors ligne, et rien d'autre. GitHub, qui l'héberge, voit ton adresse IP quand il t'envoie une page. Les gadgets lisent l'horloge ou la date de ton appareil et n'enregistrent rien. Chaque clé que le site enregistre est nommée dans la <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">politique de confidentialité</a>, et le build s'arrête s'il en manque une."
+ },
+ "f010a59eb667": {
+  "en": "What stays on your device",
+  "t": "Ce qui reste sur ton appareil"
+ },
+ "f2a5877d8cd0": {
+  "en": "4 or 5",
+  "t": "4 ou 5"
+ },
+ "f33cea5d9e28": {
+  "en": "Where the calendar's dates come from",
+  "t": "D'où viennent les dates du calendrier"
+ },
+ "f594f30ef172": {
+  "en": "Your browser's local storage",
+  "t": "Le stockage local de ton navigateur"
+ },
+ "f6b4863031e0": {
+  "en": "The switch at the top",
+  "t": "L'interrupteur en haut"
+ },
+ "f7148a1c3c78": {
+  "en": "From today's date to the castle's mood",
+  "t": "De la date du jour à l'humeur du château"
+ },
+ "ff8e6b923496": {
+  "en": "A World Lore note",
+  "t": "Une note de l'Univers"
+ }
+}

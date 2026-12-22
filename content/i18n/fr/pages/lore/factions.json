@@ -7,6 +7,10 @@
   "en": "Red Wingas insignia: a red parrot head with a white face in a circle with a red border.",
   "t": "Insigne des Red Wingas : une tête de perroquet rouge à la face blanche dans un cercle au bord rouge."
  },
+ "071ab46330a1": {
+  "en": "PPs insignia, the official one: three white lines meeting in a Y, with a short line rising between its arms.",
+  "t": "Insigne des PPs, l'officiel : trois lignes blanches qui se rejoignent en Y, avec une courte ligne qui monte entre ses branches."
+ },
  "0bf8ab96fc36": {
   "en": "<strong>Identification:</strong> a Magina petal hidden in their clothes.",
   "t": "<strong>Signe de reconnaissance :</strong> un pétale de Magina caché dans leurs vêtements."
@@ -14,18 +18,6 @@
  "0c167c2439bd": {
   "en": "<strong>Members:</strong> a handful of Forway City officials, plus some Black Sapphire adventurers.",
   "t": "<strong>Membres :</strong> une poignée d'officiels de Forway City, plus quelques aventuriers Black Sapphire."
- },
- "0d17316c155d": {
-  "en": "<strong>Area of operation:</strong> local, depending on the impersonating group.",
-  "t": "<strong>Zone d'opération :</strong> locale, selon le groupe usurpateur."
- },
- "15399877b1e2": {
-  "en": "Hidden Sorenos",
-  "t": "Hidden Sorenos"
- },
- "1794ef59de36": {
-  "en": "<strong>Area of operation:</strong> from Forway throughout the rest of the kingdoms, through their agents.",
-  "t": "<strong>Zone d'opération :</strong> de Forway à tout le reste des royaumes, par l'intermédiaire de leurs agents."
  },
  "18a547d903bd": {
   "en": "To most people, they're an urban legend. The core members are few and far between, but they still have pull through the Forway ranks. If you're under their gaze, you can disappear without a trace and never be seen again. Some of what people blame on them is true; some is wrongly pinned on them.",
@@ -55,10 +47,6 @@
   "en": "Created by \"the boss\": see Kozaku Forway.",
   "t": "Créé par « le patron » : voir Kozaku Forway."
  },
- "20bc2f195116": {
-  "en": "<strong>Area of operation:</strong> between Forway City and the Sanbi Kingdom, mostly attacking specific travelers, but sometimes looting houses when the chance arises.",
-  "t": "<strong>Zone d'opération :</strong> entre Forway City et le Royaume de Sanbi ; ils attaquent surtout des voyageurs précis, mais pillent parfois des maisons quand l'occasion se présente."
- },
  "20e4ecb55e72": {
   "en": "Their name is kind of known more for being a secret society of sorts rather than a faction. Interestingly enough, nobody knows why they are on this list, as no average citizen seems to have crossed paths with them. Still, apparently, they piss off Forway officials so much their insignia is permanently plastered on “TOP WANTED. “ Well—some scholars assume they are behind the worst gossip, which sometimes are actual truths shared about specific individuals.",
   "t": "Leur nom est plutôt connu comme celui d'une sorte de société secrète que d'une faction. Curieusement, personne ne sait pourquoi ils figurent sur cette liste, car aucun citoyen ordinaire ne semble les avoir jamais croisés. Pourtant, apparemment, ils énervent tellement les responsables de Forway que leur insigne est placardé en permanence sous « LES PLUS RECHERCHÉS. » Eh bien—certains érudits supposent qu'ils sont derrière les pires ragots, qui sont parfois de véritables vérités partagées sur des individus précis."
@@ -66,6 +54,14 @@
  "226ef32a6e74": {
   "en": "Public text: factions.md",
   "t": "Texte public : factions.md"
+ },
+ "242a7b0bb120": {
+  "en": "<strong>Area of operation:</strong> all regions, since Sapphires are accepted everywhere. On the map, a small presence in Old Fuhrair, Fuhrair, Flatland and Forway.",
+  "t": "<strong>Zone d'opération :</strong> toutes les régions, puisque les Sapphires sont acceptés partout. Sur la carte, une petite présence à Old Fuhrair, Fuhrair, Flatland et Forway."
+ },
+ "24962549eda2": {
+  "en": "A group of ex-adventurers who fell from grace after growing discontent with the predatory revival fees from the Adventurer’s guild. They turned into banditry, explicitly aiming to steal money from Forway treasuries. That promise led them to grow in size to a formidable scale. Most of their actions have been thwarted, and the faction’s HQ taken over by Forway, but whenever you chop down a tree, another sprouts somewhere else. The main reason they have been on Forway’s kill-on-sight list was their successful robbery of three nari stone caches which market price would put it at tens of Sapphires—they did recover part of it after identifying one of the stealers after he hurt himself opening the vault, and bleed on the floor. Forway suspects they are still in the tens of members, and because there must be some adventurers amongst their ranks, exterminating them is proving impossible due to them spying on other adventurers taking quests.",
+  "t": "Un groupe d'anciens aventuriers tombés en disgrâce après avoir accumulé du mécontentement envers les frais de réanimation abusifs de la guilde des aventuriers. Ils se sont tournés vers le banditisme, avec pour but avoué de voler l'argent des trésors de Forway. Cette promesse les a fait grossir jusqu'à une taille redoutable. La plupart de leurs actions ont été déjouées, et le QG de la faction a été pris par Forway, mais quand tu abats un arbre, un autre pousse ailleurs. La principale raison pour laquelle ils figurent sur la liste de Forway des gens à abattre à vue, c'est le vol réussi de trois réserves de pierres nari dont le prix sur le marché s'élèverait à des dizaines de Sapphires ; on en a récupéré une partie après avoir identifié l'un des voleurs, qui s'était blessé en ouvrant le coffre et avait saigné par terre. Forway pense qu'ils sont encore quelques dizaines de membres, et comme il doit y avoir des aventuriers dans leurs rangs, les exterminer s'avère impossible, car ils espionnent les autres aventuriers qui prennent des quêtes."
  },
  "30f603fa8426": {
   "en": "Keep track of your surroundings at all times.",
@@ -111,9 +107,13 @@
   "en": "Three small bandit groups in Triangle City joined forces to control the city from the shadows, which worked, given the city's shady past. They're few compared to the city's size, but they work hand in hand with city officials to keep as tight a grip as possible on people's opinions and actions.",
   "t": "Trois petits groupes de bandits de Triangle City ont uni leurs forces pour contrôler la ville dans l'ombre, ce qui a marché, vu le passé louche de la ville. Ils sont peu nombreux par rapport à la taille de la ville, mais ils travaillent main dans la main avec les officiels de la ville pour garder la plus forte emprise possible sur les opinions et les actes des gens."
  },
- "4935a261b954": {
-  "en": "<strong>Area of operation:</strong> all over, seeking out injustices and solving them with their bare fists.",
-  "t": "<strong>Zone d'opération :</strong> partout, à la recherche d'injustices qu'ils règlent à mains nues."
+ "481be93e464d": {
+  "en": "The PPs, once Pussy Power, went through a rebranding, a mix of politics and drama, after the infighting got really big; Pussy Power belongs to the old name. The insignia above is the official one. Their old insignia, below, is from when they were at their peak size, before the infighting got really big.",
+  "t": "Les PPs, autrefois Pussy Power, ont changé d'image, un mélange de politique et de drame, après que les querelles internes ont pris une ampleur énorme ; Pussy Power, c'est l'ancien nom. L'insigne ci-dessus est l'officiel. Leur ancien insigne, ci-dessous, date de l'époque où elles étaient à leur effectif maximal, avant que les querelles internes ne prennent une ampleur énorme."
+ },
+ "487822e09982": {
+  "en": "<strong>Area of operation:</strong> all over, seeking out injustices and solving them with their bare fists. On the map, the whole south, Sundeath included, and into Forway.",
+  "t": "<strong>Zone d'opération :</strong> partout, à la recherche d'injustices qu'elles règlent à mains nues. Sur la carte, tout le sud, Sundeath compris, et jusque dans Forway."
  },
  "49cf1ee2d841": {
   "en": "Sleep your way into becoming a proxy, and you shall no longer swallow. Otherwise, swallow like no other and rise until you become the next Madam (of a given brothel; still a proxy business under Laura).",
@@ -123,9 +123,9 @@
   "en": "<strong>Identification:</strong> varies. Some hide a paper stamp in their fat folds.",
   "t": "<strong>Signe de reconnaissance :</strong> variable. Certains cachent un tampon en papier dans leurs bourrelets."
  },
- "4e3a5db34423": {
-  "en": "Small Factions",
-  "t": "Petites factions"
+ "4f392a43933d": {
+  "en": "<strong>Area of operation:</strong> Triangle City. On the map, Triangle City's underbelly.",
+  "t": "<strong>Zone d'opération :</strong> Triangle City. Sur la carte, les bas-fonds de Triangle City."
  },
  "4fcf50eb731e": {
   "en": "<strong>Recruitment:</strong> they \"recruit\" Wozefaries by acquiring them in the desert before the Flatland people do, or pick young humans who are hired by a proxy of their own will. They're raised inside the proxy's business (brothels, flower shops, etc.), and when they come of age, Laura gives them contracts to sign. Then the proxy and the Madam decide whether each becomes an Agent or an Entertainer, depending on how much they trust them and whether they'd fit Laura's other \"business\" endeavors. All agents are raised through the proxies, and anyone who disobeys the proxy or Laura is forced into \"entertainment\" and dirty jobs. Young people are lured in by all kinds of promises, especially a richer life. After working very loyally as an entertainer, someone might be promoted to proxy; some agents become proxies too.",
@@ -139,21 +139,17 @@
   "en": "Agent",
   "t": "Agent"
  },
- "6094f7711352": {
-  "en": "Hidden Sorenos insignia: a line drawing of a small round rodent in a black square frame.",
-  "t": "Insigne des Hidden Sorenos : un dessin d'un petit rongeur rond dans un cadre carré noir."
- },
- "62d9e04cc49e": {
-  "en": "Large Factions",
-  "t": "Grandes factions"
- },
- "67f55e0ee5b1": {
-  "en": "<strong>Area of operation:</strong> Triangle City.",
-  "t": "<strong>Zone d'opération :</strong> Triangle City."
+ "61b77f315210": {
+  "en": "PPs",
+  "t": "PPs"
  },
  "68830797ca07": {
   "en": "163 (images illustration)",
   "t": "163 (illustration)"
+ },
+ "69c6df321a4a": {
+  "en": "<strong>Area of operation:</strong> from Forway throughout the rest of the kingdoms, through their agents. On the map, they act out of Forway, and Flatland's bandit guilds are folded under them.",
+  "t": "<strong>Zone d'opération :</strong> de Forway à tout le reste des royaumes, par l'intermédiaire de leurs agents. Sur la carte, ils agissent depuis Forway, et les guildes de bandits de Flatland leur sont rattachées."
  },
  "6cbabddebdff": {
   "en": "Entertainer",
@@ -163,13 +159,13 @@
   "en": "A group inside Forway's administration that seeks power by unifying Forway into a single nation, then bringing every leader under its command. Their formal goal is to finish what the courtroom scientists started: abolish the kingdoms altogether, one nation under Forway. The scientists toppled the kings in 680 A.G. but stopped short: Forway ended up a controller between the kingdoms, more a united council than a crown, and the Black Sapphires still mean to go all the way. Not the same as the Hidden Soreno, but with somewhat similar goals.",
   "t": "Un groupe au sein de l'administration de Forway qui cherche le pouvoir en unifiant Forway en une seule nation, puis en plaçant chaque dirigeant sous son commandement. Leur but officiel est d'achever ce que les scientifiques de la cour ont commencé : abolir complètement les royaumes, une seule nation sous Forway. Les scientifiques ont renversé les rois en 680 A.G. mais se sont arrêtés à mi-chemin : Forway a fini en contrôleur entre les royaumes, plus un conseil uni qu'une couronne, et les Black Sapphires comptent toujours aller jusqu'au bout. Pas la même chose que les Hidden Soreno, mais avec des objectifs un peu semblables."
  },
- "764f21af36e8": {
-  "en": "<strong>Area of operation:</strong> all regions, since Sapphires are accepted everywhere.",
-  "t": "<strong>Zone d'opération :</strong> toutes les régions, puisque les Sapphires sont acceptés partout."
- },
  "7768bd231343": {
   "en": "Factions (World Lore illustration)",
   "t": "Factions (illustration de l'Univers)"
+ },
+ "79f42ad0b2b2": {
+  "en": "<strong>Area of operation:</strong> decentralized. On the map, wherever Black Magina, the Blue Wozens, Hidden Soreno, the Triangle Lovers and the Wood People are, and from Forway to Flatland.",
+  "t": "<strong>Zone d'opération :</strong> décentralisée. Sur la carte, partout où se trouvent Black Magina, les Blue Wozens, Hidden Soreno, les Triangle Lovers et les Wood People, et de Forway à Flatland."
  },
  "7b0a5f4efbd3": {
   "en": "A small group of Toleridemian men that turned into banditry to get extra beer money. They were swiftly brought to justice, but the name and insignia stuck, and like-minded people started to get behind this insignia to prove a point. They are a genuinely decentralized group of bandits that still share a single purpose of drinking beer with other people’s balls.",
@@ -195,10 +191,6 @@
   "en": "Three small bandit groups in Triangle city merged into a bigger one over time, perhaps with assistance from the ruling family to further micromanage everything. When The Prosperity Treaty was enacted, and Forway officials came to the city to set up the embassy and gather information, they were met with resistance. This resistance grew so fierce that the city turned on Forway to establish itself as a kingdom. Forway tried to be precise in its killings to crumble the organization, but people’s devotion to the “triangle way“ proved too problematic. To prevent a massacre, Forway made a special deal where their Triangle embassy would have less administrative powers over the city, and they opened an additional room in the city embassy dedicated to this faction for the sake of preventing a simple mistake on their end or from most likely an adventurer, from blowing into a hot mess.",
   "t": "Trois petites bandes de brigands de la ville de Triangle ont fusionné avec le temps en une plus grande, peut-être avec l'aide de la famille au pouvoir pour tout contrôler encore davantage. Quand le Traité de la Prospérité est entré en vigueur et que les responsables de Forway sont venus en ville pour installer l'ambassade et recueillir des informations, ils se sont heurtés à une résistance. Cette résistance est devenue si féroce que la ville s'est retournée contre Forway pour s'ériger en royaume. Forway a essayé d'être précise dans ses éliminations pour faire s'effondrer l'organisation, mais la dévotion des gens à la « voie du triangle » s'est révélée trop problématique. Pour éviter un massacre, Forway a conclu un accord spécial selon lequel son ambassade de Triangle aurait moins de pouvoirs administratifs sur la ville, et elle a ouvert une salle supplémentaire dans l'ambassade de la ville dédiée à cette faction, pour éviter qu'une simple erreur de leur part, ou plus probablement de la part d'un aventurier, ne dégénère en gros bordel."
  },
- "817527e5d2f3": {
-  "en": "<strong>Area of operation:</strong> on the run.",
-  "t": "<strong>Zone d'opération :</strong> en fuite."
- },
  "852c466805c9": {
   "en": "Red Winga",
   "t": "Red Winga"
@@ -223,6 +215,10 @@
   "en": "<strong>Members:</strong> 3 Trianglers, 30+ Lovers.",
   "t": "<strong>Membres :</strong> 3 Trianglers, 30+ Lovers."
  },
+ "897760ce5a6e": {
+  "en": "<strong>Area of operation:</strong> in Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. Their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with. On the map they're a presence in the cities and kingdoms: heavy in Forway and Flatland, medium in Freeish and Deltacross, some in Sanbi and the other cities, little in Endlessfog, barely any in Tastyleaf, and none in Gandew, Fuhrair, Cruro or Ganyrami.",
+  "t": "<strong>Zone d'opération :</strong> dans le tome 3, ils ont capturé Sinoi près de Green Sea, et Laura a ordonné un lavage de cerveau. Leurs maisons de divertissement sont centrées autour de Forway, servent une clientèle aisée et recueillent des informations sur des cibles. Leurs mandataires sont souvent des commerces annexes avec lesquels traitent les agents. Sur la carte, ils sont présents dans les villes et les royaumes : forte présence à Forway et Flatland, moyenne à Freeish et Deltacross, un peu à Sanbi et dans les autres villes, faible à Endlessfog, presque rien à Tastyleaf, et aucune à Gandew, Fuhrair, Cruro ou Ganyrami."
+ },
  "8a01060a4aac": {
   "en": "<strong>Members:</strong> 4 leaders, 15+ Sorenos.",
   "t": "<strong>Membres :</strong> 4 chefs, 15+ Sorenos."
@@ -230,6 +226,14 @@
  "8ad4f7943bfe": {
   "en": "Blue Wozens",
   "t": "Blue Wozens"
+ },
+ "8c0085c9b945": {
+  "en": "<strong>Area of operation:</strong> around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises. On the map, the wilds between Forway and Sanbi: alongside Deltacross and up its river, the shore towards Sanbi, and north of Sanbi along the cliff and the river by Waterfall. The bandits in the Lishin Ruins around Forway are mostly the Blue Wozens, with smaller factions too.",
+  "t": "<strong>Zone d'opération :</strong> autour de Forway, surtout la route Forway–Sanbi, en attaquant surtout des voyageurs précis, mais en pillant parfois des maisons quand l'occasion se présente. Sur la carte, les terres sauvages entre Forway et Sanbi : le long de Deltacross et en remontant son fleuve, la côte vers Sanbi, et au nord de Sanbi le long de la falaise et du fleuve près de Waterfall. Les bandits des ruines de Lishin autour de Forway sont surtout les Blue Wozens, avec aussi de plus petites factions."
+ },
+ "8d38eaea93a4": {
+  "en": "<strong>Area of operation:</strong> mostly Tolerideme to Forway. On the map, from Tolerideme reaching into Forway, plus Bahyum Castle, whose bandits are folded under them.",
+  "t": "<strong>Zone d'opération :</strong> surtout de Tolerideme à Forway. Sur la carte, de Tolerideme jusque dans Forway, plus le château de Bahyum, dont les bandits leur sont rattachés."
  },
  "8d3ba9bc8bdf": {
   "en": "Built by a small group of Forway's richest people to do all kinds of crazy deeds in the background, especially to curb their enemies' success without leaving a paper or blood trail: a way around the bureaucracy and those in power. They're slow to plan and act, but extremely precise when they strike.",
@@ -247,10 +251,6 @@
   "en": "Fallen Tree",
   "t": "Fallen Tree"
  },
- "94a434667658": {
-  "en": "Medium Factions",
-  "t": "Factions moyennes"
- },
  "960d797fa4af": {
   "en": "<strong>Recruitment:</strong> woman to woman.",
   "t": "<strong>Recrutement :</strong> de femme à femme."
@@ -259,9 +259,9 @@
   "en": "You probably met and had to “donate” stuff to them if you traveled between Forway and Sanbi. They probably have a decent den hidden with a small but trusted cluster of bandits somewhere around the region, but adventurers and Forway guards can’t seem to find it. At least they know Kozaku Forway is the person behind it all, but he’s close to a legend as nobody has seen him in forever—maybe it’s for the best, too, for he is presumed to be as powerful as Hifuna beasts after tampering his soul with Walking Heart.",
   "t": "Tu les as sans doute croisés et tu as dû leur « faire don » de quelque chose si tu as voyagé entre Forway et Sanbi. Ils ont probablement un repaire correct caché quelque part dans la région, avec un petit groupe de brigands de confiance, mais les aventuriers et les gardes de Forway n'arrivent pas à le trouver. Au moins, on sait que Kozaku Forway est derrière tout ça, mais il est presque une légende, car personne ne l'a vu depuis une éternité—c'est peut-être aussi bien, car on le suppose aussi puissant que les bêtes de Hifuna depuis qu'il a trafiqué son âme avec un Walking Heart."
  },
- "99c00d1f3664": {
-  "en": "Bagarisas Brothers",
-  "t": "Bagarisas Brothers"
+ "9cba702b8b79": {
+  "en": "Old insignia (Pussy Power):",
+  "t": "Ancien insigne (Pussy Power) :"
  },
  "9e15979ed1ee": {
   "en": "<strong>Identification:</strong> they wear their insignia on dog tags, and their badge proudly on their right arm.",
@@ -270,10 +270,6 @@
  "9ea022c24750": {
   "en": "If anyone asks, say \"We are here to please you.\"",
   "t": "Si on te demande, dis « We are here to please you. »"
- },
- "9eb601f2b941": {
-  "en": "Once a famous guild of Wood People killers, it fell apart when some bad Wood Yabuca (apples) joined and steered it into banditry. Adventurers went after their heads, and they now seem disbanded, though some say otherwise. They act like the Blue Wozens but blame the Wood People instead, and their motive is simply easy money, not revenge. They often harass villagers for protection money against the Wood People, or deliberately set the Wood People on the village to attack it mindlessly.",
-  "t": "Autrefois une célèbre guilde de tueurs de Wood People, elle s'est effondrée quand quelques Wood Yabuca (pommes) pourries l'ont rejointe et l'ont menée vers le banditisme. Des aventuriers ont réclamé leurs têtes, et ils semblent aujourd'hui dissous, même si certains disent le contraire. Ils agissent comme les Blue Wozens mais rejettent la faute sur les Wood People, et leur motif, c'est simplement l'argent facile, pas la vengeance. Ils harcèlent souvent les villageois pour leur soutirer de l'argent de protection contre les Wood People, ou lancent délibérément les Wood People sur le village pour qu'ils l'attaquent sans réfléchir."
  },
  "9f9f45a942a5": {
   "en": "Hides communication, deals with agents",
@@ -291,17 +287,9 @@
   "en": "<strong>Identification:</strong> a small paper drawing they hide away, as a badge of their honor and intentions.",
   "t": "<strong>Signe de reconnaissance :</strong> un petit dessin sur papier qu'ils gardent caché, comme insigne de leur honneur et de leurs intentions."
  },
- "a66352080479": {
-  "en": "<strong>Area of operation:</strong> around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises.",
-  "t": "<strong>Zone d'opération :</strong> autour de Forway, surtout sur la route Forway–Sanbi ; ils attaquent surtout des voyageurs précis, mais pillent parfois des maisons quand l'occasion se présente."
- },
  "a67663ee5a07": {
   "en": "<strong>Recruitment:</strong> the rich aristocrats' most trusted people are enrolled as Sorenos.",
   "t": "<strong>Recrutement :</strong> les gens de confiance des riches aristocrates sont enrôlés comme Sorenos."
- },
- "a6c2dcf7f26a": {
-  "en": "<strong>Area of operation:</strong> in Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. Their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with.",
-  "t": "<strong>Zone d'opération :</strong> leurs maisons de divertissement sont centrées autour de Forway, au service d'une clientèle huppée, et recueillent des informations sur des cibles. dans le Tome 3, elles ont capturé Sinoi près de Green Sea, et Laura a ordonné un lavage de cerveau. Leurs mandataires sont souvent des entreprises secondaires avec lesquelles traitent les agents."
  },
  "a9b60159a172": {
   "en": "Katsuki Flatland, Katsumi Flatland, and 80+",
@@ -310,6 +298,14 @@
  "a9deaa78b05d": {
   "en": "Sex, gathering information, etc.",
   "t": "Sexe, collecte d'informations, etc."
+ },
+ "aaa884ce1726": {
+  "en": "<strong>Area of operation:</strong> local, depending on the impersonating group. On the map, as Beer Balls (and alike): the Deltacross trails, the Ganyrami ruins, the Aldemeri plains down the paths to the upper part of Triangle's island (not into Triangle City), the sea routes from the island to Endlessfog, and Tastyleaf. Nothing in Cruro.",
+  "t": "<strong>Zone d'opération :</strong> locale, selon le groupe usurpateur. Sur la carte, en tant que Beer Balls (et assimilés) : les pistes de Deltacross, les ruines de Ganyrami, les plaines d'Aldemeri en descendant les chemins jusqu'à la partie haute de l'île de Triangle (sans entrer dans Triangle City), les routes maritimes de l'île jusqu'à Endlessfog, et Tastyleaf. Rien à Cruro."
+ },
+ "b08d2d009ae0": {
+  "en": "A super guild of sorts after many smaller woman-led guilds banded together to help each other. Their latest self-reported size was 273 which would place them into one of the largest guilds ever. However, like many things in life, when there are too many chefs in the kitchen, things quickly turn to shit. Some members of this group began acting as if they were Forway guards and taking justice into their own hands. Adventurers are a decentralized army but can only pass judgment if authorized by a proper Forway or Kingdom representative under The Prosperity Treaty Section #2 Sub 3. Given they help more than harm as it stands, and their justice rampages have been kept in check by their members, Forway did not formally place them on the wanted list like Bagarisa Brothers. Although, Forway is not keen on promoting them either, as sometimes their misjudgment of the situation causes unnecessary grievances, such as beating a father to a pulp after his child said a stupid thing for not getting the promised candy. At least PPs members are easy to spot as they wear their insignia around their right arm, so keep communication with them at a minimum and report their actions to the nearest guard—be it good or bad.",
+  "t": "Une sorte de super-guilde, née quand de nombreuses petites guildes menées par des femmes se sont regroupées pour s'entraider. Leur dernier effectif annoncé était de 273, ce qui en ferait l'une des plus grandes guildes de tous les temps. Mais comme souvent dans la vie, trop de cuisiniers gâtent la sauce, et tout part vite en vrille. Certaines membres du groupe ont commencé à se comporter comme si elles étaient des gardes de Forway et à se faire justice elles-mêmes. Les aventuriers sont une armée décentralisée, mais ne peuvent rendre un jugement que s'ils y sont autorisés par un représentant en bonne et due forme de Forway ou d'un royaume, selon le Traité de la Prospérité, Section #2, Alinéa 3. Comme elles aident plus qu'elles ne nuisent pour l'instant, et que leurs débordements justiciers sont tenus en bride par leurs propres membres, Forway ne les a pas officiellement placées sur la liste des personnes recherchées comme les Bagarisa Brothers. Cela dit, Forway ne tient pas non plus à les promouvoir, car leur mauvaise lecture d'une situation cause parfois des torts inutiles, comme ce père qu'elles ont réduit en bouillie après que son enfant a dit une bêtise parce qu'il n'avait pas eu les bonbons promis. Au moins, les membres des PPs sont faciles à repérer, car elles portent leur insigne autour du bras droit ; alors limite au maximum tes échanges avec elles et signale leurs actes au garde le plus proche, qu'ils soient bons ou mauvais."
  },
  "b3680c5eaf14": {
   "en": "Once a famous guild of Wood People killers turned into banditry. Luckily it did not grow out of control like the Bagarisa Brothers as they shifted their goals away from hard, honest work. They are a nuisance around the Tolerideme region, and their tactics always involve using Wood People to block roads, trap wagons and carriages, and let the trees wreak havoc. Afterward, they swoop in and pick up whatever is left.",
@@ -330,18 +326,6 @@
  "b7e269062400": {
   "en": "Boss",
   "t": "Patron"
- },
- "b7fd57dcada2": {
-  "en": "A super guild of sorts after many smaller woman-led guilds banded together to help each other. Their latest self-reported size was 273 which would place them into one of the largest guilds ever. However, like many things in life, when there are too many chefs in the kitchen, things quickly turn to shit. Some members of this group began acting as if they were Forway guards and taking justice into their own hands. Adventurers are a decentralized army but can only pass judgment if authorized by a proper Forway or Kingdom representative under The Prosperity Treaty Section #2 Sub 3. Given they help more than harm as it stands, and their justice rampages have been kept in check by their members, Forway did not formally place them on the wanted list like Bagarisa Brothers. Although, Forway is not keen on promoting them either, as sometimes their misjudgment of the situation causes unnecessary grievances, such as beating a father to a pulp after his child said a stupid thing for not getting the promised candy. At least Pussy Power members are easy to spot as they wear their insignia around their right arm, so keep communication with them at a minimum and report their actions to the nearest guard—be it good or bad.",
-  "t": "Une sorte de super guilde née du regroupement de nombreuses petites guildes menées par des femmes pour s'entraider. Leur dernier effectif déclaré était de 273, ce qui les placerait parmi les plus grandes guildes de tous les temps. Cependant, comme beaucoup de choses dans la vie, quand il y a trop de chefs en cuisine, ça part vite en vrille. Certains membres de ce groupe ont commencé à se comporter comme des gardes de Forway et à se faire justice eux-mêmes. Les aventuriers sont une armée décentralisée, mais ils ne peuvent rendre un jugement que s'ils y sont autorisés par un représentant en bonne et due forme de Forway ou d'un Royaume, selon le Traité de la Prospérité, Section #2 Alinéa 3. Comme elles aident plus qu'elles ne nuisent en l'état actuel, et que leurs débordements justiciers ont été tenus en échec par leurs propres membres, Forway ne les a pas officiellement inscrites sur la liste des personnes recherchées comme les Bagarisa Brothers. Cela dit, Forway n'est pas non plus pressée de les promouvoir, car leur mauvaise appréciation de la situation cause parfois des torts inutiles, comme tabasser un père après que son enfant a dit une bêtise parce qu'il n'avait pas eu le bonbon promis. Au moins, les membres des Pussy Power sont faciles à repérer, car elles portent leur insigne autour du bras droit, alors limite au minimum la communication avec elles et signale leurs actions au garde le plus proche—qu'elles soient bonnes ou mauvaises."
- },
- "b8ff4d1d242a": {
-  "en": "<strong>Area of operation:</strong> the Freeish outskirts.",
-  "t": "<strong>Zone d'opération :</strong> les environs de Freeish."
- },
- "beafe21c5975": {
-  "en": "Pussy Power insignia: a simple drawing of a woman's hips and lower torso.",
-  "t": "Insigne des Pussy Power : un dessin simple des hanches et du bas du torse d'une femme."
  },
  "c0242e6983ca": {
   "en": "<strong>Identification:</strong> only certain agents who work as entertainers wear the Red Winga choker, as a sign of disobedience and distrust.",
@@ -383,10 +367,6 @@
   "en": "A group of fat men who turned to banditry for extra beer money. They were mocked and brought to justice on their first heist. Other bandit groups now use the name to move around more easily, using the joke as cover for their conversations and plans, while officials are still trying to work out how many impersonating groups there are and how they differ.",
   "t": "Un groupe d'hommes gros qui se sont tournés vers le banditisme pour avoir plus d'argent pour la bière. Ils ont été moqués et traduits en justice dès leur premier coup. D'autres groupes de bandits utilisent maintenant le nom pour circuler plus facilement, en se servant de la blague comme couverture pour leurs conversations et leurs plans, pendant que les officiels essaient encore de déterminer combien de groupes usurpateurs il y a et en quoi ils diffèrent."
  },
- "d034f7d47843": {
-  "en": "<strong>Area of operation:</strong> their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with.",
-  "t": "<strong>Zone d'opération :</strong> leurs maisons de divertissement sont centrées autour de Forway, au service d'une clientèle huppée, et recueillent des informations sur des cibles. Leurs mandataires sont souvent des entreprises secondaires avec lesquelles traitent les agents."
- },
  "d1cea344353e": {
   "en": "Proxy",
   "t": "Mandataire"
@@ -407,10 +387,6 @@
   "en": "Beer Balls",
   "t": "Beer Balls"
  },
- "d9c743918189": {
-  "en": "A group inside Forway's administration that seeks power by unifying Forway into a single nation, then bringing every leader under its command. Their goal is to usher in a new age of prosperity by finishing what the courtroom scientists started but didn't have the balls to finish: toppling all the kingdoms. Not the same as the Hidden Sorenos, but with somewhat similar goals.",
-  "t": "Un groupe au sein de l'administration de Forway qui cherche le pouvoir en unifiant Forway en une seule nation, puis en plaçant tous les dirigeants sous son commandement. Leur but est d'inaugurer une nouvelle ère de prospérité en achevant ce que les scientifiques de la cour ont commencé sans avoir les couilles de le finir : renverser tous les royaumes. Pas les mêmes que les Hidden Sorenos, mais avec des buts un peu semblables."
- },
  "dc957b465934": {
   "en": "<strong>Recruitment:</strong> bars, and people who lost family to bandits.",
   "t": "<strong>Recrutement :</strong> les bars, et les gens qui ont perdu de la famille à cause des bandits."
@@ -419,13 +395,13 @@
   "en": "Blue Wozens insignia: a snarling red spotted cat-like face with a raised paw, in a blue square frame.",
   "t": "Insigne des Blue Wozens : une tête de félin rouge tachetée qui grogne, une patte levée, dans un cadre carré bleu."
  },
+ "dcc9428f17e1": {
+  "en": "<strong>Area of operation:</strong> the Freeish outskirts. On the map, a band of woods from Freeish to Forway, hugging the mountains west of Forway down to the shores by the river, and reaching half-way towards Sanbi.",
+  "t": "<strong>Zone d'opération :</strong> les environs de Freeish. Sur la carte, une bande de bois de Freeish à Forway, qui longe les montagnes à l'ouest de Forway jusqu'aux rives près du fleuve, et s'étend jusqu'à mi-chemin de Sanbi."
+ },
  "dd48a1149548": {
   "en": "Rank",
   "t": "Rang"
- },
- "de2bdfa08047": {
-  "en": "<strong>Area of operation:</strong> mostly Tolerideme to Forway.",
-  "t": "<strong>Zone d'opération :</strong> surtout de Tolerideme à Forway."
  },
  "de51eaf1d4cf": {
   "en": "Bagarisa Brothers insignia: two mirrored white boar heads with red crests and curved tusks, in a red frame.",
@@ -442,6 +418,10 @@
  "e1c94bbbdbc1": {
   "en": "Laura Forway White-Bell's faction (see Characters). Red Winga has a strong sense of principles, which Laura requires:",
   "t": "La faction de Laura Forway White-Bell (voir Personnages). Red Winga a un sens aigu des principes, que Laura exige :"
+ },
+ "e1db4283d6df": {
+  "en": "<strong>Area of operation:</strong> on the run. Their old HQ was Totame, until Forway took it over, and they're still a presence in the Tolerideme region and Tastyleaf.",
+  "t": "<strong>Zone d'opération :</strong> en fuite. Leur ancien QG était Totame, jusqu'à ce que Forway le prenne, et ils restent présents dans la région de Tolerideme et à Tastyleaf."
  },
  "e6b4991b4108": {
   "en": "Infiltrates other places to gather information, manipulate, steal",
@@ -463,21 +443,9 @@
   "en": "Whenever there's a demand for banned drugs, there will always be a business-savvy somebody to supply it. These people are the ones whose expertise is so great they created an entire franchising model out of that! Whoever is at the top keeps collecting their cut from the backend while helping set up new franchises in the countryside every year. Meanwhile, Forway has to put out quests to shut them down constantly, which is an excuse to allocate more taxpayer balls into the quest system. That, in turn, are quests Aquamarine adventurers can expect they will get yearly. It's a well-oiled machine, and everyone wins from it—except those who want to get high off Magina because it's too fucking expensive.",
   "t": "Chaque fois qu'il y a une demande de drogues interdites, il y aura toujours quelqu'un qui a le sens des affaires pour la satisfaire. Ces gens-là sont ceux dont l'expertise est si grande qu'ils en ont tiré tout un modèle de franchise ! Celui qui est au sommet continue d'encaisser sa part en coulisses tout en aidant à ouvrir de nouvelles franchises dans les campagnes chaque année. Pendant ce temps, Forway doit sans cesse publier des quêtes pour les faire fermer, ce qui est une excuse pour allouer plus de boules des contribuables au système des quêtes. Ce sont ensuite des quêtes que les aventuriers Aquamarine savent qu'ils recevront chaque année. C'est une machine bien huilée, et tout le monde y gagne—sauf ceux qui veulent planer à la Magina, parce que c'est putain de cher."
  },
- "f1758c238ae1": {
-  "en": "A group of ex-adventurers who fell from grace after growing discontent with the predatory revival fees from the Adventurer’s guild. They turned into banditry, explicitly aiming to steal money from Forway treasuries. That promise led them to grow their rank into a medium-sized faction. Most of their actions have been thwarted, and the faction’s HQ taken over by Forway, but whenever you chop down a tree, another sprouts somewhere else. The main reason they have been on Forway’s kill-on-sight list was their successful robbery of three nari stone caches which market price would put it at tens of Sapphires—they did recover part of it after identifying one of the stealers after he hurt himself opening the vault, and bleed on the floor. Forway suspects they are still in the tens of members, and because there must be some adventurers amongst their ranks, exterminating them is proving impossible due to them spying on other adventurers taking quests.",
-  "t": "Un groupe d'anciens aventuriers tombés en disgrâce après s'être lassés des frais de réanimation abusifs de la guilde des aventuriers. Ils se sont tournés vers le banditisme, avec pour objectif explicite de voler l'argent des trésoreries de Forway. Cette promesse leur a permis de grossir leurs rangs jusqu'à devenir une faction de taille moyenne. La plupart de leurs actions ont été déjouées et le QG de la faction pris par Forway, mais chaque fois qu'on abat un arbre, un autre pousse ailleurs. La principale raison pour laquelle ils figurent sur la liste de Forway des gens à abattre à vue, c'est leur vol réussi de trois réserves de pierres nari dont le prix de marché se chiffrerait en dizaines de Sapphires—on en a récupéré une partie après avoir identifié l'un des voleurs, qui s'était blessé en ouvrant le coffre et avait saigné sur le sol. Forway soupçonne qu'ils sont encore une dizaine ou quelques dizaines de membres, et comme il doit y avoir des aventuriers dans leurs rangs, les exterminer s'avère impossible, car ils espionnent les autres aventuriers qui acceptent les quêtes."
- },
- "f25488eadef3": {
-  "en": "<strong>Area of operation:</strong> decentralized.",
-  "t": "<strong>Zone d'opération :</strong> décentralisée."
- },
  "f2945c3390b7": {
   "en": "<strong>Recruitment:</strong> bandit-to-bandit word of mouth.",
   "t": "<strong>Recrutement :</strong> le bouche-à-oreille entre bandits."
- },
- "f45c797755cb": {
-  "en": "Pussy Power",
-  "t": "Pussy Power"
  },
  "f4fa3d9cd4f7": {
   "en": "Magina (a drug that's smoked) is how they got into the black market business; they then expanded naturally into banned nari gels to diversify, and they're the best-known faction behind Mind Enabler, which Forway banned. They're criminals, but they're not stupid. They rose to \"success\" by never killing anyone: all their attacks are carried out with nari gels, using Magina to put everyone to sleep. They hold firmly to never killing anyone, no matter how problematic the person is. They run on a franchise model, to keep a constant supply and stop other gangs from supplying Magina.",
