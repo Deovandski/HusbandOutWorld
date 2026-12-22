@@ -930,16 +930,20 @@ def build(b, m):
     html = layer_map_html('world-map', (W, H), data['title'], images, layers, svg, pins, panels, lists, note=note, after=after, remember='hoow-world-map',
                           subs=subs)
 
+    import travel   # the travel planner over the map (#519): /data/travel.json and the planner's form
+    lv_all = {'circles': circ_lv, 'places': place_lv} if danger.get('circles') else {}
+    planner, _ = travel.build(b, m, data, lv_all)
+
     p = m.Page('/lore/map/', data['title'], 'World Lore', desc=data['blurb'])
     src_note = (f'<p class="src">Points, roads and regions: <a href="{m.GH_BLOB}{quote("content/world-map.json")}" translate="no">content/world-map.json</a> and '
                 f'<a href="{m.GH_BLOB}{quote("content/" + data["water"])}" translate="no">content/{esc(data["water"])}</a>, drawn over '
                 + ' and '.join(f'<a href="{m.GH_BLOB}{quote(data["pictures"][k])}" translate="no">{esc(os.path.basename(data["pictures"][k]))}</a>' for k in ('plain', 'names'))
                 + '. The same data for other projects: <a href="/data/world-map.json" translate="no">/data/world-map.json</a>. '
                 '<a href="/about/ai-disclosure/">AI disclosure</a></p>')
-    p.html = f'<p class="lead">{esc(data["blurb"])}</p>{html}{scale}{src_note}'
+    p.html = f'<p class="lead">{esc(data["blurb"])}</p>{planner}{html}{scale}{src_note}'
     p.md_public = '\n'.join(md)
-    p.extra_css = ['/css/layer-map.css']
-    p.extra_js = ['/js/layer-map.js']
+    p.extra_css = ['/css/layer-map.css'] + (['/css/travel-planner.css'] if planner else [])
+    p.extra_js = ['/js/layer-map.js'] + (['/js/travel-planner.js'] if planner else [])
     p.sources = [data['pictures']['plain'], data['pictures']['names']] + extra_sources
     p.card = data['blurb']
     p.body_class = 'page-map'
