@@ -5,7 +5,8 @@
 // What it saves on the reader's device (never on a server):
 //   - the home page with its CSS and scripts (not its pictures), when the worker installs;
 //   - every page the reader opens, as text: a novel chapter read once can be read again offline
-//     (set SAVE_VISITED_PAGES to false to save only the home pages);
+//     (set SAVE_VISITED_PAGES to false to save only the home pages). With no signal, a translated page
+//     that was never saved opens its saved English copy instead;
 //   - the CSS, scripts, fonts, the app manifest and the app icons.
 // What it never saves: pictures (the gallery, the webcomic, chapter illustrations) or anything from
 // other websites, so it can't fill the phone's storage. Files in SKIP (like a site-verification file) are
@@ -103,7 +104,8 @@ const isHome = (key) => HOMES.includes(key) || /^\/[a-z]{2}\/$/.test(key.slice(S
 
 // The latest copy from the server, saved for offline use (when `save`); the saved copy only offline or
 // after NETWORK_TIMEOUT_MS. Pages pass isPage, so a redirect (/lore -> /lore/) moves the address bar too
-// and a page never opened before gets the "You're offline" page.
+// and a page never opened before gets its saved English copy (a translated address) or the "You're offline"
+// page.
 async function networkFirst(request, key, { save = true, isPage = false } = {}) {
   const cache = await caches.open(CACHE);
   const network = fresh(request.url).then((res) => {
@@ -118,7 +120,22 @@ async function networkFirst(request, key, { save = true, isPage = false } = {}) 
   } catch {
     // offline: fall through to the saved copy
   }
-  return (await cache.match(key)) ?? network.catch(() => (isPage ? offlinePage() : Response.error()));
+  return (await cache.match(key)) ?? network.catch(async () => {
+    if (!isPage) return Response.error();
+    // Never saved: with no signal, a translated page can still open in English (#514).
+    return (await savedEnglish(cache, key)) ?? offlinePage();
+  });
+}
+
+// The saved English copy of a translated page's address (/ja/lore/ -> /lore/), if there is one. The first folder
+// counts as a language only when that copy's data-langs lists it, so a folder of the site's own never does.
+// Adapted from Deovandski-repo-template (public/sw.js, savedEnglish, #46).
+async function savedEnglish(cache, key) {
+  const [, lang, rest] = /^([a-z]{2,3})\/(.*)$/.exec(key.slice(SCOPE.href.length)) ?? [];
+  const copy = lang && (await cache.match(SCOPE.href + rest));
+  if (!copy) return undefined;
+  const langs = /<html\b[^>]*\sdata-langs="([^"]*)"/.exec(await copy.clone().text());
+  return langs && langs[1].split(' ').includes(lang) ? copy : undefined;
 }
 
 // Shown when there's no signal and the page was never opened before (so nothing was saved).

@@ -53,7 +53,9 @@
   // ---------- language: the same page in another language (the choice is remembered)
   function langHref(code) {
     var path = location.pathname.slice(BASE.length);
-    if (LANG && path.indexOf(LP + '/') === 0) path = path.slice(LP.length);
+    // Go by the address, not the page: offline, a translated address can show its English copy (#514).
+    var first = path.split('/')[1];
+    if (first && (first === LANG || (root.dataset.langs || '').split(' ').indexOf(first) >= 0)) path = path.slice(first.length + 1);
     return BASE + (code === 'en' ? '' : '/' + code) + path + location.search + location.hash;
   }
   document.addEventListener('click', function (e) {
