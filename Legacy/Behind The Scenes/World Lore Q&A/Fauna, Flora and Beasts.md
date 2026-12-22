@@ -27,8 +27,8 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L17 | Names and outlines | Applied |
 | L18 | Built | Applied |
 | L19 | Tenderthrough, Lonllow and Buzeta | Applied |
-| L22 | Rakili in the Flatland Lakes too | Applied |
 | L20 | Koalin and Big Wingas | Applied |
+| L22 | Rakili in the Flatland Lakes too | Applied |
 | L23 | Land regions in the World Lore | Applied |
 
 ---
@@ -279,19 +279,6 @@ Asked on 2026-12-21 (GitHub #450), after the map's Fauna, Flora and Beasts layer
 
 ---
 
-## L22. Rakili in the Flatland Lakes too
-
-When the Flatland Lakes became a water region of its own (World Map W11), Fauna's Food Chains still gave one chain for the desert ponds, under the Midridge Ponds alone, and Rakili's Habitat named only the Midridge Ponds (GitHub issue #455). Sinoi the Fisherman then put the Rakili in the Flatland Lakes as well (Deovandski/Sinoi-the-fisherman#995).
-
-**Asked** (2026-12-21): Rakili: the game now has it in the Flatland Lakes too, but the lore says only the Midridge Ponds. Should the lore follow the game? Does its food chain (Rakili to Sayna and the desert birds) live there too?
-
-**Deovandski's answer** (2026-12-21, word for word)
-> husbandOutWorld or sets of officially, all other sources derive from it. Make the change. Adjust food chain of needed.
-
-**Applied**
-- Fauna.md › Rakili › Habitat: "Midridge Ponds and the Flatland Lakes."
-- Fauna.md › Food Chains › Desert ponds now names both, the Midridge Ponds and the Flatland Lakes: the Rakili chain (to the Sayna and the desert birds) and Barina eating insects in both; Culuim only in the Midridge Ponds (L10).
-- `content/habitats.json`: Rakili lives in the Flatland Lakes too. `content/water-regions.json`: the Flatland Lakes' line names the Rakili beside the Barina.
 ## L20. Koalin and Big Wingas
 
 Asked on 2026-12-21 (GitHub #451), after the map's Fauna, Flora and Beasts layer showed Koalin's Habitat line still naming the grasslands to the East (removed in L17) and Big Wingas' stopping at "Forway uses them for".
@@ -308,6 +295,22 @@ Asked on 2026-12-21 (GitHub #451), after the map's Fauna, Flora and Beasts layer
 - Beasts › Koalin: Habitat "Lives in the Sanbi and Cruro Forests, and is also found throughout the lower lands." (his L17: "Koalin: Sanbi and Cruro Forest."; the grasslands to the East are gone). The map already had this.
 - Beasts › Big Wingas: the half bullet now reads "Forway uses them for guards: often as a bird for guards to mount on and fly around, without the guards themselves having to use a nari gel to achieve flight. They are used for quick transportation of goods, scouting and flyovers." The second half is his earlier answer B1 (2026-11-22, in `content/bts/qa/World Lore/Beasts.md`: "Big winga are used by Forway guard to fly around withoit the forest guard themselves having to use nari gel to achieve flight. They are used for quick transportation of goods, scout, fly overs."), which a display fix in `content/fixes.json` used to add; the fix is gone now that the doc says it.
 - Beasts › Flinga: his L14 words were added to the Habitat bullet: "They come from Hifuna, but they are never seen landing anywhere." (Behind The Scenes; the public Website Description still says nobody knows where they nest.)
+
+---
+
+## L22. Rakili in the Flatland Lakes too
+
+When the Flatland Lakes became a water region of its own (World Map W11), Fauna's Food Chains still gave one chain for the desert ponds, under the Midridge Ponds alone, and Rakili's Habitat named only the Midridge Ponds (GitHub issue #455). Sinoi the Fisherman then put the Rakili in the Flatland Lakes as well (Deovandski/Sinoi-the-fisherman#995).
+
+**Asked** (2026-12-21): Rakili: the game now has it in the Flatland Lakes too, but the lore says only the Midridge Ponds. Should the lore follow the game? Does its food chain (Rakili to Sayna and the desert birds) live there too?
+
+**Deovandski's answer** (2026-12-21, word for word)
+> husbandOutWorld or sets of officially, all other sources derive from it. Make the change. Adjust food chain of needed.
+
+**Applied**
+- Fauna.md › Rakili › Habitat: "Midridge Ponds and the Flatland Lakes."
+- Fauna.md › Food Chains › Desert ponds now names both, the Midridge Ponds and the Flatland Lakes: the Rakili chain (to the Sayna and the desert birds) and Barina eating insects in both; Culuim only in the Midridge Ponds (L10).
+- `content/habitats.json`: Rakili lives in the Flatland Lakes too. `content/water-regions.json`: the Flatland Lakes' line names the Rakili beside the Barina.
 
 ---
 
