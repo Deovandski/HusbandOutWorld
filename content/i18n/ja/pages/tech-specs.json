@@ -1,0 +1,518 @@
+{
+ "0265a28be8ae": {
+  "en": "languages",
+  "t": "言語"
+ },
+ "02729f751764": {
+  "en": "Legacy/ holds the author's files and the website only reads them. A correction for the website goes in content/fixes.json, so the notes stay his.",
+  "t": "Legacy/ には作者のファイルがあり、ウェブサイトはそれを読むだけです。ウェブサイト向けの訂正は content/fixes.json に入るので、ノートは彼のもののままです。"
+ },
+ "02f1600bbe43": {
+  "en": "Its roads and waters",
+  "t": "その道と水域"
+ },
+ "03304bfc14dd": {
+  "en": "A new need on another site is a new option here, never a second copy of the gadget there, so they all stay the same.",
+  "t": "ほかのサイトで新しく必要になったものは、ここでの新しいオプションになります。あちらに小道具の二つ目のコピーを作ることは決してないので、どれも同じままです。"
+ },
+ "033da0c84a8e": {
+  "en": "Its script and styles",
+  "t": "そのスクリプトとスタイル"
+ },
+ "0366b4f335f9": {
+  "en": "the Story Chronology, the birthdays, the lore and the novels",
+  "t": "ストーリー年表、誕生日、設定、小説"
+ },
+ "094090718404": {
+  "en": "Choice: ",
+  "t": "分岐："
+ },
+ "0ab1dd8aab17": {
+  "en": "The Vraki date",
+  "t": "ヴラキの日付"
+ },
+ "0ca934e4b7af": {
+  "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
+  "t": "<code translate=\"no\">h</code> は週の番号の決まった32ビットのハッシュを0から1に縮めたものです。同じ手順がビルドと看板のスクリプトの両方にあり、<a href=\"/data/castle-mood.json\">castle-mood.json</a> には計算例つきで載っているので、ゲームでも同じ気分を表示できます。"
+ },
+ "0f2cb58d817a": {
+  "en": "The Vraki week",
+  "t": "ヴラキの週"
+ },
+ "13a11f615f10": {
+  "en": "Bad Mood or Furious",
+  "t": "機嫌が悪い、または激怒"
+ },
+ "15ccbd3af3a1": {
+  "en": "in a browser, or installed as an app",
+  "t": "ブラウザーで、またはアプリとしてインストールして"
+ },
+ "1624c48f66ac": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
+  "t": "暦には何も手で入力されていません：ビルドのたびに、ビルドがすべての日付を集めます。月、その長さ、曜日は世界の暦のスプレッドシートから来ていて、城の気分が数えるのと同じシートです。"
+ },
+ "19b6251f5125": {
+  "en": "Nothing translated twice",
+  "t": "二度は翻訳しない"
+ },
+ "1d4b0d7039db": {
+  "en": "one piece of HTML",
+  "t": "HTML 一片"
+ },
+ "20d3af378790": {
+  "en": "From your clock to a half timehunk",
+  "t": "あなたの時計から半timehunkへ"
+ },
+ "218f37ac7c7d": {
+  "en": "Under the hood",
+  "t": "内部のしくみ"
+ },
+ "21c19a46c704": {
+  "en": "pages in English",
+  "t": "英語のページ"
+ },
+ "264c21d963aa": {
+  "en": "Names by sound",
+  "t": "名前は音で"
+ },
+ "28a08e3fd6ec": {
+  "en": "Cut into pieces",
+  "t": "断片に分ける"
+ },
+ "2bbcbca0fd74": {
+  "en": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
+  "t": "地図ファイルはすべての地点を記録する場所です。ビルドは完成した地図と同じデータを /data/ に公開し、ゲームとキャンペーンはそこから読み込みます。だから道は一か所で変わり、同時にどこでも変わります。道のサークル数は作者が決めるものです。"
+ },
+ "2c99ddb3731d": {
+  "en": "the novels, the lore and the art, in Legacy/",
+  "t": "小説、設定、絵を、Legacy/ に"
+ },
+ "2f1498745e2b": {
+  "en": "This site",
+  "t": "このサイト"
+ },
+ "2f4540b8e60d": {
+  "en": "what everyone sees",
+  "t": "誰もが見るもの"
+ },
+ "320110ca7070": {
+  "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
+  "t": "複数の場所に表示されるものはすべて一つの出典から来ていて、二度貼り付けられることはありません：小説、設定、用語集、検索、Markdown のコピー、翻訳は、どれも同じファイルから作られます。"
+ },
+ "33c93b0fe80c": {
+  "en": "so a mood builds and lingers for a few days",
+  "t": "だから気分は数日かけて高まり、尾を引く"
+ },
+ "38efd2acf825": {
+  "en": "Saved to: ",
+  "t": "保存先："
+ },
+ "3b50aad9dd12": {
+  "en": "GitHub Pages",
+  "t": "GitHub Pages"
+ },
+ "3bc3f433611b": {
+  "en": "The Time Keeper",
+  "t": "時計"
+ },
+ "3bf7325aef8e": {
+  "en": "The finished gadget",
+  "t": "完成した小道具"
+ },
+ "3ff98aa64ca7": {
+  "en": "The build",
+  "t": "ビルド"
+ },
+ "444413d9b07f": {
+  "en": "every key listed in the privacy policy",
+  "t": "すべてのキーはプライバシーポリシーに記載"
+ },
+ "4c8f23bbbd6e": {
+  "en": "The translation store",
+  "t": "翻訳の保管庫"
+ },
+ "4fc22d61e228": {
+  "en": "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers.",
+  "t": "ウェブサイトは設定を短くしたり、並べ替えたり、ラベルを付けたりできますが、事実はすべて作者のファイルか彼の答えから来ています。"
+ },
+ "52ca2dd117e5": {
+  "en": "Today's date in UTC",
+  "t": "UTC での今日の日付"
+ },
+ "536680efc51f": {
+  "en": "An English page",
+  "t": "英語のページ"
+ },
+ "5397e0583f14": {
+  "en": "Yes",
+  "t": "はい"
+ },
+ "5534df930aa9": {
+  "en": "Never a copy",
+  "t": "決してコピーしない"
+ },
+ "578d35f4e3b4": {
+  "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
+  "t": "公開は昔のブログが見せていたものに、作者が Website Description を付けた項目を加えたものです。舞台裏は彼の全ノートをネタバレ込みで加えたもので、どのページでも上部のスイッチの向こうにあります。どちらも同じノートの見え方で、二つのコピーではありません。"
+ },
+ "592405ccd13f": {
+  "en": "an hour and a half each",
+  "t": "それぞれ1時間半"
+ },
+ "59f31d3d71d8": {
+  "en": "It lingers",
+  "t": "尾を引く"
+ },
+ "5b75ee62a416": {
+  "en": "Who reads it?",
+  "t": "誰が読む？"
+ },
+ "60e136b4d43d": {
+  "en": "Vraki West March",
+  "t": "Vraki West March"
+ },
+ "61b4210404f4": {
+  "en": "How a page reaches another language",
+  "t": "ページが別の言語に届くまで"
+ },
+ "6315ef1208bf": {
+  "en": "1 to 3",
+  "t": "1～3"
+ },
+ "63816cd13de3": {
+  "en": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood.",
+  "t": "左下の看板は、バヒュムの村にある掲示です。日付だけで決まるので、誰もがどこにいても同じ日には同じ気分を見ることになり、UTC の午前0時に変わります。ランダムなものは何もありません：同じ日はいつも同じ気分です。"
+ },
+ "641b3d449f58": {
+  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "インタラクティブ世界地図、時計、今日の城の気分は、それぞれ /data/ にすべての言語で公開されていて、最小限の例のページもあります。ほかのサイトはスクリプトとスタイルを読み込み、タグを一つ書けば、同じ小道具が手に入ります。"
+ },
+ "66d55b75e16f": {
+  "en": "behind the spoiler switch",
+  "t": "ネタバレスイッチの向こう"
+ },
+ "67d78c5893dc": {
+  "en": "Ease into the next week",
+  "t": "次の週へなめらかに移る"
+ },
+ "6d66a21a731e": {
+  "en": "Your device's clock",
+  "t": "あなたの端末の時計"
+ },
+ "6dffa3d3e1de": {
+  "en": "Which band?",
+  "t": "どの帯？"
+ },
+ "71d4065349c4": {
+  "en": "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at.",
+  "t": "Deovandski の裁定（#464）：気分を決めるのは読者ではなく日付なので、どこで見てもメーターは同じです。"
+ },
+ "72578174293e": {
+  "en": "One note, two views",
+  "t": "一つのノート、二つの見え方"
+ },
+ "799e08fa8df7": {
+  "en": "Tech Specs · #HusbandOutWorld",
+  "t": "技術仕様 · #HusbandOutWorld"
+ },
+ "7a5bb06500b2": {
+  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
+  "t": "このウェブサイトの作り：言葉はどこから来るのか、二つのレイヤーと翻訳はどう働くのか、そしてどのページにもある小道具（時計と今日の城の気分）は何を表示すべきかをどうやって知るのか。まずフローチャート、言葉はその次。"
+ },
+ "7cdb69706e73": {
+  "en": "Deovandski writes",
+  "t": "Deovandski が書く"
+ },
+ "7ced89cb3284": {
+  "en": "Public and Behind The Scenes",
+  "t": "公開と舞台裏"
+ },
+ "7d0f89e685fe": {
+  "en": "Good Mood, Restless or Moody",
+  "t": "上機嫌、落ち着かない、または不機嫌"
+ },
+ "7ec42b5750e8": {
+  "en": "in the author's own words",
+  "t": "作者自身の言葉で"
+ },
+ "7f277bbf89c4": {
+  "en": "on the author's own Time Keeper",
+  "t": "作者自身の時計の上で"
+ },
+ "80528fcb25b0": {
+  "en": "every place, road circle, route and label",
+  "t": "すべての場所、道のサークル、ルート、ラベル"
+ },
+ "816c52fd2bdd": {
+  "en": "No",
+  "t": "いいえ"
+ },
+ "82d0fd3b0c49": {
+  "en": "Minutes since 6am",
+  "t": "午前6時からの分数"
+ },
+ "837f88c28d3f": {
+  "en": "English never waits",
+  "t": "英語は待たない"
+ },
+ "85580a1d0c1a": {
+  "en": "not your clock or your time zone",
+  "t": "あなたの時計やタイムゾーンではない"
+ },
+ "8636deb37fc5": {
+  "en": "The same for everyone",
+  "t": "誰にとっても同じ"
+ },
+ "86f428c90934": {
+  "en": "a static website",
+  "t": "静的なウェブサイト"
+ },
+ "8753ff4bd858": {
+  "en": "A new or changed piece shows in English on the translated pages until the next batch, so a change to the English is never held back.",
+  "t": "新しい、または変わった断片は、次のまとめ翻訳まで翻訳ページでは英語で表示されます。だから英語の変更が足止めされることはありません。"
+ },
+ "87614b5306a3": {
+  "en": "The map file",
+  "t": "地図ファイル"
+ },
+ "881e7431f916": {
+  "en": "Pull request",
+  "t": "プルリクエスト"
+ },
+ "8a98d314cbaa": {
+  "en": "The big picture",
+  "t": "全体像"
+ },
+ "8ad8302d110b": {
+  "en": "Translations",
+  "t": "翻訳"
+ },
+ "8f6061d86493": {
+  "en": "From the author's notes to your screen",
+  "t": "作者のノートからあなたの画面まで"
+ },
+ "95354975d161": {
+  "en": "each paragraph, heading or button, named by a hash of its English",
+  "t": "段落、見出し、ボタンごとに、英語のハッシュで名前を付ける"
+ },
+ "968030ff101e": {
+  "en": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28",
+  "t": "2019年は1093 A.G.で、一日ずつ対応させる。2月29日は2月28日として数える"
+ },
+ "9694acc4be40": {
+  "en": "Was it public on the old blog, or does it have a Website Description?",
+  "t": "昔のブログで公開されていたか、Website Description があるか？"
+ },
+ "99229c8771ad": {
+  "en": "Translated ahead of time",
+  "t": "前もって翻訳"
+ },
+ "99560da1c3d2": {
+  "en": "reads them and writes every page",
+  "t": "それを読んで、すべてのページを書き出す"
+ },
+ "9ae489d58c3a": {
+  "en": "shows one view or both",
+  "t": "片方か両方を表示"
+ },
+ "9b164ce1904f": {
+  "en": "Your choices",
+  "t": "あなたの選択"
+ },
+ "9babe285a49f": {
+  "en": "One lit up",
+  "t": "一つが光る"
+ },
+ "9bb44aa2c263": {
+  "en": "One source",
+  "t": "ひとつの出典"
+ },
+ "9c3a7e63722a": {
+  "en": "in each language",
+  "t": "各言語で"
+ },
+ "a05fb425e0f0": {
+  "en": "the switch, the language, game scores, the map's layers",
+  "t": "スイッチ、言語、ゲームのスコア、地図のレイヤー"
+ },
+ "a2d26e9c6fbd": {
+  "en": "with the author's own line and a link back",
+  "t": "作者自身の一文と、そこへ戻るリンクつきで"
+ },
+ "a50f03efb42b": {
+  "en": "Every date found",
+  "t": "見つかったすべての日付"
+ },
+ "a6b56d6740f1": {
+  "en": "The author's files",
+  "t": "作者のファイル"
+ },
+ "a92045c202a6": {
+  "en": "The originals stay as written",
+  "t": "原本は書かれたまま"
+ },
+ "b432e84d7b74": {
+  "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
+  "t": "このサイトのすべては、リポジトリにある作者の原本から作られています：小説、世界観のノート、スプレッドシート、そして絵。ビルドがそれをページに変え、GitHub Pages がただのファイルとして配信します。データベースはなく、サイトの裏のサーバーで動くコードもありません。"
+ },
+ "b58d4a22ec44": {
+  "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
+  "t": "このビルドそのもののライブの数値（コミット、ページ数、翻訳の進み具合、あなたのブラウザーの仕様）が見たいですか？それは<a href=\"/debug/\">詳細統計情報</a>です。このページは「なぜ」、あちらは「何」です。"
+ },
+ "b6bc0d876b0e": {
+  "en": "Gadgets on other sites",
+  "t": "ほかのサイトの小道具"
+ },
+ "b8d3b9b2301e": {
+  "en": "Its travel map",
+  "t": "その旅の地図"
+ },
+ "bbbb14e2e1c3": {
+  "en": "a month and a day, or a year",
+  "t": "月と日、または年"
+ },
+ "be5410b4fab4": {
+  "en": "One map, three projects",
+  "t": "一つの地図、三つのプロジェクト"
+ },
+ "c015c4e85c71": {
+  "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
+  "t": "シリーズ独自の名前は、読者が口に出せるように各文字で音のとおりに書かれ、訳されません。普通の英単語でできた名前は訳されます。"
+ },
+ "c1e1753cc8d4": {
+  "en": "the source",
+  "t": "出典"
+ },
+ "c35864af007c": {
+  "en": "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading).",
+  "t": "アーク#5 では、城の気分は数日前に最大になって下がらなかったとあります。週から週へなめらかに移ることで、機嫌の悪さが数日続くようになります（私たちの解釈）。"
+ },
+ "c4fc66de0eec": {
+  "en": "The Vraki Calendar",
+  "t": "ヴラキ暦"
+ },
+ "c639fabbc0de": {
+  "en": "road circles",
+  "t": "道のサークル"
+ },
+ "c6f57b450bc3": {
+  "en": "no cookies, no analytics, no ads",
+  "t": "クッキーなし、アクセス解析なし、広告なし"
+ },
+ "c81bc3cc80d9": {
+  "en": "when the first half timehunk begins",
+  "t": "最初の半timehunkが始まるとき"
+ },
+ "c8c01815f1a1": {
+  "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
+  "t": "右下の懐中時計はあなた自身の時計に従うので、あなたの一日の時刻を半timehunkで教えてくれます。読むのは時計だけで、ほかには何も読みません：何も保存されず、何も送られません。名前、時刻、色は作者の世界の暦のスプレッドシートから来ていて、時計は彼の絵で、今の半timehunkだけが光ります。"
+ },
+ "c8e0921fc60a": {
+  "en": "the Good Mood Inn is shut",
+  "t": "上機嫌の宿は閉まる"
+ },
+ "ce071ebc13aa": {
+  "en": "cookies, analytics and ads",
+  "t": "クッキー、アクセス解析、広告"
+ },
+ "ce741c5d9416": {
+  "en": "One tag",
+  "t": "タグ一つ"
+ },
+ "cf01481f626d": {
+  "en": "Privacy",
+  "t": "プライバシー"
+ },
+ "d07e4a7f056e": {
+  "en": "The same page",
+  "t": "同じページ"
+ },
+ "d1f54ba162f5": {
+  "en": "On its day",
+  "t": "その日に"
+ },
+ "d21e24c3e494": {
+  "en": "Sixteen half timehunks",
+  "t": "16の半timehunk"
+ },
+ "d2696637bea7": {
+  "en": "Nothing sent anywhere",
+  "t": "どこにも何も送らない"
+ },
+ "d2ab26cbbde3": {
+  "en": "on Deovandski.com, Sinoi the Fisherman or Vraki West March",
+  "t": "Deovandski.com、Sinoi the Fisherman、または Vraki West March で"
+ },
+ "d4231bb27ecd": {
+  "en": "The Interactive World Map",
+  "t": "インタラクティブ世界地図"
+ },
+ "d489a657688d": {
+  "en": "English that doesn't change keeps its hash, so a piece is translated once.",
+  "t": "変わらない英語はハッシュも変わらないので、一つの断片は一度だけ翻訳されます。"
+ },
+ "d57aa624207f": {
+  "en": "draws the layers and works out the Hash bands",
+  "t": "レイヤーを描き、ハッシュ帯を割り出す"
+ },
+ "d783b5281af7": {
+  "en": "the build runs on every change",
+  "t": "変更のたびにビルドが走る"
+ },
+ "de46e9a3f08b": {
+  "en": "One tag on another site",
+  "t": "ほかのサイトにタグ一つ"
+ },
+ "dea977090f25": {
+  "en": "gadgets other sites can use",
+  "t": "ほかのサイトが使える小道具"
+ },
+ "e1ce7804b181": {
+  "en": "Never invented",
+  "t": "決して作り出さない"
+ },
+ "e4dd65ffb7e6": {
+  "en": "each week of five days gets a fixed value from its number",
+  "t": "5日からなる各週は、その番号から決まった値を得る"
+ },
+ "ed9e45a6370f": {
+  "en": "by Claude, in batches",
+  "t": "Claude が、まとめて"
+ },
+ "edb70bb0e364": {
+  "en": "places on the map",
+  "t": "地図上の場所"
+ },
+ "ef0410d3a8f3": {
+  "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
+  "t": "このサイトはあなたのブラウザーにいくつかの選択と、オフラインでも動くように開いたページのコピーを残すだけで、それ以外は何もしません。ホストしている GitHub は、ページを送るときにあなたの IP アドレスを見ます。小道具はあなたの端末の時計か日付を読むだけで、何も保存しません。サイトが保存するキーはすべて<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">プライバシーポリシー</a>に名前が載っていて、載っていないものがあるとビルドが止まります。"
+ },
+ "f010a59eb667": {
+  "en": "What stays on your device",
+  "t": "あなたの端末に残るもの"
+ },
+ "f2a5877d8cd0": {
+  "en": "4 or 5",
+  "t": "4か5"
+ },
+ "f33cea5d9e28": {
+  "en": "Where the calendar's dates come from",
+  "t": "暦の日付はどこから来るのか"
+ },
+ "f594f30ef172": {
+  "en": "Your browser's local storage",
+  "t": "あなたのブラウザーのローカルストレージ"
+ },
+ "f6b4863031e0": {
+  "en": "The switch at the top",
+  "t": "上部のスイッチ"
+ },
+ "f7148a1c3c78": {
+  "en": "From today's date to the castle's mood",
+  "t": "今日の日付から城の気分へ"
+ },
+ "ff8e6b923496": {
+  "en": "A World Lore note",
+  "t": "世界観のノート"
+ }
+}

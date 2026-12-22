@@ -15,6 +15,10 @@
   "en": "Bagarisa Fur Toothbrush",
   "t": "バガリサの毛の歯ブラシ"
  },
+ "03e94974fe71": {
+  "en": "Bait",
+  "t": "餌"
+ },
  "040b31cd656b": {
   "en": "The antifreeze gel made with the sap of a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
   "t": "ラクジャのつるの樹液で作る不凍ジェル（植物 &gt; ラクジャ、およびガラクタと宝物 &gt; ラクジャのつる を参照）。つるは寒さを感じるとこれを作るので、冷たい水から引き上げたつるにはまだ少し残っている。"
@@ -55,6 +59,10 @@
   "en": "~5 Pearls",
   "t": "約 5 パール"
  },
+ "15af714f33bf": {
+  "en": "~8 Pearls for a Tier I dose (See Science - Nari Gels &gt; Rakuja Gel)",
+  "t": "ティア I の一服で約8パール（科学 - ナリジェル &gt; ラクジャのジェル を参照）"
+ },
  "160cf8514284": {
   "en": "Loose Fost Stone",
   "t": "ばらのフォスト石"
@@ -70,10 +78,6 @@
  "19ea17b6a2c4": {
   "en": "Jewelry. Sold to jewelers.",
   "t": "装身具。宝石商に売れる。"
- },
- "1a2ed0c8f120": {
-  "en": "<strong>Where there's none:</strong> people burn animal-fat torches, though not usually inside homes. Gandew and Sundeath use more torches than anywhere else, because they're far from where fost stones are mined.",
-  "t": "<strong>ない場所では：</strong>人々は動物の脂のたいまつを燃やすが、ふつう家の中では使わない。ガンデューとサンデスは、フォストストーンが採れる場所から遠いので、ほかのどこよりもたいまつを多く使う。"
  },
  "1a4af89b42c1": {
   "en": "Trinkets, or the glass of a hand-made Fost Lamp.",
@@ -259,10 +263,6 @@
   "en": "Writing Stick",
   "t": "筆記用の棒"
  },
- "4d80541c1dd4": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. It's lit by the salt and the water together, so a splash of ocean water is the quickest way to get one going, and, like the stone in water, a lit lamp keeps beasts away wherever it's carried.",
-  "t": "上に口のあるガラスと木の入れ物に入った、こぶし大のフォストストーン。塩水に触れると、ろうそくより明るく光る（ヴラキにはろうそくもオイルランプもない）。石は主に夜に使えば約一年もつ。大きな新品のフォストランプは異様に明るく（歯医者の診察室のように）、アメジスト何個分もすることがあり、庶民には手痛い値段だ。塩と水の両方で灯るので、海水をひとかけするのがいちばん手っ取り早く、水の中の石と同じく、灯ったランプはどこへ持っていっても獣を遠ざける。"
- },
  "4e1b41ea022a": {
   "en": "None. A good story, and worth about nothing.",
   "t": "なし。いい話の種になるが、値打ちはほぼゼロ。"
@@ -335,10 +335,6 @@
   "en": "Seal Stamp",
   "t": "封印"
  },
- "59cb822763ff": {
-  "en": "15 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "このページの残り15項目は<button class=\"linklike\" data-go-bts>舞台裏</button>にのみあります。"
- },
  "5b4142dffb38": {
   "en": "A charm against drowning, Freeish folk say.",
   "t": "溺れないお守りだとフリーイッシュの人々は言う。"
@@ -355,17 +351,13 @@
   "en": "<strong>Wine/Mead Mug:</strong> gotta be fancy. Wood ~13 Pearls; Bone Wood ~16 Pearls; chitin ~23 Pearls; iron ~29 Pearls; steel ~2 Amethysts; gold ~3 Aquamarines.",
   "t": "<strong>ワイン／蜂蜜酒のジョッキ：</strong>しゃれていなくちゃ。木 約 13 パール、ボーンウッド 約 16 パール、キチン 約 23 パール、鉄 約 29 パール、鋼 約アメジスト 2 個、金 約アクアマリン 3 個。"
  },
- "5d309fe9bcdc": {
-  "en": "It is a nari gel, so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science - Nari Gels).",
-  "t": "これはナリジェルなので、釣り人は自分では作らない。ナリジェルの店が作り、客がつるを持ちこめば安くなる（科学 › ナリジェル を参照）。"
+ "5cb60df4286c": {
+  "en": "Bait. They draw the insect eaters: Hotasol, Karkoi, Trutawa and Rakili.",
+  "t": "餌。虫を食べるものを引き寄せる：ホタソル、カルコイ、トルタワ、ラキリ。"
  },
  "5d70259efbb0": {
   "en": "Inks/Dyes",
   "t": "インク／染料"
- },
- "5e49b52715ce": {
-  "en": "A stone found in the sediment of the Buhraies lake, on the Buhraies Plains, and all the way from Waterfall City to the Sanbi Kingdom. Closer to the ocean, the riverbed lights up where the rocks get too close to salt water. Fauna, and beasts especially, seem to avoid places where it lies underwater.",
-  "t": "ブライエス平原のブライエス湖の堆積物の中や、ウォーターフォール・シティからサンビ王国に至る一帯で見つかる石。海に近いところでは、岩が塩水に近づきすぎた場所で川底が光る。動物、とくに魔獣は、それが水中にある場所を避けるようだ。"
  },
  "5f5a2affd95f": {
   "en": "A plain piece of charcoal ~0–2 Pearls; a charcoal stick ~7 Pearls; a refined charcoal stick ~30 Pearls",
@@ -398,6 +390,10 @@
  "66777a3566ad": {
   "en": "~10 Pearls a bottle",
   "t": "一瓶 ~10 パール"
+ },
+ "66b67b5ad76f": {
+  "en": "Grubs",
+  "t": "地虫"
  },
  "680af4953640": {
   "en": "Jewelry, cheap but sellable.",
@@ -435,10 +431,6 @@
   "en": "The rarest find of all: someone's leather purse, lost to the water with the balls still inside.",
   "t": "いちばん珍しい拾いもの：ボールが入ったまま水に落ちた、誰かの革の財布。"
  },
- "6e66ce3ceef2": {
-  "en": "53 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "このページの残り53項目は<button class=\"linklike\" data-go-bts>舞台裏</button>にのみあります。"
- },
  "6e97b1eafd0e": {
   "en": "The materials and goods of Vraki, from natural resources like Fost Stone (a stone that lights up in salt water and keeps beasts away) and Bone Wood, to…",
   "t": "ヴラキの素材と品物。フォストストーン（塩水の中で光り、魔獣を遠ざける石）やボーンウッドのような天然資源から…"
@@ -458,6 +450,10 @@
  "7414e4da6d8b": {
   "en": "Natural and Crafted Resources (World Lore illustration)",
   "t": "自然と加工の資源（世界観イラスト）"
+ },
+ "74f8c555e312": {
+  "en": "55 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "このページの残り55項目は<button class=\"linklike\" data-go-bts>舞台裏</button>にのみあります。"
  },
  "756046544fb1": {
   "en": "Summary written by AI from the author's notes (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Natural and Crafted Resources.md</a>). <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
@@ -575,10 +571,6 @@
   "en": "Wood People wood is very durable, with a dark red color, and gives off a strong, woody musk when soaked (see <a href=\"/lore/beasts/#wood-people\">Wood People</a>).",
   "t": "ウッドピープルの木はとても丈夫で、濃い赤色をしていて、濡らすと強い木の麝香を放つ（<a href=\"/lore/beasts/#wood-people\">ウッドピープル</a>を参照）。"
  },
- "923c9200e9e6": {
-  "en": "A Bread Plate (See Bread Plate/Bowl) that ended up in the water instead of with the poor.",
-  "t": "貧しい人の手に渡るはずが、水の中に行き着いたパンの皿（パンの皿／鉢 を参照）。"
- },
  "929e5218c0e2": {
   "en": "Topiela skin (See Fauna &gt; Topiela), tanned and laced with braided rope into a waterproof pouch.",
   "t": "トピエラの皮（動物 › トピエラ を参照）をなめし、編んだロープで綴じて防水の小袋にしたもの。"
@@ -639,10 +631,6 @@
   "en": "Natural &amp; Crafted Resources · #HusbandOutWorld",
   "t": "天然資源 &amp; 加工品 · #HusbandOutWorld"
  },
- "9b4f3b06db02": {
-  "en": "54 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "このページの残り54項目は<button class=\"linklike\" data-go-bts>舞台裏</button>にのみあります。"
- },
  "9cb39c0f7a1e": {
   "en": "Half-eaten Fish",
   "t": "食べかけの魚"
@@ -687,10 +675,6 @@
   "en": "Bone Wood",
   "t": "ボーンウッド"
  },
- "a8e2ab930230": {
-  "en": "The antifreeze gel squeezed from a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
-  "t": "ラクジャのつるから絞り出した不凍のジェル（植物 › ラクジャ、そしてがらくたと宝物 › ラクジャのつる を参照）。つるは寒さを感じるとこれを作るので、冷たい水から引き上げたつるにはまだ少し残っている。"
- },
  "a9600f9a93f3": {
   "en": "Everyone buys nari gels (See Science - Nari Gels), so their empty vials end up everywhere, the water included.",
   "t": "誰もがナリジェルを買う（科学 › ナリジェル を参照）ので、空の小瓶は水の中も含め、どこにでも転がっている。"
@@ -702,10 +686,6 @@
  "aae8079e464c": {
   "en": "The wood of the Black Sapphire Tree, a rare lone tree found between Flatland and Forway that looks dead and soaks up Soul Energy from its surroundings (see <a href=\"/lore/flora/#black-sapphire-tree\">Black Sapphire Tree</a>). Dark and dense, it keeps Soul Energy from leaking like no other wood, even better than Soul Wood; it's used with nari stones, sigils and Soul Energy containers to keep the Soul Energy from leaking. A single small or medium tree can cost a whole sapphire. Black wood badges are given to city officials, kingdom representatives and embassy representatives.",
   "t": "ブラックサファイア・ツリーの木材。フラットランドとフォーウェイの間に見られる、枯れたように見えて周囲から魂のエネルギーを吸い取る、珍しい一本立ちの木だ（<a href=\"/lore/flora/#black-sapphire-tree\">ブラックサファイア・ツリー</a>を参照）。黒く緻密で、魂の木よりもさらに、ほかのどんな木よりも魂のエネルギーを漏らさない。ナリストーン、シジル、魂のエネルギーの容器に使われ、魂のエネルギーが漏れないようにする。小さいか中くらいの木一本でサファイア丸ごと一個もする。黒い木の身分証は、都市の役人、王国の代表者、大使館の代表者に与えられる。"
- },
- "acf2e48ff225": {
-  "en": "~8 Pearls",
-  "t": "~8 パール"
  },
  "ad4b77329ac7": {
   "en": "Two lengths of the Wood People's rubbery vine (See Junk &amp; Treasure &gt; Rubbery Vine), braided by hand into a stronger rope. Fishers braid it from vines they pull out of the water.",
@@ -790,6 +770,10 @@
  "bd7eac52298a": {
   "en": "Soul Wood ~22–102 Pearls; Black Wood ~62–158 Pearls (materials and shipping)",
   "t": "魂の木 約 22〜102 パール、ブラックウッド 約 62〜158 パール（材料と輸送費）"
+ },
+ "bdad70d83119": {
+  "en": "Fat grubs and larvae dug from riverbanks and the forest floor, kept in a jar of wet moss. Sold by the jar in every town, and a forager turns them up on the road.",
+  "t": "川岸や森の地面から掘り出した、まるまる太った地虫や幼虫。湿ったコケを入れた瓶で保存する。どの町でも瓶単位で売られていて、道中では採集者が見つけてくる。"
  },
  "be3b58cc65f3": {
   "en": "Old Boot",
@@ -926,10 +910,6 @@
  "dacd4599988d": {
   "en": "Scraps or bait. Worth very little.",
   "t": "くずか餌。ほとんど値打ちはない。"
- },
- "db530238cd9e": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk.",
-  "t": "上に口のあるガラスと木の入れ物に入った、こぶし大のフォストストーン。塩水に触れると、ろうそくより明るく光る（ヴラキにはろうそくもオイルランプもない）。石は主に夜に使えば約一年もつ。大きな新品のフォストランプは異様に明るく（歯医者の診察室のように）、アメジスト何個分もすることがあり、庶民には手痛い値段だ。"
  },
  "df27099ccaf2": {
   "en": "~5 Pearls (soot)",
