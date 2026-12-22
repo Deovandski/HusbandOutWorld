@@ -384,6 +384,10 @@
       if (!panel) return;
       var copyNode = panel.cloneNode(true);
       copyNode.removeAttribute('id');
+      // A picture in a panel waits (loading="lazy") while the panel is hidden, but a copy put into the dialog this way
+      // was never fetched when the dialog opened from a press (a place's close-up stayed an empty grey box): the dialog
+      // shows it now, so it loads now.
+      copyNode.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
       copyNode.querySelectorAll('[data-fill]').forEach(function (slot) {
         slot.textContent = el && el.dataset[slot.dataset.fill] != null ? el.dataset[slot.dataset.fill] : '';
       });

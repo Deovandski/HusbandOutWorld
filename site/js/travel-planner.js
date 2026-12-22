@@ -26,7 +26,8 @@
 //
 // (/data/travel-planner-example.html shows it running.) A page drawn by script calls TravelPlanner.mountAll(container).
 // Options on the tag: data-map (above), data-src (the travel data from somewhere else, like a copy kept for offline use),
-// data-address="off", data-way="ride" (the way picked at the start), and data-paces="1,2,3" with data-pace-label="Days a
+// data-open="1" (start open: it is a FastTab, collapsed to start, that opens by itself for a trip in the address, for
+// #<its id> and for .plan()), data-address="off", data-way="ride" (the way picked at the start), and data-paces="1,2,3" with data-pace-label="Days a
 // circle": a knob for how many days each circle takes (the Vraki West March campaign's pace, the DM's call). Without it a
 // circle is one day, as the World Lore counts it.
 //
@@ -34,6 +35,7 @@
 //   .plan(from, to, opts)  from/to: a place id ("sanbi"), a place's name, or {x, y}; opts: {way, egua, people, sleep, food}.
 //                          Returns the trip (below) and shows it, or null when there's no way.
 //   .clear()               takes the trip off the map and the form
+//   .open()                opens the planner (its FastTab)
 // When a trip is shown, the planner sends "travel-planner:trip" (detail: the trip): { circles: [ids in order], days,
 // nights, cost: {total, crossings, …}, crossings: [{id, name, pearls}], legs, from, to } — so a site can mark its own things (the Vraki campaign rings the circles).
 // Nothing is saved and nothing is sent. Respects prefers-reduced-motion (the chevrons stand still).
@@ -297,8 +299,11 @@
     var list = root.querySelector('datalist');
     var opt = {}; root.querySelectorAll('[data-opt]').forEach(function (x) { opt[x.dataset.opt] = x; });
     var shareBtn = root.querySelector('[data-share]');
+    var tab = root.querySelector('[data-tab]'), sum = root.querySelector('[data-sum]');   // the FastTab and its summary
+    function unfold() { if (tab && !tab.open) tab.open = true; }
+    if (tab && (root.dataset.open === '1' || (root.id && location.hash === '#' + root.id))) tab.open = true;
     var g = null, ends = { from: null, to: null }, picking = null, trip = null, drawn = null;
-    var api = { plan: plan, clear: clear };
+    var api = { plan: function (a, b, o) { unfold(); return plan(a, b, o); }, clear: clear, open: unfold };
     root.travelPlanner = api;
 
     function mapRoot() { var s = root.dataset.map; var m = s && document.querySelector(s); return m && m.matches('[data-layer-map]') ? m : (m && m.querySelector('[data-layer-map]')); }
@@ -411,6 +416,7 @@
     function lv(n) { return n + ' ' + (W['level' + n] || ''); }
 
     function show(t, msg) {
+      if (sum) sum.textContent = t ? endText(t.from) + ' › ' + endText(t.to) + ' · ' + count(t.days, W.day, W.days) + ' · ' + money(t.cost.total) : '';
       if (!t) { out.innerHTML = '<p class="travel-planner__none">' + esc(msg) + '</p>'; undraw(); if (shareBtn) shareBtn.hidden = true; return; }
       var d = g.data, h = '';
       // the way there, as Sinoi shows it: Sanbi ›››› Forway › Flatland
@@ -597,6 +603,7 @@
       if (root.dataset.address === 'off') return;
       var q = new URLSearchParams(location.search);
       if (!q.get('from') || !q.get('to')) return;
+      unfold();   // a shared trip opens the planner to show it
       var asEnd = function (v) { var m = v.match(/^(\d+),(\d+)$/); return m ? { x: +m[1], y: +m[2] } : v; };
       plan(asEnd(q.get('from')), asEnd(q.get('to')), { way: q.get('way'), egua: q.get('egua'), people: q.get('people'), sleep: q.get('sleep'), food: q.get('food') !== '0' });
     }
@@ -658,7 +665,7 @@
       var root = host.querySelector('[data-travel-planner]');
       if (root) {
         if (host.dataset.map) root.dataset.map = host.dataset.map;
-        ['address', 'way', 'src', 'paces', 'paceLabel'].forEach(function (k) { if (host.dataset[k]) root.dataset[k] = host.dataset[k]; });
+        ['address', 'way', 'src', 'paces', 'paceLabel', 'open'].forEach(function (k) { if (host.dataset[k]) root.dataset[k] = host.dataset[k]; });
         setup(root);
       }
       return root;
