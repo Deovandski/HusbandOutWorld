@@ -68,7 +68,7 @@
       (g.adj[a] = g.adj[a] || []).push({ to: b, road: road });
       (g.adj[b] = g.adj[b] || []).push({ to: a, road: road });
     }
-    g.roads = [];
+    g.roads = []; g.edges = {};
     data.routes.forEach(function (r) {
       var road = { from: r.from, to: r.to, via: r.via, main: !!r.main, ids: r.ids, look: r.look, n: g.roads.length };
       g.roads.push(road);
@@ -79,11 +79,15 @@
     (data.lanes || []).forEach(function (l) {
       var road = { from: l.from, to: l.to, ids: l.ids, lane: true, nature: l.nature, heading: l.heading, n: g.roads.length };
       g.roads.push(road);
-      var chain = ['p:' + l.from].concat(l.ids.map(function (c) { return 'c:' + c; }), ['e:' + l.to]);
+      // each lane ends at an edge of its own (e:whiteland@3): two lanes to the same land past the edge don't meet there,
+      // or a trip could leave the map by one lane and come back by the other (Ganyrami to Sanbi by Whiteland, #525)
+      var edge = 'e:' + l.to + '@' + road.n;
+      var chain = ['p:' + l.from].concat(l.ids.map(function (c) { return 'c:' + c; }), [edge]);
       for (var i = 1; i < chain.length; i++) link(chain[i - 1], chain[i], road);
       g.nodeXY['p:' + l.from] = g.place[l.from];
       var last = g.circle[l.ids[l.ids.length - 1]];
-      g.nodeXY['e:' + l.to] = last || g.place[l.to];
+      g.nodeXY[edge] = last || g.place[l.to];
+      (g.edges[l.to] = g.edges[l.to] || []).push(edge);
     });
     g.seat();
   }
@@ -114,7 +118,7 @@
     var g = this, off = g.data.off_road || {};
     if (end.place) {
       var p = end.place;
-      if (p.off_map) return g.adj['e:' + p.id] ? [{ node: 'e:' + p.id, km: 0 }] : [];
+      if (p.off_map) return (g.edges[p.id] || []).map(function (e) { return { node: e, km: 0 }; });
       if (g.adj['p:' + p.id]) return [{ node: 'p:' + p.id, km: 0 }];
       if (p['in'] && g.place[p['in']]) return g.attach({ place: g.place[p['in']], x: g.place[p['in']].x, y: g.place[p['in']].y });
     }
@@ -401,7 +405,7 @@
     function nodeName(n) {
       if (!n) return '';
       if (n.charAt(0) === 'p') return g.place[n.slice(2)].name;
-      if (n.charAt(0) === 'e') return g.place[n.slice(2)] ? g.place[n.slice(2)].name : n.slice(2);
+      if (n.charAt(0) === 'e') { var id = n.slice(2).split('@')[0]; return g.place[id] ? g.place[id].name : id; }
       return '#' + n.slice(2);
     }
     function lv(n) { return n + ' ' + (W['level' + n] || ''); }
