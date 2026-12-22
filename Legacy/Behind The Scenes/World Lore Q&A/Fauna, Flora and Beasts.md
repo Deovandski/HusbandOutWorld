@@ -29,6 +29,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L19 | Tenderthrough, Lonllow and Buzeta | Applied |
 | L20 | Koalin and Big Wingas | Applied |
 | L21 | Piratu only at the Delta's mouth | Applied |
+| L22 | Rakili in the Flatland Lakes too | Applied |
 | L23 | Land regions in the World Lore | Applied |
 
 ---
@@ -310,6 +311,22 @@ After the map was built, the Habitat lines in Fauna.md still said what they said
 **Applied**
 - Fauna.md › Piratu › Habitat: "Cruro Swamps and the Shared Delta, only at its mouth by Deltacross, never upstream. Shallows."
 - The same issue brought the Habitat lines of Winga and Pink Winga (L5, L12, L13), Legunia (L4), Barina (L8, L10), Wozen (L11) and the Sanbi fish (L15) in line with his rulings above, so the map's dialogs quote lines that agree with the map.
+
+---
+
+## L22. Rakili in the Flatland Lakes too
+
+When the Flatland Lakes became a water region of its own (World Map W11), Fauna's Food Chains still gave one chain for the desert ponds, under the Midridge Ponds alone, and Rakili's Habitat named only the Midridge Ponds (GitHub issue #455). Sinoi the Fisherman then put the Rakili in the Flatland Lakes as well (Deovandski/Sinoi-the-fisherman#995).
+
+**Asked** (2026-12-21): Rakili: the game now has it in the Flatland Lakes too, but the lore says only the Midridge Ponds. Should the lore follow the game? Does its food chain (Rakili to Sayna and the desert birds) live there too?
+
+**Deovandski's answer** (2026-12-21, word for word)
+> husbandOutWorld or sets of officially, all other sources derive from it. Make the change. Adjust food chain of needed.
+
+**Applied**
+- Fauna.md › Rakili › Habitat: "Midridge Ponds and the Flatland Lakes."
+- Fauna.md › Food Chains › Desert ponds now names both, the Midridge Ponds and the Flatland Lakes: the Rakili chain (to the Sayna and the desert birds) and Barina eating insects in both; Culuim only in the Midridge Ponds (L10).
+- `content/habitats.json`: Rakili lives in the Flatland Lakes too. `content/water-regions.json`: the Flatland Lakes' line names the Rakili beside the Barina.
 
 ---
 

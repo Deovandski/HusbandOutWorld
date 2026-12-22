@@ -55,9 +55,9 @@
   * Rusiara sings down Wingas and waterbirds. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Fost Run** (the river from the fall at Waterfall down to Fostwater's harbor) (See World Lore Q&A › Lore Consistency, #275.)  
   * Only small fish: the big things stay away from the Fost stone. Trutawa leap there, and the Bagnazu there are young, small ones. (See World Lore Q&A › Lore Consistency, #275.)  
-* **Desert ponds** (Midridge Ponds)  
-  * Algae and larvae → Rakili → the Sayna and the desert birds. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
-  * Insects → Barina. Culuim worms eat the ground of the banks. (See World Lore Q&A › Lore Consistency, #275.)  
+* **Desert ponds** (Midridge Ponds and Flatland Lakes) (See World Lore Q&A › World Map, W11.)  
+  * Algae and larvae → Rakili → the Sayna and the desert birds, in both. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › Fauna, Flora and Beasts, L22.)  
+  * Insects → Barina, in both. Culuim worms eat the ground of the banks, in the Midridge Ponds only. (See World Lore Q&A › Lore Consistency, #275.) (See World Lore Q&A › Fauna, Flora and Beasts, L10.)  
 * **Hifuna Lakes**  
   * Green algae → Kumurso, the most common Hash fish → whatever Hash thing eats it. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Boiling Lake**  
@@ -936,7 +936,7 @@
 * **Habitat**  
   * Lukewarm Buhraies Lake and Buhraies Region  
     * Much bigger Fihi fish on Lukewarm Buhraies Lake. They eat humans.  
-  * Also found, fewer, sometimes, in the Tolerideme Sea, the lakes on top of the Buhraies Plains around Tolerideme and Wingarest. (See World Lore Q&A › Sinoi the Fisherman, P23.)  
+  * The Tolerideme Sea, the lakes on top of the Buhraies Plains around Tolerideme and Wingarest: most people catch Fihi up here. (See World Lore Q&A › Sinoi the Fisherman, P23.)  
 
 * ## **Economic Value**
 
@@ -2986,7 +2986,7 @@
   * The name comes from Japanese rakuda (camel) and killi(fish). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Inspired by: The killifish whose eggs wait out the dry season in the mud; the camel. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Habitat**  
-  * Midridge Ponds. Shore and shallows. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Midridge Ponds and the Flatland Lakes. Shore and shallows. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › Fauna, Flora and Beasts, L22.)  
 
 * ## **Economic Value**
 

@@ -41,7 +41,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P19 | Bait: what each bait draws, Hotasol Bait at Deltacross, Grubs, and roe as bait | Applied |
 | P20 | Lure Glow Gel: Hotasol glow on a lure | Applied |
 | P21 | Keeping fish at home: barrels, glass tanks and ponds | Applied |
-| P23 | The Fihi in the Tolerideme Sea | Applied |
+| P23 | The Fihi in the Tolerideme Sea | Applied, with his follow-up of 2026-12-22 (#491) |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -839,7 +839,18 @@ GitHub issue #489, from the game's issue #996 (Deovandski/Sinoi-the-fisherman#99
 - The Bagnazu at the bottom of End Lake: already in its Habitat line (Q18). End Lake isn't drawn on the World Map, so `content/habitats.json` has no area for it.
 - The Dock Sanbi at the docks of Sanbi, Tastyleaf and Triangle, and the Piratu at the Delta's mouth by Deltacross (Fauna, Flora and Beasts, L13): `content/habitats.json` names those as land areas (`docks`, `delta-mouth`), and the game fishes them at the same places.
 
-**Still open:** *City.md › Flatland › Abandoned Dock (#3)* says "Most people catch Fihi on the Buhraies Plains instead", which reads as more than "fewer, sometimes". Asked as a follow-up: should the Tolerideme Sea be where the Fihi lives, beside Lukewarm Lake?
+**Still open then:** *City.md › Flatland › Abandoned Docker (#3)* says "Most people catch Fihi on the Buhraies Plains instead", which reads as more than "fewer, sometimes". Asked as a follow-up: should the Tolerideme Sea be where the Fihi lives, beside Lukewarm Lake? Answered below.
+
+**Asked as a follow-up** (2026-12-22, question 4 of that day's second batch, in the chat)
+> City.md says most people catch Fihi on the Buhraies Plains: should the Tolerideme Sea be a home water (main, full bite rate) rather than "also"?
+
+**Deovandski's answer** (2026-12-22, word for word)
+> Yes for Fihi.
+
+**Applied** (2026-12-22, GitHub issue #491; replaces the "also" applied above)
+- *Fauna.md › Fihi › Habitat*: the "Also found, fewer, sometimes" line becomes "The Tolerideme Sea, the lakes on top of the Buhraies Plains around Tolerideme and Wingarest: most people catch Fihi up here. (See World Lore Q&A › Sinoi the Fisherman, P23.)" "Most people catch Fihi" is *City.md › Flatland › Abandoned Docker (#3)*'s own line, and it now agrees with the Website Description's "They are commonly found on Buhraies plains" and with the Tolerideme Sea's own note in *Land.md › Water Regions* ("Most people catch their Fihi up here").
+- `content/habitats.json` › Fihi: the Tolerideme Sea (`water:F2`) moves from `also` to `main`, beside Lukewarm Lake (`water:F1`), and "Tolerideme Sea" joins its tags. The Hifuna Lakes (`water:F12`) stay in `also`. On the World Map, the Fihi now lights up the Tolerideme Sea as a place it lives.
+- The abridged Fauna (`content/bts/World Lore/`) follows.
 
 ---
 
