@@ -532,10 +532,16 @@
       svg.appendChild(grp);
       if (m.layerMap) m.layerMap.tag('travel', t.circles);
       var len = lane.getTotalLength(), W0 = +m.dataset.w;
-      var start = performance.now(), grow = calm ? 0 : Math.min(1600, 300 + len / 4), live = true, raf;
+      var start = performance.now(), grow = calm ? 0 : Math.min(1600, 300 + len / 4), live = true, raf = 0, stopped = 0;
+      // It only runs while the map can be seen: not scrolled away, and not on a page that was swapped for another
+      // (the West March site changes pages without reloading). It carries on where it stopped.
+      function run() { if (live && !raf) { if (stopped) { start += performance.now() - stopped; stopped = 0; } raf = requestAnimationFrame(frame); } }
+      function pause() { if (raf) { cancelAnimationFrame(raf); raf = 0; if (!calm) stopped = performance.now(); } }
       function scale() { var r = svg.getBoundingClientRect(); return r.width ? r.width / W0 : 0.25; }
       function frame(now) {
+        raf = 0;
         if (!live) return;
+        if (!svg.isConnected) { if (!calm) stopped = performance.now(); return; }
         var k = scale(), px = 1 / k;            // one screen pixel, in map pixels
         a.setAttribute('r', 7 * px); z.setAttribute('r', 7 * px); a.style.strokeWidth = z.style.strokeWidth = (2.5 * px) + 'px';
         var shown = grow ? Math.min(1, (now - start) / grow) : 1;
@@ -556,10 +562,12 @@
         }
         if (!calm || shown < 1) raf = requestAnimationFrame(frame);
       }
-      raf = requestAnimationFrame(frame);
-      var ro = window.ResizeObserver ? new ResizeObserver(function () { if (calm) raf = requestAnimationFrame(frame); }) : null;
+      run();
+      var ro = window.ResizeObserver ? new ResizeObserver(function () { if (calm) run(); }) : null;
       if (ro) ro.observe(svg);
-      drawn = { stop: function () { live = false; cancelAnimationFrame(raf); if (ro) ro.disconnect(); grp.remove(); } };
+      var io = window.IntersectionObserver ? new IntersectionObserver(function (es) { if (es[es.length - 1].isIntersecting) run(); else pause(); }) : null;
+      if (io) io.observe(svg);
+      drawn = { stop: function () { live = false; cancelAnimationFrame(raf); if (ro) ro.disconnect(); if (io) io.disconnect(); grp.remove(); } };
       if (m.layerMap) {   // bring the whole trip into view
         var xs = pts.map(function (p) { return p[0]; }), ys = pts.map(function (p) { return p[1]; });
         m.layerMap.show((Math.min.apply(null, xs) + Math.max.apply(null, xs)) / 2, (Math.min.apply(null, ys) + Math.max.apply(null, ys)) / 2);

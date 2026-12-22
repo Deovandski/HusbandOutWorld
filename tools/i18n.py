@@ -250,6 +250,89 @@ LRI, PDI = '\u2066', '\u2069'   # LEFT-TO-RIGHT ISOLATE, POP DIRECTIONAL ISOLATE
 NO_ISOLATE = {'script', 'style', 'textarea', 'template', 'noscript'}
 
 
+# ---------------------------------------------------------------- search
+
+def _plain(s):
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
+
+
+def _key(s):
+    """Only the letters and digits: the index's text lost its Markdown marks, the page's its tags."""
+    return re.sub(r'[\W_]+', '', s).lower()
+
+
+def search_plan(idx, inv):
+    """Which segments each entry of the English search index is made of, once for every language:
+    [{'t': [(hash or None, English)], 's': [...], 'x': [(hash, share of it that's used, how much of the text it is)],
+    'xb': [...]}]. The index holds the
+    first sentences of a text, so its segments are found on the entry's own page, in order. Public text (x) never
+    takes part of a Behind The Scenes segment."""
+    everywhere, pages = {}, {}
+    for url, page in inv['pages'].items():
+        starts = pages.setdefault(url, defaultdict(list))
+        for h, en, _, layer in page['segments']:
+            k = _key(_plain(en))
+            if k:
+                everywhere.setdefault(k, h)
+                if len(k) >= 3:
+                    starts[k[:3]].append((k, h, layer))
+        for v in starts.values():
+            v.sort(key=lambda x: -len(x[0]))
+
+    def label(s):
+        return [(everywhere.get(_key(part)), part) for part in s.split(' · ')]
+
+    def text(s, starts, public):
+        k, at, out = _key(s), 0, []
+        while at < len(k):
+            rest = k[at:]
+            near = starts.get(rest[:3], ())
+            part = None if len(rest) < 12 else next(   # the shortest that starts with all of it
+                (x for x in reversed(near) if x[0].startswith(rest) and (x[0] == rest or not (public and x[2] == 'bts'))), None)
+            whole = None if part else next((x for x in near if rest.startswith(x[0])), None)   # the longest
+            if whole:
+                out.append((whole[1], 1, len(whole[0]) / len(k)))
+                at += len(whole[0])
+            elif part:   # often the index stopped partway through it
+                out.append((part[1], len(rest) / len(part[0]), len(rest) / len(k)))
+                break
+            else:
+                at += 1
+        return out
+
+    return [{'t': label(e['t']), 's': label(e['s']),
+             **{f: text(e[f], pages.get(e['u'].split('#')[0], {}), f == 'x') for f in ('x', 'xb') if e.get(f)}} for e in idx]
+
+
+def translate_search(idx, plan, store):
+    """The search index in one language. What isn't translated stays in English; `e` keeps the English title, so a
+    name typed in English is still found."""
+    def text(parts):
+        out, found = [], 0
+        for h, share, weight in parts:
+            t = _plain(store.get(h, ''))
+            found += weight if t else 0
+            if t and share < 1:
+                cut = t[:max(1, round(len(t) * share))]
+                t = (cut.rsplit(' ', 1)[0] if ' ' in cut[-20:] else cut).rstrip(',;:、，') + '…'
+            if t:
+                out.append(t)
+        return ' '.join(out) if found >= .7 else ''   # mostly untranslated: better the whole English text
+
+    res = []
+    for e, p in zip(idx, plan):
+        new = dict(e)
+        for f in ('t', 's'):
+            new[f] = ' · '.join(_plain(store.get(h) or en) for h, en in p[f])
+        for f in ('x', 'xb'):
+            if p.get(f):
+                new[f] = text(p[f]) or e[f]
+        if new['t'] != e['t']:
+            new['e'] = e['t']
+        res.append(new)
+    return res
+
+
 def isolate_hashtags(body):
     """#153: in a right-to-left page the browser's bidi rules push the '#' of #HusbandOutWorld to the far end
     ("HusbandOutWorld#"). Wrap every #HusbandOutWorld in the page's text (never URLs or attributes) in a

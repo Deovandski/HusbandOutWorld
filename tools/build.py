@@ -8,7 +8,7 @@ content/ holds the page map, alt text and typo fixes. Nothing here writes lore.
 
 Usage: python tools/build.py [--out _site] [--cache .media-cache] [--no-images]
 """
-import argparse, base64, hashlib, html, io, json, os, re, shutil, sys, unicodedata
+import argparse, base64, hashlib, html, io, json, os, re, shutil, subprocess, sys, unicodedata
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from difflib import SequenceMatcher
@@ -19,6 +19,7 @@ from PIL import Image, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import i18n  # the translations (tools/i18n.py)
+from warn import WARN
 import mdtwin  # Markdown twins of translated pages (tools/mdtwin.py)
 import pwa  # the installable app: manifest, icons, service worker (tools/pwa.py)
 import chronology  # the Story Chronology and its tree grid component (tools/chronology.py)
@@ -288,7 +289,7 @@ def convert_image(job):
         im.thumbnail((size, size * 3), Image.LANCZOS)
         im.save(dst, 'WEBP', quality=82, method=4)
     except Exception as ex:
-        print('image failed', src, ex, file=sys.stderr)
+        print(f'{WARN}image failed: {src}: {ex}', file=sys.stderr)
 
 # --------------------------------------------------------------------------- markdown
 
@@ -583,8 +584,8 @@ def quiz_card_html(bank, answers=(), facts=(), chatter=(), words=None, helper=''
     """Reusable component: a multiple-choice quiz with a score card and a helper (script site/js/quiz-card.js, styles
     site/css/quiz-card.css), ported from Deovandski/Deovandski (PhotoQuiz.astro, #290) for #151, with the picture made
     optional. `bank` is a list of picture questions {answer, kind, img, alt, more} (their answers come from `answers`,
-    [{key, name, kind, group}], with the words "ask_<kind>") or text questions {q, options, right, more} (`right` is
-    the index of the right option). `facts` [{key, text}] and `chatter` [text] are what the helper says; `words`
+    [{key, name, kind, group}], with the words "ask_<kind>") or text questions {id, q, options, right, more} (`right` is
+    the index of the right option, `id` what the "seen" list remembers it by). `facts` [{key, text}] and `chatter` [text] are what the helper says; `words`
     overrides QUIZ_WORDS. Every word is in the markup, so the translations reach it."""
     w = dict(QUIZ_WORDS, **(words or {}))
     items = []
@@ -592,7 +593,8 @@ def quiz_card_html(bank, answers=(), facts=(), chatter=(), words=None, helper=''
         more = f' data-more="{esc(q["more"])}"' if q.get('more') else ''
         if 'q' in q:
             opts = ''.join(f'<li{" data-right" if i == q["right"] else ""}>{esc(o)}</li>' for i, o in enumerate(q['options']))
-            items.append(f'<li{more}><p>{esc(q["q"])}</p><ul>{opts}</ul></li>')
+            qid = f' data-id="{esc(q["id"])}"' if q.get('id') else ''
+            items.append(f'<li{qid}{more}><p>{esc(q["q"])}</p><ul>{opts}</ul></li>')
         else:
             items.append(f'<li data-answer="{esc(q["answer"])}" data-kind="{esc(q["kind"])}" data-img="{esc(q["img"])}" '
                          f'data-alt="{esc(q.get("alt", ""))}"{more}></li>')
@@ -1979,9 +1981,12 @@ class Builder:
             os.makedirs(os.path.join(self.out, 'media'), exist_ok=True)
             mp3 = os.path.join(self.out, 'media', 'pronunciation.mp3')
             src_name = 'pronunciation.mp3'
-            if shutil.which('ffmpeg'):
-                os.system(f'ffmpeg -loglevel error -y -i "{wav}" -b:a 96k "{mp3}"')
-            else:
+            made = shutil.which('ffmpeg') and subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', wav, '-b:a', '96k', mp3]).returncode == 0
+            if not made:   # no ffmpeg, or it couldn't: the recording as it is
+                if shutil.which('ffmpeg'):
+                    print(f'{WARN}the pronunciation recording could not be made smaller; the page uses the original', file=sys.stderr)
+                    if os.path.exists(mp3):
+                        os.remove(mp3)
                 src_name = 'pronunciation.wav'
                 shutil.copyfile(wav, os.path.join(self.out, 'media', src_name))
             if True:
@@ -2112,7 +2117,12 @@ class Builder:
         p = Page('/search/', 'Search', 'Search')
         p.html = ('<h1>Search</h1><input id="search-page-input" class="filter" type="search" placeholder="Search the novel and the lore…" aria-label="Search">'
                   '<p class="muted layer public-only">Searching Public pages. Switch to Behind The Scenes to search the full notes too.</p>'
-                  '<ol id="search-results" class="search-results"></ol>')
+                  '<ol id="search-results" class="search-results"></ol>'
+                  # what the search writes (site/js/app.js), here so the translations reach it
+                  '<div class="search-words" hidden><span data-k="none">No matches.</span>'
+                  '<span data-k="nonePublic">No matches in Public pages.</span>'
+                  '<span data-k="bts">Behind the Scenes</span>'
+                  '<span data-k="failed">The search couldn\'t load. Check your connection and type again.</span></div>')
         p.desc = 'Search the #HusbandOutWorld website.'
         self.add(p)
 
@@ -2256,7 +2266,7 @@ class Builder:
             more = q.get('more') or page_of.get(q['source'])
             if not more:
                 raise SystemExit(f'content/trivia.json question {i + 1}: no page shows {q["source"]}; add it to "pages"')
-            bank.append({'q': q['q'], 'options': q['options'], 'right': q['right'], 'more': more})
+            bank.append({'id': hashlib.sha1(q['q'].encode()).hexdigest()[:8], 'q': q['q'], 'options': q['options'], 'right': q['right'], 'more': more})
         sprite = CFG['playground']['bagarisa']
         words = dict(g['words'])
         return quiz_card_html(bank, words=words, helper=pixel_bagarisa_html(sprite, sprite['label']),
@@ -2371,6 +2381,10 @@ class Builder:
             s.pop('sub', None)
         os.makedirs(os.path.join(self.out, 'data'), exist_ok=True)
         json.dump(idx, open(os.path.join(self.out, 'data', 'search.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+        plan = i18n.search_plan(idx, inv) if langs else None
+        for code, meta, store in langs:   # the same index in each language, from the translations its pages already use
+            json.dump(i18n.translate_search(idx, plan, store), open(os.path.join(self.out, 'data', f'search.{code}.json'), 'w', encoding='utf-8'),
+                      ensure_ascii=False, separators=(',', ':'))
         json.dump(self.glossary, open(os.path.join(self.out, 'data', 'glossary.json'), 'w'), ensure_ascii=False, indent=1)
         if self.families:   # every family tie with its layer and sources, and how names work (#235)
             json.dump(self.families.data_json(), open(os.path.join(self.out, 'data', 'families.json'), 'w'), ensure_ascii=False, indent=1)

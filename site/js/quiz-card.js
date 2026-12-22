@@ -25,7 +25,8 @@
 //   data-rounds      questions per game (10). data-choices  answers per picture question (4).
 //   data-save        local storage key for the best score ('' or none saves nothing). Only the score (and, with
 //                    data-track-seen, which questions you've already had) is kept, in this browser; never sent.
-//   data-track-seen  draw questions you haven't seen yet first, until you've seen them all.
+//   data-track-seen  draw questions you haven't seen yet first, until you've seen them all. Each question's
+//                    data-id says which one it is (without it, its place in the list).
 // Picture questions ask the string "ask_<kind>"; wrong answers are the same kind as the right one, from other groups.
 // Words: every word it shows is in the page (strings, answers, facts, chatter), so the translations reach them.
 // The helper: while it talks, the helper button's first child gets data-awake="true" (sprites wake up).
@@ -55,6 +56,7 @@
     function store(s) { if (!KEY) return; try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { /* private mode: lasts this visit */ } }
 
     var bank = Array.prototype.map.call(root.querySelectorAll('.quiz-card__bank > li'), function (li, i) {
+      i = li.getAttribute('data-id') || i;
       if (li.hasAttribute('data-answer')) {
         return { i: i, answer: li.getAttribute('data-answer'), kind: li.getAttribute('data-kind') || '',
                  img: li.getAttribute('data-img') || '', alt: li.getAttribute('data-alt') || '', more: li.getAttribute('data-more') || '' };
@@ -142,6 +144,7 @@
       board.hidden = false;
       if (hintEl) hintEl.textContent = msg('hintLeft');
       if (helper) helper.disabled = false;
+      scoreEl.textContent = 0;
       show();
     }
     function show() {
@@ -193,7 +196,8 @@
       nextBtn.focus({ preventScroll: true });
       if (TRACK) {
         var s = load();
-        s.seen = Array.isArray(s.seen) ? s.seen : [];
+        // Only questions still in the bank count (saves from before 2026-12-22 held their positions instead).
+        s.seen = (Array.isArray(s.seen) ? s.seen : []).filter(function (id) { return bank.some(function (b) { return b.i === id; }); });
         if (s.seen.indexOf(q.i) < 0) s.seen.push(q.i);
         if (s.seen.length >= bank.length) s.seen = [];
         store(s);
