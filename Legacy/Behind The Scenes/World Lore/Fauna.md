@@ -936,7 +936,7 @@
 * **Habitat**  
   * Lukewarm Buhraies Lake and Buhraies Region  
     * Much bigger Fihi fish on Lukewarm Buhraies Lake. They eat humans.  
-  * Also found, fewer, sometimes, in the Tolerideme Sea, the lakes on top of the Buhraies Plains around Tolerideme and Wingarest. (See World Lore Q&A › Sinoi the Fisherman, P23.)  
+  * The Tolerideme Sea, the lakes on top of the Buhraies Plains around Tolerideme and Wingarest: most people catch Fihi up here. (See World Lore Q&A › Sinoi the Fisherman, P23.)  
 
 * ## **Economic Value**
 

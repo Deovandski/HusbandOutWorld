@@ -134,3 +134,7 @@ Ptaina's size in its picture is about 45 cm long, roughly, as the arrow in the p
 ## Sinoi the Fisherman Q&A (2026-12-22, P23)
 
 The Fihi is also found, fewer, sometimes, in the Tolerideme Sea: the author's "yes" on the game's issue Deovandski/Sinoi-the-fisherman#996, and his answer of 2026-12-22, "The game needs to obey the world lore always, if there is something discrepant we will need to fix on HusbandOutWorld", both saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P23). The abridged Habitat line gets the same sentence as the raw text. Also changed in the raw notes.
+
+## Sinoi the Fisherman Q&A follow-up (2026-12-22, P23, issue #491)
+
+The Fihi lives in the Tolerideme Sea, not only "also found, fewer, sometimes": asked "City.md says most people catch Fihi on the Buhraies Plains: should the Tolerideme Sea be a home water (main, full bite rate) rather than "also"?", the author answered "Yes for Fihi.", saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P23). The abridged Habitat line now says it also lives in the Tolerideme Sea, where most people catch their Fihi (City.md › Flatland › Abandoned Docker (#3): "Most people catch Fihi on the Buhraies Plains instead"). Also changed in the raw notes.
