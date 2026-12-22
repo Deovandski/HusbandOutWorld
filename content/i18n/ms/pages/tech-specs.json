@@ -23,21 +23,65 @@
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "Kronologi Cerita, hari lahir, lore dan novel"
  },
+ "04f132f276bf": {
+  "en": "A pull request",
+  "t": "Satu pull request"
+ },
+ "0553f187bd07": {
+  "en": "Your layers (which are on, their order and how see-through), in this browser only",
+  "t": "Lapisan anda (yang mana dihidupkan, susunannya dan sejauh mana ia lut sinar), dalam pelayar ini sahaja"
+ },
+ "077414246f60": {
+  "en": "The planner above the Interactive World Map works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed.",
+  "t": "Perancang di atas Peta Dunia Interaktif mengira perjalanan dari mana-mana ke mana-mana: bilangan hari dan kos, dengan setiap bayaran penyeberangan ditunjukkan pada barisnya sendiri. Peraturannya ialah angka dalam satu fail, dan Lore Dunia menyatakan peraturan yang sama dengan kata-kata. Angka yang belum diputuskan oleh penulis ditanda Dicadangkan."
+ },
  "094090718404": {
   "en": "Choice: ",
   "t": "Pilihan:"
+ },
+ "0a463b4cdae6": {
+  "en": "Technical specification",
+  "t": "Spesifikasi teknikal"
  },
  "0ab1dd8aab17": {
   "en": "The Vraki date",
   "t": "Tarikh Vraki"
  },
+ "0b4fc2f97783": {
+  "en": "Stats for nerds and the 404 page",
+  "t": "Statistik untuk nerd dan halaman 404"
+ },
  "0ca934e4b7af": {
   "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
   "t": "<code translate=\"no\">h</code> ialah hash 32-bit tetap bagi nombor minggu itu, diskalakan dari 0 hingga 1. Langkah yang sama ada dalam binaan dan dalam skrip papan tanda, dan <a href=\"/data/castle-mood.json\">castle-mood.json</a> memuatkannya dengan contoh yang dikira, supaya permainan boleh menunjukkan mood yang sama."
  },
+ "0d8a7046c8d3": {
+  "en": "Store",
+  "t": "Tempat simpanan"
+ },
+ "0e02c95fc1a6": {
+  "en": "The UOM sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
+  "t": "Helaian UOM daripada <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>"
+ },
+ "0e19d581230f": {
+  "en": "every picture on every page is there, and the site fits in GitHub Pages' 1 GB",
+  "t": "setiap gambar di setiap halaman ada, dan laman muat dalam 1 GB GitHub Pages"
+ },
  "0f2cb58d817a": {
   "en": "The Vraki week",
   "t": "Minggu Vraki"
+ },
+ "0f77214ac098": {
+  "en": "The author's World Map, never edited: the layers are drawn over it",
+  "t": "Peta Dunia penulis, tidak pernah disunting: lapisan dilukis di atasnya"
+ },
+ "122706efc2aa": {
+  "en": "The roads",
+  "t": "Jalan"
+ },
+ "130e1e631b42": {
+  "en": "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)",
+  "t": "<code translate=\"no\">Legacy/</code>, karya asal penulis, dan <code translate=\"no\">content/</code>, hanya yang tiada dalam Legacy (pembetulan paparan, teks alt, ringkasan, peta halaman)"
  },
  "13a11f615f10": {
   "en": "Bad Mood or Furious",
@@ -51,9 +95,25 @@
   "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
   "t": "Tiada yang ditaip ke dalam kalendar: binaan mengumpul setiap tarikh pada setiap binaan. Bulan, panjangnya dan hari dalam minggu datang daripada hamparan Kalendar Dunia, helaian yang sama yang digunakan untuk mengira Mood Istana."
  },
+ "16f8017907ec": {
+  "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
+  "t": "Laluan fail adalah dalam <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repositori</a>, dari akarnya. Alamat yang bermula dengan /data/ berada di laman web ini. Jika sesuatu sebab kami simpulkan sendiri, dan bukan diberi oleh penulis, teksnya menyatakan begitu."
+ },
+ "183a3b22852f": {
+  "en": "The site can be installed on phones and computers from Settings › App. Pages always come from the server first, so a reader sees a new version on the very next visit; only styles and scripts with a version in their address are served from the saved copy first.",
+  "t": "Laman ini boleh dipasang pada telefon dan komputer dari Tetapan › Aplikasi. Halaman sentiasa datang daripada pelayan dahulu, jadi pembaca melihat versi baharu pada lawatan seterusnya; hanya gaya dan skrip yang mempunyai versi dalam alamatnya dihidangkan daripada salinan simpanan dahulu."
+ },
  "19b6251f5125": {
   "en": "Nothing translated twice",
   "t": "Tiada yang diterjemah dua kali"
+ },
+ "1a1cd2e85672": {
+  "en": "Pull request check",
+  "t": "Semakan pull request"
+ },
+ "1c93b1b3dc79": {
+  "en": "The search index",
+  "t": "Indeks carian"
  },
  "1d4b0d7039db": {
   "en": "one piece of HTML",
@@ -63,6 +123,10 @@
   "en": "From your clock to a half timehunk",
   "t": "Daripada jam anda ke separuh timehunk"
  },
+ "20eedf71b128": {
+  "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
+  "t": "<a href=\"/lore/calendar/\">Kalendar Vraki</a> (Di Sebalik Tabir), dan satu tab dalam Kronologi Cerita setiap jilid"
+ },
  "218f37ac7c7d": {
   "en": "Under the hood",
   "t": "Di sebalik tabir teknikal"
@@ -70,6 +134,10 @@
  "21c19a46c704": {
   "en": "pages in English",
   "t": "halaman dalam bahasa Inggeris"
+ },
+ "234507bf3463": {
+  "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, regions, factions and danger), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
+  "t": "<code translate=\"no\">content/world-map.json</code> (tempat, bulatan jalan, laluan, label, wilayah, puak dan bahaya), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"
  },
  "264c21d963aa": {
   "en": "Names by sound",
@@ -79,6 +147,18 @@
   "en": "Cut into pieces",
   "t": "Dipotong kepada kepingan"
  },
+ "29bb3d2f0d34": {
+  "en": "The pull request check runs the same build the site is published with, only without the pictures, so it is quick.",
+  "t": "Semakan pull request menjalankan binaan yang sama seperti yang digunakan untuk menerbitkan laman, cuma tanpa gambar, jadi ia pantas."
+ },
+ "2a6ae304bc3f": {
+  "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
+  "t": "Bagaimana laman web ini dibina dan diterbitkan, dari mana datangnya kata-katanya, bagaimana dua lapisan, terjemahan dan carian berfungsi, dan bagaimana peta, perancang perjalanan dan alat kecil di setiap halaman tahu apa yang perlu ditunjukkan. Setiap spesifikasi bermula dengan carta alir, kemudian helaian spesifikasinya, kemudian kata-kata dan sebabnya."
+ },
+ "2b59cd20728b": {
+  "en": "Broken builds show before merging",
+  "t": "Binaan rosak kelihatan sebelum digabungkan"
+ },
  "2bbcbca0fd74": {
   "en": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
   "t": "Fail peta ialah tempat setiap titik dijejak. Binaan menerbitkan peta yang siap dan data yang sama di bawah /data/, dan permainan serta kempen membacanya dari situ, jadi sesuatu jalan berubah di satu tempat dan di mana-mana serentak. Bilangan jalan adalah hak pengarang untuk ditetapkan."
@@ -86,6 +166,14 @@
  "2c99ddb3731d": {
   "en": "the novels, the lore and the art, in Legacy/",
   "t": "novel, lore dan seni, dalam Legacy/"
+ },
+ "2eb56be3c2d9": {
+  "en": "Sources",
+  "t": "Sumber"
+ },
+ "2ef88eb05e2b": {
+  "en": "The travel rules",
+  "t": "Peraturan perjalanan"
  },
  "2f1498745e2b": {
   "en": "This site",
@@ -95,6 +183,10 @@
   "en": "what everyone sees",
   "t": "apa yang semua orang lihat"
  },
+ "30eb6b7c2b86": {
+  "en": "From and to",
+  "t": "Dari dan ke"
+ },
  "320110ca7070": {
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "Apa sahaja yang ditunjukkan di lebih daripada satu tempat datang daripada satu sumber dan tidak pernah ditampal dua kali: novel, lore, glosari, carian, salinan Markdown dan terjemahan semuanya dibina daripada fail yang sama."
@@ -103,21 +195,69 @@
   "en": "so a mood builds and lingers for a few days",
   "t": "supaya sesuatu mood terbina dan berlarutan beberapa hari"
  },
+ "34553a16b86c": {
+  "en": "any two places on the map",
+  "t": "mana-mana dua tempat pada peta"
+ },
+ "35bbefb6dbd2": {
+  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
+  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: diterjemah AI, daripada karya asal"
+ },
+ "35f49dcfbfb2": {
+  "en": "Sent",
+  "t": "Dihantar"
+ },
  "38efd2acf825": {
   "en": "Saved to: ",
   "t": "Disimpan ke:"
+ },
+ "3941bab9e177": {
+  "en": "Publishes",
+  "t": "Menerbitkan"
+ },
+ "3960ec4ca5fb": {
+  "en": "Host",
+  "t": "Hos"
+ },
+ "3a5ca649b7ee": {
+  "en": "Merged to main",
+  "t": "Digabungkan ke main"
+ },
+ "3af44813f89e": {
+  "en": "The Gregorian Calendar Comparison sheet of the World Calendar spreadsheet",
+  "t": "Helaian Gregorian Calendar Comparison daripada hamparan World Calendar"
  },
  "3b50aad9dd12": {
   "en": "GitHub Pages",
   "t": "GitHub Pages"
  },
+ "3b9d1d746630": {
+  "en": "Roads and places",
+  "t": "Jalan dan tempat"
+ },
+ "3bc3d2053f50": {
+  "en": "Search index",
+  "t": "Indeks carian"
+ },
  "3bc3f433611b": {
   "en": "The Time Keeper",
   "t": "Penunjuk masa"
  },
+ "3bd530868c6e": {
+  "en": "<code translate=\"no\">manifest.webmanifest</code>, <code translate=\"no\">sw.js</code> and the app icons, made from a logo",
+  "t": "<code translate=\"no\">manifest.webmanifest</code>, <code translate=\"no\">sw.js</code> dan ikon aplikasi, dibuat daripada sebuah logo"
+ },
  "3bf7325aef8e": {
   "en": "The finished gadget",
   "t": "Alat kecil yang siap"
+ },
+ "3c44023c341f": {
+  "en": "PRIVACY.md",
+  "t": "PRIVACY.md"
+ },
+ "3effd6a2d303": {
+  "en": "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main",
+  "t": "<code translate=\"no\">.github/workflows/pages.yml</code>, pada setiap push ke main"
  },
  "3ff98aa64ca7": {
   "en": "The build",
@@ -127,17 +267,45 @@
   "en": "every key listed in the privacy policy",
   "t": "setiap kunci disenaraikan dalam dasar privasi"
  },
+ "4481948392a8": {
+  "en": "Nothing",
+  "t": "Tiada"
+ },
+ "4651a34e4df9": {
+  "en": "Scope",
+  "t": "Skop"
+ },
+ "4bed336194a9": {
+  "en": "Output",
+  "t": "Output"
+ },
  "4c8f23bbbd6e": {
   "en": "The translation store",
   "t": "Stor terjemahan"
+ },
+ "4fa8cc860c52": {
+  "en": "Tools",
+  "t": "Alat"
  },
  "4fc22d61e228": {
   "en": "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers.",
   "t": "Laman web boleh memendekkan, menyusun semula atau melabel lore, tetapi setiap fakta datang daripada fail pengarang atau jawapannya."
  },
+ "503827c24e7e": {
+  "en": "Markdown copies",
+  "t": "Salinan Markdown"
+ },
+ "514ddd7e1094": {
+  "en": "Living document. When something a spec describes changes, its spec changes in the same pull request.",
+  "t": "Dokumen hidup. Apabila sesuatu yang diterangkan oleh spesifikasi berubah, spesifikasinya berubah dalam pull request yang sama."
+ },
  "52ca2dd117e5": {
   "en": "Today's date in UTC",
   "t": "Tarikh hari ini dalam UTC"
+ },
+ "533987b2209c": {
+  "en": "so a change shows on the very next visit",
+  "t": "jadi perubahan kelihatan pada lawatan yang seterusnya"
  },
  "536680efc51f": {
   "en": "An English page",
@@ -147,9 +315,25 @@
   "en": "Yes",
   "t": "Ya"
  },
+ "542c20e999eb": {
+  "en": "Search engines",
+  "t": "Enjin carian"
+ },
+ "54c803dc7af4": {
+  "en": "the new version is live",
+  "t": "versi baharu sudah langsung"
+ },
  "5534df930aa9": {
   "en": "Never a copy",
   "t": "Tidak pernah salinan"
+ },
+ "5656400564f2": {
+  "en": "Publish",
+  "t": "Terbit"
+ },
+ "56e5072a6d28": {
+  "en": "Saved keys",
+  "t": "Kunci yang disimpan"
  },
  "578d35f4e3b4": {
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
@@ -163,17 +347,41 @@
   "en": "It lingers",
   "t": "Ia berlarutan"
  },
+ "5a86edfbc079": {
+  "en": "as the build writes it",
+  "t": "seperti yang ditulis oleh binaan"
+ },
  "5b75ee62a416": {
   "en": "Who reads it?",
   "t": "Siapa yang membacanya?"
+ },
+ "5f265b40ea4f": {
+  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
+  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, satu folder bagi setiap bahasa, dengan glosari namanya"
+ },
+ "5f9b297bc73c": {
+  "en": "The calendar",
+  "t": "Kalendar"
  },
  "60e136b4d43d": {
   "en": "Vraki West March",
   "t": "Vraki West March"
  },
+ "611e189eb28f": {
+  "en": "Check website build",
+  "t": "Semak binaan laman web"
+ },
+ "61856b8c17a4": {
+  "en": "Conventions",
+  "t": "Konvensyen"
+ },
  "61b4210404f4": {
   "en": "How a page reaches another language",
   "t": "Bagaimana sesebuah halaman sampai ke bahasa lain"
+ },
+ "620d51d55a90": {
+  "en": "Gadgets",
+  "t": "Alat kecil"
  },
  "6315ef1208bf": {
   "en": "1 to 3",
@@ -183,25 +391,73 @@
   "en": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood.",
   "t": "Papan tanda di sudut kiri bawah ialah papan penjejak yang disimpan di kampung Bahyum. Ia berfungsi daripada tarikh sahaja, jadi semua orang melihat mood yang sama pada hari yang sama, di mana pun mereka berada, dan ia berubah pada tengah malam UTC. Tiada yang rawak: hari yang sama sentiasa mendapat mood yang sama."
  },
+ "63e830bae158": {
+  "en": "The build checks the rules",
+  "t": "Binaan menyemak peraturan"
+ },
  "641b3d449f58": {
   "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
   "t": "Peta Dunia Interaktif, Penunjuk masa dan Mood Istana Hari Ini masing-masing diterbitkan di bawah /data/ dalam setiap bahasa, dengan halaman contoh ringkas. Laman lain memuatkan skrip dan gayanya dan menulis satu tag, lalu mendapat alat kecil yang sama."
+ },
+ "64b80a0c0d6d": {
+  "en": "Installable app and offline",
+  "t": "Aplikasi boleh pasang dan luar talian"
+ },
+ "65d0a8de9f08": {
+  "en": "installs once the page has loaded and the browser is idle",
+  "t": "dipasang setelah halaman selesai dimuatkan dan pelayar melahu"
+ },
+ "66b30a16d3e8": {
+  "en": "One build, three kinds of reader",
+  "t": "Satu binaan, tiga jenis pembaca"
  },
  "66d55b75e16f": {
   "en": "behind the spoiler switch",
   "t": "di sebalik suis spoiler"
  },
+ "6754d11312ad": {
+  "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
+  "t": "Sinoi the Fisherman dan kempen Vraki West March mengambil angka perjalanan daripada /data/travel.json, jadi percanggahan dibetulkan di sini dahulu, kemudian dipindahkan. Perjalanan yang hanya ada dalam permainan kekal dalam permainan."
+ },
+ "67ae547e6d4a": {
+  "en": "Markdown copies and llms.txt",
+  "t": "Salinan Markdown dan llms.txt"
+ },
  "67d78c5893dc": {
   "en": "Ease into the next week",
   "t": "Beransur ke minggu seterusnya"
+ },
+ "688e5e62d78f": {
+  "en": "The build stops if a rule names a road or a place the map file doesn't have.",
+  "t": "Binaan berhenti jika sesuatu peraturan menamakan jalan atau tempat yang tiada dalam fail peta."
+ },
+ "6a29f08e06f5": {
+  "en": "Saves",
+  "t": "Disimpan"
+ },
+ "6d0f194d6b77": {
+  "en": "Check pictures and size",
+  "t": "Semak gambar dan saiz"
  },
  "6d66a21a731e": {
   "en": "Your device's clock",
   "t": "Jam peranti anda"
  },
+ "6da13addb000": {
+  "en": "Source",
+  "t": "Sumber"
+ },
+ "6dd267494eed": {
+  "en": "The sitemap",
+  "t": "Peta laman"
+ },
  "6dffa3d3e1de": {
   "en": "Which band?",
   "t": "Jalur yang mana?"
+ },
+ "71460879d316": {
+  "en": "From a change to the live site",
+  "t": "Daripada perubahan ke laman langsung"
  },
  "71d4065349c4": {
   "en": "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at.",
@@ -211,6 +467,18 @@
   "en": "One note, two views",
   "t": "Satu nota, dua paparan"
  },
+ "72b6940a9c98": {
+  "en": "The game follows the lore",
+  "t": "Permainan mengikut lore"
+ },
+ "754e970a24b5": {
+  "en": "The art programs' own files live on the author's home server, not in the repository (#156). The pull request check fails if one is committed.",
+  "t": "Fail milik program seni itu sendiri disimpan di pelayan rumah penulis, bukan di repositori (#156). Semakan pull request gagal jika ada yang dimasukkan dalam commit."
+ },
+ "76addf270af6": {
+  "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
+  "t": "<code translate=\"no\">index.md</code> di alamat setiap halaman; <code translate=\"no\">tools/mdtwin.py</code> membuatnya untuk halaman terjemahan"
+ },
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "Spesifikasi Teknikal · #HusbandOutWorld"
@@ -218,6 +486,10 @@
  "7a5bb06500b2": {
   "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
   "t": "Bagaimana laman web ini disusun: dari mana datangnya kata-katanya, bagaimana dua lapisan dan terjemahannya berfungsi, dan bagaimana alat kecil di setiap halaman (Penunjuk masa dan Mood Istana Hari Ini) tahu apa yang perlu ditunjukkan. Carta alir dahulu, kata-kata kemudian."
+ },
+ "7cbb1c7c792e": {
+  "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
+  "t": "Fail biasa: halaman, gambar, salinan Markdown setiap halaman dan data di bawah /data/"
  },
  "7cdb69706e73": {
   "en": "Deovandski writes",
@@ -243,6 +515,10 @@
   "en": "every place, road circle, route and label",
   "t": "setiap tempat, bulatan jalan, laluan dan label"
  },
+ "80b245380ac3": {
+  "en": "every change comes in as one",
+  "t": "setiap perubahan masuk sebagai satu"
+ },
  "816c52fd2bdd": {
   "en": "No",
   "t": "Tidak"
@@ -254,6 +530,10 @@
  "837f88c28d3f": {
   "en": "English never waits",
   "t": "Bahasa Inggeris tidak pernah menunggu"
+ },
+ "848baab5ffa1": {
+  "en": "A saved text copy",
+  "t": "Salinan teks yang disimpan"
  },
  "85580a1d0c1a": {
   "en": "not your clock or your time zone",
@@ -275,9 +555,17 @@
   "en": "The map file",
   "t": "Fail peta"
  },
+ "87988da2d27e": {
+  "en": "Text copies of the pages you open, in this browser only; pictures are never saved",
+  "t": "Salinan teks halaman yang anda buka, dalam pelayar ini sahaja; gambar tidak pernah disimpan"
+ },
  "881e7431f916": {
   "en": "Pull request",
   "t": "Pull request"
+ },
+ "89d911e4dc1e": {
+  "en": "Every page",
+  "t": "Setiap halaman"
  },
  "8a98d314cbaa": {
   "en": "The big picture",
@@ -287,13 +575,45 @@
   "en": "Translations",
   "t": "Terjemahan"
  },
+ "8bdb5bcedf1c": {
+  "en": "Photos keep no location",
+  "t": "Foto tidak menyimpan lokasi"
+ },
+ "8ea68e94547e": {
+  "en": "Abridged notes",
+  "t": "Nota ringkas"
+ },
  "8f6061d86493": {
   "en": "From the author's notes to your screen",
   "t": "Daripada nota pengarang ke skrin anda"
  },
+ "90d4aad0c32e": {
+  "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
+  "t": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, nota penuh penulis"
+ },
+ "92f49b374bb0": {
+  "en": "<code translate=\"no\">/data/castle-mood.html</code> (and one in each language), <code translate=\"no\">/data/castle-mood.json</code> with worked examples",
+  "t": "<code translate=\"no\">/data/castle-mood.html</code> (dan satu dalam setiap bahasa), <code translate=\"no\">/data/castle-mood.json</code> dengan contoh pengiraan"
+ },
+ "935edbe91f7d": {
+  "en": "Pictures",
+  "t": "Gambar"
+ },
+ "939b4cea1167": {
+  "en": "<code translate=\"no\">/data/time-keeper.html</code> (and one in each language), <code translate=\"no\">/data/time-keeper.json</code>",
+  "t": "<code translate=\"no\">/data/time-keeper.html</code> (dan satu dalam setiap bahasa), <code translate=\"no\">/data/time-keeper.json</code>"
+ },
+ "946abb5c5eaf": {
+  "en": "from the map file",
+  "t": "daripada fail peta"
+ },
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
   "t": "setiap perenggan, tajuk atau butang, dinamakan dengan hash bahasa Inggerisnya"
+ },
+ "9580fcbce0c3": {
+  "en": "Plain text",
+  "t": "Teks biasa"
  },
  "968030ff101e": {
   "en": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28",
@@ -303,9 +623,17 @@
   "en": "Was it public on the old blog, or does it have a Website Description?",
   "t": "Adakah ia umum di blog lama, atau adakah ia ada Website Description?"
  },
+ "98731459b7f2": {
+  "en": "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, what every pull request runs",
+  "t": "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, yang dijalankan oleh setiap pull request"
+ },
  "99229c8771ad": {
   "en": "Translated ahead of time",
   "t": "Diterjemah lebih awal"
+ },
+ "994dbc6a8c01": {
+  "en": "The service worker",
+  "t": "Service worker"
  },
  "99560da1c3d2": {
   "en": "reads them and writes every page",
@@ -318,6 +646,10 @@
  "9b164ce1904f": {
   "en": "Your choices",
   "t": "Pilihan anda"
+ },
+ "9b1ff2c96b99": {
+  "en": "Writes",
+  "t": "Menulis"
  },
  "9babe285a49f": {
   "en": "One lit up",
@@ -335,6 +667,10 @@
   "en": "the switch, the language, game scores, the map's layers",
   "t": "suis, bahasa, skor permainan, lapisan peta"
  },
+ "a0fb821bdaf9": {
+  "en": "Purpose",
+  "t": "Tujuan"
+ },
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "dengan ayat pengarang sendiri dan pautan kembali"
@@ -343,17 +679,49 @@
   "en": "Every date found",
   "t": "Setiap tarikh yang ditemui"
  },
+ "a62071a1e8c5": {
+  "en": "<code translate=\"no\">/llms.txt</code> (the index), <code translate=\"no\">/llms-full.txt</code> (Public) and <code translate=\"no\">/llms-full-bts.txt</code> (everything), also in smaller files by section",
+  "t": "<code translate=\"no\">/llms.txt</code> (indeks), <code translate=\"no\">/llms-full.txt</code> (Awam) dan <code translate=\"no\">/llms-full-bts.txt</code> (semuanya), juga dalam fail lebih kecil mengikut bahagian"
+ },
+ "a69e98e004fd": {
+  "en": "in a browser, or the installed app",
+  "t": "dalam pelayar, atau aplikasi yang dipasang"
+ },
  "a6b56d6740f1": {
   "en": "The author's files",
   "t": "Fail pengarang"
+ },
+ "a7437500814d": {
+  "en": "A visit",
+  "t": "Satu lawatan"
+ },
+ "a7760a619e01": {
+  "en": "The page from the server",
+  "t": "Halaman daripada pelayan"
  },
  "a92045c202a6": {
   "en": "The originals stay as written",
   "t": "Karya asal kekal seperti ditulis"
  },
+ "ac787d78f368": {
+  "en": "The Gregorian Calendar Comparison sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
+  "t": "Helaian Gregorian Calendar Comparison daripada <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>"
+ },
+ "adac69379a62": {
+  "en": "Code",
+  "t": "Kod"
+ },
+ "afcedcc90572": {
+  "en": "No art source files",
+  "t": "Tiada fail sumber seni"
+ },
  "b432e84d7b74": {
   "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
   "t": "Segala-galanya di laman ini dibina daripada karya asal pengarang dalam repositori: novel, nota Lore Dunia, hamparan dan seni. Binaan menukarnya menjadi halaman, dan GitHub Pages menyajikannya sebagai fail biasa. Tiada pangkalan data dan tiada kod yang berjalan di pelayan di sebalik laman ini."
+ },
+ "b53fc4b43e88": {
+  "en": "The search box looks through an index the build writes, in your browser, so nothing you type is sent anywhere. Every page also has a Markdown copy at its address plus index.md, and llms.txt lists the whole series as plain text, also in smaller files by section for readers that stop partway through a long file. Translated pages that are ready get a Markdown copy in their language too.",
+  "t": "Kotak carian mencari dalam indeks yang ditulis oleh binaan, di dalam pelayar anda, jadi apa yang anda taip tidak dihantar ke mana-mana. Setiap halaman juga ada salinan Markdown di alamatnya ditambah index.md, dan llms.txt menyenaraikan seluruh siri sebagai teks biasa, juga dalam fail lebih kecil mengikut bahagian untuk pembaca yang berhenti di tengah fail panjang. Halaman terjemahan yang sudah siap turut mendapat salinan Markdown dalam bahasanya."
  },
  "b58d4a22ec44": {
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
@@ -363,13 +731,49 @@
   "en": "Gadgets on other sites",
   "t": "Alat kecil di laman lain"
  },
+ "b6fb8ce8683a": {
+  "en": "The full build",
+  "t": "Binaan penuh"
+ },
+ "b701bee0f884": {
+  "en": "Every pull request runs the build, so a broken page shows up before it is merged, not after. Once the author merges, the full build runs with every picture, checks them, and publishes the site. The live numbers for the build you are reading (its commit, its size) are on <a href=\"/debug/\">Stats for nerds</a>.",
+  "t": "Setiap pull request menjalankan binaan, jadi halaman yang rosak kelihatan sebelum digabungkan, bukan selepasnya. Sebaik sahaja penulis menggabungkannya, binaan penuh berjalan dengan setiap gambar, menyemaknya, dan menerbitkan laman. Angka sebenar bagi binaan yang sedang anda baca (commit dan saiznya) ada di <a href=\"/debug/\">Statistik untuk nerd</a>."
+ },
  "b8d3b9b2301e": {
   "en": "Its travel map",
   "t": "Peta perjalanannya"
  },
+ "ba2214a2a655": {
+  "en": "From here to there, with the days and the cost",
+  "t": "Dari sini ke sana, dengan bilangan hari dan kos"
+ },
+ "ba43fa6f3ce8": {
+  "en": "Search and plain-text copies",
+  "t": "Carian dan salinan teks biasa"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "Status"
+ },
+ "bb11a8e3f871": {
+  "en": "Rules",
+  "t": "Peraturan"
+ },
+ "bb9cf1418089": {
+  "en": "Policy",
+  "t": "Dasar"
+ },
  "bbbb14e2e1c3": {
   "en": "a month and a day, or a year",
   "t": "bulan dan hari, atau tahun"
+ },
+ "bbd80cf7e2de": {
+  "en": "Build",
+  "t": "Binaan"
+ },
+ "bd86c88128aa": {
+  "en": "Building and publishing",
+  "t": "Pembinaan dan penerbitan"
  },
  "be5410b4fab4": {
   "en": "One map, three projects",
@@ -379,6 +783,10 @@
   "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
   "t": "Nama-nama siri ini ditulis mengikut bunyi dalam setiap tulisan, tidak pernah diterjemah, supaya pembaca boleh menyebutnya; nama yang terdiri daripada perkataan Inggeris biasa diterjemah."
  },
+ "c0c779970ce7": {
+  "en": "<code translate=\"no\">content/world-map.json</code>, never copied",
+  "t": "<code translate=\"no\">content/world-map.json</code>, tidak pernah disalin"
+ },
  "c1e1753cc8d4": {
   "en": "the source",
   "t": "sumbernya"
@@ -386,6 +794,14 @@
  "c35864af007c": {
   "en": "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading).",
   "t": "Arka #5 menyebut mood istana naik ke tahap maksimum beberapa hari sebelumnya, dan tidak turun; beransur dari satu minggu ke minggu seterusnya membolehkan buruk angin berlarutan beberapa hari (tafsiran kami)."
+ },
+ "c44de2fd31d8": {
+  "en": "A language version is offered to them once a page is 90% translated",
+  "t": "Versi sesuatu bahasa hanya ditawarkan kepada mereka setelah halamannya 90% diterjemah"
+ },
+ "c44eeefcb6ba": {
+  "en": "The author's ruling (#156): no picture keeps a location, and none in Legacy/ is over 2400px on its long side. The checks warn when one does, and never block.",
+  "t": "Keputusan penulis (#156): tiada gambar menyimpan lokasi, dan tiada gambar dalam Legacy/ melebihi 2400px pada sisi panjangnya. Semakan memberi amaran apabila ada, dan tidak pernah menyekat."
  },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",
@@ -399,9 +815,17 @@
   "en": "no cookies, no analytics, no ads",
   "t": "tiada kuki, tiada analitik, tiada iklan"
  },
+ "c7646ca8c7ba": {
+  "en": "The search box",
+  "t": "Kotak carian"
+ },
  "c81bc3cc80d9": {
   "en": "when the first half timehunk begins",
   "t": "apabila separuh timehunk pertama bermula"
+ },
+ "c8af83fb4c1e": {
+  "en": "Banner",
+  "t": "Sepanduk"
  },
  "c8c01815f1a1": {
   "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
@@ -410,6 +834,14 @@
  "c8e0921fc60a": {
   "en": "the Good Mood Inn is shut",
   "t": "Rumah Tumpangan Suasana Baik ditutup"
+ },
+ "c9698906ef77": {
+  "en": "Quick check",
+  "t": "Semakan pantas"
+ },
+ "cd70703df30d": {
+  "en": "AI tools",
+  "t": "Alat AI"
  },
  "ce071ebc13aa": {
   "en": "cookies, analytics and ads",
@@ -422,6 +854,10 @@
  "cf01481f626d": {
   "en": "Privacy",
   "t": "Privasi"
+ },
+ "cf7d56d3866b": {
+  "en": "the build without pictures, plus the photo and art file checks",
+  "t": "binaan tanpa gambar, serta semakan foto dan fail seni"
  },
  "d07e4a7f056e": {
   "en": "The same page",
@@ -443,6 +879,10 @@
   "en": "on Deovandski.com, Sinoi the Fisherman or Vraki West March",
   "t": "di Deovandski.com, Sinoi the Fisherman atau Vraki West March"
  },
+ "d3fa55ef49a2": {
+  "en": "<code translate=\"no\">content/tech-specs.json</code>, built into this page by <code translate=\"no\">tools/tech_specs.py</code>",
+  "t": "<code translate=\"no\">content/tech-specs.json</code>, dibina menjadi halaman ini oleh <code translate=\"no\">tools/tech_specs.py</code>"
+ },
  "d4231bb27ecd": {
   "en": "The Interactive World Map",
   "t": "Peta Dunia Interaktif"
@@ -455,9 +895,25 @@
   "en": "draws the layers and works out the Hash bands",
   "t": "melukis lapisan dan mengira jalur Hash"
  },
+ "d67b2857ae70": {
+  "en": "Which view you chose, in this browser only",
+  "t": "Paparan yang anda pilih, dalam pelayar ini sahaja"
+ },
  "d783b5281af7": {
   "en": "the build runs on every change",
   "t": "binaan dijalankan pada setiap perubahan"
+ },
+ "d90cccc3496b": {
+  "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"app\"</code> dalam <code translate=\"no\">content/site.json</code>"
+ },
+ "dcb1e81df656": {
+  "en": "<code translate=\"no\">content/travel.json</code>, stated in the World Lore's Economy › Travel",
+  "t": "<code translate=\"no\">content/travel.json</code>, dinyatakan dalam Ekonomi › Perjalanan di Lore Dunia"
+ },
+ "dce145d23a52": {
+  "en": "with every picture",
+  "t": "dengan setiap gambar"
  },
  "de46e9a3f08b": {
   "en": "One tag on another site",
@@ -467,13 +923,61 @@
   "en": "gadgets other sites can use",
   "t": "alat kecil yang boleh digunakan laman lain"
  },
+ "dece89b2a8ce": {
+  "en": "<code translate=\"no\">\"saves\"</code> in <code translate=\"no\">content/site.json</code>; the build stops if one isn't in the policy",
+  "t": "<code translate=\"no\">\"saves\"</code> dalam <code translate=\"no\">content/site.json</code>; binaan berhenti jika ada yang tiada dalam dasar"
+ },
+ "e19e268f267b": {
+  "en": "Online first, text copies offline",
+  "t": "Dalam talian dahulu, salinan teks di luar talian"
+ },
  "e1ce7804b181": {
   "en": "Never invented",
   "t": "Tidak pernah direka-reka"
  },
+ "e3b33f3c31af": {
+  "en": "Left out",
+  "t": "Dikecualikan"
+ },
  "e4dd65ffb7e6": {
   "en": "each week of five days gets a fixed value from its number",
   "t": "setiap minggu lima hari mendapat nilai tetap daripada nombornya"
+ },
+ "e4e13dd2bad8": {
+  "en": "<code translate=\"no\">\"time_keeper\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"time_keeper\"</code> dalam <code translate=\"no\">content/site.json</code>"
+ },
+ "e5e429bcc9c2": {
+  "en": "Data",
+  "t": "Data"
+ },
+ "e78d414fe8df": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "Peta Dunia Interaktif, perancang perjalanan, Penunjuk masa dan Mood Istana Hari Ini masing-masing diterbitkan di bawah /data/ dengan halaman contoh yang kosong, dan Penunjuk masa serta Mood Istana tersedia dalam setiap bahasa. Laman lain memuatkan skrip dan gaya, menulis satu tag, dan mendapat alat kecil yang sama."
+ },
+ "e7f0c83eb9f9": {
+  "en": "The trip",
+  "t": "Perjalanan"
+ },
+ "e8123723fc7c": {
+  "en": "<code translate=\"no\">content/bts/</code> (#103), labelled as AI-assisted, with the original notes behind a toggle",
+  "t": "<code translate=\"no\">content/bts/</code> (#103), dilabel sebagai dibantu AI, dengan nota asal di sebalik suis"
+ },
+ "e848047cf31f": {
+  "en": "the home page and the pages you opened, without pictures",
+  "t": "halaman utama dan halaman yang anda buka, tanpa gambar"
+ },
+ "ecc00cc35db9": {
+  "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
+  "t": "<code translate=\"no\">Legacy/Public/</code>, blog lama, dan setiap entri yang mempunyai Penerangan Laman Web"
+ },
+ "ed04f0b494f8": {
+  "en": "<code translate=\"no\">\"castle_mood\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"castle_mood\"</code> dalam <code translate=\"no\">content/site.json</code>"
+ },
+ "ed85a9712f07": {
+  "en": "The build, the published site, its data files and every gadget on it. The story and the lore themselves are in the novels and the <a href=\"/lore/\">World Lore</a>.",
+  "t": "Binaan, laman yang diterbitkan, fail datanya dan setiap alat kecil di dalamnya. Cerita dan lore itu sendiri ada dalam novel dan <a href=\"/lore/\">Lore Dunia</a>."
  },
  "ed9e45a6370f": {
   "en": "by Claude, in batches",
@@ -487,9 +991,21 @@
   "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
   "t": "Laman ini menyimpan beberapa pilihan dalam pelayar anda, dan salinan halaman yang anda buka supaya ia berfungsi di luar talian, dan tiada yang lain. GitHub, yang menghoskannya, melihat alamat IP anda apabila ia menghantar halaman kepada anda. Alat kecil membaca jam atau tarikh peranti anda dan tidak menyimpan apa-apa. Setiap kunci yang disimpan laman ini dinamakan dalam <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">dasar privasi</a>, dan binaan berhenti jika ada yang tidak dinamakan."
  },
+ "effaa5d43f1c": {
+  "en": "The Story Chronology workbook, the Characters' birthdays, the docs named in <code translate=\"no\">\"calendar\"</code> in <code translate=\"no\">content/site.json</code>, and the novels",
+  "t": "Buku kerja Kronologi Cerita, hari lahir para Watak, dokumen yang dinamakan dalam <code translate=\"no\">\"calendar\"</code> di <code translate=\"no\">content/site.json</code>, dan novel"
+ },
  "f010a59eb667": {
   "en": "What stays on your device",
   "t": "Apa yang kekal di peranti anda"
+ },
+ "f1292378312f": {
+  "en": "by the author",
+  "t": "oleh penulis"
+ },
+ "f1db76926814": {
+  "en": "<code translate=\"no\">tools/build.py</code>, in Python",
+  "t": "<code translate=\"no\">tools/build.py</code>, dalam Python"
  },
  "f2a5877d8cd0": {
   "en": "4 or 5",
@@ -498,6 +1014,10 @@
  "f33cea5d9e28": {
   "en": "Where the calendar's dates come from",
   "t": "Dari mana datangnya tarikh kalendar"
+ },
+ "f500f3c233da": {
+  "en": "The travel planner",
+  "t": "Perancang perjalanan"
  },
  "f594f30ef172": {
   "en": "Your browser's local storage",
@@ -510,6 +1030,38 @@
  "f7148a1c3c78": {
   "en": "From today's date to the castle's mood",
   "t": "Daripada tarikh hari ini ke mood istana"
+ },
+ "f9eaf74682f9": {
+  "en": "<code translate=\"no\">/data/search.json</code>, read by <code translate=\"no\">site/js/app.js</code> in your browser",
+  "t": "<code translate=\"no\">/data/search.json</code>, dibaca oleh <code translate=\"no\">site/js/app.js</code> dalam pelayar anda"
+ },
+ "fae0ac4a63da": {
+  "en": "fares, ways to travel, nights, food and crossing fees",
+  "t": "tambang, cara perjalanan, malam, makanan dan bayaran penyeberangan"
+ },
+ "fbee97d9117b": {
+  "en": "its days and its cost, drawn on the map",
+  "t": "bilangan hari dan kosnya, dilukis pada peta"
+ },
+ "fcf58c67deef": {
+  "en": "GitHub Pages, with no database and no code running on a server",
+  "t": "GitHub Pages, tanpa pangkalan data dan tanpa kod yang berjalan pada pelayan"
+ },
+ "fd3ffd4eccca": {
+  "en": "Online?",
+  "t": "Dalam talian?"
+ },
+ "fdcea16782a3": {
+  "en": "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget",
+  "t": "<code translate=\"no\">/data/*-example.html</code>, satu halaman kosong bagi setiap alat kecil"
+ },
+ "ff80d55f8c0c": {
+  "en": "Full build",
+  "t": "Binaan penuh"
+ },
+ "ff881587ec8c": {
+  "en": "Describes how the website and its tools work, and why they work that way.",
+  "t": "Menerangkan bagaimana laman web dan alatannya berfungsi, dan mengapa ia berfungsi begitu."
  },
  "ff8e6b923496": {
   "en": "A World Lore note",

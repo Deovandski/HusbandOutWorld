@@ -15,6 +15,10 @@
   "en": "<strong>Where it comes from:</strong> mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).",
   "t": "<strong>Asal:</strong> ditambang dari Flatland City sampai Blood City, jauh di dalam pegunungan (sekitar 1 km ke bawah)."
  },
+ "01c008f2a396": {
+  "en": "Fares by the Circle",
+  "t": "Ongkos per Lingkaran"
+ },
  "022aabbee753": {
   "en": "Vraki UOMs",
   "t": "Satuan Ukur Vraki"
@@ -38,6 +42,10 @@
  "0d5c49323965": {
   "en": "~3,300 km",
   "t": "~3.300 km"
+ },
+ "0de820395fe6": {
+  "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
+  "t": "Pejalan kaki tidak membayar ongkos, tetapi di darat setiap selang satu lingkaran memakan satu malam tambahan. Untuk menyeberangi air, pejalan kaki naik Perahu Tumpangan dengan ongkosnya."
  },
  "0f217179940c": {
   "en": "Region",
@@ -79,6 +87,14 @@
   "en": "~2,000 km",
   "t": "~2.000 km"
  },
+ "2282d7efe334": {
+  "en": "The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's.",
+  "t": "Penginapan pinggir jalan adalah yang disebut dalam Lore Dunia. Hanya beberapa yang mutunya lebih tinggi, dan harganya sedikit lebih mahal daripada yang di kota."
+ },
+ "2402fd8aa77c": {
+  "en": "A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights.",
+  "t": "Perjalanan dihitung dalam lingkaran jalan: setiap lingkaran adalah satu etape sehari dan satu malam di jalan. Forway ke Sanbi, 6 lingkaran, berarti 6 hari dan 6 malam."
+ },
  "26287b561096": {
   "en": "Economy &amp; Units",
   "t": "Ekonomi &amp; Satuan"
@@ -95,9 +111,25 @@
   "en": "Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier VI apprentice or 52,560 for a Tier VI master. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Salary Calculator).",
   "t": "Dalam setahun (73 minggu), itu 3.504 Pearl di Tingkat I, sampai 35.040 untuk magang Tingkat VI atau 52.560 untuk ahli Tingkat VI. Lihat <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">spreadsheet Ekonomi</a> (Salary Calculator)."
  },
+ "2997fcb96def": {
+  "en": "The Shared Wagon is the kingdom's public transport on the roads, with stops along the way; out on the water it is the Shared Boat. It is the plain fare.",
+  "t": "Kereta Tumpangan adalah angkutan umum kerajaan di jalan, dengan pemberhentian di sepanjang jalan; di atas air ia menjadi Perahu Tumpangan. Itulah ongkos biasa."
+ },
  "2a32ad9fccf0": {
   "en": "Freeish and Gandew regions",
   "t": "Wilayah Freeish dan Gandew"
+ },
+ "2b7c8c465bac": {
+  "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
+  "t": "Elevator Waterfall dibayar oleh perjalanan antara kota atas (jalan ke Tolerideme dan Wingarest) dan kota bawah (jalan ke Sanbi dan Cruro): 20 Pearl per orang. Pejalan kaki memilih Cliff Walk, gratis tetapi lebih lambat: sekitar 4 jam naik dan 2 setengah jam turun."
+ },
+ "303d5a27fd8f": {
+  "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
+  "t": "Di tempat dua jalan berbagi lingkaran, pelancong boleh berpindah dari yang satu ke yang lain di situ tanpa masuk kota, bila itu menghemat satu hari."
+ },
+ "33a8522b7dab": {
+  "en": "Off the roads, a traveller makes about 30 Km a day, for free and sleeping outside. A place within 45 Km of a road circle counts as on the road.",
+  "t": "Di luar jalan, pelancong menempuh sekitar 30 km sehari, gratis dan tidur di alam terbuka. Tempat dalam jarak 45 km dari lingkaran jalan dihitung berada di jalan."
  },
  "33e4a381fa43": {
   "en": "<strong>Size:</strong> slightly bigger than a fingernail, about 2 cm across.",
@@ -107,9 +139,17 @@
   "en": "~3,000 km",
   "t": "~3.000 km"
  },
+ "38119de1c436": {
+  "en": "Off the Roads",
+  "t": "Di Luar Jalan"
+ },
  "392c485a6389": {
   "en": "~1,000 km",
   "t": "~1.000 km"
+ },
+ "3e6714334da5": {
+  "en": "Ways to Travel",
+  "t": "Cara Bepergian"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -130,6 +170,14 @@
  "467122e96ae1": {
   "en": "Aquamarine ball: a light-blue faceted coin-like disc with golden swirling arms.",
   "t": "Bola Aquamarine: cakram mirip koin bersegi berwarna biru muda dengan lengan berpilin keemasan."
+ },
+ "479e7512f3cd": {
+  "en": "Days on the Road",
+  "t": "Hari di Jalan"
+ },
+ "480f7c15fd0d": {
+  "en": "Food on the Road",
+  "t": "Makanan di Jalan"
  },
  "484b801fd210": {
   "en": "<strong>Hardness:</strong> 7.5 to 8",
@@ -159,6 +207,18 @@
   "en": "Sapphire",
   "t": "Sapphire"
  },
+ "5487e59e83cb": {
+  "en": "A Private Wagon comes with an escort.",
+  "t": "Kereta Pribadi datang dengan pengawal."
+ },
+ "54c760186178": {
+  "en": "17 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "17 entri lagi di halaman ini hanya ada di <button class=\"linklike\" data-go-bts>Di Balik Layar</button>."
+ },
+ "57932c521d17": {
+  "en": "Walking is free, but slower, and more trouble finds you on the way.",
+  "t": "Berjalan kaki gratis, tetapi lebih lambat, dan lebih banyak masalah menemukanmu di jalan."
+ },
  "59eb58190849": {
   "en": "Gandew and Sanbi regions",
   "t": "Wilayah Gandew dan Sanbi"
@@ -170,6 +230,14 @@
  "6100b9b6618a": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
   "t": "<strong>Yang bisa dibeli:</strong> zirah dan senjata buatan khusus, atau perlengkapan bagus pada umumnya; egua jinak yang masih muda; Big Winga jinak dewasa; perjalanan yang terlindungi dan dijaga dengan baik; hotel yang lebih mewah; pendidikan dasar; pakaian mewah, biasanya dengan detail emas atau logam mulia; Energi Jiwa Tingkat V sampai VIII. Bagi sebagian orang, itu seluruh tabungan hidup mereka."
+ },
+ "615ec5974402": {
+  "en": "Ferries and Elevators",
+  "t": "Feri dan Elevator"
+ },
+ "61f4d0a8544a": {
+  "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
+  "t": "Semalam di penginapan tingkat Pearl berharga 10 Pearl; tingkat yang lebih baik berharga satu Amethyst, satu Aquamarine, atau satu Sapphire. Di jalan, penginapan yang lebih baik berharga 1,5 kali harga kota."
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -219,6 +287,10 @@
   "en": "Balls Currency",
   "t": "Mata Uang Bola"
  },
+ "7b165f17c95e": {
+  "en": "A Private Wagon, or a Private Boat on the water, costs 1.6 times the Shared Wagon's fare per traveller, plus 8 Pearls a circle for the party's escort, and has a bunk every night.",
+  "t": "Kereta Pribadi, atau Perahu Pribadi di atas air, berharga 1,6 kali ongkos Kereta Tumpangan per pelancong, ditambah 8 Pearl per lingkaran untuk pengawal rombongan, dan punya ranjang setiap malam."
+ },
  "7baec53c6c26": {
   "en": "Gandew and Tolerideme regions",
   "t": "Wilayah Gandew dan Tolerideme"
@@ -230,6 +302,10 @@
  "7e8548c30fef": {
   "en": "Economy",
   "t": "Ekonomi"
+ },
+ "7e9451d10c9a": {
+  "en": "Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle.",
+  "t": "Saat menunggang Egua sendiri, penunggang Egua anak membayar setengah ongkos dan penunggang Egua dewasa tidak membayar apa-apa. Pengawal yang disewa untuk perjalanan itu 8 Pearl per lingkaran."
  },
  "7f5bd97d3d97": {
   "en": "Balls are the standardized currency as determined by the Prosperity Treaty. Each ball is about the size of a marble and is encrusted by the golden circular metallic decoration that protects the mineral inside and makes it harder to counterfeit or tamper with.",
@@ -263,6 +339,10 @@
   "en": "<strong>Worth:</strong> the lowest ball; the others are counted in Pearls.",
   "t": "<strong>Nilai:</strong> bola paling rendah; bola lainnya dihitung dalam Pearl."
  },
+ "97ded7a9545b": {
+  "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
+  "t": "Rute kerajaan adalah jalan antarkerajaan: Forway ke Sanbi, Sanbi ke Waterfall, Waterfall ke Tolerideme, Forway ke Flatland (jalan Gandew sampai Flatland), Forway ke Deltacross, dan Deltacross ke Freeish."
+ },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
   "t": "Kalau kamu mengumpulkan lima puluh Pearl, kamu bisa menukarnya dengan satu Amethyst. Sebagian buku bisa semurah satu amethyst kalau mesin cetak Forway yang reyot sedang bekerja dengan baik, tapi kebanyakan orang memakai amethyst mereka untuk membeli barang rumah tangga seperti lampu fost atau hewan hidup seperti Winga jinak, atau untuk membayar sewa. Sebagian pakaian bisa didapat dengan beberapa amethyst, tapi jangan harap itu jadi magnet memek (atau kontol). Kamu bisa lewati semua rayuan dan langsung ke rumah bordil setelah beberapa gelas bir, daripada tidak terlalu memperhatikan apa yang kamu masuki atau apa yang memasukimu. Kalau kamu ingin memakai bolamu untuk hal lain, belilah gel nari, batu nari, atau tempat tinggal yang lebih baik!"
@@ -279,6 +359,10 @@
   "en": "Domar Carbey, Wood People and Wingas",
   "t": "Domar Carbey, Wood People, dan Winga"
  },
+ "ab54cd9fa76a": {
+  "en": "There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck.",
+  "t": "Ada api unggun di sepanjang setiap jalan di darat, gratis untuk siapa saja; di atas air, pelancong tidur di geladak."
+ },
  "af2c8b7ef70a": {
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "Bola Pearl: cakram mirip koin berwarna krem pucat dengan lengan berpilin keemasan."
@@ -286,6 +370,10 @@
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "Pearl"
+ },
+ "b575857d9629": {
+  "en": "A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike.",
+  "t": "Tempat duduk di jalan dibayar per lingkaran, per pelancong: 3 Pearl per lingkaran di rute kerajaan, 5 Pearl per lingkaran di semua rute lain, baik lewat darat maupun dengan perahu."
  },
  "b59f457aba63": {
   "en": "Sanbi, fish-related products, etc.",
@@ -335,6 +423,10 @@
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
   "t": "<strong>Memindahkan barang.</strong> Ongkos kirim sekitar 1 Pearl per kg untuk setiap 120 km bagi barang Tingkat I (murah), 84 km untuk Tingkat II (umum), 58,8 km untuk Tingkat III (mahal), dan 29,4 km untuk Tingkat IV (bangsawan)."
  },
+ "dd623b586811": {
+  "en": "The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person per passage, and 15 Pearls a wagon per passage on a Private Wagon. The Shared Wagon's own crossing is in its fare.",
+  "t": "Feri Deltacross dibayar oleh perjalanan yang menyeberangi sungai di Deltacross, antara jalan di tepi utara (ke Forway dan Minala) dan jalan di tepi selatan (ke Freeish dan Triangle): 2 Pearl per orang sekali menyeberang, dan 15 Pearl per kereta sekali menyeberang dengan Kereta Pribadi. Penyeberangan Kereta Tumpangan sendiri sudah termasuk dalam ongkosnya."
+ },
  "dedff028b5cd": {
   "en": "<strong>Where it comes from:</strong> fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.",
   "t": "<strong>Asal:</strong> awalnya nelayan Sanbi yang mengumpulkannya, tapi begitu para Cruro muncul, itu menjadi tugas mereka, karena nyaris seperti tenaga kerja gratis."
@@ -371,6 +463,10 @@
   "en": "Mainly exports",
   "t": "Ekspor utama"
  },
+ "e99a0b6d296c": {
+  "en": "Food on the road comes to about 3 Pearls a day per traveller.",
+  "t": "Makanan di jalan menghabiskan sekitar 3 Pearl sehari per pelancong."
+ },
  "eb60618ad04c": {
   "en": "Sigil Rings",
   "t": "Cincin Sigil"
@@ -378,6 +474,10 @@
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "Banyak sekali flora dan fauna"
+ },
+ "ef605cae7ef9": {
+  "en": "An Egua often travels on boats with people. Keeping one costs about a Pearl a day.",
+  "t": "Egua sering bepergian dengan perahu bersama orang. Memelihara seekor menghabiskan sekitar satu Pearl sehari."
  },
  "f0d211264deb": {
   "en": "Apprentice, per hour",
@@ -390,6 +490,10 @@
  "f2ddf5a1dc47": {
   "en": "Pay in Pearls, by Profession Tier:",
   "t": "Upah dalam Pearl, menurut Tingkat Pekerjaan:"
+ },
+ "f3c4d2cb62aa": {
+  "en": "Nights on the Road",
+  "t": "Malam di Jalan"
  },
  "fb18d7612151": {
   "en": "Apprentice, per day",

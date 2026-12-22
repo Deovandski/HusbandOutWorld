@@ -27,6 +27,10 @@
   "en": "#2 Sanbi Main Street Market",
   "t": "#2 산비 큰길 시장"
  },
+ "00b7b8118efd": {
+  "en": "circle",
+  "t": "서클"
+ },
  "00bd70dd64d2": {
   "en": "Where each creature and plant of the World Lore lives, as the author rules it: where it lives is solid, where it is also found (fewer, sometimes) is fainter and dashed.",
   "t": "작가가 정한, 세계관의 각 생물과 식물이 사는 곳. 사는 곳은 진하게, 가끔 더 적게 보이기도 하는 곳은 흐린 점선으로 그린다."
@@ -34,6 +38,10 @@
  "011cfc04ec19": {
   "en": "Move Banners and city names: Alt+Up or Alt+Down",
   "t": "깃발과 도시 이름 옮기기: Alt+Up 또는 Alt+Down"
+ },
+ "01256fc82540": {
+  "en": "Sanbi to Triangle: 9 circles <span class=\"layer-map__look\">(deep blue, by Saltwater)</span>",
+  "t": "산비에서 트라이앵글까지: 서클 9개 <span class=\"layer-map__look\">(짙은 파랑, 솔트워터 옆으로)</span>"
  },
  "0138b633369b": {
   "en": "Fauna · Omnivores",
@@ -67,6 +75,10 @@
   "en": "Move Teefyro: Alt+Up or Alt+Down",
   "t": "티피로 옮기기: Alt+Up 또는 Alt+Down"
  },
+ "021a201c0027": {
+  "en": "circles",
+  "t": "서클"
+ },
  "0236caaf85f7": {
   "en": "More for Lowlands",
   "t": "저지대 더 보기"
@@ -87,6 +99,10 @@
   "en": "<b>Habitat, in the World Lore:</b> The desert, but it does expand a bit toward Forway and down to Sweetlake: it also lives in the open plains near Forway and toward Sanbi.",
   "t": "<b>서식지, 세계관에서:</b> 사막. 다만 포웨이 쪽과 스위트레이크까지 조금 퍼져 있어서, 포웨이 근처와 산비 쪽의 탁 트인 평원에도 산다."
  },
+ "02e79df6d4d4": {
+  "en": "Escort",
+  "t": "호위"
+ },
  "0337b8e35cdd": {
   "en": "Move Bandits: Alt+Up or Alt+Down",
   "t": "산적 옮기기: Alt+Up 또는 Alt+Down"
@@ -102,6 +118,10 @@
  "03a1de038a38": {
   "en": "Sundeath to Blood (10)",
   "t": "선데스에서 블러드까지 (10)"
+ },
+ "03e06c4b7a09": {
+  "en": "teal",
+  "t": "짙은 청록"
  },
  "04817fac5874": {
   "en": "Flatland's Oasis",
@@ -146,6 +166,10 @@
  "0625673026a2": {
   "en": "Warm and humid all year, with rain every day at Sunnu.",
   "t": "일 년 내내 따뜻하고 습하며, 날마다 순누에 비가 온다."
+ },
+ "064113b8c9f5": {
+  "en": "Tolerideme to Waterfall: 3 circles <span class=\"layer-map__look\">(teal)</span>",
+  "t": "톨레리데메에서 워터폴까지: 서클 3개 <span class=\"layer-map__look\">(짙은 청록)</span>"
  },
  "067fe20eabac": {
   "en": "Waterfall Embassy",
@@ -359,6 +383,10 @@
   "en": "Move Domar Carbey: Alt+Up or Alt+Down",
   "t": "도마르 카베이 옮기기: Alt+Up 또는 Alt+Down"
  },
+ "0e64c7cd2eb0": {
+  "en": "Travel planner",
+  "t": "여행 플래너"
+ },
  "0e79fbd22414": {
   "en": "More for Black Sapphires",
   "t": "블랙 사파이어스 더 보기"
@@ -403,6 +431,10 @@
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#2b6fd6\"></span>Blue Wozens",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#2b6fd6\"></span>블루 워젠스"
  },
+ "108672ca7231": {
+  "en": "deep blue, by Saltwater",
+  "t": "짙은 파랑, 솔트워터 옆으로"
+ },
  "10f0d4634c79": {
   "en": "Pink Winga",
   "t": "핑크 윙가"
@@ -418,6 +450,10 @@
  "111d12777f92": {
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#f7f0d8\"></span>Hash band 5: Rarest",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#f7f0d8\"></span>해시 띠 5: 가장 드묾"
+ },
+ "112dfb284472": {
+  "en": "Deltacross to Triangle: 12 circles <span class=\"layer-map__look\">(grey, teal at the delta, then deep blue)</span>",
+  "t": "델타크로스에서 트라이앵글까지: 서클 12개 <span class=\"layer-map__look\">(회색, 삼각주에서 짙은 청록, 그다음 짙은 파랑)</span>"
  },
  "12518a56fe0c": {
   "en": "<b>Habitat, in the World Lore:</b> Fogwater and the Whiteland Sea. Shore: rocks and islets.",
@@ -531,9 +567,17 @@
   "en": "Fanchaki, Koalin, Winga",
   "t": "판차키, 코알린, 윙가"
  },
+ "16c9e8ae39a2": {
+  "en": "Swap From and To",
+  "t": "출발지와 도착지 바꾸기"
+ },
  "16eb041b9d41": {
   "en": "More for Open Land",
   "t": "트인 땅 더 보기"
+ },
+ "17ae8acf77a8": {
+  "en": "Cliffbay to Deltacross",
+  "t": "클리프베이에서 델타크로스까지"
  },
  "17c7db928284": {
   "en": "F10 Midridge Ponds",
@@ -595,9 +639,17 @@
   "en": "Sometimes",
   "t": "가끔"
  },
+ "1bd705af0814": {
+  "en": "No road or lane joins these two places.",
+  "t": "이 두 곳을 잇는 길이나 항로가 없습니다."
+ },
  "1bde132e25f1": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S11</span> Stormwater",
   "t": "<span class=\"layer-map__code\" translate=\"no\">S11</span> 폭풍 물"
+ },
+ "1be2a44cb53d": {
+  "en": "night",
+  "t": "박"
  },
  "1be3c783278a": {
   "en": "Village",
@@ -719,6 +771,10 @@
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#8a5a3a\"></span>Bagarisa Brothers",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#8a5a3a\"></span>바가리사 브라더스"
  },
+ "20f858e8c561": {
+  "en": "Ganyrami Bay to Sanbi: 17 circles <span class=\"layer-map__look\">(deep blue, straight across the open sea)</span>",
+  "t": "가니라미 베이에서 산비까지: 서클 17개 <span class=\"layer-map__look\">(짙은 파랑, 난바다를 곧장 가로질러)</span>"
+ },
  "2107f94bb634": {
   "en": "Flatland to Fuhrair",
   "t": "플랫랜드에서 푸레어까지"
@@ -767,6 +823,14 @@
   "en": "Move Tyr: Alt+Up or Alt+Down",
   "t": "티르 옮기기: Alt+Up 또는 Alt+Down"
  },
+ "22b43026c83d": {
+  "en": "Ganyrami to Triangle: 14 circles <span class=\"layer-map__look\">(orange, teal by Ganyrami, then deep blue)</span>",
+  "t": "가니라미에서 트라이앵글까지: 서클 14개 <span class=\"layer-map__look\">(주황, 가니라미 근처는 짙은 청록, 그다음 짙은 파랑)</span>"
+ },
+ "22c75af17dbd": {
+  "en": "Sundeath to Midridge (8)",
+  "t": "선데스에서 미드리지까지 (8)"
+ },
  "22fb76e46f64": {
   "en": "Travel",
   "t": "여행"
@@ -799,9 +863,21 @@
   "en": "Shaved Bagarisa",
   "t": "털 깎은 바가리사"
  },
+ "24412c74864a": {
+  "en": "Tolerideme to Wingarest: 3 circles <span class=\"layer-map__look\">(teal)</span>",
+  "t": "톨레리데메에서 윙가레스트까지: 서클 3개 <span class=\"layer-map__look\">(짙은 청록)</span>"
+ },
  "2450d315973d": {
   "en": "<b>Habitat, in the World Lore:</b> Sweetlake and Freeish Bay. Open water, near the surface at dusk.",
   "t": "<b>서식지, 세계관에서:</b> 스위트레이크와 프리이시 만. 탁 트인 물, 해 질 녘엔 수면 가까이."
+ },
+ "2502deb44ba5": {
+  "en": "band",
+  "t": "띠"
+ },
+ "254da999816c": {
+  "en": "Forway to Triangle: 14 circles <span class=\"layer-map__look\">(teal down the stream past Lakeeye, then deep blue past Forway's lighthouse)</span>",
+  "t": "포웨이에서 트라이앵글까지: 서클 14개 <span class=\"layer-map__look\">(개울을 따라 내려가 레이크아이를 지나는 짙은 청록, 그다음 포웨이의 등대를 지나는 짙은 파랑)</span>"
  },
  "258b29a3f43d": {
   "en": "Crazed Muckman, Fanchaki, Lonllow, Sucker Lady, Tenderthrough, Winga",
@@ -907,6 +983,14 @@
   "en": "Read more: Fauna › Seijau",
   "t": "더 읽기: 동물 › 세이야우"
  },
+ "2931dc755a59": {
+  "en": "Saltwater to Triangle: 9 circles <span class=\"layer-map__look\">(deep blue)</span>",
+  "t": "솔트워터에서 트라이앵글까지: 서클 9개 <span class=\"layer-map__look\">(짙은 파랑)</span>"
+ },
+ "293751c4e9ac": {
+  "en": "Winga Beak to Deltacross: 6 circles <span class=\"layer-map__look\">(deep blue, then teal into Deltacross, by circle 192)</span>",
+  "t": "윙가 비크에서 델타크로스까지: 서클 6개 <span class=\"layer-map__look\">(짙은 파랑, 그다음 델타크로스로 들어가는 짙은 청록, 서클 192를 지나서)</span>"
+ },
  "296171472782": {
   "en": "Fuhrair Mountains",
   "t": "푸레어 산맥"
@@ -966,6 +1050,14 @@
  "2db7f7c797ee": {
   "en": "Read more: Beasts › Monica Swarm",
   "t": "더 읽기: 마수 › 모니카 무리"
+ },
+ "2dcd0d7c4edd": {
+  "en": "Ganyrami to Cliffbay: 1 circle <span class=\"layer-map__look\">(deep blue, by sea)</span>",
+  "t": "가니라미에서 클리프베이까지: 서클 1개 <span class=\"layer-map__look\">(짙은 파랑, 바닷길로)</span>"
+ },
+ "2e402aef398d": {
+  "en": "free on foot",
+  "t": "걸어가면 무료"
  },
  "2e47d471c826": {
   "en": "Deltacross to Triangle (12)",
@@ -1147,6 +1239,10 @@
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-pps\">",
   "t": "투명도 <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-pps\">"
  },
+ "361eac3aaa77": {
+  "en": "Ganyrami to Cliffbay (1)",
+  "t": "가니라미에서 클리프베이까지 (1)"
+ },
  "36a0dac043a4": {
   "en": "Read more: Flora › Soul Tree",
   "t": "더 읽기: 식물 › 소울 트리"
@@ -1199,6 +1295,10 @@
   "en": "Read more: Fauna › Hotasol",
   "t": "더 읽기: 동물 › 호타솔"
  },
+ "3860a80b76cf": {
+  "en": "Winga Beak to Northpoint",
+  "t": "윙가 비크에서 노스포인트까지"
+ },
  "386ad33a5020": {
   "en": "<b>Habitat, in the World Lore:</b> Towns and roads west of Blood into Freeish, at night.",
   "t": "<b>서식지, 세계관에서:</b> 밤에, 블러드 서쪽에서 프리이시까지의 마을과 길."
@@ -1211,6 +1311,10 @@
   "en": "Read more: Villages › Tomame",
   "t": "더 읽기: 마을 › 토마메"
  },
+ "3967a9b52730": {
+  "en": "Sundeath to Midridge",
+  "t": "선데스에서 미드리지까지"
+ },
  "39696602fe40": {
   "en": "Move Cities: Alt+Up or Alt+Down",
   "t": "도시 옮기기: Alt+Up 또는 Alt+Down"
@@ -1218,6 +1322,10 @@
  "3984903fa85f": {
   "en": "Read more: Villages › Blue Wozen Den",
   "t": "더 읽기: 마을 › 푸른 워젠 굴"
+ },
+ "3984f5ecebe5": {
+  "en": "Bahyum to Waterfall",
+  "t": "바흄에서 워터폴까지"
  },
  "399dbefaa9d4": {
   "en": "Moacir Lonllow Harvest",
@@ -1275,6 +1383,10 @@
   "en": "Read more: Fauna › Nykuma",
   "t": "더 읽기: 동물 › 니쿠마"
  },
+ "3b614e235c5a": {
+  "en": "Saltwater to Triangle",
+  "t": "솔트워터에서 트라이앵글까지"
+ },
  "3ba8dae59ffe": {
   "en": "Sanbi Bay, Aldemeri Reach",
   "t": "산비 만, 알데메리 물길"
@@ -1295,6 +1407,10 @@
   "en": "Press the city map to read a spot's X and Y on this picture, ready to paste into a landmark in content/world-map.json.",
   "t": "도시 지도를 누르면 이 그림에서 그 지점의 X와 Y를 읽어, content/world-map.json의 명소에 바로 붙여 넣을 수 있습니다."
  },
+ "3bee1177bde0": {
+  "en": "Pick on the map: From",
+  "t": "지도에서 고르기: 출발지"
+ },
  "3bf038f0b942": {
   "en": "Move Monica: Alt+Up or Alt+Down",
   "t": "모니카 옮기기: Alt+Up 또는 Alt+Down"
@@ -1302,6 +1418,10 @@
  "3bfc0e010d63": {
   "en": "Long Bridge Rest",
   "t": "긴 다리 쉼터"
+ },
+ "3c0f802cce98": {
+  "en": "nights",
+  "t": "박"
  },
  "3cbfccc34bbb": {
   "en": "Read more: Villages › Sanbi East",
@@ -1371,6 +1491,10 @@
   "en": "See-through: Lowlands",
   "t": "투명도: 저지대"
  },
+ "3f66052a107e": {
+  "en": "From",
+  "t": "출발지"
+ },
  "3f8e094bfffd": {
   "en": "Interactive World Map · #HusbandOutWorld",
   "t": "인터랙티브 세계 지도 · #HusbandOutWorld"
@@ -1382,6 +1506,10 @@
  "40457a492206": {
   "en": "Move Girdol: Alt+Up or Alt+Down",
   "t": "기르돌 옮기기: Alt+Up 또는 Alt+Down"
+ },
+ "40b97afca9ff": {
+  "en": "teal down the stream past Lakeeye, then deep blue past Forway's lighthouse",
+  "t": "개울을 따라 내려가 레이크아이를 지나는 짙은 청록, 그다음 포웨이의 등대를 지나는 짙은 파랑"
  },
  "40e1da235b29": {
   "en": "Move Sabala: Alt+Up or Alt+Down",
@@ -1415,6 +1543,14 @@
   "en": "<b>Habitat, in the World Lore:</b> ~0km - ~1km Everywhere in terms of breeds, but the Yabuca that people want is only found in the south, where it is farmed intensively. Yabuca variety (also referred to as the traditional variety) is farmed in the Freeish Kingdom.",
   "t": "<b>서식지, 세계관에서:</b> ~0km - ~1km 품종으로 따지면 어디에나 있지만, 사람들이 원하는 야부카는 남쪽에만 있고 그곳에서 집중적으로 재배된다. 야부카 품종(전통 품종이라고도 한다)은 프리이시 왕국에서 재배된다."
  },
+ "423d09bbdef2": {
+  "en": "Ferry",
+  "t": "나룻배"
+ },
+ "425b38696bb0": {
+  "en": "deep blue, by sea",
+  "t": "짙은 파랑, 바닷길로"
+ },
  "4271627f4f0b": {
   "en": "City",
   "t": "도시"
@@ -1422,6 +1558,10 @@
  "4287a800b09b": {
   "en": "Move Gosutam: Alt+Up or Alt+Down",
   "t": "고수탐 옮기기: Alt+Up 또는 Alt+Down"
+ },
+ "42df03fa5ca2": {
+  "en": "deep blue, then teal into Deltacross, by circle 192",
+  "t": "짙은 파랑, 그다음 델타크로스로 들어가는 짙은 청록, 서클 192를 지나서"
  },
  "43097c6e143e": {
   "en": "<b>Habitat, in the World Lore:</b> Found buried in the desert (closer to transitional zones)",
@@ -1511,6 +1651,14 @@
   "en": "Totame (their old HQ, taken over by Forway), the Tolerideme region and Tastyleaf",
   "t": "토타메(옛 본부, 포웨이가 차지함), 톨레리데메 지역, 테이스티리프"
  },
+ "47350928bcd9": {
+  "en": "Bahyum to Waterfall: 9 circles <span class=\"layer-map__look\">(red, then teal across the Tolerideme Sea, a lake route)</span>",
+  "t": "바흄에서 워터폴까지: 서클 9개 <span class=\"layer-map__look\">(빨간색, 그다음 톨레리데메 바다를 건너는 짙은 청록, 호수 항로)</span>"
+ },
+ "473f8b5d535e": {
+  "en": "Camp (free)",
+  "t": "야영(무료)"
+ },
  "47cf774a7193": {
   "en": "The Sanbi fish's home: \"mainly on the ocean to the right of Sanbi Kingdom\". Fost stone in the water keeps Hash fish rare.",
   "t": "산비 물고기의 집: \"주로 산비 왕국 오른쪽의 바다에\". 물속의 포스트석 덕분에 해시 물고기가 드물다."
@@ -1523,6 +1671,10 @@
   "en": "Both Tusks Hotel",
   "t": "두 엄니 호텔"
  },
+ "485bf65a20d4": {
+  "en": "teal down the river, then deep blue along the south coast",
+  "t": "강을 따라 내려가는 짙은 청록, 그다음 남쪽 해안을 따라 짙은 파랑"
+ },
  "485fd1ad1e97": {
   "en": "Read more: Fauna › Tobilula",
   "t": "더 읽기: 동물 › 토빌룰라"
@@ -1530,6 +1682,10 @@
  "488a9f52002f": {
   "en": "Grand Miner",
   "t": "위대한 광부"
+ },
+ "489ab302abbd": {
+  "en": "Cliffbay to Triangle (10)",
+  "t": "클리프베이에서 트라이앵글까지 (10)"
  },
  "48b5b6b45f22": {
   "en": "Move Lakata: Alt+Up or Alt+Down",
@@ -1558,6 +1714,14 @@
  "4a391d1697b3": {
   "en": "Read more: Fauna › Crocus",
   "t": "더 읽기: 동물 › 크로커스"
+ },
+ "4a73efc89627": {
+  "en": "for the wagon",
+  "t": "마차 몫"
+ },
+ "4aa705a770e3": {
+  "en": "Proposed: waits on the author's answer",
+  "t": "제안됨: 작가의 답을 기다리는 중"
  },
  "4ab17054a54c": {
   "en": "<b>Habitat, in the World Lore:</b> Bahyum Castle, sometimes invading the Buhraies Plains",
@@ -1627,6 +1791,10 @@
   "en": "North Light Inn",
   "t": "북쪽 빛 여관"
  },
+ "4d2d9e9b2f3e": {
+  "en": "Sundeath to Midridge: 8 circles <span class=\"layer-map__look\">(yellow)</span>",
+  "t": "선데스에서 미드리지까지: 서클 8개 <span class=\"layer-map__look\">(노란색)</span>"
+ },
  "4d2f55bfb0d3": {
   "en": "Name: From a canon land",
   "t": "이름: 정사 속 땅에서"
@@ -1638,6 +1806,10 @@
  "4d4861096321": {
   "en": "Above the Nari Caverns, 3 to 3.5 km up.",
   "t": "나리 동굴 위, 해발 3~3.5km."
+ },
+ "4ddc5d84096c": {
+  "en": "pearl",
+  "t": "펄"
  },
  "4e073eb7197a": {
   "en": "Shared Delta, Hifuna Lakes",
@@ -1699,6 +1871,10 @@
   "en": "Asa Lonllow Harvest",
   "t": "아사 론로 수확"
  },
+ "4ff88aaddbd2": {
+  "en": "free",
+  "t": "무료"
+ },
  "502670657983": {
   "en": "Ways out",
   "t": "출구"
@@ -1711,6 +1887,10 @@
   "en": "Drawn",
   "t": "그린 이"
  },
+ "509f7b8efdec": {
+  "en": "Km",
+  "t": "km"
+ },
  "50b75fd43c20": {
   "en": "Move Topiela: Alt+Up or Alt+Down",
   "t": "토피엘라 옮기기: Alt+Up 또는 Alt+Down"
@@ -1718,6 +1898,10 @@
  "5104d7dc9829": {
   "en": "The Alcohol School",
   "t": "술 학교"
+ },
+ "510bcd810d22": {
+  "en": "deep green",
+  "t": "짙은 초록"
  },
  "515ac50a5cc5": {
   "en": "Deltamouth, Whiteland Sea",
@@ -1734,6 +1918,10 @@
  "51bb13a258dd": {
   "en": "<b>Habitat, in the World Lore:</b> Tolerideme Sea, Fost Run, Blood Lakes and Sweetlake. Shallows and open water; leaps at the surface.",
   "t": "<b>서식지, 세계관에서:</b> 톨레리데메 바다, 포스트 개울, 피의 호수들, 스위트레이크. 얕은 물과 탁 트인 물. 수면 위로 뛰어오른다."
+ },
+ "520958b5ef77": {
+  "en": "The way",
+  "t": "길"
  },
  "520d09275f4f": {
   "en": "Most",
@@ -1759,6 +1947,10 @@
   "en": "white",
   "t": "흰색"
  },
+ "52be448cdd3c": {
+  "en": "Find the way",
+  "t": "길 찾기"
+ },
  "531cffd62877": {
   "en": "Move Ptaina: Alt+Up or Alt+Down",
   "t": "프타이나 옮기기: Alt+Up 또는 Alt+Down"
@@ -1774,6 +1966,10 @@
  "536f1b7a6521": {
   "en": "Read more: Villages › Torame",
   "t": "더 읽기: 마을 › 토라메"
+ },
+ "53d899c5d0cd": {
+  "en": "teal across the lake, then grey to the north edge",
+  "t": "호수를 건너는 짙은 청록, 그다음 북쪽 가장자리까지 회색"
  },
  "541784ae4490": {
   "en": "Factions <span class=\"layer-map__count\">12</span>",
@@ -1794,6 +1990,14 @@
  "550e57513e4f": {
   "en": "Read more: Fauna › Barina",
   "t": "더 읽기: 동물 › 바리나"
+ },
+ "5536074401b7": {
+  "en": "Ganyrami Bay to Triangle: 10 circles <span class=\"layer-map__look\">(deep blue, along the south coast)</span>",
+  "t": "가니라미 베이에서 트라이앵글까지: 서클 10개 <span class=\"layer-map__look\">(짙은 파랑, 남쪽 해안을 따라)</span>"
+ },
+ "5548ae4f34cb": {
+  "en": "days",
+  "t": "일"
  },
  "5559b6aefc9b": {
   "en": "Inside Sweetlake",
@@ -1903,9 +2107,17 @@
   "en": "Danger",
   "t": "위험"
  },
+ "58d7e2640952": {
+  "en": "Ganyrami Bay to Sanbi",
+  "t": "가니라미 베이에서 산비까지"
+ },
  "58e199b62c27": {
   "en": "Watch out",
   "t": "주의"
+ },
+ "58fdd93ddc8f": {
+  "en": "yellow, orange, then teal across SweetLake",
+  "t": "노란색, 주황, 그다음 스위트레이크를 건너는 짙은 청록"
  },
  "5929d85aa9e6": {
   "en": "Courtesan House",
@@ -1942,6 +2154,10 @@
  "5b4c52472d76": {
   "en": "Ganyrami to Triangle",
   "t": "가니라미에서 트라이앵글까지"
+ },
+ "5b67fd685eb5": {
+  "en": "Ganyrami Bay to Triangle",
+  "t": "가니라미 베이에서 트라이앵글까지"
  },
  "5c0d99ca7dc2": {
   "en": "The plains",
@@ -2035,6 +2251,10 @@
   "en": "South and east of Triangle.",
   "t": "트라이앵글의 남쪽과 동쪽."
  },
+ "6070df4f43f0": {
+  "en": "Flatland to Hifuna: 11 circles <span class=\"layer-map__look\">(teal across the lake, then grey to the north edge)</span>",
+  "t": "플랫랜드에서 히푸나까지: 서클 11개 <span class=\"layer-map__look\">(호수를 건너는 짙은 청록, 그다음 북쪽 가장자리까지 회색)</span>"
+ },
  "609193d3b520": {
   "en": "Sweetlake, Fost Run",
   "t": "스위트레이크, 포스트 개울"
@@ -2086,6 +2306,10 @@
  "6303397caffd": {
   "en": "Flatland to Sundeath: 18 circles <span class=\"layer-map__look\">(yellow)</span>",
   "t": "플랫랜드에서 선데스까지: 서클 18개 <span class=\"layer-map__look\">(노란색)</span>"
+ },
+ "630b6c9f8423": {
+  "en": "deep blue, straight across the open sea",
+  "t": "짙은 파랑, 난바다를 곧장 가로질러"
  },
  "633279d08522": {
   "en": "Hifuna is the irradiated north: its radiation leeched into the water (Deovandski's ruling, 2026-12-04).",
@@ -2223,6 +2447,10 @@
   "en": "Tower Training",
   "t": "탑 훈련소"
  },
+ "68da2ffcf1cd": {
+  "en": "Road inns",
+  "t": "길가 여관"
+ },
  "69527f645adf": {
   "en": "<b>Habitat, in the World Lore:</b> ~0km - ~1km. More common towards the forests near Freeish.",
   "t": "<b>서식지, 세계관에서:</b> ~0km - ~1km. 프리이시 근처 숲 쪽으로 갈수록 흔하다."
@@ -2343,6 +2571,10 @@
   "en": "Move White Roundies: Alt+Up or Alt+Down",
   "t": "화이트 라운디스 옮기기: Alt+Up 또는 Alt+Down"
  },
+ "6f437a63b2b4": {
+  "en": "Northpoint to Sanbi (4)",
+  "t": "노스포인트에서 산비까지 (4)"
+ },
  "6f7331e67eb7": {
   "en": "Move Trunk People: Alt+Up or Alt+Down",
   "t": "트렁크 피플 옮기기: Alt+Up 또는 Alt+Down"
@@ -2406,6 +2638,10 @@
  "7270d1c0a255": {
   "en": "The Biggest Catch",
   "t": "가장 큰 수확"
+ },
+ "7273d2278b12": {
+  "en": "From anywhere to anywhere: pick two places, or press a spot on the map, and see the way, the days and the cost.",
+  "t": "어디서든 어디로든: 두 곳을 고르거나 지도의 한 지점을 누르면 길, 일수, 비용을 볼 수 있습니다."
  },
  "7282f8f1c942": {
   "en": "Shared Delta, Freeish Bay, Forkwaters, Lukewarm Lake",
@@ -2515,13 +2751,33 @@
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-fallen-tree\">",
   "t": "투명도 <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-fallen-tree\">"
  },
+ "77346d0447da": {
+  "en": "down",
+  "t": "내려가기"
+ },
  "773482471a5e": {
   "en": "Delta Forests, Sanbi Forests, Triangle Forests, Cruro Forests, Endless Forest",
   "t": "델타 숲, 산비 숲, 트라이앵글 숲, 크루로 숲, 엔들리스 포레스트"
  },
+ "7738b930a994": {
+  "en": "Sanbi to Cruro: 10 circles <span class=\"layer-map__look\">(deep blue, then teal up the river, then deep green through the swamps)</span>",
+  "t": "산비에서 크루로까지: 서클 10개 <span class=\"layer-map__look\">(짙은 파랑, 그다음 강을 거슬러 오르는 짙은 청록, 이어서 늪을 지나는 짙은 초록)</span>"
+ },
+ "7739a9f58b06": {
+  "en": "Winga Beak to Deltacross",
+  "t": "윙가 비크에서 델타크로스까지"
+ },
+ "776d09cc29ba": {
+  "en": "Pick on the map",
+  "t": "지도에서 고르기"
+ },
  "77f6c683d656": {
   "en": "Move Galokamp: Alt+Up or Alt+Down",
   "t": "갈로캄프 옮기기: Alt+Up 또는 Alt+Down"
+ },
+ "7800013621f2": {
+  "en": "Waterfall to Cruro: 10 circles <span class=\"layer-map__look\">(teal, then deep green through the swamps)</span>",
+  "t": "워터폴에서 크루로까지: 서클 10개 <span class=\"layer-map__look\">(짙은 청록, 그다음 늪을 지나는 짙은 초록)</span>"
  },
  "7850a7a09c9e": {
   "en": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Ganyrami Bay, Otherside Strait, Fogwater, Eastreach, Badwater, Stormwater, Whiteland Sea, Forkwaters",
@@ -2530,6 +2786,14 @@
  "785e32d1daac": {
   "en": "Newland Crossing",
   "t": "뉴랜드 나루"
+ },
+ "7884d39af915": {
+  "en": "On the way",
+  "t": "가는 길에"
+ },
+ "789a4cc1c2ee": {
+  "en": "Tastyleaf to Hifuna: 6 circles <span class=\"layer-map__look\">(deep green, then light blue, to the north edge)</span>",
+  "t": "테이스티리프에서 히푸나까지: 서클 6개 <span class=\"layer-map__look\">(짙은 초록, 그다음 북쪽 가장자리까지 하늘색)</span>"
  },
  "78b8c42b7d54": {
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#4f8a3a\"></span>Fallen Tree",
@@ -2615,6 +2879,10 @@
   "en": "Move Winga: Alt+Up or Alt+Down",
   "t": "윙가 옮기기: Alt+Up 또는 Alt+Down"
  },
+ "7c0a25c06ea3": {
+  "en": "up",
+  "t": "올라가기"
+ },
  "7c1c440d2cfd": {
   "en": "Life 'n' Oasis Resort",
   "t": "생명과 오아시스 리조트"
@@ -2651,6 +2919,10 @@
   "en": "Sanbi to Endlessfog",
   "t": "산비에서 엔들리스포그까지"
  },
+ "7d827a994863": {
+  "en": "for the party",
+  "t": "일행 전체"
+ },
  "7d8fee3a07c7": {
   "en": "Hash band 2: Often",
   "t": "해시 띠 2: 자주"
@@ -2670,6 +2942,10 @@
  "7eacc2307969": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-hidden-soreno\">",
   "t": "투명도 <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-hidden-soreno\">"
+ },
+ "7f7a6f6250e6": {
+  "en": "by sea",
+  "t": "바닷길로"
  },
  "7faba64bcb23": {
   "en": "Endlessfog Embassy",
@@ -2706,6 +2982,10 @@
  "810e014f00c5": {
   "en": "Great Hunter Hotel",
   "t": "위대한 사냥꾼 호텔"
+ },
+ "81460578cf8b": {
+  "en": "deep blue, along the coast to Sanbi's shore by Saltwater",
+  "t": "짙은 파랑, 해안을 따라 솔트워터 옆 산비 기슭까지"
  },
  "817293f3a73c": {
   "en": "Move Road circles: Alt+Up or Alt+Down",
@@ -2795,6 +3075,10 @@
   "en": "Fireplaces",
   "t": "화덕"
  },
+ "861c8b29e6d6": {
+  "en": "deep green, then light blue, to the north edge",
+  "t": "짙은 초록, 그다음 북쪽 가장자리까지 하늘색"
+ },
  "862a49c198dc": {
   "en": "Read more: Kingdoms › Gandew (Gandewian)",
   "t": "더 읽기: 왕국 › 간듀 (간듀 사람)"
@@ -2835,6 +3119,10 @@
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-bagarisa-brothers\">",
   "t": "투명도 <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-bagarisa-brothers\">"
  },
+ "87f12ff26094": {
+  "en": "deep blue, then teal up the river",
+  "t": "짙은 파랑, 그다음 강을 거슬러 오르는 짙은 청록"
+ },
  "87f46466bea9": {
   "en": "Read more: Villages › Bahyum",
   "t": "더 읽기: 마을 › 바흄"
@@ -2866,6 +3154,10 @@
  "8915e1f97d71": {
   "en": "Read more: Factions › Wood People",
   "t": "더 읽기: 파벌 › 우드 피플"
+ },
+ "8922e213ac8a": {
+  "en": "Sundeath to Sweetlake: 7 circles <span class=\"layer-map__look\">(yellow, orange, then teal across SweetLake)</span>",
+  "t": "선데스에서 스위트레이크까지: 서클 7개 <span class=\"layer-map__look\">(노란색, 주황, 그다음 스위트레이크를 건너는 짙은 청록)</span>"
  },
  "892f3833afde": {
   "en": "Midwater, Otherside Strait, Badwater, Newland Crossing, Whiteland Sea",
@@ -2955,6 +3247,10 @@
   "en": "Read more: Fauna › Cinika",
   "t": "더 읽기: 동물 › 시니카"
  },
+ "8d3c4244b155": {
+  "en": "deep blue, by circles 319 and 198",
+  "t": "짙은 파랑, 서클 319와 198을 지나서"
+ },
  "8d57256514b0": {
   "en": "Move Greenbread: Alt+Up or Alt+Down",
   "t": "그린브레드 옮기기: Alt+Up 또는 Alt+Down"
@@ -2966,6 +3262,10 @@
  "8dc2918ec2b5": {
   "en": "Read more: Villages › Cocona Island",
   "t": "더 읽기: 마을 › 코코나 아일랜드"
+ },
+ "8e4e0408b8f6": {
+  "en": "pearls",
+  "t": "펄"
  },
  "8e531219562f": {
   "en": "Sanbi to Waterfall: 5 circles <span class=\"layer-map__look\">(deep blue)</span>",
@@ -3002,6 +3302,10 @@
  "907b53153055": {
   "en": "Read more: Sanbi › Shaved Bagarisa",
   "t": "더 읽기: 산비 › 털 깎은 바가리사"
+ },
+ "90aff152a6f3": {
+  "en": "Sanbi to Triangle (9)",
+  "t": "산비에서 트라이앵글까지 (9)"
  },
  "90bc6ec5b68c": {
   "en": "<b>Habitat, in the World Lore:</b> Rarely seen throughout the four kingdoms. Now often using Wingarest to live. Forway uses them for guards: often as a bird for guards to mount on and fly around, without the guards themselves having to use a nari gel to achieve flight. They are used for quick transportation of goods, scouting and flyovers.",
@@ -3043,6 +3347,10 @@
   "en": "Forway to Deltacross: 7 circles <span class=\"layer-map__look\">(grey)</span>",
   "t": "포웨이에서 델타크로스까지: 서클 7개 <span class=\"layer-map__look\">(회색)</span>"
  },
+ "92899164c642": {
+  "en": "Road inn",
+  "t": "길가 여관"
+ },
  "929e25b0c116": {
   "en": "<b>Habitat, in the World Lore:</b> Rarely found between Flatland and Forway. Virtually always found as lone trees, and never found amongst other trees.",
   "t": "<b>서식지, 세계관에서:</b> 플랫랜드와 포웨이 사이에서 드물게 발견된다. 거의 언제나 외따로 선 나무로 발견되며, 다른 나무들 사이에서는 절대 발견되지 않는다."
@@ -3062,6 +3370,10 @@
  "9357874f9051": {
   "en": "Open Land <span class=\"layer-map__count\">4</span>",
   "t": "트인 땅 <span class=\"layer-map__count\">4</span>"
+ },
+ "938879e5a6ab": {
+  "en": "deep blue, then teal up the river, then deep green through the swamps",
+  "t": "짙은 파랑, 그다음 강을 거슬러 오르는 짙은 청록, 이어서 늪을 지나는 짙은 초록"
  },
  "9453a96147c4": {
   "en": "Lishies Eater",
@@ -3135,6 +3447,14 @@
   "en": "Show the layers in Travel",
   "t": "여행의 레이어 보기"
  },
+ "967c3be59fb2": {
+  "en": "by lake or river",
+  "t": "호수나 강으로"
+ },
+ "969be2413293": {
+  "en": "teal, up the river",
+  "t": "짙은 청록, 강을 거슬러 올라가며"
+ },
  "969f18d17b1c": {
   "en": "The desert’s fringe, toward Forway and down to Sweetlake, The plains",
   "t": "포웨이 쪽과 스위트레이크까지 내려가는 사막 가장자리, 평원"
@@ -3159,6 +3479,10 @@
   "en": "Freeish to Ganyrami (3)",
   "t": "프리이시에서 가니라미까지 (3)"
  },
+ "97f4d92d60c0": {
+  "en": "Minala to Fork Point: 3 circles <span class=\"layer-map__look\">(teal, up the river)</span>",
+  "t": "미날라에서 포크 포인트까지: 서클 3개 <span class=\"layer-map__look\">(짙은 청록, 강을 거슬러 올라가며)</span>"
+ },
  "97fd5e70ac83": {
   "en": "Sandwich to Sanbi: 17 circles <span class=\"layer-map__look\">(deep blue)</span>",
   "t": "샌드위치에서 산비까지: 서클 17개 <span class=\"layer-map__look\">(짙은 파랑)</span>"
@@ -3166,6 +3490,10 @@
  "980772ddd2cf": {
   "en": "Central Herd",
   "t": "중앙 목장"
+ },
+ "98c4c02cf03e": {
+  "en": "teal across SweetLake, then orange",
+  "t": "스위트레이크를 건너는 짙은 청록, 그다음 주황"
  },
  "98f5877d6803": {
   "en": "Your order and switches are kept on this device for your next visit.",
@@ -3194,6 +3522,10 @@
  "9a1824b9003e": {
   "en": "Move Walking {X} Skin: Alt+Up or Alt+Down",
   "t": "워킹 {X} 스킨 옮기기: Alt+Up 또는 Alt+Down"
+ },
+ "9a2f1cb458c2": {
+  "en": "Cocona Island to Freeish: 8 circles <span class=\"layer-map__look\">(deep blue, then teal up the river)</span>",
+  "t": "코코나 아일랜드에서 프리이시까지: 서클 8개 <span class=\"layer-map__look\">(짙은 파랑, 그다음 강을 거슬러 오르는 짙은 청록)</span>"
  },
  "9a58fab4a66e": {
   "en": "Eastreach",
@@ -3279,6 +3611,10 @@
   "en": "Forway to Sanbi: 6 circles <span class=\"layer-map__look\">(cyan)</span>",
   "t": "포웨이에서 산비까지: 서클 6개 <span class=\"layer-map__look\">(청록색)</span>"
  },
+ "9cd3bbd0aa92": {
+  "en": "Flatland to Gandew: 10 circles <span class=\"layer-map__look\">(yellow by Flatland, then golden)</span>",
+  "t": "플랫랜드에서 간듀까지: 서클 10개 <span class=\"layer-map__look\">(플랫랜드 근처는 노란색, 그다음 황금색)</span>"
+ },
  "9d1c4e5aa063": {
   "en": "City · Ruins",
   "t": "도시 · 폐허"
@@ -3299,9 +3635,17 @@
   "en": "Flatland Lakes",
   "t": "플랫랜드 호수들"
  },
+ "9d69a5d5d375": {
+  "en": "The water is crossed by the shared boat.",
+  "t": "물은 합승 배로 건넙니다."
+ },
  "9d79d4d7b745": {
   "en": "<b>Habitat, in the World Lore:</b> Nowadays, they only exist within the Gandew Kingdom and out in the wild in the high up mountains that separate the desert (Old Fuhrair) ~4 km-~6 km. They would suffocate in their own fur at altitudes &lt; 4km, or the humidity would spoil their fur. They were meant for high altitudes. Hash Woolies, bigger and tougher, sometimes stray down and drown in the mountain rivers.",
   "t": "<b>서식지, 세계관에서:</b> 요즘은 간듀 왕국 안과, 사막을 가르는 높은 산(옛 푸레어) ~4km-~6km의 야생에만 있다. 고도 &lt; 4km에서는 자기 털에 숨이 막히거나, 습기에 털이 상한다. 높은 고도에 맞게 만들어졌다. 더 크고 질긴 해시 울리는 가끔 아래로 내려왔다가 산의 강에 빠져 죽는다."
+ },
+ "9d909bd058bd": {
+  "en": "Waterfall to Wingarest: 4 circles <span class=\"layer-map__look\">(teal)</span>",
+  "t": "워터폴에서 윙가레스트까지: 서클 4개 <span class=\"layer-map__look\">(짙은 청록)</span>"
  },
  "9da3e4b33212": {
   "en": "Midwater · Otherside Strait",
@@ -3331,6 +3675,10 @@
   "en": "As outlined on the author's tracking map. The regions overlap around Forway.",
   "t": "작가의 추적 지도에 그려진 대로. 지역들은 포웨이 둘레에서 겹친다."
  },
+ "9eca13b4ba45": {
+  "en": "by land",
+  "t": "육로로"
+ },
  "9f2e0273731e": {
   "en": "Sanbi to Cruro (10)",
   "t": "산비에서 크루로까지 (10)"
@@ -3346,6 +3694,10 @@
  "9fa941acfa6e": {
   "en": "In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "산비 앞바다로, 노스포인트에서 솔트워터를 지나 패스트워터까지, 그리고 포스트워터로 올라가는 후미."
+ },
+ "9fcd435df08f": {
+  "en": "Fares",
+  "t": "운임"
  },
  "9fd807046414": {
   "en": "Forway Palace",
@@ -3383,6 +3735,10 @@
   "en": "Tailoring School",
   "t": "재봉 학교"
  },
+ "a1dca7282733": {
+  "en": "Flatland to Sundeath: 18 circles <span class=\"layer-map__look\">(yellow by Flatland, then golden)</span>",
+  "t": "플랫랜드에서 선데스까지: 서클 18개 <span class=\"layer-map__look\">(플랫랜드 근처는 노란색, 그다음 황금색)</span>"
+ },
  "a1e06c0be41d": {
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#b5121b\"></span>Hash band 1: Most",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#b5121b\"></span>해시 띠 1: 가장 많음"
@@ -3398,6 +3754,10 @@
  "a25843653456": {
   "en": "<b>Habitat, in the World Lore:</b> South West",
   "t": "<b>서식지, 세계관에서:</b> 남서쪽"
+ },
+ "a2620cbc10f5": {
+  "en": "day",
+  "t": "일"
  },
  "a2d9601aec10": {
   "en": "Ptaina live in the \"oceans, mostly near deltas\". Bodies thrown into the delta are carried out here.",
@@ -3430,6 +3790,10 @@
  "a34e2a1169cc": {
   "en": "About it",
   "t": "정보"
+ },
+ "a36595ad3737": {
+  "en": "past the map's edge",
+  "t": "지도 가장자리 너머"
  },
  "a36aa3c02203": {
   "en": "Freeish to Triangle (15)",
@@ -3531,6 +3895,10 @@
   "en": "Read more: Flora › Nica",
   "t": "더 읽기: 식물 › 니카"
  },
+ "a59af98ceb78": {
+  "en": "orange, then teal into Deltacross",
+  "t": "주황, 그다음 델타크로스로 들어가는 짙은 청록"
+ },
  "a5b0d3112ea4": {
   "en": "Read more: Villages › Tosame",
   "t": "더 읽기: 마을 › 토사메"
@@ -3583,9 +3951,17 @@
   "en": "Move Dugoshi: Alt+Up or Alt+Down",
   "t": "두고시 옮기기: Alt+Up 또는 Alt+Down"
  },
+ "a88fbfd0ddb8": {
+  "en": "Freeish to Triangle: 15 circles <span class=\"layer-map__look\">(teal down the river, then deep blue along the south coast)</span>",
+  "t": "프리이시에서 트라이앵글까지: 서클 15개 <span class=\"layer-map__look\">(강을 따라 내려가는 짙은 청록, 그다음 남쪽 해안을 따라 짙은 파랑)</span>"
+ },
  "a8aea5bab4b3": {
   "en": "Longing for Sun Hotel",
   "t": "해를 그리는 호텔"
+ },
+ "a903010b8910": {
+  "en": "Ganyrami to Cliffbay",
+  "t": "가니라미에서 클리프베이까지"
  },
  "a91e1c633bd3": {
   "en": "Tolerideme Sea, Fost Run, Blood Lakes, Sweetlake",
@@ -3675,6 +4051,14 @@
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"land-highlands\">",
   "t": "투명도 <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"land-highlands\">"
  },
+ "acedfa369fde": {
+  "en": "deep blue by circle 192, then teal into Deltacross",
+  "t": "서클 192를 지나는 짙은 파랑, 그다음 델타크로스로 들어가는 짙은 청록"
+ },
+ "acfb0e7a8153": {
+  "en": "Northpoint to Sanbi: 4 circles <span class=\"layer-map__look\">(deep blue, along the coast to Sanbi's shore by Saltwater)</span>",
+  "t": "노스포인트에서 산비까지: 서클 4개 <span class=\"layer-map__look\">(짙은 파랑, 해안을 따라 솔트워터 옆 산비 기슭까지)</span>"
+ },
  "ad268fd1083f": {
   "en": "Off the map from Sweetlake, west: 2 circles to the edge. It leads to Woodland, nature past the edge: Watch out",
   "t": "스위트레이크에서 지도 밖으로, 서쪽: 끝까지 서클 2개. 우드랜드로 이어지며, 끝 너머의 자연: 주의"
@@ -3706,6 +4090,10 @@
  "ae70a7830520": {
   "en": "Scale, from the author's tracking map: one grid square is <span translate=\"no\">30x30 Km</span> (<span translate=\"no\">900km sq.</span>, <span translate=\"no\">~5,000 pop</span>), so the whole map is about 6,000 by 3,000 Km. *Symbolic Points sizes are not representative. The tracking map's legend said 15x15 Km, half the scale of its own Km labels; the author ruled for the labels (2026-12-17).",
   "t": "축척, 작가의 추적 지도 기준: 격자 한 칸은 <span translate=\"no\">30x30 Km</span>(<span translate=\"no\">900km sq.</span>, <span translate=\"no\">~5,000 pop</span>)이므로, 지도 전체는 약 6,000 × 3,000 Km다. *상징 지점의 크기는 실제를 나타내지 않는다. 추적 지도의 범례에는 15x15 Km라고 적혀 있었는데, 이는 지도 자체의 Km 표시의 절반 축척이다. 작가는 표시 쪽을 따르기로 했다(2026-12-17)."
+ },
+ "ae79ea1e9c63": {
+  "en": "To",
+  "t": "도착지"
  },
  "ae88c1e03b7d": {
   "en": "Everything on the map",
@@ -3775,6 +4163,10 @@
   "en": "Old Wharf",
   "t": "오래된 부두"
  },
+ "b1875f8978f2": {
+  "en": "grey, teal at the delta, then deep blue",
+  "t": "회색, 삼각주에서 짙은 청록, 그다음 짙은 파랑"
+ },
  "b1879d6104db": {
   "en": "deep blue across SweetLake, then orange",
   "t": "스위트레이크를 건너는 짙은 파랑, 그다음 주황"
@@ -3795,9 +4187,17 @@
   "en": "Read more: Kingdoms › Tolerideme (Toleridemian)",
   "t": "더 읽기: 왕국 › 톨레리데메 (톨레리데메 사람)"
  },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "합계"
+ },
  "b270f68780c5": {
   "en": "Bahyum to Tolerideme",
   "t": "바흄에서 톨레리데메까지"
+ },
+ "b283ab410eb5": {
+  "en": "yellow by Flatland, then golden",
+  "t": "플랫랜드 근처는 노란색, 그다음 황금색"
  },
  "b285fa3a4638": {
   "en": "Deltacross to Triangle",
@@ -3810,6 +4210,14 @@
  "b31124d8cd4d": {
   "en": "Tolerideme to Wingarest (3)",
   "t": "톨레리데메에서 윙가레스트까지 (3)"
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "1인당"
+ },
+ "b346709faf0b": {
+  "en": "orange, teal by Ganyrami, then deep blue",
+  "t": "주황, 가니라미 근처는 짙은 청록, 그다음 짙은 파랑"
  },
  "b362225987df": {
   "en": "Old Bert's Bar",
@@ -3838,6 +4246,10 @@
  "b4881551093e": {
   "en": "The rivers through the forests west and south of Forway.",
   "t": "포웨이 서쪽과 남쪽의 숲을 지나는 강들."
+ },
+ "b49a4b738d05": {
+  "en": "Sweetlake to Blood: 5 circles <span class=\"layer-map__look\">(teal across SweetLake, then orange)</span>",
+  "t": "스위트레이크에서 블러드까지: 서클 5개 <span class=\"layer-map__look\">(스위트레이크를 건너는 짙은 청록, 그다음 주황)</span>"
  },
  "b49cb7acdf8e": {
   "en": "Read more: Villages › Winga Beak",
@@ -3890,6 +4302,10 @@
  "b70298ef37af": {
   "en": "Coast · Flatland Lakes · Freeish Lakes · Sweetlake",
   "t": "해안 · 플랫랜드 호수들 · 프리이시 호수들 · 스위트레이크"
+ },
+ "b70a331eca17": {
+  "en": "Ganyrami Bay to Triangle (10)",
+  "t": "가니라미 베이에서 트라이앵글까지 (10)"
  },
  "b71e3660757d": {
   "en": "Read more: Beasts › Teefyro",
@@ -3979,6 +4395,10 @@
   "en": "Often",
   "t": "자주"
  },
+ "bb8d48e8856b": {
+  "en": "Winga Beak to Deltacross (6)",
+  "t": "윙가 비크에서 델타크로스까지 (6)"
+ },
  "bbb73125593a": {
   "en": "Sand Sea",
   "t": "모래 바다"
@@ -4006,6 +4426,10 @@
  "bd1538af74b5": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-blue-wozens\">",
   "t": "투명도 <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-blue-wozens\">"
+ },
+ "bd5c61c5c53b": {
+  "en": "Ganyrami Bay to Sanbi (17)",
+  "t": "가니라미 베이에서 산비까지 (17)"
  },
  "bdc9d379d178": {
   "en": "<b>Habitat, in the World Lore:</b> Winga spreads into the plains and wooded areas. It lives in the Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, and is also found in Woodland, the Freeish Forests and the plains. Pink Winga lives on the plateau only (the Buhraies Plains). Larger population on Wingarest.",
@@ -4055,6 +4479,10 @@
   "en": "Move Tarukapa: Alt+Up or Alt+Down",
   "t": "타루카파 옮기기: Alt+Up 또는 Alt+Down"
  },
+ "bfd2a9485faa": {
+  "en": "through the swamps",
+  "t": "늪을 지나서"
+ },
  "bffd6056ac62": {
   "en": "Show the layers in Fauna, Flora and Beasts",
   "t": "동물, 식물, 마수의 레이어 보기"
@@ -4098,6 +4526,10 @@
  "c0fd7e0520ef": {
   "en": "High Pit",
   "t": "높은 구덩이"
+ },
+ "c141d0ebdf01": {
+  "en": "Cliffbay to Triangle",
+  "t": "클리프베이에서 트라이앵글까지"
  },
  "c1520e9873a2": {
   "en": "Read more: Villages › Midridge",
@@ -4163,6 +4595,10 @@
   "en": "Move Soreno: Alt+Up or Alt+Down",
   "t": "소레노 옮기기: Alt+Up 또는 Alt+Down"
  },
+ "c2be44e43cce": {
+  "en": "Copy a link to this trip",
+  "t": "이 여행의 링크 복사"
+ },
  "c2becc13f935": {
   "en": "Two lanes leave the map here, 5,961 km and 6,564 km long. Newland exploration quests.",
   "t": "두 항로가 여기서 지도를 벗어난다. 길이는 5,961km와 6,564km. 뉴랜드 탐험 퀘스트."
@@ -4182,6 +4618,14 @@
  "c2e0644b1699": {
   "en": "<b>Habitat, in the World Lore:</b> Ponds. Someone dumped walking hearts in a pond near Freish kingdom, and the worms ate it, and it altered their soul.",
   "t": "<b>서식지, 세계관에서:</b> 연못. 누군가 프리이시 왕국 근처 연못에 워킹 하트를 내다 버렸고, 벌레들이 그걸 먹었으며, 그게 그들의 영혼을 바꿔 놓았다."
+ },
+ "c2e98476efb5": {
+  "en": "Link copied",
+  "t": "링크를 복사했습니다"
+ },
+ "c34848ba2585": {
+  "en": "golden, then yellow by Sundeath",
+  "t": "황금색, 그다음 선데스 근처는 노란색"
  },
  "c35a78a592e2": {
   "en": "First Steam Inn",
@@ -4319,6 +4763,10 @@
   "en": "Where the Shared Delta meets Midwater, off Winga Beak.",
   "t": "함께 쓰는 삼각주가 가운데 물과 만나는 곳, 윙가 비크 앞바다."
  },
+ "c8103a4dff7f": {
+  "en": "Cliffbay to Deltacross: 6 circles <span class=\"layer-map__look\">(deep blue by circle 192, then teal into Deltacross)</span>",
+  "t": "클리프베이에서 델타크로스까지: 서클 6개 <span class=\"layer-map__look\">(서클 192를 지나는 짙은 파랑, 그다음 델타크로스로 들어가는 짙은 청록)</span>"
+ },
  "c82c2dd97564": {
   "en": "Sundeath to Blood",
   "t": "선데스에서 블러드까지"
@@ -4379,6 +4827,10 @@
   "en": "See-through: Red Winga",
   "t": "투명도: 레드 윙가"
  },
+ "c9e90b9ae85b": {
+  "en": "Winga Beak to Northpoint: 8 circles <span class=\"layer-map__look\">(deep blue, along the north coast by circle 144)</span>",
+  "t": "윙가 비크에서 노스포인트까지: 서클 8개 <span class=\"layer-map__look\">(짙은 파랑, 북쪽 해안을 따라 서클 144를 지나서)</span>"
+ },
  "c9f3f721b22f": {
   "en": "Flora · Fruit Trees",
   "t": "식물 · 과일나무"
@@ -4390,6 +4842,10 @@
  "ca05024e7f75": {
   "en": "A way out of the city",
   "t": "도시 밖으로 나가는 길"
+ },
+ "ca303a1b7d7d": {
+  "en": "Sanbi to Waterfall: 5 circles <span class=\"layer-map__look\">(deep blue, then teal up the river)</span>",
+  "t": "산비에서 워터폴까지: 서클 5개 <span class=\"layer-map__look\">(짙은 파랑, 그다음 강을 거슬러 오르는 짙은 청록)</span>"
  },
  "ca47418f53b6": {
   "en": "Sundeath to Blood: 10 circles <span class=\"layer-map__look\">(yellow, then orange)</span>",
@@ -4434,6 +4890,14 @@
  "ccef112fed26": {
   "en": "Inside Triangle",
   "t": "트라이앵글 안"
+ },
+ "cd03a2471fd5": {
+  "en": "Beyond the map's edge: no one has counted the way.",
+  "t": "지도 가장자리 너머: 아무도 그 길을 세어 보지 않았습니다."
+ },
+ "cd1a5301f0a2": {
+  "en": "A spot on the map",
+  "t": "지도의 한 지점"
  },
  "cd1a594b6a51": {
   "en": "Lives here",
@@ -4486,6 +4950,10 @@
  "cf4bb1171f51": {
   "en": "<b>Habitat, in the World Lore:</b> A root found in the lower lands. Heavily farmed in Freeish.",
   "t": "<b>서식지, 세계관에서:</b> 낮은 땅에서 발견되는 뿌리. 프리이시에서 많이 재배된다."
+ },
+ "cfa979565bcf": {
+  "en": "Deltacross to Minala: 3 circles <span class=\"layer-map__look\">(teal, up the river)</span>",
+  "t": "델타크로스에서 미날라까지: 서클 3개 <span class=\"layer-map__look\">(짙은 청록, 강을 거슬러 올라가며)</span>"
  },
  "cfbe86cec100": {
   "en": "Circle numbers",
@@ -4563,6 +5031,10 @@
   "en": "One tree",
   "t": "나무 한 그루"
  },
+ "d3f9f62b0b80": {
+  "en": "red, then teal across the Tolerideme Sea, a lake route",
+  "t": "빨간색, 그다음 톨레리데메 바다를 건너는 짙은 청록, 호수 항로"
+ },
  "d403c8d17712": {
   "en": "Badwater, Eastreach",
   "t": "나쁜 물, 동쪽 물길"
@@ -4574,6 +5046,10 @@
  "d46c774e7ae2": {
   "en": "Move Wood People: Alt+Up or Alt+Down",
   "t": "우드 피플 옮기기: Alt+Up 또는 Alt+Down"
+ },
+ "d47c0743d23d": {
+  "en": "Cruro to Tastyleaf: 5 circles <span class=\"layer-map__look\">(deep green)</span>",
+  "t": "크루로에서 테이스티리프까지: 서클 5개 <span class=\"layer-map__look\">(짙은 초록)</span>"
  },
  "d4ceac26b7f2": {
   "en": "Read more: Cities › Tastyleaf",
@@ -4610,6 +5086,10 @@
  "d6a558785084": {
   "en": "Freeish Lakes · Fresh water",
   "t": "프리이시 호수들 · 민물"
+ },
+ "d6aae73c874f": {
+  "en": "main road",
+  "t": "큰길"
  },
  "d6e057b89b9f": {
   "en": "Midridge Ponds, Flatland Lakes",
@@ -4683,6 +5163,10 @@
   "en": "Read more: Cities › Sweetlake",
   "t": "더 읽기: 도시 › 스위트레이크"
  },
+ "daa5efe67f18": {
+  "en": "Off the road",
+  "t": "길 밖"
+ },
  "db0deb2fe84d": {
   "en": "Move Danger types: Alt+Up or Alt+Down",
   "t": "위험 유형 옮기기: Alt+Up 또는 Alt+Down"
@@ -4714,6 +5198,10 @@
  "dba30e452fb9": {
   "en": "Aldemeri Reach, Otherside Strait, Eastreach, Newland Crossing, Stormwater, Midwater, Deltamouth, Ganyrami Bay",
   "t": "알데메리 물길, 건너편 해협, 동쪽 물길, 뉴랜드 나루, 폭풍 물, 가운데 물, 삼각주 어귀, 가니라미 베이"
+ },
+ "dbb238e483f3": {
+  "en": "Saltwater to Fastwater",
+  "t": "솔트워터에서 패스트워터까지"
  },
  "dbf7c4315633": {
   "en": "Read more: Fauna › Winga/Pink Winga",
@@ -4775,6 +5263,10 @@
   "en": "Read more: Factions › Triangle Lovers",
   "t": "더 읽기: 파벌 › 트라이앵글 러버스"
  },
+ "deb24cd09784": {
+  "en": "Northpoint to Sanbi",
+  "t": "노스포인트에서 산비까지"
+ },
  "debae6d9eb7a": {
   "en": "Read more: Villages › Jack Wood",
   "t": "더 읽기: 마을 › 잭 우드"
@@ -4835,6 +5327,10 @@
   "en": "#1 Sanbi Dockyard",
   "t": "#1 산비 조선소"
  },
+ "e0eef3402155": {
+  "en": "A city, village or place, or a spot on the map",
+  "t": "도시, 마을, 장소, 또는 지도의 한 지점"
+ },
  "e0f0cd93a821": {
   "en": "Read more: Villages › Long Bridge",
   "t": "더 읽기: 마을 › 롱 브리지"
@@ -4867,6 +5363,10 @@
   "en": "Off the map from Endlessfog, east, toward Newland: 12 circles to the edge. It leads to Newland, nature past the edge: High",
   "t": "엔들리스포그에서 지도 밖으로, 동쪽 뉴랜드 방향: 끝까지 서클 12개. 뉴랜드로 이어지며, 끝 너머의 자연: 높음"
  },
+ "e1f65baffaff": {
+  "en": "Freeish to Deltacross: 5 circles <span class=\"layer-map__look\">(orange, then teal into Deltacross)</span>",
+  "t": "프리이시에서 델타크로스까지: 서클 5개 <span class=\"layer-map__look\">(주황, 그다음 델타크로스로 들어가는 짙은 청록)</span>"
+ },
  "e2305d0674eb": {
   "en": "Fost Eye Inn",
   "t": "포스트 눈 여관"
@@ -4874,6 +5374,10 @@
  "e281304e3d8b": {
   "en": "Read more: Cities › Blood",
   "t": "더 읽기: 도시 › 블러드"
+ },
+ "e2a7351ad7db": {
+  "en": "Egua upkeep",
+  "t": "에구아 돌봄"
  },
  "e2c10bf59c82": {
   "en": "Minala to Fork Point: 3 circles <span class=\"layer-map__look\">(deep blue, up the river)</span>",
@@ -4967,6 +5471,10 @@
   "en": "More for Banners and city names",
   "t": "깃발과 도시 이름 더 보기"
  },
+ "e632fc64c69a": {
+  "en": "Cliffbay to Deltacross (6)",
+  "t": "클리프베이에서 델타크로스까지 (6)"
+ },
  "e69ebd2ab17d": {
   "en": "<b>Habitat, in the World Lore:</b> Buhraies Plains Tolerideme Kingdom",
   "t": "<b>서식지, 세계관에서:</b> 부라이에스 평원, 톨레리데메 왕국"
@@ -5007,9 +5515,25 @@
   "en": "Move Magina: Alt+Up or Alt+Down",
   "t": "마지나 옮기기: Alt+Up 또는 Alt+Down"
  },
+ "e83e7f1e11c1": {
+  "en": "Travel rules",
+  "t": "여행 규칙"
+ },
+ "e88fe8becf92": {
+  "en": "deep blue, along the north coast by circle 144",
+  "t": "짙은 파랑, 북쪽 해안을 따라 서클 144를 지나서"
+ },
+ "e892de710f21": {
+  "en": "Pick on the map: To",
+  "t": "지도에서 고르기: 도착지"
+ },
  "e899778ec653": {
   "en": "Gandew to Sundeath (19)",
   "t": "간듀에서 선데스까지 (19)"
+ },
+ "e89d23efd4a1": {
+  "en": "Bahyum to Waterfall (9)",
+  "t": "바흄에서 워터폴까지 (9)"
  },
  "e8d02ba508d7": {
   "en": "Read more: Beasts › Hifuna Wood People",
@@ -5099,6 +5623,10 @@
   "en": "Read more: Flora › Basi",
   "t": "더 읽기: 식물 › 바시"
  },
+ "ec668101a7f2": {
+  "en": "Winga Beak to Northpoint (8)",
+  "t": "윙가 비크에서 노스포인트까지 (8)"
+ },
  "ec83b83d6e08": {
   "en": "Move Crocus: Alt+Up or Alt+Down",
   "t": "크로커스 옮기기: Alt+Up 또는 Alt+Down"
@@ -5118,6 +5646,10 @@
  "edbe880f0126": {
   "en": "Move Nica: Alt+Up or Alt+Down",
   "t": "니카 옮기기: Alt+Up 또는 Alt+Down"
+ },
+ "edce31dc1da2": {
+  "en": "Count food",
+  "t": "식비 포함"
  },
  "ee391504d974": {
   "en": "Read more: Fauna › Egua",
@@ -5163,6 +5695,10 @@
   "en": "Tastyleaf Embassy",
   "t": "테이스티리프 대사관"
  },
+ "f023119b5c0b": {
+  "en": "Travel by",
+  "t": "여행 수단"
+ },
  "f055f18aeadc": {
   "en": "Layers",
   "t": "레이어"
@@ -5170,6 +5706,14 @@
  "f070153a3196": {
   "en": "The lower region, outside the desert",
   "t": "사막 밖의 낮은 지역"
+ },
+ "f07fd39832f7": {
+  "en": "Cliffbay to Triangle: 10 circles <span class=\"layer-map__look\">(deep blue, by circles 319 and 198)</span>",
+  "t": "클리프베이에서 트라이앵글까지: 서클 10개 <span class=\"layer-map__look\">(짙은 파랑, 서클 319와 198을 지나서)</span>"
+ },
+ "f0c7b239ddf6": {
+  "en": "Nights at road inns",
+  "t": "길가 여관에서 숙박"
  },
  "f0dd1dfdbb93": {
   "en": "Sandwich to Endlessfog: 11 circles <span class=\"layer-map__look\">(deep blue)</span>",
@@ -5223,6 +5767,10 @@
   "en": "Read more: Fauna › Sabala",
   "t": "더 읽기: 동물 › 사발라"
  },
+ "f3728e970828": {
+  "en": "deep blue, along Sanbi's south shore",
+  "t": "짙은 파랑, 산비의 남쪽 기슭을 따라"
+ },
  "f3c23cac067f": {
   "en": "S11 Stormwater",
   "t": "S11 폭풍 물"
@@ -5230,6 +5778,10 @@
  "f3c56da24a8b": {
   "en": "Move Trutawa: Alt+Up or Alt+Down",
   "t": "트루타와 옮기기: Alt+Up 또는 Alt+Down"
+ },
+ "f3d1fe853541": {
+  "en": "Saltwater to Triangle (9)",
+  "t": "솔트워터에서 트라이앵글까지 (9)"
  },
  "f3f42c9ea4f3": {
   "en": "Empty Glass Hotel",
@@ -5246,6 +5798,10 @@
  "f4416e51afbd": {
   "en": "#6 Miirin's cookery",
   "t": "#6 미린의 요리집"
+ },
+ "f455a3d79f85": {
+  "en": "Roads and sea lanes <span class=\"layer-map__count\">56</span>",
+  "t": "길과 항로 <span class=\"layer-map__count\">56</span>"
  },
  "f48943e4480e": {
   "en": "Fuhrair Mountains, Gandew",
@@ -5279,6 +5835,14 @@
   "en": "Deltacross Embassy",
   "t": "델타크로스 대사관"
  },
+ "f5cd55c861fb": {
+  "en": "Saltwater to Fastwater: 6 circles <span class=\"layer-map__look\">(deep blue, along Sanbi's south shore)</span>",
+  "t": "솔트워터에서 패스트워터까지: 서클 6개 <span class=\"layer-map__look\">(짙은 파랑, 산비의 남쪽 기슭을 따라)</span>"
+ },
+ "f5ecba7425e4": {
+  "en": "Travellers",
+  "t": "여행자 수"
+ },
  "f60a2938841d": {
   "en": "Wrong Feet Hostel",
   "t": "엉뚱한 발 호스텔"
@@ -5310,6 +5874,10 @@
  "f747acb6857b": {
   "en": "Blood to Freeish: 4 circles <span class=\"layer-map__look\">(orange)</span>",
   "t": "블러드에서 프리이시까지: 서클 4개 <span class=\"layer-map__look\">(주황색)</span>"
+ },
+ "f75aab320a3d": {
+  "en": "Saltwater to Fastwater (6)",
+  "t": "솔트워터에서 패스트워터까지 (6)"
  },
  "f76d32233b73": {
   "en": "Sanbi West",
@@ -5367,6 +5935,14 @@
   "en": "Fauna · Herbivores",
   "t": "동물 · 초식 동물"
  },
+ "f98fa62eb44f": {
+  "en": "Gandew to Sundeath: 19 circles <span class=\"layer-map__look\">(golden, then yellow by Sundeath)</span>",
+  "t": "간듀에서 선데스까지: 서클 19개 <span class=\"layer-map__look\">(황금색, 그다음 선데스 근처는 노란색)</span>"
+ },
+ "f994673bb3f9": {
+  "en": "by boat",
+  "t": "배로"
+ },
  "f99f09f0396b": {
   "en": "Miirin's cookery",
   "t": "미린의 요리집"
@@ -5391,6 +5967,10 @@
   "en": "Midwater, Deltamouth, Ganyrami Bay, Otherside Strait, Fogwater",
   "t": "가운데 물, 삼각주 어귀, 가니라미 베이, 건너편 해협, 안개 물"
  },
+ "fb0b4993627d": {
+  "en": "Pick where from and where to.",
+  "t": "출발지와 도착지를 고르세요."
+ },
  "fb16b35c21d7": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"land-swamps\">",
   "t": "투명도 <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"land-swamps\">"
@@ -5410,6 +5990,10 @@
  "fbd28b3eb61d": {
   "en": "Lolish, Yabuca",
   "t": "롤리시, 야부카"
+ },
+ "fbeabc13f2b2": {
+  "en": "Press the map…",
+  "t": "지도를 누르세요…"
  },
  "fc29bb253523": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">F6</span> Shared Delta",
@@ -5474,6 +6058,10 @@
  "fe1b32912af8": {
   "en": "Read more: Flora › Panita",
   "t": "더 읽기: 식물 › 파니타"
+ },
+ "fe67e99b5fc3": {
+  "en": "teal, then deep green through the swamps",
+  "t": "짙은 청록, 그다음 늪을 지나는 짙은 초록"
  },
  "fe895313ec7d": {
   "en": "Read more: Cities · Flatland › Points of interest",

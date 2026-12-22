@@ -15,6 +15,10 @@
   "en": "<strong>Where it comes from:</strong> mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).",
   "t": "<strong>Nguồn gốc:</strong> được khai thác từ thành phố Flatland đến thành phố Blood, sâu trong lòng núi (khoảng 1 km bên dưới)."
  },
+ "01c008f2a396": {
+  "en": "Fares by the Circle",
+  "t": "Tiền vé theo vòng"
+ },
  "022aabbee753": {
   "en": "Vraki UOMs",
   "t": "Đơn vị đo Vraki"
@@ -38,6 +42,10 @@
  "0d5c49323965": {
   "en": "~3,300 km",
   "t": "~3.300 km"
+ },
+ "0de820395fe6": {
+  "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
+  "t": "Người đi bộ không trả tiền vé, nhưng trên bộ cứ cách một vòng lại mất thêm một đêm. Khi qua mặt nước, người đi bộ đi thuyền chung theo giá vé của thuyền."
  },
  "0f217179940c": {
   "en": "Region",
@@ -79,6 +87,14 @@
   "en": "~2,000 km",
   "t": "~2.000 km"
  },
+ "2282d7efe334": {
+  "en": "The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's.",
+  "t": "Các quán trọ ven đường là những quán được nêu tên trong Thế giới quan. Chỉ vài quán có chất lượng cao hơn, và chúng đắt hơn quán trong thành phố một chút."
+ },
+ "2402fd8aa77c": {
+  "en": "A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights.",
+  "t": "Một chuyến đi được đếm bằng vòng trên đường: mỗi vòng là một chặng trong ngày và một đêm trên đường. Từ Forway đến Sanbi, 6 vòng, là 6 ngày và 6 đêm."
+ },
  "26287b561096": {
   "en": "Economy &amp; Units",
   "t": "Kinh tế &amp; Đơn vị"
@@ -95,9 +111,25 @@
   "en": "Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier VI apprentice or 52,560 for a Tier VI master. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Salary Calculator).",
   "t": "Trong một năm (73 tuần), đó là 3.504 Pearl ở Bậc I, lên đến 35.040 cho một người học việc Bậc VI hoặc 52.560 cho một thợ cả Bậc VI. Xem <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">bảng tính Kinh tế</a> (Máy tính Lương)."
  },
+ "2997fcb96def": {
+  "en": "The Shared Wagon is the kingdom's public transport on the roads, with stops along the way; out on the water it is the Shared Boat. It is the plain fare.",
+  "t": "Xe ngựa chung là phương tiện công cộng của vương quốc trên đường bộ, có các trạm dừng dọc đường; ra mặt nước thì đó là thuyền chung. Đây là giá vé thường."
+ },
  "2a32ad9fccf0": {
   "en": "Freeish and Gandew regions",
   "t": "Vùng Freeish và Gandew"
+ },
+ "2b7c8c465bac": {
+  "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
+  "t": "Thang máy của Waterfall do những chuyến đi giữa thành phố trên (các con đường tới Tolerideme và Wingarest) và thành phố dưới (các con đường tới Sanbi và Cruro) trả: 20 Pearl mỗi người. Người đi bộ thì đi Cliff Walk, miễn phí nhưng chậm hơn: khoảng 4 giờ đi lên và 2 giờ rưỡi đi xuống."
+ },
+ "303d5a27fd8f": {
+  "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
+  "t": "Ở nơi hai con đường có chung các vòng, người đi đường có thể đổi từ đường này sang đường kia ngay tại đó mà không cần vào thành phố, khi việc đó tiết kiệm được một ngày."
+ },
+ "33a8522b7dab": {
+  "en": "Off the roads, a traveller makes about 30 Km a day, for free and sleeping outside. A place within 45 Km of a road circle counts as on the road.",
+  "t": "Ngoài đường, người đi đường đi được khoảng 30 km mỗi ngày, không mất tiền và ngủ ngoài trời. Nơi nào cách một vòng trên đường không quá 45 km thì được tính là nằm trên đường."
  },
  "33e4a381fa43": {
   "en": "<strong>Size:</strong> slightly bigger than a fingernail, about 2 cm across.",
@@ -107,9 +139,17 @@
   "en": "~3,000 km",
   "t": "~3.000 km"
  },
+ "38119de1c436": {
+  "en": "Off the Roads",
+  "t": "Ngoài đường"
+ },
  "392c485a6389": {
   "en": "~1,000 km",
   "t": "~1.000 km"
+ },
+ "3e6714334da5": {
+  "en": "Ways to Travel",
+  "t": "Các cách du hành"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -130,6 +170,14 @@
  "467122e96ae1": {
   "en": "Aquamarine ball: a light-blue faceted coin-like disc with golden swirling arms.",
   "t": "Bi aquamarine: một chiếc đĩa giống đồng xu nhiều mặt cắt màu xanh nhạt với những cánh tay xoáy màu vàng."
+ },
+ "479e7512f3cd": {
+  "en": "Days on the Road",
+  "t": "Số ngày trên đường"
+ },
+ "480f7c15fd0d": {
+  "en": "Food on the Road",
+  "t": "Đồ ăn trên đường"
  },
  "484b801fd210": {
   "en": "<strong>Hardness:</strong> 7.5 to 8",
@@ -159,6 +207,18 @@
   "en": "Sapphire",
   "t": "Sapphire"
  },
+ "5487e59e83cb": {
+  "en": "A Private Wagon comes with an escort.",
+  "t": "Xe ngựa riêng có kèm hộ tống."
+ },
+ "54c760186178": {
+  "en": "17 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "Còn 17 mục khác trên trang này chỉ có trong <button class=\"linklike\" data-go-bts>Hậu trường</button>."
+ },
+ "57932c521d17": {
+  "en": "Walking is free, but slower, and more trouble finds you on the way.",
+  "t": "Đi bộ thì miễn phí, nhưng chậm hơn, và dọc đường rắc rối tìm đến bạn nhiều hơn."
+ },
  "59eb58190849": {
   "en": "Gandew and Sanbi regions",
   "t": "Vùng Gandew và Sanbi"
@@ -170,6 +230,14 @@
  "6100b9b6618a": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
   "t": "<strong>Mua được gì:</strong> áo giáp và vũ khí chế tác riêng, hoặc trang bị tốt nói chung; một con egua đã thuần hóa còn non; một con Big Winga đã thuần hóa trưởng thành; chuyến đi được bảo vệ, canh gác cẩn thận; khách sạn sang hơn; giáo dục cơ bản; quần áo sang trọng, thường có chi tiết bằng vàng hoặc kim loại quý; Năng lượng linh hồn Bậc V đến VIII. Với một số người, đó là toàn bộ tiền tiết kiệm cả đời."
+ },
+ "615ec5974402": {
+  "en": "Ferries and Elevators",
+  "t": "Phà và thang máy"
+ },
+ "61f4d0a8544a": {
+  "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
+  "t": "Một đêm ở quán trọ hạng Pearl giá 10 Pearl; các hạng tốt hơn giá một Amethyst, một Aquamarine hoặc một Sapphire. Trên đường, quán trọ tốt hơn có giá bằng 1,5 lần giá trong thành phố."
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -219,6 +287,10 @@
   "en": "Balls Currency",
   "t": "Tiền tệ bi"
  },
+ "7b165f17c95e": {
+  "en": "A Private Wagon, or a Private Boat on the water, costs 1.6 times the Shared Wagon's fare per traveller, plus 8 Pearls a circle for the party's escort, and has a bunk every night.",
+  "t": "Xe ngựa riêng, hoặc thuyền riêng khi trên mặt nước, có giá bằng 1,6 lần tiền vé xe ngựa chung cho mỗi người, cộng 8 Pearl một vòng cho đội hộ tống của cả nhóm, và đêm nào cũng có giường."
+ },
  "7baec53c6c26": {
   "en": "Gandew and Tolerideme regions",
   "t": "Vùng Gandew và Tolerideme"
@@ -230,6 +302,10 @@
  "7e8548c30fef": {
   "en": "Economy",
   "t": "Kinh tế"
+ },
+ "7e9451d10c9a": {
+  "en": "Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle.",
+  "t": "Khi cưỡi Egua của chính mình, người cưỡi Egua con trả nửa tiền vé còn người cưỡi Egua trưởng thành không phải trả gì. Hộ tống thuê cho chuyến cưỡi là 8 Pearl một vòng."
  },
  "7f5bd97d3d97": {
   "en": "Balls are the standardized currency as determined by the Prosperity Treaty. Each ball is about the size of a marble and is encrusted by the golden circular metallic decoration that protects the mineral inside and makes it harder to counterfeit or tamper with.",
@@ -263,6 +339,10 @@
   "en": "<strong>Worth:</strong> the lowest ball; the others are counted in Pearls.",
   "t": "<strong>Giá trị:</strong> loại bi thấp nhất; các loại khác được tính bằng Pearl."
  },
+ "97ded7a9545b": {
+  "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
+  "t": "Các tuyến vương quốc là những con đường giữa các vương quốc: Forway đến Sanbi, Sanbi đến Waterfall, Waterfall đến Tolerideme, Forway đến Flatland (đường đi Gandew tính tới Flatland), Forway đến Deltacross và Deltacross đến Freeish."
+ },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
   "t": "Nếu bạn gom được năm mươi Pearl, bạn có thể đổi lấy một Amethyst. Một số cuốn sách có thể chỉ một amethyst nếu mấy cái máy in cùi bắp ở Forway chạy tốt, nhưng hầu hết mọi người sẽ dùng amethyst để mua đồ gia dụng như đèn fost hay động vật sống như một con Winga đã thuần hóa hoặc trả tiền thuê nhà. Có thể mua vài bộ quần áo với vài amethyst, nhưng đừng mong chúng là nam châm hút gái (hay hút trai). Bạn có thể bỏ qua chuyện tán tỉnh và cứ đến nhà thổ sau vài cốc bia thay vì chẳng mấy để ý mình đang nhồi gì hay bị gì nhồi. Nếu muốn dùng bi cho việc khác, hãy mua gel nari, đá nari, hoặc chỗ ở tốt hơn!"
@@ -279,6 +359,10 @@
   "en": "Domar Carbey, Wood People and Wingas",
   "t": "Domar Carbey, Wood People và Winga"
  },
+ "ab54cd9fa76a": {
+  "en": "There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck.",
+  "t": "Dọc mọi con đường trên bộ đều có lửa trại, miễn phí cho bất kỳ ai; trên mặt nước, người đi đường ngủ trên boong."
+ },
  "af2c8b7ef70a": {
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "Bi pearl: một chiếc đĩa giống đồng xu màu kem nhạt với những cánh tay xoáy màu vàng."
@@ -286,6 +370,10 @@
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "Pearl"
+ },
+ "b575857d9629": {
+  "en": "A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike.",
+  "t": "Một chỗ ngồi trên đường được trả theo vòng, cho mỗi người: 3 Pearl một vòng trên các tuyến vương quốc, 5 Pearl một vòng trên mọi tuyến khác, đường bộ hay đi thuyền đều như nhau."
  },
  "b59f457aba63": {
   "en": "Sanbi, fish-related products, etc.",
@@ -335,6 +423,10 @@
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
   "t": "<strong>Vận chuyển hàng hóa.</strong> Phí vận chuyển khoảng 1 Pearl cho mỗi kg trên mỗi 120 km với hàng Bậc I (rẻ), 84 km với Bậc II (thông thường), 58,8 km với Bậc III (đắt tiền) và 29,4 km với Bậc IV (quý tộc)."
  },
+ "dd623b586811": {
+  "en": "The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person per passage, and 15 Pearls a wagon per passage on a Private Wagon. The Shared Wagon's own crossing is in its fare.",
+  "t": "Phà Deltacross do những chuyến đi qua sông ở Deltacross trả, giữa các con đường bờ bắc (tới Forway và Minala) và các con đường bờ nam (tới Freeish và Triangle): 2 Pearl mỗi người mỗi lượt, và 15 Pearl mỗi xe mỗi lượt nếu đi xe ngựa riêng. Phí qua sông của chính xe ngựa chung đã nằm trong tiền vé."
+ },
  "dedff028b5cd": {
   "en": "<strong>Where it comes from:</strong> fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.",
   "t": "<strong>Nguồn gốc:</strong> ban đầu ngư dân Sanbi nhặt chúng, nhưng khi người Cruro xuất hiện, đó trở thành việc của họ, vì gần như là lao động miễn phí."
@@ -371,6 +463,10 @@
   "en": "Mainly exports",
   "t": "Xuất khẩu chính"
  },
+ "e99a0b6d296c": {
+  "en": "Food on the road comes to about 3 Pearls a day per traveller.",
+  "t": "Đồ ăn trên đường tốn khoảng 3 Pearl mỗi ngày cho mỗi người."
+ },
  "eb60618ad04c": {
   "en": "Sigil Rings",
   "t": "Nhẫn ấn ký"
@@ -378,6 +474,10 @@
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "Hàng tấn thực vật và động vật"
+ },
+ "ef605cae7ef9": {
+  "en": "An Egua often travels on boats with people. Keeping one costs about a Pearl a day.",
+  "t": "Egua thường đi thuyền cùng mọi người. Nuôi một con tốn khoảng một Pearl mỗi ngày."
  },
  "f0d211264deb": {
   "en": "Apprentice, per hour",
@@ -390,6 +490,10 @@
  "f2ddf5a1dc47": {
   "en": "Pay in Pearls, by Profession Tier:",
   "t": "Lương tính bằng Pearl, theo Bậc nghề nghiệp:"
+ },
+ "f3c4d2cb62aa": {
+  "en": "Nights on the Road",
+  "t": "Đêm trên đường"
  },
  "fb18d7612151": {
   "en": "Apprentice, per day",

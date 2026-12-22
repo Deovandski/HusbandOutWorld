@@ -27,6 +27,10 @@
   "en": "#2 Sanbi Main Street Market",
   "t": "#2 Mercato della strada principale di Sanbi"
  },
+ "00b7b8118efd": {
+  "en": "circle",
+  "t": "cerchio"
+ },
  "00bd70dd64d2": {
   "en": "Where each creature and plant of the World Lore lives, as the author rules it: where it lives is solid, where it is also found (fewer, sometimes) is fainter and dashed.",
   "t": "Dove vive ogni creatura e pianta della Lore del mondo, secondo la decisione dell'autore: dove vive è pieno, dove si trova anche (meno, a volte) è più chiaro e tratteggiato."
@@ -34,6 +38,10 @@
  "011cfc04ec19": {
   "en": "Move Banners and city names: Alt+Up or Alt+Down",
   "t": "Sposta Stendardi e nomi delle città: Alt+Su o Alt+Giù"
+ },
+ "01256fc82540": {
+  "en": "Sanbi to Triangle: 9 circles <span class=\"layer-map__look\">(deep blue, by Saltwater)</span>",
+  "t": "Da Sanbi a Triangle: 9 cerchi <span class=\"layer-map__look\">(blu scuro, passando per Saltwater)</span>"
  },
  "0138b633369b": {
   "en": "Fauna · Omnivores",
@@ -67,6 +75,10 @@
   "en": "Move Teefyro: Alt+Up or Alt+Down",
   "t": "Sposta Teefyro: Alt+Su o Alt+Giù"
  },
+ "021a201c0027": {
+  "en": "circles",
+  "t": "cerchi"
+ },
  "0236caaf85f7": {
   "en": "More for Lowlands",
   "t": "Altro per Terre basse"
@@ -87,6 +99,10 @@
   "en": "<b>Habitat, in the World Lore:</b> The desert, but it does expand a bit toward Forway and down to Sweetlake: it also lives in the open plains near Forway and toward Sanbi.",
   "t": "<b>Habitat, nella Lore del mondo:</b> Il deserto, ma si allarga un po' verso Forway e giù fino a Sweetlake: vive anche nelle pianure aperte vicino a Forway e verso Sanbi."
  },
+ "02e79df6d4d4": {
+  "en": "Escort",
+  "t": "Scorta"
+ },
  "0337b8e35cdd": {
   "en": "Move Bandits: Alt+Up or Alt+Down",
   "t": "Sposta Briganti: Alt+Su o Alt+Giù"
@@ -102,6 +118,10 @@
  "03a1de038a38": {
   "en": "Sundeath to Blood (10)",
   "t": "Da Sundeath a Blood (10)"
+ },
+ "03e06c4b7a09": {
+  "en": "teal",
+  "t": "verde acqua"
  },
  "04817fac5874": {
   "en": "Flatland's Oasis",
@@ -146,6 +166,10 @@
  "0625673026a2": {
   "en": "Warm and humid all year, with rain every day at Sunnu.",
   "t": "Caldo e umido tutto l'anno, con pioggia ogni giorno a Sunnu."
+ },
+ "064113b8c9f5": {
+  "en": "Tolerideme to Waterfall: 3 circles <span class=\"layer-map__look\">(teal)</span>",
+  "t": "Da Tolerideme a Waterfall: 3 cerchi <span class=\"layer-map__look\">(verde acqua)</span>"
  },
  "067fe20eabac": {
   "en": "Waterfall Embassy",
@@ -359,6 +383,10 @@
   "en": "Move Domar Carbey: Alt+Up or Alt+Down",
   "t": "Sposta Domar Carbey: Alt+Su o Alt+Giù"
  },
+ "0e64c7cd2eb0": {
+  "en": "Travel planner",
+  "t": "Pianificatore di viaggio"
+ },
  "0e79fbd22414": {
   "en": "More for Black Sapphires",
   "t": "Altro per Black Sapphires"
@@ -403,6 +431,10 @@
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#2b6fd6\"></span>Blue Wozens",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#2b6fd6\"></span>Blue Wozens"
  },
+ "108672ca7231": {
+  "en": "deep blue, by Saltwater",
+  "t": "blu scuro, passando per Saltwater"
+ },
  "10f0d4634c79": {
   "en": "Pink Winga",
   "t": "Pink Winga"
@@ -418,6 +450,10 @@
  "111d12777f92": {
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#f7f0d8\"></span>Hash band 5: Rarest",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#f7f0d8\"></span>Fascia Hash 5: Rarissime"
+ },
+ "112dfb284472": {
+  "en": "Deltacross to Triangle: 12 circles <span class=\"layer-map__look\">(grey, teal at the delta, then deep blue)</span>",
+  "t": "Da Deltacross a Triangle: 12 cerchi <span class=\"layer-map__look\">(grigio, verde acqua al delta, poi blu scuro)</span>"
  },
  "12518a56fe0c": {
   "en": "<b>Habitat, in the World Lore:</b> Fogwater and the Whiteland Sea. Shore: rocks and islets.",
@@ -531,9 +567,17 @@
   "en": "Fanchaki, Koalin, Winga",
   "t": "Fanchaki, Koalin, Winga"
  },
+ "16c9e8ae39a2": {
+  "en": "Swap From and To",
+  "t": "Scambia Da e A"
+ },
  "16eb041b9d41": {
   "en": "More for Open Land",
   "t": "Altro per Terre aperte"
+ },
+ "17ae8acf77a8": {
+  "en": "Cliffbay to Deltacross",
+  "t": "Da Cliffbay a Deltacross"
  },
  "17c7db928284": {
   "en": "F10 Midridge Ponds",
@@ -595,9 +639,17 @@
   "en": "Sometimes",
   "t": "A volte"
  },
+ "1bd705af0814": {
+  "en": "No road or lane joins these two places.",
+  "t": "Nessuna strada o rotta unisce questi due luoghi."
+ },
  "1bde132e25f1": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S11</span> Stormwater",
   "t": "<span class=\"layer-map__code\" translate=\"no\">S11</span> Acque di Tempesta"
+ },
+ "1be2a44cb53d": {
+  "en": "night",
+  "t": "notte"
  },
  "1be3c783278a": {
   "en": "Village",
@@ -719,6 +771,10 @@
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#8a5a3a\"></span>Bagarisa Brothers",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#8a5a3a\"></span>Bagarisa Brothers"
  },
+ "20f858e8c561": {
+  "en": "Ganyrami Bay to Sanbi: 17 circles <span class=\"layer-map__look\">(deep blue, straight across the open sea)</span>",
+  "t": "Da Ganyrami Bay a Sanbi: 17 cerchi <span class=\"layer-map__look\">(blu scuro, dritto attraverso il mare aperto)</span>"
+ },
  "2107f94bb634": {
   "en": "Flatland to Fuhrair",
   "t": "Da Flatland a Fuhrair"
@@ -767,6 +823,14 @@
   "en": "Move Tyr: Alt+Up or Alt+Down",
   "t": "Sposta Tyr: Alt+Su o Alt+Giù"
  },
+ "22b43026c83d": {
+  "en": "Ganyrami to Triangle: 14 circles <span class=\"layer-map__look\">(orange, teal by Ganyrami, then deep blue)</span>",
+  "t": "Da Ganyrami a Triangle: 14 cerchi <span class=\"layer-map__look\">(arancione, verde acqua vicino a Ganyrami, poi blu scuro)</span>"
+ },
+ "22c75af17dbd": {
+  "en": "Sundeath to Midridge (8)",
+  "t": "Da Sundeath a Midridge (8)"
+ },
  "22fb76e46f64": {
   "en": "Travel",
   "t": "Viaggio"
@@ -799,9 +863,21 @@
   "en": "Shaved Bagarisa",
   "t": "Il Bagarisa Rasato"
  },
+ "24412c74864a": {
+  "en": "Tolerideme to Wingarest: 3 circles <span class=\"layer-map__look\">(teal)</span>",
+  "t": "Da Tolerideme a Wingarest: 3 cerchi <span class=\"layer-map__look\">(verde acqua)</span>"
+ },
  "2450d315973d": {
   "en": "<b>Habitat, in the World Lore:</b> Sweetlake and Freeish Bay. Open water, near the surface at dusk.",
   "t": "<b>Habitat, nella Lore del mondo:</b> Sweetlake e Baia di Freeish. Acque aperte, vicino alla superficie al tramonto."
+ },
+ "2502deb44ba5": {
+  "en": "band",
+  "t": "fascia"
+ },
+ "254da999816c": {
+  "en": "Forway to Triangle: 14 circles <span class=\"layer-map__look\">(teal down the stream past Lakeeye, then deep blue past Forway's lighthouse)</span>",
+  "t": "Da Forway a Triangle: 14 cerchi <span class=\"layer-map__look\">(verde acqua giù per il torrente oltre Lakeeye, poi blu scuro oltre il faro di Forway)</span>"
  },
  "258b29a3f43d": {
   "en": "Crazed Muckman, Fanchaki, Lonllow, Sucker Lady, Tenderthrough, Winga",
@@ -907,6 +983,14 @@
   "en": "Read more: Fauna › Seijau",
   "t": "Leggi di più: Fauna › Seijau"
  },
+ "2931dc755a59": {
+  "en": "Saltwater to Triangle: 9 circles <span class=\"layer-map__look\">(deep blue)</span>",
+  "t": "Da Saltwater a Triangle: 9 cerchi <span class=\"layer-map__look\">(blu scuro)</span>"
+ },
+ "293751c4e9ac": {
+  "en": "Winga Beak to Deltacross: 6 circles <span class=\"layer-map__look\">(deep blue, then teal into Deltacross, by circle 192)</span>",
+  "t": "Da Winga Beak a Deltacross: 6 cerchi <span class=\"layer-map__look\">(blu scuro, poi verde acqua fino a Deltacross, dal cerchio 192)</span>"
+ },
  "296171472782": {
   "en": "Fuhrair Mountains",
   "t": "Montagne di Fuhrair"
@@ -966,6 +1050,14 @@
  "2db7f7c797ee": {
   "en": "Read more: Beasts › Monica Swarm",
   "t": "Leggi di più: Bestie › Monica Swarm"
+ },
+ "2dcd0d7c4edd": {
+  "en": "Ganyrami to Cliffbay: 1 circle <span class=\"layer-map__look\">(deep blue, by sea)</span>",
+  "t": "Da Ganyrami a Cliffbay: 1 cerchio <span class=\"layer-map__look\">(blu scuro, via mare)</span>"
+ },
+ "2e402aef398d": {
+  "en": "free on foot",
+  "t": "gratis a piedi"
  },
  "2e47d471c826": {
   "en": "Deltacross to Triangle (12)",
@@ -1147,6 +1239,10 @@
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-pps\">",
   "t": "Trasparenza <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-pps\">"
  },
+ "361eac3aaa77": {
+  "en": "Ganyrami to Cliffbay (1)",
+  "t": "Da Ganyrami a Cliffbay (1)"
+ },
  "36a0dac043a4": {
   "en": "Read more: Flora › Soul Tree",
   "t": "Leggi di più: Flora › Soul Tree"
@@ -1199,6 +1295,10 @@
   "en": "Read more: Fauna › Hotasol",
   "t": "Leggi di più: Fauna › Hotasol"
  },
+ "3860a80b76cf": {
+  "en": "Winga Beak to Northpoint",
+  "t": "Da Winga Beak a Northpoint"
+ },
  "386ad33a5020": {
   "en": "<b>Habitat, in the World Lore:</b> Towns and roads west of Blood into Freeish, at night.",
   "t": "<b>Habitat, nella Lore del mondo:</b> Città e strade da ovest di Blood fino a Freeish, di notte."
@@ -1211,6 +1311,10 @@
   "en": "Read more: Villages › Tomame",
   "t": "Leggi di più: Villaggi › Tomame"
  },
+ "3967a9b52730": {
+  "en": "Sundeath to Midridge",
+  "t": "Da Sundeath a Midridge"
+ },
  "39696602fe40": {
   "en": "Move Cities: Alt+Up or Alt+Down",
   "t": "Sposta Città: Alt+Su o Alt+Giù"
@@ -1218,6 +1322,10 @@
  "3984903fa85f": {
   "en": "Read more: Villages › Blue Wozen Den",
   "t": "Leggi di più: Villaggi › Tana del Wozen Blu"
+ },
+ "3984f5ecebe5": {
+  "en": "Bahyum to Waterfall",
+  "t": "Da Bahyum a Waterfall"
  },
  "399dbefaa9d4": {
   "en": "Moacir Lonllow Harvest",
@@ -1275,6 +1383,10 @@
   "en": "Read more: Fauna › Nykuma",
   "t": "Leggi di più: Fauna › Nykuma"
  },
+ "3b614e235c5a": {
+  "en": "Saltwater to Triangle",
+  "t": "Da Saltwater a Triangle"
+ },
  "3ba8dae59ffe": {
   "en": "Sanbi Bay, Aldemeri Reach",
   "t": "Baia di Sanbi, Braccio di Aldemeri"
@@ -1295,6 +1407,10 @@
   "en": "Press the city map to read a spot's X and Y on this picture, ready to paste into a landmark in content/world-map.json.",
   "t": "Tocca la mappa della città per leggere la X e la Y di un punto su questa immagine, pronte da incollare in un luogo notevole di content/world-map.json."
  },
+ "3bee1177bde0": {
+  "en": "Pick on the map: From",
+  "t": "Scegli sulla mappa: Da"
+ },
  "3bf038f0b942": {
   "en": "Move Monica: Alt+Up or Alt+Down",
   "t": "Sposta Monica: Alt+Su o Alt+Giù"
@@ -1302,6 +1418,10 @@
  "3bfc0e010d63": {
   "en": "Long Bridge Rest",
   "t": "Sosta del Ponte Lungo"
+ },
+ "3c0f802cce98": {
+  "en": "nights",
+  "t": "notti"
  },
  "3cbfccc34bbb": {
   "en": "Read more: Villages › Sanbi East",
@@ -1371,6 +1491,10 @@
   "en": "See-through: Lowlands",
   "t": "Trasparenza: Terre basse"
  },
+ "3f66052a107e": {
+  "en": "From",
+  "t": "Da"
+ },
  "3f8e094bfffd": {
   "en": "Interactive World Map · #HusbandOutWorld",
   "t": "Mappa interattiva del mondo · #HusbandOutWorld"
@@ -1382,6 +1506,10 @@
  "40457a492206": {
   "en": "Move Girdol: Alt+Up or Alt+Down",
   "t": "Sposta Girdol: Alt+Su o Alt+Giù"
+ },
+ "40b97afca9ff": {
+  "en": "teal down the stream past Lakeeye, then deep blue past Forway's lighthouse",
+  "t": "verde acqua giù per il torrente oltre Lakeeye, poi blu scuro oltre il faro di Forway"
  },
  "40e1da235b29": {
   "en": "Move Sabala: Alt+Up or Alt+Down",
@@ -1415,6 +1543,14 @@
   "en": "<b>Habitat, in the World Lore:</b> ~0km - ~1km Everywhere in terms of breeds, but the Yabuca that people want is only found in the south, where it is farmed intensively. Yabuca variety (also referred to as the traditional variety) is farmed in the Freeish Kingdom.",
   "t": "<b>Habitat, nella Lore del mondo:</b> ~0 km - ~1 km Ovunque, quanto a varietà, ma lo Yabuca che la gente vuole si trova solo al sud, dove è coltivato intensivamente. La varietà Yabuca (detta anche varietà tradizionale) è coltivata nel Regno di Freeish."
  },
+ "423d09bbdef2": {
+  "en": "Ferry",
+  "t": "Traghetto"
+ },
+ "425b38696bb0": {
+  "en": "deep blue, by sea",
+  "t": "blu scuro, via mare"
+ },
  "4271627f4f0b": {
   "en": "City",
   "t": "Città"
@@ -1422,6 +1558,10 @@
  "4287a800b09b": {
   "en": "Move Gosutam: Alt+Up or Alt+Down",
   "t": "Sposta Gosutam: Alt+Su o Alt+Giù"
+ },
+ "42df03fa5ca2": {
+  "en": "deep blue, then teal into Deltacross, by circle 192",
+  "t": "blu scuro, poi verde acqua fino a Deltacross, dal cerchio 192"
  },
  "43097c6e143e": {
   "en": "<b>Habitat, in the World Lore:</b> Found buried in the desert (closer to transitional zones)",
@@ -1511,6 +1651,14 @@
   "en": "Totame (their old HQ, taken over by Forway), the Tolerideme region and Tastyleaf",
   "t": "Totame (il loro vecchio quartier generale, preso da Forway), la regione di Tolerideme e Tastyleaf"
  },
+ "47350928bcd9": {
+  "en": "Bahyum to Waterfall: 9 circles <span class=\"layer-map__look\">(red, then teal across the Tolerideme Sea, a lake route)</span>",
+  "t": "Da Bahyum a Waterfall: 9 cerchi <span class=\"layer-map__look\">(rosso, poi verde acqua attraverso il Mare di Tolerideme, una rotta lacustre)</span>"
+ },
+ "473f8b5d535e": {
+  "en": "Camp (free)",
+  "t": "Campeggio (gratis)"
+ },
  "47cf774a7193": {
   "en": "The Sanbi fish's home: \"mainly on the ocean to the right of Sanbi Kingdom\". Fost stone in the water keeps Hash fish rare.",
   "t": "La casa del pesce Sanbi: «soprattutto nell'oceano a destra del Regno di Sanbi». La Fost Stone nell'acqua rende rari i pesci Hash."
@@ -1523,6 +1671,10 @@
   "en": "Both Tusks Hotel",
   "t": "Hotel Entrambe le Zanne"
  },
+ "485bf65a20d4": {
+  "en": "teal down the river, then deep blue along the south coast",
+  "t": "verde acqua scendendo il fiume, poi blu scuro lungo la costa sud"
+ },
  "485fd1ad1e97": {
   "en": "Read more: Fauna › Tobilula",
   "t": "Leggi di più: Fauna › Tobilula"
@@ -1530,6 +1682,10 @@
  "488a9f52002f": {
   "en": "Grand Miner",
   "t": "Grande Minatore"
+ },
+ "489ab302abbd": {
+  "en": "Cliffbay to Triangle (10)",
+  "t": "Da Cliffbay a Triangle (10)"
  },
  "48b5b6b45f22": {
   "en": "Move Lakata: Alt+Up or Alt+Down",
@@ -1558,6 +1714,14 @@
  "4a391d1697b3": {
   "en": "Read more: Fauna › Crocus",
   "t": "Leggi di più: Fauna › Crocus"
+ },
+ "4a73efc89627": {
+  "en": "for the wagon",
+  "t": "per il carro"
+ },
+ "4aa705a770e3": {
+  "en": "Proposed: waits on the author's answer",
+  "t": "Proposto: in attesa della risposta dell'autore"
  },
  "4ab17054a54c": {
   "en": "<b>Habitat, in the World Lore:</b> Bahyum Castle, sometimes invading the Buhraies Plains",
@@ -1627,6 +1791,10 @@
   "en": "North Light Inn",
   "t": "Locanda Luce del Nord"
  },
+ "4d2d9e9b2f3e": {
+  "en": "Sundeath to Midridge: 8 circles <span class=\"layer-map__look\">(yellow)</span>",
+  "t": "Da Sundeath a Midridge: 8 cerchi <span class=\"layer-map__look\">(giallo)</span>"
+ },
  "4d2f55bfb0d3": {
   "en": "Name: From a canon land",
   "t": "Nome: da una terra canonica"
@@ -1638,6 +1806,10 @@
  "4d4861096321": {
   "en": "Above the Nari Caverns, 3 to 3.5 km up.",
   "t": "Sopra le Nari Caverns, a 3-3,5 km di quota."
+ },
+ "4ddc5d84096c": {
+  "en": "pearl",
+  "t": "pearl"
  },
  "4e073eb7197a": {
   "en": "Shared Delta, Hifuna Lakes",
@@ -1699,6 +1871,10 @@
   "en": "Asa Lonllow Harvest",
   "t": "Raccolto di Lonllow di Asa"
  },
+ "4ff88aaddbd2": {
+  "en": "free",
+  "t": "gratis"
+ },
  "502670657983": {
   "en": "Ways out",
   "t": "Uscite"
@@ -1711,6 +1887,10 @@
   "en": "Drawn",
   "t": "Disegnato"
  },
+ "509f7b8efdec": {
+  "en": "Km",
+  "t": "km"
+ },
  "50b75fd43c20": {
   "en": "Move Topiela: Alt+Up or Alt+Down",
   "t": "Sposta Topiela: Alt+Su o Alt+Giù"
@@ -1718,6 +1898,10 @@
  "5104d7dc9829": {
   "en": "The Alcohol School",
   "t": "La Scuola dell'Alcol"
+ },
+ "510bcd810d22": {
+  "en": "deep green",
+  "t": "verde scuro"
  },
  "515ac50a5cc5": {
   "en": "Deltamouth, Whiteland Sea",
@@ -1734,6 +1918,10 @@
  "51bb13a258dd": {
   "en": "<b>Habitat, in the World Lore:</b> Tolerideme Sea, Fost Run, Blood Lakes and Sweetlake. Shallows and open water; leaps at the surface.",
   "t": "<b>Habitat, nella Lore del mondo:</b> Mare di Tolerideme, Corrente di Fost, Laghi di Blood e Sweetlake. Acque basse e aperte; salta in superficie."
+ },
+ "520958b5ef77": {
+  "en": "The way",
+  "t": "La strada"
  },
  "520d09275f4f": {
   "en": "Most",
@@ -1759,6 +1947,10 @@
   "en": "white",
   "t": "bianco"
  },
+ "52be448cdd3c": {
+  "en": "Find the way",
+  "t": "Trova la strada"
+ },
  "531cffd62877": {
   "en": "Move Ptaina: Alt+Up or Alt+Down",
   "t": "Sposta Ptaina: Alt+Su o Alt+Giù"
@@ -1774,6 +1966,10 @@
  "536f1b7a6521": {
   "en": "Read more: Villages › Torame",
   "t": "Leggi di più: Villaggi › Torame"
+ },
+ "53d899c5d0cd": {
+  "en": "teal across the lake, then grey to the north edge",
+  "t": "verde acqua attraverso il lago, poi grigio fino al bordo nord"
  },
  "541784ae4490": {
   "en": "Factions <span class=\"layer-map__count\">12</span>",
@@ -1794,6 +1990,14 @@
  "550e57513e4f": {
   "en": "Read more: Fauna › Barina",
   "t": "Leggi di più: Fauna › Barina"
+ },
+ "5536074401b7": {
+  "en": "Ganyrami Bay to Triangle: 10 circles <span class=\"layer-map__look\">(deep blue, along the south coast)</span>",
+  "t": "Da Ganyrami Bay a Triangle: 10 cerchi <span class=\"layer-map__look\">(blu scuro, lungo la costa sud)</span>"
+ },
+ "5548ae4f34cb": {
+  "en": "days",
+  "t": "giorni"
  },
  "5559b6aefc9b": {
   "en": "Inside Sweetlake",
@@ -1903,9 +2107,17 @@
   "en": "Danger",
   "t": "Pericolo"
  },
+ "58d7e2640952": {
+  "en": "Ganyrami Bay to Sanbi",
+  "t": "Da Ganyrami Bay a Sanbi"
+ },
  "58e199b62c27": {
   "en": "Watch out",
   "t": "Attenzione"
+ },
+ "58fdd93ddc8f": {
+  "en": "yellow, orange, then teal across SweetLake",
+  "t": "giallo, arancione, poi verde acqua attraverso SweetLake"
  },
  "5929d85aa9e6": {
   "en": "Courtesan House",
@@ -1942,6 +2154,10 @@
  "5b4c52472d76": {
   "en": "Ganyrami to Triangle",
   "t": "Da Ganyrami a Triangle"
+ },
+ "5b67fd685eb5": {
+  "en": "Ganyrami Bay to Triangle",
+  "t": "Da Ganyrami Bay a Triangle"
  },
  "5c0d99ca7dc2": {
   "en": "The plains",
@@ -2035,6 +2251,10 @@
   "en": "South and east of Triangle.",
   "t": "A sud e a est di Triangle."
  },
+ "6070df4f43f0": {
+  "en": "Flatland to Hifuna: 11 circles <span class=\"layer-map__look\">(teal across the lake, then grey to the north edge)</span>",
+  "t": "Da Flatland a Hifuna: 11 cerchi <span class=\"layer-map__look\">(verde acqua attraverso il lago, poi grigio fino al bordo nord)</span>"
+ },
  "609193d3b520": {
   "en": "Sweetlake, Fost Run",
   "t": "Sweetlake, Corrente di Fost"
@@ -2086,6 +2306,10 @@
  "6303397caffd": {
   "en": "Flatland to Sundeath: 18 circles <span class=\"layer-map__look\">(yellow)</span>",
   "t": "Da Flatland a Sundeath: 18 cerchi <span class=\"layer-map__look\">(giallo)</span>"
+ },
+ "630b6c9f8423": {
+  "en": "deep blue, straight across the open sea",
+  "t": "blu scuro, dritto attraverso il mare aperto"
  },
  "633279d08522": {
   "en": "Hifuna is the irradiated north: its radiation leeched into the water (Deovandski's ruling, 2026-12-04).",
@@ -2223,6 +2447,10 @@
   "en": "Tower Training",
   "t": "Addestramento della Torre"
  },
+ "68da2ffcf1cd": {
+  "en": "Road inns",
+  "t": "Locande di strada"
+ },
  "69527f645adf": {
   "en": "<b>Habitat, in the World Lore:</b> ~0km - ~1km. More common towards the forests near Freeish.",
   "t": "<b>Habitat, nella Lore del mondo:</b> ~0 km - ~1 km. Più comune verso le foreste vicino a Freeish."
@@ -2343,6 +2571,10 @@
   "en": "Move White Roundies: Alt+Up or Alt+Down",
   "t": "Sposta White Roundies: Alt+Su o Alt+Giù"
  },
+ "6f437a63b2b4": {
+  "en": "Northpoint to Sanbi (4)",
+  "t": "Da Northpoint a Sanbi (4)"
+ },
  "6f7331e67eb7": {
   "en": "Move Trunk People: Alt+Up or Alt+Down",
   "t": "Sposta Trunk People: Alt+Su o Alt+Giù"
@@ -2406,6 +2638,10 @@
  "7270d1c0a255": {
   "en": "The Biggest Catch",
   "t": "La Pesca Più Grande"
+ },
+ "7273d2278b12": {
+  "en": "From anywhere to anywhere: pick two places, or press a spot on the map, and see the way, the days and the cost.",
+  "t": "Da qualsiasi posto a qualsiasi posto: scegli due luoghi, o premi un punto sulla mappa, e guarda la strada, i giorni e il costo."
  },
  "7282f8f1c942": {
   "en": "Shared Delta, Freeish Bay, Forkwaters, Lukewarm Lake",
@@ -2515,13 +2751,33 @@
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-fallen-tree\">",
   "t": "Trasparenza <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-fallen-tree\">"
  },
+ "77346d0447da": {
+  "en": "down",
+  "t": "in discesa"
+ },
  "773482471a5e": {
   "en": "Delta Forests, Sanbi Forests, Triangle Forests, Cruro Forests, Endless Forest",
   "t": "Foreste del Delta, Foreste di Sanbi, Foreste di Triangle, Foreste di Cruro, Endless Forest"
  },
+ "7738b930a994": {
+  "en": "Sanbi to Cruro: 10 circles <span class=\"layer-map__look\">(deep blue, then teal up the river, then deep green through the swamps)</span>",
+  "t": "Da Sanbi a Cruro: 10 cerchi <span class=\"layer-map__look\">(blu scuro, poi verde acqua risalendo il fiume, poi verde scuro attraverso le paludi)</span>"
+ },
+ "7739a9f58b06": {
+  "en": "Winga Beak to Deltacross",
+  "t": "Da Winga Beak a Deltacross"
+ },
+ "776d09cc29ba": {
+  "en": "Pick on the map",
+  "t": "Scegli sulla mappa"
+ },
  "77f6c683d656": {
   "en": "Move Galokamp: Alt+Up or Alt+Down",
   "t": "Sposta Galokamp: Alt+Su o Alt+Giù"
+ },
+ "7800013621f2": {
+  "en": "Waterfall to Cruro: 10 circles <span class=\"layer-map__look\">(teal, then deep green through the swamps)</span>",
+  "t": "Da Waterfall a Cruro: 10 cerchi <span class=\"layer-map__look\">(verde acqua, poi verde scuro attraverso le paludi)</span>"
  },
  "7850a7a09c9e": {
   "en": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Ganyrami Bay, Otherside Strait, Fogwater, Eastreach, Badwater, Stormwater, Whiteland Sea, Forkwaters",
@@ -2530,6 +2786,14 @@
  "785e32d1daac": {
   "en": "Newland Crossing",
   "t": "Passaggio di Newland"
+ },
+ "7884d39af915": {
+  "en": "On the way",
+  "t": "Lungo la strada"
+ },
+ "789a4cc1c2ee": {
+  "en": "Tastyleaf to Hifuna: 6 circles <span class=\"layer-map__look\">(deep green, then light blue, to the north edge)</span>",
+  "t": "Da Tastyleaf a Hifuna: 6 cerchi <span class=\"layer-map__look\">(verde scuro, poi azzurro, fino al bordo nord)</span>"
  },
  "78b8c42b7d54": {
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#4f8a3a\"></span>Fallen Tree",
@@ -2615,6 +2879,10 @@
   "en": "Move Winga: Alt+Up or Alt+Down",
   "t": "Sposta Winga: Alt+Su o Alt+Giù"
  },
+ "7c0a25c06ea3": {
+  "en": "up",
+  "t": "in salita"
+ },
  "7c1c440d2cfd": {
   "en": "Life 'n' Oasis Resort",
   "t": "Resort Vita e Oasi"
@@ -2651,6 +2919,10 @@
   "en": "Sanbi to Endlessfog",
   "t": "Da Sanbi a Endlessfog"
  },
+ "7d827a994863": {
+  "en": "for the party",
+  "t": "per il gruppo"
+ },
  "7d8fee3a07c7": {
   "en": "Hash band 2: Often",
   "t": "Fascia Hash 2: Spesso"
@@ -2670,6 +2942,10 @@
  "7eacc2307969": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-hidden-soreno\">",
   "t": "Trasparenza <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-hidden-soreno\">"
+ },
+ "7f7a6f6250e6": {
+  "en": "by sea",
+  "t": "via mare"
  },
  "7faba64bcb23": {
   "en": "Endlessfog Embassy",
@@ -2706,6 +2982,10 @@
  "810e014f00c5": {
   "en": "Great Hunter Hotel",
   "t": "Hotel Grande Cacciatore"
+ },
+ "81460578cf8b": {
+  "en": "deep blue, along the coast to Sanbi's shore by Saltwater",
+  "t": "blu scuro, lungo la costa fino alla riva di Sanbi vicino a Saltwater"
  },
  "817293f3a73c": {
   "en": "Move Road circles: Alt+Up or Alt+Down",
@@ -2795,6 +3075,10 @@
   "en": "Fireplaces",
   "t": "Focolari"
  },
+ "861c8b29e6d6": {
+  "en": "deep green, then light blue, to the north edge",
+  "t": "verde scuro, poi azzurro, fino al bordo nord"
+ },
  "862a49c198dc": {
   "en": "Read more: Kingdoms › Gandew (Gandewian)",
   "t": "Leggi di più: Regni › Gandew (Gandewian)"
@@ -2835,6 +3119,10 @@
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-bagarisa-brothers\">",
   "t": "Trasparenza <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-bagarisa-brothers\">"
  },
+ "87f12ff26094": {
+  "en": "deep blue, then teal up the river",
+  "t": "blu scuro, poi verde acqua risalendo il fiume"
+ },
  "87f46466bea9": {
   "en": "Read more: Villages › Bahyum",
   "t": "Leggi di più: Villaggi › Bahyum"
@@ -2866,6 +3154,10 @@
  "8915e1f97d71": {
   "en": "Read more: Factions › Wood People",
   "t": "Leggi di più: Fazioni › Wood People"
+ },
+ "8922e213ac8a": {
+  "en": "Sundeath to Sweetlake: 7 circles <span class=\"layer-map__look\">(yellow, orange, then teal across SweetLake)</span>",
+  "t": "Da Sundeath a Sweetlake: 7 cerchi <span class=\"layer-map__look\">(giallo, arancione, poi verde acqua attraverso SweetLake)</span>"
  },
  "892f3833afde": {
   "en": "Midwater, Otherside Strait, Badwater, Newland Crossing, Whiteland Sea",
@@ -2955,6 +3247,10 @@
   "en": "Read more: Fauna › Cinika",
   "t": "Leggi di più: Fauna › Cinika"
  },
+ "8d3c4244b155": {
+  "en": "deep blue, by circles 319 and 198",
+  "t": "blu scuro, dai cerchi 319 e 198"
+ },
  "8d57256514b0": {
   "en": "Move Greenbread: Alt+Up or Alt+Down",
   "t": "Sposta Greenbread: Alt+Su o Alt+Giù"
@@ -2966,6 +3262,10 @@
  "8dc2918ec2b5": {
   "en": "Read more: Villages › Cocona Island",
   "t": "Leggi di più: Villaggi › Cocona Island"
+ },
+ "8e4e0408b8f6": {
+  "en": "pearls",
+  "t": "pearls"
  },
  "8e531219562f": {
   "en": "Sanbi to Waterfall: 5 circles <span class=\"layer-map__look\">(deep blue)</span>",
@@ -3002,6 +3302,10 @@
  "907b53153055": {
   "en": "Read more: Sanbi › Shaved Bagarisa",
   "t": "Leggi di più: Sanbi › Il Bagarisa Rasato"
+ },
+ "90aff152a6f3": {
+  "en": "Sanbi to Triangle (9)",
+  "t": "Da Sanbi a Triangle (9)"
  },
  "90bc6ec5b68c": {
   "en": "<b>Habitat, in the World Lore:</b> Rarely seen throughout the four kingdoms. Now often using Wingarest to live. Forway uses them for guards: often as a bird for guards to mount on and fly around, without the guards themselves having to use a nari gel to achieve flight. They are used for quick transportation of goods, scouting and flyovers.",
@@ -3043,6 +3347,10 @@
   "en": "Forway to Deltacross: 7 circles <span class=\"layer-map__look\">(grey)</span>",
   "t": "Da Forway a Deltacross: 7 cerchi <span class=\"layer-map__look\">(grigio)</span>"
  },
+ "92899164c642": {
+  "en": "Road inn",
+  "t": "Locanda di strada"
+ },
  "929e25b0c116": {
   "en": "<b>Habitat, in the World Lore:</b> Rarely found between Flatland and Forway. Virtually always found as lone trees, and never found amongst other trees.",
   "t": "<b>Habitat, nella Lore del mondo:</b> Si trova di rado tra Flatland e Forway. Praticamente sempre come albero solitario, e mai in mezzo ad altri alberi."
@@ -3062,6 +3370,10 @@
  "9357874f9051": {
   "en": "Open Land <span class=\"layer-map__count\">4</span>",
   "t": "Terre aperte <span class=\"layer-map__count\">4</span>"
+ },
+ "938879e5a6ab": {
+  "en": "deep blue, then teal up the river, then deep green through the swamps",
+  "t": "blu scuro, poi verde acqua risalendo il fiume, poi verde scuro attraverso le paludi"
  },
  "9453a96147c4": {
   "en": "Lishies Eater",
@@ -3135,6 +3447,14 @@
   "en": "Show the layers in Travel",
   "t": "Mostra i livelli in Viaggio"
  },
+ "967c3be59fb2": {
+  "en": "by lake or river",
+  "t": "per lago o fiume"
+ },
+ "969be2413293": {
+  "en": "teal, up the river",
+  "t": "verde acqua, risalendo il fiume"
+ },
  "969f18d17b1c": {
   "en": "The desert’s fringe, toward Forway and down to Sweetlake, The plains",
   "t": "Il margine del deserto, verso Forway e giù fino a Sweetlake, Le pianure"
@@ -3159,6 +3479,10 @@
   "en": "Freeish to Ganyrami (3)",
   "t": "Da Freeish a Ganyrami (3)"
  },
+ "97f4d92d60c0": {
+  "en": "Minala to Fork Point: 3 circles <span class=\"layer-map__look\">(teal, up the river)</span>",
+  "t": "Da Minala a Fork Point: 3 cerchi <span class=\"layer-map__look\">(verde acqua, risalendo il fiume)</span>"
+ },
  "97fd5e70ac83": {
   "en": "Sandwich to Sanbi: 17 circles <span class=\"layer-map__look\">(deep blue)</span>",
   "t": "Da Sandwich a Sanbi: 17 cerchi <span class=\"layer-map__look\">(blu scuro)</span>"
@@ -3166,6 +3490,10 @@
  "980772ddd2cf": {
   "en": "Central Herd",
   "t": "Mandria Centrale"
+ },
+ "98c4c02cf03e": {
+  "en": "teal across SweetLake, then orange",
+  "t": "verde acqua attraverso SweetLake, poi arancione"
  },
  "98f5877d6803": {
   "en": "Your order and switches are kept on this device for your next visit.",
@@ -3194,6 +3522,10 @@
  "9a1824b9003e": {
   "en": "Move Walking {X} Skin: Alt+Up or Alt+Down",
   "t": "Sposta Walking {X} Skin: Alt+Su o Alt+Giù"
+ },
+ "9a2f1cb458c2": {
+  "en": "Cocona Island to Freeish: 8 circles <span class=\"layer-map__look\">(deep blue, then teal up the river)</span>",
+  "t": "Da Cocona Island a Freeish: 8 cerchi <span class=\"layer-map__look\">(blu scuro, poi verde acqua risalendo il fiume)</span>"
  },
  "9a58fab4a66e": {
   "en": "Eastreach",
@@ -3279,6 +3611,10 @@
   "en": "Forway to Sanbi: 6 circles <span class=\"layer-map__look\">(cyan)</span>",
   "t": "Da Forway a Sanbi: 6 cerchi <span class=\"layer-map__look\">(ciano)</span>"
  },
+ "9cd3bbd0aa92": {
+  "en": "Flatland to Gandew: 10 circles <span class=\"layer-map__look\">(yellow by Flatland, then golden)</span>",
+  "t": "Da Flatland a Gandew: 10 cerchi <span class=\"layer-map__look\">(giallo vicino a Flatland, poi dorato)</span>"
+ },
  "9d1c4e5aa063": {
   "en": "City · Ruins",
   "t": "Città · Rovine"
@@ -3299,9 +3635,17 @@
   "en": "Flatland Lakes",
   "t": "Laghi di Flatland"
  },
+ "9d69a5d5d375": {
+  "en": "The water is crossed by the shared boat.",
+  "t": "L'acqua si attraversa con la barca condivisa."
+ },
  "9d79d4d7b745": {
   "en": "<b>Habitat, in the World Lore:</b> Nowadays, they only exist within the Gandew Kingdom and out in the wild in the high up mountains that separate the desert (Old Fuhrair) ~4 km-~6 km. They would suffocate in their own fur at altitudes &lt; 4km, or the humidity would spoil their fur. They were meant for high altitudes. Hash Woolies, bigger and tougher, sometimes stray down and drown in the mountain rivers.",
   "t": "<b>Habitat, nella Lore del mondo:</b> Oggi esistono solo dentro il Regno di Gandew e in natura sulle alte montagne che separano il deserto (Old Fuhrair), a ~4-~6 km. Soffocherebbero nella propria lana ad altitudini &lt; 4 km, oppure l'umidità rovinerebbe la loro lana. Erano fatti per le alte quote. I Wooly Hash, più grossi e più robusti, a volte scendono e annegano nei fiumi di montagna."
+ },
+ "9d909bd058bd": {
+  "en": "Waterfall to Wingarest: 4 circles <span class=\"layer-map__look\">(teal)</span>",
+  "t": "Da Waterfall a Wingarest: 4 cerchi <span class=\"layer-map__look\">(verde acqua)</span>"
  },
  "9da3e4b33212": {
   "en": "Midwater · Otherside Strait",
@@ -3331,6 +3675,10 @@
   "en": "As outlined on the author's tracking map. The regions overlap around Forway.",
   "t": "Come tracciato sulla mappa di tracciamento dell'autore. Le regioni si sovrappongono intorno a Forway."
  },
+ "9eca13b4ba45": {
+  "en": "by land",
+  "t": "via terra"
+ },
  "9f2e0273731e": {
   "en": "Sanbi to Cruro (10)",
   "t": "Da Sanbi a Cruro (10)"
@@ -3346,6 +3694,10 @@
  "9fa941acfa6e": {
   "en": "In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "Davanti a Sanbi, da Northpoint oltre Saltwater fino a Fastwater, e l'insenatura che risale fino a Fostwater."
+ },
+ "9fcd435df08f": {
+  "en": "Fares",
+  "t": "Tariffe"
  },
  "9fd807046414": {
   "en": "Forway Palace",
@@ -3383,6 +3735,10 @@
   "en": "Tailoring School",
   "t": "Scuola di Sartoria"
  },
+ "a1dca7282733": {
+  "en": "Flatland to Sundeath: 18 circles <span class=\"layer-map__look\">(yellow by Flatland, then golden)</span>",
+  "t": "Da Flatland a Sundeath: 18 cerchi <span class=\"layer-map__look\">(giallo vicino a Flatland, poi dorato)</span>"
+ },
  "a1e06c0be41d": {
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#b5121b\"></span>Hash band 1: Most",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#b5121b\"></span>Fascia Hash 1: Moltissime"
@@ -3398,6 +3754,10 @@
  "a25843653456": {
   "en": "<b>Habitat, in the World Lore:</b> South West",
   "t": "<b>Habitat, nella Lore del mondo:</b> Sud-ovest"
+ },
+ "a2620cbc10f5": {
+  "en": "day",
+  "t": "giorno"
  },
  "a2d9601aec10": {
   "en": "Ptaina live in the \"oceans, mostly near deltas\". Bodies thrown into the delta are carried out here.",
@@ -3430,6 +3790,10 @@
  "a34e2a1169cc": {
   "en": "About it",
   "t": "Informazioni"
+ },
+ "a36595ad3737": {
+  "en": "past the map's edge",
+  "t": "oltre il bordo della mappa"
  },
  "a36aa3c02203": {
   "en": "Freeish to Triangle (15)",
@@ -3531,6 +3895,10 @@
   "en": "Read more: Flora › Nica",
   "t": "Leggi di più: Flora › Nica"
  },
+ "a59af98ceb78": {
+  "en": "orange, then teal into Deltacross",
+  "t": "arancione, poi verde acqua fino a Deltacross"
+ },
  "a5b0d3112ea4": {
   "en": "Read more: Villages › Tosame",
   "t": "Leggi di più: Villaggi › Tosame"
@@ -3583,9 +3951,17 @@
   "en": "Move Dugoshi: Alt+Up or Alt+Down",
   "t": "Sposta Dugoshi: Alt+Su o Alt+Giù"
  },
+ "a88fbfd0ddb8": {
+  "en": "Freeish to Triangle: 15 circles <span class=\"layer-map__look\">(teal down the river, then deep blue along the south coast)</span>",
+  "t": "Da Freeish a Triangle: 15 cerchi <span class=\"layer-map__look\">(verde acqua scendendo il fiume, poi blu scuro lungo la costa sud)</span>"
+ },
  "a8aea5bab4b3": {
   "en": "Longing for Sun Hotel",
   "t": "Hotel Voglia di Sole"
+ },
+ "a903010b8910": {
+  "en": "Ganyrami to Cliffbay",
+  "t": "Da Ganyrami a Cliffbay"
  },
  "a91e1c633bd3": {
   "en": "Tolerideme Sea, Fost Run, Blood Lakes, Sweetlake",
@@ -3675,6 +4051,14 @@
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"land-highlands\">",
   "t": "Trasparenza <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"land-highlands\">"
  },
+ "acedfa369fde": {
+  "en": "deep blue by circle 192, then teal into Deltacross",
+  "t": "blu scuro dal cerchio 192, poi verde acqua fino a Deltacross"
+ },
+ "acfb0e7a8153": {
+  "en": "Northpoint to Sanbi: 4 circles <span class=\"layer-map__look\">(deep blue, along the coast to Sanbi's shore by Saltwater)</span>",
+  "t": "Da Northpoint a Sanbi: 4 cerchi <span class=\"layer-map__look\">(blu scuro, lungo la costa fino alla riva di Sanbi vicino a Saltwater)</span>"
+ },
  "ad268fd1083f": {
   "en": "Off the map from Sweetlake, west: 2 circles to the edge. It leads to Woodland, nature past the edge: Watch out",
   "t": "Fuori dalla mappa da Sweetlake, a ovest: 2 cerchi fino al bordo. Porta a Woodland, natura oltre il bordo: Attenzione"
@@ -3706,6 +4090,10 @@
  "ae70a7830520": {
   "en": "Scale, from the author's tracking map: one grid square is <span translate=\"no\">30x30 Km</span> (<span translate=\"no\">900km sq.</span>, <span translate=\"no\">~5,000 pop</span>), so the whole map is about 6,000 by 3,000 Km. *Symbolic Points sizes are not representative. The tracking map's legend said 15x15 Km, half the scale of its own Km labels; the author ruled for the labels (2026-12-17).",
   "t": "Scala, dalla mappa di tracciamento dell'autore: un quadrato della griglia è <span translate=\"no\">30x30 Km</span> (<span translate=\"no\">900km sq.</span>, <span translate=\"no\">~5,000 pop</span>), quindi l'intera mappa misura circa 6.000 per 3.000 km. *Le dimensioni dei punti simbolici non sono rappresentative. La legenda della mappa di tracciamento diceva 15x15 km, metà della scala delle sue stesse indicazioni in Km; l'autore ha deciso per le indicazioni (2026-12-17)."
+ },
+ "ae79ea1e9c63": {
+  "en": "To",
+  "t": "A"
  },
  "ae88c1e03b7d": {
   "en": "Everything on the map",
@@ -3775,6 +4163,10 @@
   "en": "Old Wharf",
   "t": "Vecchio Molo"
  },
+ "b1875f8978f2": {
+  "en": "grey, teal at the delta, then deep blue",
+  "t": "grigio, verde acqua al delta, poi blu scuro"
+ },
  "b1879d6104db": {
   "en": "deep blue across SweetLake, then orange",
   "t": "blu scuro attraverso SweetLake, poi arancione"
@@ -3795,9 +4187,17 @@
   "en": "Read more: Kingdoms › Tolerideme (Toleridemian)",
   "t": "Leggi di più: Regni › Tolerideme (toleridemiano)"
  },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "Totale"
+ },
  "b270f68780c5": {
   "en": "Bahyum to Tolerideme",
   "t": "Da Bahyum a Tolerideme"
+ },
+ "b283ab410eb5": {
+  "en": "yellow by Flatland, then golden",
+  "t": "giallo vicino a Flatland, poi dorato"
  },
  "b285fa3a4638": {
   "en": "Deltacross to Triangle",
@@ -3810,6 +4210,14 @@
  "b31124d8cd4d": {
   "en": "Tolerideme to Wingarest (3)",
   "t": "Da Tolerideme a Wingarest (3)"
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "a persona"
+ },
+ "b346709faf0b": {
+  "en": "orange, teal by Ganyrami, then deep blue",
+  "t": "arancione, verde acqua vicino a Ganyrami, poi blu scuro"
  },
  "b362225987df": {
   "en": "Old Bert's Bar",
@@ -3838,6 +4246,10 @@
  "b4881551093e": {
   "en": "The rivers through the forests west and south of Forway.",
   "t": "I fiumi che attraversano le foreste a ovest e a sud di Forway."
+ },
+ "b49a4b738d05": {
+  "en": "Sweetlake to Blood: 5 circles <span class=\"layer-map__look\">(teal across SweetLake, then orange)</span>",
+  "t": "Da Sweetlake a Blood: 5 cerchi <span class=\"layer-map__look\">(verde acqua attraverso SweetLake, poi arancione)</span>"
  },
  "b49cb7acdf8e": {
   "en": "Read more: Villages › Winga Beak",
@@ -3890,6 +4302,10 @@
  "b70298ef37af": {
   "en": "Coast · Flatland Lakes · Freeish Lakes · Sweetlake",
   "t": "Costa · Laghi di Flatland · Laghi di Freeish · Sweetlake"
+ },
+ "b70a331eca17": {
+  "en": "Ganyrami Bay to Triangle (10)",
+  "t": "Da Ganyrami Bay a Triangle (10)"
  },
  "b71e3660757d": {
   "en": "Read more: Beasts › Teefyro",
@@ -3979,6 +4395,10 @@
   "en": "Often",
   "t": "Spesso"
  },
+ "bb8d48e8856b": {
+  "en": "Winga Beak to Deltacross (6)",
+  "t": "Da Winga Beak a Deltacross (6)"
+ },
  "bbb73125593a": {
   "en": "Sand Sea",
   "t": "Mare di Sabbia"
@@ -4006,6 +4426,10 @@
  "bd1538af74b5": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-blue-wozens\">",
   "t": "Trasparenza <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-blue-wozens\">"
+ },
+ "bd5c61c5c53b": {
+  "en": "Ganyrami Bay to Sanbi (17)",
+  "t": "Da Ganyrami Bay a Sanbi (17)"
  },
  "bdc9d379d178": {
   "en": "<b>Habitat, in the World Lore:</b> Winga spreads into the plains and wooded areas. It lives in the Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, and is also found in Woodland, the Freeish Forests and the plains. Pink Winga lives on the plateau only (the Buhraies Plains). Larger population on Wingarest.",
@@ -4055,6 +4479,10 @@
   "en": "Move Tarukapa: Alt+Up or Alt+Down",
   "t": "Sposta Tarukapa: Alt+Su o Alt+Giù"
  },
+ "bfd2a9485faa": {
+  "en": "through the swamps",
+  "t": "attraverso le paludi"
+ },
  "bffd6056ac62": {
   "en": "Show the layers in Fauna, Flora and Beasts",
   "t": "Mostra i livelli in Fauna, flora e bestie"
@@ -4098,6 +4526,10 @@
  "c0fd7e0520ef": {
   "en": "High Pit",
   "t": "Fossa Alta"
+ },
+ "c141d0ebdf01": {
+  "en": "Cliffbay to Triangle",
+  "t": "Da Cliffbay a Triangle"
  },
  "c1520e9873a2": {
   "en": "Read more: Villages › Midridge",
@@ -4163,6 +4595,10 @@
   "en": "Move Soreno: Alt+Up or Alt+Down",
   "t": "Sposta Soreno: Alt+Su o Alt+Giù"
  },
+ "c2be44e43cce": {
+  "en": "Copy a link to this trip",
+  "t": "Copia un link a questo viaggio"
+ },
  "c2becc13f935": {
   "en": "Two lanes leave the map here, 5,961 km and 6,564 km long. Newland exploration quests.",
   "t": "Due rotte lasciano la mappa qui, lunghe 5.961 km e 6.564 km. Missioni di esplorazione di Newland."
@@ -4182,6 +4618,14 @@
  "c2e0644b1699": {
   "en": "<b>Habitat, in the World Lore:</b> Ponds. Someone dumped walking hearts in a pond near Freish kingdom, and the worms ate it, and it altered their soul.",
   "t": "<b>Habitat, nella Lore del mondo:</b> Stagni. Qualcuno ha buttato dei walking heart in uno stagno vicino al regno di Freish, i vermi li hanno mangiati, e questo ha alterato la loro anima."
+ },
+ "c2e98476efb5": {
+  "en": "Link copied",
+  "t": "Link copiato"
+ },
+ "c34848ba2585": {
+  "en": "golden, then yellow by Sundeath",
+  "t": "dorato, poi giallo vicino a Sundeath"
  },
  "c35a78a592e2": {
   "en": "First Steam Inn",
@@ -4319,6 +4763,10 @@
   "en": "Where the Shared Delta meets Midwater, off Winga Beak.",
   "t": "Dove lo Delta Condiviso incontra Acque di Mezzo, al largo di Winga Beak."
  },
+ "c8103a4dff7f": {
+  "en": "Cliffbay to Deltacross: 6 circles <span class=\"layer-map__look\">(deep blue by circle 192, then teal into Deltacross)</span>",
+  "t": "Da Cliffbay a Deltacross: 6 cerchi <span class=\"layer-map__look\">(blu scuro dal cerchio 192, poi verde acqua fino a Deltacross)</span>"
+ },
  "c82c2dd97564": {
   "en": "Sundeath to Blood",
   "t": "Da Sundeath a Blood"
@@ -4379,6 +4827,10 @@
   "en": "See-through: Red Winga",
   "t": "Trasparenza: Red Winga"
  },
+ "c9e90b9ae85b": {
+  "en": "Winga Beak to Northpoint: 8 circles <span class=\"layer-map__look\">(deep blue, along the north coast by circle 144)</span>",
+  "t": "Da Winga Beak a Northpoint: 8 cerchi <span class=\"layer-map__look\">(blu scuro, lungo la costa nord passando per il cerchio 144)</span>"
+ },
  "c9f3f721b22f": {
   "en": "Flora · Fruit Trees",
   "t": "Flora · Alberi da frutto"
@@ -4390,6 +4842,10 @@
  "ca05024e7f75": {
   "en": "A way out of the city",
   "t": "Un'uscita dalla città"
+ },
+ "ca303a1b7d7d": {
+  "en": "Sanbi to Waterfall: 5 circles <span class=\"layer-map__look\">(deep blue, then teal up the river)</span>",
+  "t": "Da Sanbi a Waterfall: 5 cerchi <span class=\"layer-map__look\">(blu scuro, poi verde acqua risalendo il fiume)</span>"
  },
  "ca47418f53b6": {
   "en": "Sundeath to Blood: 10 circles <span class=\"layer-map__look\">(yellow, then orange)</span>",
@@ -4434,6 +4890,14 @@
  "ccef112fed26": {
   "en": "Inside Triangle",
   "t": "Dentro Triangle"
+ },
+ "cd03a2471fd5": {
+  "en": "Beyond the map's edge: no one has counted the way.",
+  "t": "Oltre il bordo della mappa: nessuno ha contato la strada."
+ },
+ "cd1a5301f0a2": {
+  "en": "A spot on the map",
+  "t": "Un punto sulla mappa"
  },
  "cd1a594b6a51": {
   "en": "Lives here",
@@ -4486,6 +4950,10 @@
  "cf4bb1171f51": {
   "en": "<b>Habitat, in the World Lore:</b> A root found in the lower lands. Heavily farmed in Freeish.",
   "t": "<b>Habitat, nella Lore del mondo:</b> Una radice che si trova nelle terre basse. Coltivata intensamente a Freeish."
+ },
+ "cfa979565bcf": {
+  "en": "Deltacross to Minala: 3 circles <span class=\"layer-map__look\">(teal, up the river)</span>",
+  "t": "Da Deltacross a Minala: 3 cerchi <span class=\"layer-map__look\">(verde acqua, risalendo il fiume)</span>"
  },
  "cfbe86cec100": {
   "en": "Circle numbers",
@@ -4563,6 +5031,10 @@
   "en": "One tree",
   "t": "Un albero"
  },
+ "d3f9f62b0b80": {
+  "en": "red, then teal across the Tolerideme Sea, a lake route",
+  "t": "rosso, poi verde acqua attraverso il Mare di Tolerideme, una rotta lacustre"
+ },
  "d403c8d17712": {
   "en": "Badwater, Eastreach",
   "t": "Acque Cattive, Braccio dell'Est"
@@ -4574,6 +5046,10 @@
  "d46c774e7ae2": {
   "en": "Move Wood People: Alt+Up or Alt+Down",
   "t": "Sposta Wood People: Alt+Su o Alt+Giù"
+ },
+ "d47c0743d23d": {
+  "en": "Cruro to Tastyleaf: 5 circles <span class=\"layer-map__look\">(deep green)</span>",
+  "t": "Da Cruro a Tastyleaf: 5 cerchi <span class=\"layer-map__look\">(verde scuro)</span>"
  },
  "d4ceac26b7f2": {
   "en": "Read more: Cities › Tastyleaf",
@@ -4610,6 +5086,10 @@
  "d6a558785084": {
   "en": "Freeish Lakes · Fresh water",
   "t": "Laghi di Freeish · Acqua dolce"
+ },
+ "d6aae73c874f": {
+  "en": "main road",
+  "t": "strada principale"
  },
  "d6e057b89b9f": {
   "en": "Midridge Ponds, Flatland Lakes",
@@ -4683,6 +5163,10 @@
   "en": "Read more: Cities › Sweetlake",
   "t": "Leggi di più: Città › Sweetlake"
  },
+ "daa5efe67f18": {
+  "en": "Off the road",
+  "t": "Fuori strada"
+ },
  "db0deb2fe84d": {
   "en": "Move Danger types: Alt+Up or Alt+Down",
   "t": "Sposta Tipi di pericolo: Alt+Su o Alt+Giù"
@@ -4714,6 +5198,10 @@
  "dba30e452fb9": {
   "en": "Aldemeri Reach, Otherside Strait, Eastreach, Newland Crossing, Stormwater, Midwater, Deltamouth, Ganyrami Bay",
   "t": "Braccio di Aldemeri, Stretto di Otherside, Braccio dell'Est, Passaggio di Newland, Acque di Tempesta, Acque di Mezzo, Foce del Delta, Ganyrami Bay"
+ },
+ "dbb238e483f3": {
+  "en": "Saltwater to Fastwater",
+  "t": "Da Saltwater a Fastwater"
  },
  "dbf7c4315633": {
   "en": "Read more: Fauna › Winga/Pink Winga",
@@ -4775,6 +5263,10 @@
   "en": "Read more: Factions › Triangle Lovers",
   "t": "Leggi di più: Fazioni › Triangle Lovers"
  },
+ "deb24cd09784": {
+  "en": "Northpoint to Sanbi",
+  "t": "Da Northpoint a Sanbi"
+ },
  "debae6d9eb7a": {
   "en": "Read more: Villages › Jack Wood",
   "t": "Leggi di più: Villaggi › Jack Wood"
@@ -4835,6 +5327,10 @@
   "en": "#1 Sanbi Dockyard",
   "t": "#1 Cantiere navale di Sanbi"
  },
+ "e0eef3402155": {
+  "en": "A city, village or place, or a spot on the map",
+  "t": "Una città, un villaggio o un luogo, o un punto sulla mappa"
+ },
  "e0f0cd93a821": {
   "en": "Read more: Villages › Long Bridge",
   "t": "Leggi di più: Villaggi › Long Bridge"
@@ -4867,6 +5363,10 @@
   "en": "Off the map from Endlessfog, east, toward Newland: 12 circles to the edge. It leads to Newland, nature past the edge: High",
   "t": "Fuori dalla mappa da Endlessfog, a est, verso Newland: 12 cerchi fino al bordo. Porta a Newland, natura oltre il bordo: Alto"
  },
+ "e1f65baffaff": {
+  "en": "Freeish to Deltacross: 5 circles <span class=\"layer-map__look\">(orange, then teal into Deltacross)</span>",
+  "t": "Da Freeish a Deltacross: 5 cerchi <span class=\"layer-map__look\">(arancione, poi verde acqua fino a Deltacross)</span>"
+ },
  "e2305d0674eb": {
   "en": "Fost Eye Inn",
   "t": "Locanda Occhio di Fost"
@@ -4874,6 +5374,10 @@
  "e281304e3d8b": {
   "en": "Read more: Cities › Blood",
   "t": "Leggi di più: Città › Blood"
+ },
+ "e2a7351ad7db": {
+  "en": "Egua upkeep",
+  "t": "Mantenimento dell'Egua"
  },
  "e2c10bf59c82": {
   "en": "Minala to Fork Point: 3 circles <span class=\"layer-map__look\">(deep blue, up the river)</span>",
@@ -4967,6 +5471,10 @@
   "en": "More for Banners and city names",
   "t": "Altro per Stendardi e nomi delle città"
  },
+ "e632fc64c69a": {
+  "en": "Cliffbay to Deltacross (6)",
+  "t": "Da Cliffbay a Deltacross (6)"
+ },
  "e69ebd2ab17d": {
   "en": "<b>Habitat, in the World Lore:</b> Buhraies Plains Tolerideme Kingdom",
   "t": "<b>Habitat, nella Lore del mondo:</b> Buhraies Plains Regno di Tolerideme"
@@ -5007,9 +5515,25 @@
   "en": "Move Magina: Alt+Up or Alt+Down",
   "t": "Sposta Magina: Alt+Su o Alt+Giù"
  },
+ "e83e7f1e11c1": {
+  "en": "Travel rules",
+  "t": "Regole di viaggio"
+ },
+ "e88fe8becf92": {
+  "en": "deep blue, along the north coast by circle 144",
+  "t": "blu scuro, lungo la costa nord passando per il cerchio 144"
+ },
+ "e892de710f21": {
+  "en": "Pick on the map: To",
+  "t": "Scegli sulla mappa: A"
+ },
  "e899778ec653": {
   "en": "Gandew to Sundeath (19)",
   "t": "Da Gandew a Sundeath (19)"
+ },
+ "e89d23efd4a1": {
+  "en": "Bahyum to Waterfall (9)",
+  "t": "Da Bahyum a Waterfall (9)"
  },
  "e8d02ba508d7": {
   "en": "Read more: Beasts › Hifuna Wood People",
@@ -5099,6 +5623,10 @@
   "en": "Read more: Flora › Basi",
   "t": "Leggi di più: Flora › Basi"
  },
+ "ec668101a7f2": {
+  "en": "Winga Beak to Northpoint (8)",
+  "t": "Da Winga Beak a Northpoint (8)"
+ },
  "ec83b83d6e08": {
   "en": "Move Crocus: Alt+Up or Alt+Down",
   "t": "Sposta Crocus: Alt+Su o Alt+Giù"
@@ -5118,6 +5646,10 @@
  "edbe880f0126": {
   "en": "Move Nica: Alt+Up or Alt+Down",
   "t": "Sposta Nica: Alt+Su o Alt+Giù"
+ },
+ "edce31dc1da2": {
+  "en": "Count food",
+  "t": "Conta il cibo"
  },
  "ee391504d974": {
   "en": "Read more: Fauna › Egua",
@@ -5163,6 +5695,10 @@
   "en": "Tastyleaf Embassy",
   "t": "Ambasciata di Tastyleaf"
  },
+ "f023119b5c0b": {
+  "en": "Travel by",
+  "t": "Viaggia con"
+ },
  "f055f18aeadc": {
   "en": "Layers",
   "t": "Livelli"
@@ -5170,6 +5706,14 @@
  "f070153a3196": {
   "en": "The lower region, outside the desert",
   "t": "La regione bassa, fuori dal deserto"
+ },
+ "f07fd39832f7": {
+  "en": "Cliffbay to Triangle: 10 circles <span class=\"layer-map__look\">(deep blue, by circles 319 and 198)</span>",
+  "t": "Da Cliffbay a Triangle: 10 cerchi <span class=\"layer-map__look\">(blu scuro, dai cerchi 319 e 198)</span>"
+ },
+ "f0c7b239ddf6": {
+  "en": "Nights at road inns",
+  "t": "Notti nelle locande di strada"
  },
  "f0dd1dfdbb93": {
   "en": "Sandwich to Endlessfog: 11 circles <span class=\"layer-map__look\">(deep blue)</span>",
@@ -5223,6 +5767,10 @@
   "en": "Read more: Fauna › Sabala",
   "t": "Leggi di più: Fauna › Sabala"
  },
+ "f3728e970828": {
+  "en": "deep blue, along Sanbi's south shore",
+  "t": "blu scuro, lungo la riva sud di Sanbi"
+ },
  "f3c23cac067f": {
   "en": "S11 Stormwater",
   "t": "S11 Acque di Tempesta"
@@ -5230,6 +5778,10 @@
  "f3c56da24a8b": {
   "en": "Move Trutawa: Alt+Up or Alt+Down",
   "t": "Sposta Trutawa: Alt+Su o Alt+Giù"
+ },
+ "f3d1fe853541": {
+  "en": "Saltwater to Triangle (9)",
+  "t": "Da Saltwater a Triangle (9)"
  },
  "f3f42c9ea4f3": {
   "en": "Empty Glass Hotel",
@@ -5246,6 +5798,10 @@
  "f4416e51afbd": {
   "en": "#6 Miirin's cookery",
   "t": "#6 La cucina di Miirin"
+ },
+ "f455a3d79f85": {
+  "en": "Roads and sea lanes <span class=\"layer-map__count\">56</span>",
+  "t": "Strade e rotte marittime <span class=\"layer-map__count\">56</span>"
  },
  "f48943e4480e": {
   "en": "Fuhrair Mountains, Gandew",
@@ -5279,6 +5835,14 @@
   "en": "Deltacross Embassy",
   "t": "Ambasciata di Deltacross"
  },
+ "f5cd55c861fb": {
+  "en": "Saltwater to Fastwater: 6 circles <span class=\"layer-map__look\">(deep blue, along Sanbi's south shore)</span>",
+  "t": "Da Saltwater a Fastwater: 6 cerchi <span class=\"layer-map__look\">(blu scuro, lungo la riva sud di Sanbi)</span>"
+ },
+ "f5ecba7425e4": {
+  "en": "Travellers",
+  "t": "Viaggiatori"
+ },
  "f60a2938841d": {
   "en": "Wrong Feet Hostel",
   "t": "Ostello Piedi Sbagliati"
@@ -5310,6 +5874,10 @@
  "f747acb6857b": {
   "en": "Blood to Freeish: 4 circles <span class=\"layer-map__look\">(orange)</span>",
   "t": "Da Blood a Freeish: 4 cerchi <span class=\"layer-map__look\">(arancione)</span>"
+ },
+ "f75aab320a3d": {
+  "en": "Saltwater to Fastwater (6)",
+  "t": "Da Saltwater a Fastwater (6)"
  },
  "f76d32233b73": {
   "en": "Sanbi West",
@@ -5367,6 +5935,14 @@
   "en": "Fauna · Herbivores",
   "t": "Fauna · Erbivori"
  },
+ "f98fa62eb44f": {
+  "en": "Gandew to Sundeath: 19 circles <span class=\"layer-map__look\">(golden, then yellow by Sundeath)</span>",
+  "t": "Da Gandew a Sundeath: 19 cerchi <span class=\"layer-map__look\">(dorato, poi giallo vicino a Sundeath)</span>"
+ },
+ "f994673bb3f9": {
+  "en": "by boat",
+  "t": "in barca"
+ },
  "f99f09f0396b": {
   "en": "Miirin's cookery",
   "t": "La cucina di Miirin"
@@ -5391,6 +5967,10 @@
   "en": "Midwater, Deltamouth, Ganyrami Bay, Otherside Strait, Fogwater",
   "t": "Acque di Mezzo, Foce del Delta, Ganyrami Bay, Stretto di Otherside, Acque di Nebbia"
  },
+ "fb0b4993627d": {
+  "en": "Pick where from and where to.",
+  "t": "Scegli da dove e verso dove."
+ },
  "fb16b35c21d7": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"land-swamps\">",
   "t": "Trasparenza <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"land-swamps\">"
@@ -5410,6 +5990,10 @@
  "fbd28b3eb61d": {
   "en": "Lolish, Yabuca",
   "t": "Lolish, Yabuca"
+ },
+ "fbeabc13f2b2": {
+  "en": "Press the map…",
+  "t": "Premi la mappa…"
  },
  "fc29bb253523": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">F6</span> Shared Delta",
@@ -5474,6 +6058,10 @@
  "fe1b32912af8": {
   "en": "Read more: Flora › Panita",
   "t": "Leggi di più: Flora › Panita"
+ },
+ "fe67e99b5fc3": {
+  "en": "teal, then deep green through the swamps",
+  "t": "verde acqua, poi verde scuro attraverso le paludi"
  },
  "fe895313ec7d": {
   "en": "Read more: Cities · Flatland › Points of interest",

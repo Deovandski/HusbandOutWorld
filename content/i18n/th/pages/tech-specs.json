@@ -23,21 +23,65 @@
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "ลำดับเหตุการณ์ของเรื่อง วันเกิด ตำนาน และนิยาย"
  },
+ "04f132f276bf": {
+  "en": "A pull request",
+  "t": "หนึ่ง pull request"
+ },
+ "0553f187bd07": {
+  "en": "Your layers (which are on, their order and how see-through), in this browser only",
+  "t": "ชั้นของผู้อ่าน (เปิดชั้นไหน ลำดับ และความโปร่งใส) เฉพาะในเบราว์เซอร์นี้"
+ },
+ "077414246f60": {
+  "en": "The planner above the Interactive World Map works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed.",
+  "t": "ตัววางแผนเหนือแผนที่โลกแบบโต้ตอบคำนวณการเดินทางจากที่ไหนก็ได้ไปที่ไหนก็ได้ ทั้งจำนวนวันและค่าใช้จ่าย โดยแสดงค่าข้ามแต่ละครั้งเป็นบรรทัดของตัวเอง กฎเป็นตัวเลขในไฟล์เดียว และตำนานโลกบอกกฎเดียวกันเป็นถ้อยคำ ตัวเลขที่ผู้เขียนยังไม่ได้ตัดสินจะมีป้ายว่าเสนอไว้"
+ },
  "094090718404": {
   "en": "Choice: ",
   "t": "ทางเลือก:"
+ },
+ "0a463b4cdae6": {
+  "en": "Technical specification",
+  "t": "ข้อกำหนดทางเทคนิค"
  },
  "0ab1dd8aab17": {
   "en": "The Vraki date",
   "t": "วันที่ของวรากี"
  },
+ "0b4fc2f97783": {
+  "en": "Stats for nerds and the 404 page",
+  "t": "สถิติสำหรับคนเนิร์ดและหน้า 404"
+ },
  "0ca934e4b7af": {
   "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
   "t": "<code translate=\"no\">h</code> คือแฮช 32 บิตแบบคงที่ของหมายเลขสัปดาห์ ปรับให้อยู่ระหว่าง 0 ถึง 1 ขั้นตอนเดียวกันอยู่ทั้งในการบิลด์และในสคริปต์ของป้าย และ <a href=\"/data/castle-mood.json\">castle-mood.json</a> มีขั้นตอนเหล่านั้นพร้อมตัวอย่างการคำนวณ เกมจึงแสดงอารมณ์เดียวกันได้"
  },
+ "0d8a7046c8d3": {
+  "en": "Store",
+  "t": "ที่เก็บ"
+ },
+ "0e02c95fc1a6": {
+  "en": "The UOM sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
+  "t": "ชีต UOM ของ <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>"
+ },
+ "0e19d581230f": {
+  "en": "every picture on every page is there, and the site fits in GitHub Pages' 1 GB",
+  "t": "รูปภาพทุกรูปในทุกหน้าอยู่ครบ และเว็บไซต์ไม่เกิน 1 GB ของ GitHub Pages"
+ },
  "0f2cb58d817a": {
   "en": "The Vraki week",
   "t": "สัปดาห์ของวรากี"
+ },
+ "0f77214ac098": {
+  "en": "The author's World Map, never edited: the layers are drawn over it",
+  "t": "แผนที่โลกของผู้เขียน ไม่เคยถูกแก้ไข ชั้นต่างๆ วาดทับด้านบน"
+ },
+ "122706efc2aa": {
+  "en": "The roads",
+  "t": "ถนน"
+ },
+ "130e1e631b42": {
+  "en": "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)",
+  "t": "<code translate=\"no\">Legacy/</code> ต้นฉบับของผู้เขียน และ <code translate=\"no\">content/</code> มีเฉพาะสิ่งที่ Legacy ไม่มี (การแก้ไขการแสดงผล ข้อความแทนภาพ บทสรุป ผังหน้า)"
  },
  "13a11f615f10": {
   "en": "Bad Mood or Furious",
@@ -51,9 +95,25 @@
   "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
   "t": "ไม่มีอะไรถูกพิมพ์ใส่ปฏิทินเอง: การบิลด์รวบรวมทุกวันที่ทุกครั้งที่บิลด์ เดือน ความยาวของเดือน และวันในสัปดาห์มาจากสเปรดชีตปฏิทินโลก ชีตเดียวกับที่อารมณ์ปราสาทใช้นับ"
  },
+ "16f8017907ec": {
+  "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
+  "t": "เส้นทางไฟล์อยู่ใน<a href=\"https://github.com/Deovandski/HusbandOutWorld\">ที่เก็บโค้ด</a> นับจากราก ที่อยู่ที่ขึ้นต้นด้วย /data/ อยู่บนเว็บไซต์นี้ เหตุผลข้อไหนที่เราคิดหาเอง ไม่ใช่ผู้เขียนให้มา จะบอกไว้"
+ },
+ "183a3b22852f": {
+  "en": "The site can be installed on phones and computers from Settings › App. Pages always come from the server first, so a reader sees a new version on the very next visit; only styles and scripts with a version in their address are served from the saved copy first.",
+  "t": "ติดตั้งเว็บไซต์ลงโทรศัพท์และคอมพิวเตอร์ได้จาก การตั้งค่า › แอป หน้าเว็บมาจากเซิร์ฟเวอร์ก่อนเสมอ ผู้อ่านจึงเห็นเวอร์ชันใหม่ในการเข้าชมครั้งถัดไปทันที มีเพียงสไตล์และสคริปต์ที่มีเลขเวอร์ชันในที่อยู่เท่านั้นที่ใช้สำเนาที่บันทึกไว้ก่อน"
+ },
  "19b6251f5125": {
   "en": "Nothing translated twice",
   "t": "ไม่มีอะไรแปลซ้ำ"
+ },
+ "1a1cd2e85672": {
+  "en": "Pull request check",
+  "t": "การตรวจ pull request"
+ },
+ "1c93b1b3dc79": {
+  "en": "The search index",
+  "t": "ดัชนีค้นหา"
  },
  "1d4b0d7039db": {
   "en": "one piece of HTML",
@@ -63,6 +123,10 @@
   "en": "From your clock to a half timehunk",
   "t": "จากนาฬิกาของคุณสู่ครึ่ง timehunk"
  },
+ "20eedf71b128": {
+  "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
+  "t": "<a href=\"/lore/calendar/\">ปฏิทินวรากี</a> (เบื้องหลัง) และแท็บหนึ่งในลำดับเหตุการณ์ของเรื่องของแต่ละเล่ม"
+ },
  "218f37ac7c7d": {
   "en": "Under the hood",
   "t": "เบื้องหลังการทำงาน"
@@ -70,6 +134,10 @@
  "21c19a46c704": {
   "en": "pages in English",
   "t": "หน้าภาษาอังกฤษ"
+ },
+ "234507bf3463": {
+  "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, regions, factions and danger), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
+  "t": "<code translate=\"no\">content/world-map.json</code> (สถานที่ วงบนถนน เส้นทาง ป้ายชื่อ ภูมิภาค ฝ่าย และอันตราย) <code translate=\"no\">content/water-regions.json</code> <code translate=\"no\">content/habitats.json</code>"
  },
  "264c21d963aa": {
   "en": "Names by sound",
@@ -79,6 +147,18 @@
   "en": "Cut into pieces",
   "t": "ตัดเป็นชิ้น"
  },
+ "29bb3d2f0d34": {
+  "en": "The pull request check runs the same build the site is published with, only without the pictures, so it is quick.",
+  "t": "การตรวจ pull request รันบิลด์เดียวกับที่ใช้เผยแพร่เว็บไซต์ เพียงแต่ไม่มีรูปภาพ จึงเร็ว"
+ },
+ "2a6ae304bc3f": {
+  "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
+  "t": "เว็บไซต์นี้สร้างและเผยแพร่อย่างไร ข้อความมาจากไหน สองชั้นเนื้อหา คำแปล และการค้นหาทำงานอย่างไร และแผนที่ ตัววางแผนการเดินทาง กับอุปกรณ์ในทุกหน้ารู้ได้อย่างไรว่าจะแสดงอะไร ข้อกำหนดแต่ละข้อเปิดด้วยผังงาน ตามด้วยตารางข้อกำหนด แล้วจึงเป็นคำอธิบายและเหตุผล"
+ },
+ "2b59cd20728b": {
+  "en": "Broken builds show before merging",
+  "t": "บิลด์ที่พังโผล่ให้เห็นก่อนรวม"
+ },
  "2bbcbca0fd74": {
   "en": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
   "t": "ไฟล์แผนที่คือที่ที่ติดตามทุกจุด การบิลด์เผยแพร่แผนที่ที่เสร็จแล้วและข้อมูลชุดเดียวกันไว้ใต้ /data/ แล้วเกมกับแคมเปญก็อ่านจากที่นั่น ถนนจึงเปลี่ยนที่เดียวแล้วเปลี่ยนทุกที่พร้อมกัน จำนวนวงบนถนนเป็นสิ่งที่ผู้เขียนกำหนด"
@@ -86,6 +166,14 @@
  "2c99ddb3731d": {
   "en": "the novels, the lore and the art, in Legacy/",
   "t": "นิยาย ตำนาน และภาพ ใน Legacy/"
+ },
+ "2eb56be3c2d9": {
+  "en": "Sources",
+  "t": "แหล่งที่มา"
+ },
+ "2ef88eb05e2b": {
+  "en": "The travel rules",
+  "t": "กฎการเดินทาง"
  },
  "2f1498745e2b": {
   "en": "This site",
@@ -95,6 +183,10 @@
   "en": "what everyone sees",
   "t": "สิ่งที่ทุกคนเห็น"
  },
+ "30eb6b7c2b86": {
+  "en": "From and to",
+  "t": "ต้นทางและปลายทาง"
+ },
  "320110ca7070": {
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "อะไรก็ตามที่แสดงมากกว่าหนึ่งที่มาจากแหล่งเดียวและไม่เคยถูกวางซ้ำสองครั้ง: นิยาย ตำนาน อภิธานศัพท์ การค้นหา สำเนา Markdown และการแปล ล้วนสร้างจากไฟล์ชุดเดียวกัน"
@@ -103,21 +195,69 @@
   "en": "so a mood builds and lingers for a few days",
   "t": "อารมณ์จึงค่อยๆ ก่อตัวและค้างอยู่สองสามวัน"
  },
+ "34553a16b86c": {
+  "en": "any two places on the map",
+  "t": "สองสถานที่ใดก็ได้บนแผนที่"
+ },
+ "35bbefb6dbd2": {
+  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
+  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: แปลโดย AI จากผลงานต้นฉบับ"
+ },
+ "35f49dcfbfb2": {
+  "en": "Sent",
+  "t": "สิ่งที่ส่งออก"
+ },
  "38efd2acf825": {
   "en": "Saved to: ",
   "t": "บันทึกไปที่:"
+ },
+ "3941bab9e177": {
+  "en": "Publishes",
+  "t": "เผยแพร่"
+ },
+ "3960ec4ca5fb": {
+  "en": "Host",
+  "t": "โฮสต์"
+ },
+ "3a5ca649b7ee": {
+  "en": "Merged to main",
+  "t": "รวมเข้า main"
+ },
+ "3af44813f89e": {
+  "en": "The Gregorian Calendar Comparison sheet of the World Calendar spreadsheet",
+  "t": "ชีต Gregorian Calendar Comparison ของสเปรดชีต World Calendar"
  },
  "3b50aad9dd12": {
   "en": "GitHub Pages",
   "t": "GitHub Pages"
  },
+ "3b9d1d746630": {
+  "en": "Roads and places",
+  "t": "ถนนและสถานที่"
+ },
+ "3bc3d2053f50": {
+  "en": "Search index",
+  "t": "ดัชนีค้นหา"
+ },
  "3bc3f433611b": {
   "en": "The Time Keeper",
   "t": "เครื่องบอกเวลา"
  },
+ "3bd530868c6e": {
+  "en": "<code translate=\"no\">manifest.webmanifest</code>, <code translate=\"no\">sw.js</code> and the app icons, made from a logo",
+  "t": "<code translate=\"no\">manifest.webmanifest</code> <code translate=\"no\">sw.js</code> และไอคอนแอป ทำจากโลโก้เดียว"
+ },
  "3bf7325aef8e": {
   "en": "The finished gadget",
   "t": "อุปกรณ์ที่เสร็จแล้ว"
+ },
+ "3c44023c341f": {
+  "en": "PRIVACY.md",
+  "t": "PRIVACY.md"
+ },
+ "3effd6a2d303": {
+  "en": "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main",
+  "t": "<code translate=\"no\">.github/workflows/pages.yml</code> ทุกครั้งที่ push เข้า main"
  },
  "3ff98aa64ca7": {
   "en": "The build",
@@ -127,17 +267,45 @@
   "en": "every key listed in the privacy policy",
   "t": "ทุกคีย์ระบุไว้ในนโยบายความเป็นส่วนตัว"
  },
+ "4481948392a8": {
+  "en": "Nothing",
+  "t": "ไม่มีอะไร"
+ },
+ "4651a34e4df9": {
+  "en": "Scope",
+  "t": "ขอบเขต"
+ },
+ "4bed336194a9": {
+  "en": "Output",
+  "t": "ผลลัพธ์"
+ },
  "4c8f23bbbd6e": {
   "en": "The translation store",
   "t": "คลังคำแปล"
+ },
+ "4fa8cc860c52": {
+  "en": "Tools",
+  "t": "เครื่องมือ"
  },
  "4fc22d61e228": {
   "en": "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers.",
   "t": "เว็บไซต์ย่อ จัดเรียงใหม่ หรือติดป้ายตำนานได้ แต่ทุกข้อเท็จจริงมาจากไฟล์ของผู้เขียนหรือคำตอบของเขา"
  },
+ "503827c24e7e": {
+  "en": "Markdown copies",
+  "t": "สำเนา Markdown"
+ },
+ "514ddd7e1094": {
+  "en": "Living document. When something a spec describes changes, its spec changes in the same pull request.",
+  "t": "เอกสารที่ปรับอยู่เสมอ เมื่อสิ่งที่ข้อกำหนดอธิบายเปลี่ยนไป ข้อกำหนดก็เปลี่ยนใน pull request เดียวกัน"
+ },
  "52ca2dd117e5": {
   "en": "Today's date in UTC",
   "t": "วันที่วันนี้ตาม UTC"
+ },
+ "533987b2209c": {
+  "en": "so a change shows on the very next visit",
+  "t": "การแก้ไขจึงแสดงในการเข้าชมครั้งถัดไปทันที"
  },
  "536680efc51f": {
   "en": "An English page",
@@ -147,9 +315,25 @@
   "en": "Yes",
   "t": "ใช่"
  },
+ "542c20e999eb": {
+  "en": "Search engines",
+  "t": "เครื่องมือค้นหา"
+ },
+ "54c803dc7af4": {
+  "en": "the new version is live",
+  "t": "เวอร์ชันใหม่ขึ้นจริงแล้ว"
+ },
  "5534df930aa9": {
   "en": "Never a copy",
   "t": "ไม่มีสำเนา"
+ },
+ "5656400564f2": {
+  "en": "Publish",
+  "t": "เผยแพร่"
+ },
+ "56e5072a6d28": {
+  "en": "Saved keys",
+  "t": "คีย์ที่บันทึก"
  },
  "578d35f4e3b4": {
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
@@ -163,17 +347,41 @@
   "en": "It lingers",
   "t": "มันค้างอยู่"
  },
+ "5a86edfbc079": {
+  "en": "as the build writes it",
+  "t": "ตามที่บิลด์เขียนออกมา"
+ },
  "5b75ee62a416": {
   "en": "Who reads it?",
   "t": "ใครอ่านบ้าง?"
+ },
+ "5f265b40ea4f": {
+  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
+  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code> หนึ่งโฟลเดอร์ต่อภาษา พร้อมอภิธานชื่อของภาษานั้น"
+ },
+ "5f9b297bc73c": {
+  "en": "The calendar",
+  "t": "ปฏิทิน"
  },
  "60e136b4d43d": {
   "en": "Vraki West March",
   "t": "วรากีเวสต์มาร์ช"
  },
+ "611e189eb28f": {
+  "en": "Check website build",
+  "t": "ตรวจบิลด์ของเว็บไซต์"
+ },
+ "61856b8c17a4": {
+  "en": "Conventions",
+  "t": "ข้อตกลง"
+ },
  "61b4210404f4": {
   "en": "How a page reaches another language",
   "t": "หน้าเว็บไปถึงภาษาอื่นได้อย่างไร"
+ },
+ "620d51d55a90": {
+  "en": "Gadgets",
+  "t": "อุปกรณ์"
  },
  "6315ef1208bf": {
   "en": "1 to 3",
@@ -183,25 +391,73 @@
   "en": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood.",
   "t": "ป้ายที่มุมซ้ายล่างคือป้ายติดตามของหมู่บ้านบาฮยุม มันคำนวณจากวันที่อย่างเดียว ทุกคนจึงเห็นอารมณ์เดียวกันในวันเดียวกัน ไม่ว่าจะอยู่ที่ไหน และเปลี่ยนตอนเที่ยงคืน UTC ไม่มีอะไรสุ่ม: วันเดียวกันได้อารมณ์เดียวกันเสมอ"
  },
+ "63e830bae158": {
+  "en": "The build checks the rules",
+  "t": "บิลด์ตรวจกฎ"
+ },
  "641b3d449f58": {
   "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
   "t": "แผนที่โลกแบบโต้ตอบ เครื่องบอกเวลา และอารมณ์ปราสาทวันนี้ ต่างเผยแพร่ไว้ใต้ /data/ ในทุกภาษา พร้อมหน้าตัวอย่างเปล่าๆ เว็บไซต์อื่นโหลดสคริปต์และสไตล์แล้วเขียนแท็กเดียว ก็ได้อุปกรณ์เดียวกัน"
+ },
+ "64b80a0c0d6d": {
+  "en": "Installable app and offline",
+  "t": "แอปที่ติดตั้งได้และการใช้งานออฟไลน์"
+ },
+ "65d0a8de9f08": {
+  "en": "installs once the page has loaded and the browser is idle",
+  "t": "ติดตั้งเมื่อหน้าโหลดเสร็จและเบราว์เซอร์ว่าง"
+ },
+ "66b30a16d3e8": {
+  "en": "One build, three kinds of reader",
+  "t": "บิลด์เดียว ผู้อ่านสามแบบ"
  },
  "66d55b75e16f": {
   "en": "behind the spoiler switch",
   "t": "อยู่หลังสวิตช์สปอยล์"
  },
+ "6754d11312ad": {
+  "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
+  "t": "Sinoi the Fisherman และแคมเปญวรากีเวสต์มาร์ชใช้ตัวเลขการเดินทางจาก /data/travel.json หากไม่ตรงกันจึงแก้ที่นี่ก่อนแล้วค่อยย้ายไป การเดินทางที่มีเฉพาะในเกมก็อยู่ในเกมต่อไป"
+ },
+ "67ae547e6d4a": {
+  "en": "Markdown copies and llms.txt",
+  "t": "สำเนา Markdown และ llms.txt"
+ },
  "67d78c5893dc": {
   "en": "Ease into the next week",
   "t": "ค่อยๆ เข้าสู่สัปดาห์ถัดไป"
+ },
+ "688e5e62d78f": {
+  "en": "The build stops if a rule names a road or a place the map file doesn't have.",
+  "t": "บิลด์จะหยุดหากกฎเอ่ยถึงถนนหรือสถานที่ที่ไฟล์แผนที่ไม่มี"
+ },
+ "6a29f08e06f5": {
+  "en": "Saves",
+  "t": "สิ่งที่บันทึก"
+ },
+ "6d0f194d6b77": {
+  "en": "Check pictures and size",
+  "t": "ตรวจรูปภาพและขนาด"
  },
  "6d66a21a731e": {
   "en": "Your device's clock",
   "t": "นาฬิกาของอุปกรณ์คุณ"
  },
+ "6da13addb000": {
+  "en": "Source",
+  "t": "แหล่งที่มา"
+ },
+ "6dd267494eed": {
+  "en": "The sitemap",
+  "t": "แผนผังเว็บไซต์"
+ },
  "6dffa3d3e1de": {
   "en": "Which band?",
   "t": "ระดับไหน?"
+ },
+ "71460879d316": {
+  "en": "From a change to the live site",
+  "t": "จากการแก้ไขถึงเว็บไซต์จริง"
  },
  "71d4065349c4": {
   "en": "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at.",
@@ -211,6 +467,18 @@
   "en": "One note, two views",
   "t": "บันทึกเดียว สองมุมมอง"
  },
+ "72b6940a9c98": {
+  "en": "The game follows the lore",
+  "t": "เกมทำตามตำนาน"
+ },
+ "754e970a24b5": {
+  "en": "The art programs' own files live on the author's home server, not in the repository (#156). The pull request check fails if one is committed.",
+  "t": "ไฟล์ของโปรแกรมวาดภาพเองอยู่บนเซิร์ฟเวอร์ที่บ้านของผู้เขียน ไม่ได้อยู่ในที่เก็บโค้ด (#156) การตรวจ pull request จะไม่ผ่านหากมีไฟล์แบบนั้นถูก commit"
+ },
+ "76addf270af6": {
+  "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
+  "t": "<code translate=\"no\">index.md</code> ที่ที่อยู่ของทุกหน้า ส่วนของหน้าที่แปลแล้ว <code translate=\"no\">tools/mdtwin.py</code> เป็นตัวสร้าง"
+ },
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "ข้อมูลทางเทคนิค · #HusbandOutWorld"
@@ -218,6 +486,10 @@
  "7a5bb06500b2": {
   "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
   "t": "เว็บไซต์นี้ประกอบขึ้นมาอย่างไร: ถ้อยคำมาจากไหน สองชั้นข้อมูลและการแปลทำงานอย่างไร และอุปกรณ์บนทุกหน้า (เครื่องบอกเวลาและอารมณ์ปราสาทวันนี้) รู้ได้อย่างไรว่าต้องแสดงอะไร แผนภาพก่อน คำอธิบายทีหลัง"
+ },
+ "7cbb1c7c792e": {
+  "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
+  "t": "ไฟล์ธรรมดา: หน้าเว็บ รูปภาพ สำเนา Markdown ของแต่ละหน้า และข้อมูลใต้ /data/"
  },
  "7cdb69706e73": {
   "en": "Deovandski writes",
@@ -243,6 +515,10 @@
   "en": "every place, road circle, route and label",
   "t": "ทุกสถานที่ วงบนถนน เส้นทาง และป้ายชื่อ"
  },
+ "80b245380ac3": {
+  "en": "every change comes in as one",
+  "t": "ทุกการแก้ไขเข้ามาในรูปนี้"
+ },
  "816c52fd2bdd": {
   "en": "No",
   "t": "ไม่"
@@ -254,6 +530,10 @@
  "837f88c28d3f": {
   "en": "English never waits",
   "t": "ภาษาอังกฤษไม่ต้องรอ"
+ },
+ "848baab5ffa1": {
+  "en": "A saved text copy",
+  "t": "สำเนาข้อความที่บันทึกไว้"
  },
  "85580a1d0c1a": {
   "en": "not your clock or your time zone",
@@ -275,9 +555,17 @@
   "en": "The map file",
   "t": "ไฟล์แผนที่"
  },
+ "87988da2d27e": {
+  "en": "Text copies of the pages you open, in this browser only; pictures are never saved",
+  "t": "สำเนาข้อความของหน้าที่เปิด เฉพาะในเบราว์เซอร์นี้ รูปภาพไม่เคยถูกบันทึก"
+ },
  "881e7431f916": {
   "en": "Pull request",
   "t": "พูลรีเควสต์"
+ },
+ "89d911e4dc1e": {
+  "en": "Every page",
+  "t": "ทุกหน้า"
  },
  "8a98d314cbaa": {
   "en": "The big picture",
@@ -287,13 +575,45 @@
   "en": "Translations",
   "t": "การแปล"
  },
+ "8bdb5bcedf1c": {
+  "en": "Photos keep no location",
+  "t": "รูปถ่ายไม่เก็บตำแหน่ง"
+ },
+ "8ea68e94547e": {
+  "en": "Abridged notes",
+  "t": "บันทึกฉบับย่อ"
+ },
  "8f6061d86493": {
   "en": "From the author's notes to your screen",
   "t": "จากบันทึกของผู้เขียนสู่หน้าจอของคุณ"
  },
+ "90d4aad0c32e": {
+  "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
+  "t": "<code translate=\"no\">Legacy/Behind The Scenes/</code> บันทึกฉบับเต็มของผู้เขียน"
+ },
+ "92f49b374bb0": {
+  "en": "<code translate=\"no\">/data/castle-mood.html</code> (and one in each language), <code translate=\"no\">/data/castle-mood.json</code> with worked examples",
+  "t": "<code translate=\"no\">/data/castle-mood.html</code> (และมีหนึ่งไฟล์ในแต่ละภาษา) <code translate=\"no\">/data/castle-mood.json</code> พร้อมตัวอย่างที่คำนวณแล้ว"
+ },
+ "935edbe91f7d": {
+  "en": "Pictures",
+  "t": "รูปภาพ"
+ },
+ "939b4cea1167": {
+  "en": "<code translate=\"no\">/data/time-keeper.html</code> (and one in each language), <code translate=\"no\">/data/time-keeper.json</code>",
+  "t": "<code translate=\"no\">/data/time-keeper.html</code> (และมีหนึ่งไฟล์ในแต่ละภาษา) <code translate=\"no\">/data/time-keeper.json</code>"
+ },
+ "946abb5c5eaf": {
+  "en": "from the map file",
+  "t": "จากไฟล์แผนที่"
+ },
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
   "t": "ทุกย่อหน้า หัวข้อ หรือปุ่ม ตั้งชื่อด้วยแฮชของภาษาอังกฤษ"
+ },
+ "9580fcbce0c3": {
+  "en": "Plain text",
+  "t": "ข้อความล้วน"
  },
  "968030ff101e": {
   "en": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28",
@@ -303,9 +623,17 @@
   "en": "Was it public on the old blog, or does it have a Website Description?",
   "t": "เคยเผยแพร่บนบล็อกเก่า หรือมี Website Description ไหม?"
  },
+ "98731459b7f2": {
+  "en": "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, what every pull request runs",
+  "t": "<code translate=\"no\">python tools/build.py --out _site --no-images</code> คือสิ่งที่ทุก pull request รัน"
+ },
  "99229c8771ad": {
   "en": "Translated ahead of time",
   "t": "แปลไว้ล่วงหน้า"
+ },
+ "994dbc6a8c01": {
+  "en": "The service worker",
+  "t": "service worker"
  },
  "99560da1c3d2": {
   "en": "reads them and writes every page",
@@ -318,6 +646,10 @@
  "9b164ce1904f": {
   "en": "Your choices",
   "t": "ตัวเลือกของคุณ"
+ },
+ "9b1ff2c96b99": {
+  "en": "Writes",
+  "t": "เขียน"
  },
  "9babe285a49f": {
   "en": "One lit up",
@@ -335,6 +667,10 @@
   "en": "the switch, the language, game scores, the map's layers",
   "t": "สวิตช์ ภาษา คะแนนเกม เลเยอร์ของแผนที่"
  },
+ "a0fb821bdaf9": {
+  "en": "Purpose",
+  "t": "จุดประสงค์"
+ },
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "พร้อมประโยคของผู้เขียนเองและลิงก์กลับ"
@@ -343,17 +679,49 @@
   "en": "Every date found",
   "t": "ทุกวันที่ที่พบ"
  },
+ "a62071a1e8c5": {
+  "en": "<code translate=\"no\">/llms.txt</code> (the index), <code translate=\"no\">/llms-full.txt</code> (Public) and <code translate=\"no\">/llms-full-bts.txt</code> (everything), also in smaller files by section",
+  "t": "<code translate=\"no\">/llms.txt</code> (ดัชนี) <code translate=\"no\">/llms-full.txt</code> (สาธารณะ) และ <code translate=\"no\">/llms-full-bts.txt</code> (ทั้งหมด) มีเป็นไฟล์เล็กแยกตามส่วนด้วย"
+ },
+ "a69e98e004fd": {
+  "en": "in a browser, or the installed app",
+  "t": "ในเบราว์เซอร์ หรือในแอปที่ติดตั้งไว้"
+ },
  "a6b56d6740f1": {
   "en": "The author's files",
   "t": "ไฟล์ของผู้เขียน"
+ },
+ "a7437500814d": {
+  "en": "A visit",
+  "t": "การเข้าชม"
+ },
+ "a7760a619e01": {
+  "en": "The page from the server",
+  "t": "หน้าจากเซิร์ฟเวอร์"
  },
  "a92045c202a6": {
   "en": "The originals stay as written",
   "t": "ต้นฉบับคงไว้ตามที่เขียน"
  },
+ "ac787d78f368": {
+  "en": "The Gregorian Calendar Comparison sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
+  "t": "ชีต Gregorian Calendar Comparison ของ <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>"
+ },
+ "adac69379a62": {
+  "en": "Code",
+  "t": "โค้ด"
+ },
+ "afcedcc90572": {
+  "en": "No art source files",
+  "t": "ไม่มีไฟล์ต้นทางของงานศิลป์"
+ },
  "b432e84d7b74": {
   "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
   "t": "ทุกอย่างบนเว็บไซต์นี้สร้างจากต้นฉบับของผู้เขียนในรีโพซิทอรี: นิยาย บันทึกตำนานโลก สเปรดชีต และภาพ การบิลด์แปลงสิ่งเหล่านั้นเป็นหน้าเว็บ และ GitHub Pages ส่งออกไปเป็นไฟล์ธรรมดา เบื้องหลังเว็บไซต์ไม่มีฐานข้อมูลและไม่มีโค้ดที่รันบนเซิร์ฟเวอร์"
+ },
+ "b53fc4b43e88": {
+  "en": "The search box looks through an index the build writes, in your browser, so nothing you type is sent anywhere. Every page also has a Markdown copy at its address plus index.md, and llms.txt lists the whole series as plain text, also in smaller files by section for readers that stop partway through a long file. Translated pages that are ready get a Markdown copy in their language too.",
+  "t": "ช่องค้นหาดูในดัชนีที่บิลด์เขียนไว้ภายในเบราว์เซอร์ สิ่งที่พิมพ์จึงไม่ถูกส่งไปไหน ทุกหน้ายังมีสำเนา Markdown ที่ที่อยู่ของหน้านั้นต่อด้วย index.md และ llms.txt แสดงทั้งซีรีส์เป็นข้อความล้วน มีเป็นไฟล์เล็กแยกตามส่วนด้วยสำหรับผู้อ่านที่หยุดกลางทางเมื่อเจอไฟล์ยาว หน้าที่แปลพร้อมแล้วก็มีสำเนา Markdown ในภาษานั้นเช่นกัน"
  },
  "b58d4a22ec44": {
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
@@ -363,13 +731,49 @@
   "en": "Gadgets on other sites",
   "t": "อุปกรณ์บนเว็บไซต์อื่น"
  },
+ "b6fb8ce8683a": {
+  "en": "The full build",
+  "t": "บิลด์เต็ม"
+ },
+ "b701bee0f884": {
+  "en": "Every pull request runs the build, so a broken page shows up before it is merged, not after. Once the author merges, the full build runs with every picture, checks them, and publishes the site. The live numbers for the build you are reading (its commit, its size) are on <a href=\"/debug/\">Stats for nerds</a>.",
+  "t": "ทุก pull request รันบิลด์ หน้าที่พังจึงโผล่ให้เห็นก่อนรวม ไม่ใช่หลังรวม เมื่อผู้เขียนรวมแล้ว บิลด์เต็มจะรันพร้อมรูปภาพทุกรูป ตรวจรูป แล้วเผยแพร่เว็บไซต์ ตัวเลขจริงของบิลด์ที่กำลังอ่านอยู่ (commit และขนาด) อยู่ที่<a href=\"/debug/\">สถิติสำหรับคนเนิร์ด</a>"
+ },
  "b8d3b9b2301e": {
   "en": "Its travel map",
   "t": "แผนที่การเดินทางของมัน"
  },
+ "ba2214a2a655": {
+  "en": "From here to there, with the days and the cost",
+  "t": "จากที่นี่ไปที่นั่น พร้อมจำนวนวันและค่าใช้จ่าย"
+ },
+ "ba43fa6f3ce8": {
+  "en": "Search and plain-text copies",
+  "t": "การค้นหาและสำเนาข้อความล้วน"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "สถานะ"
+ },
+ "bb11a8e3f871": {
+  "en": "Rules",
+  "t": "กฎ"
+ },
+ "bb9cf1418089": {
+  "en": "Policy",
+  "t": "นโยบาย"
+ },
  "bbbb14e2e1c3": {
   "en": "a month and a day, or a year",
   "t": "เดือนกับวัน หรือปี"
+ },
+ "bbd80cf7e2de": {
+  "en": "Build",
+  "t": "บิลด์"
+ },
+ "bd86c88128aa": {
+  "en": "Building and publishing",
+  "t": "การบิลด์และการเผยแพร่"
  },
  "be5410b4fab4": {
   "en": "One map, three projects",
@@ -379,6 +783,10 @@
   "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
   "t": "ชื่อเฉพาะของซีรีส์เขียนตามเสียงในอักษรของแต่ละภาษา ไม่แปล ผู้อ่านจึงออกเสียงได้ ส่วนชื่อที่ประกอบจากคำภาษาอังกฤษธรรมดาจะแปล"
  },
+ "c0c779970ce7": {
+  "en": "<code translate=\"no\">content/world-map.json</code>, never copied",
+  "t": "<code translate=\"no\">content/world-map.json</code> ไม่เคยคัดลอก"
+ },
  "c1e1753cc8d4": {
   "en": "the source",
   "t": "ต้นทาง"
@@ -386,6 +794,14 @@
  "c35864af007c": {
   "en": "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading).",
   "t": "ภาค #5 บอกว่าอารมณ์ของปราสาทพุ่งถึงขีดสุดเมื่อสองสามวันก่อนและไม่ลดลง การค่อยๆ เปลี่ยนจากสัปดาห์หนึ่งไปอีกสัปดาห์ทำให้อารมณ์ไม่ดีอยู่ได้สองสามวัน (การตีความของเรา)"
+ },
+ "c44de2fd31d8": {
+  "en": "A language version is offered to them once a page is 90% translated",
+  "t": "ฉบับภาษาใดจะเสนอให้เครื่องมือค้นหาก็ต่อเมื่อหน้านั้นแปลแล้ว 90%"
+ },
+ "c44eeefcb6ba": {
+  "en": "The author's ruling (#156): no picture keeps a location, and none in Legacy/ is over 2400px on its long side. The checks warn when one does, and never block.",
+  "t": "คำตัดสินของผู้เขียน (#156): ไม่มีรูปใดเก็บตำแหน่ง และไม่มีรูปใดใน Legacy/ ที่ด้านยาวเกิน 2400px การตรวจจะเตือนเมื่อพบ แต่ไม่ขัดขวาง"
  },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",
@@ -399,9 +815,17 @@
   "en": "no cookies, no analytics, no ads",
   "t": "ไม่มีคุกกี้ ไม่มีการวิเคราะห์ ไม่มีโฆษณา"
  },
+ "c7646ca8c7ba": {
+  "en": "The search box",
+  "t": "ช่องค้นหา"
+ },
  "c81bc3cc80d9": {
   "en": "when the first half timehunk begins",
   "t": "เมื่อครึ่ง timehunk แรกเริ่มต้น"
+ },
+ "c8af83fb4c1e": {
+  "en": "Banner",
+  "t": "แบนเนอร์"
  },
  "c8c01815f1a1": {
   "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
@@ -410,6 +834,14 @@
  "c8e0921fc60a": {
   "en": "the Good Mood Inn is shut",
   "t": "โรงเตี๊ยมอารมณ์ดีปิด"
+ },
+ "c9698906ef77": {
+  "en": "Quick check",
+  "t": "การตรวจแบบเร็ว"
+ },
+ "cd70703df30d": {
+  "en": "AI tools",
+  "t": "เครื่องมือ AI"
  },
  "ce071ebc13aa": {
   "en": "cookies, analytics and ads",
@@ -422,6 +854,10 @@
  "cf01481f626d": {
   "en": "Privacy",
   "t": "ความเป็นส่วนตัว"
+ },
+ "cf7d56d3866b": {
+  "en": "the build without pictures, plus the photo and art file checks",
+  "t": "บิลด์ที่ไม่มีรูปภาพ พร้อมการตรวจรูปถ่ายและไฟล์งานศิลป์"
  },
  "d07e4a7f056e": {
   "en": "The same page",
@@ -443,6 +879,10 @@
   "en": "on Deovandski.com, Sinoi the Fisherman or Vraki West March",
   "t": "บน Deovandski.com, Sinoi the Fisherman หรือวรากีเวสต์มาร์ช"
  },
+ "d3fa55ef49a2": {
+  "en": "<code translate=\"no\">content/tech-specs.json</code>, built into this page by <code translate=\"no\">tools/tech_specs.py</code>",
+  "t": "<code translate=\"no\">content/tech-specs.json</code> สร้างเป็นหน้านี้โดย <code translate=\"no\">tools/tech_specs.py</code>"
+ },
  "d4231bb27ecd": {
   "en": "The Interactive World Map",
   "t": "แผนที่โลกแบบโต้ตอบ"
@@ -455,9 +895,25 @@
   "en": "draws the layers and works out the Hash bands",
   "t": "วาดเลเยอร์และคำนวณแถบแฮช"
  },
+ "d67b2857ae70": {
+  "en": "Which view you chose, in this browser only",
+  "t": "มุมมองที่เลือก เฉพาะในเบราว์เซอร์นี้"
+ },
  "d783b5281af7": {
   "en": "the build runs on every change",
   "t": "บิลด์ทำงานทุกครั้งที่มีการเปลี่ยนแปลง"
+ },
+ "d90cccc3496b": {
+  "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"app\"</code> ใน <code translate=\"no\">content/site.json</code>"
+ },
+ "dcb1e81df656": {
+  "en": "<code translate=\"no\">content/travel.json</code>, stated in the World Lore's Economy › Travel",
+  "t": "<code translate=\"no\">content/travel.json</code> ระบุไว้ในเศรษฐกิจ › การเดินทาง ของตำนานโลก"
+ },
+ "dce145d23a52": {
+  "en": "with every picture",
+  "t": "พร้อมรูปภาพทุกรูป"
  },
  "de46e9a3f08b": {
   "en": "One tag on another site",
@@ -467,13 +923,61 @@
   "en": "gadgets other sites can use",
   "t": "อุปกรณ์ที่เว็บไซต์อื่นใช้ได้"
  },
+ "dece89b2a8ce": {
+  "en": "<code translate=\"no\">\"saves\"</code> in <code translate=\"no\">content/site.json</code>; the build stops if one isn't in the policy",
+  "t": "<code translate=\"no\">\"saves\"</code> ใน <code translate=\"no\">content/site.json</code> บิลด์จะหยุดหากมีคีย์ใดไม่อยู่ในนโยบาย"
+ },
+ "e19e268f267b": {
+  "en": "Online first, text copies offline",
+  "t": "ออนไลน์ก่อน สำเนาข้อความเมื่อออฟไลน์"
+ },
  "e1ce7804b181": {
   "en": "Never invented",
   "t": "ไม่แต่งขึ้นเอง"
  },
+ "e3b33f3c31af": {
+  "en": "Left out",
+  "t": "สิ่งที่ไม่รวม"
+ },
  "e4dd65ffb7e6": {
   "en": "each week of five days gets a fixed value from its number",
   "t": "แต่ละสัปดาห์ห้าวันได้ค่าคงที่จากหมายเลขของมัน"
+ },
+ "e4e13dd2bad8": {
+  "en": "<code translate=\"no\">\"time_keeper\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"time_keeper\"</code> ใน <code translate=\"no\">content/site.json</code>"
+ },
+ "e5e429bcc9c2": {
+  "en": "Data",
+  "t": "ข้อมูล"
+ },
+ "e78d414fe8df": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "แผนที่โลกแบบโต้ตอบ ตัววางแผนการเดินทาง เครื่องบอกเวลา และอารมณ์ปราสาทวันนี้ เผยแพร่ใต้ /data/ พร้อมหน้าตัวอย่างเปล่าของแต่ละชิ้น โดยเครื่องบอกเวลาและอารมณ์ปราสาทมีครบทุกภาษา เว็บไซต์อื่นโหลดสคริปต์กับสไตล์แล้วเขียนแท็กเดียว ก็ได้อุปกรณ์เดียวกัน"
+ },
+ "e7f0c83eb9f9": {
+  "en": "The trip",
+  "t": "การเดินทาง"
+ },
+ "e8123723fc7c": {
+  "en": "<code translate=\"no\">content/bts/</code> (#103), labelled as AI-assisted, with the original notes behind a toggle",
+  "t": "<code translate=\"no\">content/bts/</code> (#103) มีป้ายบอกว่า AI ช่วย โดยบันทึกต้นฉบับอยู่หลังปุ่มสลับ"
+ },
+ "e848047cf31f": {
+  "en": "the home page and the pages you opened, without pictures",
+  "t": "หน้าแรกและหน้าที่เคยเปิด ไม่มีรูปภาพ"
+ },
+ "ecc00cc35db9": {
+  "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
+  "t": "<code translate=\"no\">Legacy/Public/</code> บล็อกเก่า และทุกรายการที่มีคำอธิบายสำหรับเว็บไซต์"
+ },
+ "ed04f0b494f8": {
+  "en": "<code translate=\"no\">\"castle_mood\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"castle_mood\"</code> ใน <code translate=\"no\">content/site.json</code>"
+ },
+ "ed85a9712f07": {
+  "en": "The build, the published site, its data files and every gadget on it. The story and the lore themselves are in the novels and the <a href=\"/lore/\">World Lore</a>.",
+  "t": "บิลด์ เว็บไซต์ที่เผยแพร่ ไฟล์ข้อมูล และอุปกรณ์ทุกชิ้นบนเว็บ ส่วนเรื่องราวและตำนานเองอยู่ในนิยายและ<a href=\"/lore/\">ตำนานโลก</a>"
  },
  "ed9e45a6370f": {
   "en": "by Claude, in batches",
@@ -487,9 +991,21 @@
   "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
   "t": "เว็บไซต์เก็บตัวเลือกไม่กี่อย่างไว้ในเบราว์เซอร์ของคุณ และสำเนาของหน้าที่คุณเปิดเพื่อให้ใช้งานออฟไลน์ได้ นอกนั้นไม่มีอะไรอีก GitHub ซึ่งโฮสต์เว็บไซต์ เห็นที่อยู่ IP ของคุณเมื่อส่งหน้าเว็บให้คุณ อุปกรณ์ต่างๆ อ่านนาฬิกาหรือวันที่ของอุปกรณ์คุณและไม่บันทึกอะไร ทุกคีย์ที่เว็บไซต์บันทึกมีชื่ออยู่ใน<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">นโยบายความเป็นส่วนตัว</a> และถ้ามีคีย์ใดไม่อยู่ในนั้น การบิลด์จะหยุด"
  },
+ "effaa5d43f1c": {
+  "en": "The Story Chronology workbook, the Characters' birthdays, the docs named in <code translate=\"no\">\"calendar\"</code> in <code translate=\"no\">content/site.json</code>, and the novels",
+  "t": "สมุดงานลำดับเหตุการณ์ของเรื่อง วันเกิดของตัวละคร เอกสารที่ระบุใน <code translate=\"no\">\"calendar\"</code> ใน <code translate=\"no\">content/site.json</code> และนิยาย"
+ },
  "f010a59eb667": {
   "en": "What stays on your device",
   "t": "สิ่งที่อยู่บนอุปกรณ์ของคุณ"
+ },
+ "f1292378312f": {
+  "en": "by the author",
+  "t": "โดยผู้เขียน"
+ },
+ "f1db76926814": {
+  "en": "<code translate=\"no\">tools/build.py</code>, in Python",
+  "t": "<code translate=\"no\">tools/build.py</code> เขียนด้วย Python"
  },
  "f2a5877d8cd0": {
   "en": "4 or 5",
@@ -498,6 +1014,10 @@
  "f33cea5d9e28": {
   "en": "Where the calendar's dates come from",
   "t": "วันที่ในปฏิทินมาจากไหน"
+ },
+ "f500f3c233da": {
+  "en": "The travel planner",
+  "t": "ตัววางแผนการเดินทาง"
  },
  "f594f30ef172": {
   "en": "Your browser's local storage",
@@ -510,6 +1030,38 @@
  "f7148a1c3c78": {
   "en": "From today's date to the castle's mood",
   "t": "จากวันที่วันนี้สู่อารมณ์ของปราสาท"
+ },
+ "f9eaf74682f9": {
+  "en": "<code translate=\"no\">/data/search.json</code>, read by <code translate=\"no\">site/js/app.js</code> in your browser",
+  "t": "<code translate=\"no\">/data/search.json</code> อ่านโดย <code translate=\"no\">site/js/app.js</code> ในเบราว์เซอร์ของผู้อ่าน"
+ },
+ "fae0ac4a63da": {
+  "en": "fares, ways to travel, nights, food and crossing fees",
+  "t": "ค่าโดยสาร วิธีเดินทาง คืนพัก อาหาร และค่าข้าม"
+ },
+ "fbee97d9117b": {
+  "en": "its days and its cost, drawn on the map",
+  "t": "จำนวนวันและค่าใช้จ่าย วาดบนแผนที่"
+ },
+ "fcf58c67deef": {
+  "en": "GitHub Pages, with no database and no code running on a server",
+  "t": "GitHub Pages ไม่มีฐานข้อมูลและไม่มีโค้ดทำงานบนเซิร์ฟเวอร์"
+ },
+ "fd3ffd4eccca": {
+  "en": "Online?",
+  "t": "ออนไลน์อยู่ไหม"
+ },
+ "fdcea16782a3": {
+  "en": "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget",
+  "t": "<code translate=\"no\">/data/*-example.html</code> หน้าเปล่าหนึ่งหน้าต่ออุปกรณ์หนึ่งชิ้น"
+ },
+ "ff80d55f8c0c": {
+  "en": "Full build",
+  "t": "บิลด์เต็ม"
+ },
+ "ff881587ec8c": {
+  "en": "Describes how the website and its tools work, and why they work that way.",
+  "t": "อธิบายว่าเว็บไซต์และเครื่องมือของมันทำงานอย่างไร และทำไมจึงทำงานแบบนั้น"
  },
  "ff8e6b923496": {
   "en": "A World Lore note",

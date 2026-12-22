@@ -15,6 +15,10 @@
   "en": "<strong>Where it comes from:</strong> mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).",
   "t": "<strong>산지:</strong> 플랫랜드 시부터 블러드 시까지, 산속 깊은 곳(지하 1km쯤)에서 캔다."
  },
+ "01c008f2a396": {
+  "en": "Fares by the Circle",
+  "t": "서클당 운임"
+ },
  "022aabbee753": {
   "en": "Vraki UOMs",
   "t": "브라키 단위"
@@ -38,6 +42,10 @@
  "0d5c49323965": {
   "en": "~3,300 km",
   "t": "~3,300km"
+ },
+ "0de820395fe6": {
+  "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
+  "t": "걷는 사람은 운임을 내지 않지만, 육지에서는 서클 하나 걸러 하룻밤이 더 걸립니다. 물을 건널 때는 합승 배를 그 운임으로 탑니다."
  },
  "0f217179940c": {
   "en": "Region",
@@ -79,6 +87,14 @@
   "en": "~2,000 km",
   "t": "~2,000km"
  },
+ "2282d7efe334": {
+  "en": "The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's.",
+  "t": "길가 여관은 세계관에 이름이 나오는 곳들입니다. 품질이 더 좋은 곳은 몇 군데뿐이고, 도시의 여관보다 조금 더 비쌉니다."
+ },
+ "2402fd8aa77c": {
+  "en": "A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights.",
+  "t": "여행은 길의 서클로 셉니다. 서클 하나가 하루치 길이자 길 위의 하룻밤입니다. 포웨이에서 산비까지는 서클 6개이므로 6일 6박입니다."
+ },
  "26287b561096": {
   "en": "Economy &amp; Units",
   "t": "경제와 단위"
@@ -95,9 +111,25 @@
   "en": "Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier VI apprentice or 52,560 for a Tier VI master. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Salary Calculator).",
   "t": "1년(73주)이면 I등급은 3,504펄, VI등급 견습은 최대 35,040펄, VI등급 장인은 52,560펄이다. <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">경제 스프레드시트</a>(급여 계산기) 참조."
  },
+ "2997fcb96def": {
+  "en": "The Shared Wagon is the kingdom's public transport on the roads, with stops along the way; out on the water it is the Shared Boat. It is the plain fare.",
+  "t": "합승 마차는 길 위를 다니는 왕국의 대중교통이고, 도중에 정류장이 있습니다. 물 위에서는 합승 배가 됩니다. 이것이 기본 운임입니다."
+ },
  "2a32ad9fccf0": {
   "en": "Freeish and Gandew regions",
   "t": "프리이시 지역과 간듀 지역"
+ },
+ "2b7c8c465bac": {
+  "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
+  "t": "워터폴의 엘리베이터 값은 윗도시(톨레리데메와 윙가레스트로 가는 길)와 아랫도시(산비와 크루로로 가는 길) 사이를 오가는 여행이 냅니다. 1인당 20펄입니다. 걷는 사람은 대신 절벽 길로 가며, 무료지만 더 느립니다. 올라가는 데 4시간쯤, 내려가는 데 2시간 반쯤 걸립니다."
+ },
+ "303d5a27fd8f": {
+  "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
+  "t": "두 길이 서클을 함께 쓰는 곳에서는, 하루가 줄어든다면 여행자가 도시에 들어가지 않고 그 자리에서 다른 길로 갈아탈 수 있습니다."
+ },
+ "33a8522b7dab": {
+  "en": "Off the roads, a traveller makes about 30 Km a day, for free and sleeping outside. A place within 45 Km of a road circle counts as on the road.",
+  "t": "길 밖에서는 여행자가 하루에 30 km쯤 가며, 돈은 들지 않고 한데서 잡니다. 길의 서클에서 45 km 안에 있는 곳은 길 위에 있는 것으로 칩니다."
  },
  "33e4a381fa43": {
   "en": "<strong>Size:</strong> slightly bigger than a fingernail, about 2 cm across.",
@@ -107,9 +139,17 @@
   "en": "~3,000 km",
   "t": "~3,000km"
  },
+ "38119de1c436": {
+  "en": "Off the Roads",
+  "t": "길 밖"
+ },
  "392c485a6389": {
   "en": "~1,000 km",
   "t": "~1,000km"
+ },
+ "3e6714334da5": {
+  "en": "Ways to Travel",
+  "t": "여행 수단"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -130,6 +170,14 @@
  "467122e96ae1": {
   "en": "Aquamarine ball: a light-blue faceted coin-like disc with golden swirling arms.",
   "t": "아쿠아마린 볼: 금색 소용돌이 팔이 달린 하늘색 다면 동전 모양 원반."
+ },
+ "479e7512f3cd": {
+  "en": "Days on the Road",
+  "t": "길 위의 날들"
+ },
+ "480f7c15fd0d": {
+  "en": "Food on the Road",
+  "t": "길 위의 음식"
  },
  "484b801fd210": {
   "en": "<strong>Hardness:</strong> 7.5 to 8",
@@ -159,6 +207,18 @@
   "en": "Sapphire",
   "t": "사파이어"
  },
+ "5487e59e83cb": {
+  "en": "A Private Wagon comes with an escort.",
+  "t": "전용 마차에는 호위가 딸려 옵니다."
+ },
+ "54c760186178": {
+  "en": "17 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "이 페이지의 항목 17개는 <button class=\"linklike\" data-go-bts>비하인드</button>에서만 볼 수 있습니다."
+ },
+ "57932c521d17": {
+  "en": "Walking is free, but slower, and more trouble finds you on the way.",
+  "t": "걷기는 무료지만 더 느리고, 도중에 더 많은 말썽을 만납니다."
+ },
  "59eb58190849": {
   "en": "Gandew and Sanbi regions",
   "t": "간듀 지역과 산비 지역"
@@ -170,6 +230,14 @@
  "6100b9b6618a": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
   "t": "<strong>살 수 있는 것:</strong> 맞춤 제작 갑옷과 무기, 또는 대체로 좋은 장비. 어린 길들인 에구아. 다 자란 길들인 빅 윙가. 경호가 잘 붙은 안전한 여행. 더 고급 호텔. 기초 교육. 대개 금이나 귀금속 장식이 들어간 고급 옷. V~VIII등급 영혼 에너지. 누군가에게는 평생 모은 돈 전부다."
+ },
+ "615ec5974402": {
+  "en": "Ferries and Elevators",
+  "t": "나룻배와 엘리베이터"
+ },
+ "61f4d0a8544a": {
+  "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
+  "t": "펄 등급 여관의 하룻밤은 10펄이고, 더 좋은 등급은 애머시스트 하나, 아쿠아마린 하나, 또는 사파이어 하나입니다. 길 위에서는 더 좋은 여관이 도시 값의 1.5배입니다."
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -219,6 +287,10 @@
   "en": "Balls Currency",
   "t": "볼 화폐"
  },
+ "7b165f17c95e": {
+  "en": "A Private Wagon, or a Private Boat on the water, costs 1.6 times the Shared Wagon's fare per traveller, plus 8 Pearls a circle for the party's escort, and has a bunk every night.",
+  "t": "전용 마차, 물 위에서는 전용 배의 값은 여행자 한 명당 합승 마차 운임의 1.6배이고, 여기에 일행의 호위비로 서클당 8펄이 붙으며, 매일 밤 침상이 있습니다."
+ },
  "7baec53c6c26": {
   "en": "Gandew and Tolerideme regions",
   "t": "간듀 지역과 톨레리데메 지역"
@@ -230,6 +302,10 @@
  "7e8548c30fef": {
   "en": "Economy",
   "t": "경제"
+ },
+ "7e9451d10c9a": {
+  "en": "Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle.",
+  "t": "자기 에구아를 탈 때, 어린 에구아를 탄 사람은 운임의 절반을 내고 다 자란 에구아를 탄 사람은 내지 않습니다. 타고 가는 길에 고용하는 호위는 서클당 8펄입니다."
  },
  "7f5bd97d3d97": {
   "en": "Balls are the standardized currency as determined by the Prosperity Treaty. Each ball is about the size of a marble and is encrusted by the golden circular metallic decoration that protects the mineral inside and makes it harder to counterfeit or tamper with.",
@@ -263,6 +339,10 @@
   "en": "<strong>Worth:</strong> the lowest ball; the others are counted in Pearls.",
   "t": "<strong>가치:</strong> 가장 낮은 볼. 다른 볼은 펄로 센다."
  },
+ "97ded7a9545b": {
+  "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
+  "t": "왕국 노선은 왕국과 왕국을 잇는 길입니다. 포웨이에서 산비, 산비에서 워터폴, 워터폴에서 톨레리데메, 포웨이에서 플랫랜드(간듀로 가는 길 중 플랫랜드까지), 포웨이에서 델타크로스, 그리고 델타크로스에서 프리이시입니다."
+ },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
   "t": "펄을 50개 모으면 애머시스트 하나로 바꿀 수 있다. 포웨이의 그 허접한 인쇄기들이 제대로 돌아가면 어떤 책은 애머시스트 하나면 살 수 있지만, 대부분의 사람들은 애머시스트를 포스트 등불 같은 생활용품이나 길들인 윙가 같은 살아 있는 동물을 사거나 집세를 내는 데 쓴다. 애머시스트 몇 개면 살 수 있는 옷도 있지만, 보지(아니면 자지) 자석이 될 거라고는 기대하지 마. 아부는 건너뛰고 맥주 몇 잔 마신 뒤 그냥 사창가에 가서, 뭘 쑤셔 넣는지 혹은 뭐에 쑤셔지는지 크게 신경 쓰지 않아도 된다. 볼을 다른 데 쓰고 싶다면 나리 젤, 나리석, 아니면 더 좋은 숙소를 사라!"
@@ -279,6 +359,10 @@
   "en": "Domar Carbey, Wood People and Wingas",
   "t": "도마르 카베이, 우드 피플, 윙가"
  },
+ "ab54cd9fa76a": {
+  "en": "There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck.",
+  "t": "육지의 모든 길에는 길가에 모닥불이 있고 누구나 무료로 쓸 수 있습니다. 물 위에서는 여행자가 갑판에서 잡니다."
+ },
  "af2c8b7ef70a": {
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "펄 볼: 금색 소용돌이 팔이 달린 옅은 크림색 동전 모양 원반."
@@ -286,6 +370,10 @@
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "펄"
+ },
+ "b575857d9629": {
+  "en": "A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike.",
+  "t": "길 위의 자리는 서클마다, 여행자마다 값을 냅니다. 왕국 노선은 서클당 3펄, 그 밖에는 모두 서클당 5펄이며, 육로든 배든 같습니다."
  },
  "b59f457aba63": {
   "en": "Sanbi, fish-related products, etc.",
@@ -335,6 +423,10 @@
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
   "t": "<strong>상품 운송.</strong> 운송비는 kg당 대략 1펄인데, I등급(싼) 상품은 120km마다, II등급(흔한) 상품은 84km마다, III등급(비싼) 상품은 58.8km마다, IV등급(귀족) 상품은 29.4km마다 든다."
  },
+ "dd623b586811": {
+  "en": "The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person per passage, and 15 Pearls a wagon per passage on a Private Wagon. The Shared Wagon's own crossing is in its fare.",
+  "t": "델타크로스 나룻배 값은 델타크로스에서 강을 건너는 여행이 냅니다. 북쪽 기슭의 길(포웨이와 미날라 방면)과 남쪽 기슭의 길(프리이시와 트라이앵글 방면) 사이를 한 번 건널 때마다 1인당 2펄이고, 전용 마차로 가면 한 번 건널 때마다 마차 한 대에 15펄입니다. 합승 마차 자체가 건너는 값은 운임에 들어 있습니다."
+ },
  "dedff028b5cd": {
   "en": "<strong>Where it comes from:</strong> fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.",
   "t": "<strong>산지:</strong> 처음에는 산비의 어부들이 모았지만, 크루로가 나타난 뒤로는 거의 공짜 노동이라 그들의 일이 됐다."
@@ -371,6 +463,10 @@
   "en": "Mainly exports",
   "t": "주요 수출품"
  },
+ "e99a0b6d296c": {
+  "en": "Food on the road comes to about 3 Pearls a day per traveller.",
+  "t": "길 위의 음식은 여행자 한 명당 하루에 3펄쯤 듭니다."
+ },
  "eb60618ad04c": {
   "en": "Sigil Rings",
   "t": "시질 링"
@@ -378,6 +474,10 @@
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "엄청난 양의 식물과 동물"
+ },
+ "ef605cae7ef9": {
+  "en": "An Egua often travels on boats with people. Keeping one costs about a Pearl a day.",
+  "t": "에구아는 사람들과 함께 배를 타고 여행하는 일이 많습니다. 한 마리를 돌보는 데 하루에 1펄쯤 듭니다."
  },
  "f0d211264deb": {
   "en": "Apprentice, per hour",
@@ -390,6 +490,10 @@
  "f2ddf5a1dc47": {
   "en": "Pay in Pearls, by Profession Tier:",
   "t": "직업 등급별 급여(펄):"
+ },
+ "f3c4d2cb62aa": {
+  "en": "Nights on the Road",
+  "t": "길 위의 밤"
  },
  "fb18d7612151": {
   "en": "Apprentice, per day",

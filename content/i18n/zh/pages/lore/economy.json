@@ -15,6 +15,10 @@
   "en": "<strong>Where it comes from:</strong> mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).",
   "t": "<strong>产地：</strong>从弗拉特兰城到布拉德城一带，在山的深处开采（地下约 1 公里）。"
  },
+ "01c008f2a396": {
+  "en": "Fares by the Circle",
+  "t": "按圆圈计的车费"
+ },
  "022aabbee753": {
   "en": "Vraki UOMs",
   "t": "弗拉基计量单位"
@@ -38,6 +42,10 @@
  "0d5c49323965": {
   "en": "~3,300 km",
   "t": "~3,300 公里"
+ },
+ "0de820395fe6": {
+  "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
+  "t": "步行者不付车费，但在陆地上每隔一个圆圈要多花一晚。过水时，步行者按船费乘共享船。"
  },
  "0f217179940c": {
   "en": "Region",
@@ -79,6 +87,14 @@
   "en": "~2,000 km",
   "t": "~2,000 公里"
  },
+ "2282d7efe334": {
+  "en": "The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's.",
+  "t": "路边旅馆就是世界观里点名的那些。只有少数品质较高，而且比城里的贵一点。"
+ },
+ "2402fd8aa77c": {
+  "en": "A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights.",
+  "t": "旅程按道路圆圈计算：每个圆圈是一天的路程和路上的一晚。福威至桑比有 6 个圆圈，就是 6 天 6 晚。"
+ },
  "26287b561096": {
   "en": "Economy &amp; Units",
   "t": "经济与单位"
@@ -95,9 +111,25 @@
   "en": "Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier VI apprentice or 52,560 for a Tier VI master. See the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Salary Calculator).",
   "t": "按一年（73 周）算，I 级是 3,504 颗珀尔，最高到 VI 级学徒的 35,040 颗或 VI 级大师的 52,560 颗。见<a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">经济电子表格</a>（工资计算器）。"
  },
+ "2997fcb96def": {
+  "en": "The Shared Wagon is the kingdom's public transport on the roads, with stops along the way; out on the water it is the Shared Boat. It is the plain fare.",
+  "t": "共享马车是王国在道路上的公共交通，沿途有站点；到了水上就是共享船。它收普通车费。"
+ },
  "2a32ad9fccf0": {
   "en": "Freeish and Gandew regions",
   "t": "弗里伊什和甘杜地区"
+ },
+ "2b7c8c465bac": {
+  "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
+  "t": "往返于上城（通往托勒里德梅和温加雷斯特的道路）与下城（通往桑比和克鲁罗的道路）之间的旅程要付沃特福尔的升降机费：每人 20 珀尔。步行者改走克利夫沃克，免费但更慢：上行约 4 小时，下行两个半小时。"
+ },
+ "303d5a27fd8f": {
+  "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
+  "t": "两条道路共用圆圈时，如果能省下一天，旅人可以在那里从一条换到另一条，不必进城。"
+ },
+ "33a8522b7dab": {
+  "en": "Off the roads, a traveller makes about 30 Km a day, for free and sleeping outside. A place within 45 Km of a road circle counts as on the road.",
+  "t": "离开道路时，旅人一天大约走 30 公里，不花钱，露宿野外。离道路圆圈 45 公里以内的地点算作在路上。"
  },
  "33e4a381fa43": {
   "en": "<strong>Size:</strong> slightly bigger than a fingernail, about 2 cm across.",
@@ -107,9 +139,17 @@
   "en": "~3,000 km",
   "t": "~3,000 公里"
  },
+ "38119de1c436": {
+  "en": "Off the Roads",
+  "t": "离开道路"
+ },
  "392c485a6389": {
   "en": "~1,000 km",
   "t": "~1,000 公里"
+ },
+ "3e6714334da5": {
+  "en": "Ways to Travel",
+  "t": "旅行方式"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -130,6 +170,14 @@
  "467122e96ae1": {
   "en": "Aquamarine ball: a light-blue faceted coin-like disc with golden swirling arms.",
   "t": "阿夸马林球：一个浅蓝色、带切面的硬币状圆盘，带有金色的旋涡状臂。"
+ },
+ "479e7512f3cd": {
+  "en": "Days on the Road",
+  "t": "路上的天数"
+ },
+ "480f7c15fd0d": {
+  "en": "Food on the Road",
+  "t": "路上的食物"
  },
  "484b801fd210": {
   "en": "<strong>Hardness:</strong> 7.5 to 8",
@@ -159,6 +207,18 @@
   "en": "Sapphire",
   "t": "萨菲尔"
  },
+ "5487e59e83cb": {
+  "en": "A Private Wagon comes with an escort.",
+  "t": "私人马车带有护卫。"
+ },
+ "54c760186178": {
+  "en": "17 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "本页另有 17 个条目仅在<button class=\"linklike\" data-go-bts>幕后</button>中提供。"
+ },
+ "57932c521d17": {
+  "en": "Walking is free, but slower, and more trouble finds you on the way.",
+  "t": "步行免费，但更慢，路上找上你的麻烦也更多。"
+ },
  "59eb58190849": {
   "en": "Gandew and Sanbi regions",
   "t": "甘杜和桑比地区"
@@ -170,6 +230,14 @@
  "6100b9b6618a": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
   "t": "<strong>能买什么：</strong>定制的盔甲和武器，或者总体上好的装备；一头年幼的驯服埃瓜；一只成年的驯服大温加；保护周全、有人护卫的旅行；更高档的酒店；基础教育；高档服装，通常带有金子或贵金属的装饰；V 到 VIII 级的灵魂能量。对有些人来说，这就是他们一辈子的积蓄。"
+ },
+ "615ec5974402": {
+  "en": "Ferries and Elevators",
+  "t": "渡船和升降机"
+ },
+ "61f4d0a8544a": {
+  "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
+  "t": "在珀尔档的旅馆住一晚要 10 珀尔；更好的档次要一枚阿米西斯特、一枚阿夸马林或一枚萨菲尔。在路上，较好的旅馆是城里价格的 1.5 倍。"
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -219,6 +287,10 @@
   "en": "Balls Currency",
   "t": "球货币"
  },
+ "7b165f17c95e": {
+  "en": "A Private Wagon, or a Private Boat on the water, costs 1.6 times the Shared Wagon's fare per traveller, plus 8 Pearls a circle for the party's escort, and has a bunk every night.",
+  "t": "私人马车，或水上的私人船，每位旅人的费用是共享马车车费的 1.6 倍，另加整队护卫每个圆圈 8 珀尔，并且每晚都有铺位。"
+ },
  "7baec53c6c26": {
   "en": "Gandew and Tolerideme regions",
   "t": "甘杜和托勒里德梅地区"
@@ -230,6 +302,10 @@
  "7e8548c30fef": {
   "en": "Economy",
   "t": "经济"
+ },
+ "7e9451d10c9a": {
+  "en": "Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle.",
+  "t": "骑自己的埃瓜时，骑幼年埃瓜的人付一半车费，骑成年埃瓜的人不用付。为骑行雇的护卫是每个圆圈 8 珀尔。"
  },
  "7f5bd97d3d97": {
   "en": "Balls are the standardized currency as determined by the Prosperity Treaty. Each ball is about the size of a marble and is encrusted by the golden circular metallic decoration that protects the mineral inside and makes it harder to counterfeit or tamper with.",
@@ -263,6 +339,10 @@
   "en": "<strong>Worth:</strong> the lowest ball; the others are counted in Pearls.",
   "t": "<strong>价值：</strong>最低的球；其他的球都用珀尔来计算。"
  },
+ "97ded7a9545b": {
+  "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
+  "t": "王国路线是各王国之间的道路：福威至桑比、桑比至沃特福尔、沃特福尔至托勒里德梅、福威至弗拉特兰（甘杜的道路到弗拉特兰为止）、福威至德尔塔克罗斯，以及德尔塔克罗斯至弗里伊什。"
+ },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
   "t": "如果你攒够五十颗珀尔，就可以换一颗阿米西斯特。如果福威那些破烂印刷机运转正常，有些书最低只要一颗阿米西斯特，但大多数人会用阿米西斯特买家居用品，比如福斯特灯，或者活的动物，比如一只驯服的温加，或者用来付房租。有些衣服花几颗阿米西斯特就能买到，但别指望它们能吸引小穴（或者小鸡鸡）。你也可以省掉那些甜言蜜语，喝几杯啤酒后直接去妓院，不必太在意你塞进去的是什么、或者被什么塞进来。如果你想把球花在别的东西上，那就买些纳里凝胶、纳里石，或者更好的住处！"
@@ -279,6 +359,10 @@
   "en": "Domar Carbey, Wood People and Wingas",
   "t": "多马尔卡贝、伍德皮普尔和温加"
  },
+ "ab54cd9fa76a": {
+  "en": "There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck.",
+  "t": "陆地上的每条道路沿途都有篝火，任何人都可免费使用；在水上，旅人睡在甲板上。"
+ },
  "af2c8b7ef70a": {
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "珀尔球：一个淡奶油色的硬币状圆盘，带有金色的旋涡状臂。"
@@ -286,6 +370,10 @@
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "珀尔"
+ },
+ "b575857d9629": {
+  "en": "A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike.",
+  "t": "路上的座位按圆圈向每位旅人收费：王国路线每个圆圈 3 珀尔，其他路线每个圆圈 5 珀尔，陆路和水路都一样。"
  },
  "b59f457aba63": {
   "en": "Sanbi, fish-related products, etc.",
@@ -335,6 +423,10 @@
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
   "t": "<strong>运输货物。</strong>I 级（便宜）货物每 120 公里每公斤的运费约 1 颗珀尔，II 级（普通）是 84 公里，III 级（昂贵）是 58.8 公里，IV 级（贵族）是 29.4 公里。"
  },
+ "dd623b586811": {
+  "en": "The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person per passage, and 15 Pearls a wagon per passage on a Private Wagon. The Shared Wagon's own crossing is in its fare.",
+  "t": "在德尔塔克罗斯过河的旅程要付德尔塔克罗斯的渡船费，也就是在北岸的道路（通往福威和米纳拉）与南岸的道路（通往弗里伊什和特赖安格尔）之间过河：每人每次 2 珀尔，乘私人马车时每辆马车每次另付 15 珀尔。共享马车自己的过河费已含在车费里。"
+ },
  "dedff028b5cd": {
   "en": "<strong>Where it comes from:</strong> fishermen from Sanbi gathered them at first, but once the Cruros showed up, it became their task, since it was close to free labor.",
   "t": "<strong>产地：</strong>起初是桑比的渔民采集，但克鲁罗出现后，这就成了它们的活儿，因为几乎是免费劳动力。"
@@ -371,6 +463,10 @@
   "en": "Mainly exports",
   "t": "主要出口"
  },
+ "e99a0b6d296c": {
+  "en": "Food on the road comes to about 3 Pearls a day per traveller.",
+  "t": "路上的食物每位旅人每天大约 3 珀尔。"
+ },
  "eb60618ad04c": {
   "en": "Sigil Rings",
   "t": "印戒"
@@ -378,6 +474,10 @@
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "大量的植物和动物"
+ },
+ "ef605cae7ef9": {
+  "en": "An Egua often travels on boats with people. Keeping one costs about a Pearl a day.",
+  "t": "埃瓜常常和人一起乘船旅行。养一只每天大约要 1 珀尔。"
  },
  "f0d211264deb": {
   "en": "Apprentice, per hour",
@@ -390,6 +490,10 @@
  "f2ddf5a1dc47": {
   "en": "Pay in Pearls, by Profession Tier:",
   "t": "按职业等级计算的珀尔报酬："
+ },
+ "f3c4d2cb62aa": {
+  "en": "Nights on the Road",
+  "t": "路上过夜"
  },
  "fb18d7612151": {
   "en": "Apprentice, per day",

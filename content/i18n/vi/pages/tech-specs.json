@@ -23,21 +23,65 @@
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "Story Chronology, ngày sinh, lore và tiểu thuyết"
  },
+ "04f132f276bf": {
+  "en": "A pull request",
+  "t": "Một pull request"
+ },
+ "0553f187bd07": {
+  "en": "Your layers (which are on, their order and how see-through), in this browser only",
+  "t": "Các lớp của bạn (lớp nào đang bật, thứ tự và độ trong suốt của chúng), chỉ trong trình duyệt này"
+ },
+ "077414246f60": {
+  "en": "The planner above the Interactive World Map works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed.",
+  "t": "Công cụ phía trên Bản đồ thế giới tương tác tính một chuyến đi từ bất cứ đâu tới bất cứ đâu: số ngày và chi phí, mỗi khoản phí qua sông nước hiện trên một dòng riêng. Các quy tắc là những con số trong một tệp duy nhất, và Thế giới quan nêu cùng các quy tắc đó bằng lời. Con số nào tác giả chưa quyết định thì được đánh dấu là Đề xuất."
+ },
  "094090718404": {
   "en": "Choice: ",
   "t": "Lựa chọn:"
+ },
+ "0a463b4cdae6": {
+  "en": "Technical specification",
+  "t": "Đặc tả kỹ thuật"
  },
  "0ab1dd8aab17": {
   "en": "The Vraki date",
   "t": "Ngày Vraki"
  },
+ "0b4fc2f97783": {
+  "en": "Stats for nerds and the 404 page",
+  "t": "Thống kê cho dân kỹ thuật và trang 404"
+ },
  "0ca934e4b7af": {
   "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
   "t": "<code translate=\"no\">h</code> là một mã băm 32 bit cố định của số thứ tự tuần, quy về khoảng từ 0 đến 1. Các bước giống nhau có trong bản build và trong script của tấm biển, và <a href=\"/data/castle-mood.json\">castle-mood.json</a> chứa chúng cùng các ví dụ đã tính sẵn, để một trò chơi có thể hiện cùng tâm trạng."
  },
+ "0d8a7046c8d3": {
+  "en": "Store",
+  "t": "Nơi chứa"
+ },
+ "0e02c95fc1a6": {
+  "en": "The UOM sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
+  "t": "Trang tính UOM của <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>"
+ },
+ "0e19d581230f": {
+  "en": "every picture on every page is there, and the site fits in GitHub Pages' 1 GB",
+  "t": "mọi hình trên mọi trang đều có mặt, và trang web nằm gọn trong 1 GB của GitHub Pages"
+ },
  "0f2cb58d817a": {
   "en": "The Vraki week",
   "t": "Tuần Vraki"
+ },
+ "0f77214ac098": {
+  "en": "The author's World Map, never edited: the layers are drawn over it",
+  "t": "Bản đồ Thế giới của tác giả, không bao giờ bị chỉnh sửa: các lớp được vẽ đè lên trên"
+ },
+ "122706efc2aa": {
+  "en": "The roads",
+  "t": "Các con đường"
+ },
+ "130e1e631b42": {
+  "en": "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)",
+  "t": "<code translate=\"no\">Legacy/</code>, bản gốc của tác giả, và <code translate=\"no\">content/</code>, chỉ gồm những gì Legacy không có (sửa lỗi hiển thị, văn bản thay thế, tóm tắt, sơ đồ trang)"
  },
  "13a11f615f10": {
   "en": "Bad Mood or Furious",
@@ -51,9 +95,25 @@
   "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
   "t": "Không có gì được gõ tay vào lịch: bản build thu thập mọi ngày ở mỗi lần build. Các tháng, độ dài của chúng và các ngày trong tuần lấy từ bảng tính World Calendar, cũng là bảng mà Tâm trạng Lâu đài dùng để đếm."
  },
+ "16f8017907ec": {
+  "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
+  "t": "Đường dẫn tệp nằm trong <a href=\"https://github.com/Deovandski/HusbandOutWorld\">kho mã</a>, tính từ thư mục gốc. Địa chỉ bắt đầu bằng /data/ nằm trên trang web này. Lý do nào do chúng tôi tự suy ra chứ không phải tác giả đưa ra thì có ghi rõ."
+ },
+ "183a3b22852f": {
+  "en": "The site can be installed on phones and computers from Settings › App. Pages always come from the server first, so a reader sees a new version on the very next visit; only styles and scripts with a version in their address are served from the saved copy first.",
+  "t": "Trang web có thể cài lên điện thoại và máy tính từ Cài đặt › Ứng dụng. Các trang luôn lấy từ máy chủ trước, nên người đọc thấy phiên bản mới ngay ở lần ghé thăm kế tiếp; chỉ các kiểu dáng và tập lệnh có số phiên bản trong địa chỉ mới được lấy từ bản đã lưu trước."
+ },
  "19b6251f5125": {
   "en": "Nothing translated twice",
   "t": "Không gì bị dịch hai lần"
+ },
+ "1a1cd2e85672": {
+  "en": "Pull request check",
+  "t": "Kiểm tra pull request"
+ },
+ "1c93b1b3dc79": {
+  "en": "The search index",
+  "t": "Chỉ mục tìm kiếm"
  },
  "1d4b0d7039db": {
   "en": "one piece of HTML",
@@ -63,6 +123,10 @@
   "en": "From your clock to a half timehunk",
   "t": "Từ đồng hồ của bạn đến nửa timehunk"
  },
+ "20eedf71b128": {
+  "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
+  "t": "<a href=\"/lore/calendar/\">Lịch Vraki</a> (Hậu trường), và một thẻ trong Niên biểu câu chuyện của mỗi tập"
+ },
  "218f37ac7c7d": {
   "en": "Under the hood",
   "t": "Bên dưới nắp capo"
@@ -70,6 +134,10 @@
  "21c19a46c704": {
   "en": "pages in English",
   "t": "trang tiếng Anh"
+ },
+ "234507bf3463": {
+  "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, regions, factions and danger), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
+  "t": "<code translate=\"no\">content/world-map.json</code> (địa điểm, vòng trên đường, tuyến đường, nhãn, vùng, phe phái và nguy hiểm), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"
  },
  "264c21d963aa": {
   "en": "Names by sound",
@@ -79,6 +147,18 @@
   "en": "Cut into pieces",
   "t": "Cắt thành từng mảnh"
  },
+ "29bb3d2f0d34": {
+  "en": "The pull request check runs the same build the site is published with, only without the pictures, so it is quick.",
+  "t": "Phép kiểm tra pull request chạy đúng bản build dùng để xuất bản trang web, chỉ là không có hình, nên rất nhanh."
+ },
+ "2a6ae304bc3f": {
+  "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
+  "t": "Trang web này được dựng và xuất bản ra sao, câu chữ của nó đến từ đâu, hai lớp nội dung, bản dịch và tìm kiếm hoạt động thế nào, và làm sao bản đồ, công cụ lập hành trình cùng các tiện ích trên mọi trang biết phải hiển thị gì. Mỗi bản đặc tả mở đầu bằng một lưu đồ, rồi đến bảng đặc tả, rồi đến phần diễn giải và lý do."
+ },
+ "2b59cd20728b": {
+  "en": "Broken builds show before merging",
+  "t": "Bản build hỏng lộ ra trước khi merge"
+ },
  "2bbcbca0fd74": {
   "en": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
   "t": "Tệp bản đồ là nơi theo dõi mọi điểm. Bản build xuất bản bản đồ hoàn chỉnh và cùng dữ liệu đó dưới /data/, và trò chơi cùng chiến dịch đọc chúng từ đó, nên một con đường thay đổi ở một chỗ là thay đổi ở mọi nơi cùng lúc. Số vòng trên đường là do tác giả phán quyết."
@@ -86,6 +166,14 @@
  "2c99ddb3731d": {
   "en": "the novels, the lore and the art, in Legacy/",
   "t": "tiểu thuyết, lore và tranh vẽ, trong Legacy/"
+ },
+ "2eb56be3c2d9": {
+  "en": "Sources",
+  "t": "Nguồn"
+ },
+ "2ef88eb05e2b": {
+  "en": "The travel rules",
+  "t": "Quy tắc du hành"
  },
  "2f1498745e2b": {
   "en": "This site",
@@ -95,6 +183,10 @@
   "en": "what everyone sees",
   "t": "những gì ai cũng thấy"
  },
+ "30eb6b7c2b86": {
+  "en": "From and to",
+  "t": "Từ và đến"
+ },
  "320110ca7070": {
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "Bất cứ thứ gì hiện ở nhiều chỗ đều đến từ một nguồn và không bao giờ bị dán hai lần: tiểu thuyết, lore, thuật ngữ, tìm kiếm, các bản sao Markdown và các bản dịch đều được dựng từ cùng những tệp đó."
@@ -103,21 +195,69 @@
   "en": "so a mood builds and lingers for a few days",
   "t": "để một tâm trạng dâng lên và kéo dài vài ngày"
  },
+ "34553a16b86c": {
+  "en": "any two places on the map",
+  "t": "hai nơi bất kỳ trên bản đồ"
+ },
+ "35bbefb6dbd2": {
+  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
+  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI dịch, từ các tác phẩm gốc"
+ },
+ "35f49dcfbfb2": {
+  "en": "Sent",
+  "t": "Gửi đi"
+ },
  "38efd2acf825": {
   "en": "Saved to: ",
   "t": "Lưu vào:"
+ },
+ "3941bab9e177": {
+  "en": "Publishes",
+  "t": "Xuất bản"
+ },
+ "3960ec4ca5fb": {
+  "en": "Host",
+  "t": "Nơi lưu trữ"
+ },
+ "3a5ca649b7ee": {
+  "en": "Merged to main",
+  "t": "Merge vào main"
+ },
+ "3af44813f89e": {
+  "en": "The Gregorian Calendar Comparison sheet of the World Calendar spreadsheet",
+  "t": "Trang tính Gregorian Calendar Comparison của bảng tính World Calendar"
  },
  "3b50aad9dd12": {
   "en": "GitHub Pages",
   "t": "GitHub Pages"
  },
+ "3b9d1d746630": {
+  "en": "Roads and places",
+  "t": "Đường và địa điểm"
+ },
+ "3bc3d2053f50": {
+  "en": "Search index",
+  "t": "Chỉ mục tìm kiếm"
+ },
  "3bc3f433611b": {
   "en": "The Time Keeper",
   "t": "Đồng hồ"
  },
+ "3bd530868c6e": {
+  "en": "<code translate=\"no\">manifest.webmanifest</code>, <code translate=\"no\">sw.js</code> and the app icons, made from a logo",
+  "t": "<code translate=\"no\">manifest.webmanifest</code>, <code translate=\"no\">sw.js</code> và các biểu tượng ứng dụng, làm từ một logo"
+ },
  "3bf7325aef8e": {
   "en": "The finished gadget",
   "t": "Tiện ích hoàn chỉnh"
+ },
+ "3c44023c341f": {
+  "en": "PRIVACY.md",
+  "t": "PRIVACY.md"
+ },
+ "3effd6a2d303": {
+  "en": "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main",
+  "t": "<code translate=\"no\">.github/workflows/pages.yml</code>, mỗi lần push lên main"
  },
  "3ff98aa64ca7": {
   "en": "The build",
@@ -127,17 +267,45 @@
   "en": "every key listed in the privacy policy",
   "t": "mọi khóa được liệt kê trong chính sách quyền riêng tư"
  },
+ "4481948392a8": {
+  "en": "Nothing",
+  "t": "Không có gì"
+ },
+ "4651a34e4df9": {
+  "en": "Scope",
+  "t": "Phạm vi"
+ },
+ "4bed336194a9": {
+  "en": "Output",
+  "t": "Kết quả"
+ },
  "4c8f23bbbd6e": {
   "en": "The translation store",
   "t": "Kho bản dịch"
+ },
+ "4fa8cc860c52": {
+  "en": "Tools",
+  "t": "Công cụ"
  },
  "4fc22d61e228": {
   "en": "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers.",
   "t": "Trang web có thể rút gọn, sắp xếp lại hoặc gắn nhãn lore, nhưng mọi dữ kiện đều đến từ tệp của tác giả hoặc câu trả lời của anh ấy."
  },
+ "503827c24e7e": {
+  "en": "Markdown copies",
+  "t": "Bản Markdown"
+ },
+ "514ddd7e1094": {
+  "en": "Living document. When something a spec describes changes, its spec changes in the same pull request.",
+  "t": "Tài liệu sống. Khi điều mà một bản đặc tả mô tả thay đổi, bản đặc tả cũng thay đổi trong cùng pull request."
+ },
  "52ca2dd117e5": {
   "en": "Today's date in UTC",
   "t": "Ngày hôm nay theo UTC"
+ },
+ "533987b2209c": {
+  "en": "so a change shows on the very next visit",
+  "t": "nên thay đổi hiện ra ngay ở lần ghé thăm kế tiếp"
  },
  "536680efc51f": {
   "en": "An English page",
@@ -147,9 +315,25 @@
   "en": "Yes",
   "t": "Có"
  },
+ "542c20e999eb": {
+  "en": "Search engines",
+  "t": "Công cụ tìm kiếm"
+ },
+ "54c803dc7af4": {
+  "en": "the new version is live",
+  "t": "phiên bản mới đã lên mạng"
+ },
  "5534df930aa9": {
   "en": "Never a copy",
   "t": "Không bao giờ là bản sao"
+ },
+ "5656400564f2": {
+  "en": "Publish",
+  "t": "Xuất bản"
+ },
+ "56e5072a6d28": {
+  "en": "Saved keys",
+  "t": "Các khóa đã lưu"
  },
  "578d35f4e3b4": {
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
@@ -163,17 +347,41 @@
   "en": "It lingers",
   "t": "Nó kéo dài"
  },
+ "5a86edfbc079": {
+  "en": "as the build writes it",
+  "t": "đúng như bản build viết ra"
+ },
  "5b75ee62a416": {
   "en": "Who reads it?",
   "t": "Ai đọc nó?"
+ },
+ "5f265b40ea4f": {
+  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
+  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, mỗi ngôn ngữ một thư mục, kèm bảng thuật ngữ tên của nó"
+ },
+ "5f9b297bc73c": {
+  "en": "The calendar",
+  "t": "Lịch"
  },
  "60e136b4d43d": {
   "en": "Vraki West March",
   "t": "Vraki West March"
  },
+ "611e189eb28f": {
+  "en": "Check website build",
+  "t": "Kiểm tra bản build trang web"
+ },
+ "61856b8c17a4": {
+  "en": "Conventions",
+  "t": "Quy ước"
+ },
  "61b4210404f4": {
   "en": "How a page reaches another language",
   "t": "Một trang đến với ngôn ngữ khác như thế nào"
+ },
+ "620d51d55a90": {
+  "en": "Gadgets",
+  "t": "Tiện ích"
  },
  "6315ef1208bf": {
   "en": "1 to 3",
@@ -183,25 +391,73 @@
   "en": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood.",
   "t": "Tấm biển ở góc dưới bên trái là bảng theo dõi được giữ ở làng Bahyum. Nó chỉ dựa vào ngày, nên ai cũng thấy cùng một tâm trạng vào cùng một ngày, dù ở đâu, và nó đổi lúc nửa đêm UTC. Không có gì ngẫu nhiên: cùng một ngày luôn có cùng một tâm trạng."
  },
+ "63e830bae158": {
+  "en": "The build checks the rules",
+  "t": "Bản build kiểm tra các quy tắc"
+ },
  "641b3d449f58": {
   "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
   "t": "Bản đồ thế giới tương tác, đồng hồ và Tâm trạng Lâu đài Hôm nay đều được xuất bản dưới /data/ bằng mọi ngôn ngữ, kèm một trang ví dụ tối giản. Trang khác nạp script và style rồi viết một thẻ, và có được đúng tiện ích đó."
+ },
+ "64b80a0c0d6d": {
+  "en": "Installable app and offline",
+  "t": "Ứng dụng cài được và ngoại tuyến"
+ },
+ "65d0a8de9f08": {
+  "en": "installs once the page has loaded and the browser is idle",
+  "t": "được cài khi trang đã tải xong và trình duyệt đang rảnh"
+ },
+ "66b30a16d3e8": {
+  "en": "One build, three kinds of reader",
+  "t": "Một bản build, ba kiểu người đọc"
  },
  "66d55b75e16f": {
   "en": "behind the spoiler switch",
   "t": "sau công tắc spoiler"
  },
+ "6754d11312ad": {
+  "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
+  "t": "Sinoi the Fisherman và chiến dịch Vraki West March lấy số liệu du hành từ /data/travel.json, nên chỗ nào không khớp thì sửa ở đây trước rồi mới chuyển sang. Phần du hành chỉ có trong trò chơi thì ở lại trong trò chơi."
+ },
+ "67ae547e6d4a": {
+  "en": "Markdown copies and llms.txt",
+  "t": "Bản Markdown và llms.txt"
+ },
  "67d78c5893dc": {
   "en": "Ease into the next week",
   "t": "Chuyển dần sang tuần sau"
+ },
+ "688e5e62d78f": {
+  "en": "The build stops if a rule names a road or a place the map file doesn't have.",
+  "t": "Bản build dừng lại nếu một quy tắc nhắc tới con đường hay địa điểm mà tệp bản đồ không có."
+ },
+ "6a29f08e06f5": {
+  "en": "Saves",
+  "t": "Lưu"
+ },
+ "6d0f194d6b77": {
+  "en": "Check pictures and size",
+  "t": "Kiểm tra hình ảnh và dung lượng"
  },
  "6d66a21a731e": {
   "en": "Your device's clock",
   "t": "Đồng hồ trên thiết bị của bạn"
  },
+ "6da13addb000": {
+  "en": "Source",
+  "t": "Nguồn"
+ },
+ "6dd267494eed": {
+  "en": "The sitemap",
+  "t": "Sơ đồ trang web"
+ },
  "6dffa3d3e1de": {
   "en": "Which band?",
   "t": "Mức nào?"
+ },
+ "71460879d316": {
+  "en": "From a change to the live site",
+  "t": "Từ một thay đổi tới trang web đang chạy"
  },
  "71d4065349c4": {
   "en": "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at.",
@@ -211,6 +467,18 @@
   "en": "One note, two views",
   "t": "Một ghi chú, hai góc nhìn"
  },
+ "72b6940a9c98": {
+  "en": "The game follows the lore",
+  "t": "Trò chơi đi theo thế giới quan"
+ },
+ "754e970a24b5": {
+  "en": "The art programs' own files live on the author's home server, not in the repository (#156). The pull request check fails if one is committed.",
+  "t": "Tệp riêng của các phần mềm vẽ nằm trên máy chủ tại nhà của tác giả, không ở trong kho mã (#156). Phép kiểm tra pull request sẽ báo lỗi nếu có tệp như vậy được commit."
+ },
+ "76addf270af6": {
+  "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
+  "t": "<code translate=\"no\">index.md</code> tại địa chỉ của mọi trang; với các trang đã dịch thì <code translate=\"no\">tools/mdtwin.py</code> tạo ra chúng"
+ },
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "Thông số kỹ thuật · #HusbandOutWorld"
@@ -218,6 +486,10 @@
  "7a5bb06500b2": {
   "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
   "t": "Trang web này được dựng thế nào: chữ của nó đến từ đâu, hai lớp và các bản dịch hoạt động ra sao, và các tiện ích trên mọi trang (đồng hồ và Tâm trạng Lâu đài Hôm nay) biết phải hiển thị gì bằng cách nào. Sơ đồ trước, chữ sau."
+ },
+ "7cbb1c7c792e": {
+  "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
+  "t": "Tệp thuần: các trang, hình ảnh, một bản Markdown của mỗi trang và dữ liệu dưới /data/"
  },
  "7cdb69706e73": {
   "en": "Deovandski writes",
@@ -243,6 +515,10 @@
   "en": "every place, road circle, route and label",
   "t": "mọi địa điểm, vòng trên đường, tuyến đường và nhãn"
  },
+ "80b245380ac3": {
+  "en": "every change comes in as one",
+  "t": "mọi thay đổi đều vào dưới dạng này"
+ },
  "816c52fd2bdd": {
   "en": "No",
   "t": "Không"
@@ -254,6 +530,10 @@
  "837f88c28d3f": {
   "en": "English never waits",
   "t": "Tiếng Anh không bao giờ phải chờ"
+ },
+ "848baab5ffa1": {
+  "en": "A saved text copy",
+  "t": "Bản văn bản đã lưu"
  },
  "85580a1d0c1a": {
   "en": "not your clock or your time zone",
@@ -275,9 +555,17 @@
   "en": "The map file",
   "t": "Tệp bản đồ"
  },
+ "87988da2d27e": {
+  "en": "Text copies of the pages you open, in this browser only; pictures are never saved",
+  "t": "Bản văn bản của những trang bạn mở, chỉ trong trình duyệt này; hình ảnh không bao giờ được lưu"
+ },
  "881e7431f916": {
   "en": "Pull request",
   "t": "Pull request"
+ },
+ "89d911e4dc1e": {
+  "en": "Every page",
+  "t": "Mọi trang"
  },
  "8a98d314cbaa": {
   "en": "The big picture",
@@ -287,13 +575,45 @@
   "en": "Translations",
   "t": "Bản dịch"
  },
+ "8bdb5bcedf1c": {
+  "en": "Photos keep no location",
+  "t": "Ảnh không giữ vị trí"
+ },
+ "8ea68e94547e": {
+  "en": "Abridged notes",
+  "t": "Ghi chú rút gọn"
+ },
  "8f6061d86493": {
   "en": "From the author's notes to your screen",
   "t": "Từ ghi chú của tác giả đến màn hình của bạn"
  },
+ "90d4aad0c32e": {
+  "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
+  "t": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, ghi chú đầy đủ của tác giả"
+ },
+ "92f49b374bb0": {
+  "en": "<code translate=\"no\">/data/castle-mood.html</code> (and one in each language), <code translate=\"no\">/data/castle-mood.json</code> with worked examples",
+  "t": "<code translate=\"no\">/data/castle-mood.html</code> (và mỗi ngôn ngữ một tệp), <code translate=\"no\">/data/castle-mood.json</code> với các ví dụ đã tính sẵn"
+ },
+ "935edbe91f7d": {
+  "en": "Pictures",
+  "t": "Hình ảnh"
+ },
+ "939b4cea1167": {
+  "en": "<code translate=\"no\">/data/time-keeper.html</code> (and one in each language), <code translate=\"no\">/data/time-keeper.json</code>",
+  "t": "<code translate=\"no\">/data/time-keeper.html</code> (và mỗi ngôn ngữ một tệp), <code translate=\"no\">/data/time-keeper.json</code>"
+ },
+ "946abb5c5eaf": {
+  "en": "from the map file",
+  "t": "từ tệp bản đồ"
+ },
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
   "t": "mỗi đoạn văn, tiêu đề hay nút, được đặt tên bằng một mã băm của phần tiếng Anh"
+ },
+ "9580fcbce0c3": {
+  "en": "Plain text",
+  "t": "Văn bản thuần"
  },
  "968030ff101e": {
   "en": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28",
@@ -303,9 +623,17 @@
   "en": "Was it public on the old blog, or does it have a Website Description?",
   "t": "Nó có công khai trên blog cũ không, hay có Website Description?"
  },
+ "98731459b7f2": {
+  "en": "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, what every pull request runs",
+  "t": "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, thứ mà mọi pull request đều chạy"
+ },
  "99229c8771ad": {
   "en": "Translated ahead of time",
   "t": "Dịch trước"
+ },
+ "994dbc6a8c01": {
+  "en": "The service worker",
+  "t": "Service worker"
  },
  "99560da1c3d2": {
   "en": "reads them and writes every page",
@@ -318,6 +646,10 @@
  "9b164ce1904f": {
   "en": "Your choices",
   "t": "Lựa chọn của bạn"
+ },
+ "9b1ff2c96b99": {
+  "en": "Writes",
+  "t": "Ghi ra"
  },
  "9babe285a49f": {
   "en": "One lit up",
@@ -335,6 +667,10 @@
   "en": "the switch, the language, game scores, the map's layers",
   "t": "công tắc, ngôn ngữ, điểm trò chơi, các lớp bản đồ"
  },
+ "a0fb821bdaf9": {
+  "en": "Purpose",
+  "t": "Mục đích"
+ },
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "kèm chính dòng của tác giả và một liên kết quay lại"
@@ -343,17 +679,49 @@
   "en": "Every date found",
   "t": "Mọi ngày tìm thấy"
  },
+ "a62071a1e8c5": {
+  "en": "<code translate=\"no\">/llms.txt</code> (the index), <code translate=\"no\">/llms-full.txt</code> (Public) and <code translate=\"no\">/llms-full-bts.txt</code> (everything), also in smaller files by section",
+  "t": "<code translate=\"no\">/llms.txt</code> (chỉ mục), <code translate=\"no\">/llms-full.txt</code> (Công khai) và <code translate=\"no\">/llms-full-bts.txt</code> (tất cả), cũng có dạng tệp nhỏ hơn theo từng phần"
+ },
+ "a69e98e004fd": {
+  "en": "in a browser, or the installed app",
+  "t": "trong trình duyệt, hoặc ứng dụng đã cài"
+ },
  "a6b56d6740f1": {
   "en": "The author's files",
   "t": "Các tệp của tác giả"
+ },
+ "a7437500814d": {
+  "en": "A visit",
+  "t": "Một lượt ghé thăm"
+ },
+ "a7760a619e01": {
+  "en": "The page from the server",
+  "t": "Trang từ máy chủ"
  },
  "a92045c202a6": {
   "en": "The originals stay as written",
   "t": "Bản gốc giữ nguyên như đã viết"
  },
+ "ac787d78f368": {
+  "en": "The Gregorian Calendar Comparison sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
+  "t": "Trang tính Gregorian Calendar Comparison của <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>"
+ },
+ "adac69379a62": {
+  "en": "Code",
+  "t": "Mã"
+ },
+ "afcedcc90572": {
+  "en": "No art source files",
+  "t": "Không có tệp nguồn mỹ thuật"
+ },
  "b432e84d7b74": {
   "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
   "t": "Mọi thứ trên trang này đều được dựng từ bản gốc của tác giả trong kho mã: tiểu thuyết, ghi chú Thế giới quan, các bảng tính và tranh vẽ. Bản build biến chúng thành các trang, và GitHub Pages phục vụ chúng dưới dạng tệp thuần. Không có cơ sở dữ liệu nào, cũng không có mã nào chạy trên máy chủ phía sau trang web."
+ },
+ "b53fc4b43e88": {
+  "en": "The search box looks through an index the build writes, in your browser, so nothing you type is sent anywhere. Every page also has a Markdown copy at its address plus index.md, and llms.txt lists the whole series as plain text, also in smaller files by section for readers that stop partway through a long file. Translated pages that are ready get a Markdown copy in their language too.",
+  "t": "Ô tìm kiếm tra trong một chỉ mục do bản build viết, ngay trong trình duyệt của bạn, nên những gì bạn gõ không được gửi đi đâu cả. Mọi trang cũng có một bản Markdown tại địa chỉ của nó cộng thêm index.md, và llms.txt liệt kê cả bộ truyện dưới dạng văn bản thuần, cũng có dạng tệp nhỏ hơn theo từng phần cho những người đọc dừng giữa chừng một tệp dài. Các trang dịch đã sẵn sàng cũng có bản Markdown bằng ngôn ngữ của chúng."
  },
  "b58d4a22ec44": {
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
@@ -363,13 +731,49 @@
   "en": "Gadgets on other sites",
   "t": "Tiện ích trên các trang khác"
  },
+ "b6fb8ce8683a": {
+  "en": "The full build",
+  "t": "Bản build đầy đủ"
+ },
+ "b701bee0f884": {
+  "en": "Every pull request runs the build, so a broken page shows up before it is merged, not after. Once the author merges, the full build runs with every picture, checks them, and publishes the site. The live numbers for the build you are reading (its commit, its size) are on <a href=\"/debug/\">Stats for nerds</a>.",
+  "t": "Mọi pull request đều chạy bản build, nên trang hỏng lộ ra trước khi merge chứ không phải sau đó. Khi tác giả đã merge, bản build đầy đủ chạy với mọi hình ảnh, kiểm tra chúng rồi xuất bản trang web. Số liệu thực của bản build bạn đang đọc (commit và dung lượng của nó) nằm ở <a href=\"/debug/\">Thống kê cho dân kỹ thuật</a>."
+ },
  "b8d3b9b2301e": {
   "en": "Its travel map",
   "t": "Bản đồ du hành của nó"
  },
+ "ba2214a2a655": {
+  "en": "From here to there, with the days and the cost",
+  "t": "Từ đây tới đó, kèm số ngày và chi phí"
+ },
+ "ba43fa6f3ce8": {
+  "en": "Search and plain-text copies",
+  "t": "Tìm kiếm và bản văn bản thuần"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "Trạng thái"
+ },
+ "bb11a8e3f871": {
+  "en": "Rules",
+  "t": "Quy tắc"
+ },
+ "bb9cf1418089": {
+  "en": "Policy",
+  "t": "Chính sách"
+ },
  "bbbb14e2e1c3": {
   "en": "a month and a day, or a year",
   "t": "một tháng và một ngày, hoặc một năm"
+ },
+ "bbd80cf7e2de": {
+  "en": "Build",
+  "t": "Build"
+ },
+ "bd86c88128aa": {
+  "en": "Building and publishing",
+  "t": "Dựng và xuất bản"
  },
  "be5410b4fab4": {
   "en": "One map, three projects",
@@ -379,6 +783,10 @@
   "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
   "t": "Các tên riêng của bộ truyện được viết theo âm trong mỗi hệ chữ, không bao giờ dịch, để người đọc có thể đọc được; những tên ghép từ các từ tiếng Anh thông thường thì được dịch."
  },
+ "c0c779970ce7": {
+  "en": "<code translate=\"no\">content/world-map.json</code>, never copied",
+  "t": "<code translate=\"no\">content/world-map.json</code>, không bao giờ sao chép"
+ },
  "c1e1753cc8d4": {
   "en": "the source",
   "t": "nguồn"
@@ -386,6 +794,14 @@
  "c35864af007c": {
   "en": "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading).",
   "t": "Arc #5 nói tâm trạng của lâu đài đã lên mức tối đa vài ngày trước đó, và không hạ xuống; việc chuyển dần từ tuần này sang tuần sau giúp một tâm trạng xấu kéo dài vài ngày (cách hiểu của chúng tôi)."
+ },
+ "c44de2fd31d8": {
+  "en": "A language version is offered to them once a page is 90% translated",
+  "t": "Một phiên bản ngôn ngữ chỉ được đưa ra cho chúng khi trang đã dịch được 90%"
+ },
+ "c44eeefcb6ba": {
+  "en": "The author's ruling (#156): no picture keeps a location, and none in Legacy/ is over 2400px on its long side. The checks warn when one does, and never block.",
+  "t": "Quyết định của tác giả (#156): không hình nào giữ vị trí, và không hình nào trong Legacy/ có cạnh dài quá 2400px. Các phép kiểm tra sẽ cảnh báo khi có hình vi phạm, và không bao giờ chặn."
  },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",
@@ -399,9 +815,17 @@
   "en": "no cookies, no analytics, no ads",
   "t": "không cookie, không phân tích, không quảng cáo"
  },
+ "c7646ca8c7ba": {
+  "en": "The search box",
+  "t": "Ô tìm kiếm"
+ },
  "c81bc3cc80d9": {
   "en": "when the first half timehunk begins",
   "t": "khi nửa timehunk đầu tiên bắt đầu"
+ },
+ "c8af83fb4c1e": {
+  "en": "Banner",
+  "t": "Biểu ngữ"
  },
  "c8c01815f1a1": {
   "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
@@ -410,6 +834,14 @@
  "c8e0921fc60a": {
   "en": "the Good Mood Inn is shut",
   "t": "Quán trọ Vui Vẻ đóng cửa"
+ },
+ "c9698906ef77": {
+  "en": "Quick check",
+  "t": "Kiểm tra nhanh"
+ },
+ "cd70703df30d": {
+  "en": "AI tools",
+  "t": "Công cụ AI"
  },
  "ce071ebc13aa": {
   "en": "cookies, analytics and ads",
@@ -422,6 +854,10 @@
  "cf01481f626d": {
   "en": "Privacy",
   "t": "Quyền riêng tư"
+ },
+ "cf7d56d3866b": {
+  "en": "the build without pictures, plus the photo and art file checks",
+  "t": "bản build không có hình, cùng các phép kiểm tra ảnh và tệp mỹ thuật"
  },
  "d07e4a7f056e": {
   "en": "The same page",
@@ -443,6 +879,10 @@
   "en": "on Deovandski.com, Sinoi the Fisherman or Vraki West March",
   "t": "trên Deovandski.com, Sinoi the Fisherman hoặc Vraki West March"
  },
+ "d3fa55ef49a2": {
+  "en": "<code translate=\"no\">content/tech-specs.json</code>, built into this page by <code translate=\"no\">tools/tech_specs.py</code>",
+  "t": "<code translate=\"no\">content/tech-specs.json</code>, được <code translate=\"no\">tools/tech_specs.py</code> dựng thành trang này"
+ },
  "d4231bb27ecd": {
   "en": "The Interactive World Map",
   "t": "Bản đồ thế giới tương tác"
@@ -455,9 +895,25 @@
   "en": "draws the layers and works out the Hash bands",
   "t": "vẽ các lớp và tính ra các dải Hash"
  },
+ "d67b2857ae70": {
+  "en": "Which view you chose, in this browser only",
+  "t": "Chế độ xem bạn đã chọn, chỉ trong trình duyệt này"
+ },
  "d783b5281af7": {
   "en": "the build runs on every change",
   "t": "bản build chạy ở mỗi thay đổi"
+ },
+ "d90cccc3496b": {
+  "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"app\"</code> trong <code translate=\"no\">content/site.json</code>"
+ },
+ "dcb1e81df656": {
+  "en": "<code translate=\"no\">content/travel.json</code>, stated in the World Lore's Economy › Travel",
+  "t": "<code translate=\"no\">content/travel.json</code>, được nêu trong Kinh tế › Du hành của Thế giới quan"
+ },
+ "dce145d23a52": {
+  "en": "with every picture",
+  "t": "với mọi hình ảnh"
  },
  "de46e9a3f08b": {
   "en": "One tag on another site",
@@ -467,13 +923,61 @@
   "en": "gadgets other sites can use",
   "t": "tiện ích các trang khác dùng được"
  },
+ "dece89b2a8ce": {
+  "en": "<code translate=\"no\">\"saves\"</code> in <code translate=\"no\">content/site.json</code>; the build stops if one isn't in the policy",
+  "t": "<code translate=\"no\">\"saves\"</code> trong <code translate=\"no\">content/site.json</code>; bản build dừng lại nếu có khóa nào không nằm trong chính sách"
+ },
+ "e19e268f267b": {
+  "en": "Online first, text copies offline",
+  "t": "Trực tuyến trước, bản văn bản khi ngoại tuyến"
+ },
  "e1ce7804b181": {
   "en": "Never invented",
   "t": "Không bao giờ bịa ra"
  },
+ "e3b33f3c31af": {
+  "en": "Left out",
+  "t": "Không bao gồm"
+ },
  "e4dd65ffb7e6": {
   "en": "each week of five days gets a fixed value from its number",
   "t": "mỗi tuần năm ngày nhận một giá trị cố định từ số thứ tự của nó"
+ },
+ "e4e13dd2bad8": {
+  "en": "<code translate=\"no\">\"time_keeper\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"time_keeper\"</code> trong <code translate=\"no\">content/site.json</code>"
+ },
+ "e5e429bcc9c2": {
+  "en": "Data",
+  "t": "Dữ liệu"
+ },
+ "e78d414fe8df": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "Bản đồ thế giới tương tác, công cụ lập hành trình, đồng hồ và Tâm trạng Lâu đài Hôm nay đều được xuất bản dưới /data/ kèm một trang ví dụ trơn, trong đó đồng hồ và Tâm trạng Lâu đài có ở mọi ngôn ngữ. Trang web khác chỉ cần tải tập lệnh và kiểu dáng, viết một thẻ, là có cùng tiện ích đó."
+ },
+ "e7f0c83eb9f9": {
+  "en": "The trip",
+  "t": "Chuyến đi"
+ },
+ "e8123723fc7c": {
+  "en": "<code translate=\"no\">content/bts/</code> (#103), labelled as AI-assisted, with the original notes behind a toggle",
+  "t": "<code translate=\"no\">content/bts/</code> (#103), có ghi là được AI hỗ trợ, với ghi chú gốc nằm sau một nút chuyển"
+ },
+ "e848047cf31f": {
+  "en": "the home page and the pages you opened, without pictures",
+  "t": "trang chủ và những trang bạn đã mở, không có hình"
+ },
+ "ecc00cc35db9": {
+  "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
+  "t": "<code translate=\"no\">Legacy/Public/</code>, blog cũ, và mọi mục có Mô tả cho trang web"
+ },
+ "ed04f0b494f8": {
+  "en": "<code translate=\"no\">\"castle_mood\"</code> in <code translate=\"no\">content/site.json</code>",
+  "t": "<code translate=\"no\">\"castle_mood\"</code> trong <code translate=\"no\">content/site.json</code>"
+ },
+ "ed85a9712f07": {
+  "en": "The build, the published site, its data files and every gadget on it. The story and the lore themselves are in the novels and the <a href=\"/lore/\">World Lore</a>.",
+  "t": "Bản build, trang web đã xuất bản, các tệp dữ liệu và mọi tiện ích trên đó. Còn chính câu chuyện và thế giới quan thì nằm trong tiểu thuyết và <a href=\"/lore/\">Thế giới quan</a>."
  },
  "ed9e45a6370f": {
   "en": "by Claude, in batches",
@@ -487,9 +991,21 @@
   "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
   "t": "Trang web giữ vài lựa chọn trong trình duyệt của bạn, và bản sao của các trang bạn mở để chạy được khi ngoại tuyến, và không gì khác. GitHub, nơi lưu trữ trang, thấy địa chỉ IP của bạn khi gửi trang cho bạn. Các tiện ích đọc đồng hồ hoặc ngày trên thiết bị của bạn và không lưu gì. Mọi khóa mà trang lưu đều được nêu tên trong <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">chính sách quyền riêng tư</a>, và bản build sẽ dừng nếu có khóa nào không được nêu."
  },
+ "effaa5d43f1c": {
+  "en": "The Story Chronology workbook, the Characters' birthdays, the docs named in <code translate=\"no\">\"calendar\"</code> in <code translate=\"no\">content/site.json</code>, and the novels",
+  "t": "Sổ tính Niên biểu câu chuyện, ngày sinh của các Nhân vật, các tài liệu được nêu trong <code translate=\"no\">\"calendar\"</code> ở <code translate=\"no\">content/site.json</code>, và tiểu thuyết"
+ },
  "f010a59eb667": {
   "en": "What stays on your device",
   "t": "Những gì ở lại trên thiết bị của bạn"
+ },
+ "f1292378312f": {
+  "en": "by the author",
+  "t": "do tác giả thực hiện"
+ },
+ "f1db76926814": {
+  "en": "<code translate=\"no\">tools/build.py</code>, in Python",
+  "t": "<code translate=\"no\">tools/build.py</code>, viết bằng Python"
  },
  "f2a5877d8cd0": {
   "en": "4 or 5",
@@ -498,6 +1014,10 @@
  "f33cea5d9e28": {
   "en": "Where the calendar's dates come from",
   "t": "Các ngày trong lịch đến từ đâu"
+ },
+ "f500f3c233da": {
+  "en": "The travel planner",
+  "t": "Công cụ lập hành trình"
  },
  "f594f30ef172": {
   "en": "Your browser's local storage",
@@ -510,6 +1030,38 @@
  "f7148a1c3c78": {
   "en": "From today's date to the castle's mood",
   "t": "Từ ngày hôm nay đến tâm trạng của lâu đài"
+ },
+ "f9eaf74682f9": {
+  "en": "<code translate=\"no\">/data/search.json</code>, read by <code translate=\"no\">site/js/app.js</code> in your browser",
+  "t": "<code translate=\"no\">/data/search.json</code>, được <code translate=\"no\">site/js/app.js</code> đọc trong trình duyệt của bạn"
+ },
+ "fae0ac4a63da": {
+  "en": "fares, ways to travel, nights, food and crossing fees",
+  "t": "tiền vé, cách đi, đêm nghỉ, đồ ăn và phí qua sông nước"
+ },
+ "fbee97d9117b": {
+  "en": "its days and its cost, drawn on the map",
+  "t": "số ngày và chi phí của nó, được vẽ trên bản đồ"
+ },
+ "fcf58c67deef": {
+  "en": "GitHub Pages, with no database and no code running on a server",
+  "t": "GitHub Pages, không có cơ sở dữ liệu và không có mã nào chạy trên máy chủ"
+ },
+ "fd3ffd4eccca": {
+  "en": "Online?",
+  "t": "Có mạng?"
+ },
+ "fdcea16782a3": {
+  "en": "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget",
+  "t": "<code translate=\"no\">/data/*-example.html</code>, mỗi tiện ích một trang trơn"
+ },
+ "ff80d55f8c0c": {
+  "en": "Full build",
+  "t": "Build đầy đủ"
+ },
+ "ff881587ec8c": {
+  "en": "Describes how the website and its tools work, and why they work that way.",
+  "t": "Mô tả trang web và các công cụ của nó hoạt động thế nào, và vì sao lại hoạt động như vậy."
  },
  "ff8e6b923496": {
   "en": "A World Lore note",
