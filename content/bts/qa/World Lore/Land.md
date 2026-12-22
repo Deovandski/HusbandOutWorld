@@ -74,6 +74,7 @@ Polished from his answers: "rebuild" reads "rebuilt", "some people do love there
 ## Sunland (2026-12-21, World Map M25, issue #458)
 
 **Sunland** is a new entry, from the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M25): "It is basically nothing but desert as far as people have seen. Very harsh to the body." Where it lies (past the map's north-west edge) is its point on the Interactive World Map (`content/world-map.json`, `off_map`). Polished in the abridged text only ("harsh on the body"). Its Nature level (3) and Woodland's (2) are in the map's data, not in the lore text, like Newland's and Whiteland's.
+
 ## Land Regions (2026-12-21, issue #452)
 
 **Land Regions** is a new entry, in the shape of Water Regions, from the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Fauna, Flora and Beasts.md` (L23: "yes" to a Land Regions part in Land.md, and "It refers to the endlessFog forest" for Endless Forest). Each region's "where" comes from its outline in `content/habitats.json` and his rulings L2, L4, L7, L12, L13, L15, L16 and L17 in the same file. Unlike Water Regions, it has an abridged copy, with the "(See World Lore Q&A › …)" pointers dropped and "(see Woodland)"-style cross references left out. `content/habitats.json` and this entry name the same regions: change both together.
