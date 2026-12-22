@@ -41,6 +41,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Si
 | P19 | Bait: what each bait draws, Hotasol Bait at Deltacross, Grubs, and roe as bait | Applied |
 | P20 | Lure Glow Gel: Hotasol glow on a lure | Applied |
 | P21 | Keeping fish at home: barrels, glass tanks and ponds | Applied |
+| P23 | The Fihi in the Tolerideme Sea | Applied |
 | Q1 | Where Sinoi lived in 1015 A.G. | Applied |
 | Q2 | The loan sharks taking Itanema | Applied |
 | Q3 | Sinoi's debts and Neferteri | Applied (answered with Q2) |
@@ -808,6 +809,36 @@ The sizes, prices and how happy a full tank makes Itanema are game rules, so the
 - The abridged Sports, Games and Passtime (`content/bts/World Lore/`) follows.
 
 **Credit:** keeping fish at home, the barrels and tanks, and the ponds are Deovandski's. Claude wrote the wording.
+
+---
+
+## P23. The Fihi in the Tolerideme Sea
+
+GitHub issue #489, from the game's issue #996 (Deovandski/Sinoi-the-fisherman#996): the game lets a fish also bite, a third as often, in the waters where `content/habitats.json` says it is also found, fewer, sometimes (World Lore Q&A › Fauna, Flora and Beasts, L6). The Fihi's entry named the Buhraies Plains there, a land area. Its Habitat line reads "Lukewarm Buhraies Lake and Buhraies Region", and its Website Description "They are commonly found on Buhraies plains". The water on the Buhraies Plains is the Tolerideme Sea: "The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest" (*Land.md › Water Regions*, World Map W1). *World Timeline.md* adds that the Buhraies "created an underground structure that pipes the water into Wingarest", from where Lukewarm Buhraies Lake now is.
+
+**Asked** (2026-12-21, in the game's issue #996)
+> Fihi: habitats.json lists the Buhraies Plains (`buhraies-plains`, the plateau, a land area) and F12 as also. [...] Does the Fihi also bite, rarely, in the Tolerideme Sea (F2: Tolerideme, Wingarest, Waterfall's upper docks)?
+
+**Deovandski's answer** (2026-12-21, word for word, to that issue's questions)
+> yes. For the world map chips, only where the f given is most prevalent it will appear. That way we avoid preventing showing too many chips.
+
+**Asked** (2026-12-22)
+> Your yes (the Fihi is also found in the Tolerideme Sea) is in the game only. Should the lore's habitats list name the Tolerideme Sea as an 'also' water too? Right now it names the Buhraies Plains there, which is land.
+
+**Deovandski's answer** (2026-12-22, word for word)
+> The game needs to obey the world lore always, if there is something discrepant we will need to fix on HusbandOutWorld
+
+**Applied**
+- *Fauna.md › Fihi › Habitat*, a new line: "Also found, fewer, sometimes, in the Tolerideme Sea, the lakes on top of the Buhraies Plains around Tolerideme and Wingarest. (See World Lore Q&A › Sinoi the Fisherman, P23.)"
+- `content/habitats.json` › Fihi: its `also` names the Tolerideme Sea (`water:F2`) in place of the Buhraies Plains (`buhraies-plains`), the land area that stood for the plateau's lakes. On the World Map, the Fihi now lights up the Tolerideme Sea instead of the Buhraies Plains.
+- The abridged Fauna (`content/bts/World Lore/`) follows.
+
+**Checked the same day:** where else the game puts a fish somewhere `content/habitats.json` doesn't name as a water.
+- The Rakili in the Flatland Lakes: Deovandski's answer of 2026-12-21 (World Lore Q&A › Fauna, Flora and Beasts, L22), applied in GitHub #482.
+- The Bagnazu at the bottom of End Lake: already in its Habitat line (Q18). End Lake isn't drawn on the World Map, so `content/habitats.json` has no area for it.
+- The Dock Sanbi at the docks of Sanbi, Tastyleaf and Triangle, and the Piratu at the Delta's mouth by Deltacross (Fauna, Flora and Beasts, L13): `content/habitats.json` names those as land areas (`docks`, `delta-mouth`), and the game fishes them at the same places.
+
+**Still open:** *City.md › Flatland › Abandoned Dock (#3)* says "Most people catch Fihi on the Buhraies Plains instead", which reads as more than "fewer, sometimes". Asked as a follow-up: should the Tolerideme Sea be where the Fihi lives, beside Lukewarm Lake?
 
 ---
 
