@@ -58,6 +58,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M28 | Three new roads: Saltwater to circle 193, Ganyrami Bay to Sanbi by sea, and Sundeath to Midridge | Applied; counts confirmed. The follow-up's sea roads from Ganyrami and Cliffbay are the AI's drawing, his to rule |
 | M29 | The desert's edge, and the Cliffbay roads confirmed | Applied |
 | M30 | A lake route from circle 35 to circle 36 over the Tolerideme Sea | Applied; the circles (324 to 328) and the count are the AI's drawing, his to rule |
+| M31 | The southern sea lanes cleaned up, the north coast lane, and sea and lake routes told apart | Applied; the new circles' spots (329 to 344) and 319's new spot are the AI's drawing, his to move |
 
 ---
 
@@ -859,3 +860,45 @@ and right after:
 - A road needs a place at each end (M28), so it is listed as **Bahyum to Waterfall**, going on down the Tolerideme to Waterfall lane: 35, 324, 325, 326, 327, 328, 36, 54, 61, **9 circles**, in the Buhraies Plains table like the other roads of the plateau.
 - `danger` › circles: each new circle takes the bandits and nature levels of circles 35 and 36 (bandits 2, nature 1).
 - `decided`: his request. The circles' spots, the count and the road's ends are the AI's drawing and his to rule, in `questions`.
+
+---
+
+## M31. The southern sea lanes cleaned up, the north coast lane, and sea and lake routes told apart
+
+**His words** (2026-12-22, in the chat, word for word):
+> Actually, more sea routes!
+>
+> Connect 192 to 144 passing by Winga beak.
+>
+> Then 144 go to North point that then connects to Sanbi 291. Then from 291 to 145.
+
+and right after, with a picture of the sea between Forway, Deltacross, Ganyrami, Sanbi and Triangle:
+> Actually, I have a challenge for you. It's kinda of a rat nest of sea routes here. Your challenge is to clean this up and make it nicer while trying to be efficient navigating around. Make the proposal on an artifact
+
+and a little later:
+> Actually, on the challenge, can we make a better distinction between sea and lake routes?
+
+**The AI's proposal** (a page with the lanes before and after, the trips that change and five questions with its picks): the three straight lanes across Midwater (Forway to Triangle, Deltacross to Triangle, Ganyrami Bay to Sanbi) stay, since they are the short way between opposite shores and meet at 187 and 210, where a boat changes lanes. Dropping the Deltacross to Triangle lane would leave one crossing, but make Deltacross to Triangle 17 circles instead of 12. What crowds the sea is the rest:
+1. Cliffbay's road to circle 210 (320 to 323) runs beside the Deltacross to Triangle lane and crowds 203, 210 and 300. It goes, and circle 319 moves south-east so that it touches both 192 and 198: Cliffbay's one road out (318, 319) forks there, to Deltacross by 192 and to Triangle by 198, 203 and 210. Every Cliffbay trip keeps its length.
+2. Ganyrami Bay's first circle (295) already touches the south coast lane (251). A road from Ganyrami Bay to Triangle along the south lane joins them, with no new circles, so Ganyrami Bay is no longer a dead end with one lane to Sanbi.
+3. His north coast lane, 16 new circles: from 192 past Winga Beak to 144, to Northpoint, to Sanbi's shore at 291, and on to 145 by Fastwater, dipping south of the straight line, which would cross Sanbi's south shore.
+4. The unnamed lane from 172 to 248 repeats circles the Triangle to Endlessfog road by Sandwich already uses, so its record is dropped.
+5. Sea and lake: the water regions already say which water is salt and which is fresh. Sea circles stay deep blue, with blue numbers (M24); lake and river circles turn teal, with teal numbers. Fares and days stay the same by sea and by lake (T1). The West March rolls Sea & Islands on a sea circle and Lakes & Rivers on a lake or river circle, whatever the road's own table, as it does for the desert's edge (M29).
+
+No trip anywhere on the map gets longer, and 51 trips between places get shorter (Ganyrami Bay to Freeish 15 circles to 8, to Cocona Island 19 to 9, to Triangle 12 to 10; Saltwater to Fastwater 8 to 6).
+
+**His answers** (2026-12-22, word for word): to "Should I apply it?":
+> Apply it
+
+and to the five picks:
+> All of it. Yes
+
+**Applied**
+- `content/world-map.json` › circles: 320 to 323 removed. 319 moved from (1595, 1410) to (1622, 1433). New circles, each touching the next: 329 (1660, 1317) and 330 (1688, 1272), from 192 to Winga Beak; 331 (1766, 1200), 332 (1816, 1175) and 333 (1866, 1149), from Winga Beak to 144; 334 (1975, 1100), 335 (2034, 1076), 336 (2093, 1053) and 337 (2152, 1029), from 144 to Northpoint; 338 (2255, 1038), 339 (2298, 1069) and 340 (2342, 1101), from Northpoint to 291; 341 (2446, 1150), 342 (2508, 1158), 343 (2570, 1150) and 344 (2630, 1125), from 291 to 145.
+- Routes: Cliffbay to Triangle is 318, 319, 198, 203, 210, 219, 226, 232, 236, 240 (10, as before). New: Winga Beak to Deltacross (330, 329, 192, 186, 178, 164: 6), Winga Beak to Northpoint (331, 332, 333, 144, 334, 335, 336, 337: 8), Northpoint to Sanbi (338, 339, 340, 291: 4), Saltwater to Fastwater (291, 341, 342, 343, 344, 145: 6) and Ganyrami Bay to Triangle (295, 251, 252, 253, 254, 255, 256, 246, 247, 243: 10). A road needs a place at each end (M28), so his lane is listed as those four roads; the trip finder joins them at their shared circles.
+- Looks: a new look, teal (#0f8a84, numbers #2bb3a6), on the 55 circles on fresh water (the lakes F1, F2 and F9, and the rivers, swamps and delta F3 to F7); the 159 on salt water, the new ones included, stay deep blue. Circles just outside the regions' shapes were read by the AI: 123, 135 and 235 as river, 139, 317, 130, 263, 158 and 180 as sea, 22 and 56 by their nearest water. Each road's "On the map" words say where it turns teal.
+- `zones`: "sea" (every deep blue circle) and "lakes-rivers" (every teal one), next to the desert's edge.
+- `danger` › circles: each new circle takes the bandits and nature levels of the road circle it starts from (192, 144, 291 or 145).
+- The travel planner says "by sea" or "by lake or river" for each leg and counts the two apart.
+- Villages.md: the lane calls at Winga Beak and Northpoint, and ends at Fastwater.
+- `decided`: his request and answers. The new circles' spots and 319's new spot are the AI's drawing and his to move, in `questions`.

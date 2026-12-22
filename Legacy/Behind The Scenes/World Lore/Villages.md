@@ -255,6 +255,7 @@
 * **Isekai History**  
   * Small village off Deltacross.  
   * Hosts a Forway lighthouse (See World Lore Q&A › Lore Consistency, #278.)
+  * The north coast sea lane calls here, on its way from Deltacross to Forway's lighthouse, Northpoint, Sanbi and Fastwater. (See World Lore Q&A › World Map, M31.)
 
 * ## **Food/Drink**
 
@@ -564,6 +565,7 @@
   * Village east of Sanbi. (See World Lore Q&A › Lore Consistency, #278.)  
   * Fastwater and Fostwater are paired names on purpose: two lighthouse villages, one east of Sanbi and one north. (See World Lore Q&A › Lore Consistency, #278.)  
   * Hosts a lighthouse
+  * The north coast sea lane ends here, along Sanbi's south shore from Saltwater. (See World Lore Q&A › World Map, M31.)
 
 * ## **Food/Drink**
 
@@ -661,6 +663,7 @@
 * **Isekai History**  
   * Village on the north point of the bay area.  
   * Hosts a lighthouse
+  * The north coast sea lane calls here, between Forway's lighthouse and Sanbi. (See World Lore Q&A › World Map, M31.)
   * North Light Inn is a road inn on the Forway to Sanbi road, just above the village. It is named after the lighthouse's light. (See World Lore Q&A › Places to Sleep, Q34.)
 
 * ## **Food/Drink**
