@@ -52,6 +52,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M22 | The numbered lore places with no point yet | Applied; the X/Y are a first pass |
 | M23 | The road south past Sandwich, and where the circles come from | Applied: Triangle to Sandwich, 8 circles; the circles are drawn from world-map.json |
 | M24 | Waterways in deep blue, and the boat lanes from Deltacross to Minala to Fork Point | Applied |
+| M25 | Sunland, and the Nature levels of Sunland and Woodland | Applied |
 | M26 | The lands the lanes off the map lead to, and new lanes to Woodland and Sunland | Applied; the new lanes' circle counts are his to rule |
 | M27 | Byblood and Bysun, Sweetlake's two villages by the shore | Applied; Byblood's boat crossing (2 circles) is the AI's drawing, his to rule |
 
@@ -679,6 +680,18 @@ GitHub issue #447. Worked out on a proposal page in the chat, with the circles d
 
 ---
 
+## M25. Sunland, and the Nature levels of Sunland and Woodland
+
+GitHub issue #458. Sunland was on the map past its north-west edge (#439) with no World Lore anywhere, so its dialog said "No notes on the website yet." Sunland and Woodland had no Nature level, while Newland (3) and Whiteland (2) did, from Factions and Danger Types, F1.
+
+**Asked** (2026-12-21): "Sunland (#458): what is it? Do Sunland and Woodland get Nature 1?"
+
+**Deovandski's answer** (2026-12-21, word for word)
+> Sunland gets nature 3 for desert. It is basically nothing but desert as far as people have seen. Very harsh to the body. Woodland gets a 2 ok nature by the way.
+
+**Applied**
+- `Land.md` › Sunland (a new entry): past the map's north-west edge; basically nothing but desert, as far as people have seen; very harsh to the body. The map's dialog links to it by name.
+- `content/world-map.json` › `danger` › `off_map`: Sunland Nature 3, Woodland Nature 2, next to Newland 3 and Whiteland 2; `decided`: this ruling.
 ## M26. The lands the lanes off the map lead to, and new lanes to Woodland and Sunland
 
 GitHub issue #471, from the Vraki West March campaign's question on the lanes off the map (Vraki-West-March-Campaign-D-D#93): which lanes lead to Whiteland, Woodland and Sunland, and which nature level a trip past the edge takes.
