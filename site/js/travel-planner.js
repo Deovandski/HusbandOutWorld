@@ -194,7 +194,7 @@
     var shared = d.ways.filter(function (w) { return w.id === 'shared'; })[0];
     var people = Math.max(1, Math.min(99, +opts.people || 1));
     var egua = (d.eguas.kinds.filter(function (k) { return k.id === opts.egua; })[0] || d.eguas.kinds[0]);
-    var circles = [], fare = 0, land = 0, water = 0, inns = [], innCost = 0, proposed = {};
+    var circles = [], fare = 0, land = 0, water = 0, lake = 0, inns = [], innCost = 0, proposed = {};
     var tier = d.nights.tiers.filter(function (t) { return t.id === opts.sleep; })[0];
     if (way.status === 'proposed') proposed[way.q] = true;
     path.steps.forEach(function (s) {
@@ -206,7 +206,7 @@
       if (way.land_only && c.water) mult = shared.fare;
       fare += seat * mult;
       circles.push(c.id);
-      if (c.water) water++; else land++;
+      if (c.water) { water++; if (c.water === 'lake') lake++; } else land++;
       if (!c.water && g.inns[c.id]) {
         g.inns[c.id].forEach(function (i) { inns.push({ name: i.name, circle: c.id }); });
         if (tier && !way.bunk) {
@@ -232,7 +232,7 @@
     var cost = { fares: Math.round(fares), escort: escort, inns: Math.round(innCost), upkeep: upkeep, food: food,
       crossings: crossings.reduce(function (a, x) { return a + x.pearls; }, 0) };
     cost.total = cost.fares + cost.escort + cost.inns + cost.upkeep + cost.food + cost.crossings;
-    return { way: way, egua: way.egua ? egua : null, people: people, circles: circles, land: land, water: water, extra: extra,
+    return { way: way, egua: way.egua ? egua : null, people: people, circles: circles, land: land, water: water, lake: lake, extra: extra,
       km: Math.round(km), offDays: offDays, days: days, nights: nights, inns: inns, cost: cost, crossings: crossings,
       proposed: Object.keys(proposed).sort() };
   }
@@ -443,7 +443,9 @@
         return '<tr><th scope="row">' + r[0] + '</th><td>' + esc(money(r[1])) + '</td></tr>';
       }).join('') + '<tr class="travel-planner__total"><th scope="row">' + esc(W.total) + '</th><td>' + esc(money(t.cost.total)) + '</td></tr></tbody></table>';
       var facts = [count(t.nights, W.night, W.nights)];
-      if (t.water) facts.push(t.water + ' ' + W.by_boat);
+      // by sea (deep blue) and by lake or river (teal) apart (World Lore Q&A › World Map, M31)
+      if (t.water - t.lake) facts.push((t.water - t.lake) + ' ' + W.by_sea);
+      if (t.lake) facts.push(t.lake + ' ' + W.by_lake);
       if (t.km) facts.push(W.off_road + ': ' + t.km.toLocaleString() + ' ' + W.km);
       t.crossings.forEach(function (x) { if (x.minutes) facts.push(x.walk_name + ': +' + hours(x.minutes)); });
       h += '<p class="travel-planner__facts">' + esc(facts.join(' · ')) + '</p>';
@@ -453,8 +455,9 @@
       if (t.path.kmStart && !t.path.direct) lis += '<li>' + esc(W.off_road) + ': ' + esc(endText(t.from)) + ' → ' + esc(nodeName(t.path.first)) + ', ' + Math.round(t.path.kmStart).toLocaleString() + ' ' + esc(W.km) + '</li>';
       t.legs.forEach(function (l) {
         var n = l.circles.length, wat = l.circles.filter(function (c) { return c.water; }).length;
+        var lak = l.circles.filter(function (c) { return c.water === 'lake'; }).length, sea = wat - lak;
         var what = [count(n, W.circle, W.circles)];
-        if (wat === n && n) what.push(W.by_boat); else if (wat) what.push(wat + ' ' + W.by_boat);
+        [[sea, W.by_sea], [lak, W.by_lake]].forEach(function (x) { if (x[0] === n && n) what.push(x[1]); else if (x[0]) what.push(x[0] + ' ' + x[1]); });
         if (l.road.main) what.push(W.main_road);
         var a = l.start === t.path.first && !t.path.kmStart ? endText(t.from) : nodeName(l.start);
         var b = !l.end && l === t.legs[t.legs.length - 1] && !t.path.kmEnd && !l.road.lane ? endText(t.to) : l.end ? nodeName(l.end) : (l.road.lane ? nodeName('e:' + l.road.to) + ' (' + W.edge + ')' : '#' + l.circles[n - 1].id);
