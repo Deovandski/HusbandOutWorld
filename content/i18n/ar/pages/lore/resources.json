@@ -15,6 +15,10 @@
   "en": "Bagarisa Fur Toothbrush",
   "t": "فرشاة أسنان من فراء الباغاريسا"
  },
+ "03e94974fe71": {
+  "en": "Bait",
+  "t": "الطُّعم"
+ },
  "040b31cd656b": {
   "en": "The antifreeze gel made with the sap of a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
   "t": "هلام مضاد للتجمّد يُصنع من نسغ كرمة راكوجا (انظر النباتات &gt; راكوجا، والخردة والكنوز &gt; كرمة راكوجا). تصنعه الكرمة حين تشعر بالبرد، فالكرمة المسحوبة من ماء بارد ما زال فيها شيء منه."
@@ -55,6 +59,10 @@
   "en": "~5 Pearls",
   "t": "~5 بيرل"
  },
+ "15af714f33bf": {
+  "en": "~8 Pearls for a Tier I dose (See Science - Nari Gels &gt; Rakuja Gel)",
+  "t": "~8 بيرل لجرعة من المستوى I (انظر العلوم - هلام ناري &gt; هلام راكوجا)"
+ },
  "160cf8514284": {
   "en": "Loose Fost Stone",
   "t": "حجر فوست سائب"
@@ -70,10 +78,6 @@
  "19ea17b6a2c4": {
   "en": "Jewelry. Sold to jewelers.",
   "t": "حُليّ. تُباع للجوهريين."
- },
- "1a2ed0c8f120": {
-  "en": "<strong>Where there's none:</strong> people burn animal-fat torches, though not usually inside homes. Gandew and Sundeath use more torches than anywhere else, because they're far from where fost stones are mined.",
-  "t": "<strong>حيث لا يوجد:</strong> يشعل الناس مشاعل من دهن الحيوانات، لكن ليس عادةً داخل البيوت. تستخدم غانديو وصنديث المشاعل أكثر من أي مكان آخر، لأنهما بعيدتان عن أماكن استخراج حجر فوست."
  },
  "1a4af89b42c1": {
   "en": "Trinkets, or the glass of a hand-made Fost Lamp.",
@@ -259,10 +263,6 @@
   "en": "Writing Stick",
   "t": "عصا الكتابة"
  },
- "4d80541c1dd4": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk. It's lit by the salt and the water together, so a splash of ocean water is the quickest way to get one going, and, like the stone in water, a lit lamp keeps beasts away wherever it's carried.",
-  "t": "حجر فوست بحجم القبضة في علبة من الزجاج والخشب مفتوحة من الأعلى. عند ملامسة الماء المالح، يتوهج أسطع مما تتوهج الشمعة (الشموع ليست شيئًا في فراكي، ولا مصابيح الزيت). يدوم الحجر نحو سنة حين يُستخدم ليلًا في الغالب. مصباح فوست كبير وجديد ساطع على نحو غير معتاد (كعيادة طبيب أسنان) وقد يكلف حفنة من الأميثيست، وهو سعر باهظ لعامة الناس. يُشعَل بالملح والماء معًا، لذا فرشّة من ماء البحر هي أسرع طريقة لتشغيله، ومثل الحجر في الماء، يُبعد المصباح المضاء الوحوش أينما حُمل."
- },
  "4e1b41ea022a": {
   "en": "None. A good story, and worth about nothing.",
   "t": "لا شيء. حكاية طريفة، ولا تساوي شيئًا تقريبًا."
@@ -335,10 +335,6 @@
   "en": "Seal Stamp",
   "t": "ختم"
  },
- "59cb822763ff": {
-  "en": "15 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "هناك 15 مدخلًا آخر في هذه الصفحة متاحة فقط في <button class=\"linklike\" data-go-bts>خلف الكواليس</button>."
- },
  "5b4142dffb38": {
   "en": "A charm against drowning, Freeish folk say.",
   "t": "تعويذة من الغرق، كما يقول أهل فريئيش."
@@ -355,17 +351,13 @@
   "en": "<strong>Wine/Mead Mug:</strong> gotta be fancy. Wood ~13 Pearls; Bone Wood ~16 Pearls; chitin ~23 Pearls; iron ~29 Pearls; steel ~2 Amethysts; gold ~3 Aquamarines.",
   "t": "<strong>كوب النبيذ/الميد:</strong> لا بد من الأناقة. خشب ~13 بيرل؛ خشب العظم ~16 بيرل؛ كيتين ~23 بيرل؛ حديد ~29 بيرل؛ فولاذ ~2 أميثيست؛ ذهب ~3 أكوامارين."
  },
- "5d309fe9bcdc": {
-  "en": "It is a nari gel, so fishers don't make it themselves: a Nari Gel shop makes it, for less when the customer brings the vine (See Science - Nari Gels).",
-  "t": "إنه هلام ناري، فلا يصنعه الصيادون بأنفسهم: يصنعه متجر هلامات ناري، بثمن أقل إن أحضر الزبون الكرمة (انظر العلوم › هلامات ناري)."
+ "5cb60df4286c": {
+  "en": "Bait. They draw the insect eaters: Hotasol, Karkoi, Trutawa and Rakili.",
+  "t": "طُعم. تجذب آكلي الحشرات: هوتاسول وكاركوي وتروتاوا وراكيلي."
  },
  "5d70259efbb0": {
   "en": "Inks/Dyes",
   "t": "الأحبار/الأصباغ"
- },
- "5e49b52715ce": {
-  "en": "A stone found in the sediment of the Buhraies lake, on the Buhraies Plains, and all the way from Waterfall City to the Sanbi Kingdom. Closer to the ocean, the riverbed lights up where the rocks get too close to salt water. Fauna, and beasts especially, seem to avoid places where it lies underwater.",
-  "t": "حجر يوجد في رواسب بحيرة البورايس، في سهول البورايس، وعلى طول الطريق من ووترفول إلى مملكة سانبي. وأقرب إلى المحيط، يضيء قاع النهر حيث تقترب الصخور كثيرًا من الماء المالح. يبدو أن الحيوانات، والوحوش خاصة، تتجنب الأماكن التي يقع فيها تحت الماء."
  },
  "5f5a2affd95f": {
   "en": "A plain piece of charcoal ~0–2 Pearls; a charcoal stick ~7 Pearls; a refined charcoal stick ~30 Pearls",
@@ -398,6 +390,10 @@
  "66777a3566ad": {
   "en": "~10 Pearls a bottle",
   "t": "~10 بيرل للزجاجة"
+ },
+ "66b67b5ad76f": {
+  "en": "Grubs",
+  "t": "اليرقات"
  },
  "680af4953640": {
   "en": "Jewelry, cheap but sellable.",
@@ -435,10 +431,6 @@
   "en": "The rarest find of all: someone's leather purse, lost to the water with the balls still inside.",
   "t": "أندر لُقية على الإطلاق: كيس نقود جلدي لأحدهم، ضاع في الماء والكرات ما زالت فيه."
  },
- "6e66ce3ceef2": {
-  "en": "53 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "هناك 53 مدخلًا آخر في هذه الصفحة متاحة فقط في <button class=\"linklike\" data-go-bts>خلف الكواليس</button>."
- },
  "6e97b1eafd0e": {
   "en": "The materials and goods of Vraki, from natural resources like Fost Stone (a stone that lights up in salt water and keeps beasts away) and Bone Wood, to…",
   "t": "مواد فراكي وسلعها، من الموارد الطبيعية مثل حجر فوست (حجر يضيء في الماء المالح ويبعد الوحوش) وخشب العظم، إلى…"
@@ -458,6 +450,10 @@
  "7414e4da6d8b": {
   "en": "Natural and Crafted Resources (World Lore illustration)",
   "t": "الموارد الطبيعية والمصنوعة (رسم توضيحي من عالم القصة)"
+ },
+ "74f8c555e312": {
+  "en": "55 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "هناك 55 مدخلًا آخر في هذه الصفحة متاحة فقط في <button class=\"linklike\" data-go-bts>خلف الكواليس</button>."
  },
  "756046544fb1": {
   "en": "Summary written by AI from the author's notes (<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Natural%20and%20Crafted%20Resources.md\">Natural and Crafted Resources.md</a>). <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
@@ -575,10 +571,6 @@
   "en": "Wood People wood is very durable, with a dark red color, and gives off a strong, woody musk when soaked (see <a href=\"/lore/beasts/#wood-people\">Wood People</a>).",
   "t": "خشب الوود بيبول متين جدًا، بلون أحمر داكن، ويطلق مسكًا خشبيًا قويًا حين يُنقع (انظر <a href=\"/lore/beasts/#wood-people\">وود بيبول</a>)."
  },
- "923c9200e9e6": {
-  "en": "A Bread Plate (See Bread Plate/Bowl) that ended up in the water instead of with the poor.",
-  "t": "طبق خبز (انظر طبق/وعاء الخبز) انتهى به المطاف في الماء بدلًا من أن يصل إلى الفقراء."
- },
  "929e5218c0e2": {
   "en": "Topiela skin (See Fauna &gt; Topiela), tanned and laced with braided rope into a waterproof pouch.",
   "t": "جلد توبييلا (انظر الحيوانات › توبييلا)، مدبوغ ومخيط بحبل مجدول ليصير كيسًا لا ينفذ منه الماء."
@@ -639,10 +631,6 @@
   "en": "Natural &amp; Crafted Resources · #HusbandOutWorld",
   "t": "الموارد الطبيعية والمصنوعة · #HusbandOutWorld"
  },
- "9b4f3b06db02": {
-  "en": "54 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
-  "t": "هناك 54 مدخلًا آخر في هذه الصفحة متاحة فقط في <button class=\"linklike\" data-go-bts>خلف الكواليس</button>."
- },
  "9cb39c0f7a1e": {
   "en": "Half-eaten Fish",
   "t": "سمكة مأكول نصفها"
@@ -687,10 +675,6 @@
   "en": "Bone Wood",
   "t": "خشب العظم"
  },
- "a8e2ab930230": {
-  "en": "The antifreeze gel squeezed from a Rakuja vine (See Flora &gt; Rakuja, and Junk &amp; Treasure &gt; Rakuja Vine). The vine makes it when it senses the cold, so a vine pulled from cold water still holds some.",
-  "t": "هلام مضادّ للتجمّد يُعصر من كرمة راكوجا (انظر النباتات › راكوجا، وخردة وكنوز › كرمة راكوجا). تصنعه الكرمة حين تستشعر البرد، فالكرمة المسحوبة من ماء بارد ما زال فيها بعضه."
- },
  "a9600f9a93f3": {
   "en": "Everyone buys nari gels (See Science - Nari Gels), so their empty vials end up everywhere, the water included.",
   "t": "الجميع يشترون هلامات ناري (انظر العلوم › هلامات ناري)، فتنتهي قواريرها الفارغة في كل مكان، والماء منه."
@@ -702,10 +686,6 @@
  "aae8079e464c": {
   "en": "The wood of the Black Sapphire Tree, a rare lone tree found between Flatland and Forway that looks dead and soaks up Soul Energy from its surroundings (see <a href=\"/lore/flora/#black-sapphire-tree\">Black Sapphire Tree</a>). Dark and dense, it keeps Soul Energy from leaking like no other wood, even better than Soul Wood; it's used with nari stones, sigils and Soul Energy containers to keep the Soul Energy from leaking. A single small or medium tree can cost a whole sapphire. Black wood badges are given to city officials, kingdom representatives and embassy representatives.",
   "t": "خشب شجرة بلاك سافاير تري، شجرة منفردة نادرة توجد بين فلاتلاند وفورواي، تبدو ميتة وتمتص طاقة الروح من محيطها (انظر <a href=\"/lore/flora/#black-sapphire-tree\">بلاك سافاير تري</a>). داكن وكثيف، يمنع تسرب طاقة الروح كما لا يفعل أي خشب آخر، بل أفضل من خشب الروح؛ يُستخدم مع أحجار ناري والسيجيل وأوعية طاقة الروح لمنع تسربها. قد تكلف شجرة صغيرة أو متوسطة واحدة سافاير كاملًا. تُمنح بطاقات الخشب الأسود لمسؤولي المدن وممثلي الممالك وممثلي السفارات."
- },
- "acf2e48ff225": {
-  "en": "~8 Pearls",
-  "t": "~8 بيرل"
  },
  "ad4b77329ac7": {
   "en": "Two lengths of the Wood People's rubbery vine (See Junk &amp; Treasure &gt; Rubbery Vine), braided by hand into a stronger rope. Fishers braid it from vines they pull out of the water.",
@@ -790,6 +770,10 @@
  "bd7eac52298a": {
   "en": "Soul Wood ~22–102 Pearls; Black Wood ~62–158 Pearls (materials and shipping)",
   "t": "خشب الروح ~22–102 بيرل؛ الخشب الأسود ~62–158 بيرل (المواد والشحن)"
+ },
+ "bdad70d83119": {
+  "en": "Fat grubs and larvae dug from riverbanks and the forest floor, kept in a jar of wet moss. Sold by the jar in every town, and a forager turns them up on the road.",
+  "t": "يرقات وديدان سمينة تُستخرج من ضفاف الأنهار وأرض الغابة، وتُحفظ في جرة من الطحلب الرطب. تُباع بالجرة في كل بلدة، ويعثر عليها جامع الثمار على الطريق."
  },
  "be3b58cc65f3": {
   "en": "Old Boot",
@@ -926,10 +910,6 @@
  "dacd4599988d": {
   "en": "Scraps or bait. Worth very little.",
   "t": "فضلات أو طُعم. قيمتها ضئيلة جدًا."
- },
- "db530238cd9e": {
-  "en": "A fist-sized fost stone in a glass and wood case with an opening on top. In contact with salt water, it glows brighter than a candle would (candles aren't a thing in Vraki, and neither are oil lamps). The stone lasts about a year when used mostly at night. A big, new fost lamp is unusually bright (like a dentist's office) and can cost as much as a handful of amethysts, a steep price for common folk.",
-  "t": "حجر فوست بحجم القبضة في علبة من الزجاج والخشب مفتوحة من الأعلى. عند ملامسة الماء المالح، يتوهج أسطع مما تتوهج الشمعة (الشموع ليست شيئًا في فراكي، ولا مصابيح الزيت). يدوم الحجر نحو سنة حين يُستخدم ليلًا في الغالب. مصباح فوست كبير وجديد ساطع على نحو غير معتاد (كعيادة طبيب أسنان) وقد يكلف حفنة من الأميثيست، وهو سعر باهظ لعامة الناس."
  },
  "df27099ccaf2": {
   "en": "~5 Pearls (soot)",
