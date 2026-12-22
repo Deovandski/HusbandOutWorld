@@ -484,6 +484,19 @@
       var m = mapRoot();
       if (m && m.layerMap) m.layerMap.tag('travel', []);
     }
+    // A town the trip only passes by: when the circles on either side of it are neighbours (no further apart
+    // than PASS_BY, about one and a half circles), the lane goes straight from one to the other, as the road does,
+    // instead of turning into the town and back out (Deovandski, 2026-12-22: "When passing by Bahyum it's forcing
+    // the chevrons into Bahyum. Not the case. Circle 27 can do into 35 and 35 can do into 53"). The town is still
+    // on the trip: only the drawing skips it. Towns whose roads meet further apart (Forway's, Freeish's) keep the turn.
+    var PASS_BY = 100;
+    function passedBy(steps, i) {
+      if (i === 0 || i === steps.length - 1 || steps[i].node.indexOf('p:') !== 0) return false;
+      var a = steps[i - 1].node, b = steps[i + 1].node;
+      if (a.indexOf('c:') !== 0 || b.indexOf('c:') !== 0) return false;
+      var pa = g.nodeXY[a], pb = g.nodeXY[b];
+      return Math.hypot(pa.x - pb.x, pa.y - pb.y) <= PASS_BY;
+    }
     function draw(t) {
       undraw();
       var m = mapRoot();
@@ -494,7 +507,12 @@
       if (!t.path.direct) {
         var f = g.nodeXY[t.path.first];
         if (t.path.kmStart || !t.from.place || t.from.place.id !== (f && f.id)) pts.push([f.x, f.y]);
-        t.path.steps.forEach(function (s) { var p = g.nodeXY[s.node]; if (p) pts.push([p.x, p.y]); });
+        var steps = t.path.steps.filter(function (s) { return g.nodeXY[s.node]; });
+        steps.forEach(function (s, i) {
+          var p = g.nodeXY[s.node];
+          if (passedBy(steps, i)) return;
+          pts.push([p.x, p.y]);
+        });
         if (t.path.kmEnd) pts.push([t.to.x, t.to.y]);
       } else pts.push([t.to.x, t.to.y]);
       pts = pts.filter(function (p, i) { return !i || p[0] !== pts[i - 1][0] || p[1] !== pts[i - 1][1]; });

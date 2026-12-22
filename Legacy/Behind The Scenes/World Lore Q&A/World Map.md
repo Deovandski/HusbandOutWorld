@@ -818,3 +818,25 @@ GitHub issue #510. On 2026-12-22 Deovandski asked for three roads, with two scre
 - The bug: the planner joined the Freeish to Whiteland lane (ending at 261) and the Triangle to Whiteland lane (ending at 262) at Whiteland, past the map's edge, so a trip could leave the map by one lane and come back by the other. Each lane now ends at an edge of its own, so a trip only goes off the map when Whiteland (or another land past the edge) is where it ends.
 - `danger` › circles: each new circle takes the bandits and nature levels of the nearest waterway circle (bandits 2; nature 1, and 2 for 323 by 210).
 - `decided`: his rulings and his request. The circles' spots and the three new counts (1, 6 and 10), and where the two Cliffbay roads end, are the AI's drawing and his to rule, in `questions`.
+
+---
+
+## M29. The desert's edge, and the Cliffbay roads confirmed
+
+The AI asked (2026-12-22, the project chat):
+> 4. **Cliffbay roads:** I placed 2 circles out to circle 192 and 4 out to circle 210. Do those counts look right on the map?
+> 5. **Sundeath to Midridge:** West March gives that road the Gandew Desert encounter table, though Sinoi now treats it as a transitional zone, not full desert. Keep the desert table or change it?
+
+**His answer** (2026-12-22, in the chat, word for word):
+
+> 4) confirmed working as expected.
+> 5) change it. Sundeath is right on the edge so circles 175, 162, 154, 309, 310, 311, 321, 313, 314, 315, 316 also 58, 48, 49 50 and 51 are on the transition zone. Keep them yellow with the actual dessert circles painted golden.
+
+**Applied**
+- 4: the Cliffbay roads stand as drawn (1, 6 and 10 circles). Their question is out of `questions`.
+- 321 reads 312: it is the one Sundeath to Midridge circle (309 to 316) the list skips, and 321 is a deep blue sea circle on the Cliffbay to Triangle road.
+- `content/world-map.json` › `zones`: **desert-edge**, the transitional zone, is circles 48, 49, 50, 51 and 58 (out of Flatland), 154, 162 and 175 (out of Sundeath, toward Sweetlake and Blood) and 309 to 316 (Sundeath to Midridge). They stay yellow.
+- A new look, **golden**: the open desert's circles, 24, 34, 41, 46, 47, 63, 68, 71, 77, 85, 90, 96, 101, 106, 120, 127, 133 and 141 on the Gandew roads, and 285 to 288 on the lane from Gandew to Sunland ("nothing but desert", M25). The routes' looks say so: Flatland to Gandew and to Sundeath are yellow by Flatland, then golden; Gandew to Sundeath is golden, then yellow by Sundeath.
+- Circle 183 (Sundeath toward Sweetlake and Blood, after 175) was not in his list, so it stays yellow and out of the zone.
+- The encounter table: the Vraki West March campaign gives the desert's edge a table of its own (The Desert's Edge, from the Gandew Desert's and the Freeish Forests' rows that fit the edge) and rolls it on every circle of the zone, whatever the road's own table. Sundeath to Midridge takes it as its table. Sinoi the Fisherman follows the campaign.
+- `decided`: his rulings.
