@@ -19,6 +19,10 @@
   "en": "A wide range of nari gels covers most poisons, and body and mental status changes: from swapping your eyeballs for those of someone with better vision, to turning yourself completely into a Big Winga so you can soar the skies freely! Because they're tiered, the difference between smoothing your skin and melting it off (as you suffer the worst imaginable pain and scream for someone to end your life) can be just three scoops.",
   "t": "Một loạt gel nari bao quát hầu hết các loại chất độc, và các thay đổi trạng thái cơ thể và tinh thần: từ việc đổi nhãn cầu của bạn lấy nhãn cầu của người có thị lực tốt hơn, đến việc biến bạn hoàn toàn thành một con Big Winga để bạn có thể tự do bay lượn trên bầu trời! Vì chúng theo bậc, sự khác biệt giữa làm mịn da và làm tan chảy da (trong khi bạn chịu cơn đau tồi tệ nhất có thể tưởng tượng và gào thét xin ai đó kết liễu mình) có thể chỉ là ba muỗng."
  },
+ "03cb3cf1aba9": {
+  "en": "Swallowed, the belly and chest glow through the skin at dusk and at night, like a courting Hotasol, lighting the water around a swimmer. The glow can't be put out, and it draws the fish that eat Hotasol, and bigger hunters too.",
+  "t": "Nuốt vào, bụng và ngực sáng xuyên qua da lúc chạng vạng và ban đêm, như một con Hotasol đang ve vãn, thắp sáng vùng nước quanh người bơi. Ánh sáng không tắt được, và nó dụ những loài cá ăn Hotasol, cả những kẻ săn mồi to hơn nữa."
+ },
  "040de5acff43": {
   "en": "Removes hair, pimples, blackheads and so on, along with tattoos.",
   "t": "Loại bỏ lông, mụn, mụn đầu đen, v.v., cùng với hình xăm."
@@ -95,10 +99,6 @@
   "en": "Feet turn into hooves. Water-walking for heavier bodies (Darfaries).",
   "t": "Bàn chân biến thành móng guốc. Đi trên nước cho cơ thể nặng hơn (Darfaries)."
  },
- "136ea0eb8a13": {
-  "en": "<strong>Inventor:</strong> Someone in Tolerideme, around 140 B.G.",
-  "t": "<strong>Người phát minh:</strong> Một người nào đó ở Tolerideme, khoảng năm 140 B.G."
- },
  "141509960bce": {
   "en": "<strong>Cost:</strong> 35–105 Pearls for ~200 g.",
   "t": "<strong>Giá:</strong> 35–105 Pearl cho ~200 g."
@@ -151,6 +151,10 @@
   "en": "Makes you puke, melts hair, and can cause skin irritation.",
   "t": "Khiến bạn nôn, làm tan chảy tóc, và có thể gây kích ứng da."
  },
+ "21e5280b582e": {
+  "en": "Rubbed on the hands, they glow yellow through the night, enough to tie a knot, bait a hook or read a chart without a lamp. The skin there stays faintly yellow by day.",
+  "t": "Xoa lên tay, tay sáng vàng suốt đêm, đủ để thắt nút, móc mồi hay đọc hải đồ mà không cần đèn. Da ở đó vẫn hơi vàng vào ban ngày."
+ },
  "21fabae5d2d6": {
   "en": "<strong>Subversions:</strong> How good the perception is, how well the brain adapts to it, etc. Gabiro helped make it more sensitive for Bagarisas.",
   "t": "<strong>Biến thể:</strong> Khả năng cảm nhận tốt đến đâu, não thích nghi với nó tốt đến đâu, v.v. Gabiro đã giúp làm nó nhạy hơn cho Bagarisa."
@@ -166,10 +170,6 @@
  "2404380f429c": {
   "en": "<strong>Inventor:</strong> Eori, in 1039 A.G.",
   "t": "<strong>Người phát minh:</strong> Eori, năm 1039 A.G."
- },
- "2472662902a3": {
-  "en": "Molten Nari worm shells mixed with tons of ground Nari stone and sweet lake water. It serves as an antidote or reset to cleanse any effects caused by this interface on the body. As you drink it, you can feel a particular gasification reaction in your mouth, going down your throat and continuing on your stomach. The bubbly feeling disappears once it finishes reacting with the salt in the body and resetting and restoring your current flesh genes to match your soul genes—albeit the restoring part is not as efficient as Body Restore from the Darfaries Interface.",
-  "t": "Vỏ nari worm nung chảy trộn với hàng đống đá Nari xay và nước hồ ngọt. Nó đóng vai trò như thuốc giải hoặc thiết lập lại để xóa mọi hiệu ứng mà giao diện này gây ra cho cơ thể. Khi uống, bạn có thể cảm thấy một phản ứng sủi bọt đặc biệt trong miệng, chạy xuống cổ họng và tiếp tục trong dạ dày. Cảm giác sủi bọt biến mất khi nó phản ứng xong với muối trong cơ thể, thiết lập lại và khôi phục gen xác thịt hiện tại của bạn cho khớp với gen linh hồn—dù phần khôi phục không hiệu quả bằng Body Restore của Giao diện Darfaries."
  },
  "24e3581f6b52": {
   "en": "Perfect water breathing. Scaly skin as a side effect. Can't stay still: has to keep swimming to breathe, like a shark. Unable to breathe air.",
@@ -198,6 +198,10 @@
  "29151552823d": {
   "en": "Hair transforms into feathers. Not full body coverage.",
   "t": "Tóc biến thành lông vũ. Không phủ toàn thân."
+ },
+ "2a1c2ba2be96": {
+  "en": "<strong>Usage:</strong> Rubbed on a lure, it glows like a courting Hotasol. At dusk and at night, the fish that eat Hotasol follow the glow straight to the hook: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa.",
+  "t": "<strong>Cách dùng:</strong> Xoa lên mồi giả, nó sáng như một con Hotasol đang ve vãn. Lúc chạng vạng và ban đêm, những loài cá ăn Hotasol bám theo ánh sáng thẳng tới lưỡi câu: Fihi, Luchuka, Rusiara, Botoruka và Tarukapa."
  },
  "2cd0e89b7bae": {
   "en": "A lot of folds. Skin becomes irritated. Moving becomes harder, and the moistness will make noises that remove the benefit of not breathing. The sagging skin hurts, and breath is hard and noisy as the inside of the mouth and throat gets saggy too. Body heat is lost at a higher rate.",
@@ -234,6 +238,10 @@
  "30f55e80df6d": {
   "en": "Death.",
   "t": "Tử vong."
+ },
+ "31390049048f": {
+  "en": "Made from ground nari mixed with Hotasol glow, the belly paste a courting Hotasol lights the shallows with. A Nari Gel shop makes it, for less when the customer brings the glow.",
+  "t": "Làm từ nari nghiền trộn với ánh sáng Hotasol, thứ bột nhão ở bụng mà một con Hotasol đang ve vãn dùng để thắp sáng vùng nước nông. Một tiệm gel nari làm ra nó, rẻ hơn nếu khách mang ánh sáng đến."
  },
  "314d14616c01": {
   "en": "Not filled in yet.",
@@ -571,6 +579,10 @@
   "en": "<strong>Subversions:</strong> Poison control, flush-out capabilities, acidic control, etc. Making you puke instead of giving you diarrhea.",
   "t": "<strong>Biến thể:</strong> Kiểm soát chất độc, khả năng tẩy rửa, kiểm soát axit, v.v. Khiến bạn nôn thay vì tiêu chảy."
  },
+ "73b9c54143ec": {
+  "en": "<strong>Cost:</strong> about 6 Pearls for a Tier I dose.",
+  "t": "<strong>Chi phí:</strong> khoảng 6 Pearl cho một liều Bậc I."
+ },
  "74c75b21c5f7": {
   "en": "Mixing Cruro's hair and skin will give a nari gel that, depending on how much is consumed, will provide you with something as simple as thicker greenish skin to a scaly lizardy skin that hampers agility. At least mosquito bites will be a thing of the past. Some subversions exist where it doesn’t tinge your skin green.",
   "t": "Trộn tóc và da Cruro sẽ cho ra một loại gel nari, tùy lượng dùng, có thể cho bạn từ thứ đơn giản như làn da dày hơn ngả xanh đến làn da vảy như thằn lằn cản trở sự nhanh nhẹn. Ít ra muỗi đốt sẽ là chuyện quá khứ. Có những biến thể không làm da bạn ngả xanh."
@@ -579,13 +591,13 @@
   "en": "Reddish skin. ~1 min.",
   "t": "Da ửng đỏ. ~1 phút."
  },
+ "76eff5faa86d": {
+  "en": "<strong>Inventor:</strong> A fisherman, but nobody knows exactly where: many stories tell of many fishermen inventing it.",
+  "t": "<strong>Người phát minh:</strong> Một ngư dân, nhưng không ai biết chính xác ở đâu: nhiều câu chuyện kể về nhiều ngư dân đã phát minh ra nó."
+ },
  "784a3ce6a617": {
   "en": "Sayna hearing. Some people find it impossible: their brains can't cope with the overstimulation. Sometimes, using it with Time Slower might help.",
   "t": "Thính giác Sayna. Một số người thấy không thể chịu nổi: não họ không đối phó được với sự quá tải kích thích. Đôi khi, dùng cùng Time Slower có thể giúp ích."
- },
- "78979fedba76": {
-  "en": "Perfect water breathing. Scaly skin as a side effect. Can stay still and breathe underwater. Unable to breathe air. The person has to keep swimming to breathe.",
-  "t": "Thở dưới nước hoàn hảo. Da có vảy như một tác dụng phụ. Có thể đứng yên và thở dưới nước. Không thể thở không khí. Người đó phải tiếp tục bơi để thở."
  },
  "7a45ab0ee9af": {
   "en": "Swallowed, the chest and limbs shrug off cold water: a person can swim in winter water for a while. Lips and nails turn yellow.",
@@ -887,10 +899,6 @@
   "en": "Nari Refresher nari gel: a corked jar holding dark-blue gel with crystal shards.",
   "t": "Gel nari Nari Refresher: một lọ nút bần chứa gel xanh đậm với những mảnh pha lê."
  },
- "b3941abb6036": {
-  "en": "Molten nari shells mixed with tons of ground nari stone and sweet lake water. It reacts upon drinking due to the salt in the human body.",
-  "t": "Vỏ nari nung chảy trộn với hàng tấn đá nari nghiền và nước hồ ngọt. Nó phản ứng khi uống vào do muối trong cơ thể người."
- },
  "b3f2780e3dc7": {
   "en": "<strong>Cost:</strong> 55–75 Pearls for ~200 g.",
   "t": "<strong>Giá:</strong> 55–75 Pearl cho ~200 g."
@@ -906,6 +914,10 @@
  "b68199eddfa4": {
   "en": "<strong>Subversions:</strong> How powerful the sex drive is, and how the penis changes without turning into an Egua's.",
   "t": "<strong>Biến thể:</strong> Ham muốn tình dục mạnh đến đâu, và dương vật thay đổi thế nào mà không biến thành của Egua."
+ },
+ "b86278c86ccb": {
+  "en": "<strong>Subversions:</strong> Since it was invented many times over, there are many, many different subversions, from how big it glows to the type of light.",
+  "t": "<strong>Biến thể:</strong> Vì nó được phát minh đi phát minh lại nhiều lần, có rất, rất nhiều biến thể khác nhau, từ độ sáng cho tới loại ánh sáng."
  },
  "b940f2efc60a": {
   "en": "Smooths out the skin and complexion.",
@@ -958,10 +970,6 @@
  "c16b6bb8956b": {
   "en": "<strong>Inventor:</strong> Hunters, at some point during B.G.",
   "t": "<strong>Người phát minh:</strong> Thợ săn, vào một lúc nào đó trong thời B.G."
- },
- "c1723dd02015": {
-  "en": "Fake Skin (or Fake Eye or another body part)",
-  "t": "Fake Skin (hoặc Fake Eye hay một bộ phận cơ thể khác)"
  },
  "c1ff7b2a797d": {
   "en": "Improved vision, or worsened depending on the eyeball used. Eyes are darkened to appear like a Wozen’s eyes.",
@@ -1035,6 +1043,10 @@
   "en": "<strong>Subversions:</strong> Skin does not turn green, facial changes are avoided, and muscle strength is not affected.",
   "t": "<strong>Biến thể:</strong> Da không chuyển xanh, tránh được thay đổi trên khuôn mặt, và sức mạnh cơ bắp không bị ảnh hưởng."
  },
+ "ced9273ce091": {
+  "en": "Lure Glow Gel",
+  "t": "Gel Lure Glow"
+ },
  "d029dd1bb9d9": {
   "en": "Made from ground Nari with Wozen nose and whiskers. It's a simple but effective nari gel, also officially known as one of the first nari gels ever created at some point during BG (Before Ganyrami's fall.) Still, customizations do exist, such as creating spatial reasoning of the smells, preventing brain overload by narrowing the range, or tampering with the sensitivity, usually done to find a specific someone or something. Other customizations cost a lot more; in exchange, your brain becomes fully adapted to the flood of info the Wozen nose can pick up, making you a formidable predator. Whether you go cheap or expensive, you must be careful as you can become too sensitive to things like perfume that can cause you to have nosebleeds, be sickened, vomit, or even go into comatose.",
   "t": "Làm từ Nari xay với mũi và ria Wozen. Đây là một loại gel nari đơn giản nhưng hiệu quả, cũng chính thức được biết đến là một trong những loại gel nari đầu tiên từng được tạo ra vào một thời điểm nào đó trong BG (Trước khi Ganyrami sụp đổ.) Dù vậy, vẫn có những tùy chỉnh, như tạo khả năng định vị không gian cho mùi, ngăn não quá tải bằng cách thu hẹp phạm vi, hoặc điều chỉnh độ nhạy, thường làm để tìm một người hay vật cụ thể. Những tùy chỉnh khác đắt hơn nhiều; đổi lại, não bạn thích nghi hoàn toàn với dòng thông tin ồ ạt mà mũi Wozen có thể bắt được, biến bạn thành một kẻ săn mồi đáng gờm. Dù chọn loại rẻ hay đắt, bạn phải cẩn thận vì bạn có thể trở nên quá nhạy cảm với những thứ như nước hoa, có thể khiến bạn chảy máu mũi, buồn nôn, nôn mửa, hoặc thậm chí hôn mê."
@@ -1058,6 +1070,10 @@
  "d24cbb02fceb": {
   "en": "Antidote for Tier II changes.",
   "t": "Thuốc giải cho các thay đổi Bậc II."
+ },
+ "d42b32a646c6": {
+  "en": "Rubbed on a lure, it glows yellow through the night.",
+  "t": "Xoa lên mồi giả, nó sáng vàng suốt đêm."
  },
  "d591e3cddd52": {
   "en": "Hair grows around the feet. Water-walking for heavier bodies (humans).",
@@ -1238,6 +1254,10 @@
  "f7bb797911e5": {
   "en": "Made from ground nari with Soul wood seeds mixed with cocona water. Most versions don't grind the seeds, so they're released slowly in the body. (Its taste is in Fauna.) It's legal: anyone can buy it at the nari shops across towns, and it's free for kingdom back-office staff. It's like a powerful nicotine. (See World Lore Q&amp;A › Vol 4 Draft 2, Q14.)",
   "t": "Làm từ nari nghiền với hạt gỗ linh hồn trộn nước cocona. Hầu hết các phiên bản không nghiền hạt, để chúng được giải phóng từ từ trong cơ thể. (Vị của nó có trong mục Động vật.) Nó hợp pháp: ai cũng có thể mua ở các cửa hàng nari khắp các thị trấn, và nó miễn phí cho nhân viên văn phòng của vương quốc. Nó giống như một loại nicotine cực mạnh. (Xem World Lore Q&amp;A › Vol 4 Draft 2, Q14.)"
+ },
+ "f85e4eada273": {
+  "en": "The whole body glows yellow for about a day, bright enough to light a boat's deck or the shallows around it. Anything that hunts by sight at night finds the person: every predator in the river follows the glow straight to dinner.",
+  "t": "Toàn thân sáng vàng trong khoảng một ngày, đủ sáng để thắp sáng boong thuyền hay vùng nước nông quanh đó. Bất cứ thứ gì săn mồi bằng mắt vào ban đêm đều tìm ra người đó: mọi kẻ săn mồi dưới sông đều bám theo ánh sáng thẳng tới bữa tối."
  },
  "f8c91c2820f2": {
   "en": "Lets you sense the Soul Energy of creatures themselves.",

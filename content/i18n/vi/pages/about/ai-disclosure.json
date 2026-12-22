@@ -15,10 +15,6 @@
   "en": "The <a href=\"https://llmstxt.org/\" rel=\"noopener\">llms.txt proposal</a>, for the AI-readable index",
   "t": "<a href=\"https://llmstxt.org/\" rel=\"noopener\">Đề xuất llms.txt</a>, cho chỉ mục AI đọc được"
  },
- "1fc1a617cc5f": {
-  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (originals stay untouched in Legacy, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
-  "t": "<strong>Con người quyết định.</strong> Deovandski chỉ đạo công việc, đặt ra các quy tắc (bản gốc giữ nguyên trong Legacy, trang web không bao giờ bịa ra thế giới quan), và chọn những gì được commit. Nếu điều gì trên trang web mâu thuẫn với Legacy, <strong>Legacy được ưu tiên</strong>: hãy mở một issue hoặc gửi PR."
- },
  "20b6d42dfaea": {
   "en": "PRs are welcome, with or without AI help. If you used AI for a contribution, say so in the PR description and add a line to the table above.",
   "t": "PR luôn được hoan nghênh, dù có hay không có sự trợ giúp của AI. Nếu bạn dùng AI cho một đóng góp, hãy nói rõ trong phần mô tả PR và thêm một dòng vào bảng ở trên."
@@ -42,10 +38,6 @@
  "2d82a4b27a4b": {
   "en": "Contributing",
   "t": "Đóng góp"
- },
- "2d88e0a6c449": {
-  "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
-  "t": "Do AI viết theo chỉ đạo trực tiếp của anh. Mỗi mục ghép một hai dòng bản thảo với nhận xét của anh (nguyên văn) và câu trả lời, ghi lại những gì thế giới quan đã nói, đề xuất bổ sung và ghi nhận sự phê duyệt của anh. Các dòng thế giới quan được thêm theo cách này được liệt kê trong phần “Applied” của từng mục thay vì ở đây."
  },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
@@ -155,10 +147,6 @@
   "en": "content/site.json",
   "t": "content/site.json"
  },
- "666710df8f45": {
-  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web.",
-  "t": "<strong>Không có hình ảnh do AI tạo.</strong> Mọi bức tranh đều là tranh vẽ có sẵn của bộ truyện. AI chỉ thay đổi kích thước và chuyển đổi các bản sao cho web."
- },
  "66e75d6dafb0": {
   "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
   "t": "Các tiểu thuyết đã xuất bản, ghi chú nhân vật và phán quyết của tác giả (con người); yêu cầu của ông (#235) sau khi một AI nhầm một hội chung thành một gia đình."
@@ -178,10 +166,6 @@
  "6e603c820a22": {
   "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
   "t": "Đã chuyển từng trang trong số 33 trang đang hoạt động từ HTML sang Markdown, giữ nguyên từng chữ, bằng <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Ảnh blog được trỏ tới tệp tương ứng trong Hậu trường khi ảnh giống nhau. Ngoại lệ: lời bạt Tập 4 trong <code>afterwords.md</code> là văn bản cuối cùng của Tập 4 sắp ra mắt, được dán đúng như Deovandski đưa."
- },
- "70e52c0d9602": {
-  "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, and his approval notes.",
-  "t": "Các nhận xét duyệt của Deovandski về bản thảo Tập 4 của người viết thuê, và ghi chú phê duyệt của anh."
  },
  "761a90e6003f": {
   "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",
@@ -239,10 +223,6 @@
   "en": "<strong>Translated by the AI</strong> into each language in the Settings list, paragraph by paragraph, with <a href=\"tools/i18n.py\">tools/i18n.py</a>. The name spellings in each <code>glossary.json</code> follow the author's rule (by sound, never translated). Every translated page is labeled as AI-translated.",
   "t": "<strong>Được AI dịch</strong> sang từng ngôn ngữ trong danh sách Cài đặt, từng đoạn một, bằng <a href=\"tools/i18n.py\">tools/i18n.py</a>. Cách viết tên trong mỗi <code>glossary.json</code> theo quy tắc của tác giả (theo âm, không bao giờ dịch). Mọi trang được dịch đều được ghi là do AI dịch."
  },
- "94cb765d473b": {
-  "en": "Moved them into this folder without editing them. The one exception: at Deovandski's request, the Vraki typeface license (<code>Logo and Font/LICENSE.md</code>) now names LinkedIn and email as the way to ask for commercial approval. Also at his request (\"Bypass due to content mod\", issue #79), two explicit pictures embedded in the story notes (Arc #2 and Arc #3, <code>[image4]</code> in each) were replaced with copies blurred by 50%. Also the World Lore additions Deovandski approved in <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (in the repo, each added line points back to its entry; the website leaves those pointers out).",
-  "t": "Chuyển chúng vào thư mục này mà không chỉnh sửa. Ngoại lệ duy nhất: theo yêu cầu của Deovandski, giấy phép phông chữ Vraki (<code>Logo and Font/LICENSE.md</code>) giờ ghi LinkedIn và email là cách xin chấp thuận thương mại. Cũng theo yêu cầu của anh (“Bypass due to content mod”, issue #79), hai bức ảnh nhạy cảm nhúng trong ghi chú truyện (Arc #2 và Arc #3, <code>[image4]</code> ở mỗi tệp) đã được thay bằng bản sao làm mờ 50%. Cũng như các phần bổ sung thế giới quan mà Deovandski đã duyệt trong <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (trong repo, mỗi dòng được thêm đều trỏ về mục của nó; trang web bỏ các chỉ dẫn đó)."
- },
  "94f64ad638e3": {
   "en": "Written by the AI, for accessibility (see above).",
   "t": "Do AI viết, vì khả năng tiếp cận (xem ở trên)."
@@ -286,10 +266,6 @@
  "a3d5c50e1eed": {
   "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
   "t": "<strong>Do AI phác thảo, có chỉnh sửa của anh ấy.</strong> Các đường viền là dữ liệu mà trang vẽ đè lên bản đồ thế giới nguyên gốc, không phải một bức tranh mới: hồ và sông được đồ theo nước trên bản đồ dựa vào màu, ranh giới biển là các đường thẳng ở giữa các vùng, và Các hồ Hifuna là một khu vực anh ấy mô tả. Biển Tolerideme, Vịnh Freeish, Ao Midridge và Các hồ Hifuna là tên anh ấy đặt; các tên khác mà thế giới quan chưa có, ranh giới và các dải Hash là đề xuất của AI, được anh ấy duyệt ngày 2026-12-06 có chỉnh sửa (Nhánh Aldemeri, dời bốn dải). Câu trả lời của anh ấy nằm trong <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>."
- },
- "a4c92bca57be": {
-  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
-  "t": "<strong>Câu chuyện và thế giới do con người tạo ra.</strong> Light novel, ghi chú truyện, thế giới quan, các bảng tính, phông chữ Vraki và blog cũ đều đến từ Deovandski Skibinski Junior, còn hình minh họa là của các họa sĩ của bộ truyện, <strong>Mitsukiven</strong> và <strong>Feiourm</strong>. Tất cả đều nằm nguyên vẹn trong thư mục <a href=\"Legacy\">Legacy</a>."
  },
  "a650240a0c40": {
   "en": "Everything above.",
@@ -407,8 +383,16 @@
   "en": "Legacy/Behind The Scenes",
   "t": "Legacy/Behind The Scenes"
  },
+ "fa0d13a609e7": {
+  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives in the <a href=\"Legacy\">Legacy</a> folder, which changes only at his word (see the Legacy rows below).",
+  "t": "<strong>Câu chuyện và thế giới là do con người tạo ra.</strong> Light novel, ghi chú cốt truyện, Thế giới quan, các bảng tính, phông chữ Vraki và blog cũ đều đến từ Deovandski Skibinski Junior, còn tranh minh họa là của các họa sĩ của bộ truyện, <strong>Mitsukiven</strong> và <strong>Feiourm</strong>. Tất cả nằm trong thư mục <a href=\"Legacy\">Legacy</a>, thư mục chỉ thay đổi khi anh ấy đồng ý (xem các dòng về Legacy bên dưới)."
+ },
  "fc8a209e30ee": {
   "en": "<strong>Designed and coded by the AI:</strong> the layout and look, the Public and Behind The Scenes layers and the spoiler warning, dark and light themes, text size, Vraki mode, search, the glossary, the gallery, the chapter reader and the lightbox. The website's own text (menus, buttons, notices) is AI-written.",
   "t": "<strong>Do AI thiết kế và lập trình:</strong> bố cục và giao diện, các lớp Công khai và Hậu trường cùng cảnh báo tiết lộ, giao diện tối và sáng, cỡ chữ, chế độ Vraki, tìm kiếm, bảng thuật ngữ, thư viện ảnh, trình đọc chương và lightbox. Văn bản riêng của trang web (menu, nút, thông báo) do AI viết."
+ },
+ "febab47a787c": {
+  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (the originals in Legacy change only at his word, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
+  "t": "<strong>Con người quyết định.</strong> Deovandski chỉ đạo công việc, đặt ra các quy tắc (bản gốc trong Legacy chỉ thay đổi khi anh ấy đồng ý, trang web không bao giờ bịa ra lore), và chọn những gì được đưa vào kho mã. Nếu điều gì trên trang web mâu thuẫn với Legacy, <strong>Legacy thắng</strong>: hãy mở một issue hoặc gửi một PR."
  }
 }
