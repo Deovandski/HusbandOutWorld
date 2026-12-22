@@ -81,6 +81,9 @@ def esc(s):
 
 
 EDGE_ARROWS = {'east': '▶', 'west': '◀', 'south': '▼', 'north': '▲', 'south-west': '↙', 'north-west': '↖', 'south-east': '↘', 'north-east': '↗'}   # #439
+# The dialog's danger boxes (#470): Hash's five bands (1 Most … 5 Rarest) on the three boxes, 1 green, 2 yellow, 3 red,
+# like bandits and nature. Band 1 is the most Hash, so bands 1 and 2 are red, 3 yellow, 4 and 5 green.
+BAND_BOX = {1: 3, 2: 3, 3: 2, 4: 1, 5: 1}
 KIND = {'city': 'City', 'village': 'Village', 'poi': 'Point of interest', 'landmark': 'Landmark'}
 
 
@@ -476,6 +479,7 @@ def build(b, m):
          'factions_note': 'Where each bandit and black-market faction works. Factions share ground, so their colours overlap; '
                           'hatched ground is a faction\'s old ground. Press an area for the faction.',
          'danger_type': 'Danger type', 'off_map': 'off the map', 'off_map_kind': 'Off the map', 'band': 'band',
+         'lane_to': 'It leads to', 'lane_nature': 'nature past the edge', 'lanes_here': 'Lanes off the map to here',
          'hash_note': 'Land takes the band of its nearest water, never across a cliff or a mountain range; a few places follow the author\'s rulings.',
          'life_note': 'Where each creature and plant of the World Lore lives, as the author rules it: where it lives is solid, where it is also found (fewer, sometimes) is fainter and dashed.',
          'lives': 'Where it lives', 'also': 'Also found', 'edge': 'Past the map\'s edge', 'habitat': 'Habitat, in the World Lore:', 'about': 'About it',
@@ -520,6 +524,46 @@ def build(b, m):
             else:
                 parts.append(f'{ty["title"]}: {n} {d_levels[n]["title"]}')
         return ' · '.join(x for x in parts if x)
+
+    def danger_grid(lv=None):
+        """The dialog's danger (#470, the author's layout): a row per type, Bandits [] [] [], Hash [] [] [], Nature [] [] [],
+        boxes green, yellow and red, with an X in the box of the level, and no numbers on screen. Hash's five bands go on
+        the three boxes by BAND_BOX. A screen reader hears the type and the level's word ("Bandits: Low", "Hash: Rare").
+        With lv, the rows are filled now (a city, a land past the edge); without, it is the shared road-circle panel's,
+        and the script picks each row's box and word from the pressed circle (data-pick, data-bandits, data-hash …)."""
+        rows = ''
+        for ty in d_types:
+            n = lv.get(ty['id']) if lv is not None else None
+            if lv is not None and n is None:
+                continue
+            band = bool(ty.get('bands'))
+            box = BAND_BOX.get(n) if band else n
+            if lv is not None and box not in (1, 2, 3):
+                continue
+            words = ({b: w['name'] for b, w in w_bands.items()} if band else {k: v['title'] for k, v in d_levels.items()})
+            word_key = f'{ty["id"]}-band' if band else ty['id']
+            pick = (lambda key: f' data-pick="{esc(key)}"') if lv is None else (lambda key: '')
+            on = (lambda v, want: ' is-picked' if want is not None and v == want else '')
+            boxes = ''.join(f'<span class="layer-map__danger-box layer-map__danger-box--{k}{on(k, box)}" data-value="{k}"></span>' for k in (1, 2, 3))
+            said = ''.join(f'<span class="layer-map__danger-word{on(k, n)}" data-value="{k}">{esc(w)}</span>' for k, w in words.items())
+            rows += (f'<li class="layer-map__danger-row"{" data-pick-any" if lv is None else ""}><span class="layer-map__danger-type">{esc(ty["title"])}</span>'
+                     f'<span class="layer-map__danger-boxes" aria-hidden="true"{pick(ty["id"])}>{boxes}</span>'
+                     f'<span class="layer-map__danger-said"{pick(word_key)}>{said}</span></li>')
+        return f'<ul class="layer-map__danger-grid">{rows}</ul>' if rows else ''
+
+    def danger_data(lv):
+        """A road circle's levels for danger_grid()'s shared panel: each type's box (1 to 3) and Hash's own band."""
+        out = ''
+        for ty in d_types:
+            n = lv.get(ty['id'])
+            if n is None:
+                continue
+            if ty.get('bands'):
+                if n in BAND_BOX:
+                    out += f' data-{ty["id"]}="{BAND_BOX[n]}" data-{ty["id"]}-band="{n}"'
+            elif n in d_levels:
+                out += f' data-{ty["id"]}="{n}"'
+        return out
     places = data['places']
     by_id = {p['id']: p for p in places}
     landmarks = {}
@@ -554,6 +598,19 @@ def build(b, m):
         return (f'<div class="layer-map__closeup" style="aspect-ratio:{zw}/{zh}"><img src="{pics["plain"]}" alt="{esc(T["zoom"])}" loading="lazy" decoding="async" '
                 f'style="width:{W / zw * 100:.2f}%;left:{-x0 / zw * 100:.2f}%;top:{-y0 / zh * 100:.2f}%"></div>')
 
+    def lane_text(l):
+        """A lane off the map, in words; with 'to', the land it leads to and that land's nature, which marks the lane (#471)."""
+        text = (f'Off the map from {by_id[l["from"]]["name"]}, {l["heading"]}: {l["circles"]} circles to the edge' if l.get('from')
+                else f'A lane {l["heading"]}: {l["circles"]} circles')
+        if l.get('to') in by_id:
+            n = ((danger.get('off_map') or {}).get(l['to']) or {}).get('nature')
+            text += f'. {T["lane_to"]} {by_id[l["to"]]["name"]}' + (f', {T["lane_nature"]}: {d_levels[n]["title"]}' if n in d_levels else '')
+        return text
+    lanes_to = {}   # each land past the edge: the lanes that lead to it, listed in its dialog (#471)
+    for l in data.get('lanes', []):
+        if l.get('to'):
+            lanes_to.setdefault(l['to'], []).append(lane_text(l))
+
     for kind, heading in (('city', 'Cities'), ('village', 'Villages'), ('poi', 'Points of interest')):
         rows = []
         md += [f'## {heading}', '']
@@ -565,9 +622,9 @@ def build(b, m):
             dp = danger.get('places', {}).get(p['id'])
             edge = (danger.get('off_map') or {}).get(p['id']) if p.get('off_map') else None
             if edge and edge.get('nature') in d_levels:   # a land past the edge (#439): its nature level, in its dialog only
-                facts += f'<div><dt>{esc(T["danger"])}</dt><dd>{esc(danger_text({"nature": edge["nature"]}))}</dd></div>'
-            if dp:   # the Danger types layer (#426): the city's own levels
-                facts += f'<div><dt>{esc(T["danger"])}</dt><dd>{esc(danger_text(levels("places", p["id"])))}</dd></div>'
+                facts += f'<div><dt>{esc(T["danger"])}</dt><dd>{danger_grid({"nature": edge["nature"]})}</dd></div>'
+            if dp:   # the Danger types layer (#426): the city's own levels, as boxes (#470)
+                facts += f'<div><dt>{esc(T["danger"])}</dt><dd>{danger_grid(levels("places", p["id"]))}</dd></div>'
             inside = ''
             md_line = (f'- **{p["name"]}** (X {p["x"]}, Y {p["y"]})' + (f', population {p["pop"]:,}' if p.get('pop') else '')
                        + (', ruins, no population' if p.get('ruins') else '')
@@ -609,6 +666,8 @@ def build(b, m):
                 kind_label = f'{KIND[kind]} · {T["off_map_kind"]}'
             panels[p['id']] = (f'<h3><span>{esc(p["name"])}</span>{xy(p)}</h3><p class="layer-map__kind">{esc(kind_label)}</p>{zoom(p)}'
                                + (f'<dl class="layer-map__facts">{facts}</dl>' if facts else '') + city_btn + f'{inside}'
+                               + (f'<h4>{esc(T["lanes_here"])}</h4><ul class="layer-map__routes">'
+                                  + ''.join(f'<li>{esc(t)}</li>' for t in lanes_to[p['id']]) + '</ul>' if p['id'] in lanes_to else '')
                                + (_more(link, T['more'], T['bts']) if link else f'<p class="layer-map__none">{esc(T["no_notes"])}</p>'))
             arrow = EDGE_ARROWS.get(p.get('off_map'))
             label = (f'{p["name"]} {arrow}' if p.get('off_map') == 'east' else f'{arrow} {p["name"]}') if arrow else p['name']
@@ -642,8 +701,7 @@ def build(b, m):
         rid = f'l{i + 1}'
         for c in l['ids']:
             on_routes.setdefault(c, []).append(rid)
-        text = (f'Off the map from {names[l["from"]]}, {l["heading"]}: {l["circles"]} circles to the edge' if l.get('from')
-                else f'A lane {l["heading"]}: {l["circles"]} circles')
+        text = lane_text(l)
         route_li += f'<li data-route="{rid}">{esc(text)}</li>'
         md.append(f'- {text}')
     md.append('')
@@ -653,7 +711,8 @@ def build(b, m):
         circles_svg += (f'<ellipse class="layer-map__circle" cx="{c["x"]}" cy="{c["y"]}" rx="46" ry="36" fill="{looks[c["look"]]}" '
                         f'data-open="circle" data-n="{c["id"]}" data-look="{esc(c["look"])}" data-routes="{rs}" data-x="{c["x"]}" data-y="{c["y"]}"'
                         + (f' data-art="On the map\'s art this circle is {esc(c["art"])}."' if c.get('art') else '')
-                        + (f' data-danger="{esc(danger_text(levels("circles", c["id"])))}"' if str(c['id']) in danger.get('circles', {}) else '') + '/>')
+                        + (f' data-danger="{esc(danger_text(levels("circles", c["id"])))}"{danger_data(levels("circles", c["id"]))}'
+                           if str(c['id']) in danger.get('circles', {}) else '') + '/>')
     # every circle's number, over the circles: an option the reader switches on ("Circle numbers")
     # a look can give its numbers a colour of their own ('numbers': deep blue's are blue, #447)
     nums = data.get('numbers', {})
@@ -664,7 +723,7 @@ def build(b, m):
         '<p class="layer-map__kind">A step of travel on the road tracking map</p>'
         '<dl class="layer-map__facts"><div><dt>Colour</dt><dd data-fill="look"></dd></div>'
         f'<div><dt>{esc(T["xy"])}</dt><dd translate="no">X <span data-fill="x"></span>, Y <span data-fill="y"></span></dd></div>'
-        f'<div><dt>{esc(T["danger"])}</dt><dd data-fill="danger"></dd></div></dl>'
+        f'<div data-pick-any><dt>{esc(T["danger"])}</dt><dd>{danger_grid()}</dd></div></dl>'
         '<p class="layer-map__art" data-fill="art"></p>'
         f'<h4>On these roads</h4><ul class="layer-map__routes">{route_li}</ul>'
         '<p class="layer-map__none" data-no-routes hidden>Not on a road in the route table yet.</p>'

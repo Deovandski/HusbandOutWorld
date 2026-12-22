@@ -12,6 +12,9 @@
 //   data-open="panel"       pressing it opens that panel in the dialog; with data-goto the map scrolls to it first
 //   data-x / data-y         where it is, in the picture's own pixels (data-w × data-h)
 //   data-fill="key"         inside a panel: filled from the pressed element's data-key (shared panels, like road circles)
+//   data-pick="key"         inside a panel: of its [data-value] children, the one equal to the pressed element's data-key
+//                          gets the class is-picked (the danger boxes and their words, #470); data-pick-any on a part
+//                          hides it when nothing inside it was picked (a circle with no danger levels)
 //   data-routes="a b"       on the pressed element: only the panel's [data-route] items listed here are shown
 //   data-zoom="in|out|fit"  zoom buttons;  data-picker: the X/Y picker's checkbox
 //   data-n="12"            a number it goes by, for el.layerMap.tag() below (the road circles carry theirs)
@@ -383,6 +386,18 @@
       copyNode.removeAttribute('id');
       copyNode.querySelectorAll('[data-fill]').forEach(function (slot) {
         slot.textContent = el && el.dataset[slot.dataset.fill] != null ? el.dataset[slot.dataset.fill] : '';
+      });
+      copyNode.querySelectorAll('[data-pick]').forEach(function (slot) {   // one of several, picked by the pressed element (#470)
+        var v = el ? el.getAttribute('data-' + slot.dataset.pick) : null, any = false;
+        slot.querySelectorAll('[data-value]').forEach(function (o) {
+          var on = v != null && o.dataset.value === v;
+          o.classList.toggle('is-picked', on);
+          any = any || on;
+        });
+        if (any) slot.removeAttribute('data-unpicked'); else slot.setAttribute('data-unpicked', '');
+      });
+      copyNode.querySelectorAll('[data-pick-any]').forEach(function (part) {   // a part with nothing picked in it is hidden
+        part.hidden = !part.querySelector('[data-pick]:not([data-unpicked])');
       });
       var routes = copyNode.querySelectorAll('[data-route]');
       if (routes.length) {

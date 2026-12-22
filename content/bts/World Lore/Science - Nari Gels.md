@@ -519,8 +519,15 @@ On gear, the vine's sap does the work; the nari carries it into the body for Tie
 
 Made from ground nari mixed with Hotasol glow, the belly paste a courting Hotasol lights the shallows with. A Nari Gel shop makes it, for less when the customer brings the glow.
 
+- **Inventor:** A fisherman, but nobody knows exactly where: many stories tell of many fishermen inventing it.
+- **Subversions:** Since it was invented many times over, there are many, many different subversions, from how big it glows to the type of light.
 - **Usage:** Rubbed on a lure, it glows like a courting Hotasol. At dusk and at night, the fish that eat Hotasol follow the glow straight to the hook: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa.
 
 | Tier | Effect |
 |---|---|
 | I (Cosmetic) | Rubbed on a lure, it glows yellow through the night. |
+| II (Localized) | Rubbed on the hands, they glow yellow through the night, enough to tie a knot, bait a hook or read a chart without a lamp. The skin there stays faintly yellow by day. |
+| III (Regional) | Swallowed, the belly and chest glow through the skin at dusk and at night, like a courting Hotasol, lighting the water around a swimmer. The glow can't be put out, and it draws the fish that eat Hotasol, and bigger hunters too. |
+| IV (Whole Body) | The whole body glows yellow for about a day, bright enough to light a boat's deck or the shallows around it. Anything that hunts by sight at night finds the person: every predator in the river follows the glow straight to dinner. |
+
+**Cost:** about 6 Pearls for a Tier I dose.
