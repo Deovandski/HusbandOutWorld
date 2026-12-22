@@ -55,6 +55,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M25 | Sunland, and the Nature levels of Sunland and Woodland | Applied |
 | M26 | The lands the lanes off the map lead to, and new lanes to Woodland and Sunland | Applied; the new lanes' circle counts are his to rule |
 | M27 | Byblood and Bysun, Sweetlake's two villages by the shore | Applied; Byblood's boat crossing (2 circles) is the AI's drawing, his to rule |
+| M28 | Three new roads: Saltwater to circle 193, Ganyrami Bay to Sanbi by sea, and Sundeath to Midridge | Applied; the circles and their counts (9, 17 and 8) are the AI's drawing, his to rule |
 
 ---
 
@@ -765,3 +766,22 @@ GitHub issue #487, from the Vraki West March campaign's lanes off the map (Vraki
 - 1: the crossing stays 2 circles (289, 290).
 - 2: `content/world-map.json` › routes: **Sweetlake to Blood** crosses the lake by Byblood: 290, 289, 216, 217, 222, 5 circles (it was 201, 195, 191, 202, 207, 216, 217, 222 by Bysun, 8). The crossing is now that road's water part, so the separate Byblood to Sweetlake village road above is taken out again, in line with his answer that the villages sit right on a circle. Bysun's crossing (195, 201) stays on the Sundeath to Sweetlake road. The question is out of `questions`.
 - `decided`: the rulings above.
+
+---
+
+## M28. Three new roads: Saltwater to circle 193, Ganyrami Bay to Sanbi by sea, and Sundeath to Midridge
+
+GitHub issue #510. On 2026-12-22 Deovandski asked for three roads, with two screenshots of the Interactive World Map: on the first he drew a red line from Ganyrami Bay straight north-east across the open sea to Sanbi's shore by Saltwater, and ringed circle 193 on the Sanbi to Triangle lane in white; on the second he drew a red line from Sundeath east across the grassland to Midridge.
+
+**His words** (2026-12-22, in the chat, word for word)
+> On HusbandOutWorld:
+> Add circles to connect Saltwater to Circle 193. Also add a more direct connection from Ganyrami bay to sanbi. Also add yellow circles from Sundeath to Midridge.
+
+**Applied**
+- `content/world-map.json` › circles: 26 new circles, 291 to 316, each touching the next, the first and last touching the place or circle they join, checked against the plain map picture (the sea lanes on open water, the Sundeath road on land). They are drawn by the map's code from the file, like every circle (M23).
+- **Saltwater to circle 193**, deep blue (every waterway is deep blue, M24): 291 (2385, 1132), just off Saltwater's lighthouse on Sanbi's south shore, then 292, 293 and 294 south over Sanbi Bay to circle 193. A road needs a place at each end, so the new road is **Saltwater to Triangle**, going on down the Sanbi to Triangle lane: 291, 292, 293, 294, 193, 205, 211, 228, 234, **9 circles**.
+- **Ganyrami Bay to Sanbi**, deep blue, along his line, straight across the open sea: 295 to 300 from Ganyrami Bay's lighthouse to circle 210 on the Deltacross to Triangle lane, 301 to 303 on to circle 187 on the Forway to Triangle lane, and 304 to 308 on to 291, the landing on Sanbi's shore by Saltwater (his line ends there, under Sanbi's walls). Where it crosses the two lanes it goes through their circles (210, 187) rather than over them, so a traveller can change lanes there. **17 circles**: 295, 296, 297, 298, 299, 300, 210, 301, 302, 303, 187, 304, 305, 306, 307, 308, 291.
+- **Sundeath to Midridge**, yellow, as he asked, along his line: 309 (420, 1152) sits by Sundeath, in the gap between circles 154 and 141 where his line starts, then 310 to 316 east across the grassland, along the edge of the Gandew Desert and past the small lakes, to Midridge. **8 circles**: 309 to 316.
+- `routes`: the three roads, in the table's Village roads (2026-12-22).
+- `danger` › circles: each new circle takes the bandits level of the nearest circle of its kind (a waterway's from the nearest waterway, a land road's from the nearest land road) and the nature level of the nature area it sits in; the build works out their Hash band.
+- The counts (9, 17 and 8) and the circles' spots are the AI's drawing and are his to rule. They are in `questions` until he does, and his request is in `decided`.
