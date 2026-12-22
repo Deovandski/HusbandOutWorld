@@ -479,6 +479,7 @@ def build(b, m):
          'factions_note': 'Where each bandit and black-market faction works. Factions share ground, so their colours overlap; '
                           'hatched ground is a faction\'s old ground. Press an area for the faction.',
          'danger_type': 'Danger type', 'off_map': 'off the map', 'off_map_kind': 'Off the map', 'band': 'band',
+         'lane_to': 'It leads to', 'lane_nature': 'nature past the edge', 'lanes_here': 'Lanes off the map to here',
          'hash_note': 'Land takes the band of its nearest water, never across a cliff or a mountain range; a few places follow the author\'s rulings.',
          'life_note': 'Where each creature and plant of the World Lore lives, as the author rules it: where it lives is solid, where it is also found (fewer, sometimes) is fainter and dashed.',
          'lives': 'Where it lives', 'also': 'Also found', 'edge': 'Past the map\'s edge', 'habitat': 'Habitat, in the World Lore:', 'about': 'About it',
@@ -597,6 +598,19 @@ def build(b, m):
         return (f'<div class="layer-map__closeup" style="aspect-ratio:{zw}/{zh}"><img src="{pics["plain"]}" alt="{esc(T["zoom"])}" loading="lazy" decoding="async" '
                 f'style="width:{W / zw * 100:.2f}%;left:{-x0 / zw * 100:.2f}%;top:{-y0 / zh * 100:.2f}%"></div>')
 
+    def lane_text(l):
+        """A lane off the map, in words; with 'to', the land it leads to and that land's nature, which marks the lane (#471)."""
+        text = (f'Off the map from {by_id[l["from"]]["name"]}, {l["heading"]}: {l["circles"]} circles to the edge' if l.get('from')
+                else f'A lane {l["heading"]}: {l["circles"]} circles')
+        if l.get('to') in by_id:
+            n = ((danger.get('off_map') or {}).get(l['to']) or {}).get('nature')
+            text += f'. {T["lane_to"]} {by_id[l["to"]]["name"]}' + (f', {T["lane_nature"]}: {d_levels[n]["title"]}' if n in d_levels else '')
+        return text
+    lanes_to = {}   # each land past the edge: the lanes that lead to it, listed in its dialog (#471)
+    for l in data.get('lanes', []):
+        if l.get('to'):
+            lanes_to.setdefault(l['to'], []).append(lane_text(l))
+
     for kind, heading in (('city', 'Cities'), ('village', 'Villages'), ('poi', 'Points of interest')):
         rows = []
         md += [f'## {heading}', '']
@@ -652,6 +666,8 @@ def build(b, m):
                 kind_label = f'{KIND[kind]} · {T["off_map_kind"]}'
             panels[p['id']] = (f'<h3><span>{esc(p["name"])}</span>{xy(p)}</h3><p class="layer-map__kind">{esc(kind_label)}</p>{zoom(p)}'
                                + (f'<dl class="layer-map__facts">{facts}</dl>' if facts else '') + city_btn + f'{inside}'
+                               + (f'<h4>{esc(T["lanes_here"])}</h4><ul class="layer-map__routes">'
+                                  + ''.join(f'<li>{esc(t)}</li>' for t in lanes_to[p['id']]) + '</ul>' if p['id'] in lanes_to else '')
                                + (_more(link, T['more'], T['bts']) if link else f'<p class="layer-map__none">{esc(T["no_notes"])}</p>'))
             arrow = EDGE_ARROWS.get(p.get('off_map'))
             label = (f'{p["name"]} {arrow}' if p.get('off_map') == 'east' else f'{arrow} {p["name"]}') if arrow else p['name']
@@ -685,8 +701,7 @@ def build(b, m):
         rid = f'l{i + 1}'
         for c in l['ids']:
             on_routes.setdefault(c, []).append(rid)
-        text = (f'Off the map from {names[l["from"]]}, {l["heading"]}: {l["circles"]} circles to the edge' if l.get('from')
-                else f'A lane {l["heading"]}: {l["circles"]} circles')
+        text = lane_text(l)
         route_li += f'<li data-route="{rid}">{esc(text)}</li>'
         md.append(f'- {text}')
     md.append('')
