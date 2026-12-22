@@ -136,11 +136,6 @@
       "find": "[Isekai World Calendar](https://docs.google.com/spreadsheets/d/1tJy2C_-z7Xsqmm1GEYcYjMLbCUYr6D0gb0TM2Vo5200/edit#gid=0)",
       "replace": "[Isekai World Calendar](Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx)",
       "why": "Points to the spreadsheet's copy in this repository instead of Google Drive (the author's rule: link to the website or the repository, not Google Drive)."
-    },
-    {
-      "find": "prosperity treaty came into effect in 671 A.G.",
-      "replace": "prosperity treaty came into effect in 680 A.G.",
-      "why": "The author's decision (issue #103, W3): the World Timeline's 680 A.G. is the official year the Prosperity Treaty came into effect."
     }
   ],
   "Legacy/Behind The Scenes/World Lore/Races.md": [
@@ -282,21 +277,6 @@
     }
   ],
   "Legacy/Behind The Scenes/World Lore/World Timeline.md": [
-    {
-      "find": "Greedy Humans Period (\\~570 A.G \\- \\~671 A.G.)",
-      "replace": "Greedy Humans Period (\\~570 A.G \\- \\~680 A.G.)",
-      "why": "The Prosperity Treaty starts in 680 A.G., the author's decision W3 (issue #103, see the World Map Q&A)."
-    },
-    {
-      "find": "The Prosperity Treaty Period (\\~671 A.G. \\- Current)",
-      "replace": "The Prosperity Treaty Period (\\~680 A.G. \\- Current)",
-      "why": "The Prosperity Treaty starts in 680 A.G., the author's decision W3 (issue #103, see the World Map Q&A)."
-    },
-    {
-      "find": "The Prosperity Treaty Period (671 \\- Current)",
-      "replace": "The Prosperity Treaty Period (680 \\- Current)",
-      "why": "The Prosperity Treaty starts in 680 A.G., the author's decision W3 (issue #103, see the World Map Q&A)."
-    },
     {
       "find": "\\~2,650 B.G. The Buhraies mounted a secret assault through the desert, but the desert killed off most of them. Upon reaching the Fuhraies, the army left over was easily massacred.",
       "replace": "\\~2,650 B.G. The Finaies mounted a secret assault through the desert to massacre the Fuhraies, but the desert killed off most of them. The Fuhraies holed up inside their newly created mountain, Fuhrair, and the army left over was easily massacred.",
@@ -547,6 +527,11 @@
       "find": "This has never happened since Forway was established, so it’s just a news type in theory.",
       "replace": "Any payer can also request it for a hostage or kingdom-scale case, but it has never been paid for since Forway was established, so it’s just a news type in theory.",
       "why": "Vol 3 has Lofinghy offer a Level four emergency for Harry's search. The author's ruling, World Lore Q&A › Lore Consistency, #284."
+    },
+    {
+      "find": "The corners are decorated with four small peals unless you are an adventurer. Amethyst, Aquamarine, and Sapphire adventurers will have the corner balls of their badges matched accordingly.",
+      "replace": "The corners are decorated with four small iron balls unless you are an adventurer. Pearl, Amethyst, Aquamarine, and Sapphire adventurers will have the corner balls of their badges matched accordingly.",
+      "why": "Iron for a citizen, as Eiri's badge has in Vol 1, and pearl for a Pearl adventurer (the author's ruling, World Lore Q&A › Lore Consistency, #533)."
     }
   ],
   "Legacy/Public/races.md": [
@@ -627,6 +612,11 @@
       "find": "not as intelligent as cats, yet just as finicky",
       "replace": "not as intelligent as Bagarisas, yet just as finicky",
       "why": "No goats or cats in Vraki (Vol 4 Draft 2, Q8); the author's ruling, World Lore Q&A › Lore Consistency, #271."
+    },
+    {
+      "find": "even on a Cruru leathery skin",
+      "replace": "even on a Cruro's leathery skin",
+      "why": "Typo (#533)."
     }
   ],
   "Legacy/Public/flora.md": [
@@ -715,14 +705,26 @@
       "why": "Pussy Power rebranded as the PPs, and the new insignia is the official one (the author's ruling, World Lore Q&A › Factions and Danger Types, F12, #426). The public text calls them the PPs, and the Pussy Power back lore is told in the faction's Behind The Scenes notes (F14, #456), where the old insignia is too."
     },
     {
-      "find": "At least Pussy Power members are easy to spot",
-      "replace": "At least PPs members are easy to spot",
-      "why": "The public text calls them the PPs; Pussy Power is the old name, told in the faction's Behind The Scenes notes (the author's ruling, World Lore Q&A › Factions and Danger Types, F14, #456)."
+      "find": "At least Pussy Power members are easy to spot as they wear their insignia around their right arm, so keep communication with them at a minimum",
+      "replace": "PPs members are not as easy to spot as they once were: the group kinda splintered into subgroups that are hard to track and separate, though they still seem to try to keep a coherent image. So keep communication with them at a minimum",
+      "why": "The public text calls them the PPs (F14, #456), and they no longer wear one standard insignia (the author's ruling, World Lore Q&A › Lore Consistency, #533)."
     },
     {
       "find": "That promise led them to grow their rank into a medium-sized faction.",
       "replace": "That promise led them to grow in size to a formidable scale.",
       "why": "Factions no longer have sizes (F11); the author reworded the line (World Lore Q&A › Factions and Danger Types, F15, #456)."
+    },
+    {
+      "find": "Their latest self-reported size was 273 which would place them into one of the largest guilds ever.",
+      "replace": "At their peak, their self-reported size was 273, which would have placed them among the largest guilds ever; now they are 50+.",
+      "why": "273 was their size as Pussy Power; now they are 50+ (the author's ruling, World Lore Q&A › Lore Consistency, #533)."
+    }
+  ],
+  "Legacy/Public/economy-uoms.md": [
+    {
+      "find": "Or even a tamed Big Winga!",
+      "replace": "Or even a Big Winga egg!",
+      "why": "An egg costs an Aquamarine and a tamed one a Sapphire (the author's ruling, World Lore Q&A › Lore Consistency, #258)."
     }
   ]
 }

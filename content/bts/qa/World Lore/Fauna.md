@@ -142,3 +142,7 @@ The Fihi is also found, fewer, sometimes, in the Tolerideme Sea: the author's "y
 ## Sinoi the Fisherman Q&A follow-up (2026-12-22, P23, issue #491)
 
 The Fihi lives in the Tolerideme Sea, not only "also found, fewer, sometimes": asked "City.md says most people catch Fihi on the Buhraies Plains: should the Tolerideme Sea be a home water (main, full bite rate) rather than "also"?", the author answered "Yes for Fihi.", saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P23). The abridged Habitat line now says it also lives in the Tolerideme Sea, where most people catch their Fihi (City.md › Flatland › Abandoned Docker (#3): "Most people catch Fihi on the Buhraies Plains instead"). Also changed in the raw notes.
+
+## Lore Consistency Q&A (2026-12-22, #533)
+
+Both Monica and Monika are official, and Monika is the scientific spelling (replaces N1's "the right one"). The Ptaina gets its size and price, and the Sanbi and Fihi their prices, from Sinoi the Fisherman. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/533 - Lore sync.md`. Also changed in the raw notes.

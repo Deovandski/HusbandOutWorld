@@ -163,3 +163,7 @@ Sweetlake's intro gets its two villages by the shore, Byblood and Bysun: the con
 Follow-up (2026-12-22, M27): Bysun's name is because of being closer to Sundeath, and Byblood has its own boat crossing to the islands, like Bysun, from the author's follow-up answers saved word for word in the same M27 ("Bysun is because of being closer to Sundeath.", and "Yes!" to Byblood getting its own crossing). Polished: "Bysun is because of being closer to Sundeath" reads "Bysun, which is named so because of being closer to Sundeath". The same lines are in the raw notes, with their pointer.
 
 Second follow-up (2026-12-22, M27): the road to Blood crosses the lake at Byblood (the author's "Yes" to going by Byblood, 5 circles instead of 8), added to the same line.
+
+## Lore Consistency Q&A (2026-12-22, #533)
+
+Tastyleaf's leather can be Crocus or Cruro; most people feel a bit weird using Cruro leather. The line about humans who skinned swindling Cruros (C6) stays. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/533 - Lore sync.md`. Also changed in the raw notes.

@@ -90,7 +90,7 @@
   * Everyn  
   * Evelyn  
 * **Approximated Age**  
-  * \~810 A.G. \- 750 A.G.  
+  * \~750 A.G. \- \~810 A.G.  
 * **Isekai History**  
   * Buhraies unchained Wood People's behavior, causing a massacre of Humans across the Buhraies plains over the years. However, humans found a way to use Wood People as a barrier against the other Wood People.  
   * One of the villages that formed was commanded by three ladies  

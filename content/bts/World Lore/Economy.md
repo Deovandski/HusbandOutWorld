@@ -43,7 +43,7 @@ Forway is part of all four regions, and so is any village within a region's shar
 
 # Balls Currency › Isekai History
 
-Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Balls are made throughout the kingdom, and the city or kingdom's embassy oversees their manufacturing. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint.
+Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Forway mints every ball, and the city or kingdom's embassy oversees any work done there for Forway's mint; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint.
 
 There are four balls. From the most valuable:
 
@@ -87,7 +87,7 @@ Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier V
 - **Where it comes from:** mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).
 - **Size:** slightly bigger than a fingernail, about 2 cm across.
 - **Worth:** 10 Aquamarine, 100 Amethyst or 5,000 Pearls.
-- **What it buys:** a fully grown tamed egua; properties; slavery contracts; guilds; sapphire-level lodging (The Black Bathtub in Forway, The Corkscrew & Shovel in Tolerideme, Half Face Hotel in Freeish, The Biggest Catch in Sanbi and The Mountain Greeting in Gandew); specialized education; Tier IX+ Soul Energy.
+- **What it buys:** a fully grown tamed egua; an adult tamed Big Winga; properties; slavery contracts; guilds; sapphire-level lodging (The Black Bathtub in Forway, The Corkscrew & Shovel in Tolerideme, Half Face Hotel in Freeish, The Biggest Catch in Sanbi and The Mountain Greeting in Gandew); specialized education; Tier IX+ Soul Energy.
 
 # Aquamarine
 
@@ -95,7 +95,7 @@ Over a year (73 weeks), that's 3,504 Pearls at Tier I, up to 35,040 for a Tier V
 - **Where it comes from:** mined from Flatland City to Blood City, deep inside the mountains (about 1 km down).
 - **Size:** slightly bigger than a fingernail, about 2 cm across.
 - **Worth:** 10 Amethyst or 500 Pearls.
-- **What it buys:** custom-crafted armor and weapons, or good gear in general; a young tamed egua; an adult tamed Big Winga; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.
+- **What it buys:** custom-crafted armor and weapons, or good gear in general; a young tamed egua; a Big Winga egg; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.
 
 # Amethyst
 

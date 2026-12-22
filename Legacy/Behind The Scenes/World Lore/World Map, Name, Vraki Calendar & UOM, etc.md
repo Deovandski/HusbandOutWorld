@@ -116,7 +116,7 @@
 
 ## **Four Kingdoms**
 
-* **To make names, contracts, and negotiations easier, Forway implemented a naming schema that began with any kingdom child born after the prosperity treaty came into effect in 671 A.G.**  
+* **To make names, contracts, and negotiations easier, Forway implemented a naming schema that began with any kingdom child born after the prosperity treaty came into effect in 680 A.G.**  
 * **NAME PLACE GUILD**  
   * **Given by parents at birth. Uniqueness and name characteristics vary by region.**  
   * **City of origin or main residence.**  

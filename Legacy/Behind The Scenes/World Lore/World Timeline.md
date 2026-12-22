@@ -216,9 +216,9 @@
   * During this period, Gandew kept out of human affairs, while making use of Goodbye Cliff.  
     * Flatland City came to be during this time.  
   * \~375 A.G. Gandew Common Duel Rights & Duties was established. Evolved over the years.  
-* **Greedy Humans Period (\~570 A.G \- \~671 A.G.)**  
+* **Greedy Humans Period (\~570 A.G \- \~680 A.G.)**  
   * See Humans \> The Greed Period.  
-* **The Prosperity Treaty Period (\~671 A.G. \- Current)**  
+* **The Prosperity Treaty Period (\~680 A.G. \- Current)**  
   * Darfaries, Wozefaries & Sorefaries were now on equal footing with humans in the law, but they still kept some traditions, which was allowed since each kingdom could have its own set of laws as long as it obeyed the prosperity treaty.  
   * See Humans \> The Prosperity Treaty Period.
 
@@ -239,10 +239,10 @@
   * As the years passed, the bandit leader grew old, and fighting for power started between his children, including some of the previous gang members who wanted further compensation for their work.  
   * A gang war broke out between them until most of them died. The war ended when the remaining gang members split all the riches among themselves and disbanded the now militia-sized bandit gang. Some stayed behind seeking a more normal life, while others traveled far and wide in search of fortune.  
   * As time passed, Flatland grew into the center of the oasis with many economic activities, such as training Sorefaries as hunter companions.  
-* **Greedy Humans Period (\~570 A.G \- \~671 A.G.)**  
+* **Greedy Humans Period (\~570 A.G \- \~680 A.G.)**  
   * Several Wozefaries and Sorefaries began to spread throughout the kingdoms. Some knew how to grease the wheels to get a good life, while others ended up being slaves.  
   * See Humans \> The Greed Period  
-* **The Prosperity Treaty Period (671 \- Current)**  
+* **The Prosperity Treaty Period (680 \- Current)**  
   * Darfaries, Wozefaries & Sorefaries were now on equal footing with humans in the law.  
   * See Humans \> The Prosperity Treaty Period.
 

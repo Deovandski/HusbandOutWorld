@@ -41,9 +41,9 @@ The PPs, once Pussy Power, went through a rebranding, a mix of politics and dram
 
 **Recruitment:** woman to woman.
 
-**Identification:** they wear their insignia on dog tags, and their badge proudly on their right arm.
+**Identification:** as Pussy Power, they wore their insignia on dog tags, and proudly on their right arm. Now it isn't as standardized: the PPs kinda splintered off into subgroups that are hard to track and separate, though they still seem to try to keep a coherent image.
 
-**Members:** 50+ by Forway's investigation, and they all seem to have equal voices. Publicly, Pussy Power claims a very specific 273 (as of Asa 1039 A.G.); Forway hasn't researched it in depth either, but believes the number is likely inflated.
+**Members:** 50+ now, by Forway's investigation, and they all seem to have equal voices. When they were Pussy Power, it was a very specific 273 (as of Asa 1039 A.G.).
 
 # Black Magina
 

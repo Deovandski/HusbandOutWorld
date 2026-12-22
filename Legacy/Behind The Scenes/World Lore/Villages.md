@@ -82,7 +82,7 @@
 # **Cliffbay**
 
 * **Isekai History**  
-  * Small village off the Gynorami water that meets the ocean.  
+  * Small village off the Ganyrami water that meets the ocean.  
   * Hosts a Lighthouse
 
 * ## **Food/Drink**
@@ -98,7 +98,7 @@
 # **Cocona Island**
 
 * **Isekai History**  
-  * Small village off the Gynorami water that meets the ocean.  
+  * Small village off the Ganyrami water that meets the ocean.  
   * Hosts a Lighthouse
   * Cocona Inn is the village's inn: a place to sleep at amethyst level (average lodging). (See World Lore Q&A › Places to Sleep, Q64.)
 
@@ -177,7 +177,7 @@
 # **Ganyrami Bay**
 
 * **Isekai History**  
-  * Small village off Gynorami Bay.  
+  * Small village off Ganyrami Bay.  
   * Hosts a Lighthouse
 
 * ## **Food/Drink**

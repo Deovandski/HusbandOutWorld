@@ -80,3 +80,7 @@ Banking gets the rough numbers for storing money with Forway (half a percent a d
 ## Sinoi the Fisherman Q&A (2026-12-10, P11, issue #229)
 
 Banking gets what Forway does when a personal loan goes bad: the warning and the call-in (with the game's triggers as rough numbers), the flagged badge and the embassy ban except the window, belongings and stored balls seized (belongings at half their worth), the markets' goodwill lost in every town, a fixed debt with 90% of earnings taken, never forced into the guards, and no more loans once paid. The author decided it for the game on 2026-12-06 and 2026-12-10 and approved it for the World Lore on 2026-12-10, as written, with the rough numbers. The same lines are in the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P11).
+
+## Lore Consistency Q&A (2026-12-22, #533)
+
+Loan sharks follow Sinoi the Fisherman's terms now (30 days, 4% to 5.5% a day), with its extensions: buying a month, begging by Winga mail, and another shark taking over the debt. Iron corner balls for a citizen stay, as settled above. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/533 - Lore sync.md`. Also changed in the raw notes.

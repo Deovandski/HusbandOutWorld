@@ -48,11 +48,11 @@
 
 * The Common Currency among the four kingdoms was introduced by the **Prosperity** **Treaty, Section \#3,** as bartering is forbidden among the treaty parties.  
   * Tolerideme  
-  * Sanbi Kingdown  
-  * Freeish Kingdown  
+  * Sanbi Kingdom  
+  * Freeish Kingdom  
   * Gandew Kingdom  
   * All participants' cities around  
-* Currency is created throughout the kingdom, and the respective city/kingdom embassy oversees its manufacturing.
+* The respective city/kingdom embassy oversees any work on the currency done there, for Forway's mint. (See World Lore Q&A › Lore Consistency, #533.)
   * Forway mints every ball. Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint. (See World Lore Q&A › Lore Consistency, #264.)
 
   # 
@@ -85,6 +85,7 @@
     * 1 Sapphire \= 5,000 Pearls  
   * **Indirect Conversions**  
     * Buy a fully grown tamed Egua  
+    * Buy adult tamed Big Wingas. (See World Lore Q&A › Lore Consistency, #258.)  
     * Buy properties  
     * Slavery contracts.  
     * Buy guilds  
@@ -108,7 +109,7 @@
   * **Indirect Conversions**  
     * Custom-crafted armor/weapons, or good gear in general.  
     * Buy child tamed Eguas  
-    * Buy adult tamed Big Wingas.  
+    * Buy Big Winga eggs. (See World Lore Q&A › Lore Consistency, #258.)  
     * Well protected/guarded travel.  
     * Fancier hotels.  
     * Some people’s entire life savings.  
