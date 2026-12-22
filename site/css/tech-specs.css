@@ -50,3 +50,28 @@ html:is([lang|="ar"], [lang|="hi"], [lang|="th"]) .specs__kicker { letter-spacin
 .spec__why { margin: 1rem 0 0; }
 .spec__why dt { font-weight: 700; margin-top: .6rem; }
 .spec__why dd { margin: .15rem 0 0; color: var(--ink2); }
+/* the document table under the lede and each spec's sheet (sources, code, what it publishes, what it saves) */
+.specs__doc, .spec__sheet {
+  width: 100%; margin: 1rem 0; border-collapse: collapse;
+  font-size: .95rem; line-height: 1.45;
+  border: 1px solid var(--line); background: var(--card);
+}
+.specs__doc th, .specs__doc td, .spec__sheet th, .spec__sheet td {
+  padding: 7px 12px; border-top: 1px solid var(--line);
+  text-align: start; vertical-align: top;
+}
+.specs__doc tr:first-child > *, .spec__sheet tr:first-child > * { border-top: 0; }
+.specs__doc th, .spec__sheet th {
+  width: 9.5rem; font-weight: 700; white-space: nowrap;
+  border-inline-end: 1px solid var(--line);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+.specs__doc code, .spec__sheet code { overflow-wrap: anywhere; }
+/* on a phone the label sits over its value, so long paths keep the whole width */
+@media (max-width: 560px) {
+  .specs__doc tr, .spec__sheet tr { display: block; border-top: 1px solid var(--line); }
+  .specs__doc tr:first-child, .spec__sheet tr:first-child { border-top: 0; }
+  .specs__doc th, .specs__doc td, .spec__sheet th, .spec__sheet td { display: block; width: auto; border: 0; }
+  .specs__doc th, .spec__sheet th { padding-bottom: 2px; white-space: normal; }
+  .specs__doc td, .spec__sheet td { padding-top: 0; }
+}
