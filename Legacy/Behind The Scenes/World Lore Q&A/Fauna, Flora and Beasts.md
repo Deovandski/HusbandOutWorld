@@ -291,6 +291,9 @@ When the Flatland Lakes became a water region of its own (World Map W11), Fauna'
 - Fauna.md › Rakili › Habitat: "Midridge Ponds and the Flatland Lakes."
 - Fauna.md › Food Chains › Desert ponds now names both, the Midridge Ponds and the Flatland Lakes: the Rakili chain (to the Sayna and the desert birds) and Barina eating insects in both; Culuim only in the Midridge Ponds (L10).
 - `content/habitats.json`: Rakili lives in the Flatland Lakes too. `content/water-regions.json`: the Flatland Lakes' line names the Rakili beside the Barina.
+
+---
+
 ## L23. Land regions in the World Lore
 
 GitHub issue #452. The land regions of L12, L16 and L17 were only in `content/habitats.json` and this file; the World Lore named none of them.
