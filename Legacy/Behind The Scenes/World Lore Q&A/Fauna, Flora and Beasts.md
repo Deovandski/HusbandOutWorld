@@ -28,6 +28,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L18 | Built | Applied |
 | L19 | Tenderthrough, Lonllow and Buzeta | Applied |
 | L20 | Koalin and Big Wingas | Applied |
+| L23 | Land regions in the World Lore | Applied |
 
 ---
 
@@ -143,7 +144,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 > Luchuka, it's tagged Freeish Lakes but it is not on sweet lake. Have SweetLake be its own tag, and let's have all current freeish Lakes also tag Sweet Lake.
 
 **Applied**
-- Yabuca is also found in the desert (the wild breed is not in its World Lore entry yet).
+- Yabuca is also found in the desert. The wild breed was written into Flora › Yabuca › Isekai History on 2026-12-21 (GitHub #462).
 - Wooly: the Fuhrair Mountains and Gandew itself; Barina: also the coast; Sweetlake is its own tag.
 
 ---
@@ -293,3 +294,20 @@ Asked on 2026-12-21 (GitHub #451), after the map's Fauna, Flora and Beasts layer
 - Beasts › Koalin: Habitat "Lives in the Sanbi and Cruro Forests, and is also found throughout the lower lands." (his L17: "Koalin: Sanbi and Cruro Forest."; the grasslands to the East are gone). The map already had this.
 - Beasts › Big Wingas: the half bullet now reads "Forway uses them for guards: often as a bird for guards to mount on and fly around, without the guards themselves having to use a nari gel to achieve flight. They are used for quick transportation of goods, scouting and flyovers." The second half is his earlier answer B1 (2026-11-22, in `content/bts/qa/World Lore/Beasts.md`: "Big winga are used by Forway guard to fly around withoit the forest guard themselves having to use nari gel to achieve flight. They are used for quick transportation of goods, scout, fly overs."), which a display fix in `content/fixes.json` used to add; the fix is gone now that the doc says it.
 - Beasts › Flinga: his L14 words were added to the Habitat bullet: "They come from Hifuna, but they are never seen landing anywhere." (Behind The Scenes; the public Website Description still says nobody knows where they nest.)
+## L23. Land regions in the World Lore
+
+GitHub issue #452. The land regions of L12, L16 and L17 were only in `content/habitats.json` and this file; the World Lore named none of them.
+
+**Asked** (2026-12-21): "Land regions (#452): add a Land Regions part to Land.md with each region's name and where it lies?"
+
+**Deovandski** (2026-12-21, word for word)
+> yes
+
+**Asked** (2026-12-21, for the translations, GitHub issue #459): '"Endless Forest" (#459): coined name or plain words?'
+
+**Deovandski** (2026-12-21, word for word)
+> coinamed name. It refers to the endlessFog forest.
+
+**Applied**
+- `Land.md` › Land Regions (a new entry): every land region by name, in the Water Regions' shape, each with where it lies, from its outline in `content/habitats.json` and his rulings above (L2, L4, L7, L12, L13, L15, L16, L17). Endless Forest says it refers to the Endlessfog forest.
+- `content/habitats.json` and Land.md › Land Regions name the same regions: change both together.
