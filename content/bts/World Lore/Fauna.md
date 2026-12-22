@@ -122,7 +122,7 @@ An adult Egua weighs about 900 kg. **Strain** is the share of that body weight i
 Birds native to the deserts, where they spend most of their lives; they come down to the lower plains for the breeding season.
 
 - **Inspired by:** Flamingo with Winga mix.
-- **Habitat:** Lower plains.
+- **Habitat:** The desert, but it does expand a bit toward Forway and down to Sweetlake: it also lives in the open plains near Forway and toward Sanbi.
 - **Tastes like:** Chicken meat near the bone, fattier and stronger.
 - **Food:** Berries & Fruits.
 - **Intelligence:** Cockatoo.
@@ -192,7 +192,7 @@ Their antennae always glow blue. They gather near rotting bodies, usually a sign
 Big flying birds that eat Gyut berries, and their meat tastes sweet. They settle high in the trees to rest and breed, and may attack humans who come too close, depending on past encounters. They're famous for flying fast and high, which makes them hard to hunt. Tamed, they make loyal companions, and since they recognize people's faces and places, they make a great courier service. A Winga flies about twice as far in a day as a rider, about 130 km a day (a ride is about 65 km a day), and a letter takes at least a day. Pink Wingas, which some call Tolerideme Wingas, are incredibly hard to find, since they camouflage themselves really well.
 
 - **Inspired by:** Macaw.
-- **Habitat:** Throughout the Lower and Buhraies Plains, with a larger population in Wingarest.
+- **Habitat:** Winga spreads into the plains and wooded areas: it lives in the Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, and is also found in Woodland, the Freeish Forests and the plains. Pink Winga lives on the plateau only (the Buhraies Plains). There's a larger population in Wingarest.
 - **Tastes like:** Honey turkey breast, but not as tender.
 - **Food:** Primarily Gyut Berries.
 - **Intelligence:** Parrot.
@@ -269,7 +269,7 @@ Created by a Buhraies who fell in love with a Lishie and had to prove himself, w
 A frog known for staying underwater for a long time and for the toxins on its back. Its tail is useful for nari gels too.
 
 - **Inspired by:** Frog.
-- **Habitat:** Ponds.
+- **Habitat:** Ponds (the Freeish Lakes, Sweetlake and the Flatland Lakes), and also the coastal areas.
 - **Tastes like:** Light chicken or white fish.
 - **Food:** Insects.
 - **Intelligence:** Frog.
@@ -392,7 +392,7 @@ A fish famous for controlling elemental energy: absorbing, creating or releasing
 The Sanbi Kingdom is named after this fish, its main food source and economy. It's famous for taking all of a normal human's strength to reel in: even muscular fishermen catch at most 2 adults a day, if they're lucky, unless they tap into nari gels and the like. An adult Sanbi is 40 to 110 cm long. It's caught day and night; by how often it bites next to a normal day, spring is ×0.9 and winter ×1.4. Younger Sanbi keep by the Sanbi Kingdom's shore, with the Dock Sanbi; adults are out in the ocean. More in the novel The True Sanbi King.
 
 - **Inspired by:** Kushlukia.
-- **Habitat:** Mainly in the ocean to the east of the Sanbi Kingdom.
+- **Habitat:** Mainly in the ocean to the east of the Sanbi Kingdom. Like Sabala, it lives in the waters Sinoi the Fisherman fishes it from: the shores and sea of the Sanbi Kingdom (Sanbi, Tastyleaf, Triangle and Endlessfog).
 - **Tastes like:** Tuna.
 - **Food:** Gulps down smaller fish.
 - **Intelligence:** Tuna/Shark.
@@ -493,7 +493,7 @@ Looks like a fox, but is as rocky as a horned lizard. Very friendly with humans,
 Night hunters, known for snacking on humans when given the chance. They run fast and are skilled in close combat with their claws. They tend to be defensive, except at night, when they come out to hunt.
 
 - **Inspired by:** Vulpes Vulpes.
-- **Habitat:** Mostly in the dense forests around Blood City and the Freeish Kingdom.
+- **Habitat:** Mostly in the dense forests around Blood City and the Freeish Kingdom. Also found on the plains and in the other forests, and common in the forests all the way to the bottom left of the map (Woodland).
 - **Tastes like:** Gamy and tough.
 - **Food:** Loves eating Bagarisa, and snacks on humans given the chance.
 - **Intelligence:** Leopard.
