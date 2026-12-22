@@ -13,7 +13,8 @@
 // city, which travels from its city), a land past the map's edge (by its lane, to the edge), or any spot: a press on the
 // map with "Pick on the map", or "X 1234, Y 567" typed. A spot away from the roads walks to the nearest circles (Off the
 // road, at off_road.km_per_day). It finds the fewest circles (each a day's stage), the fares by the road each circle is
-// on and the way to travel, the escort, the nights at the road inns the World Lore names, Egua upkeep and food, and lists
+// on and the way to travel, the escort, the nights at the road inns the World Lore names, Egua upkeep, food and the fees
+// paid at a place on the way (the Deltacross ferry, Waterfall's elevator: each its own line of the cost), and lists
 // the way, the road inns and the danger on it. A number the author hasn't ruled yet is marked as proposed.
 //
 // ON ANOTHER SITE (no build step needed), with the map loaded from www.husbandoutworld.com the same way:
@@ -34,7 +35,7 @@
 //                          Returns the trip (below) and shows it, or null when there's no way.
 //   .clear()               takes the trip off the map and the form
 // When a trip is shown, the planner sends "travel-planner:trip" (detail: the trip): { circles: [ids in order], days,
-// nights, cost: {total, …}, legs, from, to } — so a site can mark its own things (the Vraki campaign rings the circles).
+// nights, cost: {total, crossings, …}, crossings: [{id, name, pearls}], legs, from, to } — so a site can mark its own things (the Vraki campaign rings the circles).
 // Nothing is saved and nothing is sent. Respects prefers-reduced-motion (the chevrons stand still).
 (function () {
   'use strict';
@@ -220,10 +221,39 @@
     var food = opts.food ? d.food.per_day * days * people : 0;
     if (opts.food && d.food.status === 'proposed') proposed[d.food.q] = true;
     var fares = fare * people;
-    var cost = { fares: Math.round(fares), escort: escort, inns: Math.round(innCost), upkeep: upkeep, food: food };
-    cost.total = cost.fares + cost.escort + cost.inns + cost.upkeep + cost.food;
+    var crossings = crossingsOf(g, legsOf(g, path), way, people);
+    crossings.forEach(function (x) { if (x.q) proposed[x.q] = true; });
+    var cost = { fares: Math.round(fares), escort: escort, inns: Math.round(innCost), upkeep: upkeep, food: food,
+      crossings: crossings.reduce(function (a, x) { return a + x.pearls; }, 0) };
+    cost.total = cost.fares + cost.escort + cost.inns + cost.upkeep + cost.food + cost.crossings;
     return { way: way, egua: way.egua ? egua : null, people: people, circles: circles, land: land, water: water, extra: extra,
-      km: Math.round(km), offDays: offDays, days: days, nights: nights, inns: inns, cost: cost, proposed: Object.keys(proposed).sort() };
+      km: Math.round(km), offDays: offDays, days: days, nights: nights, inns: inns, cost: cost, crossings: crossings,
+      proposed: Object.keys(proposed).sort() };
+  }
+
+  // the fees paid at a place on the way (content/travel.json › crossings: the Deltacross ferry, Waterfall's elevator): a trip
+  // that comes into the place on a road of one side and leaves on a road of the other pays it, each time it does
+  function crossingsOf(g, legs, way, people) {
+    var out = [];
+    (g.data.crossings || []).forEach(function (x) {
+      var at = 'p:' + x.place;
+      function side(road) {
+        var other = road.from === x.place ? road.to : road.to === x.place ? road.from : null;
+        for (var i = 0; i < (x.sides || []).length; i++) if (x.sides[i].indexOf(other) >= 0) return i;
+        return -1;
+      }
+      for (var i = 1; i < legs.length; i++) {
+        if (legs[i - 1].end !== at) continue;
+        var a = side(legs[i - 1].road), b = side(legs[i].road);
+        if (a < 0 || b < 0 || a === b) continue;
+        var walk = x.walk_free && way.land_only && !way.fare;
+        var wagon = x.wagon && (x.wagon_ways || []).indexOf(way.id) >= 0 ? x.wagon : 0;
+        out.push({ id: x.id, name: x.name, person: walk ? 0 : x.person, wagon: wagon, walk: walk, people: people,
+          pearls: (walk ? 0 : x.person * people) + wagon,
+          q: x.status === 'proposed' ? x.q : x.sides_status === 'proposed' ? x.sides_q : null });
+      }
+    });
+    return out;
   }
 
   function legsOf(g, path) {   // the roads in order, each with its circles and the way it's travelled
@@ -359,6 +389,7 @@
       address(t);
       root.dispatchEvent(new CustomEvent('travel-planner:trip', { bubbles: true, detail: {
         circles: t.circles, days: t.days, nights: t.nights, cost: t.cost, from: endText(t.from), to: endText(t.to),
+        crossings: t.crossings.map(function (x) { return { id: x.id, name: x.name, pearls: x.pearls }; }),
         legs: t.legs.map(function (l) { return { from: l.road.from, to: l.road.to, circles: l.circles.map(function (c) { return c.id; }) }; }) } }));
       return t;
     }
@@ -388,7 +419,13 @@
         + '<div><span>' + t.cost.total.toLocaleString() + '</span>' + esc(W.pearls) + '</div></div>';
       var rows = [[W.fares + ' (' + esc(t.way.name) + (t.water && t.way.water_name ? ' / ' + esc(t.way.water_name) : '') + ')', t.cost.fares],
         [W.escort, t.cost.escort], [W.inns, t.cost.inns], [W.upkeep, t.cost.upkeep], [W.food_cost, t.cost.food]];
-      h += '<table class="travel-planner__cost"><tbody>' + rows.filter(function (r, i) { return i === 0 || r[1]; }).map(function (r) {
+      // each fee at a place on the way is a line of its own, with its fare, even when it comes to nothing (a walker's stairs)
+      t.crossings.forEach(function (x) {
+        var fare = [x.walk ? W.walk_free : money(x.person, W.each)];
+        if (x.wagon) fare.push(money(x.wagon) + ' ' + W.wagon);
+        rows.push([esc(x.name) + (x.q ? ' *' : '') + ' <span class="travel-planner__fare">(' + esc(fare.join(', ')) + ')</span>', x.pearls, true]);
+      });
+      h += '<table class="travel-planner__cost"><tbody>' + rows.filter(function (r, i) { return i === 0 || r[1] || r[2]; }).map(function (r) {
         return '<tr><th scope="row">' + r[0] + '</th><td>' + esc(money(r[1])) + '</td></tr>';
       }).join('') + '<tr class="travel-planner__total"><th scope="row">' + esc(W.total) + '</th><td>' + esc(money(t.cost.total)) + '</td></tr></tbody></table>';
       var facts = [count(t.nights, W.night, W.nights)];
@@ -421,8 +458,6 @@
       if (nat) dz.push(W.nature + ' ' + lv(nat));
       if (hash) dz.push(W.hash + ' ' + W.band + ' ' + hash);
       if (dz.length) h += '<p class="travel-planner__danger"><b>' + esc(W.danger) + ':</b> ' + esc(dz.join(' · ')) + '</p>';
-      var ferry = (d.ferries || []).filter(function (f) { return t.legs.some(function (l) { return l.end === 'p:' + f.place; }) && !(t.to.place && t.to.place.id === f.place); });
-      ferry.forEach(function (f) { h += '<p class="travel-planner__note">' + esc(f.name) + ': ' + esc(money(f.person)) + ' ' + esc(W.each) + '. ' + esc(W.ferry_note) + '</p>'; });
       if (t.proposed.length) h += '<p class="travel-planner__proposed">* ' + esc(W.proposed) + ' (<span translate="no">' + t.proposed.join(', ') + '</span>)</p>';
       out.innerHTML = h;
       if (shareBtn) shareBtn.hidden = !(navigator.clipboard && root.dataset.address !== 'off');

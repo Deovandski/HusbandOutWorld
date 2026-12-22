@@ -58,6 +58,7 @@
 .travel-planner__total th, .travel-planner__total td { font-weight: 700; border-bottom: 0; }
 .travel-planner__facts, .travel-planner__note, .travel-planner__inns, .travel-planner__danger, .travel-planner__proposed { margin: .45rem 0 0; font-size: .9rem; }
 .travel-planner__note, .travel-planner__proposed { color: var(--_muted); }
+.travel-planner__fare { color: var(--_muted); font-weight: normal; font-size: .9em; }
 .travel-planner__legs { margin: 0; padding-left: 1.3rem; font-size: .92rem; }
 .travel-planner__legs li { margin: .15rem 0; }
 

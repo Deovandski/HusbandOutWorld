@@ -24,16 +24,18 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 
 | # | Topic | Status |
 |---|---|---|
-| T1 | Fares by the circle: 3 pearls on the main roads, 5 elsewhere | Ruled (the game, #260); applied. The list of main roads is Q1 |
-| T2 | A circle is a day's stage and a night on the road | Ruled (#262; the game, #260); applied |
-| T3 | Ways to travel: the Shared Wagon and Shared Boat, walking, the Private Wagon | The ways ruled (the game, #282); their numbers are Q2 and Q3 |
-| T4 | Eguas on the road | Prices from Economy.md; upkeep ruled (the game, #279); applied. The rider's fare is Q4 |
-| T5 | Nights on the road: campfires, the deck and road inns | Ruled (the game, #260, #783, #806); applied. The prices are Q5 |
-| T6 | Food on the road | Q6 |
-| T7 | Off the roads | Q7 |
-| T8 | Ferries | Already in City.md; Q8 |
+| T1 | Fares by the circle: 3 pearls on the main roads, 5 elsewhere | Ruled (the game, #260; the main roads, Q1); applied |
+| T2 | A circle is a day's stage and a night on the road | Ruled (#262; the game, #260; changing roads, Q9); applied |
+| T3 | Ways to travel: the Shared Wagon and Shared Boat, walking, the Private Wagon | Ruled (the game, #282; the numbers, Q2 and Q3); applied |
+| T4 | Eguas on the road | Prices from Economy.md; upkeep ruled (the game, #279); the rider's fare ruled (Q4); applied |
+| T5 | Nights on the road: campfires, the deck and road inns | Ruled (the game, #260, #783, #806; the prices, Q5); applied |
+| T6 | Food on the road | Ruled (Q6); applied |
+| T7 | Off the roads | Ruled (Q7); applied |
+| T8 | The Deltacross ferry | Already in City.md; which trips pay ruled (Q8); applied |
+| T9 | Waterfall's elevators | Already in City.md; which trips pay is Q12 |
 | G1 | Game-only travel | Stays in the game |
-| Q1 to Q11 | Questions | Waiting on Deovandski |
+| Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
+| Q12 | Which trips pay Waterfall's elevators | Waiting on Deovandski |
 
 ---
 
@@ -51,6 +53,11 @@ Earlier, approved with P1 of World Lore Q&A › Sinoi the Fisherman (2026-12-04)
 **Applied** (*Economy.md › Travel › Fares by the Circle*)
 ```
 * A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike. (See World Lore Q&A › Travel, T1.)
+```
+
+**Applied** after Q1 (*Economy.md › Travel › Fares by the Circle*)
+```
+* The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish. (See World Lore Q&A › Travel, T1.)
 ```
 
 ---
@@ -73,7 +80,12 @@ and then
 * A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights. (See World Lore Q&A › Travel, T2.)
 ```
 
-The Vraki West March campaign keeps its pace knob (1, 2 or 3 days a circle, the DM's call) as a table rule: see Q10.
+**Applied** after Q9 (*Economy.md › Travel › Days on the Road*)
+```
+* Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day. (See World Lore Q&A › Travel, T2.)
+```
+
+The Vraki West March campaign keeps its pace knob (1, 2 or 3 days a circle, the DM's call) as a table rule on top of the lore's day a circle (Q10). It is the campaign's, so it stays out of the World Lore.
 
 ---
 
@@ -98,6 +110,12 @@ And on the water, from the same issue: use "Shared Boat".
 * A Private Wagon comes with an escort. (See World Lore Q&A › Travel, T3.)
 ```
 
+**Applied** after Q2 and Q3 (*Economy.md › Travel › Ways to Travel*)
+```
+* A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare. (See World Lore Q&A › Travel, T3.)
+* A Private Wagon, or a Private Boat on the water, costs 1.6 times the Shared Wagon's fare per traveller, plus 8 Pearls a circle for the party's escort, and has a bunk every night. (See World Lore Q&A › Travel, T3.)
+```
+
 ---
 
 ## T4. Eguas on the road
@@ -114,6 +132,11 @@ And on the water, from the same issue: use "Shared Boat".
 **Applied** (*Economy.md › Travel › Ways to Travel*)
 ```
 * An Egua often travels on boats with people. Keeping one costs about a Pearl a day. (See World Lore Q&A › Travel, T4.)
+```
+
+**Applied** after Q4, the game's numbers (*Economy.md › Travel › Ways to Travel*)
+```
+* Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle. (See World Lore Q&A › Travel, T4.)
 ```
 
 ---
@@ -137,11 +160,21 @@ His answers on #282 (2026-12-05) also said the water paths have no inns.
 * The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's. (See World Lore Q&A › Travel, T5.)
 ```
 
+**Applied** after Q5 (*Economy.md › Travel › Nights on the Road*)
+```
+* A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price. (See World Lore Q&A › Travel, T5.)
+```
+
 ---
 
 ## T6. Food on the road
 
 The World Lore prices "Common Food & beer" at a pearl (*Economy.md › Pearl*), with no daily amount. The Vraki West March campaign: "1 ration per person per day (~2–5 pearls in town)". The planner counts **3 pearls a day per traveller** (a switch on the form leaves it out). See Q6.
+
+**Applied** after Q6 (*Economy.md › Travel › Food on the Road*, new)
+```
+* Food on the road comes to about 3 Pearls a day per traveller. (See World Lore Q&A › Travel, T6.)
+```
 
 ---
 
@@ -149,11 +182,34 @@ The World Lore prices "Common Food & beer" at a pearl (*Economy.md › Pearl*), 
 
 The planner goes from anywhere: a spot pressed on the map, or a place with no road of its own (a landmark goes from its city). A spot walks to the nearest road circles, measured on the map at 1.5 Km a pixel (Lore Consistency #262), at **30 Km a day** (half the 65 Km of a ride on the road: no road, no wagon), free and slept outside. A place within **45 Km** of a road circle sits on it (Byblood on circle 216, World Lore Q&A › World Map). See Q7.
 
+**Applied** after Q7 (*Economy.md › Travel › Off the Roads*, new)
+```
+* Off the roads, a traveller makes about 30 Km a day, for free and sleeping outside. A place within 45 Km of a road circle counts as on the road. (See World Lore Q&A › Travel, T7.)
+```
+
 ---
 
-## T8. Ferries
+## T8. The Deltacross ferry
 
-**Already in the World Lore** (*City.md › Deltacross*): 15 Pearls per wagon per passage, 2 Pearls per person per passage. The planner names the ferry when a trip passes through Deltacross, but leaves it out of the total, because the map does not say which bank each road leaves from. See Q8.
+**Already in the World Lore** (*City.md › Deltacross*): 15 Pearls per wagon per passage, 2 Pearls per person per passage.
+
+**After Q8:** a trip pays the ferry when it goes through Deltacross from a road on the north bank (the roads to Forway and Minala) to one on the south bank (to Freeish and Triangle), or back. The planner shows it as its own line of the trip's cost, with its fare, and adds it to the total. Each traveller pays the 2 Pearls; the party pays the 15 for its wagon only on the Private Wagon, because the Shared Wagon's own crossing is the kingdom's, in its fare (the AI's reading of "per wagon"). A trip that starts or ends in Deltacross pays nothing.
+
+**Applied** (*Economy.md › Travel › Ferries and Elevators*, new)
+```
+* The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person and 15 Pearls a wagon, per passage. (See World Lore Q&A › Travel, T8.)
+```
+
+---
+
+## T9. Waterfall's elevators
+
+On 2026-12-22 Deovandski asked (word for word, the project chat):
+> Also are we charging the fee for going up/down waterfall city? And display the fare fees as well for those special cases?
+
+**Already in the World Lore** (*City.md › Waterfall*): the Upper Docks are "the upper half of the Waterfall city. Connecting Tolerideme by boat", the Lower Docks "the lower half of the city connecting to Sanbi Kingdom". The Elevators guild runs the elevators between them: "Per Person: 20 Pearls (if really fat, or Darfaries, they charge double. Sorefaries rides free.)", "Per weight: 1 Pearl for 3kg", at most 5,120 Kg. The Cliff Walk's 10,764 steps go up and down too, "now mostly used as a punishment or by some people, be it financial, law, or weight loss".
+
+**What the planner does** (until Q12 is answered, marked Proposed): a trip pays the elevator when it goes through Waterfall between the upper city (the roads to Tolerideme and Wingarest, which leave north of the fall) and the lower city (the roads to Sanbi and Cruro, which share their circles below it), 20 Pearls a traveller, as its own line of the trip's cost. A walker takes the Cliff Walk for free. A trip that starts or ends in Waterfall pays nothing. The double fare and the free Sorefaries are not counted, since the planner doesn't know who travels, and neither is cargo by weight: the boats on both sides stay on their own water, so no wagon goes up, and an Egua's weight isn't in the World Lore. See Q12.
 
 ---
 
@@ -167,24 +223,53 @@ These stay in *Sinoi the Fisherman*, not in the World Lore: the road's energy (h
 
 Each answer the planner uses until you answer is marked "Proposed" on the page (with the question's number), and is the game's number where the game has one.
 
+**Deovandski's answer to Q1 to Q11** (2026-12-22, word for word, the project chat, to the list of the eleven with their suggested answers)
+> Proposal numbers looks good.
+
+So each of Q1 to Q11 is answered as suggested. Where the suggestion offered a choice (Q4), it is the one the list sent to him suggested: the game's numbers, so the game and the lore match.
+
 **Q1. The main roads.** Are the main roads (3 pearls a circle) the six the game uses: Forway–Sanbi, Sanbi–Waterfall, Waterfall–Tolerideme, Forway–Flatland, Forway–Deltacross and Deltacross–Freeish? *Suggested: yes. Forway–Bahyum–Tolerideme would be the seventh if Bahyum counts as a kingdom route; the game leaves it out because Sinoi doesn't go there.*
+
+**Answered** (2026-12-22): as suggested. The six roads are the main roads; Forway–Bahyum–Tolerideme is not.
 
 **Q2. Walking.** Is walking free with an extra night every other circle (Forway to Sanbi, 6 circles: 9 days on foot)? *Suggested: yes, the game's numbers. Across water a walker takes the Shared Boat at its fare.*
 
+**Answered** (2026-12-22): as suggested. Applied in T3.
+
 **Q3. The Private Wagon.** 1.6 times the Shared Wagon's fare per traveller, plus 8 pearls a circle for the party's escort, with a bunk every night? *Suggested: yes. On the main road from Forway to Sanbi that is about 29 pearls a traveller plus 48 for the escort, between the pearl tier and Economy.md's aquamarine "well protected/guarded travel" on a long trip.*
+
+**Answered** (2026-12-22): as suggested. Applied in T3.
 
 **Q4. Riding one's own Egua.** The game halves the fare for a child Egua's rider and charges an adult's nothing. *Suggested: in the lore, riding your own Egua on land is free (no seat to buy) and the rider pays the boat on water circles; but keeping the game's numbers is simpler for the two to match. Which?*
 
+**Answered** (2026-12-22): as suggested. The game's numbers: half the fare with a child Egua, none with an adult. Applied in T4.
+
 **Q5. A night's price.** Pearl tier: the game charges 10 pearls a night, the Vraki campaign about 5, and Deltacross's Two Pearl Hostel 2. The better tiers cost one ball of their tier (an amethyst, an aquamarine, a sapphire), and a better road inn 1.5 times the town price. *Suggested: 10 pearls for the pearl tier, as in the game, and the rest as written.*
+
+**Answered** (2026-12-22): as suggested. 10 Pearls for the pearl tier. Applied in T5.
 
 **Q6. Food.** 3 pearls a day per traveller on the road? *Suggested: yes, the middle of the campaign's 2 to 5.*
 
+**Answered** (2026-12-22): as suggested. Applied in T6.
+
 **Q7. Off the roads.** 30 Km a day off the roads, free, and a place within 45 Km of a road circle sits on it? *Suggested: yes.*
+
+**Answered** (2026-12-22): as suggested. Applied in T7.
 
 **Q8. The Deltacross ferry.** Which roads cross the river at Deltacross (and pay the ferry)? *Suggested: the roads from the north bank (Forway, Minala) to the south (Freeish, Triangle), so the ferry is added on those trips.*
 
+**Answered** (2026-12-22): as suggested. The north bank's roads to the south bank's pay the ferry, and the planner adds it to the total. Applied in T8.
+
 **Q9. Changing roads at a shared circle.** Where two roads share circles (like the two deep blue circles north of Sanbi), may a traveller change from one road to the other there, without going into town? *Suggested: yes, but only when it saves a day; otherwise the planner keeps to one road, as the route table does.*
+
+**Answered** (2026-12-22): as suggested. Applied in T2; the planner already changes roads only when it saves a day.
 
 **Q10. The campaign's pace knob.** The lore now counts a circle as a day. Should the Vraki West March campaign keep its 1, 2 or 3 days a circle as a DM's table rule on top? *Suggested: yes: the lore's day is its "Fast"; the planner there offers the knob.*
 
+**Answered** (2026-12-22): as suggested. The campaign keeps its knob; the planner there offers it.
+
 **Q11. Public or Behind The Scenes.** The planner sits on the Interactive World Map, which is public, while *Economy.md* (and so its Travel section) is Behind The Scenes. *Suggested: keep the rules in Behind The Scenes and the planner public, like the map's road circles.*
+
+**Answered** (2026-12-22): as suggested. The rules stay in Behind The Scenes and the planner stays public.
+
+**Q12. Waterfall's elevators.** Which trips pay the elevator's 20 Pearls a person (City.md), and who? *Suggested: a trip pays it when it goes through Waterfall between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro), each traveller 20 Pearls; a walker takes the Cliff Walk for free; a trip that starts or ends in Waterfall pays nothing; an Egua rides along with no charge until the World Lore gives an Egua's weight.*
