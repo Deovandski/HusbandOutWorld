@@ -5,7 +5,7 @@ status: questions asked 2026-11-21 (see content/bts/qa/World Lore/Land.md)
 
 # Aldemeri
 
-Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.
+Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.
 
 **Visual reference** (with some Japanese flair):
 
@@ -105,6 +105,40 @@ Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between
 
 A place to sleep at pearl level (a hostel or cheap hotel). The people that were shipped to Hifuna created the camp. Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity.
 
+# Land Regions
+
+The forests, highlands, lowlands, open land and swamps of the map each have their own name, just as the waters have their Water Regions. The Interactive World Map shows where each one lies, and which fauna, flora and beasts live there.
+
+**Forests:** the wooded lower land, split into seven forests, each the wooded land nearest the place it's named after, measured over land.
+
+- **Cruro Forests:** the wooded lower land nearest Cruro.
+- **Delta Forests:** nearest Deltacross and the Shared Delta.
+- **Endless Forest:** nearest Endlessfog; the name refers to the Endlessfog forest.
+- **Freeish Forests:** nearest Freeish (not the small band near Sundeath).
+- **Sanbi Forests:** nearest Sanbi, as Deovandski drew it.
+- **Triangle Forests:** nearest Triangle.
+- **Woodland:** the wooded lower land in the south-west, nearest Woodland, the land past the map's edge.
+
+**Highlands:**
+
+- **Buhraies Plains:** the plateau inside Tolerideme's cliffs.
+- **Fuhrair Mountains:** the mountains by the desert, with the strips by Fuhrair and Old Fuhrair and the Flatland pass. Not to be confused with Fuhrair, the place.
+- **Hifuna:** the land of Hifuna.
+- **Nari Mountains:** the mountains between Blood and Freeish.
+
+**Lowlands:** all the land below Tolerideme's cliffs, as opposed to the plateau, the desert included; not the mountains or Hifuna.
+
+**Open Land:**
+
+- **Flatland's Oasis:** the green land inside the desert, west of Flatland.
+- **Midridge:** the land in between, where the desert meets the trees, by Sundeath. Not to be confused with Midridge, the village north-west of Freeish.
+- **The Gandew desert:** the desert itself, without Flatland's Oasis and Midridge.
+- **The plains:** the open plains near Forway and toward Sanbi, as Deovandski drew them.
+
+**Swamps:**
+
+- **Cruro Swamps:** the swamps and their banks, from Sanbi to Tastyleaf: the land around the water region of the same name.
+
 # Lukewarm
 
 The Buhraies took earth from here to build up the Buhraies Plains, and made an underground structure that pipes the lake's water into Wingarest. Also known as Lukewarm Lake, Buhraies Lake or Buhraies Lukewarm Lake. Known for its Fihi, which developed a taste for human flesh.
@@ -124,7 +158,7 @@ The Lishies' central city: a large city with lots of big buildings, some a few s
 - **The Ancient Four-Story Tall Building:** the last four-story-tall Lishies building.
 - **The Ancient Plaza:** a small plaza surrounded by several buildings.
 - **Fighting Pits:** a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.
-- **Lishin Ruins:** the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.
+- **Lishin Ruins:** the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers: mostly the Blue Wozens, with smaller factions too, Black Magina and the Bagarisa Brothers among them, and the PPs appear there too. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.
 
 **Visual reference:** like Ganyrami, but rockier in its architecture.
 

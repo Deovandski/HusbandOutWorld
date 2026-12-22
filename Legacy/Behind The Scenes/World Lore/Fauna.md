@@ -933,7 +933,8 @@
   * Platypus, electric eel  
 * **Habitat**  
   * Lukewarm Buhraies Lake and Buhraies Region  
-    * Much bigger Fihi fish on Lukewarm Buhraies Lake. They eat humans.
+    * Much bigger Fihi fish on Lukewarm Buhraies Lake. They eat humans.  
+  * Also found, fewer, sometimes, in the Tolerideme Sea, the lakes on top of the Buhraies Plains around Tolerideme and Wingarest. (See World Lore Q&A › Sinoi the Fisherman, P23.)  
 
 * ## **Economic Value**
 
@@ -1162,7 +1163,7 @@
   * **Other**  
     * None  
   * **Size in its picture**  
-    * About 34 cm tall and 54 cm long. (See World Lore Q&A › Lore Consistency, #415.)  
+    * About 45 cm long, roughly, as the arrow in its picture marks. (See World Lore Q&A › Lore Consistency, #415.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * The gelatinous light organ in its head. (See World Lore Q&A › Lore Consistency, #271.)  

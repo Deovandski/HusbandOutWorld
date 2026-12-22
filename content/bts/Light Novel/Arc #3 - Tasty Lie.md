@@ -403,7 +403,7 @@ Author's to-do, dropped: Harry was going to lose the Vraki language after his so
 #### Ryo on the wagon heading back; Magi, alone, carries a green bag, looking tired and hungry
 
 - Author's note: Magi is an unnamed cameo in the background of this scene's illustration.
-- The driver takes a longer route. Ryo picks up on it and bails. "That piece of shit works fast—maybe I should hire some [Pussy Power](/lore/factions/#pussy-power)."
+- The driver takes a longer route. Ryo picks up on it and bails. "That piece of shit works fast—maybe I should hire some [Pussy Power](/lore/factions/#pps)."
 - He walks the streets of Forway, thinking about everything he's gonna do with the sisters. The thought of stacking them on top of each other in bed and working them back and forth sends chills down his spine. His mind keeps compiling a list of things he wants to try with them, and wants them to teach him. He imagines Katsumi dressed as a teacher, teaching him all about how to please.
 - Then an idea pops into his head: what if she became a teacher to other girls, and they built a whorehouse? Ryo smiles lewdly as he feels his pocket growing bigger.
 - His mind clicks back to reality. He hears a commotion, and looking back, sees a crowd forming. "Eh. They're probably playing [Stealball](/lore/pastimes/#stealball)."

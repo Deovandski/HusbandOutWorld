@@ -70,3 +70,11 @@ Aldemeri, Bahyum, Endlessboil, Fuhrair and Hifuna each get the place to sleep th
 **Fuhrair, a discrepancy the author settled (D1).** The raw notes say the place "is now empty. Too cold and tall for anyone to live in". On 2026-12-10 he ruled that it is basically abandoned but about 2,500 people do live there, that there is no Fuhrair Embassy, and that Old Fuhrair is the one humanoids use. His decision comes first, so the abridged text now reads "now basically abandoned: too cold and too high for most" and carries his new lines; the raw line is left as he wrote it, with the new lines added under it.
 
 Polished from his answers: "rebuild" reads "rebuilt", "some people do love there" reads "live there", "adventures" reads "adventurers".
+
+## Land Regions (2026-12-21, issue #452)
+
+**Land Regions** is a new entry, in the shape of Water Regions, from the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Fauna, Flora and Beasts.md` (L23: "yes" to a Land Regions part in Land.md, and "It refers to the endlessFog forest" for Endless Forest). Each region's "where" comes from its outline in `content/habitats.json` and his rulings L2, L4, L7, L12, L13, L15, L16 and L17 in the same file. Unlike Water Regions, it has an abridged copy, with the "(See World Lore Q&A › …)" pointers dropped and "(see Woodland)"-style cross references left out. `content/habitats.json` and this entry name the same regions: change both together.
+
+## Factions and Danger Types Q&A (2026-12-21, F8 and F13, issue #456)
+
+From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Factions and Danger Types.md`: Aldemeri's bandits are folded under the Beer Balls (F8, "Fold Aldemeri bandits under Beer Balls."), and the bandits in the Lishin Ruins are mostly the Blue Wozens, with smaller factions too, Black Magina and the Bagarisa Brothers among them, and the PPs appear there too (F13, his "yes" to that wording, and the map's PPs area over the ruins). The same lines are in the raw notes, with their pointers.

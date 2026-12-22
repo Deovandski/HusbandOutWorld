@@ -122,3 +122,11 @@ The author set how fast Winga mail travels (saved word for word in the Q&A file,
 ## Sinoi the Fisherman Q&A (2026-12-18, P19)
 
 Bait for the game (Deovandski/Sinoi-the-fisherman#938). The author approved the bait lines and answered three questions (saved word for word in the Q&A file, P19): Grubs is the name, Grubs are sold everywhere, and every roe is bait except Tainhamu Roe. The abridged Fihi, Sanbi and Ptaina Fish Roe lines get the same sentence as the raw text. Hotasol, Tobilula and Dock Sanbi Bait aren't abridged, so the website shows their raw text. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P19).
+
+## Lore Consistency Q&A (2026-12-21, #415 Q8, issue #454)
+
+Ptaina's size in its picture is about 45 cm long, roughly, as the arrow in the picture marks: the author's answer, "45cm, roughly.", saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/415 - Heights.md` (Q8). The ruler's ~54 cm and the ~34 cm height read with it are dropped. Also changed in the raw notes. The alt text for Fihi now gives the 55 cm its size line gives.
+
+## Sinoi the Fisherman Q&A (2026-12-22, P23)
+
+The Fihi is also found, fewer, sometimes, in the Tolerideme Sea: the author's "yes" on the game's issue Deovandski/Sinoi-the-fisherman#996, and his answer of 2026-12-22, "The game needs to obey the world lore always, if there is something discrepant we will need to fix on HusbandOutWorld", both saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P23). The abridged Habitat line gets the same sentence as the raw text. Also changed in the raw notes.

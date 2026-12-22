@@ -205,7 +205,7 @@ A wild tree whose fruit, if opened carefully, has a great inside.
 
 # Yabuca
 
-A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas.
+A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas. A wild breed grows in the desert too: a tough shell and a sour taste, but tons of water inside.
 
 - **Inspired by:** Cosmic apples (the main variety).
 - **Habitat:** ~0–1 km above sea level. Some variety grows everywhere, but the Yabuca people want (the Yabuca variety, also called the traditional variety) is only found in the south, where it is farmed intensively in the Freeish Kingdom.
@@ -339,9 +339,10 @@ A huge tree in the large forests around the Freeish Kingdom and Blood City. Its 
 
 # Tenderthrough
 
-A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you.
+A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you. It tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production (see Economy › Comparative Advantage).
 
 - **Inspired by:** Papaya.
+- **Habitat:** On both islands, Endlessfog's and Triangle's, and in the coastal forests.
 - **Tastes like:** Papaya.
 - **Growth:** Takes a few years to bear fruit, then fruits every summer.
 
@@ -370,9 +371,10 @@ A local fruit from the dense forests and both islands. Its ancient-species name 
 
 # Lonllow
 
-Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).
+Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog). As with Tenderthrough, it tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production.
 
 - **Inspired by:** Banana, with a caramel flavor.
+- **Habitat:** Primarily Endlessfog.
 - **Tastes like:** Banana.
 - **Growth:** About 6 months to a harvest.
 - **Visual reference:** Exterior only; the inside is the same as a normal banana.
@@ -399,6 +401,7 @@ Brought over by the Buhraies while working on summoning, then tampered with thro
 A mango-like fruit, about 9 cm and 150 g, 80% of it edible.
 
 - **Inspired by:** Mango Buceta.
+- **Habitat:** The forests in the south.
 - **Tastes like:** Mango.
 - **Growth:** About 10 months to a harvest.
 

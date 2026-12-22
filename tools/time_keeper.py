@@ -21,6 +21,7 @@ Reusable component: time_keeper_html() (script site/js/time-keeper.js, styles si
                      dial={'cx': 795, 'cy': 1267, 'inner': 300, 'outer': 739},   # in the picture's own pixels
                      start=360,                    # minutes after midnight when the first one begins (6am)
                      more=('/lore/the-world/', 'How to read a Time Keeper'),
+                     how=('/tech-specs/#time-keeper', 'How it works'),   # a second link beside it (left out: none)
                      words={…},                    # the interface words (WORDS below has them all)
                      place='inline',               # the watch sits where it is written, not in the corner (left out: corner)
                      credit='<a href="…">…</a>')   # one more small line at the foot of the panel, as HTML (left out: none)
@@ -35,7 +36,6 @@ WORDS = {
     'title': 'Time Keeper', 'open': 'Time Keeper: what time is it in half timehunks?', 'close': 'Close',
     'now': 'Right now it is', 'picked': 'Half timehunk', 'back': 'Back to the time right now',
     'name': 'Half Timehunk', 'compare': 'Comparison',
-    'note': 'It goes by your device’s clock. Nothing is saved or sent.',
 }
 
 
@@ -83,7 +83,7 @@ def read(path, sheet='UOM'):
     return hunks, titles
 
 
-def time_keeper_html(hunks, picture, dial, start=360, more=None, words=None, place=None, credit=''):
+def time_keeper_html(hunks, picture, dial, start=360, more=None, words=None, place=None, credit='', how=None):
     """Reusable component: the Time Keeper pocket watch and its panel. See the top of this file and of
     site/js/time-keeper.js."""
     w = dict(WORDS, **(words or {}))
@@ -104,7 +104,9 @@ def time_keeper_html(hunks, picture, dial, start=360, more=None, words=None, pla
         lists.append(f'<section class="time-keeper__part"><h3>{esc(part)}</h3><ul>{"".join(items)}</ul></section>')
     img = (f'<img src="{esc(picture["src"])}" width="{int(picture["w"])}" height="{int(picture["h"])}" alt="{esc(picture.get("alt", ""))}" '
            'loading="lazy" decoding="async" data-no-zoom>')
-    more_html = f'<a class="time-keeper__more" href="{esc(more[0])}">{esc(more[1])}</a>' if more else ''
+    more_html = ' · '.join(([f'<a class="time-keeper__more" href="{esc(more[0])}">{esc(more[1])}</a>'] if more else [])
+                           + ([f'<a class="time-keeper__how" href="{esc(how[0])}">{esc(how[1])}</a>'] if how else []))
+    more_html = f'<span class="time-keeper__links">{more_html}</span>' if more_html else ''
     place_attr = f' data-place="{esc(place)}"' if place else ''
     credit_html = f'<p class="time-keeper__from">{credit}</p>' if credit else ''
     return (f'<div class="time-keeper" data-time-keeper-root data-start="{int(start)}" '
@@ -126,7 +128,7 @@ def time_keeper_html(hunks, picture, dial, start=360, more=None, words=None, pla
             '<span class="time-keeper__detail"><span data-tk-part></span> · <span data-tk-range></span></span></p></div>'
             f'<div class="time-keeper__lists">{"".join(lists)}</div>'
             f'<p class="time-keeper__foot"><button type="button" class="time-keeper__back" data-tk-now hidden>{esc(w["back"])}</button>{more_html}</p>'
-            f'<p class="time-keeper__note">{esc(w["note"])}</p>{credit_html}'
+            f'{credit_html}'
             '</div></div>')
 
 
@@ -168,7 +170,7 @@ def _names(markup):
             'hunks': words('time-keeper__name')}
 
 
-def share(out, base, hunks, picture, dial, start=360, more=None, words=None, langs=(), source=''):
+def share(out, base, hunks, picture, dial, start=360, more=None, words=None, langs=(), source='', how=None):
     """Publishes the Time Keeper for other sites (issue #216), from the same markup as the pages' (one source, never kept by hand):
       /data/time-keeper.html           the finished Time Keeper as one piece of HTML with full addresses, which
                                        site/js/time-keeper.js loads into a <div data-time-keeper-src="…"> on any site
@@ -180,7 +182,7 @@ def share(out, base, hunks, picture, dial, start=360, more=None, words=None, lan
     data = os.path.join(out, 'data')
     os.makedirs(data, exist_ok=True)
     credit = '<a href="/" translate="no">#HusbandOutWorld</a>'
-    markup = time_keeper_html(hunks, picture, dial, start=start, more=more, words=words, credit=credit)
+    markup = time_keeper_html(hunks, picture, dial, start=start, more=more, words=words, credit=credit, how=how)
     with open(os.path.join(data, 'time-keeper.html'), 'w', encoding='utf-8') as f:
         f.write(absolute(markup, base) + '\n')
     n = len(hunks)

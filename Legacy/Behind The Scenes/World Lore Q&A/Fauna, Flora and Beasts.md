@@ -26,6 +26,8 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L16 | Regions | Applied |
 | L17 | Names and outlines | Applied |
 | L18 | Built | Applied |
+| L19 | Tenderthrough, Lonllow and Buzeta | Applied |
+| L23 | Land regions in the World Lore | Applied |
 
 ---
 
@@ -141,7 +143,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 > Luchuka, it's tagged Freeish Lakes but it is not on sweet lake. Have SweetLake be its own tag, and let's have all current freeish Lakes also tag Sweet Lake.
 
 **Applied**
-- Yabuca is also found in the desert (the wild breed is not in its World Lore entry yet).
+- Yabuca is also found in the desert. The wild breed was written into Flora › Yabuca › Isekai History on 2026-12-21 (GitHub #462).
 - Wooly: the Fuhrair Mountains and Gandew itself; Barina: also the coast; Sweetlake is its own tag.
 
 ---
@@ -251,3 +253,44 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 
 **Applied**
 - GitHub issue #445.
+
+---
+
+## L19. Tenderthrough, Lonllow and Buzeta
+
+Asked on 2026-12-21 (GitHub #450), after the map's Fauna, Flora and Beasts layer showed the three fruit trees' Habitat lines as "See above."
+
+**Questions** (numbered as in that day's batch)
+2. Tenderthrough: are "both islands" Endlessfog's and Triangle's? Does it also grow in the coastal forests?
+3. Lonllow: Endlessfog's island, the southern forests, or both?
+4. Buzeta: should its Habitat say "the forests in the south", from its own description?
+
+**Deovandski** (2026-12-21, word for word)
+> 2. yes, yes. Although it tastes far better on Endlessfog, so people pay extra for them. There is official comparative advantage set for them as well  for mass production of tender through.
+> 3. Endlessfog primarily. Similar case to #2.
+> 4. yes
+
+**Applied**
+- Flora › Tenderthrough: Habitat "On both islands, Endlessfog's and Triangle's, and in the coastal forests."; its Isekai History adds the price people pay for Endlessfog's and the comparative advantage for mass production (see Economy › Comparative Advantage). Map: lives in the Endless Forest and the Triangle Forests (each island's land), also found in the Delta, Freeish and Sanbi Forests and Woodland.
+- Flora › Lonllow: Habitat "Endlessfog primarily."; its Isekai History says it is the same case as Tenderthrough. Map: lives in the Endless Forest, also found in the Freeish Forests and Woodland, as before.
+- Flora › Buzeta: Habitat "The forests in the south." (the map already had the Freeish Forests and Woodland).
+
+---
+
+## L23. Land regions in the World Lore
+
+GitHub issue #452. The land regions of L12, L16 and L17 were only in `content/habitats.json` and this file; the World Lore named none of them.
+
+**Asked** (2026-12-21): "Land regions (#452): add a Land Regions part to Land.md with each region's name and where it lies?"
+
+**Deovandski** (2026-12-21, word for word)
+> yes
+
+**Asked** (2026-12-21, for the translations, GitHub issue #459): '"Endless Forest" (#459): coined name or plain words?'
+
+**Deovandski** (2026-12-21, word for word)
+> coinamed name. It refers to the endlessFog forest.
+
+**Applied**
+- `Land.md` › Land Regions (a new entry): every land region by name, in the Water Regions' shape, each with where it lies, from its outline in `content/habitats.json` and his rulings above (L2, L4, L7, L12, L13, L15, L16, L17). Endless Forest says it refers to the Endlessfog forest.
+- `content/habitats.json` and Land.md › Land Regions name the same regions: change both together.
