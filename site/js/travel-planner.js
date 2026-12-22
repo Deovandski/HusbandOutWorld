@@ -24,7 +24,10 @@
 //   <script src="layer-map.js"></script><script src="travel-planner.js"></script>
 //
 // (/data/travel-planner-example.html shows it running.) A page drawn by script calls TravelPlanner.mountAll(container).
-// Options on the tag: data-map (above), data-address="off", data-way="ride" (the way picked at the start).
+// Options on the tag: data-map (above), data-src (the travel data from somewhere else, like a copy kept for offline use),
+// data-address="off", data-way="ride" (the way picked at the start), and data-paces="1,2,3" with data-pace-label="Days a
+// circle": a knob for how many days each circle takes (the Vraki West March campaign's pace, the DM's call). Without it a
+// circle is one day, as the World Lore counts it.
 //
 // FROM A SCRIPT. el.travelPlanner on the planner:
 //   .plan(from, to, opts)  from/to: a place id ("sanbi"), a place's name, or {x, y}; opts: {way, egua, people, sleep, food}.
@@ -209,8 +212,9 @@
     if (km > 0 && d.off_road.status === 'proposed') proposed[d.off_road.q] = true;
     var offDays = km > 0 ? Math.ceil(km / perDay) : 0;
     var extra = way.extra_night_every ? Math.floor(land / way.extra_night_every) : 0;
-    var days = circles.length * d.stage.days_per_circle + extra + offDays;
-    var nights = circles.length * d.stage.nights_per_circle + extra + offDays;
+    var pace = Math.max(1, +opts.pace || 1);   // a campaign's knob (data-paces): each circle takes this many days
+    var days = circles.length * d.stage.days_per_circle * pace + extra + offDays;
+    var nights = circles.length * d.stage.nights_per_circle * pace + extra + offDays;
     var escort = (way.escort || 0) * circles.length;
     var upkeep = way.egua ? d.eguas.upkeep * nights * people : 0;
     var food = opts.food ? d.food.per_day * days * people : 0;
@@ -303,6 +307,14 @@
       opt.egua.textContent = '';
       d.eguas.kinds.forEach(function (k) { opt.egua.appendChild(el('option', { value: k.id })).textContent = k.name; });
       d.nights.tiers.forEach(function (t) { opt.sleep.appendChild(el('option', { value: t.id })).textContent = t.name; });
+      if (root.dataset.paces && !opt.pace) {   // the campaign's pace knob: days a circle
+        var lab = el('label', { 'class': 'travel-planner__opt' }), sp = el('span'), sel = el('select', { 'data-opt': 'pace' });
+        sp.textContent = root.dataset.paceLabel || 'Days a circle';
+        root.dataset.paces.split(',').forEach(function (v) { v = v.trim(); if (+v > 0) sel.appendChild(el('option', { value: v })).textContent = v; });
+        lab.appendChild(sp); lab.appendChild(sel);
+        opt.way.closest('.travel-planner__opt').after(lab);
+        opt.pace = sel;
+      }
       eguaShown();
     }
     function eguaShown() {
@@ -317,6 +329,7 @@
       ['way', 'egua', 'sleep'].forEach(function (k) { if (o[k] != null) opt[k].value = o[k]; });
       if (o.people != null) opt.people.value = o.people;
       if (o.food != null) opt.food.checked = !!o.food;
+      if (o.pace != null && opt.pace) opt.pace.value = o.pace;
       eguaShown();
       var a = resolve(from), b = resolve(to);
       if (a) { ends.from = a; inputs.from.value = endText(a); }
@@ -331,7 +344,8 @@
       if (!ends.from || !ends.to) { show(null, W.none); return null; }
       var path = g.find(ends.from, ends.to);
       if (!path) { show(null, W.no_way); return null; }
-      var o = { way: opt.way.value, egua: opt.egua.value, people: opt.people.value, sleep: opt.sleep.value, food: opt.food.checked };
+      var o = { way: opt.way.value, egua: opt.egua.value, people: opt.people.value, sleep: opt.sleep.value, food: opt.food.checked,
+        pace: opt.pace ? +opt.pace.value : 1 };
       var t = priceTrip(g, path, o);
       t.path = path; t.legs = legsOf(g, path); t.from = ends.from; t.to = ends.to; t.opts = o;
       trip = t;
@@ -585,7 +599,7 @@
       var root = host.querySelector('[data-travel-planner]');
       if (root) {
         if (host.dataset.map) root.dataset.map = host.dataset.map;
-        ['address', 'way'].forEach(function (k) { if (host.dataset[k]) root.dataset[k] = host.dataset[k]; });
+        ['address', 'way', 'src', 'paces', 'paceLabel'].forEach(function (k) { if (host.dataset[k]) root.dataset[k] = host.dataset[k]; });
         setup(root);
       }
       return root;
