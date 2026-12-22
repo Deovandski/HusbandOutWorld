@@ -479,7 +479,7 @@
 * **Scientific History**  
   * Capybara  
 * **Habitat**  
-  * Lives throughout the lower lands. More often spotted in the grasslands to the East.
+  * Lives in the Sanbi and Cruro Forests, and is also found throughout the lower lands. (See World Lore Q&A › Fauna, Flora and Beasts, L17 and L20.)
 
 * ## **Economic Value**
 
@@ -683,7 +683,7 @@
   * Macaw  
 * **Habitat**  
   * Rarely seen throughout the four kingdoms. Now often using Wingarest to live.  
-  * Forway uses them for 
+  * Forway uses them for guards: often as a bird for guards to mount on and fly around, without the guards themselves having to use a nari gel to achieve flight. They are used for quick transportation of goods, scouting and flyovers. (See World Lore Q&A › Fauna, Flora and Beasts, L20.)
 
 * ## **Economic Value**
 
@@ -886,7 +886,8 @@
 * **Scientific History**  
   * Pteranodon  
 * **Habitat**  
-  * Seeing flying around the entire region.
+  * Seeing flying around the entire region.  
+  * They come from Hifuna, but they are never seen landing anywhere. (See World Lore Q&A › Fauna, Flora and Beasts, L14.)
 
 * ## **Economic Value**
 
