@@ -237,6 +237,11 @@
       if (s.node.charAt(0) === 'c') cur.circles.push(g.circle[s.node.slice(2)]);
       else cur.end = s.node;
     });
+    legs = legs.filter(function (leg, i) {   // a road left at its first circle, straight into its town: one leg, not two
+      if (leg.circles.length || !i) return true;
+      legs[i - 1].end = leg.end;
+      return false;
+    });
     var at = path.first;
     legs.forEach(function (leg) {
       leg.start = at;
@@ -501,28 +506,35 @@
         if (at && at.scrollIntoView) at.scrollIntoView({ block: 'nearest', behavior: calm ? 'auto' : 'smooth' });
       } else inputs[k].placeholder = inputs[k].getAttribute('data-placeholder') || '';
     }
-    function hookMap() {
-      var m = mapRoot();
-      if (!m || m.dataset.travelHooked) return;
-      m.dataset.travelHooked = '1';
-      var inner = m.querySelector('.layer-map__inner'), down = null;
+    function onMapPress(e, m, inner) {
+      if (!picking) return false;
+      var pin = e.target.closest('[data-open]'), k = picking, end = null;
+      if (pin && pin.dataset.n && g.circle[pin.dataset.n]) end = { x: g.circle[pin.dataset.n].x, y: g.circle[pin.dataset.n].y, spot: true };
+      else if (pin && g.place[pin.dataset.open]) end = { place: g.place[pin.dataset.open], x: g.place[pin.dataset.open].x, y: g.place[pin.dataset.open].y };
+      else {
+        var box = inner.getBoundingClientRect();
+        end = { x: Math.round((e.clientX - box.left) / box.width * +m.dataset.w), y: Math.round((e.clientY - box.top) / box.height * +m.dataset.h), spot: true };
+      }
+      ends[k] = end; inputs[k].value = endText(end);
+      pickOn(k);
+      if (ends.from && ends.to && inputs.from.value && inputs.to.value) run();
+      else inputs[k === 'from' ? 'to' : 'from'].focus();
+      return true;
+    }
+    function hookMap() {   // one listener per map; it asks whichever planner is on the page now (a page redrawn by script
+      var m = mapRoot();    // can bring a new planner to the same map)
+      if (!m) return;
+      var inner = m.querySelector('.layer-map__inner');
       if (!inner) return;
+      m.travelPress = function (e) { return onMapPress(e, m, inner); };
+      if (m.dataset.travelHooked) return;
+      m.dataset.travelHooked = '1';
+      var down = null;
       inner.addEventListener('pointerdown', function (e) { down = [e.clientX, e.clientY]; });
       inner.addEventListener('click', function (e) {
-        if (!picking) return;
+        if (!m.travelPress) return;
         if (down && Math.abs(e.clientX - down[0]) + Math.abs(e.clientY - down[1]) > 6) return;   // a drag, not a press
-        e.preventDefault(); e.stopPropagation();
-        var pin = e.target.closest('[data-open]'), k = picking, end = null;
-        if (pin && pin.dataset.n && g.circle[pin.dataset.n]) end = { x: g.circle[pin.dataset.n].x, y: g.circle[pin.dataset.n].y, spot: true };
-        else if (pin && g.place[pin.dataset.open]) end = { place: g.place[pin.dataset.open], x: g.place[pin.dataset.open].x, y: g.place[pin.dataset.open].y };
-        else {
-          var box = inner.getBoundingClientRect();
-          end = { x: Math.round((e.clientX - box.left) / box.width * +m.dataset.w), y: Math.round((e.clientY - box.top) / box.height * +m.dataset.h), spot: true };
-        }
-        ends[k] = end; inputs[k].value = endText(end);
-        pickOn(k);
-        if (ends.from && ends.to && inputs.from.value && inputs.to.value) run();
-        else inputs[k === 'from' ? 'to' : 'from'].focus();
+        if (m.travelPress(e)) { e.preventDefault(); e.stopPropagation(); }
       }, true);
     }
 
@@ -586,7 +598,10 @@
       var m = mapRoot();
       if (m && m.layerMap) { hookMap(); fromAddress(); }
       else {   // the map may still be loading (data-layer-map-src): wait for it
-        document.addEventListener('layer-map:ready', function once() { hookMap(); if (!trip) fromAddress(); if (trip) draw(trip); }, { once: false });
+        document.addEventListener('layer-map:ready', function ready() {
+          if (!document.contains(root)) { document.removeEventListener('layer-map:ready', ready); return; }   // this planner is gone
+          hookMap(); if (!trip) fromAddress(); if (trip) draw(trip);
+        });
         fromAddress();
       }
     }).catch(function () { out.innerHTML = '<p class="travel-planner__none">' + esc(W.no_way) + '</p>'; });
