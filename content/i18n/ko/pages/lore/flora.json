@@ -43,10 +43,6 @@
   "en": "<strong>Greenbread Hard Juice</strong>: Fermented juice: a fizzy drink with a light melon flavor, made by cutting the greenbread breadfruit’s crust and fermenting it for a few days.",
   "t": "<strong>그린브레드 하드 주스</strong>: 발효 주스: 그린브레드 빵나무 열매의 껍질을 잘라 며칠 발효시켜 만드는, 가벼운 멜론 맛이 나는 탄산음료."
  },
- "0ac389967d17": {
-  "en": "<strong>Habitat:</strong> Around Blood City and Freeish, and hardly anywhere else in the kingdoms. They are lone trees that sprout from small, colorful seeds. Trunk People love to live on them.",
-  "t": "<strong>서식지:</strong> 블러드 시와 프리이시 주변. 왕국들의 다른 곳에서는 거의 없다. 작고 알록달록한 씨앗에서 싹트는 홀로 선 나무다. 트렁크 피플이 여기서 살기를 좋아한다."
- },
  "0ba6664b41ca": {
   "en": "<strong>Dried Gyut</strong>: Made for food stocks, to sell to other kingdoms, for baking, or as an on-the-road snack.",
   "t": "<strong>말린 귯</strong>: 비축 식량, 다른 왕국 판매, 제빵용, 또는 길에서 먹는 간식으로 만든다."
@@ -62,6 +58,14 @@
  "0eedd9df4c48": {
   "en": "<strong>Steen sticks:</strong> a bundle lasts a heavy chewer like Sinoi one day. It costs about 3 Pearls in the Sanbi and Freeish regions, about 4 in the Tolerideme region, and 5 to 6 in the Gandew region, where it has to be carried.",
   "t": "<strong>스틴 막대:</strong> 한 묶음이면 시노이처럼 질겅질겅 많이 씹는 사람도 하루를 버틴다. 산비와 프리이시 지역에서는 3펄쯤, 톨레리데메 지역에서는 4펄쯤, 짊어지고 날라야 하는 간듀 지역에서는 5~6펄이다."
+ },
+ "0f336455711f": {
+  "en": "<strong>Habitat:</strong> On both islands, Endlessfog's and Triangle's, and in the coastal forests.",
+  "t": "<strong>서식지:</strong> 두 섬, 즉 엔들리스포그 섬과 트라이앵글 섬, 그리고 해안 숲."
+ },
+ "10ae87f526a6": {
+  "en": "<strong>Buzeta</strong> is the mango of the forests in the south: a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste. It's dried for food stocks, road snacks, baking and selling to the other kingdoms, pressed into a juice that's even better in a vitamin shake, or fermented into Buzeta Hard Juice.",
+  "t": "<strong>부제타</strong>는 남쪽 숲의 망고다. 약 9cm에 150g인 열매로, 80%를 먹을 수 있다. 나무 한 그루가 수확을 내기까지 열 달쯤 걸리니, 조금도 버리지 않는다. 말려서 비상식량, 길 위의 간식, 제빵용, 다른 왕국에 팔 물건으로 쓰고, 짜서 주스를 만들면 비타민 셰이크에 넣었을 때 더 맛있으며, 발효시키면 부제타 하드 주스가 된다."
  },
  "10b51080bea5": {
   "en": "<strong>Domar Child Beer</strong>: A weak, mildly sweet and very nutritious beer meant for children. (Real-world comparison: <a href=\"https://en.wikipedia.org/wiki/Small_beer\" rel=\"noopener\">small beer</a>, the weak beer once drunk daily by children and adults alike.)",
@@ -151,10 +155,6 @@
   "en": "<strong>Growth:</strong> One bush gives ~1 kg of berries per harvest season.",
   "t": "<strong>성장:</strong> 덤불 하나가 수확철마다 열매를 ~1kg 낸다."
  },
- "21c2978be963": {
-  "en": "Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).",
-  "t": "부라이에스가 소환 작업을 하다가 들여온 뒤, 그들의 영혼 인터페이스로 손보고 다른 종과 섞었는데, 결국 모든 변이가 그것을 죽였다. 야부카 다음에 들어왔지만, 그만큼 성공하지는 못한 것 같다: 농지에서 기르기가 극도로 까다롭고, 야생에서도 약하다. 부라이에스가 이걸 위해 특별한 환경을 만든 것도 그래서일지 모른다: 엔들리스포그 섬(엔들리스포그 참조)."
- },
  "22ee8bfd082b": {
   "en": "<strong>Tastes like:</strong> Blood Oranges.",
   "t": "<strong>맛:</strong> 블러드 오렌지."
@@ -162,10 +162,6 @@
  "2304e6e254bf": {
   "en": "Greenbread Fruit",
   "t": "그린브레드 열매"
- },
- "23a22a6d0c0c": {
-  "en": "A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you.",
-  "t": "빽빽한 숲과 두 섬에서 나는 지역 과일. 고대 종이 붙인 이름은 잊혔고, 연하고 몸을 쑥 통과해 나가서 이 이름이 붙었다."
  },
  "256ff48a2483": {
   "en": "Black Sapphire tree: a leafless black tree with twisting branches, beside Harry.",
@@ -223,10 +219,6 @@
   "en": "Lolish Roots",
   "t": "롤리시 뿌리"
  },
- "2d2f23c3ef96": {
-  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is still the most popular and the hardiest; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas.",
-  "t": "모험가들에게 인기 있는 야생 과일로, 야생에서 변이해 새 변종이 생기는 것으로 알려져 있다. 그 맛은 이 세계의 어떤 것과도 달라서, 마치 거기 속하지 않은 것 같다. 부라이에스가 유전공학으로 생명을 불어넣었고, 그들이 만든 주요 품종이 지금도 가장 인기 있고 가장 튼튼하다. 두 번째가 우드 야부카다. 야생에는 많은 종이 있고, 언젠가 야부카 말고는 모든 과일을 밀어낼까 봐 걱정하는 사람도 있다."
- },
  "2d335e785d0f": {
   "en": "<strong>Tastes like:</strong> Neutral, watery or mildly fresh.",
   "t": "<strong>맛:</strong> 무난하고, 물기 많거나 은은하게 상큼하다."
@@ -258,10 +250,6 @@
  "30ecc7ee77c3": {
   "en": "Gosutam",
   "t": "고수탐"
- },
- "30f9503bb450": {
-  "en": "<strong>Growth:</strong> Fruits in the summer.",
-  "t": "<strong>성장:</strong> 여름에 열매를 맺는다."
  },
  "3203b1b33db2": {
   "en": "<strong>Carbey Flour</strong>: See Carbey.",
@@ -387,10 +375,6 @@
   "en": "<strong>Skills:</strong> Melt and Bleed (both when damaged).",
   "t": "<strong>능력:</strong> 녹기와 피 흘리기(둘 다 손상될 때)."
  },
- "466485e34c0b": {
-  "en": "<strong>Inspired by:</strong> Maracuja (passion fruit), but the fruit is ~2× bigger.",
-  "t": "<strong>모티브:</strong> 마라쿠자(패션프루트). 다만 열매가 ~2배 크다."
- },
  "471d8e2249a3": {
   "en": "Cadioca is poisonous if eaten raw! One must soak it in a river for two days and then let it dry in the sun for three days before it can be used for cooking. How people discovered it? Pure hunger from back on Ganyrami days. The taste is pretty close to cassava, with most people consuming it either grounded and roasted into coarse grains or fried like fresh fries, but chunkier and with skin on for that extra crispy taste. The latter is a favorite across the four kingdoms, but they must pay a premium for transport from Freeish, where it is farmed intensively.",
   "t": "카디오카는 날로 먹으면 독이 있다! 강에 이틀 동안 담갔다가 사흘 동안 햇볕에 말려야 요리에 쓸 수 있다. 사람들이 어떻게 알아냈냐고? 가니라미 시절의 순전한 배고픔 덕분이다. 맛은 카사바와 꽤 비슷하고, 대부분은 빻아 볶아서 굵은 알갱이로 먹거나, 감자튀김처럼 튀겨 먹는데 더 두툼하게 자르고 더 바삭하도록 껍질째 튀긴다. 후자는 네 왕국 모두에서 인기지만, 집중적으로 재배하는 프리이시에서 운송해 오느라 웃돈을 내야 한다."
@@ -427,10 +411,6 @@
   "en": "<strong>Interface:</strong> Tree.",
   "t": "<strong>인터페이스:</strong> 나무."
  },
- "4aea4c6f3ad0": {
-  "en": "<strong>Tastes like:</strong> The shell is bitter; the fruit inside is milky caramel with earthy tones.",
-  "t": "<strong>맛:</strong> 껍데기는 쓰고, 속 열매는 흙 향이 도는 우유 캐러멜 맛이다."
- },
  "4b4f45ab2d53": {
   "en": "<strong>Inspired by:</strong> Coconut.",
   "t": "<strong>모티브:</strong> 코코넛."
@@ -443,10 +423,6 @@
   "en": "<strong>Tastes like:</strong> Açaí: earthy and slightly bitter, like pomegranate mixed with strong dark chocolate.",
   "t": "<strong>맛:</strong> 아사이: 흙 맛이 나고 살짝 쓰다. 석류에 진한 다크 초콜릿을 섞은 것 같다."
  },
- "4d2672e0d47a": {
-  "en": "<strong>Tastes like:</strong> Lettuce with black pepper, salt, garlic, onion and jalapeño.",
-  "t": "<strong>맛:</strong> 흑후추, 소금, 마늘, 양파, 할라페뇨를 곁들인 상추."
- },
  "4d75f82a946c": {
   "en": "Tenderthrough",
   "t": "텐더스루"
@@ -454,10 +430,6 @@
  "4d78ec7d1178": {
   "en": "Roots",
   "t": "뿌리"
- },
- "4d894879ab9d": {
-  "en": "<strong>Tastes like:</strong> Slightly sweet and fleshy, with carrot notes.",
-  "t": "<strong>맛:</strong> 살짝 달고 과육이 많으며, 당근 향이 돈다."
  },
  "4d8aee38d258": {
   "en": "Magina Flowers",
@@ -526,10 +498,6 @@
  "578c42cf3b94": {
   "en": "<strong>Inspired by:</strong> Mangosteen.",
   "t": "<strong>모티브:</strong> 망고스틴."
- },
- "5790265cf726": {
-  "en": "<strong>Siguash Berries</strong>: Each bush has less fruit than a Gyut bush, so harvesting 1 kg of berries takes ~60 minutes. A staple good, used to set the value of the Balls currency. Each berry is about the size of a fingertip.",
-  "t": "<strong>시구아시 열매</strong>: 덤불마다 귯 덤불보다 열매가 적어서, 열매 1kg 따는 데 ~60분이 걸린다. 주식 상품으로, 볼 화폐의 가치를 정하는 데 쓰인다. 열매 하나는 손가락 끝만 하다."
  },
  "58841083b43d": {
   "en": "Girdol: a tall spike of purple flowers with white bell-like blooms rising from spiky leaves.",
@@ -687,6 +655,10 @@
   "en": "Deep green inside, with rather metallic, shiny bark. It's an example of flora that somehow escaped Vraki and ended up in our world: the Buhraies were messing around with sending things into the soul realm, and that's how this tree made its way here. Trunk People love this tree!",
   "t": "속은 짙은 초록이고, 껍질은 꽤 금속 같고 반짝인다. 어떻게든 브라키를 빠져나와 우리 세계에 닿은 식물의 한 예다: 부라이에스가 물건을 영혼계로 보내는 장난을 치다가, 이 나무가 그렇게 여기까지 왔다. 트렁크 피플이 이 나무를 사랑한다!"
  },
+ "7489a62ad07e": {
+  "en": "Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog). As with Tenderthrough, it tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production.",
+  "t": "부라이에스가 소환 작업을 하다가 들여온 뒤, 그들의 영혼 인터페이스로 손보고 다른 종과 섞었는데, 결국 모든 변이가 그것을 죽였다. 야부카 다음에 들어왔지만, 그만큼 성공하지는 못한 것 같다: 농지에서 기르기가 극도로 까다롭고, 야생에서도 약하다. 부라이에스가 이걸 위해 특별한 환경을 만든 것도 그래서일지 모른다: 엔들리스포그 섬(엔들리스포그 참조). 텐더스루처럼 엔들리스포그에서 난 것이 훨씬 맛있어서 사람들은 웃돈을 내고, 대량 생산을 위한 공식 비교 우위도 정해져 있다."
+ },
  "74f803414b7b": {
   "en": "<strong>Growth:</strong> Several months.",
   "t": "<strong>성장:</strong> 몇 달."
@@ -730,10 +702,6 @@
  "7acb0944473f": {
   "en": "<strong>Tastes like:</strong> Strawberry or raspberry.",
   "t": "<strong>맛:</strong> 딸기나 라즈베리."
- },
- "7bb45a150f7b": {
-  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas.",
-  "t": "모험가들에게 인기 있는 야생 과일로, 야생에서 변이해 새 변종이 생기는 것으로 알려져 있다. 그 맛은 이 세계의 어떤 것과도 달라서, 마치 거기 속하지 않은 것 같다. 부라이에스가 유전공학으로 생명을 불어넣었고, 그들이 만든 주요 품종은 지금 가장 인기 있는 현대 접목종 조나부카의 조상이다. 두 번째가 우드 야부카다. 야생에는 많은 종이 있고, 언젠가 야부카 말고는 모든 과일을 밀어낼까 봐 걱정하는 사람도 있다."
  },
  "7c0cde09b7a0": {
   "en": "<strong>Man Beer</strong>: An incredibly strong beer.",
@@ -818,10 +786,6 @@
  "89f128d08f70": {
   "en": "Yabuca Fruit",
   "t": "야부카 열매"
- },
- "8a0cc6bcccbf": {
-  "en": "Brought over by the Buhraies while working on summoning, after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog).",
-  "t": "야부카 다음으로 부라이에스가 소환 작업을 하다가 들여왔지만, 그만큼 성공하지는 못한 것 같다: 농지에서 기르기가 극도로 까다롭고, 야생에서도 약하다. 부라이에스가 이걸 위해 특별한 환경을 만든 것도 그래서일지 모른다: 엔들리스포그 섬(엔들리스포그 참조)."
  },
  "8b159a087c00": {
   "en": "A wild plant often chewed like gum or used in teas and nari gels, with a calming effect. Set on fire, it smells strongly of weed. Nobody has figured out how to domesticate it yet. It's high in fiber and can be used for clothing.",
@@ -914,10 +878,6 @@
  "9889b8b563d8": {
   "en": "<strong>Habitat:</strong> Buried in the desert, closer to the transitional zones.",
   "t": "<strong>서식지:</strong> 사막 속, 전이 지대에 더 가까운 곳에 묻혀 있다."
- },
- "98a95112463e": {
-  "en": "See Beasts -&gt; Hifuna People",
-  "t": "마수 -&gt; 히푸나 피플 참고"
  },
  "996642ed3eb7": {
   "en": "<strong>Tastes like:</strong> The seeds taste like black pepper mixed with cumin: more black pepper the older they get (deep wine), more cumin the younger they are (pink).",
@@ -1195,10 +1155,6 @@
   "en": "<strong>Tenderthrough Seed</strong>: Used to get rid of all kinds of worms and other ailments.",
   "t": "<strong>텐더스루 씨앗</strong>: 온갖 벌레와 다른 병을 없애는 데 쓴다."
  },
- "c2be6580f865": {
-  "en": "Carbey was annoying grass everyone hated it, at least until they discovered how tasty it is to mix it with water and yeast and then shove it in a wood stove. Farmed intensively in Freeish, like most other things, but some holdouts in Tolerideme insist their Carbey yields taste far better, specifically when used for spirits, despite it being much harder to cultivate over there. Carbey is another staple food Forway uses to establish the base value of a single pearl ball.",
-  "t": "카베이는 모두가 싫어하는 성가신 잡초였다. 적어도 물과 효모를 섞어 장작 화덕에 넣으면 얼마나 맛있는지 알아내기 전까지는. 다른 대부분의 것들처럼 프리이시에서 집중적으로 재배되지만, 톨레리데메의 몇몇 고집쟁이들은 거기서 재배하기가 훨씬 어려운데도 자기들 카베이 수확물이 훨씬 맛있다고 주장한다. 특히 증류주로 만들 때 말이다. 카베이는 포웨이가 펄 볼 하나의 기준 가치를 정하는 데 쓰는 또 다른 주식이다."
- },
  "c3e9d579f4af": {
   "en": "<strong>Growth:</strong> ~300 kg per acre (an acre here is 20 m × 200 m), which makes ~250 kg of flour.",
   "t": "<strong>성장:</strong> 에이커당 ~300kg(여기서 1에이커는 20m × 200m)으로, 가루 ~250kg이 나온다."
@@ -1235,6 +1191,10 @@
   "en": "Greenbread",
   "t": "그린브레드"
  },
+ "c9791e0459f6": {
+  "en": "<strong>Habitat:</strong> Primarily Endlessfog.",
+  "t": "<strong>서식지:</strong> 주로 엔들리스포그."
+ },
  "c9ec38441c16": {
   "en": "Rakuja",
   "t": "라쿠자"
@@ -1263,6 +1223,10 @@
   "en": "<strong>Interface:</strong> Black wood.",
   "t": "<strong>인터페이스:</strong> 검은 나무."
  },
+ "d3582f94acde": {
+  "en": "<strong>Habitat:</strong> The forests in the south.",
+  "t": "<strong>서식지:</strong> 남쪽의 숲."
+ },
  "d38c17c49dc5": {
   "en": "<strong>Tenderthrough Hard Juice</strong>: Fermented juice.",
   "t": "<strong>텐더스루 하드 주스</strong>: 발효 주스."
@@ -1290,6 +1254,10 @@
  "d8907f78e340": {
   "en": "Tenderthrough Fruit",
   "t": "텐더스루 열매"
+ },
+ "d8b474065d4c": {
+  "en": "A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you. It tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production (see Economy › Comparative Advantage).",
+  "t": "빽빽한 숲과 두 섬에서 나는 토종 과일. 옛 종의 이름은 잊혔고, 부드럽고 먹으면 몸을 곧장 뚫고 지나가서(바로 설사가 나서) 이 이름이 붙었다. 엔들리스포그에서 난 것이 훨씬 맛있어서 사람들은 웃돈을 내고, 대량 생산을 위한 공식 비교 우위도 정해져 있다(경제 › 비교 우위 참조)."
  },
  "d9198890ff1c": {
   "en": "<strong>Cadioca Coarse Flour</strong>: Eaten with all kinds of things. (Real-world comparison: farinha, the toasted cassava flour of Brazilian cooking.)",
@@ -1443,10 +1411,6 @@
   "en": "Domar Carbey is a version of Carbey created by one of the three smart sisters by crossbreeding with Wood People. It only grows in the Tolerideme region, as it is de facto the base of the Tolerideme economy. From spirits, food export, clothing, etc! Everything comes from Domar Carbey. The wheat itself tastes slightly cheesy, like parmesan, with a rich grain smell that gives an extra oompf to whatever you bake! Although it only goes well with desserts if you're talking about specific ones like Gyut bread or other deserts where it's on the citrusy spectrum. Something like creme brule, pudding, or anything with more yolk taste doesn't seem to work.",
   "t": "도마르 카베이는 영리한 세 자매 중 한 명이 우드 피플과 교배해서 만든 카베이 품종이다. 톨레리데메 지역에서만 자라며, 사실상 톨레리데메 경제의 토대다. 증류주, 식품 수출, 의류 등등! 모든 게 도마르 카베이에서 나온다. 밀 자체는 파르메산처럼 살짝 치즈 맛이 나고, 풍부한 곡물 향이 무엇을 굽든 한층 더 힘을 실어 준다! 다만 디저트라면 귯 빵이나 다른 시트러스 계열 디저트처럼 특정한 것들에만 어울린다. 크렘 브륄레, 푸딩, 아니면 노른자 맛이 강한 것들과는 안 맞는 것 같다."
  },
- "f384b379f2b6": {
-  "en": "A version of Carbey that one of the three smart sisters created by crossbreeding it with Wood People. Used to make beer, bread and everything in between, and more nutritious and tastier than Carbey.",
-  "t": "영리한 세 자매 중 한 명이 카베이를 우드 피플과 교배해 만든 카베이의 한 품종. 맥주, 빵, 그리고 그 사이의 모든 것을 만드는 데 쓰고, 카베이보다 영양가가 높고 맛있다."
- },
  "f3a03e9ecd73": {
   "en": "Soul Tree",
   "t": "소울 트리"
@@ -1494,6 +1458,10 @@
  "fdb2cfd851c3": {
   "en": "Highly sought after: a single small or medium tree can cost a whole sapphire, so it's been driven to near extinction. Some believe the Buhraies made it to screw with the Lishies, the humans hiding in the forest, or both. Some scientists believe it was a soul energy storage device instead, seeded around by the Buhraies for a full-force invasion that never happened, since it looks like a dead tree and soaks up soul energy from its surroundings. Today it's better known as black wood.",
   "t": "아주 인기가 높다: 작거나 중간 크기의 나무 한 그루가 사파이어 하나 값이라, 멸종 직전까지 몰렸다. 부라이에스가 리시에스나 숲에 숨은 인간들, 혹은 둘 다를 엿 먹이려고 만들었다고 믿는 사람도 있다. 어떤 과학자들은 대신 영혼 에너지 저장 장치였다고 믿는다. 끝내 일어나지 않은 총공세를 위해 부라이에스가 여기저기 심어 둔 것으로, 죽은 나무처럼 생겼고 주변에서 영혼 에너지를 빨아들이기 때문이다. 오늘날에는 검은 나무로 더 잘 알려져 있다."
+ },
+ "fdd281eaf296": {
+  "en": "A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas. A wild breed grows in the desert too: a tough shell and a sour taste, but tons of water inside.",
+  "t": "모험가들에게 인기 있는 야생 과일로, 야생에서 새 변종으로 변이하는 것으로 유명하다. 맛이 이 세상의 어떤 것과도 달라서, 마치 이 세상에 속하지 않은 것 같다. 부라이에스가 유전공학으로 이걸 만들어 냈고, 그들이 만든 주 품종은 지금 가장 인기 있는 현대 접목종 조나부카의 조상이다. 두 번째는 우드 야부카다. 야생에는 많은 종이 있고, 결국 야부카를 뺀 모든 과일을 밀어낼까 걱정하는 사람도 있다. 사막에서도 야생종이 자란다: 껍질이 단단하고 맛이 시지만, 속에 물이 잔뜩 들어 있다."
  },
  "fffedb3cfb35": {
   "en": "<strong>Inspired by:</strong> Açaí, but as a bush.",

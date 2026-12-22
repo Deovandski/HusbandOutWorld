@@ -1,0 +1,518 @@
+{
+ "0265a28be8ae": {
+  "en": "languages",
+  "t": "언어"
+ },
+ "02729f751764": {
+  "en": "Legacy/ holds the author's files and the website only reads them. A correction for the website goes in content/fixes.json, so the notes stay his.",
+  "t": "Legacy/에는 작가의 파일이 있고, 웹사이트는 그것을 읽기만 합니다. 웹사이트용 수정은 content/fixes.json에 들어가므로, 노트는 그의 것으로 남습니다."
+ },
+ "02f1600bbe43": {
+  "en": "Its roads and waters",
+  "t": "그 길과 물"
+ },
+ "03304bfc14dd": {
+  "en": "A new need on another site is a new option here, never a second copy of the gadget there, so they all stay the same.",
+  "t": "다른 사이트에 새로 필요한 것이 생기면 여기에 새 옵션이 생길 뿐, 그쪽에 장치의 두 번째 사본이 생기는 일은 없으므로, 모두 똑같이 유지됩니다."
+ },
+ "033da0c84a8e": {
+  "en": "Its script and styles",
+  "t": "그 스크립트와 스타일"
+ },
+ "0366b4f335f9": {
+  "en": "the Story Chronology, the birthdays, the lore and the novels",
+  "t": "이야기 연대기, 생일, 세계관, 소설"
+ },
+ "094090718404": {
+  "en": "Choice: ",
+  "t": "선택:"
+ },
+ "0ab1dd8aab17": {
+  "en": "The Vraki date",
+  "t": "브라키 날짜"
+ },
+ "0ca934e4b7af": {
+  "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
+  "t": "<code translate=\"no\">h</code>는 그 주 번호의 고정된 32비트 해시를 0에서 1 사이로 맞춘 값입니다. 같은 단계가 빌드와 표지판 스크립트 양쪽에 있고, <a href=\"/data/castle-mood.json\">castle-mood.json</a>에 계산 예시와 함께 실려 있어서, 게임도 같은 기분을 보여 줄 수 있습니다."
+ },
+ "0f2cb58d817a": {
+  "en": "The Vraki week",
+  "t": "브라키의 주"
+ },
+ "13a11f615f10": {
+  "en": "Bad Mood or Furious",
+  "t": "나쁜 기분 또는 격노"
+ },
+ "15ccbd3af3a1": {
+  "en": "in a browser, or installed as an app",
+  "t": "브라우저에서, 또는 앱으로 설치해서"
+ },
+ "1624c48f66ac": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
+  "t": "달력에 직접 입력하는 것은 없습니다. 빌드할 때마다 빌드가 모든 날짜를 모읍니다. 달, 달의 길이, 요일은 세계 달력 스프레드시트에서 오는데, 성 기분이 셈에 쓰는 바로 그 시트입니다."
+ },
+ "19b6251f5125": {
+  "en": "Nothing translated twice",
+  "t": "두 번 번역하지 않음"
+ },
+ "1d4b0d7039db": {
+  "en": "one piece of HTML",
+  "t": "HTML 한 조각"
+ },
+ "20d3af378790": {
+  "en": "From your clock to a half timehunk",
+  "t": "내 시계에서 반 timehunk까지"
+ },
+ "218f37ac7c7d": {
+  "en": "Under the hood",
+  "t": "내부 구조"
+ },
+ "21c19a46c704": {
+  "en": "pages in English",
+  "t": "영어 페이지"
+ },
+ "264c21d963aa": {
+  "en": "Names by sound",
+  "t": "이름은 소리대로"
+ },
+ "28a08e3fd6ec": {
+  "en": "Cut into pieces",
+  "t": "조각으로 나눔"
+ },
+ "2bbcbca0fd74": {
+  "en": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
+  "t": "지도 파일은 모든 지점을 기록하는 곳입니다. 빌드가 완성된 지도와 같은 데이터를 /data/ 아래에 공개하고, 게임과 캠페인은 거기서 읽어 가므로, 길 하나가 한곳에서 바뀌면 모든 곳에서 한꺼번에 바뀝니다. 길의 서클 수는 작가가 정합니다."
+ },
+ "2c99ddb3731d": {
+  "en": "the novels, the lore and the art, in Legacy/",
+  "t": "Legacy/에 소설, 세계관, 그림을"
+ },
+ "2f1498745e2b": {
+  "en": "This site",
+  "t": "이 사이트"
+ },
+ "2f4540b8e60d": {
+  "en": "what everyone sees",
+  "t": "모두가 보는 것"
+ },
+ "320110ca7070": {
+  "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
+  "t": "두 곳 이상에 나오는 것은 모두 하나의 원천에서 오며, 두 번 붙여 넣는 일은 없습니다. 소설, 세계관, 용어집, 검색, 마크다운 사본, 번역이 모두 같은 파일로 만들어집니다."
+ },
+ "33c93b0fe80c": {
+  "en": "so a mood builds and lingers for a few days",
+  "t": "그래서 기분이 며칠에 걸쳐 쌓이고 남습니다"
+ },
+ "38efd2acf825": {
+  "en": "Saved to: ",
+  "t": "저장 위치:"
+ },
+ "3b50aad9dd12": {
+  "en": "GitHub Pages",
+  "t": "GitHub Pages"
+ },
+ "3bc3f433611b": {
+  "en": "The Time Keeper",
+  "t": "시계"
+ },
+ "3bf7325aef8e": {
+  "en": "The finished gadget",
+  "t": "완성된 장치"
+ },
+ "3ff98aa64ca7": {
+  "en": "The build",
+  "t": "빌드"
+ },
+ "444413d9b07f": {
+  "en": "every key listed in the privacy policy",
+  "t": "모든 키는 개인정보 처리방침에 나와 있습니다"
+ },
+ "4c8f23bbbd6e": {
+  "en": "The translation store",
+  "t": "번역 저장소"
+ },
+ "4fc22d61e228": {
+  "en": "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers.",
+  "t": "웹사이트는 세계관을 줄이거나, 재배열하거나, 이름표를 붙일 수는 있지만, 모든 사실은 작가의 파일이나 그의 답변에서 옵니다."
+ },
+ "52ca2dd117e5": {
+  "en": "Today's date in UTC",
+  "t": "UTC 기준 오늘 날짜"
+ },
+ "536680efc51f": {
+  "en": "An English page",
+  "t": "영어 페이지"
+ },
+ "5397e0583f14": {
+  "en": "Yes",
+  "t": "예"
+ },
+ "5534df930aa9": {
+  "en": "Never a copy",
+  "t": "사본은 없음"
+ },
+ "578d35f4e3b4": {
+  "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
+  "t": "공개는 옛 블로그가 보여 주던 것에, 작가가 Website Description을 붙인 항목을 더한 것입니다. 비하인드는 스포일러를 포함한 그의 전체 노트를 더하며, 모든 페이지 맨 위의 스위치 뒤에 있습니다. 둘 다 같은 노트의 보기일 뿐, 두 개의 사본이 아닙니다."
+ },
+ "592405ccd13f": {
+  "en": "an hour and a half each",
+  "t": "하나에 한 시간 반"
+ },
+ "59f31d3d71d8": {
+  "en": "It lingers",
+  "t": "여운이 남음"
+ },
+ "5b75ee62a416": {
+  "en": "Who reads it?",
+  "t": "누가 읽나요?"
+ },
+ "60e136b4d43d": {
+  "en": "Vraki West March",
+  "t": "브라키 웨스트 마치"
+ },
+ "61b4210404f4": {
+  "en": "How a page reaches another language",
+  "t": "페이지가 다른 언어에 닿는 방법"
+ },
+ "6315ef1208bf": {
+  "en": "1 to 3",
+  "t": "1~3"
+ },
+ "63816cd13de3": {
+  "en": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood.",
+  "t": "왼쪽 아래 구석의 표지판은 바흄 마을에서 관리하는 기록판입니다. 날짜만 보고 정하므로, 어디에 있든 모두가 같은 날 같은 기분을 보며, UTC 자정에 바뀝니다. 무작위는 없습니다. 같은 날에는 언제나 같은 기분이 나옵니다."
+ },
+ "641b3d449f58": {
+  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "인터랙티브 세계 지도, 시계, 오늘의 성 기분은 각각 모든 언어로 /data/ 아래에 꾸밈없는 예시 페이지와 함께 공개됩니다. 다른 사이트는 스크립트와 스타일을 불러오고 태그 하나만 쓰면 같은 장치를 얻습니다."
+ },
+ "66d55b75e16f": {
+  "en": "behind the spoiler switch",
+  "t": "스포일러 스위치 뒤에"
+ },
+ "67d78c5893dc": {
+  "en": "Ease into the next week",
+  "t": "다음 주로 서서히 넘어감"
+ },
+ "6d66a21a731e": {
+  "en": "Your device's clock",
+  "t": "내 기기의 시계"
+ },
+ "6dffa3d3e1de": {
+  "en": "Which band?",
+  "t": "몇 단계?"
+ },
+ "71d4065349c4": {
+  "en": "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at.",
+  "t": "Deovandski의 결정(#464): 기분을 정하는 건 읽는 사람이 아니라 날짜이므로, 어디서 보든 계기판은 같습니다."
+ },
+ "72578174293e": {
+  "en": "One note, two views",
+  "t": "노트 하나, 보기 둘"
+ },
+ "799e08fa8df7": {
+  "en": "Tech Specs · #HusbandOutWorld",
+  "t": "기술 사양 · #HusbandOutWorld"
+ },
+ "7a5bb06500b2": {
+  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
+  "t": "이 웹사이트가 어떻게 만들어졌는지: 글이 어디서 오는지, 두 레이어와 번역이 어떻게 돌아가는지, 그리고 모든 페이지의 장치(시계와 오늘의 성 기분)가 무엇을 보여 줄지 어떻게 아는지. 순서도가 먼저, 글은 그다음입니다."
+ },
+ "7cdb69706e73": {
+  "en": "Deovandski writes",
+  "t": "Deovandski가 씁니다"
+ },
+ "7ced89cb3284": {
+  "en": "Public and Behind The Scenes",
+  "t": "공개와 비하인드"
+ },
+ "7d0f89e685fe": {
+  "en": "Good Mood, Restless or Moody",
+  "t": "좋은 기분, 들썩임, 변덕"
+ },
+ "7ec42b5750e8": {
+  "en": "in the author's own words",
+  "t": "작가 자신의 말로"
+ },
+ "7f277bbf89c4": {
+  "en": "on the author's own Time Keeper",
+  "t": "작가 자신의 시계 위에"
+ },
+ "80528fcb25b0": {
+  "en": "every place, road circle, route and label",
+  "t": "모든 장소, 길의 서클, 경로, 이름표"
+ },
+ "816c52fd2bdd": {
+  "en": "No",
+  "t": "아니요"
+ },
+ "82d0fd3b0c49": {
+  "en": "Minutes since 6am",
+  "t": "오전 6시부터 지난 분"
+ },
+ "837f88c28d3f": {
+  "en": "English never waits",
+  "t": "영어는 기다리지 않음"
+ },
+ "85580a1d0c1a": {
+  "en": "not your clock or your time zone",
+  "t": "내 시계나 시간대가 아님"
+ },
+ "8636deb37fc5": {
+  "en": "The same for everyone",
+  "t": "모두에게 같음"
+ },
+ "86f428c90934": {
+  "en": "a static website",
+  "t": "정적 웹사이트"
+ },
+ "8753ff4bd858": {
+  "en": "A new or changed piece shows in English on the translated pages until the next batch, so a change to the English is never held back.",
+  "t": "새로 생기거나 바뀐 조각은 다음 묶음까지 번역된 페이지에서 영어로 보이므로, 영어의 변경은 절대 미뤄지지 않습니다."
+ },
+ "87614b5306a3": {
+  "en": "The map file",
+  "t": "지도 파일"
+ },
+ "881e7431f916": {
+  "en": "Pull request",
+  "t": "풀 리퀘스트"
+ },
+ "8a98d314cbaa": {
+  "en": "The big picture",
+  "t": "큰 그림"
+ },
+ "8ad8302d110b": {
+  "en": "Translations",
+  "t": "번역"
+ },
+ "8f6061d86493": {
+  "en": "From the author's notes to your screen",
+  "t": "작가의 노트에서 여러분의 화면까지"
+ },
+ "95354975d161": {
+  "en": "each paragraph, heading or button, named by a hash of its English",
+  "t": "문단, 제목, 버튼 하나하나가 그 영어의 해시로 이름 붙습니다"
+ },
+ "968030ff101e": {
+  "en": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28",
+  "t": "2019년은 1093 A.G.로, 하루하루 맞춰 놓았습니다. 2월 29일은 2월 28일로 칩니다"
+ },
+ "9694acc4be40": {
+  "en": "Was it public on the old blog, or does it have a Website Description?",
+  "t": "옛 블로그에 공개됐었나요, 아니면 Website Description이 있나요?"
+ },
+ "99229c8771ad": {
+  "en": "Translated ahead of time",
+  "t": "미리 번역"
+ },
+ "99560da1c3d2": {
+  "en": "reads them and writes every page",
+  "t": "그것을 읽고 모든 페이지를 씁니다"
+ },
+ "9ae489d58c3a": {
+  "en": "shows one view or both",
+  "t": "보기 하나 또는 둘 다를 보여 줍니다"
+ },
+ "9b164ce1904f": {
+  "en": "Your choices",
+  "t": "내 선택"
+ },
+ "9babe285a49f": {
+  "en": "One lit up",
+  "t": "하나에 불이 켜짐"
+ },
+ "9bb44aa2c263": {
+  "en": "One source",
+  "t": "하나의 원천"
+ },
+ "9c3a7e63722a": {
+  "en": "in each language",
+  "t": "언어마다"
+ },
+ "a05fb425e0f0": {
+  "en": "the switch, the language, game scores, the map's layers",
+  "t": "스위치, 언어, 게임 점수, 지도의 레이어"
+ },
+ "a2d26e9c6fbd": {
+  "en": "with the author's own line and a link back",
+  "t": "작가 자신의 문장과 돌아가는 링크와 함께"
+ },
+ "a50f03efb42b": {
+  "en": "Every date found",
+  "t": "찾아낸 모든 날짜"
+ },
+ "a6b56d6740f1": {
+  "en": "The author's files",
+  "t": "작가의 파일"
+ },
+ "a92045c202a6": {
+  "en": "The originals stay as written",
+  "t": "원본은 쓰인 그대로"
+ },
+ "b432e84d7b74": {
+  "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
+  "t": "이 사이트의 모든 것은 저장소에 있는 작가의 원본, 즉 소설, 세계관 노트, 스프레드시트, 그림으로 만들어집니다. 빌드가 그것을 페이지로 바꾸고, GitHub Pages가 평범한 파일로 내보냅니다. 사이트 뒤에는 데이터베이스도, 서버에서 돌아가는 코드도 없습니다."
+ },
+ "b58d4a22ec44": {
+  "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
+  "t": "바로 이 빌드의 실시간 숫자(커밋, 페이지 수, 번역 진행률, 내 브라우저 사양)가 궁금한가요? 그건 <a href=\"/debug/\">전문가용 통계</a>에 있습니다. 이 페이지는 ‘왜’를, 그 페이지는 ‘무엇’을 다룹니다."
+ },
+ "b6bc0d876b0e": {
+  "en": "Gadgets on other sites",
+  "t": "다른 사이트의 장치"
+ },
+ "b8d3b9b2301e": {
+  "en": "Its travel map",
+  "t": "그 여행 지도"
+ },
+ "bbbb14e2e1c3": {
+  "en": "a month and a day, or a year",
+  "t": "월과 일, 또는 연도"
+ },
+ "be5410b4fab4": {
+  "en": "One map, three projects",
+  "t": "지도 하나, 프로젝트 셋"
+ },
+ "c015c4e85c71": {
+  "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
+  "t": "시리즈 고유의 이름은 각 문자로 소리대로 적고 번역하지 않아서, 독자가 소리 내어 부를 수 있습니다. 평범한 영어 단어로 된 이름은 번역합니다."
+ },
+ "c1e1753cc8d4": {
+  "en": "the source",
+  "t": "원천"
+ },
+ "c35864af007c": {
+  "en": "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading).",
+  "t": "아크 #5에 따르면 성의 기분은 며칠 전에 최고치까지 올라 떨어지지 않았습니다. 한 주에서 다음 주로 서서히 넘어가게 하면 나쁜 기분이 며칠 이어집니다(우리의 해석)."
+ },
+ "c4fc66de0eec": {
+  "en": "The Vraki Calendar",
+  "t": "브라키 달력"
+ },
+ "c639fabbc0de": {
+  "en": "road circles",
+  "t": "길의 서클"
+ },
+ "c6f57b450bc3": {
+  "en": "no cookies, no analytics, no ads",
+  "t": "쿠키도, 분석도, 광고도 없음"
+ },
+ "c81bc3cc80d9": {
+  "en": "when the first half timehunk begins",
+  "t": "첫 번째 반 timehunk가 시작될 때"
+ },
+ "c8c01815f1a1": {
+  "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
+  "t": "오른쪽 아래 구석의 회중시계는 여러분의 시계를 따라가며, 지금 하루 중 시간을 반 timehunk로 알려 줍니다. 시계만 읽을 뿐 다른 건 읽지 않으며, 아무것도 저장하거나 보내지 않습니다. 이름, 시간, 색은 작가의 세계 달력 스프레드시트에서 오고, 시계는 그의 그림에 지금의 반 timehunk만 불을 켠 것입니다."
+ },
+ "c8e0921fc60a": {
+  "en": "the Good Mood Inn is shut",
+  "t": "좋은 기분 여관이 문을 닫습니다"
+ },
+ "ce071ebc13aa": {
+  "en": "cookies, analytics and ads",
+  "t": "쿠키, 분석, 광고"
+ },
+ "ce741c5d9416": {
+  "en": "One tag",
+  "t": "태그 하나"
+ },
+ "cf01481f626d": {
+  "en": "Privacy",
+  "t": "개인정보"
+ },
+ "d07e4a7f056e": {
+  "en": "The same page",
+  "t": "같은 페이지"
+ },
+ "d1f54ba162f5": {
+  "en": "On its day",
+  "t": "그날에"
+ },
+ "d21e24c3e494": {
+  "en": "Sixteen half timehunks",
+  "t": "반 timehunk 열여섯 개"
+ },
+ "d2696637bea7": {
+  "en": "Nothing sent anywhere",
+  "t": "어디로도 보내지 않음"
+ },
+ "d2ab26cbbde3": {
+  "en": "on Deovandski.com, Sinoi the Fisherman or Vraki West March",
+  "t": "Deovandski.com, Sinoi the Fisherman, 브라키 웨스트 마치에서"
+ },
+ "d4231bb27ecd": {
+  "en": "The Interactive World Map",
+  "t": "인터랙티브 세계 지도"
+ },
+ "d489a657688d": {
+  "en": "English that doesn't change keeps its hash, so a piece is translated once.",
+  "t": "바뀌지 않은 영어는 해시가 그대로이므로, 조각 하나는 한 번만 번역됩니다."
+ },
+ "d57aa624207f": {
+  "en": "draws the layers and works out the Hash bands",
+  "t": "레이어를 그리고 해시 띠를 계산합니다"
+ },
+ "d783b5281af7": {
+  "en": "the build runs on every change",
+  "t": "변경이 있을 때마다 빌드가 돌아갑니다"
+ },
+ "de46e9a3f08b": {
+  "en": "One tag on another site",
+  "t": "다른 사이트에 태그 하나"
+ },
+ "dea977090f25": {
+  "en": "gadgets other sites can use",
+  "t": "다른 사이트가 쓸 수 있는 장치"
+ },
+ "e1ce7804b181": {
+  "en": "Never invented",
+  "t": "지어내지 않음"
+ },
+ "e4dd65ffb7e6": {
+  "en": "each week of five days gets a fixed value from its number",
+  "t": "닷새짜리 주마다 그 번호로 정해진 값이 붙습니다"
+ },
+ "ed9e45a6370f": {
+  "en": "by Claude, in batches",
+  "t": "Claude가, 묶음으로"
+ },
+ "edb70bb0e364": {
+  "en": "places on the map",
+  "t": "지도 위 장소"
+ },
+ "ef0410d3a8f3": {
+  "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
+  "t": "사이트는 브라우저에 몇 가지 선택과, 오프라인에서도 작동하도록 열어 본 페이지의 사본을 저장할 뿐, 그 밖에는 아무것도 저장하지 않습니다. 사이트를 호스팅하는 GitHub은 페이지를 보낼 때 여러분의 IP 주소를 봅니다. 장치들은 기기의 시계나 날짜를 읽을 뿐 아무것도 저장하지 않습니다. 사이트가 저장하는 모든 키는 <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">개인정보 처리방침</a>에 이름이 나와 있으며, 빠진 키가 있으면 빌드가 멈춥니다."
+ },
+ "f010a59eb667": {
+  "en": "What stays on your device",
+  "t": "내 기기에 남는 것"
+ },
+ "f2a5877d8cd0": {
+  "en": "4 or 5",
+  "t": "4 또는 5"
+ },
+ "f33cea5d9e28": {
+  "en": "Where the calendar's dates come from",
+  "t": "달력의 날짜는 어디서 오나"
+ },
+ "f594f30ef172": {
+  "en": "Your browser's local storage",
+  "t": "브라우저의 로컬 저장소"
+ },
+ "f6b4863031e0": {
+  "en": "The switch at the top",
+  "t": "맨 위의 스위치"
+ },
+ "f7148a1c3c78": {
+  "en": "From today's date to the castle's mood",
+  "t": "오늘 날짜에서 성의 기분까지"
+ },
+ "ff8e6b923496": {
+  "en": "A World Lore note",
+  "t": "세계관 노트 하나"
+ }
+}
