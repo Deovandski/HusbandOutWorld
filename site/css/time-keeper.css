@@ -84,8 +84,7 @@
 .time-keeper__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .8rem; margin: .7rem 0 0; }
 .time-keeper__back { background: none; border: 1px solid var(--tk-line); border-radius: 999px; padding: .25rem .75rem; min-height: 32px; cursor: pointer; }
 .time-keeper__back:hover { background: rgba(127, 127, 127, .14); }
-.time-keeper__more { margin-inline-start: auto; }
-.time-keeper__note { margin: .5rem 0 0; font-size: .78em; color: var(--tk-muted); }
+.time-keeper__links { margin-inline-start: auto; }
 .time-keeper__from { margin: .35rem 0 0; font-size: .78em; color: var(--tk-muted); }
 
 /* data-place="inline": the watch sits where its tag is, in the page's flow; the panel still opens in the corner */

@@ -354,7 +354,7 @@ One of the most terrifying snakes around for its size... but looks aren't everyt
 A fish famous for controlling elemental energy: absorbing, creating or releasing it. An adult Fihi is 80 to 300 cm long. It's caught day and night, and bites ×1.2 as often in winter. Also called Wozeefish: the name alludes to the Wozen, as the Fihi shares some of its behavior and some of its long-nosed look.
 
 - **Inspired by:** Platypus, electric eel.
-- **Habitat:** Lukewarm Buhraies Lake and the Buhraies region. The Fihi in Lukewarm Buhraies Lake are much bigger, and they eat humans.
+- **Habitat:** Lukewarm Buhraies Lake and the Buhraies region. The Fihi in Lukewarm Buhraies Lake are much bigger, and they eat humans. It's also found, fewer, sometimes, in the Tolerideme Sea, the lakes on top of the Buhraies Plains around Tolerideme and Wingarest.
 - **Tastes like:** Eel.
 - **Food:** Gulps down smaller fish.
 - **Intelligence:** Predatory Fish/Eel.
