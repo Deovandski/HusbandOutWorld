@@ -156,7 +156,8 @@ def segments(doc):
     head = doc.find('head')
     if head is not None:
         for m in head.iter('meta'):
-            if (m.get('name') == 'description' or m.get('property') in ('og:title', 'og:description')) and m.get('content'):
+            if (m.get('name') in ('description', 'twitter:image:alt')
+                    or m.get('property') in ('og:title', 'og:description', 'og:image:alt')) and m.get('content'):
                 yield m, 'content', m.get('content')
     yield from walk(doc)
 
@@ -226,6 +227,9 @@ def translate_page(page_html_en, url, code, meta, store, base_url):
     for link in head.iter('link'):
         if link.get('rel') == 'canonical':
             link.set('href', base_url + lang_url(url, code))
+    for m in head.iter('meta'):
+        if m.get('property') == 'og:url':   # a shared link's preview points at the translated page (#513)
+            m.set('content', base_url + lang_url(url, code))
     coverage = (done / total) if total else 1.0
     # the AI-translation banner, right under the top bar
     body = doc.find('body')
