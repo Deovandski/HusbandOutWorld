@@ -55,7 +55,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M25 | Sunland, and the Nature levels of Sunland and Woodland | Applied |
 | M26 | The lands the lanes off the map lead to, and new lanes to Woodland and Sunland | Applied; the new lanes' circle counts are his to rule |
 | M27 | Byblood and Bysun, Sweetlake's two villages by the shore | Applied; Byblood's boat crossing (2 circles) is the AI's drawing, his to rule |
-| M28 | Three new roads: Saltwater to circle 193, Ganyrami Bay to Sanbi by sea, and Sundeath to Midridge | Applied; the circles and their counts (9, 17 and 8) are the AI's drawing, his to rule |
+| M28 | Three new roads: Saltwater to circle 193, Ganyrami Bay to Sanbi by sea, and Sundeath to Midridge | Applied; counts confirmed. The follow-up's sea roads from Ganyrami and Cliffbay are the AI's drawing, his to rule |
 
 ---
 
@@ -785,3 +785,36 @@ GitHub issue #510. On 2026-12-22 Deovandski asked for three roads, with two scre
 - `routes`: the three roads, in the table's Village roads (2026-12-22).
 - `danger` › circles: each new circle takes the bandits level of the nearest circle of its kind (a waterway's from the nearest waterway, a land road's from the nearest land road) and the nature level of the nature area it sits in; the build works out their Hash band.
 - The counts (9, 17 and 8) and the circles' spots are the AI's drawing and are his to rule. They are in `questions` until he does, and his request is in `decided`.
+
+**Asked** (2026-12-22, in the chat):
+
+> 1. **Circle counts:** Saltwater to Triangle 9, Ganyrami Bay to Sanbi 17, Sundeath to Midridge 8. Are those right?
+> 2. **Ganyrami lane:** the map now lands it on Sanbi's shore by Saltwater, where your line ends, not at Sanbi's harbour. Keep it there?
+> 3. **Sanbi to Triangle:** going by Saltwater makes it 9 circles instead of 17. Should the road go that way?
+> 4. **Minala to Forway boat:** with Fork Point gone it's 10 circles instead of 4. Should the boat pass Fork Point without stopping so it stays 4?
+
+**His answer** (2026-12-22, in the chat, word for word):
+
+> 1) confirmed
+> 2) yes.
+> 3) ok.
+> 4) ok
+>
+> Add one circle from gabyrami to cliffbay. Sea route. Then from there add one road to map to circle 192. Then another road to map to circle 210.
+>
+> I also found a bug. Gabyrami to Sanbi went to 261, then escaped all the way to the bottom of the map to then meet at circle 262. Completely wrong.
+
+**Applied**
+- 1: the three roads stand as drawn: Saltwater to Triangle 9 circles, Ganyrami Bay to Sanbi 17, Sundeath to Midridge 8. Their question is out of `questions`.
+- 2: the Ganyrami Bay lane keeps landing on Sanbi's shore by Saltwater, at 291.
+- 3: `content/world-map.json` › routes: **Sanbi to Triangle** goes by Saltwater: 291, 292, 293, 294, 193, 205, 211, 228, 234, **9 circles** (it was 116, 107, 108, 117, 130, 263, 145, 158, 165, 171, 180, 188, 193, 205, 211, 228, 234, 17). The old lane's circles stay on the Triangle to Endlessfog road.
+- 4: Sinoi the Fisherman's boat from Minala to Forway passes Fork Point without stopping, so it stays 4 circles. Fork Point is only gone from the game's travel options (it stays a village on this map).
+- "Gabyrami" reads Ganyrami, the city (its spelling everywhere else).
+- **Ganyrami to Cliffbay**, one deep blue circle as he asked: 317 (1476, 1547), between Ganyrami and Cliffbay's lighthouse.
+- **Cliffbay to circle 192**, deep blue: 318 (1558, 1457) and 319 (1595, 1410), north-east over the water to circle 192 on the Deltacross to Triangle lane.
+- **Cliffbay to circle 210**, deep blue: 320 to 323, east over the water to circle 210, where the Deltacross to Triangle lane and the Ganyrami Bay to Sanbi lane cross. 323 sits between circles 203 and 300, just before 210.
+- A road needs a place at each end (as with Saltwater, above), so the two roads from Cliffbay go on along the Deltacross to Triangle lane: **Cliffbay to Deltacross** by 192 (318, 319, 192, 186, 178, 164: **6 circles**) and **Cliffbay to Triangle** by 210 (320, 321, 322, 323, 210, 219, 226, 232, 236, 240: **10 circles**). **Ganyrami to Cliffbay** is **1 circle**. All three are in the table's Village roads (2026-12-22).
+- With them, Ganyrami to Sanbi on the travel planner takes the sea: 317 to Cliffbay, 320 to 323, then the Ganyrami Bay lane from 210 to Sanbi's shore, 16 circles.
+- The bug: the planner joined the Freeish to Whiteland lane (ending at 261) and the Triangle to Whiteland lane (ending at 262) at Whiteland, past the map's edge, so a trip could leave the map by one lane and come back by the other. Each lane now ends at an edge of its own, so a trip only goes off the map when Whiteland (or another land past the edge) is where it ends.
+- `danger` › circles: each new circle takes the bandits and nature levels of the nearest waterway circle (bandits 2; nature 1, and 2 for 323 by 210).
+- `decided`: his rulings and his request. The circles' spots and the three new counts (1, 6 and 10), and where the two Cliffbay roads end, are the AI's drawing and his to rule, in `questions`.
