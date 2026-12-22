@@ -18,26 +18,26 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | # | Topic | Status |
 |---|---|---|
 | W1 | The names of the water regions | Applied |
-| W2 | The sea east of the Sanbi Kingdom: Aldemeri Reach | Applied |
-| W3 | The Tolerideme Sea feeds the fall and Fost Run | Applied |
-| W4 | Fish in Fost Run | Applied; the game's ticket |
-| W5 | Fishing in Badwater | Answered; the game's ticket |
-| W6 | The four depth layers | Applied |
-| W7 | The Hash bands | Applied, with his changes |
-| W8 | Forway's fishing | Applied |
-| W9 | The sea borders | Approved as drawn |
-| W10 | Hifuna Lakes | Applied |
-| W11 | Flatland Lakes | Applied |
 | M1 | The page's name and where it is linked | Applied |
+| W2 | The sea east of the Sanbi Kingdom: Aldemeri Reach | Applied |
 | M2 | The economic regions layer | Kept, off by default |
+| W3 | The Tolerideme Sea feeds the fall and Fost Run | Applied |
 | M3 | The "pop 22,000" label | Left out |
+| W4 | Fish in Fost Run | Applied; the game's ticket |
 | M4 | Tolerideme's population | 70,000 |
+| W5 | Fishing in Badwater | Answered; the game's ticket |
 | M5 | Three circles on no road, and the Sanbi to Tastyleaf lane | Applied; the lane's count was replaced by M14 |
+| W6 | The four depth layers | Applied |
 | M6 | Five more roads to count | Applied; the two counts were replaced by M14, and Sundeath to Sweetlake by M15 |
+| W7 | The Hash bands | Applied, with his changes |
 | M7 | Two spellings on the map | Applied |
+| W8 | Forway's fishing | Applied |
 | M8 | Courtesan House | Applied |
+| W9 | The sea borders | Approved as drawn |
 | M9 | Names that differ between the map and the World Lore | Applied: the World Lore's names |
+| W10 | Hifuna Lakes | Applied |
 | M10 | Ten places on the map with no World Lore | Applied |
+| W11 | Flatland Lakes | Applied |
 | M11 | Sunpathing | Applied: seven way stations |
 | M12 | Wingarest's embassy | Applied |
 | M13 | Banners and city names start off | Applied |
@@ -52,8 +52,8 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M22 | The numbered lore places with no point yet | Applied; the X/Y are a first pass |
 | M23 | The road south past Sandwich, and where the circles come from | Applied: Triangle to Sandwich, 8 circles; the circles are drawn from world-map.json |
 | M24 | Waterways in deep blue, and the boat lanes from Deltacross to Minala to Fork Point | Applied |
-| M27 | Byblood and Bysun, Sweetlake's two villages by the shore | Applied; the roads are unchanged |
 | M26 | The lands the lanes off the map lead to, and new lanes to Woodland and Sunland | Applied; the new lanes' circle counts are his to rule |
+| M27 | Byblood and Bysun, Sweetlake's two villages by the shore | Applied; the roads are unchanged |
 
 ---
 
@@ -76,6 +76,18 @@ The World Lore named a few waters (Lukewarm Lake, the Cruro swamps, the Shared D
 **Applied**
 - `Land.md` › Water Regions (a new entry): every region by name, with where it lies.
 - Sweetlake's and Blood Lakes' outlines were widened as he asked.
+
+---
+
+## M1. The page's name and where it is linked
+
+**Asked:** Where should the World Map page be reached from?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Call it Interactive World Map and have on header and link it on the World Lore as well since it is a page of its own
+
+**Answer**
+- The page is the Interactive World Map. It is in the website's main menu and linked from the World Lore page.
 
 ---
 
@@ -107,6 +119,17 @@ The AI had called this sea "Green Sea", after the village of that name.
 
 ---
 
+## M2. The economic regions layer
+
+"Economic Regions" is a hidden layer in the GIMP file: four hand-drawn outlines (Freeish, Gandew, Sanbi, Tolerideme).
+
+**Asked:** Should the page show it?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Keep, off by default (Recommended)
+
+---
+
 ## W3. The Tolerideme Sea feeds the fall and Fost Run
 
 **Asked:** Does the Tolerideme Sea feed the fall at Waterfall and the Fost Run river below it?
@@ -116,6 +139,15 @@ The AI had called this sea "Green Sea", after the village of that name.
 
 **Applied**
 - `Land.md` › Water Regions: "The Tolerideme Sea feeds the fall at Waterfall, and Fost Run below it."
+
+---
+
+## M3. The "pop 22,000" label
+
+**Asked:** A label "pop 22,000" sits off the top right of your GIMP canvas, next to no city (Tastyleaf, the nearest, already has 3,000). What is it for?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Leave it out (Recommended)
 
 ---
 
@@ -132,6 +164,15 @@ The AI had called this sea "Green Sea", after the village of that name.
 
 ---
 
+## M4. Tolerideme's population
+
+**Asked:** The population label by Tolerideme reads "pop 70,000", but its layer is named "pop 65,000". Which is Tolerideme's population?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> 70,000, as written (Recommended)
+
+---
+
 ## W5. Fishing in Badwater
 
 **Asked:** Badwater is the ocean east of Hifuna, with the most Hash fish. Can Sinoi fish there? (The option he picked read: "Dangerous but reachable by boat: the place for the hardest Hash fish.")
@@ -141,144 +182,6 @@ The AI had called this sea "Green Sea", after the village of that name.
 
 **Answer**
 - A decision for the game. Nothing was written into the World Lore docs; the region's note on the map says it is dangerous but reachable by boat.
-
----
-
-## W6. The four depth layers
-
-**Asked:** The proposal has four depth layers for where a fish lives: Shore, Shallows, Open water and The Deep. Keep them?
-
-**Deovandski's answer** (2026-12-06, word for word)
-> Keep all four (Recommended)
-
-**Applied**
-- `Land.md` › Water Regions › Depth: Shore (docks, banks, rocks, river mouths), Shallows (bays and near the coast: the pale blue on the map), Open water (away from land: the mid blue), The Deep (the dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing).
-
----
-
-## W7. The Hash bands
-
-By his ruling of 2026-12-04, a Hash mutation is rarer the farther from Hifuna (Sinoi the Fisherman Q&A, Q6). The AI put every water in one of five bands by eye: 1 Most, 2 Often, 3 Sometimes, 4 Rare, 5 Rarest.
-
-**Asked:** Do they stand?
-
-**Deovandski's answer** (2026-12-06, word for word)
-> Can you render the highlights for me to crosscheck?
-
-**Asked, with a picture of every region coloured by its band:** Do the five bands look right? Fost Run (F3) will come out of the bands: no Hash fish there, by your answer.
-
-**Deovandski's answer** (2026-12-06, word for word)
-> All good except F2 goes into Band 3, and F3 goes to band 5. S1 and S2 goes to band 4. This is because of the Fost stones in the water.
-
-**Answer**
-- Band 1, Most: Hifuna Lakes, Badwater.
-- Band 2, Often: Lukewarm Lake, Cruro Swamps, Eastreach.
-- Band 3, Sometimes: Tolerideme Sea, Forkwaters, Newland Crossing.
-- Band 4, Rare: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.
-- Band 5, Rarest: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.
-- Fost Run is in band 5 and, by W4, has no Hash fish at all. The Fost stones in the water are why the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach sit lower than their distance from Hifuna alone would put them.
-
-**Applied**
-- `Land.md` › Water Regions › Hash bands: the five bands and the waters in each.
-
----
-
-## W8. Forway's fishing
-
-**Asked:** The game lets Sinoi fish "Coast" at Forway, but Forway City sits inland on the map. Where is Forway's fishing?
-
-**Deovandski's answer** (2026-12-06, word for word)
-> The shore at Forway's lighthouse (Recommended)
-
-**Applied**
-- `Land.md` › Water Regions: "Forway's own fishing is the shore at Forway's lighthouse, on Midwater."
-
----
-
-## W9. The sea borders
-
-**Asked:** The borders between the seas are straight lines drawn halfway between regions. Are they fine?
-
-**Deovandski's answer** (2026-12-06, word for word)
-> Fine as drawn (Recommended)
-
----
-
-## W10. Hifuna Lakes
-
-He added this region himself (see W1).
-
-**Asked:** Hifuna Lakes: how should it be drawn on the map?
-
-**Deovandski's answer** (2026-12-06, word for word)
-> One zone (Recommended)
-
-**Asked:** Which Hash band is Hifuna Lakes in?
-
-**Deovandski's answer** (2026-12-06, word for word)
-> Band 1: Most (Recommended)
-
-**Applied**
-- `Land.md` › Water Regions: "Hifuna Lakes: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater."
-
----
-
-## W11. Flatland Lakes
-
-The Midridge Ponds had three ponds: two where the desert meets the trees toward Sundeath, and one in Flatland's oasis. While tagging where the fauna and flora live (the Fauna, Flora and Beasts proposal), he made the Flatland one its own kind of lake.
-
-**Deovandski** (2026-12-19, word for word)
-> The lake area I circled will no longer be Freeish Lakes, but instead "Flatland Lakes"
-
-**Asked:** Should the pond by Flatland become a water region of its own?
-
-**Deovandski's answer** (2026-12-19, word for word)
-> Yes. Flatland Lakes
-
-**Applied**
-- `content/water-regions.json`: F13 Flatland Lakes, the Midridge Ponds' pond in Flatland's oasis, in Hash band 4 like the Midridge Ponds it came from. F10 Midridge Ponds keeps its two ponds toward Sundeath.
-- `Land.md` › Water Regions: "Flatland Lakes: The ponds in Flatland's oasis." Midridge Ponds no longer names Flatland's oasis, and the Hash bands list Flatland Lakes in band 4.
-
----
-
-## M1. The page's name and where it is linked
-
-**Asked:** Where should the World Map page be reached from?
-
-**Deovandski's answer** (2026-12-06, word for word)
-> Call it Interactive World Map and have on header and link it on the World Lore as well since it is a page of its own
-
-**Answer**
-- The page is the Interactive World Map. It is in the website's main menu and linked from the World Lore page.
-
----
-
-## M2. The economic regions layer
-
-"Economic Regions" is a hidden layer in the GIMP file: four hand-drawn outlines (Freeish, Gandew, Sanbi, Tolerideme).
-
-**Asked:** Should the page show it?
-
-**Deovandski's answer** (2026-12-06, word for word)
-> Keep, off by default (Recommended)
-
----
-
-## M3. The "pop 22,000" label
-
-**Asked:** A label "pop 22,000" sits off the top right of your GIMP canvas, next to no city (Tastyleaf, the nearest, already has 3,000). What is it for?
-
-**Deovandski's answer** (2026-12-06, word for word)
-> Leave it out (Recommended)
-
----
-
-## M4. Tolerideme's population
-
-**Asked:** The population label by Tolerideme reads "pop 70,000", but its layer is named "pop 65,000". Which is Tolerideme's population?
-
-**Deovandski's answer** (2026-12-06, word for word)
-> 70,000, as written (Recommended)
 
 ---
 
@@ -314,6 +217,18 @@ The road circles of the Vraki West March travel map are the official road tracki
 
 ---
 
+## W6. The four depth layers
+
+**Asked:** The proposal has four depth layers for where a fish lives: Shore, Shallows, Open water and The Deep. Keep them?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Keep all four (Recommended)
+
+**Applied**
+- `Land.md` › Water Regions › Depth: Shore (docks, banks, rocks, river mouths), Shallows (bays and near the coast: the pale blue on the map), Open water (away from land: the mid blue), The Deep (the dark blue trenches: mid-Midwater, Otherside Strait, Newland Crossing).
+
+---
+
 ## M6. Five more roads to count
 
 **Asked:** Five more roads did not match the table as a clean chain: Gandew to Sundeath (19), Sundeath to Sweetlake (8), Sanbi to Endlessfog (13), Sanbi to Triangle (17) and Freeish to Triangle (15). How should I settle them?
@@ -336,6 +251,33 @@ The road circles of the Vraki West March travel map are the official road tracki
 
 ---
 
+## W7. The Hash bands
+
+By his ruling of 2026-12-04, a Hash mutation is rarer the farther from Hifuna (Sinoi the Fisherman Q&A, Q6). The AI put every water in one of five bands by eye: 1 Most, 2 Often, 3 Sometimes, 4 Rare, 5 Rarest.
+
+**Asked:** Do they stand?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Can you render the highlights for me to crosscheck?
+
+**Asked, with a picture of every region coloured by its band:** Do the five bands look right? Fost Run (F3) will come out of the bands: no Hash fish there, by your answer.
+
+**Deovandski's answer** (2026-12-06, word for word)
+> All good except F2 goes into Band 3, and F3 goes to band 5. S1 and S2 goes to band 4. This is because of the Fost stones in the water.
+
+**Answer**
+- Band 1, Most: Hifuna Lakes, Badwater.
+- Band 2, Often: Lukewarm Lake, Cruro Swamps, Eastreach.
+- Band 3, Sometimes: Tolerideme Sea, Forkwaters, Newland Crossing.
+- Band 4, Rare: Shared Delta, Midridge Ponds, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.
+- Band 5, Rarest: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.
+- Fost Run is in band 5 and, by W4, has no Hash fish at all. The Fost stones in the water are why the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach sit lower than their distance from Hifuna alone would put them.
+
+**Applied**
+- `Land.md` › Water Regions › Hash bands: the five bands and the waters in each.
+
+---
+
 ## M7. Two spellings on the map
 
 **Asked:** Two layer names in the GIMP file look like typos: "Blacksmithign School" (Forway) and "Volumptous Sex House" (Tolerideme; the World Lore has Voluptuous). Fix them on the map? (#1 was: "Fix both: Blacksmithing School and Voluptuous Sex House.")
@@ -345,6 +287,18 @@ The road circles of the Vraki West March travel map are the official road tracki
 
 **Answer**
 - The map says Blacksmithing School. For the house, see M8.
+
+---
+
+## W8. Forway's fishing
+
+**Asked:** The game lets Sinoi fish "Coast" at Forway, but Forway City sits inland on the map. Where is Forway's fishing?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> The shore at Forway's lighthouse (Recommended)
+
+**Applied**
+- `Land.md` › Water Regions: "Forway's own fishing is the shore at Forway's lighthouse, on Midwater."
 
 ---
 
@@ -360,6 +314,15 @@ The road circles of the Vraki West March travel map are the official road tracki
 
 ---
 
+## W9. The sea borders
+
+**Asked:** The borders between the seas are straight lines drawn halfway between regions. Are they fine?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Fine as drawn (Recommended)
+
+---
+
 ## M9. Names that differ between the map and the World Lore
 
 **Asked:** Some landmarks are named differently on the map and in the World Lore: Lonllow Guild / Lonllow Harvest (four of them), White Bell Homestead / White Bell, Whiteleaf Inn / WhiteLeaf Hotel/Tavern, Tastyleaf Port / Tastyleaf Docking, Crossing Bd / Crossing Buildings, Mining Entrypoints / Mining Entry Points. Which name does the map show?
@@ -369,6 +332,25 @@ The road circles of the Vraki West March travel map are the official road tracki
 
 **Answer**
 - The map shows the World Lore's names. The same rule was used for the other landmarks whose map name differs from City.md or Kingdoms.md only a little (for example Two Hearts Guild / Two Hearts, The Three Smart Ladies / The Smart Ladies, ForWay Castle / Forway Palace). The full list is in `content/qa/world-map.md`.
+
+---
+
+## W10. Hifuna Lakes
+
+He added this region himself (see W1).
+
+**Asked:** Hifuna Lakes: how should it be drawn on the map?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> One zone (Recommended)
+
+**Asked:** Which Hash band is Hifuna Lakes in?
+
+**Deovandski's answer** (2026-12-06, word for word)
+> Band 1: Most (Recommended)
+
+**Applied**
+- `Land.md` › Water Regions: "Hifuna Lakes: The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater."
 
 ---
 
@@ -399,6 +381,24 @@ The road circles of the Vraki West March travel map are the official road tracki
 - `Land.md` › Lishin › Points Of Interests › Lishin Ruins (two typing slips fixed in the line: "hiding in the tryign" reads "hiding in there trying", "the ands" reads "the lands"; "in the way" reads "on the way").
 - `Kingdoms.md` › Freeish › Two Hearts (#15): "A local famous guild HQ." The World Lore already had this guild as Two Hearts.
 - `City.md` › Flatland › Flatland Bathhouses (new); Blood › Fireplaces (one line); Wingarest › Red Winga Statue (new); Waterfall › Upper Docks and Lower Docks (new; "if something" reads "is something").
+
+---
+
+## W11. Flatland Lakes
+
+The Midridge Ponds had three ponds: two where the desert meets the trees toward Sundeath, and one in Flatland's oasis. While tagging where the fauna and flora live (the Fauna, Flora and Beasts proposal), he made the Flatland one its own kind of lake.
+
+**Deovandski** (2026-12-19, word for word)
+> The lake area I circled will no longer be Freeish Lakes, but instead "Flatland Lakes"
+
+**Asked:** Should the pond by Flatland become a water region of its own?
+
+**Deovandski's answer** (2026-12-19, word for word)
+> Yes. Flatland Lakes
+
+**Applied**
+- `content/water-regions.json`: F13 Flatland Lakes, the Midridge Ponds' pond in Flatland's oasis, in Hash band 4 like the Midridge Ponds it came from. F10 Midridge Ponds keeps its two ponds toward Sundeath.
+- `Land.md` › Water Regions: "Flatland Lakes: The ponds in Flatland's oasis." Midridge Ponds no longer names Flatland's oasis, and the Hash bands list Flatland Lakes in band 4.
 
 ---
 
@@ -679,6 +679,24 @@ GitHub issue #447. Worked out on a proposal page in the chat, with the circles d
 
 ---
 
+## M26. The lands the lanes off the map lead to, and new lanes to Woodland and Sunland
+
+GitHub issue #471, from the Vraki West March campaign's question on the lanes off the map (Vraki-West-March-Campaign-D-D#93): which lanes lead to Whiteland, Woodland and Sunland, and which nature level a trip past the edge takes.
+
+**His answer** (2026-12-21, in the chat): "circle 40 and 265 goes to Newland. 262 and 261 goes to white and. 1 and 3 goes to Hifuna. 214 goes to West of Sweet lake (woodland.) we need to add another towards woodland coming out of 216 going southwest following the lake and going straight south west off the map. We also need another coming out of South West of Gandew (x 177, y 309) and going straight northwest towards Sunland. And use the nature numbers from those places (Sunland, whitepand, etc) to mark the road"
+
+("white and" and "whitepand" are read as Whiteland.) The nature numbers are his answer of the same day on issue #458: "Sunland gets nature 3 for desert. It is basically nothing but desert as far as people have seen. Very harsh to the body. Woodland gets a 2 ok nature by the way." Newland is 3 and Whiteland 2 (`danger` › `off_map`, #439).
+
+**Applied**
+- `content/world-map.json` › lanes: each lane names its land with `"to"`. Tastyleaf's lane east (ending at 40) and Endlessfog's (ending at 265) go to **Newland**; Triangle's lane south (262) and Freeish's along the coast (261) to **Whiteland**; Sweetlake's lane west (214) to **Woodland**. Circles 1 and 3 already end the two Hifuna roads (Flatland to Hifuna, Tastyleaf to Hifuna), so nothing changed there.
+- A new lane to **Woodland**: out of 216 on the Sweetlake to Blood road, along the lake's south shore (276 to 280), then straight south-west to the edge (281 to 284). That's 10 circles with 216. Orange, like the road it leaves. 276 is a new circle: the 276 proposed in M24 was never added.
+- A new lane to **Sunland**: out of Gandew's south-west side at his X 177, Y 309 (285, just outside the south-west gate, as 24 is outside the south-east one), then straight north-west to the edge (286 to 288). That's 4 circles. Yellow, like Gandew's desert roads.
+- Each circle touches the next, as on every other road. The counts (10 and 4) are the AI's drawing and are his to rule.
+- Marking the roads: the new circles take their land's nature (the Woodland lane's 2, the Sunland lane's 3), with bandits as on the road or town they leave (2 by Sweetlake and Blood, 1 by Gandew). Every lane's line on the map, and each land's dialog, now says which land it leads to and that land's nature.
+- `decided`: the rulings above.
+
+---
+
 ## M27. Byblood and Bysun, Sweetlake's two villages by the shore
 
 GitHub issue #487, from the Vraki West March campaign's lanes off the map (Vraki-West-March-Campaign-D-D#93). The second lane to Woodland leaves circle 216 on the Sweetlake to Blood road (M26), not a town.
@@ -705,18 +723,3 @@ GitHub issue #487, from the Vraki West March campaign's lanes off the map (Vraki
 - The roads: Bysun sits on circle 191, where the boat crossing over the lake (195, 201) meets the land, on the Sundeath to Sweetlake, Sundeath to Blood and Sweetlake to Blood roads. Byblood sits at the edge of circle 216, on the Sweetlake to Blood and Sundeath to Blood roads, where the second lane to Woodland (M26) leaves the road. No road's chain changes: the villages are on roads that already pass them.
 - `content/world-map.json` › lanes: M26's second lane to Woodland now leaves from Byblood (`"from": "byblood"`), the village his answer put there, so its dialog and the Vraki West March route table name it by the village.
 - `decided`: the ruling above. The Vraki West March campaign lists the second lane to Woodland from Byblood.
-## M26. The lands the lanes off the map lead to, and new lanes to Woodland and Sunland
-
-GitHub issue #471, from the Vraki West March campaign's question on the lanes off the map (Vraki-West-March-Campaign-D-D#93): which lanes lead to Whiteland, Woodland and Sunland, and which nature level a trip past the edge takes.
-
-**His answer** (2026-12-21, in the chat): "circle 40 and 265 goes to Newland. 262 and 261 goes to white and. 1 and 3 goes to Hifuna. 214 goes to West of Sweet lake (woodland.) we need to add another towards woodland coming out of 216 going southwest following the lake and going straight south west off the map. We also need another coming out of South West of Gandew (x 177, y 309) and going straight northwest towards Sunland. And use the nature numbers from those places (Sunland, whitepand, etc) to mark the road"
-
-("white and" and "whitepand" are read as Whiteland.) The nature numbers are his answer of the same day on issue #458: "Sunland gets nature 3 for desert. It is basically nothing but desert as far as people have seen. Very harsh to the body. Woodland gets a 2 ok nature by the way." Newland is 3 and Whiteland 2 (`danger` › `off_map`, #439).
-
-**Applied**
-- `content/world-map.json` › lanes: each lane names its land with `"to"`. Tastyleaf's lane east (ending at 40) and Endlessfog's (ending at 265) go to **Newland**; Triangle's lane south (262) and Freeish's along the coast (261) to **Whiteland**; Sweetlake's lane west (214) to **Woodland**. Circles 1 and 3 already end the two Hifuna roads (Flatland to Hifuna, Tastyleaf to Hifuna), so nothing changed there.
-- A new lane to **Woodland**: out of 216 on the Sweetlake to Blood road, along the lake's south shore (276 to 280), then straight south-west to the edge (281 to 284). That's 10 circles with 216. Orange, like the road it leaves. 276 is a new circle: the 276 proposed in M24 was never added.
-- A new lane to **Sunland**: out of Gandew's south-west side at his X 177, Y 309 (285, just outside the south-west gate, as 24 is outside the south-east one), then straight north-west to the edge (286 to 288). That's 4 circles. Yellow, like Gandew's desert roads.
-- Each circle touches the next, as on every other road. The counts (10 and 4) are the AI's drawing and are his to rule.
-- Marking the roads: the new circles take their land's nature (the Woodland lane's 2, the Sunland lane's 3), with bandits as on the road or town they leave (2 by Sweetlake and Blood, 1 by Gandew). Every lane's line on the map, and each land's dialog, now says which land it leads to and that land's nature.
-- `decided`: the rulings above.
