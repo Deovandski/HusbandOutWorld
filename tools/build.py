@@ -2866,9 +2866,10 @@ def main():
         TIME_HUNKS = {x['name'] for x in hunks}
         tk_picture = {'src': info['thumb'], 'full': info['url'], 'w': w, 'h': h, 'alt': ALT.get(rel(pic), {}).get('alt', 'The Time Keeper')}
         tk_more = (T['more'], T['more_label']) if T.get('more') else None
-        TIME_KEEPER_HTML = time_keeper.time_keeper_html(hunks, tk_picture, T['dial'], start=T.get('start', 360), more=tk_more, words=heads)
+        tk_how = (T['how'], T['how_label']) if T.get('how') else None
+        TIME_KEEPER_HTML = time_keeper.time_keeper_html(hunks, tk_picture, T['dial'], start=T.get('start', 360), more=tk_more, words=heads, how=tk_how)
         # the same Time Keeper for other sites, under /data/ (#216: Deovandski.com, Sinoi the Fisherman, Vraki West March)
-        time_keeper.share(b.out, CFG['base_url'], hunks, tk_picture, T['dial'], start=T.get('start', 360), more=tk_more, words=heads,
+        time_keeper.share(b.out, CFG['base_url'], hunks, tk_picture, T['dial'], start=T.get('start', 360), more=tk_more, words=heads, how=tk_how,
                           langs=[(l['code'], i18n.load_meta(l['code']), i18n.load_store(l['code'])) for l in i18n.languages(CFG)],
                           source=f'{T["workbook"]} › {T.get("sheet", "UOM")}')
     if CFG.get('castle_mood'):
