@@ -155,3 +155,7 @@ Forway's Economy line gets that its markets pay the most for a shiny fish from F
 ## Factions and Danger Types Q&A (2026-12-21, F8, issue #456)
 
 Flatland and Ganyrami say which faction their bandits are folded under, from the author's F8 rulings saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Factions and Danger Types.md` ("Fold Flatland bandit guilds under Hidden Soreno.", "Fold Ganyrami bandits under Beer balls."). Flatland's Royalty/Politics and the Life 'n' Oasis Resort name Hidden Soreno; Ganyrami's Isekai History names the Beer Balls. The same lines are in the raw notes, with their pointers.
+
+## World Map Q&A (2026-12-22, M27, issue #487)
+
+Sweetlake's intro gets its two villages by the shore, Byblood and Bysun: the connecting points between the road and the islands, a sparser city, maybe a district of Sweetlake; Byblood's name is another point of connection between the Sweetlake islands and Blood, and Bysun, on the other side, is no different. From the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M27); the same lines are in the raw notes, with their pointer. Polished in the raw notes and here alike: "between road the islands" reads "between the road and the islands", "more sparser city" reads "a sparser city", "sweetLake" and "blood" are capitalized as the names they are. His closing "if you're being anal about" was said to the AI, not about the place, and is left out.

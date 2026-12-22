@@ -52,6 +52,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M22 | The numbered lore places with no point yet | Applied; the X/Y are a first pass |
 | M23 | The road south past Sandwich, and where the circles come from | Applied: Triangle to Sandwich, 8 circles; the circles are drawn from world-map.json |
 | M24 | Waterways in deep blue, and the boat lanes from Deltacross to Minala to Fork Point | Applied |
+| M27 | Byblood and Bysun, Sweetlake's two villages by the shore | Applied; the roads are unchanged |
 
 ---
 
@@ -674,3 +675,31 @@ GitHub issue #447. Worked out on a proposal page in the chat, with the circles d
 - New circles 270 to 275, three per lane, evenly spaced along the line he marked on the rivers: **Deltacross to Minala**, 270, 271, 272, and **Minala to Fork Point**, 273, 274, 275 (spread so 275 lands at Fork Point and touches 111, the gaps from Minala to 111 all the same). Bandits 2, nature 1. Marked "Village roads (2026-12-19)".
 - **Fork Point to Forway**, a road of 1 circle: 111. No new circle (276 was proposed and removed).
 - `decided`: the rulings above. Sinoi the Fisherman and the Vraki West March campaign read the colours and the new lanes from this file.
+
+---
+
+## M27. Byblood and Bysun, Sweetlake's two villages by the shore
+
+GitHub issue #487, from the Vraki West March campaign's lanes off the map (Vraki-West-March-Campaign-D-D#93). The second lane to Woodland leaves circle 216 on the Sweetlake to Blood road (M26, not yet merged), not a town.
+
+**Asked** (in the chat): "The second Woodland lane starts at circle 216 on the Sweetlake to Blood road, not at a town. Should West March list it from Sweetlake or from Blood?"
+
+**His answer** (2026-12-22, in the chat):
+
+> Let's create a new village by the shore. "Byblood" is the name, and the name came as it was, and still is, another point of connection between the sweetLake islands and blood. Nothing really different here compared to the other side of the village "Bysun"
+>
+> ByBlood
+> {"id": "", "name": "", "kind": "village", "x": 437, "y": 1545}
+>
+> BySun
+> {"id": "", "name": "", "kind": "village", "x": 334, "y": 1368}
+>
+> These two villages, if you can technically call it villages are basically the connecting points between road the islands, so this is more sparser city, maybe a district of sweetlake if you're being anal about.
+>
+> Make that official on HusbandOutWorld first, then port it over to Vraki West March
+
+**Applied**
+- `content/world-map.json` › places: **Byblood** (437, 1545) and **Bysun** (334, 1368), villages, at his coordinates (spelled as in his quotes, "Byblood" and "Bysun"). Their dialogs link to City › Sweetlake, since he calls them "maybe a district of sweetlake".
+- City › Sweetlake › Isekai History: the shore has the two villages, the connecting points between the road and the islands, a sparser city, maybe a district of Sweetlake; Byblood's name is another point of connection between the Sweetlake islands and Blood; Bysun, on the other side, is no different. In his words, with the grammar polished ("between road the islands" reads "between the road and the islands", "more sparser" reads "a sparser").
+- The roads: Bysun sits on circle 191, where the boat crossing over the lake (195, 201) meets the land, on the Sundeath to Sweetlake, Sundeath to Blood and Sweetlake to Blood roads. Byblood sits at the edge of circle 216, on the Sweetlake to Blood and Sundeath to Blood roads, where the second lane to Woodland (M26) leaves the road. No road's chain changes: the villages are on roads that already pass them.
+- `decided`: the ruling above. The Vraki West March campaign lists the second lane to Woodland from Byblood.
