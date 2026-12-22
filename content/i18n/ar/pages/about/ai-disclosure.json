@@ -15,10 +15,6 @@
   "en": "The <a href=\"https://llmstxt.org/\" rel=\"noopener\">llms.txt proposal</a>, for the AI-readable index",
   "t": "<a href=\"https://llmstxt.org/\" rel=\"noopener\">مقترح llms.txt</a>، للفهرس القابل للقراءة آليًا"
  },
- "1fc1a617cc5f": {
-  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (originals stay untouched in Legacy, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
-  "t": "<strong>القرار للإنسان.</strong> وجّه Deovandski العمل، ووضع القواعد (تبقى الأصول دون مساس في Legacy، ولا يخترع الموقع أي شيء من عالم القصة)، واختار ما يُعتمد. إن ناقض شيء في الموقع ما في Legacy، <strong>فـ Legacy هو المعتمد</strong>: يُرجى فتح بلاغ (issue) أو إرسال طلب دمج (PR)."
- },
  "20b6d42dfaea": {
   "en": "PRs are welcome, with or without AI help. If you used AI for a contribution, say so in the PR description and add a line to the table above.",
   "t": "طلبات الدمج مرحب بها، بمساعدة الذكاء الاصطناعي أو بدونها. إن استخدمت الذكاء الاصطناعي في مساهمتك، فاذكر ذلك في وصف طلب الدمج وأضف سطرًا إلى الجدول أعلاه."
@@ -42,10 +38,6 @@
  "2d82a4b27a4b": {
   "en": "Contributing",
   "t": "المساهمة"
- },
- "2d88e0a6c449": {
-  "en": "Written by the AI at his direct instruction. Each entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
-  "t": "كتبه الذكاء الاصطناعي بتوجيه مباشر منه. يقرن كل مدخل سطرًا أو سطرين من المسودة بتعليقاته (كلمة بكلمة) وجوابه، ويذكر ما يقوله عالم القصة أصلًا، ويقترح إضافات، ويسجّل موافقته. أسطر عالم القصة المضافة بهذه الطريقة مذكورة في قسم «Applied» من كل مدخل لا هنا."
  },
  "3144d7dfc82e": {
   "en": "Requests from Deovandski.",
@@ -155,10 +147,6 @@
   "en": "content/site.json",
   "t": "content/site.json"
  },
- "666710df8f45": {
-  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art. The AI only resized and converted copies for the web.",
-  "t": "<strong>لا صور مولّدة بالذكاء الاصطناعي.</strong> كل صورة هي من رسوم السلسلة الموجودة. لم يفعل الذكاء الاصطناعي سوى تغيير حجم النسخ وتحويلها للويب."
- },
  "66e75d6dafb0": {
   "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
   "t": "الروايات المنشورة، وملاحظات المؤلف عن الشخصيات وأحكامه (بشري)؛ وطلبه (#235) بعد أن ظن ذكاء اصطناعي أن نقابة مشتركة تعني عائلة واحدة."
@@ -178,10 +166,6 @@
  "6e603c820a22": {
   "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
   "t": "حُوّلت كل صفحة من الصفحات الحية الثلاث والثلاثين من HTML إلى Markdown، كلمة بكلمة، باستخدام <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. ووُجّهت صور المدونة إلى الملف المطابق في خلف الكواليس حين كانت الصور نفسها. الاستثناء: خاتمة المجلد 4 في <code>afterwords.md</code> هي النص النهائي من المجلد 4 القادم، ملصقة تمامًا كما قدّمها Deovandski."
- },
- "70e52c0d9602": {
-  "en": "Deovandski's review comments on the ghostwriter's Vol 4 drafts, and his approval notes.",
-  "t": "تعليقات مراجعة Deovandski على مسودات الكاتب الشبح للمجلد 4، وملاحظات موافقته."
  },
  "761a90e6003f": {
   "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",
@@ -239,10 +223,6 @@
   "en": "<strong>Translated by the AI</strong> into each language in the Settings list, paragraph by paragraph, with <a href=\"tools/i18n.py\">tools/i18n.py</a>. The name spellings in each <code>glossary.json</code> follow the author's rule (by sound, never translated). Every translated page is labeled as AI-translated.",
   "t": "<strong>ترجمها الذكاء الاصطناعي</strong> إلى كل لغة في قائمة الإعدادات، فقرةً فقرة، باستخدام <a href=\"tools/i18n.py\">tools/i18n.py</a>. تتبع كتابة الأسماء في كل <code>glossary.json</code> قاعدة المؤلف (حسب النطق، ولا تُترجم أبدًا). كل صفحة مترجمة مُعلَّمة بأنها مترجمة بالذكاء الاصطناعي."
  },
- "94cb765d473b": {
-  "en": "Moved them into this folder without editing them. The one exception: at Deovandski's request, the Vraki typeface license (<code>Logo and Font/LICENSE.md</code>) now names LinkedIn and email as the way to ask for commercial approval. Also at his request (\"Bypass due to content mod\", issue #79), two explicit pictures embedded in the story notes (Arc #2 and Arc #3, <code>[image4]</code> in each) were replaced with copies blurred by 50%. Also the World Lore additions Deovandski approved in <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (in the repo, each added line points back to its entry; the website leaves those pointers out).",
-  "t": "نقلها إلى هذا المجلد دون تعديلها. الاستثناء الوحيد: بطلب من Deovandski، أصبحت رخصة خط فراكي (<code>Logo and Font/LICENSE.md</code>) تذكر LinkedIn والبريد الإلكتروني وسيلةً لطلب الموافقة التجارية. وبطلبه أيضًا («Bypass due to content mod»، المسألة #79)، استُبدلت صورتان صريحتان مضمّنتان في ملاحظات القصة (Arc #2 وArc #3، <code>[image4]</code> في كل منهما) بنسختين مموّهتين بنسبة 50%. وكذلك إضافات عالم القصة التي وافق عليها Deovandski في <a href=\"Legacy/Behind%20The%20Scenes/World%20Lore%20Q%26A\">World Lore Q&amp;A</a> (في المستودع، يشير كل سطر مضاف إلى مدخله؛ أما الموقع فيحذف تلك الإشارات)."
- },
  "94f64ad638e3": {
   "en": "Written by the AI, for accessibility (see above).",
   "t": "كتبه الذكاء الاصطناعي، من أجل إمكانية الوصول (انظر أعلاه)."
@@ -286,10 +266,6 @@
  "a3d5c50e1eed": {
   "en": "<strong>Drafted by the AI, with his changes.</strong> The outlines are data drawn by the page over the unchanged world map, not a new picture: lakes and rivers were traced from the map's water by colour, the sea borders are straight lines halfway between regions, and Hifuna Lakes is a zone he described. Tolerideme Sea, Freeish Bay, Midridge Ponds and Hifuna Lakes are his names; the other names the World Lore didn't already have, the borders and the Hash bands were the AI's proposals, which he approved on 2026-12-06 with changes (Aldemeri Reach, four bands moved). His answers are in <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>.",
   "t": "<strong>صاغه الذكاء الاصطناعي، مع تعديلاته.</strong> الحدود بيانات ترسمها الصفحة فوق خريطة العالم غير المعدّلة، لا صورة جديدة: رُسمت البحيرات والأنهار بتتبّع ماء الخريطة بلونه، والحدود البحرية خطوط مستقيمة في منتصف المسافة بين المناطق، وبحيرات هيفونا منطقة وصفها هو. بحر توليريديمي وخليج فريئيش وبرك ميدريدج وبحيرات هيفونا أسماؤه؛ أما الأسماء الأخرى التي لم تكن في عالم القصة، والحدود، ونطاقات هاش، فكانت مقترحات الذكاء الاصطناعي، ووافق عليها في 2026-12-06 مع تعديلات (مياه ألديميري، ونقل أربعة نطاقات). أجوبته في <code>Legacy/Behind The Scenes/World Lore Q&amp;A/World Map.md</code>."
- },
- "a4c92bca57be": {
-  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives, unchanged, in the <a href=\"Legacy\">Legacy</a> folder.",
-  "t": "<strong>القصة والعالم من صنع الإنسان.</strong> الرواية الخفيفة وملاحظات القصة وعالم القصة وجداول البيانات وخط فراكي والمدونة القديمة كلها من Deovandski Skibinski Junior، والرسوم من فنانتَي السلسلة <strong>Mitsukiven</strong> و<strong>Feiourm</strong>. كل ذلك محفوظ دون تغيير في مجلد <a href=\"Legacy\">Legacy</a>."
  },
  "a650240a0c40": {
   "en": "Everything above.",
@@ -407,8 +383,16 @@
   "en": "Legacy/Behind The Scenes",
   "t": "Legacy/Behind The Scenes"
  },
+ "fa0d13a609e7": {
+  "en": "<strong>The story and the world are human-made.</strong> The light novel, the story notes, the World Lore, the spreadsheets, the Vraki font and the old blog come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, <strong>Mitsukiven</strong> and <strong>Feiourm</strong>. All of it lives in the <a href=\"Legacy\">Legacy</a> folder, which changes only at his word (see the Legacy rows below).",
+  "t": "<strong>القصة والعالم من صنع الإنسان.</strong> الرواية الخفيفة وملاحظات القصة وعالم القصة وجداول البيانات وخط فراكي والمدونة القديمة كلها من Deovandski Skibinski Junior، والرسوم من فنانتَي السلسلة <strong>Mitsukiven</strong> و<strong>Feiourm</strong>. كل ذلك محفوظ في مجلد <a href=\"Legacy\">Legacy</a>، الذي لا يتغير إلا بكلمة منه (انظر صفوف Legacy أدناه)."
+ },
  "fc8a209e30ee": {
   "en": "<strong>Designed and coded by the AI:</strong> the layout and look, the Public and Behind The Scenes layers and the spoiler warning, dark and light themes, text size, Vraki mode, search, the glossary, the gallery, the chapter reader and the lightbox. The website's own text (menus, buttons, notices) is AI-written.",
   "t": "<strong>صمّمه وبرمجه الذكاء الاصطناعي:</strong> التخطيط والمظهر، وطبقتا العام وخلف الكواليس وتحذير الحرق، والسمتان الداكنة والفاتحة، وحجم النص، ووضع فراكي، والبحث، والمسرد، والمعرض، وقارئ الفصول، والعارض المكبّر. نصوص الموقع الخاصة (القوائم والأزرار والتنبيهات) من كتابة الذكاء الاصطناعي."
+ },
+ "febab47a787c": {
+  "en": "<strong>A human decides.</strong> Deovandski directed the work, set the rules (the originals in Legacy change only at his word, the website never invents lore), and chose what got committed. If something on the website contradicts Legacy, <strong>Legacy wins</strong>: please open an issue or send a PR.",
+  "t": "<strong>القرار للإنسان.</strong> وجّه Deovandski العمل، ووضع القواعد (الأصول في Legacy لا تتغير إلا بكلمة منه، ولا يخترع الموقع أي شيء من عالم القصة)، واختار ما يُعتمد. إن ناقض شيء في الموقع ما في Legacy، <strong>فـ Legacy هو المعتمد</strong>: يُرجى فتح بلاغ (issue) أو إرسال طلب دمج (PR)."
  }
 }
