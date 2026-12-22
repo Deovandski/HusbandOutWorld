@@ -126,3 +126,7 @@ Bait for the game (Deovandski/Sinoi-the-fisherman#938). The author approved the 
 ## Lore Consistency Q&A (2026-12-21, #415 Q8, issue #454)
 
 Ptaina's size in its picture is about 45 cm long, roughly, as the arrow in the picture marks: the author's answer, "45cm, roughly.", saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/415 - Heights.md` (Q8). The ruler's ~54 cm and the ~34 cm height read with it are dropped. Also changed in the raw notes. The alt text for Fihi now gives the 55 cm its size line gives.
+
+## Sinoi the Fisherman Q&A (2026-12-22, P23)
+
+The Fihi is also found, fewer, sometimes, in the Tolerideme Sea: the author's "yes" on the game's issue Deovandski/Sinoi-the-fisherman#996, and his answer of 2026-12-22, "The game needs to obey the world lore always, if there is something discrepant we will need to fix on HusbandOutWorld", both saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P23). The abridged Habitat line gets the same sentence as the raw text. Also changed in the raw notes.
