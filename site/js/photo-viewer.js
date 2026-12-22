@@ -10,6 +10,7 @@
 //   - Any other link straight to an image file opens in the viewer instead of leaving the page.
 //   Without a data-gallery, ‹ › step through the other visible pictures on the page (or in the nearest
 //   [data-zoom-group]).
+//   Pictures a script adds after the page loads are picked up too (a MutationObserver marks them).
 //
 // Skipped: decorative pictures (alt=""), pictures inside other links or buttons, the header and nav,
 // dialogs, the webcomic reader (.wc-strip), pictures under 64px, and anything inside [data-no-zoom].
@@ -109,14 +110,24 @@
     }
     if (t.tagName === 'IMG' && zoomableImg(t)) open(t);
   });
-  // Keyboard: content pictures become focusable buttons named "Enlarge: …".
-  Array.prototype.forEach.call(document.querySelectorAll('img'), function (img) {
-    if (!zoomableImg(img)) return;
-    img.setAttribute('data-photo-viewer', '');
-    img.tabIndex = 0;
-    img.setAttribute('role', 'button');
-    img.setAttribute('aria-label', enlarge + ': ' + img.alt);
-  });
+  // Keyboard: content pictures become focusable buttons named "Enlarge: …". A picture a script adds after
+  // the page loads is marked as it appears (the same block as Vraki-West-March-Campaign-D-D's copy).
+  function mark(root) {
+    Array.prototype.forEach.call(root.querySelectorAll('img:not([data-photo-viewer])'), function (img) {
+      if (!zoomableImg(img)) return;
+      img.setAttribute('data-photo-viewer', '');
+      img.tabIndex = 0;
+      img.setAttribute('role', 'button');
+      img.setAttribute('aria-label', enlarge + ': ' + img.alt);
+    });
+  }
+  mark(document);
+  var pending = false;
+  new MutationObserver(function () {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(function () { pending = false; mark(document); });
+  }).observe(document.body, { childList: true, subtree: true });
   document.addEventListener('keydown', function (e) {
     var t = e.target;
     if ((e.key === 'Enter' || e.key === ' ') && t.tagName === 'IMG' && t.hasAttribute('data-photo-viewer')) { e.preventDefault(); open(t); }
