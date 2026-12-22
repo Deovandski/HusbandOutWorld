@@ -1028,7 +1028,7 @@
 * **Isekai History**  
   * The main western city of the kingdom. Used as the frontier of exploration into the villages out west and unknown lands.  
   * The town is split between the island in the center of the lake and the shore by the road. Lots of boats go back and forth between the two; there are no bridges, because of how big the lake is. (See World Lore Q&A › Lore Consistency, #298.)  
-  * The shore has two villages, Byblood and Bysun. These two villages, if you can technically call them villages, are basically the connecting points between the road and the islands, so this is a sparser city, maybe a district of Sweetlake. Byblood's name came as it was, and still is, another point of connection between the Sweetlake islands and Blood. Nothing is really different on the other side, at Bysun, which is named so because of being closer to Sundeath. Byblood has its own boat crossing to the islands, like Bysun. (See World Lore Q&A › World Map, M27.)  
+  * The shore has two villages, Byblood and Bysun. These two villages, if you can technically call them villages, are basically the connecting points between the road and the islands, so this is a sparser city, maybe a district of Sweetlake. Byblood's name came as it was, and still is, another point of connection between the Sweetlake islands and Blood. Nothing is really different on the other side, at Bysun, which is named so because of being closer to Sundeath. Byblood has its own boat crossing to the islands, like Bysun, and the road to Blood crosses the lake there. (See World Lore Q&A › World Map, M27.)  
 * **Royalty/Politics**  
   * Similar to Blood  
 * **Relationships/Threats**  
