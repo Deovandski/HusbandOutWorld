@@ -28,8 +28,8 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L18 | Built | Applied |
 | L19 | Tenderthrough, Lonllow and Buzeta | Applied |
 | L20 | Koalin and Big Wingas | Applied |
-| L22 | Rakili in the Flatland Lakes too | Applied |
 | L21 | Piratu only at the Delta's mouth | Applied |
+| L22 | Rakili in the Flatland Lakes too | Applied |
 | L23 | Land regions in the World Lore | Applied |
 
 ---
@@ -299,6 +299,21 @@ Asked on 2026-12-21 (GitHub #451), after the map's Fauna, Flora and Beasts layer
 
 ---
 
+## L21. Piratu only at the Delta's mouth
+
+After the map was built, the Habitat lines in Fauna.md still said what they said before it (GitHub issue #449). Piratu's read "Cruro Swamps and the Shared Delta. Shallows.", while L13 put it only at the Delta's mouth by Deltacross.
+
+**Asked** (2026-12-21): Piratu: add "only at its mouth by Deltacross, never upstream" to its Habitat line?
+
+**Deovandski's answer** (2026-12-21, word for word)
+> yes
+
+**Applied**
+- Fauna.md › Piratu › Habitat: "Cruro Swamps and the Shared Delta, only at its mouth by Deltacross, never upstream. Shallows."
+- The same issue brought the Habitat lines of Winga and Pink Winga (L5, L12, L13), Legunia (L4), Barina (L8, L10), Wozen (L11) and the Sanbi fish (L15) in line with his rulings above, so the map's dialogs quote lines that agree with the map.
+
+---
+
 ## L22. Rakili in the Flatland Lakes too
 
 When the Flatland Lakes became a water region of its own (World Map W11), Fauna's Food Chains still gave one chain for the desert ponds, under the Midridge Ponds alone, and Rakili's Habitat named only the Midridge Ponds (GitHub issue #455). Sinoi the Fisherman then put the Rakili in the Flatland Lakes as well (Deovandski/Sinoi-the-fisherman#995).
@@ -312,18 +327,6 @@ When the Flatland Lakes became a water region of its own (World Map W11), Fauna'
 - Fauna.md › Rakili › Habitat: "Midridge Ponds and the Flatland Lakes."
 - Fauna.md › Food Chains › Desert ponds now names both, the Midridge Ponds and the Flatland Lakes: the Rakili chain (to the Sayna and the desert birds) and Barina eating insects in both; Culuim only in the Midridge Ponds (L10).
 - `content/habitats.json`: Rakili lives in the Flatland Lakes too. `content/water-regions.json`: the Flatland Lakes' line names the Rakili beside the Barina.
-## L21. Piratu only at the Delta's mouth
-
-After the map was built, the Habitat lines in Fauna.md still said what they said before it (GitHub issue #449). Piratu's read "Cruro Swamps and the Shared Delta. Shallows.", while L13 put it only at the Delta's mouth by Deltacross.
-
-**Asked** (2026-12-21): Piratu: add "only at its mouth by Deltacross, never upstream" to its Habitat line?
-
-**Deovandski's answer** (2026-12-21, word for word)
-> yes
-
-**Applied**
-- Fauna.md › Piratu › Habitat: "Cruro Swamps and the Shared Delta, only at its mouth by Deltacross, never upstream. Shallows."
-- The same issue brought the Habitat lines of Winga and Pink Winga (L5, L12, L13), Legunia (L4), Barina (L8, L10), Wozen (L11) and the Sanbi fish (L15) in line with his rulings above, so the map's dialogs quote lines that agree with the map.
 
 ---
 
