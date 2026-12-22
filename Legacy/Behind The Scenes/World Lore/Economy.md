@@ -163,3 +163,26 @@
     * Most Nari Gels, if seeking weak-effect tiers.  
     * Paper, ink, etc.
 
+# 
+
+# \--Travel--
+
+# **Days on the Road**
+
+* A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights. (See World Lore Q&A › Travel, T2.)
+
+# **Fares by the Circle**
+
+* A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike. (See World Lore Q&A › Travel, T1.)
+
+# **Ways to Travel**
+
+* The Shared Wagon is the kingdom's public transport on the roads, with stops along the way; out on the water it is the Shared Boat. It is the plain fare. (See World Lore Q&A › Travel, T3.)
+* Walking is free, but slower, and more trouble finds you on the way. (See World Lore Q&A › Travel, T3.)
+* A Private Wagon comes with an escort. (See World Lore Q&A › Travel, T3.)
+* An Egua often travels on boats with people. Keeping one costs about a Pearl a day. (See World Lore Q&A › Travel, T4.)
+
+# **Nights on the Road**
+
+* There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck. (See World Lore Q&A › Travel, T5.)
+* The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's. (See World Lore Q&A › Travel, T5.)
