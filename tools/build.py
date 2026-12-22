@@ -25,6 +25,7 @@ import chronology  # the Story Chronology and its tree grid component (tools/chr
 import time_keeper  # the Time Keeper pocket watch (tools/time_keeper.py)
 import castle_mood  # Today's Castle Mood, Bahyum's mood meter (tools/castle_mood.py)
 import families  # family ties on the Characters page and the family tree component (tools/families.py)
+import pixel_deo  # pixel Deo shrugging on the 404 page (tools/pixel_deo.py)
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -2247,8 +2248,18 @@ class Builder:
                 f'<script type="application/json" class="stroke-practice__data">{json.dumps(data, separators=(",", ":"))}</script></div>')
 
     def build_404(self):
+        """GitHub Pages answers every missing address with /404.html, however deep, so every link starts at the root.
+        Pixel Deo shrugs beside the words (#512, from the template's 404 page). write() also makes /<lang>/404.html,
+        and LOST_SCRIPT swaps that language's words in for an address inside a language (/ja/nope/)."""
         p = Page('/404.html', 'Page not found', 'Home')
-        p.html = '<h1>Lost in Endlessfog</h1><p>That page does not exist. Try the <a href="/">home page</a> or <a href="/search/">search</a>.</p>'
+        codes = ' '.join(l['code'] for l in i18n.languages(CFG))
+        p.html = (f'<section class="lost" data-lost data-lost-langs="{codes}">'
+                  + pixel_deo.shrug_deo_html('Pixel Deo in his yellow robes and crown hat, shrugging')
+                  + '<div><p class="lost-code" aria-hidden="true" translate="no">404</p><h1>Lost in Endlessfog</h1>'
+                  '<p>That page does not exist.</p>'
+                  '<p class="lost-links"><a class="btn primary" href="/">Take me home</a><a class="btn" href="/search/">Search the site</a></p>'
+                  '</div></section>' + LOST_SCRIPT)
+        p.extra_css = ['/css/shrug-deo.css']
         self.add(p)
 
     # ---- output
@@ -2265,7 +2276,16 @@ class Builder:
                 path = os.path.join(self.out, p.url.lstrip('/'), 'index.html')
             os.makedirs(os.path.dirname(path), exist_ok=True)
             en = page_html(p)
-            if p.url.endswith('.html') or not langs:
+            if p.url == '/404.html' and langs:
+                # #512: the 404 page in each language as /<lang>/404.html. GitHub only ever serves the English one;
+                # its LOST_SCRIPT fetches a copy for its words. Not listed anywhere, so no data-langs or alternates.
+                inv['pages'][p.url] = {'section': p.section, 'segments': i18n.inventory(en, p.url, p.section)}
+                open(path, 'w', encoding='utf-8').write(with_base(en))
+                for code, meta, store in langs:
+                    lp = os.path.join(self.out, code, '404.html')
+                    os.makedirs(os.path.dirname(lp), exist_ok=True)
+                    open(lp, 'w', encoding='utf-8').write(with_base(i18n.translate_page(en, p.url, code, meta, store, CFG['base_url'])[0]))
+            elif p.url.endswith('.html') or not langs:
                 open(path, 'w', encoding='utf-8').write(with_base(en))
             else:
                 inv['pages'][p.url] = {'section': p.section, 'segments': i18n.inventory(en, p.url, p.section)}
@@ -2522,6 +2542,19 @@ LOADER_HTML = ''  # set in main() from "loader" in content/site.json (#149)
 TIME_KEEPER_HTML = ''  # set in main() from "time_keeper" in content/site.json (#202): the pocket watch on every page
 CASTLE_MOOD_HTML = ''  # set in main() from "castle_mood" in content/site.json (#464): the mood meter on every page
 TIME_HUNKS = set()  # the half timehunks' names, so the Story Chronology's Time cells can open the Time Keeper
+
+# The 404 page's words in the reader's language (#512, after the template's src/pages/404.astro). For an address inside a
+# language (/ja/nope/), or with a language chosen in Settings, it fetches /<lang>/404.html and puts that copy's words
+# (and links into that language) in place. With no copy, or no script, the English words stay.
+LOST_SCRIPT = (
+    '<script>(function(){var d=document.documentElement.dataset,b=d.base||"",el=document.querySelector("[data-lost]");'
+    'if(d.lang||!el)return;var ok=(el.dataset.lostLangs||"").split(" "),f=location.pathname.slice(b.length).split("/")[1],w="";'
+    'if(ok.indexOf(f)>=0)w=f;else try{w=JSON.parse(localStorage.getItem("hoow")||"{}").lang||""}catch(e){}'
+    'if(!w||ok.indexOf(w)<0)return;fetch(b+"/"+w+"/404.html").then(function(r){return r.ok?r.text():Promise.reject()})'
+    '.then(function(h){var p=new DOMParser().parseFromString(h,"text/html"),n=p.querySelector("[data-lost]");if(!n)return;'
+    'document.title=p.title;n.lang=p.documentElement.lang;n.dir=p.documentElement.dir;'
+    'el.replaceWith(document.importNode(n,true))}).catch(function(){})})()</script>')
+
 
 def page_html(p):
     title = p.title if p.url == '/' else f'{p.title} · {CFG["short_title"]}'
