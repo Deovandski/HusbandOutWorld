@@ -425,6 +425,7 @@ html[dir="rtl"][data-mode="bts"] .mode-switch .knob::after { transform: translat
 @media (max-width: 420px) { html[dir="rtl"][data-mode="bts"] .mode-switch .knob::after { transform: translateX(-10px); } }
 @media (max-width: 400px) { html[dir="rtl"][data-mode="bts"] .mode-switch .knob::after { transform: translateX(-6px); } }
 html[dir="rtl"] .pager .prev, html[dir="rtl"] .pager .next { direction: rtl; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }   /* file names and addresses keep their own order (the / in front) */
 /* abridged Behind The Scenes text (issue #103): the AI-assisted note and the raw notes toggle */
 .abridged-note { font: 13px var(--sans); color: var(--ink2); border-left: 3px solid var(--line); padding: .3rem .7rem; margin: 1.2rem 0 .6rem; }
 .raw-notes { margin: .4rem 0 1rem; border: 1px solid var(--line); border-radius: var(--radius); padding: .5rem .9rem; }

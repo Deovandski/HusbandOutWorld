@@ -51,6 +51,10 @@
   "en": "Region",
   "t": "地域"
  },
+ "1303a245fb4e": {
+  "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; a Big Winga egg; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
+  "t": "<strong>買えるもの：</strong>特注の鎧と武器、あるいは全般的によい装備。飼いならされた若いエグア。ビッグウィンガの卵。しっかり守られ護衛のついた旅。高級なホテル。基礎教育。たいてい金や貴金属の飾りがついた、しゃれた服。ティア V〜VIII の魂のエネルギー。人によっては、これが一生分の貯金だ。"
+ },
  "144301cf556b": {
   "en": "The full numbers are in the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a> (Distance Cost Calculator).",
   "t": "詳しい数字は<a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">経済スプレッドシート</a>（距離コスト計算機）にある。"
@@ -223,6 +227,10 @@
   "en": "Gandew and Sanbi regions",
   "t": "ガンデュー地域とサンビ地域"
  },
+ "5e4dd0e605bd": {
+  "en": "And if you somehow saved ten amethysts, then you can trade for a single aquamarine. You fancy! Don’t walk around showing it off, or some miscreant might request a “compulsory loan to keep you alive! You could buy a small egua for that price! Or even a Big Winga egg! Or you can invest in yourself by enrolling at a local fundamental education school to open the door to new opportunities. If that’s not your thing, then you could do all the things amethysts can, but fancier. Fancier clothing, fancier hoes, and fancier beer too. Some people’s life savings amounts to one or a couple of aquamarines, so",
+  "t": "もしなぜかアメジストを10枚貯めたら、アクアマリン1枚と交換できる。リッチだね！ 見せびらかして歩くんじゃないぞ。どこかのならず者に「命を守るための強制融資」を頼まれるかもしれないからな！ その値段なら小さなエグアが買える！ ビッグウィンガの卵だって買える！ あるいは、地元の基礎教育の学校に入学して自分に投資し、新しいチャンスへの扉を開くこともできる。それが性に合わないなら、アメジストでできることを全部、もっとリッチにやればいい。もっといい服、もっといい娼婦、もっといいビールだ。一生の貯金がアクアマリン1枚か2枚という人もいるから"
+ },
  "5f618a292277": {
   "en": "Master, per hour",
   "t": "親方、1 時間あたり"
@@ -371,6 +379,10 @@
   "en": "Pearls",
   "t": "パール"
  },
+ "b2934cd0b1ab": {
+  "en": "<strong>What it buys:</strong> a fully grown tamed egua; an adult tamed Big Winga; properties; slavery contracts; guilds; sapphire-level lodging (The Black Bathtub in Forway, The Corkscrew &amp; Shovel in Tolerideme, Half Face Hotel in Freeish, The Biggest Catch in Sanbi and The Mountain Greeting in Gandew); specialized education; Tier IX+ Soul Energy.",
+  "t": "<strong>買えるもの：</strong>成長しきった飼いならされたエグア；飼いならされた成体のビッグウィンガ；不動産；奴隷契約；ギルド；サファイアランクの宿（フォーウェイの黒い浴槽、トレリデメのザ・コークスクリュー＆シャベル、フリーイッシュの半分の顔ホテル、サンビの一番の大物、ガンデューの山のあいさつ）；専門教育；ティア IX 以上の魂のエネルギー。"
+ },
  "b575857d9629": {
   "en": "A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike.",
   "t": "道中の座席はサークルごと、旅人1人ごとに払います。王国路線は1サークル3パール、それ以外はすべて1サークル5パールで、陸でも船でも同じです。"
@@ -486,6 +498,10 @@
  "f118bc6e6f02": {
   "en": "Freeish and Sanbi regions",
   "t": "フリーイッシュ地域とサンビ地域"
+ },
+ "f238ed928fe4": {
+  "en": "Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Forway mints every ball, and the city or kingdom's embassy oversees any work done there for Forway's mint; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint.",
+  "t": "ボールは、四つの王国（トレリデメ、サンビ王国、フリーイッシュ王国、ガンデュー王国）と、その周りの参加するすべての都市の共通通貨だ。条約の当事者の間では物々交換が禁じられているので、繁栄条約が第3条でこれを導入した。ボールはすべてフォーウェイが鋳造し、フォーウェイの造幣所のためにその地で行われる作業は、その都市や王国の大使館が監督する。ガンデューはフォーウェイの造幣所のためにサファイアとアクアマリンのボールを削り出すだけだ。"
  },
  "f2ddf5a1dc47": {
   "en": "Pay in Pearls, by Profession Tier:",
