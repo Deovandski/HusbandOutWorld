@@ -95,10 +95,6 @@
   "en": "in a browser, or installed as an app",
   "t": "브라우저에서, 또는 앱으로 설치해서"
  },
- "1624c48f66ac": {
-  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
-  "t": "달력에 직접 입력하는 것은 없습니다. 빌드할 때마다 빌드가 모든 날짜를 모읍니다. 달, 달의 길이, 요일은 세계 달력 스프레드시트에서 오는데, 성 기분이 셈에 쓰는 바로 그 시트입니다."
- },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
   "t": "파일 경로는 <a href=\"https://github.com/Deovandski/HusbandOutWorld\">저장소</a>의 루트에서 시작합니다. /data/로 시작하는 주소는 이 웹사이트에 있습니다. 작가가 말한 것이 아니라 우리가 직접 헤아린 이유에는 그렇다고 적습니다."
@@ -130,10 +126,6 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">브라키 달력</a>(비하인드), 그리고 각 권 이야기 연대기의 탭 하나"
- },
- "218f37ac7c7d": {
-  "en": "Under the hood",
-  "t": "내부 구조"
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -183,6 +175,10 @@
   "en": "This site",
   "t": "이 사이트"
  },
+ "2f3c03006fe9": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "인터랙티브 세계 지도, 여행 플래너, 시계, 오늘의 바흄 미터는 각각 꾸밈없는 예시 페이지와 함께 /data/ 아래에 게시되고, 시계와 바흄 미터는 모든 언어로 나옵니다. 다른 사이트는 스크립트와 스타일을 불러오고 태그 하나만 쓰면 같은 장치를 얻습니다."
+ },
  "2f4540b8e60d": {
   "en": "what everyone sees",
   "t": "모두가 보는 것"
@@ -206,10 +202,6 @@
  "34553a16b86c": {
   "en": "any two places on the map",
   "t": "지도 위의 아무 두 곳"
- },
- "35bbefb6dbd2": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
-  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: 원작을 AI가 번역"
  },
  "35f49dcfbfb2": {
   "en": "Sent",
@@ -363,10 +355,6 @@
   "en": "Who reads it?",
   "t": "누가 읽나요?"
  },
- "5f265b40ea4f": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
-  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, 언어마다 폴더 하나, 이름 용어집 포함"
- },
  "5f9b297bc73c": {
   "en": "The calendar",
   "t": "달력"
@@ -402,10 +390,6 @@
  "63e830bae158": {
   "en": "The build checks the rules",
   "t": "빌드가 규칙을 확인한다"
- },
- "641b3d449f58": {
-  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "인터랙티브 세계 지도, 시계, 오늘의 성 기분은 각각 모든 언어로 /data/ 아래에 꾸밈없는 예시 페이지와 함께 공개됩니다. 다른 사이트는 스크립트와 스타일을 불러오고 태그 하나만 쓰면 같은 장치를 얻습니다."
  },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
@@ -490,10 +474,6 @@
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "기술 사양 · #HusbandOutWorld"
- },
- "7a5bb06500b2": {
-  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
-  "t": "이 웹사이트가 어떻게 만들어졌는지: 글이 어디서 오는지, 두 레이어와 번역이 어떻게 돌아가는지, 그리고 모든 페이지의 장치(시계와 오늘의 성 기분)가 무엇을 보여 줄지 어떻게 아는지. 순서도가 먼저, 글은 그다음입니다."
  },
  "7cbb1c7c792e": {
   "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
@@ -743,6 +723,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "바로 이 빌드의 실시간 숫자(커밋, 페이지 수, 번역 진행률, 내 브라우저 사양)가 궁금한가요? 그건 <a href=\"/debug/\">전문가용 통계</a>에 있습니다. 이 페이지는 ‘왜’를, 그 페이지는 ‘무엇’을 다룹니다."
  },
+ "b61bd9acfee4": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
+  "t": "달력에 직접 입력하는 것은 없습니다. 빌드할 때마다 빌드가 모든 날짜를 모읍니다. 달, 달의 길이, 요일은 세계 달력 스프레드시트에서 오는데, 바흄 미터가 셈에 쓰는 바로 그 시트입니다."
+ },
  "b6bc0d876b0e": {
   "en": "Gadgets on other sites",
   "t": "다른 사이트의 장치"
@@ -931,6 +915,10 @@
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">content/site.json</code>의 <code translate=\"no\">\"app\"</code>"
  },
+ "d914eac66a51": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
+  "t": "상태마다 자기만의 글씨체가 있습니다. 좋은 기분과 나쁜 기분은 Deovandski.com에 있는 기분 좋은 Claude와 기분 나쁜 Claude의 글씨체를 입었고, 들썩임, 변덕, 격노에는 거기에 어울리는 새 글씨체가 생겼습니다. 글꼴은 그 상태가 화면에 있을 때만 내려받습니다. 상태를 누르면 <a href=\"/lore/bahyum-meter/\">바흄 미터 페이지</a>가 열려, 각각이 무슨 뜻인지 알려 주고 오늘의 상태를 표시합니다."
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "움직임"
@@ -978,10 +966,6 @@
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "데이터"
- },
- "e78d414fe8df": {
-  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "인터랙티브 세계 지도, 여행 플래너, 시계, 오늘의 성 기분은 각각 꾸밈없는 예시 페이지와 함께 /data/ 아래에 게시되고, 시계와 성 기분은 모든 언어로 나옵니다. 다른 사이트는 스크립트와 스타일을 불러오고 태그 하나만 쓰면 같은 장치를 얻습니다."
  },
  "e7f0c83eb9f9": {
   "en": "The trip",

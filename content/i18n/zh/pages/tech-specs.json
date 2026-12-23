@@ -95,10 +95,6 @@
   "en": "in a browser, or installed as an app",
   "t": "在浏览器中，或作为应用安装"
  },
- "1624c48f66ac": {
-  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
-  "t": "历法里没有手动输入任何东西：每次构建时，构建过程都会收集所有日期。月份、各月长度和星期几来自世界历法电子表格，城堡心情计数用的也是这张表。"
- },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
   "t": "文件路径都在<a href=\"https://github.com/Deovandski/HusbandOutWorld\">仓库</a>里，从根目录算起。以 /data/ 开头的地址在本网站上。如果某个理由是我们自己推出来的，而不是作者给出的，文中会说明。"
@@ -130,10 +126,6 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">弗拉基历</a>（幕后），以及每卷故事年表里的一个标签页"
- },
- "218f37ac7c7d": {
-  "en": "Under the hood",
-  "t": "底层原理"
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -183,6 +175,10 @@
   "en": "This site",
   "t": "本站"
  },
+ "2f3c03006fe9": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "互动世界地图、旅行规划器、时计和今日巴休姆计都发布在 /data/ 下，各带一个空白示例页面，其中时计和巴休姆计有每种语言的版本。别的网站加载脚本和样式，再写一个标签，就能得到同样的小部件。"
+ },
  "2f4540b8e60d": {
   "en": "what everyone sees",
   "t": "所有人都能看到的内容"
@@ -206,10 +202,6 @@
  "34553a16b86c": {
   "en": "any two places on the map",
   "t": "地图上任意两个地点"
- },
- "35bbefb6dbd2": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
-  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>：由 AI 翻译自原作"
  },
  "35f49dcfbfb2": {
   "en": "Sent",
@@ -363,10 +355,6 @@
   "en": "Who reads it?",
   "t": "谁在读它？"
  },
- "5f265b40ea4f": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
-  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code>，每种语言一个文件夹，附带它的名称词汇表"
- },
  "5f9b297bc73c": {
   "en": "The calendar",
   "t": "历法"
@@ -402,10 +390,6 @@
  "63e830bae158": {
   "en": "The build checks the rules",
   "t": "构建会检查规则"
- },
- "641b3d449f58": {
-  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "互动世界地图、时计和今日城堡心情都以每种语言发布在 /data/ 下，并附有一个简单的示例页面。其他网站只需加载脚本和样式、写一个标签，就能得到同样的小部件。"
  },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
@@ -490,10 +474,6 @@
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "技术规格 · #HusbandOutWorld"
- },
- "7a5bb06500b2": {
-  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
-  "t": "这个网站是怎么搭起来的：文字从哪里来，两个图层和翻译如何运作，以及每个页面上的小部件（时计和今日城堡心情）怎么知道该显示什么。先看流程图，再看文字。"
  },
  "7cbb1c7c792e": {
   "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
@@ -743,6 +723,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "想看这次构建的实时数据（提交、页面数、翻译进度、你的浏览器规格）？那是<a href=\"/debug/\">详细统计信息</a>。本页讲的是“为什么”，那一页讲的是“是什么”。"
  },
+ "b61bd9acfee4": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
+  "t": "历法里没有手动输入任何东西：每次构建时，构建过程都会收集所有日期。月份、各月长度和星期几来自世界历法电子表格，巴休姆计计数用的也是这张表。"
+ },
  "b6bc0d876b0e": {
   "en": "Gadgets on other sites",
   "t": "其他网站上的小部件"
@@ -931,6 +915,10 @@
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">content/site.json</code> 里的 <code translate=\"no\">\"app\"</code>"
  },
+ "d914eac66a51": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
+  "t": "每种状态都有自己的字体。好心情和坏心情用的是 Deovandski.com 上好心情 Claude 和坏心情 Claude 的字体，躁动、喜怒无常和暴怒则配上了与之相称的新字体。每种字体只有在对应状态显示在屏幕上时才会下载。按一下状态会打开<a href=\"/lore/bahyum-meter/\">巴休姆计的页面</a>，上面说明每种状态的含义，并标出今天的状态。"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "动态效果"
@@ -978,10 +966,6 @@
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "数据"
- },
- "e78d414fe8df": {
-  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "互动世界地图、旅行规划器、时计和今日城堡心情都发布在 /data/ 下，各带一个空白示例页面，其中时计和城堡心情有每种语言的版本。别的网站加载脚本和样式，再写一个标签，就能得到同样的小部件。"
  },
  "e7f0c83eb9f9": {
   "en": "The trip",

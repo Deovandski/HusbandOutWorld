@@ -79,10 +79,6 @@
   "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
   "t": "<strong>알데메리 물길</strong>: 알데메리 곶과 엔들리스포그 사이, 산비 왕국 동쪽의 바다."
  },
- "29f9154f4ee6": {
-  "en": "\"Today's Castle Mood\"",
-  "t": "“오늘의 성 기분”"
- },
  "2bc13dd6bd78": {
   "en": "Water Regions",
   "t": "수역"
@@ -227,6 +223,10 @@
   "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
   "t": "<strong>톨레리데메 바다</strong>: 부라이에스 평원 꼭대기, 해발 2km에 있는 호수들로 톨레리데메와 윙가레스트 둘레에 있다. 진짜 바다는 아니고 이름만 바다다."
  },
+ "5f0da82d955a": {
+  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Bahyum-meter\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
+  "t": "<strong>바흄</strong>은 우드 피플과 인간들이 이곳을 다 털어먹고 난 뒤에 남은 것이다. 폐허가 된 거대하고 변덕스러운 성 하나와, 모험가들이 계속 찾아오는 덕분에만 존재하는 같은 이름의 마을. <strong>변덕스러운 성</strong>(격식을 차리자면 바흄 성)은 모험가, 산적, 연구자 모두가 즐겨 찾는 곳이다. 싸울 적이 잔뜩 있고, 가끔 누군가 털 준비가 된 새 방을 찾아내는데, 마치 성 자체가 아직 살아 있는 것 같다. 이곳의 산적들은 우드 피플을 따른다. 아래 마을에서는 성이 얼마나 변덕스러운지 날마다 기록판에 적어 둔다. “오늘의 바흄 미터”으로, 좋은 기분에서 들썩임, 변덕, 나쁜 기분을 거쳐 격노까지 있다. <strong>성 기분 호스텔</strong>(펄)은 기록판을 전할 뿐이고 기분에 따라 바뀌는 건 방어 준비 말고는 없지만, <strong>좋은 기분 여관</strong>(애머시스트)은 성의 기분이 나쁜 날(나쁜 기분이나 격노)에는 문을 닫는다."
+ },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
   "t": "불탄 헛간 2호 여관"
@@ -351,6 +351,10 @@
   "en": "Endlessboil",
   "t": "엔들리스보일"
  },
+ "954b67b2f74f": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
+  "t": "펄 등급 숙소(호스텔이나 싼 여관). 근처 마을에 있다. “오늘의 바흄 미터” 알림판의 소식을 전할 뿐이다. 기분에 따라 바뀌는 건 방어 준비 말고는 없다."
+ },
  "954eaa717808": {
   "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
   "t": "<strong>건너편 해협</strong>: 트라이앵글 섬과 엔들리스포그 사이."
@@ -387,6 +391,10 @@
   "en": "Cloud Maker Camp",
   "t": "구름 만드는 야영지"
  },
+ "9fe52307687e": {
+  "en": "\"Today's Bahyum-meter\"",
+  "t": "“오늘의 바흄 미터”"
+ },
  "a024d8319088": {
   "en": "<strong>Triangle Forests:</strong> nearest Triangle.",
   "t": "<strong>트라이앵글 숲:</strong> 트라이앵글에서 가장 가까운 곳."
@@ -422,10 +430,6 @@
  "af9606a955d7": {
   "en": "Fresh water",
   "t": "민물"
- },
- "b54e37cf915c": {
-  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Castle Mood\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
-  "t": "<strong>바흄</strong>은 우드 피플과 인간들이 이곳을 다 털어먹고 난 뒤에 남은 것이다. 폐허가 된 거대하고 변덕스러운 성 하나와, 모험가들이 계속 찾아오는 덕분에만 존재하는 같은 이름의 마을. <strong>변덕스러운 성</strong>(격식을 차리자면 바흄 성)은 모험가, 산적, 연구자 모두가 즐겨 찾는 곳이다. 싸울 적이 잔뜩 있고, 가끔 누군가 털 준비가 된 새 방을 찾아내는데, 마치 성 자체가 아직 살아 있는 것 같다. 이곳의 산적들은 우드 피플을 따른다. 아래 마을에서는 성이 얼마나 변덕스러운지 날마다 기록판에 적어 둔다. “오늘의 성 기분”으로, 좋은 기분에서 들썩임, 변덕, 나쁜 기분을 거쳐 격노까지 있다. <strong>성 기분 호스텔</strong>(펄)은 기록판을 전할 뿐이고 기분에 따라 바뀌는 건 방어 준비 말고는 없지만, <strong>좋은 기분 여관</strong>(애머시스트)은 성의 기분이 나쁜 날(나쁜 기분이나 격노)에는 문을 닫는다."
  },
  "b58719d5c9d4": {
   "en": "<strong>Flatland Lakes</strong>: The ponds in Flatland's oasis.",
@@ -522,10 +526,6 @@
  "e81a9e6c843a": {
   "en": "New roads were built into the cliff side, near where the old roads once existed. The Forway to Bahyum road climbs the cliff here, and it's on the World Map.",
   "t": "옛길이 있던 자리 근처의 절벽 면에 새 길을 깎아 냈다. 포웨이에서 바흄으로 가는 길이 여기서 절벽을 오르며, 세계 지도에 나와 있다."
- },
- "e9588bd8e349": {
-  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Castle Mood\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
-  "t": "펄 등급 숙소(호스텔이나 싼 여관). 근처 마을에 있다. “오늘의 성 기분” 알림판의 소식을 전할 뿐이다. 기분에 따라 바뀌는 건 방어 준비 말고는 없다."
  },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",

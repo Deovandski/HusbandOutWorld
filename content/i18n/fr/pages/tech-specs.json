@@ -95,10 +95,6 @@
   "en": "in a browser, or installed as an app",
   "t": "dans un navigateur, ou installé comme application"
  },
- "1624c48f66ac": {
-  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
-  "t": "Rien n'est tapé dans le calendrier : le build rassemble chaque date à chaque build. Les mois, leur durée et les jours de la semaine viennent du tableur World Calendar, le même tableur avec lequel L'humeur du château fait ses calculs."
- },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
   "t": "Les chemins de fichiers sont dans le <a href=\"https://github.com/Deovandski/HusbandOutWorld\">dépôt</a>, depuis sa racine. Les adresses qui commencent par /data/ sont sur ce site. Quand une raison a été déduite par nous, et non donnée par l’auteur, le texte le dit."
@@ -130,10 +126,6 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">Calendrier Vraki</a> (Les coulisses), et un onglet de la Chronologie de l’histoire de chaque volume"
- },
- "218f37ac7c7d": {
-  "en": "Under the hood",
-  "t": "Sous le capot"
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -183,6 +175,10 @@
   "en": "This site",
   "t": "Ce site"
  },
+ "2f3c03006fe9": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "La Carte du monde interactive, le planificateur de voyage, le garde-temps et Le Bahyumomètre du jour sont chacun publiés sous /data/ avec une page d’exemple nue, et le garde-temps et le Bahyumomètre existent dans toutes les langues. Un autre site charge le script et les styles, écrit une seule balise, et obtient le même gadget."
+ },
  "2f4540b8e60d": {
   "en": "what everyone sees",
   "t": "ce que tout le monde voit"
@@ -206,10 +202,6 @@
  "34553a16b86c": {
   "en": "any two places on the map",
   "t": "deux lieux quelconques de la carte"
- },
- "35bbefb6dbd2": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
-  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code> : traduit par IA, à partir des œuvres originales"
  },
  "35f49dcfbfb2": {
   "en": "Sent",
@@ -363,10 +355,6 @@
   "en": "Who reads it?",
   "t": "Qui le lit ?"
  },
- "5f265b40ea4f": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
-  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, un dossier par langue, avec son glossaire des noms"
- },
  "5f9b297bc73c": {
   "en": "The calendar",
   "t": "Le calendrier"
@@ -402,10 +390,6 @@
  "63e830bae158": {
   "en": "The build checks the rules",
   "t": "Le build vérifie les règles"
- },
- "641b3d449f58": {
-  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "La Carte du monde interactive, le garde-temps et L'humeur du château aujourd'hui sont chacun publiés sous /data/ dans chaque langue, avec une page d'exemple dépouillée. Un autre site charge le script et les styles, écrit une balise, et obtient le même gadget."
  },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
@@ -490,10 +474,6 @@
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "Fiche technique · #HusbandOutWorld"
- },
- "7a5bb06500b2": {
-  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
-  "t": "Comment ce site est assemblé : d'où viennent ses mots, comment fonctionnent les deux couches et les traductions, et comment les gadgets de chaque page (le garde-temps et L'humeur du château aujourd'hui) savent quoi afficher. Les organigrammes d'abord, les mots ensuite."
  },
  "7cbb1c7c792e": {
   "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
@@ -743,6 +723,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "Tu veux les chiffres en direct de ce build précis (commit, nombre de pages, avancement des traductions, caractéristiques de ton navigateur) ? C'est dans <a href=\"/debug/\">Statistiques pour les geeks</a>. Cette page-ci, c'est le pourquoi. L'autre, c'est le quoi."
  },
+ "b61bd9acfee4": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
+  "t": "Rien n'est tapé dans le calendrier : le build rassemble chaque date à chaque build. Les mois, leur durée et les jours de la semaine viennent du tableur World Calendar, le même tableur avec lequel le Bahyumomètre fait ses calculs."
+ },
  "b6bc0d876b0e": {
   "en": "Gadgets on other sites",
   "t": "Gadgets sur d'autres sites"
@@ -931,6 +915,10 @@
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">\"app\"</code> dans <code translate=\"no\">content/site.json</code>"
  },
+ "d914eac66a51": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
+  "t": "Chaque statut a son propre lettrage. Bonne humeur et Mauvaise humeur portent ceux de Claude de bonne humeur et de Claude de mauvaise humeur sur Deovandski.com, et Agité, Lunatique et Furieux en ont reçu de nouveaux, assortis. Chaque police ne se télécharge que lorsque son statut est à l’écran. Appuyer sur le statut ouvre <a href=\"/lore/bahyum-meter/\">la page du Bahyumomètre</a>, qui dit ce que chacun veut dire et signale celui du jour."
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "Mouvement"
@@ -978,10 +966,6 @@
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "Données"
- },
- "e78d414fe8df": {
-  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "La Carte du monde interactive, le planificateur de voyage, le garde-temps et L’humeur du château aujourd’hui sont chacun publiés sous /data/ avec une page d’exemple nue, et le garde-temps et l’humeur du château existent dans toutes les langues. Un autre site charge le script et les styles, écrit une seule balise, et obtient le même gadget."
  },
  "e7f0c83eb9f9": {
   "en": "The trip",

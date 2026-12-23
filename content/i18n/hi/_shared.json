@@ -83,10 +83,6 @@
   "en": "Link copied. Paste it anywhere.",
   "t": "लिंक कॉपी हो गया। कहीं भी पेस्ट करें।"
  },
- "1e95ba224de0": {
-  "en": "Today’s Castle Mood at Bahyum’s Moody Castle",
-  "t": "बाह्युम के मूडी क़िले में आज क़िले का मिज़ाज"
- },
  "1f6e0030ef2a": {
   "en": "Time Keeper: what time is it in half timehunks?",
   "t": "समयपाल: आधे timehunk में अभी क्या समय है?"
@@ -154,6 +150,10 @@
  "3437ec5b7d2c": {
   "en": "Neferteri, Eori, Itagiba, Nina &amp; Fanchaki",
   "t": "नेफ़रटेरी, एओरी, इटागीबा, नीना &amp; फ़ानचाकी"
+ },
+ "35bf07534b90": {
+  "en": "What each mood means",
+  "t": "हर मूड का मतलब"
  },
  "3689cbd042d5": {
   "en": "Bad Mood",
@@ -242,10 +242,6 @@
  "6143bc110bdd": {
   "en": "Ready for spoilers?",
   "t": "स्पॉइलर के लिए तैयार हो?"
- },
- "61a7181020a0": {
-  "en": "The Moody Castle, Bahyum",
-  "t": "मूडी क़िला, बाह्युम"
  },
  "62bce9422ff2": {
   "en": "Main",
@@ -343,10 +339,6 @@
   "en": "Chapter 4 - Lab Experiment",
   "t": "अध्याय IV – प्रयोगशाला का प्रयोग"
  },
- "822d57c779f5": {
-  "en": "A bad mood day: the Good Mood Inn is shut.",
-  "t": "बुरे मूड का दिन: अच्छा मूड सराय बंद है।"
- },
  "837aee1aa099": {
   "en": "<a href=\"/novel/vol-3/\">Vol 3 - Third Wheel</a> · Arc #1 - Dubious Contract",
   "t": "<a href=\"/novel/vol-3/\">खंड 3 - कबाब में हड्डी</a> · आर्क #1 - संदिग्ध अनुबंध"
@@ -378,6 +370,10 @@
  "8a89d044af17": {
   "en": "Isekai History",
   "t": "इसेकाई इतिहास"
+ },
+ "8bc7be11719e": {
+  "en": "Today’s Bahyum-meter",
+  "t": "आज का बाह्युम-मीटर"
  },
  "8e97148fae82": {
   "en": "Sora, Itanema and Ukim",
@@ -555,10 +551,6 @@
   "en": "On the road Northwest of Forway",
   "t": "फ़ॉरवे के उत्तर-पश्चिम की सड़क पर"
  },
- "b8dbaca60520": {
-  "en": "Today’s Castle Mood",
-  "t": "आज क़िले का मिज़ाज"
- },
  "ba9f8a33a671": {
   "en": "Hiromi &amp; Itanema",
   "t": "हिरोमी &amp; इटानेमा"
@@ -699,6 +691,10 @@
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
   "t": "iPhone या iPad पर: शेयर करें दबाएँ, फिर होम स्क्रीन में जोड़ें।"
  },
+ "d59fb3f44250": {
+  "en": "Today’s Bahyum-meter, the mood of the Moody Castle",
+  "t": "आज का बाह्युम-मीटर, मूडी क़िले का मिज़ाज"
+ },
  "d5a1f5193940": {
   "en": "Vraki mode <small>(read everything in the Vraki script)</small> <small class=\"vraki-note\">Vraki mode works with the English text only.</small>",
   "t": "व्राकी मोड <small>(सब कुछ व्राकी लिपि में पढ़ो)</small> <small class=\"vraki-note\">व्राकी मोड सिर्फ़ अंग्रेज़ी पाठ के साथ काम करता है।</small>"
@@ -718,10 +714,6 @@
  "d9f85b5b4d87": {
   "en": "{weekday}, {year} A.G. {month} {day}",
   "t": "{weekday} {day} {month} {year} A.G."
- },
- "db5e386478ef": {
-  "en": "Band {n} of {total}",
-  "t": "{total} में से पट्टी {n}"
  },
  "dc5eb704bbca": {
   "en": "Public",

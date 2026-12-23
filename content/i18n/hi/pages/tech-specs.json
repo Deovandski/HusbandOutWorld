@@ -95,10 +95,6 @@
   "en": "in a browser, or installed as an app",
   "t": "ब्राउज़र में, या ऐप की तरह इंस्टॉल करके"
  },
- "1624c48f66ac": {
-  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
-  "t": "कैलेंडर में कुछ भी हाथ से नहीं लिखा जाता: बिल्ड हर बार हर तारीख़ जमा करता है। महीने, उनकी लंबाई और हफ़्ते के दिन World Calendar स्प्रेडशीट से आते हैं, वही शीट जिससे क़िले का मिज़ाज गिना जाता है।"
- },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
   "t": "फ़ाइलों के पथ <a href=\"https://github.com/Deovandski/HusbandOutWorld\">रिपॉज़िटरी</a> में हैं, उसकी जड़ से। /data/ से शुरू होने वाले पते इसी वेबसाइट पर हैं। जो वजह लेखक ने नहीं दी बल्कि हमने ख़ुद निकाली है, वहाँ यह लिखा होता है।"
@@ -130,10 +126,6 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">व्राकी कैलेंडर</a> (पर्दे के पीछे), और हर खंड के कहानी का कालक्रम में एक टैब"
- },
- "218f37ac7c7d": {
-  "en": "Under the hood",
-  "t": "अंदर की मशीनरी"
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -183,6 +175,10 @@
   "en": "This site",
   "t": "यह साइट"
  },
+ "2f3c03006fe9": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "इंटरैक्टिव विश्व मानचित्र, सफ़र योजनाकार, समयपाल और आज का बाह्युम-मीटर, हर एक /data/ के नीचे एक सादे उदाहरण पेज के साथ प्रकाशित है, और समयपाल और बाह्युम-मीटर हर भाषा में मिलते हैं। कोई दूसरी साइट स्क्रिप्ट और स्टाइल लोड करे और एक टैग लिखे, तो उसे वही गैजेट मिल जाता है।"
+ },
  "2f4540b8e60d": {
   "en": "what everyone sees",
   "t": "जो सब देखते हैं"
@@ -206,10 +202,6 @@
  "34553a16b86c": {
   "en": "any two places on the map",
   "t": "मानचित्र पर कोई भी दो जगहें"
- },
- "35bbefb6dbd2": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
-  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: मूल रचनाओं से AI द्वारा अनुवादित"
  },
  "35f49dcfbfb2": {
   "en": "Sent",
@@ -363,10 +355,6 @@
   "en": "Who reads it?",
   "t": "इसे कौन पढ़ता है?"
  },
- "5f265b40ea4f": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
-  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, हर भाषा का एक फ़ोल्डर, उसके नामों की शब्दावली के साथ"
- },
  "5f9b297bc73c": {
   "en": "The calendar",
   "t": "कैलेंडर"
@@ -402,10 +390,6 @@
  "63e830bae158": {
   "en": "The build checks the rules",
   "t": "बिल्ड नियमों की जाँच करता है"
- },
- "641b3d449f58": {
-  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "इंटरैक्टिव विश्व मानचित्र, समयपाल और आज क़िले का मिज़ाज, हर एक /data/ के तहत हर भाषा में प्रकाशित है, एक सादे उदाहरण पेज के साथ। दूसरी साइट स्क्रिप्ट और स्टाइल लोड करती है और एक टैग लिखती है, और उसे वही गैजेट मिल जाता है।"
  },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
@@ -490,10 +474,6 @@
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "तकनीकी ब्योरा · #HusbandOutWorld"
- },
- "7a5bb06500b2": {
-  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
-  "t": "यह वेबसाइट कैसे जोड़ी गई है: इसके शब्द कहाँ से आते हैं, दो परतें और अनुवाद कैसे काम करते हैं, और हर पेज के गैजेट (समयपाल और आज क़िले का मिज़ाज) कैसे जानते हैं कि क्या दिखाना है। पहले फ़्लोचार्ट, फिर शब्द।"
  },
  "7cbb1c7c792e": {
   "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
@@ -743,6 +723,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "इसी बिल्ड के लाइव आँकड़े चाहिए (कमिट, पेजों की गिनती, अनुवाद की प्रगति, तुम्हारे ब्राउज़र का ब्योरा)? वे <a href=\"/debug/\">तकनीकी आँकड़े</a> में हैं। यह पेज \"क्यों\" बताता है। वह \"क्या\" बताता है।"
  },
+ "b61bd9acfee4": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
+  "t": "कैलेंडर में कुछ भी हाथ से नहीं लिखा जाता: बिल्ड हर बार हर तारीख़ जमा करता है। महीने, उनकी लंबाई और हफ़्ते के दिन World Calendar स्प्रेडशीट से आते हैं, वही शीट जिससे बाह्युम-मीटर गिना जाता है।"
+ },
  "b6bc0d876b0e": {
   "en": "Gadgets on other sites",
   "t": "दूसरी साइटों पर गैजेट"
@@ -931,6 +915,10 @@
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">content/site.json</code> में <code translate=\"no\">\"app\"</code>"
  },
+ "d914eac66a51": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
+  "t": "हर स्थिति की अपनी लिखावट है। अच्छा मूड और बुरा मूड ने Deovandski.com के अच्छे मूड वाले Claude और बुरे मूड वाले Claude की लिखावट पहनी है, और बेचैन, मूडी और आगबबूला को उनसे मेल खाती नई लिखावटें मिली हैं। हर फ़ॉन्ट तभी डाउनलोड होता है जब उसकी स्थिति स्क्रीन पर हो। स्थिति को दबाने पर <a href=\"/lore/bahyum-meter/\">बाह्युम-मीटर का पेज</a> खुलता है, जो बताता है कि हर एक का मतलब क्या है और आज वाली को चिह्नित करता है।"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "हलचल"
@@ -978,10 +966,6 @@
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "डेटा"
- },
- "e78d414fe8df": {
-  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "इंटरैक्टिव विश्व मानचित्र, सफ़र योजनाकार, समयपाल और आज क़िले का मिज़ाज, हर एक /data/ के नीचे एक सादे उदाहरण पेज के साथ प्रकाशित है, और समयपाल और क़िले का मिज़ाज हर भाषा में मिलते हैं। कोई दूसरी साइट स्क्रिप्ट और स्टाइल लोड करे और एक टैग लिखे, तो उसे वही गैजेट मिल जाता है।"
  },
  "e7f0c83eb9f9": {
   "en": "The trip",

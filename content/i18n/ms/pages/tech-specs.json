@@ -95,10 +95,6 @@
   "en": "in a browser, or installed as an app",
   "t": "dalam pelayar, atau dipasang sebagai aplikasi"
  },
- "1624c48f66ac": {
-  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
-  "t": "Tiada yang ditaip ke dalam kalendar: binaan mengumpul setiap tarikh pada setiap binaan. Bulan, panjangnya dan hari dalam minggu datang daripada hamparan Kalendar Dunia, helaian yang sama yang digunakan untuk mengira Mood Istana."
- },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
   "t": "Laluan fail adalah dalam <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repositori</a>, dari akarnya. Alamat yang bermula dengan /data/ berada di laman web ini. Jika sesuatu sebab kami simpulkan sendiri, dan bukan diberi oleh penulis, teksnya menyatakan begitu."
@@ -130,10 +126,6 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">Kalendar Vraki</a> (Di Sebalik Tabir), dan satu tab dalam Kronologi Cerita setiap jilid"
- },
- "218f37ac7c7d": {
-  "en": "Under the hood",
-  "t": "Di sebalik tabir teknikal"
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -183,6 +175,10 @@
   "en": "This site",
   "t": "Laman ini"
  },
+ "2f3c03006fe9": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "Peta Dunia Interaktif, perancang perjalanan, Penunjuk masa dan Bahyum-meter Hari Ini masing-masing diterbitkan di bawah /data/ dengan halaman contoh yang kosong, dan Penunjuk masa serta Bahyum-meter tersedia dalam setiap bahasa. Laman lain memuatkan skrip dan gaya, menulis satu tag, dan mendapat alat kecil yang sama."
+ },
  "2f4540b8e60d": {
   "en": "what everyone sees",
   "t": "apa yang semua orang lihat"
@@ -206,10 +202,6 @@
  "34553a16b86c": {
   "en": "any two places on the map",
   "t": "mana-mana dua tempat pada peta"
- },
- "35bbefb6dbd2": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
-  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: diterjemah AI, daripada karya asal"
  },
  "35f49dcfbfb2": {
   "en": "Sent",
@@ -363,10 +355,6 @@
   "en": "Who reads it?",
   "t": "Siapa yang membacanya?"
  },
- "5f265b40ea4f": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
-  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, satu folder bagi setiap bahasa, dengan glosari namanya"
- },
  "5f9b297bc73c": {
   "en": "The calendar",
   "t": "Kalendar"
@@ -402,10 +390,6 @@
  "63e830bae158": {
   "en": "The build checks the rules",
   "t": "Binaan menyemak peraturan"
- },
- "641b3d449f58": {
-  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "Peta Dunia Interaktif, Penunjuk masa dan Mood Istana Hari Ini masing-masing diterbitkan di bawah /data/ dalam setiap bahasa, dengan halaman contoh ringkas. Laman lain memuatkan skrip dan gayanya dan menulis satu tag, lalu mendapat alat kecil yang sama."
  },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
@@ -490,10 +474,6 @@
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "Spesifikasi Teknikal · #HusbandOutWorld"
- },
- "7a5bb06500b2": {
-  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
-  "t": "Bagaimana laman web ini disusun: dari mana datangnya kata-katanya, bagaimana dua lapisan dan terjemahannya berfungsi, dan bagaimana alat kecil di setiap halaman (Penunjuk masa dan Mood Istana Hari Ini) tahu apa yang perlu ditunjukkan. Carta alir dahulu, kata-kata kemudian."
  },
  "7cbb1c7c792e": {
   "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
@@ -743,6 +723,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "Mahu nombor langsung untuk binaan ini (commit, bilangan halaman, kemajuan terjemahan, spesifikasi pelayar anda)? Itu <a href=\"/debug/\">Statistik untuk nerd</a>. Halaman ini menerangkan sebabnya. Yang itu menerangkan apanya."
  },
+ "b61bd9acfee4": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
+  "t": "Tiada yang ditaip ke dalam kalendar: binaan mengumpul setiap tarikh pada setiap binaan. Bulan, panjangnya dan hari dalam minggu datang daripada hamparan Kalendar Dunia, helaian yang sama yang digunakan untuk mengira Bahyum-meter."
+ },
  "b6bc0d876b0e": {
   "en": "Gadgets on other sites",
   "t": "Alat kecil di laman lain"
@@ -931,6 +915,10 @@
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">\"app\"</code> dalam <code translate=\"no\">content/site.json</code>"
  },
+ "d914eac66a51": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
+  "t": "Setiap status ada gaya hurufnya sendiri. Suasana Baik dan Buruk Angin memakai huruf Claude Ceria dan Claude Moody di Deovandski.com, manakala Resah, Ikut Angin dan Mengamuk mendapat huruf baharu yang sepadan. Setiap fon dimuat turun hanya apabila statusnya ada pada skrin. Menekan status membuka <a href=\"/lore/bahyum-meter/\">halaman Bahyum-meter</a>, yang menerangkan maksud setiap satu dan menandakan status hari ini."
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "Pergerakan"
@@ -978,10 +966,6 @@
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "Data"
- },
- "e78d414fe8df": {
-  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "Peta Dunia Interaktif, perancang perjalanan, Penunjuk masa dan Mood Istana Hari Ini masing-masing diterbitkan di bawah /data/ dengan halaman contoh yang kosong, dan Penunjuk masa serta Mood Istana tersedia dalam setiap bahasa. Laman lain memuatkan skrip dan gaya, menulis satu tag, dan mendapat alat kecil yang sama."
  },
  "e7f0c83eb9f9": {
   "en": "The trip",

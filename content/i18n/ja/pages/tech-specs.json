@@ -95,10 +95,6 @@
   "en": "in a browser, or installed as an app",
   "t": "ブラウザーで、またはアプリとしてインストールして"
  },
- "1624c48f66ac": {
-  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
-  "t": "暦には何も手で入力されていません：ビルドのたびに、ビルドがすべての日付を集めます。月、その長さ、曜日は世界の暦のスプレッドシートから来ていて、城の気分が数えるのと同じシートです。"
- },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
   "t": "ファイルのパスは<a href=\"https://github.com/Deovandski/HusbandOutWorld\">リポジトリ</a>のもので、ルートから書いています。/data/ で始まるアドレスはこのウェブサイトのものです。作者が述べたのではなく私たちが考えた理由には、そう書いてあります。"
@@ -130,10 +126,6 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">ヴラキ暦</a>（舞台裏）と、各巻のストーリー年表のタブ"
- },
- "218f37ac7c7d": {
-  "en": "Under the hood",
-  "t": "内部のしくみ"
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -183,6 +175,10 @@
   "en": "This site",
   "t": "このサイト"
  },
+ "2f3c03006fe9": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "インタラクティブ世界地図、旅のプランナー、時計、今日のバヒュムメーターは、それぞれ素のサンプルページつきで /data/ 以下に公開され、時計とバヒュムメーターは全言語版があります。別のサイトもスクリプトとスタイルを読み込んでタグを1つ書けば、同じ小道具が手に入ります。"
+ },
  "2f4540b8e60d": {
   "en": "what everyone sees",
   "t": "誰もが見るもの"
@@ -206,10 +202,6 @@
  "34553a16b86c": {
   "en": "any two places on the map",
   "t": "地図上の好きな2か所"
- },
- "35bbefb6dbd2": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
-  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>：原作からのAI翻訳"
  },
  "35f49dcfbfb2": {
   "en": "Sent",
@@ -363,10 +355,6 @@
   "en": "Who reads it?",
   "t": "誰が読む？"
  },
- "5f265b40ea4f": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
-  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code>。言語ごとに1つのフォルダで、名前の用語集つき"
- },
  "5f9b297bc73c": {
   "en": "The calendar",
   "t": "暦"
@@ -402,10 +390,6 @@
  "63e830bae158": {
   "en": "The build checks the rules",
   "t": "ビルドがルールを確認する"
- },
- "641b3d449f58": {
-  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "インタラクティブ世界地図、時計、今日の城の気分は、それぞれ /data/ にすべての言語で公開されていて、最小限の例のページもあります。ほかのサイトはスクリプトとスタイルを読み込み、タグを一つ書けば、同じ小道具が手に入ります。"
  },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
@@ -490,10 +474,6 @@
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "技術仕様 · #HusbandOutWorld"
- },
- "7a5bb06500b2": {
-  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
-  "t": "このウェブサイトの作り：言葉はどこから来るのか、二つのレイヤーと翻訳はどう働くのか、そしてどのページにもある小道具（時計と今日の城の気分）は何を表示すべきかをどうやって知るのか。まずフローチャート、言葉はその次。"
  },
  "7cbb1c7c792e": {
   "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
@@ -743,6 +723,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "このビルドそのもののライブの数値（コミット、ページ数、翻訳の進み具合、あなたのブラウザーの仕様）が見たいですか？それは<a href=\"/debug/\">詳細統計情報</a>です。このページは「なぜ」、あちらは「何」です。"
  },
+ "b61bd9acfee4": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
+  "t": "暦には何も手で入力されていません：ビルドのたびに、ビルドがすべての日付を集めます。月、その長さ、曜日は世界の暦のスプレッドシートから来ていて、バヒュムメーターが数えるのと同じシートです。"
+ },
  "b6bc0d876b0e": {
   "en": "Gadgets on other sites",
   "t": "ほかのサイトの小道具"
@@ -931,6 +915,10 @@
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">content/site.json</code> の <code translate=\"no\">\"app\"</code>"
  },
+ "d914eac66a51": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
+  "t": "状態ごとに専用の書体があります。「上機嫌」と「機嫌が悪い」は Deovandski.com のご機嫌 Claude と不機嫌 Claude の書体をまとい、「落ち着かない」「不機嫌」「激怒」にはそれに合う新しい書体がつきました。フォントは、その状態が画面に出ているときだけ読み込まれます。状態を押すと<a href=\"/lore/bahyum-meter/\">バヒュムメーターのページ</a>が開き、それぞれの意味がわかり、今日の状態に印がついています。"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "動き"
@@ -978,10 +966,6 @@
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "データ"
- },
- "e78d414fe8df": {
-  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "インタラクティブ世界地図、旅のプランナー、時計、今日の城の気分は、それぞれ素のサンプルページつきで /data/ 以下に公開され、時計と城の気分は全言語版があります。別のサイトもスクリプトとスタイルを読み込んでタグを1つ書けば、同じ小道具が手に入ります。"
  },
  "e7f0c83eb9f9": {
   "en": "The trip",
