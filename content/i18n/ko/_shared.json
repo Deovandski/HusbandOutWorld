@@ -83,10 +83,6 @@
   "en": "Link copied. Paste it anywhere.",
   "t": "링크를 복사했어요. 어디에든 붙여 넣으세요."
  },
- "1e95ba224de0": {
-  "en": "Today’s Castle Mood at Bahyum’s Moody Castle",
-  "t": "바흄의 변덕스러운 성, 오늘의 성 기분"
- },
  "1f6e0030ef2a": {
   "en": "Time Keeper: what time is it in half timehunks?",
   "t": "시계: 반 timehunk으로 지금은 몇 시일까?"
@@ -154,6 +150,10 @@
  "3437ec5b7d2c": {
   "en": "Neferteri, Eori, Itagiba, Nina &amp; Fanchaki",
   "t": "네페르테리, 에오리, 이타지바, 니나 &amp; 판차키"
+ },
+ "35bf07534b90": {
+  "en": "What each mood means",
+  "t": "기분마다 무슨 뜻인지"
  },
  "3689cbd042d5": {
   "en": "Bad Mood",
@@ -242,10 +242,6 @@
  "6143bc110bdd": {
   "en": "Ready for spoilers?",
   "t": "스포일러를 볼 준비가 되셨나요?"
- },
- "61a7181020a0": {
-  "en": "The Moody Castle, Bahyum",
-  "t": "변덕스러운 성, 바흄"
  },
  "62bce9422ff2": {
   "en": "Main",
@@ -343,10 +339,6 @@
   "en": "Chapter 4 - Lab Experiment",
   "t": "4장 – 연구소 실험"
  },
- "822d57c779f5": {
-  "en": "A bad mood day: the Good Mood Inn is shut.",
-  "t": "기분 나쁜 날: 좋은 기분 여관은 문을 닫았다."
- },
  "837aee1aa099": {
   "en": "<a href=\"/novel/vol-3/\">Vol 3 - Third Wheel</a> · Arc #1 - Dubious Contract",
   "t": "<a href=\"/novel/vol-3/\">3권 - 꼽사리</a> · 아크 1 - 수상한 계약"
@@ -378,6 +370,10 @@
  "8a89d044af17": {
   "en": "Isekai History",
   "t": "이세계의 역사"
+ },
+ "8bc7be11719e": {
+  "en": "Today’s Bahyum-meter",
+  "t": "오늘의 바흄 미터"
  },
  "8e97148fae82": {
   "en": "Sora, Itanema and Ukim",
@@ -555,10 +551,6 @@
   "en": "On the road Northwest of Forway",
   "t": "포웨이 북서쪽 도로 위"
  },
- "b8dbaca60520": {
-  "en": "Today’s Castle Mood",
-  "t": "오늘의 성 기분"
- },
  "ba9f8a33a671": {
   "en": "Hiromi &amp; Itanema",
   "t": "히로미 &amp; 이타네마"
@@ -699,6 +691,10 @@
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
   "t": "iPhone이나 iPad에서는: 공유를 누른 뒤 홈 화면에 추가."
  },
+ "d59fb3f44250": {
+  "en": "Today’s Bahyum-meter, the mood of the Moody Castle",
+  "t": "오늘의 바흄 미터, 변덕스러운 성의 기분"
+ },
  "d5a1f5193940": {
   "en": "Vraki mode <small>(read everything in the Vraki script)</small> <small class=\"vraki-note\">Vraki mode works with the English text only.</small>",
   "t": "브라키 모드 <small>(모든 글을 브라키 문자로 읽기)</small> <small class=\"vraki-note\">브라키 모드는 영어 텍스트에서만 사용할 수 있습니다.</small>"
@@ -718,10 +714,6 @@
  "d9f85b5b4d87": {
   "en": "{weekday}, {year} A.G. {month} {day}",
   "t": "{year} A.G. {month} {day}일, {weekday}"
- },
- "db5e386478ef": {
-  "en": "Band {n} of {total}",
-  "t": "{total}단계 중 {n}단계"
  },
  "dc5eb704bbca": {
   "en": "Public",

@@ -65,12 +65,13 @@
   filter: drop-shadow(1px 2px 1.5px rgba(0, 0, 0, .55));
 }
 @media (prefers-reduced-motion: reduce) { .castle-mood__pointer { transition: none; } }
-/* on the open board, the section the pointer is on flashes, slowly and then faster and faster, over and over
-   (Deovandski, 2026-12-23). The worse the mood, the faster it all goes, but never over three flashes a second: Furious's
-   closest two are .45 s apart. The small sign in the corner keeps still, since it sits over every page, and so does
-   everything for a reader who asked for less motion. */
+/* the section the pointer is on flashes, slowly and then faster and faster, over and over, on the open board and on the
+   small sign in the corner (Deovandski, 2026-12-23). The worse the mood, the faster it all goes, but never over three flashes a second: Furious's
+   closest two are .45 s apart. The small sign rests while the board is open, so two
+   flashes never run side by side, and nothing flashes for a reader who asked for less motion. */
 @media (prefers-reduced-motion: no-preference) {
-  .castle-mood__panel .castle-mood__bands .is-now { animation: castle-mood-flash var(--cm-flash, 8s) ease-in-out infinite; }
+  .castle-mood__bands .is-now { animation: castle-mood-flash var(--cm-flash, 8s) ease-in-out infinite; }
+  .castle-mood__btn[aria-expanded="true"] .is-now { animation: none; }
   .castle-mood[data-band="1"] { --cm-flash: 12s; }
   .castle-mood[data-band="2"] { --cm-flash: 10s; }
   .castle-mood[data-band="3"] { --cm-flash: 8s; }

@@ -79,10 +79,6 @@
   "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
   "t": "<strong>Nhánh Aldemeri</strong>: Vùng biển giữa mũi đất Aldemeri và Endlessfog, phía đông Vương quốc Sanbi."
  },
- "29f9154f4ee6": {
-  "en": "\"Today's Castle Mood\"",
-  "t": "“Tâm trạng Lâu đài Hôm nay”"
- },
  "2bc13dd6bd78": {
   "en": "Water Regions",
   "t": "Vùng nước"
@@ -227,6 +223,10 @@
   "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
   "t": "<strong>Biển Tolerideme</strong>: Các hồ trên đỉnh Buhraies Plains, cao 2 km, quanh Tolerideme và Wingarest. Không thật là biển, chỉ là biển trên danh nghĩa."
  },
+ "5f0da82d955a": {
+  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Bahyum-meter\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
+  "t": "<strong>Bahyum</strong> là những gì còn lại sau khi Wood People và loài người cướp phá xong nơi này: một tòa lâu đài khổng lồ, thất thường, đổ nát, và một ngôi làng cùng tên chỉ tồn tại vì các nhà mạo hiểm cứ kéo đến. <strong>Lâu đài Thất thường</strong> (lâu đài Bahyum, nếu bạn muốn trang trọng) là nơi ưa thích của nhà mạo hiểm, cướp và nhà nghiên cứu. Có hàng tấn kẻ thù để đánh, và thỉnh thoảng có người tìm thấy một căn phòng mới toanh sẵn sàng để cướp bóc, cứ như thể chính lâu đài vẫn còn sống. Đám cướp ở đó nghe lệnh Wood People. Dưới làng, một bảng theo dõi được cập nhật mỗi ngày về tâm trạng của lâu đài: “Bahyum kế Hôm nay”, từ Vui vẻ qua Bồn chồn, Thất thường và Cáu kỉnh cho tới tận Giận dữ. <strong>Nhà trọ Tâm Trạng Lâu Đài</strong> (pearl) chỉ chuyển lại tin của bảng theo dõi, và chẳng có gì ở đó thay đổi theo tâm trạng ngoài việc chuẩn bị phòng thủ, còn <strong>Quán trọ Vui Vẻ</strong> (amethyst) đóng cửa vào ngày lâu đài có tâm trạng xấu (Cáu kỉnh hoặc Giận dữ)."
+ },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
   "t": "Quán trọ Kho Thóc Cháy Lần Hai"
@@ -351,6 +351,10 @@
   "en": "Endlessboil",
   "t": "Endlessboil"
  },
+ "954b67b2f74f": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
+  "t": "Chỗ ngủ hạng Pearl (nhà nghỉ tập thể hoặc khách sạn rẻ). Ở ngôi làng gần đó. Nó chỉ chuyển tin từ bảng “Bahyum kế Hôm nay”. Ngoài việc chuẩn bị phòng thủ, chẳng có gì thay đổi theo tâm trạng."
+ },
  "954eaa717808": {
   "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
   "t": "<strong>Eo biển Otherside</strong>: Giữa hòn đảo của Triangle và Endlessfog."
@@ -387,6 +391,10 @@
   "en": "Cloud Maker Camp",
   "t": "Trại Người Làm Mây"
  },
+ "9fe52307687e": {
+  "en": "\"Today's Bahyum-meter\"",
+  "t": "“Bahyum kế Hôm nay”"
+ },
  "a024d8319088": {
   "en": "<strong>Triangle Forests:</strong> nearest Triangle.",
   "t": "<strong>Rừng Triangle:</strong> gần Triangle nhất."
@@ -422,10 +430,6 @@
  "af9606a955d7": {
   "en": "Fresh water",
   "t": "Nước ngọt"
- },
- "b54e37cf915c": {
-  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Castle Mood\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
-  "t": "<strong>Bahyum</strong> là những gì còn lại sau khi Wood People và loài người cướp phá xong nơi này: một tòa lâu đài khổng lồ, thất thường, đổ nát, và một ngôi làng cùng tên chỉ tồn tại vì các nhà mạo hiểm cứ kéo đến. <strong>Lâu đài Thất thường</strong> (lâu đài Bahyum, nếu bạn muốn trang trọng) là nơi ưa thích của nhà mạo hiểm, cướp và nhà nghiên cứu. Có hàng tấn kẻ thù để đánh, và thỉnh thoảng có người tìm thấy một căn phòng mới toanh sẵn sàng để cướp bóc, cứ như thể chính lâu đài vẫn còn sống. Đám cướp ở đó nghe lệnh Wood People. Dưới làng, một bảng theo dõi được cập nhật mỗi ngày về tâm trạng của lâu đài: “Tâm trạng Lâu đài Hôm nay”, từ Vui vẻ qua Bồn chồn, Thất thường và Cáu kỉnh cho tới tận Giận dữ. <strong>Nhà trọ Tâm Trạng Lâu Đài</strong> (pearl) chỉ chuyển lại tin của bảng theo dõi, và chẳng có gì ở đó thay đổi theo tâm trạng ngoài việc chuẩn bị phòng thủ, còn <strong>Quán trọ Vui Vẻ</strong> (amethyst) đóng cửa vào ngày lâu đài có tâm trạng xấu (Cáu kỉnh hoặc Giận dữ)."
  },
  "b58719d5c9d4": {
   "en": "<strong>Flatland Lakes</strong>: The ponds in Flatland's oasis.",
@@ -522,10 +526,6 @@
  "e81a9e6c843a": {
   "en": "New roads were built into the cliff side, near where the old roads once existed. The Forway to Bahyum road climbs the cliff here, and it's on the World Map.",
   "t": "Những con đường mới đã được đục vào mặt vách đá, gần nơi những con đường cũ từng có. Con đường từ Forway tới Bahyum leo lên vách đá ở đây, và nó có trên Bản đồ thế giới."
- },
- "e9588bd8e349": {
-  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Castle Mood\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
-  "t": "Chỗ ngủ hạng Pearl (nhà nghỉ tập thể hoặc khách sạn rẻ). Ở ngôi làng gần đó. Nó chỉ chuyển tin từ bảng “Tâm trạng của lâu đài hôm nay”. Ngoài việc chuẩn bị phòng thủ, chẳng có gì thay đổi theo tâm trạng."
  },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",

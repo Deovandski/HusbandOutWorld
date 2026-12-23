@@ -79,10 +79,6 @@
   "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
   "t": "<strong>Lengan Aldemeri</strong>: Laut di antara tanjung Aldemeri dan Endlessfog, di timur Kerajaan Sanbi."
  },
- "29f9154f4ee6": {
-  "en": "\"Today's Castle Mood\"",
-  "t": "\"Suasana Hati Kastil Hari Ini\""
- },
  "2bc13dd6bd78": {
   "en": "Water Regions",
   "t": "Wilayah perairan"
@@ -227,6 +223,10 @@
   "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
   "t": "<strong>Laut Tolerideme</strong>: Danau-danau di puncak Buhraies Plains, setinggi 2 km, di sekitar Tolerideme dan Wingarest. Bukan laut sungguhan, hanya laut di nama."
  },
+ "5f0da82d955a": {
+  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Bahyum-meter\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
+  "t": "<strong>Bahyum</strong> adalah sisa setelah Wood People dan manusia selesai menjarah tempat itu: satu kastil raksasa yang runtuh dan moody, dan sebuah desa dengan nama yang sama yang ada hanya karena petualang terus berdatangan. <strong>Kastil yang Moody</strong> (Kastil Bahyum, kalau mau resmi) adalah tempat favorit petualang, bandit, dan peneliti. Ada banyak sekali musuh untuk dilawan, dan sesekali seseorang menemukan ruangan baru yang siap dijarah, seolah-olah kastil itu sendiri masih hidup. Bandit-banditnya tunduk pada Wood People. Di desa di bawah, papan pantauan diperbarui setiap hari tentang suasana hati kastil itu: “Bahyum-meter Hari Ini”, dari Suasana Baik, Gelisah, Moody, dan Suasana Buruk sampai Murka. <strong>Hostel Suasana Kastil</strong> (pearl) hanya meneruskan papan itu, dan tidak ada yang berubah karena suasana hati selain persiapan pertahanannya, sedangkan <strong>Penginapan Suasana Baik</strong> (amethyst) tutup pada hari kastil sedang buruk suasana hatinya (Suasana Buruk atau Murka)."
+ },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
   "t": "Penginapan Lumbung Terbakar Dua"
@@ -351,6 +351,10 @@
   "en": "Endlessboil",
   "t": "Endlessboil"
  },
+ "954b67b2f74f": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
+  "t": "Tempat tidur tingkat Pearl (hostel atau hotel murah). Di desa terdekat. Ia hanya meneruskan info dari papan \"Bahyum-meter Hari Ini\". Tak ada yang berubah karena suasana hati, selain persiapan pertahanannya."
+ },
  "954eaa717808": {
   "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
   "t": "<strong>Selat Otherside</strong>: Di antara pulau Triangle dan Endlessfog."
@@ -387,6 +391,10 @@
   "en": "Cloud Maker Camp",
   "t": "Perkemahan Pembuat Awan"
  },
+ "9fe52307687e": {
+  "en": "\"Today's Bahyum-meter\"",
+  "t": "\"Bahyum-meter Hari Ini\""
+ },
  "a024d8319088": {
   "en": "<strong>Triangle Forests:</strong> nearest Triangle.",
   "t": "<strong>Hutan Triangle:</strong> paling dekat dengan Triangle."
@@ -422,10 +430,6 @@
  "af9606a955d7": {
   "en": "Fresh water",
   "t": "Air tawar"
- },
- "b54e37cf915c": {
-  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Castle Mood\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
-  "t": "<strong>Bahyum</strong> adalah sisa setelah Wood People dan manusia selesai menjarah tempat itu: satu kastil raksasa yang runtuh dan moody, dan sebuah desa dengan nama yang sama yang ada hanya karena petualang terus berdatangan. <strong>Kastil yang Moody</strong> (Kastil Bahyum, kalau mau resmi) adalah tempat favorit petualang, bandit, dan peneliti. Ada banyak sekali musuh untuk dilawan, dan sesekali seseorang menemukan ruangan baru yang siap dijarah, seolah-olah kastil itu sendiri masih hidup. Bandit-banditnya tunduk pada Wood People. Di desa di bawah, papan pantauan diperbarui setiap hari tentang suasana hati kastil itu: “Suasana Hati Kastil Hari Ini”, dari Suasana Baik, Gelisah, Moody, dan Suasana Buruk sampai Murka. <strong>Hostel Suasana Kastil</strong> (pearl) hanya meneruskan papan itu, dan tidak ada yang berubah karena suasana hati selain persiapan pertahanannya, sedangkan <strong>Penginapan Suasana Baik</strong> (amethyst) tutup pada hari kastil sedang buruk suasana hatinya (Suasana Buruk atau Murka)."
  },
  "b58719d5c9d4": {
   "en": "<strong>Flatland Lakes</strong>: The ponds in Flatland's oasis.",
@@ -522,10 +526,6 @@
  "e81a9e6c843a": {
   "en": "New roads were built into the cliff side, near where the old roads once existed. The Forway to Bahyum road climbs the cliff here, and it's on the World Map.",
   "t": "Jalan baru telah dipahat di muka tebing, dekat tempat jalan lama dulu berada. Jalan dari Forway ke Bahyum mendaki tebing di sini, dan ada di Peta Dunia."
- },
- "e9588bd8e349": {
-  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Castle Mood\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
-  "t": "Tempat tidur tingkat Pearl (hostel atau hotel murah). Di desa terdekat. Ia hanya meneruskan info dari papan \"Suasana Hati Kastil Hari Ini\". Tak ada yang berubah karena suasana hati, selain persiapan pertahanannya."
  },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",

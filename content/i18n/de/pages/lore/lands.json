@@ -79,10 +79,6 @@
   "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
   "t": "<strong>Aldemeri-Arm</strong>: Das Meer zwischen Aldemeris Landspitze und Endlessfog, östlich des Königreichs Sanbi."
  },
- "29f9154f4ee6": {
-  "en": "\"Today's Castle Mood\"",
-  "t": "„Die Laune der Burg heute“"
- },
  "2bc13dd6bd78": {
   "en": "Water Regions",
   "t": "Wasserregionen"
@@ -227,6 +223,10 @@
   "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
   "t": "<strong>Tolerideme-Meer</strong>: Die Seen oben auf den Buhraies Plains, 2 km hoch, rund um Tolerideme und Wingarest. Kein echtes Meer, nur dem Namen nach."
  },
+ "5f0da82d955a": {
+  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Bahyum-meter\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
+  "t": "<strong>Bahyum</strong> ist das, was übrig blieb, nachdem die Wood People und die Menschen mit dem Plündern fertig waren: eine riesige, launische Burg in Ruinen und ein gleichnamiges Dorf, das nur existiert, weil immer wieder Abenteurer auftauchen. Die <strong>Launische Burg</strong> (Burg Bahyum, wenn man es förmlich mag) ist ein beliebter Ort für Abenteurer, Banditen und Forscher gleichermaßen. Es gibt jede Menge Gegner zu bekämpfen, und ab und zu findet jemand einen brandneuen Raum, der zum Plündern bereitsteht, fast als wäre die Burg selbst noch lebendig. Ihre Banditen hören auf die Wood People. Unten im Dorf wird jeden Tag eine Anzeige aktualisiert, wie launisch die Burg ist: „Das Bahyum-Meter heute“, von Gute Laune über Unruhig, Launisch und Schlechte Laune bis hin zu Wütend. Die <strong>Herberge Burglaune</strong> (Pearl) gibt nur die Anzeige weiter, und außer ihren Verteidigungsvorbereitungen ändert sich mit der Laune nichts an ihr, während das <strong>Gasthaus Gute Laune</strong> (Amethyst) an Tagen schließt, an denen die Burg schlecht gelaunt ist (Schlechte Laune oder Wütend)."
+ },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
   "t": "Gasthaus Abgebrannte Scheune Zwei"
@@ -351,6 +351,10 @@
   "en": "Endlessboil",
   "t": "Endlessboil"
  },
+ "954b67b2f74f": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
+  "t": "Eine Schlafstätte auf Pearl-Niveau (ein Hostel oder billiges Hotel). Im nahen Dorf. Es gibt nur weiter, was die Tafel „Das Bahyum-Meter heute“ sagt. Mit der Laune ändert sich nichts daran, außer den Verteidigungsvorbereitungen."
+ },
  "954eaa717808": {
   "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
   "t": "<strong>Otherside-Meerenge</strong>: Zwischen Triangles Insel und Endlessfog."
@@ -387,6 +391,10 @@
   "en": "Cloud Maker Camp",
   "t": "Lager der Wolkenmacher"
  },
+ "9fe52307687e": {
+  "en": "\"Today's Bahyum-meter\"",
+  "t": "„Das Bahyum-Meter heute“"
+ },
  "a024d8319088": {
   "en": "<strong>Triangle Forests:</strong> nearest Triangle.",
   "t": "<strong>Triangle-Wälder:</strong> am nächsten an Triangle."
@@ -422,10 +430,6 @@
  "af9606a955d7": {
   "en": "Fresh water",
   "t": "Süßwasser"
- },
- "b54e37cf915c": {
-  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Castle Mood\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
-  "t": "<strong>Bahyum</strong> ist das, was übrig blieb, nachdem die Wood People und die Menschen mit dem Plündern fertig waren: eine riesige, launische Burg in Ruinen und ein gleichnamiges Dorf, das nur existiert, weil immer wieder Abenteurer auftauchen. Die <strong>Launische Burg</strong> (Burg Bahyum, wenn man es förmlich mag) ist ein beliebter Ort für Abenteurer, Banditen und Forscher gleichermaßen. Es gibt jede Menge Gegner zu bekämpfen, und ab und zu findet jemand einen brandneuen Raum, der zum Plündern bereitsteht, fast als wäre die Burg selbst noch lebendig. Ihre Banditen hören auf die Wood People. Unten im Dorf wird jeden Tag eine Anzeige aktualisiert, wie launisch die Burg ist: „Die Laune der Burg heute“, von Gute Laune über Unruhig, Launisch und Schlechte Laune bis hin zu Wütend. Die <strong>Herberge Burglaune</strong> (Pearl) gibt nur die Anzeige weiter, und außer ihren Verteidigungsvorbereitungen ändert sich mit der Laune nichts an ihr, während das <strong>Gasthaus Gute Laune</strong> (Amethyst) an Tagen schließt, an denen die Burg schlecht gelaunt ist (Schlechte Laune oder Wütend)."
  },
  "b58719d5c9d4": {
   "en": "<strong>Flatland Lakes</strong>: The ponds in Flatland's oasis.",
@@ -522,10 +526,6 @@
  "e81a9e6c843a": {
   "en": "New roads were built into the cliff side, near where the old roads once existed. The Forway to Bahyum road climbs the cliff here, and it's on the World Map.",
   "t": "Neue Straßen wurden in die Klippenwand gebaut, nahe dort, wo einst die alten Straßen lagen. Die Straße von Forway nach Bahyum steigt hier die Klippe hinauf, und sie ist auf der Weltkarte."
- },
- "e9588bd8e349": {
-  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Castle Mood\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
-  "t": "Eine Schlafstätte auf Pearl-Niveau (ein Hostel oder billiges Hotel). Im nahen Dorf. Es gibt nur weiter, was die Tafel „Die Laune der Burg heute“ sagt. Mit der Laune ändert sich nichts daran, außer den Verteidigungsvorbereitungen."
  },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",

@@ -79,10 +79,6 @@
   "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
   "t": "<strong>Braço de Aldemeri</strong>: O mar entre o cabo de Aldemeri e Endlessfog, a leste do Reino de Sanbi."
  },
- "29f9154f4ee6": {
-  "en": "\"Today's Castle Mood\"",
-  "t": "\"O Humor do Castelo Hoje\""
- },
  "2bc13dd6bd78": {
   "en": "Water Regions",
   "t": "Regiões de água"
@@ -227,6 +223,10 @@
   "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
   "t": "<strong>Mar de Tolerideme</strong>: Os lagos no alto das Buhraies Plains, a 2 km de altitude, em volta de Tolerideme e Wingarest. Não é um mar de verdade, só no nome."
  },
+ "5f0da82d955a": {
+  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Bahyum-meter\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
+  "t": "<strong>Bahyum</strong> é o que sobrou depois que as Wood People e os humanos terminaram de saquear o lugar: um castelo enorme e temperamental em ruínas, e uma vila com o mesmo nome que só existe porque os aventureiros não param de aparecer. O <strong>Castelo Temperamental</strong> (Castelo de Bahyum, se você quiser ser formal) é um lugar favorito de aventureiros, bandidos e pesquisadores. Há montes de inimigos para enfrentar, e de vez em quando alguém encontra uma sala novinha pronta para ser saqueada, quase como se o próprio castelo ainda estivesse vivo. Os bandidos de lá respondem às Wood People. Lá embaixo, na vila, um placar é atualizado todo dia com o humor do castelo: \"O Bahyumômetro de Hoje\", de Bom Humor, passando por Inquieto, Temperamental e Mau Humor, até Furioso. O <strong>Albergue Humor do Castelo</strong> (pearl) só repassa o placar, e nada nele muda com o humor além dos preparativos de defesa, enquanto a <strong>Pousada Bom Humor</strong> (amethyst) fecha nos dias em que o castelo está de mau humor (Mau Humor ou Furioso)."
+ },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
   "t": "Pousada Celeiro Queimado Dois"
@@ -351,6 +351,10 @@
   "en": "Endlessboil",
   "t": "Endlessboil"
  },
+ "954b67b2f74f": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
+  "t": "Um lugar para dormir de nível Pearl (um albergue ou hotel barato). Na vila próxima. Só repassa o que diz o quadro “O Bahyumômetro de Hoje”. Nada muda com o humor, a não ser os preparativos de defesa."
+ },
  "954eaa717808": {
   "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
   "t": "<strong>Estreito de Otherside</strong>: Entre a ilha de Triangle e Endlessfog."
@@ -387,6 +391,10 @@
   "en": "Cloud Maker Camp",
   "t": "Acampamento Fazedor de Nuvens"
  },
+ "9fe52307687e": {
+  "en": "\"Today's Bahyum-meter\"",
+  "t": "\"O Bahyumômetro de Hoje\""
+ },
  "a024d8319088": {
   "en": "<strong>Triangle Forests:</strong> nearest Triangle.",
   "t": "<strong>Florestas de Triangle:</strong> as mais próximas de Triangle."
@@ -422,10 +430,6 @@
  "af9606a955d7": {
   "en": "Fresh water",
   "t": "Água doce"
- },
- "b54e37cf915c": {
-  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Castle Mood\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
-  "t": "<strong>Bahyum</strong> é o que sobrou depois que as Wood People e os humanos terminaram de saquear o lugar: um castelo enorme e temperamental em ruínas, e uma vila com o mesmo nome que só existe porque os aventureiros não param de aparecer. O <strong>Castelo Temperamental</strong> (Castelo de Bahyum, se você quiser ser formal) é um lugar favorito de aventureiros, bandidos e pesquisadores. Há montes de inimigos para enfrentar, e de vez em quando alguém encontra uma sala novinha pronta para ser saqueada, quase como se o próprio castelo ainda estivesse vivo. Os bandidos de lá respondem às Wood People. Lá embaixo, na vila, um placar é atualizado todo dia com o humor do castelo: \"O Humor do Castelo Hoje\", de Bom Humor, passando por Inquieto, Temperamental e Mau Humor, até Furioso. O <strong>Albergue Humor do Castelo</strong> (pearl) só repassa o placar, e nada nele muda com o humor além dos preparativos de defesa, enquanto a <strong>Pousada Bom Humor</strong> (amethyst) fecha nos dias em que o castelo está de mau humor (Mau Humor ou Furioso)."
  },
  "b58719d5c9d4": {
   "en": "<strong>Flatland Lakes</strong>: The ponds in Flatland's oasis.",
@@ -522,10 +526,6 @@
  "e81a9e6c843a": {
   "en": "New roads were built into the cliff side, near where the old roads once existed. The Forway to Bahyum road climbs the cliff here, and it's on the World Map.",
   "t": "Novas estradas foram construídas na encosta do penhasco, perto de onde ficavam as estradas antigas. A estrada de Forway a Bahyum sobe o penhasco aqui, e está no Mapa do Mundo."
- },
- "e9588bd8e349": {
-  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Castle Mood\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
-  "t": "Um lugar para dormir de nível Pearl (um albergue ou hotel barato). Na vila próxima. Só repassa o que diz o quadro “O humor do castelo hoje”. Nada muda com o humor, a não ser os preparativos de defesa."
  },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",

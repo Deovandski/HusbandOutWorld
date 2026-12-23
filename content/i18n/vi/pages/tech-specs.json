@@ -95,10 +95,6 @@
   "en": "in a browser, or installed as an app",
   "t": "trong trình duyệt, hoặc cài như một ứng dụng"
  },
- "1624c48f66ac": {
-  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
-  "t": "Không có gì được gõ tay vào lịch: bản build thu thập mọi ngày ở mỗi lần build. Các tháng, độ dài của chúng và các ngày trong tuần lấy từ bảng tính World Calendar, cũng là bảng mà Tâm trạng Lâu đài dùng để đếm."
- },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
   "t": "Đường dẫn tệp nằm trong <a href=\"https://github.com/Deovandski/HusbandOutWorld\">kho mã</a>, tính từ thư mục gốc. Địa chỉ bắt đầu bằng /data/ nằm trên trang web này. Lý do nào do chúng tôi tự suy ra chứ không phải tác giả đưa ra thì có ghi rõ."
@@ -130,10 +126,6 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">Lịch Vraki</a> (Hậu trường), và một thẻ trong Niên biểu câu chuyện của mỗi tập"
- },
- "218f37ac7c7d": {
-  "en": "Under the hood",
-  "t": "Bên dưới nắp capo"
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -183,6 +175,10 @@
   "en": "This site",
   "t": "Trang này"
  },
+ "2f3c03006fe9": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "Bản đồ thế giới tương tác, công cụ lập hành trình, đồng hồ và Bahyum kế Hôm nay đều được xuất bản dưới /data/ kèm một trang ví dụ trơn, trong đó đồng hồ và Bahyum kế có ở mọi ngôn ngữ. Trang web khác chỉ cần tải tập lệnh và kiểu dáng, viết một thẻ, là có cùng tiện ích đó."
+ },
  "2f4540b8e60d": {
   "en": "what everyone sees",
   "t": "những gì ai cũng thấy"
@@ -206,10 +202,6 @@
  "34553a16b86c": {
   "en": "any two places on the map",
   "t": "hai nơi bất kỳ trên bản đồ"
- },
- "35bbefb6dbd2": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
-  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI dịch, từ các tác phẩm gốc"
  },
  "35f49dcfbfb2": {
   "en": "Sent",
@@ -363,10 +355,6 @@
   "en": "Who reads it?",
   "t": "Ai đọc nó?"
  },
- "5f265b40ea4f": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
-  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, mỗi ngôn ngữ một thư mục, kèm bảng thuật ngữ tên của nó"
- },
  "5f9b297bc73c": {
   "en": "The calendar",
   "t": "Lịch"
@@ -402,10 +390,6 @@
  "63e830bae158": {
   "en": "The build checks the rules",
   "t": "Bản build kiểm tra các quy tắc"
- },
- "641b3d449f58": {
-  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "Bản đồ thế giới tương tác, đồng hồ và Tâm trạng Lâu đài Hôm nay đều được xuất bản dưới /data/ bằng mọi ngôn ngữ, kèm một trang ví dụ tối giản. Trang khác nạp script và style rồi viết một thẻ, và có được đúng tiện ích đó."
  },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
@@ -490,10 +474,6 @@
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "Thông số kỹ thuật · #HusbandOutWorld"
- },
- "7a5bb06500b2": {
-  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
-  "t": "Trang web này được dựng thế nào: chữ của nó đến từ đâu, hai lớp và các bản dịch hoạt động ra sao, và các tiện ích trên mọi trang (đồng hồ và Tâm trạng Lâu đài Hôm nay) biết phải hiển thị gì bằng cách nào. Sơ đồ trước, chữ sau."
  },
  "7cbb1c7c792e": {
   "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
@@ -743,6 +723,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "Muốn xem số liệu trực tiếp của đúng bản build này (commit, số trang, tiến độ dịch, thông số trình duyệt của bạn)? Đó là <a href=\"/debug/\">Thống kê cho dân kỹ thuật</a>. Trang này là lý do. Trang kia là cái gì."
  },
+ "b61bd9acfee4": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
+  "t": "Không có gì được gõ tay vào lịch: bản build thu thập mọi ngày ở mỗi lần build. Các tháng, độ dài của chúng và các ngày trong tuần lấy từ bảng tính World Calendar, cũng là bảng mà Bahyum kế dùng để đếm."
+ },
  "b6bc0d876b0e": {
   "en": "Gadgets on other sites",
   "t": "Tiện ích trên các trang khác"
@@ -931,6 +915,10 @@
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">\"app\"</code> trong <code translate=\"no\">content/site.json</code>"
  },
+ "d914eac66a51": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
+  "t": "Mỗi trạng thái có kiểu chữ riêng. Vui vẻ và Cáu kỉnh mang kiểu chữ của Claude Vui Vẻ và Claude Cáu Kỉnh trên Deovandski.com, còn Bồn chồn, Thất thường và Giận dữ có kiểu chữ mới cho hợp bộ. Mỗi phông chữ chỉ tải về khi trạng thái của nó đang hiện trên màn hình. Nhấn vào trạng thái sẽ mở <a href=\"/lore/bahyum-meter/\">trang của Bahyum kế</a>, nơi cho biết từng trạng thái nghĩa là gì và đánh dấu trạng thái hôm nay."
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "Chuyển động"
@@ -978,10 +966,6 @@
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "Dữ liệu"
- },
- "e78d414fe8df": {
-  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "Bản đồ thế giới tương tác, công cụ lập hành trình, đồng hồ và Tâm trạng Lâu đài Hôm nay đều được xuất bản dưới /data/ kèm một trang ví dụ trơn, trong đó đồng hồ và Tâm trạng Lâu đài có ở mọi ngôn ngữ. Trang web khác chỉ cần tải tập lệnh và kiểu dáng, viết một thẻ, là có cùng tiện ích đó."
  },
  "e7f0c83eb9f9": {
   "en": "The trip",

@@ -95,10 +95,6 @@
   "en": "in a browser, or installed as an app",
   "t": "في متصفح، أو مثبَّتًا كتطبيق"
  },
- "1624c48f66ac": {
-  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with.",
-  "t": "لا شيء يُكتب يدويًا في التقويم: يجمع البناء كل تاريخ في كل عملية بناء. الأشهر وأطوالها وأيام الأسبوع تأتي من جدول World Calendar، الجدول نفسه الذي يحسب به مزاج القلعة."
- },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
   "t": "مسارات الملفات في <a href=\"https://github.com/Deovandski/HusbandOutWorld\">المستودع</a>، بدءًا من جذره. والعناوين التي تبدأ بـ /data/ موجودة في هذا الموقع. وإذا كان السبب مما استنتجناه نحن ولم يذكره المؤلف، فالنص يقول ذلك."
@@ -130,10 +126,6 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">تقويم فراكي</a> (خلف الكواليس)، وتبويب في التسلسل الزمني للقصة لكل مجلد"
- },
- "218f37ac7c7d": {
-  "en": "Under the hood",
-  "t": "تحت الغطاء"
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -183,6 +175,10 @@
   "en": "This site",
   "t": "هذا الموقع"
  },
+ "2f3c03006fe9": {
+  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
+  "t": "خريطة العالم التفاعلية ومخطِّط الرحلات وحافظ الوقت ومقياس باهيوم اليوم منشورة كلٌّ منها تحت /data/ مع صفحة مثال بسيطة، وحافظ الوقت ومقياس باهيوم متوفران بكل لغة. يحمّل موقع آخر النص البرمجي والأنماط ويكتب وسمًا واحدًا، فيحصل على الأداة نفسها."
+ },
  "2f4540b8e60d": {
   "en": "what everyone sees",
   "t": "ما يراه الجميع"
@@ -206,10 +202,6 @@
  "34553a16b86c": {
   "en": "any two places on the map",
   "t": "أي مكانين على الخريطة"
- },
- "35bbefb6dbd2": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: AI-translated, from the original works",
-  "t": "<code translate=\"no\">content/i18n/<lang>/meta.json</lang></code>: مترجم بالذكاء الاصطناعي عن الأعمال الأصلية"
  },
  "35f49dcfbfb2": {
   "en": "Sent",
@@ -363,10 +355,6 @@
   "en": "Who reads it?",
   "t": "من يقرؤه؟"
  },
- "5f265b40ea4f": {
-  "en": "<code translate=\"no\">content/i18n/<lang>/</lang></code>, one folder per language, with its glossary of names",
-  "t": "<code translate=\"no\">content/i18n/<lang>/</lang></code>، مجلد لكل لغة، مع مسرد الأسماء الخاص بها"
- },
  "5f9b297bc73c": {
   "en": "The calendar",
   "t": "التقويم"
@@ -402,10 +390,6 @@
  "63e830bae158": {
   "en": "The build checks the rules",
   "t": "البناء يفحص القواعد"
- },
- "641b3d449f58": {
-  "en": "The Interactive World Map, the Time Keeper and Today's Castle Mood are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "خريطة العالم التفاعلية وحافظ الوقت ومزاج القلعة اليوم، كل منها منشور تحت /data/ بكل لغة، مع صفحة مثال مجرّدة. يحمّل الموقع الآخر الشيفرة والأنماط ويكتب وسمًا واحدًا، فيحصل على الأداة نفسها."
  },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
@@ -490,10 +474,6 @@
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "المواصفات التقنية · #HusbandOutWorld"
- },
- "7a5bb06500b2": {
-  "en": "How this website is put together: where its words come from, how the two layers and the translations work, and how the gadgets on every page (the Time Keeper and Today's Castle Mood) know what to show. Flowcharts first, words second.",
-  "t": "كيف بُني هذا الموقع: من أين تأتي كلماته، وكيف تعمل الطبقتان والترجمات، وكيف تعرف الأدوات الموجودة في كل صفحة (حافظ الوقت ومزاج القلعة اليوم) ما الذي تعرضه. المخططات أولًا، والكلمات ثانيًا."
  },
  "7cbb1c7c792e": {
   "en": "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/",
@@ -743,6 +723,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "تريد الأرقام الحية لهذا الإصدار بالضبط (الـcommit، وعدد الصفحات، وتقدّم الترجمة، ومواصفات متصفحك)؟ تجدها في <a href=\"/debug/\">إحصاءات للمهووسين</a>. هذه الصفحة تشرح «لماذا»، وتلك تشرح «ماذا»."
  },
+ "b61bd9acfee4": {
+  "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
+  "t": "لا شيء يُكتب يدويًا في التقويم: يجمع البناء كل تاريخ في كل عملية بناء. الأشهر وأطوالها وأيام الأسبوع تأتي من جدول World Calendar، الجدول نفسه الذي يحسب به مقياس باهيوم."
+ },
  "b6bc0d876b0e": {
   "en": "Gadgets on other sites",
   "t": "أدوات على مواقع أخرى"
@@ -931,6 +915,10 @@
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">\"app\"</code> في <code translate=\"no\">content/site.json</code>"
  },
+ "d914eac66a51": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
+  "t": "لكل حالة خط خاص بها. «مزاج جيد» و«مزاج سيئ» يرتديان خطَّي Claude المزاج الرائق وClaude المزاج العكر من Deovandski.com، أما «مضطربة» و«متقلبة المزاج» و«هائجة» فحصلت على خطوط جديدة تنسجم معهما. ولا يُنزَّل أي خط إلا حين تكون حالته على الشاشة. والضغط على الحالة يفتح <a href=\"/lore/bahyum-meter/\">صفحة مقياس باهيوم</a>، التي تقول ما تعنيه كل حالة وتميّز حالة اليوم."
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "الحركة"
@@ -978,10 +966,6 @@
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "البيانات"
- },
- "e78d414fe8df": {
-  "en": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget.",
-  "t": "خريطة العالم التفاعلية ومخطِّط الرحلات وحافظ الوقت ومزاج القلعة اليوم منشورة كلٌّ منها تحت /data/ مع صفحة مثال بسيطة، وحافظ الوقت ومزاج القلعة متوفران بكل لغة. يحمّل موقع آخر النص البرمجي والأنماط ويكتب وسمًا واحدًا، فيحصل على الأداة نفسها."
  },
  "e7f0c83eb9f9": {
   "en": "The trip",

@@ -79,10 +79,6 @@
   "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
   "t": "<strong>阿尔德梅里水道</strong>：阿尔德梅里岬角与恩德莱斯福格之间的海，在桑比王国以东。"
  },
- "29f9154f4ee6": {
-  "en": "\"Today's Castle Mood\"",
-  "t": "“今日城堡心情”"
- },
  "2bc13dd6bd78": {
   "en": "Water Regions",
   "t": "水域"
@@ -227,6 +223,10 @@
   "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
   "t": "<strong>托勒里德梅海</strong>：布莱斯平原顶上的湖群，海拔 2 公里，环绕托勒里德梅和温加雷斯特。其实不是海，只是名字叫海。"
  },
+ "5f0da82d955a": {
+  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Bahyum-meter\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
+  "t": "<strong>巴休姆</strong>是伍德皮普尔和人类把这里洗劫一空后剩下的东西：一座巨大的、喜怒无常的城堡废墟，还有一个同名的村子，它之所以存在，只是因为冒险者不断前来。<strong>喜怒无常的城堡</strong>（正式点说就是巴休姆城堡）是冒险者、强盗和研究者都爱去的地方。那里有成堆的敌人可以打，时不时还会有人发现一间崭新的、等着被洗劫的房间，就好像城堡本身还活着一样。这里的强盗听命于伍德皮普尔。在下面的村子里，有一块告示每天更新城堡的心情：“今日巴休姆计”，从好心情，到躁动、喜怒无常、坏心情，一直到暴怒。<strong>城堡心情旅舍</strong>（珀尔级）只是转达告示，除了防御准备之外，它不会随心情变化；而<strong>好心情旅馆</strong>（阿米西斯特级）在城堡心情不好的日子（坏心情或暴怒）会关门。"
+ },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
   "t": "又一个烧毁谷仓旅馆"
@@ -351,6 +351,10 @@
   "en": "Endlessboil",
   "t": "恩德莱斯博伊尔"
  },
+ "954b67b2f74f": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
+  "t": "珀尔级的住处（旅舍或廉价旅馆）。在附近的村子里。它只是转达“今日巴休姆计”告示上的消息。除了防御准备之外，它不会随心情变化。"
+ },
  "954eaa717808": {
   "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
   "t": "<strong>彼岸海峡</strong>：在特赖安格尔岛与恩德莱斯福格之间。"
@@ -387,6 +391,10 @@
   "en": "Cloud Maker Camp",
   "t": "造云营地"
  },
+ "9fe52307687e": {
+  "en": "\"Today's Bahyum-meter\"",
+  "t": "“今日巴休姆计”"
+ },
  "a024d8319088": {
   "en": "<strong>Triangle Forests:</strong> nearest Triangle.",
   "t": "<strong>特赖安格尔森林：</strong>离特赖安格尔最近。"
@@ -422,10 +430,6 @@
  "af9606a955d7": {
   "en": "Fresh water",
   "t": "淡水"
- },
- "b54e37cf915c": {
-  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Castle Mood\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
-  "t": "<strong>巴休姆</strong>是伍德皮普尔和人类把这里洗劫一空后剩下的东西：一座巨大的、喜怒无常的城堡废墟，还有一个同名的村子，它之所以存在，只是因为冒险者不断前来。<strong>喜怒无常的城堡</strong>（正式点说就是巴休姆城堡）是冒险者、强盗和研究者都爱去的地方。那里有成堆的敌人可以打，时不时还会有人发现一间崭新的、等着被洗劫的房间，就好像城堡本身还活着一样。这里的强盗听命于伍德皮普尔。在下面的村子里，有一块告示每天更新城堡的心情：“今日城堡心情”，从好心情，到躁动、喜怒无常、坏心情，一直到暴怒。<strong>城堡心情旅舍</strong>（珀尔级）只是转达告示，除了防御准备之外，它不会随心情变化；而<strong>好心情旅馆</strong>（阿米西斯特级）在城堡心情不好的日子（坏心情或暴怒）会关门。"
  },
  "b58719d5c9d4": {
   "en": "<strong>Flatland Lakes</strong>: The ponds in Flatland's oasis.",
@@ -522,10 +526,6 @@
  "e81a9e6c843a": {
   "en": "New roads were built into the cliff side, near where the old roads once existed. The Forway to Bahyum road climbs the cliff here, and it's on the World Map.",
   "t": "新的道路修进了悬崖壁里，靠近原来旧路所在的地方。从福威到巴休姆的道路就在这里爬上悬崖，世界地图上标有这条路。"
- },
- "e9588bd8e349": {
-  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Castle Mood\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
-  "t": "珀尔级的住处（旅舍或廉价旅馆）。在附近的村子里。它只是转达“今日城堡心情”告示上的消息。除了防御准备之外，它不会随心情变化。"
  },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",

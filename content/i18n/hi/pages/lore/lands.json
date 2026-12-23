@@ -79,10 +79,6 @@
   "en": "<strong>Aldemeri Reach</strong>: The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
   "t": "<strong>अल्डेमेरी पाट</strong>: अल्डेमेरी के अंतरीप और एंडलेसफ़ॉग के बीच का समुद्र, सनबी राज्य के पूर्व में।"
  },
- "29f9154f4ee6": {
-  "en": "\"Today's Castle Mood\"",
-  "t": "\"आज क़िले का मूड\""
- },
  "2bc13dd6bd78": {
   "en": "Water Regions",
   "t": "जल क्षेत्र"
@@ -227,6 +223,10 @@
   "en": "<strong>Tolerideme Sea</strong>: The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
   "t": "<strong>टॉलरिडीम सागर</strong>: बुरेज़ मैदान के ऊपर की झीलें, 2 किमी ऊँचाई पर, टॉलरिडीम और विंगारेस्ट के चारों ओर। सचमुच समुद्र नहीं, बस नाम का समुद्र।"
  },
+ "5f0da82d955a": {
+  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Bahyum-meter\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
+  "t": "<strong>बाह्युम</strong> वह है जो वुड पीपल और इंसानों के इस जगह को लूट-पाटकर फ़ारिग़ होने के बाद बचा: खंडहर में एक विशाल, मूडी क़िला, और उसी नाम का एक गाँव जो सिर्फ़ इसलिए है क्योंकि साहसी आते ही रहते हैं। <strong>मूडी क़िला</strong> (औपचारिक होना हो तो बाह्युम क़िला) साहसियों, डाकुओं और शोधकर्ताओं, सबकी पसंदीदा जगह है। लड़ने के लिए ढेरों दुश्मन हैं, और कभी-कभार किसी को लूटने के लिए तैयार एक बिल्कुल नया कमरा मिल जाता है, मानो क़िला ख़ुद अब भी ज़िंदा हो। इसके डाकू वुड पीपल के अधीन हैं। नीचे गाँव में, एक सूचक रोज़ अपडेट होता है कि क़िले का मूड कैसा है: \"आज का बाह्युम-मीटर\", अच्छा मूड से बेचैन, मूडी और बुरा मूड होते हुए आगबबूला तक। <strong>क़िले का मिज़ाज हॉस्टल</strong> (पर्ल) बस सूचक को आगे बताता है, और मूड के साथ उसमें अपनी बचाव की तैयारियों के सिवा कुछ नहीं बदलता, जबकि <strong>अच्छा मूड सराय</strong> (एमेथिस्ट) उस दिन बंद रहती है जब क़िले का मूड ख़राब हो (बुरा मूड या आगबबूला)।"
+ },
  "5ff4f48f1f1d": {
   "en": "Burnt Barn Too Inn",
   "t": "जला खलिहान भी सराय"
@@ -351,6 +351,10 @@
   "en": "Endlessboil",
   "t": "एंडलेसबॉइल"
  },
+ "954b67b2f74f": {
+  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
+  "t": "पर्ल स्तर का ठहरने का ठिकाना (हॉस्टल या सस्ता होटल)। पास के गाँव में। यह बस \"आज का बाह्युम-मीटर\" सूचना-पट की ख़बर आगे बढ़ाता है। मूड से इसमें कुछ नहीं बदलता, सिवाय बचाव की तैयारियों के।"
+ },
  "954eaa717808": {
   "en": "<strong>Otherside Strait</strong>: Between Triangle's island and Endlessfog.",
   "t": "<strong>उस पार जलडमरूमध्य</strong>: ट्राइएंगल के द्वीप और एंडलेसफ़ॉग के बीच।"
@@ -387,6 +391,10 @@
   "en": "Cloud Maker Camp",
   "t": "बादल बनाने वालों का कैंप"
  },
+ "9fe52307687e": {
+  "en": "\"Today's Bahyum-meter\"",
+  "t": "\"आज का बाह्युम-मीटर\""
+ },
  "a024d8319088": {
   "en": "<strong>Triangle Forests:</strong> nearest Triangle.",
   "t": "<strong>ट्राइएंगल जंगल:</strong> ट्राइएंगल के सबसे पास।"
@@ -422,10 +430,6 @@
  "af9606a955d7": {
   "en": "Fresh water",
   "t": "मीठा पानी"
- },
- "b54e37cf915c": {
-  "en": "<strong>Bahyum</strong> is what's left after the Wood People and humans got done ransacking the place: one massive, moody castle in ruins, and a village of the same name that only exists because adventurers keep showing up. The <strong>Moody Castle</strong> (Bahyum Castle, if you're being formal) is a favorite spot for adventurers, bandits and researchers alike. There are tons of enemies to fight, and once in a while someone finds a brand-new room ready for ransacking, almost as if the castle itself is still alive. Its bandits answer to the Wood People. Down in the village, a tracker is updated every day with how moody the castle is: \"Today's Castle Mood\", from Good Mood through Restless, Moody and Bad Mood all the way to Furious. The <strong>Castle Mood Hostel</strong> (pearl) just relays the tracker, and nothing about it changes with the mood other than its defense preparations, while the <strong>Good Mood Inn</strong> (amethyst) shuts down on a day the castle is in a bad mood (Bad Mood or Furious).",
-  "t": "<strong>बाह्युम</strong> वह है जो वुड पीपल और इंसानों के इस जगह को लूट-पाटकर फ़ारिग़ होने के बाद बचा: खंडहर में एक विशाल, मूडी क़िला, और उसी नाम का एक गाँव जो सिर्फ़ इसलिए है क्योंकि साहसी आते ही रहते हैं। <strong>मूडी क़िला</strong> (औपचारिक होना हो तो बाह्युम क़िला) साहसियों, डाकुओं और शोधकर्ताओं, सबकी पसंदीदा जगह है। लड़ने के लिए ढेरों दुश्मन हैं, और कभी-कभार किसी को लूटने के लिए तैयार एक बिल्कुल नया कमरा मिल जाता है, मानो क़िला ख़ुद अब भी ज़िंदा हो। इसके डाकू वुड पीपल के अधीन हैं। नीचे गाँव में, एक सूचक रोज़ अपडेट होता है कि क़िले का मूड कैसा है: \"आज क़िले का मिज़ाज\", अच्छा मूड से बेचैन, मूडी और बुरा मूड होते हुए आगबबूला तक। <strong>क़िले का मिज़ाज हॉस्टल</strong> (पर्ल) बस सूचक को आगे बताता है, और मूड के साथ उसमें अपनी बचाव की तैयारियों के सिवा कुछ नहीं बदलता, जबकि <strong>अच्छा मूड सराय</strong> (एमेथिस्ट) उस दिन बंद रहती है जब क़िले का मूड ख़राब हो (बुरा मूड या आगबबूला)।"
  },
  "b58719d5c9d4": {
   "en": "<strong>Flatland Lakes</strong>: The ponds in Flatland's oasis.",
@@ -522,10 +526,6 @@
  "e81a9e6c843a": {
   "en": "New roads were built into the cliff side, near where the old roads once existed. The Forway to Bahyum road climbs the cliff here, and it's on the World Map.",
   "t": "चट्टान की बग़ल में नई सड़कें बनाई गईं, वहीं पास जहाँ कभी पुरानी सड़कें थीं। फ़ॉरवे से बाह्युम की सड़क यहीं चट्टान पर चढ़ती है, और वह विश्व मानचित्र पर है।"
- },
- "e9588bd8e349": {
-  "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Castle Mood\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
-  "t": "पर्ल स्तर का ठहरने का ठिकाना (हॉस्टल या सस्ता होटल)। पास के गाँव में। यह बस \"आज का क़िले का मूड\" सूचना-पट की ख़बर आगे बढ़ाता है। मूड से इसमें कुछ नहीं बदलता, सिवाय बचाव की तैयारियों के।"
  },
  "ea6b2d8777a7": {
   "en": "Good Mood Inn",
