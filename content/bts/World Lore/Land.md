@@ -23,7 +23,7 @@ The Buhraies built Bahyum as their biggest research station ever (about 1,500 to
 
 Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural & Crafted Resources):
 
-"Today's Castle Mood"
+"Today's Bahyum-meter"
 
 ![][image2]
 
@@ -33,7 +33,7 @@ Moody Castle is another name for Bahyum Castle; its bandits are folded under the
 
 #### Castle Mood Hostel
 
-A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the "Today's Castle Mood" tracker. Nothing about it changes with the mood, other than its defense preparations.
+A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the "Today's Bahyum-meter" tracker. Nothing about it changes with the mood, other than its defense preparations.
 
 #### Good Mood Inn
 

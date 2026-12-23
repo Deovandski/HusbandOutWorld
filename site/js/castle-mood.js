@@ -2,7 +2,7 @@
 // classes and addresses still are, because other sites load them): the mood meter of Bahyum's Moody Castle, a small green wood
 // sign with a black metal pointer in the bottom left corner of the page. Pressing it opens a bigger sign with today's
 // status (Good Mood, Restless, Moody, Bad Mood or Furious) and today's Vraki date. Made like the Time Keeper (site/js/time-keeper.js), from the lore: "a tracker is
-// updated daily with how moody the castle is", "Today's Castle Mood" (World Lore › Land › Bahyum › Moody Castle).
+// updated daily with how moody the castle is", "Today's Bahyum-meter" (World Lore › Land › Bahyum › Moody Castle).
 //
 // The same meter for everyone, everywhere: it goes by today's UTC date turned into a Vraki date, never the reader's
 // clock or time zone, so it changes at midnight UTC. The steps (UTC date to Vraki date, then the mood) are at the top

@@ -3,7 +3,7 @@ a reusable component like the Time Keeper. It was called Today's Castle Mood unt
 it; its files, classes and addresses keep the old name (castle-mood), because other sites load them.
 
 The lore (Legacy/Behind The Scenes/World Lore/Land.md › Bahyum › Moody Castle): "In the nearby village (of the same
-name), a tracker is updated daily with how moody the castle is", "Today's Castle Mood", pictured as a sign like a
+name), a tracker is updated daily with how moody the castle is", "Today's Bahyum-meter", pictured as a sign like a
 fire danger sign. Deovandski's look (#464): a green wood board and a black metal pointer, a simple UV-like meter.
 
 The same meter for everyone, everywhere: the mood is worked out from the Vraki date alone, and the Vraki date from
