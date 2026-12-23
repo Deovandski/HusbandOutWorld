@@ -114,7 +114,7 @@ def _dial(colors, uid):
         t = math.radians(180 + 180 * a)
         return f'{cx + r * math.cos(t):.1f} {cy + r * math.sin(t):.1f}'
     wedges = ''.join(f'<path d="M{pt(i / n, ri)}L{pt(i / n, ro)}A{ro} {ro} 0 0 1 {pt((i + 1) / n, ro)}L{pt((i + 1) / n, ri)}'
-                     f'A{ri} {ri} 0 0 0 {pt(i / n, ri)}Z" fill="{esc(c)}" data-cm-band="{i + 1}"/>' for i, c in enumerate(colors))
+                     f'A{ri} {ri} 0 0 0 {pt(i / n, ri)}Z" fill="{esc(c)}" style="--cm-band:{esc(c)}" data-cm-band="{i + 1}"/>' for i, c in enumerate(colors))
     return (f'<svg class="castle-mood__dial" viewBox="0 0 200 112" aria-hidden="true" focusable="false">'
             f'<defs><linearGradient id="{uid}-metal" x1="0" y1="0" x2="1" y2="0">'
             '<stop offset="0" stop-color="#050505"/><stop offset=".45" stop-color="#3b3b3b"/><stop offset=".55" stop-color="#1c1c1c"/>'

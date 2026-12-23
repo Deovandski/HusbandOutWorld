@@ -56,7 +56,7 @@
 //   is on screen; without it a system font stands in.
 // Accessible: the sign is a button that says expanded or collapsed and names today's band; the panel is a labelled
 //   dialog that takes focus, closes with Escape or a press outside it and hands focus back. Reduced motion: the
-//   pointer doesn't swing, it is simply where it belongs.
+//   pointer doesn't swing, it is simply where it belongs, and its section doesn't flash.
 (function () {
   'use strict';
   var current = null;
