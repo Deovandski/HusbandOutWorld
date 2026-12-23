@@ -101,7 +101,7 @@ html[data-mode="bts"] .mode-switch .knob::after { transform: translateX(16px); }
 
 /* ---------- layers: the heart of Public vs Behind The Scenes */
 html[data-mode="public"] .layer.bts { display: none !important; }
-html[data-mode="public"] .castle-mood[data-layer="bts"] { display: none !important; }   /* Today's Castle Mood is Behind The Scenes lore (#464) */
+html[data-mode="public"] .castle-mood[data-layer="bts"] { display: none !important; }   /* Today's Bahyum-meter is Behind The Scenes lore (#464) */
 html[data-mode="bts"] .layer.public-only { display: none !important; }
 .layer.bts:not(.entry):not(h2):not(li):not(ul):not(.topic-card):not(.mode-banner):not(.toc) {
   border-left: 3px solid var(--red); background: var(--bts-bg); padding: .6rem 1rem; border-radius: 0 var(--radius) var(--radius) 0; margin: .8rem 0;

@@ -24,7 +24,7 @@ import mdtwin  # Markdown twins of translated pages (tools/mdtwin.py)
 import pwa  # the installable app: manifest, icons, service worker (tools/pwa.py)
 import chronology  # the Story Chronology and its tree grid component (tools/chronology.py)
 import time_keeper  # the Time Keeper pocket watch (tools/time_keeper.py)
-import castle_mood  # Today's Castle Mood, Bahyum's mood meter (tools/castle_mood.py)
+import castle_mood  # Today's Bahyum-meter, Bahyum's mood meter (tools/castle_mood.py)
 import families  # family ties on the Characters page and the family tree component (tools/families.py)
 import pixel_deo  # pixel Deo shrugging on the 404 page (tools/pixel_deo.py)
 
@@ -2974,12 +2974,11 @@ def main():
         C = CFG['castle_mood']
         import vraki_calendar  # its months and weekdays, from the same workbook sheet as the Vraki Calendar
         cm_months, cm_days, _ = vraki_calendar.spec(os.path.join(ROOT, C['workbook']), C.get('sheet', 'Gregorian Calendar Comparison'))
-        cm_args = dict(colors=C['colors'], epoch=tuple(C['epoch']), more=(C['more'], C['more_label']) if C.get('more') else None,
-                       how=(C['how'], C['how_label']) if C.get('how') else None,
-                       names=C.get('names'), bad_from=C.get('bad_from'))
+        cm_args = dict(colors=C['colors'], epoch=tuple(C['epoch']), names=C['names'],
+                       about=(C['about'], C['about_label']) if C.get('about') else None)
         CASTLE_MOOD_HTML = castle_mood.castle_mood_html(cm_months, cm_days, layer=C.get('layer'), **cm_args)
         # the same meter for other sites, under /data/ (as the Time Keeper's, #216)
-        castle_mood.share(b.out, CFG['base_url'], cm_months, cm_days, **cm_args,
+        castle_mood.share(b.out, CFG['base_url'], cm_months, cm_days, **cm_args, bad_from=C.get('bad_from'),
                           langs=[(l['code'], i18n.load_meta(l['code']), i18n.load_store(l['code'])) for l in i18n.languages(CFG)],
                           source=f'{C["workbook"]} › {C.get("sheet", "Gregorian Calendar Comparison")}')
     b.build_home()
@@ -2993,6 +2992,7 @@ def main():
     world_map.build(b, sys.modules[__name__])
     import vraki_calendar  # the Vraki Calendar page and its year calendar component (tools/vraki_calendar.py)
     vraki_calendar.build(b, sys.modules[__name__])
+    castle_mood.build(b, sys.modules[__name__])  # what each status of the Bahyum-meter means
     b.build_lore_index(topic_pages)
     b.build_gallery()
     b.build_glossary()

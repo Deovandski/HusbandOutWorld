@@ -174,7 +174,7 @@
    ]},
    {"p": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit."}
   ]},
-  {"id": "castle-mood", "title": "Today's Castle Mood", "body": [
+  {"id": "castle-mood", "title": "Today's Bahyum-meter", "body": [
    {"chart": {"title": "From today's date to the castle's mood", "steps": [
     {"kind": "start", "icon": "📅", "title": "Today's date in UTC", "text": "not your clock or your time zone"},
     {"title": "The Vraki date", "text": "2019 is 1093 A.G., lined up day by day; February 29 counts as February 28"},
@@ -195,6 +195,7 @@
    {"p": "The sign in the bottom left corner is the tracker kept in Bahyum's village. It works from the date alone, so everyone sees the same mood on the same day, wherever they are, and it changes at midnight UTC. Nothing is random: the same day always gets the same mood."},
    {"code": "day  = year × 365 + (day of the year − 1)\nweek = floor(day ÷ 5),  f = (day − week × 5) ÷ 5\nmood = h(week) + (h(week + 1) − h(week)) × f × f × (3 − 2f)\nband = min(5, floor(mood × 5) + 1)"},
    {"p": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood."},
+   {"p": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's."},
    {"why": [
     ["The same for everyone", "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at."],
     ["It lingers", "Arc #5 says the castle mood went to maximum a few days before, and didn't drop; easing from one week to the next lets a bad mood last a few days (our reading)."]
@@ -212,7 +213,7 @@
     ["Code", "<code translate=\"no\">tools/vraki_calendar.py</code>, <code translate=\"no\">site/js/year-calendar.js</code>, <code translate=\"no\">site/css/year-calendar.css</code>"],
     ["Where", "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology"]
    ]},
-   {"p": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Castle Mood counts with."}
+   {"p": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with."}
   ]},
   {"id": "other-sites", "title": "Gadgets on other sites", "body": [
    {"chart": {"title": "One tag on another site", "across": true, "steps": [
@@ -225,7 +226,7 @@
     ["Examples", "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget"],
     ["Data", "<code translate=\"no\">/data/world-map.json</code>, <code translate=\"no\">/data/travel.json</code>, <code translate=\"no\">/data/time-keeper.json</code>, <code translate=\"no\">/data/castle-mood.json</code>, <code translate=\"no\">/data/water-regions.json</code>, <code translate=\"no\">/data/habitats.json</code>, <code translate=\"no\">/data/families.json</code>, <code translate=\"no\">/data/glossary.json</code>"]
    ]},
-   {"p": "The Interactive World Map, the travel planner, the Time Keeper and Today's Castle Mood are each published under /data/ with a bare example page, and the Time Keeper and the Castle Mood come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget."},
+   {"p": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget."},
    {"why": [
     ["Never a copy", "A new need on another site is a new option here, never a second copy of the gadget there, so they all stay the same."]
    ]}

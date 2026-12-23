@@ -633,15 +633,27 @@
     "how_label": "How it works"
   },
   "castle_mood": {
-    "_about": "Today's Castle Mood (#464, tools/castle_mood.py): Bahyum's mood meter in the bottom left corner of every page, a green wood board and a black metal pointer (Deovandski's look, from the sign pictured in World Lore › Land › Bahyum › Moody Castle). 'workbook' and 'sheet' give the Vraki months and weekdays (the Vraki Calendar's); 'epoch' lines an Earth year up with a Vraki year (2019 is 1093 A.G., #464); 'colors' are the bands, calmest first, as on the sign; 'names' are their names and 'bad_from' the first band of a bad mood day, when the Good Mood Inn shuts (Deovandski's picks of 2026-12-21, World Lore Q&A › Lore Consistency, #464); 'more' is the lore it links to (the Tech Specs explain how it works, #485: Deovandski took the sign's own How it works link off on 2026-12-22, the page is in the header instead); 'layer': bts would show it only with Behind The Scenes on (left out: Bahyum is public, Deovandski's ruling of 2026-12-21).",
+    "_about": "Today's Bahyum-meter (#464, tools/castle_mood.py; Today's Castle Mood until Deovandski renamed it on 2026-12-23): Bahyum's mood meter in the bottom left corner of every page, a green wood board and a black metal pointer (Deovandski's look, from the sign pictured in World Lore › Land › Bahyum › Moody Castle). 'workbook' and 'sheet' give the Vraki months and weekdays (the Vraki Calendar's); 'epoch' lines an Earth year up with a Vraki year (2019 is 1093 A.G., #464); 'colors' are the bands, calmest first, as on the sign; 'names' are their names and 'bad_from' the first band of a bad mood day, when the Good Mood Inn shuts (Deovandski's picks of 2026-12-21, World Lore Q&A › Lore Consistency, #464); the data file for games carries it, the sign doesn't say it since 2026-12-23; 'about' is the page the status links to and 'guide' is what it says, a line per status (Deovandski, 2026-12-23: the status links to a page explaining the statuses, 'like the DM side does'; the lines are the campaign's own players' sign, Handouts/source/handouts.html page 10 in Vraki-West-March-Campaign-D-D: change both together); 'layer': bts would show it only with Behind The Scenes on (left out: Bahyum is public, Deovandski's ruling of 2026-12-21).",
     "workbook": "Legacy/Behind The Scenes/Spreadsheets/World Calendar & UOM.xlsx",
     "sheet": "Gregorian Calendar Comparison",
     "epoch": [2019, 1093],
     "colors": ["#3aa655", "#2f7fd8", "#f2d02e", "#f08a24", "#d8342c"],
     "names": ["Good Mood", "Restless", "Moody", "Bad Mood", "Furious"],
     "bad_from": 4,
-    "more": "/lore/lands/#bahyum--moody-castle",
-    "more_label": "The Moody Castle, Bahyum"
+    "about": "/lore/bahyum-meter/",
+    "about_label": "What each mood means",
+    "guide": {
+      "title": "The Bahyum-meter",
+      "lede": "In the village by Bahyum's Moody Castle, a tracker is updated every day with how moody the castle is. Here's what each status means.",
+      "today": "Today",
+      "means": [
+        "Quiet. The doors stand open. Historians, this is your day.",
+        "Quiet outside. Walking Skin patrol the halls.",
+        "Stragglers on the plains. Travel in groups.",
+        "Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake. The Good Mood Inn is shut, and an Aquamarine quest is posted at the embassy.",
+        "All adventurers report. The fog drinks souls, and undead spill onto the plains. If it lasts five days: Kingdom Alert, a wave with five commanders. Everyone else: run."
+      ]
+    }
   },
   "gallery_exclude": [
     "Illustrations/Harry Height Ruler.png"
