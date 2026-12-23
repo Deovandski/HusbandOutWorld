@@ -1,21 +1,21 @@
-// Today's Castle Mood (reusable component, issue #464): the mood meter of Bahyum's Moody Castle, a small green wood
+// Today's Bahyum-meter (reusable component, issue #464; called Today's Castle Mood until 2026-12-23, and its files,
+// classes and addresses still are, because other sites load them): the mood meter of Bahyum's Moody Castle, a small green wood
 // sign with a black metal pointer in the bottom left corner of the page. Pressing it opens a bigger sign with today's
-// band and today's Vraki date. Made like the Time Keeper (site/js/time-keeper.js), from the lore: "a tracker is
-// updated daily with how moody the castle is", "Today's Castle Mood" (World Lore › Land › Bahyum › Moody Castle).
+// status (Good Mood, Restless, Moody, Bad Mood or Furious) and today's Vraki date. Made like the Time Keeper (site/js/time-keeper.js), from the lore: "a tracker is
+// updated daily with how moody the castle is", "Today's Bahyum-meter" (World Lore › Land › Bahyum › Moody Castle).
 //
 // The same meter for everyone, everywhere: it goes by today's UTC date turned into a Vraki date, never the reader's
 // clock or time zone, so it changes at midnight UTC. The steps (UTC date to Vraki date, then the mood) are at the top
 // of tools/castle_mood.py, which the build uses for the same numbers; /data/castle-mood.json has them as data, with
 // worked examples for checking a port.
 //
-// Usage: castle_mood_html(months, weekdays, colors=…, epoch=(2019, 1093), more=…, words=…) in tools/castle_mood.py writes
+// Usage: castle_mood_html(months, weekdays, colors=…, epoch=(2019, 1093), about=…, words=…) in tools/castle_mood.py writes
 //   <div class="castle-mood" data-castle-mood-root data-epoch="2019,1093">
 //     <button class="castle-mood__btn" aria-expanded="false" aria-controls="castle-mood-panel"> the small sign </button>
 //     <div class="castle-mood__panel" id="castle-mood-panel" role="dialog" hidden>
-//       … <div class="castle-mood__board"><h2>Today's Castle Mood</h2><svg class="castle-mood__dial">…</svg></div>
-//       <p class="castle-mood__say"><strong data-cm-name></strong> <span data-cm-level></span> <span data-cm-date></span></p>
-//       <p class="castle-mood__bad" data-cm-bad hidden>A bad mood day: the Good Mood Inn is shut.</p>   (with bad_from)
-//       <div data-cm-words hidden><span data-w="level">Band {n} of {total}</span><span data-w="date">{weekday}, {year} A.G. {month} {day}</span></div>   (a div, not a <template>: translations skip those)
+//       … <div class="castle-mood__board"><h2>Today's Bahyum-meter</h2><svg class="castle-mood__dial">…</svg></div>
+//       <p class="castle-mood__say"><a class="castle-mood__status" data-cm-name href="…" title="What each mood means"></a> <span data-cm-date></span></p>   (a <strong> without about)
+//       <div data-cm-words hidden><span data-w="date">{weekday}, {year} A.G. {month} {day}</span></div>   (a div, not a <template>: translations skip those)
 //       <ol class="castle-mood__names" hidden><li>Good Mood</li> …</ol>   (the bands' names, calmest first)
 //       <ol class="castle-mood__months" hidden><li data-days="85">Asa</li> …</ol>
 //       <ol class="castle-mood__weekdays" hidden><li>Freeday</li> …</ol>
@@ -32,6 +32,7 @@
 //
 // The files: /data/castle-mood.html, /js/castle-mood.js and /css/castle-mood.css on www.husbandoutworld.com
 // (/data/castle-mood-example.html shows it running; /data/castle-mood.<code>.html in each of the website's languages).
+// The statuses' letterings are in /fonts/castle-mood/: copy that folder too, to ../fonts/castle-mood/ from the stylesheet.
 // Only load it from a site you trust: its HTML goes into the page as it is. Options on the tag:
 //   data-place="inline"              the sign sits where the tag is, in the page's flow, not in the corner
 // A page drawn by script calls CastleMood.mountAll(container) after adding the tag, or CastleMood.load(el, url),
@@ -40,7 +41,9 @@
 // Options (data attributes on the .castle-mood):
 //   data-epoch="2019,1093"           the Earth year that lines up day by day with that Vraki year (A.G.)
 //   data-place="inline"              as above
-//   data-bad-from="4"               from this band on it's a bad mood day: the data-cm-bad line shows
+// Set by the script: data-band="1" to "5" on the .castle-mood, and data-status on the status, which picks its lettering
+//   in castle-mood.css. A status with a link goes to "#status-<n>" on that page, and any [data-cm-row="<n>"] on the page
+//   that is today's gets the class is-today and shows its [data-cm-today] (the page is build() in tools/castle_mood.py).
 // From anywhere on the page:
 //   window.CastleMood.vraki(date)    a Date (its UTC day) as {year, month, name, day, doy, weekday}
 //   window.CastleMood.mood(date)     {mood (0 calmest to 1 worst), band (1 to the number of bands), name, vraki}
@@ -49,9 +52,11 @@
 // Theme: --castle-mood-bg, --castle-mood-ink, --castle-mood-line, --castle-mood-accent, --castle-mood-muted,
 //   --castle-mood-link, --castle-mood-size (the small sign's width), --castle-mood-gap (its distance from the corner),
 //   --castle-mood-wood (the board's green), --castle-mood-paint (the letters on it). See castle-mood.css.
+// Each status's lettering uses a font from site/fonts/castle-mood/ (all SIL OFL 1.1), downloaded only when that status
+//   is on screen; without it a system font stands in.
 // Accessible: the sign is a button that says expanded or collapsed and names today's band; the panel is a labelled
 //   dialog that takes focus, closes with Escape or a press outside it and hands focus back. Reduced motion: the
-//   pointer doesn't swing, it is simply where it belongs.
+//   pointer doesn't swing, it is simply where it belongs, and its section doesn't flash.
 (function () {
   'use strict';
   var current = null;
@@ -108,11 +113,9 @@
     }
     var label = btn.getAttribute('aria-label') || '';
     var names = Array.prototype.map.call(root.querySelectorAll('.castle-mood__names li'), function (li) { return li.textContent.trim(); });
-    var badFrom = parseInt(root.getAttribute('data-bad-from') || '0', 10);
     var elName = root.querySelector('[data-cm-name]');
-    var elBad = root.querySelector('[data-cm-bad]');
-    var elLevel = root.querySelector('[data-cm-level]');
     var elDate = root.querySelector('[data-cm-date]');
+    var about = elName && elName.getAttribute('href');   // the page that explains the statuses
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var opener = null, shown = null, timer = null;
 
@@ -135,15 +138,21 @@
       Array.prototype.forEach.call(root.querySelectorAll('[data-cm-band]'), function (b) {
         b.classList.toggle('is-now', +b.getAttribute('data-cm-band') === t.band);
       });
-      var level = fill(word('level', 'Band {n} of {total}'), { n: t.band, total: bands });
       var date = fill(word('date', '{weekday}, {year} A.G. {month} {day}'),
         { weekday: t.vraki.weekday, year: t.vraki.year, month: t.vraki.name, day: t.vraki.day });
       var name = names[t.band - 1] || '';
-      if (elName) { elName.textContent = name || level; elName.hidden = false; }
-      if (elLevel) { elLevel.textContent = level; elLevel.hidden = !name; }
+      if (elName) {
+        elName.textContent = name; elName.hidden = !name;
+        elName.setAttribute('data-status', t.band);
+        if (about) elName.setAttribute('href', about + '#status-' + t.band);
+      }
+      Array.prototype.forEach.call(document.querySelectorAll('[data-cm-row]'), function (row) {   // today's row on that page
+        var now = +row.getAttribute('data-cm-row') === t.band, tag = row.querySelector('[data-cm-today]');
+        row.classList.toggle('is-today', now);
+        if (tag) tag.hidden = !now;
+      });
       if (elDate) elDate.textContent = date;
-      if (elBad) elBad.hidden = !(badFrom && t.band >= badFrom);
-      btn.setAttribute('aria-label', label + ': ' + (name ? name + ' (' + level + ')' : level));
+      btn.setAttribute('aria-label', name ? label + ': ' + name : label);
       root.setAttribute('data-band', t.band);
       shown = key;
     }
@@ -165,6 +174,7 @@
     btn.addEventListener('click', function () { if (panel.hidden) open(btn); else close(); });
     var x = panel.querySelector('.castle-mood__close');
     if (x) x.addEventListener('click', function () { close(); });
+    if (about) elName.addEventListener('click', function () { close(false); });   // already on that page: out of the way of the row it goes to
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && !panel.hidden) { e.stopPropagation(); close(); }
     });
