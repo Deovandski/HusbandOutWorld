@@ -210,7 +210,8 @@
 # **Midridge**
 
 * **Isekai History**  
-  * A village north-west of Freeish. Nothing special about it, other than being a good place for fishing enthusiasts. (See World Lore Q&A › World Map, M19.)
+  * A village north-west of Freeish. Nothing special about it, other than being a good place for fishing enthusiasts. (See World Lore Q&A › World Map, M19.)  
+  * They fish on the lakes in the transition area, the Midridge Ponds, mostly to the west of the village. (See World Lore Q&A › World Map, M33.)
 
 * ## **Food/Drink**
 

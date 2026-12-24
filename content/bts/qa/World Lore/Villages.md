@@ -71,3 +71,7 @@ Banhia, Fostwater, Jack Wood, Long Bridge, Northpoint and Togame each get one se
 
 - Midridge: a new village in the Freeish Region, in the author's words (World Lore Q&A › World Map, M19). The abridged entry says the same.
 - Cocona Island: the author added Cocona Inn, amethyst level (World Lore Q&A › Places to Sleep, Q64). The abridged entry gets the same sentence.
+
+## Midridge's fishing water (2026-12-24)
+
+From the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M33): Midridge fishes on the lakes in the transition area, mostly to the west of it. Those lakes are the Midridge Ponds (Land.md › Water Regions). The same line is in the raw notes, with its pointer.

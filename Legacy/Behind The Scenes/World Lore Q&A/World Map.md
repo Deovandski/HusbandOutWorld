@@ -60,6 +60,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M30 | A lake route from circle 35 to circle 36 over the Tolerideme Sea | Applied; the circles (324 to 328) and the count are the AI's drawing, his to rule |
 | M31 | The southern sea lanes cleaned up, the north coast lane, and sea, lake and swamp routes told apart | Applied; the new circles' spots (329 to 344) and 319's new spot are the AI's drawing, his to move |
 | M32 | City layouts: Fish Gut Triage, Forway's badge line, Gandew's #9, Triangle Hall, and the people of Aldemeri and the Lishin Ruins | Applied |
+| M33 | The road by the Moody Castle, and where Midridge fishes | Applied |
 
 ---
 
@@ -954,3 +955,19 @@ On 2026-12-24 Deovandski asked for a formal layout of every city and kingdom, fo
 - Aldemeri stays where the map has it, east of the Sanbi Kingdom. It has a population of 6,200 again, and is still marked as ruins. This replaces "Ruins, no population." (2026-12-17, Lore Consistency, #276).
 - Kingdoms.md, City.md and Land.md: a line each for Fish Gut Triage, the badge line, Triangle Hall, Aldemeri and the Lishin Ruins (villages there too, with no population given).
 - The places with no point are listed in the map file's `questions`.
+
+---
+
+## M33. The road by the Moody Castle, and where Midridge fishes
+
+Two questions left from drafting the city and village layouts (M32), GitHub issue #543. One answer to both, 2026-12-24, word for word.
+
+**Asked:** Is the black ring around the Moody Castle a wall or a road? And what water do people in Midridge fish in, since the map shows none beside it?
+> Road near moody castle. There are barriers etc put in place like a barrier, warzone protection like the north-south division in Korea. Then there's the nearby village to the east of the castle.
+>
+> Mid ridge fish on the lakes in the oasis/transition area mostly to the west of it
+
+**Applied**
+- `Land.md` › Bahyum: the village is to the east of the castle, and the road near the castle has barriers put in place as warzone protection. The map already has the village's point (1917, 362) east of the castle's (1880, 340), so nothing moved.
+- `Villages.md` › Midridge: they fish on the lakes in the transition area, mostly to the west of the village. On the map those lakes are the Midridge Ponds (F10), whose larger group is just west of the village's point (952, 1239).
+- The layout drafts in the vraki-atlas repository: the ring around the castle is a road with barriers, and Midridge has a way west to the ponds. Where each barrier stands is the AI's drawing, his to move.

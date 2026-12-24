@@ -86,3 +86,7 @@ From the author's answers saved word for word in `Legacy/Behind The Scenes/World
 ## World Map Q&A (2026-12-24, M32)
 
 From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M32, "Both true, except Aldemeri is bigger and just ruins while Lishin Ruins is around Forway"): there are villages in the Lishin Ruins too, besides the bandits. The same line is in the raw notes, with its pointer.
+
+## Moody Castle's road (2026-12-24, M33)
+
+From the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M33): the road near the Moody Castle, its barriers, and the village to the east of the castle. The same lines are in the raw notes, with their pointers.
