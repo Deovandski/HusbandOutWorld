@@ -91,6 +91,12 @@ def join(shapes_list):
         ring = [p for i, p in enumerate(ring) if (ring[i - 1][0] - p[0]) * (ring[(i + 1) % len(ring)][1] - p[1])
                 != (ring[i - 1][1] - p[1]) * (ring[(i + 1) % len(ring)][0] - p[0])]
         out.append([list(p) for p in ring])
+    # an outline runs one way and a hole in it (a lake in a forest) the other, so any way of filling a shape leaves it out
+    for i, ring in enumerate(out):
+        x, y = (ring[0][0] + ring[1][0]) / 2, (ring[0][1] + ring[1][1]) / 2
+        hole = sum(inside(x, y, [r]) for j, r in enumerate(out) if j != i) % 2 == 1
+        if (area(ring) < 0) != hole:
+            ring.reverse()
     return sorted(out, key=lambda r: -abs(area(r)))
 
 
