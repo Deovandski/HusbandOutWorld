@@ -27,6 +27,9 @@ jobs:
         run: python tools/strip_gps.py --check || echo "::warning::Some photos in Legacy/ still carry a location (GPS). Run python tools/strip_gps.py (#156)."
       - name: No oversized pictures
         run: python tools/photos_resize.py --check > /dev/null || echo "::warning::Some pictures in Legacy/ are over 2400px. Run python tools/photos_resize.py --check to list them (#156)."
+      # The city views copied from Vraki Atlas are whole, so no game gets half of one (#547).
+      - name: City views
+        run: python tools/city_views.py --check
       - run: python tools/build.py --out _site --no-images
       - name: Every link inside the website leads somewhere
         run: python tools/check_site.py _site --no-images --summary "$GITHUB_STEP_SUMMARY"

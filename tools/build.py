@@ -2990,6 +2990,8 @@ def main():
     topic_pages = {t['slug']: b.build_topic(t) for t in CFG['topics']}
     import world_map  # the World Map page and its layer map component (tools/world_map.py)
     world_map.build(b, sys.modules[__name__])
+    import city_views  # the city views and layouts from Vraki Atlas, for the games: /data/city-views/ (tools/city_views.py)
+    city_views.publish(b.out)
     import vraki_calendar  # the Vraki Calendar page and its year calendar component (tools/vraki_calendar.py)
     vraki_calendar.build(b, sys.modules[__name__])
     castle_mood.build(b, sys.modules[__name__])  # what each status of the Bahyum-meter means
