@@ -29,7 +29,7 @@
 * **Isekai History**  
   * See World Timeline.   
   * Now, a moody castle is basically all that remains after Wood People and humans destroyed/ransacked most things.  
-  * A nearby village (of the same name) exists due to the adventurer flux.
+  * A nearby village (of the same name) exists due to the adventurer flux. It is to the east of the castle. (See World Lore Q&A › World Map, M33.)
 
 * ## **Points Of Interests**
 
@@ -37,6 +37,7 @@
 
     * A massive castle in ruins that is a favorite place for adventurers, bandits, and researchers to explore. There are tons of enemies to fight, and once in a while, someone finds a new room ready for ransacking. It is almost as if the castle itself is still alive.   
     * Moody Castle is another name for Bahyum Castle. Its bandits are folded under the Wood People. (See World Lore Q&A › Factions and Danger Types, F2.)  
+    * There is a road near the castle, with barriers put in place as warzone protection, like the north-south division in Korea. (See World Lore Q&A › World Map, M33.)  
     * In the nearby village (of the same name), a tracker is updated daily with how moody the castle is. See Walking Heart Stone under Natural & Crafted Resources for more information.  
       * “Today’s Bahyum-meter”  
       * Its five bands, calmest first: Good Mood, Restless, Moody, Bad Mood, Furious. A Bad Mood or Furious day is a bad mood day. (See World Lore Q&A › Lore Consistency, #464.)  

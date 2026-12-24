@@ -65,7 +65,7 @@ A village not too far from Forway City, where Harry and Dalila got on a wagon. I
 
 # Midridge
 
-A village north-west of Freeish. Nothing special about it, other than being a good place for fishing enthusiasts.
+A village north-west of Freeish. Nothing special about it, other than being a good place for fishing enthusiasts: they fish on the lakes in the transition area, the Midridge Ponds, mostly to the west of the village.
 
 # Minala
 
