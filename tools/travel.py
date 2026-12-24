@@ -49,10 +49,31 @@ WORDS = {
 }
 
 
-def travel_planner_html(uid, map_id, src, title=None, words=None, rules_link='', lore_link=''):
+def planner_names(data):
+    """The names in the travel data as words for the planner's markup: {key: English}. A page that is translated writes
+    them there, so its translations reach them; the ids, the numbers and the English stay in /data/travel.json."""
+    out = {}
+    for w in data['ways']:
+        out[f'way-{w["id"]}'] = w['name']
+        if w.get('water_name'):
+            out[f'water-{w["id"]}'] = w['water_name']
+            out[f'option-{w["id"]}'] = f'{w["name"]} / {w["water_name"].split(" ")[-1]}'   # "Shared Wagon / Boat"
+    out.update({f'egua-{k["id"]}': k['name'] for k in data['eguas']['kinds']})
+    out.update({f'tier-{t["id"]}': t['name'] for t in data['nights']['tiers']})
+    out.update({f'ball-{b["id"]}': b['name'] for b in data['balls']})
+    for x in data.get('crossings', []):
+        out[f'crossing-{x["id"]}'] = x['name']
+        if x.get('walk_name'):
+            out[f'walk-{x["id"]}'] = x['walk_name']
+    out.update({f'place-{p["id"]}': p['name'] for p in data['places']})
+    return out
+
+
+def travel_planner_html(uid, map_id, src, title=None, words=None, rules_link='', lore_link='', names=None):
     """The planner's form and result area. Everything the script needs is in data attributes: data-src (the travel data),
     data-map (a CSS selector for the layer map it draws on). Its words are in the markup, so the site's translations
-    reach them."""
+    reach them. names (planner_names()) does the same for the places and the ways to travel; without it the planner
+    shows the names in the travel data."""
     w = dict(WORDS, **(words or {}))
     script_words = ('circles', 'circle', 'days', 'day', 'nights', 'night', 'total', 'fares', 'escort', 'inns', 'upkeep',
                     'food_cost', 'ferry', 'stops', 'by_boat', 'by_sea', 'by_lake', 'by_swamp', 'by_land', 'main_road', 'off_road', 'km', 'edge', 'beyond',
@@ -61,6 +82,7 @@ def travel_planner_html(uid, map_id, src, title=None, words=None, rules_link='',
     # the words the script writes with, as text in the page (so the site's translations reach them), never shown
     said = ''.join(f'<span data-w="{k}">{esc(w[k])}</span>' for k in script_words)
     said += ''.join(f'<span data-w="level{n}">{esc(v)}</span>' for n, v in w['levels'].items())
+    said += ''.join(f'<span data-n="{esc(k)}">{esc(v)}</span>' for k, v in (names or {}).items())
     t = esc(title or w['title'])
     links = ''
     if rules_link or lore_link:
@@ -215,7 +237,7 @@ def build(b, m, data, levels):
     from world_map import absolute
     base = m.CFG['base_url']
     html = travel_planner_html('travel', 'world-map', '/data/travel.json', lore_link='/lore/economy/?mode=bts#cat-travel',
-                               rules_link='/data/travel.json')
+                               rules_link='/data/travel.json', names=planner_names(out))
     with open(os.path.join(b.out, 'data', 'travel-planner.html'), 'w', encoding='utf-8') as f:   # for other sites, like world-map.html
         f.write(absolute(travel_planner_html('travel', 'world-map', f'{base}/data/travel.json', lore_link='/lore/economy/?mode=bts#cat-travel',
                                              rules_link='/data/travel.json'), base) + '\n')
