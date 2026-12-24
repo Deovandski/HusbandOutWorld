@@ -139,6 +139,29 @@
    {"p": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule."},
    {"p": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games."}
   ]},
+  {"id": "city-views", "title": "City views for the games", "body": [
+   {"chart": {"title": "From the author's layout to the games", "steps": [
+    {"kind": "start", "icon": "✍️", "title": "The author edits a layout", "text": "in Vraki Atlas, his map editor"},
+    {"icon": "🎨", "title": "Vraki Atlas draws the view", "text": "or takes a picture made by hand"},
+    {"icon": "🔁", "title": "This repository looks for changes", "text": "several times a day, and keeps one pull request open", "code": ".github/workflows/city-views.yml"},
+    {"kind": "store", "icon": "🏘️", "title": "The city views", "text": "after the author merges", "code": "content/city-views/"},
+    {"kind": "decision", "title": "Who reads them?", "branches": [
+     {"label": "Sinoi the Fisherman", "steps": [{"kind": "end", "title": "The pictures, and where to walk"}]},
+     {"label": "The Lenders of Vraki", "steps": [{"kind": "end", "title": "The layouts, to draw its own towns"}]},
+     {"label": "Vraki West March", "steps": [{"kind": "end", "title": "The views, for adventures at the table"}]}]}]}},
+   {"sheet": [
+    ["Made in", "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>: the layouts in <code translate=\"no\">drafts/layouts/</code>, the finished views in <code translate=\"no\">views/</code>"],
+    ["Kept in", "<code translate=\"no\">content/city-views/</code>, a copy nobody edits here"],
+    ["Code", "<code translate=\"no\">tools/city_views.py</code>, <code translate=\"no\">.github/workflows/city-views.yml</code>"],
+    ["Publishes", "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type"],
+    ["Saves", "Nothing"]]},
+   {"p": "A city view is a picture of a city, a kingdom or a village from above, with a data file that says where its spots, streets, lamps and ways out are. The data is the same for every type of background. Pixel art is the first type, and an oil painting of the same city could stand beside it with nothing else to change."},
+   {"p": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't."},
+   {"why": [
+    ["One source", "The author asked for one place that every game takes the cities from, so moving a market once moves it everywhere."],
+    ["Every step can be seen", "Each repository pulls with its own workflow and opens a pull request, so the author sees the pictures before they land, and no repository holds a key to another. We worked this reason out ourselves."],
+    ["Nothing foreign runs", "The workflow copies data and pictures, checks them and refuses anything else. We worked this reason out ourselves."]]}
+  ]},
   {"id": "travel", "title": "The travel planner", "body": [
    {"chart": {"title": "From here to there, with the days and the cost", "across": true, "steps": [
     {"kind": "start", "icon": "🧭", "title": "From and to", "text": "any two places on the map"},

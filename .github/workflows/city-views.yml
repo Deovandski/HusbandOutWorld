@@ -1,0 +1,75 @@
+name: City views
+
+# Brings the city views from Vraki Atlas (Deovandski/vraki-atlas) into content/city-views/ (#547): several times a day it
+# compares the two, and when Vraki Atlas has something new it opens one pull request, or updates the one already open.
+# It copies files and runs nothing from the other repository. Deovandski merges the pull request; the games read this folder.
+#
+# One-time setup: Settings > Actions > General > Workflow permissions > "Allow GitHub Actions to create and approve pull
+# requests". Without it the branch is still pushed, and the run says where to open the pull request by hand.
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write        # push the branch below
+  pull-requests: write
+  actions: write         # start the website check: a pull request opened by a workflow doesn't start it by itself
+
+concurrency:
+  group: city-views
+  cancel-in-progress: false
+
+env:
+  BRANCH: sync/city-views
+  SOURCE: Deovandski/vraki-atlas
+
+jobs:
+  sync:
+    if: github.repository == 'Deovandski/HusbandOutWorld'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Copy the newest city views
+        id: copy
+        run: |
+          git clone --quiet --depth 1 "https://github.com/$SOURCE" "$RUNNER_TEMP/atlas"
+          echo "commit=$(git -C "$RUNNER_TEMP/atlas" rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          python tools/city_views.py --atlas "$RUNNER_TEMP/atlas" | tee "$RUNNER_TEMP/said.txt"
+          git add content/city-views
+          if git diff --cached --quiet; then echo "changed=no" >> "$GITHUB_OUTPUT"; else echo "changed=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: One pull request with what changed
+        if: steps.copy.outputs.changed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ steps.copy.outputs.commit }}
+        run: |
+          # The same files are already waiting in the open pull request: leave it alone.
+          if git fetch --quiet --depth 1 origin "$BRANCH" && git diff --cached --quiet FETCH_HEAD -- content/city-views; then
+            echo "The open pull request already has these."; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --quiet -B "$BRANCH"
+          git commit --quiet -m "City views from Vraki Atlas ${COMMIT:0:7}"
+          git push --quiet --force origin "$BRANCH"
+          {
+            echo "The city views changed in Vraki Atlas: https://github.com/$SOURCE/commit/$COMMIT"
+            echo
+            echo "Look at the pictures under **Files changed**. Merging this gives them to the games."
+            echo
+            echo '```'; head -c 4000 "$RUNNER_TEMP/said.txt"; echo '```'
+            echo
+            echo "Made by \`.github/workflows/city-views.yml\`. To change a view, change it in Vraki Atlas: a new change there updates this pull request."
+          } > "$RUNNER_TEMP/body.md"
+          open=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then
+            gh pr edit "$open" --body-file "$RUNNER_TEMP/body.md"
+          elif ! gh pr create --base main --head "$BRANCH" --title "City views from Vraki Atlas" --body-file "$RUNNER_TEMP/body.md"; then
+            echo "::warning::New city views are on the branch $BRANCH, but this workflow may not open pull requests. Open it here: https://github.com/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1 and allow it under Settings > Actions > General."
+          fi
+          gh workflow run check.yml --ref "$BRANCH"
