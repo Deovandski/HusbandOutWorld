@@ -15,12 +15,12 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Fa
 | B2 | Thirty Days | Applied |
 | B3 | Paid Tusks | Applied |
 | B4 | Pearl Tax | Applied |
-| B5 | Sand Toll | Applied, its uprising's years open |
+| B5 | Sand Toll | Applied, one year open |
 | B6 | Quest Makers | Dropped |
 | B7 | Second Signature | Applied |
-| C1 | The war the alcohol tax paid for | Applied, its year open |
+| C1 | The war the alcohol tax paid for | Applied |
 | C2 | The PPs' dog tags in 1015 A.G. | Applied |
-| C3 | Perderhora's age | Open |
+| C3 | Perderhora's age, and the year of the raid | Applied |
 | C4 | The years after 1039 A.G. stay in Behind The Scenes | Applied |
 
 ---
@@ -160,9 +160,17 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Fa
 > Change it. Add lore of them trying to uprise, hold the gandew region hostage and force a separation from Forway.... But ultimately failing
 
 **Applied**
-- `Factions.md`: the new entry, with the uprising. No year is written for it yet.
+- `Factions.md`: the new entry, with the uprising.
 
-**Open:** the AI proposes 1325 to 1335 A.G. for the uprising, with the last of them guides again by 1360 A.G.
+**Asked** (2026-12-24): "Sand Toll uprising: does it run from 1325 to 1335?"
+
+**Deovandski's answer** (2026-12-24, word for word)
+> ok!
+
+**Applied**
+- `Factions.md`: Sand Toll › History.
+
+**Open:** the AI proposes that the last of them are guides again by 1360 A.G. The question he answered didn't have that year in it, so it isn't in the World Lore.
 
 ---
 
@@ -200,7 +208,13 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Fa
 **Applied**
 - `Kingdoms.md` › Tolerideme, `World Timeline.md` › The Prosperity Treaty Period, and `Factions.md` › Dry Throats.
 
-**Open:** the AI proposes that the war starts in 815 A.G.
+**Asked** (2026-12-24): "War against Bahyum: does it start in 815, with the uprising around 855?"
+
+**Deovandski's answer** (2026-12-24, word for word)
+> that tracks
+
+**Applied**
+- The two years, in the same three places.
 
 ---
 
@@ -216,7 +230,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Fa
 
 ---
 
-## C3. Perderhora's age
+## C3. Perderhora's age, and the year of the raid
 
 **Asked** (2026-12-24): "Characters gives a birth year of 769 and an age of 70 in 1039, which would mean 969. The answer matters here because the PPs freed Perderhora near Deltacross, and that raid belongs on their timeline once it has a year."
 
@@ -224,9 +238,21 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Fa
 > Okay. Make a proposal that fits, the character can be much older than the normal as it is a strange humanoid. Also make a ticket on Sinoi the game to incorporate Perderhora as a road event
 
 **Applied**
-- Nothing in the World Lore yet. The ticket is [Sinoi the Fisherman #1090](https://github.com/Deovandski/Sinoi-the-fisherman/issues/1090).
+- The ticket is [Sinoi the Fisherman #1090](https://github.com/Deovandski/Sinoi-the-fisherman/issues/1090).
 
-**Open:** the AI proposes to keep the birth year and make the age 270, which fits the 450 year lifespan in the soul energy sheet, and to put the raid in 1005 A.G.
+**Asked** (2026-12-24): "Perderhora: is 270 years old in 1039 right, with the PPs' circus raid in 1005?"
+
+**Deovandski's answer** (2026-12-24, word for word)
+> Can you check the oldest reported wozefaries?  I think that's fine as he is a weird humanoid
+
+**What the check found**
+- He had already settled the age on 2026-11-22: "He looks 70, but he is 270 instead." (`content/bts/qa/World Lore/Characters.md`, CH18). Only the raw notes still said 70.
+- Perderhora is a Buhraies, not a Wozefaries. The race sheet in `Formulas - Soul Energy.xlsx` gives Buhraies 400 to 500 years, and Perderhora's own lifespan there is 450 (Lore Consistency, #280).
+- The same sheet gives Wozefaries 50 to 150 years. The oldest one with a birth year is Yosuke Forway Wood-People-Picker, born in 959 A.G., so 80 in 1039 A.G. Gabiro Sanbi Royal, a human with Wozefaries blood born in 937 A.G., is 102.
+
+**Applied**
+- `Characters.md` › Perderhora: the age, and the year of the raid.
+- `Factions.md`: PPs › History, the raid.
 
 ---
 
