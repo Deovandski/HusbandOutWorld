@@ -212,6 +212,8 @@ def check(world, water, hab, zfile):
             bad.append(f'{z["id"]}: no region "{z["region"]}"')
         if z['hash'] not in (1, 2, 3, 4, 5) or z['nature'] not in (1, 2, 3) or z['bandits'] not in (1, 2, 3):
             bad.append(f'{z["id"]}: a level is out of range')
+        if z.get('table') not in {x['id'] for x in world['zones']}:
+            bad.append(f'{z["id"]}: no encounter table "{z.get("table")}"')
         for e in z['economy']:
             if e not in {x['id'] for x in world['economy']}:
                 bad.append(f'{z["id"]}: no economic region "{e}"')
