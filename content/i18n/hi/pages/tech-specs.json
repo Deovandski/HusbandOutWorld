@@ -23,6 +23,10 @@
   "en": "Its script and styles",
   "t": "इसकी स्क्रिप्ट और स्टाइल"
  },
+ "035131fb6608": {
+  "en": "The workflow copies data and pictures, checks them and refuses anything else. We worked this reason out ourselves.",
+  "t": "वर्कफ़्लो डेटा और तस्वीरें कॉपी करता है, उन्हें जाँचता है और बाक़ी सब ठुकरा देता है। यह वजह हमने ख़ुद निकाली है।"
+ },
  "0366b4f335f9": {
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "कहानी का कालक्रम, जन्मदिन, संसार और उपन्यास"
@@ -42,6 +46,10 @@
  "094090718404": {
   "en": "Choice: ",
   "t": "चुनाव:"
+ },
+ "0a149e6b8c25": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>: the layouts in <code translate=\"no\">drafts/layouts/</code>, the finished views in <code translate=\"no\">views/</code>",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>: लेआउट <code translate=\"no\">drafts/layouts/</code> में, तैयार दृश्य <code translate=\"no\">views/</code> में"
  },
  "0a463b4cdae6": {
   "en": "Technical specification",
@@ -87,13 +95,25 @@
   "en": "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)",
   "t": "<code translate=\"no\">Legacy/</code>, लेखक की मूल सामग्री, और <code translate=\"no\">content/</code>, सिर्फ़ वह जो Legacy में नहीं है (दिखावट के सुधार, वैकल्पिक टेक्स्ट, सारांश, पेजों का नक़्शा)"
  },
+ "138966618fd5": {
+  "en": "in Vraki Atlas, his map editor",
+  "t": "Vraki Atlas में, जो उनका नक़्शा संपादक है"
+ },
  "13a11f615f10": {
   "en": "Bad Mood or Furious",
   "t": "बुरा मूड या आगबबूला"
  },
+ "1422ec66f3ad": {
+  "en": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games.",
+  "t": "नक़्शा ऐसे ज़ोनों में बँटा है जो उसे बिना ख़ाली जगह और बिना एक-दूसरे पर चढ़े पूरा ढकते हैं, और हर परत अपनी सीमाएँ खींचने के बजाय ज़ोनों के नाम लेती है: पानी, ज़मीनी इलाक़े, जीवों के ठिकाने, गुट, अर्थव्यवस्था और ख़तरा। लेखक ने इन सबके नीचे एक ही ज़ोन-बँटवारा माँगा, ताकि एक बार खिसकाई गई सीमा हर जगह खिसके, यहाँ भी और गेमों में भी।"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "ब्राउज़र में, या ऐप की तरह इंस्टॉल करके"
+ },
+ "15edfb4da476": {
+  "en": "Made in",
+  "t": "कहाँ बनता है"
  },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
@@ -102,6 +122,10 @@
  "183a3b22852f": {
   "en": "The site can be installed on phones and computers from Settings › App. Pages always come from the server first, so a reader sees a new version on the very next visit; only styles and scripts with a version in their address are served from the saved copy first.",
   "t": "साइट को सेटिंग्स › ऐप से फ़ोन और कंप्यूटर पर इंस्टॉल किया जा सकता है। पेज हमेशा पहले सर्वर से आते हैं, इसलिए पाठक को नया संस्करण अगली ही विज़िट में दिखता है; सिर्फ़ वे स्टाइल और स्क्रिप्ट पहले सहेजी प्रति से आते हैं जिनके पते में संस्करण लिखा होता है।"
+ },
+ "186d26b5a9be": {
+  "en": "draws the layers and gives every one its zones' borders",
+  "t": "परतें बनाता है और हर परत को उसके ज़ोनों की सीमाएँ देता है"
  },
  "19b6251f5125": {
   "en": "Nothing translated twice",
@@ -150,6 +174,10 @@
  "2a6ae304bc3f": {
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
   "t": "यह वेबसाइट कैसे बनती और प्रकाशित होती है, इसके शब्द कहाँ से आते हैं, दोनों परतें, अनुवाद और खोज कैसे काम करते हैं, और मानचित्र, सफ़र योजनाकार और हर पेज के गैजेट कैसे जानते हैं कि क्या दिखाना है। हर विनिर्देश एक फ़्लोचार्ट से शुरू होता है, फिर उसकी विनिर्देश-तालिका, फिर शब्द और वजहें।"
+ },
+ "2b40f439dba1": {
+  "en": "or takes a picture made by hand",
+  "t": "या हाथ से बनी तस्वीर लेता है"
  },
  "2b59cd20728b": {
   "en": "Broken builds show before merging",
@@ -263,6 +291,10 @@
   "en": "The build",
   "t": "बिल्ड"
  },
+ "43229584fd73": {
+  "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
+  "t": "लेखक की मंज़ूरी तक लेआउट मसौदे हैं, और हर फ़ाइल बताती है कि वह क्या है। गेम मसौदे भी दिखाते हैं। इस वेबसाइट के पेज नहीं दिखाते।"
+ },
  "444413d9b07f": {
   "en": "every key listed in the privacy policy",
   "t": "हर कुंजी निजता नीति में दर्ज"
@@ -275,6 +307,10 @@
   "en": "Scope",
   "t": "दायरा"
  },
+ "4892ede94550": {
+  "en": "From the author's layout to the games",
+  "t": "लेखक के लेआउट से गेमों तक"
+ },
  "4bed336194a9": {
   "en": "Output",
   "t": "आउटपुट"
@@ -282,6 +318,10 @@
  "4c8f23bbbd6e": {
   "en": "The translation store",
   "t": "अनुवाद भंडार"
+ },
+ "4db3ea2de1d2": {
+  "en": "Each repository pulls with its own workflow and opens a pull request, so the author sees the pictures before they land, and no repository holds a key to another. We worked this reason out ourselves.",
+  "t": "हर रिपॉज़िटरी अपने वर्कफ़्लो से डेटा लेती है और pull request खोलती है, इसलिए लेखक तस्वीरें आने से पहले देख लेते हैं, और किसी रिपॉज़िटरी के पास दूसरी की चाबी नहीं होती। यह वजह हमने ख़ुद निकाली है।"
  },
  "4fa8cc860c52": {
   "en": "Tools",
@@ -335,6 +375,10 @@
   "en": "Saved keys",
   "t": "सहेजी गई कुंजियाँ"
  },
+ "56ee1a43d80d": {
+  "en": "The pictures, and where to walk",
+  "t": "तस्वीरें, और कहाँ चला जा सकता है"
+ },
  "578d35f4e3b4": {
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
   "t": "सार्वजनिक वह है जो पुराना ब्लॉग दिखाता था, साथ में हर वह प्रविष्टि जिसे लेखक ने Website Description दिया। पर्दे के पीछे उनके पूरे नोट्स जोड़ता है, स्पॉइलर समेत, और हर पेज के ऊपर वाले स्विच के पीछे रहता है। दोनों एक ही नोट के रूप हैं, कभी दो प्रतियाँ नहीं।"
@@ -354,6 +398,14 @@
  "5b75ee62a416": {
   "en": "Who reads it?",
   "t": "इसे कौन पढ़ता है?"
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5d52bb5c6495": {
+  "en": "Kept in",
+  "t": "कहाँ रखा है"
  },
  "5f9b297bc73c": {
   "en": "The calendar",
@@ -407,6 +459,10 @@
   "en": "behind the spoiler switch",
   "t": "स्पॉइलर स्विच के पीछे"
  },
+ "674450b35652": {
+  "en": "Who reads them?",
+  "t": "इन्हें कौन पढ़ता है?"
+ },
  "6754d11312ad": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman और Vraki West March अभियान सफ़र की संख्याएँ /data/travel.json से लेते हैं, इसलिए कोई भी अंतर पहले यहाँ ठीक होता है, फिर वहाँ पहुँचाया जाता है। सफ़र की जो बातें सिर्फ़ खेल में हैं, वे खेल में ही रहती हैं।"
@@ -423,9 +479,17 @@
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "अगर कोई नियम ऐसी सड़क या जगह का नाम ले जो मानचित्र की फ़ाइल में नहीं है, तो बिल्ड रुक जाता है।"
  },
+ "68ae74171b6e": {
+  "en": "Vraki Atlas draws the view",
+  "t": "Vraki Atlas दृश्य बनाता है"
+ },
  "6a29f08e06f5": {
   "en": "Saves",
   "t": "सहेजता है"
+ },
+ "6b4b8dcb8809": {
+  "en": "The views, for adventures at the table",
+  "t": "दृश्य, मेज़ पर खेले जाने वाले रोमांच के लिए"
  },
  "6d0f194d6b77": {
   "en": "Check pictures and size",
@@ -511,6 +575,10 @@
   "en": "No",
   "t": "नहीं"
  },
+ "82a914d7c9d4": {
+  "en": "City views for the games",
+  "t": "गेमों के लिए शहरों के दृश्य"
+ },
  "82d0fd3b0c49": {
   "en": "Minutes since 6am",
   "t": "सुबह 6 बजे से बीते मिनट"
@@ -530,6 +598,10 @@
  "8636deb37fc5": {
   "en": "The same for everyone",
   "t": "सबके लिए एक जैसा"
+ },
+ "86b88cb4da27": {
+  "en": "The author edits a layout",
+  "t": "लेखक लेआउट संपादित करते हैं"
  },
  "86f428c90934": {
   "en": "a static website",
@@ -571,6 +643,10 @@
   "en": "Photos keep no location",
   "t": "फ़ोटो में जगह की जानकारी नहीं रहती"
  },
+ "8e0388c0fdaa": {
+  "en": "Nothing foreign runs",
+  "t": "बाहर का कुछ नहीं चलता"
+ },
  "8ea68e94547e": {
   "en": "Abridged notes",
   "t": "संक्षिप्त नोट्स"
@@ -578,6 +654,10 @@
  "8f6061d86493": {
   "en": "From the author's notes to your screen",
   "t": "लेखक के नोट्स से तुम्हारी स्क्रीन तक"
+ },
+ "908cfd11f7e8": {
+  "en": "<code translate=\"no\">content/city-views/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/city-views/</code>, एक प्रति जिसे यहाँ कोई संपादित नहीं करता"
  },
  "90d4aad0c32e": {
   "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
@@ -602,6 +682,10 @@
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
   "t": "हर पैराग्राफ़, शीर्षक या बटन, अपनी अंग्रेज़ी के हैश से नामित"
+ },
+ "955c09cfd945": {
+  "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, factions and danger), <code translate=\"no\">content/zones.json</code> (every border), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
+  "t": "<code translate=\"no\">content/world-map.json</code> (जगहें, सड़क के घेरे, रास्ते, लेबल, गुट और ख़तरा), <code translate=\"no\">content/zones.json</code> (हर सीमा), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"
  },
  "9580fcbce0c3": {
   "en": "Plain text",
@@ -655,6 +739,10 @@
   "en": "in each language",
   "t": "हर भाषा में"
  },
+ "9e755fab4798": {
+  "en": "The layouts, to draw its own towns",
+  "t": "लेआउट, अपने क़स्बे बनाने के लिए"
+ },
  "a05fb425e0f0": {
   "en": "the switch, the language, game scores, the map's layers",
   "t": "स्विच, भाषा, खेलों के स्कोर, नक़्शे की परतें"
@@ -666,6 +754,10 @@
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "लेखक की अपनी पंक्ति और वापसी के लिंक के साथ"
+ },
+ "a42c1e928327": {
+  "en": "A city view is a picture of a city, a kingdom or a village from above, with a data file that says where its spots, streets, lamps and ways out are. The data is the same for every type of background. Pixel art is the first type, and an oil painting of the same city could stand beside it with nothing else to change.",
+  "t": "शहर का दृश्य किसी शहर, राज्य या गाँव की ऊपर से दिखती तस्वीर है, जिसके साथ एक डेटा फ़ाइल बताती है कि उसकी जगहें, सड़कें, लैंप और बाहर जाने के रास्ते कहाँ हैं। हर प्रकार की पृष्ठभूमि के लिए डेटा वही रहता है। पिक्सेल आर्ट पहला प्रकार है, और उसी शहर की ऑयल पेंटिंग बिना कुछ और बदले उसके साथ रखी जा सकती है।"
  },
  "a4a610b121ca": {
   "en": "Each language",
@@ -723,6 +815,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "इसी बिल्ड के लाइव आँकड़े चाहिए (कमिट, पेजों की गिनती, अनुवाद की प्रगति, तुम्हारे ब्राउज़र का ब्योरा)? वे <a href=\"/debug/\">तकनीकी आँकड़े</a> में हैं। यह पेज \"क्यों\" बताता है। वह \"क्या\" बताता है।"
  },
+ "b5d8f3c9296e": {
+  "en": "after the author merges",
+  "t": "लेखक के मर्ज करने के बाद"
+ },
  "b61bd9acfee4": {
   "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
   "t": "कैलेंडर में कुछ भी हाथ से नहीं लिखा जाता: बिल्ड हर बार हर तारीख़ जमा करता है। महीने, उनकी लंबाई और हफ़्ते के दिन World Calendar स्प्रेडशीट से आते हैं, वही शीट जिससे बाह्युम-मीटर गिना जाता है।"
@@ -778,6 +874,10 @@
  "be5410b4fab4": {
   "en": "One map, three projects",
   "t": "एक नक़्शा, तीन प्रोजेक्ट"
+ },
+ "be827a7e385b": {
+  "en": "Every step can be seen",
+  "t": "हर क़दम देखा जा सकता है"
  },
  "c015c4e85c71": {
   "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
@@ -846,6 +946,10 @@
  "c9698906ef77": {
   "en": "Quick check",
   "t": "फटाफट जाँच"
+ },
+ "cca34081e1c5": {
+  "en": "several times a day, and keeps one pull request open",
+  "t": "दिन में कई बार, और एक ही pull request खुला रखती है"
  },
  "cd70703df30d": {
   "en": "AI tools",
@@ -939,9 +1043,17 @@
   "en": "gadgets other sites can use",
   "t": "गैजेट जिन्हें दूसरी साइटें इस्तेमाल कर सकती हैं"
  },
+ "dec1c07339b1": {
+  "en": "This repository looks for changes",
+  "t": "यह रिपॉज़िटरी बदलाव ढूँढती है"
+ },
  "dece89b2a8ce": {
   "en": "<code translate=\"no\">\"saves\"</code> in <code translate=\"no\">content/site.json</code>; the build stops if one isn't in the policy",
   "t": "<code translate=\"no\">content/site.json</code> में <code translate=\"no\">\"saves\"</code>; अगर कोई कुंजी नीति में नहीं है तो बिल्ड रुक जाता है"
+ },
+ "df26a7d51f12": {
+  "en": "The author asked for one place that every game takes the cities from, so moving a market once moves it everywhere.",
+  "t": "लेखक ने एक ही जगह माँगी जहाँ से हर गेम शहर ले, ताकि बाज़ार एक बार खिसकाने पर हर जगह खिसके।"
  },
  "e19e268f267b": {
   "en": "Online first, text copies offline",
@@ -1067,9 +1179,17 @@
   "en": "Online?",
   "t": "ऑनलाइन?"
  },
+ "fdbf54cd08c9": {
+  "en": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type",
+  "t": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (क्या-क्या है), <code translate=\"no\">types.json</code> (पृष्ठभूमि के प्रकार), हर जगह के लिए एक डेटा फ़ाइल और एक लेआउट, हर जगह और हर पृष्ठभूमि प्रकार के लिए एक तस्वीर"
+ },
  "fdcea16782a3": {
   "en": "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget",
   "t": "<code translate=\"no\">/data/*-example.html</code>, हर गैजेट का एक सादा पेज"
+ },
+ "fe028e5e35ba": {
+  "en": "The city views",
+  "t": "शहरों के दृश्य"
  },
  "ff80d55f8c0c": {
   "en": "Full build",

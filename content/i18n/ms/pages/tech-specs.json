@@ -23,6 +23,10 @@
   "en": "Its script and styles",
   "t": "Skrip dan gayanya"
  },
+ "035131fb6608": {
+  "en": "The workflow copies data and pictures, checks them and refuses anything else. We worked this reason out ourselves.",
+  "t": "Aliran kerja itu menyalin data dan gambar, menyemaknya dan menolak yang lain. Sebab ini kami simpulkan sendiri."
+ },
  "0366b4f335f9": {
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "Kronologi Cerita, hari lahir, lore dan novel"
@@ -42,6 +46,10 @@
  "094090718404": {
   "en": "Choice: ",
   "t": "Pilihan:"
+ },
+ "0a149e6b8c25": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>: the layouts in <code translate=\"no\">drafts/layouts/</code>, the finished views in <code translate=\"no\">views/</code>",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>: susun atur dalam <code translate=\"no\">drafts/layouts/</code>, pandangan yang siap dalam <code translate=\"no\">views/</code>"
  },
  "0a463b4cdae6": {
   "en": "Technical specification",
@@ -87,13 +95,25 @@
   "en": "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)",
   "t": "<code translate=\"no\">Legacy/</code>, karya asal penulis, dan <code translate=\"no\">content/</code>, hanya yang tiada dalam Legacy (pembetulan paparan, teks alt, ringkasan, peta halaman)"
  },
+ "138966618fd5": {
+  "en": "in Vraki Atlas, his map editor",
+  "t": "dalam Vraki Atlas, penyunting petanya"
+ },
  "13a11f615f10": {
   "en": "Bad Mood or Furious",
   "t": "Buruk Angin atau Mengamuk"
  },
+ "1422ec66f3ad": {
+  "en": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games.",
+  "t": "Peta dibahagikan kepada zon yang meliputinya tanpa ruang kosong dan tanpa pertindihan, dan setiap lapisan menamakan zon, bukannya melukis sempadan sendiri: perairan, kawasan darat, tempat tinggal makhluk, puak, ekonomi dan bahaya. Pengarang meminta satu pengezonan di bawah kesemuanya, supaya sempadan yang dialih sekali akan beralih di mana-mana, di sini dan dalam permainan."
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "dalam pelayar, atau dipasang sebagai aplikasi"
+ },
+ "15edfb4da476": {
+  "en": "Made in",
+  "t": "Dibuat dalam"
  },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
@@ -102,6 +122,10 @@
  "183a3b22852f": {
   "en": "The site can be installed on phones and computers from Settings › App. Pages always come from the server first, so a reader sees a new version on the very next visit; only styles and scripts with a version in their address are served from the saved copy first.",
   "t": "Laman ini boleh dipasang pada telefon dan komputer dari Tetapan › Aplikasi. Halaman sentiasa datang daripada pelayan dahulu, jadi pembaca melihat versi baharu pada lawatan seterusnya; hanya gaya dan skrip yang mempunyai versi dalam alamatnya dihidangkan daripada salinan simpanan dahulu."
+ },
+ "186d26b5a9be": {
+  "en": "draws the layers and gives every one its zones' borders",
+  "t": "melukis lapisan dan memberi setiap satu sempadan zon-zonnya"
  },
  "19b6251f5125": {
   "en": "Nothing translated twice",
@@ -150,6 +174,10 @@
  "2a6ae304bc3f": {
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
   "t": "Bagaimana laman web ini dibina dan diterbitkan, dari mana datangnya kata-katanya, bagaimana dua lapisan, terjemahan dan carian berfungsi, dan bagaimana peta, perancang perjalanan dan alat kecil di setiap halaman tahu apa yang perlu ditunjukkan. Setiap spesifikasi bermula dengan carta alir, kemudian helaian spesifikasinya, kemudian kata-kata dan sebabnya."
+ },
+ "2b40f439dba1": {
+  "en": "or takes a picture made by hand",
+  "t": "atau mengambil gambar buatan tangan"
  },
  "2b59cd20728b": {
   "en": "Broken builds show before merging",
@@ -263,6 +291,10 @@
   "en": "The build",
   "t": "Binaan"
  },
+ "43229584fd73": {
+  "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
+  "t": "Susun atur ialah draf sehingga pengarang meluluskannya, dan setiap fail menyatakan yang mana satu. Permainan juga memaparkan draf. Halaman laman web ini tidak."
+ },
  "444413d9b07f": {
   "en": "every key listed in the privacy policy",
   "t": "setiap kunci disenaraikan dalam dasar privasi"
@@ -275,6 +307,10 @@
   "en": "Scope",
   "t": "Skop"
  },
+ "4892ede94550": {
+  "en": "From the author's layout to the games",
+  "t": "Daripada susun atur pengarang ke permainan"
+ },
  "4bed336194a9": {
   "en": "Output",
   "t": "Output"
@@ -282,6 +318,10 @@
  "4c8f23bbbd6e": {
   "en": "The translation store",
   "t": "Stor terjemahan"
+ },
+ "4db3ea2de1d2": {
+  "en": "Each repository pulls with its own workflow and opens a pull request, so the author sees the pictures before they land, and no repository holds a key to another. We worked this reason out ourselves.",
+  "t": "Setiap repositori menarik data dengan aliran kerjanya sendiri dan membuka pull request, jadi pengarang melihat gambar sebelum ia masuk, dan tiada repositori memegang kunci repositori lain. Sebab ini kami simpulkan sendiri."
  },
  "4fa8cc860c52": {
   "en": "Tools",
@@ -335,6 +375,10 @@
   "en": "Saved keys",
   "t": "Kunci yang disimpan"
  },
+ "56ee1a43d80d": {
+  "en": "The pictures, and where to walk",
+  "t": "Gambar, dan tempat yang boleh dilalui"
+ },
  "578d35f4e3b4": {
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
   "t": "Umum ialah apa yang ditunjukkan oleh blog lama, ditambah mana-mana entri yang diberi Website Description oleh pengarang. Di Sebalik Tabir menambah nota penuhnya, dengan spoiler, dan terletak di sebalik suis di bahagian atas setiap halaman. Kedua-duanya ialah paparan bagi nota yang sama, tidak pernah dua salinan."
@@ -354,6 +398,14 @@
  "5b75ee62a416": {
   "en": "Who reads it?",
   "t": "Siapa yang membacanya?"
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5d52bb5c6495": {
+  "en": "Kept in",
+  "t": "Disimpan dalam"
  },
  "5f9b297bc73c": {
   "en": "The calendar",
@@ -407,6 +459,10 @@
   "en": "behind the spoiler switch",
   "t": "di sebalik suis spoiler"
  },
+ "674450b35652": {
+  "en": "Who reads them?",
+  "t": "Siapa yang membacanya?"
+ },
  "6754d11312ad": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman dan kempen Vraki West March mengambil angka perjalanan daripada /data/travel.json, jadi percanggahan dibetulkan di sini dahulu, kemudian dipindahkan. Perjalanan yang hanya ada dalam permainan kekal dalam permainan."
@@ -423,9 +479,17 @@
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "Binaan berhenti jika sesuatu peraturan menamakan jalan atau tempat yang tiada dalam fail peta."
  },
+ "68ae74171b6e": {
+  "en": "Vraki Atlas draws the view",
+  "t": "Vraki Atlas melukis pandangan"
+ },
  "6a29f08e06f5": {
   "en": "Saves",
   "t": "Disimpan"
+ },
+ "6b4b8dcb8809": {
+  "en": "The views, for adventures at the table",
+  "t": "Pandangan, untuk pengembaraan di meja permainan"
  },
  "6d0f194d6b77": {
   "en": "Check pictures and size",
@@ -511,6 +575,10 @@
   "en": "No",
   "t": "Tidak"
  },
+ "82a914d7c9d4": {
+  "en": "City views for the games",
+  "t": "Pandangan bandar untuk permainan"
+ },
  "82d0fd3b0c49": {
   "en": "Minutes since 6am",
   "t": "Minit sejak 6 pagi"
@@ -530,6 +598,10 @@
  "8636deb37fc5": {
   "en": "The same for everyone",
   "t": "Sama untuk semua orang"
+ },
+ "86b88cb4da27": {
+  "en": "The author edits a layout",
+  "t": "Pengarang menyunting susun atur"
  },
  "86f428c90934": {
   "en": "a static website",
@@ -571,6 +643,10 @@
   "en": "Photos keep no location",
   "t": "Foto tidak menyimpan lokasi"
  },
+ "8e0388c0fdaa": {
+  "en": "Nothing foreign runs",
+  "t": "Tiada benda asing yang dijalankan"
+ },
  "8ea68e94547e": {
   "en": "Abridged notes",
   "t": "Nota ringkas"
@@ -578,6 +654,10 @@
  "8f6061d86493": {
   "en": "From the author's notes to your screen",
   "t": "Daripada nota pengarang ke skrin anda"
+ },
+ "908cfd11f7e8": {
+  "en": "<code translate=\"no\">content/city-views/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/city-views/</code>, salinan yang tiada sesiapa menyuntingnya di sini"
  },
  "90d4aad0c32e": {
   "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
@@ -602,6 +682,10 @@
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
   "t": "setiap perenggan, tajuk atau butang, dinamakan dengan hash bahasa Inggerisnya"
+ },
+ "955c09cfd945": {
+  "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, factions and danger), <code translate=\"no\">content/zones.json</code> (every border), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
+  "t": "<code translate=\"no\">content/world-map.json</code> (tempat, bulatan jalan, laluan, label, puak dan bahaya), <code translate=\"no\">content/zones.json</code> (semua sempadan), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"
  },
  "9580fcbce0c3": {
   "en": "Plain text",
@@ -655,6 +739,10 @@
   "en": "in each language",
   "t": "dalam setiap bahasa"
  },
+ "9e755fab4798": {
+  "en": "The layouts, to draw its own towns",
+  "t": "Susun atur, untuk melukis pekannya sendiri"
+ },
  "a05fb425e0f0": {
   "en": "the switch, the language, game scores, the map's layers",
   "t": "suis, bahasa, skor permainan, lapisan peta"
@@ -666,6 +754,10 @@
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "dengan ayat pengarang sendiri dan pautan kembali"
+ },
+ "a42c1e928327": {
+  "en": "A city view is a picture of a city, a kingdom or a village from above, with a data file that says where its spots, streets, lamps and ways out are. The data is the same for every type of background. Pixel art is the first type, and an oil painting of the same city could stand beside it with nothing else to change.",
+  "t": "Pandangan bandar ialah gambar sebuah bandar, kerajaan atau kampung dari atas, dengan fail data yang menyatakan di mana letaknya tempat-tempat, jalan, lampu dan jalan keluarnya. Datanya sama bagi setiap jenis latar belakang. Seni piksel ialah jenis yang pertama, dan lukisan minyak bandar yang sama boleh berada di sebelahnya tanpa perlu mengubah apa-apa lagi."
  },
  "a4a610b121ca": {
   "en": "Each language",
@@ -723,6 +815,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "Mahu nombor langsung untuk binaan ini (commit, bilangan halaman, kemajuan terjemahan, spesifikasi pelayar anda)? Itu <a href=\"/debug/\">Statistik untuk nerd</a>. Halaman ini menerangkan sebabnya. Yang itu menerangkan apanya."
  },
+ "b5d8f3c9296e": {
+  "en": "after the author merges",
+  "t": "selepas pengarang menggabungkannya"
+ },
  "b61bd9acfee4": {
   "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
   "t": "Tiada yang ditaip ke dalam kalendar: binaan mengumpul setiap tarikh pada setiap binaan. Bulan, panjangnya dan hari dalam minggu datang daripada hamparan Kalendar Dunia, helaian yang sama yang digunakan untuk mengira Bahyum-meter."
@@ -778,6 +874,10 @@
  "be5410b4fab4": {
   "en": "One map, three projects",
   "t": "Satu peta, tiga projek"
+ },
+ "be827a7e385b": {
+  "en": "Every step can be seen",
+  "t": "Setiap langkah boleh dilihat"
  },
  "c015c4e85c71": {
   "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
@@ -846,6 +946,10 @@
  "c9698906ef77": {
   "en": "Quick check",
   "t": "Semakan pantas"
+ },
+ "cca34081e1c5": {
+  "en": "several times a day, and keeps one pull request open",
+  "t": "beberapa kali sehari, dan mengekalkan satu pull request terbuka"
  },
  "cd70703df30d": {
   "en": "AI tools",
@@ -939,9 +1043,17 @@
   "en": "gadgets other sites can use",
   "t": "alat kecil yang boleh digunakan laman lain"
  },
+ "dec1c07339b1": {
+  "en": "This repository looks for changes",
+  "t": "Repositori ini mencari perubahan"
+ },
  "dece89b2a8ce": {
   "en": "<code translate=\"no\">\"saves\"</code> in <code translate=\"no\">content/site.json</code>; the build stops if one isn't in the policy",
   "t": "<code translate=\"no\">\"saves\"</code> dalam <code translate=\"no\">content/site.json</code>; binaan berhenti jika ada yang tiada dalam dasar"
+ },
+ "df26a7d51f12": {
+  "en": "The author asked for one place that every game takes the cities from, so moving a market once moves it everywhere.",
+  "t": "Pengarang meminta satu tempat yang menjadi sumber bandar untuk semua permainan, supaya memindahkan pasar sekali akan memindahkannya di mana-mana."
  },
  "e19e268f267b": {
   "en": "Online first, text copies offline",
@@ -1067,9 +1179,17 @@
   "en": "Online?",
   "t": "Dalam talian?"
  },
+ "fdbf54cd08c9": {
+  "en": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type",
+  "t": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (apa yang ada), <code translate=\"no\">types.json</code> (jenis latar belakang), satu fail data dan satu susun atur bagi setiap tempat, satu gambar bagi setiap tempat dan jenis latar belakang"
+ },
  "fdcea16782a3": {
   "en": "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget",
   "t": "<code translate=\"no\">/data/*-example.html</code>, satu halaman kosong bagi setiap alat kecil"
+ },
+ "fe028e5e35ba": {
+  "en": "The city views",
+  "t": "Pandangan bandar"
  },
  "ff80d55f8c0c": {
   "en": "Full build",

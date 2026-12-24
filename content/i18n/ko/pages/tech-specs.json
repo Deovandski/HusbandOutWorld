@@ -23,6 +23,10 @@
   "en": "Its script and styles",
   "t": "그 스크립트와 스타일"
  },
+ "035131fb6608": {
+  "en": "The workflow copies data and pictures, checks them and refuses anything else. We worked this reason out ourselves.",
+  "t": "워크플로는 데이터와 그림을 복사해 확인하고, 그 밖의 것은 모두 거부합니다. 이 이유는 저희가 직접 짐작해 낸 것입니다."
+ },
  "0366b4f335f9": {
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "이야기 연대기, 생일, 세계관, 소설"
@@ -42,6 +46,10 @@
  "094090718404": {
   "en": "Choice: ",
   "t": "선택:"
+ },
+ "0a149e6b8c25": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>: the layouts in <code translate=\"no\">drafts/layouts/</code>, the finished views in <code translate=\"no\">views/</code>",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>: 배치도는 <code translate=\"no\">drafts/layouts/</code>, 완성된 전경은 <code translate=\"no\">views/</code>"
  },
  "0a463b4cdae6": {
   "en": "Technical specification",
@@ -87,13 +95,25 @@
   "en": "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)",
   "t": "작가의 원본인 <code translate=\"no\">Legacy/</code>, 그리고 Legacy에 없는 것만 담은 <code translate=\"no\">content/</code>(표시 수정, 대체 텍스트, 요약, 페이지 목록)"
  },
+ "138966618fd5": {
+  "en": "in Vraki Atlas, his map editor",
+  "t": "자신의 지도 편집기 Vraki Atlas에서"
+ },
  "13a11f615f10": {
   "en": "Bad Mood or Furious",
   "t": "나쁜 기분 또는 격노"
  },
+ "1422ec66f3ad": {
+  "en": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games.",
+  "t": "지도는 빈틈도 겹침도 없이 전체를 덮는 구역들로 나뉘어 있고, 모든 레이어는 자기 경계를 그리는 대신 구역 이름을 댑니다. 물, 땅 지역, 생물이 사는 곳, 세력, 경제, 위험이 그렇습니다. 작가는 그 모두의 아래에 하나의 구역 나눔을 두자고 했습니다. 경계를 한 번 옮기면 여기서든 게임에서든 어디서나 옮겨지게 하려는 것입니다."
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "브라우저에서, 또는 앱으로 설치해서"
+ },
+ "15edfb4da476": {
+  "en": "Made in",
+  "t": "만드는 곳"
  },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
@@ -102,6 +122,10 @@
  "183a3b22852f": {
   "en": "The site can be installed on phones and computers from Settings › App. Pages always come from the server first, so a reader sees a new version on the very next visit; only styles and scripts with a version in their address are served from the saved copy first.",
   "t": "설정 › 앱에서 사이트를 휴대폰과 컴퓨터에 설치할 수 있습니다. 페이지는 항상 서버에서 먼저 오므로 바로 다음 방문에 새 버전이 보입니다. 주소에 버전이 붙은 스타일과 스크립트만 저장된 사본을 먼저 씁니다."
+ },
+ "186d26b5a9be": {
+  "en": "draws the layers and gives every one its zones' borders",
+  "t": "레이어를 그리고 각 레이어에 해당 구역의 경계를 줍니다"
  },
  "19b6251f5125": {
   "en": "Nothing translated twice",
@@ -150,6 +174,10 @@
  "2a6ae304bc3f": {
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
   "t": "이 웹사이트가 어떻게 만들어지고 게시되는지, 글이 어디서 오는지, 두 층과 번역과 검색이 어떻게 작동하는지, 그리고 지도와 여행 플래너와 모든 페이지의 장치가 무엇을 보여 줄지 어떻게 아는지. 각 명세는 흐름도로 시작하고, 이어서 명세표, 그다음 설명과 이유가 나옵니다."
+ },
+ "2b40f439dba1": {
+  "en": "or takes a picture made by hand",
+  "t": "또는 손으로 만든 그림을 쓴다"
  },
  "2b59cd20728b": {
   "en": "Broken builds show before merging",
@@ -263,6 +291,10 @@
   "en": "The build",
   "t": "빌드"
  },
+ "43229584fd73": {
+  "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
+  "t": "배치도는 작가가 승인할 때까지 초안이며, 파일마다 어느 쪽인지 적혀 있습니다. 게임은 초안도 보여 줍니다. 이 웹사이트의 페이지는 그러지 않습니다."
+ },
  "444413d9b07f": {
   "en": "every key listed in the privacy policy",
   "t": "모든 키는 개인정보 처리방침에 나와 있습니다"
@@ -275,6 +307,10 @@
   "en": "Scope",
   "t": "범위"
  },
+ "4892ede94550": {
+  "en": "From the author's layout to the games",
+  "t": "작가의 배치도에서 게임까지"
+ },
  "4bed336194a9": {
   "en": "Output",
   "t": "출력"
@@ -282,6 +318,10 @@
  "4c8f23bbbd6e": {
   "en": "The translation store",
   "t": "번역 저장소"
+ },
+ "4db3ea2de1d2": {
+  "en": "Each repository pulls with its own workflow and opens a pull request, so the author sees the pictures before they land, and no repository holds a key to another. We worked this reason out ourselves.",
+  "t": "각 저장소는 자기 워크플로로 가져와서 풀 리퀘스트를 엽니다. 그래서 작가는 그림이 들어오기 전에 볼 수 있고, 어떤 저장소도 다른 저장소의 열쇠를 갖지 않습니다. 이 이유는 저희가 직접 짐작해 낸 것입니다."
  },
  "4fa8cc860c52": {
   "en": "Tools",
@@ -335,6 +375,10 @@
   "en": "Saved keys",
   "t": "저장된 키"
  },
+ "56ee1a43d80d": {
+  "en": "The pictures, and where to walk",
+  "t": "그림, 그리고 걸을 수 있는 곳"
+ },
  "578d35f4e3b4": {
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
   "t": "공개는 옛 블로그가 보여 주던 것에, 작가가 Website Description을 붙인 항목을 더한 것입니다. 비하인드는 스포일러를 포함한 그의 전체 노트를 더하며, 모든 페이지 맨 위의 스위치 뒤에 있습니다. 둘 다 같은 노트의 보기일 뿐, 두 개의 사본이 아닙니다."
@@ -354,6 +398,14 @@
  "5b75ee62a416": {
   "en": "Who reads it?",
   "t": "누가 읽나요?"
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5d52bb5c6495": {
+  "en": "Kept in",
+  "t": "보관하는 곳"
  },
  "5f9b297bc73c": {
   "en": "The calendar",
@@ -407,6 +459,10 @@
   "en": "behind the spoiler switch",
   "t": "스포일러 스위치 뒤에"
  },
+ "674450b35652": {
+  "en": "Who reads them?",
+  "t": "누가 읽나?"
+ },
  "6754d11312ad": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman과 브라키 웨스트 마치 캠페인은 여행 숫자를 /data/travel.json에서 가져오므로, 어긋나는 것은 먼저 여기서 고친 다음 옮깁니다. 게임에만 있는 여행 요소는 게임에 남습니다."
@@ -423,9 +479,17 @@
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "규칙이 지도 파일에 없는 길이나 장소를 말하면 빌드가 멈춥니다."
  },
+ "68ae74171b6e": {
+  "en": "Vraki Atlas draws the view",
+  "t": "Vraki Atlas가 전경을 그린다"
+ },
  "6a29f08e06f5": {
   "en": "Saves",
   "t": "저장하는 것"
+ },
+ "6b4b8dcb8809": {
+  "en": "The views, for adventures at the table",
+  "t": "전경. 테이블 위의 모험을 위해"
  },
  "6d0f194d6b77": {
   "en": "Check pictures and size",
@@ -511,6 +575,10 @@
   "en": "No",
   "t": "아니요"
  },
+ "82a914d7c9d4": {
+  "en": "City views for the games",
+  "t": "게임용 도시 전경"
+ },
  "82d0fd3b0c49": {
   "en": "Minutes since 6am",
   "t": "오전 6시부터 지난 분"
@@ -530,6 +598,10 @@
  "8636deb37fc5": {
   "en": "The same for everyone",
   "t": "모두에게 같음"
+ },
+ "86b88cb4da27": {
+  "en": "The author edits a layout",
+  "t": "작가가 배치도를 고친다"
  },
  "86f428c90934": {
   "en": "a static website",
@@ -571,6 +643,10 @@
   "en": "Photos keep no location",
   "t": "사진에는 위치가 남지 않는다"
  },
+ "8e0388c0fdaa": {
+  "en": "Nothing foreign runs",
+  "t": "외부의 것은 아무것도 실행되지 않는다"
+ },
  "8ea68e94547e": {
   "en": "Abridged notes",
   "t": "축약한 메모"
@@ -578,6 +654,10 @@
  "8f6061d86493": {
   "en": "From the author's notes to your screen",
   "t": "작가의 노트에서 여러분의 화면까지"
+ },
+ "908cfd11f7e8": {
+  "en": "<code translate=\"no\">content/city-views/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/city-views/</code>, 여기서는 아무도 고치지 않는 사본"
  },
  "90d4aad0c32e": {
   "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
@@ -602,6 +682,10 @@
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
   "t": "문단, 제목, 버튼 하나하나가 그 영어의 해시로 이름 붙습니다"
+ },
+ "955c09cfd945": {
+  "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, factions and danger), <code translate=\"no\">content/zones.json</code> (every border), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
+  "t": "<code translate=\"no\">content/world-map.json</code>(장소, 길의 서클, 경로, 이름표, 세력, 위험), <code translate=\"no\">content/zones.json</code>(모든 경계), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"
  },
  "9580fcbce0c3": {
   "en": "Plain text",
@@ -655,6 +739,10 @@
   "en": "in each language",
   "t": "언어마다"
  },
+ "9e755fab4798": {
+  "en": "The layouts, to draw its own towns",
+  "t": "배치도. 자기 마을을 그리는 데 쓴다"
+ },
  "a05fb425e0f0": {
   "en": "the switch, the language, game scores, the map's layers",
   "t": "스위치, 언어, 게임 점수, 지도의 레이어"
@@ -666,6 +754,10 @@
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "작가 자신의 문장과 돌아가는 링크와 함께"
+ },
+ "a42c1e928327": {
+  "en": "A city view is a picture of a city, a kingdom or a village from above, with a data file that says where its spots, streets, lamps and ways out are. The data is the same for every type of background. Pixel art is the first type, and an oil painting of the same city could stand beside it with nothing else to change.",
+  "t": "도시 전경은 도시나 왕국, 마을을 위에서 본 그림으로, 장소와 거리, 등불, 나가는 길이 어디 있는지 알려 주는 데이터 파일이 딸려 있습니다. 데이터는 배경 종류가 달라도 똑같습니다. 픽셀 아트가 첫 번째 종류이고, 같은 도시의 유화를 나란히 두더라도 다른 것은 바꿀 필요가 없습니다."
  },
  "a4a610b121ca": {
   "en": "Each language",
@@ -723,6 +815,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "바로 이 빌드의 실시간 숫자(커밋, 페이지 수, 번역 진행률, 내 브라우저 사양)가 궁금한가요? 그건 <a href=\"/debug/\">전문가용 통계</a>에 있습니다. 이 페이지는 ‘왜’를, 그 페이지는 ‘무엇’을 다룹니다."
  },
+ "b5d8f3c9296e": {
+  "en": "after the author merges",
+  "t": "작가가 병합한 뒤"
+ },
  "b61bd9acfee4": {
   "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
   "t": "달력에 직접 입력하는 것은 없습니다. 빌드할 때마다 빌드가 모든 날짜를 모읍니다. 달, 달의 길이, 요일은 세계 달력 스프레드시트에서 오는데, 바흄 미터가 셈에 쓰는 바로 그 시트입니다."
@@ -778,6 +874,10 @@
  "be5410b4fab4": {
   "en": "One map, three projects",
   "t": "지도 하나, 프로젝트 셋"
+ },
+ "be827a7e385b": {
+  "en": "Every step can be seen",
+  "t": "모든 단계가 보인다"
  },
  "c015c4e85c71": {
   "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
@@ -846,6 +946,10 @@
  "c9698906ef77": {
   "en": "Quick check",
   "t": "빠른 확인"
+ },
+ "cca34081e1c5": {
+  "en": "several times a day, and keeps one pull request open",
+  "t": "하루에 여러 번, 풀 리퀘스트는 하나만 열어 둔다"
  },
  "cd70703df30d": {
   "en": "AI tools",
@@ -939,9 +1043,17 @@
   "en": "gadgets other sites can use",
   "t": "다른 사이트가 쓸 수 있는 장치"
  },
+ "dec1c07339b1": {
+  "en": "This repository looks for changes",
+  "t": "이 저장소가 바뀐 것을 찾는다"
+ },
  "dece89b2a8ce": {
   "en": "<code translate=\"no\">\"saves\"</code> in <code translate=\"no\">content/site.json</code>; the build stops if one isn't in the policy",
   "t": "<code translate=\"no\">content/site.json</code>의 <code translate=\"no\">\"saves\"</code>. 방침에 없는 것이 있으면 빌드가 멈춥니다"
+ },
+ "df26a7d51f12": {
+  "en": "The author asked for one place that every game takes the cities from, so moving a market once moves it everywhere.",
+  "t": "작가는 모든 게임이 도시를 가져오는 곳이 하나이기를 바랐습니다. 시장을 한 번 옮기면 어디서나 옮겨지게 하려는 것입니다."
  },
  "e19e268f267b": {
   "en": "Online first, text copies offline",
@@ -1067,9 +1179,17 @@
   "en": "Online?",
   "t": "온라인인가?"
  },
+ "fdbf54cd08c9": {
+  "en": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type",
+  "t": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code>(무엇이 있는지), <code translate=\"no\">types.json</code>(배경 종류), 장소마다 데이터 파일 하나와 배치도 하나, 장소와 배경 종류마다 그림 하나"
+ },
  "fdcea16782a3": {
   "en": "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget",
   "t": "<code translate=\"no\">/data/*-example.html</code>, 장치마다 꾸밈없는 페이지 하나"
+ },
+ "fe028e5e35ba": {
+  "en": "The city views",
+  "t": "도시 전경"
  },
  "ff80d55f8c0c": {
   "en": "Full build",
