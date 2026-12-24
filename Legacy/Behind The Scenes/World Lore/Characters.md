@@ -3555,10 +3555,10 @@
       * At this point he began to be spotted by the Endlessfog locals as the “hole guy” or “weird hands holey” as he would be spotted in caverns and other holes with his back, or lower extremities poking out of the hole.  
     * A exotic Forway farmer (Manhia) wanted to resurrect those recipes he so much craved, and he sought out the family, only to find Perderhora was the last remaining thing. Trying it nicely did not work, so he instead captured him and brought to Gabiro (because he shared some interest with Gabiro’s soul search and became friends with him through letters.) Gabiro performed all kinds of experiments on him to “fix” his soul, only made it worse and now he is unable to talk. At least he did gain further interfaces and grew in power.  
     * The exotic farmer guy (Manhia)  then instead decided to parade Perderhora on freakshows after forcing him to get a badge and sign a contract (of which some have raised saying it’s not legal.)  
-    * During one of those transports passing close to Deltacross, some of the PPs faction members pounced on it, and freed all the freak show members. During it, Perderhora escaped, and to this day has never been seen again. (See World Lore Q&A › Factions and Danger Types, F14.)  
+    * During one of those transports passing close to Deltacross, in 1005 A.G., some of the PPs faction members pounced on it, and freed all the freak show members. During it, Perderhora escaped, and to this day has never been seen again. (See World Lore Q&A › Factions and Danger Types, F14, and Faction History, C3.)  
 * **Stats**  
   * **Book ? (Arc 2 inset)**  
-    * **Age**: 70 (against 1039 A.G)  
+    * **Age**: 270 in 1039 A.G. He looks 70. (See World Lore Q&A › Faction History, C3.)  
     * **Height**: 150cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: 35kg  
 * **Soul Energy Capabilities**  

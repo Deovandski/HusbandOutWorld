@@ -48,6 +48,7 @@ The PPs, once Pussy Power, went through a rebranding, a mix of politics and dram
 
 - 955 A.G.: women’s guilds band together. The Blue Wozens’ road is a reason to.
 - 1000 A.G.: their peak as Pussy Power, with 273 members.
+- 1005 A.G.: they free the freak show near Deltacross, [Perderhora](/lore/characters/#perderhora-endlessfog) included.
 - Around 1010 A.G.: the infighting and the new name.
 - Around 1080 A.G.: the last subgroup gives up.
 - Around 1210 A.G.: women’s guilds band together again, with a second peak around 1250 A.G.

@@ -174,7 +174,7 @@
 
 * **Isekai History**  
   * Brewers against the alcohol tax. They end because they win. (See World Lore Q&A › Faction History, A2.)  
-  * The tax paid for a war against Bahyum, during one of its biggest “Furious” moods. (See World Lore Q&A › Faction History, C1.)  
+  * The tax paid for a war against Bahyum, from 815 A.G., during one of its biggest “Furious” moods. The uprising came around 855 A.G. (See World Lore Q&A › Faction History, C1.)  
   * Comes from: The uprising that set up Tolerideme’s two Leaders.  
 * **History**  
   * 815 to 866 A.G.  
@@ -355,6 +355,7 @@
 * **History**  
   * 955 A.G.: women’s guilds band together. The Blue Wozens’ road is a reason to.  
   * 1000 A.G.: their peak as Pussy Power, with 273 members.  
+  * 1005 A.G.: they free the freak show near Deltacross, Perderhora included. (See World Lore Q&A › Faction History, C3.)  
   * Around 1010 A.G.: the infighting and the new name.  
   * Around 1080 A.G.: the last subgroup gives up.  
   * Around 1210 A.G.: women’s guilds band together again, with a second peak around 1250 A.G.  
@@ -431,6 +432,7 @@
   * Comes from: The seven towers on the desert roads, and the Wozefaries hunted there.  
 * **History**  
   * From 1140 A.G.  
+  * 1325 to 1335 A.G.: the uprising, which fails. (See World Lore Q&A › Faction History, B5.)  
 * **Area of operation**  
   * The Gandew desert and Sundeath.  
 
