@@ -59,6 +59,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M29 | The desert's edge, and the Cliffbay roads confirmed | Applied |
 | M30 | A lake route from circle 35 to circle 36 over the Tolerideme Sea | Applied; the circles (324 to 328) and the count are the AI's drawing, his to rule |
 | M31 | The southern sea lanes cleaned up, the north coast lane, and sea, lake and swamp routes told apart | Applied; the new circles' spots (329 to 344) and 319's new spot are the AI's drawing, his to move |
+| M32 | City layouts: Fish Gut Triage, Forway's badge line, Gandew's #9, Triangle Hall and Aldemeri's people | Applied; where Aldemeri's ruins are is to confirm |
 
 ---
 
@@ -915,3 +916,37 @@ and right after:
 - Each road's "On the map" words say where it turns deep green: Sanbi to Cruro, Waterfall to Cruro, Cruro to Tastyleaf and Tastyleaf to Hifuna.
 - The travel planner says "through the swamps" for those circles.
 
+---
+
+## M32. City layouts: Fish Gut Triage, Forway's badge line, Gandew's #9, Triangle Hall and Aldemeri's people
+
+On 2026-12-24 Deovandski asked for a formal layout of every city and kingdom, for the website and an upcoming game. Drafting them from his tracking map (World Map Metadata.png) raised these questions. His answers are of 2026-12-24, word for word.
+
+**Asked:** Is Fish Gut Triage in Sanbi's east or west? (His picture in Kingdoms.md marks it in the east, where the shore roads merge. The map had it in the west, the AI's first pass of M18. Vol 1 also puts the slum in the east.)
+> Since the novel put it on the east, then place it on the east side for now..
+
+**Asked:** Which ring of Forway is the badge line?
+> Middle line, like the a halfway circle.
+
+**Asked:** Which Gandew place is number 9? (Tough Hammer and Randy's Payupfront both had that number.)
+> Randy’s Payupfront
+
+**Asked:** Are Triangle Central and Triangle Hall the same building?
+> Yes. Unless World Lore says otherwise
+
+(It doesn't: City.md calls Triangle Central "the central building behind Triangle City", and keeps the original triangle in the Triangle Hall.)
+
+**Asked:** Where do the places go that the lore names but the map has no point for?
+> All those names that you have no idea where to put, is going to be things that I have to place on this new website we're gonna build to help with this.
+
+**Asked:** The tracking map writes "pop 6,200" beside the Aldemeri ruins, but the map file has them as ruins with no population. Do 6,200 people live around the ruins today, as bandits, Cruros and small villages?
+> Correct. Basically, on the outskirts of Forway there's ruins that are called aldemeri ruins and within that there's going to be villages, etc. And that's where the population estimation comes from. Also because there's bandits etc. so that's actually something we should take into account.
+
+**Applied**
+- `content/world-map.json`: Fish Gut Triage moves from (2400, 970) to (2479, 971), on the dot of his own picture, and Fish Gut Hostel beside it, from (2394, 964) to (2483, 975). On the Sanbi city map they are at (1514, 524) and (1562, 566). The hostel's spot is the AI's, his to move.
+- Gandew's #9 on the map is Randy's Payupfront. Tough Hammer has no number and no point until he places it; its heading in Kingdoms.md loses the "(#9)".
+- Aldemeri has a population of 6,200 again, and is still marked as ruins. This replaces "Ruins, no population." (2026-12-17, Lore Consistency, #276).
+- Kingdoms.md, City.md and Land.md: a line each for Fish Gut Triage, the badge line, Triangle Hall and Aldemeri.
+- The places with no point are listed in the map file's `questions`.
+
+**To confirm:** he describes the Aldemeri ruins as on the outskirts of Forway. The map and Land.md have Aldemeri east of the Sanbi Kingdom, and the ruins on Forway's edge are the Lishin Ruins. Aldemeri stays where the map has it until he says otherwise.

@@ -2,6 +2,7 @@
 
 * **Isekai History**  
   * Not much is left after the fall of Aldemeri. Some bandits and Cruros live around these planes alongside some small villages that use the fertile lands.  
+  * There are villages and bandits within the Aldemeri ruins, about 6,200 people in all. (See World Lore Q&A › World Map, M32.)  
   * Aldemeri's bandits are folded under the Beer Balls. (See World Lore Q&A › Factions and Danger Types, F8.)  
   * Previously, it was one of the largest livestocks, and farms around, but the land overtook what was left.
 

@@ -634,7 +634,7 @@ Only humans may live in the city; any other species must wear a triangle amulet 
 
 #### Points of interest
 
-- **Triangle Central:** the central building behind Triangle City.
+- **Triangle Central:** the central building behind Triangle City, also called the Triangle Hall.
 - **Cleansing Fountain:** where people go for public enemas: they touch their butt to the fountain, and it cleans them out.
 - **Third Corner Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). Belongs to one of the royal guilds. Nothing special, other than being a popular place.
 - **Same Hour Inn:** a place to sleep at amethyst level (average lodging). Everything is synced for guests. It's a tradition of sorts: you don't have to follow it, but some go out of their way to visit because of the novelty.
