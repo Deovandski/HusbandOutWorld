@@ -426,7 +426,7 @@ A collar of stones gathered from the bottom of the sea is put around the person'
 
 # Tolerideme (Toleridemian)
 
-The land was incredibly fertile, but human technology couldn't make the most of it until the three sisters came along and revolutionized farming with Soul Energy and fish meal mixed with human poop. Over time an oligarchy formed, and it taxed alcohol to fund the war, until an uprising broke out. After the revolution, power was split between two people: the Farm Leader and the Alcohol Leader. When a leader dies, a castle party is held for the elite to say goodbye and appoint a new one. The courtroom scientist, a person appointed by Forway City, assists the pair and keeps them in check on the Prosperity Treaty.
+The land was incredibly fertile, but human technology couldn't make the most of it until the three sisters came along and revolutionized farming with Soul Energy and fish meal mixed with human poop. Over time an oligarchy formed, and it taxed alcohol to fund the war (a war against Bahyum, during one of its biggest “Furious” moods), until an uprising broke out. After the revolution, power was split between two people: the Farm Leader and the Alcohol Leader. When a leader dies, a castle party is held for the elite to say goodbye and appoint a new one. The courtroom scientist, a person appointed by Forway City, assists the pair and keeps them in check on the Prosperity Treaty.
 
 #### Royalty and politics
 

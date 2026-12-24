@@ -14,6 +14,13 @@ Laura Forway White-Bell's faction (see Characters). Red Winga has a strong sense
 
 **Upkeep:** upper-class by design. That's how Laura attracts high-interest clients and extracts information to sell on the black market or hold as blackmail. A sick worker is healed and put back to work. Hired mercenaries aren't members and don't wear the choker; they carry a metallic square badge stamped with Red Winga.
 
+**History:**
+
+- 900 A.G.: started by courtesans in Forway, before Laura was born.
+- 1030 A.G. to today: their peak, under Laura.
+- Around 1045 A.G.: taken down.
+- 1125 A.G.: gone, after a few loyal houses kept the name.
+
 **Area of operation:** in Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. Their entertainment houses are centered around Forway, serving an upscale clientele and gathering information on targets. Their proxies are often side businesses that agents deal with. On the map they're a presence in the cities and kingdoms: heavy in Forway and Flatland, medium in Freeish and Deltacross, some in Sanbi and the other cities, little in Endlessfog, barely any in Tastyleaf, and none in Gandew, Fuhrair, Cruro or Ganyrami.
 
 **Recruitment:** they "recruit" Wozefaries by acquiring them in the desert before the Flatland people do, or pick young humans who are hired by a proxy of their own will. They're raised inside the proxy's business (brothels, flower shops, etc.), and when they come of age, Laura gives them contracts to sign. Then the proxy and the Madam decide whether each becomes an Agent or an Entertainer, depending on how much they trust them and whether they'd fit Laura's other "business" endeavors. All agents are raised through the proxies, and anyone who disobeys the proxy or Laura is forced into "entertainment" and dirty jobs. Young people are lured in by all kinds of promises, especially a richer life. After working very loyally as an entertainer, someone might be promoted to proxy; some agents become proxies too.
@@ -37,6 +44,15 @@ The PPs, once Pussy Power, went through a rebranding, a mix of politics and dram
 
 ![][image2]
 
+**History:**
+
+- 955 A.G.: women’s guilds band together. The Blue Wozens’ road is a reason to.
+- 1000 A.G.: their peak as Pussy Power, with 273 members.
+- Around 1010 A.G.: the infighting and the new name.
+- Around 1080 A.G.: the last subgroup gives up.
+- Around 1210 A.G.: women’s guilds band together again, with a second peak around 1250 A.G.
+- 1390 A.G.: still there.
+
 **Area of operation:** decentralized. On the map, wherever Black Magina, the Blue Wozens, Hidden Soreno, the Triangle Lovers and the Wood People are, and from Forway to Flatland.
 
 **Recruitment:** woman to woman.
@@ -48,6 +64,15 @@ The PPs, once Pussy Power, went through a rebranding, a mix of politics and dram
 # Black Magina
 
 Magina (a drug that's smoked) is how they got into the black market business; they then expanded naturally into banned nari gels to diversify, and they're the best-known faction behind Mind Enabler, which Forway banned. They're criminals, but they're not stupid. They rose to "success" by never killing anyone: all their attacks are carried out with nari gels, using Magina to put everyone to sleep. They hold firmly to never killing anyone, no matter how problematic the person is. They run on a franchise model, to keep a constant supply and stop other gangs from supplying Magina.
+
+**History:**
+
+- 880 A.G.: one farm near Freeish. Growth is slow because they never fight.
+- Around 920 A.G.: the franchise model.
+- 990 A.G. to today: their peak.
+- After the novels: they lose the farm south of Forway.
+- Around 1110 A.G.: a second peak.
+- 1195 A.G.: gone, broke after Forway starts growing Magina as medicine.
 
 **Area of operation:** the Freeish outskirts. On the map, a band of woods from Freeish to Forway, hugging the mountains west of Forway down to the shores by the river, and reaching half-way towards Sanbi.
 
@@ -61,6 +86,14 @@ Magina (a drug that's smoked) is how they got into the black market business; th
 
 Once a famous guild of Wood People killers, it fell apart when some bad Wood Yabuca (apples) joined and steered it into banditry. Adventurers went after their heads, and they now seem disbanded, though some say otherwise. They act like the Blue Wozens but blame the Wood People instead, and their motive is simply easy money, not revenge. They often harass villagers for protection money against the Wood People, or deliberately set the Wood People on the village to attack it mindlessly. The name is ironic on purpose: a guild of Wood People killers that now lives off the Wood People.
 
+**History:**
+
+- 760 A.G.: an honest guild, started when Tolerideme’s new farms push into the trees.
+- 830 A.G.: their peak as an honest guild.
+- 905 A.G.: the turn to banditry, with their peak as bandits around 960 A.G.
+- 975 A.G.: hunted by adventurers, and seemingly gone by 1000 A.G.
+- 1085 A.G.: the last of them walk into Bahyum Castle on a bad mood day.
+
 **Area of operation:** mostly Tolerideme to Forway. On the map, from Tolerideme reaching into Forway, plus Bahyum Castle, whose bandits are folded under them.
 
 **Recruitment:** bandit-to-bandit word of mouth.
@@ -72,6 +105,13 @@ Once a famous guild of Wood People killers, it fell apart when some bad Wood Yab
 # Bagarisa Brothers
 
 Brothers who lost their families to bandits from another faction and became vigilantes. Their belief in "guilty until proven innocent" goes against Forway Law, so they're always on the run.
+
+**History:**
+
+- 1005 A.G.: started by the two brothers.
+- 1025 A.G. to today: their peak, with their widest ground around 1055 A.G.
+- Around 1080 A.G.: the brothers die, and nobody agrees on who judges next. What is left turns into the Paid Tusks.
+- 1185 A.G.: gone.
 
 **Area of operation:** all over, seeking out injustices and solving them with their bare fists. On the map, the whole south, Sundeath included, and into Forway.
 
@@ -85,6 +125,14 @@ Brothers who lost their families to bandits from another faction and became vigi
 
 Three small bandit groups in Triangle City joined forces to control the city from the shadows, which worked, given the city's shady past. They're few compared to the city's size, but they work hand in hand with city officials to keep as tight a grip as possible on people's opinions and actions.
 
+**History:**
+
+- Before 680 A.G.: three small bandit groups in Triangle City, merging into one.
+- 680 to 695 A.G.: their peak, reaching out over the island while they resist the embassy.
+- 705 A.G.: with the special deal signed, they are back to the city only, and steady from there.
+- Around 1190 A.G.: they take over the island’s villages.
+- 1390 A.G.: still there, same place, same size.
+
 **Area of operation:** Triangle City. On the map, Triangle City's underbelly.
 
 **Recruitment:** bandit to bandit, or exceptionally well-behaved citizens.
@@ -96,6 +144,15 @@ Three small bandit groups in Triangle City joined forces to control the city fro
 # Fallen Tree
 
 Ex-adventurers who fell from grace after growing fed up with the Adventurer's guild's predatory revival fees. They turned to banditry, targeting Forway treasuries specifically. Most of their attempts so far were uncovered or fought off, and the ex-adventurers who were caught were tortured in hidden places. The rest are on the run, surviving day to day by targeting Forway guards and any small Forway fish they can sink their teeth into.
+
+**History:**
+
+- 975 A.G.: started, in Totame.
+- 995 to 1005 A.G.: their peak, the three nari stone caches.
+- Around 1008 A.G.: Totame falls, and they are on the run from here.
+- 1058 A.G.: the first group is gone.
+- Around 1160 A.G.: another Fallen Tree sprouts by Tastyleaf, when revival fees go up.
+- 1215 A.G.: gone, pardoned.
 
 **Area of operation:** on the run. Their old HQ was Totame, until Forway took it over, and they're still a presence in the Tolerideme region and Tastyleaf.
 
@@ -109,6 +166,13 @@ Ex-adventurers who fell from grace after growing fed up with the Adventurer's gu
 
 A group of fat men who turned to banditry for extra beer money. They were mocked and brought to justice on their first heist. Other bandit groups now use the name to move around more easily, using the joke as cover for their conversations and plans, while officials are still trying to work out how many impersonating groups there are and how they differ.
 
+**History:**
+
+- 965 A.G.: the one failed heist.
+- 1010 A.G. to today: their peak, once the joke has had time to spread.
+- 1130 A.G.: half the bandits alive use the name.
+- 1240 A.G.: gone, after a Tolerideme brewery buys the name.
+
 **Area of operation:** local, depending on the impersonating group. On the map, as Beer Balls (and alike): the Deltacross trails, the Ganyrami ruins, the Aldemeri plains down the paths to the upper part of Triangle's island (not into Triangle City), the sea routes from the island to Endlessfog, and Tastyleaf. Nothing in Cruro.
 
 **Recruitment:** bandit to bandit, or bars.
@@ -120,6 +184,13 @@ A group of fat men who turned to banditry for extra beer money. They were mocked
 # Blue Wozens
 
 Created by "the boss": see Kozaku Forway.
+
+**History:**
+
+- 960 A.G.: started, when Kozaku is 29.
+- 1015 A.G. to today: their peak, though their dens get burned.
+- Around 1100 A.G.: Forway burns the den. Kozaku digs a new one in twenty years.
+- 1288 A.G.: gone, when Kozaku runs out of time.
 
 **Area of operation:** around Forway, mostly the Forway–Sanbi road, mostly attacking specific travelers, but sometimes looting houses when the chance arises. On the map, the wilds between Forway and Sanbi: alongside Deltacross and up its river, the shore towards Sanbi, and north of Sanbi along the cliff and the river by Waterfall. The bandits in the Lishin Ruins around Forway are mostly the Blue Wozens, with smaller factions too.
 
@@ -137,6 +208,13 @@ Created by "the boss": see Kozaku Forway.
 # Hidden Soreno
 
 Built by a small group of Forway's richest people to do all kinds of crazy deeds in the background, especially to curb their enemies' success without leaving a paper or blood trail: a way around the bureaucracy and those in power. They're slow to plan and act, but extremely precise when they strike.
+
+**History:**
+
+- 830 A.G.: started, once Forway has had time to grow very rich families.
+- Around 965 A.G.: they absorb Flatland’s bandit guilds. Their peak runs from here to today.
+- Around 1220 A.G.: after the rich families marry each other for generations, they no longer need to hide.
+- 1390 A.G.: still there. A handful of people own most of Forway.
 
 **Area of operation:** from Forway throughout the rest of the kingdoms, through their agents. On the map, they act out of Forway, and Flatland's bandit guilds are folded under them.
 
@@ -157,6 +235,15 @@ A group inside Forway's administration that seeks power by unifying Forway into 
 It was started by three Sapphire adventurers and has since grown to include a couple of Forway City officials. Since their plans move very slowly, they specialize in research into eternal life: whoever is left is mostly focused on keeping their souls alive as long as possible, while some try to crack the truth about the ancient species above Hifuna, make contact with them, or even dominate them (another urban legend, but based in truth).
 
 To most people, they're an urban legend. The core members are few and far between, but they still have pull through the Forway ranks. If you're under their gaze, you can disappear without a trace and never be seen again. Some of what people blame on them is true; some is wrongly pinned on them.
+
+**History:**
+
+- 745 A.G.: started by the three Sapphire adventurers, two generations after 680 A.G., when one nation still hadn’t happened.
+- 890 A.G.: their peak, with friends in every embassy.
+- Around 900 A.G.: Forway investigates. After that they are a few people near Fuhrair.
+- 1130 A.G.: they leave Forway.
+- 1260 A.G.: from here on, their members live very long.
+- 1390 A.G.: still there, and back in Forway once one nation starts to sound reasonable.
 
 **Area of operation:** all regions, since Sapphires are accepted everywhere. On the map, a small presence in Old Fuhrair, Fuhrair, Flatland and Forway.
 
