@@ -2,6 +2,7 @@
 
 * **Isekai History**  
   * Not much is left after the fall of Aldemeri. Some bandits and Cruros live around these planes alongside some small villages that use the fertile lands.  
+  * There are villages and bandits within the Aldemeri ruins, about 6,200 people in all. Aldemeri is bigger than the Lishin Ruins around Forway, and is just ruins. (See World Lore Q&A › World Map, M32.)  
   * Aldemeri's bandits are folded under the Beer Balls. (See World Lore Q&A › Factions and Danger Types, F8.)  
   * Previously, it was one of the largest livestocks, and farms around, but the land overtook what was left.
 
@@ -231,6 +232,7 @@
 
     * The leftover of the Lishies ancient cities, with barely anything left to see, now just a landmark location people use to navigate around, and usually be wary of bandits hiding in there trying to pounce on travelers. (See World Lore Q&A › World Map, M10.)  
     * The bandits in the Lishin Ruins are mostly the Blue Wozens, with smaller factions too, Black Magina and the Bagarisa Brothers among them. The PPs appear there too. (See World Lore Q&A › Factions and Danger Types, F1 and F13.)  
+    * There are villages in the Lishin Ruins too, besides the bandits. (See World Lore Q&A › World Map, M32.)  
     * Mostly ancient stuff spread around the lands around Forway. People see it on the way in/out. (See World Lore Q&A › World Map, M10.)  
 * **Visual References**  
   * See Ganyrami, but more rocky in architecture.

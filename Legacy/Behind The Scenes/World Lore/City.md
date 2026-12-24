@@ -623,6 +623,7 @@
   * This is a city bristling with research, academia, and rich people.  
   * Forway style is gothic, like the Addams Family: e.g., metal bathtubs, black with red corners. Forway is also known for its bureaucracy. (See World Lore Q&A › Vol 4 Draft 2, Q19.)  
   * Rich people live in the city where a badge is required. Poor people live around where a badge is not required.  
+  * The badge line is the middle one of Forway's three ring roads. (See World Lore Q&A › World Map, M32.)  
 * **Royalty/Politics**  
   * The central command between all kingdoms and cities. Security is tightened to show the power of Forway leaders, especially when it comes time for the Prosperity Treaty \#6 meeting  
 * **Relationship/Threats**  
@@ -1280,7 +1281,7 @@
 
   * ### **Triangle Central**
 
-    * The central building behind Triangle City. 
+    * The central building behind Triangle City. Also called the Triangle Hall: they are the same building. (See World Lore Q&A › World Map, M32.)
 
   * ### **Cleansing Fountain**
 

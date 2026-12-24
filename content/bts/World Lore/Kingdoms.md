@@ -224,7 +224,7 @@ Drinking cups are two-handled bowls. Real-world comparison: the Scottish [quaich
 
 #### Guilds
 
-- **Tough Hammer (#9):** a guild famous for tough warriors who keep their emotions in check: calmer, but able to land a precise punch every single time.
+- **Tough Hammer:** a guild famous for tough warriors who keep their emotions in check: calmer, but able to land a precise punch every single time.
 
 #### Marriage
 
@@ -403,7 +403,7 @@ Eiri's office:
 - **The Dead Wozen (#5):** a tavern.
 - **Miirin's cookery (#6):** a girly tea place turned dinner spot, serving a variety of tapas-sized dishes. Their desserts are to die for!
 - **Broken Beak Hotel (#7):** where Kibe met one of the Aquamarine adventurers and got the Amethyst Smelly Killer Bagarisa. Known for hosting adventurers disembarking from Tastyleaf. A place to sleep at amethyst level (average lodging).
-- **Fish Gut Triage:** Sanbi's suburbs, where things start to thin out.
+- **Fish Gut Triage:** Sanbi's suburbs on the east side, where things start to thin out.
 
   ![][image51]
 
