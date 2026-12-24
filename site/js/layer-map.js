@@ -61,6 +61,9 @@
 //   .fit()               back to the starting zoom (a sub map does this each time it opens)
 // Pressing a point sends the event "layer-map:open" first (detail: { id, data: its data- attributes }, so a circle's
 // number is detail.data.n). Call preventDefault() on it to do something else than open the dialog.
+// When a point's dialog is up, however it was opened (a press, a list, the page's address, .open()), the map sends
+// "layer-map:opened" (detail: { id, body: the dialog's content }), so a page can add a line of its own to the panel, such
+// as the campaign's "City view" button. The content is written again each time, so add it on every event.
 (function () {
   'use strict';
   var STEPS = [1, 1.5, 2, 3, 4, 6, 8];
@@ -424,6 +427,7 @@
       });
       if (dialog.showModal && !dialog.open) dialog.showModal();
       else if (!dialog.open) dialog.setAttribute('open', '');
+      root.dispatchEvent(new CustomEvent('layer-map:opened', { bubbles: true, detail: { id: id, body: body } }));
     }
     function where(el, id) {
       if (el && el.dataset.x) return [+el.dataset.x, +el.dataset.y];
