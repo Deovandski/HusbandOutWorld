@@ -604,7 +604,7 @@ def build(b, m):
         for p in sorted((p for p in places if p['kind'] == kind), key=lambda p: m.alpha_key(p['name'])):
             link = links[p['id']]
             facts = f'<div><dt>{esc(T["pop"])}</dt><dd>{p["pop"]:,}</dd></div>' if p.get('pop') else ''
-            if p.get('ruins'):   # a city that is only ruins now, with no population (Aldemeri, #276)
+            if p.get('ruins') and not p.get('pop'):   # a city that is only ruins now, with nobody left
                 facts = f'<div><dt>{esc(T["pop"])}</dt><dd>{esc(T["no_pop"])}</dd></div>'
             dp = danger.get('places', {}).get(p['id'])
             edge = (danger.get('off_map') or {}).get(p['id']) if p.get('off_map') else None
@@ -614,7 +614,7 @@ def build(b, m):
                 facts += f'<div><dt>{esc(T["danger"])}</dt><dd>{danger_grid(levels("places", p["id"]))}</dd></div>'
             inside = ''
             md_line = (f'- **{p["name"]}** (X {p["x"]}, Y {p["y"]})' + (f', population {p["pop"]:,}' if p.get('pop') else '')
-                       + (', ruins, no population' if p.get('ruins') else '')
+                       + ((', ruins' if p.get('pop') else ', ruins, no population') if p.get('ruins') else '')
                        + (f'; danger: {danger_text(levels("places", p["id"]))}' if dp else '')
                        + (f', off the map to the {p["off_map"]}' if p.get('off_map') else '')
                        + (f'; danger: {danger_text({"nature": edge["nature"]})}' if edge and edge.get('nature') in d_levels else ''))

@@ -82,3 +82,7 @@ Polished from his answers: "rebuild" reads "rebuilt", "some people do love there
 ## Factions and Danger Types Q&A (2026-12-21, F8 and F13, issue #456)
 
 From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Factions and Danger Types.md`: Aldemeri's bandits are folded under the Beer Balls (F8, "Fold Aldemeri bandits under Beer Balls."), and the bandits in the Lishin Ruins are mostly the Blue Wozens, with smaller factions too, Black Magina and the Bagarisa Brothers among them, and the PPs appear there too (F13, his "yes" to that wording, and the map's PPs area over the ruins). The same lines are in the raw notes, with their pointers.
+
+## World Map Q&A (2026-12-24, M32)
+
+From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M32, "Both true, except Aldemeri is bigger and just ruins while Lishin Ruins is around Forway"): there are villages in the Lishin Ruins too, besides the bandits. The same line is in the raw notes, with its pointer.

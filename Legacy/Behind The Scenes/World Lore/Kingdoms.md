@@ -382,7 +382,7 @@
 
 * ## **Guilds**
 
-  * ### **Tough Hammer (\#9)**
+  * ### **Tough Hammer**
 
     * Famous guild for tough warriors that contain their emotions. Of a calmer nature, but can still pack a precise punch every single time.  
 * **Economy**  
@@ -736,6 +736,7 @@
   * ### **Fish Gut Triage**
 
     * Suburbs of the Sanbi kingdom, where things start to grow more sparse  
+    * On the east side of Sanbi. (See World Lore Q&A › World Map, M32.)  
     * TODO SYNC TO METADATA MAP  
     * ![][image51]
 
