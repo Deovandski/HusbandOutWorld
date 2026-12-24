@@ -217,6 +217,6 @@ The same as the Darfaries': born from the crossbreeding of Lishies and Buhraies 
   - The plan succeeded, and the courtroom scientists became the founders and overseers of the new treaty, never crowned rulers. They wrote the Prosperity Treaty and Forway law so that no more wars over greed would break out.
   - They created a common currency, formalized a calendar starting from the year Ganyrami fell (Adrian helped drive both the calendar and the units of measurement), and built other tools to put everyone on the same page and make trade easier.
   - Embassies were founded soon after, and all ruins and major cities became Forway property. Sundeath tried to stay out of it all, but gave in under the sheer pressure from Forway; in exchange, it has Pharaohs as city leaders.
-  - ~750 to ~810 A.G.: the three sisters came to Tolerideme and grew it into what it is today, revolutionizing farming with Soul Energy. Later still, Tolerideme's oligarchy taxed alcohol until an uprising happened, which set up its two Leaders (Farm and Alcohol).
+  - ~750 to ~810 A.G.: the three sisters came to Tolerideme and grew it into what it is today, revolutionizing farming with Soul Energy. Later still, Tolerideme's oligarchy taxed alcohol until an uprising happened, which set up its two Leaders (Farm and Alcohol). The tax paid for a war against Bahyum, during one of its biggest “Furious” moods.
   - **1039 A.G., Paulin 14th (Gannday): Harry is summoned.**
   - 1039 A.G.: Flingas are seen flying around in winter, something that hasn't happened in quite a while.

@@ -782,6 +782,7 @@
   * See World Timeline  
   * The lands were incredibly fertile, but human technology was not advanced enough to fully utilize them until the three sisters came along and revolutionized farming with Soul Energy & fish meals mixed with human poop.  
   * Over time an oligarchy developed, and they taxed alcohol to fund the war to the point where an uprising happened.  
+    * That was a war against Bahyum, during one of its biggest “Furious” moods. (See World Lore Q&A › Faction History, C1.)  
   * After the revolution, they split the power between two people:  
     * Farm Leader   
     * Alcohol Leader   

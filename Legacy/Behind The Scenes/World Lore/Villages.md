@@ -287,6 +287,7 @@
 * **Isekai History**  
   * Village close to Flatland where a bandit group used broken weapons to perform assaults. That is, until it got flattened by adventurers a long time ago.  
   * The bandits of Broken Tip were not even that special or big, but adventurers still gloat about it to this day that it became public knowledge. In their day they worked Flatland, Sundeath and the roads into Forway. (See World Lore Q&A › Factions and Danger Types, F9.)
+  * They started around 705 A.G., when the weapons were still just out of the wars, were at their peak from 755 to 770 A.G., and were flattened around 775 A.G. (See World Lore Q&A › Faction History, A1.)  
 
 * ## **Food/Drink**
 

@@ -348,6 +348,7 @@
     * Sundeath tried to stay out of everything, but failed due to the sheer pressure from Forway. In exchange, they have Pharaohs that serve as city leaders.  
   * \~750 \- \~810 A.G. The three sisters came to Tolerideme and grew it into what it is today, revolutionizing farming with Soul Energy. (See World Lore Q&A › Lore Consistency, #272.)  
   * Later still, Tolerideme's oligarchy taxed alcohol until an uprising happened, which set up its two Leaders (Farm and Alcohol). (See World Lore Q&A › Lore Consistency, #272.)  
+    * The tax paid for a war against Bahyum, during one of its biggest “Furious” moods. (See World Lore Q&A › Faction History, C1.)  
   * **Harry is summoned in 1039 A.G. Paulin 14th (Gannday)**  
   * 1039 A.G. Flingas are seen flying around during winter—something that hasn’t happened in quite a while.  
   * 
