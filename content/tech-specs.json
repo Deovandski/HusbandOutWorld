@@ -122,7 +122,7 @@
   {"id": "world-map", "title": "The Interactive World Map", "body": [
    {"chart": {"title": "One map, three projects", "steps": [
     {"kind": "store", "icon": "🗺️", "title": "The map file", "text": "every place, road circle, route and label", "code": "content/world-map.json"},
-    {"icon": "🐍", "title": "The build", "text": "draws the layers and works out the Hash bands"},
+    {"icon": "🐍", "title": "The build", "text": "draws the layers and gives every one its zones' borders"},
     {"kind": "decision", "title": "Who reads it?", "branches": [
      {"label": "This site", "steps": [{"kind": "end", "title": "The Interactive World Map"}]},
      {"label": "Sinoi the Fisherman", "steps": [{"kind": "end", "title": "Its roads and waters"}]},
@@ -130,13 +130,14 @@
     ]}
    ]}},
    {"sheet": [
-    ["Sources", "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, regions, factions and danger), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"],
+    ["Sources", "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, factions and danger), <code translate=\"no\">content/zones.json</code> (every border), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"],
     ["Pictures", "The author's World Map, never edited: the layers are drawn over it"],
-    ["Code", "<code translate=\"no\">tools/world_map.py</code>, <code translate=\"no\">tools/hash_bands.py</code>, <code translate=\"no\">site/js/layer-map.js</code>, <code translate=\"no\">site/css/layer-map.css</code>"],
-    ["Publishes", "<code translate=\"no\">/data/world-map.html</code>, <code translate=\"no\">/data/world-map.json</code>, <code translate=\"no\">/data/water-regions.json</code>, <code translate=\"no\">/data/habitats.json</code>"],
+    ["Code", "<code translate=\"no\">tools/world_map.py</code>, <code translate=\"no\">tools/zones.py</code>, <code translate=\"no\">site/js/layer-map.js</code>, <code translate=\"no\">site/css/layer-map.css</code>"],
+    ["Publishes", "<code translate=\"no\">/data/world-map.html</code>, <code translate=\"no\">/data/world-map.json</code>, <code translate=\"no\">/data/zones.json</code>, <code translate=\"no\">/data/water-regions.json</code>, <code translate=\"no\">/data/habitats.json</code>"],
     ["Saves", "Your layers (which are on, their order and how see-through), in this browser only"]
    ]},
-   {"p": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule."}
+   {"p": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule."},
+   {"p": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games."}
   ]},
   {"id": "travel", "title": "The travel planner", "body": [
    {"chart": {"title": "From here to there, with the days and the cost", "across": true, "steps": [

@@ -122,6 +122,7 @@ The forests, highlands, lowlands, open land and swamps of the map each have thei
 **Highlands:**
 
 - **Buhraies Plains:** the plateau inside Tolerideme's cliffs.
+- **Endlessboil:** the mountain in the middle of the Endless Forest.
 - **Fuhrair Mountains:** the mountains by the desert, with the strips by Fuhrair and Old Fuhrair and the Flatland pass. Not to be confused with Fuhrair, the place.
 - **Hifuna:** the land of Hifuna.
 - **Nari Mountains:** the mountains between Blood and Freeish.

@@ -1,7 +1,8 @@
 """The World Map page (/lore/map/, issues #171 and #176) and its reusable layer map component.
 
 Everything on the map comes from one file, content/world-map.json (its "_about" explains every field), plus the water
-regions it names (content/water-regions.json). That file replaced the GIMP file as where locations are tracked, and the
+regions it names (content/water-regions.json) and the zones that hold every border (content/zones.json, tools/zones.py).
+That file replaced the GIMP file as where locations are tracked, and the
 build also publishes both as /data/world-map.json and /data/water-regions.json for Sinoi the Fisherman and the Vraki
 West March campaign to read.
 
@@ -50,6 +51,8 @@ import hashlib, html, json, os, re, shutil
 from urllib.parse import quote
 
 from PIL import Image, ImageChops, ImageFilter
+
+import zones
 
 Image.MAX_IMAGE_PIXELS = None
 VERSION = 'wm1'  # bump to re-make the pictures
@@ -298,21 +301,6 @@ def _pictures(b, m, data):
     return out
 
 
-def _hash_picture(b, m, data, water, picture_of):
-    """The land's Hash bands as a see-through picture (#435), cached by what it is made from."""
-    colors = {x['n']: tuple(int(x['color'][i:i + 2], 16) for i in (1, 3, 5)) for x in water.get('bands', [])}
-    src = json.dumps([data['danger']['hash'], water['regions'], water.get('bands'), data['pictures']['plain'],
-                      os.path.getsize(os.path.join(m.ROOT, data['pictures']['plain'])),
-                      open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hash_bands.py'), encoding='utf-8').read()], sort_keys=True)
-    name = f'world-map-hash-{hashlib.sha1((VERSION + src).encode()).hexdigest()[:12]}.png'
-    cache = os.path.join(b.media.cache, name)
-    if not os.path.exists(cache):
-        picture_of(colors).save(cache, 'PNG')
-    os.makedirs(os.path.join(b.out, 'media'), exist_ok=True)
-    shutil.copyfile(cache, os.path.join(b.out, 'media', name))
-    return f'/media/{name}'
-
-
 def _city_picture(b, m, path):
     """A web copy of a city map (issue #219), put on white so its black lines show on a dark page. The Legacy picture is
     never changed. Cached by the source's size."""
@@ -465,8 +453,13 @@ def build(b, m):
     path = os.path.join(m.CONTENT, 'world-map.json')
     if not os.path.exists(path):
         return None
-    data = json.load(open(path, encoding='utf-8'))
-    water = json.load(open(os.path.join(m.CONTENT, data['water']), encoding='utf-8'))
+    # every border is a zone's (content/zones.json, 2026-12-24): the other files name zones, and expand() gives them shapes
+    files = zones.load(m.CONTENT)
+    bad = zones.check(*files)
+    if bad:
+        raise SystemExit('content/zones.json: ' + '; '.join(bad))
+    data, water, hab, zfile = zones.expand(*files)
+    published = [json.dumps(f, ensure_ascii=False, separators=(',', ':')) for f in (data, water, hab, zfile)]
     W, H = data['size']
     pics = _pictures(b, m, data)
     lore = Lore(b, m)
@@ -480,7 +473,7 @@ def build(b, m):
                           'hatched ground is a faction\'s old ground. Press an area for the faction.',
          'danger_type': 'Danger type', 'off_map': 'off the map', 'off_map_kind': 'Off the map', 'band': 'band',
          'lane_to': 'It leads to', 'lane_nature': 'nature past the edge', 'lanes_here': 'Lanes off the map to here',
-         'hash_note': 'Land takes the band of its nearest water, never across a cliff or a mountain range; a few places follow the author\'s rulings.',
+         'hash_note': 'Each zone of the map has one band; a few places and road circles have their own, as the author ruled.',
          'life_note': 'Where each creature and plant of the World Lore lives, as the author rules it: where it lives is solid, where it is also found (fewer, sometimes) is fainter and dashed.',
          'lives': 'Where it lives', 'also': 'Also found', 'edge': 'Past the map\'s edge', 'habitat': 'Habitat, in the World Lore:', 'about': 'About it',
          'lives_here': 'Lives here', 'also_here': 'Also found here', 'drawn': 'Drawn', 'none': 'None',
@@ -490,26 +483,20 @@ def build(b, m):
     d_types = danger.get('types', [])
     d_levels = {lv['n']: lv for lv in danger.get('levels', [])}
     w_bands = {x['n']: x for x in water.get('bands', [])}
-    hash_at, hash_picture = (None, None)
-    if danger.get('hash') and os.path.exists(os.path.join(m.ROOT, data['pictures']['plain'])):   # Danger types › Hash (#435)
-        import hash_bands
-        hash_at, hash_picture = hash_bands.compute(data, water, os.path.join(m.ROOT, data['pictures']['plain']))
-    circ_xy = {c['id']: c for c in data['circles']}
 
-    def hash_band(kind, key, x, y):
-        """A city's or circle's Hash band: the author's ruling when there is one, else the band of the spot (#435)."""
-        ruled = (danger.get('hash') or {}).get(kind, {}).get(str(key))
-        return ruled or (hash_at(x, y) if hash_at else None)
+    def hash_band(kind, key):
+        """A city's or road circle's Hash band: its zone's, or its own when the author ruled one (tools/zones.py)."""
+        return danger['hash']['bands'][kind].get(str(key))
 
     def levels(kind, key):
         """{type id: level or band} for a place or a road circle. Stored: bandits and nature; Hash is worked out."""
         if kind == 'places':
-            dp, pl = danger['places'][key], by_id.get(key, {})
+            dp = danger['places'][key]
             out = {'bandits': dp.get('bandits'), 'nature': dp.get('nature')}
-            out['hash'] = hash_band('places', key, pl.get('x', 0), pl.get('y', 0))
+            out['hash'] = hash_band('places', key)
         else:
-            v, c = danger['circles'][str(key)], circ_xy.get(int(key), {})
-            out = {'bandits': v[0], 'nature': v[1], 'hash': hash_band('circles', key, c.get('x', 0), c.get('y', 0))}
+            v = danger['circles'][str(key)]
+            out = {'bandits': v[0], 'nature': v[1], 'hash': hash_band('circles', key)}
         return out
 
     def danger_text(lv):
@@ -791,7 +778,7 @@ def build(b, m):
         paths = ''
         for a in f['areas']:
             style = f'--faction:{f["color"]}' + (f';--faction-fill:{a["opacity"]:g}' if 'opacity' in a else '')
-            cls = 'layer-map__faction' + (' is-hatched' if a.get('hatched') else '') + (' is-faint' if f.get('faint') else '')
+            cls = 'layer-map__faction' + (' is-hatched' if a.get('hatched') else '') + (' is-faint' if f.get('faint') or a.get('reaches') else '')
             ring = a['shapes'][0]
             cx = sum(x for x, _ in ring) / len(ring); cy = sum(y for _, y in ring) / len(ring)
             paths += (f'<path class="{cls}" data-open="{pid}" data-x="{cx:.0f}" data-y="{cy:.0f}" style="{style}" d="{d_path(a["shapes"])}"/>')
@@ -807,34 +794,25 @@ def build(b, m):
         md.append('')
     # ---- Fauna, Flora and Beasts and the land regions (#445)
     habs = None
-    hab_path = os.path.join(m.CONTENT, 'habitats.json')
-    if os.path.exists(hab_path):
+    if hab:
         import habitats
-        hab = json.load(open(hab_path, encoding='utf-8'))
         habs = habitats.build(hab, water, (W, H), lore, esc, lambda link: _more(link, T['more'], T['bts_life']), T,
                               os.path.join(m.ROOT, 'Legacy', 'Behind The Scenes', 'World Lore'))
         panels.update(habs['panels'])
         md += habs['md']
-    # ---- danger types (#426): for the chosen type, the nature areas, each road painted circle by circle, each city's round area
+    # ---- danger types (#426): for the chosen type, the zones, each road painted circle by circle, each city's round area
     danger_svg = ''
     if danger:
         md += ['## Danger types', '', T['danger_note'], '']
         circ = {c['id']: c for c in data['circles']}
         circ_lv = {int(cid): levels('circles', cid) for cid in danger.get('circles', {})}
         place_lv = {pid: levels('places', pid) for pid in danger.get('places', {}) if pid in by_id}
-        hash_src = _hash_picture(b, m, data, water, hash_picture) if hash_picture else None
         for ty in d_types:
             g, tid = '', ty['id']
             color = (lambda n: w_bands[n]['color']) if ty.get('bands') else (lambda n: d_levels[n]['color'])
-            if ty.get('bands'):   # Hash: the land's bands as a picture under the water's own bands
-                if hash_src:
-                    g += f'<image class="layer-map__danger-land" href="{hash_src}" x="0" y="0" width="{W}" height="{H}" preserveAspectRatio="none"/>'
-                g += (f'<svg viewBox="0 0 {ww} {wh}" width="{W}" height="{H}" preserveAspectRatio="none">'
-                      + ''.join(f'<path class="layer-map__danger-water" style="--level:{w_bands[r["band"]]["color"]}" d="{d_path(r["shapes"])}"/>'
-                                for r in water['regions'] if r.get('band') in w_bands) + '</svg>')
-            if tid == 'nature':
-                for a in danger.get('areas', []):
-                    g += f'<path class="layer-map__danger-area" style="--level:{d_levels[a["nature"]]["color"]}" d="{d_path(a["shapes"])}"/>'
+            for n in sorted({z[tid] for z in zfile['zones']}):   # the zones, one shape per level
+                shape = zones.join([z['shapes'] for z in zfile['zones'] if z[tid] == n])
+                g += f'<path class="layer-map__danger-area" style="--level:{color(n)}" d="{d_path(shape)}"/>'
             pick = min if ty.get('bands') else max   # a road piece shows the worse of its two circles (band 1 is the most Hash)
             for r in data['routes']:
                 ids = [c for c in r['ids'] if c in circ_lv and c in circ and circ_lv[c].get(tid)]
@@ -851,8 +829,8 @@ def build(b, m):
         for pid, dp in sorted(danger.get('places', {}).items(), key=lambda kv: m.alpha_key(by_id[kv[0]]['name']) if kv[0] in by_id else ''):
             if pid in by_id:
                 md.append(f'- {by_id[pid]["name"]}: {danger_text(place_lv[pid])}')
-        md += ['', 'Each road circle has its own levels: bandits and nature are in the map file (`danger` › `circles`), and Hash is worked out '
-               'from the water\'s bands, the cliffs and mountains and the author\'s rulings (`danger` › `hash`).']
+        md += ['', 'Each road circle has its own levels: its zone\'s (`/data/zones.json`), or its own where the author ruled one. All of them '
+               'are in `/data/world-map.json` (`danger`).']
         md.append('')
     # ---- distance and height labels
     measures = ''
@@ -936,7 +914,7 @@ def build(b, m):
 
     p = m.Page('/lore/map/', data['title'], 'World Lore', desc=data['blurb'])
     src_note = (f'<p class="src">Points, roads and regions: <a href="{m.GH_BLOB}{quote("content/world-map.json")}" translate="no">content/world-map.json</a> and '
-                f'<a href="{m.GH_BLOB}{quote("content/" + data["water"])}" translate="no">content/{esc(data["water"])}</a>, drawn over '
+                f'<a href="{m.GH_BLOB}{quote("content/" + data["water"])}" translate="no">content/{esc(data["water"])}</a>, with the borders in <a href="{m.GH_BLOB}content/zones.json" translate="no">content/zones.json</a>, drawn over '
                 + ' and '.join(f'<a href="{m.GH_BLOB}{quote(data["pictures"][k])}" translate="no">{esc(os.path.basename(data["pictures"][k]))}</a>' for k in ('plain', 'names'))
                 + '. The same data for other projects: <a href="/data/world-map.json" translate="no">/data/world-map.json</a>. '
                 '<a href="/about/ai-disclosure/">AI disclosure</a></p>')
@@ -951,19 +929,10 @@ def build(b, m):
     for r in water['regions']:
         p.search.append({'t': r['name'], 'u': f'/lore/map/#w-{r["id"]}', 's': data['title'], 'x': f'{r["where"]} {r["lore"]}', 'b': False})
     os.makedirs(os.path.join(b.out, 'data'), exist_ok=True)
-    shutil.copyfile(os.path.join(m.CONTENT, data['water']), os.path.join(b.out, 'data', data['water']))
-    if habs:
-        shutil.copyfile(hab_path, os.path.join(b.out, 'data', 'habitats.json'))
-    if danger.get('hash'):   # the published copy also carries the Hash bands the build worked out (#435), for the game and the campaign
-        out = json.loads(open(path, encoding='utf-8').read())
-        out['danger']['hash']['bands'] = {
-            '_about': 'Worked out by the build from the rest of "hash" and the water regions: every city\'s and road circle\'s Hash band, 1 Most to 5 Rarest.',
-            'places': {pid: lv['hash'] for pid, lv in place_lv.items() if lv.get('hash')},
-            'circles': {str(c): lv['hash'] for c, lv in sorted(circ_lv.items()) if lv.get('hash')}}
-        with open(os.path.join(b.out, 'data', 'world-map.json'), 'w', encoding='utf-8') as f:
-            json.dump(out, f, ensure_ascii=False, indent=1)
-    else:
-        shutil.copyfile(path, os.path.join(b.out, 'data', 'world-map.json'))
+    # published with every zone name turned back into shapes and lists, so other projects need nothing but these files
+    for name, text in zip(('world-map.json', data['water'], 'habitats.json', 'zones.json'), published):
+        with open(os.path.join(b.out, 'data', name), 'w', encoding='utf-8') as f:
+            f.write(text + '\n')
     _share(b, m, data, html + scale)
     b.add(p)
     b.world_map = {'links': links, 'pics': pics, 'differ': lore.differ}

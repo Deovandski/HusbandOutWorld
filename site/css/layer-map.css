@@ -179,9 +179,7 @@
 /* (only the layer's groups: a road circle also carries data-danger, its levels for its dialog) */
 .layer-map g[data-danger] { display: none; }
 .layer-map.danger-bandits g[data-danger="bandits"], .layer-map.danger-hash g[data-danger="hash"], .layer-map.danger-nature g[data-danger="nature"] { display: inline; }
-/* Hash (#435): the land's bands as a picture, the water's bands over it; under the key, the bands for Hash and the levels for the rest */
-.layer-map__danger-land { opacity: .45; pointer-events: none; }
-.layer-map__danger-water { fill: var(--level); fill-opacity: .55; stroke: #fff; stroke-opacity: .6; stroke-width: 3; pointer-events: none; }
+/* Hash (#435): under the key, the bands for Hash and the levels for the rest */
 .layer-map__key-bands, .layer-map.danger-hash .layer-map__key-levels { display: none; }
 .layer-map.danger-hash .layer-map__key-bands { display: block; }
 .layer-map__danger-area { fill: var(--level); fill-opacity: .38; stroke: var(--level); stroke-width: 5; stroke-linejoin: round; pointer-events: none; }
