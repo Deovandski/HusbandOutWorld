@@ -6,6 +6,11 @@
   * Bagarisa Brothers: Two brothers turned passionately violent vigilantes after their entire family disappeared on the road because of scum bandits that robbed them, then buried their bodies, never to be found, and revived—that’s the story they tell and convince others to join their growing ranks, but officials and scholars differ. The fact that their family was never found means it could have been beasts or a pack of wild animals, so assuming someone did it without proof is dangerous. The faction spits on that statement as they strongly believe Forway Law is outdated and wants to implement Sundeath law, where someone is not innocent until proven guilty. They believe that so much they sometimes go as far as pulling public stunts, from banners to displaying corpses of bandits or even trying to kill public speakers denouncing them. Not to say they are pure evil, as they can act faster than Forway under specific scenarios, but they have wrongly punished far more than they avenged.  
 * **Isekai History**  
   * Brothers who lost their families to bandits from another faction decided to become vigilantes. Their belief in being guilty until proven innocent goes against the Forway law, so they are always on the run.  
+* **History**  
+  * 1005 A.G.: started by the two brothers.  
+  * 1025 A.G. to today: their peak, with their widest ground around 1055 A.G.  
+  * Around 1080 A.G.: the brothers die, and nobody agrees on who judges next. What is left turns into the Paid Tusks.  
+  * 1185 A.G.: gone. (See World Lore Q&A › Faction History, A1 and A3.)  
 * **Area of operation**  
   * They move all over, seeking injustices, and solving them with their bare fists.  
   * The whole south of the map, Sundeath included, and into Forway. On the Interactive World Map, the Factions layer shows it. (See World Lore Q&A › Factions and Danger Types, F5.)  
@@ -29,6 +34,11 @@
   * Beer Balls: A small group of Toleridemian men who turned to banditry to get extra beer money. They were swiftly brought to justice, but the name and insignia stuck, and like-minded people started to get behind this insignia to prove a point. They are a genuinely decentralized group of bandits that still share a single purpose: drinking beer with other people’s balls.  
 * **Isekai History**  
   * A group of fat men who turned to banditry to get extra beer money. They were mocked and brought to justice in their first heist. Other bandit groups now use that same name to move around more easily, using mockery of the name as a disguise for conversation and the execution of their plans, since officials are still trying to understand how many impersonating groups there are and how they act differently from one another.  
+* **History**  
+  * 965 A.G.: the one failed heist.  
+  * 1010 A.G. to today: their peak, once the joke has had time to spread.  
+  * 1130 A.G.: half the bandits alive use the name.  
+  * 1240 A.G.: gone, after a Tolerideme brewery buys the name. (See World Lore Q&A › Faction History, A1 and A3.)  
 * **Area of operation**  
   * Local scopes of actions by different impersonating groups.  
   * As Beer Balls (and alike): the Deltacross trails, the Ganyrami ruins, the Aldemeri plains down the paths to the upper part of Triangle’s island (not into Triangle City), the sea routes from the island to Endlessfog, and Tastyleaf. Nothing in Cruro. On the Interactive World Map, the Factions layer shows it. (See World Lore Q&A › Factions and Danger Types, F10.)  
@@ -52,6 +62,13 @@
   * They rose to “success” by never killing anyone. Rather, all their attacks are carried out through Nari gels, using Magina to put everyone to sleep. (See World Lore Q&A › Lore Consistency, #292.)  
   * They have a strong credence of never killing anyone—no matter how problematic the person is.  
   * They operate on a Franchise Model to ensure a constant supply and to prevent other gangs from supplying Magina.  
+* **History**  
+  * 880 A.G.: one farm near Freeish. Growth is slow because they never fight.  
+  * Around 920 A.G.: the franchise model.  
+  * 990 A.G. to today: their peak.  
+  * After the novels: they lose the farm south of Forway.  
+  * Around 1110 A.G.: a second peak.  
+  * 1195 A.G.: gone, broke after Forway starts growing Magina as medicine. (See World Lore Q&A › Faction History, A1 and A3.)  
 * **Area of operation**  
   * Freeish outskirts.  
   * A band of woods from Freeish to Forway, hugging the mountains west of Forway down to the shores by the river, and reaching half-way towards Sanbi. On the Interactive World Map, the Factions layer shows it. (See World Lore Q&A › Factions and Danger Types, F6.)  
@@ -85,6 +102,13 @@
   * To most people they are an urban legend. The core people are few and far between, but they still have pull through the Forway ranks.  
   * Whoever is left is mostly focused on research into keeping their souls alive for as long as possible, while some are trying to crack the truth about, establish contact with, if not dominate, the ancient species above Hifuna (another urban legend, but based in truth).  
   * If you are under their gaze, you can disappear without a trace and never be seen again. Some of what people blame on them is true; some is wrongly attributed to them. (See World Lore Q&A › Vol 4 Draft 2, Q7.)  
+* **History**  
+  * 745 A.G.: started by the three Sapphire adventurers, two generations after 680 A.G., when one nation still hadn’t happened.  
+  * 890 A.G.: their peak, with friends in every embassy.  
+  * Around 900 A.G.: Forway investigates. After that they are a few people near Fuhrair.  
+  * 1130 A.G.: they leave Forway.  
+  * 1260 A.G.: from here on, their members live very long.  
+  * 1390 A.G.: still there, and back in Forway once one nation starts to sound reasonable. (See World Lore Q&A › Faction History, A1 and A3.)  
 * **Area of operation**  
   * All regions due to Sapphires being widely accepted.  
   * A small presence in Old Fuhrair, Fuhrair, Flatland and Forway. On the Interactive World Map, the Factions layer shows it. (See World Lore Q&A › Factions and Danger Types, F10.)  
@@ -106,6 +130,11 @@
   * Blue Wozens: You probably met and had to “donate” stuff to them if you traveled between Forway and Sanbi. They probably have a decent den hidden with a small but trusted cluster of bandits somewhere around the region, but adventurers and Forway guards can’t seem to find it. At least they know Kozaku Forway is the person behind it all, but he’s close to a legend, as nobody has seen him in forever—maybe it’s for the best, too, for he is presumed to be as powerful as Hifuna beasts after tampering with his soul with Walking Heart.  
 * **Isekai History**  
   * Created by “boss”. See Kozaku Forway for more information.  
+* **History**  
+  * 960 A.G.: started, when Kozaku is 29.  
+  * 1015 A.G. to today: their peak, though their dens get burned.  
+  * Around 1100 A.G.: Forway burns the den. Kozaku digs a new one in twenty years.  
+  * 1288 A.G.: gone, when Kozaku runs out of time. (See World Lore Q&A › Faction History, A1 and A3.)  
 * **Area of operation**  
   * Around Forway, mostly the Forway–Sanbi road. (See World Lore Q&A › Lore Consistency, #278.) Mostly attacking specific travelers, but sometimes stealing loot from houses when the chance arises.  
   * The wilds between Forway and Sanbi: alongside Deltacross and up its river, the shore towards Sanbi, and north of Sanbi along the cliff and the river by Waterfall. On the Interactive World Map, the Factions layer shows it. (See World Lore Q&A › Factions and Danger Types, F10.)  
@@ -128,6 +157,44 @@
 
 # 
 
+# **Borrowed Hearts**
+
+* **Isekai History**  
+  * Runners who bring Walking Heart stones down. (See World Lore Q&A › Faction History, A2.)  
+  * One lost stone waits for Kozaku.  
+  * Comes from: Forway banned the stones, yet Kozaku found one.  
+* **History**  
+  * 790 to 940 A.G.  
+* **Area of operation**  
+  * Fuhrair, Old Fuhrair and Hifuna.  
+
+# 
+
+# **Dry Throats**
+
+* **Isekai History**  
+  * Brewers against the alcohol tax. They end because they win. (See World Lore Q&A › Faction History, A2.)  
+  * The tax paid for a war against Bahyum, during one of its biggest “Furious” moods. (See World Lore Q&A › Faction History, C1.)  
+  * Comes from: The uprising that set up Tolerideme’s two Leaders.  
+* **History**  
+  * 815 to 866 A.G.  
+* **Area of operation**  
+  * Tolerideme.  
+
+# 
+
+# **Empty Shells**
+
+* **Isekai History**  
+  * Pearl collectors at war with the Cruros. (See World Lore Q&A › Faction History, A2.)  
+  * Comes from: Some in Sanbi still hold a grudge over the Pearl job.  
+* **History**  
+  * 730 to 930 A.G.  
+* **Area of operation**  
+  * Sanbi, Sanbi Bay and the Cruro Swamps.  
+
+# 
+
 # **Fallen Tree**
 
 # **![][image7]**
@@ -137,6 +204,13 @@
 * **Isekai History**  
   * A group of ex-adventurers who fell from grace after growing discontent with the predatory revival fees from the Adventurer’s guild. They turned to banditry, specifically targeting Forway treasuries to steal money. However, most of their actions so far were uncovered or defended, with the ex-adventurers caught being tortured in hidden places.  
   * The rest of the group is now on a run, trying to survive on a daily basis by targeting Forway guards and any small Forway fish they can sink their teeth into.  
+* **History**  
+  * 975 A.G.: started, in Totame.  
+  * 995 to 1005 A.G.: their peak, the three nari stone caches.  
+  * Around 1008 A.G.: Totame falls, and they are on the run from here.  
+  * 1058 A.G.: the first group is gone.  
+  * Around 1160 A.G.: another Fallen Tree sprouts by Tastyleaf, when revival fees go up.  
+  * 1215 A.G.: gone, pardoned. (See World Lore Q&A › Faction History, A1 and A3.)  
 * **Area of operation**  
   * They are on the run.  
   * Their old HQ was Totame, until Forway took it over. They are still a presence in the Tolerideme region and Tastyleaf. On the Interactive World Map, the Factions layer shows it. (See World Lore Q&A › Factions and Danger Types, F4.)  
@@ -149,6 +223,58 @@
 
 # 
 
+# **Fine Print**
+
+* **Isekai History**  
+  * Old slavers with lawyers. They lend, then collect the person. (See World Lore Q&A › Faction History, A2.)  
+  * The baron who cheated Kozaku is the last of them, and the Blue Wozens finish it.  
+  * Comes from: Section #4 of the Prosperity Treaty forbids slavery but allows selling your freedom by contract.  
+* **History**  
+  * 688 to 970 A.G.  
+* **Area of operation**  
+  * Forway, Flatland, the Gandew desert and Old Fuhrair.  
+
+# 
+
+# **Fish for Boots**
+
+* **Isekai History**  
+  * Villagers who keep bartering. Harmless. (See World Lore Q&A › Faction History, A2.)  
+  * Comes from: Section #3 of the Prosperity Treaty forbids bartering.  
+* **History**  
+  * 682 to 830 A.G.  
+* **Area of operation**  
+  * The Freeish and Delta Forests, Deltacross and Ganyrami.  
+
+# 
+
+# **Flatland’s Bandit Guilds**
+
+* **Isekai History**  
+  * The bandit guilds that descend from the gang that built Flatland, which broke up after a war with its own children. (See World Timeline.)  
+* **History**  
+  * Before 680 A.G.: they already run Flatland.  
+  * 680 to 935 A.G.: their peak.  
+  * Around 965 A.G.: absorbed by Hidden Soreno. (See World Lore Q&A › Factions and Danger Types, F8.)  
+  * Around 1255 A.G.: they take Flatland back, once Hidden Soreno is too respectable for bandits.  
+  * 1390 A.G.: still there. (See World Lore Q&A › Faction History, A1 and A3.)  
+* **Area of operation**  
+  * Flatland.  
+
+# 
+
+# **Gut Bucket**
+
+* **Isekai History**  
+  * Hunters who answer Forway with animal guts, until their grandchildren work for the embassy. (See World Lore Q&A › Faction History, A2.)  
+  * Comes from: The guts poured on the Blood Embassy.  
+* **History**  
+  * 682 to 800 A.G.  
+* **Area of operation**  
+  * Blood, the Nari Mountains and Sweetlake.  
+
+# 
+
 # **Hidden Soreno**
 
 # **![][image10]**
@@ -158,6 +284,11 @@
 * **Isekai History**  
   * Built by a small group of the richest people in Forway to perform all kinds of crazy deeds in the background, specifically to curb the success of their enemies without leaving a paper or blood trail behind. A way to circumvent the bureaucracy and those in power.  
   * They are slow to plan and act, but extremely precise in their attack.  
+* **History**  
+  * 830 A.G.: started, once Forway has had time to grow very rich families.  
+  * Around 965 A.G.: they absorb Flatland’s bandit guilds. Their peak runs from here to today.  
+  * Around 1220 A.G.: after the rich families marry each other for generations, they no longer need to hide.  
+  * 1390 A.G.: still there. A handful of people own most of Forway. (See World Lore Q&A › Faction History, A1 and A3.)  
 * **Area of operation**  
   * Forway throughout the rest of the kingdoms through their agents  
   * They act out of Forway, and Flatland’s bandit guilds are folded under them. On the Interactive World Map, the Factions layer shows it. (See World Lore Q&A › Factions and Danger Types, F8.)  
@@ -173,6 +304,42 @@
 
 # 
 
+# **New Winga**
+
+* **Isekai History**  
+  * Basically a splinter group that got sick of the BS of Red Winga. They run the houses themselves. (See World Lore Q&A › Faction History, B1.)  
+  * Comes from: Red Winga’s choker, and its 80 or more entertainers.  
+* **History**  
+  * 1042 to 1185 A.G.  
+* **Area of operation**  
+  * Forway, Flatland, Freeish, Deltacross, Sanbi and Tolerideme.  
+
+# 
+
+# **Paid Tusks**
+
+* **Isekai History**  
+  * What the Bagarisa Brothers turn into: judgment, for a price. (See World Lore Q&A › Faction History, B3.)  
+  * Comes from: The Bagarisa Brothers’ tusk handshake, and guilty until proven innocent.  
+* **History**  
+  * 1080 to 1255 A.G.  
+* **Area of operation**  
+  * The south, from the Freeish Forests to Sundeath.  
+
+# 
+
+# **Pearl Tax**
+
+* **Isekai History**  
+  * Cruros who charge everyone to cross their swamp. (See World Lore Q&A › Faction History, B4.)  
+  * Comes from: Sanbi lists Cruro as a threat if they get too big.  
+* **History**  
+  * 1115 to 1330 A.G.  
+* **Area of operation**  
+  * The Cruro Swamps, Cruro, Aldemeri and the woods by Sanbi.  
+
+# 
+
 # **PPs**
 
 # **![PPs insignia, the official one](../Illustrations/Insignias/Insignia%2010%20PPs.png)**
@@ -185,6 +352,13 @@
   * The insignia above is the official one. Their old insignia, below, is from when they were at their peak size, before the infighting got really big. (See World Lore Q&A › Factions and Danger Types, F12.)  
 * **Old insignia (Pussy Power)**  
   * ![][image2]  
+* **History**  
+  * 955 A.G.: women’s guilds band together. The Blue Wozens’ road is a reason to.  
+  * 1000 A.G.: their peak as Pussy Power, with 273 members.  
+  * Around 1010 A.G.: the infighting and the new name.  
+  * Around 1080 A.G.: the last subgroup gives up.  
+  * Around 1210 A.G.: women’s guilds band together again, with a second peak around 1250 A.G.  
+  * 1390 A.G.: still there. (See World Lore Q&A › Faction History, A1 and A3.)  
 * **Area of operation**  
   * Decentralized  
   * Wherever Black Magina, the Blue Wozens, Hidden Soreno, the Triangle Lovers and the Wood People are, and from Forway to Flatland. On the Interactive World Map, the Factions layer shows it. (See World Lore Q&A › Factions and Danger Types, F10.)  
@@ -216,6 +390,11 @@
   * Upper-class by design: that is how Laura attracts high-interest clients and extracts information to sell on the black market or hold as blackmail.  
   * A sick worker is healed and put back to work.  
   * Hired mercenaries are not members and don't wear the choker. They carry a metallic square badge stamped with Red Winga. (See World Lore Q&A › Vol 4 Draft 2, Q17.)  
+* **History**  
+  * 900 A.G.: started by courtesans in Forway, before Laura was born.  
+  * 1030 A.G. to today: their peak, under Laura.  
+  * Around 1045 A.G.: taken down.  
+  * 1125 A.G.: gone, after a few loyal houses kept the name. (See World Lore Q&A › Faction History, A1 and A3.)  
 * **Area of operation**  
   * In Vol 3 they captured Sinoi near Green Sea, and Laura ordered a brain flush. (See World Lore Q&A › Lore Consistency, #266.)  
   * Their entertainment houses are centered around Forway, where they serve an upscale clientele and gather information on targets.  
@@ -244,6 +423,55 @@
 
 # 
 
+# **Sand Toll**
+
+* **Isekai History**  
+  * Desert guides who hold the Sunpathing Towers. (See World Lore Q&A › Faction History, B5.)  
+  * Later they try to uprise, hold the Gandew region hostage and force a separation from Forway, but ultimately fail.  
+  * Comes from: The seven towers on the desert roads, and the Wozefaries hunted there.  
+* **History**  
+  * From 1140 A.G.  
+* **Area of operation**  
+  * The Gandew desert and Sundeath.  
+
+# 
+
+# **Second Signature**
+
+* **Isekai History**  
+  * People who want the Prosperity Treaty signed again. Ignored for now. (See World Lore Q&A › Faction History, B7.)  
+  * Comes from: The treaty is re-established one day, near the 2000s A.G.  
+* **History**  
+  * 1315 A.G., and still there in 1390 A.G.  
+* **Area of operation**  
+  * Freeish, Ganyrami and Deltacross, small in Sanbi and Forway.  
+
+# 
+
+# **Spanked Crown**
+
+* **Isekai History**  
+  * Sanbi loyalists who want their king back. (See World Lore Q&A › Faction History, A2.)  
+  * Comes from: The Sanbi King was humiliated by being publicly spanked, then dropped alive in the ocean (see World Timeline).  
+* **History**  
+  * 680 to 735 A.G.  
+* **Area of operation**  
+  * Sanbi and its woods, and Waterfall.  
+
+# 
+
+# **Thirty Days**
+
+* **Isekai History**  
+  * Loan sharks who stop competing and share one book. (See World Lore Q&A › Faction History, B2.)  
+  * Comes from: Sharks who buy each other’s debts start to talk, and a loan runs 30 days.  
+* **History**  
+  * 1070 A.G., and still there in 1390 A.G.  
+* **Area of operation**  
+  * Every big market.  
+
+# 
+
 # **Triangle Lovers**
 
 # **![][image6]**
@@ -252,6 +480,12 @@
   * Triangle Lovers: Three small bandit groups in Triangle City merged into a bigger one over time, perhaps with assistance from the ruling guilds to further micromanage everything. (See World Lore Q&A › Lore Consistency, #291.) When the Prosperity Treaty was enacted and Forway officials arrived in the city to establish the embassy and gather information, they were met with resistance. This resistance grew so fierce that the city turned on Forway in an attempt to establish itself as a kingdom. Forway tried to be precise in its killings to crumble the organization, but people’s devotion to the “triangle way“ proved too problematic. To prevent a massacre, Forway made a special deal where their Triangle embassy would have less administrative power over the city, and they opened an additional room in the city embassy dedicated to this faction for the sake of preventing a simple mistake on their end or, most likely, an adventurer, from blowing into a hot mess.  
 * **Isekai History**  
   * Three small bandit groups in Triangle city unified to control the city from the shadows, which worked, given the city's shady past to begin with. Their numbers are small compared to the city's size, but they work hand in hand with city officials to maintain as tight control as possible over people’s opinions and actions.  
+* **History**  
+  * Before 680 A.G.: three small bandit groups in Triangle City, merging into one.  
+  * 680 to 695 A.G.: their peak, reaching out over the island while they resist the embassy.  
+  * 705 A.G.: with the special deal signed, they are back to the city only, and steady from there.  
+  * Around 1190 A.G.: they take over the island’s villages.  
+  * 1390 A.G.: still there, same place, same size. (See World Lore Q&A › Faction History, A1 and A3.)  
 * **Area of operation**  
   * Triangle City.  
   * Triangle City’s underbelly. On the Interactive World Map, the Factions layer shows it. (See World Lore Q&A › Factions and Danger Types, F1.)  
@@ -267,6 +501,18 @@
 
 # 
 
+# **Wet Bottoms**
+
+* **Isekai History**  
+  * Smugglers in leaky boats, ended by the lighthouses. (See World Lore Q&A › Faction History, A2.)  
+  * Comes from: Section #9 of the Prosperity Treaty puts essential goods under Forway.  
+* **History**  
+  * 703 to 895 A.G.  
+* **Area of operation**  
+  * Endlessfog and the eastern seas.  
+
+# 
+
 # **Wood People**
 
 # **![][image4]**
@@ -277,6 +523,12 @@
   * Once a famous guild of Wood People killers that fell apart once some bad Wood Yabuca (apples) entered the group and steered them into banditry. Adventurers sought their head, and now they seem to be disbanded, but some say otherwise. They act similarly to Blue Wozens but blame Wood People instead. However, their motive is simply to make easy money rather than to seek revenge.  
   * They often harass villagers for protection money against Wood People, or they purposely set them to mindlessly attack the village in question.  
   * The name is ironic on purpose: a guild of Wood People killers that now lives off the Wood People. (See World Lore Q&A › Lore Consistency, #307.)  
+* **History**  
+  * 760 A.G.: an honest guild, started when Tolerideme’s new farms push into the trees.  
+  * 830 A.G.: their peak as an honest guild.  
+  * 905 A.G.: the turn to banditry, with their peak as bandits around 960 A.G.  
+  * 975 A.G.: hunted by adventurers, and seemingly gone by 1000 A.G.  
+  * 1085 A.G.: the last of them walk into Bahyum Castle on a bad mood day. (See World Lore Q&A › Faction History, A1 and A3.)  
 * **Area of operation**  
   * Mostly Tolerideme to Forway.  
   * From Tolerideme reaching into Forway, and Bahyum Castle, whose bandits are folded under them. On the Interactive World Map, the Factions layer shows it. (See World Lore Q&A › Factions and Danger Types, F8.)  

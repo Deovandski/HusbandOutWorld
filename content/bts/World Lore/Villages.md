@@ -101,7 +101,7 @@ A really old village in the middle of nowhere. There's a fair amount of inbreedi
 
 A village near Flatland, where a bandit group used broken weapons in their attacks, until adventurers flattened them a long time ago.
 
-The bandits of Broken Tip weren't even that special or big, but adventurers still gloat about it to this day that it became public knowledge. In their day they worked Flatland, Sundeath and the roads into Forway.
+The bandits of Broken Tip weren't even that special or big, but adventurers still gloat about it to this day that it became public knowledge. In their day they worked Flatland, Sundeath and the roads into Forway. They started around 705 A.G., when the weapons were still just out of the wars, were at their peak from 755 to 770 A.G., and were flattened around 775 A.G.
 
 ![][image12]
 
