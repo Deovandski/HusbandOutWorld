@@ -971,3 +971,46 @@ Two questions left from drafting the city and village layouts (M32), GitHub issu
 - `Land.md` › Bahyum: the village is to the east of the castle, and the road near the castle has barriers put in place as warzone protection. The map already has the village's point (1917, 362) east of the castle's (1880, 340), so nothing moved.
 - `Villages.md` › Midridge: they fish on the lakes in the transition area, mostly to the west of the village. On the map those lakes are the Midridge Ponds (F10), whose larger group is just west of the village's point (952, 1239).
 - The layout drafts in the vraki-atlas repository: the ring around the castle is a road with barriers, and Midridge has a way west to the ponds. Where each barrier stands is the AI's drawing, his to move.
+
+---
+
+## M34. What the cities look like: Aldemeri, Moody Castle, Blood, Gandew, Sundeath, One Way Camp, and Sweetlake's shore
+
+On 2026-12-24 Deovandski went through the city views that the AI had drawn in the vraki-atlas repository, and said what was wrong with each. What he said about the places themselves is here, word for word (he dictates: "word map" is the world map, "rodent stuff" was read as "roads and stuff").
+
+**Aldemeri**
+> Aldemeri is an example where there's some blocky gray things those need to be replaced with just ruins. Scattered all over. And some small houses and stuff. And you can actually see and still the vibe of the ruins from the word map itself.. The horizontal cuts in the terrain with water are basically an old leftover irrigation system that is basically still used to this day, so to speak.
+
+**Moody Castle**
+> The Bahyum castle is showing a orange-like blob in the middle. But that's wrong. That needs to actually be the castle. That appears on the word map.. Around that castle, there's the fortifications and the other protections. like barricade and palisade. And to the right of it, that's where the village is. which connects to a road going to the east.. In this protection around the castle, there is a road as well, but it's basically a heavy fortified area.
+
+**Blood**
+> blood city structure is actually really good. You just need to actually add the mountains to the south and the north of it to appear in the map as well. Also, it's more of a wooded area. around the city.. It currently looks a bit too barren.
+
+**Forway's End Lake**
+> 4-way has a lighthouse on the south of it, by a dock, and that's wrong. That's the end lake Which is basically a man-made lake that is just a sewage dump.... So the color is brownish, and we need to make it more visible that it's just an open sewage pit.
+
+**Gandew**
+> For Gandew, it shows like 2 roads appearing on the lower level. They do not exist. Gandew has a lot of rodent stuff inside the mountain.. Outside the mountains, the 3 tiers are you could say, almost like a Chinese rice farm, where it's very almost like 90-degree steps. Where it was cut into the mountain, and it's a massive circle around the mountain. And then several 100 feet above, then there's another circle. And then at the top of the mountain, there's the final circle with just a little bit more mountain atop. The Grand Hall uses that last bit of the mountain on top as part of its construction.
+
+**Gandew and Sundeath, inside**
+> SunDeath, like Gandew, a lot of it, actually is inside the. mountain... So I think we need to actually propose two views.. Initially, one from the outside in, and then another from the inside.
+>
+> For gandew, There's basically I believe either a stair or elevator inside the mountain that allows people to go between the levels.... You can actually look up the lore information for this.. And then outside the mountain, that's where I previously mentioned the sharp difference without any way to connect from the outside those three tiers of the mountain....
+>
+> And then SunDeath, it basically has that main door, so to speak, on the front of the mountain, and it goes inside. With all those roads that I drew inside, is basically inside the mountain.
+
+**Hifuna's One Way Camp**
+> Also, there's no road. And the encampment there, called one-way camp, also has palisade and stuff around it.
+
+**Sweetlake**
+> Also, there's a middle town between By Blood and By Sun that you drew and put everything there. Actually, split that up to move things to either be on By Blood or By Sun.
+
+**Applied**
+- `Land.md`: Aldemeri's ruins and irrigation system; the fortifications around the Moody Castle and the village's road to the east; One Way Camp's palisade.
+- `City.md`: Blood's mountains and woods; Sundeath inside its mountain, with the main door on the front. The world map's picture shows how that fits `City.md` › Pathway: two massive holes in the front of the mountain, behind a wall with one door. End Lake already said it is man-made and holds Forway's sewage, so nothing changed there.
+- `Kingdoms.md`: Gandew's three tiers, that nothing connects them from the outside, and the Grand Hall in the last bit of the mountain.
+- `content/world-map.json`: Sweetlake's five places leave the middle of the shore. Black Mead Inn moves from (372, 1408) to (303, 1338) and Sweetlake Embassy from (382, 1418) to (347, 1343), both in Bysun. Black Gold Trading moves from (392, 1426) to (470, 1476), Sticky Floor Hostel from (396, 1440) to (474, 1497) and Hive View Hotel from (376, 1436) to (452, 1512), all in Byblood. No source says which village each one is in, so the split and the spots are the AI's, his to move.
+
+**Still open, for him**
+- Gandew: is it a stair or an elevator between the levels? No World Lore doc says, so `Kingdoms.md` only says that people go between the levels inside the mountain.

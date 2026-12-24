@@ -5,7 +5,7 @@ status: questions asked 2026-11-21 (see content/bts/qa/World Lore/Land.md)
 
 # Aldemeri
 
-Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.
+Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. The ruins are scattered all over, and the horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.
 
 **Visual reference** (with some Japanese flair):
 
@@ -21,7 +21,7 @@ The Buhraies built Bahyum as their biggest research station ever (about 1,500 to
 
 #### Moody Castle
 
-Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. The road near it has barriers put in place as warzone protection, like the north-south division in Korea. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural & Crafted Resources):
+Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural & Crafted Resources):
 
 "Today's Bahyum-meter"
 
@@ -103,7 +103,7 @@ Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between
 
 #### One Way Camp
 
-A place to sleep at pearl level (a hostel or cheap hotel). The people that were shipped to Hifuna created the camp. Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity.
+A place to sleep at pearl level (a hostel or cheap hotel). The people that were shipped to Hifuna created the camp, and it has a palisade around it. Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity.
 
 # Land Regions
 

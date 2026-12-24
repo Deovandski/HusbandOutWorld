@@ -4,6 +4,7 @@
   * A rich environment of fauna and flora led several hunters (back before adventurers were a thing) to spend most of their lives around these parts. What started out as a single fire pit and nearby hut slowly grew into a conglomeration of stone fireplaces and a city around it.  
   * The firepits constantly feed carcasses and other garbage that can’t be used in order to smelt iron and other minerals alongside blacksmithing.   
   * Because of the community-driven spirit that gave rise to this city, the fire pits are publicly available and maintained.  
+  * There are mountains to the south and the north of the city, and it is more of a wooded area around it. (See World Lore Q&A › World Map, M34.)  
 * **Royalty/Politics**  
   * The retired hunters gather around the conglomeration of stone fireplaces every day to aid in city management.  
   * Since there is no representative/governor/king, this city does not have a strong voice in the ForWay meetings. Forway tried to pressure them to have a governmental approach, but received a backlash (animal guts poured on their Blood Embassy.)  
@@ -927,6 +928,7 @@
 
 * **Isekai History**  
   * See World Timeline.  
+  * A lot of Sundeath is inside the mountain, roads included. It has a main door on the front of the mountain, and it goes inside. (See World Lore Q&A › World Map, M34.)  
 * **Royalty/Politics**  
   * They have a royal family line that commands everything.  
   * The word of the pharaoh is absolute. They wear a gold crown with jewels.  

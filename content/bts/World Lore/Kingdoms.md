@@ -144,7 +144,7 @@ Big wood trunks mixed with Bone Wood:
 
 # Gandew (Gandewian)
 
-Gandew Mountain is about 6 km tall. You have to travel above ground to Sundeath: underground, monsters mess with the tunnels, and people would probably get lost.
+Gandew Mountain is about 6 km tall. Outside it has three tiers, almost like a Chinese rice farm: near 90-degree steps cut into the mountain, each one a massive circle around it, with several hundred feet between the first two and just a little bit more mountain above the last. Nothing connects the tiers from the outside; people go between the levels inside the mountain, where Gandew has a lot of its roads. You have to travel above ground to Sundeath: underground, monsters mess with the tunnels, and people would probably get lost.
 
 #### Royalty and politics
 
@@ -239,7 +239,7 @@ Names often lean toward Asian names, especially Chinese and Japanese. City names
 - **Tower Training (#1):** a central training tower, now more tradition than protection. Every young Darfaries must train there for a year.
 - **Central Farm (#2):** where local crops, Rakuja included, are grown most intensively.
 - **Central Herd (#3):** where most Woolies live, and most meat and milk is produced.
-- **Grand Hall (#4):** where the current king and his family live.
+- **Grand Hall (#4):** where the current king and his family live. It uses the last bit of the mountain on top as part of its construction.
 
   ![][image29]
 
