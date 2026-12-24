@@ -432,7 +432,8 @@
   * Comes from: The seven towers on the desert roads, and the Wozefaries hunted there.  
 * **History**  
   * From 1140 A.G.  
-  * 1325 to 1335 A.G.: the uprising, which fails. (See World Lore Q&A › Faction History, B5.)  
+  * 1325 to 1335 A.G.: the uprising, which fails.  
+  * 1360 A.G.: the last of them are guides again. (See World Lore Q&A › Faction History, B5.)  
 * **Area of operation**  
   * The Gandew desert and Sundeath.  
 

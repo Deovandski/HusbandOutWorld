@@ -15,7 +15,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Fa
 | B2 | Thirty Days | Applied |
 | B3 | Paid Tusks | Applied |
 | B4 | Pearl Tax | Applied |
-| B5 | Sand Toll | Applied, one year open |
+| B5 | Sand Toll | Applied |
 | B6 | Quest Makers | Dropped |
 | B7 | Second Signature | Applied |
 | C1 | The war the alcohol tax paid for | Applied |
@@ -170,7 +170,13 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Fa
 **Applied**
 - `Factions.md`: Sand Toll › History.
 
-**Open:** the AI proposes that the last of them are guides again by 1360 A.G. The question he answered didn't have that year in it, so it isn't in the World Lore.
+**Asked** (2026-12-24): "One date is left: are the last of the Sand Toll guides again by 1360, 25 years after their uprising fails?"
+
+**Deovandski's answer** (2026-12-24, word for word)
+> Good on the Sand Toll guides. I will crosscheck everything on atlas
+
+**Applied**
+- `Factions.md`: Sand Toll › History, the year 1360 A.G.
 
 ---
 
