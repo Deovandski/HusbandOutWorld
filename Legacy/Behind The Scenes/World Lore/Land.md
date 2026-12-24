@@ -167,6 +167,7 @@
     * **Woodland**: The wooded lower land in the south-west, nearest Woodland, the land past the map's edge (see Woodland). (See World Lore Q&A › Fauna, Flora and Beasts, L12.)  
   * **Highlands** (See World Lore Q&A › Fauna, Flora and Beasts, L16.)  
     * **Buhraies Plains**: The plateau inside Tolerideme's cliffs (see Buhraies Plains). (See World Lore Q&A › Fauna, Flora and Beasts, L2.)  
+    * **Endlessboil**: The mountain in the middle of the Endless Forest (see Endlessboil). (See World Lore Q&A › World Zoning, Z3.)  
     * **Fuhrair Mountains**: The mountains by the desert, with the strips by Fuhrair and Old Fuhrair and the Flatland pass. Not to be confused with Fuhrair, the place (see Fuhrair). (See World Lore Q&A › Fauna, Flora and Beasts, L7 and L17.)  
     * **Hifuna**: The land of Hifuna (see Hifuna). (See World Lore Q&A › Fauna, Flora and Beasts, L16.)  
     * **Nari Mountains**: The mountains between Blood and Freeish. (See World Lore Q&A › Fauna, Flora and Beasts, L17.)  
