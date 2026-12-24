@@ -1807,6 +1807,10 @@
   "en": "Read more: Flora › Domar Carbey",
   "t": "了解更多：植物 › 多马尔卡贝"
  },
+ "4e65fe009c5b": {
+  "en": "A Hash mutation is rarer the farther from Hifuna. Each zone of the map has one band; a few places and road circles have their own, as the author ruled.",
+  "t": "离希富纳越远，哈什突变就越罕见。地图的每个分区只有一个等级；少数地点和道路圆圈另有自己的等级，由作者裁定。"
+ },
  "4eb7f76fe89d": {
   "en": "More for Forests",
   "t": "森林的更多选项"
@@ -2846,6 +2850,10 @@
  "7c1c440d2cfd": {
   "en": "Life 'n' Oasis Resort",
   "t": "生命与绿洲度假村"
+ },
+ "7c2681d5d032": {
+  "en": "Points, roads and regions: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/world-map.json\" translate=\"no\">content/world-map.json</a> and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/water-regions.json\" translate=\"no\">content/water-regions.json</a>, with the borders in <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/zones.json\" translate=\"no\">content/zones.json</a>, drawn over <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/World%20Map/World%20Map%20%28No%20Names%29.png\" translate=\"no\">World Map (No Names).png</a> and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/World%20Map/World%20Map%20%28Final%29.png\" translate=\"no\">World Map (Final).png</a>. The same data for other projects: <a href=\"/data/world-map.json\" translate=\"no\">/data/world-map.json</a>. <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
+  "t": "点、道路和区域：<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/world-map.json\" translate=\"no\">content/world-map.json</a> 和 <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/water-regions.json\" translate=\"no\">content/water-regions.json</a>，边界见 <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/zones.json\" translate=\"no\">content/zones.json</a>，绘制在 <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/World%20Map/World%20Map%20%28No%20Names%29.png\" translate=\"no\">World Map (No Names).png</a> 和 <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/World%20Map/World%20Map%20%28Final%29.png\" translate=\"no\">World Map (Final).png</a> 之上。供其他项目使用的同一份数据：<a href=\"/data/world-map.json\" translate=\"no\">/data/world-map.json</a>。<a href=\"/about/ai-disclosure/\">AI 使用说明</a>"
  },
  "7c72eab3f9a3": {
   "en": "Move Fanchaki: Alt+Up or Alt+Down",
@@ -4775,6 +4783,10 @@
   "en": "<span class=\"layer-map__code\" translate=\"no\">F4</span> Cruro Swamps",
   "t": "<span class=\"layer-map__code\" translate=\"no\">F4</span> 克鲁罗沼泽"
  },
+ "cc92472900e0": {
+  "en": "Highlands <span class=\"layer-map__count\">5</span>",
+  "t": "高地 <span class=\"layer-map__count\">5</span>"
+ },
  "cce370d2f978": {
   "en": "Rare",
   "t": "稀少"
@@ -5174,6 +5186,10 @@
  "df86a2b1428b": {
   "en": "Never Robbed Hotel",
   "t": "从未被抢酒店"
+ },
+ "df9433d2bdd5": {
+  "en": "Randy's Payupfront",
+  "t": "兰迪的先付店"
  },
  "dfadd79ceff2": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S8</span> Eastreach",

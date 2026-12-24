@@ -23,6 +23,10 @@
   "en": "Its script and styles",
   "t": "Script và style của nó"
  },
+ "035131fb6608": {
+  "en": "The workflow copies data and pictures, checks them and refuses anything else. We worked this reason out ourselves.",
+  "t": "Workflow sao chép dữ liệu và hình, kiểm tra chúng và từ chối mọi thứ khác. Chúng tôi tự suy ra lý do này."
+ },
  "0366b4f335f9": {
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "Story Chronology, ngày sinh, lore và tiểu thuyết"
@@ -42,6 +46,10 @@
  "094090718404": {
   "en": "Choice: ",
   "t": "Lựa chọn:"
+ },
+ "0a149e6b8c25": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>: the layouts in <code translate=\"no\">drafts/layouts/</code>, the finished views in <code translate=\"no\">views/</code>",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>: các bố cục trong <code translate=\"no\">drafts/layouts/</code>, các hình nhìn hoàn chỉnh trong <code translate=\"no\">views/</code>"
  },
  "0a463b4cdae6": {
   "en": "Technical specification",
@@ -87,13 +95,25 @@
   "en": "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)",
   "t": "<code translate=\"no\">Legacy/</code>, bản gốc của tác giả, và <code translate=\"no\">content/</code>, chỉ gồm những gì Legacy không có (sửa lỗi hiển thị, văn bản thay thế, tóm tắt, sơ đồ trang)"
  },
+ "138966618fd5": {
+  "en": "in Vraki Atlas, his map editor",
+  "t": "trong Vraki Atlas, trình chỉnh sửa bản đồ của anh ấy"
+ },
  "13a11f615f10": {
   "en": "Bad Mood or Furious",
   "t": "Cáu kỉnh hoặc Giận dữ"
  },
+ "1422ec66f3ad": {
+  "en": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games.",
+  "t": "Bản đồ được chia thành các vùng phủ kín toàn bộ, không hở và không chồng lên nhau, và mỗi lớp chỉ gọi tên các vùng thay vì tự vẽ đường biên riêng: vùng nước, vùng đất, nơi các sinh vật sống, phe phái, kinh tế và mối nguy hiểm. Tác giả yêu cầu một cách phân vùng duy nhất nằm dưới tất cả, để một đường biên dời một lần là dời ở mọi nơi, ở đây và trong các trò chơi."
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "trong trình duyệt, hoặc cài như một ứng dụng"
+ },
+ "15edfb4da476": {
+  "en": "Made in",
+  "t": "Làm trong"
  },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
@@ -102,6 +122,10 @@
  "183a3b22852f": {
   "en": "The site can be installed on phones and computers from Settings › App. Pages always come from the server first, so a reader sees a new version on the very next visit; only styles and scripts with a version in their address are served from the saved copy first.",
   "t": "Trang web có thể cài lên điện thoại và máy tính từ Cài đặt › Ứng dụng. Các trang luôn lấy từ máy chủ trước, nên người đọc thấy phiên bản mới ngay ở lần ghé thăm kế tiếp; chỉ các kiểu dáng và tập lệnh có số phiên bản trong địa chỉ mới được lấy từ bản đã lưu trước."
+ },
+ "186d26b5a9be": {
+  "en": "draws the layers and gives every one its zones' borders",
+  "t": "vẽ các lớp và cho mỗi lớp đường biên của các vùng thuộc lớp đó"
  },
  "19b6251f5125": {
   "en": "Nothing translated twice",
@@ -150,6 +174,10 @@
  "2a6ae304bc3f": {
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
   "t": "Trang web này được dựng và xuất bản ra sao, câu chữ của nó đến từ đâu, hai lớp nội dung, bản dịch và tìm kiếm hoạt động thế nào, và làm sao bản đồ, công cụ lập hành trình cùng các tiện ích trên mọi trang biết phải hiển thị gì. Mỗi bản đặc tả mở đầu bằng một lưu đồ, rồi đến bảng đặc tả, rồi đến phần diễn giải và lý do."
+ },
+ "2b40f439dba1": {
+  "en": "or takes a picture made by hand",
+  "t": "hoặc dùng một hình làm bằng tay"
  },
  "2b59cd20728b": {
   "en": "Broken builds show before merging",
@@ -263,6 +291,10 @@
   "en": "The build",
   "t": "Bản build"
  },
+ "43229584fd73": {
+  "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
+  "t": "Các bố cục là bản nháp cho đến khi tác giả duyệt, và mỗi tệp đều ghi nó là loại nào. Các trò chơi cũng hiển thị bản nháp. Các trang của website này thì không."
+ },
  "444413d9b07f": {
   "en": "every key listed in the privacy policy",
   "t": "mọi khóa được liệt kê trong chính sách quyền riêng tư"
@@ -275,6 +307,10 @@
   "en": "Scope",
   "t": "Phạm vi"
  },
+ "4892ede94550": {
+  "en": "From the author's layout to the games",
+  "t": "Từ bố cục của tác giả đến các trò chơi"
+ },
  "4bed336194a9": {
   "en": "Output",
   "t": "Kết quả"
@@ -282,6 +318,10 @@
  "4c8f23bbbd6e": {
   "en": "The translation store",
   "t": "Kho bản dịch"
+ },
+ "4db3ea2de1d2": {
+  "en": "Each repository pulls with its own workflow and opens a pull request, so the author sees the pictures before they land, and no repository holds a key to another. We worked this reason out ourselves.",
+  "t": "Mỗi kho mã tự kéo về bằng workflow của mình và mở một pull request, nên tác giả thấy các hình trước khi chúng được đưa vào, và không kho nào giữ chìa khóa của kho khác. Chúng tôi tự suy ra lý do này."
  },
  "4fa8cc860c52": {
   "en": "Tools",
@@ -335,6 +375,10 @@
   "en": "Saved keys",
   "t": "Các khóa đã lưu"
  },
+ "56ee1a43d80d": {
+  "en": "The pictures, and where to walk",
+  "t": "Các hình, và những chỗ đi lại được"
+ },
  "578d35f4e3b4": {
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
   "t": "Công khai là những gì blog cũ đã hiện, cộng với mọi mục mà tác giả đã viết Website Description. Hậu trường thêm toàn bộ ghi chú của anh ấy, có spoiler, và nằm sau công tắc ở đầu mỗi trang. Cả hai đều là góc nhìn của cùng một ghi chú, không bao giờ là hai bản sao."
@@ -354,6 +398,14 @@
  "5b75ee62a416": {
   "en": "Who reads it?",
   "t": "Ai đọc nó?"
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5d52bb5c6495": {
+  "en": "Kept in",
+  "t": "Lưu trong"
  },
  "5f9b297bc73c": {
   "en": "The calendar",
@@ -407,6 +459,10 @@
   "en": "behind the spoiler switch",
   "t": "sau công tắc spoiler"
  },
+ "674450b35652": {
+  "en": "Who reads them?",
+  "t": "Ai đọc chúng?"
+ },
  "6754d11312ad": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman và chiến dịch Vraki West March lấy số liệu du hành từ /data/travel.json, nên chỗ nào không khớp thì sửa ở đây trước rồi mới chuyển sang. Phần du hành chỉ có trong trò chơi thì ở lại trong trò chơi."
@@ -423,9 +479,17 @@
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "Bản build dừng lại nếu một quy tắc nhắc tới con đường hay địa điểm mà tệp bản đồ không có."
  },
+ "68ae74171b6e": {
+  "en": "Vraki Atlas draws the view",
+  "t": "Vraki Atlas vẽ hình nhìn"
+ },
  "6a29f08e06f5": {
   "en": "Saves",
   "t": "Lưu"
+ },
+ "6b4b8dcb8809": {
+  "en": "The views, for adventures at the table",
+  "t": "Các hình nhìn, cho những cuộc phiêu lưu trên bàn chơi"
  },
  "6d0f194d6b77": {
   "en": "Check pictures and size",
@@ -511,6 +575,10 @@
   "en": "No",
   "t": "Không"
  },
+ "82a914d7c9d4": {
+  "en": "City views for the games",
+  "t": "Hình nhìn thành phố cho các trò chơi"
+ },
  "82d0fd3b0c49": {
   "en": "Minutes since 6am",
   "t": "Số phút kể từ 6 giờ sáng"
@@ -530,6 +598,10 @@
  "8636deb37fc5": {
   "en": "The same for everyone",
   "t": "Giống nhau với mọi người"
+ },
+ "86b88cb4da27": {
+  "en": "The author edits a layout",
+  "t": "Tác giả sửa một bố cục"
  },
  "86f428c90934": {
   "en": "a static website",
@@ -571,6 +643,10 @@
   "en": "Photos keep no location",
   "t": "Ảnh không giữ vị trí"
  },
+ "8e0388c0fdaa": {
+  "en": "Nothing foreign runs",
+  "t": "Không chạy thứ gì từ bên ngoài"
+ },
  "8ea68e94547e": {
   "en": "Abridged notes",
   "t": "Ghi chú rút gọn"
@@ -578,6 +654,10 @@
  "8f6061d86493": {
   "en": "From the author's notes to your screen",
   "t": "Từ ghi chú của tác giả đến màn hình của bạn"
+ },
+ "908cfd11f7e8": {
+  "en": "<code translate=\"no\">content/city-views/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/city-views/</code>, một bản sao không ai sửa ở đây"
  },
  "90d4aad0c32e": {
   "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
@@ -602,6 +682,10 @@
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
   "t": "mỗi đoạn văn, tiêu đề hay nút, được đặt tên bằng một mã băm của phần tiếng Anh"
+ },
+ "955c09cfd945": {
+  "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, factions and danger), <code translate=\"no\">content/zones.json</code> (every border), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
+  "t": "<code translate=\"no\">content/world-map.json</code> (địa điểm, vòng trên đường, tuyến đường, nhãn, phe phái và nguy hiểm), <code translate=\"no\">content/zones.json</code> (mọi đường biên), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"
  },
  "9580fcbce0c3": {
   "en": "Plain text",
@@ -655,6 +739,10 @@
   "en": "in each language",
   "t": "bằng mỗi ngôn ngữ"
  },
+ "9e755fab4798": {
+  "en": "The layouts, to draw its own towns",
+  "t": "Các bố cục, để vẽ thị trấn của riêng nó"
+ },
  "a05fb425e0f0": {
   "en": "the switch, the language, game scores, the map's layers",
   "t": "công tắc, ngôn ngữ, điểm trò chơi, các lớp bản đồ"
@@ -666,6 +754,10 @@
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "kèm chính dòng của tác giả và một liên kết quay lại"
+ },
+ "a42c1e928327": {
+  "en": "A city view is a picture of a city, a kingdom or a village from above, with a data file that says where its spots, streets, lamps and ways out are. The data is the same for every type of background. Pixel art is the first type, and an oil painting of the same city could stand beside it with nothing else to change.",
+  "t": "Hình nhìn thành phố là hình một thành phố, vương quốc hoặc ngôi làng nhìn từ trên xuống, kèm một tệp dữ liệu cho biết các địa điểm, đường phố, đèn và lối ra của nó nằm ở đâu. Dữ liệu giống nhau cho mọi loại nền. Pixel art là loại đầu tiên, và một bức tranh sơn dầu của cùng thành phố đó có thể đứng cạnh mà không cần đổi gì khác."
  },
  "a4a610b121ca": {
   "en": "Each language",
@@ -723,6 +815,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "Muốn xem số liệu trực tiếp của đúng bản build này (commit, số trang, tiến độ dịch, thông số trình duyệt của bạn)? Đó là <a href=\"/debug/\">Thống kê cho dân kỹ thuật</a>. Trang này là lý do. Trang kia là cái gì."
  },
+ "b5d8f3c9296e": {
+  "en": "after the author merges",
+  "t": "sau khi tác giả gộp"
+ },
  "b61bd9acfee4": {
   "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
   "t": "Không có gì được gõ tay vào lịch: bản build thu thập mọi ngày ở mỗi lần build. Các tháng, độ dài của chúng và các ngày trong tuần lấy từ bảng tính World Calendar, cũng là bảng mà Bahyum kế dùng để đếm."
@@ -778,6 +874,10 @@
  "be5410b4fab4": {
   "en": "One map, three projects",
   "t": "Một bản đồ, ba dự án"
+ },
+ "be827a7e385b": {
+  "en": "Every step can be seen",
+  "t": "Mọi bước đều nhìn thấy được"
  },
  "c015c4e85c71": {
   "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
@@ -846,6 +946,10 @@
  "c9698906ef77": {
   "en": "Quick check",
   "t": "Kiểm tra nhanh"
+ },
+ "cca34081e1c5": {
+  "en": "several times a day, and keeps one pull request open",
+  "t": "nhiều lần mỗi ngày, và chỉ giữ một pull request mở"
  },
  "cd70703df30d": {
   "en": "AI tools",
@@ -939,9 +1043,17 @@
   "en": "gadgets other sites can use",
   "t": "tiện ích các trang khác dùng được"
  },
+ "dec1c07339b1": {
+  "en": "This repository looks for changes",
+  "t": "Kho mã này tìm các thay đổi"
+ },
  "dece89b2a8ce": {
   "en": "<code translate=\"no\">\"saves\"</code> in <code translate=\"no\">content/site.json</code>; the build stops if one isn't in the policy",
   "t": "<code translate=\"no\">\"saves\"</code> trong <code translate=\"no\">content/site.json</code>; bản build dừng lại nếu có khóa nào không nằm trong chính sách"
+ },
+ "df26a7d51f12": {
+  "en": "The author asked for one place that every game takes the cities from, so moving a market once moves it everywhere.",
+  "t": "Tác giả yêu cầu một nơi duy nhất để mọi trò chơi lấy các thành phố, để dời một khu chợ một lần là dời ở mọi nơi."
  },
  "e19e268f267b": {
   "en": "Online first, text copies offline",
@@ -1067,9 +1179,17 @@
   "en": "Online?",
   "t": "Có mạng?"
  },
+ "fdbf54cd08c9": {
+  "en": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type",
+  "t": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (có những gì), <code translate=\"no\">types.json</code> (các loại nền), một tệp dữ liệu và một bố cục cho mỗi nơi, một hình cho mỗi nơi và mỗi loại nền"
+ },
  "fdcea16782a3": {
   "en": "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget",
   "t": "<code translate=\"no\">/data/*-example.html</code>, mỗi tiện ích một trang trơn"
+ },
+ "fe028e5e35ba": {
+  "en": "The city views",
+  "t": "Các hình nhìn thành phố"
  },
  "ff80d55f8c0c": {
   "en": "Full build",

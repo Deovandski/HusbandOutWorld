@@ -23,6 +23,10 @@
   "en": "Its script and styles",
   "t": "它的脚本和样式"
  },
+ "035131fb6608": {
+  "en": "The workflow copies data and pictures, checks them and refuses anything else. We worked this reason out ourselves.",
+  "t": "工作流只复制数据和图片，对其进行检查，并拒绝其他一切。这个理由是我们自己推断出来的。"
+ },
  "0366b4f335f9": {
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "故事年表、生日、设定和小说"
@@ -42,6 +46,10 @@
  "094090718404": {
   "en": "Choice: ",
   "t": "选择："
+ },
+ "0a149e6b8c25": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>: the layouts in <code translate=\"no\">drafts/layouts/</code>, the finished views in <code translate=\"no\">views/</code>",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>：布局在 <code translate=\"no\">drafts/layouts/</code>，完成的俯视图在 <code translate=\"no\">views/</code>"
  },
  "0a463b4cdae6": {
   "en": "Technical specification",
@@ -87,13 +95,25 @@
   "en": "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)",
   "t": "<code translate=\"no\">Legacy/</code>，作者的原稿；以及 <code translate=\"no\">content/</code>，只放 Legacy 没有的东西（显示修正、替代文字、摘要、页面地图）"
  },
+ "138966618fd5": {
+  "en": "in Vraki Atlas, his map editor",
+  "t": "在他的地图编辑器 Vraki Atlas 中"
+ },
  "13a11f615f10": {
   "en": "Bad Mood or Furious",
   "t": "坏心情或暴怒"
  },
+ "1422ec66f3ad": {
+  "en": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games.",
+  "t": "地图被划分成一个个分区，既无空隙也不重叠地铺满整张地图；每个图层只点名分区，而不画自己的边界：水域、陆地区域、生物的栖息地、派系、经济和危险。作者要求在它们之下只用一套分区，这样边界移动一次，这里和游戏里就处处都跟着移动。"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "在浏览器中，或作为应用安装"
+ },
+ "15edfb4da476": {
+  "en": "Made in",
+  "t": "制作于"
  },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
@@ -102,6 +122,10 @@
  "183a3b22852f": {
   "en": "The site can be installed on phones and computers from Settings › App. Pages always come from the server first, so a reader sees a new version on the very next visit; only styles and scripts with a version in their address are served from the saved copy first.",
   "t": "网站可以从设置 › 应用安装到手机和电脑上。页面总是先从服务器获取，所以读者在下一次访问就能看到新版本；只有地址里带版本号的样式和脚本才会先用保存的副本。"
+ },
+ "186d26b5a9be": {
+  "en": "draws the layers and gives every one its zones' borders",
+  "t": "绘制图层，并让每个图层用上所属分区的边界"
  },
  "19b6251f5125": {
   "en": "Nothing translated twice",
@@ -150,6 +174,10 @@
  "2a6ae304bc3f": {
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
   "t": "本网站如何构建和发布，文字从何而来，两个层、翻译和搜索如何运作，以及地图、旅行规划器和每个页面上的小部件如何知道该显示什么。每项规格都以流程图开头，接着是规格表，然后是说明和理由。"
+ },
+ "2b40f439dba1": {
+  "en": "or takes a picture made by hand",
+  "t": "或采用手工制作的图片"
  },
  "2b59cd20728b": {
   "en": "Broken builds show before merging",
@@ -263,6 +291,10 @@
   "en": "The build",
   "t": "构建"
  },
+ "43229584fd73": {
+  "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
+  "t": "布局在作者批准之前都是草稿，每个文件都注明了自己是哪一种。游戏也会显示草稿，本网站的页面则不会。"
+ },
  "444413d9b07f": {
   "en": "every key listed in the privacy policy",
   "t": "每个键都列在隐私政策中"
@@ -275,6 +307,10 @@
   "en": "Scope",
   "t": "范围"
  },
+ "4892ede94550": {
+  "en": "From the author's layout to the games",
+  "t": "从作者的布局到游戏"
+ },
  "4bed336194a9": {
   "en": "Output",
   "t": "输出"
@@ -282,6 +318,10 @@
  "4c8f23bbbd6e": {
   "en": "The translation store",
   "t": "翻译库"
+ },
+ "4db3ea2de1d2": {
+  "en": "Each repository pulls with its own workflow and opens a pull request, so the author sees the pictures before they land, and no repository holds a key to another. We worked this reason out ourselves.",
+  "t": "每个仓库都用自己的工作流拉取，并打开一个拉取请求，因此作者能在图片落地之前先看到它们，也没有哪个仓库握有另一个仓库的密钥。这个理由是我们自己推断出来的。"
  },
  "4fa8cc860c52": {
   "en": "Tools",
@@ -335,6 +375,10 @@
   "en": "Saved keys",
   "t": "保存的键"
  },
+ "56ee1a43d80d": {
+  "en": "The pictures, and where to walk",
+  "t": "图片，以及可以走的地方"
+ },
  "578d35f4e3b4": {
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
   "t": "“公开”是旧博客展示过的内容，加上作者写了 Website Description 的条目。“幕后”加入了他的完整笔记（含剧透），放在每个页面顶部的开关后面。两者是同一份笔记的两种视图，绝不是两份副本。"
@@ -354,6 +398,14 @@
  "5b75ee62a416": {
   "en": "Who reads it?",
   "t": "谁在读它？"
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5d52bb5c6495": {
+  "en": "Kept in",
+  "t": "存放于"
  },
  "5f9b297bc73c": {
   "en": "The calendar",
@@ -407,6 +459,10 @@
   "en": "behind the spoiler switch",
   "t": "在剧透开关后面"
  },
+ "674450b35652": {
+  "en": "Who reads them?",
+  "t": "谁来读取？"
+ },
  "6754d11312ad": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman 和 Vraki West March 战役的旅行数字都取自 /data/travel.json，所以有不一致时先在这里修正，再移植过去。只有游戏才有的旅行规则留在游戏里。"
@@ -423,9 +479,17 @@
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "如果某条规则提到地图文件里没有的道路或地点，构建就会停止。"
  },
+ "68ae74171b6e": {
+  "en": "Vraki Atlas draws the view",
+  "t": "Vraki Atlas 绘制俯视图"
+ },
  "6a29f08e06f5": {
   "en": "Saves",
   "t": "保存"
+ },
+ "6b4b8dcb8809": {
+  "en": "The views, for adventures at the table",
+  "t": "俯视图，用于桌上的冒险"
  },
  "6d0f194d6b77": {
   "en": "Check pictures and size",
@@ -511,6 +575,10 @@
   "en": "No",
   "t": "否"
  },
+ "82a914d7c9d4": {
+  "en": "City views for the games",
+  "t": "供游戏使用的城市俯视图"
+ },
  "82d0fd3b0c49": {
   "en": "Minutes since 6am",
   "t": "从早上 6 点起的分钟数"
@@ -530,6 +598,10 @@
  "8636deb37fc5": {
   "en": "The same for everyone",
   "t": "对每个人都一样"
+ },
+ "86b88cb4da27": {
+  "en": "The author edits a layout",
+  "t": "作者编辑布局"
  },
  "86f428c90934": {
   "en": "a static website",
@@ -571,6 +643,10 @@
   "en": "Photos keep no location",
   "t": "照片不保留位置"
  },
+ "8e0388c0fdaa": {
+  "en": "Nothing foreign runs",
+  "t": "不运行任何外来的东西"
+ },
  "8ea68e94547e": {
   "en": "Abridged notes",
   "t": "精简版笔记"
@@ -578,6 +654,10 @@
  "8f6061d86493": {
   "en": "From the author's notes to your screen",
   "t": "从作者的笔记到你的屏幕"
+ },
+ "908cfd11f7e8": {
+  "en": "<code translate=\"no\">content/city-views/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/city-views/</code>，一份没有人在这里编辑的副本"
  },
  "90d4aad0c32e": {
   "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
@@ -602,6 +682,10 @@
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
   "t": "每个段落、标题或按钮，都以其英文的哈希值命名"
+ },
+ "955c09cfd945": {
+  "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, factions and danger), <code translate=\"no\">content/zones.json</code> (every border), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
+  "t": "<code translate=\"no\">content/world-map.json</code>（地点、道路圆圈、路线、标签、派系和危险）、<code translate=\"no\">content/zones.json</code>（所有边界）、<code translate=\"no\">content/water-regions.json</code>、<code translate=\"no\">content/habitats.json</code>"
  },
  "9580fcbce0c3": {
   "en": "Plain text",
@@ -655,6 +739,10 @@
   "en": "in each language",
   "t": "以每种语言呈现"
  },
+ "9e755fab4798": {
+  "en": "The layouts, to draw its own towns",
+  "t": "布局，用来绘制它自己的城镇"
+ },
  "a05fb425e0f0": {
   "en": "the switch, the language, game scores, the map's layers",
   "t": "开关、语言、游戏分数、地图图层"
@@ -666,6 +754,10 @@
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "附上作者自己的原话和返回链接"
+ },
+ "a42c1e928327": {
+  "en": "A city view is a picture of a city, a kingdom or a village from above, with a data file that says where its spots, streets, lamps and ways out are. The data is the same for every type of background. Pixel art is the first type, and an oil painting of the same city could stand beside it with nothing else to change.",
+  "t": "城市俯视图是从上方看一座城市、一个王国或一个村庄的图片，附带一个数据文件，说明其中的地点、街道、灯和出口在哪里。无论哪种背景，数据都一样。像素画是第一种类型，同一座城市的油画也可以与它并列，其他什么都不用改。"
  },
  "a4a610b121ca": {
   "en": "Each language",
@@ -723,6 +815,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "想看这次构建的实时数据（提交、页面数、翻译进度、你的浏览器规格）？那是<a href=\"/debug/\">详细统计信息</a>。本页讲的是“为什么”，那一页讲的是“是什么”。"
  },
+ "b5d8f3c9296e": {
+  "en": "after the author merges",
+  "t": "在作者合并之后"
+ },
  "b61bd9acfee4": {
   "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
   "t": "历法里没有手动输入任何东西：每次构建时，构建过程都会收集所有日期。月份、各月长度和星期几来自世界历法电子表格，巴休姆计计数用的也是这张表。"
@@ -778,6 +874,10 @@
  "be5410b4fab4": {
   "en": "One map, three projects",
   "t": "一张地图，三个项目"
+ },
+ "be827a7e385b": {
+  "en": "Every step can be seen",
+  "t": "每一步都看得见"
  },
  "c015c4e85c71": {
   "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
@@ -846,6 +946,10 @@
  "c9698906ef77": {
   "en": "Quick check",
   "t": "快速检查"
+ },
+ "cca34081e1c5": {
+  "en": "several times a day, and keeps one pull request open",
+  "t": "每天数次，并始终只保留一个打开的拉取请求"
  },
  "cd70703df30d": {
   "en": "AI tools",
@@ -939,9 +1043,17 @@
   "en": "gadgets other sites can use",
   "t": "个其他网站可用的小部件"
  },
+ "dec1c07339b1": {
+  "en": "This repository looks for changes",
+  "t": "本仓库检查有无变化"
+ },
  "dece89b2a8ce": {
   "en": "<code translate=\"no\">\"saves\"</code> in <code translate=\"no\">content/site.json</code>; the build stops if one isn't in the policy",
   "t": "<code translate=\"no\">content/site.json</code> 里的 <code translate=\"no\">\"saves\"</code>；如果有哪个不在政策里，构建就会停止"
+ },
+ "df26a7d51f12": {
+  "en": "The author asked for one place that every game takes the cities from, so moving a market once moves it everywhere.",
+  "t": "作者要求让所有游戏都从同一个地方取得城市，这样集市移动一次，就处处都跟着移动。"
  },
  "e19e268f267b": {
   "en": "Online first, text copies offline",
@@ -1067,9 +1179,17 @@
   "en": "Online?",
   "t": "在线？"
  },
+ "fdbf54cd08c9": {
+  "en": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type",
+  "t": "<code translate=\"no\">/data/city-views/</code>：<code translate=\"no\">index.json</code>（有哪些内容）、<code translate=\"no\">types.json</code>（背景类型），每个地点一个数据文件和一个布局，每个地点的每种背景类型一张图片"
+ },
  "fdcea16782a3": {
   "en": "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget",
   "t": "<code translate=\"no\">/data/*-example.html</code>，每个小部件一个空白页面"
+ },
+ "fe028e5e35ba": {
+  "en": "The city views",
+  "t": "城市俯视图"
  },
  "ff80d55f8c0c": {
   "en": "Full build",

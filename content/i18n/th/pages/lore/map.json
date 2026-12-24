@@ -1807,6 +1807,10 @@
   "en": "Read more: Flora › Domar Carbey",
   "t": "อ่านเพิ่มเติม: พืช › โดมาร์คาร์บีย์"
  },
+ "4e65fe009c5b": {
+  "en": "A Hash mutation is rarer the farther from Hifuna. Each zone of the map has one band; a few places and road circles have their own, as the author ruled.",
+  "t": "การกลายพันธุ์แบบแฮชยิ่งห่างจากฮิฟูนายิ่งหายาก แต่ละโซนบนแผนที่มีแถบเดียว บางที่และวงบนถนนบางวงมีแถบของตัวเอง ตามคำตัดสินของผู้เขียน"
+ },
  "4eb7f76fe89d": {
   "en": "More for Forests",
   "t": "ตัวเลือกเพิ่มเติมของ ป่า"
@@ -2846,6 +2850,10 @@
  "7c1c440d2cfd": {
   "en": "Life 'n' Oasis Resort",
   "t": "รีสอร์ตชีวิตและโอเอซิส"
+ },
+ "7c2681d5d032": {
+  "en": "Points, roads and regions: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/world-map.json\" translate=\"no\">content/world-map.json</a> and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/water-regions.json\" translate=\"no\">content/water-regions.json</a>, with the borders in <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/zones.json\" translate=\"no\">content/zones.json</a>, drawn over <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/World%20Map/World%20Map%20%28No%20Names%29.png\" translate=\"no\">World Map (No Names).png</a> and <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/World%20Map/World%20Map%20%28Final%29.png\" translate=\"no\">World Map (Final).png</a>. The same data for other projects: <a href=\"/data/world-map.json\" translate=\"no\">/data/world-map.json</a>. <a href=\"/about/ai-disclosure/\">AI disclosure</a>",
+  "t": "จุด ถนน และเขต: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/world-map.json\" translate=\"no\">content/world-map.json</a> และ <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/water-regions.json\" translate=\"no\">content/water-regions.json</a> โดยเส้นเขตแดนอยู่ใน <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/content/zones.json\" translate=\"no\">content/zones.json</a> วาดทับบน <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/World%20Map/World%20Map%20%28No%20Names%29.png\" translate=\"no\">World Map (No Names).png</a> และ <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/World%20Map/World%20Map%20%28Final%29.png\" translate=\"no\">World Map (Final).png</a> ข้อมูลชุดเดียวกันสำหรับโปรเจกต์อื่น: <a href=\"/data/world-map.json\" translate=\"no\">/data/world-map.json</a> <a href=\"/about/ai-disclosure/\">การเปิดเผยการใช้ AI</a>"
  },
  "7c72eab3f9a3": {
   "en": "Move Fanchaki: Alt+Up or Alt+Down",
@@ -4775,6 +4783,10 @@
   "en": "<span class=\"layer-map__code\" translate=\"no\">F4</span> Cruro Swamps",
   "t": "<span class=\"layer-map__code\" translate=\"no\">F4</span> บึงครูโร"
  },
+ "cc92472900e0": {
+  "en": "Highlands <span class=\"layer-map__count\">5</span>",
+  "t": "ที่สูง <span class=\"layer-map__count\">5</span>"
+ },
  "cce370d2f978": {
   "en": "Rare",
   "t": "หายาก"
@@ -5174,6 +5186,10 @@
  "df86a2b1428b": {
   "en": "Never Robbed Hotel",
   "t": "โรงแรมไม่เคยถูกปล้น"
+ },
+ "df9433d2bdd5": {
+  "en": "Randy's Payupfront",
+  "t": "จ่ายก่อนของแรนดี"
  },
  "dfadd79ceff2": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S8</span> Eastreach",

@@ -23,6 +23,10 @@
   "en": "Its script and styles",
   "t": "Son script et ses styles"
  },
+ "035131fb6608": {
+  "en": "The workflow copies data and pictures, checks them and refuses anything else. We worked this reason out ourselves.",
+  "t": "Le workflow copie des données et des images, les vérifie et refuse tout le reste. Cette raison, nous l'avons déduite nous-mêmes."
+ },
  "0366b4f335f9": {
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "la Story Chronology, les anniversaires, l'univers et les romans"
@@ -42,6 +46,10 @@
  "094090718404": {
   "en": "Choice: ",
   "t": "Choix :"
+ },
+ "0a149e6b8c25": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>: the layouts in <code translate=\"no\">drafts/layouts/</code>, the finished views in <code translate=\"no\">views/</code>",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a> : les plans dans <code translate=\"no\">drafts/layouts/</code>, les vues terminées dans <code translate=\"no\">views/</code>"
  },
  "0a463b4cdae6": {
   "en": "Technical specification",
@@ -87,13 +95,25 @@
   "en": "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)",
   "t": "<code translate=\"no\">Legacy/</code>, les originaux de l’auteur, et <code translate=\"no\">content/</code>, uniquement ce que Legacy n’a pas (corrections d’affichage, texte alternatif, résumés, plan des pages)"
  },
+ "138966618fd5": {
+  "en": "in Vraki Atlas, his map editor",
+  "t": "dans Vraki Atlas, son éditeur de cartes"
+ },
  "13a11f615f10": {
   "en": "Bad Mood or Furious",
   "t": "Mauvaise humeur ou Furieux"
  },
+ "1422ec66f3ad": {
+  "en": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games.",
+  "t": "La carte est découpée en zones qui la couvrent sans trou ni chevauchement, et chaque calque nomme des zones au lieu de dessiner ses propres frontières : les eaux, les régions terrestres, les lieux où vivent les créatures, les factions, l'économie et le danger. L'auteur a demandé un seul zonage sous tous les calques, pour qu'une frontière déplacée une fois se déplace partout, ici et dans les jeux."
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "dans un navigateur, ou installé comme application"
+ },
+ "15edfb4da476": {
+  "en": "Made in",
+  "t": "Fait dans"
  },
  "16f8017907ec": {
   "en": "File paths are in the <a href=\"https://github.com/Deovandski/HusbandOutWorld\">repository</a>, from its root. Addresses starting with /data/ are on this website. A reason we worked out ourselves, and not one the author gave, says so.",
@@ -102,6 +122,10 @@
  "183a3b22852f": {
   "en": "The site can be installed on phones and computers from Settings › App. Pages always come from the server first, so a reader sees a new version on the very next visit; only styles and scripts with a version in their address are served from the saved copy first.",
   "t": "Le site peut être installé sur les téléphones et les ordinateurs depuis Réglages › Application. Les pages viennent toujours d’abord du serveur, donc le lecteur voit une nouvelle version dès la visite suivante ; seuls les styles et les scripts dont l’adresse porte une version sont d’abord servis depuis la copie enregistrée."
+ },
+ "186d26b5a9be": {
+  "en": "draws the layers and gives every one its zones' borders",
+  "t": "dessine les calques et donne à chacun les frontières de ses zones"
  },
  "19b6251f5125": {
   "en": "Nothing translated twice",
@@ -150,6 +174,10 @@
  "2a6ae304bc3f": {
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
   "t": "Comment ce site est construit et publié, d’où viennent ses mots, comment fonctionnent les deux niveaux, les traductions et la recherche, et comment la carte, le planificateur de voyage et les gadgets de chaque page savent quoi afficher. Chaque spécification s’ouvre sur un organigramme, puis vient sa fiche technique, puis les mots et les raisons."
+ },
+ "2b40f439dba1": {
+  "en": "or takes a picture made by hand",
+  "t": "ou prend une image faite à la main"
  },
  "2b59cd20728b": {
   "en": "Broken builds show before merging",
@@ -263,6 +291,10 @@
   "en": "The build",
   "t": "Le build"
  },
+ "43229584fd73": {
+  "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
+  "t": "Les plans sont des brouillons jusqu'à ce que l'auteur les approuve, et chaque fichier dit ce qu'il est. Les jeux montrent aussi les brouillons. Les pages de ce site, non."
+ },
  "444413d9b07f": {
   "en": "every key listed in the privacy policy",
   "t": "chaque clé est listée dans la politique de confidentialité"
@@ -275,6 +307,10 @@
   "en": "Scope",
   "t": "Portée"
  },
+ "4892ede94550": {
+  "en": "From the author's layout to the games",
+  "t": "Du plan de l'auteur aux jeux"
+ },
  "4bed336194a9": {
   "en": "Output",
   "t": "Résultat"
@@ -282,6 +318,10 @@
  "4c8f23bbbd6e": {
   "en": "The translation store",
   "t": "Le stock de traductions"
+ },
+ "4db3ea2de1d2": {
+  "en": "Each repository pulls with its own workflow and opens a pull request, so the author sees the pictures before they land, and no repository holds a key to another. We worked this reason out ourselves.",
+  "t": "Chaque dépôt récupère les données avec son propre workflow et ouvre une pull request ; l'auteur voit donc les images avant qu'elles n'arrivent, et aucun dépôt ne détient la clé d'un autre. Cette raison, nous l'avons déduite nous-mêmes."
  },
  "4fa8cc860c52": {
   "en": "Tools",
@@ -335,6 +375,10 @@
   "en": "Saved keys",
   "t": "Clés enregistrées"
  },
+ "56ee1a43d80d": {
+  "en": "The pictures, and where to walk",
+  "t": "Les images, et où l'on peut marcher"
+ },
  "578d35f4e3b4": {
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
   "t": "Public, c'est ce que montrait l'ancien blog, plus toute entrée à laquelle l'auteur a donné une Website Description. Les coulisses ajoutent ses notes complètes, avec spoilers, et se trouvent derrière l'interrupteur en haut de chaque page. Ce sont deux vues de la même note, jamais deux copies."
@@ -354,6 +398,14 @@
  "5b75ee62a416": {
   "en": "Who reads it?",
   "t": "Qui le lit ?"
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5d52bb5c6495": {
+  "en": "Kept in",
+  "t": "Conservé dans"
  },
  "5f9b297bc73c": {
   "en": "The calendar",
@@ -407,6 +459,10 @@
   "en": "behind the spoiler switch",
   "t": "derrière l'interrupteur des spoilers"
  },
+ "674450b35652": {
+  "en": "Who reads them?",
+  "t": "Qui les lit ?"
+ },
  "6754d11312ad": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman et la campagne Vraki West March prennent leurs chiffres de voyage dans /data/travel.json, donc un écart est d’abord corrigé ici, puis reporté là-bas. Ce qui n’existe que dans le jeu en matière de voyage reste dans le jeu."
@@ -423,9 +479,17 @@
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "Le build s’arrête si une règle nomme une route ou un lieu que le fichier de la carte n’a pas."
  },
+ "68ae74171b6e": {
+  "en": "Vraki Atlas draws the view",
+  "t": "Vraki Atlas dessine la vue"
+ },
  "6a29f08e06f5": {
   "en": "Saves",
   "t": "Enregistre"
+ },
+ "6b4b8dcb8809": {
+  "en": "The views, for adventures at the table",
+  "t": "Les vues, pour les aventures autour de la table"
  },
  "6d0f194d6b77": {
   "en": "Check pictures and size",
@@ -511,6 +575,10 @@
   "en": "No",
   "t": "Non"
  },
+ "82a914d7c9d4": {
+  "en": "City views for the games",
+  "t": "Des vues des villes pour les jeux"
+ },
  "82d0fd3b0c49": {
   "en": "Minutes since 6am",
   "t": "Minutes depuis 6 h"
@@ -530,6 +598,10 @@
  "8636deb37fc5": {
   "en": "The same for everyone",
   "t": "La même pour tout le monde"
+ },
+ "86b88cb4da27": {
+  "en": "The author edits a layout",
+  "t": "L'auteur modifie un plan"
  },
  "86f428c90934": {
   "en": "a static website",
@@ -571,6 +643,10 @@
   "en": "Photos keep no location",
   "t": "Les photos ne gardent pas leur position"
  },
+ "8e0388c0fdaa": {
+  "en": "Nothing foreign runs",
+  "t": "Rien d'étranger ne s'exécute"
+ },
  "8ea68e94547e": {
   "en": "Abridged notes",
   "t": "Notes abrégées"
@@ -578,6 +654,10 @@
  "8f6061d86493": {
   "en": "From the author's notes to your screen",
   "t": "Des notes de l'auteur à ton écran"
+ },
+ "908cfd11f7e8": {
+  "en": "<code translate=\"no\">content/city-views/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/city-views/</code>, une copie que personne ne modifie ici"
  },
  "90d4aad0c32e": {
   "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
@@ -602,6 +682,10 @@
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
   "t": "chaque paragraphe, titre ou bouton, nommé d'après un hash de son anglais"
+ },
+ "955c09cfd945": {
+  "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, factions and danger), <code translate=\"no\">content/zones.json</code> (every border), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
+  "t": "<code translate=\"no\">content/world-map.json</code> (lieux, cercles de route, itinéraires, étiquettes, factions et danger), <code translate=\"no\">content/zones.json</code> (toutes les frontières), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"
  },
  "9580fcbce0c3": {
   "en": "Plain text",
@@ -655,6 +739,10 @@
   "en": "in each language",
   "t": "dans chaque langue"
  },
+ "9e755fab4798": {
+  "en": "The layouts, to draw its own towns",
+  "t": "Les plans, pour dessiner ses propres villes"
+ },
  "a05fb425e0f0": {
   "en": "the switch, the language, game scores, the map's layers",
   "t": "l'interrupteur, la langue, les scores des jeux, les calques de la carte"
@@ -666,6 +754,10 @@
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
   "t": "avec la ligne de l'auteur et un lien retour"
+ },
+ "a42c1e928327": {
+  "en": "A city view is a picture of a city, a kingdom or a village from above, with a data file that says where its spots, streets, lamps and ways out are. The data is the same for every type of background. Pixel art is the first type, and an oil painting of the same city could stand beside it with nothing else to change.",
+  "t": "Une vue de ville est une image d'une ville, d'un royaume ou d'un village vus d'en haut, avec un fichier de données qui dit où sont ses lieux, ses rues, ses lampes et ses sorties. Les données sont les mêmes pour tous les types de fond. Le pixel art est le premier type, et une peinture à l'huile de la même ville pourrait prendre place à côté sans rien changer d'autre."
  },
  "a4a610b121ca": {
   "en": "Each language",
@@ -723,6 +815,10 @@
   "en": "Want the live numbers for this exact build (commit, page count, translation progress, your browser's specs)? That's <a href=\"/debug/\">Stats for nerds</a>. This page is the why. That one is the what.",
   "t": "Tu veux les chiffres en direct de ce build précis (commit, nombre de pages, avancement des traductions, caractéristiques de ton navigateur) ? C'est dans <a href=\"/debug/\">Statistiques pour les geeks</a>. Cette page-ci, c'est le pourquoi. L'autre, c'est le quoi."
  },
+ "b5d8f3c9296e": {
+  "en": "after the author merges",
+  "t": "une fois que l'auteur a fusionné"
+ },
  "b61bd9acfee4": {
   "en": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with.",
   "t": "Rien n'est tapé dans le calendrier : le build rassemble chaque date à chaque build. Les mois, leur durée et les jours de la semaine viennent du tableur World Calendar, le même tableur avec lequel le Bahyumomètre fait ses calculs."
@@ -778,6 +874,10 @@
  "be5410b4fab4": {
   "en": "One map, three projects",
   "t": "Une carte, trois projets"
+ },
+ "be827a7e385b": {
+  "en": "Every step can be seen",
+  "t": "Chaque étape est visible"
  },
  "c015c4e85c71": {
   "en": "The series' own names are written by sound in each script, never translated, so a reader can say them; names made of plain English words are translated.",
@@ -846,6 +946,10 @@
  "c9698906ef77": {
   "en": "Quick check",
   "t": "Vérification rapide"
+ },
+ "cca34081e1c5": {
+  "en": "several times a day, and keeps one pull request open",
+  "t": "plusieurs fois par jour, et garde une seule pull request ouverte"
  },
  "cd70703df30d": {
   "en": "AI tools",
@@ -939,9 +1043,17 @@
   "en": "gadgets other sites can use",
   "t": "gadgets que d'autres sites peuvent utiliser"
  },
+ "dec1c07339b1": {
+  "en": "This repository looks for changes",
+  "t": "Ce dépôt cherche les changements"
+ },
  "dece89b2a8ce": {
   "en": "<code translate=\"no\">\"saves\"</code> in <code translate=\"no\">content/site.json</code>; the build stops if one isn't in the policy",
   "t": "<code translate=\"no\">\"saves\"</code> dans <code translate=\"no\">content/site.json</code> ; le build s’arrête si l’une d’elles n’est pas dans la politique"
+ },
+ "df26a7d51f12": {
+  "en": "The author asked for one place that every game takes the cities from, so moving a market once moves it everywhere.",
+  "t": "L'auteur a demandé un seul endroit où tous les jeux prennent les villes, pour qu'un marché déplacé une fois se déplace partout."
  },
  "e19e268f267b": {
   "en": "Online first, text copies offline",
@@ -1067,9 +1179,17 @@
   "en": "Online?",
   "t": "En ligne ?"
  },
+ "fdbf54cd08c9": {
+  "en": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type",
+  "t": "<code translate=\"no\">/data/city-views/</code> : <code translate=\"no\">index.json</code> (ce qu'il y a), <code translate=\"no\">types.json</code> (les types de fond), un fichier de données et un plan pour chaque lieu, une image pour chaque lieu et type de fond"
+ },
  "fdcea16782a3": {
   "en": "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget",
   "t": "<code translate=\"no\">/data/*-example.html</code>, une page nue par gadget"
+ },
+ "fe028e5e35ba": {
+  "en": "The city views",
+  "t": "Les vues des villes"
  },
  "ff80d55f8c0c": {
   "en": "Full build",
