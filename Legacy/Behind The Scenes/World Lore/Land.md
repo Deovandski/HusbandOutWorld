@@ -38,6 +38,8 @@
 
     * A massive castle in ruins that is a favorite place for adventurers, bandits, and researchers to explore. There are tons of enemies to fight, and once in a while, someone finds a new room ready for ransacking. It is almost as if the castle itself is still alive.   
     * Moody Castle is another name for Bahyum Castle. Its bandits are folded under the Wood People. (See World Lore Q&A › Factions and Danger Types, F2.)  
+    * The castle was created by an ancient species, the Buhraies. It is a very complex castle, with several kinds of rooms that shift over time: some dedicated to scientific investigation, some to storage, some to cattle and blood harvesting, plus entertainment rooms, dining rooms, and a lot more. There is all kinds of stuff inside, including armor and weapons. (See World Lore Q&A › World Map, M35.)  
+    * There are a lot of enemies inside too, and it gets worse the moodier the castle is. (See World Lore Q&A › World Map, M35.)  
     * There is a road near the castle, with barriers put in place as warzone protection, like the north-south division in Korea. (See World Lore Q&A › World Map, M33.)  
     * Around the castle, there are fortifications and other protections, like a barricade and a palisade. The road is inside of this protection, so it is basically a heavily fortified area. The village connects to a road going to the east. (See World Lore Q&A › World Map, M34.)  
     * In the nearby village (of the same name), a tracker is updated daily with how moody the castle is. See Walking Heart Stone under Natural & Crafted Resources for more information.  

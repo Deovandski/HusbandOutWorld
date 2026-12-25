@@ -94,3 +94,7 @@ From the author's answer saved word for word in `Legacy/Behind The Scenes/World 
 ## Aldemeri, Moody Castle and One Way Camp (2026-12-24, M34)
 
 From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M34): Aldemeri's ruins are scattered all over, and its horizontal cuts with water are an old irrigation system still in use; the Moody Castle has fortifications around it, with the road inside them; One Way Camp has a palisade. The same lines are in the raw notes, with their pointers.
+
+## Moody Castle's rooms (2026-12-25, M35)
+
+From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the kinds of rooms that shift over time, what is inside, and enemies that get worse with the castle's mood. That the ancient species is the Buhraies is from World Timeline › Bahyum Castle Period. "Indoor ballet" is left out until he says whether he meant a ballroom. The same lines are in the raw notes, with their pointers.
