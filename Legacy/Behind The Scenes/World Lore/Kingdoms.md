@@ -258,7 +258,7 @@
   * See World Timeline  
   * Gandew Mountain is \~6 km tall.  
   * Outside, the mountain has three tiers, almost like a Chinese rice farm: near 90-degree steps cut into the mountain, each one a massive circle around it. Several hundred feet above the first circle there is another one, and at the top of the mountain there is the final circle, with just a little bit more mountain on top. (See World Lore Q&A › World Map, M34.)  
-  * There is no way to connect the three tiers from the outside: people go between the levels inside the mountain, where Gandew has a lot of its roads. (See World Lore Q&A › World Map, M34.)  
+  * There is no way to connect the three tiers from the outside: people go between the levels inside the mountain, where Gandew has a lot of its roads. The center of the mountain is elevators, with stairs scattered around, like a shopping mall. (See World Lore Q&A › World Map, M34.)  
   * \*Traveling above ground to Sundeath is required. Beneath the ground, monsters would mess with tunnels, and people would probably get lost.  
 * **Royalty/Politics**  
   * Royalty Markings  

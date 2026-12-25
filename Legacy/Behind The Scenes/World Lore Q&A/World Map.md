@@ -1000,6 +1000,9 @@ On 2026-12-24 Deovandski went through the city views that the AI had drawn in th
 >
 > And then SunDeath, it basically has that main door, so to speak, on the front of the mountain, and it goes inside. With all those roads that I drew inside, is basically inside the mountain.
 
+**Gandew, between the levels** (asked whether it is a stair or an elevator)
+> If the world lore does not say have a center nuclei of the mountain be elevators with stairs scattered ( like a shopping mall)
+
 **Hifuna's One Way Camp**
 > Also, there's no road. And the encampment there, called one-way camp, also has palisade and stuff around it.
 
@@ -1009,8 +1012,5 @@ On 2026-12-24 Deovandski went through the city views that the AI had drawn in th
 **Applied**
 - `Land.md`: Aldemeri's ruins and irrigation system; the fortifications around the Moody Castle and the village's road to the east; One Way Camp's palisade.
 - `City.md`: Blood's mountains and woods; Sundeath inside its mountain, with the main door on the front. The world map's picture shows how that fits `City.md` › Pathway: two massive holes in the front of the mountain, behind a wall with one door. End Lake already said it is man-made and holds Forway's sewage, so nothing changed there.
-- `Kingdoms.md`: Gandew's three tiers, that nothing connects them from the outside, and the Grand Hall in the last bit of the mountain.
+- `Kingdoms.md`: Gandew's three tiers, that nothing connects them from the outside, the Grand Hall in the last bit of the mountain, and the elevators in the center with stairs scattered around (no World Lore doc or novel said how people go between the levels, so his answer stands).
 - `content/world-map.json`: Sweetlake's five places leave the middle of the shore. Black Mead Inn moves from (372, 1408) to (303, 1338) and Sweetlake Embassy from (382, 1418) to (347, 1343), both in Bysun. Black Gold Trading moves from (392, 1426) to (470, 1476), Sticky Floor Hostel from (396, 1440) to (474, 1497) and Hive View Hotel from (376, 1436) to (452, 1512), all in Byblood. No source says which village each one is in, so the split and the spots are the AI's, his to move.
-
-**Still open, for him**
-- Gandew: is it a stair or an elevator between the levels? No World Lore doc says, so `Kingdoms.md` only says that people go between the levels inside the mountain.
