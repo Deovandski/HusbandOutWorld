@@ -62,7 +62,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M32 | City layouts: Fish Gut Triage, Forway's badge line, Gandew's #9, Triangle Hall, and the people of Aldemeri and the Lishin Ruins | Applied |
 | M33 | The road by the Moody Castle, and where Midridge fishes | Applied |
 | M34 | What the cities look like: Aldemeri, Moody Castle, Blood, Gandew, Sundeath, One Way Camp, and Sweetlake's shore | Applied |
-| M35 | What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath | Applied, except the embassies' floors 2 and 7 (his to write) and the four questions at its end |
+| M35 | What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath | Applied, except the open questions at its end |
 
 ---
 
@@ -1019,16 +1019,25 @@ On 2026-12-24 Deovandski went through the city views that the AI had drawn in th
 
 ## M35. What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath
 
-On 2026-12-25, while planning views of the insides of places for the games, Deovandski answered four questions about what the World Lore did not say, and explained Sanbi Castle. His words are here, word for word (he dictates).
+On 2026-12-25, while planning views of the insides of places for the games, Deovandski answered four questions about what the World Lore did not say, and explained Sanbi Castle. Later the same day he answered the ones still open. His words are here, word for word (he dictates).
 
 **1. What are floors 2 and 7 of an embassy, and which floors are open to the public?** (`Embassies & Guilds.md` › Location has a "?" for both.)
 > I thought I had lore that explained each floors, so if none is found, then I'll have to figure that out....
+
+Later the same day:
+> Floor is 2 is bank and badges. Floor 3 is Administration and Library/documentation/Contract room. Floor 7 is general's room. Floor 1 can be entered by anyone, floors above require badge, and purpose with certain floors being staff only.
+
+Asked which embassy floors are public:
+> Only 1
 
 **2. Is Forway's embassy the palace's lower floors, as the lore says, or a building of its own?**
 > It is the palace lowest floors. Correct.... There's no separate embassy.
 
 **3. Which kinds of rooms may the Moody Castle (Bahyum Castle) have?**
 > This castle The idea is that it came from playing and watching stuff about Castlevania, But also the dungeons of Skyrim... so the idea here is that there's going to be several kinds of rooms that shift over time, with some of it being dedicated for scientific investigation, some of it tied to storage, some of it tied to cattle.. in blood harvesting type of stuff Since this castle was created by an ancient species... There's going to be entertainment rooms, dining rooms, indoor ballet, and a lot more... The idea here is that it's a very complex castle with all kinds of stuff inside, including armor, weapons, etc.... Also, a lot of enemies inside too, With it getting worse the more moody the castle is.
+
+Later the same day, asked when the castle changes its rooms:
+> Every day
 
 **4. Is Sinoi a non-citizen in Sundeath, and so kept to the Pathway?**
 > Yes... We will build the pipeline to allow travel everywhere, but only certain people can go certain places..... For Sinoi the Fisherman, he will be unable to go outside the main roadway That goes inside the castle.
@@ -1044,14 +1053,21 @@ On 2026-12-25, while planning views of the insides of places for the games, Deov
 >
 > The second floor the east side is subdivided into 2 and that's where the monarchy and the king-maid offices are.. The west side of the second floor is the dining room.
 
+Later the same day, asked where the castle's drinking parlor is:
+> West, by the storage
+
+> There are pictures and description. Of the castle's drinking parlor on volume 2, chapter 1, I believe... So you can use that to help with figuring out details.
+
 **Applied**
-- `Kingdoms.md` › Sanbi's Castle: the doors, windows and chimney, and what is in each section of both floors.
-- `Land.md` › Moody Castle: the kinds of rooms, what is inside, and the enemies. "An ancient species" is the Buhraies, from `World Timeline.md` › Bahyum Castle Period. Where the idea came from stays here only.
+- `Embassies & Guilds.md` › Location: floors 2, 3 and 7, and who may enter which floor. Floor 4 stays Administration.
+- `Kingdoms.md` › Sanbi's Castle: the doors, windows and chimney, and what is in each section of both floors. The drinking parlor's details are from Vol 2, Chapter I, subchapters 2 to 4.
+- `Land.md` › Moody Castle: the kinds of rooms, that they change every day, what is inside, and the enemies. "An ancient species" is the Buhraies, from `World Timeline.md` › Bahyum Castle Period. Where the idea came from stays here only.
 - `City.md` › Forway Palace: its lowest floors are the embassy, and there is no separate one.
 - Sundeath: nothing changed. `City.md` › Pathway already keeps non-citizens to the two holes that go through the mountain ("the castle" in answer 4 was read as the mountain).
 
 **His description next to the sketches and the novels.** The floor plan sketched in `Kingdoms.md` (image45), Vols 1 to 3 and their pictures agree with him on the doors, the balconies over them, the chimney, the stairs in the middle, storage and the bathrooms on the west side, the kitchen, the dining room, and the two offices. Still open:
-- **The drinking parlor.** He names it right after the west section. The sketch puts it on the east side, in the south half, with the kitchen in the north half. Vol 2 agrees: "a familiar mix of a parlor and game room located on the southeast corner". The World Lore line says only that it is on the first floor.
+- **The drinking parlor.** His ruling is the west side, by the storage, and the World Lore follows it. Two older sources say otherwise: Vol 2, Chapter I, subchapter 2 opens with "a familiar mix of a parlor and game room located on the southeast corner", and the sketch has its "Parlor" arrow on the right, the chimney's side. The pictures of the parlor (Vol 2, 1_2 and 1_4) show no direction. The novel stays as published.
 - **Windows on the west side.** He says the shorter sides have windows; the sketch draws them on the east side only, next to the chimney.
 - **Eiri's office.** The sketch of both floors marks Neferteri in the southeast half, which leaves the northeast half to the king-maid. The sketch of Eiri's office alone (image46) has its windows on the left and the bottom, so it only fits there turned upside down.
 - **"Indoor ballet"** in the Moody Castle may be a slip of the dictation for a ballroom, so it is not in the World Lore line yet.
+- **The first badge.** Floor 2 is where the badges are, and the floors above the first require a badge. Neither his answers nor the World Lore say where someone without a badge gets their first one.

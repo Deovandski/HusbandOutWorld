@@ -13,10 +13,15 @@ Every kingdom and major recognized city has an embassy, and they all report to t
 
 | Floor | |
 |---|---|
-| 1 | Adventurer lounge and quest boards, where people come in to post quests |
-| 3 and 4 | Administration |
+| 1 | Adventurer lounge and quest boards, where people come in to post quests. Anyone can enter this floor, and it is the only public one. |
+| 2 | Bank and badges |
+| 3 | Administration, and the library, documentation and contract room |
+| 4 | Administration |
 | 5 | Open concept: you can see the horizon, and Forway guards receive and release wingas here. All mail is sent and received on this floor. |
 | 6 | Winga rest |
+| 7 | The general's room |
+
+The floors above the first require a badge and a purpose, and certain floors are staff only.
 
 #### Who runs it
 

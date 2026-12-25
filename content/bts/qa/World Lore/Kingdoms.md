@@ -127,4 +127,4 @@ From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World 
 
 ## Sanbi Castle's rooms (2026-12-25, M35)
 
-From the author's description saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the six doors, the windows and the chimney, the three sections, and the rooms of both floors. "There's a bathroom somewhere on the first floor" is covered by the new sentence. Where the drinking parlor is stays open: the same entry lists it, with what the sketch and Vol 2 say. The same lines are in the raw notes, with their pointers.
+From the author's description saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the six doors, the windows and the chimney, the three sections, and the rooms of both floors. "There's a bathroom somewhere on the first floor" is covered by the new sentence. The drinking parlor is on the west side by his ruling, though Vol 2 and the sketch have it in the southeast (the same entry says where); its bar, alcohol cabinet and door to the atrium are from Vol 2, Chapter I. The same lines are in the raw notes, with their pointers.

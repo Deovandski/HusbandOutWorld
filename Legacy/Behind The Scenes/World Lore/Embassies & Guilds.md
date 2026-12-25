@@ -14,13 +14,14 @@
   * Every embassy smells of stamp wax and sweaty adventurers coming and going (sending and receiving Winga letters is one of their core jobs).  
   * Every embassy has a blackboard with the entire Forway Prosperity Treaty carved into it in clear white lettering. (See World Lore Q&A › Vol 4 Draft 2, Q19.)  
   * Floor plan:  
-    * Floor 1: Adventurer lounge and quest boards. Where people can come in to place quests.  
-    * Floor 2: ?  
-    * Floor 3: Administration  
+    * Floor 1: Adventurer lounge and quest boards. Where people can come in to place quests. Anyone can enter this floor, and it is the only public one. (See World Lore Q&A › World Map, M35.)  
+    * Floor 2: Bank and badges. (See World Lore Q&A › World Map, M35.)  
+    * Floor 3: Administration, and the library, documentation and contract room. (See World Lore Q&A › World Map, M35.)  
     * Floor 4: Administration  
     * Floor 5: Open Concept. Where people can see the horizon and where the sanbi guards get and release wingas. All mail is sent/received in the same floor inside.  
     * Floor 6: Winga Rest  
-    * Floor 7: ?
+    * Floor 7: The general's room. (See World Lore Q&A › World Map, M35.)  
+    * The floors above the first require a badge and a purpose, and certain floors are staff only. (See World Lore Q&A › World Map, M35.)
 
 * # Embassy Captain
 
