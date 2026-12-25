@@ -168,6 +168,7 @@ The Lishies' central city: a large city with lots of big buildings, some a few s
 In the mountains around Blood City (see Nari Worms for their history, and Blood City for more). Some humans come here to mine other minerals, but they have to be careful: too much noise irritates the worms and causes tremors.
 
 - **Ways in:** the black holes on the mountains around Blood. The caverns of the northern and southern mountains join under the city, and there's a way down from the city itself.
+- **Who may go in:** anyone and everyone, but it's not a place for the faint of heart.
 - **Tunnels:** they change as the worms dig around, and go like the branches of a tree, not only down but also sideways.
 - **Tremors:** rather common around Blood and the surrounding terrain, a bit into Freeish as well, and closer to Sweetlake.
 

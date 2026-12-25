@@ -251,6 +251,7 @@
   * Some humans come here to mine other minerals, but they have to be careful about it, as making too many noises irritates the worms and causes tremors.  
   * The black holes on the mountains around Blood are the ways in. (See World Lore Q&A › Nari Caverns, N1.)  
   * The caverns of the mountains to the north and the south of Blood join under the city, and there is a way down from the city itself. (See World Lore Q&A › Nari Caverns, N2.)  
+  * Anyone and everyone may go in, but it is the kind of place that is not for the faint of heart. (See World Lore Q&A › Nari Caverns, N5.)  
   * The tunnels change as the worms dig around. They go like a tree branch, not only vertical but also horizontal. (See World Lore Q&A › Nari Caverns, N4.)  
   * Tremors are rather common around Blood and the surrounding terrain, a bit into Freeish as well, and closer to Sweetlake. (See World Lore Q&A › Nari Caverns, N4.)  
   * See Blood City for more information.

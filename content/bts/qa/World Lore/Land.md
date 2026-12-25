@@ -87,9 +87,9 @@ From the author's answers saved word for word in `Legacy/Behind The Scenes/World
 
 From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M32, "Both true, except Aldemeri is bigger and just ruins while Lishin Ruins is around Forway"): there are villages in the Lishin Ruins too, besides the bandits. The same line is in the raw notes, with its pointer.
 
-## Nari Caverns Q&A (2026-12-25, N1 to N4)
+## Nari Caverns Q&A (2026-12-25, N1 to N5)
 
-From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Nari Caverns.md`: the black holes on the mountains are the ways in (N1), both mountains join under Blood with a way down from the city (N2), the Deep Hole Chamber is at the core, 8 days in on average, and it and the Queen are no longer a rumor (N3), and the tunnels change and tremors are rather common, with where (N4). The same lines are in the raw notes, with their pointers. Who may go in (N5) isn't answered.
+From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Nari Caverns.md`: the black holes on the mountains are the ways in (N1), both mountains join under Blood with a way down from the city (N2), the Deep Hole Chamber is at the core, 8 days in on average, and it and the Queen are no longer a rumor (N3), the tunnels change and tremors are rather common, with where (N4), and anyone may go in, though the caverns aren't for the faint of heart (N5). The same lines are in the raw notes, with their pointers.
 
 ## Moody Castle's road (2026-12-24, M33)
 

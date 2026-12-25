@@ -65,4 +65,9 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Na
 
 **Asked:** Who may go in? I let anyone use the mouths and miners use the city's side. The rest needs permission from the Nari Extraction Coordination Office.
 
-**Deovandski's answer:** none yet. Nothing went into the World Lore.
+**Deovandski's answer** (2026-12-25, word for word)
+> In regards to who may go to the caverns, I agree that it can be anyone and everyone... Wood is the kind of place that it's not for the faint of heart.
+
+**Applied**
+- `Land.md` › Nari Caverns: anyone and everyone may go in, but the caverns are not for the faint of heart. Nobody needs permission from the Nari Extraction Coordination Office to go in. Harming a worm stays a crime (`Beasts.md` › Nari Worms).
+- Read as: the sentence is about the caverns. He dictates, and "Wood" may stand for "But" or for Blood, so nothing is written about the city.
