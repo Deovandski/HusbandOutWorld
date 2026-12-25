@@ -175,6 +175,10 @@
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
   "t": "Come viene costruito e pubblicato questo sito, da dove vengono le sue parole, come funzionano i due livelli, le traduzioni e la ricerca, e come fanno la mappa, il pianificatore di viaggio e i gadget di ogni pagina a sapere che cosa mostrare. Ogni specifica si apre con un diagramma di flusso, poi la sua scheda tecnica, poi le parole e le ragioni."
  },
+ "2add4e5a301a": {
+  "en": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type, and the second views of some places in <code translate=\"no\">sides/</code>",
+  "t": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (cosa c'è), <code translate=\"no\">types.json</code> (i tipi di sfondo), un file di dati e una planimetria per ogni luogo, un'immagine per ogni luogo e tipo di sfondo, e le seconde viste di alcuni luoghi in <code translate=\"no\">sides/</code>"
+ },
  "2b40f439dba1": {
   "en": "or takes a picture made by hand",
   "t": "o prende un'immagine fatta a mano"

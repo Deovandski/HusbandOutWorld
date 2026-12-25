@@ -175,6 +175,10 @@
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
   "t": "यह वेबसाइट कैसे बनती और प्रकाशित होती है, इसके शब्द कहाँ से आते हैं, दोनों परतें, अनुवाद और खोज कैसे काम करते हैं, और मानचित्र, सफ़र योजनाकार और हर पेज के गैजेट कैसे जानते हैं कि क्या दिखाना है। हर विनिर्देश एक फ़्लोचार्ट से शुरू होता है, फिर उसकी विनिर्देश-तालिका, फिर शब्द और वजहें।"
  },
+ "2add4e5a301a": {
+  "en": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type, and the second views of some places in <code translate=\"no\">sides/</code>",
+  "t": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (क्या-क्या है), <code translate=\"no\">types.json</code> (पृष्ठभूमि के प्रकार), हर जगह के लिए एक डेटा फ़ाइल और एक लेआउट, हर जगह और हर पृष्ठभूमि प्रकार के लिए एक तस्वीर, और कुछ जगहों के दूसरे दृश्य <code translate=\"no\">sides/</code> में"
+ },
  "2b40f439dba1": {
   "en": "or takes a picture made by hand",
   "t": "या हाथ से बनी तस्वीर लेता है"

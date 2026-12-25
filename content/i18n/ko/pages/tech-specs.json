@@ -175,6 +175,10 @@
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
   "t": "이 웹사이트가 어떻게 만들어지고 게시되는지, 글이 어디서 오는지, 두 층과 번역과 검색이 어떻게 작동하는지, 그리고 지도와 여행 플래너와 모든 페이지의 장치가 무엇을 보여 줄지 어떻게 아는지. 각 명세는 흐름도로 시작하고, 이어서 명세표, 그다음 설명과 이유가 나옵니다."
  },
+ "2add4e5a301a": {
+  "en": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type, and the second views of some places in <code translate=\"no\">sides/</code>",
+  "t": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code>(무엇이 있는지), <code translate=\"no\">types.json</code>(배경 종류), 장소마다 데이터 파일 하나와 배치도 하나, 장소와 배경 종류마다 그림 하나, 그리고 일부 장소의 두 번째 모습은 <code translate=\"no\">sides/</code>에"
+ },
  "2b40f439dba1": {
   "en": "or takes a picture made by hand",
   "t": "또는 손으로 만든 그림을 쓴다"

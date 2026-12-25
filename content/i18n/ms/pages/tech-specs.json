@@ -175,6 +175,10 @@
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
   "t": "Bagaimana laman web ini dibina dan diterbitkan, dari mana datangnya kata-katanya, bagaimana dua lapisan, terjemahan dan carian berfungsi, dan bagaimana peta, perancang perjalanan dan alat kecil di setiap halaman tahu apa yang perlu ditunjukkan. Setiap spesifikasi bermula dengan carta alir, kemudian helaian spesifikasinya, kemudian kata-kata dan sebabnya."
  },
+ "2add4e5a301a": {
+  "en": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type, and the second views of some places in <code translate=\"no\">sides/</code>",
+  "t": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (apa yang ada), <code translate=\"no\">types.json</code> (jenis latar belakang), satu fail data dan satu susun atur bagi setiap tempat, satu gambar bagi setiap tempat dan jenis latar belakang, dan pandangan kedua bagi beberapa tempat dalam <code translate=\"no\">sides/</code>"
+ },
  "2b40f439dba1": {
   "en": "or takes a picture made by hand",
   "t": "atau mengambil gambar buatan tangan"

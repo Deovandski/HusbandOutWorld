@@ -175,6 +175,10 @@
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
   "t": "Trang web này được dựng và xuất bản ra sao, câu chữ của nó đến từ đâu, hai lớp nội dung, bản dịch và tìm kiếm hoạt động thế nào, và làm sao bản đồ, công cụ lập hành trình cùng các tiện ích trên mọi trang biết phải hiển thị gì. Mỗi bản đặc tả mở đầu bằng một lưu đồ, rồi đến bảng đặc tả, rồi đến phần diễn giải và lý do."
  },
+ "2add4e5a301a": {
+  "en": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (what there is), <code translate=\"no\">types.json</code> (the background types), one data file and one layout for each place, one picture for each place and background type, and the second views of some places in <code translate=\"no\">sides/</code>",
+  "t": "<code translate=\"no\">/data/city-views/</code>: <code translate=\"no\">index.json</code> (có những gì), <code translate=\"no\">types.json</code> (các loại nền), một tệp dữ liệu và một bố cục cho mỗi nơi, một hình cho mỗi nơi và mỗi loại nền, và góc nhìn thứ hai của một số nơi trong <code translate=\"no\">sides/</code>"
+ },
  "2b40f439dba1": {
   "en": "or takes a picture made by hand",
   "t": "hoặc dùng một hình làm bằng tay"
