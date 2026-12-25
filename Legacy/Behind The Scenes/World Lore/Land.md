@@ -4,6 +4,7 @@
   * Not much is left after the fall of Aldemeri. Some bandits and Cruros live around these planes alongside some small villages that use the fertile lands.  
   * There are villages and bandits within the Aldemeri ruins, about 6,200 people in all. Aldemeri is bigger than the Lishin Ruins around Forway, and is just ruins. (See World Lore Q&A › World Map, M32.)  
   * Aldemeri's bandits are folded under the Beer Balls. (See World Lore Q&A › Factions and Danger Types, F8.)  
+  * The ruins are scattered all over, with some small houses. The horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. (See World Lore Q&A › World Map, M34.)  
   * Previously, it was one of the largest livestocks, and farms around, but the land overtook what was left.
 
 * ## **Points Of Interests**
@@ -38,6 +39,7 @@
     * A massive castle in ruins that is a favorite place for adventurers, bandits, and researchers to explore. There are tons of enemies to fight, and once in a while, someone finds a new room ready for ransacking. It is almost as if the castle itself is still alive.   
     * Moody Castle is another name for Bahyum Castle. Its bandits are folded under the Wood People. (See World Lore Q&A › Factions and Danger Types, F2.)  
     * There is a road near the castle, with barriers put in place as warzone protection, like the north-south division in Korea. (See World Lore Q&A › World Map, M33.)  
+    * Around the castle, there are fortifications and other protections, like a barricade and a palisade. The road is inside of this protection, so it is basically a heavily fortified area. The village connects to a road going to the east. (See World Lore Q&A › World Map, M34.)  
     * In the nearby village (of the same name), a tracker is updated daily with how moody the castle is. See Walking Heart Stone under Natural & Crafted Resources for more information.  
       * “Today’s Bahyum-meter”  
       * Its five bands, calmest first: Good Mood, Restless, Moody, Bad Mood, Furious. A Bad Mood or Furious day is a bad mood day. (See World Lore Q&A › Lore Consistency, #464.)  
@@ -148,6 +150,7 @@
 
     * A place to sleep at pearl level (a hostel or cheap hotel).  
     * The people that were shipped to Hifuna created the camp.  
+    * It has a palisade around it. (See World Lore Q&A › World Map, M34.)  
     * Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity. (See World Lore Q&A › Places to Sleep, Q30.)
 
 * **Visual References**

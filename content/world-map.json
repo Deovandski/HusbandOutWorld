@@ -242,9 +242,9 @@
   {"id": "triangle-triangle-embassy", "name": "Triangle Embassy", "kind": "landmark", "x": 2306, "y": 1708, "in": "triangle"},
   {"id": "ganyrami-bunas-fishery", "name": "Buna's Fishery", "kind": "landmark", "x": 1402, "y": 1577, "in": "ganyrami"},
   {"id": "ganyrami-ganyrami-embassy", "name": "Ganyrami Embassy", "kind": "landmark", "x": 1408, "y": 1612, "in": "ganyrami"},
-  {"id": "sweetlake-black-gold-trading", "name": "Black Gold Trading", "kind": "landmark", "n": "2", "x": 392, "y": 1426, "in": "sweetlake"},
+  {"id": "sweetlake-black-gold-trading", "name": "Black Gold Trading", "kind": "landmark", "n": "2", "x": 470, "y": 1476, "in": "sweetlake"},
   {"id": "sweetlake-sweetlake-sting-hive", "name": "Sweetlake Sting Hive", "kind": "landmark", "n": "1", "x": 185, "y": 1533, "in": "sweetlake"},
-  {"id": "sweetlake-sweetlake-embassy", "name": "Sweetlake Embassy", "kind": "landmark", "x": 382, "y": 1418, "in": "sweetlake"},
+  {"id": "sweetlake-sweetlake-embassy", "name": "Sweetlake Embassy", "kind": "landmark", "x": 347, "y": 1343, "in": "sweetlake"},
   {"id": "sundeath-trial-center", "name": "Trial Center", "kind": "landmark", "n": "1", "x": 382, "y": 1026, "in": "sundeath"},
   {"id": "sundeath-pharaohs", "name": "Pharaohs", "kind": "landmark", "n": "2", "x": 369, "y": 998, "in": "sundeath"},
   {"id": "sundeath-sundeath-embassy", "name": "Sundeath Embassy", "kind": "landmark", "x": 380, "y": 1038, "in": "sundeath"},
@@ -277,9 +277,9 @@
   {"id": "blood-warm-ash-hostel", "name": "Warm Ash Hostel", "kind": "landmark", "x": 716, "y": 1602, "in": "blood"},
   {"id": "blood-bone-meal-inn", "name": "Bone Meal Inn", "kind": "landmark", "x": 760, "y": 1612, "in": "blood"},
   {"id": "blood-great-hunter-hotel", "name": "Great Hunter Hotel", "kind": "landmark", "x": 736, "y": 1578, "in": "blood"},
-  {"id": "sweetlake-sticky-floor-hostel", "name": "Sticky Floor Hostel", "kind": "landmark", "x": 396, "y": 1440, "in": "sweetlake"},
-  {"id": "sweetlake-black-mead-inn", "name": "Black Mead Inn", "kind": "landmark", "x": 372, "y": 1408, "in": "sweetlake"},
-  {"id": "sweetlake-hive-view-hotel", "name": "Hive View Hotel", "kind": "landmark", "x": 376, "y": 1436, "in": "sweetlake"},
+  {"id": "sweetlake-sticky-floor-hostel", "name": "Sticky Floor Hostel", "kind": "landmark", "x": 474, "y": 1497, "in": "sweetlake"},
+  {"id": "sweetlake-black-mead-inn", "name": "Black Mead Inn", "kind": "landmark", "x": 303, "y": 1338, "in": "sweetlake"},
+  {"id": "sweetlake-hive-view-hotel", "name": "Hive View Hotel", "kind": "landmark", "x": 452, "y": 1512, "in": "sweetlake"},
   {"id": "ganyrami-no-badge-hostel", "name": "No Badge Hostel", "kind": "landmark", "x": 1446, "y": 1612, "in": "ganyrami"},
   {"id": "ganyrami-new-name-inn", "name": "New Name Inn", "kind": "landmark", "x": 1452, "y": 1584, "in": "ganyrami"},
   {"id": "ganyrami-never-robbed-hotel", "name": "Never Robbed Hotel", "kind": "landmark", "x": 1414, "y": 1570, "in": "ganyrami"},
@@ -967,6 +967,7 @@
   "2026-12-22, Deovandski (World Lore Q&A › World Map, M31; GitHub pull request #531): the southern sea lanes cleaned up as the AI proposed (\"Apply it\", and \"All of it. Yes\" to its five picks): Cliffbay's road to circle 210 (320 to 323) is removed and circle 319 moves to touch both 192 and 198, so Cliffbay to Triangle is 318, 319, 198, 203, 210, 219, 226, 232, 236, 240 (10, as before); Ganyrami Bay to Triangle joins the south coast lane at 295 and 251 (10); his north coast lane from circle 192 past Winga Beak to 144, Northpoint, 291 and 145 (\"Connect 192 to 144 passing by Winga beak. Then 144 go to North point that then connects to Sanbi 291. Then from 291 to 145.\"); the unnamed lane from 172 to 248, whose circles the Triangle to Endlessfog road by Sandwich already uses, is dropped. Sea and lake routes look apart (\"can we make a better distinction between sea and lake routes?\"): sea circles stay deep blue and lake and river circles are teal, by the water regions (salt or fresh); fares and days stay the same by sea and by lake (T1); and the West March rolls Sea & Islands on sea circles and Lakes & Rivers on lake and river circles (the zones 'sea' and 'lakes-rivers').",
   "2026-12-22, Deovandski (World Lore Q&A › World Map, M31, follow-up; GitHub pull request #532): the Cruro swamps keep their own table (\"Keep the swamp table\") and their own colour (\"can you paint the swamp circles with its own colors? Like a deep green?\"): the boat circles in the Cruro Swamps water region (22, 29, 44, 57, 66, 70, 74, 75, 79, 83, 89) are deep green, and the West March rolls Cruro Swamps & Sanbi Coast on them (the zone 'swamps'), not Lakes & Rivers.",
   "2026-12-24, Deovandski (World Lore Q&A › World Zoning): the map has one zoning under every layer, 53 zones in content/zones.json (\"Yes.\"). The factions, Economic Regions and danger here name zones or follow them; Flatland's Oasis is nature 1 (road circles 49 and 50 with it) and the Nari Mountains nature 2 (223 and 230). The Deep has no place yet: he puts it on the map in the Vraki Atlas editor.",
-  "2026-12-24, Deovandski (World Lore Q&A › World Map, M32): Fish Gut Triage goes on Sanbi's east side for now, as his picture in Kingdoms.md has it (was 2400/970), and Fish Gut Hostel moves with it; Gandew's #9 is Randy's Payupfront (was Tough Hammer); Forway's badge line is the middle of its three ring roads; Triangle Central and Triangle Hall are the same building; Aldemeri's ruins hold about 6,200 people in villages and among bandits (replaces \"no population\" of 2026-12-17), and it stays east of Sanbi, bigger than the Lishin Ruins around Forway, which hold villages and bandits too."
+  "2026-12-24, Deovandski (World Lore Q&A › World Map, M32): Fish Gut Triage goes on Sanbi's east side for now, as his picture in Kingdoms.md has it (was 2400/970), and Fish Gut Hostel moves with it; Gandew's #9 is Randy's Payupfront (was Tough Hammer); Forway's badge line is the middle of its three ring roads; Triangle Central and Triangle Hall are the same building; Aldemeri's ruins hold about 6,200 people in villages and among bandits (replaces \"no population\" of 2026-12-17), and it stays east of Sanbi, bigger than the Lishin Ruins around Forway, which hold villages and bandits too.",
+  "2026-12-24, Deovandski (World Lore Q&A › World Map, M34): no middle town on Sweetlake's shore; its five places \"either be on By Blood or By Sun\". Black Mead Inn and Sweetlake Embassy are in Bysun; Black Gold Trading, Sticky Floor Hostel and Hive View Hotel are in Byblood. The split and the spots are the AI's, his to move."
  ]
 }

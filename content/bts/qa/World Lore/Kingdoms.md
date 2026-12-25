@@ -120,3 +120,7 @@ Polished from his answers: "crudy" reads "cruddy" (Q8, the AI's reading, noted f
 ## Sinoi the Fisherman Q&A (2026-12-10, P12, issue #231)
 
 Gandew's Economy line gets that its markets pay the most for a shiny fish from Fost Run, for the looks; Freeish's gets that its markets pay more too, though less than Forway's and Gandew's. The author picked the numbers for the game on 2026-12-10 and approved the lines for the World Lore the same day, as written, with the rough numbers in Land.md. The same lines are in the raw notes. Source: `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P12).
+
+## Gandew's three tiers (2026-12-24, M34)
+
+From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M34): three tiers cut around the mountain like the steps of a rice farm, connected only from the inside, and the Grand Hall built with the last bit of the mountain. "Rodent stuff inside the mountain" was read as "roads and stuff". Whether a stair or an elevator joins the levels is still open. The same lines are in the raw notes, with their pointers.

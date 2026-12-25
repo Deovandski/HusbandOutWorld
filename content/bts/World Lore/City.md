@@ -5,7 +5,7 @@ status: questions asked 2026-11-22 (see content/bts/qa/World Lore/City.md)
 
 # Blood
 
-Rich fauna and flora drew hunters (back before adventurers were a thing) to spend most of their lives around here. A single fire pit and a nearby hut slowly grew into a cluster of stone fireplaces with a city around them. The fire pits are constantly fed carcasses and other unusable garbage to smelt iron and other minerals and for blacksmithing, and since the city grew out of community spirit, they're public and publicly maintained.
+Rich fauna and flora drew hunters (back before adventurers were a thing) to spend most of their lives around here. A single fire pit and a nearby hut slowly grew into a cluster of stone fireplaces with a city around them. The fire pits are constantly fed carcasses and other unusable garbage to smelt iron and other minerals and for blacksmithing, and since the city grew out of community spirit, they're public and publicly maintained. There are mountains to the south and the north, and the area around the city is wooded.
 
 #### Politics
 
@@ -446,6 +446,8 @@ All kinds of people and beliefs, including some shady characters. The past is th
 ![][image27]
 
 # Sundeath
+
+A lot of Sundeath is inside the mountain, roads included: a main door on the front of the mountain goes inside.
 
 #### Politics
 

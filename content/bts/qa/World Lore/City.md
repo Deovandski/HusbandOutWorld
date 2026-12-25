@@ -167,3 +167,7 @@ Second follow-up (2026-12-22, M27): the road to Blood crosses the lake at Bybloo
 ## Lore Consistency Q&A (2026-12-22, #533)
 
 Tastyleaf's leather can be Crocus or Cruro; most people feel a bit weird using Cruro leather. The line about humans who skinned swindling Cruros (C6) stays. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/533 - Lore sync.md`. Also changed in the raw notes.
+
+## Blood and Sundeath (2026-12-24, M34)
+
+From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M34): Blood has mountains to the south and the north, and woods around it; a lot of Sundeath is inside the mountain, behind a main door on its front. The same lines are in the raw notes, with their pointers.
