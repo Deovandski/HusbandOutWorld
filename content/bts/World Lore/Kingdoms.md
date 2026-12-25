@@ -144,7 +144,7 @@ Big wood trunks mixed with Bone Wood:
 
 # Gandew (Gandewian)
 
-Gandew Mountain is about 6 km tall. Outside it has three tiers, almost like a Chinese rice farm: near 90-degree steps cut into the mountain, each one a massive circle around it, with several hundred feet between the first two and just a little bit more mountain above the last. Nothing connects the tiers from the outside; people go between the levels inside the mountain, where Gandew has a lot of its roads. You have to travel above ground to Sundeath: underground, monsters mess with the tunnels, and people would probably get lost.
+Gandew Mountain is about 6 km tall. Outside it has three tiers, almost like a Chinese rice farm: near 90-degree steps cut into the mountain, each one a massive circle around it, with several hundred feet between the first two and just a little bit more mountain above the last. Nothing connects the tiers from the outside; people go between the levels inside the mountain, where Gandew has a lot of its roads. The center of the mountain is elevators, with stairs scattered around, like a shopping mall. You have to travel above ground to Sundeath: underground, monsters mess with the tunnels, and people would probably get lost.
 
 #### Royalty and politics
 
