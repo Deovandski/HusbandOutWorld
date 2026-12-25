@@ -19,6 +19,10 @@
   "en": "Adventurers",
   "t": "冒険者"
  },
+ "0bae08add2bc": {
+  "en": "Administration, and the library, documentation and contract room",
+  "t": "管理部門、それに図書・文書・契約の部屋"
+ },
  "0d4fb3c30205": {
   "en": "Any adventurer can be revived at any embassy if they choose. When taking a quest, they accept a deadline, after which a search party is sent to recover their body and try to finish the quest for them. If the body is found, they're revived, and Forway takes 50% of their profit on every other quest until the debt is repaid. If they die again before repaying it, they're forced to become Forway guards; if they flee, they become wanted criminals. Some people consider this effectively slavery.",
   "t": "どの冒険者も、望めばどの大使館でも蘇生してもらえる。依頼を受けるときに期限を受け入れ、それを過ぎると捜索隊が送られて遺体を回収し、かわりに依頼を片づけようとする。遺体が見つかれば蘇生され、借金を返し終えるまで、フォーウェイがほかのすべての依頼の利益の 50% を取る。返し終える前にまた死ぬと、フォーウェイの衛兵になることを強制され、逃げれば指名手配犯になる。これは事実上の奴隷制だと考える人もいる。"
@@ -99,6 +103,10 @@
   "en": "Cargo Protection, Beast Hunt, Bounty Hunting, Bandit Traps, Training, Village Checker",
   "t": "積み荷の護衛、魔獣狩り、賞金稼ぎ、盗賊の罠、訓練、村の見回り"
  },
+ "3899b87808e2": {
+  "en": "The floors above the first require a badge and a purpose, and certain floors are staff only. Someone without a badge yet is taken in by a guard to get one made.",
+  "t": "二階から上に入るには身分証と用件が必要で、階によっては職員しか入れない。まだ身分証を持っていない人は、衛兵に中へ連れられて作ってもらう。"
+ },
  "3d2e183679d3": {
   "en": "Type 3: Kingdom Alert",
   "t": "タイプ3：王国警報"
@@ -110,6 +118,10 @@
  "406349649d33": {
   "en": "Soul Energy Assist, Fauna Hunting, Construction Assistance (in the wild, such as roads), Lighthouse Assistance, Road Maintenance Assistance",
   "t": "魂のエネルギーの補助、動物の狩り、建設の手伝い（道路など、野外で）、灯台の手伝い、道路整備の手伝い"
+ },
+ "46bf0981d049": {
+  "en": "Adventurer lounge and quest boards, where people come in to post quests. Anyone can enter this floor, and it is the only public one.",
+  "t": "冒険者のラウンジと依頼の掲示板。人々が依頼を出しに来る場所。この階には誰でも入れて、一般に開放されているのはここだけだ。"
  },
  "4b9871f50afd": {
   "en": "Some become loved, some become feared, and sometimes both, depending on who you ask, but either way, they all work towards that one goal.",
@@ -163,6 +175,10 @@
   "en": "<strong>Tier III, Aquamarine:</strong> Tackles more dangerous quests: wiping out bandit camps, dangerous beasts, Hifuna control. Highly sought-after bounty hunting. Requires Fundamental School, or passing a test.",
   "t": "<strong>ティア III、アクアマリン：</strong>より危険な依頼に取り組む。盗賊の野営地の殲滅、危険な魔獣、ヒフナの制圧。引く手あまたの賞金稼ぎ。基礎学校の修了か、試験の合格が必要だ。"
  },
+ "6ff6a3745fa5": {
+  "en": "Bank and badges",
+  "t": "銀行と身分証"
+ },
  "73dbf724d595": {
   "en": "Type 2: Local Warning",
   "t": "タイプ2：地域警報"
@@ -210,6 +226,10 @@
  "86c3c99b59c8": {
   "en": "Bandit Extermination, Personal Protection, Adventurer Hunter/Rescuer operations, Archeologist Assistance",
   "t": "盗賊の殲滅、身辺警護、冒険者の追跡／救助作戦、考古学者の手伝い"
+ },
+ "8a891788998e": {
+  "en": "To get your first one, go to the front of any Forway embassy, talk to a guard about paying for a badge, and show the money. The guard then takes you to get it created, blood withdrawal included: your blood is mixed with ground nari stone, and that mix goes into the badge. The embassy keeps at least two copies of every badge it creates, so when somebody brings in a contract to confirm its signature, the copy can prove who signed it. One of the copies is sent to the Black Castle in Forway, a massive repository of all badges.",
+  "t": "最初の一枚を手に入れるには、どこでもいいのでフォーウェイ大使館の正面へ行き、身分証の代金を払いたいと衛兵に話して、お金を見せる。すると衛兵が、採血も含めて、作ってもらえるところへ連れて行ってくれる。あなたの血は細かく挽いたナリストーンと混ぜられ、それが身分証に入れられる。大使館は作った身分証すべてについて少なくとも二つの写しを保管しているので、誰かが署名を確かめるために契約書を持ち込んだとき、その写しで誰が署名したのかを証明できる。写しのうち一つは、すべての身分証を収めた巨大な保管庫である、フォーウェイのブラックキャッスルへ送られる。"
  },
  "8b2e11244b43": {
   "en": "People with similar skills, trades or character band together to share ownership of their assets. Since people have no last names, a guild is also how an individual stands out.",
@@ -346,6 +366,10 @@
  "db8b50d0c9f5": {
   "en": "Has the Buhraies castle decided to spill a bunch of undead garbage once again? Has a Kingdom official been taken hostage? Do you have a lot of money and want something done quickly, or do you want everyone to know about it? Then this is what happens when you pay out of the ass for news. Alongside the quest board and shouting at Monnalow, the captain will immediately send a shoutout across the kingdom's main cities/villages to gather all available adventurers to assist with your request (if necessary) or just shout out the news as-is.",
   "t": "ブライエスの城がまたアンデッドのゴミをまき散らすことにした？ 王国の役人が人質に取られた？ 大金を持っていて急いで何かを片づけたい、あるいはみんなに知らせたい？ だったら、ニュースに大金を払うとこうなる。依頼掲示板とモナロウでの発表に加えて、隊長は即座に王国の主要な都市や村に呼びかけを送り、依頼を手伝うために（必要なら）手の空いている冒険者をすべて集めるか、ニュースをそのまま知らせる。"
+ },
+ "dd993afe95fd": {
+  "en": "The general's room",
+  "t": "将軍の部屋"
  },
  "de7b6bfa71f6": {
   "en": "<strong>Family:</strong> \"relatives\" and \"family\" are well-known words, but last names don't exist; people use the guild in place of a family name.",
