@@ -1081,7 +1081,10 @@ Later the same day, asked where the castle's drinking parlor is:
 
 **His description next to the sketches and the novels.** The floor plan sketched in `Kingdoms.md` (image45), Vols 1 to 3 and their pictures agree with him on the doors, the balconies over them, the chimney, the stairs in the middle, storage and the bathrooms on the west side, the kitchen, the dining room, and the two offices.
 
-**The drinking parlor: settled, the southeast corner of the first floor.** His first answer above was the west side, by the storage. Two older sources say otherwise: Vol 2, Chapter I, subchapter 2 opens with "a familiar mix of a parlor and game room located on the southeast corner", and the sketch has its "Parlor" arrow on the right, the chimney's side. Asked to choose between the two, he confirmed the southeast corner on 2026-12-25, in the Sinoi the Fisherman project (as that project reported it; his exact words are not saved here). `Kingdoms.md` says so now.
+**The drinking parlor: settled, the southeast corner of the first floor.** His first answer above was the west side, by the storage. Two older sources say otherwise: Vol 2, Chapter I, subchapter 2 opens with "a familiar mix of a parlor and game room located on the southeast corner", and the sketch has its "Parlor" arrow on the right, the chimney's side. Asked to choose between the two, he answered on 2026-12-25, in the Sinoi the Fisherman project:
+> Yes on the castle drinking parlor being in the southeast corner of the first floor
+
+`Kingdoms.md` says so now.
 
 Still open:
 - **Eiri's office.** The sketch of both floors marks Neferteri in the southeast half, which leaves the northeast half to the king-maid. The sketch of Eiri's office alone (image46) has its windows on the left and the bottom, so it only fits there turned upside down.
