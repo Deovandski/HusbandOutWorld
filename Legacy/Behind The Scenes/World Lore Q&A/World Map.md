@@ -61,6 +61,8 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M31 | The southern sea lanes cleaned up, the north coast lane, and sea, lake and swamp routes told apart | Applied; the new circles' spots (329 to 344) and 319's new spot are the AI's drawing, his to move |
 | M32 | City layouts: Fish Gut Triage, Forway's badge line, Gandew's #9, Triangle Hall, and the people of Aldemeri and the Lishin Ruins | Applied |
 | M33 | The road by the Moody Castle, and where Midridge fishes | Applied |
+| M34 | What the cities look like: Aldemeri, Moody Castle, Blood, Gandew, Sundeath, One Way Camp, and Sweetlake's shore | Applied |
+| M35 | What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath | Applied, except the open questions at its end |
 
 ---
 
@@ -1014,3 +1016,70 @@ On 2026-12-24 Deovandski went through the city views that the AI had drawn in th
 - `City.md`: Blood's mountains and woods; Sundeath inside its mountain, with the main door on the front. The world map's picture shows how that fits `City.md` › Pathway: two massive holes in the front of the mountain, behind a wall with one door. End Lake already said it is man-made and holds Forway's sewage, so nothing changed there.
 - `Kingdoms.md`: Gandew's three tiers, that nothing connects them from the outside, the Grand Hall in the last bit of the mountain, and the elevators in the center with stairs scattered around (no World Lore doc or novel said how people go between the levels, so his answer stands).
 - `content/world-map.json`: Sweetlake's five places leave the middle of the shore. Black Mead Inn moves from (372, 1408) to (303, 1338) and Sweetlake Embassy from (382, 1418) to (347, 1343), both in Bysun. Black Gold Trading moves from (392, 1426) to (470, 1476), Sticky Floor Hostel from (396, 1440) to (474, 1497) and Hive View Hotel from (376, 1436) to (452, 1512), all in Byblood. No source says which village each one is in, so the split and the spots are the AI's, his to move.
+
+## M35. What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath
+
+On 2026-12-25, while planning views of the insides of places for the games, Deovandski answered four questions about what the World Lore did not say, and explained Sanbi Castle. Over the same day he answered the ones still open. His words are here, word for word (he dictates).
+
+**1. What are floors 2 and 7 of an embassy, and which floors are open to the public?** (`Embassies & Guilds.md` › Location has a "?" for both.)
+> I thought I had lore that explained each floors, so if none is found, then I'll have to figure that out....
+
+Later the same day:
+> Floor is 2 is bank and badges. Floor 3 is Administration and Library/documentation/Contract room. Floor 7 is general's room. Floor 1 can be entered by anyone, floors above require badge, and purpose with certain floors being staff only.
+
+Asked which embassy floors are public:
+> Only 1
+
+Asked where someone gets their first badge, since badges are on floor 2 and floor 2 needs a badge:
+> Really good question.. If there is no law that says how that happens, then what's gonna happen is that if you are a person that have no badge, you go to the front of any four-way embassy, and you talk to a guard about paying for a badge. And you show the money to pay for it, and the guard is going to take you to get the badge created, blood withdrawal, etc., so that they can perform their operation. If there's no law written yet, then I'm going to tell you what actually happens. The reason blood is withdrawn is because it is mixed with nari stoned grounded And that's what's also used in the badge. And four-way. Embassy keeps two copies at least of any given badge that is created so that if anybody brings a contract to confirm if it's signed or not, they can put the badge to confirm that it's actually the person. that created the badge with them...
+>
+> One of the copies is sent to the Black Castle in Forway where there's going to be a massive storage of all badges... A repository of them, so to speak.
+
+**2. Is Forway's embassy the palace's lower floors, as the lore says, or a building of its own?**
+> It is the palace lowest floors. Correct.... There's no separate embassy.
+
+**3. Which kinds of rooms may the Moody Castle (Bahyum Castle) have?**
+> This castle The idea is that it came from playing and watching stuff about Castlevania, But also the dungeons of Skyrim... so the idea here is that there's going to be several kinds of rooms that shift over time, with some of it being dedicated for scientific investigation, some of it tied to storage, some of it tied to cattle.. in blood harvesting type of stuff Since this castle was created by an ancient species... There's going to be entertainment rooms, dining rooms, indoor ballet, and a lot more... The idea here is that it's a very complex castle with all kinds of stuff inside, including armor, weapons, etc.... Also, a lot of enemies inside too, With it getting worse the more moody the castle is.
+
+Later the same day, asked when the castle changes its rooms:
+> Every day
+
+Asked whether "indoor ballet" was a ballroom:
+> Correct..
+>
+> Also, I'm using voice dictation, So good catch. Part of the idea of having non-combat rooms, so to speak, is to give the castle a lived-in appeal... For your understanding of how it works in my brain, the castle itself that appears on the map and what people can see from the outside is basically the tip of the iceberg with the actual castle and all its mechanics and shit actually is deep inside the earth. Which happens to be part of the entire mechanics behind of this area of the Vraki world being so far lifted from the ground. Part of the idea of this whole thing, in terms of how the ancient species manipulated the terrain and had such advanced science, is that for the people today, it almost seems magical.
+
+**4. Is Sinoi a non-citizen in Sundeath, and so kept to the Pathway?**
+> Yes... We will build the pipeline to allow travel everywhere, but only certain people can go certain places..... For Sinoi the Fisherman, he will be unable to go outside the main roadway That goes inside the castle.
+
+**Sanbi Castle**
+> For Sanbi Castle, you can actually see some pictures of it on the volumes 1 through 3 illustrations... To give you a better idea, from the top-down view, I'm going to explain it.
+>
+> There are 6 doors. Three on each long side of the castle. The shorter side has windows as well, with one side having a chimney... The east side. has a chimney.
+>
+> The castle is basically divided into 3 sections. On the first floor, the east section is the kitchen. The west section is storage. And also the drinking parlor . And bathrooms.
+>
+> The middle section is stairs. That goes in a spiral-like manner.
+>
+> The second floor the east side is subdivided into 2 and that's where the monarchy and the king-maid offices are.. The west side of the second floor is the dining room.
+
+Asked whether the west side has windows too, since the sketch has none there:
+> Yes. both sides have windows.
+
+Later the same day, asked where the castle's drinking parlor is:
+> West, by the storage
+
+> There are pictures and description. Of the castle's drinking parlor on volume 2, chapter 1, I believe... So you can use that to help with figuring out details.
+
+**Applied**
+- `Embassies & Guilds.md` › Location: floors 2, 3 and 7, and who may enter which floor. Floor 4 stays Administration.
+- `Embassies & Guilds.md` › Badge: how someone gets a first badge, why blood is taken, the copies, and the repository. `Laws and Treaties.md` has no law on it (it only says that a badge is crafted at an embassy). The doc already said that Wingas fly blood samples mixed with ground nari stone to a central soul repository in Forway; that line stays as it was. The Black Castle is a nickname of Forway Palace (Lore Consistency, #291).
+- `Kingdoms.md` › Sanbi's Castle: the doors, windows and chimney, and what is in each section of both floors. The drinking parlor's details are from Vol 2, Chapter I, subchapters 2 to 4.
+- `Land.md` › Moody Castle: the kinds of rooms, that they change every day, what is inside, and the enemies. "An ancient species" is the Buhraies, from `World Timeline.md` › Bahyum Castle Period. The rooms include a ballroom. Most of the castle being deep inside the earth is Behind The Scenes only; the public Bahyum text does not say it. Where the idea came from, and that the rooms with no combat are there for a lived-in appeal, stays here only.
+- `City.md` › Forway Palace: its lowest floors are the embassy, and there is no separate one.
+- Sundeath: nothing changed. `City.md` › Pathway already keeps non-citizens to the two holes that go through the mountain ("the castle" in answer 4 was read as the mountain).
+
+**His description next to the sketches and the novels.** The floor plan sketched in `Kingdoms.md` (image45), Vols 1 to 3 and their pictures agree with him on the doors, the balconies over them, the chimney, the stairs in the middle, storage and the bathrooms on the west side, the kitchen, the dining room, and the two offices. Still open:
+- **The drinking parlor.** His answer is the west side, by the storage. Two older sources say otherwise: Vol 2, Chapter I, subchapter 2 opens with "a familiar mix of a parlor and game room located on the southeast corner", and the sketch has its "Parlor" arrow on the right, the chimney's side. The pictures of the parlor (Vol 2, 1_2 and 1_4) show no direction. He was asked to choose between the two, so until he does, the World Lore line says only that it is on the first floor.
+- **Eiri's office.** The sketch of both floors marks Neferteri in the southeast half, which leaves the northeast half to the king-maid. The sketch of Eiri's office alone (image46) has its windows on the left and the bottom, so it only fits there turned upside down.
+- **What lifted the plains, and when.** `World Timeline.md` has the Buhraies raise the Buhraies Plains before ~5,215 B.G., and build Bahyum Castle only from ~1,500 B.G. He says the castle's depths are part of what lifts the area. The docs don't say how both fit: whether the part inside the earth is older than the castle on top of it, or was added later.

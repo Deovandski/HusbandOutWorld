@@ -171,3 +171,7 @@ Tastyleaf's leather can be Crocus or Cruro; most people feel a bit weird using C
 ## Blood and Sundeath (2026-12-24, M34)
 
 From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M34): Blood has mountains to the south and the north, and woods around it; a lot of Sundeath is inside the mountain, behind a main door on its front. The same lines are in the raw notes, with their pointers.
+
+## Forway's embassy (2026-12-25, M35)
+
+From the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): "It is the palace lowest floors. Correct.... There's no separate embassy." The same line is in the raw notes, with its pointer.

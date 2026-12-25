@@ -678,6 +678,7 @@
     * Located at the city center.  
     * Entrance to the palace requires a badge  
     * Lower Floors: Embassy.  
+      * The palace's lowest floors are Forway's embassy: there is no separate embassy building. (See World Lore Q&A › World Map, M35.)  
     * Upper Floors: Restricted to Sapphire Adventurers & Kingdom/City officials.  
     * Underground: Research/Experimentation.  
     * They cross-check names against books/other people if they suspect the person.

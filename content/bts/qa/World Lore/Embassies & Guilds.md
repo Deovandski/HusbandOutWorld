@@ -84,3 +84,7 @@ Banking gets what Forway does when a personal loan goes bad: the warning and the
 ## Lore Consistency Q&A (2026-12-22, #533)
 
 Loan sharks follow Sinoi the Fisherman's terms now (30 days, 4% to 5.5% a day), with its extensions: buying a month, begging by Winga mail, and another shark taking over the debt. Iron corner balls for a citizen stay, as settled above. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/533 - Lore sync.md`. Also changed in the raw notes.
+
+## The embassy's floors (2026-12-25, M35)
+
+Floors 2 and 7 were "?" in the raw notes. From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): what floors 2, 3 and 7 are, that only floor 1 is public, and that the others need a badge and a purpose, certain floors being staff only. Also there: how someone gets a first badge (no law or other doc said), why blood is taken, the copies the embassies keep, and the badge repository in the Black Castle (a nickname of Forway Palace, by #291). The same lines are in the raw notes, with their pointers.

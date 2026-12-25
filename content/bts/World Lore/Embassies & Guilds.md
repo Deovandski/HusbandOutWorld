@@ -13,10 +13,15 @@ Every kingdom and major recognized city has an embassy, and they all report to t
 
 | Floor | |
 |---|---|
-| 1 | Adventurer lounge and quest boards, where people come in to post quests |
-| 3 and 4 | Administration |
+| 1 | Adventurer lounge and quest boards, where people come in to post quests. Anyone can enter this floor, and it is the only public one. |
+| 2 | Bank and badges |
+| 3 | Administration, and the library, documentation and contract room |
+| 4 | Administration |
 | 5 | Open concept: you can see the horizon, and Forway guards receive and release wingas here. All mail is sent and received on this floor. |
 | 6 | Winga rest |
+| 7 | The general's room |
+
+The floors above the first require a badge and a purpose, and certain floors are staff only. Someone without a badge yet is taken in by a guard to get one made.
 
 #### Who runs it
 
@@ -29,6 +34,8 @@ Captains have been essential to keeping stability, peace and prosperity ever sin
 Every newborn should be registered promptly with a badge from the local embassy; it's the only way to use the embassies' services. It's common for people of Tier I and II status not to have a badge, or to get one later in life.
 
 A badge is official identification, especially for adventurers as they're promoted between tiers. It's about the size of a credit card, normally made of soul wood (hence its greenish color), with the holder's name carved in and the Forway logo on the back; a fresh one still smells of burnt wood. Four balls decorate the corners: iron for a regular citizen (like Eiri's in Vol 1), or matched to the rank for adventurers: every adventurer starts as a Pearl and moves up to Amethyst, Aquamarine and Sapphire. Black wood badges are for city officials, kingdom representatives and embassy representatives: in Sanbi, only Itagiba Sanbi Royal and Lofinghy Sanbi Forway General have one (Itagiba's corners have four distinctly colored shiny balls: red, blue, green and yellow). A badge costs 1 amethyst.
+
+To get your first one, go to the front of any Forway embassy, talk to a guard about paying for a badge, and show the money. The guard then takes you to get it created, blood withdrawal included: your blood is mixed with ground nari stone, and that mix goes into the badge. The embassy keeps at least two copies of every badge it creates, so when somebody brings in a contract to confirm its signature, the copy can prove who signed it. One of the copies is sent to the Black Castle in Forway, a massive repository of all badges.
 
 How do you stop someone from getting a second badge at another embassy? Forway has specialized Wingas fly samples of people's blood, mixed with ground nari stone, from every corner of the world to Forway, where the central soul repository is. Running it is such a behemoth of a cost that it would be far too much for any single kingdom. A central repository also makes it possible to identify a corpse mangled beyond recognition, found by the side of the road.
 

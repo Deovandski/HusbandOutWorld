@@ -124,3 +124,7 @@ Gandew's Economy line gets that its markets pay the most for a shiny fish from F
 ## Gandew's three tiers (2026-12-24, M34)
 
 From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M34): three tiers cut around the mountain like the steps of a rice farm, connected only from the inside, and the Grand Hall built with the last bit of the mountain. "Rodent stuff inside the mountain" was read as "roads and stuff". Asked whether a stair or an elevator joins the levels, he answered: "If the world lore does not say have a center nuclei of the mountain be elevators with stairs scattered ( like a shopping mall)". The World Lore and the novels didn't say. The same lines are in the raw notes, with their pointers.
+
+## Sanbi Castle's rooms (2026-12-25, M35)
+
+From the author's description saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the six doors, the windows and the chimney, the three sections, and the rooms of both floors. "There's a bathroom somewhere on the first floor" is covered by the new sentence. Which side the drinking parlor is on stays open: he said west, Vol 2 and the sketch say southeast (the same entry says where), and he was asked to choose; its bar, alcohol cabinet and door to the atrium are from Vol 2, Chapter I. The same lines are in the raw notes, with their pointers.

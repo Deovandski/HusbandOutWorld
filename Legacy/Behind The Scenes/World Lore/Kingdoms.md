@@ -653,6 +653,11 @@
   * ### **Sanbi’s Castle**
 
     * 3 floor talls (1 floor is the roof)  
+    * There are 6 doors, three on each long side of the castle. The shorter sides have windows as well, and the east side has a chimney. (See World Lore Q&A › World Map, M35.)  
+    * The castle is basically divided into 3 sections, and the middle one is the stairs, which go up in a spiral-like manner. (See World Lore Q&A › World Map, M35.)  
+      * First floor: the east section is the kitchen, and the west section is storage. The drinking parlor and the bathrooms are on this floor too. (See World Lore Q&A › World Map, M35.)  
+      * The drinking parlor is also a game room. It has a bar with an alcohol cabinet behind it, and a door to the atrium, where the stairs are. (Vol 2, Chapter I.) (See World Lore Q&A › World Map, M35.)  
+      * Second floor: the east side is subdivided into 2, the monarchy's office and the king-maid's office. The west side is the dining room. (See World Lore Q&A › World Map, M35.)  
     * ![][image43]  
       * The Forway clerk assigned to draw sketches of Sanbi Castle had too much to drink when he spent the night.  
     * ![][image44]
