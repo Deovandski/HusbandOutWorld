@@ -253,14 +253,20 @@
 * **Isekai History**  
   * See Nari Worms for history. Located in the mountains around Blood City.  
   * Some humans come here to mine other minerals, but they have to be careful about it, as making too many noises irritates the worms and causes tremors.  
+  * The black holes on the mountains around Blood are the ways in. (See World Lore Q&A › Nari Caverns, N1.)  
+  * The caverns of the mountains to the north and the south of Blood join under the city, and there is a way down from the city itself. (See World Lore Q&A › Nari Caverns, N2.)  
+  * Anyone and everyone may go in, but it is the kind of place that is not for the faint of heart. (See World Lore Q&A › Nari Caverns, N5.)  
+  * The tunnels change as the worms dig around. They go like a tree branch, not only vertical but also horizontal. (See World Lore Q&A › Nari Caverns, N4.)  
+  * Tremors are rather common around Blood and the surrounding terrain, a bit into Freeish as well, and closer to Sweetlake. (See World Lore Q&A › Nari Caverns, N4.)  
   * See Blood City for more information.
 
 * ## **Points Of Interests**
 
   * ### Deep Hole Chamber
 
-    * One of the largest chambers rumored to exist deep in the ground. Finding chunks of minerals, including Nari, is a given in the locale, but getting there seems to be the hardest and most dangerous part.  
-    * Queen Nari worm is rumored to live there.  
+    * One of the largest chambers, very deep inside, at the core. Finding chunks of minerals, including Nari, is a given in the locale, but getting there seems to be the hardest and most dangerous part.  
+    * It takes 8 days on average to reach. People know it's true, but it's very hard to find because of its shape-shifting nature, being so deep and hard to reach. (See World Lore Q&A › Nari Caverns, N3.)  
+    * Queen Nari worm lives there. (See World Lore Q&A › Nari Caverns, N3.)  
 * **Visual Reference**
 
 **![][image13]**
