@@ -6,8 +6,13 @@
 
 They are made in Vraki Atlas: its drafts/layouts/ hold where everything stands, and its views/ hold a picture of each named
 place in every background type ("pixel" first) with the data a game needs, and second views of some places in views/sides/
-(the inside of Gandew's mountain, a lighthouse from close by). content/city-views/ is a copy, so nobody edits
-it here. .github/workflows/city-views.yml runs the first command several times a day and keeps one pull request open.
+(the inside of Gandew's mountain, a lighthouse from close by). Views are joined by doors: a game goes from a town into its
+castle and back. content/city-views/ is a copy, so nobody edits it here. .github/workflows/city-views.yml runs the first
+command several times a day and keeps one pull request open.
+
+What stops the copy is what is broken: a wrong format, a missing picture, a spot outside its picture, a door to a view that
+isn't there or that has no way back. A key, a kind or a `side` this script doesn't know is passed on as it is: the games
+decide which views they show, and skip the ones they don't know.
 
 Only files are copied, and only the kinds named below. Nothing from the other repository is ever run.
 """
@@ -24,7 +29,6 @@ FORMAT = 1                      # the shape of <id>.json; views/README.md in Vra
 NAME = re.compile(r'[a-z0-9]+(-[a-z0-9]+)*')
 MAX_PICTURE = 8 * 1024 * 1024
 KEEP = {'README.md'}            # written here, not copied
-SIDES = ('inside', 'outside', 'lighthouse')  # what a second view (sides/<id>.json) shows of its place
 
 
 def picture_size(data):
@@ -57,6 +61,42 @@ def names(folder):
     return sorted(f[:-5] for f in os.listdir(folder) if f.endswith('.json') and f != 'types.json') if os.path.isdir(folder) else []
 
 
+def positions(v):
+    """(what it is, [x, y]) of everything a view places on its picture."""
+    for p in v['points'] + v['exits'] + v.get('doors', []):
+        yield p['id'], p['at']
+    for f in v.get('floors', []):
+        yield from ((f['id'], (x, f['y'])) for x in f['x'])
+    for r in v.get('rooms', []):
+        yield from ((r['id'], at) for at in r['area'])
+    for w in v.get('ways', []):
+        yield from ((w['id'], at) for at in w['points'])
+
+
+def lost(whole):
+    """What is wrong with the ways between the views, {id: view}: a door that leads nowhere, or has no way back."""
+    wrong = []
+    for i, v in whole.items():
+        doors = v.get('doors', [])
+        for d in doors:
+            to, arrive = d.get('to'), d.get('arrive')
+            if sum(e['id'] == d['id'] for e in doors) > 1:
+                wrong.append(f'{i}: two doors called {d["id"]}')
+            if 'point' in d and not any(p['id'] == d['point'] for p in v['points']):
+                wrong.append(f'{i}: the door {d["id"]} is at {d["point"]}, which is not one of its points')
+            if to == 'back':    # out of a building many towns share, to wherever one came from
+                continue
+            other = next((e for e in whole[to].get('doors', []) if e['id'] == arrive), None) if to in whole else None
+            if to not in whole:
+                wrong.append(f'{i}: the door {d["id"]} leads to {to}, which is not a view')
+            elif not other:
+                wrong.append(f'{i}: the door {d["id"]} comes out at {arrive}, which is not a door of {to}')
+            elif other.get('to') not in (i, 'back'):
+                wrong.append(f'{i}: the door {d["id"]} leads to {to}, and there is no way back: {arrive} leads to {other.get("to")}')
+        wrong += [f'{i}: its {key} is {v[key]}, which is not a view' for key in ('enter', 'parent') if key in v and v[key] not in whole]
+    return wrong
+
+
 def gather(views, layouts):
     """{path: bytes} of every view and layout in the two folders. Raises ValueError on anything that isn't one."""
     out, wrong = {}, []
@@ -77,8 +117,10 @@ def gather(views, layouts):
             raise ValueError('its id is not its file name')
         if v['format'] != FORMAT:
             raise ValueError(f'format {v["format"]}: this repository and the games read format {FORMAT}. Change them first')
-        if sub and (v['side'] not in SIDES or not NAME.fullmatch(v['of'])):
-            raise ValueError(f'a second view shows one of {", ".join(SIDES)} of a place, not {v["side"]} of {v["of"]}')
+        if sub and not NAME.fullmatch(v['side']):
+            raise ValueError(f'its side, {v["side"]}, has more than small letters, numbers and dashes')
+        if sub and not (v.get('shared') is True and 'of' not in v) and not NAME.fullmatch(v['of']):
+            raise ValueError(f'a second view of {v["of"]}, which is not the id of a place')
         if types['default'] not in v['pictures']:
             raise ValueError(f'no {types["default"]} picture')
         w, h = v['size']
@@ -89,9 +131,9 @@ def gather(views, layouts):
             size = picture_size(data)
             if size != tuple(pic['size']) or size[0] * h != size[1] * w or len(data) > MAX_PICTURE:
                 raise ValueError(f'{pic["file"]} is {size}, not a picture in the shape of {w} x {h}')
-        for p in v['points'] + v['exits']:
-            if not (0 <= p['at'][0] <= w and 0 <= p['at'][1] <= h):
-                raise ValueError(f'{p["id"]} is outside the picture')
+        for name, (x, y) in positions(v):
+            if not (0 <= x <= w and 0 <= y <= h):
+                raise ValueError(f'{name} is outside the picture')
         for row in v['walk']:
             if sum(int(n or 1) for n, _ in re.findall(r'(\d*)([a-z])', row)) * 4 != w:
                 raise ValueError('a row of walk is not as wide as the picture')
@@ -99,12 +141,11 @@ def gather(views, layouts):
             raise ValueError('walk is not as high as the picture')
         return v
 
-    ids, sides, of = names(views), names(os.path.join(views, 'sides')), {}
+    ids, sides, whole = names(views), names(os.path.join(views, 'sides')), {}
+    wrong += [f'sides/{i}: there is a main view called {i} too' for i in sides if i in ids]
     for sub, i in [('', i) for i in ids] + [('sides/', i) for i in sides]:
         try:
-            v = view(i, sub)
-            if sub:
-                of[i] = v['of']
+            whole[i] = view(i, sub)
         except (ValueError, KeyError, TypeError, OSError) as e:
             wrong.append(f'{sub}{i}: {e if isinstance(e, ValueError) else repr(e)}')
     for f in sorted(os.listdir(layouts)):
@@ -116,7 +157,10 @@ def gather(views, layouts):
             except (ValueError, OSError) as e:
                 wrong.append(f'layouts/{f}: {e}')
     wrong += [f'{i}: a view with no layout' for i in ids if f'layouts/{i}.json' not in out]
-    wrong += [f'sides/{i}: a second view of {place}, which has no layout' for i, place in of.items() if f'layouts/{place}.json' not in out]
+    wrong += [f'sides/{i}: a second view of {whole[i]["of"]}, which has no layout' for i in sides
+              if 'of' in whole.get(i, {}) and f'layouts/{whole[i]["of"]}.json' not in out]
+    if not wrong:           # a view that didn't load would make every door to it look broken
+        wrong += lost(whole)
     if wrong:
         raise ValueError('\n  '.join(['The city views are not whole:'] + wrong))
     return out
