@@ -5,7 +5,8 @@
   python tools/city_views.py --check                    is everything here whole? (the build and every pull request run it)
 
 They are made in Vraki Atlas: its drafts/layouts/ hold where everything stands, and its views/ hold a picture of each named
-place in every background type ("pixel" first) with the data a game needs. content/city-views/ is a copy, so nobody edits
+place in every background type ("pixel" first) with the data a game needs, and second views of some places in views/sides/
+(the inside of Gandew's mountain, a lighthouse from close by). content/city-views/ is a copy, so nobody edits
 it here. .github/workflows/city-views.yml runs the first command several times a day and keeps one pull request open.
 
 Only files are copied, and only the kinds named below. Nothing from the other repository is ever run.
@@ -23,6 +24,7 @@ FORMAT = 1                      # the shape of <id>.json; views/README.md in Vra
 NAME = re.compile(r'[a-z0-9]+(-[a-z0-9]+)*')
 MAX_PICTURE = 8 * 1024 * 1024
 KEEP = {'README.md'}            # written here, not copied
+SIDES = ('inside', 'outside', 'lighthouse')  # what a second view (sides/<id>.json) shows of its place
 
 
 def picture_size(data):
@@ -50,6 +52,11 @@ def read(folder, path):
         return f.read()
 
 
+def names(folder):
+    """The ids of the views in a folder. A folder that isn't there has none: there were no second views at first."""
+    return sorted(f[:-5] for f in os.listdir(folder) if f.endswith('.json') and f != 'types.json') if os.path.isdir(folder) else []
+
+
 def gather(views, layouts):
     """{path: bytes} of every view and layout in the two folders. Raises ValueError on anything that isn't one."""
     out, wrong = {}, []
@@ -63,34 +70,43 @@ def gather(views, layouts):
     known = [t['id'] for t in types['types']]
     if types['default'] not in known or not all(NAME.fullmatch(t) for t in known):
         raise ValueError('types.json: the default type is not in the list, or an id has more than small letters, numbers and dashes')
-    ids = sorted(f[:-5] for f in os.listdir(views) if f.endswith('.json') and f != 'types.json')
-    for i in ids:
+    def view(i, sub=''):
+        """One view: its data and its pictures. A second view (sub is 'sides/') also says which place it belongs to."""
+        v = json.loads(take(views, f'{sub}{i}.json'))
+        if not NAME.fullmatch(i) or v['id'] != i:
+            raise ValueError('its id is not its file name')
+        if v['format'] != FORMAT:
+            raise ValueError(f'format {v["format"]}: this repository and the games read format {FORMAT}. Change them first')
+        if sub and (v['side'] not in SIDES or not NAME.fullmatch(v['of'])):
+            raise ValueError(f'a second view shows one of {", ".join(SIDES)} of a place, not {v["side"]} of {v["of"]}')
+        if types['default'] not in v['pictures']:
+            raise ValueError(f'no {types["default"]} picture')
+        w, h = v['size']
+        for kind, pic in v['pictures'].items():
+            if kind not in known or pic['file'] not in (f'{sub}{kind}/{i}.png', f'{sub}{kind}/{i}.webp'):
+                raise ValueError(f'a picture this repository does not know: {pic["file"]}')
+            data = take(views, pic['file'])
+            size = picture_size(data)
+            if size != tuple(pic['size']) or size[0] * h != size[1] * w or len(data) > MAX_PICTURE:
+                raise ValueError(f'{pic["file"]} is {size}, not a picture in the shape of {w} x {h}')
+        for p in v['points'] + v['exits']:
+            if not (0 <= p['at'][0] <= w and 0 <= p['at'][1] <= h):
+                raise ValueError(f'{p["id"]} is outside the picture')
+        for row in v['walk']:
+            if sum(int(n or 1) for n, _ in re.findall(r'(\d*)([a-z])', row)) * 4 != w:
+                raise ValueError('a row of walk is not as wide as the picture')
+        if len(v['walk']) * 4 != h:
+            raise ValueError('walk is not as high as the picture')
+        return v
+
+    ids, sides, of = names(views), names(os.path.join(views, 'sides')), {}
+    for sub, i in [('', i) for i in ids] + [('sides/', i) for i in sides]:
         try:
-            v = json.loads(take(views, f'{i}.json'))
-            if not NAME.fullmatch(i) or v['id'] != i:
-                raise ValueError('its id is not its file name')
-            if v['format'] != FORMAT:
-                raise ValueError(f'format {v["format"]}: this repository and the games read format {FORMAT}. Change them first')
-            if types['default'] not in v['pictures']:
-                raise ValueError(f'no {types["default"]} picture')
-            w, h = v['size']
-            for kind, pic in v['pictures'].items():
-                if kind not in known or pic['file'] not in (f'{kind}/{i}.png', f'{kind}/{i}.webp'):
-                    raise ValueError(f'a picture this repository does not know: {pic["file"]}')
-                data = take(views, pic['file'])
-                size = picture_size(data)
-                if size != tuple(pic['size']) or size[0] * h != size[1] * w or len(data) > MAX_PICTURE:
-                    raise ValueError(f'{pic["file"]} is {size}, not a picture in the shape of {w} x {h}')
-            for p in v['points'] + v['exits']:
-                if not (0 <= p['at'][0] <= w and 0 <= p['at'][1] <= h):
-                    raise ValueError(f'{p["id"]} is outside the picture')
-            for row in v['walk']:
-                if sum(int(n or 1) for n, _ in re.findall(r'(\d*)([a-z])', row)) * 4 != w:
-                    raise ValueError('a row of walk is not as wide as the picture')
-            if len(v['walk']) * 4 != h:
-                raise ValueError('walk is not as high as the picture')
+            v = view(i, sub)
+            if sub:
+                of[i] = v['of']
         except (ValueError, KeyError, TypeError, OSError) as e:
-            wrong.append(f'{i}: {e if isinstance(e, ValueError) else repr(e)}')
+            wrong.append(f'{sub}{i}: {e if isinstance(e, ValueError) else repr(e)}')
     for f in sorted(os.listdir(layouts)):
         if f.endswith('.json'):
             try:
@@ -100,6 +116,7 @@ def gather(views, layouts):
             except (ValueError, OSError) as e:
                 wrong.append(f'layouts/{f}: {e}')
     wrong += [f'{i}: a view with no layout' for i in ids if f'layouts/{i}.json' not in out]
+    wrong += [f'sides/{i}: a second view of {place}, which has no layout' for i, place in of.items() if f'layouts/{place}.json' not in out]
     if wrong:
         raise ValueError('\n  '.join(['The city views are not whole:'] + wrong))
     return out
@@ -125,13 +142,12 @@ def on_disk(folder):
 
 
 def check():
-    """The folder's own files, checked the same way. Returns how many places and pictures there are."""
+    """The folder's own files, checked the same way. Returns how many places, second views and pictures there are."""
     files = gather(HERE, os.path.join(HERE, 'layouts'))
     extra = sorted(set(on_disk(HERE)) - set(files))
     if extra:
         raise ValueError(f'content/city-views/ has files no view uses: {", ".join(extra)}')
-    views = [p for p in files if '/' not in p and p != 'types.json']
-    return len(views), len([p for p in files if '/' in p and not p.startswith('layouts/')])
+    return len(names(HERE)), len(names(os.path.join(HERE, 'sides'))), len([p for p in files if p.endswith(('.png', '.webp'))])
 
 
 def copy(atlas):
@@ -151,15 +167,14 @@ def copy(atlas):
 
 def publish(out):
     """/data/city-views/ on the website: the same files and a list of them, for the games and any other project."""
-    places, pictures = check()
+    places, sides, pictures = check()
     to = os.path.join(out, 'data', 'city-views')
     shutil.rmtree(to, ignore_errors=True)
     shutil.copytree(HERE, to, ignore=shutil.ignore_patterns(*KEEP))
-    ids = sorted(f[:-5] for f in os.listdir(HERE) if f.endswith('.json') and f != 'types.json')
-    index = {'format': FORMAT, 'views': ids, 'layouts': sorted(f[:-5] for f in os.listdir(os.path.join(HERE, 'layouts')))}
+    index = {'format': FORMAT, 'views': names(HERE), 'sides': names(os.path.join(HERE, 'sides')), 'layouts': names(os.path.join(HERE, 'layouts'))}
     with open(os.path.join(to, 'index.json'), 'w', encoding='utf-8') as f:   # what there is, for a project that reads the website
         json.dump(index, f)
-    print(f'city views: {places} places, {pictures} pictures')
+    print(f'city views: {places} places, {sides} second views, {pictures} pictures')
 
 
 def main():
@@ -174,8 +189,8 @@ def main():
             changed = copy(a.atlas)
             places = sorted({os.path.basename(p).rsplit('.', 1)[0] for p in changed} - {'types'})
             print(f'{len(changed)} files changed' + (f': {", ".join(places)}' if places else ''))
-        places, pictures = check()
-        print(f'content/city-views/: {places} places, {pictures} pictures, whole')
+        places, sides, pictures = check()
+        print(f'content/city-views/: {places} places, {sides} second views, {pictures} pictures, whole')
         for i in strangers():
             print(f'::warning::{i} has a layout in content/city-views/ and is not in content/world-map.json')
     except ValueError as e:
