@@ -17,7 +17,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Na
 
 **Applied**
 - `Land.md` › Nari Caverns: the black holes on the mountains around Blood are the ways in.
-- Not on the map's own list of points yet: the 15 mouths have no names, and he hasn't been asked whether they go on the Interactive World Map.
+- `content/world-map.json`: the 15 mouths are points of interest on the Interactive World Map (`nari-mouth-1` to `nari-mouth-15`), placed by the AI on the holes of the map's picture. They have no names of their own, so each one says Cave Mouth.
 - Not asked: the painted map has more holes like these on the mountains at its bottom edge.
 
 ---
