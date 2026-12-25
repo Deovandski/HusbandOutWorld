@@ -110,8 +110,11 @@ def gather(views, layouts):
     known = [t['id'] for t in types['types']]
     if types['default'] not in known or not all(NAME.fullmatch(t) for t in known):
         raise ValueError('types.json: the default type is not in the list, or an id has more than small letters, numbers and dashes')
+    with open(os.path.join(ROOT, 'content', 'zones.json'), encoding='utf-8') as f:
+        zones = {z['id'] for z in json.load(f)['zones']}
+
     def view(i, sub=''):
-        """One view: its data and its pictures. A second view (sub is 'sides/') also says which place it belongs to."""
+        """One view: its data and its pictures. A second view (sub is 'sides/') also says where it is: its place, its zone, or shared."""
         v = json.loads(take(views, f'{sub}{i}.json'))
         if not NAME.fullmatch(i) or v['id'] != i:
             raise ValueError('its id is not its file name')
@@ -119,8 +122,14 @@ def gather(views, layouts):
             raise ValueError(f'format {v["format"]}: this repository and the games read format {FORMAT}. Change them first')
         if sub and not NAME.fullmatch(v['side']):
             raise ValueError(f'its side, {v["side"]}, has more than small letters, numbers and dashes')
-        if sub and not (v.get('shared') is True and 'of' not in v) and not NAME.fullmatch(v['of']):
+        if sub and [k in v for k in ('of', 'zone', 'shared')].count(True) != 1:
+            raise ValueError('a second view says one thing about where it is: of (a place), zone (a zone of the world map) or shared (many towns have it)')
+        if 'of' in v and not NAME.fullmatch(v['of']):
             raise ValueError(f'a second view of {v["of"]}, which is not the id of a place')
+        if 'zone' in v and v['zone'] not in zones:
+            raise ValueError(f'a second view in {v["zone"]}, which is not the id of a zone in content/zones.json')
+        if 'shared' in v and v['shared'] is not True:
+            raise ValueError('its shared is not true')
         if types['default'] not in v['pictures']:
             raise ValueError(f'no {types["default"]} picture')
         w, h = v['size']
