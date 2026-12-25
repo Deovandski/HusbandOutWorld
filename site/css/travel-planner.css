@@ -64,6 +64,7 @@
   background: var(--travel-planner-lane, #1b1d22); box-shadow: inset 0 0 0 1px var(--_line); overflow: hidden; }
 .travel-planner__chev i { display: block; width: .42rem; height: .42rem; border: solid var(--travel-planner-chevron, #fff); border-width: 2px 2px 0 0;
   transform: rotate(45deg); animation: travel-planner-march 1.2s linear infinite; }
+[dir="rtl"] .travel-planner__chev i { transform: rotate(-135deg); }
 .travel-planner__chev i:nth-child(2) { animation-delay: .2s; }
 .travel-planner__chev i:nth-child(3) { animation-delay: .4s; }
 @keyframes travel-planner-march { 0% { opacity: .15; } 40% { opacity: 1; } 100% { opacity: .15; } }
@@ -72,13 +73,13 @@
 .travel-planner__big div { flex: 1 1 6rem; padding: .45rem .7rem; border: 1px solid var(--_line); border-radius: .5rem; font-size: .85rem; color: var(--_muted); }
 .travel-planner__big span { display: block; font-size: 1.6rem; font-weight: 700; line-height: 1.15; color: var(--_ink); font-variant-numeric: tabular-nums; }
 .travel-planner__cost { width: 100%; max-width: 34rem; border-collapse: collapse; font-size: .92rem; }
-.travel-planner__cost th, .travel-planner__cost td { padding: .25rem .4rem; border-bottom: 1px solid var(--_line); text-align: left; font-weight: 400; }
-.travel-planner__cost td { text-align: right; font-variant-numeric: tabular-nums; }
+.travel-planner__cost th, .travel-planner__cost td { padding: .25rem .4rem; border-bottom: 1px solid var(--_line); text-align: start; font-weight: 400; }
+.travel-planner__cost td { text-align: end; font-variant-numeric: tabular-nums; }
 .travel-planner__total th, .travel-planner__total td { font-weight: 700; border-bottom: 0; }
 .travel-planner__facts, .travel-planner__note, .travel-planner__inns, .travel-planner__danger, .travel-planner__proposed { margin: .45rem 0 0; font-size: .9rem; }
 .travel-planner__note, .travel-planner__proposed { color: var(--_muted); }
 .travel-planner__fare { color: var(--_muted); font-weight: normal; font-size: .9em; }
-.travel-planner__legs { margin: 0; padding-left: 1.3rem; font-size: .92rem; }
+.travel-planner__legs { margin: 0; padding-inline-start: 1.3rem; font-size: .92rem; }
 .travel-planner__legs li { margin: .15rem 0; }
 
 /* on the layer map: the route, drawn by the script into the map's own SVG */

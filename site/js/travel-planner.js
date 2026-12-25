@@ -36,6 +36,10 @@
 //                          Returns the trip (below) and shows it, or null when there's no way.
 //   .clear()               takes the trip off the map and the form
 //   .open()                opens the planner (its FastTab)
+// NAMES: a translated page writes the places' and the ways' names in the planner's markup (<span data-n="place-sanbi">…,
+// planner_names() in tools/travel.py), and the planner shows those and finds a place by them; the English name still finds
+// it too. Without them it shows the names in the travel data.
+//
 // When a trip is shown, the planner sends "travel-planner:trip" (detail: the trip): { circles: [ids in order], days,
 // nights, cost: {total, crossings, …}, crossings: [{id, name, pearls}], legs, from, to } — so a site can mark its own things (the Vraki campaign rings the circles).
 // Nothing is saved and nothing is sent. Respects prefers-reduced-motion (the chevrons stand still).
@@ -55,7 +59,8 @@
     return e;
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
+  // letters of any script count, with the marks they need (Thai and Hindi vowels, Japanese voicing); accents don't
+  function norm(s) { return String(s || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim(); }
 
   // ---- the graph: every place at a road's end and every road circle, joined along the roads and lanes
   function Graph(data) {
@@ -208,7 +213,7 @@
       circles.push(c.id);
       if (c.water) { water++; if (c.water === 'lake') lake++; if (c.water === 'swamp') swamp++; } else land++;
       if (!c.water && g.inns[c.id]) {
-        g.inns[c.id].forEach(function (i) { inns.push({ name: i.name, circle: c.id }); });
+        g.inns[c.id].forEach(function (i) { inns.push({ id: i.id, name: i.name, circle: c.id }); });
         if (tier && !way.bunk) {
           innCost += tier.price * (tier.id === 'pearl' ? 1 : d.nights.road_markup) * people;
           proposed[d.nights.q] = true;
@@ -293,6 +298,12 @@
     if (root.travelPlanner) return root.travelPlanner;
     var W = {};
     root.querySelectorAll('[data-w]').forEach(function (s) { W[s.dataset.w] = s.textContent; });
+    var TO = getComputedStyle(root).direction === 'rtl' ? ' ← ' : ' → ';   // from one place to the next, the way the page reads
+    var N = {};   // the names in the page's language, when it has them
+    root.querySelectorAll('[data-n]').forEach(function (s) { N[s.dataset.n] = s.textContent; });
+    function named(kind, o) { return N[kind + '-' + o.id] || o.name; }
+    function wayWater(w) { return N['water-' + w.id] || w.water_name; }
+    function walkName(x) { return N['walk-' + x.id] || x.walk_name; }
     var form = root.querySelector('form');
     var out = root.querySelector('.travel-planner__result');
     var inputs = { from: root.querySelector('[data-end="from"]'), to: root.querySelector('[data-end="to"]') };
@@ -308,19 +319,28 @@
 
     function mapRoot() { var s = root.dataset.map; var m = s && document.querySelector(s); return m && m.matches('[data-layer-map]') ? m : (m && m.querySelector('[data-layer-map]')); }
 
-    function label(p) { return p['in'] && g.place[p['in']] ? p.name + ' (' + g.place[p['in']].name + ')' : p.name; }
+    var alike = {};   // two names that come out the same in this language (Topame and Tofame in Korean) keep the English beside them
+    function label(p) { var s = labelHere(p); return alike[s] === true ? s + ' (' + p.name + ')' : s; }
+    function labelHere(p) { return p['in'] && g.place[p['in']] ? named('place', p) + ' (' + named('place', g.place[p['in']]) + ')' : named('place', p); }
+    function labelEn(p) { return p['in'] && g.place[p['in']] ? p.name + ' (' + g.place[p['in']].name + ')' : p.name; }
     var byName = {};
     function index() {
       var seen = {};
       list.textContent = '';
       var order = { city: 0, village: 1, poi: 2, landmark: 3 };
-      g.data.places.slice().sort(function (a, b) { return (order[a.kind] - order[b.kind]) || a.name.localeCompare(b.name); }).forEach(function (p) {
+      var lang = document.documentElement.lang || undefined;
+      var places = g.data.places.slice().sort(function (a, b) { return (order[a.kind] - order[b.kind]) || named('place', a).localeCompare(named('place', b), lang); });
+      places.forEach(function (p) { var s = labelHere(p), en = labelEn(p); if (!alike[s]) alike[s] = en; else if (alike[s] !== en) alike[s] = true; });
+      places.forEach(function (p) {
         var name = label(p), key = norm(name);
         if (!byName[key]) byName[key] = p;
-        if (!byName[norm(p.name)]) byName[norm(p.name)] = p;
+        if (!byName[norm(named('place', p))]) byName[norm(named('place', p))] = p;
         if (seen[key]) return;
         seen[key] = true;
         list.appendChild(el('option', { value: name }));
+      });
+      places.forEach(function (p) {   // a name typed in English still finds its place, unless it's another's name here
+        [labelEn(p), p.name].forEach(function (s) { if (!byName[norm(s)]) byName[norm(s)] = p; });
       });
     }
     function money(n, each) {
@@ -329,7 +349,7 @@
       var left = n, parts = [];
       g.data.balls.forEach(function (b) {
         var k = Math.floor(left / b.pearls);
-        if (k && b.pearls > 1) { parts.push(k + ' ' + b.name); left -= k * b.pearls; }
+        if (k && b.pearls > 1) { parts.push(k + ' ' + named('ball', b)); left -= k * b.pearls; }
       });
       if (parts.length) txt += ' (' + parts.concat(left ? [left + ' ' + (left === 1 ? W.pearl : W.pearls)] : []).join(', ') + ')';
       return txt + (each ? ' ' + each : '');
@@ -350,11 +370,11 @@
     function fill() {
       var d = g.data;
       opt.way.textContent = '';
-      d.ways.forEach(function (w) { opt.way.appendChild(el('option', { value: w.id })).textContent = w.name + (w.water_name ? ' / ' + w.water_name.split(' ').pop() : ''); });
+      d.ways.forEach(function (w) { opt.way.appendChild(el('option', { value: w.id })).textContent = N['option-' + w.id] || named('way', w) + (w.water_name ? ' / ' + w.water_name.split(' ').pop() : ''); });
       if (root.dataset.way) opt.way.value = root.dataset.way;
       opt.egua.textContent = '';
-      d.eguas.kinds.forEach(function (k) { opt.egua.appendChild(el('option', { value: k.id })).textContent = k.name; });
-      d.nights.tiers.forEach(function (t) { opt.sleep.appendChild(el('option', { value: t.id })).textContent = t.name; });
+      d.eguas.kinds.forEach(function (k) { opt.egua.appendChild(el('option', { value: k.id })).textContent = named('egua', k); });
+      d.nights.tiers.forEach(function (t) { opt.sleep.appendChild(el('option', { value: t.id })).textContent = named('tier', t); });
       if (root.dataset.paces && !opt.pace) {   // the campaign's pace knob: days a circle
         var lab = el('label', { 'class': 'travel-planner__opt' }), sp = el('span'), sel = el('select', { 'data-opt': 'pace' });
         sp.textContent = root.dataset.paceLabel || 'Days a circle';
@@ -387,8 +407,8 @@
 
     function run() {
       if (!g) return null;
-      ends.from = resolve(inputs.from.value) || (inputs.from.value && ends.from && endText(ends.from) === inputs.from.value ? ends.from : null);
-      ends.to = resolve(inputs.to.value) || (inputs.to.value && ends.to && endText(ends.to) === inputs.to.value ? ends.to : null);
+      // an end that was picked stays that place, also when another has the same name (two Sunpathing Towers, one pressed on the map)
+      ['from', 'to'].forEach(function (k) { if (!(ends[k] && endText(ends[k]) === inputs[k].value)) ends[k] = resolve(inputs[k].value); });
       if (!ends.from || !ends.to) { show(null, W.none); return null; }
       var path = g.find(ends.from, ends.to);
       if (!path) { show(null, W.no_way); return null; }
@@ -409,8 +429,8 @@
 
     function nodeName(n) {
       if (!n) return '';
-      if (n.charAt(0) === 'p') return g.place[n.slice(2)].name;
-      if (n.charAt(0) === 'e') { var id = n.slice(2).split('@')[0]; return g.place[id] ? g.place[id].name : id; }
+      if (n.charAt(0) === 'p') return named('place', g.place[n.slice(2)]);
+      if (n.charAt(0) === 'e') { var id = n.slice(2).split('@')[0]; return g.place[id] ? named('place', g.place[id]) : id; }
       return '#' + n.slice(2);
     }
     function lv(n) { return n + ' ' + (W['level' + n] || ''); }
@@ -423,7 +443,7 @@
       var stops = [endText(t.from)];
       t.legs.forEach(function (l) { if (l.end) stops.push(nodeName(l.end)); });
       var last = endText(t.to), at = stops[stops.length - 1];
-      if (at !== last && !(t.to.place && t.to.place.name === at)) stops.push(last);
+      if (at !== last && !(t.to.place && named('place', t.to.place) === at)) stops.push(last);
       h += '<p class="travel-planner__way-there">' + stops.map(function (s, i) {
         return (i ? '<span class="travel-planner__chev" aria-hidden="true"><i></i><i></i><i></i></span><span class="travel-planner__sr"> › </span>' : '') + '<b>' + esc(s) + '</b>';
       }).join('') + '</p>';
@@ -431,13 +451,13 @@
         + '<div><span>' + t.circles.length + '</span>' + esc(t.circles.length === 1 ? W.circle : W.circles) + '</div>'
         + '<div><span>' + t.days + '</span>' + esc(t.days === 1 ? W.day : W.days) + '</div>'
         + '<div><span>' + t.cost.total.toLocaleString() + '</span>' + esc(W.pearls) + '</div></div>';
-      var rows = [[W.fares + ' (' + esc(t.way.name) + (t.water && t.way.water_name ? ' / ' + esc(t.way.water_name) : '') + ')', t.cost.fares],
+      var rows = [[W.fares + ' (' + esc(named('way', t.way)) + (t.water && t.way.water_name ? ' / ' + esc(wayWater(t.way)) : '') + ')', t.cost.fares],
         [W.escort, t.cost.escort], [W.inns, t.cost.inns], [W.upkeep, t.cost.upkeep], [W.food_cost, t.cost.food]];
       // each fee at a place on the way is a line of its own, with its fare, even when it comes to nothing (a walker's stairs)
       t.crossings.forEach(function (x) {
-        var fare = [x.walk ? W.walk_free + (x.walk_name ? ', ' + x.walk_name + ': ' + hours(x.minutes) + ' ' + (x.up ? W.up : W.down) : '') : money(x.person, W.each)];
+        var fare = [x.walk ? W.walk_free + (x.walk_name ? ', ' + walkName(x) + ': ' + hours(x.minutes) + ' ' + (x.up ? W.up : W.down) : '') : money(x.person, W.each)];
         if (x.wagon) fare.push(money(x.wagon) + ' ' + W.wagon);
-        rows.push([esc(x.name) + (x.q ? ' *' : '') + ' <span class="travel-planner__fare">(' + esc(fare.join(', ')) + ')</span>', x.pearls, true]);
+        rows.push([esc(named('crossing', x)) + (x.q ? ' *' : '') + ' <span class="travel-planner__fare">(' + esc(fare.join(', ')) + ')</span>', x.pearls, true]);
       });
       h += '<table class="travel-planner__cost"><tbody>' + rows.filter(function (r, i) { return i === 0 || r[1] || r[2]; }).map(function (r) {
         return '<tr><th scope="row">' + r[0] + '</th><td>' + esc(money(r[1])) + '</td></tr>';
@@ -448,12 +468,12 @@
       if (t.lake) facts.push(t.lake + ' ' + W.by_lake);
       if (t.swamp) facts.push(t.swamp + ' ' + W.by_swamp);
       if (t.km) facts.push(W.off_road + ': ' + t.km.toLocaleString() + ' ' + W.km);
-      t.crossings.forEach(function (x) { if (x.minutes) facts.push(x.walk_name + ': +' + hours(x.minutes)); });
+      t.crossings.forEach(function (x) { if (x.minutes) facts.push(walkName(x) + ': +' + hours(x.minutes)); });
       h += '<p class="travel-planner__facts">' + esc(facts.join(' · ')) + '</p>';
       if (t.way.land_only && t.water) h += '<p class="travel-planner__note">' + esc(W.water_walk) + '</p>';
       // the legs
       var lis = '';
-      if (t.path.kmStart && !t.path.direct) lis += '<li>' + esc(W.off_road) + ': ' + esc(endText(t.from)) + ' → ' + esc(nodeName(t.path.first)) + ', ' + Math.round(t.path.kmStart).toLocaleString() + ' ' + esc(W.km) + '</li>';
+      if (t.path.kmStart && !t.path.direct) lis += '<li>' + esc(W.off_road) + ': ' + esc(endText(t.from)) + TO + esc(nodeName(t.path.first)) + ', ' + Math.round(t.path.kmStart).toLocaleString() + ' ' + esc(W.km) + '</li>';
       t.legs.forEach(function (l) {
         var n = l.circles.length, wat = l.circles.filter(function (c) { return c.water; }).length;
         var lak = l.circles.filter(function (c) { return c.water === 'lake'; }).length;
@@ -463,13 +483,13 @@
         if (l.road.main) what.push(W.main_road);
         var a = l.start === t.path.first && !t.path.kmStart ? endText(t.from) : nodeName(l.start);
         var b = !l.end && l === t.legs[t.legs.length - 1] && !t.path.kmEnd && !l.road.lane ? endText(t.to) : l.end ? nodeName(l.end) : (l.road.lane ? nodeName('e:' + l.road.to) + ' (' + W.edge + ')' : '#' + l.circles[n - 1].id);
-        lis += '<li><b>' + esc(a) + ' → ' + esc(b) + '</b>: ' + esc(what.join(', ')) + '</li>';
+        lis += '<li><b>' + esc(a) + TO + esc(b) + '</b>: ' + esc(what.join(', ')) + '</li>';
       });
-      if (t.path.kmEnd) lis += '<li>' + esc(W.off_road) + ': ' + esc(nodeName(t.path.last)) + ' → ' + esc(endText(t.to)) + ', ' + Math.round(t.path.kmEnd).toLocaleString() + ' ' + esc(W.km) + '</li>';
+      if (t.path.kmEnd) lis += '<li>' + esc(W.off_road) + ': ' + esc(nodeName(t.path.last)) + TO + esc(endText(t.to)) + ', ' + Math.round(t.path.kmEnd).toLocaleString() + ' ' + esc(W.km) + '</li>';
       if (t.path.direct) lis += '<li>' + esc(W.off_road) + ': ' + Math.round(t.path.kmStart).toLocaleString() + ' ' + esc(W.km) + '</li>';
       h += '<h3>' + esc(W.stops) + '</h3><ol class="travel-planner__legs">' + lis + '</ol>';
       if (t.to.place && t.to.place.off_map) h += '<p class="travel-planner__note">' + esc(W.beyond) + '</p>';
-      if (t.inns.length) h += '<p class="travel-planner__inns"><b>' + esc(W.inns) + ':</b> ' + t.inns.map(function (i) { return esc(i.name) + ' <span translate="no">#' + i.circle + '</span>'; }).join(', ') + '</p>';
+      if (t.inns.length) h += '<p class="travel-planner__inns"><b>' + esc(W.inns) + ':</b> ' + t.inns.map(function (i) { return esc(named('place', i)) + ' <span translate="no">#' + i.circle + '</span>'; }).join(', ') + '</p>';
       // danger on the way: the worst bandits and nature, and the lowest Hash band (1 is the most Hash)
       var b = 0, nat = 0, hash = 0;
       t.circles.forEach(function (id) { var c = g.circle[id]; if (c.d) { b = Math.max(b, c.d[0]); nat = Math.max(nat, c.d[1]); if (c.d[2]) hash = hash ? Math.min(hash, c.d[2]) : c.d[2]; } });
