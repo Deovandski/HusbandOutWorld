@@ -1019,7 +1019,7 @@ On 2026-12-24 Deovandski went through the city views that the AI had drawn in th
 
 ## M35. What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath
 
-On 2026-12-25, while planning views of the insides of places for the games, Deovandski answered four questions about what the World Lore did not say, and explained Sanbi Castle. Later the same day he answered the ones still open. His words are here, word for word (he dictates).
+On 2026-12-25, while planning views of the insides of places for the games, Deovandski answered four questions about what the World Lore did not say, and explained Sanbi Castle. Over the same day he answered the ones still open. His words are here, word for word (he dictates).
 
 **1. What are floors 2 and 7 of an embassy, and which floors are open to the public?** (`Embassies & Guilds.md` › Location has a "?" for both.)
 > I thought I had lore that explained each floors, so if none is found, then I'll have to figure that out....
@@ -1030,6 +1030,11 @@ Later the same day:
 Asked which embassy floors are public:
 > Only 1
 
+Asked where someone gets their first badge, since badges are on floor 2 and floor 2 needs a badge:
+> Really good question.. If there is no law that says how that happens, then what's gonna happen is that if you are a person that have no badge, you go to the front of any four-way embassy, and you talk to a guard about paying for a badge. And you show the money to pay for it, and the guard is going to take you to get the badge created, blood withdrawal, etc., so that they can perform their operation. If there's no law written yet, then I'm going to tell you what actually happens. The reason blood is withdrawn is because it is mixed with nari stoned grounded And that's what's also used in the badge. And four-way. Embassy keeps two copies at least of any given badge that is created so that if anybody brings a contract to confirm if it's signed or not, they can put the badge to confirm that it's actually the person. that created the badge with them...
+>
+> One of the copies is sent to the Black Castle in Forway where there's going to be a massive storage of all badges... A repository of them, so to speak.
+
 **2. Is Forway's embassy the palace's lower floors, as the lore says, or a building of its own?**
 > It is the palace lowest floors. Correct.... There's no separate embassy.
 
@@ -1038,6 +1043,11 @@ Asked which embassy floors are public:
 
 Later the same day, asked when the castle changes its rooms:
 > Every day
+
+Asked whether "indoor ballet" was a ballroom:
+> Correct..
+>
+> Also, I'm using voice dictation, So good catch. Part of the idea of having non-combat rooms, so to speak, is to give the castle a lived-in appeal... For your understanding of how it works in my brain, the castle itself that appears on the map and what people can see from the outside is basically the tip of the iceberg with the actual castle and all its mechanics and shit actually is deep inside the earth. Which happens to be part of the entire mechanics behind of this area of the Vraki world being so far lifted from the ground. Part of the idea of this whole thing, in terms of how the ancient species manipulated the terrain and had such advanced science, is that for the people today, it almost seems magical.
 
 **4. Is Sinoi a non-citizen in Sundeath, and so kept to the Pathway?**
 > Yes... We will build the pipeline to allow travel everywhere, but only certain people can go certain places..... For Sinoi the Fisherman, he will be unable to go outside the main roadway That goes inside the castle.
@@ -1053,6 +1063,9 @@ Later the same day, asked when the castle changes its rooms:
 >
 > The second floor the east side is subdivided into 2 and that's where the monarchy and the king-maid offices are.. The west side of the second floor is the dining room.
 
+Asked whether the west side has windows too, since the sketch has none there:
+> Yes. both sides have windows.
+
 Later the same day, asked where the castle's drinking parlor is:
 > West, by the storage
 
@@ -1060,14 +1073,13 @@ Later the same day, asked where the castle's drinking parlor is:
 
 **Applied**
 - `Embassies & Guilds.md` › Location: floors 2, 3 and 7, and who may enter which floor. Floor 4 stays Administration.
+- `Embassies & Guilds.md` › Badge: how someone gets a first badge, why blood is taken, the copies, and the repository. `Laws and Treaties.md` has no law on it (it only says that a badge is crafted at an embassy). The doc already said that Wingas fly blood samples mixed with ground nari stone to a central soul repository in Forway; that line stays as it was. The Black Castle is a nickname of Forway Palace (Lore Consistency, #291).
 - `Kingdoms.md` › Sanbi's Castle: the doors, windows and chimney, and what is in each section of both floors. The drinking parlor's details are from Vol 2, Chapter I, subchapters 2 to 4.
-- `Land.md` › Moody Castle: the kinds of rooms, that they change every day, what is inside, and the enemies. "An ancient species" is the Buhraies, from `World Timeline.md` › Bahyum Castle Period. Where the idea came from stays here only.
+- `Land.md` › Moody Castle: the kinds of rooms, that they change every day, what is inside, and the enemies. "An ancient species" is the Buhraies, from `World Timeline.md` › Bahyum Castle Period. The rooms include a ballroom. Most of the castle being deep inside the earth is Behind The Scenes only; the public Bahyum text does not say it. Where the idea came from, and that the rooms with no combat are there for a lived-in appeal, stays here only.
 - `City.md` › Forway Palace: its lowest floors are the embassy, and there is no separate one.
 - Sundeath: nothing changed. `City.md` › Pathway already keeps non-citizens to the two holes that go through the mountain ("the castle" in answer 4 was read as the mountain).
 
 **His description next to the sketches and the novels.** The floor plan sketched in `Kingdoms.md` (image45), Vols 1 to 3 and their pictures agree with him on the doors, the balconies over them, the chimney, the stairs in the middle, storage and the bathrooms on the west side, the kitchen, the dining room, and the two offices. Still open:
 - **The drinking parlor.** His answer is the west side, by the storage. Two older sources say otherwise: Vol 2, Chapter I, subchapter 2 opens with "a familiar mix of a parlor and game room located on the southeast corner", and the sketch has its "Parlor" arrow on the right, the chimney's side. The pictures of the parlor (Vol 2, 1_2 and 1_4) show no direction. He was asked to choose between the two, so until he does, the World Lore line says only that it is on the first floor.
-- **Windows on the west side.** He says the shorter sides have windows; the sketch draws them on the east side only, next to the chimney.
 - **Eiri's office.** The sketch of both floors marks Neferteri in the southeast half, which leaves the northeast half to the king-maid. The sketch of Eiri's office alone (image46) has its windows on the left and the bottom, so it only fits there turned upside down.
-- **"Indoor ballet"** in the Moody Castle may be a slip of the dictation for a ballroom, so it is not in the World Lore line yet.
-- **The first badge.** Floor 2 is where the badges are, and the floors above the first require a badge. Neither his answers nor the World Lore say where someone without a badge gets their first one.
+- **What lifted the plains, and when.** `World Timeline.md` has the Buhraies raise the Buhraies Plains before ~5,215 B.G., and build Bahyum Castle only from ~1,500 B.G. He says the castle's depths are part of what lifts the area. The docs don't say how both fit: whether the part inside the earth is older than the castle on top of it, or was added later.

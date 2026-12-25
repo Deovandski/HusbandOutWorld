@@ -43,6 +43,10 @@
   * Black wood badges are for city officials, kingdom representatives, & Embassy representatives.  
     * Example. In Sanbi, only Itagiba Sanbi Royal and Lofinghy Sanbi Forway General have it.  
   * The cost is 1 amethyst for a badge.
+  * **Getting the first badge:** someone who has no badge goes to the front of any Forway embassy, talks to a guard about paying for one, and shows the money to pay for it. The guard then takes them to get the badge created, blood withdrawal included. (See World Lore Q&A › World Map, M35.)  
+  * Blood is withdrawn because it is mixed with ground nari stone, and that mix is what is used in the badge. (See World Lore Q&A › World Map, M35.)  
+  * Forway embassies keep at least two copies of any badge they create. If anybody brings a contract to confirm whether it is signed, they can use the copy to confirm that it was signed by the person who created the badge with them. (See World Lore Q&A › World Map, M35.)  
+  * One of the copies is sent to the Black Castle in Forway, which has a massive storage of all badges: a repository of them. (See World Lore Q&A › World Map, M35.)
 
 * # Quest ranking 
 

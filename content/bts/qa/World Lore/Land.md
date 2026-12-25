@@ -97,4 +97,4 @@ From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World 
 
 ## Moody Castle's rooms (2026-12-25, M35)
 
-From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the kinds of rooms, that they change every day, what is inside, and enemies that get worse with the castle's mood. That the ancient species is the Buhraies is from World Timeline › Bahyum Castle Period. "Indoor ballet" is left out until he says whether he meant a ballroom. The same lines are in the raw notes, with their pointers.
+From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the kinds of rooms, that they change every day, what is inside, and enemies that get worse with the castle's mood. That the ancient species is the Buhraies is from World Timeline › Bahyum Castle Period. He confirmed that "indoor ballet" was a ballroom, and added that most of the castle is deep inside the earth. That second part stays Behind The Scenes: he gave it as background, so the public Bahyum text doesn't say it. The same lines are in the raw notes, with their pointers.
