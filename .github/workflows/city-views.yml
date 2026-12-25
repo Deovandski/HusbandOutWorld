@@ -1,8 +1,9 @@
-name: City views
+name: City views and fact sheets
 
-# Brings the city views from Vraki Atlas (Deovandski/vraki-atlas) into content/city-views/ (#547): several times a day it
-# compares the two, and when Vraki Atlas has something new it opens one pull request, or updates the one already open.
-# It copies files and runs nothing from the other repository. Deovandski merges the pull request; the games read this folder.
+# Brings the city views (#547) and the fact sheets from Vraki Atlas (Deovandski/vraki-atlas) into content/city-views/ and
+# content/facts/: several times a day it compares them, and when Vraki Atlas has something new it opens one pull request for
+# each of the two, or updates the one already open. It copies files and runs nothing from the other repository.
+# Deovandski merges the pull requests; the games read these folders.
 #
 # One-time setup: Settings > Actions > General > Workflow permissions > "Allow GitHub Actions to create and approve pull
 # requests". Without it the branch is still pushed, and the run says where to open the pull request by hand.
@@ -21,7 +22,6 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  BRANCH: sync/city-views
   SOURCE: Deovandski/vraki-atlas
 
 jobs:
@@ -29,18 +29,39 @@ jobs:
     if: github.repository == 'Deovandski/HusbandOutWorld'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    strategy:
+      fail-fast: false     # one that isn't whole doesn't hold back the other
+      matrix:
+        include:
+          - title: City views
+            tool: tools/city_views.py
+            folder: content/city-views
+            branch: sync/city-views
+            look: Look at the pictures under **Files changed**. Merging this gives them to the games.
+          - title: Fact sheets
+            tool: tools/fact_sheets.py
+            folder: content/facts
+            branch: sync/fact-sheets
+            look: Read the facts and limits that changed under **Files changed**. Merging this gives them to the games. The files in examples/ are made from them.
+    env:
+      TITLE: ${{ matrix.title }}
+      TOOL: ${{ matrix.tool }}
+      FOLDER: ${{ matrix.folder }}
+      BRANCH: ${{ matrix.branch }}
+      LOOK: ${{ matrix.look }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - name: Copy the newest city views
+      - name: Copy the newest
         id: copy
         run: |
+          set -o pipefail   # what the tool refuses fails the run, so somebody sees it
           git clone --quiet --depth 1 "https://github.com/$SOURCE" "$RUNNER_TEMP/atlas"
           echo "commit=$(git -C "$RUNNER_TEMP/atlas" rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-          python tools/city_views.py --atlas "$RUNNER_TEMP/atlas" | tee "$RUNNER_TEMP/said.txt"
-          git add content/city-views
+          python "$TOOL" --atlas "$RUNNER_TEMP/atlas" | tee "$RUNNER_TEMP/said.txt"
+          git add "$FOLDER"
           if git diff --cached --quiet; then echo "changed=no" >> "$GITHUB_OUTPUT"; else echo "changed=yes" >> "$GITHUB_OUTPUT"; fi
       - name: One pull request with what changed
         if: steps.copy.outputs.changed == 'yes'
@@ -51,7 +72,7 @@ jobs:
           # The same files are on the branch already: leave them alone once a pull request has offered them, also when it
           # was closed. With no pull request yet (the setting above was off), open it now.
           new=yes
-          if git fetch --quiet --depth 1 origin "$BRANCH" && git diff --cached --quiet FETCH_HEAD -- content/city-views; then
+          if git fetch --quiet --depth 1 origin "$BRANCH" && git diff --cached --quiet FETCH_HEAD -- "$FOLDER"; then
             offered=$(gh pr list --head "$BRANCH" --state all --json number,headRefOid --jq "map(select(.headRefOid == \"$(git rev-parse FETCH_HEAD)\")) | .[0].number // empty")
             if [ -n "$offered" ]; then echo "Pull request #$offered already has these."; exit 0; fi
             new=no
@@ -60,22 +81,22 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git checkout --quiet -B "$BRANCH"
-            git commit --quiet -m "City views from Vraki Atlas ${COMMIT:0:7}"
+            git commit --quiet -m "$TITLE from Vraki Atlas ${COMMIT:0:7}"
             git push --quiet --force origin "$BRANCH"
           fi
           {
-            echo "The city views changed in Vraki Atlas: https://github.com/$SOURCE/commit/$COMMIT"
+            echo "$TITLE that changed in Vraki Atlas: https://github.com/$SOURCE/commit/$COMMIT"
             echo
-            echo "Look at the pictures under **Files changed**. Merging this gives them to the games."
+            echo "$LOOK"
             echo
             echo '```'; head -c 4000 "$RUNNER_TEMP/said.txt"; echo '```'
             echo
-            echo "Made by \`.github/workflows/city-views.yml\`. To change a view, change it in Vraki Atlas: a new change there updates this pull request."
+            echo "Made by \`.github/workflows/city-views.yml\`. To change something, change it in Vraki Atlas: a new change there updates this pull request."
           } > "$RUNNER_TEMP/body.md"
           open=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
           if [ -n "$open" ]; then
             gh pr edit "$open" --body-file "$RUNNER_TEMP/body.md"
-          elif ! gh pr create --base main --head "$BRANCH" --title "City views from Vraki Atlas" --body-file "$RUNNER_TEMP/body.md"; then
-            echo "::warning::New city views are on the branch $BRANCH, but this workflow may not open pull requests. Open it here: https://github.com/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1 and allow it under Settings > Actions > General."
+          elif ! gh pr create --base main --head "$BRANCH" --title "$TITLE from Vraki Atlas" --body-file "$RUNNER_TEMP/body.md"; then
+            echo "::warning::$TITLE: something new is on the branch $BRANCH, but this workflow may not open pull requests. Open it here: https://github.com/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1 and allow it under Settings > Actions > General."
           fi
           if [ "$new" = yes ]; then gh workflow run check.yml --ref "$BRANCH"; fi
