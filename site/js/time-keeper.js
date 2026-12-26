@@ -28,12 +28,16 @@
 // sixteen half timehunks, what each compares to, their colours, the minute each begins, the picture and its dial).
 // Only load a Time Keeper from a site you trust: its HTML goes into the page as it is. Options on the tag:
 //   data-place="inline"              the watch sits where the tag is, in the page's flow, not in the corner
+//   data-panel="above"               the panel opens right above the watch, not in the corner (for a watch near the
+//                                    bottom of something, like Vraki Atlas's map)
+//   data-glow                        the small watch lights the half timehunk too, not only the one in the panel, and
+//                                    its label says the name
 // A page drawn by script calls TimeKeeper.mountAll(container) after adding the tag, or TimeKeeper.load(el, url), which
 // returns a promise. When the Time Keeper is in, the tag gets the event "time-keeper:ready". A new need on another site
 // is a new option here, never a second copy of the component there.
 //
 // Options (data attributes on the .time-keeper):
-//   data-place="inline"              as above, for a Time Keeper the build writes into a page
+//   data-place="inline", data-panel="above", data-glow    as above, for a Time Keeper the build writes into a page
 //   data-start="360"                 minutes after midnight when the first half timehunk begins (6am). The sixteen
 //                                    split the day evenly from there (an hour and a half each).
 //   data-dial="cx,cy,inner,outer"    where the dial is in the picture, in the picture's own pixels: its centre and
@@ -43,7 +47,10 @@
 //   <button data-time-keeper="Sunnilow">Sunnilow</button>   opens the panel on that half timehunk (matched by its
 //                                    name in the list, in the page's language or in English via data-tk-en).
 //   window.TimeKeeper.open('Sunnilow'), .open() for the time right now, .close(), .now() (the index right now).
-//   A site with a clock of its own (a game's) lights its own time with TimeKeeper.open(<name>).
+//   A site with a clock of its own (a game's, a map's) gives it with TimeKeeper.follow(minutes), minutes after
+//   midnight, as often as it likes: the watch and the panel show that time instead of the reader's. follow(null)
+//   goes back to the reader's clock. Or it lights one time with TimeKeeper.open(<name>). When the half timehunk
+//   changes, the .time-keeper sends "time-keeper:change" with detail {index, name}.
 // Privacy: it reads the device's clock and nothing else. Nothing is saved and nothing is sent. (On another site, the
 //   browser asks for the one HTML file and the picture, like any picture from another site.)
 // Theme: --time-keeper-bg, --time-keeper-ink, --time-keeper-line, --time-keeper-accent, --time-keeper-muted,
@@ -55,6 +62,7 @@
   'use strict';
   var current = null;   // the page's one Time Keeper, once it is set up
   var queued = null;    // an open() asked for before the page's Time Keeper was set up
+  var own = null;       // follow(): the page's own clock, in minutes after midnight; null is the reader's clock
 
   function setup(root) {
     if (root.timeKeeper) return root.timeKeeper;   // already set up
@@ -76,10 +84,13 @@
     var picked = null;   // null: follow the clock
     var timer = null;
     var opener = null;
+    var glow = null;     // data-glow: the small watch's own light
+    var label = btn.getAttribute('title') || '';
+    var told = -1;       // the half timehunk the small watch and "time-keeper:change" last said
 
     function now() {
       var d = new Date();
-      var m = ((d.getHours() * 60 + d.getMinutes() - start) % 1440 + 1440) % 1440;
+      var m = (((own === null ? d.getHours() * 60 + d.getMinutes() : own) - start) % 1440 + 1440) % 1440;
       return Math.min(n - 1, Math.floor(m / (1440 / n)));
     }
     function point(a, r) {
@@ -98,6 +109,46 @@
       var x = el && el.querySelector(sel);
       return x ? x.textContent.trim() : '';
     }
+    function light(i, on, off) {
+      if (dial.length !== 4 || !on || !off) return;
+      on.setAttribute('d', wedge(i));
+      off.setAttribute('d', circle(dial[3]) + circle(dial[2]) + wedge(i));
+    }
+    // the small watch, and whoever listens: only when the half timehunk changes
+    function tell() {
+      var i = now();
+      if (i === told) return;
+      told = i;
+      var name = text(picks[i], '.time-keeper__name');
+      if (glow) {
+        light(i, glow.querySelector('.time-keeper__lit'), glow.querySelector('.time-keeper__dim'));
+        btn.setAttribute('aria-label', label + ': ' + name);
+        btn.setAttribute('title', label + ': ' + name);
+      }
+      root.dispatchEvent(new CustomEvent('time-keeper:change', { bubbles: true, detail: { index: i, name: name } }));
+    }
+    function follow(minutes) {
+      own = typeof minutes === 'number' && isFinite(minutes) ? minutes : null;
+      if (now() === told) return;
+      tell();
+      if (!panel.hidden) draw();
+    }
+    // data-panel="above": the panel opens right above the watch, wherever it sits, and never past the window's edges
+    function place() {
+      if (root.getAttribute('data-panel') !== 'above' || panel.hidden) return;
+      var r = btn.getBoundingClientRect(), gap = 8, full = document.documentElement.clientWidth;
+      var room = r.top - 2 * gap, over = room < 280;   // too little room above it: use the window's height
+      var s = panel.style;
+      s.position = 'fixed'; s.top = 'auto'; s.right = 'auto';
+      s.bottom = (over ? gap : window.innerHeight - r.top + gap) + 'px';
+      s.maxHeight = (over ? window.innerHeight - 2 * gap : room) + 'px';
+      s.left = '0px';
+      s.left = Math.max(gap, Math.min(r.left, full - panel.offsetWidth - gap)) + 'px';
+    }
+    function follows(on) {   // only while the panel is open
+      var f = on ? 'addEventListener' : 'removeEventListener';
+      window[f]('resize', place); window[f]('scroll', place, true);
+    }
     function draw() {
       var i = picked === null ? now() : picked;
       var p = picks[i];
@@ -110,10 +161,7 @@
       if (elPart) elPart.textContent = text(p.closest('.time-keeper__part'), 'h3');
       leads.forEach(function (l) { l.hidden = l.getAttribute('data-tk-lead') !== (picked === null ? 'now' : 'picked'); });
       if (back) back.hidden = picked === null;
-      if (dial.length === 4 && lit && dim) {
-        lit.setAttribute('d', wedge(i));
-        dim.setAttribute('d', circle(dial[3]) + circle(dial[2]) + wedge(i));
-      }
+      light(i, lit, dim);
     }
     function find(name) {
       var want = String(name || '').trim().toLowerCase();
@@ -129,6 +177,8 @@
       panel.hidden = false;
       btn.setAttribute('aria-expanded', 'true');
       draw();
+      place();
+      follows(true);
       clearInterval(timer);
       timer = setInterval(function () { if (picked === null) draw(); }, 20000);
       var c = panel.querySelector('.time-keeper__close');
@@ -139,6 +189,7 @@
       panel.hidden = true;
       btn.setAttribute('aria-expanded', 'false');
       clearInterval(timer);
+      follows(false);
       if (refocus !== false && opener && opener.focus && document.contains(opener)) opener.focus({ preventScroll: true });
       opener = null;
     }
@@ -160,8 +211,16 @@
     });
 
     if (root.getAttribute('data-place') === 'inline') root.classList.add('time-keeper--inline');
+    var big = root.querySelector('.time-keeper__glow');
+    if (root.hasAttribute('data-glow') && big) {
+      glow = big.cloneNode(true);
+      btn.appendChild(glow);
+      root.classList.add('time-keeper--glow');
+    }
     root.classList.add('time-keeper--ready');
-    current = root.timeKeeper = { open: function (name) { open(name); }, close: close, now: now };
+    current = root.timeKeeper = { open: function (name) { open(name); }, close: close, now: now, follow: follow };
+    tell();
+    if (glow) setInterval(tell, 20000);   // the reader's own clock moves on by itself
     if (queued) { var q = queued; queued = null; q(current); }
     return current;
   }
@@ -177,7 +236,7 @@
       if (!found) throw new Error('Time Keeper: no Time Keeper in ' + url);
       if (current) throw new Error('Time Keeper: this page already has one');
       var root = document.importNode(found, true);
-      if (el.hasAttribute('data-place')) root.setAttribute('data-place', el.getAttribute('data-place'));
+      ['data-place', 'data-panel', 'data-glow'].forEach(function (a) { if (el.hasAttribute(a)) root.setAttribute(a, el.getAttribute(a)); });
       el.textContent = '';
       el.appendChild(root);
       el.timeKeeper = setup(root);
@@ -200,6 +259,10 @@
     open: function (name) { later(function (k) { k.open(name); }); },
     close: function () { if (current) current.close(); },
     now: function () { return current ? current.now() : null; },
+    follow: function (minutes) {
+      if (current) current.follow(minutes);
+      else own = typeof minutes === 'number' && isFinite(minutes) ? minutes : null;   // it starts on that time
+    },
     setup: setup, load: load, mountAll: mountAll
   };
 

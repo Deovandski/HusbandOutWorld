@@ -319,6 +319,7 @@
     ["Data", "<code translate=\"no\">/data/world-map.json</code>, <code translate=\"no\">/data/travel.json</code>, <code translate=\"no\">/data/paths.json</code>, <code translate=\"no\">/data/winga-mail.json</code>, <code translate=\"no\">/data/time-keeper.json</code>, <code translate=\"no\">/data/castle-mood.json</code>, <code translate=\"no\">/data/facts/</code>, <code translate=\"no\">/data/water-regions.json</code>, <code translate=\"no\">/data/habitats.json</code>, <code translate=\"no\">/data/families.json</code>, <code translate=\"no\">/data/glossary.json</code>"]
    ]},
    {"p": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget."},
+   {"p": "A page with a clock of its own, such as Vraki Atlas's map, gives its time to the Time Keeper and its day to the Bahyum-meter, and they show that moment instead of the reader's."},
    {"why": [
     ["Never a copy", "A new need on another site is a new option here, never a second copy of the gadget there, so they all stay the same."]
    ]}
