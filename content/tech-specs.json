@@ -202,7 +202,7 @@
     ["The game follows the lore", "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game."],
     ["No Shared Boat to Aldemeri or Cruro", "Aldemeri is basically a ruin, and Cruro has no embassy and isn't officially a city. So a trip by Shared Boat goes round them, and only a Private Boat goes there. A walker crosses the water on the Shared Boat, so walking follows the same rule."],
     ["Shared travel avoids Hifuna", "Only adventurers, people getting banned and Forway guards go to Hifuna. So no Shared Wagon or Shared Boat goes there, and a shared trip from Forway to Tastyleaf goes by Sanbi and the ocean, even though it takes longer."],
-    ["Winga mail takes the same days in every game", "A Winga flies two road circles a day, so a letter takes half the days of a traveller. The build works out the days between every two places and publishes them, so a game only looks them up."],
+    ["Winga mail takes the same days in every game", "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. The build works out the days and the nearest embassies and publishes them, so a game only looks them up."],
     ["The build checks the rules", "The build stops if a rule names a road or a place the map file doesn't have."]
    ]}
   ]},
