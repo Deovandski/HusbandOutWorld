@@ -36,6 +36,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T10 | No Shared Boat to Aldemeri or Cruro | Ruled (2026-12-26); applied |
 | T11 | The Half-Cruro guild's boats | Ruled (2026-12-26); applied |
 | T12 | No shared travel to Hifuna, or through it | Ruled (2026-12-26); applied |
+| T13 | Fares are updated about every 100 years | Ruled (2026-12-26); applied from Prices, P2 |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -310,6 +311,12 @@ The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's tw
 ```
 
 `content/travel.json` › `private_only` holds Hifuna beside Aldemeri and Cruro (T10), and `/data/travel.json` marks its roads.
+
+---
+
+## T13. Fares are updated about every 100 years
+
+Deovandski ruled on 2026-12-26 that what the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years. His words, and how prices work in general, are in [Prices.md](Prices.md) (P2). The fares of T1 are the ones of the 1000s A.G., and no number changed.
 
 ---
 

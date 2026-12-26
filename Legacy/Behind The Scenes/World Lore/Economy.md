@@ -166,6 +166,20 @@
 
 # 
 
+# \--Prices--
+
+# **Steady Prices**
+
+* Forway has a strong control over inflation, to make sure that it is very small and steady. (See World Lore Q&A › Prices, P1.)
+* Prices follow the public expectation of what they are, and a lot of the basic goods and services barely change in price. (See World Lore Q&A › Prices, P1.)
+
+# **Dynamic Prices**
+
+* Other goods can be more dynamic, so that Forway is not seen as too oppressive. It is kind of a dual economy, with capitalistic things on top. (See World Lore Q&A › Prices, P3.)
+* Comparative advantage comes into play to ensure the stability of the prices, of the economy and of the overall system. (See World Lore Q&A › Prices, P4.)
+
+# 
+
 # \--Travel--
 
 # **Days on the Road**
@@ -177,6 +191,7 @@
 
 * A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike. (See World Lore Q&A › Travel, T1.)
 * The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish. (See World Lore Q&A › Travel, T1.)
+* What the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years. (See World Lore Q&A › Prices, P2.)
 
 # **Ways to Travel**
 
