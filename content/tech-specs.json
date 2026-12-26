@@ -162,6 +162,26 @@
     ["Every step can be seen", "Each repository pulls with its own workflow and opens a pull request, so the author sees the pictures before they land, and no repository holds a key to another. We worked this reason out ourselves."],
     ["Nothing foreign runs", "The workflow copies data and pictures, checks them and refuses anything else. We worked this reason out ourselves."]]}
   ]},
+  {"id": "fact-sheets", "title": "Fact sheets for the games", "body": [
+   {"chart": {"title": "From a fact to every game", "steps": [
+    {"kind": "start", "icon": "✍️", "title": "The author changes a fact", "text": "on the Facts page of Vraki Atlas"},
+    {"icon": "🧪", "title": "Vraki Atlas makes the examples", "text": "one that keeps every limit, and one that breaks each"},
+    {"icon": "🔁", "title": "This repository looks for changes", "text": "several times a day, and keeps one pull request open", "code": ".github/workflows/city-views.yml"},
+    {"kind": "store", "icon": "📜", "title": "The fact sheets", "text": "after the author merges", "code": "content/facts/"},
+    {"kind": "end", "icon": "🎮", "title": "Any game, in any engine", "text": "builds its own version inside the limits"}]}},
+   {"sheet": [
+    ["Made in", "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">Vraki Atlas's Facts page</a>, kept in its <code translate=\"no\">facts/</code> folder"],
+    ["Kept in", "<code translate=\"no\">content/facts/</code>, a copy nobody edits here"],
+    ["Code", "<code translate=\"no\">tools/fact_sheets.py</code>, <code translate=\"no\">.github/workflows/city-views.yml</code>"],
+    ["Publishes", "<code translate=\"no\">/data/facts/</code>: <code translate=\"no\">index.json</code> (the places there are), one fact sheet for each place, the shapes of the files, and the examples in <code translate=\"no\">examples/</code>"],
+    ["Saves", "Nothing"]]},
+   {"p": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits."},
+   {"p": "Each line says whose word it is: written in the lore, ruled by the author, or proposed, which waits for the author. A Behind The Scenes fact is marked, so a game can treat it as a spoiler."},
+   {"why": [
+    ["The truths, not a finished game", "The author asked for the boundary and the truths that determine the mechanics, rather than one fully made version that every game would have to copy."],
+    ["Lists, whole numbers and text", "Any engine can read them, whatever it is made with. We worked this reason out ourselves."],
+    ["Nothing foreign runs", "The workflow copies data, checks that it is whole and refuses anything else. We worked this reason out ourselves."]]}
+  ]},
   {"id": "travel", "title": "The travel planner", "body": [
    {"chart": {"title": "From here to there, with the days and the cost", "across": true, "steps": [
     {"kind": "start", "icon": "🧭", "title": "From and to", "text": "any two places on the map"},
@@ -248,7 +268,7 @@
    {"sheet": [
     ["Gadgets", "<code translate=\"no\">/data/world-map.html</code>, <code translate=\"no\">/data/travel-planner.html</code>, <code translate=\"no\">/data/time-keeper.html</code>, <code translate=\"no\">/data/castle-mood.html</code>"],
     ["Examples", "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget"],
-    ["Data", "<code translate=\"no\">/data/world-map.json</code>, <code translate=\"no\">/data/travel.json</code>, <code translate=\"no\">/data/time-keeper.json</code>, <code translate=\"no\">/data/castle-mood.json</code>, <code translate=\"no\">/data/water-regions.json</code>, <code translate=\"no\">/data/habitats.json</code>, <code translate=\"no\">/data/families.json</code>, <code translate=\"no\">/data/glossary.json</code>"]
+    ["Data", "<code translate=\"no\">/data/world-map.json</code>, <code translate=\"no\">/data/travel.json</code>, <code translate=\"no\">/data/time-keeper.json</code>, <code translate=\"no\">/data/castle-mood.json</code>, <code translate=\"no\">/data/facts/</code>, <code translate=\"no\">/data/water-regions.json</code>, <code translate=\"no\">/data/habitats.json</code>, <code translate=\"no\">/data/families.json</code>, <code translate=\"no\">/data/glossary.json</code>"]
    ]},
    {"p": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget."},
    {"why": [

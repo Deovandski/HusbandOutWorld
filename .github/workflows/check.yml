@@ -30,6 +30,9 @@ jobs:
       # The city views copied from Vraki Atlas are whole, so no game gets half of one (#547).
       - name: City views
         run: python tools/city_views.py --check
+      # The same for the fact sheets (what is true about Bahyum Castle, for any game).
+      - name: Fact sheets
+        run: python tools/fact_sheets.py --check
       - run: python tools/build.py --out _site --no-images
       - name: Every link inside the website leads somewhere
         run: python tools/check_site.py _site --no-images --summary "$GITHUB_STEP_SUMMARY"

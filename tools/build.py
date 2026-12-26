@@ -2992,6 +2992,8 @@ def main():
     world_map.build(b, sys.modules[__name__])
     import city_views  # the city views and layouts from Vraki Atlas, for the games: /data/city-views/ (tools/city_views.py)
     city_views.publish(b.out)
+    import fact_sheets  # what is true about the places that change, for the games: /data/facts/ (tools/fact_sheets.py)
+    fact_sheets.publish(b.out)
     import vraki_calendar  # the Vraki Calendar page and its year calendar component (tools/vraki_calendar.py)
     vraki_calendar.build(b, sys.modules[__name__])
     castle_mood.build(b, sys.modules[__name__])  # what each status of the Bahyum-meter means
