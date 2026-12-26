@@ -690,7 +690,7 @@
 
   ![](Pictures/Sanbi%20Castle%203D%20Model.jpg)
 
-  * An early 3D model. The towers and houses may differ from the settled plan. (See World Lore Q&A › Old Notes, O9.)
+  * An early 3D model of the castle. The towers and houses may differ from the settled plan. (See World Lore Q&A › Old Notes, O9.)
 
   * ### **Sanbi’s Castle Towers**
 

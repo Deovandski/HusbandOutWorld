@@ -389,7 +389,7 @@ Eiri's office:
 
 ![](Pictures/Sanbi%20Castle%203D%20Model.jpg)
 
-*An early 3D model. The towers and houses may differ from the settled plan.*
+*An early 3D model of the castle. The towers and houses may differ from the settled plan.*
 
 **Sanbi's Castle Towers:** five floors tall (the fifth is the triangular top). All three stand inside the castle grounds, in a row along the castle's south side.
 
