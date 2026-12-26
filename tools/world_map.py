@@ -52,7 +52,7 @@ from urllib.parse import quote
 
 from PIL import Image, ImageChops, ImageFilter
 
-import zones
+import gates as city_gates, zones
 
 Image.MAX_IMAGE_PIXELS = None
 VERSION = 'wm1'  # bump to re-make the pictures
@@ -839,6 +839,7 @@ def build(b, m):
     for hh in data.get('heights', []):
         measures += f'<text class="layer-map__height" x="{hh["x"]}" y="{hh["y"]}" text-anchor="middle">Δ {hh["km"]:g} Km</text>'
     sc = data.get('scale', {})
+    town_gates = city_gates.read()   # where the roads meet the cities' streets, from the city views
 
     svg = (f'<g data-layer="water"><svg viewBox="0 0 {ww} {wh}" width="{W}" height="{H}" preserveAspectRatio="none">{water_svg}</svg>{labels_svg}</g>'
            f'<g data-layer="economy">{eco_svg}</g>'
@@ -847,7 +848,9 @@ def build(b, m):
            + (f'<defs>{habs["defs"]}</defs>' + ''.join(f'<g data-layer="land-{k}">{v}</g>' for k, v in habs['regions'].items())
               + f'<g data-layer="life">{habs["life"]}</g>' if habs else '') +
            f'<g data-layer="factions">{fac_svg}</g><g data-layer="danger">{danger_svg}</g>'
-           f'<g data-layer="roads">{circles_svg}</g><g data-layer="measures">{measures}</g>')
+           f'<g data-layer="small-roads">{city_gates.small_roads_svg(data)}</g>'
+           f'<g data-layer="roads">{circles_svg}</g><g data-layer="gates">{city_gates.gates_svg(data, town_gates)}</g>'
+           f'<g data-layer="measures">{measures}</g>')
     lists += [('Roads and sea lanes', [(rid, t) for rid, t, _ in route_rows]), ('Water regions', water_rows), ('Economic regions', eco_rows)]
     if fac_rows:
         lists.append(('Factions', fac_rows))
@@ -872,6 +875,8 @@ def build(b, m):
             if not habs:
                 continue
             l['items'] = habs['items']
+        if l['id'] == 'travel' and not town_gates:
+            l['items'] = [i for i in l['items'] if i.get('id') != 'gates']   # nothing to switch on before the gates arrive
         layers.append(l)
     key = ''.join(f'<li><span class="layer-map__swatch" style="--band:{x["color"]}"></span>{esc(water.get("band_label", "Band"))} {x["n"]}: {esc(x["name"])}</li>'
                   for x in water.get('bands', []))
