@@ -49,9 +49,18 @@ html.vraki .page-writers-room .content { font-family: "Vraki", var(--serif); }
 .room__steps h3 { margin-top: 0; }
 .room__steps .room__small { margin-bottom: .3em; }
 .room__halves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 3rem; margin-top: .9rem; }
-.room__halves h3 { margin-top: 0; }
-.page-writers-room .room blockquote { margin: 1rem 0; padding: 0; border: 0; color: #ffb3cb; font-size: 1.18em; line-height: 1.4; font-weight: 500; }
+.room__halves h3:first-child { margin-top: 0; }
+.page-writers-room .room blockquote, [dir="rtl"] .page-writers-room .room blockquote { margin: 1rem 0; padding: 0; border: 0; color: #ffb3cb; font-size: 1.18em; line-height: 1.4; font-weight: 500; }
 .room blockquote footer { font-size: .76em; font-weight: 400; color: var(--ink2); }
+
+/* the tries at volume 1: the same questions in every card, lined up across the row */
+.room .room__tries { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 1.6rem; margin: 1.1rem 0 1.4rem; padding: 0; list-style: none; counter-reset: try; }
+.room .room__tries li { display: grid; grid-row: span 9; grid-template-rows: subgrid; align-content: start; margin: 0; padding-top: .7rem; border-top: 3px solid #ffb3cb; counter-increment: try; }
+.room__tries h3 { margin: 0; }
+.room__tries h3::before { content: counter(try) ". "; color: #ffb3cb; }
+.page-writers-room .room .room__tries h4 { margin: .5rem 0 0; font: inherit; font-size: .84em; color: var(--ink2); }
+.room__tries p { margin: 0 0 .3em; }
+.page-writers-room .room .room__tries blockquote { margin: 0; font-size: 1em; }
 
 /* how much there is */
 .room__totals { display: flex; flex-wrap: wrap; gap: 1.1rem 3rem; align-items: end; margin: 1.1rem 0 1.4rem; }
@@ -78,8 +87,11 @@ html.vraki .page-writers-room .content { font-family: "Vraki", var(--serif); }
 .room__sheet { background: var(--card); padding: .9rem 1.1rem; margin: .8rem 0; max-width: 75ch; }
 .room .room__sheet p { margin: 0; min-height: 1.7em; line-height: 1.7; }
 .room__copy { min-height: 46px; padding: 0 1.2rem; border: 0; background: #efeaf8; color: #15111f; font: inherit; font-weight: 700; cursor: pointer; }
+@media (max-width: 1000px) { .room .room__tries { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.6rem; } .room .room__tries li { row-gap: 0; } }
 @media (max-width: 760px) {
   .room__steps, .room__halves, .room__two, .room .room__course { grid-template-columns: minmax(0, 1fr); }
+  .room .room__tries { grid-template-columns: minmax(0, 1fr); }
+  .room .room__tries li { grid-row: auto; grid-template-rows: none; }
   .room__thumbs { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .room__map img { height: 62vw; }
 }
