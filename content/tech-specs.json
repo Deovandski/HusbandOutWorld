@@ -260,6 +260,27 @@
    ]},
    {"p": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with."}
   ]},
+  {"id": "badge-maker", "title": "The Badge Maker", "body": [
+   {"chart": {"title": "From a name to a file", "steps": [
+    {"kind": "start", "icon": "🪪", "title": "The form", "text": "name, place, guild, who holds it, Soul Energy"},
+    {"title": "One list of parts", "text": "the wood, the lit thermometer, the letters, the four corner balls"},
+    {"title": "Drawn in your browser", "text": "on the page, and again in the size you save"},
+    {"kind": "end", "title": "Your badge", "text": "PNG, JPG, WebP, SVG, or a PDF to print"}
+   ]}},
+   {"sheet": [
+    ["Sources", "The illustrators' badges in Legacy, the Vraki typeface, the badge lore and Vol 1, the places on the world map, and the public characters' guilds"],
+    ["Code", "<code translate=\"no\">tools/badge_maker.py</code>, <code translate=\"no\">tools/badge_art.py</code>, <code translate=\"no\">site/js/badge-maker.js</code>, <code translate=\"no\">site/css/badge-maker.css</code>, <code translate=\"no\">content/badge-maker.json</code>"],
+    ["Publishes", "<code translate=\"no\">/data/badge-maker/</code>: the pictures and the letters' outlines"],
+    ["Where", "<a href=\"/badge-maker/\">Badge Maker</a>"],
+    ["Saves", "Nothing. The badge is in the page's address after the <code translate=\"no\">#</code>, which browsers never send to a website"]
+   ]},
+   {"p": "A script cuts the illustrators' badges into pieces with no name on them, once, and the page puts the pieces together again with the letters on top. The thermometer lights up to the Soul Energy you pick, and its numbers sit further and further apart, as Vol 1 describes."},
+   {"why": [
+    ["One list of parts", "The picture on the page and every format are drawn from the same list, so they can't disagree."],
+    ["Letters as shapes", "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font."],
+    ["The PDF is in real size", "Vol 1 says a badge is about the size of a credit card, so the page prints it as wide as one."]
+   ]}
+  ]},
   {"id": "other-sites", "title": "Gadgets on other sites", "body": [
    {"chart": {"title": "One tag on another site", "across": true, "steps": [
     {"kind": "store", "title": "The finished gadget", "text": "one piece of HTML", "code": "/data/*.html"},

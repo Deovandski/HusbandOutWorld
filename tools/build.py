@@ -25,6 +25,7 @@ import pwa  # the installable app: manifest, icons, service worker (tools/pwa.py
 import chronology  # the Story Chronology and its tree grid component (tools/chronology.py)
 import time_keeper  # the Time Keeper pocket watch (tools/time_keeper.py)
 import castle_mood  # Today's Bahyum-meter, Bahyum's mood meter (tools/castle_mood.py)
+import badge_maker  # the Badge Maker page and component (tools/badge_maker.py)
 import families  # family ties on the Characters page and the family tree component (tools/families.py)
 import pixel_deo  # pixel Deo shrugging on the 404 page (tools/pixel_deo.py)
 
@@ -1478,7 +1479,7 @@ class Builder:
             if play:  # the game on the Playground that plays this entry (#128)
                 h.append(f'<p class="play-link"><a href="/playground/#{play["id"]}">▶ Play {esc(play["title"])} on the Playground</a></p>')
             h.append('</section>')
-            body.append('\n'.join(h))
+            body.append(badge_maker.with_link('\n'.join(h), url))  # make your own, under the text about badges
             kin_pub = fam.entry_md(e['title'], True) if fam and e['title'] in fam.badges else ''
             kin_bts = fam.entry_md(e['title'], False) if fam and e['title'] in fam.badges else ''
             if pub_md:
@@ -1499,6 +1500,7 @@ class Builder:
                                                   e['title'], layer == 'bts'))
         if fam:   # schema.org: each public character, the guild as memberOf, family only where a public line states it
             public_titles = {title for a_, title, lay, kind in page.toc if kind == 'entry' and lay == 'both'}
+            fam.public = public_titles          # whose names and guilds the badge maker may suggest
             page.jsonld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': f'{t["title"]} · {CFG["title"]}',
                            'url': CFG['base_url'] + url, 'description': fam.words['ld_page'],
                            'hasPart': fam.jsonld(CFG['base_url'] + url, slugify, public_titles)}
@@ -2062,6 +2064,7 @@ class Builder:
     <a class="home-link" href="/about/faq/"><strong>FAQ</strong><span>Readers' questions, answered by the author.</span></a>
     <a class="home-link" href="/about/afterwords/"><strong>Afterwords</strong><span>The author's notes at the end of each volume.</span></a>
     {playground_link}
+    <a class="home-link" href="{badge_maker.URL}"><strong>{esc(badge_maker.T["title"])}</strong><span>{esc(badge_maker.T["blurb"])}</span></a>
     <a class="home-link" href="/about/ai-disclosure/"><strong>AI Disclosure</strong><span>What a human made, what an AI made, and how they fit.</span></a>
     <a class="home-link ext" href="{CFG["sinoi_url"]}" rel="noopener"><strong>Sinoi the Fisherman</strong><span>An active, touch-first pixel-art fishing game set in the world of #HusbandOutWorld.</span></a>
     <a class="home-link ext" href="{CFG["dnd_url"]}" rel="noopener"><strong>D&amp;D West March Campaign</strong><span>A West Marches D&amp;D 5e campaign set in the world of #HusbandOutWorld.</span></a>
@@ -2086,7 +2089,8 @@ class Builder:
                        '- [Glossary](/glossary/index.md)\n- [Blog](/blog/index.md)\n'
                        '\n## About the series\n\n- [FAQ](/about/faq/index.md)\n- [Afterwords](/about/afterwords/index.md)\n'
                        + (f'- [{CFG["playground"]["title"]}](/playground/index.md): {CFG["playground"]["blurb"]}\n' if CFG.get('playground') else '')
-                       + '- [AI Disclosure](/about/ai-disclosure/index.md)\n'
+                       + f'- [{badge_maker.T["title"]}]({badge_maker.URL}index.md): {badge_maker.T["blurb"]}\n'
+                       '- [AI Disclosure](/about/ai-disclosure/index.md)\n'
                        f'- [Sinoi the Fisherman]({CFG["sinoi_url"]}): an active, touch-first pixel-art fishing game set in the world of #HusbandOutWorld.\n'
                        f'- [D&D West March Campaign]({CFG["dnd_url"]})\n- [Vraki Language app]({CFG["vraki_url"]})\n'
                        f'- [Sound-Alike]({CFG["soundalike_url"]}): type something and get it back in Gabiro\'s, Eiri\'s or Sinoi\'s voice.\n'
@@ -2173,7 +2177,7 @@ class Builder:
         game_keys = ' '.join(sv['key'] for sv in CFG.get('saves', []) if sv.get('game'))
         p.html = '\n'.join([
             f'<h1>{esc(pg["title"])}</h1>', f'<p class="lead">{esc(pg["blurb"])}</p>',
-            f'<p class="playground-note">{esc(pg["note"])}</p>',
+            f'<p class="playground-note">{esc(pg["note"])}</p>', badge_maker.link_html(),
             f'<div class="playground" data-fasttabs-share="open">',
             '<div class="fasttabs-toolbar">'
             f'<button type="button" data-fasttabs="open">{esc(pg["words"]["expand"])}</button>'
@@ -3009,6 +3013,7 @@ def main():
     b.build_about()
     b.build_playground()
     b.add(debug_page())
+    badge_maker.build(b, sys.modules[__name__])  # the Badge Maker page (tools/badge_maker.py)
     import writers_room  # The Writers' Room: old versions of the world and writing advice, not lore (tools/writers_room.py)
     writers_room.build(b, sys.modules[__name__])
     import tech_specs  # the Tech Specs page (tools/tech_specs.py, #485): after the other pages, so its page count is whole
