@@ -38,6 +38,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T12 | No shared travel to Hifuna, or through it | Ruled (2026-12-26); applied |
 | T13 | How long Winga mail takes | Ruled (the game, #680; every game, 2026-12-26); applied |
 | T14 | Fares are updated about every 100 years | Ruled (2026-12-26); applied from Prices, P2 |
+| T15 | Where Wingas fly | Ruled (2026-12-26); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -47,9 +48,11 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | Q16 | Whether each traveller pays the Half-Cruro boat's price | Answered (2026-12-26); applied |
 | Q17 | On board the Half-Cruro boat, and its house in Tastyleaf | Answered (2026-12-26); applied |
 | Q18 | Shared travel to Hifuna itself | Answered (2026-12-26); applied |
-| Q19 | When the Wingas leave an embassy | Waiting |
+| Q19 | When the Wingas leave an embassy | Answered (2026-12-26); applied |
 | Q20 | Winga mail to a place with no embassy | Answered (2026-12-26); applied |
-| Q21 | Winga mail in bad weather | Waiting |
+| Q21 | Winga mail in bad weather | Answered (2026-12-26); applied |
+| Q22 | How long a storm holds a letter up | Answered (2026-12-26); in the games once the weather is approved |
+| Q23 | The Wingas' rest stops | Waiting |
 
 ---
 
@@ -330,7 +333,7 @@ The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's tw
 
 **What it means for a letter:**
 - A Winga flies two road circles a day. The days are rounded up, and a letter takes at least one.
-- The way is the one with the fewest circles, changing roads where two of them share a circle (T2), by land or water alike. A Winga doesn't care which roads have no Shared Boat (T10, T12).
+- The way is the one with the fewest circles, changing roads where two of them share a circle (T2), by the roads and the coast (T15). A Winga doesn't care which roads have no Shared Boat (T10).
 - The answer flies back, so it takes twice as long. A crosscheck with Forway always goes to Forway and back.
 - In the same town no Winga has to fly. An answer there comes the next day, as in the game.
 - Winga mail flies only between embassies (Q20). A letter for a place with none, such as Cruro, waits at the nearest embassy town, and somebody has to pick it up there. The nearest is the one with the fewest road circles on the way, and the nearer one on the map when two have as many: Tastyleaf for Cruro, and Forway for Long Bridge. *(How to count the nearest was worked out by Claude.)*
@@ -356,6 +359,32 @@ The rule is `content/travel.json` › `winga_mail`, and the build publishes the 
 ## T14. Fares are updated about every 100 years
 
 Deovandski ruled on 2026-12-26 that what the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years. His words, and how prices work in general, are in [Prices.md](Prices.md) (P2). The fares of T1 are the ones of the 1000s A.G., and no number changed.
+
+---
+
+## T15. Where Wingas fly
+
+**Deovandski's words** (2026-12-26, word for word)
+> By the way, for Winga mail, they do not travel over open ocean, or on open desert (use the sunpathing towers to guide the winga)
+>
+> Wingas follow the main roads as well as there is rest stops along the way. Propose the rest stops as well.
+
+**What it means for a letter:**
+- A Winga keeps to the roads of the map, and to the lanes along the coast where there is no road. It still flies two road circles a day (T13).
+- In the desert the roads to Gandew and Sundeath run by the seven Sunpathing Towers (World Map, M11), so letters go from tower to tower, and no day changes there.
+- The islands are reached where the water is narrow: Sanbi to Otherside by Fastwater's lighthouse, down the coast to Triangle, and across to Endlessfog by Foggy Point.
+- *(Worked out by Claude:)* open ocean is anything farther from land than a day's flight, 130 km (Fauna.md › Winga). With 115 km the days are the same.
+- *(Worked out by Claude:)* no Winga flies through Hifuna. It has no main road and no place to rest, and only adventurers, people getting banned and Forway guards go there (T12). Without this, letters from Tastyleaf to Flatland, Gandew and Sundeath would be 5 days faster.
+
+**The days that change:** 31 of the 136 pairs of embassies. Every letter to Triangle but the one from Endlessfog is slower, the most from the south coast: Ganyrami 6 to 19 days, Freeish 7 to 17, Deltacross 6 to 15, Forway 7 to 11, Sanbi 5 to 8. So are most of the ones from Ganyrami, by one to four days, four from Endlessfog, by one or two, and Tastyleaf to Flatland (9 to 14), Gandew (14 to 19) and Sundeath (18 to 23). Sanbi to Forway stays at 3 days, as in Vol 3.
+
+**Applied** (*Embassies & Guilds.md › Cross-Kingdom Courier Services*)
+```
+* Wingas follow the main roads, and there are rest stops along the way. (See World Lore Q&A › Travel, T15.)
+* They do not travel over the open ocean or the open desert. In the desert, the Sunpathing Towers guide them. (See World Lore Q&A › Travel, T15.)
+```
+
+Which rest stops there are is Q23.
 
 ---
 
@@ -461,8 +490,30 @@ The lore has them: *City.md › Tastyleaf › Tastyleaf Docking (#5)*, "The main
 
 **Q19. When the Wingas leave.** In Vol 3, Chapter IV, the guard at Sanbi's embassy says "The next Wingas will leave at Sunnulow. They should receive by the end of Gannday." Does every embassy send its Wingas once a day, at Sunnulow, so that a letter handed in later waits for the next day? And does a letter always land by the end of its last day? *Suggested: yes to both. Until he answers, `content/travel.json` has it as "proposed", and a game that counts whole days doesn't need it.*
 
+**Answered** (2026-12-26, on a card that asked "Make the last two Winga mail guesses official?", this one and Q21): he chose "Only the daily departure", which the card explained as "Wingas leave once a day at Sunnulow, but storms or snow can delay them. I'd propose by how much."
+
+**Applied** (*Embassies & Guilds.md › Cross-Kingdom Courier Services*)
+```
+* Every embassy sends its Wingas once a day, at Sunnulow. A letter handed in later leaves the next day. (See World Lore Q&A › Travel, Q19.)
+```
+
 **Q20. A place with no embassy.** Can somebody send Winga mail from a place with no embassy, or get it there, such as Cruro or a village? *Suggested: yes, at the same speed. Wingas "recognize People's faces and places" (Fauna.md), and in Vol 3, Chapter VI, Eiri tells Arukia to send one when she gets to Long Bridge, a village with no embassy on the map.*
 
 **Answered** (2026-12-26, on a card that asked "Can Winga mail reach places with no embassy, like Cruro?"): he chose "Only between embassies", which the card explained as "A letter to a village waits at the nearest embassy town, and somebody has to pick it up there." Applied in T13. Eiri's line in Vol 3 stays as published: from Long Bridge, the nearest embassy is Forway's, 3 circles away.
 
 **Q21. Bad weather.** Does a storm or snow hold a Winga up? *Suggested: no, so that the days between two embassies are always the same, in every game.*
+
+**Answered** (2026-12-26, on the same card as Q19): he chose "Only the daily departure", so storms or snow can delay them.
+
+**Q22. How long a storm holds a letter up.** Asked on a card on 2026-12-26: "How long can storms or snow hold up a letter?", with "One day at most", "One day for each storm" and "Until the sky clears".
+
+**Answered** (2026-12-26): he chose "One day for each storm", which the card explained as "Every spell of bad weather costs one day, so long trips add up. Sanbi to Forway takes 3 days, and 6 at the very worst."
+
+The weather comes from the date (Vraki Atlas, `weather/`), so a storm holds the same letter up in every game. Deovandski is still watching that weather on the Atlas before he approves it, so until then no game adds these days. *(Worked out by Claude:)* a Winga is held up on a day with a storm or snow at noon on the stretch it would fly, and never two days in a row.
+
+**Applied** (*Embassies & Guilds.md › Cross-Kingdom Courier Services*)
+```
+* Storms and snow can hold a Winga up: each one costs a letter a day. (See World Lore Q&A › Travel, Q21.)
+```
+
+**Q23. The rest stops.** Which rest stops do the Wingas have along the main roads (T15)? *Suggested: one so that there are never more than two road circles, a day's flight, from one to the next. The road inns, the lighthouses, the villages and the Sunpathing Towers are most of them, and a small Winga Rest, named after the sixth floor of every embassy (Embassies & Guilds.md), stands where the road has nothing. He was asked with a picture of the map.*

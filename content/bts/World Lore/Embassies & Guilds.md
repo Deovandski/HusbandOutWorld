@@ -76,6 +76,7 @@ Every embassy offers Winga courier services; kingdoms tend to run their own sepa
 - Forway holds the price at 1 Pearl to send a letter to any embassy. The envelope comes with a single white page; you can buy premium paper at the embassy or bring your own, as long as the letter weighs no more than four pearl balls. Anything heavier goes by private mail or the storage service.
 - Winga mail takes time to travel. A Winga flies two road circles a day, so a letter takes half the days a traveller would, and never less than a day. The answer has to fly back, which takes as long again: from Sanbi to Forway a letter takes 3 days, and its answer is there after 6. Whatever an embassy has to crosscheck with Forway always flies to Forway and back, and a letter from far away is slow.
 - Winga mail flies only between embassies. A letter to a place with no embassy waits at the nearest embassy town, and somebody has to pick it up there.
+- Every embassy sends its Wingas once a day, at Sunnulow; a letter handed in later leaves the next day. They follow the main roads, with rest stops along the way, and stay off the open ocean and the open desert, where the Sunpathing Towers guide them. Each storm or snowfall on the way costs a letter a day.
 - From, To and the embassy name are written in white ink (sometimes another color when needed).
 
 ![][image1]
