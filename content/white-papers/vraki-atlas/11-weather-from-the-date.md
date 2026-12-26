@@ -1,6 +1,6 @@
 # 11. Weather from the date
 
-*Status: proposed, 2026-12-26. The cold snaps are decided.*
+*Status: proposed, 2026-12-26. The cold snaps, the slow warm and cool spells, and the climates of Endlessboil and Endlessfog are decided.*
 
 It should rain in Triangle on the same day in every game, without anybody storing a word about it. This chapter is about working out the weather of any place, on any day of any year, from nothing but the date.
 
@@ -18,7 +18,7 @@ The website already did this with the mood of Bahyum Castle (chapter 06). Weathe
 
 1. **Smooth noise.** Instead of rolling for each town, one roll is made for points of a wide net over the map and the days, and everything between them is blended. Nearby places and following days come out alike. Three nets lie on top of each other: big fronts, small showers, and slow wet or dry seasons.
 2. **It drifts.** The first two move from the south-east to the north-west, about 500 km a day. A storm that is over one town today is over the next one tomorrow.
-3. **The climate decides what "wet" means.** There are ten climates over the 53 zones. The same wetness is a shower in a forest and a cloud in the desert.
+3. **The climate decides what "wet" means.** There are eleven climates over the 53 zones. The same wetness is a shower in a forest and a cloud in the desert.
 4. **The World Lore sets the temperature,** by month and by height above the sea. Rain at 2 °C or less falls as snow.
 
 A forecast needs nothing new. It's the same question about a later day.
@@ -39,6 +39,86 @@ The steps exist in three programming languages, for websites, for the games' eng
 
 The lore says that Sanbi's winter month, Adrian, averages 10 °C. On average days it would never snow there. Deovandski was asked to choose, and picked **cold snaps**: a few days go much deeper, the others are a little milder, and the month keeps its average. Sanbi gets some snow on about 12 days a year.
 
+## Two islands of heat
+
+The first graphs gave Endlessfog a mild winter, and Endlessboil, on its mountain, a cool year. Deovandski looked at them and corrected both:
+
+> EndlessBoil is constant [warmth]. Like Singapore, but 30% hotter.
+>
+> EndlessFog is Singapore weather, plus always foggy, and more rainy.
+>
+> Deovandski, 2026-12-26
+
+Singapore stays between 25 and 32 °C all year, and it rains there on 171 days. So Endlessfog first got those temperatures in every month, and Endlessboil 1.3 times as many degrees, 32 to 41 °C. Days there hardly differ from one another, and a cold snap barely reaches them.
+
+Always foggy needed something new. A day used to have one kind of weather, so a rainy day couldn't be a foggy one. Now the answer also says whether there is fog, and around Endlessfog there always is: a dry day is only fog, and the rain falls through it. At noon it rains on about 238 days a year, 1.4 times as many as in Singapore, and every afternoon as the lore says. How much "more rainy" is was left open. The 1.4 was a proposal, and Deovandski said yes to it.
+
+The 17 moments of the books all happen elsewhere, so they still come out right.
+
+## What fog does to a day
+
+But can a place where the fog never lifts reach Singapore's 32 °C? Deovandski asked for research, and had a guess of his own:
+
+> i do think there would be a "lag" in the temperature with the sun not hitting the surface basically ever, but it created a green house effect?
+>
+> Deovandski, 2026-12-26
+
+The research agrees:
+
+- **By day, fog is a parasol.** One study found that it can block about 64% of the sunlight. In general, low clouds are the best at keeping a day cool.
+- **By night, it is a blanket.** Clouds send warmth back to the ground, "like space heaters", as Penn State's weather course puts it. So a foggy night isn't colder than a clear one.
+- **Together, day and night come closer.** In a foggy mountain forest in Taiwan they are only about 2 °C apart. In a forest without the fog, also in Taiwan, the gap is three times as large.
+- **On Earth, the sun clears warm fog.** In the lowland forests of French Guiana there is fog almost every day, but only until the morning sun. Fog that stays all day needs something that keeps making it. Steam fog rises from water that is warmer than the air, and next to Endlessfog is Endlessboil, with a lake that never stops boiling.
+
+So Endlessfog keeps Singapore's warm nights, but its days only reach about 29 °C: 3 °C between night and day, in place of 7. The warmest and the coldest hour come a half timehunk later, for the lag. None of the pages that were read measured that lag, so its size began as a guess.
+
+Endlessboil's heat comes from its lake, and a lake doesn't cool down at night. It keeps its average, 30% above Singapore's, but now stays between 33 and 40 °C.
+
+Deovandski looked at both and made them final, the rain included.
+
+Read for this: Gu and others, [Early Peak of Latent Heat Fluxes Regulates Diurnal Temperature Range in Montane Cloud Forests](https://escholarship.org/uc/item/02d3g47w) (2021), which also cites the 64%; Dai, Trenberth and Karl, [Effects of clouds, soil moisture, precipitation, and water vapor on diurnal temperature range](https://researchconnect.suny.edu/en/publications/effects-of-clouds-soil-moisture-precipitation-and-water-vapor-on-/) (1999, the summary only); Penn State, [Clouds, Water Vapor, and Temperature](https://courses.ems.psu.edu/meteo3/node/1972); Obregon and others, [fog in French Guiana](https://meetingorganizer.copernicus.org/FOGDEW2010/FOGDEW2010-128-2.pdf) (2010); University of Wisconsin, [Why does fog form over the lake?](https://wxguys.ssec.wisc.edu/2019/11/18/steamfog/). Research by Deovandski and Claude.
+
+## A climate that changes
+
+Deovandski asked for graphs of the weather, and for the trend of each region over 50 years. The first try showed that there was nothing to see. No part of the sky took longer than a few months to change, so over 50 years the line was flat, apart from the luck of single years.
+
+So Deovandski was asked whether Vraki's climate should change over the centuries, and picked **slow warm and cool spells**. A fourth net was added, with a point every 30 years. Over the decades a region runs up to about 1 °C warmer or cooler than the lore's average, and over the centuries it evens out. In 1038 and 1039, the years of the books, there is no spell, so all 17 moments still come out right. The spells only move the temperature. How often it rains stays the same.
+
+The Climate/Weather page of the [Vraki Atlas](https://deovandski.github.io/vraki-atlas/climate/) shows it: every kingdom and city through the year, and every region over 50 years. A trend is only called one when it is bigger than the ups and downs from year to year could make by themselves.
+
+## The wind
+
+> Can you also add wind direction average and speed for weather? On Climate you will show an overlay of the world map with the overall trends, usually jet stream graphs do that.
+>
+> Deovandski, 2026-12-26
+
+The books feel the wind, humid and salty in Sanbi, but nothing says where it comes from or how hard it blows. So this part had to be proposed.
+
+It starts from the map. The South Pole lies past the Whiteland Sea, at the bottom, so Vraki is on the southern half of its globe. On the Earth, the steady winds of that half, the trade winds, blow from the south-east. The clouds already came from there. Eighteen points of the map got a usual wind for each season, and everything between them is blended. The strongest one comes off the Whiteland Sea and crosses Midwater.
+
+A usual wind alone would blow the same every day. So the air also goes round the rain, clockwise, as it does round a storm on the southern half of the Earth. When a front passes, the wind turns and gets stronger, and then settles again. Afternoons are windier than nights.
+
+The page shows it in two ways. Each kingdom and city has *wind roses*: a bar for every direction the wind comes from, longer when it does so more often, with colours for the speed. The whole map has the usual winds, drawn like a map of the jet stream. Sanbi averages 21 km/h from the south-east, and Triangle, the windiest city, 28.
+
+The wind only reads the weather and never changes it, so the 17 moments of the books didn't move.
+
+### The mountains
+
+> I think for the winds you're not taking into account the mountains and how that affects the terrain.
+>
+> Deovandski, 2026-12-26
+
+That was right. The first version blew straight through the Fuhrair Mountains, and only a few numbers set by hand made it calmer inland. So the mountains went in: the two halves of the Fuhrair Mountains, the Nari Mountains, Gandew, Sundeath, Endlessboil, and the cliffs of the Buhraies Plains. The World Lore says how high Gandew's mountain and the cliffs are. The other heights are a proposal.
+
+They do four things to the wind:
+
+- **It goes around.** High ground lets less air through, so the wind that reaches the Fuhrair Mountains from the sea turns north and follows them.
+- **It hurries through the gaps,** such as the Flatland pass and the one between the Fuhrair and the Nari Mountains.
+- **It is calm behind a mountain,** on whichever side that is that day. On the desert side of the Fuhrair Mountains the wind is less than half as strong as on their tops.
+- **It is hard on the heights.** The top of a mountain stands in the free air. Old Fuhrair, up there, averages 26 km/h.
+
+How the air finds its way around is worked out once and kept, because the mountains don't move. The calm behind them is worked out for each day's own wind.
+
 ## Who uses it
 
-No game does yet. The odds of each climate, the wind, and how warm the desert is still wait for Deovandski. The Lenders of Vraki will stay without weather, because a day there lasts one second.
+The Atlas does: clouds, rain and snow drift over its map and its towns. No game does yet. The odds of the other climates, the wind, and how warm the desert is still wait for Deovandski. The Lenders of Vraki will stay without weather, because a day there lasts one second.

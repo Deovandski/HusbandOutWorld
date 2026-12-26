@@ -34,6 +34,7 @@ Letters fly with a Winga, from embassy to embassy. Every game that has mail had 
 - Days are rounded up, and no letter takes less than one.
 - An answer has to fly back, so it takes twice as long.
 - Nobody knows what a letter says before it lands.
+- Wingas leave once a day, at Sunnulow, in the middle of the afternoon (Deovandski, 2026-12-26). In volume 3 the embassy in Sanbi does it that way.
 
 | Letter | Days there | Days until the answer |
 |---|---|---|
@@ -46,4 +47,76 @@ The rule could be tested on the books. In volume 3 a letter goes from Sanbi to F
 
 Counting turned out to have a trap. Two roads can share a circle outside a town, and a letter can change roads there without going into the town. A program that counts from town to town gets a day too much on some pairs. So the days between every two embassies, and the nearest embassy of every other place, are worked out once and published. A game only has to look them up.
 
-Two things are still open: at what hour Wingas leave, and whether weather can delay them.
+## The way a Winga flies
+
+At first the rule only counted circles, so a letter to Triangle crossed the open ocean, because that was the fewest. Deovandski looked at the map with the moving Wingas and corrected it: "they do not travel over open ocean, or on open desert (use the sunpathing towers to guide the winga)", and "Wingas follow the main roads as well as there is rest stops along the way" (2026-12-26).
+
+- **The open ocean** needed a border. A Winga flies about 130 km a day, so open ocean is any road circle farther from land than that. The rule was tried with 115 km too, and gave the same days.
+- **The open desert** was already right. The roads through it pass the seven Sunpathing Towers, so a Winga that keeps to the road keeps to the towers.
+
+Of the 136 pairs of embassies, 31 got slower with this first change. Triangle, on its own peninsula, changed the most:
+
+| Letter | Days before | Days now |
+|---|---|---|
+| Sanbi to Forway | 3 | 3 |
+| Sanbi to Triangle | 5 | 8 |
+| Forway to Triangle | 7 | 11 |
+| Freeish to Triangle | 7 | 17 |
+
+The nearest embassy of a place didn't change. Somebody walks or sails to it, and they may cross the ocean.
+
+## Where they rest, and ways of their own
+
+A Winga flies two circles a day, so it needs a stop at least every second circle to sleep at every night. Inns, lighthouses, villages and the Sunpathing Towers cover about two thirds of the stops that takes, and small Winga Rests the others. 44 stops were drawn on one map with all the ways. Looking at it, Deovandski kept most of them, moved a few, and changed some of the ways (2026-12-26):
+
+- **Old Fuhrair** lies up in the mountains. Wingas "will fly straight into Old Fuhrair", and from there to Broken Tip and to Flatland, instead of up the mountain road.
+- **Triangle** is reached "over land instead of sea", resting at Sandwich and Otherside.
+- **Cruro** was left out at first: no Winga flew through it.
+- **One Way Camp** in Hifuna has no embassy, but it has a flight of its own to and from Wingarest, "so that camp can receive/send messages".
+
+A straight flight has no road circles to count. So it counts as if it had one about every 100 km, the usual gap between two. That is a proposal.
+
+| Letter | Days before | Days now |
+|---|---|---|
+| Flatland to Old Fuhrair | 16 | 1 |
+| Forway to Old Fuhrair | 13 | 4 |
+| Freeish to Old Fuhrair | 7 | 10 |
+| Sanbi to Tastyleaf | 8 | 13 |
+
+Tastyleaf paid for the change at Cruro: its letters followed the long east coast, where there wasn't a single rest stop. Six were proposed. Seeing them on the map, Deovandski took that whole way out again, and drew two new ones on the picture:
+
+- **To Tastyleaf** they fly from Wingarest, with a stop at the Great Cluster, an old mountain of mud houses where Wingas live, and one in Cruro, at the guest hut of the Half-Cruro guild. The guest hut moved for it, to "the most properous 'island' in the cruro land". The tribe there has a "close connection" with the guild, "which is their job to maintain this winga rest stop in order to connect to Tastyleaf".
+- **To Endlessfog** they take "a more direct route" from Otherside, "with a stop by the lighthouse in the way", instead of the sea lane.
+- **To Tolerideme and Waterfall** they leave the road from Forway at a small village and fly straight over the lake to Tofame, and from there by Totame or Topame. No letter goes past Bahyum anymore.
+- **From Bahyum to Tolerideme** there is one more way, "in the most direct manner", and it isn't for letters. The castle there has moods, and a village next to it keeps track of them. Tolerideme's embassy and kingdom want "to know the current castle mood and prep for it".
+
+| Letter | Along the roads | Now |
+|---|---|---|
+| Sanbi to Tastyleaf | 13 | 10 |
+| Waterfall to Tastyleaf | 14 | 7 |
+| Wingarest to Tastyleaf | 16 | 5 |
+| Triangle to Endlessfog | 7 | 6 |
+| Forway to Tolerideme | 7 | 5 |
+| Forway to Tastyleaf | 16 | 11 |
+
+The castle's mood takes 3 days to Tolerideme, so what lands there is the mood of three days ago. That is the same delay as for everybody else.
+
+That makes 41 rest stops. The two legs past the Great Cluster are each longer than a day's flight, with no stop in between.
+
+## One list of paths
+
+Travellers and Wingas already shared the roads and their circles, but who may go where was kept in several rules. Deovandski asked for "an universal pathing system shared by winga and the current pathing system, but each pathing will have attributes such what can/cannot travel, danger etc..." (2026-12-26).
+
+Three things were changed in that idea before it was built, and he agreed ("Architecture makes sense. go for it"):
+
+- **The attributes are on each stretch between two circles, not on a whole road.** Roads share circles, so a whole road would say two things about the same ground.
+- **Danger is looked up, not written on the path.** The bandits change with the years (chapter 12), so a stretch says which ground it crosses, and the year gives the level.
+- **A rule about a place stays one rule.** "No shared boat to Cruro" is written once, and every stretch it touches is marked by itself, so a new road can't be forgotten.
+
+The list has 422 stretches, and Wingas may use 227 of them. No trip and no letter changed its days when the counting moved over to it.
+
+## Storms
+
+A storm or snow on the way holds a letter up for a day, and each one costs a day of its own (Deovandski, 2026-12-26). The weather comes from the date (chapter 11), so every game would get the same delay on the same day.
+
+Tried on 30 years of drafted weather, before the ways changed, a letter from Sanbi to Forway was on time about four times out of five. The letter in volume 3 still took its three days. No game adds these days yet, because the weather itself is still a draft.
