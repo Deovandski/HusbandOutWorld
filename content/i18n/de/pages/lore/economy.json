@@ -39,6 +39,10 @@
   "en": "~3,300 km",
   "t": "~3.300 km"
  },
+ "0dd4de7ccbe7": {
+  "en": "A good is either steady or dynamic, the same in every region, and never both.",
+  "t": "Eine Ware ist entweder stabil oder dynamisch, in jeder Region gleich, und nie beides."
+ },
  "0de820395fe6": {
   "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
   "t": "Wer zu Fuß geht, zahlt keinen Fahrpreis, braucht aber an Land für jeden zweiten Kreis eine Nacht mehr. Übers Wasser geht es mit dem Sammelboot zu dessen Fahrpreis."
@@ -46,6 +50,10 @@
  "0f217179940c": {
   "en": "Region",
   "t": "Region"
+ },
+ "10b66da158bb": {
+  "en": "The steady goods are what everybody eats and drinks every day: Greenbread, Tenderthrough, Domar Flour, Domar Beer, Lonllow and Purplebread.",
+  "t": "Die stabilen Waren sind das, was alle jeden Tag essen und trinken: Greenbread, Tenderthrough, Domar-Mehl, Domar-Bier, Lonllow und Purplebread."
  },
  "1303a245fb4e": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; a Big Winga egg; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
@@ -123,6 +131,14 @@
   "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
   "t": "Die Aufzüge von Waterfall zahlen Reisen zwischen der Oberstadt (den Straßen nach Tolerideme und Wingarest) und der Unterstadt (den Straßen nach Sanbi und Cruro): 20 Pearls pro Person. Wer zu Fuß geht, nimmt stattdessen den Cliff Walk, kostenlos, aber langsamer: etwa 4 Stunden hinauf und zweieinhalb Stunden hinunter."
  },
+ "2c8844baec12": {
+  "en": "What the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years.",
+  "t": "Was der Sammelwagen und das Sammelboot kosten, bleibt im Grunde gleich und wird nur etwa alle 100 Jahre angepasst."
+ },
+ "2edaa4d7e0c7": {
+  "en": "Dynamic Prices",
+  "t": "Dynamische Preise"
+ },
  "303d5a27fd8f": {
   "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
   "t": "Wo sich zwei Straßen Kreise teilen, können Reisende dort von der einen auf die andere wechseln, ohne in die Stadt zu gehen, wenn das einen Tag spart."
@@ -150,6 +166,10 @@
  "3e6714334da5": {
   "en": "Ways to Travel",
   "t": "Reisearten"
+ },
+ "3f6ef31cfaf2": {
+  "en": "Prices",
+  "t": "Preise"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -255,6 +275,10 @@
   "en": "<strong>Example:</strong> fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis costs more than their meat sells for: at Sanbi's experimental farm, only the newest, larger batch loses money, and the farm as a whole is still slightly in profit.",
   "t": "<strong>Beispiel:</strong> Fanchaki-Farmen sind überall verteilt, aber Freeish und Blood haben den komparativen Vorteil für die Zucht im großen Stil. Größere Fanchakis zu züchten kostet mehr, als ihr Fleisch einbringt: Auf Sanbis Versuchsfarm verliert nur die neueste, größere Charge Geld, und die Farm als Ganzes macht immer noch leichten Gewinn."
  },
+ "68f43fc880f7": {
+  "en": "The steady services are the ones nobody can do without: the seats on the Shared Wagon and the Shared Boat, Winga letters, the Deltacross ferry, Waterfall's elevators, food on the road and pearl-tier inns. Nari Stones are steady too.",
+  "t": "Die stabilen Dienste sind die, ohne die niemand auskommt: die Plätze im Sammelwagen und im Sammelboot, Winga-Briefe, die Fähre von Deltacross, die Aufzüge von Waterfall, das Essen unterwegs und Gasthäuser der Pearl-Stufe. Auch Nari-Steine sind stabil."
+ },
  "6ab35da38a12": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>",
   "t": "Quelle: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>"
@@ -286,6 +310,10 @@
  "77d1f61d0852": {
   "en": "Comparative Advantage",
   "t": "Komparativer Vorteil"
+ },
+ "78440e1acb1e": {
+  "en": "Steady Prices",
+  "t": "Stabile Preise"
  },
  "78f3842f0201": {
   "en": "Master",
@@ -362,6 +390,10 @@
  "97ded7a9545b": {
   "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
   "t": "Die Königreichsrouten sind die Straßen zwischen den Königreichen: Forway nach Sanbi, Sanbi nach Waterfall, Waterfall nach Tolerideme, Forway nach Flatland (die Straße nach Gandew bis Flatland), Forway nach Deltacross und Deltacross nach Freeish."
+ },
+ "982e78a819fd": {
+  "en": "Comparative advantage comes into play to ensure the stability of the prices, of the economy and of the overall system.",
+  "t": "Der komparative Vorteil kommt ins Spiel, um die Stabilität der Preise, der Wirtschaft und des gesamten Systems zu sichern."
  },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
@@ -447,9 +479,21 @@
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "Wirtschaft &amp; Einheiten · #HusbandOutWorld"
  },
+ "d274a7751f4f": {
+  "en": "Other goods can be more dynamic, so that Forway is not seen as too oppressive. It is kind of a dual economy, with capitalistic things on top.",
+  "t": "Andere Waren dürfen dynamischer sein, damit Forway nicht als zu unterdrückerisch gilt. Es ist so etwas wie eine duale Wirtschaft, mit kapitalistischen Dingen obendrauf."
+ },
  "d57836b3c64f": {
   "en": "There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city.",
   "t": "Auf dem Weg nach Aldemeri oder Cruro gibt es kein Sammelboot, nur ein Privatboot. Aldemeri ist im Grunde eine Ruine, und Cruro hat keine Botschaft: Es ist offiziell keine Stadt."
+ },
+ "d86b58e2318e": {
+  "en": "Prices follow the public expectation of what they are, and a lot of the basic goods and services barely change in price.",
+  "t": "Die Preise folgen dem, was die Öffentlichkeit von ihnen erwartet, und viele der grundlegenden Waren und Dienste ändern ihren Preis kaum."
+ },
+ "dc305e07d888": {
+  "en": "In a bad year a steady good keeps its price, and there is less of it: a smaller portion, or it sells out.",
+  "t": "In einem schlechten Jahr behält eine stabile Ware ihren Preis, und es gibt weniger davon: eine kleinere Portion, oder sie ist ausverkauft."
  },
  "dc7ecc031030": {
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
@@ -503,6 +547,10 @@
   "en": "Sigil Rings",
   "t": "Siegelringe"
  },
+ "ebfe3e997626": {
+  "en": "Forway has a strong control over inflation, to make sure that it is very small and steady.",
+  "t": "Forway hat die Inflation fest im Griff, damit sie sehr klein und stabil bleibt."
+ },
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "Jede Menge Flora und Fauna"
@@ -531,6 +579,14 @@
   "en": "Nights on the Road",
   "t": "Nächte auf der Straße"
  },
+ "f8d4d88e3b79": {
+  "en": "All the steady prices are updated together, at the Forway Palace's gathering in the first Paulin of a century.",
+  "t": "Alle stabilen Preise werden gemeinsam angepasst, bei der Versammlung im Palast von Forway im ersten Paulin eines Jahrhunderts."
+ },
+ "f9a10f796676": {
+  "en": "When a steady good costs more to make than it sells for, Forway pays the rest with taxpayer money.",
+  "t": "Wenn die Herstellung einer stabilen Ware mehr kostet, als ihr Verkauf einbringt, zahlt Forway den Rest aus Steuergeldern."
+ },
  "fb18d7612151": {
   "en": "Apprentice, per day",
   "t": "Lehrling, pro Tag"
@@ -542,5 +598,9 @@
  "fd9cf8cf2c4d": {
   "en": "There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro.",
   "t": "Auch einen Sammelwagen nach Aldemeri oder Cruro gibt es nicht, und wer zu Fuß geht, braucht ein Privatboot, um Cruro zu erreichen."
+ },
+ "fea395274542": {
+  "en": "Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G.",
+  "t": "Alle 100 Jahre steigt ein stabiler Preis um ein Zehntel, in ganzen Pearls. Die Preise, die hier stehen, sind die der 1000er A.G."
  }
 }

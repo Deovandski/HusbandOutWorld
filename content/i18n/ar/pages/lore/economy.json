@@ -39,6 +39,10 @@
   "en": "~3,300 km",
   "t": "~⁦3,300⁩ كم"
  },
+ "0dd4de7ccbe7": {
+  "en": "A good is either steady or dynamic, the same in every region, and never both.",
+  "t": "السلعة إما ثابتة وإما متغيرة، وهي كذلك في كل منطقة، ولا تكون الاثنين معًا أبدًا."
+ },
  "0de820395fe6": {
   "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
   "t": "لا يدفع الماشي أجرة، لكن دائرة من كل دائرتين على البر تستغرق ليلة إضافية. ولعبور الماء يستقل الماشي القارب المشترك بأجرته."
@@ -46,6 +50,10 @@
  "0f217179940c": {
   "en": "Region",
   "t": "المنطقة"
+ },
+ "10b66da158bb": {
+  "en": "The steady goods are what everybody eats and drinks every day: Greenbread, Tenderthrough, Domar Flour, Domar Beer, Lonllow and Purplebread.",
+  "t": "السلع الثابتة هي ما يأكله الجميع ويشربونه كل يوم: غرينبريد، وتندرثرو، ودقيق الدومار، وجعة الدومار، ولونلو، وبيربلبريد."
  },
  "1303a245fb4e": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; a Big Winga egg; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
@@ -123,6 +131,14 @@
   "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
   "t": "تدفع أجرةَ مصاعد ووترفول الرحلاتُ التي تنتقل بين المدينة العليا (الطرق إلى توليريديمي ووينغاريست) والمدينة السفلى (الطرق إلى سانبي وكرورو): 20 بيرل للشخص. أما الماشي فيسلك ممشى الجرف بدلًا منها، مجانًا لكن أبطأ: نحو 4 ساعات صعودًا وساعتان ونصف نزولًا."
  },
+ "2c8844baec12": {
+  "en": "What the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years.",
+  "t": "تكلفة العربة المشتركة والقارب المشترك تبقى كما هي في الأساس، ولا تُحدَّث إلا كل 100 عام تقريبًا."
+ },
+ "2edaa4d7e0c7": {
+  "en": "Dynamic Prices",
+  "t": "الأسعار المتغيرة"
+ },
  "303d5a27fd8f": {
   "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
   "t": "حيث يشترك طريقان في دوائر، يمكن للمسافر أن ينتقل من أحدهما إلى الآخر هناك دون دخول المدينة، إذا وفّر ذلك يومًا."
@@ -150,6 +166,10 @@
  "3e6714334da5": {
   "en": "Ways to Travel",
   "t": "وسائل السفر"
+ },
+ "3f6ef31cfaf2": {
+  "en": "Prices",
+  "t": "الأسعار"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -255,6 +275,10 @@
   "en": "<strong>Example:</strong> fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis costs more than their meat sells for: at Sanbi's experimental farm, only the newest, larger batch loses money, and the farm as a whole is still slightly in profit.",
   "t": "<strong>مثال:</strong> مزارع الفانتشاكي منتشرة في كل مكان، لكن فريئيش وبلاد تملكان الميزة النسبية للتربية على نطاق واسع. تربية فانتشاكي أكبر تكلف أكثر مما يباع به لحمها: في مزرعة سانبي التجريبية، الدفعة الأحدث والأكبر وحدها تخسر، والمزرعة ككل ما زالت تربح قليلًا."
  },
+ "68f43fc880f7": {
+  "en": "The steady services are the ones nobody can do without: the seats on the Shared Wagon and the Shared Boat, Winga letters, the Deltacross ferry, Waterfall's elevators, food on the road and pearl-tier inns. Nari Stones are steady too.",
+  "t": "الخدمات الثابتة هي التي لا يستغني عنها أحد: المقاعد في العربة المشتركة والقارب المشترك، ورسائل الوينغا، وعبّارة دلتاكروس، ومصاعد ووترفول، والطعام على الطريق، والنُزل من فئة بيرل. وأحجار ناري ثابتة أيضًا."
+ },
  "6ab35da38a12": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>",
   "t": "المصدر: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>"
@@ -286,6 +310,10 @@
  "77d1f61d0852": {
   "en": "Comparative Advantage",
   "t": "الميزة النسبية"
+ },
+ "78440e1acb1e": {
+  "en": "Steady Prices",
+  "t": "الأسعار الثابتة"
  },
  "78f3842f0201": {
   "en": "Master",
@@ -362,6 +390,10 @@
  "97ded7a9545b": {
   "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
   "t": "طرق الممالك هي الطرق بين الممالك: من فورواي إلى سانبي، ومن سانبي إلى ووترفول، ومن ووترفول إلى توليريديمي، ومن فورواي إلى فلاتلاند (طريق غانديو حتى فلاتلاند)، ومن فورواي إلى دلتاكروس، ومن دلتاكروس إلى فريئيش."
+ },
+ "982e78a819fd": {
+  "en": "Comparative advantage comes into play to ensure the stability of the prices, of the economy and of the overall system.",
+  "t": "تدخل الميزة النسبية في الأمر لضمان استقرار الأسعار والاقتصاد والنظام ككل."
  },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
@@ -447,9 +479,21 @@
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "الاقتصاد والوحدات · #HusbandOutWorld"
  },
+ "d274a7751f4f": {
+  "en": "Other goods can be more dynamic, so that Forway is not seen as too oppressive. It is kind of a dual economy, with capitalistic things on top.",
+  "t": "يمكن لبقية السلع أن تكون أكثر تغيرًا، حتى لا تبدو فورواي متسلطة أكثر من اللازم. إنه نوع من الاقتصاد المزدوج، مع أمور رأسمالية فوقه."
+ },
  "d57836b3c64f": {
   "en": "There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city.",
   "t": "لا يوجد قارب مشترك في الطريق إلى ألديميري أو كرورو، بل القارب الخاص فقط. ألديميري خراب في الأساس، وكرورو بلا سفارة: فهي ليست مدينة رسميًا."
+ },
+ "d86b58e2318e": {
+  "en": "Prices follow the public expectation of what they are, and a lot of the basic goods and services barely change in price.",
+  "t": "تتبع الأسعار ما يتوقعه الناس منها، وكثير من السلع والخدمات الأساسية يكاد سعره لا يتغير."
+ },
+ "dc305e07d888": {
+  "en": "In a bad year a steady good keeps its price, and there is less of it: a smaller portion, or it sells out.",
+  "t": "في السنة السيئة تحتفظ السلعة الثابتة بسعرها، لكن يقل المتوفر منها: حصة أصغر، أو تنفد."
  },
  "dc7ecc031030": {
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
@@ -503,6 +547,10 @@
   "en": "Sigil Rings",
   "t": "خواتم السيجيل"
  },
+ "ebfe3e997626": {
+  "en": "Forway has a strong control over inflation, to make sure that it is very small and steady.",
+  "t": "تُحكم فورواي السيطرة على التضخم، لتضمن أن يبقى ضئيلًا جدًا وثابتًا."
+ },
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "كمّ هائل من النباتات والحيوانات"
@@ -531,6 +579,14 @@
   "en": "Nights on the Road",
   "t": "الليالي على الطريق"
  },
+ "f8d4d88e3b79": {
+  "en": "All the steady prices are updated together, at the Forway Palace's gathering in the first Paulin of a century.",
+  "t": "تُحدَّث كل الأسعار الثابتة معًا، في اجتماع قصر فورواي في أول باولين من كل قرن."
+ },
+ "f9a10f796676": {
+  "en": "When a steady good costs more to make than it sells for, Forway pays the rest with taxpayer money.",
+  "t": "حين تكلّف صناعة سلعة ثابتة أكثر من سعر بيعها، تدفع فورواي الباقي من أموال دافعي الضرائب."
+ },
  "fb18d7612151": {
   "en": "Apprentice, per day",
   "t": "المتدرّب، في اليوم"
@@ -542,5 +598,9 @@
  "fd9cf8cf2c4d": {
   "en": "There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro.",
   "t": "ولا توجد عربة مشتركة إلى ألديميري أو كرورو أيضًا، ويحتاج الماشي إلى قارب خاص للوصول إلى كرورو."
+ },
+ "fea395274542": {
+  "en": "Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G.",
+  "t": "كل 100 عام، يرتفع السعر الثابت بمقدار العُشر، بعدد صحيح من البيرل. والأسعار المكتوبة هنا هي أسعار سنوات ⁦1000 A.G.⁩"
  }
 }

@@ -39,6 +39,10 @@
   "en": "~3,300 km",
   "t": "~3.300 km"
  },
+ "0dd4de7ccbe7": {
+  "en": "A good is either steady or dynamic, the same in every region, and never both.",
+  "t": "Suatu barang itu stabil atau dinamis, sama di setiap wilayah, dan tidak pernah keduanya."
+ },
  "0de820395fe6": {
   "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
   "t": "Pejalan kaki tidak membayar ongkos, tetapi di darat setiap selang satu lingkaran memakan satu malam tambahan. Untuk menyeberangi air, pejalan kaki naik Perahu Tumpangan dengan ongkosnya."
@@ -46,6 +50,10 @@
  "0f217179940c": {
   "en": "Region",
   "t": "Wilayah"
+ },
+ "10b66da158bb": {
+  "en": "The steady goods are what everybody eats and drinks every day: Greenbread, Tenderthrough, Domar Flour, Domar Beer, Lonllow and Purplebread.",
+  "t": "Barang stabil adalah yang dimakan dan diminum semua orang setiap hari: Greenbread, Tenderthrough, Tepung Domar, Bir Domar, Lonllow, dan Purplebread."
  },
  "1303a245fb4e": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; a Big Winga egg; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
@@ -123,6 +131,14 @@
   "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
   "t": "Elevator Waterfall dibayar oleh perjalanan antara kota atas (jalan ke Tolerideme dan Wingarest) dan kota bawah (jalan ke Sanbi dan Cruro): 20 Pearl per orang. Pejalan kaki memilih Cliff Walk, gratis tetapi lebih lambat: sekitar 4 jam naik dan 2 setengah jam turun."
  },
+ "2c8844baec12": {
+  "en": "What the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years.",
+  "t": "Biaya Kereta Tumpangan dan Perahu Tumpangan pada dasarnya tetap sama, dan hanya diperbarui sekitar setiap 100 tahun."
+ },
+ "2edaa4d7e0c7": {
+  "en": "Dynamic Prices",
+  "t": "Harga Dinamis"
+ },
  "303d5a27fd8f": {
   "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
   "t": "Di tempat dua jalan berbagi lingkaran, pelancong boleh berpindah dari yang satu ke yang lain di situ tanpa masuk kota, bila itu menghemat satu hari."
@@ -150,6 +166,10 @@
  "3e6714334da5": {
   "en": "Ways to Travel",
   "t": "Cara Bepergian"
+ },
+ "3f6ef31cfaf2": {
+  "en": "Prices",
+  "t": "Harga"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -255,6 +275,10 @@
   "en": "<strong>Example:</strong> fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis costs more than their meat sells for: at Sanbi's experimental farm, only the newest, larger batch loses money, and the farm as a whole is still slightly in profit.",
   "t": "<strong>Contoh:</strong> peternakan fanchaki tersebar di mana-mana, tapi Freeish dan Blood punya keunggulan komparatif untuk peternakan skala besar. Memelihara fanchaki yang lebih besar biayanya lebih tinggi dari harga jual dagingnya: di peternakan eksperimental Sanbi, hanya kelompok terbaru yang lebih besar yang merugi, dan peternakan itu secara keseluruhan masih sedikit untung."
  },
+ "68f43fc880f7": {
+  "en": "The steady services are the ones nobody can do without: the seats on the Shared Wagon and the Shared Boat, Winga letters, the Deltacross ferry, Waterfall's elevators, food on the road and pearl-tier inns. Nari Stones are steady too.",
+  "t": "Jasa stabil adalah yang tidak bisa ditinggalkan siapa pun: kursi di Kereta Tumpangan dan Perahu Tumpangan, surat Winga, feri Deltacross, elevator Waterfall, makanan di jalan, dan penginapan tingkat Pearl. Batu nari juga stabil."
+ },
  "6ab35da38a12": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>",
   "t": "Sumber: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>"
@@ -286,6 +310,10 @@
  "77d1f61d0852": {
   "en": "Comparative Advantage",
   "t": "Keunggulan Komparatif"
+ },
+ "78440e1acb1e": {
+  "en": "Steady Prices",
+  "t": "Harga Stabil"
  },
  "78f3842f0201": {
   "en": "Master",
@@ -362,6 +390,10 @@
  "97ded7a9545b": {
   "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
   "t": "Rute kerajaan adalah jalan antarkerajaan: Forway ke Sanbi, Sanbi ke Waterfall, Waterfall ke Tolerideme, Forway ke Flatland (jalan Gandew sampai Flatland), Forway ke Deltacross, dan Deltacross ke Freeish."
+ },
+ "982e78a819fd": {
+  "en": "Comparative advantage comes into play to ensure the stability of the prices, of the economy and of the overall system.",
+  "t": "Keunggulan komparatif berperan untuk memastikan stabilitas harga, ekonomi, dan sistem secara keseluruhan."
  },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
@@ -447,9 +479,21 @@
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "Ekonomi &amp; Satuan · #HusbandOutWorld"
  },
+ "d274a7751f4f": {
+  "en": "Other goods can be more dynamic, so that Forway is not seen as too oppressive. It is kind of a dual economy, with capitalistic things on top.",
+  "t": "Barang lain boleh lebih dinamis, supaya Forway tidak dianggap terlalu menindas. Ini semacam ekonomi ganda, dengan hal-hal kapitalis di atasnya."
+ },
  "d57836b3c64f": {
   "en": "There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city.",
   "t": "Tidak ada Perahu Tumpangan di jalur ke Aldemeri atau Cruro, hanya Perahu Pribadi. Aldemeri pada dasarnya adalah reruntuhan, dan Cruro tidak punya kedutaan: secara resmi ia bukan kota."
+ },
+ "d86b58e2318e": {
+  "en": "Prices follow the public expectation of what they are, and a lot of the basic goods and services barely change in price.",
+  "t": "Harga mengikuti perkiraan masyarakat, dan banyak barang serta jasa dasar yang harganya hampir tidak berubah."
+ },
+ "dc305e07d888": {
+  "en": "In a bad year a steady good keeps its price, and there is less of it: a smaller portion, or it sells out.",
+  "t": "Di tahun yang buruk, harga barang stabil tetap, tapi jumlahnya berkurang: porsinya lebih kecil, atau habis terjual."
  },
  "dc7ecc031030": {
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
@@ -503,6 +547,10 @@
   "en": "Sigil Rings",
   "t": "Cincin Sigil"
  },
+ "ebfe3e997626": {
+  "en": "Forway has a strong control over inflation, to make sure that it is very small and steady.",
+  "t": "Forway mengendalikan inflasi dengan ketat, untuk memastikan inflasi sangat kecil dan stabil."
+ },
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "Banyak sekali flora dan fauna"
@@ -531,6 +579,14 @@
   "en": "Nights on the Road",
   "t": "Malam di Jalan"
  },
+ "f8d4d88e3b79": {
+  "en": "All the steady prices are updated together, at the Forway Palace's gathering in the first Paulin of a century.",
+  "t": "Semua harga stabil diperbarui bersamaan, di pertemuan Istana Forway pada Paulin pertama setiap abad."
+ },
+ "f9a10f796676": {
+  "en": "When a steady good costs more to make than it sells for, Forway pays the rest with taxpayer money.",
+  "t": "Kalau biaya membuat barang stabil lebih tinggi daripada harga jualnya, Forway membayar sisanya dengan uang pembayar pajak."
+ },
  "fb18d7612151": {
   "en": "Apprentice, per day",
   "t": "Magang, per hari"
@@ -542,5 +598,9 @@
  "fd9cf8cf2c4d": {
   "en": "There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro.",
   "t": "Tidak ada juga Kereta Tumpangan ke Aldemeri atau Cruro, dan pejalan kaki perlu Perahu Pribadi untuk mencapai Cruro."
+ },
+ "fea395274542": {
+  "en": "Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G.",
+  "t": "Setiap 100 tahun, harga stabil naik sepersepuluh, dalam Pearl bulat. Harga yang tertulis di sini adalah harga tahun 1000-an A.G."
  }
 }

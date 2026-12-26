@@ -39,6 +39,10 @@
   "en": "~3,300 km",
   "t": "~3,300 公里"
  },
+ "0dd4de7ccbe7": {
+  "en": "A good is either steady or dynamic, the same in every region, and never both.",
+  "t": "一种商品要么稳定，要么动态，在每个地区都一样，绝不会两者都是。"
+ },
  "0de820395fe6": {
   "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
   "t": "步行者不付车费，但在陆地上每隔一个圆圈要多花一晚。过水时，步行者按船费乘共享船。"
@@ -46,6 +50,10 @@
  "0f217179940c": {
   "en": "Region",
   "t": "地区"
+ },
+ "10b66da158bb": {
+  "en": "The steady goods are what everybody eats and drinks every day: Greenbread, Tenderthrough, Domar Flour, Domar Beer, Lonllow and Purplebread.",
+  "t": "稳定商品是人人每天都吃喝的东西：格林布雷德、滕德斯鲁、多马尔面粉、多马尔啤酒、朗洛和珀普尔布雷德。"
  },
  "1303a245fb4e": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; a Big Winga egg; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
@@ -123,6 +131,14 @@
   "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
   "t": "往返于上城（通往托勒里德梅和温加雷斯特的道路）与下城（通往桑比和克鲁罗的道路）之间的旅程要付沃特福尔的升降机费：每人 20 珀尔。步行者改走克利夫沃克，免费但更慢：上行约 4 小时，下行两个半小时。"
  },
+ "2c8844baec12": {
+  "en": "What the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years.",
+  "t": "共享马车和共享船的费用基本保持不变，大约每 100 年才更新一次。"
+ },
+ "2edaa4d7e0c7": {
+  "en": "Dynamic Prices",
+  "t": "动态价格"
+ },
  "303d5a27fd8f": {
   "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
   "t": "两条道路共用圆圈时，如果能省下一天，旅人可以在那里从一条换到另一条，不必进城。"
@@ -150,6 +166,10 @@
  "3e6714334da5": {
   "en": "Ways to Travel",
   "t": "旅行方式"
+ },
+ "3f6ef31cfaf2": {
+  "en": "Prices",
+  "t": "价格"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -255,6 +275,10 @@
   "en": "<strong>Example:</strong> fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis costs more than their meat sells for: at Sanbi's experimental farm, only the newest, larger batch loses money, and the farm as a whole is still slightly in profit.",
   "t": "<strong>例子：</strong>凡查基养殖场到处都有，但弗里伊什和布拉德拥有大规模养殖的比较优势。养更大的凡查基的成本比它们的肉能卖的钱还高：在桑比的实验养殖场，只有最新那批更大的在亏钱，整个养殖场仍然略有盈利。"
  },
+ "68f43fc880f7": {
+  "en": "The steady services are the ones nobody can do without: the seats on the Shared Wagon and the Shared Boat, Winga letters, the Deltacross ferry, Waterfall's elevators, food on the road and pearl-tier inns. Nari Stones are steady too.",
+  "t": "稳定服务是谁都离不开的服务：共享马车和共享船的座位、温加信件、德尔塔克罗斯渡船、沃特福尔的升降机、路上的食物和珀尔档的旅馆。纳里石的价格也是稳定的。"
+ },
  "6ab35da38a12": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>",
   "t": "来源：<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>"
@@ -286,6 +310,10 @@
  "77d1f61d0852": {
   "en": "Comparative Advantage",
   "t": "比较优势"
+ },
+ "78440e1acb1e": {
+  "en": "Steady Prices",
+  "t": "稳定价格"
  },
  "78f3842f0201": {
   "en": "Master",
@@ -362,6 +390,10 @@
  "97ded7a9545b": {
   "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
   "t": "王国路线是各王国之间的道路：福威至桑比、桑比至沃特福尔、沃特福尔至托勒里德梅、福威至弗拉特兰（甘杜的道路到弗拉特兰为止）、福威至德尔塔克罗斯，以及德尔塔克罗斯至弗里伊什。"
+ },
+ "982e78a819fd": {
+  "en": "Comparative advantage comes into play to ensure the stability of the prices, of the economy and of the overall system.",
+  "t": "比较优势在其中发挥作用，确保价格、经济和整个体系的稳定。"
  },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
@@ -447,9 +479,21 @@
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "经济与单位 · #HusbandOutWorld"
  },
+ "d274a7751f4f": {
+  "en": "Other goods can be more dynamic, so that Forway is not seen as too oppressive. It is kind of a dual economy, with capitalistic things on top.",
+  "t": "其他商品可以更动态一些，这样福威才不会显得太压迫人。这算是一种双重经济，上面加了些资本主义的东西。"
+ },
  "d57836b3c64f": {
   "en": "There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city.",
   "t": "去阿尔德梅里或克鲁罗的路上没有共享船，只有私人船。阿尔德梅里基本上是一片废墟，而克鲁罗没有大使馆：它不是正式的城市。"
+ },
+ "d86b58e2318e": {
+  "en": "Prices follow the public expectation of what they are, and a lot of the basic goods and services barely change in price.",
+  "t": "价格跟着大众对它的预期走，许多基本的商品和服务几乎不变价。"
+ },
+ "dc305e07d888": {
+  "en": "In a bad year a steady good keeps its price, and there is less of it: a smaller portion, or it sells out.",
+  "t": "年景不好时，稳定商品的价格不变，但数量会变少：要么分量变小，要么卖光。"
  },
  "dc7ecc031030": {
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
@@ -503,6 +547,10 @@
   "en": "Sigil Rings",
   "t": "印戒"
  },
+ "ebfe3e997626": {
+  "en": "Forway has a strong control over inflation, to make sure that it is very small and steady.",
+  "t": "福威对通货膨胀控制得很严，确保它非常小、非常稳定。"
+ },
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "大量的植物和动物"
@@ -531,6 +579,14 @@
   "en": "Nights on the Road",
   "t": "路上过夜"
  },
+ "f8d4d88e3b79": {
+  "en": "All the steady prices are updated together, at the Forway Palace's gathering in the first Paulin of a century.",
+  "t": "所有稳定价格都一起更新，时间是每个世纪的第一个保林月，在福威宫的集会上。"
+ },
+ "f9a10f796676": {
+  "en": "When a steady good costs more to make than it sells for, Forway pays the rest with taxpayer money.",
+  "t": "当一种稳定商品的制作成本高于售价时，福威用纳税人的钱补上差额。"
+ },
  "fb18d7612151": {
   "en": "Apprentice, per day",
   "t": "学徒，每天"
@@ -542,5 +598,9 @@
  "fd9cf8cf2c4d": {
   "en": "There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro.",
   "t": "去阿尔德梅里或克鲁罗也没有共享马车，步行者要到克鲁罗需要乘私人船。"
+ },
+ "fea395274542": {
+  "en": "Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G.",
+  "t": "每过 100 年，稳定价格上涨十分之一，以整数珀尔计。这里写的价格是 1000 年代 A.G. 的价格。"
  }
 }
