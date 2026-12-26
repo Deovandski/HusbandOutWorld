@@ -558,7 +558,7 @@ With no way through Cruro (T16), letters to Tastyleaf went along the east coast,
 * At the rest stops, people are there to help exchange the letters: a letter goes on with another Winga, so it keeps on flying, at night too. (See World Lore Q&A › Travel, T22.)
 * One Winga can hold multiple letters, in the pouch it wears. The exact number varies with what is written and what else is in the pouch. (See World Lore Q&A › Travel, T22.)
 ```
-In `content/travel.json` they are two lines of `"keeps"`, and the line on the rest stops says what they are for.
+In `content/travel.json` they are two lines of `"keeps"`, `relay` and `pouch`.
 
 ---
 
