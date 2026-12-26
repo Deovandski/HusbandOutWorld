@@ -23,6 +23,8 @@ Every kingdom and major recognized city has an embassy, and they all report to t
 
 The floors above the first require a badge and a purpose, and certain floors are staff only. Someone without a badge yet is taken in by a guard to get one made.
 
+The stairs are right in the middle of the embassy, in a square that keeps going up all the way to the top: a spiral, but with hard corners, because hard corners are part of Forway's aesthetics. Forway Palace has the same.
+
 #### Who runs it
 
 **The embassy captain (its Forway general)** is the highest authority of their embassy: over the whole city if Forway manages it, otherwise over the embassy grounds, while the kingdom around it belongs to whoever owns it. Generals carry the gem ranks too. Kingdom embassies have Aquamarine or Sapphire generals (the Forway embassy in Sanbi has an Aquamarine General), since Forway officials must trust their own future to them: there, the job is diplomacy and handling the relationship with a reigning king or queen, or an elected official. City embassies usually get a lower-rank Pearl or Amethyst General, partly because the cities are smaller, but also because they're under Forway's rule to begin with, so diplomacy isn't really much of a thing; a smaller city's embassy serves a more functional purpose: Winga mail, badges, adventurer quests, revivals, banking, etc. Sapphire Generals work at the Forway level, so their decisions affect everyone, and kingdoms with voting power help decide who becomes one. There are no archdukes in Vraki.

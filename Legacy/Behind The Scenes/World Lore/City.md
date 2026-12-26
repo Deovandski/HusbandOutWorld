@@ -623,6 +623,7 @@
   * See World Timeline.   
   * This is a city bristling with research, academia, and rich people.  
   * Forway style is gothic, like the Addams Family: e.g., metal bathtubs, black with red corners. Forway is also known for its bureaucracy. (See World Lore Q&A › Vol 4 Draft 2, Q19.)  
+  * Hard corners are part of the Forway aesthetics. (See World Lore Q&A › World Map, M35.)  
   * Rich people live in the city where a badge is required. Poor people live around where a badge is not required.  
   * The badge line is the middle one of Forway's three ring roads. (See World Lore Q&A › World Map, M32.)  
   * Badges are checked at the badge line, in the outskirts of the city. Somebody who has no badge and wants one presents themselves at the badge check there, and the guards guide them to get it done. (See World Lore Q&A › World Map, M35.)  
@@ -682,6 +683,8 @@
       * The palace's lowest floors are Forway's embassy: there is no separate embassy building. (See World Lore Q&A › World Map, M35.)  
     * Upper Floors: Restricted to Sapphire Adventurers & Kingdom/City officials.  
     * Underground: Research/Experimentation.  
+    * The palace is about triple the height of Sanbi's embassy. (See World Lore Q&A › World Map, M35.)  
+    * The stairs are right in the middle of the tower and follow a square shape that keeps going up, all the way to the top: a spiral, but with hard corners. The embassies have the same. (See World Lore Q&A › World Map, M35.)  
     * They cross-check names against books/other people if they suspect the person.
 
   * ### **Forway and You**

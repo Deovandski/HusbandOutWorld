@@ -92,3 +92,7 @@ Floors 2 and 7 were "?" in the raw notes. From the author's answers saved word f
 ## The badge check at the door (2026-12-26, M35)
 
 From the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the embassies check badges at the door, while Forway checks them at the badge line in the outskirts, which is where somebody without a badge presents themselves. The same line is in the raw notes, with its pointer.
+
+## The embassy's stairs (2026-12-26, M35)
+
+From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the stairs go up the middle of every embassy in a square, a spiral with hard corners. The only stairs of an embassy in the novels (Vol 3, Chapter IV, subchapter 1) have no shape written. The same line is in the raw notes, with its pointer.

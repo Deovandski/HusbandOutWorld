@@ -183,3 +183,7 @@ From the author's answer saved word for word in `Legacy/Behind The Scenes/World 
 ## Ganyrami's fire and the Great Cluster (2026-12-26)
 
 From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Old Notes.md` (O1, O2 and O5): about 4,000 people live in Ganyrami's ruins; the Central Hut's fire used to be a beacon for ships, a job Forway's lighthouses do now; and the Great Cluster's builders are an extinct species without a name, an experiment of the Buhraies, no longer Big Wingas. That the Buhraies made the experiment is the AI's reading, noted for him to correct. The same lines are in the raw notes, with their pointers.
+
+## Forway Palace's height and stairs (2026-12-26, M35)
+
+From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the palace is about triple the height of Sanbi's embassy, its stairs go up the middle in a square ("like a spiral shape. But with hard corners"), and hard corners are part of Forway's aesthetics. How many floors the palace has is not settled, so it isn't written. The same lines are in the raw notes, with their pointers.
