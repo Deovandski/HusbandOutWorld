@@ -7,6 +7,10 @@
   "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
   "t": "<strong>화이트랜드 바다</strong>: 남쪽의 먼바다, 극지 방향."
  },
+ "0354a83d50a0": {
+  "en": "Broken Road",
+  "t": "부서진 길"
+ },
  "03ec7afb361f": {
   "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n<li><strong>On land</strong>: a place takes the band of the water nearest to it, measured over land.\n<ul>\n<li>Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too.</li>\n<li>Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues.</li>\n<li>Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too.</li>\n</ul>\n</li>\n</ul>\n",
   "t": "<strong>해시 띠</strong>: 물마다 해시 변이가 얼마나 흔한지를 1(가장 많음)에서 5(가장 드묾)까지 나타낸다. 히푸나에서 멀수록 드물고, 물속의 포스트 돌이 톨레리데메 바다, 포스트 개울, 산비 만, 알데메리 물길에서 더 낮춘다.\n<ul>\n<li><strong>1, 가장 많음</strong>: 히푸나 호수들, 나쁜 물.</li>\n<li><strong>2, 자주</strong>: 미지근한 호수, 크루로 늪, 동쪽 물길.</li>\n<li><strong>3, 가끔</strong>: 톨레리데메 바다, 갈래물, 뉴랜드 나루.</li>\n<li><strong>4, 드묾</strong>: 함께 쓰는 삼각주, 미드리지 연못, 플랫랜드 호수들, 끓는 호수, 산비 만, 알데메리 물길, 가운데 물, 삼각주 어귀, 건너편 해협, 안개 물.</li>\n<li><strong>5, 가장 드묾</strong>: 포스트 개울, 프리이시 만, 피의 호수들, 스위트레이크, 가니라미 베이, 폭풍 물, 화이트랜드 바다.</li>\n<li><strong>땅에서</strong>: 한 곳은 땅 위로 쟀을 때 가장 가까운 물의 띠를 따른다.\n<ul>\n<li>여기서 유일하게 다른 곳은 톨레리데메다. 히푸나 바로 옆의 거대한 절벽이 거대한 벽 노릇을 해서, 해시가 점점 줄어드는 띠가 아니라 더 뚜렷하게 갈린다. 산기슭도 자연 장벽 노릇을 한다.</li>\n<li>푸레어는 2다. 히푸나의 직접적인 영향은 받지 않지만, 나름의 해시 문제가 있다.</li>\n<li>포웨이와 그 길 가까이는 더 낮게 유지된다. 그곳은 포웨이 경비병과 모험가의 중심지라, 포웨이가 바짝 신경 써서 통제한다. 크루로는 영역 의식이 아주 강해서, 크루로와 알데메리 주변도 더 낮다.</li>\n</ul>\n</li>\n</ul>"
@@ -91,6 +95,10 @@
   "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "<strong>산비 만</strong>: 산비 앞바다로, 노스포인트에서 솔트워터를 지나 패스트워터까지, 그리고 포스트워터로 올라가는 후미."
  },
+ "3521f0cd2133": {
+  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. The ruins are scattered all over, and the horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. It used to be one of the largest livestock and farming areas around, but the land overtook what was left. Virtually all of its buildings were made from limestone, and crumbled into the pieces of stone lying on the ground.",
+  "t": "알데메리가 무너진 뒤로 남은 건 많지 않다. 산적과 크루로 몇몇이 이 평원 주변에 살고, 비옥한 땅을 일구는 작은 마을 몇 곳이 함께 있다. 산적들은 비어 볼스 밑으로 묶인다. 폐허는 곳곳에 흩어져 있고, 땅에 가로로 파인 물길은 옛날에 쓰다 남은 관개 시설로, 오늘날까지도 쓰인다. 한때는 이 일대에서 가장 큰 목축과 농경 지역 중 하나였지만, 남은 것은 땅이 집어삼켰다. 건물은 거의 다 석회암이었고, 무너져 땅에 널린 돌 조각이 되었다."
+ },
  "3696a9c63511": {
   "en": "Behind the Scenes · full notes",
   "t": "비하인드 · 전체 노트"
@@ -138,6 +146,10 @@
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
   "t": "<strong>나쁜 물</strong>: 히푸나 오른쪽의 바다."
+ },
+ "441df9a4d891": {
+  "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. It was created by an ancient species, the Buhraies, and it's a very complex castle, with several kinds of rooms that shift every day: some for scientific investigation, some for storage, some for cattle and blood harvesting, plus entertainment rooms, dining rooms, a ballroom and a lot more, with all kinds of stuff inside, armor and weapons included. The moodier the castle, the worse the enemies get. What you can see from the outside is only the tip of the iceberg: the actual castle and all its mechanics are deep inside the earth, and they're part of what lifts this area so far off the ground. That deep part is older than the castle on top: the Buhraies built it when they raised the plains, before ~5,215 B.G., and the castle on top from ~1,500 B.G. The Buhraies' science was so advanced that to people today it almost seems magical. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
+  "t": "변덕스러운 성은 바흄 성의 다른 이름이며, 이곳의 산적들은 우드 피플 밑으로 묶인다. 폐허가 된 거대한 성으로, 모험가, 산적, 연구자가 즐겨 탐험하는 곳이다. 싸울 적이 잔뜩 있고, 가끔 누군가 털 준비가 된 새 방을 찾아낸다. 마치 성 자체가 아직 살아 있는 것 같다. 이 성은 고대 종족인 부라이에스가 만들었다. 아주 복잡한 성으로, 날마다 바뀌는 여러 종류의 방이 있다. 과학 연구용, 창고용, 가축과 채혈용이 있고, 오락실, 식당, 무도회장 등 훨씬 더 많은 방이 있으며, 갑옷과 무기를 비롯해 온갖 물건이 들어 있다. 성이 변덕스러울수록 적도 더 지독해진다. 밖에서 보이는 것은 빙산의 일각일 뿐이다. 진짜 성과 그 모든 장치는 땅속 깊은 곳에 있고, 이 일대가 땅에서 이렇게 높이 들려 있는 데에도 한몫한다. 그 깊은 부분은 위의 성보다 오래되었다. 부라이에스는 평원을 들어 올릴 때인 ~5,215 B.G. 이전에 그곳을 지었고, 위의 성은 ~1,500 B.G.부터 지었다. 부라이에스의 과학은 너무나 앞서 있어서 오늘날 사람들에게는 거의 마법처럼 보인다. 성 근처 길에는 한국의 남북 분단처럼 전쟁 지역 방호용 장벽이 세워져 있다. 게다가 그 길은 성을 둘러싼 방어 시설 안쪽에 있다. 바리케이드와 목책, 그 밖의 방호물이 있으니, 사실상 삼엄하게 요새화된 구역이다. 마을에서는 성이 얼마나 변덕스러운지 날마다 기록판에 적어 둔다(천연 자원과 제작 자원의 워킹 하트 돌 참조):"
  },
  "487d17dbc538": {
   "en": "<strong>Cruro Forests:</strong> the wooded lower land nearest Cruro.",
@@ -343,6 +355,10 @@
   "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
   "t": "<strong>가운데 물</strong>: 포웨이 해안, 함께 쓰는 삼각주, 트라이앵글 섬 사이의 큰 만."
  },
+ "84b9d6916612": {
+  "en": "<strong>The Ancient Plaza:</strong> a small plaza surrounded by several buildings. It lies southwest of Forway.",
+  "t": "<strong>고대 광장:</strong> 여러 건물로 둘러싸인 작은 광장. 포웨이의 남서쪽에 있다."
+ },
  "854c9d12a90c": {
   "en": "Nari Caverns",
   "t": "나리 동굴"
@@ -370,6 +386,10 @@
  "90be1de7cd5c": {
   "en": "Endlessboil",
   "t": "엔들리스보일"
+ },
+ "9435ba599dc0": {
+  "en": "Feast Hall",
+  "t": "연회장"
  },
  "954b67b2f74f": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
@@ -547,6 +567,14 @@
   "en": "<strong>Visual reference:</strong> like Ganyrami, but rockier in its architecture.",
   "t": "<strong>시각 자료:</strong> 가니라미와 같지만, 건축이 더 바위투성이다."
  },
+ "dd8860f05128": {
+  "en": "A massive hall at the end of the Broken Road, with several small balconies and a breathtaking view. It is completely in ruins and abandoned, though some people still live in it.",
+  "t": "부서진 길 끝에 있는 거대한 홀로, 작은 발코니가 여러 개 있고 전망이 숨 막히게 아름답다. 완전히 무너져 버려졌지만, 아직도 그곳에 사는 사람들이 있다."
+ },
+ "dda64ebceb46": {
+  "en": "<strong>The Ancient Four-Story Tall Building:</strong> the last four-story-tall Lishies building. It stands northwest of Forway.",
+  "t": "<strong>고대의 4층 건물:</strong> 마지막 남은 리시에스의 4층 건물. 포웨이의 북서쪽에 있다."
+ },
  "e02e9954bb4a": {
   "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
   "t": "변덕스러운 성은 바흄 성의 다른 이름이며, 이곳의 산적들은 우드 피플 밑으로 묶인다. 폐허가 된 거대한 성으로, 모험가, 산적, 연구자가 즐겨 탐험하는 곳이다. 싸울 적이 잔뜩 있고, 가끔 누군가 털 준비가 된 새 방을 찾아낸다. 마치 성 자체가 아직 살아 있는 것 같다. 근처 길에는 한국의 남북 분단처럼 전쟁 지역 방호용 장벽이 세워져 있다. 게다가 그 길은 성을 둘러싼 방어 시설 안쪽에 있다. 바리케이드와 목책, 그 밖의 방호물이 있으니, 사실상 삼엄하게 요새화된 구역이다. 마을에서는 성이 얼마나 변덕스러운지 날마다 기록판에 적어 둔다(천연 자원과 제작 자원의 워킹 하트 돌 참조):"
@@ -554,6 +582,10 @@
  "e32f82cca755": {
   "en": "<strong>Hifuna:</strong> the land of Hifuna.",
   "t": "<strong>히푸나:</strong> 히푸나의 땅."
+ },
+ "e386d9b5341b": {
+  "en": "This road goes all the way up the mountain, to the Feast Hall. It is in complete disrepair, but it is impressive that it lasted this long.",
+  "t": "이 길은 산꼭대기의 연회장까지 이어진다. 완전히 황폐해졌지만, 그렇게 오래 버틴 것만으로도 대단하다."
  },
  "e3a1868e1054": {
   "en": "<strong>Fighting Pits:</strong> a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.",

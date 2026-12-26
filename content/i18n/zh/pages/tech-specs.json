@@ -31,6 +31,10 @@
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "故事年表、生日、设定和小说"
  },
+ "0416b142c3df": {
+  "en": "The illustrators' badges in Legacy, the Vraki typeface, the badge lore and Vol 1, the places on the world map, and the public characters' guilds",
+  "t": "Legacy 中插画师们画的身份牌、弗拉基字体、身份牌的设定和第1卷、世界地图上的地点，以及公开角色的公会"
+ },
  "04f132f276bf": {
   "en": "A pull request",
   "t": "一个拉取请求"
@@ -111,6 +115,10 @@
   "en": "The author changes a fact",
   "t": "作者修改一条事实"
  },
+ "1563120a27ee": {
+  "en": "Drawn in your browser",
+  "t": "在你的浏览器里绘制"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "在浏览器中，或作为应用安装"
@@ -167,6 +175,10 @@
   "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
   "t": "有些地点不会一成不变：巴休姆城堡的房间每天都在变。没有地图能把它们画出来，所以事实清单写明这个地点有哪些事实、每个版本都要遵守的限制，以及由每款游戏自行决定的部分。游戏构建自己的版本，并可以对照这些限制进行检查。"
  },
+ "21ab1078bcc3": {
+  "en": "Letters as shapes",
+  "t": "把文字当作形状"
+ },
  "21c19a46c704": {
   "en": "pages in English",
   "t": "个英文页面"
@@ -186,6 +198,10 @@
  "29bb3d2f0d34": {
   "en": "The pull request check runs the same build the site is published with, only without the pictures, so it is quick.",
   "t": "拉取请求检查运行的构建与发布网站时用的是同一个，只是不含图片，所以很快。"
+ },
+ "2a063dabdac6": {
+  "en": "The Badge Maker",
+  "t": "身份牌制作器"
  },
  "2a6ae304bc3f": {
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
@@ -254,6 +270,10 @@
  "35f49dcfbfb2": {
   "en": "Sent",
   "t": "发送"
+ },
+ "38c6bedb5bd6": {
+  "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
+  "t": "画的是字体本身的轮廓，所以就算电脑上没有这个字体，保存下来的身份牌看起来也不会走样。"
  },
  "38efd2acf825": {
   "en": "Saved to: ",
@@ -431,6 +451,10 @@
   "en": "Who reads it?",
   "t": "谁在读它？"
  },
+ "5bd62ca89c7b": {
+  "en": "From a name to a file",
+  "t": "从一个名字到一个文件"
+ },
  "5c6c3697daa8": {
   "en": "The Lenders of Vraki",
   "t": "The Lenders of Vraki"
@@ -442,6 +466,10 @@
  "5d52bb5c6495": {
   "en": "Kept in",
   "t": "存放于"
+ },
+ "5de05562171e": {
+  "en": "on the page, and again in the size you save",
+  "t": "先画在页面上，再按你要保存的尺寸重画一次"
  },
  "5f9b297bc73c": {
   "en": "The calendar",
@@ -539,6 +567,10 @@
   "en": "Check pictures and size",
   "t": "检查图片和大小"
  },
+ "6d30073e9881": {
+  "en": "the wood, the lit thermometer, the letters, the four corner balls",
+  "t": "木头、发光的温度计、文字、四颗角珠"
+ },
  "6d66a21a731e": {
   "en": "Your device's clock",
   "t": "你设备上的时钟"
@@ -579,6 +611,10 @@
   "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
   "t": "每个页面的地址下都有 <code translate=\"no\">index.md</code>；翻译页面的由 <code translate=\"no\">tools/mdtwin.py</code> 生成"
  },
+ "797948712ef8": {
+  "en": "<a href=\"/badge-maker/\">Badge Maker</a>, and a FastTab on the <a href=\"/playground/\">Playground</a>",
+  "t": "<a href=\"/badge-maker/\">身份牌制作器</a>，以及<a href=\"/playground/\">游乐场</a>里的一个 FastTab"
+ },
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "技术规格 · #HusbandOutWorld"
@@ -615,6 +651,10 @@
   "en": "every place, road circle, route and label",
   "t": "每个地点、道路圆圈、路线和标签"
  },
+ "806d37df30fb": {
+  "en": "A script cuts the illustrators' badges into pieces with no name on them, once, and the page puts the pieces together again with the letters on top. The thermometer lights up to the Soul Energy you pick, and its numbers sit further and further apart, as Vol 1 describes.",
+  "t": "一个脚本把插画师们的身份牌一次性切成没有名字的零件，页面再把这些零件拼回去，把文字放在上面。温度计会亮到你选的灵魂能量，它上面的数字间隔越来越大，正如第1卷所描述的那样。"
+ },
  "80b245380ac3": {
   "en": "every change comes in as one",
   "t": "每处改动都以它的形式进来"
@@ -630,6 +670,10 @@
  "82d0fd3b0c49": {
   "en": "Minutes since 6am",
   "t": "从早上 6 点起的分钟数"
+ },
+ "83724a3a21be": {
+  "en": "Nothing. The badge is in the page's address after the <code translate=\"no\">#</code>, which browsers never send to a website",
+  "t": "什么都不保存。身份牌就在页面地址的 <code translate=\"no\">#</code> 之后，而浏览器从不把那部分发送给网站"
  },
  "837f88c28d3f": {
   "en": "English never waits",
@@ -767,6 +811,10 @@
   "en": "reads them and writes every page",
   "t": "读取它们并生成每一个页面"
  },
+ "9ad22102bb3e": {
+  "en": "One list of parts",
+  "t": "一份零件清单"
+ },
  "9ae489d58c3a": {
   "en": "shows one view or both",
   "t": "显示其中一种视图或两种都显示"
@@ -791,6 +839,10 @@
   "en": "One source",
   "t": "单一来源"
  },
+ "9be19ef455fc": {
+  "en": "The PDF is in real size",
+  "t": "PDF 是真实尺寸"
+ },
  "9c3a7e63722a": {
   "en": "in each language",
   "t": "以每种语言呈现"
@@ -810,6 +862,10 @@
  "a0fb821bdaf9": {
   "en": "Purpose",
   "t": "目的"
+ },
+ "a2c10e36c9ec": {
+  "en": "name, place, guild, who holds it, Soul Energy",
+  "t": "名字、地点、公会、持有者、灵魂能量"
  },
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
@@ -858,6 +914,10 @@
  "adac69379a62": {
   "en": "Code",
   "t": "代码"
+ },
+ "af2cb037b897": {
+  "en": "The form",
+  "t": "表单"
  },
  "afcedcc90572": {
   "en": "No art source files",
@@ -979,6 +1039,10 @@
   "en": "road circles",
   "t": "个道路圆圈"
  },
+ "c68129c9485a": {
+  "en": "Your badge",
+  "t": "你的身份牌"
+ },
  "c6f57b450bc3": {
   "en": "no cookies, no analytics, no ads",
   "t": "无 Cookie、无分析、无广告"
@@ -1095,6 +1159,10 @@
   "en": "The fact sheets",
   "t": "事实清单"
  },
+ "dbb3d63c8362": {
+  "en": "<code translate=\"no\">/data/badge-maker/</code>: the pictures and the letters' outlines",
+  "t": "<code translate=\"no\">/data/badge-maker/</code>：图片和文字的轮廓"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "动态效果"
@@ -1155,6 +1223,10 @@
   "en": "Data",
   "t": "数据"
  },
+ "e6c5543ae80b": {
+  "en": "Vol 1 says a badge is about the size of a credit card, so the page prints it as wide as one.",
+  "t": "第1卷说身份牌和信用卡差不多大，所以页面打印出来的宽度就和信用卡一样。"
+ },
  "e7f0c83eb9f9": {
   "en": "The trip",
   "t": "旅程"
@@ -1170,6 +1242,10 @@
  "e848047cf31f": {
   "en": "the home page and the pages you opened, without pictures",
   "t": "首页和你打开过的页面，不含图片"
+ },
+ "e952a5d61d3f": {
+  "en": "PNG, JPG, WebP, SVG, or a PDF to print",
+  "t": "PNG、JPG、WebP、SVG，或用于打印的 PDF"
  },
  "ecc00cc35db9": {
   "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
@@ -1218,6 +1294,10 @@
  "f33cea5d9e28": {
   "en": "Where the calendar's dates come from",
   "t": "历法中的日期从哪里来"
+ },
+ "f407af8adc56": {
+  "en": "The picture on the page and every format are drawn from the same list, so they can't disagree.",
+  "t": "页面上的图片和每一种格式都由同一份清单绘制，所以它们不可能对不上。"
  },
  "f500f3c233da": {
   "en": "The travel planner",

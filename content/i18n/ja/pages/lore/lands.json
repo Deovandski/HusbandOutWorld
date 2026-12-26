@@ -7,6 +7,10 @@
   "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
   "t": "<strong>ホワイトランド海</strong>：南の外海、極へ向かう。"
  },
+ "0354a83d50a0": {
+  "en": "Broken Road",
+  "t": "壊れた道"
+ },
  "03ec7afb361f": {
   "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n<li><strong>On land</strong>: a place takes the band of the water nearest to it, measured over land.\n<ul>\n<li>Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too.</li>\n<li>Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues.</li>\n<li>Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too.</li>\n</ul>\n</li>\n</ul>\n",
   "t": "<strong>ハッシュ帯</strong>：それぞれの水域でハッシュの突然変異がどれほどよく起きるか。1（最多）から5（最もまれ）まで。ヒフナから遠いほどまれで、トレリデメ海、フォスト川、サンビ湾、アルデメリ水域では水の中のフォストストーンがさらに押し下げる。\n<ul>\n<li><strong>1、最多</strong>：ヒフナ湖群、悪い水。</li>\n<li><strong>2、多い</strong>：ぬるま湖、クルロ湿地、東の水域。</li>\n<li><strong>3、ときどき</strong>：トレリデメ海、分かれ水、ニューランド渡し。</li>\n<li><strong>4、まれ</strong>：共有の三角州、ミッドリッジの池、フラットランド湖群、沸騰湖、サンビ湾、アルデメリ水域、中の水、三角州の河口、向こう岸海峡、霧の水。</li>\n<li><strong>5、最もまれ</strong>：フォスト川、フリーイッシュ湾、血の湖群、スイートレイク、ガニラミ湾、嵐の水、ホワイトランド海。</li>\n<li><strong>陸地</strong>：場所は、陸路で測っていちばん近い水域の帯をとる。\n<ul>\n<li>ここで唯一違うのはトレリデメで、ヒフナのすぐそばの巨大な崖が巨大な壁の役目をするので、ハッシュは段階的な帯にならず、もっとはっきり分かれている。山のふもとも天然の障壁になる。</li>\n<li>フライアは2。ヒフナの直接の影響は受けていないが、独自のハッシュ問題を抱えているからだ。</li>\n<li>フォーウェイとその道の近くは低く抑えられている：そこはフォーウェイの衛兵と冒険者の中心地で、フォーウェイが目を光らせて抑えている。クルロは縄張り意識がとても強いので、クルロとアルデメリのまわりも低い。</li>\n</ul>\n</li>\n</ul>"
@@ -91,6 +95,10 @@
   "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "<strong>サンビ湾</strong>：サンビの前、ノースポイントからソルトウォーターを過ぎてファストウォーターまで、そしてフォストウォーターへ上る入り江。"
  },
+ "3521f0cd2133": {
+  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. The ruins are scattered all over, and the horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. It used to be one of the largest livestock and farming areas around, but the land overtook what was left. Virtually all of its buildings were made from limestone, and crumbled into the pieces of stone lying on the ground.",
+  "t": "アルデメリが滅びてから、ほとんど何も残っていない。この平原のあたりには盗賊やクルロが何人か住み、肥えた土地を耕す小さな村もいくつかある。盗賊はビアボールズの傘下に入っている。遺跡はあちこちに散らばっている。地形に水平に刻まれた、水のある溝は、昔の灌漑設備の名残で、今でも使われている。かつてはこのあたりで最大級の牧畜と農業の地域だったが、残ったものは大地にのみこまれた。建物はほぼすべて石灰岩で作られていて、崩れて地面に転がる石のかけらになった。"
+ },
  "3696a9c63511": {
   "en": "Behind the Scenes · full notes",
   "t": "舞台裏 · 全ノート"
@@ -138,6 +146,10 @@
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
   "t": "<strong>悪い水</strong>：ヒフナの右手の海。"
+ },
+ "441df9a4d891": {
+  "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. It was created by an ancient species, the Buhraies, and it's a very complex castle, with several kinds of rooms that shift every day: some for scientific investigation, some for storage, some for cattle and blood harvesting, plus entertainment rooms, dining rooms, a ballroom and a lot more, with all kinds of stuff inside, armor and weapons included. The moodier the castle, the worse the enemies get. What you can see from the outside is only the tip of the iceberg: the actual castle and all its mechanics are deep inside the earth, and they're part of what lifts this area so far off the ground. That deep part is older than the castle on top: the Buhraies built it when they raised the plains, before ~5,215 B.G., and the castle on top from ~1,500 B.G. The Buhraies' science was so advanced that to people today it almost seems magical. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
+  "t": "気分屋の城はバヒュム城の別名で、その盗賊はウッドピープルの傘下に入っている。廃墟になった巨大な城で、冒険者や盗賊や研究者が探索するお気に入りの場所だ。戦う敵がたっぷりいて、ときどき誰かが荒らしがいのある新しい部屋を見つける。まるで城そのものがまだ生きているかのようだ。城を造ったのは古代の種族ブライエスだ。とても複雑な城で、毎日入れ替わるさまざまな種類の部屋がある。科学の研究用、倉庫用、家畜と採血用のほか、娯楽室、食堂、舞踏室など、まだまだたくさんあり、鎧や武器も含めてありとあらゆる物が中にある。城が気分屋になるほど、敵も手ごわくなる。外から見えるのは氷山の一角にすぎない。本当の城とその仕掛けのすべては地中深くにあり、この一帯が地面からこれほど高く持ち上がっている仕組みの一部にもなっている。その深い部分は上の城よりも古い。ブライエスは平原を持ち上げた頃、~5,215 B.G.より前にそこを造り、上の城は~1,500 B.G.から造った。ブライエスの科学はあまりに進んでいて、今の人々にはほとんど魔法のように見える。城の近くの道には、韓国の南北の境界のように、戦闘地帯の防護として柵が置かれている。しかもその道は、城を囲む防御施設の内側にある。バリケードや木の柵、そのほかの防護があり、要するに厳重に要塞化された区域だ。村では、城がどれほど気分屋かが毎日掲示される（天然資源と加工品のウォーキングハートの石を参照）："
  },
  "487d17dbc538": {
   "en": "<strong>Cruro Forests:</strong> the wooded lower land nearest Cruro.",
@@ -343,6 +355,10 @@
   "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
   "t": "<strong>中の水</strong>：フォーウェイの海岸、共有の三角州、トライアングルの島に囲まれた大きな湾。"
  },
+ "84b9d6916612": {
+  "en": "<strong>The Ancient Plaza:</strong> a small plaza surrounded by several buildings. It lies southwest of Forway.",
+  "t": "<strong>古代の広場：</strong>いくつかの建物に囲まれた小さな広場。フォーウェイの南西にある。"
+ },
  "854c9d12a90c": {
   "en": "Nari Caverns",
   "t": "ナリ・カヴァーンズ"
@@ -370,6 +386,10 @@
  "90be1de7cd5c": {
   "en": "Endlessboil",
   "t": "エンドレスボイル"
+ },
+ "9435ba599dc0": {
+  "en": "Feast Hall",
+  "t": "宴の広間"
  },
  "954b67b2f74f": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
@@ -547,6 +567,14 @@
   "en": "<strong>Visual reference:</strong> like Ganyrami, but rockier in its architecture.",
   "t": "<strong>視覚的な参考：</strong>ガニラミのようだが、建築はもっと岩っぽい。"
  },
+ "dd8860f05128": {
+  "en": "A massive hall at the end of the Broken Road, with several small balconies and a breathtaking view. It is completely in ruins and abandoned, though some people still live in it.",
+  "t": "壊れた道の終点にある巨大な広間で、小さなバルコニーがいくつかあり、息をのむような眺めが広がる。完全な廃墟で打ち捨てられているが、今も何人かが住んでいる。"
+ },
+ "dda64ebceb46": {
+  "en": "<strong>The Ancient Four-Story Tall Building:</strong> the last four-story-tall Lishies building. It stands northwest of Forway.",
+  "t": "<strong>古代の四階建ての建物：</strong>リシエスの最後の四階建ての建物。フォーウェイの北西に立っている。"
+ },
  "e02e9954bb4a": {
   "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
   "t": "気分屋の城はバヒュム城の別名で、その盗賊はウッドピープルの傘下に入っている。廃墟になった巨大な城で、冒険者や盗賊や研究者が探索するお気に入りの場所だ。戦う敵がたっぷりいて、ときどき誰かが荒らしがいのある新しい部屋を見つける。まるで城そのものがまだ生きているかのようだ。近くの道には、韓国の南北の境界のように、戦闘地帯の防護として柵が置かれている。しかもその道は、城を囲む防御施設の内側にある。バリケードや木の柵、そのほかの防護があり、要するに厳重に要塞化された区域だ。村では、城がどれほど気分屋かが毎日掲示される（天然資源と加工品のウォーキングハートの石を参照）："
@@ -554,6 +582,10 @@
  "e32f82cca755": {
   "en": "<strong>Hifuna:</strong> the land of Hifuna.",
   "t": "<strong>ヒフナ：</strong>ヒフナの土地。"
+ },
+ "e386d9b5341b": {
+  "en": "This road goes all the way up the mountain, to the Feast Hall. It is in complete disrepair, but it is impressive that it lasted this long.",
+  "t": "この道は山の上、宴の広間までずっと続いている。完全に荒れ果てているが、これほど長くもったのは見事だ。"
  },
  "e3a1868e1054": {
   "en": "<strong>Fighting Pits:</strong> a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.",

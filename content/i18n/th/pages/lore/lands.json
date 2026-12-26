@@ -7,6 +7,10 @@
   "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
   "t": "<strong>ทะเลไวต์แลนด์</strong>: ทะเลเปิดทางใต้ มุ่งสู่ขั้วโลก"
  },
+ "0354a83d50a0": {
+  "en": "Broken Road",
+  "t": "ถนนพัง"
+ },
  "03ec7afb361f": {
   "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n<li><strong>On land</strong>: a place takes the band of the water nearest to it, measured over land.\n<ul>\n<li>Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too.</li>\n<li>Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues.</li>\n<li>Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too.</li>\n</ul>\n</li>\n</ul>\n",
   "t": "<strong>แถบแฮช</strong>: การกลายพันธุ์แบบแฮชพบบ่อยแค่ไหนในน้ำแต่ละแห่ง จาก 1 (มากที่สุด) ถึง 5 (หายากที่สุด) ยิ่งห่างจากฮิฟูนายิ่งหายาก และหินฟอสต์ในน้ำยังกดให้ต่ำลงอีกในทะเลโทเลอริดีม ธารฟอสต์ อ่าวซันบี และห้วงน้ำอัลเดเมรี\n<ul>\n<li><strong>1 มากที่สุด</strong>: ทะเลสาบฮิฟูนา, น่านน้ำร้าย</li>\n<li><strong>2 บ่อย</strong>: ทะเลสาบน้ำอุ่น, บึงครูโร, ห้วงน้ำตะวันออก</li>\n<li><strong>3 บางครั้ง</strong>: ทะเลโทเลอริดีม, ลำน้ำแยก, ทางข้ามนิวแลนด์</li>\n<li><strong>4 หายาก</strong>: สามเหลี่ยมปากแม่น้ำร่วม, สระมิดริดจ์, ทะเลสาบแฟลตแลนด์, ทะเลสาบเดือด, อ่าวซันบี, ห้วงน้ำอัลเดเมรี, น่านน้ำกลาง, ปากเดลตา, ช่องแคบฝั่งโน้น, น่านน้ำหมอก</li>\n<li><strong>5 หายากที่สุด</strong>: ธารฟอสต์, อ่าวฟรีอิช, ทะเลสาบเลือด, สวีตเลก, อ่าวแกนีรามี, น่านน้ำพายุ, ทะเลไวต์แลนด์</li>\n<li><strong>บนแผ่นดิน</strong>: สถานที่หนึ่งใช้แถบของน้ำที่ใกล้ที่สุด วัดทางบก\n<ul>\n<li>ที่เดียวที่ต่างออกไปคือโทเลอริดีม ซึ่งหน้าผามหึมาที่อยู่ติดฮิฟูนาทำหน้าที่เป็นกำแพงยักษ์ จึงไม่มีแถบแฮชที่ค่อยๆ ไล่ระดับ แต่แบ่งแยกกันชัดเจนกว่า เชิงเขาก็เป็นกำแพงธรรมชาติด้วย</li>\n<li>ฟูแรร์อยู่ที่ 2 เพราะไม่ได้รับอิทธิพลจากฮิฟูนาโดยตรง แต่มีปัญหาแฮชของตัวเอง</li>\n<li>ใกล้ฟอร์เวย์และถนนของมันจะถูกกดให้ต่ำกว่า: ที่นั่นเป็นศูนย์กลางของทหารยามฟอร์เวย์และนักผจญภัย และฟอร์เวย์คอยจับตาควบคุมอย่างใกล้ชิด ครูโรหวงถิ่นมาก รอบครูโรและอัลเดเมรีจึงต่ำกว่าด้วย</li>\n</ul>\n</li>\n</ul>"
@@ -91,6 +95,10 @@
   "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "<strong>อ่าวซันบี</strong>: หน้าซันบี จากนอร์ทพอยต์ผ่านซอลต์วอเตอร์ไปถึงฟาสต์วอเตอร์ และอ่าวเล็กที่ขึ้นไปถึงฟอสต์วอเตอร์"
  },
+ "3521f0cd2133": {
+  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. The ruins are scattered all over, and the horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. It used to be one of the largest livestock and farming areas around, but the land overtook what was left. Virtually all of its buildings were made from limestone, and crumbled into the pieces of stone lying on the ground.",
+  "t": "เหลืออยู่ไม่มากตั้งแต่อัลเดเมรีล่มสลาย โจรและครูโรบางส่วนอาศัยรอบที่ราบเหล่านี้ ร่วมกับหมู่บ้านเล็กๆ ไม่กี่แห่งที่ทำการเกษตรบนผืนดินอุดมสมบูรณ์ โจรพวกนี้นับรวมอยู่ใต้เบียร์บอลส์ ซากปรักหักพังกระจัดกระจายอยู่ทั่ว และรอยตัดแนวนอนบนพื้นที่ที่มีน้ำอยู่คือระบบชลประทานเก่าที่หลงเหลือมาและยังใช้กันอยู่จนถึงทุกวันนี้ ที่นี่เคยเป็นหนึ่งในพื้นที่ปศุสัตว์และเกษตรที่ใหญ่ที่สุด แต่ผืนดินกลืนสิ่งที่เหลืออยู่ไปแล้ว อาคารแทบทั้งหมดทำจากหินปูน และพังทลายเป็นเศษหินที่เกลื่อนอยู่บนพื้น"
+ },
  "3696a9c63511": {
   "en": "Behind the Scenes · full notes",
   "t": "เบื้องหลัง · บันทึกฉบับเต็ม"
@@ -138,6 +146,10 @@
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
   "t": "<strong>น่านน้ำร้าย</strong>: มหาสมุทรทางขวาของฮิฟูนา"
+ },
+ "441df9a4d891": {
+  "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. It was created by an ancient species, the Buhraies, and it's a very complex castle, with several kinds of rooms that shift every day: some for scientific investigation, some for storage, some for cattle and blood harvesting, plus entertainment rooms, dining rooms, a ballroom and a lot more, with all kinds of stuff inside, armor and weapons included. The moodier the castle, the worse the enemies get. What you can see from the outside is only the tip of the iceberg: the actual castle and all its mechanics are deep inside the earth, and they're part of what lifts this area so far off the ground. That deep part is older than the castle on top: the Buhraies built it when they raised the plains, before ~5,215 B.G., and the castle on top from ~1,500 B.G. The Buhraies' science was so advanced that to people today it almost seems magical. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
+  "t": "ปราสาทอารมณ์แปรปรวนเป็นอีกชื่อหนึ่งของปราสาทบาฮยุม โจรที่นั่นนับรวมอยู่ใต้วูดพีเพิล ปราสาทมหึมาที่เป็นซากปรักหักพัง ที่โปรดของนักผจญภัย โจร และนักวิจัยที่จะสำรวจ มีศัตรูให้สู้มากมาย และนานๆ ครั้งก็มีคนเจอห้องใหม่ที่พร้อมให้ปล้น ราวกับว่าปราสาทยังมีชีวิตอยู่ ปราสาทนี้สร้างโดยเผ่าพันธุ์โบราณคือบูไรส์ เป็นปราสาทที่ซับซ้อนมาก มีห้องหลายแบบที่สลับเปลี่ยนไปทุกวัน บางห้องไว้วิจัยทางวิทยาศาสตร์ บางห้องไว้เก็บของ บางห้องไว้สำหรับปศุสัตว์และเก็บเลือด แถมยังมีห้องบันเทิง ห้องอาหาร ห้องเต้นรำ และอื่นๆ อีกมาก มีข้าวของสารพัดอยู่ข้างใน รวมถึงชุดเกราะและอาวุธ ยิ่งปราสาทอารมณ์แปรปรวนมากเท่าไร ศัตรูก็ยิ่งร้ายกาจขึ้นเท่านั้น สิ่งที่มองเห็นจากข้างนอกเป็นเพียงยอดภูเขาน้ำแข็ง ตัวปราสาทจริงและกลไกทั้งหมดอยู่ลึกลงไปในดิน และเป็นส่วนหนึ่งของสิ่งที่ยกพื้นที่นี้ให้สูงจากพื้นดินขนาดนี้ ส่วนลึกนั้นเก่าแก่กว่าปราสาทด้านบน บูไรส์สร้างมันตอนยกที่ราบขึ้น ก่อน ~5,215 B.G. และสร้างปราสาทด้านบนตั้งแต่ ~1,500 B.G. วิทยาการของบูไรส์ก้าวหน้ามากจนคนในปัจจุบันมองว่าแทบเป็นเวทมนตร์ ถนนใกล้ปราสาทมีแนวกั้นตั้งไว้ป้องกันแบบเขตสงคราม เหมือนเส้นแบ่งเหนือ-ใต้ในเกาหลี และถนนนั้นอยู่ภายในแนวป้อมปราการรอบปราสาท มีทั้งเครื่องกีดขวาง รั้วไม้ซุง และการป้องกันอื่นๆ โดยพื้นฐานแล้วจึงเป็นพื้นที่ที่เสริมการป้องกันอย่างแน่นหนา ในหมู่บ้าน มีป้ายติดตามที่อัปเดตทุกวันว่าปราสาทอารมณ์แปรปรวนแค่ไหน (ดู หินวอล์กกิงฮาร์ต ใต้หัวข้อทรัพยากรธรรมชาติ &amp; ทรัพยากรที่ประดิษฐ์ขึ้น):"
  },
  "487d17dbc538": {
   "en": "<strong>Cruro Forests:</strong> the wooded lower land nearest Cruro.",
@@ -343,6 +355,10 @@
   "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
   "t": "<strong>น่านน้ำกลาง</strong>: อ่าวใหญ่ระหว่างชายฝั่งฟอร์เวย์ สามเหลี่ยมปากแม่น้ำร่วม และเกาะไทรแองเกิล"
  },
+ "84b9d6916612": {
+  "en": "<strong>The Ancient Plaza:</strong> a small plaza surrounded by several buildings. It lies southwest of Forway.",
+  "t": "<strong>ลานโบราณ:</strong> ลานเล็กๆ ที่ล้อมรอบด้วยอาคารหลายหลัง ที่นี่อยู่ทางตะวันตกเฉียงใต้ของฟอร์เวย์"
+ },
  "854c9d12a90c": {
   "en": "Nari Caverns",
   "t": "ถ้ำนาริ"
@@ -370,6 +386,10 @@
  "90be1de7cd5c": {
   "en": "Endlessboil",
   "t": "เอนด์เลสบอยล์"
+ },
+ "9435ba599dc0": {
+  "en": "Feast Hall",
+  "t": "โถงเลี้ยงฉลอง"
  },
  "954b67b2f74f": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
@@ -547,6 +567,14 @@
   "en": "<strong>Visual reference:</strong> like Ganyrami, but rockier in its architecture.",
   "t": "<strong>ภาพอ้างอิง:</strong> เหมือนแกนีรามี แต่สถาปัตยกรรมเป็นหินมากกว่า"
  },
+ "dd8860f05128": {
+  "en": "A massive hall at the end of the Broken Road, with several small balconies and a breathtaking view. It is completely in ruins and abandoned, though some people still live in it.",
+  "t": "โถงขนาดมหึมาที่สุดปลายถนนพัง มีระเบียงเล็กๆ หลายแห่งและวิวที่สวยจนลืมหายใจ มันพังพินาศและถูกทิ้งร้าง แม้จะยังมีคนอาศัยอยู่ที่นั่น"
+ },
+ "dda64ebceb46": {
+  "en": "<strong>The Ancient Four-Story Tall Building:</strong> the last four-story-tall Lishies building. It stands northwest of Forway.",
+  "t": "<strong>อาคารโบราณสูงสี่ชั้น:</strong> อาคารลิชีส์สูงสี่ชั้นหลังสุดท้าย ที่นี่อยู่ทางตะวันตกเฉียงเหนือของฟอร์เวย์"
+ },
  "e02e9954bb4a": {
   "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
   "t": "ปราสาทอารมณ์แปรปรวนเป็นอีกชื่อหนึ่งของปราสาทบาฮยุม โจรที่นั่นนับรวมอยู่ใต้วูดพีเพิล ปราสาทมหึมาที่เป็นซากปรักหักพัง ที่โปรดของนักผจญภัย โจร และนักวิจัยที่จะสำรวจ มีศัตรูให้สู้มากมาย และนานๆ ครั้งก็มีคนเจอห้องใหม่ที่พร้อมให้ปล้น ราวกับว่าปราสาทยังมีชีวิตอยู่ ถนนใกล้ๆ มีแนวกั้นตั้งไว้ป้องกันแบบเขตสงคราม เหมือนเส้นแบ่งเหนือ-ใต้ในเกาหลี และถนนนั้นอยู่ภายในแนวป้อมปราการรอบปราสาท มีทั้งเครื่องกีดขวาง รั้วไม้ซุง และการป้องกันอื่นๆ โดยพื้นฐานแล้วจึงเป็นพื้นที่ที่เสริมการป้องกันอย่างแน่นหนา ในหมู่บ้าน มีป้ายติดตามที่อัปเดตทุกวันว่าปราสาทอารมณ์แปรปรวนแค่ไหน (ดู หินวอล์กกิงฮาร์ต ใต้หัวข้อทรัพยากรธรรมชาติ &amp; ทรัพยากรที่ประดิษฐ์ขึ้น):"
@@ -554,6 +582,10 @@
  "e32f82cca755": {
   "en": "<strong>Hifuna:</strong> the land of Hifuna.",
   "t": "<strong>ฮิฟูนา:</strong> ดินแดนของฮิฟูนา"
+ },
+ "e386d9b5341b": {
+  "en": "This road goes all the way up the mountain, to the Feast Hall. It is in complete disrepair, but it is impressive that it lasted this long.",
+  "t": "ถนนสายนี้ขึ้นไปจนถึงยอดเขา ไปยังโถงเลี้ยงฉลอง ตอนนี้ทรุดโทรมหมดแล้ว แต่น่าทึ่งที่มันอยู่มาได้นานขนาดนั้น"
  },
  "e3a1868e1054": {
   "en": "<strong>Fighting Pits:</strong> a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.",

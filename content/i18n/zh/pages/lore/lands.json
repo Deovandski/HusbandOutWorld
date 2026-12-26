@@ -7,6 +7,10 @@
   "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
   "t": "<strong>怀特兰海</strong>：南面的外海，通往极地。"
  },
+ "0354a83d50a0": {
+  "en": "Broken Road",
+  "t": "破损之路"
+ },
  "03ec7afb361f": {
   "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n<li><strong>On land</strong>: a place takes the band of the water nearest to it, measured over land.\n<ul>\n<li>Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too.</li>\n<li>Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues.</li>\n<li>Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too.</li>\n</ul>\n</li>\n</ul>\n",
   "t": "<strong>哈什带</strong>：每片水域中哈什突变有多常见，从 1（最多）到 5（最稀少）。离希富纳越远越罕见，而在托勒里德梅海、福斯特河、桑比湾和阿尔德梅里水道，水中的福斯特石会把它压得更低。\n<ul>\n<li><strong>1，最多</strong>：希富纳湖群、恶水。</li>\n<li><strong>2，常见</strong>：温湖、克鲁罗沼泽、东水道。</li>\n<li><strong>3，偶尔</strong>：托勒里德梅海、分叉水、纽兰航道。</li>\n<li><strong>4，稀少</strong>：共享三角洲、米德里奇池塘、弗拉特兰湖群、沸湖、桑比湾、阿尔德梅里水道、中水、三角洲口、彼岸海峡、雾水。</li>\n<li><strong>5，最稀少</strong>：福斯特河、弗里伊什湾、血湖群、斯威特莱克、加尼拉米湾、风暴水、怀特兰海。</li>\n<li><strong>陆地上</strong>：一个地方取离它最近的水域的等级，沿陆路测量。\n<ul>\n<li>唯一的例外是托勒里德梅，它紧挨着希富纳的巨大悬崖就像一堵巨墙，所以哈什不是逐级变化的，而是更加泾渭分明。山脚也是一道天然屏障。</li>\n<li>弗莱尔是 2 级，因为它并不直接受希富纳影响，而是有自己的哈什问题。</li>\n<li>福威及其道路附近被压得较低：那里是福威卫兵和冒险者的中心，福威密切关注，把事情控制住了。克鲁罗的领地意识非常强，所以克鲁罗和阿尔德梅里周围也较低。</li>\n</ul>\n</li>\n</ul>"
@@ -91,6 +95,10 @@
   "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "<strong>桑比湾</strong>：在桑比前方，从诺斯波因特经过索尔特沃特到法斯特沃特，以及通往福斯特沃特的海湾。"
  },
+ "3521f0cd2133": {
+  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. The ruins are scattered all over, and the horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. It used to be one of the largest livestock and farming areas around, but the land overtook what was left. Virtually all of its buildings were made from limestone, and crumbled into the pieces of stone lying on the ground.",
+  "t": "自阿尔德梅里陷落以来，这里几乎什么都没剩下。一些强盗和克鲁罗住在这片平原周围，还有几个耕种这片沃土的小村子；这些强盗归入比尔博尔斯旗下。废墟散落各处，地面上那些有水的横向沟槽，是遗留下来的古老灌溉系统，至今仍在使用。这里曾是附近最大的畜牧和农耕地区之一，但剩下的一切都被大地吞没了。这里几乎所有的建筑都是用石灰岩建的，后来崩塌成了散落在地上的石块。"
+ },
  "3696a9c63511": {
   "en": "Behind the Scenes · full notes",
   "t": "幕后 · 完整笔记"
@@ -138,6 +146,10 @@
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
   "t": "<strong>恶水</strong>：希富纳右边的海洋。"
+ },
+ "441df9a4d891": {
+  "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. It was created by an ancient species, the Buhraies, and it's a very complex castle, with several kinds of rooms that shift every day: some for scientific investigation, some for storage, some for cattle and blood harvesting, plus entertainment rooms, dining rooms, a ballroom and a lot more, with all kinds of stuff inside, armor and weapons included. The moodier the castle, the worse the enemies get. What you can see from the outside is only the tip of the iceberg: the actual castle and all its mechanics are deep inside the earth, and they're part of what lifts this area so far off the ground. That deep part is older than the castle on top: the Buhraies built it when they raised the plains, before ~5,215 B.G., and the castle on top from ~1,500 B.G. The Buhraies' science was so advanced that to people today it almost seems magical. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
+  "t": "喜怒无常的城堡是巴休姆城堡的别名；城堡的强盗归入伍德皮普尔旗下。一座巨大的城堡废墟，是冒险者、强盗和研究者最爱探索的地方。那里有成堆的敌人可以打，时不时还会有人发现一间等着被洗劫的新房间。就好像城堡本身还活着一样。它由一个古老的物种布莱斯建造，是一座非常复杂的城堡，里面有好几种房间，每天都会变换位置：有的用于科学研究，有的用于储藏，有的用于牲畜和采血，此外还有娱乐室、餐厅、一间舞厅等等，里面什么东西都有，包括盔甲和武器。城堡越喜怒无常，敌人就越厉害。从外面能看到的只是冰山一角：真正的城堡和它所有的机关都深藏在地下，这片地区能抬离地面这么高，它们也出了一份力。深处的那部分比上面的城堡更古老：布莱斯在抬起平原时建造了它，早于 ~5,215 B.G.，而上面的城堡始于 ~1,500 B.G.。布莱斯的科学极其先进，在今天的人看来几乎就像魔法。城堡附近的道路设有路障，作为战区防护，就像韩国的南北分界。而且它就在环绕城堡的防御工事之内：有路障、木栅栏和其他防护，所以这里基本上就是一片防御森严的区域。在村子里，有一块告示每天更新城堡的心情（见天然与加工资源中的沃金哈特石）："
  },
  "487d17dbc538": {
   "en": "<strong>Cruro Forests:</strong> the wooded lower land nearest Cruro.",
@@ -343,6 +355,10 @@
   "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
   "t": "<strong>中水</strong>：福威海岸、共享三角洲和特赖安格尔岛之间的大海湾。"
  },
+ "84b9d6916612": {
+  "en": "<strong>The Ancient Plaza:</strong> a small plaza surrounded by several buildings. It lies southwest of Forway.",
+  "t": "<strong>古老广场：</strong>一个被几座建筑环绕的小广场。它位于福威的西南方。"
+ },
  "854c9d12a90c": {
   "en": "Nari Caverns",
   "t": "纳里洞穴"
@@ -370,6 +386,10 @@
  "90be1de7cd5c": {
   "en": "Endlessboil",
   "t": "恩德莱斯博伊尔"
+ },
+ "9435ba599dc0": {
+  "en": "Feast Hall",
+  "t": "宴会大厅"
  },
  "954b67b2f74f": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
@@ -547,6 +567,14 @@
   "en": "<strong>Visual reference:</strong> like Ganyrami, but rockier in its architecture.",
   "t": "<strong>视觉参考：</strong>像加尼拉米，但建筑更粗犷多石。"
  },
+ "dd8860f05128": {
+  "en": "A massive hall at the end of the Broken Road, with several small balconies and a breathtaking view. It is completely in ruins and abandoned, though some people still live in it.",
+  "t": "破损之路尽头的一座巨大厅堂，有几个小阳台和令人惊叹的景色。它已完全沦为废墟、被人遗弃，不过仍有一些人住在里面。"
+ },
+ "dda64ebceb46": {
+  "en": "<strong>The Ancient Four-Story Tall Building:</strong> the last four-story-tall Lishies building. It stands northwest of Forway.",
+  "t": "<strong>古老的四层楼：</strong>利希斯最后一座四层高的建筑。它位于福威的西北方。"
+ },
  "e02e9954bb4a": {
   "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
   "t": "喜怒无常的城堡是巴休姆城堡的别名；城堡的强盗归入伍德皮普尔旗下。一座巨大的城堡废墟，是冒险者、强盗和研究者最爱探索的地方。那里有成堆的敌人可以打，时不时还会有人发现一间等着被洗劫的新房间。就好像城堡本身还活着一样。附近的道路设有路障，作为战区防护，就像韩国的南北分界。而且它就在环绕城堡的防御工事之内：有路障、木栅栏和其他防护，所以这里基本上就是一片防御森严的区域。在村子里，有一块告示每天更新城堡的心情（见天然与加工资源中的沃金哈特石）："
@@ -554,6 +582,10 @@
  "e32f82cca755": {
   "en": "<strong>Hifuna:</strong> the land of Hifuna.",
   "t": "<strong>希富纳：</strong>希富纳的土地。"
+ },
+ "e386d9b5341b": {
+  "en": "This road goes all the way up the mountain, to the Feast Hall. It is in complete disrepair, but it is impressive that it lasted this long.",
+  "t": "这条路一直通到山顶的宴会大厅。它已经彻底失修，但能撑这么久还是很了不起。"
  },
  "e3a1868e1054": {
   "en": "<strong>Fighting Pits:</strong> a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.",

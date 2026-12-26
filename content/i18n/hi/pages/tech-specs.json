@@ -31,6 +31,10 @@
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "कहानी का कालक्रम, जन्मदिन, संसार और उपन्यास"
  },
+ "0416b142c3df": {
+  "en": "The illustrators' badges in Legacy, the Vraki typeface, the badge lore and Vol 1, the places on the world map, and the public characters' guilds",
+  "t": "Legacy में चित्रकारों के बैज, व्राकी टाइपफ़ेस, बैज की दुनिया की कहानी और खंड 1, दुनिया के नक़्शे की जगहें, और सार्वजनिक पात्रों के गिल्ड"
+ },
  "04f132f276bf": {
   "en": "A pull request",
   "t": "एक pull request"
@@ -111,6 +115,10 @@
   "en": "The author changes a fact",
   "t": "लेखक एक तथ्य बदलता है"
  },
+ "1563120a27ee": {
+  "en": "Drawn in your browser",
+  "t": "तुम्हारे ब्राउज़र में बनाया गया"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "ब्राउज़र में, या ऐप की तरह इंस्टॉल करके"
@@ -167,6 +175,10 @@
   "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
   "t": "कुछ जगहें एक जैसी नहीं रहतीं: बाह्युम क़िले के कमरे हर दिन बदलते हैं। कोई नक़्शा उन्हें नहीं दिखा सकता, इसलिए तथ्य-पत्रक बताता है कि उस जगह के बारे में क्या सच है, कौन-सी सीमाएँ हर रूप मानता है, और हर गेम ख़ुद क्या तय करता है। गेम अपना रूप बनाता है और उसे इन सीमाओं से जाँच सकता है।"
  },
+ "21ab1078bcc3": {
+  "en": "Letters as shapes",
+  "t": "आकृतियों के रूप में अक्षर"
+ },
  "21c19a46c704": {
   "en": "pages in English",
   "t": "अंग्रेज़ी में पेज"
@@ -186,6 +198,10 @@
  "29bb3d2f0d34": {
   "en": "The pull request check runs the same build the site is published with, only without the pictures, so it is quick.",
   "t": "पुल रिक्वेस्ट की जाँच वही बिल्ड चलाती है जिससे साइट प्रकाशित होती है, बस तस्वीरों के बिना, इसलिए वह तेज़ है।"
+ },
+ "2a063dabdac6": {
+  "en": "The Badge Maker",
+  "t": "बैज मेकर"
  },
  "2a6ae304bc3f": {
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
@@ -254,6 +270,10 @@
  "35f49dcfbfb2": {
   "en": "Sent",
   "t": "भेजा जाता है"
+ },
+ "38c6bedb5bd6": {
+  "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
+  "t": "टाइपफ़ेस की अपनी रूपरेखाएँ बनाई जाती हैं, इसलिए सेव किया बैज उस कंप्यूटर पर भी सही दिखता है जिसमें यह फ़ॉन्ट नहीं है।"
  },
  "38efd2acf825": {
   "en": "Saved to: ",
@@ -431,6 +451,10 @@
   "en": "Who reads it?",
   "t": "इसे कौन पढ़ता है?"
  },
+ "5bd62ca89c7b": {
+  "en": "From a name to a file",
+  "t": "नाम से फ़ाइल तक"
+ },
  "5c6c3697daa8": {
   "en": "The Lenders of Vraki",
   "t": "The Lenders of Vraki"
@@ -442,6 +466,10 @@
  "5d52bb5c6495": {
   "en": "Kept in",
   "t": "कहाँ रखा है"
+ },
+ "5de05562171e": {
+  "en": "on the page, and again in the size you save",
+  "t": "पेज पर, और फिर उस आकार में जिसे तुम सेव करते हो"
  },
  "5f9b297bc73c": {
   "en": "The calendar",
@@ -539,6 +567,10 @@
   "en": "Check pictures and size",
   "t": "तस्वीरों और आकार की जाँच"
  },
+ "6d30073e9881": {
+  "en": "the wood, the lit thermometer, the letters, the four corner balls",
+  "t": "लकड़ी, चमकता थर्मामीटर, अक्षर, कोनों की चार गोलियाँ"
+ },
  "6d66a21a731e": {
   "en": "Your device's clock",
   "t": "तुम्हारे डिवाइस की घड़ी"
@@ -579,6 +611,10 @@
   "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
   "t": "हर पेज के पते पर <code translate=\"no\">index.md</code>; अनूदित पेजों के लिए इन्हें <code translate=\"no\">tools/mdtwin.py</code> बनाता है"
  },
+ "797948712ef8": {
+  "en": "<a href=\"/badge-maker/\">Badge Maker</a>, and a FastTab on the <a href=\"/playground/\">Playground</a>",
+  "t": "<a href=\"/badge-maker/\">बैज मेकर</a>, और <a href=\"/playground/\">खेल का मैदान</a> में एक FastTab"
+ },
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "तकनीकी ब्योरा · #HusbandOutWorld"
@@ -615,6 +651,10 @@
   "en": "every place, road circle, route and label",
   "t": "हर जगह, सड़क का घेरा, रास्ता और नाम-पट्टी"
  },
+ "806d37df30fb": {
+  "en": "A script cuts the illustrators' badges into pieces with no name on them, once, and the page puts the pieces together again with the letters on top. The thermometer lights up to the Soul Energy you pick, and its numbers sit further and further apart, as Vol 1 describes.",
+  "t": "एक स्क्रिप्ट चित्रकारों के बैजों को सिर्फ़ एक बार ऐसे टुकड़ों में काटती है जिन पर कोई नाम नहीं, और पेज उन टुकड़ों को फिर से जोड़कर ऊपर अक्षर रख देता है। थर्मामीटर उस आत्मा-ऊर्जा तक जलता है जो तुम चुनते हो, और उसके अंक एक-दूसरे से दूर होते जाते हैं, जैसा खंड 1 बताता है।"
+ },
  "80b245380ac3": {
   "en": "every change comes in as one",
   "t": "हर बदलाव इसी रूप में आता है"
@@ -630,6 +670,10 @@
  "82d0fd3b0c49": {
   "en": "Minutes since 6am",
   "t": "सुबह 6 बजे से बीते मिनट"
+ },
+ "83724a3a21be": {
+  "en": "Nothing. The badge is in the page's address after the <code translate=\"no\">#</code>, which browsers never send to a website",
+  "t": "कुछ नहीं। बैज पेज के पते में <code translate=\"no\">#</code> के बाद होता है, और वह हिस्सा ब्राउज़र कभी किसी वेबसाइट को नहीं भेजते"
  },
  "837f88c28d3f": {
   "en": "English never waits",
@@ -767,6 +811,10 @@
   "en": "reads them and writes every page",
   "t": "उन्हें पढ़ता है और हर पेज लिखता है"
  },
+ "9ad22102bb3e": {
+  "en": "One list of parts",
+  "t": "हिस्सों की एक ही सूची"
+ },
  "9ae489d58c3a": {
   "en": "shows one view or both",
   "t": "एक रूप या दोनों दिखाता है"
@@ -791,6 +839,10 @@
   "en": "One source",
   "t": "एक स्रोत"
  },
+ "9be19ef455fc": {
+  "en": "The PDF is in real size",
+  "t": "PDF असली आकार में है"
+ },
  "9c3a7e63722a": {
   "en": "in each language",
   "t": "हर भाषा में"
@@ -810,6 +862,10 @@
  "a0fb821bdaf9": {
   "en": "Purpose",
   "t": "उद्देश्य"
+ },
+ "a2c10e36c9ec": {
+  "en": "name, place, guild, who holds it, Soul Energy",
+  "t": "नाम, जगह, गिल्ड, बैज किसका है, आत्मा-ऊर्जा"
  },
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
@@ -858,6 +914,10 @@
  "adac69379a62": {
   "en": "Code",
   "t": "कोड"
+ },
+ "af2cb037b897": {
+  "en": "The form",
+  "t": "फ़ॉर्म"
  },
  "afcedcc90572": {
   "en": "No art source files",
@@ -979,6 +1039,10 @@
   "en": "road circles",
   "t": "सड़क के घेरे"
  },
+ "c68129c9485a": {
+  "en": "Your badge",
+  "t": "तुम्हारा बैज"
+ },
  "c6f57b450bc3": {
   "en": "no cookies, no analytics, no ads",
   "t": "न कुकीज़, न एनालिटिक्स, न विज्ञापन"
@@ -1095,6 +1159,10 @@
   "en": "The fact sheets",
   "t": "तथ्य-पत्रक"
  },
+ "dbb3d63c8362": {
+  "en": "<code translate=\"no\">/data/badge-maker/</code>: the pictures and the letters' outlines",
+  "t": "<code translate=\"no\">/data/badge-maker/</code>: तस्वीरें और अक्षरों की रूपरेखाएँ"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "हलचल"
@@ -1155,6 +1223,10 @@
   "en": "Data",
   "t": "डेटा"
  },
+ "e6c5543ae80b": {
+  "en": "Vol 1 says a badge is about the size of a credit card, so the page prints it as wide as one.",
+  "t": "खंड 1 कहता है कि बैज लगभग क्रेडिट कार्ड जितना बड़ा होता है, इसलिए पेज उसे उतना ही चौड़ा प्रिंट करता है।"
+ },
  "e7f0c83eb9f9": {
   "en": "The trip",
   "t": "सफ़र"
@@ -1170,6 +1242,10 @@
  "e848047cf31f": {
   "en": "the home page and the pages you opened, without pictures",
   "t": "होम पेज और तुम्हारे खोले हुए पेज, बिना तस्वीरों के"
+ },
+ "e952a5d61d3f": {
+  "en": "PNG, JPG, WebP, SVG, or a PDF to print",
+  "t": "PNG, JPG, WebP, SVG या प्रिंट के लिए PDF"
  },
  "ecc00cc35db9": {
   "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
@@ -1218,6 +1294,10 @@
  "f33cea5d9e28": {
   "en": "Where the calendar's dates come from",
   "t": "कैलेंडर की तारीख़ें कहाँ से आती हैं"
+ },
+ "f407af8adc56": {
+  "en": "The picture on the page and every format are drawn from the same list, so they can't disagree.",
+  "t": "पेज की तस्वीर और हर फ़ॉर्मेट एक ही सूची से बनते हैं, इसलिए उनमें फ़र्क़ हो ही नहीं सकता।"
  },
  "f500f3c233da": {
   "en": "The travel planner",
