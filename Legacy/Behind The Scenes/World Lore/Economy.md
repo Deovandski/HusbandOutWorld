@@ -166,6 +166,27 @@
 
 # 
 
+# \--Prices--
+
+# **Steady Prices**
+
+* Forway has a strong control over inflation, to make sure that it is very small and steady. (See World Lore Q&A › Prices, P1.)
+* Prices follow the public expectation of what they are, and a lot of the basic goods and services barely change in price. (See World Lore Q&A › Prices, P1.)
+* The steady goods are what everybody eats and drinks every day: Greenbread, Tenderthrough, Domar Flour, Domar Beer, Lonllow and Purplebread. (See World Lore Q&A › Prices, Q2.)
+* The steady services are the ones nobody can do without: the seats on the Shared Wagon and the Shared Boat, Winga letters, the Deltacross ferry, Waterfall's elevators, food on the road and pearl-tier inns. Nari Stones are steady too. (See World Lore Q&A › Prices, Q2.)
+* A good is either steady or dynamic, the same in every region, and never both. (See World Lore Q&A › Prices, Q2.)
+* Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G. (See World Lore Q&A › Prices, Q1.)
+* All the steady prices are updated together, at the Forway Palace's gathering in the first Paulin of a century. (See World Lore Q&A › Prices, Q3.)
+* When a steady good costs more to make than it sells for, Forway pays the rest with taxpayer money. (See World Lore Q&A › Prices, Q4.)
+* In a bad year a steady good keeps its price, and there is less of it: a smaller portion, or it sells out. (See World Lore Q&A › Prices, Q5.)
+
+# **Dynamic Prices**
+
+* Other goods can be more dynamic, so that Forway is not seen as too oppressive. It is kind of a dual economy, with capitalistic things on top. (See World Lore Q&A › Prices, P3.)
+* Comparative advantage comes into play to ensure the stability of the prices, of the economy and of the overall system. (See World Lore Q&A › Prices, P4.)
+
+# 
+
 # \--Travel--
 
 # **Days on the Road**
@@ -177,6 +198,7 @@
 
 * A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike. (See World Lore Q&A › Travel, T1.)
 * The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish. (See World Lore Q&A › Travel, T1.)
+* What the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years. (See World Lore Q&A › Prices, P2.)
 
 # **Ways to Travel**
 
