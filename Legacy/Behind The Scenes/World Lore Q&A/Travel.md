@@ -45,6 +45,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T19 | Winga mail by Tofame, and the castle's mood to Tolerideme | Ruled (2026-12-26); applied |
 | T20 | The Half-Cruro Guest Hut moves, and is the Winga rest stop | Ruled (2026-12-26); applied |
 | T21 | From Sanbi and Forway down to the boats by land | Approved with the gates (2026-12-26); applied |
+| T22 | Letters fly on at night, and the Wingas' pouch | Ruled (2026-12-26); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -60,6 +61,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | Q22 | How long a storm holds a letter up | Answered (2026-12-26); in the games once the weather is approved |
 | Q23 | The Wingas' rest stops | Answered (2026-12-26); applied |
 | Q24 | Which tribe keeps the Winga rest stop in Cruro | Answered (2026-12-26); applied in T20 |
+| Q25 | Where a Winga wears its pouch | Answered (2026-12-26); applied in T22 |
 
 ---
 
@@ -539,6 +541,27 @@ With no way through Cruro (T16), letters to Tastyleaf went along the east coast,
 
 ---
 
+## T22. Letters fly on at night, and the Wingas' pouch
+
+**Deovandski's words** (2026-12-26, word for word)
+> One thing that we should tweak is that wingas still fly at night. The idea of the rest stop is that the same letter can be exchanged to another winga and that keeps on flying. That's the whole point of the resting stops, so that people are there to help exchange the letters around to keep it going. And one winga can hold multiple letters. Exact number varies because of what is being written or what is on the pouch, but if you look at the illustration for it, you can see that there's a pouch on its belly and that's how it carries stuff.
+
+**What it means:**
+- A rest stop is where a letter changes Wingas. The one that brought it rests, and another flies on with it, by day and by night. This replaces Claude's proposal on the Vraki Atlas that the Wingas sleep at the stops at night with their letters.
+- One Winga carries several letters. How many has no fixed number.
+- *(Worked out by Claude:)* no letter changes its days. It is still two road circles a day (T13), now counted as a day and a night, and Vol 3's letter from Sanbi to Forway still takes 3 days. The daily departure at Sunnulow (Q19) is an embassy's. At a rest stop a letter doesn't wait for it.
+- *(Worked out by Claude:)* on the straight way to Tastyleaf (T18) the same Winga has to fly for more than a day: about a day and a half from Wingarest to the Great Cluster, and about two and a half days on each of the next two legs, to the Half-Cruro Guest Hut and to Tastyleaf. There is nowhere to exchange a letter in between.
+- The pouch is on the back: the belly in his words is settled by his answer to Q25.
+
+**Applied** (*Embassies & Guilds.md › Cross-Kingdom Courier Services*)
+```
+* At the rest stops, people are there to help exchange the letters: a letter goes on with another Winga, so it keeps on flying, at night too. (See World Lore Q&A › Travel, T22.)
+* One Winga can hold multiple letters, in the small pouch on its back. The exact number varies with what is written and what else is in the pouch. (See World Lore Q&A › Travel, T22.)
+```
+In `content/travel.json` they are two lines of `"keeps"`, `relay` and `pouch`.
+
+---
+
 ## G1. Game-only travel
 
 These stay in *Sinoi the Fisherman*, not in the World Lore: the road's energy (half a bar a circle), the odds of encounters and how each way and an Egua change them, the Merchant's Wagon and the merchant hearts, Danger sense, grilling a fish, the roads Sinoi himself never takes (#777) and Fork Point left off his map (#1019). So does how Sinoi befriends the Half-Cruro guild (Deovandski, 2026-12-26: "Whose hearts count: Its own five hearts" and "How he earns them: Two good turns a week, and the road"; T11). The Merchant's Wagon stays free through Waterfall, the merchant paying the elevator (Deovandski, 2026-12-22, the project chat, asked "Merchant's free ride: it stays free through Waterfall, with the merchant paying the elevator. Keep that?": "yes."). The planner shows the danger of the land on the way from the map's Danger types instead (bandits, nature and the Hash band).
@@ -676,3 +699,7 @@ With no way through Cruro, letters to Tastyleaf went along the east coast, which
 **Q24. The tribe with the Winga rest stop.** Which tribe keeps the rest stop in Cruro (T18)? His dot is on the hut his sketch gives to tribe #3, one of the oldest, in a constant power struggle, while *City.md* says it is tribe #9 that works well with Half-Cruro. *Suggested: tribe #3, where the dot is, beside #9.*
 
 **Answered** (2026-12-26, in his words in T20): the island is the Half-Cruro tribe's. That is read as tribe #9, the one that works well with Half-Cruro and gave the Guest Hut its blessing.
+
+**Q25. The Wingas' pouch.** Does a Winga wear its pouch on its belly or on its back? In T22 he says "there's a pouch on its belly", from the illustration. In the illustration (*Guards/Forway Winga and Big Winga.png*) the pouch is on the back, and what is on the belly side is Forway's round emblem, on the same strap. Vol 3, Chapter IV, has it on the back too: "taking out the envelopes from the Winga's small back pouch". *Suggested: on its back, as published.*
+
+**Answered** (2026-12-26, on a card that asked "Does a Winga wear its letter pouch on its back or belly?"): he chose "On its back", which the card explained as "The lore says back, as the illustration and volume 3 already show. Nothing published changes." Applied in T22.
