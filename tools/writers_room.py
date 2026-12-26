@@ -1,6 +1,6 @@
 """The Writers' Room (/writers-room/): one page for writers and people looking for inspiration, in Behind The Scenes, with
 its own colours in both themes (site/css/writers-room.css). It shows the dream that started the series, how the map grew,
-old versions of the world, how much there is in it, and a short worldbuilding course.
+old versions of the world, how much there is in it, how volume 1 got written, and a short worldbuilding course.
 
 One source: content/writers-room.json (its _about explains it). **Nothing in it is part of the lore**, so nothing else
 reads that file: the glossary, the entries, the calendar and the public search never see it. Where the Behind The Scenes
@@ -139,8 +139,19 @@ def build(b, m):
             f'<div class="room__two"><ul class="room__finds">{"".join(f"<li><b>{esc(t)}</b> {esc(x)}</li>" for t, x in C["finds"])}</ul>'
             f'<div><h3>{esc(L["title"])}</h3><ul class="room__bars">{bars}</ul><p class="room__small">{esc(L["note"])}</p></div></div>')
 
-    # ---- a rich mind, and the course
-    mind = f'<div class="room__halves">{"".join(f"<div>{_blocks(c, esc)}</div>" for c in T["mind"]["columns"])}</div>'
+    # ---- volume 1's drafts, a rich mind, and the course
+    halves = lambda columns: f'<div class="room__halves">{"".join(f"<div>{_blocks(c, esc)}</div>" for c in columns)}</div>'
+    R = T['drafts']
+    # one card per try, every card with the same questions in the same order, so the differences line up
+    H = R['heads']
+    if any(len(d['text']) != len(H) - 1 for d in R['list']):
+        raise SystemExit('content/writers-room.json: a try in "drafts" doesn\'t answer every one of its "heads"')
+    drafts = (f'<p>{esc(R["intro"])}</p><ol class="room__tries">'
+              + ''.join(f'<li><h3>{esc(d["title"])}</h3><p class="room__small">{esc(d["when"])}</p>'
+                        + ''.join(f'<div><h4>{esc(h)}</h4><p>{esc(x)}</p></div>' for h, x in zip(H, d['text']))
+                        + f'<div><h4>{esc(H[-1])}</h4><blockquote><p>{esc(d["quote"])}</p></blockquote></div></li>' for d in R['list'])
+              + f'</ol><p>{esc(R["after"])}</p>{halves(R["columns"])}')
+    mind = halves(T['mind']['columns'])
     K = T['course']
     S = K['sheet']
     lessons = ''.join(f'<li><h3>{esc(x["title"])}</h3><p class="room__small">{esc(x["time"])}</p><p>{esc(x["text"])}</p>'
@@ -156,7 +167,7 @@ def build(b, m):
               '<button class="btn" data-go-bts="room">Show Behind The Scenes</button></div>'
               f'<div class="room layer bts"><p class="room__banner"><b>{esc(T["banner"][0])}</b> {esc(T["banner"][1])}</p>'
               f'<p>{esc(T["intro"])}</p><nav class="room__jump" aria-label="On this page">{jump}</nav>'
-              + sec('dream', dream) + sec('map', maps) + sec('versions', old) + sec('count', much) + sec('mind', mind) + sec('course', course)
+              + sec('dream', dream) + sec('map', maps) + sec('versions', old) + sec('count', much) + sec('drafts', drafts) + sec('mind', mind) + sec('course', course)
               + '</div>')
 
     # ---- the Markdown twin: every heading over old notes says they aren't lore
@@ -178,6 +189,9 @@ def build(b, m):
         '| ' + ' | '.join(C['heads']) + ' |\n|' + '---|' * 5 + '\n' + '\n'.join(f'| {d} | {" | ".join(map(n, v))} |' for d, *v in rows),
         C['table_note'], '\n'.join(f'{i}. {x}' for i, x in enumerate(C['key'], 1)), '\n'.join(f'- **{t}** {x}' for t, x in C['finds']),
         f'### {L["title"]}', '\n'.join(f'- {t}: {v}%' for t, v in L['rows']), L['note'],
+        f'## {R["title"]} (old drafts, {NOT_LORE})', R['intro'],
+        *[f'### Try {i}: {d["title"]} ({d["when"]})\n\n' + '\n'.join(f'- **{h}:** {x}' for h, x in zip(H, [*d['text'], d['quote']])) for i, d in enumerate(R['list'], 1)],
+        R['after'], *[_md_blocks(c) for c in R['columns']],
         f'## {T["mind"]["title"]}', *[_md_blocks(c) for c in T['mind']['columns']],
         f'## {K["title"]}', K['intro'],
         '\n\n'.join(f'### {i}. {x["title"]} ({x["time"]})\n\n{x["text"]}\n\n**{K["turn"]}** {x["turn"]}' for i, x in enumerate(K['lessons'], 1)),
