@@ -9,6 +9,8 @@
 //   reach it; {name}, {rank} and {energy} are filled in here.
 // - The badge is in the address after the # (n name, p place, g guild, r rank, e energy), so a link opens the same one.
 //   A browser never sends that part to the server. It saves nothing and sends nothing.
+// - On any page but its own (a FastTab on the Playground), a link with data-badge-page inside it leads to its own page.
+//   Then this page's address is left alone, and "Copy a link" gives the badge on its own page.
 // - Everything that is saved is drawn from one list of parts (parts()), so the picture on the page, the pictures, the
 //   SVG and the PDF are the same badge.
 (function () {
@@ -27,6 +29,7 @@
     var form = root.querySelector('.badge-maker__form'), save = root.querySelector('.badge-maker__save');
     var canvas = root.querySelector('canvas'), status = root.querySelector('.badge-maker__status');
     var side = 'front', files = {}, glyphs = null, waiting = 0, addressTimer = 0;
+    var own = root.querySelector('a[data-badge-page]');
     var word = function (k) { return root.querySelector('[data-k="' + k + '"]').textContent; };
     var rankInputs = Array.prototype.slice.call(form.querySelectorAll('input[type="radio"]'));
 
@@ -46,16 +49,17 @@
     function link() {
       var b = badge(), q = new URLSearchParams();
       [['n', b.name], ['p', b.place], ['g', b.guild], ['r', b.rank], ['e', b.energy]].forEach(function (x) { q.set(x[0], x[1]); });
-      return location.href.split('#')[0] + '#' + q;
+      return (own || location).href.split('#')[0] + '#' + q;
     }
     function fromAddress() {
       var q = new URLSearchParams(location.hash.slice(1));
-      if (!q.has('n')) return false;
+      if (own || !q.has('n')) return false;
       var cut = function (k, max) { return (q.get(k) || '').slice(0, max); };
       fillIn({ name: cut('n', 24), place: cut('p', 24), guild: cut('g', 32), rank: q.get('r'), energy: Math.min(10, Math.max(0, +q.get('e') || 0)) });
       return true;
     }
     function toAddress() {                    // after a pause: browsers refuse a new address on every key
+      if (own) return;
       clearTimeout(addressTimer);
       addressTimer = setTimeout(function () { try { history.replaceState(history.state, '', link()); } catch (e) { /* not worth stopping for */ } }, 400);
     }

@@ -844,6 +844,12 @@
         "lore": "/lore/characters/",
         "intro": "Go fishing as <a href=\"{lore}#sinoi-sanbi-east\">Sinoi</a> in an active, touch-first pixel-art game, and fight every fish with taps, slides, spins and two-finger moves. Free, no ads, no in-app purchases, and open source. It runs on its own site, in your browser.",
         "button": "Play Sinoi the Fisherman"
+      },
+      {
+        "id": "badge-maker",
+        "n": 8,
+        "component": "badge-maker",
+        "_component": "The whole Badge Maker in its FastTab (Deovandski, 2026-12-26). Its title, intro and words are in content/badge-maker.json, and it keeps no save."
       }
     ],
     "bagarisa": {

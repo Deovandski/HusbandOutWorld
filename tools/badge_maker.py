@@ -6,6 +6,9 @@ outlines are content/badge-maker/, cut from the illustrators' badges by tools/ba
 (content/world-map.json); the guilds are the public characters' (tools/families.py). The build publishes the pictures at
 /data/badge-maker/.
 
+The Playground has the same badge maker in a FastTab (Deovandski, 2026-12-26: "on the playground, you need to actually
+make it a fast tab"): maker() writes both.
+
 badge_maker_html() is the reusable component (script site/js/badge-maker.js, which explains it, and styles
 site/css/badge-maker.css). It doesn't need the rest of this site.
 """
@@ -31,10 +34,11 @@ def with_link(section, url):
     return section[:after.start()] + link_html() + section[after.start():] if after else section
 
 
-def badge_maker_html(t, art, places=(), guilds=(), uid='badge', version=''):
+def badge_maker_html(t, art, places=(), guilds=(), uid='badge', version='', page=''):
     """The badge maker. t: ranks, presets, start and words, as in content/badge-maker.json. art: the address of the
     folder with the pictures and glyphs.json; version: added to their addresses, so a browser never keeps old ones.
-    places, guilds: what the two fields suggest. uid: keeps ids apart when there are several on a page."""
+    places, guilds: what the two fields suggest. uid: keeps ids apart when there are several on a page.
+    page: on any page but its own, the address of its own page: it is linked there, and "Copy a link" opens it."""
     w = t['words']
     first = next(p for p in t['presets'] if p['id'] == t['start'])
     k = lambda key: f'<span data-k="{key}">{esc(w[key])}</span>'
@@ -49,7 +53,7 @@ def badge_maker_html(t, art, places=(), guilds=(), uid='badge', version=''):
                 + (f'<datalist id="{uid}-{name}-list">{"".join(f"<option>{esc(x)}</option>" for x in ideas)}</datalist>' if ideas else '')
                 + (f'<small id="{uid}-{name}-help">{esc(help_)}</small>' if help_ else '') + '</p>')
 
-    ball = lambda r, i: f'<img src="{art}ball-{r["balls"][i]}.webp{version}" alt="" width="22" height="22">'
+    ball = lambda r, i: f'<img src="{art}ball-{r["balls"][i]}.webp{version}" alt="" width="22" height="22" loading="lazy">'
     ranks = ''.join(
         f'<label><input type="radio" name="{uid}-rank" value="{esc(r["id"])}"{" checked" if r["id"] == first["rank"] else ""}>'
         f'<span class="badge-maker__balls" aria-hidden="true">{"".join(ball(r, i) for i in (range(4) if len(set(r["balls"])) > 1 else (0,)))}</span>'
@@ -90,7 +94,7 @@ def badge_maker_html(t, art, places=(), guilds=(), uid='badge', version=''):
 <button type="button" class="badge-maker__btn" data-do="copy" hidden>{esc(w['copy'])}</button>
 <button type="button" class="badge-maker__btn" data-do="link">{esc(w['link'])}</button>
 <button type="button" class="badge-maker__btn" data-do="share" hidden>{esc(w['share'])}</button></div>
-<p class="badge-maker__status" role="status"></p>
+<p class="badge-maker__status" role="status"></p>{f'<p><a href="{page}" data-badge-page>{esc(w["own_page"])}</a></p>' if page else ''}
 </form>
 <div hidden>{''.join(k(x) for x in script_words)}</div>
 <script type="application/json">{json.dumps(data).replace('</', '<\\/')}</script>
@@ -108,33 +112,48 @@ def check_cites(m):
                 raise SystemExit(f'content/badge-maker.json: the badge of {p["name"]} cites words that aren\'t in {src}: "{line}"')
 
 
-def build(b, m):
-    check_cites(m)
-    to = os.path.join(b.out, DATA.strip('/'))
-    shutil.rmtree(to, ignore_errors=True)
-    os.makedirs(to)
-    files = [os.path.join(ART, 'art', f) for f in sorted(os.listdir(os.path.join(ART, 'art')))] + [os.path.join(ART, 'glyphs.json')]
-    seen = hashlib.sha1()
-    for f in files:
-        shutil.copy(f, to)
-        seen.update(open(f, 'rb').read())
+def files():
+    return [os.path.join(ART, 'art', f) for f in sorted(os.listdir(os.path.join(ART, 'art')))] + [os.path.join(ART, 'glyphs.json')]
 
+
+def suggestions(b, m):
+    """The places and guilds the two fields suggest."""
     # a place's name on a badge is one word (Arukia is from Long-Bridge)
     world = json.load(open(os.path.join(m.CONTENT, 'world-map.json'), encoding='utf-8'))
     places = sorted({p['name'].replace(' ', '-') for p in world['places'] if p.get('kind') in ('city', 'village')}, key=m.alpha_key)
     fam = b.families
     named = {t: fam.badges[t] for t in getattr(fam, 'public', ()) if t in fam.badges}
     guilds = sorted({x['full'].replace('-', ' ') if x.get('full') else x['guild'] for x in named.values() if x['guild']}, key=m.alpha_key)
+    return places, guilds
+
+
+def maker(b, m, own_page=True):
+    """The badge maker with its link to the lore and its credit, for its own page or for a FastTab on another page."""
+    seen = hashlib.sha1()
+    for f in files():
+        seen.update(open(f, 'rb').read())
+    places, guilds = suggestions(b, m)
+    L, w = T['lore'], T['words']
+    return (badge_maker_html(T, DATA, places, guilds, version='?v=' + seen.hexdigest()[:10], page='' if own_page else URL)
+            + f'<p><a href="{L["url"]}">{esc(L["text"])}</a></p>'
+              f'<p class="muted">{esc(w["credit"])}</p><p class="muted">{esc(w["private"])}</p>')
+
+
+def build(b, m):
+    check_cites(m)
+    to = os.path.join(b.out, DATA.strip('/'))
+    shutil.rmtree(to, ignore_errors=True)
+    os.makedirs(to)
+    for f in files():
+        shutil.copy(f, to)
+    places, guilds = suggestions(b, m)
 
     p = m.Page(URL, T['title'], 'About', desc=T['desc'])
     p.body_class = 'page-badge-maker'
     p.sources += ['content/badge-maker.json', 'Legacy/Public/badges-embassies.md']
     p.extra_css, p.extra_js = ['/css/badge-maker.css'], ['/js/badge-maker.js']
     L, w = T['lore'], T['words']
-    maker = badge_maker_html(T, DATA, places, guilds, version='?v=' + seen.hexdigest()[:10])
-    p.html = (f'<h1>{esc(T["title"])}</h1><p class="lede">{esc(T["intro"])}</p>{maker}'
-              f'<p><a href="{L["url"]}">{esc(L["text"])}</a></p>'
-              f'<p class="muted">{esc(w["credit"])}</p><p class="muted">{esc(w["private"])}</p>')
+    p.html = f'<h1>{esc(T["title"])}</h1><p class="lede">{esc(T["intro"])}</p>{maker(b, m)}'
     rows = '\n'.join(f'- **{r["label"]}**: {r["wood"]} wood, corner balls: {", ".join(dict.fromkeys(r["balls"]))}' for r in T['ranks'])
     books = '\n'.join(f'- {x["name"]} {x["place"]}{", " + x["guild"] if x["guild"] else ""} ({next(r["label"] for r in T["ranks"] if r["id"] == x["rank"])})' for x in T['presets'])
     p.md_public = (f'# {T["title"]}\n\n{T["intro"]}\n\nThe page has a form: name, place, guild, who holds the badge, and Soul Energy from 0 to 10. '
@@ -142,4 +161,4 @@ def build(b, m):
                    f'## {w["rank"]}\n\n{rows}\n\n## Badges from the books\n\n{books}\n\n[{L["text"]}]({L["url"]})\n\n{w["credit"]}\n\n{w["private"]}\n')
     p.search.append({'t': T['title'], 'u': URL, 's': 'About', 'x': T['desc'], 'b': False})
     b.add(p)
-    print(f'badge maker: {len(files) - 1} pictures, {len(places)} places, {len(guilds)} guilds')
+    print(f'badge maker: {len(files()) - 1} pictures, {len(places)} places, {len(guilds)} guilds')

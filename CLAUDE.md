@@ -173,7 +173,8 @@ Readers make their own Forway badge and save it (Deovandski, 2026-12-26: "build 
 - **What a badge looks like is lore:** Badges, Embassies & Guilds first (four iron balls for a citizen, an adventurer's own balls, black wood for officials), then Vol 1 (the two lines of the name, where the thermometer's numbers sit, the official's red ink and four colours).
 - **Everything saved comes from one list,** `parts()` in `site/js/badge-maker.js`: the picture on the page, PNG, JPG, WebP, SVG and PDF. After a change, save one of each and open them.
 - **The letters are the typeface's own outlines** (`glyphs.json`), so a saved badge needs no font. The typeface's credit stays on the page and inside the SVG and the PDF.
-- It keeps nothing and sends nothing: the badge is only in the address after the `#` (PRIVACY.md).
+- **The Playground has the whole maker in a FastTab** (Deovandski, 2026-12-26), written by the same `maker()` in `tools/badge_maker.py`. There it leaves the page's address alone, and "Copy a link" opens the badge on its own page.
+- It keeps nothing and sends nothing: the badge is only in its own page's address, after the `#` (PRIVACY.md).
 
 ## Vraki Calendar (`/lore/calendar/`, #204)
 The Vraki Calendar puts everything dated on its day, in Behind The Scenes: its own page (linked from Time, Calendar & Units) and the fifth tab of the Story Chronology on each volume's page, which loads it from that page the first time the tab is opened.
