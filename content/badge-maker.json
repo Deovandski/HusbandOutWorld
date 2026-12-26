@@ -1,0 +1,73 @@
+{
+ "_about": [
+  "The badge maker (/badge-maker/): its settings and every word on it. tools/badge_maker.py builds the page.",
+  "The pictures and the letters' outlines are in content/badge-maker/, made by tools/badge_art.py from the illustrators' badges.",
+  "\"ranks\": who can hold a badge, in the order the page shows them. \"balls\" are the four corner balls: top left, top right, bottom right, bottom left. \"wood\" is green or black, \"ink\" the colour of the name.",
+  "\"presets\": badges from the published books. \"cite\" is the volume and the exact words that describe the badge; the build stops if they aren't there. One without \"energy\" leaves the slider alone, because the books don't say.",
+  "\"{name}\", \"{rank}\" and \"{energy}\" in \"words\" are filled in by the page."
+ ],
+ "title": "Badge Maker",
+ "desc": "Make your own Forway badge from the world of #HusbandOutWorld: your name in the Vraki typeface, your place, guild, rank and Soul Energy. Save it as a picture or print it.",
+ "intro": "In Vraki, a badge proves who you are. Make yours: pick a name, a place and a guild, and save it as a picture or print it in its real size.",
+ "blurb": "Make your own Forway badge and save it as a picture or print it.",
+ "lore": {
+  "url": "/lore/embassies-and-guilds/#embassies--badges",
+  "text": "Read about badges in the World Lore",
+  "link": "Make your own badge"
+ },
+ "start": "harry",
+ "ranks": [
+  {"id": "citizen", "label": "Citizen", "wood": "green", "ink": "#0b0d0b", "balls": ["iron", "iron", "iron", "iron"]},
+  {"id": "pearl", "label": "Pearl adventurer", "wood": "green", "ink": "#0b0d0b", "balls": ["pearl", "pearl", "pearl", "pearl"]},
+  {"id": "amethyst", "label": "Amethyst adventurer", "wood": "green", "ink": "#0b0d0b", "balls": ["amethyst", "amethyst", "amethyst", "amethyst"]},
+  {"id": "aquamarine", "label": "Aquamarine adventurer", "wood": "green", "ink": "#0b0d0b", "balls": ["aquamarine", "aquamarine", "aquamarine", "aquamarine"]},
+  {"id": "sapphire", "label": "Sapphire adventurer", "wood": "green", "ink": "#0b0d0b", "balls": ["sapphire", "sapphire", "sapphire", "sapphire"]},
+  {"id": "official", "label": "Kingdom or city official", "wood": "black", "ink": "#d0101f", "balls": ["yellow", "red", "blue", "green"]}
+ ],
+ "presets": [
+  {"id": "harry", "name": "Harry", "place": "Sanbi", "guild": "", "rank": "citizen", "energy": 1.6, "cite": ["vol-1", "this time the name *Harry Sanbi* was carved instead", "only covered a small portion of the thinner bar"]},
+  {"id": "eiri", "name": "Eiri", "place": "Sanbi", "guild": "Sanbi Royal", "rank": "citizen", "energy": 4.5, "cite": ["vol-1", "with iron balls at the corners. The name *Eiri Sanbi* was written out in one line and *Sanbi Royal* in the next", "somewhere around the halfway point between 4 and 5"]},
+  {"id": "itagiba", "name": "Itagiba", "place": "Sanbi", "guild": "Sanbi Royal", "rank": "official", "cite": ["vol-1", "his darker, elite-looking badge written in red ink", "going from top-right red, blue, green, and finishing with yellow on the top-left"]}
+ ],
+ "words": {
+  "presets": "Start from a badge in the books",
+  "side": "Side of the badge",
+  "front": "Front",
+  "back": "Back",
+  "both": "Front and back",
+  "name": "Name",
+  "place": "Place",
+  "place_help": "The city you come from or live in. Pick one from the list or type your own.",
+  "guild": "Guild",
+  "guild_help": "Leave it empty if you aren't in one. A guild named after its city has the city first, like Sanbi Royal.",
+  "said": "How your name is said:",
+  "letters": "The Vraki alphabet goes from A to Z, so anything else was left out.",
+  "rank": "Who holds it",
+  "energy": "Soul Energy",
+  "energy_help": "The light only shows for the badge's owner. At 0 the badge looks the way everyone else sees it.",
+  "save": "Save it",
+  "what": "What to save",
+  "format": "Format",
+  "formats": {"png": "PNG picture", "jpg": "JPG picture", "webp": "WebP picture", "svg": "SVG drawing (sharp at any size)", "pdf": "PDF to print (A4, real size)"},
+  "size": "Size",
+  "sizes": {"0.5": "Small", "1": "Normal", "2": "Large"},
+  "clear": "See-through background",
+  "pdf_help": "The PDF has the front and the back side by side, as wide as a credit card. Print it at 100%, cut them out and glue them back to back.",
+  "download": "Download",
+  "copy": "Copy picture",
+  "link": "Copy link",
+  "share": "Share",
+  "working": "Making your badge…",
+  "saved": "Saved to your downloads.",
+  "copied": "Picture copied.",
+  "linked": "Link copied. Whoever opens it sees this badge.",
+  "failed": "That didn't work in this browser. Try another format.",
+  "broken": "The badge's pictures couldn't load. Check your connection and open the page again.",
+  "alt_front": "Front of the badge: {name}. {rank}. Soul Energy {energy}.",
+  "alt_back": "Back of the badge: Forway's logo carved in the wood. {rank}.",
+  "noscript": "The badge maker needs JavaScript. Without it, this is what a blank badge looks like.",
+  "blank": "The front of a badge with no name on it: green soul wood with a red thermometer for Soul Energy.",
+  "credit": "Badge art by Mitsukiven and Feiourm. The letters are the Vraki typeface, © 2024 Deovandski Skibinski Junior. Your badge is free to use and share outside of commercial work; please keep this credit with it.",
+  "private": "Your badge stays in your browser. Nothing you type is saved or sent; only a link you copy carries it."
+ }
+}

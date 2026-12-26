@@ -1,0 +1,61 @@
+/* BadgeMaker (reusable component): badge_maker_html() in tools/badge_maker.py, script site/js/badge-maker.js.
+   Theme it with --badge-maker-ink, -muted, -line, -field, -accent and -on-accent; without them it follows the page's own. */
+.badge-maker {
+  --bm-ink: var(--badge-maker-ink, var(--ink, #1d2b2c)); --bm-muted: var(--badge-maker-muted, var(--ink2, #5a6461));
+  --bm-line: var(--badge-maker-line, var(--line, #ccc)); --bm-field: var(--badge-maker-field, var(--card, #fff));
+  --bm-accent: var(--badge-maker-accent, var(--accent, #3a62c4)); --bm-on: var(--badge-maker-on-accent, #0d1424);
+  display: grid; gap: 1.4rem 2.4rem; color: var(--bm-ink); font-family: var(--sans, system-ui, sans-serif); line-height: 1.45;
+}
+.badge-maker [hidden] { display: none !important; }
+.badge-maker p { margin: 0; }
+.badge-maker__show { text-align: center; min-width: 0; }
+.badge-maker canvas { display: block; width: 100%; max-width: 34rem; height: auto; aspect-ratio: 1083 / 834; margin: .6rem auto; }
+.badge-maker__said strong { overflow-wrap: anywhere; }
+.badge-maker__note, .badge-maker small { color: var(--bm-muted); font-size: .84em; }
+.badge-maker__form, .badge-maker__save { display: grid; gap: 1rem; align-content: start; min-width: 0; }
+.badge-maker__save h2 { margin: 0; font-size: 1.2em; }
+.badge-maker__field { display: grid; gap: .3rem; }
+.badge-maker__field label, .badge-maker__ranks legend, .badge-maker__presets > span { font-weight: 600; font-size: .92em; }
+.badge-maker__field output { display: inline-block; min-width: 2.2em; margin-inline-start: .4em; color: var(--bm-muted); font-variant-numeric: tabular-nums; }
+.badge-maker :is(input[type="text"], select) { width: 100%; box-sizing: border-box; min-height: 44px; padding: .4rem .7rem; font: inherit; font-size: 16px;
+  color: inherit; background: var(--bm-field); border: 1px solid var(--bm-line); border-radius: 10px; }
+.badge-maker input[type="range"] { width: 100%; min-height: 32px; margin: 0; accent-color: #c4202c; }
+.badge-maker :is(input, select, button):focus-visible, .badge-maker__ranks label:focus-within { outline: 2px solid var(--bm-accent); outline-offset: 2px; }
+
+/* who holds it: one row each, with the balls of its corners */
+.badge-maker__ranks { border: 0; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: .4rem; min-width: 0; }
+.badge-maker__ranks legend { padding: 0; margin-bottom: .4rem; }
+.badge-maker__ranks label { display: flex; align-items: center; gap: .55rem; min-height: 44px; box-sizing: border-box; padding: .3rem .7rem; font-size: .92em;
+  border: 1px solid var(--bm-line); border-radius: 10px; background: var(--bm-field); cursor: pointer; }
+.badge-maker__ranks label:has(:checked) { border-color: var(--bm-accent); box-shadow: inset 0 0 0 1px var(--bm-accent); }
+.badge-maker__ranks input { margin: 0; flex: none; accent-color: var(--bm-accent); }
+.badge-maker__ranks label:focus-within input { outline: none; }
+.badge-maker__balls { display: inline-flex; flex: none; }
+.badge-maker__balls img { display: block; width: 22px; height: 22px; }
+.badge-maker__balls img + img { margin-inline-start: -8px; }
+
+/* buttons */
+.badge-maker__presets, .badge-maker__actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.badge-maker__presets > span { flex: 0 0 100%; }
+.badge-maker__btn { min-height: 44px; padding: .4rem 1.1rem; font: inherit; font-size: .92em; font-weight: 600; color: inherit; background: var(--bm-field);
+  border: 1px solid var(--bm-line); border-radius: 999px; cursor: pointer; }
+.badge-maker__btn:hover { border-color: var(--bm-accent); }
+.badge-maker__btn--main { background: var(--bm-accent); border-color: var(--bm-accent); color: var(--bm-on); }
+.badge-maker__pick { display: inline-flex; border: 1px solid var(--bm-line); border-radius: 999px; overflow: hidden; }
+.badge-maker__pick button { min-height: 44px; padding: 0 1.4rem; font: inherit; font-size: .92em; color: inherit; background: none; border: 0; cursor: pointer; }
+.badge-maker__pick button[aria-pressed="true"] { background: var(--bm-accent); color: var(--bm-on); }
+.badge-maker__pick button:focus-visible { outline-offset: -3px; }
+.badge-maker__options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .9rem 1rem; align-items: end; }
+.badge-maker__check label { display: flex; align-items: center; gap: .5rem; min-height: 44px; font-size: .92em; }
+.badge-maker__check input { width: 18px; height: 18px; accent-color: var(--bm-accent); }
+.badge-maker__status { min-height: 1.45em; font-size: .92em; }
+
+/* wide: the badge and what to save on one side, staying in sight, and the form on the other */
+@media (min-width: 56rem) {
+  .badge-maker { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  .badge-maker__form { grid-column: 2; grid-row: 1 / span 2; }
+}
+
+/* the page */
+.page-badge-maker .content { max-width: 68rem; }
+html[data-theme="light"] .badge-maker { --badge-maker-on-accent: #fff; }
