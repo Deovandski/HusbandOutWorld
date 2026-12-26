@@ -400,7 +400,7 @@
     * \~9 Pearls for a bread about the size of two fists.  
     * ![][image15]  
 * **Clothing**  
-  * Between Sanbi/Tolerideme due to colder weather.  
+  * Between Sanbi/Tolerideme: warm, humid and foggy all year, with cooler days than Sanbi's in Paulin. (See World Lore Q&A › Climate and Weather, C3.)  
 * **Education**  
   * Follows Forway, but also teaches about how to cooperate, specifically with Bruntos.  
 * **Crime/Law**  

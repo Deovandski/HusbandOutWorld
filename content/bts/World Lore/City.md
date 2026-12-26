@@ -209,7 +209,7 @@ Mostly Bruntos, with humans coordinating with them. People are often paler than 
 
 #### Daily life
 
-- **Clothing:** for warm, humid weather, between Sanbi and Tolerideme styles: it gets colder at night than in Sanbi, but not as cold as Tolerideme.
+- **Clothing:** between Sanbi and Tolerideme styles, for weather that is warm, humid and foggy all year, with cooler days than Sanbi's in Paulin.
 - **Education:** follows Forway, but also teaches how to cooperate, especially with the Bruntos.
 - **Crime and law:** like the Sanbi Kingdom.
 - **Local embassy quests:** Newland exploration.
