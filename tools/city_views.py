@@ -8,7 +8,7 @@ They are made in Vraki Atlas: its drafts/layouts/ hold where everything stands, 
 place in every background type ("pixel" first) with the data a game needs, and second views of some places in views/sides/
 (the inside of Gandew's mountain, a lighthouse from close by). Views are joined by doors: a game goes from a town into its
 castle and back. content/city-views/ is a copy, so nobody edits it here. .github/workflows/city-views.yml runs the first
-command several times a day and keeps one pull request open.
+command once a day and keeps one pull request open.
 
 What stops the copy is what is broken: a wrong format, a missing picture, a spot outside its picture, a door to a view that
 isn't there or that has no way back. A key, a kind or a `side` this script doesn't know is passed on as it is: the games

@@ -145,7 +145,7 @@
    {"chart": {"title": "From the author's layout to the games", "steps": [
     {"kind": "start", "icon": "✍️", "title": "The author edits a layout", "text": "in Vraki Atlas, his map editor"},
     {"icon": "🎨", "title": "Vraki Atlas draws the view", "text": "or takes a picture made by hand"},
-    {"icon": "🔁", "title": "This repository looks for changes", "text": "several times a day, and keeps one pull request open", "code": ".github/workflows/city-views.yml"},
+    {"icon": "🔁", "title": "This repository looks for changes", "text": "once a day, and keeps one pull request open", "code": ".github/workflows/city-views.yml"},
     {"kind": "store", "icon": "🏘️", "title": "The city views", "text": "after the author merges", "code": "content/city-views/"},
     {"kind": "decision", "title": "Who reads them?", "branches": [
      {"label": "Sinoi the Fisherman", "steps": [{"kind": "end", "title": "The pictures, and where to walk"}]},
@@ -168,7 +168,7 @@
    {"chart": {"title": "From a fact to every game", "steps": [
     {"kind": "start", "icon": "✍️", "title": "The author changes a fact", "text": "on the Facts page of Vraki Atlas"},
     {"icon": "🧪", "title": "Vraki Atlas makes the examples", "text": "one that keeps every limit, and one that breaks each"},
-    {"icon": "🔁", "title": "This repository looks for changes", "text": "several times a day, and keeps one pull request open", "code": ".github/workflows/city-views.yml"},
+    {"icon": "🔁", "title": "This repository looks for changes", "text": "once a day, and keeps one pull request open", "code": ".github/workflows/city-views.yml"},
     {"kind": "store", "icon": "📜", "title": "The fact sheets", "text": "after the author merges", "code": "content/facts/"},
     {"kind": "end", "icon": "🎮", "title": "Any game, in any engine", "text": "builds its own version inside the limits"}]}},
    {"sheet": [
@@ -188,7 +188,7 @@
    {"chart": {"title": "From research to a page anybody can read", "steps": [
     {"kind": "start", "icon": "🔎", "title": "Research for a tool or a game", "text": "what was asked, tried and chosen, and why"},
     {"icon": "✍️", "title": "Vraki Atlas writes it down", "text": "a chapter for each subject, changed together with the thing it describes"},
-    {"icon": "🔁", "title": "This repository looks for changes", "text": "several times a day, and keeps one pull request open", "code": ".github/workflows/city-views.yml"},
+    {"icon": "🔁", "title": "This repository looks for changes", "text": "once a day, and keeps one pull request open", "code": ".github/workflows/city-views.yml"},
     {"kind": "store", "icon": "📚", "title": "The paper's copy", "text": "after the author merges", "code": "content/white-papers/"},
     {"kind": "end", "icon": "📖", "title": "The White Papers", "text": "a page for each chapter"}]}},
    {"sheet": [
