@@ -176,7 +176,7 @@ def road_inns(data, circle_ids, near=60):
     return out
 
 
-def published(rules, data, levels):
+def published(rules, data, levels, stretches):
     """/data/travel.json: the rules, plus what the planner needs from the map file (one file to load)."""
     on_road = set()
     for r in data['routes'] + data.get('lanes', []):
@@ -210,7 +210,8 @@ def published(rules, data, levels):
         places.append(row)
     off_nature = (data.get('danger') or {}).get('off_map') or {}
     main = {frozenset(x) for x in rules['fares']['main_roads']}
-    private = set((rules.get('private_only') or {}).get('places', []))   # no Shared Boat on a road or lane that starts or ends there (T10, T12)
+    # a road or lane with a stretch no Shared Boat goes along (T10, T12), from the one list of paths (T17)
+    private = {road for s in stretches if 'shared' not in s['who'] and s['on'] != 'air' for road in s['roads']}
     routes = []
     for r in data['routes']:
         row = {'from': r['from'], 'to': r['to'], 'ids': r['ids'], 'look': r['look']}
@@ -218,11 +219,11 @@ def published(rules, data, levels):
             row['via'] = r['via']
         if frozenset((r['from'], r['to'])) in main and not r.get('via'):
             row['main'] = True
-        if private & {r['from'], r['to']}:
+        if f'{r["from"]}~{r["to"]}' in private:
             row['private_only'] = True
         routes.append(row)
     lanes = [{'from': l['from'], 'to': l['to'], 'ids': l['ids'], 'heading': l.get('heading', ''),
-              **({'private_only': True} if private & {l['from'], l['to']} else {}),
+              **({'private_only': True} if f'{l["from"]}~{l["to"]}' in private else {}),
               'nature': (off_nature.get(l['to']) if isinstance(off_nature.get(l['to']), int) else (off_nature.get(l['to']) or {}).get('nature'))}
              for l in data.get('lanes', []) if l.get('from') and l.get('to')]   # a lane that only branches off another into open sea is left out
     out = {'_about': rules['_about'] + [
@@ -247,12 +248,15 @@ def build(b, m, data, levels):
         return '', None
     rules = json.load(open(path, encoding='utf-8'))
     _check(rules, data)
-    out = published(rules, data, levels)
+    import paths
+    stretches = paths.check()['paths']
+    out = published(rules, data, levels, stretches)
     os.makedirs(os.path.join(b.out, 'data'), exist_ok=True)
     with open(os.path.join(b.out, 'data', 'travel.json'), 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
     import winga_mail
-    winga_mail.write(b.out, rules, data)   # /data/winga-mail.json: the days a letter takes (T13)
+    paths.write(b.out, data, levels)   # /data/paths.json: every stretch, and who can go along it (T17)
+    winga_mail.write(b.out, rules, data, stretches)   # /data/winga-mail.json: the days a letter takes (T13)
     from world_map import absolute
     base = m.CFG['base_url']
     html = travel_planner_html('travel', 'world-map', '/data/travel.json', lore_link='/lore/economy/?mode=bts#cat-travel',

@@ -156,6 +156,10 @@
     * Every embassy sends its Wingas once a day, at Sunnulow. A letter handed in later leaves the next day. (See World Lore Q&A › Travel, Q19.)  
     * Wingas follow the main roads, and there are rest stops along the way. (See World Lore Q&A › Travel, T15.)  
     * They do not travel over the open ocean or the open desert. In the desert, the Sunpathing Towers guide them. (See World Lore Q&A › Travel, T15.)  
+    * Some ways are the Wingas' own. They fly straight between Old Fuhrair and the road from Forway to Flatland, and from Old Fuhrair to Broken Tip and to Flatland, not up the mountain road. (See World Lore Q&A › Travel, T16.)  
+    * Between Triangle and Otherside they fly over land, resting at Sandwich. (See World Lore Q&A › Travel, T16.)  
+    * No Winga flies through Cruro. (See World Lore Q&A › Travel, T16.)  
+    * One Way Camp in Hifuna is the exception to the embassies: it is a special outpost of Forway, and Wingas fly between it and Wingarest, so the camp can send and receive messages. (See World Lore Q&A › Travel, T16.)  
     * Storms and snow can hold a Winga up: each one costs a letter a day. (See World Lore Q&A › Travel, Q21.)  
   * Winga mail template  
     * For all From \+ To \+ Embassy Name, it’s written in White ink.  
