@@ -221,14 +221,16 @@
       * Have some sort of alliance and   
     * \#9  
       * Newer one. Works well with Half-Cruro.  
+      * Their land is the most prosperous "island" of Cruroland. The Half-Cruro Guest Hut stands on it. (See World Lore Q&A › Travel, T20.)  
+      * They have a close connection with the Half-Cruro guild, and it is their job to maintain the Winga rest stop, in order to connect to Tastyleaf. (See World Lore Q&A › Travel, T18.)  
     * \#1 & \#10  
-      * They are too focused on dealing with Wood People to care about what happens around them.  
-    * One tribe has a close connection with the Half-Cruro guild, and it is their job to maintain a Winga rest stop, in order to connect to Tastyleaf. (See World Lore Q&A › Travel, T18.)
+      * They are too focused on dealing with Wood People to care about what happens around them.
 
   * ### **Half-Cruro Guest Hut**
 
     * A place to sleep at pearl level (a hostel or cheap hotel).  
     * Kept by the Half-Cruro guild, with tribe \#9's blessing.  
+    * It stands on tribe \#9's "island", and it is the Winga rest stop too, on the way to Tastyleaf. (See World Lore Q&A › Travel, T20.)  
     * Usually only adventurers and traders make their way into Cruroland (another name for the Cruros' land); people travelling from Sanbi to Tastyleaf usually take the boat. (See World Lore Q&A › Places to Sleep, Q27.)
 
   * ### **Swamp Pearl Hut**

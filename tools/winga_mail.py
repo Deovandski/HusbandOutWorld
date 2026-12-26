@@ -17,7 +17,8 @@ The rule, for a port (Vraki Atlas has one, src/atlas/winga.ts; "examples" and "n
    it follows the roads and the lanes along the coast (T15). It never flies over a circle in "open_ocean", which are
    the ones farther than "shore_km" from land, nor over one in "avoids", and it takes no road that ends in a place in
    "goes_round". The desert roads are the ones the Sunpathing Towers stand on, so they are open.
-   Where there is no road it flies straight: "flights" are its own ways, from a place, a rest stop or a circle to another (T16 and T18). One
+   Where there is no road it flies straight: "flights" are its own ways, from a place, a rest stop or a circle to another (T16, T18
+   and T19). One
    counts as if it had a road circle every "flight_px" of the map: cut it into that many even pieces (rounded, at least
    one), and each point between two pieces is one.
    The way is the one with the fewest circles, and the shorter one on the map when two have as many. Where two roads share
@@ -29,6 +30,8 @@ The rule, for a port (Vraki Atlas has one, src/atlas/winga.ts; "examples" and "n
    nearer one on the map when two have as many. Somebody has to pick it up there, or hand one in. A place on no road sits
    on its nearest road circle, which counts as one of the way. Somebody travels this part, so every road and lane counts,
    the open ocean too.
+"own_lines" are ways of their own, only for the letters they say (T19): the circles and the days are counted as above, but no
+place at their end without an embassy gets any other letter.
 A landmark is in its city ("in"). The lands past the map's edge have no embassy to go by.
 """
 import heapq
@@ -131,6 +134,18 @@ class Post:
         return n if n is None else 2 * n or self.rule['same_town_answer_days']
 
 
+def own_lines(post):
+    """The ways that only some letters take, with how long they are."""
+    out = []
+    for line in post.rule['own_lines']:
+        a, b = line['from'], line['to']
+        circles = post.circles(a, b)
+        if circles is None:
+            raise SystemExit(f'content/travel.json: no Winga can fly the line from {a} to {b}')
+        out.append({**line, 'circles': circles, 'days': max(post.rule['min_days'], math.ceil(circles / post.rule['circles_per_day'])), 'way': post.way(a, b)})
+    return out
+
+
 def open_ocean(rule, data, zone_list):
     """The circles farther than "shore_km" from land, worked out from the coast in content/zones.json."""
     import zones
@@ -207,6 +222,7 @@ def published(rule, data, stretches):
             '"nearest" is the town whose embassy keeps the letters of every other city and village. Somebody has to go there to pick one up, or to send one. A landmark is in its city.',
             '"ways" are the road circles a Winga flies over, for drawing it on the map: ways[i][j - i - 1] is from embassies[i] to embassies[j], for every j after i. The other way round it is the same list backwards. A number is a road circle, and [x, y] is a spot on the map where a Winga flies straight with no road under it. Each counts as one circle.',
             '"rest_stops" are where Wingas rest: "x" and "y" on the map, and "by", the circles or places of the way it is for. "kind" is "village", "inn", "lighthouse" ("of" is its village), "tower", "landmark" (with its "name"), or "winga-rest" for a small one that stands by itself.',
+            '"own_lines" are ways that only some letters take, "from" and "to" places, one of them with no embassy, what it "carries" and who it is "for": "circles", "days" and "way" are as above.',
         ],
         'rule': post.rule,
         'embassies': towns,
@@ -214,6 +230,7 @@ def published(rule, data, stretches):
         'nearest': {p: post.nearest(p) for p in others},
         'ways': [[post.way(a, b) for b in towns[i + 1:]] for i, a in enumerate(towns)],
         'rest_stops': rest_stops(post),
+        'own_lines': own_lines(post),
     }
 
 

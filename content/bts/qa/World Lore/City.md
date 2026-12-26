@@ -187,3 +187,7 @@ From the author's answers saved word for word in `Legacy/Behind The Scenes/World
 ## Forway Palace's height and stairs (2026-12-26, M35)
 
 From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the palace is about triple the height of Sanbi's embassy, its stairs go up the middle in a square ("like a spiral shape. But with hard corners"), and hard corners are part of Forway's aesthetics. How many floors the palace has is not settled, so it isn't written. The same lines are in the raw notes, with their pointers.
+
+## Tribe #9 and the Half-Cruro Guest Hut (2026-12-26, Travel T18 and T20)
+
+From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Travel.md` (T18 and T20): the Guest Hut moves to the most prosperous "island" of Cruroland and is the Winga rest stop there, and the tribe on it, close to the Half-Cruro guild, maintains it. That this tribe is #9 is the AI's reading, noted for him to correct. The Great Cluster is a rest stop too. The same lines are in the raw notes, with their pointers.
