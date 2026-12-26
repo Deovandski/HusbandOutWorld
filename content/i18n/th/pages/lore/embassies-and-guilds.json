@@ -19,6 +19,10 @@
   "en": "Adventurers",
   "t": "นักผจญภัย"
  },
+ "0bae08add2bc": {
+  "en": "Administration, and the library, documentation and contract room",
+  "t": "ฝ่ายบริหาร และห้องสมุด เอกสาร และสัญญา"
+ },
  "0d4fb3c30205": {
   "en": "Any adventurer can be revived at any embassy if they choose. When taking a quest, they accept a deadline, after which a search party is sent to recover their body and try to finish the quest for them. If the body is found, they're revived, and Forway takes 50% of their profit on every other quest until the debt is repaid. If they die again before repaying it, they're forced to become Forway guards; if they flee, they become wanted criminals. Some people consider this effectively slavery.",
   "t": "นักผจญภัยคนใดก็ชุบชีวิตได้ที่สถานทูตใดก็ได้ถ้าเลือก เมื่อรับภารกิจ พวกเขายอมรับกำหนดเวลา หลังจากนั้นจะมีหน่วยค้นหาถูกส่งไปกู้ศพและพยายามทำภารกิจให้เสร็จแทน ถ้าพบศพ พวกเขาจะถูกชุบชีวิต และฟอร์เวย์จะหัก 50% ของกำไรจากทุกภารกิจหลังจากนั้นจนกว่าจะใช้หนี้หมด ถ้าพวกเขาตายอีกก่อนใช้หนี้หมด จะถูกบังคับให้เป็นทหารยามฟอร์เวย์ ถ้าหนี จะกลายเป็นอาชญากรที่ถูกตามจับ บางคนมองว่านี่คือการเป็นทาสดีๆ นี่เอง"
@@ -99,6 +103,10 @@
   "en": "Cargo Protection, Beast Hunt, Bounty Hunting, Bandit Traps, Training, Village Checker",
   "t": "คุ้มกันสินค้า ล่าสัตว์อสูร ล่าค่าหัว กับดักโจร การฝึก ผู้ตรวจหมู่บ้าน"
  },
+ "3899b87808e2": {
+  "en": "The floors above the first require a badge and a purpose, and certain floors are staff only. Someone without a badge yet is taken in by a guard to get one made.",
+  "t": "ชั้นที่อยู่เหนือชั้นหนึ่งต้องมีบัตรประจำตัวและมีธุระ และบางชั้นเข้าได้เฉพาะเจ้าหน้าที่ คนที่ยังไม่มีบัตรจะมีทหารยามพาเข้าไปทำบัตร"
+ },
  "3d2e183679d3": {
   "en": "Type 3: Kingdom Alert",
   "t": "ประเภท 3: การแจ้งเตือนระดับอาณาจักร"
@@ -110,6 +118,10 @@
  "406349649d33": {
   "en": "Soul Energy Assist, Fauna Hunting, Construction Assistance (in the wild, such as roads), Lighthouse Assistance, Road Maintenance Assistance",
   "t": "ผู้ช่วยพลังวิญญาณ ล่าสัตว์ ผู้ช่วยงานก่อสร้าง (ในป่า เช่น ถนน) ผู้ช่วยประภาคาร ผู้ช่วยซ่อมบำรุงถนน"
+ },
+ "46bf0981d049": {
+  "en": "Adventurer lounge and quest boards, where people come in to post quests. Anyone can enter this floor, and it is the only public one.",
+  "t": "ห้องรับรองนักผจญภัยและกระดานภารกิจ ที่ซึ่งผู้คนเข้ามาลงประกาศภารกิจ ใครก็เข้าชั้นนี้ได้ และเป็นชั้นเดียวที่เปิดให้คนทั่วไป"
  },
  "4b9871f50afd": {
   "en": "Some become loved, some become feared, and sometimes both, depending on who you ask, but either way, they all work towards that one goal.",
@@ -163,6 +175,10 @@
   "en": "<strong>Tier III, Aquamarine:</strong> Tackles more dangerous quests: wiping out bandit camps, dangerous beasts, Hifuna control. Highly sought-after bounty hunting. Requires Fundamental School, or passing a test.",
   "t": "<strong>ระดับ III อความารีน:</strong> รับภารกิจที่อันตรายกว่า: กวาดล้างค่ายโจร สัตว์อสูรอันตราย การควบคุมฮิฟูนา การล่าค่าหัวที่เป็นที่ต้องการสูง ต้องผ่านโรงเรียนพื้นฐาน หรือสอบผ่าน"
  },
+ "6ff6a3745fa5": {
+  "en": "Bank and badges",
+  "t": "ธนาคารและบัตรประจำตัว"
+ },
  "73dbf724d595": {
   "en": "Type 2: Local Warning",
   "t": "ประเภท 2: คำเตือนท้องถิ่น"
@@ -210,6 +226,10 @@
  "86c3c99b59c8": {
   "en": "Bandit Extermination, Personal Protection, Adventurer Hunter/Rescuer operations, Archeologist Assistance",
   "t": "กำจัดโจร คุ้มกันส่วนตัว ปฏิบัติการล่า/กู้ภัยนักผจญภัย ผู้ช่วยนักโบราณคดี"
+ },
+ "8a891788998e": {
+  "en": "To get your first one, go to the front of any Forway embassy, talk to a guard about paying for a badge, and show the money. The guard then takes you to get it created, blood withdrawal included: your blood is mixed with ground nari stone, and that mix goes into the badge. The embassy keeps at least two copies of every badge it creates, so when somebody brings in a contract to confirm its signature, the copy can prove who signed it. One of the copies is sent to the Black Castle in Forway, a massive repository of all badges.",
+  "t": "ถ้าจะทำบัตรใบแรก ให้ไปที่หน้าสถานทูตฟอร์เวย์แห่งไหนก็ได้ คุยกับทหารยามเรื่องจ่ายเงินทำบัตร แล้วแสดงเงินให้ดู จากนั้นทหารยามจะพาคุณไปทำบัตร รวมถึงการเจาะเลือดด้วย เลือดของคุณจะถูกผสมกับหินนาริบด แล้วส่วนผสมนั้นจะใส่ลงในบัตร สถานทูตเก็บสำเนาของบัตรทุกใบที่ทำไว้อย่างน้อยสองชุด ดังนั้นเมื่อมีคนนำสัญญามาตรวจสอบลายเซ็น สำเนานั้นก็พิสูจน์ได้ว่าใครเป็นคนเซ็น สำเนาชุดหนึ่งจะถูกส่งไปยังปราสาทดำในฟอร์เวย์ ซึ่งเป็นคลังเก็บบัตรทั้งหมดขนาดมหึมา"
  },
  "8b2e11244b43": {
   "en": "People with similar skills, trades or character band together to share ownership of their assets. Since people have no last names, a guild is also how an individual stands out.",
@@ -346,6 +366,10 @@
  "db8b50d0c9f5": {
   "en": "Has the Buhraies castle decided to spill a bunch of undead garbage once again? Has a Kingdom official been taken hostage? Do you have a lot of money and want something done quickly, or do you want everyone to know about it? Then this is what happens when you pay out of the ass for news. Alongside the quest board and shouting at Monnalow, the captain will immediately send a shoutout across the kingdom's main cities/villages to gather all available adventurers to assist with your request (if necessary) or just shout out the news as-is.",
   "t": "ปราสาทบูไรส์ตัดสินใจทะลักขยะซากศพเดินได้ออกมาอีกแล้วเหรอ? เจ้าหน้าที่อาณาจักรถูกจับเป็นตัวประกันหรือเปล่า? คุณมีเงินเยอะและอยากให้อะไรเสร็จเร็ว หรืออยากให้ทุกคนรู้ไหม? นี่คือสิ่งที่เกิดขึ้นเมื่อคุณจ่ายค่าข่าวแพงหูฉี่ นอกจากกระดานภารกิจและการตะโกนประกาศตอนมอนนาโลว์ กัปตันจะส่งประกาศไปทั่วเมือง/หมู่บ้านหลักของอาณาจักรทันทีเพื่อรวบรวมนักผจญภัยที่ว่างทั้งหมดมาช่วยตามคำขอของคุณ (ถ้าจำเป็น) หรือแค่ประกาศข่าวตามนั้น"
+ },
+ "dd993afe95fd": {
+  "en": "The general's room",
+  "t": "ห้องของนายพล"
  },
  "de7b6bfa71f6": {
   "en": "<strong>Family:</strong> \"relatives\" and \"family\" are well-known words, but last names don't exist; people use the guild in place of a family name.",

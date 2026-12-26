@@ -19,6 +19,10 @@
   "en": "Adventurers",
   "t": "साहसी"
  },
+ "0bae08add2bc": {
+  "en": "Administration, and the library, documentation and contract room",
+  "t": "प्रशासन, और पुस्तकालय, दस्तावेज़ व अनुबंध कक्ष"
+ },
  "0d4fb3c30205": {
   "en": "Any adventurer can be revived at any embassy if they choose. When taking a quest, they accept a deadline, after which a search party is sent to recover their body and try to finish the quest for them. If the body is found, they're revived, and Forway takes 50% of their profit on every other quest until the debt is repaid. If they die again before repaying it, they're forced to become Forway guards; if they flee, they become wanted criminals. Some people consider this effectively slavery.",
   "t": "कोई भी साहसी, अगर चाहे, किसी भी दूतावास में फिर से ज़िंदा किया जा सकता है। मिशन लेते वक़्त वे एक समय-सीमा मानते हैं, जिसके बाद उनका शरीर ढूँढने और उनके लिए मिशन पूरा करने की कोशिश को एक खोजी दल भेजा जाता है। अगर शरीर मिल जाए, तो उन्हें फिर से ज़िंदा किया जाता है, और क़र्ज़ चुकने तक फ़ॉरवे उनके हर दूसरे मिशन के मुनाफ़े का 50% लेता है। अगर वे चुकाने से पहले फिर मर जाएँ, तो उन्हें फ़ॉरवे का पहरेदार बनने पर मजबूर किया जाता है; अगर भाग जाएँ, तो वे वांछित अपराधी बन जाते हैं। कुछ लोग इसे असल में ग़ुलामी मानते हैं।"
@@ -99,6 +103,10 @@
   "en": "Cargo Protection, Beast Hunt, Bounty Hunting, Bandit Traps, Training, Village Checker",
   "t": "माल की हिफ़ाज़त, दरिंदों का शिकार, इनाम-शिकारी, डाकुओं के फंदे, प्रशिक्षण, गाँव की जाँच"
  },
+ "3899b87808e2": {
+  "en": "The floors above the first require a badge and a purpose, and certain floors are staff only. Someone without a badge yet is taken in by a guard to get one made.",
+  "t": "पहली से ऊपर की मंज़िलों के लिए बैज और कोई काम होना ज़रूरी है, और कुछ मंज़िलें सिर्फ़ कर्मचारियों के लिए हैं। जिसके पास अभी बैज नहीं है, उसे पहरेदार बैज बनवाने अंदर ले जाता है।"
+ },
  "3d2e183679d3": {
   "en": "Type 3: Kingdom Alert",
   "t": "प्रकार 3: राज्य चेतावनी"
@@ -110,6 +118,10 @@
  "406349649d33": {
   "en": "Soul Energy Assist, Fauna Hunting, Construction Assistance (in the wild, such as roads), Lighthouse Assistance, Road Maintenance Assistance",
   "t": "आत्मा-ऊर्जा सहायता, जीव-जंतुओं का शिकार, निर्माण में मदद (जंगल में, जैसे सड़कें), लाइटहाउस में मदद, सड़क-रखरखाव में मदद"
+ },
+ "46bf0981d049": {
+  "en": "Adventurer lounge and quest boards, where people come in to post quests. Anyone can enter this floor, and it is the only public one.",
+  "t": "साहसियों का लाउंज और मिशन-बोर्ड, जहाँ लोग मिशन लगाने आते हैं। इस मंज़िल पर कोई भी आ सकता है, और आम लोगों के लिए खुली यही अकेली मंज़िल है।"
  },
  "4b9871f50afd": {
   "en": "Some become loved, some become feared, and sometimes both, depending on who you ask, but either way, they all work towards that one goal.",
@@ -163,6 +175,10 @@
   "en": "<strong>Tier III, Aquamarine:</strong> Tackles more dangerous quests: wiping out bandit camps, dangerous beasts, Hifuna control. Highly sought-after bounty hunting. Requires Fundamental School, or passing a test.",
   "t": "<strong>स्तर III, एक्वामरीन:</strong> ज़्यादा ख़तरनाक मिशन लेते हैं: डाकुओं के डेरे मिटाना, ख़तरनाक दरिंदे, हिफ़ूना पर नियंत्रण। बेहद माँग वाली इनाम-शिकारी। बुनियादी स्कूल, या परीक्षा पास करना ज़रूरी।"
  },
+ "6ff6a3745fa5": {
+  "en": "Bank and badges",
+  "t": "बैंक और बैज"
+ },
  "73dbf724d595": {
   "en": "Type 2: Local Warning",
   "t": "प्रकार 2: स्थानीय चेतावनी"
@@ -210,6 +226,10 @@
  "86c3c99b59c8": {
   "en": "Bandit Extermination, Personal Protection, Adventurer Hunter/Rescuer operations, Archeologist Assistance",
   "t": "डाकुओं का सफ़ाया, निजी हिफ़ाज़त, साहसी-शिकारी/बचाव अभियान, पुरातत्वविद की मदद"
+ },
+ "8a891788998e": {
+  "en": "To get your first one, go to the front of any Forway embassy, talk to a guard about paying for a badge, and show the money. The guard then takes you to get it created, blood withdrawal included: your blood is mixed with ground nari stone, and that mix goes into the badge. The embassy keeps at least two copies of every badge it creates, so when somebody brings in a contract to confirm its signature, the copy can prove who signed it. One of the copies is sent to the Black Castle in Forway, a massive repository of all badges.",
+  "t": "अपना पहला बैज पाने के लिए, फ़ॉरवे के किसी भी दूतावास के सामने जाओ, पहरेदार से बैज के पैसे देने की बात करो, और पैसे दिखाओ। फिर पहरेदार तुम्हें उसे बनवाने ले जाता है, ख़ून निकालना भी इसमें शामिल है: तुम्हारा ख़ून पिसे नरी पत्थर के साथ मिलाया जाता है, और वही मिश्रण बैज में जाता है। दूतावास अपने बनाए हर बैज की कम से कम दो प्रतियाँ रखता है, ताकि जब कोई अनुबंध लेकर उसके हस्ताक्षर की पुष्टि कराने आए, तो प्रति से साबित हो सके कि हस्ताक्षर किसने किए। इनमें से एक प्रति फ़ॉरवे के काले क़िले भेजी जाती है, जो सारे बैजों का एक विशाल भंडार है।"
  },
  "8b2e11244b43": {
   "en": "People with similar skills, trades or character band together to share ownership of their assets. Since people have no last names, a guild is also how an individual stands out.",
@@ -346,6 +366,10 @@
  "db8b50d0c9f5": {
   "en": "Has the Buhraies castle decided to spill a bunch of undead garbage once again? Has a Kingdom official been taken hostage? Do you have a lot of money and want something done quickly, or do you want everyone to know about it? Then this is what happens when you pay out of the ass for news. Alongside the quest board and shouting at Monnalow, the captain will immediately send a shoutout across the kingdom's main cities/villages to gather all available adventurers to assist with your request (if necessary) or just shout out the news as-is.",
   "t": "क्या बुरेज़ के क़िले ने एक बार फिर ज़िंदा लाशों का ढेर उगलने का फ़ैसला किया? क्या राज्य का कोई अधिकारी बंधक बना लिया गया? क्या तुम्हारे पास बहुत पैसा है और तुम चाहते हो कि कोई काम जल्दी हो, या चाहते हो कि सबको पता चले? तो जब तुम किसी ख़बर के लिए आँख-नाक के दाम चुकाते हो तो यही होता है। मिशन-बोर्ड और मोनालो की घोषणा के अलावा, कप्तान फ़ौरन राज्य के बड़े शहरों/गाँवों में पुकार भेजेगा ताकि तुम्हारी माँग में मदद के लिए (ज़रूरत हो तो) सारे उपलब्ध साहसी जुटें, या बस ख़बर जैसी है वैसी सुना दी जाए।"
+ },
+ "dd993afe95fd": {
+  "en": "The general's room",
+  "t": "जनरल का कमरा"
  },
  "de7b6bfa71f6": {
   "en": "<strong>Family:</strong> \"relatives\" and \"family\" are well-known words, but last names don't exist; people use the guild in place of a family name.",

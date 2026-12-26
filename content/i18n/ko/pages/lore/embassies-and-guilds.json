@@ -19,6 +19,10 @@
   "en": "Adventurers",
   "t": "모험가"
  },
+ "0bae08add2bc": {
+  "en": "Administration, and the library, documentation and contract room",
+  "t": "행정, 그리고 도서·문서·계약실"
+ },
  "0d4fb3c30205": {
   "en": "Any adventurer can be revived at any embassy if they choose. When taking a quest, they accept a deadline, after which a search party is sent to recover their body and try to finish the quest for them. If the body is found, they're revived, and Forway takes 50% of their profit on every other quest until the debt is repaid. If they die again before repaying it, they're forced to become Forway guards; if they flee, they become wanted criminals. Some people consider this effectively slavery.",
   "t": "모험가는 원하면 어느 대사관에서든 부활할 수 있다. 의뢰를 받을 때 기한을 받아들이는데, 기한이 지나면 수색대가 파견되어 시신을 수습하고 대신 의뢰를 마치려 한다. 시신을 찾으면 부활시키고, 빚을 다 갚을 때까지 포웨이가 다른 모든 의뢰 수익의 50%를 가져간다. 갚기 전에 또 죽으면 강제로 포웨이 경비병이 되고, 달아나면 수배범이 된다. 이걸 사실상 노예제로 보는 사람도 있다."
@@ -99,6 +103,10 @@
   "en": "Cargo Protection, Beast Hunt, Bounty Hunting, Bandit Traps, Training, Village Checker",
   "t": "화물 경호, 마수 사냥, 현상금 사냥, 산적 덫, 훈련, 마을 점검"
  },
+ "3899b87808e2": {
+  "en": "The floors above the first require a badge and a purpose, and certain floors are staff only. Someone without a badge yet is taken in by a guard to get one made.",
+  "t": "1층보다 위로는 신분패와 용무가 있어야 하고, 어떤 층은 직원만 들어갈 수 있다. 아직 신분패가 없는 사람은 경비병이 안으로 데려가 만들게 해 준다."
+ },
  "3d2e183679d3": {
   "en": "Type 3: Kingdom Alert",
   "t": "유형 3: 왕국 경계령"
@@ -110,6 +118,10 @@
  "406349649d33": {
   "en": "Soul Energy Assist, Fauna Hunting, Construction Assistance (in the wild, such as roads), Lighthouse Assistance, Road Maintenance Assistance",
   "t": "영혼 에너지 지원, 동물 사냥, 건설 보조(도로처럼 야외에서), 등대 보조, 도로 정비 보조"
+ },
+ "46bf0981d049": {
+  "en": "Adventurer lounge and quest boards, where people come in to post quests. Anyone can enter this floor, and it is the only public one.",
+  "t": "모험가 라운지와 의뢰 게시판. 사람들이 의뢰를 붙이러 들어오는 곳. 이 층은 누구나 들어올 수 있으며, 일반에 공개된 유일한 층이다."
  },
  "4b9871f50afd": {
   "en": "Some become loved, some become feared, and sometimes both, depending on who you ask, but either way, they all work towards that one goal.",
@@ -163,6 +175,10 @@
   "en": "<strong>Tier III, Aquamarine:</strong> Tackles more dangerous quests: wiping out bandit camps, dangerous beasts, Hifuna control. Highly sought-after bounty hunting. Requires Fundamental School, or passing a test.",
   "t": "<strong>III등급, 아쿠아마린:</strong> 더 위험한 의뢰를 맡는다: 산적 소굴 소탕, 위험한 마수, 히푸나 통제. 현상금 사냥에서 인기가 높다. 기초 학교를 나오거나 시험을 통과해야 한다."
  },
+ "6ff6a3745fa5": {
+  "en": "Bank and badges",
+  "t": "은행과 신분패"
+ },
  "73dbf724d595": {
   "en": "Type 2: Local Warning",
   "t": "유형 2: 지역 경보"
@@ -210,6 +226,10 @@
  "86c3c99b59c8": {
   "en": "Bandit Extermination, Personal Protection, Adventurer Hunter/Rescuer operations, Archeologist Assistance",
   "t": "산적 소탕, 개인 경호, 모험가 추적/구조 작전, 고고학자 보조"
+ },
+ "8a891788998e": {
+  "en": "To get your first one, go to the front of any Forway embassy, talk to a guard about paying for a badge, and show the money. The guard then takes you to get it created, blood withdrawal included: your blood is mixed with ground nari stone, and that mix goes into the badge. The embassy keeps at least two copies of every badge it creates, so when somebody brings in a contract to confirm its signature, the copy can prove who signed it. One of the copies is sent to the Black Castle in Forway, a massive repository of all badges.",
+  "t": "첫 신분패를 받으려면, 아무 포웨이 대사관이나 그 앞으로 가서 경비병에게 돈을 내고 신분패를 만들고 싶다고 말한 뒤 돈을 보여 준다. 그러면 경비병이 만드는 곳으로 데려가는데, 피를 뽑는 것도 포함된다. 뽑은 피를 곱게 간 나리석과 섞고, 그것을 신분패에 넣는다. 대사관은 만든 신분패마다 사본을 적어도 둘씩 보관하므로, 누군가 서명을 확인하러 계약서를 들고 오면 그 사본으로 누가 서명했는지 증명할 수 있다. 사본 하나는 모든 신분패를 모아 둔 거대한 보관소인 포웨이의 검은 성으로 보낸다."
  },
  "8b2e11244b43": {
   "en": "People with similar skills, trades or character band together to share ownership of their assets. Since people have no last names, a guild is also how an individual stands out.",
@@ -346,6 +366,10 @@
  "db8b50d0c9f5": {
   "en": "Has the Buhraies castle decided to spill a bunch of undead garbage once again? Has a Kingdom official been taken hostage? Do you have a lot of money and want something done quickly, or do you want everyone to know about it? Then this is what happens when you pay out of the ass for news. Alongside the quest board and shouting at Monnalow, the captain will immediately send a shoutout across the kingdom's main cities/villages to gather all available adventurers to assist with your request (if necessary) or just shout out the news as-is.",
   "t": "부라이에스 성이 또다시 언데드 쓰레기를 잔뜩 쏟아 내기로 했나? 왕국 관리가 인질로 잡혔나? 돈이 많아서 뭔가를 빨리 해치우고 싶거나, 모두가 알게 하고 싶나? 그렇다면 이게 뉴스에 돈을 왕창 쏟아부을 때 일어나는 일이다. 의뢰 게시판과 몬나로의 발표와 함께, 대장은 즉시 왕국의 주요 도시와 마을 전체에 알림을 보내 모든 가능한 모험가를 모아 네 요청을 돕게 하거나(필요하다면), 그냥 뉴스를 있는 그대로 알린다."
+ },
+ "dd993afe95fd": {
+  "en": "The general's room",
+  "t": "장군의 방"
  },
  "de7b6bfa71f6": {
   "en": "<strong>Family:</strong> \"relatives\" and \"family\" are well-known words, but last names don't exist; people use the guild in place of a family name.",

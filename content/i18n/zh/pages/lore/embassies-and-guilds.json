@@ -19,6 +19,10 @@
   "en": "Adventurers",
   "t": "冒险者"
  },
+ "0bae08add2bc": {
+  "en": "Administration, and the library, documentation and contract room",
+  "t": "行政，以及图书、文献和合同室"
+ },
  "0d4fb3c30205": {
   "en": "Any adventurer can be revived at any embassy if they choose. When taking a quest, they accept a deadline, after which a search party is sent to recover their body and try to finish the quest for them. If the body is found, they're revived, and Forway takes 50% of their profit on every other quest until the debt is repaid. If they die again before repaying it, they're forced to become Forway guards; if they flee, they become wanted criminals. Some people consider this effectively slavery.",
   "t": "任何冒险者只要愿意，都可以在任何大使馆复活。接任务时，他们接受一个期限，期限过后会派出搜索队去找回他们的尸体，并试着替他们完成任务。如果找到了尸体，他们就会被复活，而福威会从他们之后每一个任务的利润中抽取 50%，直到还清债务。如果他们在还清之前又死了，就会被强制成为福威卫兵；如果他们逃跑，就会成为通缉犯。有些人认为这实际上就是奴役。"
@@ -99,6 +103,10 @@
   "en": "Cargo Protection, Beast Hunt, Bounty Hunting, Bandit Traps, Training, Village Checker",
   "t": "货物保护、魔兽狩猎、赏金猎人、强盗陷阱、训练、村庄巡查"
  },
+ "3899b87808e2": {
+  "en": "The floors above the first require a badge and a purpose, and certain floors are staff only. Someone without a badge yet is taken in by a guard to get one made.",
+  "t": "一楼以上的楼层需要身份牌和正当事由才能进入，有些楼层只限工作人员。还没有身份牌的人会由卫兵带进去办一块。"
+ },
  "3d2e183679d3": {
   "en": "Type 3: Kingdom Alert",
   "t": "类型 3：王国警报"
@@ -110,6 +118,10 @@
  "406349649d33": {
   "en": "Soul Energy Assist, Fauna Hunting, Construction Assistance (in the wild, such as roads), Lighthouse Assistance, Road Maintenance Assistance",
   "t": "灵魂能量协助、动物狩猎、建筑协助（在野外，比如道路）、灯塔协助、道路维护协助"
+ },
+ "46bf0981d049": {
+  "en": "Adventurer lounge and quest boards, where people come in to post quests. Anyone can enter this floor, and it is the only public one.",
+  "t": "冒险者休息室和任务板，人们进来发布任务的地方。任何人都可以进入这一层，这也是唯一对公众开放的一层。"
  },
  "4b9871f50afd": {
   "en": "Some become loved, some become feared, and sometimes both, depending on who you ask, but either way, they all work towards that one goal.",
@@ -163,6 +175,10 @@
   "en": "<strong>Tier III, Aquamarine:</strong> Tackles more dangerous quests: wiping out bandit camps, dangerous beasts, Hifuna control. Highly sought-after bounty hunting. Requires Fundamental School, or passing a test.",
   "t": "<strong>III 级，阿夸马林：</strong>承担更危险的任务：剿灭强盗营地、危险的魔兽、控制希富纳。非常抢手的赏金猎人。需要读过基础学校，或者通过考试。"
  },
+ "6ff6a3745fa5": {
+  "en": "Bank and badges",
+  "t": "银行和身份牌"
+ },
  "73dbf724d595": {
   "en": "Type 2: Local Warning",
   "t": "类型 2：地方警告"
@@ -210,6 +226,10 @@
  "86c3c99b59c8": {
   "en": "Bandit Extermination, Personal Protection, Adventurer Hunter/Rescuer operations, Archeologist Assistance",
   "t": "强盗清剿、个人保护、冒险者猎杀/救援行动、考古协助"
+ },
+ "8a891788998e": {
+  "en": "To get your first one, go to the front of any Forway embassy, talk to a guard about paying for a badge, and show the money. The guard then takes you to get it created, blood withdrawal included: your blood is mixed with ground nari stone, and that mix goes into the badge. The embassy keeps at least two copies of every badge it creates, so when somebody brings in a contract to confirm its signature, the copy can prove who signed it. One of the copies is sent to the Black Castle in Forway, a massive repository of all badges.",
+  "t": "想办你的第一块身份牌，就去任意一座福威大使馆的门前，跟卫兵说你要花钱办身份牌，并把钱拿出来给他看。然后卫兵会带你去制作，抽血也包括在内：你的血会和磨碎的纳里石混在一起，再把这混合物放进身份牌里。大使馆制作的每一块身份牌都至少留存两份副本，所以当有人拿着合同来确认签名时，副本就能证明是谁签的。其中一份副本会送到福威的黑城堡，那里是一座存放所有身份牌的巨大仓库。"
  },
  "8b2e11244b43": {
   "en": "People with similar skills, trades or character band together to share ownership of their assets. Since people have no last names, a guild is also how an individual stands out.",
@@ -346,6 +366,10 @@
  "db8b50d0c9f5": {
   "en": "Has the Buhraies castle decided to spill a bunch of undead garbage once again? Has a Kingdom official been taken hostage? Do you have a lot of money and want something done quickly, or do you want everyone to know about it? Then this is what happens when you pay out of the ass for news. Alongside the quest board and shouting at Monnalow, the captain will immediately send a shoutout across the kingdom's main cities/villages to gather all available adventurers to assist with your request (if necessary) or just shout out the news as-is.",
   "t": "布莱斯城堡又决定吐出一堆不死垃圾了？某位王国官员被劫持为人质了？你有很多钱，想尽快办成某件事，或者想让所有人都知道？那么这就是你为新闻花大价钱时会发生的事。除了任务板和在蒙纳洛日广播之外，队长还会立即向王国各主要城市和村庄发出通告，召集所有可用的冒险者来协助你的请求（如有必要），或者只是原原本本地广播这条新闻。"
+ },
+ "dd993afe95fd": {
+  "en": "The general's room",
+  "t": "将军的房间"
  },
  "de7b6bfa71f6": {
   "en": "<strong>Family:</strong> \"relatives\" and \"family\" are well-known words, but last names don't exist; people use the guild in place of a family name.",

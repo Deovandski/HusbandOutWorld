@@ -19,6 +19,10 @@
   "en": "Adventurers",
   "t": "Abenteurer"
  },
+ "0bae08add2bc": {
+  "en": "Administration, and the library, documentation and contract room",
+  "t": "Verwaltung sowie der Raum für Bibliothek, Dokumentation und Verträge"
+ },
  "0d4fb3c30205": {
   "en": "Any adventurer can be revived at any embassy if they choose. When taking a quest, they accept a deadline, after which a search party is sent to recover their body and try to finish the quest for them. If the body is found, they're revived, and Forway takes 50% of their profit on every other quest until the debt is repaid. If they die again before repaying it, they're forced to become Forway guards; if they flee, they become wanted criminals. Some people consider this effectively slavery.",
   "t": "Jeder Abenteurer kann sich auf Wunsch in jeder Botschaft wiederbeleben lassen. Bei der Annahme eines Auftrags akzeptiert er eine Frist, nach der ein Suchtrupp losgeschickt wird, um seine Leiche zu bergen und zu versuchen, den Auftrag für ihn abzuschließen. Wird die Leiche gefunden, wird er wiederbelebt, und Forway nimmt 50 % seines Gewinns aus jedem weiteren Auftrag, bis die Schuld beglichen ist. Stirbt er erneut, bevor er sie zurückgezahlt hat, wird er gezwungen, Wache von Forway zu werden; flieht er, wird er zum gesuchten Verbrecher. Manche halten das für faktische Sklaverei."
@@ -99,6 +103,10 @@
   "en": "Cargo Protection, Beast Hunt, Bounty Hunting, Bandit Traps, Training, Village Checker",
   "t": "Cargo Protection, Beast Hunt, Bounty Hunting, Bandit Traps, Training, Village Checker"
  },
+ "3899b87808e2": {
+  "en": "The floors above the first require a badge and a purpose, and certain floors are staff only. Someone without a badge yet is taken in by a guard to get one made.",
+  "t": "Für die Stockwerke über dem ersten braucht man einen Ausweis und einen Grund, und manche sind nur für das Personal. Wer noch keinen Ausweis hat, wird von einer Wache hineingebracht, um sich einen machen zu lassen."
+ },
  "3d2e183679d3": {
   "en": "Type 3: Kingdom Alert",
   "t": "Typ 3: Königreichsalarm"
@@ -110,6 +118,10 @@
  "406349649d33": {
   "en": "Soul Energy Assist, Fauna Hunting, Construction Assistance (in the wild, such as roads), Lighthouse Assistance, Road Maintenance Assistance",
   "t": "Soul Energy Assist, Fauna Hunting, Construction Assistance (in der Wildnis, etwa Straßen), Lighthouse Assistance, Road Maintenance Assistance"
+ },
+ "46bf0981d049": {
+  "en": "Adventurer lounge and quest boards, where people come in to post quests. Anyone can enter this floor, and it is the only public one.",
+  "t": "Abenteurer-Lounge und Auftragstafeln, wo Leute hereinkommen, um Aufträge zu veröffentlichen. Dieses Stockwerk darf jeder betreten, und es ist das einzige öffentliche."
  },
  "4b9871f50afd": {
   "en": "Some become loved, some become feared, and sometimes both, depending on who you ask, but either way, they all work towards that one goal.",
@@ -163,6 +175,10 @@
   "en": "<strong>Tier III, Aquamarine:</strong> Tackles more dangerous quests: wiping out bandit camps, dangerous beasts, Hifuna control. Highly sought-after bounty hunting. Requires Fundamental School, or passing a test.",
   "t": "<strong>Stufe III, Aquamarine:</strong> Übernimmt gefährlichere Aufträge: Banditenlager auslöschen, gefährliche Bestien, Kontrolle in Hifuna. Sehr begehrte Kopfgeldjagd. Erfordert die Grundschule oder das Bestehen eines Tests."
  },
+ "6ff6a3745fa5": {
+  "en": "Bank and badges",
+  "t": "Bank und Ausweise"
+ },
  "73dbf724d595": {
   "en": "Type 2: Local Warning",
   "t": "Typ 2: Lokale Warnung"
@@ -210,6 +226,10 @@
  "86c3c99b59c8": {
   "en": "Bandit Extermination, Personal Protection, Adventurer Hunter/Rescuer operations, Archeologist Assistance",
   "t": "Bandit Extermination, Personal Protection, Einsätze als Adventurer Hunter/Rescuer, Archeologist Assistance"
+ },
+ "8a891788998e": {
+  "en": "To get your first one, go to the front of any Forway embassy, talk to a guard about paying for a badge, and show the money. The guard then takes you to get it created, blood withdrawal included: your blood is mixed with ground nari stone, and that mix goes into the badge. The embassy keeps at least two copies of every badge it creates, so when somebody brings in a contract to confirm its signature, the copy can prove who signed it. One of the copies is sent to the Black Castle in Forway, a massive repository of all badges.",
+  "t": "Um deinen ersten zu bekommen, geh zum Eingang einer beliebigen Botschaft von Forway, sprich mit einer Wache darüber, dass du für einen Ausweis bezahlen willst, und zeig das Geld. Die Wache bringt dich dann dorthin, wo er gemacht wird, Blutabnahme inklusive: Dein Blut wird mit gemahlenem Nari-Stein vermischt, und diese Mischung kommt in den Ausweis. Die Botschaft behält von jedem Ausweis, den sie erstellt, mindestens zwei Kopien. Wenn also jemand einen Vertrag mitbringt, um die Unterschrift bestätigen zu lassen, kann die Kopie beweisen, wer ihn unterschrieben hat. Eine der Kopien geht ans Black Castle in Forway, ein riesiges Archiv aller Ausweise."
  },
  "8b2e11244b43": {
   "en": "People with similar skills, trades or character band together to share ownership of their assets. Since people have no last names, a guild is also how an individual stands out.",
@@ -346,6 +366,10 @@
  "db8b50d0c9f5": {
   "en": "Has the Buhraies castle decided to spill a bunch of undead garbage once again? Has a Kingdom official been taken hostage? Do you have a lot of money and want something done quickly, or do you want everyone to know about it? Then this is what happens when you pay out of the ass for news. Alongside the quest board and shouting at Monnalow, the captain will immediately send a shoutout across the kingdom's main cities/villages to gather all available adventurers to assist with your request (if necessary) or just shout out the news as-is.",
   "t": "Hat das Buhraies-Schloss mal wieder beschlossen, einen Haufen untoten Müll auszuspucken? Wurde ein Beamter eines Königreichs als Geisel genommen? Hast du viel Geld und willst, dass schnell etwas erledigt wird, oder willst du, dass alle davon erfahren? Dann passiert genau das, wenn du dich für Nachrichten dumm und dämlich zahlst. Neben dem Auftragsbrett und dem Ausrufen bei Monnalow schickt der Captain sofort einen Aufruf durch die wichtigsten Städte/Dörfer des Königreichs, um alle verfügbaren Abenteurer zu versammeln, die bei deinem Anliegen helfen (falls nötig), oder verkündet einfach die Nachricht, wie sie ist."
+ },
+ "dd993afe95fd": {
+  "en": "The general's room",
+  "t": "Das Zimmer des Generals"
  },
  "de7b6bfa71f6": {
   "en": "<strong>Family:</strong> \"relatives\" and \"family\" are well-known words, but last names don't exist; people use the guild in place of a family name.",
