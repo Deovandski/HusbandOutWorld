@@ -630,6 +630,8 @@
   * Rich people live in the city where a badge is required. Poor people live around where a badge is not required.  
   * The badge line is the middle one of Forway's three ring roads. (See World Lore Q&A › World Map, M32.)  
   * Badges are checked at the badge line, in the outskirts of the city. Somebody who has no badge and wants one presents themselves at the badge check there, and the guards guide them to get it done. (See World Lore Q&A › World Map, M35.)  
+* **Districts**  
+  * Forway Central, Forway North, Forway NorthEast, Forway South, Forway SouthEast, Forway SouthWest and Forway West are districts of Forway. Forway Central is everything inside the badge line. (See World Lore Q&A › World Map, M39.)  
 * **Royalty/Politics**  
   * The central command between all kingdoms and cities. Security is tightened to show the power of Forway leaders, especially when it comes time for the Prosperity Treaty \#6 meeting  
 * **Relationship/Threats**  
