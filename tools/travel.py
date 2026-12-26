@@ -251,6 +251,8 @@ def build(b, m, data, levels):
     os.makedirs(os.path.join(b.out, 'data'), exist_ok=True)
     with open(os.path.join(b.out, 'data', 'travel.json'), 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
+    import winga_mail
+    winga_mail.write(b.out, rules, data)   # /data/winga-mail.json: the days a letter takes (T13)
     from world_map import absolute
     base = m.CFG['base_url']
     html = travel_planner_html('travel', 'world-map', '/data/travel.json', lore_link='/lore/economy/?mode=bts#cat-travel',

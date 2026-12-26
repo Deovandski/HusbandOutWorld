@@ -397,6 +397,7 @@
       * Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too. (See World Lore Q&A › Factions and Danger Types, H2 and H3.)  
       * Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues. (See World Lore Q&A › Factions and Danger Types, H3.)  
       * Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too. (See World Lore Q&A › Factions and Danger Types, D4, D6 and H3.)  
+    * **Through the years**: the Hash bands and the dangers of nature are basically constant since 0 A.G. The bandit threat level does change over time. (See World Lore Q&A › Factions and Danger Types, D8.)  
 
 * ## **Points Of Interests**
 

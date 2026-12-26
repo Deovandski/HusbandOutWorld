@@ -41,6 +41,7 @@ The layers' data is in `content/world-map.json` (`factions` and `danger`); the W
 | D5 | Fuhrair's beasts | Applied |
 | D6 | Cruros keep the beasts down | Applied |
 | D7 | Every other level, as drawn | Applied |
+| D8 | Which levels change with the years | Applied |
 | R1 | Triangle to Endlessfog by Sandwich | Applied |
 | H1 | Hash replaces Beasts | Applied |
 | H2 | Land takes its nearest water's band; Tolerideme's cliffs | Applied |
@@ -316,6 +317,17 @@ Flatland, Old Fuhrair and Fuhrair fall inside the Gandew desert's outline.
 ## D7. Every other level, as drawn
 
 Every other ruling on a level was drawn on a screenshot of the proposal page. Each is on GitHub issue #426, word for word, with the circles and areas it changed, from 2026-12-19 17:01 to 19:01 (UTC). The levels in `content/world-map.json` are the result.
+
+---
+
+## D8. Which levels change with the years
+
+Asking for the danger levels to go on Vraki Atlas's timeline, for every game to use.
+
+**Deovandski** (2026-12-26, word for word)
+> And some of that information is static and we should pin it to the timeline as well. Hash bands, nature is basically constant since A.G of 0. Bandit threat level does change over time.
+
+Written into Land › Water Regions, under Hash bands. The levels in `content/world-map.json` and `content/zones.json` are those of 1039 A.G. The bandits of the other years are in Vraki Atlas (`danger/`), worked out from the factions' history. They are proposals until Deovandski rules on them, so they are not in the World Lore.
 
 ---
 

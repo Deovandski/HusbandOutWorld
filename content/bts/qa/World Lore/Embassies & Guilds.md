@@ -96,3 +96,9 @@ From the author's answer saved word for word in `Legacy/Behind The Scenes/World 
 ## The embassy's stairs (2026-12-26, M35)
 
 From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the stairs go up the middle of every embassy in a square, a spiral with hard corners. The only stairs of an embassy in the novels (Vol 3, Chapter IV, subchapter 1) have no shape written. The same line is in the raw notes, with its pointer.
+
+## How long Winga mail takes (2026-12-26, Travel T13)
+
+From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (Q15) and `Travel.md` (T13): two road circles a day, never less than a day, and a crosscheck with Forway always goes there and back. The Winga courier section gets one line on it.
+
+**Discrepancy fixed:** Banking said that money taken out of Forway is ready "about two days later", at any embassy (P10, 2026-12-10). Two days later (2026-12-12, Q15) the author ruled that a crosscheck always flies to Forway and back, which is 6 days in Sanbi. The later ruling wins, so the line now says so. The same lines are in the raw notes, with their pointers.
