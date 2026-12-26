@@ -1,0 +1,166 @@
+{
+ "0d8513614612": {
+  "en": "citizens",
+  "t": "市民"
+ },
+ "148ba2d23619": {
+  "en": "Nobody",
+  "t": "没有人"
+ },
+ "1956ec7fa206": {
+  "en": "<strong>Sanbi Castle</strong> follows Deovandski's own floor plans. Its rooms were laid out together with Sinoi the Fisherman, the first game that needed them.",
+  "t": "<strong>桑比城堡</strong>依照 Deovandski 自己的平面图。它的房间是和第一款需要它们的游戏 Sinoi the Fisherman 一起布置的。"
+ },
+ "1cebfe741052": {
+  "en": "An embassy in pixel art, cut open to show its seven floors: the hall with its desks at the bottom, libraries and offices above it, Wingas near the top, and one stairwell up the middle.",
+  "t": "像素画的大使馆剖面图，露出它的七层：底层是有办事台的大厅，上面是图书馆和办公室，靠近顶部是温加，中间一座楼梯井贯穿上下。"
+ },
+ "222b3e11200d": {
+  "en": "danger",
+  "t": "危险"
+ },
+ "37b366de348a": {
+  "en": "Whoever has a Forway badge",
+  "t": "持有福威身份牌的人"
+ },
+ "3cad1f8ec031": {
+  "en": "Two views are joined by a door. A door has a spot in each view and an id that never changes. A program checks two rules each time:",
+  "t": "两个视图由一扇门连接。门在每个视图里都有一个位置，还有一个永不改变的 id。程序每次都会检查两条规则："
+ },
+ "3d8de9539caf": {
+  "en": "<strong>Sundeath</strong> has two main tunnels, not the web of them that a first draft had.",
+  "t": "<strong>桑德斯</strong>有两条主隧道，而不是初稿里那种蛛网般的隧道。"
+ },
+ "3f4bd29fecf4": {
+  "en": "Every door leads to a view that exists.",
+  "t": "每扇门都通向一个存在的视图。"
+ },
+ "411a7b89f008": {
+  "en": "A game that doesn't know a kind of view yet leaves it out, together with the doors that lead to it. So new insides can be added before every game can show them.",
+  "t": "如果一款游戏还不认识某种视图，就把它连同通向它的门一起略过。这样，在每款游戏都能展示之前，就可以先加入新的内部。"
+ },
+ "41c78aaf03bd": {
+  "en": "Who may pass",
+  "t": "谁可以通过"
+ },
+ "5064ad71899d": {
+  "en": "\"We will build the pipeline to allow travel everywhere, but only certain people can go certain places\" (Deovandski, 2026-12-25).",
+  "t": "“我们会建好流程，让人能去任何地方，但有些地方只有某些人能去”（Deovandski，2026-12-25）。"
+ },
+ "530b3d84647e": {
+  "en": "Its floors came from asking. The World Lore had a question mark for two of them, and Deovandski filled both in. Forway's own embassy is the lowest floors of its palace, so those two drawings share the code that draws a floor, and a change to one is a change to the other.",
+  "t": "它的楼层是问出来的。世界观对其中两层打了问号，Deovandski 把两层都补上了。福威自己的大使馆就是它宫殿最低的几层，所以这两张图共用绘制楼层的代码，改了一个就等于改了另一个。"
+ },
+ "57e0e3b550b6": {
+  "en": "The Atlas says what is true about a door. It never says what a game does about it.",
+  "t": "Atlas 说明关于一扇门的事实。它从不规定游戏该拿它怎么办。"
+ },
+ "61c9b2b17db7": {
+  "en": "public",
+  "t": "公开"
+ },
+ "631cd0a15f8c": {
+  "en": "People who work there",
+  "t": "在那里工作的人"
+ },
+ "64ffe8c5adc3": {
+  "en": "Learning a building by drawing it",
+  "t": "通过绘制来认识一栋建筑"
+ },
+ "6b9c986f1c5d": {
+  "en": "Who may go where",
+  "t": "谁可以去哪里"
+ },
+ "6ccb4b7c39a6": {
+  "en": "staff",
+  "t": "员工"
+ },
+ "780b908b4994": {
+  "en": "<strong>The palace</strong> has to be three times as tall as an embassy. Its stairs go up the middle, \"like a spiral shape. But with hard corners\".",
+  "t": "<strong>宫殿</strong>必须是大使馆的三倍高。它的楼梯沿中央往上，“像螺旋的形状。但有硬拐角”。"
+ },
+ "7b3e7b60cae3": {
+  "en": "Each of these was wrong at first, and each was found by looking at a picture. A drawing is a good way to ask a question.",
+  "t": "这些一开始都是错的，而每一个错都是看着图发现的。画图是提问的好方法。"
+ },
+ "800caaa315d1": {
+  "en": "Every door has its other side, so there is always a way back.",
+  "t": "每扇门都有另一面，所以总有回去的路。"
+ },
+ "83e6b6fbbd7b": {
+  "en": "Many towns have an embassy, and the lore says they are built alike. So there is one view that all of them share. Whoever walks out of it comes back to the town they came from. A new embassy costs one line.",
+  "t": "许多城镇都有大使馆，而世界观说它们的构造都一样。所以它们全都共用一个视图。从里面走出来的人，会回到自己来的那座城镇。新增一座大使馆只要一行。"
+ },
+ "9328842ce111": {
+  "en": "In one game a guard may turn the player away at a staff door. In another, a thief may get through it. Both are right about the door.",
+  "t": "在一款游戏里，守卫可能把玩家挡在员工门外。在另一款里，小偷可能溜进去。对这扇门来说，两者都对。"
+ },
+ "9b5641a96c41": {
+  "en": "Anyone",
+  "t": "任何人"
+ },
+ "9b7a896c3bf4": {
+  "en": "Anyone who is brave enough",
+  "t": "任何有胆量的人"
+ },
+ "a1c3a796a6ec": {
+  "en": "Whoever is invited",
+  "t": "受邀请的人"
+ },
+ "a1ff008cf906": {
+  "en": "People of that town",
+  "t": "那座城镇的人"
+ },
+ "a3818a1a6983": {
+  "en": "Doors",
+  "t": "门"
+ },
+ "adac3846b477": {
+  "en": "badge",
+  "t": "身份牌"
+ },
+ "b8f533ac0ebe": {
+  "en": "There are 30 second views. Nineteen are lighthouses, because every lighthouse on the map got one. The others are the inside of Gandew, the outside of Sundeath, an embassy, Forway's palace, and seven views of Sanbi Castle.",
+  "t": "一共有 30 个第二视图。十九个是灯塔，因为地图上的每座灯塔都有一个。其余的是甘杜的内部、桑德斯的外部、一座大使馆、福威的宫殿，以及桑比城堡的七个视图。"
+ },
+ "b97e6041c777": {
+  "en": "← Towns from above",
+  "t": "← 从空中看城镇"
+ },
+ "c78ec793bb2d": {
+  "en": "One embassy for every town",
+  "t": "所有城镇共用一座大使馆"
+ },
+ "cd831f48d918": {
+  "en": "The idea came with the first mountain city: \"I think we need to actually propose two views\" (Deovandski, 2026-12-24). One from the outside, and then one from the inside. It grew from there into a stack: the world map, the town, the building, the floor, and back.",
+  "t": "这个想法是随着第一座山中城市来的：“我觉得我们其实需要提出两个视图”（Deovandski，2026-12-24）。一个从外面看，一个从里面看。由此发展成了一叠视图：世界地图、城镇、建筑、楼层，再返回。"
+ },
+ "d46d6401fe07": {
+  "en": "Going inside · #HusbandOutWorld",
+  "t": "走进里面 · #HusbandOutWorld"
+ },
+ "d7db4e88922b": {
+  "en": "<strong>Gandew</strong> has its elevators in the middle of the mountain, and stairs scattered around \"like a shopping mall\".",
+  "t": "<strong>甘杜</strong>的升降机在山的中央，楼梯散布在四周，“像购物中心一样”。"
+ },
+ "e688520a1703": {
+  "en": "Places that never stay the same →",
+  "t": "永远在变的地方 →"
+ },
+ "e8d0636f775f": {
+  "en": "Where the desks stand on those floors is settled: \"make sure this is set in stone as to where things are at\" (Deovandski, 2026-12-26). The games open their menus at these spots, so a desk that moved would take a menu with it.",
+  "t": "这些楼层上办事台的位置已经定下来了：“务必把东西的位置定死”（Deovandski，2026-12-26）。游戏在这些位置打开菜单，所以办事台要是挪了，菜单也会跟着挪。"
+ },
+ "ea88fbaa99b7": {
+  "en": "closed",
+  "t": "关闭"
+ },
+ "f8122851dbc0": {
+  "en": "guests",
+  "t": "客人"
+ },
+ "f9a03b0de842": {
+  "en": "One place, several views",
+  "t": "一个地方，多个视图"
+ }
+}

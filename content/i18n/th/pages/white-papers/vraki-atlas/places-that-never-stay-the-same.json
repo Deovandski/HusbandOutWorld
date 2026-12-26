@@ -1,0 +1,162 @@
+{
+ "051001d0fc06": {
+  "en": "<strong>Always.</strong> A version that breaks it isn't this castle.",
+  "t": "<strong>เสมอ</strong> เวอร์ชันที่ฝ่าฝืนไม่ใช่ปราสาทหลังนี้"
+ },
+ "074b1f31cc7e": {
+  "en": "The rooms there are, and who may be in them",
+  "t": "มีห้องอะไรบ้าง และใครอยู่ในนั้นได้"
+ },
+ "08276c4a201b": {
+  "en": "The first idea was a dungeon builder in the Atlas that every game would use. Then Deovandski drew the line somewhere else: the Atlas is the boundary, \"Rather than just fully implementing a gamified version of it\". Games are made in different engines, and a shared dungeon would make them all play alike.",
+  "t": "ไอเดียแรกคือโปรแกรมสร้างดันเจียนใน Atlas ให้ทุกเกมใช้ แล้ว Deovandski ก็ขีดเส้นไว้ที่อื่น: Atlas คือขอบเขต “แทนที่จะแค่ทำเวอร์ชันที่เป็นเกมของมันขึ้นมาทั้งหมด” เกมต่างๆ สร้างด้วยเอนจินคนละตัว และดันเจียนที่ใช้ร่วมกันจะทำให้ทุกเกมเล่นเหมือนกันหมด"
+ },
+ "0f01ed56a1e3": {
+  "en": "Example",
+  "t": "ตัวอย่าง"
+ },
+ "1467e329764b": {
+  "en": "Places that never stay the same · #HusbandOutWorld",
+  "t": "ที่ที่ไม่เคยเหมือนเดิม · #HusbandOutWorld"
+ },
+ "1d0899932e00": {
+  "en": "The daily mood",
+  "t": "อารมณ์ประจำวัน"
+ },
+ "1f207bb143eb": {
+  "en": "Kinds",
+  "t": "ชนิด"
+ },
+ "1f8c2a29fc99": {
+  "en": "<strong>Usually.</strong> A game may break it, if it says why.",
+  "t": "<strong>โดยปกติ</strong> เกมฝ่าฝืนได้ ถ้าบอกว่าเพราะอะไร"
+ },
+ "3264eb1f3aa9": {
+  "en": "A second sheet describes a cave system whose tunnels are dug anew all the time. Its facts are behind the website's spoiler switch, so they aren't told here. What it proved is that the format holds for something that isn't a building at all: its steps are days of walking instead of rooms, and nothing else about the sheet had to change.",
+  "t": "เอกสารฉบับที่สองอธิบายระบบถ้ำที่อุโมงค์ถูกขุดใหม่อยู่ตลอดเวลา ข้อเท็จจริงของมันอยู่หลังสวิตช์สปอยล์ของเว็บไซต์ จึงไม่ได้เล่าที่นี่ สิ่งที่มันพิสูจน์คือรูปแบบนี้ใช้ได้กับสิ่งที่ไม่ใช่อาคารเลย: ขั้นของมันคือจำนวนวันที่เดินแทนที่จะเป็นห้อง และไม่มีอะไรอื่นในเอกสารที่ต้องเปลี่ยน"
+ },
+ "36dcd0b419d3": {
+  "en": "Limits that a program can check",
+  "t": "ข้อจำกัดที่โปรแกรมตรวจได้"
+ },
+ "3f5c94e235b8": {
+  "en": "What they share is a sheet of facts. It has five parts:",
+  "t": "สิ่งที่ใช้ร่วมกันคือเอกสารข้อเท็จจริงหนึ่งแผ่น มีห้าส่วน:"
+ },
+ "3f608edda13b": {
+  "en": "What every version has to keep",
+  "t": "สิ่งที่ทุกเวอร์ชันต้องรักษาไว้"
+ },
+ "4c72ff6804e2": {
+  "en": "← Going inside",
+  "t": "← เข้าไปข้างใน"
+ },
+ "4d1860c505be": {
+  "en": "What it says",
+  "t": "มันบอกอะไร"
+ },
+ "60c9f9798970": {
+  "en": "What doesn't stay the same, and how often",
+  "t": "อะไรไม่เหมือนเดิม และบ่อยแค่ไหน"
+ },
+ "61a0ae3b849d": {
+  "en": "Limits",
+  "t": "ข้อจำกัด"
+ },
+ "64fded866e05": {
+  "en": "A fact sheet",
+  "t": "เอกสารข้อเท็จจริง"
+ },
+ "69983dc281af": {
+  "en": "A castle that can't be drawn",
+  "t": "ปราสาทที่วาดไม่ได้"
+ },
+ "722b9c5d7388": {
+  "en": "What each game decides",
+  "t": "สิ่งที่แต่ละเกมตัดสินเอง"
+ },
+ "751083c2d815": {
+  "en": "It is alive and moody",
+  "t": "มันมีชีวิตและอารมณ์แปรปรวน"
+ },
+ "75f527181b57": {
+  "en": "Free",
+  "t": "อิสระ"
+ },
+ "76a298e169f0": {
+  "en": "What is true about the place",
+  "t": "อะไรเป็นจริงเกี่ยวกับสถานที่"
+ },
+ "88be9d62d71b": {
+  "en": "Part",
+  "t": "ส่วน"
+ },
+ "89b4d5345453": {
+  "en": "\"More enemies the moodier it gets\" is easy to say. For a program, it has to become a question with an answer: make some twenty days in each mood, count the enemies in each, and compare the averages. Twenty days, because on one day chance can turn it around.",
+  "t": "“ยิ่งอารมณ์แปรปรวนยิ่งมีศัตรูมาก” พูดง่าย แต่สำหรับโปรแกรม มันต้องกลายเป็นคำถามที่มีคำตอบ: สร้างราวยี่สิบวันในแต่ละอารมณ์ นับศัตรูในแต่ละวัน แล้วเทียบค่าเฉลี่ย ที่ต้องยี่สิบวันก็เพราะในวันเดียว ความบังเอิญอาจพลิกผลได้"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "การเปลี่ยนแปลง"
+ },
+ "90645b9147bc": {
+  "en": "A check that never complains proves nothing. So for every limit there is an example that breaks that limit and only that one, next to one example that keeps them all. If a game writes its own version of the check, it can try it on these: the good one must pass, and every broken one must be caught.",
+  "t": "ตัวตรวจที่ไม่เคยบ่นไม่ได้พิสูจน์อะไร ดังนั้นข้อจำกัดทุกข้อจึงมีตัวอย่างที่ฝ่าฝืนข้อนั้นข้อเดียว คู่กับตัวอย่างหนึ่งที่รักษาทุกข้อ ถ้าเกมไหนเขียนตัวตรวจของตัวเอง ก็ลองกับตัวอย่างเหล่านี้ได้: ตัวอย่างที่ดีต้องผ่าน และตัวอย่างที่ฝ่าฝืนทุกตัวต้องถูกจับได้"
+ },
+ "aeff1bc997e9": {
+  "en": "Facts",
+  "t": "ข้อเท็จจริง"
+ },
+ "b44e3256f72e": {
+  "en": "Each fact says whose word it is (chapter 01). Each limit names the fact it comes from, so nobody has to wonder why it's there.",
+  "t": "ข้อเท็จจริงแต่ละข้อบอกว่าเป็นคำของใคร (บทที่ 01) ข้อจำกัดแต่ละข้อระบุข้อเท็จจริงที่มันมาจาก จึงไม่มีใครต้องสงสัยว่ามันมีอยู่ทำไม"
+ },
+ "b703bb2bf908": {
+  "en": "The castle is alive and moody, and huge, and in ruins. Deovandski's idea for it \"came from playing and watching stuff about Castlevania, But also the dungeons of Skyrim\" (2026-12-25): many kinds of rooms that shift over time, for science, for storage, for dining and for worse. Asked how often they change, the answer was \"Every day\".",
+  "t": "ปราสาทมีชีวิตและอารมณ์แปรปรวน ใหญ่โต และพังทลาย ไอเดียของ Deovandski “มาจากการเล่นและดูอะไรเกี่ยวกับ Castlevania แต่ก็มีดันเจียนของ Skyrim ด้วย” (2026-12-25): ห้องหลายแบบที่ขยับเปลี่ยนไปตามเวลา สำหรับวิทยาศาสตร์ สำหรับเก็บของ สำหรับกินอาหาร และสำหรับเรื่องที่แย่กว่านั้น เมื่อถามว่าเปลี่ยนบ่อยแค่ไหน คำตอบคือ “ทุกวัน”"
+ },
+ "b894d3faea52": {
+  "en": "The rooms, every day",
+  "t": "ห้องต่างๆ ทุกวัน"
+ },
+ "bd9272ab0e8c": {
+  "en": "A second sheet",
+  "t": "เอกสารฉบับที่สอง"
+ },
+ "d62fde062390": {
+  "en": "So every limit has a test, and they are of two kinds:",
+  "t": "ข้อจำกัดทุกข้อจึงมีการทดสอบ และมีสองแบบ:"
+ },
+ "d78d4731bcea": {
+  "en": "The shape, the size, the look",
+  "t": "รูปทรง ขนาด หน้าตา"
+ },
+ "d930f40427bf": {
+  "en": "Seven centuries of factions →",
+  "t": "เจ็ดศตวรรษของกลุ่มต่างๆ →"
+ },
+ "db4dd094aff6": {
+  "en": "Rooms of one group stay together, as a wing",
+  "t": "ห้องของกลุ่มเดียวกันอยู่ด้วยกันเป็นปีกหนึ่ง"
+ },
+ "e04995407e01": {
+  "en": "How to test the test",
+  "t": "จะทดสอบตัวทดสอบอย่างไร"
+ },
+ "e05ed041b949": {
+  "en": "decided, 2026-12-25, with some limits proposed",
+  "t": "ตัดสินแล้ว 2026-12-25 โดยข้อจำกัดบางข้อยังเป็นข้อเสนอ"
+ },
+ "e45dec5e4958": {
+  "en": "On average, a worse mood means more enemies",
+  "t": "โดยเฉลี่ยแล้ว อารมณ์ยิ่งแย่ยิ่งมีศัตรูมาก"
+ },
+ "eed769bfb1da": {
+  "en": "The castle's mood of the day is the same for everyone who asks, on the website and in every game, because it's worked out from the date. Nothing is stored and nobody has to be told. It's a small thing that was built first as a sign on the website, and it became the pattern for the weather (chapter 11).",
+  "t": "อารมณ์ของปราสาทในวันนั้นเหมือนกันสำหรับทุกคนที่ถาม ทั้งบนเว็บไซต์และในทุกเกม เพราะมันคำนวณจากวันที่ ไม่มีอะไรต้องเก็บและไม่ต้องบอกใคร มันเป็นสิ่งเล็กๆ ที่สร้างขึ้นก่อนเป็นป้ายบนเว็บไซต์ แล้วกลายเป็นต้นแบบของเรื่องอากาศ (บทที่ 11)"
+ },
+ "f0065ef59ee7": {
+  "en": "A game writes down what it made, in one simple shape, and the check says which limits hold. It doesn't look at the game's code, and it doesn't care which engine the game uses.",
+  "t": "เกมจะเขียนสิ่งที่มันสร้างออกมาในรูปแบบเรียบง่ายแบบเดียว แล้วตัวตรวจจะบอกว่าข้อจำกัดไหนผ่าน มันไม่ดูโค้ดของเกม และไม่สนว่าเกมใช้เอนจินอะไร"
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "022624c0f29c": {
+  "en": "proposed",
+  "t": "提案"
+ },
+ "04dfdc1cc00a": {
+  "en": "The official map, the zones and the travel rules, as data that every game reads",
+  "t": "正式な地図、ゾーン、旅のルール。すべてのゲームが読むデータとして"
+ },
+ "0bcb68133843": {
+  "en": "<strong>Ids never change, names may.</strong> Everything that points at a place points at its id. So Deovandski can rename a forest without breaking a game.",
+  "t": "<strong>IDは決して変わらない。名前は変わってもよい。</strong>場所を指すものは、すべてそのIDを指します。だからDeovandskiは、ゲームを壊さずに森の名前を変えられます。"
+ },
+ "17322929f63b": {
+  "en": "What is being worked out: town layouts, faction history, people, trade, fact sheets, and the tools to look at them",
+  "t": "いま詰めているもの：町のレイアウト、勢力の歴史、人々、交易、ファクトシート、そしてそれらを見るためのツール"
+ },
+ "243220b47239": {
+  "en": "HusbandOutWorld",
+  "t": "HusbandOutWorld"
+ },
+ "24b2b02fc0a4": {
+  "en": "Deovandski, 2026-12-25",
+  "t": "Deovandski、2026-12-25"
+ },
+ "25316455bc24": {
+  "en": "One world, many games · #HusbandOutWorld",
+  "t": "1つの世界、たくさんのゲーム · #HusbandOutWorld"
+ },
+ "2a5ee69df556": {
+  "en": "Claude suggested it. It waits",
+  "t": "Claudeが提案した。待っている状態"
+ },
+ "426c00d50801": {
+  "en": "Deovandski decided it, on a day that is noted",
+  "t": "Deovandskiが決めた。その日付も記す"
+ },
+ "44363ccb8230": {
+  "en": "Word",
+  "t": "言葉"
+ },
+ "46a244c6baa3": {
+  "en": "decided, 2026-12-24 to 2026-12-26",
+  "t": "決定、2026-12-24から2026-12-26まで"
+ },
+ "46bd8e0a88e2": {
+  "en": "A town that is redrawn on Monday is in the games without anybody typing anything twice.",
+  "t": "月曜日に描き直された町は、誰も何かを2度入力することなく、ゲームに入ります。"
+ },
+ "4b7860512bcc": {
+  "en": "Deovandski asked for a tool that \"lets me interact with the word map, place points, change things, etc., and then generate a JSON file that I'll drop for you to make it official\" (2026-12-24). That was the map editor. Within two days it had also become the answer to a bigger question: what must be the same everywhere, and what may each game decide?",
+  "t": "Deovandskiが求めたのは、「世界地図を操作して、点を置いたり、いろいろ変えたりできて、それからJSONファイルを作ってくれるもの。それを渡すから、正式なものにしてほしい」（2026-12-24）というツールでした。それが地図エディターです。2日のうちに、それはもっと大きな問いの答えにもなっていました。何がどこでも同じでなければならず、何を各ゲームが決めてよいのか。"
+ },
+ "4de72a5eb000": {
+  "en": "HusbandOutWorld looks for new work in the Atlas several times a day, and keeps one pull request open with whatever it finds.",
+  "t": "HusbandOutWorldは1日に数回、Atlasに新しい仕事がないかを見て、見つけたものをまとめたプルリクエストを1つ開いておきます。"
+ },
+ "534246a8bf5b": {
+  "en": "<strong>The first press selects, and only what is selected can be dragged.</strong> Moving around the map must never move a village by accident.",
+  "t": "<strong>1回目に押すと選択され、選択したものだけをドラッグできる。</strong>地図を動き回っていて、うっかり村を動かしてしまうことがあってはなりません。"
+ },
+ "53b84689ac13": {
+  "en": "The change goes to its home as a pull request. Deovandski reads it and merges it.",
+  "t": "変更はプルリクエストとして、その家へ送られます。Deovandskiが読んでマージします。"
+ },
+ "56367c7cbdaa": {
+  "en": "A fact has one home. Everybody else copies it when they build, and nobody edits the copy. That is the rule that keeps the rest standing.",
+  "t": "事実の家は1つです。ほかは皆、ビルドするときにそれをコピーし、コピーは誰も編集しません。残りのすべてを支えているのは、このルールです。"
+ },
+ "5b0660aa24be": {
+  "en": "The novels and the World Lore",
+  "t": "小説と世界観"
+ },
+ "5fc6810dd81c": {
+  "en": "The novels came first, then the World Lore, then the map. After that came Sinoi the Fisherman, a Dungeons &amp; Dragons campaign and The Lenders of Vraki. Each of them needs to know where a village is, how long a road takes and who lives at the end of it. When each one works that out alone, they drift apart: a town moves in one and stays put in another.",
+  "t": "最初に小説、次に世界観、それから地図ができました。その後に、Sinoi the Fisherman、Dungeons &amp; Dragonsのキャンペーン、The Lenders of Vrakiが来ました。どれも、村がどこにあり、道にどれだけかかり、その先に誰が住んでいるかを知る必要があります。それぞれが自分だけで決めると、だんだんずれていきます。町が、あるゲームでは動き、別のゲームではそのままになるのです。"
+ },
+ "60b194d83641": {
+  "en": "<strong>No game's code is shared.</strong> The Atlas gives data that any engine can read. A few small programs exist in more than one language, and come with worked examples, so each can be tested against the others.",
+  "t": "<strong>どのゲームのコードも共有しない。</strong>Atlasが渡すのは、どのエンジンでも読めるデータです。いくつかの小さなプログラムは複数の言語で書かれていて、解答付きの例が付いているので、互いに照らし合わせてテストできます。"
+ },
+ "6180960e2c7a": {
+  "en": "written",
+  "t": "書かれている"
+ },
+ "6621cb0fd6ad": {
+  "en": "What is true in the story. Always wins",
+  "t": "物語の中で真実であること。常に優先されます"
+ },
+ "791236e2aa2a": {
+  "en": "What it keeps",
+  "t": "持っているもの"
+ },
+ "83ea5de96cb8": {
+  "en": "Deovandski moves something in the editor and saves a file. The file holds only the changes, and says which version of the map they were made on, so it still fits when the map has moved on since.",
+  "t": "Deovandskiがエディターで何かを動かし、ファイルを保存します。ファイルには変更だけが入っていて、地図のどの版に対する変更かも書いてあるので、その後に地図が進んでいてもちゃんと合います。"
+ },
+ "89867c0e444e": {
+  "en": "The lore already says it. The line names the source",
+  "t": "すでに設定に書かれている。行に出典を示す"
+ },
+ "8d13901ee844": {
+  "en": "The town layouts use two more exact words for what comes from a drawing: <em>drawn</em> is on Deovandski's own maps, and <em>stated</em> is in the lore's text.",
+  "t": "町のレイアウトでは、絵から来たものに、もっと正確な言葉を2つ使います。<em>描かれている</em>はDeovandski自身の地図にあるもの、<em>記述あり</em>は設定の文章にあるものです。"
+ },
+ "91db15ff8969": {
+  "en": "A program reads the file and says what it would change, and where two changes clash. Nothing is written yet.",
+  "t": "プログラムがファイルを読み、何が変わるか、2つの変更がどこでぶつかるかを伝えます。まだ何も書き込まれません。"
+ },
+ "9f49bf388f76": {
+  "en": "Who keeps what",
+  "t": "誰が何を持つか"
+ },
+ "b01ad59b7b5e": {
+  "en": "Saying whose word it is",
+  "t": "誰の言葉かを言う"
+ },
+ "b01e66972ead": {
+  "en": "Small rules that turned out to matter",
+  "t": "大事だとわかった小さなルール"
+ },
+ "bc481c9618d0": {
+  "en": "Much of the work is filling gaps. The World Lore may say that a town has a market and not where it stands. A program can suggest a spot, but a suggestion must never pass for lore. So every line of every list says whose word it is:",
+  "t": "仕事の多くは、すき間を埋めることです。世界観は、町に市場があると言っても、どこにあるかは言わないことがあります。プログラムは場所を提案できますが、提案が設定として通ってしまうことは決してあってはなりません。だから、どの一覧のどの行も、それが誰の言葉かを示しています。"
+ },
+ "c0ff8dfc8548": {
+  "en": "How it plays: its rules, its numbers, its look",
+  "t": "どう遊ぶか：ルール、数字、見た目"
+ },
+ "ce406d828c6b": {
+  "en": "So the Atlas doesn't hold a game. It holds truths and limits. Deovandski put it another way the same day: \"it's more like helping build the system for other games to tap into\".",
+  "t": "つまり、Atlasの中にゲームはありません。あるのは真実と制限です。Deovandskiは同じ日に別の言い方もしました。「むしろ、ほかのゲームが使えるシステムを作る手伝いをする、みたいな感じ」"
+ },
+ "ced2ec30f12e": {
+  "en": "Each game",
+  "t": "各ゲーム"
+ },
+ "d724e36aabd3": {
+  "en": "A suggestion that was turned down stays on the list, marked as such. Otherwise somebody would suggest it again a month later.",
+  "t": "却下された提案も、そう記したうえで一覧に残ります。そうしないと、1か月後に誰かがまた提案してしまうからです。"
+ },
+ "e45bba6f9b2a": {
+  "en": "ruled",
+  "t": "裁定"
+ },
+ "e56c272a600a": {
+  "en": "One set of borders →",
+  "t": "1組の境界 →"
+ },
+ "e5ab65cf23aa": {
+  "en": "The games take it from there the next time they are built.",
+  "t": "ゲームは、次にビルドされるときにそこから受け取ります。"
+ },
+ "f0c18662c469": {
+  "en": "<strong>Skip what you don't know.</strong> A game that meets a new kind of thing leaves it out instead of stopping. That way the Atlas can grow before every game has caught up.",
+  "t": "<strong>知らないものは飛ばす。</strong>ゲームは新しい種類のものに出会っても、止まらずにそれを省きます。そうすれば、すべてのゲームが追いつく前にAtlasは成長できます。"
+ },
+ "f6d9b4df6e5c": {
+  "en": "Why an Atlas",
+  "t": "なぜAtlasなのか"
+ },
+ "f82a7b0f5eb9": {
+  "en": "How a change travels",
+  "t": "変更の伝わり方"
+ },
+ "fe478d62d6d1": {
+  "en": "with the [Vraki] Atlas being the boundary, the truths, etc., determining the mechanics, so to speak. Rather than just fully implementing a gamified version of it",
+  "t": "[Vraki] Atlasが境界であり、真実とかであって、いわば仕組みを決めるもの。ゲーム化したものを丸ごと実装するんじゃなくてね"
+ }
+}

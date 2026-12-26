@@ -1,0 +1,170 @@
+{
+ "022624c0f29c": {
+  "en": "proposed",
+  "t": "提议"
+ },
+ "04dfdc1cc00a": {
+  "en": "The official map, the zones and the travel rules, as data that every game reads",
+  "t": "正式的地图、分区和旅行规则，以数据的形式供每款游戏读取"
+ },
+ "0bcb68133843": {
+  "en": "<strong>Ids never change, names may.</strong> Everything that points at a place points at its id. So Deovandski can rename a forest without breaking a game.",
+  "t": "<strong>id 永不改变，名字可以。</strong>指向某个地方的一切，指向的都是它的 id。所以 Deovandski 可以给一片森林改名而不弄坏任何游戏。"
+ },
+ "17322929f63b": {
+  "en": "What is being worked out: town layouts, faction history, people, trade, fact sheets, and the tools to look at them",
+  "t": "正在理清的东西：城镇布局、派系历史、人口、贸易、事实清单，以及查看它们的工具"
+ },
+ "243220b47239": {
+  "en": "HusbandOutWorld",
+  "t": "HusbandOutWorld"
+ },
+ "24b2b02fc0a4": {
+  "en": "Deovandski, 2026-12-25",
+  "t": "Deovandski，2026-12-25"
+ },
+ "25316455bc24": {
+  "en": "One world, many games · #HusbandOutWorld",
+  "t": "一个世界，许多游戏 · #HusbandOutWorld"
+ },
+ "2a5ee69df556": {
+  "en": "Claude suggested it. It waits",
+  "t": "由 Claude 建议。正在等待"
+ },
+ "426c00d50801": {
+  "en": "Deovandski decided it, on a day that is noted",
+  "t": "由 Deovandski 决定，并注明日期"
+ },
+ "44363ccb8230": {
+  "en": "Word",
+  "t": "用词"
+ },
+ "46a244c6baa3": {
+  "en": "decided, 2026-12-24 to 2026-12-26",
+  "t": "已决定，2026-12-24 至 2026-12-26"
+ },
+ "46bd8e0a88e2": {
+  "en": "A town that is redrawn on Monday is in the games without anybody typing anything twice.",
+  "t": "星期一重画的城镇就进了游戏，没有人需要把任何东西输入两遍。"
+ },
+ "4b7860512bcc": {
+  "en": "Deovandski asked for a tool that \"lets me interact with the word map, place points, change things, etc., and then generate a JSON file that I'll drop for you to make it official\" (2026-12-24). That was the map editor. Within two days it had also become the answer to a bigger question: what must be the same everywhere, and what may each game decide?",
+  "t": "Deovandski 想要一个工具，“让我能操作世界地图，放置点、改东西等等，然后生成一个 JSON 文件，我把它丢给你，由你把它变成正式的”（2026-12-24）。那就是地图编辑器。不到两天，它也成了一个更大问题的答案：什么必须处处一致，什么可以由各款游戏决定？"
+ },
+ "4de72a5eb000": {
+  "en": "HusbandOutWorld looks for new work in the Atlas several times a day, and keeps one pull request open with whatever it finds.",
+  "t": "HusbandOutWorld 每天几次到 Atlas 里查看有没有新成果，并保持一个拉取请求开着，把找到的东西放进去。"
+ },
+ "534246a8bf5b": {
+  "en": "<strong>The first press selects, and only what is selected can be dragged.</strong> Moving around the map must never move a village by accident.",
+  "t": "<strong>第一次按下是选中，只有选中的东西才能拖动。</strong>在地图上移动时，绝不能不小心挪走一个村庄。"
+ },
+ "53b84689ac13": {
+  "en": "The change goes to its home as a pull request. Deovandski reads it and merges it.",
+  "t": "改动以拉取请求的形式去到它的家。Deovandski 阅读并合并它。"
+ },
+ "56367c7cbdaa": {
+  "en": "A fact has one home. Everybody else copies it when they build, and nobody edits the copy. That is the rule that keeps the rest standing.",
+  "t": "一个事实只有一个家。其他人都在构建时复制它，没有人去编辑副本。其余的一切都靠这条规则撑着。"
+ },
+ "5b0660aa24be": {
+  "en": "The novels and the World Lore",
+  "t": "小说和世界观"
+ },
+ "5fc6810dd81c": {
+  "en": "The novels came first, then the World Lore, then the map. After that came Sinoi the Fisherman, a Dungeons &amp; Dragons campaign and The Lenders of Vraki. Each of them needs to know where a village is, how long a road takes and who lives at the end of it. When each one works that out alone, they drift apart: a town moves in one and stays put in another.",
+  "t": "先有小说，然后是世界观，再然后是地图。之后又有了 Sinoi the Fisherman、一场 Dungeons &amp; Dragons 战役和 The Lenders of Vraki。它们每一个都需要知道村庄在哪里、一条路要走多久、路的尽头住着谁。如果各自去算，就会渐渐走散：一座城镇在一处挪了位置，在另一处却原地不动。"
+ },
+ "60b194d83641": {
+  "en": "<strong>No game's code is shared.</strong> The Atlas gives data that any engine can read. A few small programs exist in more than one language, and come with worked examples, so each can be tested against the others.",
+  "t": "<strong>不共用任何游戏的代码。</strong>Atlas 提供任何引擎都能读取的数据。有几个小程序存在于不止一种语言中，并附有算好的例子，这样它们就能互相对照测试。"
+ },
+ "6180960e2c7a": {
+  "en": "written",
+  "t": "已写明"
+ },
+ "6621cb0fd6ad": {
+  "en": "What is true in the story. Always wins",
+  "t": "故事里的真相。永远以它为准"
+ },
+ "791236e2aa2a": {
+  "en": "What it keeps",
+  "t": "它保存什么"
+ },
+ "83ea5de96cb8": {
+  "en": "Deovandski moves something in the editor and saves a file. The file holds only the changes, and says which version of the map they were made on, so it still fits when the map has moved on since.",
+  "t": "Deovandski 在编辑器里移动某样东西并保存一个文件。文件里只有改动，并写明是基于哪个版本的地图做的，所以即使地图后来又变了，它仍然对得上。"
+ },
+ "89867c0e444e": {
+  "en": "The lore already says it. The line names the source",
+  "t": "设定里已经说过。这一行会注明出处"
+ },
+ "8d13901ee844": {
+  "en": "The town layouts use two more exact words for what comes from a drawing: <em>drawn</em> is on Deovandski's own maps, and <em>stated</em> is in the lore's text.",
+  "t": "城镇布局对来自图画的内容用了两个更精确的词：<em>绘制</em>指在 Deovandski 自己的地图上，<em>有明文</em>指在世界观的文字里。"
+ },
+ "91db15ff8969": {
+  "en": "A program reads the file and says what it would change, and where two changes clash. Nothing is written yet.",
+  "t": "程序读取文件，说出它会改变什么，以及哪两处改动互相冲突。这时还什么都没写入。"
+ },
+ "9f49bf388f76": {
+  "en": "Who keeps what",
+  "t": "谁保存什么"
+ },
+ "b01ad59b7b5e": {
+  "en": "Saying whose word it is",
+  "t": "写明是谁说的"
+ },
+ "b01e66972ead": {
+  "en": "Small rules that turned out to matter",
+  "t": "后来发现很重要的小规则"
+ },
+ "bc481c9618d0": {
+  "en": "Much of the work is filling gaps. The World Lore may say that a town has a market and not where it stands. A program can suggest a spot, but a suggestion must never pass for lore. So every line of every list says whose word it is:",
+  "t": "很多工作是在填补空白。世界观可能说一座城镇有集市，却没说它在哪里。程序可以建议一个位置，但建议绝不能冒充设定。所以每份列表的每一行都写明是谁说的："
+ },
+ "c0ff8dfc8548": {
+  "en": "How it plays: its rules, its numbers, its look",
+  "t": "它怎么玩：规则、数字、外观"
+ },
+ "ce406d828c6b": {
+  "en": "So the Atlas doesn't hold a game. It holds truths and limits. Deovandski put it another way the same day: \"it's more like helping build the system for other games to tap into\".",
+  "t": "所以 Atlas 里没有游戏。它保存的是真相和限制。同一天 Deovandski 换了一种说法：“它更像是帮忙搭建一个系统，让其他游戏来接入”。"
+ },
+ "ced2ec30f12e": {
+  "en": "Each game",
+  "t": "各款游戏"
+ },
+ "d724e36aabd3": {
+  "en": "A suggestion that was turned down stays on the list, marked as such. Otherwise somebody would suggest it again a month later.",
+  "t": "被否决的建议仍留在列表上，并标明已被否决。不然一个月后又会有人提出来。"
+ },
+ "e45bba6f9b2a": {
+  "en": "ruled",
+  "t": "已裁定"
+ },
+ "e56c272a600a": {
+  "en": "One set of borders →",
+  "t": "一套边界 →"
+ },
+ "e5ab65cf23aa": {
+  "en": "The games take it from there the next time they are built.",
+  "t": "各款游戏在下次构建时从那里取用。"
+ },
+ "f0c18662c469": {
+  "en": "<strong>Skip what you don't know.</strong> A game that meets a new kind of thing leaves it out instead of stopping. That way the Atlas can grow before every game has caught up.",
+  "t": "<strong>不认识的就跳过。</strong>游戏遇到一种新东西时，会略过它，而不是停下来。这样 Atlas 就能先成长，不必等每款游戏都跟上。"
+ },
+ "f6d9b4df6e5c": {
+  "en": "Why an Atlas",
+  "t": "为什么要有 Atlas"
+ },
+ "f82a7b0f5eb9": {
+  "en": "How a change travels",
+  "t": "一处改动如何传播"
+ },
+ "fe478d62d6d1": {
+  "en": "with the [Vraki] Atlas being the boundary, the truths, etc., determining the mechanics, so to speak. Rather than just fully implementing a gamified version of it",
+  "t": "让 [Vraki] Atlas 作为边界、真相等等，可以说是由它来决定机制。而不是直接完整地做出它的一个游戏化版本"
+ }
+}

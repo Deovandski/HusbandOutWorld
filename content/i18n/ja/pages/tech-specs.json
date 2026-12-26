@@ -71,6 +71,14 @@
   "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
   "t": "<code translate=\"no\">h</code> は週の番号の決まった32ビットのハッシュを0から1に縮めたものです。同じ手順がビルドと看板のスクリプトの両方にあり、<a href=\"/data/castle-mood.json\">castle-mood.json</a> には計算例つきで載っているので、ゲームでも同じ気分を表示できます。"
  },
+ "0d29627fb6a3": {
+  "en": "For anybody who wants to read",
+  "t": "読みたい人なら誰にでも"
+ },
+ "0d2f1e87a1ba": {
+  "en": "The author asked for all the research to be put on a page of its own, over time.",
+  "t": "作者は、すべての調査を時間をかけて専用のページに載せるよう求めました。"
+ },
  "0d8a7046c8d3": {
   "en": "Store",
   "t": "保存場所"
@@ -259,6 +267,10 @@
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "複数の場所に表示されるものはすべて一つの出典から来ていて、二度貼り付けられることはありません：小説、設定、用語集、検索、Markdown のコピー、翻訳は、どれも同じファイルから作られます。"
  },
+ "326728b7f64b": {
+  "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. It follows the roads and the coast, never the open ocean, and the desert only by the Sunpathing Towers. The build works out the days, the ways and the nearest embassies and publishes them, so a game only looks them up.",
+  "t": "ウィンガは1日に道のサークルを2つ飛ぶので、手紙にかかる日数は旅人の半分です。大使館の間だけを飛び、それ以外の場所への手紙は最寄りの大使館で待ちます。道と海岸に沿って飛び、外海は決して越えず、砂漠ではサンパシングの塔だけを頼りに進みます。ビルドが日数と経路と最寄りの大使館を割り出して公開するので、ゲームはそれを参照するだけです。"
+ },
  "33c93b0fe80c": {
   "en": "so a mood builds and lingers for a few days",
   "t": "だから気分は数日かけて高まり、尾を引く"
@@ -270,6 +282,10 @@
  "35f49dcfbfb2": {
   "en": "Sent",
   "t": "送信するもの"
+ },
+ "37220bac0037": {
+  "en": "Research for a tool or a game",
+  "t": "ツールやゲームのための調査"
  },
  "38c6bedb5bd6": {
   "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
@@ -338,6 +354,10 @@
  "3ff98aa64ca7": {
   "en": "The build",
   "t": "ビルド"
+ },
+ "40b7317e164d": {
+  "en": "The paper's copy",
+  "t": "文書のコピー"
  },
  "43229584fd73": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
@@ -443,6 +463,10 @@
   "en": "builds its own version inside the limits",
   "t": "制限の中で独自のバージョンを作る"
  },
+ "59238b3b8008": {
+  "en": "Vraki Atlas's <code translate=\"no\">docs/white-paper/</code> folder",
+  "t": "Vraki Atlasの<code translate=\"no\">docs/white-paper/</code>フォルダー"
+ },
  "592405ccd13f": {
   "en": "an hour and a half each",
   "t": "それぞれ1時間半"
@@ -454,6 +478,10 @@
  "5a86edfbc079": {
   "en": "as the build writes it",
   "t": "ビルドが書き出したまま"
+ },
+ "5addcf33b5c8": {
+  "en": "Each chapter opens with its status: decided by the author, or proposed, which waits for the author. A paper is never a source of lore, so the files for AI readers keep the papers apart from the World Lore and say so.",
+  "t": "各章は状態から始まります。作者が決めたものか、提案、つまり作者を待っているものかです。文書が設定の出典になることは決してないため、AIの読者向けのファイルでは、文書を世界観と分けて置き、そのことも書いています。"
  },
  "5b75ee62a416": {
   "en": "Who reads it?",
@@ -566,6 +594,10 @@
  "68ae74171b6e": {
   "en": "Vraki Atlas draws the view",
   "t": "Vraki Atlas がビューを描く"
+ },
+ "69218e26c8b3": {
+  "en": "Vraki Atlas works out what several games need to agree on, and its white paper keeps the research. The website shows every chapter. The papers of Sinoi the Fisherman and The Lenders of Vraki are in their own repositories, and the page links to them.",
+  "t": "Vraki Atlasは、複数のゲームが一致していなければならないことを決め、そのホワイトペーパーが調査を残します。サイトにはすべての章が載っています。Sinoi the FishermanとThe Lenders of Vrakiの文書はそれぞれのリポジトリにあり、このページからリンクしています。"
  },
  "6a29f08e06f5": {
   "en": "Saves",
@@ -695,6 +727,14 @@
   "en": "English never waits",
   "t": "英語は待たない"
  },
+ "8459eede4995": {
+  "en": "a page for each chapter",
+  "t": "章ごとに1ページ"
+ },
+ "84850b40197c": {
+  "en": "The other papers are only linked",
+  "t": "ほかの文書はリンクだけ"
+ },
  "848baab5ffa1": {
   "en": "A saved text copy",
   "t": "保存されたテキスト版"
@@ -790,6 +830,10 @@
  "946abb5c5eaf": {
   "en": "from the map file",
   "t": "地図ファイルから"
+ },
+ "9534e96f5531": {
+  "en": "A chapter changes in the same pull request as the thing it describes, so the two stay in step. We worked this reason out ourselves.",
+  "t": "章は、それが説明するものと同じプルリクエストの中で変わるので、両者はずれません。この理由は私たちが考えたものです。"
  },
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
@@ -931,6 +975,10 @@
   "en": "Code",
   "t": "コード"
  },
+ "ae8c8672b083": {
+  "en": "They are long, one of them has spoilers, and every page here is translated into every language of the website. We worked this reason out ourselves.",
+  "t": "どれも長く、1つにはネタバレがあり、ここのページはすべてサイトの全言語に翻訳されるからです。この理由は私たちが考えたものです。"
+ },
  "af2cb037b897": {
   "en": "The form",
   "t": "フォーム"
@@ -975,6 +1023,10 @@
   "en": "Its travel map",
   "t": "その旅の地図"
  },
+ "b9187af0f9a4": {
+  "en": "a chapter for each subject, changed together with the thing it describes",
+  "t": "テーマごとに1章。説明している対象と一緒に変わります"
+ },
  "ba2214a2a655": {
   "en": "From here to there, with the days and the cost",
   "t": "ここからそこまで、日数と費用つき"
@@ -982,6 +1034,10 @@
  "ba43fa6f3ce8": {
   "en": "Search and plain-text copies",
   "t": "検索とプレーンテキスト版"
+ },
+ "ba483411bc74": {
+  "en": "what was asked, tried and chosen, and why",
+  "t": "何を問い、何を試し、何を選んだか、そしてその理由"
  },
  "bae7d5be7082": {
   "en": "Status",
@@ -1026,6 +1082,10 @@
  "c0c779970ce7": {
   "en": "<code translate=\"no\">content/world-map.json</code>, never copied",
   "t": "<code translate=\"no\">content/world-map.json</code>。コピーは決して作りません"
+ },
+ "c0f8f90f72e1": {
+  "en": "From research to a page anybody can read",
+  "t": "調査から、誰でも読めるページへ"
  },
  "c1e1753cc8d4": {
   "en": "the source",
@@ -1179,6 +1239,10 @@
   "en": "<code translate=\"no\">/data/badge-maker/</code>: the pictures and the letters' outlines",
   "t": "<code translate=\"no\">/data/badge-maker/</code>：画像と文字の輪郭"
  },
+ "dc24291f7434": {
+  "en": "<a href=\"/white-papers/\">White Papers</a>, linked from The Writers' Room",
+  "t": "<a href=\"/white-papers/\">White Papers</a>。作家の部屋からリンクしています"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "動き"
@@ -1222,6 +1286,10 @@
  "e19e268f267b": {
   "en": "Online first, text copies offline",
   "t": "まずオンライン、オフラインではテキスト版"
+ },
+ "e1bf70b231fd": {
+  "en": "Written where the work happens",
+  "t": "仕事が行われる場所で書く"
  },
  "e1ce7804b181": {
   "en": "Never invented",
@@ -1271,6 +1339,10 @@
   "en": "PNG, JPG, WebP, SVG, or a PDF to print",
   "t": "PNG、JPG、WebP、SVG、または印刷用PDF"
  },
+ "ec3c585aef13": {
+  "en": "The White Papers",
+  "t": "White Papers"
+ },
  "ecc00cc35db9": {
   "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
   "t": "古いブログの <code translate=\"no\">Legacy/Public/</code> と、ウェブサイト用の説明がある全項目"
@@ -1302,6 +1374,10 @@
  "f010a59eb667": {
   "en": "What stays on your device",
   "t": "あなたの端末に残るもの"
+ },
+ "f0cf78ba1f63": {
+  "en": "Vraki Atlas writes it down",
+  "t": "Vraki Atlasが書き留める"
  },
  "f1292378312f": {
   "en": "by the author",
@@ -1335,6 +1411,10 @@
   "en": "Your browser's local storage",
   "t": "あなたのブラウザーのローカルストレージ"
  },
+ "f59a4e4f91fa": {
+  "en": "<code translate=\"no\">content/white-papers/vraki-atlas/</code>, a copy nobody edits here, and <code translate=\"no\">content/white-papers.json</code>, the list of papers",
+  "t": "<code translate=\"no\">content/white-papers/vraki-atlas/</code>（ここでは誰も編集しないコピー）と<code translate=\"no\">content/white-papers.json</code>（文書の一覧）"
+ },
  "f6b4863031e0": {
   "en": "The switch at the top",
   "t": "上部のスイッチ"
@@ -1350,6 +1430,10 @@
  "fae0ac4a63da": {
   "en": "fares, ways to travel, nights, food and crossing fees",
   "t": "運賃、旅の手段、宿泊、食費、渡り賃"
+ },
+ "fb06270f7c21": {
+  "en": "Page",
+  "t": "ページ"
  },
  "fba134d21b5d": {
   "en": "The trip's lane moves only while the map is on screen, and holds still when the device asks for less motion",

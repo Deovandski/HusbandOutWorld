@@ -1,0 +1,126 @@
+{
+ "03b34e8afed0": {
+  "en": "The rules",
+  "t": "Die Regeln"
+ },
+ "1245c6147118": {
+  "en": "<strong>History is a value with a date.</strong> The ground stays, and what is true about it changes with the years.",
+  "t": "<strong>Geschichte ist ein Wert mit einem Datum.</strong> Der Boden bleibt, und was über ihn wahr ist, ändert sich mit den Jahren."
+ },
+ "13bfa04dfdd6": {
+  "en": "Ten large regions were split, because their two ends differ too much to share one answer. Three pairs were joined, each a piece of land and the water in it. One highland, Endlessboil, became a zone of its own. The pieces have working names, and Deovandski changes them in the editor: \"Have the names also be editable on vraki-atlas for me to tweak as needed.\"",
+  "t": "Zehn große Regionen wurden geteilt, weil ihre beiden Enden zu verschieden sind, um sich eine Antwort zu teilen. Drei Paare wurden zusammengelegt, jeweils ein Stück Land und das Wasser darin. Ein Hochland, Endlessboil, wurde zu einer eigenen Zone. Die Stücke haben Arbeitsnamen, und Deovandski ändert sie im Editor: „Mach die Namen auf vraki-atlas auch bearbeitbar, damit ich sie nach Bedarf anpassen kann.“"
+ },
+ "13fc61da34c4": {
+  "en": "About a tenth of the land lay in two regions at once.",
+  "t": "Etwa ein Zehntel des Landes lag in zwei Regionen gleichzeitig."
+ },
+ "182e2eb72d8d": {
+  "en": "Zones",
+  "t": "Zonen"
+ },
+ "19d72473b0da": {
+  "en": "<strong>A zone's id never changes,</strong> even when its name does.",
+  "t": "<strong>Die ID einer Zone ändert sich nie,</strong> auch wenn ihr Name es tut."
+ },
+ "27379ee34e1d": {
+  "en": "One set of borders · #HusbandOutWorld",
+  "t": "Ein einziger Satz Grenzen · #HusbandOutWorld"
+ },
+ "29d7ff4996e2": {
+  "en": "Deovandski asked for one zoning under everything: \"That way, we establish the zoning and all the structural for fauna, beasts, factions, hash, and everything else on top of the same universal zoning\" (2026-12-24).",
+  "t": "Deovandski wünschte sich eine einzige Zoneneinteilung unter allem: „So legen wir die Zonen und die ganze Struktur für Fauna, Bestien, Fraktionen, Hash und alles andere auf derselben universellen Zoneneinteilung fest“ (2026-12-24)."
+ },
+ "2a51571a1c57": {
+  "en": "There are 53 zones, in 39 named regions.",
+  "t": "Es gibt 53 Zonen in 39 benannten Regionen."
+ },
+ "3a877e8359d6": {
+  "en": "← One world, many games",
+  "t": "← Eine Welt, viele Spiele"
+ },
+ "3ef80d91d46f": {
+  "en": "A program checks the first two every time the website is built. It says which corner is wrong and between which zones.",
+  "t": "Ein Programm prüft die ersten beiden jedes Mal, wenn die Website gebaut wird. Es sagt, welche Ecke falsch ist und zwischen welchen Zonen."
+ },
+ "3f2d7aafef38": {
+  "en": "<strong>Neighbours share their border.</strong> It's one line, not two lines that happen to touch. Moving a corner in the editor moves it for both.",
+  "t": "<strong>Nachbarn teilen sich ihre Grenze.</strong> Es ist eine Linie, nicht zwei Linien, die sich zufällig berühren. Eine Ecke im Editor zu verschieben, verschiebt sie für beide."
+ },
+ "419179656c02": {
+  "en": "<strong>Every spot of the map is in exactly one zone.</strong> No gaps, no overlaps.",
+  "t": "<strong>Jede Stelle der Karte liegt in genau einer Zone.</strong> Keine Lücken, keine Überschneidungen."
+ },
+ "4e5c25fb4f51": {
+  "en": "A change to a coast had to be made again in every layer, and one was always missed.",
+  "t": "Eine Änderung an einer Küste musste in jeder Ebene noch einmal gemacht werden, und eine wurde immer vergessen."
+ },
+ "65063eb878e8": {
+  "en": "Open land",
+  "t": "Offenes Land"
+ },
+ "76aecde4aa22": {
+  "en": "Before proposing anything, every outline was laid over every other one, and the overlaps and gaps were counted. That gave a list of places where two layers disagreed, and each one needed a reason to go one way. Where the Nari Mountains and a forest claimed the same ground, for example, the mountains won.",
+  "t": "Bevor irgendetwas vorgeschlagen wurde, wurde jeder Umriss über jeden anderen gelegt, und die Überschneidungen und Lücken wurden gezählt. Das ergab eine Liste von Stellen, an denen zwei Ebenen sich widersprachen, und jede brauchte einen Grund, in eine Richtung zu gehen. Wo die Nari-Berge und ein Wald denselben Boden beanspruchten, haben zum Beispiel die Berge gewonnen."
+ },
+ "789316dbf472": {
+  "en": "What it changed",
+  "t": "Was es verändert hat"
+ },
+ "79fd079ea8e0": {
+  "en": "Highland",
+  "t": "Hochland"
+ },
+ "7a49111cd537": {
+  "en": "The 53 zones of the Vraki world map in flat colours: greens for forests, tan for open land, browns for highlands, one swamp, and blues for fresh and salt water. The four kingdoms and Forway are marked.",
+  "t": "Die 53 Zonen der Weltkarte von Vraki in flachen Farben: Grüntöne für Wälder, Beige für offenes Land, Brauntöne für Hochland, ein Sumpf und Blautöne für Süß- und Salzwasser. Die vier Königreiche und Forway sind markiert."
+ },
+ "7bd0f142d811": {
+  "en": "decided, 2026-12-24",
+  "t": "entschieden, 2026-12-24"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "Das Problem"
+ },
+ "ab9f5c2d38e3": {
+  "en": "Every town has a layout →",
+  "t": "Jede Stadt hat einen Grundriss →"
+ },
+ "acebf52770c3": {
+  "en": "<strong>A layer never draws.</strong> It says \"this zone, this value\". Where the Winga nests, how dangerous the ground is and which faction holds it are all lists of zones.",
+  "t": "<strong>Eine Ebene zeichnet nie.</strong> Sie sagt „diese Zone, dieser Wert“. Wo der Winga nistet, wie gefährlich der Boden ist und welche Fraktion ihn hält, sind alles Listen von Zonen."
+ },
+ "ad7dbf582c4d": {
+  "en": "The biggest gain came later. The faction history, the climates, the danger levels and the economic regions were all written after the zones, and none of them needed a single new border. Each one is a short list.",
+  "t": "Der größte Gewinn kam später. Die Geschichte der Fraktionen, die Klimata, die Gefahrenstufen und die Wirtschaftsregionen wurden alle nach den Zonen geschrieben, und keine davon brauchte auch nur eine einzige neue Grenze. Jede ist eine kurze Liste."
+ },
+ "ae95bd5dd4d8": {
+  "en": "What was measured first",
+  "t": "Was zuerst gemessen wurde"
+ },
+ "b5a4cb30b961": {
+  "en": "Kind of ground",
+  "t": "Art des Bodens"
+ },
+ "ba04f0dff5c3": {
+  "en": "The result",
+  "t": "Das Ergebnis"
+ },
+ "ca72c5408626": {
+  "en": "Animals, plants, factions, dangers and seas had each been added to the map at a different time. Each layer came with outlines drawn by hand: 112 of them in the end. Put on top of each other, they didn't fit.",
+  "t": "Tiere, Pflanzen, Fraktionen, Gefahren und Meere waren jeweils zu einer anderen Zeit auf die Karte gekommen. Jede Ebene brachte von Hand gezeichnete Umrisse mit: am Ende 112 Stück. Übereinandergelegt passten sie nicht zusammen."
+ },
+ "cdb77c5eb46c": {
+  "en": "The same forest had one edge for its animals and another for its bandits.",
+  "t": "Derselbe Wald hatte einen Rand für seine Tiere und einen anderen für seine Banditen."
+ },
+ "eaf22a19c112": {
+  "en": "The two exceptions",
+  "t": "Die zwei Ausnahmen"
+ },
+ "fb2619ae2740": {
+  "en": "Two homes of animals and plants keep an outline of their own, because no set of zones can say them: the coast, which is a thin line along everything, and the fringe of the desert.",
+  "t": "Zwei Lebensräume von Tieren und Pflanzen behalten einen eigenen Umriss, weil keine Auswahl von Zonen sie ausdrücken kann: die Küste, die eine dünne Linie an allem entlang ist, und der Rand der Wüste."
+ }
+}

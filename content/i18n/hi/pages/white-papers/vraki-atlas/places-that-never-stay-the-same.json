@@ -1,0 +1,162 @@
+{
+ "051001d0fc06": {
+  "en": "<strong>Always.</strong> A version that breaks it isn't this castle.",
+  "t": "<strong>हमेशा।</strong> जो संस्करण इसे तोड़े, वह यह क़िला नहीं है।"
+ },
+ "074b1f31cc7e": {
+  "en": "The rooms there are, and who may be in them",
+  "t": "कौन-से कमरे हैं, और उनमें कौन हो सकता है"
+ },
+ "08276c4a201b": {
+  "en": "The first idea was a dungeon builder in the Atlas that every game would use. Then Deovandski drew the line somewhere else: the Atlas is the boundary, \"Rather than just fully implementing a gamified version of it\". Games are made in different engines, and a shared dungeon would make them all play alike.",
+  "t": "पहला विचार था Atlas में एक तहख़ाना बनाने वाला औज़ार, जिसे हर गेम इस्तेमाल करता। फिर Deovandski ने रेखा कहीं और खींची: Atlas सीमा है, “बजाय इसके कि हम बस उसका पूरा गेम वाला रूप ही बना दें”। गेम अलग-अलग इंजनों में बनते हैं, और साझा तहख़ाना उन सबको एक जैसा बना देता।"
+ },
+ "0f01ed56a1e3": {
+  "en": "Example",
+  "t": "उदाहरण"
+ },
+ "1467e329764b": {
+  "en": "Places that never stay the same · #HusbandOutWorld",
+  "t": "जगहें जो कभी एक जैसी नहीं रहतीं · #HusbandOutWorld"
+ },
+ "1d0899932e00": {
+  "en": "The daily mood",
+  "t": "दिन का मूड"
+ },
+ "1f207bb143eb": {
+  "en": "Kinds",
+  "t": "प्रकार"
+ },
+ "1f8c2a29fc99": {
+  "en": "<strong>Usually.</strong> A game may break it, if it says why.",
+  "t": "<strong>आम तौर पर।</strong> गेम इसे तोड़ सकता है, अगर वह बताए कि क्यों।"
+ },
+ "3264eb1f3aa9": {
+  "en": "A second sheet describes a cave system whose tunnels are dug anew all the time. Its facts are behind the website's spoiler switch, so they aren't told here. What it proved is that the format holds for something that isn't a building at all: its steps are days of walking instead of rooms, and nothing else about the sheet had to change.",
+  "t": "दूसरा पत्रक गुफाओं के एक जाल का वर्णन करता है जिसकी सुरंगें हर समय नए सिरे से खोदी जाती हैं। उसके तथ्य वेबसाइट के स्पॉइलर स्विच के पीछे हैं, इसलिए वे यहाँ नहीं बताए गए। उसने यह साबित किया कि यह फ़ॉर्मैट ऐसी चीज़ पर भी चलता है जो इमारत है ही नहीं: उसके क़दम कमरों की जगह पैदल चलने के दिन हैं, और पत्रक में और कुछ नहीं बदलना पड़ा।"
+ },
+ "36dcd0b419d3": {
+  "en": "Limits that a program can check",
+  "t": "सीमाएँ जिन्हें प्रोग्राम जाँच सके"
+ },
+ "3f5c94e235b8": {
+  "en": "What they share is a sheet of facts. It has five parts:",
+  "t": "वे जो साझा करते हैं वह है तथ्यों का एक पत्रक। इसके पाँच हिस्से हैं:"
+ },
+ "3f608edda13b": {
+  "en": "What every version has to keep",
+  "t": "जो हर संस्करण को मानना है"
+ },
+ "4c72ff6804e2": {
+  "en": "← Going inside",
+  "t": "← अंदर जाना"
+ },
+ "4d1860c505be": {
+  "en": "What it says",
+  "t": "वह क्या कहता है"
+ },
+ "60c9f9798970": {
+  "en": "What doesn't stay the same, and how often",
+  "t": "क्या एक जैसा नहीं रहता, और कितनी बार बदलता है"
+ },
+ "61a0ae3b849d": {
+  "en": "Limits",
+  "t": "सीमाएँ"
+ },
+ "64fded866e05": {
+  "en": "A fact sheet",
+  "t": "एक तथ्य-पत्रक"
+ },
+ "69983dc281af": {
+  "en": "A castle that can't be drawn",
+  "t": "एक क़िला जिसे बनाया नहीं जा सकता"
+ },
+ "722b9c5d7388": {
+  "en": "What each game decides",
+  "t": "जो हर गेम तय करता है"
+ },
+ "751083c2d815": {
+  "en": "It is alive and moody",
+  "t": "वह ज़िंदा और मूडी है"
+ },
+ "75f527181b57": {
+  "en": "Free",
+  "t": "आज़ाद"
+ },
+ "76a298e169f0": {
+  "en": "What is true about the place",
+  "t": "जगह के बारे में क्या सच है"
+ },
+ "88be9d62d71b": {
+  "en": "Part",
+  "t": "हिस्सा"
+ },
+ "89b4d5345453": {
+  "en": "\"More enemies the moodier it gets\" is easy to say. For a program, it has to become a question with an answer: make some twenty days in each mood, count the enemies in each, and compare the averages. Twenty days, because on one day chance can turn it around.",
+  "t": "“मूड जितना बिगड़े, दुश्मन उतने ज़्यादा” कहना आसान है। प्रोग्राम के लिए इसे ऐसा सवाल बनना होगा जिसका जवाब हो: हर मूड में कोई बीस दिन बनाओ, हर एक में दुश्मन गिनो, और औसतों की तुलना करो। बीस दिन, क्योंकि एक दिन में संयोग बाज़ी पलट सकता है।"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "बदलाव"
+ },
+ "90645b9147bc": {
+  "en": "A check that never complains proves nothing. So for every limit there is an example that breaks that limit and only that one, next to one example that keeps them all. If a game writes its own version of the check, it can try it on these: the good one must pass, and every broken one must be caught.",
+  "t": "जो जाँच कभी शिकायत न करे, वह कुछ साबित नहीं करती। इसलिए हर सीमा के लिए एक उदाहरण है जो सिर्फ़ उसी एक सीमा को तोड़ता है, और साथ में एक उदाहरण है जो सबको निभाता है। अगर कोई गेम जाँच का अपना संस्करण लिखे, तो वह उसे इन पर आज़मा सकता है: अच्छा वाला पास होना चाहिए, और हर टूटा हुआ पकड़ा जाना चाहिए।"
+ },
+ "aeff1bc997e9": {
+  "en": "Facts",
+  "t": "तथ्य"
+ },
+ "b44e3256f72e": {
+  "en": "Each fact says whose word it is (chapter 01). Each limit names the fact it comes from, so nobody has to wonder why it's there.",
+  "t": "हर तथ्य बताता है कि बात किसकी है (अध्याय 01)। हर सीमा उस तथ्य का नाम देती है जिससे वह आई, ताकि किसी को सोचना न पड़े कि वह वहाँ क्यों है।"
+ },
+ "b703bb2bf908": {
+  "en": "The castle is alive and moody, and huge, and in ruins. Deovandski's idea for it \"came from playing and watching stuff about Castlevania, But also the dungeons of Skyrim\" (2026-12-25): many kinds of rooms that shift over time, for science, for storage, for dining and for worse. Asked how often they change, the answer was \"Every day\".",
+  "t": "क़िला ज़िंदा और मूडी है, और विशाल है, और खंडहर है। Deovandski का विचार “Castlevania खेलने और उसके बारे में चीज़ें देखने से आया, पर Skyrim के तहख़ानों से भी” (2026-12-25): कई तरह के कमरे जो समय के साथ बदलते रहते हैं, विज्ञान के लिए, भंडार के लिए, खाने के लिए और उससे बुरी चीज़ों के लिए। जब पूछा गया कि वे कितनी बार बदलते हैं, तो जवाब था “हर दिन”।"
+ },
+ "b894d3faea52": {
+  "en": "The rooms, every day",
+  "t": "कमरे, हर दिन"
+ },
+ "bd9272ab0e8c": {
+  "en": "A second sheet",
+  "t": "दूसरा पत्रक"
+ },
+ "d62fde062390": {
+  "en": "So every limit has a test, and they are of two kinds:",
+  "t": "इसलिए हर सीमा की एक जाँच है, और वे दो तरह की हैं:"
+ },
+ "d78d4731bcea": {
+  "en": "The shape, the size, the look",
+  "t": "आकार, नाप, रूप"
+ },
+ "d930f40427bf": {
+  "en": "Seven centuries of factions →",
+  "t": "गुटों की सात सदियाँ →"
+ },
+ "db4dd094aff6": {
+  "en": "Rooms of one group stay together, as a wing",
+  "t": "एक समूह के कमरे साथ रहते हैं, एक खंड की तरह"
+ },
+ "e04995407e01": {
+  "en": "How to test the test",
+  "t": "जाँच को कैसे जाँचें"
+ },
+ "e05ed041b949": {
+  "en": "decided, 2026-12-25, with some limits proposed",
+  "t": "तय, 2026-12-25, कुछ शर्तें अभी सुझाई हुई हैं"
+ },
+ "e45dec5e4958": {
+  "en": "On average, a worse mood means more enemies",
+  "t": "औसतन, जितना बुरा मूड उतने ज़्यादा दुश्मन"
+ },
+ "eed769bfb1da": {
+  "en": "The castle's mood of the day is the same for everyone who asks, on the website and in every game, because it's worked out from the date. Nothing is stored and nobody has to be told. It's a small thing that was built first as a sign on the website, and it became the pattern for the weather (chapter 11).",
+  "t": "उस दिन का क़िले का मूड हर पूछने वाले के लिए एक ही है, वेबसाइट पर और हर गेम में, क्योंकि वह तारीख़ से निकाला जाता है। न कुछ सहेजा जाता है, न किसी को बताना पड़ता है। यह एक छोटी चीज़ है जो पहले वेबसाइट पर एक तख़्ती के रूप में बनी, और फिर मौसम का नमूना बन गई (अध्याय 11)।"
+ },
+ "f0065ef59ee7": {
+  "en": "A game writes down what it made, in one simple shape, and the check says which limits hold. It doesn't look at the game's code, and it doesn't care which engine the game uses.",
+  "t": "गेम ने जो बनाया उसे वह एक सरल रूप में लिख देता है, और जाँच बताती है कि कौन-सी सीमाएँ निभ रही हैं। वह गेम का कोड नहीं देखती, और उसे फ़र्क़ नहीं पड़ता कि गेम कौन-सा इंजन इस्तेमाल करता है।"
+ }
+}

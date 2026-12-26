@@ -1,0 +1,170 @@
+{
+ "022624c0f29c": {
+  "en": "proposed",
+  "t": "सुझाया हुआ"
+ },
+ "04dfdc1cc00a": {
+  "en": "The official map, the zones and the travel rules, as data that every game reads",
+  "t": "आधिकारिक नक़्शा, ज़ोन और सफ़र के नियम, ऐसे डेटा के रूप में जिसे हर गेम पढ़ता है"
+ },
+ "0bcb68133843": {
+  "en": "<strong>Ids never change, names may.</strong> Everything that points at a place points at its id. So Deovandski can rename a forest without breaking a game.",
+  "t": "<strong>ID कभी नहीं बदलतीं, नाम बदल सकते हैं।</strong> जो भी चीज़ किसी जगह की ओर इशारा करती है, वह उसकी ID की ओर इशारा करती है। इसलिए Deovandski किसी गेम को तोड़े बिना जंगल का नाम बदल सकते हैं।"
+ },
+ "17322929f63b": {
+  "en": "What is being worked out: town layouts, faction history, people, trade, fact sheets, and the tools to look at them",
+  "t": "जो अभी तय हो रहा है: क़स्बों के लेआउट, गुटों का इतिहास, लोग, व्यापार, तथ्य-पत्रक, और उन्हें देखने के औज़ार"
+ },
+ "243220b47239": {
+  "en": "HusbandOutWorld",
+  "t": "HusbandOutWorld"
+ },
+ "24b2b02fc0a4": {
+  "en": "Deovandski, 2026-12-25",
+  "t": "Deovandski, 2026-12-25"
+ },
+ "25316455bc24": {
+  "en": "One world, many games · #HusbandOutWorld",
+  "t": "एक दुनिया, कई गेम · #HusbandOutWorld"
+ },
+ "2a5ee69df556": {
+  "en": "Claude suggested it. It waits",
+  "t": "Claude ने सुझाया। वह इंतज़ार में है"
+ },
+ "426c00d50801": {
+  "en": "Deovandski decided it, on a day that is noted",
+  "t": "Deovandski ने तय किया, जिस दिन वह दर्ज है"
+ },
+ "44363ccb8230": {
+  "en": "Word",
+  "t": "शब्द"
+ },
+ "46a244c6baa3": {
+  "en": "decided, 2026-12-24 to 2026-12-26",
+  "t": "तय, 2026-12-24 से 2026-12-26"
+ },
+ "46bd8e0a88e2": {
+  "en": "A town that is redrawn on Monday is in the games without anybody typing anything twice.",
+  "t": "जो क़स्बा सोमवार को दोबारा बनाया गया, वह गेमों में पहुँच जाता है, बिना किसी के कुछ भी दो बार टाइप किए।"
+ },
+ "4b7860512bcc": {
+  "en": "Deovandski asked for a tool that \"lets me interact with the word map, place points, change things, etc., and then generate a JSON file that I'll drop for you to make it official\" (2026-12-24). That was the map editor. Within two days it had also become the answer to a bigger question: what must be the same everywhere, and what may each game decide?",
+  "t": "Deovandski ने ऐसा औज़ार माँगा जो “मुझे दुनिया के नक़्शे से काम करने दे, बिंदु लगाने दे, चीज़ें बदलने दे, वग़ैरह, और फिर एक JSON फ़ाइल बनाए जो मैं तुम्हें दे दूँगा ताकि तुम उसे आधिकारिक बना दो” (2026-12-24)। वही नक़्शा संपादक था। दो दिन के अंदर वह एक बड़े सवाल का जवाब भी बन गया: क्या हर जगह एक जैसा होना चाहिए, और हर गेम क्या ख़ुद तय कर सकता है?"
+ },
+ "4de72a5eb000": {
+  "en": "HusbandOutWorld looks for new work in the Atlas several times a day, and keeps one pull request open with whatever it finds.",
+  "t": "HusbandOutWorld दिन में कई बार Atlas में नया काम देखता है, और जो भी मिले उसके साथ एक pull request खुला रखता है।"
+ },
+ "534246a8bf5b": {
+  "en": "<strong>The first press selects, and only what is selected can be dragged.</strong> Moving around the map must never move a village by accident.",
+  "t": "<strong>पहली बार दबाने से चुना जाता है, और सिर्फ़ चुनी हुई चीज़ खींची जा सकती है।</strong> नक़्शे पर घूमने से कभी ग़लती से कोई गाँव नहीं खिसकना चाहिए।"
+ },
+ "53b84689ac13": {
+  "en": "The change goes to its home as a pull request. Deovandski reads it and merges it.",
+  "t": "बदलाव pull request के रूप में अपने घर जाता है। Deovandski उसे पढ़ते हैं और मर्ज करते हैं।"
+ },
+ "56367c7cbdaa": {
+  "en": "A fact has one home. Everybody else copies it when they build, and nobody edits the copy. That is the rule that keeps the rest standing.",
+  "t": "हर तथ्य का एक ही घर है। बाक़ी सब बनाते समय उसकी नक़ल लेते हैं, और नक़ल को कोई संपादित नहीं करता। यही वह नियम है जिस पर बाक़ी सब टिका है।"
+ },
+ "5b0660aa24be": {
+  "en": "The novels and the World Lore",
+  "t": "उपन्यास और संसार"
+ },
+ "5fc6810dd81c": {
+  "en": "The novels came first, then the World Lore, then the map. After that came Sinoi the Fisherman, a Dungeons &amp; Dragons campaign and The Lenders of Vraki. Each of them needs to know where a village is, how long a road takes and who lives at the end of it. When each one works that out alone, they drift apart: a town moves in one and stays put in another.",
+  "t": "पहले उपन्यास आए, फिर संसार, फिर नक़्शा। उसके बाद आए Sinoi the Fisherman, एक Dungeons &amp; Dragons कैंपेन और The Lenders of Vraki। उनमें से हर एक को जानना होता है कि गाँव कहाँ है, सड़क में कितना समय लगता है और उसके छोर पर कौन रहता है। जब हर कोई यह अकेले निकालता है, तो वे दूर होते जाते हैं: एक में क़स्बा खिसक जाता है और दूसरे में वहीं रहता है।"
+ },
+ "60b194d83641": {
+  "en": "<strong>No game's code is shared.</strong> The Atlas gives data that any engine can read. A few small programs exist in more than one language, and come with worked examples, so each can be tested against the others.",
+  "t": "<strong>किसी गेम का कोड साझा नहीं होता।</strong> Atlas ऐसा डेटा देता है जिसे कोई भी इंजन पढ़ सके। कुछ छोटे प्रोग्राम एक से ज़्यादा प्रोग्रामिंग भाषाओं में हैं, और हल किए हुए उदाहरणों के साथ आते हैं, ताकि हर एक को दूसरों से मिलाकर परखा जा सके।"
+ },
+ "6180960e2c7a": {
+  "en": "written",
+  "t": "लिखा हुआ"
+ },
+ "6621cb0fd6ad": {
+  "en": "What is true in the story. Always wins",
+  "t": "कहानी में जो सच है। हमेशा यही जीतता है"
+ },
+ "791236e2aa2a": {
+  "en": "What it keeps",
+  "t": "वह क्या रखता है"
+ },
+ "83ea5de96cb8": {
+  "en": "Deovandski moves something in the editor and saves a file. The file holds only the changes, and says which version of the map they were made on, so it still fits when the map has moved on since.",
+  "t": "Deovandski संपादक में कुछ हटाते-बदलते हैं और एक फ़ाइल सहेजते हैं। फ़ाइल में सिर्फ़ बदलाव होते हैं, और वह बताती है कि वे नक़्शे के किस संस्करण पर किए गए, इसलिए नक़्शा तब से आगे बढ़ चुका हो तो भी वह सही बैठती है।"
+ },
+ "89867c0e444e": {
+  "en": "The lore already says it. The line names the source",
+  "t": "कहानी यह पहले से कहती है। पंक्ति स्रोत का नाम देती है"
+ },
+ "8d13901ee844": {
+  "en": "The town layouts use two more exact words for what comes from a drawing: <em>drawn</em> is on Deovandski's own maps, and <em>stated</em> is in the lore's text.",
+  "t": "क़स्बों के लेआउट चित्र से आई चीज़ों के लिए दो और सटीक शब्द इस्तेमाल करते हैं: <em>बनाया</em> यानी Deovandski के अपने नक़्शों पर है, और <em>बताया हुआ</em> यानी कहानी के पाठ में है।"
+ },
+ "91db15ff8969": {
+  "en": "A program reads the file and says what it would change, and where two changes clash. Nothing is written yet.",
+  "t": "एक प्रोग्राम फ़ाइल पढ़कर बताता है कि वह क्या बदलेगी, और कहाँ दो बदलाव टकराते हैं। अभी कुछ लिखा नहीं जाता।"
+ },
+ "9f49bf388f76": {
+  "en": "Who keeps what",
+  "t": "कौन क्या रखता है"
+ },
+ "b01ad59b7b5e": {
+  "en": "Saying whose word it is",
+  "t": "यह बताना कि बात किसकी है"
+ },
+ "b01e66972ead": {
+  "en": "Small rules that turned out to matter",
+  "t": "छोटे नियम जो अहम निकले"
+ },
+ "bc481c9618d0": {
+  "en": "Much of the work is filling gaps. The World Lore may say that a town has a market and not where it stands. A program can suggest a spot, but a suggestion must never pass for lore. So every line of every list says whose word it is:",
+  "t": "ज़्यादातर काम ख़ाली जगहें भरना है। संसार कह सकता है कि क़स्बे में बाज़ार है, पर यह नहीं कि वह कहाँ है। प्रोग्राम कोई जगह सुझा सकता है, पर सुझाव को कभी कहानी नहीं समझा जाना चाहिए। इसलिए हर सूची की हर पंक्ति बताती है कि बात किसकी है:"
+ },
+ "c0ff8dfc8548": {
+  "en": "How it plays: its rules, its numbers, its look",
+  "t": "वह कैसे खेला जाता है: उसके नियम, उसकी संख्याएँ, उसका रूप"
+ },
+ "ce406d828c6b": {
+  "en": "So the Atlas doesn't hold a game. It holds truths and limits. Deovandski put it another way the same day: \"it's more like helping build the system for other games to tap into\".",
+  "t": "इसलिए Atlas में कोई गेम नहीं है। उसमें सच्चाइयाँ और सीमाएँ हैं। Deovandski ने उसी दिन इसे दूसरी तरह कहा: “यह ज़्यादा ऐसा है कि हम वह सिस्टम बनाने में मदद कर रहे हैं जिससे दूसरे गेम जुड़ सकें”।"
+ },
+ "ced2ec30f12e": {
+  "en": "Each game",
+  "t": "हर गेम"
+ },
+ "d724e36aabd3": {
+  "en": "A suggestion that was turned down stays on the list, marked as such. Otherwise somebody would suggest it again a month later.",
+  "t": "ठुकराया गया सुझाव सूची में रहता है, उसी निशान के साथ। वरना महीने भर बाद कोई उसे फिर सुझा देगा।"
+ },
+ "e45bba6f9b2a": {
+  "en": "ruled",
+  "t": "फ़ैसला"
+ },
+ "e56c272a600a": {
+  "en": "One set of borders →",
+  "t": "सीमाओं का एक ही सेट →"
+ },
+ "e5ab65cf23aa": {
+  "en": "The games take it from there the next time they are built.",
+  "t": "गेम अगली बार बनते समय उसे वहाँ से ले लेते हैं।"
+ },
+ "f0c18662c469": {
+  "en": "<strong>Skip what you don't know.</strong> A game that meets a new kind of thing leaves it out instead of stopping. That way the Atlas can grow before every game has caught up.",
+  "t": "<strong>जो नहीं जानते, उसे छोड़ दो।</strong> जिस गेम को नई तरह की चीज़ मिले, वह रुकने के बजाय उसे छोड़ देता है। इस तरह Atlas तब भी बढ़ सकता है जब हर गेम अभी बराबरी पर न आया हो।"
+ },
+ "f6d9b4df6e5c": {
+  "en": "Why an Atlas",
+  "t": "Atlas क्यों"
+ },
+ "f82a7b0f5eb9": {
+  "en": "How a change travels",
+  "t": "बदलाव कैसे सफ़र करता है"
+ },
+ "fe478d62d6d1": {
+  "en": "with the [Vraki] Atlas being the boundary, the truths, etc., determining the mechanics, so to speak. Rather than just fully implementing a gamified version of it",
+  "t": "जिसमें [Vraki] Atlas ही सीमा हो, सच्चाइयाँ हो, वग़ैरह, यानी यूँ कहें कि मैकेनिक्स वही तय करे। बजाय इसके कि हम बस उसका पूरा गेम वाला रूप ही बना दें"
+ }
+}

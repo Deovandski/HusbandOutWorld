@@ -1,0 +1,162 @@
+{
+ "051001d0fc06": {
+  "en": "<strong>Always.</strong> A version that breaks it isn't this castle.",
+  "t": "<strong>必ず。</strong>これを破る版は、この城ではありません。"
+ },
+ "074b1f31cc7e": {
+  "en": "The rooms there are, and who may be in them",
+  "t": "どんな部屋があり、誰がそこにいてよいか"
+ },
+ "08276c4a201b": {
+  "en": "The first idea was a dungeon builder in the Atlas that every game would use. Then Deovandski drew the line somewhere else: the Atlas is the boundary, \"Rather than just fully implementing a gamified version of it\". Games are made in different engines, and a shared dungeon would make them all play alike.",
+  "t": "最初の案は、すべてのゲームが使うダンジョン生成ツールをAtlasに置くことでした。その後、Deovandskiは別の所に線を引きました。Atlasは境界であり、「ゲーム化したものを丸ごと実装するんじゃなくて」。ゲームはそれぞれ違うエンジンで作られていて、共有のダンジョンではどれも同じ遊び心地になってしまいます。"
+ },
+ "0f01ed56a1e3": {
+  "en": "Example",
+  "t": "例"
+ },
+ "1467e329764b": {
+  "en": "Places that never stay the same · #HusbandOutWorld",
+  "t": "決して同じままではない場所 · #HusbandOutWorld"
+ },
+ "1d0899932e00": {
+  "en": "The daily mood",
+  "t": "その日の気分"
+ },
+ "1f207bb143eb": {
+  "en": "Kinds",
+  "t": "種類"
+ },
+ "1f8c2a29fc99": {
+  "en": "<strong>Usually.</strong> A game may break it, if it says why.",
+  "t": "<strong>たいてい。</strong>理由を言えば、ゲームは破ってもかまいません。"
+ },
+ "3264eb1f3aa9": {
+  "en": "A second sheet describes a cave system whose tunnels are dug anew all the time. Its facts are behind the website's spoiler switch, so they aren't told here. What it proved is that the format holds for something that isn't a building at all: its steps are days of walking instead of rooms, and nothing else about the sheet had to change.",
+  "t": "2枚目のシートは、トンネルが絶えず掘り直されている洞窟を書き表しています。その事実はサイトのネタバレスイッチの向こう側なので、ここでは語りません。これが証明したのは、建物ですらないものにもこの形式が通用するということです。歩みの単位が部屋ではなく徒歩の日数になっただけで、シートのほかの部分は何も変える必要がありませんでした。"
+ },
+ "36dcd0b419d3": {
+  "en": "Limits that a program can check",
+  "t": "プログラムが確かめられる制限"
+ },
+ "3f5c94e235b8": {
+  "en": "What they share is a sheet of facts. It has five parts:",
+  "t": "共有するのは、1枚の事実のシートです。5つの部分があります。"
+ },
+ "3f608edda13b": {
+  "en": "What every version has to keep",
+  "t": "どの版も守らなければならないこと"
+ },
+ "4c72ff6804e2": {
+  "en": "← Going inside",
+  "t": "← 中へ入る"
+ },
+ "4d1860c505be": {
+  "en": "What it says",
+  "t": "書いてあること"
+ },
+ "60c9f9798970": {
+  "en": "What doesn't stay the same, and how often",
+  "t": "何が同じままではないか、どれくらいの頻度か"
+ },
+ "61a0ae3b849d": {
+  "en": "Limits",
+  "t": "制限"
+ },
+ "64fded866e05": {
+  "en": "A fact sheet",
+  "t": "ファクトシート"
+ },
+ "69983dc281af": {
+  "en": "A castle that can't be drawn",
+  "t": "描けない城"
+ },
+ "722b9c5d7388": {
+  "en": "What each game decides",
+  "t": "各ゲームが決めること"
+ },
+ "751083c2d815": {
+  "en": "It is alive and moody",
+  "t": "生きていて気分屋である"
+ },
+ "75f527181b57": {
+  "en": "Free",
+  "t": "自由"
+ },
+ "76a298e169f0": {
+  "en": "What is true about the place",
+  "t": "その場所について真実であること"
+ },
+ "88be9d62d71b": {
+  "en": "Part",
+  "t": "部分"
+ },
+ "89b4d5345453": {
+  "en": "\"More enemies the moodier it gets\" is easy to say. For a program, it has to become a question with an answer: make some twenty days in each mood, count the enemies in each, and compare the averages. Twenty days, because on one day chance can turn it around.",
+  "t": "「気分が悪いほど敵が増える」と言うのは簡単です。プログラムのためには、答えの出る問いにしなければなりません。それぞれの気分で20日分ほど作り、それぞれの敵を数え、平均を比べます。20日にするのは、1日だけでは偶然でひっくり返ることがあるからです。"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "変化"
+ },
+ "90645b9147bc": {
+  "en": "A check that never complains proves nothing. So for every limit there is an example that breaks that limit and only that one, next to one example that keeps them all. If a game writes its own version of the check, it can try it on these: the good one must pass, and every broken one must be caught.",
+  "t": "決して文句を言わないチェックは、何の証明にもなりません。だから、どの制限にも、その制限だけを破る例があり、その隣にすべてを守る例が1つあります。ゲームが自前のチェックを書くなら、これで試せます。よい例は通り、壊れた例は1つ残らず見つからなければなりません。"
+ },
+ "aeff1bc997e9": {
+  "en": "Facts",
+  "t": "事実"
+ },
+ "b44e3256f72e": {
+  "en": "Each fact says whose word it is (chapter 01). Each limit names the fact it comes from, so nobody has to wonder why it's there.",
+  "t": "どの事実も、誰の言葉かを示しています（第01章）。どの制限も、元になった事実を示しているので、なぜあるのかと首をかしげる必要はありません。"
+ },
+ "b703bb2bf908": {
+  "en": "The castle is alive and moody, and huge, and in ruins. Deovandski's idea for it \"came from playing and watching stuff about Castlevania, But also the dungeons of Skyrim\" (2026-12-25): many kinds of rooms that shift over time, for science, for storage, for dining and for worse. Asked how often they change, the answer was \"Every day\".",
+  "t": "城は生きていて気分屋で、巨大で、廃墟になっています。Deovandskiの着想は「Castlevania関連のものを遊んだり見たりしたところから来てる、でもSkyrimのダンジョンもだね」（2026-12-25）でした。時とともに移り変わるたくさんの種類の部屋。科学のため、倉庫のため、食事のため、そしてもっとひどいことのため。どれくらいの頻度で変わるのかと尋ねると、答えは「毎日」でした。"
+ },
+ "b894d3faea52": {
+  "en": "The rooms, every day",
+  "t": "部屋が、毎日"
+ },
+ "bd9272ab0e8c": {
+  "en": "A second sheet",
+  "t": "2枚目のシート"
+ },
+ "d62fde062390": {
+  "en": "So every limit has a test, and they are of two kinds:",
+  "t": "だから、どの制限にもテストがあり、2種類に分かれます。"
+ },
+ "d78d4731bcea": {
+  "en": "The shape, the size, the look",
+  "t": "形、大きさ、見た目"
+ },
+ "d930f40427bf": {
+  "en": "Seven centuries of factions →",
+  "t": "7世紀にわたる勢力 →"
+ },
+ "db4dd094aff6": {
+  "en": "Rooms of one group stay together, as a wing",
+  "t": "同じグループの部屋は、棟としてまとまっている"
+ },
+ "e04995407e01": {
+  "en": "How to test the test",
+  "t": "テストをテストする方法"
+ },
+ "e05ed041b949": {
+  "en": "decided, 2026-12-25, with some limits proposed",
+  "t": "決定、2026-12-25。制限の一部は提案"
+ },
+ "e45dec5e4958": {
+  "en": "On average, a worse mood means more enemies",
+  "t": "平均して、気分が悪いほど敵が多い"
+ },
+ "eed769bfb1da": {
+  "en": "The castle's mood of the day is the same for everyone who asks, on the website and in every game, because it's worked out from the date. Nothing is stored and nobody has to be told. It's a small thing that was built first as a sign on the website, and it became the pattern for the weather (chapter 11).",
+  "t": "その日の城の気分は、サイトでもどのゲームでも、尋ねた人みんなに同じです。日付から計算されるからです。何も保存されず、誰かに知らせる必要もありません。最初はサイトの看板として作られた小さなものでしたが、これが天気（第11章）の手本になりました。"
+ },
+ "f0065ef59ee7": {
+  "en": "A game writes down what it made, in one simple shape, and the check says which limits hold. It doesn't look at the game's code, and it doesn't care which engine the game uses.",
+  "t": "ゲームは作ったものを1つの簡単な形で書き出し、チェックがどの制限が守られているかを伝えます。ゲームのコードは見ませんし、どのエンジンを使っていても気にしません。"
+ }
+}

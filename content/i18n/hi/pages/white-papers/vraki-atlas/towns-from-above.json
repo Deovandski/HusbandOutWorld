@@ -1,0 +1,98 @@
+{
+ "0a853634c788": {
+  "en": "That sounds like a detail, but the whole thing rests on it. When a street moves, one picture changes and 71 don't, so a person can look at the one that did.",
+  "t": "यह छोटी बात लगती है, पर सब कुछ इसी पर टिका है। जब एक सड़क खिसकती है, तो एक तस्वीर बदलती है और 71 नहीं, इसलिए इंसान उसी एक को देख सकता है जो बदली।"
+ },
+ "0dfbb0f67457": {
+  "en": "Looking at them at any distance",
+  "t": "उन्हें किसी भी दूरी से देखना"
+ },
+ "12ffeedf2e58": {
+  "en": "<strong>where the ways out are,</strong> and to which road each one leads;",
+  "t": "<strong>बाहर के रास्ते कहाँ हैं,</strong> और हर एक किस सड़क तक जाता है;"
+ },
+ "177a80fba2b7": {
+  "en": "Now the world map itself is traced: coasts, rivers, forests and mountains. The country in each picture is cut from that trace at the spot where the town lies. If the map says there are mountains to the south, there are mountains to the south. Where Deovandski knows better than the map, one line says so.",
+  "t": "अब दुनिया का नक़्शा ख़ुद उतार लिया गया है: तट, नदियाँ, जंगल और पहाड़। हर तस्वीर का आसपास का इलाक़ा उसी से, क़स्बे की जगह पर, काटा जाता है। अगर नक़्शा कहता है कि दक्षिण में पहाड़ हैं, तो दक्षिण में पहाड़ हैं। जहाँ Deovandski नक़्शे से बेहतर जानते हैं, वहाँ एक पंक्ति यह बता देती है।"
+ },
+ "43b52b5fbf36": {
+  "en": "<strong>where things are:</strong> the market, the docks, the inn, by an id that never changes;",
+  "t": "<strong>चीज़ें कहाँ हैं:</strong> बाज़ार, घाट, सराय, एक ऐसी ID से जो कभी नहीं बदलती;"
+ },
+ "58f34015d879": {
+  "en": "The layouts hold only the major roads (chapter 03). The program fills each block between them with smaller streets and houses, close together, as on an architect's city plan. A block near the centre gets more roofs than one at the wall.",
+  "t": "लेआउट में सिर्फ़ मुख्य सड़कें हैं (अध्याय 03)। उनके बीच का हर ब्लॉक प्रोग्राम छोटी सड़कों और सटे हुए घरों से भरता है, जैसे वास्तुकार के शहर के नक़्शे में। केंद्र के पास के ब्लॉक को दीवार के पास वाले से ज़्यादा छतें मिलती हैं।"
+ },
+ "6711237c6ccf": {
+  "en": "<strong>where one can walk:</strong> a grid of 160 by 100 squares, each with a letter for street, water, building or open ground.",
+  "t": "<strong>कहाँ चला जा सकता है:</strong> 160 गुणा 100 ख़ानों की एक जाली, हर ख़ाने में सड़क, पानी, इमारत या खुली ज़मीन का एक अक्षर।"
+ },
+ "6ce689765604": {
+  "en": "Forway from above in pixel art: a round city packed with small roofs, a ring of water around its middle, a dark tower in the centre, and roads leaving in every direction.",
+  "t": "पिक्सेल आर्ट में ऊपर से फ़ॉरवे: छोटी छतों से ठसाठस एक गोल शहर, बीच के हिस्से के चारों ओर पानी का छल्ला, केंद्र में एक गहरे रंग की मीनार, और हर दिशा में निकलती सड़कें।"
+ },
+ "7386aa6748d9": {
+  "en": "The games count on those three. The picture can be replaced by a much better one, and nothing in a game breaks, as long as it has the same size and the same town in it.",
+  "t": "गेम इन्हीं तीन पर भरोसा करते हैं। तस्वीर की जगह कहीं बेहतर तस्वीर आ सकती है, और गेम में कुछ नहीं टूटता, बशर्ते नाप वही हो और उसमें क़स्बा वही हो।"
+ },
+ "78f35a5bb0c2": {
+  "en": "Towns from above · #HusbandOutWorld",
+  "t": "ऊपर से दिखते क़स्बे · #HusbandOutWorld"
+ },
+ "8cfd7ce88834": {
+  "en": "On the world map, a town's picture has to become a dot when it's far away. The Lenders of Vraki had already solved that for its own map, so the Atlas copied its numbers and rules: the editor has a switch, <em>Dynamic</em> to see what the game does, and <em>Static</em> to see every picture at every distance.",
+  "t": "दुनिया के नक़्शे पर, दूर होने पर क़स्बे की तस्वीर को बिंदु बनना होता है। The Lenders of Vraki अपने नक़्शे के लिए यह पहले ही सुलझा चुका था, इसलिए Atlas ने उसकी संख्याएँ और नियम नक़ल कर लिए: संपादक में एक स्विच है, <em>गतिशील</em> यह देखने के लिए कि गेम क्या करता है, और <em>स्थिर</em> हर दूरी पर हर तस्वीर देखने के लिए।"
+ },
+ "908dc775b168": {
+  "en": "A picture is half of it",
+  "t": "तस्वीर आधी बात है"
+ },
+ "936db7b28a92": {
+  "en": "The pictures are 640 by 400 pixels. A program reads the layout of a town and draws it: ground, water, walls, streets, houses, trees. It uses no image model, and it doesn't roll dice that nobody can repeat. The same layout always gives the same picture, pixel for pixel.",
+  "t": "तस्वीरें 640 गुणा 400 पिक्सेल की हैं। एक प्रोग्राम क़स्बे का लेआउट पढ़कर उसे बनाता है: ज़मीन, पानी, दीवारें, सड़कें, घर, पेड़। वह कोई इमेज मॉडल इस्तेमाल नहीं करता, और ऐसे पासे नहीं फेंकता जिन्हें कोई दोहरा न सके। एक ही लेआउट हमेशा एक ही तस्वीर देता है, पिक्सेल-दर-पिक्सेल।"
+ },
+ "9cc4d88feccd": {
+  "en": "A game also needs to know what the picture means. So every picture comes with a file that says:",
+  "t": "गेम को यह भी जानना होता है कि तस्वीर का मतलब क्या है। इसलिए हर तस्वीर के साथ एक फ़ाइल आती है जो बताती है:"
+ },
+ "a54af136ba92": {
+  "en": "Deovandski wanted the games to use the pixel pictures now and \"replace it as needed as well, while also supporting different types of background\" (2026-12-24). So a picture has a type, and pixel art is only the first. A picture made by hand always wins over the drawn one.",
+  "t": "Deovandski चाहते थे कि गेम अभी पिक्सेल वाली तस्वीरें इस्तेमाल करें और “ज़रूरत के हिसाब से बदल भी सकें, और अलग-अलग तरह के बैकग्राउंड भी चलें” (2026-12-24)। इसलिए तस्वीर का एक प्रकार होता है, और पिक्सेल आर्ट बस पहला है। हाथ से बनी तस्वीर हमेशा प्रोग्राम की बनाई तस्वीर से जीतती है।"
+ },
+ "a6530ac56302": {
+  "en": "Room for the illustrators",
+  "t": "चित्रकारों के लिए जगह"
+ },
+ "a7c21db4d593": {
+  "en": "The first pictures ended at the town's edge with whatever grass or sand fitted. Deovandski noticed that Sanbi had a lake in the north, where the world map has a river delta that runs to the ocean.",
+  "t": "पहली तस्वीरें क़स्बे के किनारे पर जो भी घास या रेत जँची उसी के साथ ख़त्म हो जाती थीं। Deovandski ने देखा कि सनबी के उत्तर में एक झील थी, जबकि दुनिया के नक़्शे में वहाँ नदी का डेल्टा है जो महासागर तक जाता है।"
+ },
+ "a94bc9b57287": {
+  "en": "Drawn by a program, from the layout",
+  "t": "लेआउट से, एक प्रोग्राम का बनाया हुआ"
+ },
+ "ad18fb1c1eea": {
+  "en": "The country around it",
+  "t": "आसपास का इलाक़ा"
+ },
+ "ae4d89d46ce3": {
+  "en": "There are 102 pictures: one for each of the 72 named places, and 30 second views (chapter 05).",
+  "t": "102 तस्वीरें हैं: 72 नाम वाली जगहों में से हर एक की एक, और 30 दूसरे दृश्य (अध्याय 05)।"
+ },
+ "ca802852f1d8": {
+  "en": "← Every town has a layout",
+  "t": "← हर क़स्बे का एक लेआउट है"
+ },
+ "d4ed85bc6fe1": {
+  "en": "Packed like a real city",
+  "t": "असली शहर जैसा ठसाठस"
+ },
+ "f87da06b6939": {
+  "en": "Going inside →",
+  "t": "अंदर जाना →"
+ },
+ "fd8441f7d957": {
+  "en": "There are two pixel types: one drawn by the program, and one for pictures by Mitsukiven and Feiourm. They can go over the drawn ones one town at a time, and each town changes the day its picture arrives.",
+  "t": "पिक्सेल के दो प्रकार हैं: एक प्रोग्राम का बनाया, और एक Mitsukiven और Feiourm की तस्वीरों के लिए। वे प्रोग्राम वाली तस्वीरों के ऊपर एक-एक क़स्बा करके आ सकती हैं, और हर क़स्बा उसी दिन बदलता है जिस दिन उसकी तस्वीर आती है।"
+ }
+}

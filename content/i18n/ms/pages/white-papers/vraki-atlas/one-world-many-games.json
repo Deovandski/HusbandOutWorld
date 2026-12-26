@@ -1,0 +1,170 @@
+{
+ "022624c0f29c": {
+  "en": "proposed",
+  "t": "dicadangkan"
+ },
+ "04dfdc1cc00a": {
+  "en": "The official map, the zones and the travel rules, as data that every game reads",
+  "t": "Peta rasmi, zon dan peraturan perjalanan, sebagai data yang dibaca setiap permainan"
+ },
+ "0bcb68133843": {
+  "en": "<strong>Ids never change, names may.</strong> Everything that points at a place points at its id. So Deovandski can rename a forest without breaking a game.",
+  "t": "<strong>ID tidak pernah berubah, nama boleh.</strong> Semua yang menunjuk kepada sesuatu tempat menunjuk kepada ID-nya. Jadi Deovandski boleh menukar nama hutan tanpa merosakkan permainan."
+ },
+ "17322929f63b": {
+  "en": "What is being worked out: town layouts, faction history, people, trade, fact sheets, and the tools to look at them",
+  "t": "Apa yang sedang dirungkai: susun atur bandar, sejarah puak, penduduk, perdagangan, helaian fakta, dan alat untuk melihatnya"
+ },
+ "243220b47239": {
+  "en": "HusbandOutWorld",
+  "t": "HusbandOutWorld"
+ },
+ "24b2b02fc0a4": {
+  "en": "Deovandski, 2026-12-25",
+  "t": "Deovandski, 2026-12-25"
+ },
+ "25316455bc24": {
+  "en": "One world, many games · #HusbandOutWorld",
+  "t": "Satu dunia, banyak permainan · #HusbandOutWorld"
+ },
+ "2a5ee69df556": {
+  "en": "Claude suggested it. It waits",
+  "t": "Claude yang menyarankannya. Ia menunggu"
+ },
+ "426c00d50801": {
+  "en": "Deovandski decided it, on a day that is noted",
+  "t": "Deovandski yang memutuskannya, pada hari yang dicatat"
+ },
+ "44363ccb8230": {
+  "en": "Word",
+  "t": "Perkataan"
+ },
+ "46a244c6baa3": {
+  "en": "decided, 2026-12-24 to 2026-12-26",
+  "t": "diputuskan, 2026-12-24 hingga 2026-12-26"
+ },
+ "46bd8e0a88e2": {
+  "en": "A town that is redrawn on Monday is in the games without anybody typing anything twice.",
+  "t": "Bandar yang dilukis semula pada hari Isnin sudah ada dalam permainan tanpa sesiapa menaip apa-apa dua kali."
+ },
+ "4b7860512bcc": {
+  "en": "Deovandski asked for a tool that \"lets me interact with the word map, place points, change things, etc., and then generate a JSON file that I'll drop for you to make it official\" (2026-12-24). That was the map editor. Within two days it had also become the answer to a bigger question: what must be the same everywhere, and what may each game decide?",
+  "t": "Deovandski meminta alat yang “membolehkan aku berinteraksi dengan peta dunia, letak titik, ubah benda, dll., dan kemudian hasilkan fail JSON yang aku akan serahkan kepada kau untuk dijadikan rasmi” (2026-12-24). Itulah penyunting petanya. Dalam dua hari, ia juga menjadi jawapan kepada soalan yang lebih besar: apa yang mesti sama di mana-mana, dan apa yang boleh diputuskan setiap permainan?"
+ },
+ "4de72a5eb000": {
+  "en": "HusbandOutWorld looks for new work in the Atlas several times a day, and keeps one pull request open with whatever it finds.",
+  "t": "HusbandOutWorld mencari kerja baharu dalam Atlas beberapa kali sehari, dan mengekalkan satu pull request terbuka dengan apa sahaja yang ditemuinya."
+ },
+ "534246a8bf5b": {
+  "en": "<strong>The first press selects, and only what is selected can be dragged.</strong> Moving around the map must never move a village by accident.",
+  "t": "<strong>Tekanan pertama memilih, dan hanya yang dipilih boleh diseret.</strong> Bergerak di sekitar peta tidak boleh sekali-kali mengalihkan kampung secara tidak sengaja."
+ },
+ "53b84689ac13": {
+  "en": "The change goes to its home as a pull request. Deovandski reads it and merges it.",
+  "t": "Perubahan itu pergi ke rumahnya sebagai pull request. Deovandski membacanya dan menggabungkannya."
+ },
+ "56367c7cbdaa": {
+  "en": "A fact has one home. Everybody else copies it when they build, and nobody edits the copy. That is the rule that keeps the rest standing.",
+  "t": "Sesuatu fakta ada satu rumah. Yang lain menyalinnya semasa dibina, dan tiada sesiapa menyunting salinannya. Itulah peraturan yang menyokong semua yang lain."
+ },
+ "5b0660aa24be": {
+  "en": "The novels and the World Lore",
+  "t": "Novel dan Lore Dunia"
+ },
+ "5fc6810dd81c": {
+  "en": "The novels came first, then the World Lore, then the map. After that came Sinoi the Fisherman, a Dungeons &amp; Dragons campaign and The Lenders of Vraki. Each of them needs to know where a village is, how long a road takes and who lives at the end of it. When each one works that out alone, they drift apart: a town moves in one and stays put in another.",
+  "t": "Novel datang dahulu, kemudian Lore Dunia, kemudian peta. Selepas itu datang Sinoi the Fisherman, sebuah kempen Dungeons &amp; Dragons dan The Lenders of Vraki. Setiap satunya perlu tahu di mana sebuah kampung, berapa lama sesuatu jalan diambil dan siapa yang tinggal di hujungnya. Apabila masing-masing merungkainya sendiri, semuanya semakin terpisah: sebuah bandar berpindah dalam satu permainan dan kekal di tempatnya dalam permainan lain."
+ },
+ "60b194d83641": {
+  "en": "<strong>No game's code is shared.</strong> The Atlas gives data that any engine can read. A few small programs exist in more than one language, and come with worked examples, so each can be tested against the others.",
+  "t": "<strong>Tiada kod permainan yang dikongsi.</strong> Atlas memberi data yang boleh dibaca mana-mana enjin. Beberapa program kecil wujud dalam lebih daripada satu bahasa, dan datang dengan contoh yang sudah diselesaikan, supaya setiap satunya boleh diuji dengan yang lain."
+ },
+ "6180960e2c7a": {
+  "en": "written",
+  "t": "tertulis"
+ },
+ "6621cb0fd6ad": {
+  "en": "What is true in the story. Always wins",
+  "t": "Apa yang benar dalam cerita. Sentiasa menang"
+ },
+ "791236e2aa2a": {
+  "en": "What it keeps",
+  "t": "Apa yang disimpannya"
+ },
+ "83ea5de96cb8": {
+  "en": "Deovandski moves something in the editor and saves a file. The file holds only the changes, and says which version of the map they were made on, so it still fits when the map has moved on since.",
+  "t": "Deovandski menggerakkan sesuatu dalam penyunting dan menyimpan satu fail. Fail itu hanya mengandungi perubahannya, dan menyatakan perubahan itu dibuat pada versi peta yang mana, jadi ia tetap sepadan apabila peta sudah bergerak ke hadapan sejak itu."
+ },
+ "89867c0e444e": {
+  "en": "The lore already says it. The line names the source",
+  "t": "Lore sudah mengatakannya. Baris itu menamakan sumbernya"
+ },
+ "8d13901ee844": {
+  "en": "The town layouts use two more exact words for what comes from a drawing: <em>drawn</em> is on Deovandski's own maps, and <em>stated</em> is in the lore's text.",
+  "t": "Susun atur bandar menggunakan dua lagi perkataan yang lebih tepat untuk apa yang datang daripada lukisan: <em>dilukis</em> bermaksud ada pada peta Deovandski sendiri, dan <em>dinyatakan</em> bermaksud ada dalam teks lore."
+ },
+ "91db15ff8969": {
+  "en": "A program reads the file and says what it would change, and where two changes clash. Nothing is written yet.",
+  "t": "Sebuah program membaca fail itu dan mengatakan apa yang akan diubahnya, dan di mana dua perubahan bertembung. Belum ada apa-apa yang ditulis."
+ },
+ "9f49bf388f76": {
+  "en": "Who keeps what",
+  "t": "Siapa menyimpan apa"
+ },
+ "b01ad59b7b5e": {
+  "en": "Saying whose word it is",
+  "t": "Menyatakan itu kata siapa"
+ },
+ "b01e66972ead": {
+  "en": "Small rules that turned out to matter",
+  "t": "Peraturan kecil yang rupanya penting"
+ },
+ "bc481c9618d0": {
+  "en": "Much of the work is filling gaps. The World Lore may say that a town has a market and not where it stands. A program can suggest a spot, but a suggestion must never pass for lore. So every line of every list says whose word it is:",
+  "t": "Sebahagian besar kerjanya ialah mengisi jurang. Lore Dunia mungkin mengatakan bahawa sebuah bandar ada pasar tetapi tidak mengatakan di mana. Sebuah program boleh menyarankan tempatnya, tetapi saranan tidak boleh sekali-kali dianggap lore. Jadi setiap baris dalam setiap senarai menyatakan itu kata siapa:"
+ },
+ "c0ff8dfc8548": {
+  "en": "How it plays: its rules, its numbers, its look",
+  "t": "Cara ia dimainkan: peraturannya, nombornya, rupanya"
+ },
+ "ce406d828c6b": {
+  "en": "So the Atlas doesn't hold a game. It holds truths and limits. Deovandski put it another way the same day: \"it's more like helping build the system for other games to tap into\".",
+  "t": "Jadi Atlas tidak menyimpan permainan. Ia menyimpan kebenaran dan had. Deovandski mengatakannya dengan cara lain pada hari yang sama: “lebih kepada membantu membina sistem untuk permainan lain gunakan”."
+ },
+ "ced2ec30f12e": {
+  "en": "Each game",
+  "t": "Setiap permainan"
+ },
+ "d724e36aabd3": {
+  "en": "A suggestion that was turned down stays on the list, marked as such. Otherwise somebody would suggest it again a month later.",
+  "t": "Saranan yang ditolak kekal dalam senarai, ditanda begitu. Jika tidak, seseorang akan menyarankannya semula sebulan kemudian."
+ },
+ "e45bba6f9b2a": {
+  "en": "ruled",
+  "t": "diputuskan"
+ },
+ "e56c272a600a": {
+  "en": "One set of borders →",
+  "t": "Satu set sempadan →"
+ },
+ "e5ab65cf23aa": {
+  "en": "The games take it from there the next time they are built.",
+  "t": "Permainan mengambilnya dari situ pada kali berikutnya ia dibina."
+ },
+ "f0c18662c469": {
+  "en": "<strong>Skip what you don't know.</strong> A game that meets a new kind of thing leaves it out instead of stopping. That way the Atlas can grow before every game has caught up.",
+  "t": "<strong>Langkau apa yang tidak dikenali.</strong> Permainan yang bertemu jenis perkara baharu meninggalkannya dan tidak berhenti. Dengan cara itu Atlas boleh berkembang sebelum setiap permainan mengejarnya."
+ },
+ "f6d9b4df6e5c": {
+  "en": "Why an Atlas",
+  "t": "Mengapa sebuah Atlas"
+ },
+ "f82a7b0f5eb9": {
+  "en": "How a change travels",
+  "t": "Bagaimana satu perubahan bergerak"
+ },
+ "fe478d62d6d1": {
+  "en": "with the [Vraki] Atlas being the boundary, the truths, etc., determining the mechanics, so to speak. Rather than just fully implementing a gamified version of it",
+  "t": "dengan [Vraki] Atlas sebagai sempadannya, kebenarannya, dll., yang menentukan mekaniknya, boleh dikatakan begitu. Bukannya terus melaksanakan sepenuhnya versi permainannya"
+ }
+}

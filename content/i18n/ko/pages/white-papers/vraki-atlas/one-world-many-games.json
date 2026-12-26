@@ -1,0 +1,170 @@
+{
+ "022624c0f29c": {
+  "en": "proposed",
+  "t": "제안됨"
+ },
+ "04dfdc1cc00a": {
+  "en": "The official map, the zones and the travel rules, as data that every game reads",
+  "t": "공식 지도, 구역, 여행 규칙. 모든 게임이 읽는 데이터로"
+ },
+ "0bcb68133843": {
+  "en": "<strong>Ids never change, names may.</strong> Everything that points at a place points at its id. So Deovandski can rename a forest without breaking a game.",
+  "t": "<strong>ID는 절대 바뀌지 않지만, 이름은 바뀔 수 있습니다.</strong> 어떤 곳을 가리키는 것은 모두 그 ID를 가리킵니다. 그래서 Deovandski는 게임을 망가뜨리지 않고 숲의 이름을 바꿀 수 있습니다."
+ },
+ "17322929f63b": {
+  "en": "What is being worked out: town layouts, faction history, people, trade, fact sheets, and the tools to look at them",
+  "t": "지금 다듬고 있는 것: 마을 배치도, 세력의 역사, 사람들, 교역, 팩트 시트, 그리고 그것들을 보는 도구"
+ },
+ "243220b47239": {
+  "en": "HusbandOutWorld",
+  "t": "HusbandOutWorld"
+ },
+ "24b2b02fc0a4": {
+  "en": "Deovandski, 2026-12-25",
+  "t": "Deovandski, 2026-12-25"
+ },
+ "25316455bc24": {
+  "en": "One world, many games · #HusbandOutWorld",
+  "t": "하나의 세계, 여러 게임 · #HusbandOutWorld"
+ },
+ "2a5ee69df556": {
+  "en": "Claude suggested it. It waits",
+  "t": "Claude가 제안했습니다. 기다리는 중입니다"
+ },
+ "426c00d50801": {
+  "en": "Deovandski decided it, on a day that is noted",
+  "t": "Deovandski가 결정했습니다. 그 날짜도 적습니다"
+ },
+ "44363ccb8230": {
+  "en": "Word",
+  "t": "말"
+ },
+ "46a244c6baa3": {
+  "en": "decided, 2026-12-24 to 2026-12-26",
+  "t": "결정됨, 2026-12-24부터 2026-12-26까지"
+ },
+ "46bd8e0a88e2": {
+  "en": "A town that is redrawn on Monday is in the games without anybody typing anything twice.",
+  "t": "월요일에 다시 그린 마을은 누가 무엇을 두 번 입력하지 않아도 게임에 들어갑니다."
+ },
+ "4b7860512bcc": {
+  "en": "Deovandski asked for a tool that \"lets me interact with the word map, place points, change things, etc., and then generate a JSON file that I'll drop for you to make it official\" (2026-12-24). That was the map editor. Within two days it had also become the answer to a bigger question: what must be the same everywhere, and what may each game decide?",
+  "t": "Deovandski가 부탁한 도구는 “세계 지도를 다루고, 점을 찍고, 이것저것 바꾸고 할 수 있고, 그다음에 JSON 파일을 만들어 주면 내가 그걸 너한테 건네서 공식으로 만들게 하는” 것이었습니다(2026-12-24). 그것이 지도 편집기였습니다. 이틀 만에 그것은 더 큰 질문의 답도 되었습니다. 무엇이 어디서나 같아야 하고, 무엇을 각 게임이 정해도 될까요?"
+ },
+ "4de72a5eb000": {
+  "en": "HusbandOutWorld looks for new work in the Atlas several times a day, and keeps one pull request open with whatever it finds.",
+  "t": "HusbandOutWorld는 하루에 몇 번씩 Atlas에 새 작업이 있는지 보고, 찾은 것을 모두 담은 풀 리퀘스트를 하나 열어 둡니다."
+ },
+ "534246a8bf5b": {
+  "en": "<strong>The first press selects, and only what is selected can be dragged.</strong> Moving around the map must never move a village by accident.",
+  "t": "<strong>처음 누르면 선택되고, 선택된 것만 끌 수 있습니다.</strong> 지도를 돌아다니다가 실수로 마을을 옮기는 일은 절대 없어야 합니다."
+ },
+ "53b84689ac13": {
+  "en": "The change goes to its home as a pull request. Deovandski reads it and merges it.",
+  "t": "변경은 풀 리퀘스트로 제 집에 갑니다. Deovandski가 읽고 병합합니다."
+ },
+ "56367c7cbdaa": {
+  "en": "A fact has one home. Everybody else copies it when they build, and nobody edits the copy. That is the rule that keeps the rest standing.",
+  "t": "사실에는 집이 하나 있습니다. 다른 모두는 만들 때 그것을 복사하고, 사본은 아무도 편집하지 않습니다. 나머지를 떠받치는 규칙이 바로 이것입니다."
+ },
+ "5b0660aa24be": {
+  "en": "The novels and the World Lore",
+  "t": "소설과 세계관"
+ },
+ "5fc6810dd81c": {
+  "en": "The novels came first, then the World Lore, then the map. After that came Sinoi the Fisherman, a Dungeons &amp; Dragons campaign and The Lenders of Vraki. Each of them needs to know where a village is, how long a road takes and who lives at the end of it. When each one works that out alone, they drift apart: a town moves in one and stays put in another.",
+  "t": "먼저 소설이 나왔고, 다음에 세계관, 그다음에 지도가 나왔습니다. 그 뒤에 Sinoi the Fisherman, Dungeons &amp; Dragons 캠페인, The Lenders of Vraki가 왔습니다. 저마다 마을이 어디 있는지, 길이 얼마나 걸리는지, 그 끝에 누가 사는지 알아야 합니다. 각자 혼자 정하면 서로 멀어집니다. 한 게임에서는 마을이 옮겨지고, 다른 게임에서는 그대로 있게 됩니다."
+ },
+ "60b194d83641": {
+  "en": "<strong>No game's code is shared.</strong> The Atlas gives data that any engine can read. A few small programs exist in more than one language, and come with worked examples, so each can be tested against the others.",
+  "t": "<strong>어떤 게임의 코드도 공유하지 않습니다.</strong> Atlas는 어떤 엔진이든 읽을 수 있는 데이터를 줍니다. 작은 프로그램 몇 개는 여러 언어로 있고, 풀이된 예제가 함께 와서 서로 견주어 시험할 수 있습니다."
+ },
+ "6180960e2c7a": {
+  "en": "written",
+  "t": "쓰인 것"
+ },
+ "6621cb0fd6ad": {
+  "en": "What is true in the story. Always wins",
+  "t": "이야기에서 사실인 것. 언제나 이깁니다"
+ },
+ "791236e2aa2a": {
+  "en": "What it keeps",
+  "t": "보관하는 것"
+ },
+ "83ea5de96cb8": {
+  "en": "Deovandski moves something in the editor and saves a file. The file holds only the changes, and says which version of the map they were made on, so it still fits when the map has moved on since.",
+  "t": "Deovandski가 편집기에서 무언가를 옮기고 파일을 저장합니다. 파일에는 변경한 것만 들어 있고, 지도의 어느 버전에서 바꿨는지도 적혀 있어서, 그사이 지도가 앞으로 나아갔더라도 여전히 맞습니다."
+ },
+ "89867c0e444e": {
+  "en": "The lore already says it. The line names the source",
+  "t": "설정이 이미 말합니다. 줄에 출처를 적습니다"
+ },
+ "8d13901ee844": {
+  "en": "The town layouts use two more exact words for what comes from a drawing: <em>drawn</em> is on Deovandski's own maps, and <em>stated</em> is in the lore's text.",
+  "t": "마을 배치도는 그림에서 온 것에 더 정확한 말 두 가지를 씁니다. <em>그려진 것</em>은 Deovandski의 지도에 있는 것이고, <em>언급된 것</em>은 설정의 글에 있는 것입니다."
+ },
+ "91db15ff8969": {
+  "en": "A program reads the file and says what it would change, and where two changes clash. Nothing is written yet.",
+  "t": "프로그램이 파일을 읽고 무엇이 바뀌는지, 두 변경이 어디서 부딪히는지 알려 줍니다. 아직 아무것도 쓰지 않습니다."
+ },
+ "9f49bf388f76": {
+  "en": "Who keeps what",
+  "t": "누가 무엇을 보관하나"
+ },
+ "b01ad59b7b5e": {
+  "en": "Saying whose word it is",
+  "t": "누구의 말인지 밝히기"
+ },
+ "b01e66972ead": {
+  "en": "Small rules that turned out to matter",
+  "t": "알고 보니 중요했던 작은 규칙들"
+ },
+ "bc481c9618d0": {
+  "en": "Much of the work is filling gaps. The World Lore may say that a town has a market and not where it stands. A program can suggest a spot, but a suggestion must never pass for lore. So every line of every list says whose word it is:",
+  "t": "일의 상당 부분은 빈틈을 메우는 것입니다. 세계관은 마을에 시장이 있다고 말하면서 어디 있는지는 말하지 않기도 합니다. 프로그램이 자리를 제안할 수는 있지만, 제안이 설정으로 통해서는 절대 안 됩니다. 그래서 모든 목록의 모든 줄은 누구의 말인지 밝힙니다."
+ },
+ "c0ff8dfc8548": {
+  "en": "How it plays: its rules, its numbers, its look",
+  "t": "어떻게 플레이하는지: 규칙, 숫자, 모습"
+ },
+ "ce406d828c6b": {
+  "en": "So the Atlas doesn't hold a game. It holds truths and limits. Deovandski put it another way the same day: \"it's more like helping build the system for other games to tap into\".",
+  "t": "그래서 Atlas에는 게임이 들어 있지 않습니다. 진실과 한계가 들어 있습니다. Deovandski는 같은 날 다르게 말하기도 했습니다. “다른 게임들이 끌어다 쓸 시스템을 만드는 걸 돕는 쪽에 가까워.”"
+ },
+ "ced2ec30f12e": {
+  "en": "Each game",
+  "t": "각 게임"
+ },
+ "d724e36aabd3": {
+  "en": "A suggestion that was turned down stays on the list, marked as such. Otherwise somebody would suggest it again a month later.",
+  "t": "거절된 제안도 그렇게 표시되어 목록에 남습니다. 그러지 않으면 한 달 뒤에 누군가 다시 제안할 것입니다."
+ },
+ "e45bba6f9b2a": {
+  "en": "ruled",
+  "t": "판정한 것"
+ },
+ "e56c272a600a": {
+  "en": "One set of borders →",
+  "t": "한 벌의 경계 →"
+ },
+ "e5ab65cf23aa": {
+  "en": "The games take it from there the next time they are built.",
+  "t": "게임들은 다음에 만들어질 때 거기서 가져갑니다."
+ },
+ "f0c18662c469": {
+  "en": "<strong>Skip what you don't know.</strong> A game that meets a new kind of thing leaves it out instead of stopping. That way the Atlas can grow before every game has caught up.",
+  "t": "<strong>모르는 것은 건너뜁니다.</strong> 새로운 종류의 것을 만난 게임은 멈추지 않고 그것을 빼놓습니다. 그래서 모든 게임이 따라잡기 전에도 Atlas는 자랄 수 있습니다."
+ },
+ "f6d9b4df6e5c": {
+  "en": "Why an Atlas",
+  "t": "왜 Atlas인가"
+ },
+ "f82a7b0f5eb9": {
+  "en": "How a change travels",
+  "t": "변경이 전해지는 길"
+ },
+ "fe478d62d6d1": {
+  "en": "with the [Vraki] Atlas being the boundary, the truths, etc., determining the mechanics, so to speak. Rather than just fully implementing a gamified version of it",
+  "t": "[Vraki] Atlas가 경계이고, 진실 같은 거고, 말하자면 메커니즘을 정하는 거지. 그걸 게임으로 만든 버전을 그냥 통째로 구현하는 게 아니라"
+ }
+}

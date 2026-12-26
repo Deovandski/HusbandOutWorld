@@ -1,0 +1,98 @@
+{
+ "2658bba75a13": {
+  "en": "proposed, 2026-12-26. The cold snaps are decided",
+  "t": "propuesto, 2026-12-26. Las olas de frío están decididas"
+ },
+ "2ff9c1d213be": {
+  "en": "The lore says that Sanbi's winter month, Adrian, averages 10 °C. On average days it would never snow there. Deovandski was asked to choose, and picked <strong>cold snaps</strong>: a few days go much deeper, the others are a little milder, and the month keeps its average. Sanbi gets some snow on about 12 days a year.",
+  "t": "El lore dice que el mes de invierno de Sanbi, Adrian, tiene una media de 10 °C. En días normales nunca nevaría allí. Se le pidió a Deovandski que eligiera, y eligió <strong>olas de frío</strong>: unos pocos días bajan mucho más, los demás son un poco más suaves y el mes mantiene su media. Sanbi recibe algo de nieve unos 12 días al año."
+ },
+ "31eb19caf414": {
+  "en": "Danger on the road →",
+  "t": "Peligro en el camino →"
+ },
+ "3a0b7fc8d026": {
+  "en": "Snow in Sanbi",
+  "t": "Nieve en Sanbi"
+ },
+ "43e198165358": {
+  "en": "The idea",
+  "t": "La idea"
+ },
+ "54f8de57f610": {
+  "en": "Who uses it",
+  "t": "Quién lo usa"
+ },
+ "67815690e7cc": {
+  "en": "<strong>It drifts.</strong> The first two move from the south-east to the north-west, about 500 km a day. A storm that is over one town today is over the next one tomorrow.",
+  "t": "<strong>Se desplaza.</strong> Las dos primeras se mueven del sureste al noroeste, unos 500 km al día. Una tormenta que hoy está sobre un pueblo mañana está sobre el siguiente."
+ },
+ "73b49c41c541": {
+  "en": "<strong>Smooth noise.</strong> Instead of rolling for each town, one roll is made for points of a wide net over the map and the days, and everything between them is blended. Nearby places and following days come out alike. Three nets lie on top of each other: big fronts, small showers, and slow wet or dry seasons.",
+  "t": "<strong>Ruido suave.</strong> En vez de tirar los dados para cada pueblo, se tira una vez para los puntos de una red amplia sobre el mapa y los días, y todo lo que hay entre ellos se mezcla. Los lugares cercanos y los días seguidos salen parecidos. Tres redes se superponen: grandes frentes, chubascos pequeños y temporadas lentas, húmedas o secas."
+ },
+ "774f8c27bbd5": {
+  "en": "Deovandski, 2026-12-26",
+  "t": "Deovandski, 2026-12-26"
+ },
+ "7e0c0b3c54fd": {
+  "en": "← Trade and the two kinds of prices",
+  "t": "← El comercio y los dos tipos de precios"
+ },
+ "85459f138407": {
+  "en": "<strong>The World Lore sets the temperature,</strong> by month and by height above the sea. Rain at 2 °C or less falls as snow.",
+  "t": "<strong>El Lore del mundo fija la temperatura,</strong> por mes y por altura sobre el mar. La lluvia a 2 °C o menos cae como nieve."
+ },
+ "8554fb2f6b9e": {
+  "en": "I am thinking of using the date itself as a seed value to determine what the weather is... That way the weather is going to be the same for all games on all those days... And we don't have to store so much information",
+  "t": "Estoy pensando en usar la propia fecha como valor semilla para determinar qué clima hace... Así el clima va a ser el mismo para todos los juegos en todos esos días... Y no tenemos que guardar tanta información"
+ },
+ "86961621fd99": {
+  "en": "A computer's dice aren't really random. Give them the same starting number, the <em>seed</em>, and they roll the same numbers again. If the date is the seed, then Paulin 5th of 1039 always has the same weather, whoever asks.",
+  "t": "Los dados de un ordenador no son realmente aleatorios. Dales el mismo número inicial, la <em>semilla</em>, y vuelven a sacar los mismos números. Si la fecha es la semilla, el Paulin 5 de 1039 tiene siempre el mismo clima, pregunte quien pregunte."
+ },
+ "8aa66a2fe2ce": {
+  "en": "This has a price. Once games use it, neither that number nor the odds may change, because every day of the past would change with them.",
+  "t": "Esto tiene un precio. Una vez que los juegos lo usen, ni ese número ni las probabilidades pueden cambiar, porque cada día del pasado cambiaría con ellos."
+ },
+ "8e562ada2e7e": {
+  "en": "No game does yet. The odds of each climate, the wind, and how warm the desert is still wait for Deovandski. The Lenders of Vraki will stay without weather, because a day there lasts one second.",
+  "t": "Ningún juego todavía. Las probabilidades de cada clima, el viento y lo cálido que es el desierto siguen a la espera de Deovandski. The Lenders of Vraki se quedará sin clima, porque allí un día dura un segundo."
+ },
+ "971df1551190": {
+  "en": "A forecast needs nothing new. It's the same question about a later day.",
+  "t": "Un pronóstico no necesita nada nuevo. Es la misma pregunta sobre un día posterior."
+ },
+ "a82c61d72348": {
+  "en": "It has to agree with the books",
+  "t": "Tiene que coincidir con los libros"
+ },
+ "ac25cc3e80ea": {
+  "en": "The same answer everywhere",
+  "t": "La misma respuesta en todas partes"
+ },
+ "b24663a0b062": {
+  "en": "Volumes 1 to 3 have 17 moments with a date and some weather in them. Volume 2 also says that the storms at sea are worse than last year. A made-up sky that contradicts the novels is no use.",
+  "t": "Los volúmenes 1 a 3 tienen 17 momentos con una fecha y algo de clima. El volumen 2 dice además que las tormentas en el mar son peores que el año pasado. Un cielo inventado que contradice las novelas no sirve de nada."
+ },
+ "c55ea92dab0e": {
+  "en": "The website already did this with the mood of Bahyum Castle (chapter 06). Weather is harder. A mood is one value a day. Weather has a place, it moves, and tomorrow should look a bit like today.",
+  "t": "El sitio ya hacía esto con el humor del castillo de Bahyum (capítulo 06). El clima es más difícil. Un humor es un valor al día. El clima tiene un lugar, se mueve, y el de mañana debería parecerse un poco al de hoy."
+ },
+ "df3827aca54a": {
+  "en": "Weather from the date · #HusbandOutWorld",
+  "t": "El clima a partir de la fecha · #HusbandOutWorld"
+ },
+ "ed2a92d3a8bb": {
+  "en": "The steps exist in three programming languages, for websites, for the games' engine and for tools. Computers can disagree in the last digits of a sine or a power, and one wrong digit could turn rain into sun. So the steps use only whole numbers for the dice, and then plus, minus, times, divided by and square roots, which every computer does alike. 20,000 random questions gave the same answers in all three.",
+  "t": "Los pasos existen en tres lenguajes de programación, para los sitios web, para el motor de los juegos y para las herramientas. Los ordenadores pueden discrepar en las últimas cifras de un seno o una potencia, y una cifra equivocada podría convertir la lluvia en sol. Así que los pasos usan solo números enteros para los dados, y luego sumas, restas, multiplicaciones, divisiones y raíces cuadradas, que todos los ordenadores hacen igual. 20.000 preguntas al azar dieron las mismas respuestas en los tres."
+ },
+ "f6373d9fbb01": {
+  "en": "<strong>The climate decides what \"wet\" means.</strong> There are ten climates over the 53 zones. The same wetness is a shower in a forest and a cloud in the desert.",
+  "t": "<strong>El clima de cada zona decide qué significa «húmedo».</strong> Hay diez climas en las 53 zonas. La misma humedad es un chubasco en un bosque y una nube en el desierto."
+ },
+ "fabcd9830519": {
+  "en": "There is one number that shifts the whole sky, the same for all of Vraki. So the program tried one number after another, and asked each time: is it raining on the days it rains in the books? The number that was kept is the first that gets all 17 moments right, and the storms too.",
+  "t": "Hay un número que desplaza el cielo entero, el mismo para todo Vraki. Así que el programa probó un número tras otro, y cada vez preguntó: ¿llueve los días en que llueve en los libros? El número que se quedó es el primero que acierta los 17 momentos, y también las tormentas."
+ }
+}

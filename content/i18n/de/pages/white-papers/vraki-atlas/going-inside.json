@@ -1,0 +1,166 @@
+{
+ "0d8513614612": {
+  "en": "citizens",
+  "t": "Bürger"
+ },
+ "148ba2d23619": {
+  "en": "Nobody",
+  "t": "Niemand"
+ },
+ "1956ec7fa206": {
+  "en": "<strong>Sanbi Castle</strong> follows Deovandski's own floor plans. Its rooms were laid out together with Sinoi the Fisherman, the first game that needed them.",
+  "t": "<strong>Burg Sanbi</strong> folgt Deovandskis eigenen Etagenplänen. Ihre Räume wurden zusammen mit Sinoi the Fisherman angeordnet, dem ersten Spiel, das sie brauchte."
+ },
+ "1cebfe741052": {
+  "en": "An embassy in pixel art, cut open to show its seven floors: the hall with its desks at the bottom, libraries and offices above it, Wingas near the top, and one stairwell up the middle.",
+  "t": "Eine Botschaft in Pixel-Art, aufgeschnitten, um ihre sieben Stockwerke zu zeigen: unten die Halle mit ihren Schaltern, darüber Bibliotheken und Büros, Wingas nahe der Spitze und ein einziges Treppenhaus in der Mitte."
+ },
+ "222b3e11200d": {
+  "en": "danger",
+  "t": "Gefahr"
+ },
+ "37b366de348a": {
+  "en": "Whoever has a Forway badge",
+  "t": "Wer einen Ausweis von Forway hat"
+ },
+ "3cad1f8ec031": {
+  "en": "Two views are joined by a door. A door has a spot in each view and an id that never changes. A program checks two rules each time:",
+  "t": "Zwei Ansichten sind durch eine Tür verbunden. Eine Tür hat in jeder Ansicht eine Stelle und eine ID, die sich nie ändert. Ein Programm prüft jedes Mal zwei Regeln:"
+ },
+ "3d8de9539caf": {
+  "en": "<strong>Sundeath</strong> has two main tunnels, not the web of them that a first draft had.",
+  "t": "<strong>Sundeath</strong> hat zwei Haupttunnel, nicht das Netz aus Tunneln, das ein erster Entwurf hatte."
+ },
+ "3f4bd29fecf4": {
+  "en": "Every door leads to a view that exists.",
+  "t": "Jede Tür führt zu einer Ansicht, die es gibt."
+ },
+ "411a7b89f008": {
+  "en": "A game that doesn't know a kind of view yet leaves it out, together with the doors that lead to it. So new insides can be added before every game can show them.",
+  "t": "Ein Spiel, das eine Art von Ansicht noch nicht kennt, lässt sie weg, zusammen mit den Türen, die dorthin führen. So können neue Innenräume hinzukommen, bevor jedes Spiel sie zeigen kann."
+ },
+ "41c78aaf03bd": {
+  "en": "Who may pass",
+  "t": "Wer durchdarf"
+ },
+ "5064ad71899d": {
+  "en": "\"We will build the pipeline to allow travel everywhere, but only certain people can go certain places\" (Deovandski, 2026-12-25).",
+  "t": "„Wir bauen die Pipeline so, dass man überallhin reisen kann, aber nur bestimmte Leute dürfen an bestimmte Orte“ (Deovandski, 2026-12-25)."
+ },
+ "530b3d84647e": {
+  "en": "Its floors came from asking. The World Lore had a question mark for two of them, and Deovandski filled both in. Forway's own embassy is the lowest floors of its palace, so those two drawings share the code that draws a floor, and a change to one is a change to the other.",
+  "t": "Ihre Stockwerke kamen durchs Fragen zustande. Die Weltlore hatte bei zweien davon ein Fragezeichen, und Deovandski hat beide ausgefüllt. Forways eigene Botschaft sind die untersten Stockwerke seines Palasts, also teilen sich diese beiden Zeichnungen den Code, der ein Stockwerk zeichnet, und eine Änderung an der einen ist eine Änderung an der anderen."
+ },
+ "57e0e3b550b6": {
+  "en": "The Atlas says what is true about a door. It never says what a game does about it.",
+  "t": "Der Atlas sagt, was über eine Tür wahr ist. Er sagt nie, was ein Spiel daraus macht."
+ },
+ "61c9b2b17db7": {
+  "en": "public",
+  "t": "öffentlich"
+ },
+ "631cd0a15f8c": {
+  "en": "People who work there",
+  "t": "Menschen, die dort arbeiten"
+ },
+ "64ffe8c5adc3": {
+  "en": "Learning a building by drawing it",
+  "t": "Ein Gebäude kennenlernen, indem man es zeichnet"
+ },
+ "6b9c986f1c5d": {
+  "en": "Who may go where",
+  "t": "Wer wohin darf"
+ },
+ "6ccb4b7c39a6": {
+  "en": "staff",
+  "t": "Personal"
+ },
+ "780b908b4994": {
+  "en": "<strong>The palace</strong> has to be three times as tall as an embassy. Its stairs go up the middle, \"like a spiral shape. But with hard corners\".",
+  "t": "<strong>Der Palast</strong> muss dreimal so hoch sein wie eine Botschaft. Seine Treppe führt in der Mitte nach oben, „wie eine Spiralform. Aber mit harten Ecken“."
+ },
+ "7b3e7b60cae3": {
+  "en": "Each of these was wrong at first, and each was found by looking at a picture. A drawing is a good way to ask a question.",
+  "t": "Jedes davon war zuerst falsch, und jedes wurde beim Anschauen eines Bildes gefunden. Eine Zeichnung ist eine gute Art, eine Frage zu stellen."
+ },
+ "800caaa315d1": {
+  "en": "Every door has its other side, so there is always a way back.",
+  "t": "Jede Tür hat ihre andere Seite, also gibt es immer einen Weg zurück."
+ },
+ "83e6b6fbbd7b": {
+  "en": "Many towns have an embassy, and the lore says they are built alike. So there is one view that all of them share. Whoever walks out of it comes back to the town they came from. A new embassy costs one line.",
+  "t": "Viele Städte haben eine Botschaft, und die Lore sagt, dass sie gleich gebaut sind. Also gibt es eine einzige Ansicht, die sie sich alle teilen. Wer hinausgeht, kommt in die Stadt zurück, aus der er gekommen ist. Eine neue Botschaft kostet eine Zeile."
+ },
+ "9328842ce111": {
+  "en": "In one game a guard may turn the player away at a staff door. In another, a thief may get through it. Both are right about the door.",
+  "t": "In einem Spiel weist eine Wache den Spieler an einer Personaltür vielleicht ab. In einem anderen kommt ein Dieb vielleicht hindurch. Beide haben recht, was die Tür angeht."
+ },
+ "9b5641a96c41": {
+  "en": "Anyone",
+  "t": "Alle"
+ },
+ "9b7a896c3bf4": {
+  "en": "Anyone who is brave enough",
+  "t": "Alle, die mutig genug sind"
+ },
+ "a1c3a796a6ec": {
+  "en": "Whoever is invited",
+  "t": "Wer eingeladen ist"
+ },
+ "a1ff008cf906": {
+  "en": "People of that town",
+  "t": "Menschen aus dieser Stadt"
+ },
+ "a3818a1a6983": {
+  "en": "Doors",
+  "t": "Türen"
+ },
+ "adac3846b477": {
+  "en": "badge",
+  "t": "Ausweis"
+ },
+ "b8f533ac0ebe": {
+  "en": "There are 30 second views. Nineteen are lighthouses, because every lighthouse on the map got one. The others are the inside of Gandew, the outside of Sundeath, an embassy, Forway's palace, and seven views of Sanbi Castle.",
+  "t": "Es gibt 30 zweite Ansichten. Neunzehn sind Leuchttürme, weil jeder Leuchtturm auf der Karte eine bekommen hat. Die anderen sind das Innere von Gandew, das Äußere von Sundeath, eine Botschaft, der Palast von Forway und sieben Ansichten von Burg Sanbi."
+ },
+ "b97e6041c777": {
+  "en": "← Towns from above",
+  "t": "← Städte von oben"
+ },
+ "c78ec793bb2d": {
+  "en": "One embassy for every town",
+  "t": "Eine Botschaft für jede Stadt"
+ },
+ "cd831f48d918": {
+  "en": "The idea came with the first mountain city: \"I think we need to actually propose two views\" (Deovandski, 2026-12-24). One from the outside, and then one from the inside. It grew from there into a stack: the world map, the town, the building, the floor, and back.",
+  "t": "Die Idee kam mit der ersten Bergstadt: „Ich glaube, wir müssen eigentlich zwei Ansichten vorschlagen“ (Deovandski, 2026-12-24). Eine von außen und dann eine von innen. Daraus wurde ein Stapel: die Weltkarte, die Stadt, das Gebäude, das Stockwerk, und wieder zurück."
+ },
+ "d46d6401fe07": {
+  "en": "Going inside · #HusbandOutWorld",
+  "t": "Nach drinnen gehen · #HusbandOutWorld"
+ },
+ "d7db4e88922b": {
+  "en": "<strong>Gandew</strong> has its elevators in the middle of the mountain, and stairs scattered around \"like a shopping mall\".",
+  "t": "<strong>Gandew</strong> hat seine Aufzüge in der Mitte des Berges und Treppen überall verteilt „wie ein Einkaufszentrum“."
+ },
+ "e688520a1703": {
+  "en": "Places that never stay the same →",
+  "t": "Orte, die nie gleich bleiben →"
+ },
+ "e8d0636f775f": {
+  "en": "Where the desks stand on those floors is settled: \"make sure this is set in stone as to where things are at\" (Deovandski, 2026-12-26). The games open their menus at these spots, so a desk that moved would take a menu with it.",
+  "t": "Wo die Schalter auf diesen Stockwerken stehen, ist geklärt: „stell sicher, dass in Stein gemeißelt ist, wo die Dinge sind“ (Deovandski, 2026-12-26). Die Spiele öffnen ihre Menüs an diesen Stellen, also würde ein verschobener Schalter ein Menü mitnehmen."
+ },
+ "ea88fbaa99b7": {
+  "en": "closed",
+  "t": "geschlossen"
+ },
+ "f8122851dbc0": {
+  "en": "guests",
+  "t": "Gäste"
+ },
+ "f9a03b0de842": {
+  "en": "One place, several views",
+  "t": "Ein Ort, mehrere Ansichten"
+ }
+}

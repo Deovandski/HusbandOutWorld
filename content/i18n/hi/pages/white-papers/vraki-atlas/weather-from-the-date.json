@@ -1,0 +1,98 @@
+{
+ "2658bba75a13": {
+  "en": "proposed, 2026-12-26. The cold snaps are decided",
+  "t": "सुझाया हुआ, 2026-12-26। शीत लहरें तय हैं"
+ },
+ "2ff9c1d213be": {
+  "en": "The lore says that Sanbi's winter month, Adrian, averages 10 °C. On average days it would never snow there. Deovandski was asked to choose, and picked <strong>cold snaps</strong>: a few days go much deeper, the others are a little milder, and the month keeps its average. Sanbi gets some snow on about 12 days a year.",
+  "t": "कहानी कहती है कि सनबी के सर्दी के महीने एड्रियन का औसत 10 °C है। औसत दिनों में वहाँ कभी बर्फ़ नहीं गिरेगी। Deovandski से चुनने को कहा गया, और चुनी गईं <strong>शीत लहरें</strong>: कुछ दिन बहुत नीचे जाते हैं, बाक़ी थोड़े नरम रहते हैं, और महीना अपना औसत बनाए रखता है। सनबी में साल में लगभग 12 दिन कुछ बर्फ़ गिरती है।"
+ },
+ "31eb19caf414": {
+  "en": "Danger on the road →",
+  "t": "सड़क पर ख़तरा →"
+ },
+ "3a0b7fc8d026": {
+  "en": "Snow in Sanbi",
+  "t": "सनबी में बर्फ़"
+ },
+ "43e198165358": {
+  "en": "The idea",
+  "t": "विचार"
+ },
+ "54f8de57f610": {
+  "en": "Who uses it",
+  "t": "इसे कौन इस्तेमाल करता है"
+ },
+ "67815690e7cc": {
+  "en": "<strong>It drifts.</strong> The first two move from the south-east to the north-west, about 500 km a day. A storm that is over one town today is over the next one tomorrow.",
+  "t": "<strong>वह बहता है।</strong> पहले दो दक्षिण-पूर्व से उत्तर-पश्चिम की ओर चलते हैं, दिन में लगभग 500 किमी। जो तूफ़ान आज एक क़स्बे पर है, वह कल अगले पर होगा।"
+ },
+ "73b49c41c541": {
+  "en": "<strong>Smooth noise.</strong> Instead of rolling for each town, one roll is made for points of a wide net over the map and the days, and everything between them is blended. Nearby places and following days come out alike. Three nets lie on top of each other: big fronts, small showers, and slow wet or dry seasons.",
+  "t": "<strong>चिकना नॉइज़।</strong> हर क़स्बे के लिए पासा फेंकने के बजाय, नक़्शे और दिनों पर फैले एक चौड़े जाल के बिंदुओं के लिए एक बार फेंका जाता है, और उनके बीच का सब कुछ आपस में मिला दिया जाता है। इसलिए पास की जगहें और अगले दिन एक जैसे निकलते हैं। तीन जाल एक-दूसरे के ऊपर हैं: बड़े मोर्चे, छोटी बौछारें, और धीमे गीले या सूखे दौर।"
+ },
+ "774f8c27bbd5": {
+  "en": "Deovandski, 2026-12-26",
+  "t": "Deovandski, 2026-12-26"
+ },
+ "7e0c0b3c54fd": {
+  "en": "← Trade and the two kinds of prices",
+  "t": "← व्यापार और दो तरह की क़ीमतें"
+ },
+ "85459f138407": {
+  "en": "<strong>The World Lore sets the temperature,</strong> by month and by height above the sea. Rain at 2 °C or less falls as snow.",
+  "t": "<strong>तापमान संसार तय करता है,</strong> महीने के हिसाब से और समुद्र तल से ऊँचाई के हिसाब से। 2 °C या उससे कम पर बारिश बर्फ़ बनकर गिरती है।"
+ },
+ "8554fb2f6b9e": {
+  "en": "I am thinking of using the date itself as a seed value to determine what the weather is... That way the weather is going to be the same for all games on all those days... And we don't have to store so much information",
+  "t": "मैं सोच रहा हूँ कि तारीख़ को ही सीड वैल्यू बना दें, जिससे तय हो कि मौसम कैसा है... इस तरह उन सारे दिनों में सारे गेमों का मौसम एक जैसा होगा... और हमें इतनी जानकारी सहेजनी नहीं पड़ेगी"
+ },
+ "86961621fd99": {
+  "en": "A computer's dice aren't really random. Give them the same starting number, the <em>seed</em>, and they roll the same numbers again. If the date is the seed, then Paulin 5th of 1039 always has the same weather, whoever asks.",
+  "t": "कंप्यूटर के पासे सचमुच बेतरतीब नहीं होते। उन्हें वही शुरुआती संख्या दो, यानी <em>सीड</em>, और वे फिर वही संख्याएँ फेंकते हैं। अगर तारीख़ सीड है, तो 5 पॉलिन 1039 का मौसम हमेशा एक ही होगा, पूछने वाला कोई भी हो।"
+ },
+ "8aa66a2fe2ce": {
+  "en": "This has a price. Once games use it, neither that number nor the odds may change, because every day of the past would change with them.",
+  "t": "इसकी एक क़ीमत है। एक बार गेम इसका इस्तेमाल करने लगें, तो न वह संख्या बदल सकती है न संभावनाएँ, क्योंकि उनके साथ अतीत का हर दिन बदल जाएगा।"
+ },
+ "8e562ada2e7e": {
+  "en": "No game does yet. The odds of each climate, the wind, and how warm the desert is still wait for Deovandski. The Lenders of Vraki will stay without weather, because a day there lasts one second.",
+  "t": "अभी कोई गेम नहीं। हर जलवायु की संभावनाएँ, हवा, और रेगिस्तान कितना गर्म है, ये अब भी Deovandski का इंतज़ार कर रहे हैं। The Lenders of Vraki बिना मौसम के रहेगा, क्योंकि वहाँ एक दिन एक सेकंड का होता है।"
+ },
+ "971df1551190": {
+  "en": "A forecast needs nothing new. It's the same question about a later day.",
+  "t": "पूर्वानुमान को कुछ नया नहीं चाहिए। वह बाद के किसी दिन के बारे में वही सवाल है।"
+ },
+ "a82c61d72348": {
+  "en": "It has to agree with the books",
+  "t": "इसे किताबों से मेल खाना है"
+ },
+ "ac25cc3e80ea": {
+  "en": "The same answer everywhere",
+  "t": "हर जगह एक ही जवाब"
+ },
+ "b24663a0b062": {
+  "en": "Volumes 1 to 3 have 17 moments with a date and some weather in them. Volume 2 also says that the storms at sea are worse than last year. A made-up sky that contradicts the novels is no use.",
+  "t": "खंड 1 से 3 में 17 पल ऐसे हैं जिनमें तारीख़ है और कुछ मौसम भी। खंड 2 यह भी कहता है कि समुद्र के तूफ़ान पिछले साल से बुरे हैं। उपन्यासों को झुठलाने वाला गढ़ा हुआ आसमान किसी काम का नहीं।"
+ },
+ "c55ea92dab0e": {
+  "en": "The website already did this with the mood of Bahyum Castle (chapter 06). Weather is harder. A mood is one value a day. Weather has a place, it moves, and tomorrow should look a bit like today.",
+  "t": "वेबसाइट बाह्युम क़िले के मूड के साथ यह पहले से करती थी (अध्याय 06)। मौसम ज़्यादा मुश्किल है। मूड दिन का एक मान है। मौसम की एक जगह होती है, वह चलता है, और आने वाला कल थोड़ा आज जैसा दिखना चाहिए।"
+ },
+ "df3827aca54a": {
+  "en": "Weather from the date · #HusbandOutWorld",
+  "t": "तारीख़ से मौसम · #HusbandOutWorld"
+ },
+ "ed2a92d3a8bb": {
+  "en": "The steps exist in three programming languages, for websites, for the games' engine and for tools. Computers can disagree in the last digits of a sine or a power, and one wrong digit could turn rain into sun. So the steps use only whole numbers for the dice, and then plus, minus, times, divided by and square roots, which every computer does alike. 20,000 random questions gave the same answers in all three.",
+  "t": "ये क़दम तीन प्रोग्रामिंग भाषाओं में हैं, वेबसाइटों के लिए, गेमों के इंजन के लिए और औज़ारों के लिए। साइन या घात के आख़िरी अंकों पर कंप्यूटर असहमत हो सकते हैं, और एक ग़लत अंक बारिश को धूप बना सकता है। इसलिए क़दम पासों के लिए सिर्फ़ पूर्ण संख्याएँ इस्तेमाल करते हैं, और फिर जोड़, घटाव, गुणा, भाग और वर्गमूल, जो हर कंप्यूटर एक जैसे करता है। 20,000 बेतरतीब सवालों ने तीनों में एक ही जवाब दिए।"
+ },
+ "f6373d9fbb01": {
+  "en": "<strong>The climate decides what \"wet\" means.</strong> There are ten climates over the 53 zones. The same wetness is a shower in a forest and a cloud in the desert.",
+  "t": "<strong>जलवायु तय करती है कि “गीला” का मतलब क्या है।</strong> 53 ज़ोनों पर दस जलवायु हैं। वही गीलापन जंगल में बौछार है और रेगिस्तान में बादल।"
+ },
+ "fabcd9830519": {
+  "en": "There is one number that shifts the whole sky, the same for all of Vraki. So the program tried one number after another, and asked each time: is it raining on the days it rains in the books? The number that was kept is the first that gets all 17 moments right, and the storms too.",
+  "t": "एक संख्या है जो पूरे आसमान को खिसकाती है, सारे व्राकी के लिए एक ही। इसलिए प्रोग्राम ने एक के बाद एक संख्या आज़माई, और हर बार पूछा: क्या उन दिनों बारिश हो रही है जिन दिनों किताबों में होती है? जो संख्या रखी गई, वह पहली है जो सभी 17 पलों में सही निकलती है, और तूफ़ानों में भी।"
+ }
+}

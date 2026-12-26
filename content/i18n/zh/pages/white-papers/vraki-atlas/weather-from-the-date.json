@@ -1,0 +1,98 @@
+{
+ "2658bba75a13": {
+  "en": "proposed, 2026-12-26. The cold snaps are decided",
+  "t": "提议，2026-12-26。寒潮已决定"
+ },
+ "2ff9c1d213be": {
+  "en": "The lore says that Sanbi's winter month, Adrian, averages 10 °C. On average days it would never snow there. Deovandski was asked to choose, and picked <strong>cold snaps</strong>: a few days go much deeper, the others are a little milder, and the month keeps its average. Sanbi gets some snow on about 12 days a year.",
+  "t": "世界观说，桑比的冬季月份阿德里安平均是 10 °C。在普通的日子里，那里永远不会下雪。我们请 Deovandski 做选择，他选了<strong>寒潮</strong>：有几天会冷得多，其他日子则稍微暖和一点，而这个月的平均值不变。桑比每年大约有 12 天会下点雪。"
+ },
+ "31eb19caf414": {
+  "en": "Danger on the road →",
+  "t": "路上的危险 →"
+ },
+ "3a0b7fc8d026": {
+  "en": "Snow in Sanbi",
+  "t": "桑比的雪"
+ },
+ "43e198165358": {
+  "en": "The idea",
+  "t": "构想"
+ },
+ "54f8de57f610": {
+  "en": "Who uses it",
+  "t": "谁在使用它"
+ },
+ "67815690e7cc": {
+  "en": "<strong>It drifts.</strong> The first two move from the south-east to the north-west, about 500 km a day. A storm that is over one town today is over the next one tomorrow.",
+  "t": "<strong>它会漂移。</strong>前两张网从东南向西北移动，每天大约 500 公里。今天在一座城镇上空的风暴，明天就在下一座城镇上空。"
+ },
+ "73b49c41c541": {
+  "en": "<strong>Smooth noise.</strong> Instead of rolling for each town, one roll is made for points of a wide net over the map and the days, and everything between them is blended. Nearby places and following days come out alike. Three nets lie on top of each other: big fronts, small showers, and slow wet or dry seasons.",
+  "t": "<strong>平滑噪声。</strong>不是为每座城镇各掷一次骰子，而是在地图和日子上铺开一张宽大的网，为网上的点掷骰子，点与点之间的一切都平滑过渡。相近的地点和相邻的日子就会相似。三张网叠在一起：大的锋面、小的阵雨，以及缓慢的湿季或旱季。"
+ },
+ "774f8c27bbd5": {
+  "en": "Deovandski, 2026-12-26",
+  "t": "Deovandski，2026-12-26"
+ },
+ "7e0c0b3c54fd": {
+  "en": "← Trade and the two kinds of prices",
+  "t": "← 贸易和两种价格"
+ },
+ "85459f138407": {
+  "en": "<strong>The World Lore sets the temperature,</strong> by month and by height above the sea. Rain at 2 °C or less falls as snow.",
+  "t": "<strong>气温由世界观规定，</strong>按月份和海拔高度而定。2 °C 或更低时，雨会变成雪。"
+ },
+ "8554fb2f6b9e": {
+  "en": "I am thinking of using the date itself as a seed value to determine what the weather is... That way the weather is going to be the same for all games on all those days... And we don't have to store so much information",
+  "t": "我在考虑用日期本身作为种子值来决定天气……这样在那些日子里，所有游戏的天气都会一样……而且我们不必存那么多信息"
+ },
+ "86961621fd99": {
+  "en": "A computer's dice aren't really random. Give them the same starting number, the <em>seed</em>, and they roll the same numbers again. If the date is the seed, then Paulin 5th of 1039 always has the same weather, whoever asks.",
+  "t": "电脑的骰子其实并不随机。给它们同一个起始数字，也就是<em>种子</em>，它们就会再次掷出同样的数字。如果日期就是种子，那么 1039 年保林 5 日的天气永远一样，不管是谁来问。"
+ },
+ "8aa66a2fe2ce": {
+  "en": "This has a price. Once games use it, neither that number nor the odds may change, because every day of the past would change with them.",
+  "t": "这是有代价的。一旦游戏用上了它，这个数字和概率就都不能再改，因为过去的每一天都会跟着变。"
+ },
+ "8e562ada2e7e": {
+  "en": "No game does yet. The odds of each climate, the wind, and how warm the desert is still wait for Deovandski. The Lenders of Vraki will stay without weather, because a day there lasts one second.",
+  "t": "目前还没有哪款游戏在用。每种气候的概率、风，以及沙漠有多热，仍在等 Deovandski。The Lenders of Vraki 会一直没有天气，因为那里的一天只有一秒。"
+ },
+ "971df1551190": {
+  "en": "A forecast needs nothing new. It's the same question about a later day.",
+  "t": "天气预报不需要任何新东西。它就是同一个问题，只是问的是以后的某一天。"
+ },
+ "a82c61d72348": {
+  "en": "It has to agree with the books",
+  "t": "它必须和书一致"
+ },
+ "ac25cc3e80ea": {
+  "en": "The same answer everywhere",
+  "t": "处处都是同一个答案"
+ },
+ "b24663a0b062": {
+  "en": "Volumes 1 to 3 have 17 moments with a date and some weather in them. Volume 2 also says that the storms at sea are worse than last year. A made-up sky that contradicts the novels is no use.",
+  "t": "第 1 至 3 卷中，有 17 个时刻既有日期又写到了天气。第 2 卷还说，海上的风暴比去年更厉害。编造出来的天空要是和小说矛盾，就毫无用处。"
+ },
+ "c55ea92dab0e": {
+  "en": "The website already did this with the mood of Bahyum Castle (chapter 06). Weather is harder. A mood is one value a day. Weather has a place, it moves, and tomorrow should look a bit like today.",
+  "t": "网站早就用同样的办法处理巴休姆城堡的心情（第 06 章）。天气更难。心情一天只有一个值。天气有地点，会移动，而且明天应该和今天有点像。"
+ },
+ "df3827aca54a": {
+  "en": "Weather from the date · #HusbandOutWorld",
+  "t": "由日期决定的天气 · #HusbandOutWorld"
+ },
+ "ed2a92d3a8bb": {
+  "en": "The steps exist in three programming languages, for websites, for the games' engine and for tools. Computers can disagree in the last digits of a sine or a power, and one wrong digit could turn rain into sun. So the steps use only whole numbers for the dice, and then plus, minus, times, divided by and square roots, which every computer does alike. 20,000 random questions gave the same answers in all three.",
+  "t": "这些步骤有三种编程语言的版本，分别给网站、游戏引擎和工具使用。不同的电脑在算正弦或乘方时，最后几位数字可能不一致，而错一位就可能把雨变成晴天。所以这些步骤的骰子只用整数，之后只用加、减、乘、除和平方根，这些每台电脑算出来都一样。20,000 个随机问题，在三个版本里给出了相同的答案。"
+ },
+ "f6373d9fbb01": {
+  "en": "<strong>The climate decides what \"wet\" means.</strong> There are ten climates over the 53 zones. The same wetness is a shower in a forest and a cloud in the desert.",
+  "t": "<strong>“湿”是什么意思，由气候决定。</strong>53 个分区共有十种气候。同样的湿度，在森林是阵雨，在沙漠是一朵云。"
+ },
+ "fabcd9830519": {
+  "en": "There is one number that shifts the whole sky, the same for all of Vraki. So the program tried one number after another, and asked each time: is it raining on the days it rains in the books? The number that was kept is the first that gets all 17 moments right, and the storms too.",
+  "t": "有一个数字能整体移动天空，对整个弗拉基都一样。所以程序一个数字接一个数字地试，每次都问：书里下雨的那些日子，这里在下雨吗？留下来的那个数字，是第一个让全部 17 个时刻都对上、连风暴也对上的。"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "2658bba75a13": {
+  "en": "proposed, 2026-12-26. The cold snaps are decided",
+  "t": "đề xuất, 2026-12-26. Các đợt rét thì đã quyết định"
+ },
+ "2ff9c1d213be": {
+  "en": "The lore says that Sanbi's winter month, Adrian, averages 10 °C. On average days it would never snow there. Deovandski was asked to choose, and picked <strong>cold snaps</strong>: a few days go much deeper, the others are a little milder, and the month keeps its average. Sanbi gets some snow on about 12 days a year.",
+  "t": "Lore nói rằng tháng mùa đông của Sanbi, tháng Adrian, trung bình là 10 °C. Với những ngày bình thường thì ở đó không bao giờ có tuyết. Deovandski được hỏi để chọn, và đã chọn <strong>các đợt rét</strong>: vài ngày lạnh hơn hẳn, những ngày còn lại ấm hơn một chút, và tháng vẫn giữ mức trung bình. Sanbi có chút tuyết vào khoảng 12 ngày mỗi năm."
+ },
+ "31eb19caf414": {
+  "en": "Danger on the road →",
+  "t": "Hiểm nguy trên đường →"
+ },
+ "3a0b7fc8d026": {
+  "en": "Snow in Sanbi",
+  "t": "Tuyết ở Sanbi"
+ },
+ "43e198165358": {
+  "en": "The idea",
+  "t": "Ý tưởng"
+ },
+ "54f8de57f610": {
+  "en": "Who uses it",
+  "t": "Ai dùng nó"
+ },
+ "67815690e7cc": {
+  "en": "<strong>It drifts.</strong> The first two move from the south-east to the north-west, about 500 km a day. A storm that is over one town today is over the next one tomorrow.",
+  "t": "<strong>Nó trôi đi.</strong> Hai lưới đầu di chuyển từ đông nam lên tây bắc, khoảng 500 km mỗi ngày. Cơn bão hôm nay ở trên thị trấn này thì ngày mai ở trên thị trấn kế tiếp."
+ },
+ "73b49c41c541": {
+  "en": "<strong>Smooth noise.</strong> Instead of rolling for each town, one roll is made for points of a wide net over the map and the days, and everything between them is blended. Nearby places and following days come out alike. Three nets lie on top of each other: big fronts, small showers, and slow wet or dry seasons.",
+  "t": "<strong>Nhiễu mượt.</strong> Thay vì tung xúc xắc cho từng thị trấn, ta tung một lần cho các điểm của một tấm lưới thưa trải trên bản đồ và các ngày, rồi hòa trộn mọi thứ ở giữa. Những nơi gần nhau và những ngày liền nhau ra kết quả giống nhau. Ba tấm lưới chồng lên nhau: các front lớn, các trận mưa rào nhỏ, và các mùa ẩm hoặc khô đổi chậm."
+ },
+ "774f8c27bbd5": {
+  "en": "Deovandski, 2026-12-26",
+  "t": "Deovandski, 2026-12-26"
+ },
+ "7e0c0b3c54fd": {
+  "en": "← Trade and the two kinds of prices",
+  "t": "← Thương mại và hai loại giá"
+ },
+ "85459f138407": {
+  "en": "<strong>The World Lore sets the temperature,</strong> by month and by height above the sea. Rain at 2 °C or less falls as snow.",
+  "t": "<strong>Thế giới quan định nhiệt độ,</strong> theo tháng và theo độ cao so với mực nước biển. Mưa ở 2 °C trở xuống thì rơi thành tuyết."
+ },
+ "8554fb2f6b9e": {
+  "en": "I am thinking of using the date itself as a seed value to determine what the weather is... That way the weather is going to be the same for all games on all those days... And we don't have to store so much information",
+  "t": "Mình đang nghĩ đến chuyện dùng chính ngày tháng làm giá trị seed để xác định thời tiết là gì... Như vậy thời tiết sẽ giống nhau cho mọi trò chơi vào mọi ngày đó... Và ta không phải lưu nhiều thông tin đến thế"
+ },
+ "86961621fd99": {
+  "en": "A computer's dice aren't really random. Give them the same starting number, the <em>seed</em>, and they roll the same numbers again. If the date is the seed, then Paulin 5th of 1039 always has the same weather, whoever asks.",
+  "t": "Xúc xắc của máy tính không thật sự ngẫu nhiên. Đưa cho chúng cùng một số khởi đầu, gọi là <em>seed</em>, thì chúng lại tung ra đúng những con số ấy. Nếu ngày tháng là seed, thì ngày 5 tháng Paulin năm 1039 lúc nào cũng có cùng một thời tiết, bất kể ai hỏi."
+ },
+ "8aa66a2fe2ce": {
+  "en": "This has a price. Once games use it, neither that number nor the odds may change, because every day of the past would change with them.",
+  "t": "Việc này có cái giá của nó. Một khi các trò chơi đã dùng, cả con số ấy lẫn các xác suất đều không được đổi, vì mọi ngày trong quá khứ sẽ đổi theo."
+ },
+ "8e562ada2e7e": {
+  "en": "No game does yet. The odds of each climate, the wind, and how warm the desert is still wait for Deovandski. The Lenders of Vraki will stay without weather, because a day there lasts one second.",
+  "t": "Chưa trò chơi nào dùng. Xác suất của từng loại khí hậu, gió, và sa mạc nóng đến mức nào vẫn đang chờ Deovandski. The Lenders of Vraki sẽ tiếp tục không có thời tiết, vì một ngày ở đó chỉ kéo dài một giây."
+ },
+ "971df1551190": {
+  "en": "A forecast needs nothing new. It's the same question about a later day.",
+  "t": "Dự báo không cần gì mới. Đó là cùng một câu hỏi về một ngày sau đó."
+ },
+ "a82c61d72348": {
+  "en": "It has to agree with the books",
+  "t": "Nó phải khớp với sách"
+ },
+ "ac25cc3e80ea": {
+  "en": "The same answer everywhere",
+  "t": "Cùng một câu trả lời ở mọi nơi"
+ },
+ "b24663a0b062": {
+  "en": "Volumes 1 to 3 have 17 moments with a date and some weather in them. Volume 2 also says that the storms at sea are worse than last year. A made-up sky that contradicts the novels is no use.",
+  "t": "Tập 1 đến 3 có 17 khoảnh khắc có cả ngày tháng lẫn thời tiết. Tập 2 còn nói rằng bão trên biển tệ hơn năm ngoái. Một bầu trời bịa ra mà mâu thuẫn với tiểu thuyết thì vô dụng."
+ },
+ "c55ea92dab0e": {
+  "en": "The website already did this with the mood of Bahyum Castle (chapter 06). Weather is harder. A mood is one value a day. Weather has a place, it moves, and tomorrow should look a bit like today.",
+  "t": "Trang web đã làm điều này với tâm trạng của lâu đài Bahyum (chương 06). Thời tiết thì khó hơn. Tâm trạng là một giá trị mỗi ngày. Thời tiết có nơi chốn, nó di chuyển, và ngày mai phải trông hơi giống hôm nay."
+ },
+ "df3827aca54a": {
+  "en": "Weather from the date · #HusbandOutWorld",
+  "t": "Thời tiết từ ngày tháng · #HusbandOutWorld"
+ },
+ "ed2a92d3a8bb": {
+  "en": "The steps exist in three programming languages, for websites, for the games' engine and for tools. Computers can disagree in the last digits of a sine or a power, and one wrong digit could turn rain into sun. So the steps use only whole numbers for the dice, and then plus, minus, times, divided by and square roots, which every computer does alike. 20,000 random questions gave the same answers in all three.",
+  "t": "Các bước tính có bằng ba ngôn ngữ lập trình, cho trang web, cho engine của các trò chơi và cho công cụ. Các máy tính có thể khác nhau ở những chữ số cuối của một giá trị sin hay lũy thừa, và chỉ một chữ số sai có thể biến mưa thành nắng. Vì vậy các bước chỉ dùng số nguyên cho phần xúc xắc, rồi cộng, trừ, nhân, chia và căn bậc hai, những phép mà máy tính nào cũng làm như nhau. 20.000 câu hỏi ngẫu nhiên cho ra cùng câu trả lời ở cả ba."
+ },
+ "f6373d9fbb01": {
+  "en": "<strong>The climate decides what \"wet\" means.</strong> There are ten climates over the 53 zones. The same wetness is a shower in a forest and a cloud in the desert.",
+  "t": "<strong>Khí hậu quyết định “ẩm” nghĩa là gì.</strong> Có mười loại khí hậu trên 53 vùng. Cùng một độ ẩm là cơn mưa rào trong rừng và là một đám mây trên sa mạc."
+ },
+ "fabcd9830519": {
+  "en": "There is one number that shifts the whole sky, the same for all of Vraki. So the program tried one number after another, and asked each time: is it raining on the days it rains in the books? The number that was kept is the first that gets all 17 moments right, and the storms too.",
+  "t": "Có một con số dịch chuyển cả bầu trời, giống nhau cho toàn Vraki. Vì vậy chương trình thử hết số này đến số khác, và mỗi lần lại hỏi: vào những ngày trong sách có mưa thì trời có mưa không? Con số được giữ lại là con số đầu tiên đúng cả 17 khoảnh khắc, và đúng cả các cơn bão."
+ }
+}
