@@ -66,6 +66,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M36 | The Half-Cruro guild's house in Tastyleaf | Applied; the X/Y are a first pass |
 | M37 | Where the world's roads meet a city's streets | Applied |
 | M38 | The districts of the Sanbi Kingdom | Applied; the borders are the AI's drawing, his to move |
+| M39 | The districts of Forway, Tolerideme and Freeish | Applied; the borders are the AI's drawing, approved by him |
 
 ---
 
@@ -1180,6 +1181,29 @@ The minimal view is the Sanbi City Map, as Vraki Atlas used to show it.
 - The borders follow Sanbi's streets. They are the AI's drawing in Vraki Atlas (`districts` in its layout of Sanbi), his to move there, and come here with the city views. The Interactive World Map shows them in "Districts".
 - The village Sanbi East stays as it is, east of the city.
 - Gandew's three levels, and Waterfall's upper and lower city, were already in the World Lore, so they are in the same layer.
-- Districts for Forway, Tolerideme and Freeish are proposals in Vraki Atlas. None of them is in the World Lore or on this website until he approves them.
+- Districts for Forway, Tolerideme and Freeish were proposed in Vraki Atlas. He approved them: see M39.
 
 **Still open:** the public Sanbi Kingdom page says that roads were built to connect the capital "to the surrounding villages like Sanbi West and Sanbi East". Nothing was changed there. Was Sanbi West once a village that the city grew into, or should the line name another village?
+
+---
+
+## M39. The districts of Forway, Tolerideme and Freeish
+
+In M38 Deovandski asked for districts on the other kingdoms and Forway. The AI proposed these, from hints in the books and the World Lore, and showed them on a picture:
+
+| Place | Districts | What they come from |
+|---|---|---|
+| Forway | Central, North, NorthEast, SouthEast, South, SouthWest and West | Central is everything inside the badge line. Vol 3 has "Southwest Forway", and *Characters.md* the "southern district". The others are the AI's names. |
+| Tolerideme | North, Alcohol District, Harbor, Central and South | *Laws and Treaties.md* has "North Tolerideme", *Kingdoms.md* the Alcohol District and the harbor area. The others are the AI's names. |
+| Freeish | West, Central, East and Governor State | Governor State is in *Kingdoms.md*. The other three are the three groups of villages in his own drawing of Freeish, with the AI's names. |
+
+Gandew keeps its three levels.
+
+**Asked:** Do you approve the districts I proposed for Forway, Tolerideme and Freeish?
+
+**Deovandski's answer** (2026-12-26, word for word; he answered this and a question about The Lenders of Vraki together)
+> Yes for those questions as well
+
+**Applied**
+- `Kingdoms.md` › Freeish and Tolerideme, and `City.md` › Forway: their districts.
+- The borders are in Vraki Atlas (`districts` in its layouts), his to move there, and come here with the city views. The Interactive World Map shows them in "Districts".

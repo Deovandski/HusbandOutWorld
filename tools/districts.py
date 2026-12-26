@@ -1,6 +1,6 @@
-"""The districts of the kingdoms (Deovandski, 2026-12-26; World Lore Q&A › World Map, M38).
+"""The districts of the kingdoms (Deovandski, 2026-12-26; World Lore Q&A › World Map, M38 and M39).
 
-A district is a part of a city with a name of its own: Sanbi's five, Gandew's three levels, and Waterfall's upper and lower city. Their borders are drawn in
+A district is a part of a city with a name of its own: those of Sanbi, Forway, Tolerideme and Freeish, Gandew's three levels, and Waterfall's upper and lower city. Their borders are drawn in
 Vraki Atlas and arrive with the city views: the items of the kind "district" or "level" in "districts" of
 content/city-views/layouts/<city>.json, in the world map's own pixels. Nothing is written here: tools/world_map.py draws
 them ("Districts") and lists them in the city's dialog. One marked "proposed" waits for Deovandski in the Atlas, so it

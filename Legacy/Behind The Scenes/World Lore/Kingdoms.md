@@ -22,6 +22,8 @@
       * Peaceful Life, Endland, The Mill, Big Gyut and Sweet Siguash. (See World Lore Q&A › Freeish Villages, F1.)  
     * Both Carbeylands are part of both groups. (See World Lore Q&A › Freeish Villages, F2.)  
     * ![][image3]  
+* **Districts**  
+  * Freeish Central, Freeish East, Freeish West and Governor State are districts of the Freeish Kingdom. (See World Lore Q&A › World Map, M39.)  
 * **Royalty/Politics**  
   * Follows a democratic approach. When a village leader dies, the city residents hold a mass vote to elect the next leader. Son/daughters of the current leader cannot be voted in. However, the implementation went a bit sideways as the voting on many villages for the last generations has been between the four most powerful (non-royalty related) guilds of each group  
   * The governor is elected by the village leaders when the governor dies.  
@@ -815,6 +817,8 @@
     * Once a Leader dies, a castle party is held for the elite to say their goodbyes and appoint a new Leader.  
   * The court scientist assists these couples and keeps them in check regarding the prosperity treaty.  
     * A person appointed by Forway city  
+* **Districts**  
+  * The Alcohol District, Tolerideme Central, Tolerideme Harbor, Tolerideme North and Tolerideme South are districts of the Tolerideme Kingdom. (See World Lore Q&A › World Map, M39.)  
 * **Royalty/Politics**  
   * Royalty Marking  
     * They carry a Wood shovel on their hip passed down by the generations, if coordinating farmland. The shovel doesn’t seem to have anything special on its marking.  
