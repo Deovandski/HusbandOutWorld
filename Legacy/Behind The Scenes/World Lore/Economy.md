@@ -172,6 +172,13 @@
 
 * Forway has a strong control over inflation, to make sure that it is very small and steady. (See World Lore Q&A › Prices, P1.)
 * Prices follow the public expectation of what they are, and a lot of the basic goods and services barely change in price. (See World Lore Q&A › Prices, P1.)
+* The steady goods are what everybody eats and drinks every day: Greenbread, Tenderthrough, Domar Flour, Domar Beer, Lonllow and Purplebread. (See World Lore Q&A › Prices, Q2.)
+* The steady services are the ones nobody can do without: the seats on the Shared Wagon and the Shared Boat, Winga letters, the Deltacross ferry, Waterfall's elevators, food on the road and pearl-tier inns. Nari Stones are steady too. (See World Lore Q&A › Prices, Q2.)
+* A good is either steady or dynamic, the same in every region, and never both. (See World Lore Q&A › Prices, Q2.)
+* Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G. (See World Lore Q&A › Prices, Q1.)
+* All the steady prices are updated together, at the Forway Palace's gathering in the first Paulin of a century. (See World Lore Q&A › Prices, Q3.)
+* When a steady good costs more to make than it sells for, Forway pays the rest with taxpayer money. (See World Lore Q&A › Prices, Q4.)
+* In a bad year a steady good keeps its price, and there is less of it: a smaller portion, or it sells out. (See World Lore Q&A › Prices, Q5.)
 
 # **Dynamic Prices**
 

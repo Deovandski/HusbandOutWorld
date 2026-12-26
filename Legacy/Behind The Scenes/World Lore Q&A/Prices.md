@@ -1,8 +1,8 @@
 # Prices: World Lore Q&A
 
-On 2026-12-26 Deovandski set how prices work in Vraki, while asking for the travel costs to be shared with every game through [Vraki Atlas](https://github.com/Deovandski/vraki-atlas). This file keeps his words, what the World Lore already said about it, the research he asked for, and what the AI (Claude) proposes where he left a number or a list open.
+On 2026-12-26 Deovandski set how prices work in Vraki, while asking for the travel costs to be shared with every game through [Vraki Atlas](https://github.com/Deovandski/vraki-atlas). This file keeps his words, what the World Lore already said about it, the research he asked for, and what the AI (Claude) suggested where he left a number or a list open, with his answer.
 
-Every World Lore line added from this file ends with "(See World Lore Q&A › Prices, P#.)" so it can be traced back here. The website leaves these pointers out.
+Every World Lore line added from this file ends with "(See World Lore Q&A › Prices, P#.)" or "Q#.", so it can be traced back here. The website leaves these pointers out.
 
 **Deovandski's words** (2026-12-26, word for word; he dictates)
 > Another thing that I want you to bring over is the cost system for shared wagon and boat travel.,. If you have not done so already. That cost will basically remain the same and only really update every 100 years probably....
@@ -22,11 +22,11 @@ No price in the World Lore had to change for this. The prices it gives are the o
 | P2 | Wagon and boat fares: about every 100 years | Ruled; applied |
 | P3 | Other goods are more dynamic | Ruled; applied |
 | P4 | Comparative advantage keeps it stable | Ruled; applied |
-| Q1 | How much a steady price goes up | Proposed |
-| Q2 | Which goods and services are steady | Proposed |
-| Q3 | When the prices are updated | Proposed |
-| Q4 | Who pays when a steady good costs more to make | Proposed |
-| Q5 | What happens in a bad year | Proposed |
+| Q1 | How much a steady price goes up | Answered (2026-12-26): as suggested; applied |
+| Q2 | Which goods and services are steady | Answered (2026-12-26): as suggested; applied |
+| Q3 | When the prices are updated | Answered (2026-12-26): as suggested; applied |
+| Q4 | Who pays when a steady good costs more to make | Answered (2026-12-26): as suggested; applied |
+| Q5 | What happens in a bad year | Answered (2026-12-26): as suggested; applied |
 
 ---
 
@@ -80,7 +80,7 @@ The fares themselves stay as they were ruled: 3 Pearls a circle on the kingdom r
 
 ## Research: real economies like this one
 
-Research by Deovandski and Claude, 2026-12-26. None of this is lore. It is why the proposals below are what they are.
+Research by Deovandski and Claude, 2026-12-26. None of this is lore. It is why the suggestions below are what they are.
 
 | Where | What happened | What Vraki takes from it |
 |---|---|---|
@@ -97,7 +97,7 @@ Research by Deovandski and Claude, 2026-12-26. None of this is lore. It is why t
 
 ## Questions for Deovandski
 
-He asked for the system to be formalized if it had a good basis, so these are in Vraki Atlas (`trade/trade.json`), marked proposed, for the games to use. None of them is in the World Lore until he rules on it.
+**Answered** (2026-12-26, on a card that asked "Make the suggested price rules official for steady goods?"): he chose "Yes, all of them", which the card explained as "A tenth more every 100 years, one update day, tax money covers losses, smaller portions in bad years, and the six steady foods become lore." The services of Q2 were in the message beside the card. The words of the World Lore lines below are the AI's, from the suggestions he approved. They are in *Economy.md › Prices › Steady Prices*, and the games read the same rules in Vraki Atlas (`trade/trade.json`).
 
 **Q1. How much does a steady price go up every 100 years?** *Suggested: a tenth, in whole Pearls, from the prices of the 1000s A.G.*
 
@@ -107,10 +107,37 @@ He asked for the system to be formalized if it had a good basis, so these are in
 | A seat, a circle on another road | 4 | 4 | 5 | **5** | 6 | 6 | 7 |
 | Waterfall's elevator | 15 | 17 | 18 | **20** | 22 | 24 | 27 |
 
+**Applied**
+```
+* Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G. (See World Lore Q&A › Prices, Q1.)
+```
+
 **Q2. Which goods and services are steady?** *Suggested: what everybody eats and drinks every day (Greenbread, Tenderthrough, Domar Flour, Domar Beer, Lonllow and Purplebread), and the services nobody can do without (the seats of P2, the Winga letter, the Deltacross ferry, Waterfall's elevators, food on the road, pearl-tier inns and Nari Stones). The other goods are dynamic: Black Honey, Chitin, Copper, Dried Fish, Fanchaki, Fost Stone, Iron Ore, Tamed Sayna, Tastyleaf Leaves, Winga, Wood People and Wooly Cheese. A good is one or the other in every region, never both.*
+
+**Applied**
+```
+* The steady goods are what everybody eats and drinks every day: Greenbread, Tenderthrough, Domar Flour, Domar Beer, Lonllow and Purplebread. (See World Lore Q&A › Prices, Q2.)
+* The steady services are the ones nobody can do without: the seats on the Shared Wagon and the Shared Boat, Winga letters, the Deltacross ferry, Waterfall's elevators, food on the road and pearl-tier inns. Nari Stones are steady too. (See World Lore Q&A › Prices, Q2.)
+* A good is either steady or dynamic, the same in every region, and never both. (See World Lore Q&A › Prices, Q2.)
+```
 
 **Q3. When are the prices updated?** *Suggested: all together, at the gathering of the first Paulin of a century (Prosperity Treaty, Section 7).*
 
+**Applied**
+```
+* All the steady prices are updated together, at the Forway Palace's gathering in the first Paulin of a century. (See World Lore Q&A › Prices, Q3.)
+```
+
 **Q4. Who pays when a steady good costs more to make than it sells for?** *Suggested: Forway, with tax money (Prosperity Treaty, Section 9).*
 
+**Applied**
+```
+* When a steady good costs more to make than it sells for, Forway pays the rest with taxpayer money. (See World Lore Q&A › Prices, Q4.)
+```
+
 **Q5. What happens to a steady good in a bad year?** *Suggested: the price stays, and there is less of it: a smaller portion, or it sells out.*
+
+**Applied**
+```
+* In a bad year a steady good keeps its price, and there is less of it: a smaller portion, or it sells out. (See World Lore Q&A › Prices, Q5.)
+```
