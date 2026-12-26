@@ -3,6 +3,10 @@
   "en": "The Forway city emblem and three existing illustrations (human), used for the app icon and the shortcut icons. The code is adapted from the Deovandski site's app (PR #160).",
   "t": "شعار مدينة فورواي وثلاث رسوم موجودة (من صنع بشري)، استُخدمت لأيقونة التطبيق وأيقونات الاختصارات. الشيفرة مقتبسة من تطبيق موقع Deovandski (PR #160)."
  },
+ "0c6acc2b2e82": {
+  "en": "<a href=\"content/facts\">content/facts</a> (what is true about the places that change, for the games)",
+  "t": "<a href=\"content/facts\">content/facts</a> (ما هو صحيح عن الأماكن التي تتغير، من أجل الألعاب)"
+ },
  "1014c3427fd9": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> workflow.",
   "t": "سير عمل <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>."
@@ -91,6 +95,10 @@
   "en": "<a href=\"content/world-map.json\">content/world-map.json</a> and the <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">Interactive World Map</a> page",
   "t": "<a href=\"content/world-map.json\">content/world-map.json</a> وصفحة <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">خريطة العالم التفاعلية</a>"
  },
+ "49f3031a6e1c": {
+  "en": "<strong>Written by the AI</strong> from them, each line with its source. What the AI proposed is marked <code>proposed</code> until Deovandski approves it.",
+  "t": "<strong>كتبها الذكاء الاصطناعي</strong> استنادًا إليها، وكل سطر مع مصدره. وما اقترحه الذكاء الاصطناعي يحمل علامة <code>proposed</code> حتى يوافق عليه Deovandski."
+ },
  "4d3adbe367b3": {
   "en": "Written by the AI.",
   "t": "كتبه الذكاء الاصطناعي."
@@ -166,6 +174,10 @@
  "6e603c820a22": {
   "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
   "t": "حُوّلت كل صفحة من الصفحات الحية الثلاث والثلاثين من HTML إلى Markdown، كلمة بكلمة، باستخدام <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. ووُجّهت صور المدونة إلى الملف المطابق في خلف الكواليس حين كانت الصور نفسها. الاستثناء: خاتمة المجلد 4 في <code>afterwords.md</code> هي النص النهائي من المجلد 4 القادم، ملصقة تمامًا كما قدّمها Deovandski."
+ },
+ "739bc52fde70": {
+  "en": "The World Lore and Deovandski's rulings, through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "عالم القصة وأحكام Deovandski، عبر <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>."
  },
  "761a90e6003f": {
   "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",
