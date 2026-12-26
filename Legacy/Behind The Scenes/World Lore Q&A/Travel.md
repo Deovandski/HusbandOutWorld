@@ -33,9 +33,13 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T7 | Off the roads | Ruled (Q7); applied |
 | T8 | The Deltacross ferry | Already in City.md; which trips pay ruled (Q8); applied |
 | T9 | Waterfall's elevators and the Cliff Walk | Already in City.md; which trips pay ruled (Q12); applied |
+| T10 | No Shared Boat to Aldemeri or Cruro | Ruled (2026-12-26); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
+| Q13 | Shared Wagons to Aldemeri and Cruro | Waiting |
+| Q14 | Walkers and the water to Aldemeri and Cruro | Waiting |
+| Q15 | Shared travel from Forway to Tastyleaf | Waiting |
 
 ---
 
@@ -228,6 +232,30 @@ The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's tw
 
 ---
 
+## T10. No Shared Boat to Aldemeri or Cruro
+
+**Deovandski's words** (2026-12-26, in the Sinoi the Fisherman project, word for word; he dictates, and "Sambi" is Sanbi)
+> One thing I just noticed, is that from Sambi, if you select to aldemeri, it shows both shared wagon and boat, and private wagon and boat.... Make it official With the Atlas there is no shared boat on the path to aldemeri or cruro, only private boat. There is still shared boat to tastyleaf, but it goes through the ocean instead. From Sanbi, the user can pay for a private boat that goes through cruro to tastyleaf instead of the ocean because it's faster. But the shared boat takes longer.
+>
+> The reason for this is because aldemeri it's basically a ruin. And cruro has no embassy.... It's not officially a city. Coordinated by forway...
+
+**What it means for a trip:** the Shared Boat keeps off every road that starts or ends in Cruro (Sanbi to Cruro, Waterfall to Cruro, Cruro to Tastyleaf), and off the water on the way to Aldemeri, which has no road of its own. Sanbi to Tastyleaf by the Shared Boat goes up the east coast, 26 circles (25 in the planner, which may change lanes at a shared circle, T2); a Private Boat goes through Cruro, 15 circles. No road and no circle on the map changes.
+
+**How his words were read:**
+- "Coordinated by forway" was read as the shared travel being coordinated by Forway, so that a place without an embassy has none. That reading is the AI's, so it isn't in the World Lore.
+- One's own Egua still goes: he ruled on the boats, and an Egua naturally walks on water (*Fauna.md*).
+- He ruled on boats only. The wagons are Q13 and the walkers Q14.
+
+**Applied** (*Economy.md › Travel › Ways to Travel*)
+```
+* There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city. (See World Lore Q&A › Travel, T10.)
+* There is still a Shared Boat from Sanbi to Tastyleaf, but it goes through the ocean instead, which takes longer. From Sanbi, a traveller can pay for a Private Boat that goes through Cruro to Tastyleaf, because it is faster. (See World Lore Q&A › Travel, T10.)
+```
+
+`content/travel.json` › `private_only` holds the two places, and `/data/travel.json` marks each of their roads. Cruro stays among the cities of *City.md* and the map, since "not officially a city" was the reason he gave, not something he asked to change there.
+
+---
+
 ## G1. Game-only travel
 
 These stay in *Sinoi the Fisherman*, not in the World Lore: the road's energy (half a bar a circle), the odds of encounters and how each way and an Egua change them, the Merchant's Wagon and the merchant hearts, Danger sense, grilling a fish, the roads Sinoi himself never takes (#777) and Fork Point left off his map (#1019). The Merchant's Wagon stays free through Waterfall, the merchant paying the elevator (Deovandski, 2026-12-22, the project chat, asked "Merchant's free ride: it stays free through Waterfall, with the merchant paying the elevator. Keep that?": "yes."). The planner shows the danger of the land on the way from the map's Danger types instead (bandits, nature and the Hash band).
@@ -290,3 +318,9 @@ So each of Q1 to Q11 is answered as suggested. Where the suggestion offered a ch
 **Q12. Waterfall's elevators.** Which trips pay the elevator's 20 Pearls a person (City.md), and who? *Suggested: a trip pays it when it goes through Waterfall between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro), each traveller 20 Pearls; a walker takes the Cliff Walk for free; a trip that starts or ends in Waterfall pays nothing; an Egua rides along with no charge until the World Lore gives an Egua's weight.*
 
 **Answered** (2026-12-22): yes, as suggested, with the stairs taking longer (and, in the game, costing energy). His words and the Cliff Walk's times are in T9.
+
+**Q13. Shared Wagons to Aldemeri and Cruro.** T10 is about boats. Is there no Shared Wagon to Aldemeri or Cruro either? *Suggested: yes, for the same reasons. Today it changes nothing on the map: every road to Cruro is on the water, and no road goes to Aldemeri.*
+
+**Q14. Walkers.** A walker crosses the water by the Shared Boat (T3). With none to Aldemeri or Cruro, does a walker need a Private Boat to get there, and go by the ocean to Tastyleaf? *Suggested: yes. The planner does so until he answers, marked "Proposed".*
+
+**Q15. Forway to Tastyleaf.** The planner takes the fewest days. With the Shared Boat off the Cruro swamps, that is now the road by Flatland and Hifuna (24 circles), and by Sanbi and the ocean it is 31. Does the Shared Wagon run through Hifuna? *Suggested: no, Hifuna is too dangerous, so shared travel to Tastyleaf always goes by Sanbi and the ocean. Until he answers, the planner still takes the fewest days.*

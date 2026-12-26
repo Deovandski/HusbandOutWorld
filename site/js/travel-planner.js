@@ -15,7 +15,8 @@
 // road, at off_road.km_per_day). It finds the fewest circles (each a day's stage), the fares by the road each circle is
 // on and the way to travel, the escort, the nights at the road inns the World Lore names, Egua upkeep, food and the fees
 // paid at a place on the way (the Deltacross ferry, Waterfall's elevator: each its own line of the cost), and lists
-// the way, the road inns and the danger on it. A number the author hasn't ruled yet is marked as proposed.
+// the way, the road inns and the danger on it. The Shared Boat keeps off the roads of the places in "private_only"
+// (World Lore Q&A › Travel, T10), so a trip on it, or on foot across the water, goes round them or can't be made. A number the author hasn't ruled yet is marked as proposed.
 //
 // ON ANOTHER SITE (no build step needed), with the map loaded from www.husbandoutworld.com the same way:
 //
@@ -77,14 +78,14 @@
     }
     g.roads = []; g.edges = {};
     data.routes.forEach(function (r) {
-      var road = { from: r.from, to: r.to, via: r.via, main: !!r.main, ids: r.ids, look: r.look, n: g.roads.length };
+      var road = { from: r.from, to: r.to, via: r.via, main: !!r.main, private_only: !!r.private_only, ids: r.ids, look: r.look, n: g.roads.length };
       g.roads.push(road);
       var chain = ['p:' + r.from].concat(r.ids.map(function (c) { return 'c:' + c; }), ['p:' + r.to]);
       for (var i = 1; i < chain.length; i++) link(chain[i - 1], chain[i], road);
       g.nodeXY['p:' + r.from] = g.place[r.from]; g.nodeXY['p:' + r.to] = g.place[r.to];
     });
     (data.lanes || []).forEach(function (l) {
-      var road = { from: l.from, to: l.to, ids: l.ids, lane: true, nature: l.nature, heading: l.heading, n: g.roads.length };
+      var road = { from: l.from, to: l.to, ids: l.ids, lane: true, private_only: !!l.private_only, nature: l.nature, heading: l.heading, n: g.roads.length };
       g.roads.push(road);
       // each lane ends at an edge of its own (e:whiteland@3): two lanes to the same land past the edge don't meet there,
       // or a trip could leave the map by one lane and come back by the other (Ganyrami to Sanbi by Whiteland, #525)
@@ -138,8 +139,25 @@
     if (all.length && all[0].km <= (off.join_km || 0)) return [{ node: all[0].node, km: 0 }];
     return all.slice(0, 4);
   };
+  // does this way to travel cross the water on the Shared Boat? (a walker does: land_only)
+  function onShared(way) { return !!way && (way.id === 'shared' || !!way.land_only); }
+  // the trip for a way to travel. On the Shared Boat it keeps off the roads where only private boats go; .shorter marks
+  // one that has to go round them, and { no_shared: true } is a trip no Shared Boat makes.
+  Graph.prototype.trip = function (from, to, way) {
+    var g = this, none = (g.data.private_only || {}).places || [];
+    var any = g.find(from, to);
+    if (!any || !onShared(way) || !kept(any)) return any;
+    var path = g.find(from, to, true);
+    if (!path || path.direct || kept(path)) return { no_shared: true };
+    path.shorter = days(path) > days(any);
+    return path;
+    // a road only private boats take, or the water on the way to a place with no road of its own (Aldemeri)
+    function kept(p) { return p.steps.some(function (s) { return s.road.private_only || ((there(from) || there(to)) && s.node.charAt(0) === 'c' && g.circle[s.node.slice(2)].water); }); }
+    function there(end) { return !!end.place && (none.indexOf(end.place.id) >= 0 || none.indexOf(end.place['in']) >= 0); }
+    function days(p) { return p.steps.filter(function (s) { return s.node.charAt(0) === 'c' && !s.road.link; }).length; }
+  };
   // the fewest days: each circle is one stage; the walk off the road counts by its own pace. Ties go to the lower fare.
-  Graph.prototype.find = function (from, to) {
+  Graph.prototype.find = function (from, to, shared) {
     var g = this, off = g.data.off_road || {}, perDay = off.km_per_day || 30;
     var starts = g.attach(from), ends = g.attach(to);
     if (!starts.length || !ends.length) return null;
@@ -163,7 +181,7 @@
       var un = nodeOf[u], ur = u.slice(un.length + 1);
       (g.adj[un] || []).forEach(function (e) {
         var key = e.to + '|' + e.road.n;
-        if (done[key]) return;
+        if (done[key] || (shared && e.road.private_only)) return;
         nodeOf[key] = e.to;
         var into = e.to.charAt(0) === 'c' && !e.road.link ? 1 : 0;
         var fare = into ? (e.road.main ? g.data.fares.main : g.data.fares.other) : 0;
@@ -410,11 +428,13 @@
       // an end that was picked stays that place, also when another has the same name (two Sunpathing Towers, one pressed on the map)
       ['from', 'to'].forEach(function (k) { if (!(ends[k] && endText(ends[k]) === inputs[k].value)) ends[k] = resolve(inputs[k].value); });
       if (!ends.from || !ends.to) { show(null, W.none); return null; }
-      var path = g.find(ends.from, ends.to);
+      var way = g.data.ways.filter(function (w) { return w.id === opt.way.value; })[0], path = g.trip(ends.from, ends.to, way);
       if (!path) { show(null, W.no_way); return null; }
+      if (path.no_shared) { trip = null; show(null, W.no_shared || W.no_way, way.land_only ? walkAsked() : ''); return null; }
       var o = { way: opt.way.value, egua: opt.egua.value, people: opt.people.value, sleep: opt.sleep.value, food: opt.food.checked,
         pace: opt.pace ? +opt.pace.value : 1 };
       var t = priceTrip(g, path, o);
+      if (path.shorter && way.land_only && walkAsked()) t.proposed = t.proposed.concat(walkAsked()).sort();
       t.path = path; t.legs = legsOf(g, path); t.from = ends.from; t.to = ends.to; t.opts = o;
       trip = t;
       show(t);
@@ -435,9 +455,13 @@
     }
     function lv(n) { return n + ' ' + (W['level' + n] || ''); }
 
-    function show(t, msg) {
+    // a walker kept off the water where no Shared Boat goes: the question that waits on the author, if it still does
+    function walkAsked() { var p = g.data.private_only || {}; return p.walk_status === 'proposed' ? p.walk_q : ''; }
+    function proposedLine(qs) { return '<p class="travel-planner__proposed">* ' + esc(W.proposed) + ' (<span translate="no">' + esc(qs) + '</span>)</p>'; }
+
+    function show(t, msg, asked) {
       if (sum) sum.textContent = t ? endText(t.from) + ' › ' + endText(t.to) + ' · ' + count(t.days, W.day, W.days) + ' · ' + money(t.cost.total) : '';
-      if (!t) { out.innerHTML = '<p class="travel-planner__none">' + esc(msg) + '</p>'; undraw(); if (shareBtn) shareBtn.hidden = true; return; }
+      if (!t) { out.innerHTML = '<p class="travel-planner__none">' + esc(msg) + (asked ? ' *' : '') + '</p>' + (asked ? proposedLine(asked) : ''); undraw(); if (shareBtn) shareBtn.hidden = true; return; }
       var d = g.data, h = '';
       // the way there, as Sinoi shows it: Sanbi ›››› Forway › Flatland
       var stops = [endText(t.from)];
@@ -471,6 +495,7 @@
       t.crossings.forEach(function (x) { if (x.minutes) facts.push(walkName(x) + ': +' + hours(x.minutes)); });
       h += '<p class="travel-planner__facts">' + esc(facts.join(' · ')) + '</p>';
       if (t.way.land_only && t.water) h += '<p class="travel-planner__note">' + esc(W.water_walk) + '</p>';
+      if (t.path.shorter && W.shorter) h += '<p class="travel-planner__note">' + esc(W.shorter) + '</p>';
       // the legs
       var lis = '';
       if (t.path.kmStart && !t.path.direct) lis += '<li>' + esc(W.off_road) + ': ' + esc(endText(t.from)) + TO + esc(nodeName(t.path.first)) + ', ' + Math.round(t.path.kmStart).toLocaleString() + ' ' + esc(W.km) + '</li>';
@@ -498,7 +523,7 @@
       if (nat) dz.push(W.nature + ' ' + lv(nat));
       if (hash) dz.push(W.hash + ' ' + W.band + ' ' + hash);
       if (dz.length) h += '<p class="travel-planner__danger"><b>' + esc(W.danger) + ':</b> ' + esc(dz.join(' · ')) + '</p>';
-      if (t.proposed.length) h += '<p class="travel-planner__proposed">* ' + esc(W.proposed) + ' (<span translate="no">' + t.proposed.join(', ') + '</span>)</p>';
+      if (t.proposed.length) h += proposedLine(t.proposed.join(', '));
       out.innerHTML = h;
       if (shareBtn) shareBtn.hidden = !(navigator.clipboard && root.dataset.address !== 'off');
     }
@@ -672,7 +697,7 @@
     form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
     form.addEventListener('change', function (e) {
       if (e.target === opt.way) eguaShown();
-      if (e.target.matches('[data-opt]') && trip) run();
+      if (e.target.matches('[data-opt]') && (trip || (ends.from && ends.to))) run();   // also after a trip that can't be made this way
       if (e.target.matches('[data-end]') && inputs.from.value && inputs.to.value) run();
     });
     root.querySelector('[data-swap]').addEventListener('click', function () {
