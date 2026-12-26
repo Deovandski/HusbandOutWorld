@@ -41,6 +41,9 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T15 | Where Wingas fly | Ruled (2026-12-26); applied |
 | T16 | The Wingas' own ways, and their rest stops | Ruled (2026-12-26); applied |
 | T17 | One list of paths, for travellers and Wingas | Ruled (2026-12-26); applied |
+| T18 | Winga mail to Tastyleaf through Cruro, and to Endlessfog | Ruled (2026-12-26); applied |
+| T19 | Winga mail by Tofame, and the castle's mood to Tolerideme | Ruled (2026-12-26); applied |
+| T20 | The Half-Cruro Guest Hut moves, and is the Winga rest stop | Ruled (2026-12-26); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -54,7 +57,8 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | Q20 | Winga mail to a place with no embassy | Answered (2026-12-26); applied |
 | Q21 | Winga mail in bad weather | Answered (2026-12-26); applied |
 | Q22 | How long a storm holds a letter up | Answered (2026-12-26); in the games once the weather is approved |
-| Q23 | The Wingas' rest stops | Answered (2026-12-26); applied, except six on the coast to Tastyleaf, which wait for him |
+| Q23 | The Wingas' rest stops | Answered (2026-12-26); applied |
+| Q24 | Which tribe keeps the Winga rest stop in Cruro | Answered (2026-12-26); applied in T20 |
 
 ---
 
@@ -416,7 +420,7 @@ Deovandski got a picture of the map with the ways of T15 and 44 rest stops (Q23)
 
 **The days that change,** next to T15: 37 pairs of embassies.
 - **Old Fuhrair** is much nearer to the north and the east: Flatland 16 to 1 day, Gandew 19 to 6, Forway 13 to 4, Sanbi 16 to 7. The south is farther, without the mountain road: Freeish 7 to 10, Ganyrami 8 to 12, Blood 9 to 12, Sweetlake 11 to 13.
-- **Tastyleaf** is farther from everybody but Old Fuhrair, by 5 to 7 days, because its letters now go down the east coast: Sanbi 8 to 13 days, Forway 11 to 16, Waterfall 8 to 14.
+- *(Changed the same day by T18.)* **Tastyleaf** is farther from everybody but Old Fuhrair, by 5 to 7 days, because its letters now go down the east coast: Sanbi 8 to 13 days, Forway 11 to 16, Waterfall 8 to 14.
 - **Triangle** is a day nearer to nine towns. From Sanbi it stays at 8 days.
 - Sanbi to Forway stays at 3 days, as in Vol 3.
 
@@ -424,7 +428,7 @@ Deovandski got a picture of the map with the ways of T15 and 44 rest stops (Q23)
 ```
 * Some ways are the Wingas' own. They fly straight between Old Fuhrair and the road from Forway to Flatland, and from Old Fuhrair to Broken Tip and to Flatland, not up the mountain road. (See World Lore Q&A › Travel, T16.)
 * Between Triangle and Otherside they fly over land, resting at Sandwich. (See World Lore Q&A › Travel, T16.)
-* No Winga flies through Cruro. (See World Lore Q&A › Travel, T16.)
+* No Winga flies through Cruro. (See World Lore Q&A › Travel, T16.)   [replaced by T18]
 * One Way Camp in Hifuna is the exception to the embassies: it is a special outpost of Forway, and Wingas fly between it and Wingarest, so the camp can send and receive messages. (See World Lore Q&A › Travel, T16.)
 * It is a special outpost of Forway: Wingas fly between the camp and Wingarest, so it can send and receive messages. (See World Lore Q&A › Travel, T16.)
 ```
@@ -443,6 +447,80 @@ Claude agreed, with three changes: the attributes go on each stretch between two
 > Architecture makes sense. go for it
 
 **Applied:** `content/paths.json`, made by `tools/paths.py` from the roads and the travel rules and never edited by hand. Every stretch says what it is on (land, sea, lake, swamp, or the air), who can go along it (each way to travel, a guild's boat, a Winga), and which zones it lies in. The Winga days and the travel planner both read it, and the build publishes it as `/data/paths.json`, with the danger of 1039 A.G. on every stretch. No trip changes because of it, and the files the games read already keep their fields.
+
+---
+
+## T18. Winga mail to Tastyleaf through Cruro, and to Endlessfog
+
+With no way through Cruro (T16), letters to Tastyleaf went along the east coast, and Claude proposed six rest stops there. Asked on a card "Keep the six new rest stops on the coast to Tastyleaf?", he chose "Let me change some".
+
+**Deovandski's words** (2026-12-26, word for word, with a picture of the map: dashes from Wingarest to a black dot on the Great Cluster, from there to a second one on a hut in Cruro, and on to Tastyleaf)
+> Remove this pathing by the coast to tastyleaf. Instead let's make two stops at the black dots I put which will connect through Cruro at a specific tribe. This tribe has close connection with Half-cruro guild which is their job to maintain this winga rest stop in order to connect to Tastyleaf
+
+**And a minute later** (word for word, with a picture: dashes from Otherside to Foggy Point's lighthouse and on to Endlessfog)
+> Winga will take a more direct route between endlessFog and Otherwise with a stop by the lighthouse in the way
+
+("Otherwise" was read as Otherside.)
+
+**What it means for a letter:**
+- Tastyleaf's letters fly from Wingarest to the Great Cluster, to a tribe's hut in Cruro (the Half-Cruro Guest Hut since T20), and to Tastyleaf. It is the only way there: no Winga takes the coast, and the six stops proposed on it are gone.
+- Endlessfog's letters fly from Otherside to Foggy Point's lighthouse and to Endlessfog. No Winga takes the sea lane from Saltwater anymore.
+- *(Worked out by Claude:)* the first black dot stands on the Great Cluster, which the lore says is mostly inhabited by Wingas. The second is on the hut that his own sketch gives to tribe #3; which tribe it is, is Q24, and T20 has the answer.
+- *(Worked out by Claude, as in T16:)* the straight flights count one circle for about every 100 km: Wingarest to Tastyleaf is 10, which is 5 days, and Otherside to Endlessfog 6. On the two longer legs, the Great Cluster to Cruro and Cruro to Tastyleaf, a Winga is on the wing for two days or more without a stop.
+
+**The days that change,** next to T16 (T19 made some of them shorter still): Tastyleaf is nearer to everybody but Triangle and Endlessfog.
+- **Tastyleaf:** Sanbi 13 to 10 days, Forway 16 to 13, Waterfall 14 to 7, Tolerideme 16 to 7, Wingarest 16 to 5, One Way Camp 18 to 7, Old Fuhrair 20 to 17. Triangle goes from 15 to 16, and Endlessfog from 13 to 14.
+- **Endlessfog:** one circle less to most towns, and two to Triangle, so a day less to about half of them. Sanbi stays at 6 days and Forway at 9.
+
+**Applied** (*Embassies & Guilds.md › Cross-Kingdom Courier Services*; *City.md › Cruro › Cruro Tribes*, and *Wingarest › The Great Cluster*)
+```
+* Letters to Tastyleaf fly from Wingarest, with two rest stops on the way: the Great Cluster, and the Half-Cruro Guest Hut in Cruro, on tribe #9's "island". No Winga takes the coast there. (See World Lore Q&A › Travel, T18.)
+* Tribe #9 has a close connection with the Half-Cruro guild, and it is their job to maintain the Winga rest stop, in order to connect to Tastyleaf. (See World Lore Q&A › Travel, T18.)
+* Between Endlessfog and Otherside they take a more direct route, with a stop by the lighthouse on the way, Foggy Point's. (See World Lore Q&A › Travel, T18.)
+* They have a close connection with the Half-Cruro guild, and it is their job to maintain the Winga rest stop, in order to connect to Tastyleaf. (See World Lore Q&A › Travel, T18.)
+* Wingas with mail rest here on the way between Wingarest and Tastyleaf. (See World Lore Q&A › Travel, T18.)
+```
+
+---
+
+## T19. Winga mail by Tofame, and the castle's mood to Tolerideme
+
+**Deovandski's words** (2026-12-26, word for word, with a picture of the map: dashes over the lake from the unnamed village by circle 73, towards Tolerideme and to Waterfall)
+> Wingas will take a more direct path so no rest stop near circle 60 instead make a rest stop at Tofame and the wingas will fly direct from the umnanned vilage near circle 73.  Next stop is Totame then straight into Tolerideme. From Tofame it will also fly straight into Topame and from that into Waterfall City. 
+>
+> With that said no wingas will fly north of 65. Tolerideme will have a output connection to Bahyumk village in the most direct manner and it's basically used by the Tolerideme embassy and the kingdom to know the current castle mood and prep for it.
+
+**What it means for a letter:**
+- From Forway a Winga follows the road to circle 73, and then flies straight: the unnamed village, Tofame, Totame, Tolerideme, or from Tofame to Topame and Waterfall. The three villages are rest stops.
+- *(Worked out by Claude:)* "north of 65" is read as all the roads around Bahyum: from circle 65 up to Bahyum, from there to Tolerideme, and over the lake to Waterfall. The road between Tolerideme and Waterfall stays open to them.
+- The way between Bahyum's village and Tolerideme is only for the castle's mood. *(Worked out by Claude:)* Bahyum still has no embassy, so any other letter for it waits at the nearest one, Tolerideme's (Q20). The straight flight counts 5 circles, as in T16, so the news is 3 days old when it lands.
+
+**The days that change:** everybody who writes by way of Forway is 1 to 3 days nearer to Tolerideme, Waterfall, Wingarest, One Way Camp and Tastyleaf. From Forway: Tolerideme 7 to 5 days, Waterfall 6 to 5, Wingarest 8 to 6, One Way Camp 10 to 8, Tastyleaf 13 to 11.
+
+**Applied** (*Embassies & Guilds.md › Cross-Kingdom Courier Services*, and *Villages.md › Bahyum*)
+```
+* From Forway to Tolerideme and Waterfall they take a more direct path: straight from the unnamed village near the road to Tofame, and from there by Totame into Tolerideme, or by Topame into Waterfall. No Winga with mail takes the road north of there. (See World Lore Q&A › Travel, T19.)
+* Tolerideme has a connection of its own to Bahyum's village, in the most direct manner. It is basically used by the Tolerideme embassy and the kingdom, to know the current castle mood and prepare for it. (See World Lore Q&A › Travel, T19.)
+* Wingas fly the castle's mood straight to Tolerideme, whose embassy and kingdom prepare for it. (See World Lore Q&A › Travel, T19.)
+```
+
+---
+
+## T20. The Half-Cruro Guest Hut moves, and is the Winga rest stop
+
+**Deovandski's words** (2026-12-26, word for word)
+> On the Half-cruro rest stop, have it re-use the hallf-cruro guest hut. Also move the guest hut to X 3029 and Y 495 so that island is Half-cruro tribe and guest hut. the most properous "island" in the cruro land.
+
+**What it means:**
+- The rest stop in Cruro (T18) is the Half-Cruro Guest Hut, and no hut of its own. The Guest Hut moves there on the map, from X 2968, Y 548. The guild's boat ties up at it, as before (T11).
+- *(Worked out by Claude:)* "Half-cruro tribe" is read as tribe #9: *City.md* says it works well with Half-Cruro, and the Guest Hut is kept with its blessing. His sketch had tribe #3 on this "island" and tribe #9 in the west, so the two change places in the layout of Cruro, and tribe #3 has the hut in the west now.
+- No letter changes its days.
+
+**Applied** (*City.md › Cruro › Cruro Tribes*, and *Half-Cruro Guest Hut*; `content/world-map.json`)
+```
+* Their land is the most prosperous "island" of Cruroland. The Half-Cruro Guest Hut stands on it. (See World Lore Q&A › Travel, T20.)
+* It stands on tribe #9's "island", and it is the Winga rest stop too, on the way to Tastyleaf. (See World Lore Q&A › Travel, T20.)
+```
 
 ---
 
@@ -578,4 +656,8 @@ The weather comes from the date (Vraki Atlas, `weather/`), so a storm holds the 
 
 **Answered** (2026-12-26, first on a card that asked "Use these 44 rest stops for the Wingas?": "Let me change some first", and then with his changes, word for word in T16). Read as a yes to the ones he didn't change. They are `"rest_stops"` in `content/travel.json`: 38 stops, of which 7 are new Winga Rests, by circles 60, 82, 87, 154, 185, 225 and 311.
 
-*(Proposed, and waiting for him:)* with no way through Cruro, letters to Tastyleaf go along the east coast, which had no rest stops. Claude proposes six there: the village by circle 136, the lighthouses by circles 126, 105 and 39, and two new Winga Rests, by circles 84 and 67.
+With no way through Cruro, letters to Tastyleaf went along the east coast, which had no rest stops, and Claude proposed six there. He replaced that way and its stops with a flight through Cruro (T18), so there were 40 stops. With T19 there are 41: Tofame, Totame and Topame came in, and the Winga Rest by circle 60 and the unnamed village by circle 15 went, because no Winga passes them anymore.
+
+**Q24. The tribe with the Winga rest stop.** Which tribe keeps the rest stop in Cruro (T18)? His dot is on the hut his sketch gives to tribe #3, one of the oldest, in a constant power struggle, while *City.md* says it is tribe #9 that works well with Half-Cruro. *Suggested: tribe #3, where the dot is, beside #9.*
+
+**Answered** (2026-12-26, in his words in T20): the island is the Half-Cruro tribe's. That is read as tribe #9, the one that works well with Half-Cruro and gave the Guest Hut its blessing.

@@ -107,7 +107,7 @@ The bandits of Broken Tip weren't even that special or big, but adventurers stil
 
 # Bahyum
 
-A village next to Bahyum; see Bahyum under Land for more, including the castle mood tracker.
+A village next to Bahyum; see Bahyum under Land for more, including the castle mood tracker. Wingas fly the castle's mood straight to Tolerideme, whose embassy and kingdom prepare for it.
 
 ![][image13]
 

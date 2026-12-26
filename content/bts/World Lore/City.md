@@ -112,12 +112,12 @@ According to the smartest Cruros, quite a few tribes divide the territory:
 - **#2:** rather peaceful.
 - **#3, #4, #5 and #6:** the oldest, in a constant power struggle.
 - **#7 and #8:** have some sort of alliance.
-- **#9:** a newer tribe that works well with the Half-Cruros.
+- **#9:** a newer tribe that works well with the Half-Cruros, on the most prosperous "island" of Cruroland. It's their job to maintain the Winga rest stop there, which connects to Tastyleaf.
 - **#1 and #10:** too busy dealing with the Wood People to care what happens around them.
 
 #### Places to sleep
 
-- **Half-Cruro Guest Hut:** a place to sleep at pearl level (a hostel or cheap hotel). Kept by the Half-Cruro guild, with tribe #9's blessing. Usually only adventurers and traders make their way into Cruroland (another name for the Cruros' land); people travelling from Sanbi to Tastyleaf usually take the boat.
+- **Half-Cruro Guest Hut:** a place to sleep at pearl level (a hostel or cheap hotel). Kept by the Half-Cruro guild, with tribe #9's blessing, on that tribe's "island". It is a rest stop for Wingas with mail too. Usually only adventurers and traders make their way into Cruroland (another name for the Cruros' land); people travelling from Sanbi to Tastyleaf usually take the boat.
 - **Swamp Pearl Hut:** a place to sleep at amethyst level (average lodging). Guests pay by exchanging goods. All the tribes tolerate it, because it means a steady supply of interesting food for the tribes.
 
 **Burial:** they trade their dead for food.
@@ -752,7 +752,7 @@ Mostly humans, some Darfaries, and some adventurers who settled here for Winga h
 
 #### Points of interest
 
-- **The Great Cluster:** a mountain with several clusters of mud houses. A human could fit in the holes, which shows how big the builders were, and the claw marks still there show how fearsome the species was. Whatever it was, it has gone completely extinct, and only remains of it exist: it was an experiment from the ancient species, the Buhraies. The cluster is now mostly home to Wingas. What was once a royal or leader's house, the biggest mud house of all, now stands empty.
+- **The Great Cluster:** a mountain with several clusters of mud houses. A human could fit in the holes, which shows how big the builders were, and the claw marks still there show how fearsome the species was. Whatever it was, it has gone completely extinct, and only remains of it exist: it was an experiment from the ancient species, the Buhraies. The cluster is now mostly home to Wingas. Wingas with mail rest here on the way between Wingarest and Tastyleaf. What was once a royal or leader's house, the biggest mud house of all, now stands empty.
 
   ![][image50]
 

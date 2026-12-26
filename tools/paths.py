@@ -56,6 +56,7 @@ def stretches(world, travel, zone_list):
     circles = {c['id']: c for c in world['circles']}
     at = {x['id']: (x['x'], x['y']) for x in world['places'] + world['unnamed'] + world['circles']}
     mail, private = travel['winga_mail'], set(travel['private_only']['places'])
+    at.update((s['id'], (s['x'], s['y'])) for s in mail['rest_stops'] if 'x' in s)   # a flight can go by a rest stop that isn't on the map
     # Who needs shared travel can't go where only private boats do: the Shared Wagon and Boat, and a walker, who crosses the
     # water by the Shared Boat (T10, T12, Q13, Q14 and Q18).
     ways = [w['id'] for w in travel['ways']]

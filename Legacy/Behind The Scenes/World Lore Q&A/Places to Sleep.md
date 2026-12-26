@@ -244,7 +244,7 @@ The positions are in the map's 4000 x 2000 pixels (`content/world-map.json`). A 
 | 24 | Damp Blanket Hostel | 3074 | 1384 | Endlessfog Embassy |
 | 25 | Lonllow Breadcake Inn | 3106 | 1402 | The Lonllow bunch |
 | 26 | Fogged Window Hotel | 3102 | 1378 | House of Bruntos |
-| 27 | Half-Cruro Guest Hut | 2968 | 548 | The upper hut |
+| 27 | Half-Cruro Guest Hut | 3029 | 495 | Tribe #9's hut; moved from 2968, 548 (Travel, T20) |
 | 28 | Swamp Pearl Hut | 2982 | 590 | The lower hut |
 | 29 | Burnt Barn Too Inn | 2764 | 852 | Below the ruin |
 | 30 | One Way Camp | 2352 | 62 | The way in, south of the tree |

@@ -221,6 +221,8 @@
       * Have some sort of alliance and   
     * \#9  
       * Newer one. Works well with Half-Cruro.  
+      * Their land is the most prosperous "island" of Cruroland. The Half-Cruro Guest Hut stands on it. (See World Lore Q&A › Travel, T20.)  
+      * They have a close connection with the Half-Cruro guild, and it is their job to maintain the Winga rest stop, in order to connect to Tastyleaf. (See World Lore Q&A › Travel, T18.)  
     * \#1 & \#10  
       * They are too focused on dealing with Wood People to care about what happens around them.
 
@@ -228,6 +230,7 @@
 
     * A place to sleep at pearl level (a hostel or cheap hotel).  
     * Kept by the Half-Cruro guild, with tribe \#9's blessing.  
+    * It stands on tribe \#9's "island", and it is the Winga rest stop too, on the way to Tastyleaf. (See World Lore Q&A › Travel, T20.)  
     * Usually only adventurers and traders make their way into Cruroland (another name for the Cruros' land); people travelling from Sanbi to Tastyleaf usually take the boat. (See World Lore Q&A › Places to Sleep, Q27.)
 
   * ### **Swamp Pearl Hut**
@@ -1542,6 +1545,7 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
     * A mountain with several clusters of mud houses. A human could fit in the holes, which shows the builders were big, and the claw marks that still exist show how fearsome such a species was. (See World Lore Q&A › Old Notes, O5.)  
     * Whatever that species was, it has gone completely extinct, and only remains of it exist. It was an experiment from the ancient species, Buhraies. (See World Lore Q&A › Old Notes, O5.)  
     * It is now mostly inhabited by Wingas.  
+    * Wingas with mail rest here on the way between Wingarest and Tastyleaf. (See World Lore Q&A › Travel, T18.)  
     * What was once a royalty- or leader-type house now lies empty. It is the biggest mud housing accommodation compared to other mud houses.  
     * ![][image50]
 

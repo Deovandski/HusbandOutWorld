@@ -307,7 +307,8 @@
 * **Website Description**  
   * **Bahyum** is the village close to the Moody Castle, and it only exists because of the flux of adventurers heading there. It keeps the "Today's Bahyum-meter" tracker, updated every day, and has the Castle Mood Hostel and the Good Mood Inn. See Bahyum under Lands for more.  
 * **Isekai History**  
-  * Village close to Bahyum. See Bahyum (Land) for more information, including regarding the tracker.
+  * Village close to Bahyum. See Bahyum (Land) for more information, including regarding the tracker.  
+  * Wingas fly the castle's mood straight to Tolerideme, whose embassy and kingdom prepare for it. (See World Lore Q&A › Travel, T19.)
 
 * ## **Food/Drink**
 
