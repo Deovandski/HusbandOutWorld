@@ -56,6 +56,7 @@ Status: **open** until answered. Asked as one batch on 2026-11-22 and answered t
 - **Answer (verbatim):**
   > yes. Make that official. It gets colder at night compared to Sanbi, but not as cold as Tolerideme.
 - **Change (follow-up):** Clothing is now "for warm, humid weather, between Sanbi and Tolerideme styles: it gets colder at night than in Sanbi, but not as cold as Tolerideme." Made official: the raw note on the website is corrected too (`content/fixes.json`); Legacy is unchanged.
+- **Replaced:** 2026-12-26. Fog keeps nights warm, so they are not colder than Sanbi's. The line is now "between Sanbi and Tolerideme styles, for weather that is warm, humid and foggy all year, with cooler days than Sanbi's in Paulin", in Legacy too, and the display fix is gone. His words are in `Legacy/Behind The Scenes/World Lore Q&A/Climate and Weather.md` (C3).
 
 ### C5. Tastyleaf: the WhiteLeaf tree? (answered)
 - **Asked:** 2026-11-22
