@@ -17,7 +17,7 @@ The Playground's **Delete my saves** button clears all of these at once (your se
 
 The Playground's address keeps track of which games are open (`?open=…`), so a link opens the same ones. That's in the link only; nothing is saved.
 
-**Badge Maker.** The badge you make at [/badge-maker/](https://www.husbandoutworld.com/badge-maker/) is drawn in your browser. What you type is only in the page's address, after the `#`, so a link you copy opens the same badge; browsers never send that part to a website. Nothing is saved and nothing is sent. Copy picture and Share hand the picture to your device when you press them.
+**Badge Maker.** The badge you make at [/badge-maker/](https://www.husbandoutworld.com/badge-maker/) is drawn in your browser. What you type is only in the page's address, after the `#`, so a link you copy opens the same badge; browsers never send that part to a website. The same Badge Maker on the Playground leaves the address alone and only puts the badge in a link you copy. Nothing is saved and nothing is sent. Copy picture and Share hand the picture to your device when you press them.
 
 **Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser's Cache Storage. Pictures and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.
 

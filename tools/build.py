@@ -2141,7 +2141,8 @@ class Builder:
         css = ['/css/fast-tab.css', '/css/play-sideways.css']
         js = ['/js/fast-tab.js', '/js/play-sideways.js', '/js/playground.js']
         tabs = []
-        for g in sorted(pg['games'], key=lambda g: alpha_key(g['title'])):
+        games = [dict(g, title=badge_maker.T['title'], intro=badge_maker.T['intro']) if g.get('component') == 'badge-maker' else g for g in pg['games']]
+        for g in sorted(games, key=lambda g: alpha_key(g['title'])):
             intro = g['intro'].replace('{lore}', g.get('lore', ''))
             kind = g.get('component', 'iso-darts')
             if kind == 'minari':
@@ -2162,6 +2163,8 @@ class Builder:
                 css += ['/css/pixel-bagarisa.css']
             elif kind == 'stroke-practice':
                 inner, about = self.vraki_practice_html(g), ''
+            elif kind == 'badge-maker':  # the same one as on its own page (tools/badge_maker.py)
+                inner, about = badge_maker.maker(self, sys.modules[__name__], own_page=False), f'[{badge_maker.T["words"]["own_page"]}]({badge_maker.URL}index.md)'
             elif kind == 'link':  # a game on a site of its own (#398): the intro and a button out, nothing saved here
                 url = CFG[g['url']]
                 inner = f'<p class="playground-out"><a class="btn primary" href="{esc(url)}" rel="noopener">{esc(g["button"])} ↗</a></p>'
@@ -2173,11 +2176,12 @@ class Builder:
             md += [f'## {g["title"]}', '', re.sub(r'<a href="([^"]+)">([^<]+)</a>', r'[\2](\1)', intro), '']
             if about:
                 md += [about, '']
-            p.search.append({'t': g['title'], 'u': f'/playground/#{g["id"]}', 's': pg['title'], 'x': re.sub(r'<[^>]+>', '', intro), 'b': False})
+            if kind != 'badge-maker':  # the search finds its own page
+                p.search.append({'t': g['title'], 'u': f'/playground/#{g["id"]}', 's': pg['title'], 'x': re.sub(r'<[^>]+>', '', intro), 'b': False})
         game_keys = ' '.join(sv['key'] for sv in CFG.get('saves', []) if sv.get('game'))
         p.html = '\n'.join([
             f'<h1>{esc(pg["title"])}</h1>', f'<p class="lead">{esc(pg["blurb"])}</p>',
-            f'<p class="playground-note">{esc(pg["note"])}</p>', badge_maker.link_html(),
+            f'<p class="playground-note">{esc(pg["note"])}</p>',
             f'<div class="playground" data-fasttabs-share="open">',
             '<div class="fasttabs-toolbar">'
             f'<button type="button" data-fasttabs="open">{esc(pg["words"]["expand"])}</button>'
