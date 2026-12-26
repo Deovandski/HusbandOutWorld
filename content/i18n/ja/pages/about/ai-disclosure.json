@@ -31,6 +31,10 @@
   "en": "<strong>Shortened and paraphrased</strong> them into one-paragraph public summaries, because the blog never had pages for these topics. No new facts. Each summary is labeled on the website as AI-written.",
   "t": "ブログにこれらのトピックのページがなかったため、それぞれを1段落の公開用要約に<strong>短縮・言い換え</strong>しました。新しい事実はありません。各要約はサイト上で AI が書いたものと明記しています。"
  },
+ "27268abb9e87": {
+  "en": "Deovandski's idea (2026-12-26), his badge lore and Vraki typeface, and the badges drawn by Mitsukiven and Feiourm (human).",
+  "t": "Deovandskiのアイデア（2026-12-26）、彼の身分証の設定とヴラキ書体、そしてMitsukivenとFeiourmが描いた身分証（人間）。"
+ },
  "29dccf7e2d63": {
   "en": "AI-DISCLOSURE.md",
   "t": "AI-DISCLOSURE.md"
@@ -163,6 +167,10 @@
   "en": "The published novels, the author's character notes and his rulings (human); his request (#235) after an AI mistook a shared guild for a family.",
   "t": "刊行された小説、作者のキャラクターメモと裁定（人間）。AI が同じギルドを家族と取り違えたあとの、作者の依頼（#235）。"
  },
+ "6be9ee194a0d": {
+  "en": "The <a href=\"https://www.husbandoutworld.com/badge-maker/\" rel=\"noopener\">Badge Maker</a> page (<a href=\"tools/badge_maker.py\">tools/badge_maker.py</a>)",
+  "t": "<a href=\"https://www.husbandoutworld.com/badge-maker/\" rel=\"noopener\">身分証メーカー</a>のページ（<a href=\"tools/badge_maker.py\">tools/badge_maker.py</a>）"
+ },
  "6ca00e476dde": {
   "en": "The AI read these for ideas. No text was copied from them.",
   "t": "AI はアイデアを得るためにこれらを読みました。文章のコピーはしていません。"
@@ -242,6 +250,10 @@
  "91ea456b6a05": {
   "en": "<strong>Translated by the AI</strong> into each language in the Settings list, paragraph by paragraph, with <a href=\"tools/i18n.py\">tools/i18n.py</a>. The name spellings in each <code>glossary.json</code> follow the author's rule (by sound, never translated). Every translated page is labeled as AI-translated.",
   "t": "<strong>AI が翻訳</strong>：設定の一覧にある各言語に、段落ごとに <a href=\"tools/i18n.py\">tools/i18n.py</a> で翻訳。各 <code>glossary.json</code> の名前の表記は作者のルール（音で表記し、決して意訳しない）に従っています。翻訳されたページにはすべて AI 翻訳である旨を表示しています。"
+ },
+ "928891732d5a": {
+  "en": "The raw notes are his own, word for word, typos included. <strong>Written by the AI from his notes and answers, for his review:</strong> the short versions, the captions, the findings, the comparison of the four tries at volume 1, the text about a rich mind and the Worldbuilding 101 course. The AI also measured the backups for the graph and coded the page and its graph (<a href=\"tools/writers_room.py\">tools/writers_room.py</a>).",
+  "t": "生のメモは彼自身のもので、誤字も含めて一語一句そのままです。<strong>AIが彼のメモと回答をもとに書き、彼の確認を待つもの：</strong>短縮版、図の説明、わかったこと、第1巻の四度の挑戦の比較、豊かな頭についての文章、そして世界づくり入門のコース。AIはグラフのためにバックアップを計測し、ページとグラフのコードも書きました（<a href=\"tools/writers_room.py\">tools/writers_room.py</a>）。"
  },
  "94f64ad638e3": {
   "en": "Written by the AI, for accessibility (see above).",
@@ -355,6 +367,10 @@
   "en": "<strong>Written by the AI</strong> with the author: the abridged Behind The Scenes text the website shows (grammar fixed, brain dumps turned into readable prose and lists, gaps filled only from other Legacy sources or the author's answers). Every question asked, every answer (in the author's words), every filled gap with its source and every discrepancy is recorded in <a href=\"content/bts/qa\">content/bts/qa</a>, one file per Legacy doc. The Glossary's Behind The Scenes descriptions are taken from this abridged text. The raw notes in Legacy are unchanged; where the author ruled a correction or addition \"official\", it shows in the raw notes on the website as a display-only fix in <a href=\"content/fixes.json\">content/fixes.json</a>.",
   "t": "<strong>AI が執筆</strong>（作者と共に）：サイトに表示される要約版の舞台裏テキスト（文法を直し、思いつくままのメモを読みやすい文章やリストにし、空白は Legacy のほかの資料か作者の回答だけで埋めたもの）。すべての質問、すべての回答（作者の言葉のまま）、出典つきで埋めたすべての空白、すべての食い違いは、Legacy のドキュメントごとに1ファイルずつ <a href=\"content/bts/qa\">content/bts/qa</a> に記録されています。用語集の舞台裏の説明は、この要約版テキストから取っています。Legacy の生のメモは変更していません。作者が訂正や追加を「公式」と判断したものは、サイト上の生のメモに、<a href=\"content/fixes.json\">content/fixes.json</a> による表示専用の修正として反映されます。"
  },
+ "c572531051b9": {
+  "en": "Written by the AI at his direct instruction. Each Vol 4 entry pairs a line or two of the draft with his comments (word for word) and answer, notes what the World Lore already says, proposes additions, and records his approval. The Sinoi the Fisherman entries do the same with what the game says and his decision or answer. The World Map entries pair each question the AI asked (mostly as options to pick from) with his answer word for word. The Vol 4 Draft 3 entries do the same with the questions the AI asked while fixing that draft's checklist. The Places to Sleep entries (issue #176) are different in one way: <strong>the AI proposed each place's name</strong>, inferred from what his World Lore already says, and he approved them and asked for the credit to be his (\"since you just did inference on names on all the stuff I wrote\"); each backstory is his answer to one question, and the World Lore lines are those answers with the grammar polished. Where they sit on the map was placed by the AI and is his to confirm. <strong>The 30 new fish and the five game fish's full entries (P13, issue #233)</strong>: the ideas originate from Deovandski, from him, his life, the Vraki world, and different world lores mixed in the blender. Claude helped with the naming and the interfaces, based on the rules of the world and the rest of the sandbox Deovandski created, and with the economy balancing and revising, and proposed the food chains to help solidify and further ground the world of Vraki. He approved every entry as written, with nothing to correct. The prototype renders the AI drew for his review are not in this repo. <strong>Crafted from Junk (P14, issue #237)</strong>: the crafting and its rules are Deovandski's; Claude proposed the recipes from the lore's own Usage lines, the Rakuja Gel, the wording and the prices, and he approved them as written. <strong>Cleaning the catch, forage, more crafted items and junk, and the Nari Gel shops (P15, issue #248)</strong>: the same split; he approved the proposal (\"I agree with all of it.\"). <strong>Old Notes (December 2026)</strong>: the places, the card game, the sizes and the weights come from Deovandski's own old notes and his requests to the artists; the AI fixed the grammar, counted the blank ages from the birthdays, and put his answers into the lines. What the 71 characters look like was <strong>written by the AI</strong> from those requests and the series' drawings, at his word (\"Check against the character illustration, and add more to describe as well.\"), for his review. The World Lore lines added this way are listed in each entry's \"Applied\" section rather than here.",
+  "t": "彼の直接の指示でAIが書きました。第4巻の各項目は、下書きの一、二行と彼のコメント（原文どおり）と回答を対にし、世界観がすでに何と言っているかを記し、追加を提案し、彼の承認を記録しています。Sinoi the Fisherman の項目も同じように、ゲームが何と言っているかと彼の決定や回答を扱います。世界地図の項目は、AIが尋ねた各質問（たいていは選択肢）と彼の回答（原文どおり）を対にしています。第4巻第3稿の項目は、その稿のチェックリストを直しながらAIが尋ねた質問で同じことをしています。宿泊場所の項目（issue #176）は一点だけ違います。<strong>各場所の名前はAIが提案した</strong>ものです。彼の世界観がすでに述べていることから推測し、彼が承認して、クレジットは自分のものにしてほしいと頼みました（「僕が書いたもの全部から名前を推測しただけだから」）。それぞれの由来は一つの質問への彼の回答で、世界観の行はその回答の文法を整えたものです。地図上の位置はAIが置いたもので、確認は彼に任されています。<strong>30種の新しい魚と、ゲームの5種の魚の完全な項目（P13、issue #233）</strong>：アイデアはDeovandski自身から生まれました。彼自身、彼の人生、ヴラキの世界、そしてさまざまな世界の伝承をミキサーにかけたものです。Claudeは、彼が作った世界のルールとサンドボックスの残りに基づいて名前とインターフェースを手伝い、経済のバランス調整と修正を手伝い、ヴラキの世界をより強固に、より地に足のついたものにするために食物連鎖を提案しました。彼はすべての項目を書かれたとおりに承認し、直すところは一つもありませんでした。AIが彼のレビュー用に描いた試作の絵は、このリポジトリにはありません。<strong>ガラクタからの手作り品（P14、issue #237）</strong>：手作りとそのルールはDeovandskiのものです。Claudeは設定自身の用途の行からレシピ、ラクジャジェル、言い回し、値段を提案し、彼は書かれたとおりに承認しました。<strong>獲物の処理、採集、さらなる手作り品とガラクタ、そしてナリジェル店（P15、issue #248）</strong>：同じ分担で、彼は提案を承認しました（「全部賛成」）。<strong>Old Notes（2026年12月）</strong>：場所、カードゲーム、大きさ、体重は、Deovandski自身の古いメモとイラストレーターへの依頼から来ています。AIは文法を直し、空欄の年齢を誕生日から数え、彼の回答を文に入れました。71人のキャラクターの外見は、そうした依頼とシリーズの絵をもとに、彼の指示（「キャラクターのイラストと照らし合わせて、描写ももっと足して」）で<strong>AIが書いたもの</strong>で、彼の確認を待っています。こうして追加された世界観の行は、ここではなく各項目の「Applied」の節に挙げています。"
+ },
  "c92dbea049c4": {
   "en": "<strong>The website shows the author's own words.</strong> The novel chapters and the public descriptions (from the old blog) are displayed as written, and so are the Behind The Scenes notes that haven't been abridged yet. The AI's job was to arrange them, not to rewrite them. The exception: Behind The Scenes notes that have been <strong>abridged</strong> (see <code>content/bts</code> below) are an AI-assisted rewrite of the author's raw notes into readable form, labeled as such on every section, with the raw notes one click away.",
   "t": "<strong>サイトには作者自身の言葉が載っています。</strong>小説の各章と公開用の説明文（旧ブログから）は書かれたとおりに表示しており、まだ要約されていない舞台裏のメモも同様です。AI の役割はそれらを並べることで、書き直すことではありませんでした。例外：<strong>要約</strong>された舞台裏のメモ（下記の <code>content/bts</code> を参照）は、作者の生のメモを読みやすい形に AI の助けで書き直したもので、すべてのセクションにその旨を表示し、生のメモもワンクリックで見られます。"
@@ -362,6 +378,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "IBM の <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> の質問項目（どの AI を使ったか、何を担ったか、人間がどれだけ手を加えたか、誰が責任を負うか）にならっています："
+ },
+ "cf8c4074ce6d": {
+  "en": "<strong>Coded by the AI, on the illustrators' own art.</strong> A script (<a href=\"tools/badge_art.py\">tools/badge_art.py</a>) cut their badges into blank pieces: it filled in the wood where names were written with the same wood from their other badges, put the back's logo on the official's black wood (no picture shows that side), and carried the lit red on to the end of the thermometer. The interface words are the AI's.",
+  "t": "<strong>コードはAI、絵はイラストレーター自身のものです。</strong>スクリプト（<a href=\"tools/badge_art.py\">tools/badge_art.py</a>）が二人の身分証を無地の部品に切り分けました。名前が書かれていた部分は、ほかの身分証の同じ木目で埋め、裏面のロゴは役人用の黒い木に載せ（その面を描いた絵はありません）、点灯した赤を温度計の端まで伸ばしました。画面の言葉はAIのものです。"
  },
  "d14a77838542": {
   "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",

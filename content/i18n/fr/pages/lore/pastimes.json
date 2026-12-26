@@ -67,6 +67,10 @@
   "en": "Games",
   "t": "Jeux"
  },
+ "3b6f418d6bed": {
+  "en": "25 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "25 autres entrées de cette page se trouvent uniquement dans <button class=\"linklike\" data-go-bts>Les coulisses</button>."
+ },
  "3e3553c3c87d": {
   "en": "<strong>Rules:</strong> two teams of five: four attackers on each side, and a fifth player on each team who is the goalkeeper and strategist. The teams take turns fighting in the center (like American football) to advance past the flags. Each turn has five chances to advance the ball and drop it in the \"nests\" on each pole.",
   "t": "<strong>Règles :</strong> deux équipes de cinq : quatre attaquants de chaque côté, et un cinquième joueur dans chaque équipe qui est gardien et stratège. Les équipes s'affrontent à tour de rôle au centre (comme au football américain) pour avancer au-delà des drapeaux. Chaque tour a cinq chances de faire avancer la balle et de la déposer dans les « nids » de chaque poteau."
@@ -75,9 +79,17 @@
   "en": "Getting drunk is fun. Most people have a favorite tavern that becomes a second home, and while restaurants exist, most people still eat at their favorite tavern. Some taverns, usually in Forway City, require memberships to keep their standing as high-class establishments. Tavern-hopping is a common trend for adventurers and travelers wanting to taste different things.",
   "t": "Se soûler, c'est marrant. La plupart des gens ont une taverne préférée qui devient une deuxième maison, et même si les restaurants existent, la plupart des gens mangent quand même dans leur taverne préférée. Certaines tavernes, en général à Forway City, exigent une adhésion pour garder leur statut d'établissement haut de gamme. Faire la tournée des tavernes est une tendance courante chez les aventuriers et les voyageurs qui veulent goûter différentes choses."
  },
+ "418c0cfd5e48": {
+  "en": "Whoever wins two of the three groups wins the round. The number of rounds has to be odd, and the players choose it.",
+  "t": "Celui qui gagne deux des trois groupes gagne le tour. Le nombre de tours doit être impair, et ce sont les joueurs qui le choisissent."
+ },
  "43cd20b14a71": {
   "en": "Common in Forway City. Theaters recreate novels or tell entirely different stories.",
   "t": "Courant à Forway City. Les théâtres recréent des romans ou racontent des histoires complètement différentes."
+ },
+ "49119fdff71f": {
+  "en": "Each player selects 4 cards for each of the Physical, Soul Energy and Ranged attacks, plus a weather card. Everything is laid down without the other player seeing.",
+  "t": "Chaque joueur choisit 4 cartes pour chaque type d'attaque, Physique, Énergie de l'âme et À distance, plus une carte météo. Tout est posé sans que l'autre joueur voie."
  },
  "49bcb1a96681": {
   "en": "<strong>Rules:</strong> the performer uses everything in the Soul Energy interface books to entertain guests creatively. It's also done on the street: someone wowing kids by touching different powers to make different kinds of flames, like a flamethrower or a firework show.",
@@ -123,6 +135,10 @@
   "en": "<strong>Rules:</strong> throw small pieces of bone from a set spot into sacks placed around the room, usually at weird heights or in awkward places. Commonly, you take a big gulp of your drink every time you miss.",
   "t": "<strong>Règles :</strong> lancer de petits morceaux d'os depuis un endroit fixe dans des sacs placés autour de la pièce, en général à des hauteurs bizarres ou à des endroits peu pratiques. D'habitude, on boit une grosse gorgée chaque fois qu'on rate."
  },
+ "626e85367cd7": {
+  "en": "The attacker's weather card is flipped, then the defender's. Depending on the weather, it nullifies, worsens or improves the attacks.",
+  "t": "On retourne la carte météo de l'attaquant, puis celle du défenseur. Selon la météo, elle annule, affaiblit ou améliore les attaques."
+ },
  "663acd3708a5": {
   "en": "Officially held in Forway City, but in some other places as well.",
   "t": "Officiellement organisé à Forway City, mais aussi à d'autres endroits."
@@ -167,6 +183,10 @@
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Sports%2C%20Games%20and%20Passtime.md\">Legacy/Behind The Scenes/World Lore/Sports, Games and Passtime.md</a>",
   "t": "Source : <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Sports%2C%20Games%20and%20Passtime.md\">Legacy/Behind The Scenes/World Lore/Sports, Games and Passtime.md</a>"
  },
+ "7d26cde7a402": {
+  "en": "Next, all the Physical cards are flipped, the points are tallied up, and the winner of that group is decided. Then Soul Energy, then Ranged. Some cards are Nari Gels, which can work just like the weather.",
+  "t": "Ensuite, on retourne toutes les cartes Physique, on compte les points et on décide du vainqueur de ce groupe. Puis Énergie de l'âme, puis À distance. Certaines cartes sont des Gels Nari, qui peuvent agir exactement comme la météo."
+ },
  "7d62dd12affd": {
   "en": "Tourism",
   "t": "Tourisme"
@@ -182,6 +202,10 @@
  "8df80c5cf23e": {
   "en": "Duels are common between Gandew residents, since that's how they resolve their disputes.",
   "t": "Les duels sont courants entre habitants de Gandew, puisque c'est comme ça qu'ils règlent leurs différends."
+ },
+ "918bb45fa8d5": {
+  "en": "The first person to finish arranging their deck attacks first in the first round. After that, the loser attacks first.",
+  "t": "La première personne à finir de disposer son jeu attaque en premier au premier tour. Ensuite, c'est le perdant qui attaque en premier."
  },
  "9301b824dba6": {
   "en": "Minari",
@@ -202,6 +226,10 @@
  "988d45152d42": {
   "en": "How people in Vraki have fun. Sports include Homeegg, a Forway team sport played in the air with the help of nari gels, plus Fast Fish, Fast Bird, fishing…",
   "t": "Comment on s'amuse à Vraki. Parmi les sports, il y a le Homeegg, un sport d'équipe de Forway qui se joue dans les airs grâce aux gels nari, ainsi que le Fast Fish, le Fast Bird, la pêche…"
+ },
+ "9b529e87b9f1": {
+  "en": "Card Skirmish",
+  "t": "Escarmouche de cartes"
  },
  "9bd91ea0627a": {
   "en": "Usually for adventurers or richer folks: exploring points of interest in different cities and enjoying the scenery.",
@@ -226,6 +254,10 @@
  "b721ce6edb7e": {
   "en": "<strong>Rules:</strong> certain Soul Energy enhancements can be applied to the eguas to make things more entertaining.",
   "t": "<strong>Règles :</strong> certaines améliorations d'énergie de l'âme peuvent être appliquées aux eguas pour rendre les choses plus divertissantes."
+ },
+ "b7abc8dfde26": {
+  "en": "With so many beasts and so much fauna in the world, people came up with a game that uses cards to battle one another.",
+  "t": "Avec autant de bêtes et de faune dans le monde, les gens ont inventé un jeu où l'on s'affronte avec des cartes."
  },
  "b8a7fc85cba5": {
   "en": "<strong>Rules:</strong> roulette. Everyone usually puts in an equal amount, placing balls in the open slots. The spinner spins the wooden bowl and drops in a white ball; wherever it lands, the spinner gets the prize.",
@@ -290,6 +322,10 @@
  "d545dc77f7de": {
   "en": "Wood Hammering",
   "t": "Wood Hammering"
+ },
+ "d6ae0c8a03b9": {
+  "en": "Rules:",
+  "t": "Règles :"
  },
  "dccea8b2bfc8": {
   "en": "Music is still medieval, but with some vibes from today's notes and rhythms; no electric guitars or anything like that.",

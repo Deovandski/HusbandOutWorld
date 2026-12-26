@@ -7,6 +7,10 @@
   "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
   "t": "<strong>Mare di Whiteland</strong>: Il mare aperto a sud, verso il polo."
  },
+ "0354a83d50a0": {
+  "en": "Broken Road",
+  "t": "Strada Spezzata"
+ },
  "03ec7afb361f": {
   "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n<li><strong>On land</strong>: a place takes the band of the water nearest to it, measured over land.\n<ul>\n<li>Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too.</li>\n<li>Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues.</li>\n<li>Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too.</li>\n</ul>\n</li>\n</ul>\n",
   "t": "<strong>Fasce Hash</strong>: quanto è comune una mutazione Hash in ogni acqua, da 1 (la più comune) a 5 (la più rara). È tanto più rara quanto più ci si allontana da Hifuna, e le Fost Stone nell'acqua la abbassano ancora di più nel Mare di Tolerideme, nella Corrente di Fost, nella Baia di Sanbi e nel Braccio di Aldemeri.\n<ul>\n<li><strong>1, Moltissime</strong>: Laghi di Hifuna, Acque Cattive.</li>\n<li><strong>2, Spesso</strong>: Lago Tiepido, Paludi di Cruro, Braccio dell'Est.</li>\n<li><strong>3, A volte</strong>: Mare di Tolerideme, Acque Biforcate, Passaggio di Newland.</li>\n<li><strong>4, Rare</strong>: Delta Condiviso, Stagni di Midridge, Laghi di Flatland, Il lago bollente, Baia di Sanbi, Braccio di Aldemeri, Acque di Mezzo, Foce del Delta, Stretto di Otherside, Acque di Nebbia.</li>\n<li><strong>5, Rarissime</strong>: Corrente di Fost, Baia di Freeish, Laghi di Blood, Sweetlake, Ganyrami Bay, Acque di Tempesta, Mare di Whiteland.</li>\n<li><strong>Sulla terra</strong>: un luogo prende la fascia dell'acqua più vicina, misurata via terra.\n<ul>\n<li>L'unica differenza qui è Tolerideme, dove la sua enorme rupe proprio vicino a Hifuna fa da muro gigantesco, quindi non c'è una fascia graduale di Hash ma piuttosto una separazione più netta. Anche la base delle montagne fa da barriera naturale.</li>\n<li>Fuhrair è a 2, perché non è influenzata direttamente da Hifuna, ma ha i suoi problemi di Hash.</li>\n<li>Vicino a Forway e alle sue strade è tenuta più bassa: è l'epicentro delle guardie di Forway e degli avventurieri, e le cose sono tenute sotto controllo con stretta attenzione da Forway. I Cruro sono molto territoriali, quindi è più bassa anche intorno a Cruro e ad Aldemeri.</li>\n</ul>\n</li>\n</ul>"
@@ -91,6 +95,10 @@
   "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "<strong>Baia di Sanbi</strong>: Davanti a Sanbi, da Northpoint oltre Saltwater fino a Fastwater, e l'insenatura che risale fino a Fostwater."
  },
+ "3521f0cd2133": {
+  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. The ruins are scattered all over, and the horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. It used to be one of the largest livestock and farming areas around, but the land overtook what was left. Virtually all of its buildings were made from limestone, and crumbled into the pieces of stone lying on the ground.",
+  "t": "Non è rimasto molto dalla caduta di Aldemeri. Alcuni briganti e dei Cruro vivono in queste pianure, insieme a qualche piccolo villaggio che coltiva la terra fertile; i briganti rientrano nei Beer Balls. Le rovine sono sparse ovunque, e i tagli orizzontali nel terreno con l'acqua sono un vecchio sistema di irrigazione rimasto lì, usato ancora oggi. Un tempo era una delle zone di allevamento e agricoltura più grandi della zona, ma la terra si è ripresa ciò che restava. Praticamente tutti i suoi edifici erano di calcare, e si sono sbriciolati nei pezzi di pietra che si trovano a terra."
+ },
  "3696a9c63511": {
   "en": "Behind the Scenes · full notes",
   "t": "Dietro le quinte · note complete"
@@ -138,6 +146,10 @@
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
   "t": "<strong>Acque Cattive</strong>: L'oceano a destra di Hifuna."
+ },
+ "441df9a4d891": {
+  "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. It was created by an ancient species, the Buhraies, and it's a very complex castle, with several kinds of rooms that shift every day: some for scientific investigation, some for storage, some for cattle and blood harvesting, plus entertainment rooms, dining rooms, a ballroom and a lot more, with all kinds of stuff inside, armor and weapons included. The moodier the castle, the worse the enemies get. What you can see from the outside is only the tip of the iceberg: the actual castle and all its mechanics are deep inside the earth, and they're part of what lifts this area so far off the ground. That deep part is older than the castle on top: the Buhraies built it when they raised the plains, before ~5,215 B.G., and the castle on top from ~1,500 B.G. The Buhraies' science was so advanced that to people today it almost seems magical. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
+  "t": "Il castello lunatico è un altro nome del castello di Bahyum; i suoi briganti rientrano nei Wood People. Un enorme castello in rovina, un posto amato da avventurieri, briganti e ricercatori da esplorare. Ci sono tonnellate di nemici da combattere, e ogni tanto qualcuno trova una stanza nuova pronta da saccheggiare. È quasi come se il castello stesso fosse ancora vivo. È stato creato da una specie antica, i Buhraies, ed è un castello molto complesso, con vari tipi di stanze che cambiano ogni giorno: alcune per la ricerca scientifica, altre come magazzino, altre per il bestiame e la raccolta del sangue, più sale di intrattenimento, sale da pranzo, una sala da ballo e molto altro, con ogni genere di roba dentro, armature e armi comprese. Più il castello è lunatico, peggiori diventano i nemici. Quello che si vede da fuori è solo la punta dell'iceberg: il castello vero e tutti i suoi meccanismi sono nelle profondità della terra, e sono parte di ciò che solleva quest'area così in alto da terra. Quella parte profonda è più antica del castello che ci sta sopra: i Buhraies la costruirono quando sollevarono le pianure, prima di ~5.215 B.G., e il castello sopra da ~1.500 B.G. La scienza dei Buhraies era così avanzata che alla gente di oggi sembra quasi magia. La strada vicino al castello ha delle barriere messe come protezione da zona di guerra, come la divisione nord-sud in Corea. Inoltre si trova dentro le fortificazioni intorno al castello: una barricata, una palizzata e altre protezioni, quindi in pratica è una zona pesantemente fortificata. Nel villaggio, un cartello viene aggiornato ogni giorno con l'umore del castello (vedi Walking Heart Stone in Risorse naturali &amp; lavorate):"
  },
  "487d17dbc538": {
   "en": "<strong>Cruro Forests:</strong> the wooded lower land nearest Cruro.",
@@ -343,6 +355,10 @@
   "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
   "t": "<strong>Acque di Mezzo</strong>: Il grande golfo tra la costa di Forway, lo Delta Condiviso e l'isola di Triangle."
  },
+ "84b9d6916612": {
+  "en": "<strong>The Ancient Plaza:</strong> a small plaza surrounded by several buildings. It lies southwest of Forway.",
+  "t": "<strong>L'antica piazza:</strong> una piccola piazza circondata da diversi edifici. Si trova a sud-ovest di Forway."
+ },
  "854c9d12a90c": {
   "en": "Nari Caverns",
   "t": "Nari Caverns"
@@ -370,6 +386,10 @@
  "90be1de7cd5c": {
   "en": "Endlessboil",
   "t": "Endlessboil"
+ },
+ "9435ba599dc0": {
+  "en": "Feast Hall",
+  "t": "Sala del Banchetto"
  },
  "954b67b2f74f": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
@@ -547,6 +567,14 @@
   "en": "<strong>Visual reference:</strong> like Ganyrami, but rockier in its architecture.",
   "t": "<strong>Riferimento visivo:</strong> come Ganyrami, ma con un'architettura più rocciosa."
  },
+ "dd8860f05128": {
+  "en": "A massive hall at the end of the Broken Road, with several small balconies and a breathtaking view. It is completely in ruins and abandoned, though some people still live in it.",
+  "t": "Una sala enorme alla fine della Strada Spezzata, con diversi balconcini e una vista mozzafiato. È completamente in rovina e abbandonata, anche se qualcuno ci vive ancora."
+ },
+ "dda64ebceb46": {
+  "en": "<strong>The Ancient Four-Story Tall Building:</strong> the last four-story-tall Lishies building. It stands northwest of Forway.",
+  "t": "<strong>L'antico edificio a quattro piani:</strong> l'ultimo edificio a quattro piani dei Lishy. Sorge a nord-ovest di Forway."
+ },
  "e02e9954bb4a": {
   "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
   "t": "Il castello lunatico è un altro nome del castello di Bahyum; i suoi briganti rientrano nei Wood People. Un enorme castello in rovina, un posto amato da avventurieri, briganti e ricercatori da esplorare. Ci sono tonnellate di nemici da combattere, e ogni tanto qualcuno trova una stanza nuova pronta da saccheggiare. È quasi come se il castello stesso fosse ancora vivo. La strada lì vicino ha delle barriere messe come protezione da zona di guerra, come la divisione nord-sud in Corea. Inoltre si trova dentro le fortificazioni intorno al castello: una barricata, una palizzata e altre protezioni, quindi in pratica è una zona pesantemente fortificata. Nel villaggio, un cartello viene aggiornato ogni giorno con l'umore del castello (vedi Walking Heart Stone in Risorse naturali &amp; lavorate):"
@@ -554,6 +582,10 @@
  "e32f82cca755": {
   "en": "<strong>Hifuna:</strong> the land of Hifuna.",
   "t": "<strong>Hifuna:</strong> la terra di Hifuna."
+ },
+ "e386d9b5341b": {
+  "en": "This road goes all the way up the mountain, to the Feast Hall. It is in complete disrepair, but it is impressive that it lasted this long.",
+  "t": "Questa strada sale fino in cima alla montagna, alla Sala del Banchetto. È completamente in rovina, ma è notevole che sia durata così a lungo."
  },
  "e3a1868e1054": {
   "en": "<strong>Fighting Pits:</strong> a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.",

@@ -7,6 +7,10 @@
   "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
   "t": "<strong>Laut Whiteland</strong>: Laut terbuka di selatan, menuju kutub."
  },
+ "0354a83d50a0": {
+  "en": "Broken Road",
+  "t": "Jalan Rusak"
+ },
  "03ec7afb361f": {
   "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n<li><strong>On land</strong>: a place takes the band of the water nearest to it, measured over land.\n<ul>\n<li>Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too.</li>\n<li>Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues.</li>\n<li>Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too.</li>\n</ul>\n</li>\n</ul>\n",
   "t": "<strong>Pita Hash</strong>: seberapa umum mutasi Hash di setiap perairan, dari 1 (paling banyak) sampai 5 (paling jarang). Makin jauh dari Hifuna makin jarang, dan batu fost di dalam air menekannya lebih rendah lagi di Laut Tolerideme, Arus Fost, Teluk Sanbi, dan Lengan Aldemeri.\n<ul>\n<li><strong>1, Paling banyak</strong>: Danau-danau Hifuna, Perairan Buruk.</li>\n<li><strong>2, Sering</strong>: Danau Hangat, Rawa Cruro, Lengan Timur.</li>\n<li><strong>3, Kadang-kadang</strong>: Laut Tolerideme, Perairan Bercabang, Penyeberangan Newland.</li>\n<li><strong>4, Jarang</strong>: Delta Bersama, Kolam Midridge, Danau-danau Flatland, Danau Mendidih, Teluk Sanbi, Lengan Aldemeri, Perairan Tengah, Muara Delta, Selat Otherside, Perairan Kabut.</li>\n<li><strong>5, Paling jarang</strong>: Arus Fost, Teluk Freeish, Danau-danau Blood, Sweetlake, Ganyrami Bay, Perairan Badai, Laut Whiteland.</li>\n<li><strong>Di darat</strong>: sebuah tempat mengambil pita perairan yang paling dekat dengannya, diukur lewat darat.\n<ul>\n<li>Satu-satunya perbedaan di sini adalah Tolerideme, tempat tebingnya yang masif tepat di dekat Hifuna berfungsi sebagai tembok raksasa, jadi tidak ada pita Hash yang bertahap melainkan pemisahan yang lebih tegas. Kaki pegunungan juga berfungsi sebagai penghalang alami.</li>\n<li>Fuhrair ada di pita 2, karena tidak dipengaruhi langsung oleh Hifuna, melainkan punya masalah Hash-nya sendiri.</li>\n<li>Di dekat Forway dan jalan-jalannya pita ini dijaga lebih rendah: itulah pusat Pengawal Forway dan para petualang, dan keadaan dikendalikan dengan pengawasan ketat dari Forway. Cruro sangat teritorial, jadi di sekitar Cruro dan Aldemeri juga lebih rendah.</li>\n</ul>\n</li>\n</ul>"
@@ -91,6 +95,10 @@
   "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "<strong>Teluk Sanbi</strong>: Di depan Sanbi, dari Northpoint melewati Saltwater sampai Fastwater, dan teluk kecil yang naik ke Fostwater."
  },
+ "3521f0cd2133": {
+  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. The ruins are scattered all over, and the horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. It used to be one of the largest livestock and farming areas around, but the land overtook what was left. Virtually all of its buildings were made from limestone, and crumbled into the pieces of stone lying on the ground.",
+  "t": "Tidak banyak yang tersisa sejak jatuhnya Aldemeri. Beberapa bandit dan Cruro tinggal di sekitar dataran ini, bersama beberapa desa kecil yang bertani di tanah yang subur; para banditnya bernaung di bawah Beer Balls. Reruntuhannya tersebar di mana-mana, dan potongan mendatar berair di medannya adalah sistem irigasi tua yang tersisa dan masih dipakai sampai hari ini. Dulu ini salah satu kawasan peternakan dan pertanian terbesar, tapi alam menelan apa yang tersisa. Hampir semua bangunannya terbuat dari batu kapur, dan runtuh menjadi pecahan batu yang berserakan di tanah."
+ },
  "3696a9c63511": {
   "en": "Behind the Scenes · full notes",
   "t": "Di Balik Layar · catatan lengkap"
@@ -138,6 +146,10 @@
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
   "t": "<strong>Perairan Buruk</strong>: Samudra di sebelah kanan Hifuna."
+ },
+ "441df9a4d891": {
+  "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. It was created by an ancient species, the Buhraies, and it's a very complex castle, with several kinds of rooms that shift every day: some for scientific investigation, some for storage, some for cattle and blood harvesting, plus entertainment rooms, dining rooms, a ballroom and a lot more, with all kinds of stuff inside, armor and weapons included. The moodier the castle, the worse the enemies get. What you can see from the outside is only the tip of the iceberg: the actual castle and all its mechanics are deep inside the earth, and they're part of what lifts this area so far off the ground. That deep part is older than the castle on top: the Buhraies built it when they raised the plains, before ~5,215 B.G., and the castle on top from ~1,500 B.G. The Buhraies' science was so advanced that to people today it almost seems magical. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
+  "t": "Kastil yang Moody adalah nama lain Kastil Bahyum; bandit-banditnya bernaung di bawah Wood People. Kastil raksasa yang runtuh, tempat favorit petualang, bandit, dan peneliti untuk dijelajahi. Ada banyak sekali musuh untuk dilawan, dan sesekali seseorang menemukan ruangan baru yang siap dijarah. Seolah-olah kastil itu sendiri masih hidup. Kastil ini dibuat oleh spesies kuno, Buhraies, dan sangat rumit, dengan beberapa jenis ruangan yang berganti setiap hari: ada yang untuk penelitian ilmiah, ada yang untuk penyimpanan, ada yang untuk ternak dan pengumpulan darah, ditambah ruang hiburan, ruang makan, aula dansa, dan masih banyak lagi, dengan segala macam barang di dalamnya, termasuk zirah dan senjata. Makin moody kastilnya, makin parah musuhnya. Yang terlihat dari luar hanyalah puncak gunung es: kastil yang sebenarnya dan semua mekanismenya ada jauh di dalam bumi, dan ikut mengangkat kawasan ini begitu tinggi dari tanah. Bagian dalam itu lebih tua daripada kastil di atasnya: para Buhraies membangunnya ketika mereka mengangkat dataran, sebelum ~5.215 B.G., dan kastil di atasnya sejak ~1.500 B.G. Sains Buhraies begitu maju sampai bagi orang zaman sekarang hampir tampak seperti sihir. Jalan di dekat kastil diberi penghalang sebagai perlindungan zona perang, seperti pembagian utara-selatan di Korea. Jalan itu juga berada di dalam benteng pertahanan di sekeliling kastil: sebuah barikade, pagar kayu pancang, dan perlindungan lain, jadi pada dasarnya itu kawasan yang berbenteng kuat. Di desa, papan pantauan diperbarui setiap hari tentang suasana hati kastil itu (lihat Walking Heart Stone di bawah Sumber Daya Alam &amp; Buatan):"
  },
  "487d17dbc538": {
   "en": "<strong>Cruro Forests:</strong> the wooded lower land nearest Cruro.",
@@ -343,6 +355,10 @@
   "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
   "t": "<strong>Perairan Tengah</strong>: Teluk besar di antara pantai Forway, Delta Bersama, dan pulau Triangle."
  },
+ "84b9d6916612": {
+  "en": "<strong>The Ancient Plaza:</strong> a small plaza surrounded by several buildings. It lies southwest of Forway.",
+  "t": "<strong>Alun-Alun Kuno:</strong> alun-alun kecil yang dikelilingi beberapa bangunan. Letaknya di barat daya Forway."
+ },
  "854c9d12a90c": {
   "en": "Nari Caverns",
   "t": "Nari Caverns"
@@ -370,6 +386,10 @@
  "90be1de7cd5c": {
   "en": "Endlessboil",
   "t": "Endlessboil"
+ },
+ "9435ba599dc0": {
+  "en": "Feast Hall",
+  "t": "Aula Perjamuan"
  },
  "954b67b2f74f": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
@@ -547,6 +567,14 @@
   "en": "<strong>Visual reference:</strong> like Ganyrami, but rockier in its architecture.",
   "t": "<strong>Referensi visual:</strong> seperti Ganyrami, tapi arsitekturnya lebih berbatu."
  },
+ "dd8860f05128": {
+  "en": "A massive hall at the end of the Broken Road, with several small balconies and a breathtaking view. It is completely in ruins and abandoned, though some people still live in it.",
+  "t": "Aula raksasa di ujung Jalan Rusak, dengan beberapa balkon kecil dan pemandangan yang memukau. Aula itu sudah hancur dan terbengkalai, meskipun masih ada orang yang tinggal di sana."
+ },
+ "dda64ebceb46": {
+  "en": "<strong>The Ancient Four-Story Tall Building:</strong> the last four-story-tall Lishies building. It stands northwest of Forway.",
+  "t": "<strong>Bangunan Empat Lantai Kuno:</strong> bangunan Lishies empat lantai yang terakhir. Letaknya di barat laut Forway."
+ },
  "e02e9954bb4a": {
   "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
   "t": "Kastil yang Moody adalah nama lain Kastil Bahyum; bandit-banditnya bernaung di bawah Wood People. Kastil raksasa yang runtuh, tempat favorit petualang, bandit, dan peneliti untuk dijelajahi. Ada banyak sekali musuh untuk dilawan, dan sesekali seseorang menemukan ruangan baru yang siap dijarah. Seolah-olah kastil itu sendiri masih hidup. Jalan di dekatnya diberi penghalang sebagai perlindungan zona perang, seperti pembagian utara-selatan di Korea. Jalan itu juga berada di dalam benteng pertahanan di sekeliling kastil: sebuah barikade, pagar kayu pancang, dan perlindungan lain, jadi pada dasarnya itu kawasan yang berbenteng kuat. Di desa, papan pantauan diperbarui setiap hari tentang suasana hati kastil itu (lihat Walking Heart Stone di bawah Sumber Daya Alam &amp; Buatan):"
@@ -554,6 +582,10 @@
  "e32f82cca755": {
   "en": "<strong>Hifuna:</strong> the land of Hifuna.",
   "t": "<strong>Hifuna:</strong> tanah Hifuna."
+ },
+ "e386d9b5341b": {
+  "en": "This road goes all the way up the mountain, to the Feast Hall. It is in complete disrepair, but it is impressive that it lasted this long.",
+  "t": "Jalan ini naik sampai ke puncak gunung, menuju Aula Perjamuan. Jalannya sudah bobrok total, tetapi mengagumkan bahwa ia bertahan selama itu."
  },
  "e3a1868e1054": {
   "en": "<strong>Fighting Pits:</strong> a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.",

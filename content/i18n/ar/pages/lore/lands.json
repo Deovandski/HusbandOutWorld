@@ -7,6 +7,10 @@
   "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
   "t": "<strong>بحر وايت لاند</strong>: البحر المفتوح جنوبًا، نحو القطب."
  },
+ "0354a83d50a0": {
+  "en": "Broken Road",
+  "t": "الطريق المكسور"
+ },
  "03ec7afb361f": {
   "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n<li><strong>On land</strong>: a place takes the band of the water nearest to it, measured over land.\n<ul>\n<li>Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too.</li>\n<li>Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues.</li>\n<li>Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too.</li>\n</ul>\n</li>\n</ul>\n",
   "t": "<strong>نطاقات هاش</strong>: مدى شيوع طفرة هاش في كل مياه، من 1 (الأكثر) إلى 5 (الأندر). تقلّ كلما ابتعدنا عن هيفونا، وأحجار فوست في الماء تخفّضها أكثر في بحر توليريديمي ومجرى فوست وخليج سانبي ومياه ألديميري.\n<ul>\n<li><strong>1، الأكثر</strong>: بحيرات هيفونا، المياه الرديئة.</li>\n<li><strong>2، كثيرًا</strong>: البحيرة الفاترة، مستنقعات كرورو، المياه الشرقية.</li>\n<li><strong>3، أحيانًا</strong>: بحر توليريديمي، المياه المتفرّعة، معبر نيولاند.</li>\n<li><strong>4، نادر</strong>: الدلتا المشتركة، برك ميدريدج، بحيرات فلاتلاند، البحيرة المغلية، خليج سانبي، مياه ألديميري، المياه الوسطى، مصبّ الدلتا، مضيق الضفة الأخرى، مياه الضباب.</li>\n<li><strong>5، الأندر</strong>: مجرى فوست، خليج فريئيش، بحيرات الدم، سويت ليك، غانيرامي باي، مياه العواصف، بحر وايت لاند.</li>\n<li><strong>على اليابسة</strong>: يأخذ المكان نطاق المياه الأقرب إليه، مقيسًا برًّا.\n<ul>\n<li>الاختلاف الوحيد هنا توليريديمي، حيث يعمل جرفها الهائل القريب جدًا من هيفونا كجدار ضخم، فلا يوجد تدرّج في نطاق الهاش بل فصل أوضح. وقاعدة الجبال تعمل حاجزًا طبيعيًا أيضًا.</li>\n<li>فورير في النطاق 2، لأنها لا تتأثر بهيفونا مباشرة، بل لها مشاكل هاش خاصة بها.</li>\n<li>قرب فورواي وطرقها يُبقى أقل: فهناك مركز حراس فورواي والمغامرين، وتُضبط الأمور باهتمام وثيق من فورواي. والكرورو شديدو التمسك بأراضيهم، لذا يكون أقل حول كرورو وألديميري أيضًا.</li>\n</ul>\n</li>\n</ul>"
@@ -91,6 +95,10 @@
   "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "<strong>خليج سانبي</strong>: أمام سانبي، من نورثبوينت مرورًا بسولتووتر حتى فاستووتر، والخور الصاعد إلى فوستووتر."
  },
+ "3521f0cd2133": {
+  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. The ruins are scattered all over, and the horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. It used to be one of the largest livestock and farming areas around, but the land overtook what was left. Virtually all of its buildings were made from limestone, and crumbled into the pieces of stone lying on the ground.",
+  "t": "لم يبقَ الكثير منذ سقوط ألديميري. يعيش بعض اللصوص والكرورو حول هذه السهول، إلى جانب بضع قرى صغيرة تزرع الأرض الخصبة؛ واللصوص منضوون تحت بير بولز. الأطلال متناثرة في كل مكان، والشقوق الأفقية في الأرض التي فيها ماء هي نظام ري قديم متبقٍّ ما زال يُستخدم حتى اليوم. كانت يومًا من أكبر مناطق الماشية والزراعة على الإطلاق، لكن الأرض اكتسحت ما تبقى. كانت مبانيها كلها تقريبًا من الحجر الجيري، وتفتتت إلى قطع الحجارة المتناثرة على الأرض."
+ },
  "3696a9c63511": {
   "en": "Behind the Scenes · full notes",
   "t": "خلف الكواليس · الملاحظات الكاملة"
@@ -138,6 +146,10 @@
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
   "t": "<strong>المياه الرديئة</strong>: المحيط إلى يمين هيفونا."
+ },
+ "441df9a4d891": {
+  "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. It was created by an ancient species, the Buhraies, and it's a very complex castle, with several kinds of rooms that shift every day: some for scientific investigation, some for storage, some for cattle and blood harvesting, plus entertainment rooms, dining rooms, a ballroom and a lot more, with all kinds of stuff inside, armor and weapons included. The moodier the castle, the worse the enemies get. What you can see from the outside is only the tip of the iceberg: the actual castle and all its mechanics are deep inside the earth, and they're part of what lifts this area so far off the ground. That deep part is older than the castle on top: the Buhraies built it when they raised the plains, before ~5,215 B.G., and the castle on top from ~1,500 B.G. The Buhraies' science was so advanced that to people today it almost seems magical. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
+  "t": "القلعة المتقلبة المزاج اسم آخر لقلعة باهيوم؛ ولصوصها منضوون تحت الوود بيبول. قلعة هائلة في حالة خراب، مكان مفضل للمغامرين واللصوص والباحثين للاستكشاف. فيها أطنان من الأعداء للقتال، وبين حين وآخر يجد أحدهم غرفة جديدة جاهزة للنهب. كأن القلعة نفسها ما زالت حية. بناها نوع قديم هو البورايس، وهي قلعة شديدة التعقيد، فيها أنواع عدة من الغرف تتبدل كل يوم: بعضها للبحث العلمي، وبعضها للتخزين، وبعضها للماشية وجمع الدم، إضافة إلى غرف ترفيه وغرف طعام وقاعة رقص وغير ذلك الكثير، وفي داخلها كل أنواع الأشياء، بما فيها الدروع والأسلحة. وكلما زاد تقلب مزاج القلعة، ازداد الأعداء سوءًا. ما تراه من الخارج ليس إلا قمة جبل الجليد: القلعة الفعلية وكل آلياتها في أعماق الأرض، وهي جزء مما يرفع هذه المنطقة إلى هذا الارتفاع عن الأرض. ذلك الجزء العميق أقدم من القلعة التي فوقه: بناه البورايس عندما رفعوا السهول، قبل ⁦~5,215 B.G.⁩، والقلعة التي فوقه بدءًا من ⁦~1,500 B.G.⁩ كان علم البورايس متقدمًا إلى حد أنه يكاد يبدو سحرًا لأهل اليوم. على الطريق القريب من القلعة حواجز وُضعت حمايةً كما في مناطق الحرب، مثل التقسيم بين الشمال والجنوب في كوريا. كما أنه داخل التحصينات المحيطة بالقلعة: متراس وسياج من الأوتاد الخشبية ووسائل حماية أخرى، فهو في الأساس منطقة شديدة التحصين. في القرية، يُحدَّث متتبع يوميًا بمدى تقلب مزاج القلعة (انظر حجر الووكينغ هارت في الموارد الطبيعية والمصنوعة):"
  },
  "487d17dbc538": {
   "en": "<strong>Cruro Forests:</strong> the wooded lower land nearest Cruro.",
@@ -343,6 +355,10 @@
   "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
   "t": "<strong>المياه الوسطى</strong>: الخليج الكبير بين ساحل فورواي والدلتا المشتركة وجزيرة ترايانغل."
  },
+ "84b9d6916612": {
+  "en": "<strong>The Ancient Plaza:</strong> a small plaza surrounded by several buildings. It lies southwest of Forway.",
+  "t": "<strong>الساحة القديمة:</strong> ساحة صغيرة تحيط بها عدة مبانٍ. تقع جنوب غرب فورواي."
+ },
  "854c9d12a90c": {
   "en": "Nari Caverns",
   "t": "كهوف ناري"
@@ -370,6 +386,10 @@
  "90be1de7cd5c": {
   "en": "Endlessboil",
   "t": "إندلس بويل"
+ },
+ "9435ba599dc0": {
+  "en": "Feast Hall",
+  "t": "قاعة الوليمة"
  },
  "954b67b2f74f": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
@@ -547,6 +567,14 @@
   "en": "<strong>Visual reference:</strong> like Ganyrami, but rockier in its architecture.",
   "t": "<strong>مرجع بصري:</strong> مثل غانيرامي، لكن أكثر صخرية في عمارتها."
  },
+ "dd8860f05128": {
+  "en": "A massive hall at the end of the Broken Road, with several small balconies and a breathtaking view. It is completely in ruins and abandoned, though some people still live in it.",
+  "t": "قاعة ضخمة في نهاية الطريق المكسور، بعدة شرفات صغيرة وإطلالة تخطف الأنفاس. إنها مدمرة تمامًا ومهجورة، مع أن أناسًا ما زالوا يعيشون هناك."
+ },
+ "dda64ebceb46": {
+  "en": "<strong>The Ancient Four-Story Tall Building:</strong> the last four-story-tall Lishies building. It stands northwest of Forway.",
+  "t": "<strong>المبنى القديم ذو الطوابق الأربعة:</strong> آخر مبنى لليشيس من أربعة طوابق. تقع شمال غرب فورواي."
+ },
  "e02e9954bb4a": {
   "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
   "t": "القلعة المتقلبة المزاج اسم آخر لقلعة باهيوم؛ ولصوصها منضوون تحت الوود بيبول. قلعة هائلة في حالة خراب، مكان مفضل للمغامرين واللصوص والباحثين للاستكشاف. فيها أطنان من الأعداء للقتال، وبين حين وآخر يجد أحدهم غرفة جديدة جاهزة للنهب. كأن القلعة نفسها ما زالت حية. على الطريق القريب منها حواجز وُضعت حمايةً كما في مناطق الحرب، مثل التقسيم بين الشمال والجنوب في كوريا. كما أنه داخل التحصينات المحيطة بالقلعة: متراس وسياج من الأوتاد الخشبية ووسائل حماية أخرى، فهو في الأساس منطقة شديدة التحصين. في القرية، يُحدَّث متتبع يوميًا بمدى تقلب مزاج القلعة (انظر حجر الووكينغ هارت في الموارد الطبيعية والمصنوعة):"
@@ -554,6 +582,10 @@
  "e32f82cca755": {
   "en": "<strong>Hifuna:</strong> the land of Hifuna.",
   "t": "<strong>هيفونا:</strong> أرض هيفونا."
+ },
+ "e386d9b5341b": {
+  "en": "This road goes all the way up the mountain, to the Feast Hall. It is in complete disrepair, but it is impressive that it lasted this long.",
+  "t": "يصعد هذا الطريق حتى قمة الجبل، إلى قاعة الوليمة. إنه متهدم تمامًا، لكن المثير للإعجاب أنه صمد كل هذا الوقت."
  },
  "e3a1868e1054": {
   "en": "<strong>Fighting Pits:</strong> a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.",

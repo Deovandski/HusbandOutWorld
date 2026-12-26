@@ -31,6 +31,10 @@
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "ストーリー年表、誕生日、設定、小説"
  },
+ "0416b142c3df": {
+  "en": "The illustrators' badges in Legacy, the Vraki typeface, the badge lore and Vol 1, the places on the world map, and the public characters' guilds",
+  "t": "Legacyにあるイラストレーターたちの身分証、ヴラキ書体、身分証の設定と第1巻、世界地図の場所、公開されているキャラクターのギルド"
+ },
  "04f132f276bf": {
   "en": "A pull request",
   "t": "プルリクエスト"
@@ -111,6 +115,10 @@
   "en": "The author changes a fact",
   "t": "作者が事実を変更する"
  },
+ "1563120a27ee": {
+  "en": "Drawn in your browser",
+  "t": "ブラウザの中で描画"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "ブラウザーで、またはアプリとしてインストールして"
@@ -167,6 +175,10 @@
   "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
   "t": "いつも同じではない場所もあります。バヒュム城の部屋は毎日変わります。どんな地図にも描けないので、ファクトシートには、その場所について何が事実か、どのバージョンも守る制限、そして各ゲームが自分で決めることが書かれています。ゲームは独自のバージョンを作り、それを制限と照らし合わせて確認できます。"
  },
+ "21ab1078bcc3": {
+  "en": "Letters as shapes",
+  "t": "形としての文字"
+ },
  "21c19a46c704": {
   "en": "pages in English",
   "t": "英語のページ"
@@ -186,6 +198,10 @@
  "29bb3d2f0d34": {
   "en": "The pull request check runs the same build the site is published with, only without the pictures, so it is quick.",
   "t": "プルリクエストのチェックは、サイトの公開に使うのと同じビルドを画像なしで走らせるだけなので、すぐ終わります。"
+ },
+ "2a063dabdac6": {
+  "en": "The Badge Maker",
+  "t": "身分証メーカー"
  },
  "2a6ae304bc3f": {
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
@@ -254,6 +270,10 @@
  "35f49dcfbfb2": {
   "en": "Sent",
   "t": "送信するもの"
+ },
+ "38c6bedb5bd6": {
+  "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
+  "t": "書体そのものの輪郭を描くので、そのフォントがないパソコンでも、保存した身分証は正しく見える。"
  },
  "38efd2acf825": {
   "en": "Saved to: ",
@@ -431,6 +451,10 @@
   "en": "Who reads it?",
   "t": "誰が読む？"
  },
+ "5bd62ca89c7b": {
+  "en": "From a name to a file",
+  "t": "名前からファイルへ"
+ },
  "5c6c3697daa8": {
   "en": "The Lenders of Vraki",
   "t": "The Lenders of Vraki"
@@ -442,6 +466,10 @@
  "5d52bb5c6495": {
   "en": "Kept in",
   "t": "置き場所"
+ },
+ "5de05562171e": {
+  "en": "on the page, and again in the size you save",
+  "t": "ページの上に、そして保存する大きさでもう一度"
  },
  "5f9b297bc73c": {
   "en": "The calendar",
@@ -539,6 +567,10 @@
   "en": "Check pictures and size",
   "t": "画像とサイズを確認"
  },
+ "6d30073e9881": {
+  "en": "the wood, the lit thermometer, the letters, the four corner balls",
+  "t": "木、光る温度計、文字、四隅の玉"
+ },
  "6d66a21a731e": {
   "en": "Your device's clock",
   "t": "あなたの端末の時計"
@@ -579,6 +611,10 @@
   "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
   "t": "各ページのアドレスに <code translate=\"no\">index.md</code>。翻訳ページの分は <code translate=\"no\">tools/mdtwin.py</code> が作ります"
  },
+ "797948712ef8": {
+  "en": "<a href=\"/badge-maker/\">Badge Maker</a>, and a FastTab on the <a href=\"/playground/\">Playground</a>",
+  "t": "<a href=\"/badge-maker/\">身分証メーカー</a>と、<a href=\"/playground/\">遊び場</a>のFastTab"
+ },
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "技術仕様 · #HusbandOutWorld"
@@ -615,6 +651,10 @@
   "en": "every place, road circle, route and label",
   "t": "すべての場所、道のサークル、ルート、ラベル"
  },
+ "806d37df30fb": {
+  "en": "A script cuts the illustrators' badges into pieces with no name on them, once, and the page puts the pieces together again with the letters on top. The thermometer lights up to the Soul Energy you pick, and its numbers sit further and further apart, as Vol 1 describes.",
+  "t": "スクリプトがイラストレーターたちの身分証を、名前のない部品に一度だけ切り分け、ページがその部品を組み直して、上に文字をのせる。温度計は選んだ魂のエネルギーのところまで光り、数字の間隔は第1巻に書かれているとおり、だんだん広くなっていく。"
+ },
  "80b245380ac3": {
   "en": "every change comes in as one",
   "t": "すべての変更はこの形で入ってくる"
@@ -630,6 +670,10 @@
  "82d0fd3b0c49": {
   "en": "Minutes since 6am",
   "t": "午前6時からの分数"
+ },
+ "83724a3a21be": {
+  "en": "Nothing. The badge is in the page's address after the <code translate=\"no\">#</code>, which browsers never send to a website",
+  "t": "何も保存しない。身分証はページのアドレスの<code translate=\"no\">#</code>の後ろにあり、ブラウザがその部分をウェブサイトに送ることはない"
  },
  "837f88c28d3f": {
   "en": "English never waits",
@@ -767,6 +811,10 @@
   "en": "reads them and writes every page",
   "t": "それを読んで、すべてのページを書き出す"
  },
+ "9ad22102bb3e": {
+  "en": "One list of parts",
+  "t": "一つの部品リスト"
+ },
  "9ae489d58c3a": {
   "en": "shows one view or both",
   "t": "片方か両方を表示"
@@ -791,6 +839,10 @@
   "en": "One source",
   "t": "ひとつの出典"
  },
+ "9be19ef455fc": {
+  "en": "The PDF is in real size",
+  "t": "PDFは実物大"
+ },
  "9c3a7e63722a": {
   "en": "in each language",
   "t": "各言語で"
@@ -810,6 +862,10 @@
  "a0fb821bdaf9": {
   "en": "Purpose",
   "t": "目的"
+ },
+ "a2c10e36c9ec": {
+  "en": "name, place, guild, who holds it, Soul Energy",
+  "t": "名前、場所、ギルド、持ち主、魂のエネルギー"
  },
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
@@ -858,6 +914,10 @@
  "adac69379a62": {
   "en": "Code",
   "t": "コード"
+ },
+ "af2cb037b897": {
+  "en": "The form",
+  "t": "フォーム"
  },
  "afcedcc90572": {
   "en": "No art source files",
@@ -979,6 +1039,10 @@
   "en": "road circles",
   "t": "道のサークル"
  },
+ "c68129c9485a": {
+  "en": "Your badge",
+  "t": "できあがった身分証"
+ },
  "c6f57b450bc3": {
   "en": "no cookies, no analytics, no ads",
   "t": "クッキーなし、アクセス解析なし、広告なし"
@@ -1095,6 +1159,10 @@
   "en": "The fact sheets",
   "t": "ファクトシート"
  },
+ "dbb3d63c8362": {
+  "en": "<code translate=\"no\">/data/badge-maker/</code>: the pictures and the letters' outlines",
+  "t": "<code translate=\"no\">/data/badge-maker/</code>：画像と文字の輪郭"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "動き"
@@ -1155,6 +1223,10 @@
   "en": "Data",
   "t": "データ"
  },
+ "e6c5543ae80b": {
+  "en": "Vol 1 says a badge is about the size of a credit card, so the page prints it as wide as one.",
+  "t": "第1巻によると身分証はだいたいクレジットカードの大きさなので、ページもそれと同じ幅で印刷する。"
+ },
  "e7f0c83eb9f9": {
   "en": "The trip",
   "t": "旅"
@@ -1170,6 +1242,10 @@
  "e848047cf31f": {
   "en": "the home page and the pages you opened, without pictures",
   "t": "ホームページと開いたページ。画像なし"
+ },
+ "e952a5d61d3f": {
+  "en": "PNG, JPG, WebP, SVG, or a PDF to print",
+  "t": "PNG、JPG、WebP、SVG、または印刷用PDF"
  },
  "ecc00cc35db9": {
   "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
@@ -1218,6 +1294,10 @@
  "f33cea5d9e28": {
   "en": "Where the calendar's dates come from",
   "t": "暦の日付はどこから来るのか"
+ },
+ "f407af8adc56": {
+  "en": "The picture on the page and every format are drawn from the same list, so they can't disagree.",
+  "t": "ページの画像もすべての形式も同じリストから描かれるので、食い違うことがない。"
  },
  "f500f3c233da": {
   "en": "The travel planner",

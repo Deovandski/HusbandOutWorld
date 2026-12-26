@@ -50,7 +50,7 @@ def badge_maker_html(t, art, places=(), guilds=(), uid='badge', version='', page
         listed = f' list="{uid}-{name}-list"' if ideas else ''
         return (f'<p class="badge-maker__field"><label for="{uid}-{name}">{esc(w[name])}</label>'
                 f'<input id="{uid}-{name}" name="{name}" type="text" maxlength="{max_}" value="{esc(first[name])}" autocomplete="off" autocapitalize="words" spellcheck="false" translate="no"{listed}{about}>'
-                + (f'<datalist id="{uid}-{name}-list">{"".join(f"<option>{esc(x)}</option>" for x in ideas)}</datalist>' if ideas else '')
+                + (f'<datalist id="{uid}-{name}-list">{options({x: x for x in ideas})}</datalist>' if ideas else '')
                 + (f'<small id="{uid}-{name}-help">{esc(help_)}</small>' if help_ else '') + '</p>')
 
     ball = lambda r, i: f'<img src="{art}ball-{r["balls"][i]}.webp{version}" alt="" width="22" height="22" loading="lazy">'

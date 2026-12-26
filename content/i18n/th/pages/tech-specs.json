@@ -31,6 +31,10 @@
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "ลำดับเหตุการณ์ของเรื่อง วันเกิด ตำนาน และนิยาย"
  },
+ "0416b142c3df": {
+  "en": "The illustrators' badges in Legacy, the Vraki typeface, the badge lore and Vol 1, the places on the world map, and the public characters' guilds",
+  "t": "บัตรประจำตัวของนักวาดใน Legacy แบบอักษรวรากี ตำนานเรื่องบัตรประจำตัวและเล่ม 1 สถานที่บนแผนที่โลก และกิลด์ของตัวละครที่เปิดเผยแล้ว"
+ },
  "04f132f276bf": {
   "en": "A pull request",
   "t": "หนึ่ง pull request"
@@ -111,6 +115,10 @@
   "en": "The author changes a fact",
   "t": "ผู้เขียนเปลี่ยนข้อเท็จจริง"
  },
+ "1563120a27ee": {
+  "en": "Drawn in your browser",
+  "t": "วาดในเบราว์เซอร์ของคุณ"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "ในเบราว์เซอร์ หรือติดตั้งเป็นแอป"
@@ -167,6 +175,10 @@
   "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
   "t": "บางสถานที่ไม่ได้เหมือนเดิมตลอด ห้องต่างๆ ในปราสาทบาฮยุมเปลี่ยนทุกวัน ไม่มีแผนที่ใดแสดงได้ เอกสารข้อเท็จจริงจึงบอกว่าอะไรคือความจริงเกี่ยวกับสถานที่นั้น ข้อจำกัดที่ทุกเวอร์ชันต้องทำตาม และสิ่งที่แต่ละเกมตัดสินใจเอง เกมสร้างเวอร์ชันของตัวเองและตรวจสอบกับข้อจำกัดเหล่านั้นได้"
  },
+ "21ab1078bcc3": {
+  "en": "Letters as shapes",
+  "t": "ตัวอักษรในฐานะรูปทรง"
+ },
  "21c19a46c704": {
   "en": "pages in English",
   "t": "หน้าภาษาอังกฤษ"
@@ -186,6 +198,10 @@
  "29bb3d2f0d34": {
   "en": "The pull request check runs the same build the site is published with, only without the pictures, so it is quick.",
   "t": "การตรวจ pull request รันบิลด์เดียวกับที่ใช้เผยแพร่เว็บไซต์ เพียงแต่ไม่มีรูปภาพ จึงเร็ว"
+ },
+ "2a063dabdac6": {
+  "en": "The Badge Maker",
+  "t": "เครื่องทำบัตรประจำตัว"
  },
  "2a6ae304bc3f": {
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
@@ -254,6 +270,10 @@
  "35f49dcfbfb2": {
   "en": "Sent",
   "t": "สิ่งที่ส่งออก"
+ },
+ "38c6bedb5bd6": {
+  "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
+  "t": "สิ่งที่วาดคือเส้นขอบของแบบอักษรนั้นเอง บัตรที่บันทึกไว้จึงดูถูกต้องแม้ในคอมพิวเตอร์ที่ไม่มีฟอนต์นี้"
  },
  "38efd2acf825": {
   "en": "Saved to: ",
@@ -431,6 +451,10 @@
   "en": "Who reads it?",
   "t": "ใครอ่านบ้าง?"
  },
+ "5bd62ca89c7b": {
+  "en": "From a name to a file",
+  "t": "จากชื่อสู่ไฟล์"
+ },
  "5c6c3697daa8": {
   "en": "The Lenders of Vraki",
   "t": "The Lenders of Vraki"
@@ -442,6 +466,10 @@
  "5d52bb5c6495": {
   "en": "Kept in",
   "t": "เก็บไว้ใน"
+ },
+ "5de05562171e": {
+  "en": "on the page, and again in the size you save",
+  "t": "บนหน้าเว็บ และอีกครั้งในขนาดที่คุณบันทึก"
  },
  "5f9b297bc73c": {
   "en": "The calendar",
@@ -539,6 +567,10 @@
   "en": "Check pictures and size",
   "t": "ตรวจรูปภาพและขนาด"
  },
+ "6d30073e9881": {
+  "en": "the wood, the lit thermometer, the letters, the four corner balls",
+  "t": "ไม้ เทอร์โมมิเตอร์ที่ส่องแสง ตัวอักษร ลูกบอลที่มุมทั้งสี่"
+ },
  "6d66a21a731e": {
   "en": "Your device's clock",
   "t": "นาฬิกาของอุปกรณ์คุณ"
@@ -579,6 +611,10 @@
   "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
   "t": "<code translate=\"no\">index.md</code> ที่ที่อยู่ของทุกหน้า ส่วนของหน้าที่แปลแล้ว <code translate=\"no\">tools/mdtwin.py</code> เป็นตัวสร้าง"
  },
+ "797948712ef8": {
+  "en": "<a href=\"/badge-maker/\">Badge Maker</a>, and a FastTab on the <a href=\"/playground/\">Playground</a>",
+  "t": "<a href=\"/badge-maker/\">เครื่องทำบัตรประจำตัว</a> และ FastTab ใน<a href=\"/playground/\">สนามเด็กเล่น</a>"
+ },
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "ข้อมูลทางเทคนิค · #HusbandOutWorld"
@@ -615,6 +651,10 @@
   "en": "every place, road circle, route and label",
   "t": "ทุกสถานที่ วงบนถนน เส้นทาง และป้ายชื่อ"
  },
+ "806d37df30fb": {
+  "en": "A script cuts the illustrators' badges into pieces with no name on them, once, and the page puts the pieces together again with the letters on top. The thermometer lights up to the Soul Energy you pick, and its numbers sit further and further apart, as Vol 1 describes.",
+  "t": "สคริปต์ตัดบัตรของนักวาดเป็นชิ้นส่วนที่ไม่มีชื่อเพียงครั้งเดียว แล้วหน้าเว็บก็ประกอบชิ้นส่วนกลับเข้าด้วยกันโดยมีตัวอักษรอยู่ด้านบน เทอร์โมมิเตอร์สว่างขึ้นไปถึงพลังวิญญาณที่คุณเลือก และตัวเลขบนนั้นอยู่ห่างกันขึ้นเรื่อยๆ ตามที่เล่ม 1 บรรยายไว้"
+ },
  "80b245380ac3": {
   "en": "every change comes in as one",
   "t": "ทุกการแก้ไขเข้ามาในรูปนี้"
@@ -630,6 +670,10 @@
  "82d0fd3b0c49": {
   "en": "Minutes since 6am",
   "t": "จำนวนนาทีนับจาก 6 โมงเช้า"
+ },
+ "83724a3a21be": {
+  "en": "Nothing. The badge is in the page's address after the <code translate=\"no\">#</code>, which browsers never send to a website",
+  "t": "ไม่มี บัตรอยู่ในที่อยู่ของหน้าเว็บหลังเครื่องหมาย <code translate=\"no\">#</code> ซึ่งเบราว์เซอร์ไม่เคยส่งไปยังเว็บไซต์"
  },
  "837f88c28d3f": {
   "en": "English never waits",
@@ -767,6 +811,10 @@
   "en": "reads them and writes every page",
   "t": "อ่านไฟล์เหล่านั้นแล้วเขียนทุกหน้า"
  },
+ "9ad22102bb3e": {
+  "en": "One list of parts",
+  "t": "รายการชิ้นส่วนเดียว"
+ },
  "9ae489d58c3a": {
   "en": "shows one view or both",
   "t": "แสดงมุมมองเดียวหรือทั้งสอง"
@@ -791,6 +839,10 @@
   "en": "One source",
   "t": "แหล่งเดียว"
  },
+ "9be19ef455fc": {
+  "en": "The PDF is in real size",
+  "t": "PDF มีขนาดจริง"
+ },
  "9c3a7e63722a": {
   "en": "in each language",
   "t": "ในแต่ละภาษา"
@@ -810,6 +862,10 @@
  "a0fb821bdaf9": {
   "en": "Purpose",
   "t": "จุดประสงค์"
+ },
+ "a2c10e36c9ec": {
+  "en": "name, place, guild, who holds it, Soul Energy",
+  "t": "ชื่อ สถานที่ กิลด์ ใครเป็นเจ้าของ พลังวิญญาณ"
  },
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
@@ -858,6 +914,10 @@
  "adac69379a62": {
   "en": "Code",
   "t": "โค้ด"
+ },
+ "af2cb037b897": {
+  "en": "The form",
+  "t": "แบบฟอร์ม"
  },
  "afcedcc90572": {
   "en": "No art source files",
@@ -979,6 +1039,10 @@
   "en": "road circles",
   "t": "วงบนถนน"
  },
+ "c68129c9485a": {
+  "en": "Your badge",
+  "t": "บัตรของคุณ"
+ },
  "c6f57b450bc3": {
   "en": "no cookies, no analytics, no ads",
   "t": "ไม่มีคุกกี้ ไม่มีการวิเคราะห์ ไม่มีโฆษณา"
@@ -1095,6 +1159,10 @@
   "en": "The fact sheets",
   "t": "เอกสารข้อเท็จจริง"
  },
+ "dbb3d63c8362": {
+  "en": "<code translate=\"no\">/data/badge-maker/</code>: the pictures and the letters' outlines",
+  "t": "<code translate=\"no\">/data/badge-maker/</code>: รูปภาพและเส้นขอบของตัวอักษร"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "การเคลื่อนไหว"
@@ -1155,6 +1223,10 @@
   "en": "Data",
   "t": "ข้อมูล"
  },
+ "e6c5543ae80b": {
+  "en": "Vol 1 says a badge is about the size of a credit card, so the page prints it as wide as one.",
+  "t": "เล่ม 1 บอกว่าบัตรประจำตัวมีขนาดประมาณบัตรเครดิต หน้าเว็บจึงพิมพ์ออกมากว้างเท่ากัน"
+ },
  "e7f0c83eb9f9": {
   "en": "The trip",
   "t": "การเดินทาง"
@@ -1170,6 +1242,10 @@
  "e848047cf31f": {
   "en": "the home page and the pages you opened, without pictures",
   "t": "หน้าแรกและหน้าที่เคยเปิด ไม่มีรูปภาพ"
+ },
+ "e952a5d61d3f": {
+  "en": "PNG, JPG, WebP, SVG, or a PDF to print",
+  "t": "PNG, JPG, WebP, SVG หรือ PDF สำหรับพิมพ์"
  },
  "ecc00cc35db9": {
   "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
@@ -1218,6 +1294,10 @@
  "f33cea5d9e28": {
   "en": "Where the calendar's dates come from",
   "t": "วันที่ในปฏิทินมาจากไหน"
+ },
+ "f407af8adc56": {
+  "en": "The picture on the page and every format are drawn from the same list, so they can't disagree.",
+  "t": "รูปบนหน้าเว็บและไฟล์ทุกรูปแบบวาดจากรายการเดียวกัน จึงไม่มีทางขัดแย้งกัน"
  },
  "f500f3c233da": {
   "en": "The travel planner",

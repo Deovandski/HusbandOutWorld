@@ -7,6 +7,10 @@
   "en": "<strong>Whiteland Sea</strong>: The open sea south, toward the pole.",
   "t": "<strong>व्हाइटलैंड सागर</strong>: दक्षिण का खुला समुद्र, ध्रुव की ओर।"
  },
+ "0354a83d50a0": {
+  "en": "Broken Road",
+  "t": "टूटी सड़क"
+ },
  "03ec7afb361f": {
   "en": "<strong>Hash bands</strong>: how common a Hash mutation is in each water, from 1 (the most) to 5 (the rarest). It is rarer the farther from Hifuna, and the Fost stones in the water push it down further in the Tolerideme Sea, Fost Run, Sanbi Bay and Aldemeri Reach.\n<ul>\n<li><strong>1, Most</strong>: Hifuna Lakes, Badwater.</li>\n<li><strong>2, Often</strong>: Lukewarm Lake, Cruro Swamps, Eastreach.</li>\n<li><strong>3, Sometimes</strong>: Tolerideme Sea, Forkwaters, Newland Crossing.</li>\n<li><strong>4, Rare</strong>: Shared Delta, Midridge Ponds, Flatland Lakes, Boiling Lake, Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater.</li>\n<li><strong>5, Rarest</strong>: Fost Run, Freeish Bay, Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, Whiteland Sea.</li>\n<li><strong>On land</strong>: a place takes the band of the water nearest to it, measured over land.\n<ul>\n<li>Only difference here is Tolerideme, where its massive cliff right near Hifuna acts as a massive wall, so there is no gradual band of Hash but rather a more distinct separation. The base of the mountains acts as a natural barrier too.</li>\n<li>Fuhrair is at 2, as it is not directly influenced by Hifuna, but rather it has its own Hash issues.</li>\n<li>Close to Forway and its roads it is kept lower: that is the epicenter of Forway guards and adventurers, and things are kept in check with close attention from Forway. Cruros are very territorial, so it is lower around Cruro and Aldemeri too.</li>\n</ul>\n</li>\n</ul>\n",
   "t": "<strong>हैश पट्टियाँ</strong>: हर पानी में हैश उत्परिवर्तन कितना आम है, 1 (सबसे ज़्यादा) से 5 (सबसे दुर्लभ) तक। हिफ़ूना से जितना दूर, यह उतना दुर्लभ है, और पानी में फ़ॉस्ट पत्थर इसे टॉलरिडीम सागर, फ़ॉस्ट धारा, सनबी खाड़ी और अल्डेमेरी पाट में और नीचे धकेलते हैं।\n<ul>\n<li><strong>1, सबसे ज़्यादा</strong>: हिफ़ूना झीलें, बुरा पानी।</li>\n<li><strong>2, अक्सर</strong>: गुनगुनी झील, क्रूरो दलदल, पूर्वी पाट।</li>\n<li><strong>3, कभी-कभी</strong>: टॉलरिडीम सागर, दोमुँही धाराएँ, न्यूलैंड पारघाट।</li>\n<li><strong>4, दुर्लभ</strong>: साझा डेल्टा, मिडरिज तालाब, फ़्लैटलैंड झीलें, उबलती झील, सनबी खाड़ी, अल्डेमेरी पाट, बीच का पानी, डेल्टा-मुहाना, उस पार जलडमरूमध्य, धुंध-जल।</li>\n<li><strong>5, सबसे दुर्लभ</strong>: फ़ॉस्ट धारा, फ़्रीइश खाड़ी, ख़ूनी झीलें, स्वीटलेक, गैनीरामी बे, तूफ़ानी पानी, व्हाइटलैंड सागर।</li>\n<li><strong>ज़मीन पर</strong>: कोई जगह अपने सबसे पास के पानी की पट्टी लेती है, ज़मीन के रास्ते नापकर।\n<ul>\n<li>यहाँ बस एक फ़र्क़ टॉलरिडीम है, जहाँ हिफ़ूना के बिल्कुल पास उसकी विशाल खड़ी चट्टान एक विशाल दीवार का काम करती है, इसलिए हैश की कोई धीरे-धीरे बदलती पट्टी नहीं बल्कि एक साफ़ बँटवारा है। पहाड़ों की तलहटी भी एक प्राकृतिक दीवार का काम करती है।</li>\n<li>फ़ुरेयर 2 पर है, क्योंकि उस पर हिफ़ूना का सीधा असर नहीं, बल्कि उसकी अपनी हैश की परेशानियाँ हैं।</li>\n<li>फ़ॉरवे और उसकी सड़कों के पास इसे कम रखा जाता है: वह फ़ॉरवे के पहरेदारों और साहसियों का केंद्र है, और फ़ॉरवे की कड़ी निगरानी में चीज़ें क़ाबू में रखी जाती हैं। क्रूरो अपने इलाक़े को लेकर बहुत कट्टर हैं, इसलिए क्रूरो और अल्डेमेरी के आसपास भी यह कम है।</li>\n</ul>\n</li>\n</ul>"
@@ -91,6 +95,10 @@
   "en": "<strong>Sanbi Bay</strong>: In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
   "t": "<strong>सनबी खाड़ी</strong>: सनबी के सामने, नॉर्थपॉइंट से सॉल्टवॉटर होते हुए फ़ास्टवॉटर तक, और फ़ॉस्टवॉटर तक जाती खाड़ी।"
  },
+ "3521f0cd2133": {
+  "en": "Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. The ruins are scattered all over, and the horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. It used to be one of the largest livestock and farming areas around, but the land overtook what was left. Virtually all of its buildings were made from limestone, and crumbled into the pieces of stone lying on the ground.",
+  "t": "अल्डेमेरी के पतन के बाद यहाँ ज़्यादा कुछ नहीं बचा। कुछ डाकू और क्रूरो इन मैदानों के आसपास रहते हैं, साथ में कुछ छोटे गाँव भी, जो उपजाऊ ज़मीन पर खेती करते हैं; डाकू बियर बॉल्स के अधीन गिने जाते हैं। खंडहर हर तरफ़ बिखरे हैं, और ज़मीन में पानी वाले आड़े कटाव एक पुरानी, बची हुई सिंचाई व्यवस्था हैं, जो आज भी इस्तेमाल होती है। यह कभी आसपास के सबसे बड़े पशुपालन और खेती वाले इलाक़ों में से एक था, पर जो बचा था उस पर ज़मीन ने क़ब्ज़ा कर लिया। इसकी लगभग सारी इमारतें चूना-पत्थर की थीं, और टूटकर ज़मीन पर बिखरे पत्थर के टुकड़े बन गईं।"
+ },
  "3696a9c63511": {
   "en": "Behind the Scenes · full notes",
   "t": "पर्दे के पीछे · पूरे नोट्स"
@@ -138,6 +146,10 @@
  "4298120cb23d": {
   "en": "<strong>Badwater</strong>: The ocean to the right of Hifuna.",
   "t": "<strong>बुरा पानी</strong>: हिफ़ूना के दाईं ओर का महासागर।"
+ },
+ "441df9a4d891": {
+  "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. It was created by an ancient species, the Buhraies, and it's a very complex castle, with several kinds of rooms that shift every day: some for scientific investigation, some for storage, some for cattle and blood harvesting, plus entertainment rooms, dining rooms, a ballroom and a lot more, with all kinds of stuff inside, armor and weapons included. The moodier the castle, the worse the enemies get. What you can see from the outside is only the tip of the iceberg: the actual castle and all its mechanics are deep inside the earth, and they're part of what lifts this area so far off the ground. That deep part is older than the castle on top: the Buhraies built it when they raised the plains, before ~5,215 B.G., and the castle on top from ~1,500 B.G. The Buhraies' science was so advanced that to people today it almost seems magical. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
+  "t": "मूडी क़िला बाह्युम क़िले का दूसरा नाम है; इसके डाकू वुड पीपल के अधीन गिने जाते हैं। खंडहर में एक विशाल क़िला, साहसियों, डाकुओं और शोधकर्ताओं की खोजबीन की पसंदीदा जगह। लड़ने के लिए ढेरों दुश्मन हैं, और कभी-कभार किसी को लूटने के लिए तैयार एक नया कमरा मिल जाता है। लगभग मानो क़िला ख़ुद अब भी ज़िंदा हो। इसे एक प्राचीन प्रजाति, बुरेज़, ने बनाया था, और यह बहुत पेचीदा क़िला है, जिसमें कई तरह के कमरे हैं जो हर दिन बदलते हैं: कुछ वैज्ञानिक शोध के लिए, कुछ भंडारण के लिए, कुछ मवेशियों और ख़ून इकट्ठा करने के लिए, साथ ही मनोरंजन के कमरे, भोजन-कक्ष, एक नाच-घर और बहुत कुछ, जिनके अंदर हर तरह का सामान है, कवच और हथियार समेत। क़िला जितना मूडी, दुश्मन उतने ही बुरे। बाहर से जो दिखता है वह तो बस हिमखंड का सिरा है: असली क़िला और उसके सारे यंत्र ज़मीन के बहुत अंदर हैं, और इस इलाक़े को ज़मीन से इतना ऊपर उठाए रखने में उनका भी हाथ है। वह गहरा हिस्सा ऊपर के क़िले से भी पुराना है: बुरेज़ ने उसे मैदानों को ऊपर उठाते समय बनाया था, ~5,215 B.G. से पहले, और ऊपर का क़िला ~1,500 B.G. से। बुरेज़ का विज्ञान इतना आगे था कि आज के लोगों को वह लगभग जादू लगता है। क़िले के पास की सड़क पर युद्ध-क्षेत्र जैसी सुरक्षा के लिए अवरोध लगे हैं, जैसे कोरिया का उत्तर-दक्षिण बँटवारा। और वह सड़क क़िले के चारों ओर की क़िलेबंदी के अंदर है: एक मोर्चाबंदी, लकड़ी के खंभों का बाड़ा और दूसरी सुरक्षा, यानी असल में यह भारी क़िलेबंदी वाला इलाक़ा है। गाँव में, एक सूचक रोज़ अपडेट होता है कि क़िले का मूड कैसा है (प्राकृतिक &amp; बनाए गए संसाधन में वॉकिंग हार्ट पत्थर देखो):"
  },
  "487d17dbc538": {
   "en": "<strong>Cruro Forests:</strong> the wooded lower land nearest Cruro.",
@@ -343,6 +355,10 @@
   "en": "<strong>Midwater</strong>: The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
   "t": "<strong>बीच का पानी</strong>: फ़ॉरवे तट, साझा डेल्टा और ट्राइएंगल के द्वीप के बीच की बड़ी खाड़ी।"
  },
+ "84b9d6916612": {
+  "en": "<strong>The Ancient Plaza:</strong> a small plaza surrounded by several buildings. It lies southwest of Forway.",
+  "t": "<strong>प्राचीन चौक:</strong> कई इमारतों से घिरा एक छोटा चौक। यह फ़ॉरवे के दक्षिण-पश्चिम में है।"
+ },
  "854c9d12a90c": {
   "en": "Nari Caverns",
   "t": "नरी गुफाएँ"
@@ -370,6 +386,10 @@
  "90be1de7cd5c": {
   "en": "Endlessboil",
   "t": "एंडलेसबॉइल"
+ },
+ "9435ba599dc0": {
+  "en": "Feast Hall",
+  "t": "दावत हॉल"
  },
  "954b67b2f74f": {
   "en": "A place to sleep at pearl level (a hostel or cheap hotel). In the nearby village. It just relays info from the \"Today's Bahyum-meter\" tracker. Nothing about it changes with the mood, other than its defense preparations.",
@@ -547,6 +567,14 @@
   "en": "<strong>Visual reference:</strong> like Ganyrami, but rockier in its architecture.",
   "t": "<strong>दृश्य संदर्भ:</strong> गैनीरामी जैसे, पर वास्तुकला में ज़्यादा पथरीले।"
  },
+ "dd8860f05128": {
+  "en": "A massive hall at the end of the Broken Road, with several small balconies and a breathtaking view. It is completely in ruins and abandoned, though some people still live in it.",
+  "t": "टूटी सड़क के आख़िर में एक विशाल हॉल, जिसमें कई छोटी बालकनियाँ और साँस रोक देने वाला नज़ारा है। यह पूरी तरह बर्बाद और वीरान है, हालाँकि लोग अब भी वहाँ रहते हैं।"
+ },
+ "dda64ebceb46": {
+  "en": "<strong>The Ancient Four-Story Tall Building:</strong> the last four-story-tall Lishies building. It stands northwest of Forway.",
+  "t": "<strong>प्राचीन चार मंज़िला इमारत:</strong> लिशीज़ की आख़िरी चार मंज़िला इमारत। यह फ़ॉरवे के उत्तर-पश्चिम में है।"
+ },
  "e02e9954bb4a": {
   "en": "Moody Castle is another name for Bahyum Castle; its bandits are folded under the Wood People. A massive castle in ruins, a favorite place for adventurers, bandits and researchers to explore. There are tons of enemies to fight, and once in a while someone finds a new room ready for ransacking. It's almost as if the castle itself is still alive. The road near it has barriers put in place as warzone protection, like the north-south division in Korea, and it is inside the fortifications around the castle: a barricade, a palisade and other protections, so it is basically a heavily fortified area. In the village, a tracker is updated daily with how moody the castle is (see Walking Heart Stone under Natural &amp; Crafted Resources):",
   "t": "मूडी क़िला बाह्युम क़िले का दूसरा नाम है; इसके डाकू वुड पीपल के अधीन गिने जाते हैं। खंडहर में एक विशाल क़िला, साहसियों, डाकुओं और शोधकर्ताओं की खोजबीन की पसंदीदा जगह। लड़ने के लिए ढेरों दुश्मन हैं, और कभी-कभार किसी को लूटने के लिए तैयार एक नया कमरा मिल जाता है। लगभग मानो क़िला ख़ुद अब भी ज़िंदा हो। उसके पास की सड़क पर युद्ध-क्षेत्र जैसी सुरक्षा के लिए अवरोध लगे हैं, जैसे कोरिया का उत्तर-दक्षिण बँटवारा। और वह सड़क क़िले के चारों ओर की क़िलेबंदी के अंदर है: एक मोर्चाबंदी, लकड़ी के खंभों का बाड़ा और दूसरी सुरक्षा, यानी असल में यह भारी क़िलेबंदी वाला इलाक़ा है। गाँव में, एक सूचक रोज़ अपडेट होता है कि क़िले का मूड कैसा है (प्राकृतिक &amp; बनाए गए संसाधन में वॉकिंग हार्ट पत्थर देखो):"
@@ -554,6 +582,10 @@
  "e32f82cca755": {
   "en": "<strong>Hifuna:</strong> the land of Hifuna.",
   "t": "<strong>हिफ़ूना:</strong> हिफ़ूना की भूमि।"
+ },
+ "e386d9b5341b": {
+  "en": "This road goes all the way up the mountain, to the Feast Hall. It is in complete disrepair, but it is impressive that it lasted this long.",
+  "t": "यह सड़क पहाड़ की चोटी तक, दावत हॉल तक जाती है। यह पूरी तरह जर्जर है, लेकिन कमाल की बात है कि इतने समय तक टिकी रही।"
  },
  "e3a1868e1054": {
   "en": "<strong>Fighting Pits:</strong> a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.",

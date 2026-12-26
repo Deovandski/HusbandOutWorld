@@ -31,6 +31,10 @@
   "en": "the Story Chronology, the birthdays, the lore and the novels",
   "t": "Story Chronology, ngày sinh, lore và tiểu thuyết"
  },
+ "0416b142c3df": {
+  "en": "The illustrators' badges in Legacy, the Vraki typeface, the badge lore and Vol 1, the places on the world map, and the public characters' guilds",
+  "t": "Thẻ của các họa sĩ trong Legacy, kiểu chữ Vraki, thế giới quan về thẻ căn cước và Tập 1, các địa điểm trên bản đồ thế giới, và Hội của các nhân vật công khai"
+ },
  "04f132f276bf": {
   "en": "A pull request",
   "t": "Một pull request"
@@ -111,6 +115,10 @@
   "en": "The author changes a fact",
   "t": "Tác giả thay đổi một dữ kiện"
  },
+ "1563120a27ee": {
+  "en": "Drawn in your browser",
+  "t": "Vẽ ngay trong trình duyệt của bạn"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "trong trình duyệt, hoặc cài như một ứng dụng"
@@ -167,6 +175,10 @@
   "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
   "t": "Có những nơi không giữ nguyên: các căn phòng của Lâu đài Bahyum thay đổi mỗi ngày. Không bản đồ nào thể hiện được chúng, nên bảng dữ kiện cho biết điều gì là đúng về nơi đó, các giới hạn mà mọi phiên bản đều giữ, và những gì mỗi trò chơi tự quyết định. Một trò chơi xây dựng phiên bản riêng và có thể kiểm tra nó theo các giới hạn đó."
  },
+ "21ab1078bcc3": {
+  "en": "Letters as shapes",
+  "t": "Chữ là hình khối"
+ },
  "21c19a46c704": {
   "en": "pages in English",
   "t": "trang tiếng Anh"
@@ -186,6 +198,10 @@
  "29bb3d2f0d34": {
   "en": "The pull request check runs the same build the site is published with, only without the pictures, so it is quick.",
   "t": "Phép kiểm tra pull request chạy đúng bản build dùng để xuất bản trang web, chỉ là không có hình, nên rất nhanh."
+ },
+ "2a063dabdac6": {
+  "en": "The Badge Maker",
+  "t": "Trình tạo thẻ căn cước"
  },
  "2a6ae304bc3f": {
   "en": "How this website is built and published, where its words come from, how the two layers, the translations and the search work, and how the map, the travel planner and the gadgets on every page know what to show. Each spec opens with a flowchart, then its spec sheet, then the words and the reasons.",
@@ -254,6 +270,10 @@
  "35f49dcfbfb2": {
   "en": "Sent",
   "t": "Gửi đi"
+ },
+ "38c6bedb5bd6": {
+  "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
+  "t": "Đường viền của chính kiểu chữ được vẽ ra, nên thẻ đã lưu vẫn hiện đúng trên máy tính không có phông này."
  },
  "38efd2acf825": {
   "en": "Saved to: ",
@@ -431,6 +451,10 @@
   "en": "Who reads it?",
   "t": "Ai đọc nó?"
  },
+ "5bd62ca89c7b": {
+  "en": "From a name to a file",
+  "t": "Từ một cái tên đến một tệp"
+ },
  "5c6c3697daa8": {
   "en": "The Lenders of Vraki",
   "t": "The Lenders of Vraki"
@@ -442,6 +466,10 @@
  "5d52bb5c6495": {
   "en": "Kept in",
   "t": "Lưu trong"
+ },
+ "5de05562171e": {
+  "en": "on the page, and again in the size you save",
+  "t": "trên trang, và thêm một lần nữa ở kích thước bạn lưu"
  },
  "5f9b297bc73c": {
   "en": "The calendar",
@@ -539,6 +567,10 @@
   "en": "Check pictures and size",
   "t": "Kiểm tra hình ảnh và dung lượng"
  },
+ "6d30073e9881": {
+  "en": "the wood, the lit thermometer, the letters, the four corner balls",
+  "t": "gỗ, nhiệt kế phát sáng, chữ, bốn viên bi ở góc"
+ },
  "6d66a21a731e": {
   "en": "Your device's clock",
   "t": "Đồng hồ trên thiết bị của bạn"
@@ -579,6 +611,10 @@
   "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
   "t": "<code translate=\"no\">index.md</code> tại địa chỉ của mọi trang; với các trang đã dịch thì <code translate=\"no\">tools/mdtwin.py</code> tạo ra chúng"
  },
+ "797948712ef8": {
+  "en": "<a href=\"/badge-maker/\">Badge Maker</a>, and a FastTab on the <a href=\"/playground/\">Playground</a>",
+  "t": "<a href=\"/badge-maker/\">Trình tạo thẻ căn cước</a>, và một FastTab trong <a href=\"/playground/\">Sân chơi</a>"
+ },
  "799e08fa8df7": {
   "en": "Tech Specs · #HusbandOutWorld",
   "t": "Thông số kỹ thuật · #HusbandOutWorld"
@@ -615,6 +651,10 @@
   "en": "every place, road circle, route and label",
   "t": "mọi địa điểm, vòng trên đường, tuyến đường và nhãn"
  },
+ "806d37df30fb": {
+  "en": "A script cuts the illustrators' badges into pieces with no name on them, once, and the page puts the pieces together again with the letters on top. The thermometer lights up to the Soul Energy you pick, and its numbers sit further and further apart, as Vol 1 describes.",
+  "t": "Một script cắt thẻ của các họa sĩ thành những mảnh không có tên, chỉ một lần, rồi trang ghép các mảnh lại với chữ ở trên. Nhiệt kế sáng đến mức Năng lượng linh hồn bạn chọn, và các con số trên đó cách nhau ngày càng xa, như Tập 1 mô tả."
+ },
  "80b245380ac3": {
   "en": "every change comes in as one",
   "t": "mọi thay đổi đều vào dưới dạng này"
@@ -630,6 +670,10 @@
  "82d0fd3b0c49": {
   "en": "Minutes since 6am",
   "t": "Số phút kể từ 6 giờ sáng"
+ },
+ "83724a3a21be": {
+  "en": "Nothing. The badge is in the page's address after the <code translate=\"no\">#</code>, which browsers never send to a website",
+  "t": "Không lưu gì. Thẻ nằm trong địa chỉ trang sau dấu <code translate=\"no\">#</code>, phần mà trình duyệt không bao giờ gửi đến trang web"
  },
  "837f88c28d3f": {
   "en": "English never waits",
@@ -767,6 +811,10 @@
   "en": "reads them and writes every page",
   "t": "đọc chúng và viết ra mọi trang"
  },
+ "9ad22102bb3e": {
+  "en": "One list of parts",
+  "t": "Một danh sách bộ phận duy nhất"
+ },
  "9ae489d58c3a": {
   "en": "shows one view or both",
   "t": "hiện một góc nhìn hoặc cả hai"
@@ -791,6 +839,10 @@
   "en": "One source",
   "t": "Một nguồn duy nhất"
  },
+ "9be19ef455fc": {
+  "en": "The PDF is in real size",
+  "t": "PDF đúng kích thước thật"
+ },
  "9c3a7e63722a": {
   "en": "in each language",
   "t": "bằng mỗi ngôn ngữ"
@@ -810,6 +862,10 @@
  "a0fb821bdaf9": {
   "en": "Purpose",
   "t": "Mục đích"
+ },
+ "a2c10e36c9ec": {
+  "en": "name, place, guild, who holds it, Soul Energy",
+  "t": "tên, nơi chốn, Hội, chủ thẻ là ai, Năng lượng linh hồn"
  },
  "a2d26e9c6fbd": {
   "en": "with the author's own line and a link back",
@@ -858,6 +914,10 @@
  "adac69379a62": {
   "en": "Code",
   "t": "Mã"
+ },
+ "af2cb037b897": {
+  "en": "The form",
+  "t": "Biểu mẫu"
  },
  "afcedcc90572": {
   "en": "No art source files",
@@ -979,6 +1039,10 @@
   "en": "road circles",
   "t": "vòng trên đường"
  },
+ "c68129c9485a": {
+  "en": "Your badge",
+  "t": "Thẻ của bạn"
+ },
  "c6f57b450bc3": {
   "en": "no cookies, no analytics, no ads",
   "t": "không cookie, không phân tích, không quảng cáo"
@@ -1095,6 +1159,10 @@
   "en": "The fact sheets",
   "t": "Các bảng dữ kiện"
  },
+ "dbb3d63c8362": {
+  "en": "<code translate=\"no\">/data/badge-maker/</code>: the pictures and the letters' outlines",
+  "t": "<code translate=\"no\">/data/badge-maker/</code>: hình ảnh và đường viền của chữ"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "Chuyển động"
@@ -1155,6 +1223,10 @@
   "en": "Data",
   "t": "Dữ liệu"
  },
+ "e6c5543ae80b": {
+  "en": "Vol 1 says a badge is about the size of a credit card, so the page prints it as wide as one.",
+  "t": "Tập 1 nói thẻ căn cước to cỡ thẻ tín dụng, nên trang in thẻ rộng đúng bằng thế."
+ },
  "e7f0c83eb9f9": {
   "en": "The trip",
   "t": "Chuyến đi"
@@ -1170,6 +1242,10 @@
  "e848047cf31f": {
   "en": "the home page and the pages you opened, without pictures",
   "t": "trang chủ và những trang bạn đã mở, không có hình"
+ },
+ "e952a5d61d3f": {
+  "en": "PNG, JPG, WebP, SVG, or a PDF to print",
+  "t": "PNG, JPG, WebP, SVG hoặc PDF để in"
  },
  "ecc00cc35db9": {
   "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
@@ -1218,6 +1294,10 @@
  "f33cea5d9e28": {
   "en": "Where the calendar's dates come from",
   "t": "Các ngày trong lịch đến từ đâu"
+ },
+ "f407af8adc56": {
+  "en": "The picture on the page and every format are drawn from the same list, so they can't disagree.",
+  "t": "Hình trên trang và mọi định dạng đều được vẽ từ cùng một danh sách, nên không thể khác nhau."
  },
  "f500f3c233da": {
   "en": "The travel planner",

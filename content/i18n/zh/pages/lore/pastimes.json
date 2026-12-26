@@ -67,6 +67,10 @@
   "en": "Games",
   "t": "游戏"
  },
+ "3b6f418d6bed": {
+  "en": "25 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "本页另有 25 个条目仅在<button class=\"linklike\" data-go-bts>幕后</button>中提供。"
+ },
  "3e3553c3c87d": {
   "en": "<strong>Rules:</strong> two teams of five: four attackers on each side, and a fifth player on each team who is the goalkeeper and strategist. The teams take turns fighting in the center (like American football) to advance past the flags. Each turn has five chances to advance the ball and drop it in the \"nests\" on each pole.",
   "t": "<strong>规则：</strong>两队，每队五人：每边四名进攻者，每队还有第五名队员担任守门员兼战术师。两队轮流在中间争斗（就像美式橄榄球），以推进越过旗帜。每一轮有五次机会推进球，并把它投进每根柱子上的“巢”里。"
@@ -75,9 +79,17 @@
   "en": "Getting drunk is fun. Most people have a favorite tavern that becomes a second home, and while restaurants exist, most people still eat at their favorite tavern. Some taverns, usually in Forway City, require memberships to keep their standing as high-class establishments. Tavern-hopping is a common trend for adventurers and travelers wanting to taste different things.",
   "t": "喝醉很好玩。大多数人都有一家最喜欢的酒馆，成了第二个家，虽然也有餐馆，但大多数人还是在自己最喜欢的酒馆吃饭。有些酒馆（通常在福威城）要求会员资格，以保持它们作为高档场所的地位。逛酒馆是冒险者和想尝尝不同东西的旅行者中的一种常见潮流。"
  },
+ "418c0cfd5e48": {
+  "en": "Whoever wins two of the three groups wins the round. The number of rounds has to be odd, and the players choose it.",
+  "t": "三组中赢下两组的人赢得这一轮。轮数必须是奇数，由玩家自己决定。"
+ },
  "43cd20b14a71": {
   "en": "Common in Forway City. Theaters recreate novels or tell entirely different stories.",
   "t": "在福威城很常见。剧院会重现小说，或者讲完全不同的故事。"
+ },
+ "49119fdff71f": {
+  "en": "Each player selects 4 cards for each of the Physical, Soul Energy and Ranged attacks, plus a weather card. Everything is laid down without the other player seeing.",
+  "t": "每位玩家为物理、灵魂能量和远程这三类攻击各选 4 张牌，再加一张天气牌。所有牌都在对方看不见的情况下摆好。"
  },
  "49bcb1a96681": {
   "en": "<strong>Rules:</strong> the performer uses everything in the Soul Energy interface books to entertain guests creatively. It's also done on the street: someone wowing kids by touching different powers to make different kinds of flames, like a flamethrower or a firework show.",
@@ -123,6 +135,10 @@
   "en": "<strong>Rules:</strong> throw small pieces of bone from a set spot into sacks placed around the room, usually at weird heights or in awkward places. Commonly, you take a big gulp of your drink every time you miss.",
   "t": "<strong>规则：</strong>从固定的位置把小块骨头扔进摆在房间周围的袋子里，袋子通常放在奇怪的高度或别扭的地方。通常每次没投中，你就要大口喝一口酒。"
  },
+ "626e85367cd7": {
+  "en": "The attacker's weather card is flipped, then the defender's. Depending on the weather, it nullifies, worsens or improves the attacks.",
+  "t": "先翻开进攻方的天气牌，再翻开防守方的。根据天气的不同，它会让攻击失效、减弱或增强。"
+ },
  "663acd3708a5": {
   "en": "Officially held in Forway City, but in some other places as well.",
   "t": "官方在福威城举办，但其他一些地方也有。"
@@ -167,6 +183,10 @@
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Sports%2C%20Games%20and%20Passtime.md\">Legacy/Behind The Scenes/World Lore/Sports, Games and Passtime.md</a>",
   "t": "来源：<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Sports%2C%20Games%20and%20Passtime.md\">Legacy/Behind The Scenes/World Lore/Sports, Games and Passtime.md</a>"
  },
+ "7d26cde7a402": {
+  "en": "Next, all the Physical cards are flipped, the points are tallied up, and the winner of that group is decided. Then Soul Energy, then Ranged. Some cards are Nari Gels, which can work just like the weather.",
+  "t": "接着翻开所有物理牌，计算点数，决出这一组的赢家。然后是灵魂能量，再然后是远程。有些牌是纳里凝胶，作用可以和天气一样。"
+ },
  "7d62dd12affd": {
   "en": "Tourism",
   "t": "旅游"
@@ -182,6 +202,10 @@
  "8df80c5cf23e": {
   "en": "Duels are common between Gandew residents, since that's how they resolve their disputes.",
   "t": "决斗在甘杜居民之间很常见，因为他们就是这样解决争端的。"
+ },
+ "918bb45fa8d5": {
+  "en": "The first person to finish arranging their deck attacks first in the first round. After that, the loser attacks first.",
+  "t": "第一轮由最先摆好牌组的人先攻。之后由输家先攻。"
  },
  "9301b824dba6": {
   "en": "Minari",
@@ -202,6 +226,10 @@
  "988d45152d42": {
   "en": "How people in Vraki have fun. Sports include Homeegg, a Forway team sport played in the air with the help of nari gels, plus Fast Fish, Fast Bird, fishing…",
   "t": "弗拉基人的娱乐方式。体育运动包括霍姆埃格——一种借助纳里凝胶在空中进行的福威团队运动，还有法斯特菲什、法斯特伯德、钓鱼……"
+ },
+ "9b529e87b9f1": {
+  "en": "Card Skirmish",
+  "t": "卡牌小战"
  },
  "9bd91ea0627a": {
   "en": "Usually for adventurers or richer folks: exploring points of interest in different cities and enjoying the scenery.",
@@ -226,6 +254,10 @@
  "b721ce6edb7e": {
   "en": "<strong>Rules:</strong> certain Soul Energy enhancements can be applied to the eguas to make things more entertaining.",
   "t": "<strong>规则：</strong>可以对埃瓜施加某些灵魂能量增强，让比赛更精彩。"
+ },
+ "b7abc8dfde26": {
+  "en": "With so many beasts and so much fauna in the world, people came up with a game that uses cards to battle one another.",
+  "t": "世界上有这么多野兽和动物，于是人们想出了一种用卡牌互相对战的游戏。"
  },
  "b8a7fc85cba5": {
   "en": "<strong>Rules:</strong> roulette. Everyone usually puts in an equal amount, placing balls in the open slots. The spinner spins the wooden bowl and drops in a white ball; wherever it lands, the spinner gets the prize.",
@@ -290,6 +322,10 @@
  "d545dc77f7de": {
   "en": "Wood Hammering",
   "t": "伍德哈默林"
+ },
+ "d6ae0c8a03b9": {
+  "en": "Rules:",
+  "t": "规则："
  },
  "dccea8b2bfc8": {
   "en": "Music is still medieval, but with some vibes from today's notes and rhythms; no electric guitars or anything like that.",

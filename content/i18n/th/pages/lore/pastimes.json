@@ -67,6 +67,10 @@
   "en": "Games",
   "t": "เกม"
  },
+ "3b6f418d6bed": {
+  "en": "25 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
+  "t": "อีก 25 รายการในหน้านี้มีเฉพาะใน<button class=\"linklike\" data-go-bts>เบื้องหลัง</button>"
+ },
  "3e3553c3c87d": {
   "en": "<strong>Rules:</strong> two teams of five: four attackers on each side, and a fifth player on each team who is the goalkeeper and strategist. The teams take turns fighting in the center (like American football) to advance past the flags. Each turn has five chances to advance the ball and drop it in the \"nests\" on each pole.",
   "t": "<strong>กติกา:</strong> สองทีมทีมละห้าคน: ผู้โจมตีสี่คนในแต่ละฝั่ง และผู้เล่นคนที่ห้าในแต่ละทีมซึ่งเป็นผู้รักษาประตูและนักวางแผน ทีมผลัดกันต่อสู้ตรงกลาง (เหมือนอเมริกันฟุตบอล) เพื่อรุกผ่านธง แต่ละเทิร์นมีห้าโอกาสในการพาลูกบอลไปข้างหน้าและหย่อนลงใน “รัง” บนเสาแต่ละต้น"
@@ -75,9 +79,17 @@
   "en": "Getting drunk is fun. Most people have a favorite tavern that becomes a second home, and while restaurants exist, most people still eat at their favorite tavern. Some taverns, usually in Forway City, require memberships to keep their standing as high-class establishments. Tavern-hopping is a common trend for adventurers and travelers wanting to taste different things.",
   "t": "การเมามันสนุก คนส่วนใหญ่มีโรงเตี๊ยมโปรดที่กลายเป็นบ้านหลังที่สอง และแม้จะมีร้านอาหารอยู่ คนส่วนใหญ่ก็ยังกินที่โรงเตี๊ยมโปรดของตัวเอง โรงเตี๊ยมบางแห่ง ปกติในเมืองฟอร์เวย์ ต้องเป็นสมาชิกเพื่อรักษาสถานะสถานที่ระดับหรู การตระเวนโรงเตี๊ยมเป็นกระแสทั่วไปของนักผจญภัยและนักเดินทางที่อยากชิมของหลากหลาย"
  },
+ "418c0cfd5e48": {
+  "en": "Whoever wins two of the three groups wins the round. The number of rounds has to be odd, and the players choose it.",
+  "t": "ใครชนะสองในสามกลุ่มก็ชนะรอบนั้น จำนวนรอบต้องเป็นเลขคี่ และผู้เล่นเป็นคนเลือกเอง"
+ },
  "43cd20b14a71": {
   "en": "Common in Forway City. Theaters recreate novels or tell entirely different stories.",
   "t": "พบทั่วไปในเมืองฟอร์เวย์ โรงละครสร้างนวนิยายขึ้นใหม่หรือเล่าเรื่องที่ต่างออกไปโดยสิ้นเชิง"
+ },
+ "49119fdff71f": {
+  "en": "Each player selects 4 cards for each of the Physical, Soul Energy and Ranged attacks, plus a weather card. Everything is laid down without the other player seeing.",
+  "t": "ผู้เล่นแต่ละคนเลือกไพ่ 4 ใบสำหรับการโจมตีแต่ละแบบ คือ กายภาพ พลังวิญญาณ และระยะไกล บวกไพ่สภาพอากาศหนึ่งใบ ทุกอย่างวางเรียงโดยไม่ให้ผู้เล่นอีกฝ่ายเห็น"
  },
  "49bcb1a96681": {
   "en": "<strong>Rules:</strong> the performer uses everything in the Soul Energy interface books to entertain guests creatively. It's also done on the street: someone wowing kids by touching different powers to make different kinds of flames, like a flamethrower or a firework show.",
@@ -123,6 +135,10 @@
   "en": "<strong>Rules:</strong> throw small pieces of bone from a set spot into sacks placed around the room, usually at weird heights or in awkward places. Commonly, you take a big gulp of your drink every time you miss.",
   "t": "<strong>กติกา:</strong> โยนกระดูกชิ้นเล็กๆ จากจุดที่กำหนดลงในถุงที่วางรอบห้อง ปกติในความสูงแปลกๆ หรือที่ที่ไม่สะดวก ทั่วไปคือ ทุกครั้งที่พลาดต้องกระดกเครื่องดื่มคำใหญ่"
  },
+ "626e85367cd7": {
+  "en": "The attacker's weather card is flipped, then the defender's. Depending on the weather, it nullifies, worsens or improves the attacks.",
+  "t": "เปิดไพ่สภาพอากาศของฝ่ายโจมตี แล้วเปิดของฝ่ายป้องกัน ขึ้นอยู่กับสภาพอากาศ มันจะยกเลิก ทำให้แย่ลง หรือเสริมการโจมตี"
+ },
  "663acd3708a5": {
   "en": "Officially held in Forway City, but in some other places as well.",
   "t": "จัดอย่างเป็นทางการในเมืองฟอร์เวย์ แต่ในที่อื่นๆ ด้วย"
@@ -167,6 +183,10 @@
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Sports%2C%20Games%20and%20Passtime.md\">Legacy/Behind The Scenes/World Lore/Sports, Games and Passtime.md</a>",
   "t": "แหล่งที่มา: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Sports%2C%20Games%20and%20Passtime.md\">Legacy/Behind The Scenes/World Lore/Sports, Games and Passtime.md</a>"
  },
+ "7d26cde7a402": {
+  "en": "Next, all the Physical cards are flipped, the points are tallied up, and the winner of that group is decided. Then Soul Energy, then Ranged. Some cards are Nari Gels, which can work just like the weather.",
+  "t": "จากนั้นเปิดไพ่กายภาพทั้งหมด นับคะแนน และตัดสินผู้ชนะของกลุ่มนั้น ต่อด้วยพลังวิญญาณ แล้วก็ระยะไกล ไพ่บางใบเป็นเจลนาริ ซึ่งทำงานได้เหมือนสภาพอากาศทุกประการ"
+ },
  "7d62dd12affd": {
   "en": "Tourism",
   "t": "การท่องเที่ยว"
@@ -182,6 +202,10 @@
  "8df80c5cf23e": {
   "en": "Duels are common between Gandew residents, since that's how they resolve their disputes.",
   "t": "การดวลเป็นเรื่องปกติระหว่างชาวแกนดิว เพราะนั่นคือวิธีที่พวกเขายุติข้อพิพาท"
+ },
+ "918bb45fa8d5": {
+  "en": "The first person to finish arranging their deck attacks first in the first round. After that, the loser attacks first.",
+  "t": "คนแรกที่เรียงสำรับเสร็จได้โจมตีก่อนในรอบแรก หลังจากนั้นผู้แพ้ได้โจมตีก่อน"
  },
  "9301b824dba6": {
   "en": "Minari",
@@ -202,6 +226,10 @@
  "988d45152d42": {
   "en": "How people in Vraki have fun. Sports include Homeegg, a Forway team sport played in the air with the help of nari gels, plus Fast Fish, Fast Bird, fishing…",
   "t": "ผู้คนในวรากีหาความสนุกกันอย่างไร กีฬามีโฮมเอ้ก กีฬาประเภททีมของฟอร์เวย์ที่เล่นกลางอากาศด้วยความช่วยเหลือของเจลนาริ รวมถึงฟาสต์ฟิช ฟาสต์เบิร์ด การตกปลา…"
+ },
+ "9b529e87b9f1": {
+  "en": "Card Skirmish",
+  "t": "ศึกไพ่"
  },
  "9bd91ea0627a": {
   "en": "Usually for adventurers or richer folks: exploring points of interest in different cities and enjoying the scenery.",
@@ -226,6 +254,10 @@
  "b721ce6edb7e": {
   "en": "<strong>Rules:</strong> certain Soul Energy enhancements can be applied to the eguas to make things more entertaining.",
   "t": "<strong>กติกา:</strong> อนุญาตให้เสริมพลังวิญญาณบางอย่างให้เอกัวเพื่อให้สนุกขึ้น"
+ },
+ "b7abc8dfde26": {
+  "en": "With so many beasts and so much fauna in the world, people came up with a game that uses cards to battle one another.",
+  "t": "เพราะโลกนี้มีอสูรและสัตว์มากมาย ผู้คนจึงคิดเกมที่เอาไพ่มาสู้กันขึ้นมา"
  },
  "b8a7fc85cba5": {
   "en": "<strong>Rules:</strong> roulette. Everyone usually puts in an equal amount, placing balls in the open slots. The spinner spins the wooden bowl and drops in a white ball; wherever it lands, the spinner gets the prize.",
@@ -290,6 +322,10 @@
  "d545dc77f7de": {
   "en": "Wood Hammering",
   "t": "วูดแฮมเมอริง"
+ },
+ "d6ae0c8a03b9": {
+  "en": "Rules:",
+  "t": "กติกา:"
  },
  "dccea8b2bfc8": {
   "en": "Music is still medieval, but with some vibes from today's notes and rhythms; no electric guitars or anything like that.",
