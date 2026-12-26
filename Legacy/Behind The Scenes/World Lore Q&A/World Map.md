@@ -63,6 +63,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M33 | The road by the Moody Castle, and where Midridge fishes | Applied |
 | M34 | What the cities look like: Aldemeri, Moody Castle, Blood, Gandew, Sundeath, One Way Camp, and Sweetlake's shore | Applied |
 | M35 | What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath | Applied, except the open question at its end |
+| M36 | The Half-Cruro guild's house in Tastyleaf | Applied; the X/Y are a first pass |
 
 ---
 
@@ -1114,3 +1115,19 @@ Later the same day, asked where the castle's drinking parlor is:
 
 Still open:
 - **Eiri's office.** The sketch of both floors marks Neferteri in the southeast half, which leaves the northeast half to the king-maid. The sketch of Eiri's office alone (image46) has its windows on the left and the bottom, so it only fits there turned upside down.
+
+---
+
+## M36. The Half-Cruro guild's house in Tastyleaf
+
+*City.md* names a "Sanbi/Tastyleaf Half-Cruro guild", but the map only had its house in Sanbi (M18).
+
+**Asked:** Does the guild have a house or a landing in Tastyleaf, and where?
+
+**Deovandski's answer** (2026-12-26, word for word)
+> If there's docks written in the lore, then add it near the docks, towards Cruros
+
+**Applied**
+- The lore has the docks: *City.md › Tastyleaf › Tastyleaf Docking (#5)*.
+- `content/world-map.json`: Half-Cruros in Tastyleaf at (3327, 243), west of the docks, on the water that the boat from Cruro comes in by. The spot is the AI's first pass, his to move with the X/Y picker.
+- `City.md` › Tastyleaf › Guilds: a new entry. It has no number, since the map gives it none.

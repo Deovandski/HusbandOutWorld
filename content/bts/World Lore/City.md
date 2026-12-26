@@ -579,6 +579,7 @@ Mostly humans, plus a significant number of Wozefaries, from back when they were
 #### Guilds
 
 - **East Ground (#1), South Ground (#2), West Ground (#3) and North Ground (#4):** each controls the leaves that fall on its side of the tree.
+- **Half-Cruros:** the Half-Cruro guild's house in Tastyleaf, near the docks, on the side towards Cruro.
 
 #### Points of interest
 

@@ -348,7 +348,7 @@ Sanbi people are closer to Brazilians on a random weekend than to ancient Greeks
 
 #### Guilds
 
-- **Half-Cruros (#6):** Kiko, a highly intelligent Cruro who left Cruro land, created this guild for himself and every other Cruro who left to live a decent life. It also helps new Cruros who have just fled.
+- **Half-Cruros (#6):** Kiko, a highly intelligent Cruro who left Cruro land, created this guild for himself and every other Cruro who left to live a decent life. It also helps new Cruros who have just fled. It gives discounted private rides by boat to and from Cruro, to Sanbi and Tastyleaf, to those with a good reputation with it.
 - **Sanbi Royal:** every member governing the city (and their sons and daughters) is in this guild.
 
 #### Marriage

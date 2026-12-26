@@ -148,7 +148,13 @@ def _check(rules, data):
     for p in (rules.get('private_only') or {}).get('places', []):
         if p not in ids:
             raise SystemExit(f'content/travel.json: private_only names {p}, a place content/world-map.json does not have')
+    for p in (rules.get('shared_avoids') or {}).get('places', []):
+        if p not in ids:
+            raise SystemExit(f'content/travel.json: shared_avoids names {p}, a place content/world-map.json does not have')
     for r in rules.get('guild_rides', []):
+        for town, stop in r.get('stops', {}).items():
+            if town not in ids or stop not in ids:
+                raise SystemExit(f'content/travel.json: the {r["name"]} stops at {town} › {stop}, which content/world-map.json does not have')
         if r['house'] not in ids:
             raise SystemExit(f'content/travel.json: the {r["name"]} names a house {r["house"]} content/world-map.json does not have')
         for a, b in r['roads']:
@@ -208,6 +214,7 @@ def published(rules, data, levels):
     off_nature = (data.get('danger') or {}).get('off_map') or {}
     main = {frozenset(x) for x in rules['fares']['main_roads']}
     private = set((rules.get('private_only') or {}).get('places', []))   # no Shared Boat on a road or lane that starts or ends there (T10)
+    avoided = set((rules.get('shared_avoids') or {}).get('places', []))   # shared travel doesn't go through these (T12)
     routes = []
     for r in data['routes']:
         row = {'from': r['from'], 'to': r['to'], 'ids': r['ids'], 'look': r['look']}
@@ -217,16 +224,19 @@ def published(rules, data, levels):
             row['main'] = True
         if private & {r['from'], r['to']}:
             row['private_only'] = True
+        if avoided & {r['from'], r['to']}:
+            row['shared_avoids'] = True
         routes.append(row)
     lanes = [{'from': l['from'], 'to': l['to'], 'ids': l['ids'], 'heading': l.get('heading', ''),
               **({'private_only': True} if private & {l['from'], l['to']} else {}),
+              **({'shared_avoids': True} if avoided & {l['from'], l['to']} else {}),
               'nature': (off_nature.get(l['to']) if isinstance(off_nature.get(l['to']), int) else (off_nature.get(l['to']) or {}).get('nature'))}
              for l in data.get('lanes', []) if l.get('from') and l.get('to')]   # a lane that only branches off another into open sea is left out
     out = {'_about': rules['_about'] + [
         'Published by the build (tools/travel.py) from content/travel.json and content/world-map.json. "map": the size of the '
         'map in pixels and its scale. "places", "circles", "routes" and "lanes" are the map file\'s, cut to what the planner '
         'needs: a circle\'s "water" marks a circle travelled by boat: "sea" (deep blue), "lake" (teal, a lake or a river) or "swamp" (deep green, the Cruro swamps); "d" is [bandits, nature, Hash band] (0 for '
-        'none); a route\'s "main" marks a main road, and its "private_only" (a lane\'s too) one with no Shared Boat. "road_inns" are the road inns the World Lore names, by their nearest circle.']}
+        'none); a route\'s "main" marks a main road, and its "private_only" (a lane\'s too) one with no Shared Boat, and its "shared_avoids" one that shared travel takes only when the trip starts or ends there. "road_inns" are the road inns the World Lore names, by their nearest circle.']}
     out.update({k: v for k, v in rules.items() if k != '_about'})
     out['map'] = {'w': data['size'][0], 'h': data['size'][1], 'km_per_px': (data.get('scale') or {}).get('km_per_px', 1.5)}
     out['places'] = places
