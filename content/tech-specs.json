@@ -200,7 +200,7 @@
    {"p": "The planner above the Interactive World Map works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed."},
    {"why": [
     ["The game follows the lore", "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game."],
-    ["No Shared Boat to Aldemeri or Cruro", "Aldemeri is basically a ruin, and Cruro has no embassy and isn't officially a city. So a trip by Shared Boat goes round them, and only a Private Boat goes there."],
+    ["No Shared Boat to Aldemeri or Cruro", "Aldemeri is basically a ruin, and Cruro has no embassy and isn't officially a city. So a trip by Shared Boat goes round them, and only a Private Boat goes there. A walker crosses the water on the Shared Boat, so walking follows the same rule."],
     ["The build checks the rules", "The build stops if a rule names a road or a place the map file doesn't have."]
    ]}
   ]},

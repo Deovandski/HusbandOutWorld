@@ -37,8 +37,8 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
-| Q13 | Shared Wagons to Aldemeri and Cruro | Waiting |
-| Q14 | Walkers and the water to Aldemeri and Cruro | Waiting |
+| Q13 | Shared Wagons to Aldemeri and Cruro | Answered (2026-12-26); applied |
+| Q14 | Walkers and the water to Aldemeri and Cruro | Answered (2026-12-26); applied |
 | Q15 | Shared travel from Forway to Tastyleaf | Waiting |
 
 ---
@@ -244,12 +244,13 @@ The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's tw
 **How his words were read:**
 - "Coordinated by forway" was read as the shared travel being coordinated by Forway, so that a place without an embassy has none. That reading is the AI's, so it isn't in the World Lore.
 - One's own Egua still goes: he ruled on the boats, and an Egua naturally walks on water (*Fauna.md*).
-- He ruled on boats only. The wagons are Q13 and the walkers Q14.
+- That message is about boats only. He ruled on the wagons (Q13) and the walkers (Q14) the same day, on a card.
 
 **Applied** (*Economy.md › Travel › Ways to Travel*)
 ```
 * There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city. (See World Lore Q&A › Travel, T10.)
 * There is still a Shared Boat from Sanbi to Tastyleaf, but it goes through the ocean instead, which takes longer. From Sanbi, a traveller can pay for a Private Boat that goes through Cruro to Tastyleaf, because it is faster. (See World Lore Q&A › Travel, T10.)
+* There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro. (See World Lore Q&A › Travel, T10.)
 ```
 
 `content/travel.json` › `private_only` holds the two places, and `/data/travel.json` marks each of their roads. Cruro stays among the cities of *City.md* and the map, since "not officially a city" was the reason he gave, not something he asked to change there.
@@ -321,6 +322,10 @@ So each of Q1 to Q11 is answered as suggested. Where the suggestion offered a ch
 
 **Q13. Shared Wagons to Aldemeri and Cruro.** T10 is about boats. Is there no Shared Wagon to Aldemeri or Cruro either? *Suggested: yes, for the same reasons. Today it changes nothing on the map: every road to Cruro is on the water, and no road goes to Aldemeri.*
 
+**Answered** (2026-12-26, on a card in the project that asked "Should the no-shared-boat rule also cover wagons and walkers?"): he chose "Yes, both", which the card explained as "No Shared Wagon goes to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro. The website planner already works this way." Applied in T10.
+
 **Q14. Walkers.** A walker crosses the water by the Shared Boat (T3). With none to Aldemeri or Cruro, does a walker need a Private Boat to get there, and go by the ocean to Tastyleaf? *Suggested: yes. The planner does so until he answers, marked "Proposed".*
+
+**Answered** (2026-12-26): yes, by the same choice as Q13. Applied in T10.
 
 **Q15. Forway to Tastyleaf.** The planner takes the fewest days. With the Shared Boat off the Cruro swamps, that is now the road by Flatland and Hifuna (24 circles), and by Sanbi and the ocean it is 31. Does the Shared Wagon run through Hifuna? *Suggested: no, Hifuna is too dangerous, so shared travel to Tastyleaf always goes by Sanbi and the ocean. Until he answers, the planner still takes the fewest days.*
