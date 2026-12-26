@@ -63,6 +63,10 @@
   "en": "AI Disclosure · #HusbandOutWorld",
   "t": "AI の利用について · #HusbandOutWorld"
  },
+ "3f32231b52d5": {
+  "en": "The raw notes are his own, word for word, typos included. <strong>Written by the AI from his notes and answers, for his review:</strong> the short versions, the captions, the findings, the text about a rich mind and the Worldbuilding 101 course. The AI also measured the backups for the graph and coded the page and its graph (<a href=\"tools/writers_room.py\">tools/writers_room.py</a>).",
+  "t": "生のメモは彼自身のもので、誤字も含めて一語一句そのままです。<strong>AIが彼のメモと回答をもとに書き、彼の確認を待つもの：</strong>短縮版、図の説明、わかったこと、豊かな頭についての文章、そして世界づくり入門のコース。AIはグラフのためにバックアップを計測し、ページとグラフのコードも書きました（<a href=\"tools/writers_room.py\">tools/writers_room.py</a>）。"
+ },
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "外部の情報源"
@@ -363,6 +367,10 @@
   "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
   "t": "<a href=\"Legacy\">Legacy</a> 内の画像（写真とアート）"
  },
+ "d60beeb81f05": {
+  "en": "Deovandski's idea and direction (2026-12-26), his notes about the dream, his old World Lore documents, map versions and novel drafts from his dated backups (human).",
+  "t": "Deovandski の発案と指示（2026-12-26）、夢についての彼のメモ、日付つきバックアップに残っていた古い世界観の文書、地図の各版、小説の下書き（人間）。"
+ },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",
   "t": "このリポジトリの元のファイル（人間）。"
@@ -378,6 +386,10 @@
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>AI が書いたものもいくつかあり、そう明記しています。</strong>サイトのコードとサイト自身の文章（メニュー、ボタン、ヘルプ）、ブログで扱われなかった8つの世界観トピックの短い要約、各イラストを説明する代替テキスト、そしてこのページです。"
+ },
+ "df9531a452b9": {
+  "en": "<a href=\"content/writers-room.json\">content/writers-room.json</a> and <a href=\"https://www.husbandoutworld.com/writers-room/\" rel=\"noopener\">The Writers' Room</a> page",
+  "t": "<a href=\"content/writers-room.json\">content/writers-room.json</a> と<a href=\"https://www.husbandoutworld.com/writers-room/\" rel=\"noopener\">作家の部屋</a>のページ"
  },
  "e10df2e41f53": {
   "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",
