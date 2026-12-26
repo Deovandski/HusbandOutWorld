@@ -21,7 +21,8 @@
   "count": "How much there is",
   "drafts": "The tries at volume 1",
   "mind": "A rich mind",
-  "course": "Worldbuilding 101"
+  "course": "Worldbuilding 101",
+  "papers": "White Papers"
  },
  "switch": {
   "label": "Which version to read",
@@ -478,5 +479,10 @@
    "copied": "Copied",
    "failed": "Select it and copy"
   }
+ },
+ "papers": {
+  "title": "White Papers",
+  "text": "The maps, the tools and the games made for this world have their own research: what was asked, what was tried, what was chosen and why. It is on a page of its own, for anybody who wants to read it.",
+  "button": "Read the White Papers"
  }
 }

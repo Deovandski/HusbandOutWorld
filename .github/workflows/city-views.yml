@@ -1,9 +1,10 @@
-name: City views and fact sheets
+name: City views, fact sheets and white papers
 
-# Brings the city views (#547) and the fact sheets from Vraki Atlas (Deovandski/vraki-atlas) into content/city-views/ and
-# content/facts/: several times a day it compares them, and when Vraki Atlas has something new it opens one pull request for
-# each of the two, or updates the one already open. It copies files and runs nothing from the other repository.
-# Deovandski merges the pull requests; the games read these folders.
+# Brings the city views (#547), the fact sheets and the white paper from Vraki Atlas (Deovandski/vraki-atlas) into
+# content/city-views/, content/facts/ and content/white-papers/vraki-atlas/: several times a day it compares them, and when
+# Vraki Atlas has something new it opens one pull request for each of the three, or updates the one already open. It copies
+# files and runs nothing from the other repository. Deovandski merges the pull requests. The games read the first two
+# folders, and the White Papers page shows the third.
 #
 # One-time setup: Settings > Actions > General > Workflow permissions > "Allow GitHub Actions to create and approve pull
 # requests". Without it the branch is still pushed, and the run says where to open the pull request by hand.
@@ -30,7 +31,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
-      fail-fast: false     # one that isn't whole doesn't hold back the other
+      fail-fast: false     # one that isn't whole doesn't hold back the others
       matrix:
         include:
           - title: City views
@@ -43,6 +44,11 @@ jobs:
             folder: content/facts
             branch: sync/fact-sheets
             look: Read the facts and limits that changed under **Files changed**. Merging this gives them to the games. The files in examples/ are made from them.
+          - title: White paper
+            tool: tools/white_papers.py
+            folder: content/white-papers
+            branch: sync/white-papers
+            look: Read the chapters that changed under **Files changed**. Merging this puts them on the White Papers page.
     env:
       TITLE: ${{ matrix.title }}
       TOOL: ${{ matrix.tool }}

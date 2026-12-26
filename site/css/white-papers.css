@@ -1,0 +1,32 @@
+/* The White Papers (/white-papers/ and its chapters, tools/white_papers.py). Coloured from site.css, so it follows both themes. */
+.papers h1, .paper h1 { margin: .2rem 0 .5rem; }
+.paper__about { font-size: 1.15em; }
+.papers__terms { margin: 1.4rem 0 0; padding: .2rem 0; border-block: 1px solid var(--line); font-size: .92em; }
+.papers__terms div { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 0 1rem; padding: .35rem 0; }
+.papers__terms dt { font-weight: 700; }
+.papers__terms dd { margin: 0; color: var(--ink2); }
+.papers__one { margin-top: 2.8rem; scroll-margin-top: 4.5rem; }
+.papers__one h2 { margin: 0 0 .4rem; }
+.papers__note { color: var(--bts); font-size: .92em; }
+.papers__links { margin-top: 1.2rem; }
+
+/* the chapters of a paper: the number, the title, what it's about, its status */
+.content .papers__list, html[dir="rtl"] .content .papers__list { margin: 1.4rem 0 0; padding: 0; list-style: none; }
+.papers__list li { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); margin: 0; padding: .9rem 0; border-top: 1px solid var(--line); }
+.papers__n { font: 700 1.5em/1.15 var(--serif); color: var(--tan); font-variant-numeric: tabular-nums; }
+html[data-theme="light"] .papers__n { color: #96601f; }
+.content .papers__list h3 { margin: 0 0 .2rem; font-size: 1.12em; }
+.papers__list p { margin: 0; }
+.papers__list .papers__status { margin-top: .3rem; font: .82em/1.4 var(--sans); color: var(--ink2); }
+
+/* a chapter */
+.paper__up { margin: 0 0 1.2rem; font: .84em var(--sans); color: var(--ink2); }
+.paper__up a { display: inline-block; padding: .35rem 0; }
+.paper__n { margin: 0; font: 700 .84em var(--sans); color: var(--tan); }
+html[data-theme="light"] .paper__n { color: #96601f; }
+.paper__status { margin: 0 0 1.2rem; font: .84em/1.5 var(--sans); color: var(--ink2); }
+.paper h2 { margin-top: 2.2rem; scroll-margin-top: 4.5rem; }
+.paper img { display: block; max-width: 100%; height: auto; }
+.paper table { margin: 1.2rem 0; }
+.paper th { text-align: start; }
+.paper td { min-width: 6.5rem; }

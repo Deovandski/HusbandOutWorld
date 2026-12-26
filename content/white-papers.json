@@ -1,0 +1,45 @@
+{
+ "_about": [
+  "The White Papers page (/white-papers/), asked for by Deovandski on 2026-12-26. Built by tools/white_papers.py.",
+  "\"papers\" are listed in this order. Vraki Atlas's is shown here in full, from the copy in content/white-papers/vraki-atlas/. The others live in their own repositories, and the page links to them.",
+  "Keep numbers that change (chapters, ideas) out of the texts: they would make the translations stale.",
+  "\"twin\" is the line at the top of every page's Markdown copy, for AI readers."
+ ],
+ "title": "White Papers",
+ "desc": "The research behind the map, the tools and the games of #HusbandOutWorld: what was asked, what was tried, what was chosen and why.",
+ "intro": "Every map, tool and game set in Vraki started with questions. How far does a letter fly in a day? Why does bread cost the same for a century? What does a town look like from above? These papers keep the research: what was asked, what was tried, what was chosen and why.",
+ "credit": "Research by Deovandski and Claude, an AI by Anthropic.",
+ "disclosure": "AI disclosure",
+ "twin": "This is research about the tools and the games, not the story. It isn't a source of lore: where it and the World Lore disagree, the World Lore is right, and whatever is marked proposed hasn't been decided.",
+ "terms": [
+  ["Decided", "Deovandski said it, or approved it."],
+  ["Proposed", "Claude drafted it, and it waits for Deovandski."],
+  ["Lore", "What is written in the novels and the World Lore. A paper never makes lore, and where the two disagree, the lore is right."]
+ ],
+ "chapter": "Chapter",
+ "status": "Status:",
+ "papers": [
+  {
+   "id": "vraki-atlas",
+   "title": "Vraki Atlas",
+   "about": "Vraki Atlas is the map editor for this world, and the place where everything that several games need to agree on is worked out: borders, towns, people, roads, prices and weather. This paper grows with it, and has no spoilers.",
+   "button": "Every idea, kept or cut",
+   "url": "https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md"
+  },
+  {
+   "id": "sinoi-the-fisherman",
+   "title": "Sinoi the Fisherman",
+   "about": "The fishing game about Sinoi. Its paper covers the mini-games, the fish, the trips, the controls and every idea that made it in or didn't.",
+   "button": "Read it on GitHub",
+   "url": "https://github.com/Deovandski/Sinoi-the-fisherman/tree/main/docs/white-paper"
+  },
+  {
+   "id": "the-lenders-of-vraki",
+   "title": "The Lenders of Vraki",
+   "about": "The game about lending money across seven centuries. Its paper covers what other games teach, the economy, the rivals, the people and the endings.",
+   "note": "Spoilers: parts of it use Behind The Scenes and story notes that haven't been released.",
+   "button": "Read it on GitHub",
+   "url": "https://github.com/Deovandski/The-Lenders-of-Vraki/tree/main/docs/white-paper"
+  }
+ ]
+}

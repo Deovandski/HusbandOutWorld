@@ -170,6 +170,10 @@ def build(b, m):
               f'<button type="button" class="room__copy" data-room-copy><span data-k="copy">{esc(S["copy"])}</span>'
               f'<span data-k="copied" hidden>{esc(S["copied"])}</span><span data-k="failed" hidden>{esc(S["failed"])}</span></button>')
 
+    # the research has a page of its own, in Public (tools/white_papers.py)
+    W = T['papers']
+    papers = f'<p>{esc(W["text"])}</p><p><a class="room__copy" href="/white-papers/">{esc(W["button"])}</a></p>'
+
     jump = ''.join(f'<a href="#{k}">{esc(t)}</a>' for k, t in T['jump'].items())
     p.html = (f'<h1>{esc(T["title"])}</h1>'
               f'<div class="layer public-only gate" data-ask-on-open><p>{esc(T["gate"])}</p>'
@@ -177,6 +181,7 @@ def build(b, m):
               f'<div class="room layer bts"><p class="room__banner"><b>{esc(T["banner"][0])}</b> {esc(T["banner"][1])}</p>'
               f'<p>{esc(T["intro"])}</p><nav class="room__jump" aria-label="On this page">{jump}</nav>'
               + sec('dream', dream) + sec('map', maps) + sec('versions', old) + sec('count', much) + sec('drafts', drafts) + sec('mind', mind) + sec('course', course)
+              + sec('papers', papers)
               + '</div>')
 
     # ---- the Markdown twin: every heading over old notes says they aren't lore
@@ -205,7 +210,8 @@ def build(b, m):
         f'## {T["mind"]["title"]}', *[_md_blocks(c) for c in T['mind']['columns']],
         f'## {K["title"]}', K['intro'],
         '\n\n'.join(f'### {i}. {x["title"]} ({x["time"]})\n\n{x["text"]}\n\n**{K["turn"]}** {x["turn"]}' for i, x in enumerate(K['lessons'], 1)),
-        f'### {S["title"]}', S['intro'], '```\n' + '\n'.join(S['lines']) + '\n```']) + '\n'
+        f'### {S["title"]}', S['intro'], '```\n' + '\n'.join(S['lines']) + '\n```',
+        f'## {W["title"]}', W['text'], f'[{W["button"]}](/white-papers/)']) + '\n'
     # found only with Behind The Scenes on, and only by what the page is, never by the old lore in it
     p.search.append({'t': T['title'], 'u': URL, 's': 'About', 'xb': T['desc'], 'b': True})
     p.extra_css = ['/css/line-chart.css', '/css/writers-room.css']

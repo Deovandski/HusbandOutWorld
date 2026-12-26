@@ -33,6 +33,9 @@ jobs:
       # The same for the fact sheets (what is true about Bahyum Castle, for any game).
       - name: Fact sheets
         run: python tools/fact_sheets.py --check
+      # And for Vraki Atlas's white paper, which the White Papers page shows.
+      - name: White papers
+        run: python tools/white_papers.py --check
       - run: python tools/build.py --out _site --no-images
       - name: Every link inside the website leads somewhere
         run: python tools/check_site.py _site --no-images --summary "$GITHUB_STEP_SUMMARY"
