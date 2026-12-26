@@ -153,6 +153,10 @@
     * Whatever an embassy has to crosscheck with Forway always flies to Forway and back. (See World Lore Q&A › Travel, T13.)  
     * A letter from far away is slow. (See World Lore Q&A › Travel, T13.)  
     * Winga mail flies only between embassies. A letter to a place with no embassy waits at the nearest embassy town, and somebody has to pick it up there. (See World Lore Q&A › Travel, Q20.)  
+    * Every embassy sends its Wingas once a day, at Sunnulow. A letter handed in later leaves the next day. (See World Lore Q&A › Travel, Q19.)  
+    * Wingas follow the main roads, and there are rest stops along the way. (See World Lore Q&A › Travel, T15.)  
+    * They do not travel over the open ocean or the open desert. In the desert, the Sunpathing Towers guide them. (See World Lore Q&A › Travel, T15.)  
+    * Storms and snow can hold a Winga up: each one costs a letter a day. (See World Lore Q&A › Travel, Q21.)  
   * Winga mail template  
     * For all From \+ To \+ Embassy Name, it’s written in White ink.  
       * Sometimes in another color when there’s a necessity.  
