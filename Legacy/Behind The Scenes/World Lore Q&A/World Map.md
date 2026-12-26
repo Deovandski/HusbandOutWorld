@@ -1019,7 +1019,7 @@ On 2026-12-24 Deovandski went through the city views that the AI had drawn in th
 
 ## M35. What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath
 
-On 2026-12-25, while planning views of the insides of places for the games, Deovandski answered four questions about what the World Lore did not say, and explained Sanbi Castle. Over the same day he answered the ones still open. His words are here, word for word (he dictates).
+On 2026-12-25, while planning views of the insides of places for the games, Deovandski answered four questions about what the World Lore did not say, and explained Sanbi Castle. Over the same day he answered the ones still open. His words are here, word for word (he dictates). The fifth answer is from 2026-12-26.
 
 **1. What are floors 2 and 7 of an embassy, and which floors are open to the public?** (`Embassies & Guilds.md` › Location has a "?" for both.)
 > I thought I had lore that explained each floors, so if none is found, then I'll have to figure that out....
@@ -1052,6 +1052,13 @@ Asked whether "indoor ballet" was a ballroom:
 **4. Is Sinoi a non-citizen in Sundeath, and so kept to the Pathway?**
 > Yes... We will build the pipeline to allow travel everywhere, but only certain people can go certain places..... For Sinoi the Fisherman, he will be unable to go outside the main roadway That goes inside the castle.
 
+**5. Should the front door of Forway's palace be open to everyone, and should Sundeath's third tunnel, toward Flatland, be removed?** (Asked on 2026-12-26, about the views: the palace's door asked for a badge, and the view of Sundeath had a tunnel more than the lore's two holes.)
+> For those two questions,... the Forway palace first floor is open for everybody, Like the embassies.... The caveat is that since there is the badge line in the outskirts of the city, there is no badge check in the doors to the Forway Palace. Embassies do the badge check at the door...
+>
+> So just like how a person that doesn't have a badge but wants to get one would present themselves to a guard at the door, to get the process done.... somebody would present themselves at the badge check line in the outskirts. And when that happens, they would be guided by the guards to get processed.
+>
+> For the second question,, yes,. There's only 2 main tunnels.
+
 **Sanbi Castle**
 > For Sanbi Castle, you can actually see some pictures of it on the volumes 1 through 3 illustrations... To give you a better idea, from the top-down view, I'm going to explain it.
 >
@@ -1077,7 +1084,10 @@ Later the same day, asked where the castle's drinking parlor is:
 - `Kingdoms.md` › Sanbi's Castle: the doors, windows and chimney, and what is in each section of both floors. The drinking parlor's details are from Vol 2, Chapter I, subchapters 2 to 4.
 - `Land.md` › Moody Castle: the kinds of rooms, that they change every day, what is inside, and the enemies. "An ancient species" is the Buhraies, from `World Timeline.md` › Bahyum Castle Period. The rooms include a ballroom. Most of the castle being deep inside the earth is Behind The Scenes only; the public Bahyum text does not say it. Where the idea came from, and that the rooms with no combat are there for a lived-in appeal, stays here only.
 - `City.md` › Forway Palace: its lowest floors are the embassy, and there is no separate one.
-- Sundeath: nothing changed. `City.md` › Pathway already keeps non-citizens to the two holes that go through the mountain ("the castle" in answer 4 was read as the mountain).
+- `City.md` › Forway: the badge check is at the badge line, and what somebody without a badge does there. `City.md` › Forway Palace: the first floor is open to everybody and the doors have no badge check, in place of "Entrance to the palace requires a badge". `Embassies & Guilds.md` › Badge: the embassies check at the door, Forway at its badge line.
+- The blog's line "A badge is required to access the Black Castle and the innermost maze of Forway's cityscape" stays as it was: the palace is inside the badge line, so it still takes a badge, or a guard's company, to get to it.
+- `City.md` › Pathway: only two main tunnels.
+- Sundeath and Sinoi: nothing changed. `City.md` › Pathway already keeps non-citizens to the two holes that go through the mountain ("the castle" in answer 4 was read as the mountain).
 
 **His description next to the sketches and the novels.** The floor plan sketched in `Kingdoms.md` (image45), Vols 1 to 3 and their pictures agree with him on the doors, the balconies over them, the chimney, the stairs in the middle, storage and the bathrooms on the west side, the kitchen, the dining room, and the two offices.
 

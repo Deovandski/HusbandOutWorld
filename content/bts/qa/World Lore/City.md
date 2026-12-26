@@ -175,3 +175,7 @@ From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World 
 ## Forway's embassy (2026-12-25, M35)
 
 From the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): "It is the palace lowest floors. Correct.... There's no separate embassy." The same line is in the raw notes, with its pointer.
+
+## The badge check in Forway, and Sundeath's tunnels (2026-12-26, M35)
+
+From the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): Forway Palace's first floor is open to everybody, like the embassies', and its doors have no badge check, because the badge line in the outskirts of the city already checks badges. Somebody without a badge presents themselves at that line. This replaces "Entrance to the palace requires a badge" in the raw notes and "Entering requires a badge" here. Sundeath has only two main tunnels, the Pathway's. The same lines are in the raw notes, with their pointers.
