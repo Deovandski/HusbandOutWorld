@@ -34,12 +34,15 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T8 | The Deltacross ferry | Already in City.md; which trips pay ruled (Q8); applied |
 | T9 | Waterfall's elevators and the Cliff Walk | Already in City.md; which trips pay ruled (Q12); applied |
 | T10 | No Shared Boat to Aldemeri or Cruro | Ruled (2026-12-26); applied |
+| T11 | The Half-Cruro guild's boats | Ruled (2026-12-26); whether each traveller pays waits (Q16); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
 | Q13 | Shared Wagons to Aldemeri and Cruro | Answered (2026-12-26); applied |
 | Q14 | Walkers and the water to Aldemeri and Cruro | Answered (2026-12-26); applied |
 | Q15 | Shared travel from Forway to Tastyleaf | Waiting |
+| Q16 | Whether each traveller pays the Half-Cruro boat's price | Waiting |
+| Q17 | On board the Half-Cruro boat, and its house in Tastyleaf | Waiting |
 
 ---
 
@@ -257,9 +260,33 @@ The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's tw
 
 ---
 
+## T11. The Half-Cruro guild's boats
+
+**Deovandski's words** (2026-12-26, in the Sinoi the Fisherman project, word for word)
+> For cruro, we can add an option where the half-cruro gives discounted private rides to and from cruro to sanbi and tastyleaf, if the player has a good reputation with them....
+
+**His picks on that project's proposal** (2026-12-26, word for word: each question's title, then his pick; the ones about the game alone are in G1 or stay with the game)
+> Where the guild stands: The house it has now, east of the fountain
+>
+> What a ride costs: 8 pearls at three hearts, 5 at five
+>
+> What the locked row says: "Friends of the guild only."
+
+**What it means for a trip:** the guild's boat runs from Sanbi to Cruro and from Cruro to Tastyleaf, and back, on the roads only a Private Boat takes (T10). It doesn't take strangers. The price is by the circle: the Sinoi project says its page asked it "Per day of travel", with whole trips of 80 and 50 pearls from Sanbi to Cruro (10 circles), 40 and 25 from Cruro to Tastyleaf (5) and 120 and 75 from Sanbi to Tastyleaf (15), and a circle is a day (T2). The hearts are the game's way to count a reputation, so `content/travel.json` says "friend" for three hearts and "close_friend" for five.
+
+**Applied** (*Economy.md › Travel › Ways to Travel*)
+```
+* The Half-Cruro guild gives discounted private rides by boat to and from Cruro, to Sanbi and Tastyleaf, but only to those with a good reputation with the guild. (See World Lore Q&A › Travel, T11.)
+* A ride on the Half-Cruro guild's boat costs its friends 8 Pearls a circle, and its closest friends 5. (See World Lore Q&A › Travel, T11.)
+```
+
+*Kingdoms.md › Sanbi › Guilds › Half-Cruros* has a line that says the same. The numbers are in `content/travel.json` › `guild_rides`. The planner on the website doesn't offer the ride: it can't know who is a friend of the guild.
+
+---
+
 ## G1. Game-only travel
 
-These stay in *Sinoi the Fisherman*, not in the World Lore: the road's energy (half a bar a circle), the odds of encounters and how each way and an Egua change them, the Merchant's Wagon and the merchant hearts, Danger sense, grilling a fish, the roads Sinoi himself never takes (#777) and Fork Point left off his map (#1019). The Merchant's Wagon stays free through Waterfall, the merchant paying the elevator (Deovandski, 2026-12-22, the project chat, asked "Merchant's free ride: it stays free through Waterfall, with the merchant paying the elevator. Keep that?": "yes."). The planner shows the danger of the land on the way from the map's Danger types instead (bandits, nature and the Hash band).
+These stay in *Sinoi the Fisherman*, not in the World Lore: the road's energy (half a bar a circle), the odds of encounters and how each way and an Egua change them, the Merchant's Wagon and the merchant hearts, Danger sense, grilling a fish, the roads Sinoi himself never takes (#777) and Fork Point left off his map (#1019). So does how Sinoi befriends the Half-Cruro guild (Deovandski, 2026-12-26: "Whose hearts count: Its own five hearts" and "How he earns them: Two good turns a week, and the road"; T11). The Merchant's Wagon stays free through Waterfall, the merchant paying the elevator (Deovandski, 2026-12-22, the project chat, asked "Merchant's free ride: it stays free through Waterfall, with the merchant paying the elevator. Keep that?": "yes."). The planner shows the danger of the land on the way from the map's Danger types instead (bandits, nature and the Hash band).
 
 ---
 
@@ -329,3 +356,10 @@ So each of Q1 to Q11 is answered as suggested. Where the suggestion offered a ch
 **Answered** (2026-12-26): yes, by the same choice as Q13. Applied in T10.
 
 **Q15. Forway to Tastyleaf.** The planner takes the fewest days. With the Shared Boat off the Cruro swamps, that is now the road by Flatland and Hifuna (24 circles), and by Sanbi and the ocean it is 31. Does the Shared Wagon run through Hifuna? *Suggested: no, Hifuna is too dangerous, so shared travel to Tastyleaf always goes by Sanbi and the ocean. Until he answers, the planner still takes the fewest days.*
+
+**Q16. The Half-Cruro boat's price.** 8 pearls a circle, or 5 for the closest friends (T11): does each traveller pay it, or the party once? *Suggested: each traveller, like a seat on any other boat. A Private Boat for one traveller is 16 pearls a circle, so a friend pays half, and the closest friends pay what a Shared Boat's seat costs (5).*
+
+**Q17. The Half-Cruro boat.** Three things the Sinoi the Fisherman project suggested, for him to rule on:
+- Does the boat have a bunk every night and the crew's protection, as a Private Boat does? *Suggested: yes, as that project's proposal page said, though it wasn't one of his picks. `content/travel.json` has the bunk, marked "proposed".*
+- Does it tie up at Sanbi's Old Wharf and at the Half-Cruro Guest Hut in Cruro? *Suggested: yes. Old Wharf is "used chiefly by smaller boats", and the guild keeps the Guest Hut.*
+- City.md names a "Sanbi/Tastyleaf Half-Cruro guild", but the map has no place for it in Tastyleaf. Does it have a house or a landing there, and where? *No suggestion: the place is his to pick.*

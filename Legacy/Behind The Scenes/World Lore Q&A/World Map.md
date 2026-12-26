@@ -575,6 +575,7 @@ GitHub issue #218. The World Lore numbers Sanbi's places on the author's trackin
 - The Dead Wozen is #5, on the 5 of the tracking map (x 2493, y 969). Miirin's cookery is #6, on the 6 by the fountain (x 2451, y 978). Old Wharf is #8 and Ungandy's factory #9.
 - Sanbi's landmarks now carry their numbers on the map, as the other cities' do: Sanbi's Dockyard 1, Main Street Market 2, Fish Drier Factory 3, Fish Oil Extractor 4, The Dead Wozen 5, Miirin's cookery 6, Broken Beak Hotel 7, Old Wharf 8, Ungandy's factory 9.
 - Half-Cruros has a spot of its own and, for now, no number on the city map: the lore's #6 is its place in the Guilds list, and the map's 6 is Miirin's cookery. (The AI's reading; his to change.)
+- **Confirmed** (Deovandski, 2026-12-26, in the Sinoi the Fisherman project): "Where the guild stands: The house it has now, east of the fountain". Half-Cruros stays at (2462, 980).
 - First-pass X/Y, placed by the AI from the lore's words, for him to confirm or move with the X/Y picker: Half-Cruros (2462, 980), east of the fountain; Shaved Bagarisa (2437, 973), north of Sanbi Castle; Old Wharf (2466, 962), on the waterfront east of the dockyard and the river mouth; Ungandy's factory (2472, 967), not far from Old Wharf; Fish Gut Triage (2400, 970), the western outskirts, beside Fish Gut Hostel.
 - His two "TODO SYNC TO METADATA MAP" notes are left out of the website's text by a display-only fix (`content/fixes.json`); Kingdoms.md keeps them as written.
 - The Freeish and Gandew city-map views have their own ticket: GitHub issue #222.

@@ -617,6 +617,7 @@
   * ### **Half-Cruros (\#6)**
 
     * One of the highly intelligent Cruros named Kiko that left the land created a guild for him and all other Cruros who left Cruro Lands to live a decent life. Also serves as a place to help new Cruro who just fled the land.
+    * The guild gives discounted private rides by boat to and from Cruro, to Sanbi and Tastyleaf, to those with a good reputation with it. (See World Lore Q&A › Travel, T11.)
 
   * ### **Sanbi Royal**
 
