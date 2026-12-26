@@ -63,6 +63,10 @@
   "en": "AI Disclosure · #HusbandOutWorld",
   "t": "Uso de IA · #HusbandOutWorld"
  },
+ "3f32231b52d5": {
+  "en": "The raw notes are his own, word for word, typos included. <strong>Written by the AI from his notes and answers, for his review:</strong> the short versions, the captions, the findings, the text about a rich mind and the Worldbuilding 101 course. The AI also measured the backups for the graph and coded the page and its graph (<a href=\"tools/writers_room.py\">tools/writers_room.py</a>).",
+  "t": "As anotações brutas são dele, palavra por palavra, com erros de digitação e tudo. <strong>Escrito pela IA a partir das anotações e respostas dele, para ele revisar:</strong> as versões curtas, as legendas, as descobertas, o texto sobre uma mente rica e o curso Construção de mundos para iniciantes. A IA também mediu os backups para o gráfico e programou a página e o gráfico dela (<a href=\"tools/writers_room.py\">tools/writers_room.py</a>)."
+ },
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "Fontes externas"
@@ -363,6 +367,10 @@
   "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
   "t": "Imagens em <a href=\"Legacy\">Legacy</a> (fotos e arte)"
  },
+ "d60beeb81f05": {
+  "en": "Deovandski's idea and direction (2026-12-26), his notes about the dream, his old World Lore documents, map versions and novel drafts from his dated backups (human).",
+  "t": "A ideia e a direção de Deovandski (2026-12-26), suas anotações sobre o sonho, seus antigos documentos do Lore do Mundo, versões do mapa e rascunhos dos romances, tirados dos seus backups datados (humano)."
+ },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",
   "t": "Os arquivos originais deste repositório (humanos)."
@@ -378,6 +386,10 @@
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>Algumas coisas foram escritas pela IA, e estão identificadas.</strong> O código do site e o texto do próprio site (menus, botões, ajuda), os resumos curtos de oito tópicos da lore que o blog nunca cobriu, o texto alternativo que descreve cada ilustração, e esta página."
+ },
+ "df9531a452b9": {
+  "en": "<a href=\"content/writers-room.json\">content/writers-room.json</a> and <a href=\"https://www.husbandoutworld.com/writers-room/\" rel=\"noopener\">The Writers' Room</a> page",
+  "t": "<a href=\"content/writers-room.json\">content/writers-room.json</a> e a página <a href=\"https://www.husbandoutworld.com/writers-room/\" rel=\"noopener\">A Sala dos Escritores</a>"
  },
  "e10df2e41f53": {
   "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",

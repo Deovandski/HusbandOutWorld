@@ -63,6 +63,10 @@
   "en": "AI Disclosure · #HusbandOutWorld",
   "t": "Công bố về AI · #HusbandOutWorld"
  },
+ "3f32231b52d5": {
+  "en": "The raw notes are his own, word for word, typos included. <strong>Written by the AI from his notes and answers, for his review:</strong> the short versions, the captions, the findings, the text about a rich mind and the Worldbuilding 101 course. The AI also measured the backups for the graph and coded the page and its graph (<a href=\"tools/writers_room.py\">tools/writers_room.py</a>).",
+  "t": "Các ghi chú thô là của chính anh, nguyên văn từng chữ, kể cả lỗi gõ. <strong>Do AI viết từ ghi chú và câu trả lời của anh, để anh duyệt lại:</strong> các bản ngắn, chú thích hình, những điều rút ra, bài viết về một tâm trí phong phú và khóa học Xây dựng thế giới cho người mới. AI cũng đo các bản sao lưu để làm biểu đồ, và viết mã cho trang cùng biểu đồ của nó (<a href=\"tools/writers_room.py\">tools/writers_room.py</a>)."
+ },
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "Nguồn bên ngoài"
@@ -363,6 +367,10 @@
   "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
   "t": "Hình ảnh trong <a href=\"Legacy\">Legacy</a> (ảnh chụp và tranh vẽ)"
  },
+ "d60beeb81f05": {
+  "en": "Deovandski's idea and direction (2026-12-26), his notes about the dream, his old World Lore documents, map versions and novel drafts from his dated backups (human).",
+  "t": "Ý tưởng và định hướng của Deovandski (2026-12-26), những ghi chú của anh về giấc mơ, các tài liệu thế giới quan cũ, các phiên bản bản đồ và bản nháp tiểu thuyết lấy từ những bản sao lưu có ghi ngày của anh (con người)."
+ },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",
   "t": "Các tệp gốc của kho này (con người)."
@@ -378,6 +386,10 @@
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>Một vài thứ do AI viết, và đều được ghi rõ.</strong> Mã nguồn của trang web và văn bản riêng của nó (menu, nút, trợ giúp), các bản tóm tắt ngắn cho tám chủ đề thế giới quan mà blog chưa từng đề cập, văn bản thay thế mô tả từng hình minh họa, và chính trang này."
+ },
+ "df9531a452b9": {
+  "en": "<a href=\"content/writers-room.json\">content/writers-room.json</a> and <a href=\"https://www.husbandoutworld.com/writers-room/\" rel=\"noopener\">The Writers' Room</a> page",
+  "t": "<a href=\"content/writers-room.json\">content/writers-room.json</a> và trang <a href=\"https://www.husbandoutworld.com/writers-room/\" rel=\"noopener\">Phòng của người viết</a>"
  },
  "e10df2e41f53": {
   "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",

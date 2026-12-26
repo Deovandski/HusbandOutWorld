@@ -63,6 +63,10 @@
   "en": "AI Disclosure · #HusbandOutWorld",
   "t": "AI 사용 안내 · #HusbandOutWorld"
  },
+ "3f32231b52d5": {
+  "en": "The raw notes are his own, word for word, typos included. <strong>Written by the AI from his notes and answers, for his review:</strong> the short versions, the captions, the findings, the text about a rich mind and the Worldbuilding 101 course. The AI also measured the backups for the graph and coded the page and its graph (<a href=\"tools/writers_room.py\">tools/writers_room.py</a>).",
+  "t": "원본 메모는 그가 직접 쓴 것으로, 오타까지 한 글자도 바꾸지 않았습니다. <strong>AI가 그의 메모와 답변을 바탕으로 쓰고, 그가 검토할 부분:</strong> 짧은 버전, 그림 설명, 알아낸 사실들, 풍부한 머리에 관한 글, 그리고 세계 만들기 입문 강좌. AI는 그래프를 위해 백업을 측정하고, 페이지와 그래프의 코드도 작성했습니다(<a href=\"tools/writers_room.py\">tools/writers_room.py</a>)."
+ },
  "4042e10300fc": {
   "en": "Outside sources",
   "t": "외부 자료"
@@ -363,6 +367,10 @@
   "en": "Pictures in <a href=\"Legacy\">Legacy</a> (photos and art)",
   "t": "<a href=\"Legacy\">Legacy</a>의 그림(사진과 아트)"
  },
+ "d60beeb81f05": {
+  "en": "Deovandski's idea and direction (2026-12-26), his notes about the dream, his old World Lore documents, map versions and novel drafts from his dated backups (human).",
+  "t": "Deovandski의 아이디어와 방향 제시(2026-12-26), 꿈에 대한 그의 메모, 날짜별 백업에 남아 있던 옛 세계관 문서, 지도 버전, 소설 초고(사람)."
+ },
  "d61deee4df8a": {
   "en": "This repo's original files (human).",
   "t": "이 저장소의 원본 파일(사람)."
@@ -378,6 +386,10 @@
  "df38ee0d1058": {
   "en": "<strong>A few things are AI-written, and they're labeled.</strong> The website's code and its own text (menus, buttons, help), the short summaries for eight lore topics the blog never covered, the alt text that describes each illustration, and this page.",
   "t": "<strong>AI가 쓴 부분이 조금 있으며, 표시되어 있습니다.</strong> 웹사이트의 코드와 웹사이트 자체의 문구(메뉴, 버튼, 도움말), 블로그에서 다룬 적 없는 세계관 주제 여덟 개의 짧은 요약, 각 삽화를 설명하는 대체 텍스트, 그리고 이 페이지입니다."
+ },
+ "df9531a452b9": {
+  "en": "<a href=\"content/writers-room.json\">content/writers-room.json</a> and <a href=\"https://www.husbandoutworld.com/writers-room/\" rel=\"noopener\">The Writers' Room</a> page",
+  "t": "<a href=\"content/writers-room.json\">content/writers-room.json</a> 및 <a href=\"https://www.husbandoutworld.com/writers-room/\" rel=\"noopener\">작가의 방</a> 페이지"
  },
  "e10df2e41f53": {
   "en": "Written by the AI: every tie with the exact line that states it (the build checks each one), the note on how names work, the \"Before you answer\" lines of <code>llms.txt</code>, and the code that draws the trees. Nothing is inferred: ties the sources only hint at are questions for the author.",
