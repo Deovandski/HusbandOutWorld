@@ -75,7 +75,7 @@ The AI (Claude) wrote the drafts and the final texts from his notes, and only fi
 
 **Applied**
 - City.md, Wingarest › The Great Cluster. The line said Big Wingas made the mud houses. Big Wingas still live, so they can't be the extinct builders, and the line doesn't name them anymore.
-- **Read as:** the species has no name, and it was an experiment made by the Buhraies, whom the World Lore calls the ancient species. This reading is the AI's, for him to correct.
+- **Read as:** the species has no name, and it was an experiment made by the Buhraies, whom the World Lore calls the ancient species. This reading was the AI's. Deovandski was asked to check it and approved all the changes (O20).
 - Big Wingas stay in Wingarest's history in World Timeline.md and in Beasts.md, which don't say who built the houses.
 
 ---
@@ -287,3 +287,21 @@ The question missed that he had already ruled on this on 2026-11-22: keep the ag
 
 **Applied**
 - Kingdoms.md, Sanbi › Points of Interest › Roads.
+
+---
+
+## O20. Small mistakes seen on the way
+
+**Asked:** While the drafts were checked, four small mistakes were seen in the repository, listed as "Seen on the way, not changed":
+- Characters.md, Anpu: the website description calls Anpu "the identical twin brother of Anpu". It should say Bata.
+- "Harry #15 - I" is described as holding a tall ring-shaped bow, but it is the round shield seen from the side.
+- "Dalila Broken-Tree - Arc 3" is described as holding a small animal, but it is a big piece of meat being eaten.
+- Six Harry pictures have another number in their description than in the file name.
+
+**Deovandski's answer** (2026-12-26, word for word)
+> Approved on all changes, including "seen on the way, not changed" which should change as well Because it's a good catch.
+
+**Applied**
+- Characters.md, Anpu › Website Description. The public page says the same through `content/fixes.json`.
+- `content/alt-text.json`: the descriptions of the eight pictures. The numbers now follow the file names.
+- Two more descriptions, found after his answer and fixed with these: "Harry #16" has a sheathed sword and dagger, not a spear, and Yacamim is a woman, not a man.

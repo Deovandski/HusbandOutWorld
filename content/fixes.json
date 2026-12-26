@@ -387,6 +387,11 @@
   ],
   "Legacy/Public/characters.md": [
     {
+      "find": "Anpu (995 A.G. Moacir 30th) is the identical twin brother of Anpu.",
+      "replace": "Anpu (995 A.G. Moacir 30th) is the identical twin brother of Bata.",
+      "why": "Typo: Anpu's twin is Bata, as Bata's own description says (approved by the author, World Lore Q&A › Old Notes, O20)."
+    },
+    {
       "find": "1004 A.G. Asa 64th",
       "replace": "993 A.G. Asa 64th",
       "why": "Akemi's birthday moved so she had Magi at 26 (the author's decision, issue #103, Characters Q&A CH3), made official."
