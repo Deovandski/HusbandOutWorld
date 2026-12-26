@@ -133,12 +133,13 @@
    {"sheet": [
     ["Sources", "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, factions and danger), <code translate=\"no\">content/zones.json</code> (every border), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"],
     ["Pictures", "The author's World Map, never edited: the layers are drawn over it"],
-    ["Code", "<code translate=\"no\">tools/world_map.py</code>, <code translate=\"no\">tools/zones.py</code>, <code translate=\"no\">site/js/layer-map.js</code>, <code translate=\"no\">site/css/layer-map.css</code>"],
+    ["Code", "<code translate=\"no\">tools/world_map.py</code>, <code translate=\"no\">tools/zones.py</code>, <code translate=\"no\">tools/gates.py</code>, <code translate=\"no\">site/js/layer-map.js</code>, <code translate=\"no\">site/css/layer-map.css</code>"],
     ["Publishes", "<code translate=\"no\">/data/world-map.html</code>, <code translate=\"no\">/data/world-map.json</code>, <code translate=\"no\">/data/zones.json</code>, <code translate=\"no\">/data/water-regions.json</code>, <code translate=\"no\">/data/habitats.json</code>"],
     ["Saves", "Your layers (which are on, their order and how see-through), in this browser only"]
    ]},
    {"p": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule."},
-   {"p": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games."}
+   {"p": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games."},
+   {"p": "A road ends at a gate of the city, and a boat at a dock, where the city's own streets begin. The gates are drawn in Vraki Atlas and arrive with the city views. Villages that no main road reaches have a small road: it has a length but no circles, so it costs no days."}
   ]},
   {"id": "city-views", "title": "City views for the games", "body": [
    {"chart": {"title": "From the author's layout to the games", "steps": [

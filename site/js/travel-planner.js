@@ -547,24 +547,40 @@
       var pa = g.nodeXY[a], pb = g.nodeXY[b];
       return Math.hypot(pa.x - pb.x, pa.y - pb.y) <= PASS_BY;
     }
+    // is this end of the trip the node itself (a town with roads), rather than a spot in or near it?
+    function isNode(end, node) { return !!end.place && node === 'p:' + end.place.id; }
+    // the lane's points at a node. A road ends at a city's gate, not at its marker ("gates" in the data, HusbandOutWorld's
+    // World Lore Q&A › World Map, M37), so the lane comes in by one gate and leaves by another. A town without gates,
+    // or a road without one, still goes to the marker.
+    function through(before, node, after) {
+      var p = g.nodeXY[node], town = node.slice(2), gates = g.data.gates || {}, missing = !before && !after;
+      function way(n) {
+        if (!n) return [];
+        var w = node.charAt(0) === 'p' && n.charAt(0) === 'c' && gates[town + '~' + n.slice(2)];
+        if (!w) missing = true;
+        return w || [];
+      }
+      // passing through, a gate right beside its circle (Forway's circle 111 is just inside the gate) would only make a kink
+      function near(n, w) { return before && after && w.length === 1 && Math.hypot(w[0][0] - g.nodeXY[n].x, w[0][1] - g.nodeXY[n].y) < 20 ? [] : w; }
+      var arrive = near(before, way(before)), leave = near(after, way(after)).slice().reverse();
+      return arrive.concat(missing ? [[p.x, p.y]] : [], leave);
+    }
     function draw(t) {
       undraw();
       var m = mapRoot();
       if (!m) return;
       var svg = m.querySelector('.layer-map__svg');
       if (!svg) return;
-      var pts = [[t.from.x, t.from.y]];
+      var pts = [];
       if (!t.path.direct) {
-        var f = g.nodeXY[t.path.first];
-        if (t.path.kmStart || !t.from.place || t.from.place.id !== (f && f.id)) pts.push([f.x, f.y]);
         var steps = t.path.steps.filter(function (s) { return g.nodeXY[s.node]; });
-        steps.forEach(function (s, i) {
-          var p = g.nodeXY[s.node];
-          if (passedBy(steps, i)) return;
-          pts.push([p.x, p.y]);
+        var nodes = [t.path.first].concat(steps.map(function (s) { return s.node; }));
+        if (!isNode(t.from, nodes[0])) pts.push([t.from.x, t.from.y]);
+        nodes.forEach(function (n, i) {
+          if (!i || !passedBy(steps, i - 1)) pts = pts.concat(through(nodes[i - 1], n, nodes[i + 1]));
         });
-        if (t.path.kmEnd) pts.push([t.to.x, t.to.y]);
-      } else pts.push([t.to.x, t.to.y]);
+        if (t.path.kmEnd || (t.to.place && t.to.place['in'] && !isNode(t.to, nodes[nodes.length - 1]))) pts.push([t.to.x, t.to.y]);
+      } else pts = [[t.from.x, t.from.y], [t.to.x, t.to.y]];
       pts = pts.filter(function (p, i) { return !i || p[0] !== pts[i - 1][0] || p[1] !== pts[i - 1][1]; });
       var d = 'M' + pts.map(function (p) { return p[0] + ' ' + p[1]; }).join('L');
       var grp = el('g', { 'class': 'travel-route' }, true);

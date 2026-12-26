@@ -64,6 +64,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M34 | What the cities look like: Aldemeri, Moody Castle, Blood, Gandew, Sundeath, One Way Camp, and Sweetlake's shore | Applied |
 | M35 | What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath | Applied, except the open question at its end |
 | M36 | The Half-Cruro guild's house in Tastyleaf | Applied; the X/Y are a first pass |
+| M37 | Where the world's roads meet a city's streets | Applied, with three villages still to place |
 
 ---
 
@@ -1131,3 +1132,29 @@ Still open:
 - The lore has the docks: *City.md › Tastyleaf › Tastyleaf Docking (#5)*.
 - `content/world-map.json`: Half-Cruros in Tastyleaf at (3327, 243), west of the docks, on the water that the boat from Cruro comes in by. The spot is the AI's first pass, his to move with the X/Y picker.
 - `City.md` › Tastyleaf › Guilds: a new entry. It has no number, since the map gives it none.
+
+---
+
+## M37. Where the world's roads meet a city's streets
+
+On the world map every road ran to a city's marker, and the streets of a city were drawn apart from it. He asked (2026-12-26) to have them joined:
+> Let's formalize a world road to city/kingdom internal roads. Also on Sanbi we need to tweak things to better map the actual roads.
+
+The AI worked out a proposal for every city on one page: 52 gates and docks, Sanbi's streets traced again from his tracking map, and small roads to the villages that no road reached. Four things in it were his to say, and three of them came with the AI's pick:
+
+1. Where are Sanbi West, Sanbi SouthWest and Sanbi SouthEast? (No pick: the World Lore names them, and no map shows them.)
+2. Does a road lead from the landing by Saltwater, circle 291, up to Sanbi's south gate? (The AI's pick: yes, and it isn't counted as a day.)
+3. Where does somebody from Forway board the boat to Triangle? (The AI's pick: at circle 123, by the south-east gate.)
+4. Do the small roads take a traveller days? (The AI's pick: not until he rules how many.)
+
+**Deovandski's answer** (2026-12-26, word for word)
+> Definitely in the right direction! Approved
+
+He approved the page as a whole, so 2 to 4 follow the AI's picks. Question 1 is still open.
+
+**Applied**
+- A road ends at a gate of the city and a boat at a dock, not at its marker. Roads that arrive together share a gate. A village has none: it is one dot. Wingas don't use them.
+- Circles, days and fares are the same as before.
+- The gates are drawn in Vraki Atlas (`gates` in its layouts) and come here with the city views. The Interactive World Map shows them in "City gates", and the travel planner's lane goes through them.
+- `content/world-map.json`, `small_roads`: 91 ways to the places that no road reached, in "Small roads to villages". The three to Sanbi East, Dead Fish and Green Sea are in the World Lore. The other 88 are the AI's first pass, worked out over the painted ground, his to change.
+- Nothing in the World Lore docs changed.

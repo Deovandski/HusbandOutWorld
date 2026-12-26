@@ -143,8 +143,18 @@
 .layer-map.hide-roads [data-layer="roads"], .layer-map.hide-names [data-layer="names"], .layer-map.hide-places [data-layer="places"],
 .layer-map.hide-water [data-layer="water"], .layer-map.hide-economy [data-layer="economy"], .layer-map.hide-measures [data-layer="measures"],
 .layer-map.hide-unnamed [data-layer="unnamed"], .layer-map.hide-water [data-needs="water"], .layer-map.hide-exits [data-layer="exits"],
+.layer-map.hide-gates [data-layer="gates"], .layer-map.hide-small-roads [data-layer="small-roads"],
 .layer-map.hide-factions [data-layer="factions"], .layer-map.hide-danger [data-layer="danger"],
 .layer-map.hide-factions [data-needs="factions"], .layer-map.hide-danger [data-needs="danger"] { display: none; }
+
+/* the roads' ends at a city, and the small roads to the villages: only to look at, so a press goes through them */
+.layer-map__gate-road, .layer-map__small-road { fill: none; stroke: var(--layer-map-road, #14181f); stroke-width: 5; stroke-linejoin: round; stroke-linecap: round;
+  paint-order: stroke; pointer-events: none; }
+.layer-map__gate-road--dock, .layer-map__small-road--boat { stroke: var(--layer-map-boat, #1b2f8f); }
+.layer-map__small-road { stroke-dasharray: .1 9; stroke: var(--layer-map-small-road, #fff6c8); }
+.layer-map__small-road--boat { stroke: var(--layer-map-small-boat, #bfe3ff); }
+.layer-map__gate { fill: #fff; stroke: #14181f; stroke-width: 4; pointer-events: none; }
+.layer-map__gate--dock { fill: #bfe3ff; }
 
 .layer-map__circle { stroke: #111; stroke-width: 4; opacity: .9; cursor: pointer; }
 .layer-map__circle:hover, .layer-map__circle.is-selected { stroke: #fff; stroke-width: 7; opacity: 1; }

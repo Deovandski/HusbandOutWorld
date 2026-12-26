@@ -23,6 +23,8 @@ import json
 import math
 import os
 
+import gates
+
 from world_map import esc
 
 WORDS = {
@@ -230,13 +232,15 @@ def published(rules, data, levels, stretches):
         'Published by the build (tools/travel.py) from content/travel.json and content/world-map.json. "map": the size of the '
         'map in pixels and its scale. "places", "circles", "routes" and "lanes" are the map file\'s, cut to what the planner '
         'needs: a circle\'s "water" marks a circle travelled by boat: "sea" (deep blue), "lake" (teal, a lake or a river) or "swamp" (deep green, the Cruro swamps); "d" is [bandits, nature, Hash band] (0 for '
-        'none); a route\'s "main" marks a main road, and its "private_only" (a lane\'s too) one with no Shared Boat or Shared Wagon. "road_inns" are the road inns the World Lore names, by their nearest circle.']}
+        'none); a route\'s "main" marks a main road, and its "private_only" (a lane\'s too) one with no Shared Boat or Shared Wagon. "road_inns" are the road inns the World Lore names, by their nearest circle. "gates" is where a road ends at a city, by the '
+        'stretch\'s id in /data/paths.json: its points from the last circle to the gate. Only for drawing: nothing is counted on it.']}
     out.update({k: v for k, v in rules.items() if k != '_about'})
     out['map'] = {'w': data['size'][0], 'h': data['size'][1], 'km_per_px': (data.get('scale') or {}).get('km_per_px', 1.5)}
     out['places'] = places
     out['circles'] = circles
     out['routes'] = routes
     out['lanes'] = lanes
+    out['gates'] = gates.by_stretch(gates.read())
     out['road_inns'] = road_inns(data, on_road)
     out['levels'] = {str(lv['n']): lv['title'] for lv in (data.get('danger') or {}).get('levels', [])}
     return out
