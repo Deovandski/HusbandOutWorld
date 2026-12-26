@@ -17,7 +17,7 @@ The rule, for a port (Vraki Atlas has one, src/atlas/winga.ts; "examples" and "n
    it follows the roads and the lanes along the coast (T15). It never flies over a circle in "open_ocean", which are
    the ones farther than "shore_km" from land, nor over one in "avoids", and it takes no road that ends in a place in
    "goes_round". The desert roads are the ones the Sunpathing Towers stand on, so they are open.
-   Where there is no road it flies straight: "flights" are its own ways, from a place or a circle to another (T16). One
+   Where there is no road it flies straight: "flights" are its own ways, from a place, a rest stop or a circle to another (T16 and T18). One
    counts as if it had a road circle every "flight_px" of the map: cut it into that many even pieces (rounded, at least
    one), and each point between two pieces is one.
    The way is the one with the fewest circles, and the shorter one on the map when two have as many. Where two roads share
@@ -46,6 +46,7 @@ class Post:
         self.near = {}    # a town or a circle -> the ones next to it, for whoever travels
         self.flown = {}   # the same, where Wingas fly
         self.at = {x['id']: (x['x'], x['y']) for x in data['places'] + data['unnamed'] + data['circles']}
+        self.at.update((s['id'], (s['x'], s['y'])) for s in rule['rest_stops'] if 'x' in s)   # the ones that aren't on the map
         lanes = {f'{l["from"]}~{l["to"]}' for l in data['lanes'] if l.get('to')}   # past the map's edge
         for s in stretches:
             if s['on'] != 'air' and not set(s['roads']) <= lanes:
@@ -205,7 +206,7 @@ def published(rule, data, stretches):
             '"embassies" are the towns Winga mail flies between, by the ids of /data/world-map.json: the ones with an embassy, and Hifuna, whose letters go to One Way Camp ("outposts" in the rule). "days" holds the days one way: days[i][j] is from embassies[i] to embassies[j]. Zero is the same town. An answer flies back, so it takes twice as long; in the same town it takes "same_town_answer_days".',
             '"nearest" is the town whose embassy keeps the letters of every other city and village. Somebody has to go there to pick one up, or to send one. A landmark is in its city.',
             '"ways" are the road circles a Winga flies over, for drawing it on the map: ways[i][j - i - 1] is from embassies[i] to embassies[j], for every j after i. The other way round it is the same list backwards. A number is a road circle, and [x, y] is a spot on the map where a Winga flies straight with no road under it. Each counts as one circle.',
-            '"rest_stops" are where Wingas rest: "x" and "y" on the map, and "by", the circles or places of the way it is for. "kind" is "village", "inn", "lighthouse" ("of" is its village), "tower", or "winga-rest" for a small one that stands by itself.',
+            '"rest_stops" are where Wingas rest: "x" and "y" on the map, and "by", the circles or places of the way it is for. "kind" is "village", "inn", "lighthouse" ("of" is its village), "tower", "landmark" (with its "name"), or "winga-rest" for a small one that stands by itself.',
         ],
         'rule': post.rule,
         'embassies': towns,

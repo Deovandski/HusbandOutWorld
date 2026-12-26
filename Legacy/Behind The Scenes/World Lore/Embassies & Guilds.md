@@ -158,7 +158,9 @@
     * They do not travel over the open ocean or the open desert. In the desert, the Sunpathing Towers guide them. (See World Lore Q&A › Travel, T15.)  
     * Some ways are the Wingas' own. They fly straight between Old Fuhrair and the road from Forway to Flatland, and from Old Fuhrair to Broken Tip and to Flatland, not up the mountain road. (See World Lore Q&A › Travel, T16.)  
     * Between Triangle and Otherside they fly over land, resting at Sandwich. (See World Lore Q&A › Travel, T16.)  
-    * No Winga flies through Cruro. (See World Lore Q&A › Travel, T16.)  
+    * Letters to Tastyleaf fly from Wingarest, with two rest stops on the way: the Great Cluster, and one tribe in Cruro. No Winga takes the coast there. (See World Lore Q&A › Travel, T18.)  
+    * That tribe has a close connection with the Half-Cruro guild, and it is their job to maintain the Winga rest stop, in order to connect to Tastyleaf. (See World Lore Q&A › Travel, T18.)  
+    * Between Endlessfog and Otherside they take a more direct route, with a stop by the lighthouse on the way, Foggy Point's. (See World Lore Q&A › Travel, T18.)  
     * One Way Camp in Hifuna is the exception to the embassies: it is a special outpost of Forway, and Wingas fly between it and Wingarest, so the camp can send and receive messages. (See World Lore Q&A › Travel, T16.)  
     * Storms and snow can hold a Winga up: each one costs a letter a day. (See World Lore Q&A › Travel, Q21.)  
   * Winga mail template  

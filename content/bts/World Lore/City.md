@@ -752,7 +752,7 @@ Mostly humans, some Darfaries, and some adventurers who settled here for Winga h
 
 #### Points of interest
 
-- **The Great Cluster:** a mountain with several clusters of mud houses. A human could fit in the holes, which shows how big the builders were, and the claw marks still there show how fearsome the species was. Whatever it was, it has gone completely extinct, and only remains of it exist: it was an experiment from the ancient species, the Buhraies. The cluster is now mostly home to Wingas. What was once a royal or leader's house, the biggest mud house of all, now stands empty.
+- **The Great Cluster:** a mountain with several clusters of mud houses. A human could fit in the holes, which shows how big the builders were, and the claw marks still there show how fearsome the species was. Whatever it was, it has gone completely extinct, and only remains of it exist: it was an experiment from the ancient species, the Buhraies. The cluster is now mostly home to Wingas. Wingas with mail rest here on the way between Wingarest and Tastyleaf. What was once a royal or leader's house, the biggest mud house of all, now stands empty.
 
   ![][image50]
 
