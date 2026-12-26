@@ -37,6 +37,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T11 | The Half-Cruro guild's boats | Ruled (2026-12-26); applied |
 | T12 | No shared travel to Hifuna, or through it | Ruled (2026-12-26); applied |
 | T13 | How long Winga mail takes | Ruled (the game, #680; every game, 2026-12-26); applied |
+| T14 | Fares are updated about every 100 years | Ruled (2026-12-26); applied from Prices, P2 |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -349,6 +350,12 @@ The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's tw
 **A line it corrects** (*Embassies & Guilds.md*, storing money with Forway): it said "Money taken out is ready at that embassy about two days later" (P10, 2026-12-10). A crosscheck flies to Forway and back, so it is now "once a Winga has flown to Forway and back to check it, about 6 days in Sanbi".
 
 The rule is `content/travel.json` › `winga_mail`, and the build publishes the days between every two embassies, and the nearest embassy of every other place, as `/data/winga-mail.json`. What a letter says, and what comes of it, is each game's own.
+
+---
+
+## T14. Fares are updated about every 100 years
+
+Deovandski ruled on 2026-12-26 that what the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years. His words, and how prices work in general, are in [Prices.md](Prices.md) (P2). The fares of T1 are the ones of the 1000s A.G., and no number changed.
 
 ---
 
