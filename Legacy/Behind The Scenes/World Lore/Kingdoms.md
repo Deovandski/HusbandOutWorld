@@ -653,7 +653,10 @@
 
 * ![][image42]Roads  
   * They mastered the construction of two to three-story buildings, but due to the evolving techniques, some buildings are not quite the same. Also, there has never been any sort of restriction on building size/type/architecture.  
-  * Most building interiors are white because lime is cheap to acquire from Cruro.
+  * Most building interiors are white because lime is cheap to acquire from Cruro.  
+  * From the outside, houses are boxy, mostly stone and white, with orange or blue roofs. Close to the castle they are glued to each other. (See World Lore Q&A › Old Notes, O19.)  
+  * ![](Pictures/One%20Room%20Home%202020.png)  
+    * Draft sketch of a one-room home, 2020. (See World Lore Q&A › Old Notes, O10.)
 
   * ### **Sanbi’s Castle**
 
@@ -685,6 +688,10 @@
 
   **![][image47]**
 
+  ![](Pictures/Sanbi%20Castle%203D%20Model.jpg)
+
+  * An early 3D model of the castle. The towers and houses may differ from the settled plan. (See World Lore Q&A › Old Notes, O9.)
+
   * ### **Sanbi’s Castle Towers**
 
     * 5 Floor tall (5th floor is the triangle top.)  
@@ -696,7 +703,9 @@
       * Eori’s room \- 3rd floor.  
     * East: Guest bedrooms \+ Storage. Main Floor is a well-decorated living room of sorts, with toys, games, couches, scribbled-on boards with children's paintings, etc.  
       * Also called the Southeast tower (Vol 1), where Harry stays. (See World Lore Q&A › Lore Consistency, #304.)  
-    * ![][image48]
+    * ![][image48]  
+    * ![](Pictures/Tower%20Lab%202020.png)  
+      * Draft sketch of the tower lab, 2020. (See World Lore Q&A › Old Notes, O10.)
 
   * ### **Sanbi’s Fountain**
 

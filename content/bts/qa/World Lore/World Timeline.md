@@ -91,3 +91,7 @@ See T1 to T4.
 The Buhraies heading "Naked Bruntos Time (~2,100 B.G. - ~855 B.C.)" was a typo for B.G. Asked whether to fix it on the website only or in the doc itself, the author answered: "yes. Fix on both." The heading in `Legacy/Behind The Scenes/World Lore/World Timeline.md` now reads "~855 B.G.", and the website follows it.
 
 The Humans line "In 570 A. D., the Kingdom of Tolerideme was winning the war against Sanbi…" was a typo for A.G. too. Asked on 2026-12-10 whether it is A.G. and whether to correct the doc as with "B.C.", the author answered: "Yes." The line in the doc now reads "In 570 A.G.".
+
+## The guard post at Bahyum (2026-12-26)
+
+From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Old Notes.md` (O6 and O7): the Naked Bruntos' guard post at ~855 B.G., with two legends about the siege. The same lines are in the raw notes, with their pointers.

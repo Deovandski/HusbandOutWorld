@@ -361,9 +361,14 @@ Sanbi names are often the most unique, and unlike in other kingdoms, you can cha
 
 #### Points of interest
 
-They mastered building two- and three-story buildings, but techniques kept evolving, so not all buildings are quite the same, and there's never been any restriction on building size, type or architecture. Most interiors are white, since lime from Cruro is cheap. The roads:
+They mastered building two- and three-story buildings, but techniques kept evolving, so not all buildings are quite the same, and there's never been any restriction on building size, type or architecture. Most interiors are white, since lime from Cruro is cheap. From the outside, houses are boxy, mostly stone and white, with orange or blue roofs. Close to the castle they are glued to each other. The roads:
 
 ![][image42]
+
+![](Pictures/One%20Room%20Home%202020.png)
+
+*Draft sketch of a one-room home, 2020.*
+
 - **Fish Gut Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). Out in Fish Gut Triage. All kinds of people sleep there, usually poor.
 - **Lime White Hotel:** a place to sleep at aquamarine level (a fancier hotel). Owned by locals. Nothing sets it apart: it is so bland that people often struggle to find it.
 - **The Biggest Catch:** a place to sleep at sapphire level. A block away from Sanbi's Fountain. Anyone can stay if they have the balls.
@@ -382,6 +387,10 @@ Eiri's office:
 
 ![][image47]
 
+![](Pictures/Sanbi%20Castle%203D%20Model.jpg)
+
+*An early 3D model of the castle. The towers and houses may differ from the settled plan.*
+
 **Sanbi's Castle Towers:** five floors tall (the fifth is the triangular top). All three stand inside the castle grounds, in a row along the castle's south side.
 
 - **West** (also called the Southwest tower): the Soul Energy department's living quarters, offices and testing sites.
@@ -389,6 +398,10 @@ Eiri's office:
 - **East** (also called the Southeast tower, where Harry stays): guest bedrooms and storage. The main floor is a well-decorated living room of sorts, with toys, games, couches and boards scribbled with children's paintings.
 
 ![][image48]
+
+![](Pictures/Tower%20Lab%202020.png)
+
+*Draft sketch of the tower lab, 2020.*
 
 **Sanbi's Fountain:** by the castle's only exit, with a figure of the biggest Sanbi fish caught to date in its center.
 

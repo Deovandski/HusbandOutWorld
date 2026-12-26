@@ -5,7 +5,7 @@ status: questions asked 2026-11-21 (see content/bts/qa/World Lore/Land.md)
 
 # Aldemeri
 
-Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. The ruins are scattered all over, and the horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. It used to be one of the largest livestock and farming areas around, but the land overtook what was left.
+Not much is left since the fall of Aldemeri. Some bandits and Cruros live around these plains, alongside a few small villages that farm the fertile land; the bandits are folded under the Beer Balls. The ruins are scattered all over, and the horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. It used to be one of the largest livestock and farming areas around, but the land overtook what was left. Virtually all of its buildings were made from limestone, and crumbled into the pieces of stone lying on the ground.
 
 **Visual reference** (with some Japanese flair):
 
@@ -87,6 +87,14 @@ About 2,500 people do live there. Not sure what is worse: the frigid cold of Fuh
 
 Leftover experiments and the lack of people make it a strange land where Hash develops more. But those beasts don't really seem to leave the cold region, almost as if they're protective of something.
 
+#### Broken Road
+
+This road goes all the way up the mountain, to the Feast Hall. It is in complete disrepair, but it is impressive that it lasted this long.
+
+#### Feast Hall
+
+A massive hall at the end of the Broken Road, with several small balconies and a breathtaking view. It is completely in ruins and abandoned, though some people still live in it.
+
 #### No Door Lodge
 
 A place to sleep at pearl level (a hostel or cheap hotel). One of the old snow houses, entered by tunnel: several houses high up the mountain, with no doors, just holes for windows, and underground tunnels connecting everything. An ancient spot that is cozy to stay in. It's more like a landmark and place to sleep that people use on the way, like the spots on Everest all climbers know.
@@ -156,8 +164,8 @@ The Buhraies took earth from here to build up the Buhraies Plains, and made an u
 
 The Lishies' central city: a large city with lots of big buildings, some a few stories tall. Its central location made it the humans' target for attacking any other civilization; around 525 B.G., they provoked an all-out war between Ganyrami and Lishin, and Lishin fell. Being so central, it became a hub for travelers, then for armies, before it became Forway City.
 
-- **The Ancient Four-Story Tall Building:** the last four-story-tall Lishies building.
-- **The Ancient Plaza:** a small plaza surrounded by several buildings.
+- **The Ancient Four-Story Tall Building:** the last four-story-tall Lishies building. It stands northwest of Forway.
+- **The Ancient Plaza:** a small plaza surrounded by several buildings. It lies southwest of Forway.
 - **Fighting Pits:** a few fighting pits scattered around, some filled with water, others still usable to settle disputes the Lishin way.
 - **Lishin Ruins:** the leftovers of the Lishies' ancient cities, with barely anything left to see. Now just a landmark people use to find their way, usually wary of bandits hiding in there to pounce on travelers: mostly the Blue Wozens, with smaller factions too, Black Magina and the Bagarisa Brothers among them, and the PPs appear there too. There are villages in the ruins as well. Mostly ancient stuff spread around the lands around Forway; people see it on the way in and out.
 

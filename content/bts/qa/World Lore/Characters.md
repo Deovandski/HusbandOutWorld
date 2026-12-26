@@ -407,3 +407,7 @@ Perderhora's story names the faction that attacked the caravan as the PPs, with 
 ## Lore Consistency Q&A (2026-12-22, #533)
 
 The Horane farm: "the Triangle cult" became "the Triangle tradition", as #291 ruled for Triangle. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/533 - Lore sync.md`. Also changed in the raw notes.
+
+## What people look like, ages and weights (2026-12-26)
+
+From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Old Notes.md` (O14 to O17). An Appearance line for 71 characters, written from the drawings and the requests to the artists, and one for Ukim, whose raw notes already had it. The blank ages and 14 blank weights are filled in. Akemi (46), Nailah (35) and Naunet (60) are counted from the birthdays he moved on 2026-11-22 (CH3, CH9 and CH17 above). Ryo stays 60 and the twins 20 (CH5 and CH6 above, confirmed again). Dalila's table has a row per arc, so her age is a line under it, and Brandi has no table because his birthday line already says newborn. The same lines are in the raw notes, with their pointers.

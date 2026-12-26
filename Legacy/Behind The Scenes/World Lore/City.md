@@ -842,6 +842,7 @@
 
 * **Isekai History**  
   * See World Timeline.  
+  * About 4,000 people live in the ruins. (See World Lore Q&A › Old Notes, O2.)  
   * Since the fall of Ganyrami, some humans have chosen to make the ruins their new home.  Some bandits also live in the refuge, but they seem to live symbiotically with the locals. This made Forway interested in placing an embassy for the sake of changing this vibe, but it was, and still is, pretty tough to do so.  
   * Ganyrami's bandits are folded under the Beer Balls. (See World Lore Q&A › Factions and Danger Types, F8.)  
 * **Royalty/Politics**  
@@ -891,6 +892,7 @@
   * ### **Central Hut**
 
     * One of the biggest Lishies huts ever seen. Stood the test of time, and somehow survived the fall of Ganyrami (mostly because the human who conquered it decided to take the throne for himself.)  
+    * The fire used to be a massive beacon that signaled safe passage to ships. Forway's lighthouses handle that job now, so people basically keep the fire going out of tradition. (See World Lore Q&A › Old Notes, O1.)  
     * There’s no leader, but people sort between themselves to keep the fire in the hut lit, and someone there to act as leader, as Forway demanded someone to respond on behalf of the city. The leader basically is whoever feels like keeping up the fire. The catch is that Forway requires a person's badge, but they always say they don’t have one. It infuriates Forway representatives, but they don’t want to overstep their boundaries and cause civil unrest.
 
   * ### **Buna’s Fishery**
@@ -1530,7 +1532,8 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
 
   * ### **The Great Cluster**
 
-    * A mountain with several clusters of mud houses created by Big Wingas. A human could fit in the holes, which shows they were big, and the claw marks that still exist show how fearsome such a species was.   
+    * A mountain with several clusters of mud houses. A human could fit in the holes, which shows the builders were big, and the claw marks that still exist show how fearsome such a species was. (See World Lore Q&A › Old Notes, O5.)  
+    * Whatever that species was, it has gone completely extinct, and only remains of it exist. It was an experiment from the ancient species, Buhraies. (See World Lore Q&A › Old Notes, O5.)  
     * It is now mostly inhabited by Wingas.  
     * What was once a royalty- or leader-type house now lies empty. It is the biggest mud housing accommodation compared to other mud houses.  
     * ![][image50]

@@ -132,3 +132,7 @@ Which village is in which group, and both Carbeylands in both, from the author's
 ## Sanbi Castle's rooms (2026-12-25, M35)
 
 From the author's description saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): the six doors, the windows and the chimney, the three sections, and the rooms of both floors. "There's a bathroom somewhere on the first floor" is covered by the new sentence. The drinking parlor is in the southeast corner, as in Vol 2 and the sketch: he first said west, was asked to choose, and confirmed southeast (the same entry has it all); its bar, alcohol cabinet and door to the atrium are from Vol 2, Chapter I. The same lines are in the raw notes, with their pointers.
+
+## Sanbi's houses and three old pictures (2026-12-26)
+
+From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Old Notes.md` (O9, O10 and O19): what houses look like from the outside, the early 3D model of the castle, and the 2020 sketches of the tower lab and a one-room home, each marked as early or a draft. Their alt text is in `content/alt-text.json`. The same lines are in the raw notes, with their pointers.

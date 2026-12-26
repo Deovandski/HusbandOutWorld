@@ -5,7 +5,8 @@
   * There are villages and bandits within the Aldemeri ruins, about 6,200 people in all. Aldemeri is bigger than the Lishin Ruins around Forway, and is just ruins. (See World Lore Q&A › World Map, M32.)  
   * Aldemeri's bandits are folded under the Beer Balls. (See World Lore Q&A › Factions and Danger Types, F8.)  
   * The ruins are scattered all over, with some small houses. The horizontal cuts in the terrain with water are an old, leftover irrigation system that is still used to this day. (See World Lore Q&A › World Map, M34.)  
-  * Previously, it was one of the largest livestocks, and farms around, but the land overtook what was left.
+  * Previously, it was one of the largest livestocks, and farms around, but the land overtook what was left.  
+  * Virtually all of its buildings were made from limestone, and crumbled into the pieces of stone lying on the ground. (See World Lore Q&A › Old Notes, O4.)
 
 * ## **Points Of Interests**
 
@@ -129,6 +130,16 @@
 
 * ## **Points Of Interests**
 
+  * ### Broken Road
+
+    * This road that goes all the way up the mountain is in complete disrepair, but it is impressive that it lasted this long. (See World Lore Q&A › Old Notes, O3.)  
+    * It leads to the Feast Hall. (See World Lore Q&A › Old Notes, O3.)
+
+  * ### Feast Hall
+
+    * A massive hall at the end of the Broken Road, with several small balconies and a breathtaking view. (See World Lore Q&A › Old Notes, O3.)  
+    * It is completely in ruins and abandoned, though some people still live in it. (See World Lore Q&A › Old Notes, O3.)
+
   * ### No Door Lodge
 
     * A place to sleep at pearl level (a hostel or cheap hotel).  
@@ -227,11 +238,13 @@
 
   * ### The Ancient Four-Story Tall Building
 
-    * The last four-story-tall building from Lishies
+    * The last four-story-tall building from Lishies  
+    * It stands northwest of Forway. (See World Lore Q&A › Old Notes, O4.)
 
   * ### The Ancient Plaza
 
-    * A small plaza with several buildings around it.
+    * A small plaza with several buildings around it.  
+    * It lies southwest of Forway. (See World Lore Q&A › Old Notes, O4.)
 
   * ### Fighting Pits
 

@@ -415,6 +415,10 @@ With no predators, this worm grew large and specialized in burrowing and eating 
 
   ![][image18]
 
+  ![](../Illustrations/Natural%20and%20Crafted%20Resources/Nari%20Stone%203D%20Print/Nari%20Stone%20Models.webp)
+
+  A Nari stone to print in 3D: the base with Vraki text, the base without it, and the diamond. [The three files](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy/Behind%20The%20Scenes/Illustrations/Natural%20and%20Crafted%20Resources/Nari%20Stone%203D%20Print).
+
 # Bruntos
 
 Brought over by the Buhraies as summoning experiments, then soon left to their fate on what is now Endlessfog. As their population grew, so did their tribes and their wars, until a single Brunto led an army of conquest and united all the tribes under one leader, now honored by the Endlessfog statue (see Endlessfog). Killing them is prohibited by Endlessfog law, which doesn't apply in greater Forway, especially the Freeish Region.

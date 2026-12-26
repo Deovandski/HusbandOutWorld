@@ -177,7 +177,7 @@ A vine that only grows at higher altitudes, where it's slightly colder.
 
 # Gosutam
 
-A wild tree whose fruit, if opened carefully, has a great inside.
+A wild tree whose fruit, if opened carefully, has a great inside. The fruit is about 7 cm.
 
 - **Inspired by:** Mangosteen.
 - **Habitat:** ~0–1 km above sea level. Wild ones grow in the deeper forests and in people’s backyards.
@@ -205,7 +205,7 @@ A wild tree whose fruit, if opened carefully, has a great inside.
 
 # Yabuca
 
-A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas. A wild breed grows in the desert too: a tough shell and a sour taste, but tons of water inside.
+A wild fruit popular with adventurers, known for mutating in the wild into new variants. Its flavor is unlike anything else in this world, almost as if it didn't belong there. The Buhraies brought it to life with genetic engineering, and the main variety they made is the ancestor of Jonabuca, the modern graft that is now the most popular; the second is Wood Yabuca. Many species exist in the wild, and some fear it will eventually crowd out every fruit but Yabucas. A wild breed grows in the desert too: a tough shell and a sour taste, but tons of water inside. The fruit is about 11 cm.
 
 - **Inspired by:** Cosmic apples (the main variety).
 - **Habitat:** ~0–1 km above sea level. Some variety grows everywhere, but the Yabuca people want (the Yabuca variety, also called the traditional variety) is only found in the south, where it is farmed intensively in the Freeish Kingdom.
@@ -339,7 +339,7 @@ A huge tree in the large forests around the Freeish Kingdom and Blood City. Its 
 
 # Tenderthrough
 
-A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you. It tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production (see Economy › Comparative Advantage).
+A local fruit from the dense forests and both islands. Its ancient-species name was lost, so this one stuck, because it's tender and goes right through you. It tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production (see Economy › Comparative Advantage). The fruit is about 18 cm.
 
 - **Inspired by:** Papaya.
 - **Habitat:** On both islands, Endlessfog's and Triangle's, and in the coastal forests.
@@ -371,7 +371,7 @@ A local fruit from the dense forests and both islands. Its ancient-species name 
 
 # Lonllow
 
-Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog). As with Tenderthrough, it tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production.
+Brought over by the Buhraies while working on summoning, then tampered with through their soul interface and mixed with other species, until every mutation killed it. It came after Yabucas, but it didn't seem as successful: it's extremely finicky to grow on farmland, and fragile even in the wild. Maybe that's partly why the Buhraies created a special environment for it: the island of Endlessfog (see Endlessfog). As with Tenderthrough, it tastes far better on Endlessfog, so people pay extra for those, and an official comparative advantage is set for its mass production. The fruit is about 9 cm.
 
 - **Inspired by:** Banana, with a caramel flavor.
 - **Habitat:** Primarily Endlessfog.
@@ -398,7 +398,7 @@ Brought over by the Buhraies while working on summoning, then tampered with thro
 
 # Buzeta
 
-A mango-like fruit, about 9 cm and 150 g, 80% of it edible.
+A mango-like fruit, about 9 cm and 150 g, 80% of it edible. The tree grows to 16 m.
 
 - **Inspired by:** Mango Buceta.
 - **Habitat:** The forests in the south.

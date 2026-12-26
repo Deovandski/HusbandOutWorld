@@ -1012,6 +1012,8 @@
       * Upon use, the stone becomes diamond-like as the blue hue fades. Some chuck it in the ground as waste, but most people sell it in bulk for it to be melted into alternative glass that feels somewhat plasticky and is less translucent.  
     * **Visual Reference**  
       * ![][image18]  
+      * ![](../Illustrations/Natural%20and%20Crafted%20Resources/Nari%20Stone%203D%20Print/Nari%20Stone%20Models.webp)  
+        * A Nari stone to print in 3D: the base with Vraki text, the base without it, and the diamond. [The three files](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy/Behind%20The%20Scenes/Illustrations/Natural%20and%20Crafted%20Resources/Nari%20Stone%203D%20Print). (See World Lore Q&A › Old Notes, O13.)  
 * **Tastes Like**  
   * Metallic, earthy.  
 * **Alimentation**  
