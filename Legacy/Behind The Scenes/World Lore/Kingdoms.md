@@ -17,7 +17,10 @@
     * ![A metal container with a handleDescription automatically generated][image1]![A group of people on a streetDescription automatically generated][image2]  
   * **Two villages groups exist:**  
     * **Blood Group** lives in the outskirts. They rely on hunting more than farming.  
+      * Farplace, Treetop, Crossroads and Lishies Eater. (See World Lore Q&A › Freeish Villages, F1.)  
     * **Soil Group** lives in the middle. They rely more on farming and fishing.  
+      * Peaceful Life, Endland, The Mill, Big Gyut and Sweet Siguash. (See World Lore Q&A › Freeish Villages, F1.)  
+    * Both Carbeylands are part of both groups. (See World Lore Q&A › Freeish Villages, F2.)  
     * ![][image3]  
 * **Royalty/Politics**  
   * Follows a democratic approach. When a village leader dies, the city residents hold a mass vote to elect the next leader. Son/daughters of the current leader cannot be voted in. However, the implementation went a bit sideways as the voting on many villages for the last generations has been between the four most powerful (non-royalty related) guilds of each group  
@@ -160,6 +163,7 @@
 
     * The “Original” village, as some say, where Carbey was planted in mass.
     * Both farms keep the name: they fight over which one is really called Carbeyland, and neither side will bend the knee. (See World Lore Q&A › Lore Consistency, #308.)
+    * Part of both the Blood and Soil groups. The two Carbeylands fight so much between them, and are also very competitive with everybody else. It is, in a sense, a village of people with very strong will. Too strong, at times. (See World Lore Q&A › Freeish Villages, F2.)
 
   * ### **Farplace (\#3)**
 
@@ -196,6 +200,7 @@
   * ### **Carbeyland (\#11)**
 
     * The other “original” village where Carbey was planted in mass.
+    * Part of both the Blood and Soil groups too, with people of the same strong will. (See World Lore Q&A › Freeish Villages, F2.)
 
   * ### **Lishies Eater (\#12)**
 
@@ -655,7 +660,7 @@
     * 3 floor talls (1 floor is the roof)  
     * There are 6 doors, three on each long side of the castle. The shorter sides have windows as well, and the east side has a chimney. (See World Lore Q&A › World Map, M35.)  
     * The castle is basically divided into 3 sections, and the middle one is the stairs, which go up in a spiral-like manner. (See World Lore Q&A › World Map, M35.)  
-      * First floor: the east section is the kitchen, and the west section is storage. The drinking parlor and the bathrooms are on this floor too. (See World Lore Q&A › World Map, M35.)  
+      * First floor: the east section is the kitchen, and the west section is storage. The drinking parlor is in the southeast corner, and the bathrooms are on this floor too. (See World Lore Q&A › World Map, M35.)  
       * The drinking parlor is also a game room. It has a bar with an alcohol cabinet behind it, and a door to the atrium, where the stairs are. (Vol 2, Chapter I.) (See World Lore Q&A › World Map, M35.)  
       * Second floor: the east side is subdivided into 2, the monarchy's office and the king-maid's office. The west side is the dining room. (See World Lore Q&A › World Map, M35.)  
     * ![][image43]  

@@ -20,8 +20,10 @@ With the Prosperity Treaty, the decentralized villages became a kingdom in their
 
 There are two village groups:
 
-- **Blood Group:** lives on the outskirts and relies more on hunting than farming.
-- **Soil Group:** lives in the middle and relies more on farming and fishing.
+- **Blood Group:** lives on the outskirts and relies more on hunting than farming: Farplace, Treetop, Crossroads and Lishies Eater.
+- **Soil Group:** lives in the middle and relies more on farming and fishing: Peaceful Life, Endland, The Mill, Big Gyut and Sweet Siguash.
+
+Both Carbeylands are part of both groups.
 
 ![][image3]
 
@@ -102,7 +104,7 @@ Names in this democratic kingdom sound like Brazilian names, and influences from
 #### Points of interest
 
 - **Governor State (#1):** the main house, where the current elected leader lives. Not as big as a whole village, but the whole state covers about 13 km² (about 5 square miles) of a private island where all the elected kingdom personnel live and work.
-- **Carbeyland (#2):** the "original" village, some say, where Carbey was first planted en masse. The other Carbeyland (#11) says the same: both call themselves the original, the first true village that founded what is now Freeish, and they resent each other to this day. Both keep the name: they fight over which one is really Carbeyland, and neither side will bend the knee.
+- **Carbeyland (#2):** the "original" village, some say, where Carbey was first planted en masse. The other Carbeyland (#11) says the same: both call themselves the original, the first true village that founded what is now Freeish, and they resent each other to this day. Both keep the name: they fight over which one is really Carbeyland, and neither side will bend the knee. They're part of both the Blood and Soil groups, and very competitive with everybody else, too. In a sense, it's a village of people with very strong will. Too strong, at times.
 - **Farplace (#3):** it was, and still is, kind of far from everything.
 - **Treetop (#4):** named after the area's hunters, who often attack prey from the treetops.
 - **The Mill (#5):** the name stuck after it became the center of water-powered grain milling.
@@ -111,7 +113,7 @@ Names in this democratic kingdom sound like Brazilian names, and influences from
 - **Peaceful Life (#8):** in the middle of the other villages, so beasts rarely prey on it.
 - **Endland (#9):** named for being close to the water.
 - **Crossroads (#10):** the first village people fleeing Sanbi or Tolerideme would see, where they decided where to go next.
-- **Carbeyland (#11):** the other "original" village where Carbey was first planted en masse (see Carbeyland #2).
+- **Carbeyland (#11):** the other "original" village where Carbey was first planted en masse (see Carbeyland #2), also part of both groups, with people of the same strong will.
 - **Lishies Eater (#12):** the oldest village of the bunch, from around the fall of Ganyrami. Legend says the people here hunted down and ate every Lishie that survived the fall.
 - **Wrong Feet Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). Its owner was an old cruddy guy known in the village. His prices were determined by his mood, which was determined by which feet he woke up on.
 - **FoodShare Inn:** a place to sleep at amethyst level (average lodging). Run by the FoodShare community.
@@ -366,7 +368,7 @@ They mastered building two- and three-story buildings, but techniques kept evolv
 - **Lime White Hotel:** a place to sleep at aquamarine level (a fancier hotel). Owned by locals. Nothing sets it apart: it is so bland that people often struggle to find it.
 - **The Biggest Catch:** a place to sleep at sapphire level. A block away from Sanbi's Fountain. Anyone can stay if they have the balls.
 
-**Sanbi's Castle:** three floors tall (one is the roof), with six doors, three on each long side. The shorter sides have windows as well, and the east side has a chimney. The castle is divided into three sections, and the middle one is the stairs, which go up in a spiral-like manner. On the first floor, the kitchen is in the east section and storage in the west one, and the drinking parlor and the bathrooms are on this floor too. The parlor is also a game room, with a bar, an alcohol cabinet behind it, and a door to the atrium, where the stairs are. On the second floor, the east side is split in two, the monarchy's office and the king-maid's office, and the west side is the dining room. A castle with three towers, equally spaced in a row along its south side (Southwest, South and Southeast, as in Vol 1), all inside its walls. The only known way in or out is in front of Sanbi's Fountain, and the door only opens when the guards outside open it. Above the guards in the Monarchy Room there's a drawing of the world map. The Forway clerk assigned to sketch Sanbi Castle had too much to drink the night he stayed.
+**Sanbi's Castle:** three floors tall (one is the roof), with six doors, three on each long side. The shorter sides have windows as well, and the east side has a chimney. The castle is divided into three sections, and the middle one is the stairs, which go up in a spiral-like manner. On the first floor, the kitchen is in the east section and storage in the west one, the drinking parlor is in the southeast corner, and the bathrooms are on this floor too. The parlor is also a game room, with a bar, an alcohol cabinet behind it, and a door to the atrium, where the stairs are. On the second floor, the east side is split in two, the monarchy's office and the king-maid's office, and the west side is the dining room. A castle with three towers, equally spaced in a row along its south side (Southwest, South and Southeast, as in Vol 1), all inside its walls. The only known way in or out is in front of Sanbi's Fountain, and the door only opens when the guards outside open it. Above the guards in the Monarchy Room there's a drawing of the world map. The Forway clerk assigned to sketch Sanbi Castle had too much to drink the night he stayed.
 
 ![][image43]
 

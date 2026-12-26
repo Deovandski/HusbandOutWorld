@@ -1079,7 +1079,13 @@ Later the same day, asked where the castle's drinking parlor is:
 - `City.md` › Forway Palace: its lowest floors are the embassy, and there is no separate one.
 - Sundeath: nothing changed. `City.md` › Pathway already keeps non-citizens to the two holes that go through the mountain ("the castle" in answer 4 was read as the mountain).
 
-**His description next to the sketches and the novels.** The floor plan sketched in `Kingdoms.md` (image45), Vols 1 to 3 and their pictures agree with him on the doors, the balconies over them, the chimney, the stairs in the middle, storage and the bathrooms on the west side, the kitchen, the dining room, and the two offices. Still open:
-- **The drinking parlor.** His answer is the west side, by the storage. Two older sources say otherwise: Vol 2, Chapter I, subchapter 2 opens with "a familiar mix of a parlor and game room located on the southeast corner", and the sketch has its "Parlor" arrow on the right, the chimney's side. The pictures of the parlor (Vol 2, 1_2 and 1_4) show no direction. He was asked to choose between the two, so until he does, the World Lore line says only that it is on the first floor.
+**His description next to the sketches and the novels.** The floor plan sketched in `Kingdoms.md` (image45), Vols 1 to 3 and their pictures agree with him on the doors, the balconies over them, the chimney, the stairs in the middle, storage and the bathrooms on the west side, the kitchen, the dining room, and the two offices.
+
+**The drinking parlor: settled, the southeast corner of the first floor.** His first answer above was the west side, by the storage. Two older sources say otherwise: Vol 2, Chapter I, subchapter 2 opens with "a familiar mix of a parlor and game room located on the southeast corner", and the sketch has its "Parlor" arrow on the right, the chimney's side. Asked to choose between the two, he answered on 2026-12-25, in the Sinoi the Fisherman project:
+> Yes on the castle drinking parlor being in the southeast corner of the first floor
+
+`Kingdoms.md` says so now.
+
+Still open:
 - **Eiri's office.** The sketch of both floors marks Neferteri in the southeast half, which leaves the northeast half to the king-maid. The sketch of Eiri's office alone (image46) has its windows on the left and the bottom, so it only fits there turned upside down.
 - **What lifted the plains, and when.** `World Timeline.md` has the Buhraies raise the Buhraies Plains before ~5,215 B.G., and build Bahyum Castle only from ~1,500 B.G. He says the castle's depths are part of what lifts the area. The docs don't say how both fit: whether the part inside the earth is older than the castle on top of it, or was added later.
