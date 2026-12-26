@@ -475,6 +475,10 @@
   "en": "on the page, and again in the size you save",
   "t": "บนหน้าเว็บ และอีกครั้งในขนาดที่คุณบันทึก"
  },
+ "5ed710b09f71": {
+  "en": "Only adventurers, people getting banned and Forway guards go to Hifuna. So a shared trip from Forway to Tastyleaf goes by Sanbi and the ocean, even though it takes longer.",
+  "t": "มีแต่นักผจญภัย คนที่ถูกเนรเทศ และทหารยามฟอร์เวย์เท่านั้นที่ไปฮิฟูนา การเดินทางแบบรวมจากฟอร์เวย์ไปเทสตีลีฟจึงไปทางซันบีและมหาสมุทร แม้จะใช้เวลานานกว่า"
+ },
  "5f9b297bc73c": {
   "en": "The calendar",
   "t": "ปฏิทิน"
@@ -1170,6 +1174,10 @@
  "dc812752b758": {
   "en": "Movement",
   "t": "การเคลื่อนไหว"
+ },
+ "dca252b97323": {
+  "en": "Shared travel avoids Hifuna",
+  "t": "การเดินทางแบบรวมเลี่ยงฮิฟูนา"
  },
  "dcb1e81df656": {
   "en": "<code translate=\"no\">content/travel.json</code>, stated in the World Lore's Economy › Travel",
