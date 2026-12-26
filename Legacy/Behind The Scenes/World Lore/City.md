@@ -625,6 +625,7 @@
   * Forway style is gothic, like the Addams Family: e.g., metal bathtubs, black with red corners. Forway is also known for its bureaucracy. (See World Lore Q&A › Vol 4 Draft 2, Q19.)  
   * Rich people live in the city where a badge is required. Poor people live around where a badge is not required.  
   * The badge line is the middle one of Forway's three ring roads. (See World Lore Q&A › World Map, M32.)  
+  * Badges are checked at the badge line, in the outskirts of the city. Somebody who has no badge and wants one presents themselves at the badge check there, and the guards guide them to get it done. (See World Lore Q&A › World Map, M35.)  
 * **Royalty/Politics**  
   * The central command between all kingdoms and cities. Security is tightened to show the power of Forway leaders, especially when it comes time for the Prosperity Treaty \#6 meeting  
 * **Relationship/Threats**  
@@ -676,7 +677,7 @@
   * ### **Forway Palace**
 
     * Located at the city center.  
-    * Entrance to the palace requires a badge  
+    * The first floor is open to everybody, like the embassies'. There is no badge check at the palace's doors, because the badge line in the outskirts of the city already checks badges. (See World Lore Q&A › World Map, M35.)  
     * Lower Floors: Embassy.  
       * The palace's lowest floors are Forway's embassy: there is no separate embassy building. (See World Lore Q&A › World Map, M35.)  
     * Upper Floors: Restricted to Sapphire Adventurers & Kingdom/City officials.  
@@ -995,6 +996,7 @@
   * ### **Pathway**
 
     * Two massive holes that go from the entrance all the way close to the other end of the mountain. Non-citizens are only allowed access in these pathways. All roads leading from it are closed to non-citizens, as they are owned by local guilds.
+    * There are only these two main tunnels. (See World Lore Q&A › World Map, M35.)
 
   * ### **Trial Center (\#1)**
 

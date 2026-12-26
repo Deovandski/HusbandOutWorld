@@ -298,7 +298,7 @@ Mostly Wozefaries, with some Sorefaries, a few humans, and some humans from Sund
 
 # Forway
 
-A city bristling with research, academia and rich people. Forway's style is gothic, like the Addams Family (metal bathtubs, black with red corners), and it's also known for its bureaucracy. Rich people live inside the city, where a badge is required; poor people live around it, where no badge is needed.
+A city bristling with research, academia and rich people. Forway's style is gothic, like the Addams Family (metal bathtubs, black with red corners), and it's also known for its bureaucracy. Rich people live inside the city, where a badge is required; poor people live around it, where no badge is needed. Badges are checked at the badge line, in the outskirts of the city: somebody who has no badge and wants one presents themselves at the badge check there, and the guards guide them to get it done.
 
 #### Politics
 
@@ -331,7 +331,7 @@ Mixed, in people and beliefs, though money is becoming the religion. A big city:
 
 #### Points of interest
 
-- **Forway Palace:** also known as the Black Tower: the giant tower at the city center, where all business and administration flows through. People casually call it the Forway castle. Entering requires a badge. The lowest floors are Forway's embassy (there is no separate embassy building), the upper floors are restricted to Sapphire adventurers and kingdom and city officials, and underground is research and experimentation. They cross-check names against books and other people if they suspect someone.
+- **Forway Palace:** also known as the Black Tower: the giant tower at the city center, where all business and administration flows through. People casually call it the Forway castle. The first floor is open to everybody, like the embassies', and there is no badge check at the palace's doors, because the badge line in the outskirts of the city already checks badges. The lowest floors are Forway's embassy (there is no separate embassy building), the upper floors are restricted to Sapphire adventurers and kingdom and city officials, and underground is research and experimentation. They cross-check names against books and other people if they suspect someone.
 - **Forway and You:** the biggest journal, issued weekly on Freeday, with news, fashion and more.
 - **Emelia's Flowery Paradise:** Emelia's flower shop, one of Red Winga's proxy businesses (see Factions), in Forway's southwest district, with a bakery nearby.
 - **Broken Knuckle:** the tavern where Honati worked. It rents beds: a place to sleep at pearl level (a hostel or cheap hotel).
@@ -489,7 +489,7 @@ Statues of the land's beasts and fauna stand around, with eyes of pure Fost ston
 
 #### Points of interest
 
-- **Pathway:** two massive tunnels running from the entrance almost to the other end of the mountain. Non-citizens may only use these pathways; every road off them is closed to non-citizens, since local guilds own them.
+- **Pathway:** the city's only two main tunnels, both massive, running from the entrance almost to the other end of the mountain. Non-citizens may only use these pathways; every road off them is closed to non-citizens, since local guilds own them.
 - **Trial Center (#1):** people are often judged and executed in front of everyone, and their remains thrown into the desert.
 - **Pathway Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). Inside one of the two Pathway tunnels, closer to the entrance.
 - **Fost Eye Inn:** a place to sleep at amethyst level (average lodging). Its mud protectors are Saynas: mud figures with Fost stone eyes.
