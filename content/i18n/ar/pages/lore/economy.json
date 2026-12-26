@@ -207,6 +207,10 @@
   "en": "Sapphire",
   "t": "سافاير"
  },
+ "527cd8d4dd54": {
+  "en": "There is still a Shared Boat from Sanbi to Tastyleaf, but it goes through the ocean instead, which takes longer. From Sanbi, a traveller can pay for a Private Boat that goes through Cruro to Tastyleaf, because it is faster.",
+  "t": "ما زال هناك قارب مشترك من سانبي إلى تيستي ليف، لكنه يسلك المحيط بدلًا من ذلك، وهذا يستغرق وقتًا أطول. ومن سانبي يستطيع المسافر أن يدفع أجرة قارب خاص يمر بكرورو إلى تيستي ليف، لأنه أسرع."
+ },
  "5487e59e83cb": {
   "en": "A Private Wagon comes with an escort.",
   "t": "تأتي العربة الخاصة مع حراسة."
@@ -238,6 +242,10 @@
  "61f4d0a8544a": {
   "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
   "t": "تكلّف الليلة في نُزل من فئة بيرل 10 بيرل؛ والفئات الأفضل تكلّف أميثيست واحدة أو أكوامارين واحدة أو سافاير واحدة. وعلى الطريق يكلّف النُزل الأفضل 1.5 ضعف سعر المدينة."
+ },
+ "640030306ac0": {
+  "en": "A ride on the Half-Cruro guild's boat costs its friends 8 Pearls a circle, and its closest friends 5.",
+  "t": "تكلّف الرحلة على قارب نقابة هاف كرورو أصدقاءها 8 بيرل للدائرة، وأقرب أصدقائها 5."
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -367,6 +375,10 @@
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "كرة بيرل: قرص بلون الكريم الفاتح يشبه العملة بأذرع ذهبية ملتفة."
  },
+ "b0ce02003590": {
+  "en": "The Half-Cruro guild gives discounted private rides by boat to and from Cruro, to Sanbi and Tastyleaf, but only to those with a good reputation with the guild.",
+  "t": "تقدّم نقابة هاف كرورو رحلات خاصة بالقارب بسعر مخفّض من كرورو وإليها، نحو سانبي وتيستي ليف، لكن فقط لمن له سمعة طيبة لدى النقابة."
+ },
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "بيرل"
@@ -410,6 +422,10 @@
  "cfd2d2068e7f": {
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "الاقتصاد والوحدات · #HusbandOutWorld"
+ },
+ "d57836b3c64f": {
+  "en": "There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city.",
+  "t": "لا يوجد قارب مشترك في الطريق إلى ألديميري أو كرورو، بل القارب الخاص فقط. ألديميري خراب في الأساس، وكرورو بلا سفارة: فهي ليست مدينة رسميًا."
  },
  "dc7ecc031030": {
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
@@ -498,5 +514,9 @@
  "fb2d8283aad6": {
   "en": "A region has a comparative advantage when its members can carry out a particular economic activity more efficiently than another region's. The Distance Cost Tier (D.C.T, the cost of moving goods) must be accounted for before claiming one either way.",
   "t": "تملك منطقة ميزة نسبية حين يستطيع أهلها القيام بنشاط اقتصادي معين بكفاءة أعلى من أهل منطقة أخرى. يجب احتساب مستوى تكلفة المسافة (D.C.T، تكلفة نقل البضائع) قبل ادعاء ميزة في أي اتجاه."
+ },
+ "fd9cf8cf2c4d": {
+  "en": "There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro.",
+  "t": "ولا توجد عربة مشتركة إلى ألديميري أو كرورو أيضًا، ويحتاج الماشي إلى قارب خاص للوصول إلى كرورو."
  }
 }

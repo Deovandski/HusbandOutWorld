@@ -207,6 +207,10 @@
   "en": "Sapphire",
   "t": "सफ़ायर"
  },
+ "527cd8d4dd54": {
+  "en": "There is still a Shared Boat from Sanbi to Tastyleaf, but it goes through the ocean instead, which takes longer. From Sanbi, a traveller can pay for a Private Boat that goes through Cruro to Tastyleaf, because it is faster.",
+  "t": "सनबी से टेस्टीलीफ़ के लिए साझा नाव अब भी है, पर वह महासागर से होकर जाती है, जिसमें ज़्यादा समय लगता है। सनबी से मुसाफ़िर पैसे देकर ऐसी निजी नाव ले सकता है जो क्रूरो से होकर टेस्टीलीफ़ जाती है, क्योंकि वह तेज़ है।"
+ },
  "5487e59e83cb": {
   "en": "A Private Wagon comes with an escort.",
   "t": "निजी गाड़ी के साथ रक्षक दल आता है।"
@@ -238,6 +242,10 @@
  "61f4d0a8544a": {
   "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
   "t": "पर्ल दर्जे की सराय में एक रात के 10 पर्ल लगते हैं; बेहतर दर्जों में एक एमेथिस्ट, एक एक्वामरीन या एक सफ़ायर लगता है। सड़क पर बेहतर सराय का दाम शहर से 1.5 गुना होता है।"
+ },
+ "640030306ac0": {
+  "en": "A ride on the Half-Cruro guild's boat costs its friends 8 Pearls a circle, and its closest friends 5.",
+  "t": "हाफ़-क्रूरो गिल्ड की नाव की सवारी उसके दोस्तों को 8 पर्ल प्रति घेरा पड़ती है, और सबसे क़रीबी दोस्तों को 5।"
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -367,6 +375,10 @@
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "पर्ल गेंद: सर्पिल सुनहरी भुजाओं वाली एक हल्की क्रीम रंग की, सिक्के जैसी तश्तरी।"
  },
+ "b0ce02003590": {
+  "en": "The Half-Cruro guild gives discounted private rides by boat to and from Cruro, to Sanbi and Tastyleaf, but only to those with a good reputation with the guild.",
+  "t": "हाफ़-क्रूरो गिल्ड क्रूरो से सनबी और टेस्टीलीफ़ तक, आने-जाने दोनों के लिए, नाव की निजी सवारी छूट पर देती है, पर सिर्फ़ उन्हें जिनकी गिल्ड में अच्छी साख है।"
+ },
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "पर्ल"
@@ -410,6 +422,10 @@
  "cfd2d2068e7f": {
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "अर्थव्यवस्था और इकाइयाँ · #HusbandOutWorld"
+ },
+ "d57836b3c64f": {
+  "en": "There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city.",
+  "t": "अल्डेमेरी या क्रूरो के रास्ते पर कोई साझा नाव नहीं है, सिर्फ़ निजी नाव है। अल्डेमेरी असल में एक खंडहर है, और क्रूरो में कोई दूतावास नहीं है: वह आधिकारिक तौर पर शहर नहीं है।"
  },
  "dc7ecc031030": {
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
@@ -498,5 +514,9 @@
  "fb2d8283aad6": {
   "en": "A region has a comparative advantage when its members can carry out a particular economic activity more efficiently than another region's. The Distance Cost Tier (D.C.T, the cost of moving goods) must be accounted for before claiming one either way.",
   "t": "किसी इलाक़े को तुलनात्मक बढ़त तब मिलती है, जब उसके लोग कोई ख़ास आर्थिक काम किसी दूसरे इलाक़े के लोगों से ज़्यादा कुशलता से कर पाते हैं। किसी भी तरफ़ बढ़त का दावा करने से पहले दूरी के ख़र्च का स्तर (D.C.T, माल ढोने का ख़र्च) जोड़ना ज़रूरी है।"
+ },
+ "fd9cf8cf2c4d": {
+  "en": "There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro.",
+  "t": "अल्डेमेरी या क्रूरो के लिए साझा गाड़ी भी नहीं है, और पैदल चलने वाले को क्रूरो पहुँचने के लिए निजी नाव चाहिए।"
  }
 }

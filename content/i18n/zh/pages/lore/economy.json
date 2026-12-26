@@ -207,6 +207,10 @@
   "en": "Sapphire",
   "t": "萨菲尔"
  },
+ "527cd8d4dd54": {
+  "en": "There is still a Shared Boat from Sanbi to Tastyleaf, but it goes through the ocean instead, which takes longer. From Sanbi, a traveller can pay for a Private Boat that goes through Cruro to Tastyleaf, because it is faster.",
+  "t": "从桑比到泰斯蒂利夫仍有共享船，但它改走海上，花的时间更长。旅人可以在桑比付钱乘私人船，经克鲁罗到泰斯蒂利夫，因为这样更快。"
+ },
  "5487e59e83cb": {
   "en": "A Private Wagon comes with an escort.",
   "t": "私人马车带有护卫。"
@@ -238,6 +242,10 @@
  "61f4d0a8544a": {
   "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
   "t": "在珀尔档的旅馆住一晚要 10 珀尔；更好的档次要一枚阿米西斯特、一枚阿夸马林或一枚萨菲尔。在路上，较好的旅馆是城里价格的 1.5 倍。"
+ },
+ "640030306ac0": {
+  "en": "A ride on the Half-Cruro guild's boat costs its friends 8 Pearls a circle, and its closest friends 5.",
+  "t": "乘哈夫·克鲁罗公会的船，公会的朋友每个圆圈付 8 珀尔，最亲近的朋友付 5 珀尔。"
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -367,6 +375,10 @@
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "珀尔球：一个淡奶油色的硬币状圆盘，带有金色的旋涡状臂。"
  },
+ "b0ce02003590": {
+  "en": "The Half-Cruro guild gives discounted private rides by boat to and from Cruro, to Sanbi and Tastyleaf, but only to those with a good reputation with the guild.",
+  "t": "哈夫·克鲁罗公会提供打折的私人乘船服务，往返于克鲁罗与桑比、泰斯蒂利夫之间，但只给在公会里名声好的人。"
+ },
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "珀尔"
@@ -410,6 +422,10 @@
  "cfd2d2068e7f": {
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "经济与单位 · #HusbandOutWorld"
+ },
+ "d57836b3c64f": {
+  "en": "There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city.",
+  "t": "去阿尔德梅里或克鲁罗的路上没有共享船，只有私人船。阿尔德梅里基本上是一片废墟，而克鲁罗没有大使馆：它不是正式的城市。"
  },
  "dc7ecc031030": {
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
@@ -498,5 +514,9 @@
  "fb2d8283aad6": {
   "en": "A region has a comparative advantage when its members can carry out a particular economic activity more efficiently than another region's. The Distance Cost Tier (D.C.T, the cost of moving goods) must be accounted for before claiming one either way.",
   "t": "当一个地区的成员能比另一个地区更高效地开展某种经济活动时，这个地区就拥有比较优势。在主张任何一方拥有比较优势之前，必须先算上距离成本等级（D.C.T，运输货物的成本）。"
+ },
+ "fd9cf8cf2c4d": {
+  "en": "There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro.",
+  "t": "去阿尔德梅里或克鲁罗也没有共享马车，步行者要到克鲁罗需要乘私人船。"
  }
 }
