@@ -53,6 +53,9 @@ html.vraki .page-writers-room .content { font-family: "Vraki", var(--serif); }
 .page-writers-room .room blockquote, [dir="rtl"] .page-writers-room .room blockquote { margin: 1rem 0; padding: 0; border: 0; color: #ffb3cb; font-size: 1.18em; line-height: 1.4; font-weight: 500; }
 .room blockquote footer { font-size: .76em; font-weight: 400; color: var(--ink2); }
 
+.room__drawing { margin-top: 1rem !important; }
+.room__drawing img { display: block; max-width: 100%; height: auto; border-radius: 0; }
+
 /* the tries at volume 1: the same questions in every card, lined up across the row */
 .room .room__tries { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 1.6rem; margin: 1.1rem 0 1.4rem; padding: 0; list-style: none; counter-reset: try; }
 .room .room__tries li { display: grid; grid-row: span 9; grid-template-rows: subgrid; align-content: start; margin: 0; padding-top: .7rem; border-top: 3px solid #ffb3cb; counter-increment: try; }

@@ -6,6 +6,7 @@
   "A block is [\"h\", heading], [\"p\", paragraph], [\"turn\", label, what to do] or [\"quote\", words, where they're from].",
   "\"count\" › \"rows\" are the graph's measured backups: [date, notes words, notes lines, novels words, novels lines], null where a backup had no complete copy. They never change. The build counts one more row, today's, from Legacy.",
   "\"drafts\" › \"list\" are the tries at volume 1, compared from Deovandski's backups: \"text\" goes with \"heads\", in order. Each \"quote\" is word for word, from the oldest backup of that try.",
+  "An old version whose \"raw\" is a \"picture\" (a file in content/writers-room/) instead of \"lines\" shows it with the short version too.",
   "The pictures' alt text is in content/alt-text.json."
  ],
  "title": "The Writers' Room",
@@ -239,7 +240,12 @@
      "from": "August and October 2020, first lines of the drafts",
      "lines": ["Vol 1 - The Banned Spell (Alpha version)", "Vol 2 - Value Of A promise (Alpha version)"]
     }
-   }
+   },
+   {"title": "Sanbi Castle's floors",
+    "short": [["What it was", "2020", "A living room and a kitchen downstairs. Upstairs, two offices above the living room, and two big tables above the kitchen."],
+     ["What survived", "In today's version", "Six doors, three on each long side. The stairs in the middle, the kitchen on the first floor, and two offices next to each other upstairs."],
+     ["What it is now", "In the lore today", "Storage and bathrooms took the living room's side, and the offices and the dining room traded places."]],
+    "raw": {"from": "2020, drawn by hand", "picture": "castle-floors-2020.png"}}
   ]
  },
  "count": {
