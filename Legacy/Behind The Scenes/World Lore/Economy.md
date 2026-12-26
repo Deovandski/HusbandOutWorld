@@ -189,6 +189,7 @@
 * There is still a Shared Boat from Sanbi to Tastyleaf, but it goes through the ocean instead, which takes longer. From Sanbi, a traveller can pay for a Private Boat that goes through Cruro to Tastyleaf, because it is faster. (See World Lore Q&A › Travel, T10.)
 * There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro. (See World Lore Q&A › Travel, T10.)
 * Shared travel from Forway to Tastyleaf avoids Hifuna. The only people going there are adventurers, people getting banned and Forway guards. (See World Lore Q&A › Travel, T12.)
+* No Shared Wagon or Shared Boat goes to Hifuna itself either, only a Private Wagon or a Private Boat, or one's own Egua. (See World Lore Q&A › Travel, T12.)
 * A Private Boat comes with security, such as adventurers and guards, which greatly reduces the danger. (See World Lore Q&A › Travel, T11.)
 * The Half-Cruro guild gives discounted private rides by boat to and from Cruro, to Sanbi and Tastyleaf, but only to those with a good reputation with the guild. (See World Lore Q&A › Travel, T11.)
 * A ride on the Half-Cruro guild's boat costs each traveller 8 Pearls a circle as a friend of the guild, or 5 as one of its closest friends. (See World Lore Q&A › Travel, T11.)
