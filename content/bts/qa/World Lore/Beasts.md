@@ -102,3 +102,7 @@ The author's map rulings and answers (GitHub #451, recorded word for word in `Le
 - **Koalin:** "Throughout the lowlands; most often spotted in the grasslands to the east" → "Lives in the Sanbi and Cruro Forests, and is also found throughout the lowlands." (L17: "Open Land > The grasslands to the east. Remove it." and "Koalin: Sanbi and Cruro Forest."; L20: "yes" to keeping "throughout the lower lands" as where it's also found.)
 - **Flinga:** adds "They come from Hifuna, but they are never seen landing anywhere." (L14: "Flinga, set it to Hifuna as that's where they come from, but they never seen to land anywhere."). It stays Behind The Scenes; the public Website Description still says nobody knows where they nest.
 - **Big Wingas:** the raw half bullet "Forway uses them for" now ends with his L20 answer ("yes. Often as a bird for guards to mount on and fly around."). The raw line keeps B1's words too (they were a display fix in `content/fixes.json` until now; that fix is removed). The abridged entry's Uses line (from B1 above) already says Forway guards ride them, so it is unchanged.
+
+## A Nari stone to print (2026-12-26)
+
+From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Old Notes.md` (O13): Nari Stones shows a picture of the 3D models and links to the three files. The same lines are in the raw notes, with their pointers.

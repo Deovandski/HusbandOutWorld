@@ -76,3 +76,7 @@ None found.
 ## Left out on purpose
 
 - The YouTube links (the author's decision, S5): they stay in the original notes only.
+
+## Card Skirmish (2026-12-26)
+
+From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Old Notes.md` (O8): a new game with its rules. The same lines are in the raw notes, with their pointers.

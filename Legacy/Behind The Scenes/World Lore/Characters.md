@@ -59,6 +59,11 @@
   * He enjoyed the food, especially as he developed the taste for food of this new world…  
   * Loves to cook experiments. Discover new things.  
   * Afraid of danger.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Black hair, blue eyes and a stubble that comes and goes. Starts out heavy, and gets a lot slimmer over the course of the story.  
+  * At Sanbi Castle: a dark blue uniform with a yellow collar and the Sanbi fish on the back, or a brown outfit with Sanbi scales on the collar and sleeves, blue boots and a satchel.  
+  * As an adventurer: a brown leather vest with four pockets and pale blue scales on the shoulders over dark purple clothes, brown boots, a round shield with the Sanbi fish on it, and blades with feathers on the handles.  
+  * Along the way: a red mohawk, flames on the arms, a half-Bagarisa beast form with tusks, claws and a burning tail, and a spell of white hair in the pink Wood People Picker uniform.  
 * **Isekai History (Prior to Story)**  
   * Harry’s name in his previous life was Desmond.  
   * In 978 A.G. Desmond (in a previous universe) died from a heart attack after drinking too much coffee, eating too much tacos, and working long hours.  
@@ -138,6 +143,10 @@
   * She likes pink, and feeling cozy/protected with blankets.  
   * She hates the cold.  
   * She hates people who try to pry into her life.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Black hair past the shoulders and purple-pink eyes. A pink headband with blue stones hanging from it.  
+  * A white and pink vest and skirt over black sleeves and leggings, and light brown ankle boots.  
+  * A leather strap with blue studs holds a quiver of arrows and a bow on the back.  
 * **Isekai History (Prior to Story)**  
   * Magi grew up to loving parents. She would likely become a historian, but the sudden disappearance of her father forced her to become an adventurer instead due to guild debts.  
   * She wants to find him, or at least locate his bow. She has inherited the hunting talents from her father, but suffers from narcolepsy, and is rather distrusting of people.  
@@ -200,6 +209,10 @@
   * Loves Jerky, and tiny girls.  
   * Loves to taste different things, discover new plates/drinks.  
   * Like to be in the center of people, conversing with them and building relationships.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Wavy black hair down to the neck and reddish-brown eyes.  
+  * Dark gray plate armor with dark red panels and red spikes on the forearms, and a strap of blue-feathered arrows across the chest.  
+  * His bow is nearly as tall as he is, with gold tips and a row of red fangs along it.  
 * **Isekai History (Prior to Story)**  
   * Born and raised in Freeish in the Blood group. He learned how to hunt from a young age, and a mix of talents and practice from such an age proved to be a special combination to grow him into one of the most powerful bow hunters out there.  
     * He was an Aquamarine.  
@@ -212,7 +225,7 @@
   * His wife lives in Blood City with Magi's little brother.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 45 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 181cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-  
 * **Soul Energy Capabilities**  
@@ -260,6 +273,10 @@
 * **Likes/Dislikes**  
   * Exploring, and a good listener. Alcohol, and Yacamim despite her rudeness.  
   * He does not like people who get in his way, or tamper with things he holds dear.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * A red and green mohawk, brown eyes, big lower tusks and rings in the ears. Darfaries veins on the hands.  
+  * A brown face guard, green and red chitin armor, a white fur collar, a loincloth of hide and a brown cape.  
+  * A long red and green scythe with extra blades under the main one.  
 * **Isekai History (Prior to Story)**  
   * Born and raised in Gandew Kingdom as First-Prince of Nooru & Satomi  
   * He read books and asked his mother about the world, and she blew him off because she had blacksmithing to do. He returned to the books, and the more he read, the more he wanted to see things with his own eyes.  
@@ -356,6 +373,10 @@
   * Not really fond of Jerky.  
   * He loves bread.  
   * Clean armor after he takes it off.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Short blonde hair, green eyes and a muscular build.  
+  * Without the Stinger armor: plain dark gray pants and black shoes, or silver plate armor with gold edges and a sword strapped to the back.  
+  * As The Stinger: gold and silver chitin-like armor that hides the face, with a striped horn on the helmet, spikes on the shoulders, knees and feet, and long blades on the forearms. It travels in a large bag.  
 * **Isekai History (Prior to Story)**  
   * Born and raised in Tolerideme Kingdom a lower class family  
     * He always had issues fattening up, so he became the butt of jokes even though he is very handsome from other perspectives.  
@@ -421,15 +442,19 @@
     * Careless to other’s feelings even though he is polite. The politeness is cold rather than being sincere.  
 * **Likes/Dislikes**  
   * Hates lies. Hates suspicion.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Messy dark purple hair, red eyes and lower tusks.  
+  * Brown chitin armor over black, with a white tea cup on the front cloth, and a full helmet to match.  
+  * A battle axe, a sword, and pliers as an "information extraction tool."  
 * **Isekai History (Prior to Story)**  
   * Hue is Francisco's only son and a Darfaries to the passerby after they glance at his tall height and girthy protuberant teeth. Except, Takeo is technically human as he lacks the Darfaries' veins.   
     * He is conflicted as to whether or not that fact is true.  
   * He is known for being too reserved and polite with everyone, often going as far as dropping out of parties over any small conflicts rather than hashing it out. At the same time, he seems far too eager to use his finger clipping tool to extract information from anyone he deems suspicious. Some adventurers suspect he might be eating more Hifuna Yabucas than he should.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 70 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 244cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-  
+    * **Weight**: 176kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -477,6 +502,10 @@
   * Dating  
   * Exploring  
   * She does not like Takeo as he discovered her genetic self (boy.)  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Cyan hair that turns red halfway down, cyan eyes and earrings.  
+  * Red and gold armor with silver shoulder and arm guards, a long white cape, tall red boots, and a red skirt with a white tea cup on it.  
+  * A belt of test tubes with Nari bombs, and a pet Sayna named Mugi in a harness on the chest.  
 * **Isekai History (Prior to Story)**  
   * She fled Freeish, and finding her way into Forway, she became the youngest member accepted at Tea-Drinkers.   
     * Because her parents from the village she grew up with did not take kind to “him” being her. They thought it was an excuse to get out of farming. As in she was not benign serious.  
@@ -486,7 +515,7 @@
     * She did warn the person to cut it off, but he didn’t.  
 * **Stats**  
   * **Book 1**  
-    * **Age**: \-  
+    * **Age**: 26 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 163cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -537,6 +566,10 @@
 * **Likes/Dislikes**  
   * She loves alcohol of any kind.  
   * Hates people who don’t follow the plan.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Curly light blonde hair and red eyes.  
+  * A white witch hat, a white outfit and white boots, all with black and wine accents.  
+  * A nari stick in hand, two wooden cases full of them at the hips, and daggers on the lower legs.  
 * **Isekai History (Prior to Story)**  
   * She is a bit sassy, and straight forward like Itagiba. She is a bastard child after all. She has no idea, and her mother, now dead, didn’t know who the father was. It happened while Itagiba was exploring the world under a fake name.   
   * She was born and raised in Deltacross and still calls it her place ("KAIANA DELTACROSS!", Vol 2), though she is registered as Forway Cliff-Jumper. (See World Lore Q&A › Lore Consistency, #285.)  
@@ -602,13 +635,17 @@
   * Hates Tolerideme fat people. It’s unbeauty.  
   * Loves talking about himself, especially things he has done.  
   * Hates combat. Likes verbal arguments instead.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Short black hair, red-pink eyes, and blue lips and eye shadow.  
+  * A dark blue and gold cap with a blue Winga feather, and Sanbi leather armor covered in blue scales.  
+  * A katana, a blue short bow, a quiver of Sanbi scales, a brown pouch and a hand mirror.  
 * **Isekai History (Prior to Story)**  
   * Born in Sanbi, raised by a poor family in the slums. He found his way into a better life by talking his way into it, and then scoring a contract with Nefertari by being one of her agents.  
   * Vol 3 he is a Neferteri agent and acts as the random guy instigating things on Chapter 1\.  
   * The letters sent to Sanbi Castle under Harry's name were Posaqui writing: Sinoi, as the Sanbi Eye, would chit chat with village chiefs and then summarize to Posaqui and Namia. (See World Lore Q&A › Vol 4 Draft 3, D2.)  
 * **Stats**  
   * **Book 3**  
-    * **Age**: ?  
+    * **Age**: 16 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 144cm  
     * **Weight**: 50kg  
 * **Soul Energy Capabilities**  
@@ -658,6 +695,10 @@
 * **Likes/Dislikes**  
   * She loves books, and tea. Will slowly munch on Waterfall finger cakes whenever she gets the chance.  
   * She hates being outdoors in the wild open, especially near/in forests due to her past.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long blue hair that gets lighter at the tips, pink-purple eyes, pointy ears and small lower fangs. Darfaries veins down the arms.  
+  * A dark red sleeveless dress with a black collar and two rows of buttons, and light brown boots.  
+  * Usually seen with a thick, gold-covered book.  
 * **Isekai History (Prior to Story)**  
   * Magi’s Mother. Akemi’s parents were from flatland, but found themselves in Blood city later where she was born.  
   * Grew up in Flatland city. Grew up overhearing the adventures stories in the bar she worked at. She wanted to become one, but on her first quest to she realized she did not have the body physique, or want to undertake the quest (she also hated the outdoors)  
@@ -668,7 +709,7 @@
   * Her clothes show some signs of wear as she is saving as much money as possible for her son’s Specialty School.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 46 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 150cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -722,6 +763,9 @@
   * Loves to read, and write as well. Loves to argue and correct people whenever he gets the chance.  
   * He loves sweets, and baked goods.  
   * Hates Bagarisa Nose with Cheese.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Short dark blue hair combed to the side, and dark pink-purple eyes.  
+  * A grayish green tunic and cape, black pants, brown boots, and blue feathers on the belt.  
 * **Isekai History (Prior to Story)**  
   * Magi’s Little Brother  
   * Looks like a Wozefaries, but younger  
@@ -729,7 +773,7 @@
   * Currently at Fundamental School getting ready to specialize in becoming a Historian. He tells people bookkeeping, the safe job. (See World Lore Q&A › Lore Consistency, #274.)  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 10 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 130cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -785,6 +829,9 @@
   * Hates Red Winga.  
   * Hates Lustful bastards.  
   * Likes to abuse the Nari Gels she is given to escape reality.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Very long, straight light purple hair that turns orange at the tips, yellow eyes, pointy ears and small lower tusks. Darfaries veins on both arms.  
+  * A Red Winga choker at work. Off work, a simple white dress with white flowers around the neck, and sandals.  
 * **Isekai History (Prior to Story)**  
   * Born in Gandew as second children of Satomi & Nooru, but thrown out of the cliff, and rescued in the desert by Red Winga.  
   * Under Red Winga’s “protection” she grew up in Forway doing misc jobs to the madams, until her age came to do a contract where she was persuaded to sign one to become an agent (because of her sister mostly.)  
@@ -845,6 +892,9 @@
   * Loves sex.   
   * Likes getting high on Nari Gel.  
   * Loves dehydrated fruits, and being out in the sun (after Ryo rescues her.)  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Short light purple hair that turns orange at the tips, yellow eyes, pointy ears and small lower tusks. Darfaries veins on both arms.  
+  * A Red Winga choker at work. Off work, a short white and purple kimono with a flower pattern, a dark red sash and dark red sandals.  
 * **Isekai History (Prior to Story)**  
   * Just like Katsuki, but her friendly, spirited nature proved helpful in landing her, and her sister in an agent role. That is, until Katsumi truly tasted freedom, and decided to flee it all.  
   * Now they are imprisoned in a room, hidden away from everyone. She hates Arukia, and Red Winga now, and she tries to find ways to flee every opportunity that she gets, but her pessimistic sister shoots it down every time.  
@@ -900,6 +950,9 @@
   * Likes money, but specifically the deals that generate money.  
   * He is thrilled about bargaining\!  
   * He likes to indulge in his sexual pleasure once in a while, but Katsumi lit the fare of his passion like no girl ever did before.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Slicked-back black hair with gray streaks, deep blue eyes, pointy ears and lower fangs. Darfaries veins on the arms.  
+  * A deep blue cape with a gold edge that reaches the ground, a brown shirt, beige shorts and brown boots.  
 * **Isekai History (Prior to Story)**  
   * Son of a human & Wozefaries. They were merchants, and taught Ryo the ropes. He picked up after them and was able to generate a fair sum of wealth through various exploits, but also lost a decent amount of money with various failed projects.. What matters is that he can be malleable and eventually do whatever business proposal someone requests.  
 * **Stats**  
@@ -959,11 +1012,14 @@
   * Likes to clean, especially her stuff.  
   * She hates people prodigy on her stuff, especially if they borrow without asking (usually Mimi.)  
   * She expects people to do better and improve, but when they don’t she can be a bit too harsh  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long green hair in a high ponytail, bright purple eyes, pointy ears and small lower tusks. Darfaries veins on the arms.  
+  * Wears the pink Wood People Picker uniform with dark red trim and the Picker logo on the chest.  
 * **Isekai History (Prior to Story)**  
   * Born to Darfaries parents which threw her off the Goodbye Cliff. Rescued by Flatland, and they lived a simple life working for the town and local taverns when they met Yosuke on his travels. Mimi bonded with him, so Hanako came along, and now they work together as a family.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 15 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 139cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -1017,11 +1073,14 @@
   * Loves sweets, and playing with people’s hair.  
   * Loves to help.  
   * She doesn’t like getting called on something she should know but forget about. Can flip into crying her heart out if people keep prodding her.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Very long green hair, bright purple eyes and small lower tusks.  
+  * A red Tolerideme hat with a white flower pattern on the brim, and a pink outfit with dark red trim, like the Wood People Picker's.  
 * **Isekai History (Prior to Story)**  
   * Born in Gandew and thrown off the Goodbye Cliff; no one knows her parents. (See World Lore Q&A › Lore Consistency, #259.) Rescued by Flatland, and they lived a simple life working for the town and local taverns when they met Yosuke on his travels. She bonded with him, and because Hanako wouldn’t leave her on her own, she came along, and now they work together as a family.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 15 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 70cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -1071,15 +1130,19 @@
 * **Likes/Dislikes**  
   * Likes obedience, following the plan. Hoarding more stuff.  
   * Hates disobedience, insubordination, and especially any attempt at degrinating the image of his persona.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Skin half yellow and half red, with one yellow eye and one red. Very dark red hair, pointy ears and big lower tusks.  
+  * Flames run along the shoulders and chest. Cream-colored pants, and barefoot.  
+  * Large blue-gray metal claws over both hands.  
 * **Isekai History (Prior to Story)**  
   * Born in Forway City to mixed blood parents who left Gandew Kingdom, and made their living working through different available jobs due to their lack of higher education and increased physical strength. A certain discriminatory vibe, with smugness from pure-blood Darfaries due to his nature always rubbed him the wrong way. One day he entered a contract with a rich person, but he did not read the fine print, which caused him to be harassed by members of a rich family which caused him to hate everyone even more. With time, he built what is now known as the Blue Wozens, with two other people and struck back at the family.   
   * He plunged into a life of crime, when one day he found a Walking Heart stone which melded with him perfectly. However, he did not know the extent of its effects, and now he has been permanently altered by it. With no going back, he kept on expanding Blue Wozens to hoard more shit while trying to control his anger bursts to prevent the stone from completely overtaking him.  
   * Now he lost track of why he funded the Blue Wozens in the first place.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 108 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 207cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-kg  
+    * **Weight**: 115kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries \+ Walking Heart Stone.  
@@ -1094,7 +1157,7 @@
 * **Race**  
   * Human  
 * **Birthday**  
-  * 1,009 A.G. Asa 72nd  
+  * 1009 A.G. Asa 72nd  
 * **Sexuality**  
   * She is the dominant one. She seeks lonely, innocent boys, and whips them up into men.  
 * **Myers-Briggs Type**  
@@ -1133,11 +1196,15 @@
   * Likes spirits, strong liquors, especially fruity ones.   
   * Likes refined cheese/meats, etc.  
   * Hates fish, even the smell of it.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Dark green hair in two braids with lighter ends, and dark red eyes.  
+  * A long red dress with white lace and puffy white sleeves, and red shoes.  
+  * Several necklaces of sapphires and pearls, and rings with green and blue stones.  
 * **Isekai History (Prior to Story)**  
   * Laura Forway started off as a prostitute, but astute as she was, she began to create connections, and pull strings around which allowed her to eventually open her own brothel. As time passed, she opened a few more brothels, and started doing more shady business behind the back in order to expand her business in other sectors. She is now one of the richest businesswomen in Forway, and barely anybody knows about it due to all her proxies “owning” her business instead of her.  
 * **Stats**  
   * **Book 3**  
-    * **Age**: \-Reconfirm  
+    * **Age**: 30 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 151cm  
     * **Weight**: 54kg  
 * **Soul Energy Capabilities**  
@@ -1189,13 +1256,17 @@
     * Expects other people to dance to his rhythm, specifically in his kitchen.  
 * **Likes/Dislikes**  
   * Loves food, specifically the variety of it.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Almost bald, with a little dark orange hair on the sides. Dark green eyes, wrinkles, and small lower tusks. Darfaries veins on both arms.  
+  * The pink Wood People Picker uniform with dark red trim. Its logo, a two-pronged fork and a spoon in one, is on the chest.  
+  * A big kitchen knife with a cloth.  
 * **Isekai History (Prior to Story)**  
   * Born in Forway to a Sundeath mother, and an affluent Wozefaries father. He grew up exploring the cuisine of the world, and came to love the diversity of food—of which he tries to explore in his restaurant, the Wood People Picker.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 80 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 143cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-kg  
+    * **Weight**: 46kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -1246,11 +1317,14 @@
 * **Likes/Dislikes**  
   * Doesn’t like vagueness, or room for interpretation.  
   * Loves a sense of order, and queue of things that he needs to do.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Spiky blond hair, brown eyes, brown skin and freckles.  
+  * Wears the pink Wood People Picker uniform with dark red trim and the Picker logo on the chest.  
 * **Isekai History (Prior to Story)**  
   * A true Forway boy, and by that I mean he grew up in the streets. One would expect him to be street-smarts and quick witted, but on the opposite. He doesn’t seem to have strong motivations, or will do his own thing.Yosuke saw an opportunity for him to become the next chef in the restaurant by introducing him to lotsa different food, but maybe he just doesn't have the skills to be an innovator, but rather just a doer.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 27 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 183cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -1293,6 +1367,9 @@
     * Non-ambitious  
 * **Likes/Dislikes**  
   * Drink tea after developing a taste for it, and fruits too. Doesn’t eat as much meat as other Darfaries do.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Messy dark purple hair, a full beard, red eyes, pointy ears and sharp lower fangs.  
+  * Always on vacation: a pink and white V-neck shirt with a tea cup on the pocket, dark blue shorts with a drink pattern, and flip-flops.  
 * **Isekai History (Prior to Story)**  
   * Grew up in Gandew, and seemed to be your usual Gandew-proud Darfaries, but then things changed after a booze-filled dungeon party on his twentieth birthday ended up in mystery with him losing his parents, and friends in a fell swoop.   
     * Because they went too far deep and got lost. He got separated from his parents, and did find a way back, but could not recover their bodies to bring them back from the dead.  
@@ -1301,7 +1378,7 @@
   * He had a new chance in life after a human courtesan he pleasured with gave life to a child named Takeo. With a mouth to feed, he enrolled in the Tea-Drinkers guild, and found himself a family.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 182 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 278cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -1353,13 +1430,16 @@
     * Predatory  
 * **Likes/Dislikes**  
   * Rolled Steen leaves (smoked), and Steen. (See World Lore Q&A › Lore Consistency, #290.)  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Spiky dark green hair, brown eyes and a scruffy beard, with a Steen stick in the mouth. Black tattoos on the arms and chest that look like veins on fire.  
+  * A black sleeveless shirt with a red edge, baggy green shorts and flip-flops.  
 * **Isekai History (Prior to Story)**  
   * Born in Forway to parents who lived paycheck to paycheck. Had to start working early in life, and figuring out what he wants to do with his own life. He never sensed adventuring being his thing, so he worked his ass off to a desk job doing grunt work in the black castle.  
   * He accumulated enough wealth to open a guild to get adventurers and invest in them in exchange for 30% of every quest they do, with at least 2 quests a week (exceptions granted depending on the quest being taken and payout.)  
     * He can advise on what type of quests a specific adventurer should/can take, or even give insider info for the best quests about to become available.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 45 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 180cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -1412,12 +1492,15 @@
 * **Likes/Dislikes**  
   * She loves to see people grow under her wing. She is compassionate to see her morals being distilled in her people too. She loves loyalty that comes from the people that grow under wings.  
   * She hates laziness, and unwillingness.   
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Blonde hair and big lower tusks. The floppy tips of her ears are cut off.  
+  * White and gold Forway guard armor over black, with leg guards, and a black Forway cap.  
 * **Isekai History (Prior to Story)**  
   * When she was a kid her mother seemed to be a lazy, uncaring Darfaries that her father fell in love with.But as they kept clashing more and more, it reached a point where things couldn’t work out anymore and they separated.  
   * She took this to heart in removing the laziness from people, and she will fight to make it happen, even if she pushes away people at the end. She cares about her people and kingdom  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 32 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 197cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: 104kg  
 * **Soul Energy Capabilities**  
@@ -1491,6 +1574,10 @@
 * **Likes/Dislikes**  
   * Likes to appear pretty. She loves to tease men to bend them to her will.  
   * She likes Lonllow, and cute Bruntos. She bonded with a girly one.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * As the maid: long, wavy brown hair, light blue eyes, and a blue butterfly clip with small gold butterflies hanging from it. Tends to stick out the tip of the tongue.  
+  * Under the disguise: long, messy red hair and purple eyes.  
+  * A black and blue maid dress with black boots, later a blue one with a scale pattern, a white apron and blue shoes. On days off, a light blue top, a purple skirt, a small brown pouch and sandals.  
 * **Isekai History (Prior to Story)**  
   * Born in Long-bridge, had a peaceful, but mundane and poor childhood. Desiring more of the world, and herself, so she fled her parents and ended up in Forway like many girls do.   
     * See Vol 3 Chapter 4 \- 2\.   
@@ -1567,6 +1654,9 @@
   * She loves her family, and is trying to bring everyone to live in Forway, but she does not yet make enough money for that. For now, at least she is able to save money for emergencies.  
   * She loves flowers, and the scent they give when they bloom.  
   * She loves Laura for the opportunity she gave her.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long, wavy light blonde hair and red eyes.  
+  * A brown laced bodice over a white blouse with puffy sleeves, a blue skirt with a white trim, and brown shoes.  
 * **Isekai History (Prior to Story)**  
   * Similar story to Arukia, but it was Laura herself that took an interest in her.   
     * Laura gave her flexibility, so she created a front for her true real business to assist with her dealings with Red Winga.  
@@ -1574,7 +1664,7 @@
   * Has informants along the Sundeath wagon route. In Vol 4 that is how she learns that Arukia, in her new Red Winga face, never passed. (See World Lore Q&A › Vol 4 Draft 3, D6.)  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 21 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 175cm (See World Lore Q&A › Lore Consistency, #274.)  
     * **Weight**: 66kg  
 * **Soul Energy Capabilities**  
@@ -1625,11 +1715,14 @@
 * **Likes/Dislikes**  
   * Likes her village, her friends, and families.  
   * Dislikes mess, especially inside her home.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long black hair, orange-brown eyes and dark skin.  
+  * A brown laced vest over a cream blouse, and a long cream skirt with small beads at the waist.  
 * **Isekai History (Prior to Story)**  
   * Parents from Sundeath who ended up in a nearby village. She found a husband from a local village as well, as they ended up having a kid. Life is simple, but good.   
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 35 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 171cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -1685,11 +1778,15 @@
   * Loves working. Goal focused.  
   * Hates people who think they can take advantage of him or his family as he will help those in need despite his tone.  
   * He loves pies.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long blonde hair, dark blue eyes and a short beard.  
+  * A brown laced vest over a cream shirt, cream pants, and tall laced boots.  
+  * Carries an axe.  
 * **Isekai History (Prior to Story)**  
   * Grew up in nearby villages to strict, hard working parents. He followed their footsteps and eventually became a woodcutter living in Rebula with Nailah, and their son.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 32 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 181cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -1737,11 +1834,14 @@
     * Dependent  
 * **Likes/Dislikes**  
   * He loves pies as well, especially fruity ones for dessert.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Short blonde hair, brown eyes and brown skin.  
+  * A light red and white striped vest over a cream shirt, cream pants and black boots.  
 * **Isekai History (Prior to Story)**  
   * Son of Nailah & Severino. Grew up in a peaceful house with them.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 14 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 106cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -1796,6 +1896,10 @@
 * **Likes/Dislikes**  
   * He likes harmony.  
   * He really likes putting food on the bodies of twinks and licking off it.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Brown hair combed back, with the shaved sides painted teal, yellow eyes and a goatee.  
+  * No shirt, just a metal-scaled pauldron on a strap, brown cargo shorts with blue sides, and flip-flops.  
+  * A two-handed mace with a huge spiked head.  
 * **Isekai History (Prior to Story)**  
   * His mother is from Tolerideme, and his father is from Gandew. They had him in Freeish (Big-Gyut), so he experienced three different cultures, and ended up creating what he decides is best for himself.  
   * He had fundamental education, but his constant daydreaming forced him into job hop, and was stuck in an apprentice role.  
@@ -1803,9 +1907,9 @@
   * His parents kicked him off-home to experience the world, and maybe mature a bit. He quickly went hungry, and ended up running with Marcus and Wilson until Kozaku Forway's Blue Wozens poached the three of them. (See World Lore Q&A › Lore Consistency, #292.). However, his daydream meant that he is basically a body in the team rather than someone who can bring forth tons of loot.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 55 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 207cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-kg  
+    * **Weight**: 95kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -1856,13 +1960,17 @@
 * **Likes/Dislikes**  
   * He hates people above him, or who tries to make their position as being above him clear.  
   * He likes most foods aside from the stuff that clearly tastes funky, but specially raw things.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Bald, with dark skin and yellow eyes.  
+  * A long, buckled Bagarisa hide coat with a red fur hood, and tall black boots with buckles.  
+  * A short sword shaped like a scimitar, and two black pouches on the belt.  
 * **Isekai History (Prior to Story)**  
   * From Big-Gyut. Grown up in a poor household, and ended up in a life of crime as that seemed like the only option. Friend of Clodoveu: he and Wilson ran with Clodoveu, the older one, for 5 to 7 years before the Blue Wozens poached the three of them together. (See World Lore Q&A › Lore Consistency, #292.)  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 42 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 167cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-kg  
+    * **Weight**: 69kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -1913,6 +2021,10 @@
 * **Likes/Dislikes**  
   * Bows, Arrows, Nari gels, Cool/Exotic Soul Energy items, etc.  
   * He likes food, but nothing ever really tickles his fancy.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Punk hair in long spikes, pink on one side and cyan on the other, and light purple eyes.  
+  * Orange fur clothes over black, with fur arm and leg guards, and a big brown backpack.  
+  * A copy of Fernan's bow, made from memory.  
 * **Isekai History (Prior to Story)**  
   * Grew up in a normal household as the middle child of parents who were too busy dealing with the younger kids and work to give attention.  
   * A friend of his neighborhood talked him into stealing something, and he thought that was pretty cool as he got some money basically from doing nothing (other than stealing.)   
@@ -1920,9 +2032,9 @@
   * One day he crossed paths with Fernan, alongside his black Sapphire colleagues, and tried to steal his bow. He got his face punched to oblivion and back for trying, so he used his memory, and money, to recreate the bow as close as he could.   
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 20 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 167cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-kg  
+    * **Weight**: 76kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -1981,14 +2093,18 @@
   * Hates being mistaken for a Toleridemian, but at the same time he loves being bigger as it gives him a sense of barrier between himself and others (not that he actively knows that of course.)  
     * Food as a source of security/feeling good.  
   * Doesn’t like thirty smalladi-long subs for some reason.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long, silky gray hair, red eyes, a thin mustache and a very wide grin.  
+  * A long beige coat with wavy purple trim, and purple fluff on the dark green sleeves.  
+  * A belt of gold and jewels, and rings, one of them with a big blue stone.  
 * **Isekai History (Prior to Story)**  
   * Born in Crossroads, and grew up amongst the city elites, and their way of life. He is now trying to increase his status, and wealth by any means possible.  
   * Infamous at Red Winga as a "twink" kind of guy. They hate his guts, but every time he surfaces he has new information on someone, so he is quite useful. (See World Lore Q&A › Vol 4 Draft 2, Q17.)  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 28 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 157cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-kg  
+    * **Weight**: 72kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -2041,6 +2157,10 @@
 * **Likes/Dislikes**  
   * Likes nice people, especially ones that do not seem hellbent in traditions, and/or likes Wozefaries.  
   * Loves meat and Gyut Milk, but rarely drinks it as it becomes the butt of jokes since Gyut milk is free for infants.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Dark purple hair braided back, a mustache and goatee to match, dark yellow eyes, and one tusk missing.  
+  * Brown chitin armor over yellow cloth, with a white fur collar.  
+  * A huge metal club covered in spikes.  
 * **Isekai History (Prior to Story)**  
   * Born and raised in Gandew Kingdom. One of the few to go outside based on self-interest, but his desire was to frolic with Wozefaries which is unusual for people like him.  
   * Rumors started to appear, and in order to quelch them, he decided to become King in order to do as he pleases.  
@@ -2053,9 +2173,9 @@
   * He still likes lolitas, but is afraid he will lose his other canine if he dares to have another “business encounter”.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 120 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 245cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-kg  
+    * **Weight**: 170kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -2108,6 +2228,10 @@
   * Hates the “darkside” of her husband, but does not want to disturb the status quo so she keeps it hidden away.  
   * Loves strong beer.  
   * Hates milk  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Light blue hair tied up in a bun, light blue eyes and lower tusks. Darfaries veins on the forearms.  
+  * A light blue blacksmith apron over white clothes with rolled-up sleeves, and tall black boots. All of it with some soot.  
+  * A big engraved hammer over the shoulder, and a smaller tool in the apron pocket.  
 * **Isekai History (Prior to Story)**  
   * First and only child of the previous King.  
   * One of the most beautiful Darfaries out there  
@@ -2119,7 +2243,7 @@
   * She punishes him every time he heals.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 90 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 248cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -2176,6 +2300,10 @@
   * He likes drinking.  
   * He loves chewing on Steen leaves in his spare time.  
   * He does not like people sneaking up on his business, as he prefers them to come talk directly with him instead and maybe negotiate a better deal.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * White and dark blue hair in a tall ponytail, deep orange eyes, and tusks painted yellow.  
+  * A long dark blue coat with white fur trim over a purple robe and a striped collar, and buckled black boots.  
+  * A chitin belt with three round emblems on it.  
 * **Isekai History (Prior to Story)**  
   * Born in Forway to a middle-class family.  
   * A man with a baggage of history, connections & deals throughout the Forway. Some panned out, while others did not.  
@@ -2244,6 +2372,9 @@
   * Loves Fanchaki—as in eating them.  
   * Beer. Good times, good dinner with family.  
   * Competing with people  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Dark purple-blue hair combed back, with the royal blue strands of the Sanbi royalty, and red-brown eyes.  
+  * A blue tunic with a scale pattern and a yellow front, a white collar with blue stones, a long white cape, and brown shoes.  
 * **Isekai History (Prior to Story)**  
   * Royal Guild of Sanbi’s Kingdom.   
   * In 1039 A.G. he goes to Forway Palace for the yearly Paulin gathering of kings (Neferteri can't leave Sanbi Castle): he leaves after the Monarchy Department meeting of Vol 3, Chapter II, and is back by Vol 4's royal suite scene, so he is away for Vol 3, Chapters III to VI, and Vol 4's opening scenes. (See World Lore Q&A › Lore Consistency, #284.)  
@@ -2329,6 +2460,9 @@
     * Her perfume is made from rose water mixed with wine notes.  
   * She doesn't like when something interferes with her plans. Especially if Itagiba gets too drunk in his speeches.  
   * Part of her hates the fishery smell all over Sanbi, but she learned to put up with it. Her perfume is popular in Sundeath. (See World Lore Q&A › Vol 4 Draft 2, Q21.)  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Very long black to dark silver hair with a royal blue strand, purple eyes and brown skin.  
+  * A long, dark blue dress with gold trim and golden Sanbi scales on the shoulders. Gold cuffs on the arms, and a gold belt with hanging orange drops.  
 * **Isekai History (Prior to Story)**  
   * Her own reason for approving Gabiro's project differed from Itagiba's (a husband for Maiara, to her specifications): privately, she wanted a warrior to help Sanbi defend against Forway (Arc 4). (See World Lore Q&A › Lore Consistency, #279.)  
   * Grew up to become the next pharaoh until she met the love of her life.  
@@ -2402,6 +2536,9 @@
   * Loves a fight, or competing in general, but only when she sees an interesting fight to be had.  
   * Hates anyone who gets in her way, or having to deal with pathetic pussies.  
   * She likes strong drinks.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Shoulder-length dark purple hair combed back, with a royal blue strand, and purple eyes.  
+  * A beige vest with a brown belt and arm guards over dark blue clothes, a blue collar with blue stones, and brown boots.  
 * **Isekai History (Prior to Story)**  
   * First identical twin of Itagiba & Neferteri.  
   * She looks a lot like her father. A bit too literal though.  
@@ -2461,6 +2598,9 @@
   * Loves to compete.   
   * She loves fruits.  
   * She does not get well with Eori.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Dark purple hair in a high ponytail with royal blue strands and a red ribbon, and purple eyes.  
+  * A brown leather vest and arm guards over dark blue clothes, a blue collar with blue stones, and light brown boots with straps up the leg.  
 * **Isekai History (Prior to Story)**  
   * Second identical twin of Itagiba & Neferteri.  
   * She looks a lot like her father. A bit too literal though.  
@@ -2534,6 +2674,9 @@
   * She likes to wear different belts depending on her mood of the day (or pajama.)  
   * She hates how her mother keeps suppressing her for the sake of the kingdom. She wants to have control over her destiny, but she is not sure how to break out free like her sisters. Are they even that actually free of it all.... Who knows.  
   * ![][image1]  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long purple hair with a braid across the top, painted royal blue strands in it, and pink eyes.  
+  * A sleeveless dark blue dress with a yellow sash, a yellow collar with blue stones, yellow stockings and brown shoes.  
 * **Isekai History (Prior to Story)**  
   * Itagiba kept wanting a prince and so Eori came into this world.   
   * She inherited a much more feminine appeal when compared to the first two daughters.  
@@ -2600,6 +2743,9 @@
     * Forgetful  
 * **Likes/Dislikes**  
   * She loves Rakujas, fruits and sweets in general, and will not miss a chance to barter.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Shoulder-length pink and lavender hair with a royal blue strand, and red eyes.  
+  * A long pink dress with wide blue-edged sleeves, a blue collar with blue stones, and the Sanbi fish on the front.  
 * **Isekai History (Prior to Story)**  
   * A happy accident that occurred one night ;)  
   * Contrary to all other girls, she is pure sweetness. She ended up getting the good stuff from both parents, but greediness took over a bit.  
@@ -2666,6 +2812,10 @@
   * He hates alcohol. “That shit will interfere with my research.”  
   * He loves sausage and chewy food as it allows him to think through things. He often has Lolish Roots to chew on the go.  
   * He likes people who understand him without having to say much.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Almost bald, with a few white hairs, white eyebrows and a royal blue stripe on the head. Nearly blind, with pale gray eyes.  
+  * A long black hooded robe with the Sanbi fish on the back, a dark blue belt, blue pockets with nari sticks poking out, and brown shoes.  
+  * Walks hunched over with a crooked cane covered in Sanbi scales.  
 * **Isekai History (Prior to Story)**  
   * Left to die as a baby in Flatland city.   
     * Unknown parents assumed to be from Sundeath.  
@@ -2745,6 +2895,9 @@
 * **Likes/Dislikes**  
   * Loves peace, and quiet.  
   * Likes to eat dinner by himself or with Gabiro while they research.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Short, pointy dark silver hair with a royal blue strand, and dark brown eyes.  
+  * A long dark blue robe with gold stripes over black clothes, two black pockets with nari sticks poking out, and brown boots.  
 * **Isekai History (Prior to Story)**  
   * Left at an orphanage in Sanbi. He grew up there, and still lived and worked there at 26 when Gabiro hired him (1015 A.G.). (See World Lore Q&A › Lore Consistency, #260.) He became dependent on Gabiro as he also became quick to make decisions without properly thinking.  
     * The carefree air to him is too much.  
@@ -2827,6 +2980,9 @@
   * Dislikes when someone is pushy towards her maids, or any other person in general. She likes people having their freedom.  
   * She loves fish, and being clean.  
   * She loves fruity sweets, especially in crunchy finger cakes or something akin to that format.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Light blonde hair with a royal blue strand, and bright green eyes.  
+  * A dark blue beret, a blue and yellow ruffled dress with a yellow bow at the neck, and brown shoes.  
 * **Isekai History (Prior to Story)**  
   * Born 1,017 A.G. Asa 10th and raised in Sanbi by parents of a Tier III profession (Coema is her mother, and she was the previous King-maid.)  
   * Loved helping to cook, and so decided to become a chef (1,028 A.G.).  
@@ -2900,6 +3056,9 @@
   * Loves to pry into her daughter’s affairs.  
   * Loves to help people, especially if that will bother the people she hates.  
   * Does not like fatty foods.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Blonde hair and green eyes like Eiri's, with curls at the back and white flowers in it.  
+  * A blue dress with a golden scale pattern and a necklace of yellow flowers, or a blue and yellow ruffled one with long yellow gloves. Brown shoes.  
 * **Isekai History (Prior to Story)**  
   * Grew up in Sanbi.  
   * Previous King-Maid before Eiri took her position.  
@@ -2912,7 +3071,7 @@
   * She is in Newland for a reason: she overstepped with Neferteri enough times to necessitate dismissal. (See World Lore Q&A › Vol 4 Draft 3, D1.)  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 52 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 168cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -2965,6 +3124,9 @@
   * Numbers, food.  
   * He is not fond of pushy people.  
   * Smells like: Eiri’s lungs filled with a gentle scent of body soap contrasting Sora’s natural Wozefaries smell. It had a natural, somewhat girly accent on the sweet spectrum  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Fiery red hair down to the neck, bright cyan eyes, and small, sharp lower fangs.  
+  * The black and blue castle maid uniform, with a blue bow at the neck, a black headpiece and tall black boots.  
 * **Isekai History (Prior to Story)**  
   * Born in Sanbi Kingdom from both Wozefaries parents who came from Flatland city. They built a soap shop that allowed Sora through education and became a maid at the kingdom.  
   * She is extremely intelligent when it comes to finances, and cooking, so Eiri grabbed before someone else could sink their fangs in her. She accepted, finished school earlier than everyone and went back to Sanbi Kingdom.  
@@ -3080,13 +3242,16 @@
     * Controlling, Micro-managing. Somewhat of a Tribe Leader mentality.  
 * **Likes/Dislikes**  
   * Loves seafood, meat, and everything else that one walked this earth. Does not care much for veggies/fruits.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Dark gray-green scales, a tail, golden eyes and spiky green hair.  
+  * Dressed richer than Zico: a red robe with a dark flower pattern, a black collar and belt, white Vraki writing on one side of the chest and a small black pouch on the other.  
 * **Isekai History (Prior to Story)**  
   * A large tough looking and intelligent Cruro that fled Cruroland seeking a new life.  
   * Friend of Coema.  
   * Forway culture seeped into him, and with his drive he made a fortune using other Cruros as he founded Half-Cruro. Coema helped him make the guild shine.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 44 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 136cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -3134,13 +3299,17 @@
     * Neglectful  
 * **Likes/Dislikes**  
   * Loves meat, specifically seared in coal with tastyleaf sprinkled on top.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Dark gray-green scales, a tail, golden eyes and spiky green hair.  
+  * A pointed green hat with his name in Vraki on both sides, a simple cream tunic with laces at the neck, a black belt, and a thin gold chain.  
+  * A hide journal, a charcoal pouch and a badge pouch.  
 * **Isekai History (Prior to Story)**  
   * Grew in a village where he almost got curled. His mother fled with him, but she was perished by bandits. The kid found his way to a village where he became the village pet (of sorts.)  
   * Word spread, and Kiko eventually brought him under Half-Cruro’s care.  
     * Zico still goes to this village every so often to say hi.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 39 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 127cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -3193,6 +3362,10 @@
     * Black/White. There is no gray zone to him.  
 * **Likes/Dislikes**  
   * Honesty from people; Frank conversations.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Short black hair with royal blue streaks, golden eyes, brown skin and small lower tusks.  
+  * A black short-sleeved jacket with a high collar and big waves at the bottom, with nari stones hidden underneath, over a dark yellow laced shirt. Black shorts, blue arm guards and black shoes.  
+  * A stone pendant.  
 * **Isekai History (Prior to Story)**  
   * From a rich family in Forway that had deep ties, and history, with Sanbi Kingdom.  
     * Sandour Guild. Sanbi Dock Four.  
@@ -3201,7 +3374,7 @@
   * Due to his raising environment, he always thought that the laid back, carefree approach of Sanbi Royals was something that needed to be changed. He had no means of getting into them, so he did the next best thing: become a Sanbi Guard, and due to his righteousness, he quickly became the best Captain guard of Sanbi Kingdom.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 23 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 154cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -3252,13 +3425,17 @@
   * Loves being praised by her queen.  
   * Hates getting things in her way. She hates dealing with people.  
   * She hates talking with people and having herself being exposed, so she loves using nari gels. No one knows for sure her original appearance at this point since she seems to be tweaking her appearance to look closer to Neferteri slowly.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long black hair with orange and green pearls at the end, orange-red eyes and brown skin.  
+  * A dark gray zipped one-piece, a hooded cloak that reaches the ankles, and tall gray boots.  
+  * A brown pouch at the waist, and throwing knives on the thighs and boots.  
 * **Isekai History (Prior to Story)**  
   * Born in Sundeath, and raised as a member of the servant families of the pharaoh. She crossed paths with Neferteri in one of her visits, and decided to follow her instead. Has been working on Sanbi ever since. Not adventurer  
   * With Posaqui, she took the summaries of Sinoi, who as the Sanbi Eye would chit chat with village chiefs; Posaqui wrote them into the letters sent to Sanbi Castle under Harry's name. (See World Lore Q&A › Vol 4 Draft 3, D2.)  
   * Not the "Namia" Arukia calls herself on the wagon in Vol 3: that alias is an unrelated coincidence. (See World Lore Q&A › Lore Consistency, #267.)  
 * **Stats**  
   * **Book ?**  
-    * **Age**: ?  
+    * **Age**: 24 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 132cm  
     * **Weight**: 42kg  
 * **Soul Energy Capabilities**  
@@ -3319,6 +3496,10 @@
   * Likes other strong people of strong will. Loves to debate.  
   * If you say “I don’t agree” then expect to be talking with him for the next timehunk.  
   * Likes fine drinks, with a specific drink “Purply Smart Lambic Beer”  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Hair shaved close, and gray eyes.  
+  * White and gold Forway guard armor over black, a black Forway cap, and an emblem on the left arm.  
+  * A crossbow with a purple grip, and a brown beer bottle hidden on him.  
 * **Isekai History (Prior to Story)**  
   * See website description.   
   * He has worked closely with Sanbi Royals a whole lot.  
@@ -3409,6 +3590,9 @@
   * She loves Tolerideme cooking.  
   * She loves hot food, boiling. Like extreme hot or spicy. The pain of burning is akin is exciting to her  
   * She has built up a burn tolerance with Nari Refresher, so her burnt fingers heal at once (Vol 2). (See World Lore Q&A › Lore Consistency, #287.)  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long black hair with straight bangs, dark brown eyes and freckles.  
+  * The black and blue castle maid uniform, with a blue bow at the neck and tall black boots.  
 * **Isekai History (Prior to Story)**  
   * Born to a simple family. Went to school due to Sinoi signing a contract with Neferteri in exchange to him becoming a close informant/contractor with sealed lips.  
   * Neferteri pushed Eiri towards Itanema, and she hired her.  
@@ -3465,6 +3649,9 @@
 * **Likes/Dislikes**  
   * Loves Steen way too much.  
   * He likes fried foods, and Greenbread beans like nobody else.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Short gray hair, a wrinkled face, and eyes that are nearly always squinting. A chewing stick in the mouth.  
+  * Worn blue fish leather overalls with a scale pattern, four pockets and a few patches and stains, and black shoes.  
 * **Isekai History (Prior to Story)**  
   * A simple man, with a simple life. His wife died early on, and without much resources, he decided that he wanted more for his only daughter. He seeked an audience with Neferteri and she arranged for Itanema to have a better life at the cost of Sinoi doing anything she wanted.  
   * He lived in Sanbi East. (See World Lore Q&A › Sinoi the Fisherman, Q1.)  
@@ -3542,6 +3729,10 @@
   * Loves fruits, plants.  
   * Does not eat anything with blood. Hates the sight of bodily fluids, including his own.  
   * Loves quiet, peaceful places away from everything and everyone.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Very thin and long-limbed, with gray, spotted skin and red lines running down the arms, chest and legs. Dark, tired eyes, broken teeth, and only a few strands of hair.  
+  * Barefoot, with nothing on but a torn gray cloth around the waist.  
+  * Usually seen as a pair of feet or hands sticking out of a hole.  
 * **Isekai History (Prior to Story)**  
   * Born in Endlessfog to a large family of Buhraies (no formal guild) that controls one of the smaller Lonllow farms (known as horane farm.) They were rather secluded, and did not actively communicate with others unless they were trading goods. Some believed they were an off split of the Triangle tradition or something akin to that. (See World Lore Q&A › Lore Consistency, #291.)  
     * The truth is that this family was a split off from a Buhraies couple that fled to endlessFog instead of the desert and sought out to hide away rather than fight the humans. When humans started to settle endlessFog more heavily, they were discovered, but at that point the humans settling either didn’t care, or were themselves fleeing the wars inter-humans.  
@@ -3608,11 +3799,14 @@
 * **Likes/Dislikes**  
   * Loves Sandworm, and even Sayna.  
   * Loves fish, but says that he hates it as a jab to Neferteri.   
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Dark skin and yellow eyes.  
+  * A gold and orange striped headdress with an animal skull on the front, a long white kilt with wide gold bands and orange stones, and gold sandals.  
 * **Isekai History (Prior to Story)**  
   * 9th Pharaoh. He is Neferteri’s father.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 65 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 180cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -3657,12 +3851,16 @@
 * **Likes/Dislikes**  
   * Prefers Sundeath over anything else. Hates being too humid, cold.  
   * Loves Lolish, specially preserved in sugar.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Shoulder-length black hair, purple eyes, brown skin and blue eye shadow.  
+  * A white outfit with a black and gold collar and belts with orange drops, gold sandals, and a big turquoise stone with golden claws over the fingers of the left hand.  
+  * Outside, a long hooded cloak in gold and orange stripes with green beads, and striped fur boots.  
 * **Isekai History (Prior to Story)**  
   * Wife of the 9th Pharaoh. She is Neferteri’s mother.  
   * She grew up close to her brother, who is now her long-time husband.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 60 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 169cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -3718,14 +3916,18 @@
   * Hates anything that gets in the way.  
   * If Neferteri was twins, she would have likely married them instead.  
     * Even though Neferteri has not, they both still have feelings for her.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Brown skin and orange-red eyes.  
+  * A gold and black striped headdress, a sleeveless top of black, green and gold scales, a white and gold kilt with green diamonds on the front, gold armbands with red stones, and black sandals.  
+  * Looks the same as Bata, on purpose.  
 * **Isekai History (Prior to Story)**  
   * Born as twin and grew very close to his brother. From early childhood, they both were treated like some sort of deity, so they developed a profound narcissism of them being better than anybody else, and the only other person that was as good as the twin brother.  
   * Eventually the narcissistic personality developed into sexual desires as well, which helped the synchronicity of the brothers at the expense of leaving the Sundeath leadership in an impasse which lasted to this day, where one of them will be the new Pharaoh, but they refuse to do so, as they both need to sit equally on the throne. That issue plus the lack of girls in the family that can fulfill their desire also doesn’t help matters.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 44 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 179cm  
-    * **Weight**: \-kg  
+    * **Weight**: 75kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -3779,14 +3981,18 @@
   * Hates anything that gets in the way.  
   * If Neferteri was twins, she would have likely married them instead.  
     * Even though Neferteri has not, they both still have feelings for her.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Brown skin and orange-red eyes.  
+  * A gold and black striped headdress, a sleeveless top of black, green and gold scales, a white and gold kilt with green diamonds on the front, gold armbands with red stones, and black sandals.  
+  * Looks the same as Anpu, on purpose.  
 * **Isekai History (Prior to Story)**  
   * Born as twin and grew very close to his brother. From early childhood, they both were treated like some sort of deity, so they developed a profound narcissism of them being better than anybody else, and the only other person that was as good as the twin brother.  
   * Eventually the narcissistic personality developed into sexual desires as well, which helped the synchronicity of the brothers at the expense of leaving the Sundeath leadership in an impasse which lasted to this day, where one of them will be the new Pharaoh, but they refuse to do so, as they both need to sit equally on the throne. That issue plus the lack of girls in the family that can fulfil their desire also doesn’t help matters.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 44 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 179cm  
-    * **Weight**: \-kg  
+    * **Weight**: 85kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -3832,14 +4038,18 @@
     * Pretty lazy.  
 * **Likes/Dislikes**  
   * Loves beer and fat poontang  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long, wavy brown hair and a large, tangly beard. Blue-gray eyes and a big belly.  
+  * A brown hat with the symbol of three ladies, a purple vest over a gray shirt, a wide belt with a round buckle, gray pants and black laced boots.  
+  * A bottle encrusted with sapphires, a wooden mug and a bonemold corkscrew.  
 * **Isekai History (Prior to Story)**  
   * Born and raised in Tolerideme by a lower farming guild. Since his youth, he had a taste for alcohol, so he slowly found himself in the alcohol business. He lucked out in a recipe that went gangbusters, so he created his own guild, and business where once in a while he lucked out again.  
   * Current Alcohol King  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 42 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 178cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-kg  
+    * **Weight**: 185kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -3882,14 +4092,17 @@
 * **Likes/Dislikes.**  
   * Likes people with power.  
   * Does not like dealing with petty things, especially when it concerns petty people.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long, wavy brown hair over one shoulder, light brown eyes and dark red lipstick.  
+  * A tall white hat with pink branches, and a long pink gown with puffy sleeves and a laced gray bodice.  
 * **Isekai History (Prior to Story)**  
   * Grew up in Tolerideme to a family of alcohol makers. Met Jimmie along the way, so she became his first mate for life.  
   * She is always open for new business opportunities, even the bad ones due to her gullibility.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 35 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 178cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-kg  
+    * **Weight**: 200kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -3931,13 +4144,16 @@
   * She Loves to care for the three children.  
   * She Loves to assist the business in any way she can.  
   * She Loves Domar recipes, and Sanbi fish.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Brown hair with bangs, and blue eyes.  
+  * A tall dark red hat with a symbol of three ladies and a white veil, and a long green gown with a gold and dark red trim.  
 * **Isekai History (Prior to Story)**  
   * Grew up in a family of Domar producers. Met, and became his second mate for life on the second time he lucked out with his spirit recipes  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 28 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 176cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-kg  
+    * **Weight**: 190kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries  
@@ -3973,12 +4189,14 @@
     * Lazy  
 * **Likes/Dislikes**  
   * Mother’s Milk, Domar barley. Baby food.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * A baby with red cheeks and a single tuft of brown hair, wrapped in a purple blanket.  
 * **Isekai History (Prior to Story)**  
   * An orgy leads to Isabel giving birth to Brandi. Patternity test pointed to Jimmie so he’s taking care of him too (as in paying for child support)  
     * First son to Jimmie & Isabel  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 0 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: \-cm  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -4024,11 +4242,14 @@
 * **Likes/Dislikes**  
   * Loves food, and being with her mother in order to replicate her behaviours.  
   * Hates Nina, but has to tolerate it because she would get in trouble.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Long, wavy brown hair and golden-brown eyes.  
+  * A tall pink hat with red branches, a long pink dress with a gray front and white sleeves, and red shoes.  
 * **Isekai History (Prior to Story)**  
   * First Daughter to Kianna & Jimmie  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 5 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 124cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -4071,11 +4292,14 @@
     * Cowardly  
 * **Likes/Dislikes**  
   * She loves reading, and helping Isabel with Whoop-Ass tasks, that she can do of course.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Very long pink twin-tails with small flowering branches in them, and green eyes.  
+  * A blue dress with a pink bow and a flower on the front, and pink shoes.  
 * **Isekai History (Prior to Story)**  
   * Second Daughter to Kianna & Jimmie  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 3 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 113cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -4120,6 +4344,10 @@
     * Narrow-minded  
 * **Likes/Dislikes**  
   * Loves farming, and everything related to it. Also the food that comes out of it.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Curly gray hair, a gray mustache, gray eyes and a big smile.  
+  * A tall straw hat with a sprig of Wood People leaves, a blue-gray vest over a white shirt, dark pants and laced black boots. All of it with some dirt.  
+  * A shovel hangs from the belt, next to a round gold buckle. Often carries a Fanchaki under one arm.  
 * **Isekai History (Prior to Story)**  
   * Born and raised in Tolerideme to one the best and largest farming guilds  
   * Due to his charismatic attitude and depth of knowledge in farming, he ended up as Farm King when he was 20 years old which is rather young  
@@ -4128,9 +4356,9 @@
   * Had an affair with Aurora which led to Aurora having a kid about 8 years ago, and worked out a deal with Itagiba & Coema, so that Luny does not discover. Eiri inherited the secret when she became King-maid. (See World Lore Q&A › Lore Consistency, #260.)  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 59 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 175cm (See World Lore Q&A › Lore Consistency, #415.)  
-    * **Weight**: \-kg  
+    * **Weight**: 160kg (See World Lore Q&A › Old Notes, O17.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * Darfaries.  
@@ -4168,6 +4396,10 @@
 * **Likes/Dislikes**  
   * She loves to try different foods, and drinks.  
   * She hates when anyone tries to take her previous Alford.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Black hair tied back, green eyes and tanned skin.  
+  * A wide brown hat with Wood People leaves and pink flowers, a brown laced vest over a white dress with some dirt on it, and dark boots. The large pockets are kept from the Sanbi court mage dress.  
+  * A big shovel.  
 * **Isekai History (Prior to Story)**  
   * Born and raised in ForWay City to merchant parents  
   * They would sometimes take her on travels, and she began to fall in love with the countryside, especially Tolerideme.  
@@ -4222,6 +4454,9 @@
 * **Likes/Dislikes**  
   * Like flowers, of every kind.   
   * She likes food, especially sweets.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Short light blonde hair and brown eyes.  
+  * A wide red hat decorated with Wood People leaves, a black and blue maid dress like the castle's with a blue bow, and tall black boots.  
 * **Isekai History (Prior to Story)**  
   * Grew up in Tolerideme, and worked through various jobs in life.  
   * On 1,034 A.G. she had an affair and child with Alford, and to prevent Luny from finding out, Alford made a deal with Itagiba (and Eiri) to get Aurora to work there.  
@@ -4281,11 +4516,15 @@
 * **Likes/Dislikes**  
   * She loves food of all kinds and shapes. She would eat her weight everyday if she could.  
   * Dislikes people who try to take advantage of her, and people around her. Hates to lose trust in someone that she once trusted.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Pink hair with white strands down to the shoulders, and teal eyes.  
+  * At home: a pink and white striped dress with white sleeves, a dark blue scarf and cape, and pink shoes.  
+  * Later on: a plain white dress with a brown belt, a pink outfit with dark red trim like the Wood People Picker's, or a blue and red dress with a white apron.  
 * **Isekai History (Prior to Story)**  
   * Born, and grew up north of Tolerideme. Her parents are traders, so she traveled a bunch with them picking up information about the world. She learned how to read while traveling, but never went to school.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 12 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 126cm in Arc 2, 139cm in Arc 3, 146cm in Arcs 4 and 5 (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -4345,11 +4584,15 @@
   * Loves money, being the center of attention and being treated as superior to other people.  
   * Hates having to be on the same level as other people, especially when someone that she considers “lucky” goes above her in life. She also hates when she loses grips on persuading someone.  
   * Loves to adorn expensive clothing, or at least calling cloth, and drink fine drinks/food.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Short, curly blonde hair, golden eyes and red lipstick.  
+  * A long black dress with white flowers, a wide gold belt with a chain, and red earrings.  
+  * Several necklaces at once, one with big green stones, and a ring with a blue stone.  
 * **Isekai History (Prior to Story)**  
   * Born in Broken-Tree as Laramy’s cousin, then found her way into Tolerideme, then Forway when she got slightly rich. However, she ended up back in Broken-tree after losing all her money gambling. She is trying to find ways to come back to the city and regain her old life.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 32 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 143cm  
     * **Weight**: 64kg  
 * **Soul Energy Capabilities**  
@@ -4401,13 +4644,16 @@
 * **Likes/Dislikes**  
   * Likes to be with her family, and do things together. Her wanderlust is not as strong as Laramy’s.  
   * She hates seafood ,or anything with a fishy taste. It makes her gag profusely.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Orange hair down to the shoulders, and red-brown eyes.  
+  * A light purple top over a dark purple collar, a long black skirt, and a dark red pendant.  
 * **Isekai History (Prior to Story)**  
   * Alive and traveling with Dalila until the accident at the Magina farm: Harry, in his Hifuna beast form, killed them. (See World Lore Q&A › Lore Consistency, #274.)  
   * Grew up in Forway to several brothers and sisters. Parents were never home as they worked their asses off, so she developed a “figure it out” and “roll with the punches” instinct. She worked at a bar when she met Laramy, and the thought of traveling around with such a lovely man sparked her interested  
     * Also her worry of him being taken advantage of was part of it.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 41 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 156cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  
@@ -4461,12 +4707,15 @@
   * Anything he hasn’t tasted/drank before is an immediate yes for him.  
   * He loves meeting people.  
   * Hates arguments/fights.  
+* **Appearance** (See World Lore Q&A › Old Notes, O14.)  
+  * Short hair between gray and white, and dark gray eyes.  
+  * A thick green sweater with dark stripes, two pockets and dark cuffs, dark pants and brown shoes.  
 * **Isekai History (Prior to Story)**  
   * Alive and traveling with Dalila until the accident at the Magina farm: Harry, in his Hifuna beast form, killed them. (See World Lore Q&A › Lore Consistency, #274.)  
   * Born and raised in Broken-Tree to a family of friendly traveling merchants. Spent his life traveling around, and met Honati later in life in Forway.  
 * **Stats**  
   * **Book \-**  
-    * **Age**: \-  
+    * **Age**: 53 (See World Lore Q&A › Old Notes, O15.)  
     * **Height**: 171cm (See World Lore Q&A › Lore Consistency, #415.)  
     * **Weight**: \-kg  
 * **Soul Energy Capabilities**  

@@ -168,6 +168,10 @@
 * **Bahyum Castle Period (\~1,500 B.G \- \~855 B.G.)**  
   * They built the biggest research station ever, called Bahyum, where they attempted to create an automated army factory, but they struggled to control it—it always had a life of its own.  
   * \~855 B.G. With a coordinated attack from the Lishies, Naked Bruntos, and a sudden turn for the worse within the Bahyum castle (sabotage), the Buhraies were in a pinch. However, they were too stubborn to fight together, and they began to lose ground against Naked Bruntos and Lishies.  
+  * \~855 B.G. The Naked Bruntos invaded the castle, but due to its living nature, they were unable to kill off everyone inside. Instead, they left a small guard post that waited outside for months, in hopes of killing anyone driven out by hunger. (See World Lore Q&A › Old Notes, O6.)  
+    * Two legends are still told about this siege: (See World Lore Q&A › Old Notes, O7.)  
+      * A single man killed a hundred of the ancient species to keep his comrades safe while breaking into the castle.  
+      * An orphaned boy took up the bow to avenge his love.  
   * \~855 B.G. The Buhraies activated their last defenses by unchaining Wood People, but they mindlessly attacked everyone and everything.  
     * \*Unchaining as in removing the Fost Stone from the top of the Wood People  
     * Over the years, it rapidly multiplied, and as it expanded, it killed countless humans. However, humans figured out how to use the Fost Stone to their advantage and built villages with Wood People surrounding it.  

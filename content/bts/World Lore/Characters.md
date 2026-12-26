@@ -29,6 +29,11 @@ In Vol 1 he signs for a 500-sapphire debt. Eiri's "thirty-nine years" to pay it 
 - **Strengths:** adaptable; amicable; caring; curious; funny; sincere; ecchi, and easily impressed by beauty.
 - **Flaws:** dependent; insecure; claustrophobic; cowardly, especially around things he has never seen before, but he can be egged on to change his mind.
 - **Likes and dislikes:** he enjoys the food, especially as he develops a taste for this new world's dishes. Loves experimenting in the kitchen and discovering new things. Afraid of danger.
+- **Appearance:**
+  - Black hair, blue eyes and a stubble that comes and goes. Starts out heavy, and gets a lot slimmer over the course of the story.
+  - At Sanbi Castle: a dark blue uniform with a yellow collar and the Sanbi fish on the back, or a brown outfit with Sanbi scales on the collar and sleeves, blue boots and a satchel.
+  - As an adventurer: a brown leather vest with four pockets and pale blue scales on the shoulders over dark purple clothes, brown boots, a round shield with the Sanbi fish on it, and blades with feathers on the handles.
+  - Along the way: a red mohawk, flames on the arms, a half-Bagarisa beast form with tusks, claws and a burning tail, and a spell of white hair in the pink Wood People Picker uniform.
 - **Interface:** Bagarisa. He can't use the Darfaries interface, since he has no Finaies or Buhraies blood.
 
 | Book | Age | Height | Weight |
@@ -56,6 +61,7 @@ Magi grew up with loving parents and would likely have become a historian, but t
   - Automatic behaviors: she sometimes falls asleep while eating without even realizing it.
   - Hallucinations and vivid dreams when waking up or falling asleep.
 - **Likes and dislikes:** likes fruits and vegetables in general; loves Domar baking and Sanbi fish; not as fond of meat. Likes pink, and feeling cozy and protected under blankets. Hates the cold, and people who pry into her life.
+- **Appearance:** Black hair past the shoulders and purple-pink eyes. A pink headband with blue stones hanging from it. A white and pink vest and skirt over black sleeves and leggings, and light brown ankle boots. A leather strap with blue studs holds a quiver of arrows and a bow on the back.
 - **Interface:** Darfaries.
 
 # Fernan Blood Blue-Flower-Red-Bone
@@ -74,11 +80,12 @@ He died on an expedition, killed by his Black Sapphire colleagues on Fuhrair: he
 - **Strengths:** adventurous; caring; charming; compassionate; genuine; romantic; warm; trusting; brave; selfless.
 - **Flaws:** disobedient at times, especially when he thought someone's plan needed changing on the fly; nosy; dependent; pessimistic.
 - **Likes and dislikes:** loved jerky, and tiny girls. Loved tasting new dishes and drinks, and being at the center of a crowd, talking with people and building relationships.
+- **Appearance:** Wavy black hair down to the neck and reddish-brown eyes. Dark gray plate armor with dark red panels and red spikes on the forearms, and a strap of blue-feathered arrows across the chest. His bow is nearly as tall as he is, with gold tips and a row of red fangs along it.
 - **Interface:** none; he couldn't use the Darfaries interface, since he had no Finaies or Buhraies blood.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 181 cm | ? |
+| ? | 45 | 181 cm | ? |
 
 # Hiromi High-Gandew Tough-Hammer
 
@@ -96,6 +103,7 @@ On 1038 A.G. Paulin 98th (Sunnulow), after many adventures, he got way too drunk
 - **Strengths:** adventurous; empathetic; jovial; dynamic; relaxed and friendly with strangers; a teacher, especially about Darfaries and Gandew things; protective of what he holds dear.
 - **Flaws:** flies off the handle when what he holds dear is disrespected; opinionated; slightly disobedient; adventurous; rambly.
 - **Likes and dislikes:** exploring; a good listener; alcohol; Yacamim, despite her rudeness. Dislikes people who get in his way or mess with what he holds dear.
+- **Appearance:** A red and green mohawk, brown eyes, big lower tusks and rings in the ears. Darfaries veins on the hands. A brown face guard, green and red chitin armor, a white fur collar, a loincloth of hide and a brown cape. A long red and green scythe with extra blades under the main one.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -126,6 +134,10 @@ He's very subservient to [Neferteri](#neferteri-sanbi-royal) and models himself 
   - **Strengths:** serious; reserved; meticulous; shy; tidy; dogmatic; orderly.
   - **Flaws:** near-mute (speaks only when needed); dull; tense; boring; slight OCD issues; jealous; avoids fights.
 - **Likes and dislikes:** fish and light-tasting food; not really fond of jerky; loves bread. Cleans his armor after taking it off.
+- **Appearance:**
+  - Short blonde hair, green eyes and a muscular build.
+  - Without the Stinger armor: plain dark gray pants and black shoes, or silver plate armor with gold edges and a sword strapped to the back.
+  - As The Stinger: gold and silver chitin-like armor that hides the face, with a striped horn on the helmet, spikes on the shoulders, knees and feet, and long blades on the forearms. It travels in a large bag.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -147,11 +159,12 @@ He's very subservient to [Neferteri](#neferteri-sanbi-royal) and models himself 
 - **Strengths:** likes to get to the bottom of everything, leaving no stone unturned; detail-oriented; a sense of justice (his version of it: if he suspects you of something, he'll torture the information out of you); trusts his gut, sometimes too much, making on-the-fly decisions that go against the plan he just laid out.
 - **Flaws:** narcissistic; looks calm, but his emotions drive him to figure things out without caring about others; careless of other people's feelings even while polite: his politeness is cold rather than sincere.
 - **Likes and dislikes:** hates lies; hates suspicion.
+- **Appearance:** Messy dark purple hair, red eyes and lower tusks. Brown chitin armor over black, with a white tea cup on the front cloth, and a full helmet to match. A battle axe, a sword, and pliers as an "information extraction tool."
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 244 cm | ? |
+| ? | 70 | 244 cm | 176 kg |
 
 # July Forway Tea-Drinkers
 
@@ -169,11 +182,12 @@ You can fully trust her as a party member, but don't pry into her past or try to
 - **Strengths:** persuasive; charming; beautiful; girly; trustworthy; energetic.
 - **Flaws:** pushy; secretive; easily bored, especially with men; aggressive when someone intrudes on her memories or boundaries.
 - **Likes and dislikes:** having fun with men; dating; exploring. She doesn't like [Takeo](#takeo-forway-tea-drinkers), since he found out she was born male.
+- **Appearance:** Cyan hair that turns red halfway down, cyan eyes and earrings. Red and gold armor with silver shoulder and arm guards, a long white cape, tall red boots, and a red skirt with a white tea cup on it. A belt of test tubes with Nari bombs, and a pet Sayna named Mugi in a harness on the chest.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 163 cm | ? |
+| ? | 26 | 163 cm | ? |
 
 # Kaiana Forway Cliff-Jumper
 
@@ -189,6 +203,7 @@ A bit sassy and straightforward, like [Itagiba](#itagiba-sanbi-royal): she's his
 - **Strengths:** principled; sporting; persistent; punctual; focused; reliable; frank.
 - **Flaws:** bitchy; coarse; petulant; temperamental; stubborn; vengeful; condemnatory; can't let things go.
 - **Likes and dislikes:** loves alcohol of any kind. Hates people who don't follow the plan.
+- **Appearance:** Curly light blonde hair and red eyes. A white witch hat, a white outfit and white boots, all with black and wine accents. A nari stick in hand, two wooden cases full of them at the hips, and daggers on the lower legs.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -209,6 +224,7 @@ Born in Sanbi and raised by a poor family in the slums, he talked his way into a
 - **Strengths:** caring; enthusiastic; outgoing; reliable; active; loyal; charming; flexible.
 - **Flaws:** makes everything about himself; grandiose; narcissistic, and lashes out if you mess with his looks; vain; superficial; moody; condemnatory; insecure; jealous.
 - **Likes and dislikes:** an Amethyst adventurer, picky about his quests. Loves makeup, looking good and matching accessories to his clothes. Loves blue. Hates fat Tolerideme people ("it's unbeauty"). Loves talking about himself, especially what he's done. Hates combat, and prefers verbal arguments.
+- **Appearance:** Short black hair, red-pink eyes, and blue lips and eye shadow. A dark blue and gold cap with a blue Winga feather, and Sanbi leather armor covered in blue scales. A katana, a blue short bow, a quiver of Sanbi scales, a brown pouch and a hand mirror.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -231,11 +247,12 @@ To her surprise, that same adventurer, [Fernan](#fernan-blood-blue-flower-red-bo
 - **Strengths:** a bookworm, versed in the kingdom's history; disciplined; clever; subtle; articulate, a wordsmith; understanding; curious about the occult, especially the Finaies.
 - **Flaws:** cowardly; dogmatic; calculating; self-indulgent; somewhat fragile; overcritical at times, since she overanalyzes some situations.
 - **Likes and dislikes:** loves books and tea, and slowly munches on Waterfall finger cakes whenever she can. Hates being out in the wild, especially near or in forests, because of her past.
+- **Appearance:** Long blue hair that gets lighter at the tips, pink-purple eyes, pointy ears and small lower fangs. Darfaries veins down the arms. A dark red sleeveless dress with a black collar and two rows of buttons, and light brown boots. Usually seen with a thick, gold-covered book.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 150 cm | ? |
+| ? | 46 | 150 cm | ? |
 
 # Jonem Blood Blue-Flower-Red-Bone
 
@@ -251,11 +268,12 @@ To her surprise, that same adventurer, [Fernan](#fernan-blood-blue-flower-red-bo
 - **Strengths:** caring; inventive; punctual; genuine; confident (sometimes a bit much); persistent; compassionate; poetic (he loves adding flowery language to his writing about historical facts, as if writing a novel).
 - **Flaws:** argumentative: he loves pointing out the flaws in other people's facts, and can be a bit much; judgmental; moody; petulant; cowardly; thinks he's smarter than he is; sanctimonious at times, like thinking historians are better than adventurers.
 - **Likes and dislikes:** hates blood, guts and anything dirty or messy. Loves reading and writing, and arguing and correcting people whenever he can. Loves sweets and baked goods. Hates Bagarisa nose with cheese.
+- **Appearance:** Short dark blue hair combed to the side, and dark pink-purple eyes. A grayish green tunic and cape, black pants, brown boots, and blue feathers on the belt.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 130 cm | ? |
+| ? | 10 | 130 cm | ? |
 
 # Katsuki Flatland Long-Blue
 
@@ -271,6 +289,7 @@ Born in Gandew, the second children of [Satomi](#satomi-high-gandew-tough-hammer
 - **Strengths:** highly intuitive; direct; perceptive; realistic; fair; impartial; loving toward her sister.
 - **Flaws:** pushy; pessimistic; picky; resentful (about not acting, though she never does); cold; coarse; passive; powerless; grumpy.
 - **Likes and dislikes:** hates rich people, the Red Winga and lustful bastards. Likes abusing the nari gels she's given to escape reality.
+- **Appearance:** Very long, straight light purple hair that turns orange at the tips, yellow eyes, pointy ears and small lower tusks. Darfaries veins on both arms. A Red Winga choker at work. Off work, a simple white dress with white flowers around the neck, and sandals.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -291,6 +310,7 @@ Her story starts like her twin [Katsuki](#katsuki-flatland-long-blue)'s, but her
 - **Strengths:** liberal; pioneering; sympathetic; dynamic; friendly; quick-witted, especially at talking her and her sister out of trouble; positive; stoic.
 - **Flaws:** self-indulgent; insecure; shameless; predatory; doesn't think things through.
 - **Likes and dislikes:** loves sex; likes getting high on nari gel. Loves dried fruit, and being out in the sun (after [Ryo](#ryo-flatland-long-blue) rescues her).
+- **Appearance:** Short light purple hair that turns orange at the tips, yellow eyes, pointy ears and small lower tusks. Darfaries veins on both arms. A Red Winga choker at work. Off work, a short white and purple kimono with a flower pattern, a dark red sash and dark red sandals.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -311,6 +331,7 @@ The son of a human and a Wozefaries, merchants who taught him the ropes. He took
 - **Strengths:** secretive; harmonious; curious; organized; compassionate; gentle; open-minded; cool as a cucumber; doesn't let other people's status affect him.
 - **Flaws:** temperamental; changeable; contemptuous, intolerant and impatient when he gets temperamental; quick to act without really thinking things through.
 - **Likes and dislikes:** likes money, but above all the deals that make it: bargaining thrills him! He indulges his sexual appetite once in a while, but [Katsumi](#katsumi-flatland-long-blue) lit the fire of his passion like no girl ever had.
+- **Appearance:** Slicked-back black hair with gray streaks, deep blue eyes, pointy ears and lower fangs. Darfaries veins on the arms. A deep blue cape with a gold edge that reaches the ground, a brown shirt, beige shorts and brown boots.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -331,11 +352,12 @@ Born to Darfaries parents who threw her off the Goodbye Cliff, she was rescued b
 - **Strengths:** practical; tidy; sincere; honest; eloquent; clear-headed; instinctive; a hoarder, and protective of her loot.
 - **Flaws:** blunt; finicky; sanctimonious; judgmental; vague; ignorant; boastful; apathetic about anything outside her immediate view; harsh.
 - **Likes and dislikes:** likes cleaning, especially her own things. Hates people poking around her stuff, especially borrowing without asking (usually Mimi). She expects people to do better and improve, and when they don't, she can be a bit too harsh.
+- **Appearance:** Long green hair in a high ponytail, bright purple eyes, pointy ears and small lower tusks. Darfaries veins on the arms. Wears the pink Wood People Picker uniform with dark red trim and the Picker logo on the chest.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 139 cm | ? |
+| ? | 15 | 139 cm | ? |
 
 # Mimi Flatland
 
@@ -351,11 +373,12 @@ Born in Gandew and thrown off the Goodbye Cliff (no one knows her parents), she 
 - **Strengths:** friendly; hardworking; caring; dynamic; stoic (partly because she's forgetful); clumsy.
 - **Flaws:** a slow learner; dim-witted; disobedient; forgetful; superficial; quick-tempered; impulsive; gets frustrated over things she can't control.
 - **Likes and dislikes:** loves sweets, playing with people's hair, and helping. Doesn't like being called out on something she should know but forgot, and can burst into tears if people keep prodding her.
+- **Appearance:** Very long green hair, bright purple eyes and small lower tusks. A red Tolerideme hat with a white flower pattern on the brim, and a pink outfit with dark red trim, like the Wood People Picker's.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 70 cm | ? |
+| ? | 15 | 70 cm | ? |
 
 # Kozaku Forway
 
@@ -373,12 +396,13 @@ He plunged into a life of crime, and one day found a Walking Heart stone that me
 - **Strengths:** organized; keen; objective; scrupulous; thorough.
 - **Flaws:** mean; aggressive; intolerant; unkind; jealous; a hoarder; anxious.
 - **Likes and dislikes:** likes obedience, and following the plan; hoarding more stuff. Hates disobedience, insubordination, and above all any attempt to tarnish his image.
+- **Appearance:** Skin half yellow and half red, with one yellow eye and one red. Very dark red hair, pointy ears and big lower tusks. Flames run along the shoulders and chest. Cream-colored pants, and barefoot. Large blue-gray metal claws over both hands.
 - **Interface:** Darfaries, plus a Walking Heart stone.
 - **Skills:** his muscles tense and his veins pop, and then he can rip someone's head off with a single punch. He can keep punching without stopping, but he could easily die if no one stops him before he spends all his Soul Energy.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 207 cm | ? |
+| ? | 108 | 207 cm | 115 kg |
 
 # Laura Forway White-Bell
 
@@ -394,11 +418,12 @@ Laura started out as a prostitute, but she was astute: she built connections and
 - **Strengths:** careful; educated; ambitious; keen; eloquent; modest, to keep the size of her business hidden.
 - **Flaws:** picky; dogmatic: her principles are the truth, and everyone working under her must follow them or pay the consequences (see the [Red Winga](/lore/factions/#red-winga)); callous; greedy; cold; crafty; deceitful; uses people for her own goals.
 - **Likes and dislikes:** likes spirits and strong liquors, especially fruity ones, and refined cheeses, meats and the like. Hates fish, even the smell of it.
+- **Appearance:** Dark green hair in two braids with lighter ends, and dark red eyes. A long red dress with white lace and puffy white sleeves, and red shoes. Several necklaces of sapphires and pearls, and rings with green and blue stones.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| 3 | 30 (from her birthday) | 151 cm | 54 kg |
+| 3 | 30 | 151 cm | 54 kg |
 
 # Yosuke Forway Wood-People-Picker
 
@@ -414,11 +439,12 @@ Born in Forway to a Sundeath mother and a well-off Wozefaries father. He grew up
 - **Strengths:** friendly, though he can flip to verbally aggressive; enthusiastic; positive; fairly trusting; frank; polished; principled; charismatic; charitable.
 - **Flaws:** fanatical; blunt; truculent, especially about cooking; an overworker; expects others to dance to his rhythm, especially in his kitchen.
 - **Likes and dislikes:** loves food, and above all its variety.
+- **Appearance:** Almost bald, with a little dark orange hair on the sides. Dark green eyes, wrinkles, and small lower tusks. Darfaries veins on both arms. The pink Wood People Picker uniform with dark red trim. Its logo, a two-pronged fork and a spoon in one, is on the chest. A big kitchen knife with a cloth.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 143 cm | ? |
+| ? | 80 | 143 cm | 46 kg |
 
 # Rimir Forway
 
@@ -434,11 +460,12 @@ A true Forway boy, meaning he grew up on the streets. You'd expect him to be str
 - **Strengths:** focused; efficient; reliable; self-disciplined; upright; thorough; principled; quick.
 - **Flaws:** hesitant; fanatical; finicky; insistent; passive; inflexible; aimless.
 - **Likes and dislikes:** dislikes vagueness and room for interpretation. Loves a sense of order, and a queue of things to do.
+- **Appearance:** Spiky blond hair, brown eyes, brown skin and freckles. Wears the pink Wood People Picker uniform with dark red trim and the Picker logo on the chest.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 183 cm | ? |
+| ? | 27 | 183 cm | ? |
 
 # Francisco Forway Tea-Drinkers
 
@@ -454,11 +481,12 @@ He grew up in Gandew as your usual Gandew-proud Darfaries, until a booze-filled 
 - **Strengths:** trusting; not pushy; loving and family-centered; agreeable; friendly; positive.
 - **Flaws:** too trusting; too soft; unambitious.
 - **Likes and dislikes:** drinks tea, after developing a taste for it, and fruit too. Doesn't eat as much meat as other Darfaries.
+- **Appearance:** Messy dark purple hair, a full beard, red eyes, pointy ears and sharp lower fangs. Always on vacation: a pink and white V-neck shirt with a tea cup on the pocket, dark blue shorts with a drink pattern, and flip-flops.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 278 cm | ? |
+| ? | 182 | 278 cm | ? |
 
 # Biny Forway Cliff-Jumper
 
@@ -474,11 +502,12 @@ He grew up in Gandew as your usual Gandew-proud Darfaries, until a booze-filled 
 - **Strengths:** stable; strong; mature; independent; generous, investing in adventurers; resourceful; a delegator; persuasive, sometimes a bit much.
 - **Flaws:** inefficient; cunning; overthinks; tasteless; materialistic; predatory.
 - **Likes and dislikes:** rolled Steen leaves (smoked), and Steen.
+- **Appearance:** Spiky dark green hair, brown eyes and a scruffy beard, with a Steen stick in the mouth. Black tattoos on the arms and chest that look like veins on fire. A black sleeveless shirt with a red edge, baggy green shorts and flip-flops.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 180 cm | ? |
+| ? | 45 | 180 cm | ? |
 
 # Lofingha Forway Amethyst-Captain
 
@@ -494,11 +523,12 @@ When she was a kid, her mother seemed to be a lazy, uncaring Darfaries, the woma
 - **Strengths:** convinced of her morals; idealistic; passionate; sincere; sporting; powerful; tough but fair; energetic; encouraging; confident; loyal.
 - **Flaws:** intolerant; insensitive; tactless; temperamental; cruel; angry.
 - **Likes and dislikes:** loves seeing people grow under her wing, and seeing her morals take root in them, and the loyalty that comes from it. Hates laziness and unwillingness.
+- **Appearance:** Blonde hair and big lower tusks. The floppy tips of her ears are cut off. White and gold Forway guard armor over black, with leg guards, and a black Forway cap.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 197 cm | 104 kg |
+| ? | 32 | 197 cm | 104 kg |
 
 # Arukia Long-Bridge
 
@@ -527,6 +557,10 @@ In Vol 4 she carries [Harry](#harry-sanbi) from the hideout near Dead Fish to Fo
 - **Strengths:** flexible; resourceful; logical; punctual; sensitive; quick-witted; strong; playful; slightly ecchi; willing (more so as maid Arukia).
 - **Flaws:** unhappy; secretive; moody and easily annoyed; stingy; superficial; stubborn; insulting; disloyal; aimless in her life goals; careless; a procrastinator; quick-tempered.
 - **Likes and dislikes:** likes looking pretty, and loves teasing men to bend them to her will. Likes Lonllow and cute Bruntos, and bonded with a girly one.
+- **Appearance:**
+  - As the maid: long, wavy brown hair, light blue eyes, and a blue butterfly clip with small gold butterflies hanging from it. Tends to stick out the tip of the tongue.
+  - Under the disguise: long, messy red hair and purple eyes.
+  - A black and blue maid dress with black boots, later a blue one with a scale pattern, a white apron and blue shoes. On days off, a light blue top, a purple skirt, a small brown pouch and sandals.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -548,11 +582,12 @@ Her story is similar to [Arukia](#arukia-long-bridge)'s, except that it was [Lau
 - **Strengths:** firm; considerate; gentle; optimistic; punctual; obedient; loyal; to the point when talking business, and quite playful with her words with customers.
 - **Flaws:** dull; listless; willful; vague.
 - **Likes and dislikes:** loves her family, and is trying to bring them all to live in Forway, though she doesn't make enough yet; for now, she can at least save for emergencies. Loves flowers and the scent they give off when they bloom. Loves Laura for the opportunity she gave her.
+- **Appearance:** Long, wavy light blonde hair and red eyes. A brown laced bodice over a white blouse with puffy sleeves, a blue skirt with a white trim, and brown shoes.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 175 cm | 66 kg |
+| ? | 21 | 175 cm | 66 kg |
 
 # Nailah Rebula
 
@@ -568,11 +603,12 @@ Her parents came from Sundeath and ended up in a village nearby. She married a m
 - **Strengths:** sensitive; creative; harmonious and calm; peaceful; loving; hardworking; clean.
 - **Flaws:** shy; selfish; hesitant; forgetful; doesn't like to travel; dependent.
 - **Likes and dislikes:** likes her village, her friends and her family. Dislikes mess, especially at home.
+- **Appearance:** Long black hair, orange-brown eyes and dark skin. A brown laced vest over a cream blouse, and a long cream skirt with small beads at the waist.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 171 cm | ? |
+| ? | 35 | 171 cm | ? |
 
 # Severino Rebula
 
@@ -588,11 +624,12 @@ He grew up in the nearby villages with strict, hardworking parents, followed in 
 - **Strengths:** helpful; active; productive; passionate; stern; empathetic; encouraging; idealistic; stoic; valiant; a sense of justice.
 - **Flaws:** protective; judgmental, since he's idealistic to a fault; tense; demanding; punishing.
 - **Likes and dislikes:** loves working; goal-focused. Despite his tone, he helps those in need, but hates anyone who thinks they can take advantage of him or his family. Loves pies.
+- **Appearance:** Long blonde hair, dark blue eyes and a short beard. A brown laced vest over a cream shirt, cream pants, and tall laced boots. Carries an axe.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 181 cm | ? |
+| ? | 32 | 181 cm | ? |
 
 # Vitor Rebula
 
@@ -608,11 +645,12 @@ The son of [Nailah](#nailah-rebula) and [Severino](#severino-rebula), raised in 
 - **Strengths:** helpful, like his father; idealistic; curious; clean; hardworking; shy; loving.
 - **Flaws:** hesitant; forgetful; reserved; dependent.
 - **Likes and dislikes:** loves pies too, especially fruity ones for dessert.
+- **Appearance:** Short blonde hair, brown eyes and brown skin. A light red and white striped vest over a cream shirt, cream pants and black boots.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 106 cm | ? |
+| ? | 14 | 106 cm | ? |
 
 # Clodoveu Big-Gyut
 
@@ -628,11 +666,12 @@ His mother is from Tolerideme and his father from Gandew, and they had him in Fr
 - **Strengths:** cares for those he considers family; creative; upright; willing; understanding; tolerant; patient; persuasive (he knows how to defuse [Marcus](#marcus-big-gyut) and [Wilson](#wilson-big-gyut)); gregarious.
 - **Flaws:** a killjoy; a procrastinator; boring; detached; daydreams too much, especially about what-ifs, and ends up not doing anything; shameless.
 - **Likes and dislikes:** likes harmony. Really likes putting food on twinks' bodies and licking it off.
+- **Appearance:** Brown hair combed back, with the shaved sides painted teal, yellow eyes and a goatee. No shirt, just a metal-scaled pauldron on a strap, brown cargo shorts with blue sides, and flip-flops. A two-handed mace with a huge spiked head.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 207 cm | ? |
+| ? | 55 | 207 cm | 95 kg |
 
 # Marcus Big-Gyut
 
@@ -648,11 +687,12 @@ From Big-Gyut. He grew up in a poor household and ended up in a life of crime, s
 - **Strengths:** efficient; steadfast; straightforward; discreet; incisive.
 - **Flaws:** abrasive; arrogant; boastful; self-indulgent; temperamental; not detail-oriented; truculent.
 - **Likes and dislikes:** hates people above him, or anyone who makes a point of being above him. Likes most food, except what clearly tastes funky, and especially raw things.
+- **Appearance:** Bald, with dark skin and yellow eyes. A long, buckled Bagarisa hide coat with a red fur hood, and tall black boots with buckles. A short sword shaped like a scimitar, and two black pouches on the belt.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 167 cm | ? |
+| ? | 42 | 167 cm | 69 kg |
 
 # Wilson Big-Gyut
 
@@ -668,11 +708,12 @@ The middle child of parents too busy with the younger kids and work to give him 
 - **Strengths:** funny; liberal; enthusiastic; curious; humorous; plucky and courageous; self-confident.
 - **Flaws:** lazy; careless; dumb; materialistic; greedy.
 - **Likes and dislikes:** bows, arrows, nari gels, cool or exotic Soul Energy items and the like. He likes food, but nothing ever really tickles his fancy.
+- **Appearance:** Punk hair in long spikes, pink on one side and cyan on the other, and light purple eyes. Orange fur clothes over black, with fur arm and leg guards, and a big brown backpack. A copy of Fernan's bow, made from memory.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 167 cm | ? |
+| ? | 20 | 167 cm | 76 kg |
 
 # Maicon Forway Black-Dove
 
@@ -688,11 +729,12 @@ Born in Crossroads as Maicon Crossroads Black-Dove (he updated his badge to Forw
 - **Strengths:** a negotiator; incisive; logical; organized; knowledgeable; self-confident; straightforward; well-read; well-rounded; responsive; a leader.
 - **Flaws:** greedy; lustful; uncharitable; narcissistic; naughty; a killjoy; intrusive, sometimes far too intrusive; fixed on his objectives; superficial.
 - **Likes and dislikes:** fine dining and drinks; loves fancy fruity drinks. Hates being mistaken for a Toleridemian, yet loves being big, since it gives him a sense of a barrier between himself and others (not that he's aware of it): food as a source of security and feeling good. For some reason, he doesn't like thirty-smalladi-long subs.
+- **Appearance:** Long, silky gray hair, red eyes, a thin mustache and a very wide grin. A long beige coat with wavy purple trim, and purple fluff on the dark green sleeves. A belt of gold and jewels, and rings, one of them with a big blue stone.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 157 cm | ? |
+| ? | 28 | 157 cm | 72 kg |
 
 # Nooru High-Gandew Tough-Hammer
 
@@ -710,11 +752,12 @@ Over the years, he enacted rules more favorable to the Darfaries, like allowing 
 - **Strengths:** playful; friendly; enthusiastic; fearless, except with his wife; inventive; relaxed; discreet; sympathetic; not stuck in tradition, yet resolute in helping Gandew and its people, even those kicked down the mountain; helpful; communist.
 - **Flaws:** lustful; secretive; passive with his wife; too self-conscious at times, especially about keeping his secrets from leaking.
 - **Likes and dislikes:** likes nice people, especially those who aren't hellbent on tradition, or who like Wozefaries. Loves meat and Gyut milk, though he rarely drinks it, since it makes him the butt of jokes: Gyut milk is free for infants.
+- **Appearance:** Dark purple hair braided back, a mustache and goatee to match, dark yellow eyes, and one tusk missing. Brown chitin armor over yellow cloth, with a white fur collar. A huge metal club covered in spikes.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 245 cm | ? |
+| ? | 120 | 245 cm | 170 kg |
 
 # Satomi High-Gandew Tough-Hammer
 
@@ -730,11 +773,12 @@ The first and only child of the previous king, and one of the most beautiful Dar
 - **Strengths:** caring; traditional; responsible; sincere; thoughtful; capable; captivating; upright.
 - **Flaws:** narrow-minded; charmless; dogmatic about Gandew's ways and culture, and quixotic about it; xenophobic; pompous and patronizing toward non-Darfaries.
 - **Likes and dislikes:** loves Gandew and its people. Hates her husband's "dark side", but doesn't want to disturb the status quo, so she keeps it hidden. Loves strong beer; hates milk.
+- **Appearance:** Light blue hair tied up in a bun, light blue eyes and lower tusks. Darfaries veins on the forearms. A light blue blacksmith apron over white clothes with rolled-up sleeves, and tall black boots. All of it with some soot. A big engraved hammer over the shoulder, and a smaller tool in the apron pocket.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 248 cm | ? |
+| ? | 90 | 248 cm | ? |
 
 # Tarou Mid-Gandew Strong-Leg
 
@@ -750,6 +794,7 @@ Born in Forway to a middle-class family, he's a man with a long history of conne
 - **Strengths:** open-minded about deals; a listener; fair; daring; unassuming; uncomplaining; versatile; respectable; a negotiator; level-headed.
 - **Flaws:** greedy; elitist; a sellout; self-serving; uncharitable; untrustworthy.
 - **Likes and dislikes:** loves business opportunities and drinking, and chews Steen leaves in his spare time. Dislikes people sneaking around his business: he'd rather they come talk to him directly and maybe negotiate a better deal.
+- **Appearance:** White and dark blue hair in a tall ponytail, deep orange eyes, and tusks painted yellow. A long dark blue coat with white fur trim over a purple robe and a striped collar, and buckled black boots. A chitin belt with three round emblems on it.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -784,6 +829,7 @@ He knows [Harry](#harry-sanbi) only as the Sanbi Eye, and nothing about the expe
 - **Strengths:** friendly; caring; mischievous; ecchi (especially when drunk); action-oriented; capable; charming; optimistic; "let it be"; self-important, especially if someone tries to compete; open-minded.
 - **Flaws:** procrastinates on anything not due soon; facetious; not very bright, and doesn't think things through carefully; acts on the spur of the moment.
 - **Likes and dislikes:** loves Fanchaki (eating them), beer, good times and a good dinner with family; competing with people.
+- **Appearance:** Dark purple-blue hair combed back, with the royal blue strands of the Sanbi royalty, and red-brown eyes. A blue tunic with a scale pattern and a yellow front, a white collar with blue stones, a long white cape, and brown shoes.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -809,6 +855,7 @@ Her own reason for approving Gabiro's project differed from [Itagiba](#itagiba-s
 - **Strengths:** idealistic; organized; charismatic; elegant; charming; a long-term planner; loving, wishing the best for her kingdom; emotionally mature; fair; creative. Paper trails and contracts are her thing: she uses contracts to extract duties and make sure people act according to the terms, but her own plans and mental machinations stay in her head; she avoids writing them down, so they can't leak to prying eyes.
 - **Flaws:** uses narcissistic manipulation tactics (switching to fawning, for example); would rather die than publicly take responsibility and look weak, and when cornered, her instinct is to destroy all evidence; secretive; self-indulgent; vague; cunning; seems plodding to outsiders who don't understand how her mind works; can come across as emotionless.
 - **Likes and dislikes:** loves her family, even Itagiba when he gets drunk: she complains, but by now she accepts it's part of who he is. Loves wine and vegetables in general, and Domar bread is her passion. Her perfume, rose water with notes of wine, is popular in Sundeath. She dislikes anything that interferes with her plans, especially Itagiba getting too drunk during his speeches. Part of her hates the fishy smell all over Sanbi, but she has learned to put up with it.
+- **Appearance:** Very long black to dark silver hair with a royal blue strand, purple eyes and brown skin. A long, dark blue dress with gold trim and golden Sanbi scales on the shoulders. Gold cuffs on the arms, and a gold belt with hanging orange drops.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -830,6 +877,7 @@ The first of [Itagiba](#itagiba-sanbi-royal) and [Neferteri](#neferteri-sanbi-ro
 - **Strengths:** active, always on to the next item on her endless to-do list; honest; energetic; sporting; self-confident; witty; skillful; well-rounded; somewhat mature about her feelings, but too self-indulgent.
 - **Flaws:** self-indulgent; forgetful; belligerent; tense.
 - **Likes and dislikes:** loves a fight, or any competition, but only when there's an interesting fight to be had. Hates anyone who gets in her way, and having to deal with pathetic pussies. Likes strong drinks.
+- **Appearance:** Shoulder-length dark purple hair combed back, with a royal blue strand, and purple eyes. A beige vest with a brown belt and arm guards over dark blue clothes, a blue collar with blue stones, and brown boots.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -850,6 +898,7 @@ The second of [Itagiba](#itagiba-sanbi-royal) and [Neferteri](#neferteri-sanbi-r
 - **Strengths:** caring; logical; efficient; loves her sister, and wants to be on her level, but different, though not too different; daring.
 - **Flaws:** jealous of her sister; temperamental, especially when someone pokes her sore spot about being lesser than her sister; aggressive, to make up for her lack of skill; pathetic, as she keeps trying to be like her sister instead of herself; demanding; narrow-minded.
 - **Likes and dislikes:** loves competing, and fruit. She doesn't get along with [Eori](#eori-sanbi-royal).
+- **Appearance:** Dark purple hair in a high ponytail with royal blue strands and a red ribbon, and purple eyes. A brown leather vest and arm guards over dark blue clothes, a blue collar with blue stones, and light brown boots with straps up the leg.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -873,6 +922,7 @@ She's working toward becoming Courtroom Scientist, since she loves Soul Energy i
 - **Strengths:** systematic; organized; scientific; practical; tenacious; affectionate and lustful; daring; persuasive; confident.
 - **Flaws:** smug; impatient; demanding; dependent; impulsive; selfish; narcissistic.
 - **Likes and dislikes:** loves experimenting and being in control: from cooking to nari gels, she wants it all. Loves jabbing at [Yacamim](#yacamim-sanbi-royal) and [Maiara](#maiara-sanbi-royal), since both are way too free compared to her. Likes wearing a different belt depending on her mood (or pajamas). Hates how her mother keeps suppressing her for the sake of the kingdom: she wants control over her destiny, but isn't sure how to break free like her sisters. Are they even really free of it all? Who knows.
+- **Appearance:** Long purple hair with a braid across the top, painted royal blue strands in it, and pink eyes. A sleeveless dark blue dress with a yellow sash, a yellow collar with blue stones, yellow stockings and brown shoes.
 
   ![][image1]
 - **Interface:** Darfaries.
@@ -896,6 +946,7 @@ A happy accident one night ;). Unlike all the other girls, she's pure sweetness:
 - **Strengths:** productive; active; funny; caring; affectionate; adventurous; open; decisive; ambitious; a negotiator.
 - **Flaws:** greedy; protective; forgetful.
 - **Likes and dislikes:** loves Rakujas, fruit and sweets in general, and never misses a chance to barter.
+- **Appearance:** Shoulder-length pink and lavender hair with a royal blue strand, and red eyes. A long pink dress with wide blue-edged sleeves, a blue collar with blue stones, and the Sanbi fish on the front.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -926,6 +977,7 @@ A loud-mouthed prick who only cared about himself; [Harry](#harry-sanbi) never m
 - **Strengths:** idealistic; organized, in some ways, and likes to encrypt his work; responsible; a communicator, in his own way, and he does love his connection with the other Sanbi Royals, in his own way; pioneering; frank; educated.
 - **Flaws:** insulting; thin-skinned; outrageous; opinionated: he thinks everything can be done in an instant, then backs himself into a corner for lack of time, but never asks for more, and always figures something out, even if it means passing the buck for others to figure shit out; difficult; vague; crazy, a lunatic; secretive.
 - **Likes and dislikes:** hates alcohol ("That shit will interfere with my research."). Loves sausage and chewy food, since chewing helps him think, and often chews Lolish roots on the go. Likes people who understand him without needing many words.
+- **Appearance:** Almost bald, with a few white hairs, white eyebrows and a royal blue stripe on the head. Nearly blind, with pale gray eyes. A long black hooded robe with the Sanbi fish on the back, a dark blue belt, blue pockets with nari sticks poking out, and brown shoes. Walks hunched over with a crooked cane covered in Sanbi scales.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -946,6 +998,7 @@ Left at an orphanage in Sanbi, he grew up there, and still lived and worked ther
 - **Strengths:** Gabiro's caretaker, and a partner of sorts, though not as involved or helpful as you'd expect; sincere; agreeable; non-authoritarian; responsive; modest; clean.
 - **Flaws:** hates change; dependent on others; aimless; artificial; blunt; narcissistic; a killjoy; lazy; a bit impatient; passes the buck as quickly as possible; uncaring; pessimistic.
 - **Likes and dislikes:** loves peace and quiet. Likes eating dinner alone, or with Gabiro while they research.
+- **Appearance:** Short, pointy dark silver hair with a royal blue strand, and dark brown eyes. A long dark blue robe with gold stripes over black clothes, two black pockets with nari sticks poking out, and brown boots.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -969,6 +1022,7 @@ Since Vol 1, she's no longer as subservient: she has more sass, pushes back, and
 - **Strengths:** playful; ecchi (unfazed by male genitals); friendly; flexible; personable; spontaneous; sympathetic; tidy; caring; trusting.
 - **Flaws:** somewhat wavering; gets stuck in some emotions, and takes a while to climb out of emotional pits; insecure; indecisive; facetious; gullible; disruptive, talking over people.
 - **Likes and dislikes:** loves a good joke or comment, with no no-go zone for funny remarks. Dislikes anyone being pushy with her maids, or with anyone else; she likes people to have their freedom. Loves fish and being clean, and fruity sweets, especially crunchy finger cakes or anything like them.
+- **Appearance:** Light blonde hair with a royal blue strand, and bright green eyes. A dark blue beret, a blue and yellow ruffled dress with a yellow bow at the neck, and brown shoes.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -990,11 +1044,12 @@ Coema grew up in Sanbi and was King-maid before [Eiri](#eiri-sanbi-royal). She c
 - **Strengths:** conscientious; empathetic; romantic; willing; independent; a busybody.
 - **Flaws:** shameless; ecchi (she'll play with male genitals without batting an eye); patronizing; compulsive; disruptive.
 - **Likes and dislikes:** loves relaxing, talking with people and socializing in general; loves prying into her daughter's affairs; loves helping people, especially if it bothers the people she hates. Doesn't like fatty foods.
+- **Appearance:** Blonde hair and green eyes like Eiri's, with curls at the back and white flowers in it. A blue dress with a golden scale pattern and a necklace of yellow flowers, or a blue and yellow ruffled one with long yellow gloves. Brown shoes.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 168 cm | ? |
+| ? | 52 | 168 cm | ? |
 
 # Sora Sanbi Blue-Glass
 
@@ -1010,6 +1065,7 @@ Born in the Sanbi Kingdom to Wozefaries parents from Flatland City, who built a 
 - **Strengths:** intelligent; helpful; disciplined; punctual; hardworking; motivating.
 - **Flaws:** socially invisible and quiet, though she can push against it when she must; the spotlight effect, especially about other people's feelings; weak; too embarrassed at times; anxiety central.
 - **Likes and dislikes:** likes Tolerideme and Sanbi food, numbers and food. Not fond of pushy people. She smells of gentle body soap over her natural Wozefaries scent: girly, on the sweet side.
+- **Appearance:** Fiery red hair down to the neck, bright cyan eyes, and small, sharp lower fangs. The black and blue castle maid uniform, with a blue bow at the neck, a black headpiece and tall black boots.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -1030,6 +1086,7 @@ A new maid at Sanbi Castle, on the night shift. She was called "Meya" in an earl
 - **Strengths:** friendly; curious; eager to learn; energetic; cheerful.
 - **Flaws:** intrusive; nosy about the drama; sassy.
 - **Likes and dislikes:** loves music, and sings while she works. Likes learning the new job, and some of the drama.
+- **Appearance:** Bright cyan eyes. Long teal twin-tails.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -1050,11 +1107,12 @@ A big, tough-looking and intelligent Cruro who fled Cruroland for a new life. Fo
 - **Strengths:** a listener; a thinker; quiet; focused; objective; witty; selfless, especially for his guild; ambitious; driven.
 - **Flaws:** guarded; predatory, especially in his deals; materialistic; greedy; controlling and micromanaging, with something of a tribal-leader mentality.
 - **Likes and dislikes:** loves seafood, meat and anything else that ever walked this earth. Doesn't care much for vegetables or fruit.
+- **Appearance:** Dark gray-green scales, a tail, golden eyes and spiky green hair. Dressed richer than Zico: a red robe with a dark flower pattern, a black collar and belt, white Vraki writing on one side of the chest and a small black pouch on the other.
 - **Interface:** Cruro.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 136 cm | ? |
+| ? | 44 | 136 cm | ? |
 
 # Zico Sanbi Half-Cruro
 
@@ -1070,11 +1128,12 @@ He grew up in a village where he was almost culled. His mother fled with him, bu
 - **Strengths:** active; talkative; friendly; quick.
 - **Flaws:** guarded; sometimes too eager to pull the trigger on deals; hurried; forgetful; foolish; innocent; neglectful.
 - **Likes and dislikes:** loves meat, especially seared over coal with Tastyleaf sprinkled on top.
+- **Appearance:** Dark gray-green scales, a tail, golden eyes and spiky green hair. A pointed green hat with his name in Vraki on both sides, a simple cream tunic with laces at the neck, a black belt, and a thin gold chain. A hide journal, a charcoal pouch and a badge pouch.
 - **Interface:** Cruro.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 127 cm | ? |
+| ? | 39 | 127 cm | ? |
 
 # Huneo Sanbi Royal
 
@@ -1092,11 +1151,12 @@ His parents had many children, which left them carefree with them, for lack of t
 - **Strengths:** righteous; law and order; idealistic; respectful; decisive; outspoken; a leader; honest, to a fault; self-righteous.
 - **Flaws:** uptight; too idealistic; self-important; black and white, with no gray zone.
 - **Likes and dislikes:** honesty from people; frank conversations.
+- **Appearance:** Short black hair with royal blue streaks, golden eyes, brown skin and small lower tusks. A black short-sleeved jacket with a high collar and big waves at the bottom, with nari stones hidden underneath, over a dark yellow laced shirt. Black shorts, blue arm guards and black shoes. A stone pendant.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 154 cm | ? |
+| ? | 23 | 154 cm | ? |
 
 # Namia Sundeath
 
@@ -1112,11 +1172,12 @@ Born in Sundeath and raised in one of the Pharaoh's servant families, she crosse
 - **Strengths:** responsible; sincere; analytical; hardworking; trustworthy; disciplined; persistent; rational; mature.
 - **Flaws:** reserved; detached; blunt; passive; grim; neurotic; cold.
 - **Likes and dislikes:** loves being praised by her queen. Hates things getting in her way, and hates dealing with people, talking with them and being exposed, so she loves using nari gels. No one knows her original appearance anymore, since she seems to be slowly tweaking it to look more like Neferteri.
+- **Appearance:** Long black hair with orange and green pearls at the end, orange-red eyes and brown skin. A dark gray zipped one-piece, a hooded cloak that reaches the ankles, and tall gray boots. A brown pouch at the waist, and throwing knives on the thighs and boots.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 132 cm | 42 kg |
+| ? | 24 | 132 cm | 42 kg |
 
 # Lofinghy Sanbi Forway Aquamarine-General
 
@@ -1132,6 +1193,7 @@ He has worked closely with the Sanbi Royals a great deal. He's the one who got [
 - **Strengths:** compassionate; a listener; thorough; responsible; objective; heroic; confident; capable; articulate; restrained about unnecessary fights; convinced of his morals.
 - **Flaws:** abrasive; tense; fixed; dogmatic; difficult; blunt.
 - **Likes and dislikes:** likes strong-willed people, and loves to debate: say "I don't agree", and expect to be talking with him for the next timehunk. Likes fine drinks, especially "Purply Smart Lambic Beer".
+- **Appearance:** Hair shaved close, and gray eyes. White and gold Forway guard armor over black, a black Forway cap, and an emblem on the left arm. A crossbow with a purple grip, and a brown beer bottle hidden on him.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -1164,6 +1226,7 @@ Born to a simple family, she got to go to school because her father, [Sinoi](#si
 - **Strengths:** outgoing; realistic and pragmatic; doesn't care about others, especially gossip and such; a strong, independent lady who doesn't take shit from anyone.
 - **Flaws:** uncaring; self-indulgent; narcissistic; charmless.
 - **Likes and dislikes:** likes silence. Loves Tolerideme cooking, and boiling-hot food, extremely hot or spicy: the pain of the burn excites her. She has built up a burn tolerance with Nari Refresher, so her burnt fingers heal at once (Vol 2).
+- **Appearance:** Long black hair with straight bangs, dark brown eyes and freckles. The black and blue castle maid uniform, with a blue bow at the neck and tall black boots.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -1189,6 +1252,7 @@ He doesn't dwell on why he's doing something, and doesn't probe at all: he simpl
 - **Strengths:** logical; independent; enjoys adventure, and needs no specific instructions, nor cares to hear why he's doing something; chill and laid-back.
 - **Flaws:** stoic; uncaring; lazy; dependent on Steen: he loves the stuff too much and chews it all day long.
 - **Likes and dislikes:** loves Steen way too much. Likes fried food, and Greenbread beans like nobody else.
+- **Appearance:** Short gray hair, a wrinkled face, and eyes that are nearly always squinting. A chewing stick in the mouth. Worn blue fish leather overalls with a scale pattern, four pockets and a few patches and stains, and black shoes.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -1215,6 +1279,7 @@ Manhia, an exotic-food farmer from Forway, wanted to bring back the recipes he c
 - **Strengths:** flexible; cat-like reflexes, for a Buhraies; simple-minded; quiet; uncomplaining; capable; a survivor; sensitive; shy.
 - **Flaws:** feebly skinny; cold; dull; sly; sneaky; charmless; impulsive (base desires); hesitant.
 - **Likes and dislikes:** loves fruit and plants, and eats nothing with blood. Hates the sight of bodily fluids, his own included. Loves quiet, peaceful places away from everything and everyone.
+- **Appearance:** Very thin and long-limbed, with gray, spotted skin and red lines running down the arms, chest and legs. Dark, tired eyes, broken teeth, and only a few strands of hair. Barefoot, with nothing on but a torn gray cloth around the waist. Usually seen as a pair of feet or hands sticking out of a hole.
 - **Interface:** Darfaries.
 - **Skills:** a custom interface that enhances his hands for burrowing, learned from rodents; memory sharing (hands on someone's head, clawing in), an interface he got from Gabiro's manipulation.
 
@@ -1236,11 +1301,12 @@ The 9th Pharaoh, and [Neferteri](#neferteri-sanbi-royal)'s father.
 - **Strengths:** spontaneous; analytical; reserved; careful; fatherly.
 - **Flaws:** stuck in his ways, like Hades; dogmatic; pretentious; cunning; deceitful; listless.
 - **Likes and dislikes:** loves Sand Worm, and even Sayna. Loves fish, but says he hates it to jab at Neferteri.
+- **Appearance:** Dark skin and yellow eyes. A gold and orange striped headdress with an animal skull on the front, a long white kilt with wide gold bands and orange stones, and gold sandals.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 180 cm | ? |
+| ? | 65 | 180 cm | ? |
 
 # Naunet Sundeath Pharaohs
 
@@ -1256,11 +1322,12 @@ The 9th Pharaoh's wife, and [Neferteri](#neferteri-sanbi-royal)'s mother. She gr
 - **Strengths:** innovative; creative; precise; logical; reserved.
 - **Flaws:** crafty; fixed; calculating; uncharitable; attached to her birthplace, and doesn't like to travel: she goes to Gandew only on business, and hates it.
 - **Likes and dislikes:** prefers Sundeath to anything else. Hates humidity and cold. Loves Lolish, especially preserved in sugar.
+- **Appearance:** Shoulder-length black hair, purple eyes, brown skin and blue eye shadow. A white outfit with a black and gold collar and belts with orange drops, gold sandals, and a big turquoise stone with golden claws over the fingers of the left hand. Outside, a long hooded cloak in gold and orange stripes with green beads, and striped fur boots.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 169 cm | ? |
+| ? | 60 | 169 cm | ? |
 
 # Anpu Sundeath Pharaohs
 
@@ -1276,12 +1343,13 @@ Born a twin to [Gamal](#gamal-sundeath-pharaohs) and [Naunet](#naunet-sundeath-p
 - **Strengths:** idealistic; organized; charismatic; elegant; charming; long-term planners; loving, wishing the best for each other; fair; creative.
 - **Flaws:** secretive; self-indulgent; immature in some ways; vague; cunning; seem plodding to outsiders who don't understand how they think; can come across as emotionless.
 - **Likes and dislikes:** love each other, and love keeping in sync. Hate anything that gets in the way. If [Neferteri](#neferteri-sanbi-royal) were twins, she'd likely have married them; even though she didn't, they both still have feelings for her.
+- **Appearance:** Brown skin and orange-red eyes. A gold and black striped headdress, a sleeveless top of black, green and gold scales, a white and gold kilt with green diamonds on the front, gold armbands with red stones, and black sandals. Looks the same as Bata, on purpose.
 - **Interface:** Darfaries.
 - **Skills:** Synchronicity: as long as they keep eye contact, they can mostly predict each other's actions and words.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 179 cm | ? |
+| ? | 44 | 179 cm | 75 kg |
 
 # Bata Sundeath Pharaohs
 
@@ -1292,12 +1360,13 @@ Born a twin to [Gamal](#gamal-sundeath-pharaohs) and [Naunet](#naunet-sundeath-p
 - **Attracted to:** outwardly, a twin woman able to serve him and his brother; inwardly, his brother.
 - **Myers-Briggs:** INTJ.
 - **Habits, speech, strengths and flaws:** the same as Anpu's, on purpose.
+- **Appearance:** Brown skin and orange-red eyes. A gold and black striped headdress, a sleeveless top of black, green and gold scales, a white and gold kilt with green diamonds on the front, gold armbands with red stones, and black sandals. Looks the same as Anpu, on purpose.
 - **Interface:** Darfaries.
 - **Skills:** Synchronicity: as long as they keep eye contact, they can mostly predict each other's actions and words.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 179 cm | ? |
+| ? | 44 | 179 cm | 85 kg |
 
 # Jimmie Tolerideme Whoop-Ass
 
@@ -1313,11 +1382,12 @@ Born and raised in Tolerideme, in a lower farming guild. He had a taste for alco
 - **Strengths:** straight to the point; decisive; daring; likes to have everything in hand, or nearby.
 - **Flaws:** careless; narcissistic; rigid; pretty lazy.
 - **Likes and dislikes:** loves beer and fat poontang.
+- **Appearance:** Long, wavy brown hair and a large, tangly beard. Blue-gray eyes and a big belly. A brown hat with the symbol of three ladies, a purple vest over a gray shirt, a wide belt with a round buckle, gray pants and black laced boots. A bottle encrusted with sapphires, a wooden mug and a bonemold corkscrew.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 178 cm | ? |
+| ? | 42 | 178 cm | 185 kg |
 
 # Kianna Tolerideme Whoop-Ass
 
@@ -1333,11 +1403,12 @@ She grew up in Tolerideme in a family of alcohol makers, and met [Jimmie](#jimmi
 - **Strengths:** huge self-worth; protective; ambitious.
 - **Flaws:** bitchy; rude; sees others as beneath her; gullible, especially when her ego is inflated.
 - **Likes and dislikes:** likes people with power. Doesn't like dealing with petty things, especially petty people.
+- **Appearance:** Long, wavy brown hair over one shoulder, light brown eyes and dark red lipstick. A tall white hat with pink branches, and a long pink gown with puffy sleeves and a laced gray bodice.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 178 cm | ? |
+| ? | 35 | 178 cm | 200 kg |
 
 # Isabel Tolerideme Whoop-Ass
 
@@ -1353,11 +1424,12 @@ She grew up in a family of Domar producers, met [Jimmie](#jimmie-tolerideme-whoo
 - **Strengths:** inquisitive; analytical; logical; conscientious; decent; educated.
 - **Flaws:** cowardly; mechanical about her chores; gloomy, since she tends to be pessimistic.
 - **Likes and dislikes:** loves caring for the three children, and helping the business any way she can. Loves Domar recipes and Sanbi fish.
+- **Appearance:** Brown hair with bangs, and blue eyes. A tall dark red hat with a symbol of three ladies and a white veil, and a long green gown with a gold and dark red trim.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 176 cm | ? |
+| ? | 28 | 176 cm | 190 kg |
 
 # Brandi Tolerideme Whoop-Ass
 
@@ -1368,6 +1440,7 @@ An orgy led to [Isabel](#isabel-tolerideme-whoop-ass) giving birth to Brandi. A 
 - **Fascinated by:** big women (starting with his mother's milk).
 - **Myers-Briggs:** ISFJ.
 - **Likes and dislikes:** his mother's milk, Domar barley, baby food.
+- **Appearance:** A baby with red cheeks and a single tuft of brown hair, wrapped in a purple blanket.
 - **When he grows up:** a shy mama's boy in the making: warm and kind, a bit lazy, and forever saying "My mom told me…".
 - **Interface:** Darfaries.
 
@@ -1385,11 +1458,12 @@ An orgy led to [Isabel](#isabel-tolerideme-whoop-ass) giving birth to Brandi. A 
 - **Strengths:** incisive; persistent; self-confident, with high self-worth; fearless.
 - **Flaws:** boastful; touchy; narcissistic; hotheaded; gullible; envious.
 - **Likes and dislikes:** loves food, and being with her mother to copy her behavior. Hates [Nina](#nina-sanbi-royal), but has to put up with her, or she'd get in trouble.
+- **Appearance:** Long, wavy brown hair and golden-brown eyes. A tall pink hat with red branches, a long pink dress with a gray front and white sleeves, and red shoes.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 124 cm | ? |
+| ? | 5 | 124 cm | ? |
 
 # Amelia Tolerideme Whoop-Ass
 
@@ -1405,11 +1479,12 @@ An orgy led to [Isabel](#isabel-tolerideme-whoop-ass) giving birth to Brandi. A 
 - **Strengths:** quiet; adaptable; diligent; caring; charming; impartial.
 - **Flaws:** passive; nosy; cowardly.
 - **Likes and dislikes:** loves reading, and helping [Isabel](#isabel-tolerideme-whoop-ass) with the Whoop-Ass tasks she can manage.
+- **Appearance:** Very long pink twin-tails with small flowering branches in them, and green eyes. A blue dress with a pink bow and a flower on the front, and pink shoes.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 113 cm | ? |
+| ? | 3 | 113 cm | ? |
 
 # Alford Tolerideme Dirt-Lover
 
@@ -1425,11 +1500,12 @@ Born and raised in Tolerideme, in one of the best and largest farming guilds. Th
 - **Strengths:** enthusiastic; enterprising; versatile; amicable; knowledgeable; imaginative; fussy about his farming, to a fault.
 - **Flaws:** shy about relationships; lazy about everything else; narrow-minded.
 - **Likes and dislikes:** loves farming and everything to do with it, including the food that comes out of it.
+- **Appearance:** Curly gray hair, a gray mustache, gray eyes and a big smile. A tall straw hat with a sprig of Wood People leaves, a blue-gray vest over a white shirt, dark pants and laced black boots. All of it with some dirt. A shovel hangs from the belt, next to a round gold buckle. Often carries a Fanchaki under one arm.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 175 cm | ? |
+| ? | 59 | 175 cm | 160 kg |
 
 # Luny Tolerideme Dirt-Lover
 
@@ -1445,6 +1521,7 @@ Born and raised in Forway City to merchant parents, who sometimes took her on th
 - **Strengths:** enthusiastic; responsible; friendly, in a blunt, sarcastic way.
 - **Flaws:** opinionated; jealous; bossy; blunt.
 - **Likes and dislikes:** loves trying different foods and drinks. Hates anyone trying to take her precious Alford.
+- **Appearance:** Black hair tied back, green eyes and tanned skin. A wide brown hat with Wood People leaves and pink flowers, a brown laced vest over a white dress with some dirt on it, and dark boots. The large pockets are kept from the Sanbi court mage dress. A big shovel.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -1465,6 +1542,7 @@ She grew up in Tolerideme and worked various jobs over the years. In 1031 A.G., 
 - **Strengths:** a sweet persona; very caring; attentive; charming in her own way; grandmotherly, so to speak.
 - **Flaws:** pushy; gossipy, sounding jovial while she gossips; intrusive.
 - **Likes and dislikes:** likes flowers of every kind, and food, especially sweets.
+- **Appearance:** Short light blonde hair and brown eyes. A wide red hat decorated with Wood People leaves, a black and blue maid dress like the castle's with a blue bow, and tall black boots.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -1485,6 +1563,10 @@ Born and raised north of Tolerideme, the daughter of traders, [Laramy](#laramy-b
 - **Strengths:** protective; caring; fearless; brave; friendly, but she protects her interests; hardworking; self-aware; perceptive; mature for her age, thanks to her street smarts; doesn't gossip.
 - **Flaws:** intolerant; sometimes speaks her mind a bit too much; flippant; attached and dependent: losing her parents left her depressed for quite a while, since she was so attached to them. They were alive and traveling with her until the accident at the Magina farm, when Harry, in his Hifuna beast form, killed them.
 - **Likes and dislikes:** loves food of all kinds and shapes; she'd eat her weight every day if she could. Dislikes people who try to take advantage of her, or of the people around her, and hates losing trust in someone she once trusted.
+- **Appearance:**
+  - Pink hair with white strands down to the shoulders, and teal eyes.
+  - At home: a pink and white striped dress with white sleeves, a dark blue scarf and cape, and pink shoes.
+  - Later on: a plain white dress with a brown belt, a pink outfit with dark red trim like the Wood People Picker's, or a blue and red dress with a white apron.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
@@ -1492,6 +1574,8 @@ Born and raised north of Tolerideme, the daughter of traders, [Laramy](#laramy-b
 | Arc 2 | ? | 126 cm | ? |
 | Arc 3 | ? | 139 cm | ? |
 | Arcs 4 and 5 | ? | 146 cm | ? |
+
+She is 12 in 1039 A.G.
 
 # Melada Tolerideme
 
@@ -1507,11 +1591,12 @@ Born in Broken-Tree, [Laramy](#laramy-broken-tree)'s sister and [Dalila](#dalila
 - **Strengths:** a skilled communicator; sociable; clever; resourceful (with connections); friendly; self-confident; placid, controlling her emotions and hiding her true intentions.
 - **Flaws:** secretive and fake: she seems caring, but isn't; no foresight, only short-term goals; grumpy behind closed doors when her mascara isn't on; a gambler; greedy; lazy; narcissistic; ruthless; uncaring; extravagant; manipulative; cunning; calculating; dishonest; disloyal.
 - **Likes and dislikes:** loves money, being the center of attention and being treated as superior. Hates being on the same level as others, especially when someone she considers "lucky" gets ahead of her in life, and hates losing her grip on someone she's persuading. Loves dressing up in expensive clothes, or at least ones that look it, and fine food and drinks.
+- **Appearance:** Short, curly blonde hair, golden eyes and red lipstick. A long black dress with white flowers, a wide gold belt with a chain, and red earrings. Several necklaces at once, one with big green stones, and a ring with a blue stone.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 143 cm | 64 kg |
+| ? | 32 | 143 cm | 64 kg |
 
 # Honati Broken-Tree
 
@@ -1527,11 +1612,12 @@ She grew up in Forway with lots of brothers and sisters, and parents who were ne
 - **Strengths:** a bit more ambitious than Laramy; playful; loyal; loving; intuitive; straightforward; enthusiastic; quick on her feet, rolling with the punches; a bit of wanderlust.
 - **Flaws:** picky; anxious; boring (to some); too touchy (to some); prying; dwells on the past.
 - **Likes and dislikes:** likes being with her family and doing things together; her wanderlust isn't as strong as Laramy's. Hates seafood, or anything that tastes fishy: it makes her gag profusely.
+- **Appearance:** Orange hair down to the shoulders, and red-brown eyes. A light purple top over a dark purple collar, a long black skirt, and a dark red pendant.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 156 cm | ? |
+| ? | 41 | 156 cm | ? |
 
 # Laramy Broken-Tree
 
@@ -1547,8 +1633,9 @@ Born and raised in Broken-Tree, in a family of friendly traveling merchants, he 
 - **Strengths:** faithful; loving; kind; liberal; diplomatic; peaceful; intelligent; agreeable; broad-minded; cuddly; wanderlust.
 - **Flaws:** unambitious; wanderlust (he can't sit still in one place for long); a procrastinator; indecisive; boring (to some); too touchy (to some).
 - **Likes and dislikes:** anything he hasn't tasted or drunk before is an immediate yes. Loves meeting people; hates arguments and fights.
+- **Appearance:** Short hair between gray and white, and dark gray eyes. A thick green sweater with dark stripes, two pockets and dark cuffs, dark pants and brown shoes.
 - **Interface:** Darfaries.
 
 | Book | Age | Height | Weight |
 |---|---|---|---|
-| ? | ? | 171 cm | ? |
+| ? | 53 | 171 cm | ? |

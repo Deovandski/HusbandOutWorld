@@ -354,6 +354,7 @@
   * **Gosutam** is commonly found as far south as the Freeish Kingdom and as far east as the Sanbi Kingdom. It's a common tree to have in your yard as it yields small batches of fruit throughout the entire year from its bark, making it easy pickings for even children to snack on. That is where the easy part ends, for opening the fruit and extracting the edible portion requires skill. The exterior's tougher yellow-and-black skin gives way to a mushy, fleshy interior that protects a whitish, slimy covering on the seeds. That whitish, slimy skin is what you want to indulge in for its mangosteen, vanilla-like flavor. However, suppose you press on too hard when opening the fruit, mix in the fleshy interior with it, or somehow get anything else from this fruit on your tongue; then you're in for a bad time\! Like chewing on used coffee grounds, the flavor will turn bitter and vegetal. Some parents actively plant this tree for their kids to snack on because it teaches them patience and determination. Some scientists agree with them, while others think many other factors carry more weight in improving patience than a simple fruit tree that is a bitch and a half to eat.  
 * **Isekai History**  
   * A wild tree that produces a fruit that, if carefully opened, will yield great insides.   
+  * The fruit is about 7 cm. (See World Lore Q&A › Old Notes, O18.)  
 * **Scientific History**  
   * Mangosteen  
 * **Habitat**  
@@ -413,6 +414,7 @@
   * A wild fruit popular among adventurers, known for its tendency to mutate in the wild and create some variants. Its flavor is unlike anything else in this world, almost as if it didn’t belong there.  
   * Buhraies brought it to life using genetic engineering. The main variety they brought is the ancestor of Jonabuca, the modern graft that is now the most popular. (See World Lore Q&A › Lore Consistency, #273.) The second is Wood Yabuca. Many species exist in the wild, but some fear it will eventually reduce the fruit variety to only Yabucas.  
   * A wild breed grows in the desert too: a tough shell and a sour taste, but tons of water inside. (See World Lore Q&A › Fauna, Flora and Beasts, L10.)  
+  * The fruit is about 11 cm. (See World Lore Q&A › Old Notes, O18.)  
 * **Scientific History**  
   * Cosmic apples (the main variety)  
 * **Habitat**  
@@ -693,6 +695,7 @@
   * A local fruit that is found in the dense forests and on both islands.  
   * The name from Ancient Species got lost. So this name stuck because it is tender and goes right through.  
   * It tastes far better on Endlessfog, so people pay extra for them. There is an official comparative advantage set for them as well, for the mass production of Tenderthrough (see Economy › Comparative Advantage). (See World Lore Q&A › Fauna, Flora and Beasts, L19.)  
+  * The fruit is about 18 cm. (See World Lore Q&A › Old Notes, O18.)  
 * **Scientific History**  
   * Papaya  
 * **Habitat**  
@@ -757,6 +760,7 @@
   * Brought over by Buhraies while working with Summoning, then tampered with through their soul interface and mixed with different species, until every mutation killed it. (See World Lore Q&A › Lore Consistency, #272.) Came after Yabucas, but it didn’t seem to be as successful. It is extremely finicky and picky to grow in farmland. Also, fragile even in the wild. Maybe that’s partly why Buhraies created a special environment for it by creating the endlessfog island.  
   * See Endlessfog for more info.  
   * The same case as Tenderthrough: it tastes far better on Endlessfog, so people pay extra for them, and there is an official comparative advantage set for its mass production (see Economy › Comparative Advantage). (See World Lore Q&A › Fauna, Flora and Beasts, L19.)  
+  * The fruit is about 9 cm. (See World Lore Q&A › Old Notes, O18.)  
 * **Scientific History**  
   * Banana \+ Caramel flavor.  
 * **Habitat**  
@@ -811,6 +815,7 @@
   * **Buzeta** is the mango of the forests in the south: a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste. It's dried for food stocks, road snacks, baking and selling to the other kingdoms, pressed into a juice that's even better in a vitamin shake, or fermented into Buzeta Hard Juice.  
 * **Isekai History**  
   * A mango-like fruit, about 9 cm and 150 g, 80% of it edible. (See World Lore Q&A › Lore Consistency, #273.)  
+  * The tree grows to 16 m. (See World Lore Q&A › Old Notes, O18.)  
 * **Scientific History**  
   * Mango Buceta  
 * **Habitat**  

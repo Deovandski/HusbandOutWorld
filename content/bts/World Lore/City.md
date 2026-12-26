@@ -400,7 +400,7 @@ Mixed, with more Darfaries than humans, and beliefs leaning toward the individua
 
 # Ganyrami
 
-Since the fall of Ganyrami, some humans have made the ruins their home. Some bandits live in the refuge too (they are folded under the Beer Balls), but they seem to live in symbiosis with the locals. That made Forway want to place an embassy here to change the vibe, but it was, and still is, pretty tough.
+Since the fall of Ganyrami, some humans have made the ruins their home. About 4,000 people live there. Some bandits live in the refuge too (they are folded under the Beer Balls), but they seem to live in symbiosis with the locals. That made Forway want to place an embassy here to change the vibe, but it was, and still is, pretty tough.
 
 #### Politics
 
@@ -431,7 +431,7 @@ All kinds of people and beliefs, including some shady characters. The past is th
 
 #### Points of interest
 
-- **Central Hut:** one of the biggest Lishies huts ever seen. It stood the test of time and somehow survived the fall of Ganyrami (mostly because the human who conquered it took the throne for himself). There's no leader, but people take turns keeping the hut's fire lit and having someone there to act as leader, since Forway demanded someone answer for the city. The leader is basically whoever feels like keeping the fire going. The catch: Forway requires that person's badge, and they always say they don't have one. It infuriates the Forway representatives, but they don't want to overstep and cause unrest.
+- **Central Hut:** one of the biggest Lishies huts ever seen. It stood the test of time and somehow survived the fall of Ganyrami (mostly because the human who conquered it took the throne for himself). There's no leader, but people take turns keeping the hut's fire lit and having someone there to act as leader, since Forway demanded someone answer for the city. The leader is basically whoever feels like keeping the fire going. That fire used to be a massive beacon that signaled safe passage to ships; Forway's lighthouses handle that job now, so people basically keep it going out of tradition. The catch: Forway requires that person's badge, and they always say they don't have one. It infuriates the Forway representatives, but they don't want to overstep and cause unrest.
 - **Buna's Fishery:** an old place that somehow has never been robbed, likely because its owners have deep connections to shady stuff, with hints (past rumors) of what they did to people who tried.
 - **No Badge Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). No badges asked. Or backstory: nobody wants to know. Great if you have a shady past, but nowadays guards have a keen eye on the place.
 - **New Name Inn:** a place to sleep at amethyst level (average lodging). Guests pick their name from a jar, and that is their name during the stay... at least inside the hotel.
@@ -751,7 +751,7 @@ Mostly humans, some Darfaries, and some adventurers who settled here for Winga h
 
 #### Points of interest
 
-- **The Great Cluster:** a mountain with clusters of mud houses built by Big Wingas. A human could fit in the holes, which shows how big they were, and the claw marks still there show how fearsome the species was. It's now mostly home to Wingas. What was once a royal or leader's house, the biggest mud house of all, now stands empty.
+- **The Great Cluster:** a mountain with several clusters of mud houses. A human could fit in the holes, which shows how big the builders were, and the claw marks still there show how fearsome the species was. Whatever it was, it has gone completely extinct, and only remains of it exist: it was an experiment from the ancient species, the Buhraies. The cluster is now mostly home to Wingas. What was once a royal or leader's house, the biggest mud house of all, now stands empty.
 
   ![][image50]
 

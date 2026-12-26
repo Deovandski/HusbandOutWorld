@@ -160,6 +160,19 @@
 * **Rules**  
   * Like Gwent, but with statues with Nari, usually bound with Nari stone, and Soul energy to reflect statue powers. Kinda like Gwent, but instead of cards, it is carved pieces.
 
+# Card Skirmish
+
+* **Isekai History**  
+  * Due to the variety of beasts and fauna that exists in the world, people came up with a game that uses cards to battle one another. (See World Lore Q&A › Old Notes, O8.)  
+* **Rules**  
+  * Each player selects 4 cards for each of the Physical, Soul Energy and Ranged attacks, plus a weather card. Everything is laid down without the other player seeing.  
+  * The first person to finish arranging their deck attacks first in the first round. After that, the loser attacks first.  
+  * The attacker's weather card is flipped, then the defender's. Depending on the weather, it nullifies, worsens or improves the attacks.  
+  * Next, all Physical cards are flipped. Points are tallied up, and the winner of that group is decided. Then Soul Energy, then Ranged. Some cards are Nari Gels, which can work just like the weather.  
+  * Whoever wins two of the three groups wins the round. The number of rounds has to be odd, and the players choose it.
+
+# 
+
 # \--Passtime--
 
 # Music playing/Bands

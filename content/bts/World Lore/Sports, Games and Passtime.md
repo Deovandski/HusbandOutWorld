@@ -113,6 +113,18 @@ It started with carved wooden statues and evolved over time. One statue in a gro
 
 **Rules:** like Gwent, but with carved statues instead of cards. The statues are usually bound with a nari stone, and Soul Energy reflects their powers.
 
+# Card Skirmish
+
+With so many beasts and so much fauna in the world, people came up with a game that uses cards to battle one another.
+
+**Rules:**
+
+- Each player selects 4 cards for each of the Physical, Soul Energy and Ranged attacks, plus a weather card. Everything is laid down without the other player seeing.
+- The first person to finish arranging their deck attacks first in the first round. After that, the loser attacks first.
+- The attacker's weather card is flipped, then the defender's. Depending on the weather, it nullifies, worsens or improves the attacks.
+- Next, all the Physical cards are flipped, the points are tallied up, and the winner of that group is decided. Then Soul Energy, then Ranged. Some cards are Nari Gels, which can work just like the weather.
+- Whoever wins two of the three groups wins the round. The number of rounds has to be odd, and the players choose it.
+
 # Music playing/Bands
 
 Music is still medieval, but with some vibes from today's notes and rhythms; no electric guitars or anything like that.

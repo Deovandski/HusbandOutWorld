@@ -179,3 +179,7 @@ From the author's answer saved word for word in `Legacy/Behind The Scenes/World 
 ## The badge check in Forway, and Sundeath's tunnels (2026-12-26, M35)
 
 From the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md` (M35): Forway Palace's first floor is open to everybody, like the embassies', and its doors have no badge check, because the badge line in the outskirts of the city already checks badges. Somebody without a badge presents themselves at that line. This replaces "Entrance to the palace requires a badge" in the raw notes and "Entering requires a badge" here. Sundeath has only two main tunnels, the Pathway's. The same lines are in the raw notes, with their pointers.
+
+## Ganyrami's fire and the Great Cluster (2026-12-26)
+
+From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Old Notes.md` (O1, O2 and O5): about 4,000 people live in Ganyrami's ruins; the Central Hut's fire used to be a beacon for ships, a job Forway's lighthouses do now; and the Great Cluster's builders are an extinct species without a name, an experiment of the Buhraies, no longer Big Wingas. That the Buhraies made the experiment is the AI's reading, noted for him to correct. The same lines are in the raw notes, with their pointers.
