@@ -3,6 +3,10 @@
   "en": "The Forway city emblem and three existing illustrations (human), used for the app icon and the shortcut icons. The code is adapted from the Deovandski site's app (PR #160).",
   "t": "フォーウェイの都市紋章と既存のイラスト3点（人間による）。アプリのアイコンとショートカットのアイコンに使用。コードは Deovandski のサイトのアプリ（PR #160）を応用したものです。"
  },
+ "0c6acc2b2e82": {
+  "en": "<a href=\"content/facts\">content/facts</a> (what is true about the places that change, for the games)",
+  "t": "<a href=\"content/facts\">content/facts</a>（変化する場所について何が事実か。ゲーム用）"
+ },
  "1014c3427fd9": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> workflow.",
   "t": "<a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> のワークフロー。"
@@ -91,6 +95,10 @@
   "en": "<a href=\"content/world-map.json\">content/world-map.json</a> and the <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">Interactive World Map</a> page",
   "t": "<a href=\"content/world-map.json\">content/world-map.json</a> と<a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">インタラクティブ世界地図</a>のページ"
  },
+ "49f3031a6e1c": {
+  "en": "<strong>Written by the AI</strong> from them, each line with its source. What the AI proposed is marked <code>proposed</code> until Deovandski approves it.",
+  "t": "<strong>AIが執筆</strong>。上記をもとに、一行ごとに出典を付けています。AIが提案したものは、Deovandski が承認するまで <code>proposed</code> と記されます。"
+ },
  "4d3adbe367b3": {
   "en": "Written by the AI.",
   "t": "AI が執筆。"
@@ -166,6 +174,10 @@
  "6e603c820a22": {
   "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
   "t": "公開中の33ページそれぞれを、<a href=\"tools/import_blogger.py\">tools/import_blogger.py</a> でHTMLからMarkdownへ一語一句そのまま変換しました。絵が同じ場合は、ブログの画像を舞台裏の対応するファイルに向けました。例外：<code>afterwords.md</code> にある第4巻のあとがきは、近刊の第4巻の最終稿で、Deovandskiが渡したとおりに貼り付けています。"
+ },
+ "739bc52fde70": {
+  "en": "The World Lore and Deovandski's rulings, through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "世界観と Deovandski の裁定。<a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a> を通じて。"
  },
  "761a90e6003f": {
   "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",

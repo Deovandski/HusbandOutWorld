@@ -3,6 +3,10 @@
   "en": "The Forway city emblem and three existing illustrations (human), used for the app icon and the shortcut icons. The code is adapted from the Deovandski site's app (PR #160).",
   "t": "福威城徽和三幅现有插图（人工绘制），用于应用图标和快捷方式图标。代码改编自 Deovandski 网站的应用（PR #160）。"
  },
+ "0c6acc2b2e82": {
+  "en": "<a href=\"content/facts\">content/facts</a> (what is true about the places that change, for the games)",
+  "t": "<a href=\"content/facts\">content/facts</a>（会变化的地点有哪些事实，供游戏使用）"
+ },
  "1014c3427fd9": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> workflow.",
   "t": "<a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> 的工作流。"
@@ -91,6 +95,10 @@
   "en": "<a href=\"content/world-map.json\">content/world-map.json</a> and the <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">Interactive World Map</a> page",
   "t": "<a href=\"content/world-map.json\">content/world-map.json</a> 和<a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">互动世界地图</a>页面"
  },
+ "49f3031a6e1c": {
+  "en": "<strong>Written by the AI</strong> from them, each line with its source. What the AI proposed is marked <code>proposed</code> until Deovandski approves it.",
+  "t": "<strong>由 AI 编写</strong>，依据的就是这些，每一行都注明出处。AI 提出的内容标为 <code>proposed</code>，直到 Deovandski 批准。"
+ },
  "4d3adbe367b3": {
   "en": "Written by the AI.",
   "t": "由 AI 撰写。"
@@ -166,6 +174,10 @@
  "6e603c820a22": {
   "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
   "t": "用 <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a> 把 33 个在线页面逐字从 HTML 转成 Markdown。图片相同时，把博客图片指向幕后中对应的文件。例外：<code>afterwords.md</code> 里的第 4 卷后记，是即将出版的第 4 卷的定稿，按 Deovandski 给的原样粘贴。"
+ },
+ "739bc52fde70": {
+  "en": "The World Lore and Deovandski's rulings, through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "世界观和 Deovandski 的裁定，经由 <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>。"
  },
  "761a90e6003f": {
   "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",

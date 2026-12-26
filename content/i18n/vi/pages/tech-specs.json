@@ -107,6 +107,10 @@
   "en": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games.",
   "t": "Bản đồ được chia thành các vùng phủ kín toàn bộ, không hở và không chồng lên nhau, và mỗi lớp chỉ gọi tên các vùng thay vì tự vẽ đường biên riêng: vùng nước, vùng đất, nơi các sinh vật sống, phe phái, kinh tế và mối nguy hiểm. Tác giả yêu cầu một cách phân vùng duy nhất nằm dưới tất cả, để một đường biên dời một lần là dời ở mọi nơi, ở đây và trong các trò chơi."
  },
+ "14b01df8d9ce": {
+  "en": "The author changes a fact",
+  "t": "Tác giả thay đổi một dữ kiện"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "trong trình duyệt, hoặc cài như một ứng dụng"
@@ -131,6 +135,10 @@
   "en": "Nothing translated twice",
   "t": "Không gì bị dịch hai lần"
  },
+ "1a0dcb6d41dc": {
+  "en": "Each line says whose word it is: written in the lore, ruled by the author, or proposed, which waits for the author. A Behind The Scenes fact is marked, so a game can treat it as a spoiler.",
+  "t": "Mỗi dòng cho biết đó là lời của ai: được viết trong thế giới quan, do tác giả phán quyết, hoặc được đề xuất và đang chờ tác giả. Dữ kiện thuộc Hậu trường được đánh dấu, để trò chơi có thể xem nó là spoiler."
+ },
  "1a1cd2e85672": {
   "en": "Pull request check",
   "t": "Kiểm tra pull request"
@@ -138,6 +146,10 @@
  "1c93b1b3dc79": {
   "en": "The search index",
   "t": "Chỉ mục tìm kiếm"
+ },
+ "1cb6e83dd0aa": {
+  "en": "Fact sheets for the games",
+  "t": "Bảng dữ kiện cho các trò chơi"
  },
  "1d4b0d7039db": {
   "en": "one piece of HTML",
@@ -150,6 +162,10 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">Lịch Vraki</a> (Hậu trường), và một thẻ trong Niên biểu câu chuyện của mỗi tập"
+ },
+ "211f76782e4c": {
+  "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
+  "t": "Có những nơi không giữ nguyên: các căn phòng của Lâu đài Bahyum thay đổi mỗi ngày. Không bản đồ nào thể hiện được chúng, nên bảng dữ kiện cho biết điều gì là đúng về nơi đó, các giới hạn mà mọi phiên bản đều giữ, và những gì mỗi trò chơi tự quyết định. Một trò chơi xây dựng phiên bản riêng và có thể kiểm tra nó theo các giới hạn đó."
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -287,6 +303,10 @@
   "en": "PRIVACY.md",
   "t": "PRIVACY.md"
  },
+ "3dce3cc70ac6": {
+  "en": "From a fact to every game",
+  "t": "Từ một dữ kiện đến mọi trò chơi"
+ },
  "3effd6a2d303": {
   "en": "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main",
   "t": "<code translate=\"no\">.github/workflows/pages.yml</code>, mỗi lần push lên main"
@@ -298,6 +318,10 @@
  "43229584fd73": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
   "t": "Các bố cục là bản nháp cho đến khi tác giả duyệt, và mỗi tệp đều ghi nó là loại nào. Các trò chơi cũng hiển thị bản nháp. Các trang của website này thì không."
+ },
+ "4364a1c0af8e": {
+  "en": "Any engine can read them, whatever it is made with. We worked this reason out ourselves.",
+  "t": "Engine nào cũng đọc được, dù nó được làm bằng gì. Chúng tôi tự suy ra lý do này."
  },
  "444413d9b07f": {
   "en": "every key listed in the privacy policy",
@@ -387,6 +411,10 @@
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
   "t": "Công khai là những gì blog cũ đã hiện, cộng với mọi mục mà tác giả đã viết Website Description. Hậu trường thêm toàn bộ ghi chú của anh ấy, có spoiler, và nằm sau công tắc ở đầu mỗi trang. Cả hai đều là góc nhìn của cùng một ghi chú, không bao giờ là hai bản sao."
  },
+ "58aed6bb5149": {
+  "en": "builds its own version inside the limits",
+  "t": "xây dựng phiên bản riêng trong các giới hạn"
+ },
  "592405ccd13f": {
   "en": "an hour and a half each",
   "t": "mỗi cái một tiếng rưỡi"
@@ -406,6 +434,10 @@
  "5c6c3697daa8": {
   "en": "The Lenders of Vraki",
   "t": "The Lenders of Vraki"
+ },
+ "5cb896f71066": {
+  "en": "The workflow copies data, checks that it is whole and refuses anything else. We worked this reason out ourselves.",
+  "t": "Workflow sao chép dữ liệu, kiểm tra xem dữ liệu có đầy đủ không và từ chối mọi thứ khác. Chúng tôi tự suy ra lý do này."
  },
  "5d52bb5c6495": {
   "en": "Kept in",
@@ -447,9 +479,17 @@
   "en": "The build checks the rules",
   "t": "Bản build kiểm tra các quy tắc"
  },
+ "64974592a640": {
+  "en": "Lists, whole numbers and text",
+  "t": "Danh sách, số nguyên và văn bản"
+ },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
   "t": "Ứng dụng cài được và ngoại tuyến"
+ },
+ "64e0b3b42dd7": {
+  "en": "<code translate=\"no\">/data/facts/</code>: <code translate=\"no\">index.json</code> (the places there are), one fact sheet for each place, the shapes of the files, and the examples in <code translate=\"no\">examples/</code>",
+  "t": "<code translate=\"no\">/data/facts/</code>: <code translate=\"no\">index.json</code> (có những nơi nào), một bảng dữ kiện cho mỗi nơi, cấu trúc của các tệp, và các ví dụ trong <code translate=\"no\">examples/</code>"
  },
  "65d0a8de9f08": {
   "en": "installs once the page has loaded and the browser is idle",
@@ -563,6 +603,10 @@
   "en": "in the author's own words",
   "t": "bằng chính lời của tác giả"
  },
+ "7eddc1d0b3fb": {
+  "en": "one that keeps every limit, and one that breaks each",
+  "t": "một ví dụ giữ đúng mọi giới hạn, và với mỗi giới hạn, một ví dụ vi phạm nó"
+ },
  "7f277bbf89c4": {
   "en": "on the author's own Time Keeper",
   "t": "trên chính chiếc đồng hồ của tác giả"
@@ -630,6 +674,10 @@
  "89d911e4dc1e": {
   "en": "Every page",
   "t": "Mọi trang"
+ },
+ "8a76e7e6970d": {
+  "en": "Any game, in any engine",
+  "t": "Trò chơi nào cũng được, engine nào cũng được"
  },
  "8a98d314cbaa": {
   "en": "The big picture",
@@ -742,6 +790,10 @@
  "9c3a7e63722a": {
   "en": "in each language",
   "t": "bằng mỗi ngôn ngữ"
+ },
+ "9d40d685fb49": {
+  "en": "<code translate=\"no\">content/facts/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/facts/</code>, một bản sao không ai sửa ở đây"
  },
  "9e755fab4798": {
   "en": "The layouts, to draw its own towns",
@@ -870,6 +922,10 @@
  "bbd80cf7e2de": {
   "en": "Build",
   "t": "Build"
+ },
+ "bc8bbef77dfa": {
+  "en": "The truths, not a finished game",
+  "t": "Các sự thật, không phải một trò chơi làm sẵn"
  },
  "bd86c88128aa": {
   "en": "Building and publishing",
@@ -1007,6 +1063,10 @@
   "en": "English that doesn't change keeps its hash, so a piece is translated once.",
   "t": "Phần tiếng Anh không đổi thì giữ nguyên mã băm, nên mỗi mảnh chỉ được dịch một lần."
  },
+ "d4a9cc7157d7": {
+  "en": "Vraki Atlas makes the examples",
+  "t": "Vraki Atlas tạo các ví dụ"
+ },
  "d57aa624207f": {
   "en": "draws the layers and works out the Hash bands",
   "t": "vẽ các lớp và tính ra các dải Hash"
@@ -1026,6 +1086,10 @@
  "d914eac66a51": {
   "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
   "t": "Mỗi trạng thái có kiểu chữ riêng. Vui vẻ và Cáu kỉnh mang kiểu chữ của Claude Vui Vẻ và Claude Cáu Kỉnh trên Deovandski.com, còn Bồn chồn, Thất thường và Giận dữ có kiểu chữ mới cho hợp bộ. Mỗi phông chữ chỉ tải về khi trạng thái của nó đang hiện trên màn hình. Nhấn vào trạng thái sẽ mở <a href=\"/lore/bahyum-meter/\">trang của Bahyum kế</a>, nơi cho biết từng trạng thái nghĩa là gì và đánh dấu trạng thái hôm nay."
+ },
+ "da574c58852f": {
+  "en": "The fact sheets",
+  "t": "Các bảng dữ kiện"
  },
  "dc812752b758": {
   "en": "Movement",
@@ -1071,6 +1135,10 @@
   "en": "Left out",
   "t": "Không bao gồm"
  },
+ "e3f53506fdb5": {
+  "en": "on the Facts page of Vraki Atlas",
+  "t": "trên trang Facts của Vraki Atlas"
+ },
  "e4dd65ffb7e6": {
   "en": "each week of five days gets a fixed value from its number",
   "t": "mỗi tuần năm ngày nhận một giá trị cố định từ số thứ tự của nó"
@@ -1090,6 +1158,10 @@
  "e8123723fc7c": {
   "en": "<code translate=\"no\">content/bts/</code> (#103), labelled as AI-assisted, with the original notes behind a toggle",
   "t": "<code translate=\"no\">content/bts/</code> (#103), có ghi là được AI hỗ trợ, với ghi chú gốc nằm sau một nút chuyển"
+ },
+ "e81843d7872f": {
+  "en": "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">Vraki Atlas's Facts page</a>, kept in its <code translate=\"no\">facts/</code> folder",
+  "t": "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">Trang Facts của Vraki Atlas</a>, lưu trong thư mục <code translate=\"no\">facts/</code> của nó"
  },
  "e848047cf31f": {
   "en": "the home page and the pages you opened, without pictures",
@@ -1198,6 +1270,10 @@
  "ff80d55f8c0c": {
   "en": "Full build",
   "t": "Build đầy đủ"
+ },
+ "ff8699fbe2ec": {
+  "en": "The author asked for the boundary and the truths that determine the mechanics, rather than one fully made version that every game would have to copy.",
+  "t": "Tác giả yêu cầu ranh giới và những sự thật quyết định cơ chế, thay vì một phiên bản làm sẵn hoàn chỉnh mà mọi trò chơi đều phải sao chép."
  },
  "ff881587ec8c": {
   "en": "Describes how the website and its tools work, and why they work that way.",

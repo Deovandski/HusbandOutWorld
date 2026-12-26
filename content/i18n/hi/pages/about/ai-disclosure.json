@@ -3,6 +3,10 @@
   "en": "The Forway city emblem and three existing illustrations (human), used for the app icon and the shortcut icons. The code is adapted from the Deovandski site's app (PR #160).",
   "t": "फ़ॉरवे शहर का प्रतीक-चिह्न और तीन मौजूदा चित्र (इंसानों के बनाए), जो ऐप आइकन और शॉर्टकट आइकनों के लिए इस्तेमाल हुए। कोड Deovandski साइट के ऐप से लेकर ढाला गया है (PR #160)।"
  },
+ "0c6acc2b2e82": {
+  "en": "<a href=\"content/facts\">content/facts</a> (what is true about the places that change, for the games)",
+  "t": "<a href=\"content/facts\">content/facts</a> (बदलती रहने वाली जगहों के बारे में क्या सच है, गेमों के लिए)"
+ },
  "1014c3427fd9": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> workflow.",
   "t": "<a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> का वर्कफ़्लो।"
@@ -91,6 +95,10 @@
   "en": "<a href=\"content/world-map.json\">content/world-map.json</a> and the <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">Interactive World Map</a> page",
   "t": "<a href=\"content/world-map.json\">content/world-map.json</a> और <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">इंटरैक्टिव विश्व नक़्शा</a> पेज"
  },
+ "49f3031a6e1c": {
+  "en": "<strong>Written by the AI</strong> from them, each line with its source. What the AI proposed is marked <code>proposed</code> until Deovandski approves it.",
+  "t": "<strong>AI के लिखे हुए</strong>, इन्हीं के आधार पर, हर पंक्ति अपने स्रोत के साथ। AI ने जो सुझाया, उस पर <code>proposed</code> का निशान रहता है, जब तक Deovandski उसे मंज़ूर न करें।"
+ },
  "4d3adbe367b3": {
   "en": "Written by the AI.",
   "t": "AI द्वारा लिखा गया।"
@@ -166,6 +174,10 @@
  "6e603c820a22": {
   "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
   "t": "<a href=\"tools/import_blogger.py\">tools/import_blogger.py</a> से 33 चालू पेजों में से हर एक को HTML से Markdown में शब्दशः बदला। जहाँ तस्वीरें वही थीं, वहाँ ब्लॉग की तस्वीरों को पर्दे के पीछे की मेल खाती फ़ाइल की ओर मोड़ा। अपवाद: <code>afterwords.md</code> में खंड 4 का उपसंहार आने वाले खंड 4 का अंतिम पाठ है, ठीक वैसा ही चिपकाया गया जैसा Deovandski ने दिया।"
+ },
+ "739bc52fde70": {
+  "en": "The World Lore and Deovandski's rulings, through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "दुनिया की कहानी और Deovandski के फ़ैसले, <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a> के ज़रिए।"
  },
  "761a90e6003f": {
   "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",

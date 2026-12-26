@@ -3,6 +3,10 @@
   "en": "The Forway city emblem and three existing illustrations (human), used for the app icon and the shortcut icons. The code is adapted from the Deovandski site's app (PR #160).",
   "t": "Lambang bandar Forway dan tiga ilustrasi sedia ada (buatan manusia), digunakan untuk ikon aplikasi dan ikon pintasan. Kodnya diadaptasi daripada aplikasi laman Deovandski (PR #160)."
  },
+ "0c6acc2b2e82": {
+  "en": "<a href=\"content/facts\">content/facts</a> (what is true about the places that change, for the games)",
+  "t": "<a href=\"content/facts\">content/facts</a> (apa yang benar tentang tempat-tempat yang berubah, untuk permainan)"
+ },
  "1014c3427fd9": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> workflow.",
   "t": "Aliran kerja <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>."
@@ -91,6 +95,10 @@
   "en": "<a href=\"content/world-map.json\">content/world-map.json</a> and the <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">Interactive World Map</a> page",
   "t": "<a href=\"content/world-map.json\">content/world-map.json</a> dan halaman <a href=\"https://www.husbandoutworld.com/lore/map/\" rel=\"noopener\">Peta Dunia Interaktif</a>"
  },
+ "49f3031a6e1c": {
+  "en": "<strong>Written by the AI</strong> from them, each line with its source. What the AI proposed is marked <code>proposed</code> until Deovandski approves it.",
+  "t": "<strong>Ditulis oleh AI</strong> daripadanya, setiap baris dengan sumbernya. Apa yang dicadangkan AI ditandakan <code>proposed</code> sehingga Deovandski meluluskannya."
+ },
  "4d3adbe367b3": {
   "en": "Written by the AI.",
   "t": "Ditulis oleh AI."
@@ -166,6 +174,10 @@
  "6e603c820a22": {
   "en": "Converted each of the 33 live pages from HTML to Markdown, word for word, with <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Pointed blog images at the matching file in Behind The Scenes where the pictures were the same. The exception: the Vol 4 afterword in <code>afterwords.md</code> is the final text from the upcoming Vol 4, pasted in exactly as Deovandski gave it.",
   "t": "Setiap satu daripada 33 halaman yang masih hidup ditukar daripada HTML kepada Markdown, kata demi kata, dengan <a href=\"tools/import_blogger.py\">tools/import_blogger.py</a>. Imej blog dihalakan ke fail yang sepadan dalam Di Sebalik Tabir apabila gambarnya sama. Pengecualiannya: kata akhir Jilid 4 dalam <code>afterwords.md</code> ialah teks akhir daripada Jilid 4 yang akan datang, ditampal tepat seperti yang diberi Deovandski."
+ },
+ "739bc52fde70": {
+  "en": "The World Lore and Deovandski's rulings, through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "Lore dunia dan keputusan Deovandski, melalui <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>."
  },
  "761a90e6003f": {
   "en": "Deovandski's GIMP tracking file (World Map Metadata.xcf: villages, points of interest, city landmarks, populations, heights, road distances, economic regions, the grid), his map with road circles, the Vraki West March route table, and his direction (issues #171 and #176).",

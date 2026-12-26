@@ -107,6 +107,10 @@
   "en": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games.",
   "t": "地图被划分成一个个分区，既无空隙也不重叠地铺满整张地图；每个图层只点名分区，而不画自己的边界：水域、陆地区域、生物的栖息地、派系、经济和危险。作者要求在它们之下只用一套分区，这样边界移动一次，这里和游戏里就处处都跟着移动。"
  },
+ "14b01df8d9ce": {
+  "en": "The author changes a fact",
+  "t": "作者修改一条事实"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "在浏览器中，或作为应用安装"
@@ -131,6 +135,10 @@
   "en": "Nothing translated twice",
   "t": "绝不重复翻译"
  },
+ "1a0dcb6d41dc": {
+  "en": "Each line says whose word it is: written in the lore, ruled by the author, or proposed, which waits for the author. A Behind The Scenes fact is marked, so a game can treat it as a spoiler.",
+  "t": "每一行都注明是谁说的：写在世界观里的、由作者裁定的，或是提议的（还在等作者决定）。幕后的事实会有标记，游戏可以把它当作剧透处理。"
+ },
  "1a1cd2e85672": {
   "en": "Pull request check",
   "t": "拉取请求检查"
@@ -138,6 +146,10 @@
  "1c93b1b3dc79": {
   "en": "The search index",
   "t": "搜索索引"
+ },
+ "1cb6e83dd0aa": {
+  "en": "Fact sheets for the games",
+  "t": "供游戏使用的事实清单"
  },
  "1d4b0d7039db": {
   "en": "one piece of HTML",
@@ -150,6 +162,10 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">弗拉基历</a>（幕后），以及每卷故事年表里的一个标签页"
+ },
+ "211f76782e4c": {
+  "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
+  "t": "有些地点不会一成不变：巴休姆城堡的房间每天都在变。没有地图能把它们画出来，所以事实清单写明这个地点有哪些事实、每个版本都要遵守的限制，以及由每款游戏自行决定的部分。游戏构建自己的版本，并可以对照这些限制进行检查。"
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -287,6 +303,10 @@
   "en": "PRIVACY.md",
   "t": "PRIVACY.md"
  },
+ "3dce3cc70ac6": {
+  "en": "From a fact to every game",
+  "t": "从一条事实到每一款游戏"
+ },
  "3effd6a2d303": {
   "en": "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main",
   "t": "<code translate=\"no\">.github/workflows/pages.yml</code>，每次推送到 main 时运行"
@@ -298,6 +318,10 @@
  "43229584fd73": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
   "t": "布局在作者批准之前都是草稿，每个文件都注明了自己是哪一种。游戏也会显示草稿，本网站的页面则不会。"
+ },
+ "4364a1c0af8e": {
+  "en": "Any engine can read them, whatever it is made with. We worked this reason out ourselves.",
+  "t": "任何引擎都能读取，不管它是用什么做的。这个理由是我们自己推断出来的。"
  },
  "444413d9b07f": {
   "en": "every key listed in the privacy policy",
@@ -387,6 +411,10 @@
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
   "t": "“公开”是旧博客展示过的内容，加上作者写了 Website Description 的条目。“幕后”加入了他的完整笔记（含剧透），放在每个页面顶部的开关后面。两者是同一份笔记的两种视图，绝不是两份副本。"
  },
+ "58aed6bb5149": {
+  "en": "builds its own version inside the limits",
+  "t": "在限制之内构建自己的版本"
+ },
  "592405ccd13f": {
   "en": "an hour and a half each",
   "t": "每个一个半小时"
@@ -406,6 +434,10 @@
  "5c6c3697daa8": {
   "en": "The Lenders of Vraki",
   "t": "The Lenders of Vraki"
+ },
+ "5cb896f71066": {
+  "en": "The workflow copies data, checks that it is whole and refuses anything else. We worked this reason out ourselves.",
+  "t": "工作流只复制数据，检查数据是否完整，并拒绝其他一切。这个理由是我们自己推断出来的。"
  },
  "5d52bb5c6495": {
   "en": "Kept in",
@@ -447,9 +479,17 @@
   "en": "The build checks the rules",
   "t": "构建会检查规则"
  },
+ "64974592a640": {
+  "en": "Lists, whole numbers and text",
+  "t": "列表、整数和文本"
+ },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
   "t": "可安装的应用与离线"
+ },
+ "64e0b3b42dd7": {
+  "en": "<code translate=\"no\">/data/facts/</code>: <code translate=\"no\">index.json</code> (the places there are), one fact sheet for each place, the shapes of the files, and the examples in <code translate=\"no\">examples/</code>",
+  "t": "<code translate=\"no\">/data/facts/</code>：<code translate=\"no\">index.json</code>（有哪些地点），每个地点一份事实清单，文件的结构定义，以及 <code translate=\"no\">examples/</code> 里的示例"
  },
  "65d0a8de9f08": {
   "en": "installs once the page has loaded and the browser is idle",
@@ -563,6 +603,10 @@
   "en": "in the author's own words",
   "t": "用作者自己的话"
  },
+ "7eddc1d0b3fb": {
+  "en": "one that keeps every limit, and one that breaks each",
+  "t": "一个遵守所有限制，另外每条限制各有一个违反它的示例"
+ },
  "7f277bbf89c4": {
   "en": "on the author's own Time Keeper",
   "t": "在作者自己的时计上"
@@ -630,6 +674,10 @@
  "89d911e4dc1e": {
   "en": "Every page",
   "t": "每个页面"
+ },
+ "8a76e7e6970d": {
+  "en": "Any game, in any engine",
+  "t": "任何游戏，任何引擎"
  },
  "8a98d314cbaa": {
   "en": "The big picture",
@@ -742,6 +790,10 @@
  "9c3a7e63722a": {
   "en": "in each language",
   "t": "以每种语言呈现"
+ },
+ "9d40d685fb49": {
+  "en": "<code translate=\"no\">content/facts/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/facts/</code>，一份没有人在这里编辑的副本"
  },
  "9e755fab4798": {
   "en": "The layouts, to draw its own towns",
@@ -870,6 +922,10 @@
  "bbd80cf7e2de": {
   "en": "Build",
   "t": "构建"
+ },
+ "bc8bbef77dfa": {
+  "en": "The truths, not a finished game",
+  "t": "给出事实，而不是做好的游戏"
  },
  "bd86c88128aa": {
   "en": "Building and publishing",
@@ -1007,6 +1063,10 @@
   "en": "English that doesn't change keeps its hash, so a piece is translated once.",
   "t": "没有改动的英文保持同样的哈希值，所以一个片段只翻译一次。"
  },
+ "d4a9cc7157d7": {
+  "en": "Vraki Atlas makes the examples",
+  "t": "Vraki Atlas 生成示例"
+ },
  "d57aa624207f": {
   "en": "draws the layers and works out the Hash bands",
   "t": "绘制图层并计算哈什带"
@@ -1026,6 +1086,10 @@
  "d914eac66a51": {
   "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
   "t": "每种状态都有自己的字体。好心情和坏心情用的是 Deovandski.com 上好心情 Claude 和坏心情 Claude 的字体，躁动、喜怒无常和暴怒则配上了与之相称的新字体。每种字体只有在对应状态显示在屏幕上时才会下载。按一下状态会打开<a href=\"/lore/bahyum-meter/\">巴休姆计的页面</a>，上面说明每种状态的含义，并标出今天的状态。"
+ },
+ "da574c58852f": {
+  "en": "The fact sheets",
+  "t": "事实清单"
  },
  "dc812752b758": {
   "en": "Movement",
@@ -1071,6 +1135,10 @@
   "en": "Left out",
   "t": "不收录"
  },
+ "e3f53506fdb5": {
+  "en": "on the Facts page of Vraki Atlas",
+  "t": "在 Vraki Atlas 的 Facts 页面上"
+ },
  "e4dd65ffb7e6": {
   "en": "each week of five days gets a fixed value from its number",
   "t": "每个五天的周都会根据其编号得到一个固定值"
@@ -1090,6 +1158,10 @@
  "e8123723fc7c": {
   "en": "<code translate=\"no\">content/bts/</code> (#103), labelled as AI-assisted, with the original notes behind a toggle",
   "t": "<code translate=\"no\">content/bts/</code>（#103），标明由 AI 协助，原始笔记放在一个开关后面"
+ },
+ "e81843d7872f": {
+  "en": "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">Vraki Atlas's Facts page</a>, kept in its <code translate=\"no\">facts/</code> folder",
+  "t": "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">Vraki Atlas 的 Facts 页面</a>，保存在它的 <code translate=\"no\">facts/</code> 文件夹里"
  },
  "e848047cf31f": {
   "en": "the home page and the pages you opened, without pictures",
@@ -1198,6 +1270,10 @@
  "ff80d55f8c0c": {
   "en": "Full build",
   "t": "完整构建"
+ },
+ "ff8699fbe2ec": {
+  "en": "The author asked for the boundary and the truths that determine the mechanics, rather than one fully made version that every game would have to copy.",
+  "t": "作者要的是界限和决定玩法机制的事实，而不是一个完全做好、每款游戏都得照抄的版本。"
  },
  "ff881587ec8c": {
   "en": "Describes how the website and its tools work, and why they work that way.",

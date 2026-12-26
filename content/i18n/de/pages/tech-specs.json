@@ -107,6 +107,10 @@
   "en": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games.",
   "t": "Die Karte ist in Zonen aufgeteilt, die sie ohne Lücke und ohne Überschneidung abdecken, und jede Ebene nennt Zonen, statt eigene Grenzen zu zeichnen: die Gewässer, die Landregionen, wo die Kreaturen leben, die Fraktionen, die Wirtschaft und die Gefahr. Der Autor wollte eine einzige Zonierung unter allen, damit eine einmal verschobene Grenze sich überall verschiebt, hier und in den Spielen."
  },
+ "14b01df8d9ce": {
+  "en": "The author changes a fact",
+  "t": "Der Autor ändert einen Fakt"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "im Browser oder als App installiert"
@@ -131,6 +135,10 @@
   "en": "Nothing translated twice",
   "t": "Nichts wird zweimal übersetzt"
  },
+ "1a0dcb6d41dc": {
+  "en": "Each line says whose word it is: written in the lore, ruled by the author, or proposed, which waits for the author. A Behind The Scenes fact is marked, so a game can treat it as a spoiler.",
+  "t": "Jede Zeile sagt, von wem sie kommt: in der Lore geschrieben, vom Autor entschieden oder vorgeschlagen, dann wartet sie auf den Autor. Ein Fakt aus Hinter den Kulissen ist markiert, damit ein Spiel ihn als Spoiler behandeln kann."
+ },
  "1a1cd2e85672": {
   "en": "Pull request check",
   "t": "Pull-Request-Prüfung"
@@ -138,6 +146,10 @@
  "1c93b1b3dc79": {
   "en": "The search index",
   "t": "Der Suchindex"
+ },
+ "1cb6e83dd0aa": {
+  "en": "Fact sheets for the games",
+  "t": "Faktenblätter für die Spiele"
  },
  "1d4b0d7039db": {
   "en": "one piece of HTML",
@@ -150,6 +162,10 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">Vraki-Kalender</a> (Hinter den Kulissen) und ein Tab in der Chronologie der Geschichte jedes Bandes"
+ },
+ "211f76782e4c": {
+  "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
+  "t": "Manche Orte bleiben nicht gleich: Die Räume von Burg Bahyum ändern sich jeden Tag. Keine Karte kann sie zeigen, deshalb sagt ein Faktenblatt, was über den Ort wahr ist, welche Grenzen jede Version einhält und was jedes Spiel selbst entscheidet. Ein Spiel baut seine eigene Version und kann sie anhand der Grenzen prüfen."
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -287,6 +303,10 @@
   "en": "PRIVACY.md",
   "t": "PRIVACY.md"
  },
+ "3dce3cc70ac6": {
+  "en": "From a fact to every game",
+  "t": "Von einem Fakt zu jedem Spiel"
+ },
  "3effd6a2d303": {
   "en": "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main",
   "t": "<code translate=\"no\">.github/workflows/pages.yml</code>, bei jedem Push auf main"
@@ -298,6 +318,10 @@
  "43229584fd73": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
   "t": "Die Grundrisse sind Entwürfe, bis der Autor sie genehmigt, und jede Datei sagt, was sie ist. Die Spiele zeigen auch Entwürfe. Die Seiten dieser Website nicht."
+ },
+ "4364a1c0af8e": {
+  "en": "Any engine can read them, whatever it is made with. We worked this reason out ourselves.",
+  "t": "Jede Engine kann sie lesen, womit auch immer sie gebaut ist. Diesen Grund haben wir uns selbst erschlossen."
  },
  "444413d9b07f": {
   "en": "every key listed in the privacy policy",
@@ -387,6 +411,10 @@
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
   "t": "Öffentlich ist das, was der alte Blog zeigte, plus jeder Eintrag, dem der Autor eine Website Description gegeben hat. Hinter den Kulissen fügt seine vollständigen Notizen hinzu, mit Spoilern, und liegt hinter dem Schalter oben auf jeder Seite. Beides sind Ansichten derselben Notiz, nie zwei Kopien."
  },
+ "58aed6bb5149": {
+  "en": "builds its own version inside the limits",
+  "t": "baut seine eigene Version innerhalb der Grenzen"
+ },
  "592405ccd13f": {
   "en": "an hour and a half each",
   "t": "je anderthalb Stunden"
@@ -406,6 +434,10 @@
  "5c6c3697daa8": {
   "en": "The Lenders of Vraki",
   "t": "The Lenders of Vraki"
+ },
+ "5cb896f71066": {
+  "en": "The workflow copies data, checks that it is whole and refuses anything else. We worked this reason out ourselves.",
+  "t": "Der Workflow kopiert Daten, prüft, ob sie vollständig sind, und lehnt alles andere ab. Diesen Grund haben wir uns selbst erschlossen."
  },
  "5d52bb5c6495": {
   "en": "Kept in",
@@ -447,9 +479,17 @@
   "en": "The build checks the rules",
   "t": "Der Build prüft die Regeln"
  },
+ "64974592a640": {
+  "en": "Lists, whole numbers and text",
+  "t": "Listen, ganze Zahlen und Text"
+ },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
   "t": "Installierbare App und offline"
+ },
+ "64e0b3b42dd7": {
+  "en": "<code translate=\"no\">/data/facts/</code>: <code translate=\"no\">index.json</code> (the places there are), one fact sheet for each place, the shapes of the files, and the examples in <code translate=\"no\">examples/</code>",
+  "t": "<code translate=\"no\">/data/facts/</code>: <code translate=\"no\">index.json</code> (welche Orte es gibt), ein Faktenblatt für jeden Ort, der Aufbau der Dateien und die Beispiele in <code translate=\"no\">examples/</code>"
  },
  "65d0a8de9f08": {
   "en": "installs once the page has loaded and the browser is idle",
@@ -563,6 +603,10 @@
   "en": "in the author's own words",
   "t": "in den eigenen Worten des Autors"
  },
+ "7eddc1d0b3fb": {
+  "en": "one that keeps every limit, and one that breaks each",
+  "t": "eines, das alle Grenzen einhält, und für jede Grenze eines, das sie verletzt"
+ },
  "7f277bbf89c4": {
   "en": "on the author's own Time Keeper",
   "t": "auf dem eigenen Zeitmesser des Autors"
@@ -630,6 +674,10 @@
  "89d911e4dc1e": {
   "en": "Every page",
   "t": "Jede Seite"
+ },
+ "8a76e7e6970d": {
+  "en": "Any game, in any engine",
+  "t": "Jedes Spiel, in jeder Engine"
  },
  "8a98d314cbaa": {
   "en": "The big picture",
@@ -742,6 +790,10 @@
  "9c3a7e63722a": {
   "en": "in each language",
   "t": "in jeder Sprache"
+ },
+ "9d40d685fb49": {
+  "en": "<code translate=\"no\">content/facts/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/facts/</code>, eine Kopie, die hier niemand bearbeitet"
  },
  "9e755fab4798": {
   "en": "The layouts, to draw its own towns",
@@ -870,6 +922,10 @@
  "bbd80cf7e2de": {
   "en": "Build",
   "t": "Build"
+ },
+ "bc8bbef77dfa": {
+  "en": "The truths, not a finished game",
+  "t": "Die Wahrheiten, kein fertiges Spiel"
  },
  "bd86c88128aa": {
   "en": "Building and publishing",
@@ -1007,6 +1063,10 @@
   "en": "English that doesn't change keeps its hash, so a piece is translated once.",
   "t": "Englisch, das sich nicht ändert, behält seinen Hash, also wird ein Stück nur einmal übersetzt."
  },
+ "d4a9cc7157d7": {
+  "en": "Vraki Atlas makes the examples",
+  "t": "Vraki Atlas erstellt die Beispiele"
+ },
  "d57aa624207f": {
   "en": "draws the layers and works out the Hash bands",
   "t": "zeichnet die Ebenen und berechnet die Hash-Bänder"
@@ -1026,6 +1086,10 @@
  "d914eac66a51": {
   "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
   "t": "Jeder Status hat seinen eigenen Schriftzug. Gute Laune und Schlechte Laune tragen die vom Gut gelaunten Claude und vom Schlecht gelaunten Claude auf Deovandski.com, und Unruhig, Launisch und Wütend haben dazu passende neue bekommen. Jede Schrift wird nur geladen, wenn ihr Status zu sehen ist. Ein Druck auf den Status öffnet <a href=\"/lore/bahyum-meter/\">die Seite des Bahyum-Meters</a>, die sagt, was jeder bedeutet, und den heutigen markiert."
+ },
+ "da574c58852f": {
+  "en": "The fact sheets",
+  "t": "Die Faktenblätter"
  },
  "dc812752b758": {
   "en": "Movement",
@@ -1071,6 +1135,10 @@
   "en": "Left out",
   "t": "Ausgelassen"
  },
+ "e3f53506fdb5": {
+  "en": "on the Facts page of Vraki Atlas",
+  "t": "auf der Seite Facts von Vraki Atlas"
+ },
  "e4dd65ffb7e6": {
   "en": "each week of five days gets a fixed value from its number",
   "t": "jede Woche aus fünf Tagen bekommt aus ihrer Nummer einen festen Wert"
@@ -1090,6 +1158,10 @@
  "e8123723fc7c": {
   "en": "<code translate=\"no\">content/bts/</code> (#103), labelled as AI-assisted, with the original notes behind a toggle",
   "t": "<code translate=\"no\">content/bts/</code> (#103), als KI-unterstützt gekennzeichnet, mit den Originalnotizen hinter einem Umschalter"
+ },
+ "e81843d7872f": {
+  "en": "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">Vraki Atlas's Facts page</a>, kept in its <code translate=\"no\">facts/</code> folder",
+  "t": "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">Die Seite Facts von Vraki Atlas</a>, gespeichert in seinem Ordner <code translate=\"no\">facts/</code>"
  },
  "e848047cf31f": {
   "en": "the home page and the pages you opened, without pictures",
@@ -1198,6 +1270,10 @@
  "ff80d55f8c0c": {
   "en": "Full build",
   "t": "Voller Build"
+ },
+ "ff8699fbe2ec": {
+  "en": "The author asked for the boundary and the truths that determine the mechanics, rather than one fully made version that every game would have to copy.",
+  "t": "Der Autor wollte die Grenzen und die Wahrheiten, die die Mechaniken bestimmen, statt einer einzigen fertigen Version, die jedes Spiel kopieren müsste."
  },
  "ff881587ec8c": {
   "en": "Describes how the website and its tools work, and why they work that way.",

@@ -107,6 +107,10 @@
   "en": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games.",
   "t": "แผนที่ถูกแบ่งเป็นโซนที่ครอบคลุมทั้งแผ่นโดยไม่มีช่องว่างและไม่ทับซ้อน และทุกเลเยอร์ระบุชื่อโซนแทนการวาดเส้นเขตแดนของตัวเอง ได้แก่ ผืนน้ำ ภูมิภาคบนบก ที่อยู่ของสิ่งมีชีวิต กลุ่มต่างๆ เศรษฐกิจ และอันตราย ผู้เขียนขอให้มีการแบ่งโซนชุดเดียวอยู่ใต้ทุกเลเยอร์ เพื่อให้เส้นเขตแดนที่ขยับครั้งเดียวขยับตามทุกที่ ทั้งที่นี่และในเกม"
  },
+ "14b01df8d9ce": {
+  "en": "The author changes a fact",
+  "t": "ผู้เขียนเปลี่ยนข้อเท็จจริง"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "ในเบราว์เซอร์ หรือติดตั้งเป็นแอป"
@@ -131,6 +135,10 @@
   "en": "Nothing translated twice",
   "t": "ไม่มีอะไรแปลซ้ำ"
  },
+ "1a0dcb6d41dc": {
+  "en": "Each line says whose word it is: written in the lore, ruled by the author, or proposed, which waits for the author. A Behind The Scenes fact is marked, so a game can treat it as a spoiler.",
+  "t": "ทุกบรรทัดบอกว่าเป็นคำของใคร คือเขียนไว้ในตำนาน ผู้เขียนตัดสินแล้ว หรือเป็นข้อเสนอที่รอผู้เขียน ข้อเท็จจริงจากเบื้องหลังจะมีเครื่องหมาย เกมจึงถือเป็นสปอยล์ได้"
+ },
  "1a1cd2e85672": {
   "en": "Pull request check",
   "t": "การตรวจ pull request"
@@ -138,6 +146,10 @@
  "1c93b1b3dc79": {
   "en": "The search index",
   "t": "ดัชนีค้นหา"
+ },
+ "1cb6e83dd0aa": {
+  "en": "Fact sheets for the games",
+  "t": "เอกสารข้อเท็จจริงสำหรับเกม"
  },
  "1d4b0d7039db": {
   "en": "one piece of HTML",
@@ -150,6 +162,10 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">ปฏิทินวรากี</a> (เบื้องหลัง) และแท็บหนึ่งในลำดับเหตุการณ์ของเรื่องของแต่ละเล่ม"
+ },
+ "211f76782e4c": {
+  "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
+  "t": "บางสถานที่ไม่ได้เหมือนเดิมตลอด ห้องต่างๆ ในปราสาทบาฮยุมเปลี่ยนทุกวัน ไม่มีแผนที่ใดแสดงได้ เอกสารข้อเท็จจริงจึงบอกว่าอะไรคือความจริงเกี่ยวกับสถานที่นั้น ข้อจำกัดที่ทุกเวอร์ชันต้องทำตาม และสิ่งที่แต่ละเกมตัดสินใจเอง เกมสร้างเวอร์ชันของตัวเองและตรวจสอบกับข้อจำกัดเหล่านั้นได้"
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -287,6 +303,10 @@
   "en": "PRIVACY.md",
   "t": "PRIVACY.md"
  },
+ "3dce3cc70ac6": {
+  "en": "From a fact to every game",
+  "t": "จากข้อเท็จจริงหนึ่งข้อสู่ทุกเกม"
+ },
  "3effd6a2d303": {
   "en": "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main",
   "t": "<code translate=\"no\">.github/workflows/pages.yml</code> ทุกครั้งที่ push เข้า main"
@@ -298,6 +318,10 @@
  "43229584fd73": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
   "t": "ผังเป็นฉบับร่างจนกว่าผู้เขียนจะอนุมัติ และทุกไฟล์บอกไว้ว่าเป็นแบบไหน เกมแสดงฉบับร่างด้วย แต่หน้าของเว็บไซต์นี้ไม่แสดง"
+ },
+ "4364a1c0af8e": {
+  "en": "Any engine can read them, whatever it is made with. We worked this reason out ourselves.",
+  "t": "เอนจินใดก็อ่านได้ ไม่ว่าจะสร้างด้วยอะไร เหตุผลนี้เราคิดขึ้นเอง"
  },
  "444413d9b07f": {
   "en": "every key listed in the privacy policy",
@@ -387,6 +411,10 @@
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
   "t": "สาธารณะคือสิ่งที่บล็อกเก่าเคยแสดง บวกกับรายการที่ผู้เขียนให้ Website Description ไว้ เบื้องหลังเพิ่มบันทึกฉบับเต็มของเขาซึ่งมีสปอยล์ และอยู่หลังสวิตช์ด้านบนของทุกหน้า ทั้งสองเป็นมุมมองของบันทึกเดียวกัน ไม่ใช่สำเนาสองชุด"
  },
+ "58aed6bb5149": {
+  "en": "builds its own version inside the limits",
+  "t": "สร้างเวอร์ชันของตัวเองภายในข้อจำกัด"
+ },
  "592405ccd13f": {
   "en": "an hour and a half each",
   "t": "ช่วงละหนึ่งชั่วโมงครึ่ง"
@@ -406,6 +434,10 @@
  "5c6c3697daa8": {
   "en": "The Lenders of Vraki",
   "t": "The Lenders of Vraki"
+ },
+ "5cb896f71066": {
+  "en": "The workflow copies data, checks that it is whole and refuses anything else. We worked this reason out ourselves.",
+  "t": "เวิร์กโฟลว์คัดลอกข้อมูล ตรวจว่าครบถ้วน แล้วปฏิเสธอย่างอื่นทั้งหมด เหตุผลนี้เราคิดขึ้นเอง"
  },
  "5d52bb5c6495": {
   "en": "Kept in",
@@ -447,9 +479,17 @@
   "en": "The build checks the rules",
   "t": "บิลด์ตรวจกฎ"
  },
+ "64974592a640": {
+  "en": "Lists, whole numbers and text",
+  "t": "รายการ จำนวนเต็ม และข้อความ"
+ },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
   "t": "แอปที่ติดตั้งได้และการใช้งานออฟไลน์"
+ },
+ "64e0b3b42dd7": {
+  "en": "<code translate=\"no\">/data/facts/</code>: <code translate=\"no\">index.json</code> (the places there are), one fact sheet for each place, the shapes of the files, and the examples in <code translate=\"no\">examples/</code>",
+  "t": "<code translate=\"no\">/data/facts/</code>: <code translate=\"no\">index.json</code> (มีสถานที่ใดบ้าง) เอกสารข้อเท็จจริงหนึ่งฉบับต่อสถานที่ รูปแบบของไฟล์ และตัวอย่างใน <code translate=\"no\">examples/</code>"
  },
  "65d0a8de9f08": {
   "en": "installs once the page has loaded and the browser is idle",
@@ -563,6 +603,10 @@
   "en": "in the author's own words",
   "t": "ในถ้อยคำของผู้เขียนเอง"
  },
+ "7eddc1d0b3fb": {
+  "en": "one that keeps every limit, and one that breaks each",
+  "t": "ตัวอย่างหนึ่งที่ทำตามทุกข้อจำกัด และตัวอย่างที่ฝ่าฝืนข้อจำกัดแต่ละข้อ ข้อละหนึ่งตัวอย่าง"
+ },
  "7f277bbf89c4": {
   "en": "on the author's own Time Keeper",
   "t": "บนเครื่องบอกเวลาของผู้เขียนเอง"
@@ -630,6 +674,10 @@
  "89d911e4dc1e": {
   "en": "Every page",
   "t": "ทุกหน้า"
+ },
+ "8a76e7e6970d": {
+  "en": "Any game, in any engine",
+  "t": "เกมใดก็ได้ เอนจินใดก็ได้"
  },
  "8a98d314cbaa": {
   "en": "The big picture",
@@ -742,6 +790,10 @@
  "9c3a7e63722a": {
   "en": "in each language",
   "t": "ในแต่ละภาษา"
+ },
+ "9d40d685fb49": {
+  "en": "<code translate=\"no\">content/facts/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/facts/</code> สำเนาที่ไม่มีใครแก้ที่นี่"
  },
  "9e755fab4798": {
   "en": "The layouts, to draw its own towns",
@@ -870,6 +922,10 @@
  "bbd80cf7e2de": {
   "en": "Build",
   "t": "บิลด์"
+ },
+ "bc8bbef77dfa": {
+  "en": "The truths, not a finished game",
+  "t": "ความจริง ไม่ใช่เกมสำเร็จรูป"
  },
  "bd86c88128aa": {
   "en": "Building and publishing",
@@ -1007,6 +1063,10 @@
   "en": "English that doesn't change keeps its hash, so a piece is translated once.",
   "t": "ภาษาอังกฤษที่ไม่เปลี่ยนจะคงแฮชเดิม ชิ้นหนึ่งจึงแปลแค่ครั้งเดียว"
  },
+ "d4a9cc7157d7": {
+  "en": "Vraki Atlas makes the examples",
+  "t": "Vraki Atlas สร้างตัวอย่าง"
+ },
  "d57aa624207f": {
   "en": "draws the layers and works out the Hash bands",
   "t": "วาดเลเยอร์และคำนวณแถบแฮช"
@@ -1026,6 +1086,10 @@
  "d914eac66a51": {
   "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
   "t": "แต่ละสถานะมีตัวอักษรเป็นของตัวเอง อารมณ์ดีและอารมณ์ไม่ดีใช้แบบของ Claude อารมณ์ดี และ Claude อารมณ์เสีย จาก Deovandski.com ส่วนกระสับกระส่าย แปรปรวน และเดือดดาลได้แบบใหม่ที่เข้าชุดกัน ฟอนต์แต่ละตัวจะดาวน์โหลดเฉพาะเมื่อสถานะของมันอยู่บนหน้าจอ กดที่สถานะเพื่อเปิด<a href=\"/lore/bahyum-meter/\">หน้าของบาฮยุมมิเตอร์</a> ซึ่งบอกว่าแต่ละสถานะหมายถึงอะไรและทำเครื่องหมายสถานะของวันนี้ไว้"
+ },
+ "da574c58852f": {
+  "en": "The fact sheets",
+  "t": "เอกสารข้อเท็จจริง"
  },
  "dc812752b758": {
   "en": "Movement",
@@ -1071,6 +1135,10 @@
   "en": "Left out",
   "t": "สิ่งที่ไม่รวม"
  },
+ "e3f53506fdb5": {
+  "en": "on the Facts page of Vraki Atlas",
+  "t": "ในหน้า Facts ของ Vraki Atlas"
+ },
  "e4dd65ffb7e6": {
   "en": "each week of five days gets a fixed value from its number",
   "t": "แต่ละสัปดาห์ห้าวันได้ค่าคงที่จากหมายเลขของมัน"
@@ -1090,6 +1158,10 @@
  "e8123723fc7c": {
   "en": "<code translate=\"no\">content/bts/</code> (#103), labelled as AI-assisted, with the original notes behind a toggle",
   "t": "<code translate=\"no\">content/bts/</code> (#103) มีป้ายบอกว่า AI ช่วย โดยบันทึกต้นฉบับอยู่หลังปุ่มสลับ"
+ },
+ "e81843d7872f": {
+  "en": "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">Vraki Atlas's Facts page</a>, kept in its <code translate=\"no\">facts/</code> folder",
+  "t": "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">หน้า Facts ของ Vraki Atlas</a> เก็บไว้ในโฟลเดอร์ <code translate=\"no\">facts/</code> ของมัน"
  },
  "e848047cf31f": {
   "en": "the home page and the pages you opened, without pictures",
@@ -1198,6 +1270,10 @@
  "ff80d55f8c0c": {
   "en": "Full build",
   "t": "บิลด์เต็ม"
+ },
+ "ff8699fbe2ec": {
+  "en": "The author asked for the boundary and the truths that determine the mechanics, rather than one fully made version that every game would have to copy.",
+  "t": "ผู้เขียนขอขอบเขตและความจริงที่กำหนดกลไกของเกม แทนที่จะเป็นเวอร์ชันสำเร็จเพียงหนึ่งเดียวที่ทุกเกมต้องลอกตาม"
  },
  "ff881587ec8c": {
   "en": "Describes how the website and its tools work, and why they work that way.",

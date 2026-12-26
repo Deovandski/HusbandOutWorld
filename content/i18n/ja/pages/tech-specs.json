@@ -107,6 +107,10 @@
   "en": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games.",
   "t": "地図は、すき間も重なりもなく全体を覆うゾーンに分かれていて、どのレイヤーも自分で境界を描かず、ゾーンの名を挙げます。水域、陸の地域、生き物のすみか、勢力、経済、危険です。作者は、そのすべての下に一つのゾーン分けを置くよう求めました。境界を一度動かせば、ここでもゲームでも、どこでも動くようにするためです。"
  },
+ "14b01df8d9ce": {
+  "en": "The author changes a fact",
+  "t": "作者が事実を変更する"
+ },
  "15ccbd3af3a1": {
   "en": "in a browser, or installed as an app",
   "t": "ブラウザーで、またはアプリとしてインストールして"
@@ -131,6 +135,10 @@
   "en": "Nothing translated twice",
   "t": "二度は翻訳しない"
  },
+ "1a0dcb6d41dc": {
+  "en": "Each line says whose word it is: written in the lore, ruled by the author, or proposed, which waits for the author. A Behind The Scenes fact is marked, so a game can treat it as a spoiler.",
+  "t": "どの行にも、誰の言葉かが書かれています。世界観に書かれているもの、作者が裁定したもの、または提案で、提案は作者の判断を待っています。舞台裏の事実には印が付いているので、ゲームはそれをネタバレとして扱えます。"
+ },
  "1a1cd2e85672": {
   "en": "Pull request check",
   "t": "プルリクエストのチェック"
@@ -138,6 +146,10 @@
  "1c93b1b3dc79": {
   "en": "The search index",
   "t": "検索インデックス"
+ },
+ "1cb6e83dd0aa": {
+  "en": "Fact sheets for the games",
+  "t": "ゲーム用のファクトシート"
  },
  "1d4b0d7039db": {
   "en": "one piece of HTML",
@@ -150,6 +162,10 @@
  "20eedf71b128": {
   "en": "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology",
   "t": "<a href=\"/lore/calendar/\">ヴラキ暦</a>（舞台裏）と、各巻のストーリー年表のタブ"
+ },
+ "211f76782e4c": {
+  "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
+  "t": "いつも同じではない場所もあります。バヒュム城の部屋は毎日変わります。どんな地図にも描けないので、ファクトシートには、その場所について何が事実か、どのバージョンも守る制限、そして各ゲームが自分で決めることが書かれています。ゲームは独自のバージョンを作り、それを制限と照らし合わせて確認できます。"
  },
  "21c19a46c704": {
   "en": "pages in English",
@@ -287,6 +303,10 @@
   "en": "PRIVACY.md",
   "t": "PRIVACY.md"
  },
+ "3dce3cc70ac6": {
+  "en": "From a fact to every game",
+  "t": "一つの事実からすべてのゲームへ"
+ },
  "3effd6a2d303": {
   "en": "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main",
   "t": "<code translate=\"no\">.github/workflows/pages.yml</code>、mainへのプッシュごとに実行"
@@ -298,6 +318,10 @@
  "43229584fd73": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
   "t": "レイアウトは作者が承認するまで下書きで、どちらなのかは各ファイルに書かれています。ゲームは下書きも表示します。このサイトのページは表示しません。"
+ },
+ "4364a1c0af8e": {
+  "en": "Any engine can read them, whatever it is made with. We worked this reason out ourselves.",
+  "t": "何で作られたエンジンでも読み込めます。この理由は私たち自身が考えたものです。"
  },
  "444413d9b07f": {
   "en": "every key listed in the privacy policy",
@@ -387,6 +411,10 @@
   "en": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies.",
   "t": "公開は昔のブログが見せていたものに、作者が Website Description を付けた項目を加えたものです。舞台裏は彼の全ノートをネタバレ込みで加えたもので、どのページでも上部のスイッチの向こうにあります。どちらも同じノートの見え方で、二つのコピーではありません。"
  },
+ "58aed6bb5149": {
+  "en": "builds its own version inside the limits",
+  "t": "制限の中で独自のバージョンを作る"
+ },
  "592405ccd13f": {
   "en": "an hour and a half each",
   "t": "それぞれ1時間半"
@@ -406,6 +434,10 @@
  "5c6c3697daa8": {
   "en": "The Lenders of Vraki",
   "t": "The Lenders of Vraki"
+ },
+ "5cb896f71066": {
+  "en": "The workflow copies data, checks that it is whole and refuses anything else. We worked this reason out ourselves.",
+  "t": "ワークフローはデータをコピーし、欠けがないか確認し、それ以外はすべて拒みます。この理由は私たち自身が考えたものです。"
  },
  "5d52bb5c6495": {
   "en": "Kept in",
@@ -447,9 +479,17 @@
   "en": "The build checks the rules",
   "t": "ビルドがルールを確認する"
  },
+ "64974592a640": {
+  "en": "Lists, whole numbers and text",
+  "t": "リスト、整数、テキスト"
+ },
  "64b80a0c0d6d": {
   "en": "Installable app and offline",
   "t": "インストールできるアプリとオフライン"
+ },
+ "64e0b3b42dd7": {
+  "en": "<code translate=\"no\">/data/facts/</code>: <code translate=\"no\">index.json</code> (the places there are), one fact sheet for each place, the shapes of the files, and the examples in <code translate=\"no\">examples/</code>",
+  "t": "<code translate=\"no\">/data/facts/</code>：<code translate=\"no\">index.json</code>（どの場所があるか）、場所ごとにファクトシート一つ、ファイルの形式、そして <code translate=\"no\">examples/</code> に例"
  },
  "65d0a8de9f08": {
   "en": "installs once the page has loaded and the browser is idle",
@@ -563,6 +603,10 @@
   "en": "in the author's own words",
   "t": "作者自身の言葉で"
  },
+ "7eddc1d0b3fb": {
+  "en": "one that keeps every limit, and one that breaks each",
+  "t": "すべての制限を守る例を一つと、制限ごとにそれを破る例を一つずつ"
+ },
  "7f277bbf89c4": {
   "en": "on the author's own Time Keeper",
   "t": "作者自身の時計の上で"
@@ -630,6 +674,10 @@
  "89d911e4dc1e": {
   "en": "Every page",
   "t": "すべてのページ"
+ },
+ "8a76e7e6970d": {
+  "en": "Any game, in any engine",
+  "t": "どんなゲームでも、どんなエンジンでも"
  },
  "8a98d314cbaa": {
   "en": "The big picture",
@@ -742,6 +790,10 @@
  "9c3a7e63722a": {
   "en": "in each language",
   "t": "各言語で"
+ },
+ "9d40d685fb49": {
+  "en": "<code translate=\"no\">content/facts/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/facts/</code>。ここでは誰も編集しないコピー"
  },
  "9e755fab4798": {
   "en": "The layouts, to draw its own towns",
@@ -870,6 +922,10 @@
  "bbd80cf7e2de": {
   "en": "Build",
   "t": "ビルド"
+ },
+ "bc8bbef77dfa": {
+  "en": "The truths, not a finished game",
+  "t": "完成したゲームではなく、事実を"
  },
  "bd86c88128aa": {
   "en": "Building and publishing",
@@ -1007,6 +1063,10 @@
   "en": "English that doesn't change keeps its hash, so a piece is translated once.",
   "t": "変わらない英語はハッシュも変わらないので、一つの断片は一度だけ翻訳されます。"
  },
+ "d4a9cc7157d7": {
+  "en": "Vraki Atlas makes the examples",
+  "t": "Vraki Atlas が例を作る"
+ },
  "d57aa624207f": {
   "en": "draws the layers and works out the Hash bands",
   "t": "レイヤーを描き、ハッシュ帯を割り出す"
@@ -1026,6 +1086,10 @@
  "d914eac66a51": {
   "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's.",
   "t": "状態ごとに専用の書体があります。「上機嫌」と「機嫌が悪い」は Deovandski.com のご機嫌 Claude と不機嫌 Claude の書体をまとい、「落ち着かない」「不機嫌」「激怒」にはそれに合う新しい書体がつきました。フォントは、その状態が画面に出ているときだけ読み込まれます。状態を押すと<a href=\"/lore/bahyum-meter/\">バヒュムメーターのページ</a>が開き、それぞれの意味がわかり、今日の状態に印がついています。"
+ },
+ "da574c58852f": {
+  "en": "The fact sheets",
+  "t": "ファクトシート"
  },
  "dc812752b758": {
   "en": "Movement",
@@ -1071,6 +1135,10 @@
   "en": "Left out",
   "t": "除外するもの"
  },
+ "e3f53506fdb5": {
+  "en": "on the Facts page of Vraki Atlas",
+  "t": "Vraki Atlas の Facts ページで"
+ },
  "e4dd65ffb7e6": {
   "en": "each week of five days gets a fixed value from its number",
   "t": "5日からなる各週は、その番号から決まった値を得る"
@@ -1090,6 +1158,10 @@
  "e8123723fc7c": {
   "en": "<code translate=\"no\">content/bts/</code> (#103), labelled as AI-assisted, with the original notes behind a toggle",
   "t": "<code translate=\"no\">content/bts/</code>（#103）。AIの助けを借りたことを明記し、元のメモは切り替えボタンの奥にあります"
+ },
+ "e81843d7872f": {
+  "en": "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">Vraki Atlas's Facts page</a>, kept in its <code translate=\"no\">facts/</code> folder",
+  "t": "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">Vraki Atlas の Facts ページ</a>。その <code translate=\"no\">facts/</code> フォルダに保存"
  },
  "e848047cf31f": {
   "en": "the home page and the pages you opened, without pictures",
@@ -1198,6 +1270,10 @@
  "ff80d55f8c0c": {
   "en": "Full build",
   "t": "フルビルド"
+ },
+ "ff8699fbe2ec": {
+  "en": "The author asked for the boundary and the truths that determine the mechanics, rather than one fully made version that every game would have to copy.",
+  "t": "作者が求めたのは、仕組みを決める境界と事実であって、すべてのゲームがそのまま写すことになる完成版ではありません。"
  },
  "ff881587ec8c": {
   "en": "Describes how the website and its tools work, and why they work that way.",
