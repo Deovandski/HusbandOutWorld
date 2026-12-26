@@ -14,6 +14,8 @@ What a stretch says:
 - "id": its two ends, joined by "~". Places come first, then the lower circle, so there is one id both ways.
 - "a", "b": its ends. A text is a place's id, a number is a road circle.
 - "on": "land", "sea", "lake" (a river too), "swamp" (by boat, all three), or "air" for a flight with no road under it.
+  A stretch that touches a water circle is on that water, but for the ones "ashore" in content/travel.json: there the road
+  runs from the town's gate down to the landing (T21).
 - "roads": the roads it is part of, "from~to". Two roads can share a stretch. An "air" one has none.
 - "who": who can go along it, by the ids of "ways" and "guild_rides" in content/travel.json, and "winga" for a Winga with
   mail. Who isn't in it can't. Where two roads share a stretch, it is open to everybody one of them is open to.
@@ -98,6 +100,11 @@ def stretches(world, travel, zone_list):
             raise SystemExit(f'content/travel.json: the flight {p}–{q} of winga_mail is a road already')
         first, last = key(p, q)
         add(first, last, 'air', {'winga'}, points=flight_points(at[first], at[last], mail['flight_px']))
+    ends = {s['id']: s for s in out.values()}
+    for i in travel['ashore']:
+        if ends.get(i, {}).get('on') not in WATER.values():
+            raise SystemExit(f'content/travel.json: ashore names {i}, which is no stretch on the water')
+        ends[i]['on'] = 'land'
     rows = sorted(out.values(), key=lambda s: [(isinstance(e, int), e if isinstance(e, int) else 0, str(e)) for e in (s['a'], s['b'])])
     return [{**s, 'who': [w for w in order if w in s['who']]} for s in rows]
 

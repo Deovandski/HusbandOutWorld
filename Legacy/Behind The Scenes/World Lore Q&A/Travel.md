@@ -44,6 +44,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T18 | Winga mail to Tastyleaf through Cruro, and to Endlessfog | Ruled (2026-12-26); applied |
 | T19 | Winga mail by Tofame, and the castle's mood to Tolerideme | Ruled (2026-12-26); applied |
 | T20 | The Half-Cruro Guest Hut moves, and is the Winga rest stop | Ruled (2026-12-26); applied |
+| T21 | From Sanbi and Forway down to the boats by land | Approved with the gates (2026-12-26); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -521,6 +522,20 @@ With no way through Cruro (T16), letters to Tastyleaf went along the east coast,
 * Their land is the most prosperous "island" of Cruroland. The Half-Cruro Guest Hut stands on it. (See World Lore Q&A › Travel, T20.)
 * It stands on tribe #9's "island", and it is the Winga rest stop too, on the way to Tastyleaf. (See World Lore Q&A › Travel, T20.)
 ```
+
+---
+
+## T21. From Sanbi and Forway down to the boats by land
+
+**Deovandski's words** (2026-12-26, word for word, of the proposal for where the world's roads meet a city's streets, which has a road from Sanbi's south gate down to the landing by Saltwater)
+> Definitely in the right direction! Approved
+
+**What it means:**
+- From Sanbi's south gate a road goes down to the landing by Saltwater, at circle 291, where the boats to Triangle, Ganyrami Bay and Northpoint leave. The list of paths (T17) had that stretch down as sea, because the circle is on the water.
+- *(Worked out by Claude:)* the same goes for Forway and circle 123, where the boat to Triangle leaves: the road starts at Forway's south-east gate, and circle 123 stands on dry land on the map.
+- No trip changes its days, its cost or who can take it, and no letter its days.
+
+**Applied:** `"ashore"` in `content/travel.json`, and `content/paths.json` made again.
 
 ---
 
