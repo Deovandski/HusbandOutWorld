@@ -113,7 +113,7 @@
       * Once it is paid, the embassies open to them again, but Forway never lends to them again. (See World Lore Q&A › Sinoi the Fisherman, P11.)  
       * Roughly, depending on several factors: a warning at twice what was borrowed or after 15 days without a payment, and called in at three times or after 30 days. (See World Lore Q&A › Sinoi the Fisherman, P11.)  
   * Forway pays interest for storing money with it instead of carrying it around. The benefit is having less balls for bandits to steal. (See World Lore Q&A › Sinoi the Fisherman, P2.)  
-    * Roughly, half a percent a month, with no fee and no limit. Money taken out is ready at that embassy about two days later. (See World Lore Q&A › Sinoi the Fisherman, P10.) (See World Lore Q&A › Lore Consistency, #302.)  
+    * Roughly, half a percent a month, with no fee and no limit. Money taken out is ready at that embassy once a Winga has flown to Forway and back to check it, about 6 days in Sanbi. (See World Lore Q&A › Sinoi the Fisherman, P10.) (See World Lore Q&A › Lore Consistency, #302.) (See World Lore Q&A › Travel, T13.)  
   * A stranger on the road may ask to borrow balls for a sure thing, on a contract signed in blood, swearing to pay back three times over. Some do, through any embassy; most are never seen again. (See World Lore Q&A › Sinoi the Fisherman, P10.)  
   * Loan sharks are private lenders, not a faction of their own. They can also be people involved in factions, and often they are; some are just private lenders. They are found wherever there is a market. They lend more than Forway, ask no questions and take no share of your sales.  
     * They make it sound like no problem: the daily interest looks small and the deadline is a month away. But the interest is added daily on everything owed, so it compounds, and each extension leaves the borrower owing more. Around Sanbi it is the lowest, and it goes up the farther you go. (See World Lore Q&A › Lore Consistency, #533.)  
@@ -147,6 +147,11 @@
     * When buying the envelope, a single white page comes inside by default.  
     * People can buy premium paper at the embassy or bring their own, as long as the letter's total weight is no more than four pearl balls.  
       * Anything heavier needs to be sent by private mail or the kingdom’s storage service.  
+  * Winga mail takes time to travel. (See World Lore Q&A › Travel, T13.)  
+    * A Winga flies two road circles a day, so a letter takes half the days a traveller would, and never less than a day. (See World Lore Q&A › Travel, T13.)  
+    * The answer has to fly back, which takes as long again. From Sanbi to Forway, a letter takes 3 days, and its answer is there after 6. (See World Lore Q&A › Travel, T13.)  
+    * Whatever an embassy has to crosscheck with Forway always flies to Forway and back. (See World Lore Q&A › Travel, T13.)  
+    * A letter from far away is slow. (See World Lore Q&A › Travel, T13.)  
   * Winga mail template  
     * For all From \+ To \+ Embassy Name, it’s written in White ink.  
       * Sometimes in another color when there’s a necessity.  
