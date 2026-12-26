@@ -152,6 +152,7 @@
     * The answer has to fly back, which takes as long again. From Sanbi to Forway, a letter takes 3 days, and its answer is there after 6. (See World Lore Q&A › Travel, T13.)  
     * Whatever an embassy has to crosscheck with Forway always flies to Forway and back. (See World Lore Q&A › Travel, T13.)  
     * A letter from far away is slow. (See World Lore Q&A › Travel, T13.)  
+    * Winga mail flies only between embassies. A letter to a place with no embassy waits at the nearest embassy town, and somebody has to pick it up there. (See World Lore Q&A › Travel, Q20.)  
   * Winga mail template  
     * For all From \+ To \+ Embassy Name, it’s written in White ink.  
       * Sometimes in another color when there’s a necessity.  
