@@ -39,6 +39,10 @@
   "en": "~3,300 km",
   "t": "~3.300 km"
  },
+ "0dd4de7ccbe7": {
+  "en": "A good is either steady or dynamic, the same in every region, and never both.",
+  "t": "Một mặt hàng hoặc ổn định hoặc linh động, giống nhau ở mọi vùng, và không bao giờ là cả hai."
+ },
  "0de820395fe6": {
   "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
   "t": "Người đi bộ không trả tiền vé, nhưng trên bộ cứ cách một vòng lại mất thêm một đêm. Khi qua mặt nước, người đi bộ đi thuyền chung theo giá vé của thuyền."
@@ -46,6 +50,10 @@
  "0f217179940c": {
   "en": "Region",
   "t": "Vùng"
+ },
+ "10b66da158bb": {
+  "en": "The steady goods are what everybody eats and drinks every day: Greenbread, Tenderthrough, Domar Flour, Domar Beer, Lonllow and Purplebread.",
+  "t": "Hàng ổn định là những thứ ai cũng ăn uống mỗi ngày: Greenbread, Tenderthrough, bột Domar, bia Domar, Lonllow và Purplebread."
  },
  "1303a245fb4e": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; a Big Winga egg; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
@@ -123,6 +131,14 @@
   "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
   "t": "Thang máy của Waterfall do những chuyến đi giữa thành phố trên (các con đường tới Tolerideme và Wingarest) và thành phố dưới (các con đường tới Sanbi và Cruro) trả: 20 Pearl mỗi người. Người đi bộ thì đi Cliff Walk, miễn phí nhưng chậm hơn: khoảng 4 giờ đi lên và 2 giờ rưỡi đi xuống."
  },
+ "2c8844baec12": {
+  "en": "What the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years.",
+  "t": "Giá của xe ngựa chung và thuyền chung về cơ bản vẫn giữ nguyên, và chỉ được cập nhật khoảng 100 năm một lần."
+ },
+ "2edaa4d7e0c7": {
+  "en": "Dynamic Prices",
+  "t": "Giá linh động"
+ },
  "303d5a27fd8f": {
   "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
   "t": "Ở nơi hai con đường có chung các vòng, người đi đường có thể đổi từ đường này sang đường kia ngay tại đó mà không cần vào thành phố, khi việc đó tiết kiệm được một ngày."
@@ -150,6 +166,10 @@
  "3e6714334da5": {
   "en": "Ways to Travel",
   "t": "Các cách du hành"
+ },
+ "3f6ef31cfaf2": {
+  "en": "Prices",
+  "t": "Giá cả"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -255,6 +275,10 @@
   "en": "<strong>Example:</strong> fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis costs more than their meat sells for: at Sanbi's experimental farm, only the newest, larger batch loses money, and the farm as a whole is still slightly in profit.",
   "t": "<strong>Ví dụ:</strong> trang trại fanchaki trải rộng khắp nơi, nhưng Freeish và Blood có lợi thế so sánh cho việc nuôi quy mô lớn. Nuôi những con fanchaki lớn hơn tốn kém hơn số tiền bán thịt của chúng: ở trang trại thử nghiệm của Sanbi, chỉ có lứa mới nhất, lớn hơn, là lỗ, và trang trại nói chung vẫn có lãi chút ít."
  },
+ "68f43fc880f7": {
+  "en": "The steady services are the ones nobody can do without: the seats on the Shared Wagon and the Shared Boat, Winga letters, the Deltacross ferry, Waterfall's elevators, food on the road and pearl-tier inns. Nari Stones are steady too.",
+  "t": "Dịch vụ ổn định là những thứ không ai thiếu được: chỗ ngồi trên xe ngựa chung và thuyền chung, thư Winga, phà Deltacross, thang máy của Waterfall, đồ ăn trên đường và quán trọ hạng Pearl. Đá Nari cũng có giá ổn định."
+ },
  "6ab35da38a12": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>",
   "t": "Nguồn: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>"
@@ -286,6 +310,10 @@
  "77d1f61d0852": {
   "en": "Comparative Advantage",
   "t": "Lợi thế so sánh"
+ },
+ "78440e1acb1e": {
+  "en": "Steady Prices",
+  "t": "Giá ổn định"
  },
  "78f3842f0201": {
   "en": "Master",
@@ -362,6 +390,10 @@
  "97ded7a9545b": {
   "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
   "t": "Các tuyến vương quốc là những con đường giữa các vương quốc: Forway đến Sanbi, Sanbi đến Waterfall, Waterfall đến Tolerideme, Forway đến Flatland (đường đi Gandew tính tới Flatland), Forway đến Deltacross và Deltacross đến Freeish."
+ },
+ "982e78a819fd": {
+  "en": "Comparative advantage comes into play to ensure the stability of the prices, of the economy and of the overall system.",
+  "t": "Lợi thế so sánh góp phần bảo đảm sự ổn định của giá cả, của nền kinh tế và của cả hệ thống."
  },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
@@ -447,9 +479,21 @@
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "Kinh tế &amp; Đơn vị · #HusbandOutWorld"
  },
+ "d274a7751f4f": {
+  "en": "Other goods can be more dynamic, so that Forway is not seen as too oppressive. It is kind of a dual economy, with capitalistic things on top.",
+  "t": "Những mặt hàng khác có thể linh động hơn, để Forway không bị xem là quá áp bức. Đó đại khái là một nền kinh tế kép, với những thứ tư bản chủ nghĩa ở bên trên."
+ },
  "d57836b3c64f": {
   "en": "There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city.",
   "t": "Không có thuyền chung trên đường đến Aldemeri hay Cruro, chỉ có thuyền riêng. Aldemeri về cơ bản là một phế tích, còn Cruro không có đại sứ quán: nơi này không chính thức là một thành phố."
+ },
+ "d86b58e2318e": {
+  "en": "Prices follow the public expectation of what they are, and a lot of the basic goods and services barely change in price.",
+  "t": "Giá cả đi theo mức mà công chúng kỳ vọng, và rất nhiều hàng hóa, dịch vụ cơ bản hầu như không đổi giá."
+ },
+ "dc305e07d888": {
+  "en": "In a bad year a steady good keeps its price, and there is less of it: a smaller portion, or it sells out.",
+  "t": "Vào năm xấu, hàng ổn định vẫn giữ giá, nhưng có ít hơn: khẩu phần nhỏ hơn, hoặc bán hết."
  },
  "dc7ecc031030": {
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
@@ -503,6 +547,10 @@
   "en": "Sigil Rings",
   "t": "Nhẫn ấn ký"
  },
+ "ebfe3e997626": {
+  "en": "Forway has a strong control over inflation, to make sure that it is very small and steady.",
+  "t": "Forway kiểm soát lạm phát rất chặt, để bảo đảm nó luôn rất nhỏ và ổn định."
+ },
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "Hàng tấn thực vật và động vật"
@@ -531,6 +579,14 @@
   "en": "Nights on the Road",
   "t": "Đêm trên đường"
  },
+ "f8d4d88e3b79": {
+  "en": "All the steady prices are updated together, at the Forway Palace's gathering in the first Paulin of a century.",
+  "t": "Mọi giá ổn định được cập nhật cùng lúc, tại buổi họp mặt ở Cung điện Forway vào tháng Paulin đầu tiên của một thế kỷ."
+ },
+ "f9a10f796676": {
+  "en": "When a steady good costs more to make than it sells for, Forway pays the rest with taxpayer money.",
+  "t": "Khi một mặt hàng ổn định tốn chi phí làm ra nhiều hơn giá bán, Forway trả phần còn lại bằng tiền của người đóng thuế."
+ },
  "fb18d7612151": {
   "en": "Apprentice, per day",
   "t": "Học việc, theo ngày"
@@ -542,5 +598,9 @@
  "fd9cf8cf2c4d": {
   "en": "There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro.",
   "t": "Cũng không có xe ngựa chung đến Aldemeri hay Cruro, và người đi bộ cần thuyền riêng để đến Cruro."
+ },
+ "fea395274542": {
+  "en": "Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G.",
+  "t": "Cứ 100 năm, giá ổn định tăng thêm một phần mười, tính tròn theo Pearl. Giá ghi ở đây là giá của những năm 1000 A.G."
  }
 }

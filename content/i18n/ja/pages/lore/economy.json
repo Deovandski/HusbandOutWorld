@@ -39,6 +39,10 @@
   "en": "~3,300 km",
   "t": "約 3,300 km"
  },
+ "0dd4de7ccbe7": {
+  "en": "A good is either steady or dynamic, the same in every region, and never both.",
+  "t": "品物は安定か変動のどちらかで、どの地域でも同じです。両方になることは決してありません。"
+ },
  "0de820395fe6": {
   "en": "A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare.",
   "t": "徒歩の旅人は運賃を払いませんが、陸では1サークルおきに1泊余分にかかります。水を渡るときは、乗合船にその運賃で乗ります。"
@@ -46,6 +50,10 @@
  "0f217179940c": {
   "en": "Region",
   "t": "地域"
+ },
+ "10b66da158bb": {
+  "en": "The steady goods are what everybody eats and drinks every day: Greenbread, Tenderthrough, Domar Flour, Domar Beer, Lonllow and Purplebread.",
+  "t": "安定品は、誰もが毎日食べたり飲んだりするものです。グリーンブレッド、テンダースルー、ドマー粉、ドマービール、ロンロウ、パープルブレッドがそうです。"
  },
  "1303a245fb4e": {
   "en": "<strong>What it buys:</strong> custom-crafted armor and weapons, or good gear in general; a young tamed egua; a Big Winga egg; well-protected, guarded travel; fancier hotels; fundamental education; fancy clothing, usually with gold or precious-metal details; Tier V to VIII Soul Energy. For some people, it's their entire life savings.",
@@ -123,6 +131,14 @@
   "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
   "t": "ウォーターフォールの昇降機代は、上の街（トレリデメとウィンガレスト方面の道）と下の街（サンビとクルロ方面の道）を行き来する旅が払います。1人20パールです。徒歩の旅人は代わりに崖の道を行きます。無料ですが時間がかかり、上りは約4時間、下りは2時間半です。"
  },
+ "2c8844baec12": {
+  "en": "What the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years.",
+  "t": "乗合馬車と乗合船の料金は基本的に変わらず、改定されるのはおよそ100年ごとだけです。"
+ },
+ "2edaa4d7e0c7": {
+  "en": "Dynamic Prices",
+  "t": "変動価格"
+ },
  "303d5a27fd8f": {
   "en": "Where two roads share circles, a traveller may change from one to the other there without going into town, when it saves a day.",
   "t": "2本の道がサークルを共有しているところでは、1日短くなるなら、町に入らずにそこで一方からもう一方へ乗り換えられます。"
@@ -150,6 +166,10 @@
  "3e6714334da5": {
   "en": "Ways to Travel",
   "t": "旅の手段"
+ },
+ "3f6ef31cfaf2": {
+  "en": "Prices",
+  "t": "価格"
  },
  "3fe6800aa0e0": {
   "en": "Forway, Flatland, Gandew, Sundeath, Fuhrair, Old Fuhrair",
@@ -255,6 +275,10 @@
   "en": "<strong>Example:</strong> fanchaki farms are spread out everywhere, but Freeish and Blood have the comparative advantage for large-scale farming. Raising larger fanchakis costs more than their meat sells for: at Sanbi's experimental farm, only the newest, larger batch loses money, and the farm as a whole is still slightly in profit.",
   "t": "<strong>例：</strong>ファンチャキの農場はあちこちに散らばっているが、大規模な飼育ではフリーイッシュとブラッドが比較優位を持つ。大きめのファンチャキを育てると、その肉の売値よりコストのほうが高くつく。サンビの実験農場では、損をしているのは最新の大きめの群れだけで、農場全体ではまだわずかに黒字だ。"
  },
+ "68f43fc880f7": {
+  "en": "The steady services are the ones nobody can do without: the seats on the Shared Wagon and the Shared Boat, Winga letters, the Deltacross ferry, Waterfall's elevators, food on the road and pearl-tier inns. Nari Stones are steady too.",
+  "t": "安定サービスは、誰もがなしでは済まないものです。乗合馬車と乗合船の席、ウィンガの手紙、デルタクロスの渡し船、ウォーターフォールの昇降機、道中の食べ物、パール級の宿がそうです。ナリストーンも安定しています。"
+ },
  "6ab35da38a12": {
   "en": "Source: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>",
   "t": "出典：<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/World%20Lore/Economy.md\">Legacy/Behind The Scenes/World Lore/Economy.md</a>"
@@ -286,6 +310,10 @@
  "77d1f61d0852": {
   "en": "Comparative Advantage",
   "t": "比較優位"
+ },
+ "78440e1acb1e": {
+  "en": "Steady Prices",
+  "t": "安定価格"
  },
  "78f3842f0201": {
   "en": "Master",
@@ -362,6 +390,10 @@
  "97ded7a9545b": {
   "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
   "t": "王国路線は王国どうしを結ぶ道です。フォーウェイからサンビ、サンビからウォーターフォール、ウォーターフォールからトレリデメ、フォーウェイからフラットランド（ガンデューの道のうちフラットランドまで）、フォーウェイからデルタクロス、デルタクロスからフリーイッシュ。"
+ },
+ "982e78a819fd": {
+  "en": "Comparative advantage comes into play to ensure the stability of the prices, of the economy and of the overall system.",
+  "t": "価格、経済、そして仕組み全体の安定を確かなものにするために、比較優位が働きます。"
  },
  "9a3c5c2b363f": {
   "en": "If you gather fifty Pearls, then you can trade it for a single Amethyst. Some books can be as low as a single amethyst if the janky ass printing presses back at Forway work well, but most people would use their amethyst to buy household items like fost lamps or live animals like a tamed Winga or pay their rent. Some clothing can be found for a few amethysts, but don’t expect them to be a pussy (or dick) magnet. You could skip the flatteries and just go to a brothel after drinking a few beers instead of not paying much attention to what you’re stuffing or being stuffed by. If you want to use your balls on something else instead, buy some nari gels, nari stones, or better lodging!",
@@ -447,9 +479,21 @@
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "経済 &amp; 単位 · #HusbandOutWorld"
  },
+ "d274a7751f4f": {
+  "en": "Other goods can be more dynamic, so that Forway is not seen as too oppressive. It is kind of a dual economy, with capitalistic things on top.",
+  "t": "ほかの品物はもっと変動してかまいません。フォーウェイが抑圧的すぎると見られないようにするためです。いわば二重経済で、その上に資本主義的なものが乗っています。"
+ },
  "d57836b3c64f": {
   "en": "There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city.",
   "t": "アルデメリやクルロへの道のりには乗合船がなく、貸切船だけです。アルデメリはほとんど廃墟で、クルロには大使館がありません。正式には街ではないのです。"
+ },
+ "d86b58e2318e": {
+  "en": "Prices follow the public expectation of what they are, and a lot of the basic goods and services barely change in price.",
+  "t": "価格は「このくらいだ」という世間の予想に沿っていて、基本的な品物やサービスの多くはほとんど値段が変わりません。"
+ },
+ "dc305e07d888": {
+  "en": "In a bad year a steady good keeps its price, and there is less of it: a smaller portion, or it sells out.",
+  "t": "不作の年、安定品は値段が変わらず、量が減ります。一人分が小さくなるか、売り切れるかです。"
  },
  "dc7ecc031030": {
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
@@ -503,6 +547,10 @@
   "en": "Sigil Rings",
   "t": "印章指輪"
  },
+ "ebfe3e997626": {
+  "en": "Forway has a strong control over inflation, to make sure that it is very small and steady.",
+  "t": "フォーウェイはインフレをしっかり管理し、ごく小さく安定したものに保っています。"
+ },
  "ec5ccdb787af": {
   "en": "A ton of flora and fauna",
   "t": "大量の植物と動物"
@@ -531,6 +579,14 @@
   "en": "Nights on the Road",
   "t": "道中の夜"
  },
+ "f8d4d88e3b79": {
+  "en": "All the steady prices are updated together, at the Forway Palace's gathering in the first Paulin of a century.",
+  "t": "安定価格はすべて、世紀の最初のパウリンにフォーウェイ宮殿で開かれる集まりで、まとめて改定されます。"
+ },
+ "f9a10f796676": {
+  "en": "When a steady good costs more to make than it sells for, Forway pays the rest with taxpayer money.",
+  "t": "安定品を作る費用が売値を上回るときは、残りをフォーウェイが納税者の金で払います。"
+ },
  "fb18d7612151": {
   "en": "Apprentice, per day",
   "t": "見習い、1 日あたり"
@@ -542,5 +598,9 @@
  "fd9cf8cf2c4d": {
   "en": "There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro.",
   "t": "アルデメリやクルロへは乗合馬車もなく、徒歩の旅人がクルロへ行くには貸切船が必要です。"
+ },
+ "fea395274542": {
+  "en": "Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G.",
+  "t": "100年ごとに、安定価格は1割上がります。端数のないパール単位です。ここに書かれている価格は1000年代 A.G. のものです。"
  }
 }
