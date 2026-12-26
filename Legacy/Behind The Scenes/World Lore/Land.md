@@ -167,6 +167,7 @@
     * A place to sleep at pearl level (a hostel or cheap hotel).  
     * The people that were shipped to Hifuna created the camp.  
     * It has a palisade around it. (See World Lore Q&A › World Map, M34.)  
+    * It is a special outpost of Forway: Wingas fly between the camp and Wingarest, so it can send and receive messages. (See World Lore Q&A › Travel, T16.)  
     * Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity. (See World Lore Q&A › Places to Sleep, Q30.)
 
 * **Visual References**

@@ -111,7 +111,7 @@ Around 5,215 B.G., the Finaies sacrificed themselves to create a barrier between
 
 #### One Way Camp
 
-A place to sleep at pearl level (a hostel or cheap hotel). The people that were shipped to Hifuna created the camp, and it has a palisade around it. Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity.
+A place to sleep at pearl level (a hostel or cheap hotel). The people that were shipped to Hifuna created the camp, and it has a palisade around it. It's a special outpost of Forway: Wingas fly between the camp and Wingarest, so it can send and receive messages. Some do leave: some never to be seen again, while others find themselves back in civilization but have to constantly wear nari gel to fake their identity.
 
 # Land Regions
 

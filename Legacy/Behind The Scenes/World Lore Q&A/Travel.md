@@ -39,6 +39,8 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T13 | How long Winga mail takes | Ruled (the game, #680; every game, 2026-12-26); applied |
 | T14 | Fares are updated about every 100 years | Ruled (2026-12-26); applied from Prices, P2 |
 | T15 | Where Wingas fly | Ruled (2026-12-26); applied |
+| T16 | The Wingas' own ways, and their rest stops | Ruled (2026-12-26); applied |
+| T17 | One list of paths, for travellers and Wingas | Ruled (2026-12-26); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -52,7 +54,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | Q20 | Winga mail to a place with no embassy | Answered (2026-12-26); applied |
 | Q21 | Winga mail in bad weather | Answered (2026-12-26); applied |
 | Q22 | How long a storm holds a letter up | Answered (2026-12-26); in the games once the weather is approved |
-| Q23 | The Wingas' rest stops | Waiting |
+| Q23 | The Wingas' rest stops | Answered (2026-12-26); applied, except six on the coast to Tastyleaf, which wait for him |
 
 ---
 
@@ -384,7 +386,63 @@ Deovandski ruled on 2026-12-26 that what the Shared Wagon and the Shared Boat co
 * They do not travel over the open ocean or the open desert. In the desert, the Sunpathing Towers guide them. (See World Lore Q&A › Travel, T15.)
 ```
 
-Which rest stops there are is Q23.
+Which rest stops there are is Q23. The same day he changed some of the ways: One Way Camp in Hifuna gets mail after all, and the days above are the ones before that (T16).
+
+---
+
+## T16. The Wingas' own ways, and their rest stops
+
+Deovandski got a picture of the map with the ways of T15 and 44 rest stops (Q23), named by the road circles they stand on.
+
+**Deovandski's words** (2026-12-26, word for word)
+> Few changes.
+>
+> Remove 142, 121, 97 and the pathing up the mountain to Old Fuhrair used by Wingas. Wings will fly straight into Old Fuhrair from circle 82. and from Old Fuhrair into broken tip, and flatland.
+>
+> Circl 231 stop needs be be one circle earlier.
+>
+> Wingarest do connect to the One Way Camp in Hifuna. It is a special connection so that camp can receive/send messages. It's basically a special outpost from Forway. Remove the path through Cruro (94, 79, 57)
+>
+> Remove 205, have it be on Sandwich as a resting stop. Alson on otherside village instead of 180. Have the winga fly over land instead of sea on the pathing Triangle <-> Otherwqise
+
+("Otherwqise" was read as Otherside.)
+
+**What it means for a letter:**
+- Straight flights, with no road under them: circle 82 (on the road from Forway to Flatland) to Old Fuhrair, Old Fuhrair to Broken Tip and to Flatland, and Wingarest to One Way Camp. From Triangle to Otherside the way is over land, by the village with no name north of Triangle, and Sandwich.
+- No Winga takes the mountain road from Freeish up to Old Fuhrair, the sea lane from Saltwater to Triangle, or a road to Cruro.
+- One Way Camp gets Winga mail although it has no embassy. Only its own letters go there: no other place's mail waits at the camp.
+- *(Worked out by Claude, and proposed:)* a straight flight counts as if it had a road circle about every 100 km, the usual gap between two. So Old Fuhrair to circle 82 is 5, and One Way Camp to Wingarest 4, which is 2 days.
+- *(Worked out by Claude:)* "one circle earlier" is circle 225, counted from Freeish, where the road's circles start.
+
+**The days that change,** next to T15: 37 pairs of embassies.
+- **Old Fuhrair** is much nearer to the north and the east: Flatland 16 to 1 day, Gandew 19 to 6, Forway 13 to 4, Sanbi 16 to 7. The south is farther, without the mountain road: Freeish 7 to 10, Ganyrami 8 to 12, Blood 9 to 12, Sweetlake 11 to 13.
+- **Tastyleaf** is farther from everybody but Old Fuhrair, by 5 to 7 days, because its letters now go down the east coast: Sanbi 8 to 13 days, Forway 11 to 16, Waterfall 8 to 14.
+- **Triangle** is a day nearer to nine towns. From Sanbi it stays at 8 days.
+- Sanbi to Forway stays at 3 days, as in Vol 3.
+
+**Applied** (*Embassies & Guilds.md › Cross-Kingdom Courier Services*, and the line on One Way Camp in *Land.md*)
+```
+* Some ways are the Wingas' own. They fly straight between Old Fuhrair and the road from Forway to Flatland, and from Old Fuhrair to Broken Tip and to Flatland, not up the mountain road. (See World Lore Q&A › Travel, T16.)
+* Between Triangle and Otherside they fly over land, resting at Sandwich. (See World Lore Q&A › Travel, T16.)
+* No Winga flies through Cruro. (See World Lore Q&A › Travel, T16.)
+* One Way Camp in Hifuna is the exception to the embassies: it is a special outpost of Forway, and Wingas fly between it and Wingarest, so the camp can send and receive messages. (See World Lore Q&A › Travel, T16.)
+* It is a special outpost of Forway: Wingas fly between the camp and Wingarest, so it can send and receive messages. (See World Lore Q&A › Travel, T16.)
+```
+
+---
+
+## T17. One list of paths, for travellers and Wingas
+
+**Deovandski's words** (2026-12-26, word for word)
+> Also let's have an universal pathing system shared by winga and the current pathing system, but each pathing will have attributes such what can/cannot travel, danger etc...
+>
+> Not sure if this is how you setup but I am just telling from a bird's eye level (pun intended) what I think the architecture should be. If you see flaws with this proposal do inform me
+
+Claude agreed, with three changes: the attributes go on each stretch between two circles and not on a whole road, because roads share circles; danger is looked up from the ground a stretch crosses, because the bandits change with the years; and a rule such as "no Shared Boat to Cruro" stays one rule by place, from which every stretch is marked.
+
+> Architecture makes sense. go for it
+
+**Applied:** `content/paths.json`, made by `tools/paths.py` from the roads and the travel rules and never edited by hand. Every stretch says what it is on (land, sea, lake, swamp, or the air), who can go along it (each way to travel, a guild's boat, a Winga), and which zones it lies in. The Winga days and the travel planner both read it, and the build publishes it as `/data/paths.json`, with the danger of 1039 A.G. on every stretch. No trip changes because of it, and the files the games read already keep their fields.
 
 ---
 
@@ -517,3 +575,7 @@ The weather comes from the date (Vraki Atlas, `weather/`), so a storm holds the 
 ```
 
 **Q23. The rest stops.** Which rest stops do the Wingas have along the main roads (T15)? *Suggested: one so that there are never more than two road circles, a day's flight, from one to the next. The road inns, the lighthouses, the villages and the Sunpathing Towers are most of them, and a small Winga Rest, named after the sixth floor of every embassy (Embassies & Guilds.md), stands where the road has nothing. He was asked with a picture of the map.*
+
+**Answered** (2026-12-26, first on a card that asked "Use these 44 rest stops for the Wingas?": "Let me change some first", and then with his changes, word for word in T16). Read as a yes to the ones he didn't change. They are `"rest_stops"` in `content/travel.json`: 38 stops, of which 7 are new Winga Rests, by circles 60, 82, 87, 154, 185, 225 and 311.
+
+*(Proposed, and waiting for him:)* with no way through Cruro, letters to Tastyleaf go along the east coast, which had no rest stops. Claude proposes six there: the village by circle 136, the lighthouses by circles 126, 105 and 39, and two new Winga Rests, by circles 84 and 67.

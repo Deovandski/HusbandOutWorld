@@ -110,3 +110,7 @@ From the author's answers saved word for word in `Legacy/Behind The Scenes/World
 ## Bahyum Castle's deep part is older (2026-12-25, M35)
 
 The author picked "Yes, it's older" when asked whether Bahyum Castle's deep underground part is older than the castle on top (`Legacy/Behind The Scenes/World Lore Q&A/World Map.md`, M35): the Buhraies built the deep part when they raised the plains, before ~5,215 B.G., and the castle on top from ~1,500 B.G. Behind The Scenes only, like the rest of the castle's depths. The same lines are in the raw notes, with their pointers.
+
+## One Way Camp's Winga mail (2026-12-26, Travel T16)
+
+From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Travel.md` (T16): the camp is a special outpost of Forway, joined to Wingarest by Winga. The same line is in the raw notes, with its pointer.
