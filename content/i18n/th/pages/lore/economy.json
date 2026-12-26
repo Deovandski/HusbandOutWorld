@@ -207,6 +207,10 @@
   "en": "Sapphire",
   "t": "แซฟไฟร์"
  },
+ "527cd8d4dd54": {
+  "en": "There is still a Shared Boat from Sanbi to Tastyleaf, but it goes through the ocean instead, which takes longer. From Sanbi, a traveller can pay for a Private Boat that goes through Cruro to Tastyleaf, because it is faster.",
+  "t": "ยังมีเรือรวมจากซันบีไปเทสตีลีฟ แต่ไปทางมหาสมุทรแทน ซึ่งใช้เวลานานกว่า จากซันบี นักเดินทางจ่ายเงินขึ้นเรือส่วนตัวที่ผ่านครูโรไปเทสตีลีฟได้ เพราะเร็วกว่า"
+ },
  "5487e59e83cb": {
   "en": "A Private Wagon comes with an escort.",
   "t": "เกวียนส่วนตัวมาพร้อมผู้คุ้มกัน"
@@ -238,6 +242,10 @@
  "61f4d0a8544a": {
   "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
   "t": "หนึ่งคืนในโรงเตี๊ยมระดับเพิร์ลราคา 10 เพิร์ล ระดับที่ดีกว่าราคาหนึ่งอเมทิสต์ หนึ่งอความารีน หรือหนึ่งแซฟไฟร์ บนถนน โรงเตี๊ยมที่ดีกว่าราคา 1.5 เท่าของราคาในเมือง"
+ },
+ "640030306ac0": {
+  "en": "A ride on the Half-Cruro guild's boat costs its friends 8 Pearls a circle, and its closest friends 5.",
+  "t": "ค่าโดยสารเรือของกิลด์ฮาล์ฟครูโรคือวงละ 8 เพิร์ลสำหรับเพื่อนของกิลด์ และวงละ 5 เพิร์ลสำหรับเพื่อนสนิทที่สุด"
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -367,6 +375,10 @@
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "บอลเพิร์ล: แผ่นกลมคล้ายเหรียญสีครีมอ่อนมีแขนสีทองหมุนวน"
  },
+ "b0ce02003590": {
+  "en": "The Half-Cruro guild gives discounted private rides by boat to and from Cruro, to Sanbi and Tastyleaf, but only to those with a good reputation with the guild.",
+  "t": "กิลด์ฮาล์ฟครูโรให้บริการเรือส่วนตัวราคาลด ไปและกลับจากครูโร สู่ซันบีและเทสตีลีฟ แต่เฉพาะคนที่มีชื่อเสียงดีกับกิลด์เท่านั้น"
+ },
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "เพิร์ล"
@@ -410,6 +422,10 @@
  "cfd2d2068e7f": {
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "เศรษฐกิจ &amp; หน่วย · #HusbandOutWorld"
+ },
+ "d57836b3c64f": {
+  "en": "There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city.",
+  "t": "ไม่มีเรือรวมในเส้นทางไปอัลเดเมรีหรือครูโร มีแต่เรือส่วนตัว อัลเดเมรีแทบจะเป็นซากปรักหักพัง และครูโรไม่มีสถานทูต เพราะไม่ใช่เมืองอย่างเป็นทางการ"
  },
  "dc7ecc031030": {
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
@@ -498,5 +514,9 @@
  "fb2d8283aad6": {
   "en": "A region has a comparative advantage when its members can carry out a particular economic activity more efficiently than another region's. The Distance Cost Tier (D.C.T, the cost of moving goods) must be accounted for before claiming one either way.",
   "t": "ภูมิภาคหนึ่งมีความได้เปรียบเชิงเปรียบเทียบเมื่อสมาชิกของมันทำกิจกรรมทางเศรษฐกิจบางอย่างได้มีประสิทธิภาพกว่าของอีกภูมิภาค ต้องคิดระดับค่าใช้จ่ายตามระยะทาง (D.C.T ค่าขนส่งสินค้า) ก่อนจะอ้างว่ามีหรือไม่มี"
+ },
+ "fd9cf8cf2c4d": {
+  "en": "There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro.",
+  "t": "ไม่มีเกวียนรวมไปอัลเดเมรีหรือครูโรเช่นกัน และคนเดินเท้าต้องใช้เรือส่วนตัวเพื่อไปให้ถึงครูโร"
  }
 }

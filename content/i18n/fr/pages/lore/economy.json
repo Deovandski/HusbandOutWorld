@@ -207,6 +207,10 @@
   "en": "Sapphire",
   "t": "Sapphire"
  },
+ "527cd8d4dd54": {
+  "en": "There is still a Shared Boat from Sanbi to Tastyleaf, but it goes through the ocean instead, which takes longer. From Sanbi, a traveller can pay for a Private Boat that goes through Cruro to Tastyleaf, because it is faster.",
+  "t": "Il y a toujours un Bateau Partagé de Sanbi à Tastyleaf, mais il passe par l’océan, ce qui prend plus de temps. Depuis Sanbi, un voyageur peut payer un Bateau Privé qui passe par Cruro jusqu’à Tastyleaf, parce que c’est plus rapide."
+ },
  "5487e59e83cb": {
   "en": "A Private Wagon comes with an escort.",
   "t": "Un Chariot Privé vient avec une escorte."
@@ -238,6 +242,10 @@
  "61f4d0a8544a": {
   "en": "A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price.",
   "t": "Une nuit dans une auberge de niveau Pearl coûte 10 Pearls ; les meilleurs niveaux coûtent un Amethyst, un Aquamarine ou un Sapphire. Sur la route, une meilleure auberge coûte 1,5 fois le prix de la ville."
+ },
+ "640030306ac0": {
+  "en": "A ride on the Half-Cruro guild's boat costs its friends 8 Pearls a circle, and its closest friends 5.",
+  "t": "Un trajet sur le bateau de la guilde Half-Cruro coûte 8 Pearls le cercle à ses amis, et 5 à ses amis les plus proches."
  },
  "643610046e69": {
   "en": "<strong>What it buys:</strong> common food and beer; a day's lodging in a hostel or cheap hotel; bargain armor and weapons; hay for an egua; travel by wagon (less comfortable and less protected); utensils; used clothing (sometimes with wear and tear) or very cheap clothing; most nari gels at weak effect tiers; paper, ink, etc.",
@@ -367,6 +375,10 @@
   "en": "Pearl ball: a pale cream coin-like disc with golden swirling arms.",
   "t": "Boule pearl : un disque en forme de pièce, crème pâle, avec des bras dorés en spirale."
  },
+ "b0ce02003590": {
+  "en": "The Half-Cruro guild gives discounted private rides by boat to and from Cruro, to Sanbi and Tastyleaf, but only to those with a good reputation with the guild.",
+  "t": "La guilde Half-Cruro propose des trajets privés en bateau à prix réduit entre Cruro et Sanbi ou Tastyleaf, dans les deux sens, mais seulement à ceux qui ont bonne réputation auprès de la guilde."
+ },
  "b0e7db565d4b": {
   "en": "Pearls",
   "t": "Pearls"
@@ -410,6 +422,10 @@
  "cfd2d2068e7f": {
   "en": "Economy &amp; Units · #HusbandOutWorld",
   "t": "Économie &amp; unités · #HusbandOutWorld"
+ },
+ "d57836b3c64f": {
+  "en": "There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city.",
+  "t": "Il n’y a pas de Bateau Partagé sur le chemin d’Aldemeri ou de Cruro, seulement un Bateau Privé. Aldemeri est pratiquement une ruine, et Cruro n’a pas d’ambassade : ce n’est pas officiellement une ville."
  },
  "dc7ecc031030": {
   "en": "<strong>Moving goods.</strong> Shipping costs about 1 Pearl per kg for every 120 km for Tier I (cheap) goods, 84 km for Tier II (common), 58.8 km for Tier III (expensive) and 29.4 km for Tier IV (nobility).",
@@ -498,5 +514,9 @@
  "fb2d8283aad6": {
   "en": "A region has a comparative advantage when its members can carry out a particular economic activity more efficiently than another region's. The Distance Cost Tier (D.C.T, the cost of moving goods) must be accounted for before claiming one either way.",
   "t": "Une région a un avantage comparatif quand ses membres peuvent mener une activité économique donnée plus efficacement que ceux d'une autre région. Le Niveau de coût selon la distance (D.C.T, le coût du transport des marchandises) doit être pris en compte avant de revendiquer un avantage dans un sens ou dans l'autre."
+ },
+ "fd9cf8cf2c4d": {
+  "en": "There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro.",
+  "t": "Il n’y a pas non plus de Chariot Partagé pour Aldemeri ni Cruro, et un marcheur a besoin d’un Bateau Privé pour atteindre Cruro."
  }
 }
