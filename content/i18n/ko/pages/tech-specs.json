@@ -375,6 +375,10 @@
   "en": "Each repository pulls with its own workflow and opens a pull request, so the author sees the pictures before they land, and no repository holds a key to another. We worked this reason out ourselves.",
   "t": "각 저장소는 자기 워크플로로 가져와서 풀 리퀘스트를 엽니다. 그래서 작가는 그림이 들어오기 전에 볼 수 있고, 어떤 저장소도 다른 저장소의 열쇠를 갖지 않습니다. 이 이유는 저희가 직접 짐작해 낸 것입니다."
  },
+ "4eb6a5af80be": {
+  "en": "Only adventurers, people getting banned and Forway guards go to Hifuna. So no Shared Wagon or Shared Boat goes there, and a shared trip from Forway to Tastyleaf goes by Sanbi and the ocean, even though it takes longer.",
+  "t": "히푸나에 가는 사람은 모험가, 추방당하는 사람, 포웨이 경비병뿐입니다. 그래서 그곳에는 합승 마차도 합승 배도 가지 않으며, 포웨이에서 테이스티리프로 가는 합승 여행은 더 오래 걸리더라도 산비와 바다를 거쳐 갑니다."
+ },
  "4fa8cc860c52": {
   "en": "Tools",
   "t": "도구"
@@ -1318,6 +1322,10 @@
  "f500f3c233da": {
   "en": "The travel planner",
   "t": "여행 플래너"
+ },
+ "f593c4d32885": {
+  "en": "Winga mail takes the same days in every game",
+  "t": "윙가 메일은 모든 게임에서 같은 날수가 걸립니다"
  },
  "f594f30ef172": {
   "en": "Your browser's local storage",

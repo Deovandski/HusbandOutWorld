@@ -36,7 +36,8 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T10 | No Shared Boat to Aldemeri or Cruro | Ruled (2026-12-26); applied |
 | T11 | The Half-Cruro guild's boats | Ruled (2026-12-26); applied |
 | T12 | No shared travel to Hifuna, or through it | Ruled (2026-12-26); applied |
-| T13 | Fares are updated about every 100 years | Ruled (2026-12-26); applied from Prices, P2 |
+| T13 | How long Winga mail takes | Ruled (the game, #680; every game, 2026-12-26); applied |
+| T14 | Fares are updated about every 100 years | Ruled (2026-12-26); applied from Prices, P2 |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -46,6 +47,9 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | Q16 | Whether each traveller pays the Half-Cruro boat's price | Answered (2026-12-26); applied |
 | Q17 | On board the Half-Cruro boat, and its house in Tastyleaf | Answered (2026-12-26); applied |
 | Q18 | Shared travel to Hifuna itself | Answered (2026-12-26); applied |
+| Q19 | When the Wingas leave an embassy | Waiting |
+| Q20 | Winga mail to a place with no embassy | Answered (2026-12-26); applied |
+| Q21 | Winga mail in bad weather | Waiting |
 
 ---
 
@@ -314,7 +318,42 @@ The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's tw
 
 ---
 
-## T13. Fares are updated about every 100 years
+## T13. How long Winga mail takes
+
+**Deovandski's words** (2026-12-26, word for word, asking for it in Vraki Atlas)
+> To also standardize the winga mail mechanics on the atlas itself so that all games that makes use of it has to deal with the "delay" in communication.
+
+**And his ruling on the speed** (2026-12-12, word for word, the game's issue #680; the whole of it is in *Sinoi the Fisherman*, Q15)
+> Also Winga mail to/from Loan sharks is not accounting time properly. It said a winga in Forway to Sanbi's loan shark would take about a day... But it needs to account the travel time it takes for Wingas to get to and from Sanbi. See world lore and embassy on that and propose an official timing. My initial math in my head is that it would take half as many circles/days for a winga to travel the distance
+
+> Formalize everything communication wise to take into account Winga mail. Except Forway is always back to Forway for "crosscheck". For pleas, it is fine if they are slow if the user is too far away. It's part of the world map being being. It grounds realism.
+
+**What it means for a letter:**
+- A Winga flies two road circles a day. The days are rounded up, and a letter takes at least one.
+- The way is the one with the fewest circles, changing roads where two of them share a circle (T2), by land or water alike. A Winga doesn't care which roads have no Shared Boat (T10, T12).
+- The answer flies back, so it takes twice as long. A crosscheck with Forway always goes to Forway and back.
+- In the same town no Winga has to fly. An answer there comes the next day, as in the game.
+- Winga mail flies only between embassies (Q20). A letter for a place with none, such as Cruro, waits at the nearest embassy town, and somebody has to pick it up there. The nearest is the one with the fewest road circles on the way, and the nearer one on the map when two have as many: Tastyleaf for Cruro, and Forway for Long Bridge. *(How to count the nearest was worked out by Claude.)*
+
+**The novels agree.** In Vol 3, Chapter IV, a letter from Sanbi's embassy to Forway leaves on Paulin 66th, a Freeday, and "They should receive by the end of Gannday": three days later. Sanbi to Forway is 6 circles, so 3 days.
+
+**Applied** (*Embassies & Guilds.md › Cross-Kingdom Courier Services*)
+```
+* Winga mail takes time to travel. (See World Lore Q&A › Travel, T13.)
+  * A Winga flies two road circles a day, so a letter takes half the days a traveller would, and never less than a day. (See World Lore Q&A › Travel, T13.)
+  * The answer has to fly back, which takes as long again. From Sanbi to Forway, a letter takes 3 days, and its answer is there after 6. (See World Lore Q&A › Travel, T13.)
+  * Whatever an embassy has to crosscheck with Forway always flies to Forway and back. (See World Lore Q&A › Travel, T13.)
+  * A letter from far away is slow. (See World Lore Q&A › Travel, T13.)
+  * Winga mail flies only between embassies. A letter to a place with no embassy waits at the nearest embassy town, and somebody has to pick it up there. (See World Lore Q&A › Travel, Q20.)
+```
+
+**A line it corrects** (*Embassies & Guilds.md*, storing money with Forway): it said "Money taken out is ready at that embassy about two days later" (P10, 2026-12-10). A crosscheck flies to Forway and back, so it is now "once a Winga has flown to Forway and back to check it, about 6 days in Sanbi".
+
+The rule is `content/travel.json` › `winga_mail`, and the build publishes the days between every two embassies, and the nearest embassy of every other place, as `/data/winga-mail.json`. What a letter says, and what comes of it, is each game's own.
+
+---
+
+## T14. Fares are updated about every 100 years
 
 Deovandski ruled on 2026-12-26 that what the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years. His words, and how prices work in general, are in [Prices.md](Prices.md) (P2). The fares of T1 are the ones of the 1000s A.G., and no number changed.
 
@@ -419,3 +458,11 @@ The lore has them: *City.md › Tastyleaf › Tastyleaf Docking (#5)*, "The main
 **Q18. Shared travel to Hifuna itself.** T12 keeps shared travel from going through Hifuna. Does a Shared Wagon or Shared Boat go to Hifuna at all, for someone whose trip ends there? *Suggested: no, since only adventurers, people getting banned and Forway guards go there. Until he answers, the planner still offers it.*
 
 **Answered** (2026-12-26, on a card): he chose "No, private only". Applied in T12.
+
+**Q19. When the Wingas leave.** In Vol 3, Chapter IV, the guard at Sanbi's embassy says "The next Wingas will leave at Sunnulow. They should receive by the end of Gannday." Does every embassy send its Wingas once a day, at Sunnulow, so that a letter handed in later waits for the next day? And does a letter always land by the end of its last day? *Suggested: yes to both. Until he answers, `content/travel.json` has it as "proposed", and a game that counts whole days doesn't need it.*
+
+**Q20. A place with no embassy.** Can somebody send Winga mail from a place with no embassy, or get it there, such as Cruro or a village? *Suggested: yes, at the same speed. Wingas "recognize People's faces and places" (Fauna.md), and in Vol 3, Chapter VI, Eiri tells Arukia to send one when she gets to Long Bridge, a village with no embassy on the map.*
+
+**Answered** (2026-12-26, on a card that asked "Can Winga mail reach places with no embassy, like Cruro?"): he chose "Only between embassies", which the card explained as "A letter to a village waits at the nearest embassy town, and somebody has to pick it up there." Applied in T13. Eiri's line in Vol 3 stays as published: from Long Bridge, the nearest embassy is Forway's, 3 circles away.
+
+**Q21. Bad weather.** Does a storm or snow hold a Winga up? *Suggested: no, so that the days between two embassies are always the same, in every game.*
