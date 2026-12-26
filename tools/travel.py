@@ -148,6 +148,12 @@ def _check(rules, data):
     for p in (rules.get('private_only') or {}).get('places', []):
         if p not in ids:
             raise SystemExit(f'content/travel.json: private_only names {p}, a place content/world-map.json does not have')
+    for r in rules.get('guild_rides', []):
+        if r['house'] not in ids:
+            raise SystemExit(f'content/travel.json: the {r["name"]} names a house {r["house"]} content/world-map.json does not have')
+        for a, b in r['roads']:
+            if frozenset((a, b)) not in ends:
+                raise SystemExit(f'content/travel.json: the {r["name"]} names a road {a}–{b} content/world-map.json does not have')
     if not any(w['id'] == 'shared' for w in rules['ways']):
         raise SystemExit('content/travel.json: the ways need "shared" (the water of a land-only way goes by it)')
 

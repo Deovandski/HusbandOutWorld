@@ -188,6 +188,8 @@
 * There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city. (See World Lore Q&A › Travel, T10.)
 * There is still a Shared Boat from Sanbi to Tastyleaf, but it goes through the ocean instead, which takes longer. From Sanbi, a traveller can pay for a Private Boat that goes through Cruro to Tastyleaf, because it is faster. (See World Lore Q&A › Travel, T10.)
 * There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro. (See World Lore Q&A › Travel, T10.)
+* The Half-Cruro guild gives discounted private rides by boat to and from Cruro, to Sanbi and Tastyleaf, but only to those with a good reputation with the guild. (See World Lore Q&A › Travel, T11.)
+* A ride on the Half-Cruro guild's boat costs its friends 8 Pearls a circle, and its closest friends 5. (See World Lore Q&A › Travel, T11.)
 * An Egua often travels on boats with people. Keeping one costs about a Pearl a day. (See World Lore Q&A › Travel, T4.)
 * Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle. (See World Lore Q&A › Travel, T4.)
 
