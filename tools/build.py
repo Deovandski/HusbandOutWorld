@@ -2806,6 +2806,8 @@ def bundle_group(p):
         return 'glossary', 'Glossary'
     if p.url == '/writers-room/':   # old versions of the world: never in the same file as the lore
         return 'writers-room', "The Writers' Room, old versions and writing advice, not part of the lore"
+    if p.url.startswith('/white-papers/'):   # research about the tools and the games, with proposals in it: never in the same file as the lore
+        return 'white-papers', 'White Papers, the research behind the tools and the games, not a source of lore'
     return 'site', 'Home, novel overview, World Lore overview, Webcomic, Gallery, Blog and About'
 
 def split_bundles(out, pages, head):
@@ -3020,6 +3022,8 @@ def main():
     badge_maker.build(b, sys.modules[__name__])  # the Badge Maker page (tools/badge_maker.py)
     import writers_room  # The Writers' Room: old versions of the world and writing advice, not lore (tools/writers_room.py)
     writers_room.build(b, sys.modules[__name__])
+    import white_papers  # the White Papers: the research behind the tools and the games (tools/white_papers.py)
+    white_papers.build(b, sys.modules[__name__])
     import tech_specs  # the Tech Specs page (tools/tech_specs.py, #485): after the other pages, so its page count is whole
     tech_specs.build(b, sys.modules[__name__])
     b.build_search_page()

@@ -183,6 +183,26 @@
     ["Lists, whole numbers and text", "Any engine can read them, whatever it is made with. We worked this reason out ourselves."],
     ["Nothing foreign runs", "The workflow copies data, checks that it is whole and refuses anything else. We worked this reason out ourselves."]]}
   ]},
+  {"id": "white-papers", "title": "The White Papers", "body": [
+   {"chart": {"title": "From research to a page anybody can read", "steps": [
+    {"kind": "start", "icon": "🔎", "title": "Research for a tool or a game", "text": "what was asked, tried and chosen, and why"},
+    {"icon": "✍️", "title": "Vraki Atlas writes it down", "text": "a chapter for each subject, changed together with the thing it describes"},
+    {"icon": "🔁", "title": "This repository looks for changes", "text": "several times a day, and keeps one pull request open", "code": ".github/workflows/city-views.yml"},
+    {"kind": "store", "icon": "📚", "title": "The paper's copy", "text": "after the author merges", "code": "content/white-papers/"},
+    {"kind": "end", "icon": "📖", "title": "The White Papers", "text": "a page for each chapter"}]}},
+   {"sheet": [
+    ["Page", "<a href=\"/white-papers/\">White Papers</a>, linked from The Writers' Room"],
+    ["Made in", "Vraki Atlas's <code translate=\"no\">docs/white-paper/</code> folder"],
+    ["Kept in", "<code translate=\"no\">content/white-papers/vraki-atlas/</code>, a copy nobody edits here, and <code translate=\"no\">content/white-papers.json</code>, the list of papers"],
+    ["Code", "<code translate=\"no\">tools/white_papers.py</code>, <code translate=\"no\">site/css/white-papers.css</code>, <code translate=\"no\">.github/workflows/city-views.yml</code>"],
+    ["Saves", "Nothing"]]},
+   {"p": "Vraki Atlas works out what several games need to agree on, and its white paper keeps the research. The website shows every chapter. The papers of Sinoi the Fisherman and The Lenders of Vraki are in their own repositories, and the page links to them."},
+   {"p": "Each chapter opens with its status: decided by the author, or proposed, which waits for the author. A paper is never a source of lore, so the files for AI readers keep the papers apart from the World Lore and say so."},
+   {"why": [
+    ["For anybody who wants to read", "The author asked for all the research to be put on a page of its own, over time."],
+    ["Written where the work happens", "A chapter changes in the same pull request as the thing it describes, so the two stay in step. We worked this reason out ourselves."],
+    ["The other papers are only linked", "They are long, one of them has spoilers, and every page here is translated into every language of the website. We worked this reason out ourselves."]]}
+  ]},
   {"id": "travel", "title": "The travel planner", "body": [
    {"chart": {"title": "From here to there, with the days and the cost", "across": true, "steps": [
     {"kind": "start", "icon": "🧭", "title": "From and to", "text": "any two places on the map"},
