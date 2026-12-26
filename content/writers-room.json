@@ -5,6 +5,7 @@
   "Every \"raw\" text is Deovandski's own notes, word for word, typos included (his ruling: \"Keep every word\"). Never edit, fix or shorten one.",
   "A block is [\"h\", heading], [\"p\", paragraph], [\"turn\", label, what to do] or [\"quote\", words, where they're from].",
   "\"count\" › \"rows\" are the graph's measured backups: [date, notes words, notes lines, novels words, novels lines], null where a backup had no complete copy. They never change. The build counts one more row, today's, from Legacy.",
+  "\"drafts\" › \"list\" are the tries at volume 1, compared from Deovandski's backups: \"text\" goes with \"heads\", in order. Each \"quote\" is word for word, from the oldest backup of that try.",
   "The pictures' alt text is in content/alt-text.json."
  ],
  "title": "The Writers' Room",
@@ -17,6 +18,7 @@
   "map": "The map",
   "versions": "Alternative versions",
   "count": "How much there is",
+  "drafts": "The tries at volume 1",
   "mind": "A rich mind",
   "course": "Worldbuilding 101"
  },
@@ -305,14 +307,14 @@
    ["2026-12-25", 0, 4]
   ],
   "key": [
-   "June 2020: the first draft of volume 1 is thrown out.",
-   "January 2021: the second draft goes too, all 48,000 words of it.",
+   "June 2020: the second try at volume 1 is thrown out.",
+   "January 2021: the third goes too, all 48,000 words of it.",
    "June 2022: volume 1 comes out.",
    "Late 2026: the notes move to this website, and the gaps get filled in with Claude's help."
   ],
   "finds": [
    ["There is a hidden second set of books.", "For every word in the novels, there is about one word of notes that explains the world behind it."],
-   ["Volume 1 was written three times.", "The first try had 15,500 words and the second had 48,000. Almost no sentence from either one made it into the next."],
+   ["Volume 1 was written four times.", "The first three tries got to about 5,400, 7,850 and 48,000 words. Almost no sentence from any of them made it into the next."],
    ["Half of the notes were thrown out too.", "The backups hold 7,911 different lines of five words or more. By June 2026, 3,846 of them were left."],
    ["One rewrite made the world stick.", "Late in 2020, the deep history was replaced. Only a third of the notes from before it survive, against two thirds of the notes from after it."],
    ["It started with rules and ended with people.", "In January 2020 the longest document was Magic. Today it is Characters."],
@@ -331,6 +333,43 @@
    ],
    "note": "This counts lines of world notes that are still exactly the same, so a line that was only reworded counts as gone."
   }
+ },
+ "drafts": {
+  "title": "The four tries at volume 1",
+  "intro": "I rewrote volume 1 completely. My backups hold four tries, and the last one is the published book. There may have been another that got lost.",
+  "heads": ["How it's told", "The spell is for", "Gabiro", "Harry's name", "The duel", "Where it stops", "The first thing anyone says"],
+  "list": [
+   {"title": "The angel", "when": "January 2020, 5,400 words",
+    "text": ["Like a script, in the present tense, inside Kibe's head.", "Summoning an angel, to be the first in history.", "A court mage. He dies in bed.", "From Kibe, by accident: \"hairy\".", "The story never gets there.", "Harry is in a cell."],
+    "quote": "“You two are giving me the vibe that the time has come... You sure about this?”"},
+   {"title": "The marriage contract", "when": "February to May 2020, 7,850 words",
+    "text": ["Still like a script, with one person's thoughts per chapter.", "Summoning a fighter to face Maiara, with money bet on it.", "A courtroom magician. He falls out of the window and dies.", "From Nina.", "None in February. In May, he dies at the first blow.", "Harry leaves the castle."],
+    "quote": "“I clearly only requested a dead male Darfaries-A for the summon! What were you thinking about bringing this Bagarisa?”"},
+   {"title": "The Banned Spell", "when": "August to December 2020, 48,000 words",
+    "text": ["Like a novel, in the past tense, moving between characters.", "Making a man to Maiara's taste, strong enough to beat her.", "A magician. He falls, then turns into a giant fanchaki.", "From Nina.", "One blow in August. A real fight by December.", "Far past the duel."],
+    "quote": "“A Bagarisa? A fucking Bagarisa? That’s not even close to what I asked, you fuckhead!”"},
+   {"title": "Failed Experiment", "when": "September 2021 to April 2022, 51,000 words",
+    "text": ["Like a novel, but slower, with smells, food and a narrator who jokes with you.", "Making a man to Maiara's wishes, while Kibe thinks it's a new fake skin.", "A courtroom scientist. He still turns into a giant fanchaki.", "From Nina.", "A real fight, and he gets back up for the crowd.", "The duel, then an epilogue with Eori."],
+    "quote": "“Why the fuck did you bring me a dead bagarisa?”"}
+  ],
+  "after": "Magic also became science. The word \"magic\" shows up 16 times at the end of the third try, and once in the published book. \"Scientist\" goes from 2 to 21.",
+  "columns": [
+   [
+    ["h", "I'm not a writer. I'm a storyteller."],
+    ["p", "A hella autistic and ADHD storyteller. Before the fateful day I decided to write this story, I had probably read fewer than 20 or 30 books in my entire life. My brain goes too fast to read words on a screen. I even struggle with Game of Thrones."],
+    ["p", "I need that visual aspect. That's why every single subchapter has an illustration, and why I went looking for an illustrator not long after starting the story: I had run into a massive wall. But I did not give up."],
+    ["h", "Learning how to fail"],
+    ["p", "I tried different voices, tones and writing styles. I even tried writing in first person, which did not work for me at all, so I gave up on that."],
+    ["p", "I was also reading a lot of isekai novels, to absorb as much as I could about how to write better. The best kind of learning is learning how to fail."]
+   ],
+   [
+    ["h", "The missing spots"],
+    ["p", "While I was deep into rewriting, I took the whole course that Brandon Sanderson offers for free. I went deep into his classes and contrasted them against everything I was doing, to find the missing spots and push myself harder."],
+    ["h", "Elves are not facts"],
+    ["p", "There are so many writers out there who masturbate to Tolkien's folklore. It's a common human experience to base stuff on facts. But elves are not facts. Tolkien and D&D rules are not facts. Part of what I was trying to do was break that mindset, and set my world apart with the things I wanted and saw lacking."],
+    ["p", "I believe it comes back to culture, and to people not exposing themselves enough to other ideas. Social media is a cesspool of algorithm crap that feeds you the stuff that makes you comfortable instead of challenging you."]
+   ]
+  ]
  },
  "mind": {
   "title": "A rich world needs a rich mind",
