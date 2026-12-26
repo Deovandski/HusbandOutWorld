@@ -1,0 +1,85 @@
+/* The Writers' Room (/writers-room/): dark violet and pink in the light and the dark theme, on purpose, to set it apart
+   from the rest of the site (Deovandski, 2026-12-26: "It shows a certain meta quality to it, and distance from the
+   project"). The header and footer keep the site's colours. The words are content/writers-room.json. */
+.page-writers-room main {
+  --bg: #15111f; --bg2: #1d1830; --card: #241d36; --line: #45395f; --ink: #efeaf8; --ink2: #b9aed3;
+  --link: #ffb3cb; --accent: #ffb3cb; --bts: #ffb3cb; --blue: #ffb3cb;
+  --lc-surface: var(--bg); --lc-ink: var(--ink); --lc-muted: var(--ink2);
+  color-scheme: dark; max-width: none; min-height: 60vh; background: var(--bg); color: var(--ink);
+  padding-inline: max(1.2rem, (100vw - 65rem) / 2);
+}
+.page-writers-room .content { max-width: none; font-family: var(--sans); line-height: 1.55; }
+html.vraki .page-writers-room .content { font-family: "Vraki", var(--serif); }
+.page-writers-room .content :is(h1, h2, h3) { font-family: inherit; font-weight: 800; }
+.page-writers-room h1 { font-size: 2.2em; margin: .3em 0 .4em; }
+.page-writers-room .gate { max-width: 40rem; }
+.room h2 { font-size: 1.55em; margin: 0 0 .4em; }
+.room h3 { font-size: 1.12em; margin: 1.1em 0 .25em; }
+.room p { margin: 0 0 .6em; max-width: 68ch; }
+.room section { margin-top: 3rem; scroll-margin-top: 4.5rem; }
+.room [hidden] { display: none; }
+.room__banner { background: #ffb3cb; color: #2b0f1c; padding: .8rem 1.1rem; margin-bottom: 1.4rem !important; max-width: none !important; }
+.room__jump { display: flex; flex-wrap: wrap; gap: 0 1.3rem; }
+.room__jump a { padding: .5rem 0; font-weight: 700; }
+.room__note, .room__turn b { color: #ffb3cb; }
+.room__note { font-weight: 700; }
+.room__small { font-size: .88em; color: var(--ink2); }
+.room__raw { border-inline-start: 3px solid #ffb3cb; padding-inline-start: 1rem; }
+
+/* the switches */
+.room .pick button { min-height: 44px; font: inherit; font-size: .93em; color: inherit; background: none; border: 0; cursor: pointer; }
+.room__switch { display: inline-flex; margin: .6rem 0 1.1rem; border: 1px solid #6a5f86; }
+.room .room__switch button { padding: 0 1rem; }
+.room .room__switch button[aria-pressed="true"] { background: #ffb3cb; color: #2b0f1c; }
+.room__tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.1rem; }
+.room .room__tabs button { padding: 0 .9rem; border: 1px solid #6a5f86; }
+.room .room__tabs button[aria-pressed="true"] { background: #efeaf8; color: #15111f; }
+
+/* the map */
+.room__map figure { margin: .8rem 0 .6rem; }
+.room__map img { display: block; width: 100%; height: min(56vw, 30rem); object-fit: contain; background: #0d0a14; border-radius: 0; }
+.room__map figcaption { text-align: start; font: inherit; font-size: .93em; color: inherit; margin-top: .5rem; }
+.room__thumbs { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: .45rem; }
+.room .room__thumbs button { padding: 0; border: 2px solid transparent; }
+.room .room__thumbs button[aria-pressed="true"] { border-color: #ffb3cb; }
+.room__thumbs img { display: block; width: 100%; height: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 0; }
+
+/* side by side */
+.room__steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.3rem 2rem; }
+.room__steps h3 { margin-top: 0; }
+.room__steps .room__small { margin-bottom: .3em; }
+.room__halves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 3rem; margin-top: .9rem; }
+.room__halves h3 { margin-top: 0; }
+.page-writers-room .room blockquote { margin: 1rem 0; padding: 0; border: 0; color: #ffb3cb; font-size: 1.18em; line-height: 1.4; font-weight: 500; }
+.room blockquote footer { font-size: .76em; font-weight: 400; color: var(--ink2); }
+
+/* how much there is */
+.room__totals { display: flex; flex-wrap: wrap; gap: 1.1rem 3rem; align-items: end; margin: 1.1rem 0 1.4rem; }
+.room__totals p { margin: 0; font-variant-numeric: tabular-nums; }
+.room__totals h3 { margin: 0 0 .2rem; font-size: 1em; }
+.room__total { font-size: 1.1em; line-height: 1.2; }
+.room__total b { display: block; font-size: clamp(2.4rem, 6.5vw, 4.2rem); line-height: 1; font-weight: 800; }
+.room .room__key { font-size: .93em; margin: .5rem 0; }
+.room__two { display: grid; grid-template-columns: 3fr 2fr; gap: 1.6rem 2.6rem; margin-top: 1.3rem; }
+.room__two h3 { margin-top: 0; }
+.room .room__finds { margin: 0; }
+.room .room__finds li { margin-bottom: .6rem; }
+.room .room__bars { margin: 0 0 .8rem; padding: 0; list-style: none; }
+.room .room__bars li { display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 2.8em; gap: .6rem; align-items: center; margin: .5rem 0; }
+.room__bars i { height: 16px; background: #2a2340; }
+.room__bars b { display: block; height: 100%; background: #e0628f; border-start-end-radius: 4px; border-end-end-radius: 4px; }
+
+/* the course */
+.room .room__course { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 3rem; margin: 1.3rem 0 1.9rem; padding-inline-start: 1.4em; }
+.room .room__course li { margin: 0; }
+.room__course li::marker { font-weight: 800; color: #ffb3cb; font-size: 1.12em; }
+.room__course h3 { margin: 0; }
+.room__course .room__small { margin-bottom: .35em; }
+.room__sheet { background: var(--card); padding: .9rem 1.1rem; margin: .8rem 0; max-width: 75ch; }
+.room .room__sheet p { margin: 0; min-height: 1.7em; line-height: 1.7; }
+.room__copy { min-height: 46px; padding: 0 1.2rem; border: 0; background: #efeaf8; color: #15111f; font: inherit; font-weight: 700; cursor: pointer; }
+@media (max-width: 760px) {
+  .room__steps, .room__halves, .room__two, .room .room__course { grid-template-columns: minmax(0, 1fr); }
+  .room__thumbs { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .room__map img { height: 62vw; }
+}

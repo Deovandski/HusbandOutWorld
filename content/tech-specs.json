@@ -77,6 +77,7 @@
     ["Public", "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description"],
     ["Behind The Scenes", "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes"],
     ["Abridged notes", "<code translate=\"no\">content/bts/</code> (#103), labelled as AI-assisted, with the original notes behind a toggle"],
+    ["The Writers' Room", "A Behind The Scenes page whose link shows in Public too: it asks before it switches. It keeps old versions of the world, and nothing in it is part of the lore"],
     ["Saves", "Which view you chose, in this browser only"]
    ]},
    {"p": "Public is what the old blog showed, plus any entry the author gave a Website Description. Behind The Scenes adds his full notes, with spoilers, and sits behind the switch at the top of every page. Both are views of the same note, never two copies."}

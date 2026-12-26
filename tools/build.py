@@ -2564,7 +2564,8 @@ NAV = [('Home', '/')] + sorted([('Blog', '/blog/'), ('Gallery', '/gallery/'), ('
                                 ('Interactive World Map', '/lore/map/'), ('Tech Specs', '/tech-specs/')]   # Tech Specs: #485
                                + ([((CFG.get('calendar') or {}).get('title', 'Vraki Calendar'), (CFG.get('calendar') or {}).get('url', '/lore/calendar/'))]
                                   if CFG.get('calendar') else []),   # the Vraki Calendar's own entry (#210)
-                               key=lambda item: alpha_key(item[0]))
+                               key=lambda item: alpha_key(item[0])) \
+    + [("The Writers' Room", '/writers-room/', 'data-ask-bts')]   # last, set apart: in the Behind The Scenes colour, and it asks first
 
 def nav_menu_html(items, current_url, label='Main', menu='Menu', cls=''):
     """Reusable component: the site's main menu (script site/js/nav-menu.js, styles site/css/nav-menu.css), #155.
@@ -2575,16 +2576,18 @@ def nav_menu_html(items, current_url, label='Main', menu='Menu', cls=''):
 
       nav_menu_html([('Novel', '/novel/'), ('Blog', '/blog/')], '/blog/2014-05-01/')
 
-    items:       [(label, href)]. The link whose href starts the page's URL is the current page (aria-current="page",
+    items:       [(label, href)], or (label, href, attributes) for a link with something of its own (data-ask-bts: it asks
+                 before it switches to Behind The Scenes, site/js/app.js). The link whose href starts the page's URL is the current page (aria-current="page",
                  and its label is the phone button's text).
     current_url: the page's own URL, without the base path or language folder (Page.url).
     label:       the menu's name for screen readers. menu: the button's text when no link is current (the home page).
     Every word is in this markup, so the translations cover it."""
     # the longest link that starts the page's URL wins, so /lore/map/ is its own page and not "World Lore" (#171)
-    here = max(((t, u) for t, u in items if u != '/' and current_url.startswith(u)), key=lambda item: len(item[1]), default=None) or \
-        next(((t, u) for t, u in items if u == current_url), None)
+    here = max(((t, u) for t, u, *_ in items if u != '/' and current_url.startswith(u)), key=lambda item: len(item[1]), default=None) or \
+        next(((t, u) for t, u, *_ in items if u == current_url), None)
     def links():
-        return ''.join(f'<li><a href="{u}"{' aria-current="page"' if here and u == here[1] else ''}>{esc(t)}</a></li>' for t, u in items)
+        return ''.join(f'<li><a href="{u}"{"".join(" " + a for a in own)}{' aria-current="page"' if here and u == here[1] else ''}>{esc(t)}</a></li>'
+                       for t, u, *own in items)
     return (f'<nav class="navmenu{" " + cls if cls else ""}" aria-label="{esc(label)}" data-navmenu>'
             f'<ul class="navmenu__row">{links()}</ul>'
             '<details class="navmenu__drop"><summary>'
@@ -2707,7 +2710,8 @@ if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigato
   <form method="dialog">
     <h2>Ready for spoilers?</h2>
     <p>Behind The Scenes shows everything: the author's full notes, secrets, and story notes for arcs that haven't been released.</p>
-    <div class="dialog-actions"><button value="cancel" class="btn">Keep it Public</button><button value="ok" class="btn primary">Show me everything</button></div>
+    <p data-ask="room" hidden>The Writers' Room is part of Behind The Scenes. Do you want to switch to Behind The Scenes?</p>
+    <div class="dialog-actions"><button value="cancel" class="btn">Keep it Public</button><button value="ok" class="btn primary" data-ask="mode">Show me everything</button><button value="ok" class="btn primary" data-ask="room" hidden>Yes, take me there</button></div>
   </form>
 </dialog>
 <dialog id="settings-dialog" class="keep-latin">
@@ -2792,6 +2796,8 @@ def bundle_group(p):
                 return f'lore-{slugify(g["title"])}', f'World Lore: {g["title"]}'
     if p.url.startswith('/glossary/'):
         return 'glossary', 'Glossary'
+    if p.url == '/writers-room/':   # old versions of the world: never in the same file as the lore
+        return 'writers-room', "The Writers' Room, old versions and writing advice, not part of the lore"
     return 'site', 'Home, novel overview, World Lore overview, Webcomic, Gallery, Blog and About'
 
 def split_bundles(out, pages, head):
@@ -3003,6 +3009,8 @@ def main():
     b.build_about()
     b.build_playground()
     b.add(debug_page())
+    import writers_room  # The Writers' Room: old versions of the world and writing advice, not lore (tools/writers_room.py)
+    writers_room.build(b, sys.modules[__name__])
     import tech_specs  # the Tech Specs page (tools/tech_specs.py, #485): after the other pages, so its page count is whole
     tech_specs.build(b, sys.modules[__name__])
     b.build_search_page()
