@@ -129,6 +129,7 @@
     * An average 2km cliff in the air that does not fall apart through erosion.  
     * Fost stones were formed during the process due to interference from Soul Energy deep within the land. Buhraies began using it as a light source, which Lishies eventually learned about, but its use was not widespread, as making fire pits was easier for them.  
   * Additional earth was used from where Lukewarm Buhraies Lake now exists. They created an underground structure that pipes the water into Wingarest.  
+  * The deep underground part of Bahyum Castle was built during the raising of the plains, before \~5,215 B.G. The castle on top of it came much later, from \~1,500 B.G. (See World Lore Q&A › World Map, M35.)  
   * \~5,215 B.G. At this point, Finaies retreated after failing to bring down the Buhraies Plains and created Hifuna.
 
 ## **Blood Research Time (\~5,000 B.G. \- \~2,100 B.G.)**
@@ -167,6 +168,7 @@
     * Some of the Wood People became unchained.  
 * **Bahyum Castle Period (\~1,500 B.G \- \~855 B.G.)**  
   * They built the biggest research station ever, called Bahyum, where they attempted to create an automated army factory, but they struggled to control it—it always had a life of its own.  
+    * It was built on top of the deep underground part, which was already there from when they raised the plains. (See World Lore Q&A › World Map, M35.)  
   * \~855 B.G. With a coordinated attack from the Lishies, Naked Bruntos, and a sudden turn for the worse within the Bahyum castle (sabotage), the Buhraies were in a pinch. However, they were too stubborn to fight together, and they began to lose ground against Naked Bruntos and Lishies.  
   * \~855 B.G. The Naked Bruntos invaded the castle, but due to its living nature, they were unable to kill off everyone inside. Instead, they left a small guard post that waited outside for months, in hopes of killing anyone driven out by hunger. (See World Lore Q&A › Old Notes, O6.)  
     * Two legends are still told about this siege: (See World Lore Q&A › Old Notes, O7.)  

@@ -95,3 +95,7 @@ The Humans line "In 570 A. D., the Kingdom of Tolerideme was winning the war aga
 ## The guard post at Bahyum (2026-12-26)
 
 From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Old Notes.md` (O6 and O7): the Naked Bruntos' guard post at ~855 B.G., with two legends about the siege. The same lines are in the raw notes, with their pointers.
+
+## Bahyum Castle's deep part is older (2026-12-25, M35)
+
+The author picked "Yes, it's older" when asked whether Bahyum Castle's deep underground part is older than the castle on top (`Legacy/Behind The Scenes/World Lore Q&A/World Map.md`, M35): the Buhraies built the deep part when they raised the plains, before ~5,215 B.G., and the castle on top from ~1,500 B.G. Behind The Scenes only, like the rest of the castle's depths. The same lines are in the raw notes, with their pointers.

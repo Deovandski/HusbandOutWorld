@@ -93,6 +93,7 @@ note: the timeline keeps its structure (each people, its Times, and their Period
   - With the Lishies' overwhelming numbers looming, the Buhraies raised a large section of the plains off the ground, grinding Finaies bodies into the earth, to create a safe zone from the Lishies: the Buhraies Plains, a cliff about 2 km high on average that doesn't erode.
   - Fost stones formed during the process, from Soul Energy interfering deep within the land. The Buhraies used them as a light source; the Lishies eventually learned about them, but never used them widely, since fire pits were easier.
   - More earth came from where the Lukewarm Buhraies Lake is now. They built an underground structure that pipes its water to Wingarest.
+  - The deep underground part of Bahyum Castle was built while they raised the plains, before ~5,215 B.G. The castle on top of it came much later, from ~1,500 B.G.
   - ~5,215 B.G.: the Finaies, having failed to bring down the Buhraies Plains, retreated and created Hifuna.
 
 #### Blood Research Time (~5,000 to ~2,100 B.G.)
@@ -117,7 +118,7 @@ note: the timeline keeps its structure (each people, its Times, and their Period
   - They noticed humans spreading like rats, but didn't care: at least the researchers who mattered truly believed humans were powerless.
   - ~1,650 B.G.: Naked Bruntos made the Buhraies Plains East Dip crumble, and several Wood People fell and slowly began to spread; some became unchained. The Buhraies didn't care: it meant more trouble for the Lishies, and a chance to see how things would work themselves out, since Naked Bruntos couldn't be smart or powerful enough to do any harm in return.
 - **Bahyum Castle Period (~1,500 to ~855 B.G.):**
-  - They built their biggest research station ever, Bahyum, and tried to create an automated army factory there, but struggled to control it: it always had a life of its own.
+  - They built their biggest research station ever, Bahyum, and tried to create an automated army factory there, but struggled to control it: it always had a life of its own. It was built on top of the deep underground part, which was already there from when they raised the plains.
   - ~855 B.G.: a coordinated attack from the Lishies and the Naked Bruntos, plus a sudden turn for the worse inside Bahyum Castle (sabotage), put the Buhraies in a pinch. Too stubborn to fight together, they began losing ground to the Naked Bruntos and the Lishies.
   - ~855 B.G.: the Naked Bruntos invaded the castle, but due to its living nature, they were unable to kill off everyone inside. Instead, they left a small guard post that waited outside for months, in hopes of killing anyone driven out by hunger. Two legends are still told about this siege:
     - A single man killed a hundred of the ancient species to keep his comrades safe while breaking into the castle.

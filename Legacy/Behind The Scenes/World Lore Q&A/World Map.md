@@ -62,7 +62,7 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M32 | City layouts: Fish Gut Triage, Forway's badge line, Gandew's #9, Triangle Hall, and the people of Aldemeri and the Lishin Ruins | Applied |
 | M33 | The road by the Moody Castle, and where Midridge fishes | Applied |
 | M34 | What the cities look like: Aldemeri, Moody Castle, Blood, Gandew, Sundeath, One Way Camp, and Sweetlake's shore | Applied |
-| M35 | What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath | Applied, except the open questions at its end |
+| M35 | What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath | Applied, except the open question at its end |
 
 ---
 
@@ -1049,6 +1049,11 @@ Asked whether "indoor ballet" was a ballroom:
 >
 > Also, I'm using voice dictation, So good catch. Part of the idea of having non-combat rooms, so to speak, is to give the castle a lived-in appeal... For your understanding of how it works in my brain, the castle itself that appears on the map and what people can see from the outside is basically the tip of the iceberg with the actual castle and all its mechanics and shit actually is deep inside the earth. Which happens to be part of the entire mechanics behind of this area of the Vraki world being so far lifted from the ground. Part of the idea of this whole thing, in terms of how the ancient species manipulated the terrain and had such advanced science, is that for the people today, it almost seems magical.
 
+Asked "Is Bahyum Castle's deep underground part older than the castle on top?", because `World Timeline.md` has the Buhraies raise the plains before ~5,215 B.G. and build the castle only from ~1,500 B.G. He picked an answer from three (2026-12-25; the words are the AI's, the choice is his):
+> Yes, it's older
+
+It came with this line: "The lore says the Buhraies built the deep part when they raised the plains, before 5,215 B.G., and the castle on top from 1,500 B.G." The other two were that both were built together, and leaving it a mystery.
+
 **4. Is Sinoi a non-citizen in Sundeath, and so kept to the Pathway?**
 > Yes... We will build the pipeline to allow travel everywhere, but only certain people can go certain places..... For Sinoi the Fisherman, he will be unable to go outside the main roadway That goes inside the castle.
 
@@ -1082,7 +1087,7 @@ Later the same day, asked where the castle's drinking parlor is:
 - `Embassies & Guilds.md` › Location: floors 2, 3 and 7, and who may enter which floor. Floor 4 stays Administration.
 - `Embassies & Guilds.md` › Badge: how someone gets a first badge, why blood is taken, the copies, and the repository. `Laws and Treaties.md` has no law on it (it only says that a badge is crafted at an embassy). The doc already said that Wingas fly blood samples mixed with ground nari stone to a central soul repository in Forway; that line stays as it was. The Black Castle is a nickname of Forway Palace (Lore Consistency, #291).
 - `Kingdoms.md` › Sanbi's Castle: the doors, windows and chimney, and what is in each section of both floors. The drinking parlor's details are from Vol 2, Chapter I, subchapters 2 to 4.
-- `Land.md` › Moody Castle: the kinds of rooms, that they change every day, what is inside, and the enemies. "An ancient species" is the Buhraies, from `World Timeline.md` › Bahyum Castle Period. The rooms include a ballroom. Most of the castle being deep inside the earth is Behind The Scenes only; the public Bahyum text does not say it. Where the idea came from, and that the rooms with no combat are there for a lived-in appeal, stays here only.
+- `Land.md` › Moody Castle: the kinds of rooms, that they change every day, what is inside, and the enemies. "An ancient species" is the Buhraies, from `World Timeline.md` › Bahyum Castle Period. The rooms include a ballroom. Most of the castle being deep inside the earth is Behind The Scenes only; the public Bahyum text does not say it. The deep part being older than the castle on top is there too, and in `World Timeline.md` › Landscaping Period and Bahyum Castle Period. Where the idea came from, and that the rooms with no combat are there for a lived-in appeal, stays here only.
 - `City.md` › Forway Palace: its lowest floors are the embassy, and there is no separate one.
 - `City.md` › Forway: the badge check is at the badge line, and what somebody without a badge does there. `City.md` › Forway Palace: the first floor is open to everybody and the doors have no badge check, in place of "Entrance to the palace requires a badge". `Embassies & Guilds.md` › Badge: the embassies check at the door, Forway at its badge line.
 - The blog's line "A badge is required to access the Black Castle and the innermost maze of Forway's cityscape" stays as it was: the palace is inside the badge line, so it still takes a badge, or a guard's company, to get to it.
@@ -1098,4 +1103,3 @@ Later the same day, asked where the castle's drinking parlor is:
 
 Still open:
 - **Eiri's office.** The sketch of both floors marks Neferteri in the southeast half, which leaves the northeast half to the king-maid. The sketch of Eiri's office alone (image46) has its windows on the left and the bottom, so it only fits there turned upside down.
-- **What lifted the plains, and when.** `World Timeline.md` has the Buhraies raise the Buhraies Plains before ~5,215 B.G., and build Bahyum Castle only from ~1,500 B.G. He says the castle's depths are part of what lifts the area. The docs don't say how both fit: whether the part inside the earth is older than the castle on top of it, or was added later.
