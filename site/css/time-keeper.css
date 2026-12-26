@@ -67,6 +67,7 @@
 .time-keeper__lead, .time-keeper__detail { color: var(--tk-muted); font-size: .9em; }
 .time-keeper__current { font-size: 1.5rem; line-height: 1.2; }
 .time-keeper__lists { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem .8rem; }
+.time-keeper__part { padding: 0; }
 .time-keeper__part h3 { font-family: inherit; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--tk-muted); margin: 0 0 .25rem; }
 .time-keeper__part ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 .time-keeper__part li { margin: 0; }
@@ -95,6 +96,10 @@
   max-height: calc(100vh - 2 * var(--tk-gap));
   max-height: calc(100dvh - 2 * var(--tk-gap));
 }
+
+/* data-glow: the small watch lights its half timehunk too, in a heavier line, because the watch is small */
+.time-keeper--glow.time-keeper--inline .time-keeper__btn { position: relative; inset: auto; }
+.time-keeper--glow .time-keeper__btn .time-keeper__lit { stroke-width: 60; }
 
 @media (max-width: 480px) {
   .time-keeper { --tk-size: var(--time-keeper-size, 2.9rem); --tk-gap: var(--time-keeper-gap, .6rem); }

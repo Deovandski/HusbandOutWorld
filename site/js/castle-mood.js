@@ -35,12 +35,13 @@
 // The statuses' letterings are in /fonts/castle-mood/: copy that folder too, to ../fonts/castle-mood/ from the stylesheet.
 // Only load it from a site you trust: its HTML goes into the page as it is. Options on the tag:
 //   data-place="inline"              the sign sits where the tag is, in the page's flow, not in the corner
+//   data-panel="above"               the panel opens right above the sign, not in the corner or under it
 // A page drawn by script calls CastleMood.mountAll(container) after adding the tag, or CastleMood.load(el, url),
 // which returns a promise; the tag then gets the event "castle-mood:ready".
 //
 // Options (data attributes on the .castle-mood):
 //   data-epoch="2019,1093"           the Earth year that lines up day by day with that Vraki year (A.G.)
-//   data-place="inline"              as above
+//   data-place="inline", data-panel="above"    as above
 // Set by the script: data-band="1" to "5" on the .castle-mood, and data-status on the status, which picks its lettering
 //   in castle-mood.css. A status with a link goes to "#status-<n>" on that page, and any [data-cm-row="<n>"] on the page
 //   that is today's gets the class is-today and shows its [data-cm-today] (the page is build() in tools/castle_mood.py).
@@ -48,6 +49,9 @@
 //   window.CastleMood.vraki(date)    a Date (its UTC day) as {year, month, name, day, doy, weekday}
 //   window.CastleMood.mood(date)     {mood (0 calmest to 1 worst), band (1 to the number of bands), name, vraki}
 //   window.CastleMood.open(), .close()
+//   window.CastleMood.follow({year: 1039, doy: 100})    a site with a calendar of its own (a map's, a game's): the sign
+//                                    shows the mood of that Vraki day (doy counts from 1) until the next follow().
+//                                    follow(null) goes back to today's.
 // Privacy: it reads the device's date and nothing else. Nothing is saved and nothing is sent.
 // Theme: --castle-mood-bg, --castle-mood-ink, --castle-mood-line, --castle-mood-accent, --castle-mood-muted,
 //   --castle-mood-link, --castle-mood-size (the small sign's width), --castle-mood-gap (its distance from the corner),
@@ -61,6 +65,7 @@
   'use strict';
   var current = null;
   var LENGTH = 365, WEEK = 5;
+  var own = null;   // follow(): the page's own Vraki day; null is today's
 
   function lowbias32(x) {
     x = x >>> 0;
@@ -76,10 +81,14 @@
     var doy = Math.round((Date.UTC(y, d.getUTCMonth(), d.getUTCDate()) - Date.UTC(y, 0, 1)) / 86400000) + 1;
     var leap = (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
     if (leap && doy >= 60) doy -= 1;   // February 29 is February 28's day
+    return dated(epoch[1] + (y - epoch[0]), doy, months, weekdays);
+  }
+  // a day of a Vraki year (1 to 365) with its month and weekday
+  function dated(year, doy, months, weekdays) {
     var left = doy;
     for (var i = 0; i < months.length; i++) {
       if (left <= months[i].days) {
-        return { year: epoch[1] + (y - epoch[0]), month: i + 1, name: months[i].name, day: left, doy: doy,
+        return { year: year, month: i + 1, name: months[i].name, day: left, doy: doy,
                  weekday: weekdays.length ? weekdays[(doy - 1) % weekdays.length] : '' };
       }
       left -= months[i].days;
@@ -120,7 +129,26 @@
     var opener = null, shown = null, timer = null;
 
     function fill(s, map) { return s.replace(/\{(\w+)\}/g, function (all, k) { return k in map ? map[k] : all; }); }
-    function today() { var v = vraki(new Date(), months, weekdays, epoch); return v ? mood(v, bands) : null; }
+    function today() {
+      var v = own ? dated(own.year, own.doy, months, weekdays) : vraki(new Date(), months, weekdays, epoch);
+      return v ? mood(v, bands) : null;
+    }
+    // data-panel="above": the panel opens right above the sign, wherever it sits, and never past the window's edges
+    function place() {
+      if (root.getAttribute('data-panel') !== 'above' || panel.hidden) return;
+      var r = btn.getBoundingClientRect(), gap = 8, full = document.documentElement.clientWidth;
+      var room = r.top - 2 * gap, over = room < 280;   // too little room above it: use the window's height
+      var s = panel.style;
+      s.position = 'fixed'; s.top = 'auto'; s.right = 'auto';
+      s.bottom = (over ? gap : window.innerHeight - r.top + gap) + 'px';
+      s.maxHeight = (over ? window.innerHeight - 2 * gap : room) + 'px';
+      s.left = '0px';
+      s.left = Math.max(gap, Math.min(r.left, full - panel.offsetWidth - gap)) + 'px';
+    }
+    function follows(on) {   // only while the panel is open
+      var f = on ? 'addEventListener' : 'removeEventListener';
+      window[f]('resize', place); window[f]('scroll', place, true);
+    }
     function draw(swing) {
       var t = today();
       if (!t) return;
@@ -161,6 +189,8 @@
       panel.hidden = false;
       btn.setAttribute('aria-expanded', 'true');
       draw(true);
+      place();
+      follows(true);
       var c = panel.querySelector('.castle-mood__close');
       if (c) c.focus({ preventScroll: true });
     }
@@ -168,6 +198,7 @@
       if (panel.hidden) return;
       panel.hidden = true;
       btn.setAttribute('aria-expanded', 'false');
+      follows(false);
       if (refocus !== false && opener && opener.focus && document.contains(opener)) opener.focus({ preventScroll: true });
       opener = null;
     }
@@ -182,16 +213,17 @@
       if (!panel.hidden && !root.contains(e.target)) close(false);
     });
     // the day changes at midnight UTC: look once a minute (a page left open overnight moves on by itself)
-    timer = setInterval(function () {
+    function look() {
       var t = today();
       if (t && t.vraki.year + ':' + t.vraki.doy !== shown) draw(false);
-    }, 60000);
+    }
+    timer = setInterval(look, 60000);
 
     if (root.getAttribute('data-place') === 'inline') root.classList.add('castle-mood--inline');
     draw(false);
     root.classList.add('castle-mood--ready');
     current = root.castleMood = {
-      open: function () { open(); }, close: close,
+      open: function () { open(); }, close: close, look: look,
       vraki: function (date) { return vraki(date || new Date(), months, weekdays, epoch); },
       mood: function (date) {
         var v = vraki(date || new Date(), months, weekdays, epoch);
@@ -215,7 +247,7 @@
       if (!found) throw new Error('Castle Mood: no meter in ' + url);
       if (current) throw new Error('Castle Mood: this page already has one');
       var root = document.importNode(found, true);
-      if (el.hasAttribute('data-place')) root.setAttribute('data-place', el.getAttribute('data-place'));
+      ['data-place', 'data-panel'].forEach(function (a) { if (el.hasAttribute(a)) root.setAttribute(a, el.getAttribute(a)); });
       el.textContent = '';
       el.appendChild(root);
       el.castleMood = setup(root);
@@ -237,6 +269,10 @@
     close: function () { if (current) current.close(); },
     vraki: function (date) { return current ? current.vraki(date) : null; },
     mood: function (date) { return current ? current.mood(date) : null; },
+    follow: function (day) {
+      own = day && day.year >= 0 && day.doy >= 1 && day.doy <= LENGTH ? { year: Math.floor(day.year), doy: Math.floor(day.doy) } : null;
+      if (current) current.look();
+    },
     setup: setup, load: load, mountAll: mountAll
   };
 
