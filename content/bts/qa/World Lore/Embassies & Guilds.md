@@ -108,3 +108,5 @@ From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi 
 **Through Cruro to Tastyleaf (2026-12-26, Travel T18):** the author replaced "No Winga flies through Cruro": letters to Tastyleaf fly from Wingarest by the Great Cluster and the Half-Cruro Guest Hut in Cruro (T20), and Endlessfog's fly from Otherside by Foggy Point's lighthouse. His words are saved in `Travel.md` (T18). The Great Cluster's entry in City.md says so too.
 
 **By Tofame, and the castle's mood (2026-12-26, Travel T19):** from the author's words saved in `Travel.md` (T19): the direct way from the Forway road over the lake to Tolerideme and Waterfall, and the way that only carries the castle's mood from Bahyum's village to Tolerideme. Bahyum's entry in Villages.md says so too.
+
+**Flying at night, and the pouch (2026-12-26, Travel T22):** from the author's words saved in `Travel.md` (T22): what the rest stops are for, and that one Winga carries several letters in its pouch. Where it wears the pouch is left out until he answers Q25: he said the belly, while the illustration and Vol 3 have it on the back.

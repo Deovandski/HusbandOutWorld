@@ -155,6 +155,8 @@
     * Winga mail flies only between embassies. A letter to a place with no embassy waits at the nearest embassy town, and somebody has to pick it up there. (See World Lore Q&A › Travel, Q20.)  
     * Every embassy sends its Wingas once a day, at Sunnulow. A letter handed in later leaves the next day. (See World Lore Q&A › Travel, Q19.)  
     * Wingas follow the main roads, and there are rest stops along the way. (See World Lore Q&A › Travel, T15.)  
+    * At the rest stops, people are there to help exchange the letters: a letter goes on with another Winga, so it keeps on flying, at night too. (See World Lore Q&A › Travel, T22.)  
+    * One Winga can hold multiple letters, in the pouch it wears. The exact number varies with what is written and what else is in the pouch. (See World Lore Q&A › Travel, T22.)  
     * They do not travel over the open ocean or the open desert. In the desert, the Sunpathing Towers guide them. (See World Lore Q&A › Travel, T15.)  
     * Some ways are the Wingas' own. They fly straight between Old Fuhrair and the road from Forway to Flatland, and from Old Fuhrair to Broken Tip and to Flatland, not up the mountain road. (See World Lore Q&A › Travel, T16.)  
     * Between Triangle and Otherside they fly over land, resting at Sandwich. (See World Lore Q&A › Travel, T16.)  
