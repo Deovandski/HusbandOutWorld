@@ -1,7 +1,7 @@
 name: City views, fact sheets and white papers
 
 # Brings the city views (#547), the fact sheets and the white paper from Vraki Atlas (Deovandski/vraki-atlas) into
-# content/city-views/, content/facts/ and content/white-papers/vraki-atlas/: several times a day it compares them, and when
+# content/city-views/, content/facts/ and content/white-papers/vraki-atlas/: once a day it compares them, and when
 # Vraki Atlas has something new it opens one pull request for each of the three, or updates the one already open. It copies
 # files and runs nothing from the other repository. Deovandski merges the pull requests. The games read the first two
 # folders, and the White Papers page shows the third.
@@ -10,7 +10,8 @@ name: City views, fact sheets and white papers
 # requests". Without it the branch is still pushed, and the run says where to open the pull request by hand.
 on:
   schedule:
-    - cron: "41 */3 * * *"
+    - cron: "39 3 * * *"          # 3:39 AM, the same minute in all of Deovandski's repositories (Deovandski, 2026-12-26)
+      timezone: "America/Chicago"   # summer and winter
   workflow_dispatch:
 
 permissions:

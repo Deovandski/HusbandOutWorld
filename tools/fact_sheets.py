@@ -6,7 +6,7 @@
 
 They are made in Vraki Atlas, in its facts/ folder: one sheet for each place (Bahyum Castle first), its shape, and examples
 that test a game's own check. content/facts/ is a copy, so nobody edits it here. .github/workflows/city-views.yml runs the
-first command several times a day, beside the city views, and keeps one pull request open.
+first command once a day, beside the city views, and keeps one pull request open.
 
 Only JSON files are copied. Nothing from the other repository is ever run: whether an example keeps or breaks a limit is
 checked there.

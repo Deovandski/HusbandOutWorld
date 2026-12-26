@@ -6,7 +6,7 @@ read it (Deovandski, 2026-12-26). The Writers' Room links to it.
   python tools/white_papers.py --check                   is everything here whole? (the build and every pull request run it)
 
 Vraki Atlas's paper is written and kept current there, in its docs/white-paper/. content/white-papers/vraki-atlas/ is a copy
-that nobody edits here: .github/workflows/city-views.yml runs the first command several times a day, beside the city views,
+that nobody edits here: .github/workflows/city-views.yml runs the first command once a day, beside the city views,
 and keeps one pull request open. Only the chapters and the pictures in its img/ are copied, and nothing is ever run. A picture
 of a town (its views/) is shown from content/city-views/, which is already a copy of it. The ideas log and the research notes
 stay there, and the pages link to them.
