@@ -16,8 +16,7 @@
 // on and the way to travel, the escort, the nights at the road inns the World Lore names, Egua upkeep, food and the fees
 // paid at a place on the way (the Deltacross ferry, Waterfall's elevator: each its own line of the cost), and lists
 // the way, the road inns and the danger on it. The Shared Boat keeps off the roads of the places in "private_only"
-// (World Lore Q&A › Travel, T10), so a trip on it, or on foot across the water, goes round them or can't be made.
-// Shared travel also keeps off the roads of the places in "shared_avoids" (T12) unless the trip starts or ends there. A number the author hasn't ruled yet is marked as proposed.
+// (World Lore Q&A › Travel, T10 and T12), so a trip on it, or on foot across the water, goes round them or can't be made. A number the author hasn't ruled yet is marked as proposed.
 //
 // ON ANOTHER SITE (no build step needed), with the map loaded from www.husbandoutworld.com the same way:
 //
@@ -79,14 +78,14 @@
     }
     g.roads = []; g.edges = {};
     data.routes.forEach(function (r) {
-      var road = { from: r.from, to: r.to, via: r.via, main: !!r.main, private_only: !!r.private_only, avoid: !!r.shared_avoids, ids: r.ids, look: r.look, n: g.roads.length };
+      var road = { from: r.from, to: r.to, via: r.via, main: !!r.main, private_only: !!r.private_only, ids: r.ids, look: r.look, n: g.roads.length };
       g.roads.push(road);
       var chain = ['p:' + r.from].concat(r.ids.map(function (c) { return 'c:' + c; }), ['p:' + r.to]);
       for (var i = 1; i < chain.length; i++) link(chain[i - 1], chain[i], road);
       g.nodeXY['p:' + r.from] = g.place[r.from]; g.nodeXY['p:' + r.to] = g.place[r.to];
     });
     (data.lanes || []).forEach(function (l) {
-      var road = { from: l.from, to: l.to, ids: l.ids, lane: true, private_only: !!l.private_only, avoid: !!l.shared_avoids, nature: l.nature, heading: l.heading, n: g.roads.length };
+      var road = { from: l.from, to: l.to, ids: l.ids, lane: true, private_only: !!l.private_only, nature: l.nature, heading: l.heading, n: g.roads.length };
       g.roads.push(road);
       // each lane ends at an edge of its own (e:whiteland@3): two lanes to the same land past the edge don't meet there,
       // or a trip could leave the map by one lane and come back by the other (Ganyrami to Sanbi by Whiteland, #525)
@@ -145,24 +144,20 @@
   // the trip for a way to travel. On the Shared Boat it keeps off the roads where only private boats go; .shorter marks
   // one that has to go round them, and { no_shared: true } is a trip no Shared Boat makes.
   Graph.prototype.trip = function (from, to, way) {
-    var g = this, none = (g.data.private_only || {}).places || [], shun = (g.data.shared_avoids || {}).places || [];
+    var g = this, none = (g.data.private_only || {}).places || [];
     var any = g.find(from, to);
-    if (!any || !onShared(way)) return any;
-    // shared travel doesn't go through Hifuna on the way to somewhere else (T12); a spot only its roads reach still can
-    var shuns = !at(from, shun) && !at(to, shun) && any.steps.some(function (s) { return s.road.avoid; });
-    if (!kept(any) && !shuns) return any;
-    var path = g.find(from, to, true, !at(from, shun) && !at(to, shun));
-    if (!path || path.direct || kept(path)) path = kept(any) ? g.find(from, to, true) : any;
+    if (!any || !onShared(way) || !kept(any)) return any;
+    var path = g.find(from, to, true);
     if (!path || path.direct || kept(path)) return { no_shared: true };
     path.shorter = days(path) > days(any);
     return path;
     // a road only private boats take, or the water on the way to a place with no road of its own (Aldemeri)
-    function kept(p) { return p.steps.some(function (s) { return s.road.private_only || ((at(from, none) || at(to, none)) && s.node.charAt(0) === 'c' && g.circle[s.node.slice(2)].water); }); }
-    function at(end, places) { return !!end.place && (places.indexOf(end.place.id) >= 0 || places.indexOf(end.place['in']) >= 0); }
+    function kept(p) { return p.steps.some(function (s) { return s.road.private_only || ((there(from) || there(to)) && s.node.charAt(0) === 'c' && g.circle[s.node.slice(2)].water); }); }
+    function there(end) { return !!end.place && (none.indexOf(end.place.id) >= 0 || none.indexOf(end.place['in']) >= 0); }
     function days(p) { return p.steps.filter(function (s) { return s.node.charAt(0) === 'c' && !s.road.link; }).length; }
   };
   // the fewest days: each circle is one stage; the walk off the road counts by its own pace. Ties go to the lower fare.
-  Graph.prototype.find = function (from, to, shared, avoid) {
+  Graph.prototype.find = function (from, to, shared) {
     var g = this, off = g.data.off_road || {}, perDay = off.km_per_day || 30;
     var starts = g.attach(from), ends = g.attach(to);
     if (!starts.length || !ends.length) return null;
@@ -186,7 +181,7 @@
       var un = nodeOf[u], ur = u.slice(un.length + 1);
       (g.adj[un] || []).forEach(function (e) {
         var key = e.to + '|' + e.road.n;
-        if (done[key] || (shared && e.road.private_only) || (avoid && e.road.avoid)) return;
+        if (done[key] || (shared && e.road.private_only)) return;
         nodeOf[key] = e.to;
         var into = e.to.charAt(0) === 'c' && !e.road.link ? 1 : 0;
         var fare = into ? (e.road.main ? g.data.fares.main : g.data.fares.other) : 0;

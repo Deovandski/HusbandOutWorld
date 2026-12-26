@@ -35,7 +35,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T9 | Waterfall's elevators and the Cliff Walk | Already in City.md; which trips pay ruled (Q12); applied |
 | T10 | No Shared Boat to Aldemeri or Cruro | Ruled (2026-12-26); applied |
 | T11 | The Half-Cruro guild's boats | Ruled (2026-12-26); applied |
-| T12 | Shared travel avoids Hifuna | Ruled (2026-12-26); applied |
+| T12 | No shared travel to Hifuna, or through it | Ruled (2026-12-26); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -44,7 +44,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | Q15 | Shared travel from Forway to Tastyleaf | Answered (2026-12-26); applied |
 | Q16 | Whether each traveller pays the Half-Cruro boat's price | Answered (2026-12-26); applied |
 | Q17 | On board the Half-Cruro boat, and its house in Tastyleaf | Answered (2026-12-26); applied |
-| Q18 | Shared travel to Hifuna itself | Waiting |
+| Q18 | Shared travel to Hifuna itself | Answered (2026-12-26); applied |
 
 ---
 
@@ -294,19 +294,22 @@ The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's tw
 
 ---
 
-## T12. Shared travel avoids Hifuna
+## T12. No shared travel to Hifuna, or through it
 
 **Deovandski's words** (2026-12-26, word for word, his answer to Q15; he dictates)
 > Should share travel from Forway guards to Tastyleaf avoid Hifuna? Yes. Only people going there are adventurers and people getting banned. Or Forway guards.
 
-**What it means for a trip:** the Shared Wagon and the Shared Boat don't go through Hifuna on the way to somewhere else. From Forway to Tastyleaf they go by Sanbi and the ocean, 31 circles in the planner. A walker crosses the water on the Shared Boat (T3), so walking goes the same way. A Private Wagon or Boat, or one's own Egua, may still go through Hifuna. "People getting banned" are the criminals exiled to Hifuna (*Laws and Treaties.md*).
+**And to Hifuna itself** (2026-12-26, on a card that asked "Should shared wagons and boats go to Hifuna at all?"): he chose "No, private only", which the card explained as "Hifuna joins Aldemeri and Cruro: only a private boat or wagon, or one's own Egua, goes there." (Q18)
+
+**What it means for a trip:** the Shared Wagon and the Shared Boat don't go to Hifuna, or through it on the way to somewhere else. From Forway to Tastyleaf they go by Sanbi and the ocean, 31 circles in the planner. A walker crosses the water on the Shared Boat (T3), so walking goes the same way, and since both roads to Hifuna cross water, a walker needs a Private Boat to get there, as with Cruro (Q14). A Private Wagon or Boat, or one's own Egua, may still go to Hifuna and through it. "People getting banned" are the criminals exiled to Hifuna (*Laws and Treaties.md*).
 
 **Applied** (*Economy.md › Travel › Ways to Travel*)
 ```
 * Shared travel from Forway to Tastyleaf avoids Hifuna. The only people going there are adventurers, people getting banned and Forway guards. (See World Lore Q&A › Travel, T12.)
+* No Shared Wagon or Shared Boat goes to Hifuna itself either, only a Private Wagon or a Private Boat, or one's own Egua. (See World Lore Q&A › Travel, T12.)
 ```
 
-`content/travel.json` › `shared_avoids` holds the place, and `/data/travel.json` marks its roads. A trip that starts or ends in Hifuna is as before, until Q18 is answered.
+`content/travel.json` › `private_only` holds Hifuna beside Aldemeri and Cruro (T10), and `/data/travel.json` marks its roads.
 
 ---
 
@@ -407,3 +410,5 @@ Applied in T11.
 The lore has them: *City.md › Tastyleaf › Tastyleaf Docking (#5)*, "The main way people get in and out of Tastyleaf". Applied in T11, and the house in *World Map*, M36.
 
 **Q18. Shared travel to Hifuna itself.** T12 keeps shared travel from going through Hifuna. Does a Shared Wagon or Shared Boat go to Hifuna at all, for someone whose trip ends there? *Suggested: no, since only adventurers, people getting banned and Forway guards go there. Until he answers, the planner still offers it.*
+
+**Answered** (2026-12-26, on a card): he chose "No, private only". Applied in T12.
