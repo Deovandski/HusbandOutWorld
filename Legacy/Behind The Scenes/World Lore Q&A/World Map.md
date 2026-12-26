@@ -1019,7 +1019,7 @@ On 2026-12-24 Deovandski went through the city views that the AI had drawn in th
 
 ## M35. What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath
 
-On 2026-12-25, while planning views of the insides of places for the games, Deovandski answered four questions about what the World Lore did not say, and explained Sanbi Castle. Over the same day he answered the ones still open. His words are here, word for word (he dictates). The fifth answer is from 2026-12-26.
+On 2026-12-25, while planning views of the insides of places for the games, Deovandski answered four questions about what the World Lore did not say, and explained Sanbi Castle. Over the same day he answered the ones still open. His words are here, word for word (he dictates). The fifth and sixth answers are from 2026-12-26.
 
 **1. What are floors 2 and 7 of an embassy, and which floors are open to the public?** (`Embassies & Guilds.md` › Location has a "?" for both.)
 > I thought I had lore that explained each floors, so if none is found, then I'll have to figure that out....
@@ -1064,6 +1064,15 @@ It came with this line: "The lore says the Buhraies built the deep part when the
 >
 > For the second question,, yes,. There's only 2 main tunnels.
 
+**6. The height of Forway's palace, and the stairs of the palace and the embassies** (2026-12-26, after seeing the views of their insides):
+> One thing that I'm noticing is that the forwarding palace needs to be taller. like Triple the height of sanbi embassy.
+>
+> In regards to the stairs, and how you lay them out, let's have it so that all the stair systems is right in the middle of the embassy and the tower, and they follow a square shape. that keeps going up and up, up, all the way to the top.... On both the embassy and the palace.... That is unless I said something else already on the novels...
+>
+> So it's like a spiral shape. But with hard corners.... Because it's part of the forway aesthetics to have hard corners.
+
+"The forwarding palace" is Forway Palace (he dictates). The novels say nothing else: an embassy's stairs come up once (Vol 3, Chapter IV, subchapter 1), with no shape, and nothing gives the palace's height or its stairs. The spiral stairs of Vol 1 are Sanbi Castle's.
+
 **Sanbi Castle**
 > For Sanbi Castle, you can actually see some pictures of it on the volumes 1 through 3 illustrations... To give you a better idea, from the top-down view, I'm going to explain it.
 >
@@ -1092,6 +1101,7 @@ Later the same day, asked where the castle's drinking parlor is:
 - `City.md` › Forway: the badge check is at the badge line, and what somebody without a badge does there. `City.md` › Forway Palace: the first floor is open to everybody and the doors have no badge check, in place of "Entrance to the palace requires a badge". `Embassies & Guilds.md` › Badge: the embassies check at the door, Forway at its badge line.
 - The blog's line "A badge is required to access the Black Castle and the innermost maze of Forway's cityscape" stays as it was: the palace is inside the badge line, so it still takes a badge, or a guard's company, to get to it.
 - `City.md` › Pathway: only two main tunnels.
+- `City.md` › Forway (hard corners) and Forway Palace (its height and stairs), and `Embassies & Guilds.md` › Location (the stairs). The blog has every embassy seven stories tall. He gave no number of floors for the palace, so none is written.
 - Sundeath and Sinoi: nothing changed. `City.md` › Pathway already keeps non-citizens to the two holes that go through the mountain ("the castle" in answer 4 was read as the mountain).
 
 **His description next to the sketches and the novels.** The floor plan sketched in `Kingdoms.md` (image45), Vols 1 to 3 and their pictures agree with him on the doors, the balconies over them, the chimney, the stairs in the middle, storage and the bathrooms on the west side, the kitchen, the dining room, and the two offices.

@@ -22,6 +22,7 @@
     * Floor 6: Winga Rest  
     * Floor 7: The general's room. (See World Lore Q&A › World Map, M35.)  
     * The floors above the first require a badge and a purpose, and certain floors are staff only. (See World Lore Q&A › World Map, M35.)
+    * The stairs are right in the middle of the embassy and follow a square shape that keeps going up, all the way to the top: a spiral, but with hard corners, because hard corners are part of the Forway aesthetics. Forway Palace has the same. (See World Lore Q&A › World Map, M35.)
 
 * # Embassy Captain
 
