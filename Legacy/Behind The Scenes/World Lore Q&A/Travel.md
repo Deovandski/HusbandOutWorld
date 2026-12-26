@@ -34,15 +34,17 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T8 | The Deltacross ferry | Already in City.md; which trips pay ruled (Q8); applied |
 | T9 | Waterfall's elevators and the Cliff Walk | Already in City.md; which trips pay ruled (Q12); applied |
 | T10 | No Shared Boat to Aldemeri or Cruro | Ruled (2026-12-26); applied |
-| T11 | The Half-Cruro guild's boats | Ruled (2026-12-26); whether each traveller pays waits (Q16); applied |
+| T11 | The Half-Cruro guild's boats | Ruled (2026-12-26); applied |
+| T12 | Shared travel avoids Hifuna | Ruled (2026-12-26); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
 | Q13 | Shared Wagons to Aldemeri and Cruro | Answered (2026-12-26); applied |
 | Q14 | Walkers and the water to Aldemeri and Cruro | Answered (2026-12-26); applied |
-| Q15 | Shared travel from Forway to Tastyleaf | Waiting |
-| Q16 | Whether each traveller pays the Half-Cruro boat's price | Waiting |
-| Q17 | On board the Half-Cruro boat, and its house in Tastyleaf | Waiting |
+| Q15 | Shared travel from Forway to Tastyleaf | Answered (2026-12-26); applied |
+| Q16 | Whether each traveller pays the Half-Cruro boat's price | Answered (2026-12-26); applied |
+| Q17 | On board the Half-Cruro boat, and its house in Tastyleaf | Answered (2026-12-26); applied |
+| Q18 | Shared travel to Hifuna itself | Waiting |
 
 ---
 
@@ -274,13 +276,37 @@ The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's tw
 
 **What it means for a trip:** the guild's boat runs from Sanbi to Cruro and from Cruro to Tastyleaf, and back, on the roads only a Private Boat takes (T10). It doesn't take strangers. The price is by the circle: the Sinoi project says its page asked it "Per day of travel", with whole trips of 80 and 50 pearls from Sanbi to Cruro (10 circles), 40 and 25 from Cruro to Tastyleaf (5) and 120 and 75 from Sanbi to Tastyleaf (15), and a circle is a day (T2). The hearts are the game's way to count a reputation, so `content/travel.json` says "friend" for three hearts and "close_friend" for five.
 
+**Who pays, what is on board and where it ties up** (Deovandski, 2026-12-26): his words are under Q16 and Q17. How they were read:
+- Each traveller pays, so the guild's boat is shared by the friends on it. A group renting a boat or a wagon for itself pays as a group; he said that is for another game that isn't made yet, so it has no price and nothing in `content/travel.json` or the planner uses it. The planner's Private Wagon and Private Boat keep their price (Q3).
+- The guild's boat has the bunk and the crew's protection he gave a shared boat. The security of adventurers and guards, which greatly reduces the danger, is the Private Boat's.
+- How often a paid escort still fails is a rule of the game, so it isn't here.
+
 **Applied** (*Economy.md › Travel › Ways to Travel*)
 ```
 * The Half-Cruro guild gives discounted private rides by boat to and from Cruro, to Sanbi and Tastyleaf, but only to those with a good reputation with the guild. (See World Lore Q&A › Travel, T11.)
-* A ride on the Half-Cruro guild's boat costs its friends 8 Pearls a circle, and its closest friends 5. (See World Lore Q&A › Travel, T11.)
+* A ride on the Half-Cruro guild's boat costs each traveller 8 Pearls a circle as a friend of the guild, or 5 as one of its closest friends. (See World Lore Q&A › Travel, T11.)
+* A group of travellers can also rent a boat or a wagon for themselves, and then the group pays, not each traveller. (See World Lore Q&A › Travel, T11.)
+* The Half-Cruro guild's boat has a bunk and the crew's protection. It ties up at Old Wharf in Sanbi and at the Half-Cruro Guest Hut in Cruro. (See World Lore Q&A › Travel, T11.)
+* A Private Boat comes with security, such as adventurers and guards, which greatly reduces the danger. (See World Lore Q&A › Travel, T11.)
 ```
 
 *Kingdoms.md › Sanbi › Guilds › Half-Cruros* has a line that says the same. The numbers are in `content/travel.json` › `guild_rides`. The planner on the website doesn't offer the ride: it can't know who is a friend of the guild.
+
+---
+
+## T12. Shared travel avoids Hifuna
+
+**Deovandski's words** (2026-12-26, word for word, his answer to Q15; he dictates)
+> Should share travel from Forway guards to Tastyleaf avoid Hifuna? Yes. Only people going there are adventurers and people getting banned. Or Forway guards.
+
+**What it means for a trip:** the Shared Wagon and the Shared Boat don't go through Hifuna on the way to somewhere else. From Forway to Tastyleaf they go by Sanbi and the ocean, 31 circles in the planner. A walker crosses the water on the Shared Boat (T3), so walking goes the same way. A Private Wagon or Boat, or one's own Egua, may still go through Hifuna. "People getting banned" are the criminals exiled to Hifuna (*Laws and Treaties.md*).
+
+**Applied** (*Economy.md › Travel › Ways to Travel*)
+```
+* Shared travel from Forway to Tastyleaf avoids Hifuna. The only people going there are adventurers, people getting banned and Forway guards. (See World Lore Q&A › Travel, T12.)
+```
+
+`content/travel.json` › `shared_avoids` holds the place, and `/data/travel.json` marks its roads. A trip that starts or ends in Hifuna is as before, until Q18 is answered.
 
 ---
 
@@ -357,9 +383,27 @@ So each of Q1 to Q11 is answered as suggested. Where the suggestion offered a ch
 
 **Q15. Forway to Tastyleaf.** The planner takes the fewest days. With the Shared Boat off the Cruro swamps, that is now the road by Flatland and Hifuna (24 circles), and by Sanbi and the ocean it is 31. Does the Shared Wagon run through Hifuna? *Suggested: no, Hifuna is too dangerous, so shared travel to Tastyleaf always goes by Sanbi and the ocean. Until he answers, the planner still takes the fewest days.*
 
+**Answered** (2026-12-26): yes, it avoids Hifuna. His words are in T12.
+
 **Q16. The Half-Cruro boat's price.** 8 pearls a circle, or 5 for the closest friends (T11): does each traveller pay it, or the party once? *Suggested: each traveller, like a seat on any other boat. A Private Boat for one traveller is 16 pearls a circle, so a friend pays half, and the closest friends pay what a Shared Boat's seat costs (5).*
+
+**Answered** (2026-12-26, word for word)
+> Each traveler... unless we're talking about a group of travelers renting a boat or a wagon for themselves...  This feature is more for another game that we have not yet made. If it's a shared boat, yes.
+
+Applied in T11.
 
 **Q17. The Half-Cruro boat.** Three things the Sinoi the Fisherman project suggested, for him to rule on:
 - Does the boat have a bunk every night and the crew's protection, as a Private Boat does? *Suggested: yes, as that project's proposal page said, though it wasn't one of his picks. `content/travel.json` has the bunk, marked "proposed".*
 - Does it tie up at Sanbi's Old Wharf and at the Half-Cruro Guest Hut in Cruro? *Suggested: yes. Old Wharf is "used chiefly by smaller boats", and the guild keeps the Guest Hut.*
 - City.md names a "Sanbi/Tastyleaf Half-Cruro guild", but the map has no place for it in Tastyleaf. Does it have a house or a landing there, and where? *No suggestion: the place is his to pick.*
+
+**Answered** (2026-12-26, word for word, one answer to each)
+> If it's a shared boat, then yes. Except private boat comes with security with adventures/guards etc which greatly reduce danger.
+
+> Sure
+
+> If there's docks written in the lore, then add it near the docks, towards Cruros
+
+The lore has them: *City.md › Tastyleaf › Tastyleaf Docking (#5)*, "The main way people get in and out of Tastyleaf". Applied in T11, and the house in *World Map*, M36.
+
+**Q18. Shared travel to Hifuna itself.** T12 keeps shared travel from going through Hifuna. Does a Shared Wagon or Shared Boat go to Hifuna at all, for someone whose trip ends there? *Suggested: no, since only adventurers, people getting banned and Forway guards go there. Until he answers, the planner still offers it.*

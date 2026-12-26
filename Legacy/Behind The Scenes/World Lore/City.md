@@ -1175,7 +1175,11 @@
 
   * ### **North Ground (\#4)**
 
-    * See Above  
+    * See Above
+
+  * ### **Half-Cruros**
+
+    * The Half-Cruro guild's house in Tastyleaf, near the docks, on the side towards Cruro. (See World Lore Q&A › World Map, M36.)  
 * **Economy**  
   * Revolves around the Tastyleaf Tree in the fall. Major shipments come in/out during that period.  
     * For the rest of the year, it trades with Cruro and is an adventurer town for adventurers working in the area.  
