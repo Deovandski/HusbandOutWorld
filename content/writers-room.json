@@ -1,0 +1,437 @@
+{
+ "_about": [
+  "The Writers' Room (/writers-room/): one page for writers, approved by Deovandski on 2026-12-26. Built by tools/writers_room.py.",
+  "Nothing in this file is part of the lore. It holds old versions of the world that aren't true anymore, so nothing else may read it.",
+  "Every \"raw\" text is Deovandski's own notes, word for word, typos included (his ruling: \"Keep every word\"). Never edit, fix or shorten one.",
+  "A block is [\"h\", heading], [\"p\", paragraph], [\"turn\", label, what to do] or [\"quote\", words, where they're from].",
+  "\"count\" › \"rows\" are the graph's measured backups: [date, notes words, notes lines, novels words, novels lines], null where a backup had no complete copy. They never change. The build counts one more row, today's, from Legacy.",
+  "The pictures' alt text is in content/alt-text.json."
+ ],
+ "title": "The Writers' Room",
+ "desc": "Old versions of the world of #HusbandOutWorld and a short worldbuilding course, for writers and people looking for inspiration. Nothing in it is part of the lore.",
+ "gate": "The Writers' Room is for writers and people looking for inspiration. It shows old versions of the world, and nothing in it is part of the lore.",
+ "banner": ["Before you come in:", "this page is really only meant for writers, people looking for inspiration, and anyone with nothing else to do who wants to go down a rabbit hole. Nothing in here is part of the lore."],
+ "intro": "This is where the old versions of my world live, along with what I learned from making it. Take whatever helps you make your own. Where you see the switch, you can flip between a short version and my raw notes.",
+ "jump": {
+  "dream": "The dream",
+  "map": "The map",
+  "versions": "Alternative versions",
+  "count": "How much there is",
+  "mind": "A rich mind",
+  "course": "Worldbuilding 101"
+ },
+ "switch": {
+  "label": "Which version to read",
+  "short": "Short version",
+  "raw": "Raw notes"
+ },
+ "dream": {
+  "title": "The dream that started it",
+  "note": "A note on the date: for the longest time, I thought I had this dream on October 15, 2019. I only just figured out that it was August 15.",
+  "short": [
+   ["h", "Chapter 1: Swept away"],
+   ["p", "A high school student is lying on his desk in the middle of class, wondering what to do with his life. Maybe he could become a pilot. Then he is summoned to another world."],
+   ["p", "The royal family brought him there to bring new blood into their line, without letting other royal families interfere. It cost the lives of the royal grandparents. He is told to explore this world with a royal girl who smells of cinnamon, and the court magician hands them a small bag of gold for the road."],
+   ["h", "Chapter 2: On the road"],
+   ["p", "She explains the calendar: a month has 39 days, and a year has nine months. He comes up with a flying machine that three magicians steer together, so that people can travel without spending much mana."],
+   ["p", "At a shrine, she lets him become a small bird for a moment, and he sees his grieving parents through a window. When his mother tries to open the door to come closer, the bird disappears. The spell leaves the girl exhausted, and he stays by her side until she wakes up."],
+   ["p", "Then she is called to court, suspected of treason. While he waits, he makes her a cinnamon hairpin."],
+   ["h", "Chapter 3: The execution"],
+   ["p", "He is forced to listen to her execution from the next room. He tells the court that he loved her and that he cares about this world, because \"home is where you are most comfortable\". The king calls him an accomplice, and he is led out blindfolded to die."],
+   ["p", "Someone hugs him from behind, and he smells cinnamon. It was all a test for her father. The hall is dressed for a wedding, and his parents are watching it through a magical floating glass."]
+  ],
+  "raw_note": "Word for word, typos included. One scene describes an execution.",
+  "raw": [
+   ["h", "Isekai Story. Name Unknow"],
+   ["h", "Chapter 1"],
+   ["h", "High School student gets swept away"],
+   ["p", "Occurred in the middle of the class while lying down on his desk."],
+   ["p", "He was thinking about life, and what plans to do with it. Maybe become a pilot to travel the skies and look cool."],
+   ["h", "Summoned into another world"],
+   ["p", "Summon happened by royal class who wants to prevent pure blood problems while also not having other royal blood so that there is no interference from other families."],
+   ["p", "It required the sacrifice of the grandparents of the royal family in exchange for a young soul of another universe."],
+   ["h", "Life Purposes"],
+   ["p", "High School student is told to get familiar explore the world with a royal girl."],
+   ["p", "He immediately notices her Cinnamon perfume, and how unique it is. She says it is her favorite smells, and that he better like. She then sprays him with some."],
+   ["p", "As they walk out of the castle, the court magician hands them a small bag of gold and tell them to have fun."],
+   ["h", "Chapter 2"],
+   ["p", "???"],
+   ["p", "Something about what happens immediately after leaving the castle???"],
+   ["p", "New Friends???"],
+   ["p", "Required for some “cockblocking” to occur until the end of chapter."],
+   ["p", "Something about learning calendar, and he asks why it is 39 days each month. Royal Girl explains it is how long the mukon goes around an orbit, and that 9 months is how long it takes to go around the sanon."],
+   ["h", "Taking Flight"],
+   ["p", "Something about creating a construct device powered by magic to travel. Selling the idea way and training magicians to gain money and allow magicians to travel with tons of people without using up so much mana."],
+   ["p", "Usage of moving object magic to make flight possible. It would explain the necessity of three magicians to control the plane."],
+   ["h", "Contacting Parents"],
+   ["p", "Contact can be made by impersonating a small bird in a shrine. High School student does so which then he sees grieving parents out of the window. Doggo starts to look at the bird, then parents as well. When Mother tries to open the living room door to get close to the bird, it suddenly disappears. Back at the Shrine, Royal Girl is completely spent from performing such intensive magic. She falls over, then student rushes to her aid with mana potions, and staying by her side until she wakes up a few minutes later. Then he apologizes and thank her for letting him see them."],
+   ["h", "Suspected Treason"],
+   ["p", "High School student does not consider much out of it since he is a foreigner at heart and does not understand the gravity of the situation. The story does not take it to seriously here either."],
+   ["p", "Royal Girl is suddenly summoned into Royal Court for suspected treason. High School Student is told to come 3 days later."],
+   ["p", "He cannot enter the royal court, so he visits the Campinas grounds to remember the good times he spent with her while also going to craft a cinnamon hairpin for her in hopes this will all boil over and simply be a misunderstanding."],
+   ["p", "Royal Court Magician appears and asks how he is and how he is doing. He says he wants to go back travelling with Royal Girl, followed by showing him the cinnamon Hairpin. The Magician says he can deliver the present on his behalf, but the student states that he wants to be the one handing it as this is a special present."],
+   ["p", "??? Friends made on Chapter beginning of chapter two comes back after hearing the news, student wants to take action, but friend talks him out of it to prevent bloodshed and to involve even more people in the situation as war can be a possibility if there are that many people involved in the “plot”"],
+   ["h", "Chapter 3"],
+   ["h", "The Execution"],
+   ["p", "Upon appearing into the court, it is revealed that she is going to be executed for treason. For being out of this world, High School student must not interfere, or he will be made an accomplish."],
+   ["p", "High School Student is sitting on a room on the side with a small wall (that does not go all the way up so that sounds go through he cannot see it) separating where he is from the main hall."],
+   ["p", "The execution begins where he can hear the screams followed by the hacksaw cutting one of the legs, the sound of it makes the high school student loose and start crying loudly."],
+   ["p", "It is at this point the court magician steps in and asks why the high school student is crying, and why he even should when he is out of this world."],
+   ["p", "High School student, still lying down on his desk crying and trying to talk, conveys his love for the royal girl, and that he does care for this world as “home is where you are most comfortable”."],
+   ["p", "The King now summons the High School student, he begs to not see the gruesome scene as he wants his last memory of her to be her pretty smile."],
+   ["p", "The King grants his wishes, but he still declares him an accomplice."],
+   ["p", "With a blindfold on, he is brought into the main hall and sat next to the foot of the king while getting his head ready to be chopped off. He asks if you have anything to say to the people, and the high school student replies with “not much I can say as my will to keep on living has been destroyed today, so my final request is to bring back my body to my parents while telling them that I had a fruitful live during the time I spent here.”"],
+   ["p", "It is at this point that he is hugged from behind followed by a scent of cinnamon and the words “I’m sorry, but I had to prove to my father that you were the one.” She removes the blindfold and hugs him."],
+   ["p", "High School student looks around and see that the court room is filled with people and what appears to be a weeding celebration. He then realizes that the Court Magician was the one creating mind altering spells to control his sense and create this situation while everyone watched his reaction."],
+   ["p", "High School student is taken to his room to change clothes for the weeding, he goes into the balcony for a bit to process what just happened, then royal girl shows up and hugs him again."],
+   ["p", "He eyes gets watery, then he tells her that he does not want to lose her again as she is the one that brought a real meaning to his life. They kiss, then suddenly a clamor is heard downstairs. It is at this point that the Court Magician appears on a magical floating screen and apologizes for the intrusion, but he had to let the people see that moment. High School Student nods and hugs Royal Girl again."],
+   ["p", "They proceed to walk out of the balcony, which is then we are shown that his parent is also viewing the ceremony through a magical floating glass."],
+   ["p", "Fin."]
+  ]
+ },
+ "map": {
+  "title": "How the map grew",
+  "intro": "There are 67 versions. These are ten of them.",
+  "label": "Map versions",
+  "stages": [
+   {
+    "file": "map-01.jpg",
+    "title": "The first sketch",
+    "text": "Colored pencil on grid paper, turned sideways to fit."
+   },
+   {
+    "file": "map-02.jpg",
+    "title": "The second sketch",
+    "text": "Cities get circles and names. One of them is Two and a Half Points City."
+   },
+   {
+    "file": "map-03.jpg",
+    "title": "The fourth sketch",
+    "text": "Distances and populations arrive, and the crossroads in the middle is called ForWay."
+   },
+   {
+    "file": "map-04.jpg",
+    "title": "Map 01, February 2020",
+    "text": "The first painted coast. Most of the land is still empty."
+   },
+   {
+    "file": "map-05.jpg",
+    "title": "Map 08, March 2020",
+    "text": "The pink trees grow around the lakes, with a dark mountain beside them."
+   },
+   {
+    "file": "map-06.jpg",
+    "title": "Map 14.17, April 2020",
+    "text": "The dark mountain is gone again, and the first cities are painted in."
+   },
+   {
+    "file": "map-07.jpg",
+    "title": "Map 21, July 2021",
+    "text": "More than a year later, the kingdoms get name plates."
+   },
+   {
+    "file": "map-08.jpg",
+    "title": "Map 35, August 2021",
+    "text": "Halfway through a change: white paint over the desert and a red line for a new road."
+   },
+   {
+    "file": "map-09.jpg",
+    "title": "Map 50, August 2021",
+    "text": "The desert is rebuilt, with small towers across the sand."
+   },
+   {
+    "file": "map-10.jpg",
+    "title": "Map 65, September 2021",
+    "text": "Almost the map you see today."
+   }
+  ]
+ },
+ "versions": {
+  "title": "Alternative versions",
+  "intro": "All of this was once true in my notes, and isn't anymore.",
+  "label": "Alternative versions",
+  "raw_note": "Word for word, typos included.",
+  "list": [
+   {
+    "title": "The Life Breather",
+    "short": [
+     ["What it was", "June to October 2020", "A traveller from another world crash-lands, creates every ancient species, and is killed by them."],
+     ["What survived", "In today's version", "The meteors that cut off the north. A spell cast at the moon. Flingas watching the south."],
+     [
+      "What it is now",
+      "Since December 2020",
+      "The Finaies came first, and the other ancient races grew out of them. The meteors are theirs now, and the moon spell belongs to the Buhraies."
+     ]
+    ],
+    "raw": {
+     "from": "August 28, 2020, World Timeline",
+     "lines": [
+      "He landed in an alternate version of the Earth (above the Hashland region.)",
+      "He began to find ways to harness it and create a way to breathe life into flesh and mud.",
+      "Some of the ancient species became disorganized and violent against each other, so the Life Breather conceptualized a change of the moon to burn any of his children who dared to raise a sword against each other.",
+      "When the Life Breather casted the spell, a group of assassins ambushed and killed him right after casting it knowing it was the only time he would be vulnerable."
+     ]
+    }
+   },
+   {
+    "title": "The ancient species",
+    "short": [
+     [
+      "What it was",
+      "August to October 2020",
+      "Elves, vampires, dryads, halflings and a Lord Orc in the south. Wyverns, nymphs, fairies, centaurs and mermaids in the north."
+     ],
+     ["What survived", "In today's version", "One line about the Lord Orcs, \"greatly focused on battling and hunting\", describes the Lishies today."],
+     ["What it is now", "Since December 2020", "Finaies, Fuhraies, Lishies and Buhraies."]
+    ],
+    "raw": {
+     "from": "August 28, 2020, Races",
+     "lines": [
+      "--Dryads (L.A.S.)--",
+      "Emotionally charged people. Somewhat childish.",
+      "--Halflings (L.A.S.)--",
+      "Type of people that like to live on their own without outside disturbances.",
+      "--Lord Orc (L.A.S.)--",
+      "They were greatly focused on battling and hunting.",
+      "--Vampires (L.A.S.)--",
+      "They lived in a society of appearances, and very close to the harpies."
+     ]
+    }
+   },
+   {
+    "title": "Darfaries A, B and C",
+    "short": [
+     ["What it was", "January to October 2020", "Three types of one race. Type B could soften a fall, and type C could fly."],
+     ["What survived", "In today's version", "The Goodbye Cliff in Gandew, where the other two get thrown off."],
+     ["What it is now", "Since December 2020", "Darfaries, Wozefaries who glide, and Sorefaries who fly."]
+    ],
+    "raw": {
+     "from": "January 19, 2020, Races",
+     "lines": ["The entire species show the markings of controlled flight through these magic specialized organ in format of veins throughout the upper body. However, Only type C can achieve flight due to their minimal body weight. Type B can dampen their fall like a chicken."]
+    }
+   },
+   {
+    "title": "Magic",
+    "short": [
+     ["What it was", "January 2020 to January 2021", "Spells cast by magicians, with a court mage in each kingdom."],
+     ["What survived", "In today's version", "The tiers, and tasting spent soul energy on the fingers."],
+     ["What it is now", "In the lore today", "Soul energy, used through interfaces. The court mages are court scientists."]
+    ],
+    "raw": {
+     "from": "January 19, 2020, Magic",
+     "lines": [
+      "Soul energy is recharged through emotions: Be it anger, happiness, sadness.",
+      "To release the magic, expand your fingers in the direction of the target.",
+      "Speed of the released magic is depending on how quickly can the caster punch with their arm and how precise can they release their clenched fingers so that the highest almont of inertial is transferred."
+     ]
+    }
+   },
+   {
+    "title": "Volume titles",
+    "short": [
+     ["What it was", "2020", "Volume 1 was The Banned Spell. Volume 2 was Value Of A Promise."],
+     ["What survived", "In today's version", "The books themselves, in the same order."],
+     ["What it is now", "On the covers", "Failed Experiment and Lab Soreno."]
+    ],
+    "raw": {
+     "from": "August and October 2020, first lines of the drafts",
+     "lines": ["Vol 1 - The Banned Spell (Alpha version)", "Vol 2 - Value Of A promise (Alpha version)"]
+    }
+   }
+  ]
+ },
+ "count": {
+  "title": "How much there is in this world",
+  "intro": "I keep dated backups, so both the world notes and the novels can be measured from January 2020 to today.",
+  "words_all": "words in all",
+  "lines_all": "lines in all",
+  "words": "words",
+  "lines": "lines",
+  "notes": "World notes",
+  "novels": "Novels, volumes 1 to {n}",
+  "unit_label": "What the graph counts",
+  "units": ["Words", "Lines"],
+  "chart_label": "Words and lines in the world notes and in the novels, from January 2020 to today. The same numbers are in the table below.",
+  "table": "See the numbers as a table",
+  "heads": ["Date", "Notes, words", "Notes, lines", "Novels, words", "Novels, lines"],
+  "table_note": "A line is a paragraph, a list item or a table cell. Drafts are counted with their planning notes. A blank means that backup had no complete copy of the novels.",
+  "rows": [
+   ["2020-01-19", 17135, 3742, null, null],
+   ["2020-03-01", 22636, 4452, null, null],
+   ["2020-05-25", 25971, 4748, 15527, 653],
+   ["2020-06-10", 28625, 4907, 323, 67],
+   ["2020-08-28", 36978, 6662, 29547, 1107],
+   ["2020-10-10", 40294, 7473, 53225, 1839],
+   ["2020-12-03", 53846, 9754, 53907, 1801],
+   ["2020-12-25", 63630, 11121, 54034, 1811],
+   ["2021-01-16", 64612, 11173, 2090, 235],
+   ["2021-03-21", 65569, 11264, 1997, 279],
+   ["2021-04-05", 65569, 11264, 1997, 279],
+   ["2021-05-15", 59899, 9937, null, null],
+   ["2021-06-20", 60088, 9991, 1568, 240],
+   ["2021-07-18", 60062, 9968, 1568, 240],
+   ["2021-08-05", 60866, 10301, 1568, 240],
+   ["2021-09-05", 61033, 10314, 6198, 346],
+   ["2021-09-26", 63103, 10497, 11829, 489],
+   ["2021-10-16", 63158, 10506, 16811, 614],
+   ["2021-11-21", 63196, 10515, 35032, 1042],
+   ["2022-02-06", 63792, 10574, 46639, 1218],
+   ["2022-06-16", 64517, 10598, 52569, 1312],
+   ["2022-08-28", 64609, 10603, 59432, 1665],
+   ["2022-11-06", 65119, 10653, 83244, 2023],
+   ["2022-12-17", 66115, 10777, 95096, 2201],
+   ["2023-01-29", 66666, 10816, 110111, 2385],
+   ["2023-03-05", 73212, 11318, 110069, 2373],
+   ["2023-04-02", 83323, 11748, 110032, 2374],
+   ["2023-07-10", 84727, 11836, 115270, 2446],
+   ["2023-11-23", 92020, 12009, 118180, 2566],
+   ["2024-01-11", 92399, 12029, 118291, 2571],
+   ["2024-03-25", 95906, 12206, 115605, 2442],
+   ["2024-06-01", 95970, 12211, 115605, 2442],
+   ["2024-07-27", 96509, 12224, 115618, 2444],
+   ["2024-09-07", 96608, 12227, 115618, 2444],
+   ["2025-01-11", 100097, 12485, 116088, 2456],
+   ["2025-03-01", 101323, 12625, 128912, 2667],
+   ["2025-04-04", 102763, 12706, 135882, 2771],
+   ["2025-07-06", 102948, 12735, 142619, 2886],
+   ["2025-08-20", 102899, 12731, 142659, 2889],
+   ["2026-06-16", 103475, 12767, null, null],
+   ["2026-12-25", 146258, 15558, 148787, 2926]
+  ],
+  "marks": [
+   ["2020-06-10", 1, 1],
+   ["2021-01-16", 1, 2],
+   ["2022-06-16", 1, 3],
+   ["2026-12-25", 0, 4]
+  ],
+  "key": [
+   "June 2020: the first draft of volume 1 is thrown out.",
+   "January 2021: the second draft goes too, all 48,000 words of it.",
+   "June 2022: volume 1 comes out.",
+   "Late 2026: the notes move to this website, and the gaps get filled in with Claude's help."
+  ],
+  "finds": [
+   ["There is a hidden second set of books.", "For every word in the novels, there is about one word of notes that explains the world behind it."],
+   ["Volume 1 was written three times.", "The first try had 15,500 words and the second had 48,000. Almost no sentence from either one made it into the next."],
+   ["Half of the notes were thrown out too.", "The backups hold 7,911 different lines of five words or more. By June 2026, 3,846 of them were left."],
+   ["One rewrite made the world stick.", "Late in 2020, the deep history was replaced. Only a third of the notes from before it survive, against two thirds of the notes from after it."],
+   ["It started with rules and ended with people.", "In January 2020 the longest document was Magic. Today it is Characters."],
+   ["The map came in two bursts.", "It was painted from February to April 2020. Then versions 21 to 65 were made in under ten weeks, in the summer of 2021."]
+  ],
+  "left": {
+   "title": "How much of each backup was still there in June 2026",
+   "rows": [
+    ["January 2020", 13],
+    ["June 2020", 27],
+    ["October 2020", 34],
+    ["December 3, 2020", 69],
+    ["May 2021", 83],
+    ["June 2022", 88],
+    ["April 2023", 93]
+   ],
+   "note": "This counts lines of world notes that are still exactly the same, so a line that was only reworded counts as gone."
+  }
+ },
+ "mind": {
+  "title": "A rich world needs a rich mind",
+  "columns": [
+   [
+    ["p", "To build a rich world, you have to have a rich mind. So absorb everything: every genre, and every kind of media. Read, watch, play and listen to things you would never pick for yourself."],
+    ["p", "That includes things you don't like. Push through even the ones you hate, because that's how you learn exactly what you like and what you don't."],
+    ["p", "And travel, as far as you can. It's amazing for the soul, it changes your perspective, and it breaks mental models you didn't know you had. All of that ends up in your world."],
+    ["turn", "Your turn, this week:", "finish one thing from a genre you can't stand. Write down three things you hated and one thing you'd steal."],
+    [
+     "turn",
+     "Your turn, this month:",
+     "go somewhere you've never been, even if it's only across town. Find one thing people do differently there, and put it in your world."
+    ]
+   ],
+   [
+    ["h", "Why I was so pissed in volume 2"],
+    ["p", "I love anime, and that's why it got to me. So many isekai stories are the same goddamn thing as one another that I proposed a new category for them:"],
+    [
+     "quote",
+     "\"I mean, why not go ahead and create an asekai (同世界) category for all these anime akin to samey-tasting junk food?\"",
+     "Volume 2 afterword, 2023. Isekai means \"different world\". Asekai is my word for \"same world\"."
+    ],
+    ["p", "The people writing them could do so much more if they traveled and looked further than each other's work. It bugged me for so long that I eventually exploded and created my own thing."],
+    ["p", "The West does it too, Hollywood included. That's partly why I don't even watch Marvel anymore. Doomsday was so boring that I fell asleep in the middle of it, in the theater. When I woke up, it felt like I hadn't missed anything."]
+   ]
+  ]
+ },
+ "course": {
+  "title": "Worldbuilding 101",
+  "intro": "This is a short course for people who have the ideas and don't know where to start. Each lesson comes from something that happened in my notes, and ends with something small for you to make.",
+  "turn": "Your turn:",
+  "lessons": [
+   {
+    "title": "Write it down badly",
+    "time": "20 minutes",
+    "text": "The title line of the dream notes says \"Name Unknow\", and ??? shows up four times. They were still enough to start a world.",
+    "turn": "Write everything you have in one go. Where you don't know something, type ??? and keep going."
+   },
+   {
+    "title": "Make folders before chapters",
+    "time": "30 minutes",
+    "text": "The first backup, from January 2020, already had 16 documents: characters, kingdoms, food, money, magic, professions and more.",
+    "turn": "Make six files: people, places, food, money, powers, history. Put one true sentence in each."
+   },
+   {
+    "title": "Draw an ugly map",
+    "time": "30 minutes",
+    "text": "The first map is colored pencil on grid paper. The painted one came later, and it took 67 versions.",
+    "turn": "Put five places on one sheet of paper. Write how many days it takes to walk between them."
+   },
+   {
+    "title": "Borrow, then make it yours",
+    "time": "1 hour",
+    "text": "In 2020 this world had elves, vampires and dryads. All of them were replaced by races you won't find anywhere else.",
+    "turn": "List everything you borrowed. Next to each, write the job it does in your story. Keep the job and change the rest."
+   },
+   {
+    "title": "Follow one rule all the way",
+    "time": "1 hour",
+    "text": "Magic turned into soul energy. Then the court mages had to become court scientists, and the spells became interfaces.",
+    "turn": "Pick one rule of your world. Write three things it changes: a job, a meal and a crime."
+   },
+   {
+    "title": "Throw things out, but keep a copy",
+    "time": "10 minutes",
+    "text": "I threw out a 48,000-word draft of volume 1 and started again from an empty page. Dated backups made that safe, and they are the reason this page can exist.",
+    "turn": "Copy your whole folder and put today's date in its name. Now you can cut anything."
+   },
+   {
+    "title": "Get someone else to see it",
+    "time": "1 evening",
+    "text": "I got stuck because I couldn't picture Magi. A drawing contest led me to Mitsukiven, who brought her and many others to life. Later, around thirty beta readers read the first book.",
+    "turn": "Describe one character to a friend in five sentences. Ask what they see, and write down what surprised you."
+   },
+   {
+    "title": "Finish one book",
+    "time": "As long as it takes",
+    "text": "The first volume came out in June 2022, almost three years after the dream. The world notes kept growing after that, so waiting for them to be done would have meant never publishing.",
+    "turn": "Write down the last scene of your first story. Anything that doesn't lead there can wait for the next one."
+   }
+  ],
+  "sheet": {
+   "title": "Your first hour",
+   "intro": "Copy this sheet into any notes app and fill it in. Leave ??? wherever you're stuck.",
+   "lines": [
+    "MY WORLD, VERSION 1",
+    "Date:",
+    "",
+    "The idea in one sentence:",
+    "Who it happens to, and what they want:",
+    "Five places, and how far apart they are:",
+    "What people eat, and what it costs:",
+    "One thing that is possible here and not in our world:",
+    "What that one thing changes about daily life:",
+    "What I borrowed, and what I will change about it:",
+    "The last scene:"
+   ],
+   "copy": "Copy the sheet",
+   "copied": "Copied",
+   "failed": "Select it and copy"
+  }
+ }
+}

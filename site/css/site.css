@@ -83,6 +83,10 @@ h3 { font-size: 1.22em; }
 .mainnav { flex: 1 1 0; min-width: 0;
            --nav-text: var(--ink); --nav-muted: var(--ink2); --nav-current: var(--bg2); --nav-hover: var(--bg2);
            --nav-accent: var(--accent); --nav-on-accent: var(--bg); --nav-surface: var(--card); --nav-line: var(--line); }
+/* The Writers' Room: a Behind The Scenes page whose link shows in Public too, so it wears that colour in both */
+.mainnav.navmenu a[data-ask-bts] { color: var(--bts); }
+.mainnav.navmenu a[data-ask-bts]:is(:hover, [aria-current="page"]) { background: var(--bts-bg); }
+.page-writers-room .mainnav .navmenu__drop:not([open]) summary { color: var(--bts); }
 .controls { flex: none; margin-left: auto; display: flex; align-items: center; gap: .6rem; }
 .searchbox input { width: 9.5rem; padding: .4rem .7rem; border-radius: 999px; border: 1px solid var(--line); background: var(--bg2); color: var(--ink); font: inherit; }
 .settings-btn { display: inline-grid; place-items: center; padding: 0; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1px solid var(--line); background: var(--bg2); color: var(--ink); cursor: pointer; }
@@ -103,7 +107,7 @@ html[data-mode="bts"] .mode-switch .knob::after { transform: translateX(16px); }
 html[data-mode="public"] .layer.bts { display: none !important; }
 html[data-mode="public"] .castle-mood[data-layer="bts"] { display: none !important; }   /* Today's Bahyum-meter is Behind The Scenes lore (#464) */
 html[data-mode="bts"] .layer.public-only { display: none !important; }
-.layer.bts:not(.entry):not(h2):not(li):not(ul):not(.topic-card):not(.mode-banner):not(.toc) {
+.layer.bts:not(.entry):not(h2):not(li):not(ul):not(.topic-card):not(.mode-banner):not(.toc):not(.room) {
   border-left: 3px solid var(--red); background: var(--bts-bg); padding: .6rem 1rem; border-radius: 0 var(--radius) var(--radius) 0; margin: .8rem 0;
 }
 .bts-label { font: 700 .67em var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--bts); margin: 0 0 .4rem; }
@@ -275,6 +279,7 @@ dialog .btn { font-size: 15px; }
 dialog { border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink); max-width: 28rem; padding: 1.4rem 1.6rem; font-family: var(--sans); }
 dialog::backdrop { background: rgba(5, 8, 9, .65); backdrop-filter: blur(3px); }
 dialog h2 { margin-top: 0; font-family: var(--serif); }
+dialog [hidden] { display: none; }
 #spoiler-dialog h2 { color: var(--bts); }
 .dialog-actions { display: flex; gap: .6rem; justify-content: flex-end; margin-top: 1.2rem; flex-wrap: wrap; }
 .setting { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid var(--line); }
@@ -417,7 +422,7 @@ html[dir="rtl"] .content ul, html[dir="rtl"] .content ol, html[dir="rtl"] .searc
 html[dir="rtl"] .content blockquote { border-left: 0; border-right: 3px solid var(--violet); padding-left: 0; padding-right: 1rem; margin-right: 0; }
 html[dir="rtl"] .support-note { border-left: 0; border-right: 3px solid var(--tan); border-radius: 10px 0 0 10px; }
 html[dir="rtl"] .hero .support-note { text-align: right; }
-html[dir="rtl"] .layer.bts:not(.entry):not(h2):not(li):not(ul):not(.topic-card):not(.mode-banner):not(.toc) { border-left: 0; border-right: 3px solid var(--red); border-radius: var(--radius) 0 0 var(--radius); }
+html[dir="rtl"] .layer.bts:not(.entry):not(h2):not(li):not(ul):not(.topic-card):not(.mode-banner):not(.toc):not(.room) { border-left: 0; border-right: 3px solid var(--red); border-radius: var(--radius) 0 0 var(--radius); }
 html[dir="rtl"] .mode-switch .knob::after { left: auto; right: 2px; }
 html[dir="rtl"][data-mode="bts"] .mode-switch .knob::after { transform: translateX(-16px); }
 /* the knob is narrower on phones, so the dot travels less (same steps as the left-to-right rules above) */

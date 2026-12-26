@@ -23,23 +23,33 @@
     if (sw) sw.setAttribute('aria-checked', mode === 'bts' ? 'true' : 'false');
     document.dispatchEvent(new CustomEvent('modechange'));
   }
-  function askBts() {
+  // askBts('room', href): the same question with The Writers' Room's own line and button; yes also opens href, if any
+  var goTo = '';
+  function yes() { setMode('bts'); if (goTo) location.href = goTo; }
+  function askBts(about, href) {
+    goTo = href || '';
     if (!dialog || typeof dialog.showModal !== 'function') {
-      if (window.confirm('Ready for spoilers? Behind The Scenes shows the author\'s full notes.')) setMode('bts');
+      if (window.confirm('Ready for spoilers? Behind The Scenes shows the author\'s full notes.')) yes();
       return;
     }
+    dialog.querySelectorAll('[data-ask]').forEach(function (el) { el.hidden = el.dataset.ask !== (about || 'mode'); });
     dialog.returnValue = '';
     dialog.showModal();
   }
-  if (dialog) dialog.addEventListener('close', function () { if (dialog.returnValue === 'ok') setMode('bts'); });
+  if (dialog) dialog.addEventListener('close', function () { if (dialog.returnValue === 'ok') yes(); });
   if (sw) {
     sw.setAttribute('aria-checked', root.dataset.mode === 'bts' ? 'true' : 'false');
     sw.addEventListener('click', function () { root.dataset.mode === 'bts' ? setMode('public') : askBts(); });
   }
   document.addEventListener('click', function (e) {
     var t = e.target.closest('[data-go-bts]');
-    if (t) { e.preventDefault(); askBts(); }
+    if (t) { e.preventDefault(); askBts(t.dataset.goBts); }
+    // The Writers' Room's link in the header shows in Public too, and asks before it switches. Opened in a new tab
+    // instead (Ctrl, middle button), the page asks by itself, below.
+    var door = e.target.closest('a[data-ask-bts]');
+    if (door && root.dataset.mode !== 'bts' && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) { e.preventDefault(); askBts('room', door.href); }
   });
+  if (document.querySelector('[data-ask-on-open]') && root.dataset.mode !== 'bts') askBts('room');
   // a link ending in ?mode=bts (e.g. from the Blog) opens its page and offers Behind The Scenes
   if (/(^|[?&])mode=bts(&|$)/.test(location.search.slice(1)) && root.dataset.mode !== 'bts') {
     try { history.replaceState(null, '', location.pathname + location.hash); } catch (e) { /* old browsers */ }
