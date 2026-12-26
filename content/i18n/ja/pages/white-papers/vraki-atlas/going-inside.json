@@ -1,0 +1,166 @@
+{
+ "0d8513614612": {
+  "en": "citizens",
+  "t": "市民"
+ },
+ "148ba2d23619": {
+  "en": "Nobody",
+  "t": "誰も通れない"
+ },
+ "1956ec7fa206": {
+  "en": "<strong>Sanbi Castle</strong> follows Deovandski's own floor plans. Its rooms were laid out together with Sinoi the Fisherman, the first game that needed them.",
+  "t": "<strong>サンビ城</strong>はDeovandski自身の間取り図に従っています。部屋の配置は、それを最初に必要としたゲーム、Sinoi the Fishermanと一緒に決めました。"
+ },
+ "1cebfe741052": {
+  "en": "An embassy in pixel art, cut open to show its seven floors: the hall with its desks at the bottom, libraries and offices above it, Wingas near the top, and one stairwell up the middle.",
+  "t": "7つの階が見えるように断面にした、ドット絵の大使館。いちばん下にカウンターの並ぶ広間、その上に図書室と執務室、上のほうにウィンガ、そして中央を1本の階段が通っている。"
+ },
+ "222b3e11200d": {
+  "en": "danger",
+  "t": "危険"
+ },
+ "37b366de348a": {
+  "en": "Whoever has a Forway badge",
+  "t": "フォーウェイの身分証を持つ人"
+ },
+ "3cad1f8ec031": {
+  "en": "Two views are joined by a door. A door has a spot in each view and an id that never changes. A program checks two rules each time:",
+  "t": "2つのビューは扉でつながっています。扉はそれぞれのビューに位置を1つ持ち、決して変わらないIDがあります。プログラムは毎回2つのルールを確かめます。"
+ },
+ "3d8de9539caf": {
+  "en": "<strong>Sundeath</strong> has two main tunnels, not the web of them that a first draft had.",
+  "t": "<strong>サンデス</strong>にあるのは2本の主トンネルで、最初の下書きのような網の目ではありません。"
+ },
+ "3f4bd29fecf4": {
+  "en": "Every door leads to a view that exists.",
+  "t": "どの扉も、存在するビューへつながっている。"
+ },
+ "411a7b89f008": {
+  "en": "A game that doesn't know a kind of view yet leaves it out, together with the doors that lead to it. So new insides can be added before every game can show them.",
+  "t": "ある種類のビューをまだ知らないゲームは、そこへ通じる扉ごと省きます。だから、すべてのゲームが表示できるようになる前に、新しい内部を加えられます。"
+ },
+ "41c78aaf03bd": {
+  "en": "Who may pass",
+  "t": "誰が通れるか"
+ },
+ "5064ad71899d": {
+  "en": "\"We will build the pipeline to allow travel everywhere, but only certain people can go certain places\" (Deovandski, 2026-12-25).",
+  "t": "「どこへでも旅できるように仕組みを作るけど、特定の場所には特定の人しか行けない」（Deovandski、2026-12-25）"
+ },
+ "530b3d84647e": {
+  "en": "Its floors came from asking. The World Lore had a question mark for two of them, and Deovandski filled both in. Forway's own embassy is the lowest floors of its palace, so those two drawings share the code that draws a floor, and a change to one is a change to the other.",
+  "t": "階の内容は、尋ねることで決まりました。世界観ではそのうち2つに疑問符が付いていて、Deovandskiが両方を埋めました。フォーウェイの大使館は宮殿のいちばん下の階なので、その2つの絵は階を描くコードを共有していて、片方を変えればもう片方も変わります。"
+ },
+ "57e0e3b550b6": {
+  "en": "The Atlas says what is true about a door. It never says what a game does about it.",
+  "t": "Atlasは、扉について何が真実かを言います。ゲームがそれをどう扱うかは決して言いません。"
+ },
+ "61c9b2b17db7": {
+  "en": "public",
+  "t": "公開"
+ },
+ "631cd0a15f8c": {
+  "en": "People who work there",
+  "t": "そこで働く人"
+ },
+ "64ffe8c5adc3": {
+  "en": "Learning a building by drawing it",
+  "t": "描くことで建物を知る"
+ },
+ "6b9c986f1c5d": {
+  "en": "Who may go where",
+  "t": "誰がどこへ行けるか"
+ },
+ "6ccb4b7c39a6": {
+  "en": "staff",
+  "t": "職員"
+ },
+ "780b908b4994": {
+  "en": "<strong>The palace</strong> has to be three times as tall as an embassy. Its stairs go up the middle, \"like a spiral shape. But with hard corners\".",
+  "t": "<strong>宮殿</strong>は大使館の3倍の高さでなければなりません。階段は中央を上っていき、「らせんみたいな形。でも角はかっちり」しています。"
+ },
+ "7b3e7b60cae3": {
+  "en": "Each of these was wrong at first, and each was found by looking at a picture. A drawing is a good way to ask a question.",
+  "t": "どれも最初は間違っていて、どれも絵を見て見つかりました。絵は、質問をするよい方法です。"
+ },
+ "800caaa315d1": {
+  "en": "Every door has its other side, so there is always a way back.",
+  "t": "どの扉にも反対側があり、だから必ず帰り道がある。"
+ },
+ "83e6b6fbbd7b": {
+  "en": "Many towns have an embassy, and the lore says they are built alike. So there is one view that all of them share. Whoever walks out of it comes back to the town they came from. A new embassy costs one line.",
+  "t": "大使館のある町は多く、設定ではどれも同じ造りとされています。だから、すべてが共有するビューが1つあります。そこから外へ出ると、もといた町に戻ります。新しい大使館に必要なのは1行だけです。"
+ },
+ "9328842ce111": {
+  "en": "In one game a guard may turn the player away at a staff door. In another, a thief may get through it. Both are right about the door.",
+  "t": "あるゲームでは、職員用の扉で衛兵がプレイヤーを追い返すかもしれません。別のゲームでは、泥棒が通り抜けるかもしれません。扉については、どちらも正しいのです。"
+ },
+ "9b5641a96c41": {
+  "en": "Anyone",
+  "t": "誰でも"
+ },
+ "9b7a896c3bf4": {
+  "en": "Anyone who is brave enough",
+  "t": "勇気のある人なら誰でも"
+ },
+ "a1c3a796a6ec": {
+  "en": "Whoever is invited",
+  "t": "招かれた人"
+ },
+ "a1ff008cf906": {
+  "en": "People of that town",
+  "t": "その町の人々"
+ },
+ "a3818a1a6983": {
+  "en": "Doors",
+  "t": "扉"
+ },
+ "adac3846b477": {
+  "en": "badge",
+  "t": "身分証"
+ },
+ "b8f533ac0ebe": {
+  "en": "There are 30 second views. Nineteen are lighthouses, because every lighthouse on the map got one. The others are the inside of Gandew, the outside of Sundeath, an embassy, Forway's palace, and seven views of Sanbi Castle.",
+  "t": "2つ目のビューは30あります。19は灯台で、地図上のすべての灯台に1つずつ付きました。残りは、ガンデューの内部、サンデスの外側、大使館1つ、フォーウェイの宮殿、そしてサンビ城の7つのビューです。"
+ },
+ "b97e6041c777": {
+  "en": "← Towns from above",
+  "t": "← 上から見た町"
+ },
+ "c78ec793bb2d": {
+  "en": "One embassy for every town",
+  "t": "すべての町に1つの大使館"
+ },
+ "cd831f48d918": {
+  "en": "The idea came with the first mountain city: \"I think we need to actually propose two views\" (Deovandski, 2026-12-24). One from the outside, and then one from the inside. It grew from there into a stack: the world map, the town, the building, the floor, and back.",
+  "t": "この考えは、最初の山の都市と一緒に生まれました。「実際には2つのビューを提案する必要があると思う」（Deovandski、2026-12-24）。まず外から、それから中から。そこから積み重ねへと育ちました。世界地図、町、建物、階、そしてまた戻る道です。"
+ },
+ "d46d6401fe07": {
+  "en": "Going inside · #HusbandOutWorld",
+  "t": "中へ入る · #HusbandOutWorld"
+ },
+ "d7db4e88922b": {
+  "en": "<strong>Gandew</strong> has its elevators in the middle of the mountain, and stairs scattered around \"like a shopping mall\".",
+  "t": "<strong>ガンデュー</strong>では、エレベーターが山の中央にあり、階段は「ショッピングモールみたいに」あちこちに散らばっています。"
+ },
+ "e688520a1703": {
+  "en": "Places that never stay the same →",
+  "t": "決して同じままではない場所 →"
+ },
+ "e8d0636f775f": {
+  "en": "Where the desks stand on those floors is settled: \"make sure this is set in stone as to where things are at\" (Deovandski, 2026-12-26). The games open their menus at these spots, so a desk that moved would take a menu with it.",
+  "t": "それらの階のカウンターの位置は確定しています。「何がどこにあるかは絶対に動かないように決めておいて」（Deovandski、2026-12-26）。ゲームはこれらの位置でメニューを開くので、カウンターが動けばメニューも一緒に動いてしまいます。"
+ },
+ "ea88fbaa99b7": {
+  "en": "closed",
+  "t": "閉鎖"
+ },
+ "f8122851dbc0": {
+  "en": "guests",
+  "t": "客"
+ },
+ "f9a03b0de842": {
+  "en": "One place, several views",
+  "t": "1つの場所、いくつものビュー"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "2658bba75a13": {
+  "en": "proposed, 2026-12-26. The cold snaps are decided",
+  "t": "제안됨, 2026-12-26. 한파는 결정됨"
+ },
+ "2ff9c1d213be": {
+  "en": "The lore says that Sanbi's winter month, Adrian, averages 10 °C. On average days it would never snow there. Deovandski was asked to choose, and picked <strong>cold snaps</strong>: a few days go much deeper, the others are a little milder, and the month keeps its average. Sanbi gets some snow on about 12 days a year.",
+  "t": "설정에 따르면 산비의 겨울 달인 아드리안은 평균 10 °C입니다. 평균적인 날에는 거기에 결코 눈이 오지 않을 것입니다. Deovandski에게 골라 달라고 하자 <strong>한파</strong>를 골랐습니다. 며칠은 훨씬 더 추워지고, 나머지는 조금 더 포근하며, 달의 평균은 그대로입니다. 산비에는 일 년에 12일쯤 눈이 조금 옵니다."
+ },
+ "31eb19caf414": {
+  "en": "Danger on the road →",
+  "t": "길 위의 위험 →"
+ },
+ "3a0b7fc8d026": {
+  "en": "Snow in Sanbi",
+  "t": "산비의 눈"
+ },
+ "43e198165358": {
+  "en": "The idea",
+  "t": "아이디어"
+ },
+ "54f8de57f610": {
+  "en": "Who uses it",
+  "t": "누가 쓰나"
+ },
+ "67815690e7cc": {
+  "en": "<strong>It drifts.</strong> The first two move from the south-east to the north-west, about 500 km a day. A storm that is over one town today is over the next one tomorrow.",
+  "t": "<strong>흘러갑니다.</strong> 앞의 두 가지는 남동쪽에서 북서쪽으로, 하루에 약 500 km 움직입니다. 오늘 한 마을 위에 있는 폭풍은 내일 다음 마을 위에 있습니다."
+ },
+ "73b49c41c541": {
+  "en": "<strong>Smooth noise.</strong> Instead of rolling for each town, one roll is made for points of a wide net over the map and the days, and everything between them is blended. Nearby places and following days come out alike. Three nets lie on top of each other: big fronts, small showers, and slow wet or dry seasons.",
+  "t": "<strong>부드러운 노이즈.</strong> 마을마다 굴리는 대신, 지도와 날짜 위에 펼친 성긴 그물의 점들에 한 번 굴리고, 그 사이는 모두 부드럽게 섞습니다. 가까운 곳과 이어지는 날들은 비슷하게 나옵니다. 그물 세 장이 겹쳐 있습니다. 큰 전선, 작은 소나기, 그리고 느린 습한 시기나 건조한 시기입니다."
+ },
+ "774f8c27bbd5": {
+  "en": "Deovandski, 2026-12-26",
+  "t": "Deovandski, 2026-12-26"
+ },
+ "7e0c0b3c54fd": {
+  "en": "← Trade and the two kinds of prices",
+  "t": "← 교역과 두 종류의 가격"
+ },
+ "85459f138407": {
+  "en": "<strong>The World Lore sets the temperature,</strong> by month and by height above the sea. Rain at 2 °C or less falls as snow.",
+  "t": "<strong>기온은 세계관이 정합니다.</strong> 달과 해발 높이에 따라서요. 2 °C 이하의 비는 눈으로 내립니다."
+ },
+ "8554fb2f6b9e": {
+  "en": "I am thinking of using the date itself as a seed value to determine what the weather is... That way the weather is going to be the same for all games on all those days... And we don't have to store so much information",
+  "t": "날씨가 어떤지 정하는 시드 값으로 날짜 자체를 쓸까 생각 중이야... 그러면 그 모든 날에 모든 게임의 날씨가 똑같을 거고... 그렇게 많은 정보를 저장할 필요도 없어"
+ },
+ "86961621fd99": {
+  "en": "A computer's dice aren't really random. Give them the same starting number, the <em>seed</em>, and they roll the same numbers again. If the date is the seed, then Paulin 5th of 1039 always has the same weather, whoever asks.",
+  "t": "컴퓨터의 주사위는 사실 무작위가 아닙니다. 같은 시작 숫자, 곧 <em>시드</em>를 주면 같은 숫자를 다시 굴립니다. 날짜가 시드라면, 1039년 파울린 5일은 누가 묻든 언제나 날씨가 같습니다."
+ },
+ "8aa66a2fe2ce": {
+  "en": "This has a price. Once games use it, neither that number nor the odds may change, because every day of the past would change with them.",
+  "t": "여기에는 대가가 있습니다. 게임들이 쓰기 시작하면 그 숫자도 확률도 바꿀 수 없습니다. 과거의 모든 날이 함께 바뀌기 때문입니다."
+ },
+ "8e562ada2e7e": {
+  "en": "No game does yet. The odds of each climate, the wind, and how warm the desert is still wait for Deovandski. The Lenders of Vraki will stay without weather, because a day there lasts one second.",
+  "t": "아직 어떤 게임도 쓰지 않습니다. 기후마다의 확률, 바람, 사막이 얼마나 더운지는 아직 Deovandski를 기다립니다. The Lenders of Vraki에는 계속 날씨가 없을 것입니다. 거기서는 하루가 1초이기 때문입니다."
+ },
+ "971df1551190": {
+  "en": "A forecast needs nothing new. It's the same question about a later day.",
+  "t": "예보에는 새로운 것이 필요 없습니다. 더 나중 날에 대한 같은 질문입니다."
+ },
+ "a82c61d72348": {
+  "en": "It has to agree with the books",
+  "t": "책과 맞아야 한다"
+ },
+ "ac25cc3e80ea": {
+  "en": "The same answer everywhere",
+  "t": "어디서나 같은 답"
+ },
+ "b24663a0b062": {
+  "en": "Volumes 1 to 3 have 17 moments with a date and some weather in them. Volume 2 also says that the storms at sea are worse than last year. A made-up sky that contradicts the novels is no use.",
+  "t": "1권부터 3권까지에는 날짜와 날씨가 함께 나오는 순간이 17번 있습니다. 2권은 바다의 폭풍이 작년보다 심하다고도 말합니다. 소설과 어긋나는 지어낸 하늘은 쓸모가 없습니다."
+ },
+ "c55ea92dab0e": {
+  "en": "The website already did this with the mood of Bahyum Castle (chapter 06). Weather is harder. A mood is one value a day. Weather has a place, it moves, and tomorrow should look a bit like today.",
+  "t": "웹사이트는 이미 바흄 성의 기분(06장)으로 이렇게 하고 있었습니다. 날씨는 더 어렵습니다. 기분은 하루에 값 하나입니다. 날씨에는 장소가 있고, 움직이며, 내일은 오늘과 조금 비슷해야 합니다."
+ },
+ "df3827aca54a": {
+  "en": "Weather from the date · #HusbandOutWorld",
+  "t": "날짜로 구하는 날씨 · #HusbandOutWorld"
+ },
+ "ed2a92d3a8bb": {
+  "en": "The steps exist in three programming languages, for websites, for the games' engine and for tools. Computers can disagree in the last digits of a sine or a power, and one wrong digit could turn rain into sun. So the steps use only whole numbers for the dice, and then plus, minus, times, divided by and square roots, which every computer does alike. 20,000 random questions gave the same answers in all three.",
+  "t": "계산 단계는 웹사이트용, 게임 엔진용, 도구용으로 세 가지 프로그래밍 언어로 있습니다. 컴퓨터들은 사인이나 거듭제곱의 마지막 자릿수에서 어긋날 수 있고, 틀린 숫자 하나가 비를 해로 바꿀 수도 있습니다. 그래서 주사위에는 정수만 쓰고, 그다음에는 더하기, 빼기, 곱하기, 나누기, 제곱근만 씁니다. 이것들은 모든 컴퓨터가 똑같이 합니다. 무작위 질문 20,000개에 셋 모두 같은 답을 냈습니다."
+ },
+ "f6373d9fbb01": {
+  "en": "<strong>The climate decides what \"wet\" means.</strong> There are ten climates over the 53 zones. The same wetness is a shower in a forest and a cloud in the desert.",
+  "t": "<strong>“습하다”가 무슨 뜻인지는 기후가 정합니다.</strong> 구역 53개에 기후는 열 가지입니다. 같은 습기가 숲에서는 소나기이고 사막에서는 구름입니다."
+ },
+ "fabcd9830519": {
+  "en": "There is one number that shifts the whole sky, the same for all of Vraki. So the program tried one number after another, and asked each time: is it raining on the days it rains in the books? The number that was kept is the first that gets all 17 moments right, and the storms too.",
+  "t": "하늘 전체를 옮기는 숫자가 하나 있고, 브라키 전체에서 같습니다. 그래서 프로그램은 숫자를 하나씩 시험하면서 매번 물었습니다. 책에서 비가 오는 날에 비가 오는가? 남긴 숫자는 17번의 순간을 모두 맞히고 폭풍까지 맞힌 첫 번째 숫자입니다."
+ }
+}

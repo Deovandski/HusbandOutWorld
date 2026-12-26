@@ -1,0 +1,98 @@
+{
+ "2658bba75a13": {
+  "en": "proposed, 2026-12-26. The cold snaps are decided",
+  "t": "dicadangkan, 2026-12-26. Gelombang sejuknya sudah diputuskan"
+ },
+ "2ff9c1d213be": {
+  "en": "The lore says that Sanbi's winter month, Adrian, averages 10 °C. On average days it would never snow there. Deovandski was asked to choose, and picked <strong>cold snaps</strong>: a few days go much deeper, the others are a little milder, and the month keeps its average. Sanbi gets some snow on about 12 days a year.",
+  "t": "Lore mengatakan bahawa Adrian, bulan musim sejuk Sanbi, puratanya 10 °C. Pada hari-hari biasa salji tidak akan pernah turun di sana. Deovandski diminta memilih, dan memilih <strong>gelombang sejuk</strong>: beberapa hari menjadi jauh lebih sejuk, yang lain sedikit lebih nyaman, dan bulan itu mengekalkan puratanya. Sanbi mendapat sedikit salji pada kira-kira 12 hari setahun."
+ },
+ "31eb19caf414": {
+  "en": "Danger on the road →",
+  "t": "Bahaya di jalan →"
+ },
+ "3a0b7fc8d026": {
+  "en": "Snow in Sanbi",
+  "t": "Salji di Sanbi"
+ },
+ "43e198165358": {
+  "en": "The idea",
+  "t": "Ideanya"
+ },
+ "54f8de57f610": {
+  "en": "Who uses it",
+  "t": "Siapa yang menggunakannya"
+ },
+ "67815690e7cc": {
+  "en": "<strong>It drifts.</strong> The first two move from the south-east to the north-west, about 500 km a day. A storm that is over one town today is over the next one tomorrow.",
+  "t": "<strong>Ia hanyut.</strong> Dua yang pertama bergerak dari tenggara ke barat laut, kira-kira 500 km sehari. Ribut yang berada di atas satu bandar hari ini berada di atas bandar seterusnya esok."
+ },
+ "73b49c41c541": {
+  "en": "<strong>Smooth noise.</strong> Instead of rolling for each town, one roll is made for points of a wide net over the map and the days, and everything between them is blended. Nearby places and following days come out alike. Three nets lie on top of each other: big fronts, small showers, and slow wet or dry seasons.",
+  "t": "<strong>Hingar licin.</strong> Daripada membaling dadu untuk setiap bandar, satu balingan dibuat untuk titik-titik sebuah jaring lebar di atas peta dan hari, dan semua di antaranya diadun. Tempat yang berdekatan dan hari yang berturutan menjadi serupa. Tiga jaring bertindih: perolakan besar, hujan kecil, dan musim basah atau kering yang perlahan."
+ },
+ "774f8c27bbd5": {
+  "en": "Deovandski, 2026-12-26",
+  "t": "Deovandski, 2026-12-26"
+ },
+ "7e0c0b3c54fd": {
+  "en": "← Trade and the two kinds of prices",
+  "t": "← Perdagangan dan dua jenis harga"
+ },
+ "85459f138407": {
+  "en": "<strong>The World Lore sets the temperature,</strong> by month and by height above the sea. Rain at 2 °C or less falls as snow.",
+  "t": "<strong>Lore Dunia menetapkan suhunya,</strong> mengikut bulan dan ketinggian dari aras laut. Hujan pada 2 °C atau kurang turun sebagai salji."
+ },
+ "8554fb2f6b9e": {
+  "en": "I am thinking of using the date itself as a seed value to determine what the weather is... That way the weather is going to be the same for all games on all those days... And we don't have to store so much information",
+  "t": "Aku terfikir nak guna tarikh tu sendiri sebagai nilai seed untuk tentukan cuacanya apa... Dengan cara tu cuacanya akan sama untuk semua permainan pada semua hari tu... Dan kita tak perlu simpan begitu banyak maklumat"
+ },
+ "86961621fd99": {
+  "en": "A computer's dice aren't really random. Give them the same starting number, the <em>seed</em>, and they roll the same numbers again. If the date is the seed, then Paulin 5th of 1039 always has the same weather, whoever asks.",
+  "t": "Dadu komputer sebenarnya tidak rawak. Beri nombor permulaan yang sama, iaitu <em>seed</em>, dan dadunya membaling nombor yang sama semula. Jika tarikhnya ialah seed, maka 5 Paulin 1039 sentiasa ada cuaca yang sama, tidak kira siapa yang bertanya."
+ },
+ "8aa66a2fe2ce": {
+  "en": "This has a price. Once games use it, neither that number nor the odds may change, because every day of the past would change with them.",
+  "t": "Ini ada harganya. Sebaik sahaja permainan menggunakannya, nombor itu mahupun kebarangkaliannya tidak boleh berubah, kerana setiap hari pada masa lampau akan berubah bersamanya."
+ },
+ "8e562ada2e7e": {
+  "en": "No game does yet. The odds of each climate, the wind, and how warm the desert is still wait for Deovandski. The Lenders of Vraki will stay without weather, because a day there lasts one second.",
+  "t": "Belum ada permainan yang menggunakannya. Kebarangkalian setiap iklim, angin, dan betapa panasnya gurun masih menunggu Deovandski. The Lenders of Vraki akan kekal tanpa cuaca, kerana sehari di sana berlangsung satu saat."
+ },
+ "971df1551190": {
+  "en": "A forecast needs nothing new. It's the same question about a later day.",
+  "t": "Ramalan tidak memerlukan apa-apa yang baharu. Ia soalan yang sama tentang hari yang lebih lewat."
+ },
+ "a82c61d72348": {
+  "en": "It has to agree with the books",
+  "t": "Ia mesti sepadan dengan bukunya"
+ },
+ "ac25cc3e80ea": {
+  "en": "The same answer everywhere",
+  "t": "Jawapan yang sama di mana-mana"
+ },
+ "b24663a0b062": {
+  "en": "Volumes 1 to 3 have 17 moments with a date and some weather in them. Volume 2 also says that the storms at sea are worse than last year. A made-up sky that contradicts the novels is no use.",
+  "t": "Jilid 1 hingga 3 ada 17 saat yang mempunyai tarikh dan cuaca. Jilid 2 juga mengatakan bahawa ribut di laut lebih teruk daripada tahun lepas. Langit rekaan yang bercanggah dengan novel tiada gunanya."
+ },
+ "c55ea92dab0e": {
+  "en": "The website already did this with the mood of Bahyum Castle (chapter 06). Weather is harder. A mood is one value a day. Weather has a place, it moves, and tomorrow should look a bit like today.",
+  "t": "Laman web sudah melakukannya dengan mood Istana Bahyum (bab 06). Cuaca lebih sukar. Mood ialah satu nilai sehari. Cuaca ada tempat, ia bergerak, dan esok patut kelihatan sedikit seperti hari ini."
+ },
+ "df3827aca54a": {
+  "en": "Weather from the date · #HusbandOutWorld",
+  "t": "Cuaca daripada tarikh · #HusbandOutWorld"
+ },
+ "ed2a92d3a8bb": {
+  "en": "The steps exist in three programming languages, for websites, for the games' engine and for tools. Computers can disagree in the last digits of a sine or a power, and one wrong digit could turn rain into sun. So the steps use only whole numbers for the dice, and then plus, minus, times, divided by and square roots, which every computer does alike. 20,000 random questions gave the same answers in all three.",
+  "t": "Langkah-langkahnya wujud dalam tiga bahasa pengaturcaraan, untuk laman web, untuk enjin permainan dan untuk alat. Komputer boleh bercanggah pada digit terakhir sesuatu sinus atau kuasa, dan satu digit yang salah boleh menukar hujan menjadi cerah. Jadi langkahnya hanya menggunakan nombor bulat untuk dadunya, dan kemudian tambah, tolak, darab, bahagi dan punca kuasa dua, yang dibuat setiap komputer dengan cara yang sama. 20,000 soalan rawak memberi jawapan yang sama dalam ketiga-tiganya."
+ },
+ "f6373d9fbb01": {
+  "en": "<strong>The climate decides what \"wet\" means.</strong> There are ten climates over the 53 zones. The same wetness is a shower in a forest and a cloud in the desert.",
+  "t": "<strong>Iklim menentukan maksud “basah”.</strong> Ada sepuluh iklim bagi 53 zon itu. Kebasahan yang sama menjadi hujan di hutan dan awan di gurun."
+ },
+ "fabcd9830519": {
+  "en": "There is one number that shifts the whole sky, the same for all of Vraki. So the program tried one number after another, and asked each time: is it raining on the days it rains in the books? The number that was kept is the first that gets all 17 moments right, and the storms too.",
+  "t": "Ada satu nombor yang menganjakkan seluruh langit, sama untuk seluruh Vraki. Jadi program itu mencuba satu nombor demi satu nombor, dan bertanya setiap kali: adakah hujan turun pada hari-hari hujan turun dalam bukunya? Nombor yang disimpan ialah yang pertama menepati kesemua 17 saat itu, dan ributnya juga."
+ }
+}

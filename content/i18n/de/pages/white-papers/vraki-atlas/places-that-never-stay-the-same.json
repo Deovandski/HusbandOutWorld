@@ -1,0 +1,162 @@
+{
+ "051001d0fc06": {
+  "en": "<strong>Always.</strong> A version that breaks it isn't this castle.",
+  "t": "<strong>Immer.</strong> Eine Version, die dagegen verstößt, ist nicht diese Burg."
+ },
+ "074b1f31cc7e": {
+  "en": "The rooms there are, and who may be in them",
+  "t": "Welche Räume es gibt, und wer darin sein darf"
+ },
+ "08276c4a201b": {
+  "en": "The first idea was a dungeon builder in the Atlas that every game would use. Then Deovandski drew the line somewhere else: the Atlas is the boundary, \"Rather than just fully implementing a gamified version of it\". Games are made in different engines, and a shared dungeon would make them all play alike.",
+  "t": "Die erste Idee war ein Dungeon-Baukasten im Atlas, den jedes Spiel verwenden würde. Dann hat Deovandski die Linie woanders gezogen: Der Atlas ist die Grenze, „Statt einfach eine spielerische Version davon komplett umzusetzen“. Spiele werden in verschiedenen Engines gemacht, und mit einem gemeinsamen Dungeon würden sie sich alle gleich spielen."
+ },
+ "0f01ed56a1e3": {
+  "en": "Example",
+  "t": "Beispiel"
+ },
+ "1467e329764b": {
+  "en": "Places that never stay the same · #HusbandOutWorld",
+  "t": "Orte, die nie gleich bleiben · #HusbandOutWorld"
+ },
+ "1d0899932e00": {
+  "en": "The daily mood",
+  "t": "Die Laune des Tages"
+ },
+ "1f207bb143eb": {
+  "en": "Kinds",
+  "t": "Arten"
+ },
+ "1f8c2a29fc99": {
+  "en": "<strong>Usually.</strong> A game may break it, if it says why.",
+  "t": "<strong>Meistens.</strong> Ein Spiel darf dagegen verstoßen, wenn es sagt, warum."
+ },
+ "3264eb1f3aa9": {
+  "en": "A second sheet describes a cave system whose tunnels are dug anew all the time. Its facts are behind the website's spoiler switch, so they aren't told here. What it proved is that the format holds for something that isn't a building at all: its steps are days of walking instead of rooms, and nothing else about the sheet had to change.",
+  "t": "Ein zweites Blatt beschreibt ein Höhlensystem, dessen Tunnel ständig neu gegraben werden. Seine Fakten stehen hinter dem Spoiler-Schalter der Website, also werden sie hier nicht erzählt. Es hat bewiesen, dass das Format auch für etwas trägt, das gar kein Gebäude ist: Seine Schritte sind Tagesmärsche statt Räume, und sonst musste sich an dem Blatt nichts ändern."
+ },
+ "36dcd0b419d3": {
+  "en": "Limits that a program can check",
+  "t": "Grenzen, die ein Programm prüfen kann"
+ },
+ "3f5c94e235b8": {
+  "en": "What they share is a sheet of facts. It has five parts:",
+  "t": "Was sie teilen, ist ein Blatt mit Fakten. Es hat fünf Teile:"
+ },
+ "3f608edda13b": {
+  "en": "What every version has to keep",
+  "t": "Was jede Version einhalten muss"
+ },
+ "4c72ff6804e2": {
+  "en": "← Going inside",
+  "t": "← Nach drinnen gehen"
+ },
+ "4d1860c505be": {
+  "en": "What it says",
+  "t": "Was er sagt"
+ },
+ "60c9f9798970": {
+  "en": "What doesn't stay the same, and how often",
+  "t": "Was nicht gleich bleibt, und wie oft"
+ },
+ "61a0ae3b849d": {
+  "en": "Limits",
+  "t": "Grenzen"
+ },
+ "64fded866e05": {
+  "en": "A fact sheet",
+  "t": "Ein Faktenblatt"
+ },
+ "69983dc281af": {
+  "en": "A castle that can't be drawn",
+  "t": "Eine Burg, die man nicht zeichnen kann"
+ },
+ "722b9c5d7388": {
+  "en": "What each game decides",
+  "t": "Was jedes Spiel selbst entscheidet"
+ },
+ "751083c2d815": {
+  "en": "It is alive and moody",
+  "t": "Sie lebt und ist launisch"
+ },
+ "75f527181b57": {
+  "en": "Free",
+  "t": "Frei"
+ },
+ "76a298e169f0": {
+  "en": "What is true about the place",
+  "t": "Was über den Ort wahr ist"
+ },
+ "88be9d62d71b": {
+  "en": "Part",
+  "t": "Teil"
+ },
+ "89b4d5345453": {
+  "en": "\"More enemies the moodier it gets\" is easy to say. For a program, it has to become a question with an answer: make some twenty days in each mood, count the enemies in each, and compare the averages. Twenty days, because on one day chance can turn it around.",
+  "t": "„Mehr Gegner, je launischer sie wird“ ist leicht gesagt. Für ein Programm muss daraus eine Frage mit einer Antwort werden: Mach etwa zwanzig Tage in jeder Laune, zähl die Gegner in jedem und vergleich die Durchschnitte. Zwanzig Tage, weil der Zufall es an einem einzelnen Tag umdrehen kann."
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "Änderungen"
+ },
+ "90645b9147bc": {
+  "en": "A check that never complains proves nothing. So for every limit there is an example that breaks that limit and only that one, next to one example that keeps them all. If a game writes its own version of the check, it can try it on these: the good one must pass, and every broken one must be caught.",
+  "t": "Eine Prüfung, die sich nie beschwert, beweist nichts. Deshalb gibt es für jede Grenze ein Beispiel, das gegen diese Grenze verstößt und nur gegen diese, neben einem Beispiel, das alle einhält. Schreibt ein Spiel seine eigene Version der Prüfung, kann es sie daran ausprobieren: Das gute muss durchkommen, und jedes kaputte muss auffallen."
+ },
+ "aeff1bc997e9": {
+  "en": "Facts",
+  "t": "Fakten"
+ },
+ "b44e3256f72e": {
+  "en": "Each fact says whose word it is (chapter 01). Each limit names the fact it comes from, so nobody has to wonder why it's there.",
+  "t": "Jeder Fakt sagt, wessen Wort er ist (Kapitel 01). Jede Grenze nennt den Fakt, von dem sie kommt, damit sich niemand fragen muss, warum sie da ist."
+ },
+ "b703bb2bf908": {
+  "en": "The castle is alive and moody, and huge, and in ruins. Deovandski's idea for it \"came from playing and watching stuff about Castlevania, But also the dungeons of Skyrim\" (2026-12-25): many kinds of rooms that shift over time, for science, for storage, for dining and for worse. Asked how often they change, the answer was \"Every day\".",
+  "t": "Die Burg lebt und ist launisch, und riesig, und verfallen. Deovandskis Idee dafür „kam vom Spielen und Schauen von Zeug über Castlevania, Aber auch die Dungeons von Skyrim“ (2026-12-25): viele Arten von Räumen, die sich mit der Zeit verschieben, für die Wissenschaft, zum Lagern, zum Speisen und für Schlimmeres. Auf die Frage, wie oft sie sich ändern, war die Antwort „Jeden Tag“."
+ },
+ "b894d3faea52": {
+  "en": "The rooms, every day",
+  "t": "Die Räume, jeden Tag"
+ },
+ "bd9272ab0e8c": {
+  "en": "A second sheet",
+  "t": "Ein zweites Blatt"
+ },
+ "d62fde062390": {
+  "en": "So every limit has a test, and they are of two kinds:",
+  "t": "Also hat jede Grenze einen Test, und davon gibt es zwei Arten:"
+ },
+ "d78d4731bcea": {
+  "en": "The shape, the size, the look",
+  "t": "Die Form, die Größe, der Look"
+ },
+ "d930f40427bf": {
+  "en": "Seven centuries of factions →",
+  "t": "Sieben Jahrhunderte Fraktionen →"
+ },
+ "db4dd094aff6": {
+  "en": "Rooms of one group stay together, as a wing",
+  "t": "Räume einer Gruppe bleiben zusammen, als Flügel"
+ },
+ "e04995407e01": {
+  "en": "How to test the test",
+  "t": "Wie man den Test testet"
+ },
+ "e05ed041b949": {
+  "en": "decided, 2026-12-25, with some limits proposed",
+  "t": "entschieden, 2026-12-25, einige Grenzen sind vorgeschlagen"
+ },
+ "e45dec5e4958": {
+  "en": "On average, a worse mood means more enemies",
+  "t": "Im Durchschnitt bedeutet schlechtere Laune mehr Gegner"
+ },
+ "eed769bfb1da": {
+  "en": "The castle's mood of the day is the same for everyone who asks, on the website and in every game, because it's worked out from the date. Nothing is stored and nobody has to be told. It's a small thing that was built first as a sign on the website, and it became the pattern for the weather (chapter 11).",
+  "t": "Die Laune der Burg an einem Tag ist für alle gleich, die danach fragen, auf der Website und in jedem Spiel, weil sie aus dem Datum berechnet wird. Nichts wird gespeichert, und niemandem muss man Bescheid sagen. Es ist eine kleine Sache, die zuerst als Schild auf der Website gebaut wurde, und sie wurde zum Vorbild für das Wetter (Kapitel 11)."
+ },
+ "f0065ef59ee7": {
+  "en": "A game writes down what it made, in one simple shape, and the check says which limits hold. It doesn't look at the game's code, and it doesn't care which engine the game uses.",
+  "t": "Ein Spiel schreibt auf, was es gemacht hat, in einer einfachen Form, und die Prüfung sagt, welche Grenzen eingehalten sind. Sie schaut nicht in den Code des Spiels, und ihr ist egal, welche Engine das Spiel verwendet."
+ }
+}

@@ -71,6 +71,14 @@
   "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
   "t": "<code translate=\"no\">h</code> ialah hash 32-bit tetap bagi nombor minggu itu, diskalakan dari 0 hingga 1. Langkah yang sama ada dalam binaan dan dalam skrip papan tanda, dan <a href=\"/data/castle-mood.json\">castle-mood.json</a> memuatkannya dengan contoh yang dikira, supaya permainan boleh menunjukkan mood yang sama."
  },
+ "0d29627fb6a3": {
+  "en": "For anybody who wants to read",
+  "t": "Untuk sesiapa yang mahu membaca"
+ },
+ "0d2f1e87a1ba": {
+  "en": "The author asked for all the research to be put on a page of its own, over time.",
+  "t": "Penulis meminta supaya semua penyelidikan, dari semasa ke semasa, diletakkan pada halamannya sendiri."
+ },
  "0d8a7046c8d3": {
   "en": "Store",
   "t": "Tempat simpanan"
@@ -259,6 +267,10 @@
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "Apa sahaja yang ditunjukkan di lebih daripada satu tempat datang daripada satu sumber dan tidak pernah ditampal dua kali: novel, lore, glosari, carian, salinan Markdown dan terjemahan semuanya dibina daripada fail yang sama."
  },
+ "326728b7f64b": {
+  "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. It follows the roads and the coast, never the open ocean, and the desert only by the Sunpathing Towers. The build works out the days, the ways and the nearest embassies and publishes them, so a game only looks them up.",
+  "t": "Seekor Winga terbang dua bulatan jalan sehari, jadi sepucuk surat mengambil separuh bilangan hari seorang pengembara. Ia hanya terbang antara kedutaan, dan surat ke mana-mana tempat lain menunggu di kedutaan yang terdekat. Ia mengikut jalan dan pantai, tidak sekali-kali melintasi lautan terbuka, dan merentas padang pasir hanya melalui Menara Sunpathing. Binaan mengira bilangan hari, laluan dan kedutaan terdekat lalu menerbitkannya, jadi permainan hanya perlu merujuknya."
+ },
  "33c93b0fe80c": {
   "en": "so a mood builds and lingers for a few days",
   "t": "supaya sesuatu mood terbina dan berlarutan beberapa hari"
@@ -270,6 +282,10 @@
  "35f49dcfbfb2": {
   "en": "Sent",
   "t": "Dihantar"
+ },
+ "37220bac0037": {
+  "en": "Research for a tool or a game",
+  "t": "Penyelidikan untuk alat atau permainan"
  },
  "38c6bedb5bd6": {
   "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
@@ -338,6 +354,10 @@
  "3ff98aa64ca7": {
   "en": "The build",
   "t": "Binaan"
+ },
+ "40b7317e164d": {
+  "en": "The paper's copy",
+  "t": "Salinan kertasnya"
  },
  "43229584fd73": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
@@ -443,6 +463,10 @@
   "en": "builds its own version inside the limits",
   "t": "membina versinya sendiri dalam lingkungan had"
  },
+ "59238b3b8008": {
+  "en": "Vraki Atlas's <code translate=\"no\">docs/white-paper/</code> folder",
+  "t": "Folder <code translate=\"no\">docs/white-paper/</code> milik Vraki Atlas"
+ },
  "592405ccd13f": {
   "en": "an hour and a half each",
   "t": "sejam setengah setiap satu"
@@ -454,6 +478,10 @@
  "5a86edfbc079": {
   "en": "as the build writes it",
   "t": "seperti yang ditulis oleh binaan"
+ },
+ "5addcf33b5c8": {
+  "en": "Each chapter opens with its status: decided by the author, or proposed, which waits for the author. A paper is never a source of lore, so the files for AI readers keep the papers apart from the World Lore and say so.",
+  "t": "Setiap bab dibuka dengan statusnya: diputuskan oleh penulis, atau dicadangkan, yang masih menunggu penulis. Sesebuah kertas tidak pernah menjadi sumber lore, jadi fail untuk pembaca AI mengasingkan kertas-kertas itu daripada Lore Dunia dan menyatakannya."
  },
  "5b75ee62a416": {
   "en": "Who reads it?",
@@ -566,6 +594,10 @@
  "68ae74171b6e": {
   "en": "Vraki Atlas draws the view",
   "t": "Vraki Atlas melukis pandangan"
+ },
+ "69218e26c8b3": {
+  "en": "Vraki Atlas works out what several games need to agree on, and its white paper keeps the research. The website shows every chapter. The papers of Sinoi the Fisherman and The Lenders of Vraki are in their own repositories, and the page links to them.",
+  "t": "Vraki Atlas merungkai perkara yang perlu dipersetujui oleh beberapa permainan, dan white paper miliknya menyimpan penyelidikan itu. Laman web ini memaparkan setiap bab. Kertas Sinoi the Fisherman dan The Lenders of Vraki berada dalam repositori masing-masing, dan halaman ini memautkannya."
  },
  "6a29f08e06f5": {
   "en": "Saves",
@@ -695,6 +727,14 @@
   "en": "English never waits",
   "t": "Bahasa Inggeris tidak pernah menunggu"
  },
+ "8459eede4995": {
+  "en": "a page for each chapter",
+  "t": "satu halaman bagi setiap bab"
+ },
+ "84850b40197c": {
+  "en": "The other papers are only linked",
+  "t": "Kertas lain hanya dipautkan"
+ },
  "848baab5ffa1": {
   "en": "A saved text copy",
   "t": "Salinan teks yang disimpan"
@@ -790,6 +830,10 @@
  "946abb5c5eaf": {
   "en": "from the map file",
   "t": "daripada fail peta"
+ },
+ "9534e96f5531": {
+  "en": "A chapter changes in the same pull request as the thing it describes, so the two stay in step. We worked this reason out ourselves.",
+  "t": "Sesebuah bab berubah dalam pull request yang sama dengan perkara yang diterangkannya, jadi kedua-duanya kekal seiring. Sebab ini kami simpulkan sendiri."
  },
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
@@ -931,6 +975,10 @@
   "en": "Code",
   "t": "Kod"
  },
+ "ae8c8672b083": {
+  "en": "They are long, one of them has spoilers, and every page here is translated into every language of the website. We worked this reason out ourselves.",
+  "t": "Kertas-kertas itu panjang, salah satunya mengandungi spoiler, dan setiap halaman di sini diterjemahkan ke dalam semua bahasa laman web ini. Sebab ini kami simpulkan sendiri."
+ },
  "af2cb037b897": {
   "en": "The form",
   "t": "Borang"
@@ -975,6 +1023,10 @@
   "en": "Its travel map",
   "t": "Peta perjalanannya"
  },
+ "b9187af0f9a4": {
+  "en": "a chapter for each subject, changed together with the thing it describes",
+  "t": "satu bab bagi setiap topik, diubah bersama perkara yang diterangkannya"
+ },
  "ba2214a2a655": {
   "en": "From here to there, with the days and the cost",
   "t": "Dari sini ke sana, dengan bilangan hari dan kos"
@@ -982,6 +1034,10 @@
  "ba43fa6f3ce8": {
   "en": "Search and plain-text copies",
   "t": "Carian dan salinan teks biasa"
+ },
+ "ba483411bc74": {
+  "en": "what was asked, tried and chosen, and why",
+  "t": "apa yang ditanya, dicuba dan dipilih, serta sebabnya"
  },
  "bae7d5be7082": {
   "en": "Status",
@@ -1026,6 +1082,10 @@
  "c0c779970ce7": {
   "en": "<code translate=\"no\">content/world-map.json</code>, never copied",
   "t": "<code translate=\"no\">content/world-map.json</code>, tidak pernah disalin"
+ },
+ "c0f8f90f72e1": {
+  "en": "From research to a page anybody can read",
+  "t": "Daripada penyelidikan kepada halaman yang boleh dibaca sesiapa sahaja"
  },
  "c1e1753cc8d4": {
   "en": "the source",
@@ -1179,6 +1239,10 @@
   "en": "<code translate=\"no\">/data/badge-maker/</code>: the pictures and the letters' outlines",
   "t": "<code translate=\"no\">/data/badge-maker/</code>: gambar dan garis bentuk huruf"
  },
+ "dc24291f7434": {
+  "en": "<a href=\"/white-papers/\">White Papers</a>, linked from The Writers' Room",
+  "t": "<a href=\"/white-papers/\">White Papers</a>, dipautkan dari Bilik Penulis"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "Pergerakan"
@@ -1222,6 +1286,10 @@
  "e19e268f267b": {
   "en": "Online first, text copies offline",
   "t": "Dalam talian dahulu, salinan teks di luar talian"
+ },
+ "e1bf70b231fd": {
+  "en": "Written where the work happens",
+  "t": "Ditulis di tempat kerjanya berlaku"
  },
  "e1ce7804b181": {
   "en": "Never invented",
@@ -1271,6 +1339,10 @@
   "en": "PNG, JPG, WebP, SVG, or a PDF to print",
   "t": "PNG, JPG, WebP, SVG atau PDF untuk dicetak"
  },
+ "ec3c585aef13": {
+  "en": "The White Papers",
+  "t": "White Papers"
+ },
  "ecc00cc35db9": {
   "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
   "t": "<code translate=\"no\">Legacy/Public/</code>, blog lama, dan setiap entri yang mempunyai Penerangan Laman Web"
@@ -1302,6 +1374,10 @@
  "f010a59eb667": {
   "en": "What stays on your device",
   "t": "Apa yang kekal di peranti anda"
+ },
+ "f0cf78ba1f63": {
+  "en": "Vraki Atlas writes it down",
+  "t": "Vraki Atlas mencatatnya"
  },
  "f1292378312f": {
   "en": "by the author",
@@ -1335,6 +1411,10 @@
   "en": "Your browser's local storage",
   "t": "Storan setempat pelayar anda"
  },
+ "f59a4e4f91fa": {
+  "en": "<code translate=\"no\">content/white-papers/vraki-atlas/</code>, a copy nobody edits here, and <code translate=\"no\">content/white-papers.json</code>, the list of papers",
+  "t": "<code translate=\"no\">content/white-papers/vraki-atlas/</code>, salinan yang tidak disunting sesiapa di sini, dan <code translate=\"no\">content/white-papers.json</code>, senarai kertasnya"
+ },
  "f6b4863031e0": {
   "en": "The switch at the top",
   "t": "Suis di bahagian atas"
@@ -1350,6 +1430,10 @@
  "fae0ac4a63da": {
   "en": "fares, ways to travel, nights, food and crossing fees",
   "t": "tambang, cara perjalanan, malam, makanan dan bayaran penyeberangan"
+ },
+ "fb06270f7c21": {
+  "en": "Page",
+  "t": "Halaman"
  },
  "fba134d21b5d": {
   "en": "The trip's lane moves only while the map is on screen, and holds still when the device asks for less motion",

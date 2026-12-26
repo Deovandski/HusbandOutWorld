@@ -1,0 +1,134 @@
+{
+ "1066cdde1dd3": {
+  "en": "Villages with a name",
+  "t": "หมู่บ้านที่มีชื่อ"
+ },
+ "14016dd5fb13": {
+  "en": "<strong>Where is Sanbi's fish gutting district?</strong> The map had it in the west, the novel in the east. The published novel won.",
+  "t": "<strong>ย่านทำปลาของซันบีอยู่ตรงไหน?</strong> บนแผนที่อยู่ทางตะวันตก ในนิยายอยู่ทางตะวันออก นิยายที่ตีพิมพ์แล้วชนะ"
+ },
+ "1d21eafd2973": {
+  "en": "Every town has a layout · #HusbandOutWorld",
+  "t": "ทุกเมืองมีผัง · #HusbandOutWorld"
+ },
+ "1e1879edbca1": {
+  "en": "Claude's suggestion, to check or move",
+  "t": "คำแนะนำของ Claude ให้ตรวจหรือย้าย"
+ },
+ "38143bc66673": {
+  "en": "Cities and kingdoms",
+  "t": "เมืองและอาณาจักร"
+ },
+ "3909538c42f3": {
+  "en": "A layout is a text file with one item on each line: a street, a gate, a building, a name. That has two advantages. Two people can change the same town at the same time without getting in each other's way. And everything after this chapter is made from these files by a program, so changing a street is all it takes to change the picture, the walking map and the game.",
+  "t": "ผังคือไฟล์ข้อความที่มีหนึ่งรายการต่อบรรทัด: ถนน ประตูเมือง อาคาร ชื่อ ซึ่งมีข้อดีสองอย่าง สองคนแก้เมืองเดียวกันพร้อมกันได้โดยไม่เกะกะกัน และทุกอย่างหลังจากบทนี้สร้างจากไฟล์เหล่านี้ด้วยโปรแกรม แค่เปลี่ยนถนนสายเดียวก็เปลี่ยนทั้งภาพ แผนที่สำหรับเดิน และเกม"
+ },
+ "44d25b5d1b6d": {
+  "en": "Items",
+  "t": "รายการ"
+ },
+ "499b44c765e9": {
+  "en": "Deovandski's own tracking map has big round pictures of the cities, with numbers for the famous places and lines for the streets. Those were traced first. For 17 cities, the main streets and the walls are Deovandski's own.",
+  "t": "แผนที่ติดตามของ Deovandski เองมีภาพเมืองกลมใหญ่ มีหมายเลขสำหรับที่มีชื่อเสียงและเส้นสำหรับถนน เราลอกลายพวกนั้นก่อน สำหรับ 17 เมือง ถนนสายหลักและกำแพงเป็นของ Deovandski เอง"
+ },
+ "4b542e6a916a": {
+  "en": "Only the major roads",
+  "t": "เฉพาะถนนสายหลัก"
+ },
+ "4c9e966bb3f3": {
+  "en": "The first layouts looked like small towns with a few wide streets. Deovandski corrected that: \"all of them are the major roads. so it's actually much bigger city\" (2026-12-24).",
+  "t": "ผังแรกๆ ดูเหมือนเมืองเล็กที่มีถนนกว้างไม่กี่สาย Deovandski แก้ให้ถูก: “ทั้งหมดนั่นคือถนนสายหลัก เพราะงั้นจริงๆ แล้วเมืองใหญ่กว่านั้นมาก” (2026-12-24)"
+ },
+ "503ce86651fc": {
+  "en": "How many",
+  "t": "จำนวน"
+ },
+ "5380c9010edf": {
+  "en": "The rest was harder. A village is often one paragraph in the World Lore: what it lives from, which water it's near, one joke about its people. The layout had to take those facts, add the way the road reaches it on the world map, and fill in the rest with the least surprising guess.",
+  "t": "ที่เหลือยากกว่า หมู่บ้านหนึ่งมักมีแค่ย่อหน้าเดียวในตำนานโลก: เลี้ยงชีพด้วยอะไร อยู่ใกล้น้ำแหล่งไหน มุกหนึ่งเรื่องเกี่ยวกับคนที่นั่น ผังต้องนำข้อเท็จจริงเหล่านั้นมา เพิ่มว่าถนนบนแผนที่โลกไปถึงมันอย่างไร แล้วเติมที่เหลือด้วยการเดาที่ชวนแปลกใจน้อยที่สุด"
+ },
+ "56541421dad8": {
+  "en": "126 places",
+  "t": "126 แห่ง"
+ },
+ "57e2a7ce058d": {
+  "en": "What it means",
+  "t": "หมายความว่าอะไร"
+ },
+ "64489f823b0a": {
+  "en": "So about three in four items are a suggestion. The editor shows them as such, and they become official one at a time.",
+  "t": "ดังนั้นราวสามในสี่ของรายการเป็นคำแนะนำ โปรแกรมแก้ไขแสดงให้เห็นว่าเป็นคำแนะนำ และมันจะกลายเป็นทางการทีละรายการ"
+ },
+ "65ee6b7ab3c7": {
+  "en": "That changed how a layout is read. It is the skeleton of a town, not the town. The small streets, the yards and the thousands of houses are filled in between the major roads, the way an architect draws a city plan. They are never written in the layout. So a layout stays short enough to edit by hand, and the city still looks full.",
+  "t": "นั่นเปลี่ยนวิธีอ่านผัง มันคือโครงกระดูกของเมือง ไม่ใช่ตัวเมือง ถนนเล็กๆ ลานบ้าน และบ้านหลายพันหลังถูกเติมลงระหว่างถนนสายหลัก แบบที่สถาปนิกเขียนผังเมือง สิ่งเหล่านี้ไม่เคยเขียนลงในผัง ผังจึงยังสั้นพอจะแก้ด้วยมือ และเมืองก็ยังดูแน่นเต็ม"
+ },
+ "683c808f60d6": {
+  "en": "Said in the World Lore or the novels",
+  "t": "บอกไว้ในตำนานโลกหรือนิยาย"
+ },
+ "763f23035951": {
+  "en": "Stated",
+  "t": "ระบุไว้"
+ },
+ "78a2e7785a20": {
+  "en": "<strong>What do people in Midridge fish in,</strong> when the map shows no water beside them? In the lakes to the west, Deovandski answered, so the village now has a way there.",
+  "t": "<strong>คนในมิดริดจ์ตกปลากันที่ไหน</strong> ในเมื่อแผนที่ไม่แสดงน้ำข้างๆ พวกเขาเลย? ในทะเลสาบทางตะวันตก Deovandski ตอบ ตอนนี้หมู่บ้านจึงมีทางไปที่นั่น"
+ },
+ "7a85f0d3ac1b": {
+  "en": "Questions the drawing raised",
+  "t": "คำถามที่เกิดจากการวาด"
+ },
+ "82ffe17fa10e": {
+  "en": "Drawing a place shows what the words left open. Some that came up:",
+  "t": "การวาดสถานที่ทำให้เห็นว่าถ้อยคำทิ้งอะไรไว้ให้เปิดอยู่ บางเรื่องที่ผุดขึ้นมา:"
+ },
+ "83d956f4d1d3": {
+  "en": "Basis",
+  "t": "ที่มา"
+ },
+ "841d933f2889": {
+  "en": "decided, 2026-12-24. Many of the spots are drafts for Deovandski to check",
+  "t": "ตัดสินแล้ว 2026-12-24 หลายจุดเป็นร่างให้ Deovandski ตรวจ"
+ },
+ "90a2a071055c": {
+  "en": "<strong>What is the black ring around the Moody Castle,</strong> which is Bahyum Castle? A road with barriers, \"warzone protection like the north-south division in Korea\".",
+  "t": "<strong>วงแหวนสีดำรอบปราสาทอารมณ์แปรปรวน</strong> ซึ่งก็คือปราสาทบาฮยุม คืออะไร? ถนนที่มีแนวกั้น “การป้องกันเขตสงครามแบบการแบ่งเหนือใต้ในเกาหลี”"
+ },
+ "90c6ddd8347a": {
+  "en": "On Deovandski's maps and sketches",
+  "t": "อยู่บนแผนที่และภาพร่างของ Deovandski"
+ },
+ "9e934452a455": {
+  "en": "The dots without a name are real villages. Nobody has said what they are called. They have a list of their own in the editor, \"Places that are currently unnamed\", where Deovandski gives them a name when one comes up.",
+  "t": "จุดที่ไม่มีชื่อเป็นหมู่บ้านจริงๆ แค่ยังไม่มีใครบอกว่ามันชื่ออะไร พวกมันมีรายการของตัวเองในโปรแกรมแก้ไข คือ “สถานที่ที่ตอนนี้ยังไม่มีชื่อ” ซึ่ง Deovandski จะตั้งชื่อให้ที่นั่นเมื่อนึกออก"
+ },
+ "a7be631a6b99": {
+  "en": "Towns from above →",
+  "t": "เมืองจากข้างบน →"
+ },
+ "a850d44cf126": {
+  "en": "Why the format is so plain",
+  "t": "ทำไมรูปแบบถึงเรียบง่ายขนาดนี้"
+ },
+ "bbd4cf6ec3ef": {
+  "en": "Dots on the map with no name yet",
+  "t": "จุดบนแผนที่ที่ยังไม่มีชื่อ"
+ },
+ "cf33e748d810": {
+  "en": "Starting from the author's map",
+  "t": "เริ่มจากแผนที่ของผู้เขียน"
+ },
+ "eb5d98d1ac97": {
+  "en": "← One set of borders",
+  "t": "← เส้นเขตแดนชุดเดียว"
+ },
+ "ed816866472f": {
+  "en": "Each question and its answer is kept word for word in the World Lore's own list of questions, so the reason isn't lost.",
+  "t": "คำถามแต่ละข้อและคำตอบถูกเก็บไว้คำต่อคำในรายการคำถามของตำนานโลกเอง เหตุผลจึงไม่หายไป"
+ },
+ "fb1c6693b128": {
+  "en": "Every item in a layout says where it came from. Counted on 2026-12-26:",
+  "t": "ทุกรายการในผังบอกว่ามันมาจากไหน นับเมื่อ 2026-12-26:"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "0d8513614612": {
+  "en": "citizens",
+  "t": "warga"
+ },
+ "148ba2d23619": {
+  "en": "Nobody",
+  "t": "Tiada sesiapa"
+ },
+ "1956ec7fa206": {
+  "en": "<strong>Sanbi Castle</strong> follows Deovandski's own floor plans. Its rooms were laid out together with Sinoi the Fisherman, the first game that needed them.",
+  "t": "<strong>Istana Sanbi</strong> mengikut pelan tingkat Deovandski sendiri. Bilik-biliknya disusun bersama Sinoi the Fisherman, permainan pertama yang memerlukannya."
+ },
+ "1cebfe741052": {
+  "en": "An embassy in pixel art, cut open to show its seven floors: the hall with its desks at the bottom, libraries and offices above it, Wingas near the top, and one stairwell up the middle.",
+  "t": "Kedutaan dalam pixel art, dibelah untuk menunjukkan tujuh tingkatnya: dewan dengan meja-mejanya di bawah, perpustakaan dan pejabat di atasnya, Winga berhampiran puncak, dan satu ruang tangga di tengah."
+ },
+ "222b3e11200d": {
+  "en": "danger",
+  "t": "bahaya"
+ },
+ "37b366de348a": {
+  "en": "Whoever has a Forway badge",
+  "t": "Sesiapa yang ada Lencana Forway"
+ },
+ "3cad1f8ec031": {
+  "en": "Two views are joined by a door. A door has a spot in each view and an id that never changes. A program checks two rules each time:",
+  "t": "Dua pandangan disambungkan oleh sebuah pintu. Sebuah pintu ada satu tempat dalam setiap pandangan dan satu ID yang tidak pernah berubah. Sebuah program menyemak dua peraturan setiap kali:"
+ },
+ "3d8de9539caf": {
+  "en": "<strong>Sundeath</strong> has two main tunnels, not the web of them that a first draft had.",
+  "t": "<strong>Sundeath</strong> ada dua terowong utama, bukan jaringan terowong seperti dalam draf pertama."
+ },
+ "3f4bd29fecf4": {
+  "en": "Every door leads to a view that exists.",
+  "t": "Setiap pintu membawa ke pandangan yang wujud."
+ },
+ "411a7b89f008": {
+  "en": "A game that doesn't know a kind of view yet leaves it out, together with the doors that lead to it. So new insides can be added before every game can show them.",
+  "t": "Permainan yang belum mengenali sesuatu jenis pandangan akan meninggalkannya, bersama pintu-pintu yang menuju ke situ. Jadi bahagian dalam yang baharu boleh ditambah sebelum setiap permainan boleh menunjukkannya."
+ },
+ "41c78aaf03bd": {
+  "en": "Who may pass",
+  "t": "Siapa yang boleh lalu"
+ },
+ "5064ad71899d": {
+  "en": "\"We will build the pipeline to allow travel everywhere, but only certain people can go certain places\" (Deovandski, 2026-12-25).",
+  "t": "“Kita akan bina saluran paipnya supaya boleh mengembara ke mana-mana, tapi hanya orang tertentu boleh pergi ke tempat tertentu” (Deovandski, 2026-12-25)."
+ },
+ "530b3d84647e": {
+  "en": "Its floors came from asking. The World Lore had a question mark for two of them, and Deovandski filled both in. Forway's own embassy is the lowest floors of its palace, so those two drawings share the code that draws a floor, and a change to one is a change to the other.",
+  "t": "Tingkat-tingkatnya diperoleh dengan bertanya. Lore Dunia ada tanda soal pada dua daripadanya, dan Deovandski mengisi kedua-duanya. Kedutaan Forway sendiri ialah tingkat paling bawah istananya, jadi kedua-dua lukisan itu berkongsi kod yang melukis satu tingkat, dan perubahan pada satu ialah perubahan pada yang lain."
+ },
+ "57e0e3b550b6": {
+  "en": "The Atlas says what is true about a door. It never says what a game does about it.",
+  "t": "Atlas mengatakan apa yang benar tentang sebuah pintu. Ia tidak pernah mengatakan apa yang permainan lakukan dengannya."
+ },
+ "61c9b2b17db7": {
+  "en": "public",
+  "t": "awam"
+ },
+ "631cd0a15f8c": {
+  "en": "People who work there",
+  "t": "Orang yang bekerja di sana"
+ },
+ "64ffe8c5adc3": {
+  "en": "Learning a building by drawing it",
+  "t": "Mengenali bangunan dengan melukisnya"
+ },
+ "6b9c986f1c5d": {
+  "en": "Who may go where",
+  "t": "Siapa boleh ke mana"
+ },
+ "6ccb4b7c39a6": {
+  "en": "staff",
+  "t": "kakitangan"
+ },
+ "780b908b4994": {
+  "en": "<strong>The palace</strong> has to be three times as tall as an embassy. Its stairs go up the middle, \"like a spiral shape. But with hard corners\".",
+  "t": "<strong>Istana itu</strong> mesti tiga kali lebih tinggi daripada kedutaan. Tangganya naik di tengah, “macam bentuk spiral. Tapi dengan bucu yang tajam”."
+ },
+ "7b3e7b60cae3": {
+  "en": "Each of these was wrong at first, and each was found by looking at a picture. A drawing is a good way to ask a question.",
+  "t": "Setiap satunya salah pada mulanya, dan setiap satunya dikesan dengan melihat gambar. Lukisan ialah cara yang baik untuk bertanya soalan."
+ },
+ "800caaa315d1": {
+  "en": "Every door has its other side, so there is always a way back.",
+  "t": "Setiap pintu ada bahagian sebelahnya, jadi sentiasa ada jalan pulang."
+ },
+ "83e6b6fbbd7b": {
+  "en": "Many towns have an embassy, and the lore says they are built alike. So there is one view that all of them share. Whoever walks out of it comes back to the town they came from. A new embassy costs one line.",
+  "t": "Banyak bandar ada kedutaan, dan lore mengatakan semuanya dibina serupa. Jadi ada satu pandangan yang dikongsi semuanya. Sesiapa yang keluar dari situ kembali ke bandar asalnya. Kedutaan baharu hanya memerlukan satu baris."
+ },
+ "9328842ce111": {
+  "en": "In one game a guard may turn the player away at a staff door. In another, a thief may get through it. Both are right about the door.",
+  "t": "Dalam satu permainan, pengawal mungkin menghalau pemain di pintu kakitangan. Dalam permainan lain, seorang pencuri mungkin dapat melepasinya. Kedua-duanya betul tentang pintu itu."
+ },
+ "9b5641a96c41": {
+  "en": "Anyone",
+  "t": "Sesiapa sahaja"
+ },
+ "9b7a896c3bf4": {
+  "en": "Anyone who is brave enough",
+  "t": "Sesiapa yang cukup berani"
+ },
+ "a1c3a796a6ec": {
+  "en": "Whoever is invited",
+  "t": "Sesiapa yang dijemput"
+ },
+ "a1ff008cf906": {
+  "en": "People of that town",
+  "t": "Orang bandar itu"
+ },
+ "a3818a1a6983": {
+  "en": "Doors",
+  "t": "Pintu"
+ },
+ "adac3846b477": {
+  "en": "badge",
+  "t": "Lencana"
+ },
+ "b8f533ac0ebe": {
+  "en": "There are 30 second views. Nineteen are lighthouses, because every lighthouse on the map got one. The others are the inside of Gandew, the outside of Sundeath, an embassy, Forway's palace, and seven views of Sanbi Castle.",
+  "t": "Ada 30 pandangan kedua. Sembilan belas ialah rumah api, kerana setiap rumah api pada peta mendapat satu. Yang lain ialah bahagian dalam Gandew, bahagian luar Sundeath, sebuah kedutaan, istana Forway, dan tujuh pandangan Istana Sanbi."
+ },
+ "b97e6041c777": {
+  "en": "← Towns from above",
+  "t": "← Bandar dari atas"
+ },
+ "c78ec793bb2d": {
+  "en": "One embassy for every town",
+  "t": "Satu kedutaan untuk setiap bandar"
+ },
+ "cd831f48d918": {
+  "en": "The idea came with the first mountain city: \"I think we need to actually propose two views\" (Deovandski, 2026-12-24). One from the outside, and then one from the inside. It grew from there into a stack: the world map, the town, the building, the floor, and back.",
+  "t": "Ideanya datang bersama bandar gunung yang pertama: “Aku rasa kita sebenarnya perlu cadangkan dua pandangan” (Deovandski, 2026-12-24). Satu dari luar, kemudian satu dari dalam. Dari situ ia berkembang menjadi timbunan: peta dunia, bandar, bangunan, tingkat, dan kembali semula."
+ },
+ "d46d6401fe07": {
+  "en": "Going inside · #HusbandOutWorld",
+  "t": "Masuk ke dalam · #HusbandOutWorld"
+ },
+ "d7db4e88922b": {
+  "en": "<strong>Gandew</strong> has its elevators in the middle of the mountain, and stairs scattered around \"like a shopping mall\".",
+  "t": "<strong>Gandew</strong> ada lif di tengah gunung, dan tangga yang bertaburan “macam pusat beli-belah”."
+ },
+ "e688520a1703": {
+  "en": "Places that never stay the same →",
+  "t": "Tempat yang tidak pernah kekal sama →"
+ },
+ "e8d0636f775f": {
+  "en": "Where the desks stand on those floors is settled: \"make sure this is set in stone as to where things are at\" (Deovandski, 2026-12-26). The games open their menus at these spots, so a desk that moved would take a menu with it.",
+  "t": "Di mana meja-meja berada pada tingkat itu sudah ditetapkan: “pastikan kedudukan semua benda ni muktamad” (Deovandski, 2026-12-26). Permainan membuka menunya di tempat-tempat ini, jadi meja yang berpindah akan membawa menunya sekali."
+ },
+ "ea88fbaa99b7": {
+  "en": "closed",
+  "t": "tertutup"
+ },
+ "f8122851dbc0": {
+  "en": "guests",
+  "t": "tetamu"
+ },
+ "f9a03b0de842": {
+  "en": "One place, several views",
+  "t": "Satu tempat, beberapa pandangan"
+ }
+}

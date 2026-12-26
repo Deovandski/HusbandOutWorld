@@ -1,0 +1,126 @@
+{
+ "03b34e8afed0": {
+  "en": "The rules",
+  "t": "Aturannya"
+ },
+ "1245c6147118": {
+  "en": "<strong>History is a value with a date.</strong> The ground stays, and what is true about it changes with the years.",
+  "t": "<strong>Sejarah adalah nilai dengan tanggal.</strong> Tanahnya tetap, dan apa yang benar tentangnya berubah seiring tahun."
+ },
+ "13bfa04dfdd6": {
+  "en": "Ten large regions were split, because their two ends differ too much to share one answer. Three pairs were joined, each a piece of land and the water in it. One highland, Endlessboil, became a zone of its own. The pieces have working names, and Deovandski changes them in the editor: \"Have the names also be editable on vraki-atlas for me to tweak as needed.\"",
+  "t": "Sepuluh wilayah besar dipecah, karena kedua ujungnya terlalu berbeda untuk berbagi satu jawaban. Tiga pasang digabung, masing-masing sebidang tanah dan air di dalamnya. Satu dataran tinggi, Endlessboil, menjadi zona tersendiri. Potongan-potongannya punya nama sementara, dan Deovandski mengubahnya di editor: “Buat namanya juga bisa diedit di vraki-atlas supaya bisa kuutak-atik kalau perlu.”"
+ },
+ "13fc61da34c4": {
+  "en": "About a tenth of the land lay in two regions at once.",
+  "t": "Sekitar sepersepuluh daratan berada di dua wilayah sekaligus."
+ },
+ "182e2eb72d8d": {
+  "en": "Zones",
+  "t": "Zona"
+ },
+ "19d72473b0da": {
+  "en": "<strong>A zone's id never changes,</strong> even when its name does.",
+  "t": "<strong>ID sebuah zona tidak pernah berubah,</strong> meskipun namanya berubah."
+ },
+ "27379ee34e1d": {
+  "en": "One set of borders · #HusbandOutWorld",
+  "t": "Satu set batas · #HusbandOutWorld"
+ },
+ "29d7ff4996e2": {
+  "en": "Deovandski asked for one zoning under everything: \"That way, we establish the zoning and all the structural for fauna, beasts, factions, hash, and everything else on top of the same universal zoning\" (2026-12-24).",
+  "t": "Deovandski meminta satu sistem zona di bawah semuanya: “Dengan begitu, kita menetapkan zonasi dan semua strukturnya untuk fauna, beast, faksi, hash, dan semua yang lain di atas zonasi universal yang sama” (2026-12-24)."
+ },
+ "2a51571a1c57": {
+  "en": "There are 53 zones, in 39 named regions.",
+  "t": "Ada 53 zona, dalam 39 wilayah bernama."
+ },
+ "3a877e8359d6": {
+  "en": "← One world, many games",
+  "t": "← Satu dunia, banyak game"
+ },
+ "3ef80d91d46f": {
+  "en": "A program checks the first two every time the website is built. It says which corner is wrong and between which zones.",
+  "t": "Sebuah program memeriksa dua yang pertama setiap kali situs web dibangun. Program itu memberi tahu sudut mana yang salah dan di antara zona yang mana."
+ },
+ "3f2d7aafef38": {
+  "en": "<strong>Neighbours share their border.</strong> It's one line, not two lines that happen to touch. Moving a corner in the editor moves it for both.",
+  "t": "<strong>Tetangga berbagi batasnya.</strong> Itu satu garis, bukan dua garis yang kebetulan bersentuhan. Memindahkan sebuah sudut di editor memindahkannya untuk keduanya."
+ },
+ "419179656c02": {
+  "en": "<strong>Every spot of the map is in exactly one zone.</strong> No gaps, no overlaps.",
+  "t": "<strong>Setiap titik di peta berada tepat di satu zona.</strong> Tidak ada celah, tidak ada tumpang tindih."
+ },
+ "4e5c25fb4f51": {
+  "en": "A change to a coast had to be made again in every layer, and one was always missed.",
+  "t": "Perubahan pada sebuah pesisir harus diulang di setiap lapisan, dan selalu ada satu yang terlewat."
+ },
+ "65063eb878e8": {
+  "en": "Open land",
+  "t": "Lahan terbuka"
+ },
+ "76aecde4aa22": {
+  "en": "Before proposing anything, every outline was laid over every other one, and the overlaps and gaps were counted. That gave a list of places where two layers disagreed, and each one needed a reason to go one way. Where the Nari Mountains and a forest claimed the same ground, for example, the mountains won.",
+  "t": "Sebelum mengusulkan apa pun, setiap garis luar ditumpuk di atas semua garis lainnya, lalu tumpang tindih dan celahnya dihitung. Hasilnya adalah daftar tempat yang membuat dua lapisan bertentangan, dan masing-masing butuh alasan untuk memilih salah satu. Di tempat Pegunungan Nari dan sebuah hutan memperebutkan tanah yang sama, misalnya, pegunungan yang menang."
+ },
+ "789316dbf472": {
+  "en": "What it changed",
+  "t": "Apa yang berubah"
+ },
+ "79fd079ea8e0": {
+  "en": "Highland",
+  "t": "Dataran tinggi"
+ },
+ "7a49111cd537": {
+  "en": "The 53 zones of the Vraki world map in flat colours: greens for forests, tan for open land, browns for highlands, one swamp, and blues for fresh and salt water. The four kingdoms and Forway are marked.",
+  "t": "Ke-53 zona peta dunia Vraki dalam warna polos: hijau untuk hutan, cokelat muda untuk lahan terbuka, cokelat untuk dataran tinggi, satu rawa, dan biru untuk air tawar dan air asin. Keempat kerajaan dan Forway ditandai."
+ },
+ "7bd0f142d811": {
+  "en": "decided, 2026-12-24",
+  "t": "diputuskan, 2026-12-24"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "Masalahnya"
+ },
+ "ab9f5c2d38e3": {
+  "en": "Every town has a layout →",
+  "t": "Setiap kota punya tata letak →"
+ },
+ "acebf52770c3": {
+  "en": "<strong>A layer never draws.</strong> It says \"this zone, this value\". Where the Winga nests, how dangerous the ground is and which faction holds it are all lists of zones.",
+  "t": "<strong>Sebuah lapisan tidak pernah menggambar.</strong> Lapisan hanya berkata “zona ini, nilai ini”. Di mana Winga bersarang, seberapa berbahaya tanahnya, dan faksi mana yang menguasainya, semuanya adalah daftar zona."
+ },
+ "ad7dbf582c4d": {
+  "en": "The biggest gain came later. The faction history, the climates, the danger levels and the economic regions were all written after the zones, and none of them needed a single new border. Each one is a short list.",
+  "t": "Keuntungan terbesarnya datang belakangan. Sejarah faksi, iklim, tingkat bahaya, dan wilayah ekonomi semuanya ditulis setelah zonanya ada, dan tidak satu pun butuh batas baru. Masing-masing hanya daftar pendek."
+ },
+ "ae95bd5dd4d8": {
+  "en": "What was measured first",
+  "t": "Apa yang diukur lebih dulu"
+ },
+ "b5a4cb30b961": {
+  "en": "Kind of ground",
+  "t": "Jenis tanah"
+ },
+ "ba04f0dff5c3": {
+  "en": "The result",
+  "t": "Hasilnya"
+ },
+ "ca72c5408626": {
+  "en": "Animals, plants, factions, dangers and seas had each been added to the map at a different time. Each layer came with outlines drawn by hand: 112 of them in the end. Put on top of each other, they didn't fit.",
+  "t": "Hewan, tumbuhan, faksi, bahaya, dan laut masing-masing ditambahkan ke peta pada waktu yang berbeda. Setiap lapisan datang dengan garis luar yang digambar tangan: akhirnya ada 112. Ketika ditumpuk, semuanya tidak cocok."
+ },
+ "cdb77c5eb46c": {
+  "en": "The same forest had one edge for its animals and another for its bandits.",
+  "t": "Hutan yang sama punya satu tepi untuk hewannya dan tepi lain untuk banditnya."
+ },
+ "eaf22a19c112": {
+  "en": "The two exceptions",
+  "t": "Dua pengecualian"
+ },
+ "fb2619ae2740": {
+  "en": "Two homes of animals and plants keep an outline of their own, because no set of zones can say them: the coast, which is a thin line along everything, and the fringe of the desert.",
+  "t": "Dua habitat hewan dan tumbuhan tetap memakai garis luarnya sendiri, karena tidak ada kumpulan zona yang bisa menyatakannya: pesisir, yang berupa garis tipis di sepanjang segalanya, dan tepian gurun."
+ }
+}

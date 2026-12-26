@@ -71,6 +71,14 @@
   "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
   "t": "<code translate=\"no\">h</code> è un hash fisso a 32 bit del numero della settimana, riportato tra 0 e 1. Gli stessi passaggi sono nella build e nello script dell'insegna, e <a href=\"/data/castle-mood.json\">castle-mood.json</a> li contiene con esempi svolti, così un gioco può mostrare lo stesso umore."
  },
+ "0d29627fb6a3": {
+  "en": "For anybody who wants to read",
+  "t": "Per chiunque voglia leggere"
+ },
+ "0d2f1e87a1ba": {
+  "en": "The author asked for all the research to be put on a page of its own, over time.",
+  "t": "L'autore ha chiesto che tutta la ricerca venisse messa, col tempo, in una pagina tutta sua."
+ },
  "0d8a7046c8d3": {
   "en": "Store",
   "t": "Archivio"
@@ -259,6 +267,10 @@
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "Tutto ciò che compare in più di un posto viene da una sola fonte e non viene mai incollato due volte: il romanzo, il lore, il glossario, la ricerca, le copie in Markdown e le traduzioni sono tutti costruiti dagli stessi file."
  },
+ "326728b7f64b": {
+  "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. It follows the roads and the coast, never the open ocean, and the desert only by the Sunpathing Towers. The build works out the days, the ways and the nearest embassies and publishes them, so a game only looks them up.",
+  "t": "Una Winga vola per due cerchi stradali al giorno, quindi una lettera impiega la metà dei giorni di un viaggiatore. Vola solo tra ambasciate, e una lettera per qualsiasi altro luogo aspetta in quella più vicina. Segue le strade e la costa, mai l'oceano aperto, e il deserto solo lungo le Torri Sunpathing. La build calcola i giorni, i percorsi e le ambasciate più vicine e li pubblica, così a un gioco basta consultarli."
+ },
  "33c93b0fe80c": {
   "en": "so a mood builds and lingers for a few days",
   "t": "così un umore cresce e si trascina per qualche giorno"
@@ -270,6 +282,10 @@
  "35f49dcfbfb2": {
   "en": "Sent",
   "t": "Invia"
+ },
+ "37220bac0037": {
+  "en": "Research for a tool or a game",
+  "t": "Ricerca per uno strumento o un gioco"
  },
  "38c6bedb5bd6": {
   "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
@@ -338,6 +354,10 @@
  "3ff98aa64ca7": {
   "en": "The build",
   "t": "La build"
+ },
+ "40b7317e164d": {
+  "en": "The paper's copy",
+  "t": "La copia del documento"
  },
  "43229584fd73": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
@@ -443,6 +463,10 @@
   "en": "builds its own version inside the limits",
   "t": "costruisce la propria versione entro i limiti"
  },
+ "59238b3b8008": {
+  "en": "Vraki Atlas's <code translate=\"no\">docs/white-paper/</code> folder",
+  "t": "La cartella <code translate=\"no\">docs/white-paper/</code> di Vraki Atlas"
+ },
  "592405ccd13f": {
   "en": "an hour and a half each",
   "t": "un'ora e mezza ciascuno"
@@ -454,6 +478,10 @@
  "5a86edfbc079": {
   "en": "as the build writes it",
   "t": "così come la scrive la build"
+ },
+ "5addcf33b5c8": {
+  "en": "Each chapter opens with its status: decided by the author, or proposed, which waits for the author. A paper is never a source of lore, so the files for AI readers keep the papers apart from the World Lore and say so.",
+  "t": "Ogni capitolo si apre con il suo stato: deciso dall'autore, oppure proposto, in attesa dell'autore. Un documento non è mai una fonte di lore, quindi i file per i lettori IA tengono i documenti separati dal Lore del mondo e lo dicono."
  },
  "5b75ee62a416": {
   "en": "Who reads it?",
@@ -566,6 +594,10 @@
  "68ae74171b6e": {
   "en": "Vraki Atlas draws the view",
   "t": "Vraki Atlas disegna la vista"
+ },
+ "69218e26c8b3": {
+  "en": "Vraki Atlas works out what several games need to agree on, and its white paper keeps the research. The website shows every chapter. The papers of Sinoi the Fisherman and The Lenders of Vraki are in their own repositories, and the page links to them.",
+  "t": "Vraki Atlas risolve ciò su cui più giochi devono essere d'accordo, e il suo white paper ne conserva la ricerca. Il sito mostra tutti i capitoli. I documenti di Sinoi the Fisherman e The Lenders of Vraki sono nei loro repository, e la pagina rimanda a quelli."
  },
  "6a29f08e06f5": {
   "en": "Saves",
@@ -695,6 +727,14 @@
   "en": "English never waits",
   "t": "L'inglese non aspetta mai"
  },
+ "8459eede4995": {
+  "en": "a page for each chapter",
+  "t": "una pagina per ogni capitolo"
+ },
+ "84850b40197c": {
+  "en": "The other papers are only linked",
+  "t": "Gli altri documenti sono solo linkati"
+ },
  "848baab5ffa1": {
   "en": "A saved text copy",
   "t": "Una copia di testo salvata"
@@ -790,6 +830,10 @@
  "946abb5c5eaf": {
   "en": "from the map file",
   "t": "dal file della mappa"
+ },
+ "9534e96f5531": {
+  "en": "A chapter changes in the same pull request as the thing it describes, so the two stay in step. We worked this reason out ourselves.",
+  "t": "Un capitolo cambia nella stessa pull request della cosa che descrive, così i due restano al passo. Questa ragione l'abbiamo dedotta noi."
  },
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
@@ -931,6 +975,10 @@
   "en": "Code",
   "t": "Codice"
  },
+ "ae8c8672b083": {
+  "en": "They are long, one of them has spoilers, and every page here is translated into every language of the website. We worked this reason out ourselves.",
+  "t": "Sono lunghi, uno di loro contiene spoiler, e ogni pagina qui viene tradotta in tutte le lingue del sito. Questa ragione l'abbiamo dedotta noi."
+ },
  "af2cb037b897": {
   "en": "The form",
   "t": "Il modulo"
@@ -975,6 +1023,10 @@
   "en": "Its travel map",
   "t": "La sua mappa di viaggio"
  },
+ "b9187af0f9a4": {
+  "en": "a chapter for each subject, changed together with the thing it describes",
+  "t": "un capitolo per ogni argomento, cambiato insieme alla cosa che descrive"
+ },
  "ba2214a2a655": {
   "en": "From here to there, with the days and the cost",
   "t": "Da qui a lì, con i giorni e il costo"
@@ -982,6 +1034,10 @@
  "ba43fa6f3ce8": {
   "en": "Search and plain-text copies",
   "t": "Ricerca e copie in testo semplice"
+ },
+ "ba483411bc74": {
+  "en": "what was asked, tried and chosen, and why",
+  "t": "che cosa è stato chiesto, provato e scelto, e perché"
  },
  "bae7d5be7082": {
   "en": "Status",
@@ -1026,6 +1082,10 @@
  "c0c779970ce7": {
   "en": "<code translate=\"no\">content/world-map.json</code>, never copied",
   "t": "<code translate=\"no\">content/world-map.json</code>, mai copiato"
+ },
+ "c0f8f90f72e1": {
+  "en": "From research to a page anybody can read",
+  "t": "Dalla ricerca a una pagina che chiunque può leggere"
  },
  "c1e1753cc8d4": {
   "en": "the source",
@@ -1179,6 +1239,10 @@
   "en": "<code translate=\"no\">/data/badge-maker/</code>: the pictures and the letters' outlines",
   "t": "<code translate=\"no\">/data/badge-maker/</code>: le immagini e i contorni delle lettere"
  },
+ "dc24291f7434": {
+  "en": "<a href=\"/white-papers/\">White Papers</a>, linked from The Writers' Room",
+  "t": "<a href=\"/white-papers/\">White Papers</a>, con un link dalla Stanza degli scrittori"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "Movimento"
@@ -1222,6 +1286,10 @@
  "e19e268f267b": {
   "en": "Online first, text copies offline",
   "t": "Prima online, copie di testo offline"
+ },
+ "e1bf70b231fd": {
+  "en": "Written where the work happens",
+  "t": "Scritto dove si svolge il lavoro"
  },
  "e1ce7804b181": {
   "en": "Never invented",
@@ -1271,6 +1339,10 @@
   "en": "PNG, JPG, WebP, SVG, or a PDF to print",
   "t": "PNG, JPG, WebP, SVG o un PDF da stampare"
  },
+ "ec3c585aef13": {
+  "en": "The White Papers",
+  "t": "I White Papers"
+ },
  "ecc00cc35db9": {
   "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
   "t": "<code translate=\"no\">Legacy/Public/</code>, il vecchio blog, e ogni voce con una Descrizione per il sito"
@@ -1302,6 +1374,10 @@
  "f010a59eb667": {
   "en": "What stays on your device",
   "t": "Cosa resta sul tuo dispositivo"
+ },
+ "f0cf78ba1f63": {
+  "en": "Vraki Atlas writes it down",
+  "t": "Vraki Atlas la mette per iscritto"
  },
  "f1292378312f": {
   "en": "by the author",
@@ -1335,6 +1411,10 @@
   "en": "Your browser's local storage",
   "t": "Lo spazio di archiviazione locale del tuo browser"
  },
+ "f59a4e4f91fa": {
+  "en": "<code translate=\"no\">content/white-papers/vraki-atlas/</code>, a copy nobody edits here, and <code translate=\"no\">content/white-papers.json</code>, the list of papers",
+  "t": "<code translate=\"no\">content/white-papers/vraki-atlas/</code>, una copia che nessuno modifica qui, e <code translate=\"no\">content/white-papers.json</code>, l'elenco dei documenti"
+ },
  "f6b4863031e0": {
   "en": "The switch at the top",
   "t": "L'interruttore in alto"
@@ -1350,6 +1430,10 @@
  "fae0ac4a63da": {
   "en": "fares, ways to travel, nights, food and crossing fees",
   "t": "tariffe, modi di viaggiare, notti, cibo e costi di attraversamento"
+ },
+ "fb06270f7c21": {
+  "en": "Page",
+  "t": "Pagina"
  },
  "fba134d21b5d": {
   "en": "The trip's lane moves only while the map is on screen, and holds still when the device asks for less motion",

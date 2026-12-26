@@ -1,0 +1,170 @@
+{
+ "022624c0f29c": {
+  "en": "proposed",
+  "t": "vorgeschlagen"
+ },
+ "04dfdc1cc00a": {
+  "en": "The official map, the zones and the travel rules, as data that every game reads",
+  "t": "Die offizielle Karte, die Zonen und die Reiseregeln, als Daten, die jedes Spiel liest"
+ },
+ "0bcb68133843": {
+  "en": "<strong>Ids never change, names may.</strong> Everything that points at a place points at its id. So Deovandski can rename a forest without breaking a game.",
+  "t": "<strong>IDs ändern sich nie, Namen dürfen es.</strong> Alles, was auf einen Ort zeigt, zeigt auf seine ID. Deshalb kann Deovandski einen Wald umbenennen, ohne ein Spiel kaputt zu machen."
+ },
+ "17322929f63b": {
+  "en": "What is being worked out: town layouts, faction history, people, trade, fact sheets, and the tools to look at them",
+  "t": "Was gerade ausgearbeitet wird: Grundrisse der Städte, Geschichte der Fraktionen, Menschen, Handel, Faktenblätter und die Werkzeuge, um sie anzuschauen"
+ },
+ "243220b47239": {
+  "en": "HusbandOutWorld",
+  "t": "HusbandOutWorld"
+ },
+ "24b2b02fc0a4": {
+  "en": "Deovandski, 2026-12-25",
+  "t": "Deovandski, 2026-12-25"
+ },
+ "25316455bc24": {
+  "en": "One world, many games · #HusbandOutWorld",
+  "t": "Eine Welt, viele Spiele · #HusbandOutWorld"
+ },
+ "2a5ee69df556": {
+  "en": "Claude suggested it. It waits",
+  "t": "Claude hat es vorgeschlagen. Es wartet"
+ },
+ "426c00d50801": {
+  "en": "Deovandski decided it, on a day that is noted",
+  "t": "Deovandski hat es entschieden, an einem Tag, der vermerkt ist"
+ },
+ "44363ccb8230": {
+  "en": "Word",
+  "t": "Wort"
+ },
+ "46a244c6baa3": {
+  "en": "decided, 2026-12-24 to 2026-12-26",
+  "t": "entschieden, 2026-12-24 bis 2026-12-26"
+ },
+ "46bd8e0a88e2": {
+  "en": "A town that is redrawn on Monday is in the games without anybody typing anything twice.",
+  "t": "Eine Stadt, die am Montag neu gezeichnet wird, ist in den Spielen, ohne dass jemand etwas zweimal getippt hat."
+ },
+ "4b7860512bcc": {
+  "en": "Deovandski asked for a tool that \"lets me interact with the word map, place points, change things, etc., and then generate a JSON file that I'll drop for you to make it official\" (2026-12-24). That was the map editor. Within two days it had also become the answer to a bigger question: what must be the same everywhere, and what may each game decide?",
+  "t": "Deovandski wünschte sich ein Werkzeug, das „mich mit der Weltkarte interagieren, Punkte setzen, Dinge ändern usw. lässt und dann eine JSON-Datei erzeugt, die ich dir hinlege, damit du sie offiziell machst“ (2026-12-24). Das war der Karteneditor. Innerhalb von zwei Tagen war er auch die Antwort auf eine größere Frage geworden: Was muss überall gleich sein, und was darf jedes Spiel selbst entscheiden?"
+ },
+ "4de72a5eb000": {
+  "en": "HusbandOutWorld looks for new work in the Atlas several times a day, and keeps one pull request open with whatever it finds.",
+  "t": "HusbandOutWorld sucht mehrmals am Tag nach neuer Arbeit im Atlas und hält einen Pull Request mit allem offen, was es findet."
+ },
+ "534246a8bf5b": {
+  "en": "<strong>The first press selects, and only what is selected can be dragged.</strong> Moving around the map must never move a village by accident.",
+  "t": "<strong>Der erste Druck wählt aus, und nur Ausgewähltes lässt sich ziehen.</strong> Sich auf der Karte zu bewegen darf nie aus Versehen ein Dorf verschieben."
+ },
+ "53b84689ac13": {
+  "en": "The change goes to its home as a pull request. Deovandski reads it and merges it.",
+  "t": "Die Änderung geht als Pull Request in ihr Zuhause. Deovandski liest ihn und führt ihn zusammen."
+ },
+ "56367c7cbdaa": {
+  "en": "A fact has one home. Everybody else copies it when they build, and nobody edits the copy. That is the rule that keeps the rest standing.",
+  "t": "Ein Fakt hat ein einziges Zuhause. Alle anderen kopieren ihn, wenn sie bauen, und niemand bearbeitet die Kopie. Das ist die Regel, die den Rest zusammenhält."
+ },
+ "5b0660aa24be": {
+  "en": "The novels and the World Lore",
+  "t": "Die Romane und die Weltlore"
+ },
+ "5fc6810dd81c": {
+  "en": "The novels came first, then the World Lore, then the map. After that came Sinoi the Fisherman, a Dungeons &amp; Dragons campaign and The Lenders of Vraki. Each of them needs to know where a village is, how long a road takes and who lives at the end of it. When each one works that out alone, they drift apart: a town moves in one and stays put in another.",
+  "t": "Zuerst kamen die Romane, dann die Weltlore, dann die Karte. Danach kamen Sinoi the Fisherman, eine Dungeons-&amp;-Dragons-Kampagne und The Lenders of Vraki. Jedes davon muss wissen, wo ein Dorf ist, wie lange eine Straße dauert und wer an ihrem Ende wohnt. Wenn jedes das allein ausrechnet, driften sie auseinander: Eine Stadt zieht in einem um und bleibt in einem anderen stehen."
+ },
+ "60b194d83641": {
+  "en": "<strong>No game's code is shared.</strong> The Atlas gives data that any engine can read. A few small programs exist in more than one language, and come with worked examples, so each can be tested against the others.",
+  "t": "<strong>Kein Spiel teilt seinen Code.</strong> Der Atlas liefert Daten, die jede Engine lesen kann. Ein paar kleine Programme gibt es in mehr als einer Sprache, und sie kommen mit durchgerechneten Beispielen, sodass jedes gegen die anderen getestet werden kann."
+ },
+ "6180960e2c7a": {
+  "en": "written",
+  "t": "geschrieben"
+ },
+ "6621cb0fd6ad": {
+  "en": "What is true in the story. Always wins",
+  "t": "Was in der Geschichte wahr ist. Gewinnt immer"
+ },
+ "791236e2aa2a": {
+  "en": "What it keeps",
+  "t": "Was es aufbewahrt"
+ },
+ "83ea5de96cb8": {
+  "en": "Deovandski moves something in the editor and saves a file. The file holds only the changes, and says which version of the map they were made on, so it still fits when the map has moved on since.",
+  "t": "Deovandski verschiebt etwas im Editor und speichert eine Datei. Die Datei enthält nur die Änderungen und sagt, an welcher Version der Karte sie gemacht wurden, also passt sie auch dann noch, wenn die Karte inzwischen weiter ist."
+ },
+ "89867c0e444e": {
+  "en": "The lore already says it. The line names the source",
+  "t": "Die Lore sagt es bereits. Die Zeile nennt die Quelle"
+ },
+ "8d13901ee844": {
+  "en": "The town layouts use two more exact words for what comes from a drawing: <em>drawn</em> is on Deovandski's own maps, and <em>stated</em> is in the lore's text.",
+  "t": "Die Grundrisse der Städte verwenden zwei genauere Wörter für das, was aus einer Zeichnung kommt: <em>gezeichnet</em> steht auf Deovandskis eigenen Karten, und <em>genannt</em> steht im Text der Lore."
+ },
+ "91db15ff8969": {
+  "en": "A program reads the file and says what it would change, and where two changes clash. Nothing is written yet.",
+  "t": "Ein Programm liest die Datei und sagt, was sie ändern würde und wo sich zwei Änderungen in die Quere kommen. Geschrieben wird noch nichts."
+ },
+ "9f49bf388f76": {
+  "en": "Who keeps what",
+  "t": "Wer was aufbewahrt"
+ },
+ "b01ad59b7b5e": {
+  "en": "Saying whose word it is",
+  "t": "Sagen, wessen Wort es ist"
+ },
+ "b01e66972ead": {
+  "en": "Small rules that turned out to matter",
+  "t": "Kleine Regeln, die sich als wichtig erwiesen haben"
+ },
+ "bc481c9618d0": {
+  "en": "Much of the work is filling gaps. The World Lore may say that a town has a market and not where it stands. A program can suggest a spot, but a suggestion must never pass for lore. So every line of every list says whose word it is:",
+  "t": "Ein großer Teil der Arbeit besteht darin, Lücken zu füllen. Die Weltlore sagt vielleicht, dass eine Stadt einen Markt hat, aber nicht, wo er steht. Ein Programm kann eine Stelle vorschlagen, aber ein Vorschlag darf nie als Lore durchgehen. Deshalb sagt jede Zeile jeder Liste, wessen Wort es ist:"
+ },
+ "c0ff8dfc8548": {
+  "en": "How it plays: its rules, its numbers, its look",
+  "t": "Wie es sich spielt: seine Regeln, seine Zahlen, sein Look"
+ },
+ "ce406d828c6b": {
+  "en": "So the Atlas doesn't hold a game. It holds truths and limits. Deovandski put it another way the same day: \"it's more like helping build the system for other games to tap into\".",
+  "t": "Der Atlas enthält also kein Spiel. Er enthält Wahrheiten und Grenzen. Deovandski hat es am selben Tag anders ausgedrückt: „es ist eher so, dass wir helfen, das System zu bauen, an das andere Spiele andocken können“."
+ },
+ "ced2ec30f12e": {
+  "en": "Each game",
+  "t": "Jedes Spiel"
+ },
+ "d724e36aabd3": {
+  "en": "A suggestion that was turned down stays on the list, marked as such. Otherwise somebody would suggest it again a month later.",
+  "t": "Ein abgelehnter Vorschlag bleibt auf der Liste, als solcher markiert. Sonst würde ihn jemand einen Monat später wieder vorschlagen."
+ },
+ "e45bba6f9b2a": {
+  "en": "ruled",
+  "t": "entschieden"
+ },
+ "e56c272a600a": {
+  "en": "One set of borders →",
+  "t": "Ein einziger Satz Grenzen →"
+ },
+ "e5ab65cf23aa": {
+  "en": "The games take it from there the next time they are built.",
+  "t": "Die Spiele holen es sich von dort, wenn sie das nächste Mal gebaut werden."
+ },
+ "f0c18662c469": {
+  "en": "<strong>Skip what you don't know.</strong> A game that meets a new kind of thing leaves it out instead of stopping. That way the Atlas can grow before every game has caught up.",
+  "t": "<strong>Überspring, was du nicht kennst.</strong> Ein Spiel, das auf eine neue Art von Ding trifft, lässt es weg, statt anzuhalten. So kann der Atlas wachsen, bevor jedes Spiel nachgezogen hat."
+ },
+ "f6d9b4df6e5c": {
+  "en": "Why an Atlas",
+  "t": "Warum ein Atlas"
+ },
+ "f82a7b0f5eb9": {
+  "en": "How a change travels",
+  "t": "Wie eine Änderung reist"
+ },
+ "fe478d62d6d1": {
+  "en": "with the [Vraki] Atlas being the boundary, the truths, etc., determining the mechanics, so to speak. Rather than just fully implementing a gamified version of it",
+  "t": "wobei der [Vraki] Atlas die Grenze ist, die Wahrheiten usw., die sozusagen die Mechaniken bestimmen. Statt einfach eine spielerische Version davon komplett umzusetzen"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "2658bba75a13": {
+  "en": "proposed, 2026-12-26. The cold snaps are decided",
+  "t": "提案、2026-12-26。寒波は決定済み"
+ },
+ "2ff9c1d213be": {
+  "en": "The lore says that Sanbi's winter month, Adrian, averages 10 °C. On average days it would never snow there. Deovandski was asked to choose, and picked <strong>cold snaps</strong>: a few days go much deeper, the others are a little milder, and the month keeps its average. Sanbi gets some snow on about 12 days a year.",
+  "t": "設定では、サンビの冬の月アドリアンの平均は10 °Cです。平均的な日には、そこに雪が降ることは決してありません。Deovandskiに選んでもらったところ、答えは<strong>寒波</strong>でした。数日はずっと冷え込み、ほかの日は少し暖かくなり、月の平均は変わりません。サンビでは年におよそ12日、少し雪が降ります。"
+ },
+ "31eb19caf414": {
+  "en": "Danger on the road →",
+  "t": "道の危険 →"
+ },
+ "3a0b7fc8d026": {
+  "en": "Snow in Sanbi",
+  "t": "サンビの雪"
+ },
+ "43e198165358": {
+  "en": "The idea",
+  "t": "アイデア"
+ },
+ "54f8de57f610": {
+  "en": "Who uses it",
+  "t": "誰が使うか"
+ },
+ "67815690e7cc": {
+  "en": "<strong>It drifts.</strong> The first two move from the south-east to the north-west, about 500 km a day. A storm that is over one town today is over the next one tomorrow.",
+  "t": "<strong>流れていく。</strong>最初の2つは南東から北西へ、1日におよそ500 km動きます。今日ある町の上にある嵐は、明日は次の町の上にあります。"
+ },
+ "73b49c41c541": {
+  "en": "<strong>Smooth noise.</strong> Instead of rolling for each town, one roll is made for points of a wide net over the map and the days, and everything between them is blended. Nearby places and following days come out alike. Three nets lie on top of each other: big fronts, small showers, and slow wet or dry seasons.",
+  "t": "<strong>なめらかなノイズ。</strong>町ごとにサイコロを振る代わりに、地図と日付の上に広げた目の粗い網の点に対して1度振り、その間はすべてなめらかに混ぜます。近い場所や続く日は似たものになります。3枚の網が重なっています。大きな前線、小さなにわか雨、そしてゆっくりした雨の多い時期と乾いた時期です。"
+ },
+ "774f8c27bbd5": {
+  "en": "Deovandski, 2026-12-26",
+  "t": "Deovandski、2026-12-26"
+ },
+ "7e0c0b3c54fd": {
+  "en": "← Trade and the two kinds of prices",
+  "t": "← 交易と2種類の価格"
+ },
+ "85459f138407": {
+  "en": "<strong>The World Lore sets the temperature,</strong> by month and by height above the sea. Rain at 2 °C or less falls as snow.",
+  "t": "<strong>気温は世界観が決める。</strong>月と海抜で決まります。2 °C以下の雨は雪になって降ります。"
+ },
+ "8554fb2f6b9e": {
+  "en": "I am thinking of using the date itself as a seed value to determine what the weather is... That way the weather is going to be the same for all games on all those days... And we don't have to store so much information",
+  "t": "日付そのものをシード値にして天気を決めようかと思ってる……そうすれば、その日の天気は全部のゲームで同じになるし……それに、そんなにたくさんの情報を保存しなくて済む"
+ },
+ "86961621fd99": {
+  "en": "A computer's dice aren't really random. Give them the same starting number, the <em>seed</em>, and they roll the same numbers again. If the date is the seed, then Paulin 5th of 1039 always has the same weather, whoever asks.",
+  "t": "コンピューターのサイコロは、本当はランダムではありません。同じ出発点の数、つまり<em>シード</em>を与えれば、また同じ目が出ます。日付がシードなら、1039年パウリン5日の天気は、誰が尋ねてもいつも同じです。"
+ },
+ "8aa66a2fe2ce": {
+  "en": "This has a price. Once games use it, neither that number nor the odds may change, because every day of the past would change with them.",
+  "t": "これには代償があります。いったんゲームが使い始めたら、その数も確率も変えられません。過去のすべての日が一緒に変わってしまうからです。"
+ },
+ "8e562ada2e7e": {
+  "en": "No game does yet. The odds of each climate, the wind, and how warm the desert is still wait for Deovandski. The Lenders of Vraki will stay without weather, because a day there lasts one second.",
+  "t": "まだどのゲームも使っていません。それぞれの気候の確率、風、砂漠の暑さは、まだDeovandskiを待っています。The Lenders of Vrakiは天気なしのままです。あちらでは1日が1秒だからです。"
+ },
+ "971df1551190": {
+  "en": "A forecast needs nothing new. It's the same question about a later day.",
+  "t": "予報に新しいものは何もいりません。もっと先の日について同じことを尋ねるだけです。"
+ },
+ "a82c61d72348": {
+  "en": "It has to agree with the books",
+  "t": "本と一致しなければならない"
+ },
+ "ac25cc3e80ea": {
+  "en": "The same answer everywhere",
+  "t": "どこでも同じ答え"
+ },
+ "b24663a0b062": {
+  "en": "Volumes 1 to 3 have 17 moments with a date and some weather in them. Volume 2 also says that the storms at sea are worse than last year. A made-up sky that contradicts the novels is no use.",
+  "t": "第1巻から第3巻には、日付と天気のある場面が17あります。第2巻には、海の嵐が去年よりひどいとも書かれています。小説と食い違う作り物の空では役に立ちません。"
+ },
+ "c55ea92dab0e": {
+  "en": "The website already did this with the mood of Bahyum Castle (chapter 06). Weather is harder. A mood is one value a day. Weather has a place, it moves, and tomorrow should look a bit like today.",
+  "t": "サイトはすでに、バヒュム城の気分（第06章）でこれをしていました。天気はもっと難しいものです。気分は1日に1つの値です。天気には場所があり、動き、明日は今日に少し似ているはずです。"
+ },
+ "df3827aca54a": {
+  "en": "Weather from the date · #HusbandOutWorld",
+  "t": "日付から出す天気 · #HusbandOutWorld"
+ },
+ "ed2a92d3a8bb": {
+  "en": "The steps exist in three programming languages, for websites, for the games' engine and for tools. Computers can disagree in the last digits of a sine or a power, and one wrong digit could turn rain into sun. So the steps use only whole numbers for the dice, and then plus, minus, times, divided by and square roots, which every computer does alike. 20,000 random questions gave the same answers in all three.",
+  "t": "手順は3つのプログラミング言語で書かれています。ウェブサイト用、ゲームのエンジン用、ツール用です。コンピューターはサインや累乗の最後の数桁で食い違うことがあり、1桁違うだけで雨が晴れになりかねません。だから手順では、サイコロには整数だけを使い、その後は足し算、引き算、掛け算、割り算、平方根だけを使います。これならどのコンピューターでも同じです。無作為に選んだ20,000の質問で、3つとも同じ答えになりました。"
+ },
+ "f6373d9fbb01": {
+  "en": "<strong>The climate decides what \"wet\" means.</strong> There are ten climates over the 53 zones. The same wetness is a shower in a forest and a cloud in the desert.",
+  "t": "<strong>「湿っている」の意味は気候が決める。</strong>53のゾーンには10の気候があります。同じ湿り具合でも、森ではにわか雨、砂漠では雲になります。"
+ },
+ "fabcd9830519": {
+  "en": "There is one number that shifts the whole sky, the same for all of Vraki. So the program tried one number after another, and asked each time: is it raining on the days it rains in the books? The number that was kept is the first that gets all 17 moments right, and the storms too.",
+  "t": "空全体をずらす数が1つあり、ヴラキ全体で同じです。そこでプログラムは数を次々に試し、そのたびに尋ねました。本の中で雨が降る日に、雨が降っているか。採用されたのは、17の場面すべてと、嵐も当てた最初の数です。"
+ }
+}

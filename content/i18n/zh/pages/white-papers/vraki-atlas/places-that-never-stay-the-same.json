@@ -1,0 +1,162 @@
+{
+ "051001d0fc06": {
+  "en": "<strong>Always.</strong> A version that breaks it isn't this castle.",
+  "t": "<strong>永远。</strong>违反它的版本就不是这座城堡。"
+ },
+ "074b1f31cc7e": {
+  "en": "The rooms there are, and who may be in them",
+  "t": "有哪些房间，谁可以在里面"
+ },
+ "08276c4a201b": {
+  "en": "The first idea was a dungeon builder in the Atlas that every game would use. Then Deovandski drew the line somewhere else: the Atlas is the boundary, \"Rather than just fully implementing a gamified version of it\". Games are made in different engines, and a shared dungeon would make them all play alike.",
+  "t": "最初的想法是在 Atlas 里做一个每款游戏都会使用的地下城生成器。后来 Deovandski 把线划在了别处：Atlas 是边界，“而不是直接完整地做出它的一个游戏化版本”。各款游戏用不同的引擎制作，共用一个地下城会让它们玩起来都一个样。"
+ },
+ "0f01ed56a1e3": {
+  "en": "Example",
+  "t": "例子"
+ },
+ "1467e329764b": {
+  "en": "Places that never stay the same · #HusbandOutWorld",
+  "t": "永远在变的地方 · #HusbandOutWorld"
+ },
+ "1d0899932e00": {
+  "en": "The daily mood",
+  "t": "每天的心情"
+ },
+ "1f207bb143eb": {
+  "en": "Kinds",
+  "t": "种类"
+ },
+ "1f8c2a29fc99": {
+  "en": "<strong>Usually.</strong> A game may break it, if it says why.",
+  "t": "<strong>通常。</strong>游戏可以违反它，只要说明原因。"
+ },
+ "3264eb1f3aa9": {
+  "en": "A second sheet describes a cave system whose tunnels are dug anew all the time. Its facts are behind the website's spoiler switch, so they aren't told here. What it proved is that the format holds for something that isn't a building at all: its steps are days of walking instead of rooms, and nothing else about the sheet had to change.",
+  "t": "第二份清单描述的是一个洞穴系统，它的隧道一直在被重新挖掘。它的事实藏在网站的剧透开关后面，所以这里不讲。它证明的是，这种格式也适用于根本不是建筑的东西：它的步骤是行走的天数，而不是房间，除此之外清单里什么都不用改。"
+ },
+ "36dcd0b419d3": {
+  "en": "Limits that a program can check",
+  "t": "程序能检查的限制"
+ },
+ "3f5c94e235b8": {
+  "en": "What they share is a sheet of facts. It has five parts:",
+  "t": "它们共用的是一份事实清单。它有五个部分："
+ },
+ "3f608edda13b": {
+  "en": "What every version has to keep",
+  "t": "每个版本都必须遵守的东西"
+ },
+ "4c72ff6804e2": {
+  "en": "← Going inside",
+  "t": "← 走进里面"
+ },
+ "4d1860c505be": {
+  "en": "What it says",
+  "t": "内容"
+ },
+ "60c9f9798970": {
+  "en": "What doesn't stay the same, and how often",
+  "t": "什么不会保持原样，多久变一次"
+ },
+ "61a0ae3b849d": {
+  "en": "Limits",
+  "t": "限制"
+ },
+ "64fded866e05": {
+  "en": "A fact sheet",
+  "t": "一份事实清单"
+ },
+ "69983dc281af": {
+  "en": "A castle that can't be drawn",
+  "t": "一座无法画出来的城堡"
+ },
+ "722b9c5d7388": {
+  "en": "What each game decides",
+  "t": "由每款游戏决定的东西"
+ },
+ "751083c2d815": {
+  "en": "It is alive and moody",
+  "t": "它是活的，而且喜怒无常"
+ },
+ "75f527181b57": {
+  "en": "Free",
+  "t": "自由"
+ },
+ "76a298e169f0": {
+  "en": "What is true about the place",
+  "t": "关于这个地方的真相"
+ },
+ "88be9d62d71b": {
+  "en": "Part",
+  "t": "部分"
+ },
+ "89b4d5345453": {
+  "en": "\"More enemies the moodier it gets\" is easy to say. For a program, it has to become a question with an answer: make some twenty days in each mood, count the enemies in each, and compare the averages. Twenty days, because on one day chance can turn it around.",
+  "t": "“心情越差，敌人越多”说起来容易。对程序来说，它得变成一个有答案的问题：在每种心情下各造大约二十天，数出每种的敌人，再比较平均数。要二十天，是因为只看一天，运气可能让结果反过来。"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "变化"
+ },
+ "90645b9147bc": {
+  "en": "A check that never complains proves nothing. So for every limit there is an example that breaks that limit and only that one, next to one example that keeps them all. If a game writes its own version of the check, it can try it on these: the good one must pass, and every broken one must be caught.",
+  "t": "从不抱怨的检查什么也证明不了。所以每条限制都有一个只违反这一条的例子，旁边还有一个全部遵守的例子。如果某款游戏自己写了一版检查，就可以拿这些来试：好的必须通过，每个坏的都必须被抓出来。"
+ },
+ "aeff1bc997e9": {
+  "en": "Facts",
+  "t": "事实"
+ },
+ "b44e3256f72e": {
+  "en": "Each fact says whose word it is (chapter 01). Each limit names the fact it comes from, so nobody has to wonder why it's there.",
+  "t": "每个事实都写明是谁说的（第 01 章）。每条限制都写出它来自哪个事实，这样就没有人需要纳闷它为什么在那里。"
+ },
+ "b703bb2bf908": {
+  "en": "The castle is alive and moody, and huge, and in ruins. Deovandski's idea for it \"came from playing and watching stuff about Castlevania, But also the dungeons of Skyrim\" (2026-12-25): many kinds of rooms that shift over time, for science, for storage, for dining and for worse. Asked how often they change, the answer was \"Every day\".",
+  "t": "这座城堡是活的，喜怒无常，巨大，而且是一片废墟。Deovandski 的构想“来自玩和看《恶魔城》相关的东西，但也来自《天际》的地下城”（2026-12-25）：许多种会随时间变动的房间，用于科学、储藏、用餐，还有更糟的用途。问到它们多久变一次，回答是“每天”。"
+ },
+ "b894d3faea52": {
+  "en": "The rooms, every day",
+  "t": "房间，每天"
+ },
+ "bd9272ab0e8c": {
+  "en": "A second sheet",
+  "t": "第二份清单"
+ },
+ "d62fde062390": {
+  "en": "So every limit has a test, and they are of two kinds:",
+  "t": "所以每条限制都有一项测试，分为两种："
+ },
+ "d78d4731bcea": {
+  "en": "The shape, the size, the look",
+  "t": "形状、大小、外观"
+ },
+ "d930f40427bf": {
+  "en": "Seven centuries of factions →",
+  "t": "七个世纪的派系 →"
+ },
+ "db4dd094aff6": {
+  "en": "Rooms of one group stay together, as a wing",
+  "t": "同一组的房间待在一起，成为一翼"
+ },
+ "e04995407e01": {
+  "en": "How to test the test",
+  "t": "如何测试这项测试"
+ },
+ "e05ed041b949": {
+  "en": "decided, 2026-12-25, with some limits proposed",
+  "t": "已决定，2026-12-25，部分限制仍是提议"
+ },
+ "e45dec5e4958": {
+  "en": "On average, a worse mood means more enemies",
+  "t": "平均来说，心情越差，敌人越多"
+ },
+ "eed769bfb1da": {
+  "en": "The castle's mood of the day is the same for everyone who asks, on the website and in every game, because it's worked out from the date. Nothing is stored and nobody has to be told. It's a small thing that was built first as a sign on the website, and it became the pattern for the weather (chapter 11).",
+  "t": "城堡当天的心情，对每个问起的人都一样，无论在网站上还是在每款游戏里，因为它是从日期算出来的。什么都不用存，也不用通知任何人。这是件小事，最初只是网站上的一块牌子，后来却成了天气的范本（第 11 章）。"
+ },
+ "f0065ef59ee7": {
+  "en": "A game writes down what it made, in one simple shape, and the check says which limits hold. It doesn't look at the game's code, and it doesn't care which engine the game uses.",
+  "t": "游戏用一种简单的格式写下它造出了什么，检查程序就会说出哪些限制成立。它不看游戏的代码，也不在乎游戏用哪种引擎。"
+ }
+}

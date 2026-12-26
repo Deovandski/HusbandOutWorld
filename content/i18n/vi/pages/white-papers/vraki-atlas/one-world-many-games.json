@@ -1,0 +1,170 @@
+{
+ "022624c0f29c": {
+  "en": "proposed",
+  "t": "đề xuất"
+ },
+ "04dfdc1cc00a": {
+  "en": "The official map, the zones and the travel rules, as data that every game reads",
+  "t": "Bản đồ chính thức, các vùng và luật đi lại, dưới dạng dữ liệu mà mọi trò chơi đều đọc"
+ },
+ "0bcb68133843": {
+  "en": "<strong>Ids never change, names may.</strong> Everything that points at a place points at its id. So Deovandski can rename a forest without breaking a game.",
+  "t": "<strong>ID không bao giờ đổi, tên thì có thể.</strong> Mọi thứ trỏ đến một nơi đều trỏ đến ID của nó. Nhờ vậy Deovandski có thể đổi tên một khu rừng mà không làm hỏng trò chơi nào."
+ },
+ "17322929f63b": {
+  "en": "What is being worked out: town layouts, faction history, people, trade, fact sheets, and the tools to look at them",
+  "t": "Những gì đang được tìm lời giải: bố cục thị trấn, lịch sử phe phái, con người, thương mại, bảng dữ kiện, và công cụ để xem chúng"
+ },
+ "243220b47239": {
+  "en": "HusbandOutWorld",
+  "t": "HusbandOutWorld"
+ },
+ "24b2b02fc0a4": {
+  "en": "Deovandski, 2026-12-25",
+  "t": "Deovandski, 2026-12-25"
+ },
+ "25316455bc24": {
+  "en": "One world, many games · #HusbandOutWorld",
+  "t": "Một thế giới, nhiều trò chơi · #HusbandOutWorld"
+ },
+ "2a5ee69df556": {
+  "en": "Claude suggested it. It waits",
+  "t": "Claude đã gợi ý. Nó đang chờ"
+ },
+ "426c00d50801": {
+  "en": "Deovandski decided it, on a day that is noted",
+  "t": "Deovandski đã quyết định, vào một ngày được ghi lại"
+ },
+ "44363ccb8230": {
+  "en": "Word",
+  "t": "Từ"
+ },
+ "46a244c6baa3": {
+  "en": "decided, 2026-12-24 to 2026-12-26",
+  "t": "đã quyết định, 2026-12-24 đến 2026-12-26"
+ },
+ "46bd8e0a88e2": {
+  "en": "A town that is redrawn on Monday is in the games without anybody typing anything twice.",
+  "t": "Một thị trấn được vẽ lại vào thứ Hai sẽ có mặt trong các trò chơi mà không ai phải gõ lại điều gì hai lần."
+ },
+ "4b7860512bcc": {
+  "en": "Deovandski asked for a tool that \"lets me interact with the word map, place points, change things, etc., and then generate a JSON file that I'll drop for you to make it official\" (2026-12-24). That was the map editor. Within two days it had also become the answer to a bigger question: what must be the same everywhere, and what may each game decide?",
+  "t": "Deovandski yêu cầu một công cụ “cho mình tương tác với bản đồ thế giới, đặt điểm, thay đổi này nọ, v.v., rồi tạo ra một tệp JSON mà mình sẽ thả cho bạn để biến nó thành chính thức” (2026-12-24). Đó là trình chỉnh sửa bản đồ. Trong vòng hai ngày, nó cũng trở thành câu trả lời cho một câu hỏi lớn hơn: điều gì phải giống nhau ở mọi nơi, và điều gì mỗi trò chơi được tự quyết?"
+ },
+ "4de72a5eb000": {
+  "en": "HusbandOutWorld looks for new work in the Atlas several times a day, and keeps one pull request open with whatever it finds.",
+  "t": "HusbandOutWorld tìm xem có gì mới trong Atlas vài lần mỗi ngày, và luôn để mở một pull request chứa mọi thứ nó tìm thấy."
+ },
+ "534246a8bf5b": {
+  "en": "<strong>The first press selects, and only what is selected can be dragged.</strong> Moving around the map must never move a village by accident.",
+  "t": "<strong>Lần nhấn đầu tiên là chọn, và chỉ thứ đã chọn mới kéo được.</strong> Di chuyển quanh bản đồ không bao giờ được phép vô tình dời một ngôi làng."
+ },
+ "53b84689ac13": {
+  "en": "The change goes to its home as a pull request. Deovandski reads it and merges it.",
+  "t": "Thay đổi đi về nhà của nó dưới dạng một pull request. Deovandski đọc rồi gộp nó vào."
+ },
+ "56367c7cbdaa": {
+  "en": "A fact has one home. Everybody else copies it when they build, and nobody edits the copy. That is the rule that keeps the rest standing.",
+  "t": "Một dữ kiện có một ngôi nhà. Những bên khác sao chép nó khi dựng, và không ai sửa bản sao. Đó là luật giữ cho mọi thứ còn lại đứng vững."
+ },
+ "5b0660aa24be": {
+  "en": "The novels and the World Lore",
+  "t": "Tiểu thuyết và Thế giới quan"
+ },
+ "5fc6810dd81c": {
+  "en": "The novels came first, then the World Lore, then the map. After that came Sinoi the Fisherman, a Dungeons &amp; Dragons campaign and The Lenders of Vraki. Each of them needs to know where a village is, how long a road takes and who lives at the end of it. When each one works that out alone, they drift apart: a town moves in one and stays put in another.",
+  "t": "Tiểu thuyết có trước, rồi đến Thế giới quan, rồi đến bản đồ. Sau đó là Sinoi the Fisherman, một chiến dịch Dungeons &amp; Dragons và The Lenders of Vraki. Mỗi thứ đều cần biết một ngôi làng nằm ở đâu, một con đường đi mất bao lâu và ai sống ở cuối con đường. Khi mỗi bên tự tìm lời giải một mình, chúng dần lệch nhau: một thị trấn dời đi trong trò này mà vẫn đứng yên trong trò kia."
+ },
+ "60b194d83641": {
+  "en": "<strong>No game's code is shared.</strong> The Atlas gives data that any engine can read. A few small programs exist in more than one language, and come with worked examples, so each can be tested against the others.",
+  "t": "<strong>Không trò chơi nào phải chia sẻ mã.</strong> Atlas đưa ra dữ liệu mà engine nào cũng đọc được. Một vài chương trình nhỏ có bằng nhiều ngôn ngữ lập trình, và đi kèm các ví dụ đã giải sẵn, để có thể thử từng cái với những cái còn lại."
+ },
+ "6180960e2c7a": {
+  "en": "written",
+  "t": "đã viết"
+ },
+ "6621cb0fd6ad": {
+  "en": "What is true in the story. Always wins",
+  "t": "Điều gì là thật trong câu chuyện. Luôn thắng"
+ },
+ "791236e2aa2a": {
+  "en": "What it keeps",
+  "t": "Nó giữ gì"
+ },
+ "83ea5de96cb8": {
+  "en": "Deovandski moves something in the editor and saves a file. The file holds only the changes, and says which version of the map they were made on, so it still fits when the map has moved on since.",
+  "t": "Deovandski dời một thứ gì đó trong trình chỉnh sửa rồi lưu một tệp. Tệp chỉ chứa các thay đổi, và ghi rõ chúng được làm trên phiên bản nào của bản đồ, nên nó vẫn khớp khi bản đồ đã đi tiếp từ lúc đó."
+ },
+ "89867c0e444e": {
+  "en": "The lore already says it. The line names the source",
+  "t": "Lore đã nói rồi. Dòng đó nêu tên nguồn"
+ },
+ "8d13901ee844": {
+  "en": "The town layouts use two more exact words for what comes from a drawing: <em>drawn</em> is on Deovandski's own maps, and <em>stated</em> is in the lore's text.",
+  "t": "Bố cục thị trấn dùng thêm hai từ chính xác hơn cho những gì đến từ một bản vẽ: <em>được vẽ</em> là có trên bản đồ của chính Deovandski, và <em>được nêu</em> là có trong phần chữ của lore."
+ },
+ "91db15ff8969": {
+  "en": "A program reads the file and says what it would change, and where two changes clash. Nothing is written yet.",
+  "t": "Một chương trình đọc tệp và nói nó sẽ thay đổi gì, và hai thay đổi đụng nhau ở đâu. Chưa có gì được ghi cả."
+ },
+ "9f49bf388f76": {
+  "en": "Who keeps what",
+  "t": "Ai giữ cái gì"
+ },
+ "b01ad59b7b5e": {
+  "en": "Saying whose word it is",
+  "t": "Nói rõ đó là lời của ai"
+ },
+ "b01e66972ead": {
+  "en": "Small rules that turned out to matter",
+  "t": "Những luật nhỏ hóa ra lại quan trọng"
+ },
+ "bc481c9618d0": {
+  "en": "Much of the work is filling gaps. The World Lore may say that a town has a market and not where it stands. A program can suggest a spot, but a suggestion must never pass for lore. So every line of every list says whose word it is:",
+  "t": "Phần lớn công việc là lấp chỗ trống. Thế giới quan có thể nói một thị trấn có chợ mà không nói chợ nằm ở đâu. Một chương trình có thể gợi ý vị trí, nhưng gợi ý không bao giờ được để lẫn thành lore. Vì vậy mỗi dòng trong mỗi danh sách đều nói đó là lời của ai:"
+ },
+ "c0ff8dfc8548": {
+  "en": "How it plays: its rules, its numbers, its look",
+  "t": "Cách chơi: luật, con số, vẻ ngoài của nó"
+ },
+ "ce406d828c6b": {
+  "en": "So the Atlas doesn't hold a game. It holds truths and limits. Deovandski put it another way the same day: \"it's more like helping build the system for other games to tap into\".",
+  "t": "Vì vậy Atlas không chứa trò chơi. Nó chứa những sự thật và giới hạn. Cùng ngày đó Deovandski nói theo cách khác: “giống như giúp xây hệ thống để các trò chơi khác khai thác thì đúng hơn”."
+ },
+ "ced2ec30f12e": {
+  "en": "Each game",
+  "t": "Mỗi trò chơi"
+ },
+ "d724e36aabd3": {
+  "en": "A suggestion that was turned down stays on the list, marked as such. Otherwise somebody would suggest it again a month later.",
+  "t": "Gợi ý bị từ chối vẫn ở lại trong danh sách, được đánh dấu như vậy. Nếu không thì một tháng sau sẽ có người gợi ý lại."
+ },
+ "e45bba6f9b2a": {
+  "en": "ruled",
+  "t": "đã phán quyết"
+ },
+ "e56c272a600a": {
+  "en": "One set of borders →",
+  "t": "Một bộ đường biên →"
+ },
+ "e5ab65cf23aa": {
+  "en": "The games take it from there the next time they are built.",
+  "t": "Các trò chơi lấy từ đó vào lần dựng kế tiếp."
+ },
+ "f0c18662c469": {
+  "en": "<strong>Skip what you don't know.</strong> A game that meets a new kind of thing leaves it out instead of stopping. That way the Atlas can grow before every game has caught up.",
+  "t": "<strong>Bỏ qua những gì bạn không biết.</strong> Trò chơi gặp một loại thứ mới thì bỏ qua nó thay vì dừng lại. Nhờ vậy Atlas có thể lớn lên trước khi mọi trò chơi theo kịp."
+ },
+ "f6d9b4df6e5c": {
+  "en": "Why an Atlas",
+  "t": "Vì sao cần một Atlas"
+ },
+ "f82a7b0f5eb9": {
+  "en": "How a change travels",
+  "t": "Một thay đổi đi như thế nào"
+ },
+ "fe478d62d6d1": {
+  "en": "with the [Vraki] Atlas being the boundary, the truths, etc., determining the mechanics, so to speak. Rather than just fully implementing a gamified version of it",
+  "t": "với [Vraki] Atlas là ranh giới, là những sự thật, v.v., quyết định cơ chế, đại loại vậy. Thay vì làm luôn trọn vẹn một phiên bản trò chơi của nó"
+ }
+}

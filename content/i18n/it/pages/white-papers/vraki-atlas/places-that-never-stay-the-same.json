@@ -1,0 +1,162 @@
+{
+ "051001d0fc06": {
+  "en": "<strong>Always.</strong> A version that breaks it isn't this castle.",
+  "t": "<strong>Sempre.</strong> Una versione che lo infrange non è questo castello."
+ },
+ "074b1f31cc7e": {
+  "en": "The rooms there are, and who may be in them",
+  "t": "Le stanze che ci sono, e chi può trovarsi dentro"
+ },
+ "08276c4a201b": {
+  "en": "The first idea was a dungeon builder in the Atlas that every game would use. Then Deovandski drew the line somewhere else: the Atlas is the boundary, \"Rather than just fully implementing a gamified version of it\". Games are made in different engines, and a shared dungeon would make them all play alike.",
+  "t": "La prima idea era un costruttore di dungeon nell'Atlas che ogni gioco avrebbe usato. Poi Deovandski ha tracciato la linea altrove: l'Atlas è il confine, “Invece di implementarne semplicemente per intero una versione gamificata”. I giochi sono fatti con motori diversi, e un dungeon condiviso li renderebbe tutti uguali da giocare."
+ },
+ "0f01ed56a1e3": {
+  "en": "Example",
+  "t": "Esempio"
+ },
+ "1467e329764b": {
+  "en": "Places that never stay the same · #HusbandOutWorld",
+  "t": "Luoghi che non restano mai uguali · #HusbandOutWorld"
+ },
+ "1d0899932e00": {
+  "en": "The daily mood",
+  "t": "L'umore del giorno"
+ },
+ "1f207bb143eb": {
+  "en": "Kinds",
+  "t": "Tipi"
+ },
+ "1f8c2a29fc99": {
+  "en": "<strong>Usually.</strong> A game may break it, if it says why.",
+  "t": "<strong>Di solito.</strong> Un gioco può infrangerlo, se dice perché."
+ },
+ "3264eb1f3aa9": {
+  "en": "A second sheet describes a cave system whose tunnels are dug anew all the time. Its facts are behind the website's spoiler switch, so they aren't told here. What it proved is that the format holds for something that isn't a building at all: its steps are days of walking instead of rooms, and nothing else about the sheet had to change.",
+  "t": "Una seconda scheda descrive un sistema di grotte le cui gallerie vengono scavate di nuovo in continuazione. I suoi fatti stanno dietro l'interruttore degli spoiler del sito, quindi qui non si raccontano. Ciò che ha dimostrato è che il formato regge per qualcosa che non è affatto un edificio: i suoi passi sono giorni di cammino invece che stanze, e nient'altro della scheda è dovuto cambiare."
+ },
+ "36dcd0b419d3": {
+  "en": "Limits that a program can check",
+  "t": "Limiti che un programma può controllare"
+ },
+ "3f5c94e235b8": {
+  "en": "What they share is a sheet of facts. It has five parts:",
+  "t": "Ciò che condividono è una scheda dei fatti. Ha cinque parti:"
+ },
+ "3f608edda13b": {
+  "en": "What every version has to keep",
+  "t": "Che cosa ogni versione deve rispettare"
+ },
+ "4c72ff6804e2": {
+  "en": "← Going inside",
+  "t": "← Andare dentro"
+ },
+ "4d1860c505be": {
+  "en": "What it says",
+  "t": "Che cosa dice"
+ },
+ "60c9f9798970": {
+  "en": "What doesn't stay the same, and how often",
+  "t": "Che cosa non resta uguale, e ogni quanto"
+ },
+ "61a0ae3b849d": {
+  "en": "Limits",
+  "t": "Limiti"
+ },
+ "64fded866e05": {
+  "en": "A fact sheet",
+  "t": "Una scheda dei fatti"
+ },
+ "69983dc281af": {
+  "en": "A castle that can't be drawn",
+  "t": "Un castello che non si può disegnare"
+ },
+ "722b9c5d7388": {
+  "en": "What each game decides",
+  "t": "Che cosa decide ogni gioco"
+ },
+ "751083c2d815": {
+  "en": "It is alive and moody",
+  "t": "È vivo e lunatico"
+ },
+ "75f527181b57": {
+  "en": "Free",
+  "t": "Libero"
+ },
+ "76a298e169f0": {
+  "en": "What is true about the place",
+  "t": "Ciò che è vero del luogo"
+ },
+ "88be9d62d71b": {
+  "en": "Part",
+  "t": "Parte"
+ },
+ "89b4d5345453": {
+  "en": "\"More enemies the moodier it gets\" is easy to say. For a program, it has to become a question with an answer: make some twenty days in each mood, count the enemies in each, and compare the averages. Twenty days, because on one day chance can turn it around.",
+  "t": "“Più nemici quanto più è di cattivo umore” è facile da dire. Per un programma deve diventare una domanda con una risposta: crea una ventina di giorni per ogni umore, conta i nemici in ciascuno e confronta le medie. Venti giorni, perché in un giorno solo il caso può ribaltare tutto."
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "Cambiamenti"
+ },
+ "90645b9147bc": {
+  "en": "A check that never complains proves nothing. So for every limit there is an example that breaks that limit and only that one, next to one example that keeps them all. If a game writes its own version of the check, it can try it on these: the good one must pass, and every broken one must be caught.",
+  "t": "Un controllo che non si lamenta mai non dimostra niente. Quindi per ogni limite c'è un esempio che infrange quel limite e solo quello, accanto a un esempio che li rispetta tutti. Se un gioco scrive la propria versione del controllo, può provarla su questi: quello buono deve passare, e ognuno di quelli rotti deve essere scoperto."
+ },
+ "aeff1bc997e9": {
+  "en": "Facts",
+  "t": "Fatti"
+ },
+ "b44e3256f72e": {
+  "en": "Each fact says whose word it is (chapter 01). Each limit names the fact it comes from, so nobody has to wonder why it's there.",
+  "t": "Ogni fatto dice di chi è la parola (capitolo 01). Ogni limite nomina il fatto da cui viene, così nessuno deve chiedersi perché è lì."
+ },
+ "b703bb2bf908": {
+  "en": "The castle is alive and moody, and huge, and in ruins. Deovandski's idea for it \"came from playing and watching stuff about Castlevania, But also the dungeons of Skyrim\" (2026-12-25): many kinds of rooms that shift over time, for science, for storage, for dining and for worse. Asked how often they change, the answer was \"Every day\".",
+  "t": "Il castello è vivo e lunatico, ed enorme, e in rovina. L'idea di Deovandski “è venuta giocando e guardando roba su Castlevania, Ma anche i dungeon di Skyrim” (2026-12-25): tanti tipi di stanze che cambiano col tempo, per la scienza, per il magazzino, per cenare e per cose peggiori. Alla domanda su ogni quanto cambiano, la risposta è stata “Ogni giorno”."
+ },
+ "b894d3faea52": {
+  "en": "The rooms, every day",
+  "t": "Le stanze, ogni giorno"
+ },
+ "bd9272ab0e8c": {
+  "en": "A second sheet",
+  "t": "Una seconda scheda"
+ },
+ "d62fde062390": {
+  "en": "So every limit has a test, and they are of two kinds:",
+  "t": "Quindi ogni limite ha una prova, e ce ne sono di due tipi:"
+ },
+ "d78d4731bcea": {
+  "en": "The shape, the size, the look",
+  "t": "La forma, la grandezza, l'aspetto"
+ },
+ "d930f40427bf": {
+  "en": "Seven centuries of factions →",
+  "t": "Sette secoli di fazioni →"
+ },
+ "db4dd094aff6": {
+  "en": "Rooms of one group stay together, as a wing",
+  "t": "Le stanze di uno stesso gruppo stanno insieme, come un'ala"
+ },
+ "e04995407e01": {
+  "en": "How to test the test",
+  "t": "Come mettere alla prova la prova"
+ },
+ "e05ed041b949": {
+  "en": "decided, 2026-12-25, with some limits proposed",
+  "t": "deciso, 2026-12-25, con alcuni limiti proposti"
+ },
+ "e45dec5e4958": {
+  "en": "On average, a worse mood means more enemies",
+  "t": "In media, un umore peggiore vuol dire più nemici"
+ },
+ "eed769bfb1da": {
+  "en": "The castle's mood of the day is the same for everyone who asks, on the website and in every game, because it's worked out from the date. Nothing is stored and nobody has to be told. It's a small thing that was built first as a sign on the website, and it became the pattern for the weather (chapter 11).",
+  "t": "L'umore del castello del giorno è lo stesso per chiunque lo chieda, sul sito e in ogni gioco, perché si ricava dalla data. Niente viene conservato e nessuno va avvisato. È una piccola cosa costruita all'inizio come un cartello sul sito, ed è diventata il modello per il meteo (capitolo 11)."
+ },
+ "f0065ef59ee7": {
+  "en": "A game writes down what it made, in one simple shape, and the check says which limits hold. It doesn't look at the game's code, and it doesn't care which engine the game uses.",
+  "t": "Un gioco annota ciò che ha creato, in un formato semplice, e il controllo dice quali limiti reggono. Non guarda il codice del gioco, e non gli importa quale motore il gioco usa."
+ }
+}

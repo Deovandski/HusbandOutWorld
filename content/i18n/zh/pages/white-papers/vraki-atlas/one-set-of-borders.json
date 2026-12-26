@@ -1,0 +1,126 @@
+{
+ "03b34e8afed0": {
+  "en": "The rules",
+  "t": "规则"
+ },
+ "1245c6147118": {
+  "en": "<strong>History is a value with a date.</strong> The ground stays, and what is true about it changes with the years.",
+  "t": "<strong>历史是带日期的值。</strong>土地不变，关于它的事实随年份而变。"
+ },
+ "13bfa04dfdd6": {
+  "en": "Ten large regions were split, because their two ends differ too much to share one answer. Three pairs were joined, each a piece of land and the water in it. One highland, Endlessboil, became a zone of its own. The pieces have working names, and Deovandski changes them in the editor: \"Have the names also be editable on vraki-atlas for me to tweak as needed.\"",
+  "t": "十个大地区被拆开了，因为它们的两端差别太大，没法共用一个答案。三对被合并了，每一对都是一块陆地和其中的水域。有一片高地，恩德莱斯博伊尔，自成一个分区。这些分块用的是暂定名字，Deovandski 会在编辑器里改：“让名字也能在 vraki-atlas 上编辑，好让我按需要调整。”"
+ },
+ "13fc61da34c4": {
+  "en": "About a tenth of the land lay in two regions at once.",
+  "t": "大约十分之一的陆地同时属于两个地区。"
+ },
+ "182e2eb72d8d": {
+  "en": "Zones",
+  "t": "分区数"
+ },
+ "19d72473b0da": {
+  "en": "<strong>A zone's id never changes,</strong> even when its name does.",
+  "t": "<strong>分区的 id 永不改变，</strong>即使名字改了也一样。"
+ },
+ "27379ee34e1d": {
+  "en": "One set of borders · #HusbandOutWorld",
+  "t": "一套边界 · #HusbandOutWorld"
+ },
+ "29d7ff4996e2": {
+  "en": "Deovandski asked for one zoning under everything: \"That way, we establish the zoning and all the structural for fauna, beasts, factions, hash, and everything else on top of the same universal zoning\" (2026-12-24).",
+  "t": "Deovandski 要求在一切之下有一套分区：“这样，我们就确立了分区，动物、魔兽、派系、哈什和其他一切的结构都建立在同一套通用分区之上”（2026-12-24）。"
+ },
+ "2a51571a1c57": {
+  "en": "There are 53 zones, in 39 named regions.",
+  "t": "一共有 53 个分区，分属 39 个有名字的地区。"
+ },
+ "3a877e8359d6": {
+  "en": "← One world, many games",
+  "t": "← 一个世界，许多游戏"
+ },
+ "3ef80d91d46f": {
+  "en": "A program checks the first two every time the website is built. It says which corner is wrong and between which zones.",
+  "t": "每次构建网站时，程序都会检查前两条。它会说出哪个拐角错了，错在哪两个分区之间。"
+ },
+ "3f2d7aafef38": {
+  "en": "<strong>Neighbours share their border.</strong> It's one line, not two lines that happen to touch. Moving a corner in the editor moves it for both.",
+  "t": "<strong>相邻的分区共用边界。</strong>那是一条线，而不是碰巧挨在一起的两条线。在编辑器里移动一个拐角，两边就一起移动。"
+ },
+ "419179656c02": {
+  "en": "<strong>Every spot of the map is in exactly one zone.</strong> No gaps, no overlaps.",
+  "t": "<strong>地图上的每一点都恰好在一个分区里。</strong>没有空隙，没有重叠。"
+ },
+ "4e5c25fb4f51": {
+  "en": "A change to a coast had to be made again in every layer, and one was always missed.",
+  "t": "海岸一有改动，就得在每个图层里重做一遍，而且总会漏掉一个。"
+ },
+ "65063eb878e8": {
+  "en": "Open land",
+  "t": "开阔地"
+ },
+ "76aecde4aa22": {
+  "en": "Before proposing anything, every outline was laid over every other one, and the overlaps and gaps were counted. That gave a list of places where two layers disagreed, and each one needed a reason to go one way. Where the Nari Mountains and a forest claimed the same ground, for example, the mountains won.",
+  "t": "在提出任何方案之前，我们把每个轮廓都和其他所有轮廓叠在一起，数出了重叠和空隙。这样就得到了一份两个图层互相矛盾的地方的清单，每一处都需要一个理由来决定取哪边。比如，纳里山脉和一片森林都占了同一块地时，山脉赢了。"
+ },
+ "789316dbf472": {
+  "en": "What it changed",
+  "t": "它改变了什么"
+ },
+ "79fd079ea8e0": {
+  "en": "Highland",
+  "t": "高地"
+ },
+ "7a49111cd537": {
+  "en": "The 53 zones of the Vraki world map in flat colours: greens for forests, tan for open land, browns for highlands, one swamp, and blues for fresh and salt water. The four kingdoms and Forway are marked.",
+  "t": "弗拉基世界地图的 53 个分区，用纯色表示：绿色是森林，浅褐色是开阔地，棕色是高地，还有一片沼泽，蓝色是淡水和咸水。图上标出了四个王国和福威。"
+ },
+ "7bd0f142d811": {
+  "en": "decided, 2026-12-24",
+  "t": "已决定，2026-12-24"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "问题"
+ },
+ "ab9f5c2d38e3": {
+  "en": "Every town has a layout →",
+  "t": "每座城镇都有布局 →"
+ },
+ "acebf52770c3": {
+  "en": "<strong>A layer never draws.</strong> It says \"this zone, this value\". Where the Winga nests, how dangerous the ground is and which faction holds it are all lists of zones.",
+  "t": "<strong>图层从不画线。</strong>它只说“这个分区，这个值”。温加在哪里筑巢、地面有多危险、哪个派系占着它，全都是分区的列表。"
+ },
+ "ad7dbf582c4d": {
+  "en": "The biggest gain came later. The faction history, the climates, the danger levels and the economic regions were all written after the zones, and none of them needed a single new border. Each one is a short list.",
+  "t": "最大的收获来得更晚。派系历史、气候、危险等级和经济区域都是在分区之后写的，而它们没有一个需要新的边界。每一个都只是一份短短的列表。"
+ },
+ "ae95bd5dd4d8": {
+  "en": "What was measured first",
+  "t": "先量了什么"
+ },
+ "b5a4cb30b961": {
+  "en": "Kind of ground",
+  "t": "地形种类"
+ },
+ "ba04f0dff5c3": {
+  "en": "The result",
+  "t": "结果"
+ },
+ "ca72c5408626": {
+  "en": "Animals, plants, factions, dangers and seas had each been added to the map at a different time. Each layer came with outlines drawn by hand: 112 of them in the end. Put on top of each other, they didn't fit.",
+  "t": "动物、植物、派系、危险和海域，都是在不同时候加到地图上的。每个图层都带着手绘的轮廓：到最后一共有 112 个。把它们叠在一起，彼此对不上。"
+ },
+ "cdb77c5eb46c": {
+  "en": "The same forest had one edge for its animals and another for its bandits.",
+  "t": "同一片森林，对动物来说是一条边缘，对强盗来说是另一条。"
+ },
+ "eaf22a19c112": {
+  "en": "The two exceptions",
+  "t": "两个例外"
+ },
+ "fb2619ae2740": {
+  "en": "Two homes of animals and plants keep an outline of their own, because no set of zones can say them: the coast, which is a thin line along everything, and the fringe of the desert.",
+  "t": "有两处动植物的栖息地保留了自己的轮廓，因为没有哪组分区能表达它们：海岸，它是沿着一切的一条细线；还有沙漠的边缘地带。"
+ }
+}

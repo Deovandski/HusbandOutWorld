@@ -71,6 +71,14 @@
   "en": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood.",
   "t": "<code translate=\"no\">h</code> là một mã băm 32 bit cố định của số thứ tự tuần, quy về khoảng từ 0 đến 1. Các bước giống nhau có trong bản build và trong script của tấm biển, và <a href=\"/data/castle-mood.json\">castle-mood.json</a> chứa chúng cùng các ví dụ đã tính sẵn, để một trò chơi có thể hiện cùng tâm trạng."
  },
+ "0d29627fb6a3": {
+  "en": "For anybody who wants to read",
+  "t": "Dành cho bất cứ ai muốn đọc"
+ },
+ "0d2f1e87a1ba": {
+  "en": "The author asked for all the research to be put on a page of its own, over time.",
+  "t": "Tác giả yêu cầu đưa dần toàn bộ phần nghiên cứu lên một trang riêng."
+ },
  "0d8a7046c8d3": {
   "en": "Store",
   "t": "Nơi chứa"
@@ -259,6 +267,10 @@
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "Bất cứ thứ gì hiện ở nhiều chỗ đều đến từ một nguồn và không bao giờ bị dán hai lần: tiểu thuyết, lore, thuật ngữ, tìm kiếm, các bản sao Markdown và các bản dịch đều được dựng từ cùng những tệp đó."
  },
+ "326728b7f64b": {
+  "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. It follows the roads and the coast, never the open ocean, and the desert only by the Sunpathing Towers. The build works out the days, the ways and the nearest embassies and publishes them, so a game only looks them up.",
+  "t": "Một con Winga bay hai vòng trên đường mỗi ngày, nên một lá thư mất nửa số ngày của người đi đường. Nó chỉ bay giữa các đại sứ quán, và thư gửi đến bất kỳ nơi nào khác sẽ chờ ở đại sứ quán gần nhất. Nó bay theo đường và bờ biển, không bao giờ băng qua đại dương mở, và chỉ qua sa mạc theo các Tháp Sunpathing. Bản build tính số ngày, đường bay và các đại sứ quán gần nhất rồi công bố, nên trò chơi chỉ cần tra cứu."
+ },
  "33c93b0fe80c": {
   "en": "so a mood builds and lingers for a few days",
   "t": "để một tâm trạng dâng lên và kéo dài vài ngày"
@@ -270,6 +282,10 @@
  "35f49dcfbfb2": {
   "en": "Sent",
   "t": "Gửi đi"
+ },
+ "37220bac0037": {
+  "en": "Research for a tool or a game",
+  "t": "Nghiên cứu cho một công cụ hoặc một trò chơi"
  },
  "38c6bedb5bd6": {
   "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
@@ -338,6 +354,10 @@
  "3ff98aa64ca7": {
   "en": "The build",
   "t": "Bản build"
+ },
+ "40b7317e164d": {
+  "en": "The paper's copy",
+  "t": "Bản sao của tài liệu"
  },
  "43229584fd73": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. The pages of this website don't.",
@@ -443,6 +463,10 @@
   "en": "builds its own version inside the limits",
   "t": "xây dựng phiên bản riêng trong các giới hạn"
  },
+ "59238b3b8008": {
+  "en": "Vraki Atlas's <code translate=\"no\">docs/white-paper/</code> folder",
+  "t": "Thư mục <code translate=\"no\">docs/white-paper/</code> của Vraki Atlas"
+ },
  "592405ccd13f": {
   "en": "an hour and a half each",
   "t": "mỗi cái một tiếng rưỡi"
@@ -454,6 +478,10 @@
  "5a86edfbc079": {
   "en": "as the build writes it",
   "t": "đúng như bản build viết ra"
+ },
+ "5addcf33b5c8": {
+  "en": "Each chapter opens with its status: decided by the author, or proposed, which waits for the author. A paper is never a source of lore, so the files for AI readers keep the papers apart from the World Lore and say so.",
+  "t": "Mỗi chương mở đầu bằng trạng thái của nó: đã được tác giả quyết định, hoặc mới đề xuất và còn chờ tác giả. Một tài liệu không bao giờ là nguồn của lore, nên các tệp dành cho AI đọc để tài liệu tách khỏi Thế giới quan và nói rõ điều đó."
  },
  "5b75ee62a416": {
   "en": "Who reads it?",
@@ -566,6 +594,10 @@
  "68ae74171b6e": {
   "en": "Vraki Atlas draws the view",
   "t": "Vraki Atlas vẽ hình nhìn"
+ },
+ "69218e26c8b3": {
+  "en": "Vraki Atlas works out what several games need to agree on, and its white paper keeps the research. The website shows every chapter. The papers of Sinoi the Fisherman and The Lenders of Vraki are in their own repositories, and the page links to them.",
+  "t": "Vraki Atlas tìm lời giải cho những gì nhiều trò chơi cần thống nhất, và white paper của nó lưu lại phần nghiên cứu. Trang web hiển thị mọi chương. Tài liệu của Sinoi the Fisherman và The Lenders of Vraki nằm trong kho mã riêng của chúng, và trang này dẫn link tới đó."
  },
  "6a29f08e06f5": {
   "en": "Saves",
@@ -695,6 +727,14 @@
   "en": "English never waits",
   "t": "Tiếng Anh không bao giờ phải chờ"
  },
+ "8459eede4995": {
+  "en": "a page for each chapter",
+  "t": "mỗi chương một trang"
+ },
+ "84850b40197c": {
+  "en": "The other papers are only linked",
+  "t": "Các tài liệu khác chỉ được dẫn link"
+ },
  "848baab5ffa1": {
   "en": "A saved text copy",
   "t": "Bản văn bản đã lưu"
@@ -790,6 +830,10 @@
  "946abb5c5eaf": {
   "en": "from the map file",
   "t": "từ tệp bản đồ"
+ },
+ "9534e96f5531": {
+  "en": "A chapter changes in the same pull request as the thing it describes, so the two stay in step. We worked this reason out ourselves.",
+  "t": "Một chương thay đổi trong cùng pull request với thứ mà nó mô tả, nên hai bên luôn khớp nhau. Lý do này do chúng tôi tự suy ra."
  },
  "95354975d161": {
   "en": "each paragraph, heading or button, named by a hash of its English",
@@ -931,6 +975,10 @@
   "en": "Code",
   "t": "Mã"
  },
+ "ae8c8672b083": {
+  "en": "They are long, one of them has spoilers, and every page here is translated into every language of the website. We worked this reason out ourselves.",
+  "t": "Chúng dài, một trong số đó có tiết lộ nội dung, và mọi trang ở đây đều được dịch sang mọi ngôn ngữ của trang web. Lý do này do chúng tôi tự suy ra."
+ },
  "af2cb037b897": {
   "en": "The form",
   "t": "Biểu mẫu"
@@ -975,6 +1023,10 @@
   "en": "Its travel map",
   "t": "Bản đồ du hành của nó"
  },
+ "b9187af0f9a4": {
+  "en": "a chapter for each subject, changed together with the thing it describes",
+  "t": "mỗi chủ đề một chương, thay đổi cùng với thứ mà nó mô tả"
+ },
  "ba2214a2a655": {
   "en": "From here to there, with the days and the cost",
   "t": "Từ đây tới đó, kèm số ngày và chi phí"
@@ -982,6 +1034,10 @@
  "ba43fa6f3ce8": {
   "en": "Search and plain-text copies",
   "t": "Tìm kiếm và bản văn bản thuần"
+ },
+ "ba483411bc74": {
+  "en": "what was asked, tried and chosen, and why",
+  "t": "đã hỏi gì, thử gì, chọn gì và vì sao"
  },
  "bae7d5be7082": {
   "en": "Status",
@@ -1026,6 +1082,10 @@
  "c0c779970ce7": {
   "en": "<code translate=\"no\">content/world-map.json</code>, never copied",
   "t": "<code translate=\"no\">content/world-map.json</code>, không bao giờ sao chép"
+ },
+ "c0f8f90f72e1": {
+  "en": "From research to a page anybody can read",
+  "t": "Từ nghiên cứu đến một trang ai cũng đọc được"
  },
  "c1e1753cc8d4": {
   "en": "the source",
@@ -1179,6 +1239,10 @@
   "en": "<code translate=\"no\">/data/badge-maker/</code>: the pictures and the letters' outlines",
   "t": "<code translate=\"no\">/data/badge-maker/</code>: hình ảnh và đường viền của chữ"
  },
+ "dc24291f7434": {
+  "en": "<a href=\"/white-papers/\">White Papers</a>, linked from The Writers' Room",
+  "t": "<a href=\"/white-papers/\">White Papers</a>, có link từ Phòng của người viết"
+ },
  "dc812752b758": {
   "en": "Movement",
   "t": "Chuyển động"
@@ -1222,6 +1286,10 @@
  "e19e268f267b": {
   "en": "Online first, text copies offline",
   "t": "Trực tuyến trước, bản văn bản khi ngoại tuyến"
+ },
+ "e1bf70b231fd": {
+  "en": "Written where the work happens",
+  "t": "Viết ngay tại nơi công việc diễn ra"
  },
  "e1ce7804b181": {
   "en": "Never invented",
@@ -1271,6 +1339,10 @@
   "en": "PNG, JPG, WebP, SVG, or a PDF to print",
   "t": "PNG, JPG, WebP, SVG hoặc PDF để in"
  },
+ "ec3c585aef13": {
+  "en": "The White Papers",
+  "t": "White Papers"
+ },
  "ecc00cc35db9": {
   "en": "<code translate=\"no\">Legacy/Public/</code>, the old blog, and every entry with a Website Description",
   "t": "<code translate=\"no\">Legacy/Public/</code>, blog cũ, và mọi mục có Mô tả cho trang web"
@@ -1302,6 +1374,10 @@
  "f010a59eb667": {
   "en": "What stays on your device",
   "t": "Những gì ở lại trên thiết bị của bạn"
+ },
+ "f0cf78ba1f63": {
+  "en": "Vraki Atlas writes it down",
+  "t": "Vraki Atlas ghi lại"
  },
  "f1292378312f": {
   "en": "by the author",
@@ -1335,6 +1411,10 @@
   "en": "Your browser's local storage",
   "t": "Bộ nhớ cục bộ của trình duyệt"
  },
+ "f59a4e4f91fa": {
+  "en": "<code translate=\"no\">content/white-papers/vraki-atlas/</code>, a copy nobody edits here, and <code translate=\"no\">content/white-papers.json</code>, the list of papers",
+  "t": "<code translate=\"no\">content/white-papers/vraki-atlas/</code>, bản sao không ai sửa ở đây, và <code translate=\"no\">content/white-papers.json</code>, danh sách các tài liệu"
+ },
  "f6b4863031e0": {
   "en": "The switch at the top",
   "t": "Công tắc ở trên cùng"
@@ -1350,6 +1430,10 @@
  "fae0ac4a63da": {
   "en": "fares, ways to travel, nights, food and crossing fees",
   "t": "tiền vé, cách đi, đêm nghỉ, đồ ăn và phí qua sông nước"
+ },
+ "fb06270f7c21": {
+  "en": "Page",
+  "t": "Trang"
  },
  "fba134d21b5d": {
   "en": "The trip's lane moves only while the map is on screen, and holds still when the device asks for less motion",
