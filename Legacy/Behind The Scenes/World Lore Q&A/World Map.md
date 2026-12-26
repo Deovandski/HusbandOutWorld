@@ -64,7 +64,8 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M34 | What the cities look like: Aldemeri, Moody Castle, Blood, Gandew, Sundeath, One Way Camp, and Sweetlake's shore | Applied |
 | M35 | What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath | Applied, except the open question at its end |
 | M36 | The Half-Cruro guild's house in Tastyleaf | Applied; the X/Y are a first pass |
-| M37 | Where the world's roads meet a city's streets | Applied, with three villages still to place |
+| M37 | Where the world's roads meet a city's streets | Applied |
+| M38 | The districts of the Sanbi Kingdom | Applied; the borders are the AI's drawing, his to move |
 
 ---
 
@@ -1142,7 +1143,7 @@ On the world map every road ran to a city's marker, and the streets of a city we
 
 The AI worked out a proposal for every city on one page: 52 gates and docks, Sanbi's streets traced again from his tracking map, and small roads to the villages that no road reached. Four things in it were his to say, and three of them came with the AI's pick:
 
-1. Where are Sanbi West, Sanbi SouthWest and Sanbi SouthEast? (No pick: the World Lore names them, and no map shows them.)
+1. Where are Sanbi West, Sanbi SouthWest and Sanbi SouthEast? (No pick: the AI said that no map shows them. That was wrong: see M38.)
 2. Does a road lead from the landing by Saltwater, circle 291, up to Sanbi's south gate? (The AI's pick: yes, and it isn't counted as a day.)
 3. Where does somebody from Forway board the boat to Triangle? (The AI's pick: at circle 123, by the south-east gate.)
 4. Do the small roads take a traveller days? (The AI's pick: not until he rules how many.)
@@ -1150,7 +1151,7 @@ The AI worked out a proposal for every city on one page: 52 gates and docks, San
 **Deovandski's answer** (2026-12-26, word for word)
 > Definitely in the right direction! Approved
 
-He approved the page as a whole, so 2 to 4 follow the AI's picks. Question 1 is still open.
+He approved the page as a whole, so 2 to 4 follow the AI's picks. Question 1 is answered in M38.
 
 **Applied**
 - A road ends at a gate of the city and a boat at a dock, not at its marker. Roads that arrive together share a gate. A village has none: it is one dot. Wingas don't use them.
@@ -1158,3 +1159,27 @@ He approved the page as a whole, so 2 to 4 follow the AI's picks. Question 1 is 
 - The gates are drawn in Vraki Atlas (`gates` in its layouts) and come here with the city views. The Interactive World Map shows them in "City gates", and the travel planner's lane goes through them.
 - `content/world-map.json`, `small_roads`: 91 ways to the places that no road reached, in "Small roads to villages". The three to Sanbi East, Dead Fish and Green Sea are in the World Lore. The other 88 are the AI's first pass, worked out over the painted ground, his to change.
 - Nothing in the World Lore docs changed.
+
+---
+
+## M38. The districts of the Sanbi Kingdom
+
+M37 asked where Sanbi West, Sanbi SouthWest and Sanbi SouthEast are, as if they were villages. Two older pictures have these names at the edges of the city, with Sanbi East: the Sanbi City Map, and the Roads sketch in *Kingdoms.md*.
+
+**Deovandski's answer** (2026-12-26, word for word)
+> For this question "Sanbi West, Sanbi SouthWest and Sanbi SouthEast?" I think you are referring to the minimal view detailed map?
+>
+> If there are no world lore on this, then these are districts of Sanbi Kingdom. Implement that into the map. Sanbi Central would be a new district alongside Sanbi East (which also has a village named Sanbi East)
+>
+> Propose district layers on other kingdoms as well and forway. There might be some hitting at names on the book series, and world lore.
+
+The minimal view is the Sanbi City Map, as Vraki Atlas used to show it.
+
+**Applied**
+- `Kingdoms.md` › Sanbi: the five districts.
+- The borders follow Sanbi's streets. They are the AI's drawing in Vraki Atlas (`districts` in its layout of Sanbi), his to move there, and come here with the city views. The Interactive World Map shows them in "Districts".
+- The village Sanbi East stays as it is, east of the city.
+- Gandew's three levels, and Waterfall's upper and lower city, were already in the World Lore, so they are in the same layer.
+- Districts for Forway, Tolerideme and Freeish are proposals in Vraki Atlas. None of them is in the World Lore or on this website until he approves them.
+
+**Still open:** the public Sanbi Kingdom page says that roads were built to connect the capital "to the surrounding villages like Sanbi West and Sanbi East". Nothing was changed there. Was Sanbi West once a village that the city grew into, or should the line name another village?

@@ -512,6 +512,8 @@
   * Once, it was a fishing village that grew into a semi-ordered city.   
   * Sanbi village was named after the fish of the same name, and only fishermen from this area could catch it.  
   * Other kingdoms visit Sanbi to enjoy the infinite variety of dishes made from such a treasured fish.  
+* **Districts**  
+  * Sanbi Central, Sanbi East, Sanbi SouthEast, Sanbi SouthWest and Sanbi West are districts of the Sanbi Kingdom. There is also a village named Sanbi East. (See World Lore Q&A › World Map, M38.)  
 * **Royalty/Politics**  
   * Follows a kingdom approach but splits power into four power players:  
     * **Monarchy Department**  

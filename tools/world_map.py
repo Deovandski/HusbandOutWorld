@@ -52,7 +52,7 @@ from urllib.parse import quote
 
 from PIL import Image, ImageChops, ImageFilter
 
-import gates as city_gates, zones
+import districts as city_districts, gates as city_gates, zones
 
 Image.MAX_IMAGE_PIXELS = None
 VERSION = 'wm1'  # bump to re-make the pictures
@@ -472,7 +472,7 @@ def build(b, m):
          'factions_note': 'Where each bandit and black-market faction works. Factions share ground, so their colours overlap; '
                           'hatched ground is a faction\'s old ground. Press an area for the faction.',
          'danger_type': 'Danger type', 'off_map': 'off the map', 'off_map_kind': 'Off the map', 'band': 'band',
-         'lane_to': 'It leads to', 'lane_nature': 'nature past the edge', 'lanes_here': 'Lanes off the map to here',
+         'lane_to': 'It leads to', 'lane_nature': 'nature past the edge', 'lanes_here': 'Lanes off the map to here', 'districts': 'Districts',
          'hash_note': 'Each zone of the map has one band; a few places and road circles have their own, as the author ruled.',
          'life_note': 'Where each creature and plant of the World Lore lives, as the author rules it: where it lives is solid, where it is also found (fewer, sometimes) is fainter and dashed.',
          'lives': 'Where it lives', 'also': 'Also found', 'edge': 'Past the map\'s edge', 'habitat': 'Habitat, in the World Lore:', 'about': 'About it',
@@ -561,6 +561,7 @@ def build(b, m):
     panels, pins, lists = {}, [], []
     cities = {c['city']: c for c in data.get('city_maps', [])}   # cities with a map of their own (#219)
     extra_sources = []
+    parts = city_districts.read()   # the kingdoms' districts, from the city views (World Lore Q&A › World Map, M38)
     hits, inside_marks = {}, {}
     md = [f'# {data["title"]}', '', data['blurb'], '']
     links = {}
@@ -621,6 +622,8 @@ def build(b, m):
             if link:
                 md_line += f'. [{link["label"]}]({link["url"]})' + (' (Behind The Scenes)' if link['bts'] else '')
             md.append(md_line)
+            if p['id'] in parts:
+                md.append(f'  - {T["districts"]}: {", ".join(d["name"] for d in parts[p["id"]])}')
             marks = sorted(landmarks.get(p['id'], []), key=lambda l: (not l.get('n'), l.get('n', '').zfill(3), m.alpha_key(l['name'])))
             if p['id'] in cities:
                 inside_marks[p['id']] = marks
@@ -652,7 +655,9 @@ def build(b, m):
             if p.get('off_map'):
                 kind_label = f'{KIND[kind]} · {T["off_map_kind"]}'
             panels[p['id']] = (f'<h3><span>{esc(p["name"])}</span>{xy(p)}</h3><p class="layer-map__kind">{esc(kind_label)}</p>{zoom(p)}'
-                               + (f'<dl class="layer-map__facts">{facts}</dl>' if facts else '') + city_btn + f'{inside}'
+                               + (f'<dl class="layer-map__facts">{facts}</dl>' if facts else '') + city_btn
+                               + (f'<h4>{esc(T["districts"])}</h4><ul class="layer-map__routes">' + ''.join(f'<li>{esc(d["name"])}</li>' for d in parts[p['id']])
+                                  + '</ul>' if p['id'] in parts else '') + inside
                                + (f'<h4>{esc(T["lanes_here"])}</h4><ul class="layer-map__routes">'
                                   + ''.join(f'<li>{esc(t)}</li>' for t in lanes_to[p['id']]) + '</ul>' if p['id'] in lanes_to else '')
                                + (_more(link, T['more'], T['bts']) if link else f'<p class="layer-map__none">{esc(T["no_notes"])}</p>'))
@@ -848,6 +853,7 @@ def build(b, m):
            + (f'<defs>{habs["defs"]}</defs>' + ''.join(f'<g data-layer="land-{k}">{v}</g>' for k, v in habs['regions'].items())
               + f'<g data-layer="life">{habs["life"]}</g>' if habs else '') +
            f'<g data-layer="factions">{fac_svg}</g><g data-layer="danger">{danger_svg}</g>'
+           f'<g data-layer="districts">{city_districts.svg(parts)}</g>'
            f'<g data-layer="small-roads">{city_gates.small_roads_svg(data)}</g>'
            f'<g data-layer="roads">{circles_svg}</g><g data-layer="gates">{city_gates.gates_svg(data, town_gates)}</g>'
            f'<g data-layer="measures">{measures}</g>')
@@ -877,6 +883,8 @@ def build(b, m):
             l['items'] = habs['items']
         if l['id'] == 'travel' and not town_gates:
             l['items'] = [i for i in l['items'] if i.get('id') != 'gates']   # nothing to switch on before the gates arrive
+        if l['id'] == 'regions' and not parts:
+            l['items'] = [i for i in l['items'] if i.get('id') != 'districts']
         layers.append(l)
     key = ''.join(f'<li><span class="layer-map__swatch" style="--band:{x["color"]}"></span>{esc(water.get("band_label", "Band"))} {x["n"]}: {esc(x["name"])}</li>'
                   for x in water.get('bands', []))
