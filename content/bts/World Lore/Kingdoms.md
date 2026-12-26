@@ -20,8 +20,10 @@ With the Prosperity Treaty, the decentralized villages became a kingdom in their
 
 There are two village groups:
 
-- **Blood Group:** lives on the outskirts and relies more on hunting than farming.
-- **Soil Group:** lives in the middle and relies more on farming and fishing.
+- **Blood Group:** lives on the outskirts and relies more on hunting than farming: Farplace, Treetop, Crossroads and Lishies Eater.
+- **Soil Group:** lives in the middle and relies more on farming and fishing: Peaceful Life, Endland, The Mill, Big Gyut and Sweet Siguash.
+
+Both Carbeylands are part of both groups.
 
 ![][image3]
 
@@ -102,7 +104,7 @@ Names in this democratic kingdom sound like Brazilian names, and influences from
 #### Points of interest
 
 - **Governor State (#1):** the main house, where the current elected leader lives. Not as big as a whole village, but the whole state covers about 13 km² (about 5 square miles) of a private island where all the elected kingdom personnel live and work.
-- **Carbeyland (#2):** the "original" village, some say, where Carbey was first planted en masse. The other Carbeyland (#11) says the same: both call themselves the original, the first true village that founded what is now Freeish, and they resent each other to this day. Both keep the name: they fight over which one is really Carbeyland, and neither side will bend the knee.
+- **Carbeyland (#2):** the "original" village, some say, where Carbey was first planted en masse. The other Carbeyland (#11) says the same: both call themselves the original, the first true village that founded what is now Freeish, and they resent each other to this day. Both keep the name: they fight over which one is really Carbeyland, and neither side will bend the knee. They're part of both the Blood and Soil groups, and very competitive with everybody else, too. In a sense, it's a village of people with very strong will. Too strong, at times.
 - **Farplace (#3):** it was, and still is, kind of far from everything.
 - **Treetop (#4):** named after the area's hunters, who often attack prey from the treetops.
 - **The Mill (#5):** the name stuck after it became the center of water-powered grain milling.
@@ -111,7 +113,7 @@ Names in this democratic kingdom sound like Brazilian names, and influences from
 - **Peaceful Life (#8):** in the middle of the other villages, so beasts rarely prey on it.
 - **Endland (#9):** named for being close to the water.
 - **Crossroads (#10):** the first village people fleeing Sanbi or Tolerideme would see, where they decided where to go next.
-- **Carbeyland (#11):** the other "original" village where Carbey was first planted en masse (see Carbeyland #2).
+- **Carbeyland (#11):** the other "original" village where Carbey was first planted en masse (see Carbeyland #2), also part of both groups, with people of the same strong will.
 - **Lishies Eater (#12):** the oldest village of the bunch, from around the fall of Ganyrami. Legend says the people here hunted down and ate every Lishie that survived the fall.
 - **Wrong Feet Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). Its owner was an old cruddy guy known in the village. His prices were determined by his mood, which was determined by which feet he woke up on.
 - **FoodShare Inn:** a place to sleep at amethyst level (average lodging). Run by the FoodShare community.
