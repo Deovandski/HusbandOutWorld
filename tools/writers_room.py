@@ -114,10 +114,19 @@ def build(b, m):
     panels = []
     for k, v in enumerate(A['list']):
         short = ''.join(f'<div><h3>{esc(t)}</h3><p class="room__small">{esc(when)}</p><p>{esc(x)}</p></div>' for t, when, x in v['short'])
-        raw = ''.join(f'<p>{esc(x)}</p>' for x in v['raw']['lines'])
+        raw = ''.join(f'<p>{esc(x)}</p>' for x in v['raw'].get('lines', []))
+        note = '' if 'picture' in v['raw'] else f' <span>{esc(A["raw_note"])}</span>'
+        drawing = ''
+        if 'picture' in v['raw']:
+            src = os.path.join(m.ROOT, 'content', 'writers-room', v['raw']['picture'])
+            w, h = Image.open(src).size
+            url, alt = b.media.file(src)['url'], m.ALT[m.rel(src)]['alt']
+            v['raw']['md'] = f'![{alt}]({url})'
+            drawing = (f'<p class="room__drawing"><a class="img-link" href="{url}" data-full="{url}">'
+                       f'<img src="{url}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy"></a></p>')
         panels.append(f'<div {pick_one.show("old", str(k + 1), k == 0)}>'
                       f'<div class="room__steps" {pick_one.show("version", "short", True)}>{short}</div>'
-                      f'<div class="room__raw" {pick_one.show("version", "raw")}><p class="room__small"><span>{esc(v["raw"]["from"])}.</span> <span>{esc(A["raw_note"])}</span></p>{raw}</div></div>')
+                      f'<div class="room__raw" {pick_one.show("version", "raw")}><p class="room__small"><span>{esc(v["raw"]["from"])}.</span>{note}</p>{raw}</div>{drawing}</div>')
     old = (f'<p>{esc(A["intro"])}</p>{versions()}'
            + pick_one.pick_html('old', [(str(k + 1), v['title']) for k, v in enumerate(A['list'])], A['label'], 'room__tabs') + ''.join(panels))
 
@@ -173,7 +182,8 @@ def build(b, m):
     # ---- the Markdown twin: every heading over old notes says they aren't lore
     old_md = '\n\n'.join(
         f'### {v["title"]} (an old version, {NOT_LORE})\n\n' + '\n'.join(f'- **{t}** ({when}): {x}' for t, when, x in v['short'])
-        + f'\n\nRaw notes, word for word ({v["raw"]["from"]}):\n\n' + '\n>\n'.join(f'> {x}' for x in v['raw']['lines']) for v in A['list'])
+        + (f'\n\nThe drawing ({v["raw"]["from"]}): {v["raw"]["md"]}' if 'picture' in v['raw'] else
+           f'\n\nRaw notes, word for word ({v["raw"]["from"]}):\n\n' + '\n>\n'.join(f'> {x}' for x in v['raw']['lines'])) for v in A['list'])
     n = lambda v: '' if v is None else f'{v:,}'
     p.md_bts = '\n\n'.join([
         f'# {T["title"]}',
