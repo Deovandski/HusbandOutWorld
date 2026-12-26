@@ -185,6 +185,9 @@
 * A Private Wagon comes with an escort. (See World Lore Q&A › Travel, T3.)
 * A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare. (See World Lore Q&A › Travel, T3.)
 * A Private Wagon, or a Private Boat on the water, costs 1.6 times the Shared Wagon's fare per traveller, plus 8 Pearls a circle for the party's escort, and has a bunk every night. (See World Lore Q&A › Travel, T3.)
+* There is no Shared Boat on the way to Aldemeri or Cruro, only a Private Boat. Aldemeri is basically a ruin, and Cruro has no embassy: it is not officially a city. (See World Lore Q&A › Travel, T10.)
+* There is still a Shared Boat from Sanbi to Tastyleaf, but it goes through the ocean instead, which takes longer. From Sanbi, a traveller can pay for a Private Boat that goes through Cruro to Tastyleaf, because it is faster. (See World Lore Q&A › Travel, T10.)
+* There is no Shared Wagon to Aldemeri or Cruro either, and a walker needs a Private Boat to reach Cruro. (See World Lore Q&A › Travel, T10.)
 * An Egua often travels on boats with people. Keeping one costs about a Pearl a day. (See World Lore Q&A › Travel, T4.)
 * Riding one's own Egua, a child Egua's rider pays half the fare and an adult Egua's rider pays none. A hired escort for the ride is 8 Pearls a circle. (See World Lore Q&A › Travel, T4.)
 

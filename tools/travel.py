@@ -43,7 +43,8 @@ WORDS = {
     'levels': {'1': 'Low', '2': 'Watch out', '3': 'High'},
     'inn_at': 'Road inn', 'proposed': 'Proposed: waits on the author\'s answer', 'rules': 'Travel rules',
     'free': 'free', 'pearls': 'pearls', 'pearl': 'pearl', 'each': 'each', 'party': 'for the party',
-    'water_walk': 'The water is crossed by the shared boat.', 'wagon': 'for the wagon', 'walk_free': 'free on foot', 'hours': 'h', 'up': 'up', 'down': 'down',
+    'water_walk': 'The water is crossed by the shared boat.', 'no_shared': 'No Shared Boat goes that way, only a Private Boat.',
+    'shorter': 'A Private Boat takes a shorter way, where no Shared Boat goes.', 'wagon': 'for the wagon', 'walk_free': 'free on foot', 'hours': 'h', 'up': 'up', 'down': 'down',
     'spot': 'A spot on the map', 'here_x': 'X', 'here_y': 'Y',
     'noscript': 'The travel planner needs JavaScript. The roads and their circles are in the lists under the map.',
 }
@@ -78,7 +79,7 @@ def travel_planner_html(uid, map_id, src, title=None, words=None, rules_link='',
     script_words = ('circles', 'circle', 'days', 'day', 'nights', 'night', 'total', 'fares', 'escort', 'inns', 'upkeep',
                     'food_cost', 'ferry', 'stops', 'by_boat', 'by_sea', 'by_lake', 'by_swamp', 'by_land', 'main_road', 'off_road', 'km', 'edge', 'beyond',
                     'danger', 'bandits', 'nature', 'hash', 'band', 'inn_at', 'proposed', 'free', 'pearls', 'pearl', 'each',
-                    'party', 'water_walk', 'wagon', 'walk_free', 'hours', 'up', 'down', 'none', 'no_way', 'spot', 'picking', 'pick', 'copied', 'share')
+                    'party', 'water_walk', 'no_shared', 'shorter', 'wagon', 'walk_free', 'hours', 'up', 'down', 'none', 'no_way', 'spot', 'picking', 'pick', 'copied', 'share')
     # the words the script writes with, as text in the page (so the site's translations reach them), never shown
     said = ''.join(f'<span data-w="{k}">{esc(w[k])}</span>' for k in script_words)
     said += ''.join(f'<span data-w="level{n}">{esc(v)}</span>' for n, v in w['levels'].items())
@@ -144,6 +145,9 @@ def _check(rules, data):
             for other in side:
                 if frozenset((f['place'], other)) not in ends:
                     raise SystemExit(f'content/travel.json: the {f["name"]} names a road {f["place"]}–{other} content/world-map.json does not have')
+    for p in (rules.get('private_only') or {}).get('places', []):
+        if p not in ids:
+            raise SystemExit(f'content/travel.json: private_only names {p}, a place content/world-map.json does not have')
     if not any(w['id'] == 'shared' for w in rules['ways']):
         raise SystemExit('content/travel.json: the ways need "shared" (the water of a land-only way goes by it)')
 
@@ -197,6 +201,7 @@ def published(rules, data, levels):
         places.append(row)
     off_nature = (data.get('danger') or {}).get('off_map') or {}
     main = {frozenset(x) for x in rules['fares']['main_roads']}
+    private = set((rules.get('private_only') or {}).get('places', []))   # no Shared Boat on a road or lane that starts or ends there (T10)
     routes = []
     for r in data['routes']:
         row = {'from': r['from'], 'to': r['to'], 'ids': r['ids'], 'look': r['look']}
@@ -204,15 +209,18 @@ def published(rules, data, levels):
             row['via'] = r['via']
         if frozenset((r['from'], r['to'])) in main and not r.get('via'):
             row['main'] = True
+        if private & {r['from'], r['to']}:
+            row['private_only'] = True
         routes.append(row)
     lanes = [{'from': l['from'], 'to': l['to'], 'ids': l['ids'], 'heading': l.get('heading', ''),
+              **({'private_only': True} if private & {l['from'], l['to']} else {}),
               'nature': (off_nature.get(l['to']) if isinstance(off_nature.get(l['to']), int) else (off_nature.get(l['to']) or {}).get('nature'))}
              for l in data.get('lanes', []) if l.get('from') and l.get('to')]   # a lane that only branches off another into open sea is left out
     out = {'_about': rules['_about'] + [
         'Published by the build (tools/travel.py) from content/travel.json and content/world-map.json. "map": the size of the '
         'map in pixels and its scale. "places", "circles", "routes" and "lanes" are the map file\'s, cut to what the planner '
         'needs: a circle\'s "water" marks a circle travelled by boat: "sea" (deep blue), "lake" (teal, a lake or a river) or "swamp" (deep green, the Cruro swamps); "d" is [bandits, nature, Hash band] (0 for '
-        'none); a route\'s "main" marks a main road. "road_inns" are the road inns the World Lore names, by their nearest circle.']}
+        'none); a route\'s "main" marks a main road, and its "private_only" (a lane\'s too) one with no Shared Boat. "road_inns" are the road inns the World Lore names, by their nearest circle.']}
     out.update({k: v for k, v in rules.items() if k != '_about'})
     out['map'] = {'w': data['size'][0], 'h': data['size'][1], 'km_per_px': (data.get('scale') or {}).get('km_per_px', 1.5)}
     out['places'] = places
