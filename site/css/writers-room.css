@@ -50,7 +50,7 @@ html.vraki .page-writers-room .content { font-family: "Vraki", var(--serif); }
 .room__steps .room__small { margin-bottom: .3em; }
 .room__halves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 3rem; margin-top: .9rem; }
 .room__halves h3:first-child { margin-top: 0; }
-.page-writers-room .room blockquote { margin: 1rem 0; padding: 0; border: 0; color: #ffb3cb; font-size: 1.18em; line-height: 1.4; font-weight: 500; }
+.page-writers-room .room blockquote, [dir="rtl"] .page-writers-room .room blockquote { margin: 1rem 0; padding: 0; border: 0; color: #ffb3cb; font-size: 1.18em; line-height: 1.4; font-weight: 500; }
 .room blockquote footer { font-size: .76em; font-weight: 400; color: var(--ink2); }
 
 /* the tries at volume 1: the same questions in every card, lined up across the row */
