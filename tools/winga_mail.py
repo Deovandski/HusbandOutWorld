@@ -9,6 +9,7 @@ circles a Winga flies over and its rest stops, so a game only looks them up.
     python tools/winga_mail.py                     # the days between every two towns with an embassy
     python tools/winga_mail.py sanbi forway        # one letter
     python tools/winga_mail.py cruro               # where a place gets its mail
+    python tools/winga_mail.py sanbi forway 379386 --atlas ../vraki-atlas   # one that leaves on that day, with its storms
 
 The rule, for a port (Vraki Atlas has one, src/atlas/winga.ts; "examples" and "nearest_examples" in the rule check it):
 1. Winga mail flies only between towns with an embassy (Q20), and to the one in "outposts" (T16): a town with no embassy
@@ -30,6 +31,12 @@ The rule, for a port (Vraki Atlas has one, src/atlas/winga.ts; "examples" and "n
    nearer one on the map when two have as many. Somebody has to pick it up there, or hand one in. A place on no road sits
    on its nearest road circle, which counts as one of the way. Somebody travels this part, so every road and lane counts,
    the open ocean too.
+7. Each storm on the way costs a letter a day (Q22). It flies over "circles_per_day" circles a day, in the order of its
+   way. When the weather at noon is one of "held_by" over one of them, on the day it would fly them, it waits for
+   "storm_days", and then flies them whatever the weather. So it never takes more than twice its days. An answer leaves
+   the day the letter lands, and meets the storms of its own days. The weather comes from the date (Vraki Atlas,
+   weather/), so the published days are without storms, and "zones" gives what the weather is asked for: the zone of
+   every circle on a way, whose climate is in the Atlas's weather/weather.json. "storm_examples" in the rule check a port.
 "own_lines" are ways of their own, only for the letters they say (T19): the circles and the days are counted as above, but no
 place at their end without an embassy gets any other letter.
 A landmark is in its city ("in"). The lands past the map's edge have no embassy to go by.
@@ -128,6 +135,15 @@ class Post:
             return self.rule['same_town_days']
         return max(self.rule['min_days'], math.ceil(self.circles(a, b) / self.rule['circles_per_day']))
 
+    def held(self, a, b, day, bad):
+        """The days that storms take from a letter that leaves on a day: for each, how many days it has flown by then.
+        bad(day, circle) says whether the weather at noon keeps a Winga from flying there; a circle is as in way()."""
+        way, pace, lost = self.way(a, b), self.rule['circles_per_day'], []
+        for flown in range(math.ceil(len(way) / pace)):
+            if any(bad(day + flown + len(lost), at) for at in way[flown * pace:(flown + 1) * pace]):
+                lost += [flown] * self.rule['storm_days']
+        return lost
+
     def answer(self, a, b):
         """Days until an answer is back, or None."""
         n = self.days(a, b)
@@ -144,6 +160,45 @@ def own_lines(post):
             raise SystemExit(f'content/travel.json: no Winga can fly the line from {a} to {b}')
         out.append({**line, 'circles': circles, 'days': max(post.rule['min_days'], math.ceil(circles / post.rule['circles_per_day'])), 'way': post.way(a, b)})
     return out
+
+
+def way_zones(post, zone_list):
+    """{a circle on some way: its zone}: a road circle by its number, a spot of a straight flight by "x,y"."""
+    import zones
+    ways = [post.way(a, b) for i, a in enumerate(post.posts) for b in post.posts[i + 1:]]
+    ways += [post.way(line['from'], line['to']) for line in post.rule['own_lines']]
+    flown = {at for way in ways for at in way}
+    out = {}
+    for at in sorted(flown, key=lambda at: (isinstance(at, tuple), at)):
+        x, y = at if isinstance(at, tuple) else post.at[at]
+        out[f'{x},{y}' if isinstance(at, tuple) else str(at)] = next((z['id'] for z in zone_list if zones.inside(x, y, z['shapes'])), None)
+    return out
+
+
+def storms(post, zone_list, atlas):
+    """bad() for Post.held(), from the weather of a clone of Vraki Atlas."""
+    import importlib.util
+    folder = os.path.join(atlas, 'weather')
+    spec = importlib.util.spec_from_file_location('vraki_weather', os.path.join(folder, 'weather.py'))
+    weather = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(weather)
+    data = json.load(open(os.path.join(folder, 'weather.json'), encoding='utf-8'))
+    w = weather.Weather(data)
+    climates = {zone: name for name, ids in data['zones'].items() for zone in ids}
+    where = way_zones(post, zone_list)
+
+    def bad(day, at):
+        x, y = at if isinstance(at, tuple) else post.at[at]
+        zone = where[f'{x},{y}' if isinstance(at, tuple) else str(at)]
+        return w.at(day, 8, x, y, w.climate(climates.get(zone, 'coast')))['kind'] in post.rule['held_by']   # 8 is noon
+    return bad
+
+
+def check_storms(post, bad):
+    for a, b, day, days in post.rule['storm_examples']:
+        here = post.days(a, b) + len(post.held(a, b, day, bad))
+        if here != days:
+            raise SystemExit(f'winga_mail says a letter from {a} to {b} that leaves on day {day} takes {days} days, and here it takes {here}')
 
 
 def open_ocean(rule, data, zone_list):
@@ -207,7 +262,7 @@ def rest_stops(post):
     return out
 
 
-def published(rule, data, stretches):
+def published(rule, data, stretches, zone_list):
     """/data/winga-mail.json."""
     post = Post(rule, data, stretches)
     check(post)
@@ -222,6 +277,7 @@ def published(rule, data, stretches):
             '"nearest" is the town whose embassy keeps the letters of every other city and village. Somebody has to go there to pick one up, or to send one. A landmark is in its city.',
             '"ways" are the road circles a Winga flies over, for drawing it on the map: ways[i][j - i - 1] is from embassies[i] to embassies[j], for every j after i. The other way round it is the same list backwards. A number is a road circle, and [x, y] is a spot on the map where a Winga flies straight with no road under it. Each counts as one circle.',
             '"rest_stops" are where Wingas rest and a letter goes on with another one, by day and by night: "x" and "y" on the map, and "by", the circles or places of the way it is for. "kind" is "village", "inn", "lighthouse" ("of" is its village), "tower", "landmark" (with its "name"), or "winga-rest" for a small one that stands by itself.',
+            'Storms aren\'t in "days", because they come and go with the date: each one on the way costs a letter a day. "zones" is for counting them: the zone of every circle on a way, a road circle by its number and a spot of a straight flight by "x,y". Its climate, the weather of any day and the steps are in Vraki Atlas (https://github.com/Deovandski/vraki-atlas, weather/ and src/atlas/winga.ts), and in tools/winga_mail.py.',
             '"own_lines" are ways that only some letters take, "from" and "to" places, one of them with no embassy, what it "carries" and who it is "for": "circles", "days" and "way" are as above.',
         ],
         'rule': post.rule,
@@ -231,13 +287,15 @@ def published(rule, data, stretches):
         'ways': [[post.way(a, b) for b in towns[i + 1:]] for i, a in enumerate(towns)],
         'rest_stops': rest_stops(post),
         'own_lines': own_lines(post),
+        'zones': way_zones(post, zone_list),
     }
 
 
 def write(out_dir, rules, data, stretches):
-    check_ocean(rules['winga_mail'], data, json.load(open(os.path.join(CONTENT, 'zones.json'), encoding='utf-8'))['zones'])
+    zone_list = json.load(open(os.path.join(CONTENT, 'zones.json'), encoding='utf-8'))['zones']
+    check_ocean(rules['winga_mail'], data, zone_list)
     with open(os.path.join(out_dir, 'data', 'winga-mail.json'), 'w', encoding='utf-8') as f:
-        json.dump(published(rules['winga_mail'], data, stretches), f, ensure_ascii=False, separators=(',', ':'))
+        json.dump(published(rules['winga_mail'], data, stretches, zone_list), f, ensure_ascii=False, separators=(',', ':'))
 
 
 if __name__ == '__main__':
@@ -248,14 +306,26 @@ if __name__ == '__main__':
     post = Post(rules['winga_mail'], data, paths.read()['paths'])
     check(post)
     check_stops(post)
-    if len(sys.argv) == 3:
-        a, b = sys.argv[1:]
+    args, bad = sys.argv[1:], None
+    if '--atlas' in args:
+        i = args.index('--atlas')
+        bad = storms(post, zoned['zones'], args[i + 1])
+        args = args[:i] + args[i + 2:]
+        check_storms(post, bad)
+    if len(args) == 3 and bad and post.days(*args[:2]) is not None:
+        a, b, day = *args[:2], int(args[2])
+        lost = len(post.held(a, b, day, bad))
+        print(f'{a} to {b}, leaving on day {day}: {post.days(a, b) + lost} days, {lost} of them for storms')
+    elif len(args) == 3:
+        raise SystemExit('A letter on a day needs two towns with an embassy, and the weather of a clone of Vraki Atlas: --atlas ../vraki-atlas')
+    elif len(args) == 2:
+        a, b = args
         if post.days(a, b) is None:
             print(f'Winga mail flies only between embassies: {a} has its mail at {post.nearest(a)}, and {b} at {post.nearest(b)}')
         else:
             print(f'{a} to {b}: {post.circles(a, b)} circles, {post.days(a, b)} days, and an answer after {post.answer(a, b)}')
-    elif len(sys.argv) == 2:
-        print(f'{sys.argv[1]}: its mail is at {post.nearest(sys.argv[1])}')
+    elif len(args) == 1:
+        print(f'{args[0]}: its mail is at {post.nearest(args[0])}')
     else:
         towns = post.posts
         print(' ' * 12 + ' '.join(f'{t[:4]:>4}' for t in towns))
