@@ -27,7 +27,8 @@ jobs:
         run: python tools/strip_gps.py --check || echo "::warning::Some photos in Legacy/ still carry a location (GPS). Run python tools/strip_gps.py (#156)."
       - name: No oversized pictures
         run: python tools/photos_resize.py --check > /dev/null || echo "::warning::Some pictures in Legacy/ are over 2400px. Run python tools/photos_resize.py --check to list them (#156)."
-      # The official map and the travel rules, copied from Vraki Atlas, fit together.
+      # The official map and the travel rules, copied from Vraki Atlas, fit together. A sentence of the World Lore with another
+      # number than the Atlas is a warning here, never a failure: Deovandski says which one is right.
       - name: The map and the travel rules
         run: python tools/atlas_data.py --check
       # The city views copied from Vraki Atlas are whole, so no game gets half of one (#547).
