@@ -350,6 +350,8 @@ In *City.md › Cruro › Economy*, add:
 - [ ] Approved as written · [x] Approved with changes · [ ] Rejected
 - Notes: approved on the game's issue #349 ("World Lore first"). The "Winga quill" is the lore's Winga Writing Feather. The proposal's "its juice gets you drunk" for the Rakuja vine is left out: the lore only says that of Rakuja Hard Juice, the fermented one. The proposal's worth for each item is the game's tuning, so only words like "worth a little" go in.
 
+**Replaced later:** on 2026-12-27 he ruled that spent Nari stones sell for half the price of fresh ones, and that only Forway pays more, so the other capitals no longer do (*Prices*, Q7).
+
 **Applied**
 - *Natural and Crafted Resources.md*, a new group, *Junk & Treasure*: Empty Nari Gel Vial, Gold Nugget, Gold Ring, Half-eaten Fish, Iron Ring, Jewelry, Leather Bag of Balls, Loose Pearl, Old Boot, Pearl Ring, Rakuja Vine, Rubbery Vine, Soggy Forway and You, Spent Nari Stone, Sweetlake Bottled Water, White Coral and Winga Writing Feather. Each points back to the entry it comes from.
 - *City.md › End Lake:* "Some fishers try it anyway. Nearly everything they pull up is junk, but now and then it is something someone lost: a ring, a pearl, jewelry, and once in a long while a leather bag with balls still inside."

@@ -46,6 +46,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T20 | The Half-Cruro Guest Hut moves, and is the Winga rest stop | Ruled (2026-12-26); applied |
 | T21 | From Sanbi and Forway down to the boats by land | Approved with the gates (2026-12-26); applied |
 | T22 | Letters fly on at night, and the Wingas' pouch | Ruled (2026-12-26); applied |
+| T23 | The bunk on a Shared Boat, and who is protected | Ruled (2026-12-27); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -295,7 +296,7 @@ The calculation is in *Sinoi the Fisherman*'s white paper (09 › Waterfall's tw
 
 **Who pays, what is on board and where it ties up** (Deovandski, 2026-12-26): his words are under Q16 and Q17. How they were read:
 - Each traveller pays, so the guild's boat is shared by the friends on it. A group renting a boat or a wagon for itself pays as a group; he said that is for another game that isn't made yet, so it has no price and nothing in `content/travel.json` or the planner uses it. The planner's Private Wagon and Private Boat keep their price (Q3).
-- The guild's boat has the bunk and the crew's protection he gave a shared boat. The security of adventurers and guards, which greatly reduces the danger, is the Private Boat's.
+- The guild's boat has the bunk and the crew's protection he gave a shared boat. (T23 says it for good: a Shared Boat has the bunk, and only the guild's boat and a Private Boat have the protection.) The security of adventurers and guards, which greatly reduces the danger, is the Private Boat's.
 - How often a paid escort still fails is a rule of the game, so it isn't here.
 
 **Applied** (*Economy.md › Travel › Ways to Travel*)
@@ -559,6 +560,33 @@ With no way through Cruro (T16), letters to Tastyleaf went along the east coast,
 * One Winga can hold multiple letters, in the small pouch on its back. The exact number varies with what is written and what else is in the pouch. (See World Lore Q&A › Travel, T22.)
 ```
 In `content/travel.json` they are two lines of `"keeps"`, `relay` and `pouch`.
+
+---
+
+## T23. The bunk on a Shared Boat, and who is protected
+
+**Asked** (2026-12-27, for the Sinoi the Fisherman project): Does every Shared Boat have a bunk and the crew's protection, or only the Half-Cruro guild's?
+
+**Deovandski's answer** (2026-12-27, word for word)
+> 1) every shared boat has a bunk. Crew protection comes with the Half-Cruro guild (or private boat.) there is a bit of less chance of bandit on shared wagon as often adventures and guards to happen to usw it too.
+
+**What it means:**
+- A traveller on a Shared Boat has a bunk every night on the water. Before this, the World Lore had everybody sleep on deck there (T5). The deck is left for whoever has no bunk.
+- A Shared Boat has no crew protection. The Half-Cruro guild's boat has its crew's (T11), and a Private Boat has more, its adventurers and guards.
+- A Shared Wagon has no guards of its own either, but bandits come a bit less often. How much less is each game's own.
+- *(Worked out by Claude:)* the bunk is part of the seat's fare, as it is on a Private Boat, so no trip costs more or less.
+
+**Applied** (*Economy.md › Travel › Ways to Travel*)
+```
+* Every Shared Boat has a bunk. (See World Lore Q&A › Travel, T23.)
+* Crew protection comes with the Half-Cruro guild's boat or a Private Boat, not with a Shared Boat. (See World Lore Q&A › Travel, T23.)
+* There is a bit less chance of bandits on a Shared Wagon, because adventurers and guards often happen to use it too. (See World Lore Q&A › Travel, T23.)
+```
+and (*Nights on the Road*), in place of T5's line:
+```
+* There is a campfire along every road on land, free for anyone; on the water, every Shared Boat has a bunk, and whoever has none sleeps on deck. (See World Lore Q&A › Travel, T5.) (See World Lore Q&A › Travel, T23.)
+```
+In `content/travel.json` the Shared Wagon has `"water_bunk"` and `"fewer_bandits"`.
 
 ---
 

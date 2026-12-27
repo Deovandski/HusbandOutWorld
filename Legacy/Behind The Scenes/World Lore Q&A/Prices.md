@@ -27,6 +27,8 @@ No price in the World Lore had to change for this. The prices it gives are the o
 | Q3 | When the prices are updated | Answered (2026-12-26): as suggested; applied |
 | Q4 | Who pays when a steady good costs more to make | Answered (2026-12-26): as suggested; applied |
 | Q5 | What happens in a bad year | Answered (2026-12-26): as suggested; applied |
+| Q6 | The Two Pearl Hostel's 2 Pearls | Answered (2026-12-27); applied |
+| Q7 | What a spent Nari Stone sells for | Answered (2026-12-27); applied |
 
 ---
 
@@ -140,4 +142,38 @@ Research by Deovandski and Claude, 2026-12-26. None of this is lore. It is why t
 **Applied**
 ```
 * In a bad year a steady good keeps its price, and there is less of it: a smaller portion, or it sells out. (See World Lore Q&A › Prices, Q5.)
+```
+
+**Q6. The Two Pearl Hostel.** A night at a pearl-tier inn costs 10 Pearls everywhere, and a bed at the Two Pearl Hostel in Deltacross costs 2 (*City.md*; Places to Sleep, Q51). Is the hostel an exception to the steady price? *Asked for the Sinoi the Fisherman project.*
+
+**Answered** (2026-12-27, word for word)
+> 2) yes.
+
+**Applied** (*Economy.md › Travel › Nights on the Road*)
+```
+* The Two Pearl Hostel in Deltacross is the exception: a bed there costs 2 Pearls. (See World Lore Q&A › Prices, Q6.)
+```
+In `content/travel.json` it is `"exceptions"` under `"nights"`.
+
+**Q7. Spent Nari Stones.** Do only fresh Nari Stones keep a steady price? Spent ones sold for the most in the kingdoms' five capitals (Sinoi the Fisherman, P9). *Asked for the Sinoi the Fisherman project.*
+
+**Answered** (2026-12-27, word for word)
+> 3) spent Nari stones needs to sell at half price of the fresh nari stones, with I believe a specific place do paying more for it because they make heavy use of it.
+
+A fresh one costs an Amethyst, 50 Pearls (*Economy.md › Amethyst*), so a spent one sells for 25. Since the fresh price is steady, so is its half. This replaces the capitals' better price (P9 there).
+
+**Which place pays more?** No doc names a buyer. The closest is *Badges & Embassies* (public): the embassies are built "using the same specialty-made nari-glass from the Forway City palace", and *Beasts.md* says that spent stones are "melted into alternative glass". That the nari-glass is made from spent stones is Claude's suggestion, and so are the prices on the card.
+
+**Answered** (2026-12-27, on a card that asked "Which place pays more for spent Nari Stones, and how much?"): he chose "Forway, at 35 Pearls", which the card explained as "Forway melts them into the nari-glass of its palace and embassies. Everywhere else pays 25, half of a fresh one's 50."
+
+He added right after: "In regard to spent Nari stones, also have Forway use for arts, decor etc. use Nari stones is a versatile component"
+
+**Applied** (*Economy.md › Prices › Steady Prices*)
+```
+* A spent Nari Stone sells for half the price of a fresh one. (See World Lore Q&A › Prices, Q7.)
+* Forway pays more for spent Nari Stones, 35 Pearls each, because it makes heavy use of them: they are melted into the nari-glass of its palace and of the embassies, and used for arts, decor and more. A used Nari Stone is a versatile component. (See World Lore Q&A › Prices, Q7.)
+```
+and (*Natural and Crafted Resources.md › Spent Nari Stone*)
+```
+  * Sold in bulk to be melted into glass. They sell for half the price of a fresh Nari stone, and Forway pays more, for the nari-glass of its palace and of the embassies, and for arts, decor and more: a used Nari Stone is a versatile component. (See World Lore Q&A › Prices, Q7.)
 ```
