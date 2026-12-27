@@ -1,0 +1,19 @@
+/* Season map (reusable component): the world map in its seasons. Script and how to use it: site/js/season-map.js. Theme it
+   with --season-map-ink, --season-map-line and --season-map-accent on .season-map or above it. */
+.season-map { --_ink: var(--season-map-ink, currentColor); --_line: var(--season-map-line, rgba(127, 127, 127, .5)); --_accent: var(--season-map-accent, #8b1e24); color: var(--_ink); }
+.season-map [hidden] { display: none; }
+.season-map__frame { overflow: hidden; aspect-ratio: 2; background: #1b2a3a; direction: ltr; }
+.season-map__inner { position: relative; width: 100%; height: 100%; transform-origin: 0 0; transition: transform .6s ease; }
+.season-map__inner > img, .season-map__inner > canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: none; margin: 0; border-radius: 0; }
+.season-map__tools { margin-top: .7rem; }
+.season-map__year { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem; }
+.season-map .season-map__now { margin: 0; min-height: 1.5em; font-size: 1.08em; font-variant-numeric: tabular-nums; }
+.season-map button { min-height: 44px; padding: 0 1rem; border: 1px solid var(--_line); background: none; color: inherit; font: inherit; font-size: .93em; cursor: pointer; }
+.season-map button[aria-pressed="true"] { border-color: var(--_accent); box-shadow: inset 0 0 0 1px var(--_accent); }
+.season-map button:focus-visible, .season-map input:focus-visible { outline: 2px solid var(--_accent); outline-offset: 2px; }
+.season-map__slide { display: block; margin-top: .6rem; font-size: .93em; }
+.season-map__slide input { display: block; width: 100%; height: 44px; margin: 0; accent-color: var(--_accent); cursor: pointer; }
+.season-map__months { display: flex; margin-top: -.5rem; font-size: .84em; opacity: .8; }
+.season-map__months span { min-width: 0; overflow: hidden; padding-inline-start: .3rem; border-inline-start: 1px solid var(--_line); }
+.season-map__spots { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
+@media (prefers-reduced-motion: reduce) { .season-map__inner { transition: none; } }

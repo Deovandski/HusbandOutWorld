@@ -59,6 +59,9 @@
 //   .show(x, y)          scroll to a spot, in the picture's own pixels      .open(id)   open a point's panel
 //   .sub(name, id)       open a sub map (a city map), and in it the panel id if one is given; returns its .layerMap
 //   .fit()               back to the starting zoom (a sub map does this each time it opens)
+//   .cover(canvas)       lay a canvas over the map's own picture and under every layer, as wide and high as the map:
+//                        .cover(season.canvas) shows the map in a season (site/js/season-map.js). .cover(null) takes it off.
+//                        A place's close-up in its dialog keeps the map's own picture
 // Pressing a point sends the event "layer-map:open" first (detail: { id, data: its data- attributes }, so a circle's
 // number is detail.data.n). Call preventDefault() on it to do something else than open the dialog.
 // When a point's dialog is up, however it was opened (a press, a list, the page's address, .open()), the map sends
@@ -549,7 +552,12 @@
       show: function (x, y) { goTo(+x, +y); },
       open: show,
       sub: openSub,
-      fit: fit
+      fit: fit,
+      cover: function (canvas) {
+        var old = inner.querySelector('.layer-map__cover'), img = inner.querySelector('.layer-map__img');
+        if (old && old !== canvas) old.remove();
+        if (canvas) { canvas.classList.add('layer-map__cover'); img.after(canvas); }
+      }
     };
 
     function fit() {   // a phone starts closer in, around the middle of the map (or the spot data-start names, as fractions: "0.47,0.5")

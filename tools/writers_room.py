@@ -1,6 +1,7 @@
 """The Writers' Room (/writers-room/): one page for writers and people looking for inspiration, in Behind The Scenes, with
 its own colours in both themes (site/css/writers-room.css). It shows the dream that started the series, how the map grew,
-old versions of the world, how much there is in it, how volume 1 got written, and a short worldbuilding course.
+how it got its four seasons, old versions of the world, how much there is in it, how volume 1 got written, and a short
+worldbuilding course.
 
 One source: content/writers-room.json (its _about explains it). **Nothing in it is part of the lore**, so nothing else
 reads that file: the glossary, the entries, the calendar and the public search never see it. Where the Behind The Scenes
@@ -18,7 +19,7 @@ import datetime, glob, json, os, re
 
 from PIL import Image
 
-import line_chart, pick_one
+import line_chart, pick_one, seasons
 
 URL = '/writers-room/'
 NOT_LORE = 'not part of the lore'
@@ -74,6 +75,34 @@ def _md_blocks(items):
                         'quote': lambda t: f'> {t[0]}\n>\n> {t[1]}'}[kind](t) for kind, *t in items)
 
 
+def _picture(b, m, name):
+    """(address, alt text, width, height) of a file in content/writers-room/."""
+    src = os.path.join(m.ROOT, 'content', 'writers-room', name)
+    return b.media.file(src)['url'], m.ALT[m.rel(src)]['alt'], *Image.open(src).size
+
+
+def _seasons(b, m, S):
+    """How the world map got its four seasons: (html, Markdown). The map with the year is the SeasonMap component."""
+    esc = m.esc
+    plain = os.path.join(m.ROOT, json.load(open(os.path.join(m.ROOT, 'content', 'world-map.json'), encoding='utf-8'))['pictures']['plain'])
+    pics = getattr(b, 'map_pics', None)    # the map page's own copy, as sharp as the seasons
+    summer, alt = pics['plain'] if pics else b.media.file(plain)['url'], m.ALT[m.rel(plain)]['alt']
+    out, md = [], []
+    for part in S['parts']:
+        pics = [(*_picture(b, m, f), text) for f, text in part.get('pictures', [])]
+        links = part.get('links', [])
+        out.append(f'<h3>{esc(part["title"])}</h3>{_blocks(part["blocks"], esc)}'
+                   + (f'<div class="room__pictures">' + ''.join(
+                       f'<figure><a class="img-link" href="{u}" data-full="{u}" data-gallery="writers-room-seasons"><img src="{u}" alt="{esc(a)}" width="{w}" height="{h}" loading="lazy"></a>'
+                       f'<figcaption>{esc(t)}</figcaption></figure>' for u, a, w, h, t in pics) + '</div>' if pics else '')
+                   + ('<ul class="room__small">' + ''.join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for t, u in links) + '</ul>' if links else ''))
+        md += [f'### {part["title"]}', _md_blocks(part['blocks']), '\n'.join(f'- {t} ![{a}]({u})' for u, a, _, _, t in pics), '\n'.join(f'- [{t}]({u})' for t, u in links)]
+    M = S['map']
+    page = (f'<p class="room__small">{esc(S["by"])}</p><p class="room__note">{esc(S["credit"])}</p>' + ''.join(f'<p>{esc(x)}</p>' for x in S['intro'])
+            + seasons.season_map_html(summer, alt, M, M['spots']) + ''.join(out))
+    return page, '\n\n'.join(x for x in [S['by'], f'**{S["credit"]}**', *S['intro'][:-1], *md] if x)
+
+
 def build(b, m):
     path = os.path.join(m.ROOT, 'content', 'writers-room.json')
     if not os.path.exists(path):
@@ -108,6 +137,8 @@ def build(b, m):
         map_md.append(f'- **{s["title"]}**: {s["text"]} ![{alt}]({info["url"]})')
     maps = (f'<p>{esc(M["intro"])}</p><div class="room__map">{"".join(figures)}</div>'
             + pick_one.pick_html('map', thumbs, M['label'], 'room__thumbs'))
+
+    four, four_md = _seasons(b, m, T['seasons'])
 
     # ---- old versions of the world
     A = T['versions']
@@ -180,7 +211,7 @@ def build(b, m):
               '<button class="btn" data-go-bts="room">Show Behind The Scenes</button></div>'
               f'<div class="room layer bts"><p class="room__banner"><b>{esc(T["banner"][0])}</b> {esc(T["banner"][1])}</p>'
               f'<p>{esc(T["intro"])}</p><nav class="room__jump" aria-label="On this page">{jump}</nav>'
-              + sec('dream', dream) + sec('map', maps) + sec('versions', old) + sec('count', much) + sec('drafts', drafts) + sec('mind', mind) + sec('course', course)
+              + sec('dream', dream) + sec('map', maps) + sec('seasons', four) + sec('versions', old) + sec('count', much) + sec('drafts', drafts) + sec('mind', mind) + sec('course', course)
               + sec('papers', papers)
               + '</div>')
 
@@ -198,6 +229,7 @@ def build(b, m):
         f'## {D["title"]} (an early dream, {NOT_LORE})', D['note'], _md_blocks(D['short']).replace('### ', f'### Short version, '),
         f'### Raw notes, word for word ({NOT_LORE})', _md_blocks(D['raw']).replace('### ', '#### '),
         f'## {M["title"]} (old maps, {NOT_LORE})', M['intro'], '\n'.join(map_md),
+        f'## {T["seasons"]["title"]}', four_md,
         f'## {A["title"]} ({NOT_LORE})', A['intro'], old_md,
         f'## {C["title"]}', C['intro'],
         f'- {nw + vw:,} {C["words_all"]}, {nl + vl:,} {C["lines_all"]}\n- {C["notes"]}: {nw:,} {C["words"]}, {nl:,} {C["lines"]}\n- {novels}: {vw:,} {C["words"]}, {vl:,} {C["lines"]}',
@@ -214,6 +246,6 @@ def build(b, m):
         f'## {W["title"]}', W['text'], f'[{W["button"]}](/white-papers/)']) + '\n'
     # found only with Behind The Scenes on, and only by what the page is, never by the old lore in it
     p.search.append({'t': T['title'], 'u': URL, 's': 'About', 'xb': T['desc'], 'b': True})
-    p.extra_css = ['/css/line-chart.css', '/css/writers-room.css']
-    p.extra_js = ['/js/pick-one.js', '/js/line-chart.js', '/js/writers-room.js']
+    p.extra_css = ['/css/line-chart.css', '/css/season-map.css', '/css/writers-room.css']
+    p.extra_js = ['/js/pick-one.js', '/js/line-chart.js', '/js/season-map.js', '/js/writers-room.js']
     b.add(p)

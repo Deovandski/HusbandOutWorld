@@ -44,6 +44,13 @@ html.vraki .page-writers-room .content { font-family: "Vraki", var(--serif); }
 .room .room__thumbs button[aria-pressed="true"] { border-color: #ffb3cb; }
 .room__thumbs img { display: block; width: 100%; height: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 0; }
 
+/* four seasons on one map */
+.room .season-map { --season-map-line: #6a5f86; --season-map-accent: #ffb3cb; margin: 1.1rem 0 2rem; }
+.room__pictures { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 1.6rem; }
+.room__pictures figure { margin: 0; }
+.room__pictures img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; border-radius: 0; }
+.room__pictures figcaption { margin-top: .4rem; text-align: start; font: inherit; font-size: .88em; line-height: 1.4; color: inherit; }
+
 /* side by side */
 .room__steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.3rem 2rem; }
 .room__steps h3 { margin-top: 0; }
@@ -97,6 +104,7 @@ a.room__copy { display: inline-block; line-height: 46px; text-decoration: none; 
   .room__steps, .room__halves, .room__two, .room .room__course { grid-template-columns: minmax(0, 1fr); }
   .room .room__tries { grid-template-columns: minmax(0, 1fr); }
   .room .room__tries li { grid-row: auto; grid-template-rows: none; }
+  .room__pictures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .room__thumbs { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .room__map img { height: 62vw; }
 }

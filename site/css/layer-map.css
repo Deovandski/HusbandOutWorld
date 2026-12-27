@@ -130,12 +130,12 @@
 .layer-map__scroll:focus-visible { outline: 2px solid var(--_accent); outline-offset: 2px; }
 .layer-map__inner { position: relative; width: 100%; }
 .layer-map:not(.is-ready) .layer-map__inner { min-width: 60rem; }
-.layer-map__img, .layer-map__svg, .layer-map__pins { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.layer-map__img, .layer-map__cover, .layer-map__svg, .layer-map__pins { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .layer-map__img[data-layer] { z-index: 2; }   /* a picture layer (banners and names) sits over the shapes, under the points */
 .layer-map__svg { z-index: 1; }
 .layer-map__pins { z-index: 3; }
 .layer-map__cross { z-index: 4; }
-.layer-map__img { max-width: none; user-select: none; -webkit-user-drag: none; pointer-events: none; }
+.layer-map__img, .layer-map__cover { max-width: none; user-select: none; -webkit-user-drag: none; pointer-events: none; }
 .layer-map__pins { pointer-events: none; }
 .layer-map__svg { overflow: visible; }
 
