@@ -245,7 +245,7 @@ if __name__ == '__main__':
     rules, data, zoned = (json.load(open(os.path.join(CONTENT, f), encoding='utf-8')) for f in ('travel.json', 'world-map.json', 'zones.json'))
     check_ocean(rules['winga_mail'], data, zoned['zones'])
     import paths
-    post = Post(rules['winga_mail'], data, paths.check()['paths'])
+    post = Post(rules['winga_mail'], data, paths.read()['paths'])
     check(post)
     check_stops(post)
     if len(sys.argv) == 3:

@@ -131,13 +131,14 @@
     ]}
    ]}},
    {"sheet": [
+    ["Made in", "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, in its <code translate=\"no\">world/</code> folder. The files here are copies nobody edits"],
     ["Sources", "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, factions and danger), <code translate=\"no\">content/zones.json</code> (every border), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"],
     ["Pictures", "The author's World Map, never edited: the layers are drawn over it"],
     ["Code", "<code translate=\"no\">tools/world_map.py</code>, <code translate=\"no\">tools/zones.py</code>, <code translate=\"no\">tools/gates.py</code>, <code translate=\"no\">tools/districts.py</code>, <code translate=\"no\">site/js/layer-map.js</code>, <code translate=\"no\">site/css/layer-map.css</code>"],
     ["Publishes", "<code translate=\"no\">/data/world-map.html</code>, <code translate=\"no\">/data/world-map.json</code>, <code translate=\"no\">/data/zones.json</code>, <code translate=\"no\">/data/water-regions.json</code>, <code translate=\"no\">/data/habitats.json</code>"],
     ["Saves", "Your layers (which are on, their order and how see-through), in this browser only"]
    ]},
-   {"p": "The map file is where every point is tracked. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule."},
+   {"p": "Vraki Atlas holds the data, and this repository holds the novels and the lore in words. So the map file and the travel rules are changed there, and a copy arrives here once a day. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule."},
    {"p": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games."},
    {"p": "A road ends at a gate of the city, and a boat at a dock, where the city's own streets begin. The gates are drawn in Vraki Atlas and arrive with the city views. Villages that no main road reaches have a small road: it has a length but no circles, so it costs no days."},
    {"p": "The districts of a kingdom arrive the same way. One whose name the author hasn't given or approved stays in Vraki Atlas and isn't shown here."}
@@ -237,7 +238,7 @@
     {"kind": "end", "icon": "🐎", "title": "The trip", "text": "its days and its cost, drawn on the map"}
    ]}},
    {"sheet": [
-    ["Rules", "<code translate=\"no\">content/travel.json</code>, stated in the World Lore's Economy › Travel"],
+    ["Rules", "<code translate=\"no\">content/travel.json</code>, a copy of Vraki Atlas's, stated in the World Lore's Economy › Travel"],
     ["Roads and places", "<code translate=\"no\">content/world-map.json</code>, never copied"],
     ["Code", "<code translate=\"no\">tools/travel.py</code>, <code translate=\"no\">tools/paths.py</code>, <code translate=\"no\">tools/winga_mail.py</code>, <code translate=\"no\">site/js/travel-planner.js</code>, <code translate=\"no\">site/css/travel-planner.css</code>"],
     ["Publishes", "<code translate=\"no\">/data/travel.json</code>, <code translate=\"no\">/data/paths.json</code>, <code translate=\"no\">/data/winga-mail.json</code>, <code translate=\"no\">/data/travel-planner.html</code>"],
@@ -245,7 +246,7 @@
    ]},
    {"p": "The planner above the Interactive World Map works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed."},
    {"why": [
-    ["The game follows the lore", "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game."],
+    ["The game follows the lore", "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game."],
     ["No Shared Boat to Aldemeri or Cruro", "Aldemeri is basically a ruin, and Cruro has no embassy and isn't officially a city. So a trip by Shared Boat goes round them, and only a Private Boat goes there. A walker crosses the water on the Shared Boat, so walking follows the same rule."],
     ["Shared travel avoids Hifuna", "Only adventurers, people getting banned and Forway guards go to Hifuna. So no Shared Wagon or Shared Boat goes there, and a shared trip from Forway to Tastyleaf goes by Sanbi and the ocean, even though it takes longer."],
     ["Winga mail takes the same days in every game", "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. It follows the roads and the coast, never the open ocean, and the desert only by the Sunpathing Towers. A few ways are the Wingas' own, straight through the air. The build works out the days, the ways and the nearest embassies and publishes them, so a game only looks them up."],

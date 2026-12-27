@@ -1,10 +1,11 @@
-name: City views, fact sheets, seasons and white papers
+name: City views, the map, fact sheets, seasons and white papers
 
-# Brings the city views (#547), the fact sheets, the seasons of the world map and the white paper from Vraki Atlas
-# (Deovandski/vraki-atlas) into content/city-views/, content/facts/, content/seasons/ and content/white-papers/vraki-atlas/:
-# once a day it compares them, and when Vraki Atlas has something new it opens one pull request for each of the four, or
-# updates the one already open. It copies files and runs nothing from the other repository. Deovandski merges the pull
-# requests. The games read the first three folders, and the White Papers page shows the fourth.
+# Brings the city views (#547), the official map with the travel rules, the fact sheets, the seasons of the world map and
+# the white paper from Vraki Atlas (Deovandski/vraki-atlas) into content/city-views/, six files of content/ (LORE in
+# tools/atlas_data.py lists them), content/facts/, content/seasons/ and content/white-papers/vraki-atlas/: once a day it
+# compares them, and when Vraki Atlas has something new it opens one pull request for each of the five, or updates the one
+# already open. It copies files and runs nothing from the other repository. Deovandski merges the pull requests. The games
+# read all but the last, which the White Papers page shows.
 #
 # One-time setup: Settings > Actions > General > Workflow permissions > "Allow GitHub Actions to create and approve pull
 # requests". Without it the branch is still pushed, and the run says where to open the pull request by hand.
@@ -40,6 +41,11 @@ jobs:
             folder: content/city-views
             branch: sync/city-views
             look: Look at the pictures under **Files changed**. Merging this gives them to the games.
+          - title: The map and the travel rules
+            tool: tools/atlas_data.py
+            folder: content/habitats.json content/paths.json content/travel.json content/water-regions.json content/world-map.json content/zones.json
+            branch: sync/atlas-data
+            look: Merging this gives them to the website's map and to the games. **What is listed "in words" is in the World Lore too.** When a number, a name or a region changed, look at that line of Legacy, and change it with the map.
           - title: Fact sheets
             tool: tools/fact_sheets.py
             folder: content/facts
@@ -73,7 +79,7 @@ jobs:
           git clone --quiet --depth 1 "https://github.com/$SOURCE" "$RUNNER_TEMP/atlas"
           echo "commit=$(git -C "$RUNNER_TEMP/atlas" rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           python "$TOOL" --atlas "$RUNNER_TEMP/atlas" | tee "$RUNNER_TEMP/said.txt"
-          git add "$FOLDER"
+          git add $FOLDER   # unquoted: the map is several files
           if git diff --cached --quiet; then echo "changed=no" >> "$GITHUB_OUTPUT"; else echo "changed=yes" >> "$GITHUB_OUTPUT"; fi
       - name: One pull request with what changed
         if: steps.copy.outputs.changed == 'yes'
@@ -84,7 +90,7 @@ jobs:
           # The same files are on the branch already: leave them alone once a pull request has offered them, also when it
           # was closed. With no pull request yet (the setting above was off), open it now.
           new=yes
-          if git fetch --quiet --depth 1 origin "$BRANCH" && git diff --cached --quiet FETCH_HEAD -- "$FOLDER"; then
+          if git fetch --quiet --depth 1 origin "$BRANCH" && git diff --cached --quiet FETCH_HEAD -- $FOLDER; then
             offered=$(gh pr list --head "$BRANCH" --state all --json number,headRefOid --jq "map(select(.headRefOid == \"$(git rev-parse FETCH_HEAD)\")) | .[0].number // empty")
             if [ -n "$offered" ]; then echo "Pull request #$offered already has these."; exit 0; fi
             new=no
