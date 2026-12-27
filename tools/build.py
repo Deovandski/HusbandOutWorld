@@ -3004,7 +3004,7 @@ def main():
     import blog  # the Blog page and its photo grid (tools/blog.py)
     blog.build(b, sys.modules[__name__])
     topic_pages = {t['slug']: b.build_topic(t) for t in CFG['topics']}
-    import world_map  # the World Map page and its layer map component (tools/world_map.py)
+    import world_map  # the World Map page (tools/world_map.py)
     world_map.build(b, sys.modules[__name__])
     import atlas_data  # /data/calendar.json and /data/creatures.json (tools/atlas_data.py)
     atlas_data.publish(b.out)

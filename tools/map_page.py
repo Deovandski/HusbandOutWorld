@@ -52,10 +52,10 @@ def _words(known):
     return f'<div class="map-words" hidden>{spans}</div>'
 
 
-def build(uid, title, lists, panels, roads, notes=None, keys='', dialogs='', rules=''):
+def build(uid, title, lists, panels, roads, notes=None, keys='', rules=''):
     """The page's HTML from the planner to the last list. lists: [(heading, [(card id, name)])]; panels: {card id: HTML};
     roads: {id of a road's card: [its circles, in order]}; notes: {heading: a line above that list};
-    keys: what the colours of the layers mean; dialogs: the city maps."""
+    keys: what the colours of the layers mean; rules: where the planner's link to the travel rules leads."""
     T, notes, known, out = WORDS, notes or {}, set(), ''
     names = shared_map.words()['names']
     for heading, rows in lists:
@@ -80,16 +80,9 @@ def build(uid, title, lists, panels, roads, notes=None, keys='', dialogs='', rul
         f'<p class="map-world__wait">{esc(T["loading"])}</p></div>'
         f'<h2 class="map-all">{esc(T["title"])}</h2><div class="map-lists">{keys}{out}</div>'
         f'<dialog class="map-about" aria-label="{esc(T["about"])}"><form method="dialog"><button class="map-close" aria-label="{esc(T["close"])}">×</button></form>'
-        f'<div class="map-card__body"></div></dialog>{dialogs}'
+        f'<div class="map-card__body"></div></dialog>'
         f'<div hidden><span data-word="show">{esc(T["show"])}</span><span data-word="about">{esc(T["about"])}</span></div>'
         + _words(known))
-
-
-def city_map(cid, title, html):
-    """A city's own map, in a dialog that a card's "City map" button opens. It is still the layer map of this website
-    (site/js/layer-map.js), which loads the first time it is opened."""
-    return (f'<dialog class="map-city" id="city-map-{esc(cid)}-dialog" data-city="{esc(cid)}" aria-label="{esc(title)}"><div class="map-city__head"><h2>{esc(title)}</h2>'
-            f'<form method="dialog"><button class="map-close" aria-label="{esc(WORDS["close"])}">×</button></form></div>{html}</dialog>')
 
 
 def handed_over(body, base, code='en', meta=None, store=None):

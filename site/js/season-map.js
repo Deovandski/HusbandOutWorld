@@ -13,7 +13,7 @@
 // summer, so it lies over a map that is already there, and that map stays as sharp as it is:
 //
 //   SeasonMap.cover('data/seasons/').then(function (season) {
-//     el.layerMap.cover(season.canvas);           // on the layer map: over its picture, under every layer
+//     map.append(season.canvas);                   // over its picture, under everything drawn on it
 //     season.show(season.day('Moacir', 42));      // a day, as a number
 //     season.show(season.day('Adrian', 60), 0.5); // the same with snow, 0 to 1: how much is up to whoever has the weather
 //   });
