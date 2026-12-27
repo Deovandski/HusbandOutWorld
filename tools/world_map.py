@@ -461,7 +461,7 @@ def build(b, m):
     data, water, hab, zfile = zones.expand(*files)
     published = [json.dumps(f, ensure_ascii=False, separators=(',', ':')) for f in (data, water, hab, zfile)]
     W, H = data['size']
-    pics = _pictures(b, m, data)
+    pics = b.map_pics = _pictures(b, m, data)    # The Writers' Room shows the seasons over the same copy
     lore = Lore(b, m)
     T = {'more': 'Read more', 'bts': 'Heads-up: this place\'s notes are only in Behind The Scenes, the author\'s full notes, with spoilers.',
          'pop': 'Population', 'ruins': 'Ruins', 'no_pop': 'None: only ruins are left', 'xy': 'On the map', 'inside': 'Inside', 'no_notes': 'No notes on the website yet.',

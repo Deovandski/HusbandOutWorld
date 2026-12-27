@@ -7,7 +7,8 @@
   "\"count\" › \"rows\" are the graph's measured backups: [date, notes words, notes lines, novels words, novels lines], null where a backup had no complete copy. They never change. The build counts one more row, today's, from Legacy.",
   "\"drafts\" › \"list\" are the tries at volume 1, compared from Deovandski's backups: \"text\" goes with \"heads\", in order. Each \"quote\" is word for word, from the oldest backup of that try.",
   "An old version whose \"raw\" is a \"picture\" (a file in content/writers-room/) instead of \"lines\" shows it with the short version too.",
-  "The pictures' alt text is in content/alt-text.json."
+  "The pictures' alt text is in content/alt-text.json.",
+  "\"seasons\" is how the world map got its four seasons, written by Claude. A part of it holds blocks, pictures ([file, caption]) and the pages it read ([words, address]). \"map\" has the words of the map with the year (season_map_html() in tools/seasons.py); a spot is [name, x, y, how much bigger], with x and y as parts of the picture, and \"start\" is a day of summer, counted from 0."
  ],
  "title": "The Writers' Room",
  "desc": "Old versions of the world of #HusbandOutWorld and a short worldbuilding course, for writers and people looking for inspiration. Nothing in it is part of the lore.",
@@ -17,6 +18,7 @@
  "jump": {
   "dream": "The dream",
   "map": "The map",
+  "seasons": "Four seasons",
   "versions": "Alternative versions",
   "count": "How much there is",
   "drafts": "The tries at volume 1",
@@ -147,6 +149,123 @@
     "file": "map-10.jpg",
     "title": "Map 65, September 2021",
     "text": "Almost the map you see today."
+   }
+  ]
+ },
+ "seasons": {
+  "title": "Four seasons on one map",
+  "by": "Written by Claude, the AI that did this part with Deovandski in December 2026.",
+  "credit": "The original world map was drawn by Mitsukiven and Feiourm. On top of it, AI was used to change the map's own layers, to add the seasons and above all the transition from one into the next. No image model drew anything, and the original map is unchanged.",
+  "intro": ["The map was painted in summer, and it was summer there all year. Deovandski wanted all four seasons, and to be able to move between them.", "The shortest way would have been four pictures: export the map once for each season and swap them. We didn't do that, and the main reason is what comes in between. With the layers, code can prepare the map for any moment: a tree that turns today while its neighbour waits, half a winter, a night of snow in one valley. The map gets as many states as the year has days, which is easier than putting out a finished picture for each one.", "Here is the result. Move the year, or let it play."],
+  "map": {
+   "start": 145,
+   "day": "Day of the year",
+   "snow": "Snow",
+   "play": "Play the year",
+   "stop": "Stop",
+   "look": "Where to look",
+   "spring": "Spring",
+   "summer": "Summer",
+   "fall": "Fall",
+   "winter": "Winter",
+   "turning": "{from} turns into {to}",
+   "loading": "Opening the seasons…",
+   "failed": "The seasons couldn't be opened. The map stays in summer.",
+   "spots": [
+    ["The whole map", 0.5, 0.5, 1],
+    ["The forest by Forway", 0.3975, 0.4, 3],
+    ["Tastyleaf", 0.8125, 0.17, 3],
+    ["The desert by Flatland", 0.35, 0.24, 3],
+    ["Endlessfog", 0.775, 0.69, 3]
+   ]
+  },
+  "parts": [
+   {
+    "title": "Three ways, tried on the real map",
+    "blocks": [
+     ["p", "Deovandski asked for the two or three best ways, with filters if possible, so that the illustration itself wouldn't have to change. All three were built and put side by side, first for a page where Deovandski could move the year and choose."]
+    ],
+    "pictures": [
+     ["seasons-way-0.webp", "Summer, as Mitsukiven and Feiourm painted it."],
+     ["seasons-way-1.webp", "One filter over everything. The trees turn, and so do the sea and the cliffs."],
+     ["seasons-way-2.webp", "A filter that knows a tree from a cliff. The colours are right, but no leaf can fall, because a flat picture has nothing behind it."],
+     ["seasons-way-3.webp", "The map's own layers. Chosen: the ground is painted under every forest, so a tree can lose its leaves."]
+    ]
+   },
+   {
+    "title": "Taking the painting apart",
+    "blocks": [
+     ["p", "The map came as its Clip Studio file, with 922 layers. Deovandski remembered that the trees were a brush and not single trees, and that was right: every large pine was stamped with one of three brushes, all on one layer. By looking for those three stamps in the paint, the code split that layer back into 1,019 single trees."],
+     ["p", "That changed what was possible. Each tree got a number, and with it a day of its own to turn. The leaves between the pines are on another layer, so they can go orange and fall while the pines stay green. Tastyleaf's leaves are apart from its trunk. And the bare trees didn't have to be invented: they are the illustrators' own, from another part of the map, made smaller and browner."],
+     ["p", "The layered file belongs to the illustrators, so it isn't public. What the project keeps is five pictures of the whole map: spring, fall, winter, a day when everything is white, and one that nobody is meant to look at, with the number of every tree."]
+    ],
+    "pictures": [
+     ["seasons-forest-summer.webp", "The forest by Forway in summer."],
+     ["seasons-forest-fall.webp", "Fall: the leafy trees turn, and the large pines stay green."],
+     ["seasons-forest-winter.webp", "Winter: some trees stand bare over the painted ground."],
+     ["seasons-forest-spring.webp", "Spring: half grown, on the way back to summer."]
+    ]
+   },
+   {
+    "title": "What the first try got wrong",
+    "blocks": [
+     ["p", "Spring was too bright. It had flowers everywhere, and green paint on the cliffs. Deovandski turned the idea around: spring isn't a look of its own, it's the way back."],
+     ["quote", "Those trees in the spring will start to grow leaves, but not be at full blown yet, and only be there in the summer.", "Deovandski, 2026-12-26"],
+     ["p", "So the ground in spring lies between winter and summer, the leaves are half grown, and cliffs and mountains stay stone all year. A forest west of Deltacross had stayed green in deep winter, too. It shares its name with ponds in the desert, and the code had given both of them the desert's climate."]
+    ]
+   },
+   {
+    "title": "One season into the next",
+    "blocks": [
+     ["p", "A turn takes about 40 days, and no two trees do it on the same day. Each has its moment, worked out from its number, and changes within a few days around it. The ground goes slowly, one patch a little before the next. The same day always looks the same, so nothing has to be saved."]
+    ],
+    "pictures": [
+     ["seasons-turn-1.webp", "The first trees turn at the end of Paulin."],
+     ["seasons-turn-2.webp", "A few days later."],
+     ["seasons-turn-3.webp", "The ground follows."],
+     ["seasons-turn-4.webp", "Nearly all of it is fall."]
+    ]
+   },
+   {
+    "title": "Winter in the desert, fall in the fog",
+    "blocks": [
+     ["p", "Deovandski asked for something to happen in the desert as well, so we looked at how it goes on Earth. Deserts get cold. Snow fell on the Sahara in January 2018, on the mountaintops and the crests of tall dunes, and much of it melted within a day. In the Tarim Basin in China, river valleys look dry and brown in January and green in August."],
+     ["p", "The world's own weather, worked out from its lore, agrees: on a winter day the open desert has about 23 ºC at noon and 6 ºC at midnight. So the sand gets paler, the scrub and the oases go brown, and a rare night of snow leaves a veil that is gone by noon."],
+     ["p", "Endlessfog is always warm, so it never snows there. But in Singapore, which has the same climate, sea almonds turn red and drop their leaves with no cold to tell them when. So a tree here and there turns, and the island stays green."]
+    ],
+    "pictures": [
+     ["seasons-desert-summer.webp", "The desert by Flatland in summer."],
+     ["seasons-desert-winter.webp", "Winter: pale sand and brown scrub."],
+     ["seasons-desert-snow.webp", "After a night of snow."],
+     ["seasons-fog-fall.webp", "Endlessfog in fall."]
+    ],
+    "links": [
+     ["Snow in the Sahara (NASA)", "https://science.nasa.gov/earth/earth-observatory/a-dusting-of-white-in-the-sahara-91556"],
+     ["Winter and summer in the Tarim Basin (NASA)", "https://science.nasa.gov/earth/earth-observatory/winter-and-summer-in-the-tarim-basin-51678/"],
+     ["The sea almond's colours (NParks, Singapore)", "https://nparks.gov.sg/nparksbuzz/apr-issue-2022/main-feature/colouring-our-shores-and-streets"]
+    ]
+   },
+   {
+    "title": "Snow is weather, not a season",
+    "blocks": [
+     ["p", "A map that is white from the first day of winter to the last would look good and be wrong. The lowlands have about 10 ºC in winter. So winter is brown and bare, and snow is kept apart: it lies where it fell in the last few days and was too cold to melt. The mountains are often white, and the valleys only in a cold spell."],
+     ["quote", "For this continent it doesn't make sense to be completely snowy.", "Deovandski, 2026-12-26"],
+     ["p", "Even that needed one more look. The first snow left a green patch under the ruins of Aldemeri, because their ground was painted as part of the ruins."]
+    ]
+   },
+   {
+    "title": "From one map to every game",
+    "blocks": [
+     ["p", "The seasons are made in Vraki Atlas, the project's map editor. There they follow the map's own calendar and weather, and the small pixel towns take on the colours of the land around them. This website copies them once a day and publishes them, and every game and website of the project takes them from here, with the same steps for a game engine and for a web page."],
+     ["p", "At first the plan was to have Mitsukiven and Feiourm paint new seasons later, with the generated ones holding their place. After seeing the map turn, Deovandski decided that no new illustration was needed. If one is ever painted, it goes in the same place, and the turns and the snow follow it."]
+    ]
+   },
+   {
+    "title": "What you can take from it",
+    "blocks": [
+     ["p", "Keep your layers, and paint the ground under your trees, even where nobody will see it. That is what made all of this possible after the map was finished."],
+     ["turn", "Your turn:", "Pick one place in your world and write down what is different there on a day in each season. Then ask what the day in between looks like."]
+    ]
    }
   ]
  },
