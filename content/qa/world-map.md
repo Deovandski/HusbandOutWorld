@@ -60,3 +60,11 @@ A fourth shape, orange, under the bee at Sweetlake, is not a circle: "We don't c
 - Sundeath to Sweetlake is listed as the 7 circles between the towns. The table's 8 had been reached with a circle west of Sweetlake. This is the AI's reading of his M15 answer and is his to confirm.
 - Every road and lane is now a chain of touching circles, its count equals its list, and no circle is left over. The five gaps that are a little wider than touching (Forway to Sanbi at 115 to 124, Sanbi and Waterfall to Cruro at 103 to 104, Gandew to Sundeath at 141 to 154, Ganyrami to Triangle at 235 to 242, Sanbi to Tastyleaf at 118 to 109) were looked at on the art: no circle hides in any of them.
 - Circles keep their numbers. The new ones are 263 to 265 and are not sorted into the left to right order, so nothing that refers to a circle by number changes.
+
+## The map page is gone (2026-12-26)
+
+Deovandski, 2026-12-26: *"Regarding the interactive word map, I believe this is an excellent opportunity to remove the map from the husband outward repo. Instead, we can link users directly to the atlas if they wish to view it. This approach will help us avoid duplicating code."*
+
+- `/lore/map/` was this website's Interactive World Map from 2026-12-06 to 2026-12-26. It forwards to [Vraki Atlas](https://deovandski.github.io/vraki-atlas/) now, in every language, and "Interactive World Map" in the menu and on World Lore opens the Atlas.
+- The map's data stays here and is still the source: `content/world-map.json`, `zones.json`, `water-regions.json`, `habitats.json`, `travel.json` and `paths.json`.
+- The layer map and the travel planner are still built, only for the travel map of the Vraki West March campaign, which runs on them.

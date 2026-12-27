@@ -85,7 +85,7 @@ def _seasons(b, m, S):
     """How the world map got its four seasons: (html, Markdown). The map with the year is the SeasonMap component."""
     esc = m.esc
     plain = os.path.join(m.ROOT, json.load(open(os.path.join(m.ROOT, 'content', 'world-map.json'), encoding='utf-8'))['pictures']['plain'])
-    pics = getattr(b, 'map_pics', None)    # the map page's own copy, as sharp as the seasons
+    pics = getattr(b, 'map_pics', None)    # the world map's own copy, as sharp as the seasons
     summer, alt = pics['plain'] if pics else b.media.file(plain)['url'], m.ALT[m.rel(plain)]['alt']
     out, md = [], []
     for part in S['parts']:

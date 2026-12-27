@@ -1,6 +1,6 @@
 {
  "_about": [
-  "The travel rules of the #HusbandOutWorld world as numbers, for the travel planner on the Interactive World Map (issue #519) and for the projects that read them (Sinoi the Fisherman, the Vraki West March campaign).",
+  "The travel rules of the #HusbandOutWorld world as numbers, for the travel planner (issue #519, on the Vraki West March campaign's travel map) and for the projects that read them (Sinoi the Fisherman, the Vraki West March campaign).",
   "The rules themselves are written in the World Lore, Economy.md › Travel (Legacy/Behind The Scenes/World Lore/Economy.md), and how each one was settled is in Legacy/Behind The Scenes/World Lore Q&A/Travel.md (T1 to T15, Q1 to Q22). Change a number here and its line there together, as with content/habitats.json and Land.md.",
   "The roads, their circles and where every place sits are not here: they are content/world-map.json. The build joins the two into /data/travel.json, which the planner reads.",
   "All money is in pearls (1 amethyst = 50 pearls, 1 aquamarine = 500, 1 sapphire = 5,000: Economy.md › Balls Currency). 'per' says who pays it: 'traveller' (each person), 'party' (once for the group), 'egua' (each Egua).",

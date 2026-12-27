@@ -1,4 +1,4 @@
-"""The travel planner on the Interactive World Map (issue #519): from anywhere to anywhere, with the days and the cost.
+"""The travel rules as data, and the travel planner (issue #519): from anywhere to anywhere, with the days and the cost.
 
 One source each: the roads, their circles and every place are content/world-map.json; the travel rules (fares, ways to
 travel, Eguas, nights, food, off the road) are content/travel.json, whose lines are written in the World Lore
@@ -16,7 +16,8 @@ On another site, with the map loaded from www.husbandoutworld.com (see the top o
     <div data-travel-planner-src="https://www.husbandoutworld.com/data/travel-planner.html" data-map="#my-map"></div>
 
 build(b, m, data, levels) is called by tools/world_map.py, which passes its map data and the danger levels it worked out.
-It writes /data/travel.json and returns the planner's markup for the map page. The build stops if a rule names a road or a
+It writes /data/travel.json, and the planner as one piece of HTML for the Vraki West March campaign's travel map, the one
+page that shows it (this website has no map page since 2026-12-26). The build stops if a rule names a road or a
 place the map file doesn't have.
 """
 import json
@@ -52,31 +53,11 @@ WORDS = {
 }
 
 
-def planner_names(data):
-    """The names in the travel data as words for the planner's markup: {key: English}. A page that is translated writes
-    them there, so its translations reach them; the ids, the numbers and the English stay in /data/travel.json."""
-    out = {}
-    for w in data['ways']:
-        out[f'way-{w["id"]}'] = w['name']
-        if w.get('water_name'):
-            out[f'water-{w["id"]}'] = w['water_name']
-            out[f'option-{w["id"]}'] = f'{w["name"]} / {w["water_name"].split(" ")[-1]}'   # "Shared Wagon / Boat"
-    out.update({f'egua-{k["id"]}': k['name'] for k in data['eguas']['kinds']})
-    out.update({f'tier-{t["id"]}': t['name'] for t in data['nights']['tiers']})
-    out.update({f'ball-{b["id"]}': b['name'] for b in data['balls']})
-    for x in data.get('crossings', []):
-        out[f'crossing-{x["id"]}'] = x['name']
-        if x.get('walk_name'):
-            out[f'walk-{x["id"]}'] = x['walk_name']
-    out.update({f'place-{p["id"]}': p['name'] for p in data['places']})
-    return out
-
-
 def travel_planner_html(uid, map_id, src, title=None, words=None, rules_link='', lore_link='', names=None):
     """The planner's form and result area. Everything the script needs is in data attributes: data-src (the travel data),
     data-map (a CSS selector for the layer map it draws on). Its words are in the markup, so the site's translations
-    reach them. names (planner_names()) does the same for the places and the ways to travel; without it the planner
-    shows the names in the travel data."""
+    reach them. names ({key: English}, the keys of named() in the script) does the same for the places and the ways to
+    travel; without it the planner shows the names in the travel data."""
     w = dict(WORDS, **(words or {}))
     script_words = ('circles', 'circle', 'days', 'day', 'nights', 'night', 'total', 'fares', 'escort', 'inns', 'upkeep',
                     'food_cost', 'ferry', 'stops', 'by_boat', 'by_sea', 'by_lake', 'by_swamp', 'by_land', 'main_road', 'off_road', 'km', 'edge', 'beyond',
@@ -263,9 +244,7 @@ def build(b, m, data, levels):
     winga_mail.write(b.out, rules, data, stretches)   # /data/winga-mail.json: the days a letter takes (T13)
     from world_map import absolute
     base = m.CFG['base_url']
-    html = travel_planner_html('travel', 'world-map', '/data/travel.json', lore_link='/lore/economy/?mode=bts#cat-travel',
-                               rules_link='/data/travel.json', names=planner_names(out))
-    with open(os.path.join(b.out, 'data', 'travel-planner.html'), 'w', encoding='utf-8') as f:   # for other sites, like world-map.html
+    with open(os.path.join(b.out, 'data', 'travel-planner.html'), 'w', encoding='utf-8') as f:   # for the campaign's travel map, like world-map.html
         f.write(absolute(travel_planner_html('travel', 'world-map', f'{base}/data/travel.json', lore_link='/lore/economy/?mode=bts#cat-travel',
                                              rules_link='/data/travel.json'), base) + '\n')
     with open(os.path.join(b.out, 'data', 'travel-planner-example.html'), 'w', encoding='utf-8') as f:
@@ -282,11 +261,10 @@ def build(b, m, data, levels):
 </head>
 <body>
 <!-- All another site needs: the two stylesheets, the two scripts, and these two tags. How to use it: the top of travel-planner.js. -->
-<div data-travel-planner-src="travel-planner.html" data-map="#the-map"><a href="{base}/lore/map/">The travel planner</a></div>
-<div id="the-map" data-layer-map-src="world-map.html"><a href="{base}/lore/map/">The Interactive World Map</a></div>
+<div data-travel-planner-src="travel-planner.html" data-map="#the-map"></div>
+<div id="the-map" data-layer-map-src="world-map.html"><a href="{m.CFG["atlas_url"]}">The Interactive World Map</a></div>
 <script src="../js/layer-map.js"></script>
 <script src="../js/travel-planner.js"></script>
 </body>
 </html>
 ''')
-    return html, out

@@ -1,4 +1,8 @@
-"""The World Map page (/lore/map/, issues #171 and #176) and its reusable layer map component.
+"""The world map's data for every project, and the reusable layer map component (issues #171 and #176).
+
+This website has no map page anymore (Deovandski, 2026-12-26): "Interactive World Map" links to Vraki Atlas, and
+/lore/map/ forwards there ("atlas_url" and "redirects" in content/site.json). The finished map is still built here, as
+/data/world-map.html, only because the Vraki West March campaign's travel map runs on it (issue #196).
 
 Everything on the map comes from one file, content/world-map.json (its "_about" explains every field), plus the water
 regions it names (content/water-regions.json) and the zones that hold every border (content/zones.json, tools/zones.py).
@@ -6,12 +10,12 @@ That file replaced the GIMP file as where locations are tracked, and the
 build also publishes both as /data/world-map.json and /data/water-regions.json for Sinoi the Fisherman and the Vraki
 West March campaign to read.
 
-The page shows the Legacy world map in layers the reader switches on and off: road circles (drawn from their X/Y, off by
+The map shows the Legacy world map in layers the reader switches on and off: road circles (drawn from their X/Y, off by
 default), the kingdom banners and city names, every place, the water regions, the economic regions, the distance and
 height labels. Pressing a point opens a dialog with what the map file knows and a link to its World Lore entry. Every
 point is public; when the entry it links to is only in Behind The Scenes, the dialog says so first.
 
-Pictures: the two Legacy maps are never changed. The page stacks the map without names, then (as one more layer) only the
+Pictures: the two Legacy maps are never changed. The map stacks the map without names, then (as one more layer) only the
 pixels where the map with names differs from it: the banners and names, cut out by the build, nothing drawn by the AI.
 
 Called from tools/build.py: world_map.build(builder, build_module).
@@ -48,7 +52,6 @@ data-x / data-y so the map can scroll to it. It works several times on one page,
 panel as plain cards without JavaScript, and never animates under prefers-reduced-motion. A sub map (a city map) needs the script: without it, it stays closed.
 """
 import hashlib, html, json, os, re, shutil
-from urllib.parse import quote
 
 from PIL import Image, ImageChops, ImageFilter
 
@@ -242,13 +245,13 @@ def _share(b, m, data, markup):
     """Publishes the finished map for other sites (issue #196): /data/world-map.html is the map as one piece of HTML with
     full addresses, which site/js/layer-map.js loads into a <div data-layer-map-src="…"> on any site, and
     /data/world-map-example.html is a bare page doing exactly that (what another site copies, and a way to see it alone).
-    One source: both are written from the same markup as the World Map page, never kept by hand."""
+    The Vraki West March campaign's travel map is the one that uses it."""
     base = m.CFG['base_url']
-    credit = (f'<p class="layer-map__from">From the <a href="{base}/lore/map/">{esc(data["title"])}</a> of '
+    credit = (f'<p class="layer-map__from">From the <a href="{base}/lore/">World Lore</a> of '
               f'<span translate="no">#HusbandOutWorld</span>.</p>')
     with open(os.path.join(b.out, 'data', 'world-map.html'), 'w', encoding='utf-8') as f:
         markup = re.sub(r'<div class="layer bts">.*?</div>', '', markup, flags=re.S)   # Behind The Scenes text stays on this site (#445)
-        f.write(absolute(re.sub(r' data-remember="[^"]*"', '', markup), base) + credit + '\n')   # another site decides whether to remember (#432)
+        f.write(absolute(markup, base) + credit + '\n')   # another site decides whether to remember the layers (data-remember, #432)
     title = esc(data['title'])
     with open(os.path.join(b.out, 'data', 'world-map-example.html'), 'w', encoding='utf-8') as f:
         f.write(f'''<!doctype html>
@@ -263,7 +266,7 @@ def _share(b, m, data, markup):
 </head>
 <body>
 <!-- All another site needs: layer-map.css, layer-map.js and this one tag. How to use it: the top of layer-map.js. -->
-<div data-layer-map-src="world-map.html"><a href="{base}/lore/map/">{title}</a></div>
+<div data-layer-map-src="world-map.html"><a href="{m.CFG["atlas_url"]}">{title}</a></div>
 <script src="../js/layer-map.js"></script>
 </body>
 </html>
@@ -436,7 +439,7 @@ class Lore:
         return None
 
 
-# --------------------------------------------------------------------------- the page
+# --------------------------------------------------------------------------- the build
 
 def _more(link, words_more, words_bts):
     """The link to a point's World Lore entry, with the warning when the entry is only in Behind The Scenes."""
@@ -560,10 +563,8 @@ def build(b, m):
 
     panels, pins, lists = {}, [], []
     cities = {c['city']: c for c in data.get('city_maps', [])}   # cities with a map of their own (#219)
-    extra_sources = []
     parts = city_districts.read()   # the kingdoms' districts, from the city views (World Lore Q&A › World Map, M38)
     hits, inside_marks = {}, {}
-    md = [f'# {data["title"]}', '', data['blurb'], '']
     links = {}
     for p in places:
         if p['kind'] != 'landmark':
@@ -601,7 +602,6 @@ def build(b, m):
 
     for kind, heading in (('city', 'Cities'), ('village', 'Villages'), ('poi', 'Points of interest')):
         rows = []
-        md += [f'## {heading}', '']
         for p in sorted((p for p in places if p['kind'] == kind), key=lambda p: m.alpha_key(p['name'])):
             link = links[p['id']]
             facts = f'<div><dt>{esc(T["pop"])}</dt><dd>{p["pop"]:,}</dd></div>' if p.get('pop') else ''
@@ -614,24 +614,12 @@ def build(b, m):
             if dp:   # the Danger types layer (#426): the city's own levels, as boxes (#470)
                 facts += f'<div><dt>{esc(T["danger"])}</dt><dd>{danger_grid(levels("places", p["id"]))}</dd></div>'
             inside = ''
-            md_line = (f'- **{p["name"]}** (X {p["x"]}, Y {p["y"]})' + (f', population {p["pop"]:,}' if p.get('pop') else '')
-                       + ((', ruins' if p.get('pop') else ', ruins, no population') if p.get('ruins') else '')
-                       + (f'; danger: {danger_text(levels("places", p["id"]))}' if dp else '')
-                       + (f', off the map to the {p["off_map"]}' if p.get('off_map') else '')
-                       + (f'; danger: {danger_text({"nature": edge["nature"]})}' if edge and edge.get('nature') in d_levels else ''))
-            if link:
-                md_line += f'. [{link["label"]}]({link["url"]})' + (' (Behind The Scenes)' if link['bts'] else '')
-            md.append(md_line)
-            if p['id'] in parts:
-                md.append(f'  - {T["districts"]}: {", ".join(d["name"] for d in parts[p["id"]])}')
             marks = sorted(landmarks.get(p['id'], []), key=lambda l: (not l.get('n'), l.get('n', '').zfill(3), m.alpha_key(l['name'])))
             if p['id'] in cities:
                 inside_marks[p['id']] = marks
             if marks:
                 lis, shown = '', set()
                 for l in marks:
-                    md.append(f'  - {"#" + l["n"] + " " if l.get("n") else ""}{l["name"]} (X {l["x"]}, Y {l["y"]}'
-                              + (f'; on the {p["name"]} city map X {l["cx"]}, Y {l["cy"]}' if 'cx' in l else '') + ')')
                     if (l.get('n'), l['name']) in shown:   # several buildings under one name (six Crossing Buildings): one line
                         hits[l['id']] = hits.get(next(k['id'] for k in marks if (k.get('n'), k['name']) == (l.get('n'), l['name'])))
                         continue
@@ -665,7 +653,6 @@ def build(b, m):
             label = (f'{p["name"]} {arrow}' if p.get('off_map') == 'east' else f'{arrow} {p["name"]}') if arrow else p['name']
             pins.append({'id': p['id'], 'x': p['x'], 'y': p['y'], 'label': label, 'cls': kind, 'layer': 'places', 'edge': p.get('off_map') if arrow else ''})
             rows.append((p['id'], p['name']))
-        md.append('')
         lists.append((heading, rows))
     for u in data.get('unnamed', []):
         pins.append({'id': '', 'x': u['x'], 'y': u['y'], 'cls': 'unnamed', 'layer': 'unnamed'})
@@ -675,7 +662,6 @@ def build(b, m):
     names = {p['id']: p['name'] for p in places}
     on_routes = {}
     route_rows, route_li = [], ''
-    md += ['## Roads and sea lanes', '', 'Counted in the circles of the Vraki West March travel map.', '']
     for i, r in enumerate(data['routes']):
         rid = f'r{i + 1}'
         for c in r['ids']:
@@ -683,7 +669,6 @@ def build(b, m):
         road = f'{names[r["from"]]} to {names[r["to"]]}' + (f' {T["by"]} {names[r["via"]]}' if r.get('via') else '')   # a second road (#426)
         text = f'{road}: {r["circles"]} circle' + ('' if r["circles"] == 1 else 's')
         route_li += f'<li data-route="{rid}">{esc(text)} <span class="layer-map__look">({esc(r["look"])})</span></li>'
-        md.append(f'- {text} ({r["look"]})')
         first = next((c for c in data['circles'] if r['ids'] and c['id'] == r['ids'][len(r['ids']) // 2]), None)
         panels[rid] = (f'<h3>{esc(road)}</h3><p class="layer-map__kind">Road or sea lane</p>'
                        f'<dl class="layer-map__facts"><div><dt>Circles</dt><dd>{r["circles"]}</dd></div>'
@@ -695,8 +680,6 @@ def build(b, m):
             on_routes.setdefault(c, []).append(rid)
         text = lane_text(l)
         route_li += f'<li data-route="{rid}">{esc(text)}</li>'
-        md.append(f'- {text}')
-    md.append('')
     circles_svg = ''
     for c in data['circles']:
         rs = ' '.join(on_routes.get(c['id'], []))
@@ -730,9 +713,6 @@ def build(b, m):
     def d_path(shapes):
         return ''.join('M' + ' '.join(f'{x},{y}' for x, y in poly) + 'Z' for poly in shapes)
     water_svg, water_rows = '', []
-    md += ['## Water regions', '']
-    if water.get('status') != 'approved' and water.get('note'):
-        md += [f'*{water["note"]}*', '']
     for r in sorted(water['regions'], key=lambda r: r['group'] != water['groups'][-1]['id']):
         band = bands.get(r.get('band'))
         style = f'--region:{r["color"]}' + (f';--band:{band["color"]}' if band else '')
@@ -756,12 +736,8 @@ def build(b, m):
                        f'<rect x="{-(34 + 15 * len(r["id"])):g}" y="-30" width="{68 + 30 * len(r["id"])}" height="60" rx="14"/>'
                        f'<text y="14" text-anchor="middle">{esc(r["id"])}</text></g>')
         water_rows.append((pid, f'{r["id"]} {r["name"]}'))
-        md.append(f'- **{r["id"]} {r["name"]}** ({groups[r["group"]]["label"].lower()}; name: {r["origin"]}). {r["where"]} {r["lore"]}'
-                  + (f' {water.get("band_label", "Band")} {band["n"]}: {band["name"]}.' if band else ''))
-    md.append('')
     eco_svg, eco_rows = '', []
     eco_link = next((s for p in lore.pages.values() for s in p.search if m.norm(s['t']).startswith('economicalregion') or m.norm(s['t']).startswith('economicregion')), None)
-    md += ['## Economic regions', '']
     for e in data.get('economy', []):
         pid = f'e-{e["id"]}'
         cx = sum(x for x, _ in e['shapes'][0]) / len(e['shapes'][0]); cy = sum(y for _, y in e['shapes'][0]) / len(e['shapes'][0])
@@ -770,12 +746,8 @@ def build(b, m):
         panels[pid] = (f'<h3>{esc(e["name"])}</h3><p class="layer-map__kind">Economic region</p>'
                        '<p>As outlined on the author\'s tracking map. The regions overlap around Forway.</p>' + _more(link, T['more'], T['bts']))
         eco_rows.append((pid, e['name']))
-        md.append(f'- {e["name"]}')
-    md.append('')
     # ---- factions (#426): where each bandit and black-market faction works, A to Z as in the map file
     fac_svg, fac_rows, fac_key = '', [], ''
-    if data.get('factions'):
-        md += ['## Factions', '', T['factions_note'], '']
     for f in data.get('factions', []):
         pid = f'f-{f["id"]}'
         base = re.sub(r'\s*\([^)]*\)', '', f['name'])   # "Beer Balls (and alike)" is the Beer Balls entry
@@ -794,9 +766,6 @@ def build(b, m):
         fac_rows.append((pid, f['name']))
         fac_key += (f'<li><button type="button" class="layer-map__key-btn" data-open="{pid}"><span class="layer-map__swatch'
                     + (' is-hatched' if all(a.get('hatched') for a in f['areas']) else '') + f'" style="--band:{f["color"]}"></span>{esc(f["name"])}</button></li>')
-        md.append(f'- **{f["name"]}**: {f["where"]}.' + (f' [{link["label"]}]({link["url"]})' + (' (Behind The Scenes)' if link['bts'] else '') if link else ''))
-    if data.get('factions'):
-        md.append('')
     # ---- Fauna, Flora and Beasts and the land regions (#445)
     habs = None
     if hab:
@@ -804,11 +773,9 @@ def build(b, m):
         habs = habitats.build(hab, water, (W, H), lore, esc, lambda link: _more(link, T['more'], T['bts_life']), T,
                               os.path.join(m.ROOT, 'Legacy', 'Behind The Scenes', 'World Lore'))
         panels.update(habs['panels'])
-        md += habs['md']
     # ---- danger types (#426): for the chosen type, the zones, each road painted circle by circle, each city's round area
     danger_svg = ''
     if danger:
-        md += ['## Danger types', '', T['danger_note'], '']
         circ = {c['id']: c for c in data['circles']}
         circ_lv = {int(cid): levels('circles', cid) for cid in danger.get('circles', {})}
         place_lv = {pid: levels('places', pid) for pid in danger.get('places', {}) if pid in by_id}
@@ -831,12 +798,6 @@ def build(b, m):
                     g += (f'<circle class="layer-map__danger-city" data-open="{esc(pid)}" data-x="{pl["x"]}" data-y="{pl["y"]}" cx="{pl["x"]}" cy="{pl["y"]}" '
                           f'r="{dp["r"]}" style="--level:{color(lv[tid])}"/>')
             danger_svg += f'<g data-danger="{esc(ty["id"])}">{g}</g>'
-        for pid, dp in sorted(danger.get('places', {}).items(), key=lambda kv: m.alpha_key(by_id[kv[0]]['name']) if kv[0] in by_id else ''):
-            if pid in by_id:
-                md.append(f'- {by_id[pid]["name"]}: {danger_text(place_lv[pid])}')
-        md += ['', 'Each road circle has its own levels: its zone\'s (`/data/zones.json`), or its own where the author ruled one. All of them '
-               'are in `/data/world-map.json` (`danger`).']
-        md.append('')
     # ---- distance and height labels
     measures = ''
     for dd in data.get('distances', []):
@@ -913,43 +874,17 @@ def build(b, m):
         alt = m.ALT.get(cm['picture'], {}).get('alt') or cm['title']
         subs.append({'id': cid, 'title': cm['title'],
                      'html': city_map_html(f'city-map-{cid}', cm, by_id[cid], inside_marks.get(cid, []), hits, pic, alt, {'more': T['more'], 'bts': T['bts']})})
-        md += [f'## {cm["title"]}', '', f'![{alt}]({pic["src"] if pic else ""})', '',
-               'Ways out, written in Vraki on the city map: ' + ', '.join(f'{e["name"]} (X {e["x"]}, Y {e["y"]})' for e in cm.get('exits', [])) + '.', '']
-        p_src = cm['picture']
-        if p_src not in data['pictures'].values():
-            extra_sources.append(p_src)
-    html = layer_map_html('world-map', (W, H), data['title'], images, layers, svg, pins, panels, lists, note=note, after=after, remember='hoow-world-map',
-                          subs=subs)
+    html = layer_map_html('world-map', (W, H), data['title'], images, layers, svg, pins, panels, lists, note=note, after=after, subs=subs)
 
-    import travel   # the travel planner over the map (#519): /data/travel.json and the planner's form
-    lv_all = {'circles': circ_lv, 'places': place_lv} if danger.get('circles') else {}
-    planner, _ = travel.build(b, m, data, lv_all)
+    import travel   # the travel planner (#519): /data/travel.json, the paths, the Winga mail and the planner's form
+    travel.build(b, m, data, {'circles': circ_lv, 'places': place_lv} if danger.get('circles') else {})
 
-    p = m.Page('/lore/map/', data['title'], 'World Lore', desc=data['blurb'])
-    src_note = (f'<p class="src">Points, roads and regions: <a href="{m.GH_BLOB}{quote("content/world-map.json")}" translate="no">content/world-map.json</a> and '
-                f'<a href="{m.GH_BLOB}{quote("content/" + data["water"])}" translate="no">content/{esc(data["water"])}</a>, with the borders in <a href="{m.GH_BLOB}content/zones.json" translate="no">content/zones.json</a>, drawn over '
-                + ' and '.join(f'<a href="{m.GH_BLOB}{quote(data["pictures"][k])}" translate="no">{esc(os.path.basename(data["pictures"][k]))}</a>' for k in ('plain', 'names'))
-                + '. The same data for other projects: <a href="/data/world-map.json" translate="no">/data/world-map.json</a>. '
-                '<a href="/about/ai-disclosure/">AI disclosure</a></p>')
-    p.html = f'<p class="lead">{esc(data["blurb"])}</p>{planner}{html}{scale}{src_note}'
-    p.md_public = '\n'.join(md)
-    p.extra_css = ['/css/layer-map.css'] + (['/css/travel-planner.css'] if planner else [])
-    p.extra_js = ['/js/layer-map.js'] + (['/js/travel-planner.js'] if planner else [])
-    p.sources = [data['pictures']['plain'], data['pictures']['names']] + extra_sources
-    p.card = data['blurb']
-    p.body_class = 'page-map'
-    p.search.append({'t': data['title'], 'u': '/lore/map/', 's': 'World Lore', 'x': data['blurb'], 'b': False})
-    for r in water['regions']:
-        p.search.append({'t': r['name'], 'u': f'/lore/map/#w-{r["id"]}', 's': data['title'], 'x': f'{r["where"]} {r["lore"]}', 'b': False})
     os.makedirs(os.path.join(b.out, 'data'), exist_ok=True)
     # published with every zone name turned back into shapes and lists, so other projects need nothing but these files
     for name, text in zip(('world-map.json', data['water'], 'habitats.json', 'zones.json'), published):
         with open(os.path.join(b.out, 'data', name), 'w', encoding='utf-8') as f:
             f.write(text + '\n')
     _share(b, m, data, html + scale)
-    b.add(p)
-    b.world_map = {'links': links, 'pics': pics, 'differ': lore.differ}
     if os.environ.get('WORLD_MAP_REPORT'):
         for row in lore.differ:
             print('world map: name differs', row)
-    return p

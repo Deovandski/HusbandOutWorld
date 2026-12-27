@@ -1,4 +1,4 @@
-"""Fauna, Flora and Beasts on the Interactive World Map (issue #445): where each creature and plant of the World Lore
+"""Fauna, Flora and Beasts on the layer map (issue #445): where each creature and plant of the World Lore
 lives, and the land regions (Forests, Highlands, Lowlands, Open Land, Swamps) under Regions.
 
 One source: content/habitats.json (its "_about" explains every field). A water region is named there as "water:<id>"
@@ -7,7 +7,7 @@ and drawn from content/water-regions.json, never copied. Each entry's Habitat li
 that line is Behind The Scenes, so it sits in a Behind The Scenes block. Every area is defined once (in <defs>) and each
 entry draws it with <use>, so the page stays small.
 
-build() returns the pieces world_map.build() puts on the page.
+build() returns the pieces world_map.build() puts on the map.
 """
 import os
 import re
@@ -91,7 +91,7 @@ def build(hab, water, size, lore, esc, more, words, lore_dir):
         ring = max(a['shapes'], key=len)
         return sum(x for x, _ in ring) / len(ring), sum(y for _, y in ring) / len(ring)
 
-    life_svg, panels, style, rows, items, keys, md = '', {}, [], [], [], '', ['## Fauna, Flora and Beasts', '', words['life_note'], '']
+    life_svg, panels, style, rows, items, keys = '', {}, [], [], [], ''
     order = ['Fauna', 'Flora', 'Beasts']
     last = None
     for e in sorted(hab['entries'], key=lambda e: (order.index(e['group']), e['category'], e['name'].lower())):
@@ -126,15 +126,11 @@ def build(hab, water, size, lore, esc, more, words, lore_dir):
                  f'<b>{esc(e["name"])}</b> <span class="layer-map__life-tags">{esc(" · ".join(e["tags"]))}</span> '
                  f'<button type="button" class="layer-map__key-btn" data-open="{pid}">{esc(words["about"])}</button></div>')
         rows.append((pid, e['name']))
-        md.append(f'- **{e["name"]}** ({head}; {", ".join(e["tags"])}): lives in {", ".join(area_name(a) for a in e["main"])}'
-                  + (f'; also found in {", ".join(area_name(a) for a in e["also"])}' if e['also'] else '') + '.')
-    md.append('')
 
     # ---- the land regions, like the water regions: every area coloured and named; a press lists what lives there
     region_svg, region_rows = {}, {}
     for kid, title in REGIONS:
         g, labels, rws = '', '', []
-        md += [f'## {title}', '']
         for a in sorted((a for a in hab['areas'] if a.get('region') == kid), key=lambda a: a['name'].lower()):
             pid = f'land-{a["id"]}'
             lx, ly = a['label']
@@ -149,9 +145,7 @@ def build(hab, water, size, lore, esc, more, words, lore_dir):
                            f'<div><dt>{esc(words["also_here"])}</dt><dd>{esc(names(also))}</dd></div>'
                            f'<div><dt>{esc(words["drawn"])}</dt><dd>{esc(drawn)}</dd></div></dl>')
             rws.append((pid, a['name']))
-            md.append(f'- **{a["name"]}**: {names(here)}' + (f'; also found: {names(also)}' if also else '') + '.')
-        md.append('')
         region_svg[kid] = g + labels
         region_rows[kid] = rws
     return {'defs': defs, 'life': life_svg, 'regions': region_svg, 'panels': panels, 'style': ''.join(style), 'keys': keys,
-            'items': items, 'rows': rows, 'region_rows': region_rows, 'md': md}
+            'items': items, 'rows': rows, 'region_rows': region_rows}

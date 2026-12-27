@@ -1919,9 +1919,11 @@ class Builder:
             parts.append(f'<figure class="world-map"><a class="img-link" href="{world["url"]}" data-full="{world["url"]}">'
                          f'<img src="{world["url"]}" alt="{esc(alt)}" loading="lazy"></a></figure>')
             md.append(f'![{alt}]({world["url"]})\n')
-        if getattr(self, 'world_map', None):
-            parts.append('<p class="world-map-open"><a href="/lore/map/">Open the Interactive World Map</a>: every road, place and water, in layers you can switch.</p>')
-            md.append('[Open the Interactive World Map](/lore/map/index.md): every road, place and water, in layers.\n')
+        # the map itself is Vraki Atlas's (Deovandski, 2026-12-26); the trip planner is on the campaign's travel map
+        parts.append(f'<p class="world-map-open"><a href="{CFG["atlas_url"]}" rel="noopener">Open the Interactive World Map</a> in Vraki Atlas (in English): every place, road and zone, in layers you can switch. '
+                     f'To plan a trip, with its days and its cost, use the <a href="{CFG["trip_url"]}" rel="noopener">travel map</a> of the Vraki West March campaign.</p>')
+        md.append(f'[Open the Interactive World Map in Vraki Atlas]({CFG["atlas_url"]}): every place, road and zone, in layers. '
+                  f'[Plan a trip on the Vraki West March campaign\'s travel map]({CFG["trip_url"]}). The map as data: [/data/world-map.json](/data/world-map.json).\n')
         for g in CFG['lore_groups']:
             parts.append(f'<h2>{esc(g["title"])}</h2><div class="topic-grid">')
             md.append(f'## {g["title"]}\n')
@@ -2426,11 +2428,12 @@ class Builder:
         moved = list(CFG.get('redirects', {}).items())
         moved += [(f'/{l["code"]}{o}', i18n.lang_url(n, l['code'])) for l in i18n.languages(CFG) for o, n in CFG.get('redirects', {}).items()]
         for old, new in moved:
-            # pages that moved: a tiny page that forwards old links (bookmarks, search results) to the new address
+            new = CFG.get(new, new)   # "atlas_url": one of the addresses at the top of content/site.json
+            # pages that moved: a tiny page that forwards old links (bookmarks, search results) to the new address, here or on another site
             path = os.path.join(self.out, old.lstrip('/'), 'index.html')
             os.makedirs(os.path.dirname(path), exist_ok=True)
             open(path, 'w', encoding='utf-8').write(with_base(
-                f'<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{CFG["base_url"]}{new}">'
+                f'<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{CFG["base_url"] if new.startswith("/") else ""}{new}">'
                 f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={new}">'
                 f'<p>This page moved to <a href="{new}">{new}</a>.</p>'))
         open(os.path.join(self.out, '.nojekyll'), 'w').write('')
@@ -2569,7 +2572,7 @@ def bts_gate(why):
 # The header's main menu: Home first, then the rest A to Z by label (#163).
 NAV = [('Home', '/')] + sorted([('Blog', '/blog/'), ('Gallery', '/gallery/'), ('Glossary', '/glossary/'), ('Novel', '/novel/'),
                                 ('Playground', '/playground/'), ('Webcomic', '/webcomic/'), ('World Lore', '/lore/'),
-                                ('Interactive World Map', '/lore/map/'), ('Tech Specs', '/tech-specs/')]   # Tech Specs: #485
+                                ('Interactive World Map', CFG['atlas_url'], 'rel="noopener"'), ('Tech Specs', '/tech-specs/')]   # Tech Specs: #485
                                + ([((CFG.get('calendar') or {}).get('title', 'Vraki Calendar'), (CFG.get('calendar') or {}).get('url', '/lore/calendar/'))]
                                   if CFG.get('calendar') else []),   # the Vraki Calendar's own entry (#210)
                                key=lambda item: alpha_key(item[0])) \
@@ -2590,7 +2593,7 @@ def nav_menu_html(items, current_url, label='Main', menu='Menu', cls=''):
     current_url: the page's own URL, without the base path or language folder (Page.url).
     label:       the menu's name for screen readers. menu: the button's text when no link is current (the home page).
     Every word is in this markup, so the translations cover it."""
-    # the longest link that starts the page's URL wins, so /lore/map/ is its own page and not "World Lore" (#171)
+    # the longest link that starts the page's URL wins, so /lore/calendar/ is its own page and not "World Lore" (#171)
     here = max(((t, u) for t, u, *_ in items if u != '/' and current_url.startswith(u)), key=lambda item: len(item[1]), default=None) or \
         next(((t, u) for t, u, *_ in items if u == current_url), None)
     def links():
@@ -3004,7 +3007,7 @@ def main():
     import blog  # the Blog page and its photo grid (tools/blog.py)
     blog.build(b, sys.modules[__name__])
     topic_pages = {t['slug']: b.build_topic(t) for t in CFG['topics']}
-    import world_map  # the World Map page and its layer map component (tools/world_map.py)
+    import world_map  # the map's data for every project, and the campaign's layer map (tools/world_map.py)
     world_map.build(b, sys.modules[__name__])
     import city_views  # the city views and layouts from Vraki Atlas, for the games: /data/city-views/ (tools/city_views.py)
     city_views.publish(b.out)

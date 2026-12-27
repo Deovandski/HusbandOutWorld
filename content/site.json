@@ -11,6 +11,8 @@
   "repo_url": "https://github.com/Deovandski/HusbandOutWorld",
   "i18n_issue_url": "https://github.com/Deovandski/HusbandOutWorld/issues/50",
   "dnd_url": "https://deovandski.github.io/Vraki-West-March-Campaign-D-D/",
+  "trip_url": "https://deovandski.github.io/Vraki-West-March-Campaign-D-D/#/t/map",
+  "atlas_url": "https://deovandski.github.io/vraki-atlas/",
   "vraki_url": "https://deovandski.github.io/vraki-windows/",
   "soundalike_url": "https://deovandski.github.io/HusbandOutWorld-SoundAlike/",
   "sinoi_url": "https://deovandski.github.io/Sinoi-the-fisherman/",
@@ -590,7 +592,8 @@
   "redirects": {
     "/about/light-novel-series/": "/novel/",
     "/about/final-blog-post/": "/blog/",
-    "/about/": "/#about"
+    "/about/": "/#about",
+    "/lore/map/": "atlas_url"
   },
   "novel_chronology": "story-chronology.md",
   "chronology": {
@@ -896,7 +899,6 @@
   "saves": [
     {"key": "hoow", "label": "Settings", "holds": "Public or Behind The Scenes, language, theme, text size, Vraki mode"},
     {"key": "hoow-webcomic", "label": "Webcomic", "holds": "the episode you were reading and the ones you finished"},
-    {"key": "hoow-world-map", "label": "Interactive World Map", "holds": "the layers you switched on, their order and how see-through each is"},
     {"key": "hoow-territory-snipping", "label": "Territory Snipping", "holds": "rounds won, lost and drawn, best score", "game": true},
     {"key": "hoow-minari", "label": "Minari", "holds": "matches won, lost and drawn against each opponent", "game": true},
     {"key": "hoow-picture-quiz", "label": "What in the World Is That?", "holds": "best score, games played", "game": true},
