@@ -12,6 +12,9 @@ it leads, and what an old address such as #w-F1 opens. The page reads whole with
 Words the scripts show are written in the page (data-word, data-name), so the translations reach them like everything else.
 """
 import html as H
+import json
+import os
+import re
 
 import shared_map
 
@@ -87,3 +90,44 @@ def city_map(cid, title, html):
     (site/js/layer-map.js), which loads the first time it is opened."""
     return (f'<dialog class="map-city" id="city-map-{esc(cid)}-dialog" data-city="{esc(cid)}" aria-label="{esc(title)}"><div class="map-city__head"><h2>{esc(title)}</h2>'
             f'<form method="dialog"><button class="map-close" aria-label="{esc(WORDS["close"])}">×</button></form></div>{html}</dialog>')
+
+
+def handed_over(body, base, code='en', meta=None, store=None):
+    """{'words', 'names', 'links'} of the page in one language, by the keys of the shared map: what site/js/world-map.js
+    reads off the page, for another website. Only what is translated is in it, and in English only the links."""
+    import time_keeper
+    from lxml import html as LH
+    whole = f'<div>{body}</div>'
+    root = LH.fragment_fromstring(whole if code == 'en' else time_keeper.localized(whole, code, meta, store))
+    said = {'words': {}, 'names': {}}
+    if code != 'en':
+        for what, kind in (('word', 'words'), ('name', 'names')):
+            said[kind] = {el.get(f'data-{what}'): el.text_content() for el in root.xpath(f'//*[@data-{what}]') if el.get('lang') != 'en'}
+        said['names'].update((card.get('data-key'), card.find('summary').text_content()) for card in root.xpath('//details[@data-named]')
+                             if card.find('summary').get('lang') != 'en')
+        for own in WORDS:   # the page's, and not the map's
+            said['words'].pop(own, None)
+    links = {}
+    leads = [(li, li.find('a')) for li in root.xpath('//details[contains(@class, "map-card")]//li[@data-key]')]
+    leads += [(card, a) for card in root.xpath('//details[contains(@class, "map-card")]') for a in card.find_class('layer-map__more')[:1]]
+    for el, a in leads:
+        if a is None:
+            continue
+        href = a.get('href')
+        for key in el.get('data-key').split():
+            links[key] = {'href': base + href if href.startswith('/') else href, **({'spoilers': True} if re.search(r'[?&]mode=bts', href) else {})}
+    return {**said, 'links': links}
+
+
+def share(out, base, body, langs=()):
+    """For the other websites that show the shared map: /data/map-words.json has where each thing leads in the World Lore,
+    and /data/map-words.<code>.json the same in one of the website's languages, with the map's words and names as the
+    pages have them, so that nothing is translated twice. langs: [(code, meta, store)]."""
+    for code, meta, store in (('en', None, None), *langs):
+        its = {
+            '_about': 'For a website that shows the world map of Vraki Atlas (map/vraki-map.js): its words, names and links to the World Lore, by key. '
+                      'Written by the build of www.husbandoutworld.com (tools/map_page.py). What has no translation yet is left out.',
+            'format': 1, 'language': code, **handed_over(body, base, code, meta, store)}
+        with open(os.path.join(out, 'data', f'map-words{"" if code == "en" else "." + code}.json'), 'w', encoding='utf-8') as f:
+            json.dump(its, f, ensure_ascii=False, indent=0, sort_keys=False)
+            f.write('\n')
