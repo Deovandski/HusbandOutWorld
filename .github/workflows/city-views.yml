@@ -1,12 +1,12 @@
 name: City views, the map, fact sheets, seasons and white papers
 
-# Brings the city views (#547), the official map with the travel rules, the fact sheets, the seasons of the world map,
-# the white paper and the shared map from Vraki Atlas (Deovandski/vraki-atlas) into content/city-views/, six files of content/ (LORE in
-# tools/atlas_data.py lists them), content/facts/, content/seasons/, content/white-papers/vraki-atlas/ and content/shared-map/: once a day it
-# compares them, and when Vraki Atlas has something new it opens one pull request for each of the six, or updates the one
-# already open. It copies files and runs nothing from the other repository. Deovandski merges the pull requests. The games
-# read the first four. The White Papers page shows the fifth, and the Interactive World Map is the last, which comes from Vraki
-# Atlas's website because its build makes it.
+# Brings the city views (#547), the official map with the travel rules, the fact sheets, the seasons of the world map, the
+# white paper and the shared map from Vraki Atlas (Deovandski/vraki-atlas) into content/city-views/, some files of content/
+# (LORE in tools/atlas_data.py lists them), content/facts/, content/seasons/, content/white-papers/vraki-atlas/ and
+# content/shared-map/: once a day it compares them, and when Vraki Atlas has something new it opens one pull request for
+# each of the six, or updates the one already open. It copies files and runs nothing from the other repository. Deovandski
+# merges the pull requests. The games read the first four, and the White Papers page shows the fifth. The last is the
+# Interactive World Map, and comes from Vraki Atlas's website, because its build makes it.
 #
 # One-time setup: Settings > Actions > General > Workflow permissions > "Allow GitHub Actions to create and approve pull
 # requests". Without it the branch is still pushed, and the run says where to open the pull request by hand.
@@ -44,9 +44,9 @@ jobs:
             look: Look at the pictures under **Files changed**. Merging this gives them to the games.
           - title: The map and the travel rules
             tool: tools/atlas_data.py
-            folder: content/habitats.json content/paths.json content/travel.json content/water-regions.json content/world-map.json content/zones.json
+            folder: content/calendar.json content/creatures.json content/habitats.json content/paths.json content/travel.json content/water-regions.json content/world-map.json content/zones.json
             branch: sync/atlas-data
-            look: Merging this gives them to the website's map and to the games. **What is listed "in words" is in the World Lore too.** When a number, a name or a region changed, look at that line of Legacy, and change it with the map.
+            look: Merging this gives them to the website's map and to the games. **What is listed "in words" is in the World Lore too.** When a number, a name or a region changed, look at that line of Legacy, and change it with the map. A line that starts with "The words and the numbers differ" or `::warning::` names such a sentence.
           - title: Fact sheets
             tool: tools/fact_sheets.py
             folder: content/facts
