@@ -17,15 +17,12 @@ a year to move through.
 """
 import argparse
 import html
-import io
 import json
 import os
 import shutil
 import sys
 
-from PIL import Image
-
-from city_views import on_disk, read
+from city_views import on_disk, picture_size, read    # nothing to install: the daily workflow runs this with plain Python
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.join(ROOT, 'content', 'seasons')
@@ -62,10 +59,10 @@ def gather(folder, pictures):
     for name in PICTURES:
         try:
             raw = out[f'{name}.webp'] = pictures(name)
-            with Image.open(io.BytesIO(raw)) as im:
-                if im.format != 'WEBP' or im.size != SIZE:
-                    raise ValueError(f'it is {im.format} of {im.size}, not WEBP of {SIZE}')
-                im.load()
+            if raw[:4] != b'RIFF' or raw[8:12] != b'WEBP' or picture_size(raw) != SIZE:
+                raise ValueError(f'it is not a WebP picture of {SIZE}, but of {picture_size(raw)}')
+            if int.from_bytes(raw[4:8], 'little') + 8 != len(raw):
+                raise ValueError('it is cut off, or has something after its end')
             if name == 'turn' and raw[12:16] != b'VP8L':
                 raise ValueError('its numbers are only right in a lossless picture')
         except (ValueError, OSError) as e:
