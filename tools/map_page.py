@@ -1,0 +1,89 @@
+"""The Interactive World Map page's own parts (/lore/map/): the shared map and trip planner of Vraki Atlas, and under them
+everything on the map as cards to read.
+
+The map and the planner are the Atlas's (content/shared-map/, tools/shared_map.py). This page says what they show here:
+which layers are on and offered, where each thing leads in the World Lore, and every word and name in the page's own
+language. site/js/world-map.js puts them on the page and opens the cards, site/css/world-map.css is how it looks.
+
+build() gets the cards from tools/world_map.py, which reads them from the World Lore and the map's data. Each card says its
+key on the shared map (data-key="places/forway"), and that is the one list the script reads: what a thing is called, where
+it leads, and what an old address such as #w-F1 opens. The page reads whole without JavaScript, only without the map.
+
+Words the scripts show are written in the page (data-word, data-name), so the translations reach them like everything else.
+"""
+import html as H
+
+import shared_map
+
+ON = 'cities villages pois landmarks roads'
+OFFER = ON + ' banners unnamed numbers small-roads measures districts zones water economy lands creatures factions danger'
+REMEMBER = 'hoow-world-map'
+WORDS = {
+    'title': 'Everything on the map', 'show': 'Show on the map', 'about': 'All about it', 'close': 'Close',
+    'loading': 'The map is loading. It needs JavaScript; everything on it is listed below too.', 'keys': 'What the colours mean',
+}
+# what starts an old address (#w-F1), and the list of the shared map it became
+PREFIX = {'w-': 'water', 'e-': 'economy', 'f-': 'factions', 'life-': 'creatures', 'land-': 'lands'}
+
+
+def esc(s):
+    return H.escape(str(s if s is not None else ''), quote=True)
+
+
+def key_of(pid, roads):
+    """The key on the shared map of what a card is about. roads: {id of a road's card: its circles}. A road is shown by the
+    circle in its middle."""
+    if pid in roads:
+        return f'circles/{roads[pid][len(roads[pid]) // 2]}'
+    for start, what in PREFIX.items():
+        if pid.startswith(start):
+            return f'{what}/{pid[len(start):]}'
+    return f'places/{pid}'
+
+
+def _words(known):
+    """Every word and name of the map and the planner that no card says, for the script to read."""
+    all_ = shared_map.words()
+    spans = ''.join(f'<span data-word="{esc(k)}">{esc(v)}</span>' for k, v in all_['words'].items())
+    spans += ''.join(f'<span data-name="{esc(k)}">{esc(v)}</span>' for k, v in all_['names'].items() if k not in known)
+    return f'<div class="map-words" hidden>{spans}</div>'
+
+
+def build(uid, title, lists, panels, roads, notes=None, keys='', dialogs='', rules=''):
+    """The page's HTML from the planner to the last list. lists: [(heading, [(card id, name)])]; panels: {card id: HTML};
+    roads: {id of a road's card: [its circles, in order]}; notes: {heading: a line above that list};
+    keys: what the colours of the layers mean; dialogs: the city maps."""
+    T, notes, known, out = WORDS, notes or {}, set(), ''
+    names = shared_map.words()['names']
+    for heading, rows in lists:
+        cards = ''
+        for row in rows:
+            pid, name = row[:2]
+            key = key_of(pid, roads)
+            named = names.get(key) == name   # else ("F1 Itanema Bay") the name is said apart, in _words()
+            if named:
+                known.add(key)
+            road = f' data-circles="{" ".join(map(str, roads[pid]))}"' if pid in roads else ''
+            cards += (f'<details class="map-card" id="{esc(pid)}" data-key="{esc(key)}"{road}{" data-named" if named else ""}><summary>{esc(name)}</summary>'
+                      f'<div class="map-card__body">{panels.get(pid, "")}</div></details>')
+        note = f'<p class="map-list__note">{esc(notes[heading])}</p>' if notes.get(heading) else ''
+        out += (f'<details class="map-list"><summary>{esc(heading)} <span class="layer-map__count">{len(rows)}</span></summary>'
+                f'{note}{cards}</details>')
+    if keys:
+        keys = f'<details class="map-list map-list--keys"><summary>{esc(T["keys"])}</summary>{keys}</details>'
+    return (
+        f'<div class="map-travel" id="travel" data-map="#{esc(uid)}" data-rules="{esc(rules)}"></div>'
+        f'<div class="map-world" id="{esc(uid)}" role="region" aria-label="{esc(title)}" data-on="{ON}" data-offer="{OFFER}" data-remember="{REMEMBER}">'
+        f'<p class="map-world__wait">{esc(T["loading"])}</p></div>'
+        f'<h2 class="map-all">{esc(T["title"])}</h2><div class="map-lists">{keys}{out}</div>'
+        f'<dialog class="map-about" aria-label="{esc(T["about"])}"><form method="dialog"><button class="map-close" aria-label="{esc(T["close"])}">×</button></form>'
+        f'<div class="map-card__body"></div></dialog>{dialogs}'
+        f'<div hidden><span data-word="show">{esc(T["show"])}</span><span data-word="about">{esc(T["about"])}</span></div>'
+        + _words(known))
+
+
+def city_map(cid, title, html):
+    """A city's own map, in a dialog that a card's "City map" button opens. It is still the layer map of this website
+    (site/js/layer-map.js), which loads the first time it is opened."""
+    return (f'<dialog class="map-city" id="city-map-{esc(cid)}-dialog" data-city="{esc(cid)}" aria-label="{esc(title)}"><div class="map-city__head"><h2>{esc(title)}</h2>'
+            f'<form method="dialog"><button class="map-close" aria-label="{esc(WORDS["close"])}">×</button></form></div>{html}</dialog>')

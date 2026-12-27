@@ -629,6 +629,9 @@ def build(b, m):
                 inside_marks[p['id']] = marks
             if marks:
                 lis, shown = '', set()
+                same = {}   # the landmarks that share a line, for the map's links (tools/map_page.py)
+                for l in marks:
+                    same.setdefault((l.get('n'), l['name']), []).append(f'places/{l["id"]}')
                 for l in marks:
                     md.append(f'  - {"#" + l["n"] + " " if l.get("n") else ""}{l["name"]} (X {l["x"]}, Y {l["y"]}'
                               + (f'; on the {p["name"]} city map X {l["cx"]}, Y {l["cy"]}' if 'cx' in l else '') + ')')
@@ -639,13 +642,14 @@ def build(b, m):
                     hit = lore.by_url(l['lore'], l['name']) if l.get('lore') else lore.inside(l['name'], link, p['name'], l.get('n'))
                     hits[l['id']] = hit
                     num = f'<span class="layer-map__num" translate="no">#{esc(l["n"])}</span> ' if l.get('n') else ''
+                    on_map = esc(' '.join(same[(l.get('n'), l['name'])]))
                     if hit:
                         page, _, anchor = hit['url'].partition('#')
                         href = f'{page}?mode=bts#{anchor}' if hit['bts'] else hit['url']
                         tag = f' <span class="layer-map__tag">{esc(T["bts_tag"])}</span>' if hit['bts'] else ''
-                        lis += f'<li>{num}<a href="{href}">{esc(l["name"])}</a>{tag}</li>'
+                        lis += f'<li data-key="{on_map}">{num}<a href="{href}">{esc(l["name"])}</a>{tag}</li>'
                     else:
-                        lis += f'<li>{num}{esc(l["name"])}</li>'
+                        lis += f'<li data-key="{on_map}">{num}{esc(l["name"])}</li>'
                 inside = f'<h4>{esc(T["inside"])} {esc(p["name"])}</h4><ul class="layer-map__inside">{lis}</ul>'
             city_btn = ''
             if p['id'] in cities:
@@ -921,9 +925,26 @@ def build(b, m):
     html = layer_map_html('world-map', (W, H), data['title'], images, layers, svg, pins, panels, lists, note=note, after=after, remember='hoow-world-map',
                           subs=subs)
 
-    import travel   # the travel planner over the map (#519): /data/travel.json and the planner's form
+    import travel   # /data/travel.json, and the old travel planner for the campaign (#519)
     lv_all = {'circles': circ_lv, 'places': place_lv} if danger.get('circles') else {}
-    planner, _ = travel.build(b, m, data, lv_all)
+    travel.build(b, m, data, lv_all)
+
+    # What the page shows: the shared map and trip planner of Vraki Atlas, and everything above as cards under it. The
+    # layer map (html) is only made for the Vraki West March campaign now (_share), until its travel map has moved too.
+    import map_page
+    import shared_map
+    shared_map.publish(b.out)
+    key_list = ''
+    if d_levels:
+        key_list += (f'<ul class="layer-map__key">' + ''.join(f'<li><span class="layer-map__swatch" style="--band:{lv["color"]}"></span>{lv["n"]} {esc(lv["title"])}</li>'
+                     for lv in d_levels.values()) + f'</ul><p class="layer-map__caption">{esc(T["danger_note"])}</p>')
+        if key:
+            key_list += f'<ul class="layer-map__key">{key}</ul><p class="layer-map__caption">{esc((water.get("bands_note", "") + " " + T["hash_note"]).strip())}</p>'
+    travel_note = (f'<p class="map-note">To travel, count the circles between two places. The rules are the Vraki West March campaign\'s: '
+                   f'<a href="{esc(m.CFG["dnd_url"])}">Travel by Circles</a>.</p>')
+    body = map_page.build('world', data['title'], lists, panels, {f'r{i + 1}': r['ids'] for i, r in enumerate(data['routes']) if r['ids']},
+                          {'Factions': T['factions_note'], 'Fauna, Flora and Beasts': T['life_note']}, key_list,
+                          ''.join(map_page.city_map(sb['id'], sb['title'], sb['html']) for sb in subs), '/lore/economy/?mode=bts#cat-travel')
 
     p = m.Page('/lore/map/', data['title'], 'World Lore', desc=data['blurb'])
     src_note = (f'<p class="src">Points, roads and regions: <a href="{m.GH_BLOB}{quote("content/world-map.json")}" translate="no">content/world-map.json</a> and '
@@ -931,10 +952,10 @@ def build(b, m):
                 + ' and '.join(f'<a href="{m.GH_BLOB}{quote(data["pictures"][k])}" translate="no">{esc(os.path.basename(data["pictures"][k]))}</a>' for k in ('plain', 'names'))
                 + '. The same data for other projects: <a href="/data/world-map.json" translate="no">/data/world-map.json</a>. '
                 '<a href="/about/ai-disclosure/">AI disclosure</a></p>')
-    p.html = f'<p class="lead">{esc(data["blurb"])}</p>{planner}{html}{scale}{src_note}'
+    p.html = f'<p class="lead">{esc(data["blurb"])}</p>{body}{travel_note}{scale}{src_note}'
     p.md_public = '\n'.join(md)
-    p.extra_css = ['/css/layer-map.css'] + (['/css/travel-planner.css'] if planner else [])
-    p.extra_js = ['/js/layer-map.js'] + (['/js/travel-planner.js'] if planner else [])
+    p.extra_css = ['/css/world-map.css']
+    p.extra_js = ['/js/world-map.js']
     p.sources = [data['pictures']['plain'], data['pictures']['names']] + extra_sources
     p.card = data['blurb']
     p.body_class = 'page-map'

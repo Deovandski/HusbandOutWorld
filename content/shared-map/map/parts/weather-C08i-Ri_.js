@@ -1,0 +1,1253 @@
+var e = {
+	_about: [
+		"Vraki's weather, worked out from the date (Deovandski, 2026-12-26). src/atlas/weather.ts, weather.py and weather.gd read this file and give the same answer.",
+		"Nothing is stored: weather(day, half timehunk, x, y) is the same in every game, on any day of any year.",
+		"'seed' is one constant for the whole world. It was picked so that the days with weather in Vols 1 to 3 come out as written (story.json). Once official it never changes.",
+		"'temperature' and 'humidity' are the World Lore's own tables (World Map, Name, Vraki Calendar & UOM › Seasons): one row per month, one column per 0, 2, 4, 6 and 8 km.",
+		"'climates': km is the height, 'water' false means the lore's rule 'if not close to water, treat like 1 km' (humidity), 'odds' is the chance in 100 of each weather in the middle of each month: clear, cloudy, rain, storm, fog. They start from Sinoi the Fisherman's odds and are proposed, except for 'boil' and 'island', which Deovandski made final on 2026-12-26.",
+		"'warm' and 'dry' move a climate off the lore's tables (degrees, humidity points), 'swing' is half the gap between the coldest and the warmest hour, 'every_day' is weather that comes every day at those half timehunks.",
+		"'degrees' and 'percent' are a climate's own average temperature and humidity of each month, in place of the lore's tables. 'steady' is how much of the ups and downs from day to day it feels (1 is all of them).",
+		"'always_fog' true means that the fog never lifts: a dry day is a foggy one, and rain falls through the fog ('fog' in the answer).",
+		"'boil' and 'island' (Deovandski, 2026-12-26): Endlessboil is constant warmth, \"Like Singapore, but 30% hotter\", and Endlessfog \"is Singapore weather, plus always foggy, and more rainy\". Singapore, 1991 to 2020: 25 to 32 degrees all year, rain on 171 days, 82% humidity. So 30% hotter is 1.3 times the degrees Celsius on average, and Endlessfog's rain is 1.4 times Singapore's. Its rain every Sonnu is the World Lore's.",
+		"Fog keeps the sun out by day and the warmth in by night (Deovandski, 2026-12-26: \"i do think there would be a \\\"lag\\\" in the temperature with the sun not hitting the surface basically ever, but it created a green house effect?\"), so 'island' has a small 'swing'. 'lag' is how many half timehunks later the day warms up and cools down. A lake heats 'boil', not the sun, so its 'swing' is smaller than Singapore's too.",
+		"'cold_snap' (Deovandski, 2026-12-26: \"Cold snaps\"): in the months marked 1, the coldest spells drop up to 'drop' degrees further and every other day is 'lift' degrees milder, so the month keeps the lore's average.",
+		"'warm_spell' (Deovandski, 2026-12-26: \"Slow warm and cool spells\"): over the decades a region runs up to about 1 degree warmer or cooler. 'years' is how long one takes to turn into the next, 'degrees' the usual size, 'span' how far on the map they differ. In the two 'still' years, those of Vols 1 to 3, there is none, and it takes 'ease' years to reach its full size on either side of them.",
+		"Rain falls as snow at 'snow_at' degrees or colder, so where it snows follows from the lore's temperatures.",
+		"'zones' gives every zone of world/zones.json its climate, by id; 'places' the few places that differ from their zone.",
+		"'wind' (Deovandski, 2026-12-26: \"add wind direction average and speed for weather\"; the numbers are proposed): 'usual' is the usual wind at some points of the map, for each month how many km/h it blows to the east and to the south (minus is west and north). Between the points it is blended: 'reach' is how far one counts, on the map.",
+		"The points follow the Earth's trade winds: the World Lore puts the South Pole past the Whiteland Sea, and on that half of a globe they blow from the south-east, as the clouds already drift. The strongest wind runs from the Whiteland Sea over Midwater and Forway, and between the Fuhrair Mountains into the desert.",
+		"'land' (Deovandski, 2026-12-26: 'I think for the winds you're not taking into account the mountains and how that affects the terrain'): the mountains and cliffs, on the map, with how high they are in km. src/atlas/ground.ts works out weather/ground.json from them, which the wind reads.",
+		"The Buhraies Plains' cliffs are Deovandski's own drawing (HusbandOutWorld issue #435), and their 2 km and Gandew Mountain's 6 km are the World Lore's. The other mountains follow the map's picture, and their heights are proposed, as is everything else in 'land'.",
+		"In 'land', 'over' is how far along a range the air goes around before it rather goes over, on the map. Ground 'half' km high lets half of the air through. Right behind a mountain of 4 km or more the wind is weaker by 'lee'. On ground 'tall' km high it is 'top' times the free air's, and lower ground has its share of that.",
+		"'swirl' is how hard the air goes around rainy weather, 'day' how much stronger the wind is at the warmest hour, 'wet' how much stronger it gets with rain.",
+		"Half timehunks are counted from midnight: 0 is Monnolow, 4 Sunnalow, 8 Sunnolow (noon), 12 Monnalow."
+	],
+	seed: 3038036,
+	days: [
+		85,
+		110,
+		85,
+		85
+	],
+	km: [
+		0,
+		2,
+		4,
+		6,
+		8
+	],
+	temperature: [
+		[
+			20,
+			15,
+			10,
+			0,
+			-10
+		],
+		[
+			30,
+			25,
+			20,
+			10,
+			0
+		],
+		[
+			15,
+			10,
+			5,
+			-5,
+			-15
+		],
+		[
+			10,
+			5,
+			0,
+			-10,
+			-20
+		]
+	],
+	humidity: [
+		[
+			85,
+			75,
+			65,
+			50,
+			40
+		],
+		[
+			90,
+			80,
+			70,
+			55,
+			45
+		],
+		[
+			85,
+			75,
+			65,
+			50,
+			40
+		],
+		[
+			75,
+			65,
+			55,
+			40,
+			30
+		]
+	],
+	drift: [-300, -170],
+	spell: 3.5,
+	snow_at: 2,
+	cold_snap: {
+		months: [
+			0,
+			0,
+			0,
+			1
+		],
+		drop: 11,
+		lift: 2.4
+	},
+	warm_spell: {
+		years: 30,
+		degrees: .5,
+		span: 2500,
+		still: [1038, 1039],
+		ease: 20
+	},
+	land: {
+		over: 450,
+		half: 1.4,
+		lee: .5,
+		top: 1.3,
+		tall: 6,
+		mountains: [
+			{
+				name: "Fuhrair Mountains, north",
+				base: 95,
+				crest: [
+					[
+						1465,
+						-600,
+						6
+					],
+					[
+						1465,
+						0,
+						6
+					],
+					[
+						1490,
+						130,
+						6
+					],
+					[
+						1500,
+						250,
+						5
+					],
+					[
+						1485,
+						380,
+						2
+					]
+				]
+			},
+			{
+				name: "Fuhrair Mountains, south",
+				base: 95,
+				crest: [
+					[
+						1580,
+						500,
+						3
+					],
+					[
+						1480,
+						535,
+						5
+					],
+					[
+						1390,
+						580,
+						6
+					],
+					[
+						1290,
+						670,
+						6
+					],
+					[
+						1200,
+						800,
+						6
+					],
+					[
+						1110,
+						960,
+						5
+					],
+					[
+						1040,
+						1130,
+						3
+					]
+				]
+			},
+			{
+				name: "Gandew Mountain",
+				base: 200,
+				crest: [[
+					400,
+					170,
+					6
+				]]
+			},
+			{
+				name: "Sundeath's mountain",
+				base: 110,
+				crest: [[
+					380,
+					1040,
+					2
+				]]
+			},
+			{
+				name: "Nari Mountains",
+				base: 130,
+				crest: [
+					[
+						960,
+						1330,
+						3
+					],
+					[
+						820,
+						1480,
+						3.5
+					],
+					[
+						620,
+						1680,
+						3.5
+					],
+					[
+						470,
+						1820,
+						2.5
+					]
+				]
+			},
+			{
+				name: "The hill north of Blood",
+				base: 80,
+				crest: [[
+					685,
+					1390,
+					1.5
+				]]
+			},
+			{
+				name: "The mountains at the south-west edge",
+				base: 120,
+				crest: [
+					[
+						330,
+						1950,
+						2
+					],
+					[
+						180,
+						1980,
+						2
+					],
+					[
+						100,
+						2150,
+						2
+					]
+				]
+			},
+			{
+				name: "Endlessboil",
+				base: 230,
+				crest: [[
+					3360,
+					1545,
+					3.5
+				]]
+			}
+		],
+		plateaus: [{
+			name: "Buhraies Plains",
+			km: 2,
+			base: 50,
+			edge: [
+				[1925, 216],
+				[1980, 167],
+				[2069, 130],
+				[2224, 98],
+				[2380, 81],
+				[2535, 89],
+				[2691, 118],
+				[2802, 167],
+				[2868, 240],
+				[2891, 325],
+				[2879, 399],
+				[2850, 436],
+				[2807, 471],
+				[2750, 507],
+				[2650, 550],
+				[2550, 579],
+				[2450, 586],
+				[2380, 600],
+				[2340, 640],
+				[2300, 700],
+				[2307, 722],
+				[2261, 754],
+				[2192, 772],
+				[2123, 777],
+				[2060, 800],
+				[2e3, 825],
+				[1936, 829],
+				[1871, 814],
+				[1836, 771],
+				[1842, 708],
+				[1858, 639],
+				[1858, 560],
+				[1850, 524],
+				[1812, 500],
+				[1793, 421],
+				[1800, 400],
+				[1835, 330],
+				[1875, 265]
+			]
+		}]
+	},
+	wind: {
+		reach: 450,
+		swirl: 60,
+		day: .25,
+		wet: .25,
+		usual: [
+			{
+				near: "Newland Crossing",
+				at: [3850, 700],
+				flow: [
+					[-17, -5],
+					[-20, -4],
+					[-19, -8],
+					[-15, -11]
+				]
+			},
+			{
+				near: "Fogwater",
+				at: [3800, 1450],
+				flow: [
+					[-16, -9],
+					[-17, -7],
+					[-19, -13],
+					[-16, -16]
+				]
+			},
+			{
+				near: "Endless Forest",
+				at: [3150, 1500],
+				flow: [
+					[-13, -7],
+					[-13, -6],
+					[-15, -10],
+					[-13, -12]
+				]
+			},
+			{
+				near: "Eastreach",
+				at: [3400, 450],
+				flow: [
+					[-15, -4],
+					[-17, -3],
+					[-17, -7],
+					[-13, -9]
+				]
+			},
+			{
+				near: "Cruro Forests",
+				at: [2900, 550],
+				flow: [
+					[-12, -5],
+					[-13, -4],
+					[-14, -7],
+					[-11, -8]
+				]
+			},
+			{
+				near: "Hifuna",
+				at: [2350, 60],
+				flow: [
+					[-12, 1],
+					[-13, 2],
+					[-13, -1],
+					[-11, -4]
+				]
+			},
+			{
+				near: "Buhraies Plains",
+				at: [2150, 480],
+				flow: [
+					[-13, -5],
+					[-13, -4],
+					[-15, -7],
+					[-13, -9]
+				]
+			},
+			{
+				near: "Sanbi Bay",
+				at: [2420, 1150],
+				flow: [
+					[-10, -11],
+					[-9, -10],
+					[-12, -13],
+					[-9, -14]
+				]
+			},
+			{
+				near: "Triangle",
+				at: [2400, 1700],
+				flow: [
+					[-15, -13],
+					[-13, -11],
+					[-19, -18],
+					[-16, -20]
+				]
+			},
+			{
+				near: "Whiteland Sea",
+				at: [1950, 1850],
+				flow: [
+					[-12, -17],
+					[-10, -14],
+					[-16, -23],
+					[-11, -26]
+				]
+			},
+			{
+				near: "Midwater",
+				at: [1980, 1350],
+				flow: [
+					[-15, -16],
+					[-12, -14],
+					[-18, -20],
+					[-14, -22]
+				]
+			},
+			{
+				near: "Forway",
+				at: [1720, 850],
+				flow: [
+					[-12, -12],
+					[-11, -10],
+					[-14, -14],
+					[-12, -16]
+				]
+			},
+			{
+				near: "Flatland",
+				at: [1390, 420],
+				flow: [
+					[-15, -8],
+					[-14, -6],
+					[-17, -10],
+					[-16, -12]
+				]
+			},
+			{
+				near: "Gandew",
+				at: [450, 250],
+				flow: [
+					[-14, -3],
+					[-15, -1],
+					[-15, -4],
+					[-13, -6]
+				]
+			},
+			{
+				near: "Sundeath",
+				at: [400, 950],
+				flow: [
+					[-13, -5],
+					[-14, -3],
+					[-14, -7],
+					[-12, -9]
+				]
+			},
+			{
+				near: "Delta Forests",
+				at: [1350, 1150],
+				flow: [
+					[-10, -9],
+					[-9, -8],
+					[-12, -12],
+					[-10, -13]
+				]
+			},
+			{
+				near: "Nari Mountains",
+				at: [800, 1600],
+				flow: [
+					[-11, -7],
+					[-10, -6],
+					[-13, -9],
+					[-12, -11]
+				]
+			},
+			{
+				near: "Woodland",
+				at: [180, 1750],
+				flow: [
+					[-11, -7],
+					[-10, -6],
+					[-13, -10],
+					[-12, -12]
+				]
+			}
+		]
+	},
+	climates: {
+		coast: {
+			name: "Coast and delta",
+			km: 0,
+			water: !0,
+			swing: 4,
+			odds: [
+				[
+					30,
+					24,
+					30,
+					6,
+					10
+				],
+				[
+					50,
+					24,
+					14,
+					8,
+					4
+				],
+				[
+					28,
+					30,
+					18,
+					14,
+					10
+				],
+				[
+					32,
+					36,
+					20,
+					6,
+					6
+				]
+			]
+		},
+		plains: {
+			name: "Plains and inland forest",
+			km: 0,
+			water: !1,
+			swing: 6,
+			odds: [
+				[
+					36,
+					24,
+					28,
+					4,
+					8
+				],
+				[
+					54,
+					24,
+					13,
+					6,
+					3
+				],
+				[
+					32,
+					32,
+					18,
+					8,
+					10
+				],
+				[
+					36,
+					36,
+					18,
+					3,
+					7
+				]
+			]
+		},
+		stormy: {
+			name: "Storm coast",
+			km: 0,
+			water: !0,
+			swing: 3,
+			odds: [
+				[
+					26,
+					22,
+					28,
+					18,
+					6
+				],
+				[
+					40,
+					20,
+					14,
+					23,
+					3
+				],
+				[
+					20,
+					24,
+					20,
+					31,
+					5
+				],
+				[
+					26,
+					32,
+					20,
+					17,
+					5
+				]
+			]
+		},
+		boil: {
+			name: "Endlessboil's constant heat",
+			km: 3.5,
+			water: !0,
+			degrees: [
+				35.7,
+				37,
+				36.4,
+				35.7
+			],
+			percent: [
+				82,
+				82,
+				82,
+				82
+			],
+			steady: .25,
+			swing: 3,
+			odds: [
+				[
+					26,
+					24,
+					32,
+					10,
+					8
+				],
+				[
+					24,
+					22,
+					26,
+					20,
+					8
+				],
+				[
+					24,
+					22,
+					30,
+					16,
+					8
+				],
+				[
+					18,
+					20,
+					36,
+					18,
+					8
+				]
+			]
+		},
+		island: {
+			name: "Endlessfog's warm fog",
+			km: 0,
+			water: !0,
+			degrees: [
+				26.7,
+				27.7,
+				27.2,
+				26.7
+			],
+			percent: [
+				97,
+				97,
+				97,
+				97
+			],
+			steady: .25,
+			swing: 1.6,
+			lag: 1,
+			always_fog: !0,
+			every_day: {
+				weather: "rain",
+				hunks: [10, 11]
+			},
+			odds: [
+				[
+					0,
+					0,
+					46,
+					14,
+					40
+				],
+				[
+					0,
+					0,
+					40,
+					24,
+					36
+				],
+				[
+					0,
+					0,
+					44,
+					20,
+					36
+				],
+				[
+					0,
+					0,
+					50,
+					22,
+					28
+				]
+			]
+		},
+		swamp: {
+			name: "Swamps",
+			km: 0,
+			water: !0,
+			swing: 4,
+			odds: [
+				[
+					24,
+					24,
+					32,
+					6,
+					14
+				],
+				[
+					38,
+					26,
+					20,
+					8,
+					8
+				],
+				[
+					22,
+					28,
+					22,
+					10,
+					18
+				],
+				[
+					28,
+					34,
+					20,
+					4,
+					14
+				]
+			]
+		},
+		falls: {
+			name: "Under the waterfalls",
+			km: 0,
+			water: !0,
+			swing: 3,
+			odds: [
+				[
+					10,
+					20,
+					56,
+					6,
+					8
+				],
+				[
+					20,
+					27,
+					42,
+					7,
+					4
+				],
+				[
+					10,
+					24,
+					48,
+					9,
+					9
+				],
+				[
+					12,
+					28,
+					48,
+					5,
+					7
+				]
+			]
+		},
+		plateau: {
+			name: "Buhraies plateau",
+			km: 2,
+			water: !0,
+			swing: 5,
+			odds: [
+				[
+					36,
+					24,
+					25,
+					4,
+					11
+				],
+				[
+					54,
+					24,
+					12,
+					6,
+					4
+				],
+				[
+					32,
+					30,
+					16,
+					7,
+					15
+				],
+				[
+					36,
+					34,
+					19,
+					3,
+					8
+				]
+			]
+		},
+		hills: {
+			name: "Low mountains",
+			km: 3.5,
+			water: !1,
+			swing: 5,
+			odds: [
+				[
+					36,
+					26,
+					25,
+					5,
+					8
+				],
+				[
+					52,
+					25,
+					13,
+					6,
+					4
+				],
+				[
+					32,
+					32,
+					18,
+					8,
+					10
+				],
+				[
+					34,
+					34,
+					22,
+					3,
+					7
+				]
+			]
+		},
+		peaks: {
+			name: "Fuhrair's heights",
+			km: 6,
+			water: !1,
+			swing: 5,
+			odds: [
+				[
+					36,
+					27,
+					25,
+					6,
+					6
+				],
+				[
+					48,
+					26,
+					16,
+					6,
+					4
+				],
+				[
+					32,
+					30,
+					24,
+					8,
+					6
+				],
+				[
+					34,
+					30,
+					26,
+					5,
+					5
+				]
+			]
+		},
+		desert: {
+			name: "Desert",
+			km: 0,
+			water: !1,
+			warm: [
+				5,
+				5,
+				5,
+				3
+			],
+			dry: -45,
+			swing: 11,
+			odds: [
+				[
+					79,
+					15,
+					4,
+					2,
+					0
+				],
+				[
+					88,
+					9,
+					1,
+					2,
+					0
+				],
+				[
+					80,
+					15,
+					3,
+					2,
+					0
+				],
+				[
+					76,
+					18,
+					5,
+					1,
+					0
+				]
+			]
+		}
+	},
+	zones: {
+		coast: [
+			"sanbi-bay",
+			"aldemeri-reach",
+			"deltamouth",
+			"ganyrami-bay",
+			"midwater-coast",
+			"midwater-deep",
+			"sanbi-forests-west",
+			"sanbi-forests-east",
+			"delta-forests",
+			"shared-delta",
+			"freeish-bay",
+			"blood-lakes",
+			"sweetlake",
+			"freeish-forests-north",
+			"freeish-forests-east",
+			"freeish-forests-south"
+		],
+		plains: [
+			"plains-west",
+			"plains-middle",
+			"plains-east",
+			"forkwaters",
+			"freeish-forests-west",
+			"woodland",
+			"midridge-ponds",
+			"hifuna"
+		],
+		stormy: [
+			"triangle-forests-north",
+			"triangle-forests-south",
+			"stormwater",
+			"whiteland-sea",
+			"otherside-strait",
+			"eastreach",
+			"newland-crossing",
+			"badwater"
+		],
+		island: [
+			"fogwater-coast",
+			"fogwater-open",
+			"endless-forest"
+		],
+		boil: ["boiling-lake", "endlessboil"],
+		swamp: [
+			"cruro-swamps",
+			"cruro-forests-north",
+			"cruro-forests-east"
+		],
+		plateau: [
+			"buhraies-plains-west",
+			"buhraies-plains-east",
+			"tolerideme-sea",
+			"lukewarm-lake",
+			"fost-run"
+		],
+		hills: ["nari-mountains"],
+		peaks: ["fuhrair-mountains-north", "fuhrair-mountains-south"],
+		desert: [
+			"gandew-desert-sunpathing",
+			"gandew-desert-south",
+			"gandew-desert-open",
+			"midridge",
+			"flatland-oasis"
+		]
+	},
+	places: {
+		waterfall: { climate: "falls" },
+		gandew: {
+			climate: "desert",
+			km: 4,
+			warm: [
+				0,
+				0,
+				0,
+				0
+			]
+		},
+		sundeath: {
+			climate: "desert",
+			km: 2
+		},
+		"old-fuhrair": {
+			climate: "peaks",
+			km: 5
+		}
+	}
+};
+// src/atlas/weather.ts
+function t(e, t) {
+	let n = (e) => e * e * (3 - 2 * e), r = (e) => (e = (e ^ e >>> 16) >>> 0, e = Math.imul(e, 0x7feb352d) >>> 0, e = (e ^ e >>> 15) >>> 0, ((e = Math.imul(e, 0x846ca68b) >>> 0) ^ e >>> 16) >>> 0), i = 4294967296, a = (e) => (e % i + i) % i, o = (e, t, n, i) => {
+		let o = r(a(s + e));
+		o = r(a(o + a(t))), o = r(a(o + a(n))), o = r(a(o + a(i)));
+		let c = r(a(o + 0x9e3779b9));
+		return ((o % 65536 + Math.floor(o / 65536) + c % 65536 + Math.floor(c / 65536)) / 65536 - 2) * 1.7320508075688772;
+	}, s = e.seed >>> 0, c = (e, t, r, i) => {
+		let a = Math.floor(t), s = Math.floor(r), c = Math.floor(i), l = n(t - a), u = n(r - s), d = n(i - c), f = 0, p = 0;
+		for (let t = 0; t < 8; t++) {
+			let n = (t & 1 ? l : 1 - l) * (t & 2 ? u : 1 - u) * (t & 4 ? d : 1 - d);
+			n > 0 && (f += n * o(e, a + (t & 1), s + (t >> 1 & 1), c + (t >> 2)), p += n * n);
+		}
+		return f / Math.sqrt(p);
+	}, l = [
+		.5,
+		.549738,
+		.598706,
+		.64617,
+		.691462,
+		.734014,
+		.773373,
+		.809213,
+		.841345,
+		.869705,
+		.89435,
+		.915434,
+		.933193,
+		.947919,
+		.959941,
+		.969604,
+		.97725,
+		.983207,
+		.987776,
+		.991226,
+		.99379,
+		.995638,
+		.996975,
+		.997931,
+		.99865,
+		.999116,
+		.999423,
+		.99963,
+		.999767,
+		.999856,
+		.999912,
+		.999947,
+		1
+	], u = (e) => {
+		let t = Math.min(Math.abs(e), 4) * 8, n = Math.min(Math.floor(t), 31), r = l[n] + (l[n + 1] - l[n]) * (t - n);
+		return e < 0 ? 1 - r : r;
+	}, d = [], f = e.days.reduce((e, t) => (d.push(e + t / 2), e + t), 0), p = (e) => {
+		for (let t = 3; t >= 0; t--) if (e >= d[t]) {
+			let r = t === 3 ? d[0] + f : d[t + 1];
+			return [
+				t,
+				(t + 1) % 4,
+				n((e - d[t]) / (r - d[t]))
+			];
+		}
+		return [
+			3,
+			0,
+			n((e + f - d[3]) / (d[0] + f - d[3]))
+		];
+	}, m = (e, t) => e[t[0]] + (e[t[1]] - e[t[0]]) * t[2], h = [
+		0,
+		1,
+		2,
+		3
+	].map(() => [
+		0,
+		0,
+		0,
+		0
+	]);
+	{
+		let t = 0;
+		e.days.forEach((e, n) => {
+			for (let r = 0; r < e; r++, t++) {
+				let r = p(t);
+				h[n][r[0]] += (1 - r[2]) / e, h[n][r[1]] += r[2] / e;
+			}
+		});
+	}
+	let g = (e) => {
+		let t = e.slice();
+		for (let n = 0; n < 40; n++) for (let n = 0; n < 4; n++) {
+			let r = e[n];
+			for (let e = 0; e < 4; e++) e !== n && (r -= h[n][e] * t[e]);
+			t[n] = r / h[n][n];
+		}
+		return t;
+	}, _ = (e, t) => {
+		let n = Math.max(0, Math.min(3, Math.floor(t / 2)));
+		return e[n] + (e[n + 1] - e[n]) * (t - 2 * n) / 2;
+	}, v = (t, n = {}) => {
+		let r = {
+			...e.climates[t],
+			...n
+		}, i = r.water ? r.km : Math.max(r.km, 1);
+		return {
+			...r,
+			id: t,
+			t: g(r.degrees ?? e.temperature.map((e, t) => _(e, r.km) + (r.warm ? r.warm[t] : 0))),
+			h: g(r.percent ?? e.humidity.map((e) => _(e, i) + (r.dry ?? 0))),
+			o: [
+				0,
+				1,
+				2,
+				3,
+				4
+			].map((e) => r.odds.map((t) => t[e] / 100))
+		};
+	}, y = {};
+	for (let t in e.zones) for (let n of e.zones[t]) y[n] = t;
+	let [b, x] = e.drift, S = e.spell, C = (e, t, n) => {
+		let r = t - b * e, i = n - x * e;
+		return .82 * c(11, r / 1100, i / 1100, e / (2 * S)) + .5 * c(23, r / 420, i / 420, e / S) + .2785677655436824 * c(37, t / 3e3, n / 3e3, e / 120);
+	}, w = [
+		-.65,
+		-.75,
+		-.85,
+		-.9,
+		-.7,
+		-.3,
+		.15,
+		.55,
+		.85,
+		1,
+		.95,
+		.75,
+		.4,
+		.1,
+		-.2,
+		-.4
+	], T = (t, n, r) => {
+		let i = p(t), a = 0, o = 0, s = 0;
+		for (let { at: t, flow: c } of e.wind.usual) {
+			let l = (n - t[0]) / e.wind.reach, u = (r - t[1]) / e.wind.reach, d = l * l + u * u + .1, f = 1 / (d * d);
+			a += f * (c[i[0]][0] + (c[i[1]][0] - c[i[0]][0]) * i[2]), o += f * (c[i[0]][1] + (c[i[1]][1] - c[i[0]][1]) * i[2]), s += f;
+		}
+		return [a / s, o / s];
+	}, E = (n, r, i, a) => {
+		if (!t) throw Error("the wind needs weather/ground.json");
+		let { step: o, height: s, bend: c } = t, { lee: l, top: u, tall: d } = e.land, f = (e, t, n, r, i) => {
+			let a = Math.max(0, Math.min(s[0].length - 1, r / o)), c = Math.max(0, Math.min(s.length - 1, i / o)), l = Math.min(s[0].length - 2, Math.floor(a)), u = Math.min(s.length - 2, Math.floor(c)), d = e[u][l * t + n] + (e[u][(l + 1) * t + n] - e[u][l * t + n]) * (a - l);
+			return d + (e[u + 1][l * t + n] + (e[u + 1][(l + 1) * t + n] - e[u + 1][l * t + n]) * (a - l) - d) * (c - u);
+		}, p = Math.sqrt(i * i + a * a);
+		if (p === 0) return {
+			east: i,
+			south: a,
+			speed: 0
+		};
+		let m = f(s, 1, 0, n, r) / 10, h = 0;
+		for (let e = 1; e <= 6; e++) {
+			let t = f(s, 1, 0, n - i / p * o * e, r - a / p * o * e) / 10;
+			h = Math.max(h, (t - m) * (7 - e) / 7);
+		}
+		let g = Math.min(1, m / d), _ = (1 - g) * (1 - l * Math.min(1, h / 4)), [v, y, b, x] = [
+			0,
+			1,
+			2,
+			3
+		].map((e) => f(c, 4, e, n, r) / 100), S = _ * (i + v * i + b * a) + g * u * i, C = _ * (a + y * i + x * a) + g * u * a;
+		return {
+			east: S,
+			south: C,
+			speed: Math.sqrt(S * S + C * C)
+		};
+	}, D = (t, n, r, i) => {
+		let a = t + n / 16, o = (t % f + f) % f, [s, l] = T(o + n / 16, r, i), u = (e, t) => c(11, (e - b * a) / 1100, (t - x * a) / 1100, a / (2 * S)), d = 1 + e.wind.day * w[n], p = 1 + e.wind.wet * Math.max(0, C(a, r, i));
+		return [(s * d + e.wind.swirl * (u(r, i + 60) - u(r, i - 60))) * p, (l * d - e.wind.swirl * (u(r + 60, i) - u(r - 60, i))) * p];
+	}, O = (e, t, n, r) => E(n, r, ...D(e, t, n, r)), k = (t, r, i) => {
+		let a = e.warm_spell, o = Math.max(a.still[0] * f - t, t - (a.still[1] + 1) * f) / (a.ease * f);
+		return o <= 0 ? 0 : a.degrees * n(Math.min(1, o)) * c(97, r / a.span, i / a.span, t / (a.years * f));
+	}, A = (t, r, i, a, o) => {
+		let s = t + r / 16, l = (t % f + f) % f, d = p(l + r / 16), h = C(s, i, a), g = u(h), [_, v, y, b, x] = o.o.map((e) => m(e, d)), S = _ + v + x, T;
+		T = g >= S + y ? "storm" : g >= S ? "rain" : o.always_fog || u(c(53, i / 700, a / 700, s / 2)) < x / S ? "fog" : g < S * _ / (_ + v) ? "clear" : "cloudy", o.every_day && o.every_day.hunks.includes(r) && T !== "storm" && (T = o.every_day.weather);
+		let E = -.4 * h + .916515138991168 * c(71, i / 1600, a / 1600, s / 5), D = e.cold_snap, O = n(Math.min(1, Math.max(0, (-.5 - E) * 2))), A = o.steady ?? 1, j = m(o.t, d) + A * 2.6 * E + o.swing * w[(r + 16 - (o.lag ?? 0)) % 16] + A * m(D.months, d) * (D.lift - D.drop * O) + k(s, i, a);
+		j <= e.snow_at && (T === "rain" || T === "storm") && (T = "snow");
+		let M = Math.max(5, Math.min(100, m(o.h, d) + 6 * h));
+		return {
+			kind: T,
+			temp: j,
+			humidity: M,
+			wet: h,
+			fog: T === "fog" || !!o.always_fog
+		};
+	}, j = /* @__PURE__ */ new Map();
+	return {
+		at: A,
+		wind: O,
+		air: D,
+		usualWind: T,
+		shaped: E,
+		climate: v,
+		place: (t, n) => {
+			let r = e.places[t] ? t : n, i = j.get(r);
+			if (!i) {
+				let a = e.places[t];
+				j.set(r, i = a ? v(a.climate, a) : v(y[n]));
+			}
+			return i;
+		},
+		zoneClimate: y,
+		fronts: C,
+		spell: k,
+		length: f
+	};
+}
+export { e as n, t };

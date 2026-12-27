@@ -1,11 +1,12 @@
 name: City views, the map, fact sheets, seasons and white papers
 
-# Brings the city views (#547), the official map with the travel rules, the fact sheets, the seasons of the world map and
-# the white paper from Vraki Atlas (Deovandski/vraki-atlas) into content/city-views/, some files of content/ (LORE in
-# tools/atlas_data.py lists them), content/facts/, content/seasons/ and content/white-papers/vraki-atlas/: once a day it
-# compares them, and when Vraki Atlas has something new it opens one pull request for each of the five, or updates the one
-# already open. It copies files and runs nothing from the other repository. Deovandski merges the pull requests. The games
-# read all but the last, which the White Papers page shows.
+# Brings the city views (#547), the official map with the travel rules, the fact sheets, the seasons of the world map, the
+# white paper and the shared map from Vraki Atlas (Deovandski/vraki-atlas) into content/city-views/, some files of content/
+# (LORE in tools/atlas_data.py lists them), content/facts/, content/seasons/, content/white-papers/vraki-atlas/ and
+# content/shared-map/: once a day it compares them, and when Vraki Atlas has something new it opens one pull request for
+# each of the six, or updates the one already open. It copies files and runs nothing from the other repository. Deovandski
+# merges the pull requests. The games read the first four, and the White Papers page shows the fifth. The last is the
+# Interactive World Map, and comes from Vraki Atlas's website, because its build makes it.
 #
 # One-time setup: Settings > Actions > General > Workflow permissions > "Allow GitHub Actions to create and approve pull
 # requests". Without it the branch is still pushed, and the run says where to open the pull request by hand.
@@ -61,12 +62,19 @@ jobs:
             folder: content/white-papers
             branch: sync/white-papers
             look: Read the chapters that changed under **Files changed**. Merging this puts them on the White Papers page.
+          - title: Shared map
+            tool: tools/shared_map.py
+            from: --site
+            folder: content/shared-map
+            branch: sync/shared-map
+            look: Merging this puts the newest version of Vraki Atlas's map and trip planner on the Interactive World Map page. It is code from Vraki Atlas's build, so try the page after the merge.
     env:
       TITLE: ${{ matrix.title }}
       TOOL: ${{ matrix.tool }}
       FOLDER: ${{ matrix.folder }}
       BRANCH: ${{ matrix.branch }}
       LOOK: ${{ matrix.look }}
+      FROM: ${{ matrix.from }}   # what the tool copies from: the clone below, when this is empty
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -78,7 +86,7 @@ jobs:
           set -o pipefail   # what the tool refuses fails the run, so somebody sees it
           git clone --quiet --depth 1 "https://github.com/$SOURCE" "$RUNNER_TEMP/atlas"
           echo "commit=$(git -C "$RUNNER_TEMP/atlas" rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-          python "$TOOL" --atlas "$RUNNER_TEMP/atlas" | tee "$RUNNER_TEMP/said.txt"
+          python "$TOOL" ${FROM:---atlas "$RUNNER_TEMP/atlas"} | tee "$RUNNER_TEMP/said.txt"
           git add $FOLDER   # unquoted: the map is several files
           if git diff --cached --quiet; then echo "changed=no" >> "$GITHUB_OUTPUT"; else echo "changed=yes" >> "$GITHUB_OUTPUT"; fi
       - name: One pull request with what changed

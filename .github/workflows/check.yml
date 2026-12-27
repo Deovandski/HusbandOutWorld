@@ -43,6 +43,9 @@ jobs:
       # And for Vraki Atlas's white paper, which the White Papers page shows.
       - name: White papers
         run: python tools/white_papers.py --check
+      # And for the map and the trip planner of the Interactive World Map page.
+      - name: The shared map
+        run: python tools/shared_map.py --check
       - run: python tools/build.py --out _site --no-images
       - name: Every link inside the website leads somewhere
         run: python tools/check_site.py _site --no-images --summary "$GITHUB_STEP_SUMMARY"
