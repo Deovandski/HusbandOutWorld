@@ -59,7 +59,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | Q19 | When the Wingas leave an embassy | Answered (2026-12-26); applied |
 | Q20 | Winga mail to a place with no embassy | Answered (2026-12-26); applied |
 | Q21 | Winga mail in bad weather | Answered (2026-12-26); applied |
-| Q22 | How long a storm holds a letter up | Answered (2026-12-26); in the games once the weather is approved |
+| Q22 | How long a storm holds a letter up | Answered (2026-12-26); applied. Official since the weather is (2026-12-27) |
 | Q23 | The Wingas' rest stops | Answered (2026-12-26); applied |
 | Q24 | Which tribe keeps the Winga rest stop in Cruro | Answered (2026-12-26); applied in T20 |
 | Q25 | Where a Winga wears its pouch | Answered (2026-12-26); applied in T22 |
@@ -711,7 +711,7 @@ The lore has them: *City.md › Tastyleaf › Tastyleaf Docking (#5)*, "The main
 
 **Answered** (2026-12-26): he chose "One day for each storm", which the card explained as "Every spell of bad weather costs one day, so long trips add up. Sanbi to Forway takes 3 days, and 6 at the very worst."
 
-The weather comes from the date (Vraki Atlas, `weather/`), so a storm holds the same letter up in every game. Deovandski is still watching that weather on the Atlas before he approves it, so until then no game adds these days. *(Worked out by Claude:)* a Winga is held up on a day with a storm or snow at noon on the stretch it would fly, and never two days in a row.
+The weather comes from the date (Vraki Atlas, `weather/`), so a storm holds the same letter up in every game. He watched that weather on the Atlas first, and approved it on 2026-12-27: "Odds are good." Since then these days are part of the rule in every game. *(Worked out by Claude:)* a Winga is held up on a day with a storm or snow at noon on the stretch it would fly, and never two days in a row.
 
 **Applied** (*Embassies & Guilds.md › Cross-Kingdom Courier Services*)
 ```
