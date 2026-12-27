@@ -383,7 +383,7 @@
 * **Isekai History**  
   * A Nari stone that has been used up: clear and diamond-like once its blue hue fades (See Beasts \> Nari Stones). Some chuck them as waste, the water included.  
 * **Usage**  
-  * Sold in bulk to be melted into glass. Stone buyers in the kingdoms' capitals pay the most for them.
+  * Sold in bulk to be melted into glass. They sell for half the price of a fresh Nari stone, and Forway pays more, for the nari-glass of its palace and of the embassies, and for arts, decor and more: a used Nari Stone is a versatile component. (See World Lore Q&A › Prices, Q7.)
 
 # **Sweetlake Bottled Water**
 

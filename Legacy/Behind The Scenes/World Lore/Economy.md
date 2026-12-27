@@ -174,6 +174,8 @@
 * Prices follow the public expectation of what they are, and a lot of the basic goods and services barely change in price. (See World Lore Q&A › Prices, P1.)
 * The steady goods are what everybody eats and drinks every day: Greenbread, Tenderthrough, Domar Flour, Domar Beer, Lonllow and Purplebread. (See World Lore Q&A › Prices, Q2.)
 * The steady services are the ones nobody can do without: the seats on the Shared Wagon and the Shared Boat, Winga letters, the Deltacross ferry, Waterfall's elevators, food on the road and pearl-tier inns. Nari Stones are steady too. (See World Lore Q&A › Prices, Q2.)
+* A spent Nari Stone sells for half the price of a fresh one. (See World Lore Q&A › Prices, Q7.)
+* Forway pays more for spent Nari Stones, 35 Pearls each, because it makes heavy use of them: they are melted into the nari-glass of its palace and of the embassies, and used for arts, decor and more. A used Nari Stone is a versatile component. (See World Lore Q&A › Prices, Q7.)
 * A good is either steady or dynamic, the same in every region, and never both. (See World Lore Q&A › Prices, Q2.)
 * Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G. (See World Lore Q&A › Prices, Q1.)
 * All the steady prices are updated together, at the Forway Palace's gathering in the first Paulin of a century. (See World Lore Q&A › Prices, Q3.)
@@ -203,6 +205,9 @@
 # **Ways to Travel**
 
 * The Shared Wagon is the kingdom's public transport on the roads, with stops along the way; out on the water it is the Shared Boat. It is the plain fare. (See World Lore Q&A › Travel, T3.)
+* Every Shared Boat has a bunk. (See World Lore Q&A › Travel, T23.)
+* Crew protection comes with the Half-Cruro guild's boat or a Private Boat, not with a Shared Boat. (See World Lore Q&A › Travel, T23.)
+* There is a bit less chance of bandits on a Shared Wagon, because adventurers and guards often happen to use it too. (See World Lore Q&A › Travel, T23.)
 * Walking is free, but slower, and more trouble finds you on the way. (See World Lore Q&A › Travel, T3.)
 * A Private Wagon comes with an escort. (See World Lore Q&A › Travel, T3.)
 * A walker pays no fare, but every other circle on land takes an extra night. Across the water, a walker takes the Shared Boat at its fare. (See World Lore Q&A › Travel, T3.)
@@ -222,9 +227,10 @@
 
 # **Nights on the Road**
 
-* There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck. (See World Lore Q&A › Travel, T5.)
+* There is a campfire along every road on land, free for anyone; on the water, every Shared Boat has a bunk, and whoever has none sleeps on deck. (See World Lore Q&A › Travel, T5.) (See World Lore Q&A › Travel, T23.)
 * The road inns are the ones named in the World Lore. Only a few are of higher quality, and they are a bit more expensive than the city's. (See World Lore Q&A › Travel, T5.)
 * A night at a pearl-tier inn costs 10 Pearls; the better tiers cost an Amethyst, an Aquamarine or a Sapphire. On the road, a better inn costs 1.5 times the city's price. (See World Lore Q&A › Travel, T5.)
+* The Two Pearl Hostel in Deltacross is the exception: a bed there costs 2 Pearls. (See World Lore Q&A › Prices, Q6.)
 
 # **Food on the Road**
 
