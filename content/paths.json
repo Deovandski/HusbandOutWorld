@@ -1,7 +1,7 @@
 {
  "_about": [
-  "Every stretch of road, lane and flight on the world map, for travellers and Wingas alike: made by tools/paths.py, never edited by hand.",
-  "The top of that file says what each field is. A road changes in world-map.json, and who may use it in travel.json; then run it again."
+  "Every stretch of road, lane and flight on the world map, for travellers and Wingas alike: made by Vraki Atlas (npm run world), never edited by hand. Its world/README.md says what each field is.",
+  "A road changes in world-map.json, and who may use it in travel.json; then it is made again."
  ],
  "format": 1,
  "paths": [

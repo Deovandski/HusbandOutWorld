@@ -2,7 +2,7 @@
 
 Everything on the map comes from one file, content/world-map.json (its "_about" explains every field), plus the water
 regions it names (content/water-regions.json) and the zones that hold every border (content/zones.json, tools/zones.py).
-That file replaced the GIMP file as where locations are tracked, and the
+All three are copies of Vraki Atlas's (its world/ folder, tools/atlas_data.py), never edited here. The
 build also publishes both as /data/world-map.json and /data/water-regions.json for Sinoi the Fisherman and the Vraki
 West March campaign to read.
 

@@ -2,7 +2,8 @@
 
 One source each: the roads, their circles and every place are content/world-map.json; the travel rules (fares, ways to
 travel, Eguas, nights, food, off the road) are content/travel.json, whose lines are written in the World Lore
-(Economy.md › Travel) and settled in World Lore Q&A › Travel. The build joins the two into /data/travel.json, the one file
+(Economy.md › Travel) and settled in World Lore Q&A › Travel. Both files are copies of Vraki Atlas's (tools/atlas_data.py).
+The build joins the two into /data/travel.json, the one file
 the planner reads, on this site and on any other (Sinoi the Fisherman, the Vraki West March campaign).
 
 Reusable component: travel_planner_html() (script site/js/travel-planner.js, styles site/css/travel-planner.css). It
@@ -253,7 +254,7 @@ def build(b, m, data, levels):
     rules = json.load(open(path, encoding='utf-8'))
     _check(rules, data)
     import paths
-    stretches = paths.check()['paths']
+    stretches = paths.read()['paths']
     out = published(rules, data, levels, stretches)
     os.makedirs(os.path.join(b.out, 'data'), exist_ok=True)
     with open(os.path.join(b.out, 'data', 'travel.json'), 'w', encoding='utf-8') as f:

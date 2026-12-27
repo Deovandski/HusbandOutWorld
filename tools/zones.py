@@ -1,4 +1,4 @@
-"""The zones of the world map (content/zones.json): one set of borders under every layer.
+"""The zones of the world map (content/zones.json, a copy from Vraki Atlas): one set of borders under every layer.
 
 Deovandski, 2026-12-24: "we establish the zoning and all the structural for fauna, beasts, factions, hash, and everything
 else on top of the same universal zoning". Every spot of the 4000 x 2000 map lies in exactly one zone, and neighbours share

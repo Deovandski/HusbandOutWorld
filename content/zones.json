@@ -1,12 +1,13 @@
 {
  "_about": [
   "The zones of the world map: one set of borders under every layer (Deovandski, 2026-12-24). His rulings are in Legacy/Behind The Scenes/World Lore Q&A/World Zoning.md.",
-  "Every spot of the 4000 x 2000 map lies in exactly one zone, and neighbours share the same border points, so moving a point in one zone means moving it in the other. The Vraki Atlas editor does that by itself; `python tools/zones.py --check` says where it was missed.",
-  "No other map file draws a border. content/water-regions.json, content/habitats.json and content/world-map.json (factions, Economic Regions, danger) name zones by 'id', and tools/zones.py turns the names into shapes at every build, also in the published /data/ files.",
+  "Its one home is Vraki Atlas (world/, whose README.md says how to change it); HusbandOutWorld's content/ holds a copy, never edited there. Legacy/, tools/, content/ and /data/ in these notes are HusbandOutWorld's.",
+  "Every spot of the 4000 x 2000 map lies in exactly one zone, and neighbours share the same border points, so moving a point in one zone means moving it in the other. The Vraki Atlas editor does that by itself; `npm run world` there says where it was missed.",
+  "No other map file draws a border. water-regions.json, habitats.json and world-map.json (factions, Economic Regions, danger) name zones by 'id', and tools/zones.py turns the names into shapes at every build, also in the published /data/ files.",
   "'id' never changes, also when a zone is renamed: other files and other projects go by it. 'name' is free to change. The names with a comma (\"Freeish Forests, north\") are working names until Deovandski picks his own.",
   "'region' is the named region it belongs to ('regions'), 'kind' the ground: forest, highland, open, swamp, fresh or salt.",
-  "'hash' is its Hash band (1 Most to 5 Rarest), 'nature' and 'bandits' its danger (1 Low, 2 Watch out, 3 High). A city or a road circle that differs keeps its own level in content/world-map.json › 'danger'.",
-  "'economy' lists the Economic Regions it is part of. 'table' is the encounter table its road circles roll in the West March campaign, whatever the road's own (content/world-map.json › 'zones').",
+  "'hash' is its Hash band (1 Most to 5 Rarest), 'nature' and 'bandits' its danger (1 Low, 2 Watch out, 3 High). A city or a road circle that differs keeps its own level in world-map.json › 'danger'.",
+  "'economy' lists the Economic Regions it is part of. 'table' is the encounter table its road circles roll in the West March campaign, whatever the road's own (world-map.json › 'zones').",
   "'label' is where its name sits, 'shapes' its outline as rings of x,y points: the ring around it, then its holes and its other pieces.",
   "The published copy (/data/zones.json) adds each zone's 'circles', 'towns' and 'neighbours', worked out by the build."
  ],
