@@ -19,6 +19,7 @@ A game can find a mistake in a world. In Sinoi the Fisherman, a player in Sanbi 
 So the rule was added to the lore, for all games at once:
 
 - To **Aldemeri, Cruro and Hifuna** there is no shared boat and no shared wagon. A private one goes, with its guards.
+- Every shared boat has a bunk, so its travellers sleep in a bed on the water. A crew that protects them comes only with a private boat, or with a boat of the Half-Cruro guild. On the shared wagon there is a bit less chance of bandits, because adventurers and guards often take it too (Deovandski, 2026-12-27).
 - The shared boat from Sanbi to Tastyleaf takes the ocean, which is slower. A private boat may cut through Cruro.
 
 The data doesn't list roads. It lists three places, and every road that starts or ends there follows. A new road to Cruro will be right without anybody thinking of it.
@@ -67,7 +68,7 @@ The nearest embassy of a place didn't change. Somebody walks or sails to it, and
 
 ## Where they rest, and ways of their own
 
-A Winga flies two circles a day, so it needs a stop at least every second circle to sleep at every night. Inns, lighthouses, villages and the Sunpathing Towers cover about two thirds of the stops that takes, and small Winga Rests the others. 44 stops were drawn on one map with all the ways. Looking at it, Deovandski kept most of them, moved a few, and changed some of the ways (2026-12-26):
+A Winga flies two circles a day, so with a stop at least every second circle there is one for every day of flying. At a stop somebody hands the letters to a fresh Winga, and they go on through the night (chapter 13). Inns, lighthouses, villages and the Sunpathing Towers cover about two thirds of the stops that takes, and small Winga Rests the others. 44 stops were drawn on one map with all the ways. Looking at it, Deovandski kept most of them, moved a few, and changed some of the ways (2026-12-26):
 
 - **Old Fuhrair** lies up in the mountains. Wingas "will fly straight into Old Fuhrair", and from there to Broken Tip and to Flatland, instead of up the mountain road.
 - **Triangle** is reached "over land instead of sea", resting at Sandwich and Otherside.
