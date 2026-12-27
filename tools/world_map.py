@@ -968,6 +968,7 @@ def build(b, m):
         with open(os.path.join(b.out, 'data', name), 'w', encoding='utf-8') as f:
             f.write(text + '\n')
     _share(b, m, data, html + scale)
+    map_page.share(b.out, m.CFG['base_url'], body, [(l['code'], m.i18n.load_meta(l['code']), m.i18n.load_store(l['code'])) for l in m.i18n.languages(m.CFG)])
     b.add(p)
     b.world_map = {'links': links, 'pics': pics, 'differ': lore.differ}
     if os.environ.get('WORLD_MAP_REPORT'):
