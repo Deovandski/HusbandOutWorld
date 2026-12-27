@@ -1,30 +1,35 @@
 #!/usr/bin/env python3
-"""The official map and the travel rules, copied from Vraki Atlas and checked.
+"""The official map, the travel rules, the calendar and the catches, copied from Vraki Atlas and checked.
 
   python tools/atlas_data.py --atlas ../vraki-atlas    copy them from a local clone of Deovandski/vraki-atlas
   python tools/atlas_data.py --check                   do they fit together? (every pull request runs it)
 
 Deovandski, 2026-12-27: "That way the HusbandOutWorld repo has the legacy, the novels, the text, while the atlas holds all
-the "database" like items". So the six files below live in Vraki Atlas, in its world/ folder (its README says how each one is
+the "database" like items". So the files below live in Vraki Atlas, in its world/ folder (its README says how each one is
 changed), and content/ has a copy that nobody edits here. .github/workflows/city-views.yml runs the first command once a day,
 beside the city views, and keeps one pull request open.
 
 The World Lore is still this repository's, and it wins. Some of what is in these files is written there too, in words: what
 a seat on a wagon costs, a water region's name, the ground of a faction. When a copy brings a change like that, its line in
-Legacy changes with it, at Deovandski's word (LORE below says where to look).
+Legacy changes with it, at Deovandski's word (LORE below says where to look). Where a sentence of the World Lore has the
+number itself, tools/lore_numbers.py compares the two, and both commands print what differs. That never stops anything.
 """
 import argparse
 import json
 import os
+import shutil
 import sys
 
-import paths    # nothing to install: the daily workflow runs this with plain Python
+import lore_numbers    # nothing to install: the daily workflow runs this with plain Python
+import paths
 import zones
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, 'content')
 # each file, and where the World Lore says the same in words
 LORE = {
+    'calendar.json': 'World Map, Name, Vraki Calendar & UOM, etc.md, and the workbook World Calendar & UOM.xlsx',
+    'creatures.json': "each creature's entry in Fauna.md",
     'habitats.json': 'the Habitat lines of Fauna.md, Flora.md and Beasts.md, and Land.md › Land Regions',
     'paths.json': None,
     'travel.json': 'Economy.md › Travel, and Embassies & Guilds.md for the mail',
@@ -34,8 +39,17 @@ LORE = {
 }
 
 
+# published at /data/ just as they are; the others are joined with something first (tools/world_map.py, tools/travel.py)
+PUBLISHED = ('calendar.json', 'creatures.json')
+
+
+def publish(out):
+    for name in PUBLISHED:
+        shutil.copyfile(os.path.join(CONTENT, name), os.path.join(out, 'data', name))
+
+
 def load(raw):
-    """{name: data} of the six files. Raises ValueError when they aren't whole or don't fit together."""
+    """{name: data} of the files. Raises ValueError when they aren't whole or don't fit together."""
     data = {}
     for name in LORE:
         try:
@@ -48,6 +62,9 @@ def load(raw):
             raise ValueError(f'world-map.json has its waters in {world["water"]}, which is not copied')
         wrong = zones.check(world, data['water-regions.json'], data['habitats.json'], data['zones.json'])
         wrong += paths.check(data['paths.json'], world, data['zones.json'])
+        for name in PUBLISHED:
+            if data[name]['format'] != 1:
+                wrong.append(f'{name} has format {data[name]["format"]}, and this repository reads 1: change the readers first')
     except (KeyError, TypeError) as e:
         raise ValueError(f'a field that this repository reads is missing or odd: {e!r}')
     if wrong:
@@ -75,6 +92,7 @@ def copy(atlas):
         said.append(f'{name}: {", ".join(parts) or "only its notes or its layout"}' + (f'\n    in words: {lore}' if parts and lore else ''))
         with open(os.path.join(CONTENT, name), 'wb') as f:
             f.write(new[name])
+    lore_numbers.warn(data)
     return said
 
 
@@ -93,6 +111,7 @@ def main():
             data = load(read(CONTENT))
             print(f'The map and the travel rules fit together: {len(data["world-map.json"]["places"])} places, '
                   f'{len(data["zones.json"]["zones"])} zones, {len(data["paths.json"]["paths"])} stretches.')
+            lore_numbers.warn(data)
     except (ValueError, OSError) as e:
         sys.exit(str(e))
 

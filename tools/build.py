@@ -3006,6 +3006,8 @@ def main():
     topic_pages = {t['slug']: b.build_topic(t) for t in CFG['topics']}
     import world_map  # the World Map page and its layer map component (tools/world_map.py)
     world_map.build(b, sys.modules[__name__])
+    import atlas_data  # /data/calendar.json and /data/creatures.json (tools/atlas_data.py)
+    atlas_data.publish(b.out)
     import city_views  # the city views and layouts from Vraki Atlas, for the games: /data/city-views/ (tools/city_views.py)
     city_views.publish(b.out)
     import fact_sheets  # what is true about the places that change, for the games: /data/facts/ (tools/fact_sheets.py)
