@@ -123,7 +123,7 @@
   {"id": "world-map", "title": "The Interactive World Map", "body": [
    {"chart": {"title": "One map, three projects", "steps": [
     {"kind": "store", "icon": "🗺️", "title": "The map file", "text": "every place, road circle, route and label", "code": "content/world-map.json"},
-    {"icon": "🐍", "title": "The build", "text": "draws the layers and gives every one its zones' borders"},
+    {"icon": "🐍", "title": "The build", "text": "gives every layer its zones' borders and publishes the data"},
     {"kind": "decision", "title": "Who reads it?", "branches": [
      {"label": "This site", "steps": [{"kind": "end", "title": "The Interactive World Map"}]},
      {"label": "Sinoi the Fisherman", "steps": [{"kind": "end", "title": "Its roads and waters"}]},
@@ -134,12 +134,12 @@
     ["Made in", "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, in its <code translate=\"no\">world/</code> folder. The files here are copies nobody edits"],
     ["Sources", "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, factions and danger), <code translate=\"no\">content/zones.json</code> (every border), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"],
     ["Pictures", "The world map by Mitsukiven and Feiourm, never edited: the layers are drawn over it"],
-    ["Code", "<code translate=\"no\">tools/world_map.py</code>, <code translate=\"no\">tools/zones.py</code>, <code translate=\"no\">tools/gates.py</code>, <code translate=\"no\">tools/districts.py</code>, <code translate=\"no\">tools/shared_map.py</code>, <code translate=\"no\">tools/map_page.py</code>, <code translate=\"no\">site/js/world-map.js</code>, <code translate=\"no\">site/css/world-map.css</code>"],
-    ["Publishes", "<code translate=\"no\">/data/shared-map/</code>, <code translate=\"no\">/data/world-map.html</code>, <code translate=\"no\">/data/world-map.json</code>, <code translate=\"no\">/data/zones.json</code>, <code translate=\"no\">/data/water-regions.json</code>, <code translate=\"no\">/data/habitats.json</code>"],
+    ["Code", "<code translate=\"no\">tools/world_map.py</code>, <code translate=\"no\">tools/zones.py</code>, <code translate=\"no\">tools/districts.py</code>, <code translate=\"no\">tools/habitats.py</code>, <code translate=\"no\">tools/shared_map.py</code>, <code translate=\"no\">tools/map_page.py</code>, <code translate=\"no\">site/js/world-map.js</code>, <code translate=\"no\">site/css/world-map.css</code>"],
+    ["Publishes", "<code translate=\"no\">/data/shared-map/</code>, <code translate=\"no\">/data/world-map.json</code>, <code translate=\"no\">/data/zones.json</code>, <code translate=\"no\">/data/water-regions.json</code>, <code translate=\"no\">/data/habitats.json</code>"],
     ["Saves", "Your layers (which are on, and what they show), in this browser only"]
    ]},
-   {"p": "The map itself, with its layers and its trip planner, is Vraki Atlas's, without the editor. The Atlas's build makes it into files, and a copy arrives here. This page only says which layers are on, where each thing leads in the World Lore, and every word and name in the reader's language. Under the map, everything on it is listed as cards to read, so the page says the same without JavaScript. A city with a map of its own opens it in a window over the page."},
-   {"p": "Vraki Atlas holds the data, and this repository holds the novels and the lore in words. So the map file and the travel rules are changed there, and a copy arrives here once a day. The build publishes the finished map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule."},
+   {"p": "The map itself, with its layers and its trip planner, is Vraki Atlas's, without the editor. The Atlas's build makes it into files, and a copy arrives here. This page only says which layers are on, where each thing leads in the World Lore, and every word and name in the reader's language. Under the map, everything on it is listed as cards to read, so the page says the same without JavaScript. Sanbi's card also shows the city from above, with Vraki Atlas's picture of it, marked as a draft."},
+   {"p": "Vraki Atlas holds the data, and this repository holds the novels and the lore in words. So the map file and the travel rules are changed there, and a copy arrives here once a day. The build publishes the map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule."},
    {"p": "The map is split into zones that cover it with no gap and no overlap, and every layer names zones instead of drawing borders of its own: the waters, the land regions, where creatures live, the factions, the economy and the danger. The author asked for one zoning under all of them, so that a border moved once moves everywhere, here and in the games."},
    {"p": "A road ends at a gate of the city, and a boat at a dock, where the city's own streets begin. The gates are drawn in Vraki Atlas and arrive with the city views. Villages that no main road reaches have a small road: it has a length but no circles, so it costs no days."},
    {"p": "The districts of a kingdom arrive the same way. One whose name the author hasn't given or approved stays in Vraki Atlas and isn't shown here."}
@@ -242,7 +242,7 @@
     ["Rules", "<code translate=\"no\">content/travel.json</code>, a copy of Vraki Atlas's, stated in the World Lore's Economy › Travel"],
     ["Roads and places", "<code translate=\"no\">content/world-map.json</code>, never copied"],
     ["Code", "<code translate=\"no\">tools/travel.py</code>, <code translate=\"no\">tools/paths.py</code>, <code translate=\"no\">tools/winga_mail.py</code>, and Vraki Atlas's <code translate=\"no\">vraki-travel.js</code> in <code translate=\"no\">content/shared-map/</code>"],
-    ["Publishes", "<code translate=\"no\">/data/travel.json</code>, <code translate=\"no\">/data/paths.json</code>, <code translate=\"no\">/data/winga-mail.json</code>, <code translate=\"no\">/data/travel-planner.html</code>"],
+    ["Publishes", "<code translate=\"no\">/data/travel.json</code>, <code translate=\"no\">/data/paths.json</code>, <code translate=\"no\">/data/winga-mail.json</code>"],
     ["Movement", "The trip's lane moves only while the map is on screen, and holds still when the device asks for less motion"]
    ]},
    {"p": "The planner above the Interactive World Map is Vraki Atlas's, and comes with the map. It works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed."},
@@ -340,11 +340,11 @@
     {"kind": "end", "title": "One tag", "text": "on Deovandski.com, Sinoi the Fisherman or Vraki West March"}
    ]}},
    {"sheet": [
-    ["Gadgets", "<code translate=\"no\">/data/world-map.html</code>, <code translate=\"no\">/data/travel-planner.html</code>, <code translate=\"no\">/data/time-keeper.html</code>, <code translate=\"no\">/data/castle-mood.html</code>"],
+    ["Gadgets", "<code translate=\"no\">/data/time-keeper.html</code>, <code translate=\"no\">/data/castle-mood.html</code>"],
     ["Examples", "<code translate=\"no\">/data/*-example.html</code>, one bare page per gadget"],
     ["Data", "<code translate=\"no\">/data/world-map.json</code>, <code translate=\"no\">/data/map-words.json</code>, <code translate=\"no\">/data/travel.json</code>, <code translate=\"no\">/data/paths.json</code>, <code translate=\"no\">/data/winga-mail.json</code>, <code translate=\"no\">/data/time-keeper.json</code>, <code translate=\"no\">/data/castle-mood.json</code>, <code translate=\"no\">/data/facts/</code>, <code translate=\"no\">/data/seasons/</code>, <code translate=\"no\">/data/water-regions.json</code>, <code translate=\"no\">/data/habitats.json</code>, <code translate=\"no\">/data/calendar.json</code>, <code translate=\"no\">/data/creatures.json</code>, <code translate=\"no\">/data/families.json</code>, <code translate=\"no\">/data/glossary.json</code>"]
    ]},
-   {"p": "The Interactive World Map, the travel planner, the Time Keeper and Today's Bahyum-meter are each published under /data/ with a bare example page, and the Time Keeper and the Bahyum-meter come in every language. Another site loads the script and styles and writes one tag, and gets the same gadget."},
+   {"p": "The Time Keeper and Today's Bahyum-meter are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget. The world map and its trip planner come from Vraki Atlas, for this website and every other one."},
    {"p": "A page with a clock of its own, such as Vraki Atlas's map, gives its time to the Time Keeper and its day to the Bahyum-meter, and they show that moment instead of the reader's."},
    {"why": [
     ["Never a copy", "A new need on another site is a new option here, never a second copy of the gadget there, so they all stay the same."]

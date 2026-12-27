@@ -53,32 +53,7 @@
     body.scrollTop = 0;
     about.showModal();
   }
-  document.addEventListener('click', function (e) {
-    if (e.target === about || e.target.classList.contains('map-city')) e.target.close();   // beside the dialog
-    var city = e.target.closest('.map-card__body [data-sub-open]');
-    if (city) openCity(city.dataset.subOpen);
-  });
-
-  // ---- a city's own map: the layer map, brought when it is first asked for
-  var bringing;
-  function openCity(id) {
-    var dialog = document.querySelector('.map-city[data-city="' + id + '"]');
-    if (about.open) about.close();
-    dialog.showModal();
-    bringing = bringing || Promise.all([['link', 'href', '/css/layer-map.css'], ['script', 'src', '/js/layer-map.js']].map(function (it) {
-      return new Promise(function (done, failed) {
-        var el = document.createElement(it[0]);
-        if (it[0] === 'link') el.rel = 'stylesheet';
-        el.onload = done; el.onerror = failed;
-        el[it[1]] = (root.dataset.base || '') + it[2];
-        document.head.appendChild(el);
-      });
-    }));
-    return bringing.then(function () {
-      var map = dialog.querySelector('[data-layer-map]');
-      window.LayerMap.setup(map).fit();
-    }, function () { bringing = null; });
-  }
+  about.addEventListener('click', function (e) { if (e.target === about) about.close(); });   // a press beside it
 
   // ---- the map and the planner
   function options(host) {
