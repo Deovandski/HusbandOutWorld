@@ -1,0 +1,92 @@
+/* The Interactive World Map page (/lore/map/): the room for Vraki Atlas's map and trip planner, and the cards under them.
+   Markup: tools/map_page.py. Script: site/js/world-map.js. The map and the planner bring their own styles and only take
+   the colours from here. The layer-map__ names in the cards are older than this file: the words of the translations have
+   them in their HTML, so they stay. They start with the lists or the dialog here, so that layer-map.css, which a city's own map brings,
+   doesn't change them. */
+/* On the page and not on the map's own element: there the map has an --accent and a --sans of its own, made from these. */
+main { --vraki-map-paper: var(--card); --vraki-map-ink: var(--ink); --vraki-map-rule: var(--line);
+  --vraki-map-accent: var(--accent); --vraki-map-on-accent: var(--bg); --vraki-map-font: var(--sans); }
+.map-travel { display: block; margin: 0 0 1rem; }
+.map-world { max-height: 85vh; scroll-margin-top: 4.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg2); }
+.map-world__wait { padding: 1rem; font-family: var(--sans); }
+.map-note, .map-lists ~ .layer-map__scale, .map-list__note, :is(.map-lists, .map-about) .layer-map__caption { margin: .6rem 0 0; font: .85rem/1.5 var(--sans); color: var(--ink2); }
+
+.map-all { margin: 1.6rem 0 .6rem; font-size: 1.2rem; }
+.map-lists { display: grid; gap: .5rem; font-family: var(--sans); }
+.map-list { border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+.map-list > summary { padding: .7rem .9rem; font-weight: 700; cursor: pointer; }
+.map-list[open] { padding-bottom: .7rem; }
+.map-list > :not(summary) { margin-inline: .9rem; }
+.map-list__note { margin-bottom: .6rem; }
+:is(.map-lists, .map-about) .layer-map__count { font-weight: 400; color: var(--ink2); }
+.map-card { scroll-margin-top: 5rem; border-top: 1px solid var(--line); }
+.map-card > summary { min-height: 2.5rem; padding: .5rem .2rem; cursor: pointer; }
+.map-card[open] > summary { font-weight: 700; }
+.map-card[open] { padding-bottom: 1rem; }
+.map-card__show { min-height: 2.5rem; margin: 0 0 .7rem; padding: .35rem .9rem; border: 1px solid var(--accent); border-radius: 999px;
+  background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.map-card__show:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+
+/* what a card says, on the page and in the dialog */
+.map-card__body { max-width: 34rem; font-family: var(--sans); font-size: .95rem; }
+.map-card > .map-card__body > h3 { font-size: 1.05rem; }
+.map-card__body h3 { margin: 0 0 .15rem; font-size: 1.25rem; }
+.map-card__body h4 { margin: .9rem 0 .3rem; font-size: .95rem; }
+.map-card__body ul { margin: 0; padding-inline-start: 1.1rem; }
+.map-card__body li { margin: .15rem 0; }
+:is(.map-lists, .map-about) .layer-map__kind { margin: 0 0 .7rem; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ink2); }
+:is(.map-lists, .map-about) .layer-map__xy { margin-inline-start: .35em; font: 400 .62em/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink2); white-space: nowrap; }
+:is(.map-lists, .map-about) .layer-map__closeup { position: relative; overflow: hidden; margin: 0 0 .8rem; border: 1px solid var(--line); border-radius: .5rem; }
+:is(.map-lists, .map-about) .layer-map__closeup img { position: absolute; display: block; max-width: none; height: auto; margin: 0; border-radius: 0; }
+:is(.map-lists, .map-about) .layer-map__facts { display: grid; gap: .4rem; margin: 0; }
+:is(.map-lists, .map-about) .layer-map__facts div { display: grid; grid-template-columns: 8.5rem 1fr; gap: .5rem; }
+:is(.map-lists, .map-about) .layer-map__facts dt { font-size: .85rem; color: var(--ink2); }
+:is(.map-lists, .map-about) .layer-map__facts dd { margin: 0; }
+.map-card__body .layer-map__pills { display: flex; flex-wrap: wrap; gap: .3rem; margin: 0 0 .7rem; padding: 0; list-style: none; }
+.map-card__body .layer-map__pills li { margin: 0; padding: .1rem .55rem; border: 1px solid var(--line); border-radius: 999px; font-size: .8rem; }
+:is(.map-lists, .map-about) .layer-map__code { color: var(--accent); }
+:is(.map-lists, .map-about) .layer-map__num { display: inline-block; min-width: 2rem; color: var(--ink2); font-variant-numeric: tabular-nums; }
+:is(.map-lists, .map-about) .layer-map__tag { padding: 0 .4rem; border: 1px solid var(--bts); border-radius: 999px; color: var(--bts); font-size: .7rem; white-space: nowrap; }
+:is(.map-lists, .map-about) .layer-map__look, :is(.map-lists, .map-about) .layer-map__none, :is(.map-lists, .map-about) .layer-map__sub-line { color: var(--ink2); }
+:is(.map-lists, .map-about) .layer-map__warn { margin: .9rem 0 .4rem; padding: .45rem .7rem; border: 1px solid var(--bts); border-radius: .4rem; color: var(--bts); font-size: .85rem; }
+:is(.map-lists, .map-about) .layer-map__warn--soft { border-style: dashed; }
+:is(.map-lists, .map-about) .layer-map__more { font-weight: 700; }
+.map-card__body .layer-map__sub-open { min-height: 2.5rem; margin-inline-end: .4rem; padding: .35rem .9rem; border: 0; border-radius: 999px;
+  background: var(--accent); color: var(--bg); font: inherit; font-weight: 700; cursor: pointer; }
+
+/* the danger boxes (#470): low to high, with an X in the box of the level, so that it doesn't need the colours */
+.map-card__body .layer-map__danger-grid { display: grid; gap: .3rem; padding: 0; list-style: none; }
+:is(.map-lists, .map-about) .layer-map__danger-row { display: flex; align-items: center; gap: .6rem; }
+:is(.map-lists, .map-about) .layer-map__danger-type { min-width: 4.5rem; }
+:is(.map-lists, .map-about) .layer-map__danger-boxes { display: inline-flex; gap: .3rem; }
+:is(.map-lists, .map-about) .layer-map__danger-box { position: relative; width: 1.35rem; height: 1.35rem; border: 2px solid var(--line); border-radius: .2rem; opacity: .4; }
+:is(.map-lists, .map-about) .layer-map__danger-box--1 { background: #3fa34d; }
+:is(.map-lists, .map-about) .layer-map__danger-box--2 { background: #f2c43c; }
+:is(.map-lists, .map-about) .layer-map__danger-box--3 { background: #c8231a; }
+:is(.map-lists, .map-about) .layer-map__danger-box.is-picked { opacity: 1; border-color: var(--ink); }
+:is(.map-lists, .map-about) .layer-map__danger-box.is-picked::after { content: "\2715"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font: 700 .95rem/1 var(--sans); color: #fff; text-shadow: 0 0 2px #000, 0 0 1px #000; }
+:is(.map-lists, .map-about) .layer-map__danger-box--2.is-picked::after { color: #1c2330; text-shadow: 0 0 2px #fff; }
+:is(.map-lists, .map-about) .layer-map__danger-word { display: none; }
+:is(.map-lists, .map-about) .layer-map__danger-word.is-picked { display: inline; position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+:is(.map-lists, .map-about) .layer-map__key { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: .5rem 0 0; padding: 0; list-style: none; font-size: .85rem; }
+:is(.map-lists, .map-about) .layer-map__swatch { display: inline-block; width: .85rem; height: .85rem; margin-inline-end: .35rem; border: 1px solid #111; border-radius: 2px; background: var(--band); vertical-align: -.1rem; }
+
+/* the dialogs: a card's, and a city's own map */
+.map-about, .map-city { padding: 1.1rem 1.2rem 1.2rem; border: 1px solid var(--line); border-radius: .8rem; background: var(--card); color: var(--ink);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .35); }
+.map-about { width: min(34rem, calc(100vw - 2rem)); max-height: min(80vh, 40rem); }
+.map-city { width: min(76rem, calc(100vw - 1rem)); max-width: none; max-height: calc(100vh - 1rem); padding: .8rem 1rem 1rem; }
+.map-about::backdrop, .map-city::backdrop { background: rgba(0, 0, 0, .5); }
+.map-about form { float: inline-end; margin-block: -.4rem 0; margin-inline: .5rem -.5rem; }
+.map-close { width: 2.5rem; height: 2.5rem; border: 0; border-radius: 50%; background: transparent; color: inherit; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.map-close:hover { background: color-mix(in srgb, var(--ink) 10%, transparent); }
+.map-city__head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin: 0 0 .5rem; }
+.map-city__head h2 { margin: 0; font-size: 1.2rem; }
+
+@media (max-width: 640px) {
+  .map-world { aspect-ratio: 4 / 5; }
+  :is(.map-lists, .map-about) .layer-map__facts div { grid-template-columns: 1fr; gap: 0; }
+  .map-city { width: calc(100vw - .5rem); padding: .6rem .6rem .8rem; }
+}
