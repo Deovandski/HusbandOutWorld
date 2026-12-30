@@ -241,9 +241,9 @@ The positions are in the map's 4000 x 2000 pixels (`content/world-map.json`). A 
 | 21 | Third Corner Hostel | 2324 | 1694 | The triangle's top corner |
 | 22 | Same Hour Inn | 2322 | 1732 | The middle |
 | 23 | Storm-Proof Hotel | 2292 | 1732 | The sea side |
-| 24 | Damp Blanket Hostel | 3074 | 1384 | Endlessfog Embassy |
-| 25 | Lonllow Breadcake Inn | 3106 | 1402 | The Lonllow bunch |
-| 26 | Fogged Window Hotel | 3102 | 1378 | House of Bruntos |
+| 24 | Damp Blanket Hostel | 3074 | 1392 | Endlessfog Embassy |
+| 25 | Lonllow Breadcake Inn | 3105 | 1414 | The Lonllow bunch |
+| 26 | Fogged Window Hotel | 3097 | 1387 | House of Bruntos |
 | 27 | Half-Cruro Guest Hut | 3029 | 495 | Tribe #9's hut; moved from 2968, 548 (Travel, T20) |
 | 28 | Swamp Pearl Hut | 2982 | 590 | The lower hut |
 | 29 | Burnt Barn Too Inn | 2764 | 852 | Below the ruin |
@@ -289,6 +289,8 @@ The Biggest Catch and Cloud Maker Camp were moved on 2026-12-17 (the first was 1
 
 **Approval notes**
 - The positions are the AI's, for him to confirm or move on the World Map page (its X/Y picker gives the line to paste). Two are guesses the lore does not settle: Mud Hole Hostel (the Great Cluster is not on the map) and Fish Gut Hostel (Fish Gut Triage is not on the map yet, issue #218).
+- Three of them moved on 2026-12-30: Damp Blanket Hostel, Lonllow Breadcake Inn and Fogged Window Hotel stood in the water, so the AI moved them to the shore (vraki-atlas#95). They were at (3074, 1384), (3106, 1402) and (3102, 1378). Asked whether to update their X and Y here too, he answered:
+  > Yes for updating x/y
 
 **Applied**
 - `content/world-map.json` › `places`: 64 new points.
