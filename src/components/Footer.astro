@@ -1,0 +1,14 @@
+---
+/* The foot of every page: credits, licenses, and the copies for AI tools. */
+import type { PageData } from "../lib/handed-over";
+import { CFG } from "../lib/site";
+interface Props { page: PageData }
+const { page } = Astro.props;
+---
+<footer class="footer keep-latin">
+  <p>© {CFG.author}. Art by {CFG.artists.join(" and ")}. <em>A Husband Out of This World</em> and #HusbandOutWorld are trademarks of {CFG.author}. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
+  Vraki typeface © 2024 Deovandski Skibinski Junior, https://husbandoutworld.com/ (<a href="/fonts/VRAKI-FONT-LICENSE.md">font license</a>).</p>
+  <p>Monetized videos and posts about the series are welcome; other commercial use needs approval: <a href="https://www.linkedin.com/in/deovandski/">LinkedIn</a> or <a href="mailto:Deovandski@outlook.com">Deovandski@outlook.com</a>. <a href={`${CFG.repo_url}/blob/main/LICENSE.md#permissions-beyond-the-license`}>Permissions</a></p>
+  <p><span>This site was built with AI assistance from the author's originals.</span> <a href="/about/ai-disclosure/">AI disclosure</a> · <a href="/tech-specs/">Tech Specs</a> · <a href={CFG.repo_url}>GitHub</a> · <a href="/llms.txt">llms.txt</a> · <a href={`${page.listed ? page.url : "/"}index.md`}>This page as Markdown</a></p>
+  <p class="ai-files">Full text for AI tools: <a href="/llms-full.txt">llms-full.txt</a> · <a href="/llms-full-bts.txt">llms-full-bts.txt</a> (spoilers)</p>
+</footer>

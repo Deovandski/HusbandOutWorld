@@ -1,0 +1,14 @@
+---
+/* Every page of the website, in English. tools/build.py makes the other languages from these. */
+import Page from "../layouts/Page.astro";
+import { PAGES, type PageData } from "../lib/handed-over";
+
+export function getStaticPaths() {
+  return PAGES.filter((p) => p.url !== "/404.html").map((page) => ({
+    params: { path: page.url.replace(/^\/|\/$/g, "") || undefined },
+    props: { page }
+  }));
+}
+interface Props { page: PageData }
+---
+<Page page={Astro.props.page} />

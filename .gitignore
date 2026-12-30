@@ -35,5 +35,6 @@ __pycache__/
 
 # Node tooling
 node_modules/
-package-lock.json
+.astro/
+.pages/
 .i18n-cache/

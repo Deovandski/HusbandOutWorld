@@ -1,0 +1,11 @@
+---
+/* Asked before Behind The Scenes goes on (site/js/app.js). data-ask="room" is The Writers' Room's own question. */
+---
+<dialog id="spoiler-dialog" class="keep-latin">
+  <form method="dialog">
+    <h2>Ready for spoilers?</h2>
+    <p>Behind The Scenes shows everything: the author's full notes, secrets, and story notes for arcs that haven't been released.</p>
+    <p data-ask="room" hidden>The Writers' Room is part of Behind The Scenes. Do you want to switch to Behind The Scenes?</p>
+    <div class="dialog-actions"><button value="cancel" class="btn">Keep it Public</button><button value="ok" class="btn primary" data-ask="mode">Show me everything</button><button value="ok" class="btn primary" data-ask="room" hidden>Yes, take me there</button></div>
+  </form>
+</dialog>

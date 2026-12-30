@@ -1,0 +1,25 @@
+---
+/* Reusable component: the site's main menu (script site/js/nav-menu.js, styles site/css/nav-menu.css), #155.
+   A row of links while they fit; when they don't, one button with the current page's name and a ▾ that drops down every
+   link. The script measures the menu, so there's no fixed breakpoint (#165); without JavaScript, 640px and narrower get
+   the drop-down. The drop-down is a <details>, so it works without JavaScript. Ported from Deovandski/Deovandski
+   (NavMenu.astro), the header standard of Deovandski-repo-template#23; same class names as vraki-windows' copy.
+
+     <NavMenu items={[{ label: "Novel", href: "/novel/" }, { label: "Blog", href: "/blog/" }]} url="/blog/2014-05-01/" />
+
+   items: { label, href }, and asksBts for a link that asks before it switches to Behind The Scenes (site/js/app.js).
+          The link whose href starts the page's address is the current page (aria-current="page", and its label is the
+          phone button's text).
+   url:   the page's own address, without the base path or language folder.
+   label: the menu's name for screen readers. menu: the button's text when no link is current (the home page).
+   Every word is in this markup, so the translations cover it. */
+import type { NavItem } from "../lib/site";
+interface Props { items: NavItem[]; url: string; label?: string; menu?: string; class?: string }
+const { items, url, label = "Main", menu = "Menu", class: cls } = Astro.props;
+// the longest link that starts the page's address wins, so /lore/map/ is its own page and not "World Lore" (#171)
+const here = items.filter((i) => i.href !== "/" && url.startsWith(i.href)).sort((a, b) => b.href.length - a.href.length)[0]
+  ?? items.find((i) => i.href === url);
+// the row and the drop-down are the same links
+const links = items.map((i) => ({ ...i, own: { ...(i.asksBts && { "data-ask-bts": "" }), ...(i.href === here?.href && { "aria-current": "page" as const }) } }));
+---
+<nav class={["navmenu", cls].filter(Boolean).join(" ")} aria-label={label} data-navmenu><ul class="navmenu__row">{links.map((i) => <li><a href={i.href} {...i.own}>{i.label}</a></li>)}</ul><details class="navmenu__drop"><summary><span class="navmenu__here">{here?.label ?? menu}</span><span class="navmenu__caret" aria-hidden="true">▾</span></summary><ul class="navmenu__list">{links.map((i) => <li><a href={i.href} {...i.own}>{i.label}</a></li>)}</ul></details></nav>

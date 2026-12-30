@@ -1,0 +1,6 @@
+---
+/* Reusable component: the photo viewer every picture opens in (script site/js/photo-viewer.js, styles
+   site/css/photo-viewer.css). One per page, in the layout. Its words ("Enlarge", Close, Previous/Next photo) are in this
+   markup, so the translations cover them. */
+---
+<dialog id="photo-viewer" class="photo-viewer keep-latin" aria-label="Photo"><span class="pv-enlarge" hidden>Enlarge</span><button type="button" class="pv-close" aria-label="Close">×</button><button type="button" class="pv-prev" aria-label="Previous photo" hidden>‹</button><figure class="pv-fig"><img alt=""><figcaption class="pv-cap"><span class="pv-text"></span><time class="pv-date" hidden></time></figcaption></figure><button type="button" class="pv-next" aria-label="Next photo" hidden>›</button></dialog>

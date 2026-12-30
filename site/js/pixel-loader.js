@@ -1,14 +1,12 @@
 // Pixel loader (reusable component): a full-screen "one moment" cover shown while a page finishes loading, so
 // visitors never see the half-laid-out page (#149). A picture (here the Forway emblem, turning) or a pixel-art sprite
-// stands under a speech bubble. It lifts once
-// the page's scripts have run and its fonts are in (at most 1.5 s of waiting for fonts, never more than 8 s in all),
+// stands under a speech bubble. It lifts once the page's scripts have run and its fonts are in (at most 1.5 s of waiting for fonts, never more than 8 s in all),
 // and at once when you come back with the Back button. Without JavaScript it never shows.
 // Ported from Deovandski/Deovandski (src/components/reusable/PixelLoader.astro, #337): same timing and look. A sprite
-// is drawn into pixels by pixel_loader_html() in tools/build.py when the site builds (no image file); a picture is an
+// is an <svg class="pixel-loader__sprite"> (pixel_sprite_svg() in tools/build.py draws one); a picture is an
 // <img class="pixel-loader__logo"> (add is-spinning to turn it).
 //
-// Usage: pixel_loader_html(text, label, image=… , spin=True) or pixel_loader_html(text, label, shapes=…) in
-// tools/build.py writes, first thing in <body>,
+// Usage: src/components/PixelLoader.astro writes, first thing in <body>,
 //   <div class="pixel-loader" role="status" aria-label="Loading" data-pixel-loader>
 //     <div class="pixel-loader__stage"><p class="pixel-loader__bubble"><span>Please wait a tiny timehunk</span>…dots…</p>
 //       <img class="pixel-loader__logo is-spinning" src="/media/forway-emblem.png" alt="">   (or <svg class="pixel-loader__sprite">…</svg>)

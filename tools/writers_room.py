@@ -10,7 +10,7 @@ files for AI readers do get the page (its Markdown twin, llms-full-bts.txt), eve
 The graph (tools/line_chart.py) shows the measured backups in "count" › "rows", which never change, and one more row that
 count() reads from Legacy at every build, so the page never goes stale.
 
-The header's link is in tools/build.py (NAV): it shows in Public too, in the Behind The Scenes colour, and asks before it
+The header's link is in src/lib/site.ts (NAV): it shows in Public too, in the Behind The Scenes colour, and asks before it
 switches (site/js/app.js, #spoiler-dialog).
 
 Called from tools/build.py: writers_room.build(builder, build_module).

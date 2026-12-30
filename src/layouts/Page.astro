@@ -1,0 +1,59 @@
+---
+/* The page around the content: everything before, beside and after it, the same on every page. */
+import Footer from "../components/Footer.astro";
+import Head from "../components/Head.astro";
+import PhotoViewer from "../components/PhotoViewer.astro";
+import PixelLoader from "../components/PixelLoader.astro";
+import SettingsDialog from "../components/SettingsDialog.astro";
+import SpoilerDialog from "../components/SpoilerDialog.astro";
+import Toc from "../components/Toc.astro";
+import TopBar from "../components/TopBar.astro";
+import { SITE, type PageData } from "../lib/handed-over";
+import { CFG, asset } from "../lib/site";
+
+interface Props { page: PageData }
+const { page } = Astro.props;
+
+const btsOnly = page.toc.length > 0 && page.toc.every((t) => t.layer === "bts");
+const mainClass = [page.toc.length && "has-toc", btsOnly && "toc-bts-only"].filter(Boolean).join(" ");
+// "Vol 1 · Chapter I" is "Vol 1" on the way to the page before or after it
+const short = (title: string) => title.split(" · ")[0];
+const scripts = [
+  "/js/app.js", "/js/photo-viewer.js", "/js/install-app.js", "/js/share-page.js", "/js/nav-menu.js",
+  ...(SITE.timeKeeper ? ["/js/time-keeper.js"] : []),
+  ...(SITE.castleMood ? ["/js/castle-mood.js"] : []),
+  ...page.js
+];
+---
+<!doctype html>
+<html lang="en" data-mode="public" data-theme="dark" data-base={SITE.base} data-layout={page.layout || undefined}>
+<Head page={page} />
+<body class={page.bodyClass || undefined}>
+<PixelLoader text={CFG.loader.text} label={CFG.loader.label} image={CFG.loader.image} spin={CFG.loader.spin} />
+<a class="skip" href="#main">Skip to content</a>
+<TopBar url={page.url} />
+<div class="mode-banner layer bts keep-latin">Behind The Scenes is on: pages include the author's full notes and spoilers.</div>
+<main id="main" class={mainClass}>
+  {page.toc.length > 0 && <Toc items={page.toc} btsOnly={btsOnly} />}
+  <article class="content">
+    {page.section === "World Lore" && page.url !== "/lore/" && (
+      <header class="page-head"><p class="vraki-overline" aria-hidden="true" translate="no">{page.title}</p><h1>{page.title}</h1></header>
+    )}
+    <Fragment set:html={page.html} />
+    {(page.prev || page.next) && (
+      <nav class="pager">{page.prev ? <a class="prev" href={page.prev.url}>← {short(page.prev.title)}</a> : <span></span>}{page.next ? <a class="next" href={page.next.url}>{short(page.next.title)} →</a> : <span></span>}</nav>
+    )}
+    {page.sources.length > 0 && (
+      <p class="page-sources"><span>Built from:</span> {page.sources.map((s, i) => <>{i > 0 && ", "}<a href={s.href} translate="no">{s.path}</a></>)}</p>
+    )}
+  </article>
+</main>
+<Footer page={page} />
+<SpoilerDialog />
+<SettingsDialog />
+<PhotoViewer />
+<Fragment set:html={SITE.timeKeeper} />
+<Fragment set:html={SITE.castleMood} />
+{scripts.map((src) => <script is:inline src={asset(src)} defer></script>)}
+</body>
+</html>

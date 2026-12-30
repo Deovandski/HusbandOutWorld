@@ -19,6 +19,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r tools/requirements.txt
+      # Astro draws the pages that tools/build.py makes (src/).
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: The pages' code (types)
+        run: npm run check
       # Art programs' source files are never committed: they live on Deo's home server (#156).
       - name: No art source files
         run: python tools/art_sources.py check-repo
