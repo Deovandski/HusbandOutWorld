@@ -1,0 +1,14 @@
+---
+/* /search/. site/js/app.js looks things up and writes what it finds; its words are here so the translations reach them. */
+const WORDS = {
+  none: "No matches.",
+  nonePublic: "No matches in Public pages.",
+  bts: "Behind the Scenes",
+  failed: "The search couldn't load. Check your connection and type again."
+};
+---
+<h1>Search</h1>
+<input id="search-page-input" class="filter" type="search" placeholder="Search the novel and the lore…" aria-label="Search">
+<p class="muted layer public-only">Searching Public pages. Switch to Behind The Scenes to search the full notes too.</p>
+<ol id="search-results" class="search-results"></ol>
+<div class="search-words" hidden>{Object.entries(WORDS).map(([k, v]) => <span data-k={k}>{v}</span>)}</div>

@@ -1,0 +1,23 @@
+---
+/* An episode of the webcomic: one long strip, as on Webtoons (site/js/webcomic.js, site/css/webcomic.css). */
+import EpisodeCard from "../components/EpisodeCard.astro";
+import SupportNote from "../components/SupportNote.astro";
+import type { EpisodeData } from "../lib/views";
+type Props = EpisodeData;
+const { slug, n, title, short, width, pictures, prev, next, webtoon, pages } = Astro.props;
+---
+<nav class="wc-bar keep-latin" aria-label="Episode"><a class="wc-list" href="/webcomic/" aria-label="All episodes" title="All episodes"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a><span class="wc-title"><span class="wc-ep">Ep. {n}</span> {short}</span>{prev ? <a class="wc-prev" href={prev} rel="prev" aria-label="Previous episode" title="Previous episode (←)">‹</a> : <span class="wc-prev off" aria-hidden="true">‹</span>}{next ? <a class="wc-next" href={next.url} rel="next" aria-label="Next episode" title="Next episode (→)">›</a> : <span class="wc-next off" aria-hidden="true">›</span>}<span class="wc-progress" aria-hidden="true"><span></span></span></nav>
+<h1 class="sr-only">{title}</h1>
+<div class="wc-strip" data-episode={slug} data-next={next?.url ?? ""} data-prev={prev}>{pictures.map((p, i) => <img id={`s-${i + 1}`} src={p.src} width={width} height={p.height} alt={i ? "" : `${title}, part 1 of ${pictures.length}`} fetchpriority={i < 2 ? "high" : undefined} loading={i < 2 ? undefined : "lazy"} decoding="async">)}</div>
+<section class="wc-end keep-latin">
+  {next ? (
+    <p class="wc-end-label">Next episode</p>
+    <EpisodeCard episode={next} />
+  ) : (
+    <p class="wc-end-label">You're all caught up!</p>
+    <p>More episodes are on their way.{webtoon && <> Follow the series on <a href={webtoon} rel="noopener">Webtoons</a> to hear first.</>}</p>
+    <p>Want to know what happens next? <a href="/novel/vol-1/">The light novel</a> tells the whole of Arc #1.</p>
+  )}
+  <p class="wc-end-links"><a href="/webcomic/">All episodes</a>{webtoon && <> · <a href={webtoon} rel="noopener">Like it on Webtoons</a></>} · <a href={pages}>Original pages</a></p>
+  <SupportNote />
+</section>

@@ -1,0 +1,30 @@
+---
+/* /white-papers/: the list of papers, with the chapters of the one that is here. Its words are content/white-papers.json. */
+import type { PapersData } from "../lib/views";
+type Props = PapersData;
+const { title, intro, credit, disclosure, terms, papers } = Astro.props;
+---
+<div class="papers">
+  <h1>{title}</h1>
+  <p class="paper__about">{intro}</p>
+  <p>{credit} <a href="/about/ai-disclosure/">{disclosure}</a></p>
+  <dl class="papers__terms">{terms.map(([term, means]) => <div><dt>{term}</dt><dd>{means}</dd></div>)}</dl>
+  {papers.map((p) => (
+    <section class="papers__one" id={p.id}>
+      <h2>{p.title}</h2>
+      <p>{p.about}</p>
+      {p.note && <p class="papers__note">{p.note}</p>}
+      {p.chapters.length > 0 && (
+        <ol class="papers__list">
+          {p.chapters.map((c) => (
+            <li>
+              <b class="papers__n" translate="no" aria-hidden="true">{c.n}</b>
+              <div><h3><a href={c.url}>{c.title}</a></h3><p>{c.desc}</p><p class="papers__status">{c.status}</p></div>
+            </li>
+          ))}
+        </ol>
+      )}
+      <p class="papers__links"><a class="btn" href={p.url} rel="noopener">{p.button}</a></p>
+    </section>
+  ))}
+</div>

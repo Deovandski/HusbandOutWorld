@@ -29,7 +29,7 @@
    ]}},
    {"sheet": [
     ["Sources", "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)"],
-    ["Build", "<code translate=\"no\">tools/build.py</code>, in Python, reads the originals and makes each page's content. <a href=\"https://astro.build\">Astro</a>, in <code translate=\"no\">src/</code>, draws the page around it"],
+    ["Build", "<code translate=\"no\">tools/build.py</code>, in Python, reads the originals and works out what each page shows. <a href=\"https://astro.build\">Astro</a>, in <code translate=\"no\">src/</code>, draws the pages"],
     ["Output", "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/"],
     ["Host", "GitHub Pages, with no database and no code running on a server"]
    ]},

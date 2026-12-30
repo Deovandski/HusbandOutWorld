@@ -1024,6 +1024,7 @@ class Page:
     def __init__(self, url, title, section, layer='public', desc=''):
         self.url, self.title, self.section, self.layer, self.desc = url, title, section, layer, desc
         self.html = ''          # main content html
+        self.view = None        # or (kind, what it shows), when Astro draws the content too: src/views/, src/lib/views.ts
         self.md_public = ''     # markdown twin, public part
         self.md_bts = ''        # markdown twin, behind the scenes part
         self.toc = []           # (anchor, title, layer)
@@ -1712,49 +1713,35 @@ class Builder:
         idx = Page('/novel/', 'The Light Novel', 'Light Novel')
         series = series_info()
         idx.sources.append(rel(os.path.join(PUB, SERIES_PAGE)))
-        parts = ['<h1>The Light Novel</h1>', lede_html(), amazon_note()]
         mdi = [lede_text()]
         arc = series.get('arc')
+        arc_view, rows, upcoming = None, [], []
         if arc:
             # (the blog's strip of four covers is cut up and shown on each volume below instead)
             arc_title = re.sub(r'\s+', ' ', arc['title'])
-            parts.append(f'<section class="arc-head"><h2>{esc(arc_title)}</h2>'
-                         f'{self.r.render(arc["blurb"], base=PUB)}</section>')
+            arc_view = {'title': arc_title, 'blurbHtml': self.r.render(arc['blurb'], base=PUB)}
             mdi.append(f'## {arc_title}\n\n{arc["blurb"]}')
-        parts.append('<div class="vol-list">')
         for v, vurl, cover, toc in vols_html:
             info = series['vols'].get(norm(v['title']), {})
             nch = sum(1 for _, t, _ in toc if t.lower().startswith('chapter'))
-            img = (f'<img src="{cover["thumb"]}" alt="{esc(ALT.get(cover["src"], {}).get("alt") or "Cover of " + v["title"])}" loading="lazy"'
-                   f'{" width=" + chr(34) + str(cover["w"]) + chr(34) + " height=" + chr(34) + str(cover["h"]) + chr(34) if cover.get("w") else ""}>') if cover else ''
-            parts.append(f'<article class="vol-row" id="{v["slug"]}"><a class="vol-cover" href="{vurl}" tabindex="-1" aria-hidden="true">{img}</a><div class="vol-info">'
-                         f'<h2 class="vol-title"><a href="{vurl}">{esc(v["title"])}</a></h2>'
-                         + (self.r.render(info['blurb'], base=PUB) if info.get('blurb') else '')
-                         + f'<p class="vol-meta">{nch} chapters' + (f' · {esc(info["size"])}' if info.get('size') else '') + '</p>'
-                         + '</div>'  # the actions are the card's own second row, under the cover and the text
-                         + f'<div class="vol-actions{" action-panel" if info.get("stores") else ""}"><a class="btn primary" href="{vurl}">Read {esc(v["title"].split(" - ")[0])}</a>'
-                         + (store_links_html(info['stores']) if info.get('stores') else '')
-                         + '</div></article>')
+            rows.append({'id': v['slug'], 'url': vurl, 'title': v['title'], 'chapters': nch, 'size': info.get('size') or '',
+                         'blurbHtml': self.r.render(info['blurb'], base=PUB) if info.get('blurb') else '',
+                         'cover': {'src': cover['thumb'], 'alt': ALT.get(cover['src'], {}).get('alt') or 'Cover of ' + v['title'],
+                                   'width': cover.get('w'), 'height': cover.get('h')} if cover else None,
+                         'storesHtml': store_links_html(info['stores']) if info.get('stores') else ''})
             mdi.append(f'### [{v["title"]}]({vurl}index.md)\n\n{info.get("blurb", "")}\n\n{nch} chapters' + (f', {info["size"]}' if info.get('size') else ''))
         for u in CFG.get('upcoming_volumes', []):
             # announced but not written yet: no link (the status is the author's own line from the blog)
             info = series['vols'].get(norm(u['title']), {})
             uc = self.covers().get(u.get('slug', ''))
             uurl = upcoming_urls[u['slug']]
-            ucover = (f'<a class="vol-cover" href="{uurl}" tabindex="-1" aria-hidden="true"><img src="{uc["thumb"]}" alt="" loading="lazy"></a>' if uc else
-                      f'<a class="vol-cover placeholder" href="{uurl}" tabindex="-1" aria-hidden="true"><span>{esc(u["title"].split(" - ")[0])}</span></a>')
-            parts.append(f'<article class="vol-row upcoming" id="{u["slug"]}">{ucover}<div class="vol-info">'
-                         f'<span class="wip-badge">Work in progress</span><h2 class="vol-title"><a href="{uurl}">{esc(u["title"])}</a></h2>'
-                         + (self.r.render(info['blurb'], base=PUB) if info.get('blurb') else '')
-                         + f'<p class="vol-meta">{sum(1 for c in u.get("chapters", []) if c.lower().startswith("chapter")) or "?"} chapters planned · {esc(u["status"])}</p>'
-                         + '</div>'
-                         + f'<div class="vol-actions"><a class="btn" href="{uurl}">See {esc(u["title"].split(" - ")[0])}</a></div></article>')
+            upcoming.append({'id': u['slug'], 'url': uurl, 'title': u['title'], 'status': u['status'], 'cover': uc['thumb'] if uc else '',
+                             'chapters': sum(1 for c in u.get('chapters', []) if c.lower().startswith('chapter')),
+                             'blurbHtml': self.r.render(info['blurb'], base=PUB) if info.get('blurb') else ''})
             mdi.append(f'### {u["title"]} (work in progress: {u["status"]})\n\n{info.get("blurb", "")}')
-        parts.append('</div>')
         idx.toc_extra_md = '\n\n' + '\n\n'.join(mdi)
-        parts.append('<h2 class="layer bts">Story notes</h2><ul class="layer bts">' + ''.join(f'<li><a href="{u}">{esc(n["title"])}</a></li>' for n, u in notes) + '</ul>')
-        parts.append('<p class="layer public-only more-bts">The author\'s notes for Arcs #2 to #5, and each volume\'s story chronology, are in <button class="linklike" data-go-bts>Behind The Scenes</button>.</p>')
-        idx.html = '\n'.join(parts)
+        idx.view = ('novel', {'ledeHtml': lede_html(), 'arc': arc_view, 'volumes': rows, 'upcoming': upcoming,
+                              'notes': [{'url': u, 'title': n['title']} for n, u in notes]})
         idx.md_public = '# The Light Novel\n' + idx.toc_extra_md
         idx.md_bts = '\n'.join(f'- [{n["title"]}]({u}index.md)' for n, u in notes) + idx.md_bts
         idx.desc = 'Read the #HusbandOutWorld light novel, Arc #1 Dubious Contract, free online.'
@@ -1813,32 +1800,27 @@ class Builder:
     # ---- lore index
     def build_lore_index(self, topic_pages):
         p = Page('/lore/', 'World Lore', 'World Lore')
-        parts = ['<h1>World Lore</h1>',
-                 '<p class="lede">The world of Vraki: its kingdoms, peoples, soul energy science, beasts and plants. '
-                 'Public mode shows what the old blog showed. Behind The Scenes adds the author\'s full notes.</p>']
+        picture, groups = None, []
         md = ['# World Lore\n']
         world = self.media.file(os.path.join(BTS, 'Illustrations', 'World Map', 'World Map (Final).png'))
         if world:
             alt = ALT.get(world['src'], {}).get('alt') or default_alt(world['src'])
-            parts.append(f'<figure class="world-map"><a class="img-link" href="{world["url"]}" data-full="{world["url"]}">'
-                         f'<img src="{world["url"]}" alt="{esc(alt)}" loading="lazy"></a></figure>')
+            picture = {'src': world['url'], 'alt': alt}
             md.append(f'![{alt}]({world["url"]})\n')
         if getattr(self, 'world_map', None):
-            parts.append('<p class="world-map-open"><a href="/lore/map/">Open the Interactive World Map</a>: every road, place and water, in layers you can switch.</p>')
             md.append('[Open the Interactive World Map](/lore/map/index.md): every road, place and water, in layers.\n')
         for g in CFG['lore_groups']:
-            parts.append(f'<h2>{esc(g["title"])}</h2><div class="topic-grid">')
+            topics = []
             md.append(f'## {g["title"]}\n')
             # A to Z by the title readers see, whatever order content/site.json lists them in (author's rule, see CLAUDE.md)
             for slug in sorted(g['topics'], key=lambda sl: alpha_key(topic_pages[sl].title)):
                 tp = topic_pages[slug]
                 pub = any(l != 'bts' for _, _, l, k in tp.toc if k == 'entry')
                 cls = 'both' if pub or tp.md_public.strip() else 'bts'
-                parts.append(f'<a class="topic-card layer {cls}" href="{tp.url}"><span>{esc(tp.title)}</span>'
-                             f'<span class="muted">{esc(tp.card)}</span></a>')
+                topics.append({'url': tp.url, 'title': tp.title, 'card': tp.card, 'layer': cls})
                 md.append(f'- [{tp.title}]({tp.url}index.md)')
-            parts.append('</div>')
-        p.html = '\n'.join(parts)
+            groups.append({'title': g['title'], 'topics': topics})
+        p.view = ('lore', {'picture': picture, 'map': bool(getattr(self, 'world_map', None)), 'groups': groups})
         p.md_public = '\n'.join(md)
         p.desc = 'The World Lore of the #HusbandOutWorld series: kingdoms, races, soul energy, beasts, fauna and flora.'
         self.add(p)
@@ -1935,60 +1917,18 @@ class Builder:
         # the webcomic's episodes so far (tools/webcomic.py reads the same folder when it builds the reader)
         import webcomic
         eps = webcomic.discover(os.path.join(BTS, CFG.get('webcomic', {}).get('source', 'Webcomic')))
-        webcomic_card = ''
+        comic = None
         if eps:
             chs = sorted({e['chapter'] for e in eps if e['kind'] == 'chapter'})
-            parts_ = (['the Prologue'] if any(e['kind'] == 'prologue' for e in eps) else []) + [f'Chapter {webcomic.roman_numeral(c)}' for c in chs]
-            webcomic_card = (f'<a class="home-card" href="/webcomic/"><h2>Webcomic</h2><p>Arc #1 in pictures: {" and ".join(parts_)} so far, '
-                             f'{len(eps)} episodes. Scroll down to read, like on Webtoons.</p></a>')
+            comic = {'parts': (['the Prologue'] if any(e['kind'] == 'prologue' for e in eps) else []) + [f'Chapter {webcomic.roman_numeral(c)}' for c in chs],
+                     'episodes': len(eps)}
         pg = CFG.get('playground')
-        playground_link = (f'<a class="home-link" href="/playground/"><strong>{esc(pg["title"])}</strong><span>{esc(pg["blurb"])}</span></a>'
-                           if pg else '')
-        p.html = f'''
-<section class="hero">
-  <img class="hero-banner" src="{logo['url']}" alt="{esc(ALT.get(logo['src'], {}).get('alt', 'A Husband Out of This World'))}" width="2500" height="1626">
-  <p class="hero-blurb">{esc(blurb)}</p>
-  <div class="hero-actions">
-    <a class="btn primary" href="/novel/vol-1/">Start reading Vol 1</a>
-    <a class="btn" href="/lore/">Explore the World Lore</a>
-  </div>
-  {amazon_note()}
-</section>
-<section class="home-grid">
-  <a class="home-card" href="/novel/"><h2>Novel</h2><p>Arc #1: Vols 1 to {len(CFG["volumes"])}, with every illustration{", and " + CFG["upcoming_volumes"][0]["title"].split(" - ")[0] + " on the way" if CFG.get("upcoming_volumes") else ""}.</p></a>
-  {webcomic_card}
-  <a class="home-card" href="/lore/"><h2>World Lore</h2><p>Kingdoms, races, soul energy, beasts and plants.</p></a>
-  <a class="home-card" href="/gallery/"><h2>Gallery</h2><p>All the art by {" and ".join(CFG["artists"])}.</p></a>
-  <a class="home-card" href="/glossary/"><h2>Glossary</h2><p>Every name A to Z, with the author's pronunciation.</p></a>
-  <a class="home-card" href="/blog/"><h2>Blog</h2><p>The final blog post, and photos from seven years of making the series.</p></a>
-</section>
-<section class="home-about" id="about">
-  <h2>About the series</h2>
-  <div class="home-links">
-    <a class="home-link" href="/about/faq/"><strong>FAQ</strong><span>Readers' questions, answered by the author.</span></a>
-    <a class="home-link" href="/about/afterwords/"><strong>Afterwords</strong><span>The author's notes at the end of each volume.</span></a>
-    {playground_link}
-    <a class="home-link" href="{badge_maker.URL}"><strong>{esc(badge_maker.T["title"])}</strong><span>{esc(badge_maker.T["blurb"])}</span></a>
-    <a class="home-link" href="/about/ai-disclosure/"><strong>AI Disclosure</strong><span>What a human made, what an AI made, and how they fit.</span></a>
-    <a class="home-link ext" href="{CFG["sinoi_url"]}" rel="noopener"><strong>Sinoi the Fisherman</strong><span>An active, touch-first pixel-art fishing game set in the world of #HusbandOutWorld.</span></a>
-    <a class="home-link ext" href="{CFG["dnd_url"]}" rel="noopener"><strong>D&amp;D West March Campaign</strong><span>A West Marches D&amp;D 5e campaign set in the world of #HusbandOutWorld.</span></a>
-    <a class="home-link ext" href="{CFG["vraki_url"]}" rel="noopener"><strong>Vraki Language app</strong><span>The 2017 Windows app the Vraki writing grew from.</span></a>
-    <a class="home-link ext" href="{CFG["soundalike_url"]}" rel="noopener"><strong>Sound-Alike</strong><span>Type something and get it back in Gabiro's, Eiri's or Sinoi's voice.</span></a>
-    <a class="home-link ext" href="{CFG["repo_url"]}" rel="noopener"><strong>GitHub repository</strong><span>Every original: manuscripts, notes, art and spreadsheets.</span></a>
-  </div>
-</section>
-<section class="modes-explainer">
-  <img src="{emblem['thumb']}" alt="Forway city emblem" width="160" height="160">
-  <div>
-    <h2>Public or Behind The Scenes</h2>
-    <p>Everything starts in <strong>Public</strong> mode: the story and the lore as readers first saw them, light on spoilers.
-    Flip the switch at the top to <strong>Behind The Scenes</strong> and every page grows to include the author's full notes:
-    secrets, unreleased arcs and all.</p>
-  </div>
-</section>
-'''
+        p.view = ('home', {'banner': {'src': logo['url'], 'alt': ALT.get(logo['src'], {}).get('alt', 'A Husband Out of This World')},
+                           'blurb': blurb, 'webcomic': comic, 'emblem': emblem['thumb'],
+                           'playground': {'title': pg['title'], 'blurb': pg['blurb']} if pg else None,
+                           'badgeMaker': {'url': badge_maker.URL, 'title': badge_maker.T['title'], 'blurb': badge_maker.T['blurb']}})
         p.md_public = (f'# {CFG["title"]}\n\n{blurb}\n\n'
-                       '- [Novel](/novel/index.md)\n' + ('- [Webcomic](/webcomic/index.md)\n' if webcomic_card else '')
+                       '- [Novel](/novel/index.md)\n' + ('- [Webcomic](/webcomic/index.md)\n' if comic else '')
                        + '- [World Lore](/lore/index.md)\n- [Gallery](/gallery/index.md)\n'
                        '- [Glossary](/glossary/index.md)\n- [Blog](/blog/index.md)\n'
                        '\n## About the series\n\n- [FAQ](/about/faq/index.md)\n- [Afterwords](/about/afterwords/index.md)\n'
@@ -2023,14 +1963,7 @@ class Builder:
 
     def build_search_page(self):
         p = Page('/search/', 'Search', 'Search')
-        p.html = ('<h1>Search</h1><input id="search-page-input" class="filter" type="search" placeholder="Search the novel and the lore…" aria-label="Search">'
-                  '<p class="muted layer public-only">Searching Public pages. Switch to Behind The Scenes to search the full notes too.</p>'
-                  '<ol id="search-results" class="search-results"></ol>'
-                  # what the search writes (site/js/app.js), here so the translations reach it
-                  '<div class="search-words" hidden><span data-k="none">No matches.</span>'
-                  '<span data-k="nonePublic">No matches in Public pages.</span>'
-                  '<span data-k="bts">Behind the Scenes</span>'
-                  '<span data-k="failed">The search couldn\'t load. Check your connection and type again.</span></div>')
+        p.view = ('search', None)   # what is found is written by site/js/app.js
         p.desc = 'Search the #HusbandOutWorld website.'
         self.add(p)
 
@@ -2220,15 +2153,10 @@ class Builder:
     def build_404(self):
         """GitHub Pages answers every missing address with /404.html, however deep, so every link starts at the root.
         Pixel Deo shrugs beside the words (#512, from the template's 404 page). write() also makes /<lang>/404.html,
-        and LOST_SCRIPT swaps that language's words in for an address inside a language (/ja/nope/)."""
+        and the script in src/views/NotFound.astro swaps that language's words in for an address inside a language (/ja/nope/)."""
         p = Page('/404.html', 'Page not found', 'Home')
-        codes = ' '.join(l['code'] for l in i18n.languages(CFG))
-        p.html = (f'<section class="lost" data-lost data-lost-langs="{codes}">'
-                  + pixel_deo.shrug_deo_html('Pixel Deo in his yellow robes and crown hat, shrugging')
-                  + '<div><p class="lost-code" aria-hidden="true" translate="no">404</p><h1>Lost in Endlessfog</h1>'
-                  '<p>That page does not exist.</p>'
-                  '<p class="lost-links"><a class="btn primary" href="/">Take me home</a><a class="btn" href="/search/">Search the site</a></p>'
-                  '</div></section>' + LOST_SCRIPT)
+        p.view = ('not-found', {'languages': [l['code'] for l in i18n.languages(CFG)],
+                                'pictureHtml': pixel_deo.shrug_deo_html('Pixel Deo in his yellow robes and crown hat, shrugging')})
         p.extra_css = ['/css/shrug-deo.css']
         self.add(p)
 
@@ -2249,7 +2177,7 @@ class Builder:
             en = drawn[p.url]
             if p.url == '/404.html' and langs:
                 # #512: the 404 page in each language as /<lang>/404.html. GitHub only ever serves the English one;
-                # its LOST_SCRIPT fetches a copy for its words. Not listed anywhere, so no data-langs or alternates.
+                # its script (src/views/NotFound.astro) fetches a copy for its words. Not listed anywhere, so no data-langs or alternates.
                 inv['pages'][p.url] = {'section': p.section, 'segments': i18n.inventory(en, p.url, p.section)}
                 open(path, 'w', encoding='utf-8').write(with_base(en))
                 for code, meta, store in langs:
@@ -2476,19 +2404,6 @@ TIME_KEEPER_HTML = ''  # set in main() from "time_keeper" in content/site.json (
 CASTLE_MOOD_HTML = ''  # set in main() from "castle_mood" in content/site.json (#464): the mood meter on every page
 TIME_HUNKS = set()  # the half timehunks' names, so the Story Chronology's Time cells can open the Time Keeper
 
-# The 404 page's words in the reader's language (#512, after the template's src/pages/404.astro). For an address inside a
-# language (/ja/nope/), or with a language chosen in Settings, it fetches /<lang>/404.html and puts that copy's words
-# (and links into that language) in place. With no copy, or no script, the English words stay.
-LOST_SCRIPT = (
-    '<script>(function(){var d=document.documentElement.dataset,b=d.base||"",el=document.querySelector("[data-lost]");'
-    'if(d.lang||!el)return;var ok=(el.dataset.lostLangs||"").split(" "),f=location.pathname.slice(b.length).split("/")[1],w="";'
-    'if(ok.indexOf(f)>=0)w=f;else try{w=JSON.parse(localStorage.getItem("hoow")||"{}").lang||""}catch(e){}'
-    'if(!w||ok.indexOf(w)<0)return;fetch(b+"/"+w+"/404.html").then(function(r){return r.ok?r.text():Promise.reject()})'
-    '.then(function(h){var p=new DOMParser().parseFromString(h,"text/html"),n=p.querySelector("[data-lost]");if(!n)return;'
-    'document.title=p.title;n.lang=p.documentElement.lang;n.dir=p.documentElement.dir;'
-    'el.replaceWith(document.importNode(n,true))}).catch(function(){})})()</script>')
-
-
 PAGES_DIR = os.path.join(ROOT, '.pages')   # what Astro gets and gives back; made again at every build
 
 def write_handover(pages):
@@ -2498,9 +2413,10 @@ def write_handover(pages):
     os.makedirs(PAGES_DIR)
     w, h = LINK_PREVIEW_SIZE
     link = lambda q: {'url': q.url, 'title': q.title} if q else None
-    site = {'base': BASE, 'baseUrl': CFG['base_url'], 'timeKeeper': TIME_KEEPER_HTML, 'castleMood': CASTLE_MOOD_HTML,
+    site = {'base': BASE, 'baseUrl': CFG['base_url'], 'supportNoteHtml': amazon_note(), 'timeKeeper': TIME_KEEPER_HTML, 'castleMood': CASTLE_MOOD_HTML,
             'linkPreview': {'src': LINK_PREVIEW, 'width': w, 'height': h} if CFG.get('link_preview') else None}
-    data = [{'url': p.url, 'title': p.title, 'section': p.section, 'desc': p.desc, 'html': p.html,
+    data = [{'url': p.url, 'title': p.title, 'section': p.section, 'desc': p.desc,
+             'content': {'kind': p.view[0], 'data': p.view[1]} if p.view else {'kind': 'html', 'data': p.html},
              'toc': [{'anchor': a, 'title': t, 'layer': layer, 'kind': kind} for a, t, layer, kind in p.toc],
              'prev': link(p.prev), 'next': link(p.next),
              'sources': [{'path': x, 'href': GH_BLOB + quote(x)} for x in p.sources],

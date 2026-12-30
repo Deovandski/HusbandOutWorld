@@ -1,5 +1,6 @@
 ---
 /* The page around the content: everything before, beside and after it, the same on every page. */
+import Content from "../views/Content.astro";
 import Footer from "../components/Footer.astro";
 import Head from "../components/Head.astro";
 import PhotoViewer from "../components/PhotoViewer.astro";
@@ -39,7 +40,7 @@ const scripts = [
     {page.section === "World Lore" && page.url !== "/lore/" && (
       <header class="page-head"><p class="vraki-overline" aria-hidden="true" translate="no">{page.title}</p><h1>{page.title}</h1></header>
     )}
-    <Fragment set:html={page.html} />
+    <Content view={page.content} />
     {(page.prev || page.next) && (
       <nav class="pager">{page.prev ? <a class="prev" href={page.prev.url}>← {short(page.prev.title)}</a> : <span></span>}{page.next ? <a class="next" href={page.next.url}>{short(page.next.title)} →</a> : <span></span>}</nav>
     )}

@@ -1,0 +1,36 @@
+---
+/* /webcomic/: what it is, and every episode. site/js/webcomic.js offers to go on where the reader stopped. */
+import EpisodeCard from "../components/EpisodeCard.astro";
+import type { WebcomicData } from "../lib/views";
+type Props = WebcomicData;
+const { cover, tagline, episodes, webtoon, supporters, pages, blogPage } = Astro.props;
+const WORDS = { continue: "Continue: {title}", restart: "Start from the beginning", read: "Read" };
+---
+<section class="wc-hero">
+  {cover && <img class="wc-cover" src={cover.src} alt={cover.alt} width="500" height="750">}
+  <div class="wc-hero-text">
+    <p class="eyebrow">Webcomic · Arc #1 - Dubious Contract</p>
+    <h1>A Husband Out of This World</h1>
+    <p class="wc-tagline">{tagline}</p>
+    <div class="hero-actions">
+      {episodes[0] ? (
+        <a class="btn primary" href={episodes[0].url} data-wc-start>Start reading</a>
+        <a class="btn" href="#" data-wc-continue hidden>Continue</a>
+        <span class="wc-words" hidden>{Object.entries(WORDS).map(([k, v]) => <span data-k={k}>{v}</span>)}</span>
+      ) : <p class="muted">The first episode is on its way.</p>}
+      {webtoon && <a class="btn" href={webtoon} rel="noopener">Read on Webtoons</a>}
+    </div>
+    <p class="muted wc-howto">Scroll down to read, like on Webtoons. On a phone, tap the comic to hide or show the menus.</p>
+  </div>
+</section>
+{episodes.length > 0 && (
+  <h2>Episodes</h2>
+  <div class="ep-list">{episodes.map((episode) => <EpisodeCard episode={episode} />)}</div>
+)}
+{supporters.length > 0 && (
+  <section class="wc-thanks">
+    <h2>Awesome people supporting the Webcomic!</h2>
+    <ul class="supporters">{supporters.map((name) => <li>{name}</li>)}</ul>
+  </section>
+)}
+<p class="src">The original pages, full size: <a href={pages.url}>{pages.path}</a>. From the original blog page: <a href={blogPage}>{blogPage}</a></p>

@@ -152,7 +152,6 @@ def build(b, m):
         return
     with open(path, encoding='utf-8') as f:
         T = json.load(f)
-    esc = m.esc
     n = check()
     inline = lambda text: re.sub(r'^<p>|</p>\s*$', '', b.r.render(text, base=HERE).strip())
     A = next(x for x in T['papers'] if x['id'] == PAPER)
@@ -166,12 +165,9 @@ def build(b, m):
         p.sources.append(f'content/white-papers/{PAPER}/{name}')
         body = b.r.render(_links(rest, b, False), base=HERE, ids={'prefix': 'p', 'used': set()})
         p.toc = [(a, m.html.unescape(re.sub(r'<[^>]+>', '', t)), 'public', 'entry') for a, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body)]
-        chapter = f'<span>{esc(T["chapter"])}</span> <span translate="no">{int(number)}</span>' if number else ''
-        p.html = (f'<article class="paper"><p class="paper__up"><a href="{URL}">{esc(T["title"])}</a> <span aria-hidden="true">›</span> '
-                  f'<a href="{URL}#{PAPER}">{esc(A["title"])}</a></p>'
-                  + (f'<p class="paper__n">{chapter}</p>' if chapter else '')
-                  + f'<h1>{esc(title)}</h1><p class="paper__status"><b>{esc(T["status"])}</b> <span>{esc(status)}</span></p>'
-                  f'<p class="paper__about">{inline(_links(about, b, False))}</p>{body}</article>')
+        p.view = ('paper', {'list': {'url': URL, 'title': T['title']}, 'paper': {'url': f'{URL}#{PAPER}', 'title': A['title']},
+                            'chapter': T['chapter'], 'n': int(number) if number else None, 'title': title,
+                            'statusLabel': T['status'], 'status': status, 'aboutHtml': inline(_links(about, b, False)), 'bodyHtml': body})
         p.md_public = '\n\n'.join([f'# {number + ". " if number else ""}{title}', f'> {T["twin"]}', f'*{T["status"]} {status}*',
                                    _links(about, b, True), _links(rest, b, True).strip()]) + '\n'
         p.search.append({'t': title, 'u': p.url, 's': 'About', 'x': p.desc, 'b': False})
@@ -179,27 +175,20 @@ def build(b, m):
         if pages:
             p.prev, pages[-1].next = pages[-1], p
         pages.append(p)
-        rows.append(f'<li><b class="papers__n" translate="no" aria-hidden="true">{int(number) if number else ""}</b><div><h3><a href="{p.url}">{esc(title)}</a></h3>'
-                    f'<p>{esc(p.desc)}</p><p class="papers__status">{esc(status[0].upper() + status[1:])}</p></div></li>')
+        rows.append({'n': int(number) if number else None, 'url': p.url, 'title': title, 'desc': p.desc, 'status': status[0].upper() + status[1:]})
         rows_md.append(f'- [{number + ". " if number else ""}{title}]({p.url}) ({status}): {p.desc}')
 
     # ---- the list of papers
     p = m.Page(URL, T['title'], 'About', desc=T['desc'])
     p.body_class = 'page-white-papers'
     p.sources.append('content/white-papers.json')
-    link = lambda x, cls='btn': f'<a class="{cls}" href="{esc(x["url"])}" rel="noopener">{esc(x["button"])}</a>'
-    terms = ''.join(f'<div><dt>{esc(t)}</dt><dd>{esc(d)}</dd></div>' for t, d in T['terms'])
-    body, md = [], []
+    papers, md = [], []
     for x in T['papers']:
         own = x['id'] == PAPER
-        body.append(f'<section class="papers__one" id="{esc(x["id"])}"><h2>{esc(x["title"])}</h2><p>{esc(x["about"])}</p>'
-                    + (f'<p class="papers__note">{esc(x["note"])}</p>' if x.get('note') else '')
-                    + (f'<ol class="papers__list">{"".join(rows)}</ol>' if own else '')
-                    + f'<p class="papers__links">{link(x)}</p></section>')
+        papers.append({k: x.get(k, '') for k in ('id', 'title', 'about', 'note', 'url', 'button')} | {'chapters': rows if own else []})
         md.append('\n\n'.join(filter(None, [f'## {x["title"]}', x['about'], x.get('note'), '\n'.join(rows_md) if own else '', f'[{x["button"]}]({x["url"]})'])))
         p.toc.append((x['id'], x['title'], 'public', 'entry'))
-    p.html = (f'<div class="papers"><h1>{esc(T["title"])}</h1><p class="paper__about">{esc(T["intro"])}</p>'
-              f'<p>{esc(T["credit"])} <a href="/about/ai-disclosure/">{esc(T["disclosure"])}</a></p><dl class="papers__terms">{terms}</dl>{"".join(body)}</div>')
+    p.view = ('papers', {k: T[k] for k in ('title', 'intro', 'credit', 'disclosure', 'terms')} | {'papers': papers})
     p.md_public = '\n\n'.join([f'# {T["title"]}', f'> {T["twin"]}', T['intro'], f'{T["credit"]} [{T["disclosure"]}](/about/ai-disclosure/)',
                                '\n'.join(f'- **{t}** {d}' for t, d in T['terms']), *md]) + '\n'
     p.search.append({'t': T['title'], 'u': URL, 's': 'About', 'x': T['desc'], 'b': False})

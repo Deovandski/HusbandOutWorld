@@ -172,15 +172,13 @@ def build(b, m):
         return
     p = m.Page(C['about'], G['title'], 'World Lore', desc=G['lede'])
     p.sources = ['Legacy/Behind The Scenes/World Lore/Land.md', 'content/site.json']   # the tracker and its names; what each one means
-    rows, md = [], [f'# {G["title"]}', G['lede']]
+    md = [f'# {G["title"]}', G['lede']]
     if len(G['means']) != len(C['names']):
         raise SystemExit(f'castle mood: {len(G["means"])} meanings for {len(C["names"])} statuses (content/site.json)')
     for i, (name, means) in enumerate(zip(C['names'], G['means']), 1):
-        rows.append(f'<li class="mood-guide__row" id="status-{i}" data-cm-row="{i}"><h2><span class="castle-mood__status" data-status="{i}">{esc(name)}</span></h2>'
-                    f'<div><span class="mood-guide__today" data-cm-today hidden>{esc(G["today"])}</span><p>{esc(means)}</p></div></li>')
         md.append(f'{i}. **{name}**: {means}')
         p.search.append({'t': name, 'u': f'{p.url}#status-{i}', 's': G['title'], 'x': means, 'b': False})
-    p.html = f'<p class="lede">{esc(G["lede"])}</p><ol class="mood-guide">{"".join(rows)}</ol>'
+    p.view = ('mood-guide', {'lede': G['lede'], 'today': G['today'], 'statuses': [{'name': n, 'means': x} for n, x in zip(C['names'], G['means'])]})
     p.md_public = '\n\n'.join(md) + '\n'
     p.search.append({'t': G['title'], 'u': p.url, 's': 'World Lore', 'x': p.desc, 'b': False})
     b.add(p)
