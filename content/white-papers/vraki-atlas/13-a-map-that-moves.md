@@ -17,7 +17,7 @@ If a trader leaves one town on a certain day, and the road has six circles, and 
 That also ties this chapter to the ones before it:
 
 - **Traders** move along the road circles, a circle a day (chapter 09).
-- **Wingas** fly from embassy to embassy along the roads and the coast, and on a few ways of their own, never over the open ocean, and take exactly as long as the mail rule says (chapter 09).
+- **Wingas** fly from embassy to embassy along the roads and the coast, and on a few ways of their own, never over the open ocean, and take exactly as long as the mail rule says (chapter 09). In a storm they wait for a day, as the letters do.
 - **Flingas** have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.
 - **Clouds and rain** can be drawn over all of it from the same date (chapter 11).
 
@@ -47,6 +47,18 @@ So the bird rests and the letter doesn't. A Winga lands, somebody moves the lett
 One Winga carries several letters in the small pouch on its back. How many depends on what is written, and on what else is in there.
 
 The buttons that slow the days down or speed them up count for all of it. There is one limit. At five seconds a day somebody who kept up would shoot through the streets, so walking and rain follow the speed only part of the way.
+
+## Right to the door
+
+A road circle counts a day. It doesn't say where a bed is. The seven Sunpathing Towers in the desert stand beside their circles, and the last of them farther away than the next circle is. So a Winga that came down to rest did it next to the tower, and wagons passed it by. Deovandski noticed: "it would make more sense to actually have that go into the towers where the wynga themselves goes there" (2026-12-30).
+
+Now a Winga flies to the rest stop itself, whether it's a tower, an inn, a lighthouse or a village. A wagon goes into the tower for the night, and there is no campfire outside. That wagons turn in at the road inns the same way is a proposal. Nothing about the days changed, because they are still counted by the circles.
+
+Boats had the opposite trouble. They went from circle to circle in a straight line, and "near Forway" one "went into the land". A check of every waterway found 23 circles that are drawn on a shore, on an island or in the middle of a forest, and many more lines that cut across a corner of land. The circles couldn't move, because every game counts days and fares with them.
+
+So the Atlas looks for the water instead. It has a rough copy of the map's picture, which says for every spot whether it's water, grass or sand. Where a city's own picture lies over the map (chapter 04), its shore counts instead, because that is the one people see. A small search finds the cheapest way from one circle to the next, where land costs twelve times as much as water, and keeping a little away from the shore is cheaper still. At a circle on land the boat lies on the nearest water. Eight stretches needed a hand, because trees or a lighthouse hide the river on the picture. In two places the map has no water at all: the last piece to Fork Point, and between Endlessfog and Endlessboil. There, and from a road down to its river, the trader is shown with a wagon.
+
+A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.
 
 ## How much is enough
 
