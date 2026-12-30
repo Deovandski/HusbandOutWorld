@@ -1,6 +1,7 @@
 # **\--Documentation Notation--**
 
 * Religion is not a thing in Vraki: it is an agnostic world, where science and soul energy are the foundation. There are no churches or priests, no "hell", no witches and no curses. Each kingdom's Customs section lists traditions, not religion. Cults do exist, just like bandit groups. (See World Lore Q&A › Vol 4 Draft 2, Q6.)  
+* Within the region of a kingdom, you can sometimes see guards of the kingdom outside the main kingdom "city" as well, usually a group patrolling about like Forway guards do on the roads. (See World Lore Q&A › Guards, G2.)  
 
 # **\--Freeish (Freeishan)--**
 
