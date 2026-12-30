@@ -14,7 +14,7 @@ const styles = [
   ...(SITE.castleMood ? ["/css/castle-mood.css"] : []),
   "/css/pixel-loader.css",
   ...page.css,
-  ...(page.html.includes('class="hv-video"') ? ["/css/video.css"] : [])
+  ...(JSON.stringify(page.content).includes("hv-video") ? ["/css/video.css"] : [])
 ];
 ---
 <head>

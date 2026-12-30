@@ -1,0 +1,14 @@
+---
+/* One chapter of a white paper. */
+import type { PaperData } from "../lib/views";
+type Props = PaperData;
+const { list, paper, chapter, n, title, statusLabel, status, aboutHtml, bodyHtml } = Astro.props;
+---
+<article class="paper">
+  <p class="paper__up"><a href={list.url}>{list.title}</a> <span aria-hidden="true">›</span> <a href={paper.url}>{paper.title}</a></p>
+  {n !== null && <p class="paper__n"><span>{chapter}</span> <span translate="no">{n}</span></p>}
+  <h1>{title}</h1>
+  <p class="paper__status"><b>{statusLabel}</b> <span>{status}</span></p>
+  <p class="paper__about" set:html={aboutHtml} />
+  <Fragment set:html={bodyHtml} />
+</article>

@@ -1,0 +1,62 @@
+---
+/* The home page. */
+import SupportNote from "../components/SupportNote.astro";
+import { CFG } from "../lib/site";
+import type { HomeData } from "../lib/views";
+type Props = HomeData;
+const { banner, emblem, blurb, webcomic, playground, badgeMaker } = Astro.props;
+
+interface Card { href: string; title: string; text: string }
+const next = CFG.upcoming_volumes[0];
+const cards: Card[] = [
+  { href: "/novel/", title: "Novel", text: `Arc #1: Vols 1 to ${CFG.volumes.length}, with every illustration${next ? `, and ${next.title.split(" - ")[0]} on the way` : ""}.` },
+  ...(webcomic ? [{ href: "/webcomic/", title: "Webcomic", text: `Arc #1 in pictures: ${webcomic.parts.join(" and ")} so far, ${webcomic.episodes} episodes. Scroll down to read, like on Webtoons.` }] : []),
+  { href: "/lore/", title: "World Lore", text: "Kingdoms, races, soul energy, beasts and plants." },
+  { href: "/gallery/", title: "Gallery", text: `All the art by ${CFG.artists.join(" and ")}.` },
+  { href: "/glossary/", title: "Glossary", text: "Every name A to Z, with the author's pronunciation." },
+  { href: "/blog/", title: "Blog", text: "The final blog post, and photos from seven years of making the series." }
+];
+const links: Card[] = [
+  { href: "/about/faq/", title: "FAQ", text: "Readers' questions, answered by the author." },
+  { href: "/about/afterwords/", title: "Afterwords", text: "The author's notes at the end of each volume." },
+  ...(playground ? [{ href: "/playground/", title: playground.title, text: playground.blurb }] : []),
+  { href: badgeMaker.url, title: badgeMaker.title, text: badgeMaker.blurb },
+  { href: "/about/ai-disclosure/", title: "AI Disclosure", text: "What a human made, what an AI made, and how they fit." }
+];
+// other websites
+const elsewhere: Card[] = [
+  { href: CFG.sinoi_url, title: "Sinoi the Fisherman", text: "An active, touch-first pixel-art fishing game set in the world of #HusbandOutWorld." },
+  { href: CFG.dnd_url, title: "D&D West March Campaign", text: "A West Marches D&D 5e campaign set in the world of #HusbandOutWorld." },
+  { href: CFG.vraki_url, title: "Vraki Language app", text: "The 2017 Windows app the Vraki writing grew from." },
+  { href: CFG.soundalike_url, title: "Sound-Alike", text: "Type something and get it back in Gabiro's, Eiri's or Sinoi's voice." },
+  { href: CFG.repo_url, title: "GitHub repository", text: "Every original: manuscripts, notes, art and spreadsheets." }
+];
+---
+<section class="hero">
+  <img class="hero-banner" src={banner.src} alt={banner.alt} width="2500" height="1626">
+  <p class="hero-blurb">{blurb}</p>
+  <div class="hero-actions">
+    <a class="btn primary" href="/novel/vol-1/">Start reading Vol 1</a>
+    <a class="btn" href="/lore/">Explore the World Lore</a>
+  </div>
+  <SupportNote />
+</section>
+<section class="home-grid">
+  {cards.map((c) => <a class="home-card" href={c.href}><h2>{c.title}</h2><p>{c.text}</p></a>)}
+</section>
+<section class="home-about" id="about">
+  <h2>About the series</h2>
+  <div class="home-links">
+    {links.map((l) => <a class="home-link" href={l.href}><strong>{l.title}</strong><span>{l.text}</span></a>)}
+    {elsewhere.map((l) => <a class="home-link ext" href={l.href} rel="noopener"><strong>{l.title}</strong><span>{l.text}</span></a>)}
+  </div>
+</section>
+<section class="modes-explainer">
+  <img src={emblem} alt="Forway city emblem" width="160" height="160">
+  <div>
+    <h2>Public or Behind The Scenes</h2>
+    <p>Everything starts in <strong>Public</strong> mode: the story and the lore as readers first saw them, light on spoilers.
+    Flip the switch at the top to <strong>Behind The Scenes</strong> and every page grows to include the author's full notes:
+    secrets, unreleased arcs and all.</p>
+  </div>
+</section>

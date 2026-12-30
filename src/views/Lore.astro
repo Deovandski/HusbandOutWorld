@@ -1,0 +1,16 @@
+---
+/* /lore/: every topic of the World Lore, in its groups. */
+import type { LoreData } from "../lib/views";
+type Props = LoreData;
+const { picture, map, groups } = Astro.props;
+---
+<h1>World Lore</h1>
+<p class="lede">The world of Vraki: its kingdoms, peoples, soul energy science, beasts and plants. Public mode shows what the old blog showed. Behind The Scenes adds the author's full notes.</p>
+{picture && <figure class="world-map"><a class="img-link" href={picture.src} data-full={picture.src}><img src={picture.src} alt={picture.alt} loading="lazy"></a></figure>}
+{map && <p class="world-map-open"><a href="/lore/map/">Open the Interactive World Map</a>: every road, place and water, in layers you can switch.</p>}
+{groups.map((g) => (
+  <h2>{g.title}</h2>
+  <div class="topic-grid">
+    {g.topics.map((t) => <a class={`topic-card layer ${t.layer}`} href={t.url}><span>{t.title}</span><span class="muted">{t.card}</span></a>)}
+  </div>
+))}

@@ -1,0 +1,28 @@
+---
+/* The content of a page: one view for each kind (src/lib/views.ts). A new kind is a line here and there. */
+import type { View } from "../lib/views";
+import Episode from "./Episode.astro";
+import Home from "./Home.astro";
+import Lore from "./Lore.astro";
+import MoodGuide from "./MoodGuide.astro";
+import NotFound from "./NotFound.astro";
+import Novel from "./Novel.astro";
+import Paper from "./Paper.astro";
+import Papers from "./Papers.astro";
+import Search from "./Search.astro";
+import Webcomic from "./Webcomic.astro";
+
+interface Props { view: View }
+const { view } = Astro.props;
+---
+{view.kind === "html" && <Fragment set:html={view.data} />}
+{view.kind === "episode" && <Episode {...view.data} />}
+{view.kind === "home" && <Home {...view.data} />}
+{view.kind === "lore" && <Lore {...view.data} />}
+{view.kind === "mood-guide" && <MoodGuide {...view.data} />}
+{view.kind === "not-found" && <NotFound {...view.data} />}
+{view.kind === "novel" && <Novel {...view.data} />}
+{view.kind === "paper" && <Paper {...view.data} />}
+{view.kind === "papers" && <Papers {...view.data} />}
+{view.kind === "search" && <Search />}
+{view.kind === "webcomic" && <Webcomic {...view.data} />}

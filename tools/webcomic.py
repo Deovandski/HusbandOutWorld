@@ -95,7 +95,6 @@ def build(b, m):
     cfg = m.CFG.get('webcomic', {})
     root = os.path.join(m.BTS, cfg.get('source', 'Webcomic'))
     eps = discover(root)
-    esc = m.esc
 
     # chapter titles come from the novel, so "Chapter 1" reads "Chapter I - Unexpected Aftermath"
     novel_titles = {}
@@ -168,36 +167,17 @@ def build(b, m):
     raw_link = m.CFG['repo_url'] + '/tree/main/' + m.quote(m.rel(root))
     sources = [m.rel(os.path.join(m.PUB, blog))]
 
-    def ep_card(e, label=''):
-        img = f'<img src="{e["thumb"]}" alt="" loading="lazy" width="360" height="240">' if e.get('thumb') else '<span class="ep-noimg"></span>'
-        return (f'<a class="ep-card" href="{e["url"]}">{img}<span class="ep-text"><span class="ep-n">{label or "Episode " + str(e["n"])}</span>'
-                f'<span class="ep-title">{esc(e["title"])}</span><span class="muted">Vol {e["vol"]}</span></span></a>')
+    card = lambda e: {'url': e['url'], 'n': e['n'], 'title': e['title'], 'vol': e['vol'], 'thumb': e.get('thumb') or ''}
 
     # ---- landing page
     land = m.Page('/webcomic/', 'Webcomic', 'Webcomic')
     land.sources = sources + [m.rel(root)]
     land.extra_css = ['/css/webcomic.css']
     land.extra_js = ['/js/webcomic.js']
-    first = eps[0] if eps else None
-    cov = (f'<img class="wc-cover" src="{cover["url"]}" alt="{esc(m.ALT.get(cover["src"], {}).get("alt") or "Webcomic cover")}" width="500" height="750">'
-           if cover else '')
-    parts = [f'<section class="wc-hero">{cov}<div class="wc-hero-text"><p class="eyebrow">Webcomic · Arc #1 - Dubious Contract</p>'
-             f'<h1>A Husband Out of This World</h1><p class="wc-tagline">{esc(tagline)}</p>'
-             '<div class="hero-actions">'
-             + (f'<a class="btn primary" href="{first["url"]}" data-wc-start>Start reading</a>'
-                '<a class="btn" href="#" data-wc-continue hidden>Continue</a>'
-                '<span class="wc-words" hidden><span data-k="continue">Continue: {title}</span>'
-                '<span data-k="restart">Start from the beginning</span><span data-k="read">Read</span></span>' if first else '<p class="muted">The first episode is on its way.</p>')
-             + (f'<a class="btn" href="{esc(webtoon)}" rel="noopener">Read on Webtoons</a>' if webtoon else '')
-             + '</div><p class="muted wc-howto">Scroll down to read, like on Webtoons. On a phone, tap the comic to hide or show the menus.</p></div></section>']
-    if eps:
-        parts.append(f'<h2>Episodes</h2><div class="ep-list">' + ''.join(ep_card(e) for e in eps) + '</div>')
-    if supporters:
-        parts.append('<section class="wc-thanks"><h2>Awesome people supporting the Webcomic!</h2><ul class="supporters">'
-                     + ''.join(f'<li>{esc(x)}</li>' for x in supporters) + '</ul></section>')
-    parts.append(f'<p class="src">The original pages, full size: <a href="{raw_link}">{esc(m.rel(root))}</a>. '
-                 f'From the original blog page: <a href="{esc(meta.get("original_url", ""))}">{esc(meta.get("original_url", ""))}</a></p>')
-    land.html = '\n'.join(parts)
+    land.view = ('webcomic', {
+        'cover': {'src': cover['url'], 'alt': m.ALT.get(cover['src'], {}).get('alt') or 'Webcomic cover'} if cover else None,
+        'tagline': tagline, 'episodes': [card(e) for e in eps], 'webtoon': webtoon, 'supporters': supporters,
+        'pages': {'url': raw_link, 'path': m.rel(root)}, 'blogPage': meta.get('original_url', '')})
     land.md_public = (f'# Webcomic\n\n{tagline}\n\n' + (f'Read it on Webtoons: {webtoon}\n\n' if webtoon else '')
                       + '\n'.join(f'- [Episode {e["n"]}: {e["title"]}]({e["url"]}index.md)' for e in eps)
                       + ('\n\n## Awesome people supporting the Webcomic!\n\n' + ', '.join(supporters) if supporters else ''))
@@ -217,32 +197,11 @@ def build(b, m):
         p.extra_css = ['/css/webcomic.css']
         p.extra_js = ['/js/webcomic.js']
         p.layout = 'reader'
-        nav = ('<nav class="wc-bar keep-latin" aria-label="Episode">'
-               '<a class="wc-list" href="/webcomic/" aria-label="All episodes" title="All episodes">'
-               '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>'
-               f'<span class="wc-title"><span class="wc-ep">Ep. {e["n"]}</span> {esc(e["short"])}</span>'
-               + (f'<a class="wc-prev" href="{prev_e["url"]}" rel="prev" aria-label="Previous episode" title="Previous episode (←)">‹</a>' if prev_e else '<span class="wc-prev off" aria-hidden="true">‹</span>')
-               + (f'<a class="wc-next" href="{next_e["url"]}" rel="next" aria-label="Next episode" title="Next episode (→)">›</a>' if next_e else '<span class="wc-next off" aria-hidden="true">›</span>')
-               + '<span class="wc-progress" aria-hidden="true"><span></span></span></nav>')
-        imgs = []
-        for k, s in enumerate(e['slices']):
-            lazy = 'fetchpriority="high"' if k < 2 else 'loading="lazy"'
-            alt = f'{e["title"]}, part {k + 1} of {len(e["slices"])}' if k == 0 else ''
-            imgs.append(f'<img id="s-{k + 1}" src="{s["url"]}" width="{WIDTH}" height="{s["h"]}" alt="{esc(alt)}" {lazy} decoding="async">')
-        end = ['<section class="wc-end keep-latin">']
-        if next_e:
-            end.append(f'<p class="wc-end-label">Next episode</p>{ep_card(next_e, "Episode " + str(next_e["n"]))}')
-        else:
-            end.append('<p class="wc-end-label">You\'re all caught up!</p><p>More episodes are on their way.'
-                       + (f' Follow the series on <a href="{esc(webtoon)}" rel="noopener">Webtoons</a> to hear first.' if webtoon else '') + '</p>'
-                       '<p>Want to know what happens next? <a href="/novel/vol-1/">The light novel</a> tells the whole of Arc #1.</p>')
-        end.append(f'<p class="wc-end-links"><a href="/webcomic/">All episodes</a>'
-                   + (f' · <a href="{esc(webtoon)}" rel="noopener">Like it on Webtoons</a>' if webtoon else '')
-                   + f' · <a href="{m.CFG["repo_url"]}/tree/main/{m.quote(m.rel(e["dir"]))}">Original pages</a></p>')
-        end.append(m.amazon_note() + '</section>')
-        p.html = (nav + f'<h1 class="sr-only">{esc(e["title"])}</h1>'
-                  f'<div class="wc-strip" data-episode="{esc(e["slug"])}" data-next="{next_e["url"] if next_e else ""}" data-prev="{prev_e["url"] if prev_e else ""}">'
-                  + ''.join(imgs) + '</div>' + ''.join(end))
+        p.view = ('episode', {
+            'slug': e['slug'], 'n': e['n'], 'title': e['title'], 'short': e['short'], 'width': WIDTH,
+            'pictures': [{'src': s['url'], 'height': s['h']} for s in e['slices']],
+            'prev': prev_e['url'] if prev_e else '', 'next': card(next_e) if next_e else None,
+            'webtoon': webtoon, 'pages': f'{m.CFG["repo_url"]}/tree/main/{m.quote(m.rel(e["dir"]))}'})
         p.md_public = (f'# {e["title"]}\n\n*Webcomic, episode {e["n"]} (Vol {e["vol"]}).* A comic: the story is told in pictures.\n\n'
                        + '\n'.join(f'![part {k + 1}]({s["url"]})' for k, s in enumerate(e['slices'])))
         p.desc = f'Read {e["title"]}, episode {e["n"]} of the #HusbandOutWorld webcomic, free and scrolling like on Webtoons.'

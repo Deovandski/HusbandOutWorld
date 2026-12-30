@@ -1,0 +1,43 @@
+---
+/* /novel/: every volume with its cover, the one still being written, and the story notes in Behind The Scenes. */
+import SupportNote from "../components/SupportNote.astro";
+import type { NovelData } from "../lib/views";
+type Props = NovelData;
+const { ledeHtml, arc, volumes, upcoming, notes } = Astro.props;
+// "Vol 1 - Failed Experiment" is "Vol 1" on a button
+const vol = (title: string) => title.split(" - ")[0];
+---
+<h1>The Light Novel</h1>
+<Fragment set:html={ledeHtml} />
+<SupportNote />
+{arc && <section class="arc-head"><h2>{arc.title}</h2><Fragment set:html={arc.blurbHtml} /></section>}
+<div class="vol-list">
+  {volumes.map((v) => (
+    <article class="vol-row" id={v.id}>
+      <a class="vol-cover" href={v.url} tabindex="-1" aria-hidden="true">{v.cover && <img src={v.cover.src} alt={v.cover.alt} loading="lazy" width={v.cover.width || undefined} height={v.cover.width ? v.cover.height : undefined}>}</a>
+      <div class="vol-info">
+        <h2 class="vol-title"><a href={v.url}>{v.title}</a></h2>
+        <Fragment set:html={v.blurbHtml} />
+        <p class="vol-meta">{v.chapters} chapters{v.size && ` · ${v.size}`}</p>
+      </div>
+      <div class={v.storesHtml ? "vol-actions action-panel" : "vol-actions"}><a class="btn primary" href={v.url}>Read {vol(v.title)}</a><Fragment set:html={v.storesHtml} /></div>
+    </article>
+  ))}
+  {upcoming.map((v) => (
+    <article class="vol-row upcoming" id={v.id}>
+      {v.cover
+        ? <a class="vol-cover" href={v.url} tabindex="-1" aria-hidden="true"><img src={v.cover} alt="" loading="lazy"></a>
+        : <a class="vol-cover placeholder" href={v.url} tabindex="-1" aria-hidden="true"><span>{vol(v.title)}</span></a>}
+      <div class="vol-info">
+        <span class="wip-badge">Work in progress</span>
+        <h2 class="vol-title"><a href={v.url}>{v.title}</a></h2>
+        <Fragment set:html={v.blurbHtml} />
+        <p class="vol-meta">{v.chapters || "?"} chapters planned · {v.status}</p>
+      </div>
+      <div class="vol-actions"><a class="btn" href={v.url}>See {vol(v.title)}</a></div>
+    </article>
+  ))}
+</div>
+<h2 class="layer bts">Story notes</h2>
+<ul class="layer bts">{notes.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul>
+<p class="layer public-only more-bts">The author's notes for Arcs #2 to #5, and each volume's story chronology, are in <button class="linklike" data-go-bts>Behind The Scenes</button>.</p>

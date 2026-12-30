@@ -1,0 +1,16 @@
+---
+/* /lore/bahyum-meter/: each status in its own lettering, and what it means. site/js/castle-mood.js marks today's, so the
+   page is the same for everyone. */
+import type { MoodGuideData } from "../lib/views";
+type Props = MoodGuideData;
+const { lede, today, statuses } = Astro.props;
+---
+<p class="lede">{lede}</p>
+<ol class="mood-guide">
+  {statuses.map((s, i) => (
+    <li class="mood-guide__row" id={`status-${i + 1}`} data-cm-row={i + 1}>
+      <h2><span class="castle-mood__status" data-status={i + 1}>{s.name}</span></h2>
+      <div><span class="mood-guide__today" data-cm-today hidden>{today}</span><p>{s.means}</p></div>
+    </li>
+  ))}
+</ol>

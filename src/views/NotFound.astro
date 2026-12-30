@@ -1,0 +1,18 @@
+---
+/* The page for a missing address (#512, after the template's src/pages/404.astro). GitHub Pages answers every missing
+   address with it, however deep, so every link starts at the root. Pixel Deo shrugs beside the words.
+   The script puts them in the reader's language: for an address inside a language (/ja/nope/), or with a language chosen
+   in Settings, it fetches /<lang>/404.html and puts that copy's words (and links into that language) in place. With no
+   copy, or no script, the English words stay. */
+import type { NotFoundData } from "../lib/views";
+type Props = NotFoundData;
+const { languages, pictureHtml } = Astro.props;
+---
+<section class="lost" data-lost data-lost-langs={languages.join(" ")}><Fragment set:html={pictureHtml} /><div>
+  <p class="lost-code" aria-hidden="true" translate="no">404</p>
+  <h1>Lost in Endlessfog</h1>
+  <p>That page does not exist.</p>
+  <p class="lost-links"><a class="btn primary" href="/">Take me home</a><a class="btn" href="/search/">Search the site</a></p>
+</div></section>
+<script is:inline>
+(function(){var d=document.documentElement.dataset,b=d.base||"",el=document.querySelector("[data-lost]");if(d.lang||!el)return;var ok=(el.dataset.lostLangs||"").split(" "),f=location.pathname.slice(b.length).split("/")[1],w="";if(ok.indexOf(f)>=0)w=f;else try{w=JSON.parse(localStorage.getItem("hoow")||"{}").lang||""}catch(e){}if(!w||ok.indexOf(w)<0)return;fetch(b+"/"+w+"/404.html").then(function(r){return r.ok?r.text():Promise.reject()}).then(function(h){var p=new DOMParser().parseFromString(h,"text/html"),n=p.querySelector("[data-lost]");if(!n)return;document.title=p.title;n.lang=p.documentElement.lang;n.dir=p.documentElement.dir;el.replaceWith(document.importNode(n,true))}).catch(function(){})})()</script>

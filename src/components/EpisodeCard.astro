@@ -1,0 +1,7 @@
+---
+/* An episode of the webcomic as a card: its picture, number and title. */
+import type { EpisodeLink } from "../lib/views";
+interface Props { episode: EpisodeLink }
+const { episode: e } = Astro.props;
+---
+<a class="ep-card" href={e.url}>{e.thumb ? <img src={e.thumb} alt="" loading="lazy" width="360" height="240"> : <span class="ep-noimg"></span>}<span class="ep-text"><span class="ep-n">Episode {e.n}</span><span class="ep-title">{e.title}</span><span class="muted">Vol {e.vol}</span></span></a>
