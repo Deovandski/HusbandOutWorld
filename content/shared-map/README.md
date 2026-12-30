@@ -7,6 +7,6 @@ The world map in it was drawn by Mitsukiven and Feiourm.
 | Folder | What it is |
 |---|---|
 | `map/` | The scripts: `vraki-map.js` (the map), `vraki-travel.js` (the trip planner) and the parts they load. `words.json` has every word and name they show, in English, by key |
-| `data/` | What the map shows, as data and pictures. Only what is official: 1039 A.G., no drafts |
+| `data/` | What the map shows, as data and pictures. Only what is official: 1039 A.G., no drafts. The one exception is the pictures of the towns (`data/details/`), which the page marks as drafts |
 
-The Atlas's towns, seasons, weather and animals are left out, because [this website's map](https://www.husbandoutworld.com/lore/map/) doesn't show them (`GROUPS` in [tools/shared_map.py](../../tools/shared_map.py)). What the page shows, and in which words, is [tools/map_page.py](../../tools/map_page.py).
+The Atlas's seasons, weather and animals are left out, because [this website's map](https://www.husbandoutworld.com/lore/map/) doesn't show them (`GROUPS` in [tools/shared_map.py](../../tools/shared_map.py)). What the page shows, and in which words, is [tools/map_page.py](../../tools/map_page.py).

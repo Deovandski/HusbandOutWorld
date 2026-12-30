@@ -28,6 +28,7 @@
     var name = card.querySelector('summary');
     if (name.lang !== 'en' && card.dataset.named !== undefined) names[card.dataset.key] = name.textContent;
   });
+  words['layer-towns'] = word('towns');   // this page says that they are drafts
   function word(key) { return document.querySelector('[data-word="' + key + '"]').textContent; }
 
   // ---- where things lead: the links that the cards have
