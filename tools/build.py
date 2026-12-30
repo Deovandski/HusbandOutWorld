@@ -28,6 +28,7 @@ import time_keeper  # the Time Keeper pocket watch (tools/time_keeper.py)
 import castle_mood  # Today's Bahyum-meter, Bahyum's mood meter (tools/castle_mood.py)
 import badge_maker  # the Badge Maker page and component (tools/badge_maker.py)
 import families  # family ties on the Characters page and the family tree component (tools/families.py)
+import picture_labels  # the chapter each novel picture's description names (tools/picture_labels.py)
 import pixel_deo  # pixel Deo shrugging on the 404 page (tools/pixel_deo.py)
 
 Image.MAX_IMAGE_PIXELS = None
@@ -2273,6 +2274,7 @@ def main():
     missing = [sv['key'] for sv in CFG.get('saves', []) if f'`{sv["key"]}`' not in privacy]
     if missing:
         raise SystemExit(f'PRIVACY.md must name every key the site saves (content/site.json "saves"): {", ".join(missing)}')
+    picture_labels.check(ALT)
     b = Builder(a.out, a.cache, not a.no_images)
     global TIME_KEEPER_HTML, TIME_HUNKS, CASTLE_MOOD_HTML
     if CFG.get('time_keeper'):

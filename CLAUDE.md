@@ -84,6 +84,7 @@ If a piece of UI could be useful twice, in this repo or in another of Deovandski
 Every picture on the website opens bigger when pressed, in the one photo viewer (`site/js/photo-viewer.js`, `site/css/photo-viewer.css`, and `src/components/PhotoViewer.astro`, already on every page). The same standard is in Deovandski/Deovandski, Deovandski-repo-template, Vraki-West-March-Campaign-D-D and sinoi-the-fisherman.
 - **Pictures the build writes** go in `<a class="img-link" href="…" data-full="…">` as they do now. Add `data-gallery="name"` to step through a set with ‹ ›, and `data-caption` for a caption (the Blog's holds the date).
 - **Any other `<img>` with alt text opens by itself**, and so does a link straight to an image file. Give every content picture real alt text (from `content/alt-text.json`); `alt=""` means decorative, and those don't open.
+- **A novel picture's description starts with its place in the book** ("Vol 2 Chapter III subchapter 1: …"). `tools/picture_labels.py` reads it off the volume, and the build stops on a wrong one (#626).
 - **Dates:** without a `data-caption`, the viewer shows the alt text and then the date, in the page's language, when it knows one: `data-date="YYYY-MM-DD"` (or `data-date-label`), or a `YYYY-MM-DD` at the start of the file name.
 - **Opt out** with `data-no-zoom` on a picture or its container. The webcomic reader (`.wc-strip`), the header and nav are already skipped.
 
