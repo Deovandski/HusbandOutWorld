@@ -1,4 +1,4 @@
-import { I as e, z as t } from "./words-4rpcFWJd.js";
+import { I as e, z as t } from "./words-Cl1QzL03.js";
 // src/atlas/gates.ts
 function n(e, t, n) {
 	let r = `${t}~${n}`;

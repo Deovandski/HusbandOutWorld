@@ -1,5 +1,5 @@
-import { i as e, n as t, r as n, t as r } from "./sun-BU-r8Ql9.js";
-import { t as i } from "./scene-BdzEiNur.js";
+import { i as e, n as t, r as n, t as r } from "./sun-CPqzZhmQ.js";
+import { t as i } from "./scene-BnWcFEzS.js";
 // src/scripts/atlas/daylight.ts
 var a = 32, o = 2, s = (e, t, n) => e + (t - e) * n;
 function c(e) {

@@ -1,5 +1,5 @@
-import { D as e, F as t, I as n, L as r, P as i, R as a, S as o, T as s, h as c, w as l, z as u } from "./words-4rpcFWJd.js";
-import { n as d, r as f, t as p } from "./gates-3EiH-mSg.js";
+import { D as e, F as t, I as n, L as r, P as i, R as a, S as o, T as s, h as c, w as l, z as u } from "./words-Cl1QzL03.js";
+import { n as d, r as f, t as p } from "./gates-B8bMnzmr.js";
 // src/atlas/districts.ts
 var m = (e, t) => t?.kind === "district" && r(u(e).list)?.part === "districts", h = (e, t) => e.all(`layout:${t}/districts`).filter(([, e]) => (e.kind === "district" || e.kind === "level") && Array.isArray(e.points) && !!e.name), g = (e) => e.all("places").filter(([, e]) => e.kind === "city").flatMap(([t]) => h(e, u(t).id));
 function _(e) {

@@ -1,8 +1,9 @@
-import { n as e, t } from "./weather-C08i-Ri_.js";
-import { C as n } from "./words-4rpcFWJd.js";
-import { a as r, n as i, t as a } from "./seasons-CCSiCoZv.js";
+import { n as e, t } from "./weather-B9-1eHO9.js";
+import { t as n } from "./loading-u0N_SVot.js";
+import { C as r } from "./words-Cl1QzL03.js";
+import { a as i, n as a, t as o } from "./seasons-DX_ghsuu.js";
 // src/scripts/atlas/seasons.ts
-var o = {
+var s = {
 	format: 1,
 	_about: [
 		"How the world map changes with the seasons, for the Atlas and for any game that shows the same map. src/atlas/seasons.ts reads it, and README.md here explains the steps and the pictures.",
@@ -55,14 +56,14 @@ var o = {
 		basis: "ruled",
 		note: "Deovandski, 2026-12-26: \"it makes sense for Snow to only when the weather brings it\", and the numbers were approved with the whole map. Snow lies where the weather of the last days left it. A quarter of a day of snowfall adds 'falls', where 1 covers the ground. Above 0 ºC each degree takes 'melts' away in a quarter of a day, 'rain' times as much when it rains. Only the last 'days' days count, so that a date always looks the same. In the desert a night's snow is gone by noon."
 	}
-}, s = t(e), c = [
+}, c = t(e), l = [
 	"a",
 	"b",
 	"white",
 	"turn",
 	"lies",
 	"lies2"
-], l = "#version 300 es\nin vec2 p; uniform vec4 view; out vec2 uv;\nvoid main() { uv = view.xy + (p * vec2(.5, -.5) + .5) * view.zw; gl_Position = vec4(p, 0., 1.); }", u = "#version 300 es\nprecision highp float;\nin vec2 uv; out vec4 color;\nuniform sampler2D a, b, white, turn, lies, lies2;\nuniform float part, later, snow;\nfloat hash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }\nfloat noise(vec2 p) {\n  vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);\n  return mix(mix(hash(i), hash(i + vec2(1, 0)), f.x), mix(hash(i + vec2(0, 1)), hash(i + vec2(1, 1)), f.x), f.y);\n}\nvoid main() {\n  if (uv.x < 0. || uv.y < 0. || uv.x > 1. || uv.y > 1.) { color = vec4(0.); return; }\n  vec2 px = uv * vec2(4000., 2000.);\n  vec3 one = texture(a, uv).rgb;\n  if (part > 0.) {\n    // Each tree has a number, and turns when its time comes. The ground changes slowly, one patch a little before the next.\n    vec3 who = texture(turn, uv).rgb;\n    float tree = .08 + .84 * fract(who.r * 7.31), ground = .3 + .4 * noise(px / 150.);\n    float much = mix(smoothstep(ground - .3, ground + .3, part), smoothstep(tree - .07, tree + .07, part), who.b);\n    one = mix(one, texture(b, uv).rgb, much);\n  }\n  if (snow > 0.) {\n    // Thin snow lies in spots first, and thick snow everywhere.\n    float cover = mix(texture(lies, uv).r, texture(lies2, uv).r, later), spot = noise(px / 26.) * .6 + noise(px / 9.) * .4;\n    one = mix(one, texture(white, uv).rgb, smoothstep(spot - .2, spot + .2, cover * 1.45 - .22));\n  }\n  color = vec4(one, 1.);\n}", d = class {
+], u = "#version 300 es\nin vec2 p; uniform vec4 view; out vec2 uv;\nvoid main() { uv = view.xy + (p * vec2(.5, -.5) + .5) * view.zw; gl_Position = vec4(p, 0., 1.); }", d = "#version 300 es\nprecision highp float;\nin vec2 uv; out vec4 color;\nuniform sampler2D a, b, white, turn, lies, lies2;\nuniform float part, later, snow;\nfloat hash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }\nfloat noise(vec2 p) {\n  vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);\n  return mix(mix(hash(i), hash(i + vec2(1, 0)), f.x), mix(hash(i + vec2(0, 1)), hash(i + vec2(1, 1)), f.x), f.y);\n}\nvoid main() {\n  if (uv.x < 0. || uv.y < 0. || uv.x > 1. || uv.y > 1.) { color = vec4(0.); return; }\n  vec2 px = uv * vec2(4000., 2000.);\n  vec3 one = texture(a, uv).rgb;\n  if (part > 0.) {\n    // Each tree has a number, and turns when its time comes. The ground changes slowly, one patch a little before the next.\n    vec3 who = texture(turn, uv).rgb;\n    float tree = .08 + .84 * fract(who.r * 7.31), ground = .3 + .4 * noise(px / 150.);\n    float much = mix(smoothstep(ground - .3, ground + .3, part), smoothstep(tree - .07, tree + .07, part), who.b);\n    one = mix(one, texture(b, uv).rgb, much);\n  }\n  if (snow > 0.) {\n    // Thin snow lies in spots first, and thick snow everywhere.\n    float cover = mix(texture(lies, uv).r, texture(lies2, uv).r, later), spot = noise(px / 26.) * .6 + noise(px / 9.) * .4;\n    one = mix(one, texture(white, uv).rgb, smoothstep(spot - .2, spot + .2, cover * 1.45 - .22));\n  }\n  color = vec4(one, 1.);\n}", f = class {
 	place = "under";
 	onready = () => {};
 	onwear = () => {};
@@ -75,7 +76,7 @@ var o = {
 	at = {};
 	pictures = /* @__PURE__ */ new Map();
 	snow;
-	look = r(o);
+	look = i(s);
 	cells = {
 		lies: null,
 		lies2: null
@@ -87,7 +88,7 @@ var o = {
 	told = null;
 	drawn = "";
 	constructor(e, t) {
-		this.app = e, this.ground = t, this.canvas.className = "atlas__seasons", this.canvas.setAttribute("aria-hidden", "true"), this.canvas.hidden = !0, t.before(this.canvas), this.snow = new a(s, e.world.size, (e) => s.climate(s.zoneClimate[this.zone(e)] ?? "coast"), o.snow), this.canvas.addEventListener("webglcontextlost", (e) => {
+		this.app = e, this.ground = t, this.canvas.className = "atlas__seasons", this.canvas.setAttribute("aria-hidden", "true"), this.canvas.hidden = !0, t.before(this.canvas), this.snow = new o(c, e.world.size, (e) => c.climate(c.zoneClimate[this.zone(e)] ?? "coast"), s.snow), this.canvas.addEventListener("webglcontextlost", (e) => {
 			e.preventDefault(), this.hide(), this.pictures.clear();
 		}), this.canvas.addEventListener("webglcontextrestored", () => {
 			this.gl = this.start(), this.onready();
@@ -96,12 +97,12 @@ var o = {
 	wears(e) {
 		let { now: t, snow: n } = this;
 		if (!t) return null;
-		let r = this.asked() ?? n.cover(a.step(t.day)), o = Math.floor(e[1] / 80) * n.wide + Math.floor(e[0] / 80);
-		return i(t.look, r[o] ?? 0);
+		let r = this.asked() ?? n.cover(o.step(t.day)), i = Math.floor(e[1] / 80) * n.wide + Math.floor(e[0] / 80);
+		return a(t.look, r[i] ?? 0);
 	}
 	dress(e) {
 		this.now = e;
-		let t = e ? `${e.look.to} ${Math.round(e.look.part * 12)} ${this.app.guest?.snow ?? a.step(e.day)}` : "";
+		let t = e ? `${e.look.to} ${Math.round(e.look.part * 12)} ${this.app.snow ?? o.step(e.day)}` : "";
 		t !== this.worn && (this.worn = t, this.onwear());
 	}
 	hide() {
@@ -111,13 +112,13 @@ var o = {
 		this.app.view === "world" && this.dress(null), this.canvas.hidden = !0, this.ground.classList.remove("has-seasons"), this.drawn = "";
 	}
 	zone(e) {
-		return String(this.app.atlas.all("zones").find(([, t]) => n(t.shapes, e))?.[1].id ?? "");
+		return String(this.app.atlas.all("zones").find(([, t]) => r(t.shapes, e))?.[1].id ?? "");
 	}
 	start() {
 		let e = this.canvas.getContext("webgl2", { antialias: !1 });
 		if (!e) return null;
 		let t = e.createProgram();
-		for (let [n, r] of [[e.VERTEX_SHADER, l], [e.FRAGMENT_SHADER, u]]) {
+		for (let [n, r] of [[e.VERTEX_SHADER, u], [e.FRAGMENT_SHADER, d]]) {
 			let i = e.createShader(n);
 			e.shaderSource(i, r), e.compileShader(i), e.attachShader(t, i);
 		}
@@ -138,7 +139,7 @@ var o = {
 			"later",
 			"snow"
 		]) this.at[n] = e.getUniformLocation(t, n);
-		return c.forEach((n, r) => e.uniform1i(e.getUniformLocation(t, n), r)), e.pixelStorei(e.UNPACK_ALIGNMENT, 1), this.cells = {
+		return l.forEach((n, r) => e.uniform1i(e.getUniformLocation(t, n), r)), e.pixelStorei(e.UNPACK_ALIGNMENT, 1), this.cells = {
 			lies: e.createTexture(),
 			lies2: e.createTexture()
 		}, this.white.step = NaN, e;
@@ -147,8 +148,8 @@ var o = {
 		let t = this.pictures.get(e);
 		if (t) return typeof t == "string" ? null : t;
 		this.pictures.set(e, "coming");
-		let { app: n } = this, r = e === "summer" ? n.official.pictures[n.world.pictures.plain].file : `seasons/${e}.webp`;
-		return this.load(`${n.base}/data/${r}`, e).then((t) => {
+		let { app: r } = this, i = e === "summer" ? r.official.pictures[r.world.pictures.plain].file : `seasons/${e}.webp`;
+		return n("the seasons", this.load(`${r.base}/data/${i}`, e), i).then((t) => {
 			this.pictures.set(e, t), this.onready();
 		}, (t) => {
 			console.error(t), this.pictures.set(e, "none");
@@ -171,7 +172,7 @@ var o = {
 		].includes(n) && typeof r != "string" && (this.gl.deleteTexture(r), this.pictures.delete(n));
 	}
 	asked() {
-		let e = this.app.guest?.snow;
+		let e = this.app.snow;
 		if (e == null) return null;
 		if (this.told?.much !== e) {
 			let { wide: t, high: n } = this.snow;
@@ -179,7 +180,7 @@ var o = {
 				much: e,
 				cover: Float32Array.from({ length: t * n }, (n, r) => {
 					let i = [(r % t + .5) * 80, (Math.floor(r / t) + .5) * 80];
-					return ["boil", "island"].includes(s.zoneClimate[this.zone(i)]) ? 0 : e;
+					return ["boil", "island"].includes(c.zoneClimate[this.zone(i)]) ? 0 : e;
 				})
 			};
 		}
@@ -205,10 +206,10 @@ var o = {
 		return s;
 	}
 	paint(e, t, n) {
-		let { gl: r, canvas: i, ground: o, app: s } = this;
-		if (!r || r.isContextLost() || !o.querySelector(".the-map") || o.querySelector(".pixel-art")) {
+		let { gl: r, canvas: i, ground: a, app: s } = this;
+		if (!r || r.isContextLost() || !a.querySelector(".the-map") || a.querySelector(".pixel-art")) {
 			if (this.leave(), s.view === "world") return;
-			this.snow.ahead(a.step(n), 60), this.dress({
+			this.snow.ahead(o.step(n), 60), this.dress({
 				look: this.look(n),
 				day: n
 			});
@@ -221,7 +222,7 @@ var o = {
 			return;
 		}
 		this.picture(l), this.forget(c, l);
-		let h = Math.min(devicePixelRatio || 1, 2), g = Math.round(o.clientWidth * h), _ = Math.round(o.clientHeight * h), [v, y] = s.world.size, b = [
+		let h = Math.min(devicePixelRatio || 1, 2), g = Math.round(a.clientWidth * h), _ = Math.round(a.clientHeight * h), [v, y] = s.world.size, b = [
 			t.x0 / v,
 			t.y0 / y,
 			(t.x1 - t.x0) / v,
@@ -244,10 +245,10 @@ var o = {
 			this.cells.lies2
 		].forEach((e, t) => {
 			r.activeTexture(r.TEXTURE0 + t), r.bindTexture(r.TEXTURE_2D, e);
-		}), r.uniform4fv(this.at.view, b), r.uniform1f(this.at.part, x), r.uniform1f(this.at.later, p), r.uniform1f(this.at.snow, +!!m), r.drawArrays(r.TRIANGLES, 0, 3)), i.hidden = !1, o.classList.add("has-seasons"), this.dress({
+		}), r.uniform4fv(this.at.view, b), r.uniform1f(this.at.part, x), r.uniform1f(this.at.later, p), r.uniform1f(this.at.snow, +!!m), r.drawArrays(r.TRIANGLES, 0, 3)), i.hidden = !1, a.classList.add("has-seasons"), this.dress({
 			look: c,
 			day: n
 		});
 	}
 };
-export { d as Seasons };
+export { f as Seasons };
