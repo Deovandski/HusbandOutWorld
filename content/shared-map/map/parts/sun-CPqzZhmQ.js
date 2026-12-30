@@ -1,4 +1,4 @@
-import { n as e, r as t } from "./clock-awdIeffh.js";
+import { n as e, r as t } from "./clock-CumEJLiV.js";
 var n = {
 	_about: ["Where the sun and the moon are over Vraki at any moment, for the Atlas and for any game that wants the same day and night. src/atlas/sun.ts reads it, and README.md here explains the steps.", "Each thing says where it comes from ('basis'): 'written' is in the World Lore or a published volume, 'ruled' is Deovandski's, and 'proposed' waits for Deovandski."],
 	mode: {

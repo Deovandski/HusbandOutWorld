@@ -239,7 +239,7 @@ var u = class {
 		d(e);
 		let n = /* @__PURE__ */ new Map();
 		for (let t of e.changes) {
-			let e = i(t.in, t.id), r = ee(this.base.get(e) ?? null, t), a = this.tidy(e, {
+			let e = i(t.in, t.id), r = f(this.base.get(e) ?? null, t), a = this.tidy(e, {
 				now: r.now,
 				note: t.note,
 				...r.clash.length ? { clash: r.clash } : {}
@@ -273,7 +273,7 @@ function d(e) {
 		if (e.do !== "remove" && (typeof e.now != "object" || !e.now)) throw Error(`The change to ${e.in}/${e.id} says nothing new.`);
 	}
 }
-function ee(e, t) {
+function f(e, t) {
 	if (t.do === "remove") return {
 		now: null,
 		clash: []
@@ -306,11 +306,11 @@ function ee(e, t) {
 		})
 	};
 }
-var f = 1039;
-[...Array.from({ length: 143 }, (e, t) => 680 + t * 5), f].sort((e, t) => e - t);
-var p = /* @__PURE__ */ new WeakMap();
-function m(e) {
-	let t = p.get(e);
+var p = 1039;
+[...Array.from({ length: 143 }, (e, t) => 680 + t * 5), p].sort((e, t) => e - t);
+var m = /* @__PURE__ */ new WeakMap();
+function h(e) {
+	let t = m.get(e);
 	if (t?.revision === e.revision) return t.book;
 	let n = (t) => e.all(t).map(([, e]) => e), r = new Map(n("factions").map((e) => [e.id, e])), i = (e) => e.filter((e) => r.has(e.faction)), a = {
 		factions: r,
@@ -320,13 +320,13 @@ function m(e) {
 		bases: i(n("bases"))
 	};
 	for (let e of a.holds) a.byGround.set(e.ground, [...a.byGround.get(e.ground) ?? [], e]);
-	return p.set(e, {
+	return m.set(e, {
 		revision: e.revision,
 		book: a
 	}), a;
 }
-var h = (e) => e.startsWith("place:") ? i("places", e.slice(6)) : i("zones", e), g = (e, t) => String(e.get(h(t))?.name ?? t.replace("place:", ""));
-function _(e, t) {
+var g = (e) => e.startsWith("place:") ? i("places", e.slice(6)) : i("zones", e), _ = (e, t) => String(e.get(g(t))?.name ?? t.replace("place:", ""));
+function v(e, t) {
 	for (let n = 0; n < e.length; n++) {
 		let [r, i] = e[n];
 		if (t === r) return i;
@@ -338,38 +338,38 @@ function _(e, t) {
 	}
 	return 0;
 }
-var v = .25, y = (e) => e < .25 ? 0 : Math.max(1, Math.round(e));
-function b(e, t, n) {
+var y = .25, b = (e) => e < .25 ? 0 : Math.max(1, Math.round(e));
+function x(e, t, n) {
 	let r = t.years.findIndex(([e]) => e >= n), i = t.years[r]?.[0], a = i === n ? n : t.years[r - 1]?.[0];
 	return t.ruled.includes(i) && t.ruled.includes(a) ? "ruled" : t.written.some(([e, t]) => n >= e && n <= t) ? "written" : e.ruling === "approved" && !t.proposed?.some(([e, t]) => n >= e && n <= t) ? "ruled" : "proposed";
 }
-function x(e, t, n, r) {
+function S(e, t, n, r) {
 	if (e.ruling === "rejected" || r === "old" && e.new) return 0;
-	let i = _(t.years, n);
-	return i < .25 || r === "settled" && b(e, t, n) === "proposed" ? 0 : i;
+	let i = v(t.years, n);
+	return i < .25 || r === "settled" && x(e, t, n) === "proposed" ? 0 : i;
 }
-function S(e, t, n, r, i = null) {
+function C(e, t, n, r, i = null) {
 	return (e.byGround.get(t) ?? []).filter((e) => !i || e.faction === i).map((t) => {
 		let i = e.factions.get(t.faction);
 		return {
 			faction: i,
 			hold: t,
-			level: x(i, t, n, r),
-			basis: b(i, t, n)
+			level: S(i, t, n, r),
+			basis: x(i, t, n)
 		};
 	}).filter((e) => e.level > 0).sort((e, t) => t.level - e.level);
 }
 // src/atlas/actions.ts
-var C = [
+var w = [
 	"ground",
 	"districts",
 	"buildings"
 ];
-function w(e, t) {
+function T(e, t) {
 	let n = e.get(i("places", t)) ?? e.all("places").find(([, e]) => e.marker === t)?.[1];
 	return String(n?.name ?? e.get(i(`layout:${t}/head`, t))?.name ?? `Unnamed village ${t.replace("unnamed-", "")}`);
 }
-function T(e, t, n) {
+function E(e, t, n) {
 	let r = n ?? e.get(t) ?? e.base.get(t), { list: s, id: c } = a(t), l = o(s);
 	if (!r) return c;
 	if (s === "circles") return `Road circle ${c}`;
@@ -377,21 +377,21 @@ function T(e, t, n) {
 	if (s === "notes") return `Note: ${String(r.text || "empty").slice(0, 40)}`;
 	if (s === "factions") return String(r.name);
 	if (s === "holds" || s === "bases" || s === "events") {
-		let t = T(e, i("factions", String(r.faction)));
-		return s === "events" ? `${t}, ${r.year ?? "no date"}` : `${t} in ${s === "holds" ? g(e, String(r.ground)) : T(e, i("places", String(r.place)))}`;
+		let t = E(e, i("factions", String(r.faction)));
+		return s === "events" ? `${t}, ${r.year ?? "no date"}` : `${t} in ${s === "holds" ? _(e, String(r.ground)) : E(e, i("places", String(r.place)))}`;
 	}
-	if (l?.part === "head") return `Layout of ${w(e, l.place)}`;
+	if (l?.part === "head") return `Layout of ${T(e, l.place)}`;
 	if (typeof r.ref == "string") {
 		let t = e.get(i("places", r.ref));
 		if (t) return String(t.name);
 	}
-	return l?.part === "exits" && !r.name && Array.isArray(r.leads) && r.leads.length ? `To ${r.leads.map((t) => T(e, i("places", String(t)))).join(" and ")}` : String(r.name || r.kind || c);
+	return l?.part === "exits" && !r.name && Array.isArray(r.leads) && r.leads.length ? `To ${r.leads.map((t) => E(e, i("places", String(t)))).join(" and ")}` : String(r.name || r.kind || c);
 }
-function E(e, t) {
+function D(e, t) {
 	let n = e.get(i("places", t)) ?? e.get(i("unnamed", t)) ?? e.all("places").find(([, e]) => e.marker === t)?.[1];
 	return n ? [n.x, n.y] : null;
 }
-function te(e, [t, n]) {
+function O(e, [t, n]) {
 	let r = !1;
 	for (let i of e) for (let e = 0, a = i.length - 1; e < i.length; a = e++) {
 		let [o, s] = i[e], [c, l] = i[a];
@@ -399,15 +399,16 @@ function te(e, [t, n]) {
 	}
 	return r;
 }
-function D(e) {
+function ee(e) {
 	return Array.isArray(e.at) ? e.at : typeof e.x == "number" && typeof e.y == "number" ? [e.x, e.y] : null;
 }
 // src/atlas/layers.ts
-var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
+var k = (e) => e.sort((e, t) => e.order - t.order), A = k([
 	{
 		id: "bahyum-meter",
 		title: "Bahyum-meter, at the Moody Castle up close",
 		order: 180,
+		group: "sky",
 		view: "both",
 		own: !0
 	},
@@ -415,6 +416,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "banners",
 		title: "Banners and city names",
 		order: 5,
+		group: "places",
 		view: "world",
 		off: !0,
 		elsewhere: !0
@@ -423,12 +425,14 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "cities",
 		title: "Cities",
 		order: 10,
+		group: "places",
 		view: "world"
 	},
 	{
 		id: "creatures",
 		title: "Creatures and plants, one at a time",
 		order: 78,
+		group: "colour",
 		view: "world",
 		off: !0
 	},
@@ -436,6 +440,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "danger",
 		title: "Danger and encounters, by year",
 		order: 90,
+		group: "colour",
 		view: "world",
 		off: !0,
 		byYear: !0
@@ -444,6 +449,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "daylight",
 		title: "Day and night",
 		order: 160,
+		group: "sky",
 		view: "both",
 		moves: !0
 	},
@@ -451,6 +457,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "districts",
 		title: "Districts",
 		order: 55,
+		group: "places",
 		view: "both",
 		off: !0
 	},
@@ -458,6 +465,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "economy",
 		title: "Economic regions",
 		order: 74,
+		group: "colour",
 		view: "world",
 		off: !0
 	},
@@ -465,6 +473,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "factions",
 		title: "Factions, by year",
 		order: 80,
+		group: "colour",
 		view: "world",
 		off: !0,
 		byYear: !0
@@ -473,6 +482,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "flingas",
 		title: "Flingas",
 		order: 110,
+		group: "moves",
 		view: "world",
 		moves: !0
 	},
@@ -480,19 +490,32 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "landmarks",
 		title: "Landmarks in cities",
 		order: 50,
+		group: "places",
 		view: "world"
 	},
 	{
 		id: "lands",
 		title: "Land regions",
 		order: 76,
+		group: "colour",
 		view: "world",
 		off: !0
+	},
+	{
+		id: "mail-ways",
+		title: "Mail ways and rest stops",
+		order: 67,
+		group: "ways",
+		view: "world",
+		off: !0,
+		own: !0,
+		later: !0
 	},
 	{
 		id: "measures",
 		title: "Distances and heights",
 		order: 68,
+		group: "ways",
 		view: "world",
 		off: !0
 	},
@@ -500,6 +523,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "notes",
 		title: "Notes",
 		order: 100,
+		group: "places",
 		view: "both",
 		own: !0
 	},
@@ -507,14 +531,16 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "numbers",
 		title: "Circle numbers, also from far away",
 		order: 62,
+		group: "ways",
 		view: "world",
 		off: !0,
-		elsewhere: !0
+		later: !0
 	},
 	{
 		id: "people",
 		title: "People in the towns",
 		order: 140,
+		group: "moves",
 		view: "both",
 		moves: !0
 	},
@@ -522,12 +548,14 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "pois",
 		title: "Points of interest",
 		order: 40,
+		group: "places",
 		view: "world"
 	},
 	{
 		id: "roads",
 		title: "Roads and circles",
 		order: 60,
+		group: "ways",
 		view: "both",
 		off: !0
 	},
@@ -535,6 +563,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "seasons",
 		title: "Seasons",
 		order: 145,
+		group: "sky",
 		view: "both",
 		moves: !0
 	},
@@ -542,6 +571,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "small-roads",
 		title: "Small roads to villages",
 		order: 65,
+		group: "ways",
 		view: "both",
 		off: !0
 	},
@@ -549,6 +579,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "time-keeper",
 		title: "Time Keeper",
 		order: 170,
+		group: "sky",
 		view: "both",
 		own: !0
 	},
@@ -556,25 +587,39 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "traders",
 		title: "Traders",
 		order: 130,
+		group: "moves",
 		view: "world",
 		moves: !0
+	},
+	{
+		id: "trip-planner",
+		title: "Trip planner",
+		order: 69,
+		group: "ways",
+		view: "world",
+		off: !0,
+		own: !0,
+		later: !0
 	},
 	{
 		id: "unnamed",
 		title: "Unnamed villages (?)",
 		order: 30,
+		group: "places",
 		view: "world"
 	},
 	{
 		id: "villages",
 		title: "Villages",
 		order: 20,
+		group: "places",
 		view: "world"
 	},
 	{
 		id: "water",
 		title: "Water regions",
 		order: 72,
+		group: "colour",
 		view: "world",
 		off: !0
 	},
@@ -582,6 +627,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "weather",
 		title: "Weather",
 		order: 150,
+		group: "sky",
 		view: "both",
 		moves: !0
 	},
@@ -589,6 +635,7 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "wingas",
 		title: "Wingas",
 		order: 120,
+		group: "moves",
 		view: "world",
 		moves: !0
 	},
@@ -596,11 +643,12 @@ var O = (e) => e.sort((e, t) => e.order - t.order), k = O([
 		id: "zones",
 		title: "Zones",
 		order: 70,
+		group: "colour",
 		view: "world",
 		off: !0
 	}
 ]);
-O([
+k([
 	{
 		id: "add",
 		title: "Add",
@@ -638,15 +686,15 @@ O([
 		title: "Selected",
 		order: 60
 	}
-]), k.filter((e) => e.byYear).map((e) => e.id);
-var A = k.filter((e) => e.moves).map((e) => e.id);
-function j(e = {}) {
-	let { layers: t, hidden: n } = e, r = ({ id: r, off: i, byYear: a, elsewhere: o }) => o ? !1 : t ? t[r] ?? !i : a ? !!e[r] : Array.isArray(n) ? !n.includes(r) : !i;
-	return new Set(k.filter((e) => !r(e)).map((e) => e.id));
+]), A.filter((e) => e.byYear).map((e) => e.id);
+var j = A.filter((e) => e.moves).map((e) => e.id);
+function M(e = {}) {
+	let { layers: t, hidden: n } = e, r = ({ id: r, off: i, byYear: a, elsewhere: o, later: s }) => o ? !1 : t ? t[r] ?? !i : s ? !i : a ? !!e[r] : Array.isArray(n) ? !n.includes(r) : !i;
+	return new Set(A.filter((e) => !r(e)).map((e) => e.id));
 }
 // src/atlas/towns.ts
-var M = (e, t) => t === "summer" ? e : `${e}-${t}`;
-function N(e, t) {
+var N = (e, t) => t === "summer" ? e : `${e}-${t}`;
+function P(e, t) {
 	let n = { ...e };
 	for (let { id: r, over: i } of t) i && (n[r] = {
 		...Object.fromEntries(Object.entries(n[i] ?? {}).map(([e, t]) => [e, {
@@ -657,15 +705,15 @@ function N(e, t) {
 	});
 	return n;
 }
-var P = {
+var F = {
 	village: 44,
 	unnamed: 28
 };
-function F(e, t, { from: n, scale: r, size: i }) {
-	let a = e.frame(t), o = E(e, t);
+function I(e, t, { from: n, scale: r, size: i }) {
+	let a = e.frame(t), o = D(e, t);
 	if (!a || !o) return null;
 	if (a.space === "local") {
-		let e = t.startsWith("unnamed-"), n = e ? P.unnamed : P.village;
+		let e = t.startsWith("unnamed-"), n = e ? F.unnamed : F.village;
 		return {
 			at: o,
 			size: [n, n * i[1] / i[0]],
@@ -687,20 +735,25 @@ function F(e, t, { from: n, scale: r, size: i }) {
 		least: 60
 	};
 }
-function I(e, t, n, r) {
+function L(e, t, n, r) {
 	let i = (e + .5) / n * 2 - 1, a = (t + .5) / r * 2 - 1, o = (i ** 4 + a ** 4) ** .25, s = Math.min(1, Math.max(0, (1 - o) / .32));
 	return s * s * (3 - 2 * s);
 }
 // src/atlas/travel.ts
-var L = (e, t) => e.private_only?.places.includes(t) ?? !1, R = (e, t) => L(e, t.from) || L(e, t.to), z = (e, t) => !t.via && (e.fares?.main_roads ?? []).some(([e, n]) => e === t.from && n === t.to || e === t.to && n === t.from), B = [
+var R = (e, t) => e.private_only?.places.includes(t) ?? !1, z = (e, t) => R(e, t.from) || R(e, t.to), B = (e, t) => !t.via && (e.fares?.main_roads ?? []).some(([e, n]) => e === t.from && n === t.to || e === t.to && n === t.from), V = [
 	300,
+	240,
+	180,
 	120,
+	90,
 	60,
-	40,
+	45,
+	30,
 	20,
+	15,
 	10,
 	5
-], V = (e, t) => B[Math.min(B.length - 1, Math.max(0, B.indexOf(H(e)) + t))], H = (e) => B.includes(e) ? e : 20, U = (e) => `${e < 120 ? `${e} s` : `${e / 60} min`} a day`, W = (e, t) => e * Math.min(2, Math.max(.4, 20 / t)), G = {
+], H = (e) => e < 120 ? `${e} s` : `${e / 60} min`, U = (e) => `1 day = ${H(e)}`, W = (e, t) => e * Math.min(2, Math.max(.4, 60 / t)), G = {
 	sides: [],
 	points: [],
 	doors: [],
@@ -734,13 +787,14 @@ function q({ official: e, world: t, travel: n, drafts: r }, i) {
 		selected: null,
 		corner: null,
 		armed: null,
-		hidden: j(),
+		hidden: M(),
 		still: !1,
-		pace: 20,
+		pace: 60,
 		background: "plain",
 		detail: "pixel",
 		zooming: "static",
-		details: N(r.details, r.kinds),
+		weather: "full",
+		details: P(r.details, r.kinds),
 		kinds: r.kinds,
 		whole: r.whole,
 		second: r.second ?? G,
@@ -752,7 +806,7 @@ function q({ official: e, world: t, travel: n, drafts: r }, i) {
 		zoneBy: "kind",
 		year: null,
 		history: {
-			year: f,
+			year: p,
 			show: "all",
 			faction: null,
 			ground: null,
@@ -793,10 +847,10 @@ async function X(e) {
 		console.error(e);
 	}
 }
-var Z = (e, t) => (e ?? new URL("..", t).href).replace(/\/$/, ""), Q = /* @__PURE__ */ new Map(), ne = (...e) => e.map((e) => {
+var Z = (e, t) => (e ?? new URL("..", t).href).replace(/\/$/, ""), Q = /* @__PURE__ */ new Map(), te = (...e) => e.map((e) => {
 	let t = Q.get(e);
 	return t || ((t = new CSSStyleSheet()).replaceSync(e), Q.set(e, t)), t;
-}), re = (e) => String(e ?? "").replace(/[&<>"']/g, (e) => `&#${e.charCodeAt(0)};`), ie = {
+}), ne = (e) => String(e ?? "").replace(/[&<>"']/g, (e) => `&#${e.charCodeAt(0)};`), re = {
 	map: "Map. Drag it or use the arrow keys to move it, press a place to pick it. Plus and minus zoom.",
 	loading: "Loading the map…",
 	failed: "The map could not be loaded. Check your connection and reload the page.",
@@ -851,6 +905,11 @@ var Z = (e, t) => (e ?? new URL("..", t).href).replace(/\/$/, ""), Q = /* @__PUR
 	"layer-weather": "Weather",
 	"layer-wingas": "Wingas",
 	"layer-zones": "Zones",
+	"layers-colour": "Colours over the map",
+	"layers-moves": "What moves",
+	"layers-places": "Places",
+	"layers-sky": "Seasons and sky",
+	"layers-ways": "Roads and travel",
 	"land-forests": "Forests",
 	"land-highlands": "Highlands",
 	"land-lowlands": "Lowlands",
@@ -874,5 +933,5 @@ var Z = (e, t) => (e ?? new URL("..", t).href).replace(/\/$/, ""), Q = /* @__PUR
 	"danger-bandits": "Bandits",
 	"danger-hash": "Hash",
 	"danger-nature": "Nature"
-}, $ = (e) => (t = {}) => (n, r = {}) => (t[n] ?? e[n]).replace(/\{(\w+)\}/g, (e, t) => r[t] ?? e), ae = $(ie);
-export { m as A, te as C, D, E, t as F, i as I, o as L, _ as M, y as N, v as O, e as P, s as R, C as S, w as T, I as _, Y as a, k as b, q as c, W as d, V as f, P as g, R as h, re as i, S as j, f as k, K as l, z as m, $ as n, X as o, U as p, Z as r, ne as s, ae as t, B as u, M as v, T as w, A as x, F as y, a as z };
+}, $ = (e) => (t = {}) => (n, r = {}) => (t[n] ?? e[n]).replace(/\{(\w+)\}/g, (e, t) => r[t] ?? e), ie = $(re);
+export { h as A, O as C, ee as D, D as E, t as F, i as I, o as L, v as M, b as N, y as O, e as P, s as R, w as S, T, L as _, Y as a, A as b, q as c, W as d, H as f, F as g, z as h, ne as i, C as j, p as k, K as l, B as m, $ as n, X as o, U as p, Z as r, te as s, ie as t, V as u, N as v, E as w, j as x, I as y, a as z };

@@ -1,4 +1,4 @@
-import { C as e, E as t, I as n } from "./words-4rpcFWJd.js";
+import { C as e, E as t, I as n } from "./words-Cl1QzL03.js";
 // src/atlas/regions.ts
 var r = [
 	"forests",
