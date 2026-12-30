@@ -1,7 +1,7 @@
 {
  "_about": [
   "The Tech Specs page (/tech-specs/, issue #485, modelled on Sinoi the Fisherman's and Deovandski.com's): how the website and its gadgets work, and why. tools/tech_specs.py builds it from this file; edit it here, never in the page.",
-  "Each spec has an id, a title and a body of blocks: {'chart': …} (a FlowChart, tools/flow_chart.py), {'sheet': [[label, '…'], …]} (the spec sheet: sources, code, what it publishes, what it saves; values may hold HTML), {'p': '…'} (a paragraph, HTML allowed), {'why': [[term, '…'], …]} (a list of reasons), {'code': '…'} (a few lines of code or steps, kept as written). A formal spec reads in that order: the chart, the sheet, the words, the reasons.",
+  "Each spec has an id, a title and a body of blocks: {'chart': …} (a FlowChart, src/components/FlowChart.astro), {'sheet': [[label, '…'], …]} (the spec sheet: sources, code, what it publishes, what it saves; values may hold HTML), {'p': '…'} (a paragraph, HTML allowed), {'why': [[term, '…'], …]} (a list of reasons), {'code': '…'} (a few lines of code or steps, kept as written). A formal spec reads in that order: the chart, the sheet, the words, the reasons.",
   "'doc' is the document table at the top of the page (purpose, scope, status, conventions), in the same form as a sheet. The page is in the header's main menu (NAV in src/lib/site.ts) and the footer.",
   "The stats over the specs are counted by the build, never typed (tools/tech_specs.py, stats()). Keep numbers that change out of the text: they would make the translations stale.",
   "When something a spec describes changes, change the spec in the same pull request. The reasons come from CLAUDE.md, the issues named, PRIVACY.md and AI-DISCLOSURE.md; one we worked out ourselves says so."

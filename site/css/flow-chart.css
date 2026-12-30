@@ -1,9 +1,9 @@
-/* FlowChart: a flowchart in plain HTML and CSS, written by tools/flow_chart.py (the Tech Specs page, #485).
+/* FlowChart: a flowchart in plain HTML and CSS, written by src/components/FlowChart.astro (the Tech Specs page, #485).
    Copied from Deovandski/Sinoi-the-fisherman site/flow-chart.css (#314 there), itself ported from Deovandski/Deovandski
    src/components/reusable/FlowChart.astro (#401 there); the markup and these styles match both, so a fix in one carries
    over to the others.
 
-   Usage: <link rel="stylesheet" href="flow-chart.css">, then put render({...}) from tools/flow_chart.py in the page:
+   Usage: <link rel="stylesheet" href="flow-chart.css">, then put <FlowChart> (src/components/FlowChart.astro) in the page:
      <figure class="fc" data-across> <figcaption class="fc__title">…</figcaption>
        <div class="fc__box"><ol class="fc__chain"><li class="fc__item"><div class="fc__node fc__node--start">…</div></li>…</ol></div>
      </figure>

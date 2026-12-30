@@ -1,0 +1,10 @@
+---
+/* A page of the old blog, kept as it was: the FAQ and the Afterwords. */
+import BlogSource from "../components/BlogSource.astro";
+import type { AboutData } from "../lib/views";
+type Props = AboutData;
+const { title, sections, source } = Astro.props;
+---
+<h1>{title}</h1>
+{sections.map((s) => <Fragment>{s.heading && <h2 id={s.id}>{s.heading}</h2>}<Fragment set:html={s.html} /></Fragment>)}
+<BlogSource {...source} />

@@ -1,5 +1,5 @@
 /*
- * LineChart (reusable component): HTML from line_chart_html() in tools/line_chart.py, script site/js/line-chart.js.
+ * LineChart (reusable component): HTML from src/components/LineChart.astro, script site/js/line-chart.js.
  * Theme it on the chart or anything around it: --lc-1 and --lc-2 (the lines, told apart by colour-blind readers too),
  * --lc-surface (what's behind the chart), --lc-ink, --lc-muted, --lc-grid, --lc-on and --lc-on-ink (the pressed button).
  */

@@ -5,7 +5,7 @@
 // (src/components/reusable/PhotoQuiz.astro, the Traveler tab's "Where in the World Was Deo?", #290) for #151, with
 // the picture made optional so text questions work too.
 //
-// Usage: quiz_card_html(…) in tools/build.py writes
+// Usage: <QuizCard> (src/components/QuizCard.astro) writes
 //   <div class="quiz-card" data-quiz-card data-rounds="10" data-choices="4" data-save="hoow-trivia" data-track-seen>
 //     … the board, the score card, the helper button (its sprite inside) …
 //     <div class="quiz-card__strings" hidden><span data-k="score">Score</span>…</div>   (every word it shows)

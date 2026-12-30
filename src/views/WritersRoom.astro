@@ -1,0 +1,139 @@
+---
+/* /writers-room/: one page for writers and people looking for inspiration, in Behind The Scenes, with its own colours in
+   both themes (site/css/writers-room.css). Its words are content/writers-room.json, and nothing in it is part of the lore.
+   Opened in Public, it shows only what it is, and asks (data-ask-on-open, in site/js/app.js). */
+import LineChart from "../components/LineChart.astro";
+import PickOne from "../components/PickOne.astro";
+import RoomBlocks from "../components/RoomBlocks.astro";
+import RoomPicture from "../components/RoomPicture.astro";
+import SeasonMap from "../components/SeasonMap.astro";
+import { shows } from "../lib/pick-one";
+import type { WritersRoomData } from "../lib/views";
+type Props = WritersRoomData;
+const { title, gate, banner, intro, jump, switch: version, dream, map, seasons, versions, count, drafts, mind, course, papers } = Astro.props;
+const versionChoices = [{ value: "short", text: version.short }, { value: "raw", text: version.raw }];
+const { now, left } = count;
+const say = (n: number) => n.toLocaleString("en-US");
+const last = drafts.heads.length - 1;
+---
+<h1>{title}</h1>
+<div class="layer public-only gate" data-ask-on-open><p>{gate}</p><button class="btn" data-go-bts="room">Show Behind The Scenes</button></div>
+<div class="room layer bts">
+  <p class="room__banner"><b>{banner[0]}</b> {banner[1]}</p>
+  <p>{intro}</p>
+  <nav class="room__jump" aria-label="On this page">{Object.entries(jump).map(([id, text]) => <a href={`#${id}`}>{text}</a>)}</nav>
+
+  <section id="dream">
+    <h2>{dream.title}</h2>
+    <p class="room__note">{dream.note}</p>
+    <PickOne name="version" label={version.label} choices={versionChoices} class="room__switch" />
+    <div {...shows("version", "short", true)}><RoomBlocks blocks={dream.short} /></div>
+    <div class="room__raw" {...shows("version", "raw")}><p class="room__small">{dream.raw_note}</p><RoomBlocks blocks={dream.raw} /></div>
+  </section>
+
+  <section id="map">
+    <h2>{map.title}</h2>
+    <p>{map.intro}</p>
+    <div class="room__map">
+      {map.stages.map((s, i) => <figure {...shows("map", String(i + 1), i === 0)}><RoomPicture picture={s.picture} gallery="writers-room-map" /><figcaption><b>{s.title}.</b> <span>{s.text}</span></figcaption></figure>)}
+    </div>
+    <PickOne name="map" label={map.label} choices={map.stages.map((s, i) => ({ value: String(i + 1), text: s.title, picture: { ...s.picture, src: s.picture.thumb } }))} class="room__thumbs" />
+  </section>
+
+  <section id="seasons">
+    <h2>{seasons.title}</h2>
+    <p class="room__small">{seasons.by}</p>
+    <p class="room__note">{seasons.credit}</p>
+    {seasons.intro.map((x) => <p>{x}</p>)}
+    <SeasonMap picture={seasons.picture} months={seasons.months} words={seasons.map} spots={seasons.map.spots} />
+    {seasons.parts.map((part) => (
+      <Fragment>
+      <h3>{part.title}</h3>
+      <RoomBlocks blocks={part.blocks} />
+      {part.pictures.length > 0 && <div class="room__pictures">{part.pictures.map((p) => <figure><RoomPicture picture={p.picture} gallery="writers-room-seasons" /><figcaption>{p.text}</figcaption></figure>)}</div>}
+      {part.links.length > 0 && <ul class="room__small">{part.links.map(([text, href]) => <li><a href={href}>{text}</a></li>)}</ul>}
+      </Fragment>
+    ))}
+  </section>
+
+  <section id="versions">
+    <h2>{versions.title}</h2>
+    <p>{versions.intro}</p>
+    <PickOne name="version" label={version.label} choices={versionChoices} class="room__switch" />
+    <PickOne name="old" label={versions.label} choices={versions.list.map((v, i) => ({ value: String(i + 1), text: v.title }))} class="room__tabs" />
+    {versions.list.map((v, i) => (
+      <div {...shows("old", String(i + 1), i === 0)}>
+        <div class="room__steps" {...shows("version", "short", true)}>{v.short.map(([name, when, text]) => <div><h3>{name}</h3><p class="room__small">{when}</p><p>{text}</p></div>)}</div>
+        <div class="room__raw" {...shows("version", "raw")}><p class="room__small"><span>{v.raw.from}.</span>{!v.raw.picture && <> <span>{versions.raw_note}</span></>}</p>{v.raw.lines.map((x) => <p>{x}</p>)}</div>
+        {v.raw.picture && <p class="room__drawing"><RoomPicture picture={v.raw.picture} /></p>}
+      </div>
+    ))}
+  </section>
+
+  <section id="count">
+    <h2>{count.title}</h2>
+    <p>{count.intro}</p>
+    <div class="room__totals line-chart">
+      <p class="room__total"><b translate="no">{say(now.notes.words + now.novels.words)}</b> <span>{count.words_all}</span></p>
+      <p class="room__total"><b translate="no">{say(now.notes.lines + now.novels.lines)}</b> <span>{count.lines_all}</span></p>
+      {([[count.notes, now.notes], [count.novels, now.novels]] as const).map(([name, n], i) => (
+        <div>
+          <h3><i class={`line-chart__key line-chart__key--${i + 1}`} aria-hidden="true"></i> <span>{name}</span></h3>
+          <p><b translate="no">{say(n.words)}</b> <span>{count.words}</span></p>
+          <p><b translate="no">{say(n.lines)}</b> <span>{count.lines}</span></p>
+        </div>
+      ))}
+    </div>
+    <LineChart series={[count.notes, count.novels]} measures={count.units} marks={count.marks} label={count.chart_label} table={count.table} heads={count.heads} switch={count.unit_label} note={count.table_note}
+      rows={count.rows.map(([date, words, lines, novelWords, novelLines]) => ({ date, values: [[words, lines], [novelWords, novelLines]] }))} />
+    <ol class="room__key">{count.key.map((x) => <li>{x}</li>)}</ol>
+    <div class="room__two">
+      <ul class="room__finds">{count.finds.map(([found, text]) => <li><b>{found}</b> {text}</li>)}</ul>
+      <div>
+        <h3>{left.title}</h3>
+        <ul class="room__bars">{left.rows.map(([when, percent]) => <li><span>{when}</span><i aria-hidden="true"><b style={`width:${percent}%`}></b></i><span translate="no">{percent}%</span></li>)}</ul>
+        <p class="room__small">{left.note}</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="drafts">
+    <h2>{drafts.title}</h2>
+    <p>{drafts.intro}</p>
+    <ol class="room__tries">
+      {drafts.list.map((d) => (
+        <li>
+          <h3>{d.title}</h3>
+          <p class="room__small">{d.when}</p>
+          {d.text.map((x, i) => <div><h4>{drafts.heads[i]}</h4><p>{x}</p></div>)}
+          <div><h4>{drafts.heads[last]}</h4><blockquote><p>{d.quote}</p></blockquote></div>
+        </li>
+      ))}
+    </ol>
+    <p>{drafts.after}</p>
+    <div class="room__halves">{drafts.columns.map((c) => <div><RoomBlocks blocks={c} /></div>)}</div>
+  </section>
+
+  <section id="mind">
+    <h2>{mind.title}</h2>
+    <div class="room__halves">{mind.columns.map((c) => <div><RoomBlocks blocks={c} /></div>)}</div>
+  </section>
+
+  <section id="course">
+    <h2>{course.title}</h2>
+    <p>{course.intro}</p>
+    <ol class="room__course">
+      {course.lessons.map((x) => <li><h3>{x.title}</h3><p class="room__small">{x.time}</p><p>{x.text}</p><p class="room__turn"><b>{course.turn}</b> {x.turn}</p></li>)}
+    </ol>
+    <h3>{course.sheet.title}</h3>
+    <p>{course.sheet.intro}</p>
+    <div class="room__sheet" data-room-sheet>{course.sheet.lines.map((x) => <p>{x}</p>)}</div>
+    <button type="button" class="room__copy" data-room-copy><span data-k="copy">{course.sheet.copy}</span><span data-k="copied" hidden>{course.sheet.copied}</span><span data-k="failed" hidden>{course.sheet.failed}</span></button>
+  </section>
+
+  <section id="papers">
+    <h2>{papers.title}</h2>
+    <p>{papers.text}</p>
+    <p><a class="room__copy" href="/white-papers/">{papers.button}</a></p>
+  </section>
+</div>

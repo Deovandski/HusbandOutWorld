@@ -4,7 +4,7 @@
 // Ported from Deovandski/Deovandski-repo-template (src/components/reusable/TerminalScreen.astro, template#19):
 // same classes, events and timing.
 //
-// Usage: terminal_screen_html(inner_html, label=, title=, duration=, wait=) in tools/build.py writes
+// Usage: <TerminalScreen label="…" title="…" wait> (src/components/TerminalScreen.astro) writes
 //   <div role="region" dir="ltr" class="terminal" data-terminal data-duration="1800" [data-wait] aria-label="…">
 //     <div class="terminal__bar" aria-hidden="true" translate="no">… title …</div>
 //     <div class="terminal__screen" translate="no" tabindex="0"> lines … <span class="terminal__cursor"></span></div>

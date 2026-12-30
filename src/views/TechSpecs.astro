@@ -1,0 +1,33 @@
+---
+/* /tech-specs/ (#485): how the website and its gadgets work, and why. It reads as a formal spec: a document table at the
+   top, then each spec numbered, with its flowchart, its spec sheet and its reasons. Its words are content/tech-specs.json,
+   its own look is site/css/tech-specs.css. */
+import FlowChart from "../components/FlowChart.astro";
+import SpecSheet from "../components/SpecSheet.astro";
+import type { TechSpecsData } from "../lib/views";
+type Props = TechSpecsData;
+const { kicker, title, lede, intro, doc, stats, specs } = Astro.props;
+---
+<section class="specs">
+  <header class="specs__head">
+    <p class="specs__kicker">{kicker}</p>
+    <h1>{title}</h1>
+    <p class="specs__lede">{lede}</p>
+    <p set:html={intro} />
+    {doc.length > 0 && <SpecSheet rows={doc} class="specs__doc" />}
+  </header>
+  <ul class="specs__stats">{stats.map((s) => <li><b translate="no">{s.n.toLocaleString("en-US")}</b><span>{s.label}</span></li>)}</ul>
+  {specs.map((spec, i) => (
+    <section class="spec" id={spec.id}>
+      <p class="spec__n" translate="no">SPEC {String(i + 1).padStart(2, "0")}</p>
+      <h2>{spec.title}</h2>
+      {spec.body.map((b) => (
+        "chart" in b ? <FlowChart {...b.chart} />
+        : "p" in b ? <p set:html={b.p} />
+        : "code" in b ? <pre class="spec__code" translate="no"><code>{b.code}</code></pre>
+        : "why" in b ? <dl class="spec__why">{b.why.map(([term, reason]) => <Fragment><dt>{term}</dt><dd>{reason}</dd></Fragment>)}</dl>
+        : <SpecSheet rows={b.sheet} class="spec__sheet" />
+      ))}
+    </section>
+  ))}
+</section>

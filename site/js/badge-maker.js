@@ -1,5 +1,5 @@
 // BadgeMaker (reusable component): readers make their own Forway badge and save it as a picture, a drawing or a page to
-// print. HTML: badge_maker_html() in tools/badge_maker.py; styles: site/css/badge-maker.css. No other script is needed.
+// print. HTML: src/components/BadgeMaker.astro; styles: site/css/badge-maker.css. No other script is needed.
 //
 //   <div class="badge-maker" data-badge-maker data-art="/data/badge-maker/" data-version="?v=1a2b3c">…</div>
 //

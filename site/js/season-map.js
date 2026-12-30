@@ -2,7 +2,7 @@
 // original map was drawn by Mitsukiven and Feiourm; on top of it, AI was used to change its layers for the seasons. The
 // pictures and the days are Vraki Atlas's (content/seasons/, published at /data/seasons/). Styles: site/css/season-map.css.
 //
-// ON A PAGE. season_map_html() in tools/seasons.py writes the markup: the map, a slider for the day, one for the snow, a
+// ON A PAGE. src/components/SeasonMap.astro writes the markup: the map, a slider for the day, one for the snow, a
 // button that plays the year, and buttons for a closer look. Every word is in the markup, so it gets translated.
 //
 //   <div class="season-map" data-season-map="/data/seasons/"> … </div>

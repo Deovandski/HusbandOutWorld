@@ -1,4 +1,4 @@
-/* BadgeMaker (reusable component): badge_maker_html() in tools/badge_maker.py, script site/js/badge-maker.js.
+/* BadgeMaker (reusable component): src/components/BadgeMaker.astro, script site/js/badge-maker.js.
    Theme it with --badge-maker-ink, -muted, -line, -field, -accent and -on-accent; without them it follows the page's own. */
 .badge-maker {
   --bm-ink: var(--badge-maker-ink, var(--ink, #1d2b2c)); --bm-muted: var(--badge-maker-muted, var(--ink2, #5a6461));

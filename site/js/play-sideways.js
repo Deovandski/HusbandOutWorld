@@ -6,7 +6,7 @@
 // Adapted from Deovandski/Deovandski (src/components/GimmickPlay.astro, its "turn your phone sideways"
 // screen) for #128, without the tab and FastTab parts that only that site has.
 //
-// Usage: play_sideways_html(title, inner_html) in tools/build.py writes
+// Usage: <PlaySideways title="…"> (src/components/PlaySideways.astro) writes
 //   <div class="play-sideways">
 //     <div class="play-sideways__gate" role="group" aria-label="…: turn your phone sideways" hidden>
 //       … icon, title, "Turn your phone sideways to play." …

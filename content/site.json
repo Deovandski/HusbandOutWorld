@@ -853,7 +853,7 @@
       }
     ],
     "bagarisa": {
-        "_about": "The Bagarisa that helps in the Playground's quizzes (#151): 32 x 32 pixel shapes after Illustrations/Fauna/Bagarisa.png, drawn by pixel_bagarisa_html(). `asleep` and `awake` are drawn over `body` (awake: eye open, tusk lit).",
+        "_about": "The Bagarisa that helps in the Playground's quizzes (#151): 32 x 32 pixel shapes after Illustrations/Fauna/Bagarisa.png, drawn by src/components/PixelBagarisa.astro. `asleep` and `awake` are drawn over `body` (awake: eye open, tusk lit).",
         "label": "A pixel-art Bagarisa",
         "box": [0, 3, 32, 25],
         "body": [

@@ -102,7 +102,6 @@ def build(b, m):
     cfg = m.CFG.get('blog', {})
     name = cfg.get('public', 'blog.md')
     url = cfg.get('url', '/blog/')
-    esc = m.esc
     meta, intro, secs = m.parse_public(name)
     md = '\n\n'.join([intro['md']] + [(f'## {s["heading"]}\n\n' if s['heading'] else '') + s['md'] for s in secs])
 
@@ -155,17 +154,11 @@ def build(b, m):
         # no position number: adding a photo would renumber every later one and change its text in every translation
         alt = desc or 'Photo from the final blog post' + (f', {when}' if when else '')
         caption = ' · '.join(x for x in (when, desc) if x)
-        # one card per photo: its caption (date, then the author's description) above it, like the Cat Dad tab
-        tiles.append(f'<li><p class="photo-caption" aria-hidden="true" title="{esc(caption)}">{esc(caption or "Undated")}</p>'
-                     f'<a class="img-link" href="{p["full"]}" data-full="{p["full"]}" data-gallery="blog" data-caption="{esc(caption)}">'
-                     f'<img src="{p["thumb"]}" alt="{esc(alt)}" width="{THUMB}" height="{THUMB}" loading="lazy" decoding="async"></a></li>')
+        tiles.append({'full': p['full'], 'thumb': p['thumb'], 'alt': alt, 'caption': caption})
     text_html = b.r.render(text_md, base=m.PUB, origin=name)
     # a picture kept in the text stands on its own line, centered
     text_html = re.sub(r'<p>\s*(<a class="img-link"[^>]*><img[^>]*></a>)\s*</p>', r'<figure class="blog-inline">\1</figure>', text_html)
-    page.html = ('<h1>Blog</h1>' + text_html
-                 + (f'<ul class="photo-grid" aria-label="Photos from the final blog post">{"".join(tiles)}</ul>' if tiles else '')
-                 + f'<p class="src">From the original blog page: <a href="{esc(meta.get("original_url", ""))}">{esc(meta.get("original_url", ""))}</a> '
-                   f'(archived in <a href="{m.gh_link(os.path.join(m.PUB, name))}">{esc(m.rel(os.path.join(m.PUB, name)))}</a>)</p>')
+    page.view = ('blog', {'textHtml': text_html, 'photos': tiles, 'size': THUMB, 'source': m.blog_source(name, meta)})
     page.md_public = ('# Blog\n\n' + text_md + '\n\n## Photos\n\n'
                       + '\n'.join(f'- [{pretty(p.get("date", "")) or "Undated photo"}]({p["full"]})'
                                   + (f': {p["description"].strip()}' if (p.get('description') or '').strip() else '') for p in photos))

@@ -4,7 +4,7 @@
 // character. Made for Vraki Writing Practice (#151); the drawing surface follows Deovandski/Deovandski's
 // DrawingPad.astro (Pointer Events, pen and touch).
 //
-// Usage: vraki_practice_html(…) in tools/build.py writes
+// Usage: <StrokePractice> (src/components/StrokePractice.astro) writes
 //   <div class="stroke-practice" data-stroke-practice data-save="hoow-vraki-writing" data-font="Vraki">
 //     … a picker (<select class="stroke-practice__pick">, option values are the text to write), Trace / From memory,
 //       the canvas, Undo / Clear / Show me / Check, the result …

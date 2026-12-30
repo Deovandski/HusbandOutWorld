@@ -1,4 +1,4 @@
-// "Stats for nerds" (/debug/, #146): fills every [data-v] value of the terminal that debug_page() in tools/build.py
+// "Stats for nerds" (/debug/, #146): fills every [data-v] value of the terminal that src/views/Debug.astro
 // writes, then starts the typing (site/js/terminal-screen.js). Build facts come from /stats.json (write_stats() in
 // tools/build.py); the rest is what this browser tells the page. Nothing is saved or sent anywhere: the only requests
 // are stats.json itself (once, plus three timed HEAD requests for "Ping"). A browser that doesn't share something

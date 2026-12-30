@@ -1,4 +1,4 @@
-/* Pixel Bagarisa (reusable component): see pixel_bagarisa_html() in tools/build.py. Drawn after
+/* Pixel Bagarisa (reusable component): see src/components/PixelBagarisa.astro. Drawn after
    Illustrations/Fauna/Bagarisa.png. data-awake="true" on .pixel-bagarisa opens its eye and lights its tusk.
    Theme: --bagarisa-size (its width, 132px). Reduced motion: it stands still. */
 .pixel-bagarisa { position: relative; display: inline-block; width: var(--bagarisa-size, 132px); aspect-ratio: 32 / 25; }

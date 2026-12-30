@@ -1,0 +1,34 @@
+---
+/* Reusable component: the world map with a year to move through (script site/js/season-map.js, styles
+   site/css/season-map.css, pictures and rules in content/seasons/). Its controls show once the script runs. Until then,
+   and in a browser that can't, it is a picture of the map in summer.
+
+     <SeasonMap picture={{ src: "/media/world-map.png", alt: "…" }} months={[["Asa", 91], …]} words={…} spots={[["The whole map", 0.5, 0.5, 1]]} />
+
+   picture: the map itself. months: their names and days, from content/seasons/seasons.json. words: its texts
+   (content/writers-room.json › "seasons" › "map" has them all), and "start", the day it opens on, a day of summer.
+   spots: the places to look at closely: [name, x, y, how much bigger], where x and y are parts of the picture. */
+import type { Picture, SeasonWords } from "../lib/views";
+interface Props { picture: Picture; months: [string, number][]; words: SeasonWords; spots: [string, number, number, number][]; src?: string }
+const { picture, months, words, spots, src = "/data/seasons/" } = Astro.props;
+const days = months.reduce((n, [, d]) => n + d, 0);
+let month = 0, date = words.start;
+while (date >= months[month]![1]) date -= months[month++]![1];
+const SAID = ["spring", "summer", "fall", "winter", "turning", "loading", "failed"] as const;
+---
+<div class="season-map" data-season-map={src} data-no-zoom>
+  <div class="season-map__frame"><div class="season-map__inner"><img src={picture.src} alt={picture.alt} width="2400" height="1200" loading="lazy"></div></div>
+  <div class="season-map__tools" hidden>
+    <div class="season-map__year">
+      <button type="button" data-season-play aria-pressed="false"><span data-k="play">{words.play}</span><span data-k="stop" hidden>{words.stop}</span></button>
+      <p class="season-map__now" aria-live="off"><b data-season-name>{words.summer}</b> <span data-season-date>{months[month]![0]} {date + 1}</span></p>
+    </div>
+    <label class="season-map__slide"><span>{words.day}</span><input type="range" min="0" max={days - 1} step="1" value={words.start} data-season-day></label>
+    <div class="season-map__months" aria-hidden="true">{months.map(([name, d]) => <span style={`flex:${d}`}>{name}</span>)}</div>
+    <label class="season-map__slide"><span>{words.snow}</span><input type="range" min="0" max="100" step="5" value="0" data-season-snow></label>
+    <div class="season-map__spots" role="group" aria-label={words.look}>
+      {spots.map(([name, x, y, zoom], k) => <button type="button" data-season-spot={`${x},${y},${zoom}`} aria-pressed={k ? "false" : "true"}>{name}</button>)}
+    </div>
+  </div>
+  <div class="season-map__words" hidden>{SAID.map((k) => <span data-k={k}>{words[k]}</span>)}{months.map(([name], k) => <span data-k={`month-${k}`}>{name}</span>)}</div>
+</div>

@@ -1,5 +1,5 @@
 // PickOne (reusable component): a row of buttons where one is pressed, and only what belongs to it shows. For a switch
-// between two versions of a text, tabs, or a picture and its thumbnails. HTML: pick_html() in tools/pick_one.py.
+// between two versions of a text, tabs, or a picture and its thumbnails. HTML: src/components/PickOne.astro.
 //
 //   <div class="pick" role="group" aria-label="Which version to read" data-pick="version">
 //     <button type="button" data-value="short" aria-pressed="true">Short version</button>

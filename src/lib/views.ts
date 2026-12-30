@@ -4,6 +4,27 @@
    A page whose kind is "html" is still drawn in Python. */
 
 export interface Picture { src: string; alt: string; width?: number | null; height?: number | null }
+/** Where a page of the old blog comes from. */
+export interface BlogPageSource { url: string; file: string; href: string }
+
+export interface AboutData {
+  title: string;
+  /** A section without a heading is what comes before the first one. */
+  sections: { id: string; heading: string; html: string }[];
+  source: BlogPageSource;
+}
+
+export interface BlogData {
+  textHtml: string;
+  /** Oldest first, each named by its day. */
+  photos: { full: string; thumb: string; alt: string; caption: string }[];
+  /** Every tile is a square this wide. */
+  size: number;
+  source: BlogPageSource;
+}
+
+export interface GalleryData { folders: { id: string; name: string; pictures: { url: string; thumb: string; alt: string; name: string }[] }[] }
+
 export interface EpisodeLink { url: string; n: number; title: string; vol: number; thumb: string }
 
 export interface HomeData {
@@ -90,10 +111,131 @@ export interface NotFoundData {
   pictureHtml: string;
 }
 
+/** A step of a FlowChart (src/components/FlowChart.astro says what each kind looks like). */
+export interface FlowStep {
+  title: string; text?: string; icon?: string; code?: string;
+  kind?: "step" | "start" | "end" | "decision" | "store" | "warn";
+  branches?: { label: string; steps: FlowStep[] }[];
+}
+export interface FlowChartData { title?: string; across?: boolean; steps: FlowStep[]; caption?: string; words?: Record<string, string> }
+
+/** content/tech-specs.json, with its stats counted. Text in "p", "doc", "sheet" and "intro" may hold HTML. */
+export interface TechSpecsData {
+  kicker: string; title: string; lede: string; intro: string;
+  doc: string[][];
+  stats: { n: number; label: string }[];
+  specs: { id: string; title: string; body: SpecBlock[] }[];
+}
+export type SpecBlock = { chart: FlowChartData } | { p: string } | { code: string } | { why: string[][] } | { sheet: string[][] };
+
+export interface DartsGame {
+  players: Record<"you" | "rival", { name: string; darts: string; color: string; feather: string }>;
+  dartsPerPlayer: number; roundSeconds: number;
+  script: { who: string; text: string }[];
+}
+
+/** content/minari.json, each piece with its picture and address in the World Lore. */
+export interface MinariGame {
+  rules: { statuesPerPlayer: number; floraPerPlayer: number; lanes: number; roundsToWin: number; homeBonus: number; heightBonus: number };
+  terrains: { id: string; color: string }[];
+  regions: { name: string; lore: string }[];
+  statues: { name: string; lore: string; img: string }[];
+  flora: { name: string; lore: string; img: string }[];
+  opponents: { name: string; id: string; level: string; lore: string; img: string }[];
+}
+
+export interface Quiz {
+  bank: ({ answer: string; kind: string; img: string; alt: string; more: string } | { id: string; q: string; options: string[]; right: number; more: string })[];
+  answers?: { key: string; name: string; kind: string; group?: string }[];
+  facts?: { key: string; text: string }[];
+  chatter?: string[];
+  words?: Record<string, string>;
+  save?: string; rounds?: number; choices?: number; trackSeen?: boolean; hello?: string;
+}
+
+export interface Strokes { grid: unknown; glyphs: unknown }
+export type StrokeWords = Record<"pick" | "next" | "mode" | "trace" | "memory" | "canvasLabel" | "undo" | "clear" | "show" | "check" | "space", string>;
+
+type BadgeFile = typeof import("../../content/badge-maker.json");
+export interface BadgeMakerData {
+  words: BadgeFile["words"];
+  ranks: { id: string; label: string; wood: string; ink: string; balls: string[] }[];
+  /** The badges from the books. One without an energy has none written. */
+  presets: { id: string; name: string; place: string; guild: string; rank: string; energy?: number }[];
+  start: string;
+  art: string;
+  version: string;
+  places: string[];
+  guilds: string[];
+  lore: { url: string; text: string };
+}
+
+export interface BadgePageData { title: string; intro: string; badge: BadgeMakerData }
+
+/** What is inside a FastTab of the Playground: a game, or a button to one on its own website. */
+export type Game =
+  | { kind: "badge-maker"; badge: BadgeMakerData; page: string }
+  | { kind: "iso-darts"; game: DartsGame; save: string }
+  | { kind: "link"; url: string; button: string }
+  | { kind: "minari"; game: MinariGame; save: string }
+  | { kind: "quiz"; quiz: Quiz }
+  | { kind: "stroke-practice"; strokes: Strokes; practice: { label: string; items: string[] }[]; words: StrokeWords; save: string };
+
+/** The games are A to Z, sorted in Python; `n` is a game's permanent number in the share code. */
+export interface PlaygroundData { games: { id: string; n: number; title: string; introHtml: string; play: Game }[] }
+
+/** The words of the SeasonMap, and the day it opens on. */
+export type SeasonWords = Record<"day" | "snow" | "play" | "stop" | "look" | "spring" | "summer" | "fall" | "winter" | "turning" | "loading" | "failed", string> & { start: number };
+
+/** A block of The Writers' Room: its kind (h, p, turn, quote) and its text. */
+export type RoomBlock = string[];
+export interface RoomPicture extends Picture { thumb: string }
+
+/** content/writers-room.json, with its pictures looked up and the words of today counted. */
+export interface WritersRoomData {
+  title: string; gate: string; banner: string[]; intro: string;
+  jump: Record<string, string>;
+  switch: { label: string; short: string; raw: string };
+  dream: { title: string; note: string; short: RoomBlock[]; raw_note: string; raw: RoomBlock[] };
+  map: { title: string; intro: string; label: string; stages: { title: string; text: string; picture: RoomPicture }[] };
+  seasons: {
+    title: string; by: string; credit: string; intro: string[];
+    map: SeasonWords & { spots: [string, number, number, number][] };
+    months: [string, number][];
+    picture: Picture;
+    parts: { title: string; blocks: RoomBlock[]; pictures: { picture: RoomPicture; text: string }[]; links: string[][] }[];
+  };
+  versions: {
+    title: string; intro: string; label: string; raw_note: string;
+    list: { title: string; short: string[][]; raw: { from: string; lines: string[]; picture: RoomPicture | null } }[];
+  };
+  count: {
+    title: string; intro: string; words_all: string; lines_all: string; words: string; lines: string; notes: string; novels: string;
+    unit_label: string; units: string[]; chart_label: string; table: string; heads: string[]; table_note: string;
+    /** A day, the notes' words and lines, then the novels'. The last one is today's. */
+    rows: [string, number | null, number | null, number | null, number | null][];
+    now: { notes: { words: number; lines: number }; novels: { words: number; lines: number } };
+    marks: [string, number, number][]; key: string[]; finds: string[][];
+    left: { title: string; rows: [string, number][]; note: string };
+  };
+  drafts: { title: string; intro: string; heads: string[]; list: { title: string; when: string; text: string[]; quote: string }[]; after: string; columns: RoomBlock[][] };
+  mind: { title: string; columns: RoomBlock[][] };
+  course: {
+    title: string; intro: string; turn: string; lessons: { title: string; time: string; text: string; turn: string }[];
+    sheet: { title: string; intro: string; lines: string[]; copy: string; copied: string; failed: string };
+  };
+  papers: { title: string; text: string; button: string };
+}
+
 /** One line for each kind of page. */
 export type View =
   | { kind: "html"; data: string }
+  | { kind: "about"; data: AboutData }
+  | { kind: "badge-maker"; data: BadgePageData }
+  | { kind: "blog"; data: BlogData }
+  | { kind: "debug"; data: null }
   | { kind: "episode"; data: EpisodeData }
+  | { kind: "gallery"; data: GalleryData }
   | { kind: "home"; data: HomeData }
   | { kind: "lore"; data: LoreData }
   | { kind: "mood-guide"; data: MoodGuideData }
@@ -101,5 +243,8 @@ export type View =
   | { kind: "novel"; data: NovelData }
   | { kind: "paper"; data: PaperData }
   | { kind: "papers"; data: PapersData }
+  | { kind: "playground"; data: PlaygroundData }
   | { kind: "search"; data: null }
-  | { kind: "webcomic"; data: WebcomicData };
+  | { kind: "tech-specs"; data: TechSpecsData }
+  | { kind: "webcomic"; data: WebcomicData }
+  | { kind: "writers-room"; data: WritersRoomData };

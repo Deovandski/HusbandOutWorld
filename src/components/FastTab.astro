@@ -1,0 +1,12 @@
+---
+/* Reusable component: a FastTab, a collapsible section in the style of Dynamics 365 F&O (script site/js/fast-tab.js,
+   styles site/css/fast-tab.css), ported from Deovandski/Deovandski (FastTab.astro) for #151.
+
+     <FastTab title="Minari" id="minari" bit={2}>…</FastTab>
+
+   id: /page/#id opens it. summary: the text on the right while it's closed (a game changes it with a "fasttab:summary"
+   event). bit: its permanent number in a share code (data-fasttabs-share on a container); never change or reuse one. */
+interface Props { title: string; id?: string; summary?: string; bit?: number }
+const { title, id, summary = "", bit } = Astro.props;
+---
+<details class="fasttab" id={id} data-bit={bit}><summary class="fasttab__header"><span class="fasttab__title">{title}</span><span class="fasttab__summary" data-fasttab-summary>{summary}</span><svg class="fasttab__chevron" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="fasttab__body"><slot /></div></details>

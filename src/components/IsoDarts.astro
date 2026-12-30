@@ -1,0 +1,53 @@
+---
+/* Reusable component: a darts scene in an isometric room, then a timed round on a board of coloured territories (script
+   site/js/iso-darts.js, styles site/css/iso-darts.css), ported from Deovandski/Deovandski (IsoDarts.astro).
+
+     <IsoDarts title="Territory Snipping" uid="territory-snipping" game={game} save="hoow-territory-snipping" />
+
+   game: the JSON in content/territory-snipping.json. uid: keeps the picture's ids apart when there are several on a page.
+   save: the local storage key of the best score. heading: false leaves the title out. Every word the game shows is in the
+   hidden .iso-darts__strings block, so the translations reach it ({name} slots stay as they are). */
+import type { DartsGame } from "../lib/views";
+interface Props { title: string; uid: string; game: DartsGame; save?: string; heading?: boolean }
+const { title, uid, game, save, heading = true } = Astro.props;
+const WORDS: Record<string, string> = {
+  you: game.players.you.name, rival: game.players.rival.name,
+  ...Object.fromEntries(game.script.map((s, i) => [`line${i}`, s.text])),
+  ringCentre: "Yellow centre", ringInner: "Inner ring", ringMiddle: "Middle ring", ringOuter: "Outer ring",
+  pt: "{n} pt", pts: "{n} pts",
+  yellow: "yellow", orange: "orange", purple: "purple", green: "green", blue: "blue", red: "red",
+  bounced: "{player}'s dart bounced off the wall.",
+  cancelled: "Cancelled! Both darts on the {colour} territory are out.",
+  snipes: "{player} snipes the {colour} territory ({points}).",
+  clock: "⏱ {seconds}s · darts: {you} {youLeft}, {rival} {rivalLeft}",
+  low: "Your dart flies low and lodges in the wall below the board.",
+  time: "Time! The room starts to move too much…",
+  warmup: "His first dart clings, then falls. The second lands on a green territory near the centre.",
+  yourTurn: "Your turn: press Throw (or Space) when the aim is where you want it.",
+  miss: "He aims for the same green, and lands far above it, on purple.",
+  youWin: "{you} wins, somehow!", rivalWins: "{rival} wins.", draw: "A draw!",
+  finalLive: "Final score: {you} {youScore}, {rival} {rivalScore}. {verdict}",
+  finalTally: "Final: {you} {youScore} · {rival} {rivalScore} · {verdict}",
+  summary: "Best {n} pts · won {w}"
+};
+---
+<div class="iso-darts" data-no-zoom data-save={save} data-game={JSON.stringify(game)}>
+  <div class="iso-darts__strings" hidden>{Object.entries(WORDS).map(([k, v]) => <span data-k={k}>{v}</span>)}</div>
+  {heading && <h3 class="iso-darts__title">{title}</h3>}
+  <div class="iso-darts__stage">
+    <svg class="iso-darts__scene" viewBox="0 0 480 300" role="img" aria-label="An isometric tavern corner with a round, coloured dartboard on the wall">
+    <defs><pattern id={`${uid}-planks`} width="24" height="12" patternUnits="userSpaceOnUse" patternTransform="matrix(0.866 0.5 -0.866 0.5 0 0)"><rect width="24" height="12" fill="#6b4524"/><path d="M0 11.5 H24 M12 0 V12" stroke="#4e311a" stroke-width="1"/></pattern></defs>
+    <polygon points="240,400 20,273 240,146 460,273" fill={`url(#${uid}-planks)`}/>
+    <polygon points="20,273 20,-100 240,-227 240,146" fill="#3d2a22"/>
+    <polygon points="240,146 240,-227 460,-100 460,273" fill="#4a3329"/>
+    <path d="M240 146 V-227" stroke="#2a1c16" stroke-width="2"/>
+    <g transform="translate(100 250)"><polygon points="0,0 60,-35 110,-6 50,29" fill="#8a5a32" stroke="#4e311a" stroke-width="2"/><polygon points="50,29 110,-6 110,2 50,37" fill="#5e3c20"/><polygon points="0,0 50,29 50,37 0,8" fill="#6e4726"/><rect x="38" y="-28" width="10" height="16" rx="3" fill="#d9a441" opacity="0.85"/><rect x="62" y="-20" width="12" height="18" rx="3" fill="#d9a441" opacity="0.85"/></g>
+    <g class="iso-darts__wall" transform="matrix(0.62 0.36 0 0.72 350 110)"><circle r="110" fill="#2b1d16"/><g class="iso-darts__board"></g><g class="iso-darts__darts"></g><g class="iso-darts__reticle" visibility="hidden"><circle r="9" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M-14 0 H-5 M5 0 H14 M0 -14 V-5 M0 5 V14" stroke="#fff" stroke-width="2.5"/></g></g>
+  </svg>
+    <div class="iso-darts__bubble" data-who="rival"><b class="iso-darts__who"></b><p class="iso-darts__line"></p></div>
+    <div class="iso-darts__hud" hidden><span class="iso-darts__clock"></span><span class="iso-darts__tally"></span></div>
+  </div>
+  <div class="iso-darts__controls"><button type="button" class="iso-darts__next">Next</button><button type="button" class="iso-darts__throw" hidden>Throw!</button><button type="button" class="iso-darts__restart" hidden>Play again</button></div>
+  <p class="iso-darts__live" aria-live="polite"></p>
+  <dl class="iso-darts__legend" aria-label="What each territory is worth"></dl>
+</div>

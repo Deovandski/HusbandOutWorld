@@ -1,0 +1,7 @@
+---
+/* Where a page of the old blog comes from: its address then, and its copy in the repository. */
+import type { BlogPageSource } from "../lib/views";
+type Props = BlogPageSource;
+const { url, file, href } = Astro.props;
+---
+<p class="src">From the original blog page: <a href={url}>{url}</a> (archived in <a href={href}>{file}</a>)</p>

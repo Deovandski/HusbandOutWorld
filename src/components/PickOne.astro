@@ -1,0 +1,16 @@
+---
+/* Reusable component: a row of buttons where one is pressed, and only what belongs to it shows (script
+   site/js/pick-one.js, which explains it). For a switch between two versions of a text, tabs, or a picture and its thumbnails.
+
+     import PickOne from "./PickOne.astro";
+     import { shows } from "../lib/pick-one";
+     <PickOne name="version" label="Which version to read" choices={[{ value: "short", text: "Short version" }, { value: "raw", text: "Raw notes" }]} />
+     <div {...shows("version", "short", true)}>…</div><div {...shows("version", "raw")}>…</div>
+
+   The first choice is the one showing. A choice with a picture shows that, and its text is its name for screen readers.
+   The page styles .pick and the class it passes. */
+import type { Picture } from "../lib/views";
+interface Props { name: string; label: string; choices: { value: string; text: string; picture?: Picture }[]; class?: string }
+const { name, label, choices, class: cls } = Astro.props;
+---
+<div class:list={["pick", cls]} role="group" aria-label={label} data-pick={name}>{choices.map((c, i) => <button type="button" data-value={c.value} aria-pressed={i ? "false" : "true"} aria-label={c.picture ? c.text : undefined}>{c.picture ? <img src={c.picture.src} alt="" width={c.picture.width} height={c.picture.height} loading="lazy"> : c.text}</button>)}</div>

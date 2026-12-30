@@ -1,0 +1,12 @@
+---
+/* The text of The Writers' Room: a heading, a paragraph, a "your turn" line or a quote with who said it. */
+import type { RoomBlock } from "../lib/views";
+interface Props { blocks: RoomBlock[] }
+const { blocks } = Astro.props;
+---
+{blocks.map(([kind, text, more]) => (
+  kind === "h" ? <h3>{text}</h3>
+  : kind === "turn" ? <p class="room__turn"><b>{text}</b> {more}</p>
+  : kind === "quote" ? <blockquote><p>{text}</p><footer>{more}</footer></blockquote>
+  : <p>{text}</p>
+))}

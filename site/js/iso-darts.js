@@ -7,9 +7,9 @@
 //
 // Ported from Deovandski/Deovandski (src/components/reusable/IsoDarts.astro, the Board Games tab) for
 // #128: same game, same rules, same strings; Astro + TypeScript turned into this script, the styles into
-// site/css/iso-darts.css and the markup into iso_darts_html() in tools/build.py.
+// site/css/iso-darts.css and the markup into src/components/IsoDarts.astro.
 //
-// Usage: iso_darts_html(game, title, uid) in tools/build.py writes
+// Usage: <IsoDarts> (src/components/IsoDarts.astro) writes
 //   <div class="iso-darts" data-game='{"players":…,"dartsPerPlayer":10,"roundSeconds":25,"script":[…]}'>
 //     <div class="iso-darts__strings" hidden><span data-k="you">Harry</span>…</div>  (every word it shows)
 //     … the scene (SVG), the speech bubble, the HUD, the buttons, the live line, the legend

@@ -1,0 +1,70 @@
+---
+/* Reusable component: readers make their own Forway badge and save it (script site/js/badge-maker.js, which explains it,
+   and styles site/css/badge-maker.css). It doesn't need the rest of this site.
+
+     <BadgeMaker words={words} ranks={ranks} presets={presets} start="harry" art="/data/badge-maker/" version="?v=…" places={[…]} guilds={[…]} />
+
+   words, ranks, presets, start: as in content/badge-maker.json. art: the address of the folder with the pictures and
+   glyphs.json. version: added to their addresses, so a browser never keeps old ones. places, guilds: what the two fields
+   suggest. uid: keeps ids apart when there are several on a page. page: on any page but its own, the address of its own
+   page: it is linked there, and "Copy a link" opens it. */
+import type { BadgeMakerData } from "../lib/views";
+interface Props extends Omit<BadgeMakerData, "lore"> { uid?: string; page?: string }
+const { words: w, ranks, presets, start, art, version, places, guilds, uid = "badge", page } = Astro.props;
+const first = presets.find((p) => p.id === start)!;
+const FIELDS = [
+  { name: "name", max: 24, ideas: [], help: "" },
+  { name: "place", max: 24, ideas: places, help: w.place_help },
+  { name: "guild", max: 32, ideas: guilds, help: w.guild_help }
+] as const;
+const CHOICES = [
+  { name: "part", label: w.what, options: [["front", w.front], ["back", w.back], ["both", w.both]], picked: "" },
+  { name: "format", label: w.format, options: Object.entries(w.formats), picked: "" },
+  { name: "size", label: w.size, options: Object.entries(w.sizes).sort(([a], [b]) => Number(a) - Number(b)), picked: "1" }
+];
+/** The words the script shows. */
+const SAID = ["letters", "working", "saved", "copied", "linked", "failed", "broken", "alt_front", "alt_back"] as const;
+const data = {
+  ranks: Object.fromEntries(ranks.map(({ id, wood, ink, balls }) => [id, { wood, ink, balls }])),
+  presets: Object.fromEntries(presets.map(({ id, name, place, guild, rank, energy }) => [id, { name, place, guild, rank, energy }]))
+};
+/** Four corner balls when they differ, otherwise one. */
+const shown = (balls: string[]) => (new Set(balls).size > 1 ? balls : balls.slice(0, 1));
+---
+<div class="badge-maker" data-badge-maker data-art={art} data-version={version}>
+  <div class="badge-maker__show">
+    <div class="badge-maker__pick" role="group" aria-label={w.side} data-side><button type="button" value="front" aria-pressed="true">{w.front}</button><button type="button" value="back" aria-pressed="false">{w.back}</button></div>
+    <canvas width="1083" height="834" role="img" hidden></canvas>
+    <noscript><p>{w.noscript}</p><img src={`${art}front-green.webp${version}`} alt={w.blank} width="1003" height="754"></noscript>
+    <p class="badge-maker__said" data-said hidden><span>{w.said}</span> <strong translate="no"></strong></p>
+    <p class="badge-maker__note" data-letters hidden>{w.letters}</p>
+  </div>
+  <form class="badge-maker__form" autocomplete="off">
+    <div class="badge-maker__presets" role="group" aria-labelledby={`${uid}-presets`}><span id={`${uid}-presets`}>{w.presets}</span>{presets.map((p) => <button type="button" class="badge-maker__btn" data-preset={p.id} translate="no">{p.name}</button>)}</div>
+    {FIELDS.map((f) => (
+      <p class="badge-maker__field"><label for={`${uid}-${f.name}`}>{w[f.name]}</label><input id={`${uid}-${f.name}`} name={f.name} type="text" maxlength={f.max} value={first[f.name]} autocomplete="off" autocapitalize="words" spellcheck="false" translate="no" list={f.ideas.length ? `${uid}-${f.name}-list` : undefined} aria-describedby={f.help ? `${uid}-${f.name}-help` : undefined}>{f.ideas.length > 0 && <datalist id={`${uid}-${f.name}-list`}>{f.ideas.map((x) => <option value={x}>{x}</option>)}</datalist>}{f.help && <small id={`${uid}-${f.name}-help`}>{f.help}</small>}</p>
+    ))}
+    <fieldset class="badge-maker__ranks"><legend>{w.rank}</legend>{ranks.map((r) => <label><input type="radio" name={`${uid}-rank`} value={r.id} checked={r.id === first.rank}><span class="badge-maker__balls" aria-hidden="true">{shown(r.balls).map((ball) => <img src={`${art}ball-${ball}.webp${version}`} alt="" width="22" height="22" loading="lazy">)}</span><span data-label>{r.label}</span></label>)}</fieldset>
+    <p class="badge-maker__field"><label for={`${uid}-energy`}>{w.energy} <output for={`${uid}-energy`} translate="no">{first.energy}</output></label>
+      <input id={`${uid}-energy`} name="energy" type="range" dir="ltr" min="0" max="10" step="0.1" value={first.energy} aria-describedby={`${uid}-energy-help`}>
+      <small id={`${uid}-energy-help`}>{w.energy_help}</small></p>
+  </form>
+  <form class="badge-maker__save" aria-labelledby={`${uid}-save`}>
+    <h2 id={`${uid}-save`}>{w.save}</h2>
+    <div class="badge-maker__options">
+      {CHOICES.map((c) => <p class="badge-maker__field" data-row={c.name}><label for={`${uid}-${c.name}`}>{c.label}</label><select id={`${uid}-${c.name}`} name={c.name}>{c.options.map(([v, x]) => <option value={v} selected={v === c.picked}>{x}</option>)}</select></p>)}
+      <p class="badge-maker__check" data-row="clear"><label><input type="checkbox" name="clear" checked> {w.clear}</label></p>
+    </div>
+    <p class="badge-maker__note" data-row="pdf" hidden>{w.pdf_help}</p>
+    <div class="badge-maker__actions">
+      <button type="submit" class="badge-maker__btn badge-maker__btn--main">{w.download}</button>
+      <button type="button" class="badge-maker__btn" data-do="copy" hidden>{w.copy}</button>
+      <button type="button" class="badge-maker__btn" data-do="link">{w.link}</button>
+      <button type="button" class="badge-maker__btn" data-do="share" hidden>{w.share}</button>
+    </div>
+    <p class="badge-maker__status" role="status"></p>
+    {page && <p><a href={page} data-badge-page>{w.own_page}</a></p>}
+  </form>
+  <div hidden>{SAID.map((k) => <span data-k={k}>{w[k]}</span>)}</div>
+  <script is:inline type="application/json" set:html={JSON.stringify(data).replaceAll("</", "<\\/")}></script>
+</div>
