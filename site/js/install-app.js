@@ -6,7 +6,7 @@
 // it says so. Built for the Settings menu (#144).
 // Ported from Deovandski/Deovandski (src/components/reusable/InstallApp.astro, #292/#293): same behaviour and words.
 //
-// Usage: install_app_html() in tools/build.py writes
+// Usage: src/components/InstallApp.astro writes
 //   <div class="install-app" data-install-app>
 //     <span class="install-app__strings" hidden><span data-k="install">Install app</span>…</span>
 //     <button type="button" class="install-app__btn" hidden>…Install app</button>

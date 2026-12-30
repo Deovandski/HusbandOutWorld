@@ -2,7 +2,7 @@
 // Ported from Deovandski/Deovandski (src/components/reusable/PhotoViewer.astro); it replaces this site's
 // old lightbox and keeps what it did (the Blog grid's captions, ‹ › through a data-gallery).
 //
-// Usage: photo_viewer_html() in tools/build.py writes the <dialog id="photo-viewer"> on every page, and
+// Usage: src/components/PhotoViewer.astro writes the <dialog id="photo-viewer"> on every page, and
 // every page loads this script and site/css/photo-viewer.css. Nothing else to wire up:
 //   - <a class="img-link" href="big.webp" data-full="big.webp" [data-gallery="blog"] [data-caption="…"]>
 //     (what the build writes around pictures) opens in the viewer; ‹ › step through its data-gallery.

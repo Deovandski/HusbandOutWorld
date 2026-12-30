@@ -5,7 +5,7 @@
 // open games, a heading) goes with it.
 // Ported from Deovandski/Deovandski (src/components/reusable/SharePage.astro, #452/#453): same behaviour and words.
 //
-// Usage: share_page_html(when='installed') in tools/build.py writes
+// Usage: src/components/SharePage.astro (when="installed") writes
 //   <div class="share-page" data-share-page data-when="installed" hidden>
 //     <span class="share-page__strings" hidden><span data-k="share">Share this page</span>…</span>
 //     <button type="button" class="share-page__btn">…Share this page</button>

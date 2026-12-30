@@ -1,0 +1,54 @@
+---
+/* What every page has in its <head>: its title and description, the shared link's picture, the reader's settings
+   before the first paint, and the stylesheets. tools/i18n.py translates the words and adds each language's links. */
+import { SITE, type PageData } from "../lib/handed-over";
+import { CFG, asset } from "../lib/site";
+
+interface Props { page: PageData }
+const { page } = Astro.props;
+const title = page.url === "/" ? page.title : `${page.title} · ${CFG.short_title}`;
+const preview = SITE.linkPreview;
+const styles = [
+  "/css/site.css", "/css/photo-viewer.css", "/css/install-app.css", "/css/share-page.css", "/css/nav-menu.css",
+  ...(SITE.timeKeeper ? ["/css/time-keeper.css"] : []),
+  ...(SITE.castleMood ? ["/css/castle-mood.css"] : []),
+  "/css/pixel-loader.css",
+  ...page.css,
+  ...(page.html.includes('class="hv-video"') ? ["/css/video.css"] : [])
+];
+---
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={page.desc}>
+<meta property="og:title" content={title}>
+<meta property="og:description" content={page.desc}>
+<meta property="og:type" content={page.section === "Light Novel" ? "book" : "website"}>
+<meta property="og:url" content={SITE.baseUrl + page.url}>
+<meta property="og:site_name" content={CFG.short_title}>
+{preview && <>
+{/* #513: the shared link's picture and a large Twitter/X card, the same on every page ("link_preview" in content/site.json) */}
+<meta property="og:image" content={SITE.baseUrl + preview.src}>
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content={String(preview.width)}>
+<meta property="og:image:height" content={String(preview.height)}>
+<meta property="og:image:alt" content={CFG.link_preview.alt}>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content={CFG.link_preview.alt}>
+</>}
+<link rel="canonical" href={SITE.baseUrl + page.url}>
+{page.noindex
+  ? <meta name="robots" content="noindex, nofollow">
+  : page.listed && <link rel="alternate" type="text/markdown" href={`${page.url}index.md`}>}
+<link rel="icon" href="/media/favicon.png">
+{/* the installed app (the files are tools/pwa.py's): its worker registers once the page has loaded and the browser is idle (#155) */}
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content={CFG.app.theme_color}>
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<script is:inline>if('serviceWorker' in navigator){addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var b=document.documentElement.dataset.base||'';navigator.serviceWorker.register(b+'/sw.js',{scope:b+'/'}).catch(function(){});},{timeout:4000});});}</script>
+<script is:inline>try{var s=JSON.parse(localStorage.getItem('hoow')||'{}');var d=document.documentElement;if(s.mode)d.dataset.mode=s.mode;if(s.theme)d.dataset.theme=s.theme;if(s.vraki&&!d.dataset.lang)d.classList.add('vraki');if(s.size)d.style.setProperty('--fs',s.size+'px');
+if(!d.dataset.lang){var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigator.languages||[navigator.language||''];for(var i=0;i<n.length&&!w;i++){var c=String(n[i]).toLowerCase().split('-')[0];if(c==='en'||ok.indexOf(c)>=0)w=c}var b=d.dataset.base||'',p=location.pathname.slice(b.length),f=p.split('/')[1];if(ok.indexOf(f)>=0)p=p.slice(f.length+1);if(w&&w!=='en'&&w!==f&&ok.indexOf(w)>=0){location.replace(b+'/'+w+p+location.search+location.hash)}}}catch(e){}</script>
+{styles.map((href) => <link rel="stylesheet" href={asset(href)}>)}
+{page.jsonld && <script is:inline type="application/ld+json" set:html={page.jsonld}></script>}
+</head>

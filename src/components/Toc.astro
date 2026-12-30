@@ -1,0 +1,7 @@
+---
+/* "On this page", beside the content. */
+import type { PageData } from "../lib/handed-over";
+interface Props { items: PageData["toc"]; btsOnly: boolean }
+const { items, btsOnly } = Astro.props;
+---
+<nav class={btsOnly ? "toc layer bts" : "toc"} aria-label="On this page"><p class="toc-title">On this page</p><ul>{items.map((t) => <li class={`layer ${t.layer} toc-${t.kind}`}><a href={`#${t.anchor}`}>{t.title}</a></li>)}</ul></nav>

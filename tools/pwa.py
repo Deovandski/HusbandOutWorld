@@ -17,9 +17,10 @@ Usage (after the site's pages are written):
               skip_files=['/google0123abcd.html'],               # files the worker never touches
               offline_colors=('#101719', '#efe7dc', '#9db8ff'))  # "You're offline" page: background, text, link
 
-and put pwa.head_tags(theme_color) in every page's <head>. Its addresses start with "/", like the
-rest of the page, so the site's own base-path rewrite applies to them; the registration script reads
-the base path from <html data-base="...">.
+and in every page's <head> the lines at the end of "the installed app" in src/components/Head.astro: the manifest, the
+theme colour, the home-screen icon and the script that registers the worker. Their addresses start with "/", like the
+rest of the page, so the site's own base-path rewrite applies to them; the script reads the base path from
+<html data-base="...">.
 
 Writes: manifest.webmanifest, sw.js (from site/sw.js), icons/icon-192.png, icons/icon-512.png,
 icons/icon-maskable-512.png (extra margin for Android's circle crop), icons/apple-touch-icon.png and
@@ -32,19 +33,6 @@ from PIL import Image, ImageOps
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SW_TEMPLATE = os.path.join(os.path.dirname(HERE), 'site', 'sw.js')
-
-
-def head_tags(theme_color):
-    """The <head> lines every page needs: manifest, colours, home-screen icon, worker registration."""
-    return (
-        '<link rel="manifest" href="/manifest.webmanifest">\n'
-        f'<meta name="theme-color" content="{theme_color}">\n'
-        '<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">\n'
-        # registers once the page has loaded and the browser is idle (#155), so it never competes with the page
-        "<script>if('serviceWorker' in navigator){addEventListener('load',function(){"
-        "(window.requestIdleCallback||setTimeout)(function(){var b=document.documentElement.dataset.base||'';"
-        "navigator.serviceWorker.register(b+'/sw.js',{scope:b+'/'}).catch(function(){});},{timeout:4000});});}</script>"
-    )
 
 
 def _rgb(hex_color):

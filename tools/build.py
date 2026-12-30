@@ -5,6 +5,7 @@ Everything the site shows comes from Legacy/ (the author's originals):
   * Legacy/Public            -> the "Public" layer (the old blog, as published)
   * Legacy/Behind The Scenes -> the "Behind The Scenes" layer (the full docs)
 content/ holds the page map, alt text and typo fixes. Nothing here writes lore.
+Astro (src/) draws the page around each one: draw_pages() below hands them over and reads them back.
 
 Usage: python tools/build.py [--out _site] [--cache .media-cache] [--no-images]
 """
@@ -36,14 +37,6 @@ BTS = os.path.join(LEGACY, 'Behind The Scenes')
 PUB = os.path.join(LEGACY, 'Public')
 CONTENT = os.path.join(ROOT, 'content')
 SITE_SRC = os.path.join(ROOT, 'site')
-
-_ASSET_V = {}
-def asset(url):
-    """/css/site.css -> /css/site.css?v=<content hash>, so a browser never pairs a new page with an old cached stylesheet."""
-    if url not in _ASSET_V:
-        f = os.path.join(SITE_SRC, url.lstrip('/'))
-        _ASSET_V[url] = hashlib.sha1(open(f, 'rb').read()).hexdigest()[:10] if os.path.exists(f) else ''
-    return url + (f'?v={_ASSET_V[url]}' if _ASSET_V[url] else '')
 
 CFG = json.load(open(os.path.join(CONTENT, 'site.json')))
 ALT = json.load(open(os.path.join(CONTENT, 'alt-text.json'))) if os.path.exists(os.path.join(CONTENT, 'alt-text.json')) else {}
@@ -80,7 +73,7 @@ TYPOS = json.load(open(os.path.join(CONTENT, 'typos.json'))) if os.path.exists(o
 GH_BLOB = CFG['repo_url'] + '/blob/main/'
 BASE = ''  # path the site is served under, e.g. "/HusbandOutWorld" on a GitHub project page; "" on a custom domain
 
-REPO_HREF = re.compile(r'href="((?:Legacy|content|tools|site|\.github)(?:/[^"]*)?|(?:AI-DISCLOSURE|README|LICENSE|CLAUDE)\.md[^"]*)"')
+REPO_HREF = re.compile(r'href="((?:Legacy|content|tools|src|site|\.github)(?:/[^"]*)?|(?:AI-DISCLOSURE|README|LICENSE|CLAUDE)\.md[^"]*)"')
 
 def with_base(html_text):
     """Prefix every site-internal link (href="/...", src="/...") with BASE. Links to repo paths (e.g. "Legacy/...",
@@ -634,51 +627,6 @@ def pixel_bagarisa_html(sprite, label='A Bagarisa'):
             + pixel_sprite_svg(sprite['body'] + sprite['asleep'], cls='pixel-bagarisa__asleep', box=box)
             + pixel_sprite_svg(sprite['body'] + sprite['awake'], cls='pixel-bagarisa__awake', box=box) + '</span>')
 
-INSTALL_APP_WORDS = {
-    'install': 'Install app',
-    'installed': 'You’re using the installed app.',
-    'done': 'Installed! Open it from your home screen or app list.',
-    'android': 'No install button? Open this page in Chrome (⋮ → Open in Chrome), then ⋮ → Install app.',
-    'ios': 'On iPhone or iPad: tap Share, then Add to Home Screen.',
-    'other': 'To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.',
-}
-
-def install_app_html():
-    """Reusable component: the "Install app" button (script site/js/install-app.js, styles site/css/install-app.css),
-    ported from Deovandski/Deovandski (InstallApp.astro, #292), for the Settings menu (#144). The button shows only
-    when the browser can install the site; otherwise a line says how. Its words are in this markup, so the
-    translations cover them. The inline script keeps the browser's install offer even if it fires before the page's
-    scripts run."""
-    spans = ''.join(f'<span data-k="{k}">{esc(v)}</span>' for k, v in INSTALL_APP_WORDS.items())
-    return ('<div class="install-app" data-install-app>'
-            f'<span class="install-app__strings" hidden>{spans}</span>'
-            '<button type="button" class="install-app__btn" hidden>'
-            '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M11 3h2v9.6l3.3-3.3 1.4 1.4L12 16.4l-5.7-5.7 1.4-1.4 3.3 3.3V3Zm-6 15h14v2H5v-2Z"/></svg>'
-            f'<span>{esc(INSTALL_APP_WORDS["install"])}</span></button>'
-            '<p class="install-app__note" aria-live="polite"></p></div>'
-            "<script>if(!window.__installAppPrompt){window.__installAppPrompt={event:null};addEventListener('beforeinstallprompt',function(e){"
-            "window.__installAppPrompt.event=e;document.dispatchEvent(new CustomEvent('install-app:ready'));});}</script>")
-
-SHARE_PAGE_WORDS = {
-    'share': 'Share this page',
-    'copied': 'Link copied. Paste it anywhere.',
-    'failed': 'Couldn’t share it here. The address is {url}',
-}
-
-def share_page_html(when='always'):
-    """Reusable component: a "Share this page" button (script site/js/share-page.js, styles site/css/share-page.css),
-    ported from Deovandski/Deovandski (SharePage.astro, #452/#453), for Settings › App (#167). It opens the device's
-    share sheet with the page's title and address, or copies the address where there's no share sheet.
-    when='installed' keeps it hidden except inside the installed app (it has no address bar). Its words are in this
-    markup, so the translations cover them."""
-    spans = ''.join(f'<span data-k="{k}">{esc(v)}</span>' for k, v in SHARE_PAGE_WORDS.items())
-    return (f'<div class="share-page" data-share-page data-when="{esc(when)}"{" hidden" if when == "installed" else ""}>'
-            f'<span class="share-page__strings" hidden data-llms-skip>{spans}</span>'
-            '<button type="button" class="share-page__btn">'
-            '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18 16.1c-.8 0-1.5.3-2 .8l-7.1-4.2c.1-.2.1-.5.1-.7s0-.5-.1-.7L16 7.2c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .2 0 .5.1.7L8 9.8C7.5 9.3 6.8 9 6 9c-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7.1 4.2c-.1.2-.1.4-.1.6 0 1.6 1.3 2.9 3 2.9s3-1.3 3-2.9-1.3-2.9-3-2.9Z"/></svg>'
-            f'<span>{esc(SHARE_PAGE_WORDS["share"])}</span></button>'
-            '<p class="share-page__note" aria-live="polite"></p></div>')
-
 def terminal_screen_html(inner, label='Terminal', title='', duration=1800, wait=False, cls='', attrs=''):
     """Reusable component: an old-school terminal that types its text out (script site/js/terminal-screen.js, styles
     site/css/terminal-screen.css), ported from Deovandski/Deovandski-repo-template (TerminalScreen.astro, template#19).
@@ -756,6 +704,12 @@ def debug_page():
     p.extra_js = ['/js/terminal-screen.js', '/js/debug.js']
     return p
 
+def astro_version():
+    try:
+        return json.load(open(os.path.join(ROOT, 'node_modules', 'astro', 'package.json'), encoding='utf-8'))['version']
+    except OSError:
+        return None
+
 def write_stats(out, b):
     """stats.json at the site root: facts about this build for the /debug/ page ("Stats for nerds", #146), worked out
     here so the browser never has to. code: which commit and pull request, when, with which tools; site: pages,
@@ -798,7 +752,7 @@ def write_stats(out, b):
             'public': (not private) if ci else None,
             'run': int(env['GITHUB_RUN_NUMBER']) if ci and env.get('GITHUB_RUN_NUMBER', '').isdigit() else None,
             'runUrl': f'{repo_url}/actions/runs/{env["GITHUB_RUN_ID"]}' if ci and not private and repo_url and env.get('GITHUB_RUN_ID') else None,
-            'tools': {'python': platform.python_version(), 'markdown-it-py': version('markdown-it-py'), 'pillow': version('pillow'),
+            'tools': {'python': platform.python_version(), 'astro': astro_version(), 'markdown-it-py': version('markdown-it-py'), 'pillow': version('pillow'),
                       'lxml': version('lxml')}}
     if not private:
         code.update({'repo': repo, 'repoUrl': repo_url, 'branch': env.get('GITHUB_REF_NAME') or git('rev-parse', '--abbrev-ref', 'HEAD'),
@@ -838,30 +792,9 @@ def write_stats(out, b):
     print(f'stats.json: {code["builtBy"]}' + (f' @ {code["commit"][:7]}' if code.get('commit') else '') + (f' (PR #{pr})' if pr else '')
           + f' · {files} files, {size / 1048576:.1f} MB')
 
-def pixel_loader_html(text, label='Loading', shapes=None, image=None, spin=False, outline='#111'):
-    """Reusable component: a full-screen loading cover with a picture under a speech bubble (script
-    site/js/pixel-loader.js, styles site/css/pixel-loader.css), ported from Deovandski/Deovandski (PixelLoader.astro,
-    #337), for #149. The picture is either `image` (a URL, shown as <img class="pixel-loader__logo">; `spin` turns it
-    round slowly, like the Forway emblem here) or a pixel-art sprite from 32 x 32 `shapes` (ellipse, rect, poly, px,
-    each with a colour `c`; later ones paint over earlier ones), drawn into pixels here with PixelPet's black outline,
-    one <rect> per run of same-colour pixels. The bubble text and the label are in the markup, so the translations
-    reach them."""
-    if image:
-        pic = (f'<img class="pixel-loader__logo{" is-spinning" if spin else ""}" src="{esc(image)}" alt="" '
-               'width="128" height="128" decoding="async">')
-    else:
-        pic = pixel_sprite_svg(shapes, outline)
-    return (f'<div class="pixel-loader" role="status" aria-label="{esc(label)}" data-pixel-loader>'
-            '<div class="pixel-loader__stage">'
-            f'<p class="pixel-loader__bubble"><span class="pixel-loader__text">{esc(text)}</span>'
-            '<span class="pixel-loader__dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></p>'
-            + pic + '<span class="pixel-loader__shadow" aria-hidden="true"></span></div></div>'
-            f'<script src="{asset("/js/pixel-loader.js")}"></script>'
-            '<noscript><style>[data-pixel-loader]{display:none!important}</style></noscript>')
-
 def pixel_sprite_svg(shapes, outline='#111', cls='pixel-loader__sprite', box=None):
-    """A pixel-art sprite: 32 x 32 shapes drawn into pixels as an <svg> (used by pixel_loader_html() and
-    pixel_bagarisa_html()). The view is cropped to the drawing, or set to `box` (x, y, w, h) so several layers line up."""
+    """A pixel-art sprite: 32 x 32 shapes drawn into pixels as an <svg> (used by pixel_bagarisa_html()). The view is
+    cropped to the drawing, or set to `box` (x, y, w, h) so several layers line up."""
     g = [[None] * 32 for _ in range(32)]
     def put(x, y, c):
         if 0 <= x < 32 and 0 <= y < 32:
@@ -922,19 +855,6 @@ def pixel_sprite_svg(shapes, outline='#111', cls='pixel-loader__sprite', box=Non
         minx, miny, vw, vh = box
     return (f'<svg class="{cls}" viewBox="{minx} {miny} {vw} {vh}" width="{vw}" height="{vh}" shape-rendering="crispEdges" aria-hidden="true">'
             + ''.join(runs) + '</svg>')
-
-def photo_viewer_html():
-    """Reusable component: the photo viewer every picture opens in (script site/js/photo-viewer.js, styles
-    site/css/photo-viewer.css). One per page, written into the page shell. Its words ("Enlarge", Close,
-    Previous/Next photo) are in this markup so the translations cover them."""
-    return ('<dialog id="photo-viewer" class="photo-viewer keep-latin" aria-label="Photo">'
-            '<span class="pv-enlarge" hidden>Enlarge</span>'
-            '<button type="button" class="pv-close" aria-label="Close">×</button>'
-            '<button type="button" class="pv-prev" aria-label="Previous photo" hidden>‹</button>'
-            '<figure class="pv-fig"><img alt=""><figcaption class="pv-cap"><span class="pv-text"></span><time class="pv-date" hidden></time></figcaption></figure>'
-            '<button type="button" class="pv-next" aria-label="Next photo" hidden>›</button>'
-            '</dialog>')
-
 
 def video_figure(url, caption):
     """Reusable component: a captioned video player (styles in site/css/video.css).
@@ -1116,22 +1036,6 @@ class Page:
 
 LINK_PREVIEW = '/media/link-preview.jpg'
 LINK_PREVIEW_SIZE = (1200, 630)
-
-
-def link_preview_tags():
-    """#513: the shared link's picture (og:image, with its size and alt text) and a large Twitter/X card. Every page gets
-    the same picture, from "link_preview" in content/site.json; tools/i18n.py translates the alt text and points
-    og:url at the translated page, like its canonical link."""
-    lp = CFG.get('link_preview')
-    if not lp:
-        return ''
-    w, h = LINK_PREVIEW_SIZE
-    alt = esc(lp.get('alt', ''))
-    return (f'<meta property="og:image" content="{CFG["base_url"]}{LINK_PREVIEW}">'
-            f'<meta property="og:image:type" content="image/jpeg">'
-            f'<meta property="og:image:width" content="{w}"><meta property="og:image:height" content="{h}">'
-            f'<meta property="og:image:alt" content="{alt}">'
-            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image:alt" content="{alt}">')
 
 
 def write_link_preview(out):
@@ -2335,13 +2239,14 @@ class Builder:
         inv = {'pages': {}}
         self.lang_ready = []  # (code, url) pairs translated enough to offer
         self.lang_twins = {}  # code -> [(page, translated title)] that got a Markdown twin
+        drawn = draw_pages(self.pages)
         for p in self.pages:
             if p.url.endswith('.html'):
                 path = os.path.join(self.out, p.url.lstrip('/'))
             else:
                 path = os.path.join(self.out, p.url.lstrip('/'), 'index.html')
             os.makedirs(os.path.dirname(path), exist_ok=True)
-            en = page_html(p)
+            en = drawn[p.url]
             if p.url == '/404.html' and langs:
                 # #512: the 404 page in each language as /<lang>/404.html. GitHub only ever serves the English one;
                 # its LOST_SCRIPT fetches a copy for its words. Not listed anywhere, so no data-langs or alternates.
@@ -2567,51 +2472,6 @@ def bts_gate(why):
 # --------------------------------------------------------------------------- templates
 
 # The header's main menu: Home first, then the rest A to Z by label (#163).
-NAV = [('Home', '/')] + sorted([('Blog', '/blog/'), ('Gallery', '/gallery/'), ('Glossary', '/glossary/'), ('Novel', '/novel/'),
-                                ('Playground', '/playground/'), ('Webcomic', '/webcomic/'), ('World Lore', '/lore/'),
-                                ('Interactive World Map', '/lore/map/'), ('Tech Specs', '/tech-specs/')]   # Tech Specs: #485
-                               + ([((CFG.get('calendar') or {}).get('title', 'Vraki Calendar'), (CFG.get('calendar') or {}).get('url', '/lore/calendar/'))]
-                                  if CFG.get('calendar') else []),   # the Vraki Calendar's own entry (#210)
-                               key=lambda item: alpha_key(item[0])) \
-    + [("The Writers' Room", '/writers-room/', 'data-ask-bts')]   # last, set apart: in the Behind The Scenes colour, and it asks first
-
-def nav_menu_html(items, current_url, label='Main', menu='Menu', cls=''):
-    """Reusable component: the site's main menu (script site/js/nav-menu.js, styles site/css/nav-menu.css), #155.
-    A row of links while they fit; when they don't, one button with the current page's name and a ▾ that drops down
-    every link. The script measures the menu, so there's no fixed breakpoint (#165); without JavaScript, 640px and
-    narrower get the drop-down. The drop-down is a <details>, so it works without JavaScript. Ported from Deovandski/Deovandski
-    (NavMenu.astro), the header standard of Deovandski-repo-template#23; same class names as vraki-windows' copy.
-
-      nav_menu_html([('Novel', '/novel/'), ('Blog', '/blog/')], '/blog/2014-05-01/')
-
-    items:       [(label, href)], or (label, href, attributes) for a link with something of its own (data-ask-bts: it asks
-                 before it switches to Behind The Scenes, site/js/app.js). The link whose href starts the page's URL is the current page (aria-current="page",
-                 and its label is the phone button's text).
-    current_url: the page's own URL, without the base path or language folder (Page.url).
-    label:       the menu's name for screen readers. menu: the button's text when no link is current (the home page).
-    Every word is in this markup, so the translations cover it."""
-    # the longest link that starts the page's URL wins, so /lore/map/ is its own page and not "World Lore" (#171)
-    here = max(((t, u) for t, u, *_ in items if u != '/' and current_url.startswith(u)), key=lambda item: len(item[1]), default=None) or \
-        next(((t, u) for t, u, *_ in items if u == current_url), None)
-    def links():
-        return ''.join(f'<li><a href="{u}"{"".join(" " + a for a in own)}{' aria-current="page"' if here and u == here[1] else ''}>{esc(t)}</a></li>'
-                       for t, u, *own in items)
-    return (f'<nav class="navmenu{" " + cls if cls else ""}" aria-label="{esc(label)}" data-navmenu>'
-            f'<ul class="navmenu__row">{links()}</ul>'
-            '<details class="navmenu__drop"><summary>'
-            f'<span class="navmenu__here">{esc(here[0] if here else menu)}</span>'
-            '<span class="navmenu__caret" aria-hidden="true">▾</span></summary>'
-            f'<ul class="navmenu__list">{links()}</ul></details></nav>')
-
-def lang_options():
-    """The Language choices, each written in its own language (never translated)."""
-    opts = ['<option value="en" lang="en" translate="no">English</option>']
-    for l in i18n.languages(CFG):
-        m = i18n.load_meta(l['code'])
-        opts.append(f'<option value="{l["code"]}" lang="{m.get("html_lang", l["code"])}" translate="no">{esc(m.get("name", l["code"]))}</option>')
-    return ''.join(opts)
-
-LOADER_HTML = ''  # set in main() from "loader" in content/site.json (#149)
 TIME_KEEPER_HTML = ''  # set in main() from "time_keeper" in content/site.json (#202): the pocket watch on every page
 CASTLE_MOOD_HTML = ''  # set in main() from "castle_mood" in content/site.json (#464): the mood meter on every page
 TIME_HUNKS = set()  # the half timehunks' names, so the Story Chronology's Time cells can open the Time Keeper
@@ -2629,125 +2489,45 @@ LOST_SCRIPT = (
     'el.replaceWith(document.importNode(n,true))}).catch(function(){})})()</script>')
 
 
-def page_html(p):
-    title = p.title if p.url == '/' else f'{p.title} · {CFG["short_title"]}'
-    toc = ''
-    if p.toc:
-        items = []
-        for anchor, t, layer, kind in p.toc:
-            items.append(f'<li class="layer {layer} toc-{kind}"><a href="#{anchor}">{esc(t)}</a></li>')
-        allbts = all(layer == 'bts' for _, _, layer, _ in p.toc)
-        toc = f'<nav class="toc{" layer bts" if allbts else ""}" aria-label="On this page"><p class="toc-title">On this page</p><ul>{"".join(items)}</ul></nav>'
-    pager = ''
-    if p.prev or p.next:
-        pager = '<nav class="pager">' + (f'<a class="prev" href="{p.prev.url}">← {esc(p.prev.title.split(" · ")[0])}</a>' if p.prev else '<span></span>') + \
-                (f'<a class="next" href="{p.next.url}">{esc(p.next.title.split(" · ")[0])} →</a>' if p.next else '<span></span>') + '</nav>'
-    head_title = ''
-    if p.section == 'World Lore' and p.url != '/lore/':
-        head_title = f'<header class="page-head"><p class="vraki-overline" aria-hidden="true" translate="no">{esc(p.title)}</p><h1>{esc(p.title)}</h1></header>'
-    jsonld = f'<script type="application/ld+json">{json.dumps(p.jsonld, ensure_ascii=False)}</script>' if p.jsonld else ''
-    srcs = ''
-    if p.sources:
-        srcs = '<p class="page-sources"><span>Built from:</span> ' + ', '.join(f'<a href="{GH_BLOB}{quote(s)}" translate="no">{esc(s)}</a>' for s in p.sources) + '</p>'
-    md_link = f'<link rel="alternate" type="text/markdown" href="{p.url}index.md">' if listed(p) else ''
-    if p.noindex:
-        md_link = '<meta name="robots" content="noindex, nofollow">'
-    return f'''<!doctype html>
-<html lang="en" data-mode="public" data-theme="dark" data-base="{BASE}"{' data-layout="' + p.layout + '"' if getattr(p, 'layout', '') else ''}>
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)}</title>
-<meta name="description" content="{esc(p.desc)}">
-<meta property="og:title" content="{esc(title)}">
-<meta property="og:description" content="{esc(p.desc)}">
-<meta property="og:type" content="{'book' if p.section == 'Light Novel' else 'website'}">
-<meta property="og:url" content="{CFG['base_url']}{p.url}">
-<meta property="og:site_name" content="{esc(CFG['short_title'])}">
-{link_preview_tags()}
-<link rel="canonical" href="{CFG['base_url']}{p.url}">
-{md_link}
-<link rel="icon" href="/media/favicon.png">
-{pwa.head_tags(CFG['app']['theme_color']) if CFG.get('app') else ''}
-<script>try{{var s=JSON.parse(localStorage.getItem('hoow')||'{{}}');var d=document.documentElement;if(s.mode)d.dataset.mode=s.mode;if(s.theme)d.dataset.theme=s.theme;if(s.vraki&&!d.dataset.lang)d.classList.add('vraki');if(s.size)d.style.setProperty('--fs',s.size+'px');
-if(!d.dataset.lang){{var ok=(d.dataset.langs||'').split(' '),w=s.lang,n=navigator.languages||[navigator.language||''];for(var i=0;i<n.length&&!w;i++){{var c=String(n[i]).toLowerCase().split('-')[0];if(c==='en'||ok.indexOf(c)>=0)w=c}}var b=d.dataset.base||'',p=location.pathname.slice(b.length),f=p.split('/')[1];if(ok.indexOf(f)>=0)p=p.slice(f.length+1);if(w&&w!=='en'&&w!==f&&ok.indexOf(w)>=0){{location.replace(b+'/'+w+p+location.search+location.hash)}}}}}}catch(e){{}}</script>
-<link rel="stylesheet" href="{asset('/css/site.css')}">
-<link rel="stylesheet" href="{asset('/css/photo-viewer.css')}">
-<link rel="stylesheet" href="{asset('/css/install-app.css')}">
-<link rel="stylesheet" href="{asset('/css/share-page.css')}">
-<link rel="stylesheet" href="{asset('/css/nav-menu.css')}">
-{f'<link rel="stylesheet" href="{asset("/css/time-keeper.css")}">' if TIME_KEEPER_HTML else ''}
-{f'<link rel="stylesheet" href="{asset("/css/castle-mood.css")}">' if CASTLE_MOOD_HTML else ''}
-{f'<link rel="stylesheet" href="{asset("/css/pixel-loader.css")}">' if CFG.get('loader') else ''}
-{''.join(f'<link rel="stylesheet" href="{asset(c)}">' for c in getattr(p, 'extra_css', []) + (['/css/video.css'] if 'class="hv-video"' in p.html else []))}
-{jsonld}
-</head>
-<body{' class="' + p.body_class + '"' if p.body_class else ''}>
-{LOADER_HTML}
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar keep-latin">
-  <a class="brand" href="/" title="#HusbandOutWorld" translate="no"><img class="brand-mark" src="/media/forway-emblem.png" alt="#HusbandOutWorld" width="30" height="30"></a>
-  {nav_menu_html(NAV, p.url, cls="mainnav")}
-  <div class="controls">
-    <form class="searchbox" action="/search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the site"></form>
-    <a class="search-link" href="/search/" aria-label="Search the site"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
-    <button class="mode-switch" type="button" role="switch" aria-checked="false" title="Switch between Public and Behind The Scenes">
-      <span class="mode-public">Public</span><span class="knob" aria-hidden="true"></span><span class="mode-bts">Behind The Scenes</span>
-    </button>
-    <button class="settings-btn" type="button" aria-haspopup="dialog" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6a.5.5 0 0 0 .1-.6l-2-3.5a.5.5 0 0 0-.6-.2l-2.5 1a7.5 7.5 0 0 0-1.7-1l-.4-2.6a.5.5 0 0 0-.5-.5h-4a.5.5 0 0 0-.5.4l-.4 2.7c-.6.2-1.2.6-1.7 1l-2.5-1a.5.5 0 0 0-.6.2l-2 3.5a.5.5 0 0 0 .1.6L4.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6a.5.5 0 0 0-.1.6l2 3.5c.1.2.4.3.6.2l2.5-1c.5.4 1.1.8 1.7 1l.4 2.6c0 .3.2.5.5.5h4c.3 0 .5-.2.5-.4l.4-2.7c.6-.2 1.2-.6 1.7-1l2.5 1c.2.1.5 0 .6-.2l2-3.5a.5.5 0 0 0-.1-.6L19.4 13ZM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"/></svg></button>
-  </div>
-</header>
-<div class="mode-banner layer bts keep-latin">Behind The Scenes is on: pages include the author's full notes and spoilers.</div>
-<main id="main" class="{'has-toc' if toc else ''}{' toc-bts-only' if toc and all(l == 'bts' for _, _, l, _ in p.toc) else ''}">
-  {toc}
-  <article class="content">
-    {head_title}
-    {p.html}
-    {pager}
-    {srcs}
-  </article>
-</main>
-<footer class="footer keep-latin">
-  <p>© {CFG['author']}. Art by {' and '.join(CFG['artists'])}. <em>A Husband Out of This World</em> and #HusbandOutWorld are trademarks of {CFG['author']}. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
-  Vraki typeface © 2024 Deovandski Skibinski Junior, https://husbandoutworld.com/ (<a href="/fonts/VRAKI-FONT-LICENSE.md">font license</a>).</p>
-  <p>Monetized videos and posts about the series are welcome; other commercial use needs approval: <a href="https://www.linkedin.com/in/deovandski/">LinkedIn</a> or <a href="mailto:Deovandski@outlook.com">Deovandski@outlook.com</a>. <a href="{CFG['repo_url']}/blob/main/LICENSE.md#permissions-beyond-the-license">Permissions</a></p>
-  <p><span>This site was built with AI assistance from the author's originals.</span> <a href="/about/ai-disclosure/">AI disclosure</a> · <a href="/tech-specs/">Tech Specs</a> · <a href="{CFG['repo_url']}">GitHub</a> · <a href="/llms.txt">llms.txt</a> · <a href="{p.url if listed(p) else '/'}index.md">This page as Markdown</a></p>
-  <p class="ai-files">Full text for AI tools: <a href="/llms-full.txt">llms-full.txt</a> · <a href="/llms-full-bts.txt">llms-full-bts.txt</a> (spoilers)</p>
-</footer>
-<dialog id="spoiler-dialog" class="keep-latin">
-  <form method="dialog">
-    <h2>Ready for spoilers?</h2>
-    <p>Behind The Scenes shows everything: the author's full notes, secrets, and story notes for arcs that haven't been released.</p>
-    <p data-ask="room" hidden>The Writers' Room is part of Behind The Scenes. Do you want to switch to Behind The Scenes?</p>
-    <div class="dialog-actions"><button value="cancel" class="btn">Keep it Public</button><button value="ok" class="btn primary" data-ask="mode">Show me everything</button><button value="ok" class="btn primary" data-ask="room" hidden>Yes, take me there</button></div>
-  </form>
-</dialog>
-<dialog id="settings-dialog" class="keep-latin">
-  <form method="dialog">
-    <div class="settings-head"><h2>Settings</h2><button class="settings-close" value="close" aria-label="Close" title="Close"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4 6.4 5Z"/></svg></button></div>
-    <label class="setting"><span>Language</span><select data-setting="lang">{lang_options()}</select></label>
-    <p class="setting-link"><a href="{CFG.get('i18n_issue_url', CFG['repo_url'] + '/issues/50')}" rel="noopener">Want a language added?</a></p>
-    <label class="setting"><span>Theme</span><select data-setting="theme"><option value="dark">Dark</option><option value="light">Light</option></select></label>
-    <div class="setting setting-app"><span>App</span><div class="setting-app__tools">{install_app_html() if CFG.get('app') else ''}{share_page_html(when='installed')}</div></div>
-    <label class="setting"><span>Text size</span><input data-setting="size" type="range" min="14" max="26" step="1" value="18"></label>
-    <label class="setting"><span>Vraki mode <small>(read everything in the Vraki script)</small> <small class="vraki-note">Vraki mode works with the English text only.</small></span><input data-setting="vraki" type="checkbox"></label>
-    <div class="setting setting-debug"><span>Stats for nerds</span><a class="debug-btn" href="/debug/" translate="no">DEBUG</a></div>
-  </form>
-</dialog>
-{photo_viewer_html()}
-{TIME_KEEPER_HTML}
-{CASTLE_MOOD_HTML}
-<script src="{asset('/js/app.js')}" defer></script>
-<script src="{asset('/js/photo-viewer.js')}" defer></script>
-<script src="{asset('/js/install-app.js')}" defer></script>
-<script src="{asset('/js/share-page.js')}" defer></script>
-<script src="{asset('/js/nav-menu.js')}" defer></script>
-{f'<script src="{asset("/js/time-keeper.js")}" defer></script>' if TIME_KEEPER_HTML else ''}
-{f'<script src="{asset("/js/castle-mood.js")}" defer></script>' if CASTLE_MOOD_HTML else ''}
-{''.join(f'<script src="{asset(j)}" defer></script>' for j in getattr(p, 'extra_js', []))}
-</body>
-</html>
-'''
+PAGES_DIR = os.path.join(ROOT, '.pages')   # what Astro gets and gives back; made again at every build
+
+def write_handover(pages):
+    """What Astro needs to draw the pages: .pages/site.json and .pages/pages.json. src/lib/handed-over.ts describes both,
+    so a new field goes there too."""
+    shutil.rmtree(PAGES_DIR, ignore_errors=True)
+    os.makedirs(PAGES_DIR)
+    w, h = LINK_PREVIEW_SIZE
+    link = lambda q: {'url': q.url, 'title': q.title} if q else None
+    site = {'base': BASE, 'baseUrl': CFG['base_url'], 'timeKeeper': TIME_KEEPER_HTML, 'castleMood': CASTLE_MOOD_HTML,
+            'linkPreview': {'src': LINK_PREVIEW, 'width': w, 'height': h} if CFG.get('link_preview') else None}
+    data = [{'url': p.url, 'title': p.title, 'section': p.section, 'desc': p.desc, 'html': p.html,
+             'toc': [{'anchor': a, 'title': t, 'layer': layer, 'kind': kind} for a, t, layer, kind in p.toc],
+             'prev': link(p.prev), 'next': link(p.next),
+             'sources': [{'path': x, 'href': GH_BLOB + quote(x)} for x in p.sources],
+             'layout': getattr(p, 'layout', ''), 'bodyClass': p.body_class,
+             'css': getattr(p, 'extra_css', []), 'js': getattr(p, 'extra_js', []),
+             'jsonld': json.dumps(p.jsonld, ensure_ascii=False) if p.jsonld else '',
+             'listed': listed(p), 'noindex': p.noindex} for p in pages]
+    for name, what in (('site.json', site), ('pages.json', data)):
+        with open(os.path.join(PAGES_DIR, name), 'w', encoding='utf-8') as f:
+            json.dump(what, f, ensure_ascii=False)
+
+def draw_pages(pages):
+    """Every page in English, drawn by Astro (src/): {address: HTML}. The base path, the translations and the Markdown
+    twins are added to it afterwards, in Builder.write()."""
+    if not os.path.isdir(os.path.join(ROOT, 'node_modules', 'astro')):
+        raise SystemExit('Astro draws the pages: run "npm ci" once, then build again.')
+    write_handover(pages)
+    done = subprocess.run(['npm', 'run', '--silent', 'pages'], cwd=ROOT, capture_output=True, text=True, encoding='utf-8',
+                          shell=os.name == 'nt', env={**os.environ, 'ASTRO_TELEMETRY_DISABLED': '1'})
+    if done.returncode:
+        raise SystemExit(f'Astro stopped:\n{done.stdout[-3000:]}\n{done.stderr[-3000:]}')
+    out = {}
+    for p in pages:
+        path = p.url.lstrip('/') if p.url.endswith('.html') else os.path.join(p.url.strip('/'), 'index.html')
+        with open(os.path.join(PAGES_DIR, 'html', path), encoding='utf-8') as f:
+            out[p.url] = f.read()
+    return out
 
 def page_md(p, bts=None, public=None, title=None, extra_head=''):
     bts = p.md_bts if bts is None else bts
@@ -2964,11 +2744,6 @@ def main():
     missing = [sv['key'] for sv in CFG.get('saves', []) if f'`{sv["key"]}`' not in privacy]
     if missing:
         raise SystemExit(f'PRIVACY.md must name every key the site saves (content/site.json "saves"): {", ".join(missing)}')
-    global LOADER_HTML
-    if CFG.get('loader'):
-        L = CFG['loader']
-        LOADER_HTML = pixel_loader_html(L['text'], L.get('label', 'Loading'), shapes=L.get('shapes'),
-                                        image=L.get('image'), spin=L.get('spin', False))
     b = Builder(a.out, a.cache, not a.no_images)
     global TIME_KEEPER_HTML, TIME_HUNKS, CASTLE_MOOD_HTML
     if CFG.get('time_keeper'):

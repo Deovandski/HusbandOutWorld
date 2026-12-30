@@ -1,6 +1,6 @@
 /*
  * Nav menu (reusable component, #155, #165): a row of links while they fit, one button with a drop-down when they
- * don't. HTML from nav_menu_html() in tools/build.py, script in site/js/nav-menu.js (usage there).
+ * don't. HTML from src/components/NavMenu.astro, script in site/js/nav-menu.js (usage there).
  * Ported from Deovandski/Deovandski (NavMenu.astro); class names as in vraki-windows' site/nav-menu.css.
  *
  * Which one shows: site/js/nav-menu.js measures the row against the menu's own width and sets .navmenu--compact when

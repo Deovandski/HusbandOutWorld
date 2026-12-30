@@ -7,7 +7,7 @@
  * Deovandski-repo-template#23, with the same class names as vraki-windows' copy (site/nav-menu.js, its #19) so a fix
  * travels between the three. Here the build writes both copies of the links and marks the current page.
  *
- * The HTML comes from nav_menu_html() in tools/build.py (styles in site/css/nav-menu.css):
+ * The HTML comes from src/components/NavMenu.astro (styles in site/css/nav-menu.css):
  *
  *   <nav class="navmenu" aria-label="Main" data-navmenu>
  *     <ul class="navmenu__row"><li><a href="/novel/" aria-current="page">Novel</a></li>…</ul>

@@ -2,7 +2,7 @@
  "_about": [
   "The Tech Specs page (/tech-specs/, issue #485, modelled on Sinoi the Fisherman's and Deovandski.com's): how the website and its gadgets work, and why. tools/tech_specs.py builds it from this file; edit it here, never in the page.",
   "Each spec has an id, a title and a body of blocks: {'chart': …} (a FlowChart, tools/flow_chart.py), {'sheet': [[label, '…'], …]} (the spec sheet: sources, code, what it publishes, what it saves; values may hold HTML), {'p': '…'} (a paragraph, HTML allowed), {'why': [[term, '…'], …]} (a list of reasons), {'code': '…'} (a few lines of code or steps, kept as written). A formal spec reads in that order: the chart, the sheet, the words, the reasons.",
-  "'doc' is the document table at the top of the page (purpose, scope, status, conventions), in the same form as a sheet. The page is in the header's main menu (NAV in tools/build.py) and the footer.",
+  "'doc' is the document table at the top of the page (purpose, scope, status, conventions), in the same form as a sheet. The page is in the header's main menu (NAV in src/lib/site.ts) and the footer.",
   "The stats over the specs are counted by the build, never typed (tools/tech_specs.py, stats()). Keep numbers that change out of the text: they would make the translations stale.",
   "When something a spec describes changes, change the spec in the same pull request. The reasons come from CLAUDE.md, the issues named, PRIVACY.md and AI-DISCLOSURE.md; one we worked out ourselves says so."
  ],
@@ -29,7 +29,7 @@
    ]}},
    {"sheet": [
     ["Sources", "<code translate=\"no\">Legacy/</code>, the author's originals, and <code translate=\"no\">content/</code>, only what Legacy doesn't have (display fixes, alt text, summaries, the page map)"],
-    ["Build", "<code translate=\"no\">tools/build.py</code>, in Python"],
+    ["Build", "<code translate=\"no\">tools/build.py</code>, in Python, reads the originals and makes each page's content. <a href=\"https://astro.build\">Astro</a>, in <code translate=\"no\">src/</code>, draws the page around it"],
     ["Output", "Plain files: the pages, the pictures, a Markdown copy of each page and the data under /data/"],
     ["Host", "GitHub Pages, with no database and no code running on a server"]
    ]},
@@ -37,7 +37,8 @@
    {"why": [
     ["The originals stay as written", "Legacy/ holds the author's files and the website only reads them. A correction for the website goes in content/fixes.json, so the notes stay his."],
     ["One source", "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files."],
-    ["Never invented", "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers."]
+    ["Never invented", "The website can shorten, rearrange or label the lore, but every fact comes from the author's files or his answers."],
+    ["The same tools as the other websites", "Astro draws the pages of Vraki Atlas, The Lenders of Vraki and the Vraki West March campaign too. The author asked for it, so that the websites can share the same parts. The Python stayed because it already reads his documents and spreadsheets; we worked that last reason out ourselves."]
    ]}
   ]},
   {"id": "build", "title": "Building and publishing", "body": [
@@ -55,7 +56,7 @@
     ["Pull request check", "<code translate=\"no\">.github/workflows/check.yml</code>"],
     ["Publish", "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main"],
     ["Links", "Both checks fail on a link inside the website that leads nowhere (<code translate=\"no\">tools/check_site.py</code>)"],
-    ["Tools", "<code translate=\"no\">tools/requirements.txt</code>"]
+    ["Tools", "<code translate=\"no\">tools/requirements.txt</code> for Python, <code translate=\"no\">package.json</code> for Astro"]
    ]},
    {"p": "Every pull request runs the build, so a broken page shows up before it is merged, not after. Once the author merges, the full build runs with every picture, checks them, and publishes the site. The live numbers for the build you are reading (its commit, its size) are on <a href=\"/debug/\">Stats for nerds</a>."},
    {"why": [

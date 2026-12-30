@@ -93,7 +93,7 @@
     });
   }
 
-  // ---------- current nav item: marked at build time (nav_menu_html() in tools/build.py, #155)
+  // ---------- current nav item: marked at build time (src/components/NavMenu.astro, #155)
 
   // ---------- photo viewer: site/js/photo-viewer.js (every picture opens bigger)
 

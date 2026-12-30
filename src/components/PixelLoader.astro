@@ -1,0 +1,15 @@
+---
+/* Reusable component: a full-screen loading cover with a picture under a speech bubble (script site/js/pixel-loader.js,
+   styles site/css/pixel-loader.css), ported from Deovandski/Deovandski (PixelLoader.astro, #337), for #149. It goes first
+   in <body>. Its words and picture are "loader" in content/site.json.
+
+     <PixelLoader text="Please wait a tiny timehunk" label="Loading" image="/media/forway-emblem.png" spin />
+
+   image: the picture's address. spin turns it round slowly, like the Forway emblem here. (The original can also draw a
+          pixel-art sprite; bring that part over from there when it's wanted.)
+   The bubble's text and the label are in the markup, so the translations reach them. */
+import { asset } from "../lib/site";
+interface Props { text: string; label?: string; image: string; spin?: boolean }
+const { text, label = "Loading", image, spin = false } = Astro.props;
+---
+<div class="pixel-loader" role="status" aria-label={label} data-pixel-loader><div class="pixel-loader__stage"><p class="pixel-loader__bubble"><span class="pixel-loader__text">{text}</span><span class="pixel-loader__dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></p><img class={spin ? "pixel-loader__logo is-spinning" : "pixel-loader__logo"} src={image} alt="" width="128" height="128" decoding="async"><span class="pixel-loader__shadow" aria-hidden="true"></span></div></div><script is:inline src={asset("/js/pixel-loader.js")}></script><noscript><style is:inline>[data-pixel-loader]{display:none!important}</style></noscript>

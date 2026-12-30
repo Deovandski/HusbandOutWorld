@@ -7,6 +7,7 @@ Usage:
   uses (<img src/srcset>, <source>, <video poster>, data-full, and links
   straight to an image file) is in the folder. Missing pictures fail the check.
 - Checks every other local link too: one that leads nowhere fails the check.
+- Fails on a <style> that Astro wrote with its braces quoted ({'{'}): browsers drop such a rule without a word.
 - --no-images is for a build made with --no-images (every pull request): it has no pictures or
   recordings (/media/), so only the other links are checked.
 - Prints the site's size by kind of file and by top folder, against GitHub
@@ -19,6 +20,7 @@ import argparse
 import collections
 import html.parser
 import os
+import re
 import sys
 from urllib.parse import unquote, urlsplit
 
@@ -101,10 +103,14 @@ def main():
                 pages.append(p)
 
     missing, dead, checked = collections.defaultdict(set), collections.defaultdict(set), 0
+    broken = set()
     for page in pages:
         r = Refs()
         with open(page, encoding='utf-8') as fh:
-            r.feed(fh.read())
+            text = fh.read()
+        r.feed(text)
+        if re.search(r"<style\b[^>]*>[^<]*\{'[{}]'\}", text):
+            broken.add(os.path.relpath(page, root))
         rel_page = os.path.relpath(page, root)
         for url in () if args.no_images else r.pictures:
             t = local_target(root, page, url, base)
@@ -135,12 +141,14 @@ def main():
             where = sorted(group[url])
             lines.append(f'- {label}: `{url}` on {where[0]}'
                          + (f' and {len(where) - 1} more' if len(where) > 1 else ''))
+    if broken:
+        lines.append(f"- A style with quoted braces ({{'{{'}}) on {len(broken)} pages, first {min(broken)}: write plain braces inside <style is:inline>")
     report = '\n'.join(lines) + '\n'
     print(report)
     if args.summary:
         with open(args.summary, 'a', encoding='utf-8') as fh:
             fh.write(report)
-    return 1 if missing or dead or total > PAGES_LIMIT else 0
+    return 1 if missing or dead or broken or total > PAGES_LIMIT else 0
 
 
 if __name__ == '__main__':
