@@ -1,0 +1,80 @@
+# 19. Things to walk around
+
+*Status: the order is decided, and so is what to add, 2026-12-30. The format and the sizes of the houses are proposed.*
+
+The Atlas draws its towns from above. A game where somebody walks through them needs to know more: how large a thing is, what its back looks like, and which way it faces. This chapter is about how the Atlas came to keep that, beginning with a fountain.
+
+![The fountain in front of Sanbi's castle as a 3D model, seen from its front and from its side: a round basin of blue stone with a large pale blue fish in the middle, water falling from its mouth, and a grey figure of a person beside it for scale.](img/2026-12-30-fountain.png)
+
+## What was asked
+
+Vraki-Wanderer is a walk through Vraki, seen through the eyes of whoever plays it. It takes everything it shows from a copy of the Atlas. But the Atlas had never needed a third dimension, so the Wanderer made up whatever was missing. The fountain in front of Sanbi's castle was wrong, and so were some things inside the castle.
+
+Deovandski asked for the Atlas to store 3D models, or something of the sort, with one rule: anything factual lives in the Atlas and nowhere else (2026-12-30). The way the two pass things on comes first, and the corrections inside the castle come after it.
+
+## What was missing
+
+- **Shapes.** The Atlas had a picture of a fountain, 15 dots wide and the same in every town. In volume 1 this one has the statue of a large Sanbi fish in its middle.
+- **Furniture.** The rooms of the castle were data, with an outline and a name. The beds and tables in them were only in the program that draws the picture, where no game can read them. So the Wanderer guessed.
+- **Sizes.** No building had a size in metres. The Wanderer had to choose one, and its castle came out 68 metres long.
+
+## Files, or a description?
+
+There were two ways to keep a shape, and each has something the other lacks.
+
+| | A model file | A description in words and numbers |
+|---|---|---|
+| Any game can open it | Yes | Only one that learns to read it |
+| It says where each part comes from | No | Yes |
+| A change can be read in a pull request | No | Yes, a line at a time |
+| Somebody can make it in a 3D program | Yes | No |
+
+So the Atlas keeps both, and only one of them is written. The description is the source: each part has a size in metres, a colour, and the place where it was found. A program makes the model file from it, the same one each time, with a picture beside it. When somebody makes a better one by hand, that file takes its place, as with the pictures of the towns ([chapter 4](04-towns-from-above.md)).
+
+A second list says what stands where. A fountain stands at a spot of its town, by the id that the spot always had. A bed stands in a room, with its size, and with the way its front looks. A room can be marked as told: then all of it is known, and a game adds nothing of its own.
+
+## Measuring a fountain
+
+Mitsukiven and Feiourm drew the fountain twice in volume 1. The people around it are the ruler. The head of the fish is about 1.2 metres wide, its top is about 1.9 metres over the street, and the basin comes up to an adult's waist. Three whiskers curl up from the head, and water falls from the mouth.
+
+Neither picture shows the body, or both ends of the basin. The body follows the illustration of the fish itself, and the basin's width is a guess. The file says so, part by part: what was drawn is marked as drawn, and the rest as proposed.
+
+## One length gives all the others
+
+A size in metres is written down once. Deovandski gave the castle's: its house is 40 metres long (2026-12-30). The Atlas knows where that house begins and ends on the picture of the grounds and on both floor plans. From the one number it works out how large everything else on those pictures is. A tower comes out at 8 metres across.
+
+How high a floor is can't be read from a plan. It stands at 4 metres, an estimate from the illustrations that nobody has confirmed.
+
+## The rooms of the castle
+
+The furniture of the two floors was compared, piece by piece, with Deovandski's floor plans, the novels and their illustrations. A good part of it was wrong. The dining room has two long tables from east to west, with a couch at its west end. The drinking parlor has a bar, a dartboard and a fireplace. The two offices have no door between them, and neither do the kitchen and the parlor.
+
+All of it is now a list, 107 things long, and each one says whether a picture shows it. The Atlas's own picture of the floors is drawn from that list. So there is no second place where a table could stand somewhere else.
+
+![The second floor of Sanbi Castle from above, drawn from the list: two long red tables with golden chairs in the dining room on the west side, the stairs in the middle, and the two offices on the east side, with blue bookshelves, desks and couches.](../../views/sides/pixel/sanbi-castle-2.png)
+
+## How a town builds
+
+Between the named houses there are hundreds that nobody will ever name. A game fills those streets by itself, and for that it needs to know the habits of the town.
+
+- **In Sanbi** the houses are a bit disorganized. Near the castle they are usually three storeys tall and stand wall to wall. Farther from the center they go down to one or two storeys.
+- **In Tolerideme** they are strictly organized, and packed almost down to the millimeter. They are about five floors tall and nearly identical.
+
+Tolerideme's rule holds for its whole kingdom, villages included. The World Lore says that each village under its protection acts like an extended version of it, and names them: fourteen, from Tobame to Totame. Bahyum and Waterfall lie in the same region, but they aren't part of it.
+
+How large a house is stands nowhere. The one thing to measure is an old sketch by Deovandski of a home with a single room. Next to its bed, the home is about 5 metres wide and a bit less deep. The list starts from there: 5 to 10 metres wide in Sanbi, where no two houses have to be alike, and 7 in Tolerideme, where they nearly are. A storey is 3 metres high. All of these are estimates.
+
+In the Atlas's own picture of Sanbi, every roof was blue. The World Lore says orange or blue, and an illustration in volume 1 shows them side by side, so now half of them are orange.
+
+The five floors, the "nearly identical" and Sanbi's wall to wall were in the World Lore already. The rest came from Deovandski on 2026-12-30. Where near the castle ends was not said, so the list doesn't say it either.
+
+## Seen from across the street
+
+The fountain has about 5,000 triangles. That is little for one thing up close, and a lot for a street full of things. So each model now comes twice. The light one leaves out what nobody sees from far away, such as the joints between the stones, and round things get fewer sides. The fountain's has 750 triangles, and it is as large as the full one, so a game can change from one to the other.
+
+A model also says what one bumps into, as a few boxes and drums. A fountain is a single drum. An arch is two boxes, one for each pillar, and between them one walks through. A thing on the wall or the ceiling is walked under when it hangs 2 metres up, and a rug is walked over.
+
+## What comes next
+
+- The furniture of the castle's towers, which is still only in the drawing program.
+- Whatever else the Wanderer finds that it had to make up.
