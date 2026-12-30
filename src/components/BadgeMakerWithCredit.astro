@@ -1,0 +1,11 @@
+---
+/* The badge maker with its link to the World Lore and its credit: on its own page and in the Playground's FastTab. */
+import type { BadgeMakerData } from "../lib/views";
+import BadgeMaker from "./BadgeMaker.astro";
+interface Props { badge: BadgeMakerData; page?: string }
+const { badge: { lore, ...rest }, page } = Astro.props;
+---
+<BadgeMaker {...rest} page={page} />
+<p><a href={lore.url}>{lore.text}</a></p>
+<p class="muted">{rest.words.credit}</p>
+<p class="muted">{rest.words.private}</p>

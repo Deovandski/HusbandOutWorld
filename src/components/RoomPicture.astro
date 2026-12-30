@@ -1,0 +1,7 @@
+---
+/* A picture of The Writers' Room that opens bigger, in a gallery when it has one. */
+import type { RoomPicture } from "../lib/views";
+interface Props { picture: RoomPicture; gallery?: string }
+const { picture: p, gallery } = Astro.props;
+---
+<a class="img-link" href={p.src} data-full={p.src} data-gallery={gallery}><img src={p.src} alt={p.alt} width={p.width} height={p.height} loading="lazy"></a>

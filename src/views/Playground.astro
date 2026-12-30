@@ -1,0 +1,38 @@
+---
+/* /playground/ (#128, #151): every game is a FastTab, closed at first and A to Z, with a share code (?open=…) and live
+   summary fields from its save. The games are "playground" in content/site.json. */
+import BadgeMakerWithCredit from "../components/BadgeMakerWithCredit.astro";
+import FastTab from "../components/FastTab.astro";
+import IsoDarts from "../components/IsoDarts.astro";
+import Minari from "../components/Minari.astro";
+import PixelBagarisa from "../components/PixelBagarisa.astro";
+import PlaySideways from "../components/PlaySideways.astro";
+import QuizCard from "../components/QuizCard.astro";
+import StrokePractice from "../components/StrokePractice.astro";
+import { CFG } from "../lib/site";
+import type { PlaygroundData } from "../lib/views";
+type Props = PlaygroundData;
+const { games } = Astro.props;
+const { title, blurb, note, words } = CFG.playground;
+/** The local storage keys that "Delete my saves" clears. */
+const saves = CFG.saves.filter((s) => "game" in s && s.game).map((s) => s.key).join(" ");
+---
+<h1>{title}</h1>
+<p class="lead">{blurb}</p>
+<p class="playground-note">{note}</p>
+<div class="playground" data-fasttabs-share="open">
+  <div class="fasttabs-toolbar"><button type="button" data-fasttabs="open">{words.expand}</button><button type="button" data-fasttabs="close">{words.collapse}</button><button type="button" class="playground-delete" data-keys={saves}>{words.delete}</button></div>
+  <p class="playground-deleted" role="status" hidden>{words.deleted}</p>
+  <span class="playground-confirm" hidden>{words.confirm}</span>
+  {games.map(({ id, n, title, introHtml, play }) => (
+    <FastTab title={title} id={id} bit={n}>
+      <p class="playground-intro" set:html={introHtml} />
+      {play.kind === "badge-maker" && <BadgeMakerWithCredit badge={play.badge} page={play.page} />}
+      {play.kind === "iso-darts" && <PlaySideways title={title}><IsoDarts title={title} uid={id} game={play.game} save={play.save} heading={false} /></PlaySideways>}
+      {play.kind === "link" && <p class="playground-out"><a class="btn primary" href={play.url} rel="noopener">{play.button} ↗</a></p>}
+      {play.kind === "minari" && <PlaySideways title={title}><Minari uid={id} game={play.game} save={play.save} /></PlaySideways>}
+      {play.kind === "quiz" && <QuizCard label={title} quiz={play.quiz}><PixelBagarisa slot="helper" /></QuizCard>}
+      {play.kind === "stroke-practice" && <StrokePractice uid={id} font="Vraki" strokes={play.strokes} practice={play.practice} words={play.words} save={play.save} />}
+    </FastTab>
+  ))}
+</div>

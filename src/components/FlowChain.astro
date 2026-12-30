@@ -1,0 +1,28 @@
+---
+/* The steps of a FlowChart, one under the other; a step's branches hold steps of their own. Only FlowChart.astro uses it. */
+import type { FlowStep } from "../lib/views";
+interface Props { steps: FlowStep[]; words: Record<string, string> }
+const { steps, words } = Astro.props;
+---
+<ol class="fc__chain">
+  {steps.map((s, i) => {
+    const kind = s.kind ?? "step";
+    return (
+      <li class={`fc__item fc__item--${kind}`}>
+        {i > 0 && <span class="fc__arrow" aria-hidden="true"></span>}
+        <div class={`fc__node fc__node--${kind === "end" ? "start" : kind}`}>{words[kind] && <span class="fc__sr">{words[kind]} </span>}{s.icon && <span class="fc__icon" aria-hidden="true">{s.icon}</span>}<b class="fc__t">{s.title}</b>{s.text && <span class="fc__x">{s.text}</span>}{s.code && <code class="fc__c" translate="no">{s.code}</code>}</div>
+        {s.branches && (
+          <ul class="fc__branches" style={`--fc-n: ${s.branches.length}`}>
+            {s.branches.map((b) => (
+              <li class="fc__branch">
+                <span class="fc__arrow" aria-hidden="true"></span>
+                <span class="fc__label">{b.label}</span>
+                <Astro.self steps={b.steps} words={words} />
+              </li>
+            ))}
+          </ul>
+        )}
+      </li>
+    );
+  })}
+</ol>

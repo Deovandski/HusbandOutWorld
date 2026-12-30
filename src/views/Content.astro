@@ -1,7 +1,12 @@
 ---
 /* The content of a page: one view for each kind (src/lib/views.ts). A new kind is a line here and there. */
 import type { View } from "../lib/views";
+import About from "./About.astro";
+import BadgeMakerPage from "./BadgeMakerPage.astro";
+import Blog from "./Blog.astro";
+import Debug from "./Debug.astro";
 import Episode from "./Episode.astro";
+import Gallery from "./Gallery.astro";
 import Home from "./Home.astro";
 import Lore from "./Lore.astro";
 import MoodGuide from "./MoodGuide.astro";
@@ -9,14 +14,22 @@ import NotFound from "./NotFound.astro";
 import Novel from "./Novel.astro";
 import Paper from "./Paper.astro";
 import Papers from "./Papers.astro";
+import Playground from "./Playground.astro";
 import Search from "./Search.astro";
+import TechSpecs from "./TechSpecs.astro";
 import Webcomic from "./Webcomic.astro";
+import WritersRoom from "./WritersRoom.astro";
 
 interface Props { view: View }
 const { view } = Astro.props;
 ---
 {view.kind === "html" && <Fragment set:html={view.data} />}
+{view.kind === "about" && <About {...view.data} />}
+{view.kind === "badge-maker" && <BadgeMakerPage {...view.data} />}
+{view.kind === "blog" && <Blog {...view.data} />}
+{view.kind === "debug" && <Debug />}
 {view.kind === "episode" && <Episode {...view.data} />}
+{view.kind === "gallery" && <Gallery {...view.data} />}
 {view.kind === "home" && <Home {...view.data} />}
 {view.kind === "lore" && <Lore {...view.data} />}
 {view.kind === "mood-guide" && <MoodGuide {...view.data} />}
@@ -24,5 +37,8 @@ const { view } = Astro.props;
 {view.kind === "novel" && <Novel {...view.data} />}
 {view.kind === "paper" && <Paper {...view.data} />}
 {view.kind === "papers" && <Papers {...view.data} />}
+{view.kind === "playground" && <Playground {...view.data} />}
 {view.kind === "search" && <Search />}
+{view.kind === "tech-specs" && <TechSpecs {...view.data} />}
 {view.kind === "webcomic" && <Webcomic {...view.data} />}
+{view.kind === "writers-room" && <WritersRoom {...view.data} />}

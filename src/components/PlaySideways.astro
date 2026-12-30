@@ -1,0 +1,25 @@
+---
+/* Reusable component: asks a phone held upright to turn sideways before showing a wide game (script
+   site/js/play-sideways.js, styles site/css/play-sideways.css). Adapted from Deovandski/Deovandski (GimmickPlay.astro).
+   Its words are in the markup, so the translations cover them.
+
+     <PlaySideways title="Minari"><Minari … /></PlaySideways> */
+interface Props { title: string }
+const { title } = Astro.props;
+---
+<div class="play-sideways">
+  <div class="play-sideways__gate" role="group" aria-label={`${title}: turn your phone sideways`} hidden>
+    <svg width="110" height="110" viewBox="0 0 140 140" aria-hidden="true">
+      <rect x="46" y="22" width="48" height="86" rx="9" fill="none" stroke="currentColor" stroke-opacity="0.55" stroke-width="3"/>
+      <rect x="27" y="56" width="86" height="48" rx="9" fill="none" stroke="var(--sideways-accent, #39c5bb)" stroke-width="3.5"/>
+      <path d="M108 30 A40 40 0 0 1 122 62" fill="none" stroke="var(--sideways-accent, #39c5bb)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M114 62 L122 64 L126 56" fill="none" stroke="var(--sideways-accent, #39c5bb)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <p class="play-sideways__title">{title}</p>
+    <p>Turn your phone sideways to play.</p>
+    <p class="play-sideways__fine">The game starts as soon as the phone is sideways.</p>
+    <button type="button" class="play-sideways__full" hidden>Play full screen</button>
+    <button type="button" class="play-sideways__upright">Play upright instead</button>
+  </div>
+  <div class="play-sideways__game"><slot /></div>
+</div>

@@ -1,0 +1,17 @@
+---
+/* Reusable component: a pixel-art Bagarisa (styles site/css/pixel-bagarisa.css), drawn while the page is built from
+   32 x 32 shapes (src/lib/pixel-sprite.ts, no picture file), after Illustrations/Fauna/Bagarisa.png, for #151.
+
+     <PixelBagarisa />
+
+   Its shapes, label and "box" (the part of the grid that shows: x, y, width, height) are "playground" › "bagarisa" in
+   content/site.json: the body, with "asleep" and "awake" (eyes, lit tusks) drawn over it.
+   Set data-awake="true" on the element to wake it (the quiz card does while it talks). Its root is a <span>, so it can
+   sit inside a button. */
+import { runsOf, type Shape } from "../lib/pixel-sprite";
+import { CFG } from "../lib/site";
+const sprite = CFG.playground.bagarisa;
+const body = sprite.body as Shape[];
+const looks = [["asleep", sprite.asleep as Shape[]], ["awake", sprite.awake as Shape[]]] as const;
+---
+<span class="pixel-bagarisa" role="img" aria-label={sprite.label}>{looks.map(([look, over]) => <svg class={`pixel-bagarisa__${look}`} viewBox={sprite.box.join(" ")} width={sprite.box[2]} height={sprite.box[3]} shape-rendering="crispEdges" aria-hidden="true">{runsOf([...body, ...over]).map((r) => <rect x={r.x} y={r.y} width={r.width} height="1" fill={r.colour} />)}</svg>)}</span>

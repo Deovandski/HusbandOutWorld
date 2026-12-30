@@ -8,7 +8,7 @@
   "\"drafts\" › \"list\" are the tries at volume 1, compared from Deovandski's backups: \"text\" goes with \"heads\", in order. Each \"quote\" is word for word, from the oldest backup of that try.",
   "An old version whose \"raw\" is a \"picture\" (a file in content/writers-room/) instead of \"lines\" shows it with the short version too.",
   "The pictures' alt text is in content/alt-text.json.",
-  "\"seasons\" is how the world map got its four seasons, written by Claude. A part of it holds blocks, pictures ([file, caption]) and the pages it read ([words, address]). \"map\" has the words of the map with the year (season_map_html() in tools/seasons.py); a spot is [name, x, y, how much bigger], with x and y as parts of the picture, and \"start\" is a day of summer, counted from 0."
+  "\"seasons\" is how the world map got its four seasons, written by Claude. A part of it holds blocks, pictures ([file, caption]) and the pages it read ([words, address]). \"map\" has the words of the map with the year (src/components/SeasonMap.astro); a spot is [name, x, y, how much bigger], with x and y as parts of the picture, and \"start\" is a day of summer, counted from 0."
  ],
  "title": "The Writers' Room",
  "desc": "Old versions of the world of #HusbandOutWorld and a short worldbuilding course, for writers and people looking for inspiration. Nothing in it is part of the lore.",

@@ -12,11 +12,10 @@ explains every step), and Deovandski approved them on 2026-12-26. content/season
 Summer is the official map itself, World Map (No Names).png, so it has no picture of its own here. Nothing from the other
 repository is ever run: the two Godot files are only passed on.
 
-On a page, season_map_html() writes the SeasonMap component (site/js/season-map.js, site/css/season-map.css): the map with
-a year to move through.
+On a page it is the SeasonMap component (src/components/SeasonMap.astro, site/js/season-map.js, site/css/season-map.css): the
+map with a year to move through. months() gives it the year.
 """
 import argparse
-import html
 import json
 import os
 import shutil
@@ -126,37 +125,13 @@ def publish(out):
     print(f'seasons: {n} files')
 
 
-def season_map_html(summer, alt, words, spots, src='/data/seasons/', months=None):
-    """The world map with a year to move through (the SeasonMap component). `summer` is the address of the map itself, `words`
-    its texts (content/writers-room.json › "seasons" › "map" has them all), `spots` the places to look at closely: [name, x, y,
-    how much bigger], where x and y are parts of the picture. Its controls show once the script runs. Until then, and in a
-    browser that can't, it is a picture of the map in summer."""
-    esc = lambda s: html.escape(str(s), quote=True)
+def months(start):
+    """The Vraki year for the SeasonMap component: [name, days] of every month. `start` is the day the map opens on, which has to
+    be a day of summer, because that is the picture that is there before the script runs."""
     rules = json.loads(read(HERE, 'seasons.json'))
-    months = months or [name for name, _ in rules['months']]
-    days = sum(n for _, n in rules['months'])
-    button = lambda attrs, t, on=None: (f'<button type="button" {attrs}' + ('' if on is None else f' aria-pressed="{"true" if on else "false"}"')
-                                        + f'>{esc(t)}</button>')
-    marks = ''.join(f'<span style="flex:{d}">{esc(name)}</span>' for (_, d), name in zip(rules['months'], months))
-    month, date = 0, words['start']    # the day it starts on, a day of summer, because that is the picture that is there
-    while date >= rules['months'][month][1]:
-        date -= rules['months'][month][1]
-        month += 1
-    if look(rules, words['start']) != ('summer', 'summer', 1):
+    if look(rules, start) != ('summer', 'summer', 1):
         raise ValueError('the season map has to start on a day of summer')
-    said = ''.join(f'<span data-k="{k}">{esc(words[k])}</span>' for k in ('spring', 'summer', 'fall', 'winter', 'turning', 'loading', 'failed'))
-    said += ''.join(f'<span data-k="month-{k}">{esc(name)}</span>' for k, name in enumerate(months))
-    return (f'<div class="season-map" data-season-map="{esc(src)}" data-no-zoom>'
-            f'<div class="season-map__frame"><div class="season-map__inner"><img src="{esc(summer)}" alt="{esc(alt)}" width="{SIZE[0]}" height="{SIZE[1]}" loading="lazy"></div></div>'
-            '<div class="season-map__tools" hidden>'
-            f'<div class="season-map__year"><button type="button" data-season-play aria-pressed="false"><span data-k="play">{esc(words["play"])}</span><span data-k="stop" hidden>{esc(words["stop"])}</span></button>'
-            f'<p class="season-map__now" aria-live="off"><b data-season-name>{esc(words["summer"])}</b> <span data-season-date>{esc(months[month])} {date + 1}</span></p></div>'
-            f'<label class="season-map__slide"><span>{esc(words["day"])}</span><input type="range" min="0" max="{days - 1}" step="1" value="{words["start"]}" data-season-day></label>'
-            f'<div class="season-map__months" aria-hidden="true">{marks}</div>'
-            f'<label class="season-map__slide"><span>{esc(words["snow"])}</span><input type="range" min="0" max="100" step="5" value="0" data-season-snow></label>'
-            f'<div class="season-map__spots" role="group" aria-label="{esc(words["look"])}">'
-            + ''.join(button(f'data-season-spot="{x},{y},{z}"', t, k == 0) for k, (t, x, y, z) in enumerate(spots))
-            + f'</div></div><div class="season-map__words" hidden>{said}</div></div>')
+    return rules['months']
 
 
 def main():

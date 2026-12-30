@@ -1,0 +1,32 @@
+---
+/* Reusable component: writing practice for a script drawn as lines across a dot grid (script site/js/stroke-practice.js,
+   styles site/css/stroke-practice.css), #151. The guide to trace is the typeface itself.
+
+     <StrokePractice uid="vraki-writing" font="Vraki" strokes={{ grid, glyphs }} practice={[{ label: "Upper case", items: ["A", …] }]}
+       words={words} save="hoow-vraki-writing" />
+
+   strokes: content/vraki-strokes.json. practice: what there is to pick, in groups. words: "playground" › the game › "words"
+   in content/site.json has them all. save: the local storage key of the best ratings. */
+import type { StrokeWords, Strokes } from "../lib/views";
+interface Props { uid: string; font: string; strokes: Strokes; practice: { label: string; items: string[] }[]; words: StrokeWords; save: string }
+const { uid, font, strokes, practice, words: w, save } = Astro.props;
+// the groups' names are attributes, which the translations can't reach, so the script sets them from the words
+const said = { ...w, ...Object.fromEntries(practice.map((g, i) => [`grp${i}`, g.label])) };
+---
+<div class="stroke-practice" data-stroke-practice data-save={save} data-font={font}>
+  <div class="stroke-practice__bar">
+    <label><span>{w.pick}</span> <select class="stroke-practice__pick">{practice.map((g, i) => <optgroup label={g.label} data-k={`grp${i}`}>{g.items.map((v) => (v === " " ? <option value=" ">{w.space}</option> : <option value={v} translate="no">{v}</option>))}</optgroup>)}</select></label>
+    <button type="button" class="stroke-practice__next">{w.next}</button>
+    <fieldset class="stroke-practice__mode"><legend>{w.mode}</legend><label><input type="radio" name={`${uid}-mode`} value="trace" checked> <span>{w.trace}</span></label><label><input type="radio" name={`${uid}-mode`} value="memory"> <span>{w.memory}</span></label></fieldset>
+  </div>
+  <div class="stroke-practice__paper"><canvas class="stroke-practice__canvas" role="img" aria-label={w.canvasLabel}></canvas></div>
+  <div class="stroke-practice__tools">
+    <button type="button" class="stroke-practice__undo">{w.undo}</button>
+    <button type="button" class="stroke-practice__clear">{w.clear}</button>
+    <button type="button" class="stroke-practice__show">{w.show}</button>
+    <button type="button" class="stroke-practice__check">{w.check}</button>
+  </div>
+  <div class="stroke-practice__result" aria-live="polite" hidden><span class="stroke-practice__score"></span><span class="stroke-practice__rating"></span><ul class="stroke-practice__parts"></ul><p class="stroke-practice__tip"></p></div>
+  <div class="stroke-practice__strings" hidden>{Object.entries(said).map(([k, v]) => <span data-k={k}>{v}</span>)}</div>
+  <script is:inline type="application/json" class="stroke-practice__data" set:html={JSON.stringify(strokes).replaceAll("</", "<\\/")}></script>
+</div>

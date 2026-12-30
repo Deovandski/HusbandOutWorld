@@ -1,0 +1,16 @@
+---
+/* Reusable component: an old-school terminal that types its text out (script site/js/terminal-screen.js, styles
+   site/css/terminal-screen.css), ported from Deovandski/Deovandski-repo-template (TerminalScreen.astro, template#19).
+
+     <TerminalScreen label="Stats for nerds" title="stats-for-nerds" wait><div>One line</div><div>Another</div></TerminalScreen>
+
+   Each element right inside it is one line. title: the words in the bar at the top; without one there is no bar.
+   duration: how long the typing takes, in milliseconds. wait: it starts at a "terminal:start" event. Any other attribute
+   goes on the terminal itself. Always left to right and translate="no": machine output. */
+interface Props { label?: string; title?: string; duration?: number; wait?: boolean; class?: string; [attribute: `data-${string}`]: string }
+const { label = "Terminal", title, duration = 1800, wait = false, class: cls, ...rest } = Astro.props;
+---
+<div role="region" dir="ltr" class:list={["terminal", cls]} data-terminal data-duration={duration} data-wait={wait ? "" : undefined} aria-label={label} {...rest}>
+  {title && <div class="terminal__bar" aria-hidden="true" translate="no"><span class="terminal__dots"><i></i><i></i><i></i></span><span class="terminal__title">{title}</span></div>}
+  <div class="terminal__screen" translate="no" tabindex="0"><slot /><span class="terminal__cursor" aria-hidden="true"></span></div>
+</div>

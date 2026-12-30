@@ -1,0 +1,69 @@
+---
+/* Reusable component: Minari, the carved-statue game of the series (script site/js/minari.js, styles site/css/minari.css), #131.
+
+     <Minari uid="minari" save="hoow-minari" game={game} />
+
+   game: content/minari.json, with each statue's, base's, land's and opponent's picture and address in the World Lore
+   (minari_game() in tools/build.py looks them up, so a name that isn't an entry stops the build). save: the local storage
+   key of the wins. Every word the game shows is in the hidden .minari__strings block, so the translations reach it. */
+import type { MinariGame } from "../lib/views";
+interface Props { uid: string; game: MinariGame; save?: string }
+const { uid, game, save } = Astro.props;
+const { rules } = game;
+const names = (letter: string, of: { name: string }[]) => Object.fromEntries(of.map((x, i) => [`${letter}_${i}`, x.name]));
+const WORDS: Record<string, string> = {
+  pickOpponent: "Choose your opponent", lv_easy: "Easy", lv_medium: "Medium", lv_hard: "Challenging",
+  yourBattalion: "Your battalion", reroll: "Carve a new battalion",
+  hideStone: "Choose the statue that hides your nari stone.", stoneIn: "Your nari stone is inside {name}.",
+  needStone: "Choose a statue for your nari stone first.", paint: "Paint my statues", start: "Start the match",
+  round: "Round {n}", score: "Rounds won: you {you}, {opp} {them}", field: "Battlefield: {region}",
+  yourTurn: "Your turn: choose a statue, then a square on your side.", oppTurn: "{opp} is choosing…",
+  pickSquare: "Now choose a square for {name}.", withBase: "Base: {flora}", noBase: "No base",
+  pass: "Pass", passed: "{who} passed.", you: "You", full: "That square is full.",
+  played: "{who} placed {name} on {terrain} (power {power}).",
+  playedBase: "{who} placed {name} on a {flora} base, on {terrain} (power {power}).",
+  laneWin: "Lane {n}: {who} wins, {a} to {b}.", laneWinYou: "Lane {n}: you win, {a} to {b}.", laneTie: "Lane {n}: tied, {a} to {b}.",
+  eliminated: "{name} is eliminated: {result}", stoneYes: "the nari stone was inside!", stoneNo: "no stone inside.",
+  roundWin: "{who} wins round {n}.", roundWinYou: "You win round {n}.", roundDraw: "Round {n} is a draw.",
+  found: "{who} found the nari stone in {name}!", foundYou: "You found the nari stone in {name}!",
+  matchWin: "You win the match!", matchLose: "{opp} wins the match.", matchDraw: "The match is a draw.",
+  summary: "Won {w} · lost {l}",
+  again: "Play again", nextRound: "Next round", power: "power {n}", home: "home: {terrains}",
+  flying: "Flying", armor: "Armor", shield: "Shield", cloak: "Cloak",
+  flyingHelp: "ignores lower ground", armorHelp: "never weaker than its carving", shieldHelp: "+1 when outnumbered in its lane",
+  cloakHelp: "its power stays hidden until the lanes are counted",
+  kind_humanoid: "humanoid", kind_animal: "animal", kind_monster: "monster",
+  hand: "Your statues", bases: "Your flora bases", empty: "None left.",
+  theirSide: "{opp}'s side", yourSide: "Your side",
+  square: "{terrain}, height {h}", laneLabel: "Lane {n}", hidden: "?", unknown: "a statue",
+  stoneMark: "Nari stone", out: "Eliminated",
+  effPlus: "{sign}{n} to the statue on it", effPlusOn: "+{n} on {terrain}", effHeight: "+{n} at height {h} or more",
+  effKind: "+{n} to a {kind}", effFoeLane: "−{n} to every opposing statue in its lane",
+  effFoeTop: "−{n} to the strongest opposing statue in its lane", effRandom: "a random {min} to +{max}",
+  statueInfo: "{name}, {kind}, power {power}, home: {terrains}{traits}", baseInfo: "{name}: {effect}",
+  statueOn: "{name}, power {power}", laneTotals: "{a} : {b}", stoneHidden: "hides your nari stone",
+  t_plains: "Plains", t_forest: "Forest", t_water: "Water", t_desert: "Desert", t_snow: "Snow", t_hifuna: "Hifuna",
+  ...names("r", game.regions), ...names("s", game.statues), ...names("f", game.flora),
+  ...Object.fromEntries(game.opponents.map((o) => [`o_${o.id}`, o.name]))
+};
+// what the script reads: everything but the names, which are in the words
+const nameless = <T extends { name: string }>(of: T[]) => of.map(({ name, ...rest }) => rest);
+const data = { ...game, regions: nameless(game.regions), statues: nameless(game.statues), flora: nameless(game.flora), opponents: nameless(game.opponents) };
+---
+<div class="minari" id={`${uid}-game`} data-no-zoom data-save={save} data-game={JSON.stringify(data)}>
+  <div class="minari__strings" hidden>{Object.entries(WORDS).map(([k, v]) => <span data-k={k}>{v}</span>)}</div>
+  <details class="minari__rules">
+    <summary>How to play</summary>
+    <ul>
+      <li>Each side has <strong>{rules.statuesPerPlayer} carved statues</strong> (Races, Fauna and Beasts) and <strong>{rules.floraPerPlayer} flora bases</strong>. The creature a statue shows is its power.</li>
+      <li>Before the match, hide your <strong>nari stone</strong> inside one of your statues. Your opponent hides theirs too.</li>
+      <li>The table has <strong>{rules.lanes} lanes</strong>. Each lane has a square on your side and one on theirs, with a terrain and a height. A statue on its home terrain gets <strong>+{rules.homeBonus}</strong>; standing higher than the square across gives <strong>+{rules.heightBonus} per level</strong>, lower gives the same as a minus.</li>
+      <li>Take turns placing one statue on a square on your side, on a flora base if you like, or pass. Every piece you place is spent for the match, so save some for later rounds.</li>
+      <li>When both sides have passed, each lane goes to the side with more power there. The losing side's statues in that lane are <strong>eliminated</strong>, and you see whether the nari stone was inside.</li>
+      <li>Win more lanes to win the round. First to <strong>{rules.roundsToWin} rounds</strong> wins, but finding the other side's nari stone wins at once.</li>
+      <li>Painting your statues is just for looks.</li>
+    </ul>
+  </details>
+  <div class="minari__app"><p class="minari__noscript">Minari needs JavaScript to play.</p></div>
+  <p class="minari__live" aria-live="polite"></p>
+</div>

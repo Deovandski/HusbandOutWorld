@@ -1,0 +1,61 @@
+---
+/* Reusable component: a multiple-choice quiz with a score card and a helper (script site/js/quiz-card.js, styles
+   site/css/quiz-card.css), ported from Deovandski/Deovandski (PhotoQuiz.astro, #290) for #151, with the picture made optional.
+
+     <QuizCard label="Out of This World Trivia" quiz={quiz}><PixelBagarisa slot="helper" /></QuizCard>
+
+   quiz:
+     bank       picture questions { answer, kind, img, alt, more }, whose answers come from `answers` with the words
+                "ask_<kind>", or text questions { id, q, options, right, more }: `right` is the index of the right option,
+                `id` what the "seen" list remembers it by
+     answers    [{ key, name, kind, group }]
+     facts      [{ key, text }] and chatter [text]: what the helper says; hello is its first line
+     words      in place of the ones below; "helperLabel" is the helper's name for screen readers
+     save       the local storage key of the best score
+     rounds     questions a game (10); choices: answers to pick from (4); trackSeen asks unseen questions first
+   The helper is whatever is in the slot "helper"; without one there is no freebie. Every word is in the markup, so the
+   translations reach it. */
+import type { Quiz } from "../lib/views";
+interface Props { label: string; quiz: Quiz }
+const { label, quiz } = Astro.props;
+const { bank, answers = [], facts = [], chatter = [], save, rounds = 10, choices = 4, trackSeen = false, hello = "" } = quiz;
+const WORDS: Record<string, string> = {
+  round: "Question {n} of {total}", score: "Score", best: "Best: {n}", summary: "Best {n} / {total}",
+  alt: "Picture {n}", right: "Right! It’s {answer}.", wrong: "Not quite: it’s {answer}.",
+  next: "Next question", finish: "See my score", end: "You got {score} out of {total}.",
+  endTop: "Perfect score!", endHigh: "You clearly know your way around.", endMid: "Not bad at all.",
+  endLow: "Time for some reading!", again: "Play again", hintLeft: "Freebie: 1 left", hintUsed: "Freebie used",
+  freebie: "Snort! Two of those were never it.", more: "Read more",
+  ...quiz.words
+};
+---
+<div class="quiz-card" data-quiz-card role="group" aria-label={label} data-rounds={rounds} data-choices={choices} data-save={save} data-track-seen={trackSeen ? "" : undefined}>
+  <div class="quiz-card__board">
+    <p class="quiz-card__round"></p>
+    {bank.some((q) => "answer" in q) && <figure class="quiz-card__pic" data-no-zoom><img alt="" decoding="async"></figure>}
+    <p class="quiz-card__q" tabindex="-1"></p>
+    <div class="quiz-card__choices" role="group"></div>
+    <p class="quiz-card__feedback" aria-live="polite"></p>
+    <p class="quiz-card__more" hidden><a href="#">{WORDS.more}</a></p>
+    <button type="button" class="quiz-card__next" hidden></button>
+  </div>
+  <div class="quiz-card__end" hidden>
+    <p class="quiz-card__end-text" aria-live="polite"></p>
+    <p class="quiz-card__end-verdict"></p>
+    <button type="button" class="quiz-card__again">{WORDS.again}</button>
+  </div>
+  <aside class="quiz-card__side">
+    <div class="quiz-card__score"><span class="quiz-card__score-label">{WORDS.score}</span><span class="quiz-card__score-n" aria-live="polite">0</span><span class="quiz-card__best"></span></div>
+    {Astro.slots.has("helper") && <button type="button" class="quiz-card__helper" aria-label={WORDS.helperLabel ?? "Ask for a freebie (one per game)"}><slot name="helper" /><span class="quiz-card__hint">{WORDS.hintLeft}</span></button>}
+    <p class="quiz-card__bubble" aria-live="polite" hidden={!hello}>{hello}</p>
+  </aside>
+  <div class="quiz-card__strings" hidden>{Object.entries(WORDS).map(([k, v]) => <span data-k={k}>{v}</span>)}</div>
+  <ol class="quiz-card__bank" hidden>
+    {bank.map((q) => "answer" in q
+      ? <li data-answer={q.answer} data-kind={q.kind} data-img={q.img} data-alt={q.alt} data-more={q.more}></li>
+      : <li data-id={q.id} data-more={q.more}><p>{q.q}</p><ul>{q.options.map((o, i) => <li data-right={i === q.right ? "" : undefined}>{o}</li>)}</ul></li>)}
+  </ol>
+  <ul class="quiz-card__answers" hidden>{answers.map((a) => <li data-key={a.key} data-kind={a.kind} data-group={a.group ?? a.key}>{a.name}</li>)}</ul>
+  <ul class="quiz-card__facts" hidden>{facts.map((f) => <li data-key={f.key}>{f.text}</li>)}</ul>
+  <ul class="quiz-card__chatter" hidden>{chatter.map((c) => <li>{c}</li>)}</ul>
+</div>

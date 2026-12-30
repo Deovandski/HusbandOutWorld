@@ -1,5 +1,5 @@
-// LineChart (reusable component): draws a line chart from the table inside it. HTML from line_chart_html() in
-// tools/line_chart.py (usage and options there), styles in site/css/line-chart.css.
+// LineChart (reusable component): draws a line chart from the table inside it. HTML from 
+// src/components/LineChart.astro (usage and options there), styles in site/css/line-chart.css.
 //
 // For each [data-line-chart] on the page:
 // - reads the rows of its table (<tr data-date> with <td data-v>, an empty cell is a gap), data-measures (how many values

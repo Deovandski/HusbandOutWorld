@@ -1,0 +1,75 @@
+---
+/* /debug/, "Stats for nerds" (#146), ported from Deovandski/Deovandski-repo-template (src/pages/debug.astro). Settings ›
+   DEBUG opens it. A terminal types out what the build (stats.json, write_stats() in tools/build.py) and the browser
+   (site/js/debug.js) know. The terminal and its words are translate="no" (machine output).
+   To add a line, add a [label, key] row here and set(key, …) in debug.js: it fills each [data-v]. */
+import TerminalScreen from "../components/TerminalScreen.astro";
+import { CFG } from "../lib/site";
+const SECTIONS: [string, [string, string][]][] = [
+  ["CODE", [
+    ["Repository", "repo"], ["Visibility", "visibility"], ["Build", "build"], ["Built at", "builtAt"],
+    ["Branch", "branch"], ["Commit", "commit"], ["Committed", "commitDate"], ["Pull request", "pr"],
+    ["Workflow run", "run"], ["Tools", "tools"]
+  ]],
+  ["SITE", [
+    ["Address", "siteUrl"], ["This page", "path"], ["Pages", "pages"], ["Deployed", "deployed"],
+    ["Biggest types", "types"], ["Light novel", "novel"], ["World Lore", "lore"], ["Webcomic", "webcomic"],
+    ["Gallery", "gallery"], ["Blog", "blog"], ["Vraki typeface", "vraki"], ["Page language", "pageLang"],
+    ["Ready langs", "readyLangs"], ["Settings key", "storeKey"], ["Saved settings", "saved"], ["Offline worker", "sw"],
+    ["Saved copies", "caches"], ["App mode", "display"]
+  ]],
+  ["RUNTIME", [
+    ["Browser", "browser"], ["Platform", "platform"], ["CPU threads", "cpu"], ["Device memory", "deviceMemory"],
+    ["JS heap", "heap"], ["Storage", "storage"], ["Cookies", "cookies"], ["Local storage", "local"],
+    ["Session storage", "session"], ["Screen", "screen"], ["Viewport", "viewport"], ["Pixel ratio", "dpr"],
+    ["Colour scheme", "scheme"], ["Motion", "motion"], ["Input", "input"], ["GPU", "gpu"], ["WebGPU", "webgpu"],
+    ["Battery", "battery"], ["Time zone", "tz"], ["Languages", "langs"], ["Local time", "clock"], ["Uptime", "uptime"],
+    ["Frame rate", "fps"], ["User agent", "ua"]
+  ]],
+  ["NETWORK", [
+    ["Status", "online"], ["Connection", "connection"], ["Downlink", "downlink"], ["Round trip", "rtt"],
+    ["Data saver", "saveData"], ["Protocol", "protocol"], ["Served from", "servedFrom"], ["Server", "server"],
+    ["CDN node", "cdn"], ["Cache", "cdnCache"], ["Ping", "ping"], ["Secure context", "secure"],
+    ["Isolated", "isolated"]
+  ]],
+  ["PERFORMANCE", [
+    ["DNS", "dns"], ["Connect", "connect"], ["TLS", "tls"], ["First byte", "ttfb"], ["Download", "download"],
+    ["DOM ready", "domReady"], ["Load", "load"], ["First paint", "fcp"], ["Largest paint", "lcp"],
+    ["Layout shift", "cls"], ["Page transfer", "transfer"], ["Resources", "resources"], ["DOM nodes", "nodes"]
+  ]]
+];
+/** The words the script writes. */
+const WORDS = {
+  na: "n/a", local: "local build", public: "public", private: "private (hidden)", online: "online", offline: "offline",
+  yes: "yes", no: "no", none: "none", network: "network", worker: "offline worker (saved copy)", memcache: "browser cache",
+  charging: "charging", unplugged: "on battery", standalone: "installed app", tab: "browser tab",
+  noStats: "stats.json not found (run python tools/build.py)", controlled: "active, controlling this page",
+  notControlled: "not controlling this page yet", noWorker: "not supported", reduce: "reduced", full: "full",
+  indexed: "indexed", current: "← this page", measuring: "measuring…"
+};
+const heading = (t: string) => `== ${t} ${"=".repeat(Math.max(3, 26 - t.length))}`;
+---
+<h1 class="visually-hidden">Stats for nerds</h1>
+<noscript><p class="debug-noscript">Stats for nerds needs JavaScript: the browser fills in every value.</p></noscript>
+<TerminalScreen label="Stats for nerds" title="stats-for-nerds" wait class="debug-terminal" data-store="hoow">
+  <div class="term-hi">{CFG.short_title.toUpperCase()} DIAGNOSTICS</div>
+  <div class="term-dim">Memory test <span data-v="memtest">...</span> OK · <span data-v="now">...</span></div>
+  <div class="term-dim">Click or press any key to skip the typing.</div>
+  {SECTIONS.map(([title, rows]) => (
+    <Fragment>
+    <div class="term-gap"></div>
+    <div class="term-h">{heading(title)}</div>
+    {rows.map(([label, key]) => <div class="term-row" data-row={key}><span class="term-k">{label}</span><span class="term-v" data-v={key}>...</span></div>)}
+    </Fragment>
+  ))}
+  <div class="term-gap"></div>
+  <div class="term-h">{heading("SAVES")}</div>
+  {CFG.saves.map((s) => <div class="term-row" data-row="save"><span class="term-k">{s.label}</span><span class="term-v" data-save-key={s.key} data-v={`save:${s.key}`}>...</span></div>)}
+  <div class="term-gap"></div>
+  <div class="term-h">{heading("LANGUAGES")}</div>
+  <div class="term-dim" data-v="i18nSummary">...</div>
+  <div data-langs-list hidden></div>
+  <div class="term-gap"></div>
+  <div class="term-hi">READY.</div>
+</TerminalScreen>
+<div class="debug-words" hidden translate="no">{Object.entries(WORDS).map(([k, v]) => <span data-k={k}>{v}</span>)}</div>

@@ -1,0 +1,10 @@
+---
+/* /badge-maker/: readers make their own Forway badge and save it. */
+import BadgeMakerWithCredit from "../components/BadgeMakerWithCredit.astro";
+import type { BadgePageData } from "../lib/views";
+type Props = BadgePageData;
+const { title, intro, badge } = Astro.props;
+---
+<h1>{title}</h1>
+<p class="lede">{intro}</p>
+<BadgeMakerWithCredit badge={badge} />

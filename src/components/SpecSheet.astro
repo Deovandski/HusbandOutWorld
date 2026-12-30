@@ -1,0 +1,6 @@
+---
+/* A table of a label and its value per row, on the Tech Specs. A value may hold HTML (<code>, <a>). */
+interface Props { rows: string[][]; class: string }
+const { rows, class: cls } = Astro.props;
+---
+<table class={cls}><tbody>{rows.map(([label, value]) => <tr><th scope="row">{label}</th><td set:html={value} /></tr>)}</tbody></table>

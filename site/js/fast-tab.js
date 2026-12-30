@@ -7,7 +7,7 @@
 // Ported from Deovandski/Deovandski (src/components/reusable/FastTab.astro and the Playground's share code, #316)
 // for #151.
 //
-// Usage: fast_tab_html(title, inner, id=…, summary=…, bit=…) in tools/build.py writes
+// Usage: <FastTab title="…" id="…" bit={…}> (src/components/FastTab.astro) writes
 //   <details class="fasttab" id="minari" data-bit="2">
 //     <summary class="fasttab__header"><span class="fasttab__title">Minari</span>
 //       <span class="fasttab__summary" data-fasttab-summary></span><svg class="fasttab__chevron">…</svg></summary>

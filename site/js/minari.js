@@ -9,7 +9,7 @@
 // height) give bonuses; each player hides their own stone; three opponents (Nina easy, Aurora medium, Neferteri
 // challenging); painting is cosmetic; no dialogue.
 //
-// Usage: minari_html(game, uid, info) in tools/build.py writes
+// Usage: <Minari> (src/components/Minari.astro) writes
 //   <div class="minari" data-game='{"rules":…,"terrains":[…],"regions":[…],"statues":[…],"flora":[…],"opponents":[…]}'>
 //     <div class="minari__strings" hidden><span data-k="pass">Pass</span>…</div>   (every word it shows)
 //     <details class="minari__rules">…</details>  <div class="minari__app"></div>  <p class="minari__live" aria-live="polite"></p>

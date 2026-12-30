@@ -1,0 +1,15 @@
+---
+/* /blog/: the final blog post, then its photos, one card each: the day and the author's description above the picture. */
+import BlogSource from "../components/BlogSource.astro";
+import type { BlogData } from "../lib/views";
+type Props = BlogData;
+const { textHtml, photos, size, source } = Astro.props;
+---
+<h1>Blog</h1>
+<Fragment set:html={textHtml} />
+{photos.length > 0 && (
+  <ul class="photo-grid" aria-label="Photos from the final blog post">
+    {photos.map((p) => <li><p class="photo-caption" aria-hidden="true" title={p.caption}>{p.caption || "Undated"}</p><a class="img-link" href={p.full} data-full={p.full} data-gallery="blog" data-caption={p.caption}><img src={p.thumb} alt={p.alt} width={size} height={size} loading="lazy" decoding="async"></a></li>)}
+  </ul>
+)}
+<BlogSource {...source} />

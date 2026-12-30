@@ -1,0 +1,18 @@
+---
+/* /gallery/: every illustration, by the folder it is in. */
+import { CFG } from "../lib/site";
+import type { GalleryData } from "../lib/views";
+type Props = GalleryData;
+const { folders } = Astro.props;
+---
+<h1>Gallery</h1>
+<p class="lede">Every illustration in the series, by {CFG.artists.join(" and ")}. Click any picture to see it larger.</p>
+<nav class="chips">{folders.map((f) => <Fragment><a class="chip" href={`#${f.id}`}>{f.name}</a>{"\n"}</Fragment>)}</nav>
+{folders.map((f) => (
+  <Fragment>
+  <h2 id={f.id}>{f.name}</h2>
+  <div class="gallery">
+    {f.pictures.map((p) => <figure><a class="img-link" href={p.url} data-full={p.url}><img src={p.thumb} alt={p.alt} loading="lazy"></a><figcaption>{p.name}</figcaption></figure>)}
+  </div>
+  </Fragment>
+))}

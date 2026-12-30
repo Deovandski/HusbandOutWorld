@@ -1,0 +1,52 @@
+---
+/* Reusable component: one or more lines over time, with a switch between what is counted, drawn from a table that is on
+   the page too. Script site/js/line-chart.js, styles site/css/line-chart.css (theme it there).
+
+     <LineChart
+       series={["World notes", "Novels"]}       up to two lines, each with its own colour (--lc-1, --lc-2)
+       measures={["Words", "Lines"]}            the switch; one measure shows no switch
+       rows={[{ date: "2020-01-19", values: [[17135, 3742], [null, null]] }]}   per line one value per measure; null = no value
+       marks={[["2020-06-10", 1, 1]]}           numbered dots: date, which line, the number (explain them in a list)
+       label="Words and lines …"                what the chart shows, for screen readers
+       table="See the numbers as a table"       the drop-down's label
+       heads={["Date", "Notes, words", …]}      the table's header row: the date, then every line's measures
+       switch="What the graph counts"           the switch's name for screen readers
+       note="A line is …" />                    optional small print under the table
+
+   One source: the table is the chart's data, so the two can never disagree, and without JavaScript the table is still
+   there. Every word is in this markup, so translations cover it; the numbers and dates are translate="no" (the script
+   writes the dates in the page's language). It saves nothing and sends nothing. */
+interface Props {
+  series: string[]; measures: string[]; rows: { date: string; values: (number | null)[][] }[]; marks?: [string, number, number][];
+  label: string; table: string; heads: string[]; switch?: string; note?: string;
+}
+const { series, measures, rows, marks = [], label, table, heads, switch: switchLabel = "", note } = Astro.props;
+const last = rows[rows.length - 1]!;
+const say = (n: number | null | undefined) => (n == null ? "" : n.toLocaleString("en-US"));
+---
+<div class="line-chart" data-line-chart data-measures={measures.length} data-marks={marks.map((m) => m.join(":")).join(" ")}>
+  {measures.length > 1 && (
+    <div class="line-chart__switch" role="group" aria-label={switchLabel}>
+      {measures.map((m, k) => <button type="button" data-lc-measure={k} aria-pressed={k ? "false" : "true"}>{m}</button>)}
+    </div>
+  )}
+  <div class="line-chart__now">
+    <time data-lc-date datetime={last.date} translate="no">{last.date}</time>
+    <ul>{series.map((name, i) => <li><i class={`line-chart__key line-chart__key--${i + 1}`} aria-hidden="true"></i> <span>{name}</span> <b data-lc-value={i} translate="no">{say(last.values[i]?.[0])}</b> {measures.map((m, k) => <span data-lc-unit={k} hidden={k > 0}>{m.toLowerCase()}</span>)}</li>)}</ul>
+  </div>
+  <div class="line-chart__plot" role="img" tabindex="0" aria-label={label} dir="ltr"></div>
+  <details class="line-chart__table">
+    <summary>{table}</summary>
+    <div class="line-chart__scroll">
+      <table>
+        <thead><tr>{heads.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr data-date={r.date}><th scope="row" translate="no"><time datetime={r.date}>{r.date}</time></th>{r.values.flat().map((v) => (v === null ? <td></td> : <td data-v={v} translate="no">{say(v)}</td>))}</tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    {note && <p>{note}</p>}
+  </details>
+</div>
