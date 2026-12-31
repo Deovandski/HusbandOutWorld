@@ -1,7 +1,35 @@
 {
+ "0967dd882284": {
+  "en": "What was measured",
+  "t": "재어 본 것"
+ },
+ "0d39d9106fa4": {
+  "en": "Days that are really in the calendar",
+  "t": "정말로 달력에 있는 날"
+ },
+ "0e90e3037b0b": {
+  "en": "A switch for \"storm\" would have been easy, and wrong. On this map the weather comes from the date alone (<a href=\"/white-papers/vraki-atlas/weather-from-the-date/\">chapter 11</a>), and so do the seasons and the light. A storm that is switched on would be a day that doesn't exist.",
+  "t": "\"폭풍\" 스위치는 쉬웠겠지만 틀린 것입니다. 이 지도에서 날씨는 날짜에서만 나오고(<a href=\"/white-papers/vraki-atlas/weather-from-the-date/\">11장</a>), 계절과 빛도 그렇습니다. 스위치로 켠 폭풍은 있지도 않은 날이 됩니다."
+ },
+ "1c4179889ead": {
+  "en": "The list was called \"Show\". Of it Deovandski said: \"it is busy, so we need to do something better to group layers, and ensure that we have all the features that the map engine offers available to be played with/tested etc.\" (2026-12-27).",
+  "t": "그 목록의 이름은 \"표시\"였습니다. Deovandski는 이렇게 말했습니다. \"복잡하니까 레이어를 묶을 더 나은 방법이 필요하고, 지도 엔진이 가진 기능을 전부 만져 보고 시험해 볼 수 있게 해야 해\"(2026-12-27)."
+ },
+ "1dc39dafe9db": {
+  "en": "the ways of the Winga mail, which only the Mail page had",
+  "t": "윙가 우편의 길. 전에는 우편 페이지에만 있었습니다"
+ },
  "2ef31ed2664b": {
   "en": "← One map on every website",
   "t": "← 모든 웹사이트에 지도 하나"
+ },
+ "34c6cf4186cf": {
+  "en": "<strong>One colour at a time.</strong> Two colours on top of each other can't be told apart. Whoever wants to compare can ask for more than one.",
+  "t": "<strong>색은 한 번에 하나.</strong> 두 색을 겹치면 구별할 수 없습니다. 견주어 보고 싶은 사람은 둘 이상을 청할 수 있습니다."
+ },
+ "36ad6cf0c389": {
+  "en": "<strong>Buttons on the map.</strong> Six round buttons at the edge of the map, each with a small panel. It leaves more room for the map, but nothing says what is on until a button is pressed.",
+  "t": "<strong>지도 위의 단추.</strong> 지도 가장자리에 둥근 단추가 여섯 개 있고, 저마다 작은 패널이 딸립니다. 지도에 자리를 더 내주지만, 단추를 누를 때까지는 무엇이 켜져 있는지 아무것도 말해 주지 않습니다."
  },
  "3a62dd41bb64": {
   "en": "Layers in groups · #HusbandOutWorld",
@@ -11,8 +39,92 @@
   "en": "Things to walk around →",
   "t": "둘러 걸을 수 있는 것들 →"
  },
+ "4cc24bed62a5": {
+  "en": "<strong>No layer that seems broken.</strong> The people in the streets only show up close. The panel says so while the map is too far away, and offers to go there.",
+  "t": "<strong>고장 난 듯 보이는 레이어는 없다.</strong> 거리의 사람들은 가까이에서만 나타납니다. 지도가 너무 멀면 패널이 그렇게 말하고, 그리로 가자고 권합니다."
+ },
+ "52d42685ed58": {
+  "en": "So it was two questions. How does somebody find a layer? And what can the map do that nobody can reach?",
+  "t": "그러니까 질문은 둘이었습니다. 사람은 레이어를 어떻게 찾을까? 그리고 지도가 할 수 있는데 아무도 닿지 못하는 것은 무엇일까?"
+ },
+ "5ef7221cd34e": {
+  "en": "what is at a spot: the zone, who holds the ground, the roads and the regions",
+  "t": "한 자리에 무엇이 있는지: 구역, 누가 그 땅을 차지하는지, 길과 지역"
+ },
+ "642794ba6926": {
+  "en": "<strong>What a layer can do is right under it,</strong> and only while it is on. The list is short until somebody wants more of it.",
+  "t": "<strong>레이어가 할 수 있는 일은 바로 아래에 있고,</strong> 켜져 있는 동안에만 나옵니다. 누군가 더 원할 때까지 목록은 짧습니다."
+ },
+ "6b649c8b5dbe": {
+  "en": "the numbers of the circles from far away",
+  "t": "멀리서 보는 서클의 번호"
+ },
+ "6f93433a91d3": {
+  "en": "Both were built on the real map, on a page of their own.",
+  "t": "둘 다 실제 지도 위에, 저마다의 페이지에 만들었습니다."
+ },
+ "7ce7142a5957": {
+  "en": "the trip planner",
+  "t": "여행 플래너"
+ },
+ "7e06b3e66b14": {
+  "en": "how much snow there is",
+  "t": "눈이 얼마나 있는지"
+ },
+ "9c4a5bafd743": {
+  "en": "a ring on the circles of a journey, and the ones that are done",
+  "t": "여정의 서클에 두르는 고리, 그리고 이미 지난 서클"
+ },
+ "9cb6a0140495": {
+  "en": "Deovandski chose the groups that fold, with one change. The pictures of the map and of the towns were chosen by buttons on that page, and in the Atlas by two rows of cards that slide. The cards stay: \"I want you reuse the existing horizontal sliders.\"",
+  "t": "Deovandski는 접히는 묶음을 골랐고, 하나만 바꾸었습니다. 그 페이지에서는 지도와 마을의 그림을 단추로 골랐는데, Atlas에서는 옆으로 미는 카드 두 줄로 고릅니다. 카드는 남습니다. \"지금 있는 가로 슬라이더를 다시 써 줘.\""
+ },
+ "a0e433226a84": {
+  "en": "<strong>Groups that fold.</strong> The list stays in the panel, in six groups. A folded group still says in small words what is on in it, so the whole state of the map can be read without opening anything.",
+  "t": "<strong>접히는 묶음.</strong> 목록은 패널에 남고 여섯 묶음으로 나뉩니다. 접힌 묶음도 그 안에 무엇이 켜져 있는지 작은 글씨로 말해 주므로, 아무것도 열지 않고 지도 전체의 상태를 읽을 수 있습니다."
+ },
+ "a179e9345f4e": {
+  "en": "Two ways that could be tried",
+  "t": "해 볼 수 있는 두 가지 방법"
+ },
+ "ae2067b6611e": {
+  "en": "So the panel asks another question: when is the next storm in Sanbi? The map goes to that day, and the date changes with it. Everything else on the map is then as it is on that day too. A season is the middle of that season, and an hour is that hour of the day that is shown.",
+  "t": "그래서 패널은 다른 질문을 합니다. 산비에 다음 폭풍은 언제 오는가? 지도가 그날로 가고 날짜도 함께 바뀝니다. 지도의 다른 모든 것도 그날의 모습이 됩니다. 계절은 그 계절의 한가운데이고, 시각은 보이는 날의 그 시각입니다."
+ },
+ "af4d45e87db1": {
+  "en": "There were 26 boxes, and 15 of them were ticked when the map opened. On a laptop the panel was 1,523 dots tall in a window that shows 697 of them, and the first box came after 568. On a phone it was 1,459 in a window of 338. So the list began below the screen, and nobody could see at once what was on.",
+  "t": "체크 상자가 26개 있었고, 지도가 열릴 때 그중 15개가 켜져 있었습니다. 노트북에서는 패널 높이가 1,523점인데 창에는 697점만 보였고, 첫 상자는 568점 뒤에야 나왔습니다. 휴대폰에서는 338짜리 창에 1,459였습니다. 목록이 화면 아래에서 시작하니, 무엇이 켜져 있는지 한눈에 볼 수 있는 사람은 없었습니다."
+ },
+ "af816482ef05": {
+  "en": "The snow on the ground is the one exception. The slider lays as much of it as somebody wants, to see what it looks like, and a button gives it back to the weather.",
+  "t": "땅에 쌓인 눈만 예외입니다. 슬라이더로 원하는 만큼 눈을 깔아 어떻게 보이는지 볼 수 있고, 단추 하나로 다시 날씨에 돌려줍니다."
+ },
+ "b233b5996c20": {
+  "en": "<strong>Ready-made choices.</strong> One press for a map to travel with, for one of the sky, or for the layers that another website starts with.",
+  "t": "<strong>미리 만든 선택.</strong> 한 번 누르면 여행용 지도, 하늘을 보는 지도, 또는 다른 웹사이트가 처음에 켜 두는 레이어가 됩니다."
+ },
+ "bb28ecc8de1c": {
+  "en": "How it works now",
+  "t": "지금의 방식"
+ },
+ "ddae963983b2": {
+  "en": "Then the map's own program was read from top to bottom, and everything it can do was written down next to what the panel offered. The Atlas's map is also the map of other websites, which had asked for abilities of their own. Several of those had no switch in the Atlas at all:",
+  "t": "그다음 지도 자체의 프로그램을 처음부터 끝까지 읽고, 할 수 있는 일을 모두 패널이 내놓는 것 옆에 적었습니다. Atlas의 지도는 다른 웹사이트들의 지도이기도 하고, 그 웹사이트들은 저마다 필요한 기능을 부탁했습니다. 그 가운데 몇 가지는 Atlas에 스위치가 아예 없었습니다."
+ },
+ "de524b77209c": {
+  "en": "And three more could only be reached by waiting for them: a season, an hour, and a day with a storm.",
+  "t": "그리고 셋은 기다려야만 볼 수 있었습니다. 계절, 시각, 폭풍이 부는 날입니다."
+ },
+ "e595c59ef4a7": {
+  "en": "The panel is now 737 dots tall when the map opens for the first time, in place of 1,523, and the first group comes after 106. On a phone it is 775, in place of 1,459.",
+  "t": "지도를 처음 열 때 패널 높이는 이제 1,523점이 아니라 737점이고, 첫 묶음은 106점 뒤에 나옵니다. 휴대폰에서는 1,459가 아니라 775입니다."
+ },
+ "ed8438564fd4": {
+  "en": "<strong>Six groups:</strong> Pictures, Places, Roads and travel, Colours over the map, What moves, and Seasons, sky and time. A box turns a whole group off, and a second press brings back what was on in it.",
+  "t": "<strong>여섯 묶음:</strong> 그림, 장소, 길과 여행, 지도 위의 색, 움직이는 것, 그리고 계절과 하늘과 시간. 상자 하나로 묶음 전체를 끄고, 다시 누르면 그 안에 켜져 있던 것이 돌아옵니다."
+ },
  "ee92bd70f638": {
   "en": "decided, 2026-12-27, with details to check",
-  "t": "결정됨, 2026-12-27, 확인할 세부 사항이 있음"
+  "t": "결정됨, 2026-12-27, 세부는 확인 필요"
  }
 }

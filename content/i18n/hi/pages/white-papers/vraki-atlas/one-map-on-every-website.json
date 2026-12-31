@@ -1,7 +1,67 @@
 {
+ "03ac8e07f46f": {
+  "en": "Nothing may get lost",
+  "t": "कुछ खोना नहीं चाहिए"
+ },
+ "221aec25da40": {
+  "en": "<strong>The other languages.</strong> The lore is read in fifteen. Every word and every name on the map has a key, and a website hands over its own. What isn't translated yet shows in English.",
+  "t": "<strong>बाक़ी भाषाएँ।</strong> लोर पंद्रह भाषाओं में पढ़ा जाता है। मानचित्र के हर शब्द और हर नाम की एक कुंजी है, और वेबसाइट अपने शब्द सौंपती है। जिसका अनुवाद अभी नहीं हुआ, वह अंग्रेज़ी में दिखता है।"
+ },
+ "29f67f961869": {
+  "en": "The rest was sorting. What draws the map and what changes it had grown together in one file. Now they are two, and only the editor loads the second.",
+  "t": "बाक़ी काम छँटाई का था। जो मानचित्र को बनाता है और जो उसे बदलता है, दोनों एक ही फ़ाइल में साथ-साथ बढ़े थे। अब वे दो हैं, और दूसरी को सिर्फ़ संपादक लोड करता है।"
+ },
+ "2f91696bef60": {
+  "en": "<strong>The Dungeon Master's marks.</strong> The circles that a party has traveled, the way they plan to go, and how much snow there is stay in the campaign, and the map shows them.",
+  "t": "<strong>डंजन मास्टर के निशान।</strong> कोई टोली जिन घेरों से गुज़र चुकी है, जिस रास्ते जाना चाहती है, और कितनी बर्फ़ है, यह सब अभियान में रहता है, और मानचित्र उसे दिखाता है।"
+ },
+ "34b90f0ce0d5": {
+  "en": "A page also has its own look. The map draws itself in a closed-off part of the page, so the styles of one don't reach the other, and the page hands over only its colours and its typeface.",
+  "t": "पन्ने का अपना रूप भी होता है। मानचित्र ख़ुद को पन्ने के एक बंद हिस्से में बनाता है, इसलिए एक की शैलियाँ दूसरे तक नहीं पहुँचतीं, और पन्ना उसे सिर्फ़ अपने रंग और अपना फ़ॉन्ट सौंपता है।"
+ },
+ "5437968b7021": {
+  "en": "Deovandski's first idea was to take the map off the lore's website and link to the Atlas. Then it turned out that the campaign depends on it: \"I think we need to take a step back and make a better well rounded solution\". The wish became for the websites to \"share the same world map engine, but with different views and options pre selected by default\" (2026-12-26).",
+  "t": "Deovandski का पहला ख़याल था कि लोर की वेबसाइट से मानचित्र हटाकर Atlas का लिंक दे दिया जाए। फिर पता चला कि अभियान उसी पर टिका है: “मुझे लगता है हमें एक क़दम पीछे लेकर इससे बेहतर और ज़्यादा पूरा हल बनाना चाहिए”। इच्छा यह बनी कि वेबसाइटें “एक ही विश्व मानचित्र इंजन साझा करें, पर अलग-अलग व्यू और विकल्पों के साथ जो पहले से चुने हुए हों” (2026-12-26)।"
+ },
+ "61bf701f74ad": {
+  "en": "<strong>The waters, the lands, the economic regions, and where each creature and plant lives.</strong> None of them has a border of its own. Each names the zones it is made of, and the map puts those together: a border that two of them share is there twice, and goes. So the file is 38 KB, and a zone that is reshaped takes everything on it along. The Atlas has these layers now too.",
+  "t": "<strong>पानी, ज़मीनें, आर्थिक क्षेत्र, और हर जीव और पौधा कहाँ रहता है।</strong> इनमें से किसी की अपनी सीमा नहीं है। हर एक उन ज़ोन के नाम लेता है जिनसे वह बना है, और मानचित्र उन्हें जोड़ता है: जो सीमा दो में साझी है वह दो बार आती है, और हट जाती है। इसलिए फ़ाइल 38 KB की है, और जिस ज़ोन का आकार बदले वह अपने ऊपर की हर चीज़ साथ ले जाता है। Atlas में भी अब ये परतें हैं।"
+ },
  "671ec95d8b4f": {
   "en": "Layers in groups →",
   "t": "समूहों में परतें →"
+ },
+ "7fc9c7e0f357": {
+  "en": "Could the map stand alone?",
+  "t": "क्या मानचित्र अपने दम पर खड़ा हो सकता है?"
+ },
+ "8173b310f021": {
+  "en": "The Atlas opens about 1.6 MB of data, and most of that is the streets and houses of 126 places, which only somebody who edits a town needs. The rest holds drafts, notes and questions. A map for readers may not show those, because a reader can't tell a proposal from the lore.",
+  "t": "Atlas क़रीब 1.6 MB डेटा खोलता है, और उसका ज़्यादातर हिस्सा 126 जगहों की गलियाँ और घर हैं, जिनकी ज़रूरत सिर्फ़ क़स्बा संपादित करने वाले को होती है। बाक़ी में मसौदे, टिप्पणियाँ और सवाल हैं। पाठकों का मानचित्र उन्हें नहीं दिखा सकता, क्योंकि पाठक सुझाव और लोर में फ़र्क़ नहीं कर सकता।"
+ },
+ "8bde936aadeb": {
+  "en": "Deovandski chose the third to begin with, and the second after it: \"Shared map first, Astro afterwards\".",
+  "t": "शुरुआत के लिए Deovandski ने तीसरा तरीक़ा चुना, और उसके बाद दूसरा: “पहले साझा मानचित्र, Astro बाद में”।"
+ },
+ "9e78f71edfbc": {
+  "en": "The lore's website takes the shared map, then the campaign, and only then is the old map deleted. After that both websites move to the tools that the Atlas is made with.",
+  "t": "लोर की वेबसाइट साझा मानचित्र अपनाती है, फिर अभियान, और तभी पुराना मानचित्र मिटाया जाता है। उसके बाद दोनों वेबसाइटें उन औज़ारों पर आती हैं जिनसे Atlas बना है।"
+ },
+ "a5ad39d2ab65": {
+  "en": "<strong>The links to the lore.</strong> The map doesn't know any page. A website hands over a list of where each place leads.",
+  "t": "<strong>लोर के लिंक।</strong> मानचित्र किसी पन्ने को नहीं जानता। वेबसाइट उसे एक सूची सौंपती है कि हर जगह कहाँ ले जाती है।"
+ },
+ "ac2e5bb0ab74": {
+  "en": "It was tried before it was proposed. The Atlas's map ran on an empty page, twice at the same time, after three lines had changed. All three were the same mistake: the map looked for its own parts in the whole page, and with two maps on a page it found the other one's.",
+  "t": "इसे सुझाने से पहले आज़माया गया। तीन पंक्तियाँ बदलने के बाद Atlas का मानचित्र एक ख़ाली पन्ने पर चला, एक साथ दो बार। तीनों में एक ही ग़लती थी: मानचित्र अपने हिस्से पूरे पन्ने में ढूँढता था, और एक पन्ने पर दो मानचित्र हों तो उसे दूसरे के हिस्से मिल जाते थे।"
+ },
+ "b29980084f22": {
+  "en": "<strong>The trip planner.</strong> From anywhere to anywhere, with the days and the cost. It was written again without a screen, so that a test can ask it something. Then the old one and the new one planned the same 4,000 random trips, and every circle, day and Pearl was the same. Links to a trip that somebody shared go on working.",
+  "t": "<strong>सफ़र योजनाकार।</strong> कहीं से भी कहीं तक, दिनों और ख़र्च के साथ। इसे बिना स्क्रीन के दोबारा लिखा गया, ताकि कोई जाँच इससे पूछ सके। फिर पुराने और नए ने वही 4,000 बेतरतीब सफ़र बनाए, और हर घेरा, हर दिन और हर पर्ल एक जैसा निकला। किसी के साझा किए सफ़र के लिंक अब भी चलते हैं।"
+ },
+ "c0f80770b682": {
+  "en": "What another website gets",
+  "t": "दूसरी वेबसाइट को क्या मिलता है"
  },
  "c15cb17e9817": {
   "en": "← Four seasons on one map",
@@ -9,10 +69,50 @@
  },
  "c95962c6de78": {
   "en": "decided, 2026-12-26, and under way",
-  "t": "तय, 2026-12-26, और काम चल रहा है"
+  "t": "तय, 2026-12-26, और काम जारी है"
+ },
+ "cd4498874940": {
+  "en": "<strong>Rebuild the websites first.</strong> The Atlas is made with other tools than the two websites. With the same tools they could share the map as they share a header. But both websites would be rebuilt before anybody sees a better map, and the lore's website is large, in fifteen languages.",
+  "t": "<strong>पहले वेबसाइटें दोबारा बनाना।</strong> Atlas दोनों वेबसाइटों से अलग औज़ारों से बना है। एक जैसे औज़ारों से वे मानचित्र वैसे ही साझा कर सकते जैसे कोई हेडर साझा होता है। पर किसी के बेहतर मानचित्र देखने से पहले दोनों वेबसाइटें दोबारा बनानी पड़तीं, और लोर की वेबसाइट बड़ी है, पंद्रह भाषाओं में।"
+ },
+ "cf82b8314851": {
+  "en": "<strong>Link to the Atlas.</strong> The least work. But a reader who wants to know where a city is lands in an editor, and the campaign loses the map that its Dungeon Masters mark their journeys on.",
+  "t": "<strong>Atlas का लिंक देना।</strong> सबसे कम काम। पर जो पाठक जानना चाहता है कि कोई शहर कहाँ है, वह एक संपादक में जा पहुँचता है, और अभियान वह मानचित्र खो देता है जिस पर उसके डंजन मास्टर सफ़र के निशान लगाते हैं।"
  },
  "cf957913bb5d": {
   "en": "One map on every website · #HusbandOutWorld",
   "t": "हर वेबसाइट पर एक ही मानचित्र · #HusbandOutWorld"
+ },
+ "d2358093e698": {
+  "en": "One thing changed on the way. The old planner marked every night at an inn as a proposal, although Deovandski had ruled on the prices since. The new one asks the rule.",
+  "t": "रास्ते में एक चीज़ बदली। पुराना योजनाकार सराय की हर रात को सुझाव बताता था, जबकि तब से Deovandski की ओर से क़ीमतें तय हो चुकी थीं। नया योजनाकार नियम से पूछता है।"
+ },
+ "d69d82d541f3": {
+  "en": "<strong>Publish the map as files.</strong> The Atlas builds its map twice: once with the editor, and once without it, as a script that any page can load. A website copies the files and says which layers it wants.",
+  "t": "<strong>मानचित्र को फ़ाइलों के रूप में प्रकाशित करना।</strong> Atlas अपना मानचित्र दो बार बनाता है: एक बार संपादक के साथ, और एक बार उसके बिना, ऐसी स्क्रिप्ट के रूप में जिसे कोई भी पन्ना लोड कर सके। वेबसाइट फ़ाइलें कॉपी करती है और बताती है कि उसे कौन-सी परतें चाहिए।"
+ },
+ "d77c5c0b9da5": {
+  "en": "The Atlas is a map and nothing else, so the wheel can zoom it. In an article that is a trap: somebody scrolls down to read on and zooms into the ocean. So there the wheel and one finger belong to the page until the map is pressed, and a short line says so.",
+  "t": "Atlas एक मानचित्र है और कुछ नहीं, इसलिए माउस का पहिया उसे ज़ूम कर सकता है। लेख में यह एक जाल है: कोई आगे पढ़ने के लिए नीचे स्क्रॉल करता है और महासागर में ज़ूम हो जाता है। इसलिए वहाँ पहिया और एक उँगली पन्ने के होते हैं, जब तक मानचित्र न दबाया जाए, और एक छोटी पंक्ति यह बता देती है।"
+ },
+ "ddab201dc7c4": {
+  "en": "So the shared map has a file of its own, picked field by field: the places, roads, zones, the gates of the towns, the approved districts, and the factions as they are in 1039 A.G. It is 225 KB, or 46 KB as it is sent. The danger, the waters and creatures, and the rules of travel are files of their own, for whoever turns that layer on or plans a trip.",
+  "t": "इसलिए साझा मानचित्र की अपनी फ़ाइल है, एक-एक खाना चुनकर बनाई हुई: जगहें, सड़कें, ज़ोन, क़स्बों के फाटक, मंज़ूर मोहल्ले, और गुट जैसे वे 1039 A.G. में हैं। वह 225 KB की है, या भेजते समय 46 KB की। ख़तरा, पानी और जीव, और सफ़र के नियम अलग फ़ाइलें हैं, उनके लिए जो वह परत चालू करें या सफ़र की योजना बनाएँ।"
+ },
+ "ec4ea4b108fc": {
+  "en": "The lore's website, husbandoutworld.com, had its own map long before the Atlas. The Vraki West March campaign borrows that one. The Atlas has a newer one, with zones, towns, weather and seasons. So everything that changes about the map had to be built twice.",
+  "t": "लोर की वेबसाइट, husbandoutworld.com, के पास Atlas से बहुत पहले अपना मानचित्र था। Vraki West March अभियान वही उधार लेता है। Atlas के पास नया मानचित्र है, ज़ोन, क़स्बों, मौसम के हाल और ऋतुओं के साथ। इसलिए मानचित्र में जो भी बदलता, उसे दो बार बनाना पड़ता था।"
+ },
+ "f15dbb7b4ee5": {
+  "en": "A map in the middle of a page",
+  "t": "पन्ने के बीच में एक मानचित्र"
+ },
+ "f665acfa547e": {
+  "en": "The lore's own map could do things that the Atlas's couldn't. Before any website changes over, the shared map had to learn them. The list was made first, and then the map was checked against it:",
+  "t": "लोर का अपना मानचित्र ऐसी चीज़ें कर सकता था जो Atlas का नहीं कर सकता था। किसी वेबसाइट के बदलने से पहले साझा मानचित्र को वे सीखनी थीं। पहले सूची बनी, फिर मानचित्र को उससे जाँचा गया:"
+ },
+ "fd7ff4478247": {
+  "en": "What comes next",
+  "t": "आगे क्या है"
  }
 }

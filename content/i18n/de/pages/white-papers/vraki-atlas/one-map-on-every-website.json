@@ -1,7 +1,67 @@
 {
+ "03ac8e07f46f": {
+  "en": "Nothing may get lost",
+  "t": "Nichts darf verloren gehen"
+ },
+ "221aec25da40": {
+  "en": "<strong>The other languages.</strong> The lore is read in fifteen. Every word and every name on the map has a key, and a website hands over its own. What isn't translated yet shows in English.",
+  "t": "<strong>Die anderen Sprachen.</strong> Die Lore wird in fünfzehn gelesen. Jedes Wort und jeder Name auf der Karte hat einen Schlüssel, und eine Website übergibt ihre eigenen. Was noch nicht übersetzt ist, erscheint auf Englisch."
+ },
+ "29f67f961869": {
+  "en": "The rest was sorting. What draws the map and what changes it had grown together in one file. Now they are two, and only the editor loads the second.",
+  "t": "Der Rest war Sortieren. Was die Karte zeichnet und was sie verändert, war in einer Datei zusammengewachsen. Jetzt sind es zwei, und nur der Editor lädt die zweite."
+ },
+ "2f91696bef60": {
+  "en": "<strong>The Dungeon Master's marks.</strong> The circles that a party has traveled, the way they plan to go, and how much snow there is stay in the campaign, and the map shows them.",
+  "t": "<strong>Die Markierungen des Dungeon Masters.</strong> Die Kreise, die eine Gruppe bereist hat, der Weg, den sie nehmen will, und wie viel Schnee liegt, bleiben in der Kampagne, und die Karte zeigt sie."
+ },
+ "34b90f0ce0d5": {
+  "en": "A page also has its own look. The map draws itself in a closed-off part of the page, so the styles of one don't reach the other, and the page hands over only its colours and its typeface.",
+  "t": "Eine Seite hat auch ihr eigenes Aussehen. Die Karte zeichnet sich in einem abgeschlossenen Teil der Seite, also erreichen die Stile der einen die andere nicht, und die Seite übergibt nur ihre Farben und ihre Schrift."
+ },
+ "5437968b7021": {
+  "en": "Deovandski's first idea was to take the map off the lore's website and link to the Atlas. Then it turned out that the campaign depends on it: \"I think we need to take a step back and make a better well rounded solution\". The wish became for the websites to \"share the same world map engine, but with different views and options pre selected by default\" (2026-12-26).",
+  "t": "Deovandskis erste Idee war, die Karte von der Website der Lore zu nehmen und auf den Atlas zu verlinken. Dann stellte sich heraus, dass die Kampagne von ihr abhängt: „ich glaube, wir müssen einen Schritt zurück machen und eine bessere, rundere Lösung finden“. Der Wunsch wurde, dass die Websites „dieselbe Weltkarten-Engine teilen, aber mit unterschiedlichen Ansichten und Optionen, die standardmäßig vorausgewählt sind“ (2026-12-26)."
+ },
+ "61bf701f74ad": {
+  "en": "<strong>The waters, the lands, the economic regions, and where each creature and plant lives.</strong> None of them has a border of its own. Each names the zones it is made of, and the map puts those together: a border that two of them share is there twice, and goes. So the file is 38 KB, and a zone that is reshaped takes everything on it along. The Atlas has these layers now too.",
+  "t": "<strong>Die Gewässer, die Länder, die Wirtschaftsregionen und wo jedes Wesen und jede Pflanze lebt.</strong> Nichts davon hat eine eigene Grenze. Jedes nennt die Zonen, aus denen es besteht, und die Karte setzt sie zusammen: Eine Grenze, die zwei von ihnen teilen, ist doppelt da und fällt weg. Also hat die Datei 38 KB, und eine Zone, die umgeformt wird, nimmt alles auf ihr mit. Der Atlas hat diese Ebenen jetzt auch."
+ },
  "671ec95d8b4f": {
   "en": "Layers in groups →",
   "t": "Ebenen in Gruppen →"
+ },
+ "7fc9c7e0f357": {
+  "en": "Could the map stand alone?",
+  "t": "Könnte die Karte allein stehen?"
+ },
+ "8173b310f021": {
+  "en": "The Atlas opens about 1.6 MB of data, and most of that is the streets and houses of 126 places, which only somebody who edits a town needs. The rest holds drafts, notes and questions. A map for readers may not show those, because a reader can't tell a proposal from the lore.",
+  "t": "Der Atlas öffnet etwa 1,6 MB an Daten, und das meiste davon sind die Straßen und Häuser von 126 Orten, die nur braucht, wer eine Stadt bearbeitet. Der Rest enthält Entwürfe, Notizen und Fragen. Eine Karte für Leser darf die nicht zeigen, denn beim Lesen lässt sich ein Vorschlag nicht von der Lore unterscheiden."
+ },
+ "8bde936aadeb": {
+  "en": "Deovandski chose the third to begin with, and the second after it: \"Shared map first, Astro afterwards\".",
+  "t": "Deovandski wählte für den Anfang den dritten Weg und danach den zweiten: „Erst die gemeinsame Karte, danach Astro“."
+ },
+ "9e78f71edfbc": {
+  "en": "The lore's website takes the shared map, then the campaign, and only then is the old map deleted. After that both websites move to the tools that the Atlas is made with.",
+  "t": "Die Website der Lore übernimmt die gemeinsame Karte, dann die Kampagne, und erst dann wird die alte Karte gelöscht. Danach ziehen beide Websites zu den Werkzeugen um, mit denen der Atlas gemacht ist."
+ },
+ "a5ad39d2ab65": {
+  "en": "<strong>The links to the lore.</strong> The map doesn't know any page. A website hands over a list of where each place leads.",
+  "t": "<strong>Die Links zur Lore.</strong> Die Karte kennt keine Seite. Eine Website übergibt eine Liste, wohin jeder Ort führt."
+ },
+ "ac2e5bb0ab74": {
+  "en": "It was tried before it was proposed. The Atlas's map ran on an empty page, twice at the same time, after three lines had changed. All three were the same mistake: the map looked for its own parts in the whole page, and with two maps on a page it found the other one's.",
+  "t": "Es wurde ausprobiert, bevor es vorgeschlagen wurde. Die Karte des Atlas lief auf einer leeren Seite, zweimal gleichzeitig, nachdem drei Zeilen geändert waren. Alle drei waren derselbe Fehler: Die Karte suchte ihre eigenen Teile auf der ganzen Seite, und bei zwei Karten auf einer Seite fand sie die der anderen."
+ },
+ "b29980084f22": {
+  "en": "<strong>The trip planner.</strong> From anywhere to anywhere, with the days and the cost. It was written again without a screen, so that a test can ask it something. Then the old one and the new one planned the same 4,000 random trips, and every circle, day and Pearl was the same. Links to a trip that somebody shared go on working.",
+  "t": "<strong>Der Reiseplaner.</strong> Von überall nach überall, mit den Tagen und den Kosten. Er wurde ohne Bildschirm neu geschrieben, damit ein Test ihn etwas fragen kann. Dann planten der alte und der neue dieselben 4.000 zufälligen Reisen, und jeder Kreis, jeder Tag und jeder Pearl war gleich. Links zu einer Reise, die jemand geteilt hat, funktionieren weiter."
+ },
+ "c0f80770b682": {
+  "en": "What another website gets",
+  "t": "Was eine andere Website bekommt"
  },
  "c15cb17e9817": {
   "en": "← Four seasons on one map",
@@ -9,10 +69,50 @@
  },
  "c95962c6de78": {
   "en": "decided, 2026-12-26, and under way",
-  "t": "entschieden, 2026-12-26, und in Arbeit"
+  "t": "entschieden, 2026-12-26, und im Gange"
+ },
+ "cd4498874940": {
+  "en": "<strong>Rebuild the websites first.</strong> The Atlas is made with other tools than the two websites. With the same tools they could share the map as they share a header. But both websites would be rebuilt before anybody sees a better map, and the lore's website is large, in fifteen languages.",
+  "t": "<strong>Zuerst die Websites neu bauen.</strong> Der Atlas ist mit anderen Werkzeugen gemacht als die beiden Websites. Mit denselben Werkzeugen könnten sie die Karte teilen, wie man eine Kopfzeile teilt. Aber beide Websites müssten neu gebaut werden, bevor irgendjemand eine bessere Karte sieht, und die Website der Lore ist groß, in fünfzehn Sprachen."
+ },
+ "cf82b8314851": {
+  "en": "<strong>Link to the Atlas.</strong> The least work. But a reader who wants to know where a city is lands in an editor, and the campaign loses the map that its Dungeon Masters mark their journeys on.",
+  "t": "<strong>Auf den Atlas verlinken.</strong> Die wenigste Arbeit. Aber wer wissen will, wo eine Stadt liegt, landet in einem Editor, und die Kampagne verliert die Karte, auf der ihre Dungeon Masters die Reisen markieren."
  },
  "cf957913bb5d": {
   "en": "One map on every website · #HusbandOutWorld",
   "t": "Eine Karte auf jeder Website · #HusbandOutWorld"
+ },
+ "d2358093e698": {
+  "en": "One thing changed on the way. The old planner marked every night at an inn as a proposal, although Deovandski had ruled on the prices since. The new one asks the rule.",
+  "t": "Eines änderte sich unterwegs. Der alte Planer markierte jede Nacht im Gasthaus als Vorschlag, obwohl Deovandski die Preise inzwischen festgelegt hatte. Der neue fragt die Regel."
+ },
+ "d69d82d541f3": {
+  "en": "<strong>Publish the map as files.</strong> The Atlas builds its map twice: once with the editor, and once without it, as a script that any page can load. A website copies the files and says which layers it wants.",
+  "t": "<strong>Die Karte als Dateien veröffentlichen.</strong> Der Atlas baut seine Karte zweimal: einmal mit dem Editor und einmal ohne, als Skript, das jede Seite laden kann. Eine Website kopiert die Dateien und sagt, welche Ebenen sie will."
+ },
+ "d77c5c0b9da5": {
+  "en": "The Atlas is a map and nothing else, so the wheel can zoom it. In an article that is a trap: somebody scrolls down to read on and zooms into the ocean. So there the wheel and one finger belong to the page until the map is pressed, and a short line says so.",
+  "t": "Der Atlas ist eine Karte und sonst nichts, also darf das Mausrad sie zoomen. In einem Artikel ist das eine Falle: Jemand scrollt nach unten, um weiterzulesen, und zoomt in den Ozean. Also gehören das Mausrad und ein einzelner Finger dort der Seite, bis die Karte gedrückt wird, und eine kurze Zeile sagt das."
+ },
+ "ddab201dc7c4": {
+  "en": "So the shared map has a file of its own, picked field by field: the places, roads, zones, the gates of the towns, the approved districts, and the factions as they are in 1039 A.G. It is 225 KB, or 46 KB as it is sent. The danger, the waters and creatures, and the rules of travel are files of their own, for whoever turns that layer on or plans a trip.",
+  "t": "Also hat die gemeinsame Karte eine eigene Datei, Feld für Feld ausgewählt: die Orte, Straßen, Zonen, die Tore der Städte, die genehmigten Viertel und die Fraktionen, wie sie 1039 A.G. sind. Sie hat 225 KB, oder 46 KB beim Versenden. Die Gefahr, die Gewässer und Wesen und die Reiseregeln sind eigene Dateien, für alle, die diese Ebene einschalten oder eine Reise planen."
+ },
+ "ec4ea4b108fc": {
+  "en": "The lore's website, husbandoutworld.com, had its own map long before the Atlas. The Vraki West March campaign borrows that one. The Atlas has a newer one, with zones, towns, weather and seasons. So everything that changes about the map had to be built twice.",
+  "t": "Die Website der Lore, husbandoutworld.com, hatte lange vor dem Atlas eine eigene Karte. Die Kampagne Vraki West March leiht sich diese aus. Der Atlas hat eine neuere, mit Zonen, Städten, Wetter und Jahreszeiten. Alles, was sich an der Karte änderte, musste also zweimal gebaut werden."
+ },
+ "f15dbb7b4ee5": {
+  "en": "A map in the middle of a page",
+  "t": "Eine Karte mitten auf einer Seite"
+ },
+ "f665acfa547e": {
+  "en": "The lore's own map could do things that the Atlas's couldn't. Before any website changes over, the shared map had to learn them. The list was made first, and then the map was checked against it:",
+  "t": "Die eigene Karte der Lore konnte Dinge, die die des Atlas nicht konnte. Bevor eine Website umsteigt, musste die gemeinsame Karte sie lernen. Zuerst wurde die Liste gemacht, dann wurde die Karte damit abgeglichen:"
+ },
+ "fd7ff4478247": {
+  "en": "What comes next",
+  "t": "Was als Nächstes kommt"
  }
 }

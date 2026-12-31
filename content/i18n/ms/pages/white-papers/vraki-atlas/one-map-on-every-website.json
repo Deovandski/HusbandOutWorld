@@ -1,7 +1,67 @@
 {
+ "03ac8e07f46f": {
+  "en": "Nothing may get lost",
+  "t": "Tiada apa yang boleh hilang"
+ },
+ "221aec25da40": {
+  "en": "<strong>The other languages.</strong> The lore is read in fifteen. Every word and every name on the map has a key, and a website hands over its own. What isn't translated yet shows in English.",
+  "t": "<strong>Bahasa-bahasa lain.</strong> Lore dibaca dalam lima belas bahasa. Setiap perkataan dan setiap nama pada peta ada kunci, dan laman web menyerahkan perkataannya sendiri. Apa yang belum diterjemahkan dipaparkan dalam bahasa Inggeris."
+ },
+ "29f67f961869": {
+  "en": "The rest was sorting. What draws the map and what changes it had grown together in one file. Now they are two, and only the editor loads the second.",
+  "t": "Selebihnya ialah mengasingkan. Yang melukis peta dan yang mengubahnya telah membesar bersama dalam satu fail. Kini ada dua, dan hanya editor memuatkan yang kedua."
+ },
+ "2f91696bef60": {
+  "en": "<strong>The Dungeon Master's marks.</strong> The circles that a party has traveled, the way they plan to go, and how much snow there is stay in the campaign, and the map shows them.",
+  "t": "<strong>Tanda Dungeon Master.</strong> Bulatan yang telah dilalui oleh sesebuah kumpulan, jalan yang mereka rancang untuk pergi, dan berapa banyak salji yang ada kekal dalam kempen, dan peta menunjukkannya."
+ },
+ "34b90f0ce0d5": {
+  "en": "A page also has its own look. The map draws itself in a closed-off part of the page, so the styles of one don't reach the other, and the page hands over only its colours and its typeface.",
+  "t": "Sesebuah halaman juga ada rupanya sendiri. Peta itu melukis dirinya dalam bahagian halaman yang tertutup, jadi gaya yang satu tidak sampai kepada yang lain, dan halaman hanya menyerahkan warna dan muka taipnya."
+ },
+ "5437968b7021": {
+  "en": "Deovandski's first idea was to take the map off the lore's website and link to the Atlas. Then it turned out that the campaign depends on it: \"I think we need to take a step back and make a better well rounded solution\". The wish became for the websites to \"share the same world map engine, but with different views and options pre selected by default\" (2026-12-26).",
+  "t": "Idea pertama Deovandski ialah menanggalkan peta daripada laman web lore dan memaut ke Atlas. Kemudian ternyata kempen itu bergantung padanya: “saya rasa kita perlu undur selangkah dan buat penyelesaian yang lebih baik dan lebih lengkap”. Hasratnya menjadi supaya laman-laman web itu “berkongsi enjin peta dunia yang sama, tapi dengan paparan dan pilihan berbeza yang diprapilih secara lalai” (2026-12-26)."
+ },
+ "61bf701f74ad": {
+  "en": "<strong>The waters, the lands, the economic regions, and where each creature and plant lives.</strong> None of them has a border of its own. Each names the zones it is made of, and the map puts those together: a border that two of them share is there twice, and goes. So the file is 38 KB, and a zone that is reshaped takes everything on it along. The Atlas has these layers now too.",
+  "t": "<strong>Perairan, daratan, wilayah ekonomi, dan tempat hidup setiap makhluk dan tumbuhan.</strong> Tiada satu pun ada sempadannya sendiri. Setiap satu menamakan zon yang membentuknya, dan peta mencantumkannya: sempadan yang dikongsi oleh dua zon ada dua kali, lalu hilang. Jadi failnya 38 KB, dan zon yang diubah bentuknya membawa segala yang ada di atasnya. Atlas kini juga ada lapisan-lapisan ini."
+ },
  "671ec95d8b4f": {
   "en": "Layers in groups →",
   "t": "Lapisan dalam kumpulan →"
+ },
+ "7fc9c7e0f357": {
+  "en": "Could the map stand alone?",
+  "t": "Bolehkah peta itu berdiri sendiri?"
+ },
+ "8173b310f021": {
+  "en": "The Atlas opens about 1.6 MB of data, and most of that is the streets and houses of 126 places, which only somebody who edits a town needs. The rest holds drafts, notes and questions. A map for readers may not show those, because a reader can't tell a proposal from the lore.",
+  "t": "Atlas membuka kira-kira 1.6 MB data, dan kebanyakannya ialah jalan dan rumah bagi 126 tempat, yang hanya diperlukan oleh orang yang menyunting bandar. Selebihnya mengandungi draf, nota dan soalan. Peta untuk pembaca tidak boleh menunjukkannya, kerana pembaca tidak dapat membezakan cadangan daripada lore."
+ },
+ "8bde936aadeb": {
+  "en": "Deovandski chose the third to begin with, and the second after it: \"Shared map first, Astro afterwards\".",
+  "t": "Deovandski memilih yang ketiga sebagai permulaan, dan yang kedua selepasnya: “Peta kongsi dahulu, Astro kemudian”."
+ },
+ "9e78f71edfbc": {
+  "en": "The lore's website takes the shared map, then the campaign, and only then is the old map deleted. After that both websites move to the tools that the Atlas is made with.",
+  "t": "Laman web lore mengambil peta kongsi, kemudian kempen, dan barulah peta lama dipadamkan. Selepas itu kedua-dua laman web berpindah ke alat yang digunakan untuk membuat Atlas."
+ },
+ "a5ad39d2ab65": {
+  "en": "<strong>The links to the lore.</strong> The map doesn't know any page. A website hands over a list of where each place leads.",
+  "t": "<strong>Pautan ke lore.</strong> Peta itu tidak mengenali mana-mana halaman. Laman web menyerahkan senarai ke mana setiap tempat menuju."
+ },
+ "ac2e5bb0ab74": {
+  "en": "It was tried before it was proposed. The Atlas's map ran on an empty page, twice at the same time, after three lines had changed. All three were the same mistake: the map looked for its own parts in the whole page, and with two maps on a page it found the other one's.",
+  "t": "Ia dicuba sebelum dicadangkan. Peta Atlas berjalan pada halaman kosong, dua kali serentak, selepas tiga baris diubah. Ketiga-tiganya kesilapan yang sama: peta itu mencari bahagiannya sendiri di seluruh halaman, dan dengan dua peta pada satu halaman ia menemui bahagian peta yang lain."
+ },
+ "b29980084f22": {
+  "en": "<strong>The trip planner.</strong> From anywhere to anywhere, with the days and the cost. It was written again without a screen, so that a test can ask it something. Then the old one and the new one planned the same 4,000 random trips, and every circle, day and Pearl was the same. Links to a trip that somebody shared go on working.",
+  "t": "<strong>Perancang perjalanan.</strong> Dari mana-mana ke mana-mana, dengan bilangan hari dan kosnya. Ia ditulis semula tanpa skrin, supaya sesuatu ujian boleh bertanya kepadanya. Kemudian yang lama dan yang baharu merancang 4,000 perjalanan rawak yang sama, dan setiap bulatan, hari dan Pearl adalah sama. Pautan ke perjalanan yang pernah dikongsi seseorang terus berfungsi."
+ },
+ "c0f80770b682": {
+  "en": "What another website gets",
+  "t": "Apa yang diterima oleh laman web lain"
  },
  "c15cb17e9817": {
   "en": "← Four seasons on one map",
@@ -11,8 +71,48 @@
   "en": "decided, 2026-12-26, and under way",
   "t": "diputuskan, 2026-12-26, dan sedang dijalankan"
  },
+ "cd4498874940": {
+  "en": "<strong>Rebuild the websites first.</strong> The Atlas is made with other tools than the two websites. With the same tools they could share the map as they share a header. But both websites would be rebuilt before anybody sees a better map, and the lore's website is large, in fifteen languages.",
+  "t": "<strong>Membina semula laman web dahulu.</strong> Atlas dibuat dengan alat yang berbeza daripada kedua-dua laman web itu. Dengan alat yang sama, mereka boleh berkongsi peta seperti berkongsi pengepala halaman. Tetapi kedua-dua laman web perlu dibina semula sebelum sesiapa melihat peta yang lebih baik, dan laman web lore itu besar, dalam lima belas bahasa."
+ },
+ "cf82b8314851": {
+  "en": "<strong>Link to the Atlas.</strong> The least work. But a reader who wants to know where a city is lands in an editor, and the campaign loses the map that its Dungeon Masters mark their journeys on.",
+  "t": "<strong>Memaut ke Atlas.</strong> Kerja yang paling sedikit. Tetapi pembaca yang mahu tahu di mana sebuah bandar terletak akan mendarat di dalam editor, dan kempen itu kehilangan peta tempat para Dungeon Master menandakan perjalanan mereka."
+ },
  "cf957913bb5d": {
   "en": "One map on every website · #HusbandOutWorld",
   "t": "Satu peta di setiap laman web · #HusbandOutWorld"
+ },
+ "d2358093e698": {
+  "en": "One thing changed on the way. The old planner marked every night at an inn as a proposal, although Deovandski had ruled on the prices since. The new one asks the rule.",
+  "t": "Satu perkara berubah dalam perjalanan. Perancang lama menandakan setiap malam di rumah tumpangan sebagai cadangan, walaupun Deovandski sudah memutuskan harganya sejak itu. Yang baharu bertanya kepada peraturan."
+ },
+ "d69d82d541f3": {
+  "en": "<strong>Publish the map as files.</strong> The Atlas builds its map twice: once with the editor, and once without it, as a script that any page can load. A website copies the files and says which layers it wants.",
+  "t": "<strong>Menerbitkan peta sebagai fail.</strong> Atlas membina petanya dua kali: sekali dengan editor, dan sekali tanpanya, sebagai skrip yang boleh dimuatkan oleh mana-mana halaman. Sesebuah laman web menyalin failnya dan menyatakan lapisan mana yang dikehendakinya."
+ },
+ "d77c5c0b9da5": {
+  "en": "The Atlas is a map and nothing else, so the wheel can zoom it. In an article that is a trap: somebody scrolls down to read on and zooms into the ocean. So there the wheel and one finger belong to the page until the map is pressed, and a short line says so.",
+  "t": "Atlas ialah peta dan tiada yang lain, jadi roda tetikus boleh mengezumnya. Dalam sebuah artikel itu ialah perangkap: seseorang menatal ke bawah untuk terus membaca lalu mengezum ke lautan. Jadi di sana roda dan satu jari ialah milik halaman sehingga peta ditekan, dan satu baris pendek menyatakannya."
+ },
+ "ddab201dc7c4": {
+  "en": "So the shared map has a file of its own, picked field by field: the places, roads, zones, the gates of the towns, the approved districts, and the factions as they are in 1039 A.G. It is 225 KB, or 46 KB as it is sent. The danger, the waters and creatures, and the rules of travel are files of their own, for whoever turns that layer on or plans a trip.",
+  "t": "Jadi peta kongsi ada failnya sendiri, dipilih medan demi medan: tempat, jalan, zon, pintu gerbang bandar, daerah yang diluluskan, dan puak seperti pada 1039 A.G. Saiznya 225 KB, atau 46 KB semasa dihantar. Bahaya, perairan dan makhluk, serta peraturan perjalanan ialah fail tersendiri, untuk sesiapa yang menghidupkan lapisan itu atau merancang perjalanan."
+ },
+ "ec4ea4b108fc": {
+  "en": "The lore's website, husbandoutworld.com, had its own map long before the Atlas. The Vraki West March campaign borrows that one. The Atlas has a newer one, with zones, towns, weather and seasons. So everything that changes about the map had to be built twice.",
+  "t": "Laman web lore, husbandoutworld.com, sudah ada petanya sendiri lama sebelum Atlas. Kempen Vraki West March meminjam peta itu. Atlas ada yang lebih baharu, dengan zon, bandar, cuaca dan musim. Jadi segala yang berubah pada peta terpaksa dibina dua kali."
+ },
+ "f15dbb7b4ee5": {
+  "en": "A map in the middle of a page",
+  "t": "Peta di tengah-tengah halaman"
+ },
+ "f665acfa547e": {
+  "en": "The lore's own map could do things that the Atlas's couldn't. Before any website changes over, the shared map had to learn them. The list was made first, and then the map was checked against it:",
+  "t": "Peta lore sendiri boleh melakukan perkara yang tidak dapat dilakukan oleh peta Atlas. Sebelum mana-mana laman web bertukar, peta kongsi perlu mempelajarinya. Senarainya dibuat dahulu, kemudian peta disemak dengannya:"
+ },
+ "fd7ff4478247": {
+  "en": "What comes next",
+  "t": "Apa yang akan datang"
  }
 }

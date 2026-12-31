@@ -1,7 +1,35 @@
 {
+ "0967dd882284": {
+  "en": "What was measured",
+  "t": "Ce qui a été mesuré"
+ },
+ "0d39d9106fa4": {
+  "en": "Days that are really in the calendar",
+  "t": "Des jours qui sont vraiment dans le calendrier"
+ },
+ "0e90e3037b0b": {
+  "en": "A switch for \"storm\" would have been easy, and wrong. On this map the weather comes from the date alone (<a href=\"/white-papers/vraki-atlas/weather-from-the-date/\">chapter 11</a>), and so do the seasons and the light. A storm that is switched on would be a day that doesn't exist.",
+  "t": "Un interrupteur « tempête » aurait été facile, et faux. Sur cette carte, le temps vient de la date seule (<a href=\"/white-papers/vraki-atlas/weather-from-the-date/\">chapitre 11</a>), et les saisons et la lumière aussi. Une tempête qu’on allume serait un jour qui n’existe pas."
+ },
+ "1c4179889ead": {
+  "en": "The list was called \"Show\". Of it Deovandski said: \"it is busy, so we need to do something better to group layers, and ensure that we have all the features that the map engine offers available to be played with/tested etc.\" (2026-12-27).",
+  "t": "La liste s’appelait « Afficher ». Deovandski en a dit : « c’est chargé, donc il faut qu’on fasse quelque chose de mieux pour regrouper les calques, et qu’on s’assure que toutes les fonctions qu’offre le moteur de la carte soient disponibles pour jouer avec, les tester, etc. » (2026-12-27)."
+ },
+ "1dc39dafe9db": {
+  "en": "the ways of the Winga mail, which only the Mail page had",
+  "t": "les trajets de la poste des Wingas, que seule la page du courrier avait"
+ },
  "2ef31ed2664b": {
   "en": "← One map on every website",
   "t": "← Une seule carte sur tous les sites"
+ },
+ "34c6cf4186cf": {
+  "en": "<strong>One colour at a time.</strong> Two colours on top of each other can't be told apart. Whoever wants to compare can ask for more than one.",
+  "t": "<strong>Une couleur à la fois.</strong> Deux couleurs l’une sur l’autre ne se distinguent pas. Qui veut comparer peut en demander plus d’une."
+ },
+ "36ad6cf0c389": {
+  "en": "<strong>Buttons on the map.</strong> Six round buttons at the edge of the map, each with a small panel. It leaves more room for the map, but nothing says what is on until a button is pressed.",
+  "t": "<strong>Des boutons sur la carte.</strong> Six boutons ronds au bord de la carte, chacun avec un petit panneau. Cela laisse plus de place à la carte, mais rien ne dit ce qui est activé tant qu’on n’a pas pressé un bouton."
  },
  "3a62dd41bb64": {
   "en": "Layers in groups · #HusbandOutWorld",
@@ -10,6 +38,90 @@
  "4070ff1c38d7": {
   "en": "Things to walk around →",
   "t": "Des choses dont on fait le tour →"
+ },
+ "4cc24bed62a5": {
+  "en": "<strong>No layer that seems broken.</strong> The people in the streets only show up close. The panel says so while the map is too far away, and offers to go there.",
+  "t": "<strong>Aucun calque qui paraisse cassé.</strong> Les gens dans les rues n’apparaissent que de près. Le panneau le dit tant que la carte est trop loin, et propose d’y aller."
+ },
+ "52d42685ed58": {
+  "en": "So it was two questions. How does somebody find a layer? And what can the map do that nobody can reach?",
+  "t": "C’était donc deux questions. Comment trouve-t-on un calque ? Et que sait faire la carte que personne ne peut atteindre ?"
+ },
+ "5ef7221cd34e": {
+  "en": "what is at a spot: the zone, who holds the ground, the roads and the regions",
+  "t": "ce qu’il y a à un endroit : la zone, qui tient le terrain, les routes et les régions"
+ },
+ "642794ba6926": {
+  "en": "<strong>What a layer can do is right under it,</strong> and only while it is on. The list is short until somebody wants more of it.",
+  "t": "<strong>Ce qu’un calque sait faire se trouve juste en dessous,</strong> et seulement tant qu’il est activé. La liste est courte jusqu’à ce qu’on en veuille plus."
+ },
+ "6b649c8b5dbe": {
+  "en": "the numbers of the circles from far away",
+  "t": "les numéros des cercles vus de loin"
+ },
+ "6f93433a91d3": {
+  "en": "Both were built on the real map, on a page of their own.",
+  "t": "Les deux ont été réalisées sur la vraie carte, chacune sur sa propre page."
+ },
+ "7ce7142a5957": {
+  "en": "the trip planner",
+  "t": "le planificateur de voyage"
+ },
+ "7e06b3e66b14": {
+  "en": "how much snow there is",
+  "t": "combien de neige il y a"
+ },
+ "9c4a5bafd743": {
+  "en": "a ring on the circles of a journey, and the ones that are done",
+  "t": "un anneau sur les cercles d’un voyage, et ceux qui sont déjà faits"
+ },
+ "9cb6a0140495": {
+  "en": "Deovandski chose the groups that fold, with one change. The pictures of the map and of the towns were chosen by buttons on that page, and in the Atlas by two rows of cards that slide. The cards stay: \"I want you reuse the existing horizontal sliders.\"",
+  "t": "Deovandski a choisi les groupes qui se replient, avec un changement. Sur cette page, les images de la carte et des villes se choisissaient avec des boutons, et dans l’Atlas avec deux rangées de cartes qui glissent. Ces rangées restent : « je veux que tu réutilises les carrousels horizontaux existants »."
+ },
+ "a0e433226a84": {
+  "en": "<strong>Groups that fold.</strong> The list stays in the panel, in six groups. A folded group still says in small words what is on in it, so the whole state of the map can be read without opening anything.",
+  "t": "<strong>Des groupes qui se replient.</strong> La liste reste dans le panneau, en six groupes. Un groupe replié dit encore en petits caractères ce qui y est activé, on peut donc lire l’état de toute la carte sans rien ouvrir."
+ },
+ "a179e9345f4e": {
+  "en": "Two ways that could be tried",
+  "t": "Deux façons à essayer"
+ },
+ "ae2067b6611e": {
+  "en": "So the panel asks another question: when is the next storm in Sanbi? The map goes to that day, and the date changes with it. Everything else on the map is then as it is on that day too. A season is the middle of that season, and an hour is that hour of the day that is shown.",
+  "t": "Le panneau pose donc une autre question : quand est la prochaine tempête à Sanbi ? La carte va à ce jour-là, et la date change avec elle. Tout le reste sur la carte est alors aussi comme ce jour-là. Une saison est le milieu de cette saison, et une heure est cette heure du jour affiché."
+ },
+ "af4d45e87db1": {
+  "en": "There were 26 boxes, and 15 of them were ticked when the map opened. On a laptop the panel was 1,523 dots tall in a window that shows 697 of them, and the first box came after 568. On a phone it was 1,459 in a window of 338. So the list began below the screen, and nobody could see at once what was on.",
+  "t": "Il y avait 26 cases, et 15 étaient cochées à l’ouverture de la carte. Sur un ordinateur portable, le panneau faisait 1 523 points de haut dans une fenêtre qui en montre 697, et la première case arrivait après 568. Sur un téléphone, il en faisait 1 459 dans une fenêtre de 338. La liste commençait donc sous l’écran, et personne ne pouvait voir d’un coup d’œil ce qui était activé."
+ },
+ "af816482ef05": {
+  "en": "The snow on the ground is the one exception. The slider lays as much of it as somebody wants, to see what it looks like, and a button gives it back to the weather.",
+  "t": "La neige au sol est la seule exception. Le curseur en met autant qu’on veut, pour voir à quoi ça ressemble, et un bouton la rend au temps qu’il fait."
+ },
+ "b233b5996c20": {
+  "en": "<strong>Ready-made choices.</strong> One press for a map to travel with, for one of the sky, or for the layers that another website starts with.",
+  "t": "<strong>Des choix tout prêts.</strong> Une pression pour une carte de voyage, pour une carte du ciel, ou pour les calques avec lesquels démarre un autre site web."
+ },
+ "bb28ecc8de1c": {
+  "en": "How it works now",
+  "t": "Comment ça marche maintenant"
+ },
+ "ddae963983b2": {
+  "en": "Then the map's own program was read from top to bottom, and everything it can do was written down next to what the panel offered. The Atlas's map is also the map of other websites, which had asked for abilities of their own. Several of those had no switch in the Atlas at all:",
+  "t": "Puis le programme même de la carte a été lu de haut en bas, et tout ce qu’il sait faire a été noté à côté de ce que proposait le panneau. La carte de l’Atlas est aussi la carte d’autres sites web, qui avaient demandé leurs propres capacités. Plusieurs d’entre elles n’avaient aucun interrupteur dans l’Atlas :"
+ },
+ "de524b77209c": {
+  "en": "And three more could only be reached by waiting for them: a season, an hour, and a day with a storm.",
+  "t": "Et trois autres ne pouvaient être atteintes qu’en les attendant : une saison, une heure et un jour de tempête."
+ },
+ "e595c59ef4a7": {
+  "en": "The panel is now 737 dots tall when the map opens for the first time, in place of 1,523, and the first group comes after 106. On a phone it is 775, in place of 1,459.",
+  "t": "Le panneau fait maintenant 737 points de haut quand la carte s’ouvre pour la première fois, au lieu de 1 523, et le premier groupe arrive après 106. Sur un téléphone, il en fait 775, au lieu de 1 459."
+ },
+ "ed8438564fd4": {
+  "en": "<strong>Six groups:</strong> Pictures, Places, Roads and travel, Colours over the map, What moves, and Seasons, sky and time. A box turns a whole group off, and a second press brings back what was on in it.",
+  "t": "<strong>Six groupes :</strong> Images, Lieux, Routes et voyages, Couleurs sur la carte, Ce qui bouge, et Saisons, ciel et heure. Une case éteint un groupe entier, et une seconde pression ramène ce qui y était activé."
  },
  "ee92bd70f638": {
   "en": "decided, 2026-12-27, with details to check",

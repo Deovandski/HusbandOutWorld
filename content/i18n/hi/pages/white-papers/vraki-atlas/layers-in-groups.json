@@ -1,7 +1,35 @@
 {
+ "0967dd882284": {
+  "en": "What was measured",
+  "t": "क्या मापा गया"
+ },
+ "0d39d9106fa4": {
+  "en": "Days that are really in the calendar",
+  "t": "वे दिन जो सचमुच कैलेंडर में हैं"
+ },
+ "0e90e3037b0b": {
+  "en": "A switch for \"storm\" would have been easy, and wrong. On this map the weather comes from the date alone (<a href=\"/white-papers/vraki-atlas/weather-from-the-date/\">chapter 11</a>), and so do the seasons and the light. A storm that is switched on would be a day that doesn't exist.",
+  "t": "“तूफ़ान” का स्विच आसान होता, और ग़लत। इस मानचित्र पर मौसम का हाल सिर्फ़ तारीख़ से आता है (<a href=\"/white-papers/vraki-atlas/weather-from-the-date/\">अध्याय 11</a>), और ऋतुएँ और रोशनी भी। स्विच से चालू किया गया तूफ़ान ऐसा दिन होता जो है ही नहीं।"
+ },
+ "1c4179889ead": {
+  "en": "The list was called \"Show\". Of it Deovandski said: \"it is busy, so we need to do something better to group layers, and ensure that we have all the features that the map engine offers available to be played with/tested etc.\" (2026-12-27).",
+  "t": "सूची का नाम “दिखाएँ” था। Deovandski ने उसके बारे में कहा: “यह भरी-भरी है, तो हमें परतों के समूह बनाने के लिए कुछ बेहतर करना होगा, और पक्का करना होगा कि मानचित्र के इंजन की सारी सुविधाएँ खेलने, जाँचने वग़ैरह के लिए मौजूद हों” (2026-12-27)।"
+ },
+ "1dc39dafe9db": {
+  "en": "the ways of the Winga mail, which only the Mail page had",
+  "t": "विंगा डाक के रास्ते, जो सिर्फ़ डाक वाले पन्ने पर थे"
+ },
  "2ef31ed2664b": {
   "en": "← One map on every website",
   "t": "← हर वेबसाइट पर एक ही मानचित्र"
+ },
+ "34c6cf4186cf": {
+  "en": "<strong>One colour at a time.</strong> Two colours on top of each other can't be told apart. Whoever wants to compare can ask for more than one.",
+  "t": "<strong>एक बार में एक रंग।</strong> एक के ऊपर एक पड़े दो रंग अलग-अलग पहचाने नहीं जा सकते। जो तुलना करना चाहे, वह एक से ज़्यादा माँग सकता है।"
+ },
+ "36ad6cf0c389": {
+  "en": "<strong>Buttons on the map.</strong> Six round buttons at the edge of the map, each with a small panel. It leaves more room for the map, but nothing says what is on until a button is pressed.",
+  "t": "<strong>मानचित्र पर बटन।</strong> मानचित्र के किनारे पर छह गोल बटन, हर एक का अपना छोटा पैनल। इससे मानचित्र को ज़्यादा जगह मिलती है, पर जब तक कोई बटन न दबे, कुछ नहीं बताता कि क्या चालू है।"
  },
  "3a62dd41bb64": {
   "en": "Layers in groups · #HusbandOutWorld",
@@ -11,8 +39,92 @@
   "en": "Things to walk around →",
   "t": "चीज़ें जिनके चारों ओर घूमा जा सके →"
  },
+ "4cc24bed62a5": {
+  "en": "<strong>No layer that seems broken.</strong> The people in the streets only show up close. The panel says so while the map is too far away, and offers to go there.",
+  "t": "<strong>कोई परत ख़राब न लगे।</strong> सड़कों पर लोग सिर्फ़ पास से दिखते हैं। जब तक मानचित्र बहुत दूर है, पैनल यह बताता है, और वहाँ जाने की पेशकश करता है।"
+ },
+ "52d42685ed58": {
+  "en": "So it was two questions. How does somebody find a layer? And what can the map do that nobody can reach?",
+  "t": "तो सवाल दो थे। कोई किसी परत को कैसे ढूँढे? और मानचित्र ऐसा क्या कर सकता है जिस तक कोई पहुँच नहीं सकता?"
+ },
+ "5ef7221cd34e": {
+  "en": "what is at a spot: the zone, who holds the ground, the roads and the regions",
+  "t": "किसी जगह पर क्या है: ज़ोन, ज़मीन किसके पास है, सड़कें और क्षेत्र"
+ },
+ "642794ba6926": {
+  "en": "<strong>What a layer can do is right under it,</strong> and only while it is on. The list is short until somebody wants more of it.",
+  "t": "<strong>कोई परत जो कर सकती है, वह ठीक उसके नीचे है,</strong> और सिर्फ़ तब तक जब तक वह चालू है। सूची तब तक छोटी रहती है जब तक कोई और न चाहे।"
+ },
+ "6b649c8b5dbe": {
+  "en": "the numbers of the circles from far away",
+  "t": "दूर से दिखते घेरों के नंबर"
+ },
+ "6f93433a91d3": {
+  "en": "Both were built on the real map, on a page of their own.",
+  "t": "दोनों तरीक़े असली मानचित्र पर बनाए गए, हर एक अपने अलग पन्ने पर।"
+ },
+ "7ce7142a5957": {
+  "en": "the trip planner",
+  "t": "सफ़र योजनाकार"
+ },
+ "7e06b3e66b14": {
+  "en": "how much snow there is",
+  "t": "कितनी बर्फ़ है"
+ },
+ "9c4a5bafd743": {
+  "en": "a ring on the circles of a journey, and the ones that are done",
+  "t": "किसी सफ़र के घेरों पर एक छल्ला, और वे घेरे जो पार हो चुके हैं"
+ },
+ "9cb6a0140495": {
+  "en": "Deovandski chose the groups that fold, with one change. The pictures of the map and of the towns were chosen by buttons on that page, and in the Atlas by two rows of cards that slide. The cards stay: \"I want you reuse the existing horizontal sliders.\"",
+  "t": "Deovandski की पसंद मुड़ने वाले समूह रही, एक बदलाव के साथ। उस पन्ने पर मानचित्र और क़स्बों की तस्वीरें बटनों से चुनी जाती थीं, और Atlas में खिसकने वाले कार्डों की दो क़तारों से। कार्ड रहेंगे: “मेरी इच्छा है कि तुम मौजूदा हॉरिज़ॉन्टल स्लाइडर ही दोबारा इस्तेमाल करो”।"
+ },
+ "a0e433226a84": {
+  "en": "<strong>Groups that fold.</strong> The list stays in the panel, in six groups. A folded group still says in small words what is on in it, so the whole state of the map can be read without opening anything.",
+  "t": "<strong>मुड़ने वाले समूह।</strong> सूची पैनल में ही रहती है, छह समूहों में। मुड़ा हुआ समूह भी छोटे अक्षरों में बताता है कि उसमें क्या चालू है, इसलिए कुछ खोले बिना पूरे मानचित्र की हालत पढ़ी जा सकती है।"
+ },
+ "a179e9345f4e": {
+  "en": "Two ways that could be tried",
+  "t": "दो तरीक़े जिन्हें आज़माया जा सकता था"
+ },
+ "ae2067b6611e": {
+  "en": "So the panel asks another question: when is the next storm in Sanbi? The map goes to that day, and the date changes with it. Everything else on the map is then as it is on that day too. A season is the middle of that season, and an hour is that hour of the day that is shown.",
+  "t": "इसलिए पैनल दूसरा सवाल पूछता है: सनबी में अगला तूफ़ान कब है? मानचित्र उस दिन पर जाता है, और तारीख़ साथ में बदलती है। तब मानचित्र की बाक़ी हर चीज़ भी वैसी होती है जैसी उस दिन है। मौसम का मतलब है उस मौसम का बीच, और घंटे का मतलब है दिखाए गए दिन का वही घंटा।"
+ },
+ "af4d45e87db1": {
+  "en": "There were 26 boxes, and 15 of them were ticked when the map opened. On a laptop the panel was 1,523 dots tall in a window that shows 697 of them, and the first box came after 568. On a phone it was 1,459 in a window of 338. So the list began below the screen, and nobody could see at once what was on.",
+  "t": "26 चेकबॉक्स थे, और मानचित्र खुलने पर उनमें से 15 पर निशान लगा होता था। लैपटॉप पर पैनल 1,523 बिंदु ऊँचा था, ऐसी खिड़की में जो उनमें से 697 दिखाती है, और पहला चेकबॉक्स 568 के बाद आता था। फ़ोन पर वह 338 की खिड़की में 1,459 था। यानी सूची स्क्रीन के नीचे से शुरू होती थी, और कोई एक नज़र में नहीं देख सकता था कि क्या चालू है।"
+ },
+ "af816482ef05": {
+  "en": "The snow on the ground is the one exception. The slider lays as much of it as somebody wants, to see what it looks like, and a button gives it back to the weather.",
+  "t": "ज़मीन पर पड़ी बर्फ़ अकेला अपवाद है। स्लाइडर उतनी बर्फ़ बिछा देता है जितनी कोई चाहे, यह देखने के लिए कि वह कैसी लगती है, और एक बटन उसे मौसम के हाल को लौटा देता है।"
+ },
+ "b233b5996c20": {
+  "en": "<strong>Ready-made choices.</strong> One press for a map to travel with, for one of the sky, or for the layers that another website starts with.",
+  "t": "<strong>बनी-बनाई पसंदें।</strong> एक बार दबाइए, और सफ़र के लिए मानचित्र, आसमान का मानचित्र, या वे परतें जिनसे कोई दूसरी वेबसाइट शुरू होती है।"
+ },
+ "bb28ecc8de1c": {
+  "en": "How it works now",
+  "t": "अब यह कैसे काम करता है"
+ },
+ "ddae963983b2": {
+  "en": "Then the map's own program was read from top to bottom, and everything it can do was written down next to what the panel offered. The Atlas's map is also the map of other websites, which had asked for abilities of their own. Several of those had no switch in the Atlas at all:",
+  "t": "फिर मानचित्र का अपना प्रोग्राम ऊपर से नीचे तक पढ़ा गया, और वह जो कुछ कर सकता है, उसे पैनल में मौजूद चीज़ों के बग़ल में लिखा गया। Atlas का मानचित्र दूसरी वेबसाइटों का भी मानचित्र है, जिन्होंने अपनी-अपनी क्षमताएँ माँगी थीं। उनमें से कई का Atlas में कोई स्विच ही नहीं था:"
+ },
+ "de524b77209c": {
+  "en": "And three more could only be reached by waiting for them: a season, an hour, and a day with a storm.",
+  "t": "और तीन चीज़ें ऐसी थीं जिन तक सिर्फ़ इंतज़ार करके पहुँचा जा सकता था: एक मौसम, एक घंटा, और तूफ़ान वाला एक दिन।"
+ },
+ "e595c59ef4a7": {
+  "en": "The panel is now 737 dots tall when the map opens for the first time, in place of 1,523, and the first group comes after 106. On a phone it is 775, in place of 1,459.",
+  "t": "अब जब मानचित्र पहली बार खुलता है तो पैनल 1,523 की जगह 737 बिंदु ऊँचा होता है, और पहला समूह 106 के बाद आता है। फ़ोन पर वह 1,459 की जगह 775 है।"
+ },
+ "ed8438564fd4": {
+  "en": "<strong>Six groups:</strong> Pictures, Places, Roads and travel, Colours over the map, What moves, and Seasons, sky and time. A box turns a whole group off, and a second press brings back what was on in it.",
+  "t": "<strong>छह समूह:</strong> तस्वीरें, जगहें, सड़कें और यात्रा, नक़्शे के ऊपर रंग, जो चलता-फिरता है, और मौसम, आसमान और समय। एक चेकबॉक्स पूरे समूह को बंद कर देता है, और दूसरी बार दबाने पर उसमें जो चालू था वह लौट आता है।"
+ },
  "ee92bd70f638": {
   "en": "decided, 2026-12-27, with details to check",
-  "t": "तय, 2026-12-27, कुछ बारीकियाँ जाँचनी हैं"
+  "t": "तय, 2026-12-27, कुछ बारीकियाँ जाँचनी बाक़ी हैं"
  }
 }

@@ -1,7 +1,67 @@
 {
+ "03ac8e07f46f": {
+  "en": "Nothing may get lost",
+  "t": "什么都不能丢"
+ },
+ "221aec25da40": {
+  "en": "<strong>The other languages.</strong> The lore is read in fifteen. Every word and every name on the map has a key, and a website hands over its own. What isn't translated yet shows in English.",
+  "t": "<strong>其他语言。</strong>世界观有十五种语言的读者。地图上的每个词、每个名字都有一个键，网站交出自己的译文。还没翻译的就显示英文。"
+ },
+ "29f67f961869": {
+  "en": "The rest was sorting. What draws the map and what changes it had grown together in one file. Now they are two, and only the editor loads the second.",
+  "t": "剩下的是整理。画地图的部分和改地图的部分原来长在同一个文件里。现在它们是两个文件，只有编辑器才加载第二个。"
+ },
+ "2f91696bef60": {
+  "en": "<strong>The Dungeon Master's marks.</strong> The circles that a party has traveled, the way they plan to go, and how much snow there is stay in the campaign, and the map shows them.",
+  "t": "<strong>地下城主的标记。</strong>队伍走过的圆圈、他们打算走的路，以及有多少雪，都留在战役里，由地图显示出来。"
+ },
+ "34b90f0ce0d5": {
+  "en": "A page also has its own look. The map draws itself in a closed-off part of the page, so the styles of one don't reach the other, and the page hands over only its colours and its typeface.",
+  "t": "页面也有自己的样子。地图画在页面里一块封闭的地方，所以两边的样式互不影响，页面只把自己的颜色和字体交给它。"
+ },
+ "5437968b7021": {
+  "en": "Deovandski's first idea was to take the map off the lore's website and link to the Atlas. Then it turned out that the campaign depends on it: \"I think we need to take a step back and make a better well rounded solution\". The wish became for the websites to \"share the same world map engine, but with different views and options pre selected by default\" (2026-12-26).",
+  "t": "Deovandski 最初的想法是把世界观网站上的地图拿掉，链接到 Atlas。后来发现战役依赖着它：“我觉得我们得退一步，做一个更全面、更好的方案”。愿望就变成了让各网站“共用同一个世界地图引擎，但默认预选不同的视图和选项”（2026-12-26）。"
+ },
+ "61bf701f74ad": {
+  "en": "<strong>The waters, the lands, the economic regions, and where each creature and plant lives.</strong> None of them has a border of its own. Each names the zones it is made of, and the map puts those together: a border that two of them share is there twice, and goes. So the file is 38 KB, and a zone that is reshaped takes everything on it along. The Atlas has these layers now too.",
+  "t": "<strong>水域、陆地、经济区，以及每种生物和植物生活的地方。</strong>它们都没有自己的边界。每一个都写明自己由哪些区域组成，由地图把这些拼起来：两个区域共有的边界会出现两次，于是消失。所以文件只有 38 KB，一个区域改了形状，上面的一切也跟着改。Atlas 现在也有这些图层了。"
+ },
  "671ec95d8b4f": {
   "en": "Layers in groups →",
   "t": "分组的图层 →"
+ },
+ "7fc9c7e0f357": {
+  "en": "Could the map stand alone?",
+  "t": "地图能不能自己独立？"
+ },
+ "8173b310f021": {
+  "en": "The Atlas opens about 1.6 MB of data, and most of that is the streets and houses of 126 places, which only somebody who edits a town needs. The rest holds drafts, notes and questions. A map for readers may not show those, because a reader can't tell a proposal from the lore.",
+  "t": "Atlas 打开大约 1.6 MB 的数据，其中大部分是 126 个地点的街道和房屋，只有编辑城镇的人才需要。其余的包括草稿、笔记和问题。给读者看的地图不能显示那些，因为读者分不清提议和世界观。"
+ },
+ "8bde936aadeb": {
+  "en": "Deovandski chose the third to begin with, and the second after it: \"Shared map first, Astro afterwards\".",
+  "t": "Deovandski 选了先做第三种，之后再做第二种：“先做共用地图，之后再做 Astro”。"
+ },
+ "9e78f71edfbc": {
+  "en": "The lore's website takes the shared map, then the campaign, and only then is the old map deleted. After that both websites move to the tools that the Atlas is made with.",
+  "t": "世界观的网站先换上共用地图，然后是战役，之后才删掉旧地图。再往后，两个网站都改用制作 Atlas 的工具。"
+ },
+ "a5ad39d2ab65": {
+  "en": "<strong>The links to the lore.</strong> The map doesn't know any page. A website hands over a list of where each place leads.",
+  "t": "<strong>通往世界观的链接。</strong>地图不认识任何页面。网站交给它一份清单，说明每个地点通向哪里。"
+ },
+ "ac2e5bb0ab74": {
+  "en": "It was tried before it was proposed. The Atlas's map ran on an empty page, twice at the same time, after three lines had changed. All three were the same mistake: the map looked for its own parts in the whole page, and with two maps on a page it found the other one's.",
+  "t": "提出来之前先试过了。只改了三行，Atlas 的地图就在一个空页面上跑了起来，而且同时跑两份。三处都是同一个错误：地图在整个页面里找自己的部件，页面上有两张地图时，它就找到了另一张的。"
+ },
+ "b29980084f22": {
+  "en": "<strong>The trip planner.</strong> From anywhere to anywhere, with the days and the cost. It was written again without a screen, so that a test can ask it something. Then the old one and the new one planned the same 4,000 random trips, and every circle, day and Pearl was the same. Links to a trip that somebody shared go on working.",
+  "t": "<strong>旅行规划器。</strong>从任何地方到任何地方，带天数和花费。它重新写了一遍，不带屏幕，这样测试就能向它提问。然后旧的和新的规划了同样的 4,000 次随机旅程，每一个圆圈、每一天、每一颗珀尔都相同。别人分享过的旅程链接照样能用。"
+ },
+ "c0f80770b682": {
+  "en": "What another website gets",
+  "t": "另一个网站能拿到什么"
  },
  "c15cb17e9817": {
   "en": "← Four seasons on one map",
@@ -11,8 +71,48 @@
   "en": "decided, 2026-12-26, and under way",
   "t": "已决定，2026-12-26，正在进行"
  },
+ "cd4498874940": {
+  "en": "<strong>Rebuild the websites first.</strong> The Atlas is made with other tools than the two websites. With the same tools they could share the map as they share a header. But both websites would be rebuilt before anybody sees a better map, and the lore's website is large, in fifteen languages.",
+  "t": "<strong>先重建网站。</strong>Atlas 用的工具和那两个网站不一样。用上同样的工具，它们就能像共用页眉那样共用地图。但两个网站都要先重建，之后才有人能看到更好的地图，而世界观的网站很大，有十五种语言。"
+ },
+ "cf82b8314851": {
+  "en": "<strong>Link to the Atlas.</strong> The least work. But a reader who wants to know where a city is lands in an editor, and the campaign loses the map that its Dungeon Masters mark their journeys on.",
+  "t": "<strong>链接到 Atlas。</strong>工作最少。但一个只想知道某座城市在哪里的读者会落到一个编辑器里，而战役会失去地下城主用来标记旅程的地图。"
+ },
  "cf957913bb5d": {
   "en": "One map on every website · #HusbandOutWorld",
   "t": "每个网站共用一张地图 · #HusbandOutWorld"
+ },
+ "d2358093e698": {
+  "en": "One thing changed on the way. The old planner marked every night at an inn as a proposal, although Deovandski had ruled on the prices since. The new one asks the rule.",
+  "t": "途中有一样改变了。旧规划器把在旅馆过的每一夜都标为提议，尽管 Deovandski 早已对价格作过裁定。新的会去问规则。"
+ },
+ "d69d82d541f3": {
+  "en": "<strong>Publish the map as files.</strong> The Atlas builds its map twice: once with the editor, and once without it, as a script that any page can load. A website copies the files and says which layers it wants.",
+  "t": "<strong>把地图作为文件发布。</strong>Atlas 把地图构建两次：一次带编辑器，一次不带，做成任何页面都能加载的脚本。网站复制这些文件，说明自己要哪些图层。"
+ },
+ "d77c5c0b9da5": {
+  "en": "The Atlas is a map and nothing else, so the wheel can zoom it. In an article that is a trap: somebody scrolls down to read on and zooms into the ocean. So there the wheel and one finger belong to the page until the map is pressed, and a short line says so.",
+  "t": "Atlas 只有地图，没有别的，所以滚轮可以缩放它。在文章里，这是个陷阱：有人往下滚动想接着读，却缩放进了海里。所以在那里，滚轮和一根手指归页面所有，直到地图被按下，而且有一行短字说明这一点。"
+ },
+ "ddab201dc7c4": {
+  "en": "So the shared map has a file of its own, picked field by field: the places, roads, zones, the gates of the towns, the approved districts, and the factions as they are in 1039 A.G. It is 225 KB, or 46 KB as it is sent. The danger, the waters and creatures, and the rules of travel are files of their own, for whoever turns that layer on or plans a trip.",
+  "t": "所以共用地图有自己的文件，一个字段一个字段地挑出来：地点、道路、区域、城镇的城门、已批准的区，以及 1039 A.G. 时的各个派系。它有 225 KB，传送时是 46 KB。危险、水域和生物，以及旅行规则，都是各自单独的文件，给打开那个图层或规划旅程的人用。"
+ },
+ "ec4ea4b108fc": {
+  "en": "The lore's website, husbandoutworld.com, had its own map long before the Atlas. The Vraki West March campaign borrows that one. The Atlas has a newer one, with zones, towns, weather and seasons. So everything that changes about the map had to be built twice.",
+  "t": "世界观的网站 husbandoutworld.com 早在 Atlas 之前就有自己的地图。Vraki West March 战役借用的就是那一张。Atlas 有一张更新的，有区域、城镇、天气和季节。所以地图上每一处改动都得做两遍。"
+ },
+ "f15dbb7b4ee5": {
+  "en": "A map in the middle of a page",
+  "t": "页面中间的一张地图"
+ },
+ "f665acfa547e": {
+  "en": "The lore's own map could do things that the Atlas's couldn't. Before any website changes over, the shared map had to learn them. The list was made first, and then the map was checked against it:",
+  "t": "世界观自己的地图能做一些 Atlas 的地图做不到的事。在任何网站换过来之前，共用地图得先学会它们。先列了清单，再拿地图逐项核对："
+ },
+ "fd7ff4478247": {
+  "en": "What comes next",
+  "t": "接下来是什么"
  }
 }

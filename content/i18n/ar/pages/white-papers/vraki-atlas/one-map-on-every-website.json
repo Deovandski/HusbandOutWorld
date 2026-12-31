@@ -1,7 +1,67 @@
 {
+ "03ac8e07f46f": {
+  "en": "Nothing may get lost",
+  "t": "لا يجوز أن يضيع شيء"
+ },
+ "221aec25da40": {
+  "en": "<strong>The other languages.</strong> The lore is read in fifteen. Every word and every name on the map has a key, and a website hands over its own. What isn't translated yet shows in English.",
+  "t": "<strong>اللغات الأخرى.</strong> تُقرأ القصة بخمس عشرة لغة. لكل كلمة وكل اسم على الخريطة مفتاح، ويسلّم الموقع كلماته هو. وما لم يُترجم بعد يظهر بالإنجليزية."
+ },
+ "29f67f961869": {
+  "en": "The rest was sorting. What draws the map and what changes it had grown together in one file. Now they are two, and only the editor loads the second.",
+  "t": "وما بقي كان فرزًا. ما يرسم الخريطة وما يغيّرها كانا قد نَمَوا معًا في ملف واحد. الآن هما ملفان، والمحرّر وحده يحمّل الثاني."
+ },
+ "2f91696bef60": {
+  "en": "<strong>The Dungeon Master's marks.</strong> The circles that a party has traveled, the way they plan to go, and how much snow there is stay in the campaign, and the map shows them.",
+  "t": "<strong>علامات سيد الزنزانة (Dungeon Master).</strong> الدوائر التي قطعتها المجموعة، والطريق التي تنوي أن تسلكها، ومقدار الثلج، تبقى في الحملة، والخريطة تعرضها."
+ },
+ "34b90f0ce0d5": {
+  "en": "A page also has its own look. The map draws itself in a closed-off part of the page, so the styles of one don't reach the other, and the page hands over only its colours and its typeface.",
+  "t": "وللصفحة مظهرها الخاص أيضًا. ترسم الخريطة نفسها في جزء مغلق من الصفحة، فلا تصل أنماط إحداهما إلى الأخرى، ولا تسلّمها الصفحة إلا ألوانها وخطّها."
+ },
+ "5437968b7021": {
+  "en": "Deovandski's first idea was to take the map off the lore's website and link to the Atlas. Then it turned out that the campaign depends on it: \"I think we need to take a step back and make a better well rounded solution\". The wish became for the websites to \"share the same world map engine, but with different views and options pre selected by default\" (2026-12-26).",
+  "t": "كانت فكرة Deovandski الأولى إزالة الخريطة من موقع القصة ووضع رابط إلى Atlas. ثم اتضح أن الحملة تعتمد عليها: «أظن أن علينا أن نعود خطوة إلى الوراء ونصنع حلًا أفضل وأكثر اكتمالًا». وصارت الرغبة أن المواقع «تتشارك محرّك خريطة العالم نفسه، لكن مع طرق عرض وخيارات مختلفة محددة مسبقًا بشكل افتراضي» (2026-12-26)."
+ },
+ "61bf701f74ad": {
+  "en": "<strong>The waters, the lands, the economic regions, and where each creature and plant lives.</strong> None of them has a border of its own. Each names the zones it is made of, and the map puts those together: a border that two of them share is there twice, and goes. So the file is 38 KB, and a zone that is reshaped takes everything on it along. The Atlas has these layers now too.",
+  "t": "<strong>المياه، والأراضي، والمناطق الاقتصادية، وأين يعيش كل كائن وكل نبات.</strong> ليس لأي منها حدود خاصة بها. كل واحدة تسمّي المناطق التي تتكوّن منها، والخريطة تجمعها: فالحد الذي تتشاركه اثنتان منها موجود مرتين، فيختفي. لذلك حجم الملف 38 كيلوبايت، والمنطقة التي يتغيّر شكلها تأخذ معها كل ما عليها. وصارت هذه الطبقات في Atlas أيضًا."
+ },
  "671ec95d8b4f": {
   "en": "Layers in groups →",
   "t": "طبقات في مجموعات ←"
+ },
+ "7fc9c7e0f357": {
+  "en": "Could the map stand alone?",
+  "t": "هل تستطيع الخريطة أن تقف وحدها؟"
+ },
+ "8173b310f021": {
+  "en": "The Atlas opens about 1.6 MB of data, and most of that is the streets and houses of 126 places, which only somebody who edits a town needs. The rest holds drafts, notes and questions. A map for readers may not show those, because a reader can't tell a proposal from the lore.",
+  "t": "يفتح Atlas نحو 1.6 ميغابايت من البيانات، ومعظمها شوارع وبيوت 126 مكانًا، لا يحتاج إليها إلا من يعدّل بلدة. والباقي فيه مسودات وملاحظات وأسئلة. وخريطة للقرّاء لا يجوز أن تعرضها، لأن القارئ لا يستطيع التمييز بين المقترح وبين ما هو من عالم القصة."
+ },
+ "8bde936aadeb": {
+  "en": "Deovandski chose the third to begin with, and the second after it: \"Shared map first, Astro afterwards\".",
+  "t": "اختار Deovandski الطريقة الثالثة للبداية، والثانية بعدها: «الخريطة المشتركة أولًا، وAstro بعد ذلك»."
+ },
+ "9e78f71edfbc": {
+  "en": "The lore's website takes the shared map, then the campaign, and only then is the old map deleted. After that both websites move to the tools that the Atlas is made with.",
+  "t": "يأخذ موقع القصة الخريطة المشتركة، ثم الحملة، وعندها فقط تُحذف الخريطة القديمة. وبعد ذلك ينتقل الموقعان إلى الأدوات التي صُنع بها Atlas."
+ },
+ "a5ad39d2ab65": {
+  "en": "<strong>The links to the lore.</strong> The map doesn't know any page. A website hands over a list of where each place leads.",
+  "t": "<strong>الروابط إلى القصة.</strong> لا تعرف الخريطة أي صفحة. يسلّمها الموقع قائمة بالوجهة التي يقود إليها كل مكان."
+ },
+ "ac2e5bb0ab74": {
+  "en": "It was tried before it was proposed. The Atlas's map ran on an empty page, twice at the same time, after three lines had changed. All three were the same mistake: the map looked for its own parts in the whole page, and with two maps on a page it found the other one's.",
+  "t": "جُرّب هذا قبل اقتراحه. عملت خريطة Atlas في صفحة فارغة، مرتين في وقت واحد، بعد تغيير ثلاثة أسطر. وكانت الثلاثة الخطأ نفسه: كانت الخريطة تبحث عن أجزائها في الصفحة كلها، ومع وجود خريطتين في صفحة واحدة كانت تجد أجزاء الأخرى."
+ },
+ "b29980084f22": {
+  "en": "<strong>The trip planner.</strong> From anywhere to anywhere, with the days and the cost. It was written again without a screen, so that a test can ask it something. Then the old one and the new one planned the same 4,000 random trips, and every circle, day and Pearl was the same. Links to a trip that somebody shared go on working.",
+  "t": "<strong>مخطِّط الرحلات.</strong> من أي مكان إلى أي مكان، مع الأيام والتكلفة. كُتب من جديد دون شاشة، ليتمكن اختبار من سؤاله. ثم خطّط القديم والجديد 4,000 رحلة عشوائية هي نفسها، فكانت كل دائرة وكل يوم وكل بيرل متطابقة. والروابط إلى رحلة شاركها أحد ما زالت تعمل."
+ },
+ "c0f80770b682": {
+  "en": "What another website gets",
+  "t": "ما الذي يحصل عليه موقع آخر"
  },
  "c15cb17e9817": {
   "en": "← Four seasons on one map",
@@ -9,10 +69,50 @@
  },
  "c95962c6de78": {
   "en": "decided, 2026-12-26, and under way",
-  "t": "محسوم، 2026-12-26، وقيد التنفيذ"
+  "t": "محسوم، 2026-12-26، والعمل جارٍ"
+ },
+ "cd4498874940": {
+  "en": "<strong>Rebuild the websites first.</strong> The Atlas is made with other tools than the two websites. With the same tools they could share the map as they share a header. But both websites would be rebuilt before anybody sees a better map, and the lore's website is large, in fifteen languages.",
+  "t": "<strong>إعادة بناء الموقعين أولًا.</strong> صُنع Atlas بأدوات غير أدوات الموقعين. وبالأدوات نفسها يمكن أن يتشاركوا الخريطة كما يتشاركون ترويسة الصفحة. لكن كان لا بد من إعادة بناء الموقعين كليهما قبل أن يرى أحد خريطة أفضل، وموقع القصة كبير، بخمس عشرة لغة."
+ },
+ "cf82b8314851": {
+  "en": "<strong>Link to the Atlas.</strong> The least work. But a reader who wants to know where a city is lands in an editor, and the campaign loses the map that its Dungeon Masters mark their journeys on.",
+  "t": "<strong>وضع رابط إلى Atlas.</strong> أقل الأعمال جهدًا. لكن القارئ الذي يريد أن يعرف أين تقع مدينة ما يجد نفسه في محرّر، وتفقد الحملة الخريطة التي يضع عليها كل سيد زنزانة (Dungeon Master) علامات الرحلات."
  },
  "cf957913bb5d": {
   "en": "One map on every website · #HusbandOutWorld",
   "t": "خريطة واحدة على كل موقع · ⁦#HusbandOutWorld⁩"
+ },
+ "d2358093e698": {
+  "en": "One thing changed on the way. The old planner marked every night at an inn as a proposal, although Deovandski had ruled on the prices since. The new one asks the rule.",
+  "t": "تغيّر شيء واحد في الطريق. كان المخطِّط القديم يضع على كل ليلة في نُزل علامة «مقترح»، مع أن Deovandski كان قد حسم الأسعار منذ ذلك الحين. أما الجديد فيسأل القاعدة."
+ },
+ "d69d82d541f3": {
+  "en": "<strong>Publish the map as files.</strong> The Atlas builds its map twice: once with the editor, and once without it, as a script that any page can load. A website copies the files and says which layers it wants.",
+  "t": "<strong>نشر الخريطة كملفات.</strong> يبني Atlas خريطته مرتين: مرة مع المحرّر ومرة من دونه، كبرنامج نصي تستطيع أي صفحة تحميله. ينسخ الموقع الملفات ويحدد الطبقات التي يريدها."
+ },
+ "d77c5c0b9da5": {
+  "en": "The Atlas is a map and nothing else, so the wheel can zoom it. In an article that is a trap: somebody scrolls down to read on and zooms into the ocean. So there the wheel and one finger belong to the page until the map is pressed, and a short line says so.",
+  "t": "Atlas خريطة ولا شيء غير ذلك، فيمكن للعجلة أن تكبّرها. أما في مقال فهذا فخ: يمرّر أحدهم إلى الأسفل ليواصل القراءة فيجد نفسه يكبّر المحيط. لذلك تكون العجلة والإصبع الواحد هناك للصفحة إلى أن تُضغط الخريطة، وسطر قصير يقول ذلك."
+ },
+ "ddab201dc7c4": {
+  "en": "So the shared map has a file of its own, picked field by field: the places, roads, zones, the gates of the towns, the approved districts, and the factions as they are in 1039 A.G. It is 225 KB, or 46 KB as it is sent. The danger, the waters and creatures, and the rules of travel are files of their own, for whoever turns that layer on or plans a trip.",
+  "t": "لذلك للخريطة المشتركة ملف خاص بها، اختيرت حقوله حقلًا حقلًا: الأماكن، والطرق، والمناطق، وبوابات البلدات، والأحياء المعتمدة، والفصائل كما هي في ⁦1039 A.G.⁩ حجمه 225 كيلوبايت، أو 46 كيلوبايت عند الإرسال. أما الخطر، والمياه والكائنات، وقواعد السفر فهي ملفات منفصلة، لمن يفعّل تلك الطبقة أو يخطط لرحلة."
+ },
+ "ec4ea4b108fc": {
+  "en": "The lore's website, husbandoutworld.com, had its own map long before the Atlas. The Vraki West March campaign borrows that one. The Atlas has a newer one, with zones, towns, weather and seasons. So everything that changes about the map had to be built twice.",
+  "t": "كان لموقع القصة، husbandoutworld.com، خريطته الخاصة قبل Atlas بزمن طويل. وحملة Vraki West March تستعير تلك الخريطة. أما Atlas فلديه خريطة أحدث، فيها مناطق وبلدات وطقس وفصول. فكان لا بد من بناء كل ما يتغيّر في الخريطة مرتين."
+ },
+ "f15dbb7b4ee5": {
+  "en": "A map in the middle of a page",
+  "t": "خريطة في وسط صفحة"
+ },
+ "f665acfa547e": {
+  "en": "The lore's own map could do things that the Atlas's couldn't. Before any website changes over, the shared map had to learn them. The list was made first, and then the map was checked against it:",
+  "t": "كانت خريطة القصة تستطيع أشياء لا تستطيعها خريطة Atlas. وقبل أن ينتقل أي موقع، كان على الخريطة المشتركة أن تتعلمها. وُضعت القائمة أولًا، ثم رُوجعت الخريطة عليها:"
+ },
+ "fd7ff4478247": {
+  "en": "What comes next",
+  "t": "ما الذي يأتي بعد ذلك"
  }
 }

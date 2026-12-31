@@ -1,7 +1,35 @@
 {
+ "0967dd882284": {
+  "en": "What was measured",
+  "t": "量出了什么"
+ },
+ "0d39d9106fa4": {
+  "en": "Days that are really in the calendar",
+  "t": "日历里真有的日子"
+ },
+ "0e90e3037b0b": {
+  "en": "A switch for \"storm\" would have been easy, and wrong. On this map the weather comes from the date alone (<a href=\"/white-papers/vraki-atlas/weather-from-the-date/\">chapter 11</a>), and so do the seasons and the light. A storm that is switched on would be a day that doesn't exist.",
+  "t": "做一个“暴风雨”的开关很容易，也是错的。在这张地图上，天气只由日期决定（<a href=\"/white-papers/vraki-atlas/weather-from-the-date/\">第 11 章</a>），季节和光线也是。打开一场暴风雨，就等于造出一个不存在的日子。"
+ },
+ "1c4179889ead": {
+  "en": "The list was called \"Show\". Of it Deovandski said: \"it is busy, so we need to do something better to group layers, and ensure that we have all the features that the map engine offers available to be played with/tested etc.\" (2026-12-27).",
+  "t": "那个列表原来叫“显示”。Deovandski 说到它：“太乱了，所以我们得想个更好的办法把图层分组，并且确保地图引擎提供的所有功能都能拿来玩、拿来测试等等。”（2026-12-27）"
+ },
+ "1dc39dafe9db": {
+  "en": "the ways of the Winga mail, which only the Mail page had",
+  "t": "温加邮件的路线，原来只有邮件页面才有"
+ },
  "2ef31ed2664b": {
   "en": "← One map on every website",
   "t": "← 每个网站共用一张地图"
+ },
+ "34c6cf4186cf": {
+  "en": "<strong>One colour at a time.</strong> Two colours on top of each other can't be told apart. Whoever wants to compare can ask for more than one.",
+  "t": "<strong>一次一种颜色。</strong>两种颜色叠在一起就分不清了。想比较的人可以要求多于一种。"
+ },
+ "36ad6cf0c389": {
+  "en": "<strong>Buttons on the map.</strong> Six round buttons at the edge of the map, each with a small panel. It leaves more room for the map, but nothing says what is on until a button is pressed.",
+  "t": "<strong>地图上的按钮。</strong>地图边缘有六个圆按钮，每个带一个小面板。这样给地图留出更多地方，但在按下按钮之前，没有任何东西说明打开了什么。"
  },
  "3a62dd41bb64": {
   "en": "Layers in groups · #HusbandOutWorld",
@@ -11,8 +39,92 @@
   "en": "Things to walk around →",
   "t": "可以绕着走的东西 →"
  },
+ "4cc24bed62a5": {
+  "en": "<strong>No layer that seems broken.</strong> The people in the streets only show up close. The panel says so while the map is too far away, and offers to go there.",
+  "t": "<strong>没有看起来坏掉的图层。</strong>街上的人只有靠近时才出现。地图离得太远时，面板会这么说，并提议过去那里。"
+ },
+ "52d42685ed58": {
+  "en": "So it was two questions. How does somebody find a layer? And what can the map do that nobody can reach?",
+  "t": "所以其实是两个问题。人怎么找到一个图层？还有，地图能做的哪些事是谁都够不着的？"
+ },
+ "5ef7221cd34e": {
+  "en": "what is at a spot: the zone, who holds the ground, the roads and the regions",
+  "t": "一个位置上有什么：区域、谁占着这片地、道路和地区"
+ },
+ "642794ba6926": {
+  "en": "<strong>What a layer can do is right under it,</strong> and only while it is on. The list is short until somebody wants more of it.",
+  "t": "<strong>一个图层能做的事就在它正下方，</strong>而且只在它打开时才有。列表一直很短，直到有人想要更多。"
+ },
+ "6b649c8b5dbe": {
+  "en": "the numbers of the circles from far away",
+  "t": "从远处看到的圆圈编号"
+ },
+ "6f93433a91d3": {
+  "en": "Both were built on the real map, on a page of their own.",
+  "t": "两种都在真正的地图上做了出来，各在自己的页面上。"
+ },
+ "7ce7142a5957": {
+  "en": "the trip planner",
+  "t": "旅行规划器"
+ },
+ "7e06b3e66b14": {
+  "en": "how much snow there is",
+  "t": "有多少雪"
+ },
+ "9c4a5bafd743": {
+  "en": "a ring on the circles of a journey, and the ones that are done",
+  "t": "旅程经过的圆圈上的圆环，以及已经走完的那些"
+ },
+ "9cb6a0140495": {
+  "en": "Deovandski chose the groups that fold, with one change. The pictures of the map and of the towns were chosen by buttons on that page, and in the Atlas by two rows of cards that slide. The cards stay: \"I want you reuse the existing horizontal sliders.\"",
+  "t": "Deovandski 选了可以折叠的组，只改了一处。在那个页面上，地图和城镇的图片是用按钮选的，而在 Atlas 里是用两排可以滑动的卡片。卡片留下来：“我要你重复使用现有的横向滑条。”"
+ },
+ "a0e433226a84": {
+  "en": "<strong>Groups that fold.</strong> The list stays in the panel, in six groups. A folded group still says in small words what is on in it, so the whole state of the map can be read without opening anything.",
+  "t": "<strong>可以折叠的组。</strong>列表留在面板里，分成六组。折起来的组仍然用小字说明里面打开了什么，所以不用打开任何东西就能看出整张地图的状态。"
+ },
+ "a179e9345f4e": {
+  "en": "Two ways that could be tried",
+  "t": "可以试的两种做法"
+ },
+ "ae2067b6611e": {
+  "en": "So the panel asks another question: when is the next storm in Sanbi? The map goes to that day, and the date changes with it. Everything else on the map is then as it is on that day too. A season is the middle of that season, and an hour is that hour of the day that is shown.",
+  "t": "所以面板问的是另一个问题：桑比下一场暴风雨是什么时候？地图就去到那一天，日期也跟着变。于是地图上其他一切也都是那一天的样子。季节就是那个季节的正中间，钟点就是所显示那天的那个钟点。"
+ },
+ "af4d45e87db1": {
+  "en": "There were 26 boxes, and 15 of them were ticked when the map opened. On a laptop the panel was 1,523 dots tall in a window that shows 697 of them, and the first box came after 568. On a phone it was 1,459 in a window of 338. So the list began below the screen, and nobody could see at once what was on.",
+  "t": "一共有 26 个勾选框，地图打开时有 15 个是勾上的。在笔记本电脑上，面板高 1,523 个点，而窗口只显示其中 697 个，第一个勾选框要到第 568 个点之后才出现。在手机上，面板高 1,459，窗口是 338。所以列表从屏幕下面才开始，没有人能一眼看出打开了什么。"
+ },
+ "af816482ef05": {
+  "en": "The snow on the ground is the one exception. The slider lays as much of it as somebody wants, to see what it looks like, and a button gives it back to the weather.",
+  "t": "地上的雪是唯一的例外。滑条可以铺上想要的任意多的雪，看看是什么样子，还有一个按钮把它交还给天气。"
+ },
+ "b233b5996c20": {
+  "en": "<strong>Ready-made choices.</strong> One press for a map to travel with, for one of the sky, or for the layers that another website starts with.",
+  "t": "<strong>现成的选择。</strong>按一下就得到一张用来旅行的地图、一张看天空的地图，或者另一个网站起步时用的图层。"
+ },
+ "bb28ecc8de1c": {
+  "en": "How it works now",
+  "t": "现在是怎样的"
+ },
+ "ddae963983b2": {
+  "en": "Then the map's own program was read from top to bottom, and everything it can do was written down next to what the panel offered. The Atlas's map is also the map of other websites, which had asked for abilities of their own. Several of those had no switch in the Atlas at all:",
+  "t": "然后，地图自己的程序从头到尾读了一遍，它能做的每件事都写下来，和面板提供的放在一起对照。Atlas 的地图也是其他网站的地图，那些网站要求过自己需要的功能。其中有好几样在 Atlas 里根本没有开关："
+ },
+ "de524b77209c": {
+  "en": "And three more could only be reached by waiting for them: a season, an hour, and a day with a storm.",
+  "t": "还有三样只能靠等才看得到：一个季节、一个钟点，和一个有暴风雨的日子。"
+ },
+ "e595c59ef4a7": {
+  "en": "The panel is now 737 dots tall when the map opens for the first time, in place of 1,523, and the first group comes after 106. On a phone it is 775, in place of 1,459.",
+  "t": "地图第一次打开时，面板现在高 737 个点，而不是 1,523，第一组在第 106 个点之后就出现。在手机上是 775，而不是 1,459。"
+ },
+ "ed8438564fd4": {
+  "en": "<strong>Six groups:</strong> Pictures, Places, Roads and travel, Colours over the map, What moves, and Seasons, sky and time. A box turns a whole group off, and a second press brings back what was on in it.",
+  "t": "<strong>六个组：</strong>图片、地点、道路与旅行、地图上的颜色、会动的东西，以及季节、天空和时间。一个勾选框可以关掉整组，再按一次就恢复里面原来打开的东西。"
+ },
  "ee92bd70f638": {
   "en": "decided, 2026-12-27, with details to check",
-  "t": "已决定，2026-12-27，细节有待核对"
+  "t": "已决定，2026-12-27，细节还要核对"
  }
 }
