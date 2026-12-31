@@ -665,7 +665,7 @@
  },
  "6754d11312ad": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
-  "t": "Sinoi the Fisherman 和 Vraki West March 战役的旅行数字都取自 /data/travel.json，所以有不一致时先在这里修正，再移植过去。只有游戏才有的旅行规则留在游戏里。"
+  "t": "Sinoi the Fisherman 和弗拉基西境战役的旅行数字都取自 /data/travel.json，所以有不一致时先在这里修正，再移植过去。只有游戏才有的旅行规则留在游戏里。"
  },
  "67ae547e6d4a": {
   "en": "Markdown copies and llms.txt",
@@ -905,7 +905,7 @@
  },
  "8a6a9014b81d": {
   "en": "Astro draws the pages of Vraki Atlas, The Lenders of Vraki and the Vraki West March campaign too. The author asked for it, so that the websites can share the same parts. The Python stayed because it already reads his documents and spreadsheets; we worked that last reason out ourselves.",
-  "t": "Vraki Atlas、The Lenders of Vraki 和 Vraki West March 战役的页面也是 Astro 绘制的。这是作者要求的，好让各个网站共用同样的部件。保留 Python 是因为它本来就在读取作者的文档和表格；最后这条理由是我们自己推断的。"
+  "t": "Vraki Atlas、The Lenders of Vraki 和弗拉基西境战役的页面也是 Astro 绘制的。这是作者要求的，好让各个网站共用同样的部件。保留 Python 是因为它本来就在读取作者的文档和表格；最后这条理由是我们自己推断的。"
  },
  "8a76e7e6970d": {
   "en": "Any game, in any engine",
@@ -1153,7 +1153,7 @@
  },
  "b00f43f007b3": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
-  "t": "Sinoi the Fisherman 和 Vraki West March 战役的旅行数字都取自 /data/travel.json，所以有不一致时先在世界观和 Vraki Atlas 里修正，再移植过去。只有游戏才有的旅行规则留在游戏里。"
+  "t": "Sinoi the Fisherman 和弗拉基西境战役的旅行数字都取自 /data/travel.json，所以有不一致时先在世界观和 Vraki Atlas 里修正，再移植过去。只有游戏才有的旅行规则留在游戏里。"
  },
  "b310a2f90fbb": {
   "en": "A section of its own above the calendar shows which Vraki day is which Gregorian day, and turns one into the other both ways. It counts as the Bahyum-meter does: both years start on January 1, 2019 is 1093 A.G., and February 29 counts as February 28.",

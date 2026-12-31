@@ -665,7 +665,7 @@
  },
  "6754d11312ad": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
-  "t": "Sinoi the FishermanとVraki West Marchキャンペーンは、旅の数字を /data/travel.json から取ります。だから食い違いはまずここで直し、それから移します。ゲームにしかない旅の要素はゲームに残ります。"
+  "t": "Sinoi the Fishermanとヴラキ・ウェストマーチ・キャンペーンは、旅の数字を /data/travel.json から取ります。だから食い違いはまずここで直し、それから移します。ゲームにしかない旅の要素はゲームに残ります。"
  },
  "67ae547e6d4a": {
   "en": "Markdown copies and llms.txt",
@@ -905,7 +905,7 @@
  },
  "8a6a9014b81d": {
   "en": "Astro draws the pages of Vraki Atlas, The Lenders of Vraki and the Vraki West March campaign too. The author asked for it, so that the websites can share the same parts. The Python stayed because it already reads his documents and spreadsheets; we worked that last reason out ourselves.",
-  "t": "Vraki Atlas、The Lenders of Vraki、Vraki West March キャンペーンのページも Astro が描いています。サイト同士が同じ部品を共有できるように、と作者が求めたことです。Python を残したのは、すでに作者の文書と表計算シートを読んでいるからです。この最後の理由は私たちが考えたものです。"
+  "t": "Vraki Atlas、The Lenders of Vraki、ヴラキ・ウェストマーチ・キャンペーンのページも Astro が描いています。サイト同士が同じ部品を共有できるように、と作者が求めたことです。Python を残したのは、すでに作者の文書と表計算シートを読んでいるからです。この最後の理由は私たちが考えたものです。"
  },
  "8a76e7e6970d": {
   "en": "Any game, in any engine",
@@ -1153,7 +1153,7 @@
  },
  "b00f43f007b3": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
-  "t": "Sinoi the FishermanとVraki West Marchキャンペーンは、旅の数字を /data/travel.json から取ります。だから食い違いはまず世界観と Vraki Atlas で直し、それから移します。ゲームにしかない旅の要素はゲームに残ります。"
+  "t": "Sinoi the Fishermanとヴラキ・ウェストマーチ・キャンペーンは、旅の数字を /data/travel.json から取ります。だから食い違いはまず世界観と Vraki Atlas で直し、それから移します。ゲームにしかない旅の要素はゲームに残ります。"
  },
  "b310a2f90fbb": {
   "en": "A section of its own above the calendar shows which Vraki day is which Gregorian day, and turns one into the other both ways. It counts as the Bahyum-meter does: both years start on January 1, 2019 is 1093 A.G., and February 29 counts as February 28.",

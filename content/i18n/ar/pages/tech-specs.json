@@ -665,7 +665,7 @@
  },
  "6754d11312ad": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
-  "t": "تأخذ لعبة Sinoi the Fisherman وحملة Vraki West March أرقام السفر من /data/travel.json، فيُصحَّح أي اختلاف هنا أولًا ثم يُنقل إليهما. أما ما لا يوجد من السفر إلا في اللعبة فيبقى في اللعبة."
+  "t": "تأخذ لعبة Sinoi the Fisherman وحملة فراكي ويست مارش أرقام السفر من /data/travel.json، فيُصحَّح أي اختلاف هنا أولًا ثم يُنقل إليهما. أما ما لا يوجد من السفر إلا في اللعبة فيبقى في اللعبة."
  },
  "67ae547e6d4a": {
   "en": "Markdown copies and llms.txt",
@@ -905,7 +905,7 @@
  },
  "8a6a9014b81d": {
   "en": "Astro draws the pages of Vraki Atlas, The Lenders of Vraki and the Vraki West March campaign too. The author asked for it, so that the websites can share the same parts. The Python stayed because it already reads his documents and spreadsheets; we worked that last reason out ourselves.",
-  "t": "يرسم Astro أيضًا صفحات Vraki Atlas وThe Lenders of Vraki وحملة Vraki West March. طلب المؤلف ذلك كي تتشارك المواقع الأجزاء نفسها. أما Python فبقي لأنه يقرأ مستنداته وجداوله أصلًا؛ وهذا السبب الأخير استنتجناه بأنفسنا."
+  "t": "يرسم Astro أيضًا صفحات Vraki Atlas وThe Lenders of Vraki وحملة فراكي ويست مارش. طلب المؤلف ذلك كي تتشارك المواقع الأجزاء نفسها. أما Python فبقي لأنه يقرأ مستنداته وجداوله أصلًا؛ وهذا السبب الأخير استنتجناه بأنفسنا."
  },
  "8a76e7e6970d": {
   "en": "Any game, in any engine",
@@ -1153,7 +1153,7 @@
  },
  "b00f43f007b3": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
-  "t": "تأخذ لعبة Sinoi the Fisherman وحملة Vraki West March أرقام السفر من /data/travel.json، فيُصحَّح أي اختلاف في عالم القصة وفي Vraki Atlas أولًا ثم يُنقل إليهما. أما ما لا يوجد من السفر إلا في اللعبة فيبقى في اللعبة."
+  "t": "تأخذ لعبة Sinoi the Fisherman وحملة فراكي ويست مارش أرقام السفر من /data/travel.json، فيُصحَّح أي اختلاف في عالم القصة وفي Vraki Atlas أولًا ثم يُنقل إليهما. أما ما لا يوجد من السفر إلا في اللعبة فيبقى في اللعبة."
  },
  "b310a2f90fbb": {
   "en": "A section of its own above the calendar shows which Vraki day is which Gregorian day, and turns one into the other both ways. It counts as the Bahyum-meter does: both years start on January 1, 2019 is 1093 A.G., and February 29 counts as February 28.",
