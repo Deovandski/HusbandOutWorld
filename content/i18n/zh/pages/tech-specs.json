@@ -39,6 +39,10 @@
   "en": "A pull request",
   "t": "一个拉取请求"
  },
+ "04fde159da24": {
+  "en": "<code translate=\"no\">/data/seasons/</code>: <code translate=\"no\">index.json</code> (what there is), the map in spring, fall, winter and snow, the order in which the trees turn, the days of every turn, worked examples, and the same steps for Godot",
+  "t": "<code translate=\"no\">/data/seasons/</code>：<code translate=\"no\">index.json</code>（有哪些内容），春、秋、冬和雪中的地图，树木变色的次序，每次换季的日子，算好的例子，以及给 Godot 用的同样步骤"
+ },
  "0553f187bd07": {
   "en": "Your layers (which are on, their order and how see-through), in this browser only",
   "t": "你的图层（哪些打开、它们的顺序以及透明程度），只保存在这个浏览器里"
@@ -59,9 +63,17 @@
   "en": "Technical specification",
   "t": "技术规格"
  },
+ "0a65619aa48c": {
+  "en": "The same steps everywhere",
+  "t": "到处都是同样的步骤"
+ },
  "0ab1dd8aab17": {
   "en": "The Vraki date",
   "t": "弗拉基日期"
+ },
+ "0ad87f6a976c": {
+  "en": "AI was used to change the map's own layers",
+  "t": "用 AI 改动了地图自己的图层"
  },
  "0b4fc2f97783": {
   "en": "Stats for nerds and the 404 page",
@@ -147,6 +159,10 @@
   "en": "draws the layers and gives every one its zones' borders",
   "t": "绘制图层，并让每个图层用上所属分区的边界"
  },
+ "1969d7ff0043": {
+  "en": "drawn by Mitsukiven and Feiourm, in summer",
+  "t": "由 Mitsukiven 和 Feiourm 绘制，画的是夏天"
+ },
  "19b6251f5125": {
   "en": "Nothing translated twice",
   "t": "绝不重复翻译"
@@ -183,6 +199,10 @@
   "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
   "t": "有些地点不会一成不变：巴休姆城堡的房间每天都在变。没有地图能把它们画出来，所以事实清单写明这个地点有哪些事实、每个版本都要遵守的限制，以及由每款游戏自行决定的部分。游戏构建自己的版本，并可以对照这些限制进行检查。"
  },
+ "2121c3a3cdca": {
+  "en": "The Time Keeper and Today's Bahyum-meter are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget. The world map and its trip planner come from Vraki Atlas, for this website and every other one.",
+  "t": "时计和今日巴休姆计都以每种语言发布在 /data/ 下，各带一个空白示例页面。别的网站加载脚本和样式，再写一个标签，就能得到同样的小部件。世界地图和它的旅行规划器来自 Vraki Atlas，本网站和其他所有网站都是如此。"
+ },
  "21ab1078bcc3": {
   "en": "Letters as shapes",
   "t": "把文字当作形状"
@@ -194,6 +214,10 @@
  "234507bf3463": {
   "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, regions, factions and danger), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
   "t": "<code translate=\"no\">content/world-map.json</code>（地点、道路圆圈、路线、标签、地区、派系和危险）、<code translate=\"no\">content/water-regions.json</code>、<code translate=\"no\">content/habitats.json</code>"
+ },
+ "25f0109df610": {
+  "en": "Deovandski's ruling of December 31, 2026: \"Bahyum meter should be matching the time of the map if there is one otherwise map to the \"real\" current time.\"",
+  "t": "Deovandski 2026 年 12 月 31 日的裁定：“如果有地图，巴休姆计就应该和地图的时间一致，否则就对应‘真实’的当前时间。”"
  },
  "264c21d963aa": {
   "en": "Names by sound",
@@ -263,6 +287,10 @@
   "en": "From and to",
   "t": "出发地和目的地"
  },
+ "31f252f9eed4": {
+  "en": "The districts of a kingdom arrive the same way. One whose name the author hasn't given or approved stays in Vraki Atlas and isn't shown here.",
+  "t": "王国的城区也是这样送来的。名字还没有由作者给出或认可的城区，会留在 Vraki Atlas，不在这里显示。"
+ },
  "320110ca7070": {
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "凡是在多个地方显示的内容，都来自同一个来源，从不重复粘贴：小说、设定、术语表、搜索、Markdown 副本和翻译，全都由同样的文件构建。"
@@ -287,6 +315,18 @@
   "en": "Research for a tool or a game",
   "t": "为工具或游戏做的研究"
  },
+ "3804e75b39e9": {
+  "en": "A page with a clock of its own, such as Vraki Atlas's map, gives its time to the Time Keeper and its day to the Bahyum-meter, and they show that moment instead of the reader's.",
+  "t": "有自己时钟的页面，比如 Vraki Atlas 的地图，会把时间交给时计、把日子交给巴休姆计，它们就显示那一刻，而不是读者的此刻。"
+ },
+ "380ed25c8d88": {
+  "en": "Every stretch between two road circles says who can go along it, and which ground it crosses. The attributes are on a stretch and not on a whole road, because roads share circles. Danger isn't written on it, because the bandits change with the years: it comes from the ground.",
+  "t": "两个道路圆圈之间的每一段路都写明谁能走、经过什么地面。这些属性写在每一段上，而不是整条路上，因为道路会共用圆圈。危险不写在上面，因为强盗会随年份变化：危险取自地面。"
+ },
+ "389c32679a44": {
+  "en": "The original world map",
+  "t": "最初的世界地图"
+ },
  "38c6bedb5bd6": {
   "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
   "t": "画的是字体本身的轮廓，所以就算电脑上没有这个字体，保存下来的身份牌看起来也不会走样。"
@@ -302,6 +342,10 @@
  "3960ec4ca5fb": {
   "en": "Host",
   "t": "托管"
+ },
+ "39ac1462fd7c": {
+  "en": "The same tools as the other websites",
+  "t": "和其他网站用同样的工具"
  },
  "3a5ca649b7ee": {
   "en": "Merged to main",
@@ -379,6 +423,10 @@
   "en": "Scope",
   "t": "范围"
  },
+ "478633d43d93": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, in its <code translate=\"no\">seasons/</code> folder",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a> 的 <code translate=\"no\">seasons/</code> 文件夹"
+ },
  "4892ede94550": {
   "en": "From the author's layout to the games",
   "t": "从作者的布局到游戏"
@@ -410,6 +458,14 @@
  "503827c24e7e": {
   "en": "Markdown copies",
   "t": "Markdown 副本"
+ },
+ "50418576aa40": {
+  "en": "The author wanted the map prepared for transitions by code, because that is easier than putting out a finished picture for every state.",
+  "t": "作者希望地图能由代码完成过渡，因为这比为每个状态都做一张成品图更容易。"
+ },
+ "512335d64ad0": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, in its <code translate=\"no\">world/</code> folder. The files here are copies nobody edits",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a> 的 <code translate=\"no\">world/</code> 文件夹。这里的文件是副本，没有人编辑"
  },
  "514ddd7e1094": {
   "en": "Living document. When something a spec describes changes, its spec changes in the same pull request.",
@@ -471,6 +527,10 @@
   "en": "an hour and a half each",
   "t": "每个一个半小时"
  },
+ "59cbda83daa3": {
+  "en": "Many states from a few pictures",
+  "t": "用几张图片做出许多状态"
+ },
  "59f31d3d71d8": {
   "en": "It lingers",
   "t": "心情会持续"
@@ -487,6 +547,10 @@
   "en": "Who reads it?",
   "t": "谁在读它？"
  },
+ "5ba3bf37df31": {
+  "en": "<code translate=\"no\">tools/requirements.txt</code> for Python, <code translate=\"no\">package.json</code> for Astro",
+  "t": "Python 用 <code translate=\"no\">tools/requirements.txt</code>，Astro 用 <code translate=\"no\">package.json</code>"
+ },
  "5bd62ca89c7b": {
   "en": "From a name to a file",
   "t": "从一个名字到一个文件"
@@ -502,6 +566,10 @@
  "5d52bb5c6495": {
   "en": "Kept in",
   "t": "存放于"
+ },
+ "5dc9836ab0d5": {
+  "en": "Your layers (which are on, and what they show), in this browser only",
+  "t": "你的图层（哪些打开、显示什么），只保存在这个浏览器里"
  },
  "5de05562171e": {
   "en": "on the page, and again in the size you save",
@@ -563,9 +631,25 @@
   "en": "installs once the page has loaded and the browser is idle",
   "t": "在页面加载完、浏览器空闲时安装"
  },
+ "6606cdf48f9a": {
+  "en": "A website",
+  "t": "网站"
+ },
+ "6613a3e7064a": {
+  "en": "Vraki Atlas makes the seasons",
+  "t": "Vraki Atlas 制作季节"
+ },
+ "664528866f53": {
+  "en": "A road ends at a gate of the city, and a boat at a dock, where the city's own streets begin. The gates are drawn in Vraki Atlas and arrive with the city views. Villages that no main road reaches have a small road: it has a length but no circles, so it costs no days.",
+  "t": "道路止于城市的城门，船止于码头，城市自己的街道就从那里开始。城门画在 Vraki Atlas 里，随城市视图一起送来。主干道到不了的村庄有一条小路：它有长度，但没有圆圈，所以不花天数。"
+ },
  "66b30a16d3e8": {
   "en": "One build, three kinds of reader",
   "t": "一次构建，三种读者"
+ },
+ "66d03ce27e4e": {
+  "en": "Shown on",
+  "t": "显示在"
  },
  "66d55b75e16f": {
   "en": "behind the spoiler switch",
@@ -587,6 +671,10 @@
   "en": "Ease into the next week",
   "t": "平滑过渡到下一周"
  },
+ "680afdeeb9ab": {
+  "en": "<code translate=\"no\">tools/travel.py</code>, <code translate=\"no\">tools/paths.py</code>, <code translate=\"no\">tools/winga_mail.py</code>, and Vraki Atlas's <code translate=\"no\">vraki-travel.js</code> in <code translate=\"no\">content/shared-map/</code>",
+  "t": "<code translate=\"no\">tools/travel.py</code>、<code translate=\"no\">tools/paths.py</code>、<code translate=\"no\">tools/winga_mail.py</code>，以及 <code translate=\"no\">content/shared-map/</code> 里 Vraki Atlas 的 <code translate=\"no\">vraki-travel.js</code>"
+ },
  "688e5e62d78f": {
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "如果某条规则提到地图文件里没有的道路或地点，构建就会停止。"
@@ -606,6 +694,10 @@
  "6ab6a70a97bb": {
   "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. The build works out the days and the nearest embassies and publishes them, so a game only looks them up.",
   "t": "温加一天飞两个道路圆圈，所以一封信花的天数是旅人的一半。它只在大使馆之间飞，寄往其他任何地方的信都在最近的大使馆等着。构建时会算出天数和最近的大使馆并发布出来，游戏只需要查一下就行。"
+ },
+ "6ae927e81b63": {
+  "en": "Who shows them?",
+  "t": "由谁来显示？"
  },
  "6b4b8dcb8809": {
   "en": "The views, for adventures at the table",
@@ -635,6 +727,14 @@
   "en": "Which band?",
   "t": "哪一级？"
  },
+ "6fd933e14f6c": {
+  "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. It follows the roads and the coast, never the open ocean, and the desert only by the Sunpathing Towers. A few ways are the Wingas' own, straight through the air. The build works out the days, the ways and the nearest embassies and publishes them, so a game only looks them up. Each storm or snowfall on the way costs a letter one more day. Those come and go with the date, so a game adds them itself, from the weather that Vraki Atlas works out of the date.",
+  "t": "温加一天飞两个道路圆圈，所以一封信花的天数是旅人的一半。它只在大使馆之间飞，寄往其他任何地方的信都在最近的大使馆等着。它沿着道路和海岸飞，从不飞越外海，穿越沙漠时只走桑帕辛塔。有几条路线是温加自己的，直接从空中飞过。构建时会算出天数、路线和最近的大使馆并发布出来，游戏只需要查一下就行。路上每遇到一场风暴或一场雪，信就要多花一天。风暴和雪随日期来去，所以由游戏自己加上，依据的是 Vraki Atlas 按日期算出的天气。"
+ },
+ "710491788d7d": {
+  "en": "The world map by Mitsukiven and Feiourm, never edited: the layers are drawn over it",
+  "t": "Mitsukiven 和 Feiourm 绘制的世界地图，从不修改：各图层画在它上面"
+ },
  "71460879d316": {
   "en": "From a change to the live site",
   "t": "从一处改动到上线的网站"
@@ -658,6 +758,10 @@
  "76addf270af6": {
   "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
   "t": "每个页面的地址下都有 <code translate=\"no\">index.md</code>；翻译页面的由 <code translate=\"no\">tools/mdtwin.py</code> 生成"
+ },
+ "796e9668f1d0": {
+  "en": "once a day, and keeps one pull request open",
+  "t": "每天一次，并始终只保留一个打开的拉取请求"
  },
  "797948712ef8": {
   "en": "<a href=\"/badge-maker/\">Badge Maker</a>, and a FastTab on the <a href=\"/playground/\">Playground</a>",
@@ -715,6 +819,10 @@
   "en": "No",
   "t": "否"
  },
+ "817e1f0dc3c8": {
+  "en": "The map's day first",
+  "t": "地图的日子优先"
+ },
  "82a914d7c9d4": {
   "en": "City views for the games",
   "t": "供游戏使用的城市俯视图"
@@ -759,6 +867,10 @@
   "en": "a static website",
   "t": "一个静态网站"
  },
+ "8742533105bb": {
+  "en": "The map itself, with its layers and its trip planner, is Vraki Atlas's, without the editor. The Atlas's build makes it into files, and a copy arrives here. This page only says which layers are on, where each thing leads in the World Lore, and every word and name in the reader's language. Under the map, everything on it is listed as cards to read, so the page says the same without JavaScript. Sanbi's card also shows the city from above, with Vraki Atlas's picture of it, marked as a draft. The pictures of the other towns are a layer of the map, off to begin with and marked as drafts too.",
+  "t": "地图本身，连同图层和旅行规划器，都来自 Vraki Atlas，只是去掉了编辑器。Atlas 的构建把它做成文件，副本再送到这里。这个页面只决定哪些图层打开、每样东西通向世界观的哪里，以及用读者的语言写出每个词和名字。地图下方把图上的一切列成可以阅读的卡片，所以没有 JavaScript 时页面说的也是同样的内容。桑比的卡片还用 Vraki Atlas 的图片展示从上空看到的城市，并标明是草稿。其他城镇的图片是地图的一个图层，一开始是关闭的，也标明是草稿。"
+ },
  "8753ff4bd858": {
   "en": "A new or changed piece shows in English on the translated pages until the next batch, so a change to the English is never held back.",
   "t": "新增或改动的片段在下一批翻译之前，会在翻译页面上以英文显示，所以英文的改动从不会被耽搁。"
@@ -775,9 +887,17 @@
   "en": "Pull request",
   "t": "拉取请求"
  },
+ "88cdff4daa34": {
+  "en": "Every version is tried on the same worked examples, so a day looks the same in each game. We worked this reason out ourselves.",
+  "t": "每个版本都用同一批算好的例子来检验，所以同一天在每个游戏里看起来都一样。这条理由是我们自己推断的。"
+ },
  "89d911e4dc1e": {
   "en": "Every page",
   "t": "每个页面"
+ },
+ "8a6a9014b81d": {
+  "en": "Astro draws the pages of Vraki Atlas, The Lenders of Vraki and the Vraki West March campaign too. The author asked for it, so that the websites can share the same parts. The Python stayed because it already reads his documents and spreadsheets; we worked that last reason out ourselves.",
+  "t": "Vraki Atlas、The Lenders of Vraki 和 Vraki West March 战役的页面也是 Astro 绘制的。这是作者要求的，好让各个网站共用同样的部件。保留 Python 是因为它本来就在读取作者的文档和表格；最后这条理由是我们自己推断的。"
  },
  "8a76e7e6970d": {
   "en": "Any game, in any engine",
@@ -819,6 +939,10 @@
   "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
   "t": "<code translate=\"no\">Legacy/Behind The Scenes/</code>，作者的完整笔记"
  },
+ "92e56a2b9cf1": {
+  "en": "From one painting to every day of the year",
+  "t": "从一幅画到一年中的每一天"
+ },
  "92f49b374bb0": {
   "en": "<code translate=\"no\">/data/castle-mood.html</code> (and one in each language), <code translate=\"no\">/data/castle-mood.json</code> with worked examples",
   "t": "<code translate=\"no\">/data/castle-mood.html</code>（每种语言各有一份）、<code translate=\"no\">/data/castle-mood.json</code>，附带算好的示例"
@@ -827,6 +951,10 @@
   "en": "Pictures",
   "t": "图片"
  },
+ "938d99e46d80": {
+  "en": "<a href=\"/writers-room/#seasons\">The Writers' Room</a>, with the story of how they were made",
+  "t": "<a href=\"/writers-room/#seasons\">作家室</a>，那里讲了它们是怎么做出来的"
+ },
  "939b4cea1167": {
   "en": "<code translate=\"no\">/data/time-keeper.html</code> (and one in each language), <code translate=\"no\">/data/time-keeper.json</code>",
   "t": "<code translate=\"no\">/data/time-keeper.html</code>（每种语言各有一份）、<code translate=\"no\">/data/time-keeper.json</code>"
@@ -834,6 +962,10 @@
  "946abb5c5eaf": {
   "en": "from the map file",
   "t": "来自地图文件"
+ },
+ "94b97eb5ff6b": {
+  "en": "The seasons of the world map",
+  "t": "世界地图的季节"
  },
  "9534e96f5531": {
   "en": "A chapter changes in the same pull request as the thing it describes, so the two stay in step. We worked this reason out ourselves.",
@@ -858,6 +990,10 @@
  "9694acc4be40": {
   "en": "Was it public on the old blog, or does it have a Website Description?",
   "t": "它在旧博客上公开过吗，或者有 Website Description 吗？"
+ },
+ "9746aa24648d": {
+  "en": "On a page with a map, the sign shows the map's day instead of today's. The Interactive World Map shows today's date in 1039 A.G., and the map in The Writers' Room shows the day on its slider, in the same year.",
+  "t": "在有地图的页面上，牌子显示地图的日子，而不是今天。互动世界地图显示 1039 A.G. 的今日日期，作家室里的地图显示滑块上的日子，也是同一年。"
  },
  "98731459b7f2": {
   "en": "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, what every pull request runs",
@@ -927,6 +1063,14 @@
   "en": "Purpose",
   "t": "目的"
  },
+ "a15601937f24": {
+  "en": "Summer is the official map itself, so it has no picture here. A day in the year says which season it is, which one comes next and how far the turn is. During a turn every tree has a number, and changes when its own moment comes, while the ground changes slowly from one patch to the next.",
+  "t": "夏天就是正式地图本身，所以这里没有它的图片。一年中的某一天会说明现在是哪个季节、接下来是哪个季节、换季进行到了哪里。换季时每棵树都有一个编号，轮到自己的时刻才变，地面则从一片到另一片慢慢变化。"
+ },
+ "a1613053eecd": {
+  "en": "gives every layer its zones' borders and publishes the data",
+  "t": "让每个图层用上所属分区的边界，并发布数据"
+ },
  "a2c10e36c9ec": {
   "en": "name, place, guild, who holds it, Soul Energy",
   "t": "名字、地点、公会、持有者、灵魂能量"
@@ -975,6 +1119,10 @@
   "en": "The Gregorian Calendar Comparison sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
   "t": "<code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code> 的 Gregorian Calendar Comparison 工作表"
  },
+ "ace882796399": {
+  "en": "both of them joined: every stretch, and who can go along it",
+  "t": "把两者合在一起：每一段路，以及谁能走"
+ },
  "adac69379a62": {
   "en": "Code",
   "t": "代码"
@@ -990,6 +1138,14 @@
  "afcedcc90572": {
   "en": "No art source files",
   "t": "不收美术源文件"
+ },
+ "b00f43f007b3": {
+  "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
+  "t": "Sinoi the Fisherman 和 Vraki West March 战役的旅行数字都取自 /data/travel.json，所以有不一致时先在世界观和 Vraki Atlas 里修正，再移植过去。只有游戏才有的旅行规则留在游戏里。"
+ },
+ "b37143e55e27": {
+  "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. This website shows them only on the Interactive World Map, and says there that they are drafts.",
+  "t": "布局在作者批准之前都是草稿，每个文件都注明了自己是哪一种。游戏也会显示草稿。本网站只在互动世界地图上显示它们，并在那里说明是草稿。"
  },
  "b432e84d7b74": {
   "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
@@ -1067,6 +1223,10 @@
   "en": "The truths, not a finished game",
   "t": "给出事实，而不是做好的游戏"
  },
+ "bcf4e3fb3ce2": {
+  "en": "Vraki Atlas holds the data, and this repository holds the novels and the lore in words. So the map file and the travel rules are changed there, and a copy arrives here once a day. The build publishes the map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
+  "t": "Vraki Atlas 保存数据，本仓库保存小说和用文字写成的世界观。所以地图文件和旅行规则在那边修改，副本每天送来一次。构建过程把地图和同样的数据发布在 /data/ 下，游戏和战役从那里读取，所以一条路只需在一个地方修改，就会同时在所有地方生效。道路的圆圈数由作者裁定。"
+ },
  "bd86c88128aa": {
   "en": "Building and publishing",
   "t": "构建与发布"
@@ -1143,6 +1303,10 @@
   "en": "Banner",
   "t": "横幅"
  },
+ "c8bf11da230e": {
+  "en": "Snow is kept apart",
+  "t": "雪单独处理"
+ },
  "c8c01815f1a1": {
   "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
   "t": "右下角的怀表跟随你自己的时钟，所以它会用半 timehunk 告诉你一天中的时间。它只读取时钟，别的什么都不读：什么都不保存，什么都不发送。名称、时刻和颜色来自作者的世界历法电子表格；怀表是他画的图，只点亮当前的半 timehunk。"
@@ -1154,6 +1318,10 @@
  "c9698906ef77": {
   "en": "Quick check",
   "t": "快速检查"
+ },
+ "cb9b1870a98c": {
+  "en": "One script",
+  "t": "一个脚本"
  },
  "cca34081e1c5": {
   "en": "several times a day, and keeps one pull request open",
@@ -1183,6 +1351,10 @@
   "en": "The same page",
   "t": "同一个页面"
  },
+ "d1ae4609d49c": {
+  "en": "The seasons",
+  "t": "各个季节"
+ },
  "d1f54ba162f5": {
   "en": "On its day",
   "t": "放在对应的日子上"
@@ -1203,6 +1375,10 @@
   "en": "<code translate=\"no\">content/tech-specs.json</code>, built into this page by <code translate=\"no\">tools/tech_specs.py</code>",
   "t": "<code translate=\"no\">content/tech-specs.json</code>，由 <code translate=\"no\">tools/tech_specs.py</code> 构建成本页"
  },
+ "d3faad395a77": {
+  "en": "The author ruled that it only snows when the weather brings it. Whoever shows the map says how much snow there is.",
+  "t": "作者裁定，只有天气带来雪时才会下雪。由显示地图的一方说明有多少雪。"
+ },
  "d4231bb27ecd": {
   "en": "The Interactive World Map",
   "t": "互动世界地图"
@@ -1219,13 +1395,25 @@
   "en": "draws the layers and works out the Hash bands",
   "t": "绘制图层并计算哈什带"
  },
+ "d638aeec2676": {
+  "en": "a season laid over the map that is already there",
+  "t": "把一个季节铺在已有的地图上"
+ },
  "d67b2857ae70": {
   "en": "Which view you chose, in this browser only",
   "t": "你选了哪个视图，只保存在这个浏览器里"
  },
+ "d730ba72e23d": {
+  "en": "<code translate=\"no\">tools/build.py</code>, in Python, reads the originals and works out what each page shows. <a href=\"https://astro.build\">Astro</a>, in <code translate=\"no\">src/</code>, draws the pages",
+  "t": "<code translate=\"no\">tools/build.py</code>（Python）读取原稿，算出每个页面显示什么。<code translate=\"no\">src/</code> 里的 <a href=\"https://astro.build\">Astro</a> 负责绘制页面"
+ },
  "d783b5281af7": {
   "en": "the build runs on every change",
   "t": "每次改动都会运行构建"
+ },
+ "d83f1673ae54": {
+  "en": "<code translate=\"no\">content/seasons/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/seasons/</code>，一份没有人在这里编辑的副本"
  },
  "d90cccc3496b": {
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
@@ -1266,6 +1454,10 @@
  "dda11dba8acf": {
   "en": "No Shared Boat to Aldemeri or Cruro",
   "t": "没有去阿尔德梅里或克鲁罗的共享船"
+ },
+ "ddd6aeff6986": {
+  "en": "ready for Godot, or as data",
+  "t": "可以直接用于 Godot，也可以作为数据"
  },
  "de46e9a3f08b": {
   "en": "One tag on another site",
@@ -1315,6 +1507,10 @@
   "en": "<code translate=\"no\">\"time_keeper\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">content/site.json</code> 里的 <code translate=\"no\">\"time_keeper\"</code>"
  },
+ "e50eb8c1c07e": {
+  "en": "The pictures and the steps",
+  "t": "图片和步骤"
+ },
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "数据"
@@ -1338,6 +1534,10 @@
  "e952a5d61d3f": {
   "en": "PNG, JPG, WebP, SVG, or a PDF to print",
   "t": "PNG、JPG、WebP、SVG，或用于打印的 PDF"
+ },
+ "eb1962e0bdce": {
+  "en": "One list of paths for travellers and Wingas",
+  "t": "旅人和温加共用一份路径清单"
  },
  "ec3c585aef13": {
   "en": "The White Papers",
@@ -1363,9 +1563,17 @@
   "en": "places on the map",
   "t": "个地图上的地点"
  },
+ "ee4525810508": {
+  "en": "The paths",
+  "t": "路径"
+ },
  "ef0410d3a8f3": {
   "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
   "t": "本站只在你的浏览器里保存少量选择，以及你打开过的页面的副本以便离线使用，除此之外什么都不保存。托管本站的 GitHub 在向你发送页面时会看到你的 IP 地址。小部件只读取你设备的时钟或日期，不保存任何东西。本站保存的每个键都在<a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">隐私政策</a>中列出，如果有一个没列出，构建就会停止。"
+ },
+ "efc06c5e56ce": {
+  "en": "The planner above the Interactive World Map is Vraki Atlas's, and comes with the map. It works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed.",
+  "t": "互动世界地图上方的规划器来自 Vraki Atlas，随地图一起送来。它能算出从任何地方到任何地方的旅程：天数和花费，每笔渡口费用单独列一行。规则是一个文件里的数字，世界观用文字写明同样的规则。作者尚未裁定的数字标为“提案”。"
  },
  "effaa5d43f1c": {
   "en": "The Story Chronology workbook, the Characters' birthdays, the docs named in <code translate=\"no\">\"calendar\"</code> in <code translate=\"no\">content/site.json</code>, and the novels",
@@ -1423,6 +1631,10 @@
   "en": "From today's date to the castle's mood",
   "t": "从今天的日期到城堡的心情"
  },
+ "f74f48478420": {
+  "en": "<code translate=\"no\">content/travel.json</code>, a copy of Vraki Atlas's, stated in the World Lore's Economy › Travel",
+  "t": "<code translate=\"no\">content/travel.json</code>，Vraki Atlas 那份的副本，写明于世界观的经济 › 旅行"
+ },
  "f9eaf74682f9": {
   "en": "<code translate=\"no\">/data/search.json</code>, read by <code translate=\"no\">site/js/app.js</code> in your browser",
   "t": "<code translate=\"no\">/data/search.json</code>，由 <code translate=\"no\">site/js/app.js</code> 在你的浏览器里读取"
@@ -1443,6 +1655,10 @@
   "en": "its days and its cost, drawn on the map",
   "t": "它的天数和花费，画在地图上"
  },
+ "fc8b09c67301": {
+  "en": "On a web page, a canvas shows only what is different from summer and lies over the map. The map under it keeps its full size, and a day in summer needs no picture at all.",
+  "t": "在网页上，一块画布只显示与夏天不同的部分，铺在地图上面。下面的地图保持完整尺寸，夏天的日子则根本不需要图片。"
+ },
  "fcf58c67deef": {
   "en": "GitHub Pages, with no database and no code running on a server",
   "t": "GitHub Pages，没有数据库，服务器上也不运行任何代码"
@@ -1462,6 +1678,10 @@
  "fe028e5e35ba": {
   "en": "The city views",
   "t": "城市俯视图"
+ },
+ "fe4955ec6b81": {
+  "en": "A game",
+  "t": "游戏"
  },
  "ff80d55f8c0c": {
   "en": "Full build",

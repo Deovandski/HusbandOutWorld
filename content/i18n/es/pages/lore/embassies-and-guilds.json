@@ -23,6 +23,10 @@
   "en": "Administration, and the library, documentation and contract room",
   "t": "Administración, y la sala de biblioteca, documentación y contratos"
  },
+ "0d25d89e5603": {
+  "en": "Some ways are the Wingas' own: they fly straight between Old Fuhrair and the road from Forway to Flatland, Broken Tip and Flatland, not up the mountain road, and over land between Triangle and Otherside, resting at Sandwich. Letters to Tastyleaf fly from Wingarest by the Great Cluster and the Half-Cruro Guest Hut in Cruro. Tribe #9, which has a close connection with the Half-Cruro guild, maintains the rest stop there. Between Otherside and Endlessfog they fly by Foggy Point's lighthouse. From Forway to Tolerideme and Waterfall they fly straight over the lake by Tofame, then by Totame or Topame, and not by the road past Bahyum. One way is for the castle's mood alone: from Bahyum's village straight to Tolerideme, so that its embassy and the kingdom can prepare for it. One Way Camp in Hifuna is the one place without an embassy that gets Winga mail: it's a special outpost of Forway, and its Wingas fly to and from Wingarest.",
+  "t": "Algunas rutas son propias de las Wingas: vuelan en línea recta entre Old Fuhrair y el camino de Forway a Flatland, entre Broken Tip y Flatland, sin subir por el camino de montaña, y sobre tierra entre Triangle y Otherside, descansando en Sandwich. Las cartas a Tastyleaf vuelan desde Wingarest pasando por The Great Cluster y la Cabaña de Huéspedes Half-Cruro, en Cruro. La tribu n.º 9, que tiene una relación estrecha con el gremio Half-Cruro, mantiene la parada de descanso de allí. Entre Otherside y Endlessfog vuelan junto al faro de Foggy Point. De Forway a Tolerideme y Waterfall vuelan en línea recta sobre el lago junto a Tofame, y luego por Totame o Topame, y no por el camino que pasa por Bahyum. Hay una ruta solo para el humor del castillo: de la aldea de Bahyum directa a Tolerideme, para que su embajada y el reino puedan prepararse. Campamento Sentido Único, en Hifuna, es el único lugar sin embajada que recibe correo por Winga: es un puesto avanzado especial de Forway, y sus Wingas van y vienen de Wingarest."
+ },
  "0d4fb3c30205": {
   "en": "Any adventurer can be revived at any embassy if they choose. When taking a quest, they accept a deadline, after which a search party is sent to recover their body and try to finish the quest for them. If the body is found, they're revived, and Forway takes 50% of their profit on every other quest until the debt is repaid. If they die again before repaying it, they're forced to become Forway guards; if they flee, they become wanted criminals. Some people consider this effectively slavery.",
   "t": "Cualquier aventurero puede ser reanimado en cualquier embajada si así lo elige. Al aceptar una misión, aceptan un plazo, tras el cual se envía una partida de búsqueda para recuperar su cuerpo e intentar terminar la misión por ellos. Si se encuentra el cuerpo, se les reanima, y Forway se queda con el 50 % de sus beneficios en todas las demás misiones hasta que se salde la deuda. Si vuelven a morir antes de saldarla, se les obliga a hacerse guardias de Forway; si huyen, pasan a ser criminales buscados. Hay quien considera esto esclavitud en la práctica."
@@ -287,6 +291,10 @@
   "en": "<strong>Storage:</strong> kingdom-wide. Whatever you deposit at one embassy can be picked up at any other. Don't expect quick turnaround, since costs are kept down by moving things whenever cargo space is available, but it's for sure the most secure way to store your stuff.",
   "t": "<strong>Almacenaje:</strong> en todo el reino. Lo que depositas en una embajada puede recogerse en cualquier otra. No esperes rapidez, ya que los costes se mantienen bajos moviendo las cosas cuando hay espacio de carga disponible, pero desde luego es la forma más segura de guardar tus cosas."
  },
+ "9f826673401a": {
+  "en": "Every embassy sends its Wingas once a day, at Sunnulow; a letter handed in later leaves the next day. They follow the main roads and stay off the open ocean and the open desert, where the Sunpathing Towers guide them. Each storm or snowfall on the way costs a letter a day.",
+  "t": "Cada embajada envía sus Wingas una vez al día, en el Sunnulow; una carta entregada más tarde sale al día siguiente. Siguen los caminos principales y evitan el océano abierto y el desierto abierto, donde las guían las Torres Sunpathing. Cada tormenta o nevada en el camino le cuesta un día a la carta."
+ },
  "a56f23520c31": {
   "en": "To verify a contract, place the person's badge on the signature field: if the blood signature matches, the badge base (where the thumb goes) lights up.",
   "t": "Para verificar un contrato, se coloca la insignia de la persona sobre el campo de la firma: si la firma de sangre coincide, la base de la insignia (donde va el pulgar) se ilumina."
@@ -382,6 +390,10 @@
  "d5770ca38523": {
   "en": "Embassy Captains",
   "t": "Capitanes de embajada"
+ },
+ "d69e13d1e883": {
+  "en": "Letters keep on flying at night: at the rest stops along the way, people take them from the Winga that lands and send them on with another. One Winga carries several letters in the small pouch on its back; how many varies with what is written and what else is in there.",
+  "t": "Las cartas siguen volando de noche: en las paradas de descanso del camino, la gente las recoge de la Winga que aterriza y las manda con otra. Una Winga lleva varias cartas en la bolsita de su espalda; cuántas depende de lo que haya escrito y de qué más haya dentro."
  },
  "d9b726b69285": {
   "en": "Public text: badges-embassies.md",

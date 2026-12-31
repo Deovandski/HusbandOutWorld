@@ -39,6 +39,10 @@
   "en": "A pull request",
   "t": "풀 리퀘스트"
  },
+ "04fde159da24": {
+  "en": "<code translate=\"no\">/data/seasons/</code>: <code translate=\"no\">index.json</code> (what there is), the map in spring, fall, winter and snow, the order in which the trees turn, the days of every turn, worked examples, and the same steps for Godot",
+  "t": "<code translate=\"no\">/data/seasons/</code>: <code translate=\"no\">index.json</code>(무엇이 있는지), 봄·가을·겨울·눈 덮인 지도, 나무가 물드는 순서, 계절이 바뀌는 날들, 계산해 둔 예시, 그리고 Godot용으로 만든 같은 단계"
+ },
  "0553f187bd07": {
   "en": "Your layers (which are on, their order and how see-through), in this browser only",
   "t": "내 레이어(어떤 것이 켜져 있는지, 순서, 투명도), 이 브라우저에만"
@@ -59,9 +63,17 @@
   "en": "Technical specification",
   "t": "기술 명세서"
  },
+ "0a65619aa48c": {
+  "en": "The same steps everywhere",
+  "t": "어디서나 같은 단계"
+ },
  "0ab1dd8aab17": {
   "en": "The Vraki date",
   "t": "브라키 날짜"
+ },
+ "0ad87f6a976c": {
+  "en": "AI was used to change the map's own layers",
+  "t": "지도 자체의 레이어를 바꾸는 데 AI를 썼다"
  },
  "0b4fc2f97783": {
   "en": "Stats for nerds and the 404 page",
@@ -147,6 +159,10 @@
   "en": "draws the layers and gives every one its zones' borders",
   "t": "레이어를 그리고 각 레이어에 해당 구역의 경계를 줍니다"
  },
+ "1969d7ff0043": {
+  "en": "drawn by Mitsukiven and Feiourm, in summer",
+  "t": "Mitsukiven과 Feiourm이 그린 여름의 지도"
+ },
  "19b6251f5125": {
   "en": "Nothing translated twice",
   "t": "두 번 번역하지 않음"
@@ -183,6 +199,10 @@
   "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
   "t": "늘 그대로가 아닌 장소도 있습니다. 바흄 성의 방은 매일 바뀝니다. 어떤 지도로도 보여 줄 수 없기에, 팩트 시트에는 그 장소에 대해 무엇이 사실인지, 모든 버전이 지키는 제한, 그리고 각 게임이 스스로 정하는 것이 적혀 있습니다. 게임은 자기만의 버전을 만들고, 그것을 제한에 맞춰 확인할 수 있습니다."
  },
+ "2121c3a3cdca": {
+  "en": "The Time Keeper and Today's Bahyum-meter are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget. The world map and its trip planner come from Vraki Atlas, for this website and every other one.",
+  "t": "시계와 오늘의 바흄 미터는 각각 모든 언어로, 꾸밈없는 예시 페이지와 함께 /data/ 아래에 게시됩니다. 다른 사이트는 스크립트와 스타일을 불러오고 태그 하나만 쓰면 같은 장치를 얻습니다. 세계 지도와 여행 플래너는 이 웹사이트에서든 다른 어느 웹사이트에서든 Vraki Atlas에서 옵니다."
+ },
  "21ab1078bcc3": {
   "en": "Letters as shapes",
   "t": "모양으로 그린 글자"
@@ -194,6 +214,10 @@
  "234507bf3463": {
   "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, regions, factions and danger), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
   "t": "<code translate=\"no\">content/world-map.json</code>(장소, 길의 서클, 경로, 이름표, 지역, 세력, 위험), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"
+ },
+ "25f0109df610": {
+  "en": "Deovandski's ruling of December 31, 2026: \"Bahyum meter should be matching the time of the map if there is one otherwise map to the \"real\" current time.\"",
+  "t": "2026년 12월 31일 Deovandski의 결정: “지도가 있으면 바흄 미터는 지도의 시간과 맞아야 하고, 없으면 ‘진짜’ 현재 시간에 맞춘다.”"
  },
  "264c21d963aa": {
   "en": "Names by sound",
@@ -263,6 +287,10 @@
   "en": "From and to",
   "t": "출발지와 도착지"
  },
+ "31f252f9eed4": {
+  "en": "The districts of a kingdom arrive the same way. One whose name the author hasn't given or approved stays in Vraki Atlas and isn't shown here.",
+  "t": "왕국의 구역도 같은 방식으로 옵니다. 작가가 아직 이름을 주거나 승인하지 않은 구역은 Vraki Atlas에 남고 여기에는 나오지 않습니다."
+ },
  "320110ca7070": {
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "두 곳 이상에 나오는 것은 모두 하나의 원천에서 오며, 두 번 붙여 넣는 일은 없습니다. 소설, 세계관, 용어집, 검색, 마크다운 사본, 번역이 모두 같은 파일로 만들어집니다."
@@ -287,6 +315,18 @@
   "en": "Research for a tool or a game",
   "t": "도구나 게임을 위한 조사"
  },
+ "3804e75b39e9": {
+  "en": "A page with a clock of its own, such as Vraki Atlas's map, gives its time to the Time Keeper and its day to the Bahyum-meter, and they show that moment instead of the reader's.",
+  "t": "Vraki Atlas의 지도처럼 자기 시계가 있는 페이지는 시계에는 시각을, 바흄 미터에는 날을 넘겨주고, 둘은 읽는 사람의 지금이 아니라 그 순간을 보여 줍니다."
+ },
+ "380ed25c8d88": {
+  "en": "Every stretch between two road circles says who can go along it, and which ground it crosses. The attributes are on a stretch and not on a whole road, because roads share circles. Danger isn't written on it, because the bandits change with the years: it comes from the ground.",
+  "t": "길의 서클 두 개 사이의 구간마다 누가 지날 수 있는지, 어떤 땅을 지나는지가 적혀 있습니다. 속성을 길 전체가 아니라 구간에 두는 것은 길들이 서클을 함께 쓰기 때문입니다. 위험은 적혀 있지 않습니다. 도적은 해마다 바뀌므로 위험은 땅에서 가져옵니다."
+ },
+ "389c32679a44": {
+  "en": "The original world map",
+  "t": "원래의 세계 지도"
+ },
  "38c6bedb5bd6": {
   "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
   "t": "서체 자체의 윤곽선을 그리기 때문에, 그 글꼴이 없는 컴퓨터에서도 저장한 신분패가 제대로 보입니다."
@@ -302,6 +342,10 @@
  "3960ec4ca5fb": {
   "en": "Host",
   "t": "호스팅"
+ },
+ "39ac1462fd7c": {
+  "en": "The same tools as the other websites",
+  "t": "다른 웹사이트와 같은 도구"
  },
  "3a5ca649b7ee": {
   "en": "Merged to main",
@@ -379,6 +423,10 @@
   "en": "Scope",
   "t": "범위"
  },
+ "478633d43d93": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, in its <code translate=\"no\">seasons/</code> folder",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>의 <code translate=\"no\">seasons/</code> 폴더"
+ },
  "4892ede94550": {
   "en": "From the author's layout to the games",
   "t": "작가의 배치도에서 게임까지"
@@ -410,6 +458,14 @@
  "503827c24e7e": {
   "en": "Markdown copies",
   "t": "Markdown 사본"
+ },
+ "50418576aa40": {
+  "en": "The author wanted the map prepared for transitions by code, because that is easier than putting out a finished picture for every state.",
+  "t": "작가는 코드로 전환할 수 있게 지도를 준비하기를 원했습니다. 상태마다 완성된 그림을 내는 것보다 쉽기 때문입니다."
+ },
+ "512335d64ad0": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, in its <code translate=\"no\">world/</code> folder. The files here are copies nobody edits",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>의 <code translate=\"no\">world/</code> 폴더. 여기 있는 파일은 아무도 고치지 않는 사본입니다"
  },
  "514ddd7e1094": {
   "en": "Living document. When something a spec describes changes, its spec changes in the same pull request.",
@@ -471,6 +527,10 @@
   "en": "an hour and a half each",
   "t": "하나에 한 시간 반"
  },
+ "59cbda83daa3": {
+  "en": "Many states from a few pictures",
+  "t": "그림 몇 장으로 여러 상태를"
+ },
  "59f31d3d71d8": {
   "en": "It lingers",
   "t": "여운이 남음"
@@ -487,6 +547,10 @@
   "en": "Who reads it?",
   "t": "누가 읽나요?"
  },
+ "5ba3bf37df31": {
+  "en": "<code translate=\"no\">tools/requirements.txt</code> for Python, <code translate=\"no\">package.json</code> for Astro",
+  "t": "파이썬은 <code translate=\"no\">tools/requirements.txt</code>, Astro는 <code translate=\"no\">package.json</code>"
+ },
  "5bd62ca89c7b": {
   "en": "From a name to a file",
   "t": "이름에서 파일까지"
@@ -502,6 +566,10 @@
  "5d52bb5c6495": {
   "en": "Kept in",
   "t": "보관하는 곳"
+ },
+ "5dc9836ab0d5": {
+  "en": "Your layers (which are on, and what they show), in this browser only",
+  "t": "내 레이어(어떤 것이 켜져 있는지, 무엇을 보여 주는지), 이 브라우저에만"
  },
  "5de05562171e": {
   "en": "on the page, and again in the size you save",
@@ -563,9 +631,25 @@
   "en": "installs once the page has loaded and the browser is idle",
   "t": "페이지를 다 불러오고 브라우저가 한가해지면 설치됩니다"
  },
+ "6606cdf48f9a": {
+  "en": "A website",
+  "t": "웹사이트"
+ },
+ "6613a3e7064a": {
+  "en": "Vraki Atlas makes the seasons",
+  "t": "Vraki Atlas가 계절을 만든다"
+ },
+ "664528866f53": {
+  "en": "A road ends at a gate of the city, and a boat at a dock, where the city's own streets begin. The gates are drawn in Vraki Atlas and arrive with the city views. Villages that no main road reaches have a small road: it has a length but no circles, so it costs no days.",
+  "t": "길은 도시의 성문에서, 배는 부두에서 끝나고, 거기서 도시의 거리가 시작됩니다. 성문은 Vraki Atlas에서 그리고 도시 전경과 함께 옵니다. 큰길이 닿지 않는 마을에는 작은 길이 있습니다. 길이는 있지만 서클이 없어서 일수가 들지 않습니다."
+ },
  "66b30a16d3e8": {
   "en": "One build, three kinds of reader",
   "t": "빌드는 하나, 독자는 세 부류"
+ },
+ "66d03ce27e4e": {
+  "en": "Shown on",
+  "t": "보여 주는 곳"
  },
  "66d55b75e16f": {
   "en": "behind the spoiler switch",
@@ -587,6 +671,10 @@
   "en": "Ease into the next week",
   "t": "다음 주로 서서히 넘어감"
  },
+ "680afdeeb9ab": {
+  "en": "<code translate=\"no\">tools/travel.py</code>, <code translate=\"no\">tools/paths.py</code>, <code translate=\"no\">tools/winga_mail.py</code>, and Vraki Atlas's <code translate=\"no\">vraki-travel.js</code> in <code translate=\"no\">content/shared-map/</code>",
+  "t": "<code translate=\"no\">tools/travel.py</code>, <code translate=\"no\">tools/paths.py</code>, <code translate=\"no\">tools/winga_mail.py</code>, 그리고 <code translate=\"no\">content/shared-map/</code>에 있는 Vraki Atlas의 <code translate=\"no\">vraki-travel.js</code>"
+ },
  "688e5e62d78f": {
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "규칙이 지도 파일에 없는 길이나 장소를 말하면 빌드가 멈춥니다."
@@ -606,6 +694,10 @@
  "6ab6a70a97bb": {
   "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. The build works out the days and the nearest embassies and publishes them, so a game only looks them up.",
   "t": "윙가는 하루에 길의 서클 두 개를 날아가므로, 편지는 여행자의 절반만큼의 날이 걸립니다. 윙가는 대사관 사이만 날아다니고, 그 밖의 곳으로 가는 편지는 가장 가까운 대사관에서 기다립니다. 빌드가 날수와 가장 가까운 대사관을 계산해 공개하므로, 게임은 찾아보기만 하면 됩니다."
+ },
+ "6ae927e81b63": {
+  "en": "Who shows them?",
+  "t": "누가 보여 주나?"
  },
  "6b4b8dcb8809": {
   "en": "The views, for adventures at the table",
@@ -635,6 +727,14 @@
   "en": "Which band?",
   "t": "몇 단계?"
  },
+ "6fd933e14f6c": {
+  "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. It follows the roads and the coast, never the open ocean, and the desert only by the Sunpathing Towers. A few ways are the Wingas' own, straight through the air. The build works out the days, the ways and the nearest embassies and publishes them, so a game only looks them up. Each storm or snowfall on the way costs a letter one more day. Those come and go with the date, so a game adds them itself, from the weather that Vraki Atlas works out of the date.",
+  "t": "윙가는 하루에 길의 서클 두 개를 날아가므로, 편지는 여행자의 절반만큼의 날이 걸립니다. 윙가는 대사관 사이만 날아다니고, 그 밖의 곳으로 가는 편지는 가장 가까운 대사관에서 기다립니다. 길과 해안을 따라가고, 먼바다는 절대 건너지 않으며, 사막은 선패싱 탑을 따라서만 지납니다. 몇몇은 하늘을 똑바로 가로지르는, 윙가들만의 길입니다. 빌드가 날수와 경로와 가장 가까운 대사관을 계산해 공개하므로, 게임은 찾아보기만 하면 됩니다. 도중에 폭풍이나 눈을 한 번 만날 때마다 편지는 하루씩 더 걸립니다. 폭풍과 눈은 날짜에 따라 오고 가므로, Vraki Atlas가 날짜로 계산하는 날씨를 보고 게임이 직접 더합니다."
+ },
+ "710491788d7d": {
+  "en": "The world map by Mitsukiven and Feiourm, never edited: the layers are drawn over it",
+  "t": "Mitsukiven과 Feiourm의 세계 지도, 절대 편집하지 않음: 레이어는 그 위에 그립니다"
+ },
  "71460879d316": {
   "en": "From a change to the live site",
   "t": "변경에서 게시된 사이트까지"
@@ -658,6 +758,10 @@
  "76addf270af6": {
   "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
   "t": "모든 페이지의 주소에 <code translate=\"no\">index.md</code>. 번역된 페이지의 사본은 <code translate=\"no\">tools/mdtwin.py</code>이(가) 만듭니다"
+ },
+ "796e9668f1d0": {
+  "en": "once a day, and keeps one pull request open",
+  "t": "하루에 한 번, 풀 리퀘스트는 하나만 열어 둔다"
  },
  "797948712ef8": {
   "en": "<a href=\"/badge-maker/\">Badge Maker</a>, and a FastTab on the <a href=\"/playground/\">Playground</a>",
@@ -715,6 +819,10 @@
   "en": "No",
   "t": "아니요"
  },
+ "817e1f0dc3c8": {
+  "en": "The map's day first",
+  "t": "지도의 날이 먼저"
+ },
  "82a914d7c9d4": {
   "en": "City views for the games",
   "t": "게임용 도시 전경"
@@ -759,6 +867,10 @@
   "en": "a static website",
   "t": "정적 웹사이트"
  },
+ "8742533105bb": {
+  "en": "The map itself, with its layers and its trip planner, is Vraki Atlas's, without the editor. The Atlas's build makes it into files, and a copy arrives here. This page only says which layers are on, where each thing leads in the World Lore, and every word and name in the reader's language. Under the map, everything on it is listed as cards to read, so the page says the same without JavaScript. Sanbi's card also shows the city from above, with Vraki Atlas's picture of it, marked as a draft. The pictures of the other towns are a layer of the map, off to begin with and marked as drafts too.",
+  "t": "지도 자체는 레이어와 여행 플래너까지 모두 Vraki Atlas의 것이고, 편집기만 빠져 있습니다. Atlas의 빌드가 지도를 파일로 만들고 그 사본이 여기로 옵니다. 이 페이지가 정하는 것은 어떤 레이어가 켜져 있는지, 각각이 세계관의 어디로 이어지는지, 그리고 읽는 사람의 언어로 된 모든 말과 이름뿐입니다. 지도 아래에는 지도에 있는 것이 모두 읽을 수 있는 카드로 나와 있어서, JavaScript 없이도 페이지 내용은 같습니다. 산비의 카드에는 위에서 내려다본 도시를 그린 Vraki Atlas의 그림도 초안이라는 표시와 함께 나옵니다. 다른 마을과 도시의 그림은 지도의 레이어 하나이고, 처음에는 꺼져 있으며 역시 초안이라고 표시되어 있습니다."
+ },
  "8753ff4bd858": {
   "en": "A new or changed piece shows in English on the translated pages until the next batch, so a change to the English is never held back.",
   "t": "새로 생기거나 바뀐 조각은 다음 묶음까지 번역된 페이지에서 영어로 보이므로, 영어의 변경은 절대 미뤄지지 않습니다."
@@ -775,9 +887,17 @@
   "en": "Pull request",
   "t": "풀 리퀘스트"
  },
+ "88cdff4daa34": {
+  "en": "Every version is tried on the same worked examples, so a day looks the same in each game. We worked this reason out ourselves.",
+  "t": "모든 버전을 같은 계산 예시로 시험하므로, 같은 날은 어느 게임에서나 똑같아 보입니다. 이 이유는 저희가 짐작한 것입니다."
+ },
  "89d911e4dc1e": {
   "en": "Every page",
   "t": "모든 페이지"
+ },
+ "8a6a9014b81d": {
+  "en": "Astro draws the pages of Vraki Atlas, The Lenders of Vraki and the Vraki West March campaign too. The author asked for it, so that the websites can share the same parts. The Python stayed because it already reads his documents and spreadsheets; we worked that last reason out ourselves.",
+  "t": "Vraki Atlas, The Lenders of Vraki, 브라키 웨스트 마치 캠페인의 페이지도 Astro가 그립니다. 웹사이트끼리 같은 부품을 함께 쓸 수 있도록 작가가 요청한 일입니다. 파이썬은 이미 작가의 문서와 스프레드시트를 읽고 있어서 남겨 두었습니다. 이 마지막 이유는 저희가 짐작한 것입니다."
  },
  "8a76e7e6970d": {
   "en": "Any game, in any engine",
@@ -819,6 +939,10 @@
   "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
   "t": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, 작가의 전체 메모"
  },
+ "92e56a2b9cf1": {
+  "en": "From one painting to every day of the year",
+  "t": "그림 한 장에서 한 해의 모든 날로"
+ },
  "92f49b374bb0": {
   "en": "<code translate=\"no\">/data/castle-mood.html</code> (and one in each language), <code translate=\"no\">/data/castle-mood.json</code> with worked examples",
   "t": "<code translate=\"no\">/data/castle-mood.html</code>(언어마다 하나씩), 계산 예시가 든 <code translate=\"no\">/data/castle-mood.json</code>"
@@ -827,6 +951,10 @@
   "en": "Pictures",
   "t": "그림"
  },
+ "938d99e46d80": {
+  "en": "<a href=\"/writers-room/#seasons\">The Writers' Room</a>, with the story of how they were made",
+  "t": "<a href=\"/writers-room/#seasons\">작가의 방</a>, 어떻게 만들었는지에 대한 이야기와 함께"
+ },
  "939b4cea1167": {
   "en": "<code translate=\"no\">/data/time-keeper.html</code> (and one in each language), <code translate=\"no\">/data/time-keeper.json</code>",
   "t": "<code translate=\"no\">/data/time-keeper.html</code>(언어마다 하나씩), <code translate=\"no\">/data/time-keeper.json</code>"
@@ -834,6 +962,10 @@
  "946abb5c5eaf": {
   "en": "from the map file",
   "t": "지도 파일에서"
+ },
+ "94b97eb5ff6b": {
+  "en": "The seasons of the world map",
+  "t": "세계 지도의 계절"
  },
  "9534e96f5531": {
   "en": "A chapter changes in the same pull request as the thing it describes, so the two stay in step. We worked this reason out ourselves.",
@@ -858,6 +990,10 @@
  "9694acc4be40": {
   "en": "Was it public on the old blog, or does it have a Website Description?",
   "t": "옛 블로그에 공개됐었나요, 아니면 Website Description이 있나요?"
+ },
+ "9746aa24648d": {
+  "en": "On a page with a map, the sign shows the map's day instead of today's. The Interactive World Map shows today's date in 1039 A.G., and the map in The Writers' Room shows the day on its slider, in the same year.",
+  "t": "지도가 있는 페이지에서는 표지판이 오늘이 아니라 지도의 날을 보여 줍니다. 인터랙티브 세계 지도는 1039 A.G.의 오늘 날짜를, 작가의 방의 지도는 같은 해의 슬라이더에 맞춘 날을 보여 줍니다."
  },
  "98731459b7f2": {
   "en": "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, what every pull request runs",
@@ -927,6 +1063,14 @@
   "en": "Purpose",
   "t": "목적"
  },
+ "a15601937f24": {
+  "en": "Summer is the official map itself, so it has no picture here. A day in the year says which season it is, which one comes next and how far the turn is. During a turn every tree has a number, and changes when its own moment comes, while the ground changes slowly from one patch to the next.",
+  "t": "여름은 공식 지도 그 자체라서 여기에는 그림이 없습니다. 한 해의 어느 날이 지금 어떤 계절인지, 다음은 무엇인지, 얼마나 바뀌었는지를 알려 줍니다. 계절이 바뀌는 동안 나무마다 번호가 있어 자기 차례가 오면 변하고, 땅은 한 군데씩 천천히 변합니다."
+ },
+ "a1613053eecd": {
+  "en": "gives every layer its zones' borders and publishes the data",
+  "t": "각 레이어에 해당 구역의 경계를 주고 데이터를 공개합니다"
+ },
  "a2c10e36c9ec": {
   "en": "name, place, guild, who holds it, Soul Energy",
   "t": "이름, 장소, 길드, 신분패의 주인, 영혼 에너지"
@@ -975,6 +1119,10 @@
   "en": "The Gregorian Calendar Comparison sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
   "t": "<code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>의 Gregorian Calendar Comparison 시트"
  },
+ "ace882796399": {
+  "en": "both of them joined: every stretch, and who can go along it",
+  "t": "둘을 합친 것: 모든 구간과, 누가 그 길로 갈 수 있는지"
+ },
  "adac69379a62": {
   "en": "Code",
   "t": "코드"
@@ -990,6 +1138,14 @@
  "afcedcc90572": {
   "en": "No art source files",
   "t": "그림 원본 작업 파일은 없다"
+ },
+ "b00f43f007b3": {
+  "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
+  "t": "Sinoi the Fisherman과 브라키 웨스트 마치 캠페인은 여행 숫자를 /data/travel.json에서 가져오므로, 어긋나는 것은 먼저 세계관과 Vraki Atlas에서 고친 다음 옮깁니다. 게임에만 있는 여행 요소는 게임에 남습니다."
+ },
+ "b37143e55e27": {
+  "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. This website shows them only on the Interactive World Map, and says there that they are drafts.",
+  "t": "배치도는 작가가 승인할 때까지 초안이며, 파일마다 어느 쪽인지 적혀 있습니다. 게임은 초안도 보여 줍니다. 이 웹사이트는 인터랙티브 세계 지도에서만 보여 주고, 거기에 초안이라고 적어 둡니다."
  },
  "b432e84d7b74": {
   "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
@@ -1067,6 +1223,10 @@
   "en": "The truths, not a finished game",
   "t": "완성된 게임이 아니라 사실"
  },
+ "bcf4e3fb3ce2": {
+  "en": "Vraki Atlas holds the data, and this repository holds the novels and the lore in words. So the map file and the travel rules are changed there, and a copy arrives here once a day. The build publishes the map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
+  "t": "데이터는 Vraki Atlas가 갖고 있고, 이 저장소는 소설과 글로 쓴 세계관을 갖고 있습니다. 그래서 지도 파일과 여행 규칙은 그쪽에서 바꾸고, 사본이 하루에 한 번 여기로 옵니다. 빌드가 지도와 같은 데이터를 /data/ 아래에 공개하고, 게임과 캠페인은 거기서 읽어 가므로, 길 하나가 한곳에서 바뀌면 모든 곳에서 한꺼번에 바뀝니다. 길의 서클 수는 작가가 정합니다."
+ },
  "bd86c88128aa": {
   "en": "Building and publishing",
   "t": "빌드와 게시"
@@ -1143,6 +1303,10 @@
   "en": "Banner",
   "t": "배너"
  },
+ "c8bf11da230e": {
+  "en": "Snow is kept apart",
+  "t": "눈은 따로 둔다"
+ },
  "c8c01815f1a1": {
   "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
   "t": "오른쪽 아래 구석의 회중시계는 여러분의 시계를 따라가며, 지금 하루 중 시간을 반 timehunk로 알려 줍니다. 시계만 읽을 뿐 다른 건 읽지 않으며, 아무것도 저장하거나 보내지 않습니다. 이름, 시간, 색은 작가의 세계 달력 스프레드시트에서 오고, 시계는 그의 그림에 지금의 반 timehunk만 불을 켠 것입니다."
@@ -1154,6 +1318,10 @@
  "c9698906ef77": {
   "en": "Quick check",
   "t": "빠른 확인"
+ },
+ "cb9b1870a98c": {
+  "en": "One script",
+  "t": "스크립트 하나"
  },
  "cca34081e1c5": {
   "en": "several times a day, and keeps one pull request open",
@@ -1183,6 +1351,10 @@
   "en": "The same page",
   "t": "같은 페이지"
  },
+ "d1ae4609d49c": {
+  "en": "The seasons",
+  "t": "계절"
+ },
  "d1f54ba162f5": {
   "en": "On its day",
   "t": "그날에"
@@ -1203,6 +1375,10 @@
   "en": "<code translate=\"no\">content/tech-specs.json</code>, built into this page by <code translate=\"no\">tools/tech_specs.py</code>",
   "t": "<code translate=\"no\">content/tech-specs.json</code>, <code translate=\"no\">tools/tech_specs.py</code>이(가) 이 페이지로 만듭니다"
  },
+ "d3faad395a77": {
+  "en": "The author ruled that it only snows when the weather brings it. Whoever shows the map says how much snow there is.",
+  "t": "눈은 날씨가 몰고 올 때만 내린다고 작가가 정했습니다. 눈이 얼마나 왔는지는 지도를 보여 주는 쪽이 말합니다."
+ },
  "d4231bb27ecd": {
   "en": "The Interactive World Map",
   "t": "인터랙티브 세계 지도"
@@ -1219,13 +1395,25 @@
   "en": "draws the layers and works out the Hash bands",
   "t": "레이어를 그리고 해시 띠를 계산합니다"
  },
+ "d638aeec2676": {
+  "en": "a season laid over the map that is already there",
+  "t": "이미 있는 지도 위에 계절을 덮는다"
+ },
  "d67b2857ae70": {
   "en": "Which view you chose, in this browser only",
   "t": "어떤 보기를 골랐는지, 이 브라우저에만"
  },
+ "d730ba72e23d": {
+  "en": "<code translate=\"no\">tools/build.py</code>, in Python, reads the originals and works out what each page shows. <a href=\"https://astro.build\">Astro</a>, in <code translate=\"no\">src/</code>, draws the pages",
+  "t": "<code translate=\"no\">tools/build.py</code>(파이썬)가 원본을 읽고 각 페이지에 무엇을 보여 줄지 정합니다. <code translate=\"no\">src/</code>의 <a href=\"https://astro.build\">Astro</a>가 페이지를 그립니다"
+ },
  "d783b5281af7": {
   "en": "the build runs on every change",
   "t": "변경이 있을 때마다 빌드가 돌아갑니다"
+ },
+ "d83f1673ae54": {
+  "en": "<code translate=\"no\">content/seasons/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/seasons/</code>, 여기서는 아무도 고치지 않는 사본"
  },
  "d90cccc3496b": {
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
@@ -1266,6 +1454,10 @@
  "dda11dba8acf": {
   "en": "No Shared Boat to Aldemeri or Cruro",
   "t": "알데메리와 크루로로 가는 합승 배는 없음"
+ },
+ "ddd6aeff6986": {
+  "en": "ready for Godot, or as data",
+  "t": "Godot용으로 준비된 것, 또는 데이터로"
  },
  "de46e9a3f08b": {
   "en": "One tag on another site",
@@ -1315,6 +1507,10 @@
   "en": "<code translate=\"no\">\"time_keeper\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">content/site.json</code>의 <code translate=\"no\">\"time_keeper\"</code>"
  },
+ "e50eb8c1c07e": {
+  "en": "The pictures and the steps",
+  "t": "그림과 단계"
+ },
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "데이터"
@@ -1338,6 +1534,10 @@
  "e952a5d61d3f": {
   "en": "PNG, JPG, WebP, SVG, or a PDF to print",
   "t": "PNG, JPG, WebP, SVG 또는 인쇄용 PDF"
+ },
+ "eb1962e0bdce": {
+  "en": "One list of paths for travellers and Wingas",
+  "t": "여행자와 윙가가 함께 쓰는 경로 목록 하나"
  },
  "ec3c585aef13": {
   "en": "The White Papers",
@@ -1363,9 +1563,17 @@
   "en": "places on the map",
   "t": "지도 위 장소"
  },
+ "ee4525810508": {
+  "en": "The paths",
+  "t": "경로"
+ },
  "ef0410d3a8f3": {
   "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
   "t": "사이트는 브라우저에 몇 가지 선택과, 오프라인에서도 작동하도록 열어 본 페이지의 사본을 저장할 뿐, 그 밖에는 아무것도 저장하지 않습니다. 사이트를 호스팅하는 GitHub은 페이지를 보낼 때 여러분의 IP 주소를 봅니다. 장치들은 기기의 시계나 날짜를 읽을 뿐 아무것도 저장하지 않습니다. 사이트가 저장하는 모든 키는 <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">개인정보 처리방침</a>에 이름이 나와 있으며, 빠진 키가 있으면 빌드가 멈춥니다."
+ },
+ "efc06c5e56ce": {
+  "en": "The planner above the Interactive World Map is Vraki Atlas's, and comes with the map. It works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed.",
+  "t": "인터랙티브 세계 지도 위의 플래너는 Vraki Atlas의 것이고 지도와 함께 옵니다. 어디서든 어디로든 가는 여행의 일수와 비용을 계산하고, 건너는 값은 하나하나 따로 한 줄로 보여 줍니다. 규칙은 파일 하나에 든 숫자이고, 세계관은 같은 규칙을 말로 적습니다. 작가가 아직 정하지 않은 숫자에는 제안됨이라고 표시합니다."
  },
  "effaa5d43f1c": {
   "en": "The Story Chronology workbook, the Characters' birthdays, the docs named in <code translate=\"no\">\"calendar\"</code> in <code translate=\"no\">content/site.json</code>, and the novels",
@@ -1423,6 +1631,10 @@
   "en": "From today's date to the castle's mood",
   "t": "오늘 날짜에서 성의 기분까지"
  },
+ "f74f48478420": {
+  "en": "<code translate=\"no\">content/travel.json</code>, a copy of Vraki Atlas's, stated in the World Lore's Economy › Travel",
+  "t": "<code translate=\"no\">content/travel.json</code>, Vraki Atlas에 있는 것의 사본이며, 세계관의 경제 › 여행에 적혀 있습니다"
+ },
  "f9eaf74682f9": {
   "en": "<code translate=\"no\">/data/search.json</code>, read by <code translate=\"no\">site/js/app.js</code> in your browser",
   "t": "<code translate=\"no\">/data/search.json</code>, 브라우저 안에서 <code translate=\"no\">site/js/app.js</code>이(가) 읽습니다"
@@ -1443,6 +1655,10 @@
   "en": "its days and its cost, drawn on the map",
   "t": "일수와 비용, 지도에 그려집니다"
  },
+ "fc8b09c67301": {
+  "en": "On a web page, a canvas shows only what is different from summer and lies over the map. The map under it keeps its full size, and a day in summer needs no picture at all.",
+  "t": "웹페이지에서는 캔버스가 여름과 다른 부분만 보여 주며 지도 위에 놓입니다. 아래의 지도는 원래 크기를 그대로 유지하고, 여름날에는 그림이 전혀 필요 없습니다."
+ },
  "fcf58c67deef": {
   "en": "GitHub Pages, with no database and no code running on a server",
   "t": "GitHub Pages, 데이터베이스도 없고 서버에서 도는 코드도 없습니다"
@@ -1462,6 +1678,10 @@
  "fe028e5e35ba": {
   "en": "The city views",
   "t": "도시 전경"
+ },
+ "fe4955ec6b81": {
+  "en": "A game",
+  "t": "게임"
  },
  "ff80d55f8c0c": {
   "en": "Full build",

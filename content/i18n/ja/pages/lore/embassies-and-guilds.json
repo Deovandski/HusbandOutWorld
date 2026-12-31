@@ -23,6 +23,10 @@
   "en": "Administration, and the library, documentation and contract room",
   "t": "管理部門、それに図書・文書・契約の部屋"
  },
+ "0d25d89e5603": {
+  "en": "Some ways are the Wingas' own: they fly straight between Old Fuhrair and the road from Forway to Flatland, Broken Tip and Flatland, not up the mountain road, and over land between Triangle and Otherside, resting at Sandwich. Letters to Tastyleaf fly from Wingarest by the Great Cluster and the Half-Cruro Guest Hut in Cruro. Tribe #9, which has a close connection with the Half-Cruro guild, maintains the rest stop there. Between Otherside and Endlessfog they fly by Foggy Point's lighthouse. From Forway to Tolerideme and Waterfall they fly straight over the lake by Tofame, then by Totame or Topame, and not by the road past Bahyum. One way is for the castle's mood alone: from Bahyum's village straight to Tolerideme, so that its embassy and the kingdom can prepare for it. One Way Camp in Hifuna is the one place without an embassy that gets Winga mail: it's a special outpost of Forway, and its Wingas fly to and from Wingarest.",
+  "t": "ウィンガだけの経路もある。オールド・フライアと、フォーウェイからフラットランドへの道の間、それにブロークン・ティップとフラットランドの間は、山道を上らずまっすぐ飛び、トライアングルとアザーサイドの間は陸の上を飛んでサンドイッチで休む。テイスティリーフへの手紙はウィンガレストから、グレート・クラスターとクルロのハーフクルロの客小屋を経て飛ぶ。そこの休憩所は、ハーフクルロ・ギルドと縁の深い第 9 部族が守っている。アザーサイドとエンドレスフォグの間は、フォギー・ポイントの灯台のそばを飛ぶ。フォーウェイからトレリデメとウォーターフォールへは、トファメのあたりで湖をまっすぐ越え、トタメかトパメを経て飛び、バヒュムを通る道は使わない。城の気分のためだけの経路も一つある。バヒュムの村からトレリデメへまっすぐ飛び、大使館と王国が備えられるようにするのだ。ヒフナの片道キャンプは、大使館がないのにウィンガ便が届くただ一つの場所だ。フォーウェイの特別な前哨で、そのウィンガはウィンガレストとの間を行き来する。"
+ },
  "0d4fb3c30205": {
   "en": "Any adventurer can be revived at any embassy if they choose. When taking a quest, they accept a deadline, after which a search party is sent to recover their body and try to finish the quest for them. If the body is found, they're revived, and Forway takes 50% of their profit on every other quest until the debt is repaid. If they die again before repaying it, they're forced to become Forway guards; if they flee, they become wanted criminals. Some people consider this effectively slavery.",
   "t": "どの冒険者も、望めばどの大使館でも蘇生してもらえる。依頼を受けるときに期限を受け入れ、それを過ぎると捜索隊が送られて遺体を回収し、かわりに依頼を片づけようとする。遺体が見つかれば蘇生され、借金を返し終えるまで、フォーウェイがほかのすべての依頼の利益の 50% を取る。返し終える前にまた死ぬと、フォーウェイの衛兵になることを強制され、逃げれば指名手配犯になる。これは事実上の奴隷制だと考える人もいる。"
@@ -287,6 +291,10 @@
   "en": "<strong>Storage:</strong> kingdom-wide. Whatever you deposit at one embassy can be picked up at any other. Don't expect quick turnaround, since costs are kept down by moving things whenever cargo space is available, but it's for sure the most secure way to store your stuff.",
   "t": "<strong>保管：</strong>王国じゅうで使える。ある大使館に預けたものは、ほかのどこの大使館でも受け取れる。荷台に空きができるたびに物を動かすことで費用を抑えているので、すぐに届くとは思わないこと。だが、自分の物を保管するいちばん安全な方法なのは確かだ。"
  },
+ "9f826673401a": {
+  "en": "Every embassy sends its Wingas once a day, at Sunnulow; a letter handed in later leaves the next day. They follow the main roads and stay off the open ocean and the open desert, where the Sunpathing Towers guide them. Each storm or snowfall on the way costs a letter a day.",
+  "t": "どの大使館も1日に1度、サンヌロウにウィンガを送り出す。それより後に預けられた手紙は翌日に出る。ウィンガは本街道をたどり、外海と開けた砂漠は避け、砂漠ではサンパシングの塔が導く。道中の嵐や雪は、1回ごとに手紙を1日遅らせる。"
+ },
  "a56f23520c31": {
   "en": "To verify a contract, place the person's badge on the signature field: if the blood signature matches, the badge base (where the thumb goes) lights up.",
   "t": "契約を確かめるには、その人の身分証を署名欄に置く。血の署名が一致すれば、身分証の台座（親指を置くところ）が光る。"
@@ -382,6 +390,10 @@
  "d5770ca38523": {
   "en": "Embassy Captains",
   "t": "大使館の隊長"
+ },
+ "d69e13d1e883": {
+  "en": "Letters keep on flying at night: at the rest stops along the way, people take them from the Winga that lands and send them on with another. One Winga carries several letters in the small pouch on its back; how many varies with what is written and what else is in there.",
+  "t": "手紙は夜も飛びつづける。途中の休憩所で、人が降りてきたウィンガから手紙を受け取り、別のウィンガに持たせて送り出す。1羽のウィンガは背中の小さな袋に何通かの手紙を入れて運ぶ。何通入るかは、書かれた量と、ほかに何が入っているかによる。"
  },
  "d9b726b69285": {
   "en": "Public text: badges-embassies.md",
