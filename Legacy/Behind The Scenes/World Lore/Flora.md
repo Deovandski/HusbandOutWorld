@@ -1340,6 +1340,7 @@
   * Yields \~300 kg of Carbey per acre  
     * Acre \= 20 meters × 200 meters  
   * Yields \~250 kg of Carbey Flour per acre  
+  * The fields are green in the spring, pink on purple stalks in the summer and fall, and stubble in the winter. (See World Lore Q&A › Fauna, Flora and Beasts, L24.)  
 * **Soul Energy Capabilities**  
   * **Interface**  
     * None  

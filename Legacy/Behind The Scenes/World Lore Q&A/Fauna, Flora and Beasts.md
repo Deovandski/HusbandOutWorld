@@ -31,6 +31,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L21 | Piratu only at the Delta's mouth | Applied |
 | L22 | Rakili in the Flatland Lakes too | Applied |
 | L23 | Land regions in the World Lore | Applied |
+| L24 | Domar Carbey through the year | Applied |
 
 ---
 
@@ -347,3 +348,22 @@ GitHub issue #452. The land regions of L12, L16 and L17 were only in `content/ha
 **Applied**
 - `Land.md` › Land Regions (a new entry): every land region by name, in the Water Regions' shape, each with where it lies, from its outline in `content/habitats.json` and his rulings above (L2, L4, L7, L12, L13, L15, L16, L17). Endless Forest says it refers to the Endlessfog forest.
 - `content/habitats.json` and Land.md › Land Regions name the same regions: change both together.
+
+---
+
+## L24. Domar Carbey through the year
+
+Vraki Atlas shows the towns in every season. The World Lore didn't say how the Domar Carbey fields around Tolerideme look over the year, so the AI (Claude) proposed it there.
+
+**Asked** (2026-12-27): "Tolerideme's carbey: is green in spring, pink in summer and fall, and stubble in winter right?"
+
+**Deovandski** (2026-12-30, word for word)
+> Yes and make it official unless something else in the world lore contradicts
+
+**Checked**
+- Nothing contradicts the seasons, and one line agrees with them: Tolerideme's Harvest Festival is "held in the Moacir right before Adrian" (Kingdoms.md › Tolerideme › Festivals), so the fields are cut by the end of the fall.
+- The color has two words. The public Tolerideme page says "the purple Domar Carbey fields". The picture by Mitsukiven and Feiourm (`Illustrations/Flora/Domar Carbey.png`) has pink grains on purple stalks, so both words are true of it. "On purple stalks" in the line below comes from that picture, and the public page stays as it is.
+
+**Applied**
+- Flora.md › Domar Carbey › Growth: "The fields are green in the spring, pink on purple stalks in the summer and fall, and stubble in the winter."
+- Vraki Atlas's pictures of Tolerideme already show it.
