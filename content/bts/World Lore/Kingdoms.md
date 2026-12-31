@@ -126,7 +126,7 @@ Names in this democratic kingdom sound like Brazilian names, and influences from
 
 - **Village Competition:** held in Paulin 998 A.G., but a major fight broke out, so it was never held again. People are stirring the pot to have it again.
 - **Blood & Soil:** in the fall, people put their differences aside, exchange gifts between the village groups and party until sunrise. Distant families gather too, to trade knowledge, but mostly to banter once too much alcohol is involved.
-- **White Roundies Arrival:** every winter the White Roundies arrive, and people party with them, since they behave like dogs but are the size of a human. People also try to trade them food for things they find in the deep sea: sometimes they get lucky and get gold, sometimes a half-eaten fish. The festival is held whenever the White Roundies start to show up, around the first days of Adrian.
+- **White Roundies Arrival:** every winter the White Roundies arrive, and people party with them, since they behave like dogs but are much bigger than a human, the male about 4.6 m and the female about 4.1 m. People also try to trade them food for things they find in the deep sea: sometimes they get lucky and get gold, sometimes a half-eaten fish. The festival is held whenever the White Roundies start to show up, around the first days of Adrian.
 
 #### Burial
 
@@ -431,7 +431,7 @@ Eiri's office:
 - **The Sanbi Fish Parade:** every Adrian, people dress up in Sanbi fish costumes to celebrate the end of another year.
 - **The Safe Fishing Prayer:** every day, some people can be seen by the dock flailing their arms and feet to a rhythmic beat, looking at the sea and chanting fishing songs, hoping it will notice and listen to their request.
 - **Soul Send Away:** the burial ritual, usually at the Old Wharf (see Burial).
-- **White Roundies Arrival:** every winter the White Roundies arrive, and people party with them, since they behave like dogs but are the size of a human. People also try to trade them food for things they find in the deep sea: sometimes they get lucky and get gold, sometimes a half-eaten fish.
+- **White Roundies Arrival:** every winter the White Roundies arrive, and people party with them, since they behave like dogs but are much bigger than a human, the male about 4.6 m and the female about 4.1 m. People also try to trade them food for things they find in the deep sea: sometimes they get lucky and get gold, sometimes a half-eaten fish.
 
 #### Burial: the Soul Send Away
 
