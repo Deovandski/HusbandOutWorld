@@ -11,6 +11,10 @@
   "en": "<a href=\"content/facts\">content/facts</a> (what is true about the places that change, for the games)",
   "t": "<a href=\"content/facts\">content/facts</a> (was über die Orte wahr ist, die sich verändern, für die Spiele)"
  },
+ "0f20dd2e0d8f": {
+  "en": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"src\">src/</a> (the pages, in Astro), <a href=\"site\">site/</a> (CSS and JavaScript)",
+  "t": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"src\">src/</a> (die Seiten, in Astro), <a href=\"site\">site/</a> (CSS und JavaScript)"
+ },
  "1014c3427fd9": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> workflow.",
   "t": "Der Workflow der <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>."
@@ -103,6 +107,10 @@
   "en": "content/alt-text.json",
   "t": "content/alt-text.json"
  },
+ "4395ca364726": {
+  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art, or made from it as the next point says. The AI only resized and converted copies for the web. On the World Map page, everything on top of the map is data drawn by the script of Vraki Atlas's map (<code>content/shared-map/</code>), the same data as <code>content/world-map.json</code> and <code>content/water-regions.json</code> (see below): circles, outlines, labels and points. The banners-and-names layer is the series' own map with names, with every pixel that matches the map without names made see-through by the build; nothing in it is drawn by the AI. The two map pictures in Legacy are unchanged. The pixel pictures of the cities in <code>content/city-views/</code> are drawn by code the AI wrote, for the games. On this website they are only on the World Map page, marked as drafts: Sanbi's on its card, and all of them as a layer that is off to begin with.",
+  "t": "<strong>Keine KI-generierten Bilder.</strong> Jedes Bild ist vorhandene Kunst der Reihe oder daraus gemacht, wie der nächste Punkt sagt. Die KI hat Kopien für das Web nur verkleinert und umgewandelt. Auf der Seite der Weltkarte sind alle Dinge über der Karte Daten, die das Skript der Karte von Vraki Atlas (<code>content/shared-map/</code>) zeichnet, dieselben Daten wie in <code>content/world-map.json</code> und <code>content/water-regions.json</code> (siehe unten): Kreise, Umrisse, Beschriftungen und Punkte. Die Ebene mit Bannern und Namen ist die eigene Karte der Reihe mit Namen, bei der der Build jedes Pixel durchsichtig gemacht hat, das mit der Karte ohne Namen übereinstimmt; nichts darin hat die KI gezeichnet. Die beiden Kartenbilder in Legacy sind unverändert. Die Pixelbilder der Städte in <code>content/city-views/</code> zeichnet Code, den die KI geschrieben hat, für die Spiele. Auf dieser Website sind sie nur auf der Seite der Weltkarte zu sehen, als Entwürfe gekennzeichnet: das von Sanbi auf seiner Karte, und alle zusammen als Ebene, die anfangs ausgeschaltet ist."
+ },
  "43de76ff3543": {
   "en": "<strong>Coded by the AI; nothing on it is written by the AI except the interface words.</strong> At every build it collects the dates already written in his files: the Story Chronology's subs, the characters' birthdays, every other date in the World Lore, dates said inside the novels, and lines that name a year. Each one is shown as his own line (or the sentence around it), with a link to where it is written. The months, weekdays and Earth dates come from his calendar workbook; the weekday of a date is counted, not written. A date with no year in the notes is shown in the story's year and says so.",
   "t": "<strong>Von der KI programmiert; nichts darin ist von der KI geschrieben außer den Wörtern der Oberfläche.</strong> Bei jedem Build sammelt er die Daten, die bereits in seinen Dateien stehen: die Unterabschnitte der Chronologie der Geschichte, die Geburtstage der Figuren, jedes andere Datum in der Weltlore, Daten, die in den Romanen genannt werden, und Zeilen, die ein Jahr nennen. Jedes erscheint als seine eigene Zeile (oder der Satz drumherum), mit einem Link dorthin, wo es steht. Die Monate, Wochentage und Erddaten stammen aus seiner Kalender-Arbeitsmappe; der Wochentag eines Datums wird gezählt, nicht geschrieben. Ein Datum ohne Jahr in den Notizen wird im Jahr der Geschichte gezeigt und sagt das auch."
@@ -143,9 +151,17 @@
   "en": "Path",
   "t": "Pfad"
  },
+ "5419ae1b74e6": {
+  "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Since 2026-12-24 every border is a zone's (<a href=\"content/zones.json\">content/zones.json</a>): the AI drew the 53 zones from the borders he had already drawn or ruled, and he approved them. Which World Lore entry each point links to is looked up by name at build time. The page and <code>tools/world_map.py</code> are AI-written. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
+  "t": "<strong>Von der KI ausgelesen, nicht von ihr geschrieben.</strong> Namen, Positionen und Zahlen sind aus den Ebenen seiner Datei so übernommen, wie er sie geschrieben hat (samt Tippfehlern, aufgeführt unter <code>questions</code>). Die Straßenkreise wurden auf seinem Bild anhand ihrer Farben gefunden und per Skript der Routentabelle zugeordnet. Das Skript hat drei Kreise übersehen (zwei unter Leuchttürmen, einer vom Kartenrand abgeschnitten), gefunden am 2026-12-09 (issue #192); mit ihnen stimmen 33 der 35 Straßen als saubere Kreiskette mit der Zahl der Tabelle überein. Die anderen beiden hat er anhand nummerierter Bilder entschieden: Sanbi nach Tastyleaf sind 26, und Sundeath nach Sweetlake sind 7, weil die Stadt selbst nicht zählt (die 7 ist die Lesart der KI seiner Antwort; bestätigen muss er sie). Zwei frühere Fassungen dieser Zeile waren falsch: Eine sagte, alle 35 stimmten überein (das Skript hatte sechs Ketten verbogen, um auf die Zahl der Tabelle zu kommen), und eine nannte Sanbi nach Tastyleaf 25, Sanbi nach Endlessfog 12 und Sanbi nach Triangle 18, was er anhand von Bildern entschieden hatte, denen jeweils ein versteckter Kreis fehlte. Die Wirtschaftsregionen sind seine handgezeichneten Umrisse, in Formen umgewandelt. Seit dem 2026-12-24 ist jede Grenze die einer Zone (<a href=\"content/zones.json\">content/zones.json</a>): Die KI hat die 53 Zonen aus den Grenzen gezeichnet, die er schon gezeichnet oder entschieden hatte, und er hat sie genehmigt. Zu welchem Eintrag der Weltlore jeder Punkt verlinkt, wird beim Build anhand des Namens nachgeschlagen. Die Seite und <code>tools/world_map.py</code> sind von der KI geschrieben. Wie ausgelesen wurde: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>."
+ },
  "5483f8f74330": {
   "en": "Alt text, for accessibility",
   "t": "Alternativtext, für Barrierefreiheit"
+ },
+ "57f5587d452a": {
+  "en": "<strong>The world map was drawn by people, and its seasons were made with AI.</strong> Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change the map's own layers, so that it has a spring, a fall, a winter and snowy days, and above all to turn one season into the next. No image model was used, and the original map is unchanged. How and why is in <a href=\"https://www.husbandoutworld.com/writers-room/#seasons\" rel=\"noopener\">The Writers' Room</a>.",
+  "t": "<strong>Die Weltkarte haben Menschen gezeichnet, ihre Jahreszeiten sind mit KI gemacht.</strong> Mitsukiven und Feiourm haben die ursprüngliche Weltkarte gezeichnet. Darauf aufbauend wurden mit KI die eigenen Ebenen der Karte verändert, damit sie einen Frühling, einen Herbst, einen Winter und Schneetage hat, und vor allem, damit eine Jahreszeit in die nächste übergeht. Es wurde kein Bildmodell benutzt, und die ursprüngliche Karte ist unverändert. Wie und warum, steht in <a href=\"https://www.husbandoutworld.com/writers-room/#seasons\" rel=\"noopener\">Das Autorenzimmer</a>."
  },
  "580e0634e11b": {
   "en": "Novel pages",
@@ -243,6 +259,10 @@
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>Die Übersetzungen sind von der KI geschrieben, und jede übersetzte Seite sagt das.</strong> Die Website gibt es auch in anderen Sprachen (wähle eine in den Einstellungen). Claude hat den Text des Autors im Voraus übersetzt (es ist keine maschinelle Übersetzung in Echtzeit) und dabei die Regeln des Autors befolgt: Namen werden nach dem Klang geschrieben, nie übersetzt. Jede übersetzte Seite trägt ein Banner, das sagt, dass sie von einer KI aus den Originalwerken übersetzt wurde, mit einem Link zum englischen Original. Englisch ist die Quelle; wenn eine Übersetzung und das Englische sich widersprechen, gilt das Englische."
  },
+ "8a1586572454": {
+  "en": "<strong>The code is AI-written,</strong> at Deovandski's direction (2026-12-26: one map for every website). It draws what is in the data and nothing else.",
+  "t": "<strong>Der Code ist von der KI geschrieben,</strong> nach Deovandskis Vorgaben (2026-12-26: eine Karte für alle Websites). Er zeichnet, was in den Daten steht, und sonst nichts."
+ },
  "8a6ae07cd8db": {
   "en": "The three volumes of Arc #1 (human).",
   "t": "Die drei Bände von Arc #1 (menschlich)."
@@ -299,6 +319,10 @@
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
   "t": "Die Website dieses Repos wurde mit einem KI-Assistenten gebaut, <strong>Claude</strong> (von Anthropic), auf Grundlage der Originale von #HusbandOutWorld. Diese Seite sagt klar, welche Teile Menschenwerk sind, welche Teile die KI geschrieben hat und wie beides zusammenpasst."
  },
+ "9f5ddc14185c": {
+  "en": "<a href=\"content/shared-map\">content/shared-map</a> (the map and the trip planner on that page)",
+  "t": "<a href=\"content/shared-map\">content/shared-map</a> (die Karte und der Reiseplaner auf dieser Seite)"
+ },
  "a1548d56866e": {
   "en": "The illustrations (human).",
   "t": "Die Illustrationen (menschlich)."
@@ -326,6 +350,10 @@
  "ac9104717ef5": {
   "en": "Which parts of this website are human work, which parts an AI wrote, and how they fit together.",
   "t": "Welche Teile dieser Website Menschenwerk sind, welche eine KI geschrieben hat und wie sie zusammenpassen."
+ },
+ "ad646716228c": {
+  "en": "The world map drawn by Mitsukiven and Feiourm (human), Deovandski's idea and rulings (2026-12-26), through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "Die von Mitsukiven und Feiourm (Menschen) gezeichnete Weltkarte, Deovandskis Idee und Entscheidungen (2026-12-26), über <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>."
  },
  "ae796b80756f": {
   "en": "<a href=\"tools/pwa.py\">tools/pwa.py</a>, <a href=\"site/sw.js\">site/sw.js</a> (installable app)",
@@ -359,6 +387,10 @@
   "en": "Legacy/Behind The Scenes/World Lore Q&amp;A",
   "t": "Legacy/Behind The Scenes/World Lore Q&amp;A"
  },
+ "bb0a8d1dc8c4": {
+  "en": "<a href=\"content/seasons\">content/seasons</a> (the world map in spring, fall, winter and snow), the map with the year (<a href=\"tools/seasons.py\">tools/seasons.py</a>) and its pictures in <code>content/writers-room/</code>",
+  "t": "<a href=\"content/seasons\">content/seasons</a> (die Weltkarte im Frühling, Herbst, Winter und Schnee), die Karte mit dem Jahr (<a href=\"tools/seasons.py\">tools/seasons.py</a>) und ihre Bilder in <code>content/writers-room/</code>"
+ },
  "bb43a9e8dd97": {
   "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Since 2026-12-24 every border is a zone's (<a href=\"content/zones.json\">content/zones.json</a>): the AI drew the 53 zones from the borders he had already drawn or ruled, and he approved them. Which World Lore entry each point links to is looked up by name at build time. The page, the layer map component and <code>tools/world_map.py</code> are AI-written; the copy of the map published for other sites (<code>/data/world-map.html</code>, #196) is the same markup, written by the same build. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
   "t": "<strong>Von der KI ausgelesen, nicht von ihr geschrieben.</strong> Namen, Positionen und Zahlen sind aus den Ebenen seiner Datei so übernommen, wie er sie geschrieben hat (samt Tippfehlern, aufgeführt unter <code>questions</code>). Die Straßenkreise wurden auf seinem Bild anhand ihrer Farben gefunden und per Skript der Routentabelle zugeordnet. Das Skript hat drei Kreise übersehen (zwei unter Leuchttürmen, einer vom Kartenrand abgeschnitten), gefunden am 2026-12-09 (issue #192); mit ihnen stimmen 33 der 35 Straßen als saubere Kreiskette mit der Zahl der Tabelle überein. Die anderen beiden hat er anhand nummerierter Bilder entschieden: Sanbi nach Tastyleaf sind 26, und Sundeath nach Sweetlake sind 7, weil die Stadt selbst nicht zählt (die 7 ist die Lesart der KI seiner Antwort; bestätigen muss er sie). Zwei frühere Fassungen dieser Zeile waren falsch: Eine sagte, alle 35 stimmten überein (das Skript hatte sechs Ketten verbogen, um auf die Zahl der Tabelle zu kommen), und eine nannte Sanbi nach Tastyleaf 25, Sanbi nach Endlessfog 12 und Sanbi nach Triangle 18, was er anhand von Bildern entschieden hatte, denen jeweils ein versteckter Kreis fehlte. Die Wirtschaftsregionen sind seine handgezeichneten Umrisse, in Formen umgewandelt. Seit dem 2026-12-24 ist jede Grenze die einer Zone (<a href=\"content/zones.json\">content/zones.json</a>): Die KI hat die 53 Zonen aus den Grenzen gezeichnet, die er schon gezeichnet oder entschieden hatte, und er hat sie genehmigt. Zu welchem Eintrag der Weltlore jeder Punkt verlinkt, wird beim Build anhand des Namens nachgeschlagen. Die Seite, die Ebenenkarten-Komponente und <code>tools/world_map.py</code> sind von der KI geschrieben; die für andere Seiten veröffentlichte Kopie der Karte (<code>/data/world-map.html</code>, #196) ist dasselbe Markup, vom selben Build geschrieben. Wie ausgelesen wurde: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>."
@@ -390,6 +422,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "Angelehnt an die Fragen im <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> von IBM (welche KI verwendet wurde, was sie beigetragen hat, wie stark Menschen sie geprägt haben und wer verantwortlich ist):"
+ },
+ "cb2c6bf4058d": {
+  "en": "<strong>Made with code the AI wrote, from the map's own layers:</strong> colours, which leaves are there, snow, and the order in which the trees turn. No image model was used. Deovandski approved the result. The layered file isn't in any repository. The section about it in The Writers' Room is written by the AI and says so.",
+  "t": "<strong>Mit Code gemacht, den die KI geschrieben hat, aus den eigenen Ebenen der Karte:</strong> Farben, welche Blätter da sind, Schnee und die Reihenfolge, in der sich die Bäume verfärben. Es wurde kein Bildmodell benutzt. Deovandski hat das Ergebnis genehmigt. Die Datei mit den Ebenen liegt in keinem Repository. Der Abschnitt darüber in Das Autorenzimmer ist von der KI geschrieben und sagt das auch."
  },
  "cf8c4074ce6d": {
   "en": "<strong>Coded by the AI, on the illustrators' own art.</strong> A script (<a href=\"tools/badge_art.py\">tools/badge_art.py</a>) cut their badges into blank pieces: it filled in the wood where names were written with the same wood from their other badges, put the back's logo on the official's black wood (no picture shows that side), and carried the lit red on to the end of the thermometer. The interface words are the AI's.",
@@ -450,6 +486,10 @@
  "f5234aaefa0e": {
   "en": "Eight Behind The Scenes docs: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (human).",
   "t": "Acht Dokumente aus Hinter den Kulissen: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (menschlich)."
+ },
+ "f654c2029094": {
+  "en": "The same data and the world map drawn by Mitsukiven and Feiourm (human), through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "Dieselben Daten und die von Mitsukiven und Feiourm (Menschen) gezeichnete Weltkarte, über <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>."
  },
  "f7dd5c66e939": {
   "en": "The short version",

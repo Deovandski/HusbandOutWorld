@@ -11,6 +11,10 @@
   "en": "<a href=\"content/facts\">content/facts</a> (what is true about the places that change, for the games)",
   "t": "<a href=\"content/facts\">content/facts</a>(변하는 장소에 대해 무엇이 사실인지, 게임용)"
  },
+ "0f20dd2e0d8f": {
+  "en": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"src\">src/</a> (the pages, in Astro), <a href=\"site\">site/</a> (CSS and JavaScript)",
+  "t": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"src\">src/</a> (페이지들, Astro로), <a href=\"site\">site/</a> (CSS와 JavaScript)"
+ },
  "1014c3427fd9": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> workflow.",
   "t": "<a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>의 워크플로."
@@ -103,6 +107,10 @@
   "en": "content/alt-text.json",
   "t": "content/alt-text.json"
  },
+ "4395ca364726": {
+  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art, or made from it as the next point says. The AI only resized and converted copies for the web. On the World Map page, everything on top of the map is data drawn by the script of Vraki Atlas's map (<code>content/shared-map/</code>), the same data as <code>content/world-map.json</code> and <code>content/water-regions.json</code> (see below): circles, outlines, labels and points. The banners-and-names layer is the series' own map with names, with every pixel that matches the map without names made see-through by the build; nothing in it is drawn by the AI. The two map pictures in Legacy are unchanged. The pixel pictures of the cities in <code>content/city-views/</code> are drawn by code the AI wrote, for the games. On this website they are only on the World Map page, marked as drafts: Sanbi's on its card, and all of them as a layer that is off to begin with.",
+  "t": "<strong>AI가 생성한 이미지는 없습니다.</strong> 모든 그림은 시리즈의 기존 아트이거나, 다음 항목에서 말하듯 그것으로 만든 것입니다. AI는 웹용으로 사본의 크기를 바꾸고 변환했을 뿐입니다. 세계 지도 페이지에서 지도 위에 있는 것은 모두 Vraki Atlas 지도의 스크립트(<code>content/shared-map/</code>)가 그리는 데이터로, <code>content/world-map.json</code>과 <code>content/water-regions.json</code>에 있는 것과 같은 데이터입니다(아래 참고). 서클, 윤곽, 라벨, 점. 깃발과 이름 레이어는 시리즈 자체의 이름 있는 지도로, 이름 없는 지도와 일치하는 픽셀을 빌드가 전부 투명하게 만든 것입니다. 그 안에 AI가 그린 것은 없습니다. Legacy에 있는 두 지도 그림은 바뀌지 않았습니다. <code>content/city-views/</code>에 있는 도시 픽셀 그림은 AI가 쓴 코드가 게임을 위해 그린 것입니다. 이 웹사이트에서는 세계 지도 페이지에만 초안이라는 표시와 함께 나옵니다. 산비의 그림은 산비 카드에, 전체 그림은 처음에는 꺼져 있는 레이어로 있습니다."
+ },
  "43de76ff3543": {
   "en": "<strong>Coded by the AI; nothing on it is written by the AI except the interface words.</strong> At every build it collects the dates already written in his files: the Story Chronology's subs, the characters' birthdays, every other date in the World Lore, dates said inside the novels, and lines that name a year. Each one is shown as his own line (or the sentence around it), with a link to where it is written. The months, weekdays and Earth dates come from his calendar workbook; the weekday of a date is counted, not written. A date with no year in the notes is shown in the story's year and says so.",
   "t": "<strong>AI가 코드를 짰습니다. 인터페이스 문구 말고는 AI가 쓴 것이 없습니다.</strong> 빌드할 때마다 그의 파일에 이미 쓰인 날짜를 모읍니다. 이야기 연대기의 소절, 인물들의 생일, 세계관의 다른 모든 날짜, 소설 속에서 언급되는 날짜, 그리고 연도를 언급하는 줄입니다. 각각은 그 자신의 줄(또는 그 주변 문장)로, 쓰인 곳으로 가는 링크와 함께 보입니다. 달, 요일, 지구 날짜는 그의 달력 워크북에서 옵니다. 날짜의 요일은 쓰인 게 아니라 센 것입니다. 메모에 연도가 없는 날짜는 이야기의 연도에 표시되고, 그렇다고 밝힙니다."
@@ -143,9 +151,17 @@
   "en": "Path",
   "t": "경로"
  },
+ "5419ae1b74e6": {
+  "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Since 2026-12-24 every border is a zone's (<a href=\"content/zones.json\">content/zones.json</a>): the AI drew the 53 zones from the borders he had already drawn or ruled, and he approved them. Which World Lore entry each point links to is looked up by name at build time. The page and <code>tools/world_map.py</code> are AI-written. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
+  "t": "<strong>AI가 읽어 낸 것이지, 쓴 것이 아닙니다.</strong> 이름, 위치, 숫자는 그의 파일 레이어에서 그가 쓴 그대로 옮겼습니다(오타 포함, <code>questions</code> 아래에 나열). 길 서클은 그의 그림에서 색으로 찾아 스크립트로 경로표와 맞췄습니다. 스크립트가 서클 셋을 놓쳤는데(둘은 등대 밑, 하나는 지도 가장자리에 잘림), 2026-12-09에 찾았습니다(issue #192). 그것들을 넣으면 35개 길 중 33개가 끊김 없는 서클의 사슬로 표의 숫자와 맞습니다. 나머지 둘은 그가 번호 매긴 그림을 보고 판정했습니다. 산비~테이스티리프는 26, 선데스~스위트레이크는 마을 자체를 세지 않으므로 7입니다(7은 그의 답변을 AI가 읽은 것으로, 확인은 그의 몫입니다). 이 줄의 예전 두 버전은 틀렸습니다. 하나는 35개가 모두 맞는다고 했고(스크립트가 표의 숫자에 맞추려고 사슬 여섯 개를 구부렸습니다), 다른 하나는 산비~테이스티리프 25, 산비~엔들리스포그 12, 산비~트라이앵글 18이라고 했는데, 그건 그가 각각 숨은 서클 하나가 빠진 그림을 보고 판정한 것이었습니다. 경제 지역은 그가 손으로 그린 윤곽을 도형으로 바꾼 것입니다. 2026-12-24부터 모든 경계는 구역의 경계입니다(<a href=\"content/zones.json\">content/zones.json</a>). AI는 그가 이미 그렸거나 판정한 경계에서 구역 53개를 그렸고, 그가 승인했습니다. 각 점이 어느 세계관 항목으로 연결되는지는 빌드 때 이름으로 찾습니다. 페이지와 <code>tools/world_map.py</code>는 AI가 썼습니다. 읽어 낸 방법: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>."
+ },
  "5483f8f74330": {
   "en": "Alt text, for accessibility",
   "t": "대체 텍스트 (접근성을 위해)"
+ },
+ "57f5587d452a": {
+  "en": "<strong>The world map was drawn by people, and its seasons were made with AI.</strong> Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change the map's own layers, so that it has a spring, a fall, a winter and snowy days, and above all to turn one season into the next. No image model was used, and the original map is unchanged. How and why is in <a href=\"https://www.husbandoutworld.com/writers-room/#seasons\" rel=\"noopener\">The Writers' Room</a>.",
+  "t": "<strong>세계 지도는 사람이 그렸고, 그 계절은 AI로 만들었습니다.</strong> 원래 세계 지도는 Mitsukiven과 Feiourm이 그렸습니다. 그 위에서 AI를 써서 지도 자체의 레이어를 바꾸어 봄, 가을, 겨울, 눈 오는 날을 만들었고, 무엇보다 한 계절이 다음 계절로 넘어가게 했습니다. 이미지 모델은 쓰지 않았고, 원래 지도는 바뀌지 않았습니다. 어떻게, 왜 만들었는지는 <a href=\"https://www.husbandoutworld.com/writers-room/#seasons\" rel=\"noopener\">작가의 방</a>에 있습니다."
  },
  "580e0634e11b": {
   "en": "Novel pages",
@@ -243,6 +259,10 @@
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>번역은 AI가 했으며, 번역된 모든 페이지에 그렇게 표시되어 있습니다.</strong> 이 웹사이트는 다른 언어로도 제공됩니다(설정에서 고를 수 있습니다). Claude가 작가의 글을 미리 번역했으며(실시간 기계 번역이 아닙니다), 작가의 규칙을 따랐습니다. 이름은 소리대로 적고, 절대 의미로 옮기지 않습니다. 번역된 각 페이지에는 원작에서 AI가 번역했다는 배너와 영어 원문으로 가는 링크가 있습니다. 원본은 영어이며, 번역과 영어가 다르면 영어가 우선합니다."
  },
+ "8a1586572454": {
+  "en": "<strong>The code is AI-written,</strong> at Deovandski's direction (2026-12-26: one map for every website). It draws what is in the data and nothing else.",
+  "t": "<strong>코드는 AI가 썼습니다.</strong> Deovandski의 지시에 따른 것입니다(2026-12-26: 모든 웹사이트에 지도 하나). 데이터에 있는 것만 그리고, 다른 것은 그리지 않습니다."
+ },
  "8a6ae07cd8db": {
   "en": "The three volumes of Arc #1 (human).",
   "t": "아크 1의 세 권(사람)."
@@ -299,6 +319,10 @@
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
   "t": "이 저장소의 웹사이트는 AI 어시스턴트 <strong>Claude</strong>(Anthropic 제작)가 #HusbandOutWorld 원본을 바탕으로 만들었습니다. 이 페이지는 어떤 부분이 사람의 작업이고, 어떤 부분을 AI가 썼으며, 그 둘이 어떻게 맞물리는지를 있는 그대로 설명합니다."
  },
+ "9f5ddc14185c": {
+  "en": "<a href=\"content/shared-map\">content/shared-map</a> (the map and the trip planner on that page)",
+  "t": "<a href=\"content/shared-map\">content/shared-map</a> (그 페이지의 지도와 여행 플래너)"
+ },
  "a1548d56866e": {
   "en": "The illustrations (human).",
   "t": "삽화(사람)."
@@ -326,6 +350,10 @@
  "ac9104717ef5": {
   "en": "Which parts of this website are human work, which parts an AI wrote, and how they fit together.",
   "t": "이 웹사이트의 어떤 부분이 사람의 작업이고, 어떤 부분을 AI가 썼으며, 그 둘이 어떻게 맞물리는지."
+ },
+ "ad646716228c": {
+  "en": "The world map drawn by Mitsukiven and Feiourm (human), Deovandski's idea and rulings (2026-12-26), through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "Mitsukiven과 Feiourm이 그린 세계 지도(사람), Deovandski의 아이디어와 판정(2026-12-26), <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>를 통해."
  },
  "ae796b80756f": {
   "en": "<a href=\"tools/pwa.py\">tools/pwa.py</a>, <a href=\"site/sw.js\">site/sw.js</a> (installable app)",
@@ -359,6 +387,10 @@
   "en": "Legacy/Behind The Scenes/World Lore Q&amp;A",
   "t": "Legacy/Behind The Scenes/World Lore Q&amp;A"
  },
+ "bb0a8d1dc8c4": {
+  "en": "<a href=\"content/seasons\">content/seasons</a> (the world map in spring, fall, winter and snow), the map with the year (<a href=\"tools/seasons.py\">tools/seasons.py</a>) and its pictures in <code>content/writers-room/</code>",
+  "t": "<a href=\"content/seasons\">content/seasons</a> (봄, 가을, 겨울, 눈 속의 세계 지도), 한 해를 보여 주는 지도(<a href=\"tools/seasons.py\">tools/seasons.py</a>)와 <code>content/writers-room/</code>에 있는 그 그림들"
+ },
  "bb43a9e8dd97": {
   "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Since 2026-12-24 every border is a zone's (<a href=\"content/zones.json\">content/zones.json</a>): the AI drew the 53 zones from the borders he had already drawn or ruled, and he approved them. Which World Lore entry each point links to is looked up by name at build time. The page, the layer map component and <code>tools/world_map.py</code> are AI-written; the copy of the map published for other sites (<code>/data/world-map.html</code>, #196) is the same markup, written by the same build. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
   "t": "<strong>AI가 읽어 낸 것이지, 쓴 것이 아닙니다.</strong> 이름, 위치, 숫자는 그의 파일 레이어에서 그가 쓴 그대로 옮겼습니다(오타 포함, <code>questions</code> 아래에 나열). 길 서클은 그의 그림에서 색으로 찾아 스크립트로 경로표와 맞췄습니다. 스크립트가 서클 셋을 놓쳤는데(둘은 등대 밑, 하나는 지도 가장자리에 잘림), 2026-12-09에 찾았습니다(issue #192). 그것들을 넣으면 35개 길 중 33개가 끊김 없는 서클의 사슬로 표의 숫자와 맞습니다. 나머지 둘은 그가 번호 매긴 그림을 보고 판정했습니다. 산비~테이스티리프는 26, 선데스~스위트레이크는 마을 자체를 세지 않으므로 7입니다(7은 그의 답변을 AI가 읽은 것으로, 확인은 그의 몫입니다). 이 줄의 예전 두 버전은 틀렸습니다. 하나는 35개가 모두 맞는다고 했고(스크립트가 표의 숫자에 맞추려고 사슬 여섯 개를 구부렸습니다), 다른 하나는 산비~테이스티리프 25, 산비~엔들리스포그 12, 산비~트라이앵글 18이라고 했는데, 그건 그가 각각 숨은 서클 하나가 빠진 그림을 보고 판정한 것이었습니다. 경제 지역은 그가 손으로 그린 윤곽을 도형으로 바꾼 것입니다. 2026-12-24부터 모든 경계는 구역의 경계입니다(<a href=\"content/zones.json\">content/zones.json</a>). AI는 그가 이미 그렸거나 판정한 경계에서 구역 53개를 그렸고, 그가 승인했습니다. 각 점이 어느 세계관 항목으로 연결되는지는 빌드 때 이름으로 찾습니다. 페이지, 레이어 지도 컴포넌트, <code>tools/world_map.py</code>는 AI가 썼습니다. 다른 사이트용으로 공개하는 지도 사본(<code>/data/world-map.html</code>, #196)은 같은 마크업으로, 같은 빌드가 씁니다. 읽어 낸 방법: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>."
@@ -390,6 +422,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "IBM의 <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a>에 나오는 질문(어떤 AI를 사용했는지, 무엇을 기여했는지, 사람이 얼마나 다듬었는지, 누가 책임지는지)을 본떴습니다:"
+ },
+ "cb2c6bf4058d": {
+  "en": "<strong>Made with code the AI wrote, from the map's own layers:</strong> colours, which leaves are there, snow, and the order in which the trees turn. No image model was used. Deovandski approved the result. The layered file isn't in any repository. The section about it in The Writers' Room is written by the AI and says so.",
+  "t": "<strong>AI가 쓴 코드로 지도 자체의 레이어에서 만들었습니다:</strong> 색, 어떤 잎이 있는지, 눈, 그리고 나무가 물드는 순서. 이미지 모델은 쓰지 않았습니다. Deovandski가 결과를 승인했습니다. 레이어가 있는 파일은 어느 저장소에도 없습니다. 작가의 방에 있는 이에 관한 부분은 AI가 썼고, 그렇게 밝혀 두었습니다."
  },
  "cf8c4074ce6d": {
   "en": "<strong>Coded by the AI, on the illustrators' own art.</strong> A script (<a href=\"tools/badge_art.py\">tools/badge_art.py</a>) cut their badges into blank pieces: it filled in the wood where names were written with the same wood from their other badges, put the back's logo on the official's black wood (no picture shows that side), and carried the lit red on to the end of the thermometer. The interface words are the AI's.",
@@ -450,6 +486,10 @@
  "f5234aaefa0e": {
   "en": "Eight Behind The Scenes docs: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (human).",
   "t": "비하인드 문서 여덟 개: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources(사람)."
+ },
+ "f654c2029094": {
+  "en": "The same data and the world map drawn by Mitsukiven and Feiourm (human), through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "같은 데이터와 Mitsukiven과 Feiourm이 그린 세계 지도(사람), <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>를 통해."
  },
  "f7dd5c66e939": {
   "en": "The short version",

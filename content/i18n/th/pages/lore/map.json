@@ -67,6 +67,10 @@
   "en": "Fogwater, Whiteland Sea",
   "t": "น่านน้ำหมอก, ทะเลไวต์แลนด์"
  },
+ "01bfcc70e7d5": {
+  "en": "The Plains, west",
+  "t": "ที่ราบ ฝั่งตะวันตก"
+ },
  "01dec2c6db30": {
   "en": "Move Hifuna Yabuca: Alt+Up or Alt+Down",
   "t": "ย้าย ฮิฟูนายาบูกา: Alt+Up หรือ Alt+Down"
@@ -119,9 +123,17 @@
   "en": "Sundeath to Blood (10)",
   "t": "ซันเดธ ถึง บลัด (10)"
  },
+ "03c2128b78b5": {
+  "en": "What the colours mean",
+  "t": "ความหมายของสี"
+ },
  "03e06c4b7a09": {
   "en": "teal",
   "t": "สีเขียวอมน้ำเงิน"
+ },
+ "03efccb49f3f": {
+  "en": "Zone",
+  "t": "โซน"
  },
  "04817fac5874": {
   "en": "Flatland's Oasis",
@@ -155,6 +167,10 @@
   "en": "<b>Habitat, in the World Lore:</b> ~0km - ~1km Farmed in the grasslands",
   "t": "<b>ถิ่นที่อยู่ ตามตำนานโลก:</b> ~0 กม. - ~1 กม. ปลูกในทุ่งหญ้า"
  },
+ "05c4947e9a80": {
+  "en": "Tolerideme Central",
+  "t": "โทเลอริดีมกลาง"
+ },
  "05c932ad29e0": {
   "en": "<b>Habitat, in the World Lore:</b> Found across the kingdom in non-desert areas &lt; 1km height. Farmed more intensively in the Freeish Kingdom.",
   "t": "<b>ถิ่นที่อยู่ ตามตำนานโลก:</b> พบทั่วอาณาจักรในพื้นที่ที่ไม่ใช่ทะเลทรายที่ความสูง &lt; 1 กม. ปลูกอย่างเข้มข้นกว่าในอาณาจักรฟรีอิช"
@@ -186,6 +202,10 @@
  "06b9cb52a76c": {
   "en": "Same Hour Inn",
   "t": "โรงเตี๊ยมชั่วโมงเดียวกัน"
+ },
+ "06ee0f9f77d1": {
+  "en": "The city from above, in Vraki Atlas. This is a draft, drawn by code an AI wrote from the author's sketches, and it can still change.",
+  "t": "เมืองจากมุมบนใน Vraki Atlas นี่คือฉบับร่าง วาดด้วยโค้ดที่ AI เขียนจากภาพร่างของผู้เขียน และยังเปลี่ยนได้อีก"
  },
  "0719b738063c": {
   "en": "Ungady's factory",
@@ -239,6 +259,10 @@
   "en": "More for Distances and heights",
   "t": "ตัวเลือกเพิ่มเติมของ ระยะทางและความสูง"
  },
+ "08a73d7736c2": {
+  "en": "Forkwaters",
+  "t": "ลำน้ำแยก"
+ },
  "08b090322567": {
   "en": "Third Corner Hostel",
   "t": "โฮสเทลมุมที่สาม"
@@ -275,6 +299,10 @@
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#1f9e89\"></span>Hidden Soreno",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#1f9e89\"></span>ฮิดเดนโซเรโน"
  },
+ "09e83df7010b": {
+  "en": "Main door",
+  "t": "ประตูหลัก"
+ },
  "0a2cd807c2ac": {
   "en": "Sanbi to Cruro",
   "t": "ซันบี ถึง ครูโร"
@@ -298,6 +326,10 @@
  "0a8cd8701325": {
   "en": "Read more: Flora › Wood Yabuca",
   "t": "อ่านเพิ่มเติม: พืช › วูดยาบูกา"
+ },
+ "0a8e9f9ea0b5": {
+  "en": "Forway SouthWest",
+  "t": "ฟอร์เวย์ตะวันตกเฉียงใต้"
  },
  "0a99daa949fb": {
   "en": "Read more: Sanbi › Old Wharf",
@@ -371,6 +403,10 @@
   "en": "Read more: Fauna › Bagnazu",
   "t": "อ่านเพิ่มเติม: สัตว์ › แบกนาซู"
  },
+ "0dae0af341fe": {
+  "en": "Water regions",
+  "t": "เขตน้ำ"
+ },
  "0db9b163d1ae": {
   "en": "Stormwater · Whiteland Sea",
   "t": "น่านน้ำพายุ · ทะเลไวต์แลนด์"
@@ -394,6 +430,10 @@
  "0e79fbd22414": {
   "en": "More for Black Sapphires",
   "t": "ตัวเลือกเพิ่มเติมของ แบล็กแซฟไฟร์"
+ },
+ "0e9caf1049d4": {
+  "en": "Freeish Bay",
+  "t": "อ่าวฟรีอิช"
  },
  "0eb23532db74": {
   "en": "Gandew to Sundeath",
@@ -462,6 +502,10 @@
  "112dfb284472": {
   "en": "Deltacross to Triangle: 12 circles <span class=\"layer-map__look\">(grey, teal at the delta, then deep blue)</span>",
   "t": "เดลตาครอส ถึง ไทรแองเกิล: 12 วง <span class=\"layer-map__look\">(สีเทา สีเขียวอมน้ำเงินที่ปากแม่น้ำ แล้วสีน้ำเงินเข้ม)</span>"
+ },
+ "120e048dec07": {
+  "en": "Proposed: waits for Deovandski’s answer",
+  "t": "เสนอไว้: รอคำตอบจาก Deovandski"
  },
  "12518a56fe0c": {
   "en": "<b>Habitat, in the World Lore:</b> Fogwater and the Whiteland Sea. Shore: rocks and islets.",
@@ -539,6 +583,10 @@
   "en": "Read more: Flora › Purplebread",
   "t": "อ่านเพิ่มเติม: พืช › เพอร์เพิลเบรด"
  },
+ "15561a80257a": {
+  "en": "The Plains, east",
+  "t": "ที่ราบ ฝั่งตะวันออก"
+ },
  "1571b29d8677": {
   "en": "cyan",
   "t": "สีฟ้าอมเขียว"
@@ -554,6 +602,10 @@
  "15efeb792fba": {
   "en": "S10 Newland Crossing",
   "t": "S10 ทางข้ามนิวแลนด์"
+ },
+ "162d642a9462": {
+  "en": "Press a place to see its name.",
+  "t": "กดสถานที่เพื่อดูชื่อ"
  },
  "1630e9e8c672": {
   "en": "The road from Tolerideme into Forway, and Bahyum Castle",
@@ -591,6 +643,10 @@
   "en": "F10 Midridge Ponds",
   "t": "F10 สระมิดริดจ์"
  },
+ "17d941c83e69": {
+  "en": "Nothing on the map has that name.",
+  "t": "ไม่มีอะไรบนแผนที่ชื่อนี้"
+ },
  "18097bf885e8": {
   "en": "Inside Flatland",
   "t": "ภายในแฟลตแลนด์"
@@ -598,6 +654,18 @@
  "182d37ec74bf": {
   "en": "Population",
   "t": "ประชากร"
+ },
+ "18b76f06998b": {
+  "en": "All about it",
+  "t": "ทุกอย่างเกี่ยวกับที่นี่"
+ },
+ "18e05ede3b5e": {
+  "en": "Zone: {zone}",
+  "t": "โซน: {zone}"
+ },
+ "18eafcb18a0e": {
+  "en": "One Way Camp, west side",
+  "t": "แคมป์ทางเดียว ฝั่งตะวันตก"
  },
  "18eb8eaa5f35": {
   "en": "Read more: Flora › Yabuca",
@@ -711,6 +779,10 @@
   "en": "Sanbi Forests, Cruro Forests",
   "t": "ป่าซันบี, ป่าครูโร"
  },
+ "1d8c6949b974": {
+  "en": "Buhraies Plains, east",
+  "t": "ที่ราบบูไรส์ ฝั่งตะวันออก"
+ },
  "1ddc0d206e43": {
   "en": "Skin Peeler Geyser",
   "t": "น้ำพุร้อนลอกหนัง"
@@ -738,6 +810,10 @@
  "1edc2ad8b23d": {
   "en": "Fanchaki, Tenderthrough, Winga",
   "t": "ฟานชากิ, เทนเดอร์ทรู, วิงกา"
+ },
+ "1edf9a4a3a03": {
+  "en": "West ferry landing",
+  "t": "ท่าเรือข้ามฟากตะวันตก"
  },
  "1efb21dee60c": {
   "en": "Sanbi Bay, Aldemeri Reach, Eastreach, Stormwater, Fogwater",
@@ -911,6 +987,10 @@
   "en": "Known from the lore",
   "t": "สิ่งที่รู้จากเรื่องราวของโลก"
  },
+ "25f232fdee80": {
+  "en": "Landmarks in cities",
+  "t": "สถานที่สำคัญในเมือง"
+ },
  "260c1715f2ac": {
   "en": "Midwater, Otherside Strait, Newland Crossing",
   "t": "น่านน้ำกลาง, ช่องแคบฝั่งโน้น, ทางข้ามนิวแลนด์"
@@ -930,6 +1010,10 @@
  "267ce9d324e7": {
   "en": "Move Seijau: Alt+Up or Alt+Down",
   "t": "ย้าย เซยาว: Alt+Up หรือ Alt+Down"
+ },
+ "268ac5b23372": {
+  "en": "with spoilers",
+  "t": "มีสปอยล์"
  },
  "26a9d7ab5a9f": {
   "en": "A small presence in Old Fuhrair, Fuhrair, Flatland and Forway",
@@ -967,6 +1051,10 @@
   "en": "Deltamouth · Sanbi Bay",
   "t": "ปากเดลตา · อ่าวซันบี"
  },
+ "284af3e8882b": {
+  "en": "Weather",
+  "t": "สภาพอากาศ"
+ },
  "287412197565": {
   "en": "Redtree Processing Center",
   "t": "ศูนย์แปรรูปเรดทรี"
@@ -982,6 +1070,10 @@
  "28cae28b68e6": {
   "en": "<b>Habitat, in the World Lore:</b> Whiteland Sea. Open water and the bottom.",
   "t": "<b>ถิ่นที่อยู่ ตามตำนานโลก:</b> ทะเลไวต์แลนด์ น้ำเปิดและพื้นทะเล"
+ },
+ "28cbaeb5b33f": {
+  "en": "Districts",
+  "t": "เขต"
  },
  "28d722f56523": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-beer-balls\">",
@@ -1050,6 +1142,14 @@
  "2bdf8beda9d0": {
   "en": "The White Roundies come up through it in winter and go back in spring.",
   "t": "ไวต์ราวนดีส์ขึ้นมาผ่านที่นี่ในฤดูหนาวและกลับไปในฤดูใบไม้ผลิ"
+ },
+ "2c179ad5dff6": {
+  "en": "Freeish Forests, north",
+  "t": "ป่าฟรีอิช ฝั่งเหนือ"
+ },
+ "2c580ec71989": {
+  "en": "Forway SouthEast",
+  "t": "ฟอร์เวย์ตะวันออกเฉียงใต้"
  },
  "2c6a5397d07d": {
   "en": "Sweet Siguash",
@@ -1143,6 +1243,10 @@
   "en": "House of Bruntos",
   "t": "บ้านบรุนโตส"
  },
+ "30eb36b73cea": {
+  "en": "Layers also has pictures of the towns from above. They are drafts from Vraki Atlas, drawn by code an AI wrote from the author's sketches, and they can still change.",
+  "t": "ในเลเยอร์มีภาพเมืองจากมุมบนด้วย เป็นฉบับร่างจาก Vraki Atlas วาดด้วยโค้ดที่ AI เขียนจากภาพร่างของผู้เขียน และยังเปลี่ยนได้อีก"
+ },
  "30f911d5c7df": {
   "en": "Forkwaters, Freeish Bay",
   "t": "ลำน้ำแยก, อ่าวฟรีอิช"
@@ -1195,6 +1299,10 @@
   "en": "See-through: Points of interest",
   "t": "ความโปร่งใส: สถานที่น่าสนใจ"
  },
+ "32af58871488": {
+  "en": "Press the map first, and the wheel zooms it.",
+  "t": "กดแผนที่ก่อน แล้วล้อเมาส์จะซูมได้"
+ },
  "32c15d18efcd": {
   "en": "The Sanbi lane to Endlessfog; Rich Island's lighthouse keeps boats from straying north-east.",
   "t": "เส้นทางเดินเรือจากซันบีไปเอนด์เลสฟอก ประภาคารของเกาะริชคอยกันไม่ให้เรือหลงไปทางตะวันออกเฉียงเหนือ"
@@ -1202,6 +1310,10 @@
  "32e5574925cd": {
   "en": "Rarest",
   "t": "หายากที่สุด"
+ },
+ "33412cbf6d4b": {
+  "en": "Freeish Forests, west",
+  "t": "ป่าฟรีอิช ฝั่งตะวันตก"
  },
  "335494186d4d": {
   "en": "Fork Point to Forway (1)",
@@ -1226,6 +1338,10 @@
  "350654170bea": {
   "en": "Sanbi Fish Drier Factory",
   "t": "โรงงานตากปลาซันบี"
+ },
+ "351989bc3ab8": {
+  "en": "River landing",
+  "t": "ท่าขึ้นฝั่งแม่น้ำ"
  },
  "356b5372ef78": {
   "en": "Lukewarm Lake, Tolerideme Sea",
@@ -1259,6 +1375,10 @@
   "en": "Ganyrami to Cliffbay (1)",
   "t": "แกนีรามี ถึง คลิฟเบย์ (1)"
  },
+ "364ea796a844": {
+  "en": "What moves",
+  "t": "สิ่งที่เคลื่อนไหว"
+ },
  "36a0dac043a4": {
   "en": "Read more: Flora › Soul Tree",
   "t": "อ่านเพิ่มเติม: พืช › โซลทรี"
@@ -1291,6 +1411,14 @@
   "en": "See-through: Cities",
   "t": "ความโปร่งใส: เมือง"
  },
+ "37fa01787a3c": {
+  "en": "Land region",
+  "t": "เขตบนบก"
+ },
+ "38028ba4870f": {
+  "en": "South-west gate",
+  "t": "ประตูตะวันตกเฉียงใต้"
+ },
  "3840ff85ea20": {
   "en": "Hash band 3: Sometimes",
   "t": "แถบแฮช 3: บางครั้ง"
@@ -1318,6 +1446,10 @@
  "39382aa78ffb": {
   "en": "All In Inn",
   "t": "โรงเตี๊ยมหมดหน้าตัก"
+ },
+ "393ff04eb8ca": {
+  "en": "North-west landing",
+  "t": "ท่าขึ้นฝั่งตะวันตกเฉียงเหนือ"
  },
  "395c38b54aeb": {
   "en": "Read more: Villages › Tomame",
@@ -1355,6 +1487,10 @@
   "en": "Move Wood Yabuca: Alt+Up or Alt+Down",
   "t": "ย้าย วูดยาบูกา: Alt+Up หรือ Alt+Down"
  },
+ "39f5948bab29": {
+  "en": "People in the towns",
+  "t": "ผู้คนในเมือง"
+ },
  "3a0cc3702c67": {
   "en": "Read more: Fauna › Nutaranha",
   "t": "อ่านเพิ่มเติม: สัตว์ › นูทารันยา"
@@ -1386,6 +1522,10 @@
  "3abf43ac56ce": {
   "en": "Tough Hammer",
   "t": "ค้อนแกร่ง"
+ },
+ "3acd68072c3e": {
+  "en": "East dock",
+  "t": "ท่าเรือตะวันออก"
  },
  "3adee1245f5a": {
   "en": "Deltamouth, Shared Delta",
@@ -1435,6 +1575,14 @@
   "en": "nights",
   "t": "คืน"
  },
+ "3c4e5cd8e26a": {
+  "en": "Days a circle",
+  "t": "จำนวนวันต่อวง"
+ },
+ "3c58aa2c41a2": {
+  "en": "High Gandew",
+  "t": "ไฮแกนดิว"
+ },
  "3cbfccc34bbb": {
   "en": "Read more: Villages › Sanbi East",
   "t": "อ่านเพิ่มเติม: หมู่บ้าน › ซันบีอีสต์"
@@ -1458,6 +1606,10 @@
  "3d34a7457c28": {
   "en": "The top of Endlessboil's mountain.",
   "t": "ยอดภูเขาของเอนด์เลสบอยล์"
+ },
+ "3d65c2c87000": {
+  "en": "Village without a name",
+  "t": "หมู่บ้านไร้ชื่อ"
  },
  "3d7a2b84f71d": {
   "en": "Read more: Fauna › Salauo",
@@ -1519,6 +1671,10 @@
   "en": "Move Girdol: Alt+Up or Alt+Down",
   "t": "ย้าย เกอร์ดอล: Alt+Up หรือ Alt+Down"
  },
+ "4061a96a69ac": {
+  "en": "Gandew Desert, the open sands",
+  "t": "ทะเลทรายแกนดิว ผืนทรายโล่ง"
+ },
  "40b97afca9ff": {
   "en": "teal down the stream past Lakeeye, then deep blue past Forway's lighthouse",
   "t": "สีเขียวอมน้ำเงินล่องลำธารผ่านเลกอาย แล้วสีน้ำเงินเข้มผ่านประภาคารของฟอร์เวย์"
@@ -1531,6 +1687,10 @@
   "en": "Aldemeri Reach · Sanbi Bay",
   "t": "ห้วงน้ำอัลเดเมรี · อ่าวซันบี"
  },
+ "4108a457424f": {
+  "en": "South-east quay",
+  "t": "ท่าเทียบเรือตะวันออกเฉียงใต้"
+ },
  "410e843fba04": {
   "en": "See-through: Banners and city names",
   "t": "ความโปร่งใส: ธงและชื่อเมือง"
@@ -1541,7 +1701,7 @@
  },
  "41548071ab50": {
   "en": "Sanbi SouthEast",
-  "t": "ประตูตะวันออกเฉียงใต้ซันบี"
+  "t": "ซันบีตะวันออกเฉียงใต้"
  },
  "41992561f35d": {
   "en": "The docks of Sanbi, Tastyleaf and Triangle",
@@ -1578,6 +1738,10 @@
  "43097c6e143e": {
   "en": "<b>Habitat, in the World Lore:</b> Found buried in the desert (closer to transitional zones)",
   "t": "<b>ถิ่นที่อยู่ ตามตำนานโลก:</b> พบฝังอยู่ในทะเลทราย (ใกล้เขตเปลี่ยนผ่าน)"
+ },
+ "430c015c75e1": {
+  "en": "Roads and circles",
+  "t": "ถนนและวง"
  },
  "432c4d72d56f": {
   "en": "<b>Habitat, in the World Lore:</b> 0km Muddy, Deep forest of the south.",
@@ -1675,6 +1839,10 @@
   "en": "Bagnazu, Crocus, Lansha, Piraspa, Piratu, Topiela",
   "t": "แบกนาซู, โครคัส, ลันชา, พิราสปา, พิราตู, โทเปียลา"
  },
+ "4829dc5b278e": {
+  "en": "South-east edge",
+  "t": "ขอบตะวันออกเฉียงใต้"
+ },
  "482e1f7ecb30": {
   "en": "Both Tusks Hotel",
   "t": "โรงแรมงาคู่"
@@ -1710,6 +1878,10 @@
  "490687bddc73": {
   "en": "Midwater, Fogwater, Whiteland Sea, Sanbi Bay, Aldemeri Reach",
   "t": "น่านน้ำกลาง, น่านน้ำหมอก, ทะเลไวต์แลนด์, อ่าวซันบี, ห้วงน้ำอัลเดเมรี"
+ },
+ "498a12e4ca31": {
+  "en": "Freeish Central",
+  "t": "ฟรีอิชกลาง"
  },
  "49a676fc2786": {
   "en": "<b>Habitat, in the World Lore:</b> Throughout the entire lower region, except the desert.",
@@ -1759,9 +1931,17 @@
   "en": "Byblood",
   "t": "บายบลัด"
  },
+ "4b4a856fe501": {
+  "en": "The harbour",
+  "t": "อ่าวจอดเรือ"
+ },
  "4b4f575facd8": {
   "en": "More for Blue Wozens",
   "t": "ตัวเลือกเพิ่มเติมของ บลูโวเซน"
+ },
+ "4b666e9b8f4c": {
+  "en": "North bridge",
+  "t": "สะพานเหนือ"
  },
  "4b7f5e0743ea": {
   "en": "Sandwich to Triangle",
@@ -1883,6 +2063,10 @@
   "en": "Move Cadioca: Alt+Up or Alt+Down",
   "t": "ย้าย คาดิโอกา: Alt+Up หรือ Alt+Down"
  },
+ "4fb20ec2d9e4": {
+  "en": "Fogwater, open water",
+  "t": "น่านน้ำหมอก ทะเลเปิด"
+ },
  "4fc05f2763ba": {
   "en": "Zoom in",
   "t": "ซูมเข้า"
@@ -1971,6 +2155,10 @@
   "en": "Find the way",
   "t": "หาเส้นทาง"
  },
+ "52ccc833e9c8": {
+  "en": "Freeish Forests, east",
+  "t": "ป่าฟรีอิช ฝั่งตะวันออก"
+ },
  "531cffd62877": {
   "en": "Move Ptaina: Alt+Up or Alt+Down",
   "t": "ย้าย ปไตนา: Alt+Up หรือ Alt+Down"
@@ -2031,6 +2219,10 @@
   "en": "On Time Inn",
   "t": "โรงเตี๊ยมตรงเวลา"
  },
+ "55bb8a7321e3": {
+  "en": "Buhraies Plains, west",
+  "t": "ที่ราบบูไรส์ ฝั่งตะวันตก"
+ },
  "55cf4bea49e2": {
   "en": "Glowing Tree Hotel",
   "t": "โรงแรมต้นไม้เรืองแสง"
@@ -2038,6 +2230,10 @@
  "55e4aed0df81": {
   "en": "More for Unnamed villages",
   "t": "ตัวเลือกเพิ่มเติมของ หมู่บ้านไร้ชื่อ"
+ },
+ "55f2afe3a307": {
+  "en": "Roads and travel",
+  "t": "ถนนและการเดินทาง"
  },
  "55fb0b38d612": {
   "en": "See-through: Road circles",
@@ -2079,6 +2275,10 @@
   "en": "Move Nykuma: Alt+Up or Alt+Down",
   "t": "ย้าย นีคูมา: Alt+Up หรือ Alt+Down"
  },
+ "575ffef3c5d3": {
+  "en": "East gate",
+  "t": "ประตูตะวันออก"
+ },
  "57dbed57233a": {
   "en": "Plateau",
   "t": "ที่ราบสูง"
@@ -2098,6 +2298,10 @@
  "58401ffded3d": {
   "en": "More for Fallen Tree",
   "t": "ตัวเลือกเพิ่มเติมของ ฟอลเลนทรี"
+ },
+ "586eb3908938": {
+  "en": "Left gate",
+  "t": "ประตูซ้าย"
  },
  "5882f3a4f137": {
   "en": "Sanbi Fish Oil Extractor",
@@ -2194,6 +2398,10 @@
  "5cb5c7cb3815": {
   "en": "Move Kasabodi: Alt+Up or Alt+Down",
   "t": "ย้าย กาซาโบดี: Alt+Up หรือ Alt+Down"
+ },
+ "5cbd417ce0dc": {
+  "en": "Castle turning",
+  "t": "ทางแยกเข้าปราสาท"
  },
  "5cdccc504327": {
   "en": "Read more: Villages › Tobame",
@@ -2395,6 +2603,10 @@
   "en": "Not on a road in the route table yet.",
   "t": "ยังไม่อยู่บนถนนในตารางเส้นทาง"
  },
+ "65cfaaf672bb": {
+  "en": "Found in {regions} too",
+  "t": "พบใน{regions}ด้วย"
+ },
  "6609113b2bc8": {
   "en": "The plains, The wooded lower land",
   "t": "ที่ราบ, ที่ต่ำที่มีป่าไม้"
@@ -2467,6 +2679,10 @@
   "en": "Move Wooly: Alt+Up or Alt+Down",
   "t": "ย้าย วูลลี: Alt+Up หรือ Alt+Down"
  },
+ "69fe6beb21fd": {
+  "en": "The Plains, middle",
+  "t": "ที่ราบ ตอนกลาง"
+ },
  "6a19af8f4e7f": {
   "en": "Read more: Villages › Rebula",
   "t": "อ่านเพิ่มเติม: หมู่บ้าน › เรบูลา"
@@ -2490,6 +2706,10 @@
  "6b9134db7781": {
   "en": "Read more: Flora › Tastyleaf",
   "t": "อ่านเพิ่มเติม: พืช › เทสตีลีฟ"
+ },
+ "6bad77858893": {
+  "en": "The map is loading. It needs JavaScript; everything on it is listed below too.",
+  "t": "กำลังโหลดแผนที่ ต้องใช้ JavaScript ทุกอย่างบนแผนที่มีรายการอยู่ด้านล่างด้วย"
  },
  "6bd4eaf29ac1": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S6</span> Otherside Strait",
@@ -2603,6 +2823,10 @@
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#e8a33d\"></span>Triangle Lovers",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#e8a33d\"></span>ไทรแองเกิลเลิฟเวอร์ส"
  },
+ "70d2405d6594": {
+  "en": "One Way Camp, east side",
+  "t": "แคมป์ทางเดียว ฝั่งตะวันออก"
+ },
  "711bec0b75ec": {
   "en": "The Alcohol District",
   "t": "เขตแอลกอฮอล์"
@@ -2675,6 +2899,10 @@
   "en": "Move Barina: Alt+Up or Alt+Down",
   "t": "ย้าย บารินา: Alt+Up หรือ Alt+Down"
  },
+ "73852b6a59cd": {
+  "en": "Seasons and sky",
+  "t": "ฤดูกาลและท้องฟ้า"
+ },
  "7395120093c3": {
   "en": "West Ground",
   "t": "ลานตะวันตก"
@@ -2702,6 +2930,10 @@
  "74d352001d81": {
   "en": "F7 Freeish Bay",
   "t": "F7 อ่าวฟรีอิช"
+ },
+ "75293b3a6123": {
+  "en": "Lives in {regions}",
+  "t": "อาศัยอยู่ใน{regions}"
  },
  "7543853e4d35": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"land-forests\">",
@@ -2815,6 +3047,10 @@
   "en": "<span class=\"layer-map__code\" translate=\"no\">F3</span> Fost Run",
   "t": "<span class=\"layer-map__code\" translate=\"no\">F3</span> ธารฟอสต์"
  },
+ "7983dda2f038": {
+  "en": "Sanbi from above in pixel art: the round castle wall in the middle, streets of blue roofs around it, the docks on the water to the north, and farms and forest beyond the houses.",
+  "t": "ซันบีจากมุมบนในแบบพิกเซลอาร์ต: กำแพงปราสาททรงกลมอยู่ตรงกลาง ถนนที่มีหลังคาสีฟ้าอยู่รอบๆ ท่าเรือบนผืนน้ำทางเหนือ และไร่นากับป่าถัดจากบ้านเรือนออกไป"
+ },
  "798ced8f75d4": {
   "en": "Read more: Lands › Whiteland",
   "t": "อ่านเพิ่มเติม: ดินแดน › ไวต์แลนด์"
@@ -2923,6 +3159,10 @@
   "en": "Sanbi to Endlessfog",
   "t": "ซันบี ถึง เอนด์เลสฟอก"
  },
+ "7d7388a1d599": {
+  "en": "Find a place",
+  "t": "หาสถานที่"
+ },
  "7d827a994863": {
   "en": "for the party",
   "t": "ทั้งคณะ"
@@ -2931,9 +3171,17 @@
   "en": "Hash band 2: Often",
   "t": "แถบแฮช 2: บ่อย"
  },
+ "7e055772a358": {
+  "en": "Midridge Ponds",
+  "t": "สระมิดริดจ์"
+ },
  "7e0c9c963567": {
   "en": "Sanbi SouthWest",
-  "t": "ประตูตะวันตกเฉียงใต้ซันบี"
+  "t": "ซันบีตะวันตกเฉียงใต้"
+ },
+ "7e18f379a2d4": {
+  "en": "Cruro Forests, east",
+  "t": "ป่าครูโร ฝั่งตะวันออก"
  },
  "7e708a7290f8": {
   "en": "Elevator Guild",
@@ -3019,6 +3267,10 @@
   "en": "Cruro Swamps, Forkwaters",
   "t": "บึงครูโร, ลำน้ำแยก"
  },
+ "82e6a93a2003": {
+  "en": "Forway South",
+  "t": "ฟอร์เวย์ใต้"
+ },
  "83032be84a8a": {
   "en": "Read more: Fauna › Ambiru",
   "t": "อ่านเพิ่มเติม: สัตว์ › แอมบิรุ"
@@ -3038,6 +3290,18 @@
  "8353be3510a0": {
   "en": "Fixed Price Hostel",
   "t": "โฮสเทลราคาตายตัว"
+ },
+ "8365c55865ad": {
+  "en": "Triangle Forests, south",
+  "t": "ป่าไทรแองเกิล ฝั่งใต้"
+ },
+ "839d8669248c": {
+  "en": "Sanbi Central",
+  "t": "ซันบีกลาง"
+ },
+ "83a1cee83e1f": {
+  "en": "West landing",
+  "t": "ท่าขึ้นฝั่งตะวันตก"
  },
  "840531a68e86": {
   "en": "Legunia, Winga, Wozen",
@@ -3063,6 +3327,10 @@
   "en": "Scroll or drag to move around. Press a point for what is known about it.",
   "t": "เลื่อนหรือลากเพื่อเคลื่อนที่ กดจุดเพื่อดูสิ่งที่รู้เกี่ยวกับจุดนั้น"
  },
+ "84ff3f938e53": {
+  "en": "Traders",
+  "t": "พ่อค้า"
+ },
  "851d564d103d": {
   "en": "Move Sucker Lady: Alt+Up or Alt+Down",
   "t": "ย้าย ซักเกอร์เลดี: Alt+Up หรือ Alt+Down"
@@ -3078,6 +3346,10 @@
  "85be99e935a5": {
   "en": "Fireplaces",
   "t": "เตาไฟ"
+ },
+ "85ea2fabc46a": {
+  "en": "The map could not be loaded. Check your connection and reload the page.",
+  "t": "โหลดแผนที่ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วโหลดหน้าใหม่"
  },
  "861c8b29e6d6": {
   "en": "deep green, then light blue, to the north edge",
@@ -3103,6 +3375,10 @@
   "en": "Flora · Non-Fruit Trees",
   "t": "พืช · ไม้ยืนต้นที่ไม่มีผล"
  },
+ "8664ec00f1ea": {
+  "en": "Small roads to villages",
+  "t": "ถนนเล็กไปหมู่บ้าน"
+ },
  "8688c302cbf0": {
   "en": "Cruro Forests · Delta Forests · Endless Forest · Sanbi Forests · Triangle Forests",
   "t": "ป่าครูโร · ป่าเดลตา · เอนด์เลสฟอเรสต์ · ป่าซันบี · ป่าไทรแองเกิล"
@@ -3122,6 +3398,10 @@
  "877749728279": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-bagarisa-brothers\">",
   "t": "ความโปร่งใส <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-bagarisa-brothers\">"
+ },
+ "8784b83c9d66": {
+  "en": "What was found",
+  "t": "สิ่งที่พบ"
  },
  "87a7f609bd3a": {
   "en": "Shared Wagon",
@@ -3155,6 +3435,10 @@
   "en": "Falling Rock Tavern",
   "t": "โรงเตี๊ยมหินร่วง"
  },
+ "88bb0116b53a": {
+  "en": "Road circle",
+  "t": "วงบนถนน"
+ },
  "88c567933190": {
   "en": "Whiteland Sea",
   "t": "ทะเลไวต์แลนด์"
@@ -3178,6 +3462,10 @@
  "897881f97f36": {
   "en": "Move Gyut: Alt+Up or Alt+Down",
   "t": "ย้าย กยุต: Alt+Up หรือ Alt+Down"
+ },
+ "89a9196298d9": {
+  "en": "No faction holds this ground",
+  "t": "ไม่มีกลุ่มใดครองพื้นที่นี้"
  },
  "89b043e519bd": {
   "en": "Also found",
@@ -3206,6 +3494,10 @@
  "8b26ece3b862": {
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#f3d58a\"></span>Hash band 4: Rare",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#f3d58a\"></span>แถบแฮช 4: หายาก"
+ },
+ "8b3691c088d3": {
+  "en": "Tolerideme North",
+  "t": "โทเลอริดีมเหนือ"
  },
  "8b6300d965ca": {
   "en": "The Corkscrew &amp; Shovel",
@@ -3251,6 +3543,10 @@
   "en": "Read more: Fauna › Cinika",
   "t": "อ่านเพิ่มเติม: สัตว์ › ซินิกา"
  },
+ "8ce28f69aa19": {
+  "en": "Freeish Forests, south",
+  "t": "ป่าฟรีอิช ฝั่งใต้"
+ },
  "8d3c4244b155": {
   "en": "deep blue, by circles 319 and 198",
   "t": "สีน้ำเงินเข้ม ผ่านวงที่ 319 และ 198"
@@ -3266,6 +3562,10 @@
  "8dc2918ec2b5": {
   "en": "Read more: Villages › Cocona Island",
   "t": "อ่านเพิ่มเติม: หมู่บ้าน › เกาะโคโคนา"
+ },
+ "8dca608748d9": {
+  "en": "Freeish West",
+  "t": "ฟรีอิชตะวันตก"
  },
  "8e4e0408b8f6": {
   "en": "pearls",
@@ -3290,6 +3590,10 @@
  "8f2962f9cb5b": {
   "en": "Read more: Lands › Newland",
   "t": "อ่านเพิ่มเติม: ดินแดน › นิวแลนด์"
+ },
+ "8f625382acaa": {
+  "en": "Landmark",
+  "t": "สถานที่สำคัญ"
  },
  "900922d3c3c8": {
   "en": "The wilds between Forway and Sanbi: alongside Deltacross and up its river, the shore to Sanbi, and north of Sanbi along the cliff and the river by Waterfall",
@@ -3319,6 +3623,10 @@
   "en": "Read more: Kingdoms › Sanbi (Sanbian)",
   "t": "อ่านเพิ่มเติม: อาณาจักร › ซันบี (ซันเบียน)"
  },
+ "9176b4056a3b": {
+  "en": "Mid Gandew",
+  "t": "มิดแกนดิว"
+ },
  "91975788e15f": {
   "en": "Ganyrami Bay, Midwater",
   "t": "อ่าวแกนีรามี, น่านน้ำกลาง"
@@ -3326,6 +3634,10 @@
  "91b6a0a06b8e": {
   "en": "Move Selazara: Alt+Up or Alt+Down",
   "t": "ย้าย เซลาซารา: Alt+Up หรือ Alt+Down"
+ },
+ "91bd9d7fdbbd": {
+  "en": "Economic regions",
+  "t": "เขตเศรษฐกิจ"
  },
  "91c9b80ee041": {
   "en": "<b>Habitat, in the World Lore:</b> Ponds: the Freeish Lakes, Sweetlake and the Flatland Lakes. Also in coastal areas.",
@@ -3355,6 +3667,10 @@
   "en": "<b>Habitat, in the World Lore:</b> Rarely found between Flatland and Forway. Virtually always found as lone trees, and never found amongst other trees.",
   "t": "<b>ถิ่นที่อยู่ ตามตำนานโลก:</b> พบได้ยากระหว่างแฟลตแลนด์กับฟอร์เวย์ แทบจะพบเป็นต้นเดี่ยวเสมอ และไม่เคยพบปนกับต้นไม้อื่น"
  },
+ "92a3118ff040": {
+  "en": "North gate",
+  "t": "ประตูเหนือ"
+ },
  "92b65d3fedf5": {
   "en": "Water Mills",
   "t": "วอเตอร์มิลส์"
@@ -3374,6 +3690,10 @@
  "938879e5a6ab": {
   "en": "deep blue, then teal up the river, then deep green through the swamps",
   "t": "สีน้ำเงินเข้ม แล้วสีเขียวอมน้ำเงินทวนแม่น้ำขึ้นไป จากนั้นสีเขียวเข้มผ่านหนองน้ำ"
+ },
+ "938bab88ac47": {
+  "en": "West gate",
+  "t": "ประตูตะวันตก"
  },
  "9453a96147c4": {
   "en": "Lishies Eater",
@@ -3478,6 +3798,10 @@
  "975bc5957483": {
   "en": "Freeish to Ganyrami (3)",
   "t": "ฟรีอิช ถึง แกนีรามี (3)"
+ },
+ "97c91a844092": {
+  "en": "Forway gate",
+  "t": "ประตูฟอร์เวย์"
  },
  "97f4d92d60c0": {
   "en": "Minala to Fork Point: 3 circles <span class=\"layer-map__look\">(teal, up the river)</span>",
@@ -3603,6 +3927,10 @@
   "en": "Flatland to Gandew: 10 circles <span class=\"layer-map__look\">(yellow by Flatland, then golden)</span>",
   "t": "แฟลตแลนด์ ถึง แกนดิว: 10 วง <span class=\"layer-map__look\">(สีเหลืองแถวแฟลตแลนด์ แล้วสีทอง)</span>"
  },
+ "9d0343ec38d0": {
+  "en": "Day and night",
+  "t": "กลางวันและกลางคืน"
+ },
  "9d1c4e5aa063": {
   "en": "City · Ruins",
   "t": "เมือง · ซากปรักหักพัง"
@@ -3623,6 +3951,10 @@
   "en": "Flatland Lakes",
   "t": "ทะเลสาบแฟลตแลนด์"
  },
+ "9d3b60d6f49e": {
+  "en": "The travel planner could not be loaded. Check your connection and reload the page.",
+  "t": "โหลดตัววางแผนการเดินทางไม่ได้ ตรวจสอบการเชื่อมต่อแล้วโหลดหน้าใหม่"
+ },
  "9d69a5d5d375": {
   "en": "The water is crossed by the shared boat.",
   "t": "ข้ามน้ำด้วยเรือรวม"
@@ -3630,6 +3962,10 @@
  "9d79d4d7b745": {
   "en": "<b>Habitat, in the World Lore:</b> Nowadays, they only exist within the Gandew Kingdom and out in the wild in the high up mountains that separate the desert (Old Fuhrair) ~4 km-~6 km. They would suffocate in their own fur at altitudes &lt; 4km, or the humidity would spoil their fur. They were meant for high altitudes. Hash Woolies, bigger and tougher, sometimes stray down and drown in the mountain rivers.",
   "t": "<b>ถิ่นที่อยู่ ตามตำนานโลก:</b> ทุกวันนี้พวกมันมีอยู่เฉพาะในอาณาจักรแกนดิว และในธรรมชาติบนภูเขาสูงที่กั้นทะเลทราย (โอลด์ฟูแรร์) ~4 กม.-~6 กม. พวกมันจะหายใจไม่ออกในขนของตัวเองที่ระดับความสูง &lt; 4 กม. หรือความชื้นจะทำให้ขนเสีย พวกมันถูกสร้างมาเพื่อที่สูง วูลลีแฮชที่ตัวใหญ่และแข็งแรงกว่าบางครั้งก็หลงลงมาแล้วจมน้ำตายในแม่น้ำบนภูเขา"
+ },
+ "9d87fbc270ab": {
+  "en": "South quay",
+  "t": "ท่าเทียบเรือใต้"
  },
  "9d909bd058bd": {
   "en": "Waterfall to Wingarest: 4 circles <span class=\"layer-map__look\">(teal)</span>",
@@ -3646,6 +3982,10 @@
  "9dd25eab6607": {
   "en": "Fish Gut Triage",
   "t": "โรงคัดไส้ปลา"
+ },
+ "9def43a86a25": {
+  "en": "The desert’s fringe, toward Forway and down to Sweetlake",
+  "t": "ชายขอบทะเลทราย ไปทางฟอร์เวย์และลงไปถึงสวีตเลก"
  },
  "9e7e959af6af": {
   "en": "↙ Woodland",
@@ -3714,6 +4054,14 @@
  "a0d711a570d3": {
   "en": "Read more: Villages › Tojame",
   "t": "อ่านเพิ่มเติม: หมู่บ้าน › โทจาเม"
+ },
+ "a0e05aa110d6": {
+  "en": "Sanbi Forests, east",
+  "t": "ป่าซันบี ฝั่งตะวันออก"
+ },
+ "a0ece928df83": {
+  "en": "Low Gandew",
+  "t": "โลว์แกนดิว"
  },
  "a1180e2f2d91": {
   "en": "deep blue",
@@ -3794,6 +4142,10 @@
  "a379c1589563": {
   "en": "Flinga, Hifuna Wood People, Hifuna Yabuca, Kumurso, Teefyro",
   "t": "ฟลิงกา, ฮิฟูนาวูดพีเพิล, ฮิฟูนายาบูกา, คุมูร์โซ, ทีฟีโร"
+ },
+ "a37f43474162": {
+  "en": "Upper city",
+  "t": "เมืองบน"
  },
  "a385c8e09c62": {
   "en": "Midwater · Sanbi Bay",
@@ -3967,6 +4319,10 @@
   "en": "Quarry #3",
   "t": "เหมืองหิน #3"
  },
+ "a9a13cbf4f8a": {
+  "en": "Found here too",
+  "t": "พบที่นี่ด้วย"
+ },
  "a9a2858ba736": {
   "en": "Fogwater · Whiteland Sea",
   "t": "น่านน้ำหมอก · ทะเลไวต์แลนด์"
@@ -3974,6 +4330,14 @@
  "a9cd62dacbc0": {
   "en": "Read more: Fauna › Lansha",
   "t": "อ่านเพิ่มเติม: สัตว์ › ลันชา"
+ },
+ "a9d55cf1a8a7": {
+  "en": "Show on the map",
+  "t": "แสดงบนแผนที่"
+ },
+ "aa1e197b17e1": {
+  "en": "Forway NorthEast",
+  "t": "ฟอร์เวย์ตะวันออกเฉียงเหนือ"
  },
  "aa650b563b5d": {
   "en": "Soul Energy School",
@@ -3999,6 +4363,10 @@
   "en": "No Shared Boat goes that way, only a Private Boat.",
   "t": "ไม่มีเรือรวมไปทางนั้น มีแต่เรือส่วนตัว"
  },
+ "ab2d96c48c9c": {
+  "en": "Show everything",
+  "t": "แสดงทั้งหมด"
+ },
  "ab832e12f94f": {
   "en": "Lukewarm's water is piped underground into Wingarest. Tolerideme's villages sit on its islands. Most people catch their Fihi up here. It feeds the fall at Waterfall and Fost Run below it.",
   "t": "น้ำของลุคแวร์มถูกส่งผ่านท่อใต้ดินเข้าไปในวิงกาเรสต์ หมู่บ้านของโทเลอริดีมตั้งอยู่บนเกาะของมัน คนส่วนใหญ่จับฟีฮีกันบนนี้ มันส่งน้ำให้น้ำตกที่วอเตอร์ฟอลล์และธารฟอสต์ด้านล่าง"
@@ -4015,6 +4383,10 @@
   "en": "See-through: Unnamed villages",
   "t": "ความโปร่งใส: หมู่บ้านไร้ชื่อ"
  },
+ "ac012800dded": {
+  "en": "On the road {routes}",
+  "t": "บนถนน {routes}"
+ },
  "ac1dc922b2af": {
   "en": "Big Wingas, Domar Carbey, Pink Winga, Walking Flathead, Walking {X} Flesh, Walking {X} Skin, Wood People, Wood Yabuca",
   "t": "บิ๊กวิงกา, โดมาร์คาร์บีย์, พิงก์วิงกา, วอล์กกิงแฟลตเฮด, วอล์กกิง {X} เฟลช, วอล์กกิง {X} สกิน, วูดพีเพิล, วูดยาบูกา"
@@ -4026,6 +4398,10 @@
  "ac4b77c7c28c": {
   "en": "The world map of Vraki: the Four Kingdoms, their cities, roads, lakes and seas.",
   "t": "แผนที่โลกของวรากี: สี่อาณาจักร พร้อมเมือง ถนน ทะเลสาบ และทะเลของพวกเขา"
+ },
+ "ac6d15258e5a": {
+  "en": "South landing",
+  "t": "ท่าขึ้นฝั่งใต้"
  },
  "acc6ba963a5b": {
   "en": "See-through: Villages",
@@ -4123,6 +4499,14 @@
   "en": "Lazy Morning Hotel",
   "t": "โรงแรมเช้าขี้เกียจ"
  },
+ "b0b2335a0e88": {
+  "en": "Colours over the map",
+  "t": "สีบนแผนที่"
+ },
+ "b0d351a4389f": {
+  "en": "North-west gate",
+  "t": "ประตูตะวันตกเฉียงเหนือ"
+ },
  "b0d4515d31b7": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">F10</span> Midridge Ponds",
   "t": "<span class=\"layer-map__code\" translate=\"no\">F10</span> สระมิดริดจ์"
@@ -4131,6 +4515,10 @@
   "en": "Midwater, Ganyrami Bay, Whiteland Sea",
   "t": "น่านน้ำกลาง, อ่าวแกนีรามี, ทะเลไวต์แลนด์"
  },
+ "b10fc779e5a3": {
+  "en": "Creature or plant",
+  "t": "สิ่งมีชีวิตหรือพืช"
+ },
  "b11f0d45b397": {
   "en": "Old Wharf",
   "t": "ท่าเรือเก่า"
@@ -4138,6 +4526,10 @@
  "b1875f8978f2": {
   "en": "grey, teal at the delta, then deep blue",
   "t": "สีเทา สีเขียวอมน้ำเงินที่ปากแม่น้ำ แล้วสีน้ำเงินเข้ม"
+ },
+ "b19b06cc0096": {
+  "en": "Hash: {band}",
+  "t": "แฮช: {band}"
  },
  "b1bd3abff9ff": {
   "en": "Move Tobilula: Alt+Up or Alt+Down",
@@ -4150,6 +4542,10 @@
  "b22e12c346e8": {
   "en": "More for Villages",
   "t": "ตัวเลือกเพิ่มเติมของ หมู่บ้าน"
+ },
+ "b248cc9e12dc": {
+  "en": "Gandew Desert, south",
+  "t": "ทะเลทรายแกนดิว ฝั่งใต้"
  },
  "b2518faadfec": {
   "en": "Read more: Kingdoms › Tolerideme (Toleridemian)",
@@ -4206,6 +4602,10 @@
  "b4139b969b41": {
   "en": "Read more: Fauna › Yuyta",
   "t": "อ่านเพิ่มเติม: สัตว์ › ยุยตา"
+ },
+ "b43de0a52ef8": {
+  "en": "Tolerideme South",
+  "t": "โทเลอริดีมใต้"
  },
  "b46124a1e764": {
   "en": "Sanbi Dockyard",
@@ -4311,6 +4711,14 @@
   "en": "<b>Habitat, in the World Lore:</b> Wild mostly around Blood City and Freeish; nurseries across Freeish supply the rest of the kingdoms. They are lone trees that sprout up from small colorful seeds. Tunk people love to live on them.",
   "t": "<b>ถิ่นที่อยู่ ตามตำนานโลก:</b> ต้นที่ขึ้นเองส่วนใหญ่อยู่รอบเมืองบลัดและฟรีอิช เรือนเพาะชำทั่วฟรีอิชส่งให้อาณาจักรที่เหลือ เป็นต้นไม้เดี่ยวที่งอกจากเมล็ดเล็กๆ หลากสี ทรังก์พีเพิลชอบอาศัยอยู่บนต้นพวกนี้"
  },
+ "b87ce8ac3e15": {
+  "en": "North-east dock",
+  "t": "ท่าเรือตะวันออกเฉียงเหนือ"
+ },
+ "b8adde87ec3e": {
+  "en": "Midwater, the middle",
+  "t": "น่านน้ำกลาง ตอนกลาง"
+ },
  "b8bb12acf9c3": {
   "en": "Read more: Lands › Lukewarm",
   "t": "อ่านเพิ่มเติม: ดินแดน › ลุคแวร์ม"
@@ -4415,6 +4823,14 @@
   "en": "Move Bozumola: Alt+Up or Alt+Down",
   "t": "ย้าย โบซูโมลา: Alt+Up หรือ Alt+Down"
  },
+ "be906cdc693b": {
+  "en": "The wooded lower land",
+  "t": "ที่ต่ำที่มีป่าไม้"
+ },
+ "be9db1a98036": {
+  "en": "Lower city",
+  "t": "เมืองล่าง"
+ },
  "beb7fb85ff1d": {
   "en": "See-through: PPs",
   "t": "ความโปร่งใส: PPs"
@@ -4483,6 +4899,10 @@
   "en": "Lukewarm Lake · Tolerideme Sea",
   "t": "ทะเลสาบน้ำอุ่น · ทะเลโทเลอริดีม"
  },
+ "c0bb50b60e1e": {
+  "en": "North-east gate",
+  "t": "ประตูตะวันออกเฉียงเหนือ"
+ },
  "c0bd68d90fe4": {
   "en": "Move Yuyta: Alt+Up or Alt+Down",
   "t": "ย้าย ยุยตา: Alt+Up หรือ Alt+Down"
@@ -4494,6 +4914,10 @@
  "c141d0ebdf01": {
   "en": "Cliffbay to Triangle",
   "t": "คลิฟเบย์ ถึง ไทรแองเกิล"
+ },
+ "c15161174cf5": {
+  "en": "Right gate",
+  "t": "ประตูขวา"
  },
  "c1520e9873a2": {
   "en": "Read more: Villages › Midridge",
@@ -4543,6 +4967,10 @@
   "en": "F5 Forkwaters",
   "t": "F5 ลำน้ำแยก"
  },
+ "c248d37014b0": {
+  "en": "Gandew Desert, the Sunpathing road",
+  "t": "ทะเลทรายแกนดิว ถนนซันพาทธิง"
+ },
  "c274c45ada6b": {
   "en": "Move Cocona: Alt+Up or Alt+Down",
   "t": "ย้าย โคโคนา: Alt+Up หรือ Alt+Down"
@@ -4550,6 +4978,10 @@
  "c27702a7e7c8": {
   "en": "Angry-Jin",
   "t": "แองกรี-จิน"
+ },
+ "c2899065f104": {
+  "en": "Fogwater, the coast",
+  "t": "น่านน้ำหมอก ชายฝั่ง"
  },
  "c2a56906b631": {
   "en": "Read more: Fauna › Monica",
@@ -4622,6 +5054,10 @@
  "c4efafd2feb3": {
   "en": "#5 The Dead Wozen",
   "t": "#5 โวเซนผู้ล่วงลับ"
+ },
+ "c51f8847d694": {
+  "en": "North-west harbour",
+  "t": "อ่าวจอดเรือตะวันตกเฉียงเหนือ"
  },
  "c5266fec659a": {
   "en": "The Floating Egua Hotel",
@@ -4703,6 +5139,10 @@
   "en": "Old Fuhrair Embassy",
   "t": "สถานทูตโอลด์ฟูแรร์"
  },
+ "c751acd54f09": {
+  "en": "Read about {name}",
+  "t": "อ่านเกี่ยวกับ {name}"
+ },
  "c752525dce20": {
   "en": "Blood Lakes, Sweetlake",
   "t": "ทะเลสาบเลือด, สวีตเลก"
@@ -4714,6 +5154,14 @@
  "c76cfa647072": {
   "en": "Move Piratu: Alt+Up or Alt+Down",
   "t": "ย้าย พิราตู: Alt+Up หรือ Alt+Down"
+ },
+ "c77394b252e5": {
+  "en": "Loading the map…",
+  "t": "กำลังโหลดแผนที่…"
+ },
+ "c79fc444078b": {
+  "en": "Fill the screen",
+  "t": "เต็มหน้าจอ"
  },
  "c7ec53942114": {
   "en": "Where the Shared Delta meets Midwater, off Winga Beak.",
@@ -4803,6 +5251,10 @@
   "en": "A way out of the city",
   "t": "ทางออกจากเมือง"
  },
+ "ca1f5cdb8ef1": {
+  "en": "Here: {factions}",
+  "t": "ที่นี่: {factions}"
+ },
  "ca303a1b7d7d": {
   "en": "Sanbi to Waterfall: 5 circles <span class=\"layer-map__look\">(deep blue, then teal up the river)</span>",
   "t": "ซันบี ถึง วอเตอร์ฟอลล์: 5 วง <span class=\"layer-map__look\">(สีน้ำเงินเข้ม แล้วสีเขียวอมน้ำเงินทวนแม่น้ำขึ้นไป)</span>"
@@ -4823,9 +5275,17 @@
   "en": "Minala to Fork Point (3)",
   "t": "มินาลา ถึง ฟอร์กพอยต์ (3)"
  },
+ "cb0c0220a332": {
+  "en": "Lake dock",
+  "t": "ท่าเรือทะเลสาบ"
+ },
  "cb0c5ac4839c": {
   "en": "Name: Canon",
   "t": "ชื่อ: ต้นฉบับ"
+ },
+ "cbe4adb6726b": {
+  "en": "Cruro Forests, north",
+  "t": "ป่าครูโร ฝั่งเหนือ"
  },
  "cc0a4ea91418": {
   "en": "Move Hash: Alt+Up or Alt+Down",
@@ -4935,9 +5395,21 @@
   "en": "<b>Habitat, in the World Lore:</b> Rivers and lakes. Sanbi's swamps (the Cruro Swamps), Fost Run (only young, small ones), the bottom of End Lake, and the lowland rivers: the Forkwaters, Freeish Bay and the Shared Delta.",
   "t": "<b>ถิ่นที่อยู่ ตามตำนานโลก:</b> แม่น้ำและทะเลสาบ บึงของซันบี (บึงครูโร) ธารฟอสต์ (เฉพาะตัวอ่อนตัวเล็ก) ก้นทะเลสาบเอนด์ และแม่น้ำที่ราบต่ำ: ลำน้ำแยก อ่าวฟรีอิช และสามเหลี่ยมปากแม่น้ำร่วม"
  },
+ "d04144dc592c": {
+  "en": "Sanbi Forests, west",
+  "t": "ป่าซันบี ฝั่งตะวันตก"
+ },
  "d06136dc9aa7": {
   "en": "Sandwich to Sanbi",
   "t": "แซนด์วิช ถึง ซันบี"
+ },
+ "d08ff36c94db": {
+  "en": "Fost Run",
+  "t": "ธารฟอสต์"
+ },
+ "d096362e6ddc": {
+  "en": "Freeish East",
+  "t": "ฟรีอิชตะวันออก"
  },
  "d0af9b06097c": {
   "en": "Point of interest · Off the map",
@@ -4946,6 +5418,10 @@
  "d119f8bcd9a3": {
   "en": "Tolerideme Sea",
   "t": "ทะเลโทเลอริดีม"
+ },
+ "d11c222933f5": {
+  "en": "South-east gate",
+  "t": "ประตูตะวันออกเฉียงใต้"
  },
  "d1720b97e228": {
   "en": "Read more: Flora › Hifuna Yabuca",
@@ -5007,6 +5483,10 @@
   "en": "Two Hearts",
   "t": "สองหัวใจ"
  },
+ "d42f7fc1daa9": {
+  "en": "The Delta by Deltacross",
+  "t": "เดลตาข้างเดลตาครอส"
+ },
  "d46c774e7ae2": {
   "en": "Move Wood People: Alt+Up or Alt+Down",
   "t": "ย้าย วูดพีเพิล: Alt+Up หรือ Alt+Down"
@@ -5047,6 +5527,10 @@
   "en": "Sweetlake Blood-Tribe",
   "t": "สวีตเลกบลัดไทรบ์"
  },
+ "d68c289000b1": {
+  "en": "Pictures of the towns",
+  "t": "ภาพของเมือง"
+ },
  "d6a558785084": {
   "en": "Freeish Lakes · Fresh water",
   "t": "ทะเลสาบฟรีอิช · น้ำจืด"
@@ -5062,6 +5546,10 @@
  "d71b86acc82b": {
   "en": "S8 Eastreach",
   "t": "S8 ห้วงน้ำตะวันออก"
+ },
+ "d71bebd98f2c": {
+  "en": "Triangle Forests, north",
+  "t": "ป่าไทรแองเกิล ฝั่งเหนือ"
  },
  "d75d53a1ea65": {
   "en": "Off Freeish's south coast, between Cliffbay and Cocona Island.",
@@ -5087,6 +5575,10 @@
   "en": "Read more: Villages › Topame",
   "t": "อ่านเพิ่มเติม: หมู่บ้าน › โทปาเม"
  },
+ "d90a0f563cb4": {
+  "en": "East ferry landing",
+  "t": "ท่าเรือข้ามฟากตะวันออก"
+ },
  "d92ac39fce7e": {
   "en": "Read more: Lands › Hifuna",
   "t": "อ่านเพิ่มเติม: ดินแดน › ฮิฟูนา"
@@ -5111,6 +5603,10 @@
   "en": "Newland Crossing, Aldemeri Reach, Eastreach, Stormwater",
   "t": "ทางข้ามนิวแลนด์, ห้วงน้ำอัลเดเมรี, ห้วงน้ำตะวันออก, น่านน้ำพายุ"
  },
+ "d9e7d711c658": {
+  "en": "Creatures and plants",
+  "t": "สิ่งมีชีวิตและพืช"
+ },
  "d9fb7efe155f": {
   "en": "<b>Habitat, in the World Lore:</b> The docks of Sanbi, Tastyleaf and Triangle.",
   "t": "<b>ถิ่นที่อยู่ ตามตำนานโลก:</b> ท่าเรือของซันบี เทสตีลีฟ และไทรแองเกิล"
@@ -5119,6 +5615,10 @@
   "en": "Storm-Proof Hotel",
   "t": "โรงแรมกันพายุ"
  },
+ "da3e973427e9": {
+  "en": "Tolerideme Harbor",
+  "t": "ท่าเรือโทเลอริดีม"
+ },
  "da69c261fd57": {
   "en": "Waterfall to Cruro (10)",
   "t": "วอเตอร์ฟอลล์ ถึง ครูโร (10)"
@@ -5126,6 +5626,10 @@
  "da89c0917f41": {
   "en": "Read more: Cities › Sweetlake",
   "t": "อ่านเพิ่มเติม: เมือง › สวีตเลก"
+ },
+ "daa3eefdad57": {
+  "en": "Fuhrair Mountains, south",
+  "t": "เทือกเขาฟูแรร์ ฝั่งใต้"
  },
  "daa5efe67f18": {
   "en": "Off the road",
@@ -5182,6 +5686,10 @@
  "dcbaad702efd": {
   "en": "Where each bandit and black-market faction works. Factions share ground, so their colours overlap; hatched ground is a faction's old ground. Press an area for the faction.",
   "t": "ที่ที่กลุ่มโจรและกลุ่มตลาดมืดแต่ละกลุ่มทำงาน กลุ่มต่างๆ ใช้พื้นที่ร่วมกัน สีจึงซ้อนกัน พื้นที่ลายเส้นคือถิ่นเก่าของกลุ่ม กดที่พื้นที่เพื่อดูกลุ่มนั้น"
+ },
+ "dcd56582339f": {
+  "en": "South-east pier",
+  "t": "สะพานท่าเรือตะวันออกเฉียงใต้"
  },
  "dcfb44253308": {
   "en": "Read more: Lands › Bahyum",
@@ -5242,6 +5750,10 @@
  "df11ef87ace9": {
   "en": "Read more: Villages › Green Sea",
   "t": "อ่านเพิ่มเติม: หมู่บ้าน › กรีนซี"
+ },
+ "df3a33ea9d8d": {
+  "en": "River dock",
+  "t": "ท่าเรือแม่น้ำ"
  },
  "df43a933e008": {
   "en": "Endless Forest, Triangle Forests",
@@ -5335,6 +5847,10 @@
   "en": "Freeish to Deltacross: 5 circles <span class=\"layer-map__look\">(orange, then teal into Deltacross)</span>",
   "t": "ฟรีอิช ถึง เดลตาครอส: 5 วง <span class=\"layer-map__look\">(สีส้ม แล้วสีเขียวอมน้ำเงินเข้าเดลตาครอส)</span>"
  },
+ "e1f86374b05a": {
+  "en": "West dock",
+  "t": "ท่าเรือตะวันตก"
+ },
  "e2305d0674eb": {
   "en": "Fost Eye Inn",
   "t": "โรงเตี๊ยมตาฟอสต์"
@@ -5346,6 +5862,14 @@
  "e2a7351ad7db": {
   "en": "Egua upkeep",
   "t": "ค่าดูแลเอกัว"
+ },
+ "e2afcc5a8b36": {
+  "en": "Guest Hut landing",
+  "t": "ท่าขึ้นฝั่งกระท่อมรับแขก"
+ },
+ "e2cabad61164": {
+  "en": "{danger}: {level}",
+  "t": "{danger}: {level}"
  },
  "e2e6c4a8f42b": {
   "en": "Blood Lakes",
@@ -5362,6 +5886,10 @@
  "e34770310ca5": {
   "en": "<b>Habitat, in the World Lore:</b> Cruro Swamps and Forkwaters. Shallows.",
   "t": "<b>ถิ่นที่อยู่ ตามตำนานโลก:</b> บึงครูโรและลำน้ำแยก น้ำตื้น"
+ },
+ "e348f4a79771": {
+  "en": "Map. Drag it or use the arrow keys to move it, press a place to pick it. Plus and minus zoom.",
+  "t": "แผนที่ ลากหรือใช้ปุ่มลูกศรเพื่อเลื่อน กดสถานที่เพื่อเลือก ปุ่มบวกและลบใช้ซูม"
  },
  "e355c3aade18": {
   "en": "WhiteLeaf Hotel/Tavern",
@@ -5386,6 +5914,10 @@
  "e47e407160e7": {
   "en": "Sweetlake to Blood (5)",
   "t": "สวีตเลก ถึง บลัด (5)"
+ },
+ "e494f65089c7": {
+  "en": "Forway Central",
+  "t": "ฟอร์เวย์กลาง"
  },
  "e49aa068acd7": {
   "en": "Shore Cast Inn",
@@ -5414,6 +5946,10 @@
  "e54dbe5e8c63": {
   "en": "F8 Blood Lakes",
   "t": "F8 ทะเลสาบเลือด"
+ },
+ "e5904db56d73": {
+  "en": "Forway West",
+  "t": "ฟอร์เวย์ตะวันตก"
  },
  "e5b75a74c54d": {
   "en": "<b>Habitat, in the World Lore:</b> More often found in the south, near Freeish. Farmed heavily over there. Other kingdoms don’t seem to really partake on it.",
@@ -5515,6 +6051,10 @@
   "en": "The lowlands",
   "t": "ที่ราบต่ำ"
  },
+ "e969ceaa6f92": {
+  "en": "Midwater, the coast",
+  "t": "น่านน้ำกลาง ชายฝั่ง"
+ },
  "e9be995e3a43": {
   "en": "Also found here",
   "t": "พบที่นี่ด้วย"
@@ -5559,6 +6099,18 @@
   "en": "Sandwich to Endlessfog",
   "t": "แซนด์วิช ถึง เอนด์เลสฟอก"
  },
+ "eb28b8bd2e08": {
+  "en": "Fuhrair Mountains, north",
+  "t": "เทือกเขาฟูแรร์ ฝั่งเหนือ"
+ },
+ "eb3abea5a3a2": {
+  "en": "Alcohol District",
+  "t": "เขตแอลกอฮอล์"
+ },
+ "eb786b4885c5": {
+  "en": "Flingas",
+  "t": "ฟลิงกา"
+ },
  "eb8553398925": {
   "en": "Read more: Villages › Minala",
   "t": "อ่านเพิ่มเติม: หมู่บ้าน › มินาลา"
@@ -5579,6 +6131,14 @@
   "en": "<span class=\"layer-map__code\" translate=\"no\">F8</span> Blood Lakes",
   "t": "<span class=\"layer-map__code\" translate=\"no\">F8</span> ทะเลสาบเลือด"
  },
+ "ec06b707b37c": {
+  "en": "Once here: {factions}",
+  "t": "เคยอยู่ที่นี่: {factions}"
+ },
+ "ec47d7f919f8": {
+  "en": "Forway North",
+  "t": "ฟอร์เวย์เหนือ"
+ },
  "ec48822243cc": {
   "en": "Read more: Flora › Basi",
   "t": "อ่านเพิ่มเติม: พืช › บาซี"
@@ -5595,9 +6155,17 @@
   "en": "Read more: Villages › Tocame",
   "t": "อ่านเพิ่มเติม: หมู่บ้าน › โทคาเม"
  },
+ "ed61aa87a1de": {
+  "en": "Every faction",
+  "t": "ทุกกลุ่ม"
+ },
  "ed778f7ca19b": {
   "en": "Move Beer Balls (and alike): Alt+Up or Alt+Down",
   "t": "ย้าย เบียร์บอลส์ (และพวกคล้ายกัน): Alt+Up หรือ Alt+Down"
+ },
+ "ed9b55332e97": {
+  "en": "Centre pier",
+  "t": "สะพานท่าเรือกลาง"
  },
  "edb5f867007e": {
   "en": "Move Pink Winga: Alt+Up or Alt+Down",
@@ -5610,6 +6178,10 @@
  "edce31dc1da2": {
   "en": "Count food",
   "t": "นับค่าอาหาร"
+ },
+ "edd0583b2169": {
+  "en": "Pictures of the towns (drafts)",
+  "t": "ภาพของเมือง (ฉบับร่าง)"
  },
  "edf8f1684eb2": {
   "en": "Deltacross ferry",
@@ -5755,6 +6327,10 @@
   "en": "Read more: Beasts › Wood People",
   "t": "อ่านเพิ่มเติม: สัตว์อสูร › วูดพีเพิล"
  },
+ "f41e04f989bf": {
+  "en": "The Freeish Lakes",
+  "t": "ทะเลสาบฟรีอิช"
+ },
  "f4416e51afbd": {
   "en": "#6 Miirin's cookery",
   "t": "#6 ร้านอาหารของมีริน"
@@ -5803,6 +6379,10 @@
   "en": "Wrong Feet Hostel",
   "t": "โฮสเทลเท้าผิดข้าง"
  },
+ "f6412b190634": {
+  "en": "Land regions",
+  "t": "เขตบนบก"
+ },
  "f6660b5d15d0": {
   "en": "Read more: Sanbi › The Biggest Catch",
   "t": "อ่านเพิ่มเติม: ซันบี › ปลาตัวใหญ่ที่สุด"
@@ -5837,7 +6417,7 @@
  },
  "f76d32233b73": {
   "en": "Sanbi West",
-  "t": "ประตูตะวันตกซันบี"
+  "t": "ซันบีตะวันตก"
  },
  "f76f1d908ddb": {
   "en": "Ways out <span class=\"layer-map__count\">5</span>",
@@ -5854,6 +6434,10 @@
  "f820ddc750e7": {
   "en": "Read more: Villages › New Freeish",
   "t": "อ่านเพิ่มเติม: หมู่บ้าน › นิวฟรีอิช"
+ },
+ "f82a3965b47c": {
+  "en": "South gate",
+  "t": "ประตูใต้"
  },
  "f852d0e4eec2": {
   "en": "S4 Deltamouth",
@@ -5890,6 +6474,10 @@
  "f9383b6aca3c": {
   "en": "Fauna · Herbivores",
   "t": "สัตว์ · สัตว์กินพืช"
+ },
+ "f98e383f7976": {
+  "en": "South harbour",
+  "t": "อ่าวจอดเรือใต้"
  },
  "f98fa62eb44f": {
   "en": "Gandew to Sundeath: 19 circles <span class=\"layer-map__look\">(golden, then yellow by Sundeath)</span>",

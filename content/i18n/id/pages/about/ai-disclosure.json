@@ -11,6 +11,10 @@
   "en": "<a href=\"content/facts\">content/facts</a> (what is true about the places that change, for the games)",
   "t": "<a href=\"content/facts\">content/facts</a> (apa yang benar tentang tempat-tempat yang berubah, untuk gim-gimnya)"
  },
+ "0f20dd2e0d8f": {
+  "en": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"src\">src/</a> (the pages, in Astro), <a href=\"site\">site/</a> (CSS and JavaScript)",
+  "t": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"src\">src/</a> (halaman-halamannya, dengan Astro), <a href=\"site\">site/</a> (CSS dan JavaScript)"
+ },
  "1014c3427fd9": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> workflow.",
   "t": "Alur kerja <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>."
@@ -103,6 +107,10 @@
   "en": "content/alt-text.json",
   "t": "content/alt-text.json"
  },
+ "4395ca364726": {
+  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art, or made from it as the next point says. The AI only resized and converted copies for the web. On the World Map page, everything on top of the map is data drawn by the script of Vraki Atlas's map (<code>content/shared-map/</code>), the same data as <code>content/world-map.json</code> and <code>content/water-regions.json</code> (see below): circles, outlines, labels and points. The banners-and-names layer is the series' own map with names, with every pixel that matches the map without names made see-through by the build; nothing in it is drawn by the AI. The two map pictures in Legacy are unchanged. The pixel pictures of the cities in <code>content/city-views/</code> are drawn by code the AI wrote, for the games. On this website they are only on the World Map page, marked as drafts: Sanbi's on its card, and all of them as a layer that is off to begin with.",
+  "t": "<strong>Tidak ada gambar buatan AI.</strong> Setiap gambar adalah karya seni seri ini yang sudah ada, atau dibuat darinya seperti yang dikatakan poin berikutnya. AI hanya mengubah ukuran dan mengonversi salinan untuk web. Di halaman Peta Dunia, semua yang ada di atas peta adalah data yang digambar skrip peta Vraki Atlas (<code>content/shared-map/</code>), data yang sama dengan <code>content/world-map.json</code> dan <code>content/water-regions.json</code> (lihat di bawah): lingkaran, garis tepi, label, dan titik. Lapisan panji dan nama adalah peta bernama milik seri ini sendiri, dengan setiap piksel yang sama dengan peta tanpa nama dibuat transparan oleh build; tidak ada di dalamnya yang digambar AI. Dua gambar peta di Legacy tidak diubah. Gambar piksel kota-kota di <code>content/city-views/</code> digambar oleh kode yang ditulis AI, untuk gim-gimnya. Di situs web ini, gambar-gambar itu hanya ada di halaman Peta Dunia dan ditandai sebagai draf: gambar Sanbi di kartunya, dan semuanya sebagai lapisan yang awalnya mati."
+ },
  "43de76ff3543": {
   "en": "<strong>Coded by the AI; nothing on it is written by the AI except the interface words.</strong> At every build it collects the dates already written in his files: the Story Chronology's subs, the characters' birthdays, every other date in the World Lore, dates said inside the novels, and lines that name a year. Each one is shown as his own line (or the sentence around it), with a link to where it is written. The months, weekdays and Earth dates come from his calendar workbook; the weekday of a date is counted, not written. A date with no year in the notes is shown in the story's year and says so.",
   "t": "<strong>Dikodekan oleh AI; tidak ada yang ditulis AI di sana selain kata-kata antarmuka.</strong> Setiap kali build, ia mengumpulkan tanggal yang sudah tertulis di berkas-berkasnya: subbab Kronologi Cerita, ulang tahun para tokoh, setiap tanggal lain di lore dunia, tanggal yang disebut di dalam novel, dan baris yang menyebut tahun. Masing-masing ditampilkan sebagai barisnya sendiri (atau kalimat di sekitarnya), dengan tautan ke tempat ia ditulis. Bulan, hari dalam seminggu, dan tanggal Bumi berasal dari buku kerja kalendernya; hari dari suatu tanggal dihitung, bukan ditulis. Tanggal tanpa tahun di catatan ditampilkan di tahun cerita dan disebutkan demikian."
@@ -143,9 +151,17 @@
   "en": "Path",
   "t": "Jalur"
  },
+ "5419ae1b74e6": {
+  "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Since 2026-12-24 every border is a zone's (<a href=\"content/zones.json\">content/zones.json</a>): the AI drew the 53 zones from the borders he had already drawn or ruled, and he approved them. Which World Lore entry each point links to is looked up by name at build time. The page and <code>tools/world_map.py</code> are AI-written. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
+  "t": "<strong>Dibaca oleh AI, bukan ditulis olehnya.</strong> Nama, posisi, dan angka disalin dari lapisan berkasnya persis seperti yang ia tulis (termasuk salah ketik, dicantumkan di bawah <code>questions</code>). Lingkaran jalan ditemukan pada gambarnya lewat warna dan dicocokkan dengan tabel rute oleh skrip. Skrip melewatkan tiga lingkaran (dua di bawah mercusuar, satu terpotong tepi peta), yang ditemukan pada 2026-12-09 (issue #192); dengan itu, 33 dari 35 jalan cocok dengan angka tabel sebagai rantai lingkaran yang rapi. Dua lainnya ia putuskan dari gambar bernomor: Sanbi ke Tastyleaf 26, dan Sundeath ke Sweetlake 7 karena kota itu sendiri tidak dihitung (angka 7 itu tafsiran AI atas jawabannya, menunggu konfirmasinya). Dua versi sebelumnya dari baris ini salah: satu menyebut ke-35 jalan cocok (skrip membengkokkan enam rantai demi mencapai angka tabel), dan satu lagi memberi Sanbi ke Tastyleaf 25, Sanbi ke Endlessfog 12, dan Sanbi ke Triangle 18, yang ia putuskan dari gambar yang masing-masing kehilangan satu lingkaran tersembunyi. Wilayah ekonomi adalah garis tepi yang ia gambar tangan lalu diubah menjadi bentuk. Sejak 2026-12-24, setiap batas adalah batas sebuah zona (<a href=\"content/zones.json\">content/zones.json</a>): AI menggambar ke-53 zona dari batas-batas yang sudah ia gambar atau putuskan, dan ia menyetujuinya. Entri lore dunia mana yang ditautkan setiap titik dicari berdasarkan nama saat build. Halaman dan <code>tools/world_map.py</code> ditulis AI. Cara membacanya: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>."
+ },
  "5483f8f74330": {
   "en": "Alt text, for accessibility",
   "t": "Teks alt, untuk aksesibilitas"
+ },
+ "57f5587d452a": {
+  "en": "<strong>The world map was drawn by people, and its seasons were made with AI.</strong> Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change the map's own layers, so that it has a spring, a fall, a winter and snowy days, and above all to turn one season into the next. No image model was used, and the original map is unchanged. How and why is in <a href=\"https://www.husbandoutworld.com/writers-room/#seasons\" rel=\"noopener\">The Writers' Room</a>.",
+  "t": "<strong>Peta dunia digambar oleh manusia, dan musimnya dibuat dengan AI.</strong> Mitsukiven dan Feiourm menggambar peta dunia yang asli. Di atasnya, AI dipakai untuk mengubah lapisan peta itu sendiri, supaya peta punya musim semi, musim gugur, musim dingin, dan hari bersalju, dan terutama untuk mengubah satu musim menjadi musim berikutnya. Tidak ada model gambar yang dipakai, dan peta aslinya tidak berubah. Bagaimana dan mengapa ada di <a href=\"https://www.husbandoutworld.com/writers-room/#seasons\" rel=\"noopener\">Ruang Penulis</a>."
  },
  "580e0634e11b": {
   "en": "Novel pages",
@@ -243,6 +259,10 @@
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>Terjemahan ditulis oleh AI, dan setiap halaman terjemahan menyatakannya.</strong> Situs web ini juga tersedia dalam bahasa lain (pilih salah satu di Pengaturan). Claude menerjemahkan teks penulis lebih dulu (bukan terjemahan mesin secara langsung), mengikuti aturan penulis: nama ditulis sesuai bunyinya, tidak pernah diterjemahkan. Setiap halaman terjemahan memuat spanduk yang menyatakan bahwa halaman itu diterjemahkan oleh AI dari karya asli, dengan tautan ke versi asli bahasa Inggris. Bahasa Inggris adalah sumbernya; jika terjemahan dan bahasa Inggris bertentangan, bahasa Inggris yang berlaku."
  },
+ "8a1586572454": {
+  "en": "<strong>The code is AI-written,</strong> at Deovandski's direction (2026-12-26: one map for every website). It draws what is in the data and nothing else.",
+  "t": "<strong>Kodenya ditulis AI,</strong> atas arahan Deovandski (2026-12-26: satu peta untuk semua situs web). Kode itu menggambar apa yang ada di data dan tidak lebih."
+ },
  "8a6ae07cd8db": {
   "en": "The three volumes of Arc #1 (human).",
   "t": "Tiga jilid Arc #1 (manusia)."
@@ -299,6 +319,10 @@
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
   "t": "Situs web repo ini dibangun dengan asisten AI, <strong>Claude</strong> (dari Anthropic), berdasarkan karya asli #HusbandOutWorld. Halaman ini menjelaskan dengan jelas bagian mana yang merupakan hasil kerja manusia, bagian mana yang ditulis AI, dan bagaimana keduanya menyatu."
  },
+ "9f5ddc14185c": {
+  "en": "<a href=\"content/shared-map\">content/shared-map</a> (the map and the trip planner on that page)",
+  "t": "<a href=\"content/shared-map\">content/shared-map</a> (peta dan perencana perjalanan di halaman itu)"
+ },
  "a1548d56866e": {
   "en": "The illustrations (human).",
   "t": "Ilustrasi (manusia)."
@@ -326,6 +350,10 @@
  "ac9104717ef5": {
   "en": "Which parts of this website are human work, which parts an AI wrote, and how they fit together.",
   "t": "Bagian mana dari situs web ini yang merupakan hasil kerja manusia, bagian mana yang ditulis AI, dan bagaimana keduanya menyatu."
+ },
+ "ad646716228c": {
+  "en": "The world map drawn by Mitsukiven and Feiourm (human), Deovandski's idea and rulings (2026-12-26), through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "Peta dunia yang digambar oleh Mitsukiven dan Feiourm (manusia), ide dan keputusan Deovandski (2026-12-26), melalui <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>."
  },
  "ae796b80756f": {
   "en": "<a href=\"tools/pwa.py\">tools/pwa.py</a>, <a href=\"site/sw.js\">site/sw.js</a> (installable app)",
@@ -359,6 +387,10 @@
   "en": "Legacy/Behind The Scenes/World Lore Q&amp;A",
   "t": "Legacy/Behind The Scenes/World Lore Q&amp;A"
  },
+ "bb0a8d1dc8c4": {
+  "en": "<a href=\"content/seasons\">content/seasons</a> (the world map in spring, fall, winter and snow), the map with the year (<a href=\"tools/seasons.py\">tools/seasons.py</a>) and its pictures in <code>content/writers-room/</code>",
+  "t": "<a href=\"content/seasons\">content/seasons</a> (peta dunia di musim semi, gugur, dingin, dan bersalju), peta dengan tahunnya (<a href=\"tools/seasons.py\">tools/seasons.py</a>), dan gambar-gambarnya di <code>content/writers-room/</code>"
+ },
  "bb43a9e8dd97": {
   "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Since 2026-12-24 every border is a zone's (<a href=\"content/zones.json\">content/zones.json</a>): the AI drew the 53 zones from the borders he had already drawn or ruled, and he approved them. Which World Lore entry each point links to is looked up by name at build time. The page, the layer map component and <code>tools/world_map.py</code> are AI-written; the copy of the map published for other sites (<code>/data/world-map.html</code>, #196) is the same markup, written by the same build. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
   "t": "<strong>Dibaca oleh AI, bukan ditulis olehnya.</strong> Nama, posisi, dan angka disalin dari lapisan berkasnya persis seperti yang ia tulis (termasuk salah ketik, dicantumkan di bawah <code>questions</code>). Lingkaran jalan ditemukan pada gambarnya lewat warna dan dicocokkan dengan tabel rute oleh skrip. Skrip melewatkan tiga lingkaran (dua di bawah mercusuar, satu terpotong tepi peta), yang ditemukan pada 2026-12-09 (issue #192); dengan itu, 33 dari 35 jalan cocok dengan angka tabel sebagai rantai lingkaran yang rapi. Dua lainnya ia putuskan dari gambar bernomor: Sanbi ke Tastyleaf 26, dan Sundeath ke Sweetlake 7 karena kota itu sendiri tidak dihitung (angka 7 itu tafsiran AI atas jawabannya, menunggu konfirmasinya). Dua versi sebelumnya dari baris ini salah: satu menyebut ke-35 jalan cocok (skrip membengkokkan enam rantai demi mencapai angka tabel), dan satu lagi memberi Sanbi ke Tastyleaf 25, Sanbi ke Endlessfog 12, dan Sanbi ke Triangle 18, yang ia putuskan dari gambar yang masing-masing kehilangan satu lingkaran tersembunyi. Wilayah ekonomi adalah garis tepi yang ia gambar tangan lalu diubah menjadi bentuk. Sejak 2026-12-24, setiap batas adalah batas sebuah zona (<a href=\"content/zones.json\">content/zones.json</a>): AI menggambar ke-53 zona dari batas-batas yang sudah ia gambar atau putuskan, dan ia menyetujuinya. Entri lore dunia mana yang ditautkan setiap titik dicari berdasarkan nama saat build. Halaman, komponen peta berlapis, dan <code>tools/world_map.py</code> ditulis AI; salinan peta yang diterbitkan untuk situs lain (<code>/data/world-map.html</code>, #196) adalah markup yang sama, ditulis oleh build yang sama. Cara membacanya: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>."
@@ -390,6 +422,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "Berdasarkan pertanyaan-pertanyaan dalam <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> dari IBM (AI apa yang dipakai, apa kontribusinya, seberapa besar manusia membentuknya, dan siapa yang bertanggung jawab):"
+ },
+ "cb2c6bf4058d": {
+  "en": "<strong>Made with code the AI wrote, from the map's own layers:</strong> colours, which leaves are there, snow, and the order in which the trees turn. No image model was used. Deovandski approved the result. The layered file isn't in any repository. The section about it in The Writers' Room is written by the AI and says so.",
+  "t": "<strong>Dibuat dengan kode yang ditulis AI, dari lapisan peta itu sendiri:</strong> warna, daun mana yang ada, salju, dan urutan pohon-pohon berubah warna. Tidak ada model gambar yang dipakai. Deovandski menyetujui hasilnya. Berkas berlapisnya tidak ada di repositori mana pun. Bagian tentangnya di Ruang Penulis ditulis AI dan menyatakan demikian."
  },
  "cf8c4074ce6d": {
   "en": "<strong>Coded by the AI, on the illustrators' own art.</strong> A script (<a href=\"tools/badge_art.py\">tools/badge_art.py</a>) cut their badges into blank pieces: it filled in the wood where names were written with the same wood from their other badges, put the back's logo on the official's black wood (no picture shows that side), and carried the lit red on to the end of the thermometer. The interface words are the AI's.",
@@ -450,6 +486,10 @@
  "f5234aaefa0e": {
   "en": "Eight Behind The Scenes docs: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (human).",
   "t": "Delapan dokumen Di Balik Layar: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (manusia)."
+ },
+ "f654c2029094": {
+  "en": "The same data and the world map drawn by Mitsukiven and Feiourm (human), through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "Data yang sama dan peta dunia yang digambar oleh Mitsukiven dan Feiourm (manusia), melalui <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>."
  },
  "f7dd5c66e939": {
   "en": "The short version",
