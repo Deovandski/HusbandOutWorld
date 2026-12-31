@@ -575,6 +575,10 @@
   "en": "on the page, and again in the size you save",
   "t": "บนหน้าเว็บ และอีกครั้งในขนาดที่คุณบันทึก"
  },
+ "5e519332d7e2": {
+  "en": "Under the Vraki date, the open sign shows today's date on Earth, in UTC. It's left out where the sign shows a map's day.",
+  "t": "ใต้วันที่วรากี ป้ายที่เปิดอยู่จะแสดงวันที่ของวันนี้บนโลกตามเวลา UTC แต่จะไม่แสดงเมื่อป้ายแสดงวันของแผนที่"
+ },
  "5ed710b09f71": {
   "en": "Only adventurers, people getting banned and Forway guards go to Hifuna. So a shared trip from Forway to Tastyleaf goes by Sanbi and the ocean, even though it takes longer.",
   "t": "มีแต่นักผจญภัย คนที่ถูกเนรเทศ และทหารยามฟอร์เวย์เท่านั้นที่ไปฮิฟูนา การเดินทางแบบรวมจากฟอร์เวย์ไปเทสตีลีฟจึงไปทางซันบีและมหาสมุทร แม้จะใช้เวลานานกว่า"
@@ -678,6 +682,10 @@
  "688e5e62d78f": {
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "บิลด์จะหยุดหากกฎเอ่ยถึงถนนหรือสถานที่ที่ไฟล์แผนที่ไม่มี"
+ },
+ "68982392a13f": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's. Below them is a graph of the past 3 weeks, drawn in your browser from the same steps, and then the castle itself, in the World Lore's own words.",
+  "t": "แต่ละสถานะมีตัวอักษรเป็นของตัวเอง อารมณ์ดีและอารมณ์ไม่ดีใช้แบบของ Claude อารมณ์ดี และ Claude อารมณ์เสีย จาก Deovandski.com ส่วนกระสับกระส่าย แปรปรวน และเดือดดาลได้แบบใหม่ที่เข้าชุดกัน ฟอนต์แต่ละตัวจะดาวน์โหลดเฉพาะเมื่อสถานะของมันอยู่บนหน้าจอ กดที่สถานะเพื่อเปิด<a href=\"/lore/bahyum-meter/\">หน้าของบาฮยุมมิเตอร์</a> ซึ่งบอกว่าแต่ละสถานะหมายถึงอะไรและทำเครื่องหมายสถานะของวันนี้ไว้ ถัดลงมาเป็นกราฟของ 3 สัปดาห์ที่ผ่านมา วาดในเบราว์เซอร์ของคุณจากขั้นตอนเดียวกัน แล้วจึงเป็นตัวปราสาทเอง ในถ้อยคำของตำนานโลกเอง"
  },
  "68ae74171b6e": {
   "en": "Vraki Atlas draws the view",
@@ -1143,6 +1151,10 @@
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman และแคมเปญวรากีเวสต์มาร์ชใช้ตัวเลขการเดินทางจาก /data/travel.json หากไม่ตรงกันจึงแก้ในตำนานและใน Vraki Atlas ก่อนแล้วค่อยย้ายไป การเดินทางที่มีเฉพาะในเกมก็อยู่ในเกมต่อไป"
  },
+ "b310a2f90fbb": {
+  "en": "A section of its own above the calendar shows which Vraki day is which Gregorian day, and turns one into the other both ways. It counts as the Bahyum-meter does: both years start on January 1, 2019 is 1093 A.G., and February 29 counts as February 28.",
+  "t": "ส่วนที่แยกไว้ต่างหากเหนือปฏิทินจะแสดงว่าวันวรากีวันไหนตรงกับวันเกรกอเรียนวันไหน และแปลงไปมาได้ทั้งสองทาง โดยนับแบบเดียวกับบาฮยุมมิเตอร์: ทั้งสองปีเริ่มวันที่ 1 มกราคม ปี 2019 คือ 1093 A.G. และ 29 กุมภาพันธ์นับเป็น 28 กุมภาพันธ์"
+ },
  "b37143e55e27": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. This website shows them only on the Interactive World Map, and says there that they are drafts.",
   "t": "ผังเป็นฉบับร่างจนกว่าผู้เขียนจะอนุมัติ และทุกไฟล์บอกไว้ว่าเป็นแบบไหน เกมแสดงฉบับร่างด้วย เว็บไซต์นี้แสดงฉบับร่างเฉพาะบนแผนที่โลกแบบโต้ตอบ และบอกไว้ตรงนั้นว่าเป็นฉบับร่าง"
@@ -1270,6 +1282,10 @@
  "c48391e3b144": {
   "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language, with its glossary of names",
   "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code> หนึ่งโฟลเดอร์ต่อภาษา พร้อมอภิธานชื่อของภาษานั้น"
+ },
+ "c48a72cef8c6": {
+  "en": "Beside the Gregorian calendar",
+  "t": "เคียงข้างปฏิทินเกรกอเรียน"
  },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",

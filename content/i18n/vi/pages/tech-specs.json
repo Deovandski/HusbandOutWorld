@@ -575,6 +575,10 @@
   "en": "on the page, and again in the size you save",
   "t": "trên trang, và thêm một lần nữa ở kích thước bạn lưu"
  },
+ "5e519332d7e2": {
+  "en": "Under the Vraki date, the open sign shows today's date on Earth, in UTC. It's left out where the sign shows a map's day.",
+  "t": "Bên dưới ngày Vraki, tấm biển đang mở hiện ngày hôm nay trên Trái Đất, theo UTC. Dòng này được bỏ đi ở nơi tấm biển hiện ngày của bản đồ."
+ },
  "5ed710b09f71": {
   "en": "Only adventurers, people getting banned and Forway guards go to Hifuna. So a shared trip from Forway to Tastyleaf goes by Sanbi and the ocean, even though it takes longer.",
   "t": "Chỉ có nhà mạo hiểm, những người bị lưu đày và lính gác Forway mới đến Hifuna. Vì vậy chuyến đi chung từ Forway đến Tastyleaf đi qua Sanbi và đại dương, dù mất nhiều thời gian hơn."
@@ -678,6 +682,10 @@
  "688e5e62d78f": {
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "Bản build dừng lại nếu một quy tắc nhắc tới con đường hay địa điểm mà tệp bản đồ không có."
+ },
+ "68982392a13f": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's. Below them is a graph of the past 3 weeks, drawn in your browser from the same steps, and then the castle itself, in the World Lore's own words.",
+  "t": "Mỗi trạng thái có kiểu chữ riêng. Vui vẻ và Cáu kỉnh mang kiểu chữ của Claude Vui Vẻ và Claude Cáu Kỉnh trên Deovandski.com, còn Bồn chồn, Thất thường và Giận dữ có kiểu chữ mới cho hợp bộ. Mỗi phông chữ chỉ tải về khi trạng thái của nó đang hiện trên màn hình. Nhấn vào trạng thái sẽ mở <a href=\"/lore/bahyum-meter/\">trang của Bahyum kế</a>, nơi cho biết từng trạng thái nghĩa là gì và đánh dấu trạng thái hôm nay. Bên dưới là biểu đồ của 3 tuần qua, được vẽ trong trình duyệt của bạn từ cùng các bước đó, rồi đến chính lâu đài, bằng lời của chính Thế giới quan."
  },
  "68ae74171b6e": {
   "en": "Vraki Atlas draws the view",
@@ -1143,6 +1151,10 @@
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman và chiến dịch Vraki West March lấy số liệu du hành từ /data/travel.json, nên chỗ nào không khớp thì sửa trong lore và trong Vraki Atlas trước rồi mới chuyển sang. Phần du hành chỉ có trong trò chơi thì ở lại trong trò chơi."
  },
+ "b310a2f90fbb": {
+  "en": "A section of its own above the calendar shows which Vraki day is which Gregorian day, and turns one into the other both ways. It counts as the Bahyum-meter does: both years start on January 1, 2019 is 1093 A.G., and February 29 counts as February 28.",
+  "t": "Một phần riêng phía trên lịch cho biết ngày Vraki nào là ngày Gregory nào, và đổi qua lại theo cả hai chiều. Nó đếm giống như Bahyum kế: cả hai năm đều bắt đầu vào ngày 1 tháng 1, 2019 là năm 1093 A.G., và ngày 29 tháng 2 được tính như ngày 28 tháng 2."
+ },
  "b37143e55e27": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. This website shows them only on the Interactive World Map, and says there that they are drafts.",
   "t": "Các bố cục là bản nháp cho đến khi tác giả duyệt, và mỗi tệp đều ghi nó là loại nào. Các trò chơi cũng hiển thị bản nháp. Website này chỉ hiển thị chúng trên Bản đồ thế giới tương tác, và ở đó có ghi rằng chúng là bản nháp."
@@ -1270,6 +1282,10 @@
  "c48391e3b144": {
   "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language, with its glossary of names",
   "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, mỗi ngôn ngữ một thư mục, kèm bảng thuật ngữ tên của nó"
+ },
+ "c48a72cef8c6": {
+  "en": "Beside the Gregorian calendar",
+  "t": "Bên cạnh lịch Gregory"
  },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",

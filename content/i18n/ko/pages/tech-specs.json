@@ -575,6 +575,10 @@
   "en": "on the page, and again in the size you save",
   "t": "페이지 위에 그리고, 저장하는 크기로 한 번 더"
  },
+ "5e519332d7e2": {
+  "en": "Under the Vraki date, the open sign shows today's date on Earth, in UTC. It's left out where the sign shows a map's day.",
+  "t": "펼친 표지판은 브라키 날짜 아래에 지구의 오늘 날짜를 UTC 기준으로 보여 줍니다. 표지판이 지도의 날을 보여 주는 곳에서는 나오지 않습니다."
+ },
  "5ed710b09f71": {
   "en": "Only adventurers, people getting banned and Forway guards go to Hifuna. So a shared trip from Forway to Tastyleaf goes by Sanbi and the ocean, even though it takes longer.",
   "t": "히푸나에 가는 사람은 모험가, 추방당하는 사람, 포웨이 경비병뿐입니다. 그래서 포웨이에서 테이스티리프로 가는 합승 여행은 더 오래 걸리더라도 산비와 바다를 거쳐 갑니다."
@@ -678,6 +682,10 @@
  "688e5e62d78f": {
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "규칙이 지도 파일에 없는 길이나 장소를 말하면 빌드가 멈춥니다."
+ },
+ "68982392a13f": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's. Below them is a graph of the past 3 weeks, drawn in your browser from the same steps, and then the castle itself, in the World Lore's own words.",
+  "t": "상태마다 자기만의 글씨체가 있습니다. 좋은 기분과 나쁜 기분은 Deovandski.com에 있는 기분 좋은 Claude와 기분 나쁜 Claude의 글씨체를 입었고, 들썩임, 변덕, 격노에는 거기에 어울리는 새 글씨체가 생겼습니다. 글꼴은 그 상태가 화면에 있을 때만 내려받습니다. 상태를 누르면 <a href=\"/lore/bahyum-meter/\">바흄 미터 페이지</a>가 열려, 각각이 무슨 뜻인지 알려 주고 오늘의 상태를 표시합니다. 그 아래에는 같은 단계로 브라우저에서 그리는 지난 3주의 그래프가 있고, 이어서 성 자체가 세계관 자신의 말로 나옵니다."
  },
  "68ae74171b6e": {
   "en": "Vraki Atlas draws the view",
@@ -1143,6 +1151,10 @@
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman과 브라키 웨스트 마치 캠페인은 여행 숫자를 /data/travel.json에서 가져오므로, 어긋나는 것은 먼저 세계관과 Vraki Atlas에서 고친 다음 옮깁니다. 게임에만 있는 여행 요소는 게임에 남습니다."
  },
+ "b310a2f90fbb": {
+  "en": "A section of its own above the calendar shows which Vraki day is which Gregorian day, and turns one into the other both ways. It counts as the Bahyum-meter does: both years start on January 1, 2019 is 1093 A.G., and February 29 counts as February 28.",
+  "t": "달력 위의 별도 구역은 브라키의 어느 날이 그레고리력의 어느 날인지 보여 주고, 양방향으로 바꿔 줍니다. 세는 방법은 바흄 미터와 같습니다. 두 해 모두 1월 1일에 시작하고, 2019년은 1093 A.G.이며, 2월 29일은 2월 28일로 칩니다."
+ },
  "b37143e55e27": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. This website shows them only on the Interactive World Map, and says there that they are drafts.",
   "t": "배치도는 작가가 승인할 때까지 초안이며, 파일마다 어느 쪽인지 적혀 있습니다. 게임은 초안도 보여 줍니다. 이 웹사이트는 인터랙티브 세계 지도에서만 보여 주고, 거기에 초안이라고 적어 둡니다."
@@ -1270,6 +1282,10 @@
  "c48391e3b144": {
   "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language, with its glossary of names",
   "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, 언어마다 폴더 하나, 이름 용어집 포함"
+ },
+ "c48a72cef8c6": {
+  "en": "Beside the Gregorian calendar",
+  "t": "그레고리력과 나란히"
  },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",

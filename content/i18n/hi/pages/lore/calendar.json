@@ -43,6 +43,14 @@
   "en": "994 A.G. Paulin 1",
   "t": "1 पॉलिन 994 A.G."
  },
+ "10eb864b0b91": {
+  "en": "The months over each other",
+  "t": "एक-दूसरे के ऊपर रखे महीने"
+ },
+ "110e7be17bf7": {
+  "en": "Day by day from the author's workbook, sheet “Gregorian Calendar Comparison”: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\" translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</a>",
+  "t": "लेखक की वर्कबुक से दिन-ब-दिन, शीट “Gregorian Calendar Comparison”: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\" translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</a>"
+ },
  "14ac0bbb0db0": {
   "en": "1016 A.G. Adrian 13",
   "t": "13 एड्रियन 1016 A.G."
@@ -54,6 +62,10 @@
  "16d6466a9a50": {
   "en": "1017 A.G. Asa 10",
   "t": "10 आसा 1017 A.G."
+ },
+ "16fd7eb6d160": {
+  "en": "The Vraki day is in bold, and its Gregorian day is under it in blue. Press one to pick it.",
+  "t": "व्राकी दिन मोटे अक्षरों में है, और उसका ग्रेगोरियन दिन उसके नीचे नीले रंग में। किसी दिन को चुनने के लिए उसे दबाएँ।"
  },
  "18ac47cdb813": {
   "en": "1039 A.G. Paulin 83rd",
@@ -86,6 +98,10 @@
  "27c3027ad0b6": {
   "en": "1039 A.G. Paulin 66th",
   "t": "66 पॉलिन 1039 A.G."
+ },
+ "2a177256a408": {
+  "en": "Last day",
+  "t": "आख़िरी दिन"
  },
  "2a4e5aa6655e": {
   "en": "<span class=\"year-calendar__dot\" data-kind=\"story\"></span>Story",
@@ -131,9 +147,17 @@
   "en": "Show the whole year",
   "t": "पूरा वर्ष दिखाएँ"
  },
+ "3ee7d44ac728": {
+  "en": "Vraki date",
+  "t": "व्राकी तारीख़"
+ },
  "402368220e04": {
   "en": "1039 A.G. Paulin 17",
   "t": "17 पॉलिन 1039 A.G."
+ },
+ "416e026f8370": {
+  "en": "Both years start on the same day and are 365 days long, so every Vraki day has a Gregorian one. The years line up from 2019, the year the story was created, which is 1093 A.G.",
+  "t": "दोनों वर्ष एक ही दिन शुरू होते हैं और 365 दिन लंबे हैं, इसलिए हर व्राकी दिन का एक ग्रेगोरियन दिन है। वर्ष 2019 से मिलाए गए हैं, जिस वर्ष यह कहानी रची गई, और वह 1093 A.G. है।"
  },
  "4201a2d53fc5": {
   "en": "1039 A.G. Moacir 2nd",
@@ -171,6 +195,10 @@
   "en": "1036 A.G. Adrian 54",
   "t": "54 एड्रियन 1036 A.G."
  },
+ "4eb5f4c7d0ae": {
+  "en": "Every day of the year",
+  "t": "वर्ष का हर दिन"
+ },
  "4f3e15bbfeae": {
   "en": "1019 A.G. Moacir 19",
   "t": "19 मोआसीर 1019 A.G."
@@ -202,6 +230,10 @@
  "54ec4e77b9cb": {
   "en": "1039 A.G. Paulin 18th",
   "t": "18 पॉलिन 1039 A.G."
+ },
+ "56c352dbb11a": {
+  "en": "Which day is which",
+  "t": "कौन-सा दिन कौन-सा है"
  },
  "58f8fe822840": {
   "en": "1039 A.G. Paulin 68th",
@@ -247,6 +279,10 @@
   "en": "1039 A.G. Paulin 91st",
   "t": "91 पॉलिन 1039 A.G."
  },
+ "69a8e4c9b1ff": {
+  "en": "The line marks the date picked above.",
+  "t": "रेखा ऊपर चुनी गई तारीख़ दिखाती है।"
+ },
  "6ab299130934": {
   "en": "The Vraki Calendar is in Behind The Scenes: it shows the story's events and the author's full notes, with spoilers. <button class=\"linklike\" data-go-bts>Behind The Scenes</button>",
   "t": "व्राकी कैलेंडर पर्दे के पीछे में है: यह कहानी की घटनाएँ और लेखक के पूरे नोट्स दिखाता है, स्पॉइलर सहित। <button class=\"linklike\" data-go-bts>पर्दे के पीछे</button>"
@@ -254,6 +290,10 @@
  "6b26aa3e796b": {
   "en": "Freeday",
   "t": "फ़्रीडे"
+ },
+ "6b4abb54058a": {
+  "en": "In a leap year, February 28 and 29 share this Vraki day.",
+  "t": "लीप वर्ष में 28 और 29 फ़रवरी इसी एक व्राकी दिन पर आते हैं।"
  },
  "6d1c860cef1c": {
   "en": "Everything dated in this year",
@@ -371,6 +411,10 @@
   "en": "1039 A.G. Paulin 54th",
   "t": "54 पॉलिन 1039 A.G."
  },
+ "9820d9fe4c94": {
+  "en": "First day",
+  "t": "पहला दिन"
+ },
  "9a82c40fdc82": {
   "en": "1039 A.G. Paulin 53rd",
   "t": "53 पॉलिन 1039 A.G."
@@ -446,6 +490,10 @@
  "b422594ea994": {
   "en": "1038 A.G. Asa 77",
   "t": "77 आसा 1038 A.G."
+ },
+ "b5a78eadd2f0": {
+  "en": "Vraki and Gregorian calendars",
+  "t": "व्राकी और ग्रेगोरियन कैलेंडर"
  },
  "b644a61e0c49": {
   "en": "965 A.G. Asa 12",
@@ -627,6 +675,10 @@
   "en": "1034 A.G. Adrian 34",
   "t": "34 एड्रियन 1034 A.G."
  },
+ "f37a89cbd1a7": {
+  "en": "Era",
+  "t": "युग"
+ },
  "f47d1e32472e": {
   "en": "<span class=\"year-calendar__dot\" data-kind=\"said\"></span>Said in the story",
   "t": "<span class=\"year-calendar__dot\" data-kind=\"said\"></span>कहानी में कहा गया"
@@ -642,6 +694,10 @@
  "fb6f769fd183": {
   "en": "1039 A.G. Paulin 13",
   "t": "13 पॉलिन 1039 A.G."
+ },
+ "fc5bf0c8408a": {
+  "en": "Gregorian date",
+  "t": "ग्रेगोरियन तारीख़"
  },
  "ff172dbb0304": {
   "en": "1039 A.G. Moacir 3rd",
