@@ -17,56 +17,37 @@ var e = [
 	"holds",
 	"events",
 	"bases"
-], r = "Changes made in Vraki Atlas, to be made official. Apply with `node tools/apply.ts <this file>` in the vraki-atlas repository.", i = (e, t) => `${e}/${t}`;
-function a(e) {
+], r = (e, t) => `${e}/${t}`;
+function i(e) {
 	let t = e.lastIndexOf("/");
 	return {
 		list: e.slice(0, t),
 		id: e.slice(t + 1)
 	};
 }
-function o(e) {
+function a(e) {
 	let t = /^layout:([^/]+)\/(\w+)$/.exec(e);
 	return t ? {
 		place: t[1],
 		part: t[2]
 	} : null;
 }
-function s(e, t) {
+function o(e, t) {
 	if (e === t) return !0;
 	if (typeof e != "object" || typeof t != "object" || !e || !t || Array.isArray(e) !== Array.isArray(t)) return !1;
 	let n = e, r = t, i = Object.keys(n), a = Object.keys(r);
-	return i.length === a.length && i.every((e) => e in r && s(n[e], r[e]));
+	return i.length === a.length && i.every((e) => e in r && o(n[e], r[e]));
 }
-function c(t) {
-	let r = /* @__PURE__ */ new Map(), a = (e, t) => {
-		for (let n of t ?? []) {
-			let t = i(e, n.id);
-			if (r.has(t)) throw Error(`Two items are called ${t}`);
-			r.set(t, n);
-		}
-	};
-	a("places", t.world.places), a("unnamed", t.world.unnamed), a("circles", t.world.circles), a("zones", t.zones?.zones), a("unplaced", t.unplaced);
-	for (let e of n) a(e, t.factions?.[e]);
-	a("bandits", t.bandits), a("backers", t.backers);
-	for (let n of t.layouts ?? []) {
-		let t = { id: n.id };
-		for (let [r, i] of Object.entries(n)) e.includes(r) || (t[r] = i);
-		r.set(i(`layout:${n.id}/head`, n.id), t);
-		for (let t of e) a(`layout:${n.id}/${t}`, n[t]);
-	}
-	return r;
-}
-function l(e, t) {
+function s(e, t) {
 	let n = {}, r = {}, i = [];
-	for (let a of /* @__PURE__ */ new Set([...Object.keys(e), ...Object.keys(t)])) a in e && a in t && s(e[a], t[a]) || (a in e && (n[a] = e[a]), a in t ? r[a] = t[a] : i.push(a));
+	for (let a of /* @__PURE__ */ new Set([...Object.keys(e), ...Object.keys(t)])) a in e && a in t && o(e[a], t[a]) || (a in e && (n[a] = e[a]), a in t ? r[a] = t[a] : i.push(a));
 	return {
 		was: n,
 		now: r,
 		drop: i
 	};
 }
-var u = class {
+var c = class {
 	base;
 	commitId;
 	edits = /* @__PURE__ */ new Map();
@@ -74,8 +55,26 @@ var u = class {
 	undone = [];
 	revision = 0;
 	onchange = () => {};
-	constructor(e, t = "") {
-		this.base = c(e), this.commitId = t;
+	constructor(t, i = "") {
+		this.base = function(t) {
+			let i = /* @__PURE__ */ new Map(), a = (e, t) => {
+				for (let n of t ?? []) {
+					let t = r(e, n.id);
+					if (i.has(t)) throw Error(`Two items are called ${t}`);
+					i.set(t, n);
+				}
+			};
+			a("places", t.world.places), a("unnamed", t.world.unnamed), a("circles", t.world.circles), a("zones", t.zones?.zones), a("unplaced", t.unplaced);
+			for (let e of n) a(e, t.factions?.[e]);
+			a("bandits", t.bandits), a("backers", t.backers);
+			for (let n of t.layouts ?? []) {
+				let t = { id: n.id };
+				for (let [r, i] of Object.entries(n)) e.includes(r) || (t[r] = i);
+				i.set(r(`layout:${n.id}/head`, n.id), t);
+				for (let t of e) a(`layout:${n.id}/${t}`, n[t]);
+			}
+			return i;
+		}(t), this.commitId = i;
 	}
 	get(e) {
 		let t = this.edits.get(e);
@@ -85,7 +84,7 @@ var u = class {
 		return this.get(e) !== void 0;
 	}
 	all(e) {
-		let t = [], n = (t) => a(t).list === e;
+		let t = [], n = (t) => i(t).list === e;
 		for (let [e, r] of this.base) {
 			if (!n(e)) continue;
 			let i = this.edits.get(e), a = i ? i.now : r;
@@ -97,17 +96,17 @@ var u = class {
 	layouts() {
 		let e = /* @__PURE__ */ new Set();
 		for (let t of [...this.base.keys(), ...this.edits.keys()]) {
-			let n = o(a(t).list);
+			let n = a(i(t).list);
 			n?.part === "head" && this.has(t) && e.add(n.place);
 		}
 		return [...e];
 	}
 	frame(e) {
-		return this.get(i(`layout:${e}/head`, e))?.frame;
+		return this.get(r(`layout:${e}/head`, e))?.frame;
 	}
 	freeId(e, t) {
-		let n = t, r = 2;
-		for (; this.base.has(i(e, n)) || this.has(i(e, n));) n = `${t}-${r++}`;
+		let n = t, i = 2;
+		for (; this.base.has(r(e, n)) || this.has(r(e, n));) n = `${t}-${i++}`;
 		return n;
 	}
 	commit(e, t) {
@@ -119,7 +118,7 @@ var u = class {
 		};
 		for (let [e, r] of Object.entries(t)) {
 			let t = this.edits.get(e);
-			s(this.get(e) ?? null, r) || (n.before.set(e, t), n.after.set(e, this.tidy(e, {
+			o(this.get(e) ?? null, r) || (n.before.set(e, t), n.after.set(e, this.tidy(e, {
 				...t,
 				now: r
 			})));
@@ -145,7 +144,7 @@ var u = class {
 		return this.edits.get(e)?.note ?? "";
 	}
 	tidy(e, t) {
-		return s(this.base.get(e) ?? null, t.now) && !t.note ? void 0 : t;
+		return o(this.base.get(e) ?? null, t.now) && !t.note ? void 0 : t;
 	}
 	push(e) {
 		if (!e.after.size) return;
@@ -200,7 +199,7 @@ var u = class {
 	}
 	toFile(e = /* @__PURE__ */ new Date()) {
 		let t = this.changes().map((e) => {
-			let { list: t } = a(e.key), n = (e.now ?? e.was).id, r = e.note ? { note: e.note } : {};
+			let { list: t } = i(e.key), n = (e.now ?? e.was).id, r = e.note ? { note: e.note } : {};
 			if (e.do === "add") return {
 				in: t,
 				id: n,
@@ -215,34 +214,43 @@ var u = class {
 				was: e.was,
 				...r
 			};
-			let { was: i, now: o, drop: s } = l(e.was, e.now);
+			let { was: a, now: o, drop: c } = s(e.was, e.now);
 			return {
 				in: t,
 				id: n,
 				do: "change",
-				was: i,
+				was: a,
 				now: o,
-				...s.length ? { drop: s } : {},
+				...c.length ? { drop: c } : {},
 				...r
 			};
 		});
 		return {
 			format: "vraki-atlas",
 			version: 1,
-			about: r,
+			about: "Changes made in Vraki Atlas, to be made official. Apply with `node tools/apply.ts <this file>` in the vraki-atlas repository.",
 			made: e.toISOString(),
 			base: this.commitId,
 			changes: t
 		};
 	}
 	load(e, t = "Open a file") {
-		d(e);
+		if (!e || e.format !== "vraki-atlas" || !Array.isArray(e.changes)) throw Error("This is not a file saved by Vraki Atlas.");
+		if (e.version !== 1) throw Error(`This file is version ${String(e.version)}, and this page reads version 1.`);
+		for (let t of e.changes) {
+			if (typeof t?.in != "string" || t.id === void 0 || ![
+				"add",
+				"change",
+				"remove"
+			].includes(t.do)) throw Error("A change in this file is damaged.");
+			if (t.do !== "remove" && (typeof t.now != "object" || !t.now)) throw Error(`The change to ${t.in}/${t.id} says nothing new.`);
+		}
 		let n = /* @__PURE__ */ new Map();
 		for (let t of e.changes) {
-			let e = i(t.in, t.id), r = f(this.base.get(e) ?? null, t), a = this.tidy(e, {
-				now: r.now,
+			let e = r(t.in, t.id), i = l(this.base.get(e) ?? null, t), a = this.tidy(e, {
+				now: i.now,
 				note: t.note,
-				...r.clash.length ? { clash: r.clash } : {}
+				...i.clash.length ? { clash: i.clash } : {}
 			});
 			(a || this.edits.has(e)) && n.set(e, a);
 		}
@@ -260,20 +268,7 @@ var u = class {
 		this.done = [], this.undone = [];
 	}
 };
-function d(e) {
-	let t = e;
-	if (!t || t.format !== "vraki-atlas" || !Array.isArray(t.changes)) throw Error("This is not a file saved by Vraki Atlas.");
-	if (t.version !== 1) throw Error(`This file is version ${String(t.version)}, and this page reads version 1.`);
-	for (let e of t.changes) {
-		if (typeof e?.in != "string" || e.id === void 0 || ![
-			"add",
-			"change",
-			"remove"
-		].includes(e.do)) throw Error("A change in this file is damaged.");
-		if (e.do !== "remove" && (typeof e.now != "object" || !e.now)) throw Error(`The change to ${e.in}/${e.id} says nothing new.`);
-	}
-}
-function f(e, t) {
+function l(e, t) {
 	if (t.do === "remove") return {
 		now: null,
 		clash: []
@@ -282,7 +277,7 @@ function f(e, t) {
 		let n = t.now;
 		return {
 			now: n,
-			clash: e && !s(e, n) ? Object.keys(l(e, n).now) : []
+			clash: e && !o(e, n) ? Object.keys(s(e, n).now) : []
 		};
 	}
 	if (!e) return {
@@ -302,15 +297,16 @@ function f(e, t) {
 		now: n,
 		clash: [...Object.keys(t.now ?? {}), ...t.drop ?? []].filter((r) => {
 			let i = t.was?.[r];
-			return !s(e[r], i) && !s(e[r], n[r]);
+			return !o(e[r], i) && !o(e[r], n[r]);
 		})
 	};
 }
-var p = 1039;
-[...Array.from({ length: 143 }, (e, t) => 680 + t * 5), p].sort((e, t) => e - t);
-var m = /* @__PURE__ */ new WeakMap();
-function h(e) {
-	let t = m.get(e);
+// src/atlas/factions.ts
+var u = 1039;
+[...Array.from({ length: 143 }, (e, t) => 680 + t * 5), u].sort((e, t) => e - t);
+var d = /* @__PURE__ */ new WeakMap();
+function f(e) {
+	let t = d.get(e);
 	if (t?.revision === e.revision) return t.book;
 	let n = (t) => e.all(t).map(([, e]) => e), r = new Map(n("factions").map((e) => [e.id, e])), i = (e) => e.filter((e) => r.has(e.faction)), a = {
 		factions: r,
@@ -320,13 +316,13 @@ function h(e) {
 		bases: i(n("bases"))
 	};
 	for (let e of a.holds) a.byGround.set(e.ground, [...a.byGround.get(e.ground) ?? [], e]);
-	return m.set(e, {
+	return d.set(e, {
 		revision: e.revision,
 		book: a
 	}), a;
 }
-var g = (e) => e.startsWith("place:") ? i("places", e.slice(6)) : i("zones", e), _ = (e, t) => String(e.get(g(t))?.name ?? t.replace("place:", ""));
-function v(e, t) {
+var p = (e, t) => String(e.get(t.startsWith("place:") ? r("places", t.slice(6)) : r("zones", t))?.name ?? t.replace("place:", ""));
+function m(e, t) {
 	for (let n = 0; n < e.length; n++) {
 		let [r, i] = e[n];
 		if (t === r) return i;
@@ -338,60 +334,59 @@ function v(e, t) {
 	}
 	return 0;
 }
-var y = .25, b = (e) => e < .25 ? 0 : Math.max(1, Math.round(e));
-function x(e, t, n) {
+var h = .25, g = (e) => e < .25 ? 0 : Math.max(1, Math.round(e));
+function _(e, t, n) {
 	let r = t.years.findIndex(([e]) => e >= n), i = t.years[r]?.[0], a = i === n ? n : t.years[r - 1]?.[0];
 	return t.ruled.includes(i) && t.ruled.includes(a) ? "ruled" : t.written.some(([e, t]) => n >= e && n <= t) ? "written" : e.ruling === "approved" && !t.proposed?.some(([e, t]) => n >= e && n <= t) ? "ruled" : "proposed";
 }
-function S(e, t, n, r) {
-	if (e.ruling === "rejected" || r === "old" && e.new) return 0;
-	let i = v(t.years, n);
-	return i < .25 || r === "settled" && x(e, t, n) === "proposed" ? 0 : i;
-}
-function C(e, t, n, r, i = null) {
+function v(e, t, n, r, i = null) {
 	return (e.byGround.get(t) ?? []).filter((e) => !i || e.faction === i).map((t) => {
 		let i = e.factions.get(t.faction);
 		return {
 			faction: i,
 			hold: t,
-			level: S(i, t, n, r),
-			basis: x(i, t, n)
+			level: function(e, t, n, r) {
+				if (e.ruling === "rejected" || r === "old" && e.new) return 0;
+				let i = m(t.years, n);
+				return i < .25 || r === "settled" && _(e, t, n) === "proposed" ? 0 : i;
+			}(i, t, n, r),
+			basis: _(i, t, n)
 		};
 	}).filter((e) => e.level > 0).sort((e, t) => t.level - e.level);
 }
 // src/atlas/actions.ts
-var w = [
+var y = [
 	"ground",
 	"districts",
 	"buildings"
 ];
-function T(e, t) {
-	let n = e.get(i("places", t)) ?? e.all("places").find(([, e]) => e.marker === t)?.[1];
-	return String(n?.name ?? e.get(i(`layout:${t}/head`, t))?.name ?? `Unnamed village ${t.replace("unnamed-", "")}`);
+function b(e, t) {
+	let n = e.get(r("places", t)) ?? e.all("places").find(([, e]) => e.marker === t)?.[1];
+	return String(n?.name ?? e.get(r(`layout:${t}/head`, t))?.name ?? `Unnamed village ${t.replace("unnamed-", "")}`);
 }
-function E(e, t, n) {
-	let r = n ?? e.get(t) ?? e.base.get(t), { list: s, id: c } = a(t), l = o(s);
-	if (!r) return c;
+function x(e, t, n) {
+	let o = n ?? e.get(t) ?? e.base.get(t), { list: s, id: c } = i(t), l = a(s);
+	if (!o) return c;
 	if (s === "circles") return `Road circle ${c}`;
 	if (s === "unnamed") return `Unnamed village ${c.replace("unnamed-", "")}`;
-	if (s === "notes") return `Note: ${String(r.text || "empty").slice(0, 40)}`;
-	if (s === "factions") return String(r.name);
+	if (s === "notes") return `Note: ${String(o.text || "empty").slice(0, 40)}`;
+	if (s === "factions") return String(o.name);
 	if (s === "holds" || s === "bases" || s === "events") {
-		let t = E(e, i("factions", String(r.faction)));
-		return s === "events" ? `${t}, ${r.year ?? "no date"}` : `${t} in ${s === "holds" ? _(e, String(r.ground)) : E(e, i("places", String(r.place)))}`;
+		let t = x(e, r("factions", String(o.faction)));
+		return s === "events" ? `${t}, ${o.year ?? "no date"}` : `${t} in ${s === "holds" ? p(e, String(o.ground)) : x(e, r("places", String(o.place)))}`;
 	}
-	if (l?.part === "head") return `Layout of ${T(e, l.place)}`;
-	if (typeof r.ref == "string") {
-		let t = e.get(i("places", r.ref));
+	if (l?.part === "head") return `Layout of ${b(e, l.place)}`;
+	if (typeof o.ref == "string") {
+		let t = e.get(r("places", o.ref));
 		if (t) return String(t.name);
 	}
-	return l?.part === "exits" && !r.name && Array.isArray(r.leads) && r.leads.length ? `To ${r.leads.map((t) => E(e, i("places", String(t)))).join(" and ")}` : String(r.name || String(r.kind ?? "").replaceAll("-", " ") || c);
+	return l?.part === "exits" && !o.name && Array.isArray(o.leads) && o.leads.length ? `To ${o.leads.map((t) => x(e, r("places", String(t)))).join(" and ")}` : String(o.name || String(o.kind ?? "").replaceAll("-", " ") || c);
 }
-function D(e, t) {
-	let n = e.get(i("places", t)) ?? e.get(i("unnamed", t)) ?? e.all("places").find(([, e]) => e.marker === t)?.[1];
+function S(e, t) {
+	let n = e.get(r("places", t)) ?? e.get(r("unnamed", t)) ?? e.all("places").find(([, e]) => e.marker === t)?.[1];
 	return n ? [n.x, n.y] : null;
 }
-function O(e, [t, n]) {
+function C(e, [t, n]) {
 	let r = !1;
 	for (let i of e) for (let e = 0, a = i.length - 1; e < i.length; a = e++) {
 		let [o, s] = i[e], [c, l] = i[a];
@@ -399,11 +394,11 @@ function O(e, [t, n]) {
 	}
 	return r;
 }
-function ee(e) {
+function w(e) {
 	return Array.isArray(e.at) ? e.at : typeof e.x == "number" && typeof e.y == "number" ? [e.x, e.y] : null;
 }
 // src/atlas/layers.ts
-var k = (e) => e.sort((e, t) => e.order - t.order), A = k([
+var T = (e) => e.sort((e, t) => e.order - t.order), E = T([
 	{
 		id: "bahyum-meter",
 		title: "Bahyum-meter, at the Moody Castle up close",
@@ -518,6 +513,16 @@ var k = (e) => e.sort((e, t) => e.order - t.order), A = k([
 		group: "ways",
 		view: "world",
 		off: !0
+	},
+	{
+		id: "models",
+		title: "3D models",
+		order: 53,
+		group: "places",
+		view: "both",
+		off: !0,
+		own: !0,
+		later: !0
 	},
 	{
 		id: "notes",
@@ -658,7 +663,7 @@ var k = (e) => e.sort((e, t) => e.order - t.order), A = k([
 		off: !0
 	}
 ]);
-k([
+T([
 	{
 		id: "add",
 		title: "Add",
@@ -696,34 +701,22 @@ k([
 		title: "Selected",
 		order: 60
 	}
-]), A.filter((e) => e.byYear).map((e) => e.id);
-var j = A.filter((e) => e.moves).map((e) => e.id);
-function M(e = {}) {
+]), E.filter((e) => e.byYear).map((e) => e.id);
+var D = E.filter((e) => e.moves).map((e) => e.id);
+function O(e = {}) {
 	let { layers: t, hidden: n } = e, r = ({ id: r, off: i, byYear: a, elsewhere: o, later: s }) => o ? !1 : t ? t[r] ?? !i : s ? !i : a ? !!e[r] : Array.isArray(n) ? !n.includes(r) : !i;
-	return new Set(A.filter((e) => !r(e)).map((e) => e.id));
+	return new Set(E.filter((e) => !r(e)).map((e) => e.id));
 }
 // src/atlas/towns.ts
-var N = (e, t) => t === "summer" ? e : `${e}-${t}`;
-function P(e, t) {
-	let n = { ...e };
-	for (let { id: r, over: i } of t) i && (n[r] = {
-		...Object.fromEntries(Object.entries(n[i] ?? {}).map(([e, t]) => [e, {
-			...t,
-			stand: !0
-		}])),
-		...e[r]
-	});
-	return n;
-}
-var F = {
+var k = (e, t) => t === "summer" ? e : `${e}-${t}`, A = {
 	village: 44,
 	unnamed: 28
 };
-function I(e, t, { from: n, scale: r, size: i }) {
-	let a = e.frame(t), o = D(e, t);
+function j(e, t, { from: n, scale: r, size: i }) {
+	let a = e.frame(t), o = S(e, t);
 	if (!a || !o) return null;
 	if (a.space === "local") {
-		let e = t.startsWith("unnamed-"), n = e ? F.unnamed : F.village;
+		let e = t.startsWith("unnamed-"), n = e ? A.unnamed : A.village;
 		return {
 			at: o,
 			size: [n, n * i[1] / i[0]],
@@ -745,12 +738,14 @@ function I(e, t, { from: n, scale: r, size: i }) {
 		least: 60
 	};
 }
-function L(e, t, n, r) {
+function M(e, t, n, r) {
 	let i = (e + .5) / n * 2 - 1, a = (t + .5) / r * 2 - 1, o = (i ** 4 + a ** 4) ** .25, s = Math.min(1, Math.max(0, (1 - o) / .32));
 	return s * s * (3 - 2 * s);
 }
 // src/atlas/travel.ts
-var R = (e, t) => e.private_only?.places.includes(t) ?? !1, z = (e, t) => R(e, t.from) || R(e, t.to), B = (e, t) => !t.via && (e.fares?.main_roads ?? []).some(([e, n]) => e === t.from && n === t.to || e === t.to && n === t.from), V = [
+var N = (e, t) => e.private_only?.places.includes(t) ?? !1, P = (e, t) => N(e, t.from) || N(e, t.to), F = (e, t) => !t.via && (e.fares?.main_roads ?? []).some(([e, n]) => e === t.from && n === t.to || e === t.to && n === t.from), 
+// src/atlas/pace.ts
+I = [
 	300,
 	240,
 	180,
@@ -763,7 +758,9 @@ var R = (e, t) => e.private_only?.places.includes(t) ?? !1, z = (e, t) => R(e, t
 	15,
 	10,
 	5
-], H = (e) => e < 120 ? `${e} s` : `${e / 60} min`, U = (e) => `1 day = ${H(e)}`, W = (e, t) => e * Math.min(2, Math.max(.4, 60 / t)), G = {
+], L = (e) => e < 120 ? `${e} s` : `${e / 60} min`, R = (e) => `1 day = ${L(e)}`, z = (e, t) => e * Math.min(2, Math.max(.4, 60 / t)), 
+// src/atlas/pixel/inside.ts
+B = {
 	sides: [],
 	points: [],
 	doors: [],
@@ -772,22 +769,24 @@ var R = (e, t) => e.private_only?.places.includes(t) ?? !1, z = (e, t) => R(e, t
 	joins: [],
 	ways: [],
 	towns: []
-}, K = (e) => async (t) => {
+}, 
+// src/scripts/atlas/start.ts
+V = (e) => async (t) => {
 	let n = await fetch(`${e}/data/${t}`, { cache: "no-cache" });
 	if (!n.ok) throw Error(`${t}: ${n.status}`);
 	return n.json();
 };
-function q({ official: e, world: t, travel: n, drafts: r }, i) {
-	let { zones: a, layouts: o, unplaced: s, factions: c, bandits: l, backers: d } = r;
+function H({ official: e, world: t, travel: n, drafts: r }, i) {
+	let { zones: a, layouts: o, unplaced: s, factions: l, bandits: d, backers: f } = r;
 	return {
-		atlas: new u({
+		atlas: new c({
 			world: t,
 			zones: a,
 			layouts: o,
 			unplaced: s,
-			factions: c,
-			bandits: l,
-			backers: d
+			factions: l,
+			bandits: d,
+			backers: f
 		}, e.commit),
 		world: t,
 		travel: n,
@@ -797,17 +796,27 @@ function q({ official: e, world: t, travel: n, drafts: r }, i) {
 		selected: null,
 		corner: null,
 		armed: null,
-		hidden: M(),
+		hidden: O(),
 		still: !1,
 		pace: 60,
 		background: "plain",
 		detail: "pixel",
 		zooming: "static",
 		weather: "full",
-		details: P(r.details, r.kinds),
+		details: function(e, t) {
+			let n = { ...e };
+			for (let { id: r, over: i } of t) i && (n[r] = {
+				...Object.fromEntries(Object.entries(n[i] ?? {}).map(([e, t]) => [e, {
+					...t,
+					stand: !0
+				}])),
+				...e[r]
+			});
+			return n;
+		}(r.details, r.kinds),
 		kinds: r.kinds,
 		whole: r.whole,
-		second: r.second ?? G,
+		second: r.second ?? B,
 		side: null,
 		looks: r.pixel ?? {
 			places: {},
@@ -816,12 +825,12 @@ function q({ official: e, world: t, travel: n, drafts: r }, i) {
 		zoneBy: "kind",
 		year: null,
 		history: {
-			year: p,
+			year: u,
 			show: "all",
 			faction: null,
 			ground: null,
 			event: null,
-			world: c?.world ?? []
+			world: l?.world ?? []
 		},
 		danger: {
 			show: "bandits",
@@ -839,16 +848,16 @@ function q({ official: e, world: t, travel: n, drafts: r }, i) {
 	};
 }
 // src/shared-map/loads.ts
-var J = /* @__PURE__ */ new Map();
-function Y(e, t) {
-	let n = J.get(e);
+var U = /* @__PURE__ */ new Map();
+function W(e, t) {
+	let n = U.get(e);
 	if (n) return n;
 	let r = t();
-	return J.set(e, r), r.catch(() => J.delete(e)), r;
+	return U.set(e, r), r.catch(() => U.delete(e)), r;
 }
-async function X(e) {
+async function G(e) {
 	if (e) try {
-		return await Y(e, async () => {
+		return await W(e, async () => {
 			let t = await fetch(e, { cache: "no-cache" });
 			if (!t.ok) throw Error(`${e}: ${t.status}`);
 			return await t.json();
@@ -857,10 +866,12 @@ async function X(e) {
 		console.error(e);
 	}
 }
-var Z = (e, t) => (e ?? new URL("..", t).href).replace(/\/$/, ""), Q = /* @__PURE__ */ new Map(), te = (...e) => e.map((e) => {
-	let t = Q.get(e);
-	return t || ((t = new CSSStyleSheet()).replaceSync(e), Q.set(e, t)), t;
-}), ne = (e) => String(e ?? "").replace(/[&<>"']/g, (e) => `&#${e.charCodeAt(0)};`), re = {
+var K = (e, t) => (e ?? new URL("..", t).href).replace(/\/$/, ""), q = /* @__PURE__ */ new Map(), J = (...e) => e.map((e) => {
+	let t = q.get(e);
+	return t || ((t = new CSSStyleSheet()).replaceSync(e), q.set(e, t)), t;
+}), Y = (e) => String(e ?? "").replace(/[&<>"']/g, (e) => `&#${e.charCodeAt(0)};`), 
+// src/shared-map/words.ts
+X = {
 	map: "Map. Drag it or use the arrow keys to move it, press a place to pick it. Plus and minus zoom.",
 	loading: "Loading the map…",
 	failed: "The map could not be loaded. Check your connection and reload the page.",
@@ -943,5 +954,5 @@ var Z = (e, t) => (e ?? new URL("..", t).href).replace(/\/$/, ""), Q = /* @__PUR
 	"danger-bandits": "Bandits",
 	"danger-hash": "Hash",
 	"danger-nature": "Nature"
-}, $ = (e) => (t = {}) => (n, r = {}) => (t[n] ?? e[n]).replace(/\{(\w+)\}/g, (e, t) => r[t] ?? e), ie = $(re);
-export { h as A, O as C, ee as D, D as E, t as F, i as I, o as L, v as M, b as N, y as O, e as P, s as R, w as S, T, L as _, Y as a, A as b, q as c, W as d, H as f, F as g, z as h, ne as i, C as j, p as k, K as l, B as m, $ as n, X as o, U as p, Z as r, te as s, ie as t, V as u, N as v, E as w, j as x, I as y, a as z };
+}, Z = (e) => (t = {}) => (n, r = {}) => (t[n] ?? e[n]).replace(/\{(\w+)\}/g, (e, t) => r[t] ?? e), Q = Z(X);
+export { f as A, C, w as D, S as E, t as F, r as I, a as L, m as M, g as N, h as O, e as P, o as R, y as S, b as T, M as _, W as a, E as b, H as c, z as d, L as f, A as g, P as h, Y as i, v as j, u as k, V as l, F as m, Z as n, G as o, R as p, K as r, J as s, Q as t, I as u, k as v, x as w, D as x, j as y, i as z };

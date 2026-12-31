@@ -1,5 +1,5 @@
 import { n as e, t } from "./weather-B9-1eHO9.js";
-import { C as n, I as r } from "./words-BPOQKKI2.js";
+import { C as n, I as r } from "./words-B11-yT0j.js";
 // src/atlas/sky.ts
 var i = {
 	clear: {
@@ -118,7 +118,9 @@ var i = {
 	storm: "Storm",
 	fog: "Fog",
 	snow: "Snow"
-}, c = ({ kind: e, temp: t, fog: n }) => `${s[e]}${n && e !== "fog" ? " and fog" : ""}, ${Math.round(t) || 0} ºC`.replace("-", "−"), l = e, u = t(l), d = (e, t) => String(e.atlas.all("zones").find(([, e]) => n(e.shapes, t))?.[1].id ?? "");
+}, c = ({ kind: e, temp: t, fog: n }) => `${s[e]}${n && e !== "fog" ? " and fog" : ""}, ${Math.round(t) || 0} ºC`.replace("-", "−"), 
+// src/scripts/atlas/place-weather.ts
+l = e, u = t(l), d = (e, t) => String(e.atlas.all("zones").find(([, e]) => n(e.shapes, t))?.[1].id ?? "");
 function f(e) {
 	let t = /* @__PURE__ */ new Map();
 	return (n) => {

@@ -1,8 +1,8 @@
-import { d as e } from "./words-BPOQKKI2.js";
-import { a as t, l as n, r } from "./place-weather-CW3hijQ_.js";
-import { r as i } from "./zoom-B6HU5bbU.js";
-import { n as a } from "./draw-CCs4t02M.js";
-import { t as o } from "./scene-DiO_Ilxi.js";
+import { d as e } from "./words-B11-yT0j.js";
+import { a as t, l as n, r } from "./place-weather-BtlztRcQ.js";
+import { r as i } from "./zoom-B4D1ml4Z.js";
+import { n as a } from "./draw-WzhAlAoJ.js";
+import { t as o } from "./scene-DBgjbaLm.js";
 var s = {
 	format: 1,
 	_about: [
@@ -463,19 +463,16 @@ var s = {
 			255536
 		]
 	]
-}, c = ({ spans: e, least: t }, n) => e.find((e) => e * n >= t) ?? e.at(-1);
-function l(e, t, n) {
-	let r = c(e, n);
-	return Math.floor(t / r) * r + Math.floor(r / 2);
-}
-var u = (e, t, n) => {
+}, 
+// src/atlas/light-weather.ts
+c = ({ spans: e, least: t }, n) => e.find((e) => e * n >= t) ?? e.at(-1), l = (e, t, n) => {
 	let r = Math.min(1, Math.max(0, (n - e) / (t - e)));
 	return r * r * (3 - 2 * r);
-}, d = ({ near: e }, t) => u(e[0], e[1], t), f = ({ edge: e }, t, n) => u(0, e, 1 - ((t * 2 - 1) ** 4 + (n * 2 - 1) ** 4) ** .25), p = (e) => e - Math.floor(e);
-function* m(e, t, n, r, i) {
+}, u = ({ near: e }, t) => l(e[0], e[1], t), d = ({ edge: e }, t, n) => l(0, e, 1 - ((t * 2 - 1) ** 4 + (n * 2 - 1) ** 4) ** .25), f = (e) => e - Math.floor(e);
+function* p(e, t, n, r, i) {
 	let a = Math.min(260, Math.floor(n * r / t.every));
 	for (let n = 0; n < a; n++) {
-		let r = .8 + n % 5 * .1, a = p(n * .754878 + i * t.speed * r), o = p(n * n * .618034 + i * t.drift * r + Math.sin(i * .8 + n) * t.sway), s = f(e, o, a);
+		let r = .8 + n % 5 * .1, a = f(n * .754878 + i * t.speed * r), o = f(n * n * .618034 + i * t.drift * r + Math.sin(i * .8 + n) * t.sway), s = d(e, o, a);
 		s > .02 && (yield [
 			o,
 			a,
@@ -483,13 +480,9 @@ function* m(e, t, n, r, i) {
 		]);
 	}
 }
-function h(e) {
-	let t = (e) => e.map((e, t) => t % 2 ? `${e} ` : `${e},`).join("");
-	return e.map((e) => e[0] === "dot" ? `<circle cx="${e[2]}" cy="${e[3]}" r="${e[4]}" fill="${e[1]}"/>` : e[0] === "fill" ? `<polygon points="${t(e.slice(2)).trim()}" fill="${e[1]}"/>` : `<polyline points="${t(e.slice(3)).trim()}" fill="none" stroke="${e[1]}" stroke-width="${e[2]}" stroke-linecap="round"/>`).join("");
-}
 // src/scripts/atlas/light-weather.ts
-var g = s, _ = .5;
-function v([e, t, n]) {
+var m = s, h = .5;
+function g([e, t, n]) {
 	let r = document.createElement("canvas");
 	r.width = 64, r.height = 40;
 	let i = r.getContext("2d"), a = i.createImageData(64, 40);
@@ -497,11 +490,11 @@ function v([e, t, n]) {
 		e,
 		t,
 		n,
-		255 * f(g, (r % 64 + .5) / 64, (Math.floor(r / 64) + .5) / 40)
+		255 * d(m, (r % 64 + .5) / 64, (Math.floor(r / 64) + .5) / 40)
 	], r * 4);
 	return i.putImageData(a, 0, 0), r;
 }
-var y = class {
+var _ = class {
 	place = "over";
 	app;
 	signs;
@@ -520,14 +513,17 @@ var y = class {
 		this.line.hide(), this.signs.innerHTML = "", this.drawn = "", this.over.clear();
 	}
 	paint(n, r, a, o) {
-		let s = performance.now(), { app: c } = this, u = a === this.day ? 0 : Math.min(.1, (s - this.time) / 1e3), f = l(g, a, c.pace) + _;
-		this.time = s, this.day = a, this.seconds += e(u, c.pace), this.line.say(c, f), this.sign(f);
-		let p = i(innerWidth, innerHeight), m = /* @__PURE__ */ new Set();
+		let s = performance.now(), { app: l } = this, d = a === this.day ? 0 : Math.min(.1, (s - this.time) / 1e3), f = function(e, t, n) {
+			let r = c(e, n);
+			return Math.floor(t / r) * r + Math.floor(r / 2);
+		}(m, a, l.pace) + h;
+		this.time = s, this.day = a, this.seconds += e(d, l.pace), this.line.say(l, f), this.sign(f);
+		let p = i(innerWidth, innerHeight), g = /* @__PURE__ */ new Set();
 		for (let { id: e, from: r, size: i } of this.towns(o)) {
-			let a = d(g, i[0] / p), o = a > 0 ? t(c, e, f)?.weather : void 0;
-			o && (m.add(e), this.ease(e, o.fog ? [o.kind, "fog"] : [o.kind], u), this.fall(n, r, i, a, this.over.get(e), p));
+			let a = u(m, i[0] / p), o = a > 0 ? t(l, e, f)?.weather : void 0;
+			o && (g.add(e), this.ease(e, o.fog ? [o.kind, "fog"] : [o.kind], d), this.fall(n, r, i, a, this.over.get(e), p));
 		}
-		for (let e of this.over.keys()) m.has(e) || this.over.delete(e);
+		for (let e of this.over.keys()) g.has(e) || this.over.delete(e);
 	}
 	towns(e) {
 		let { app: t } = this, n = (t, n, r) => {
@@ -557,29 +553,32 @@ var y = class {
 		let { app: r } = this, i = r.view === "world" ? r.atlas.all("places").filter(([, e]) => e.kind === "city") : [], o = `${e} ${i.map(([, e]) => `${e.id} ${e.x} ${e.y}`).join()}`;
 		if (o === this.drawn) return;
 		this.drawn = o;
-		let { size: s, above: c, fill: l, rim: u } = g.chip, d = s / 2;
+		let { size: s, above: c, fill: l, rim: u } = m.chip, d = s / 2;
 		this.signs.innerHTML = i.map(([, i]) => {
 			let o = t(r, String(i.id), e);
 			if (!o) return "";
 			let { weather: s } = o;
-			return `<g class="weather-sign" transform="translate(${i.x} ${i.y})"><g class="fix"><g transform="translate(0 ${-c})"><title>${a(`${i.name}: ${n(s)}`)}</title><circle r="${d - .5}" fill="${l}" stroke="${u}"/><g transform="scale(${d * 1.6 / 16})">${h(g.signs[s.kind])}</g></g></g></g>`;
+			return `<g class="weather-sign" transform="translate(${i.x} ${i.y})"><g class="fix"><g transform="translate(0 ${-c})"><title>${a(`${i.name}: ${n(s)}`)}</title><circle r="${d - .5}" fill="${l}" stroke="${u}"/><g transform="scale(${d * 1.6 / 16})">${function(e) {
+				let t = (e) => e.map((e, t) => t % 2 ? `${e} ` : `${e},`).join("");
+				return e.map((e) => e[0] === "dot" ? `<circle cx="${e[2]}" cy="${e[3]}" r="${e[4]}" fill="${e[1]}"/>` : e[0] === "fill" ? `<polygon points="${t(e.slice(2)).trim()}" fill="${e[1]}"/>` : `<polyline points="${t(e.slice(3)).trim()}" fill="none" stroke="${e[1]}" stroke-width="${e[2]}" stroke-linecap="round"/>`).join("");
+			}(m.signs[s.kind])}</g></g></g></g>`;
 		}).join("");
 	}
 	fall(e, [t, n], [r, i], a, o, s) {
 		for (let [c, l] of o) {
-			let o = g.haze[c], u = g.falls[c], d = a * l;
+			let o = m.haze[c], u = m.falls[c], d = a * l;
 			if (!d) continue;
 			if (o) {
 				let a = this.hazes.get(c);
-				a || this.hazes.set(c, a = v(o)), e.globalAlpha = o[3] * d, e.imageSmoothingEnabled = !0, e.drawImage(a, t, n, r, i);
+				a || this.hazes.set(c, a = g(o)), e.globalAlpha = o[3] * d, e.imageSmoothingEnabled = !0, e.drawImage(a, t, n, r, i);
 			}
 			if (!u) continue;
-			let [f, p] = u.size.map((e) => e * s), h = Math.hypot(u.drift / u.speed, 1), _ = [u.drift / u.speed / h * p, p / h], y = `rgb(${u.color.slice(0, 3).join()})`;
+			let [f, h] = u.size.map((e) => e * s), _ = Math.hypot(u.drift / u.speed, 1), v = [u.drift / u.speed / _ * h, h / _], y = `rgb(${u.color.slice(0, 3).join()})`;
 			e.strokeStyle = y, e.fillStyle = y, e.lineWidth = f;
 			let b = 0;
-			for (let [a, o, c] of m(g, u, r / s, i / s, this.seconds)) {
+			for (let [a, o, c] of p(m, u, r / s, i / s, this.seconds)) {
 				let s = [t + a * r, n + o * i];
-				if (e.globalAlpha = u.color[3] * d * c, p > f) e.beginPath(), e.moveTo(s[0], s[1]), e.lineTo(s[0] + _[0], s[1] + _[1]), e.stroke();
+				if (e.globalAlpha = u.color[3] * d * c, h > f) e.beginPath(), e.moveTo(s[0], s[1]), e.lineTo(s[0] + v[0], s[1] + v[1]), e.stroke();
 				else {
 					let t = f * (b++ % 3 ? 1 : .6);
 					e.fillRect(Math.round(s[0]), Math.round(s[1]), t, t);
@@ -588,4 +587,4 @@ var y = class {
 		}
 	}
 };
-export { y as LightWeather };
+export { _ as LightWeather };

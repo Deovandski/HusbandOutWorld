@@ -1,6 +1,6 @@
-import { a as e, n as t, o as n, t as r } from "./canvas-Vuiac7X3.js";
-import { n as i, r as a, t as o } from "./sun-Bjnsyu38.js";
-import { t as s } from "./scene-DiO_Ilxi.js";
+import { a as e, n as t, o as n, t as r } from "./canvas-9Pxi7wnr.js";
+import { n as i, r as a, t as o } from "./sun-3fTcKftc.js";
+import { t as s } from "./scene-DBgjbaLm.js";
 // src/scripts/atlas/daylight.ts
 var c = 32, l = 2, u = (e, t, n) => e + (t - e) * n, d = (t) => [
 	16,
