@@ -32,6 +32,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L22 | Rakili in the Flatland Lakes too | Applied |
 | L23 | Land regions in the World Lore | Applied |
 | L24 | Domar Carbey through the year | Applied |
+| L25 | A new bird, the Benti | Applied; the rest of it is still open |
 
 ---
 
@@ -367,3 +368,29 @@ Vraki Atlas shows the towns in every season. The World Lore didn't say how the D
 **Applied**
 - Flora.md › Domar Carbey › Growth: "The fields are green in the spring, pink on purple stalks in the summer and fall, and stubble in the winter."
 - Vraki Atlas's pictures of Tolerideme already show it.
+
+---
+
+## L25. A new bird, the Benti
+
+Vraki Atlas had the call of the bem-te-vi (the great kiskadee, a bird of Brazil that calls its own name) among the calls of the Winga. Deovandski gave the call a bird of its own, which is new to Vraki.
+
+**Deovandski** (2026-12-31, word for word)
+> Makes sense. Also can you make the bem-te-vi call closer to the actual bird?
+>
+> It's such a specific signature. That alongside the parrot calls from wingas.
+>
+> Actually make it official. Associate bem-te-vi to the small bird Benti in the world lore. Have it be a puffy black and blue bird like it looks nearly perfect round with a small beak (it has weird shaped feathers like it's normal feathers inside but outside it has this wool like thing coming out.
+>
+> That way when you hear the bem-te-vi call it's from an actual bird. Like the winga one.
+
+**Deovandski** (2026-12-31, two minutes later, word for word)
+> Benti does not exist. Just came up with it
+
+**Applied**
+- Fauna.md › Benti (a new entry): how it looks, its feathers and its call, and nothing else.
+- Its group is new too, "Food Not Known Yet", because Fauna.md sorts by what a creature eats. The entry moves once Deovandski says what that is.
+- Vraki Atlas's sound library gives the bem-te-vi's call to the Benti. The Winga keeps the calls of a parrot.
+
+**Not said yet**
+- Its size, what it eats, where it lives, when one hears it, how common it is, its Soul Energy interface and skills, and whether people eat it or keep it. The entry leaves these out. They are asked on Vraki Atlas's GitHub ([issue 145](https://github.com/Deovandski/vraki-atlas/issues/145)).
