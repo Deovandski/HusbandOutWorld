@@ -21,6 +21,7 @@ import shared_map
 ON = 'cities villages pois landmarks roads'
 OFFER = 'towns ' + ON + ' banners unnamed numbers small-roads measures districts zones water economy lands creatures factions danger'
 REMEMBER = 'hoow-world-map'
+YEAR = 1039   # the A.G. year that the map shows, on today's date; the Bahyum-meter follows it on a page with a map
 WORDS = {
     'title': 'Everything on the map', 'show': 'Show on the map', 'about': 'All about it', 'close': 'Close',
     'towns': 'Pictures of the towns (drafts)',   # said instead of the map's own word for that layer, until they're official
@@ -78,7 +79,7 @@ def build(uid, title, lists, panels, roads, notes=None, keys='', rules=''):
         keys = f'<details class="map-list map-list--keys"><summary>{esc(T["keys"])}</summary>{keys}</details>'
     return (
         f'<div class="map-travel" id="travel" data-map="#{esc(uid)}" data-rules="{esc(rules)}"></div>'
-        f'<div class="map-world" id="{esc(uid)}" role="region" aria-label="{esc(title)}" data-on="{ON}" data-offer="{OFFER}" data-remember="{REMEMBER}">'
+        f'<div class="map-world" id="{esc(uid)}" role="region" aria-label="{esc(title)}" data-on="{ON}" data-offer="{OFFER}" data-remember="{REMEMBER}" data-year="{YEAR}">'
         f'<p class="map-world__wait">{esc(T["loading"])}</p></div>'
         f'<p class="map-note">{esc(T["towns-note"])}</p>'
         f'<h2 class="map-all">{esc(T["title"])}</h2><div class="map-lists">{keys}{out}</div>'

@@ -202,6 +202,7 @@ export interface WritersRoomData {
     title: string; by: string; credit: string; intro: string[];
     map: SeasonWords & { spots: [string, number, number, number][] };
     months: [string, number][];
+    year: number;
     picture: Picture;
     parts: { title: string; blocks: RoomBlock[]; pictures: { picture: RoomPicture; text: string }[]; links: string[][] }[];
   };

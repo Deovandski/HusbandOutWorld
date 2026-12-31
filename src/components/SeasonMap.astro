@@ -7,16 +7,17 @@
 
    picture: the map itself. months: their names and days, from content/seasons/seasons.json. words: its texts
    (content/writers-room.json › "seasons" › "map" has them all), and "start", the day it opens on, a day of summer.
+   year: the Vraki year its days are in, for whatever else on the page goes by them (data-year; the map shows no year).
    spots: the places to look at closely: [name, x, y, how much bigger], where x and y are parts of the picture. */
 import type { Picture, SeasonWords } from "../lib/views";
-interface Props { picture: Picture; months: [string, number][]; words: SeasonWords; spots: [string, number, number, number][]; src?: string }
-const { picture, months, words, spots, src = "/data/seasons/" } = Astro.props;
+interface Props { picture: Picture; months: [string, number][]; words: SeasonWords; spots: [string, number, number, number][]; year?: number; src?: string }
+const { picture, months, words, spots, year, src = "/data/seasons/" } = Astro.props;
 const days = months.reduce((n, [, d]) => n + d, 0);
 let month = 0, date = words.start;
 while (date >= months[month]![1]) date -= months[month++]![1];
 const SAID = ["spring", "summer", "fall", "winter", "turning", "loading", "failed"] as const;
 ---
-<div class="season-map" data-season-map={src} data-no-zoom>
+<div class="season-map" data-season-map={src} data-year={year} data-no-zoom>
   <div class="season-map__frame"><div class="season-map__inner"><img src={picture.src} alt={picture.alt} width="2400" height="1200" loading="lazy"></div></div>
   <div class="season-map__tools" hidden>
     <div class="season-map__year">

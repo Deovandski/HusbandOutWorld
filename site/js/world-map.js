@@ -1,7 +1,8 @@
 // The Interactive World Map page (/lore/map/): puts Vraki Atlas's map and trip planner on it (/data/shared-map/, copied by
 // tools/shared_map.py) and ties them to the cards under them. tools/map_page.py writes the page.
 //
-//   .map-world, .map-travel        where the map and the planner go; their data- attributes are the options
+//   .map-world, .map-travel        where the map and the planner go; their data- attributes are the options. The map shows today's
+//                                  date in its data-year, and so does the Bahyum-meter once the map is there
 //   .map-card[data-key]            a card, and what it is about on the map ("places/forway", "water/F1", "circles/116")
 //   [data-word], [data-name]       the words and names of the map in this page's language, by key
 //
@@ -65,11 +66,13 @@
     return path && (root.dataset.base || '') + (root.dataset.lang && root.dataset.lang !== 'en' ? '/' + root.dataset.lang : '') + path;
   }
   function list(words) { return words.split(' '); }
+  var meter = window.CastleMood, today = meter && meter.vraki(), year = +world.dataset.year;
   Promise.all([import(base + '/map/vraki-map.js'), import(base + '/map/vraki-travel.js')]).then(function (made) {
     var its = options(world);
     its.on = list(world.dataset.on);
     its.offer = list(world.dataset.offer);
     its.links = links;
+    if (today) its.day = [today.day, today.month, year];
     its.actions = function (pressed) {
       var found = pressed.list === 'circles' ? roadsOf(pressed) : [cardOf(pressed.list + '/' + pressed.id)].filter(Boolean);
       return found.map(function (card) {
@@ -80,6 +83,7 @@
     var plan = options(travel);
     return Promise.all([made[0].mount(world, its), made[1].mount(travel, plan)]);
   }).then(function () {
+    if (today) meter.follow({ year: year, doy: today.doy });
     cards.forEach(function (card) {
       var button = document.createElement('button');
       button.type = 'button';
