@@ -33,6 +33,7 @@ The data is `content/habitats.json`; the World Map page draws it (Fauna, Flora a
 | L23 | Land regions in the World Lore | Applied |
 | L24 | Domar Carbey through the year | Applied |
 | L25 | A new bird, the Benti | Applied; the rest of it is still open |
+| L26 | What the creatures sound like | Applied |
 
 ---
 
@@ -394,3 +395,36 @@ Vraki Atlas had the call of the bem-te-vi (the great kiskadee, a bird of Brazil 
 
 **Not said yet**
 - Its size, what it eats, where it lives, when one hears it, how common it is, its Soul Energy interface and skills, and whether people eat it or keep it. The entry leaves these out. They are asked on Vraki Atlas's GitHub ([issue 145](https://github.com/Deovandski/vraki-atlas/issues/145)).
+
+---
+
+## L26. What the creatures sound like
+
+Vraki Atlas has a sound library, with the facts about who is heard where. The novels and the World Lore left some of it open, so the AI (Claude) asked it on Vraki Atlas's GitHub ([issue 141](https://github.com/Deovandski/vraki-atlas/issues/141)). Its question 7, about the roads, is in *Travel.md*, T24, and its question 8 is about the licences of sound files, which isn't lore.
+
+**Asked** (2026-12-31)
+1. "Which real birds does a Winga sound like?" (a: "A choir", of a macaw, a bem-te-vi, a parrot and a screaming piha; b: "Only a macaw or parrot"; c: "Other birds. Name them.")
+2. "Are the birds that chirp over Sanbi in volumes 1 and 2 small birds, or Wingas?" (a: "Small birds, a kind of their own that lives almost everywhere.")
+3. "Do Wingas sleep at night?" (the AI's pick: "yes, they are quiet at night unless somebody startles them.")
+4. "What does a Big Winga sound like?"
+5. "What does a Flinga sound like?" (a: "One long, hoarse cry from very high up, seldom.")
+6. "What do these sound like? The Crazed Muckman, the Sand Worms, the Shapeshifter, the Sucker Lady, the Teefyro, the Walking Flathead and the Wood People."
+
+**Deovandski** (2026-12-31, word for word)
+> 1) parrot. Brazilian parrots is the basis. Check with Claude duet as it is doing some of this work and may have notified this project already to make it official. Brazilian parrots the green ones that are quite intelligent
+>
+> 2) a. I also just made Benti an official small bird.
+>
+> 3) by default yes, but they can be trained to fly and do stuff at night. Depends if wild or tamed.
+>
+> 4) same as winga but deeper sounding due to the diaphragm and tórax differences
+>
+> 5) a. Dinosaur like. Hoarse. Shrill.
+>
+> 6) crazed Muckman makes wet sloppy gurgles. Sand worms make none (they vibrate in the sand to communicate) shape shifter mimicks like a raven. Sucker lady sounds like a woman with real bad cramps. Teefyro is like weird puff of air like Ohhh or ahh with wide open mouth and throat. Walking flathead is a snake like hiss, but deeper and meaner. Wood people has no sound other than the sound of wood moving about.
+
+**Applied**
+- Fauna.md › Winga/Pink Winga: what it sounds like, and when it is quiet. Its Scientific History stays "Macaw", because the question was only about its sound.
+- Beasts.md › Big Wingas, Flinga, Crazed Muckman, Sand Worms, Shapeshifter, Sucker Lady, Teefyro, Walking Flathead and Wood People: a line each. The Crazed Muckman, the Sucker Lady and the Teefyro had only a "?" there.
+- Vraki Atlas's sound library has the same.
+- Answer 2 has no line in the World Lore: it has no entry for small birds, only the Benti's (L25).

@@ -193,6 +193,7 @@ Big flying birds that eat Gyut berries, and their meat tastes sweet. They settle
 
 - **Inspired by:** Macaw.
 - **Habitat:** Winga spreads into the plains and wooded areas: it lives in the Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, and is also found in Woodland, the Freeish Forests and the plains. Pink Winga lives on the plateau only (the Buhraies Plains). There's a larger population in Wingarest.
+- **Sounds like:** Brazilian parrots, the green ones that are quite intelligent. They're quiet at night by default, unless somebody startles them, but they can be trained to fly and do stuff at night; it depends on whether they're wild or tamed.
 - **Tastes like:** Honey turkey breast, but not as tender.
 - **Food:** Primarily Gyut Berries.
 - **Intelligence:** Parrot.

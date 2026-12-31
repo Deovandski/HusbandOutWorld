@@ -47,6 +47,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T21 | From Sanbi and Forway down to the boats by land | Approved with the gates (2026-12-26); applied |
 | T22 | Letters fly on at night, and the Wingas' pouch | Ruled (2026-12-26); applied |
 | T23 | The bunk on a Shared Boat, and who is protected | Ruled (2026-12-27); applied |
+| T24 | What the roads are made of | Ruled (2026-12-31); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -587,6 +588,25 @@ and (*Nights on the Road*), in place of T5's line:
 * There is a campfire along every road on land, free for anyone; on the water, every Shared Boat has a bunk, and whoever has none sleeps on deck. (See World Lore Q&A › Travel, T5.) (See World Lore Q&A › Travel, T23.)
 ```
 In `content/travel.json` the Shared Wagon has `"water_bunk"` and `"fewer_bandits"`.
+
+---
+
+## T24. What the roads are made of
+
+**Asked** (2026-12-31, on Vraki Atlas's GitHub, [issue 141](https://github.com/Deovandski/vraki-atlas/issues/141), question 7): "What are the main roads between the towns made of?" (a: "Dirt everywhere, but sand in the desert and rock in the mountains."; b: "Dirt everywhere."; c: "Some main roads are paved. Say which.")
+
+**Deovandski's answer** (2026-12-31, word for word)
+> 7) roads between kingdoms and forway are paved. Everything else is as (a) describes.
+
+**What it means:**
+- *(Worked out by Claude:)* the roads between the kingdoms and Forway are the kingdom routes of T1. So Gandew's road is paved as far as Flatland and sand after it, and the road from Forway past Bahyum to Tolerideme isn't paved.
+- What they are paved with isn't said. Vraki Atlas has cobblestone, as a guess.
+- The dirt roads in volumes 1 and 3 are the ones around Sanbi's villages, so they stay as they are.
+
+**Applied** (*Economy.md › Travel › Fares by the Circle*)
+```
+* The roads between the kingdoms and Forway are paved. Everything else is dirt, but sand in the desert and rock in the mountains. (See World Lore Q&A › Travel, T24.)
+```
 
 ---
 

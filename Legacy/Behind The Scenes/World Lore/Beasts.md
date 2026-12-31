@@ -101,6 +101,7 @@
 * **Isekai History**  
   * A worm that burrows itself and attacks passersby. It is a relative of the Nari worms.  
   * They are the main source of Chitin in the kingdoms.  
+  * They make no sound: they vibrate in the sand to communicate. (See World Lore Q&A › Fauna, Flora and Beasts, L26.)  
 * **Scientific History**  
   * Eunice aphroditois  
 * **Habitat**  
@@ -247,6 +248,7 @@
 * **Isekai History**  
   * An endless amount of experimentation with what is now known as the Walking Heart Stone left a few Walking Flatheads in Bahyum Castle.   
   * They are incredibly hard to kill.  
+  * It makes a snake-like hiss, but deeper and meaner. (See World Lore Q&A › Fauna, Flora and Beasts, L26.)  
 * **Scientific History**  
   * Ghouls  
 * **Habitat**  
@@ -302,6 +304,7 @@
     * Or trick it to follow you like a herd.  
     * Otherwise, you are either using a river/stream to move the corpse, or using multiple eguas to carry a short distance (\< 100km)  
   * A barrier of Wood People can be formed by using Fost Stone jammed in their tops to paralyze them in place.  
+  * They have no sound other than the sound of wood moving about. (See World Lore Q&A › Fauna, Flora and Beasts, L26.)  
 * **Scientific History**  
   * Trees, kinda.  
   * It uses its vines, ground vibrations, and wind vibrations to map its surroundings. They are drawn to Fost stones because they can somewhat sense a direction in them.  
@@ -434,7 +437,7 @@
 * **Website Description**  
   * **Teefyro** baffles scientists and causes many to disagree on whether this thing is a beast or fauna. It definitely lacks any formal intelligence as it rampages around aimlessly, sometimes even killing each other through the usual process of exploding its gums and sending its teeth as a projectile—sometimes killing itself in the process by bleeding to death, or in rarer cases, the interface controlling the explosion goes full haywire and detonates the entire body, leaving a crater where the beast once stood as a shower of blood and guts precipitates the whole area. It also randomly casts different spells through its flesh composition of the diverse fauna pieces and other beasts. Scientists still aren't sure how many combinations there are, but if it has something akin to teeth that explode outward, and its body shape resembles, or at least smells like, a Bagarisa, then for sure it's a Teefyro.  
 * **Isekai History**  
-  * ?  
+  * It sounds like a weird puff of air, like Ohhh or Ahh, with a wide open mouth and throat. (See World Lore Q&A › Fauna, Flora and Beasts, L26.)  
 * **Scientific History**  
   * ?  
 * **Habitat**  
@@ -595,7 +598,7 @@
 * **Website Description**  
   * **Crazed Muckman** is not as "crazy" or "man" as the name implies. They all come in all sorts of shapes and sizes, sometimes with extra feet, arms, or even triple the torso size, yet they all have a similar look and, most times, are not particularly aggressive—as long as they don't see you as food or you don't muck with them. Urban Folklore says these beasts are "born" when a shapeshifter eats a shitty bandit corpse, but scientists haven't been able to prove that. The current growing hypothesis is that these things are the—maybe natural—evolution of shapeshifters because of the environment around Blood and Freeish.  
 * **Isekai History**  
-  * **?**  
+  * It makes wet, sloppy gurgles. (See World Lore Q&A › Fauna, Flora and Beasts, L26.)  
 * **Scientific History**  
   * ?  
 * **Habitat**  
@@ -635,7 +638,7 @@
 * **Website Description**  
   * **Sucker Lady** is exactly as the name states\! The origins are suspected to be similar to Crazed Muckman, with the difference being a shapeshifter eating a whore instead of a bandit. The jury is still out on whether this is a natural evolution of the shapeshifter in response to its environment, but it doesn't matter much in the end. What matters is that you should keep watch over your surroundings at night, especially if you start to feel followed. For some reason, they are picky with their targets, sometimes lurking around them for days before attacking. If you do get attacked, do know they will pin you down to suck at your soul through any interface they can, usually people's fingers since it's connected to the darfaries interface. You can use a fost lamp to drive them away, or give it something else finger-shaped to suck on...  
 * **Isekai History**  
-  * **?**  
+  * She sounds like a woman with really bad cramps. (See World Lore Q&A › Fauna, Flora and Beasts, L26.)  
 * **Scientific History**  
   * ?  
 * **Habitat**  
@@ -679,6 +682,7 @@
   * Much larger Wingas that lived in the Wingarest. Were physically manipulated versions of the Wingas used by the Buhraies to fly around. Some of them still exist, but are a rare sight as they grew fearful of humans who hunted them down to near extinction.  
   * Their meat does not taste as sweet as Winga meat as Big developed a taste for meat as well.  
   * They are commonly found with Forway guards, but that’s a guard wearing nari gel.  
+  * They sound the same as Wingas, but deeper, due to the differences in their diaphragm and thorax. (See World Lore Q&A › Fauna, Flora and Beasts, L26.)  
 * **Scientific History**  
   * Macaw  
 * **Habitat**  
@@ -808,6 +812,7 @@
 * **Isekai History**  
   * One of the last remaining ancient species experiments in this world occurred when one of the ancient species tested rocks in the forest.  
   * Many years later, the rocks began to grow and develop a jelly-like appearance. Many years later some of these rocks began to assimilate nearby living beings and transform into them while others began to assimilate with themselves to share experiences.  
+  * It mimics like a raven. (See World Lore Q&A › Fauna, Flora and Beasts, L26.)  
 * **Scientific History**  
   * Bryozoan Colony \- Natural Appearance  
 * **Habitat**  
@@ -883,6 +888,7 @@
 * **Isekai History**  
   * Big flying birds that are only seen flying up in the air except during winter (under most years). Nobody knows how they eat, sleep, etc.  
     * \*Nobody except for Finaies. See World Timeline  
+  * It gives one long, hoarse cry from very high up, seldom. It is dinosaur-like, hoarse and shrill. (See World Lore Q&A › Fauna, Flora and Beasts, L26.)  
 * **Scientific History**  
   * Pteranodon  
 * **Habitat**  
