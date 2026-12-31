@@ -1,4 +1,8 @@
 {
+ "008b2560f450": {
+  "en": "Tolerideme's castle in pixel art, cut open to show its floors: a stone hall with a red staircase, a fireplace and a bar at the bottom, a long feast table above it, then a courtroom, two bedrooms, the guards' bunks and a loft under the slate roof, with a round tower up the middle.",
+  "t": "ドット絵のトレリデメの城。階がわかるように切り開かれている。いちばん下は赤い階段と暖炉とバーのある石の広間、その上に長い宴の食卓、さらに法廷、二つの寝室、衛兵の寝台、スレート屋根の下の屋根裏部屋があり、真ん中を丸い塔が貫いている。"
+ },
  "0d8513614612": {
   "en": "citizens",
   "t": "市民"
@@ -18,6 +22,10 @@
  "222b3e11200d": {
   "en": "danger",
   "t": "危険"
+ },
+ "3621cf73c6db": {
+  "en": "So an icon with a door in it goes in with one press. The map comes closer to the town first, and then the town opens. The way back stands where the list was: World map › Sanbi › Castle grounds › First floor. Each step can be pressed, and the world map comes back at the spot where the reader left it.",
+  "t": "だから、扉のついたアイコンは一度押せば中に入ります。まず地図が町に近づき、それから町が開きます。戻り道は、一覧があったところに出ます。世界地図 › サンビ › 城の敷地 › 一階。どの段も押せて、世界地図は読者が離れた場所に戻ります。"
  },
  "37b366de348a": {
   "en": "Whoever has a Forway badge",
@@ -42,6 +50,10 @@
  "41c78aaf03bd": {
   "en": "Who may pass",
   "t": "誰が通れるか"
+ },
+ "487bdeebd958": {
+  "en": "At first the Atlas had a list of maps beside the search box, with all 126 layouts in it. It is gone: \"just let me enter into \"enterable places\" by clicking their icon on the world map inside the detailed view like the Sinoi game does\" (Deovandski, 2026-12-26).",
+  "t": "最初、Atlasには検索ボックスの横に地図の一覧があり、126のレイアウトがすべて入っていました。それはもうありません。「Sinoiのゲームみたいに、詳しい表示の世界地図でアイコンをクリックするだけで『入れる場所』に入れるようにして」（Deovandski、2026-12-26）。"
  },
  "5064ad71899d": {
   "en": "\"We will build the pipeline to allow travel everywhere, but only certain people can go certain places\" (Deovandski, 2026-12-25).",
@@ -75,6 +87,10 @@
   "en": "staff",
   "t": "職員"
  },
+ "6fe2404018b6": {
+  "en": "In by the icon",
+  "t": "アイコンから中へ"
+ },
  "780b908b4994": {
   "en": "<strong>The palace</strong> has to be three times as tall as an embassy. Its stairs go up the middle, \"like a spiral shape. But with hard corners\".",
   "t": "<strong>宮殿</strong>は大使館の3倍の高さでなければなりません。階段は中央を上っていき、「らせんみたいな形。でも角はかっちり」しています。"
@@ -90,6 +106,10 @@
  "83e6b6fbbd7b": {
   "en": "Many towns have an embassy, and the lore says they are built alike. So there is one view that all of them share. Whoever walks out of it comes back to the town they came from. A new embassy costs one line.",
   "t": "大使館のある町は多く、設定ではどれも同じ造りとされています。だから、すべてが共有するビューが1つあります。そこから外へ出ると、もといた町に戻ります。新しい大使館に必要なのは1行だけです。"
+ },
+ "8f47d678c1bc": {
+  "en": "There are 31 second views. Nineteen are lighthouses, because every lighthouse on the map got one. The others are the inside of Gandew, the outside of Sundeath, an embassy, Forway's palace, seven views of Sanbi Castle, and Tolerideme's castle.",
+  "t": "二つ目の眺めは31あります。十九は灯台です。地図の灯台すべてに一つずつ付いたからです。ほかは、ガンデューの中、サンデスの外、大使館が一つ、フォーウェイの宮殿、サンビ城の七つの眺め、そしてトレリデメの城です。"
  },
  "9328842ce111": {
   "en": "In one game a guard may turn the player away at a staff door. In another, a thief may get through it. Both are right about the door.",
@@ -115,6 +135,10 @@
   "en": "Doors",
   "t": "扉"
  },
+ "a92bcef79d4a": {
+  "en": "That raised a problem the game doesn't have. In the Atlas a press used to select a place, so that it could be moved. Now a place that opens is held to select it, or pressed with the right button. Everything else is still selected with one press.",
+  "t": "そこで、ゲームにはない問題が出てきました。Atlasでは、押すと場所が選ばれて動かせるようになっていました。今は、開く場所は長押しするか右ボタンで押すと選べます。ほかのものはすべて、今までどおり一度押せば選べます。"
+ },
  "adac3846b477": {
   "en": "badge",
   "t": "身分証"
@@ -126,6 +150,10 @@
  "b97e6041c777": {
   "en": "← Towns from above",
   "t": "← 上から見た町"
+ },
+ "bcdf99939b08": {
+  "en": "<strong>Tolerideme's castle</strong> had no floor plan at all, only one picture of its outside and one of its great hall. The hall is drawn from the picture. The lore says that everything there is built tall, about five floors, so the castle has five, with a loft in the roof and a lookout at the top of its tower. It has the same shape as on the town's picture, with the front door in the foot of the tower. What is on the upper floors is a proposal.",
+  "t": "<strong>トレリデメの城</strong>には間取り図がまったくなく、外の絵が1枚と大広間の絵が1枚あるだけでした。広間はその絵から描いています。世界観には、そこの建物はみな高く、五階ほどあると書かれているので、城は五階建てで、屋根の中に屋根裏部屋、塔の上に見晴らし台があります。形は町の絵と同じで、正面の扉は塔の足元にあります。上の階に何があるかは提案です。"
  },
  "c78ec793bb2d": {
   "en": "One embassy for every town",
@@ -142,6 +170,10 @@
  "d7db4e88922b": {
   "en": "<strong>Gandew</strong> has its elevators in the middle of the mountain, and stairs scattered around \"like a shopping mall\".",
   "t": "<strong>ガンデュー</strong>では、エレベーターが山の中央にあり、階段は「ショッピングモールみたいに」あちこちに散らばっています。"
+ },
+ "d94681f2a0fe": {
+  "en": "A list also hides what it doesn't have, and a map doesn't. Of the 41 points of interest, none had anything behind its icon. Two castles had no inside either. Those are now in the Add panel, where Deovandski can say what is inside, start a layout, or say that there is nothing to go into. About 175 inns, shops and other buildings are listed there too, city by city.",
+  "t": "一覧は、ないものを隠しもします。地図は隠しません。41の見どころのうち、アイコンの後ろに何かあるものは一つもありませんでした。二つの城にも中がありませんでした。それらは今「追加」パネルにあり、Deovandskiはそこで中に何があるかを書いたり、レイアウトを始めたり、入るものは何もないと言ったりできます。175ほどの宿や店などの建物も、街ごとにそこに並んでいます。"
  },
  "e688520a1703": {
   "en": "Places that never stay the same →",
