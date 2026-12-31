@@ -45,7 +45,7 @@ const last = drafts.heads.length - 1;
     <p class="room__small">{seasons.by}</p>
     <p class="room__note">{seasons.credit}</p>
     {seasons.intro.map((x) => <p>{x}</p>)}
-    <SeasonMap picture={seasons.picture} months={seasons.months} words={seasons.map} spots={seasons.map.spots} />
+    <SeasonMap picture={seasons.picture} months={seasons.months} words={seasons.map} year={seasons.year} spots={seasons.map.spots} />
     {seasons.parts.map((part) => (
       <Fragment>
       <h3>{part.title}</h3>

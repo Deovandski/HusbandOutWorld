@@ -7,6 +7,8 @@
 //
 //   <div class="season-map" data-season-map="/data/seasons/"> … </div>
 //
+// Whenever its day changes, the map sends `season-map:day`, whose detail is the day of the year from 0.
+//
 // It downloads nothing before the reader moves something, and then only the pictures that day needs (about 0.5 MB each).
 //
 // OVER ANOTHER MAP, here or on another site. SeasonMap.cover(src) gives a canvas that shows only what is different from
@@ -194,6 +196,7 @@
       var where = word('month-' + m) + ' ' + (n + 1);
       name.textContent = look.from === look.to ? word(look.to) : word('turning').replace('{from}', word(look.from)).replace('{to}', word(look.to));
       date.textContent = where;
+      el.dispatchEvent(new CustomEvent('season-map:day', { bubbles: true, detail: +day.value }));
       day.setAttribute('aria-valuetext', where + ', ' + name.textContent);
       snow.setAttribute('aria-valuetext', snow.value + '%');
     }

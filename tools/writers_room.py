@@ -19,6 +19,7 @@ import datetime, glob, json, os, re
 
 from PIL import Image
 
+import map_page
 import seasons
 
 URL = '/writers-room/'
@@ -85,7 +86,7 @@ def _seasons(b, m, S):
         parts.append({'title': part['title'], 'blocks': part['blocks'], 'pictures': pictures, 'links': links})
         md += [f'### {part["title"]}', _md_blocks(part['blocks']), '\n'.join(f'- {x["text"]} {_md_picture(x["picture"])}' for x in pictures),
                '\n'.join(f'- [{t}]({u})' for t, u in links)]
-    page = {**S, 'parts': parts, 'months': seasons.months(S['map']['start']),
+    page = {**S, 'parts': parts, 'months': seasons.months(S['map']['start']), 'year': map_page.YEAR,
             'picture': {'src': pics['plain'] if pics else b.media.file(plain)['url'], 'alt': m.ALT[m.rel(plain)]['alt']}}
     return page, '\n\n'.join(x for x in [S['by'], f'**{S["credit"]}**', *S['intro'][:-1], *md] if x)
 
