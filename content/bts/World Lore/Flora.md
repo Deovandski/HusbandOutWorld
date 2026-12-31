@@ -612,6 +612,7 @@ A version of Carbey that one of the three smart sisters created by crossbreeding
 - **Habitat:** The Buhraies Plains, in the Tolerideme Kingdom.
 - **Tastes like:** Carbey, with hints of Parmesan cheese.
 - **Growth:** ~300 kg per acre (an acre here is 20 m × 200 m), which makes ~250 kg of flour.
+- **Through the year:** The fields are green in the spring, pink on purple stalks in the summer and fall, and stubble in the winter.
 
 #### Economic value
 
