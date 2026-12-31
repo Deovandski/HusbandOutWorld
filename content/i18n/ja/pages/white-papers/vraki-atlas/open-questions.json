@@ -7,6 +7,18 @@
   "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
   "t": "トレリデメの城の広間より上の階には何があるか。そこに描かれているのは提案です"
  },
+ "0fbd029ce787": {
+  "en": "What is behind the shut doors in the towers of Sanbi Castle? Six floors have two of them, and the floor with Harry's room has one",
+  "t": "サンビ城の塔の閉まったドアの向こうには何があるか。6つの階に2つずつ、ハリーの部屋がある階に1つあります"
+ },
+ "1029853a080f": {
+  "en": "Answer in",
+  "t": "答える場所"
+ },
+ "1478da0d2d2d": {
+  "en": "How high above the foot of the mountain are Gandew's three terraces? The Atlas has 4,000, 4,200 and 5,800 metres",
+  "t": "ガンデューの3つの段地は、山のふもとからどのくらい高いか。Atlasでは4,000、4,200、5,800メートルです"
+ },
  "1fc95dcf88cf": {
   "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
   "t": "アルデメリ、バヒュム、クルロ、エンドレスボイル、フライア、ヒフナは、メートルでどのくらいの大きさか。縮尺は見積もりです"
@@ -18,6 +30,10 @@
  "2c8e6c042456": {
   "en": "How often does it rain in each climate, and how warm is the desert?",
   "t": "それぞれの気候でどれくらい雨が降るのか。砂漠はどれくらい暑いのか。"
+ },
+ "32afccd2eea0": {
+  "en": "Each question is also in an issue on GitHub, with its options and what each of them leads to. A comment there is enough. The reasons that are still missing in the ideas log are asked in <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>.",
+  "t": "どの質問もGitHubのissueになっていて、選択肢と、それぞれを選ぶとどうなるかが書いてあります。そこにコメントすれば十分です。アイデア記録にまだ書かれていない理由は、<a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>で尋ねています。"
  },
  "3508440466dc": {
   "en": "How empty do the streets get at night?",
@@ -34,6 +50,14 @@
  "3efc281778e6": {
   "en": "How large are the houses in the villages of the Tolerideme Kingdom, and do they have one floor or two?",
   "t": "トレリデメ王国の村々の家はどのくらいの大きさか。1階建てか、2階建てか"
+ },
+ "407497fee918": {
+  "en": "How does a main road cross a river: on a bridge or through a ford? And how does it bend between two circles?",
+  "t": "大きな道は川をどう渡るのか。橋か、浅瀬か。そして2つのサークルの間でどう曲がるのか"
+ },
+ "46f62b92c4a5": {
+  "en": "Where do guards stand, and how many go together in Sanbi and in Freeish?",
+  "t": "衛兵はどこに立つのか。サンビとフリーイッシュでは何人一緒か"
  },
  "47927c0b090f": {
   "en": "← Things to walk around",
@@ -55,17 +79,33 @@
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
   "t": "まだ誰も答えていないことです。決めるのはDeovandskiです。答えはその章と<a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">アイデア記録</a>に入り、その行はこの一覧から消えます。"
  },
+ "646a1ab7ef54": {
+  "en": "What does an ordinary home look like inside, and how do houses look outside Sanbi and Tolerideme?",
+  "t": "ふつうの家の中はどうなっているか。サンビとトレリデメの外の家は、外からどう見えるか"
+ },
  "6629088539da": {
   "en": "Are the bandits' levels right in the years before and after 1039 A.G.? They are worked out",
   "t": "1039 A.G.より前と後の年の盗賊のレベルは正しいのか。計算で出したものです"
+ },
+ "6b762adb331c": {
+  "en": "Which way round does the staircase of Sanbi Castle go up? It is drawn from the northeast corner to the northwest one",
+  "t": "サンビ城の階段はどちら回りに上がるのか。図では北東の角から北西の角へ上がります"
  },
  "733ed4422b18": {
   "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
   "t": "サンビの大きな道は幅6メートル、小さな道は3メートルか"
  },
+ "79f7fc7f9286": {
+  "en": "How wide are the streets of the other towns, and what are they made of?",
+  "t": "ほかの町の通りはどのくらい広く、何でできているのか"
+ },
  "7b053ab47ef9": {
   "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
   "t": "フォーウェイは描かれているとおりの大きさ（1単位39メートル）か、それとも住民に必要な大きさ（約22メートル）か"
+ },
+ "88dbbba37e03": {
+  "en": "When do the games get the seasons of the towns, and how does a painted town arrive?",
+  "t": "ゲームに町の季節が届くのはいつか。描き上がった町はどうやって届くのか"
  },
  "8cfc90c1a63c": {
   "en": "Which of the 3,760 proposed spots in the layouts are right? They are checked town by town",
@@ -75,9 +115,25 @@
   "en": "At what hour do Wingas leave an embassy?",
   "t": "ウィンガは何時に大使館を出るのか。"
  },
+ "91250f2b3c77": {
+  "en": "Should the line of a boat on the map follow the water, as the boats themselves do?",
+  "t": "地図の船の線は、船そのものと同じように水の上をたどるべきか"
+ },
+ "99c8fb9ac743": {
+  "en": "HusbandOutWorld #543",
+  "t": "HusbandOutWorld #543"
+ },
+ "9e7cf6abfab6": {
+  "en": "Do the heights on the world map count for the mountains, or the ones that the wind uses? And may the ground get finer than one height every 75 km?",
+  "t": "山の高さは、世界地図のものが正しいのか、風が使っているもののほうか。地面は、75 kmごとに1つの高さより細かくしてよいか"
+ },
  "9f1abbf658cc": {
   "en": "Where exactly does somebody stand to see each of the 88 pictures of the novels?",
   "t": "小説の88枚の絵それぞれは、正確にはどこに立てば見えるのか"
+ },
+ "a4264977c6b7": {
+  "en": "Where are the 20 people of the World Lore that have no place to stand?",
+  "t": "世界観の人物のうち、立つ場所がない20人はどこにいるのか"
  },
  "ab4ab02247f3": {
   "en": "How warm is the desert, and how high are the mountains that the World Lore gives no height for?",
@@ -123,6 +179,10 @@
   "en": "Are all of Sanbi's streets cobblestone, or only the ones by the castle?",
   "t": "サンビの通りはすべて石畳か、それとも城のそばだけか"
  },
+ "d747233d5f0a": {
+  "en": "How often does a patrol come by, and how many go together? Do Gandew's guards patrol alone?",
+  "t": "巡回はどのくらいの頻度で通り、何人で回るのか。ガンデューの衛兵は1人で巡回するのか"
+ },
  "daa8736de4f0": {
   "en": "How far does Sanbi's fountain stand from the castle's gate? It is drawn at 11 metres",
   "t": "サンビの噴水は城の門からどのくらい離れているか。図では11メートルです"
@@ -131,6 +191,18 @@
   "en": "← A map that moves",
   "t": "← 動く地図"
  },
+ "df8b387fe9ca": {
+  "en": "How many Cruros live in Sanbi? The Atlas has 1 in 100",
+  "t": "サンビにはクルロが何人住んでいるか。Atlasでは100人に1人です"
+ },
+ "e6e1c0767c27": {
+  "en": "Which way round do the stairs in the towers go up? They are drawn against the clock",
+  "t": "塔の階段はどちら回りに上がるのか。図では反時計回りです"
+ },
+ "e764b1df3e27": {
+  "en": "Do Sanbi's street lamps stand on every wide road?",
+  "t": "サンビの街灯は、広い道にはすべて立っているのか"
+ },
  "e94c4aad7af3": {
   "en": "Which of the 4,105 proposed spots in the layouts are right? They are checked town by town",
   "t": "レイアウトで提案されている4,105か所のうち、どれが正しいのか。町ごとに確認しています"
@@ -138,6 +210,10 @@
  "ea18b58af56c": {
   "en": "kept current",
   "t": "随時更新"
+ },
+ "eceb72617ab5": {
+  "en": "How deep are the houses in the villages of the Tolerideme Kingdom, and do they have one floor or two?",
+  "t": "トレリデメ王国の村々の家の奥行きはどのくらいか。1階建てか、2階建てか"
  },
  "fabd04343cd3": {
   "en": "Can weather delay a Winga?",

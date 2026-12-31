@@ -7,6 +7,18 @@
   "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
   "t": "托勒里德梅城堡大厅上面的几层里有什么？那里画的是提议"
  },
+ "0fbd029ce787": {
+  "en": "What is behind the shut doors in the towers of Sanbi Castle? Six floors have two of them, and the floor with Harry's room has one",
+  "t": "桑比城堡塔楼里那些关着的门后面是什么？有六层各有两扇，哈利房间所在的那一层有一扇"
+ },
+ "1029853a080f": {
+  "en": "Answer in",
+  "t": "在哪里回答"
+ },
+ "1478da0d2d2d": {
+  "en": "How high above the foot of the mountain are Gandew's three terraces? The Atlas has 4,000, 4,200 and 5,800 metres",
+  "t": "甘杜的三层台地比山脚高多少？Atlas 里是 4,000、4,200 和 5,800 米"
+ },
  "1fc95dcf88cf": {
   "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
   "t": "阿尔德梅里、巴休姆、克鲁罗、恩德莱斯博伊尔、弗莱尔和希富纳用米来算有多大？它们的比例尺是估计的"
@@ -18,6 +30,10 @@
  "2c8e6c042456": {
   "en": "How often does it rain in each climate, and how warm is the desert?",
   "t": "每种气候多久下一次雨？沙漠有多热？"
+ },
+ "32afccd2eea0": {
+  "en": "Each question is also in an issue on GitHub, with its options and what each of them leads to. A comment there is enough. The reasons that are still missing in the ideas log are asked in <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>.",
+  "t": "每个问题在 GitHub 上也有一个 issue，写着各个选项以及每个选项会带来什么。在那里留一条评论就够了。想法日志里还缺的理由，在 <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a> 里询问。"
  },
  "3508440466dc": {
   "en": "How empty do the streets get at night?",
@@ -34,6 +50,14 @@
  "3efc281778e6": {
   "en": "How large are the houses in the villages of the Tolerideme Kingdom, and do they have one floor or two?",
   "t": "托勒里德梅王国各村庄的房子有多大？是一层还是两层？"
+ },
+ "407497fee918": {
+  "en": "How does a main road cross a river: on a bridge or through a ford? And how does it bend between two circles?",
+  "t": "大路怎样过河：走桥还是涉水？它在两个圆圈之间又怎样拐弯？"
+ },
+ "46f62b92c4a5": {
+  "en": "Where do guards stand, and how many go together in Sanbi and in Freeish?",
+  "t": "卫兵站在哪里？在桑比和弗里伊什，几个人一起站岗？"
  },
  "47927c0b090f": {
   "en": "← Things to walk around",
@@ -55,17 +79,33 @@
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
   "t": "还没有人回答的问题。由 Deovandski 决定。答案会写进对应的章节和<a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">想法日志</a>，而那一行会从这份列表里移除。"
  },
+ "646a1ab7ef54": {
+  "en": "What does an ordinary home look like inside, and how do houses look outside Sanbi and Tolerideme?",
+  "t": "普通人家里面是什么样？桑比和托勒里德梅以外的房子，外观又是什么样？"
+ },
  "6629088539da": {
   "en": "Are the bandits' levels right in the years before and after 1039 A.G.? They are worked out",
   "t": "1039 A.G. 之前和之后那些年的强盗等级对吗？它们是推算出来的"
+ },
+ "6b762adb331c": {
+  "en": "Which way round does the staircase of Sanbi Castle go up? It is drawn from the northeast corner to the northwest one",
+  "t": "桑比城堡的楼梯是朝哪个方向绕上去的？图上是从东北角到西北角"
  },
  "733ed4422b18": {
   "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
   "t": "桑比的大路是 6 米宽、小路是 3 米宽吗？"
  },
+ "79f7fc7f9286": {
+  "en": "How wide are the streets of the other towns, and what are they made of?",
+  "t": "其他城镇的街道有多宽？是用什么铺的？"
+ },
  "7b053ab47ef9": {
   "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
   "t": "福威真有画的那么大吗（一个单位 39 米），还是按它的居民所需要的大小（约 22 米）？"
+ },
+ "88dbbba37e03": {
+  "en": "When do the games get the seasons of the towns, and how does a painted town arrive?",
+  "t": "游戏什么时候能得到城镇的四季？一座画好的城镇又怎样送到游戏里？"
  },
  "8cfc90c1a63c": {
   "en": "Which of the 3,760 proposed spots in the layouts are right? They are checked town by town",
@@ -75,9 +115,25 @@
   "en": "At what hour do Wingas leave an embassy?",
   "t": "温加在几点离开大使馆？"
  },
+ "91250f2b3c77": {
+  "en": "Should the line of a boat on the map follow the water, as the boats themselves do?",
+  "t": "地图上船的路线，应该像船本身那样沿着水走吗？"
+ },
+ "99c8fb9ac743": {
+  "en": "HusbandOutWorld #543",
+  "t": "HusbandOutWorld #543"
+ },
+ "9e7cf6abfab6": {
+  "en": "Do the heights on the world map count for the mountains, or the ones that the wind uses? And may the ground get finer than one height every 75 km?",
+  "t": "山的高度该以世界地图上的为准，还是以风所用的为准？地面可以比每 75 公里一个高度更精细吗？"
+ },
  "9f1abbf658cc": {
   "en": "Where exactly does somebody stand to see each of the 88 pictures of the novels?",
   "t": "要看到小说的 88 张图里的每一张，人究竟该站在哪里？"
+ },
+ "a4264977c6b7": {
+  "en": "Where are the 20 people of the World Lore that have no place to stand?",
+  "t": "世界观里那 20 个还没有位置可站的人，在哪里？"
  },
  "ab4ab02247f3": {
   "en": "How warm is the desert, and how high are the mountains that the World Lore gives no height for?",
@@ -123,6 +179,10 @@
   "en": "Are all of Sanbi's streets cobblestone, or only the ones by the castle?",
   "t": "桑比的街道全是鹅卵石铺的，还是只有城堡旁边的那些？"
  },
+ "d747233d5f0a": {
+  "en": "How often does a patrol come by, and how many go together? Do Gandew's guards patrol alone?",
+  "t": "巡逻队多久来一次？一队有几个人？甘杜的卫兵是单独巡逻吗？"
+ },
  "daa8736de4f0": {
   "en": "How far does Sanbi's fountain stand from the castle's gate? It is drawn at 11 metres",
   "t": "桑比的喷泉离城堡大门有多远？图上画的是 11 米"
@@ -131,6 +191,18 @@
   "en": "← A map that moves",
   "t": "← 会动的地图"
  },
+ "df8b387fe9ca": {
+  "en": "How many Cruros live in Sanbi? The Atlas has 1 in 100",
+  "t": "桑比住着多少克鲁罗？Atlas 里是每 100 人中 1 个"
+ },
+ "e6e1c0767c27": {
+  "en": "Which way round do the stairs in the towers go up? They are drawn against the clock",
+  "t": "塔楼里的楼梯是朝哪个方向绕上去的？图上是逆时针"
+ },
+ "e764b1df3e27": {
+  "en": "Do Sanbi's street lamps stand on every wide road?",
+  "t": "桑比的路灯是每条宽路上都有吗？"
+ },
  "e94c4aad7af3": {
   "en": "Which of the 4,105 proposed spots in the layouts are right? They are checked town by town",
   "t": "布局里 4,105 个提议的位置，哪些是对的？它们正在一座城镇一座城镇地检查"
@@ -138,6 +210,10 @@
  "ea18b58af56c": {
   "en": "kept current",
   "t": "持续更新"
+ },
+ "eceb72617ab5": {
+  "en": "How deep are the houses in the villages of the Tolerideme Kingdom, and do they have one floor or two?",
+  "t": "托勒里德梅王国各村庄的房子有多深？是一层还是两层？"
  },
  "fabd04343cd3": {
   "en": "Can weather delay a Winga?",
