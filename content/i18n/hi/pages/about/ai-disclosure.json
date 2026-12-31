@@ -11,6 +11,10 @@
   "en": "<a href=\"content/facts\">content/facts</a> (what is true about the places that change, for the games)",
   "t": "<a href=\"content/facts\">content/facts</a> (बदलती रहने वाली जगहों के बारे में क्या सच है, गेमों के लिए)"
  },
+ "0f20dd2e0d8f": {
+  "en": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"src\">src/</a> (the pages, in Astro), <a href=\"site\">site/</a> (CSS and JavaScript)",
+  "t": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"src\">src/</a> (पेज, Astro में), <a href=\"site\">site/</a> (CSS और JavaScript)"
+ },
  "1014c3427fd9": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> workflow.",
   "t": "<a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> का वर्कफ़्लो।"
@@ -103,6 +107,10 @@
   "en": "content/alt-text.json",
   "t": "content/alt-text.json"
  },
+ "4395ca364726": {
+  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art, or made from it as the next point says. The AI only resized and converted copies for the web. On the World Map page, everything on top of the map is data drawn by the script of Vraki Atlas's map (<code>content/shared-map/</code>), the same data as <code>content/world-map.json</code> and <code>content/water-regions.json</code> (see below): circles, outlines, labels and points. The banners-and-names layer is the series' own map with names, with every pixel that matches the map without names made see-through by the build; nothing in it is drawn by the AI. The two map pictures in Legacy are unchanged. The pixel pictures of the cities in <code>content/city-views/</code> are drawn by code the AI wrote, for the games. On this website they are only on the World Map page, marked as drafts: Sanbi's on its card, and all of them as a layer that is off to begin with.",
+  "t": "<strong>कोई AI से बनी तस्वीर नहीं।</strong> हर तस्वीर शृंखला की मौजूदा कला है, या उसी से बनी है, जैसा अगला बिंदु बताता है। AI ने सिर्फ़ वेब के लिए प्रतियों का आकार बदला और उन्हें बदला। विश्व नक़्शे वाले पेज पर, नक़्शे के ऊपर की हर चीज़ वह डेटा है जो Vraki Atlas के नक़्शे की स्क्रिप्ट (<code>content/shared-map/</code>) बनाती है; यह वही डेटा है जो <code>content/world-map.json</code> और <code>content/water-regions.json</code> में है (नीचे देखो): घेरे, रूपरेखाएँ, लेबल और बिंदु। झंडों और नामों वाली परत शृंखला का अपना नामों वाला नक़्शा है, जिसमें बिल्ड ने बिना नामों वाले नक़्शे से मेल खाने वाला हर पिक्सेल पारदर्शी कर दिया है; उसमें AI का बनाया कुछ नहीं। Legacy की दोनों नक़्शा तस्वीरें बदली नहीं गईं। <code>content/city-views/</code> में शहरों की पिक्सेल तस्वीरें AI के लिखे कोड ने गेमों के लिए बनाई हैं। इस वेबसाइट पर वे सिर्फ़ विश्व नक़्शे वाले पेज पर हैं, और उन पर मसौदा लिखा है: सनबी की तस्वीर उसके कार्ड पर, और सारी तस्वीरें एक ऐसी परत के रूप में जो शुरू में बंद रहती है।"
+ },
  "43de76ff3543": {
   "en": "<strong>Coded by the AI; nothing on it is written by the AI except the interface words.</strong> At every build it collects the dates already written in his files: the Story Chronology's subs, the characters' birthdays, every other date in the World Lore, dates said inside the novels, and lines that name a year. Each one is shown as his own line (or the sentence around it), with a link to where it is written. The months, weekdays and Earth dates come from his calendar workbook; the weekday of a date is counted, not written. A date with no year in the notes is shown in the story's year and says so.",
   "t": "<strong>कोड AI ने लिखा; इस पर इंटरफ़ेस के शब्दों के सिवा AI का लिखा कुछ नहीं।</strong> हर बिल्ड पर यह उनकी फ़ाइलों में पहले से लिखी तारीख़ें इकट्ठा करता है: कहानी के कालक्रम के उप-भाग, पात्रों के जन्मदिन, दुनिया की कहानी की बाक़ी हर तारीख़, उपन्यासों के भीतर कही गई तारीख़ें, और वे पंक्तियाँ जो किसी साल का नाम लेती हैं। हर एक उनकी अपनी पंक्ति (या उसके आसपास के वाक्य) के रूप में दिखती है, उस जगह के लिंक के साथ जहाँ वह लिखी है। महीने, वार और पृथ्वी की तारीख़ें उनकी कैलेंडर वर्कबुक से आती हैं; किसी तारीख़ का वार गिना जाता है, लिखा नहीं जाता। नोट्स में बिना साल वाली तारीख़ कहानी के साल में दिखाई जाती है और यह बताया जाता है।"
@@ -143,9 +151,17 @@
   "en": "Path",
   "t": "पथ"
  },
+ "5419ae1b74e6": {
+  "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Since 2026-12-24 every border is a zone's (<a href=\"content/zones.json\">content/zones.json</a>): the AI drew the 53 zones from the borders he had already drawn or ruled, and he approved them. Which World Lore entry each point links to is looked up by name at build time. The page and <code>tools/world_map.py</code> are AI-written. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
+  "t": "<strong>AI ने पढ़ा, लिखा नहीं।</strong> नाम, स्थितियाँ और संख्याएँ उनकी फ़ाइल की परतों से वैसे ही उतारी गईं जैसे उन्होंने लिखीं (टाइपो समेत, <code>questions</code> के अंतर्गत सूचीबद्ध)। सड़क के घेरे उनकी तस्वीर पर रंगों से खोजे गए और एक स्क्रिप्ट ने उन्हें मार्ग-तालिका से मिलाया। स्क्रिप्ट से तीन घेरे छूट गए (दो प्रकाशस्तंभों के नीचे, एक नक़्शे के किनारे से कटा), जो 2026-12-09 को मिले (issue #192); उन्हें मिलाकर 35 में से 33 सड़कें घेरों की एक साफ़ शृंखला के रूप में तालिका की गिनती से मेल खाती हैं। बाक़ी दो का फ़ैसला उन्होंने गिनती वाली तस्वीरों से किया: सनबी से टेस्टीलीफ़ 26 है, और सनडेथ से स्वीटलेक 7, क्योंकि क़स्बा ख़ुद नहीं गिना जाता (7 उनके जवाब की AI की समझ है, पुष्टि उन्हें करनी है)। इस पंक्ति के दो पुराने संस्करण ग़लत थे: एक कहता था कि सभी 35 मेल खाती हैं (स्क्रिप्ट ने तालिका की संख्या तक पहुँचने के लिए छह शृंखलाएँ मोड़ दी थीं), और एक ने सनबी से टेस्टीलीफ़ 25, सनबी से एंडलेसफ़ॉग 12 और सनबी से ट्राइएंगल 18 दिया था, जिनका फ़ैसला उन्होंने ऐसी तस्वीरों से किया था जिनमें हर एक में एक छिपा घेरा छूटा था। आर्थिक क्षेत्र उनकी हाथ से खींची रूपरेखाएँ हैं जिन्हें आकृतियों में बदला गया। 2026-12-24 से हर सीमा किसी ज़ोन की सीमा है (<a href=\"content/zones.json\">content/zones.json</a>): AI ने 53 ज़ोन उन सीमाओं से बनाए जो वे पहले ही खींच चुके या तय कर चुके थे, और उन्होंने इन्हें मंज़ूरी दी। हर बिंदु दुनिया की कहानी की किस प्रविष्टि से जुड़ता है, यह बिल्ड के समय नाम से खोजा जाता है। पेज और <code>tools/world_map.py</code> AI के लिखे हैं। इसे कैसे पढ़ा गया: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>।"
+ },
  "5483f8f74330": {
   "en": "Alt text, for accessibility",
   "t": "सुलभता के लिए वैकल्पिक पाठ"
+ },
+ "57f5587d452a": {
+  "en": "<strong>The world map was drawn by people, and its seasons were made with AI.</strong> Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change the map's own layers, so that it has a spring, a fall, a winter and snowy days, and above all to turn one season into the next. No image model was used, and the original map is unchanged. How and why is in <a href=\"https://www.husbandoutworld.com/writers-room/#seasons\" rel=\"noopener\">The Writers' Room</a>.",
+  "t": "<strong>दुनिया का नक़्शा इंसानों ने बनाया, और उसके मौसम AI से बने।</strong> दुनिया का मूल नक़्शा Mitsukiven और Feiourm ने बनाया। उसके ऊपर, नक़्शे की अपनी परतें बदलने के लिए AI का इस्तेमाल हुआ, ताकि उसमें वसंत, पतझड़, सर्दी और बर्फ़ीले दिन हों, और सबसे बढ़कर एक मौसम अगले मौसम में बदले। कोई इमेज मॉडल इस्तेमाल नहीं हुआ, और मूल नक़्शा नहीं बदला। कैसे और क्यों, यह <a href=\"https://www.husbandoutworld.com/writers-room/#seasons\" rel=\"noopener\">लेखकों का कमरा</a> में है।"
  },
  "580e0634e11b": {
   "en": "Novel pages",
@@ -243,6 +259,10 @@
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>अनुवाद AI ने लिखे हैं, और हर अनूदित पेज यह बताता है।</strong> वेबसाइट दूसरी भाषाओं में भी उपलब्ध है (सेटिंग्स में कोई चुनो)। Claude ने लेखक के पाठ का अनुवाद पहले से किया (यह चलते-फिरते मशीन अनुवाद नहीं है), लेखक के नियमों का पालन करते हुए: नाम उनकी ध्वनि के अनुसार लिखे जाते हैं, कभी अनुवादित नहीं होते। हर अनूदित पेज पर एक बैनर है जो बताता है कि इसका अनुवाद मूल रचनाओं से AI ने किया है, साथ में अंग्रेज़ी मूल का लिंक। स्रोत अंग्रेज़ी है; अगर अनुवाद और अंग्रेज़ी में फ़र्क़ हो, तो अंग्रेज़ी मान्य है।"
  },
+ "8a1586572454": {
+  "en": "<strong>The code is AI-written,</strong> at Deovandski's direction (2026-12-26: one map for every website). It draws what is in the data and nothing else.",
+  "t": "<strong>कोड AI का लिखा है,</strong> Deovandski के निर्देशन में (2026-12-26: हर वेबसाइट के लिए एक नक़्शा)। वह वही बनाता है जो डेटा में है, और कुछ नहीं।"
+ },
  "8a6ae07cd8db": {
   "en": "The three volumes of Arc #1 (human).",
   "t": "आर्क #1 के तीन खंड (इंसानी)।"
@@ -299,6 +319,10 @@
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
   "t": "इस रिपॉज़िटरी की वेबसाइट एक AI सहायक, <strong>Claude</strong> (Anthropic का), की मदद से #HusbandOutWorld की मूल रचनाओं से बनाई गई। यह पेज साफ़-साफ़ बताता है कि कौन-से हिस्से इंसान का काम हैं, कौन-से AI ने लिखे, और दोनों कैसे जुड़ते हैं।"
  },
+ "9f5ddc14185c": {
+  "en": "<a href=\"content/shared-map\">content/shared-map</a> (the map and the trip planner on that page)",
+  "t": "<a href=\"content/shared-map\">content/shared-map</a> (उस पेज का नक़्शा और सफ़र योजनाकार)"
+ },
  "a1548d56866e": {
   "en": "The illustrations (human).",
   "t": "चित्र (इंसानी)।"
@@ -326,6 +350,10 @@
  "ac9104717ef5": {
   "en": "Which parts of this website are human work, which parts an AI wrote, and how they fit together.",
   "t": "इस वेबसाइट के कौन-से हिस्से इंसान का काम हैं, कौन-से AI ने लिखे, और वे कैसे जुड़ते हैं।"
+ },
+ "ad646716228c": {
+  "en": "The world map drawn by Mitsukiven and Feiourm (human), Deovandski's idea and rulings (2026-12-26), through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "Mitsukiven और Feiourm (इंसान) का बनाया दुनिया का नक़्शा, Deovandski का विचार और फ़ैसले (2026-12-26), <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a> के ज़रिए।"
  },
  "ae796b80756f": {
   "en": "<a href=\"tools/pwa.py\">tools/pwa.py</a>, <a href=\"site/sw.js\">site/sw.js</a> (installable app)",
@@ -359,6 +387,10 @@
   "en": "Legacy/Behind The Scenes/World Lore Q&amp;A",
   "t": "Legacy/Behind The Scenes/World Lore Q&amp;A"
  },
+ "bb0a8d1dc8c4": {
+  "en": "<a href=\"content/seasons\">content/seasons</a> (the world map in spring, fall, winter and snow), the map with the year (<a href=\"tools/seasons.py\">tools/seasons.py</a>) and its pictures in <code>content/writers-room/</code>",
+  "t": "<a href=\"content/seasons\">content/seasons</a> (वसंत, पतझड़, सर्दी और बर्फ़ में दुनिया का नक़्शा), साल वाला नक़्शा (<a href=\"tools/seasons.py\">tools/seasons.py</a>) और <code>content/writers-room/</code> में उसकी तस्वीरें"
+ },
  "bb43a9e8dd97": {
   "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Since 2026-12-24 every border is a zone's (<a href=\"content/zones.json\">content/zones.json</a>): the AI drew the 53 zones from the borders he had already drawn or ruled, and he approved them. Which World Lore entry each point links to is looked up by name at build time. The page, the layer map component and <code>tools/world_map.py</code> are AI-written; the copy of the map published for other sites (<code>/data/world-map.html</code>, #196) is the same markup, written by the same build. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
   "t": "<strong>AI ने पढ़ा, लिखा नहीं।</strong> नाम, स्थितियाँ और संख्याएँ उनकी फ़ाइल की परतों से वैसे ही उतारी गईं जैसे उन्होंने लिखीं (टाइपो समेत, <code>questions</code> के अंतर्गत सूचीबद्ध)। सड़क के घेरे उनकी तस्वीर पर रंगों से खोजे गए और एक स्क्रिप्ट ने उन्हें मार्ग-तालिका से मिलाया। स्क्रिप्ट से तीन घेरे छूट गए (दो प्रकाशस्तंभों के नीचे, एक नक़्शे के किनारे से कटा), जो 2026-12-09 को मिले (issue #192); उन्हें मिलाकर 35 में से 33 सड़कें घेरों की एक साफ़ शृंखला के रूप में तालिका की गिनती से मेल खाती हैं। बाक़ी दो का फ़ैसला उन्होंने गिनती वाली तस्वीरों से किया: सनबी से टेस्टीलीफ़ 26 है, और सनडेथ से स्वीटलेक 7, क्योंकि क़स्बा ख़ुद नहीं गिना जाता (7 उनके जवाब की AI की समझ है, पुष्टि उन्हें करनी है)। इस पंक्ति के दो पुराने संस्करण ग़लत थे: एक कहता था कि सभी 35 मेल खाती हैं (स्क्रिप्ट ने तालिका की संख्या तक पहुँचने के लिए छह शृंखलाएँ मोड़ दी थीं), और एक ने सनबी से टेस्टीलीफ़ 25, सनबी से एंडलेसफ़ॉग 12 और सनबी से ट्राइएंगल 18 दिया था, जिनका फ़ैसला उन्होंने ऐसी तस्वीरों से किया था जिनमें हर एक में एक छिपा घेरा छूटा था। आर्थिक क्षेत्र उनकी हाथ से खींची रूपरेखाएँ हैं जिन्हें आकृतियों में बदला गया। 2026-12-24 से हर सीमा किसी ज़ोन की सीमा है (<a href=\"content/zones.json\">content/zones.json</a>): AI ने 53 ज़ोन उन सीमाओं से बनाए जो वे पहले ही खींच चुके या तय कर चुके थे, और उन्होंने इन्हें मंज़ूरी दी। हर बिंदु दुनिया की कहानी की किस प्रविष्टि से जुड़ता है, यह बिल्ड के समय नाम से खोजा जाता है। पेज, परत-नक़्शा घटक और <code>tools/world_map.py</code> AI के लिखे हैं; दूसरी साइटों के लिए प्रकाशित नक़्शे की प्रति (<code>/data/world-map.html</code>, #196) वही मार्कअप है, उसी बिल्ड से लिखा। इसे कैसे पढ़ा गया: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>।"
@@ -390,6 +422,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "IBM के <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> के सवालों पर आधारित (कौन-सा AI इस्तेमाल हुआ, उसने क्या योगदान दिया, इंसानों ने उसे कितना ढाला, और ज़िम्मेदार कौन है):"
+ },
+ "cb2c6bf4058d": {
+  "en": "<strong>Made with code the AI wrote, from the map's own layers:</strong> colours, which leaves are there, snow, and the order in which the trees turn. No image model was used. Deovandski approved the result. The layered file isn't in any repository. The section about it in The Writers' Room is written by the AI and says so.",
+  "t": "<strong>AI के लिखे कोड से, नक़्शे की अपनी परतों से बना:</strong> रंग, कौन-से पत्ते हैं, बर्फ़, और पेड़ों के रंग बदलने का क्रम। कोई इमेज मॉडल इस्तेमाल नहीं हुआ। Deovandski ने नतीजे को मंज़ूरी दी। परतों वाली फ़ाइल किसी रिपॉज़िटरी में नहीं है। लेखकों का कमरा में इसके बारे में जो हिस्सा है वह AI का लिखा है और यह बात वहाँ लिखी है।"
  },
  "cf8c4074ce6d": {
   "en": "<strong>Coded by the AI, on the illustrators' own art.</strong> A script (<a href=\"tools/badge_art.py\">tools/badge_art.py</a>) cut their badges into blank pieces: it filled in the wood where names were written with the same wood from their other badges, put the back's logo on the official's black wood (no picture shows that side), and carried the lit red on to the end of the thermometer. The interface words are the AI's.",
@@ -450,6 +486,10 @@
  "f5234aaefa0e": {
   "en": "Eight Behind The Scenes docs: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (human).",
   "t": "पर्दे के पीछे के आठ दस्तावेज़: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (इंसानी)।"
+ },
+ "f654c2029094": {
+  "en": "The same data and the world map drawn by Mitsukiven and Feiourm (human), through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "वही डेटा और Mitsukiven और Feiourm (इंसान) का बनाया दुनिया का नक़्शा, <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a> के ज़रिए।"
  },
  "f7dd5c66e939": {
   "en": "The short version",

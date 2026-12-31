@@ -67,6 +67,10 @@
   "en": "Fogwater, Whiteland Sea",
   "t": "霧の水、ホワイトランド海"
  },
+ "01bfcc70e7d5": {
+  "en": "The Plains, west",
+  "t": "平原、西部"
+ },
  "01dec2c6db30": {
   "en": "Move Hifuna Yabuca: Alt+Up or Alt+Down",
   "t": "ヒフナ・ヤブカを移動：Alt+↑ または Alt+↓"
@@ -119,9 +123,17 @@
   "en": "Sundeath to Blood (10)",
   "t": "サンデスからブラッド (10)"
  },
+ "03c2128b78b5": {
+  "en": "What the colours mean",
+  "t": "色の意味"
+ },
  "03e06c4b7a09": {
   "en": "teal",
   "t": "青緑"
+ },
+ "03efccb49f3f": {
+  "en": "Zone",
+  "t": "ゾーン"
  },
  "04817fac5874": {
   "en": "Flatland's Oasis",
@@ -155,6 +167,10 @@
   "en": "<b>Habitat, in the World Lore:</b> ~0km - ~1km Farmed in the grasslands",
   "t": "<b>生息地（世界観より）：</b>約0 km～約1 km。草地で栽培されている"
  },
+ "05c4947e9a80": {
+  "en": "Tolerideme Central",
+  "t": "トレリデメ中央"
+ },
  "05c932ad29e0": {
   "en": "<b>Habitat, in the World Lore:</b> Found across the kingdom in non-desert areas &lt; 1km height. Farmed more intensively in the Freeish Kingdom.",
   "t": "<b>生息地（世界観より）：</b>王国じゅうの高さ1 km 未満の砂漠以外の地域で見られる。フリーイッシュ王国でより集中的に栽培されている。"
@@ -186,6 +202,10 @@
  "06b9cb52a76c": {
   "en": "Same Hour Inn",
   "t": "同じ時刻の宿"
+ },
+ "06ee0f9f77d1": {
+  "en": "The city from above, in Vraki Atlas. This is a draft, drawn by code an AI wrote from the author's sketches, and it can still change.",
+  "t": "上から見た都市、Vraki Atlasより。これは下書きで、作者のスケッチをもとにAIが書いたコードで描いたものなので、まだ変わることがあります。"
  },
  "0719b738063c": {
   "en": "Ungady's factory",
@@ -239,6 +259,10 @@
   "en": "More for Distances and heights",
   "t": "距離と高さのその他の設定"
  },
+ "08a73d7736c2": {
+  "en": "Forkwaters",
+  "t": "分かれ水"
+ },
  "08b090322567": {
   "en": "Third Corner Hostel",
   "t": "三つ目の角ホステル"
@@ -275,6 +299,10 @@
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#1f9e89\"></span>Hidden Soreno",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#1f9e89\"></span>ヒドゥン・ソレノ"
  },
+ "09e83df7010b": {
+  "en": "Main door",
+  "t": "正面の扉"
+ },
  "0a2cd807c2ac": {
   "en": "Sanbi to Cruro",
   "t": "サンビからクルロ"
@@ -298,6 +326,10 @@
  "0a8cd8701325": {
   "en": "Read more: Flora › Wood Yabuca",
   "t": "もっと読む：植物 › ウッド・ヤブカ"
+ },
+ "0a8e9f9ea0b5": {
+  "en": "Forway SouthWest",
+  "t": "フォーウェイ南西"
  },
  "0a99daa949fb": {
   "en": "Read more: Sanbi › Old Wharf",
@@ -371,6 +403,10 @@
   "en": "Read more: Fauna › Bagnazu",
   "t": "もっと読む：動物 › バグナズ"
  },
+ "0dae0af341fe": {
+  "en": "Water regions",
+  "t": "水域"
+ },
  "0db9b163d1ae": {
   "en": "Stormwater · Whiteland Sea",
   "t": "嵐の水 · ホワイトランド海"
@@ -394,6 +430,10 @@
  "0e79fbd22414": {
   "en": "More for Black Sapphires",
   "t": "ブラックサファイアズのその他の設定"
+ },
+ "0e9caf1049d4": {
+  "en": "Freeish Bay",
+  "t": "フリーイッシュ湾"
  },
  "0eb23532db74": {
   "en": "Gandew to Sundeath",
@@ -462,6 +502,10 @@
  "112dfb284472": {
   "en": "Deltacross to Triangle: 12 circles <span class=\"layer-map__look\">(grey, teal at the delta, then deep blue)</span>",
   "t": "デルタクロスからトライアングル：12サークル <span class=\"layer-map__look\">（灰色、三角州で青緑、そして濃い青）</span>"
+ },
+ "120e048dec07": {
+  "en": "Proposed: waits for Deovandski’s answer",
+  "t": "提案中：Deovandskiの回答待ち"
  },
  "12518a56fe0c": {
   "en": "<b>Habitat, in the World Lore:</b> Fogwater and the Whiteland Sea. Shore: rocks and islets.",
@@ -539,6 +583,10 @@
   "en": "Read more: Flora › Purplebread",
   "t": "もっと読む：植物 › パープルブレッド"
  },
+ "15561a80257a": {
+  "en": "The Plains, east",
+  "t": "平原、東部"
+ },
  "1571b29d8677": {
   "en": "cyan",
   "t": "シアン"
@@ -554,6 +602,10 @@
  "15efeb792fba": {
   "en": "S10 Newland Crossing",
   "t": "S10 ニューランド渡し"
+ },
+ "162d642a9462": {
+  "en": "Press a place to see its name.",
+  "t": "場所を押すと名前が出ます。"
  },
  "1630e9e8c672": {
   "en": "The road from Tolerideme into Forway, and Bahyum Castle",
@@ -591,6 +643,10 @@
   "en": "F10 Midridge Ponds",
   "t": "F10 ミッドリッジの池"
  },
+ "17d941c83e69": {
+  "en": "Nothing on the map has that name.",
+  "t": "その名前のものは地図にありません。"
+ },
  "18097bf885e8": {
   "en": "Inside Flatland",
   "t": "フラットランドの中"
@@ -598,6 +654,18 @@
  "182d37ec74bf": {
   "en": "Population",
   "t": "人口"
+ },
+ "18b76f06998b": {
+  "en": "All about it",
+  "t": "くわしく見る"
+ },
+ "18e05ede3b5e": {
+  "en": "Zone: {zone}",
+  "t": "ゾーン：{zone}"
+ },
+ "18eafcb18a0e": {
+  "en": "One Way Camp, west side",
+  "t": "片道キャンプ、西側"
  },
  "18eb8eaa5f35": {
   "en": "Read more: Flora › Yabuca",
@@ -711,6 +779,10 @@
   "en": "Sanbi Forests, Cruro Forests",
   "t": "サンビの森、クルロの森"
  },
+ "1d8c6949b974": {
+  "en": "Buhraies Plains, east",
+  "t": "ブライエス平原、東部"
+ },
  "1ddc0d206e43": {
   "en": "Skin Peeler Geyser",
   "t": "皮剥ぎ間欠泉"
@@ -738,6 +810,10 @@
  "1edc2ad8b23d": {
   "en": "Fanchaki, Tenderthrough, Winga",
   "t": "ファンチャキ、テンダースルー、ウィンガ"
+ },
+ "1edf9a4a3a03": {
+  "en": "West ferry landing",
+  "t": "西の渡し場"
  },
  "1efb21dee60c": {
   "en": "Sanbi Bay, Aldemeri Reach, Eastreach, Stormwater, Fogwater",
@@ -911,6 +987,10 @@
   "en": "Known from the lore",
   "t": "設定でわかっていること"
  },
+ "25f232fdee80": {
+  "en": "Landmarks in cities",
+  "t": "都市の中の名所"
+ },
  "260c1715f2ac": {
   "en": "Midwater, Otherside Strait, Newland Crossing",
   "t": "中の水、向こう岸海峡、ニューランド渡し"
@@ -930,6 +1010,10 @@
  "267ce9d324e7": {
   "en": "Move Seijau: Alt+Up or Alt+Down",
   "t": "セイヤウを移動：Alt+↑ または Alt+↓"
+ },
+ "268ac5b23372": {
+  "en": "with spoilers",
+  "t": "ネタバレあり"
  },
  "26a9d7ab5a9f": {
   "en": "A small presence in Old Fuhrair, Fuhrair, Flatland and Forway",
@@ -967,6 +1051,10 @@
   "en": "Deltamouth · Sanbi Bay",
   "t": "三角州の河口 · サンビ湾"
  },
+ "284af3e8882b": {
+  "en": "Weather",
+  "t": "天気"
+ },
  "287412197565": {
   "en": "Redtree Processing Center",
   "t": "レッドツリー加工センター"
@@ -982,6 +1070,10 @@
  "28cae28b68e6": {
   "en": "<b>Habitat, in the World Lore:</b> Whiteland Sea. Open water and the bottom.",
   "t": "<b>生息地（世界観より）：</b>ホワイトランド海。外海と海底。"
+ },
+ "28cbaeb5b33f": {
+  "en": "Districts",
+  "t": "地区"
  },
  "28d722f56523": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-beer-balls\">",
@@ -1050,6 +1142,14 @@
  "2bdf8beda9d0": {
   "en": "The White Roundies come up through it in winter and go back in spring.",
   "t": "ホワイトラウンディーズは冬にここを通って上ってきて、春に戻っていく。"
+ },
+ "2c179ad5dff6": {
+  "en": "Freeish Forests, north",
+  "t": "フリーイッシュの森、北部"
+ },
+ "2c580ec71989": {
+  "en": "Forway SouthEast",
+  "t": "フォーウェイ南東"
  },
  "2c6a5397d07d": {
   "en": "Sweet Siguash",
@@ -1143,6 +1243,10 @@
   "en": "House of Bruntos",
   "t": "ブルントスの家"
  },
+ "30eb36b73cea": {
+  "en": "Layers also has pictures of the towns from above. They are drafts from Vraki Atlas, drawn by code an AI wrote from the author's sketches, and they can still change.",
+  "t": "「レイヤー」には、町を上から見た絵もあります。Vraki Atlasの下書きで、作者のスケッチをもとにAIが書いたコードで描いたものなので、まだ変わることがあります。"
+ },
  "30f911d5c7df": {
   "en": "Forkwaters, Freeish Bay",
   "t": "分かれ水、フリーイッシュ湾"
@@ -1195,6 +1299,10 @@
   "en": "See-through: Points of interest",
   "t": "透明度：見どころ"
  },
+ "32af58871488": {
+  "en": "Press the map first, and the wheel zooms it.",
+  "t": "先に地図を押すと、ホイールで拡大・縮小できます。"
+ },
  "32c15d18efcd": {
   "en": "The Sanbi lane to Endlessfog; Rich Island's lighthouse keeps boats from straying north-east.",
   "t": "サンビからエンドレスフォグへの航路。リッチ・アイランドの灯台が、船が北東へそれないよう見守る。"
@@ -1202,6 +1310,10 @@
  "32e5574925cd": {
   "en": "Rarest",
   "t": "最もまれ"
+ },
+ "33412cbf6d4b": {
+  "en": "Freeish Forests, west",
+  "t": "フリーイッシュの森、西部"
  },
  "335494186d4d": {
   "en": "Fork Point to Forway (1)",
@@ -1226,6 +1338,10 @@
  "350654170bea": {
   "en": "Sanbi Fish Drier Factory",
   "t": "サンビ干物工場"
+ },
+ "351989bc3ab8": {
+  "en": "River landing",
+  "t": "川の船着き場"
  },
  "356b5372ef78": {
   "en": "Lukewarm Lake, Tolerideme Sea",
@@ -1259,6 +1375,10 @@
   "en": "Ganyrami to Cliffbay (1)",
   "t": "ガニラミからクリフベイ (1)"
  },
+ "364ea796a844": {
+  "en": "What moves",
+  "t": "動くもの"
+ },
  "36a0dac043a4": {
   "en": "Read more: Flora › Soul Tree",
   "t": "もっと読む：植物 › ソウルツリー"
@@ -1291,6 +1411,14 @@
   "en": "See-through: Cities",
   "t": "透明度：都市"
  },
+ "37fa01787a3c": {
+  "en": "Land region",
+  "t": "陸の地域"
+ },
+ "38028ba4870f": {
+  "en": "South-west gate",
+  "t": "南西門"
+ },
  "3840ff85ea20": {
   "en": "Hash band 3: Sometimes",
   "t": "ハッシュ帯3：ときどき"
@@ -1318,6 +1446,10 @@
  "39382aa78ffb": {
   "en": "All In Inn",
   "t": "全賭けの宿"
+ },
+ "393ff04eb8ca": {
+  "en": "North-west landing",
+  "t": "北西の船着き場"
  },
  "395c38b54aeb": {
   "en": "Read more: Villages › Tomame",
@@ -1355,6 +1487,10 @@
   "en": "Move Wood Yabuca: Alt+Up or Alt+Down",
   "t": "ウッド・ヤブカを移動：Alt+↑ または Alt+↓"
  },
+ "39f5948bab29": {
+  "en": "People in the towns",
+  "t": "町の人々"
+ },
  "3a0cc3702c67": {
   "en": "Read more: Fauna › Nutaranha",
   "t": "もっと読む：動物 › ヌタランニャ"
@@ -1386,6 +1522,10 @@
  "3abf43ac56ce": {
   "en": "Tough Hammer",
   "t": "頑丈な槌"
+ },
+ "3acd68072c3e": {
+  "en": "East dock",
+  "t": "東の波止場"
  },
  "3adee1245f5a": {
   "en": "Deltamouth, Shared Delta",
@@ -1435,6 +1575,14 @@
   "en": "nights",
   "t": "泊"
  },
+ "3c4e5cd8e26a": {
+  "en": "Days a circle",
+  "t": "サークルごとの日数"
+ },
+ "3c58aa2c41a2": {
+  "en": "High Gandew",
+  "t": "ハイ・ガンデュー"
+ },
  "3cbfccc34bbb": {
   "en": "Read more: Villages › Sanbi East",
   "t": "もっと読む：村 › サンビ・イースト"
@@ -1458,6 +1606,10 @@
  "3d34a7457c28": {
   "en": "The top of Endlessboil's mountain.",
   "t": "エンドレスボイルの山の頂。"
+ },
+ "3d65c2c87000": {
+  "en": "Village without a name",
+  "t": "名前のない村"
  },
  "3d7a2b84f71d": {
   "en": "Read more: Fauna › Salauo",
@@ -1519,6 +1671,10 @@
   "en": "Move Girdol: Alt+Up or Alt+Down",
   "t": "ギルドルを移動：Alt+↑ または Alt+↓"
  },
+ "4061a96a69ac": {
+  "en": "Gandew Desert, the open sands",
+  "t": "ガンデュー砂漠、開けた砂地"
+ },
  "40b97afca9ff": {
   "en": "teal down the stream past Lakeeye, then deep blue past Forway's lighthouse",
   "t": "青緑でレイクアイを過ぎて流れを下り、そしてフォーウェイの灯台を過ぎる濃い青"
@@ -1531,6 +1687,10 @@
   "en": "Aldemeri Reach · Sanbi Bay",
   "t": "アルデメリ水域 · サンビ湾"
  },
+ "4108a457424f": {
+  "en": "South-east quay",
+  "t": "南東の岸壁"
+ },
  "410e843fba04": {
   "en": "See-through: Banners and city names",
   "t": "透明度：旗と都市名"
@@ -1541,7 +1701,7 @@
  },
  "41548071ab50": {
   "en": "Sanbi SouthEast",
-  "t": "サンビ南東口"
+  "t": "サンビ南東"
  },
  "41992561f35d": {
   "en": "The docks of Sanbi, Tastyleaf and Triangle",
@@ -1578,6 +1738,10 @@
  "43097c6e143e": {
   "en": "<b>Habitat, in the World Lore:</b> Found buried in the desert (closer to transitional zones)",
   "t": "<b>生息地（世界観より）：</b>砂漠に埋まって見つかる（移行地帯に近いあたり）"
+ },
+ "430c015c75e1": {
+  "en": "Roads and circles",
+  "t": "道とサークル"
  },
  "432c4d72d56f": {
   "en": "<b>Habitat, in the World Lore:</b> 0km Muddy, Deep forest of the south.",
@@ -1675,6 +1839,10 @@
   "en": "Bagnazu, Crocus, Lansha, Piraspa, Piratu, Topiela",
   "t": "バグナズ、クロッカス、ランシャ、ピラスパ、ピラトゥ、トピエラ"
  },
+ "4829dc5b278e": {
+  "en": "South-east edge",
+  "t": "南東の端"
+ },
  "482e1f7ecb30": {
   "en": "Both Tusks Hotel",
   "t": "両牙ホテル"
@@ -1710,6 +1878,10 @@
  "490687bddc73": {
   "en": "Midwater, Fogwater, Whiteland Sea, Sanbi Bay, Aldemeri Reach",
   "t": "中の水、霧の水、ホワイトランド海、サンビ湾、アルデメリ水域"
+ },
+ "498a12e4ca31": {
+  "en": "Freeish Central",
+  "t": "フリーイッシュ中央"
  },
  "49a676fc2786": {
   "en": "<b>Habitat, in the World Lore:</b> Throughout the entire lower region, except the desert.",
@@ -1759,9 +1931,17 @@
   "en": "Byblood",
   "t": "バイブラッド"
  },
+ "4b4a856fe501": {
+  "en": "The harbour",
+  "t": "港"
+ },
  "4b4f575facd8": {
   "en": "More for Blue Wozens",
   "t": "ブルーウォゼンズのその他の設定"
+ },
+ "4b666e9b8f4c": {
+  "en": "North bridge",
+  "t": "北の橋"
  },
  "4b7f5e0743ea": {
   "en": "Sandwich to Triangle",
@@ -1883,6 +2063,10 @@
   "en": "Move Cadioca: Alt+Up or Alt+Down",
   "t": "カジオカを移動：Alt+↑ または Alt+↓"
  },
+ "4fb20ec2d9e4": {
+  "en": "Fogwater, open water",
+  "t": "霧の水、沖"
+ },
  "4fc05f2763ba": {
   "en": "Zoom in",
   "t": "拡大"
@@ -1971,6 +2155,10 @@
   "en": "Find the way",
   "t": "道を探す"
  },
+ "52ccc833e9c8": {
+  "en": "Freeish Forests, east",
+  "t": "フリーイッシュの森、東部"
+ },
  "531cffd62877": {
   "en": "Move Ptaina: Alt+Up or Alt+Down",
   "t": "プタイナを移動：Alt+↑ または Alt+↓"
@@ -2031,6 +2219,10 @@
   "en": "On Time Inn",
   "t": "時間どおりの宿"
  },
+ "55bb8a7321e3": {
+  "en": "Buhraies Plains, west",
+  "t": "ブライエス平原、西部"
+ },
  "55cf4bea49e2": {
   "en": "Glowing Tree Hotel",
   "t": "輝く木ホテル"
@@ -2038,6 +2230,10 @@
  "55e4aed0df81": {
   "en": "More for Unnamed villages",
   "t": "名もない村のその他の設定"
+ },
+ "55f2afe3a307": {
+  "en": "Roads and travel",
+  "t": "道と旅"
  },
  "55fb0b38d612": {
   "en": "See-through: Road circles",
@@ -2079,6 +2275,10 @@
   "en": "Move Nykuma: Alt+Up or Alt+Down",
   "t": "ニュクマを移動：Alt+↑ または Alt+↓"
  },
+ "575ffef3c5d3": {
+  "en": "East gate",
+  "t": "東門"
+ },
  "57dbed57233a": {
   "en": "Plateau",
   "t": "台地"
@@ -2098,6 +2298,10 @@
  "58401ffded3d": {
   "en": "More for Fallen Tree",
   "t": "フォールンツリーのその他の設定"
+ },
+ "586eb3908938": {
+  "en": "Left gate",
+  "t": "左の門"
  },
  "5882f3a4f137": {
   "en": "Sanbi Fish Oil Extractor",
@@ -2194,6 +2398,10 @@
  "5cb5c7cb3815": {
   "en": "Move Kasabodi: Alt+Up or Alt+Down",
   "t": "カサボディを移動：Alt+↑ または Alt+↓"
+ },
+ "5cbd417ce0dc": {
+  "en": "Castle turning",
+  "t": "城への曲がり角"
  },
  "5cdccc504327": {
   "en": "Read more: Villages › Tobame",
@@ -2395,6 +2603,10 @@
   "en": "Not on a road in the route table yet.",
   "t": "まだ道の表にありません。"
  },
+ "65cfaaf672bb": {
+  "en": "Found in {regions} too",
+  "t": "{regions}でも見られる"
+ },
  "6609113b2bc8": {
   "en": "The plains, The wooded lower land",
   "t": "平原、森の低地"
@@ -2467,6 +2679,10 @@
   "en": "Move Wooly: Alt+Up or Alt+Down",
   "t": "ウーリーを移動：Alt+↑ または Alt+↓"
  },
+ "69fe6beb21fd": {
+  "en": "The Plains, middle",
+  "t": "平原、中央部"
+ },
  "6a19af8f4e7f": {
   "en": "Read more: Villages › Rebula",
   "t": "もっと読む：村 › レブラ"
@@ -2490,6 +2706,10 @@
  "6b9134db7781": {
   "en": "Read more: Flora › Tastyleaf",
   "t": "もっと読む：植物 › テイスティリーフ"
+ },
+ "6bad77858893": {
+  "en": "The map is loading. It needs JavaScript; everything on it is listed below too.",
+  "t": "地図を読み込んでいます。JavaScriptが必要です。地図にあるものは、下にもすべて一覧になっています。"
  },
  "6bd4eaf29ac1": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">S6</span> Otherside Strait",
@@ -2603,6 +2823,10 @@
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#e8a33d\"></span>Triangle Lovers",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#e8a33d\"></span>トライアングル・ラヴァーズ"
  },
+ "70d2405d6594": {
+  "en": "One Way Camp, east side",
+  "t": "片道キャンプ、東側"
+ },
  "711bec0b75ec": {
   "en": "The Alcohol District",
   "t": "酒地区"
@@ -2675,6 +2899,10 @@
   "en": "Move Barina: Alt+Up or Alt+Down",
   "t": "バリナを移動：Alt+↑ または Alt+↓"
  },
+ "73852b6a59cd": {
+  "en": "Seasons and sky",
+  "t": "季節と空"
+ },
  "7395120093c3": {
   "en": "West Ground",
   "t": "西の地"
@@ -2702,6 +2930,10 @@
  "74d352001d81": {
   "en": "F7 Freeish Bay",
   "t": "F7 フリーイッシュ湾"
+ },
+ "75293b3a6123": {
+  "en": "Lives in {regions}",
+  "t": "{regions}に住む"
  },
  "7543853e4d35": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"land-forests\">",
@@ -2815,6 +3047,10 @@
   "en": "<span class=\"layer-map__code\" translate=\"no\">F3</span> Fost Run",
   "t": "<span class=\"layer-map__code\" translate=\"no\">F3</span> フォスト川"
  },
+ "7983dda2f038": {
+  "en": "Sanbi from above in pixel art: the round castle wall in the middle, streets of blue roofs around it, the docks on the water to the north, and farms and forest beyond the houses.",
+  "t": "ドット絵で上から見たサンビ。中央に丸い城壁、その周りに青い屋根の街並み、北の水辺に桟橋、家々の向こうに畑と森。"
+ },
  "798ced8f75d4": {
   "en": "Read more: Lands › Whiteland",
   "t": "もっと読む：土地 › ホワイトランド"
@@ -2923,6 +3159,10 @@
   "en": "Sanbi to Endlessfog",
   "t": "サンビからエンドレスフォグ"
  },
+ "7d7388a1d599": {
+  "en": "Find a place",
+  "t": "場所を探す"
+ },
  "7d827a994863": {
   "en": "for the party",
   "t": "一行全体"
@@ -2931,9 +3171,17 @@
   "en": "Hash band 2: Often",
   "t": "ハッシュ帯2：多い"
  },
+ "7e055772a358": {
+  "en": "Midridge Ponds",
+  "t": "ミッドリッジの池"
+ },
  "7e0c9c963567": {
   "en": "Sanbi SouthWest",
-  "t": "サンビ南西口"
+  "t": "サンビ南西"
+ },
+ "7e18f379a2d4": {
+  "en": "Cruro Forests, east",
+  "t": "クルロの森、東部"
  },
  "7e708a7290f8": {
   "en": "Elevator Guild",
@@ -3019,6 +3267,10 @@
   "en": "Cruro Swamps, Forkwaters",
   "t": "クルロ湿地、分かれ水"
  },
+ "82e6a93a2003": {
+  "en": "Forway South",
+  "t": "フォーウェイ南"
+ },
  "83032be84a8a": {
   "en": "Read more: Fauna › Ambiru",
   "t": "もっと読む：動物 › アンビル"
@@ -3038,6 +3290,18 @@
  "8353be3510a0": {
   "en": "Fixed Price Hostel",
   "t": "定価ホステル"
+ },
+ "8365c55865ad": {
+  "en": "Triangle Forests, south",
+  "t": "トライアングルの森、南部"
+ },
+ "839d8669248c": {
+  "en": "Sanbi Central",
+  "t": "サンビ中央"
+ },
+ "83a1cee83e1f": {
+  "en": "West landing",
+  "t": "西の船着き場"
  },
  "840531a68e86": {
   "en": "Legunia, Winga, Wozen",
@@ -3063,6 +3327,10 @@
   "en": "Scroll or drag to move around. Press a point for what is known about it.",
   "t": "スクロールかドラッグで移動します。点を押すと、わかっていることが見られます。"
  },
+ "84ff3f938e53": {
+  "en": "Traders",
+  "t": "商人"
+ },
  "851d564d103d": {
   "en": "Move Sucker Lady: Alt+Up or Alt+Down",
   "t": "サッカー・レディを移動：Alt+↑ または Alt+↓"
@@ -3078,6 +3346,10 @@
  "85be99e935a5": {
   "en": "Fireplaces",
   "t": "炉"
+ },
+ "85ea2fabc46a": {
+  "en": "The map could not be loaded. Check your connection and reload the page.",
+  "t": "地図を読み込めませんでした。接続を確かめて、ページを再読み込みしてください。"
  },
  "861c8b29e6d6": {
   "en": "deep green, then light blue, to the north edge",
@@ -3103,6 +3375,10 @@
   "en": "Flora · Non-Fruit Trees",
   "t": "植物 · 果実をつけない木"
  },
+ "8664ec00f1ea": {
+  "en": "Small roads to villages",
+  "t": "村への小道"
+ },
  "8688c302cbf0": {
   "en": "Cruro Forests · Delta Forests · Endless Forest · Sanbi Forests · Triangle Forests",
   "t": "クルロの森 · デルタの森 · エンドレスフォレスト · サンビの森 · トライアングルの森"
@@ -3122,6 +3398,10 @@
  "877749728279": {
   "en": "See-through <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-bagarisa-brothers\">",
   "t": "透明度 <output>100%</output><input type=\"range\" min=\"10\" max=\"100\" step=\"5\" value=\"100\" data-opacity=\"faction-bagarisa-brothers\">"
+ },
+ "8784b83c9d66": {
+  "en": "What was found",
+  "t": "見つかったもの"
  },
  "87a7f609bd3a": {
   "en": "Shared Wagon",
@@ -3155,6 +3435,10 @@
   "en": "Falling Rock Tavern",
   "t": "落石酒場"
  },
+ "88bb0116b53a": {
+  "en": "Road circle",
+  "t": "道のサークル"
+ },
  "88c567933190": {
   "en": "Whiteland Sea",
   "t": "ホワイトランド海"
@@ -3178,6 +3462,10 @@
  "897881f97f36": {
   "en": "Move Gyut: Alt+Up or Alt+Down",
   "t": "ギュットを移動：Alt+↑ または Alt+↓"
+ },
+ "89a9196298d9": {
+  "en": "No faction holds this ground",
+  "t": "この土地を押さえている派閥はない"
  },
  "89b043e519bd": {
   "en": "Also found",
@@ -3206,6 +3494,10 @@
  "8b26ece3b862": {
   "en": "<span class=\"layer-map__swatch\" style=\"--band:#f3d58a\"></span>Hash band 4: Rare",
   "t": "<span class=\"layer-map__swatch\" style=\"--band:#f3d58a\"></span>ハッシュ帯4：まれ"
+ },
+ "8b3691c088d3": {
+  "en": "Tolerideme North",
+  "t": "トレリデメ北"
  },
  "8b6300d965ca": {
   "en": "The Corkscrew &amp; Shovel",
@@ -3251,6 +3543,10 @@
   "en": "Read more: Fauna › Cinika",
   "t": "もっと読む：動物 › シニカ"
  },
+ "8ce28f69aa19": {
+  "en": "Freeish Forests, south",
+  "t": "フリーイッシュの森、南部"
+ },
  "8d3c4244b155": {
   "en": "deep blue, by circles 319 and 198",
   "t": "濃い青、サークル319と198を通る"
@@ -3266,6 +3562,10 @@
  "8dc2918ec2b5": {
   "en": "Read more: Villages › Cocona Island",
   "t": "もっと読む：村 › ココナ島"
+ },
+ "8dca608748d9": {
+  "en": "Freeish West",
+  "t": "フリーイッシュ西"
  },
  "8e4e0408b8f6": {
   "en": "pearls",
@@ -3290,6 +3590,10 @@
  "8f2962f9cb5b": {
   "en": "Read more: Lands › Newland",
   "t": "もっと読む：土地 › ニューランド"
+ },
+ "8f625382acaa": {
+  "en": "Landmark",
+  "t": "名所"
  },
  "900922d3c3c8": {
   "en": "The wilds between Forway and Sanbi: alongside Deltacross and up its river, the shore to Sanbi, and north of Sanbi along the cliff and the river by Waterfall",
@@ -3319,6 +3623,10 @@
   "en": "Read more: Kingdoms › Sanbi (Sanbian)",
   "t": "もっと読む：王国 › サンビ"
  },
+ "9176b4056a3b": {
+  "en": "Mid Gandew",
+  "t": "ミッド・ガンデュー"
+ },
  "91975788e15f": {
   "en": "Ganyrami Bay, Midwater",
   "t": "ガニラミ湾、中の水"
@@ -3326,6 +3634,10 @@
  "91b6a0a06b8e": {
   "en": "Move Selazara: Alt+Up or Alt+Down",
   "t": "セラザラを移動：Alt+↑ または Alt+↓"
+ },
+ "91bd9d7fdbbd": {
+  "en": "Economic regions",
+  "t": "経済圏"
  },
  "91c9b80ee041": {
   "en": "<b>Habitat, in the World Lore:</b> Ponds: the Freeish Lakes, Sweetlake and the Flatland Lakes. Also in coastal areas.",
@@ -3355,6 +3667,10 @@
   "en": "<b>Habitat, in the World Lore:</b> Rarely found between Flatland and Forway. Virtually always found as lone trees, and never found amongst other trees.",
   "t": "<b>生息地（世界観より）：</b>フラットランドとフォーウェイの間でまれに見られる。ほぼ必ず一本だけ生える木で、ほかの木の中に見られることはない。"
  },
+ "92a3118ff040": {
+  "en": "North gate",
+  "t": "北門"
+ },
  "92b65d3fedf5": {
   "en": "Water Mills",
   "t": "水車"
@@ -3374,6 +3690,10 @@
  "938879e5a6ab": {
   "en": "deep blue, then teal up the river, then deep green through the swamps",
   "t": "濃い青、そして川を上る青緑、それから沼地を抜ける深緑"
+ },
+ "938bab88ac47": {
+  "en": "West gate",
+  "t": "西門"
  },
  "9453a96147c4": {
   "en": "Lishies Eater",
@@ -3478,6 +3798,10 @@
  "975bc5957483": {
   "en": "Freeish to Ganyrami (3)",
   "t": "フリーイッシュからガニラミ (3)"
+ },
+ "97c91a844092": {
+  "en": "Forway gate",
+  "t": "フォーウェイ門"
  },
  "97f4d92d60c0": {
   "en": "Minala to Fork Point: 3 circles <span class=\"layer-map__look\">(teal, up the river)</span>",
@@ -3603,6 +3927,10 @@
   "en": "Flatland to Gandew: 10 circles <span class=\"layer-map__look\">(yellow by Flatland, then golden)</span>",
   "t": "フラットランドからガンデュー：10サークル <span class=\"layer-map__look\">（フラットランドのあたりは黄色、そして金色）</span>"
  },
+ "9d0343ec38d0": {
+  "en": "Day and night",
+  "t": "昼と夜"
+ },
  "9d1c4e5aa063": {
   "en": "City · Ruins",
   "t": "都市 · 遺跡"
@@ -3623,6 +3951,10 @@
   "en": "Flatland Lakes",
   "t": "フラットランド湖群"
  },
+ "9d3b60d6f49e": {
+  "en": "The travel planner could not be loaded. Check your connection and reload the page.",
+  "t": "旅のプランナーを読み込めませんでした。接続を確かめて、ページを再読み込みしてください。"
+ },
  "9d69a5d5d375": {
   "en": "The water is crossed by the shared boat.",
   "t": "水の上は乗合船で渡ります。"
@@ -3630,6 +3962,10 @@
  "9d79d4d7b745": {
   "en": "<b>Habitat, in the World Lore:</b> Nowadays, they only exist within the Gandew Kingdom and out in the wild in the high up mountains that separate the desert (Old Fuhrair) ~4 km-~6 km. They would suffocate in their own fur at altitudes &lt; 4km, or the humidity would spoil their fur. They were meant for high altitudes. Hash Woolies, bigger and tougher, sometimes stray down and drown in the mountain rivers.",
   "t": "<b>生息地（世界観より）：</b>今ではガンデュー王国の中と、砂漠を隔てる高い山々（オールド・フライア）の約4 km～約6 km の野生にしかいない。高度4 km 未満では自分の毛で窒息するか、湿気で毛がだめになってしまう。高地向けに作られたのだ。もっと大きくてたくましいハッシュのウーリーは、ときどき迷い下りてきて山の川で溺れる。"
+ },
+ "9d87fbc270ab": {
+  "en": "South quay",
+  "t": "南の岸壁"
  },
  "9d909bd058bd": {
   "en": "Waterfall to Wingarest: 4 circles <span class=\"layer-map__look\">(teal)</span>",
@@ -3646,6 +3982,10 @@
  "9dd25eab6607": {
   "en": "Fish Gut Triage",
   "t": "魚わた選別所"
+ },
+ "9def43a86a25": {
+  "en": "The desert’s fringe, toward Forway and down to Sweetlake",
+  "t": "砂漠のはずれ、フォーウェイのほうとスイートレイクまで"
  },
  "9e7e959af6af": {
   "en": "↙ Woodland",
@@ -3714,6 +4054,14 @@
  "a0d711a570d3": {
   "en": "Read more: Villages › Tojame",
   "t": "もっと読む：村 › トジャメ"
+ },
+ "a0e05aa110d6": {
+  "en": "Sanbi Forests, east",
+  "t": "サンビの森、東部"
+ },
+ "a0ece928df83": {
+  "en": "Low Gandew",
+  "t": "ロウ・ガンデュー"
  },
  "a1180e2f2d91": {
   "en": "deep blue",
@@ -3794,6 +4142,10 @@
  "a379c1589563": {
   "en": "Flinga, Hifuna Wood People, Hifuna Yabuca, Kumurso, Teefyro",
   "t": "フリンガ、ヒフナ・ウッドピープル、ヒフナ・ヤブカ、クムルソ、ティーフィロ"
+ },
+ "a37f43474162": {
+  "en": "Upper city",
+  "t": "上の街"
  },
  "a385c8e09c62": {
   "en": "Midwater · Sanbi Bay",
@@ -3967,6 +4319,10 @@
   "en": "Quarry #3",
   "t": "採石場#3"
  },
+ "a9a13cbf4f8a": {
+  "en": "Found here too",
+  "t": "ここでも見られるもの"
+ },
  "a9a2858ba736": {
   "en": "Fogwater · Whiteland Sea",
   "t": "霧の水 · ホワイトランド海"
@@ -3974,6 +4330,14 @@
  "a9cd62dacbc0": {
   "en": "Read more: Fauna › Lansha",
   "t": "もっと読む：動物 › ランシャ"
+ },
+ "a9d55cf1a8a7": {
+  "en": "Show on the map",
+  "t": "地図で見る"
+ },
+ "aa1e197b17e1": {
+  "en": "Forway NorthEast",
+  "t": "フォーウェイ北東"
  },
  "aa650b563b5d": {
   "en": "Soul Energy School",
@@ -3999,6 +4363,10 @@
   "en": "No Shared Boat goes that way, only a Private Boat.",
   "t": "その方面へは乗合船がなく、貸切船だけです。"
  },
+ "ab2d96c48c9c": {
+  "en": "Show everything",
+  "t": "すべて表示"
+ },
  "ab832e12f94f": {
   "en": "Lukewarm's water is piped underground into Wingarest. Tolerideme's villages sit on its islands. Most people catch their Fihi up here. It feeds the fall at Waterfall and Fost Run below it.",
   "t": "ルークウォームの水は地下を通ってウィンガレストへ引かれている。トレリデメの村々はその島々にある。たいていの人はここでフィヒを釣る。ウォーターフォールの滝と、その下のフォスト川に水を注ぐ。"
@@ -4015,6 +4383,10 @@
   "en": "See-through: Unnamed villages",
   "t": "透明度：名もない村"
  },
+ "ac012800dded": {
+  "en": "On the road {routes}",
+  "t": "{routes}の道の上"
+ },
  "ac1dc922b2af": {
   "en": "Big Wingas, Domar Carbey, Pink Winga, Walking Flathead, Walking {X} Flesh, Walking {X} Skin, Wood People, Wood Yabuca",
   "t": "ビッグウィンガ、ドマー・カーベイ、ピンクウィンガ、ウォーキング・フラットヘッド、ウォーキング・{X}・フレッシュ、ウォーキング・{X}・スキン、ウッドピープル、ウッド・ヤブカ"
@@ -4026,6 +4398,10 @@
  "ac4b77c7c28c": {
   "en": "The world map of Vraki: the Four Kingdoms, their cities, roads, lakes and seas.",
   "t": "ヴラキの世界地図：四王国とその都市、道、湖、海。"
+ },
+ "ac6d15258e5a": {
+  "en": "South landing",
+  "t": "南の船着き場"
  },
  "acc6ba963a5b": {
   "en": "See-through: Villages",
@@ -4123,6 +4499,14 @@
   "en": "Lazy Morning Hotel",
   "t": "怠けた朝ホテル"
  },
+ "b0b2335a0e88": {
+  "en": "Colours over the map",
+  "t": "地図に重ねる色"
+ },
+ "b0d351a4389f": {
+  "en": "North-west gate",
+  "t": "北西門"
+ },
  "b0d4515d31b7": {
   "en": "<span class=\"layer-map__code\" translate=\"no\">F10</span> Midridge Ponds",
   "t": "<span class=\"layer-map__code\" translate=\"no\">F10</span> ミッドリッジの池"
@@ -4131,6 +4515,10 @@
   "en": "Midwater, Ganyrami Bay, Whiteland Sea",
   "t": "中の水、ガニラミ湾、ホワイトランド海"
  },
+ "b10fc779e5a3": {
+  "en": "Creature or plant",
+  "t": "生き物または植物"
+ },
  "b11f0d45b397": {
   "en": "Old Wharf",
   "t": "旧波止場"
@@ -4138,6 +4526,10 @@
  "b1875f8978f2": {
   "en": "grey, teal at the delta, then deep blue",
   "t": "灰色、三角州で青緑、そして濃い青"
+ },
+ "b19b06cc0096": {
+  "en": "Hash: {band}",
+  "t": "ハッシュ：{band}"
  },
  "b1bd3abff9ff": {
   "en": "Move Tobilula: Alt+Up or Alt+Down",
@@ -4150,6 +4542,10 @@
  "b22e12c346e8": {
   "en": "More for Villages",
   "t": "村のその他の設定"
+ },
+ "b248cc9e12dc": {
+  "en": "Gandew Desert, south",
+  "t": "ガンデュー砂漠、南部"
  },
  "b2518faadfec": {
   "en": "Read more: Kingdoms › Tolerideme (Toleridemian)",
@@ -4206,6 +4602,10 @@
  "b4139b969b41": {
   "en": "Read more: Fauna › Yuyta",
   "t": "もっと読む：動物 › ユイタ"
+ },
+ "b43de0a52ef8": {
+  "en": "Tolerideme South",
+  "t": "トレリデメ南"
  },
  "b46124a1e764": {
   "en": "Sanbi Dockyard",
@@ -4311,6 +4711,14 @@
   "en": "<b>Habitat, in the World Lore:</b> Wild mostly around Blood City and Freeish; nurseries across Freeish supply the rest of the kingdoms. They are lone trees that sprout up from small colorful seeds. Tunk people love to live on them.",
   "t": "<b>生息地（世界観より）：</b>野生のものは主にブラッド・シティとフリーイッシュのまわり。フリーイッシュじゅうの苗木場が残りの王国に供給している。小さな色とりどりの種から芽を出す、一本だけ生える木だ。トランクピープルはその上に住むのが大好き。"
  },
+ "b87ce8ac3e15": {
+  "en": "North-east dock",
+  "t": "北東の波止場"
+ },
+ "b8adde87ec3e": {
+  "en": "Midwater, the middle",
+  "t": "中の水、中央部"
+ },
  "b8bb12acf9c3": {
   "en": "Read more: Lands › Lukewarm",
   "t": "もっと読む：土地 › ぬるま湖"
@@ -4415,6 +4823,14 @@
   "en": "Move Bozumola: Alt+Up or Alt+Down",
   "t": "ボズモラを移動：Alt+↑ または Alt+↓"
  },
+ "be906cdc693b": {
+  "en": "The wooded lower land",
+  "t": "森の低地"
+ },
+ "be9db1a98036": {
+  "en": "Lower city",
+  "t": "下の街"
+ },
  "beb7fb85ff1d": {
   "en": "See-through: PPs",
   "t": "透明度：PPs"
@@ -4483,6 +4899,10 @@
   "en": "Lukewarm Lake · Tolerideme Sea",
   "t": "ぬるま湖 · トレリデメ海"
  },
+ "c0bb50b60e1e": {
+  "en": "North-east gate",
+  "t": "北東門"
+ },
  "c0bd68d90fe4": {
   "en": "Move Yuyta: Alt+Up or Alt+Down",
   "t": "ユイタを移動：Alt+↑ または Alt+↓"
@@ -4494,6 +4914,10 @@
  "c141d0ebdf01": {
   "en": "Cliffbay to Triangle",
   "t": "クリフベイからトライアングル"
+ },
+ "c15161174cf5": {
+  "en": "Right gate",
+  "t": "右の門"
  },
  "c1520e9873a2": {
   "en": "Read more: Villages › Midridge",
@@ -4543,6 +4967,10 @@
   "en": "F5 Forkwaters",
   "t": "F5 分かれ水"
  },
+ "c248d37014b0": {
+  "en": "Gandew Desert, the Sunpathing road",
+  "t": "ガンデュー砂漠、サンパシングの道"
+ },
  "c274c45ada6b": {
   "en": "Move Cocona: Alt+Up or Alt+Down",
   "t": "ココナを移動：Alt+↑ または Alt+↓"
@@ -4550,6 +4978,10 @@
  "c27702a7e7c8": {
   "en": "Angry-Jin",
   "t": "アングリー・ジン"
+ },
+ "c2899065f104": {
+  "en": "Fogwater, the coast",
+  "t": "霧の水、沿岸"
  },
  "c2a56906b631": {
   "en": "Read more: Fauna › Monica",
@@ -4622,6 +5054,10 @@
  "c4efafd2feb3": {
   "en": "#5 The Dead Wozen",
   "t": "#5 死んだウォゼン"
+ },
+ "c51f8847d694": {
+  "en": "North-west harbour",
+  "t": "北西の港"
  },
  "c5266fec659a": {
   "en": "The Floating Egua Hotel",
@@ -4703,6 +5139,10 @@
   "en": "Old Fuhrair Embassy",
   "t": "オールド・フライア大使館"
  },
+ "c751acd54f09": {
+  "en": "Read about {name}",
+  "t": "{name}について読む"
+ },
  "c752525dce20": {
   "en": "Blood Lakes, Sweetlake",
   "t": "血の湖群、スイートレイク"
@@ -4714,6 +5154,14 @@
  "c76cfa647072": {
   "en": "Move Piratu: Alt+Up or Alt+Down",
   "t": "ピラトゥを移動：Alt+↑ または Alt+↓"
+ },
+ "c77394b252e5": {
+  "en": "Loading the map…",
+  "t": "地図を読み込んでいます…"
+ },
+ "c79fc444078b": {
+  "en": "Fill the screen",
+  "t": "画面いっぱいに表示"
  },
  "c7ec53942114": {
   "en": "Where the Shared Delta meets Midwater, off Winga Beak.",
@@ -4803,6 +5251,10 @@
   "en": "A way out of the city",
   "t": "街の出口"
  },
+ "ca1f5cdb8ef1": {
+  "en": "Here: {factions}",
+  "t": "ここにいる派閥：{factions}"
+ },
  "ca303a1b7d7d": {
   "en": "Sanbi to Waterfall: 5 circles <span class=\"layer-map__look\">(deep blue, then teal up the river)</span>",
   "t": "サンビからウォーターフォール：5サークル <span class=\"layer-map__look\">（濃い青、そして川を上る青緑）</span>"
@@ -4823,9 +5275,17 @@
   "en": "Minala to Fork Point (3)",
   "t": "ミナラからフォーク・ポイント (3)"
  },
+ "cb0c0220a332": {
+  "en": "Lake dock",
+  "t": "湖の波止場"
+ },
  "cb0c5ac4839c": {
   "en": "Name: Canon",
   "t": "名前：正典"
+ },
+ "cbe4adb6726b": {
+  "en": "Cruro Forests, north",
+  "t": "クルロの森、北部"
  },
  "cc0a4ea91418": {
   "en": "Move Hash: Alt+Up or Alt+Down",
@@ -4935,9 +5395,21 @@
   "en": "<b>Habitat, in the World Lore:</b> Rivers and lakes. Sanbi's swamps (the Cruro Swamps), Fost Run (only young, small ones), the bottom of End Lake, and the lowland rivers: the Forkwaters, Freeish Bay and the Shared Delta.",
   "t": "<b>生息地（世界観より）：</b>川と湖。サンビの湿地（クルロ湿地）、フォスト川（小さな若い個体だけ）、エンドレイクの底、そして低地の川：分かれ水、フリーイッシュ湾、共有の三角州。"
  },
+ "d04144dc592c": {
+  "en": "Sanbi Forests, west",
+  "t": "サンビの森、西部"
+ },
  "d06136dc9aa7": {
   "en": "Sandwich to Sanbi",
   "t": "サンドイッチからサンビ"
+ },
+ "d08ff36c94db": {
+  "en": "Fost Run",
+  "t": "フォスト川"
+ },
+ "d096362e6ddc": {
+  "en": "Freeish East",
+  "t": "フリーイッシュ東"
  },
  "d0af9b06097c": {
   "en": "Point of interest · Off the map",
@@ -4946,6 +5418,10 @@
  "d119f8bcd9a3": {
   "en": "Tolerideme Sea",
   "t": "トレリデメ海"
+ },
+ "d11c222933f5": {
+  "en": "South-east gate",
+  "t": "南東門"
  },
  "d1720b97e228": {
   "en": "Read more: Flora › Hifuna Yabuca",
@@ -5007,6 +5483,10 @@
   "en": "Two Hearts",
   "t": "二つの心臓"
  },
+ "d42f7fc1daa9": {
+  "en": "The Delta by Deltacross",
+  "t": "デルタクロスのそばの三角州"
+ },
  "d46c774e7ae2": {
   "en": "Move Wood People: Alt+Up or Alt+Down",
   "t": "ウッドピープルを移動：Alt+↑ または Alt+↓"
@@ -5047,6 +5527,10 @@
   "en": "Sweetlake Blood-Tribe",
   "t": "スイートレイク・ブラッド・トライブ"
  },
+ "d68c289000b1": {
+  "en": "Pictures of the towns",
+  "t": "町の絵"
+ },
  "d6a558785084": {
   "en": "Freeish Lakes · Fresh water",
   "t": "フリーイッシュ湖群 · 淡水"
@@ -5062,6 +5546,10 @@
  "d71b86acc82b": {
   "en": "S8 Eastreach",
   "t": "S8 東の水域"
+ },
+ "d71bebd98f2c": {
+  "en": "Triangle Forests, north",
+  "t": "トライアングルの森、北部"
  },
  "d75d53a1ea65": {
   "en": "Off Freeish's south coast, between Cliffbay and Cocona Island.",
@@ -5087,6 +5575,10 @@
   "en": "Read more: Villages › Topame",
   "t": "もっと読む：村 › トパメ"
  },
+ "d90a0f563cb4": {
+  "en": "East ferry landing",
+  "t": "東の渡し場"
+ },
  "d92ac39fce7e": {
   "en": "Read more: Lands › Hifuna",
   "t": "もっと読む：土地 › ヒフナ"
@@ -5111,6 +5603,10 @@
   "en": "Newland Crossing, Aldemeri Reach, Eastreach, Stormwater",
   "t": "ニューランド渡し、アルデメリ水域、東の水域、嵐の水"
  },
+ "d9e7d711c658": {
+  "en": "Creatures and plants",
+  "t": "生き物と植物"
+ },
  "d9fb7efe155f": {
   "en": "<b>Habitat, in the World Lore:</b> The docks of Sanbi, Tastyleaf and Triangle.",
   "t": "<b>生息地（世界観より）：</b>サンビ、テイスティリーフ、トライアングルの桟橋。"
@@ -5119,6 +5615,10 @@
   "en": "Storm-Proof Hotel",
   "t": "嵐に負けないホテル"
  },
+ "da3e973427e9": {
+  "en": "Tolerideme Harbor",
+  "t": "トレリデメ港"
+ },
  "da69c261fd57": {
   "en": "Waterfall to Cruro (10)",
   "t": "ウォーターフォールからクルロ (10)"
@@ -5126,6 +5626,10 @@
  "da89c0917f41": {
   "en": "Read more: Cities › Sweetlake",
   "t": "もっと読む：都市 › スイートレイク"
+ },
+ "daa3eefdad57": {
+  "en": "Fuhrair Mountains, south",
+  "t": "フライア山脈、南部"
  },
  "daa5efe67f18": {
   "en": "Off the road",
@@ -5182,6 +5686,10 @@
  "dcbaad702efd": {
   "en": "Where each bandit and black-market faction works. Factions share ground, so their colours overlap; hatched ground is a faction's old ground. Press an area for the faction.",
   "t": "それぞれの盗賊と闇市場の派閥がどこで活動しているか。派閥は縄張りを共有しているので色が重なります。斜線の地域は派閥のかつての縄張りです。地域を押すとその派閥がわかります。"
+ },
+ "dcd56582339f": {
+  "en": "South-east pier",
+  "t": "南東の桟橋"
  },
  "dcfb44253308": {
   "en": "Read more: Lands › Bahyum",
@@ -5242,6 +5750,10 @@
  "df11ef87ace9": {
   "en": "Read more: Villages › Green Sea",
   "t": "もっと読む：村 › グリーン・シー"
+ },
+ "df3a33ea9d8d": {
+  "en": "River dock",
+  "t": "川の波止場"
  },
  "df43a933e008": {
   "en": "Endless Forest, Triangle Forests",
@@ -5335,6 +5847,10 @@
   "en": "Freeish to Deltacross: 5 circles <span class=\"layer-map__look\">(orange, then teal into Deltacross)</span>",
   "t": "フリーイッシュからデルタクロス：5サークル <span class=\"layer-map__look\">（オレンジ、そしてデルタクロスへ入る青緑）</span>"
  },
+ "e1f86374b05a": {
+  "en": "West dock",
+  "t": "西の波止場"
+ },
  "e2305d0674eb": {
   "en": "Fost Eye Inn",
   "t": "フォストの目の宿"
@@ -5346,6 +5862,14 @@
  "e2a7351ad7db": {
   "en": "Egua upkeep",
   "t": "エグアの世話代"
+ },
+ "e2afcc5a8b36": {
+  "en": "Guest Hut landing",
+  "t": "客小屋の船着き場"
+ },
+ "e2cabad61164": {
+  "en": "{danger}: {level}",
+  "t": "{danger}：{level}"
  },
  "e2e6c4a8f42b": {
   "en": "Blood Lakes",
@@ -5362,6 +5886,10 @@
  "e34770310ca5": {
   "en": "<b>Habitat, in the World Lore:</b> Cruro Swamps and Forkwaters. Shallows.",
   "t": "<b>生息地（世界観より）：</b>クルロ湿地と分かれ水。浅瀬。"
+ },
+ "e348f4a79771": {
+  "en": "Map. Drag it or use the arrow keys to move it, press a place to pick it. Plus and minus zoom.",
+  "t": "地図。ドラッグか矢印キーで動かし、場所を押すと選べます。プラスとマイナスで拡大・縮小します。"
  },
  "e355c3aade18": {
   "en": "WhiteLeaf Hotel/Tavern",
@@ -5386,6 +5914,10 @@
  "e47e407160e7": {
   "en": "Sweetlake to Blood (5)",
   "t": "スイートレイクからブラッド (5)"
+ },
+ "e494f65089c7": {
+  "en": "Forway Central",
+  "t": "フォーウェイ中央"
  },
  "e49aa068acd7": {
   "en": "Shore Cast Inn",
@@ -5414,6 +5946,10 @@
  "e54dbe5e8c63": {
   "en": "F8 Blood Lakes",
   "t": "F8 血の湖群"
+ },
+ "e5904db56d73": {
+  "en": "Forway West",
+  "t": "フォーウェイ西"
  },
  "e5b75a74c54d": {
   "en": "<b>Habitat, in the World Lore:</b> More often found in the south, near Freeish. Farmed heavily over there. Other kingdoms don’t seem to really partake on it.",
@@ -5515,6 +6051,10 @@
   "en": "The lowlands",
   "t": "低地"
  },
+ "e969ceaa6f92": {
+  "en": "Midwater, the coast",
+  "t": "中の水、沿岸"
+ },
  "e9be995e3a43": {
   "en": "Also found here",
   "t": "ここでも見られる"
@@ -5559,6 +6099,18 @@
   "en": "Sandwich to Endlessfog",
   "t": "サンドイッチからエンドレスフォグ"
  },
+ "eb28b8bd2e08": {
+  "en": "Fuhrair Mountains, north",
+  "t": "フライア山脈、北部"
+ },
+ "eb3abea5a3a2": {
+  "en": "Alcohol District",
+  "t": "酒地区"
+ },
+ "eb786b4885c5": {
+  "en": "Flingas",
+  "t": "フリンガ"
+ },
  "eb8553398925": {
   "en": "Read more: Villages › Minala",
   "t": "もっと読む：村 › ミナラ"
@@ -5579,6 +6131,14 @@
   "en": "<span class=\"layer-map__code\" translate=\"no\">F8</span> Blood Lakes",
   "t": "<span class=\"layer-map__code\" translate=\"no\">F8</span> 血の湖群"
  },
+ "ec06b707b37c": {
+  "en": "Once here: {factions}",
+  "t": "かつてここにいた派閥：{factions}"
+ },
+ "ec47d7f919f8": {
+  "en": "Forway North",
+  "t": "フォーウェイ北"
+ },
  "ec48822243cc": {
   "en": "Read more: Flora › Basi",
   "t": "もっと読む：植物 › バシ"
@@ -5595,9 +6155,17 @@
   "en": "Read more: Villages › Tocame",
   "t": "もっと読む：村 › トカメ"
  },
+ "ed61aa87a1de": {
+  "en": "Every faction",
+  "t": "すべての派閥"
+ },
  "ed778f7ca19b": {
   "en": "Move Beer Balls (and alike): Alt+Up or Alt+Down",
   "t": "ビアボールズ（とその類）を移動：Alt+↑ または Alt+↓"
+ },
+ "ed9b55332e97": {
+  "en": "Centre pier",
+  "t": "中央の桟橋"
  },
  "edb5f867007e": {
   "en": "Move Pink Winga: Alt+Up or Alt+Down",
@@ -5610,6 +6178,10 @@
  "edce31dc1da2": {
   "en": "Count food",
   "t": "食費を含める"
+ },
+ "edd0583b2169": {
+  "en": "Pictures of the towns (drafts)",
+  "t": "町の絵（下書き）"
  },
  "edf8f1684eb2": {
   "en": "Deltacross ferry",
@@ -5755,6 +6327,10 @@
   "en": "Read more: Beasts › Wood People",
   "t": "もっと読む：魔獣 › ウッドピープル"
  },
+ "f41e04f989bf": {
+  "en": "The Freeish Lakes",
+  "t": "フリーイッシュ湖群"
+ },
  "f4416e51afbd": {
   "en": "#6 Miirin's cookery",
   "t": "#6 ミーリンの料理店"
@@ -5803,6 +6379,10 @@
   "en": "Wrong Feet Hostel",
   "t": "間違った足ホステル"
  },
+ "f6412b190634": {
+  "en": "Land regions",
+  "t": "陸の地域"
+ },
  "f6660b5d15d0": {
   "en": "Read more: Sanbi › The Biggest Catch",
   "t": "もっと読む：サンビ › 一番の大物"
@@ -5837,7 +6417,7 @@
  },
  "f76d32233b73": {
   "en": "Sanbi West",
-  "t": "サンビ西口"
+  "t": "サンビ西"
  },
  "f76f1d908ddb": {
   "en": "Ways out <span class=\"layer-map__count\">5</span>",
@@ -5854,6 +6434,10 @@
  "f820ddc750e7": {
   "en": "Read more: Villages › New Freeish",
   "t": "もっと読む：村 › ニュー・フリーイッシュ"
+ },
+ "f82a3965b47c": {
+  "en": "South gate",
+  "t": "南門"
  },
  "f852d0e4eec2": {
   "en": "S4 Deltamouth",
@@ -5890,6 +6474,10 @@
  "f9383b6aca3c": {
   "en": "Fauna · Herbivores",
   "t": "動物 · 草食動物"
+ },
+ "f98e383f7976": {
+  "en": "South harbour",
+  "t": "南港"
  },
  "f98fa62eb44f": {
   "en": "Gandew to Sundeath: 19 circles <span class=\"layer-map__look\">(golden, then yellow by Sundeath)</span>",

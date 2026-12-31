@@ -11,6 +11,10 @@
   "en": "<a href=\"content/facts\">content/facts</a> (what is true about the places that change, for the games)",
   "t": "<a href=\"content/facts\">content/facts</a> (điều gì là đúng về những nơi hay thay đổi, dành cho các trò chơi)"
  },
+ "0f20dd2e0d8f": {
+  "en": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"src\">src/</a> (the pages, in Astro), <a href=\"site\">site/</a> (CSS and JavaScript)",
+  "t": "<a href=\"tools/build.py\">tools/build.py</a>, <a href=\"src\">src/</a> (các trang, bằng Astro), <a href=\"site\">site/</a> (CSS và JavaScript)"
+ },
  "1014c3427fd9": {
   "en": "The <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a> workflow.",
   "t": "Quy trình của <a href=\"https://github.com/Deovandski/Vraki-West-March-Campaign-D-D\" rel=\"noopener\">Vraki West March Campaign</a>."
@@ -103,6 +107,10 @@
   "en": "content/alt-text.json",
   "t": "content/alt-text.json"
  },
+ "4395ca364726": {
+  "en": "<strong>No AI-generated images.</strong> Every picture is existing series art, or made from it as the next point says. The AI only resized and converted copies for the web. On the World Map page, everything on top of the map is data drawn by the script of Vraki Atlas's map (<code>content/shared-map/</code>), the same data as <code>content/world-map.json</code> and <code>content/water-regions.json</code> (see below): circles, outlines, labels and points. The banners-and-names layer is the series' own map with names, with every pixel that matches the map without names made see-through by the build; nothing in it is drawn by the AI. The two map pictures in Legacy are unchanged. The pixel pictures of the cities in <code>content/city-views/</code> are drawn by code the AI wrote, for the games. On this website they are only on the World Map page, marked as drafts: Sanbi's on its card, and all of them as a layer that is off to begin with.",
+  "t": "<strong>Không có hình ảnh do AI tạo.</strong> Mọi bức tranh đều là tranh vẽ sẵn có của bộ truyện, hoặc được làm từ chúng như điểm tiếp theo nói. AI chỉ thay đổi kích thước và chuyển đổi các bản sao cho web. Trên trang Bản đồ thế giới, mọi thứ nằm trên bản đồ đều là dữ liệu do kịch bản của bản đồ Vraki Atlas (<code>content/shared-map/</code>) vẽ, cùng dữ liệu với <code>content/world-map.json</code> và <code>content/water-regions.json</code> (xem bên dưới): vòng, đường viền, nhãn và điểm. Lớp cờ hiệu và tên là bản đồ có tên của chính bộ truyện, trong đó bản dựng đã làm trong suốt mọi điểm ảnh trùng với bản đồ không tên; không có gì trong đó do AI vẽ. Hai hình bản đồ trong Legacy không bị thay đổi. Hình pixel các thành phố trong <code>content/city-views/</code> do mã mà AI viết vẽ ra, dành cho các trò chơi. Trên website này, chúng chỉ có ở trang Bản đồ thế giới, được đánh dấu là bản nháp: hình của Sanbi trên thẻ của nó, và tất cả các hình là một lớp lúc đầu được tắt."
+ },
  "43de76ff3543": {
   "en": "<strong>Coded by the AI; nothing on it is written by the AI except the interface words.</strong> At every build it collects the dates already written in his files: the Story Chronology's subs, the characters' birthdays, every other date in the World Lore, dates said inside the novels, and lines that name a year. Each one is shown as his own line (or the sentence around it), with a link to where it is written. The months, weekdays and Earth dates come from his calendar workbook; the weekday of a date is counted, not written. A date with no year in the notes is shown in the story's year and says so.",
   "t": "<strong>Do AI lập trình; không có gì trên đó do AI viết ngoài các chữ trên giao diện.</strong> Mỗi lần dựng, nó thu thập những ngày tháng đã được viết sẵn trong các tệp của anh ấy: các phần nhỏ của Niên biểu câu chuyện, sinh nhật của nhân vật, mọi ngày tháng khác trong thế giới quan, các ngày được nhắc tới trong tiểu thuyết, và các dòng nêu một năm. Mỗi mục được hiển thị bằng chính dòng của anh ấy (hoặc câu xung quanh), kèm liên kết tới nơi nó được viết. Tháng, thứ trong tuần và ngày Trái Đất lấy từ bảng tính lịch của anh ấy; thứ của một ngày được đếm ra, không phải viết sẵn. Ngày không có năm trong ghi chép được hiển thị vào năm của câu chuyện và có ghi chú như vậy."
@@ -143,9 +151,17 @@
   "en": "Path",
   "t": "Đường dẫn"
  },
+ "5419ae1b74e6": {
+  "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Since 2026-12-24 every border is a zone's (<a href=\"content/zones.json\">content/zones.json</a>): the AI drew the 53 zones from the borders he had already drawn or ruled, and he approved them. Which World Lore entry each point links to is looked up by name at build time. The page and <code>tools/world_map.py</code> are AI-written. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
+  "t": "<strong>Do AI đọc ra, không phải AI viết.</strong> Tên, vị trí và con số được chép từ các lớp trong tệp của anh ấy đúng như anh ấy viết (kể cả lỗi chính tả, liệt kê dưới <code>questions</code>). Các vòng trên đường được tìm trên hình của anh ấy theo màu và được một đoạn mã khớp với bảng lộ trình. Đoạn mã bỏ sót ba vòng (hai vòng nằm dưới hải đăng, một vòng bị mép bản đồ cắt), được tìm thấy ngày 2026-12-09 (issue #192); tính cả chúng, 33 trong 35 con đường khớp với số trong bảng thành một chuỗi vòng liền mạch. Hai con đường còn lại do anh ấy quyết định từ các hình có đánh số: Sanbi đến Tastyleaf là 26, và Sundeath đến Sweetlake là 7 vì bản thân thị trấn không được tính (số 7 là cách AI hiểu câu trả lời của anh ấy, anh ấy sẽ xác nhận). Hai phiên bản trước của dòng này đã sai: một bản nói cả 35 đều khớp (đoạn mã đã bẻ cong sáu chuỗi để đạt số trong bảng), và một bản cho Sanbi đến Tastyleaf là 25, Sanbi đến Endlessfog là 12 và Sanbi đến Triangle là 18, những con số anh ấy quyết định từ các hình mà mỗi hình thiếu một vòng bị che. Các vùng kinh tế là đường viền anh ấy vẽ tay được chuyển thành hình. Từ 2026-12-24, mọi đường biên đều là biên của một vùng (<a href=\"content/zones.json\">content/zones.json</a>): AI vẽ 53 vùng từ những đường biên anh ấy đã vẽ hoặc đã quyết định trước đó, và anh ấy đã duyệt chúng. Mỗi điểm liên kết tới mục thế giới quan nào được tra theo tên khi dựng trang. Trang và <code>tools/world_map.py</code> do AI viết. Cách đọc: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>."
+ },
  "5483f8f74330": {
   "en": "Alt text, for accessibility",
   "t": "Văn bản thay thế, vì khả năng tiếp cận"
+ },
+ "57f5587d452a": {
+  "en": "<strong>The world map was drawn by people, and its seasons were made with AI.</strong> Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change the map's own layers, so that it has a spring, a fall, a winter and snowy days, and above all to turn one season into the next. No image model was used, and the original map is unchanged. How and why is in <a href=\"https://www.husbandoutworld.com/writers-room/#seasons\" rel=\"noopener\">The Writers' Room</a>.",
+  "t": "<strong>Bản đồ thế giới do con người vẽ, còn các mùa của nó được làm bằng AI.</strong> Mitsukiven và Feiourm đã vẽ bản đồ thế giới gốc. Trên nền đó, AI được dùng để thay đổi chính các lớp của bản đồ, để nó có mùa xuân, mùa thu, mùa đông và những ngày tuyết, và trên hết là để biến mùa này thành mùa kế tiếp. Không dùng mô hình tạo hình ảnh nào, và bản đồ gốc không thay đổi. Làm thế nào và vì sao thì có trong <a href=\"https://www.husbandoutworld.com/writers-room/#seasons\" rel=\"noopener\">Phòng của người viết</a>."
  },
  "580e0634e11b": {
   "en": "Novel pages",
@@ -243,6 +259,10 @@
   "en": "<strong>The translations are AI-written, and every translated page says so.</strong> The website is also offered in other languages (pick one in Settings). Claude translated the author's text ahead of time (it is not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original works, with a link to the English original. English is the source; if a translation and the English disagree, the English wins.",
   "t": "<strong>Các bản dịch do AI viết, và mọi trang được dịch đều nói rõ điều đó.</strong> Trang web cũng có ở các ngôn ngữ khác (chọn một trong Cài đặt). Claude đã dịch trước văn bản của tác giả (không phải dịch máy tức thời), theo quy tắc của tác giả: tên được viết theo âm, không bao giờ dịch. Mỗi trang được dịch đều có một biểu ngữ nói rằng nó được AI dịch từ tác phẩm gốc, kèm đường dẫn tới bản gốc tiếng Anh. Tiếng Anh là bản nguồn; nếu bản dịch và bản tiếng Anh khác nhau, bản tiếng Anh được ưu tiên."
  },
+ "8a1586572454": {
+  "en": "<strong>The code is AI-written,</strong> at Deovandski's direction (2026-12-26: one map for every website). It draws what is in the data and nothing else.",
+  "t": "<strong>Mã do AI viết,</strong> theo chỉ đạo của Deovandski (2026-12-26: một bản đồ cho mọi website). Nó vẽ những gì có trong dữ liệu và không gì khác."
+ },
  "8a6ae07cd8db": {
   "en": "The three volumes of Arc #1 (human).",
   "t": "Ba tập của Arc #1 (con người)."
@@ -299,6 +319,10 @@
   "en": "This repo's website was built with an AI assistant, <strong>Claude</strong> (by Anthropic), working from the #HusbandOutWorld originals. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together.",
   "t": "Trang web của kho này được xây dựng với một trợ lý AI, <strong>Claude</strong> (của Anthropic), làm việc từ các bản gốc của #HusbandOutWorld. Trang này nói rõ phần nào là công sức con người, phần nào do AI viết, và hai bên khớp với nhau thế nào."
  },
+ "9f5ddc14185c": {
+  "en": "<a href=\"content/shared-map\">content/shared-map</a> (the map and the trip planner on that page)",
+  "t": "<a href=\"content/shared-map\">content/shared-map</a> (bản đồ và công cụ lập hành trình trên trang đó)"
+ },
  "a1548d56866e": {
   "en": "The illustrations (human).",
   "t": "Các hình minh họa (con người)."
@@ -326,6 +350,10 @@
  "ac9104717ef5": {
   "en": "Which parts of this website are human work, which parts an AI wrote, and how they fit together.",
   "t": "Những phần nào của trang web này là công sức con người, phần nào do AI viết, và chúng khớp với nhau thế nào."
+ },
+ "ad646716228c": {
+  "en": "The world map drawn by Mitsukiven and Feiourm (human), Deovandski's idea and rulings (2026-12-26), through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "Bản đồ thế giới do Mitsukiven và Feiourm vẽ (con người), ý tưởng và các quyết định của Deovandski (2026-12-26), thông qua <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>."
  },
  "ae796b80756f": {
   "en": "<a href=\"tools/pwa.py\">tools/pwa.py</a>, <a href=\"site/sw.js\">site/sw.js</a> (installable app)",
@@ -359,6 +387,10 @@
   "en": "Legacy/Behind The Scenes/World Lore Q&amp;A",
   "t": "Legacy/Behind The Scenes/World Lore Q&amp;A"
  },
+ "bb0a8d1dc8c4": {
+  "en": "<a href=\"content/seasons\">content/seasons</a> (the world map in spring, fall, winter and snow), the map with the year (<a href=\"tools/seasons.py\">tools/seasons.py</a>) and its pictures in <code>content/writers-room/</code>",
+  "t": "<a href=\"content/seasons\">content/seasons</a> (bản đồ thế giới vào mùa xuân, mùa thu, mùa đông và khi có tuyết), bản đồ kèm vòng năm (<a href=\"tools/seasons.py\">tools/seasons.py</a>) và các hình của nó trong <code>content/writers-room/</code>"
+ },
  "bb43a9e8dd97": {
   "en": "<strong>Read out by the AI, not written by it.</strong> Names, positions and numbers are copied from his file's layers as he wrote them (typos included, listed under <code>questions</code>). The road circles were found on his picture by their colours and matched to the route table by a script. The script missed three circles (two under lighthouses, one cut by the map's edge), found on 2026-12-09 (issue #192); with them, 33 of the 35 roads match the table's count as a clean chain of circles. He ruled the other two from numbered pictures: Sanbi to Tastyleaf is 26, and Sundeath to Sweetlake is 7 because the town itself is not counted (the 7 is the AI's reading of his answer, his to confirm). Two earlier versions of this row were wrong: one said all 35 matched (the script had bent six chains to reach the table's number), and one gave Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12 and Sanbi to Triangle 18, which he had ruled from pictures that were each missing a hidden circle. Economic regions are his hand-drawn outlines turned into shapes. Since 2026-12-24 every border is a zone's (<a href=\"content/zones.json\">content/zones.json</a>): the AI drew the 53 zones from the borders he had already drawn or ruled, and he approved them. Which World Lore entry each point links to is looked up by name at build time. The page, the layer map component and <code>tools/world_map.py</code> are AI-written; the copy of the map published for other sites (<code>/data/world-map.html</code>, #196) is the same markup, written by the same build. How it was read: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>.",
   "t": "<strong>Do AI đọc ra, không phải AI viết.</strong> Tên, vị trí và con số được chép từ các lớp trong tệp của anh ấy đúng như anh ấy viết (kể cả lỗi chính tả, liệt kê dưới <code>questions</code>). Các vòng trên đường được tìm trên hình của anh ấy theo màu và được một đoạn mã khớp với bảng lộ trình. Đoạn mã bỏ sót ba vòng (hai vòng nằm dưới hải đăng, một vòng bị mép bản đồ cắt), được tìm thấy ngày 2026-12-09 (issue #192); tính cả chúng, 33 trong 35 con đường khớp với số trong bảng thành một chuỗi vòng liền mạch. Hai con đường còn lại do anh ấy quyết định từ các hình có đánh số: Sanbi đến Tastyleaf là 26, và Sundeath đến Sweetlake là 7 vì bản thân thị trấn không được tính (số 7 là cách AI hiểu câu trả lời của anh ấy, anh ấy sẽ xác nhận). Hai phiên bản trước của dòng này đã sai: một bản nói cả 35 đều khớp (đoạn mã đã bẻ cong sáu chuỗi để đạt số trong bảng), và một bản cho Sanbi đến Tastyleaf là 25, Sanbi đến Endlessfog là 12 và Sanbi đến Triangle là 18, những con số anh ấy quyết định từ các hình mà mỗi hình thiếu một vòng bị che. Các vùng kinh tế là đường viền anh ấy vẽ tay được chuyển thành hình. Từ 2026-12-24, mọi đường biên đều là biên của một vùng (<a href=\"content/zones.json\">content/zones.json</a>): AI vẽ 53 vùng từ những đường biên anh ấy đã vẽ hoặc đã quyết định trước đó, và anh ấy đã duyệt chúng. Mỗi điểm liên kết tới mục thế giới quan nào được tra theo tên khi dựng trang. Trang, thành phần bản đồ theo lớp và <code>tools/world_map.py</code> do AI viết; bản sao bản đồ công bố cho các trang khác (<code>/data/world-map.html</code>, #196) là cùng mã đánh dấu, do cùng bản dựng viết. Cách đọc: <a href=\"content/qa/world-map.md\">content/qa/world-map.md</a>."
@@ -390,6 +422,10 @@
  "ca17d9e86677": {
   "en": "Modeled on the questions in IBM's <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "Dựa theo các câu hỏi trong <a href=\"https://www.research.ibm.com/blog/AI-attribution-toolkit\" rel=\"noopener\">AI Attribution Toolkit</a> của IBM (AI nào được dùng, nó đóng góp gì, con người định hình nó đến đâu, và ai chịu trách nhiệm):"
+ },
+ "cb2c6bf4058d": {
+  "en": "<strong>Made with code the AI wrote, from the map's own layers:</strong> colours, which leaves are there, snow, and the order in which the trees turn. No image model was used. Deovandski approved the result. The layered file isn't in any repository. The section about it in The Writers' Room is written by the AI and says so.",
+  "t": "<strong>Được làm bằng mã do AI viết, từ chính các lớp của bản đồ:</strong> màu sắc, những chiếc lá nào có mặt, tuyết, và thứ tự cây cối đổi màu. Không dùng mô hình tạo hình ảnh nào. Deovandski đã duyệt kết quả. Tệp có các lớp không nằm trong kho mã nào. Phần nói về nó trong Phòng của người viết do AI viết và có ghi rõ như vậy."
  },
  "cf8c4074ce6d": {
   "en": "<strong>Coded by the AI, on the illustrators' own art.</strong> A script (<a href=\"tools/badge_art.py\">tools/badge_art.py</a>) cut their badges into blank pieces: it filled in the wood where names were written with the same wood from their other badges, put the back's logo on the official's black wood (no picture shows that side), and carried the lit red on to the end of the thermometer. The interface words are the AI's.",
@@ -450,6 +486,10 @@
  "f5234aaefa0e": {
   "en": "Eight Behind The Scenes docs: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (human).",
   "t": "Tám tài liệu Behind The Scenes: World Timeline, Villages, Land, Professions, Education, Sports, Novels, Natural and Crafted Resources (con người)."
+ },
+ "f654c2029094": {
+  "en": "The same data and the world map drawn by Mitsukiven and Feiourm (human), through <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>.",
+  "t": "Cùng dữ liệu đó và bản đồ thế giới do Mitsukiven và Feiourm vẽ (con người), thông qua <a href=\"https://github.com/Deovandski/vraki-atlas\" rel=\"noopener\">Vraki Atlas</a>."
  },
  "f7dd5c66e939": {
   "en": "The short version",
