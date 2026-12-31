@@ -6,7 +6,7 @@
 //   <div class="calendar-match" data-calendar-match data-epoch="2019,1093" data-rest="4" data-eras="A.G.|B.G.">
 //     the converter: [data-cx-earth] (a date), [data-cx-year], [data-cx-era], [data-cx-month], [data-cx-day], [data-cx-today]
 //     what it comes to: [data-cx-say="earth"], [data-cx-say="vraki"], and [data-cx-leap] on a leap year's February 28 and 29
-//     the band of months, with [data-cx-mark] on the picked day; the table of months
+//     the band of months, a [data-cx-name] in each, with [data-cx-mark] on the picked day; the table of months
 //     <section data-cx-grid="0" data-days="85"> … a <th data-cx-weekday> per weekday, an empty <tbody> … </section> per month
 //   </div>
 // and the page loads this script and site/css/calendar-match.css. Several on one page work. Whatever needs the script
@@ -112,13 +112,34 @@
       var p = t.getAttribute('datetime').split('-');
       t.textContent = long(utc(2019, p[0] - 1, +p[1]));
     });
-    all(root, '[data-cx-short]').forEach(function (s) {
-      var d = utc(2019, s.getAttribute('data-cx-short') - 1, 1), n = document.createElement('span');
-      s.textContent = monthShort(d);
-      n.setAttribute('data-cx-narrow', '');
-      n.textContent = monthNarrow(d);
-      s.parentNode.appendChild(n);
+
+    // the names in the band always fit: a name is as long as its language makes it, so each row is measured. A row that is
+    // too wide takes its next shorter names ("Jan", "J", "1"), and then smaller letters, the same size along the row.
+    var band = root.querySelector('.calendar-match__band');
+    var rows = all(band, '.calendar-match__row').map(function (row) {
+      var cells = all(row, '[data-cx-name]'), earth = cells[0].hasAttribute('data-cx-earth-month');
+      var forms = (earth ? [monthShort, monthNarrow, null] : [null]).map(function (name) {
+        return cells.map(function (c, i) { return !earth ? c.textContent : name ? name(utc(2019, i, 1)) : String(i + 1); });
+      });
+      return { el: row, cells: cells, forms: forms };
     });
+    function room(row, form) {   // how much of its size a row can keep: 1 is all of it
+      row.el.style.fontSize = '';
+      row.cells.forEach(function (c, i) { c.textContent = form[i]; });
+      return row.cells.reduce(function (least, c) {
+        return Math.min(least, (c.parentNode.clientWidth - 4) / Math.max(1, c.getBoundingClientRect().width));
+      }, 1);
+    }
+    function fit() {
+      if (!band.clientWidth) return;   // in a closed FastTab
+      rows.forEach(function (row) {
+        var k = 0;
+        for (var i = 0; i < row.forms.length && k < 0.9; i++) k = room(row, row.forms[i]);
+        if (k < 1) row.el.style.fontSize = Math.floor(k * 100) + '%';
+      });
+    }
+    if (window.ResizeObserver) new ResizeObserver(function () { requestAnimationFrame(fit); }).observe(band);
+    fit();
 
     // from: the field being typed in, which is left alone
     function pick(v, from) {

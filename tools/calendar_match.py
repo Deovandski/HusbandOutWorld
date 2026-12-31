@@ -81,9 +81,9 @@ def calendar_match_html(uid, months, weekdays, rest=(), epoch=(2019, 1093), eras
     out.append(f'<h3 class="calendar-match__h">{w["over"]}</h3><p class="calendar-match__note" data-cx-live hidden>{w["over_note"]}</p>')
     greg = [(datetime.date(2019, m, 1), ((datetime.date(2019 + m // 12, m % 12 + 1, 1)) - datetime.date(2019, m, 1)).days) for m in range(1, 13)]
     out.append('<div class="calendar-match__band" aria-hidden="true"><div class="calendar-match__row">'
-               + ''.join(f'<span data-cx-m="{i}" style="flex-grow:{mo["days"]}">{esc(mo["name"])}</span>' for i, mo in enumerate(months))
+               + ''.join(f'<span data-cx-m="{i}" style="flex-grow:{mo["days"]}"><span data-cx-name>{esc(mo["name"])}</span></span>' for i, mo in enumerate(months))
                + '</div><div class="calendar-match__row calendar-match__row--earth" translate="no">'
-               + ''.join(f'<span style="flex-grow:{n}"><span data-cx-short="{d.month}">{d:%b}</span></span>' for d, n in greg)
+               + ''.join(f'<span style="flex-grow:{n}"><span data-cx-name data-cx-earth-month>{d:%b}</span></span>' for d, n in greg)
                + '</div><span class="calendar-match__mark" data-cx-mark hidden></span></div>')
     out.append(f'<table class="calendar-match__months"><thead><tr><th scope="col">{w["month"]}</th><th scope="col">{w["days"]}</th>'
                f'<th scope="col">{w["first"]}</th><th scope="col">{w["last"]}</th></tr></thead><tbody>')
