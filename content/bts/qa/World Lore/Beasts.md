@@ -106,3 +106,7 @@ The author's map rulings and answers (GitHub #451, recorded word for word in `Le
 ## A Nari stone to print (2026-12-26)
 
 From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Old Notes.md` (O13): Nari Stones shows a picture of the 3D models and links to the three files. The same lines are in the raw notes, with their pointers.
+
+## Fauna, Flora and Beasts Q&A (2026-12-31, L26)
+
+Nine beasts get a "Sounds like" line after Habitat: Sand Worms, Walking Flathead, Wood People, Teefyro, Crazed Muckman, Sucker Lady, Big Wingas, Shapeshifter and Flinga. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Fauna, Flora and Beasts.md` (L26). The same facts are in the raw notes, with their pointers.

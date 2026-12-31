@@ -200,6 +200,7 @@
 
 * A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike. (See World Lore Q&A › Travel, T1.)
 * The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish. (See World Lore Q&A › Travel, T1.)
+* The roads between the kingdoms and Forway are paved. Everything else is dirt, but sand in the desert and rock in the mountains. (See World Lore Q&A › Travel, T24.)
 * What the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years. (See World Lore Q&A › Prices, P2.)
 
 # **Ways to Travel**

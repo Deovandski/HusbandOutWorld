@@ -146,3 +146,7 @@ The Fihi lives in the Tolerideme Sea, not only "also found, fewer, sometimes": a
 ## Lore Consistency Q&A (2026-12-22, #533)
 
 Both Monica and Monika are official, and Monika is the scientific spelling (replaces N1's "the right one"). The Ptaina gets its size and price, and the Sanbi and Fihi their prices, from Sinoi the Fisherman. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/533 - Lore sync.md`. Also changed in the raw notes.
+
+## Fauna, Flora and Beasts Q&A (2026-12-31, L26)
+
+The Winga gets a "Sounds like" line after Habitat, with when it is quiet. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Fauna, Flora and Beasts.md` (L26). The same facts are in the raw notes, with their pointers.
