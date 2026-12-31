@@ -25,14 +25,14 @@ Status: **open** until answered. Asked as one batch on 2026-11-22 and answered t
   > Monica is the right one, but some people, usually freeish and around it, also spell it out with K instead.
 - **Change to the abridged text:** Monica everywhere in the abridged text (Beasts' swarm now says "Monica butterflies"); the Monica entry adds "some people, usually in and around Freeish, spell it Monika". The Nari Gels list keeps "Monika Sight" (the Freeish spelling).
 
-### N2. Egua loads (answered: proposal written, decision pending)
+### N2. Egua loads (answered, and decided the same day)
 - **Asked:** 2026-11-22
 - **Legacy text:** Gait table: "5km @ ~10% Load (Max Load of ~90 kilos)", "~20% Load (Max Load of ~180 kilos)". Tamed Child Egua: "smaller loads (~0.4x load ~ 240kg.)". Economy spreadsheet: "Egua Cargo Pull Limit 150 kg", an adult Egua weighs 900 kg.
 - **Why:** How do these fit? (Is the % of the Egua's 900 kg body weight it can carry on its back, with 150 kg the cart it pulls? And is a child's 240 kg 0.4 of an adult's 600 kg?)
 - **Answered:** 2026-11-22
 - **Answer (verbatim):**
   > I did this without any AI research back in the day trying to base it off horses... Do the research and make a formal proposal to streamline line this calculation. And % of the egua was meant to put into perspective how much weight was the egua pulling... More weight, more strain. Going faster, more strain as well.
-- **Change to the abridged text:** None yet. The proposal is in `content/bts/qa/World Lore/Fauna - Egua load proposal.md`, waiting for the author's decision.
+- **Change to the abridged text:** The proposal is in `content/bts/qa/World Lore/Fauna - Egua load proposal.md`. His decision and what it changed are under "N2 answer: the Egua load rule", below.
 
 ### N3. Legunia: desert or lower plains? (answered)
 - **Asked:** 2026-11-22
