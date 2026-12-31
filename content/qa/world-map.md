@@ -40,7 +40,7 @@ Every question that stood here was put to the author, and his answers are saved 
 
 ## Still open
 
-1. Places to sleep (#176): he names them after the page is live.
+Nothing on this list. The places to sleep (#176) have their names now (World Lore Q&A › Places to Sleep). The spots still to confirm on the map are in issue #543.
 
 The road counts are settled (World Lore Q&A › World Map, M5 and M6): Sanbi to Tastyleaf 25, Sanbi to Endlessfog 12, Sanbi to Triangle 18, and every other road as in the West March table. Sunpathing has seven way stations (M11), and Wingarest's embassy is the Wingarest Embassy (M12).
 
@@ -57,6 +57,6 @@ Listing the lanes off the map in full (#192) showed gaps that no chain of touchi
 A fourth shape, orange, under the bee at Sweetlake, is not a circle: "We don't count the town itself" (his ruling, World Lore Q&A › World Map, M15).
 
 - Circle 263 is on all three sea lanes out of Sanbi, so the numbered pictures Deovandski had ruled from on 2026-12-06 were each one short. He ruled again from new pictures: Sanbi to Endlessfog 13, Sanbi to Triangle 17, Sanbi to Tastyleaf 26 (M14). The first two are the West March table's own first numbers.
-- Sundeath to Sweetlake is listed as the 7 circles between the towns. The table's 8 had been reached with a circle west of Sweetlake. This is the AI's reading of his M15 answer and is his to confirm.
+- Sundeath to Sweetlake is listed as the 7 circles between the towns. The table's 8 had been reached with a circle west of Sweetlake. This was the AI's reading of his M15 answer, and he confirmed it on 2026-12-17 (World Lore Q&A › Lore Consistency, #308).
 - Every road and lane is now a chain of touching circles, its count equals its list, and no circle is left over. The five gaps that are a little wider than touching (Forway to Sanbi at 115 to 124, Sanbi and Waterfall to Cruro at 103 to 104, Gandew to Sundeath at 141 to 154, Ganyrami to Triangle at 235 to 242, Sanbi to Tastyleaf at 118 to 109) were looked at on the art: no circle hides in any of them.
 - Circles keep their numbers. The new ones are 263 to 265 and are not sorted into the left to right order, so nothing that refers to a circle by number changes.

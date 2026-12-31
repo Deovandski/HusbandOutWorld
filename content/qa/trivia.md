@@ -3,7 +3,7 @@
 - **Issue:** #151
 - **Bank:** `content/trivia.json` (100 questions)
 - **Rule:** only what is public on the website (the Public layer of World Lore); nothing from Behind The Scenes, so the quiz spoils nothing. Every answer comes from the line quoted below, and the build checks each line is still in its doc.
-- **Left out on purpose:** the year the Prosperity Treaty came into effect. Law & Treaties says 680 A.G. and Badges & Embassies says 671 A.G., so there is no single right answer to ask about.
+- **Left out on purpose:** the year the Prosperity Treaty came into effect. When the bank was written, Law & Treaties said 680 A.G. and Badges & Embassies said 671 A.G. It is settled since: 680 A.G. (his decision in issue #103), and the website shows that on both pages.
 
 1. **On the Time Keeper, how long is a timehunk?** About three hours  
    `Legacy/Public/time-calendar.md`: "equivalent to a timehunk, or about three hours"

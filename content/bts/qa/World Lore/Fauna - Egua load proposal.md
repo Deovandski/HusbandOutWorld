@@ -1,6 +1,6 @@
 # Proposal: one way to calculate Egua loads (Fauna, question N2)
 
-- **Status:** proposal, waiting for the author's decision. Nothing on the website uses it yet.
+- **Status:** decided on 2026-11-22 and on the website. His decision is at the end of this file.
 - **Asked for by the author (verbatim, 2026-11-22):**
   > I did this without any AI research back in the day trying to base it off horses... Do the research and make a formal proposal to streamline line this calculation. And % of the egua was meant to put into perspective how much weight was the egua pulling... More weight, more strain. Going faster, more strain as well.
 
