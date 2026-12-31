@@ -153,6 +153,8 @@
     * Whatever an embassy has to crosscheck with Forway always flies to Forway and back. (See World Lore Q&A › Travel, T13.)  
     * A letter from far away is slow. (See World Lore Q&A › Travel, T13.)  
     * Winga mail flies only between embassies. A letter to a place with no embassy waits at the nearest embassy town, and somebody has to pick it up there. (See World Lore Q&A › Travel, Q20.)  
+    * The person a letter is for has to receive it. Until then it waits at the embassy. (See World Lore Q&A › Travel, Q26.)  
+    * Forway officials can be paid to deliver a letter, and the sender is notified. (See World Lore Q&A › Travel, Q26.)  
     * Every embassy sends its Wingas once a day, at Sunnulow. A letter handed in later leaves the next day. (See World Lore Q&A › Travel, Q19.)  
     * Wingas follow the main roads, and there are rest stops along the way. (See World Lore Q&A › Travel, T15.)  
     * At the rest stops, people are there to help exchange the letters: a letter goes on with another Winga, so it keeps on flying, at night too. (See World Lore Q&A › Travel, T22.)  
