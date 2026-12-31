@@ -1,4 +1,8 @@
 {
+ "086c6e926b00": {
+  "en": "Three names stood on two old pictures of Sanbi, Sanbi West, Sanbi SouthWest and Sanbi SouthEast, and nothing in the World Lore said what they were. Villages, or parts of the city? Deovandski answered: \"these are districts of Sanbi Kingdom\", with \"Sanbi Central\" as a new one \"alongside Sanbi East (which also has a village named Sanbi East)\" (2026-12-26). So Sanbi has five, and the village keeps its name.",
+  "t": "Tiga nama tertera pada dua gambar lama Sanbi, Sanbi Barat, Sanbi Barat Daya dan Sanbi Tenggara, dan tiada apa-apa dalam Lore Dunia yang menyatakan apakah ia. Kampung, atau bahagian bandar? Deovandski menjawab: “itu daerah-daerah Kerajaan Sanbi”, dengan “Sanbi Tengah” sebagai yang baharu “di samping Sanbi Timur (yang juga ada kampung bernama Sanbi East)” (2026-12-26). Jadi Sanbi ada lima, dan kampung itu mengekalkan namanya."
+ },
  "1066cdde1dd3": {
   "en": "Villages with a name",
   "t": "Kampung yang ada nama"
@@ -6,6 +10,18 @@
  "14016dd5fb13": {
   "en": "<strong>Where is Sanbi's fish gutting district?</strong> The map had it in the west, the novel in the east. The published novel won.",
   "t": "<strong>Di mana daerah menyiang ikan di Sanbi?</strong> Pada peta ia di barat, dalam novel di timur. Novel yang sudah diterbitkan yang menang."
+ },
+ "191a402492d9": {
+  "en": "Blacksmith",
+  "t": "Tukang besi"
+ },
+ "1a14f0975b1e": {
+  "en": "Shops and markets",
+  "t": "Kedai dan pasar"
+ },
+ "1ab715c59b15": {
+  "en": "<strong>Endlessboil</strong> has nothing to measure, so it has the size of Endlessfog, its neighbour.",
+  "t": "<strong>Endlessboil</strong> tiada apa-apa untuk diukur, jadi saiznya sama dengan Endlessfog, jirannya."
  },
  "1d21eafd2973": {
   "en": "Every town has a layout · #HusbandOutWorld",
@@ -15,6 +31,30 @@
   "en": "Claude's suggestion, to check or move",
   "t": "Saranan Claude, untuk disemak atau dialihkan"
  },
+ "1efb57557486": {
+  "en": "The badge line is the border of Central. The books and the World Lore name a southwest and a south; the Lishin Ruins are in the west",
+  "t": "Garisan lencana ialah sempadan Tengah. Buku dan Lore Dunia menyebut barat daya dan selatan; Runtuhan Lishin terletak di barat"
+ },
+ "1ff4e27f2faf": {
+  "en": "So more than three in four items are a suggestion. The editor shows them as such, and they become official one at a time.",
+  "t": "Jadi lebih tiga daripada empat item ialah saranan. Penyunting menunjukkannya sebagai saranan, dan satu demi satu menjadi rasmi."
+ },
+ "244020074083": {
+  "en": "A town had one market, and what was sold there was left to each game. On 2026-12-30 Deovandski asked \"to have physical locations for the different type of markets\", taken from Sinoi the Fisherman \"alongside common medieval ones like blacksmith\": \"The idea is so that we establish all those points on the actual map.\"",
+  "t": "Dahulu sesebuah bandar ada satu pasar, dan apa yang dijual di situ terserah kepada setiap permainan. Pada 2026-12-30 Deovandski meminta “supaya ada lokasi fizikal untuk pelbagai jenis pasar”, diambil daripada Sinoi the Fisherman “bersama yang biasa pada zaman pertengahan seperti tukang besi”: “Ideanya supaya kita tetapkan semua titik itu pada peta yang sebenar.”"
+ },
+ "2629aa4c3ed2": {
+  "en": "<strong>A free spot isn't always a good one.</strong> Vraki-Wanderer, which shows the towns in 3D, soon found a butcher in the water and a fishmonger alone in a field, and Deovandski asked for every shop like these to move to \"a street among the houses of its own town\". So all 339 were measured: how far the water is, how many houses stand around the shop, and how much of the land beside it is fields and woods. 45 of them stood against the water or by themselves, and more had few houses near. The program now looks for a street among the houses first, and 99 shops have moved. Two things came out of it:",
+  "t": "<strong>Tempat kosong tidak semestinya tempat yang baik.</strong> Vraki-Wanderer, yang menunjukkan bandar-bandar dalam 3D, tidak lama kemudian menemui tukang daging di dalam air dan penjual ikan bersendirian di padang, dan Deovandski meminta setiap kedai seperti itu berpindah ke “jalan di antara rumah-rumah bandarnya sendiri”. Jadi kesemua 339 diukur: sejauh mana airnya, berapa banyak rumah berdiri di sekeliling kedai, dan berapa banyak tanah di sebelahnya ialah ladang dan hutan. 45 daripadanya rapat dengan air atau bersendirian, dan lebih banyak lagi yang hanya ada sedikit rumah berdekatan. Kini program itu mencari jalan di antara rumah-rumah dahulu, dan 99 kedai telah berpindah. Dua perkara terbongkar daripadanya:"
+ },
+ "2e361376fcc1": {
+  "en": "<strong>Bahyum</strong> is measured by its watchtowers. They are 8 metres across, like the towers of Sanbi Castle.",
+  "t": "<strong>Bahyum</strong> diukur daripada menara kawalannya. Lebarnya 8 meter, seperti menara Istana Sanbi."
+ },
+ "36ff0f3d0a3d": {
+  "en": "Deovandski asked for districts in the other kingdoms and in Forway too, from the hints in the books and the World Lore. These were proposed, and Deovandski approved them the same day:",
+  "t": "Deovandski meminta daerah di kerajaan lain dan di Forway juga, daripada petunjuk dalam buku dan Lore Dunia. Yang berikut dicadangkan, dan Deovandski meluluskannya pada hari yang sama:"
+ },
  "38143bc66673": {
   "en": "Cities and kingdoms",
   "t": "Bandar dan kerajaan"
@@ -22,6 +62,14 @@
  "3909538c42f3": {
   "en": "A layout is a text file with one item on each line: a street, a gate, a building, a name. That has two advantages. Two people can change the same town at the same time without getting in each other's way. And everything after this chapter is made from these files by a program, so changing a street is all it takes to change the picture, the walking map and the game.",
   "t": "Susun atur ialah fail teks dengan satu item pada setiap baris: jalan, pintu gerbang, bangunan, nama. Itu ada dua kelebihan. Dua orang boleh mengubah bandar yang sama pada masa yang sama tanpa saling mengganggu. Dan semua yang datang selepas bab ini dibuat daripada fail-fail ini oleh sebuah program, jadi cukup dengan mengubah satu jalan untuk mengubah gambarnya, peta jalan kakinya dan permainannya."
+ },
+ "3cb0806ed24d": {
+  "en": "Sanbi's pixel picture, up close: small houses with striped awnings in different colours, each with a square sign beside its door, among the plain blue roofs",
+  "t": "Gambar piksel Sanbi dari dekat: rumah-rumah kecil dengan sengkuap berjalur pelbagai warna, setiap satu dengan papan tanda segi empat di sebelah pintunya, di antara bumbung-bumbung biru yang polos"
+ },
+ "3ce56230dc1f": {
+  "en": "Low, Mid and High Gandew",
+  "t": "Low, Mid dan High Gandew"
  },
  "44d25b5d1b6d": {
   "en": "Items",
@@ -35,6 +83,10 @@
   "en": "Only the major roads",
   "t": "Jalan utama sahaja"
  },
+ "4c6e4e6da08e": {
+  "en": "Central, North, NorthEast, SouthEast, South, SouthWest, West",
+  "t": "Tengah, Utara, Timur Laut, Tenggara, Selatan, Barat Daya, Barat"
+ },
  "4c9e966bb3f3": {
   "en": "The first layouts looked like small towns with a few wide streets. Deovandski corrected that: \"all of them are the major roads. so it's actually much bigger city\" (2026-12-24).",
   "t": "Susun atur yang pertama kelihatan seperti pekan kecil dengan beberapa jalan lebar. Deovandski membetulkannya: “semua tu jalan utama. jadi sebenarnya bandar tu jauh lebih besar” (2026-12-24)."
@@ -47,6 +99,10 @@
   "en": "The rest was harder. A village is often one paragraph in the World Lore: what it lives from, which water it's near, one joke about its people. The layout had to take those facts, add the way the road reaches it on the world map, and fill in the rest with the least surprising guess.",
   "t": "Selebihnya lebih sukar. Sebuah kampung selalunya hanya satu perenggan dalam Lore Dunia: punca pencariannya, perairan yang dekat dengannya, satu jenaka tentang orangnya. Susun aturnya perlu mengambil fakta-fakta itu, menambah cara jalan sampai kepadanya pada peta dunia, dan mengisi selebihnya dengan tekaan yang paling tidak mengejutkan."
  },
+ "56190ec639bf": {
+  "en": "Market, fishmonger, stable, restaurant, Nari Gel shop, tailor, fishing store, camping store, goods store, Steen seller, toy store",
+  "t": "Pasar, penjual ikan, kandang kuda, restoran, kedai Gel nari, tukang jahit, kedai pancing, kedai perkhemahan, kedai barangan, penjual Steen, kedai mainan"
+ },
  "56541421dad8": {
   "en": "126 places",
   "t": "126 tempat"
@@ -54,6 +110,10 @@
  "57e2a7ce058d": {
   "en": "What it means",
   "t": "Maksudnya"
+ },
+ "626535d9d2e7": {
+  "en": "Nothing new: its three levels are its districts already",
+  "t": "Tiada yang baharu: tiga arasnya memang sudah menjadi daerahnya"
  },
  "64489f823b0a": {
   "en": "So about three in four items are a suggestion. The editor shows them as such, and they become official one at a time.",
@@ -67,6 +127,10 @@
   "en": "Said in the World Lore or the novels",
   "t": "Dikatakan dalam Lore Dunia atau novel"
  },
+ "6e2f504ea8ef": {
+  "en": "<strong>Cruro</strong> and <strong>Fuhrair</strong> go by their people, counted over the land they live on.",
+  "t": "<strong>Cruro</strong> dan <strong>Fuhrair</strong> mengikut orangnya, dikira atas tanah tempat mereka tinggal."
+ },
  "763f23035951": {
   "en": "Stated",
   "t": "Dinyatakan"
@@ -78,6 +142,10 @@
  "7a85f0d3ac1b": {
   "en": "Questions the drawing raised",
   "t": "Soalan yang ditimbulkan oleh lukisan"
+ },
+ "7c513e5398cb": {
+  "en": "<strong>Hifuna</strong> is one camp, about as large as a village of 15 houses.",
+  "t": "<strong>Hifuna</strong> ialah satu perkhemahan, kira-kira sebesar kampung dengan 15 buah rumah."
  },
  "82ffe17fa10e": {
   "en": "Drawing a place shows what the words left open. Some that came up:",
@@ -91,6 +159,14 @@
   "en": "decided, 2026-12-24. Many of the spots are drafts for Deovandski to check",
   "t": "diputuskan, 2026-12-24. Banyak tempatnya masih draf untuk disemak Deovandski"
  },
+ "859a7c1e468c": {
+  "en": "What they come from",
+  "t": "Dari mana asalnya"
+ },
+ "86c026484761": {
+  "en": "<strong>Two more towns are full.</strong> Deltacross lies on small islands, and Tolerideme's houses stand wall to wall between its farms. Six of the trades in each now sell on the market square, so 327 shops have a spot of their own.",
+  "t": "<strong>Dua lagi bandar sudah penuh.</strong> Deltacross terletak di atas pulau-pulau kecil, dan rumah-rumah Tolerideme berdiri rapat dinding ke dinding di antara ladang-ladangnya. Enam pekerjaan di setiap satu kini menjual di dataran pasar, jadi 327 kedai ada tempatnya sendiri."
+ },
  "90a2a071055c": {
   "en": "<strong>What is the black ring around the Moody Castle,</strong> which is Bahyum Castle? A road with barriers, \"warzone protection like the north-south division in Korea\".",
   "t": "<strong>Apakah gelang hitam di sekeliling Istana Ikut Angin,</strong> iaitu Istana Bahyum? Jalan dengan penghadang, “perlindungan zon perang macam pemisahan utara-selatan di Korea”."
@@ -99,9 +175,33 @@
   "en": "On Deovandski's maps and sketches",
   "t": "Ada pada peta dan lakaran Deovandski"
  },
+ "91717b24a4b9": {
+  "en": "The same question was then asked of every other place, and some of them stood in the water too. Three inns of Endlessfog and a lender in Triangle had been put there by the program, so they moved to the shore. In Freeish the outline of the lake had left out Governor State's island, which Deovandski's map shows. And Tastyleaf stands over its swamp on purpose: its places now say that they are on posts, and the great tree that it has roots there.",
+  "t": "Soalan yang sama kemudian ditanya tentang setiap tempat lain, dan sebahagiannya juga berdiri di dalam air. Tiga rumah tumpangan Endlessfog dan seorang pemberi pinjaman di Triangle diletakkan di situ oleh program, jadi semuanya berpindah ke tebing. Di Freeish garis luar tasiknya tertinggal pulau Kediaman Gabenor, yang ada pada peta Deovandski. Dan Tastyleaf memang sengaja berdiri di atas payanya: tempat-tempatnya kini menyatakan bahawa ia berdiri di atas tiang, dan pokok besar yang ada padanya berakar di situ."
+ },
+ "93b9e289e284": {
+  "en": "Types",
+  "t": "Jenis"
+ },
+ "99ed7b6ecd31": {
+  "en": "North, Alcohol District, Harbor, Central, South",
+  "t": "Utara, Daerah Alkohol, Pelabuhan, Tengah, Selatan"
+ },
+ "9bb91e4b7ba2": {
+  "en": "Deovandski's example",
+  "t": "Contoh daripada Deovandski"
+ },
  "9e934452a455": {
   "en": "The dots without a name are real villages. Nobody has said what they are called. They have a list of their own in the editor, \"Places that are currently unnamed\", where Deovandski gives them a name when one comes up.",
   "t": "Titik tanpa nama itu ialah kampung sebenar. Cuma belum ada sesiapa yang mengatakan apa namanya. Semuanya ada senarai sendiri dalam penyunting, “Tempat yang belum bernama buat masa ini”, tempat Deovandski memberinya nama apabila terlintas satu nama."
+ },
+ "a27a79268ecc": {
+  "en": "The borders follow the major roads and the canals, because that is where a person in the street would say that one part ends. Neighbours share every corner, the way <a href=\"/white-papers/vraki-atlas/one-set-of-borders/\">the zones</a> do, so moving one border can't open a gap.",
+  "t": "Sempadannya mengikut jalan utama dan terusan, kerana di situlah orang di jalan akan berkata bahawa satu bahagian berakhir. Jiran berkongsi setiap penjuru, seperti <a href=\"/white-papers/vraki-atlas/one-set-of-borders/\">zon-zon</a>, jadi mengalihkan satu sempadan tidak boleh membuka celah."
+ },
+ "a4a74659f2ca": {
+  "en": "How large is it?",
+  "t": "Berapa besarnya?"
  },
  "a7be631a6b99": {
   "en": "Towns from above →",
@@ -111,13 +211,57 @@
   "en": "Why the format is so plain",
   "t": "Mengapa formatnya begitu ringkas"
  },
+ "aea722ae2bfd": {
+  "en": "Shops in Sanbi. Each type has its own awning and sign, the same in every town.",
+  "t": "Kedai-kedai di Sanbi. Setiap jenis ada sengkuap dan papan tandanya sendiri, sama di setiap bandar."
+ },
+ "b0d2207b0c18": {
+  "en": "West, Central, East, Governor State",
+  "t": "Barat, Tengah, Timur, Kediaman Gabenor"
+ },
+ "b24a15f7c1e2": {
+  "en": "None of the new shops has a name: names are Deovandski's. All the spots, and the looks, are proposals until Deovandski has seen them.",
+  "t": "Tiada satu pun kedai baharu itu yang bernama: nama ialah urusan Deovandski. Semua tempatnya, dan rupanya, ialah cadangan sehingga Deovandski melihatnya."
+ },
+ "b8f57f4a26c4": {
+  "en": "<strong>Aldemeri</strong> is a bit larger than the Lishin Ruins, as Deovandski said (2026-12-24). Counting its people would have made it smaller.",
+  "t": "<strong>Aldemeri</strong> sedikit lebih besar daripada Runtuhan Lishin, seperti kata Deovandski (2026-12-24). Mengira orangnya akan menjadikannya lebih kecil."
+ },
  "bbd4cf6ec3ef": {
   "en": "Dots on the map with no name yet",
   "t": "Titik pada peta yang belum ada nama"
  },
+ "bd94b5fa9518": {
+  "en": "There are twenty types now, in one list for every game (<code>shops/shops.json</code>):",
+  "t": "Kini ada dua puluh jenis, dalam satu senarai untuk semua permainan (<code>shops/shops.json</code>):"
+ },
+ "c12f49360a05": {
+  "en": "A North Tolerideme, the Alcohol District and a harbor area are in the World Lore",
+  "t": "Sebuah North Tolerideme, Daerah Alkohol dan kawasan pelabuhan ada dalam Lore Dunia"
+ },
+ "c3f6d997ed14": {
+  "en": "In the smallest towns a few shops still stand at the edge, right beside the last houses.",
+  "t": "Di bandar-bandar terkecil beberapa kedai masih berdiri di pinggir, betul-betul di sebelah rumah-rumah terakhir."
+ },
+ "c497cd4026f6": {
+  "en": "A map drawn by hand has no size in metres, but a game that one walks through needs one. For most towns it is worked out from the people: 150 of them to a hectare of the streets that are drawn. Six places have too little drawn for that, or nothing at all, and Vraki-Wanderer, the 3D walk, had to leave them out. Each now has an estimate, and says where it comes from:",
+  "t": "Peta yang dilukis dengan tangan tiada saiz dalam meter, tetapi permainan yang dilalui dengan berjalan kaki memerlukannya. Bagi kebanyakan bandar ia dikira daripada orangnya: 150 orang bagi sehektar jalan yang dilukis. Enam tempat terlalu sedikit yang dilukis untuk itu, atau tiada langsung, dan Vraki-Wanderer, jalan-jalan 3D itu, terpaksa meninggalkannya. Kini setiap satu ada anggaran, dan menyatakan dari mana asalnya:"
+ },
+ "c6ed0a116f01": {
+  "en": "<strong>Which town has which</strong> was worked out, not guessed town by town. The game's shops are where the game has them. A trade goes by <a href=\"/white-papers/vraki-atlas/four-hundred-thousand-people/\">the people who live there</a>: a town has a butcher when at least four of its people in the sample are butchers.",
+  "t": "<strong>Bandar mana ada yang mana</strong> dikira, bukan diteka bandar demi bandar. Kedai daripada permainan berada di tempat permainan meletakkannya. Sesuatu pekerjaan mengikut <a href=\"/white-papers/vraki-atlas/four-hundred-thousand-people/\">orang yang tinggal di situ</a>: sesebuah bandar ada tukang daging apabila sekurang-kurangnya empat orangnya dalam sampel ialah tukang daging."
+ },
  "cf33e748d810": {
   "en": "Starting from the author's map",
   "t": "Bermula daripada peta penulis"
+ },
+ "d841876a7195": {
+  "en": "Deovandski's own drawing circles its villages in three groups, and Governor State is an island",
+  "t": "Lukisan Deovandski sendiri membulatkan kampung-kampungnya dalam tiga kumpulan, dan Kediaman Gabenor ialah sebuah pulau"
+ },
+ "e3aa08232586": {
+  "en": "All six are proposals.",
+  "t": "Keenam-enamnya cadangan."
  },
  "eb5d98d1ac97": {
   "en": "← One set of borders",
@@ -127,8 +271,24 @@
   "en": "Each question and its answer is kept word for word in the World Lore's own list of questions, so the reason isn't lost.",
   "t": "Setiap soalan dan jawapannya disimpan perkataan demi perkataan dalam senarai soalan Lore Dunia sendiri, supaya sebabnya tidak hilang."
  },
+ "f39cc13111ce": {
+  "en": "<strong>The shore was drawn twice, and not at the same spot.</strong> A layout has a rough outline of the water, and the picture has the finer shore of the world map. A shop on land in one could be in the water in the other, which is how Endlessfog's butcher got wet. A shop now has to be on land in both.",
+  "t": "<strong>Tebingnya dilukis dua kali, dan bukan di tempat yang sama.</strong> Susun atur ada garis luar air yang kasar, dan gambarnya ada tebing yang lebih halus daripada peta dunia. Kedai yang berada di darat dalam satu boleh berada di dalam air dalam yang lain, dan begitulah tukang daging Endlessfog menjadi basah. Kini sesebuah kedai mesti berada di darat dalam kedua-duanya."
+ },
+ "f475b5a2b2d3": {
+  "en": "Butcher, baker, cheesemaker, brewer, tanner, paper and ink, herb dryer, wood and stone",
+  "t": "Tukang daging, pembuat roti, pembuat keju, pembuat bir, penyamak kulit, kertas dan dakwat, pengering herba, kayu dan batu"
+ },
+ "f5e86fabfe22": {
+  "en": "Every item in a layout says where it came from. Counted on 2026-12-30:",
+  "t": "Setiap item dalam susun atur menyatakan dari mana asalnya. Dikira pada 2026-12-30:"
+ },
  "fb1c6693b128": {
   "en": "Every item in a layout says where it came from. Counted on 2026-12-26:",
   "t": "Setiap item dalam susun atur menyatakan dari mana asalnya. Dikira pada 2026-12-26:"
+ },
+ "fbb6afe12a0b": {
+  "en": "<strong>Where each one stands</strong> follows from what it is. A fishmonger is near the water, a blacksmith and a stable near a road out of town, and a tanner away from the houses, because of the smell. A program found a free spot for 339 shops. No place that was there before moved, because the games count on those. Two towns were too small: Gandew is cut into a mountain and Waterfall lies between cliffs, so there some of the shops sell on the market square instead.",
+  "t": "<strong>Di mana setiap satu berdiri</strong> bergantung pada jenisnya. Penjual ikan berada dekat dengan air, tukang besi dan kandang kuda dekat dengan jalan keluar bandar, dan penyamak kulit jauh dari rumah-rumah, kerana baunya. Sebuah program menemui tempat kosong untuk 339 kedai. Tiada tempat yang sudah ada sebelum itu yang berpindah, kerana permainan bergantung padanya. Dua bandar terlalu kecil: Gandew dipahat ke dalam gunung dan Waterfall terletak di antara tebing, jadi di situ sebahagian kedai menjual di dataran pasar."
  }
 }
