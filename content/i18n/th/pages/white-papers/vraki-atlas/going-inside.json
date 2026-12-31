@@ -1,4 +1,8 @@
 {
+ "008b2560f450": {
+  "en": "Tolerideme's castle in pixel art, cut open to show its floors: a stone hall with a red staircase, a fireplace and a bar at the bottom, a long feast table above it, then a courtroom, two bedrooms, the guards' bunks and a loft under the slate roof, with a round tower up the middle.",
+  "t": "ปราสาทของโทเลอริดีมแบบพิกเซลอาร์ต ผ่าให้เห็นแต่ละชั้น: ล่างสุดเป็นห้องโถงหินที่มีบันไดแดง เตาผิง และบาร์ เหนือขึ้นไปเป็นโต๊ะงานเลี้ยงยาว แล้วเป็นห้องพิจารณาคดี ห้องนอนสองห้อง เตียงของยาม และห้องใต้หลังคาหินชนวน มีหอคอยกลมพุ่งขึ้นตรงกลาง"
+ },
  "0d8513614612": {
   "en": "citizens",
   "t": "พลเมือง"
@@ -18,6 +22,10 @@
  "222b3e11200d": {
   "en": "danger",
   "t": "อันตราย"
+ },
+ "3621cf73c6db": {
+  "en": "So an icon with a door in it goes in with one press. The map comes closer to the town first, and then the town opens. The way back stands where the list was: World map › Sanbi › Castle grounds › First floor. Each step can be pressed, and the world map comes back at the spot where the reader left it.",
+  "t": "ไอคอนที่มีประตูจึงเข้าไปได้ด้วยการกดครั้งเดียว แผนที่ขยับเข้าใกล้เมืองก่อน แล้วเมืองก็เปิดออก ทางกลับอยู่ตรงที่เคยเป็นรายการ: แผนที่โลก › ซันบี › เขตปราสาท › ชั้นหนึ่ง กดได้ทุกขั้น และแผนที่โลกจะกลับมาตรงจุดที่ผู้อ่านจากไป"
  },
  "37b366de348a": {
   "en": "Whoever has a Forway badge",
@@ -42,6 +50,10 @@
  "41c78aaf03bd": {
   "en": "Who may pass",
   "t": "ใครผ่านได้"
+ },
+ "487bdeebd958": {
+  "en": "At first the Atlas had a list of maps beside the search box, with all 126 layouts in it. It is gone: \"just let me enter into \"enterable places\" by clicking their icon on the world map inside the detailed view like the Sinoi game does\" (Deovandski, 2026-12-26).",
+  "t": "ตอนแรก Atlas มีรายการแผนที่ข้างช่องค้นหา มีผังทั้ง 126 ผังอยู่ในนั้น ตอนนี้ไม่มีแล้ว: “แค่ให้ฉันเข้า ‘สถานที่ที่เข้าได้’ ด้วยการคลิกไอคอนของมันบนแผนที่โลกในมุมมองละเอียดแบบที่เกม Sinoi ทำ” (Deovandski, 2026-12-26)"
  },
  "5064ad71899d": {
   "en": "\"We will build the pipeline to allow travel everywhere, but only certain people can go certain places\" (Deovandski, 2026-12-25).",
@@ -75,6 +87,10 @@
   "en": "staff",
   "t": "พนักงาน"
  },
+ "6fe2404018b6": {
+  "en": "In by the icon",
+  "t": "เข้าทางไอคอน"
+ },
  "780b908b4994": {
   "en": "<strong>The palace</strong> has to be three times as tall as an embassy. Its stairs go up the middle, \"like a spiral shape. But with hard corners\".",
   "t": "<strong>พระราชวัง</strong>ต้องสูงเป็นสามเท่าของสถานทูต บันไดขึ้นไปตรงกลาง “เหมือนรูปเกลียว แต่มุมหักชัดๆ”"
@@ -90,6 +106,10 @@
  "83e6b6fbbd7b": {
   "en": "Many towns have an embassy, and the lore says they are built alike. So there is one view that all of them share. Whoever walks out of it comes back to the town they came from. A new embassy costs one line.",
   "t": "หลายเมืองมีสถานทูต และเนื้อเรื่องบอกว่าสร้างเหมือนกัน จึงมีมุมมองเดียวที่ทุกแห่งใช้ร่วมกัน ใครเดินออกมาก็กลับไปที่เมืองที่ตัวเองมา สถานทูตใหม่ใช้แค่บรรทัดเดียว"
+ },
+ "8f47d678c1bc": {
+  "en": "There are 31 second views. Nineteen are lighthouses, because every lighthouse on the map got one. The others are the inside of Gandew, the outside of Sundeath, an embassy, Forway's palace, seven views of Sanbi Castle, and Tolerideme's castle.",
+  "t": "มีมุมมองที่สอง 31 มุมมอง สิบเก้ามุมมองเป็นประภาคาร เพราะประภาคารทุกแห่งบนแผนที่ได้หนึ่งมุมมอง ที่เหลือคือข้างในแกนดิว ข้างนอกซันเดธ สถานทูตหนึ่งแห่ง วังของฟอร์เวย์ เจ็ดมุมมองของปราสาทซันบี และปราสาทของโทเลอริดีม"
  },
  "9328842ce111": {
   "en": "In one game a guard may turn the player away at a staff door. In another, a thief may get through it. Both are right about the door.",
@@ -115,6 +135,10 @@
   "en": "Doors",
   "t": "ประตู"
  },
+ "a92bcef79d4a": {
+  "en": "That raised a problem the game doesn't have. In the Atlas a press used to select a place, so that it could be moved. Now a place that opens is held to select it, or pressed with the right button. Everything else is still selected with one press.",
+  "t": "เรื่องนี้ทำให้เกิดปัญหาที่เกมไม่มี ใน Atlas แต่ก่อนการกดคือการเลือกสถานที่เพื่อจะย้ายมันได้ ตอนนี้สถานที่ที่เปิดได้ต้องกดค้างเพื่อเลือก หรือกดด้วยปุ่มขวา อย่างอื่นทั้งหมดยังเลือกได้ด้วยการกดครั้งเดียว"
+ },
  "adac3846b477": {
   "en": "badge",
   "t": "บัตรประจำตัว"
@@ -126,6 +150,10 @@
  "b97e6041c777": {
   "en": "← Towns from above",
   "t": "← เมืองจากข้างบน"
+ },
+ "bcdf99939b08": {
+  "en": "<strong>Tolerideme's castle</strong> had no floor plan at all, only one picture of its outside and one of its great hall. The hall is drawn from the picture. The lore says that everything there is built tall, about five floors, so the castle has five, with a loft in the roof and a lookout at the top of its tower. It has the same shape as on the town's picture, with the front door in the foot of the tower. What is on the upper floors is a proposal.",
+  "t": "<strong>ปราสาทของโทเลอริดีม</strong>ไม่มีแปลนพื้นเลย มีแค่ภาพข้างนอกหนึ่งภาพกับภาพห้องโถงใหญ่หนึ่งภาพ ห้องโถงวาดตามภาพนั้น ตำนานบอกว่าทุกอย่างที่นั่นสร้างสูง ราวห้าชั้น ปราสาทจึงมีห้าชั้น มีห้องใต้หลังคาและจุดชมวิวบนยอดหอคอย รูปทรงเหมือนกับในภาพของเมือง ประตูหน้าอยู่ที่ฐานหอคอย สิ่งที่อยู่บนชั้นบนๆ เป็นข้อเสนอ"
  },
  "c78ec793bb2d": {
   "en": "One embassy for every town",
@@ -142,6 +170,10 @@
  "d7db4e88922b": {
   "en": "<strong>Gandew</strong> has its elevators in the middle of the mountain, and stairs scattered around \"like a shopping mall\".",
   "t": "<strong>แกนดิว</strong>มีลิฟต์อยู่กลางภูเขา และบันไดกระจายอยู่ทั่ว “เหมือนห้างสรรพสินค้า”"
+ },
+ "d94681f2a0fe": {
+  "en": "A list also hides what it doesn't have, and a map doesn't. Of the 41 points of interest, none had anything behind its icon. Two castles had no inside either. Those are now in the Add panel, where Deovandski can say what is inside, start a layout, or say that there is nothing to go into. About 175 inns, shops and other buildings are listed there too, city by city.",
+  "t": "รายการยังซ่อนสิ่งที่มันไม่มีด้วย แต่แผนที่ไม่ซ่อน จากสถานที่น่าสนใจ 41 แห่ง ไม่มีแห่งไหนมีอะไรอยู่หลังไอคอน ปราสาทสองแห่งก็ไม่มีข้างใน ตอนนี้ทั้งหมดอยู่ในแผงเพิ่ม ที่ซึ่ง Deovandski บอกได้ว่าข้างในมีอะไร เริ่มผัง หรือบอกว่าไม่มีอะไรให้เข้าไป โรงเตี๊ยม ร้านค้า และอาคารอื่นๆ ราว 175 แห่งก็อยู่ในรายการนั้นด้วย แยกทีละเมือง"
  },
  "e688520a1703": {
   "en": "Places that never stay the same →",
