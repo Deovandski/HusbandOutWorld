@@ -196,3 +196,7 @@ From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Travel
 ## Forway guards in the cities (2026-12-30, G1)
 
 From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Guards.md` (G1): cities use Forway guards. The same line is in the raw notes, with its pointer.
+
+## Town life (2026-12-31, TL)
+
+Deltacross's ferry goes from bank to bank, with three buildings on each side (TL1); White Roundies are as large as in their picture, not the size of a human (TL2); OutBalls and InBalls stand apart and face each other (TL5). Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Town Life.md`. The same facts are in the raw notes, with their pointers.

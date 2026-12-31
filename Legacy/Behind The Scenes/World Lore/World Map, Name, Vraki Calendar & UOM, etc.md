@@ -82,7 +82,8 @@
 * **ForrDay**  
   * **5th day of the week.**  
   * **Forward Day.**  
-  * **A day when all embassies are closed to the public.**
+  * **A day when all embassies are closed to the public.**  
+  * **Only taverns, restaurants and inns are open, but in Tolerideme everything basically works the same.** (See World Lore Q&A › Town Life, TL4.)
 
 ## **Birth Age**
 
