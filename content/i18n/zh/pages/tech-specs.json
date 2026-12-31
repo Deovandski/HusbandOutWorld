@@ -575,6 +575,10 @@
   "en": "on the page, and again in the size you save",
   "t": "先画在页面上，再按你要保存的尺寸重画一次"
  },
+ "5e519332d7e2": {
+  "en": "Under the Vraki date, the open sign shows today's date on Earth, in UTC. It's left out where the sign shows a map's day.",
+  "t": "打开的牌子在弗拉基日期下面显示地球上的今日日期，以 UTC 为准。牌子显示地图的日子时，则不显示这一行。"
+ },
  "5ed710b09f71": {
   "en": "Only adventurers, people getting banned and Forway guards go to Hifuna. So a shared trip from Forway to Tastyleaf goes by Sanbi and the ocean, even though it takes longer.",
   "t": "只有冒险者、被流放的人和福威卫兵才会去希富纳。所以从福威到泰斯蒂利夫的共享行程要经过桑比和海洋，尽管花的时间更长。"
@@ -678,6 +682,10 @@
  "688e5e62d78f": {
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "如果某条规则提到地图文件里没有的道路或地点，构建就会停止。"
+ },
+ "68982392a13f": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's. Below them is a graph of the past 3 weeks, drawn in your browser from the same steps, and then the castle itself, in the World Lore's own words.",
+  "t": "每种状态都有自己的字体。好心情和坏心情用的是 Deovandski.com 上好心情 Claude 和坏心情 Claude 的字体，躁动、喜怒无常和暴怒则配上了与之相称的新字体。每种字体只有在对应状态显示在屏幕上时才会下载。按一下状态会打开<a href=\"/lore/bahyum-meter/\">巴休姆计的页面</a>，上面说明每种状态的含义，并标出今天的状态。下面是过去 3 周的图表，由你的浏览器按同样的步骤画出，再往下是城堡本身，用的是世界观自己的话。"
  },
  "68ae74171b6e": {
   "en": "Vraki Atlas draws the view",
@@ -1143,6 +1151,10 @@
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman 和 Vraki West March 战役的旅行数字都取自 /data/travel.json，所以有不一致时先在世界观和 Vraki Atlas 里修正，再移植过去。只有游戏才有的旅行规则留在游戏里。"
  },
+ "b310a2f90fbb": {
+  "en": "A section of its own above the calendar shows which Vraki day is which Gregorian day, and turns one into the other both ways. It counts as the Bahyum-meter does: both years start on January 1, 2019 is 1093 A.G., and February 29 counts as February 28.",
+  "t": "日历上方有一个单独的部分，显示哪个弗拉基日对应哪个公历日，并能双向换算。它的算法和巴休姆计一样：两边的一年都从 1 月 1 日开始，2019 年是 1093 A.G.，2 月 29 日算作 2 月 28 日。"
+ },
  "b37143e55e27": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. This website shows them only on the Interactive World Map, and says there that they are drafts.",
   "t": "布局在作者批准之前都是草稿，每个文件都注明了自己是哪一种。游戏也会显示草稿。本网站只在互动世界地图上显示它们，并在那里说明是草稿。"
@@ -1270,6 +1282,10 @@
  "c48391e3b144": {
   "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language, with its glossary of names",
   "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>，每种语言一个文件夹，附带它的名称词汇表"
+ },
+ "c48a72cef8c6": {
+  "en": "Beside the Gregorian calendar",
+  "t": "与公历并排"
  },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",

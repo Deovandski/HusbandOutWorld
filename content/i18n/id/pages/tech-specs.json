@@ -575,6 +575,10 @@
   "en": "on the page, and again in the size you save",
   "t": "di halaman, dan sekali lagi dalam ukuran yang kamu simpan"
  },
+ "5e519332d7e2": {
+  "en": "Under the Vraki date, the open sign shows today's date on Earth, in UTC. It's left out where the sign shows a map's day.",
+  "t": "Di bawah tanggal Vraki, papan yang terbuka menampilkan tanggal hari ini di Bumi, dalam UTC. Tanggal itu tidak muncul saat papan menampilkan hari di peta."
+ },
  "5ed710b09f71": {
   "en": "Only adventurers, people getting banned and Forway guards go to Hifuna. So a shared trip from Forway to Tastyleaf goes by Sanbi and the ocean, even though it takes longer.",
   "t": "Hanya petualang, orang yang diasingkan, dan penjaga Forway yang pergi ke Hifuna. Jadi perjalanan bersama dari Forway ke Tastyleaf lewat Sanbi dan samudra, meskipun memakan waktu lebih lama."
@@ -678,6 +682,10 @@
  "688e5e62d78f": {
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "Build berhenti jika sebuah aturan menyebut jalan atau tempat yang tidak ada di berkas peta."
+ },
+ "68982392a13f": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's. Below them is a graph of the past 3 weeks, drawn in your browser from the same steps, and then the castle itself, in the World Lore's own words.",
+  "t": "Setiap status punya gaya hurufnya sendiri. Suasana Baik dan Suasana Buruk memakai huruf Claude yang Lagi Senang dan Claude yang Lagi Kesal di Deovandski.com, dan Gelisah, Moody, serta Murka mendapat huruf baru yang serasi. Setiap fon hanya diunduh saat statusnya tampil di layar. Menekan status membuka <a href=\"/lore/bahyum-meter/\">halaman Bahyum-meter</a>, yang menjelaskan arti masing-masing dan menandai status hari ini. Di bawahnya ada grafik 3 minggu terakhir, digambar di browsermu dari langkah-langkah yang sama, lalu kastil itu sendiri, dengan kata-kata Lore Dunia sendiri."
  },
  "68ae74171b6e": {
   "en": "Vraki Atlas draws the view",
@@ -1143,6 +1151,10 @@
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman dan kampanye Vraki West March mengambil angka perjalanannya dari /data/travel.json, jadi ketidakcocokan diperbaiki di lore dan di Vraki Atlas dulu, baru dipindahkan. Hal perjalanan yang hanya ada di permainan tetap di permainan."
  },
+ "b310a2f90fbb": {
+  "en": "A section of its own above the calendar shows which Vraki day is which Gregorian day, and turns one into the other both ways. It counts as the Bahyum-meter does: both years start on January 1, 2019 is 1093 A.G., and February 29 counts as February 28.",
+  "t": "Satu bagian tersendiri di atas kalender menunjukkan hari Vraki mana yang merupakan hari Gregorian mana, dan mengubah satu ke yang lain dalam dua arah. Cara hitungnya sama seperti Bahyum-meter: kedua tahun dimulai pada 1 Januari, 2019 adalah 1093 A.G., dan 29 Februari dihitung sebagai 28 Februari."
+ },
  "b37143e55e27": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. This website shows them only on the Interactive World Map, and says there that they are drafts.",
   "t": "Tata letak adalah draf sampai penulis menyetujuinya, dan setiap berkas menyebutkan yang mana. Gim-gimnya juga menampilkan draf. Situs web ini hanya menampilkannya di Peta Dunia Interaktif, dan di sana disebutkan bahwa itu draf."
@@ -1270,6 +1282,10 @@
  "c48391e3b144": {
   "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language, with its glossary of names",
   "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, satu folder per bahasa, dengan glosarium namanya"
+ },
+ "c48a72cef8c6": {
+  "en": "Beside the Gregorian calendar",
+  "t": "Di samping kalender Gregorian"
  },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",

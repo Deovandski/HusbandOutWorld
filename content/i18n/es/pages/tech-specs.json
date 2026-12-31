@@ -575,6 +575,10 @@
   "en": "on the page, and again in the size you save",
   "t": "en la página, y otra vez al tamaño que guardes"
  },
+ "5e519332d7e2": {
+  "en": "Under the Vraki date, the open sign shows today's date on Earth, in UTC. It's left out where the sign shows a map's day.",
+  "t": "Bajo la fecha Vraki, el cartel abierto muestra la fecha de hoy en la Tierra, en UTC. No aparece donde el cartel muestra el día de un mapa."
+ },
  "5ed710b09f71": {
   "en": "Only adventurers, people getting banned and Forway guards go to Hifuna. So a shared trip from Forway to Tastyleaf goes by Sanbi and the ocean, even though it takes longer.",
   "t": "A Hifuna solo van aventureros, gente a la que destierran y guardias de Forway. Por eso un viaje compartido de Forway a Tastyleaf va por Sanbi y el océano, aunque lleve más tiempo."
@@ -678,6 +682,10 @@
  "688e5e62d78f": {
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "La build se detiene si una regla nombra un camino o un lugar que el archivo del mapa no tiene."
+ },
+ "68982392a13f": {
+  "en": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's. Below them is a graph of the past 3 weeks, drawn in your browser from the same steps, and then the castle itself, in the World Lore's own words.",
+  "t": "Cada estado tiene su propia letra. Buen humor y Mal humor llevan las de Claude de Buen Humor y Claude de Mal Humor en Deovandski.com, e Inquieto, Temperamental y Furioso estrenan otras a juego. Cada fuente se descarga solo cuando su estado está en pantalla. Al pulsar el estado se abre <a href=\"/lore/bahyum-meter/\">la página del Bahyumómetro</a>, que dice qué significa cada uno y marca el de hoy. Debajo hay un gráfico de las últimas 3 semanas, dibujado en tu navegador a partir de los mismos pasos, y después el propio castillo, con las palabras del propio Lore del mundo."
  },
  "68ae74171b6e": {
   "en": "Vraki Atlas draws the view",
@@ -1143,6 +1151,10 @@
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
   "t": "Sinoi the Fisherman y la campaña Vraki West March toman sus números de viaje de /data/travel.json, así que una discrepancia se corrige primero en el lore y en Vraki Atlas, y luego se traslada. Los viajes que solo existen en el juego se quedan en el juego."
  },
+ "b310a2f90fbb": {
+  "en": "A section of its own above the calendar shows which Vraki day is which Gregorian day, and turns one into the other both ways. It counts as the Bahyum-meter does: both years start on January 1, 2019 is 1093 A.G., and February 29 counts as February 28.",
+  "t": "Una sección propia encima del calendario muestra qué día Vraki es qué día gregoriano, y convierte uno en otro en ambos sentidos. Cuenta igual que el Bahyumómetro: los dos años empiezan el 1 de enero, 2019 es 1093 A.G. y el 29 de febrero cuenta como 28 de febrero."
+ },
  "b37143e55e27": {
   "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. This website shows them only on the Interactive World Map, and says there that they are drafts.",
   "t": "Los planos son borradores hasta que el autor los aprueba, y cada archivo dice cuál de las dos cosas es. Los juegos también muestran borradores. Este sitio solo los muestra en el Mapa del mundo interactivo, y allí dice que son borradores."
@@ -1270,6 +1282,10 @@
  "c48391e3b144": {
   "en": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language, with its glossary of names",
   "t": "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, una carpeta por idioma, con su glosario de nombres"
+ },
+ "c48a72cef8c6": {
+  "en": "Beside the Gregorian calendar",
+  "t": "Junto al calendario gregoriano"
  },
  "c4fc66de0eec": {
   "en": "The Vraki Calendar",

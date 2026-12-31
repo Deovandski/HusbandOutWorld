@@ -43,6 +43,14 @@
   "en": "994 A.G. Paulin 1",
   "t": "⁦994 A.G.⁩ باولين 1"
  },
+ "10eb864b0b91": {
+  "en": "The months over each other",
+  "t": "الأشهر بعضها فوق بعض"
+ },
+ "110e7be17bf7": {
+  "en": "Day by day from the author's workbook, sheet “Gregorian Calendar Comparison”: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\" translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</a>",
+  "t": "يومًا بيوم من مصنّف المؤلف، ورقة «Gregorian Calendar Comparison»: <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Spreadsheets/World%20Calendar%20%26%20UOM.xlsx\" translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</a>"
+ },
  "14ac0bbb0db0": {
   "en": "1016 A.G. Adrian 13",
   "t": "⁦1016 A.G.⁩ أدريان 13"
@@ -54,6 +62,10 @@
  "16d6466a9a50": {
   "en": "1017 A.G. Asa 10",
   "t": "⁦1017 A.G.⁩ آسا 10"
+ },
+ "16fd7eb6d160": {
+  "en": "The Vraki day is in bold, and its Gregorian day is under it in blue. Press one to pick it.",
+  "t": "اليوم الفراكي بخط عريض، ويومه الميلادي تحته بالأزرق. اضغط على يوم لاختياره."
  },
  "18ac47cdb813": {
   "en": "1039 A.G. Paulin 83rd",
@@ -86,6 +98,10 @@
  "27c3027ad0b6": {
   "en": "1039 A.G. Paulin 66th",
   "t": "⁦1039 A.G.⁩ باولين 66"
+ },
+ "2a177256a408": {
+  "en": "Last day",
+  "t": "آخر يوم"
  },
  "2a4e5aa6655e": {
   "en": "<span class=\"year-calendar__dot\" data-kind=\"story\"></span>Story",
@@ -131,9 +147,17 @@
   "en": "Show the whole year",
   "t": "عرض السنة كاملة"
  },
+ "3ee7d44ac728": {
+  "en": "Vraki date",
+  "t": "تاريخ فراكي"
+ },
  "402368220e04": {
   "en": "1039 A.G. Paulin 17",
   "t": "⁦1039 A.G.⁩ باولين 17"
+ },
+ "416e026f8370": {
+  "en": "Both years start on the same day and are 365 days long, so every Vraki day has a Gregorian one. The years line up from 2019, the year the story was created, which is 1093 A.G.",
+  "t": "تبدأ السنتان في اليوم نفسه وطول كل منهما 365 يومًا، فلكل يوم فراكي يوم ميلادي يقابله. وتصطف السنوات انطلاقًا من 2019، السنة التي وُلدت فيها القصة، وهي ⁦1093 A.G.⁩."
  },
  "4201a2d53fc5": {
   "en": "1039 A.G. Moacir 2nd",
@@ -171,6 +195,10 @@
   "en": "1036 A.G. Adrian 54",
   "t": "⁦1036 A.G.⁩ أدريان 54"
  },
+ "4eb5f4c7d0ae": {
+  "en": "Every day of the year",
+  "t": "كل أيام السنة"
+ },
  "4f3e15bbfeae": {
   "en": "1019 A.G. Moacir 19",
   "t": "⁦1019 A.G.⁩ مواسير 19"
@@ -202,6 +230,10 @@
  "54ec4e77b9cb": {
   "en": "1039 A.G. Paulin 18th",
   "t": "⁦1039 A.G.⁩ باولين 18"
+ },
+ "56c352dbb11a": {
+  "en": "Which day is which",
+  "t": "أي يوم يوافق أي يوم"
  },
  "58f8fe822840": {
   "en": "1039 A.G. Paulin 68th",
@@ -247,6 +279,10 @@
   "en": "1039 A.G. Paulin 91st",
   "t": "⁦1039 A.G.⁩ باولين 91"
  },
+ "69a8e4c9b1ff": {
+  "en": "The line marks the date picked above.",
+  "t": "يحدد الخط التاريخ المختار أعلاه."
+ },
  "6ab299130934": {
   "en": "The Vraki Calendar is in Behind The Scenes: it shows the story's events and the author's full notes, with spoilers. <button class=\"linklike\" data-go-bts>Behind The Scenes</button>",
   "t": "تقويم فراكي موجود في خلف الكواليس: يعرض أحداث القصة وملاحظات المؤلف الكاملة، مع حرق للأحداث. <button class=\"linklike\" data-go-bts>خلف الكواليس</button>"
@@ -254,6 +290,10 @@
  "6b26aa3e796b": {
   "en": "Freeday",
   "t": "فريداي"
+ },
+ "6b4abb54058a": {
+  "en": "In a leap year, February 28 and 29 share this Vraki day.",
+  "t": "في السنة الكبيسة، يتقاسم 28 و29 فبراير هذا اليوم الفراكي."
  },
  "6d1c860cef1c": {
   "en": "Everything dated in this year",
@@ -371,6 +411,10 @@
   "en": "1039 A.G. Paulin 54th",
   "t": "⁦1039 A.G.⁩ باولين 54"
  },
+ "9820d9fe4c94": {
+  "en": "First day",
+  "t": "أول يوم"
+ },
  "9a82c40fdc82": {
   "en": "1039 A.G. Paulin 53rd",
   "t": "⁦1039 A.G.⁩ باولين 53"
@@ -446,6 +490,10 @@
  "b422594ea994": {
   "en": "1038 A.G. Asa 77",
   "t": "⁦1038 A.G.⁩ آسا 77"
+ },
+ "b5a78eadd2f0": {
+  "en": "Vraki and Gregorian calendars",
+  "t": "تقويم فراكي والتقويم الميلادي"
  },
  "b644a61e0c49": {
   "en": "965 A.G. Asa 12",
@@ -627,6 +675,10 @@
   "en": "1034 A.G. Adrian 34",
   "t": "⁦1034 A.G.⁩ أدريان 34"
  },
+ "f37a89cbd1a7": {
+  "en": "Era",
+  "t": "الحقبة"
+ },
  "f47d1e32472e": {
   "en": "<span class=\"year-calendar__dot\" data-kind=\"said\"></span>Said in the story",
   "t": "<span class=\"year-calendar__dot\" data-kind=\"said\"></span>ذُكر في القصة"
@@ -642,6 +694,10 @@
  "fb6f769fd183": {
   "en": "1039 A.G. Paulin 13",
   "t": "⁦1039 A.G.⁩ باولين 13"
+ },
+ "fc5bf0c8408a": {
+  "en": "Gregorian date",
+  "t": "التاريخ الميلادي"
  },
  "ff172dbb0304": {
   "en": "1039 A.G. Moacir 3rd",
