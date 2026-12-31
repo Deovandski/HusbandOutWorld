@@ -52,7 +52,6 @@
   border: 1px solid var(--bg, transparent); border-radius: 5px; background: color-mix(in srgb, var(--cx-m, transparent) 32%, transparent); font-weight: 700;
 }
 .calendar-match__row--earth > span { background: var(--cx-head); color: var(--cx-earth); font-weight: 400; font-size: .85em; }
-.calendar-match__row [data-cx-narrow] { display: none; }
 .calendar-match__mark { position: absolute; top: -4px; bottom: -4px; width: 3px; margin-inline-start: -1.5px; border-radius: 2px; background: var(--ink, currentColor); box-shadow: 0 0 0 1px var(--bg, transparent); }
 
 .content .calendar-match table { display: table; font-size: 1em; }
@@ -77,8 +76,6 @@
 
 @media (max-width: 640px) {
   .calendar-match__swap { display: none; }
-  .calendar-match__row [data-cx-short] { display: none; }
-  .calendar-match__row [data-cx-narrow] { display: inline; }
   .calendar-match__side--vraki, .calendar-match__side--earth { width: 100%; }
   .calendar-match__fields { flex-wrap: nowrap; gap: .35rem; }
   .calendar-match__fields label { flex: 0 1 auto; min-width: 0; }
