@@ -23,7 +23,7 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FOLDER = os.path.join(ROOT, 'content', 'shared-map')
-SITE = 'https://deovandski.github.io/vraki-atlas'
+SITE = 'https://atlas.husbandoutworld.com'
 FORMAT = 1                          # what site/js/world-map.js here can use; tell the Atlas project before it changes
 GROUPS = ('map', 'danger', 'travel', 'regions', 'banners', 'towns')   # of the groups of map/index.json: no seasons or animals
 LEFT_OUT = {'map/example.html'}
