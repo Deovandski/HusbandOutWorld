@@ -192,3 +192,7 @@ From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/World 
 ## Tribe #9 and the Half-Cruro Guest Hut (2026-12-26, Travel T18 and T20)
 
 From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Travel.md` (T18 and T20): the Guest Hut moves to the most prosperous "island" of Cruroland and is the Winga rest stop there, and the tribe on it, close to the Half-Cruro guild, maintains it. That this tribe is #9 is the AI's reading, noted for him to correct. The Great Cluster is a rest stop too. The same lines are in the raw notes, with their pointers.
+
+## Forway guards in the cities (2026-12-30, G1)
+
+From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Guards.md` (G1): cities use Forway guards. The same line is in the raw notes, with its pointer.

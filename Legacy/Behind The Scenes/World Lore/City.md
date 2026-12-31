@@ -659,6 +659,7 @@
 * **Crime/Law**  
   * The Forway law. If the person has the money to pay for the crime, they can walk away; if they don’t, they go to prison.  
   * **Forway Guards** trust their crossbows with their lives. Their shiny armor and respectable funding from Forway make them rather visible and somewhat slow, but they always travel in groups, so picking a fight with them is not advised. That is, unless you know how to exploit their superiority complex, which is a common trait amongst these guards. Just make them think they have the upper hand, then attack them with a surprise counterattack at the last second to make them bleed out. Some have successfully baited them into a trap as well, but that ain’t as easy when they have a Sorefaries or another companion watching their surroundings. Either way, once you start battling them, be wary of their revival capabilities if you don’t take away their hearty and expensive supply of black honey, often stored in their leg pockets.  
+    * Cities use Forway guards. (See World Lore Q&A › Guards, G1.)  
 * **Local Embassy Quests**  
   * Embassy Checker/Verifier
 
