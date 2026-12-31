@@ -312,9 +312,11 @@
     ["Sources", "The Story Chronology workbook, the Characters' birthdays, the docs named in <code translate=\"no\">\"calendar\"</code> in <code translate=\"no\">content/site.json</code>, and the novels"],
     ["The calendar", "The Gregorian Calendar Comparison sheet of the World Calendar spreadsheet"],
     ["Code", "<code translate=\"no\">tools/vraki_calendar.py</code>, <code translate=\"no\">site/js/year-calendar.js</code>, <code translate=\"no\">site/css/year-calendar.css</code>"],
+    ["Beside the Gregorian calendar", "<code translate=\"no\">tools/calendar_match.py</code>, <code translate=\"no\">site/js/calendar-match.js</code>, <code translate=\"no\">site/css/calendar-match.css</code>"],
     ["Where", "<a href=\"/lore/calendar/\">Vraki Calendar</a> (Behind The Scenes), and a tab of each volume's Story Chronology"]
    ]},
-   {"p": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with."}
+   {"p": "Nothing is typed into the calendar: the build gathers every date at each build. The months, their lengths and the weekdays come from the World Calendar spreadsheet, the same sheet the Bahyum-meter counts with."},
+   {"p": "A section of its own above the calendar shows which Vraki day is which Gregorian day, and turns one into the other both ways. It counts as the Bahyum-meter does: both years start on January 1, 2019 is 1093 A.G., and February 29 counts as February 28."}
   ]},
   {"id": "badge-maker", "title": "The Badge Maker", "body": [
    {"chart": {"title": "From a name to a file", "steps": [

@@ -36,7 +36,9 @@ translations reach it); without JavaScript both lists are shown in full, in date
 import datetime, html, os, re
 from collections import Counter
 
+import calendar_match
 import chronology
+import fast_tab
 
 WORDS = {
     'prev': 'Previous year', 'next': 'Next year', 'jump': 'Jump to a year with something written on it',
@@ -445,18 +447,28 @@ def build(b, m):
     book = os.path.join(m.ROOT, cfg['workbook'])
     p.sources = [m.rel(book), m.rel(b.chronology()['path'])] + [m.rel(d) for d in docs(m, cfg)]
     lede = cfg.get('lede', '')
+    match = cfg.get('match')   # the FastTab with the Gregorian calendar beside it, its years lined up as the Bahyum-meter's
+    beside = match_md = ''
+    if match:
+        body = (f'<p>{esc(match["lede"])}</p>'
+                + calendar_match.calendar_match_html(f'{match["id"]}-match', months, weekdays, rest, epoch=tuple(m.CFG['castle_mood']['epoch']))
+                + f'<p class="src">{esc(match["source"])} <a href="{m.gh_link(book)}" translate="no">{esc(m.rel(book))}</a></p>')
+        beside = fast_tab.fast_tab_html(match['title'], body, id=match['id'], summary=match['summary'])
+        match_md = f'## {match["title"]}\n\n{match["lede"]}\n\n{calendar_match.markdown(months)}\n\n'
     p.html = (f'<p class="lede">{esc(lede)}</p>'
               f'<p class="layer public-only notice">{esc(cfg.get("public_note", ""))} <button class="linklike" data-go-bts>Behind The Scenes</button></p>'
-              f'<div class="layer bts"><p class="bts-label">Behind the Scenes</p><p class="muted">{esc(cfg.get("hint", ""))}</p>{grid}'
+              f'<div class="layer bts"><p class="bts-label">Behind the Scenes</p><p class="muted">{esc(cfg.get("hint", ""))}</p>{beside}{grid}'
               f'<p class="src">Gathered by the build from the author\'s workbooks and notes, in his own words: '
               f'<a href="{m.gh_link(b.chronology()["path"])}" translate="no">{esc(m.rel(b.chronology()["path"]))}</a>, '
               f'<a href="{m.gh_link(book)}" translate="no">{esc(m.rel(book))}</a> and the World Lore docs listed below.</p></div>')
     p.desc = cfg.get('desc', lede)
     p.md_public = f'# {p.title}\n\n{lede}\n\n{cfg.get("public_note", "")}\n'
-    p.md_bts = markdown(items, years, kinds)
+    p.md_bts = match_md + markdown(items, years, kinds)
     p.search.append({'t': p.title, 'u': url, 's': 'World Lore', 'x': p.desc, 'b': False})
-    p.extra_css = ['/css/year-calendar.css']
-    p.extra_js = ['/js/year-calendar.js']
+    if match:
+        p.search.append({'t': match['title'], 'u': f'{url}#{match["id"]}', 's': 'World Lore', 'xb': match['lede'], 'b': True})
+    p.extra_css = ['/css/year-calendar.css'] + (['/css/fast-tab.css', '/css/calendar-match.css'] if match else [])
+    p.extra_js = ['/js/year-calendar.js'] + (['/js/fast-tab.js', '/js/calendar-match.js'] if match else [])
     b.add(p)
     b.vraki_calendar = {'url': url, 'items': len(items), 'years': len(years)}
     # linked from Time, Calendar & Units (the author's answer, #204)

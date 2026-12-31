@@ -5,7 +5,8 @@
      <FastTab title="Minari" id="minari" bit={2}>…</FastTab>
 
    id: /page/#id opens it. summary: the text on the right while it's closed (a game changes it with a "fasttab:summary"
-   event). bit: its permanent number in a share code (data-fasttabs-share on a container); never change or reuse one. */
+   event). bit: its permanent number in a share code (data-fasttabs-share on a container); never change or reuse one.
+   Pages whose HTML is made in Python write the same markup with tools/fast_tab.py: change both. */
 interface Props { title: string; id?: string; summary?: string; bit?: number }
 const { title, id, summary = "", bit } = Astro.props;
 ---
