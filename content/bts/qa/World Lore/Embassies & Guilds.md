@@ -110,3 +110,5 @@ From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi 
 **By Tofame, and the castle's mood (2026-12-26, Travel T19):** from the author's words saved in `Travel.md` (T19): the direct way from the Forway road over the lake to Tolerideme and Waterfall, and the way that only carries the castle's mood from Bahyum's village to Tolerideme. Bahyum's entry in Villages.md says so too.
 
 **Flying at night, and the pouch (2026-12-26, Travel T22):** from the author's words saved in `Travel.md` (T22): what the rest stops are for, and that one Winga carries several letters in its pouch. The pouch is on its back, as in the illustration and Vol 3 (his answer to Q25).
+
+**Hiding from a letter (2026-12-31, Travel Q26):** from the author's words saved in `Travel.md` (Q26): a letter has to be received by the person it is for, and Forway officials can be paid to deliver it, with the sender notified.
