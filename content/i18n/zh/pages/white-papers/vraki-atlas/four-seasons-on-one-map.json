@@ -1,6 +1,154 @@
 {
+ "01a8a120ba86": {
+  "en": "Three ways to do it",
+  "t": "三种做法"
+ },
+ "0467af7a42aa": {
+  "en": "So the sand gets paler and cooler in winter, the scrub and the oases go brown, and after a rare night of snow there is a thin veil that is gone by noon.",
+  "t": "所以冬天沙子变得更淡、更冷，灌木丛和绿洲变成褐色，在难得下雪的夜晚之后，会有一层薄纱，到中午就没了。"
+ },
+ "05bcfa585eda": {
+  "en": "That's close to what happens on Earth. In January 2018 snow fell on the Sahara. It covered the dry mountaintops and the crests of the tall dunes, and <a href=\"https://science.nasa.gov/earth/earth-observatory/a-dusting-of-white-in-the-sahara-91556\" rel=\"noopener\">much of it melted within a day</a>. In the Tarim Basin in China, pictures from space show <a href=\"https://science.nasa.gov/earth/earth-observatory/winter-and-summer-in-the-tarim-basin-51678/\" rel=\"noopener\">the river valleys dry and brown in January, and green in August</a>.",
+  "t": "这和地球上的情况很接近。2018 年 1 月，撒哈拉下了雪。雪盖住了干燥的山顶和高大沙丘的脊，<a href=\"https://science.nasa.gov/earth/earth-observatory/a-dusting-of-white-in-the-sahara-91556\" rel=\"noopener\">其中很多一天之内就化了</a>。在中国的塔里木盆地，太空拍的照片显示<a href=\"https://science.nasa.gov/earth/earth-observatory/winter-and-summer-in-the-tarim-basin-51678/\" rel=\"noopener\">河谷在一月干枯发褐，在八月是绿的</a>。"
+ },
+ "06e555114fd4": {
+  "en": "At first the plan was that new illustrations would take the place of the generated seasons. After seeing the map turn, Deovandski didn't think that they were needed. The door stays open: a painted season would slip into the same place, and the turns, the snow and the towns would follow it by themselves.",
+  "t": "最初的计划是让新的插画取代生成的季节。看到地图变化之后，Deovandski 觉得并不需要。这扇门仍然开着：画出来的季节可以放进同一个位置，过渡、雪和城镇会自己跟上。"
+ },
+ "08fd3fbfdbb3": {
+  "en": "Spring came out too bright, with flowers everywhere and green paint on the cliffs. Deovandski turned it around: spring isn't a season with its own colours, it's the way back. Leaves turn orange and fall, and \"those trees in the spring will start to grow leaves, but not be at full blown yet, and only be there in the summer\". The ground lies \"between winter and summer\", and cliffs and mountains stay stone.",
+  "t": "春天起初太鲜艳了，到处是花，悬崖上还有绿色颜料。Deovandski 把它反过来：春天不是一个有自己颜色的季节，而是回来的路。叶子变橙，落下，然后“那些树在春天会开始长叶子，但还没有完全长开，到夏天才会都在”。地面介于“冬天和夏天之间”，悬崖和山脉还是石头。"
+ },
+ "0e0cae0e3667": {
+  "en": "The towns",
+  "t": "城镇"
+ },
+ "109cceed5a00": {
+  "en": "Sanbi, Tolerideme, Hifuna and Endlessfog in spring, summer, fall, winter and snow",
+  "t": "春、夏、秋、冬和雪天的桑比、托勒里德梅、希富纳和恩德莱斯福格"
+ },
+ "138e9da3ffe2": {
+  "en": "The pictures, the days and the steps are copied to HusbandOutWorld, which publishes them for every game and website of the project. The steps are there for Godot and for the web, with 180 worked examples to test any other version against. Snow is the one thing that each game brings itself, from its own weather, until the weather of chapter 11 is official.",
+  "t": "图片、日期和步骤都会复制到 HusbandOutWorld，由它发布给这个项目的每个游戏和网站。步骤有给 Godot 的，也有给网页的，还有 180 个算好的例子，可以拿来检验其他任何版本。雪是每个游戏自己带来的唯一一样东西，来自它自己的天气，直到第 11 章的天气成为正式内容。"
+ },
+ "17285ec33101": {
+  "en": "<strong>One filter over everything.</strong> Turn the greens towards orange and the picture looks like fall. It also turns the sea, the cliffs and the roofs, and it can't make snow or a bare tree.",
+  "t": "<strong>一层滤镜盖住一切。</strong>把绿色往橙色转，图片看上去就像秋天。可是海、悬崖和屋顶也会跟着转，而且它变不出雪，也变不出光秃秃的树。"
+ },
+ "1c5ddbc5dfa9": {
+  "en": "Where it's always warm",
+  "t": "总是温暖的地方"
+ },
+ "1e4b9e6e1bd5": {
+  "en": "A desert isn't hot all year. The weather of chapter 11 says how it goes here: on a winter day it is about 23 °C at noon and 6 °C at midnight, with some fifteen nights of frost and a day or two of snow in a year.",
+  "t": "沙漠并不是一年到头都热。第 11 章的天气说明了这里是怎样的：冬天的一天，正午大约 23 °C，午夜 6 °C，一年里大约有十五个霜夜，还有一两天下雪。"
+ },
+ "28d7beeecd6f": {
+  "en": "The towns on the map are pixel art, drawn in summer, and more than half of each picture is grass and trees. On a winter map they were bright green squares. Drawing each of them four more times would work, until somebody paints a season anew and none of them fit any longer.",
+  "t": "地图上的城镇是像素画，画的是夏天，而且每张图一半以上是草和树。在冬天的地图上，它们是一块块鲜绿的方块。把每一张再画四遍也行得通，直到有人重画某个季节，它们就全都对不上了。"
+ },
+ "35f9f60cd410": {
+  "en": "It also answers the question that Deovandski asked: should the seasons wait until the map and the towns match? They don't have to. The seasons come from the same street plan, so a street that is moved today is moved in all of them.",
+  "t": "这也回答了 Deovandski 的问题：季节该不该等到地图和城镇对得上再说？不必等。各个季节都来自同一张街道平面图，所以今天挪动一条街，在所有季节里它都跟着挪动。"
+ },
+ "3bd5458741b8": {
+  "en": "Endlessfog has Singapore's weather (chapter 11), so it has no winter and no snow. But trees lose their leaves in Singapore too. The sea almond there <a href=\"https://nparks.gov.sg/nparksbuzz/apr-issue-2022/main-feature/colouring-our-shores-and-streets\" rel=\"noopener\">turns a striking red before its leaves fall</a>, twice a year, with no cold to tell it when. So on Endlessfog a tree here and there turns and gets thin, and the island as a whole stays green.",
+  "t": "恩德莱斯福格有新加坡的天气（第 11 章），所以没有冬天，也没有雪。但在新加坡，树也会落叶。那里的榄仁树<a href=\"https://nparks.gov.sg/nparksbuzz/apr-issue-2022/main-feature/colouring-our-shores-and-streets\" rel=\"noopener\">在叶子落下之前会变成醒目的红色</a>，一年两次，没有寒冷来告诉它什么时候该变。所以在恩德莱斯福格，这里那里会有一棵树变色、变稀，而整座岛仍然是绿的。"
+ },
+ "3cb3b6649143": {
+  "en": "Deovandski remembered that the trees were a brush, not single trees. They are: all the large pines were stamped with three brushes on one layer. Finding the three stamps in the paint again gave back 1,019 single trees, and each of them can now turn on its own day.",
+  "t": "Deovandski 记得那些树是笔刷，不是一棵棵单独画的树。确实如此：所有大松树都是用三种笔刷盖在同一个图层上的。在颜料里重新找出这三个印章，就找回了 1,019 棵单独的树，现在每一棵都可以在自己的日子变色。"
+ },
+ "4211927b121b": {
+  "en": "Four finished pictures would have been the shortest way: export the map once per season and swap them. But a swap is a jump. Leaves don't change on one evening everywhere, and there are many days on which a map should be neither summer nor fall.",
+  "t": "四张完成的图片本来是最短的路：每个季节导出一次地图，然后换来换去。但换图是一跳。叶子不会在某个晚上到处一起变，而且有很多日子，地图既不该是夏天也不该是秋天。"
+ },
+ "49f8503e9974": {
+  "en": "One map on every website →",
+  "t": "每个网站共用一张地图 →"
+ },
+ "595a25d9d7b9": {
+  "en": "A winter day in the lowlands is about 10 °C. A map that's white from the first day of winter to the last would be wrong. So winter is brown and bare, and snow is weather: it lies where it snowed in the last days and it was too cold to melt. The mountains are white for long stretches, also in spring and fall, and the forests only in a cold spell. Deovandski agreed: \"for this continent it doesn't make sense to be completely snowy\".",
+  "t": "低地的冬日大约 10 °C。从冬天第一天到最后一天都是白色的地图是不对的。所以冬天是褐色而光秃的，雪则是天气：最近几天下过雪、又冷得化不掉的地方才有雪。山上长时间都是白的，春天和秋天也是，森林只有在寒潮时才白。Deovandski 同意：“对这片大陆来说，完全被雪覆盖说不通”。"
+ },
+ "5d8b7bcf8bed": {
+  "en": "The large pines keep their green in fall, as pines do, and the leafy trees between them turn. Deovandski liked that it \"does add a good variety\".",
+  "t": "大松树在秋天保持绿色，松树就是这样，它们之间的阔叶树则会变色。Deovandski 喜欢它“确实增加了不错的变化”。"
+ },
+ "5ee5457dc058": {
+  "en": "So the build measures the map instead: what became of the greens around this spot? Each town's own greens then go to the same colour. Streets and roofs stay as they were.",
+  "t": "所以构建改为去测量地图：这个位置周围的绿色变成了什么？每座城镇自己的绿色就跟着变成同样的颜色。街道和屋顶保持原样。"
+ },
+ "658e66c03299": {
+  "en": "Deovandski asked for \"a filter or something that we could use on the world map itself to help shift the colors and be able to deal with the seasons\", and if that didn't look good, for a map of each season (2026-12-26). In the end the map should \"have the four seasons of world map and be able to transition between them\".",
+  "t": "Deovandski 要求“一个滤镜或者别的什么，能用在世界地图本身上，帮忙改变颜色，应付得了季节”，如果那样不好看，就给每个季节一张地图（2026-12-26）。最终地图应该“有世界地图的四个季节，并且能在它们之间过渡”。"
+ },
+ "70bb3c3e16be": {
+  "en": "Four seasons on one map · #HusbandOutWorld",
+  "t": "一张地图上的四季 · #HusbandOutWorld"
+ },
+ "76e4fb260789": {
+  "en": "<strong>Who made what:</strong> the original world map was drawn by Mitsukiven and Feiourm. On top of it, AI only changed the map's own layers, to add the seasons and above all the transition between them. No image model was used.",
+  "t": "<strong>谁做了什么：</strong>原来的世界地图由 Mitsukiven 和 Feiourm 绘制。在它之上，AI 只改动了地图自己的图层，加上了四季，尤其是四季之间的过渡。没有使用图像模型。"
+ },
+ "79530e298035": {
+  "en": "<strong>A filter that knows what it's looking at.</strong> With a second picture that says \"tree, grass, water, stone\", only the plants change. That looks right for the colours. But a leaf that falls has to show what was behind it, and a flat picture has nothing behind it.",
+  "t": "<strong>一层知道自己在看什么的滤镜。</strong>再加一张写着“树、草、水、石头”的图片，就只有植物会变。颜色上看起来是对的。可是落下的叶子必须露出它后面的东西，而一张平面的图片后面什么也没有。"
+ },
+ "8095e7cdb06a": {
+  "en": "Winter in the desert",
+  "t": "沙漠里的冬天"
+ },
+ "85d4afd6667f": {
+  "en": "Deovandski's reason for doing it from the layers was to prepare the map for transitions in code and let it have many states, which is easier than putting out a finished picture for each. So what is kept is small: three seasons, one snowy day, and one picture that isn't meant to be looked at, with a number for every tree. Out of those five come every day of the year, any amount of snow anywhere, and a turn that can be as fast or as slow as a game needs.",
+  "t": "Deovandski 从图层入手的理由，是让地图为代码里的过渡做好准备，让它能有许多状态，这比为每一种都做一张成品图片要容易。所以保存下来的东西很小：三个季节，一个下雪天，还有一张不是给人看的图片，里面每棵树都有一个编号。从这五样里可以得出一年中的每一天、任何地方任意多的雪，以及游戏需要多快就多快、需要多慢就多慢的转变。"
+ },
+ "8e663c9f9a91": {
+  "en": "Why not just four pictures",
+  "t": "为什么不干脆用四张图"
+ },
+ "9805424435d3": {
+  "en": "The towns are drawn by a program from their street plans (chapter 4), and that made a better way possible. The program now paints five pictures at once: every dot that it sets in the summer picture is also set in spring, fall, winter and snow, in that season's colour. A tree is drawn a second time where it has to be bare. Nothing moves, so the places, the doors and the ways on foot are the same all year, and the summer picture is the same as before, dot for dot. A whole year takes about a second, not five times as long as one picture.",
+  "t": "城镇是由一个程序照着街道平面图画出来的（第 4 章），这就有了更好的办法。现在程序一次画五张图：它在夏天的图里放下的每个点，也会以各个季节的颜色放进春天、秋天、冬天和雪天的图里。该光秃的地方，树会再画一遍。没有东西会移动，所以地点、门和步行路线一年到头都一样，夏天的图也和以前一样，一个点都不差。整整一年大约只要一秒，而不是一张图的五倍时间。"
+ },
+ "9ef8aa401d63": {
+  "en": "<strong>The painting's own layers.</strong> The map by Mitsukiven and Feiourm was painted in layers, and the ground goes on under every forest. So a tree can really lose its leaves.",
+  "t": "<strong>画作自己的图层。</strong>Mitsukiven 和 Feiourm 的地图是分层画的，每片森林下面地面都还在延续。所以一棵树真的可以掉光叶子。"
+ },
+ "c565158ada8d": {
+  "en": "The middle of the world map in spring, summer, fall and winter",
+  "t": "世界地图的中部，春、夏、秋、冬"
+ },
+ "c6cc695cf1ef": {
+  "en": "The seasons differ by place, as on the map around them. Sanbi's trees turn orange and fall. The redtrees of the Wood People go deep red and then fade. The desert only gets a veil of snow, and Endlessfog gets none. The pink fields of Domar Carbey around Tolerideme are green in spring and stubble in winter. That last one is a proposal, because the lore doesn't say when they are harvested.",
+  "t": "季节因地而异，就像它们周围的地图一样。桑比的树变橙、落叶。伍德皮普尔的红树变成深红，然后褪色。沙漠只有一层雪的薄纱，恩德莱斯福格一点雪也没有。托勒里德梅周围多马尔卡贝的粉色田野，春天是绿的，冬天是残茬。最后这一条是提议，因为世界观没有说它什么时候收割。"
+ },
+ "d0d0d4159da9": {
+  "en": "All three were built and put side by side on the real map.",
+  "t": "三种都做了出来，并排放在真正的地图上。"
+ },
+ "dd8f06fc3597": {
+  "en": "What the games get",
+  "t": "游戏能拿到什么"
+ },
  "e0981e1850da": {
   "en": "← Day and night",
   "t": "← 昼与夜"
+ },
+ "e53d1736c44d": {
+  "en": "That was good from far away. From close by, a town in winter had grey-green trees in full leaf, and no snow on its roofs.",
+  "t": "从远处看这很好。从近处看，冬天的城镇有长满叶子的灰绿色树木，屋顶上却没有雪。"
+ },
+ "eeecf4c4c4a2": {
+  "en": "This needs no memory, as with everything else on the map. The Atlas looks at the last five days of weather and adds up what fell and what melted.",
+  "t": "这不需要记忆，和地图上其他东西一样。Atlas 看最近五天的天气，把下的和化的加起来算。"
+ },
+ "ef2e87670d9b": {
+  "en": "Snow isn't a season",
+  "t": "雪不是季节"
+ },
+ "ef60a6dba411": {
+  "en": "For now only the Atlas shows these. The final pictures of the towns will be painted by the illustrators in summer, and their other seasons can come from that painting as the map's did. That only works if a town is painted in layers, with the ground whole under the trees: a flat picture has nothing to show behind a leaf that fell.",
+  "t": "目前只有 Atlas 显示这些。城镇的最终图片会由插画师画成夏天的样子，其他季节可以从那幅画里得出，就像地图那样。只有当城镇是分层画的、树下的地面完整时，这才行得通：平面的图片在落下的叶子后面没有东西可以露出来。"
  }
 }

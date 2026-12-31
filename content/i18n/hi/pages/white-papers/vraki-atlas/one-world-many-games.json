@@ -27,6 +27,10 @@
   "en": "One world, many games · #HusbandOutWorld",
   "t": "एक दुनिया, कई गेम · #HusbandOutWorld"
  },
+ "28ac611ac5c0": {
+  "en": "That way the HusbandOutWorld repo has the legacy, the novels, the text, while the atlas holds all the \"database\" like items.",
+  "t": "इस तरह HusbandOutWorld रिपो में पुरानी मूल सामग्री, उपन्यास, पाठ रहेगा, और “डेटाबेस” जैसी सारी चीज़ें atlas के पास होंगी।"
+ },
  "2a5ee69df556": {
   "en": "Claude suggested it. It waits",
   "t": "Claude ने सुझाया। वह इंतज़ार में है"
@@ -46,6 +50,10 @@
  "46bd8e0a88e2": {
   "en": "A town that is redrawn on Monday is in the games without anybody typing anything twice.",
   "t": "जो क़स्बा सोमवार को दोबारा बनाया गया, वह गेमों में पहुँच जाता है, बिना किसी के कुछ भी दो बार टाइप किए।"
+ },
+ "4997925f93f2": {
+  "en": "HusbandOutWorld looks for new work in the Atlas once a day, and keeps one pull request open with whatever it finds.",
+  "t": "HusbandOutWorld दिन में एक बार Atlas में नया काम ढूँढता है, और जो भी मिले उसके साथ एक पुल रिक्वेस्ट खुली रखता है।"
  },
  "4b7860512bcc": {
   "en": "Deovandski asked for a tool that \"lets me interact with the word map, place points, change things, etc., and then generate a JSON file that I'll drop for you to make it official\" (2026-12-24). That was the map editor. Within two days it had also become the answer to a bigger question: what must be the same everywhere, and what may each game decide?",
@@ -71,6 +79,10 @@
   "en": "The novels and the World Lore",
   "t": "उपन्यास और संसार"
  },
+ "5c02cf832a90": {
+  "en": "On 2026-12-27 Deovandski drew a simpler line:",
+  "t": "2026-12-27 को Deovandski ने एक सीधी रेखा खींची:"
+ },
  "5fc6810dd81c": {
   "en": "The novels came first, then the World Lore, then the map. After that came Sinoi the Fisherman, a Dungeons &amp; Dragons campaign and The Lenders of Vraki. Each of them needs to know where a village is, how long a road takes and who lives at the end of it. When each one works that out alone, they drift apart: a town moves in one and stays put in another.",
   "t": "पहले उपन्यास आए, फिर संसार, फिर नक़्शा। उसके बाद आए Sinoi the Fisherman, एक Dungeons &amp; Dragons कैंपेन और The Lenders of Vraki। उनमें से हर एक को जानना होता है कि गाँव कहाँ है, सड़क में कितना समय लगता है और उसके छोर पर कौन रहता है। जब हर कोई यह अकेले निकालता है, तो वे दूर होते जाते हैं: एक में क़स्बा खिसक जाता है और दूसरे में वहीं रहता है।"
@@ -87,13 +99,33 @@
   "en": "What is true in the story. Always wins",
   "t": "कहानी में जो सच है। हमेशा यही जीतता है"
  },
+ "6cbdbff5dad5": {
+  "en": "Most of it isn't. A page of the World Lore is sentences, with the reason for a price beside the price and a link to the question that settled it. The website shows those pages, searches them and translates them into 14 languages. Moving them would take the text away from the text.",
+  "t": "ज़्यादातर नहीं हैं। संसार का पन्ना वाक्यों से बना है, जहाँ क़ीमत के बग़ल में उसकी वजह है और उस सवाल का लिंक जिसने उसे तय किया। वेबसाइट उन पन्नों को दिखाती है, उनमें खोजती है और 14 भाषाओं में उनका अनुवाद करती है। उन्हें ले जाना पाठ से पाठ को ही निकाल लेना होता।"
+ },
+ "6e3ca4188a12": {
+  "en": "decided, 2026-12-24 to 2026-12-27",
+  "t": "तय, 2026-12-24 से 2026-12-27 तक"
+ },
+ "6fd901ef96ec": {
+  "en": "Why the map moved",
+  "t": "मानचित्र का घर क्यों बदला"
+ },
  "791236e2aa2a": {
   "en": "What it keeps",
   "t": "वह क्या रखता है"
  },
+ "803fd151bc12": {
+  "en": "The text: the novels, the World Lore, and every question that Deovandski answered",
+  "t": "पाठ: उपन्यास, संसार, और हर वह सवाल जिसका जवाब Deovandski ने दिया"
+ },
  "83ea5de96cb8": {
   "en": "Deovandski moves something in the editor and saves a file. The file holds only the changes, and says which version of the map they were made on, so it still fits when the map has moved on since.",
   "t": "Deovandski संपादक में कुछ हटाते-बदलते हैं और एक फ़ाइल सहेजते हैं। फ़ाइल में सिर्फ़ बदलाव होते हैं, और वह बताती है कि वे नक़्शे के किस संस्करण पर किए गए, इसलिए नक़्शा तब से आगे बढ़ चुका हो तो भी वह सही बैठती है।"
+ },
+ "88ed877a4fd7": {
+  "en": "The change goes into the Atlas as a pull request. Deovandski reads it and merges it.",
+  "t": "बदलाव पुल रिक्वेस्ट के रूप में Atlas में जाता है। Deovandski के पढ़ने के बाद उसे मर्ज किया जाता है।"
  },
  "89867c0e444e": {
   "en": "The lore already says it. The line names the source",
@@ -102,6 +134,10 @@
  "8d13901ee844": {
   "en": "The town layouts use two more exact words for what comes from a drawing: <em>drawn</em> is on Deovandski's own maps, and <em>stated</em> is in the lore's text.",
   "t": "क़स्बों के लेआउट चित्र से आई चीज़ों के लिए दो और सटीक शब्द इस्तेमाल करते हैं: <em>बनाया</em> यानी Deovandski के अपने नक़्शों पर है, और <em>बताया हुआ</em> यानी कहानी के पाठ में है।"
+ },
+ "8ef25243a72a": {
+  "en": "The move has one cost. Some numbers are written in the lore too, such as what a seat on a wagon costs. Such a number now has to change in two repositories, once as a number and once in a sentence. The lore still wins, and the daily copy reminds whoever merges it to look at the sentence.",
+  "t": "इस बदलाव की एक क़ीमत है। कुछ अंक लोर में भी लिखे हैं, जैसे गाड़ी की एक सीट कितने की है। ऐसे अंक को अब दो रिपॉज़िटरी में बदलना पड़ता है, एक बार अंक के रूप में और एक बार वाक्य में। जीत अब भी लोर की होती है, और रोज़ की कॉपी उसे मर्ज करने वाले को याद दिलाती है कि वाक्य देख ले।"
  },
  "91db15ff8969": {
   "en": "A program reads the file and says what it would change, and where two changes clash. Nothing is written yet.",
@@ -118,6 +154,10 @@
  "b01e66972ead": {
   "en": "Small rules that turned out to matter",
   "t": "छोटे नियम जो अहम निकले"
+ },
+ "bbec95bc4ac6": {
+  "en": "But some numbers stood only in a sentence, and each game had typed its own copy. There were two such lists: the calendar, and the 38 creatures with a size and a price for whoever catches them. Both are files in the Atlas now, and the sentences stay where they were. What each ball is worth was already among the travel rules.",
+  "t": "पर कुछ अंक सिर्फ़ वाक्य में थे, और हर खेल ने अपनी नक़ल टाइप कर रखी थी। ऐसी दो सूचियाँ थीं: कैलेंडर, और वे 38 जीव जिनका आकार है और पकड़ने वाले के लिए दाम। दोनों अब Atlas की फ़ाइलें हैं, और वाक्य जहाँ थे वहीं हैं। हर गेंद कितने की है, यह पहले से सफ़र के नियमों में था।"
  },
  "bc481c9618d0": {
   "en": "Much of the work is filling gaps. The World Lore may say that a town has a market and not where it stands. A program can suggest a spot, but a suggestion must never pass for lore. So every line of every list says whose word it is:",
@@ -151,13 +191,37 @@
   "en": "The games take it from there the next time they are built.",
   "t": "गेम अगली बार बनते समय उसे वहाँ से ले लेते हैं।"
  },
+ "ec3b1c84b609": {
+  "en": "The same day Deovandski asked about the World Lore's own pages, such as the one on the economy: “For the data that is on me files like economy.md, check into us also moving that over to the atlas... If makes sense.” So every page was read for things that are really data.",
+  "t": "उसी दिन Deovandski ने संसार के पन्नों के बारे में ही पूछा, जैसे अर्थव्यवस्था वाला पन्ना: “economy.md जैसी md फ़ाइलों में जो डेटा है, देखो कि क्या उसे भी atlas में ले जाना है... अगर ठीक लगे।” तो हर पन्ना उन चीज़ों के लिए पढ़ा गया जो असल में डेटा हैं।"
+ },
+ "ed64d2fa8c8c": {
+  "en": "The numbers inside the sentences",
+  "t": "वाक्यों के अंदर के अंक"
+ },
+ "ee17d39d6163": {
+  "en": "What makes a thing data is whether it can be checked without reading a sentence. The spot of a village, the border of a forest and the price of a seat can. Who is whose sister can't: that list quotes the line of the novel that says so, and a program compares the two. So the map, the zones, the waters, the homes of the animals, the travel rules and the paths moved, and the lists that quote the books stayed with the books.",
+  "t": "कोई चीज़ डेटा है या नहीं, यह इससे तय होता है कि उसे वाक्य पढ़े बिना जाँचा जा सकता है या नहीं। गाँव का बिंदु, जंगल की सीमा और सीट की क़ीमत जाँची जा सकती है। कौन किसकी बहन है, यह नहीं: वह सूची उपन्यास की वही पंक्ति उद्धृत करती है जो यह कहती है, और एक प्रोग्राम दोनों को मिलाता है। इसलिए मानचित्र, ज़ोन, पानी, जानवरों के घर, सफ़र के नियम और रास्ते चले गए, और किताबों को उद्धृत करने वाली सूचियाँ किताबों के साथ रहीं।"
+ },
+ "ef91c5a54d38": {
+  "en": "For the first days the official map lived in HusbandOutWorld, beside the novels, because it had been there before the Atlas. So a village that was moved in the Atlas had to be carried to the other repository, and was copied back at the next build. The home of a fact was not the place where it was changed.",
+  "t": "शुरुआती दिनों में आधिकारिक मानचित्र HusbandOutWorld में रहता था, उपन्यासों के बग़ल में, क्योंकि वह Atlas से पहले से वहाँ था। इसलिए Atlas में खिसकाए गए गाँव को दूसरे रिपॉज़िटरी तक ले जाना पड़ता था, और अगले बिल्ड पर वह वापस कॉपी होता था। तथ्य का घर वह जगह नहीं थी जहाँ उसे बदला जाता था।"
+ },
  "f0c18662c469": {
   "en": "<strong>Skip what you don't know.</strong> A game that meets a new kind of thing leaves it out instead of stopping. That way the Atlas can grow before every game has caught up.",
   "t": "<strong>जो नहीं जानते, उसे छोड़ दो।</strong> जिस गेम को नई तरह की चीज़ मिले, वह रुकने के बजाय उसे छोड़ देता है। इस तरह Atlas तब भी बढ़ सकता है जब हर गेम अभी बराबरी पर न आया हो।"
  },
+ "f34c62e03952": {
+  "en": "The data: the official map, the zones and the travel rules, and what is being worked out, such as town layouts, faction history, people, trade and fact sheets. Also the tools to look at them",
+  "t": "डेटा: आधिकारिक मानचित्र, ज़ोन और सफ़र के नियम, और वह जो अभी सुलझाया जा रहा है, जैसे क़स्बों के लेआउट, गुटों का इतिहास, लोग, व्यापार और तथ्य-पत्र। उन्हें देखने के औज़ार भी"
+ },
  "f6d9b4df6e5c": {
   "en": "Why an Atlas",
   "t": "Atlas क्यों"
+ },
+ "f7e5c7aced87": {
+  "en": "A number in two places can drift, so a program reads the sentences too. It finds \"A fisherman is paid 10 to 25 Pearls for one\" under the Sanbi, and compares it with the Atlas. When they differ it says so on the pull request and changes nothing, because only Deovandski knows which one is right. On its first day it compared the two calendars, the 38 creatures and 19 sentences about money and travel, and found no difference.",
+  "t": "दो जगह रखा अंक अलग-अलग हो सकता है, इसलिए एक प्रोग्राम वाक्य भी पढ़ता है। वह सनबी मछली की प्रविष्टि में “मछुआरे को एक के लिए 10 से 25 पर्ल मिलते हैं” ढूँढता है, और उसे Atlas से मिलाता है। दोनों में फ़र्क़ हो तो वह पुल रिक्वेस्ट पर बता देता है और कुछ नहीं बदलता, क्योंकि कौन-सा सही है यह सिर्फ़ Deovandski को पता है। पहले दिन उसने दोनों कैलेंडर, 38 जीव, और पैसे और सफ़र के 19 वाक्य मिलाए, और कोई फ़र्क़ नहीं मिला।"
  },
  "f82a7b0f5eb9": {
   "en": "How a change travels",

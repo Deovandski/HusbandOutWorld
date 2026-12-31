@@ -1,6 +1,154 @@
 {
+ "01a8a120ba86": {
+  "en": "Three ways to do it",
+  "t": "Trois façons de faire"
+ },
+ "0467af7a42aa": {
+  "en": "So the sand gets paler and cooler in winter, the scrub and the oases go brown, and after a rare night of snow there is a thin veil that is gone by noon.",
+  "t": "En hiver, le sable devient donc plus pâle et plus froid, les broussailles et les oasis brunissent, et après une rare nuit de neige il y a un voile mince qui a disparu à midi."
+ },
+ "05bcfa585eda": {
+  "en": "That's close to what happens on Earth. In January 2018 snow fell on the Sahara. It covered the dry mountaintops and the crests of the tall dunes, and <a href=\"https://science.nasa.gov/earth/earth-observatory/a-dusting-of-white-in-the-sahara-91556\" rel=\"noopener\">much of it melted within a day</a>. In the Tarim Basin in China, pictures from space show <a href=\"https://science.nasa.gov/earth/earth-observatory/winter-and-summer-in-the-tarim-basin-51678/\" rel=\"noopener\">the river valleys dry and brown in January, and green in August</a>.",
+  "t": "C’est proche de ce qui se passe sur Terre. En janvier 2018, la neige est tombée sur le Sahara. Elle a couvert les sommets secs des montagnes et les crêtes des hautes dunes, et <a href=\"https://science.nasa.gov/earth/earth-observatory/a-dusting-of-white-in-the-sahara-91556\" rel=\"noopener\">une grande partie a fondu en une journée</a>. Dans le bassin du Tarim, en Chine, des images prises de l’espace montrent <a href=\"https://science.nasa.gov/earth/earth-observatory/winter-and-summer-in-the-tarim-basin-51678/\" rel=\"noopener\">les vallées des rivières sèches et brunes en janvier, et vertes en août</a>."
+ },
+ "06e555114fd4": {
+  "en": "At first the plan was that new illustrations would take the place of the generated seasons. After seeing the map turn, Deovandski didn't think that they were needed. The door stays open: a painted season would slip into the same place, and the turns, the snow and the towns would follow it by themselves.",
+  "t": "Au début, le plan était que de nouvelles illustrations prennent la place des saisons générées. Après avoir vu la carte changer, Deovandski n’a pas pensé qu’elles étaient nécessaires. La porte reste ouverte : une saison peinte se glisserait au même endroit, et les passages, la neige et les villes la suivraient d’eux-mêmes."
+ },
+ "08fd3fbfdbb3": {
+  "en": "Spring came out too bright, with flowers everywhere and green paint on the cliffs. Deovandski turned it around: spring isn't a season with its own colours, it's the way back. Leaves turn orange and fall, and \"those trees in the spring will start to grow leaves, but not be at full blown yet, and only be there in the summer\". The ground lies \"between winter and summer\", and cliffs and mountains stay stone.",
+  "t": "Le printemps est sorti trop vif, avec des fleurs partout et de la peinture verte sur les falaises. Deovandski l’a retourné : le printemps n’est pas une saison avec ses propres couleurs, c’est le chemin du retour. Les feuilles deviennent orange et tombent, et « ces arbres au printemps vont commencer à avoir des feuilles, mais pas encore en plein, et ne l’auront qu’en été ». Le sol se situe « entre l’hiver et l’été », et les falaises et les montagnes restent de la pierre."
+ },
+ "0e0cae0e3667": {
+  "en": "The towns",
+  "t": "Les villes"
+ },
+ "109cceed5a00": {
+  "en": "Sanbi, Tolerideme, Hifuna and Endlessfog in spring, summer, fall, winter and snow",
+  "t": "Sanbi, Tolerideme, Hifuna et Endlessfog au printemps, en été, en automne, en hiver et sous la neige"
+ },
+ "138e9da3ffe2": {
+  "en": "The pictures, the days and the steps are copied to HusbandOutWorld, which publishes them for every game and website of the project. The steps are there for Godot and for the web, with 180 worked examples to test any other version against. Snow is the one thing that each game brings itself, from its own weather, until the weather of chapter 11 is official.",
+  "t": "Les images, les jours et les étapes sont copiés vers HusbandOutWorld, qui les publie pour tous les jeux et sites web du projet. Les étapes existent pour Godot et pour le web, avec 180 exemples calculés pour mettre à l’épreuve toute autre version. La neige est la seule chose que chaque jeu apporte lui-même, à partir de son propre temps, jusqu’à ce que le temps du chapitre 11 soit officiel."
+ },
+ "17285ec33101": {
+  "en": "<strong>One filter over everything.</strong> Turn the greens towards orange and the picture looks like fall. It also turns the sea, the cliffs and the roofs, and it can't make snow or a bare tree.",
+  "t": "<strong>Un filtre par-dessus tout.</strong> Tournez les verts vers l’orange, et l’image ressemble à l’automne. Il tourne aussi la mer, les falaises et les toits, et il ne sait faire ni la neige ni un arbre nu."
+ },
+ "1c5ddbc5dfa9": {
+  "en": "Where it's always warm",
+  "t": "Là où il fait toujours chaud"
+ },
+ "1e4b9e6e1bd5": {
+  "en": "A desert isn't hot all year. The weather of chapter 11 says how it goes here: on a winter day it is about 23 °C at noon and 6 °C at midnight, with some fifteen nights of frost and a day or two of snow in a year.",
+  "t": "Un désert n’est pas chaud toute l’année. Le temps du chapitre 11 dit comment cela se passe ici : un jour d’hiver, il fait environ 23 °C à midi et 6 °C à minuit, avec une quinzaine de nuits de gel et un jour ou deux de neige par an."
+ },
+ "28d7beeecd6f": {
+  "en": "The towns on the map are pixel art, drawn in summer, and more than half of each picture is grass and trees. On a winter map they were bright green squares. Drawing each of them four more times would work, until somebody paints a season anew and none of them fit any longer.",
+  "t": "Les villes sur la carte sont du pixel art, dessinées en été, et plus de la moitié de chaque image est de l’herbe et des arbres. Sur une carte d’hiver, c’étaient des carrés vert vif. Dessiner chacune quatre fois de plus marcherait, jusqu’à ce que quelqu’un repeigne une saison et que plus aucune ne convienne."
+ },
+ "35f9f60cd410": {
+  "en": "It also answers the question that Deovandski asked: should the seasons wait until the map and the towns match? They don't have to. The seasons come from the same street plan, so a street that is moved today is moved in all of them.",
+  "t": "Cela répond aussi à la question que Deovandski a posée : les saisons devraient-elles attendre que la carte et les villes concordent ? Ce n’est pas la peine. Les saisons viennent du même plan de rues, une rue déplacée aujourd’hui l’est donc dans toutes."
+ },
+ "3bd5458741b8": {
+  "en": "Endlessfog has Singapore's weather (chapter 11), so it has no winter and no snow. But trees lose their leaves in Singapore too. The sea almond there <a href=\"https://nparks.gov.sg/nparksbuzz/apr-issue-2022/main-feature/colouring-our-shores-and-streets\" rel=\"noopener\">turns a striking red before its leaves fall</a>, twice a year, with no cold to tell it when. So on Endlessfog a tree here and there turns and gets thin, and the island as a whole stays green.",
+  "t": "Endlessfog a le temps de Singapour (chapitre 11), il n’y a donc ni hiver ni neige. Mais les arbres perdent aussi leurs feuilles à Singapour. Le badamier y <a href=\"https://nparks.gov.sg/nparksbuzz/apr-issue-2022/main-feature/colouring-our-shores-and-streets\" rel=\"noopener\">devient d’un rouge éclatant avant que ses feuilles tombent</a>, deux fois par an, sans froid pour lui dire quand. Sur Endlessfog, un arbre ici et là change donc et s’éclaircit, et l’île dans son ensemble reste verte."
+ },
+ "3cb3b6649143": {
+  "en": "Deovandski remembered that the trees were a brush, not single trees. They are: all the large pines were stamped with three brushes on one layer. Finding the three stamps in the paint again gave back 1,019 single trees, and each of them can now turn on its own day.",
+  "t": "Deovandski se souvenait que les arbres étaient un pinceau, et non des arbres un par un. C’est le cas : tous les grands pins ont été tamponnés avec trois pinceaux sur un seul calque. Retrouver les trois tampons dans la peinture a rendu 1 019 arbres distincts, et chacun peut maintenant changer à son propre jour."
+ },
+ "4211927b121b": {
+  "en": "Four finished pictures would have been the shortest way: export the map once per season and swap them. But a swap is a jump. Leaves don't change on one evening everywhere, and there are many days on which a map should be neither summer nor fall.",
+  "t": "Quatre images terminées auraient été le chemin le plus court : exporter la carte une fois par saison et les échanger. Mais un échange est un saut. Les feuilles ne changent pas partout le même soir, et il y a bien des jours où une carte ne devrait être ni l’été ni l’automne."
+ },
+ "49f8503e9974": {
+  "en": "One map on every website →",
+  "t": "Une seule carte sur tous les sites →"
+ },
+ "595a25d9d7b9": {
+  "en": "A winter day in the lowlands is about 10 °C. A map that's white from the first day of winter to the last would be wrong. So winter is brown and bare, and snow is weather: it lies where it snowed in the last days and it was too cold to melt. The mountains are white for long stretches, also in spring and fall, and the forests only in a cold spell. Deovandski agreed: \"for this continent it doesn't make sense to be completely snowy\".",
+  "t": "Un jour d’hiver dans les basses terres fait environ 10 °C. Une carte blanche du premier au dernier jour de l’hiver serait fausse. L’hiver est donc brun et nu, et la neige est du temps qu’il fait : elle se trouve là où il a neigé ces derniers jours et où il a fait trop froid pour qu’elle fonde. Les montagnes sont blanches pendant de longues périodes, au printemps et en automne aussi, et les forêts seulement lors d’une vague de froid. Deovandski était d’accord : « pour ce continent, ça n’a pas de sens d’être complètement enneigé »."
+ },
+ "5d8b7bcf8bed": {
+  "en": "The large pines keep their green in fall, as pines do, and the leafy trees between them turn. Deovandski liked that it \"does add a good variety\".",
+  "t": "Les grands pins gardent leur vert en automne, comme le font les pins, et les arbres feuillus entre eux changent. Deovandski a aimé que ça « ajoute vraiment une bonne variété »."
+ },
+ "5ee5457dc058": {
+  "en": "So the build measures the map instead: what became of the greens around this spot? Each town's own greens then go to the same colour. Streets and roofs stay as they were.",
+  "t": "La compilation mesure donc plutôt la carte : que sont devenus les verts autour de cet endroit ? Les verts propres à chaque ville prennent alors la même couleur. Les rues et les toits restent comme ils étaient."
+ },
+ "658e66c03299": {
+  "en": "Deovandski asked for \"a filter or something that we could use on the world map itself to help shift the colors and be able to deal with the seasons\", and if that didn't look good, for a map of each season (2026-12-26). In the end the map should \"have the four seasons of world map and be able to transition between them\".",
+  "t": "Deovandski a demandé « un filtre ou quelque chose qu’on pourrait utiliser sur la carte du monde elle-même pour aider à décaler les couleurs et pouvoir gérer les saisons », et si ce n’était pas beau, une carte pour chaque saison (2026-12-26). Au bout du compte, la carte devait « avoir les quatre saisons de la carte du monde et pouvoir passer de l’une à l’autre »."
+ },
+ "70bb3c3e16be": {
+  "en": "Four seasons on one map · #HusbandOutWorld",
+  "t": "Quatre saisons sur une seule carte · #HusbandOutWorld"
+ },
+ "76e4fb260789": {
+  "en": "<strong>Who made what:</strong> the original world map was drawn by Mitsukiven and Feiourm. On top of it, AI only changed the map's own layers, to add the seasons and above all the transition between them. No image model was used.",
+  "t": "<strong>Qui a fait quoi :</strong> la carte du monde originale a été dessinée par Mitsukiven et Feiourm. Par-dessus, l’IA n’a modifié que les propres calques de la carte, pour ajouter les saisons et surtout le passage de l’une à l’autre. Aucun modèle d’images n’a été utilisé."
+ },
+ "79530e298035": {
+  "en": "<strong>A filter that knows what it's looking at.</strong> With a second picture that says \"tree, grass, water, stone\", only the plants change. That looks right for the colours. But a leaf that falls has to show what was behind it, and a flat picture has nothing behind it.",
+  "t": "<strong>Un filtre qui sait ce qu’il regarde.</strong> Avec une deuxième image qui dit « arbre, herbe, eau, pierre », seules les plantes changent. Pour les couleurs, c’est juste. Mais une feuille qui tombe doit montrer ce qu’il y avait derrière elle, et une image plate n’a rien derrière elle."
+ },
+ "8095e7cdb06a": {
+  "en": "Winter in the desert",
+  "t": "L’hiver dans le désert"
+ },
+ "85d4afd6667f": {
+  "en": "Deovandski's reason for doing it from the layers was to prepare the map for transitions in code and let it have many states, which is easier than putting out a finished picture for each. So what is kept is small: three seasons, one snowy day, and one picture that isn't meant to be looked at, with a number for every tree. Out of those five come every day of the year, any amount of snow anywhere, and a turn that can be as fast or as slow as a game needs.",
+  "t": "La raison de Deovandski pour partir des calques était de préparer la carte à des transitions en code et de lui laisser avoir de nombreux états, ce qui est plus facile que de sortir une image terminée pour chacun. Ce qui est gardé est donc petit : trois saisons, un jour de neige, et une image qui n’est pas faite pour être regardée, avec un numéro pour chaque arbre. De ces cinq-là viennent chaque jour de l’année, n’importe quelle quantité de neige n’importe où, et un passage aussi rapide ou aussi lent qu’un jeu en a besoin."
+ },
+ "8e663c9f9a91": {
+  "en": "Why not just four pictures",
+  "t": "Pourquoi pas simplement quatre images"
+ },
+ "9805424435d3": {
+  "en": "The towns are drawn by a program from their street plans (chapter 4), and that made a better way possible. The program now paints five pictures at once: every dot that it sets in the summer picture is also set in spring, fall, winter and snow, in that season's colour. A tree is drawn a second time where it has to be bare. Nothing moves, so the places, the doors and the ways on foot are the same all year, and the summer picture is the same as before, dot for dot. A whole year takes about a second, not five times as long as one picture.",
+  "t": "Les villes sont dessinées par un programme à partir de leurs plans de rues (chapitre 4), et cela a rendu possible une meilleure façon. Le programme peint maintenant cinq images à la fois : chaque point qu’il pose dans l’image d’été est aussi posé au printemps, en automne, en hiver et sous la neige, dans la couleur de cette saison. Un arbre est dessiné une deuxième fois là où il doit être nu. Rien ne bouge, les lieux, les portes et les chemins à pied sont donc les mêmes toute l’année, et l’image d’été est la même qu’avant, point pour point. Une année entière prend environ une seconde, et non cinq fois le temps d’une image."
+ },
+ "9ef8aa401d63": {
+  "en": "<strong>The painting's own layers.</strong> The map by Mitsukiven and Feiourm was painted in layers, and the ground goes on under every forest. So a tree can really lose its leaves.",
+  "t": "<strong>Les propres calques de la peinture.</strong> La carte de Mitsukiven et Feiourm a été peinte en calques, et le sol continue sous chaque forêt. Un arbre peut donc vraiment perdre ses feuilles."
+ },
+ "c565158ada8d": {
+  "en": "The middle of the world map in spring, summer, fall and winter",
+  "t": "Le milieu de la carte du monde au printemps, en été, en automne et en hiver"
+ },
+ "c6cc695cf1ef": {
+  "en": "The seasons differ by place, as on the map around them. Sanbi's trees turn orange and fall. The redtrees of the Wood People go deep red and then fade. The desert only gets a veil of snow, and Endlessfog gets none. The pink fields of Domar Carbey around Tolerideme are green in spring and stubble in winter. That last one is a proposal, because the lore doesn't say when they are harvested.",
+  "t": "Les saisons diffèrent selon le lieu, comme sur la carte autour. Les arbres de Sanbi deviennent orange et perdent leurs feuilles. Les arbres rouges des Wood People virent au rouge profond puis pâlissent. Le désert ne reçoit qu’un voile de neige, et Endlessfog rien du tout. Les champs roses de Domar Carbey autour de Tolerideme sont verts au printemps et en chaume l’hiver. Ce dernier point est une proposition, parce que l’univers ne dit pas quand on les récolte."
+ },
+ "d0d0d4159da9": {
+  "en": "All three were built and put side by side on the real map.",
+  "t": "Les trois ont été réalisées et mises côte à côte sur la vraie carte."
+ },
+ "dd8f06fc3597": {
+  "en": "What the games get",
+  "t": "Ce que reçoivent les jeux"
+ },
  "e0981e1850da": {
   "en": "← Day and night",
   "t": "← Jour et nuit"
+ },
+ "e53d1736c44d": {
+  "en": "That was good from far away. From close by, a town in winter had grey-green trees in full leaf, and no snow on its roofs.",
+  "t": "De loin, c’était bien. De près, une ville en hiver avait des arbres gris-vert en pleines feuilles, et pas de neige sur ses toits."
+ },
+ "eeecf4c4c4a2": {
+  "en": "This needs no memory, as with everything else on the map. The Atlas looks at the last five days of weather and adds up what fell and what melted.",
+  "t": "Cela ne demande aucune mémoire, comme tout le reste sur la carte. L’Atlas regarde les cinq derniers jours de temps et additionne ce qui est tombé et ce qui a fondu."
+ },
+ "ef2e87670d9b": {
+  "en": "Snow isn't a season",
+  "t": "La neige n’est pas une saison"
+ },
+ "ef60a6dba411": {
+  "en": "For now only the Atlas shows these. The final pictures of the towns will be painted by the illustrators in summer, and their other seasons can come from that painting as the map's did. That only works if a town is painted in layers, with the ground whole under the trees: a flat picture has nothing to show behind a leaf that fell.",
+  "t": "Pour l’instant, seul l’Atlas les montre. Les images finales des villes seront peintes en été par les illustrateurs, et leurs autres saisons pourront venir de cette peinture, comme celles de la carte. Cela ne marche que si une ville est peinte en calques, avec le sol entier sous les arbres : une image plate n’a rien à montrer derrière une feuille tombée."
  }
 }

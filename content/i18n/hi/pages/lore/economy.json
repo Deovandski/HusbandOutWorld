@@ -127,6 +127,10 @@
   "en": "Freeish and Gandew regions",
   "t": "फ़्रीइश और गैंड्यू क्षेत्र"
  },
+ "2afb1b1d0915": {
+  "en": "There is a bit less chance of bandits on a Shared Wagon, because adventurers and guards often happen to use it too.",
+  "t": "साझा गाड़ी पर डाकुओं का ख़तरा थोड़ा कम रहता है, क्योंकि अक्सर साहसी और पहरेदार भी उसी में चल रहे होते हैं।"
+ },
  "2b7c8c465bac": {
   "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
   "t": "वॉटरफ़ॉल की लिफ़्टों का शुल्क वे सफ़र देते हैं जो ऊपरी शहर (टॉलरिडीम और विंगारेस्ट की सड़कें) और निचले शहर (सनबी और क्रूरो की सड़कें) के बीच जाते हैं: प्रति व्यक्ति 20 पर्ल। पैदल चलने वाला इसके बजाय चट्टान की सीढ़ी लेता है, जो मुफ़्त है पर धीमी: ऊपर जाने में क़रीब 4 घंटे और नीचे आने में ढाई घंटे।"
@@ -190,6 +194,10 @@
  "467122e96ae1": {
   "en": "Aquamarine ball: a light-blue faceted coin-like disc with golden swirling arms.",
   "t": "एक्वामरीन गेंद: सर्पिल सुनहरी भुजाओं वाली एक हल्की नीली, पहलूदार, सिक्के जैसी तश्तरी।"
+ },
+ "4745a3a21737": {
+  "en": "The Two Pearl Hostel in Deltacross is the exception: a bed there costs 2 Pearls.",
+  "t": "डेल्टाक्रॉस का दो मोती हॉस्टल अपवाद है: वहाँ एक बिस्तर के 2 पर्ल लगते हैं।"
  },
  "479e7512f3cd": {
   "en": "Days on the Road",
@@ -407,9 +415,17 @@
   "en": "088 (images illustration)",
   "t": "088 (चित्र)"
  },
+ "a374c573739d": {
+  "en": "Forway pays more for spent Nari Stones, 35 Pearls each, because it makes heavy use of them: they are melted into the nari-glass of its palace and of the embassies, and used for arts, decor and more. A used Nari Stone is a versatile component.",
+  "t": "फ़ॉरवे इस्तेमाल हुए नरी पत्थरों के ज़्यादा दाम देता है, हर एक के 35 पर्ल, क्योंकि वह उनका भरपूर इस्तेमाल करता है: उन्हें पिघलाकर उसके महल और दूतावासों का नरी काँच बनता है, और वे कला, सजावट वग़ैरह में भी काम आते हैं। इस्तेमाल हुआ नरी पत्थर कई कामों में आने वाली चीज़ है।"
+ },
  "a97fc84fe87e": {
   "en": "Domar Carbey, Wood People and Wingas",
   "t": "डोमार कार्बी, वुड पीपल और विंगा"
+ },
+ "aab6561c49b8": {
+  "en": "Crew protection comes with the Half-Cruro guild's boat or a Private Boat, not with a Shared Boat.",
+  "t": "दल की सुरक्षा हाफ़-क्रूरो गिल्ड की नाव या निजी नाव के साथ मिलती है, साझा नाव के साथ नहीं।"
  },
  "ab54cd9fa76a": {
   "en": "There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck.",
@@ -559,6 +575,10 @@
   "en": "An Egua often travels on boats with people. Keeping one costs about a Pearl a day.",
   "t": "एगुआ अक्सर लोगों के साथ नावों पर सफ़र करती है। एक को पालने में रोज़ क़रीब एक पर्ल लगता है।"
  },
+ "f080ea71e99f": {
+  "en": "Every Shared Boat has a bunk.",
+  "t": "हर साझा नाव में एक बिस्तर है।"
+ },
  "f0d211264deb": {
   "en": "Apprentice, per hour",
   "t": "शागिर्द, प्रति घंटा"
@@ -566,6 +586,10 @@
  "f118bc6e6f02": {
   "en": "Freeish and Sanbi regions",
   "t": "फ़्रीइश और सनबी क्षेत्र"
+ },
+ "f1b8fb09eb8a": {
+  "en": "A spent Nari Stone sells for half the price of a fresh one.",
+  "t": "इस्तेमाल हुआ नरी पत्थर नए पत्थर की आधी क़ीमत पर बिकता है।"
  },
  "f238ed928fe4": {
   "en": "Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Forway mints every ball, and the city or kingdom's embassy oversees any work done there for Forway's mint; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint.",
@@ -602,5 +626,9 @@
  "fea395274542": {
   "en": "Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G.",
   "t": "हर 100 साल में स्थिर क़ीमत दसवाँ हिस्सा बढ़ती है, पूरे पर्ल में। यहाँ लिखी क़ीमतें 1000 के दशक A.G. की हैं।"
+ },
+ "ff2b43b8d868": {
+  "en": "There is a campfire along every road on land, free for anyone; on the water, every Shared Boat has a bunk, and whoever has none sleeps on deck.",
+  "t": "ज़मीन की हर सड़क के साथ-साथ अलाव हैं, सबके लिए मुफ़्त; पानी पर हर साझा नाव में एक बिस्तर है, और जिसे वह न मिले वह डेक पर सोता है।"
  }
 }

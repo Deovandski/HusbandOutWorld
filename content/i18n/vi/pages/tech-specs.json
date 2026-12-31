@@ -39,6 +39,10 @@
   "en": "A pull request",
   "t": "Một pull request"
  },
+ "04fde159da24": {
+  "en": "<code translate=\"no\">/data/seasons/</code>: <code translate=\"no\">index.json</code> (what there is), the map in spring, fall, winter and snow, the order in which the trees turn, the days of every turn, worked examples, and the same steps for Godot",
+  "t": "<code translate=\"no\">/data/seasons/</code>: <code translate=\"no\">index.json</code> (có những gì), bản đồ vào mùa xuân, mùa thu, mùa đông và khi có tuyết, thứ tự cây đổi màu, số ngày của mỗi lần chuyển mùa, các ví dụ đã tính sẵn, và cùng các bước đó cho Godot"
+ },
  "0553f187bd07": {
   "en": "Your layers (which are on, their order and how see-through), in this browser only",
   "t": "Các lớp của bạn (lớp nào đang bật, thứ tự và độ trong suốt của chúng), chỉ trong trình duyệt này"
@@ -59,9 +63,17 @@
   "en": "Technical specification",
   "t": "Đặc tả kỹ thuật"
  },
+ "0a65619aa48c": {
+  "en": "The same steps everywhere",
+  "t": "Cùng các bước ở mọi nơi"
+ },
  "0ab1dd8aab17": {
   "en": "The Vraki date",
   "t": "Ngày Vraki"
+ },
+ "0ad87f6a976c": {
+  "en": "AI was used to change the map's own layers",
+  "t": "AI được dùng để thay đổi chính các lớp của bản đồ"
  },
  "0b4fc2f97783": {
   "en": "Stats for nerds and the 404 page",
@@ -147,6 +159,10 @@
   "en": "draws the layers and gives every one its zones' borders",
   "t": "vẽ các lớp và cho mỗi lớp đường biên của các vùng thuộc lớp đó"
  },
+ "1969d7ff0043": {
+  "en": "drawn by Mitsukiven and Feiourm, in summer",
+  "t": "do Mitsukiven và Feiourm vẽ, vào mùa hè"
+ },
  "19b6251f5125": {
   "en": "Nothing translated twice",
   "t": "Không gì bị dịch hai lần"
@@ -183,6 +199,10 @@
   "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
   "t": "Có những nơi không giữ nguyên: các căn phòng của Lâu đài Bahyum thay đổi mỗi ngày. Không bản đồ nào thể hiện được chúng, nên bảng dữ kiện cho biết điều gì là đúng về nơi đó, các giới hạn mà mọi phiên bản đều giữ, và những gì mỗi trò chơi tự quyết định. Một trò chơi xây dựng phiên bản riêng và có thể kiểm tra nó theo các giới hạn đó."
  },
+ "2121c3a3cdca": {
+  "en": "The Time Keeper and Today's Bahyum-meter are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget. The world map and its trip planner come from Vraki Atlas, for this website and every other one.",
+  "t": "Chiếc đồng hồ và Bahyum kế hôm nay đều được công bố dưới /data/ bằng mọi ngôn ngữ, mỗi thứ kèm một trang ví dụ trống trơn. Trang khác chỉ cần tải script và phần kiểu dáng, viết một thẻ là có đúng món đồ đó. Bản đồ thế giới và công cụ lập hành trình của nó đến từ Vraki Atlas, cho website này và cho mọi website khác."
+ },
  "21ab1078bcc3": {
   "en": "Letters as shapes",
   "t": "Chữ là hình khối"
@@ -194,6 +214,10 @@
  "234507bf3463": {
   "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, regions, factions and danger), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
   "t": "<code translate=\"no\">content/world-map.json</code> (địa điểm, vòng trên đường, tuyến đường, nhãn, vùng, phe phái và nguy hiểm), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"
+ },
+ "25f0109df610": {
+  "en": "Deovandski's ruling of December 31, 2026: \"Bahyum meter should be matching the time of the map if there is one otherwise map to the \"real\" current time.\"",
+  "t": "Quyết định của Deovandski ngày 31 tháng 12 năm 2026: “Bahyum kế nên khớp với thời gian của bản đồ nếu có, còn không thì theo thời gian hiện tại ‘thật’.”"
  },
  "264c21d963aa": {
   "en": "Names by sound",
@@ -263,6 +287,10 @@
   "en": "From and to",
   "t": "Từ và đến"
  },
+ "31f252f9eed4": {
+  "en": "The districts of a kingdom arrive the same way. One whose name the author hasn't given or approved stays in Vraki Atlas and isn't shown here.",
+  "t": "Các khu của một vương quốc cũng đến theo cách đó. Khu nào tác giả chưa đặt hoặc chưa duyệt tên thì ở lại Vraki Atlas và không hiện ở đây."
+ },
  "320110ca7070": {
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "Bất cứ thứ gì hiện ở nhiều chỗ đều đến từ một nguồn và không bao giờ bị dán hai lần: tiểu thuyết, lore, thuật ngữ, tìm kiếm, các bản sao Markdown và các bản dịch đều được dựng từ cùng những tệp đó."
@@ -287,6 +315,18 @@
   "en": "Research for a tool or a game",
   "t": "Nghiên cứu cho một công cụ hoặc một trò chơi"
  },
+ "3804e75b39e9": {
+  "en": "A page with a clock of its own, such as Vraki Atlas's map, gives its time to the Time Keeper and its day to the Bahyum-meter, and they show that moment instead of the reader's.",
+  "t": "Một trang có đồng hồ riêng, như bản đồ của Vraki Atlas, đưa giờ của nó cho chiếc đồng hồ và ngày của nó cho Bahyum kế, và chúng hiện thời điểm đó thay vì thời điểm của người đọc."
+ },
+ "380ed25c8d88": {
+  "en": "Every stretch between two road circles says who can go along it, and which ground it crosses. The attributes are on a stretch and not on a whole road, because roads share circles. Danger isn't written on it, because the bandits change with the years: it comes from the ground.",
+  "t": "Mỗi đoạn giữa hai vòng trên đường cho biết ai đi được trên đó và nó băng qua vùng đất nào. Các thuộc tính gắn với từng đoạn chứ không gắn với cả con đường, vì các con đường dùng chung vòng. Mức nguy hiểm không ghi ở đó, vì bọn cướp thay đổi theo năm: nó lấy từ vùng đất."
+ },
+ "389c32679a44": {
+  "en": "The original world map",
+  "t": "Bản đồ thế giới gốc"
+ },
  "38c6bedb5bd6": {
   "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
   "t": "Đường viền của chính kiểu chữ được vẽ ra, nên thẻ đã lưu vẫn hiện đúng trên máy tính không có phông này."
@@ -302,6 +342,10 @@
  "3960ec4ca5fb": {
   "en": "Host",
   "t": "Nơi lưu trữ"
+ },
+ "39ac1462fd7c": {
+  "en": "The same tools as the other websites",
+  "t": "Cùng công cụ với các trang web khác"
  },
  "3a5ca649b7ee": {
   "en": "Merged to main",
@@ -379,6 +423,10 @@
   "en": "Scope",
   "t": "Phạm vi"
  },
+ "478633d43d93": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, in its <code translate=\"no\">seasons/</code> folder",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, trong thư mục <code translate=\"no\">seasons/</code> của nó"
+ },
  "4892ede94550": {
   "en": "From the author's layout to the games",
   "t": "Từ bố cục của tác giả đến các trò chơi"
@@ -410,6 +458,14 @@
  "503827c24e7e": {
   "en": "Markdown copies",
   "t": "Bản Markdown"
+ },
+ "50418576aa40": {
+  "en": "The author wanted the map prepared for transitions by code, because that is easier than putting out a finished picture for every state.",
+  "t": "Tác giả muốn bản đồ được chuẩn bị sẵn cho việc chuyển cảnh bằng mã, vì như thế dễ hơn là làm một hình hoàn chỉnh cho từng trạng thái."
+ },
+ "512335d64ad0": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, in its <code translate=\"no\">world/</code> folder. The files here are copies nobody edits",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, trong thư mục <code translate=\"no\">world/</code> của nó. Các tệp ở đây là bản sao không ai chỉnh sửa"
  },
  "514ddd7e1094": {
   "en": "Living document. When something a spec describes changes, its spec changes in the same pull request.",
@@ -471,6 +527,10 @@
   "en": "an hour and a half each",
   "t": "mỗi cái một tiếng rưỡi"
  },
+ "59cbda83daa3": {
+  "en": "Many states from a few pictures",
+  "t": "Nhiều trạng thái từ vài tấm hình"
+ },
  "59f31d3d71d8": {
   "en": "It lingers",
   "t": "Nó kéo dài"
@@ -487,6 +547,10 @@
   "en": "Who reads it?",
   "t": "Ai đọc nó?"
  },
+ "5ba3bf37df31": {
+  "en": "<code translate=\"no\">tools/requirements.txt</code> for Python, <code translate=\"no\">package.json</code> for Astro",
+  "t": "<code translate=\"no\">tools/requirements.txt</code> cho Python, <code translate=\"no\">package.json</code> cho Astro"
+ },
  "5bd62ca89c7b": {
   "en": "From a name to a file",
   "t": "Từ một cái tên đến một tệp"
@@ -502,6 +566,10 @@
  "5d52bb5c6495": {
   "en": "Kept in",
   "t": "Lưu trong"
+ },
+ "5dc9836ab0d5": {
+  "en": "Your layers (which are on, and what they show), in this browser only",
+  "t": "Các lớp của bạn (lớp nào đang bật và chúng hiển thị gì), chỉ trong trình duyệt này"
  },
  "5de05562171e": {
   "en": "on the page, and again in the size you save",
@@ -563,9 +631,25 @@
   "en": "installs once the page has loaded and the browser is idle",
   "t": "được cài khi trang đã tải xong và trình duyệt đang rảnh"
  },
+ "6606cdf48f9a": {
+  "en": "A website",
+  "t": "Một trang web"
+ },
+ "6613a3e7064a": {
+  "en": "Vraki Atlas makes the seasons",
+  "t": "Vraki Atlas tạo ra các mùa"
+ },
+ "664528866f53": {
+  "en": "A road ends at a gate of the city, and a boat at a dock, where the city's own streets begin. The gates are drawn in Vraki Atlas and arrive with the city views. Villages that no main road reaches have a small road: it has a length but no circles, so it costs no days.",
+  "t": "Đường kết thúc ở một cổng của thành phố, và thuyền kết thúc ở một bến, nơi những con phố của chính thành phố bắt đầu. Các cổng được vẽ trong Vraki Atlas và đến cùng các góc nhìn thành phố. Những ngôi làng mà không đường chính nào tới được thì có một con đường nhỏ: nó có độ dài nhưng không có vòng, nên không tốn ngày nào."
+ },
  "66b30a16d3e8": {
   "en": "One build, three kinds of reader",
   "t": "Một bản build, ba kiểu người đọc"
+ },
+ "66d03ce27e4e": {
+  "en": "Shown on",
+  "t": "Hiển thị ở"
  },
  "66d55b75e16f": {
   "en": "behind the spoiler switch",
@@ -587,6 +671,10 @@
   "en": "Ease into the next week",
   "t": "Chuyển dần sang tuần sau"
  },
+ "680afdeeb9ab": {
+  "en": "<code translate=\"no\">tools/travel.py</code>, <code translate=\"no\">tools/paths.py</code>, <code translate=\"no\">tools/winga_mail.py</code>, and Vraki Atlas's <code translate=\"no\">vraki-travel.js</code> in <code translate=\"no\">content/shared-map/</code>",
+  "t": "<code translate=\"no\">tools/travel.py</code>, <code translate=\"no\">tools/paths.py</code>, <code translate=\"no\">tools/winga_mail.py</code>, và <code translate=\"no\">vraki-travel.js</code> của Vraki Atlas trong <code translate=\"no\">content/shared-map/</code>"
+ },
  "688e5e62d78f": {
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "Bản build dừng lại nếu một quy tắc nhắc tới con đường hay địa điểm mà tệp bản đồ không có."
@@ -606,6 +694,10 @@
  "6ab6a70a97bb": {
   "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. The build works out the days and the nearest embassies and publishes them, so a game only looks them up.",
   "t": "Một con Winga bay hai vòng trên đường mỗi ngày, nên một lá thư mất nửa số ngày của người đi đường. Nó chỉ bay giữa các đại sứ quán, và thư gửi đến bất kỳ nơi nào khác sẽ chờ ở đại sứ quán gần nhất. Bản build tính số ngày và các đại sứ quán gần nhất rồi công bố, nên trò chơi chỉ cần tra cứu."
+ },
+ "6ae927e81b63": {
+  "en": "Who shows them?",
+  "t": "Ai hiển thị chúng?"
  },
  "6b4b8dcb8809": {
   "en": "The views, for adventures at the table",
@@ -635,6 +727,14 @@
   "en": "Which band?",
   "t": "Mức nào?"
  },
+ "6fd933e14f6c": {
+  "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. It follows the roads and the coast, never the open ocean, and the desert only by the Sunpathing Towers. A few ways are the Wingas' own, straight through the air. The build works out the days, the ways and the nearest embassies and publishes them, so a game only looks them up. Each storm or snowfall on the way costs a letter one more day. Those come and go with the date, so a game adds them itself, from the weather that Vraki Atlas works out of the date.",
+  "t": "Một con Winga bay hai vòng trên đường mỗi ngày, nên một lá thư mất nửa số ngày của người đi đường. Nó chỉ bay giữa các đại sứ quán, và thư gửi đến bất kỳ nơi nào khác sẽ chờ ở đại sứ quán gần nhất. Nó bay theo đường và bờ biển, không bao giờ băng qua đại dương mở, và chỉ qua sa mạc theo các Tháp Sunpathing. Có vài đường bay là của riêng Winga, thẳng băng qua không trung. Bản build tính số ngày, đường bay và các đại sứ quán gần nhất rồi công bố, nên trò chơi chỉ cần tra cứu. Mỗi cơn bão hay trận tuyết trên đường làm lá thư chậm thêm một ngày. Chúng đến rồi đi theo ngày tháng, nên trò chơi tự cộng vào, dựa trên thời tiết mà Vraki Atlas tính ra từ ngày tháng."
+ },
+ "710491788d7d": {
+  "en": "The world map by Mitsukiven and Feiourm, never edited: the layers are drawn over it",
+  "t": "Bản đồ thế giới của Mitsukiven và Feiourm, không bao giờ bị chỉnh sửa: các lớp được vẽ đè lên trên"
+ },
  "71460879d316": {
   "en": "From a change to the live site",
   "t": "Từ một thay đổi tới trang web đang chạy"
@@ -658,6 +758,10 @@
  "76addf270af6": {
   "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
   "t": "<code translate=\"no\">index.md</code> tại địa chỉ của mọi trang; với các trang đã dịch thì <code translate=\"no\">tools/mdtwin.py</code> tạo ra chúng"
+ },
+ "796e9668f1d0": {
+  "en": "once a day, and keeps one pull request open",
+  "t": "mỗi ngày một lần, và luôn giữ một pull request mở"
  },
  "797948712ef8": {
   "en": "<a href=\"/badge-maker/\">Badge Maker</a>, and a FastTab on the <a href=\"/playground/\">Playground</a>",
@@ -715,6 +819,10 @@
   "en": "No",
   "t": "Không"
  },
+ "817e1f0dc3c8": {
+  "en": "The map's day first",
+  "t": "Ngày của bản đồ được ưu tiên"
+ },
  "82a914d7c9d4": {
   "en": "City views for the games",
   "t": "Hình nhìn thành phố cho các trò chơi"
@@ -759,6 +867,10 @@
   "en": "a static website",
   "t": "một trang web tĩnh"
  },
+ "8742533105bb": {
+  "en": "The map itself, with its layers and its trip planner, is Vraki Atlas's, without the editor. The Atlas's build makes it into files, and a copy arrives here. This page only says which layers are on, where each thing leads in the World Lore, and every word and name in the reader's language. Under the map, everything on it is listed as cards to read, so the page says the same without JavaScript. Sanbi's card also shows the city from above, with Vraki Atlas's picture of it, marked as a draft. The pictures of the other towns are a layer of the map, off to begin with and marked as drafts too.",
+  "t": "Bản thân bản đồ, cùng các lớp và công cụ lập hành trình, là của Vraki Atlas, bỏ phần trình chỉnh sửa. Bản build của Atlas biến nó thành các tệp, và một bản sao về đến đây. Trang này chỉ cho biết lớp nào đang bật, mỗi thứ dẫn đến đâu trong Thế giới quan, cùng mọi từ và tên bằng ngôn ngữ của người đọc. Dưới bản đồ, mọi thứ trên đó được liệt kê thành các thẻ để đọc, nên không có JavaScript thì trang vẫn nói cùng một điều. Thẻ của Sanbi còn cho xem thành phố nhìn từ trên cao, bằng hình của Vraki Atlas, có ghi là bản nháp. Hình của các thị trấn khác là một lớp của bản đồ, lúc đầu tắt và cũng ghi là bản nháp."
+ },
  "8753ff4bd858": {
   "en": "A new or changed piece shows in English on the translated pages until the next batch, so a change to the English is never held back.",
   "t": "Một mảnh mới hoặc đã sửa sẽ hiện bằng tiếng Anh trên các trang đã dịch cho tới đợt dịch tiếp theo, nên một thay đổi ở phần tiếng Anh không bao giờ bị giữ lại."
@@ -775,9 +887,17 @@
   "en": "Pull request",
   "t": "Pull request"
  },
+ "88cdff4daa34": {
+  "en": "Every version is tried on the same worked examples, so a day looks the same in each game. We worked this reason out ourselves.",
+  "t": "Mọi phiên bản đều được thử trên cùng những ví dụ đã tính sẵn, nên một ngày trông giống nhau trong mọi trò chơi. Lý do này do chúng tôi tự suy ra."
+ },
  "89d911e4dc1e": {
   "en": "Every page",
   "t": "Mọi trang"
+ },
+ "8a6a9014b81d": {
+  "en": "Astro draws the pages of Vraki Atlas, The Lenders of Vraki and the Vraki West March campaign too. The author asked for it, so that the websites can share the same parts. The Python stayed because it already reads his documents and spreadsheets; we worked that last reason out ourselves.",
+  "t": "Astro cũng vẽ các trang của Vraki Atlas, The Lenders of Vraki và chiến dịch Vraki West March. Tác giả yêu cầu như vậy để các trang web dùng chung được những bộ phận giống nhau. Python được giữ lại vì nó vốn đã đọc được tài liệu và bảng tính của tác giả; lý do cuối này do chúng tôi tự suy ra."
  },
  "8a76e7e6970d": {
   "en": "Any game, in any engine",
@@ -819,6 +939,10 @@
   "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
   "t": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, ghi chú đầy đủ của tác giả"
  },
+ "92e56a2b9cf1": {
+  "en": "From one painting to every day of the year",
+  "t": "Từ một bức tranh đến mọi ngày trong năm"
+ },
  "92f49b374bb0": {
   "en": "<code translate=\"no\">/data/castle-mood.html</code> (and one in each language), <code translate=\"no\">/data/castle-mood.json</code> with worked examples",
   "t": "<code translate=\"no\">/data/castle-mood.html</code> (và mỗi ngôn ngữ một tệp), <code translate=\"no\">/data/castle-mood.json</code> với các ví dụ đã tính sẵn"
@@ -827,6 +951,10 @@
   "en": "Pictures",
   "t": "Hình ảnh"
  },
+ "938d99e46d80": {
+  "en": "<a href=\"/writers-room/#seasons\">The Writers' Room</a>, with the story of how they were made",
+  "t": "<a href=\"/writers-room/#seasons\">Phòng của người viết</a>, kèm câu chuyện chúng được làm ra thế nào"
+ },
  "939b4cea1167": {
   "en": "<code translate=\"no\">/data/time-keeper.html</code> (and one in each language), <code translate=\"no\">/data/time-keeper.json</code>",
   "t": "<code translate=\"no\">/data/time-keeper.html</code> (và mỗi ngôn ngữ một tệp), <code translate=\"no\">/data/time-keeper.json</code>"
@@ -834,6 +962,10 @@
  "946abb5c5eaf": {
   "en": "from the map file",
   "t": "từ tệp bản đồ"
+ },
+ "94b97eb5ff6b": {
+  "en": "The seasons of the world map",
+  "t": "Các mùa của bản đồ thế giới"
  },
  "9534e96f5531": {
   "en": "A chapter changes in the same pull request as the thing it describes, so the two stay in step. We worked this reason out ourselves.",
@@ -858,6 +990,10 @@
  "9694acc4be40": {
   "en": "Was it public on the old blog, or does it have a Website Description?",
   "t": "Nó có công khai trên blog cũ không, hay có Website Description?"
+ },
+ "9746aa24648d": {
+  "en": "On a page with a map, the sign shows the map's day instead of today's. The Interactive World Map shows today's date in 1039 A.G., and the map in The Writers' Room shows the day on its slider, in the same year.",
+  "t": "Trên trang có bản đồ, tấm biển hiện ngày của bản đồ thay vì ngày hôm nay. Bản đồ thế giới tương tác hiện ngày hôm nay trong năm 1039 A.G., còn bản đồ trong Phòng của người viết hiện ngày trên thanh trượt của nó, cũng trong năm đó."
  },
  "98731459b7f2": {
   "en": "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, what every pull request runs",
@@ -927,6 +1063,14 @@
   "en": "Purpose",
   "t": "Mục đích"
  },
+ "a15601937f24": {
+  "en": "Summer is the official map itself, so it has no picture here. A day in the year says which season it is, which one comes next and how far the turn is. During a turn every tree has a number, and changes when its own moment comes, while the ground changes slowly from one patch to the next.",
+  "t": "Mùa hè chính là bản đồ chính thức, nên ở đây không có hình riêng. Một ngày trong năm cho biết đang là mùa nào, mùa nào tới tiếp theo và việc chuyển mùa đã đến đâu. Trong lúc chuyển mùa, mỗi cây có một con số và đổi khi tới lượt mình, còn mặt đất thì đổi từ từ, từ mảng này sang mảng khác."
+ },
+ "a1613053eecd": {
+  "en": "gives every layer its zones' borders and publishes the data",
+  "t": "gán cho mỗi lớp ranh giới các vùng của nó và công bố dữ liệu"
+ },
  "a2c10e36c9ec": {
   "en": "name, place, guild, who holds it, Soul Energy",
   "t": "tên, nơi chốn, Hội, chủ thẻ là ai, Năng lượng linh hồn"
@@ -975,6 +1119,10 @@
   "en": "The Gregorian Calendar Comparison sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
   "t": "Trang tính Gregorian Calendar Comparison của <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>"
  },
+ "ace882796399": {
+  "en": "both of them joined: every stretch, and who can go along it",
+  "t": "gộp cả hai lại: từng đoạn, và ai đi được trên đó"
+ },
  "adac69379a62": {
   "en": "Code",
   "t": "Mã"
@@ -990,6 +1138,14 @@
  "afcedcc90572": {
   "en": "No art source files",
   "t": "Không có tệp nguồn mỹ thuật"
+ },
+ "b00f43f007b3": {
+  "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
+  "t": "Sinoi the Fisherman và chiến dịch Vraki West March lấy số liệu du hành từ /data/travel.json, nên chỗ nào không khớp thì sửa trong lore và trong Vraki Atlas trước rồi mới chuyển sang. Phần du hành chỉ có trong trò chơi thì ở lại trong trò chơi."
+ },
+ "b37143e55e27": {
+  "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. This website shows them only on the Interactive World Map, and says there that they are drafts.",
+  "t": "Các bố cục là bản nháp cho đến khi tác giả duyệt, và mỗi tệp đều ghi nó là loại nào. Các trò chơi cũng hiển thị bản nháp. Website này chỉ hiển thị chúng trên Bản đồ thế giới tương tác, và ở đó có ghi rằng chúng là bản nháp."
  },
  "b432e84d7b74": {
   "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
@@ -1067,6 +1223,10 @@
   "en": "The truths, not a finished game",
   "t": "Các sự thật, không phải một trò chơi làm sẵn"
  },
+ "bcf4e3fb3ce2": {
+  "en": "Vraki Atlas holds the data, and this repository holds the novels and the lore in words. So the map file and the travel rules are changed there, and a copy arrives here once a day. The build publishes the map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
+  "t": "Vraki Atlas giữ dữ liệu, còn kho mã này giữ các cuốn tiểu thuyết và phần lore bằng lời. Vì vậy tệp bản đồ và các quy tắc du hành được sửa ở đó, và mỗi ngày một lần có một bản sao về đây. Bản build công bố bản đồ và chính dữ liệu ấy dưới /data/, và trò chơi cùng chiến dịch đọc từ đó, nên một con đường chỉ sửa một chỗ là đổi ở khắp nơi cùng lúc. Số vòng của mỗi con đường do tác giả quyết định."
+ },
  "bd86c88128aa": {
   "en": "Building and publishing",
   "t": "Dựng và xuất bản"
@@ -1143,6 +1303,10 @@
   "en": "Banner",
   "t": "Biểu ngữ"
  },
+ "c8bf11da230e": {
+  "en": "Snow is kept apart",
+  "t": "Tuyết được để riêng"
+ },
  "c8c01815f1a1": {
   "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
   "t": "Chiếc đồng hồ bỏ túi ở góc dưới bên phải chạy theo đồng hồ của chính bạn, nên nó cho bạn biết giờ trong ngày tính bằng nửa timehunk. Nó chỉ đọc đồng hồ và không gì khác: không lưu gì và không gửi gì. Tên, giờ và màu sắc lấy từ bảng tính World Calendar của tác giả; chiếc đồng hồ là tranh vẽ của anh ấy, chỉ có nửa timehunk hiện tại được thắp sáng."
@@ -1154,6 +1318,10 @@
  "c9698906ef77": {
   "en": "Quick check",
   "t": "Kiểm tra nhanh"
+ },
+ "cb9b1870a98c": {
+  "en": "One script",
+  "t": "Một script duy nhất"
  },
  "cca34081e1c5": {
   "en": "several times a day, and keeps one pull request open",
@@ -1183,6 +1351,10 @@
   "en": "The same page",
   "t": "Cùng một trang"
  },
+ "d1ae4609d49c": {
+  "en": "The seasons",
+  "t": "Các mùa"
+ },
  "d1f54ba162f5": {
   "en": "On its day",
   "t": "Vào đúng ngày của nó"
@@ -1203,6 +1375,10 @@
   "en": "<code translate=\"no\">content/tech-specs.json</code>, built into this page by <code translate=\"no\">tools/tech_specs.py</code>",
   "t": "<code translate=\"no\">content/tech-specs.json</code>, được <code translate=\"no\">tools/tech_specs.py</code> dựng thành trang này"
  },
+ "d3faad395a77": {
+  "en": "The author ruled that it only snows when the weather brings it. Whoever shows the map says how much snow there is.",
+  "t": "Tác giả quyết định rằng tuyết chỉ rơi khi thời tiết mang nó đến. Ai hiển thị bản đồ thì người đó cho biết có bao nhiêu tuyết."
+ },
  "d4231bb27ecd": {
   "en": "The Interactive World Map",
   "t": "Bản đồ thế giới tương tác"
@@ -1219,13 +1395,25 @@
   "en": "draws the layers and works out the Hash bands",
   "t": "vẽ các lớp và tính ra các dải Hash"
  },
+ "d638aeec2676": {
+  "en": "a season laid over the map that is already there",
+  "t": "một mùa phủ lên tấm bản đồ đã có sẵn ở đó"
+ },
  "d67b2857ae70": {
   "en": "Which view you chose, in this browser only",
   "t": "Chế độ xem bạn đã chọn, chỉ trong trình duyệt này"
  },
+ "d730ba72e23d": {
+  "en": "<code translate=\"no\">tools/build.py</code>, in Python, reads the originals and works out what each page shows. <a href=\"https://astro.build\">Astro</a>, in <code translate=\"no\">src/</code>, draws the pages",
+  "t": "<code translate=\"no\">tools/build.py</code>, viết bằng Python, đọc các bản gốc và tính xem mỗi trang hiển thị gì. <a href=\"https://astro.build\">Astro</a>, trong <code translate=\"no\">src/</code>, vẽ các trang"
+ },
  "d783b5281af7": {
   "en": "the build runs on every change",
   "t": "bản build chạy ở mỗi thay đổi"
+ },
+ "d83f1673ae54": {
+  "en": "<code translate=\"no\">content/seasons/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/seasons/</code>, một bản sao không ai chỉnh sửa ở đây"
  },
  "d90cccc3496b": {
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
@@ -1266,6 +1454,10 @@
  "dda11dba8acf": {
   "en": "No Shared Boat to Aldemeri or Cruro",
   "t": "Không có thuyền chung đến Aldemeri hay Cruro"
+ },
+ "ddd6aeff6986": {
+  "en": "ready for Godot, or as data",
+  "t": "sẵn cho Godot, hoặc ở dạng dữ liệu"
  },
  "de46e9a3f08b": {
   "en": "One tag on another site",
@@ -1315,6 +1507,10 @@
   "en": "<code translate=\"no\">\"time_keeper\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">\"time_keeper\"</code> trong <code translate=\"no\">content/site.json</code>"
  },
+ "e50eb8c1c07e": {
+  "en": "The pictures and the steps",
+  "t": "Các hình và các bước"
+ },
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "Dữ liệu"
@@ -1338,6 +1534,10 @@
  "e952a5d61d3f": {
   "en": "PNG, JPG, WebP, SVG, or a PDF to print",
   "t": "PNG, JPG, WebP, SVG hoặc PDF để in"
+ },
+ "eb1962e0bdce": {
+  "en": "One list of paths for travellers and Wingas",
+  "t": "Một danh sách lối đi cho cả người đi đường lẫn Winga"
  },
  "ec3c585aef13": {
   "en": "The White Papers",
@@ -1363,9 +1563,17 @@
   "en": "places on the map",
   "t": "địa điểm trên bản đồ"
  },
+ "ee4525810508": {
+  "en": "The paths",
+  "t": "Các lối đi"
+ },
  "ef0410d3a8f3": {
   "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
   "t": "Trang web giữ vài lựa chọn trong trình duyệt của bạn, và bản sao của các trang bạn mở để chạy được khi ngoại tuyến, và không gì khác. GitHub, nơi lưu trữ trang, thấy địa chỉ IP của bạn khi gửi trang cho bạn. Các tiện ích đọc đồng hồ hoặc ngày trên thiết bị của bạn và không lưu gì. Mọi khóa mà trang lưu đều được nêu tên trong <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">chính sách quyền riêng tư</a>, và bản build sẽ dừng nếu có khóa nào không được nêu."
+ },
+ "efc06c5e56ce": {
+  "en": "The planner above the Interactive World Map is Vraki Atlas's, and comes with the map. It works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed.",
+  "t": "Công cụ phía trên Bản đồ thế giới tương tác là của Vraki Atlas và đi kèm với bản đồ. Nó tính một chuyến đi từ bất cứ đâu tới bất cứ đâu: số ngày và chi phí, mỗi khoản phí qua sông nước hiện trên một dòng riêng. Các quy tắc là những con số trong một tệp duy nhất, và Thế giới quan nêu cùng các quy tắc đó bằng lời. Con số nào tác giả chưa quyết định thì được đánh dấu là Đề xuất."
  },
  "effaa5d43f1c": {
   "en": "The Story Chronology workbook, the Characters' birthdays, the docs named in <code translate=\"no\">\"calendar\"</code> in <code translate=\"no\">content/site.json</code>, and the novels",
@@ -1423,6 +1631,10 @@
   "en": "From today's date to the castle's mood",
   "t": "Từ ngày hôm nay đến tâm trạng của lâu đài"
  },
+ "f74f48478420": {
+  "en": "<code translate=\"no\">content/travel.json</code>, a copy of Vraki Atlas's, stated in the World Lore's Economy › Travel",
+  "t": "<code translate=\"no\">content/travel.json</code>, bản sao tệp của Vraki Atlas, được nêu trong Thế giới quan, mục Kinh tế › Du hành"
+ },
  "f9eaf74682f9": {
   "en": "<code translate=\"no\">/data/search.json</code>, read by <code translate=\"no\">site/js/app.js</code> in your browser",
   "t": "<code translate=\"no\">/data/search.json</code>, được <code translate=\"no\">site/js/app.js</code> đọc trong trình duyệt của bạn"
@@ -1443,6 +1655,10 @@
   "en": "its days and its cost, drawn on the map",
   "t": "số ngày và chi phí của nó, được vẽ trên bản đồ"
  },
+ "fc8b09c67301": {
+  "en": "On a web page, a canvas shows only what is different from summer and lies over the map. The map under it keeps its full size, and a day in summer needs no picture at all.",
+  "t": "Trên một trang web, một canvas chỉ hiển thị những gì khác với mùa hè và nằm phủ lên bản đồ. Bản đồ bên dưới giữ nguyên kích thước đầy đủ, và một ngày mùa hè thì chẳng cần hình nào."
+ },
  "fcf58c67deef": {
   "en": "GitHub Pages, with no database and no code running on a server",
   "t": "GitHub Pages, không có cơ sở dữ liệu và không có mã nào chạy trên máy chủ"
@@ -1462,6 +1678,10 @@
  "fe028e5e35ba": {
   "en": "The city views",
   "t": "Các hình nhìn thành phố"
+ },
+ "fe4955ec6b81": {
+  "en": "A game",
+  "t": "Một trò chơi"
  },
  "ff80d55f8c0c": {
   "en": "Full build",

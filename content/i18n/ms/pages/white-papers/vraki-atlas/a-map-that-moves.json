@@ -7,6 +7,18 @@
   "en": "What was asked",
   "t": "Apa yang diminta"
  },
+ "19732b0340eb": {
+  "en": "At first the people in the streets went by real seconds. So did the rain. That was fine until the map got a day and a night (chapter 15): then a street was as busy at midnight as at noon, and Wingas and traders went on through the dark as if nothing had changed. Deovandski asked to \"synch up all elements on screen like winga, flinga, merchants to the time\" (2026-12-26).",
+  "t": "Pada mulanya orang di jalan bergerak mengikut saat yang sebenar. Hujan pun begitu. Itu tidak mengapa sehinggalah peta mendapat siang dan malam (bab 15): ketika itu jalan sama sibuknya pada tengah malam seperti pada tengah hari, dan Winga serta pedagang terus berjalan dalam gelap seolah-olah tiada apa yang berubah. Deovandski meminta supaya “segerakkan semua elemen di skrin seperti Winga, Flinga, pedagang dengan masa” (2026-12-26)."
+ },
+ "210f4431b9e2": {
+  "en": "Boats had the opposite trouble. They went from circle to circle in a straight line, and \"near Forway\" one \"went into the land\". A check of every waterway found 23 circles that are drawn on a shore, on an island or in the middle of a forest, and many more lines that cut across a corner of land. The circles couldn't move, because every game counts days and fares with them.",
+  "t": "Bot menghadapi masalah yang sebaliknya. Ia bergerak dari bulatan ke bulatan dalam garis lurus, dan “berhampiran Forway” sebuah bot “masuk ke daratan”. Pemeriksaan setiap laluan air menemui 23 bulatan yang dilukis di tebing, di pulau atau di tengah hutan, dan lebih banyak lagi garis yang memotong penjuru daratan. Bulatan itu tidak boleh dialihkan, kerana setiap permainan mengira hari dan tambang dengannya."
+ },
+ "27dfd666fa1a": {
+  "en": "<strong>Wingas</strong> fly on in the dark. At every stop a fresh one takes the letters.",
+  "t": "<strong>Winga</strong> terus terbang dalam gelap. Di setiap persinggahan, seekor yang masih segar mengambil alih surat."
+ },
  "34d6d7d453da": {
   "en": "How much is enough",
   "t": "Berapa yang cukup"
@@ -18,6 +30,10 @@
  "36dd6b0ad026": {
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "Apabila peta sudah cukup dekat untuk menunjukkan gambar sebuah bandar (bab 04), kehidupan itu berpindah ke dalamnya. Pedagang masuk melalui jalan keluar bandar yang disenaraikan dalam fail gambar, dan dengan bot jika laluannya air. Orang ramai kebanyakannya berjalan di petak yang ditanda fail itu sebagai jalan. Di tempat yang tiada jalan, mereka memintas merentasi kawasan lapang, tetapi tidak pernah di atas bumbung atau menembusi air. Bandar besar menunjukkan sehingga 70 orang, dan yang paling kecil sekurang-kurangnya empat."
+ },
+ "47d69befdc23": {
+  "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
+  "t": "Kini satu ujian mengikut laluan setiap pedagang di seluruh peta, dan gagal apabila sebuah bot berada di darat lebih daripada beberapa langkah."
  },
  "4ef1a12629fa": {
   "en": "The people in the streets are the one exception to the rule above. They go by real seconds and not by the date, because they are only there to look at. No game has to agree on who is crossing a square.",
@@ -31,6 +47,10 @@
   "en": "From far away everything is a black dot. Closer, a dot becomes a small drawing, and then a larger one.",
   "t": "Dari jauh, semuanya hanyalah titik hitam. Lebih dekat, titik itu menjadi lukisan kecil, dan kemudian lukisan yang lebih besar."
  },
+ "5b74481aaaae": {
+  "en": "<strong>Flingas</strong> never land, so they fly on.",
+  "t": "<strong>Flinga</strong> tidak pernah mendarat, jadi ia terus terbang."
+ },
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>Flinga</strong> tiada laluan, kerana Lore Dunia tidak memberinya. Setiap satunya pergi dari satu tempat ke tempat berikutnya dalam empat belas hari, kadang-kadang berlegar di atas sebuah bandar selama berhari-hari, dan tidak pernah mendarat. Pada musim sejuk biasanya semuanya sudah pergi."
@@ -42,6 +62,18 @@
  "72c0b4ac9b1e": {
   "en": "<strong>Wingas</strong> fly from embassy to embassy in a straight line, and take exactly as long as the mail rule says.",
   "t": "<strong>Winga</strong> terbang dari kedutaan ke kedutaan dalam garis lurus, dan mengambil masa tepat seperti yang dikatakan peraturan surat."
+ },
+ "74dadfbaa0c2": {
+  "en": "Now a Winga flies to the rest stop itself, whether it's a tower, an inn, a lighthouse or a village. A wagon goes into the tower for the night, and there is no campfire outside. That wagons turn in at the road inns the same way is a proposal. Nothing about the days changed, because they are still counted by the circles.",
+  "t": "Kini Winga terbang sampai ke tempat persinggahan itu sendiri, sama ada menara, rumah tumpangan, rumah api atau kampung. Kereta kuda masuk ke dalam menara untuk bermalam, dan tiada unggun api di luar. Bahawa kereta kuda singgah di rumah tumpangan tepi jalan dengan cara yang sama ialah cadangan. Tiada apa yang berubah pada harinya, kerana ia masih dikira dengan bulatan."
+ },
+ "7ea8e968f3db": {
+  "en": "Where the roads meet the streets →",
+  "t": "Tempat jalan raya bertemu jalan bandar →"
+ },
+ "807b4e0ca557": {
+  "en": "Now the hour matters to everybody:",
+  "t": "Kini jam berapa itu penting bagi semua:"
  },
  "85ae3f26c545": {
   "en": "<strong>Traders</strong> move along the road circles, a circle a day (chapter 09).",
@@ -55,21 +87,69 @@
   "en": "Close by",
   "t": "Dari dekat"
  },
+ "9abef07852c1": {
+  "en": "Who exactly is crossing a square isn't worked out from the date. Those people are only there to look at, and no game has to agree on them. How many are out does follow the clock, as the next part says.",
+  "t": "Siapa sebenarnya yang sedang menyeberangi dataran tidak dikira daripada tarikh. Orang-orang itu ada di sana hanya untuk dilihat, dan tiada permainan yang perlu bersetuju tentang mereka. Tetapi berapa ramai yang berada di luar memang mengikut jam, seperti yang diceritakan bahagian seterusnya."
+ },
+ "a9f360203ceb": {
+  "en": "At first the Wingas slept at night as well. A letter has a fixed number of days, so they had to hurry by day to make up for it, and for each trip the Atlas weighed which nights they could afford. Deovandski saw it and explained what the rest stops are for: \"The idea of the rest stop is that the same letter can be exchanged to another winga and that keeps on flying. That's the whole point of the resting stops, so that people are there to help exchange the letters around to keep it going\" (2026-12-26).",
+  "t": "Pada mulanya Winga juga tidur pada waktu malam. Sepucuk surat mempunyai bilangan hari yang tetap, jadi ia terpaksa bergegas pada waktu siang untuk mengejarnya, dan bagi setiap perjalanan Atlas menimbang malam mana yang mampu digunakan untuk tidur. Deovandski melihatnya dan menerangkan apa gunanya tempat persinggahan: “Idea tempat persinggahan ialah surat yang sama boleh ditukar kepada Winga lain dan yang itu terus terbang. Itulah tujuan tempat persinggahan, supaya ada orang di sana untuk membantu menukar surat supaya ia terus berjalan” (2026-12-26)."
+ },
  "acb824004c39": {
   "en": "<strong>Clouds and rain</strong> can be drawn over all of it from the same date (chapter 11).",
   "t": "<strong>Awan dan hujan</strong> boleh dilukis di atas semuanya daripada tarikh yang sama (bab 11)."
+ },
+ "b3c5e76213b7": {
+  "en": "So the Atlas looks for the water instead. It has a rough copy of the map's picture, which says for every spot whether it's water, grass or sand. Where a city's own picture lies over the map (chapter 04), its shore counts instead, because that is the one people see. A small search finds the cheapest way from one circle to the next, where land costs twelve times as much as water, and keeping a little away from the shore is cheaper still. At a circle on land the boat lies on the nearest water. Eight stretches needed a hand, because trees or a lighthouse hide the river on the picture. In two places the map has no water at all: the last piece to Fork Point, and between Endlessfog and Endlessboil. There, and from a road down to its river, the trader is shown with a wagon.",
+  "t": "Jadi Atlas mencari airnya. Ia mempunyai salinan kasar gambar peta, yang memberitahu bagi setiap titik sama ada ia air, rumput atau pasir. Di tempat gambar sebuah bandar itu sendiri menutupi peta (bab 04), tebing gambar itulah yang dikira, kerana itulah yang dilihat orang. Satu carian kecil mencari jalan paling murah dari satu bulatan ke bulatan seterusnya, dengan daratan dua belas kali lebih mahal daripada air, dan menjauhi tebing sedikit lebih murah lagi. Pada bulatan di darat, bot berada di air yang terdekat. Lapan ruas memerlukan bantuan tangan, kerana pokok atau rumah api menutupi sungai pada gambar. Di dua tempat peta langsung tiada air: bahagian terakhir ke Fork Point, dan antara Endlessfog dengan Endlessboil. Di situ, dan dari jalan turun ke sungainya, pedagang ditunjukkan dengan kereta kuda."
  },
  "b4b0c45763ce": {
   "en": "How many there are, and how often one leaves, are proposals. The lore says how fast a trader travels, but not how many there are.",
   "t": "Berapa bilangannya, dan berapa kerap ada yang berlepas, masih cadangan. Lore mengatakan betapa laju seorang pedagang mengembara, tetapi bukan berapa ramai mereka."
  },
+ "b7ce4a5fb2fc": {
+  "en": "So the bird rests and the letter doesn't. A Winga lands, somebody moves the letters to the pouch of a fresh one, and that one is off within the hour. The tired one stays behind for a few hours. It works the way the riders of the Pony Express did, who changed horses at every station. It also made the sum simpler: the letters go at one pace, day and night, and land on the day that the mail rule always said.",
+  "t": "Jadi burungnya berehat dan suratnya tidak. Seekor Winga mendarat, seseorang memindahkan surat ke dalam pundi seekor yang segar, dan yang itu berlepas dalam masa sejam. Yang letih tinggal beberapa jam. Caranya seperti penunggang Pony Express, yang menukar kuda di setiap stesen. Pengiraannya juga menjadi lebih mudah: surat berjalan pada satu kadar, siang dan malam, dan tiba pada hari yang sejak dahulu disebut oleh peraturan mel."
+ },
+ "b86ec2a53d6d": {
+  "en": "One Winga carries several letters in the small pouch on its back. How many depends on what is written, and on what else is in there.",
+  "t": "Seekor Winga membawa beberapa pucuk surat dalam pundi kecil di belakangnya. Berapa banyak bergantung pada apa yang ditulis, dan pada apa lagi yang ada di dalamnya."
+ },
  "b981565b9c18": {
   "en": "A map that moves · #HusbandOutWorld",
   "t": "Peta yang bergerak · #HusbandOutWorld"
  },
+ "bacf50c3ef96": {
+  "en": "<strong>People</strong> go home at dusk. Few are left in the streets at midnight.",
+  "t": "<strong>Orang ramai</strong> pulang ketika senja. Tidak ramai yang tinggal di jalan pada tengah malam."
+ },
+ "bbeb15d98d7a": {
+  "en": "Right to the door",
+  "t": "Terus sampai ke pintu"
+ },
+ "c30b2e5ba081": {
+  "en": "The buttons that slow the days down or speed them up count for all of it. There is one limit. At five seconds a day somebody who kept up would shoot through the streets, so walking and rain follow the speed only part of the way.",
+  "t": "Butang yang memperlahankan atau mempercepat hari berkuat kuasa untuk semuanya. Ada satu had. Pada lima saat sehari, orang yang mengikut rentaknya akan meluru di jalan, jadi jalan kaki dan hujan hanya mengikut kelajuan itu sebahagiannya."
+ },
  "d4dbda0c0558": {
   "en": "Deovandski asked for \"more dynamic elements to the map to make the world feel alive\" (2026-12-26): Flingas, Wingas and traders. \"Since the world is so vast, we could start with simple black dots representing movement, which then zoom in to reveal detailed animations at different levels.\"",
   "t": "Deovandski meminta “lebih banyak elemen dinamik pada peta supaya dunianya terasa hidup” (2026-12-26): Flinga, Winga dan pedagang. “Oleh sebab dunianya sangat luas, kita boleh mula dengan titik hitam ringkas yang mewakili pergerakan, kemudian apabila dizum, muncul animasi terperinci pada tahap yang berbeza.”"
+ },
+ "ddb53a7d08ca": {
+  "en": "Everybody on one clock",
+  "t": "Semua orang dengan satu jam"
+ },
+ "df3e99dc6e8a": {
+  "en": "A road circle counts a day. It doesn't say where a bed is. The seven Sunpathing Towers in the desert stand beside their circles, and the last of them farther away than the next circle is. So a Winga that came down to rest did it next to the tower, and wagons passed it by. Deovandski noticed: \"it would make more sense to actually have that go into the towers where the wynga themselves goes there\" (2026-12-30).",
+  "t": "Satu bulatan jalan mengira satu hari. Ia tidak mengatakan di mana ada katil. Tujuh Menara Sunpathing di padang pasir berdiri di sebelah bulatannya, dan yang terakhir lebih jauh daripada bulatan yang seterusnya. Jadi Winga yang turun untuk berehat melakukannya di sebelah menara, dan kereta kuda melepasinya begitu sahaja. Deovandski perasan: “lebih masuk akal kalau ia betul-betul masuk ke dalam menara, tempat Winga itu sendiri pergi” (2026-12-30)."
+ },
+ "e9a71cc40b5d": {
+  "en": "<strong>Traders</strong> set out at sunrise and are at the next road circle by sunset. That is the travel rule that was there already: a circle a day, and a night at each. A small campfire shows where they sleep, and everybody on a boat has a bunk.",
+  "t": "<strong>Pedagang</strong> bertolak ketika matahari terbit dan berada di bulatan jalan yang seterusnya menjelang matahari terbenam. Itulah peraturan perjalanan yang sudah ada: satu bulatan sehari, dan satu malam di setiap satu. Unggun api kecil menunjukkan tempat mereka tidur, dan semua orang di atas bot mempunyai katil."
+ },
+ "f14a317010a0": {
+  "en": "<strong>Wingas</strong> fly from embassy to embassy along the roads and the coast, and on a few ways of their own, never over the open ocean, and take exactly as long as the mail rule says (chapter 09). In a storm they wait for a day, as the letters do.",
+  "t": "<strong>Winga</strong> terbang dari kedutaan ke kedutaan menyusuri jalan dan pantai, dan melalui beberapa laluan miliknya sendiri, tidak pernah di atas lautan terbuka, dan mengambil masa tepat seperti yang dikatakan peraturan mel (bab 09). Ketika ribut ia menunggu sehari, sama seperti surat."
  },
  "f1581c15fd8b": {
   "en": "If a trader leaves one town on a certain day, and the road has six circles, and a circle is a day, then where the trader is on day four needs no memory. It's a sum. Turn the clock back a year, and the same trader is on the same road again.",

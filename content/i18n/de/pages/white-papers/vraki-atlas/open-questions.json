@@ -3,13 +3,53 @@
   "en": "Question",
   "t": "Frage"
  },
+ "0096b2541b83": {
+  "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
+  "t": "Was ist auf den Stockwerken über der Halle in der Burg von Tolerideme? Was dort gezeichnet ist, ist ein Vorschlag"
+ },
+ "1fc95dcf88cf": {
+  "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
+  "t": "Wie groß sind Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair und Hifuna in Metern? Ihre Maßstäbe sind Schätzungen"
+ },
+ "2b4dc967b1bb": {
+  "en": "How wide is the basin of Sanbi's fountain, and does the fish look away from the castle?",
+  "t": "Wie breit ist das Becken des Brunnens von Sanbi, und schaut der Fisch von der Burg weg?"
+ },
  "2c8e6c042456": {
   "en": "How often does it rain in each climate, and how warm is the desert?",
   "t": "Wie oft regnet es in jedem Klima, und wie warm ist die Wüste?"
  },
+ "3508440466dc": {
+  "en": "How empty do the streets get at night?",
+  "t": "Wie leer werden die Straßen nachts?"
+ },
+ "36e63ce8a8c8": {
+  "en": "Are the eight medieval shops beside the blacksmith right, and does a town have one when four of its people work in that trade?",
+  "t": "Stimmen die acht mittelalterlichen Läden neben dem Schmied, und hat eine Stadt einen davon, wenn vier ihrer Leute in diesem Gewerbe arbeiten?"
+ },
+ "3855cacadb3c": {
+  "en": "Does a small road to a village take a traveller days, and how many?",
+  "t": "Kostet eine kleine Straße zu einem Dorf Reisende Tage, und wie viele?"
+ },
+ "3efc281778e6": {
+  "en": "How large are the houses in the villages of the Tolerideme Kingdom, and do they have one floor or two?",
+  "t": "Wie groß sind die Häuser in den Dörfern des Königreichs Tolerideme, und haben sie ein Stockwerk oder zwei?"
+ },
+ "47927c0b090f": {
+  "en": "← Things to walk around",
+  "t": "← Dinge, um die man herumgehen kann"
+ },
  "4d4639236b15": {
   "en": "What are the 54 unnamed villages called?",
   "t": "Wie heißen die 54 namenlosen Dörfer?"
+ },
+ "57b2feb87df8": {
+  "en": "How deep is an ordinary house in Sanbi, and in Tolerideme?",
+  "t": "Wie tief ist ein gewöhnliches Haus in Sanbi, und in Tolerideme?"
+ },
+ "5afe38d4fc8b": {
+  "en": "Do Sanbi's street lamps stand 5 metres apart, and on every wide road?",
+  "t": "Stehen Sanbis Straßenlaternen 5 Meter auseinander, und an jeder breiten Straße?"
  },
  "5b54b5a14ce6": {
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
@@ -19,6 +59,14 @@
   "en": "Are the bandits' levels right in the years before and after 1039 A.G.? They are worked out",
   "t": "Stimmen die Banditenstufen in den Jahren vor und nach 1039 A.G.? Sie sind berechnet"
  },
+ "733ed4422b18": {
+  "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
+  "t": "Ist eine große Straße in Sanbi 6 Meter breit und eine kleine 3?"
+ },
+ "7b053ab47ef9": {
+  "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
+  "t": "Ist Forway so groß, wie es gezeichnet ist (39 Meter pro Einheit), oder so, wie seine Bewohner es bräuchten (etwa 22)?"
+ },
  "8cfc90c1a63c": {
   "en": "Which of the 3,760 proposed spots in the layouts are right? They are checked town by town",
   "t": "Welche der 3.760 vorgeschlagenen Stellen in den Grundrissen stimmen? Sie werden Stadt für Stadt geprüft"
@@ -26,6 +74,18 @@
  "8e21504b93b8": {
   "en": "At what hour do Wingas leave an embassy?",
   "t": "Um wie viel Uhr verlassen Wingas eine Botschaft?"
+ },
+ "9f1abbf658cc": {
+  "en": "Where exactly does somebody stand to see each of the 88 pictures of the novels?",
+  "t": "Wo genau muss man stehen, um jedes der 88 Bilder der Romane zu sehen?"
+ },
+ "ab4ab02247f3": {
+  "en": "How warm is the desert, and how high are the mountains that the World Lore gives no height for?",
+  "t": "Wie warm ist die Wüste, und wie hoch sind die Berge, für die die Weltlore keine Höhe nennt?"
+ },
+ "b347dd603391": {
+  "en": "How far do a Big Winga's wings reach, and how fast and how high does it fly? The Atlas has 7.5 metres, 12 metres a second (28 in a hurry) and 120 metres",
+  "t": "Wie weit spannen sich die Flügel einer Großen Winga, und wie schnell und wie hoch fliegt sie? Der Atlas hat 7,5 Meter, 12 Meter pro Sekunde (28 in Eile) und 120 Meter"
  },
  "b6ff78184e46": {
   "en": "Inspired by →",
@@ -35,21 +95,45 @@
   "en": "How many ruined rooms does Bahyum Castle have at least, and how rare is a brand-new room?",
   "t": "Wie viele verfallene Räume hat Burg Bahyum mindestens, und wie selten ist ein nagelneuer Raum?"
  },
+ "b8fb01af912a": {
+  "en": "Does a straight flight count a road circle about every 100 km?",
+  "t": "Zählt ein gerader Flug etwa alle 100 km einen Straßenkreis?"
+ },
  "be11dfa895ef": {
   "en": "How many traders, Wingas and Flingas should be on the map, and how often does one leave?",
   "t": "Wie viele Händler, Wingas und Flingas sollten auf der Karte sein, und wie oft bricht einer auf?"
+ },
+ "c0066f379d5d": {
+  "en": "Does every village of Sanbi have white walls and blue roofs, as the one in volume 2 does?",
+  "t": "Hat jedes Dorf von Sanbi weiße Wände und blaue Dächer, wie das in Band 2?"
  },
  "c333d369faeb": {
   "en": "Open questions · #HusbandOutWorld",
   "t": "Offene Fragen · #HusbandOutWorld"
  },
+ "c72e3689da65": {
+  "en": "Does a Time Keeper far in the east show another time than one in Forway?",
+  "t": "Zeigt ein Zeitmesser weit im Osten eine andere Zeit als einer in Forway?"
+ },
  "cd7c21103aa4": {
   "en": "Is a steady good always sold at the ceiling price of its grant?",
   "t": "Wird eine stabile Ware immer zum Höchstpreis ihrer Bewilligung verkauft?"
  },
+ "d28b65d33201": {
+  "en": "Are all of Sanbi's streets cobblestone, or only the ones by the castle?",
+  "t": "Haben alle Straßen von Sanbi Kopfsteinpflaster, oder nur die an der Burg?"
+ },
+ "daa8736de4f0": {
+  "en": "How far does Sanbi's fountain stand from the castle's gate? It is drawn at 11 metres",
+  "t": "Wie weit steht Sanbis Brunnen vom Burgtor entfernt? Gezeichnet ist er in 11 Metern"
+ },
  "db2737cae7f6": {
   "en": "← A map that moves",
   "t": "← Eine Karte, die sich bewegt"
+ },
+ "e94c4aad7af3": {
+  "en": "Which of the 4,105 proposed spots in the layouts are right? They are checked town by town",
+  "t": "Welche der 4.105 vorgeschlagenen Stellen in den Grundrissen stimmen? Sie werden Stadt für Stadt geprüft"
  },
  "ea18b58af56c": {
   "en": "kept current",
@@ -58,5 +142,9 @@
  "fabd04343cd3": {
   "en": "Can weather delay a Winga?",
   "t": "Kann das Wetter einen Winga aufhalten?"
+ },
+ "faf587b6dc15": {
+  "en": "How large is the planet, and how many days are there from one full moon to the next?",
+  "t": "Wie groß ist der Planet, und wie viele Tage liegen zwischen einem Vollmond und dem nächsten?"
  }
 }

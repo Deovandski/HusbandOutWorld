@@ -7,6 +7,18 @@
   "en": "What was asked",
   "t": "무엇을 부탁받았나"
  },
+ "19732b0340eb": {
+  "en": "At first the people in the streets went by real seconds. So did the rain. That was fine until the map got a day and a night (chapter 15): then a street was as busy at midnight as at noon, and Wingas and traders went on through the dark as if nothing had changed. Deovandski asked to \"synch up all elements on screen like winga, flinga, merchants to the time\" (2026-12-26).",
+  "t": "처음에는 거리의 사람들이 실제 초에 맞춰 움직였습니다. 비도 그랬습니다. 지도에 낮과 밤(15장)이 생기기 전까지는 괜찮았습니다. 그런데 생기고 나니 거리는 한밤중에도 한낮만큼 붐볐고, 윙가와 상인은 아무것도 달라지지 않은 것처럼 어둠 속을 계속 갔습니다. Deovandski는 \"윙가, 플링가, 상인 같은 화면의 모든 요소를 시간에 맞춰 줘\"라고 했습니다(2026-12-26)."
+ },
+ "210f4431b9e2": {
+  "en": "Boats had the opposite trouble. They went from circle to circle in a straight line, and \"near Forway\" one \"went into the land\". A check of every waterway found 23 circles that are drawn on a shore, on an island or in the middle of a forest, and many more lines that cut across a corner of land. The circles couldn't move, because every game counts days and fares with them.",
+  "t": "배는 반대 문제를 겪었습니다. 서클에서 서클로 곧장 갔는데, \"포웨이 근처에서\" 한 척이 \"땅으로 들어갔\"습니다. 모든 물길을 확인하니 물가나 섬, 숲 한가운데에 그려진 서클이 23개 나왔고, 땅 모퉁이를 가로지르는 선은 훨씬 더 많았습니다. 모든 게임이 서클로 날수와 삯을 세기 때문에 서클을 옮길 수는 없었습니다."
+ },
+ "27dfd666fa1a": {
+  "en": "<strong>Wingas</strong> fly on in the dark. At every stop a fresh one takes the letters.",
+  "t": "<strong>윙가</strong>는 어둠 속에서도 계속 납니다. 쉼터마다 기운 찬 한 마리가 편지를 넘겨받습니다."
+ },
  "34d6d7d453da": {
   "en": "How much is enough",
   "t": "얼마면 충분한가"
@@ -18,6 +30,10 @@
  "36dd6b0ad026": {
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "지도가 마을의 그림(04장)을 보여 줄 만큼 가까워지면, 생명은 그 안으로 옮겨 갑니다. 상인들은 그림 파일에 적힌 마을의 출입로로 들어오고, 물길이면 배로 들어옵니다. 사람들은 대체로 파일이 거리로 표시한 칸 위를 걷습니다. 거리가 닿지 않는 곳에서는 빈터를 가로지르지만, 지붕 위나 물속으로는 절대 가지 않습니다. 큰 마을은 많게는 70명, 가장 작은 마을도 적어도 네 명을 보여 줍니다."
+ },
+ "47d69befdc23": {
+  "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
+  "t": "이제는 모든 상인의 여정을 지도 전체에서 따라가는 테스트가 있고, 배가 몇 걸음 넘게 땅 위에 있으면 실패합니다."
  },
  "4ef1a12629fa": {
   "en": "The people in the streets are the one exception to the rule above. They go by real seconds and not by the date, because they are only there to look at. No game has to agree on who is crossing a square.",
@@ -31,6 +47,10 @@
   "en": "From far away everything is a black dot. Closer, a dot becomes a small drawing, and then a larger one.",
   "t": "멀리서는 모든 것이 검은 점입니다. 가까이 가면 점은 작은 그림이 되고, 이어서 더 큰 그림이 됩니다."
  },
+ "5b74481aaaae": {
+  "en": "<strong>Flingas</strong> never land, so they fly on.",
+  "t": "<strong>플링가</strong>는 결코 내려앉지 않으니 계속 납니다."
+ },
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>플링가</strong>에게는 정해진 경로가 없습니다. 세계관이 주지 않았기 때문입니다. 저마다 열나흘에 걸쳐 한 곳에서 다음 곳으로 가고, 때로는 며칠씩 도시 위를 맴돌며, 결코 땅에 내려앉지 않습니다. 겨울에는 대개 떠나고 없습니다."
@@ -42,6 +62,18 @@
  "72c0b4ac9b1e": {
   "en": "<strong>Wingas</strong> fly from embassy to embassy in a straight line, and take exactly as long as the mail rule says.",
   "t": "<strong>윙가</strong>는 대사관에서 대사관으로 곧장 날아가며, 우편 규칙이 말하는 시간만큼 정확히 걸립니다."
+ },
+ "74dadfbaa0c2": {
+  "en": "Now a Winga flies to the rest stop itself, whether it's a tower, an inn, a lighthouse or a village. A wagon goes into the tower for the night, and there is no campfire outside. That wagons turn in at the road inns the same way is a proposal. Nothing about the days changed, because they are still counted by the circles.",
+  "t": "이제 윙가는 탑이든 여관이든 등대든 마을이든 쉼터 그 자체로 날아갑니다. 수레는 밤이 되면 탑 안으로 들어가고, 밖에는 모닥불이 없습니다. 수레가 길가 여관에도 같은 방식으로 들어가는 것은 제안입니다. 날수는 아무것도 바뀌지 않았습니다. 여전히 서클로 세기 때문입니다."
+ },
+ "7ea8e968f3db": {
+  "en": "Where the roads meet the streets →",
+  "t": "길이 거리와 만나는 곳 →"
+ },
+ "807b4e0ca557": {
+  "en": "Now the hour matters to everybody:",
+  "t": "이제는 시각이 모두에게 중요합니다."
  },
  "85ae3f26c545": {
   "en": "<strong>Traders</strong> move along the road circles, a circle a day (chapter 09).",
@@ -55,21 +87,69 @@
   "en": "Close by",
   "t": "가까이에서"
  },
+ "9abef07852c1": {
+  "en": "Who exactly is crossing a square isn't worked out from the date. Those people are only there to look at, and no game has to agree on them. How many are out does follow the clock, as the next part says.",
+  "t": "광장을 가로지르는 사람이 정확히 누구인지는 날짜로 계산하지 않습니다. 그 사람들은 보는 재미를 위해 있을 뿐이라, 어떤 게임도 서로 맞출 필요가 없습니다. 다만 밖에 몇 명이 나와 있는지는 시계를 따르며, 다음 부분에서 이야기합니다."
+ },
+ "a9f360203ceb": {
+  "en": "At first the Wingas slept at night as well. A letter has a fixed number of days, so they had to hurry by day to make up for it, and for each trip the Atlas weighed which nights they could afford. Deovandski saw it and explained what the rest stops are for: \"The idea of the rest stop is that the same letter can be exchanged to another winga and that keeps on flying. That's the whole point of the resting stops, so that people are there to help exchange the letters around to keep it going\" (2026-12-26).",
+  "t": "처음에는 윙가도 밤에 잤습니다. 편지는 걸리는 날수가 정해져 있어서 낮에 서둘러 메워야 했고, Atlas는 여행마다 어느 밤을 잘 수 있는지 따졌습니다. Deovandski가 그것을 보고 쉼터가 무엇을 위한 것인지 설명했습니다. \"쉼터의 취지는 같은 편지를 다른 윙가에게 넘겨서 그 윙가가 계속 날아가는 거야. 쉼터의 의미가 바로 그거지. 편지 넘기는 걸 도와서 계속 가게 해 줄 사람들이 거기 있는 거야\"(2026-12-26)."
+ },
  "acb824004c39": {
   "en": "<strong>Clouds and rain</strong> can be drawn over all of it from the same date (chapter 11).",
   "t": "<strong>구름과 비</strong>도 같은 날짜로 그 모든 것 위에 그릴 수 있습니다(11장)."
+ },
+ "b3c5e76213b7": {
+  "en": "So the Atlas looks for the water instead. It has a rough copy of the map's picture, which says for every spot whether it's water, grass or sand. Where a city's own picture lies over the map (chapter 04), its shore counts instead, because that is the one people see. A small search finds the cheapest way from one circle to the next, where land costs twelve times as much as water, and keeping a little away from the shore is cheaper still. At a circle on land the boat lies on the nearest water. Eight stretches needed a hand, because trees or a lighthouse hide the river on the picture. In two places the map has no water at all: the last piece to Fork Point, and between Endlessfog and Endlessboil. There, and from a road down to its river, the trader is shown with a wagon.",
+  "t": "그래서 Atlas는 대신 물을 찾습니다. 지도 그림의 거친 사본이 있어서, 모든 지점이 물인지 풀인지 모래인지 알 수 있습니다. 도시의 자체 그림이 지도 위에 놓인 곳(04장)에서는 그 물가를 씁니다. 사람들이 보는 것이 그쪽이기 때문입니다. 작은 탐색이 한 서클에서 다음 서클까지 가장 싼 길을 찾는데, 땅은 물보다 열두 배 비싸고, 물가에서 조금 떨어지면 더 쌉니다. 땅 위에 있는 서클에서는 배가 가장 가까운 물에 섭니다. 여덟 구간은 손으로 도와야 했습니다. 그림에서 나무나 등대가 강을 가리기 때문입니다. 두 곳에는 지도에 물이 아예 없습니다. 포크 포인트로 가는 마지막 부분, 그리고 엔들리스포그와 엔들리스보일 사이입니다. 그곳과, 길에서 강으로 내려가는 곳에서는 상인이 수레와 함께 나옵니다."
  },
  "b4b0c45763ce": {
   "en": "How many there are, and how often one leaves, are proposals. The lore says how fast a trader travels, but not how many there are.",
   "t": "얼마나 많은지, 얼마나 자주 떠나는지는 제안입니다. 설정은 상인이 얼마나 빨리 여행하는지는 말하지만, 몇 명인지는 말하지 않습니다."
  },
+ "b7ce4a5fb2fc": {
+  "en": "So the bird rests and the letter doesn't. A Winga lands, somebody moves the letters to the pouch of a fresh one, and that one is off within the hour. The tired one stays behind for a few hours. It works the way the riders of the Pony Express did, who changed horses at every station. It also made the sum simpler: the letters go at one pace, day and night, and land on the day that the mail rule always said.",
+  "t": "그래서 새는 쉬고 편지는 쉬지 않습니다. 윙가가 내려앉으면 누군가 편지를 기운 찬 윙가의 주머니로 옮기고, 그 윙가는 한 시간 안에 떠납니다. 지친 쪽은 몇 시간 남아 쉽니다. 역마다 말을 갈아탔던 포니 익스프레스의 기수들과 같은 방식입니다. 계산도 더 간단해졌습니다. 편지는 밤낮으로 한 가지 속도로 가고, 우편 규칙이 늘 말해 온 바로 그날에 도착합니다."
+ },
+ "b86ec2a53d6d": {
+  "en": "One Winga carries several letters in the small pouch on its back. How many depends on what is written, and on what else is in there.",
+  "t": "윙가 한 마리는 등에 멘 작은 주머니에 편지를 여러 통 넣고 다닙니다. 몇 통인지는 무엇이 쓰여 있는지, 그 안에 또 무엇이 있는지에 달렸습니다."
+ },
  "b981565b9c18": {
   "en": "A map that moves · #HusbandOutWorld",
   "t": "움직이는 지도 · #HusbandOutWorld"
  },
+ "bacf50c3ef96": {
+  "en": "<strong>People</strong> go home at dusk. Few are left in the streets at midnight.",
+  "t": "<strong>사람들</strong>은 해 질 녘에 집으로 갑니다. 한밤중 거리에는 거의 남지 않습니다."
+ },
+ "bbeb15d98d7a": {
+  "en": "Right to the door",
+  "t": "문 앞까지"
+ },
+ "c30b2e5ba081": {
+  "en": "The buttons that slow the days down or speed them up count for all of it. There is one limit. At five seconds a day somebody who kept up would shoot through the streets, so walking and rain follow the speed only part of the way.",
+  "t": "하루를 느리게 하거나 빠르게 하는 단추는 이 모든 것에 적용됩니다. 한계가 하나 있습니다. 하루가 5초일 때 그대로 따라가는 사람은 거리를 쏜살같이 지나가게 되므로, 걷기와 비는 속도를 어느 정도까지만 따라갑니다."
+ },
  "d4dbda0c0558": {
   "en": "Deovandski asked for \"more dynamic elements to the map to make the world feel alive\" (2026-12-26): Flingas, Wingas and traders. \"Since the world is so vast, we could start with simple black dots representing movement, which then zoom in to reveal detailed animations at different levels.\"",
   "t": "Deovandski는 “세계가 살아 있는 것처럼 느껴지도록 지도에 더 많은 동적인 요소”를 부탁했습니다(2026-12-26). 플링가, 윙가, 상인들입니다. “세계가 워낙 넓으니까, 움직임을 나타내는 단순한 검은 점으로 시작해서, 확대하면 단계마다 자세한 애니메이션이 드러나게 할 수 있을 거야.”"
+ },
+ "ddb53a7d08ca": {
+  "en": "Everybody on one clock",
+  "t": "모두가 하나의 시계로"
+ },
+ "df3e99dc6e8a": {
+  "en": "A road circle counts a day. It doesn't say where a bed is. The seven Sunpathing Towers in the desert stand beside their circles, and the last of them farther away than the next circle is. So a Winga that came down to rest did it next to the tower, and wagons passed it by. Deovandski noticed: \"it would make more sense to actually have that go into the towers where the wynga themselves goes there\" (2026-12-30).",
+  "t": "길의 서클은 하루를 셉니다. 잠자리가 어디인지는 말해 주지 않습니다. 사막의 선패싱 탑 일곱 채는 각자의 서클 옆에 서 있고, 마지막 탑은 다음 서클보다도 멀리 떨어져 있습니다. 그래서 쉬러 내려온 윙가는 탑 옆에서 쉬었고, 수레는 탑을 그냥 지나쳤습니다. Deovandski가 알아차렸습니다. \"윙가가 직접 가는 곳이 거기니까, 실제로 탑 안으로 들어가게 하는 게 더 말이 돼\"(2026-12-30)."
+ },
+ "e9a71cc40b5d": {
+  "en": "<strong>Traders</strong> set out at sunrise and are at the next road circle by sunset. That is the travel rule that was there already: a circle a day, and a night at each. A small campfire shows where they sleep, and everybody on a boat has a bunk.",
+  "t": "<strong>상인</strong>은 해 뜰 때 떠나 해 질 때까지 다음 길의 서클에 닿습니다. 이미 있던 여행 규칙입니다. 하루에 서클 하나, 그리고 서클마다 하룻밤. 작은 모닥불이 어디서 자는지 보여 주고, 배에 탄 사람에게는 모두 침상이 있습니다."
+ },
+ "f14a317010a0": {
+  "en": "<strong>Wingas</strong> fly from embassy to embassy along the roads and the coast, and on a few ways of their own, never over the open ocean, and take exactly as long as the mail rule says (chapter 09). In a storm they wait for a day, as the letters do.",
+  "t": "<strong>윙가</strong>는 길과 해안을 따라, 그리고 자기들만의 몇몇 길로 대사관에서 대사관으로 납니다. 먼바다 위는 결코 날지 않고, 걸리는 날수는 우편 규칙이 말하는 그대로입니다(09장). 폭풍이 치면 하루를 기다리고, 편지도 마찬가지입니다."
  },
  "f1581c15fd8b": {
   "en": "If a trader leaves one town on a certain day, and the road has six circles, and a circle is a day, then where the trader is on day four needs no memory. It's a sum. Turn the clock back a year, and the same trader is on the same road again.",

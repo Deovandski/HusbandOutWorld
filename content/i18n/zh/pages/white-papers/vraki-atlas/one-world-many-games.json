@@ -27,6 +27,10 @@
   "en": "One world, many games · #HusbandOutWorld",
   "t": "一个世界，许多游戏 · #HusbandOutWorld"
  },
+ "28ac611ac5c0": {
+  "en": "That way the HusbandOutWorld repo has the legacy, the novels, the text, while the atlas holds all the \"database\" like items.",
+  "t": "这样 HusbandOutWorld 仓库放旧资料、小说和文字，Atlas 则放所有“数据库”一类的东西。"
+ },
  "2a5ee69df556": {
   "en": "Claude suggested it. It waits",
   "t": "由 Claude 建议。正在等待"
@@ -46,6 +50,10 @@
  "46bd8e0a88e2": {
   "en": "A town that is redrawn on Monday is in the games without anybody typing anything twice.",
   "t": "星期一重画的城镇就进了游戏，没有人需要把任何东西输入两遍。"
+ },
+ "4997925f93f2": {
+  "en": "HusbandOutWorld looks for new work in the Atlas once a day, and keeps one pull request open with whatever it finds.",
+  "t": "HusbandOutWorld 每天一次到 Atlas 里查看有没有新成果，并保持一个拉取请求开着，把找到的东西放进去。"
  },
  "4b7860512bcc": {
   "en": "Deovandski asked for a tool that \"lets me interact with the word map, place points, change things, etc., and then generate a JSON file that I'll drop for you to make it official\" (2026-12-24). That was the map editor. Within two days it had also become the answer to a bigger question: what must be the same everywhere, and what may each game decide?",
@@ -71,6 +79,10 @@
   "en": "The novels and the World Lore",
   "t": "小说和世界观"
  },
+ "5c02cf832a90": {
+  "en": "On 2026-12-27 Deovandski drew a simpler line:",
+  "t": "2026-12-27，Deovandski 画了一条更简单的线："
+ },
  "5fc6810dd81c": {
   "en": "The novels came first, then the World Lore, then the map. After that came Sinoi the Fisherman, a Dungeons &amp; Dragons campaign and The Lenders of Vraki. Each of them needs to know where a village is, how long a road takes and who lives at the end of it. When each one works that out alone, they drift apart: a town moves in one and stays put in another.",
   "t": "先有小说，然后是世界观，再然后是地图。之后又有了 Sinoi the Fisherman、一场 Dungeons &amp; Dragons 战役和 The Lenders of Vraki。它们每一个都需要知道村庄在哪里、一条路要走多久、路的尽头住着谁。如果各自去算，就会渐渐走散：一座城镇在一处挪了位置，在另一处却原地不动。"
@@ -87,13 +99,33 @@
   "en": "What is true in the story. Always wins",
   "t": "故事里的真相。永远以它为准"
  },
+ "6cbdbff5dad5": {
+  "en": "Most of it isn't. A page of the World Lore is sentences, with the reason for a price beside the price and a link to the question that settled it. The website shows those pages, searches them and translates them into 14 languages. Moving them would take the text away from the text.",
+  "t": "大部分并不是。世界观的一页是句子，价钱旁边就是价钱的理由，还有一个链接通向定下它的那个问题。网站显示这些页面，搜索它们，还把它们翻译成 14 种语言。搬走它们，就等于把文字从文字里拿走。"
+ },
+ "6e3ca4188a12": {
+  "en": "decided, 2026-12-24 to 2026-12-27",
+  "t": "已决定，2026-12-24 至 2026-12-27"
+ },
+ "6fd901ef96ec": {
+  "en": "Why the map moved",
+  "t": "地图为什么搬家"
+ },
  "791236e2aa2a": {
   "en": "What it keeps",
   "t": "它保存什么"
  },
+ "803fd151bc12": {
+  "en": "The text: the novels, the World Lore, and every question that Deovandski answered",
+  "t": "文字：小说、世界观，以及 Deovandski 回答过的每一个问题"
+ },
  "83ea5de96cb8": {
   "en": "Deovandski moves something in the editor and saves a file. The file holds only the changes, and says which version of the map they were made on, so it still fits when the map has moved on since.",
   "t": "Deovandski 在编辑器里移动某样东西并保存一个文件。文件里只有改动，并写明是基于哪个版本的地图做的，所以即使地图后来又变了，它仍然对得上。"
+ },
+ "88ed877a4fd7": {
+  "en": "The change goes into the Atlas as a pull request. Deovandski reads it and merges it.",
+  "t": "改动以拉取请求的形式进入 Atlas。Deovandski 阅读并合并它。"
  },
  "89867c0e444e": {
   "en": "The lore already says it. The line names the source",
@@ -102,6 +134,10 @@
  "8d13901ee844": {
   "en": "The town layouts use two more exact words for what comes from a drawing: <em>drawn</em> is on Deovandski's own maps, and <em>stated</em> is in the lore's text.",
   "t": "城镇布局对来自图画的内容用了两个更精确的词：<em>绘制</em>指在 Deovandski 自己的地图上，<em>有明文</em>指在世界观的文字里。"
+ },
+ "8ef25243a72a": {
+  "en": "The move has one cost. Some numbers are written in the lore too, such as what a seat on a wagon costs. Such a number now has to change in two repositories, once as a number and once in a sentence. The lore still wins, and the daily copy reminds whoever merges it to look at the sentence.",
+  "t": "搬家有一个代价。有些数字也写在世界观里，比如马车上一个座位多少钱。这样的数字现在要在两个仓库里改，一次改数字，一次改句子。世界观仍然说了算，每天的副本会提醒合并它的人去看一看那个句子。"
  },
  "91db15ff8969": {
   "en": "A program reads the file and says what it would change, and where two changes clash. Nothing is written yet.",
@@ -118,6 +154,10 @@
  "b01e66972ead": {
   "en": "Small rules that turned out to matter",
   "t": "后来发现很重要的小规则"
+ },
+ "bbec95bc4ac6": {
+  "en": "But some numbers stood only in a sentence, and each game had typed its own copy. There were two such lists: the calendar, and the 38 creatures with a size and a price for whoever catches them. Both are files in the Atlas now, and the sentences stay where they were. What each ball is worth was already among the travel rules.",
+  "t": "但有些数字只写在句子里，每个游戏都自己打了一份。这样的清单有两份：日历，以及 38 种有大小、也有渔获价钱的生物。两份现在都是 Atlas 里的文件，句子留在原处。每种球值多少，本来就在旅行规则里。"
  },
  "bc481c9618d0": {
   "en": "Much of the work is filling gaps. The World Lore may say that a town has a market and not where it stands. A program can suggest a spot, but a suggestion must never pass for lore. So every line of every list says whose word it is:",
@@ -151,13 +191,37 @@
   "en": "The games take it from there the next time they are built.",
   "t": "各款游戏在下次构建时从那里取用。"
  },
+ "ec3b1c84b609": {
+  "en": "The same day Deovandski asked about the World Lore's own pages, such as the one on the economy: “For the data that is on me files like economy.md, check into us also moving that over to the atlas... If makes sense.” So every page was read for things that are really data.",
+  "t": "同一天，Deovandski 问起世界观自己的页面，例如讲经济的那一页：“至于像 economy.md 这种 .md 文件里的数据，看看能不能也搬到 Atlas 去……如果说得通的话。”于是每一页都读了一遍，找出其实是数据的东西。"
+ },
+ "ed64d2fa8c8c": {
+  "en": "The numbers inside the sentences",
+  "t": "句子里面的数字"
+ },
+ "ee17d39d6163": {
+  "en": "What makes a thing data is whether it can be checked without reading a sentence. The spot of a village, the border of a forest and the price of a seat can. Who is whose sister can't: that list quotes the line of the novel that says so, and a program compares the two. So the map, the zones, the waters, the homes of the animals, the travel rules and the paths moved, and the lists that quote the books stayed with the books.",
+  "t": "一样东西算不算数据，看的是不读句子能不能核对它。村庄的位置、森林的边界、座位的价钱都可以。谁是谁的妹妹就不行：那份清单引用小说里说明这件事的那一行，由程序比较两边。所以地图、区域、水域、动物的家、旅行规则和路径搬走了，引用书的清单留在书旁边。"
+ },
+ "ef91c5a54d38": {
+  "en": "For the first days the official map lived in HusbandOutWorld, beside the novels, because it had been there before the Atlas. So a village that was moved in the Atlas had to be carried to the other repository, and was copied back at the next build. The home of a fact was not the place where it was changed.",
+  "t": "最初几天，正式地图住在 HusbandOutWorld 里，和小说在一起，因为它在 Atlas 出现之前就在那里。所以在 Atlas 里挪动的一座村庄，得搬到另一个仓库，再在下一次构建时复制回来。一个事实的家，不是改动它的地方。"
+ },
  "f0c18662c469": {
   "en": "<strong>Skip what you don't know.</strong> A game that meets a new kind of thing leaves it out instead of stopping. That way the Atlas can grow before every game has caught up.",
   "t": "<strong>不认识的就跳过。</strong>游戏遇到一种新东西时，会略过它，而不是停下来。这样 Atlas 就能先成长，不必等每款游戏都跟上。"
  },
+ "f34c62e03952": {
+  "en": "The data: the official map, the zones and the travel rules, and what is being worked out, such as town layouts, faction history, people, trade and fact sheets. Also the tools to look at them",
+  "t": "数据：正式的地图、区域和旅行规则，以及正在理清的东西，例如城镇布局、派系历史、人口、贸易和事实清单。还有查看它们的工具"
+ },
  "f6d9b4df6e5c": {
   "en": "Why an Atlas",
   "t": "为什么要有 Atlas"
+ },
+ "f7e5c7aced87": {
+  "en": "A number in two places can drift, so a program reads the sentences too. It finds \"A fisherman is paid 10 to 25 Pearls for one\" under the Sanbi, and compares it with the Atlas. When they differ it says so on the pull request and changes nothing, because only Deovandski knows which one is right. On its first day it compared the two calendars, the 38 creatures and 19 sentences about money and travel, and found no difference.",
+  "t": "一个数字放在两处就可能走样，所以程序也会读句子。它在名叫桑比的那种鱼下面找到“渔夫每条可得 10 至 25 珀尔”，拿它和 Atlas 比较。两边不同时，它会在拉取请求上说明，但什么都不改，因为只有 Deovandski 知道哪个是对的。第一天，它比较了两份日历、38 种生物和 19 句关于钱与旅行的话，没有发现任何不同。"
  },
  "f82a7b0f5eb9": {
   "en": "How a change travels",

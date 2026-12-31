@@ -1,0 +1,118 @@
+{
+ "03ac8e07f46f": {
+  "en": "Nothing may get lost",
+  "t": "Không được mất thứ gì"
+ },
+ "221aec25da40": {
+  "en": "<strong>The other languages.</strong> The lore is read in fifteen. Every word and every name on the map has a key, and a website hands over its own. What isn't translated yet shows in English.",
+  "t": "<strong>Các ngôn ngữ khác.</strong> Lore được đọc bằng mười lăm ngôn ngữ. Mỗi từ và mỗi tên trên bản đồ có một khóa, và trang web trao các từ của mình. Những gì chưa dịch thì hiện bằng tiếng Anh."
+ },
+ "29f67f961869": {
+  "en": "The rest was sorting. What draws the map and what changes it had grown together in one file. Now they are two, and only the editor loads the second.",
+  "t": "Phần còn lại là sắp xếp. Phần vẽ bản đồ và phần thay đổi bản đồ đã mọc chung trong một tệp. Giờ chúng là hai tệp, và chỉ trình chỉnh sửa mới tải tệp thứ hai."
+ },
+ "2f91696bef60": {
+  "en": "<strong>The Dungeon Master's marks.</strong> The circles that a party has traveled, the way they plan to go, and how much snow there is stay in the campaign, and the map shows them.",
+  "t": "<strong>Dấu của Dungeon Master.</strong> Những vòng tròn mà một nhóm đã đi qua, con đường họ định đi, và lượng tuyết vẫn nằm trong chiến dịch, còn bản đồ cho xem chúng."
+ },
+ "34b90f0ce0d5": {
+  "en": "A page also has its own look. The map draws itself in a closed-off part of the page, so the styles of one don't reach the other, and the page hands over only its colours and its typeface.",
+  "t": "Một trang cũng có diện mạo riêng. Bản đồ tự vẽ trong một phần khép kín của trang, nên kiểu dáng của bên này không lan sang bên kia, và trang chỉ trao cho nó màu sắc và phông chữ của mình."
+ },
+ "5437968b7021": {
+  "en": "Deovandski's first idea was to take the map off the lore's website and link to the Atlas. Then it turned out that the campaign depends on it: \"I think we need to take a step back and make a better well rounded solution\". The wish became for the websites to \"share the same world map engine, but with different views and options pre selected by default\" (2026-12-26).",
+  "t": "Ý đầu tiên của Deovandski là gỡ bản đồ khỏi trang web của lore và đặt liên kết sang Atlas. Rồi hóa ra chiến dịch phụ thuộc vào nó: “mình nghĩ là cần lùi lại một bước và làm một giải pháp tốt hơn, trọn vẹn hơn”. Mong muốn trở thành để các trang web “dùng chung một bộ máy bản đồ thế giới, nhưng với các khung nhìn và tùy chọn khác nhau được chọn sẵn theo mặc định” (2026-12-26)."
+ },
+ "61bf701f74ad": {
+  "en": "<strong>The waters, the lands, the economic regions, and where each creature and plant lives.</strong> None of them has a border of its own. Each names the zones it is made of, and the map puts those together: a border that two of them share is there twice, and goes. So the file is 38 KB, and a zone that is reshaped takes everything on it along. The Atlas has these layers now too.",
+  "t": "<strong>Các vùng nước, vùng đất, vùng kinh tế, và nơi mỗi sinh vật và loài cây sinh sống.</strong> Không cái nào có ranh giới riêng. Mỗi cái nêu tên các vùng tạo nên nó, và bản đồ ghép chúng lại: ranh giới mà hai vùng dùng chung xuất hiện hai lần, và biến mất. Vì vậy tệp chỉ 38 KB, và một vùng đổi hình dạng sẽ kéo theo mọi thứ trên nó. Giờ Atlas cũng có những lớp này."
+ },
+ "671ec95d8b4f": {
+  "en": "Layers in groups →",
+  "t": "Các lớp theo nhóm →"
+ },
+ "7fc9c7e0f357": {
+  "en": "Could the map stand alone?",
+  "t": "Bản đồ có thể tự đứng một mình không?"
+ },
+ "8173b310f021": {
+  "en": "The Atlas opens about 1.6 MB of data, and most of that is the streets and houses of 126 places, which only somebody who edits a town needs. The rest holds drafts, notes and questions. A map for readers may not show those, because a reader can't tell a proposal from the lore.",
+  "t": "Atlas mở khoảng 1,6 MB dữ liệu, phần lớn là đường phố và nhà cửa của 126 địa điểm, thứ chỉ người chỉnh sửa thị trấn mới cần. Phần còn lại chứa bản nháp, ghi chú và câu hỏi. Một bản đồ cho người đọc không được hiện những thứ đó, vì người đọc không thể phân biệt đề xuất với lore."
+ },
+ "8bde936aadeb": {
+  "en": "Deovandski chose the third to begin with, and the second after it: \"Shared map first, Astro afterwards\".",
+  "t": "Deovandski chọn cách thứ ba để bắt đầu, rồi cách thứ hai sau đó: “Bản đồ dùng chung trước, Astro sau”."
+ },
+ "9e78f71edfbc": {
+  "en": "The lore's website takes the shared map, then the campaign, and only then is the old map deleted. After that both websites move to the tools that the Atlas is made with.",
+  "t": "Trang web của lore nhận bản đồ dùng chung, rồi đến chiến dịch, và chỉ khi đó bản đồ cũ mới bị xóa. Sau đó cả hai trang web chuyển sang những công cụ dùng để làm Atlas."
+ },
+ "a5ad39d2ab65": {
+  "en": "<strong>The links to the lore.</strong> The map doesn't know any page. A website hands over a list of where each place leads.",
+  "t": "<strong>Các liên kết đến lore.</strong> Bản đồ không biết trang nào cả. Trang web trao cho nó một danh sách cho biết mỗi địa điểm dẫn đến đâu."
+ },
+ "ac2e5bb0ab74": {
+  "en": "It was tried before it was proposed. The Atlas's map ran on an empty page, twice at the same time, after three lines had changed. All three were the same mistake: the map looked for its own parts in the whole page, and with two maps on a page it found the other one's.",
+  "t": "Nó đã được thử trước khi được đề xuất. Bản đồ của Atlas chạy trên một trang trống, hai bản cùng lúc, sau khi đổi ba dòng. Cả ba là cùng một lỗi: bản đồ tìm các bộ phận của mình trong cả trang, và khi có hai bản đồ trên một trang, nó tìm thấy bộ phận của bản kia."
+ },
+ "b29980084f22": {
+  "en": "<strong>The trip planner.</strong> From anywhere to anywhere, with the days and the cost. It was written again without a screen, so that a test can ask it something. Then the old one and the new one planned the same 4,000 random trips, and every circle, day and Pearl was the same. Links to a trip that somebody shared go on working.",
+  "t": "<strong>Công cụ lập hành trình.</strong> Từ bất cứ đâu đến bất cứ đâu, kèm số ngày và chi phí. Nó được viết lại không có màn hình, để một bài kiểm tra có thể hỏi nó. Rồi bản cũ và bản mới lập cùng 4.000 chuyến đi ngẫu nhiên, và mọi vòng tròn, mọi ngày, mọi Pearl đều như nhau. Liên kết đến một chuyến đi mà ai đó đã chia sẻ vẫn tiếp tục dùng được."
+ },
+ "c0f80770b682": {
+  "en": "What another website gets",
+  "t": "Một trang web khác nhận được gì"
+ },
+ "c15cb17e9817": {
+  "en": "← Four seasons on one map",
+  "t": "← Bốn mùa trên một tấm bản đồ"
+ },
+ "c95962c6de78": {
+  "en": "decided, 2026-12-26, and under way",
+  "t": "đã quyết định, 2026-12-26, và đang tiến hành"
+ },
+ "cd4498874940": {
+  "en": "<strong>Rebuild the websites first.</strong> The Atlas is made with other tools than the two websites. With the same tools they could share the map as they share a header. But both websites would be rebuilt before anybody sees a better map, and the lore's website is large, in fifteen languages.",
+  "t": "<strong>Dựng lại các trang web trước.</strong> Atlas được làm bằng công cụ khác với hai trang web. Với cùng công cụ, chúng có thể dùng chung bản đồ như dùng chung phần đầu trang. Nhưng cả hai trang web phải được dựng lại trước khi ai đó thấy một bản đồ tốt hơn, mà trang web của lore thì lớn, với mười lăm ngôn ngữ."
+ },
+ "cf82b8314851": {
+  "en": "<strong>Link to the Atlas.</strong> The least work. But a reader who wants to know where a city is lands in an editor, and the campaign loses the map that its Dungeon Masters mark their journeys on.",
+  "t": "<strong>Liên kết sang Atlas.</strong> Ít việc nhất. Nhưng người đọc muốn biết một thành phố ở đâu lại rơi vào một trình chỉnh sửa, và chiến dịch mất tấm bản đồ mà các Dungeon Master dùng để đánh dấu hành trình."
+ },
+ "cf957913bb5d": {
+  "en": "One map on every website · #HusbandOutWorld",
+  "t": "Một bản đồ trên mọi trang web · #HusbandOutWorld"
+ },
+ "d2358093e698": {
+  "en": "One thing changed on the way. The old planner marked every night at an inn as a proposal, although Deovandski had ruled on the prices since. The new one asks the rule.",
+  "t": "Có một điều đã đổi dọc đường. Công cụ cũ đánh dấu mọi đêm ở quán trọ là đề xuất, dù Deovandski đã phán quyết về giá từ đó đến nay. Công cụ mới hỏi luật."
+ },
+ "d69d82d541f3": {
+  "en": "<strong>Publish the map as files.</strong> The Atlas builds its map twice: once with the editor, and once without it, as a script that any page can load. A website copies the files and says which layers it wants.",
+  "t": "<strong>Công bố bản đồ dưới dạng tệp.</strong> Atlas dựng bản đồ của nó hai lần: một lần có trình chỉnh sửa, một lần không, thành một script mà trang nào cũng tải được. Một trang web sao chép các tệp và nói mình muốn những lớp nào."
+ },
+ "d77c5c0b9da5": {
+  "en": "The Atlas is a map and nothing else, so the wheel can zoom it. In an article that is a trap: somebody scrolls down to read on and zooms into the ocean. So there the wheel and one finger belong to the page until the map is pressed, and a short line says so.",
+  "t": "Atlas là một bản đồ và không gì khác, nên con lăn chuột có thể phóng to nó. Trong một bài viết thì đó là cái bẫy: ai đó cuộn xuống để đọc tiếp lại phóng to vào đại dương. Vậy nên ở đó con lăn và một ngón tay thuộc về trang cho đến khi bản đồ được bấm, và một dòng ngắn nói rõ điều đó."
+ },
+ "ddab201dc7c4": {
+  "en": "So the shared map has a file of its own, picked field by field: the places, roads, zones, the gates of the towns, the approved districts, and the factions as they are in 1039 A.G. It is 225 KB, or 46 KB as it is sent. The danger, the waters and creatures, and the rules of travel are files of their own, for whoever turns that layer on or plans a trip.",
+  "t": "Vì vậy bản đồ dùng chung có tệp riêng, chọn từng trường một: các địa điểm, con đường, vùng, cổng của các thị trấn, các khu đã được duyệt, và các phe phái như vào năm 1039 A.G. Nó nặng 225 KB, hay 46 KB khi gửi đi. Mối nguy, vùng nước và sinh vật, và luật du hành là những tệp riêng, dành cho ai bật lớp đó hoặc lên kế hoạch chuyến đi."
+ },
+ "ec4ea4b108fc": {
+  "en": "The lore's website, husbandoutworld.com, had its own map long before the Atlas. The Vraki West March campaign borrows that one. The Atlas has a newer one, with zones, towns, weather and seasons. So everything that changes about the map had to be built twice.",
+  "t": "Trang web của lore, husbandoutworld.com, đã có bản đồ riêng từ lâu trước Atlas. Chiến dịch Vraki West March mượn bản đồ đó. Atlas có một bản đồ mới hơn, với các vùng, thị trấn, thời tiết và các mùa. Vậy nên mọi thứ thay đổi trên bản đồ đều phải làm hai lần."
+ },
+ "f15dbb7b4ee5": {
+  "en": "A map in the middle of a page",
+  "t": "Một bản đồ ở giữa trang"
+ },
+ "f665acfa547e": {
+  "en": "The lore's own map could do things that the Atlas's couldn't. Before any website changes over, the shared map had to learn them. The list was made first, and then the map was checked against it:",
+  "t": "Bản đồ của lore làm được những thứ mà bản đồ của Atlas không làm được. Trước khi bất kỳ trang web nào chuyển sang, bản đồ dùng chung phải học chúng. Danh sách được lập trước, rồi bản đồ được đối chiếu với nó:"
+ },
+ "fd7ff4478247": {
+  "en": "What comes next",
+  "t": "Tiếp theo là gì"
+ }
+}

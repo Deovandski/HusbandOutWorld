@@ -127,6 +127,10 @@
   "en": "Freeish and Gandew regions",
   "t": "フリーイッシュ地域とガンデュー地域"
  },
+ "2afb1b1d0915": {
+  "en": "There is a bit less chance of bandits on a Shared Wagon, because adventurers and guards often happen to use it too.",
+  "t": "乗合馬車では盗賊に遭う可能性が少し低い。冒険者や衛兵もよくたまたま乗り合わせているからだ。"
+ },
  "2b7c8c465bac": {
   "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
   "t": "ウォーターフォールの昇降機代は、上の街（トレリデメとウィンガレスト方面の道）と下の街（サンビとクルロ方面の道）を行き来する旅が払います。1人20パールです。徒歩の旅人は代わりに崖の道を行きます。無料ですが時間がかかり、上りは約4時間、下りは2時間半です。"
@@ -190,6 +194,10 @@
  "467122e96ae1": {
   "en": "Aquamarine ball: a light-blue faceted coin-like disc with golden swirling arms.",
   "t": "アクアマリンのボール：金色の渦巻く腕が付いた、水色のカット面のある硬貨のような円盤。"
+ },
+ "4745a3a21737": {
+  "en": "The Two Pearl Hostel in Deltacross is the exception: a bed there costs 2 Pearls.",
+  "t": "デルタクロスの真珠ふたつホステルは例外で、ベッドは2パールかかる。"
  },
  "479e7512f3cd": {
   "en": "Days on the Road",
@@ -407,9 +415,17 @@
   "en": "088 (images illustration)",
   "t": "088（イラスト画像）"
  },
+ "a374c573739d": {
+  "en": "Forway pays more for spent Nari Stones, 35 Pearls each, because it makes heavy use of them: they are melted into the nari-glass of its palace and of the embassies, and used for arts, decor and more. A used Nari Stone is a versatile component.",
+  "t": "フォーウェイは使い切ったナリストーンを、1個35パールと高めに買い取る。たくさん使うからだ。宮殿や大使館のナリガラスに溶かし込み、美術や装飾などにも使う。使い終わったナリストーンは使い道の多い素材だ。"
+ },
  "a97fc84fe87e": {
   "en": "Domar Carbey, Wood People and Wingas",
   "t": "ドマー・カーベイ、ウッドピープル、ウィンガ"
+ },
+ "aab6561c49b8": {
+  "en": "Crew protection comes with the Half-Cruro guild's boat or a Private Boat, not with a Shared Boat.",
+  "t": "船員の護衛がつくのはハーフクルロ・ギルドの船か貸切船で、乗合船にはつかない。"
  },
  "ab54cd9fa76a": {
   "en": "There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck.",
@@ -559,6 +575,10 @@
   "en": "An Egua often travels on boats with people. Keeping one costs about a Pearl a day.",
   "t": "エグアはよく人と一緒に船で旅をします。1頭の世話には1日およそ1パールかかります。"
  },
+ "f080ea71e99f": {
+  "en": "Every Shared Boat has a bunk.",
+  "t": "どの乗合船にも寝棚がある。"
+ },
  "f0d211264deb": {
   "en": "Apprentice, per hour",
   "t": "見習い、1 時間あたり"
@@ -566,6 +586,10 @@
  "f118bc6e6f02": {
   "en": "Freeish and Sanbi regions",
   "t": "フリーイッシュ地域とサンビ地域"
+ },
+ "f1b8fb09eb8a": {
+  "en": "A spent Nari Stone sells for half the price of a fresh one.",
+  "t": "使い切ったナリストーンは、新しいものの半額で売れる。"
  },
  "f238ed928fe4": {
   "en": "Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Forway mints every ball, and the city or kingdom's embassy oversees any work done there for Forway's mint; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint.",
@@ -602,5 +626,9 @@
  "fea395274542": {
   "en": "Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G.",
   "t": "100年ごとに、安定価格は1割上がります。端数のないパール単位です。ここに書かれている価格は1000年代 A.G. のものです。"
+ },
+ "ff2b43b8d868": {
+  "en": "There is a campfire along every road on land, free for anyone; on the water, every Shared Boat has a bunk, and whoever has none sleeps on deck.",
+  "t": "陸の道にはどこも沿道に焚き火があり、誰でも無料で使えます。水の上では、どの乗合船にも寝棚があり、寝棚のない人は甲板で眠ります。"
  }
 }

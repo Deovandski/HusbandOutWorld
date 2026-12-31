@@ -127,6 +127,10 @@
   "en": "Freeish and Gandew regions",
   "t": "منطقتي فريئيش وغانديو"
  },
+ "2afb1b1d0915": {
+  "en": "There is a bit less chance of bandits on a Shared Wagon, because adventurers and guards often happen to use it too.",
+  "t": "احتمال قطاع الطرق أقل قليلًا في العربة المشتركة، لأن المغامرين والحراس كثيرًا ما يصادف أن يركبوها أيضًا."
+ },
  "2b7c8c465bac": {
   "en": "Waterfall's elevators are paid by trips that go between the upper city (the roads to Tolerideme and Wingarest) and the lower city (the roads to Sanbi and Cruro): 20 Pearls a person. A walker takes the Cliff Walk instead, for free but slower: about 4 hours up and 2 and a half hours down.",
   "t": "تدفع أجرةَ مصاعد ووترفول الرحلاتُ التي تنتقل بين المدينة العليا (الطرق إلى توليريديمي ووينغاريست) والمدينة السفلى (الطرق إلى سانبي وكرورو): 20 بيرل للشخص. أما الماشي فيسلك ممشى الجرف بدلًا منها، مجانًا لكن أبطأ: نحو 4 ساعات صعودًا وساعتان ونصف نزولًا."
@@ -190,6 +194,10 @@
  "467122e96ae1": {
   "en": "Aquamarine ball: a light-blue faceted coin-like disc with golden swirling arms.",
   "t": "كرة أكوامارين: قرص أزرق فاتح متعدد الأوجه يشبه العملة بأذرع ذهبية ملتفة."
+ },
+ "4745a3a21737": {
+  "en": "The Two Pearl Hostel in Deltacross is the exception: a bed there costs 2 Pearls.",
+  "t": "نُزل اللؤلؤتين في دلتاكروس هو الاستثناء: السرير هناك يكلف 2 بيرل."
  },
  "479e7512f3cd": {
   "en": "Days on the Road",
@@ -407,9 +415,17 @@
   "en": "088 (images illustration)",
   "t": "088 (رسوم)"
  },
+ "a374c573739d": {
+  "en": "Forway pays more for spent Nari Stones, 35 Pearls each, because it makes heavy use of them: they are melted into the nari-glass of its palace and of the embassies, and used for arts, decor and more. A used Nari Stone is a versatile component.",
+  "t": "تدفع فورواي أكثر مقابل أحجار ناري المستهلكة، 35 بيرل للواحد، لأنها تستخدمها بكثرة: تُصهر في الزجاج الناري لقصرها وللسفارات، وتُستخدم في الفنون والزينة وغير ذلك. فحجر ناري المستعمل مكوّن متعدد الاستعمالات."
+ },
  "a97fc84fe87e": {
   "en": "Domar Carbey, Wood People and Wingas",
   "t": "دومار كاربي، والوود بيبول، والوينغا"
+ },
+ "aab6561c49b8": {
+  "en": "Crew protection comes with the Half-Cruro guild's boat or a Private Boat, not with a Shared Boat.",
+  "t": "حماية الطاقم تأتي مع قارب نقابة هاف كرورو أو مع قارب خاص، لا مع قارب مشترك."
  },
  "ab54cd9fa76a": {
   "en": "There is a campfire along every road on land, free for anyone; on the water, travellers sleep on deck.",
@@ -559,6 +575,10 @@
   "en": "An Egua often travels on boats with people. Keeping one costs about a Pearl a day.",
   "t": "كثيرًا ما تسافر الإيغوا على القوارب مع الناس. وتكلّف رعاية الواحدة نحو بيرل واحد في اليوم."
  },
+ "f080ea71e99f": {
+  "en": "Every Shared Boat has a bunk.",
+  "t": "في كل قارب مشترك سرير."
+ },
  "f0d211264deb": {
   "en": "Apprentice, per hour",
   "t": "المتدرّب، في الساعة"
@@ -566,6 +586,10 @@
  "f118bc6e6f02": {
   "en": "Freeish and Sanbi regions",
   "t": "منطقتي فريئيش وسانبي"
+ },
+ "f1b8fb09eb8a": {
+  "en": "A spent Nari Stone sells for half the price of a fresh one.",
+  "t": "يُباع حجر ناري المستهلك بنصف سعر الحجر الجديد."
  },
  "f238ed928fe4": {
   "en": "Balls are the common currency of the four kingdoms (Tolerideme, the Sanbi Kingdom, the Freeish Kingdom and the Gandew Kingdom) and all the participating cities around them. The Prosperity Treaty introduced them in Section #3, since bartering is forbidden between the treaty's parties. Forway mints every ball, and the city or kingdom's embassy oversees any work done there for Forway's mint; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint.",
@@ -602,5 +626,9 @@
  "fea395274542": {
   "en": "Every 100 years, a steady price goes up by a tenth, in whole Pearls. The prices written here are the ones of the 1000s A.G.",
   "t": "كل 100 عام، يرتفع السعر الثابت بمقدار العُشر، بعدد صحيح من البيرل. والأسعار المكتوبة هنا هي أسعار سنوات ⁦1000 A.G.⁩"
+ },
+ "ff2b43b8d868": {
+  "en": "There is a campfire along every road on land, free for anyone; on the water, every Shared Boat has a bunk, and whoever has none sleeps on deck.",
+  "t": "توجد نار مخيم على امتداد كل طريق بري، مجانية للجميع؛ وعلى الماء في كل قارب مشترك سرير، ومن لا سرير له ينام على سطح القارب."
  }
 }

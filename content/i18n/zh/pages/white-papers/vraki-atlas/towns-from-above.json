@@ -7,6 +7,10 @@
   "en": "Looking at them at any distance",
   "t": "在任何距离观看"
  },
+ "0fb655abe23d": {
+  "en": "That sounds like a detail, but the whole thing rests on it. When a street moves, one picture changes and the others don't, so a person can look at the one that did.",
+  "t": "这听起来像个细节，但整件事都建立在它上面。一条街挪了位置，一张图会变，其他的不变，所以人可以只看变了的那一张。"
+ },
  "12ffeedf2e58": {
   "en": "<strong>where the ways out are,</strong> and to which road each one leads;",
   "t": "<strong>出城的路口在哪里，</strong>以及每个路口通向哪条路；"
@@ -14,6 +18,10 @@
  "177a80fba2b7": {
   "en": "Now the world map itself is traced: coasts, rivers, forests and mountains. The country in each picture is cut from that trace at the spot where the town lies. If the map says there are mountains to the south, there are mountains to the south. Where Deovandski knows better than the map, one line says so.",
   "t": "现在描摹的是世界地图本身：海岸、河流、森林和山脉。每张图里的乡野，都从城镇所在的位置按这份描摹裁下来。如果地图说南边有山，南边就有山。Deovandski 比地图更清楚的地方，用一行写明。"
+ },
+ "408495a4055d": {
+  "en": "Tolerideme shows what the program can't guess. Between its streets lie farms of pink Domar Carbey, each with a valley in the middle that people dug for the water. Deovandski's tracking map has them as pink strips with a blue line, so they were traced from it by colour, and the houses stay off them.",
+  "t": "托勒里德梅说明了程序猜不到什么。它的街道之间是粉色多马尔卡贝的农田，每块田中间都有人们为引水挖出的沟谷。Deovandski 的追踪地图把它们画成带一条蓝线的粉色长条，所以就按颜色从那里描了下来，房子则避开它们。"
  },
  "43b52b5fbf36": {
   "en": "<strong>where things are:</strong> the market, the docks, the inn, by an id that never changes;",
@@ -31,9 +39,17 @@
   "en": "Forway from above in pixel art: a round city packed with small roofs, a ring of water around its middle, a dark tower in the centre, and roads leaving in every direction.",
   "t": "像素画的福威俯视图：一座挤满小屋顶的圆形城市，中央环绕着一圈水，正中是一座黑塔，道路向四面八方延伸。"
  },
+ "6d56a30ceec8": {
+  "en": "Forway from above in pixel art: a round city packed with small roofs, a wall with a gate on every road around its middle, a dark palace inside a round moat in the centre, and roads leaving in every direction.",
+  "t": "像素画的福威俯视图：一座挤满小屋顶的圆形城市，中央的城墙在每条路上都开着一道门，正中是一座圆形护城河环绕的深色宫殿，道路向四面八方延伸。"
+ },
  "7386aa6748d9": {
   "en": "The games count on those three. The picture can be replaced by a much better one, and nothing in a game breaks, as long as it has the same size and the same town in it.",
   "t": "游戏靠的就是这三样。图可以换成好得多的一张，只要尺寸相同、画的是同一座城镇，游戏里就什么都不会坏。"
+ },
+ "780566c9b636": {
+  "en": "Two spots of Forway are outside the houses. End Lake, the city's sewage pit, is pressed on its bank, because nobody builds a dock there. The Forway docks are on the lake south-east of the city, where the boat to Triangle leaves. That lake is past the picture's edge, but the country around a town draws together towards the edge, and that brings its shore into sight.",
+  "t": "福威有两个地点在房子之外。恩德湖是城市的污水坑，紧贴在它的岸边，因为没有人会在那里建码头。福威码头在城市东南的湖上，去特赖安格尔的船从那里出发。那片湖在图的边缘之外，但城镇周围的土地越靠近边缘就越收拢，于是湖岸就进入了视野。"
  },
  "78f35a5bb0c2": {
   "en": "Towns from above · #HusbandOutWorld",
@@ -51,6 +67,10 @@
   "en": "The pictures are 640 by 400 pixels. A program reads the layout of a town and draws it: ground, water, walls, streets, houses, trees. It uses no image model, and it doesn't roll dice that nobody can repeat. The same layout always gives the same picture, pixel for pixel.",
   "t": "这些图是 640 乘 400 像素。程序读取一座城镇的布局并把它画出来：地面、水、城墙、街道、房屋、树木。它不用图像模型，也不掷没人能重现的骰子。同一份布局永远给出同一张图，每个像素都一样。"
  },
+ "937a7ce17323": {
+  "en": "At first a castle was a castle: the program had one drawing, and every kingdom got it. Deovandski looked at Sanbi and wanted \"the actual sanbi castle\". So the famous buildings have drawings of their own, made from the pictures the series already has. Sanbi Castle has its ring wall, its long house and its striped towers. Tolerideme's is a tall brick house with white stone bands and a round tower up its front.",
+  "t": "起初，城堡就是城堡：程序只有一张图样，每个王国都用它。Deovandski 看了桑比，想要“真正的桑比城堡”。所以著名的建筑有了自己的图样，依照系列里已有的图来画。桑比城堡有环形的城墙、长长的主屋和带条纹的塔楼。托勒里德梅的是一座高高的砖楼，有白色的石带，正面有一座圆塔。"
+ },
  "9cc4d88feccd": {
   "en": "A game also needs to know what the picture means. So every picture comes with a file that says:",
   "t": "游戏还需要知道图的含义。所以每张图都附有一个文件，说明："
@@ -67,9 +87,17 @@
   "en": "The first pictures ended at the town's edge with whatever grass or sand fitted. Deovandski noticed that Sanbi had a lake in the north, where the world map has a river delta that runs to the ocean.",
   "t": "最初的图到城镇边缘就结束了，外面随便配些合适的草或沙。Deovandski 注意到桑比的北边有一个湖，而世界地图上那里是一片流入大海的河口三角洲。"
  },
+ "a8ba16bde631": {
+  "en": "There are 101 pictures: 71 of the named places, and 30 second views (chapter 05). Bahyum and the village beside it share one.",
+  "t": "一共有 101 张图：71 张是有名字的地方，30 张是第二视图（第 05 章）。巴休姆和它旁边的村庄共用一张。"
+ },
  "a94bc9b57287": {
   "en": "Drawn by a program, from the layout",
   "t": "由程序根据布局绘制"
+ },
+ "a995228b8676": {
+  "en": "The buildings everybody knows",
+  "t": "人人都认得的建筑"
  },
  "ad18fb1c1eea": {
   "en": "The country around it",
@@ -78,6 +106,14 @@
  "ae4d89d46ce3": {
   "en": "There are 102 pictures: one for each of the 72 named places, and 30 second views (chapter 05).",
   "t": "一共有 102 张图：72 个有名字的地方各一张，加上 30 个第二视图（第 05 章）。"
+ },
+ "b7b5309eb588": {
+  "en": "Tolerideme from above in pixel art: a town on a round peninsula, with strips of pink fields between its streets, a blue channel through the middle of each strip, and a tall brick castle in the centre.",
+  "t": "像素画的托勒里德梅俯视图：一座圆形半岛上的城镇，街道之间是一条条粉色的田地，每条田地中间有一道蓝色的水渠，正中是一座高高的砖砌城堡。"
+ },
+ "c77a000ec83d": {
+  "en": "A great building also keeps some ground to itself. Forway's palace has its moat right at its foot, with a bridge to each quarter of the city, and the houses make room for it. Farther out, a wall follows the badge line. The program puts a gate wherever a street crosses that wall, so a street that moves takes its gate along.",
+  "t": "一座大建筑也会给自己留出一些地。福威的宫殿脚下就是护城河，通向城市每个部分都有一座桥，房子则给它让出位置。再往外，一道墙沿着身份牌线延伸。每当有街道穿过那道墙，程序就在那里放一道门，所以街道移动时，门也跟着走。"
  },
  "ca802852f1d8": {
   "en": "← Every town has a layout",

@@ -27,6 +27,10 @@
   "en": "One world, many games · #HusbandOutWorld",
   "t": "Um mundo, muitos jogos · #HusbandOutWorld"
  },
+ "28ac611ac5c0": {
+  "en": "That way the HusbandOutWorld repo has the legacy, the novels, the text, while the atlas holds all the \"database\" like items.",
+  "t": "Assim o repositório HusbandOutWorld fica com o legado, os romances, o texto, e o atlas fica com tudo que é tipo “banco de dados”."
+ },
  "2a5ee69df556": {
   "en": "Claude suggested it. It waits",
   "t": "Claude sugeriu. Está esperando"
@@ -46,6 +50,10 @@
  "46bd8e0a88e2": {
   "en": "A town that is redrawn on Monday is in the games without anybody typing anything twice.",
   "t": "Uma cidade redesenhada na segunda-feira está nos jogos sem que ninguém digite nada duas vezes."
+ },
+ "4997925f93f2": {
+  "en": "HusbandOutWorld looks for new work in the Atlas once a day, and keeps one pull request open with whatever it finds.",
+  "t": "HusbandOutWorld procura trabalho novo no Atlas uma vez por dia, e mantém um pull request aberto com o que encontrar."
  },
  "4b7860512bcc": {
   "en": "Deovandski asked for a tool that \"lets me interact with the word map, place points, change things, etc., and then generate a JSON file that I'll drop for you to make it official\" (2026-12-24). That was the map editor. Within two days it had also become the answer to a bigger question: what must be the same everywhere, and what may each game decide?",
@@ -71,6 +79,10 @@
   "en": "The novels and the World Lore",
   "t": "Os romances e o Lore do Mundo"
  },
+ "5c02cf832a90": {
+  "en": "On 2026-12-27 Deovandski drew a simpler line:",
+  "t": "Em 2026-12-27 Deovandski traçou uma linha mais simples:"
+ },
  "5fc6810dd81c": {
   "en": "The novels came first, then the World Lore, then the map. After that came Sinoi the Fisherman, a Dungeons &amp; Dragons campaign and The Lenders of Vraki. Each of them needs to know where a village is, how long a road takes and who lives at the end of it. When each one works that out alone, they drift apart: a town moves in one and stays put in another.",
   "t": "Primeiro vieram os romances, depois o Lore do Mundo, depois o mapa. Em seguida vieram Sinoi the Fisherman, uma campanha de Dungeons &amp; Dragons e The Lenders of Vraki. Cada um precisa saber onde fica uma vila, quanto tempo leva uma estrada e quem mora no fim dela. Quando cada um resolve isso sozinho, eles se afastam: uma cidade muda de lugar em um e fica parada em outro."
@@ -87,13 +99,33 @@
   "en": "What is true in the story. Always wins",
   "t": "O que é verdade na história. Sempre vence"
  },
+ "6cbdbff5dad5": {
+  "en": "Most of it isn't. A page of the World Lore is sentences, with the reason for a price beside the price and a link to the question that settled it. The website shows those pages, searches them and translates them into 14 languages. Moving them would take the text away from the text.",
+  "t": "A maior parte não é. Uma página do Lore do Mundo são frases, com o motivo de um preço ao lado do preço e um link para a pergunta que o resolveu. O site mostra essas páginas, faz buscas nelas e as traduz para 14 idiomas. Mudá-las seria tirar o texto do texto."
+ },
+ "6e3ca4188a12": {
+  "en": "decided, 2026-12-24 to 2026-12-27",
+  "t": "decidido, de 2026-12-24 a 2026-12-27"
+ },
+ "6fd901ef96ec": {
+  "en": "Why the map moved",
+  "t": "Por que o mapa se mudou"
+ },
  "791236e2aa2a": {
   "en": "What it keeps",
   "t": "O que guarda"
  },
+ "803fd151bc12": {
+  "en": "The text: the novels, the World Lore, and every question that Deovandski answered",
+  "t": "O texto: os romances, o Lore do Mundo e cada pergunta que Deovandski respondeu"
+ },
  "83ea5de96cb8": {
   "en": "Deovandski moves something in the editor and saves a file. The file holds only the changes, and says which version of the map they were made on, so it still fits when the map has moved on since.",
   "t": "Deovandski move algo no editor e salva um arquivo. O arquivo contém só as mudanças, e diz em qual versão do mapa elas foram feitas, então ainda se encaixa quando o mapa já avançou."
+ },
+ "88ed877a4fd7": {
+  "en": "The change goes into the Atlas as a pull request. Deovandski reads it and merges it.",
+  "t": "A mudança entra no Atlas como um pull request. Deovandski lê e faz o merge."
  },
  "89867c0e444e": {
   "en": "The lore already says it. The line names the source",
@@ -102,6 +134,10 @@
  "8d13901ee844": {
   "en": "The town layouts use two more exact words for what comes from a drawing: <em>drawn</em> is on Deovandski's own maps, and <em>stated</em> is in the lore's text.",
   "t": "Os layouts das cidades usam mais duas palavras exatas para o que vem de um desenho: <em>desenhado</em> está nos mapas do próprio Deovandski, e <em>dito</em> está no texto do lore."
+ },
+ "8ef25243a72a": {
+  "en": "The move has one cost. Some numbers are written in the lore too, such as what a seat on a wagon costs. Such a number now has to change in two repositories, once as a number and once in a sentence. The lore still wins, and the daily copy reminds whoever merges it to look at the sentence.",
+  "t": "A mudança tem um custo. Alguns números também estão escritos no lore, como quanto custa um assento em uma carroça. Um número assim agora precisa mudar em dois repositórios, uma vez como número e uma vez em uma frase. O lore ainda vence, e a cópia diária lembra quem faz o merge de olhar a frase."
  },
  "91db15ff8969": {
   "en": "A program reads the file and says what it would change, and where two changes clash. Nothing is written yet.",
@@ -118,6 +154,10 @@
  "b01e66972ead": {
   "en": "Small rules that turned out to matter",
   "t": "Regras pequenas que acabaram importando"
+ },
+ "bbec95bc4ac6": {
+  "en": "But some numbers stood only in a sentence, and each game had typed its own copy. There were two such lists: the calendar, and the 38 creatures with a size and a price for whoever catches them. Both are files in the Atlas now, and the sentences stay where they were. What each ball is worth was already among the travel rules.",
+  "t": "Mas alguns números só existiam em uma frase, e cada jogo tinha digitado a própria cópia. Havia duas listas assim: o calendário, e as 38 criaturas com um tamanho e um preço para quem as pesca. As duas agora são arquivos do Atlas, e as frases ficam onde estavam. Quanto vale cada bola já estava entre as regras de viagem."
  },
  "bc481c9618d0": {
   "en": "Much of the work is filling gaps. The World Lore may say that a town has a market and not where it stands. A program can suggest a spot, but a suggestion must never pass for lore. So every line of every list says whose word it is:",
@@ -151,13 +191,37 @@
   "en": "The games take it from there the next time they are built.",
   "t": "Os jogos pegam de lá na próxima vez que são construídos."
  },
+ "ec3b1c84b609": {
+  "en": "The same day Deovandski asked about the World Lore's own pages, such as the one on the economy: “For the data that is on me files like economy.md, check into us also moving that over to the atlas... If makes sense.” So every page was read for things that are really data.",
+  "t": "No mesmo dia Deovandski perguntou sobre as próprias páginas do Lore do Mundo, como a da economia: “Quanto aos dados que estão em arquivos md como economy.md, vê se a gente também passa isso para o atlas... Se fizer sentido.” Então cada página foi lida em busca de coisas que na verdade são dados."
+ },
+ "ed64d2fa8c8c": {
+  "en": "The numbers inside the sentences",
+  "t": "Os números dentro das frases"
+ },
+ "ee17d39d6163": {
+  "en": "What makes a thing data is whether it can be checked without reading a sentence. The spot of a village, the border of a forest and the price of a seat can. Who is whose sister can't: that list quotes the line of the novel that says so, and a program compares the two. So the map, the zones, the waters, the homes of the animals, the travel rules and the paths moved, and the lists that quote the books stayed with the books.",
+  "t": "O que faz de algo um dado é se dá para conferir sem ler uma frase. O ponto de uma aldeia, a fronteira de uma floresta e o preço de um assento dão. Quem é irmã de quem não dá: essa lista cita a linha do romance que diz isso, e um programa compara os dois. Então o mapa, as zonas, as águas, os lares dos animais, as regras de viagem e os caminhos se mudaram, e as listas que citam os livros ficaram com os livros."
+ },
+ "ef91c5a54d38": {
+  "en": "For the first days the official map lived in HusbandOutWorld, beside the novels, because it had been there before the Atlas. So a village that was moved in the Atlas had to be carried to the other repository, and was copied back at the next build. The home of a fact was not the place where it was changed.",
+  "t": "Nos primeiros dias o mapa oficial morava em HusbandOutWorld, ao lado dos romances, porque estava lá antes do Atlas. Então uma aldeia movida no Atlas precisava ser levada para o outro repositório, e era copiada de volta na compilação seguinte. A casa de um fato não era o lugar onde ele era mudado."
+ },
  "f0c18662c469": {
   "en": "<strong>Skip what you don't know.</strong> A game that meets a new kind of thing leaves it out instead of stopping. That way the Atlas can grow before every game has caught up.",
   "t": "<strong>Pule o que você não conhece.</strong> Um jogo que encontra um tipo novo de coisa a deixa de fora em vez de parar. Assim o Atlas pode crescer antes de todos os jogos acompanharem."
  },
+ "f34c62e03952": {
+  "en": "The data: the official map, the zones and the travel rules, and what is being worked out, such as town layouts, faction history, people, trade and fact sheets. Also the tools to look at them",
+  "t": "Os dados: o mapa oficial, as zonas e as regras de viagem, e o que está sendo resolvido, como layouts das cidades, história das facções, pessoas, comércio e fichas de fatos. E também as ferramentas para vê-los"
+ },
  "f6d9b4df6e5c": {
   "en": "Why an Atlas",
   "t": "Por que um Atlas"
+ },
+ "f7e5c7aced87": {
+  "en": "A number in two places can drift, so a program reads the sentences too. It finds \"A fisherman is paid 10 to 25 Pearls for one\" under the Sanbi, and compares it with the Atlas. When they differ it says so on the pull request and changes nothing, because only Deovandski knows which one is right. On its first day it compared the two calendars, the 38 creatures and 19 sentences about money and travel, and found no difference.",
+  "t": "Um número em dois lugares pode se desviar, então um programa também lê as frases. Ele acha “Um pescador recebe de 10 a 25 Pearls por cada um” no verbete do peixe Sanbi, e compara com o Atlas. Quando os dois diferem, ele avisa no pull request e não muda nada, porque só Deovandski sabe qual está certo. No primeiro dia ele comparou os dois calendários, as 38 criaturas e 19 frases sobre dinheiro e viagem, e não achou nenhuma diferença."
  },
  "f82a7b0f5eb9": {
   "en": "How a change travels",

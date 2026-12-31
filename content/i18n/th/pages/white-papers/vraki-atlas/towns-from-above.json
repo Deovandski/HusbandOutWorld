@@ -7,6 +7,10 @@
   "en": "Looking at them at any distance",
   "t": "มองได้จากทุกระยะ"
  },
+ "0fb655abe23d": {
+  "en": "That sounds like a detail, but the whole thing rests on it. When a street moves, one picture changes and the others don't, so a person can look at the one that did.",
+  "t": "ฟังดูเหมือนรายละเอียดเล็กน้อย แต่ทุกอย่างตั้งอยู่บนเรื่องนี้ เมื่อถนนสายหนึ่งขยับ ภาพเดียวเปลี่ยนและภาพอื่นไม่เปลี่ยน คนจึงดูแค่ภาพที่เปลี่ยนได้"
+ },
  "12ffeedf2e58": {
   "en": "<strong>where the ways out are,</strong> and to which road each one leads;",
   "t": "<strong>ทางออกอยู่ตรงไหน</strong> และแต่ละทางนำไปสู่ถนนสายไหน"
@@ -14,6 +18,10 @@
  "177a80fba2b7": {
   "en": "Now the world map itself is traced: coasts, rivers, forests and mountains. The country in each picture is cut from that trace at the spot where the town lies. If the map says there are mountains to the south, there are mountains to the south. Where Deovandski knows better than the map, one line says so.",
   "t": "ตอนนี้ตัวแผนที่โลกเองถูกลอกลายไว้แล้ว: ชายฝั่ง แม่น้ำ ป่า และภูเขา ผืนดินในแต่ละภาพตัดมาจากลายนั้นตรงจุดที่เมืองตั้งอยู่ ถ้าแผนที่บอกว่ามีภูเขาทางใต้ ก็มีภูเขาทางใต้ ตรงไหนที่ Deovandski รู้ดีกว่าแผนที่ ก็มีหนึ่งบรรทัดบอกไว้"
+ },
+ "408495a4055d": {
+  "en": "Tolerideme shows what the program can't guess. Between its streets lie farms of pink Domar Carbey, each with a valley in the middle that people dug for the water. Deovandski's tracking map has them as pink strips with a blue line, so they were traced from it by colour, and the houses stay off them.",
+  "t": "โทเลอริดีมแสดงให้เห็นสิ่งที่โปรแกรมเดาไม่ได้ ระหว่างถนนมีไร่โดมาร์คาร์บีย์สีชมพู แต่ละไร่มีร่องตรงกลางที่ผู้คนขุดไว้ให้น้ำ แผนที่ติดตามของ Deovandski แสดงเป็นแถบสีชมพูมีเส้นสีน้ำเงิน จึงลอกจากแผนที่นั้นตามสี และบ้านเรือนก็ไม่ไปตั้งทับ"
  },
  "43b52b5fbf36": {
   "en": "<strong>where things are:</strong> the market, the docks, the inn, by an id that never changes;",
@@ -31,9 +39,17 @@
   "en": "Forway from above in pixel art: a round city packed with small roofs, a ring of water around its middle, a dark tower in the centre, and roads leaving in every direction.",
   "t": "ฟอร์เวย์จากข้างบนแบบพิกเซลอาร์ต: เมืองกลมที่อัดแน่นด้วยหลังคาเล็กๆ มีวงแหวนน้ำล้อมรอบส่วนกลาง หอคอยมืดอยู่ตรงศูนย์กลาง และถนนออกไปทุกทิศ"
  },
+ "6d56a30ceec8": {
+  "en": "Forway from above in pixel art: a round city packed with small roofs, a wall with a gate on every road around its middle, a dark palace inside a round moat in the centre, and roads leaving in every direction.",
+  "t": "ฟอร์เวย์จากข้างบนแบบพิกเซลอาร์ต: เมืองกลมที่อัดแน่นด้วยหลังคาเล็กๆ มีกำแพงล้อมรอบส่วนกลางพร้อมประตูบนถนนทุกสาย วังสีเข้มในคูน้ำทรงกลมอยู่ตรงศูนย์กลาง และถนนออกไปทุกทิศ"
+ },
  "7386aa6748d9": {
   "en": "The games count on those three. The picture can be replaced by a much better one, and nothing in a game breaks, as long as it has the same size and the same town in it.",
   "t": "เกมต่างๆ พึ่งพาสามอย่างนี้ เปลี่ยนภาพเป็นภาพที่ดีกว่ามากได้โดยไม่มีอะไรในเกมพัง ตราบใดที่ขนาดเท่าเดิมและเป็นเมืองเดิมข้างใน"
+ },
+ "780566c9b636": {
+  "en": "Two spots of Forway are outside the houses. End Lake, the city's sewage pit, is pressed on its bank, because nobody builds a dock there. The Forway docks are on the lake south-east of the city, where the boat to Triangle leaves. That lake is past the picture's edge, but the country around a town draws together towards the edge, and that brings its shore into sight.",
+  "t": "จุดสองจุดของฟอร์เวย์อยู่นอกหมู่บ้านเรือน ทะเลสาบเอนด์ซึ่งเป็นบ่อน้ำเสียของเมืองแนบชิดอยู่กับตลิ่ง เพราะไม่มีใครสร้างท่าเรือที่นั่น ท่าเรือฟอร์เวย์อยู่ที่ทะเลสาบทางตะวันออกเฉียงใต้ของเมือง ที่ซึ่งเรือไปไทรแองเกิลออกเดินทาง ทะเลสาบนั้นอยู่เลยขอบภาพไป แต่พื้นที่รอบเมืองหดเข้าหากันเมื่อใกล้ขอบ จึงทำให้เห็นชายฝั่งของมัน"
  },
  "78f35a5bb0c2": {
   "en": "Towns from above · #HusbandOutWorld",
@@ -51,6 +67,10 @@
   "en": "The pictures are 640 by 400 pixels. A program reads the layout of a town and draws it: ground, water, walls, streets, houses, trees. It uses no image model, and it doesn't roll dice that nobody can repeat. The same layout always gives the same picture, pixel for pixel.",
   "t": "ภาพมีขนาด 640 คูณ 400 พิกเซล โปรแกรมอ่านผังของเมืองแล้ววาดมัน: พื้นดิน น้ำ กำแพง ถนน บ้าน ต้นไม้ มันไม่ใช้โมเดลสร้างภาพ และไม่ทอยลูกเต๋าที่ไม่มีใครทำซ้ำได้ ผังเดิมให้ภาพเดิมเสมอ ตรงกันทุกพิกเซล"
  },
+ "937a7ce17323": {
+  "en": "At first a castle was a castle: the program had one drawing, and every kingdom got it. Deovandski looked at Sanbi and wanted \"the actual sanbi castle\". So the famous buildings have drawings of their own, made from the pictures the series already has. Sanbi Castle has its ring wall, its long house and its striped towers. Tolerideme's is a tall brick house with white stone bands and a round tower up its front.",
+  "t": "ตอนแรกปราสาทก็คือปราสาท: โปรแกรมมีภาพวาดแบบเดียว และทุกอาณาจักรก็ได้แบบนั้น Deovandski ดูซันบีแล้วอยากได้ “ปราสาทซันบีของจริง” อาคารที่มีชื่อเสียงจึงมีภาพวาดของตัวเอง ทำจากภาพที่ซีรีส์มีอยู่แล้ว ปราสาทซันบีมีกำแพงวงแหวน ตัวอาคารยาว และหอคอยลายทาง ส่วนของโทเลอริดีมเป็นอาคารอิฐสูงคาดแถบหินขาว มีหอคอยกลมอยู่ด้านหน้า"
+ },
  "9cc4d88feccd": {
   "en": "A game also needs to know what the picture means. So every picture comes with a file that says:",
   "t": "เกมต้องรู้ด้วยว่าภาพหมายถึงอะไร ทุกภาพจึงมาพร้อมไฟล์ที่บอกว่า:"
@@ -67,9 +87,17 @@
   "en": "The first pictures ended at the town's edge with whatever grass or sand fitted. Deovandski noticed that Sanbi had a lake in the north, where the world map has a river delta that runs to the ocean.",
   "t": "ภาพแรกๆ จบที่ขอบเมืองด้วยหญ้าหรือทรายอะไรก็ได้ที่เข้ากัน Deovandski สังเกตว่าซันบีมีทะเลสาบทางเหนือ ตรงที่แผนที่โลกมีดินดอนสามเหลี่ยมปากแม่น้ำไหลลงมหาสมุทร"
  },
+ "a8ba16bde631": {
+  "en": "There are 101 pictures: 71 of the named places, and 30 second views (chapter 05). Bahyum and the village beside it share one.",
+  "t": "มี 101 ภาพ: 71 ภาพของสถานที่ที่มีชื่อ และมุมมองที่สองอีก 30 มุม (บทที่ 05) บาฮยุมกับหมู่บ้านข้างๆ ใช้ภาพเดียวกัน"
+ },
  "a94bc9b57287": {
   "en": "Drawn by a program, from the layout",
   "t": "วาดโดยโปรแกรม จากผัง"
+ },
+ "a995228b8676": {
+  "en": "The buildings everybody knows",
+  "t": "อาคารที่ทุกคนรู้จัก"
  },
  "ad18fb1c1eea": {
   "en": "The country around it",
@@ -78,6 +106,14 @@
  "ae4d89d46ce3": {
   "en": "There are 102 pictures: one for each of the 72 named places, and 30 second views (chapter 05).",
   "t": "มี 102 ภาพ: หนึ่งภาพสำหรับแต่ละแห่งใน 72 แห่งที่มีชื่อ และมุมมองที่สองอีก 30 มุม (บทที่ 05)"
+ },
+ "b7b5309eb588": {
+  "en": "Tolerideme from above in pixel art: a town on a round peninsula, with strips of pink fields between its streets, a blue channel through the middle of each strip, and a tall brick castle in the centre.",
+  "t": "โทเลอริดีมจากข้างบนแบบพิกเซลอาร์ต: เมืองบนคาบสมุทรทรงกลม มีแถบทุ่งนาสีชมพูอยู่ระหว่างถนน มีคลองสีน้ำเงินผ่านกลางแต่ละแถบ และปราสาทอิฐสูงอยู่ตรงศูนย์กลาง"
+ },
+ "c77a000ec83d": {
+  "en": "A great building also keeps some ground to itself. Forway's palace has its moat right at its foot, with a bridge to each quarter of the city, and the houses make room for it. Farther out, a wall follows the badge line. The program puts a gate wherever a street crosses that wall, so a street that moves takes its gate along.",
+  "t": "อาคารใหญ่ยังกันพื้นที่ไว้ให้ตัวเองด้วย วังของฟอร์เวย์มีคูน้ำอยู่ตรงเชิงวังพอดี มีสะพานไปยังแต่ละส่วนของเมือง และบ้านเรือนก็เว้นที่ให้ ไกลออกไปมีกำแพงตามแนวเส้นตรา โปรแกรมวางประตูไว้ทุกที่ที่ถนนตัดกำแพงนั้น ถนนที่ขยับจึงพาประตูไปด้วย"
  },
  "ca802852f1d8": {
   "en": "← Every town has a layout",

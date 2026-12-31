@@ -7,6 +7,10 @@
   "en": "Looking at them at any distance",
   "t": "Melihatnya dari sebarang jarak"
  },
+ "0fb655abe23d": {
+  "en": "That sounds like a detail, but the whole thing rests on it. When a street moves, one picture changes and the others don't, so a person can look at the one that did.",
+  "t": "Bunyinya macam perkara kecil, tetapi semuanya bergantung padanya. Apabila satu jalan berpindah, satu gambar berubah dan yang lain tidak, jadi seseorang boleh melihat yang berubah itu."
+ },
  "12ffeedf2e58": {
   "en": "<strong>where the ways out are,</strong> and to which road each one leads;",
   "t": "<strong>di mana jalan keluarnya,</strong> dan ke jalan mana setiap satunya menuju;"
@@ -14,6 +18,10 @@
  "177a80fba2b7": {
   "en": "Now the world map itself is traced: coasts, rivers, forests and mountains. The country in each picture is cut from that trace at the spot where the town lies. If the map says there are mountains to the south, there are mountains to the south. Where Deovandski knows better than the map, one line says so.",
   "t": "Kini peta dunia itu sendiri disurih: pantai, sungai, hutan dan gunung. Kawasan dalam setiap gambar dipotong daripada surihan itu di tempat bandar itu terletak. Jika peta mengatakan ada gunung di selatan, maka ada gunung di selatan. Di tempat Deovandski lebih tahu daripada peta, satu baris menyatakannya."
+ },
+ "408495a4055d": {
+  "en": "Tolerideme shows what the program can't guess. Between its streets lie farms of pink Domar Carbey, each with a valley in the middle that people dug for the water. Deovandski's tracking map has them as pink strips with a blue line, so they were traced from it by colour, and the houses stay off them.",
+  "t": "Tolerideme menunjukkan apa yang tidak dapat diteka oleh program itu. Di antara jalannya ada ladang Domar Carbey merah jambu, setiap satu dengan lembah di tengah yang digali orang untuk air. Peta penjejakan Deovandski memaparkannya sebagai jalur merah jambu dengan garis biru, jadi semuanya disurih daripadanya mengikut warna, dan rumah-rumah mengelakinya."
  },
  "43b52b5fbf36": {
   "en": "<strong>where things are:</strong> the market, the docks, the inn, by an id that never changes;",
@@ -31,9 +39,17 @@
   "en": "Forway from above in pixel art: a round city packed with small roofs, a ring of water around its middle, a dark tower in the centre, and roads leaving in every direction.",
   "t": "Forway dari atas dalam pixel art: bandar bulat yang padat dengan bumbung kecil, gelang air mengelilingi bahagian tengahnya, menara gelap di pusatnya, dan jalan keluar ke setiap arah."
  },
+ "6d56a30ceec8": {
+  "en": "Forway from above in pixel art: a round city packed with small roofs, a wall with a gate on every road around its middle, a dark palace inside a round moat in the centre, and roads leaving in every direction.",
+  "t": "Forway dari atas dalam pixel art: bandar bulat yang padat dengan bumbung kecil, tembok dengan pintu gerbang di setiap jalan mengelilingi bahagian tengahnya, istana gelap di dalam parit bulat di pusatnya, dan jalan keluar ke setiap arah."
+ },
  "7386aa6748d9": {
   "en": "The games count on those three. The picture can be replaced by a much better one, and nothing in a game breaks, as long as it has the same size and the same town in it.",
   "t": "Permainan bergantung pada ketiga-tiganya. Gambarnya boleh digantikan dengan yang jauh lebih baik, dan tiada apa dalam permainan yang rosak, asalkan saiznya sama dan bandarnya sama."
+ },
+ "780566c9b636": {
+  "en": "Two spots of Forway are outside the houses. End Lake, the city's sewage pit, is pressed on its bank, because nobody builds a dock there. The Forway docks are on the lake south-east of the city, where the boat to Triangle leaves. That lake is past the picture's edge, but the country around a town draws together towards the edge, and that brings its shore into sight.",
+  "t": "Dua titik Forway berada di luar kawasan rumah. End Lake, lubang kumbahan bandar itu, dirapatkan ke tebingnya, kerana tiada siapa membina jeti di situ. Jeti Forway ada di tasik di tenggara bandar, tempat bot ke Triangle bertolak. Tasik itu terletak di luar tepi gambar, tetapi tanah di sekeliling bandar mengecut ke arah tepi, dan itu membawa tebingnya ke dalam pandangan."
  },
  "78f35a5bb0c2": {
   "en": "Towns from above · #HusbandOutWorld",
@@ -51,6 +67,10 @@
   "en": "The pictures are 640 by 400 pixels. A program reads the layout of a town and draws it: ground, water, walls, streets, houses, trees. It uses no image model, and it doesn't roll dice that nobody can repeat. The same layout always gives the same picture, pixel for pixel.",
   "t": "Gambarnya bersaiz 640 kali 400 piksel. Sebuah program membaca susun atur sesebuah bandar dan melukisnya: tanah, air, tembok, jalan, rumah, pokok. Ia tidak menggunakan model imej, dan tidak membaling dadu yang tiada sesiapa dapat mengulanginya. Susun atur yang sama sentiasa memberi gambar yang sama, piksel demi piksel."
  },
+ "937a7ce17323": {
+  "en": "At first a castle was a castle: the program had one drawing, and every kingdom got it. Deovandski looked at Sanbi and wanted \"the actual sanbi castle\". So the famous buildings have drawings of their own, made from the pictures the series already has. Sanbi Castle has its ring wall, its long house and its striped towers. Tolerideme's is a tall brick house with white stone bands and a round tower up its front.",
+  "t": "Pada mulanya istana ialah istana: program itu ada satu lukisan, dan setiap kerajaan mendapatnya. Deovandski melihat Sanbi dan mahukan “istana sanbi yang sebenar”. Jadi bangunan yang terkenal ada lukisan sendiri, dibuat daripada gambar yang sudah ada dalam siri ini. Istana Sanbi ada tembok lingkarannya, rumah panjangnya dan menara-menara berjalurnya. Istana Tolerideme ialah rumah bata yang tinggi dengan jalur batu putih dan sebuah menara bulat di bahagian hadapannya."
+ },
  "9cc4d88feccd": {
   "en": "A game also needs to know what the picture means. So every picture comes with a file that says:",
   "t": "Sebuah permainan juga perlu tahu apa maksud gambar itu. Jadi setiap gambar datang dengan fail yang mengatakan:"
@@ -67,9 +87,17 @@
   "en": "The first pictures ended at the town's edge with whatever grass or sand fitted. Deovandski noticed that Sanbi had a lake in the north, where the world map has a river delta that runs to the ocean.",
   "t": "Gambar-gambar pertama berakhir di pinggir bandar dengan apa-apa rumput atau pasir yang sesuai. Deovandski perasan bahawa Sanbi ada tasik di utara, sedangkan peta dunia ada delta sungai yang mengalir ke lautan."
  },
+ "a8ba16bde631": {
+  "en": "There are 101 pictures: 71 of the named places, and 30 second views (chapter 05). Bahyum and the village beside it share one.",
+  "t": "Ada 101 gambar: 71 daripada tempat bernama, dan 30 pandangan kedua (bab 05). Bahyum dan kampung di sebelahnya berkongsi satu."
+ },
  "a94bc9b57287": {
   "en": "Drawn by a program, from the layout",
   "t": "Dilukis oleh program, daripada susun atur"
+ },
+ "a995228b8676": {
+  "en": "The buildings everybody knows",
+  "t": "Bangunan yang semua orang kenal"
  },
  "ad18fb1c1eea": {
   "en": "The country around it",
@@ -78,6 +106,14 @@
  "ae4d89d46ce3": {
   "en": "There are 102 pictures: one for each of the 72 named places, and 30 second views (chapter 05).",
   "t": "Ada 102 gambar: satu untuk setiap satu daripada 72 tempat bernama, dan 30 pandangan kedua (bab 05)."
+ },
+ "b7b5309eb588": {
+  "en": "Tolerideme from above in pixel art: a town on a round peninsula, with strips of pink fields between its streets, a blue channel through the middle of each strip, and a tall brick castle in the centre.",
+  "t": "Tolerideme dari atas dalam pixel art: bandar di semenanjung bulat, dengan jalur-jalur ladang merah jambu di antara jalannya, saluran biru di tengah setiap jalur, dan istana bata yang tinggi di pusatnya."
+ },
+ "c77a000ec83d": {
+  "en": "A great building also keeps some ground to itself. Forway's palace has its moat right at its foot, with a bridge to each quarter of the city, and the houses make room for it. Farther out, a wall follows the badge line. The program puts a gate wherever a street crosses that wall, so a street that moves takes its gate along.",
+  "t": "Bangunan yang besar juga menyimpan sedikit tanah untuk dirinya. Istana Forway ada paritnya betul-betul di kakinya, dengan jambatan ke setiap bahagian bandar, dan rumah-rumah memberinya ruang. Lebih ke luar, sebuah tembok mengikut garisan lencana. Program itu meletakkan pintu gerbang di mana sahaja jalan merentasi tembok itu, jadi jalan yang berpindah membawa pintu gerbangnya bersama."
  },
  "ca802852f1d8": {
   "en": "← Every town has a layout",

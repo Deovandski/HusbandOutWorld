@@ -1,11 +1,59 @@
 {
+ "0006d402a754": {
+  "en": "Of the 136 pairs of embassies, 31 got slower with this first change. Triangle, on its own peninsula, changed the most:",
+  "t": "दूतावासों की 136 जोड़ियों में से 31 इस पहले बदलाव से धीमी हो गईं। सबसे ज़्यादा बदला ट्राइएंगल, जो अपने प्रायद्वीप पर अकेला है:"
+ },
+ "01b646a0cd7b": {
+  "en": "The nearest embassy of a place didn't change. Somebody walks or sails to it, and they may cross the ocean.",
+  "t": "किसी जगह का सबसे नज़दीकी दूतावास नहीं बदला। वहाँ तक कोई पैदल या नाव से जाता है, और लोग महासागर पार कर सकते हैं।"
+ },
+ "054a3175783e": {
+  "en": "<strong>The open ocean</strong> needed a border. A Winga flies about 130 km a day, so open ocean is any road circle farther from land than that. The rule was tried with 115 km too, and gave the same days.",
+  "t": "<strong>खुले महासागर</strong> को एक सीमा चाहिए थी। विंगा दिन में क़रीब 130 किमी उड़ती है, इसलिए सड़क का जो भी घेरा ज़मीन से इससे ज़्यादा दूर है, वह खुला महासागर है। नियम 115 किमी के साथ भी आज़माया गया, और दिन वही निकले।"
+ },
+ "07d17fa1d47e": {
+  "en": "Days before",
+  "t": "पहले के दिन"
+ },
+ "09ad9df4a1fd": {
+  "en": "3 days",
+  "t": "3 दिन"
+ },
  "0aef5375b85b": {
   "en": "Mail that takes its time",
   "t": "डाक जो अपना समय लेती है"
  },
+ "0bc40260ab34": {
+  "en": "To count it, take the road circles that a letter would fly on a day. When there is a storm or snow at noon over one of them, the Winga waits, at the last stop before it or at home. The day after, it flies on whatever the weather. So a letter never takes more than twice its days, and there are no storms to add up by hand: the date is enough.",
+  "t": "इसे गिनने के लिए सड़क के वे घेरे लीजिए जिन पर से चिट्ठी किसी दिन उड़ेगी। अगर दोपहर को उनमें से किसी के ऊपर तूफ़ान या बर्फ़ है, तो विंगा इंतज़ार करती है, उससे पहले के आख़िरी पड़ाव पर या घर पर। अगले दिन मौसम कैसा भी हो, वह आगे उड़ती है। इसलिए चिट्ठी अपने दिनों के दोगुने से ज़्यादा कभी नहीं लेती, और हाथ से जोड़ने के लिए कोई तूफ़ान नहीं हैं: तारीख़ काफ़ी है।"
+ },
+ "0d9f843465bb": {
+  "en": "Freeish to Old Fuhrair",
+  "t": "फ़्रीइश से ओल्ड फ़ुरेयर"
+ },
+ "0ddbe1c2cece": {
+  "en": "Between all the embassies, a letter is on time a little more than half of the time, and loses not quite a day on average. The letter in volume 3 still takes its three days, because no storm lies on its way that week.",
+  "t": "सारे दूतावासों के बीच चिट्ठी आधे से थोड़ी ज़्यादा बार समय पर पहुँचती है, और औसतन पूरा एक दिन भी नहीं गँवाती। खंड 3 की चिट्ठी को अब भी तीन दिन लगते हैं, क्योंकि उस हफ़्ते उसके रास्ते में कोई तूफ़ान नहीं है।"
+ },
  "148d43e0a780": {
   "en": "So the rule was added to the lore, for all games at once:",
   "t": "इसलिए नियम कहानी में जोड़ा गया, सभी गेमों के लिए एक साथ:"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14 दिन"
+ },
+ "196bea169530": {
+  "en": "Travellers and Wingas already shared the roads and their circles, but who may go where was kept in several rules. Deovandski asked for \"an universal pathing system shared by winga and the current pathing system, but each pathing will have attributes such what can/cannot travel, danger etc...\" (2026-12-26).",
+  "t": "मुसाफ़िर और विंगा पहले से सड़कें और उनके घेरे साझा करते थे, पर कौन कहाँ जा सकता है, यह कई नियमों में बँटा था। Deovandski ने माँगा “एक सर्वव्यापी रास्ता प्रणाली जिसे विंगा और मौजूदा रास्ता प्रणाली साझा करें, पर हर रास्ते के अपने गुण हों, जैसे क्या जा सकता/नहीं जा सकता, ख़तरा वग़ैरह...” (2026-12-26)।"
+ },
+ "1ad787ec5aa5": {
+  "en": "The way a Winga flies",
+  "t": "विंगा कैसे उड़ती है"
+ },
+ "23cd4fdddff4": {
+  "en": "<strong>One Way Camp</strong> in Hifuna has no embassy, but it has a flight of its own to and from Wingarest, \"so that camp can receive/send messages\".",
+  "t": "हिफ़ूना के <strong>एकतरफ़ा कैंप</strong> में दूतावास नहीं है, पर विंगारेस्ट आने-जाने की उसकी अपनी उड़ान है, “ताकि वह कैंप संदेश पा/भेज सके”।"
  },
  "2d440563b774": {
   "en": "← Four hundred thousand people",
@@ -14,6 +62,10 @@
  "2d48e441fa7a": {
   "en": "A Winga flies two road circles a day, twice as fast as a traveller.",
   "t": "विंगा दिन में सड़क के दो घेरे उड़ती है, मुसाफ़िर से दोगुना तेज़।"
+ },
+ "3007054e7785": {
+  "en": "<strong>Danger is looked up, not written on the path.</strong> The bandits change with the years (chapter 12), so a stretch says which ground it crosses, and the year gives the level.",
+  "t": "<strong>ख़तरा खोजकर देखा जाता है, रास्ते पर लिखा नहीं जाता।</strong> डाकू सालों के साथ बदलते हैं (अध्याय 12), इसलिए टुकड़ा बताता है कि वह किस ज़मीन से गुज़रता है, और साल उसका स्तर बताता है।"
  },
  "3262dda57e2b": {
   "en": "Days there",
@@ -31,17 +83,73 @@
   "en": "Sanbi to Forway",
   "t": "सनबी से फ़ॉरवे"
  },
+ "429476830de7": {
+  "en": "<strong>Cruro</strong> was left out at first: no Winga flew through it.",
+  "t": "<strong>क्रूरो</strong> को पहले छोड़ दिया गया था: कोई विंगा उससे होकर नहीं उड़ती थी।"
+ },
+ "4334f59a92ee": {
+  "en": "<strong>The open desert</strong> was already right. The roads through it pass the seven Sunpathing Towers, so a Winga that keeps to the road keeps to the towers.",
+  "t": "<strong>खुला रेगिस्तान</strong> पहले से ठीक था। उससे गुज़रने वाली सड़कें सातों सनपाथिंग मीनारों से होकर जाती हैं, इसलिए जो विंगा सड़क के साथ रहती है वह मीनारों के साथ भी रहती है।"
+ },
+ "4790fde717ff": {
+  "en": "Wingas leave once a day, at Sunnulow, in the middle of the afternoon (Deovandski, 2026-12-26). In volume 3 the embassy in Sanbi does it that way.",
+  "t": "विंगा दिन में एक बार निकलती हैं, सुन्नुलो पर, दोपहर बाद के बीचोंबीच (Deovandski, 2026-12-26)। खंड 3 में सनबी का दूतावास ऐसा ही करता है।"
+ },
+ "488d8aa53bf2": {
+  "en": "10 days",
+  "t": "10 दिन"
+ },
  "4afe66dd7b80": {
   "en": "The roads on Deovandski's world map have small circles along them, 340 in all. They are the world's own way to measure a journey. Two short rulings made them the base of everything else: \"1 circle = 1 day\" and \"1 circle = 1 night\". A circle is a day's stage, and people sleep where it ends.",
   "t": "Deovandski के दुनिया के नक़्शे की सड़कों पर छोटे-छोटे घेरे हैं, कुल 340। यह सफ़र नापने का इस दुनिया का अपना तरीक़ा है। दो छोटे फ़ैसलों ने उन्हें बाक़ी सब का आधार बना दिया: “1 घेरा = 1 दिन” और “1 घेरा = 1 रात”। घेरा एक दिन का पड़ाव है, और जहाँ वह ख़त्म होता है वहीं लोग सोते हैं।"
+ },
+ "4b4817b2b42e": {
+  "en": "At first the rule only counted circles, so a letter to Triangle crossed the open ocean, because that was the fewest. Deovandski looked at the map with the moving Wingas and corrected it: \"they do not travel over open ocean, or on open desert (use the sunpathing towers to guide the winga)\", and \"Wingas follow the main roads as well as there is rest stops along the way\" (2026-12-26).",
+  "t": "शुरू में नियम सिर्फ़ घेरे गिनता था, इसलिए ट्राइएंगल की चिट्ठी खुला महासागर पार करती थी, क्योंकि वहाँ घेरे सबसे कम थे। Deovandski ने चलती विंगाओं वाला मानचित्र देखा और उसे सुधारा: “वे खुले महासागर के ऊपर नहीं जातीं, न खुले रेगिस्तान के ऊपर (विंगा को राह दिखाने के लिए सनपाथिंग मीनारें इस्तेमाल करो)”, और “विंगा मुख्य सड़कों के साथ चलती हैं और रास्ते में आराम के पड़ाव भी हैं” (2026-12-26)।"
+ },
+ "55676f288617": {
+  "en": "decided, 2026-12-12 to 2026-12-27, with a few questions left",
+  "t": "तय, 2026-12-12 से 2026-12-27, कुछ सवाल बाक़ी हैं"
  },
  "5630d11f8efe": {
   "en": "Where no shared boat goes",
   "t": "जहाँ कोई साझा नाव नहीं जाती"
  },
+ "593689835e23": {
+  "en": "<strong>From Bahyum to Tolerideme</strong> there is one more way, \"in the most direct manner\", and it isn't for letters. The castle there has moods, and a village next to it keeps track of them. Tolerideme's embassy and kingdom want \"to know the current castle mood and prep for it\".",
+  "t": "<strong>बाह्युम से टॉलरिडीम</strong> का एक और रास्ता है, “सबसे सीधे तरीक़े से”, और वह चिट्ठियों के लिए नहीं है। बाह्युम के क़िले के मूड होते हैं, और बग़ल का एक गाँव उनका हिसाब रखता है। टॉलरिडीम का दूतावास और राज्य “क़िले का मौजूदा मूड जानना और उसकी तैयारी करना” चाहते हैं।"
+ },
  "59b586389dc7": {
   "en": "Trade and the two kinds of prices →",
   "t": "व्यापार और दो तरह की क़ीमतें →"
+ },
+ "6447375004f9": {
+  "en": "6 days",
+  "t": "6 दिन"
+ },
+ "6540cacd02fc": {
+  "en": "A Winga flies two circles a day, so with a stop at least every second circle there is one for every day of flying. At a stop somebody hands the letters to a fresh Winga, and they go on through the night (chapter 13). Inns, lighthouses, villages and the Sunpathing Towers cover about two thirds of the stops that takes, and small Winga Rests the others. 44 stops were drawn on one map with all the ways. Looking at it, Deovandski kept most of them, moved a few, and changed some of the ways (2026-12-26):",
+  "t": "विंगा दिन में दो घेरे उड़ती है, इसलिए कम से कम हर दूसरे घेरे पर पड़ाव हो तो उड़ान के हर दिन के लिए एक पड़ाव होता है। पड़ाव पर कोई चिट्ठियाँ एक ताज़ादम विंगा को सौंपता है, और वे रात भर आगे चलती रहती हैं (अध्याय 13)। जितने पड़ाव चाहिए, उनमें से क़रीब दो-तिहाई सराय, प्रकाशस्तंभ, गाँव और सनपाथिंग मीनारें पूरे करती हैं, और बाक़ी विंगाओं के आराम की छोटी जगहें। 44 पड़ाव सारे रास्तों के साथ एक मानचित्र पर बनाए गए। उसे देखकर Deovandski ने ज़्यादातर रखे, कुछ खिसकाए, और कुछ रास्ते बदले (2026-12-26):"
+ },
+ "68bd0634bc25": {
+  "en": "<strong>To Tastyleaf</strong> they fly from Wingarest, with a stop at the Great Cluster, an old mountain of mud houses where Wingas live, and one in Cruro, at the guest hut of the Half-Cruro guild. The guest hut moved for it, to \"the most properous 'island' in the cruro land\". The tribe there has a \"close connection\" with the guild, \"which is their job to maintain this winga rest stop in order to connect to Tastyleaf\".",
+  "t": "<strong>टेस्टीलीफ़ के लिए</strong> वे विंगारेस्ट से उड़ती हैं, एक पड़ाव महा-झुरमुट पर, जो मिट्टी के घरों का एक पुराना पहाड़ है जहाँ विंगा रहती हैं, और एक क्रूरो में, हाफ़-क्रूरो गिल्ड की मेहमान झोंपड़ी पर। इसके लिए मेहमान झोंपड़ी “क्रूरो की ज़मीन के सबसे ख़ुशहाल ‘टापू’” पर चली गई। वहाँ के क़बीले का गिल्ड से “क़रीबी रिश्ता” है, “और विंगा के इस पड़ाव की देखभाल करना उनका काम है, ताकि टेस्टीलीफ़ से जुड़ा जा सके”।"
+ },
+ "6f5342386664": {
+  "en": "Forway to Tastyleaf",
+  "t": "फ़ॉरवे से टेस्टीलीफ़"
+ },
+ "754560fb9d71": {
+  "en": "A storm or snow on the way holds a letter up for a day, and each one costs a day of its own (Deovandski, 2026-12-26). The weather comes from the date (chapter 11), so every game gets the same delay on the same day. The rule waited for that weather, and became official with it on 2026-12-27.",
+  "t": "रास्ते में तूफ़ान या बर्फ़ चिट्ठी को एक दिन रोकती है, और हर एक का अपना एक दिन लगता है (Deovandski, 2026-12-26)। मौसम का हाल तारीख़ से आता है (अध्याय 11), इसलिए हर खेल को उसी दिन वही देरी मिलती है। नियम उस मौसम के हाल का इंतज़ार कर रहा था, और 2026-12-27 को उसी के साथ आधिकारिक बना।"
+ },
+ "76d24cfc0a51": {
+  "en": "Days now",
+  "t": "अब के दिन"
+ },
+ "797272a3d9c9": {
+  "en": "Tastyleaf paid for the change at Cruro: its letters followed the long east coast, where there wasn't a single rest stop. Six were proposed. Seeing them on the map, Deovandski took that whole way out again, and drew two new ones on the picture:",
+  "t": "क्रूरो के बदलाव की क़ीमत टेस्टीलीफ़ ने चुकाई: उसकी चिट्ठियाँ लंबे पूर्वी तट के साथ जाती थीं, जहाँ आराम का एक भी पड़ाव नहीं था। छह सुझाए गए। उन्हें मानचित्र पर देखकर Deovandski ने वह पूरा रास्ता फिर हटा दिया, और तस्वीर पर दो नए बनाए:"
  },
  "7a0faccba761": {
   "en": "The shared boat from Sanbi to Tastyleaf takes the ocean, which is slower. A private boat may cut through Cruro.",
@@ -55,9 +163,25 @@
   "en": "Winga mail flies only between embassies (Deovandski, 2026-12-26). A letter to a place without one, such as Cruro, waits at the nearest embassy town, and somebody has to pick it up there.",
   "t": "विंगा की डाक सिर्फ़ दूतावासों के बीच उड़ती है (Deovandski, 2026-12-26)। जिस जगह दूतावास नहीं है, जैसे क्रूरो, उसकी चिट्ठी सबसे पास के दूतावास वाले क़स्बे में इंतज़ार करती है, और किसी को वहाँ से उसे लेना पड़ता है।"
  },
+ "7bde20e46aaa": {
+  "en": "The castle's mood takes 3 days to Tolerideme, so what lands there is the mood of three days ago. That is the same delay as for everybody else.",
+  "t": "क़िले के मूड को टॉलरिडीम पहुँचने में 3 दिन लगते हैं, इसलिए वहाँ जो उतरता है वह तीन दिन पहले का मूड है। यह वही देरी है जो बाक़ी सबके लिए है।"
+ },
+ "8011fc776427": {
+  "en": "Tried on every day from 1020 to 1050 A.G.:",
+  "t": "1020 से 1050 A.G. तक के हर दिन पर आज़माया गया:"
+ },
+ "85b978fbae46": {
+  "en": "<strong>To Tolerideme and Waterfall</strong> they leave the road from Forway at a small village and fly straight over the lake to Tofame, and from there by Totame or Topame. No letter goes past Bahyum anymore.",
+  "t": "<strong>टॉलरिडीम और वॉटरफ़ॉल के लिए</strong> वे फ़ॉरवे से आती सड़क को एक छोटे गाँव पर छोड़ती हैं और झील के ऊपर से सीधे टोफ़ामे उड़ती हैं, और वहाँ से टोटामे या टोपामे होकर। अब कोई चिट्ठी बाह्युम से होकर नहीं जाती।"
+ },
  "881d9319795a": {
   "en": "Nobody knows what a letter says before it lands.",
   "t": "चिट्ठी के उतरने से पहले कोई नहीं जानता कि उसमें क्या लिखा है।"
+ },
+ "896807f486f6": {
+  "en": "Waterfall to Tastyleaf",
+  "t": "वॉटरफ़ॉल से टेस्टीलीफ़"
  },
  "89d85ee2abd9": {
   "en": "The road circle",
@@ -67,25 +191,53 @@
   "en": "Forway to Gandew",
   "t": "फ़ॉरवे से गैंड्यू"
  },
+ "8c1fcbba4ba3": {
+  "en": "Wingarest to Tastyleaf",
+  "t": "विंगारेस्ट से टेस्टीलीफ़"
+ },
  "8c88a6d756ff": {
   "en": "From that follow the fares. A traveller pays by the circle, 3 Pearls on the roads between the kingdoms and 5 on all others. A private wagon costs more and comes with guards. Walking is free, takes longer, and gets a person into more trouble.",
   "t": "इसी से किराए निकलते हैं। मुसाफ़िर घेरे के हिसाब से पैसे देता है, राज्यों के बीच की सड़कों पर 3 पर्ल और बाक़ी सब पर 5। निजी गाड़ी महँगी है और पहरेदारों के साथ आती है। पैदल चलना मुफ़्त है, ज़्यादा समय लेता है, और इंसान को ज़्यादा मुसीबत में डालता है।"
+ },
+ "8cc9ae7dfc81": {
+  "en": "Forway to Old Fuhrair",
+  "t": "फ़ॉरवे से ओल्ड फ़ुरेयर"
  },
  "8e71ff082a3e": {
   "en": "The data doesn't list roads. It lists three places, and every road that starts or ends there follows. A new road to Cruro will be right without anybody thinking of it.",
   "t": "डेटा में सड़कों की सूची नहीं है। उसमें तीन जगहों की सूची है, और वहाँ से शुरू या वहाँ ख़त्म होने वाली हर सड़क पर यही लागू होता है। क्रूरो की कोई नई सड़क अपने आप सही होगी, बिना किसी के उस बारे में सोचे।"
  },
+ "962cdf5da06a": {
+  "en": "Without storms",
+  "t": "बिना तूफ़ानों के"
+ },
  "9ef623ceade2": {
   "en": "The rule could be tested on the books. In volume 3 a letter goes from Sanbi to Forway, and the dates in the text give three days, the same as the rule.",
   "t": "नियम को किताबों पर परखा जा सका। खंड 3 में एक चिट्ठी सनबी से फ़ॉरवे जाती है, और पाठ की तारीख़ें तीन दिन बताती हैं, ठीक नियम जितने।"
+ },
+ "a4a28fe2fe22": {
+  "en": "16 days",
+  "t": "16 दिन"
  },
  "a910aa2f75a7": {
   "en": "decided, 2026-12-12 to 2026-12-26, with a few questions left",
   "t": "तय, 2026-12-12 से 2026-12-26, कुछ सवाल बाक़ी हैं"
  },
+ "a92b5649da70": {
+  "en": "<strong>To Endlessfog</strong> they take \"a more direct route\" from Otherside, \"with a stop by the lighthouse in the way\", instead of the sea lane.",
+  "t": "<strong>एंडलेसफ़ॉग के लिए</strong> वे समुद्री मार्ग के बजाय अदरसाइड से “ज़्यादा सीधा रास्ता” लेती हैं, “बीच में प्रकाशस्तंभ पर एक पड़ाव के साथ”।"
+ },
+ "a9e48321f140": {
+  "en": "Flatland to Old Fuhrair",
+  "t": "फ़्लैटलैंड से ओल्ड फ़ुरेयर"
+ },
  "aa527ec9cdcc": {
   "en": "Days until the answer",
   "t": "जवाब आने तक के दिन"
+ },
+ "ad0ac7e91b46": {
+  "en": "12 days",
+  "t": "12 दिन"
  },
  "b671b46c84fa": {
   "en": "Two things are still open: at what hour Wingas leave, and whether weather can delay them.",
@@ -95,13 +247,29 @@
   "en": "Counting turned out to have a trap. Two roads can share a circle outside a town, and a letter can change roads there without going into the town. A program that counts from town to town gets a day too much on some pairs. So the days between every two embassies, and the nearest embassy of every other place, are worked out once and published. A game only has to look them up.",
   "t": "गिनती में एक फंदा निकला। दो सड़कें क़स्बे के बाहर एक ही घेरा साझा कर सकती हैं, और चिट्ठी वहाँ क़स्बे में गए बिना सड़क बदल सकती है। जो प्रोग्राम क़स्बे से क़स्बे तक गिनता है, उसे कुछ जोड़ों में एक दिन ज़्यादा मिलता है। इसलिए हर दो दूतावासों के बीच के दिन, और बाक़ी हर जगह का सबसे पास का दूतावास, एक बार निकालकर प्रकाशित कर दिए जाते हैं। गेम को बस उन्हें देख लेना होता है।"
  },
+ "ba23a0717296": {
+  "en": "Storms",
+  "t": "तूफ़ान"
+ },
  "be27d5c3d2a4": {
   "en": "Days are rounded up, and no letter takes less than one.",
   "t": "दिन ऊपर की ओर पूरे किए जाते हैं, और कोई चिट्ठी एक दिन से कम नहीं लेती।"
  },
+ "be78c12412af": {
+  "en": "<strong>The attributes are on each stretch between two circles, not on a whole road.</strong> Roads share circles, so a whole road would say two things about the same ground.",
+  "t": "<strong>गुण दो घेरों के बीच के हर टुकड़े पर हैं, पूरी सड़क पर नहीं।</strong> सड़कें घेरे साझा करती हैं, इसलिए पूरी सड़क एक ही ज़मीन के बारे में दो बातें कहती।"
+ },
+ "c34800173993": {
+  "en": "Three things were changed in that idea before it was built, and he agreed (\"Architecture makes sense. go for it\"):",
+  "t": "इसे बनाने से पहले उस ख़याल में तीन चीज़ें बदली गईं, और Deovandski की सहमति मिली (“ढाँचा ठीक लगता है। कर डालो”):"
+ },
  "c5436ced292c": {
   "en": "Forway to Freeish",
   "t": "फ़ॉरवे से फ़्रीइश"
+ },
+ "c59089bb3197": {
+  "en": "One list of paths",
+  "t": "रास्तों की एक ही सूची"
  },
  "c652a9579034": {
   "en": "Roads, boats and mail · #HusbandOutWorld",
@@ -111,9 +279,49 @@
   "en": "A game can find a mistake in a world. In Sinoi the Fisherman, a player in Sanbi could take a shared boat to Aldemeri. Deovandski saw it on the screen: Aldemeri is a ruin. Why would a public boat go there? The same goes for Cruro, which has no embassy and isn't officially a city.",
   "t": "गेम किसी दुनिया की ग़लती पकड़ सकता है। Sinoi the Fisherman में सनबी में बैठा खिलाड़ी अल्डेमेरी के लिए साझा नाव ले सकता था। Deovandski ने उसे स्क्रीन पर देखा: अल्डेमेरी खंडहर है। वहाँ सार्वजनिक नाव क्यों जाएगी? यही बात क्रूरो की है, जहाँ कोई दूतावास नहीं है और जो आधिकारिक तौर पर शहर नहीं है।"
  },
+ "cabc785ada35": {
+  "en": "That makes 41 rest stops. The two legs past the Great Cluster are each longer than a day's flight, with no stop in between.",
+  "t": "इस तरह आराम के 41 पड़ाव होते हैं। महा-झुरमुट से गुज़रने वाले दोनों हिस्से एक दिन की उड़ान से लंबे हैं, और बीच में कोई पड़ाव नहीं है।"
+ },
+ "d3f8f48a21c3": {
+  "en": "Along the roads",
+  "t": "सड़कों के साथ"
+ },
+ "d44025ffbeda": {
+  "en": "The list has 422 stretches, and Wingas may use 227 of them. No trip and no letter changed its days when the counting moved over to it.",
+  "t": "सूची में 422 टुकड़े हैं, और विंगा उनमें से 227 इस्तेमाल कर सकती हैं। जब गिनती इस सूची पर आई तो न किसी सफ़र के दिन बदले, न किसी चिट्ठी के।"
+ },
+ "d6e46d9d6b29": {
+  "en": "<strong>Old Fuhrair</strong> lies up in the mountains. Wingas \"will fly straight into Old Fuhrair\", and from there to Broken Tip and to Flatland, instead of up the mountain road.",
+  "t": "<strong>ओल्ड फ़ुरेयर</strong> ऊपर पहाड़ों में है। विंगा “सीधे ओल्ड फ़ुरेयर में उड़ जाएँगी”, और वहाँ से ब्रोकन टिप और फ़्लैटलैंड, पहाड़ी सड़क से ऊपर जाने के बजाय।"
+ },
+ "d6e6f28bfa13": {
+  "en": "Every shared boat has a bunk, so its travellers sleep in a bed on the water. A crew that protects them comes only with a private boat, or with a boat of the Half-Cruro guild. On the shared wagon there is a bit less chance of bandits, because adventurers and guards often take it too (Deovandski, 2026-12-27).",
+  "t": "हर साझा नाव में बिस्तर हैं, इसलिए उसके मुसाफ़िर पानी पर बिस्तर में सोते हैं। उनकी हिफ़ाज़त करने वाला दल सिर्फ़ निजी नाव के साथ आता है, या हाफ़-क्रूरो गिल्ड की नाव के साथ। साझा गाड़ी में डाकुओं का ख़तरा थोड़ा कम है, क्योंकि साहसी और पहरेदार भी अक्सर उसी से जाते हैं (Deovandski, 2026-12-27)।"
+ },
+ "d7df892f80e3": {
+  "en": "5 days",
+  "t": "5 दिन"
+ },
  "d8cea34fc074": {
   "en": "There is one way around the rule. The Half-Cruro guild has boats of its own, and takes its friends along: 8 Pearls a circle for somebody they like, 5 for somebody they like a lot. How a player becomes a friend is up to each game.",
   "t": "इस नियम से बचने का एक रास्ता है। हाफ़-क्रूरो गिल्ड की अपनी नावें हैं, और वह अपने दोस्तों को साथ ले जाता है: जो उन्हें पसंद हो उससे घेरे के 8 पर्ल, जो बहुत पसंद हो उससे 5। खिलाड़ी दोस्त कैसे बनता है, यह हर गेम पर है।"
+ },
+ "df632b139d24": {
+  "en": "<strong>Triangle</strong> is reached \"over land instead of sea\", resting at Sandwich and Otherside.",
+  "t": "<strong>ट्राइएंगल</strong> तक “समुद्र के बजाय ज़मीन के ऊपर से” पहुँचा जाता है, सैंडविच और अदरसाइड में आराम करते हुए।"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "अब"
+ },
+ "e69eb0d0ced4": {
+  "en": "Where they rest, and ways of their own",
+  "t": "वे कहाँ आराम करती हैं, और उनके अपने रास्ते"
+ },
+ "ecacd3a05082": {
+  "en": "At worst",
+  "t": "सबसे बुरी हालत में"
  },
  "ed97bf481696": {
   "en": "Forway to Tolerideme",
@@ -122,6 +330,26 @@
  "ee14050617b7": {
   "en": "Letter",
   "t": "चिट्ठी"
+ },
+ "ef486b89fa85": {
+  "en": "A straight flight has no road circles to count. So it counts as if it had one about every 100 km, the usual gap between two. That is a proposal.",
+  "t": "सीधी उड़ान में गिनने के लिए सड़क के घेरे नहीं होते। इसलिए वह ऐसे गिनी जाती है जैसे लगभग हर 100 किमी पर एक घेरा हो, जो दो घेरों के बीच की आम दूरी है। यह एक सुझाव है।"
+ },
+ "ef614a5b1387": {
+  "en": "<strong>A rule about a place stays one rule.</strong> \"No shared boat to Cruro\" is written once, and every stretch it touches is marked by itself, so a new road can't be forgotten.",
+  "t": "<strong>किसी जगह का नियम एक ही नियम रहता है।</strong> “क्रूरो के लिए कोई साझा नाव नहीं” एक बार लिखा है, और जिस भी टुकड़े पर वह लागू हो उस पर निशान अपने आप लग जाता है, इसलिए कोई नई सड़क छूट नहीं सकती।"
+ },
+ "f59fb2aae892": {
+  "en": "8 days",
+  "t": "8 दिन"
+ },
+ "f69677afe7e6": {
+  "en": "9 days",
+  "t": "9 दिन"
+ },
+ "fb58f3c56a8d": {
+  "en": "On time",
+  "t": "समय पर"
  },
  "fbb20579afa9": {
   "en": "To <strong>Aldemeri, Cruro and Hifuna</strong> there is no shared boat and no shared wagon. A private one goes, with its guards.",

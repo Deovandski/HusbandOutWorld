@@ -7,6 +7,10 @@
   "en": "Looking at them at any distance",
   "t": "Les regarder à n’importe quelle distance"
  },
+ "0fb655abe23d": {
+  "en": "That sounds like a detail, but the whole thing rests on it. When a street moves, one picture changes and the others don't, so a person can look at the one that did.",
+  "t": "Cela ressemble à un détail, mais tout repose dessus. Quand une rue bouge, une image change et les autres ne changent pas, alors une personne peut regarder celle qui a changé."
+ },
  "12ffeedf2e58": {
   "en": "<strong>where the ways out are,</strong> and to which road each one leads;",
   "t": "<strong>où sont les sorties,</strong> et à quelle route chacune mène ;"
@@ -14,6 +18,10 @@
  "177a80fba2b7": {
   "en": "Now the world map itself is traced: coasts, rivers, forests and mountains. The country in each picture is cut from that trace at the spot where the town lies. If the map says there are mountains to the south, there are mountains to the south. Where Deovandski knows better than the map, one line says so.",
   "t": "Maintenant, c’est la carte du monde elle-même qui est tracée : côtes, rivières, forêts et montagnes. La campagne de chaque image est découpée dans ce tracé, à l’endroit où se trouve la ville. Si la carte dit qu’il y a des montagnes au sud, il y a des montagnes au sud. Là où Deovandski en sait plus que la carte, une ligne le dit."
+ },
+ "408495a4055d": {
+  "en": "Tolerideme shows what the program can't guess. Between its streets lie farms of pink Domar Carbey, each with a valley in the middle that people dug for the water. Deovandski's tracking map has them as pink strips with a blue line, so they were traced from it by colour, and the houses stay off them.",
+  "t": "Tolerideme montre ce que le programme ne peut pas deviner. Entre ses rues se trouvent des fermes de Domar Carbey rose, chacune avec en son milieu un vallon que les gens ont creusé pour l’eau. La carte de suivi de Deovandski les montre comme des bandes roses avec une ligne bleue, elles en ont donc été décalquées par la couleur, et les maisons les évitent."
  },
  "43b52b5fbf36": {
   "en": "<strong>where things are:</strong> the market, the docks, the inn, by an id that never changes;",
@@ -31,9 +39,17 @@
   "en": "Forway from above in pixel art: a round city packed with small roofs, a ring of water around its middle, a dark tower in the centre, and roads leaving in every direction.",
   "t": "Forway vue d’en haut en pixel art : une ville ronde pleine de petits toits, un anneau d’eau autour de son centre, une tour sombre au milieu, et des routes qui partent dans toutes les directions."
  },
+ "6d56a30ceec8": {
+  "en": "Forway from above in pixel art: a round city packed with small roofs, a wall with a gate on every road around its middle, a dark palace inside a round moat in the centre, and roads leaving in every direction.",
+  "t": "Forway vue d’en haut en pixel art : une ville ronde pleine de petits toits, un mur avec une porte sur chaque route autour de sa partie centrale, un palais sombre dans des douves rondes au milieu, et des routes qui partent dans toutes les directions."
+ },
  "7386aa6748d9": {
   "en": "The games count on those three. The picture can be replaced by a much better one, and nothing in a game breaks, as long as it has the same size and the same town in it.",
   "t": "Les jeux comptent sur ces trois points. L’image peut être remplacée par une bien meilleure, et rien ne casse dans un jeu, tant qu’elle a la même taille et la même ville dedans."
+ },
+ "780566c9b636": {
+  "en": "Two spots of Forway are outside the houses. End Lake, the city's sewage pit, is pressed on its bank, because nobody builds a dock there. The Forway docks are on the lake south-east of the city, where the boat to Triangle leaves. That lake is past the picture's edge, but the country around a town draws together towards the edge, and that brings its shore into sight.",
+  "t": "Deux points de Forway sont en dehors des maisons. End Lake, la fosse à eaux usées de la ville, est collé à sa rive, parce que personne n’y construit de quai. Les quais de Forway sont sur le lac au sud-est de la ville, d’où part le bateau pour Triangle. Ce lac est au-delà du bord de l’image, mais la campagne autour d’une ville se resserre vers le bord, et cela fait entrer sa rive dans la vue."
  },
  "78f35a5bb0c2": {
   "en": "Towns from above · #HusbandOutWorld",
@@ -51,6 +67,10 @@
   "en": "The pictures are 640 by 400 pixels. A program reads the layout of a town and draws it: ground, water, walls, streets, houses, trees. It uses no image model, and it doesn't roll dice that nobody can repeat. The same layout always gives the same picture, pixel for pixel.",
   "t": "Les images font 640 pixels sur 400. Un programme lit le plan d’une ville et la dessine : sol, eau, murailles, rues, maisons, arbres. Il n’utilise aucun modèle d’image, et il ne lance pas de dés que personne ne peut relancer à l’identique. Le même plan donne toujours la même image, au pixel près."
  },
+ "937a7ce17323": {
+  "en": "At first a castle was a castle: the program had one drawing, and every kingdom got it. Deovandski looked at Sanbi and wanted \"the actual sanbi castle\". So the famous buildings have drawings of their own, made from the pictures the series already has. Sanbi Castle has its ring wall, its long house and its striped towers. Tolerideme's is a tall brick house with white stone bands and a round tower up its front.",
+  "t": "Au début, un château était un château : le programme avait un seul dessin, et chaque royaume le recevait. Deovandski a regardé Sanbi et a voulu « le vrai château de sanbi ». Les bâtiments célèbres ont donc leurs propres dessins, faits à partir des images que la série a déjà. Le château de Sanbi a son mur d’enceinte, sa longue maison et ses tours rayées. Celui de Tolerideme est une haute maison de brique avec des bandes de pierre blanche et une tour ronde en façade."
+ },
  "9cc4d88feccd": {
   "en": "A game also needs to know what the picture means. So every picture comes with a file that says:",
   "t": "Un jeu a aussi besoin de savoir ce que l’image veut dire. Alors chaque image vient avec un fichier qui dit :"
@@ -67,9 +87,17 @@
   "en": "The first pictures ended at the town's edge with whatever grass or sand fitted. Deovandski noticed that Sanbi had a lake in the north, where the world map has a river delta that runs to the ocean.",
   "t": "Les premières images s’arrêtaient au bord de la ville avec l’herbe ou le sable qui convenait. Deovandski a remarqué que Sanbi avait un lac au nord, là où la carte du monde a un delta de fleuve qui va jusqu’à l’océan."
  },
+ "a8ba16bde631": {
+  "en": "There are 101 pictures: 71 of the named places, and 30 second views (chapter 05). Bahyum and the village beside it share one.",
+  "t": "Il y a 101 images : 71 des lieux nommés, et 30 secondes vues (chapitre 05). Bahyum et le village à côté en partagent une."
+ },
  "a94bc9b57287": {
   "en": "Drawn by a program, from the layout",
   "t": "Dessinées par un programme, à partir du plan"
+ },
+ "a995228b8676": {
+  "en": "The buildings everybody knows",
+  "t": "Les bâtiments que tout le monde connaît"
  },
  "ad18fb1c1eea": {
   "en": "The country around it",
@@ -78,6 +106,14 @@
  "ae4d89d46ce3": {
   "en": "There are 102 pictures: one for each of the 72 named places, and 30 second views (chapter 05).",
   "t": "Il y a 102 images : une pour chacun des 72 lieux nommés, et 30 secondes vues (chapitre 05)."
+ },
+ "b7b5309eb588": {
+  "en": "Tolerideme from above in pixel art: a town on a round peninsula, with strips of pink fields between its streets, a blue channel through the middle of each strip, and a tall brick castle in the centre.",
+  "t": "Tolerideme vue d’en haut en pixel art : une ville sur une péninsule ronde, avec des bandes de champs roses entre ses rues, un canal bleu au milieu de chaque bande, et un haut château de brique au centre."
+ },
+ "c77a000ec83d": {
+  "en": "A great building also keeps some ground to itself. Forway's palace has its moat right at its foot, with a bridge to each quarter of the city, and the houses make room for it. Farther out, a wall follows the badge line. The program puts a gate wherever a street crosses that wall, so a street that moves takes its gate along.",
+  "t": "Un grand bâtiment garde aussi un peu de terrain pour lui. Le palais de Forway a ses douves juste à ses pieds, avec un pont vers chaque quartier de la ville, et les maisons lui font de la place. Plus loin, un mur suit la ligne des insignes. Le programme met une porte partout où une rue traverse ce mur, une rue qui se déplace emmène donc sa porte."
  },
  "ca802852f1d8": {
   "en": "← Every town has a layout",

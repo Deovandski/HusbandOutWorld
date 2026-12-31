@@ -39,6 +39,10 @@
   "en": "A pull request",
   "t": "Une pull request"
  },
+ "04fde159da24": {
+  "en": "<code translate=\"no\">/data/seasons/</code>: <code translate=\"no\">index.json</code> (what there is), the map in spring, fall, winter and snow, the order in which the trees turn, the days of every turn, worked examples, and the same steps for Godot",
+  "t": "<code translate=\"no\">/data/seasons/</code> : <code translate=\"no\">index.json</code> (ce qu’il y a), la carte au printemps, en automne, en hiver et sous la neige, l’ordre dans lequel les arbres changent, les jours de chaque passage, des exemples calculés et les mêmes étapes pour Godot"
+ },
  "0553f187bd07": {
   "en": "Your layers (which are on, their order and how see-through), in this browser only",
   "t": "Tes calques (lesquels sont activés, leur ordre et leur transparence), dans ce navigateur seulement"
@@ -59,9 +63,17 @@
   "en": "Technical specification",
   "t": "Spécification technique"
  },
+ "0a65619aa48c": {
+  "en": "The same steps everywhere",
+  "t": "Les mêmes étapes partout"
+ },
  "0ab1dd8aab17": {
   "en": "The Vraki date",
   "t": "La date vraki"
+ },
+ "0ad87f6a976c": {
+  "en": "AI was used to change the map's own layers",
+  "t": "l’IA a servi à modifier les propres calques de la carte"
  },
  "0b4fc2f97783": {
   "en": "Stats for nerds and the 404 page",
@@ -147,6 +159,10 @@
   "en": "draws the layers and gives every one its zones' borders",
   "t": "dessine les calques et donne à chacun les frontières de ses zones"
  },
+ "1969d7ff0043": {
+  "en": "drawn by Mitsukiven and Feiourm, in summer",
+  "t": "dessinée par Mitsukiven et Feiourm, en été"
+ },
  "19b6251f5125": {
   "en": "Nothing translated twice",
   "t": "Rien de traduit deux fois"
@@ -183,6 +199,10 @@
   "en": "Some places don't stay the same: the rooms of Bahyum Castle change every day. No map can show them, so a fact sheet says what is true about the place, the limits every version keeps, and what each game decides for itself. A game builds its own version and can check it against the limits.",
   "t": "Certains lieux ne restent pas les mêmes : les pièces du château de Bahyum changent chaque jour. Aucune carte ne peut les montrer, alors une fiche de faits dit ce qui est vrai du lieu, les limites que chaque version respecte, et ce que chaque jeu décide lui-même. Un jeu construit sa propre version et peut la vérifier par rapport aux limites."
  },
+ "2121c3a3cdca": {
+  "en": "The Time Keeper and Today's Bahyum-meter are each published under /data/ in every language, with a bare example page. Another site loads the script and styles and writes one tag, and gets the same gadget. The world map and its trip planner come from Vraki Atlas, for this website and every other one.",
+  "t": "Le garde-temps et Le Bahyumomètre du jour sont publiés sous /data/ dans toutes les langues, chacun avec une page d’exemple nue. Un autre site charge le script et les styles, écrit une seule balise, et obtient le même gadget. La carte du monde et son planificateur de voyage viennent de Vraki Atlas, pour ce site comme pour tous les autres."
+ },
  "21ab1078bcc3": {
   "en": "Letters as shapes",
   "t": "Des lettres en tant que formes"
@@ -194,6 +214,10 @@
  "234507bf3463": {
   "en": "<code translate=\"no\">content/world-map.json</code> (places, road circles, routes, labels, regions, factions and danger), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>",
   "t": "<code translate=\"no\">content/world-map.json</code> (lieux, cercles de route, itinéraires, étiquettes, régions, factions et danger), <code translate=\"no\">content/water-regions.json</code>, <code translate=\"no\">content/habitats.json</code>"
+ },
+ "25f0109df610": {
+  "en": "Deovandski's ruling of December 31, 2026: \"Bahyum meter should be matching the time of the map if there is one otherwise map to the \"real\" current time.\"",
+  "t": "La décision de Deovandski du 31 décembre 2026 : « Le Bahyumomètre devrait suivre l’heure de la carte s’il y en a une, sinon l’heure actuelle “réelle”. »"
  },
  "264c21d963aa": {
   "en": "Names by sound",
@@ -263,6 +287,10 @@
   "en": "From and to",
   "t": "De et À"
  },
+ "31f252f9eed4": {
+  "en": "The districts of a kingdom arrive the same way. One whose name the author hasn't given or approved stays in Vraki Atlas and isn't shown here.",
+  "t": "Les quartiers d’un royaume arrivent de la même façon. Ceux dont l’auteur n’a pas encore donné ou approuvé le nom restent dans Vraki Atlas et ne sont pas montrés ici."
+ },
  "320110ca7070": {
   "en": "Anything shown in more than one place comes from one source and is never pasted twice: the novel, the lore, the glossary, the search, the Markdown copies and the translations are all built from the same files.",
   "t": "Tout ce qui est affiché à plus d'un endroit vient d'une seule source et n'est jamais collé deux fois : le roman, l'univers, le glossaire, la recherche, les copies en Markdown et les traductions sont tous construits à partir des mêmes fichiers."
@@ -287,6 +315,18 @@
   "en": "Research for a tool or a game",
   "t": "Des recherches pour un outil ou un jeu"
  },
+ "3804e75b39e9": {
+  "en": "A page with a clock of its own, such as Vraki Atlas's map, gives its time to the Time Keeper and its day to the Bahyum-meter, and they show that moment instead of the reader's.",
+  "t": "Une page qui a sa propre horloge, comme la carte de Vraki Atlas, donne son heure au garde-temps et son jour au Bahyumomètre, et ils montrent ce moment au lieu de celui de la personne qui lit."
+ },
+ "380ed25c8d88": {
+  "en": "Every stretch between two road circles says who can go along it, and which ground it crosses. The attributes are on a stretch and not on a whole road, because roads share circles. Danger isn't written on it, because the bandits change with the years: it comes from the ground.",
+  "t": "Chaque tronçon entre deux cercles de route dit qui peut l’emprunter et quel terrain il traverse. Les attributs sont sur le tronçon et non sur la route entière, parce que les routes partagent des cercles. Le danger n’y est pas écrit, parce que les bandits changent avec les années : il vient du terrain."
+ },
+ "389c32679a44": {
+  "en": "The original world map",
+  "t": "La carte du monde d’origine"
+ },
  "38c6bedb5bd6": {
   "en": "The typeface's own outlines are drawn, so a saved badge looks right on a computer without the font.",
   "t": "Ce sont les contours mêmes de la police qui sont dessinés, donc un badge enregistré s'affiche bien sur un ordinateur qui n'a pas la police."
@@ -302,6 +342,10 @@
  "3960ec4ca5fb": {
   "en": "Host",
   "t": "Hébergement"
+ },
+ "39ac1462fd7c": {
+  "en": "The same tools as the other websites",
+  "t": "Les mêmes outils que les autres sites"
  },
  "3a5ca649b7ee": {
   "en": "Merged to main",
@@ -379,6 +423,10 @@
   "en": "Scope",
   "t": "Portée"
  },
+ "478633d43d93": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, in its <code translate=\"no\">seasons/</code> folder",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, dans son dossier <code translate=\"no\">seasons/</code>"
+ },
  "4892ede94550": {
   "en": "From the author's layout to the games",
   "t": "Du plan de l'auteur aux jeux"
@@ -410,6 +458,14 @@
  "503827c24e7e": {
   "en": "Markdown copies",
   "t": "Copies Markdown"
+ },
+ "50418576aa40": {
+  "en": "The author wanted the map prepared for transitions by code, because that is easier than putting out a finished picture for every state.",
+  "t": "L’auteur voulait que la carte soit prête pour des transitions par le code, parce que c’est plus facile que de sortir une image finie pour chaque état."
+ },
+ "512335d64ad0": {
+  "en": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, in its <code translate=\"no\">world/</code> folder. The files here are copies nobody edits",
+  "t": "<a href=\"https://github.com/Deovandski/vraki-atlas\">Vraki Atlas</a>, dans son dossier <code translate=\"no\">world/</code>. Les fichiers ici sont des copies que personne ne modifie"
  },
  "514ddd7e1094": {
   "en": "Living document. When something a spec describes changes, its spec changes in the same pull request.",
@@ -471,6 +527,10 @@
   "en": "an hour and a half each",
   "t": "une heure et demie chacun"
  },
+ "59cbda83daa3": {
+  "en": "Many states from a few pictures",
+  "t": "Beaucoup d’états avec peu d’images"
+ },
  "59f31d3d71d8": {
   "en": "It lingers",
   "t": "Elle s'attarde"
@@ -487,6 +547,10 @@
   "en": "Who reads it?",
   "t": "Qui le lit ?"
  },
+ "5ba3bf37df31": {
+  "en": "<code translate=\"no\">tools/requirements.txt</code> for Python, <code translate=\"no\">package.json</code> for Astro",
+  "t": "<code translate=\"no\">tools/requirements.txt</code> pour Python, <code translate=\"no\">package.json</code> pour Astro"
+ },
  "5bd62ca89c7b": {
   "en": "From a name to a file",
   "t": "D'un nom à un fichier"
@@ -502,6 +566,10 @@
  "5d52bb5c6495": {
   "en": "Kept in",
   "t": "Conservé dans"
+ },
+ "5dc9836ab0d5": {
+  "en": "Your layers (which are on, and what they show), in this browser only",
+  "t": "Tes calques (lesquels sont activés et ce qu’ils montrent), dans ce navigateur seulement"
  },
  "5de05562171e": {
   "en": "on the page, and again in the size you save",
@@ -563,9 +631,25 @@
   "en": "installs once the page has loaded and the browser is idle",
   "t": "s’installe une fois la page chargée et le navigateur inactif"
  },
+ "6606cdf48f9a": {
+  "en": "A website",
+  "t": "Un site web"
+ },
+ "6613a3e7064a": {
+  "en": "Vraki Atlas makes the seasons",
+  "t": "Vraki Atlas fabrique les saisons"
+ },
+ "664528866f53": {
+  "en": "A road ends at a gate of the city, and a boat at a dock, where the city's own streets begin. The gates are drawn in Vraki Atlas and arrive with the city views. Villages that no main road reaches have a small road: it has a length but no circles, so it costs no days.",
+  "t": "Une route s’arrête à une porte de la ville, et un bateau à un quai, là où commencent les rues de la ville elle-même. Les portes sont dessinées dans Vraki Atlas et arrivent avec les vues des villes. Les villages qu’aucune grande route n’atteint ont une petite route : elle a une longueur mais pas de cercles, elle ne coûte donc aucun jour."
+ },
  "66b30a16d3e8": {
   "en": "One build, three kinds of reader",
   "t": "Un seul build, trois sortes de lecteurs"
+ },
+ "66d03ce27e4e": {
+  "en": "Shown on",
+  "t": "Montrées dans"
  },
  "66d55b75e16f": {
   "en": "behind the spoiler switch",
@@ -587,6 +671,10 @@
   "en": "Ease into the next week",
   "t": "Glisser vers la semaine suivante"
  },
+ "680afdeeb9ab": {
+  "en": "<code translate=\"no\">tools/travel.py</code>, <code translate=\"no\">tools/paths.py</code>, <code translate=\"no\">tools/winga_mail.py</code>, and Vraki Atlas's <code translate=\"no\">vraki-travel.js</code> in <code translate=\"no\">content/shared-map/</code>",
+  "t": "<code translate=\"no\">tools/travel.py</code>, <code translate=\"no\">tools/paths.py</code>, <code translate=\"no\">tools/winga_mail.py</code>, et le <code translate=\"no\">vraki-travel.js</code> de Vraki Atlas dans <code translate=\"no\">content/shared-map/</code>"
+ },
  "688e5e62d78f": {
   "en": "The build stops if a rule names a road or a place the map file doesn't have.",
   "t": "Le build s’arrête si une règle nomme une route ou un lieu que le fichier de la carte n’a pas."
@@ -606,6 +694,10 @@
  "6ab6a70a97bb": {
   "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. The build works out the days and the nearest embassies and publishes them, so a game only looks them up.",
   "t": "Une Winga parcourt deux cercles de route par jour, donc une lettre met moitié moins de jours qu’un voyageur. Elle ne vole qu’entre ambassades, et une lettre pour tout autre lieu attend dans la plus proche. Le build calcule les jours et les ambassades les plus proches et les publie, si bien qu’un jeu n’a plus qu’à les consulter."
+ },
+ "6ae927e81b63": {
+  "en": "Who shows them?",
+  "t": "Qui les montre ?"
  },
  "6b4b8dcb8809": {
   "en": "The views, for adventures at the table",
@@ -635,6 +727,14 @@
   "en": "Which band?",
   "t": "Quel niveau ?"
  },
+ "6fd933e14f6c": {
+  "en": "A Winga flies two road circles a day, so a letter takes half the days of a traveller. It flies only between embassies, and a letter for any other place waits at the nearest one. It follows the roads and the coast, never the open ocean, and the desert only by the Sunpathing Towers. A few ways are the Wingas' own, straight through the air. The build works out the days, the ways and the nearest embassies and publishes them, so a game only looks them up. Each storm or snowfall on the way costs a letter one more day. Those come and go with the date, so a game adds them itself, from the weather that Vraki Atlas works out of the date.",
+  "t": "Une Winga parcourt deux cercles de route par jour, donc une lettre met moitié moins de jours qu’un voyageur. Elle ne vole qu’entre ambassades, et une lettre pour tout autre lieu attend dans la plus proche. Elle suit les routes et la côte, jamais l’océan ouvert, et ne traverse le désert que par les Tours Sunpathing. Quelques trajets n’appartiennent qu’aux Wingas, tout droit dans les airs. Le build calcule les jours, les trajets et les ambassades les plus proches et les publie, si bien qu’un jeu n’a plus qu’à les consulter. Chaque tempête ou chute de neige en chemin coûte à la lettre un jour de plus. Elles vont et viennent avec la date, c’est donc au jeu de les ajouter lui-même, d’après la météo que Vraki Atlas calcule à partir de la date."
+ },
+ "710491788d7d": {
+  "en": "The world map by Mitsukiven and Feiourm, never edited: the layers are drawn over it",
+  "t": "La carte du monde de Mitsukiven et Feiourm, jamais modifiée : les calques sont dessinés par-dessus"
+ },
  "71460879d316": {
   "en": "From a change to the live site",
   "t": "D’un changement au site en ligne"
@@ -658,6 +758,10 @@
  "76addf270af6": {
   "en": "<code translate=\"no\">index.md</code> at every page's address; <code translate=\"no\">tools/mdtwin.py</code> makes them for translated pages",
   "t": "<code translate=\"no\">index.md</code> à l’adresse de chaque page ; <code translate=\"no\">tools/mdtwin.py</code> les crée pour les pages traduites"
+ },
+ "796e9668f1d0": {
+  "en": "once a day, and keeps one pull request open",
+  "t": "une fois par jour, et garde une seule pull request ouverte"
  },
  "797948712ef8": {
   "en": "<a href=\"/badge-maker/\">Badge Maker</a>, and a FastTab on the <a href=\"/playground/\">Playground</a>",
@@ -715,6 +819,10 @@
   "en": "No",
   "t": "Non"
  },
+ "817e1f0dc3c8": {
+  "en": "The map's day first",
+  "t": "Le jour de la carte d’abord"
+ },
  "82a914d7c9d4": {
   "en": "City views for the games",
   "t": "Des vues des villes pour les jeux"
@@ -759,6 +867,10 @@
   "en": "a static website",
   "t": "un site statique"
  },
+ "8742533105bb": {
+  "en": "The map itself, with its layers and its trip planner, is Vraki Atlas's, without the editor. The Atlas's build makes it into files, and a copy arrives here. This page only says which layers are on, where each thing leads in the World Lore, and every word and name in the reader's language. Under the map, everything on it is listed as cards to read, so the page says the same without JavaScript. Sanbi's card also shows the city from above, with Vraki Atlas's picture of it, marked as a draft. The pictures of the other towns are a layer of the map, off to begin with and marked as drafts too.",
+  "t": "La carte elle-même, avec ses calques et son planificateur de voyage, est celle de Vraki Atlas, sans l’éditeur. Le build de l’Atlas en fait des fichiers, et une copie arrive ici. Cette page dit seulement quels calques sont activés, où mène chaque chose dans l’Univers, et chaque mot et chaque nom dans la langue de la personne qui lit. Sous la carte, tout ce qui s’y trouve est présenté en fiches à lire, si bien que la page dit la même chose sans JavaScript. La fiche de Sanbi montre aussi la ville vue d’en haut, avec l’image de Vraki Atlas, signalée comme ébauche. Les images des autres villes sont un calque de la carte, désactivé au départ et signalé lui aussi comme ébauche."
+ },
  "8753ff4bd858": {
   "en": "A new or changed piece shows in English on the translated pages until the next batch, so a change to the English is never held back.",
   "t": "Un morceau nouveau ou modifié s'affiche en anglais sur les pages traduites jusqu'au lot suivant, pour qu'une modification de l'anglais ne soit jamais retardée."
@@ -775,9 +887,17 @@
   "en": "Pull request",
   "t": "Pull request"
  },
+ "88cdff4daa34": {
+  "en": "Every version is tried on the same worked examples, so a day looks the same in each game. We worked this reason out ourselves.",
+  "t": "Chaque version est testée sur les mêmes exemples calculés, si bien qu’un jour a la même allure dans tous les jeux. Cette raison, nous l’avons déduite nous-mêmes."
+ },
  "89d911e4dc1e": {
   "en": "Every page",
   "t": "Chaque page"
+ },
+ "8a6a9014b81d": {
+  "en": "Astro draws the pages of Vraki Atlas, The Lenders of Vraki and the Vraki West March campaign too. The author asked for it, so that the websites can share the same parts. The Python stayed because it already reads his documents and spreadsheets; we worked that last reason out ourselves.",
+  "t": "Astro dessine aussi les pages de Vraki Atlas, de The Lenders of Vraki et de la campagne Vraki West March. C’est l’auteur qui l’a demandé, pour que les sites puissent partager les mêmes pièces. Python est resté parce qu’il lit déjà ses documents et ses feuilles de calcul ; cette dernière raison, nous l’avons déduite nous-mêmes."
  },
  "8a76e7e6970d": {
   "en": "Any game, in any engine",
@@ -819,6 +939,10 @@
   "en": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, the author's full notes",
   "t": "<code translate=\"no\">Legacy/Behind The Scenes/</code>, les notes complètes de l’auteur"
  },
+ "92e56a2b9cf1": {
+  "en": "From one painting to every day of the year",
+  "t": "D’une peinture à chaque jour de l’année"
+ },
  "92f49b374bb0": {
   "en": "<code translate=\"no\">/data/castle-mood.html</code> (and one in each language), <code translate=\"no\">/data/castle-mood.json</code> with worked examples",
   "t": "<code translate=\"no\">/data/castle-mood.html</code> (et un dans chaque langue), <code translate=\"no\">/data/castle-mood.json</code> avec des exemples calculés"
@@ -827,6 +951,10 @@
   "en": "Pictures",
   "t": "Images"
  },
+ "938d99e46d80": {
+  "en": "<a href=\"/writers-room/#seasons\">The Writers' Room</a>, with the story of how they were made",
+  "t": "<a href=\"/writers-room/#seasons\">La salle des écrivains</a>, avec l’histoire de leur fabrication"
+ },
  "939b4cea1167": {
   "en": "<code translate=\"no\">/data/time-keeper.html</code> (and one in each language), <code translate=\"no\">/data/time-keeper.json</code>",
   "t": "<code translate=\"no\">/data/time-keeper.html</code> (et un dans chaque langue), <code translate=\"no\">/data/time-keeper.json</code>"
@@ -834,6 +962,10 @@
  "946abb5c5eaf": {
   "en": "from the map file",
   "t": "du fichier de la carte"
+ },
+ "94b97eb5ff6b": {
+  "en": "The seasons of the world map",
+  "t": "Les saisons de la carte du monde"
  },
  "9534e96f5531": {
   "en": "A chapter changes in the same pull request as the thing it describes, so the two stay in step. We worked this reason out ourselves.",
@@ -858,6 +990,10 @@
  "9694acc4be40": {
   "en": "Was it public on the old blog, or does it have a Website Description?",
   "t": "Était-elle publique sur l'ancien blog, ou a-t-elle une Website Description ?"
+ },
+ "9746aa24648d": {
+  "en": "On a page with a map, the sign shows the map's day instead of today's. The Interactive World Map shows today's date in 1039 A.G., and the map in The Writers' Room shows the day on its slider, in the same year.",
+  "t": "Sur une page avec une carte, le panneau montre le jour de la carte au lieu de celui d’aujourd’hui. La Carte du monde interactive montre la date d’aujourd’hui en 1039 A.G., et la carte de La salle des écrivains montre le jour de son curseur, la même année."
  },
  "98731459b7f2": {
   "en": "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, what every pull request runs",
@@ -927,6 +1063,14 @@
   "en": "Purpose",
   "t": "Objet"
  },
+ "a15601937f24": {
+  "en": "Summer is the official map itself, so it has no picture here. A day in the year says which season it is, which one comes next and how far the turn is. During a turn every tree has a number, and changes when its own moment comes, while the ground changes slowly from one patch to the next.",
+  "t": "L’été est la carte officielle elle-même, il n’a donc pas d’image ici. Un jour de l’année dit quelle saison on est, laquelle vient ensuite et où en est le passage. Pendant un passage, chaque arbre a un numéro et change quand vient son moment, tandis que le sol change lentement, d’une parcelle à l’autre."
+ },
+ "a1613053eecd": {
+  "en": "gives every layer its zones' borders and publishes the data",
+  "t": "donne à chaque calque les frontières de ses zones et publie les données"
+ },
  "a2c10e36c9ec": {
   "en": "name, place, guild, who holds it, Soul Energy",
   "t": "nom, lieu, guilde, à qui il appartient, Énergie de l'âme"
@@ -975,6 +1119,10 @@
   "en": "The Gregorian Calendar Comparison sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>",
   "t": "La feuille Gregorian Calendar Comparison de <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar &amp; UOM.xlsx</code>"
  },
+ "ace882796399": {
+  "en": "both of them joined: every stretch, and who can go along it",
+  "t": "les deux réunis : chaque tronçon, et qui peut l’emprunter"
+ },
  "adac69379a62": {
   "en": "Code",
   "t": "Code"
@@ -990,6 +1138,14 @@
  "afcedcc90572": {
   "en": "No art source files",
   "t": "Pas de fichiers sources d’art"
+ },
+ "b00f43f007b3": {
+  "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
+  "t": "Sinoi the Fisherman et la campagne Vraki West March prennent leurs chiffres de voyage dans /data/travel.json, donc un écart est d’abord corrigé dans l’univers et dans Vraki Atlas, puis reporté là-bas. Ce qui n’existe que dans le jeu en matière de voyage reste dans le jeu."
+ },
+ "b37143e55e27": {
+  "en": "The layouts are drafts until the author approves them, and each file says which it is. The games show drafts too. This website shows them only on the Interactive World Map, and says there that they are drafts.",
+  "t": "Les plans sont des brouillons jusqu’à ce que l’auteur les approuve, et chaque fichier dit ce qu’il est. Les jeux montrent aussi les brouillons. Ce site ne les montre que sur la Carte du monde interactive, et y précise que ce sont des brouillons."
  },
  "b432e84d7b74": {
   "en": "Everything on this site is built from the author's originals in the repository: the novels, the World Lore notes, the spreadsheets and the art. The build turns them into pages, and GitHub Pages serves them as plain files. There is no database and no code running on a server behind the site.",
@@ -1067,6 +1223,10 @@
   "en": "The truths, not a finished game",
   "t": "Les vérités, pas un jeu fini"
  },
+ "bcf4e3fb3ce2": {
+  "en": "Vraki Atlas holds the data, and this repository holds the novels and the lore in words. So the map file and the travel rules are changed there, and a copy arrives here once a day. The build publishes the map and the same data under /data/, and the game and the campaign read them from there, so a road changes in one place and everywhere at once. Road counts are the author's to rule.",
+  "t": "Vraki Atlas détient les données, et ce dépôt contient les romans et l’univers en mots. Le fichier de la carte et les règles de voyage se modifient donc là-bas, et une copie arrive ici une fois par jour. Le build publie la carte et les mêmes données sous /data/, et le jeu et la campagne les lisent de là, si bien qu’une route change à un seul endroit et partout à la fois. Les nombres de cercles des routes, c’est l’auteur qui en décide."
+ },
  "bd86c88128aa": {
   "en": "Building and publishing",
   "t": "Construction et publication"
@@ -1143,6 +1303,10 @@
   "en": "Banner",
   "t": "Bandeau"
  },
+ "c8bf11da230e": {
+  "en": "Snow is kept apart",
+  "t": "La neige reste à part"
+ },
  "c8c01815f1a1": {
   "en": "The pocket watch in the bottom right corner follows your own clock, so it tells your time of day in half timehunks. It reads the clock and nothing else: nothing is saved and nothing is sent. The names, the hours and the colours come from the author's World Calendar spreadsheet; the watch is his picture, with only the current half timehunk lit.",
   "t": "La montre de poche en bas à droite suit ta propre horloge, et t'indique donc l'heure de la journée en demi-timehunks. Elle lit l'horloge et rien d'autre : rien n'est enregistré et rien n'est envoyé. Les noms, les heures et les couleurs viennent du tableur World Calendar de l'auteur ; la montre est son dessin, avec seulement le demi-timehunk actuel allumé."
@@ -1154,6 +1318,10 @@
  "c9698906ef77": {
   "en": "Quick check",
   "t": "Vérification rapide"
+ },
+ "cb9b1870a98c": {
+  "en": "One script",
+  "t": "Un seul script"
  },
  "cca34081e1c5": {
   "en": "several times a day, and keeps one pull request open",
@@ -1183,6 +1351,10 @@
   "en": "The same page",
   "t": "La même page"
  },
+ "d1ae4609d49c": {
+  "en": "The seasons",
+  "t": "Les saisons"
+ },
  "d1f54ba162f5": {
   "en": "On its day",
   "t": "À son jour"
@@ -1203,6 +1375,10 @@
   "en": "<code translate=\"no\">content/tech-specs.json</code>, built into this page by <code translate=\"no\">tools/tech_specs.py</code>",
   "t": "<code translate=\"no\">content/tech-specs.json</code>, transformé en cette page par <code translate=\"no\">tools/tech_specs.py</code>"
  },
+ "d3faad395a77": {
+  "en": "The author ruled that it only snows when the weather brings it. Whoever shows the map says how much snow there is.",
+  "t": "L’auteur a tranché : il ne neige que quand la météo l’apporte. C’est à qui montre la carte de dire combien il y a de neige."
+ },
  "d4231bb27ecd": {
   "en": "The Interactive World Map",
   "t": "La Carte du monde interactive"
@@ -1219,13 +1395,25 @@
   "en": "draws the layers and works out the Hash bands",
   "t": "dessine les calques et calcule les bandes Hash"
  },
+ "d638aeec2676": {
+  "en": "a season laid over the map that is already there",
+  "t": "une saison posée sur la carte qui est déjà là"
+ },
  "d67b2857ae70": {
   "en": "Which view you chose, in this browser only",
   "t": "La vue que tu as choisie, dans ce navigateur seulement"
  },
+ "d730ba72e23d": {
+  "en": "<code translate=\"no\">tools/build.py</code>, in Python, reads the originals and works out what each page shows. <a href=\"https://astro.build\">Astro</a>, in <code translate=\"no\">src/</code>, draws the pages",
+  "t": "<code translate=\"no\">tools/build.py</code>, en Python, lit les originaux et détermine ce que montre chaque page. <a href=\"https://astro.build\">Astro</a>, dans <code translate=\"no\">src/</code>, dessine les pages"
+ },
  "d783b5281af7": {
   "en": "the build runs on every change",
   "t": "le build tourne à chaque modification"
+ },
+ "d83f1673ae54": {
+  "en": "<code translate=\"no\">content/seasons/</code>, a copy nobody edits here",
+  "t": "<code translate=\"no\">content/seasons/</code>, une copie que personne ne modifie ici"
  },
  "d90cccc3496b": {
   "en": "<code translate=\"no\">\"app\"</code> in <code translate=\"no\">content/site.json</code>",
@@ -1266,6 +1454,10 @@
  "dda11dba8acf": {
   "en": "No Shared Boat to Aldemeri or Cruro",
   "t": "Pas de Bateau Partagé pour Aldemeri ni Cruro"
+ },
+ "ddd6aeff6986": {
+  "en": "ready for Godot, or as data",
+  "t": "prêtes pour Godot, ou sous forme de données"
  },
  "de46e9a3f08b": {
   "en": "One tag on another site",
@@ -1315,6 +1507,10 @@
   "en": "<code translate=\"no\">\"time_keeper\"</code> in <code translate=\"no\">content/site.json</code>",
   "t": "<code translate=\"no\">\"time_keeper\"</code> dans <code translate=\"no\">content/site.json</code>"
  },
+ "e50eb8c1c07e": {
+  "en": "The pictures and the steps",
+  "t": "Les images et les étapes"
+ },
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "Données"
@@ -1338,6 +1534,10 @@
  "e952a5d61d3f": {
   "en": "PNG, JPG, WebP, SVG, or a PDF to print",
   "t": "PNG, JPG, WebP, SVG, ou un PDF à imprimer"
+ },
+ "eb1962e0bdce": {
+  "en": "One list of paths for travellers and Wingas",
+  "t": "Une seule liste de chemins pour les voyageurs et les Wingas"
  },
  "ec3c585aef13": {
   "en": "The White Papers",
@@ -1363,9 +1563,17 @@
   "en": "places on the map",
   "t": "lieux sur la carte"
  },
+ "ee4525810508": {
+  "en": "The paths",
+  "t": "Les chemins"
+ },
  "ef0410d3a8f3": {
   "en": "The site keeps a few choices in your browser, and copies of the pages you open so it works offline, and nothing else. GitHub, which hosts it, sees your IP address when it sends you a page. The gadgets read your device's clock or date and save nothing. Every key the site saves is named in the <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">privacy policy</a>, and the build stops if one isn't.",
   "t": "Le site garde quelques choix dans ton navigateur, et des copies des pages que tu ouvres pour fonctionner hors ligne, et rien d'autre. GitHub, qui l'héberge, voit ton adresse IP quand il t'envoie une page. Les gadgets lisent l'horloge ou la date de ton appareil et n'enregistrent rien. Chaque clé que le site enregistre est nommée dans la <a href=\"https://github.com/Deovandski/HusbandOutWorld/blob/main/PRIVACY.md\">politique de confidentialité</a>, et le build s'arrête s'il en manque une."
+ },
+ "efc06c5e56ce": {
+  "en": "The planner above the Interactive World Map is Vraki Atlas's, and comes with the map. It works out a trip from anywhere to anywhere: the days and the cost, with each crossing fee shown as its own line. The rules are numbers in one file, and the World Lore states the same rules in words. A number the author hasn't ruled yet is marked Proposed.",
+  "t": "Le planificateur au-dessus de la Carte du monde interactive est celui de Vraki Atlas et arrive avec la carte. Il calcule un voyage de n’importe où à n’importe où : les jours et le coût, avec chaque droit de traversée sur sa propre ligne. Les règles sont des nombres dans un seul fichier, et l’Univers énonce les mêmes règles avec des mots. Un nombre sur lequel l’auteur n’a pas encore tranché est marqué Proposé."
  },
  "effaa5d43f1c": {
   "en": "The Story Chronology workbook, the Characters' birthdays, the docs named in <code translate=\"no\">\"calendar\"</code> in <code translate=\"no\">content/site.json</code>, and the novels",
@@ -1423,6 +1631,10 @@
   "en": "From today's date to the castle's mood",
   "t": "De la date du jour à l'humeur du château"
  },
+ "f74f48478420": {
+  "en": "<code translate=\"no\">content/travel.json</code>, a copy of Vraki Atlas's, stated in the World Lore's Economy › Travel",
+  "t": "<code translate=\"no\">content/travel.json</code>, une copie de celui de Vraki Atlas, énoncé dans l’Univers, sous Économie › Voyage"
+ },
  "f9eaf74682f9": {
   "en": "<code translate=\"no\">/data/search.json</code>, read by <code translate=\"no\">site/js/app.js</code> in your browser",
   "t": "<code translate=\"no\">/data/search.json</code>, lu par <code translate=\"no\">site/js/app.js</code> dans ton navigateur"
@@ -1443,6 +1655,10 @@
   "en": "its days and its cost, drawn on the map",
   "t": "ses jours et son coût, dessinés sur la carte"
  },
+ "fc8b09c67301": {
+  "en": "On a web page, a canvas shows only what is different from summer and lies over the map. The map under it keeps its full size, and a day in summer needs no picture at all.",
+  "t": "Sur une page web, un canvas ne montre que ce qui diffère de l’été et se pose sur la carte. La carte dessous garde sa taille entière, et un jour d’été n’a besoin d’aucune image."
+ },
  "fcf58c67deef": {
   "en": "GitHub Pages, with no database and no code running on a server",
   "t": "GitHub Pages, sans base de données et sans code exécuté sur un serveur"
@@ -1462,6 +1678,10 @@
  "fe028e5e35ba": {
   "en": "The city views",
   "t": "Les vues des villes"
+ },
+ "fe4955ec6b81": {
+  "en": "A game",
+  "t": "Un jeu"
  },
  "ff80d55f8c0c": {
   "en": "Full build",

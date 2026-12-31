@@ -1,4 +1,8 @@
 {
+ "086c6e926b00": {
+  "en": "Three names stood on two old pictures of Sanbi, Sanbi West, Sanbi SouthWest and Sanbi SouthEast, and nothing in the World Lore said what they were. Villages, or parts of the city? Deovandski answered: \"these are districts of Sanbi Kingdom\", with \"Sanbi Central\" as a new one \"alongside Sanbi East (which also has a village named Sanbi East)\" (2026-12-26). So Sanbi has five, and the village keeps its name.",
+  "t": "Trois noms figuraient sur deux anciennes images de Sanbi, Sanbi Ouest, Sanbi Sud-Ouest et Sanbi Sud-Est, et rien dans l’Univers ne disait ce que c’était. Des villages, ou des parties de la ville ? Deovandski a répondu : « ce sont des quartiers du Royaume de Sanbi », avec « Sanbi Centre » comme nouveau quartier « à côté de Sanbi Est (qui a aussi un village nommé Sanbi East) » (2026-12-26). Sanbi en a donc cinq, et le village garde son nom."
+ },
  "1066cdde1dd3": {
   "en": "Villages with a name",
   "t": "Villages avec un nom"
@@ -6,6 +10,18 @@
  "14016dd5fb13": {
   "en": "<strong>Where is Sanbi's fish gutting district?</strong> The map had it in the west, the novel in the east. The published novel won.",
   "t": "<strong>Où se trouve le quartier de Sanbi où l’on vide le poisson ?</strong> La carte le mettait à l’ouest, le roman à l’est. Le roman publié l’a emporté."
+ },
+ "191a402492d9": {
+  "en": "Blacksmith",
+  "t": "Forgeron"
+ },
+ "1a14f0975b1e": {
+  "en": "Shops and markets",
+  "t": "Boutiques et marchés"
+ },
+ "1ab715c59b15": {
+  "en": "<strong>Endlessboil</strong> has nothing to measure, so it has the size of Endlessfog, its neighbour.",
+  "t": "<strong>Endlessboil</strong> n’a rien à mesurer, elle a donc la taille d’Endlessfog, sa voisine."
  },
  "1d21eafd2973": {
   "en": "Every town has a layout · #HusbandOutWorld",
@@ -15,6 +31,30 @@
   "en": "Claude's suggestion, to check or move",
   "t": "Suggestion de Claude, à vérifier ou à déplacer"
  },
+ "1efb57557486": {
+  "en": "The badge line is the border of Central. The books and the World Lore name a southwest and a south; the Lishin Ruins are in the west",
+  "t": "La ligne des insignes est la limite du Centre. Les livres et l’Univers nomment un sud-ouest et un sud ; les Ruines de Lishin sont à l’ouest"
+ },
+ "1ff4e27f2faf": {
+  "en": "So more than three in four items are a suggestion. The editor shows them as such, and they become official one at a time.",
+  "t": "Plus de trois éléments sur quatre sont donc une suggestion. L’éditeur les montre comme telles, et elles deviennent officielles une par une."
+ },
+ "244020074083": {
+  "en": "A town had one market, and what was sold there was left to each game. On 2026-12-30 Deovandski asked \"to have physical locations for the different type of markets\", taken from Sinoi the Fisherman \"alongside common medieval ones like blacksmith\": \"The idea is so that we establish all those points on the actual map.\"",
+  "t": "Une ville avait un marché, et ce qui s’y vendait était laissé à chaque jeu. Le 2026-12-30, Deovandski a demandé « d’avoir des emplacements physiques pour les différents types de marchés », pris dans Sinoi the Fisherman, « à côté des classiques médiévaux comme le forgeron » : « L’idée, c’est d’établir tous ces points sur la vraie carte. »"
+ },
+ "2629aa4c3ed2": {
+  "en": "<strong>A free spot isn't always a good one.</strong> Vraki-Wanderer, which shows the towns in 3D, soon found a butcher in the water and a fishmonger alone in a field, and Deovandski asked for every shop like these to move to \"a street among the houses of its own town\". So all 339 were measured: how far the water is, how many houses stand around the shop, and how much of the land beside it is fields and woods. 45 of them stood against the water or by themselves, and more had few houses near. The program now looks for a street among the houses first, and 99 shops have moved. Two things came out of it:",
+  "t": "<strong>Une place libre n’est pas toujours une bonne place.</strong> Vraki-Wanderer, qui montre les villes en 3D, a vite trouvé un boucher dans l’eau et une poissonnerie seule dans un champ, et Deovandski a demandé que toutes les boutiques de ce genre déménagent dans « une rue parmi les maisons de sa propre ville ». Les 339 ont donc toutes été mesurées : à quelle distance est l’eau, combien de maisons se dressent autour, et quelle part du terrain voisin est faite de champs et de bois. 45 d’entre elles étaient collées à l’eau ou isolées, et d’autres encore avaient peu de maisons à proximité. Le programme cherche maintenant d’abord une rue parmi les maisons, et 99 boutiques ont déménagé. Deux choses en sont sorties :"
+ },
+ "2e361376fcc1": {
+  "en": "<strong>Bahyum</strong> is measured by its watchtowers. They are 8 metres across, like the towers of Sanbi Castle.",
+  "t": "<strong>Bahyum</strong> est mesurée d’après ses tours de guet. Elles font 8 mètres de large, comme les tours du Château de Sanbi."
+ },
+ "36ff0f3d0a3d": {
+  "en": "Deovandski asked for districts in the other kingdoms and in Forway too, from the hints in the books and the World Lore. These were proposed, and Deovandski approved them the same day:",
+  "t": "Deovandski a demandé des quartiers dans les autres royaumes et à Forway aussi, à partir des indices des livres et de l’Univers. Ceux-ci ont été proposés, et Deovandski les a approuvés le jour même :"
+ },
  "38143bc66673": {
   "en": "Cities and kingdoms",
   "t": "Villes et royaumes"
@@ -22,6 +62,14 @@
  "3909538c42f3": {
   "en": "A layout is a text file with one item on each line: a street, a gate, a building, a name. That has two advantages. Two people can change the same town at the same time without getting in each other's way. And everything after this chapter is made from these files by a program, so changing a street is all it takes to change the picture, the walking map and the game.",
   "t": "Un plan est un fichier texte avec un élément par ligne : une rue, une porte, un bâtiment, un nom. Cela a deux avantages. Deux personnes peuvent modifier la même ville en même temps sans se gêner. Et tout ce qui suit ce chapitre est fabriqué à partir de ces fichiers par un programme, si bien qu’il suffit de changer une rue pour changer l’image, la carte de marche et le jeu."
+ },
+ "3cb0806ed24d": {
+  "en": "Sanbi's pixel picture, up close: small houses with striped awnings in different colours, each with a square sign beside its door, among the plain blue roofs",
+  "t": "L’image en pixels de Sanbi, de près : de petites maisons aux auvents rayés de différentes couleurs, chacune avec une enseigne carrée près de sa porte, parmi les simples toits bleus"
+ },
+ "3ce56230dc1f": {
+  "en": "Low, Mid and High Gandew",
+  "t": "Low, Mid et High Gandew"
  },
  "44d25b5d1b6d": {
   "en": "Items",
@@ -35,6 +83,10 @@
   "en": "Only the major roads",
   "t": "Seulement les grandes routes"
  },
+ "4c6e4e6da08e": {
+  "en": "Central, North, NorthEast, SouthEast, South, SouthWest, West",
+  "t": "Centre, Nord, Nord-Est, Sud-Est, Sud, Sud-Ouest, Ouest"
+ },
  "4c9e966bb3f3": {
   "en": "The first layouts looked like small towns with a few wide streets. Deovandski corrected that: \"all of them are the major roads. so it's actually much bigger city\" (2026-12-24).",
   "t": "Les premiers plans ressemblaient à de petites villes avec quelques larges rues. Deovandski a corrigé cela : « toutes sont les grandes routes. donc en fait c’est une ville bien plus grande » (2026-12-24)."
@@ -47,6 +99,10 @@
   "en": "The rest was harder. A village is often one paragraph in the World Lore: what it lives from, which water it's near, one joke about its people. The layout had to take those facts, add the way the road reaches it on the world map, and fill in the rest with the least surprising guess.",
   "t": "Le reste était plus difficile. Un village, c’est souvent un paragraphe dans l’Univers : de quoi il vit, près de quelle eau il est, une blague sur ses habitants. Le plan devait prendre ces faits, y ajouter la façon dont la route y arrive sur la carte du monde, et remplir le reste avec la supposition la moins surprenante."
  },
+ "56190ec639bf": {
+  "en": "Market, fishmonger, stable, restaurant, Nari Gel shop, tailor, fishing store, camping store, goods store, Steen seller, toy store",
+  "t": "Marché, poissonnerie, écurie, restaurant, boutique de Gels nari, tailleur, magasin de pêche, magasin de camping, épicerie, vendeur de Steen, magasin de jouets"
+ },
  "56541421dad8": {
   "en": "126 places",
   "t": "126 lieux"
@@ -54,6 +110,10 @@
  "57e2a7ce058d": {
   "en": "What it means",
   "t": "Ce que cela signifie"
+ },
+ "626535d9d2e7": {
+  "en": "Nothing new: its three levels are its districts already",
+  "t": "Rien de nouveau : ses trois niveaux sont déjà ses quartiers"
  },
  "64489f823b0a": {
   "en": "So about three in four items are a suggestion. The editor shows them as such, and they become official one at a time.",
@@ -67,6 +127,10 @@
   "en": "Said in the World Lore or the novels",
   "t": "Dit dans l’Univers ou dans les romans"
  },
+ "6e2f504ea8ef": {
+  "en": "<strong>Cruro</strong> and <strong>Fuhrair</strong> go by their people, counted over the land they live on.",
+  "t": "<strong>Cruro</strong> et <strong>Fuhrair</strong> vont d’après leurs habitants, comptés sur la terre où ils vivent."
+ },
  "763f23035951": {
   "en": "Stated",
   "t": "Énoncé"
@@ -78,6 +142,10 @@
  "7a85f0d3ac1b": {
   "en": "Questions the drawing raised",
   "t": "Les questions que le dessin a posées"
+ },
+ "7c513e5398cb": {
+  "en": "<strong>Hifuna</strong> is one camp, about as large as a village of 15 houses.",
+  "t": "<strong>Hifuna</strong> est un seul campement, à peu près aussi grand qu’un village de 15 maisons."
  },
  "82ffe17fa10e": {
   "en": "Drawing a place shows what the words left open. Some that came up:",
@@ -91,6 +159,14 @@
   "en": "decided, 2026-12-24. Many of the spots are drafts for Deovandski to check",
   "t": "décidé, 2026-12-24. Beaucoup des emplacements sont des ébauches que Deovandski doit vérifier"
  },
+ "859a7c1e468c": {
+  "en": "What they come from",
+  "t": "D’où ils viennent"
+ },
+ "86c026484761": {
+  "en": "<strong>Two more towns are full.</strong> Deltacross lies on small islands, and Tolerideme's houses stand wall to wall between its farms. Six of the trades in each now sell on the market square, so 327 shops have a spot of their own.",
+  "t": "<strong>Deux autres villes sont pleines.</strong> Deltacross est posée sur de petites îles, et les maisons de Tolerideme se touchent mur contre mur entre ses fermes. Six des métiers de chacune vendent maintenant sur la place du marché, 327 boutiques ont donc une place à elles."
+ },
  "90a2a071055c": {
   "en": "<strong>What is the black ring around the Moody Castle,</strong> which is Bahyum Castle? A road with barriers, \"warzone protection like the north-south division in Korea\".",
   "t": "<strong>Qu’est-ce que l’anneau noir autour du château lunatique,</strong> c’est-à-dire du château de Bahyum ? Une route avec des barrières, « une protection de zone de guerre comme la division nord-sud en Corée »."
@@ -99,9 +175,33 @@
   "en": "On Deovandski's maps and sketches",
   "t": "Sur les cartes et les croquis de Deovandski"
  },
+ "91717b24a4b9": {
+  "en": "The same question was then asked of every other place, and some of them stood in the water too. Three inns of Endlessfog and a lender in Triangle had been put there by the program, so they moved to the shore. In Freeish the outline of the lake had left out Governor State's island, which Deovandski's map shows. And Tastyleaf stands over its swamp on purpose: its places now say that they are on posts, and the great tree that it has roots there.",
+  "t": "La même question a ensuite été posée pour tous les autres lieux, et certains étaient dans l’eau eux aussi. Trois auberges d’Endlessfog et un prêteur de Triangle avaient été mis là par le programme, ils ont donc rejoint la rive. À Freeish, le contour du lac avait oublié l’île du Siège du Gouverneur, que la carte de Deovandski montre. Et Tastyleaf se dresse au-dessus de son marais exprès : ses lieux disent maintenant qu’ils sont sur pilotis, et le grand arbre qu’elle a y plonge ses racines."
+ },
+ "93b9e289e284": {
+  "en": "Types",
+  "t": "Types"
+ },
+ "99ed7b6ecd31": {
+  "en": "North, Alcohol District, Harbor, Central, South",
+  "t": "Nord, Quartier de l’Alcool, Port, Centre, Sud"
+ },
+ "9bb91e4b7ba2": {
+  "en": "Deovandski's example",
+  "t": "L’exemple de Deovandski"
+ },
  "9e934452a455": {
   "en": "The dots without a name are real villages. Nobody has said what they are called. They have a list of their own in the editor, \"Places that are currently unnamed\", where Deovandski gives them a name when one comes up.",
   "t": "Les points sans nom sont de vrais villages. Personne n’a dit comment ils s’appellent. Ils ont leur propre liste dans l’éditeur, « Lieux actuellement sans nom », où Deovandski leur donne un nom quand il en vient un."
+ },
+ "a27a79268ecc": {
+  "en": "The borders follow the major roads and the canals, because that is where a person in the street would say that one part ends. Neighbours share every corner, the way <a href=\"/white-papers/vraki-atlas/one-set-of-borders/\">the zones</a> do, so moving one border can't open a gap.",
+  "t": "Les limites suivent les grandes routes et les canaux, parce que c’est là qu’une personne dans la rue dirait qu’une partie se termine. Les voisins partagent chaque coin, comme le font <a href=\"/white-papers/vraki-atlas/one-set-of-borders/\">les zones</a>, déplacer une limite ne peut donc pas ouvrir de trou."
+ },
+ "a4a74659f2ca": {
+  "en": "How large is it?",
+  "t": "Quelle taille fait-elle ?"
  },
  "a7be631a6b99": {
   "en": "Towns from above →",
@@ -111,13 +211,57 @@
   "en": "Why the format is so plain",
   "t": "Pourquoi le format est si simple"
  },
+ "aea722ae2bfd": {
+  "en": "Shops in Sanbi. Each type has its own awning and sign, the same in every town.",
+  "t": "Des boutiques à Sanbi. Chaque type a son auvent et son enseigne, les mêmes dans toutes les villes."
+ },
+ "b0d2207b0c18": {
+  "en": "West, Central, East, Governor State",
+  "t": "Ouest, Centre, Est, Siège du Gouverneur"
+ },
+ "b24a15f7c1e2": {
+  "en": "None of the new shops has a name: names are Deovandski's. All the spots, and the looks, are proposals until Deovandski has seen them.",
+  "t": "Aucune des nouvelles boutiques n’a de nom : les noms appartiennent à Deovandski. Toutes les places, et les apparences, sont des propositions tant que Deovandski ne les a pas vues."
+ },
+ "b8f57f4a26c4": {
+  "en": "<strong>Aldemeri</strong> is a bit larger than the Lishin Ruins, as Deovandski said (2026-12-24). Counting its people would have made it smaller.",
+  "t": "<strong>Aldemeri</strong> est un peu plus grande que les Ruines de Lishin, comme l’a dit Deovandski (2026-12-24). Compter ses habitants l’aurait rendue plus petite."
+ },
  "bbd4cf6ec3ef": {
   "en": "Dots on the map with no name yet",
   "t": "Points de la carte encore sans nom"
  },
+ "bd94b5fa9518": {
+  "en": "There are twenty types now, in one list for every game (<code>shops/shops.json</code>):",
+  "t": "Il y en a maintenant vingt types, dans une seule liste pour tous les jeux (<code>shops/shops.json</code>) :"
+ },
+ "c12f49360a05": {
+  "en": "A North Tolerideme, the Alcohol District and a harbor area are in the World Lore",
+  "t": "Un North Tolerideme, le Quartier de l’Alcool et une zone portuaire sont dans l’Univers"
+ },
+ "c3f6d997ed14": {
+  "en": "In the smallest towns a few shops still stand at the edge, right beside the last houses.",
+  "t": "Dans les plus petites villes, quelques boutiques se tiennent encore au bord, juste à côté des dernières maisons."
+ },
+ "c497cd4026f6": {
+  "en": "A map drawn by hand has no size in metres, but a game that one walks through needs one. For most towns it is worked out from the people: 150 of them to a hectare of the streets that are drawn. Six places have too little drawn for that, or nothing at all, and Vraki-Wanderer, the 3D walk, had to leave them out. Each now has an estimate, and says where it comes from:",
+  "t": "Une carte dessinée à la main n’a pas de taille en mètres, mais un jeu où l’on marche en a besoin. Pour la plupart des villes, elle est calculée d’après les gens : 150 par hectare de rues dessinées. Six lieux ont trop peu de dessin pour cela, ou rien du tout, et Vraki-Wanderer, la promenade en 3D, a dû les laisser de côté. Chacun a maintenant une estimation, et dit d’où elle vient :"
+ },
+ "c6ed0a116f01": {
+  "en": "<strong>Which town has which</strong> was worked out, not guessed town by town. The game's shops are where the game has them. A trade goes by <a href=\"/white-papers/vraki-atlas/four-hundred-thousand-people/\">the people who live there</a>: a town has a butcher when at least four of its people in the sample are butchers.",
+  "t": "<strong>Quelle ville a quoi</strong> a été calculé, pas deviné ville par ville. Les boutiques du jeu sont là où le jeu les a mises. Un métier suit <a href=\"/white-papers/vraki-atlas/four-hundred-thousand-people/\">les gens qui y vivent</a> : une ville a un boucher quand au moins quatre de ses habitants dans l’échantillon sont bouchers."
+ },
  "cf33e748d810": {
   "en": "Starting from the author's map",
   "t": "Partir de la carte de l’auteur"
+ },
+ "d841876a7195": {
+  "en": "Deovandski's own drawing circles its villages in three groups, and Governor State is an island",
+  "t": "Le dessin de Deovandski entoure ses villages en trois groupes, et le Siège du Gouverneur est une île"
+ },
+ "e3aa08232586": {
+  "en": "All six are proposals.",
+  "t": "Les six sont des propositions."
  },
  "eb5d98d1ac97": {
   "en": "← One set of borders",
@@ -127,8 +271,24 @@
   "en": "Each question and its answer is kept word for word in the World Lore's own list of questions, so the reason isn't lost.",
   "t": "Chaque question et sa réponse sont gardées mot pour mot dans la liste de questions de l’Univers, pour que la raison ne se perde pas."
  },
+ "f39cc13111ce": {
+  "en": "<strong>The shore was drawn twice, and not at the same spot.</strong> A layout has a rough outline of the water, and the picture has the finer shore of the world map. A shop on land in one could be in the water in the other, which is how Endlessfog's butcher got wet. A shop now has to be on land in both.",
+  "t": "<strong>La rive était dessinée deux fois, et pas au même endroit.</strong> Un plan a un contour approximatif de l’eau, et l’image a la rive plus fine de la carte du monde. Une boutique sur la terre dans l’un pouvait être dans l’eau dans l’autre, et c’est ainsi que le boucher d’Endlessfog s’est mouillé. Une boutique doit maintenant être sur la terre dans les deux."
+ },
+ "f475b5a2b2d3": {
+  "en": "Butcher, baker, cheesemaker, brewer, tanner, paper and ink, herb dryer, wood and stone",
+  "t": "Boucher, boulanger, fromager, brasseur, tanneur, papier et encre, sécheur d’herbes, bois et pierre"
+ },
+ "f5e86fabfe22": {
+  "en": "Every item in a layout says where it came from. Counted on 2026-12-30:",
+  "t": "Chaque élément d’un plan dit d’où il vient. Comptés le 2026-12-30 :"
+ },
  "fb1c6693b128": {
   "en": "Every item in a layout says where it came from. Counted on 2026-12-26:",
   "t": "Chaque élément d’un plan dit d’où il vient. Comptés le 2026-12-26 :"
+ },
+ "fbb6afe12a0b": {
+  "en": "<strong>Where each one stands</strong> follows from what it is. A fishmonger is near the water, a blacksmith and a stable near a road out of town, and a tanner away from the houses, because of the smell. A program found a free spot for 339 shops. No place that was there before moved, because the games count on those. Two towns were too small: Gandew is cut into a mountain and Waterfall lies between cliffs, so there some of the shops sell on the market square instead.",
+  "t": "<strong>Où chacune se tient</strong> découle de ce qu’elle est. Une poissonnerie est près de l’eau, un forgeron et une écurie près d’une route qui sort de la ville, et un tanneur loin des maisons, à cause de l’odeur. Un programme a trouvé une place libre pour 339 boutiques. Aucun lieu qui était déjà là n’a bougé, parce que les jeux comptent dessus. Deux villes étaient trop petites : Gandew est taillée dans une montagne et Waterfall se trouve entre des falaises, certaines boutiques y vendent donc sur la place du marché."
  }
 }
