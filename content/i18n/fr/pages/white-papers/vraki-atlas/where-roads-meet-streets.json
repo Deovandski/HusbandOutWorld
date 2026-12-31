@@ -1,14 +1,162 @@
 {
+ "01fc9095d9fc": {
+  "en": "Roads and boat lanes that end at one",
+  "t": "Routes et trajets de bateau qui finissent à l’un d’eux"
+ },
+ "042fbf23355e": {
+  "en": "<strong>A village has none.</strong> It is one dot, and its road ends there.",
+  "t": "<strong>Un village n’en a pas.</strong> C’est un seul point, et sa route finit là."
+ },
+ "0798bed42ce1": {
+  "en": "The highway from Forway comes in at the west, and runs along the south side of the city.",
+  "t": "La grande route de Forway entre par l’ouest et longe le côté sud de la ville."
+ },
+ "12a5d2d6026b": {
+  "en": "What was wrong",
+  "t": "Ce qui n’allait pas"
+ },
+ "13629ed1f556": {
+  "en": "<strong>Roads that arrive together share a gate.</strong> Forway's south-east gate takes the road to Sanbi and the one to the landing where the boat to Triangle leaves.",
+  "t": "<strong>Les routes qui arrivent ensemble partagent une porte.</strong> La porte sud-est de Forway reçoit la route de Sanbi et celle du débarcadère d’où part le bateau pour Triangle."
+ },
+ "14ec0bd2a3c9": {
+  "en": "Sanbi, drawn again",
+  "t": "Sanbi, redessinée"
+ },
+ "1c37013f26d0": {
+  "en": "The 23rd city is Aldemeri. It is a ruin, and no main road goes there.",
+  "t": "La 23e ville est Aldemeri. C’est une ruine, et aucune route principale n’y va."
+ },
+ "26b08e5af49a": {
+  "en": "Gates Claude proposed",
+  "t": "Portes proposées par Claude"
+ },
+ "29170ffdf997": {
+  "en": "The painted map had the answer already. Go close, and its roads do stop at the edge of a city, where a street takes over. Those spots were looked up one by one.",
+  "t": "La carte peinte avait déjà la réponse. De près, ses routes s’arrêtent bel et bien au bord de la ville, où une rue prend le relais. Ces emplacements ont été cherchés un par un."
+ },
+ "31228436e7c7": {
+  "en": "Gates by land",
+  "t": "Portes par la terre"
+ },
+ "457a1795c0c5": {
+  "en": "What changed:",
+  "t": "Ce qui a changé :"
+ },
+ "588e66f708dd": {
+  "en": "Gates and docks",
+  "t": "Portes et quais"
+ },
+ "5dc3aa3766a3": {
+  "en": "The small roads",
+  "t": "Les petites routes"
+ },
+ "636b8506e8db": {
+  "en": "<strong>A road ends at a gate, and a boat at a dock.</strong> The marker stays where it is, for the name.",
+  "t": "<strong>Une route finit à une porte, et un bateau à un quai.</strong> Le repère reste où il est, pour le nom."
+ },
+ "6515136f6d78": {
+  "en": "<strong>Nothing else changes.</strong> The circles, the days and the fares are the same as before. The way from the gate to the middle of town is part of arriving.",
+  "t": "<strong>Rien d’autre ne change.</strong> Les cercles, les jours et les tarifs sont les mêmes qu’avant. Le trajet de la porte au centre de la ville fait partie de l’arrivée."
+ },
+ "6cbefdda30e9": {
+  "en": "Sanbi was the first city with a street map, and its layout followed that picture. But the picture was made to show the famous places, and a note by Deovandski on an old sketch of the roads says: \"See World Map for accurate roads\". So the streets were traced again, from the large round picture of Sanbi on the tracking map.",
+  "t": "Sanbi a été la première ville avec un plan des rues, et son plan suivait cette image. Mais l’image était faite pour montrer les lieux célèbres, et une note de Deovandski sur un vieux croquis des routes dit : « Voir la Carte du monde pour les routes exactes ». Les rues ont donc été retracées, à partir de la grande image ronde de Sanbi sur la carte de suivi."
+ },
+ "71ff0e42009c": {
+  "en": "The list of paths (chapter 09) makes one more thing possible: it names every stretch of road that reaches a city. So when a road is added and nobody gives it a gate, the Atlas refuses to build and says which one is missing.",
+  "t": "La liste des chemins (chapitre 09) rend une chose de plus possible : elle nomme chaque tronçon de route qui atteint une ville. Quand une route est ajoutée et que personne ne lui donne de porte, l’Atlas refuse donc de compiler et dit laquelle manque."
+ },
+ "742573b75395": {
+  "en": "Drawing the gates showed another gap. Of all the places on the map, 91 had no road at all. 54 of them are the villages without a name (chapter 03). People have to get there somehow.",
+  "t": "Dessiner les portes a révélé un autre manque. De tous les lieux de la carte, 91 n’avaient aucune route. 54 d’entre eux sont les villages sans nom (chapitre 03). Il faut bien que les gens y aillent d’une façon ou d’une autre."
+ },
+ "76a887836a83": {
+  "en": "Sanbi from above in pixel art: streets run from the harbour in the north to the castle and out to gates on every side",
+  "t": "Sanbi vue d’en haut en pixel art : des rues vont du port, au nord, au château, puis vers des portes de tous les côtés"
+ },
+ "794b762ba8fc": {
+  "en": "Docks",
+  "t": "Quais"
+ },
  "7d260ea280d8": {
   "en": "Day and night →",
   "t": "Jour et nuit →"
+ },
+ "8395af1e3b04": {
+  "en": "Cities and kingdoms with gates",
+  "t": "Villes et royaumes avec des portes"
+ },
+ "888e3a537434": {
+  "en": "Counted on 2026-12-26",
+  "t": "Compté le 2026-12-26"
+ },
+ "8ba29b49fa6f": {
+  "en": "<strong>Wingas use no gates.</strong> They fly over the walls.",
+  "t": "<strong>Les Wingas n’utilisent pas de porte.</strong> Elles volent par-dessus les murailles."
+ },
+ "9946ba30069f": {
+  "en": "The harbour is now in the north, in the middle of the bay, and the boats from the river end there.",
+  "t": "Le port est maintenant au nord, au milieu de la baie, et les bateaux venus du fleuve s’y arrêtent."
+ },
+ "9d0df98b09c1": {
+  "en": "<strong>A gate knows its street,</strong> the one that starts there.",
+  "t": "<strong>Une porte connaît sa rue,</strong> celle qui commence là."
  },
  "9fabc9a23d6e": {
   "en": "decided, 2026-12-26. Some of the spots are drafts for Deovandski to check",
   "t": "décidé, 2026-12-26. Certains des emplacements sont des ébauches que Deovandski doit vérifier"
  },
+ "a0892c4c8398": {
+  "en": "Only Sanbi's picture changed. The other 21 cities look the same as before, because gates are a list of their own.",
+  "t": "Seule l’image de Sanbi a changé. Les 21 autres villes sont comme avant, parce que les portes sont une liste à part."
+ },
+ "a9bcb2cbbcd3": {
+  "en": "There are six gates and the harbour. No main road uses the other four: they are for the villages around the city.",
+  "t": "Il y a six portes, plus le port. Aucune route principale n’utilise les quatre autres : elles sont pour les villages autour de la ville."
+ },
+ "aa43a83f6760": {
+  "en": "A road leads up from the landing by the village of Saltwater to the south gate. Boats from the south stop there, and until now they sailed over land for the last part. This road is Claude's proposal, and it isn't counted as a day.",
+  "t": "Une route monte du débarcadère, près du village de Saltwater, jusqu’à la porte sud. Les bateaux du sud s’arrêtent là, et jusqu’ici ils naviguaient sur la terre pour la dernière partie. Cette route est une proposition de Claude, et elle ne compte pas pour un jour."
+ },
+ "b2bc0c005f30": {
+  "en": "Checked",
+  "t": "Vérifié"
+ },
+ "bb4a5d43eebf": {
+  "en": "Gates the World Lore speaks of",
+  "t": "Portes dont parle l’Univers"
+ },
+ "bd32de5fd257": {
+  "en": "Every one of the 59 road ends has one gate, and only one.",
+  "t": "Chacune des 59 extrémités de route a une porte, et une seule."
+ },
+ "cd4fb7e37f03": {
+  "en": "On the world map a city is a marker, and every road ran straight to it. That works while the city is a dot. Once the towns were laid on the map as pictures (chapter 04), a road from the west crossed the roofs, the canals and the market to reach a square in the middle.",
+  "t": "Sur la carte du monde, une ville est un repère, et toutes les routes y allaient tout droit. Cela marche tant que la ville est un point. Une fois les villes posées sur la carte sous forme d’images (chapitre 04), une route venue de l’ouest traversait les toits, les canaux et le marché pour atteindre une place au milieu."
+ },
+ "d918af33e0b2": {
+  "en": "No trip and no letter changed its days.",
+  "t": "Aucun trajet ni aucune lettre n’a changé de jours."
+ },
  "e82bbf616339": {
   "en": "Where the roads meet the streets · #HusbandOutWorld",
   "t": "Là où les routes rejoignent les rues · #HusbandOutWorld"
+ },
+ "e86476807a71": {
+  "en": "Gates seen on Deovandski's maps",
+  "t": "Portes vues sur les cartes de Deovandski"
+ },
+ "eac682c284dc": {
+  "en": "A small road has a length and no circles, so it costs no days yet. Whether it should is for Deovandski to say.",
+  "t": "Une petite route a une longueur et pas de cercles, donc elle ne coûte pas encore de jours. Si elle devrait, c’est à Deovandski de le dire."
+ },
+ "fa736a5a8368": {
+  "en": "Each now has a small road: 63 trails, 18 bridges or causeways, and 10 short boat trips. Three of them, east of Sanbi, are in the World Lore. For the others a program looked for the easiest way over the painted ground, around the water and the mountains, to the nearest road, town or village. Those 88 are proposals.",
+  "t": "Chacun a maintenant une petite route : 63 sentiers, 18 ponts ou chaussées, et 10 courts trajets en bateau. Trois d’entre elles, à l’est de Sanbi, sont dans l’Univers. Pour les autres, un programme a cherché le passage le plus facile sur le sol peint, en contournant l’eau et les montagnes, jusqu’à la route, la ville ou le village le plus proche. Ces 88-là sont des propositions."
+ },
+ "ff76ee1057bf": {
+  "en": "Deovandski asked to \"formalize a world road to city/kingdom internal roads\", and to \"better map the actual roads\" of Sanbi (2026-12-26).",
+  "t": "Deovandski a demandé de « formaliser le passage d’une route du monde aux routes internes de la ville/du royaume », et de « mieux cartographier les vraies routes » de Sanbi (2026-12-26)."
  }
 }

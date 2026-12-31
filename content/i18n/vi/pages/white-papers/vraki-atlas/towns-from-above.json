@@ -7,6 +7,10 @@
   "en": "Looking at them at any distance",
   "t": "Nhìn chúng từ mọi khoảng cách"
  },
+ "0fb655abe23d": {
+  "en": "That sounds like a detail, but the whole thing rests on it. When a street moves, one picture changes and the others don't, so a person can look at the one that did.",
+  "t": "Nghe như chuyện vặt, nhưng tất cả đều dựa vào đó. Khi một con phố dời đi, một bức tranh thay đổi còn những bức khác thì không, nên người ta chỉ cần nhìn bức đã đổi."
+ },
  "12ffeedf2e58": {
   "en": "<strong>where the ways out are,</strong> and to which road each one leads;",
   "t": "<strong>các lối ra nằm ở đâu,</strong> và mỗi lối dẫn đến con đường nào;"
@@ -14,6 +18,10 @@
  "177a80fba2b7": {
   "en": "Now the world map itself is traced: coasts, rivers, forests and mountains. The country in each picture is cut from that trace at the spot where the town lies. If the map says there are mountains to the south, there are mountains to the south. Where Deovandski knows better than the map, one line says so.",
   "t": "Giờ thì chính bản đồ thế giới được đồ lại: bờ biển, sông, rừng và núi. Vùng đất trong mỗi bức tranh được cắt ra từ bản đồ lại ấy, đúng tại chỗ thị trấn nằm. Nếu bản đồ nói có núi ở phía nam thì có núi ở phía nam. Chỗ nào Deovandski biết rõ hơn bản đồ, một dòng ghi rõ điều đó."
+ },
+ "408495a4055d": {
+  "en": "Tolerideme shows what the program can't guess. Between its streets lie farms of pink Domar Carbey, each with a valley in the middle that people dug for the water. Deovandski's tracking map has them as pink strips with a blue line, so they were traced from it by colour, and the houses stay off them.",
+  "t": "Tolerideme cho thấy điều chương trình không thể đoán. Giữa các đường phố là những nông trại Domar Carbey màu hồng, mỗi nông trại có một lòng máng ở giữa do người dân đào để dẫn nước. Bản đồ theo dõi của Deovandski vẽ chúng thành những dải hồng có một vạch xanh, nên chúng được đồ lại từ đó theo màu, và nhà cửa tránh khỏi chúng."
  },
  "43b52b5fbf36": {
   "en": "<strong>where things are:</strong> the market, the docks, the inn, by an id that never changes;",
@@ -31,9 +39,17 @@
   "en": "Forway from above in pixel art: a round city packed with small roofs, a ring of water around its middle, a dark tower in the centre, and roads leaving in every direction.",
   "t": "Forway nhìn từ trên cao bằng pixel art: một thành phố tròn chen chúc những mái nhà nhỏ, một vòng nước quanh phần giữa, một tòa tháp tối ở trung tâm, và những con đường tỏa ra mọi hướng."
  },
+ "6d56a30ceec8": {
+  "en": "Forway from above in pixel art: a round city packed with small roofs, a wall with a gate on every road around its middle, a dark palace inside a round moat in the centre, and roads leaving in every direction.",
+  "t": "Forway nhìn từ trên cao bằng pixel art: một thành phố tròn chen chúc những mái nhà nhỏ, một bức tường có cổng ở mọi con đường bao quanh phần giữa, một cung điện tối nằm trong hào tròn ở trung tâm, và những con đường tỏa ra mọi hướng."
+ },
  "7386aa6748d9": {
   "en": "The games count on those three. The picture can be replaced by a much better one, and nothing in a game breaks, as long as it has the same size and the same town in it.",
   "t": "Các trò chơi trông cậy vào ba điều đó. Bức tranh có thể được thay bằng một bức đẹp hơn nhiều mà không gì trong trò chơi bị hỏng, miễn là nó có cùng kích thước và cùng thị trấn bên trong."
+ },
+ "780566c9b636": {
+  "en": "Two spots of Forway are outside the houses. End Lake, the city's sewage pit, is pressed on its bank, because nobody builds a dock there. The Forway docks are on the lake south-east of the city, where the boat to Triangle leaves. That lake is past the picture's edge, but the country around a town draws together towards the edge, and that brings its shore into sight.",
+  "t": "Hai điểm của Forway nằm ngoài khu nhà cửa. End Lake, hố nước thải của thành phố, nằm ép sát bờ, vì không ai xây bến ở đó. Bến Forway nằm bên hồ phía đông nam thành phố, nơi thuyền đi Triangle khởi hành. Hồ đó nằm ngoài mép hình, nhưng vùng đất quanh một thị trấn co lại dần về phía mép, nên bờ hồ hiện ra trong tầm mắt."
  },
  "78f35a5bb0c2": {
   "en": "Towns from above · #HusbandOutWorld",
@@ -51,6 +67,10 @@
   "en": "The pictures are 640 by 400 pixels. A program reads the layout of a town and draws it: ground, water, walls, streets, houses, trees. It uses no image model, and it doesn't roll dice that nobody can repeat. The same layout always gives the same picture, pixel for pixel.",
   "t": "Các bức tranh có kích thước 640 x 400 pixel. Một chương trình đọc bố cục của thị trấn rồi vẽ nó: đất, nước, tường thành, đường phố, nhà cửa, cây cối. Nó không dùng mô hình tạo ảnh nào, và không tung con xúc xắc nào mà không ai lặp lại được. Cùng một bố cục luôn cho cùng một bức tranh, đúng đến từng pixel."
  },
+ "937a7ce17323": {
+  "en": "At first a castle was a castle: the program had one drawing, and every kingdom got it. Deovandski looked at Sanbi and wanted \"the actual sanbi castle\". So the famous buildings have drawings of their own, made from the pictures the series already has. Sanbi Castle has its ring wall, its long house and its striped towers. Tolerideme's is a tall brick house with white stone bands and a round tower up its front.",
+  "t": "Lúc đầu lâu đài nào cũng chỉ là lâu đài: chương trình có một hình vẽ, và vương quốc nào cũng nhận hình đó. Deovandski nhìn Sanbi và muốn “đúng lâu đài sanbi thật”. Vì vậy những tòa nhà nổi tiếng có hình vẽ riêng, làm từ những hình mà bộ truyện đã có. Lâu đài Sanbi có bức tường vòng, tòa nhà dài và những tòa tháp sọc. Lâu đài của Tolerideme là một tòa nhà gạch cao với các dải đá trắng và một tòa tháp tròn ở mặt trước."
+ },
  "9cc4d88feccd": {
   "en": "A game also needs to know what the picture means. So every picture comes with a file that says:",
   "t": "Trò chơi cũng cần biết bức tranh có nghĩa gì. Vì vậy mỗi bức tranh đi kèm một tệp nói rõ:"
@@ -67,9 +87,17 @@
   "en": "The first pictures ended at the town's edge with whatever grass or sand fitted. Deovandski noticed that Sanbi had a lake in the north, where the world map has a river delta that runs to the ocean.",
   "t": "Những bức tranh đầu tiên dừng ở rìa thị trấn, với cỏ hay cát gì cũng được miễn là hợp. Deovandski nhận ra Sanbi có một cái hồ ở phía bắc, trong khi bản đồ thế giới có một châu thổ sông chảy ra đại dương."
  },
+ "a8ba16bde631": {
+  "en": "There are 101 pictures: 71 of the named places, and 30 second views (chapter 05). Bahyum and the village beside it share one.",
+  "t": "Có 101 bức tranh: 71 bức về những nơi có tên, và 30 góc nhìn thứ hai (chương 05). Bahyum và ngôi làng cạnh đó dùng chung một bức."
+ },
  "a94bc9b57287": {
   "en": "Drawn by a program, from the layout",
   "t": "Do chương trình vẽ, từ bố cục"
+ },
+ "a995228b8676": {
+  "en": "The buildings everybody knows",
+  "t": "Những tòa nhà ai cũng biết"
  },
  "ad18fb1c1eea": {
   "en": "The country around it",
@@ -78,6 +106,14 @@
  "ae4d89d46ce3": {
   "en": "There are 102 pictures: one for each of the 72 named places, and 30 second views (chapter 05).",
   "t": "Có 102 bức tranh: mỗi nơi trong 72 nơi có tên một bức, và 30 góc nhìn thứ hai (chương 05)."
+ },
+ "b7b5309eb588": {
+  "en": "Tolerideme from above in pixel art: a town on a round peninsula, with strips of pink fields between its streets, a blue channel through the middle of each strip, and a tall brick castle in the centre.",
+  "t": "Tolerideme nhìn từ trên cao bằng pixel art: một thị trấn trên bán đảo tròn, với những dải ruộng hồng giữa các đường phố, một con kênh xanh chạy giữa mỗi dải, và một lâu đài gạch cao ở trung tâm."
+ },
+ "c77a000ec83d": {
+  "en": "A great building also keeps some ground to itself. Forway's palace has its moat right at its foot, with a bridge to each quarter of the city, and the houses make room for it. Farther out, a wall follows the badge line. The program puts a gate wherever a street crosses that wall, so a street that moves takes its gate along.",
+  "t": "Một công trình lớn cũng giữ một ít đất cho riêng mình. Cung điện của Forway có hào nước ngay dưới chân, với một cây cầu sang mỗi khu của thành phố, và nhà cửa nhường chỗ cho nó. Xa hơn ra ngoài, một bức tường chạy theo đường huy hiệu. Chương trình đặt một cổng ở bất cứ đâu có đường phố cắt qua bức tường đó, nên một con phố dời đi thì mang cổng theo."
  },
  "ca802852f1d8": {
   "en": "← Every town has a layout",
