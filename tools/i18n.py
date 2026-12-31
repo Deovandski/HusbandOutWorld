@@ -12,10 +12,10 @@ How it works
 
 Store layout (content/i18n/<lang>/)
   meta.json         the language's name, the banner and other strings the build writes itself
-  glossary.json     an old copy, which nobody edits: how names and recurring terms are written, and the rules every project
-                    shares, are in Vraki Atlas (translations/, https://atlas.husbandoutworld.com/translations/)
   _shared.json      segments that appear on many pages (menu, footer, settings, ...)
   pages/<url>.json  everything else, one file per page: {"<hash>": {"en": "<English HTML>", "t": "<translation>"}}
+How names and recurring terms are written, and the rules every project shares, are in Vraki Atlas (its translations/,
+https://atlas.husbandoutworld.com/translations/).
 
 Command line (run a build first; it writes .i18n-cache/segments.json)
   python tools/i18n.py status                       what's translated, per language and phase
