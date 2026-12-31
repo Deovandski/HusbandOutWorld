@@ -93,7 +93,7 @@
    ]}},
    {"sheet": [
     ["Code", "<code translate=\"no\">tools/i18n.py</code>"],
-    ["Store", "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language, with its glossary of names"],
+    ["Store", "<code translate=\"no\">content/i18n/&lt;lang&gt;/</code>, one folder per language. The glossary of names and the rules are <a href=\"https://atlas.husbandoutworld.com/translations/\">Vraki Atlas’s</a>, the same for every project"],
     ["Banner", "<code translate=\"no\">content/i18n/&lt;lang&gt;/meta.json</code>: AI-translated, from the original works"],
     ["Search engines", "A language version is offered to them once a page is 90% translated"]
    ]},
