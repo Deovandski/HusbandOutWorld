@@ -176,7 +176,7 @@
     {"kind": "store", "icon": "📜", "title": "The fact sheets", "text": "after the author merges", "code": "content/facts/"},
     {"kind": "end", "icon": "🎮", "title": "Any game, in any engine", "text": "builds its own version inside the limits"}]}},
    {"sheet": [
-    ["Made in", "<a href=\"https://deovandski.github.io/vraki-atlas/facts/\">Vraki Atlas's Facts page</a>, kept in its <code translate=\"no\">facts/</code> folder"],
+    ["Made in", "<a href=\"https://atlas.husbandoutworld.com/facts/\">Vraki Atlas's Facts page</a>, kept in its <code translate=\"no\">facts/</code> folder"],
     ["Kept in", "<code translate=\"no\">content/facts/</code>, a copy nobody edits here"],
     ["Code", "<code translate=\"no\">tools/fact_sheets.py</code>, <code translate=\"no\">.github/workflows/city-views.yml</code>"],
     ["Publishes", "<code translate=\"no\">/data/facts/</code>: <code translate=\"no\">index.json</code> (the places there are), one fact sheet for each place, the shapes of the files, and the examples in <code translate=\"no\">examples/</code>"],

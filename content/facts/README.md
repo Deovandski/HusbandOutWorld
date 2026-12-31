@@ -2,7 +2,7 @@
 
 What is true about the places that change, such as Bahyum Castle, whose rooms are different every day: the facts, the limits every game keeps, and what each game decides for itself. A game builds its own version, in its own engine, inside those limits.
 
-**Never edit this folder.** It is a copy of the `facts/` folder of [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), where Deovandski changes the facts on the [Facts page](https://deovandski.github.io/vraki-atlas/facts/). [The City views workflow](../../.github/workflows/city-views.yml) brings a change here in a pull request.
+**Never edit this folder.** It is a copy of the `facts/` folder of [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), where Deovandski changes the facts on the [Facts page](https://atlas.husbandoutworld.com/facts/). [The City views workflow](../../.github/workflows/city-views.yml) brings a change here in a pull request.
 
 - `<place>.json`: the fact sheet. `<place>` is an id that never changes. Points and zones are ids in [content/world-map.json](../world-map.json) and [content/zones.json](../zones.json).
 - `facts.schema.json`: the shape of a fact sheet. `made.schema.json`: the shape of the file a game writes to have its version checked.

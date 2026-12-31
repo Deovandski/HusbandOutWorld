@@ -16,7 +16,7 @@ So Vraki is mostly English with a skin, since English is the common language of 
 
 The example above reads "Nari" (with an uppercase N).
 
-On this website, Vraki is 1:1 with English. A "Complex Vraki" language does exist, but it's left out here for the sake of simplicity, in a world already chock-full of lore. To learn more about the original Vraki writing system, see the [Vraki website](https://deovandski.github.io/vraki-windows/).
+On this website, Vraki is 1:1 with English. A "Complex Vraki" language does exist, but it's left out here for the sake of simplicity, in a world already chock-full of lore. To learn more about the original Vraki writing system, see the [Vraki website](https://vraki.husbandoutworld.com/).
 
 # Finaies Interface Language
 
