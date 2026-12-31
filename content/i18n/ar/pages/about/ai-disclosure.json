@@ -43,6 +43,10 @@
   "en": "<strong>Shortened and paraphrased</strong> them into one-paragraph public summaries, because the blog never had pages for these topics. No new facts. Each summary is labeled on the website as AI-written.",
   "t": "<strong>اختصرها وأعاد صياغتها</strong> في ملخصات عامة من فقرة واحدة، لأن المدونة لم تتضمن قط صفحات لهذه المواضيع. لا حقائق جديدة. كل ملخص مُعلَّم في الموقع بأنه من كتابة الذكاء الاصطناعي."
  },
+ "25b96cf66431": {
+  "en": "<strong>Translated by the AI</strong> into each language in the Settings list, paragraph by paragraph, with <a href=\"tools/i18n.py\">tools/i18n.py</a>. The name spellings and the rules are the ones that every project shares, in <a href=\"https://atlas.husbandoutworld.com/translations/\" rel=\"noopener\">Vraki Atlas</a>. Every translated page is labeled as AI-translated.",
+  "t": "<strong>ترجمها الذكاء الاصطناعي</strong> إلى كل لغة في قائمة الإعدادات، فقرةً فقرة، باستخدام <a href=\"tools/i18n.py\">tools/i18n.py</a>. كتابة الأسماء والقواعد هي نفسها التي تتشاركها كل المشاريع، في <a href=\"https://atlas.husbandoutworld.com/translations/\" rel=\"noopener\">Vraki Atlas</a>. كل صفحة مترجمة مُعلَّمة بأنها مترجمة بالذكاء الاصطناعي."
+ },
  "27268abb9e87": {
   "en": "Deovandski's idea (2026-12-26), his badge lore and Vraki typeface, and the badges drawn by Mitsukiven and Feiourm (human).",
   "t": "فكرة Deovandski (2026-12-26)، وعالم البطاقات وخط فراكي من ابتكاره، والبطاقات التي رسمها Mitsukiven وFeiourm (بشر)."
@@ -465,7 +469,7 @@
  },
  "e2b8447ce8be": {
   "en": "<strong>Coded by the AI.</strong> The half timehunks, the hours each compares to and their colours (sampled from the colour strips pictured in the workbook) are read from the workbook at every build. The picture is his own; the page only draws a light over the half timehunk it is showing and dims the rest, which is not part of the picture. Which half timehunk is \"now\" comes from the reader's own clock. The AI wrote the panel's words and the picture's alt text. At Deovandski's request (#216) the build also publishes it for his other sites (<code>/data/time-keeper.html</code>, one per language, and <code>/data/time-keeper.json</code>), from the same markup and workbook; the minute each half timehunk begins in the data file is worked out by the build (sixteen even parts from 6am), beside the workbook's own wording.",
-  "t": "<strong>برمجه الذكاء الاصطناعي.</strong> أنصاف التايم هنك، والساعات التي يقابلها كل منها، وألوانها (مأخوذة من شرائط الألوان المصوّرة في المصنّف) تُقرأ من المصنّف عند كل بناء. الصورة صورته هو؛ والصفحة لا تفعل سوى وضع ضوء على نصف التايم هنك المعروض وتعتيم الباقي، وهذا ليس جزءًا من الصورة. أيّ نصف تايم هنك هو «الآن» يتحدد بساعة القارئ نفسه. كتب الذكاء الاصطناعي كلمات اللوحة والنص البديل للصورة. وبطلب من Deovandski (#216) ينشره البناء أيضًا لمواقعه الأخرى (<code>/data/time-keeper.html</code>، واحد لكل لغة، و<code>/data/time-keeper.json</code>)، من الترميز والمصنّف نفسيهما؛ والدقيقة التي يبدأ عندها كل نصف تايم هنك في ملف البيانات يحسبها البناء (ستة عشر جزءًا متساويًا من السادسة صباحًا)، بجانب صياغة المصنّف نفسه."
+  "t": "<strong>برمجه الذكاء الاصطناعي.</strong> أنصاف الـtimehunk، والساعات التي يقابلها كل منها، وألوانها (مأخوذة من شرائط الألوان المصوّرة في المصنّف) تُقرأ من المصنّف عند كل بناء. الصورة صورته هو؛ والصفحة لا تفعل سوى وضع ضوء على نصف الـtimehunk المعروض وتعتيم الباقي، وهذا ليس جزءًا من الصورة. أيّ نصف timehunk هو «الآن» يتحدد بساعة القارئ نفسه. كتب الذكاء الاصطناعي كلمات اللوحة والنص البديل للصورة. وبطلب من Deovandski (#216) ينشره البناء أيضًا لمواقعه الأخرى (<code>/data/time-keeper.html</code>، واحد لكل لغة، و<code>/data/time-keeper.json</code>)، من الترميز والمصنّف نفسيهما؛ والدقيقة التي يبدأ عندها كل نصف timehunk في ملف البيانات يحسبها البناء (ستة عشر جزءًا متساويًا من السادسة صباحًا)، بجانب صياغة المصنّف نفسه."
  },
  "e8c70a53fb62": {
   "en": "The website's English pages, built from Legacy.",
