@@ -1,7 +1,7 @@
 // Today's Bahyum-meter (reusable component, issue #464; called Today's Castle Mood until 2026-12-23, and its files,
 // classes and addresses still are, because other sites load them): the mood meter of Bahyum's Moody Castle, a small green wood
 // sign with a black metal pointer in the bottom left corner of the page. Pressing it opens a bigger sign with today's
-// status (Good Mood, Restless, Moody, Bad Mood or Furious) and today's Vraki date. Made like the Time Keeper (site/js/time-keeper.js), from the lore: "a tracker is
+// status (Good Mood, Restless, Moody, Bad Mood or Furious), today's Vraki date and today's date on Earth. Made like the Time Keeper (site/js/time-keeper.js), from the lore: "a tracker is
 // updated daily with how moody the castle is", "Today's Bahyum-meter" (World Lore › Land › Bahyum › Moody Castle).
 //
 // The same meter for everyone, everywhere: it goes by today's UTC date turned into a Vraki date, never the reader's
@@ -15,6 +15,7 @@
 //     <div class="castle-mood__panel" id="castle-mood-panel" role="dialog" hidden>
 //       … <div class="castle-mood__board"><h2>Today's Bahyum-meter</h2><svg class="castle-mood__dial">…</svg></div>
 //       <p class="castle-mood__say"><a class="castle-mood__status" data-cm-name href="…" title="What each mood means"></a> <span data-cm-date></span></p>   (a <strong> without about)
+//       <p class="castle-mood__earth" hidden><time data-cm-earth></time> <span translate="no">(UTC)</span></p>   (today's date on Earth, in the page's language; hidden while follow() shows another day)
 //       <div data-cm-words hidden><span data-w="date">{weekday}, {year} A.G. {month} {day}</span></div>   (a div, not a <template>: translations skip those)
 //       <ol class="castle-mood__names" hidden><li>Good Mood</li> …</ol>   (the bands' names, calmest first)
 //       <ol class="castle-mood__months" hidden><li data-days="85">Asa</li> …</ol>
@@ -47,7 +48,8 @@
 //   that is today's gets the class is-today and shows its [data-cm-today] (the page is build() in tools/castle_mood.py).
 // From anywhere on the page:
 //   window.CastleMood.vraki(date)    a Date (its UTC day) as {year, month, name, day, doy, weekday}
-//   window.CastleMood.mood(date)     {mood (0 calmest to 1 worst), band (1 to the number of bands), name, vraki}
+//   window.CastleMood.mood(date)     {mood (0 calmest to 1 worst), band (1 to the number of bands), name, vraki, said (its Vraki date in words)}
+//   window.CastleMood.earth(date, short)    a Date's UTC day in words, in the page's language (short: the month and the day only)
 //   window.CastleMood.open(), .close()
 //   window.CastleMood.follow({year: 1039, doy: 100})    a site with a calendar of its own (a map's, a game's): the sign
 //                                    shows the mood of that Vraki day (doy counts from 1) until the next follow().
@@ -95,6 +97,14 @@
     }
     return null;
   }
+  // a date on Earth in words, in UTC like the Vraki date, in the page's language (Thai's own calendar and Arabic's own
+  // digits are left out, so the year and the digits match the Vraki date's)
+  function earth(date, short) {
+    var form = { month: short ? 'short' : 'long', day: 'numeric', timeZone: 'UTC', calendar: 'gregory', numberingSystem: 'latn' };
+    if (!short) form.year = 'numeric';
+    try { return new Intl.DateTimeFormat(document.documentElement.lang || 'en', form).format(date); }
+    catch (e) { return date.toISOString().slice(short ? 5 : 0, 10); }
+  }
   function mood(v, bands) {
     var day = v.year * LENGTH + (v.doy - 1);
     var k = Math.floor(day / WEEK), f = (day - k * WEEK) / WEEK;
@@ -124,11 +134,15 @@
     var names = Array.prototype.map.call(root.querySelectorAll('.castle-mood__names li'), function (li) { return li.textContent.trim(); });
     var elName = root.querySelector('[data-cm-name]');
     var elDate = root.querySelector('[data-cm-date]');
+    var elEarth = root.querySelector('[data-cm-earth]');
     var about = elName && elName.getAttribute('href');   // the page that explains the statuses
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var opener = null, shown = null, timer = null;
 
     function fill(s, map) { return s.replace(/\{(\w+)\}/g, function (all, k) { return k in map ? map[k] : all; }); }
+    function said(v) {   // a Vraki date in words
+      return fill(word('date', '{weekday}, {year} A.G. {month} {day}'), { weekday: v.weekday, year: v.year, month: v.name, day: v.day });
+    }
     function today() {
       var v = own ? dated(own.year, own.doy, months, weekdays) : vraki(new Date(), months, weekdays, epoch);
       return v ? mood(v, bands) : null;
@@ -166,8 +180,6 @@
       Array.prototype.forEach.call(root.querySelectorAll('[data-cm-band]'), function (b) {
         b.classList.toggle('is-now', +b.getAttribute('data-cm-band') === t.band);
       });
-      var date = fill(word('date', '{weekday}, {year} A.G. {month} {day}'),
-        { weekday: t.vraki.weekday, year: t.vraki.year, month: t.vraki.name, day: t.vraki.day });
       var name = names[t.band - 1] || '';
       if (elName) {
         elName.textContent = name; elName.hidden = !name;
@@ -179,7 +191,13 @@
         row.classList.toggle('is-today', now);
         if (tag) tag.hidden = !now;
       });
-      if (elDate) elDate.textContent = date;
+      if (elDate) elDate.textContent = said(t.vraki);
+      if (elEarth) {   // today's date on Earth, only while the line above it is today's
+        var now = new Date();
+        elEarth.textContent = earth(now);
+        elEarth.setAttribute('datetime', now.toISOString().slice(0, 10));
+        elEarth.parentNode.hidden = !!own;
+      }
       btn.setAttribute('aria-label', name ? label + ': ' + name : label);
       root.setAttribute('data-band', t.band);
       shown = key;
@@ -230,6 +248,7 @@
         if (!v) return null;
         var r = mood(v, bands);
         r.name = names[r.band - 1] || null;
+        r.said = said(v);
         return r;
       }
     };
@@ -269,6 +288,7 @@
     close: function () { if (current) current.close(); },
     vraki: function (date) { return current ? current.vraki(date) : null; },
     mood: function (date) { return current ? current.mood(date) : null; },
+    earth: function (date, short) { return earth(date || new Date(), short); },
     follow: function (day) {
       own = day && day.year >= 0 && day.doy >= 1 && day.doy <= LENGTH ? { year: Math.floor(day.year), doy: Math.floor(day.doy) } : null;
       if (current) current.look();

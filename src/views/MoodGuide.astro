@@ -1,9 +1,11 @@
 ---
-/* /lore/bahyum-meter/: each status in its own lettering, and what it means. site/js/castle-mood.js marks today's, so the
-   page is the same for everyone. */
+/* /lore/bahyum-meter/: each status in its own lettering, and what it means, then the past weeks as a graph, and the castle
+   itself in the World Lore's own words. site/js/castle-mood.js marks today's status and site/js/mood-history.js draws the
+   graph, so the page is the same for everyone. */
+import MoodHistory from "../components/MoodHistory.astro";
 import type { MoodGuideData } from "../lib/views";
 type Props = MoodGuideData;
-const { lede, today, statuses } = Astro.props;
+const { lede, today, statuses, history, castle } = Astro.props;
 ---
 <p class="lede">{lede}</p>
 <ol class="mood-guide">
@@ -14,3 +16,24 @@ const { lede, today, statuses } = Astro.props;
     </li>
   ))}
 </ol>
+<section id="past">
+  <h2>{history.title}</h2>
+  <p>{history.lede}</p>
+  <MoodHistory days={history.days} colors={history.colors} names={history.names} label={history.label} table={history.table} heads={history.heads} />
+</section>
+<section id="castle">
+  <h2>{castle.title}</h2>
+  <div class="layer public"><Fragment set:html={castle.html} /></div>
+  <div class="layer bts"><p class="bts-label">Behind the Scenes · notes, abridged</p><Fragment set:html={castle.btsHtml} /><p class="abridged-note">{castle.abridged}</p></div>
+  <p><a href={castle.url}>{castle.more}</a></p>
+</section>
+<section id="inside">
+  <h2>{castle.insideTitle}</h2>
+  {castle.inside.map((x) => (
+    <div class="mood-guide__being">
+      <h3>{x.name}</h3>
+      <Fragment set:html={x.html} />
+      <p><a href={x.url}>{x.more}</a></p>
+    </div>
+  ))}
+</section>

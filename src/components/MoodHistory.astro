@@ -1,0 +1,31 @@
+---
+/* Reusable component: the castle's mood on each of the past days, up to today, as a graph with a stripe for each status.
+   Script site/js/mood-history.js, styles site/css/mood-history.css (theme it there).
+
+     <MoodHistory
+       days={21}                                  how many days, today included
+       colors={["#3aa655", …]}                    the statuses' colours, calmest first
+       names={["Good Mood", …]}                   their names, in the same order
+       label="The castle's mood on each …"        what the graph shows, for screen readers
+       table="See the days as a list"             the drop-down's label
+       heads={["Vraki date", "Earth date (UTC)", "Status"]} />   the list's header row
+
+   It needs Today's Bahyum-meter on the page (castle_mood_html() in tools/castle_mood.py, site/js/castle-mood.js), which
+   works out the mood and writes the dates: nothing is worked out twice, and the names and dates are in the page's
+   language. The days change every day, so the script writes them, in the browser, and without it the graph isn't shown.
+   It saves nothing and sends nothing. */
+interface Props { days: number; colors: string[]; names: string[]; label: string; table: string; heads: string[] }
+const { days, colors, names, label, table, heads } = Astro.props;
+---
+<div class="mood-history" data-mood-history={days} hidden>
+  <div class="mood-history__now">
+    <span class="castle-mood__status" data-mh-name></span>
+    <p><b data-mh-vraki></b><span><time data-mh-earth></time> <span translate="no">(UTC)</span></span></p>
+  </div>
+  <div class="mood-history__plot" role="img" tabindex="0" aria-label={label} dir="ltr"></div>
+  <ol class="mood-history__bands" hidden>{names.map((n, i) => <li data-color={colors[i]}>{n}</li>)}</ol>
+  <details class="mood-history__list">
+    <summary>{table}</summary>
+    <div class="mood-history__scroll"><table><thead><tr>{heads.map((h) => <th scope="col">{h}</th>)}</tr></thead><tbody></tbody></table></div>
+  </details>
+</div>
