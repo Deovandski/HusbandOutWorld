@@ -918,6 +918,8 @@
 
   * Everything makes use of Wood People. Tolerideme specifically: all constructions tend to be vertical (\~5 floors) and nearly identical.
 
+  * There is a very clear separation between business and housing. They are very strict with zoning, like America. (See World Lore Q&A › Sinoi the Fisherman, P24.)
+
   * ### **The Tolerideme Castle (\#1)**
 
   ![][image57]
