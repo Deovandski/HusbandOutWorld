@@ -7,6 +7,10 @@
   "en": "Looking at them at any distance",
   "t": "उन्हें किसी भी दूरी से देखना"
  },
+ "0fb655abe23d": {
+  "en": "That sounds like a detail, but the whole thing rests on it. When a street moves, one picture changes and the others don't, so a person can look at the one that did.",
+  "t": "यह छोटी बात लगती है, पर सब कुछ इसी पर टिका है। जब एक सड़क खिसकती है, तो एक तस्वीर बदलती है और बाक़ी नहीं, इसलिए इंसान उसी एक को देख सकता है जो बदली।"
+ },
  "12ffeedf2e58": {
   "en": "<strong>where the ways out are,</strong> and to which road each one leads;",
   "t": "<strong>बाहर के रास्ते कहाँ हैं,</strong> और हर एक किस सड़क तक जाता है;"
@@ -14,6 +18,10 @@
  "177a80fba2b7": {
   "en": "Now the world map itself is traced: coasts, rivers, forests and mountains. The country in each picture is cut from that trace at the spot where the town lies. If the map says there are mountains to the south, there are mountains to the south. Where Deovandski knows better than the map, one line says so.",
   "t": "अब दुनिया का नक़्शा ख़ुद उतार लिया गया है: तट, नदियाँ, जंगल और पहाड़। हर तस्वीर का आसपास का इलाक़ा उसी से, क़स्बे की जगह पर, काटा जाता है। अगर नक़्शा कहता है कि दक्षिण में पहाड़ हैं, तो दक्षिण में पहाड़ हैं। जहाँ Deovandski नक़्शे से बेहतर जानते हैं, वहाँ एक पंक्ति यह बता देती है।"
+ },
+ "408495a4055d": {
+  "en": "Tolerideme shows what the program can't guess. Between its streets lie farms of pink Domar Carbey, each with a valley in the middle that people dug for the water. Deovandski's tracking map has them as pink strips with a blue line, so they were traced from it by colour, and the houses stay off them.",
+  "t": "टॉलरिडीम दिखाता है कि प्रोग्राम किस चीज़ का अंदाज़ा नहीं लगा सकता। उसकी गलियों के बीच गुलाबी डोमार कार्बी के खेत हैं, हर एक के बीच में एक घाटी जो लोगों ने पानी के लिए खोदी। Deovandski के निगरानी वाले मानचित्र में वे नीली रेखा वाली गुलाबी पट्टियाँ हैं, इसलिए उन्हें वहीं से रंग के सहारे उतारा गया, और घर उनसे हटकर रहते हैं।"
  },
  "43b52b5fbf36": {
   "en": "<strong>where things are:</strong> the market, the docks, the inn, by an id that never changes;",
@@ -31,9 +39,17 @@
   "en": "Forway from above in pixel art: a round city packed with small roofs, a ring of water around its middle, a dark tower in the centre, and roads leaving in every direction.",
   "t": "पिक्सेल आर्ट में ऊपर से फ़ॉरवे: छोटी छतों से ठसाठस एक गोल शहर, बीच के हिस्से के चारों ओर पानी का छल्ला, केंद्र में एक गहरे रंग की मीनार, और हर दिशा में निकलती सड़कें।"
  },
+ "6d56a30ceec8": {
+  "en": "Forway from above in pixel art: a round city packed with small roofs, a wall with a gate on every road around its middle, a dark palace inside a round moat in the centre, and roads leaving in every direction.",
+  "t": "पिक्सेल आर्ट में ऊपर से फ़ॉरवे: छोटी छतों से ठसाठस एक गोल शहर, बीच के हिस्से के चारों ओर एक दीवार जिसमें हर सड़क पर फाटक है, केंद्र में गोल खाई के अंदर गहरे रंग का एक महल, और हर दिशा में निकलती सड़कें।"
+ },
  "7386aa6748d9": {
   "en": "The games count on those three. The picture can be replaced by a much better one, and nothing in a game breaks, as long as it has the same size and the same town in it.",
   "t": "गेम इन्हीं तीन पर भरोसा करते हैं। तस्वीर की जगह कहीं बेहतर तस्वीर आ सकती है, और गेम में कुछ नहीं टूटता, बशर्ते नाप वही हो और उसमें क़स्बा वही हो।"
+ },
+ "780566c9b636": {
+  "en": "Two spots of Forway are outside the houses. End Lake, the city's sewage pit, is pressed on its bank, because nobody builds a dock there. The Forway docks are on the lake south-east of the city, where the boat to Triangle leaves. That lake is past the picture's edge, but the country around a town draws together towards the edge, and that brings its shore into sight.",
+  "t": "फ़ॉरवे के दो बिंदु घरों से बाहर हैं। एंड झील, जो शहर का गंदे पानी का गड्ढा है, अपने किनारे से सटी हुई है, क्योंकि वहाँ कोई घाट नहीं बनाता। फ़ॉरवे के घाट शहर के दक्षिण-पूर्व की झील पर हैं, जहाँ से ट्राइएंगल की नाव निकलती है। वह झील तस्वीर के किनारे से बाहर है, पर क़स्बे के आस-पास का इलाक़ा किनारे की ओर सिमटता जाता है, और इससे उसका तट नज़र में आ जाता है।"
  },
  "78f35a5bb0c2": {
   "en": "Towns from above · #HusbandOutWorld",
@@ -51,6 +67,10 @@
   "en": "The pictures are 640 by 400 pixels. A program reads the layout of a town and draws it: ground, water, walls, streets, houses, trees. It uses no image model, and it doesn't roll dice that nobody can repeat. The same layout always gives the same picture, pixel for pixel.",
   "t": "तस्वीरें 640 गुणा 400 पिक्सेल की हैं। एक प्रोग्राम क़स्बे का लेआउट पढ़कर उसे बनाता है: ज़मीन, पानी, दीवारें, सड़कें, घर, पेड़। वह कोई इमेज मॉडल इस्तेमाल नहीं करता, और ऐसे पासे नहीं फेंकता जिन्हें कोई दोहरा न सके। एक ही लेआउट हमेशा एक ही तस्वीर देता है, पिक्सेल-दर-पिक्सेल।"
  },
+ "937a7ce17323": {
+  "en": "At first a castle was a castle: the program had one drawing, and every kingdom got it. Deovandski looked at Sanbi and wanted \"the actual sanbi castle\". So the famous buildings have drawings of their own, made from the pictures the series already has. Sanbi Castle has its ring wall, its long house and its striped towers. Tolerideme's is a tall brick house with white stone bands and a round tower up its front.",
+  "t": "पहले क़िला बस क़िला था: प्रोग्राम के पास एक ही चित्र था, और हर राज्य को वही मिलता था। सनबी को देखकर Deovandski ने “असली सनबी क़िला” माँगा। इसलिए मशहूर इमारतों के अपने चित्र हैं, जो शृंखला की पहले से मौजूद तस्वीरों से बने हैं। सनबी क़िले की अपनी गोल दीवार, लंबा मकान और धारीदार मीनारें हैं। टॉलरिडीम का क़िला ईंटों का एक ऊँचा मकान है, जिस पर सफ़ेद पत्थर की पट्टियाँ हैं और सामने की ओर एक गोल मीनार।"
+ },
  "9cc4d88feccd": {
   "en": "A game also needs to know what the picture means. So every picture comes with a file that says:",
   "t": "गेम को यह भी जानना होता है कि तस्वीर का मतलब क्या है। इसलिए हर तस्वीर के साथ एक फ़ाइल आती है जो बताती है:"
@@ -67,9 +87,17 @@
   "en": "The first pictures ended at the town's edge with whatever grass or sand fitted. Deovandski noticed that Sanbi had a lake in the north, where the world map has a river delta that runs to the ocean.",
   "t": "पहली तस्वीरें क़स्बे के किनारे पर जो भी घास या रेत जँची उसी के साथ ख़त्म हो जाती थीं। Deovandski ने देखा कि सनबी के उत्तर में एक झील थी, जबकि दुनिया के नक़्शे में वहाँ नदी का डेल्टा है जो महासागर तक जाता है।"
  },
+ "a8ba16bde631": {
+  "en": "There are 101 pictures: 71 of the named places, and 30 second views (chapter 05). Bahyum and the village beside it share one.",
+  "t": "101 तस्वीरें हैं: 71 नाम वाली जगहों की, और 30 दूसरे दृश्य (अध्याय 05)। बाह्युम और उसके बग़ल के गाँव की एक ही साझा तस्वीर है।"
+ },
  "a94bc9b57287": {
   "en": "Drawn by a program, from the layout",
   "t": "लेआउट से, एक प्रोग्राम का बनाया हुआ"
+ },
+ "a995228b8676": {
+  "en": "The buildings everybody knows",
+  "t": "वे इमारतें जिन्हें सब जानते हैं"
  },
  "ad18fb1c1eea": {
   "en": "The country around it",
@@ -78,6 +106,14 @@
  "ae4d89d46ce3": {
   "en": "There are 102 pictures: one for each of the 72 named places, and 30 second views (chapter 05).",
   "t": "102 तस्वीरें हैं: 72 नाम वाली जगहों में से हर एक की एक, और 30 दूसरे दृश्य (अध्याय 05)।"
+ },
+ "b7b5309eb588": {
+  "en": "Tolerideme from above in pixel art: a town on a round peninsula, with strips of pink fields between its streets, a blue channel through the middle of each strip, and a tall brick castle in the centre.",
+  "t": "पिक्सेल आर्ट में ऊपर से टॉलरिडीम: एक गोल प्रायद्वीप पर बसा क़स्बा, गलियों के बीच गुलाबी खेतों की पट्टियाँ, हर पट्टी के बीच से एक नीली नहर, और केंद्र में ईंटों का एक ऊँचा क़िला।"
+ },
+ "c77a000ec83d": {
+  "en": "A great building also keeps some ground to itself. Forway's palace has its moat right at its foot, with a bridge to each quarter of the city, and the houses make room for it. Farther out, a wall follows the badge line. The program puts a gate wherever a street crosses that wall, so a street that moves takes its gate along.",
+  "t": "बड़ी इमारत कुछ ज़मीन भी अपने लिए रखती है। फ़ॉरवे के महल की खाई ठीक उसके पैरों के पास है, शहर के हर हिस्से की ओर एक पुल है, और घर उसके लिए जगह छोड़ते हैं। और बाहर की ओर एक दीवार बैज-रेखा के साथ चलती है। जहाँ भी कोई गली उस दीवार को काटती है, प्रोग्राम वहाँ एक फाटक रखता है, इसलिए खिसकने वाली गली अपना फाटक साथ ले जाती है।"
  },
  "ca802852f1d8": {
   "en": "← Every town has a layout",

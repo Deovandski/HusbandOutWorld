@@ -7,6 +7,10 @@
   "en": "Looking at them at any distance",
   "t": "어떤 거리에서든 보기"
  },
+ "0fb655abe23d": {
+  "en": "That sounds like a detail, but the whole thing rests on it. When a street moves, one picture changes and the others don't, so a person can look at the one that did.",
+  "t": "사소하게 들리지만, 모든 것이 여기에 기대고 있습니다. 거리 하나가 옮겨지면 그림 하나가 바뀌고 나머지는 바뀌지 않으므로, 사람은 바뀐 그림만 보면 됩니다."
+ },
  "12ffeedf2e58": {
   "en": "<strong>where the ways out are,</strong> and to which road each one leads;",
   "t": "<strong>나가는 길이 어디 있는지,</strong> 그리고 저마다 어느 길로 이어지는지."
@@ -14,6 +18,10 @@
  "177a80fba2b7": {
   "en": "Now the world map itself is traced: coasts, rivers, forests and mountains. The country in each picture is cut from that trace at the spot where the town lies. If the map says there are mountains to the south, there are mountains to the south. Where Deovandski knows better than the map, one line says so.",
   "t": "이제는 세계 지도 자체를 따라 그려 두었습니다. 해안, 강, 숲, 산. 각 그림의 땅은 마을이 놓인 자리에서 그 윤곽을 잘라 낸 것입니다. 지도가 남쪽에 산이 있다고 하면, 남쪽에 산이 있습니다. Deovandski가 지도보다 더 잘 아는 곳에는 한 줄이 그렇게 말합니다."
+ },
+ "408495a4055d": {
+  "en": "Tolerideme shows what the program can't guess. Between its streets lie farms of pink Domar Carbey, each with a valley in the middle that people dug for the water. Deovandski's tracking map has them as pink strips with a blue line, so they were traced from it by colour, and the houses stay off them.",
+  "t": "톨레리데메는 프로그램이 짐작할 수 없는 것을 보여 줍니다. 거리 사이에는 분홍빛 도마르 카베이 농장이 있고, 농장마다 한가운데에 사람들이 물을 대려고 판 골이 있습니다. Deovandski의 추적 지도에는 파란 줄이 있는 분홍 띠로 나와 있어서, 거기서 색으로 따라 그렸고, 집들은 그 위를 피합니다."
  },
  "43b52b5fbf36": {
   "en": "<strong>where things are:</strong> the market, the docks, the inn, by an id that never changes;",
@@ -31,9 +39,17 @@
   "en": "Forway from above in pixel art: a round city packed with small roofs, a ring of water around its middle, a dark tower in the centre, and roads leaving in every direction.",
   "t": "위에서 본 픽셀 아트 포웨이. 작은 지붕이 빽빽한 둥근 도시로, 가운데를 물의 고리가 두르고, 중심에 어두운 탑이 있으며, 길이 사방으로 뻗어 나간다."
  },
+ "6d56a30ceec8": {
+  "en": "Forway from above in pixel art: a round city packed with small roofs, a wall with a gate on every road around its middle, a dark palace inside a round moat in the centre, and roads leaving in every direction.",
+  "t": "위에서 본 픽셀 아트 포웨이. 작은 지붕이 빽빽한 둥근 도시로, 가운데를 두른 성벽에는 길마다 문이 있고, 중심에는 둥근 해자에 둘러싸인 어두운 궁전이 있으며, 길이 사방으로 뻗어 나간다."
+ },
  "7386aa6748d9": {
   "en": "The games count on those three. The picture can be replaced by a much better one, and nothing in a game breaks, as long as it has the same size and the same town in it.",
   "t": "게임들은 이 셋을 믿고 씁니다. 크기가 같고 안에 같은 마을이 있기만 하면, 그림을 훨씬 나은 것으로 바꾸어도 게임에서는 아무것도 망가지지 않습니다."
+ },
+ "780566c9b636": {
+  "en": "Two spots of Forway are outside the houses. End Lake, the city's sewage pit, is pressed on its bank, because nobody builds a dock there. The Forway docks are on the lake south-east of the city, where the boat to Triangle leaves. That lake is past the picture's edge, but the country around a town draws together towards the edge, and that brings its shore into sight.",
+  "t": "포웨이의 두 지점은 집들 바깥에 있습니다. 도시의 오물 구덩이인 엔드 호수는 물가에 바짝 붙어 있습니다. 거기에 부두를 짓는 사람은 없기 때문입니다. 포웨이 부두는 도시 남동쪽 호수에 있고, 트라이앵글로 가는 배가 거기서 떠납니다. 그 호수는 그림의 가장자리 너머에 있지만, 마을 주변의 땅은 가장자리로 갈수록 좁혀지므로 호숫가가 눈에 들어옵니다."
  },
  "78f35a5bb0c2": {
   "en": "Towns from above · #HusbandOutWorld",
@@ -51,6 +67,10 @@
   "en": "The pictures are 640 by 400 pixels. A program reads the layout of a town and draws it: ground, water, walls, streets, houses, trees. It uses no image model, and it doesn't roll dice that nobody can repeat. The same layout always gives the same picture, pixel for pixel.",
   "t": "그림은 640×400픽셀입니다. 프로그램이 마을의 배치도를 읽고 땅, 물, 성벽, 거리, 집, 나무를 그립니다. 이미지 모델을 쓰지 않고, 아무도 되풀이할 수 없는 주사위도 굴리지 않습니다. 같은 배치도는 언제나 픽셀 하나까지 같은 그림이 됩니다."
  },
+ "937a7ce17323": {
+  "en": "At first a castle was a castle: the program had one drawing, and every kingdom got it. Deovandski looked at Sanbi and wanted \"the actual sanbi castle\". So the famous buildings have drawings of their own, made from the pictures the series already has. Sanbi Castle has its ring wall, its long house and its striped towers. Tolerideme's is a tall brick house with white stone bands and a round tower up its front.",
+  "t": "처음에는 성은 그냥 성이었습니다. 프로그램에는 도안이 하나 있었고, 모든 왕국이 그것을 받았습니다. Deovandski는 산비를 보고 “진짜 산비 성”을 원했습니다. 그래서 유명한 건물에는 시리즈에 이미 있는 그림으로 만든 저마다의 도안이 있습니다. 산비 성에는 둥글게 두른 성벽과 긴 본채와 줄무늬 탑이 있습니다. 톨레리데메의 성은 하얀 돌띠를 두른 높은 벽돌 건물로, 앞면에 둥근 탑이 솟아 있습니다."
+ },
  "9cc4d88feccd": {
   "en": "A game also needs to know what the picture means. So every picture comes with a file that says:",
   "t": "게임은 그림이 무엇을 뜻하는지도 알아야 합니다. 그래서 모든 그림에는 이런 것을 적은 파일이 따라옵니다."
@@ -67,9 +87,17 @@
   "en": "The first pictures ended at the town's edge with whatever grass or sand fitted. Deovandski noticed that Sanbi had a lake in the north, where the world map has a river delta that runs to the ocean.",
   "t": "첫 그림들은 마을 가장자리에서 어울리는 풀이나 모래로 끝났습니다. Deovandski는 세계 지도에는 바다로 흘러드는 강 삼각주가 있는 곳에, 산비 북쪽에 호수가 있다는 것을 알아차렸습니다."
  },
+ "a8ba16bde631": {
+  "en": "There are 101 pictures: 71 of the named places, and 30 second views (chapter 05). Bahyum and the village beside it share one.",
+  "t": "그림은 101개입니다. 이름 있는 곳 71개, 그리고 두 번째 뷰 30개입니다(05장). 바흄과 그 옆 마을은 하나를 함께 씁니다."
+ },
  "a94bc9b57287": {
   "en": "Drawn by a program, from the layout",
   "t": "배치도를 보고 프로그램이 그린다"
+ },
+ "a995228b8676": {
+  "en": "The buildings everybody knows",
+  "t": "누구나 아는 건물들"
  },
  "ad18fb1c1eea": {
   "en": "The country around it",
@@ -78,6 +106,14 @@
  "ae4d89d46ce3": {
   "en": "There are 102 pictures: one for each of the 72 named places, and 30 second views (chapter 05).",
   "t": "그림은 102개입니다. 이름 있는 곳 72곳마다 하나씩, 그리고 두 번째 뷰 30개입니다(05장)."
+ },
+ "b7b5309eb588": {
+  "en": "Tolerideme from above in pixel art: a town on a round peninsula, with strips of pink fields between its streets, a blue channel through the middle of each strip, and a tall brick castle in the centre.",
+  "t": "위에서 본 픽셀 아트 톨레리데메. 둥근 반도 위의 마을로, 거리 사이에 띠 모양의 분홍빛 밭이 있고, 띠마다 한가운데로 파란 물길이 지나며, 중심에 높은 벽돌 성이 있다."
+ },
+ "c77a000ec83d": {
+  "en": "A great building also keeps some ground to itself. Forway's palace has its moat right at its foot, with a bridge to each quarter of the city, and the houses make room for it. Farther out, a wall follows the badge line. The program puts a gate wherever a street crosses that wall, so a street that moves takes its gate along.",
+  "t": "큰 건물은 제 몫의 땅도 지닙니다. 포웨이의 궁전은 발치에 바로 해자가 있고 도시의 각 구역으로 다리가 놓여 있으며, 집들은 자리를 비켜 줍니다. 더 바깥에서는 성벽이 배지 선을 따라갑니다. 프로그램은 거리가 그 성벽을 가로지르는 곳마다 문을 놓으므로, 거리가 옮겨지면 문도 따라갑니다."
  },
  "ca802852f1d8": {
   "en": "← Every town has a layout",

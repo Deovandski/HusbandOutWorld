@@ -7,6 +7,10 @@
   "en": "Looking at them at any distance",
   "t": "どんな距離からでも見る"
  },
+ "0fb655abe23d": {
+  "en": "That sounds like a detail, but the whole thing rests on it. When a street moves, one picture changes and the others don't, so a person can look at the one that did.",
+  "t": "細かいことに聞こえますが、すべてがこれに支えられています。通りが1本動いても、変わる絵は1枚で、ほかは変わりません。だから人は、変わった1枚だけを見ればよいのです。"
+ },
  "12ffeedf2e58": {
   "en": "<strong>where the ways out are,</strong> and to which road each one leads;",
   "t": "<strong>出入口がどこにあるか、</strong>そしてそれぞれがどの道へ通じるか。"
@@ -14,6 +18,10 @@
  "177a80fba2b7": {
   "en": "Now the world map itself is traced: coasts, rivers, forests and mountains. The country in each picture is cut from that trace at the spot where the town lies. If the map says there are mountains to the south, there are mountains to the south. Where Deovandski knows better than the map, one line says so.",
   "t": "いまは世界地図そのものをなぞってあります。海岸、川、森、山。それぞれの絵の周りの土地は、町のある地点でそのなぞりから切り取られます。地図が南に山があると言えば、南に山があります。Deovandskiのほうが地図よりよく知っている所では、1行がそれを伝えます。"
+ },
+ "408495a4055d": {
+  "en": "Tolerideme shows what the program can't guess. Between its streets lie farms of pink Domar Carbey, each with a valley in the middle that people dug for the water. Deovandski's tracking map has them as pink strips with a blue line, so they were traced from it by colour, and the houses stay off them.",
+  "t": "トレリデメは、プログラムには推測できないものを教えてくれます。通りのあいだにはピンクのドマー・カーベイの農地があり、どれも真ん中に、人々が水のために掘った谷があります。Deovandskiの追跡用の地図では、青い線の入ったピンクの帯になっているので、そこから色でなぞり、家はその上を避けています。"
  },
  "43b52b5fbf36": {
   "en": "<strong>where things are:</strong> the market, the docks, the inn, by an id that never changes;",
@@ -31,9 +39,17 @@
   "en": "Forway from above in pixel art: a round city packed with small roofs, a ring of water around its middle, a dark tower in the centre, and roads leaving in every direction.",
   "t": "上から見たドット絵のフォーウェイ。小さな屋根がぎっしり詰まった丸い都市で、中心を水の輪が囲み、中央に暗い塔が立ち、道があらゆる方向へ延びている。"
  },
+ "6d56a30ceec8": {
+  "en": "Forway from above in pixel art: a round city packed with small roofs, a wall with a gate on every road around its middle, a dark palace inside a round moat in the centre, and roads leaving in every direction.",
+  "t": "上から見たドット絵のフォーウェイ。小さな屋根がぎっしり詰まった丸い都市で、中ほどを囲む壁にはどの道にも門があり、中央には丸い堀に囲まれた暗い色の宮殿が立ち、道があらゆる方向へ延びている。"
+ },
  "7386aa6748d9": {
   "en": "The games count on those three. The picture can be replaced by a much better one, and nothing in a game breaks, as long as it has the same size and the same town in it.",
   "t": "ゲームが頼りにするのはこの3つです。大きさが同じで、中の町も同じなら、絵をずっと良いものに差し替えても、ゲームの中では何も壊れません。"
+ },
+ "780566c9b636": {
+  "en": "Two spots of Forway are outside the houses. End Lake, the city's sewage pit, is pressed on its bank, because nobody builds a dock there. The Forway docks are on the lake south-east of the city, where the boat to Triangle leaves. That lake is past the picture's edge, but the country around a town draws together towards the edge, and that brings its shore into sight.",
+  "t": "フォーウェイには、家並みの外にある地点が2つあります。都市の汚水だめであるエンドレイクは、岸にぴったり寄せてあります。そこに桟橋を造る人はいないからです。フォーウェイの桟橋は都市の南東の湖にあり、トライアングル行きの船が出ます。その湖は絵の端の外ですが、町のまわりの土地は端に近づくほど縮まるので、岸が見えるようになります。"
  },
  "78f35a5bb0c2": {
   "en": "Towns from above · #HusbandOutWorld",
@@ -51,6 +67,10 @@
   "en": "The pictures are 640 by 400 pixels. A program reads the layout of a town and draws it: ground, water, walls, streets, houses, trees. It uses no image model, and it doesn't roll dice that nobody can repeat. The same layout always gives the same picture, pixel for pixel.",
   "t": "絵の大きさは640×400ピクセルです。プログラムが町のレイアウトを読み、地面、水、城壁、通り、家、木を描きます。画像モデルは使わず、誰にも再現できないようなサイコロも振りません。同じレイアウトからは、いつも1ピクセルも違わない同じ絵ができます。"
  },
+ "937a7ce17323": {
+  "en": "At first a castle was a castle: the program had one drawing, and every kingdom got it. Deovandski looked at Sanbi and wanted \"the actual sanbi castle\". So the famous buildings have drawings of their own, made from the pictures the series already has. Sanbi Castle has its ring wall, its long house and its striped towers. Tolerideme's is a tall brick house with white stone bands and a round tower up its front.",
+  "t": "はじめは、城は城でした。プログラムの図柄はひとつで、どの王国もそれを使っていました。Deovandskiはサンビを見て、「本物のサンビ城」を求めました。だから有名な建物には専用の図柄があり、シリーズにすでにある絵から作られています。サンビ城には環状の壁、長い館、しま模様の塔があります。トレリデメの城は、白い石の帯が入った高いれんがの館で、正面に丸い塔があります。"
+ },
  "9cc4d88feccd": {
   "en": "A game also needs to know what the picture means. So every picture comes with a file that says:",
   "t": "ゲームは、絵が何を表しているかも知らなければなりません。だから、どの絵にも次のことを書いたファイルが付いています。"
@@ -67,9 +87,17 @@
   "en": "The first pictures ended at the town's edge with whatever grass or sand fitted. Deovandski noticed that Sanbi had a lake in the north, where the world map has a river delta that runs to the ocean.",
   "t": "最初の絵は、町の端で、適当に合う草や砂で終わっていました。Deovandskiは、世界地図では海へ流れる川の三角州がある所、サンビの北に湖があることに気づきました。"
  },
+ "a8ba16bde631": {
+  "en": "There are 101 pictures: 71 of the named places, and 30 second views (chapter 05). Bahyum and the village beside it share one.",
+  "t": "絵は101枚あります。名前のある場所の71枚と、30の2つ目のビュー（第05章）です。バヒュムとその隣の村は1枚を分け合っています。"
+ },
  "a94bc9b57287": {
   "en": "Drawn by a program, from the layout",
   "t": "レイアウトからプログラムが描く"
+ },
+ "a995228b8676": {
+  "en": "The buildings everybody knows",
+  "t": "誰もが知っている建物"
  },
  "ad18fb1c1eea": {
   "en": "The country around it",
@@ -78,6 +106,14 @@
  "ae4d89d46ce3": {
   "en": "There are 102 pictures: one for each of the 72 named places, and 30 second views (chapter 05).",
   "t": "絵は102枚あります。名前のある72の場所に1枚ずつと、30の2つ目のビュー（第05章）です。"
+ },
+ "b7b5309eb588": {
+  "en": "Tolerideme from above in pixel art: a town on a round peninsula, with strips of pink fields between its streets, a blue channel through the middle of each strip, and a tall brick castle in the centre.",
+  "t": "上から見たドット絵のトレリデメ。丸い半島の上の町で、通りのあいだに帯状のピンクの畑があり、それぞれの真ん中を青い水路が通り、中央に高いれんがの城が立つ。"
+ },
+ "c77a000ec83d": {
+  "en": "A great building also keeps some ground to itself. Forway's palace has its moat right at its foot, with a bridge to each quarter of the city, and the houses make room for it. Farther out, a wall follows the badge line. The program puts a gate wherever a street crosses that wall, so a street that moves takes its gate along.",
+  "t": "大きな建物は、自分のための土地も取っておきます。フォーウェイの宮殿は足もとがすぐ堀で、都市の各区へ橋が架かり、家々は場所を空けます。その外側では、壁がバッジ線に沿って続きます。通りがその壁を横切るところに、プログラムは必ず門を置くので、通りが動けば門もついていきます。"
  },
  "ca802852f1d8": {
   "en": "← Every town has a layout",
