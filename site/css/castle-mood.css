@@ -117,6 +117,8 @@
 .castle-mood__close:hover { background: rgba(127, 127, 127, .18); }
 .castle-mood__say { margin: .65rem 0 .1rem; text-align: center; }
 .castle-mood__say [data-cm-date] { display: block; margin-top: .55rem; color: var(--cm-muted); font-size: .9rem; }
+.castle-mood__earth { margin: .1rem 0; text-align: center; color: var(--cm-muted); font-size: .8rem; }
+.castle-mood__earth[hidden] { display: none; }
 
 /* the status: a sign of its own, in a lettering per mood (Deovandski, 2026-12-23). Good Mood and Bad Mood are Good Mood
    Claude's and Bad Mood Claude's from Deovandski/Deovandski (CriticAppraisal.astro, MoodPhrasebook.astro); Restless,
@@ -255,6 +257,8 @@ ol.mood-guide.mood-guide { list-style: none; margin: 1.5rem 0; padding: 0; displ
 .mood-guide__today[hidden] { display: none; }
 .mood-guide__row.is-today { border-color: var(--accent, #3a62c4); box-shadow: 0 0 0 2px var(--accent, #3a62c4); }
 @media (max-width: 640px) { .mood-guide__row { grid-template-columns: 1fr; gap: .7rem; } }
+.mood-guide__being { clear: both; margin-top: 1.6rem; }
+.mood-guide__being::after { content: ""; display: block; clear: both; }
 
 /* data-place="inline": the sign where the tag is, the panel under it */
 .castle-mood--inline { position: relative; display: inline-block; }

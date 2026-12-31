@@ -7,7 +7,8 @@ name), a tracker is updated daily with how moody the castle is", "Today's Bahyum
 fire danger sign. Deovandski's look (#464): a green wood board and a black metal pointer, a simple UV-like meter.
 
 The same meter for everyone, everywhere: the mood is worked out from the Vraki date alone, and the Vraki date from
-the UTC date (never the reader's own clock or time zone), so it changes at midnight UTC.
+the UTC date (never the reader's own clock or time zone), so it changes at midnight UTC. Under the Vraki date the panel
+shows today's date on Earth, also in UTC (Deovandski, 2026-12-31), except where the sign follows a map's day.
 
 UTC date to Vraki date (#464: "Line up 1093 A.G. to 2019, the year the story was created"): the author's workbook
 lines the year up day by day with 2019 (Legacy/Behind The Scenes/Spreadsheets/World Calendar & UOM.xlsx, sheet
@@ -48,7 +49,7 @@ Other sites: share() below publishes the finished meter under /data/ (castle-moo
 castle-mood.json, castle-mood-example.html), the same way as the Time Keeper (#216). How to use it there: "ON ANOTHER
 SITE" at the top of site/js/castle-mood.js.
 """
-import datetime, html, json, os
+import datetime, html, json, os, re
 
 WORDS = {
     'title': 'Today’s Bahyum-meter',
@@ -155,6 +156,7 @@ def castle_mood_html(months, weekdays, colors=COLORS, epoch=(2019, 1093), about=
             f'<div class="castle-mood__board"><h2 class="castle-mood__title">{esc(w["title"])}</h2>{_dial(colors, uid + "-b")}'
             '</div>'
             '<p class="castle-mood__say" aria-live="polite">' + status + ' <span data-cm-date></span></p>'
+            '<p class="castle-mood__earth" hidden><time data-cm-earth></time> <span translate="no">(UTC)</span></p>'
             + (f'<p class="castle-mood__from">{credit}</p>' if credit else '')
             + f'<div data-cm-words hidden><span data-w="date">{esc(w["date"])}</span></div>'
             f'{name_list}<ol class="castle-mood__months" hidden>{month_list}</ol><ol class="castle-mood__weekdays" hidden>{day_list}</ol>'
@@ -163,23 +165,69 @@ def castle_mood_html(months, weekdays, colors=COLORS, epoch=(2019, 1093), about=
 
 # --------------------------------------------------------------------------- the page that explains the statuses
 
+def _entry(b, url):
+    """(the public text, the Behind The Scenes text) of a World Lore entry, as its own page shows them (HTML)."""
+    page_url, _, anchor = url.partition('#')
+    p = next((p for p in b.pages if p.url == page_url), None)
+    sec = re.search(rf'<section class="entry[^"]*" id="{re.escape(anchor)}">(.*?)</section>', p.html, re.S) if p else None
+    public = re.search(r'<div class="layer public">(.*?)<p class="src src-pub">', sec.group(1), re.S) if sec else None
+    if not public:
+        raise SystemExit(f'castle mood: no World Lore entry with a public text at {url} (content/site.json › castle_mood › guide)')
+    bts = re.search(r'<div class="layer bts"><p class="bts-label">.*?</p>(.*?)<p class="abridged-note">', sec.group(1), re.S)
+    return public.group(1).strip(), bts.group(1).strip() if bts else ''
+
+
+def _castle(b, C):
+    """What the page tells about the castle: the World Lore's text, never a copy of it."""
+    public, bts = _entry(b, C['entry'])
+    # of the notes, the entry's opening and the castle's own part, up to the pictures it was inspired by
+    opening = bts.split('<h4')[0]
+    part = re.search(rf'<h4 id="{re.escape(C["part"])}">.*?</h4>(.*?)(?=<p><strong>Visual reference|<h4|$)', bts, re.S)
+    if not part:
+        raise SystemExit(f'castle mood: no part "{C["part"]}" in the notes of {C["entry"]} (content/site.json › castle_mood › guide)')
+    return {'title': C['title'], 'html': public, 'btsHtml': (opening + part.group(1)).strip(), 'abridged': C['abridged'],
+            'url': C['entry'], 'more': C['more'], 'insideTitle': C['inside_title'],
+            'inside': [{'name': x['name'], 'url': x['entry'], 'html': _entry(b, x['entry'])[0], 'more': C['inside_more'].replace('{name}', x['name'])}
+                       for x in C['inside']]}
+
+
+def _plain(text):
+    """HTML paragraphs as plain ones, for the Markdown twin."""
+    paragraphs = (html.unescape(re.sub(r'<[^>]+>', '', x)).strip() for x in re.findall(r'<p>(.*?)</p>', text, re.S))
+    return '\n\n'.join(x for x in paragraphs if x)
+
+
 def build(b, m):
-    """/lore/bahyum-meter/: each status in its own lettering, and what it means ("guide" in "castle_mood", content/site.json).
-    Today's is marked by site/js/castle-mood.js, so the page is the same for everyone."""
+    """/lore/bahyum-meter/: each status in its own lettering, and what it means ("guide" in "castle_mood", content/site.json),
+    then the past weeks as a graph, and the castle itself in the World Lore's own words (Deovandski, 2026-12-31: "It
+    should give more details about castle as well rather than just the status"). Today's status is marked, and the graph
+    drawn, in the browser (site/js/castle-mood.js, site/js/mood-history.js), so the page is the same for everyone."""
     C = m.CFG.get('castle_mood') or {}
     G = C.get('guide')
     if not G:
         return
     p = m.Page(C['about'], G['title'], 'World Lore', desc=G['lede'])
-    p.sources = ['Legacy/Behind The Scenes/World Lore/Land.md', 'content/site.json']   # the tracker and its names; what each one means
+    p.sources = ['Legacy/Behind The Scenes/World Lore/Land.md', 'Legacy/Public/beasts.md', 'Legacy/Behind The Scenes/World Lore/Beasts.md',
+                 'content/site.json']   # the castle, the tracker and its names; who is inside; what each status means
     md = [f'# {G["title"]}', G['lede']]
+    castle = _castle(b, G['castle'])
     if len(G['means']) != len(C['names']):
         raise SystemExit(f'castle mood: {len(G["means"])} meanings for {len(C["names"])} statuses (content/site.json)')
     for i, (name, means) in enumerate(zip(C['names'], G['means']), 1):
         md.append(f'{i}. **{name}**: {means}')
         p.search.append({'t': name, 'u': f'{p.url}#status-{i}', 's': G['title'], 'x': means, 'b': False})
-    p.view = ('mood-guide', {'lede': G['lede'], 'today': G['today'], 'statuses': [{'name': n, 'means': x} for n, x in zip(C['names'], G['means'])]})
+    p.view = ('mood-guide', {'lede': G['lede'], 'today': G['today'], 'statuses': [{'name': n, 'means': x} for n, x in zip(C['names'], G['means'])],
+                               'history': {**G['history'], 'colors': C['colors'], 'names': C['names']}, 'castle': castle})
+    p.extra_css = ['/css/mood-history.css']
+    p.extra_js = ['/js/mood-history.js']
+    md += [f'## {G["history"]["title"]}',
+           f'The page draws a graph of the castle\'s mood on each of the past {G["history"]["days"]} days. It changes every day, so it isn\'t written here: '
+           'the mood of any day is worked out from its date, with the steps in [castle-mood.json](/data/castle-mood.json).',
+           f'## {castle["title"]}', _plain(castle['html']), f'[{castle["more"]}]({castle["url"]})', f'## {castle["insideTitle"]}']
+    for x in castle['inside']:
+        md += [f'### {x["name"]}', _plain(x['html']), f'[{x["more"]}]({x["url"]})']
     p.md_public = '\n\n'.join(md) + '\n'
+    p.md_bts = f'## {castle["title"]}\n\n{_plain(castle["btsHtml"])}\n\n{castle["abridged"]}\n'
     p.search.append({'t': G['title'], 'u': p.url, 's': 'World Lore', 'x': p.desc, 'b': False})
     b.add(p)
 

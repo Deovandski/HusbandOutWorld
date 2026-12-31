@@ -103,7 +103,16 @@ export interface PaperData {
   bodyHtml: string;
 }
 
-export interface MoodGuideData { lede: string; today: string; statuses: { name: string; means: string }[] }
+export interface MoodGuideData {
+  lede: string; today: string; statuses: { name: string; means: string }[];
+  /** The graph of the days up to today: src/components/MoodHistory.astro. */
+  history: { days: number; title: string; lede: string; label: string; table: string; heads: string[]; colors: string[]; names: string[] };
+  /** The castle in the World Lore's own words: the public text, the notes, and who is inside. */
+  castle: {
+    title: string; html: string; btsHtml: string; abridged: string; url: string; more: string;
+    insideTitle: string; inside: { name: string; url: string; html: string; more: string }[];
+  };
+}
 
 export interface NotFoundData {
   languages: string[];

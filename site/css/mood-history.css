@@ -1,0 +1,51 @@
+/*
+ * MoodHistory (reusable component): HTML from src/components/MoodHistory.astro, script site/js/mood-history.js.
+ * The status above the graph wears its lettering from castle-mood.css, which the page has with the meter.
+ * Theme it on the graph or anything around it: --mh-ink, --mh-muted, --mh-line (borders and the weeks), --mh-surface
+ * (what's behind it), --mh-accent (the focus ring). They fall back to the page's own colours, then to plain light ones.
+ */
+.mood-history {
+  --_ink: var(--mh-ink, var(--ink, #1d2b2c)); --_muted: var(--mh-muted, var(--ink2, #6b7280));
+  --_line: var(--mh-line, var(--line, rgba(127, 127, 127, .35))); --_surface: var(--mh-surface, var(--card, #fff));
+  margin: 1rem 0 1.5rem; padding: .8rem; color: var(--_ink); background: var(--_surface);
+  border: 1px solid var(--_line); border-radius: 12px;
+}
+.mood-history[hidden], .mood-history [hidden] { display: none; }
+.mood-history__now { display: grid; grid-template-columns: 15rem 1fr; gap: 1.2rem; align-items: center; margin-bottom: .8rem; }
+.mood-history .mood-history__now p { margin: 0; }
+.mood-history__now p > * { display: block; }
+.mood-history__now p > span { color: var(--_muted); font-size: .85em; }
+/* the lettering changes with the day pointed at: it stays still here, so moving along the graph never flickers */
+.mood-history__now .castle-mood__status, .mood-history__now .castle-mood__status * ,
+.mood-history__now .castle-mood__status::before, .mood-history__now .castle-mood__status::after { animation: none !important; }
+.mood-history__plot { min-height: 270px; touch-action: pan-y; cursor: crosshair; }
+.mood-history__plot:focus-visible { outline: 3px solid var(--mh-accent, var(--accent, #3a62c4)); outline-offset: 2px; border-radius: 6px; }
+.mood-history__plot svg { display: block; max-width: 100%; }
+.mood-history__plot text { fill: var(--_ink); font-size: 14px; font-family: var(--sans, system-ui, sans-serif); }
+.mood-history__plot text.mood-history__when { fill: var(--_muted); font-size: 13px; }
+.mood-history__band { opacity: .2; }
+.mood-history__week { stroke: var(--_line); }
+.mood-history__cross { stroke: var(--_muted); stroke-dasharray: 3 3; }
+.mood-history__line { fill: none; stroke: var(--_ink); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.mood-history__dot { stroke: var(--_ink); stroke-width: 1.5; }
+.mood-history__pulse { opacity: 0; transform-box: fill-box; transform-origin: center; }
+.mood-history__list { margin-top: .6rem; }
+.mood-history__list summary { padding: .5rem 0; cursor: pointer; font-weight: 700; }
+.mood-history__scroll { max-height: 24rem; overflow: auto; }
+.mood-history .mood-history__scroll table { display: table; width: 100%; margin: 0; border-collapse: collapse; font-size: .9em; }
+.mood-history .mood-history__scroll :is(th, td) { padding: .3rem 1rem .3rem 0; border: 0; border-bottom: 1px solid var(--_line); background: none; text-align: start; font-weight: 400; }
+.mood-history .mood-history__scroll thead th { font-weight: 700; }
+.mood-history__scroll td i { display: inline-block; width: .7em; height: .7em; margin-inline-end: .45em; border-radius: 50%; border: 1px solid var(--_ink); }
+@media (max-width: 640px) { .mood-history__now { grid-template-columns: 1fr; gap: .5rem; } }
+/* seen for the first time, the line draws itself and the days appear along it */
+@media (prefers-reduced-motion: no-preference) {
+  .mood-history__line { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  .mood-history__dot:not(.is-hover) { opacity: 0; }
+  .is-seen .mood-history__line { animation: mood-history-line 1.6s ease-in-out forwards; }
+  .is-seen .mood-history__dot:not(.is-hover) { animation: mood-history-dot .3s calc(var(--mh-at) * 1.5s) ease-out forwards; }
+  .is-seen .mood-history__pulse { animation: mood-history-pulse 2.4s 1.8s ease-out infinite; }
+}
+@keyframes mood-history-line { to { stroke-dashoffset: 0; } }
+@keyframes mood-history-dot { to { opacity: 1; } }
+@keyframes mood-history-pulse { 0% { opacity: .55; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(2.6); } }
+@media (forced-colors: active) { .mood-history__plot svg, .mood-history__scroll td i { forced-color-adjust: none; } }

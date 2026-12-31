@@ -286,7 +286,7 @@
    {"sheet": [
     ["Source", "The Gregorian Calendar Comparison sheet of <code translate=\"no\">Legacy/Behind The Scenes/Spreadsheets/World Calendar & UOM.xlsx</code>"],
     ["Settings", "<code translate=\"no\">\"castle_mood\"</code> in <code translate=\"no\">content/site.json</code>"],
-    ["Code", "<code translate=\"no\">tools/castle_mood.py</code>, <code translate=\"no\">site/js/castle-mood.js</code>, <code translate=\"no\">site/css/castle-mood.css</code>"],
+    ["Code", "<code translate=\"no\">tools/castle_mood.py</code>, <code translate=\"no\">site/js/castle-mood.js</code>, <code translate=\"no\">site/css/castle-mood.css</code>, <code translate=\"no\">site/js/mood-history.js</code>"],
     ["Publishes", "<code translate=\"no\">/data/castle-mood.html</code> (and one in each language), <code translate=\"no\">/data/castle-mood.json</code> with worked examples"],
     ["Saves", "Nothing"]
    ]},
@@ -294,7 +294,8 @@
    {"code": "day  = year × 365 + (day of the year − 1)\nweek = floor(day ÷ 5),  f = (day − week × 5) ÷ 5\nmood = h(week) + (h(week + 1) − h(week)) × f × f × (3 − 2f)\nband = min(5, floor(mood × 5) + 1)"},
    {"p": "<code translate=\"no\">h</code> is a fixed 32-bit hash of the week's number, scaled from 0 to 1. The same steps are in the build and in the sign's script, and <a href=\"/data/castle-mood.json\">castle-mood.json</a> has them with worked examples, so a game can show the same mood."},
    {"p": "On a page with a map, the sign shows the map's day instead of today's. The Interactive World Map shows today's date in 1039 A.G., and the map in The Writers' Room shows the day on its slider, in the same year."},
-   {"p": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's."},
+   {"p": "Under the Vraki date, the open sign shows today's date on Earth, in UTC. It's left out where the sign shows a map's day."},
+   {"p": "Each status has a lettering of its own. Good Mood and Bad Mood wear the ones from Good Mood Claude and Bad Mood Claude on Deovandski.com, and Restless, Moody and Furious got new ones to go with them. Each font downloads only when its status is on screen. Pressing the status opens <a href=\"/lore/bahyum-meter/\">the Bahyum-meter's page</a>, which says what each one means and marks today's. Below them is a graph of the past 3 weeks, drawn in your browser from the same steps, and then the castle itself, in the World Lore's own words."},
    {"why": [
     ["The same for everyone", "Deovandski's ruling (#464): the date, not the reader, decides the mood, so the meter is the same wherever it's looked at."],
     ["The map's day first", "Deovandski's ruling of December 31, 2026: \"Bahyum meter should be matching the time of the map if there is one otherwise map to the \"real\" current time.\""],
