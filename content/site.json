@@ -600,7 +600,7 @@
     "hint": "Press a chapter to open or close its subs, and a time to see it on the Time Keeper."
   },
   "calendar": {
-    "_about": "The Vraki Calendar (#204, tools/vraki_calendar.py): its own page, and the fifth tab of the Story Chronology. 'workbook' and 'sheet' give the months, the weekdays and the Earth date each month starts on; 'year' is the year shown first; 'docs' are the notes (under Legacy/Behind The Scenes) the build reads for dates; 'skip_year_lines' are lines that name a year but are not events; a date with no year is shown every year when its line says so (every, annual, yearly), and otherwise in 'year' with the 'no_year' note; 'kinds' names each kind of item; 'link_from' is the page that links to the calendar.",
+    "_about": "The Vraki Calendar (#204, tools/vraki_calendar.py): its own page, and the fifth tab of the Story Chronology. 'workbook' and 'sheet' give the months, the weekdays and the Earth date each month starts on; 'year' is the year shown first; 'docs' are the notes (under Legacy/Behind The Scenes) the build reads for dates; 'skip_year_lines' are lines that name a year but are not events; a date with no year is shown every year when its line says so (every, annual, yearly), and otherwise in 'year' with the 'no_year' note; 'kinds' names each kind of item; 'link_from' is the page that links to the calendar; 'match' is the FastTab that lays it beside the Gregorian calendar (tools/calendar_match.py), with the years lined up by the 'epoch' of 'castle_mood'.",
     "workbook": "Legacy/Behind The Scenes/Spreadsheets/World Calendar & UOM.xlsx",
     "sheet": "Gregorian Calendar Comparison",
     "year": 1039,
@@ -616,6 +616,13 @@
     "docs": ["World Lore/*.md", "Light Novel/*.md"],
     "skip_year_lines": ["^Book \\d+:", "^Age:"],
     "no_year": "No year is written: shown in the story's year",
+    "match": {
+      "id": "gregorian",
+      "title": "Vraki and Gregorian calendars",
+      "summary": "Which day is which",
+      "lede": "Both years start on the same day and are 365 days long, so every Vraki day has a Gregorian one. The years line up from 2019, the year the story was created, which is 1093 A.G.",
+      "source": "Day by day from the author's workbook, sheet “Gregorian Calendar Comparison”:"
+    },
     "link_from": "/lore/the-world/",
     "link_text": "Open the Vraki Calendar",
     "link_note": ": every story event, birthday and date in the notes, on its day (Behind The Scenes)."
