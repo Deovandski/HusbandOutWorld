@@ -1,37 +1,13 @@
-import { i as e, o as t } from "./canvas-Vuiac7X3.js";
+import { i as $, o as t } from "./canvas-9Pxi7wnr.js";
 import { n, t as r } from "./loading-u0N_SVot.js";
-import { C as i, E as a, I as o, d as s, f as c, p as l, u, w as d, x as f } from "./words-BPOQKKI2.js";
-import { a as p, i as m, n as h, o as g, r as _, t as v } from "./clock-CumEJLiV.js";
-import { i as y } from "./gates-CfDjh9Ci.js";
-import { n as b, r as x } from "./sun-Bjnsyu38.js";
+import { C as i, E as a, I as o, d as s, f as c, p as l, u, w as d, x as f } from "./words-B11-yT0j.js";
+import { a as p, i as m, n as h, o as g, r as _, t as v } from "./clock-CjMsZbzQ.js";
+import { i as y } from "./gates-ChUNqXRP.js";
+import { n as b, r as x } from "./sun-3fTcKftc.js";
 import { t as S } from "./grounds-BgoogEIp.js";
-import { i as C, n as w } from "./place-weather-CW3hijQ_.js";
-import { t as T } from "./scene-DiO_Ilxi.js";
-// src/atlas/boats.ts
-function E(e, t) {
-	let n = new Map(t.flatMap((e) => e.line ? [[e.id, e]] : [])), r = (t) => {
-		let n = o(typeof t == "number" ? "circles" : "places", t), [r, i] = [e.get(n), e.base.get(n)];
-		return r?.x === i?.x && r?.y === i?.y;
-	};
-	return (e, t) => {
-		let i = n.get(`${e}~${t}`), a = i ? void 0 : n.get(`${t}~${e}`);
-		if (!(i ?? a) || !r(e) || !r(t)) return null;
-		if (i) return {
-			line: i.line,
-			dry: i.dry ?? []
-		};
-		let { line: o, dry: s = [] } = a;
-		return {
-			line: o.slice().reverse(),
-			dry: s.map((e) => o.length - e).reverse()
-		};
-	};
-}
-function D(e) {
-	let t = new Set(e.flatMap((e) => e.on === "land" ? [e.id] : []));
-	return (e, n) => t.has(`${e}~${n}`);
-}
-var O = {
+import { i as C, n as w } from "./place-weather-BtlztRcQ.js";
+import { t as T } from "./scene-DBgjbaLm.js";
+var E = {
 	format: "vraki-life",
 	version: 1,
 	status: "draft",
@@ -265,37 +241,39 @@ var O = {
 			}
 		]
 	}
-}, k = /* @__PURE__ */ new Set([
+}, 
+// src/atlas/life.ts
+D = /* @__PURE__ */ new Set([
 	"deep blue",
 	"teal",
 	"deep green"
-]), A = (e) => `day ${e.toLocaleString("en")}`, j = (e) => {
+]), O = (e) => `day ${e.toLocaleString("en")}`, k = (e) => {
 	let t = Math.min(1, Math.max(0, e));
 	return t * t * (3 - 2 * t);
-}, M = (e, t) => {
+}, A = (e, t) => {
 	let n = Math.hypot(t[0] - e[0], t[1] - e[1]) || 1;
 	return [(t[0] - e[0]) / n, (t[1] - e[1]) / n];
-}, N = (e, t) => {
+}, j = (e, t) => {
 	let { when: n, far: r } = e, i = 1, a = 0;
 	for (; i < n.length - 1 && n[i] <= t;) r[i] === r[i - 1] && a++, i++;
 	let o = r[i] === r[i - 1], s = Math.min(1, Math.max(0, (t - n[i - 1]) / (n[i] - n[i - 1] || 1))), c = 1;
-	return o ? c = 0 : (i > 1 && (c = Math.min(c, (t - n[i - 1]) / P)), i < n.length - 1 && (c = Math.min(c, (n[i] - t) / P))), {
+	return o ? c = 0 : (i > 1 && (c = Math.min(c, (t - n[i - 1]) / M)), i < n.length - 1 && (c = Math.min(c, (n[i] - t) / M))), {
 		far: r[i - 1] + (r[i] - r[i - 1]) * s,
 		rests: o,
-		up: j(c),
+		up: k(c),
 		stops: a,
 		waits: o ? n[i] - n[i - 1] : 0
 	};
-}, P = .03, ee = (e) => `${e}${e % 100 > 10 && e % 100 < 14 ? "th" : [
+}, M = .03, N = (e) => `${e}${e % 100 > 10 && e % 100 < 14 ? "th" : [
 	"th",
 	"st",
 	"nd",
 	"rd"
-][e % 10] ?? "th"}`, F = (e) => {
+][e % 10] ?? "th"}`, P = (e) => {
 	let t = [0];
 	for (let n = 1; n < e.length; n++) t.push(t[n - 1] + Math.hypot(e[n][0] - e[n - 1][0], e[n][1] - e[n - 1][1]));
 	return t;
-}, I = (e, t, n) => {
+}, F = (e, t, n) => {
 	let r = 1;
 	for (; r < t.length - 1 && t[r] <= n;) r++;
 	let [i, a] = [e[r - 1], e[r]], o = (n - t[r - 1]) / (t[r] - t[r - 1] || 1);
@@ -303,7 +281,7 @@ var O = {
 		i: r,
 		spot: [i[0] + (a[0] - i[0]) * o, i[1] + (a[1] - i[1]) * o]
 	};
-}, L = class {
+}, I = class {
 	ways = [];
 	posts = [];
 	today = null;
@@ -311,11 +289,11 @@ var O = {
 	places;
 	constructor(e) {
 		this.places = e;
-		let t = new Map(e.circles.map((e) => [Number(e.id), e])), { trader: n, winga: r } = O, i = (t, n) => e.main.some(([e, r]) => e === t && r === n || e === n && r === t);
+		let t = new Map(e.circles.map((e) => [Number(e.id), e])), { trader: n, winga: r } = E, i = (t, n) => e.main.some(([e, r]) => e === t && r === n || e === n && r === t);
 		for (let [r, a] of e.roads.entries()) {
 			let o = a.ids.filter((e) => t.has(e)), s = e.spot(a.from), c = e.spot(a.to);
 			if (!s || !c || !o.length) continue;
-			let l = o.map((e) => [Number(t.get(e).x), Number(t.get(e).y)]), u = o.map((e) => k.has(String(t.get(e).look))), d = [a.from, a.to].includes("cruro") ? n.cruro : i(a.from, a.to) ? n.main : n.other, f = [], p = [], m = (e, t) => {
+			let l = o.map((e) => [Number(t.get(e).x), Number(t.get(e).y)]), u = o.map((e) => D.has(String(t.get(e).look))), d = [a.from, a.to].includes("cruro") ? n.cruro : i(a.from, a.to) ? n.main : n.other, f = [], p = [], m = (e, t) => {
 				let n = f[f.length - 1];
 				n && n[0] === e[0] && n[1] === e[1] || (f.push(e), p.push(t));
 			}, h = (t, n, r) => {
@@ -349,7 +327,7 @@ var O = {
 					days: o.length,
 					chance: d,
 					...a,
-					far: F(a.line),
+					far: P(a.line),
 					goods: e.goods(t).filter((e) => !n.leaves_out.includes(e.id)).map((e) => e.name)
 				});
 			};
@@ -377,7 +355,7 @@ var O = {
 				days: i,
 				chance: t === "forway" || n === "forway" ? r.to_forway : r.between,
 				line: a,
-				far: F(a),
+				far: P(a),
 				rests: o(a)
 			});
 		}
@@ -390,42 +368,42 @@ var O = {
 				days: i,
 				chance: r.own_line,
 				line: s,
-				far: F(s),
+				far: P(s),
 				rests: o(s),
 				carries: a
 			});
 		}
 	}
-	trips(t) {
-		if (this.today?.whole === t) return this.today;
-		let n = /* @__PURE__ */ new Map(), r = (r, i, a) => r.flatMap((r) => {
-			let o = [];
-			for (let s = t - r.days * i - 1; s <= t; s++) {
-				let t = `${r.id} ${s}`, i = e(t);
-				if (i() >= r.chance) continue;
-				let c = i(), l = this.times.get(t) ?? a(r, s, c);
-				n.set(t, l), o.push({
-					way: r,
-					day: s,
-					sent: s + l.when[0] % 1,
-					left: l.when[0],
-					load: i(),
-					...l
+	trips(e) {
+		if (this.today?.whole === e) return this.today;
+		let t = /* @__PURE__ */ new Map(), n = (n, r, i) => n.flatMap((n) => {
+			let a = [];
+			for (let o = e - n.days * r - 1; o <= e; o++) {
+				let e = `${n.id} ${o}`, r = $(e);
+				if (r() >= n.chance) continue;
+				let s = r(), c = this.times.get(e) ?? i(n, o, s);
+				t.set(e, c), a.push({
+					way: n,
+					day: o,
+					sent: o + c.when[0] % 1,
+					left: c.when[0],
+					load: r(),
+					...c
 				});
 			}
-			return o;
+			return a;
 		});
 		return this.today = {
-			whole: t,
-			traders: r(this.ways, 1, (e, t, n) => this.traderTimes(e, t, n)),
-			wingas: r(this.posts, this.places.held ? 2 : 1, (e, t, n) => this.wingaTimes(e, t, n))
-		}, this.times = n, this.today;
+			whole: e,
+			traders: n(this.ways, 1, (e, t, n) => this.traderTimes(e, t, n)),
+			wingas: n(this.posts, this.places.held ? 2 : 1, (e, t, n) => this.wingaTimes(e, t, n))
+		}, this.times = t, this.today;
 	}
 	light(e, t) {
 		return this.places.sun?.(e, t) ?? [.25, .75];
 	}
 	traderTimes({ line: e, far: t, camps: n }, r, i) {
-		let { leaves: a } = O.trader, o = [r + this.light(r, e[0])[0] + a[0] + i * (a[1] - a[0])], s = [0];
+		let { leaves: a } = E.trader, o = [r + this.light(r, e[0])[0] + a[0] + i * (a[1] - a[0])], s = [0];
 		n.forEach((n, i) => {
 			o.push(r + i + this.light(r + i, e[n])[1], r + i + 1 + this.light(r + i + 1, e[n])[0]), s.push(t[n], t[n]);
 		});
@@ -438,7 +416,7 @@ var O = {
 		};
 	}
 	wingaTimes({ from: e, to: t, far: n, rests: r, days: i }, a, o) {
-		let { leaves: s, swap: c } = O.winga, l = a + s[0] + o * (s[1] - s[0]), u = n[n.length - 1], d = u / (i - r.length * c), f = (this.places.held?.(e, t, a) ?? []).map((e) => r.findLastIndex((t) => n[t] <= u * e / i)), p = (e) => f.filter((t) => t === e).length, m = p(-1), h = [l + m], g = [0];
+		let { leaves: s, swap: c } = E.winga, l = a + s[0] + o * (s[1] - s[0]), u = n[n.length - 1], d = u / (i - r.length * c), f = (this.places.held?.(e, t, a) ?? []).map((e) => r.findLastIndex((t) => n[t] <= u * e / i)), p = (e) => f.filter((t) => t === e).length, m = p(-1), h = [l + m], g = [0];
 		return r.forEach((e, t) => {
 			let r = l + m + n[e] / d + t * c;
 			m += p(t), h.push(r, r + c + p(t)), g.push(n[e], n[e]);
@@ -458,18 +436,18 @@ var O = {
 		let { name: t } = this.places;
 		for (let { way: n, ...r } of this.trips(Math.floor(e)).traders) {
 			if (e < r.left || e >= r.when[r.when.length - 1]) continue;
-			let { far: i, rests: a, stops: o } = N(r, e), { i: s, spot: c } = I(n.line, n.far, i), l = a ? n.afloat.includes(s - 1) : n.boat[s - 1], u = n.goods[Math.floor(r.load * n.goods.length)], d = a ? n.roofs.get(s - 1) : void 0, f = d ? `, at ${t(d)} for the night` : a ? l ? ", asleep in a bunk" : ", at a campfire for the night" : l ? ", by boat" : "";
+			let { far: i, rests: a, stops: o } = j(r, e), { i: s, spot: c } = F(n.line, n.far, i), l = a ? n.afloat.includes(s - 1) : n.boat[s - 1], u = n.goods[Math.floor(r.load * n.goods.length)], d = a ? n.roofs.get(s - 1) : void 0, f = d ? `, at ${t(d)} for the night` : a ? l ? ", asleep in a bunk" : ", at a campfire for the night" : l ? ", by boat" : "";
 			yield {
 				id: `${n.id} ${r.day}`,
 				kind: "trader",
 				at: c,
-				to: M(n.line[s - 1], n.line[s]),
+				to: A(n.line[s - 1], n.line[s]),
 				boat: l,
 				rests: a,
 				roof: !!d,
 				up: 1,
 				there: 1,
-				says: () => `A trader ${u ? `carrying ${u} ` : ""}from ${t(n.from)} to ${t(n.to)}${f}: ${o < n.days ? `${A(o + 1)} of ${n.days}` : "the last stretch"}.`
+				says: () => `A trader ${u ? `carrying ${u} ` : ""}from ${t(n.from)} to ${t(n.to)}${f}: ${o < n.days ? `${O(o + 1)} of ${n.days}` : "the last stretch"}.`
 			};
 		}
 	}
@@ -478,86 +456,86 @@ var O = {
 		for (let { way: n, ...r } of this.trips(Math.floor(e)).wingas) {
 			let i = r.when[r.when.length - 1];
 			if (e < r.left || e >= i) continue;
-			let { aside: a, turns: o } = O.winga, s = n.far[n.far.length - 1], { far: c, rests: l, up: u, stops: d, waits: f } = N(r, e), p = r.far.slice(1, -1), m = (e) => {
+			let { aside: a, turns: o } = E.winga, s = n.far[n.far.length - 1], { far: c, rests: l, up: u, stops: d, waits: f } = j(r, e), p = r.far.slice(1, -1), m = (e) => {
 				let t = Math.min(o, e, s - e, ...p.map((t) => Math.abs(t - e)));
-				if (t <= 0) return I(n.line, n.far, e).spot;
+				if (t <= 0) return F(n.line, n.far, e).spot;
 				let [r, i, c] = [
 					e - t,
 					e,
 					e + t
-				].map((e) => I(n.line, n.far, e).spot), l = a * Math.min(1, t / o) / (2 * t);
+				].map((e) => F(n.line, n.far, e).spot), l = a * Math.min(1, t / o) / (2 * t);
 				return [(r[0] + 2 * i[0] + c[0]) / 4 - (c[1] - r[1]) * l, (r[1] + 2 * i[1] + c[1]) / 4 + (c[0] - r[0]) * l];
 			};
 			yield {
 				id: `winga ${n.from} ${n.to} ${r.day}`,
 				kind: "winga",
 				at: m(c),
-				to: M(m(c), m(Math.min(s, c + 2))),
+				to: A(m(c), m(Math.min(s, c + 2))),
 				boat: !1,
 				rests: l,
 				up: u,
-				there: j(Math.min(e - r.left, i - e) * 12),
-				says: () => `A Winga with ${n.carries ?? "mail"} from ${t(n.from)} to ${t(n.to)}${f >= 1 ? ", waiting for a storm to pass" : l ? ", at a stop where a fresh one takes over" : d ? `, the ${ee(d + 1)} to carry it` : ""}: ${A(Math.floor(e - r.sent) + 1)} of ${Math.round(i - r.sent)}.`
+				there: k(Math.min(e - r.left, i - e) * 12),
+				says: () => `A Winga with ${n.carries ?? "mail"} from ${t(n.from)} to ${t(n.to)}${f >= 1 ? ", waiting for a storm to pass" : l ? ", at a stop where a fresh one takes over" : d ? `, the ${N(d + 1)} to carry it` : ""}: ${O(Math.floor(e - r.sent) + 1)} of ${Math.round(i - r.sent)}.`
 			};
 			for (let i = 1; i < r.when.length - 1; i += 2) {
 				let a = e - r.when[i + 1];
-				if (a < 0 || a >= O.winga.stays) continue;
+				if (a < 0 || a >= E.winga.stays) continue;
 				let o = m(r.far[i]);
 				yield {
 					id: `winga ${n.from} ${n.to} ${r.day} rests ${i}`,
 					kind: "winga",
 					at: o,
-					to: M(m(r.far[i] - 2), o),
+					to: A(m(r.far[i] - 2), o),
 					boat: !1,
 					rests: !0,
 					up: 0,
-					there: j((O.winga.stays - a) * 12),
+					there: k((E.winga.stays - a) * 12),
 					says: () => `A Winga at rest. Another one took its letters, and flew on to ${t(n.to)}.`
 				};
 			}
 		}
 	}
-	spotOf(t, n) {
-		let r = e(`flinga ${t} ${n}`), { cities: i, spot: a, size: o } = this.places, s = r(), c = i[Math.floor(r() * i.length)], l = a("hifuna");
-		return s < O.flinga.stays && c && a(c) ? {
-			at: a(c),
-			stays: c
-		} : s > 1 - O.flinga.from_hifuna && l ? {
-			at: l,
+	spotOf(e, t) {
+		let n = $(`flinga ${e} ${t}`), { cities: r, spot: i, size: a } = this.places, o = n(), s = r[Math.floor(n() * r.length)], c = i("hifuna");
+		return o < E.flinga.stays && s && i(s) ? {
+			at: i(s),
+			stays: s
+		} : o > 1 - E.flinga.from_hifuna && c ? {
+			at: c,
 			stays: null
 		} : {
-			at: [o[0] * (.04 + .92 * r()), o[1] * (.05 + .9 * r())],
+			at: [a[0] * (.04 + .92 * n()), a[1] * (.05 + .9 * n())],
 			stays: null
 		};
 	}
 	flight(e, t) {
-		let { leg: n, stay_days: r, circle: i } = O.flinga, a = t / n + e / O.flinga.count, o = Math.floor(a), s = this.spotOf(e, o), c = s.stays ? r / n : 0, l = a - o, u = l < c ? 0 : (l - c) / (1 - c), [d, f, p, m] = [
+		let { leg: n, stay_days: r, circle: i } = E.flinga, a = t / n + e / E.flinga.count, o = Math.floor(a), s = this.spotOf(e, o), c = s.stays ? r / n : 0, l = a - o, u = l < c ? 0 : (l - c) / (1 - c), [d, f, p, m] = [
 			this.spotOf(e, o - 1).at,
 			s.at,
 			this.spotOf(e, o + 1).at,
 			this.spotOf(e, o + 2).at
-		], h = this.spotOf(e, o + 1).stays, g = s.stays && h ? j(u) : s.stays ? u * u * (2 - u) : h ? u + u * u - u * u * u : u, _ = (e) => {
+		], h = this.spotOf(e, o + 1).stays, g = s.stays && h ? k(u) : s.stays ? u * u * (2 - u) : h ? u + u * u - u * u * u : u, _ = (e) => {
 			let t = s.stays ? 0 : (p[e] - d[e]) / 2, n = h ? 0 : (m[e] - f[e]) / 2, r = g * g, i = r * g;
 			return (2 * i - 3 * r + 1) * f[e] + (i - 2 * r + g) * t + (3 * r - 2 * i) * p[e] + (i - r) * n;
-		}, v = s.stays ? l < c ? 1 : 1 - j(u * 3) : 0, y = h ? j((u - .67) * 3) : 0, b = i * Math.max(v, y), x = t * 2 * Math.PI / .9 + e;
+		}, v = s.stays ? l < c ? 1 : 1 - k(u * 3) : 0, y = h ? k((u - .67) * 3) : 0, b = i * Math.max(v, y), x = t * 2 * Math.PI / .9 + e;
 		return {
 			at: [_(0) + Math.cos(x) * b, _(1) + Math.sin(x) * b * .6],
 			stays: v === 1 ? s.stays : null
 		};
 	}
 	inSky(e) {
-		let { year: t, of: n } = _(e), { fades: r, winters: i } = O.flinga, a = h - v[3].days, o = n + e % 1;
-		return i.includes(t) ? o < r && !i.includes(t - 1) ? j(o / r) : 1 : o >= a ? 1 - j((o - a) / r) : o < r && !i.includes(t - 1) ? j(o / r) : 1;
+		let { year: t, of: n } = _(e), { fades: r, winters: i } = E.flinga, a = h - v[3].days, o = n + e % 1;
+		return i.includes(t) ? o < r && !i.includes(t - 1) ? k(o / r) : 1 : o >= a ? 1 - k((o - a) / r) : o < r && !i.includes(t - 1) ? k(o / r) : 1;
 	}
 	*flingas(e) {
 		let t = this.inSky(e);
-		if (!(t <= 0)) for (let n = 0; n < O.flinga.count; n++) {
+		if (!(t <= 0)) for (let n = 0; n < E.flinga.count; n++) {
 			let { at: r, stays: i } = this.flight(n, e), a = this.flight(n, e + .01).at;
 			yield {
 				id: `flinga ${n}`,
 				kind: "flinga",
 				at: r,
-				to: M(r, a),
+				to: A(r, a),
 				boat: !1,
 				rests: !1,
 				up: 1,
@@ -566,42 +544,44 @@ var O = {
 			};
 		}
 	}
-}, R = 4, z = 160, B = 100, V = {
+}, 
+// src/atlas/strolls.ts
+L = 4, R = 160, z = 100, B = {
 	s: 1,
 	p: 1,
 	f: 2.5,
 	o: 4
-}, H = { w: 1 }, U = (e) => [e % z * R + R / 2, Math.floor(e / z) * R + R / 2], W = class {
+}, V = { w: 1 }, H = (e) => [e % R * L + L / 2, Math.floor(e / R) * L + L / 2], U = class {
 	cells;
 	streets = [];
 	walkers = [];
 	gates = [];
 	ground;
 	roll;
-	constructor(t, n, r) {
-		this.ground = n, this.roll = e(`town ${t}`), this.cells = n.walk.map((e) => e.replace(/(\d+)(\D)/g, (e, t, n) => n.repeat(Number(t)))).join("");
+	constructor(e, t, n) {
+		this.ground = t, this.roll = $(`town ${e}`), this.cells = t.walk.map((e) => e.replace(/(\d+)(\D)/g, (e, t, n) => n.repeat(Number(t)))).join("");
 		for (let e = 0; e < this.cells.length; e++) this.cells[e] === "s" && this.streets.push(e);
 		if (!this.streets.length) for (let e = 0; e < this.cells.length; e++) (this.cells[e] === "f" || this.cells[e] === "p") && this.streets.push(e);
 		if (!this.streets.length) return;
-		let [i, a] = O.town.walkers, o = Math.round(Math.min(a, Math.max(i, r / O.town.a_walker_per)));
-		for (let n = 0; n < o; n++) this.walkers.push(this.somebody("people", e(`${t} ${n}`), this.street(this.roll)));
-		for (let { kind: e, at: t } of n.exits) {
-			let n = e === "boat", r = this.near(t, n ? H : V);
+		let [r, i] = E.town.walkers, a = Math.round(Math.min(i, Math.max(r, n / E.town.a_walker_per)));
+		for (let t = 0; t < a; t++) this.walkers.push(this.somebody("people", $(`${e} ${t}`), this.street(this.roll)));
+		for (let { kind: e, at: n } of t.exits) {
+			let t = e === "boat", r = this.near(n, t ? V : B);
 			r !== null && this.gates.push({
 				cell: r,
-				boat: n
+				boat: t
 			});
 		}
-		this.gates.slice(0, 8).forEach((n, r) => {
-			r % 2 == 0 && this.walkers.push(this.somebody(n.boat ? "boat" : "wagon", e(`${t} trader ${r}`), n.cell));
+		this.gates.slice(0, 8).forEach((t, n) => {
+			n % 2 == 0 && this.walkers.push(this.somebody(t.boat ? "boat" : "wagon", $(`${e} trader ${n}`), t.cell));
 		});
 	}
 	somebody(e, t, n) {
-		let r = e === "people", i = U(n);
+		let r = e === "people", i = H(n);
 		return {
 			look: e,
 			who: Math.floor(t() * 6),
-			pace: O.town.speed * (r ? .7 + t() * .6 : 1.15),
+			pace: E.town.speed * (r ? .7 + t() * .6 : 1.15),
 			off: r ? [t() * 3 - 1.5, t() * 3 - 1.5] : [0, 0],
 			roll: t,
 			path: [i],
@@ -618,10 +598,10 @@ var O = {
 		return this.streets[Math.floor(e() * this.streets.length)];
 	}
 	near([e, t], n) {
-		let r = null, i = 64, a = Math.floor(e / R), o = Math.floor(t / R);
+		let r = null, i = 64, a = Math.floor(e / L), o = Math.floor(t / L);
 		for (let e = Math.max(0, o - 8); e <= Math.min(99, o + 8); e++) for (let t = Math.max(0, a - 8); t <= Math.min(159, a + 8); t++) {
 			let s = (t - a) ** 2 + (e - o) ** 2;
-			s < i && this.cells[e * z + t] in n && (i = s, r = e * z + t);
+			s < i && this.cells[e * R + t] in n && (i = s, r = e * R + t);
 		}
 		return r;
 	}
@@ -635,10 +615,10 @@ var O = {
 				for (; i[e[0]] >= 0;) e.unshift(i[e[0]]);
 				return e;
 			}
-			let c = s % z, l = Math.floor(s / z);
+			let c = s % R, l = Math.floor(s / R);
 			for (let t = -1; t <= 1; t++) for (let o = -1; o <= 1; o++) {
-				let u = c + o, d = l + t, f = d * z + u, p = n[this.cells[f]];
-				if (!o && !t || u < 0 || d < 0 || u >= z || d >= B || !p || o && t && (!n[this.cells[l * z + u]] || !n[this.cells[d * z + c]])) continue;
+				let u = c + o, d = l + t, f = d * R + u, p = n[this.cells[f]];
+				if (!o && !t || u < 0 || d < 0 || u >= R || d >= z || !p || o && t && (!n[this.cells[l * R + u]] || !n[this.cells[d * R + c]])) continue;
 				let m = r[s] + p * (o && t ? 1.414 : 1);
 				m < r[f] && (r[f] = m, i[f] = s, (a[Math.max(e, Math.floor(m * 2))] ??= []).push(f));
 			}
@@ -646,7 +626,7 @@ var O = {
 		return null;
 	}
 	next(e, t, n) {
-		let r = e.look === "people", i = e.look === "boat", a = i ? H : V, o, s = r ? 1 + e.roll() * 7 : 8 + e.roll() * 10;
+		let r = e.look === "people", i = e.look === "boat", a = i ? V : B, o, s = r ? 1 + e.roll() * 7 : 8 + e.roll() * 10;
 		if (!r && n > .4) {
 			Object.assign(e, {
 				start: t,
@@ -659,7 +639,7 @@ var O = {
 		if (r) {
 			let t = this.street(e.roll);
 			for (let n = 0; n < 12; n++) {
-				let n = this.street(e.roll), r = (t) => Math.hypot(t % z - e.cell % z, Math.floor(t / z) - Math.floor(e.cell / z));
+				let n = this.street(e.roll), r = (t) => Math.hypot(t % R - e.cell % R, Math.floor(t / R) - Math.floor(e.cell / R));
 				(r(n) < r(t) && r(n) > 6 || r(t) < 6) && (t = n);
 			}
 			o = this.way(e.cell, (e) => e === t, a);
@@ -675,7 +655,7 @@ var O = {
 			return;
 		}
 		let c = o.map((t, n) => {
-			let [r, i] = U(t);
+			let [r, i] = H(t);
 			return n ? [r + e.off[0], i + e.off[1]] : e.stop;
 		}), l = [0];
 		for (let e = 1; e < c.length; e++) l.push(l[e - 1] + Math.hypot(c[e][0] - c[e - 1][0], c[e][1] - c[e - 1][1]));
@@ -689,14 +669,14 @@ var O = {
 		});
 	}
 	central(e, t) {
-		return Math.abs(e % z - z / 2 - (t - 2.5) * 8) + Math.abs(Math.floor(e / z) - B / 2);
+		return Math.abs(e % R - R / 2 - (t - 2.5) * 8) + Math.abs(Math.floor(e / R) - z / 2);
 	}
 	moored(e) {
 		return [
 			e - 1,
 			e + 1,
-			e - z,
-			e + z
+			e - R,
+			e + R
 		].some((e) => "ps".includes(this.cells[e] ?? "x"));
 	}
 	at(e, t = {
@@ -706,7 +686,7 @@ var O = {
 	}) {
 		let n = [], r = this.walkers.reduce((t, n) => e >= n.end && n.end < (t?.end ?? 1e400) ? n : t, null);
 		r && this.next(r, e, t.dark);
-		let i = this.walkers.filter((e) => e.look === "people").length * (1 - O.town.home_at_night * t.dark);
+		let i = this.walkers.filter((e) => e.look === "people").length * (1 - E.town.home_at_night * t.dark);
 		for (let [t, r] of this.walkers.entries()) {
 			let a = (e - r.start) * r.pace, o = r.far[r.far.length - 1], s = a < o, c = 1;
 			for (; c < r.far.length - 1 && r.far[c] < a;) c++;
@@ -725,205 +705,61 @@ var O = {
 		}
 		return n.sort((e, t) => e.at[1] - t.at[1]).concat(this.wingas(e, t));
 	}
-	wingas(t, { day: n }) {
-		let r = this.ground.embassy, { winga_takes: i, wingas: a } = O.town, [o, s] = O.winga.leaves, c = [];
-		if (!r) return c;
-		for (let t of [Math.floor(n) - 1, Math.floor(n)]) {
-			let l = e(`mail ${t}`), u = [];
-			for (let e of [!0, !1]) for (let n = Math.floor(a[0] + l() * (a[1] - a[0] + 1)); n > 0; n--) u.push({
-				start: t + o + l() * (s - o) - (e ? i : 0),
-				comes: e
+	wingas(e, { day: t }) {
+		let n = this.ground.embassy, { winga_takes: r, wingas: i } = E.town, [a, o] = E.winga.leaves, s = [];
+		if (!n) return s;
+		for (let e of [Math.floor(t) - 1, Math.floor(t)]) {
+			let c = $(`mail ${e}`), l = [];
+			for (let t of [!0, !1]) for (let n = Math.floor(i[0] + c() * (i[1] - i[0] + 1)); n > 0; n--) l.push({
+				start: e + a + c() * (o - a) - (t ? r : 0),
+				comes: t
 			});
-			if (l() < .5) {
-				let e = t + l();
-				u.push({
-					start: e,
+			if (c() < .5) {
+				let t = e + c();
+				l.push({
+					start: t,
 					comes: !0
 				}, {
-					start: e + i + O.winga.swap,
+					start: t + r + E.winga.swap,
 					comes: !1
 				});
 			}
-			for (let { start: e, comes: t } of u) {
-				let a = (n - e) / i, o = l() * 2 * Math.PI;
+			for (let { start: e, comes: i } of l) {
+				let a = (t - e) / r, o = c() * 2 * Math.PI;
 				if (a < 0 || a > 1) continue;
-				let s = t ? 1 - a : a, u = 420 * s * s, d = Math.cos(o) < 0;
-				c.push({
+				let l = i ? 1 - a : a, u = 420 * l * l, d = Math.cos(o) < 0;
+				s.push({
 					look: "winga",
 					who: 0,
-					at: [r[0] + Math.cos(o) * u, r[1] + Math.sin(o) * u * .7],
-					left: t ? !d : d,
+					at: [n[0] + Math.cos(o) * u, n[1] + Math.sin(o) * u * .7],
+					left: i ? !d : d,
 					moves: !0,
-					high: 60 * Math.min(1, s * 2.2),
-					there: Math.min(1, (1 - s) * 4, s * 14)
+					high: 60 * Math.min(1, l * 2.2),
+					there: Math.min(1, (1 - l) * 4, l * 14)
 				});
 			}
 		}
-		let l = t * .45;
-		return c.push({
+		let c = e * .45;
+		return s.push({
 			look: "guard",
 			who: 0,
-			at: [r[0] + Math.cos(l) * 46, r[1] + Math.sin(l) * 24],
-			left: Math.sin(l) > 0,
+			at: [n[0] + Math.cos(c) * 46, n[1] + Math.sin(c) * 24],
+			left: Math.sin(c) > 0,
 			moves: !0,
 			high: 48,
 			there: 1
-		}), c;
+		}), s;
 	}
-}, G = 8, te = (e, t, n) => (r, i) => e.held_by.includes(t.at(r, G, i[0], i[1], n(i)).kind);
-function ne(e, t, n, r) {
-	let { circles_per_day: i, storm_days: a } = t, o = [];
-	for (let t = 0; t * i < e.length; t++) e.slice(t * i, (t + 1) * i).some((e) => r(n + t + o.length, e)) && o.push(...Array(a).fill(t));
-	return o;
-}
-function re(e, t, n) {
-	let r = t.winga_mail, i = new Map(e.places.map((e) => [e.id, e])), a = new Map([
-		...e.places,
-		...e.unnamed,
-		...e.circles
-	].map((e) => [e.id, [e.x, e.y]]));
-	for (let e of r.rest_stops) e.x !== void 0 && e.y !== void 0 && a.set(e.id, [e.x, e.y]);
-	let o = (e, t) => [String(e), String(t)].sort().join(" "), s = /* @__PURE__ */ new Map(), c = /* @__PURE__ */ new Map(), l = /* @__PURE__ */ new Set(), u = new Set(e.circles.map((e) => e.id)), d = (e, t, n) => {
-		for (let [r, i] of [[t, n], [n, t]]) e.set(r, (e.get(r) ?? /* @__PURE__ */ new Set()).add(i));
-	}, f = new Set(e.lanes.flatMap((e) => e.to ? [`${e.from}~${e.to}`] : []));
-	for (let e of n) {
-		if (e.on !== "air" && !e.roads.every((e) => f.has(e)) && d(s, e.a, e.b), !e.who.includes("winga")) continue;
-		let t = (e.points ?? []).map((e) => {
-			let t = `${e[0]},${e[1]}`;
-			return a.set(t, e), u.add(t), t;
-		}), n = [
-			e.a,
-			...t,
-			e.b
-		];
-		for (let t = 1; t < n.length; t++) d(c, n[t - 1], n[t]), e.on === "air" && l.add(o(n[t - 1], n[t]));
-	}
-	let p = r.outposts;
-	for (let [e, t] of Object.entries(p)) d(c, e, t);
-	let m = (e, t) => {
-		let [n, r] = [a.get(e), a.get(t)];
-		return n && r ? Math.hypot(n[0] - r[0], n[1] - r[1]) : 0;
-	}, h = e.circles.filter((e) => s.has(e.id));
-	for (let t of e.places) {
-		if (s.has(t.id) || t.off_map || t.in || !["city", "village"].includes(t.kind)) continue;
-		let e = h[0], n = 1e400;
-		for (let r of h) {
-			let i = m(r.id, t.id);
-			(i < n || i === n && r.id < e.id) && (e = r, n = i);
-		}
-		e && d(s, t.id, e.id);
-	}
-	let g = /* @__PURE__ */ new Map([[s, /* @__PURE__ */ new Map()], [c, /* @__PURE__ */ new Map()]]), _ = (e, t) => {
-		let n = g.get(t), r = n.get(e);
-		if (r) return r;
-		let i = /* @__PURE__ */ new Map([[e, {
-			circles: 0,
-			far: 0,
-			before: null
-		}]]), a = /* @__PURE__ */ new Set([e]), o = (e, t) => e.circles < t.circles || e.circles === t.circles && e.far < t.far;
-		for (; a.size;) {
-			let e;
-			for (let t of a) (e === void 0 || o(i.get(t), i.get(e))) && (e = t);
-			a.delete(e);
-			let n = i.get(e);
-			for (let r of t.get(e) ?? []) {
-				let t = {
-					circles: n.circles + +!!u.has(r),
-					far: n.far + m(e, r),
-					before: e
-				}, s = i.get(r);
-				(!s || o(t, s)) && (i.set(r, t), a.add(r));
-			}
-		}
-		return n.set(e, i), i;
-	}, v = (e) => i.get(e)?.in ?? e, y = (e, t) => _(v(e), c).get(v(t))?.circles, b = (e, t) => {
-		let n = _(v(e), c), r = [];
-		if (n.has(v(t))) for (let e = v(t); e !== null; e = n.get(e)?.before ?? null) r.unshift(e);
-		return r;
-	}, x = (e, t) => b(e, t).flatMap((e) => u.has(e) ? [a.get(e)] : []), S = (e) => e.x === void 0 || e.y === void 0 ? a.get(e.kind === "winga-rest" ? e.by[0] : e.id) : [e.x, e.y], C = (e, t) => {
-		let n = /* @__PURE__ */ new Map(), i = (t, n) => {
-			let [[r, i], [o, s]] = [S(t), a.get(e[n])];
-			return (t.kind === "tower" ? 0 : 1e4) + Math.hypot(r - o, i - s);
-		};
-		for (let o of r.rest_stops) {
-			if (!S(o) || t && !t.includes(o.kind)) continue;
-			let r = -1;
-			e.forEach((e, t) => {
-				o.by.includes(e) && a.has(e) && (r < 0 || i(o, t) < i(o, r)) && (r = t);
-			});
-			let s = n.get(r);
-			r >= 0 && (!s || i(o, r) < i(s, r)) && n.set(r, o);
-		}
-		return n;
-	}, w = (e, t) => {
-		let n = b(e, t).filter((e) => !(e in p)), r = C(n);
-		return n.map((e, t) => {
-			let i = t && t < n.length - 1 ? r.get(t) : void 0;
-			return {
-				stop: e,
-				at: i ? S(i) : a.get(e)
-			};
-		});
-	}, T = (e, t) => w(e, t).map((e) => e.at), E = [.../* @__PURE__ */ new Set(["forway", ...e.places.flatMap((e) => e.id.endsWith("-embassy") && e.in ? [e.in] : [])])].sort(), D = [...E, ...Object.keys(p)].sort(), O = (e) => {
-		let t = v(e);
-		if (D.includes(t) || !i.has(t)) return D.find((e) => e === t);
-		let n = _(t, s);
-		return E.filter((e) => n.has(e)).sort((e, r) => n.get(e).circles - n.get(r).circles || m(t, e) - m(t, r))[0];
-	}, k = (e) => Math.max(r.min_days, Math.ceil(e / r.circles_per_day)), A = (e, t) => {
-		if (![e, t].every((e) => D.includes(v(e)))) return;
-		if (v(e) === v(t)) return r.same_town_days;
-		let n = y(e, t);
-		return n === void 0 ? void 0 : k(n);
-	}, j = (r.own_lines ?? []).flatMap((e) => {
-		let t = y(e.from, e.to);
-		return t === void 0 ? [] : [{
-			...e,
-			circles: t,
-			days: k(t)
-		}];
-	});
-	return {
-		towns: [...s.keys()].filter((e) => typeof e == "string" && i.has(e)).sort(),
-		embassies: E,
-		posts: D,
-		nearest: O,
-		circles: y,
-		way: b,
-		flies: (e) => c.has(e),
-		line: T,
-		net: () => {
-			let e = /* @__PURE__ */ new Map(), t = D.flatMap((e, t) => D.slice(t + 1).map((t) => [e, t]));
-			for (let [n, r] of [...t, ...j.map((e) => [e.from, e.to])]) w(n, r).forEach((t, n, r) => {
-				if (!n) return;
-				let i = r[n - 1];
-				e.set(o(i.at, t.at), {
-					from: i.at,
-					to: t.at,
-					air: l.has(o(i.stop, t.stop))
-				});
-			});
-			return [...e.values()];
-		},
-		own: j,
-		stops: x,
-		held: (e, t, n, i) => ne(x(e, t), r, n, i),
-		resting: C,
-		rests: [...r.rest_stops.map(S), ...D.flatMap((e) => a.has(e) ? [a.get(e)] : [])].filter(Boolean),
-		spot: S,
-		days: A,
-		answer: (e, t) => {
-			let n = A(e, t);
-			return n === void 0 ? n : 2 * n || r.same_town_answer_days;
-		}
-	};
-}
+}, 
+// src/atlas/winga.ts
+W = 8, 
 // src/scripts/atlas/life.ts
-var K = {
+G = {
 	flinga: "flingas",
 	winga: "wingas",
 	trader: "traders"
-}, q = "people", ie = .8, J = 1.7, Y = 5.5, X = .75, [Z, ae] = [.22, .45], Q = (e, t = 0, n = 1) => Math.min(n, Math.max(t, e)), $ = (e, [t, n], r, i) => {
-	let a = r * Q(24 * Math.sqrt(45 / e.length), 8, 24);
+}, K = "people", ee = .8, q = 1.7, J = 5.5, Y = .75, [X, te] = [.22, .45], Z = (e, t = 0, n = 1) => Math.min(n, Math.max(t, e)), Q = (e, [t, n], r, i) => {
+	let a = r * Z(24 * Math.sqrt(45 / e.length), 8, 24);
 	return e.flatMap(([e, o]) => {
 		let s = [t + e * r, n + o * r];
 		return s[0] > -a && s[1] > -a && s[0] < i.clientWidth + a && s[1] < i.clientHeight + a ? [{
@@ -931,7 +767,7 @@ var K = {
 			reach: a
 		}] : [];
 	});
-}, oe = class {
+}, e = class {
 	day;
 	playing;
 	app;
@@ -1044,18 +880,185 @@ var K = {
 			let { atlas: t } = e, n = t.all("zones"), r = /* @__PURE__ */ new Map(), a = (e) => {
 				let n = t.get(o("places", e));
 				return n && Number.isFinite(n.x) && Number.isFinite(n.y) ? [Number(n.x), Number(n.y)] : null;
-			}, s = t.all("places").map(([, e]) => e), c = t.all("circles").map(([, e]) => e), l = e.travel.winga_mail, u = l && this.paths.length ? re({
+			}, s = t.all("places").map(([, e]) => e), c = t.all("circles").map(([, e]) => e), l = e.travel.winga_mail, u = l && this.paths.length ? function(e, t, n) {
+				let r = t.winga_mail, i = new Map(e.places.map((e) => [e.id, e])), a = new Map([
+					...e.places,
+					...e.unnamed,
+					...e.circles
+				].map((e) => [e.id, [e.x, e.y]]));
+				for (let e of r.rest_stops) e.x !== void 0 && e.y !== void 0 && a.set(e.id, [e.x, e.y]);
+				let o = (e, t) => [String(e), String(t)].sort().join(" "), s = /* @__PURE__ */ new Map(), c = /* @__PURE__ */ new Map(), l = /* @__PURE__ */ new Set(), u = new Set(e.circles.map((e) => e.id)), d = (e, t, n) => {
+					for (let [r, i] of [[t, n], [n, t]]) e.set(r, (e.get(r) ?? /* @__PURE__ */ new Set()).add(i));
+				}, f = new Set(e.lanes.flatMap((e) => e.to ? [`${e.from}~${e.to}`] : []));
+				for (let e of n) {
+					if (e.on !== "air" && !e.roads.every((e) => f.has(e)) && d(s, e.a, e.b), !e.who.includes("winga")) continue;
+					let t = (e.points ?? []).map((e) => {
+						let t = `${e[0]},${e[1]}`;
+						return a.set(t, e), u.add(t), t;
+					}), n = [
+						e.a,
+						...t,
+						e.b
+					];
+					for (let t = 1; t < n.length; t++) d(c, n[t - 1], n[t]), e.on === "air" && l.add(o(n[t - 1], n[t]));
+				}
+				let p = r.outposts;
+				for (let [e, t] of Object.entries(p)) d(c, e, t);
+				let m = (e, t) => {
+					let [n, r] = [a.get(e), a.get(t)];
+					return n && r ? Math.hypot(n[0] - r[0], n[1] - r[1]) : 0;
+				}, h = e.circles.filter((e) => s.has(e.id));
+				for (let t of e.places) {
+					if (s.has(t.id) || t.off_map || t.in || !["city", "village"].includes(t.kind)) continue;
+					let e = h[0], n = 1e400;
+					for (let r of h) {
+						let i = m(r.id, t.id);
+						(i < n || i === n && r.id < e.id) && (e = r, n = i);
+					}
+					e && d(s, t.id, e.id);
+				}
+				let g = /* @__PURE__ */ new Map([[s, /* @__PURE__ */ new Map()], [c, /* @__PURE__ */ new Map()]]), _ = (e, t) => {
+					let n = g.get(t), r = n.get(e);
+					if (r) return r;
+					let i = /* @__PURE__ */ new Map([[e, {
+						circles: 0,
+						far: 0,
+						before: null
+					}]]), a = /* @__PURE__ */ new Set([e]), o = (e, t) => e.circles < t.circles || e.circles === t.circles && e.far < t.far;
+					for (; a.size;) {
+						let e;
+						for (let t of a) (e === void 0 || o(i.get(t), i.get(e))) && (e = t);
+						a.delete(e);
+						let n = i.get(e);
+						for (let r of t.get(e) ?? []) {
+							let t = {
+								circles: n.circles + +!!u.has(r),
+								far: n.far + m(e, r),
+								before: e
+							}, s = i.get(r);
+							(!s || o(t, s)) && (i.set(r, t), a.add(r));
+						}
+					}
+					return n.set(e, i), i;
+				}, v = (e) => i.get(e)?.in ?? e, y = (e, t) => _(v(e), c).get(v(t))?.circles, b = (e, t) => {
+					let n = _(v(e), c), r = [];
+					if (n.has(v(t))) for (let e = v(t); e !== null; e = n.get(e)?.before ?? null) r.unshift(e);
+					return r;
+				}, x = (e, t) => b(e, t).flatMap((e) => u.has(e) ? [a.get(e)] : []), S = (e) => e.x === void 0 || e.y === void 0 ? a.get(e.kind === "winga-rest" ? e.by[0] : e.id) : [e.x, e.y], C = (e, t) => {
+					let n = /* @__PURE__ */ new Map(), i = (t, n) => {
+						let [[r, i], [o, s]] = [S(t), a.get(e[n])];
+						return (t.kind === "tower" ? 0 : 1e4) + Math.hypot(r - o, i - s);
+					};
+					for (let o of r.rest_stops) {
+						if (!S(o) || t && !t.includes(o.kind)) continue;
+						let r = -1;
+						e.forEach((e, t) => {
+							o.by.includes(e) && a.has(e) && (r < 0 || i(o, t) < i(o, r)) && (r = t);
+						});
+						let s = n.get(r);
+						r >= 0 && (!s || i(o, r) < i(s, r)) && n.set(r, o);
+					}
+					return n;
+				}, w = (e, t) => {
+					let n = b(e, t).filter((e) => !(e in p)), r = C(n);
+					return n.map((e, t) => {
+						let i = t && t < n.length - 1 ? r.get(t) : void 0;
+						return {
+							stop: e,
+							at: i ? S(i) : a.get(e)
+						};
+					});
+				}, T = (e, t) => w(e, t).map((e) => e.at), E = [.../* @__PURE__ */ new Set(["forway", ...e.places.flatMap((e) => e.id.endsWith("-embassy") && e.in ? [e.in] : [])])].sort(), D = [...E, ...Object.keys(p)].sort(), O = (e) => {
+					let t = v(e);
+					if (D.includes(t) || !i.has(t)) return D.find((e) => e === t);
+					let n = _(t, s);
+					return E.filter((e) => n.has(e)).sort((e, r) => n.get(e).circles - n.get(r).circles || m(t, e) - m(t, r))[0];
+				}, k = (e) => Math.max(r.min_days, Math.ceil(e / r.circles_per_day)), A = (e, t) => {
+					if (![e, t].every((e) => D.includes(v(e)))) return;
+					if (v(e) === v(t)) return r.same_town_days;
+					let n = y(e, t);
+					return n === void 0 ? void 0 : k(n);
+				}, j = (r.own_lines ?? []).flatMap((e) => {
+					let t = y(e.from, e.to);
+					return t === void 0 ? [] : [{
+						...e,
+						circles: t,
+						days: k(t)
+					}];
+				});
+				return {
+					towns: [...s.keys()].filter((e) => typeof e == "string" && i.has(e)).sort(),
+					embassies: E,
+					posts: D,
+					nearest: O,
+					circles: y,
+					way: b,
+					flies: (e) => c.has(e),
+					line: T,
+					net: () => {
+						let e = /* @__PURE__ */ new Map(), t = D.flatMap((e, t) => D.slice(t + 1).map((t) => [e, t]));
+						for (let [n, r] of [...t, ...j.map((e) => [e.from, e.to])]) w(n, r).forEach((t, n, r) => {
+							if (!n) return;
+							let i = r[n - 1];
+							e.set(o(i.at, t.at), {
+								from: i.at,
+								to: t.at,
+								air: l.has(o(i.stop, t.stop))
+							});
+						});
+						return [...e.values()];
+					},
+					own: j,
+					stops: x,
+					held: (e, t, n, i) => function(e, t, n, r) {
+						let { circles_per_day: i, storm_days: a } = t, o = [];
+						for (let t = 0; t * i < e.length; t++) e.slice(t * i, (t + 1) * i).some((e) => r(n + t + o.length, e)) && o.push(...Array(a).fill(t));
+						return o;
+					}(x(e, t), r, n, i),
+					resting: C,
+					rests: [...r.rest_stops.map(S), ...D.flatMap((e) => a.has(e) ? [a.get(e)] : [])].filter(Boolean),
+					spot: S,
+					days: A,
+					answer: (e, t) => {
+						let n = A(e, t);
+						return n === void 0 ? n : 2 * n || r.same_town_answer_days;
+					}
+				};
+			}({
 				places: s,
 				circles: c,
 				unnamed: t.all("unnamed").map(([, e]) => e),
 				lanes: e.world.lanes
-			}, { winga_mail: l }, this.paths) : null, f = l && te(l, w, C(e));
-			this.life = new L({
+			}, { winga_mail: l }, this.paths) : null, f = l && ((e, t, n) => (r, i) => e.held_by.includes(t.at(r, W, i[0], i[1], n(i)).kind))(l, w, C(e));
+			this.life = new I({
 				spot: a,
 				sun: (e, t) => this.sun.risesAndSets(e, t),
 				wayIn: (e, n) => y(t, e, n),
-				boats: E(t, this.paths),
-				onLand: D(this.paths),
+				boats: (
+				// src/atlas/boats.ts
+				function(e, t) {
+					let n = new Map(t.flatMap((e) => e.line ? [[e.id, e]] : [])), r = (t) => {
+						let n = o(typeof t == "number" ? "circles" : "places", t), [r, i] = [e.get(n), e.base.get(n)];
+						return r?.x === i?.x && r?.y === i?.y;
+					};
+					return (e, t) => {
+						let i = n.get(`${e}~${t}`), a = i ? void 0 : n.get(`${t}~${e}`);
+						if (!(i ?? a) || !r(e) || !r(t)) return null;
+						if (i) return {
+							line: i.line,
+							dry: i.dry ?? []
+						};
+						let { line: o, dry: s = [] } = a;
+						return {
+							line: o.slice().reverse(),
+							dry: s.map((e) => o.length - e).reverse()
+						};
+					};
+				})(t, this.paths),
+				onLand: function(e) {
+					let t = new Set(e.flatMap((e) => e.on === "land" ? [e.id] : []));
+					return (e, n) => t.has(`${e}~${n}`);
+				}(this.paths),
 				circles: c,
 				roads: [...e.world.routes, ...e.world.lanes],
 				size: e.world.size,
@@ -1079,7 +1082,7 @@ var K = {
 		this.look();
 	}
 	look() {
-		let { hidden: e, side: t } = this.app, n = !(t && T(this.app).inside) && ([...Object.values(K), q].some((t) => !e.has(t)) || this.painters.size > 0);
+		let { hidden: e, side: t } = this.app, n = !(t && T(this.app).inside) && ([...Object.values(G), K].some((t) => !e.has(t)) || this.painters.size > 0);
 		this.canvas.hidden = !n, this.index ? !n || document.hidden || this.away ? (cancelAnimationFrame(this.frame), this.frame = 0, this.last = 0) : this.frame ||= requestAnimationFrame((e) => this.run(e)) : n && this.open();
 	}
 	run(e) {
@@ -1094,11 +1097,11 @@ var K = {
 			for (let r of this.painters) r.place === t && (n.save(), r.paint(n, e, this.day, s), n.restore());
 		};
 		c("under");
-		let l = this.lying().filter(({ size: t }) => t[0] * e.k / 640 >= X);
-		if (!r.hidden.has(q)) for (let t of l) this.town(t, e, s);
+		let l = this.lying().filter(({ size: t }) => t[0] * e.k / 640 >= Y);
+		if (!r.hidden.has(K)) for (let t of l) this.town(t, e, s);
 		if (r.view === "world") {
-			let t = new Set(Object.keys(K).filter((e) => !r.hidden.has(K[e])));
-			for (let n of this.life?.at(this.day, t) ?? []) this.mover(n, e, s, r.hidden.has(q) ? [] : l);
+			let t = new Set(Object.keys(G).filter((e) => !r.hidden.has(G[e])));
+			for (let n of this.life?.at(this.day, t) ?? []) this.mover(n, e, s, r.hidden.has(K) ? [] : l);
 		}
 		c("over"), c("last"), n.globalAlpha = 1;
 		let u = m(this.day), d = this.box.querySelector("summary");
@@ -1118,9 +1121,9 @@ var K = {
 		let { pen: i, canvas: a } = this, [o, s] = n(e.at), { k: c } = t;
 		if (o < -90 || s < -180 || o > a.clientWidth + 90 || s > a.clientHeight + 180) return;
 		let l = e.there;
-		if (e.kind !== "flinga") for (let { at: t, size: n } of r) l *= Q((Math.max(Math.abs(e.at[0] - t[0]) / n[0], Math.abs(e.at[1] - t[1]) / n[1]) * 2 - .75) * 4);
+		if (e.kind !== "flinga") for (let { at: t, size: n } of r) l *= Z((Math.max(Math.abs(e.at[0] - t[0]) / n[0], Math.abs(e.at[1] - t[1]) / n[1]) * 2 - .75) * 4);
 		if (l <= .02) return;
-		let u = this.close ? 1 : Q((c - ie) / .19999999999999996), d = e.kind === "flinga";
+		let u = this.close ? 1 : Z((c - ee) / .19999999999999996), d = e.kind === "flinga";
 		if (u < 1) {
 			let e = (d ? 3.2 : 2) * (c < .35 ? .85 : 1);
 			i.globalAlpha = l * (1 - u), i.fillStyle = "rgba(255, 255, 255, .6)", i.beginPath(), i.arc(o, s, e + 1, 0, 7), i.fill(), i.fillStyle = "#0a0a0f", i.beginPath(), i.arc(o, s, e, 0, 7), i.fill();
@@ -1128,10 +1131,10 @@ var K = {
 		let f = 14, p = e.kind === "trader" && e.rests && !e.boat && !e.roof;
 		if (p && this.fires.push({
 			at: [o, s],
-			reach: 7 + 9 * u * (c >= Y ? 3 : c >= J ? 2 : 1),
+			reach: 7 + 9 * u * (c >= J ? 3 : c >= q ? 2 : 1),
 			fire: !0
 		}), u > 0) {
-			let t = c >= J, n = c >= Y ? 2 : 1, r = e.kind === "trader" ? e.boat ? "boat" : "wagon" : e.kind, a = this.index.types.pixel[t ? r : `${r}-small`], m = e.to[0] < 0, h = this.seconds + (e.id.length * 7 + e.id.charCodeAt(e.id.length - 1)) * .37, g = e.rests ? 0 : Math.floor(h * (d ? 7 : e.kind === "winga" ? 11 : 6)), _ = e.kind === "trader" ? 0 : a.h * n * (d ? .95 : .7) * Math.max(.55, e.up);
+			let t = c >= q, n = c >= J ? 2 : 1, r = e.kind === "trader" ? e.boat ? "boat" : "wagon" : e.kind, a = this.index.types.pixel[t ? r : `${r}-small`], m = e.to[0] < 0, h = this.seconds + (e.id.length * 7 + e.id.charCodeAt(e.id.length - 1)) * .37, g = e.rests ? 0 : Math.floor(h * (d ? 7 : e.kind === "winga" ? 11 : 6)), _ = e.kind === "trader" ? 0 : a.h * n * (d ? .95 : .7) * Math.max(.55, e.up);
 			this.shadow([o, s], a.w * n * (e.kind === "trader" ? .42 : .24), l * u), i.globalAlpha = l * u, this.sprite(t ? r : `${r}-small`, g, [o, s - _], n, m, e.kind === "trader"), p && this.fire([o + (m ? -1 : 1) * (a.w * n / 2 + 3 * n), s], n * (t ? 1.6 : 1)), f = Math.max(f, a.w * n / 2), this.drawn.push({
 				at: [o, s - _ - (e.kind === "trader" ? a.h * n / 2 : 0)],
 				r: f,
@@ -1152,8 +1155,8 @@ var K = {
 	lamps(e) {
 		let n = [...this.fires];
 		for (let { id: r, at: i, size: a } of this.lying()) {
-			let o = a[0] * e.k / 640, s = (i[0] - a[0] / 2 - e.x0) * e.k, c = (i[1] - a[1] / 2 - e.y0) * e.k, l = Math.min(1, Math.max(0, (o - Z) / (ae - Z))), u = l > 0 ? this.groundOf(r)?.lamps : void 0, d = t.lamps.torches.includes(r);
-			for (let e of $(u ?? [], [s, c], o, this.canvas)) n.push({
+			let o = a[0] * e.k / 640, s = (i[0] - a[0] / 2 - e.x0) * e.k, c = (i[1] - a[1] / 2 - e.y0) * e.k, l = Math.min(1, Math.max(0, (o - X) / (te - X))), u = l > 0 ? this.groundOf(r)?.lamps : void 0, d = t.lamps.torches.includes(r);
+			for (let e of Q(u ?? [], [s, c], o, this.canvas)) n.push({
 				...e,
 				strength: l,
 				fire: d
@@ -1181,7 +1184,7 @@ var K = {
 		}), null);
 	}
 	settle(e, t) {
-		let { year: n } = _(this.day), r = new W(e, t, (this.app.atlas.get(o(`layout:${e}/head`, e))?.people ?? []).reduce((e, t) => e && Math.abs((e.year ?? n) - n) <= Math.abs((t.year ?? n) - n) ? e : t, null)?.count ?? 0);
+		let { year: n } = _(this.day), r = new U(e, t, (this.app.atlas.get(o(`layout:${e}/head`, e))?.people ?? []).reduce((e, t) => e && Math.abs((e.year ?? n) - n) <= Math.abs((t.year ?? n) - n) ? e : t, null)?.count ?? 0);
 		return this.towns.set(e, {
 			ground: t,
 			town: r
@@ -1190,7 +1193,7 @@ var K = {
 	town({ id: e, at: t, size: n }, r, i) {
 		let a = n[0] * r.k, s = n[1] * r.k, [c, l] = i([t[0] - n[0] / 2, t[1] - n[1] / 2]), { clientWidth: u, clientHeight: f } = this.canvas;
 		if (c > u || l > f || c + a < 0 || l + s < 0) return;
-		let p = a / 640, m = Q((p - X) / .2), h = d(this.app.atlas, o(`layout:${e}/head`, e));
+		let p = a / 640, m = Z((p - Y) / .2), h = d(this.app.atlas, o(`layout:${e}/head`, e));
 		for (let n of this.townOf(e)?.at(this.seconds, this.hour(t, e)) ?? []) this.stroller(n, [c + n.at[0] * p, l + n.at[1] * p], p, m, h);
 	}
 	hour(e, t) {
@@ -1231,4 +1234,4 @@ var K = {
 		return n && this.app.say(n.says()), !!n;
 	}
 };
-export { oe as LifeLayer, $ as lampsAt };
+export { e as LifeLayer, Q as lampsAt };

@@ -51,7 +51,9 @@ var e = {
 		basis: "proposed",
 		note: "How dark the night is over the map without a moon and under a full one, and the red of a sunrise. Deovandski asked for a much darker one than the first (2026-12-26: \"The dark shade for night still feels too day. Forests needs to be darker so the light on the city feels more realistic\"); the numbers themselves are proposed. The night has the moon's own colour, as the World Lore says of the night sky and Deovandski asked for (2026-12-26): 'night' and 'moonlight' are only how much of that colour is left, without a moon and under a full one."
 	}
-}, t = e.lamps.colour.slice(1), n = "fee761", r = (e) => parseInt(e, 16);
+}, 
+// src/atlas/pixel/canvas.ts
+t = e.lamps.colour.slice(1), n = "fee761", r = (e) => parseInt(e, 16);
 function i(e) {
 	let t = 0x811c9dc5;
 	for (let n of e) t = Math.imul(t ^ n.charCodeAt(0), 16777619);

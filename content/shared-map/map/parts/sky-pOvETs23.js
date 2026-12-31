@@ -1,32 +1,30 @@
-import { a as e, c as t, n, o as r, r as i, s as a, t as o } from "./place-weather-CW3hijQ_.js";
-import { d as s } from "./words-BPOQKKI2.js";
-import { t as c } from "./scene-DiO_Ilxi.js";
+import { a as e, c as t, n, o as r, r as i, s as a, t as o } from "./place-weather-BtlztRcQ.js";
+import { d as s } from "./words-B11-yT0j.js";
+import { t as c } from "./scene-DBgjbaLm.js";
 // src/scripts/atlas/sky.ts
-var l = 3, u = (e, t = 0, n = 1) => Math.min(n, Math.max(t, e));
-function d() {
-	let e = document.createElement("canvas");
-	e.width = 128, e.height = 128;
-	let t = e.getContext("2d"), n = t.createImageData(128, 128), r = (e, t, n) => {
-		let r = Math.imul(e % n + 1, 374761393) ^ Math.imul(t % n + 1, 668265263) ^ Math.imul(n, 0x7fffffff);
-		return r = Math.imul(r ^ r >>> 15, 0x85ebca77), (((r = Math.imul(r ^ r >>> 13, 0xc2b2ae3d)) ^ r >>> 16) >>> 0) / 4294967296;
-	}, i = (e) => e * e * (3 - 2 * e), a = (e, t, n) => {
-		let a = e / 128 * n, o = t / 128 * n, s = Math.floor(a), c = Math.floor(o), l = i(a - s), u = i(o - c);
-		return (r(s, c, n) * (1 - l) + r(s + 1, c, n) * l) * (1 - u) + (r(s, c + 1, n) * (1 - l) + r(s + 1, c + 1, n) * l) * u;
-	};
-	for (let e = 0; e < 128; e++) for (let t = 0; t < 128; t++) {
-		let r = .5 * a(t, e, 5) + .3 * a(t, e, 11) + .2 * a(t, e, 23);
-		n.data[(e * 128 + t) * 4 + 3] = 255 * .92 * i(u((r - .3) / .4));
-	}
-	return t.putImageData(n, 0, 0), e;
-}
-var f = class {
+var l = 3, u = (e, t = 0, n = 1) => Math.min(n, Math.max(t, e)), d = class {
 	place = "over";
 	app;
 	sky;
 	moments = null;
 	pictures = /* @__PURE__ */ new Map();
 	clouds = document.createElement("canvas");
-	tile = d();
+	tile = function() {
+		let e = document.createElement("canvas");
+		e.width = 128, e.height = 128;
+		let t = e.getContext("2d"), n = t.createImageData(128, 128), r = (e, t, n) => {
+			let r = Math.imul(e % n + 1, 374761393) ^ Math.imul(t % n + 1, 668265263) ^ Math.imul(n, 0x7fffffff);
+			return r = Math.imul(r ^ r >>> 15, 0x85ebca77), (((r = Math.imul(r ^ r >>> 13, 0xc2b2ae3d)) ^ r >>> 16) >>> 0) / 4294967296;
+		}, i = (e) => e * e * (3 - 2 * e), a = (e, t, n) => {
+			let a = e / 128 * n, o = t / 128 * n, s = Math.floor(a), c = Math.floor(o), l = i(a - s), u = i(o - c);
+			return (r(s, c, n) * (1 - l) + r(s + 1, c, n) * l) * (1 - u) + (r(s, c + 1, n) * (1 - l) + r(s + 1, c + 1, n) * l) * u;
+		};
+		for (let e = 0; e < 128; e++) for (let t = 0; t < 128; t++) {
+			let r = .5 * a(t, e, 5) + .3 * a(t, e, 11) + .2 * a(t, e, 23);
+			n.data[(e * 128 + t) * 4 + 3] = 255 * .92 * i(u((r - .3) / .4));
+		}
+		return t.putImageData(n, 0, 0), e;
+	}();
 	line;
 	day = NaN;
 	time = 0;
@@ -174,4 +172,4 @@ var f = class {
 		l.addColorStop(0, `rgba(255, 255, 255, ${.5 * o.left})`), l.addColorStop(1, "rgba(255, 255, 255, 0)"), e.globalAlpha = 1, e.fillStyle = l, e.fillRect(0, 0, t, n);
 	}
 };
-export { f as Weathers };
+export { d as Weathers };

@@ -1,26 +1,9 @@
 import { n as e, t } from "./loading-u0N_SVot.js";
-import { E as n, _ as r, v as i, y as a } from "./words-BPOQKKI2.js";
-import { a as o, i as s, n as c, o as l, r as u, t as d } from "./zoom-B6HU5bbU.js";
-import { r as f } from "./canvas-Vuiac7X3.js";
-import { i as p, r as m } from "./seasons-DX_ghsuu.js";
-// src/scripts/atlas/town-year.ts
-function h(e, t) {
-	let n = (n) => `${i(e, n)}${t ? "-small" : ""}.webp`;
-	return {
-		id: n("summer"),
-		href: n,
-		get: async (e) => {
-			if (t && e === "turn") return;
-			let r = new Image();
-			r.src = n(e), await r.decode();
-			let i = document.createElement("canvas");
-			[i.width, i.height] = [r.naturalWidth, r.naturalHeight];
-			let a = i.getContext("2d", { willReadFrequently: !0 });
-			return a.drawImage(r, 0, 0), a.getImageData(0, 0, i.width, i.height);
-		}
-	};
-}
-function g(e, { w: t, h: n, layers: r, things: i }, a = () => 1) {
+import { E as n, _ as r, v as i, y as a } from "./words-B11-yT0j.js";
+import { a as o, i as s, n as c, o as l, r as u, t as d } from "./zoom-B4D1ml4Z.js";
+import { r as f } from "./canvas-9Pxi7wnr.js";
+import { i as p, r as m } from "./seasons-ClKswL9D.js";
+function h(e, { w: t, h: n, layers: r, things: i }, a = () => 1) {
 	let o = (e, r = !1) => {
 		let i = new ImageData(t, n);
 		for (let n = 0; n < e.length; n++) {
@@ -39,7 +22,7 @@ function g(e, { w: t, h: n, layers: r, things: i }, a = () => 1) {
 		get: (e) => Promise.resolve(e === "turn" ? i ? o(p(i), !0) : void 0 : o(r[f.indexOf(e)] ?? r[0]))
 	};
 }
-async function _(e, t) {
+async function g(e, t) {
 	let n = t?.to ?? "summer", r = t?.from ?? "summer";
 	if (e.href && r === n && !t?.cover) {
 		let t = e.href(n), r = new Image();
@@ -64,7 +47,7 @@ async function _(e, t) {
 	let u = URL.createObjectURL(l), d = new Image();
 	return d.src = u, await d.decode(), u;
 }
-var v = class e {
+var _ = class e {
 	made = /* @__PURE__ */ new Map();
 	last = Promise.resolve();
 	inUse;
@@ -76,7 +59,7 @@ var v = class e {
 		let r = e.key(t, n), i = this.made.get(r);
 		if (i) return i;
 		let a = this.last.then(() => {
-			if (this.inUse(r)) return _(t, n);
+			if (this.inUse(r)) return g(t, n);
 			throw Error(`${r}: nobody shows it any more`);
 		});
 		this.last = a.catch(() => this.made.delete(r)), this.made.set(r, a);
@@ -86,14 +69,16 @@ var v = class e {
 		}
 		return a;
 	}
-}, y = 160, b = class {
+}, 
+// src/scripts/atlas/details.ts
+v = 160, y = class {
 	shown = /* @__PURE__ */ new Map();
 	kind = "";
 	order = "";
 	drawn = /* @__PURE__ */ new Map();
 	drawing = 0;
 	wearing = () => null;
-	wardrobe = new v((e) => !!this.group.querySelector(`image[data-is="${CSS.escape(e)}"]`));
+	wardrobe = new _((e) => !!this.group.querySelector(`image[data-is="${CSS.escape(e)}"]`));
 	app;
 	group;
 	seen;
@@ -188,16 +173,16 @@ var v = class e {
 			let { at: [u, d], size: [f, p] } = l.town, m = o(l.village, n), h = m > 0 && u + f / 2 > t.x0 && u - f / 2 < t.x1 && d + p / 2 > t.y0 && d - p / 2 < t.y1;
 			if (l.el.style.display = h ? "" : "none", !h) continue;
 			i.push(l);
-			let g = f * t.k * r > y * 1.25, _ = this.fresh(c, l.edits), v = e.details[e.detail]?.[c], b = l.inside ? s(f, n) : 0;
+			let g = f * t.k * r > v * 1.25, _ = this.fresh(c, l.edits), y = e.details[e.detail]?.[c], b = l.inside ? s(f, n) : 0;
 			l.edits && !_ && (a ??= c);
 			for (let [n, i, a, o] of [[
 				l.image,
-				v?.file,
+				y?.file,
 				_?.year,
 				1 - b * b
 			], [
 				l.inside,
-				v?.inside,
+				y?.inside,
 				_?.inside,
 				b
 			]]) n && (n.style.opacity = String(m * o), n.classList.toggle("is-dots", e.pixel && f * t.k * r >= 640), o && (a ? this.show(n, a, l) : i && this.open(n, i, g, l)));
@@ -212,19 +197,36 @@ var v = class e {
 		for (let [i, a] of this.shown) {
 			let { at: [o, s], size: [c, l], least: u } = a.town, d = Math.max(1, u / (c * t.k)), [f, p] = [c * d / 2, l * d / 2];
 			if (o + f < t.x0 || o - f > t.x1 || s + p < t.y0 || s - p > t.y1) continue;
-			let m = c * d * t.k * n > y * 1.25, h = this.fresh(i, a.edits), g = e.details[e.detail]?.[i]?.file;
+			let m = c * d * t.k * n > v * 1.25, h = this.fresh(i, a.edits), g = e.details[e.detail]?.[i]?.file;
 			h ? this.show(a.image, h.year, a) : (a.edits && (m || !g) && (r ??= i), g && this.open(a.image, g, m, a));
 		}
 		clearTimeout(this.drawing), r && (this.drawing = window.setTimeout(() => this.redraw(r), 600));
 	}
-	open(t, n, r, i) {
-		let a = r || t.dataset.of === n, o = this.app.details[this.app.detail]?.[i.town.id];
-		a && (t.dataset.of = n);
-		let s = h(`${this.app.base}/data/${n}`, !a);
-		o?.year && t === i.image ? this.show(t, s, i) : t.getAttribute("href") !== s.id && (delete t.dataset.is, e("the towns", s.id), t.setAttribute("href", s.id));
+	open(t, n, r, a) {
+		let o = r || t.dataset.of === n, s = this.app.details[this.app.detail]?.[a.town.id];
+		o && (t.dataset.of = n);
+		let c = (
+		// src/scripts/atlas/town-year.ts
+		function(e, t) {
+			let n = (n) => `${i(e, n)}${t ? "-small" : ""}.webp`;
+			return {
+				id: n("summer"),
+				href: n,
+				get: async (e) => {
+					if (t && e === "turn") return;
+					let r = new Image();
+					r.src = n(e), await r.decode();
+					let i = document.createElement("canvas");
+					[i.width, i.height] = [r.naturalWidth, r.naturalHeight];
+					let a = i.getContext("2d", { willReadFrequently: !0 });
+					return a.drawImage(r, 0, 0), a.getImageData(0, 0, i.width, i.height);
+				}
+			};
+		})(`${this.app.base}/data/${n}`, !o);
+		s?.year && t === a.image ? this.show(t, c, a) : t.getAttribute("href") !== c.id && (delete t.dataset.is, e("the towns", c.id), t.setAttribute("href", c.id));
 	}
 	show(e, n, r) {
-		let i = e === r.inside ? null : this.wearing(r.town.spot), a = v.key(n, i);
+		let i = e === r.inside ? null : this.wearing(r.town.spot), a = _.key(n, i);
 		if (e.dataset.is === a) return;
 		e.dataset.is = a;
 		let o = this.wardrobe.get(n, i);
@@ -261,7 +263,7 @@ var v = class e {
 	async redraw(e) {
 		let t = this.shown.get(e), n = t?.edits;
 		if (!t || !n) return;
-		let i = this.app.second.sides.find((t) => t.of === e && t.side === "outside"), { drawTown: a } = await import("./pixel-art-BvRk9kiK.js"), { picture: o, from: s, scale: c } = await a(this.app, e, i), l = (t, { picture: i }) => g(`${e} ${t} ${n}`, i, (e, t) => r(e, t, i.w, i.h)), u = i ? this.app.details.pixel?.[e] : {
+		let i = this.app.second.sides.find((t) => t.of === e && t.side === "outside"), { drawTown: a } = await import("./pixel-art-BvRk9kiK.js"), { picture: o, from: s, scale: c } = await a(this.app, e, i), l = (t, { picture: i }) => h(`${e} ${t} ${n}`, i, (e, t) => r(e, t, i.w, i.h)), u = i ? this.app.details.pixel?.[e] : {
 			from: s,
 			scale: c,
 			size: [o.w, o.h]
@@ -276,4 +278,4 @@ var v = class e {
 		}), this.draw());
 	}
 };
-export { b as DetailLayer };
+export { y as DetailLayer };

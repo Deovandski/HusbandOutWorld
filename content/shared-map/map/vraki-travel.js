@@ -1,4 +1,4 @@
-import { D as e, a as t, i as n, l as r, m as i, n as a, o, r as s, s as c, z as l } from "./parts/words-BPOQKKI2.js";
+import { D as e, a as t, i as n, l as r, m as i, n as a, o, r as s, s as c, z as l } from "./parts/words-B11-yT0j.js";
 // src/atlas/trip.ts
 var u = "p", d = "c", f = "e", p = (e, t) => `${e}:${t}`, m = (e) => e.slice(2).split("@")[0], h = (e) => e[0] === d, g = "no shared boat", _ = class {
 	map;
@@ -107,59 +107,59 @@ var u = "p", d = "c", f = "e", p = (e, t) => `${e}:${t}`, m = (e) => e.slice(2).
 		if (!o.length || !s.length) return null;
 		let c = /* @__PURE__ */ new Map();
 		for (let e of s) c.set(e.node, Math.min(c.get(e.node) ?? 1e400, e.km));
-		let l = 1e6, u = /* @__PURE__ */ new Map(), d = /* @__PURE__ */ new Set(), f = [], p = (e, t) => `${e}|${t?.n ?? ""}`, m = (e) => {
-			let t = p(e.node, e.road), n = u.get(t);
-			n && n.cost <= e.cost || (u.set(t, e), f.push(t));
+		let l = /* @__PURE__ */ new Map(), u = /* @__PURE__ */ new Set(), d = [], f = (e, t) => `${e}|${t?.n ?? ""}`, p = (e) => {
+			let t = f(e.node, e.road), n = l.get(t);
+			n && n.cost <= e.cost || (l.set(t, e), d.push(t));
 		};
-		for (let e of o) m({
+		for (let e of o) p({
 			node: e.node,
 			kmStart: e.km,
-			cost: e.km / a * l
+			cost: e.km / a * 1e6
 		});
-		for (; f.length;) {
-			f.sort((e, t) => u.get(e).cost - u.get(t).cost);
-			let e = f.shift();
-			if (d.has(e)) continue;
-			d.add(e);
-			let t = u.get(e);
+		for (; d.length;) {
+			d.sort((e, t) => l.get(e).cost - l.get(t).cost);
+			let e = d.shift();
+			if (u.has(e)) continue;
+			u.add(e);
+			let t = l.get(e);
 			for (let { node: e, road: i } of this.joined.get(t.node) ?? []) {
-				if (d.has(p(e, i)) || n && i.private) continue;
+				if (u.has(f(e, i)) || n && i.private) continue;
 				let a = h(e) && !i.link, o = t.road && t.road !== i && h(t.node) && !i.link && !t.road.link;
-				m({
+				p({
 					node: e,
 					road: i,
 					before: t,
 					kmStart: t.kmStart,
-					cost: t.cost + (a ? l + (i.main ? r.main : r.other) : 0) + (o ? 1e3 : 0)
+					cost: t.cost + (a ? 1e6 + (i.main ? r.main : r.other) : 0) + (o ? 1e3 : 0)
 				});
 			}
 		}
-		let g, _ = 1e400;
-		for (let e of u.values()) {
+		let m, g = 1e400;
+		for (let e of l.values()) {
 			let t = c.get(e.node);
 			if (t === void 0) continue;
-			let n = e.cost + t / a * l;
-			n < _ && ([g, _] = [e, n]);
+			let n = e.cost + t / a * 1e6;
+			n < g && ([m, g] = [e, n]);
 		}
-		let v = !this.reaches(e.place) && !this.reaches(t.place) && !t.place?.off_map ? this.km(e, t) : 1e400;
-		if (v / a * l < _) return {
+		let _ = !this.reaches(e.place) && !this.reaches(t.place) && !t.place?.off_map ? this.km(e, t) : 1e400;
+		if (_ / a * 1e6 < g) return {
 			steps: [],
-			kmStart: v,
+			kmStart: _,
 			kmEnd: 0,
 			direct: !0
 		};
-		if (!g) return null;
-		let y = [], b = g.node, { kmStart: x } = g, S = g;
-		for (; S.before; S = S.before) y.unshift({
-			node: S.node,
-			road: S.road
+		if (!m) return null;
+		let v = [], y = m.node, { kmStart: b } = m, x = m;
+		for (; x.before; x = x.before) v.unshift({
+			node: x.node,
+			road: x.road
 		});
 		return {
-			first: S.node,
-			steps: y,
-			kmStart: x,
-			kmEnd: c.get(b),
-			last: b
+			first: x.node,
+			steps: v,
+			kmStart: b,
+			kmEnd: c.get(y),
+			last: y
 		};
 	}
 	legs(e) {
@@ -179,129 +179,10 @@ var u = "p", d = "c", f = "e", p = (e, t) => `${e}:${t}`, m = (e) => e.slice(2).
 		for (let e of n) e.start = r, r = e.end ?? p(d, e.circles.at(-1).id);
 		return n;
 	}
-};
-function v(e, t, n, r) {
-	return (e.crossings ?? []).flatMap((e) => {
-		let i = ({ from: t, to: n }) => {
-			let r = t === e.place ? n : n === e.place ? t : "";
-			return (e.sides ?? []).findIndex((e) => e.includes(r));
-		};
-		return t.slice(1).flatMap((a, o) => {
-			let s = i(t[o].road), c = i(a.road);
-			if (t[o].end !== p(u, e.place) || s < 0 || c < 0 || s === c) return [];
-			let l = !!e.walk_free && !!n.land_only && !n.fare, d = e.wagon && e.wagon_ways?.includes(n.id) ? e.wagon : 0, f = l ? 0 : e.person, m = e.walk_minutes_to;
-			return {
-				id: e.id,
-				name: e.name,
-				person: f,
-				wagon: d,
-				walk: l,
-				walk_name: l ? e.walk_name ?? "" : "",
-				minutes: l ? Number(m?.[c] ?? 0) : 0,
-				up: l && c < s,
-				pearls: f * r + d,
-				q: e.status === "proposed" ? e.q : e.sides_status === "proposed" ? e.sides_q : void 0
-			};
-		});
-	});
-}
-function y(e, t, n) {
-	let { rules: r } = e, { fares: i, nights: a, eguas: o, food: s, off_road: c, stage: l } = r, u = r.ways.find((e) => e.id === n.way) ?? r.ways[0], d = r.ways.find((e) => e.id === "shared"), f = o.kinds.find((e) => e.id === n.egua) ?? o.kinds[0], p = a.tiers.find((e) => e.id === n.sleep), g = Math.max(1, Math.min(99, Math.floor(Number(n.people)) || 1)), _ = Math.max(1, Number(n.pace) || 1), y = /* @__PURE__ */ new Set(), b = (e) => void (e.status === "proposed" && y.add(e.q)), x = [], S = {
-		sea: 0,
-		lake: 0,
-		swamp: 0
-	}, C = [], w = [
-		0,
-		0,
-		0
-	], T = 0, E = 0, D = 0;
-	b(u);
-	for (let n of t.steps) {
-		if (!h(n.node) || n.road.link) continue;
-		let t = e.circle.get(m(n.node)), r = n.road.main ? i.main : i.other;
-		if (n.road.main && b({
-			status: i.main_roads_status,
-			q: i.main_roads_q
-		}), u.egua && b({
-			status: o.fare_status,
-			q: o.fare_q
-		}), T += r * (u.land_only && t.water ? d.fare : u.egua ? f.fare : u.fare), x.push(t.id), t.danger) {
-			let [e, n, r] = t.danger;
-			w[0] = Math.max(w[0], e), w[1] = Math.max(w[1], n), r && (w[2] = w[2] ? Math.min(w[2], r) : r);
-		}
-		if (t.water) {
-			S[t.water]++;
-			continue;
-		}
-		E++;
-		let s = e.inns.get(t.id);
-		s && (C.push(...s), p && !u.bunk && (D += p.price * (p.id === "pearl" ? 1 : a.road_markup) * g, b(a)));
-	}
-	let O = t.kmStart + t.kmEnd;
-	O > 0 && b(c), n.food && b(s);
-	let k = O > 0 ? Math.ceil(O / c.km_per_day) : 0, A = u.extra_night_every ? Math.floor(E / u.extra_night_every) : 0, j = x.length * l.days_per_circle * _ + A + k, M = x.length * l.nights_per_circle * _ + A + k, N = t.direct ? [] : e.legs(t), P = v(r, N, u, g);
-	for (let e of P) y.add(e.q);
-	let F = {
-		fares: Math.round(T * g),
-		escort: (u.escort ?? 0) * x.length,
-		inns: Math.round(D),
-		upkeep: u.egua ? o.upkeep * M * g : 0,
-		food: n.food ? s.per_day * j * g : 0,
-		crossings: P.reduce((e, t) => e + t.pearls, 0)
-	}, { private_only: I } = r;
-	return t.shorter && u.land_only && b({
-		status: I?.walk_status,
-		q: I?.walk_q
-	}), {
-		path: t,
-		legs: N,
-		way: u,
-		people: g,
-		circles: x,
-		water: S,
-		km: Math.round(O),
-		days: j,
-		nights: M,
-		inns: C,
-		cost: {
-			...F,
-			total: Object.values(F).reduce((e, t) => e + t, 0)
-		},
-		crossings: P,
-		danger: w,
-		open: [...y].filter((e) => e !== void 0).sort()
-	};
-}
-var b = 100;
-function x(e, t, n, r) {
-	if (t.direct) return S([[n.x, n.y], [r.x, r.y]]);
-	let { at: i, map: a } = e, o = (e) => [i.get(e).x, i.get(e).y], s = (e, t) => Math.hypot(e[0] - t[0], e[1] - t[1]), c = [t.first, ...t.steps.map((e) => e.node)], l = (e, t) => !!e.place && t === p(u, e.place.id), d = l(n, c[0]) ? [] : [[n.x, n.y]];
-	return c.forEach((e, t) => {
-		let n = c[t - 1], r = c[t + 1], i = n && r && h(n) && h(r);
-		if (e[0] === u && i && s(o(n), o(r)) <= b) return;
-		let l = !n && !r, f = (t) => {
-			if (!t) return [];
-			let i = e[0] === u && h(t) ? a.gates[`${m(e)}~${m(t)}`] : void 0;
-			return i || (l = !0), !i || n && r && i.length === 1 && s(i[0], o(t)) < 20 ? [] : i;
-		}, p = f(n), g = f(r);
-		d.push(...p, ...l ? [o(e)] : [], ...[...g].reverse());
-	}), (t.kmEnd || r.place?.in && !l(r, c.at(-1))) && d.push([r.x, r.y]), S(d);
-}
-var S = (e) => e.filter((t, n) => !n || t[0] !== e[n - 1][0] || t[1] !== e[n - 1][1]), C = (e) => e.slice(1).reduce((t, n, r) => t + Math.hypot(n[0] - e[r][0], n[1] - e[r][1]), 0);
-function w(e, t) {
-	if (t >= 1) return e;
-	let n = C(e) * t, r = [e[0]];
-	for (let t = 1; t < e.length; t++) {
-		let [i, a] = [e[t - 1], e[t]], o = Math.hypot(a[0] - i[0], a[1] - i[1]);
-		if (o >= n) {
-			let e = o ? n / o : 0;
-			return [...r, [i[0] + (a[0] - i[0]) * e, i[1] + (a[1] - i[1]) * e]];
-		}
-		r.push(a), n -= o;
-	}
-	return r;
-}
-function T([e, t], [n, r], i) {
+}, v = 100, y = (e) => e.filter((t, n) => !n || t[0] !== e[n - 1][0] || t[1] !== e[n - 1][1]), 
+// src/atlas/lane.ts
+b = (e) => e.slice(1).reduce((t, n, r) => t + Math.hypot(n[0] - e[r][0], n[1] - e[r][1]), 0);
+function x([e, t], [n, r], i) {
 	let a = 0, o = 1;
 	for (let [s, c, l] of [[
 		n - e,
@@ -315,10 +196,10 @@ function T([e, t], [n, r], i) {
 	else if (c > 0 || l < 0) return null;
 	return a <= o ? [a, o] : null;
 }
-function E(e, { box: t, gap: n, size: r, shift: i, shown: a }) {
-	let o = C(e) * a, s = [], c = (e) => e.toFixed(2), l = 0;
+function S(e, { box: t, gap: n, size: r, shift: i, shown: a }) {
+	let o = b(e) * a, s = [], c = (e) => e.toFixed(2), l = 0;
 	for (let a = 1; a < e.length; a++) {
-		let u = e[a - 1], d = e[a], f = Math.hypot(d[0] - u[0], d[1] - u[1]), p = T(u, d, [
+		let u = e[a - 1], d = e[a], f = Math.hypot(d[0] - u[0], d[1] - u[1]), p = x(u, d, [
 			t[0] - r,
 			t[1] - r,
 			t[2] + r,
@@ -338,44 +219,16 @@ function E(e, { box: t, gap: n, size: r, shift: i, shown: a }) {
 	return s.join("");
 }
 // src/shared-map/draw-trip.ts
-var D = 26, O = 5, k = 24, A = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
-function j(e, t, n) {
-	let r = e.groups.trip, i = (e) => `M${w(t, e).map(([e, t]) => `${e} ${t}`).join("L")}`, a = ([e, t], n, r) => `<g transform="translate(${e} ${t})"><circle class="fix trip__${n}" r="${r}"/></g>`;
-	r.innerHTML = `${n.map((e) => a(e, "stop", 8)).join("")}
-<path class="trip__edge"/><path class="trip__lane"/><path class="trip__chevrons"/>
-${a(t[0], "from", 7)}${a(t.at(-1), "to", 7)}`;
-	let o = r.querySelector(".trip__chevrons"), s = r.querySelectorAll(".trip__edge, .trip__lane"), c = A() ? 0 : Math.min(1600, 300 + C(t) / 4), l = 0, u = 0, d = !0, f = 0, p = 0, m = (n) => {
-		u = 0;
-		let { x0: r, y0: a, x1: d, y1: m, k: g } = e.seen();
-		f += p ? Math.min(100, n - p) : 0, p = n;
-		let _ = 1 - (1 - (c ? Math.min(1, f / c) : 1)) ** 3, v = D / g;
-		if (_ !== l) for (let e of s) e.setAttribute("d", i(_));
-		l = _, o.setAttribute("d", E(t, {
-			box: [
-				r,
-				a,
-				d,
-				m
-			],
-			gap: v,
-			size: O / g,
-			shift: c ? f * k / 1e3 % D / g : v / 2,
-			shown: _
-		})), c && h();
-	}, h = () => void (d && !u && (u = requestAnimationFrame(m))), g = new IntersectionObserver((e) => {
-		(d = e.at(-1).isIntersecting) ? h() : (cancelAnimationFrame(u), u = p = 0);
-	});
-	return g.observe(e.svg), e.onmove = h, h(), () => {
-		d = !1, cancelAnimationFrame(u), g.disconnect(), e.onmove = () => {}, r.innerHTML = "";
-	};
-}
+var C = 26, w = 5, T = 24, E = () => matchMedia("(prefers-reduced-motion: reduce)").matches, 
 // src/shared-map/travel.css?inline
-var M = ":host{--paper:var(--vraki-map-paper,#f4f6f6);--ink:var(--vraki-map-ink,#15191b);--rule:var(--vraki-map-rule,#cdd5d6);--accent:var(--vraki-map-accent,#0b6d73);--on-accent:var(--vraki-map-on-accent,#fff);--sans:var(--vraki-map-font,\"Segoe UI\", system-ui, -apple-system, Roboto, sans-serif);--quiet:color-mix(in srgb, var(--ink) 72%, var(--paper));color:var(--ink);font:15px/1.45 var(--sans);text-align:start;margin-block:0 16px;display:block}:host([hidden]),[hidden]{display:none!important}*{box-sizing:border-box}:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}.unseen{clip-path:inset(50%);width:1px;height:1px;position:absolute;overflow:hidden}details{border:1px solid var(--rule);background:var(--paper);border-radius:10px}summary{cursor:pointer;align-items:center;gap:14px;min-height:48px;padding:10px 16px;list-style:none;display:flex}summary::-webkit-details-marker{display:none}h2{margin:0;font-size:1.2em}.short{text-align:end;text-overflow:ellipsis;white-space:nowrap;min-width:0;color:var(--quiet);flex:1;font-size:.93em;overflow:hidden}[open] .short{visibility:hidden}.turn{color:var(--accent);flex:none;transition:transform .2s}[open] .turn{transform:rotate(180deg)}.body{padding:0 16px 14px;container-type:inline-size}.lead,.note{color:var(--quiet);margin:0 0 10px;font-size:.95em}a{color:var(--accent)}button,select,input:not([type=checkbox]){min-width:0;min-height:42px;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:6px 11px}button{cursor:pointer;min-width:42px}button:hover{border-color:var(--accent)}.go,[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}.go{font-weight:700}.ends{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;gap:10px;display:grid}.field{gap:3px;min-width:0;display:grid}.field>:is(label,span){color:var(--quiet);font-size:.88em;font-weight:600}.end{gap:5px;display:flex}.end input{flex:1;width:0}.end button{place-items:center;padding:0;display:grid}.choices{flex-wrap:wrap;align-items:end;gap:10px 16px;margin-top:12px;display:flex}input[type=number]{width:80px}.tick{cursor:pointer;align-items:center;gap:8px;min-height:42px;display:inline-flex}.tick input{width:18px;height:18px;accent-color:var(--accent);margin:0}.buttons{flex-wrap:wrap;gap:8px;margin-top:12px;display:flex}@container (width<=560px){.ends{grid-template-columns:minmax(0,1fr)}[data-do=swap]{justify-self:center}}.found{margin-top:14px}.found p{margin:8px 0}h3{margin:14px 0 4px;font-size:1em}.there{flex-wrap:wrap;align-items:center;gap:5px 8px;font-size:1.07em;display:flex}.chev{background:#1b1d22;border-radius:99px;align-items:center;gap:2px;height:18px;padding:0 8px;display:inline-flex}.chev i{border:2px solid #fff;border-width:2px 2px 0 0;width:7px;height:7px;animation:1.2s linear infinite ride;transform:rotate(45deg)}:host(:dir(rtl)) .chev i{transform:rotate(-135deg)}.chev i:nth-child(2){animation-delay:.2s}.chev i:nth-child(3){animation-delay:.4s}@keyframes ride{0%,to{opacity:.15}40%{opacity:1}}@media (prefers-reduced-motion:reduce){.chev i{animation:none}.turn{transition:none}}.big{flex-wrap:wrap;gap:8px;display:flex}.big div{border:1px solid var(--rule);color:var(--quiet);border-radius:8px;flex:100px;padding:7px 12px;font-size:.93em}.big b{color:var(--ink);font-variant-numeric:tabular-nums;font-size:1.7em;line-height:1.15;display:block}table{border-collapse:collapse;width:100%;max-width:560px;margin-top:10px}th,td{border-bottom:1px solid var(--rule);text-align:start;padding:5px 7px;font-weight:400}td{text-align:end;font-variant-numeric:tabular-nums}.total :is(th,td){border:0;font-weight:700}small{color:var(--quiet);font-size:.93em}ol{margin:0;padding-inline-start:22px}li{margin:3px 0}", N = {
+D = ":host{--paper:var(--vraki-map-paper,#f4f6f6);--ink:var(--vraki-map-ink,#15191b);--rule:var(--vraki-map-rule,#cdd5d6);--accent:var(--vraki-map-accent,#0b6d73);--on-accent:var(--vraki-map-on-accent,#fff);--sans:var(--vraki-map-font,\"Segoe UI\", system-ui, -apple-system, Roboto, sans-serif);--quiet:color-mix(in srgb, var(--ink) 72%, var(--paper));color:var(--ink);font:15px/1.45 var(--sans);text-align:start;margin-block:0 16px;display:block}:host([hidden]),[hidden]{display:none!important}*{box-sizing:border-box}:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}.unseen{clip-path:inset(50%);width:1px;height:1px;position:absolute;overflow:hidden}details{border:1px solid var(--rule);background:var(--paper);border-radius:10px}summary{cursor:pointer;align-items:center;gap:14px;min-height:48px;padding:10px 16px;list-style:none;display:flex}summary::-webkit-details-marker{display:none}h2{margin:0;font-size:1.2em}.short{text-align:end;text-overflow:ellipsis;white-space:nowrap;min-width:0;color:var(--quiet);flex:1;font-size:.93em;overflow:hidden}[open] .short{visibility:hidden}.turn{color:var(--accent);flex:none;transition:transform .2s}[open] .turn{transform:rotate(180deg)}.body{padding:0 16px 14px;container-type:inline-size}.lead,.note{color:var(--quiet);margin:0 0 10px;font-size:.95em}a{color:var(--accent)}button,select,input:not([type=checkbox]){min-width:0;min-height:42px;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:6px 11px}button{cursor:pointer;min-width:42px}button:hover{border-color:var(--accent)}.go,[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}.go{font-weight:700}.ends{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;gap:10px;display:grid}.field{gap:3px;min-width:0;display:grid}.field>:is(label,span){color:var(--quiet);font-size:.88em;font-weight:600}.end{gap:5px;display:flex}.end input{flex:1;width:0}.end button{place-items:center;padding:0;display:grid}.choices{flex-wrap:wrap;align-items:end;gap:10px 16px;margin-top:12px;display:flex}input[type=number]{width:80px}.tick{cursor:pointer;align-items:center;gap:8px;min-height:42px;display:inline-flex}.tick input{width:18px;height:18px;accent-color:var(--accent);margin:0}.buttons{flex-wrap:wrap;gap:8px;margin-top:12px;display:flex}@container (width<=560px){.ends{grid-template-columns:minmax(0,1fr)}[data-do=swap]{justify-self:center}}.found{margin-top:14px}.found p{margin:8px 0}h3{margin:14px 0 4px;font-size:1em}.there{flex-wrap:wrap;align-items:center;gap:5px 8px;font-size:1.07em;display:flex}.chev{background:#1b1d22;border-radius:99px;align-items:center;gap:2px;height:18px;padding:0 8px;display:inline-flex}.chev i{border:2px solid #fff;border-width:2px 2px 0 0;width:7px;height:7px;animation:1.2s linear infinite ride;transform:rotate(45deg)}:host(:dir(rtl)) .chev i{transform:rotate(-135deg)}.chev i:nth-child(2){animation-delay:.2s}.chev i:nth-child(3){animation-delay:.4s}@keyframes ride{0%,to{opacity:.15}40%{opacity:1}}@media (prefers-reduced-motion:reduce){.chev i{animation:none}.turn{transition:none}}.big{flex-wrap:wrap;gap:8px;display:flex}.big div{border:1px solid var(--rule);color:var(--quiet);border-radius:8px;flex:100px;padding:7px 12px;font-size:.93em}.big b{color:var(--ink);font-variant-numeric:tabular-nums;font-size:1.7em;line-height:1.15;display:block}table{border-collapse:collapse;width:100%;max-width:560px;margin-top:10px}th,td{border-bottom:1px solid var(--rule);text-align:start;padding:5px 7px;font-weight:400}td{text-align:end;font-variant-numeric:tabular-nums}.total :is(th,td){border:0;font-weight:700}small{color:var(--quiet);font-size:.93em}ol{margin:0;padding-inline-start:22px}li{margin:3px 0}", 
+// src/shared-map/travel-data.ts
+O = {
 	"deep blue": "sea",
 	teal: "lake",
 	"deep green": "swamp"
 };
-function P({ world: e, travel: t, drafts: n }, r) {
+function k({ world: e, travel: t, drafts: n }, r) {
 	let a = (e, n) => ({
 		from: e.from,
 		to: e.to,
@@ -392,7 +245,7 @@ function P({ world: e, travel: t, drafts: n }, r) {
 			id: String(e.id),
 			x: Number(e.x),
 			y: Number(e.y),
-			water: N[String(e.look)],
+			water: O[String(e.look)],
 			danger: r.danger[String(e.id)]
 		})),
 		roads: [...e.routes.map((e) => a(e)), ...e.lanes.filter((e) => e.from && e.to).map((e) => a(e, !0))],
@@ -401,7 +254,7 @@ function P({ world: e, travel: t, drafts: n }, r) {
 	};
 }
 // src/shared-map/trip-text.ts
-var F = class {
+var A = class {
 	roads;
 	t;
 	names;
@@ -539,31 +392,7 @@ ${r.open.length ? f(`* ${i("trip-open")} (${r.open.join(", ")})`) : ""}`;
 		], l = e.start === i.first && !i.kmStart ? this.end(t) : this.node(e.start), u = e.end ? `${this.node(e.end)}${e.end[0] === "e" ? ` (${o("trip-edge")})` : ""}` : a && !i.kmEnd ? this.end(r) : `#${e.circles.at(-1).id}`;
 		return `<li><b>${n(l)}${this.to}${n(u)}</b>: ${n(c.join(", "))}</li>`;
 	}
-};
-function I(e) {
-	let { place: t } = e.roads, n = /* @__PURE__ */ new Map(), r = [
-		"city",
-		"village",
-		"poi",
-		"landmark"
-	], i = [...t.values()].sort((e, t) => r.indexOf(e.kind) - r.indexOf(t.kind)), a = (e, t) => void (n.has(L(e)) || n.set(L(e), t));
-	for (let t of i) a(e.label(t), t), a(e.place(t), t);
-	for (let t of i) a(e.english(t), t), a(t.name, t);
-	return (e) => {
-		let r = e.trim(), i = /x\D*?(\d+)\D+?y\D*?(\d+)/i.exec(r) ?? /^(\d+)\s*[,;]\s*(\d+)$/.exec(r);
-		if (i) return {
-			x: Number(i[1]),
-			y: Number(i[2])
-		};
-		let a = t.get(r) ?? n.get(L(r));
-		return a ? {
-			place: a,
-			x: a.x,
-			y: a.y
-		} : null;
-	};
-}
-var L = (e) => e.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim(), ee = a({
+}, j = (e) => e.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim(), ee = a({
 	"trip-title": "Travel planner",
 	"trip-lead": "From anywhere to anywhere: pick two places, or press a spot on the map, and see the way, the days and the cost.",
 	"trip-rules": "Travel rules",
@@ -628,7 +457,9 @@ var L = (e) => e.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
 	"trip-level-2": "Watch out",
 	"trip-level-3": "High",
 	"trip-open": "Proposed: waits for Deovandski’s answer"
-}), te = ["from", "to"], ne = [
+}), 
+// src/shared-map/vraki-travel.ts
+te = ["from", "to"], M = [
 	"from",
 	"to",
 	"way",
@@ -636,67 +467,143 @@ var L = (e) => e.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
 	"people",
 	"sleep",
 	"food"
-], re = 0;
-async function R(i, a = {}) {
-	let u = i.shadowRoot ?? i.attachShadow({ mode: "open" }), d = await o(a.language), f = {
-		...d?.names,
+], N = 0;
+async function P(i, a = {}) {
+	let d = i.shadowRoot ?? i.attachShadow({ mode: "open" }), f = await o(a.language), g = {
+		...f?.names,
 		...a.names
-	}, p = ee({
-		...d?.words,
+	}, x = ee({
+		...f?.words,
 		...a.words
-	}), m = s(a.base, import.meta.url), h = r(m), g = a.address !== !1, v = `trip-${++re}`;
-	u.adoptedStyleSheets = c(M);
-	let b = (e) => `<div class="field"><label for="${v}-${e}">${n(p(`trip-${e}`))}</label>
-    <div class="end"><input id="${v}-${e}" name="${e}" list="${v}-places" autocomplete="off" placeholder="${n(p("trip-place"))}"><button type="button" data-pick="${e}" aria-pressed="false" aria-label="${n(`${p("trip-pick")}: ${p(`trip-${e}`)}`)}" title="${n(p("trip-pick"))}">${ae}</button></div></div>`, S = (e, t, r = "") => `<label class="field"${r}><span>${n(p(t))}</span><select name="${e}"></select></label>`;
-	u.innerHTML = `<details${a.open ? " open" : ""}><summary><h2>${n(p("trip-title"))}</h2><span class="short"></span>${oe}</summary><div class="body">
-  <p class="lead">${n(p("trip-lead"))}</p>
+	}), O = s(a.base, import.meta.url), P = r(O), I = a.address !== !1, L = `trip-${++N}`;
+	d.adoptedStyleSheets = c(D);
+	let ie = (e) => `<div class="field"><label for="${L}-${e}">${n(x(`trip-${e}`))}</label>
+    <div class="end"><input id="${L}-${e}" name="${e}" list="${L}-places" autocomplete="off" placeholder="${n(x("trip-place"))}"><button type="button" data-pick="${e}" aria-pressed="false" aria-label="${n(`${x("trip-pick")}: ${x(`trip-${e}`)}`)}" title="${n(x("trip-pick"))}">${ne}</button></div></div>`, R = (e, t, r = "") => `<label class="field"${r}><span>${n(x(t))}</span><select name="${e}"></select></label>`;
+	d.innerHTML = `<details${a.open ? " open" : ""}><summary><h2>${n(x("trip-title"))}</h2><span class="short"></span>${re}</summary><div class="body">
+  <p class="lead">${n(x("trip-lead"))}</p>
   <form novalidate>
-    <div class="ends">${b("from")}<button type="button" data-do="swap" aria-label="${n(p("trip-swap"))}" title="${n(p("trip-swap"))}">⇅</button>${b("to")}</div>
-    <datalist id="${v}-places"></datalist>
-    <div class="choices">${S("way", "trip-way")}${a.paces?.length ? S("pace", "trip-pace") : ""}${S("egua", "trip-egua", " hidden")}
-      <label class="field"><span>${n(p("trip-people"))}</span><input type="number" name="people" min="1" max="99" value="1" inputmode="numeric"></label>
-      ${S("sleep", "trip-sleep")}<label class="tick"><input type="checkbox" name="food" checked>${n(p("trip-food"))}</label></div>
-    <div class="buttons"><button class="go">${n(p("trip-go"))}</button><button type="button" data-do="clear">${n(p("trip-clear"))}</button><button type="button" data-do="share" hidden>${n(p("trip-share"))}</button></div>
+    <div class="ends">${ie("from")}<button type="button" data-do="swap" aria-label="${n(x("trip-swap"))}" title="${n(x("trip-swap"))}">⇅</button>${ie("to")}</div>
+    <datalist id="${L}-places"></datalist>
+    <div class="choices">${R("way", "trip-way")}${a.paces?.length ? R("pace", "trip-pace") : ""}${R("egua", "trip-egua", " hidden")}
+      <label class="field"><span>${n(x("trip-people"))}</span><input type="number" name="people" min="1" max="99" value="1" inputmode="numeric"></label>
+      ${R("sleep", "trip-sleep")}<label class="tick"><input type="checkbox" name="food" checked>${n(x("trip-food"))}</label></div>
+    <div class="buttons"><button class="go">${n(x("trip-go"))}</button><button type="button" data-do="clear">${n(x("trip-clear"))}</button><button type="button" data-do="share" hidden>${n(x("trip-share"))}</button></div>
   </form>
-  <div class="found" aria-live="polite"><p class="note">${n(p("trip-none"))}</p></div>
-  ${a.rules ? `<p class="lead"><a href="${n(a.rules)}">${n(p("trip-rules"))}</a></p>` : ""}</div></details>`;
-	let C = (e) => u.querySelector(e), w = C("details"), T = C("form"), E = C(".found"), D = C(".short"), O = C("[data-do=\"share\"]"), k = {
-		from: C("[name=\"from\"]"),
-		to: C("[name=\"to\"]")
-	}, A = (e) => u.querySelector(`select[name="${e}"]`), N = C("[name=\"people\"]"), L = C("[name=\"food\"]"), R = (e) => void (E.innerHTML = `<p class="note">${n(e)}</p>`), z;
+  <div class="found" aria-live="polite"><p class="note">${n(x("trip-none"))}</p></div>
+  ${a.rules ? `<p class="lead"><a href="${n(a.rules)}">${n(x("trip-rules"))}</a></p>` : ""}</div></details>`;
+	let z = (e) => d.querySelector(e), B = z("details"), ae = z("form"), oe = z(".found"), se = z(".short"), V = z("[data-do=\"share\"]"), H = {
+		from: z("[name=\"from\"]"),
+		to: z("[name=\"to\"]")
+	}, U = (e) => d.querySelector(`select[name="${e}"]`), ce = z("[name=\"people\"]"), le = z("[name=\"food\"]"), ue = (e) => void (oe.innerHTML = `<p class="note">${n(e)}</p>`), W;
 	try {
-		let [e, n] = await Promise.all([t(`${m} map.json`, () => h("map.json")), t(`${m} map-travel.json`, () => h("map-travel.json"))]);
+		let [e, n] = await Promise.all([t(`${O} map.json`, () => P("map.json")), t(`${O} map-travel.json`, () => P("map-travel.json"))]);
 		if (e.format !== 1) throw Error(`map.json has format ${e.format}, and this script reads 1.`);
-		z = new _(P(e, n), n.rules);
+		W = new _(k(e, n), n.rules);
 	} catch (e) {
-		throw R(p("trip-failed")), e;
+		throw ue(x("trip-failed")), e;
 	}
-	let { rules: B } = z, V = new F(z, p, f, {
+	let { rules: G } = W, K = new A(W, x, g, {
 		lang: i.closest("[lang]")?.getAttribute("lang") ?? void 0,
 		rtl: getComputedStyle(i).direction === "rtl"
-	}), se = I(V), H = (e, t) => `<option value="${n(e)}">${n(t)}</option>`;
-	A("way").innerHTML = B.ways.map((e) => H(e.id, V.name(`ways/${e.id}${e.water_name ? "/both" : ""}`, e.water_name ? `${e.name} / ${e.water_name.split(" ").at(-1)}` : e.name))).join(""), a.way && (A("way").value = a.way), A("egua").innerHTML = B.eguas.kinds.map((e) => H(e.id, V.name(`eguas/${e.id}`, e.name))).join(""), A("sleep").innerHTML = H("camp", p("trip-camp")) + B.nights.tiers.map((e) => H(e.id, V.name(`inns/${e.id}`, e.name))).join("");
-	let U = A("pace");
-	U && (U.innerHTML = a.paces.map((e) => H(String(e), V.number(e))).join(""));
-	let ce = [
+	}), de = function(e) {
+		let { place: t } = e.roads, n = /* @__PURE__ */ new Map(), r = [
+			"city",
+			"village",
+			"poi",
+			"landmark"
+		], i = [...t.values()].sort((e, t) => r.indexOf(e.kind) - r.indexOf(t.kind)), a = (e, t) => void (n.has(j(e)) || n.set(j(e), t));
+		for (let t of i) a(e.label(t), t), a(e.place(t), t);
+		for (let t of i) a(e.english(t), t), a(t.name, t);
+		return (e) => {
+			let r = e.trim(), i = /x\D*?(\d+)\D+?y\D*?(\d+)/i.exec(r) ?? /^(\d+)\s*[,;]\s*(\d+)$/.exec(r);
+			if (i) return {
+				x: Number(i[1]),
+				y: Number(i[2])
+			};
+			let a = t.get(r) ?? n.get(j(r));
+			return a ? {
+				place: a,
+				x: a.x,
+				y: a.y
+			} : null;
+		};
+	}(K), q = (e, t) => `<option value="${n(e)}">${n(t)}</option>`;
+	U("way").innerHTML = G.ways.map((e) => q(e.id, K.name(`ways/${e.id}${e.water_name ? "/both" : ""}`, e.water_name ? `${e.name} / ${e.water_name.split(" ").at(-1)}` : e.name))).join(""), a.way && (U("way").value = a.way), U("egua").innerHTML = G.eguas.kinds.map((e) => q(e.id, K.name(`eguas/${e.id}`, e.name))).join(""), U("sleep").innerHTML = q("camp", x("trip-camp")) + G.nights.tiers.map((e) => q(e.id, K.name(`inns/${e.id}`, e.name))).join("");
+	let J = U("pace");
+	J && (J.innerHTML = a.paces.map((e) => q(String(e), K.number(e))).join(""));
+	let et = [
 		"city",
 		"village",
 		"poi",
 		"landmark"
 	];
-	C("datalist").innerHTML = [...new Set(z.map.places.map((e) => ({
-		at: ce.indexOf(e.kind),
-		name: V.label(e)
+	z("datalist").innerHTML = [...new Set(W.map.places.map((e) => ({
+		at: et.indexOf(e.kind),
+		name: K.label(e)
 	})).sort((e, t) => e.at - t.at || e.name.localeCompare(t.name, document.documentElement.lang || void 0)).map((e) => e.name))].map((e) => `<option value="${n(e)}"></option>`).join("");
-	let W = () => void (A("egua").closest("label").hidden = !B.ways.find((e) => e.id === A("way").value)?.egua);
-	W();
-	let G = () => typeof a.map == "string" ? document.querySelector(a.map) : a.map ?? null, K = null;
-	function q() {
-		K?.(), K = null;
-		let e = G()?.vrakiMap?.inside.map;
-		if (!e || !Y) return;
-		let t = x(z, Y.path, J.from, J.to);
-		K = j(e, t, Y.circles.map((e) => [z.circle.get(e).x, z.circle.get(e).y]));
+	let tt = () => void (U("egua").closest("label").hidden = !G.ways.find((e) => e.id === U("way").value)?.egua);
+	tt();
+	let nt = () => typeof a.map == "string" ? document.querySelector(a.map) : a.map ?? null, rt = null;
+	function it() {
+		rt?.(), rt = null;
+		let e = nt()?.vrakiMap?.inside.map;
+		if (!e || !X) return;
+		let t = function(e, t, n, r) {
+			if (t.direct) return y([[n.x, n.y], [r.x, r.y]]);
+			let { at: i, map: a } = e, o = (e) => [i.get(e).x, i.get(e).y], s = (e, t) => Math.hypot(e[0] - t[0], e[1] - t[1]), c = [t.first, ...t.steps.map((e) => e.node)], l = (e, t) => !!e.place && t === p(u, e.place.id), d = l(n, c[0]) ? [] : [[n.x, n.y]];
+			return c.forEach((e, t) => {
+				let n = c[t - 1], r = c[t + 1], i = n && r && h(n) && h(r);
+				if (e[0] === u && i && s(o(n), o(r)) <= v) return;
+				let l = !n && !r, f = (t) => {
+					if (!t) return [];
+					let i = e[0] === u && h(t) ? a.gates[`${m(e)}~${m(t)}`] : void 0;
+					return i || (l = !0), !i || n && r && i.length === 1 && s(i[0], o(t)) < 20 ? [] : i;
+				}, p = f(n), g = f(r);
+				d.push(...p, ...l ? [o(e)] : [], ...[...g].reverse());
+			}), (t.kmEnd || r.place?.in && !l(r, c.at(-1))) && d.push([r.x, r.y]), y(d);
+		}(W, X.path, Y.from, Y.to);
+		rt = function(e, t, n) {
+			let r = e.groups.trip, i = (e) => `M${function(e, t) {
+				if (t >= 1) return e;
+				let n = b(e) * t, r = [e[0]];
+				for (let t = 1; t < e.length; t++) {
+					let [i, a] = [e[t - 1], e[t]], o = Math.hypot(a[0] - i[0], a[1] - i[1]);
+					if (o >= n) {
+						let e = o ? n / o : 0;
+						return [...r, [i[0] + (a[0] - i[0]) * e, i[1] + (a[1] - i[1]) * e]];
+					}
+					r.push(a), n -= o;
+				}
+				return r;
+			}(t, e).map(([e, t]) => `${e} ${t}`).join("L")}`, a = ([e, t], n, r) => `<g transform="translate(${e} ${t})"><circle class="fix trip__${n}" r="${r}"/></g>`;
+			r.innerHTML = `${n.map((e) => a(e, "stop", 8)).join("")}
+<path class="trip__edge"/><path class="trip__lane"/><path class="trip__chevrons"/>
+${a(t[0], "from", 7)}${a(t.at(-1), "to", 7)}`;
+			let o = r.querySelector(".trip__chevrons"), s = r.querySelectorAll(".trip__edge, .trip__lane"), c = E() ? 0 : Math.min(1600, 300 + b(t) / 4), l = 0, u = 0, d = !0, f = 0, p = 0, m = (n) => {
+				u = 0;
+				let { x0: r, y0: a, x1: d, y1: m, k: g } = e.seen();
+				f += p ? Math.min(100, n - p) : 0, p = n;
+				let _ = 1 - (1 - (c ? Math.min(1, f / c) : 1)) ** 3, v = C / g;
+				if (_ !== l) for (let e of s) e.setAttribute("d", i(_));
+				l = _, o.setAttribute("d", S(t, {
+					box: [
+						r,
+						a,
+						d,
+						m
+					],
+					gap: v,
+					size: w / g,
+					shift: c ? f * T / 1e3 % C / g : v / 2,
+					shown: _
+				})), c && h();
+			}, h = () => void (d && !u && (u = requestAnimationFrame(m))), g = new IntersectionObserver((e) => {
+				(d = e.at(-1).isIntersecting) ? h() : (cancelAnimationFrame(u), u = p = 0);
+			});
+			return g.observe(e.svg), e.onmove = h, h(), () => {
+				d = !1, cancelAnimationFrame(u), g.disconnect(), e.onmove = () => {}, r.innerHTML = "";
+			};
+		}(e, t, X.circles.map((e) => [W.circle.get(e).x, W.circle.get(e).y]));
 		let n = t.map((e) => e[0]), r = t.map((e) => e[1]), i = e.svg.clientWidth < 600 ? 60 + (Math.max(...n) - Math.min(...n)) * .2 : 60;
 		e.show([
 			Math.min(...n) - i,
@@ -705,38 +612,141 @@ async function R(i, a = {}) {
 			Math.max(...r) + 60
 		]);
 	}
-	let J = {
+	let Y = {
 		from: null,
 		to: null
-	}, Y = null;
-	function le(e, t) {
-		J[e] = t, t && (k[e].value = V.end(t));
+	}, X = null;
+	function at(e, t) {
+		Y[e] = t, t && (H[e].value = K.end(t));
 	}
-	function X(e) {
-		let t = Y;
-		return Y = null, D.textContent = "", O.hidden = !0, R(e), q(), t && i.dispatchEvent(new CustomEvent("vraki-travel:trip", {
+	function Z(e) {
+		let t = X;
+		return X = null, se.textContent = "", V.hidden = !0, ue(e), it(), t && i.dispatchEvent(new CustomEvent("vraki-travel:trip", {
 			bubbles: !0,
 			detail: null
 		})), null;
 	}
-	function Z() {
-		for (let e of te) J[e] && V.end(J[e]) === k[e].value || (J[e] = se(k[e].value));
-		let { from: e, to: t } = J;
-		if (!e || !t) return X(p("trip-none"));
+	function Q() {
+		for (let e of te) Y[e] && K.end(Y[e]) === H[e].value || (Y[e] = de(H[e].value));
+		let { from: e, to: t } = Y;
+		if (!e || !t) return Z(x("trip-none"));
 		let n = {
-			way: A("way").value,
-			egua: A("egua").value,
-			people: Number(N.value),
-			sleep: A("sleep").value,
-			food: L.checked,
-			pace: Number(U?.value ?? 1)
-		}, r = z.trip(e, t, B.ways.find((e) => e.id === n.way) ?? B.ways[0]);
-		if (!r) return X(p("trip-no-way"));
-		if (r === "no shared boat") return X(p("trip-no-shared"));
-		Y = y(z, r, n), D.textContent = V.short(e, t, Y), E.innerHTML = V.full(e, t, Y), O.hidden = !(g && navigator.clipboard), O.textContent = p("trip-share"), q(), g && et(e, t, n, !!Y.way.egua);
-		let { circles: a, days: o, nights: s, cost: c, crossings: l, legs: u } = Y, d = {
-			from: V.end(e),
-			to: V.end(t),
+			way: U("way").value,
+			egua: U("egua").value,
+			people: Number(ce.value),
+			sleep: U("sleep").value,
+			food: le.checked,
+			pace: Number(J?.value ?? 1)
+		}, r = W.trip(e, t, G.ways.find((e) => e.id === n.way) ?? G.ways[0]);
+		if (!r) return Z(x("trip-no-way"));
+		if (r === "no shared boat") return Z(x("trip-no-shared"));
+		X = function(e, t, n) {
+			let { rules: r } = e, { fares: i, nights: a, eguas: o, food: s, off_road: c, stage: l } = r, d = r.ways.find((e) => e.id === n.way) ?? r.ways[0], f = r.ways.find((e) => e.id === "shared"), g = o.kinds.find((e) => e.id === n.egua) ?? o.kinds[0], _ = a.tiers.find((e) => e.id === n.sleep), v = Math.max(1, Math.min(99, Math.floor(Number(n.people)) || 1)), y = Math.max(1, Number(n.pace) || 1), b = /* @__PURE__ */ new Set(), x = (e) => void (e.status === "proposed" && b.add(e.q)), S = [], C = {
+				sea: 0,
+				lake: 0,
+				swamp: 0
+			}, w = [], T = [
+				0,
+				0,
+				0
+			], E = 0, D = 0, O = 0;
+			x(d);
+			for (let n of t.steps) {
+				if (!h(n.node) || n.road.link) continue;
+				let t = e.circle.get(m(n.node)), r = n.road.main ? i.main : i.other;
+				if (n.road.main && x({
+					status: i.main_roads_status,
+					q: i.main_roads_q
+				}), d.egua && x({
+					status: o.fare_status,
+					q: o.fare_q
+				}), E += r * (d.land_only && t.water ? f.fare : d.egua ? g.fare : d.fare), S.push(t.id), t.danger) {
+					let [e, n, r] = t.danger;
+					T[0] = Math.max(T[0], e), T[1] = Math.max(T[1], n), r && (T[2] = T[2] ? Math.min(T[2], r) : r);
+				}
+				if (t.water) {
+					C[t.water]++;
+					continue;
+				}
+				D++;
+				let s = e.inns.get(t.id);
+				s && (w.push(...s), _ && !d.bunk && (O += _.price * (_.id === "pearl" ? 1 : a.road_markup) * v, x(a)));
+			}
+			let k = t.kmStart + t.kmEnd;
+			k > 0 && x(c), n.food && x(s);
+			let A = k > 0 ? Math.ceil(k / c.km_per_day) : 0, j = d.extra_night_every ? Math.floor(D / d.extra_night_every) : 0, ee = S.length * l.days_per_circle * y + j + A, te = S.length * l.nights_per_circle * y + j + A, M = t.direct ? [] : e.legs(t), N = function(e, t, n, r) {
+				return (e.crossings ?? []).flatMap((e) => {
+					let i = ({ from: t, to: n }) => {
+						let r = t === e.place ? n : n === e.place ? t : "";
+						return (e.sides ?? []).findIndex((e) => e.includes(r));
+					};
+					return t.slice(1).flatMap((a, o) => {
+						let s = i(t[o].road), c = i(a.road);
+						if (t[o].end !== p(u, e.place) || s < 0 || c < 0 || s === c) return [];
+						let l = !!e.walk_free && !!n.land_only && !n.fare, d = e.wagon && e.wagon_ways?.includes(n.id) ? e.wagon : 0, f = l ? 0 : e.person, m = e.walk_minutes_to;
+						return {
+							id: e.id,
+							name: e.name,
+							person: f,
+							wagon: d,
+							walk: l,
+							walk_name: l ? e.walk_name ?? "" : "",
+							minutes: l ? Number(m?.[c] ?? 0) : 0,
+							up: l && c < s,
+							pearls: f * r + d,
+							q: e.status === "proposed" ? e.q : e.sides_status === "proposed" ? e.sides_q : void 0
+						};
+					});
+				});
+			}(r, M, d, v);
+			for (let e of N) b.add(e.q);
+			let P = {
+				fares: Math.round(E * v),
+				escort: (d.escort ?? 0) * S.length,
+				inns: Math.round(O),
+				upkeep: d.egua ? o.upkeep * te * v : 0,
+				food: n.food ? s.per_day * ee * v : 0,
+				crossings: N.reduce((e, t) => e + t.pearls, 0)
+			}, { private_only: F } = r;
+			return t.shorter && d.land_only && x({
+				status: F?.walk_status,
+				q: F?.walk_q
+			}), {
+				path: t,
+				legs: M,
+				way: d,
+				people: v,
+				circles: S,
+				water: C,
+				km: Math.round(k),
+				days: ee,
+				nights: te,
+				inns: w,
+				cost: {
+					...P,
+					total: Object.values(P).reduce((e, t) => e + t, 0)
+				},
+				crossings: N,
+				danger: T,
+				open: [...b].filter((e) => e !== void 0).sort()
+			};
+		}(W, r, n), se.textContent = K.short(e, t, X), oe.innerHTML = K.full(e, t, X), V.hidden = !(I && navigator.clipboard), V.textContent = x("trip-share"), it(), I && function(e, t, n, r) {
+			let i = (e) => e.place?.id ?? `${e.x},${e.y}`, a = {
+				...n,
+				from: i(e),
+				to: i(t),
+				people: String(X.people),
+				food: n.food ? "1" : "0",
+				pace: ""
+			};
+			st((e) => {
+				for (let t of M) e.set(t, a[t]);
+				r || e.delete("egua");
+			});
+		}(e, t, n, !!X.way.egua);
+		let { circles: a, days: o, nights: s, cost: c, crossings: l, legs: d } = X, f = {
+			from: K.end(e),
+			to: K.end(t),
 			circles: a,
 			days: o,
 			nights: s,
@@ -746,7 +756,7 @@ async function R(i, a = {}) {
 				name: e.name,
 				pearls: e.pearls
 			})),
-			legs: u.map((e) => ({
+			legs: d.map((e) => ({
 				from: e.road.from,
 				to: e.road.to,
 				circles: e.circles.map((e) => e.id)
@@ -754,102 +764,87 @@ async function R(i, a = {}) {
 		};
 		return i.dispatchEvent(new CustomEvent("vraki-travel:trip", {
 			bubbles: !0,
-			detail: d
-		})), d;
+			detail: f
+		})), f;
 	}
-	function ue(e, t, n = {}) {
+	function ot(e, t, n = {}) {
 		for (let e of [
 			"way",
 			"egua",
 			"sleep",
 			"pace"
 		]) {
-			let t = A(e), r = n[e];
+			let t = U(e), r = n[e];
 			t && r !== void 0 && [...t.options].some((e) => e.value === String(r)) && (t.value = String(r));
 		}
-		n.people !== void 0 && (N.value = String(n.people)), n.food !== void 0 && (L.checked = n.food), W();
-		let r = (e) => typeof e == "string" ? se(e) : {
+		n.people !== void 0 && (ce.value = String(n.people)), n.food !== void 0 && (le.checked = n.food), tt();
+		let r = (e) => typeof e == "string" ? de(e) : {
 			x: Math.round(e.x),
 			y: Math.round(e.y)
 		};
-		for (let [n, i] of [["from", e], ["to", t]]) k[n].value = typeof i == "string" ? i : "", le(n, r(i));
-		return w.open = !0, Z();
+		for (let [n, i] of [["from", e], ["to", t]]) H[n].value = typeof i == "string" ? i : "", at(n, r(i));
+		return B.open = !0, Q();
 	}
-	let de = (e) => {
+	let st = (e) => {
 		let t = new URLSearchParams(location.search);
 		e(t), history.replaceState(history.state, "", `${location.pathname}${t.size ? `?${t}` : ""}${location.hash}`);
 	};
-	function et(e, t, n, r) {
-		let i = (e) => e.place?.id ?? `${e.x},${e.y}`, a = {
-			...n,
-			from: i(e),
-			to: i(t),
-			people: String(Y.people),
-			food: n.food ? "1" : "0",
-			pace: ""
-		};
-		de((e) => {
-			for (let t of ne) e.set(t, a[t]);
-			r || e.delete("egua");
-		});
+	function ct() {
+		H.from.value = H.to.value = "", Y.from = Y.to = null, Z(x("trip-none")), I && st((e) => M.forEach((t) => e.delete(t)));
 	}
-	function tt() {
-		k.from.value = k.to.value = "", J.from = J.to = null, X(p("trip-none")), g && de((e) => ne.forEach((t) => e.delete(t)));
-	}
-	let Q = null;
-	function nt(t) {
-		let n = C(`[data-pick="${t}"]`), r = n.getAttribute("aria-pressed") === "true", i = G();
-		Q?.();
-		let a = i?.vrakiMap?.inside.app.guest;
-		if (r || !i || !a) return;
-		let o = a.press, s = k[t];
-		n.setAttribute("aria-pressed", "true"), s.placeholder = p("trip-picking"), i.vrakiMap.asking(!0), i.scrollIntoView({
-			block: "nearest",
-			behavior: ie() ? "auto" : "smooth"
-		}), a.press = (n, r) => {
-			Q();
-			let { list: a, id: o } = n ? l(n) : {
-				list: "",
-				id: ""
-			}, s = a === "places" ? z.place.get(o) : void 0, c = a === "circles" || a === "unnamed" ? i.vrakiMap.inside.app.atlas.get(n) : void 0, [u, d] = (c && e(c)) ?? r;
-			le(t, s ? {
-				place: s,
-				x: s.x,
-				y: s.y
-			} : {
-				x: Math.round(u),
-				y: Math.round(d)
-			}), k.from.value && k.to.value ? Z() : k[t === "from" ? "to" : "from"].focus();
-		}, Q = () => {
-			a.press = o, i.vrakiMap.asking(!1), n.setAttribute("aria-pressed", "false"), s.placeholder = p("trip-place"), Q = null;
-		};
-	}
-	T.addEventListener("submit", (e) => {
-		e.preventDefault(), Z();
-	}), T.addEventListener("change", (e) => {
+	let $ = null;
+	ae.addEventListener("submit", (e) => {
+		e.preventDefault(), Q();
+	}), ae.addEventListener("change", (e) => {
 		let { name: t } = e.target;
-		t === "way" && W(), k.from.value && k.to.value && Z();
-	}), u.addEventListener("click", (e) => {
-		let t = e.target.closest("[data-do], [data-pick]");
-		if (t?.dataset.pick) nt(t.dataset.pick);
-		else if (t?.dataset.do === "clear") tt();
-		else if (t?.dataset.do === "swap") {
-			let { from: e, to: t } = J, n = [k.from.value, k.to.value];
-			[J.from, J.to] = [t, e], [k.to.value, k.from.value] = n, n.every(Boolean) && Z();
-		} else t?.dataset.do === "share" && navigator.clipboard.writeText(location.href).then(() => O.textContent = p("trip-copied"), (e) => console.error(e));
-	}), u.addEventListener("keydown", (e) => {
-		e.key === "Escape" && Q?.();
+		t === "way" && tt(), H.from.value && H.to.value && Q();
+	}), d.addEventListener("click", (t) => {
+		let n = t.target.closest("[data-do], [data-pick]");
+		if (n?.dataset.pick) (function(t) {
+			let n = z(`[data-pick="${t}"]`), r = n.getAttribute("aria-pressed") === "true", i = nt();
+			$?.();
+			let a = i?.vrakiMap?.inside.app.guest;
+			if (r || !i || !a) return;
+			let o = a.press, s = H[t];
+			n.setAttribute("aria-pressed", "true"), s.placeholder = x("trip-picking"), i.vrakiMap.asking(!0), i.scrollIntoView({
+				block: "nearest",
+				behavior: F() ? "auto" : "smooth"
+			}), a.press = (n, r) => {
+				$();
+				let { list: a, id: o } = n ? l(n) : {
+					list: "",
+					id: ""
+				}, s = a === "places" ? W.place.get(o) : void 0, c = a === "circles" || a === "unnamed" ? i.vrakiMap.inside.app.atlas.get(n) : void 0, [u, d] = (c && e(c)) ?? r;
+				at(t, s ? {
+					place: s,
+					x: s.x,
+					y: s.y
+				} : {
+					x: Math.round(u),
+					y: Math.round(d)
+				}), H.from.value && H.to.value ? Q() : H[t === "from" ? "to" : "from"].focus();
+			}, $ = () => {
+				a.press = o, i.vrakiMap.asking(!1), n.setAttribute("aria-pressed", "false"), s.placeholder = x("trip-place"), $ = null;
+			};
+		})(n.dataset.pick);
+		else if (n?.dataset.do === "clear") ct();
+		else if (n?.dataset.do === "swap") {
+			let { from: e, to: t } = Y, n = [H.from.value, H.to.value];
+			[Y.from, Y.to] = [t, e], [H.to.value, H.from.value] = n, n.every(Boolean) && Q();
+		} else n?.dataset.do === "share" && navigator.clipboard.writeText(location.href).then(() => V.textContent = x("trip-copied"), (e) => console.error(e));
+	}), d.addEventListener("keydown", (e) => {
+		e.key === "Escape" && $?.();
 	}), document.addEventListener("vraki-map:ready", (e) => {
-		e.target === G() && q();
+		e.target === nt() && it();
 	});
-	let $ = {
-		plan: ue,
-		clear: tt,
-		open: () => void (w.open = !0)
+	let lt = {
+		plan: ot,
+		clear: ct,
+		open: () => void (B.open = !0)
 	};
-	if (i.vrakiTravel = $, i.id && location.hash === `#${i.id}` && (w.open = !0), g) {
+	if (i.vrakiTravel = lt, i.id && location.hash === `#${i.id}` && (B.open = !0), I) {
 		let e = new URLSearchParams(location.search), [t, n] = [e.get("from"), e.get("to")];
-		t && n && ue(t, n, {
+		t && n && ot(t, n, {
 			...Object.fromEntries([
 				"way",
 				"egua",
@@ -860,12 +855,12 @@ async function R(i, a = {}) {
 		});
 	}
 	return i.dispatchEvent(new CustomEvent("vraki-travel:ready", {
-		detail: $,
+		detail: lt,
 		bubbles: !0
-	})), $;
+	})), lt;
 }
-var ie = () => matchMedia("(prefers-reduced-motion: reduce)").matches, ae = "<svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z\"/></svg>", oe = "<svg class=\"turn\" viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M3 6l5 5 5-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>";
-function z(e) {
+var F = () => matchMedia("(prefers-reduced-motion: reduce)").matches, ne = "<svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z\"/></svg>", re = "<svg class=\"turn\" viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M3 6l5 5 5-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>";
+function I(e) {
 	let t = (e, t) => e === void 0 ? t : ![
 		"off",
 		"no",
@@ -883,8 +878,8 @@ function z(e) {
 		base: e.base
 	};
 }
-function B(e = document) {
-	for (let t of e.querySelectorAll("[data-vraki-travel]")) t.shadowRoot || R(t, z(t.dataset)).catch((e) => console.error(e));
+function L(e = document) {
+	for (let t of e.querySelectorAll("[data-vraki-travel]")) t.shadowRoot || P(t, I(t.dataset)).catch((e) => console.error(e));
 }
-document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", () => B()) : B();
-export { R as mount, B as mountAll, z as readTravel };
+document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", () => L()) : L();
+export { P as mount, L as mountAll, I as readTravel };

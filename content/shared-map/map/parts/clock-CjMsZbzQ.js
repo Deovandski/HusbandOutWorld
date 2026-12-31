@@ -61,7 +61,9 @@ var e = {
 		year: 2019,
 		vraki: 1093
 	}
-}, t = e.months, n = e.week.map((e) => e.name), r = t.reduce((e, t) => e + t.days, 0), i = (e, n, i) => e * r + t.slice(0, n).reduce((e, t) => e + t.days, 0) + Math.min(t[n].days, Math.max(1, i)) - 1;
+}, 
+// src/atlas/clock.ts
+t = e.months, n = e.week.map((e) => e.name), r = t.reduce((e, t) => e + t.days, 0), i = (e, n, i) => e * r + t.slice(0, n).reduce((e, t) => e + t.days, 0) + Math.min(t[n].days, Math.max(1, i)) - 1;
 function a(e) {
 	let i = Math.floor(e), a = Math.floor(i / r), o = i - a * r, s = 0, c = o;
 	for (; c >= t[s].days;) c -= t[s++].days;

@@ -1,4 +1,4 @@
-import { E as e } from "./words-BPOQKKI2.js";
+import { E as e } from "./words-B11-yT0j.js";
 // src/scripts/atlas/scene.ts
 var t = [
 	"outside",
