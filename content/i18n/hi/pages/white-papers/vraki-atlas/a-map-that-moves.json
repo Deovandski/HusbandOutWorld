@@ -7,6 +7,18 @@
   "en": "What was asked",
   "t": "क्या माँगा गया"
  },
+ "19732b0340eb": {
+  "en": "At first the people in the streets went by real seconds. So did the rain. That was fine until the map got a day and a night (chapter 15): then a street was as busy at midnight as at noon, and Wingas and traders went on through the dark as if nothing had changed. Deovandski asked to \"synch up all elements on screen like winga, flinga, merchants to the time\" (2026-12-26).",
+  "t": "शुरू में सड़कों पर लोग असली सेकंडों से चलते थे। बारिश भी। यह ठीक था, जब तक नक़्शे को दिन और रात नहीं मिले (अध्याय 15): तब सड़क आधी रात को भी दोपहर जितनी भरी रहती थी, और विंगा और व्यापारी अँधेरे में ऐसे चलते रहते थे मानो कुछ बदला ही न हो। Deovandski ने कहा कि “स्क्रीन की सारी चीज़ें, जैसे विंगा, फ़्लिंगा, व्यापारी, समय के साथ मिला दो” (2026-12-26)।"
+ },
+ "210f4431b9e2": {
+  "en": "Boats had the opposite trouble. They went from circle to circle in a straight line, and \"near Forway\" one \"went into the land\". A check of every waterway found 23 circles that are drawn on a shore, on an island or in the middle of a forest, and many more lines that cut across a corner of land. The circles couldn't move, because every game counts days and fares with them.",
+  "t": "नावों की दिक़्क़त उलटी थी। वे एक घेरे से दूसरे तक सीधी रेखा में जाती थीं, और “फ़ॉरवे के पास” एक “ज़मीन में घुस गई”। हर जलमार्ग की जाँच में 23 ऐसे घेरे मिले जो किनारे पर, द्वीप पर या जंगल के बीच बने हैं, और उनसे कहीं ज़्यादा रेखाएँ जो ज़मीन का कोना काटती हैं। घेरे हिलाए नहीं जा सकते थे, क्योंकि हर गेम दिन और किराया उन्हीं से गिनता है।"
+ },
+ "27dfd666fa1a": {
+  "en": "<strong>Wingas</strong> fly on in the dark. At every stop a fresh one takes the letters.",
+  "t": "<strong>विंगा</strong> अँधेरे में उड़ती रहती हैं। हर पड़ाव पर एक ताज़ादम विंगा चिट्ठियाँ ले लेती है।"
+ },
  "34d6d7d453da": {
   "en": "How much is enough",
   "t": "कितना काफ़ी है"
@@ -18,6 +30,10 @@
  "36dd6b0ad026": {
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "जब नक़्शा इतना पास आ जाता है कि क़स्बे की तस्वीर दिखे (अध्याय 04), तो जीवन उसके अंदर चला जाता है। व्यापारी क़स्बे के उन रास्तों से आते हैं जो तस्वीर की फ़ाइल में लिखे हैं, और जहाँ रास्ता पानी का है वहाँ नाव से। लोग ज़्यादातर उन ख़ानों पर चलते हैं जिन्हें फ़ाइल सड़क बताती है। जहाँ सड़क नहीं जाती, वहाँ वे खुली ज़मीन से निकल जाते हैं, पर कभी छत के ऊपर से या पानी में से नहीं। बड़ा क़स्बा 70 लोग तक दिखाता है, और सबसे छोटा कम से कम चार।"
+ },
+ "47d69befdc23": {
+  "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
+  "t": "अब एक टेस्ट पूरे नक़्शे पर हर व्यापारी के रास्ते का पीछा करता है, और जब कोई नाव कुछ क़दमों से ज़्यादा ज़मीन पर रहे तो फ़ेल हो जाता है।"
  },
  "4ef1a12629fa": {
   "en": "The people in the streets are the one exception to the rule above. They go by real seconds and not by the date, because they are only there to look at. No game has to agree on who is crossing a square.",
@@ -31,6 +47,10 @@
   "en": "From far away everything is a black dot. Closer, a dot becomes a small drawing, and then a larger one.",
   "t": "दूर से सब कुछ काला बिंदु है। पास आने पर बिंदु एक छोटा चित्र बन जाता है, और फिर थोड़ा बड़ा।"
  },
+ "5b74481aaaae": {
+  "en": "<strong>Flingas</strong> never land, so they fly on.",
+  "t": "<strong>फ़्लिंगा</strong> कभी नहीं उतरते, इसलिए उड़ते रहते हैं।"
+ },
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>फ़्लिंगा</strong> का कोई रास्ता नहीं है, क्योंकि संसार उन्हें कोई रास्ता नहीं देता। हर एक चौदह दिन में एक जगह से अगली जगह जाता है, कभी-कभी कई दिन किसी शहर के ऊपर चक्कर लगाता है, और कभी नहीं उतरता। सर्दियों में वे आम तौर पर जा चुके होते हैं।"
@@ -43,9 +63,17 @@
   "en": "<strong>Wingas</strong> fly from embassy to embassy in a straight line, and take exactly as long as the mail rule says.",
   "t": "<strong>विंगा</strong> एक दूतावास से दूसरे दूतावास तक सीधी रेखा में उड़ती हैं, और ठीक उतना ही समय लेती हैं जितना डाक का नियम कहता है।"
  },
+ "74dadfbaa0c2": {
+  "en": "Now a Winga flies to the rest stop itself, whether it's a tower, an inn, a lighthouse or a village. A wagon goes into the tower for the night, and there is no campfire outside. That wagons turn in at the road inns the same way is a proposal. Nothing about the days changed, because they are still counted by the circles.",
+  "t": "अब विंगा ख़ुद आराम के पड़ाव तक उड़ती है, चाहे वह मीनार हो, सराय हो, प्रकाशस्तंभ हो या गाँव। गाड़ी रात के लिए मीनार के अंदर चली जाती है, और बाहर कोई अलाव नहीं होता। गाड़ियाँ सड़क-किनारे की सरायों में भी इसी तरह रुकें, यह सुझाव है। दिनों में कुछ नहीं बदला, क्योंकि वे अब भी घेरों से गिने जाते हैं।"
+ },
  "7ea8e968f3db": {
   "en": "Where the roads meet the streets →",
   "t": "जहाँ सड़कें गलियों से मिलती हैं →"
+ },
+ "807b4e0ca557": {
+  "en": "Now the hour matters to everybody:",
+  "t": "अब कितने बजे हैं, यह सबके लिए मायने रखता है:"
  },
  "85ae3f26c545": {
   "en": "<strong>Traders</strong> move along the road circles, a circle a day (chapter 09).",
@@ -59,21 +87,69 @@
   "en": "Close by",
   "t": "पास से"
  },
+ "9abef07852c1": {
+  "en": "Who exactly is crossing a square isn't worked out from the date. Those people are only there to look at, and no game has to agree on them. How many are out does follow the clock, as the next part says.",
+  "t": "चौक को ठीक-ठीक कौन पार कर रहा है, यह तारीख़ से नहीं निकाला जाता। वे लोग बस देखने के लिए हैं, और किसी गेम को उन पर सहमत होने की ज़रूरत नहीं। पर बाहर कितने लोग हैं, यह घड़ी के हिसाब से चलता है, जैसा अगला हिस्सा बताता है।"
+ },
+ "a9f360203ceb": {
+  "en": "At first the Wingas slept at night as well. A letter has a fixed number of days, so they had to hurry by day to make up for it, and for each trip the Atlas weighed which nights they could afford. Deovandski saw it and explained what the rest stops are for: \"The idea of the rest stop is that the same letter can be exchanged to another winga and that keeps on flying. That's the whole point of the resting stops, so that people are there to help exchange the letters around to keep it going\" (2026-12-26).",
+  "t": "शुरू में विंगा भी रात को सोती थीं। एक चिट्ठी के दिन तय होते हैं, इसलिए उसकी भरपाई के लिए उन्हें दिन में जल्दी करनी पड़ती थी, और हर सफ़र के लिए Atlas तौलता था कि वे कौन-सी रातें सो सकती हैं। Deovandski ने यह देखा और समझाया कि आराम के पड़ाव किसलिए हैं: “आराम के पड़ाव का मतलब यह है कि वही चिट्ठी किसी दूसरी विंगा को दी जा सके और वह उड़ती रहे। आराम के पड़ावों का पूरा मक़सद यही है, कि वहाँ लोग हों जो चिट्ठियाँ बदलने में मदद करें ताकि सिलसिला चलता रहे” (2026-12-26)।"
+ },
  "acb824004c39": {
   "en": "<strong>Clouds and rain</strong> can be drawn over all of it from the same date (chapter 11).",
   "t": "<strong>बादल और बारिश</strong> इस सबके ऊपर उसी तारीख़ से बनाए जा सकते हैं (अध्याय 11)।"
+ },
+ "b3c5e76213b7": {
+  "en": "So the Atlas looks for the water instead. It has a rough copy of the map's picture, which says for every spot whether it's water, grass or sand. Where a city's own picture lies over the map (chapter 04), its shore counts instead, because that is the one people see. A small search finds the cheapest way from one circle to the next, where land costs twelve times as much as water, and keeping a little away from the shore is cheaper still. At a circle on land the boat lies on the nearest water. Eight stretches needed a hand, because trees or a lighthouse hide the river on the picture. In two places the map has no water at all: the last piece to Fork Point, and between Endlessfog and Endlessboil. There, and from a road down to its river, the trader is shown with a wagon.",
+  "t": "इसलिए Atlas पानी ढूँढ़ता है। उसके पास नक़्शे की तस्वीर की एक मोटी-मोटी नक़ल है, जो हर जगह के बारे में बताती है कि वह पानी है, घास है या रेत। जहाँ किसी शहर की अपनी तस्वीर नक़्शे के ऊपर रखी है (अध्याय 04), वहाँ उसका किनारा गिना जाता है, क्योंकि लोगों को वही दिखता है। एक छोटी खोज एक घेरे से अगले तक का सबसे सस्ता रास्ता निकालती है, जिसमें ज़मीन पानी से बारह गुना महँगी है, और किनारे से थोड़ा दूर रहना और भी सस्ता है। ज़मीन पर बने घेरे के पास नाव सबसे नज़दीकी पानी पर रहती है। आठ टुकड़ों में हाथ से मदद करनी पड़ी, क्योंकि तस्वीर में पेड़ या प्रकाशस्तंभ नदी को छिपा लेते हैं। दो जगह नक़्शे में पानी है ही नहीं: फ़ॉर्क पॉइंट तक का आख़िरी टुकड़ा, और एंडलेसफ़ॉग और एंडलेसबॉइल के बीच। वहाँ, और सड़क से नीचे उसकी नदी तक, व्यापारी गाड़ी के साथ दिखाया जाता है।"
  },
  "b4b0c45763ce": {
   "en": "How many there are, and how often one leaves, are proposals. The lore says how fast a trader travels, but not how many there are.",
   "t": "वे कितने हैं, और कितनी बार कोई निकलता है, ये सुझाव हैं। कहानी बताती है कि व्यापारी कितनी तेज़ सफ़र करता है, पर यह नहीं कि वे कितने हैं।"
  },
+ "b7ce4a5fb2fc": {
+  "en": "So the bird rests and the letter doesn't. A Winga lands, somebody moves the letters to the pouch of a fresh one, and that one is off within the hour. The tired one stays behind for a few hours. It works the way the riders of the Pony Express did, who changed horses at every station. It also made the sum simpler: the letters go at one pace, day and night, and land on the day that the mail rule always said.",
+  "t": "इसलिए पंछी आराम करता है और चिट्ठी नहीं। एक विंगा उतरती है, कोई चिट्ठियाँ एक ताज़ादम विंगा की थैली में डाल देता है, और वह घंटे भर में निकल जाती है। थकी हुई कुछ घंटे वहीं रुकती है। यह पोनी एक्सप्रेस के घुड़सवारों जैसा है, जो हर चौकी पर घोड़ा बदलते थे। इससे हिसाब भी आसान हो गया: चिट्ठियाँ दिन-रात एक ही चाल से चलती हैं, और उसी दिन पहुँचती हैं जो डाक का नियम हमेशा से बताता आया है।"
+ },
+ "b86ec2a53d6d": {
+  "en": "One Winga carries several letters in the small pouch on its back. How many depends on what is written, and on what else is in there.",
+  "t": "एक विंगा अपनी पीठ की छोटी थैली में कई चिट्ठियाँ ले जाती है। कितनी, यह इस पर है कि क्या लिखा है, और उसमें और क्या-क्या रखा है।"
+ },
  "b981565b9c18": {
   "en": "A map that moves · #HusbandOutWorld",
   "t": "एक नक़्शा जो चलता है · #HusbandOutWorld"
  },
+ "bacf50c3ef96": {
+  "en": "<strong>People</strong> go home at dusk. Few are left in the streets at midnight.",
+  "t": "<strong>लोग</strong> शाम ढलते ही घर चले जाते हैं। आधी रात को सड़कों पर कम ही बचते हैं।"
+ },
+ "bbeb15d98d7a": {
+  "en": "Right to the door",
+  "t": "ठीक दरवाज़े तक"
+ },
+ "c30b2e5ba081": {
+  "en": "The buttons that slow the days down or speed them up count for all of it. There is one limit. At five seconds a day somebody who kept up would shoot through the streets, so walking and rain follow the speed only part of the way.",
+  "t": "दिनों को धीमा या तेज़ करने वाले बटन इन सब पर लागू होते हैं। एक सीमा है। पाँच सेकंड के एक दिन पर, जो साथ चल पाए वह सड़कों से तीर की तरह निकल जाएगा, इसलिए चलना और बारिश रफ़्तार के साथ बस कुछ हद तक चलते हैं।"
+ },
  "d4dbda0c0558": {
   "en": "Deovandski asked for \"more dynamic elements to the map to make the world feel alive\" (2026-12-26): Flingas, Wingas and traders. \"Since the world is so vast, we could start with simple black dots representing movement, which then zoom in to reveal detailed animations at different levels.\"",
   "t": "Deovandski ने माँगा था “नक़्शे पर और चलती-फिरती चीज़ें, ताकि दुनिया ज़िंदा लगे” (2026-12-26): फ़्लिंगा, विंगा और व्यापारी। “दुनिया इतनी विशाल है, तो हम हरकत दिखाने वाले सीधे-सादे काले बिंदुओं से शुरू कर सकते हैं, और फिर ज़ूम करने पर अलग-अलग स्तर पर बारीक एनिमेशन दिखें।”"
+ },
+ "ddb53a7d08ca": {
+  "en": "Everybody on one clock",
+  "t": "सब एक ही घड़ी पर"
+ },
+ "df3e99dc6e8a": {
+  "en": "A road circle counts a day. It doesn't say where a bed is. The seven Sunpathing Towers in the desert stand beside their circles, and the last of them farther away than the next circle is. So a Winga that came down to rest did it next to the tower, and wagons passed it by. Deovandski noticed: \"it would make more sense to actually have that go into the towers where the wynga themselves goes there\" (2026-12-30).",
+  "t": "सड़क का एक घेरा एक दिन गिनता है। वह यह नहीं बताता कि बिस्तर कहाँ है। रेगिस्तान की सातों सनपाथिंग मीनारें अपने घेरों के बग़ल में खड़ी हैं, और उनमें आख़िरी तो अगले घेरे से भी ज़्यादा दूर है। इसलिए आराम के लिए उतरी विंगा मीनार के बग़ल में आराम करती थी, और गाड़ियाँ उसके सामने से निकल जाती थीं। Deovandski का ध्यान गया: “ज़्यादा समझ में तब आएगा जब यह सचमुच मीनारों के अंदर जाए, जहाँ विंगा ख़ुद जाती है” (2026-12-30)।"
+ },
+ "e9a71cc40b5d": {
+  "en": "<strong>Traders</strong> set out at sunrise and are at the next road circle by sunset. That is the travel rule that was there already: a circle a day, and a night at each. A small campfire shows where they sleep, and everybody on a boat has a bunk.",
+  "t": "<strong>व्यापारी</strong> सूर्योदय पर निकलते हैं और सूर्यास्त तक सड़क के अगले घेरे पर होते हैं। यह सफ़र का वही नियम है जो पहले से था: दिन में एक घेरा, और हर एक पर एक रात। एक छोटा अलाव दिखाता है कि वे कहाँ सोते हैं, और नाव पर सबके पास सोने की जगह है।"
+ },
+ "f14a317010a0": {
+  "en": "<strong>Wingas</strong> fly from embassy to embassy along the roads and the coast, and on a few ways of their own, never over the open ocean, and take exactly as long as the mail rule says (chapter 09). In a storm they wait for a day, as the letters do.",
+  "t": "<strong>विंगा</strong> दूतावास से दूतावास तक सड़कों और तट के साथ-साथ उड़ती हैं, और कुछ अपने रास्तों पर, खुले महासागर के ऊपर कभी नहीं, और उतना ही समय लेती हैं जितना डाक का नियम कहता है (अध्याय 09)। तूफ़ान में वे एक दिन रुकती हैं, जैसे चिट्ठियाँ।"
  },
  "f1581c15fd8b": {
   "en": "If a trader leaves one town on a certain day, and the road has six circles, and a circle is a day, then where the trader is on day four needs no memory. It's a sum. Turn the clock back a year, and the same trader is on the same road again.",

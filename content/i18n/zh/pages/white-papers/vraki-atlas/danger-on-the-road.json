@@ -1,7 +1,27 @@
 {
+ "082827984dc3": {
+  "en": "So two of the three stay as they are in every year. The third follows the faction history (chapter 07): a road is as dangerous as whoever holds the ground around it. In a game that runs over centuries, a safe road can turn bad.",
+  "t": "所以三种里有两种每年都保持原样。第三种跟着派系的历史走（第 07 章）：一条路有多危险，要看谁占着它周围的土地。在一个跨越几百年的游戏里，安全的路也可能变坏。"
+ },
+ "125ec0a394e9": {
+  "en": "Every event has a weight, so the likelier ones come up more often.",
+  "t": "每个事件都有权重，可能性大的就出现得更多。"
+ },
  "1e6551a18d67": {
   "en": "A map that moves →",
   "t": "会动的地图 →"
+ },
+ "2a074f5bd936": {
+  "en": "Nothing has left the game yet. That comes next, once these numbers are in the Atlas for good.",
+  "t": "还没有任何东西离开游戏。那是下一步，等这些数字在 Atlas 里定下来以后再做。"
+ },
+ "319d85e6abb5": {
+  "en": "How likely somebody wants your money",
+  "t": "有人想要你的钱的可能性有多大"
+ },
+ "38ec8b46b83b": {
+  "en": "How rough the land and its beasts are",
+  "t": "土地和野兽有多凶险"
  },
  "4d85a7438cd4": {
   "en": "decided, with numbers to check",
@@ -11,8 +31,88 @@
   "en": "← Weather from the date",
   "t": "← 由日期决定的天气"
  },
+ "515c18e77fa1": {
+  "en": "Did anything change?",
+  "t": "有什么变了吗？"
+ },
+ "583bb6b74fcb": {
+  "en": "Every year but 1039 is a proposal until Deovandski has looked at it.",
+  "t": "除 1039 年以外，每一年都是提议，等 Deovandski 看过才算数。"
+ },
+ "5c28e2302d41": {
+  "en": "Nobody wants to write the bandits' level of 53 zones by hand for seven hundred years. So the official map gives the levels of 1039 A.G., the year of the novels, and any other year is worked out from it. The worst faction on a piece of ground in that year is compared with the worst one in 1039, and the level goes up or down by the difference. A level Deovandski sets by hand always wins.",
+  "t": "没有人想为七百年、53 个区域手写强盗的等级。所以官方地图给出的是A.G. 1039 年，也就是小说那一年的等级，其他年份都由它推算。把某块地盘在那一年最坏的派系和 1039 年最坏的派系作比较，等级就按差距升高或降低。Deovandski 手动设定的等级永远优先。"
+ },
+ "6210f6e2a5e6": {
+  "en": "From a game to everybody",
+  "t": "从一个游戏到所有人"
+ },
+ "624437553eb0": {
+  "en": "A zone has a level of each (chapter 02), and so has every road circle on it. A town or a circle can have a level of its own where Deovandski said so.",
+  "t": "每个区域的每种危险都有一个等级（第 02 章），上面的每个道路圆圈也有。在 Deovandski 说过的地方，城镇或圆圈可以有自己的等级。"
+ },
+ "64f4e4ed4eef": {
+  "en": "Three kinds of danger",
+  "t": "三种危险"
+ },
+ "69d57262ac53": {
+  "en": "Moving numbers out of a game that people already play is only safe if the game stays the same. So the Atlas's chances for 1039 were compared with Sinoi the Fisherman's own, 1,748 times over. All but 4 were the same, and those 4 are on one road circle, where the game reads a different table. The few circles that no road reaches weren't compared.",
+  "t": "把数字从一个已经有人在玩的游戏里搬出来，只有游戏保持不变才算安全。所以 Atlas 的 1039 年概率和 Sinoi the Fisherman 自己的作了 1,748 次比较。除了 4 次以外全都一样，而那 4 次都在同一个道路圆圈上，游戏在那里读的是另一张表。没有道路通到的那几个圆圈没有比较。"
+ },
+ "75cab2190694": {
+  "en": "What a traveller meets",
+  "t": "旅人会遇到什么"
+ },
+ "80f2a5f7a533": {
+  "en": "A level for every year",
+  "t": "每一年的等级"
+ },
+ "89783534d3aa": {
+  "en": "How strong the Hash is, which changes whatever lives in it",
+  "t": "哈什有多强，它会改变生活在其中的一切"
+ },
+ "94a6eefad95d": {
+  "en": "Pinned to a year",
+  "t": "钉在某一年上"
+ },
+ "9beeaf982baf": {
+  "en": "The list that came out of the game has 58 events and 8 things to find by the road. What each game keeps for itself is the words, the choices and the dice. What they share is how likely each one is, and where:",
+  "t": "从游戏里拿出来的清单有 58 个事件和 8 样可以在路边找到的东西。每个游戏自己保留的是文字、选项和骰子。它们共用的是每件事发生的可能性，以及在哪里发生："
+ },
+ "b2b28e3e58fe": {
+  "en": "The world map has three kinds of danger, each with levels:",
+  "t": "世界地图有三种危险，每一种都有等级："
+ },
+ "b4aca5210231": {
+  "en": "The game had a screen to look at all that, made for testing: the world map with a percentage on every circle. Deovandski saw that this belonged to the world and not to one game: \"bring over and set it at the atlas level and have that game just inherit it\" (2026-12-26).",
+  "t": "游戏里有一个界面可以查看这一切，是为测试做的：世界地图，每个圆圈上都有一个百分比。Deovandski 看出这属于世界，而不属于某一个游戏：“把它搬过来，设在 Atlas 这一层，让那个游戏直接继承它”（2026-12-26）。"
+ },
+ "bfb4595894c9": {
+  "en": "Hash bands, nature is basically constant since A.G of 0. Bandit threat level does change over time.",
+  "t": "哈什带、自然，从 A.G. 0 年起基本不变。强盗的威胁等级确实会随时间改变。"
+ },
+ "c83621fd8a82": {
+  "en": "An event happens only where it belongs: a faction's on that faction's ground, in a year when it is there, and an animal's or a plant's where the World Lore says it lives.",
+  "t": "事件只在属于它的地方发生：派系的事件发生在那个派系的地盘上，而且是它在那里的年份；动物或植物的事件发生在世界观说它生活的地方。"
+ },
+ "d20054df76ee": {
+  "en": "Sinoi the Fisherman turned those levels into chances. On every circle the game asks what happens there: usually nothing, sometimes a sign, sometimes an encounter. A wilder circle makes an encounter likelier, the season tilts the odds, and a faction shows up only on its own ground.",
+  "t": "Sinoi the Fisherman 把这些等级变成了概率。在每个圆圈上，游戏都会问那里发生什么：通常什么也没有，有时是一个迹象，有时是一次遭遇。越荒野的圆圈越容易发生遭遇，季节会让概率倾斜，而派系只在自己的地盘上出现。"
+ },
  "e453c08037f3": {
   "en": "Danger on the road · #HusbandOutWorld",
   "t": "路上的危险 · #HusbandOutWorld"
+ },
+ "e9fa2da952d1": {
+  "en": "5 bands",
+  "t": "5 个带"
+ },
+ "ed47f098118b": {
+  "en": "Levels",
+  "t": "等级"
+ },
+ "ff993824e3ce": {
+  "en": "An ordinary circle starts at one chance in ten of an encounter. The season and the average of its three dangers raise or lower that.",
+  "t": "一个普通的圆圈，起点是十分之一的遭遇概率。季节和它三种危险的平均值会把它调高或调低。"
  }
 }

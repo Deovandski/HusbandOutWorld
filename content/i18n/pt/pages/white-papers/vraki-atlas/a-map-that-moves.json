@@ -7,6 +7,18 @@
   "en": "What was asked",
   "t": "O que foi pedido"
  },
+ "19732b0340eb": {
+  "en": "At first the people in the streets went by real seconds. So did the rain. That was fine until the map got a day and a night (chapter 15): then a street was as busy at midnight as at noon, and Wingas and traders went on through the dark as if nothing had changed. Deovandski asked to \"synch up all elements on screen like winga, flinga, merchants to the time\" (2026-12-26).",
+  "t": "No começo, as pessoas nas ruas andavam em segundos reais. A chuva também. Isso funcionou até o mapa ganhar dia e noite (capítulo 15): aí uma rua ficava tão cheia à meia-noite quanto ao meio-dia, e Wingas e comerciantes seguiam pelo escuro como se nada tivesse mudado. Deovandski pediu para “sincronizar com o tempo todos os elementos na tela, como Winga, Flinga, comerciantes” (2026-12-26)."
+ },
+ "210f4431b9e2": {
+  "en": "Boats had the opposite trouble. They went from circle to circle in a straight line, and \"near Forway\" one \"went into the land\". A check of every waterway found 23 circles that are drawn on a shore, on an island or in the middle of a forest, and many more lines that cut across a corner of land. The circles couldn't move, because every game counts days and fares with them.",
+  "t": "Os barcos tinham o problema oposto. Iam de círculo em círculo em linha reta, e “perto de Forway” um deles “entrou na terra”. Uma verificação de todas as vias de água encontrou 23 círculos desenhados em uma margem, em uma ilha ou no meio de uma floresta, e muito mais linhas que cortam um canto de terra. Os círculos não podiam sair do lugar, porque todo jogo conta os dias e as tarifas com eles."
+ },
+ "27dfd666fa1a": {
+  "en": "<strong>Wingas</strong> fly on in the dark. At every stop a fresh one takes the letters.",
+  "t": "Os <strong>Wingas</strong> continuam voando no escuro. A cada parada, um descansado pega as cartas."
+ },
  "34d6d7d453da": {
   "en": "How much is enough",
   "t": "Quanto é suficiente"
@@ -18,6 +30,10 @@
  "36dd6b0ad026": {
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "Quando o mapa está perto o bastante para mostrar a imagem de uma cidade (capítulo 04), a vida se muda para dentro dela. Os comerciantes entram pelas saídas da cidade que o arquivo da imagem lista, e de barco onde o caminho é de água. As pessoas andam quase sempre nos quadrados que o arquivo marca como ruas. Onde nenhuma rua chega, elas cortam caminho por terreno aberto, mas nunca por cima de um telhado nem pela água. Uma cidade grande mostra até 70 delas, e a menor, pelo menos quatro."
+ },
+ "47d69befdc23": {
+  "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
+  "t": "Um teste agora segue o caminho de cada comerciante pelo mapa inteiro, e falha quando um barco fica em terra por mais do que alguns passos."
  },
  "4ef1a12629fa": {
   "en": "The people in the streets are the one exception to the rule above. They go by real seconds and not by the date, because they are only there to look at. No game has to agree on who is crossing a square.",
@@ -31,6 +47,10 @@
   "en": "From far away everything is a black dot. Closer, a dot becomes a small drawing, and then a larger one.",
   "t": "De longe, tudo é um ponto preto. Mais perto, um ponto vira um desenho pequeno, e depois um maior."
  },
+ "5b74481aaaae": {
+  "en": "<strong>Flingas</strong> never land, so they fly on.",
+  "t": "Os <strong>Flingas</strong> nunca pousam, então continuam voando."
+ },
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>Os Flingas</strong> não têm rota, porque o Lore do Mundo não dá nenhuma a eles. Cada um vai de um ponto ao próximo em catorze dias, às vezes circula uma cidade por dias, e nunca pousa. No inverno eles costumam sumir."
@@ -43,9 +63,17 @@
   "en": "<strong>Wingas</strong> fly from embassy to embassy in a straight line, and take exactly as long as the mail rule says.",
   "t": "<strong>Os Wingas</strong> voam de embaixada em embaixada em linha reta, e levam exatamente o tempo que a regra do correio diz."
  },
+ "74dadfbaa0c2": {
+  "en": "Now a Winga flies to the rest stop itself, whether it's a tower, an inn, a lighthouse or a village. A wagon goes into the tower for the night, and there is no campfire outside. That wagons turn in at the road inns the same way is a proposal. Nothing about the days changed, because they are still counted by the circles.",
+  "t": "Agora um Winga voa até a própria parada de descanso, seja uma torre, uma estalagem, um farol ou uma vila. Uma carroça entra na torre para passar a noite, e não há fogueira do lado de fora. Que as carroças entrem do mesmo jeito nas estalagens de estrada é uma proposta. Nada mudou nos dias, porque eles continuam sendo contados pelos círculos."
+ },
  "7ea8e968f3db": {
   "en": "Where the roads meet the streets →",
   "t": "Onde as estradas encontram as ruas →"
+ },
+ "807b4e0ca557": {
+  "en": "Now the hour matters to everybody:",
+  "t": "Agora a hora importa para todo mundo:"
  },
  "85ae3f26c545": {
   "en": "<strong>Traders</strong> move along the road circles, a circle a day (chapter 09).",
@@ -59,21 +87,69 @@
   "en": "Close by",
   "t": "De perto"
  },
+ "9abef07852c1": {
+  "en": "Who exactly is crossing a square isn't worked out from the date. Those people are only there to look at, and no game has to agree on them. How many are out does follow the clock, as the next part says.",
+  "t": "Quem exatamente está atravessando uma praça não é calculado pela data. Aquelas pessoas estão ali só para serem vistas, e nenhum jogo precisa concordar sobre elas. Já quantas estão na rua segue o relógio, como conta a próxima parte."
+ },
+ "a9f360203ceb": {
+  "en": "At first the Wingas slept at night as well. A letter has a fixed number of days, so they had to hurry by day to make up for it, and for each trip the Atlas weighed which nights they could afford. Deovandski saw it and explained what the rest stops are for: \"The idea of the rest stop is that the same letter can be exchanged to another winga and that keeps on flying. That's the whole point of the resting stops, so that people are there to help exchange the letters around to keep it going\" (2026-12-26).",
+  "t": "No começo os Wingas também dormiam à noite. Uma carta tem um número fixo de dias, então eles precisavam correr de dia para compensar, e a cada viagem o Atlas pesava quais noites dava para dormir. Deovandski viu isso e explicou para que servem as paradas de descanso: “A ideia da parada de descanso é que a mesma carta pode ser passada para outro Winga, e ele continua voando. Esse é todo o sentido das paradas de descanso, ter gente lá para ajudar a passar as cartas e fazer tudo seguir em frente” (2026-12-26)."
+ },
  "acb824004c39": {
   "en": "<strong>Clouds and rain</strong> can be drawn over all of it from the same date (chapter 11).",
   "t": "<strong>As nuvens e a chuva</strong> podem ser desenhadas sobre tudo isso a partir da mesma data (capítulo 11)."
+ },
+ "b3c5e76213b7": {
+  "en": "So the Atlas looks for the water instead. It has a rough copy of the map's picture, which says for every spot whether it's water, grass or sand. Where a city's own picture lies over the map (chapter 04), its shore counts instead, because that is the one people see. A small search finds the cheapest way from one circle to the next, where land costs twelve times as much as water, and keeping a little away from the shore is cheaper still. At a circle on land the boat lies on the nearest water. Eight stretches needed a hand, because trees or a lighthouse hide the river on the picture. In two places the map has no water at all: the last piece to Fork Point, and between Endlessfog and Endlessboil. There, and from a road down to its river, the trader is shown with a wagon.",
+  "t": "Então o Atlas procura a água. Ele tem uma cópia aproximada da imagem do mapa, que diz de cada ponto se é água, grama ou areia. Onde a imagem própria de uma cidade fica por cima do mapa (capítulo 04), vale a margem dela, porque é a que as pessoas veem. Uma pequena busca encontra o caminho mais barato de um círculo até o próximo, em que a terra custa doze vezes mais que a água, e ficar um pouco longe da margem sai ainda mais barato. Em um círculo em terra, o barco fica na água mais próxima. Oito trechos precisaram de uma mão, porque na imagem as árvores ou um farol escondem o rio. Em dois lugares o mapa não tem água nenhuma: o último pedaço até Fork Point, e entre Endlessfog e Endlessboil. Ali, e na descida de uma estrada até o rio, o comerciante aparece com uma carroça."
  },
  "b4b0c45763ce": {
   "en": "How many there are, and how often one leaves, are proposals. The lore says how fast a trader travels, but not how many there are.",
   "t": "Quantos existem, e com que frequência um parte, são propostas. O lore diz a que velocidade um comerciante viaja, mas não quantos existem."
  },
+ "b7ce4a5fb2fc": {
+  "en": "So the bird rests and the letter doesn't. A Winga lands, somebody moves the letters to the pouch of a fresh one, and that one is off within the hour. The tired one stays behind for a few hours. It works the way the riders of the Pony Express did, who changed horses at every station. It also made the sum simpler: the letters go at one pace, day and night, and land on the day that the mail rule always said.",
+  "t": "Então a ave descansa e a carta não. Um Winga pousa, alguém passa as cartas para a bolsa de um descansado, e esse parte em menos de uma hora. O cansado fica por algumas horas. Funciona como os cavaleiros do Pony Express, que trocavam de cavalo em cada estação. Também deixou a conta mais simples: as cartas vão em um ritmo só, de dia e de noite, e chegam no dia que a regra do correio sempre disse."
+ },
+ "b86ec2a53d6d": {
+  "en": "One Winga carries several letters in the small pouch on its back. How many depends on what is written, and on what else is in there.",
+  "t": "Um Winga leva várias cartas na pequena bolsa nas costas. Quantas depende do que está escrito e do que mais está ali dentro."
+ },
  "b981565b9c18": {
   "en": "A map that moves · #HusbandOutWorld",
   "t": "Um mapa que se move · #HusbandOutWorld"
  },
+ "bacf50c3ef96": {
+  "en": "<strong>People</strong> go home at dusk. Few are left in the streets at midnight.",
+  "t": "As <strong>pessoas</strong> vão para casa ao anoitecer. Poucas ficam nas ruas à meia-noite."
+ },
+ "bbeb15d98d7a": {
+  "en": "Right to the door",
+  "t": "Até a porta"
+ },
+ "c30b2e5ba081": {
+  "en": "The buttons that slow the days down or speed them up count for all of it. There is one limit. At five seconds a day somebody who kept up would shoot through the streets, so walking and rain follow the speed only part of the way.",
+  "t": "Os botões que deixam os dias mais lentos ou mais rápidos valem para tudo isso. Há um limite. A cinco segundos por dia, quem acompanhasse o ritmo dispararia pelas ruas, então o passo das pessoas e a chuva seguem a velocidade só em parte."
+ },
  "d4dbda0c0558": {
   "en": "Deovandski asked for \"more dynamic elements to the map to make the world feel alive\" (2026-12-26): Flingas, Wingas and traders. \"Since the world is so vast, we could start with simple black dots representing movement, which then zoom in to reveal detailed animations at different levels.\"",
   "t": "Deovandski pediu “mais elementos dinâmicos no mapa para fazer o mundo parecer vivo” (2026-12-26): Flingas, Wingas e comerciantes. “Já que o mundo é tão vasto, poderíamos começar com simples pontos pretos representando movimento, que ao dar zoom revelam animações detalhadas em diferentes níveis.”"
+ },
+ "ddb53a7d08ca": {
+  "en": "Everybody on one clock",
+  "t": "Todo mundo no mesmo relógio"
+ },
+ "df3e99dc6e8a": {
+  "en": "A road circle counts a day. It doesn't say where a bed is. The seven Sunpathing Towers in the desert stand beside their circles, and the last of them farther away than the next circle is. So a Winga that came down to rest did it next to the tower, and wagons passed it by. Deovandski noticed: \"it would make more sense to actually have that go into the towers where the wynga themselves goes there\" (2026-12-30).",
+  "t": "Um círculo da estrada conta um dia. Ele não diz onde há uma cama. As sete Torres Sunpathing do deserto ficam ao lado dos seus círculos, e a última fica mais longe do que o círculo seguinte. Então um Winga que descia para descansar fazia isso ao lado da torre, e as carroças passavam direto. Deovandski notou: “faria mais sentido que aquilo entrasse mesmo nas torres, já que é para lá que o próprio Winga vai” (2026-12-30)."
+ },
+ "e9a71cc40b5d": {
+  "en": "<strong>Traders</strong> set out at sunrise and are at the next road circle by sunset. That is the travel rule that was there already: a circle a day, and a night at each. A small campfire shows where they sleep, and everybody on a boat has a bunk.",
+  "t": "Os <strong>comerciantes</strong> partem ao nascer do sol e estão no próximo círculo da estrada ao pôr do sol. É a regra de viagem que já existia: um círculo por dia, e uma noite em cada um. Uma pequena fogueira mostra onde dormem, e todo mundo em um barco tem um beliche."
+ },
+ "f14a317010a0": {
+  "en": "<strong>Wingas</strong> fly from embassy to embassy along the roads and the coast, and on a few ways of their own, never over the open ocean, and take exactly as long as the mail rule says (chapter 09). In a storm they wait for a day, as the letters do.",
+  "t": "Os <strong>Wingas</strong> voam de embaixada em embaixada ao longo das estradas e da costa, e por alguns caminhos próprios, nunca sobre o oceano aberto, e levam exatamente o tempo que a regra do correio diz (capítulo 09). Em uma tempestade, esperam um dia, como as cartas."
  },
  "f1581c15fd8b": {
   "en": "If a trader leaves one town on a certain day, and the road has six circles, and a circle is a day, then where the trader is on day four needs no memory. It's a sum. Turn the clock back a year, and the same trader is on the same road again.",
