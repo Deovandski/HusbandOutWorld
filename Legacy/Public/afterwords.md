@@ -99,8 +99,6 @@ And now I have four new ones that I'm integrating into my soul:
 * Action or inaction, it’s all seed. Mistakes and lessons feed the next harvest. You eat what you grow, even when it tastes like shit!
 * Weak men breed weak children.
 
-Your children are a mirror of you. If what you see in them brings you grief, maybe even pain, maybe you're the one pushing them. **Look at yourself first, and fix your shit before you point the finger at your child and blame them for everything.** No scapegoats. No golden children. Nurture them. Challenge them. But first and above all, challenge yourself to do better.
-
 To the people in my inner circle who helped each other grow, and with whom I've developed a trusted bond: you are awesome folks; I will always be there for you, a ping away. You know the changes I’ve been going through, especially how different I was back when I was masked—part of me misses that old Deo, but like the old famous saying goes, “仕方がない.”
 
 To my awesome mother and father, I love you two! To my two illustrators, you became the sisters I never had! To my friends who supported me throughout, even just to shitpost on the story, or the ones that lent a hand with the logistics, thank you for the laughs! To my kitty Peeta, you're the goodest of boys!
