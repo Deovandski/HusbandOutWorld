@@ -21,12 +21,15 @@ import shutil
 import sys
 import urllib.request
 
+import seasons
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FOLDER = os.path.join(ROOT, 'content', 'shared-map')
 SITE = 'https://atlas.husbandoutworld.com'
 FORMAT = 1                          # what site/js/world-map.js here can use; tell the Atlas project before it changes
-GROUPS = ('map', 'danger', 'travel', 'regions', 'banners', 'towns')   # of the groups of map/index.json: no seasons or animals
-LEFT_OUT = {'map/example.html'}
+GROUPS = ('map', 'danger', 'travel', 'regions', 'banners', 'towns', 'clock')   # of the groups of map/index.json: no weather or animals. The clock is what the seasons go by
+SEASONS = ('fall.webp', 'greens.json', 'snow.webp', 'spring.webp', 'turn.webp', 'winter.webp')   # its group "seasons", from content/seasons/
+LEFT_OUT = {'map/example.html', 'data/paths.json'}   # the paths are content/paths.json already
 MOST = 5_000_000                    # bytes for one file: more means that something is wrong
 SAFE = re.compile(r'(map|data)/[A-Za-z0-9_/-]+\.(js|json|webp)')
 COMMIT = re.compile(rb'"commit":\s*"[0-9a-f]{40}"')
@@ -110,8 +113,15 @@ def copy(source):
 
 
 def publish(out):
-    """Into the website, at /data/shared-map/: map/ and data/ beside each other, as the script expects them."""
-    shutil.copytree(FOLDER, os.path.join(out, 'data', 'shared-map'), dirs_exist_ok=True, ignore=shutil.ignore_patterns('README.md'))
+    """Into the website, at /data/shared-map/: map/ and data/ beside each other, as the script expects them. The pictures of
+    the seasons and the list of paths are the Atlas's too, and content/ has them already (tools/seasons.py and
+    tools/atlas_data.py), so they come from there."""
+    to = os.path.join(out, 'data', 'shared-map')
+    shutil.copytree(FOLDER, to, dirs_exist_ok=True, ignore=shutil.ignore_patterns('README.md'))
+    os.makedirs(os.path.join(to, 'data', 'seasons'), exist_ok=True)
+    for name in SEASONS:
+        shutil.copyfile(os.path.join(seasons.HERE, name), os.path.join(to, 'data', 'seasons', name))
+    shutil.copyfile(os.path.join(ROOT, 'content', 'paths.json'), os.path.join(to, 'data', 'paths.json'))
 
 
 def words():

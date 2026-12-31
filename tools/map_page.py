@@ -19,13 +19,15 @@ import re
 import shared_map
 
 ON = 'cities villages pois landmarks roads'
-OFFER = 'towns ' + ON + ' banners unnamed numbers small-roads measures districts zones water economy lands creatures factions danger'
+OFFER = 'towns ' + ON + ' seasons banners unnamed numbers small-roads measures districts zones water economy lands creatures factions danger'
 REMEMBER = 'hoow-world-map'
 YEAR = 1039   # the A.G. year that the map shows, on today's date; the Bahyum-meter follows it on a page with a map
 WORDS = {
     'title': 'Everything on the map', 'show': 'Show on the map', 'about': 'All about it', 'close': 'Close',
     'towns': 'Pictures of the towns (drafts)',   # said instead of the map's own word for that layer, until they're official
     'towns-note': 'Layers also has pictures of the towns from above. They are drafts from Vraki Atlas, drawn by code an AI wrote from the author\'s sketches, and they can still change.',
+    'seasons-note': 'Layers also has the seasons: the map as it is on today\'s date in Vraki, without snow. Mitsukiven and Feiourm drew the original world map, and on top of it AI was used to change its layers, for the seasons and above all for the transition between them.',
+    'seasons-more': 'How they were made',
     'loading': 'The map is loading. It needs JavaScript; everything on it is listed below too.', 'keys': 'What the colours mean',
 }
 # what starts an old address (#w-F1), and the list of the shared map it became
@@ -82,6 +84,7 @@ def build(uid, title, lists, panels, roads, notes=None, keys='', rules=''):
         f'<div class="map-world" id="{esc(uid)}" role="region" aria-label="{esc(title)}" data-on="{ON}" data-offer="{OFFER}" data-remember="{REMEMBER}" data-year="{YEAR}">'
         f'<p class="map-world__wait">{esc(T["loading"])}</p></div>'
         f'<p class="map-note">{esc(T["towns-note"])}</p>'
+        f'<p class="map-note">{esc(T["seasons-note"])} <a href="/writers-room/#seasons">{esc(T["seasons-more"])}</a></p>'
         f'<h2 class="map-all">{esc(T["title"])}</h2><div class="map-lists">{keys}{out}</div>'
         f'<dialog class="map-about" aria-label="{esc(T["about"])}"><form method="dialog"><button class="map-close" aria-label="{esc(T["close"])}">×</button></form>'
         f'<div class="map-card__body"></div></dialog>'

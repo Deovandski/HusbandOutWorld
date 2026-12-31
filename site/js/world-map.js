@@ -73,6 +73,7 @@
     its.offer = list(world.dataset.offer);
     its.links = links;
     if (today) its.day = [today.day, today.month, year];
+    its.snow = 0;   // the seasons of the day, and no weather: snow is never a season
     its.actions = function (pressed) {
       var found = pressed.list === 'circles' ? roadsOf(pressed) : [cardOf(pressed.list + '/' + pressed.id)].filter(Boolean);
       return found.map(function (card) {
