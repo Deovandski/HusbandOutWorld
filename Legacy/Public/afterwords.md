@@ -97,7 +97,7 @@ And now I have four new ones that I'm integrating into my soul:
 * Never wrestle with pigs. You both get dirty, and the pig likes it!
 * I’m not dying in the waiting room of someone else’s stagnant life!
 * Action or inaction, it’s all seed. Mistakes and lessons feed the next harvest. You eat what you grow, even when it tastes like shit!
-* Weak men breed weak children.
+* Weak men breed weak children!
 
 To the people in my inner circle who helped each other grow, and with whom I've developed a trusted bond: you are awesome folks; I will always be there for you, a ping away. You know the changes I’ve been going through, especially how different I was back when I was masked—part of me misses that old Deo, but like the old famous saying goes, “仕方がない.”
 
