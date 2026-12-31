@@ -49,6 +49,8 @@
     * In the nearby village (of the same name), a tracker is updated daily with how moody the castle is. See Walking Heart Stone under Natural & Crafted Resources for more information.  
       * “Today’s Bahyum-meter”  
       * Its five bands, calmest first: Good Mood, Restless, Moody, Bad Mood, Furious. A Bad Mood or Furious day is a bad mood day. (See World Lore Q&A › Lore Consistency, #464.)  
+      * “Rampage” is the old word for Furious, partly because Bahyum was far less contained in the past, and a Furious mood was usually way more of a shit show. (See World Lore Q&A › Lore Consistency, #464.)  
+      * What comes closest to it now is a siege, when commanders come out of the castle, and people call that a rampage too. But now it's more the adventurers, the guards and the people who really get pumped for a fight who massacre the already dead and keep shit in order, rather than the living flesh massacring the land. (See World Lore Q&A › Lore Consistency, #464.)  
       * ![][image2]  
 
   * ### Castle Mood Hostel

@@ -92,7 +92,7 @@ def copy(atlas):
         said.append(f'{name}: {", ".join(parts) or "only its notes or its layout"}' + (f'\n    in words: {lore}' if parts and lore else ''))
         with open(os.path.join(CONTENT, name), 'wb') as f:
             f.write(new[name])
-    lore_numbers.warn(data)
+    lore_numbers.warn(data, atlas)
     return said
 
 

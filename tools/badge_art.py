@@ -150,7 +150,7 @@ def from_sheet():
     to_gray = lambda card: (np.c_[card.reshape(-1, 3), np.ones(W * H)] @ fit).reshape(H, W, 3)
     gray = to_gray(wood)
     front_black = fill(black, ink(black), gray)
-    # Its back, which no picture shows: the green back in the same gray, evened out with the front's own shades.
+    # Its back, which no picture shows (Deovandski made this one official, 2026-12-31, #659): the green back in the same gray, evened out with the front's own shades.
     y, x = np.mgrid[:H, :W]
     clean = np.ones((H, W), bool)
     clean[395:710] = False

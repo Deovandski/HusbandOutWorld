@@ -114,3 +114,7 @@ The author picked "Yes, it's older" when asked whether Bahyum Castle's deep unde
 ## One Way Camp's Winga mail (2026-12-26, Travel T16)
 
 From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Travel.md` (T16): the camp is a special outpost of Forway, joined to Wingarest by Winga. The same line is in the raw notes, with its pointer.
+
+## What a rampage is (2026-12-31, #464)
+
+From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/464 - Bahyum and the Castle Mood.md`: the old word for Furious, the sieges of now, and who does the massacring. The same lines are in the raw notes, with their pointers.

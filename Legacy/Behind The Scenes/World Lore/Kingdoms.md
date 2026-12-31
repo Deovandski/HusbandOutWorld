@@ -661,17 +661,22 @@
   * They mastered the construction of two to three-story buildings, but due to the evolving techniques, some buildings are not quite the same. Also, there has never been any sort of restriction on building size/type/architecture.  
   * Most building interiors are white because lime is cheap to acquire from Cruro.  
   * From the outside, houses are boxy, mostly stone and white, with orange or blue roofs. Close to the castle they are glued to each other. (See World Lore Q&A › Old Notes, O19.)  
+  * Houses near the castle usually have three floors, and it goes down to one or two the farther they are from the center. (See World Lore Q&A › World Map, M40.)  
+  * A house is 5 to 10 meters wide, and each of its floors is 3 meters high. (See World Lore Q&A › World Map, M40.)  
+  * The street lamps in the middle of the roads stand 15 meters apart. (See World Lore Q&A › World Map, M40.)  
   * ![](Pictures/One%20Room%20Home%202020.png)  
     * Draft sketch of a one-room home, 2020. (See World Lore Q&A › Old Notes, O10.)
 
   * ### **Sanbi’s Castle**
 
     * 3 floor talls (1 floor is the roof)  
+    * The castle's house is 40 meters long, and each of its floors is 4 meters high. (See World Lore Q&A › World Map, M40.)  
     * There are 6 doors, three on each long side of the castle. The shorter sides have windows as well, and the east side has a chimney. (See World Lore Q&A › World Map, M35.)  
     * The castle is basically divided into 3 sections, and the middle one is the stairs, which go up in a spiral-like manner. (See World Lore Q&A › World Map, M35.)  
       * First floor: the east section is the kitchen, and the west section is storage. The drinking parlor is in the southeast corner, and the bathrooms are on this floor too. (See World Lore Q&A › World Map, M35.)  
       * The drinking parlor is also a game room. It has a bar with an alcohol cabinet behind it, and a door to the atrium, where the stairs are. (Vol 2, Chapter I.) (See World Lore Q&A › World Map, M35.)  
       * Second floor: the east side is subdivided into 2, the monarchy's office and the king-maid's office. The west side is the dining room. (See World Lore Q&A › World Map, M35.)  
+        * The king-maid's office (Eiri's) is the northeast half, and the monarchy's (Neferteri's) the southeast one. (See World Lore Q&A › World Map, M35.)  
     * ![][image43]  
       * The Forway clerk assigned to draw sketches of Sanbi Castle had too much to drink when he spent the night.  
     * ![][image44]
@@ -702,6 +707,7 @@
 
     * 5 Floor tall (5th floor is the triangle top.)  
     * The 3 Sanbi towers stand inside the castle ground. (See World Lore Q&A › Lore Consistency, #304.)  
+    * Each tower is 10 meters across. (See World Lore Q&A › World Map, M40.)  
     * West: Soul Energy department Living quarters \+ Offices \+ Testing sites.  
       * Also called the Southwest tower (Vol 1). (See World Lore Q&A › Lore Consistency, #304.)  
     * South: Monarchy department living quarters  

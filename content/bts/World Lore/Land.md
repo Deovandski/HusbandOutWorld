@@ -25,6 +25,8 @@ Moody Castle is another name for Bahyum Castle; its bandits are folded under the
 
 "Today's Bahyum-meter"
 
+“Rampage” is the old word for Furious, partly because Bahyum was far less contained in the past, and a Furious mood was usually way more of a shit show. What comes closest to it now is a siege, when commanders come out of the castle, and people call that a rampage too. But now it's more the adventurers, the guards and the people who really get pumped for a fight who massacre the already dead and keep shit in order, rather than the living flesh massacring the land.
+
 ![][image2]
 
 **Visual reference:**

@@ -62,11 +62,12 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | M32 | City layouts: Fish Gut Triage, Forway's badge line, Gandew's #9, Triangle Hall, and the people of Aldemeri and the Lishin Ruins | Applied |
 | M33 | The road by the Moody Castle, and where Midridge fishes | Applied |
 | M34 | What the cities look like: Aldemeri, Moody Castle, Blood, Gandew, Sundeath, One Way Camp, and Sweetlake's shore | Applied |
-| M35 | What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath | Applied, except the open question at its end |
+| M35 | What is inside: Sanbi Castle, the Moody Castle, the embassies and Sundeath | Applied |
 | M36 | The Half-Cruro guild's house in Tastyleaf | Applied; the X/Y are a first pass |
 | M37 | Where the world's roads meet a city's streets | Applied |
 | M38 | The districts of the Sanbi Kingdom | Applied; the borders are the AI's drawing, his to move |
 | M39 | The districts of Forway, Tolerideme and Freeish | Applied; the borders are the AI's drawing, approved by him |
+| M40 | Sanbi's sizes in meters: the castle, its towers, the houses and the street lamps | Applied |
 
 ---
 
@@ -1116,8 +1117,10 @@ Later the same day, asked where the castle's drinking parlor is:
 
 `Kingdoms.md` says so now.
 
-Still open:
-- **Eiri's office.** The sketch of both floors marks Neferteri in the southeast half, which leaves the northeast half to the king-maid. The sketch of Eiri's office alone (image46) has its windows on the left and the bottom, so it only fits there turned upside down.
+**Eiri's office: settled, the northeast half of the second floor.** The sketch of both floors marks Neferteri in the southeast half, which leaves the northeast half to the king-maid. The sketch of Eiri's office alone (image46) has its windows on the left and the bottom, so it only fits there turned upside down. Asked on GitHub (issue #657), he picked "The northeast half, and the sketch is seen from the other side" (2026-12-31):
+> a
+
+`Kingdoms.md` says so now.
 
 ---
 
@@ -1207,3 +1210,28 @@ Gandew keeps its three levels.
 **Applied**
 - `Kingdoms.md` › Freeish and Tolerideme, and `City.md` › Forway: their districts.
 - The borders are in Vraki Atlas (`districts` in its layouts), his to move there, and come here with the city views. The Interactive World Map shows them in "Districts".
+
+---
+
+## M40. Sanbi's sizes in meters
+
+On 2026-12-30 and 2026-12-31 Deovandski gave Vraki Atlas the sizes of Sanbi, for the 3D walk through the world. Only the Atlas had them. The words below are as the Atlas keeps them.
+
+| What | Size | How it was settled |
+|---|---|---|
+| The castle's house, from its west end to its east end | 40 meters | He gave it on 2026-12-30. |
+| One floor of the castle | 4 meters | The AI's estimate from the pictures of Vols 1 and 2. His answer: "Makes sense" (2026-12-30) |
+| One of the three towers, from outside to outside | 10 meters | 8 meters at first, from the same estimate and answer. He had it made 10 on 2026-12-31, so that there is room around the stairs. |
+| Floors of a house | Three near the castle, one or two farther from the center | He gave it on 2026-12-30. |
+| The width of a house, and one of its floors | 5 to 10 meters, and 3 meters | The AI's estimate, from his 2020 sketch of a one-room home. His answer: "Yes" (2026-12-30) |
+| From one street lamp to the next | 15 meters | "Yes, 15 metres" (2026-12-30). The brick posts with a Fost lamp, equally spaced in the middle of the streets, are Vol 2's (Chapter II, subchapter 2). |
+
+**Asked** (2026-12-31, GitHub issue #657): Should what he told the Atlas about Sanbi also be in the World Lore: all of it, only what a reader would notice, or none of it?
+
+**Deovandski's answer** (2026-12-31, word for word)
+> a. Keep it synched.
+
+**Applied**
+- `Kingdoms.md` › Sanbi › Roads, Sanbi's Castle and Sanbi's Castle Towers: the sizes above.
+- To keep it in sync, `tools/lore_numbers.py` compares these lines with Vraki Atlas's own numbers once a day and warns when they differ.
+- How high a floor of a tower is, how deep a house is and how wide the roads are is still the AI's estimate in Vraki Atlas, so it isn't here.
