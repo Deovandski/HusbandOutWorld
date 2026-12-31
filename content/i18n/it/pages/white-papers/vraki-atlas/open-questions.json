@@ -7,6 +7,18 @@
   "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
   "t": "Che cosa c'è ai piani sopra la sala del castello di Tolerideme? Quello che vi è disegnato è una proposta"
  },
+ "0fbd029ce787": {
+  "en": "What is behind the shut doors in the towers of Sanbi Castle? Six floors have two of them, and the floor with Harry's room has one",
+  "t": "Che cosa c'è dietro le porte chiuse nelle torri del Castello di Sanbi? Sei piani ne hanno due, e il piano con la stanza di Harry ne ha una"
+ },
+ "1029853a080f": {
+  "en": "Answer in",
+  "t": "Rispondi in"
+ },
+ "1478da0d2d2d": {
+  "en": "How high above the foot of the mountain are Gandew's three terraces? The Atlas has 4,000, 4,200 and 5,800 metres",
+  "t": "Quanto stanno in alto, sopra i piedi della montagna, le tre terrazze di Gandew? L'Atlas ha 4.000, 4.200 e 5.800 metri"
+ },
  "1fc95dcf88cf": {
   "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
   "t": "Quanto sono grandi in metri Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair e Hifuna? Le loro scale sono stime"
@@ -18,6 +30,10 @@
  "2c8e6c042456": {
   "en": "How often does it rain in each climate, and how warm is the desert?",
   "t": "Ogni quanto piove in ciascun clima, e quanto fa caldo nel deserto?"
+ },
+ "32afccd2eea0": {
+  "en": "Each question is also in an issue on GitHub, with its options and what each of them leads to. A comment there is enough. The reasons that are still missing in the ideas log are asked in <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>.",
+  "t": "Ogni domanda è anche in una issue su GitHub, con le sue opzioni e a cosa porta ognuna. Basta un commento lì. I motivi che mancano ancora nel registro delle idee sono chiesti nella <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>."
  },
  "3508440466dc": {
   "en": "How empty do the streets get at night?",
@@ -34,6 +50,14 @@
  "3efc281778e6": {
   "en": "How large are the houses in the villages of the Tolerideme Kingdom, and do they have one floor or two?",
   "t": "Quanto sono grandi le case nei villaggi del Regno di Tolerideme, e hanno un piano o due?"
+ },
+ "407497fee918": {
+  "en": "How does a main road cross a river: on a bridge or through a ford? And how does it bend between two circles?",
+  "t": "Come attraversa un fiume una strada principale: su un ponte o a guado? E come curva fra due cerchi?"
+ },
+ "46f62b92c4a5": {
+  "en": "Where do guards stand, and how many go together in Sanbi and in Freeish?",
+  "t": "Dove stanno le guardie, e quante vanno insieme a Sanbi e a Freeish?"
  },
  "47927c0b090f": {
   "en": "← Things to walk around",
@@ -55,17 +79,33 @@
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
   "t": "Ciò a cui nessuno ha ancora risposto. Decide Deovandski. Una risposta va nel suo capitolo e nel <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">registro delle idee</a>, e la sua riga lascia questo elenco."
  },
+ "646a1ab7ef54": {
+  "en": "What does an ordinary home look like inside, and how do houses look outside Sanbi and Tolerideme?",
+  "t": "Com'è dentro una casa comune, e che aspetto hanno le case che non sono di Sanbi o di Tolerideme?"
+ },
  "6629088539da": {
   "en": "Are the bandits' levels right in the years before and after 1039 A.G.? They are worked out",
   "t": "I livelli dei banditi sono giusti negli anni prima e dopo il 1039 A.G.? Vengono calcolati"
+ },
+ "6b762adb331c": {
+  "en": "Which way round does the staircase of Sanbi Castle go up? It is drawn from the northeast corner to the northwest one",
+  "t": "Da che parte gira salendo la scalinata del Castello di Sanbi? È disegnata dall'angolo nord-est a quello nord-ovest"
  },
  "733ed4422b18": {
   "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
   "t": "A Sanbi una strada grande è larga 6 metri, e una piccola 3?"
  },
+ "79f7fc7f9286": {
+  "en": "How wide are the streets of the other towns, and what are they made of?",
+  "t": "Quanto sono larghe le strade delle altre città, e di che cosa sono fatte?"
+ },
  "7b053ab47ef9": {
   "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
   "t": "Forway è grande come è disegnata (39 metri per unità), o come servirebbe alla sua gente (circa 22)?"
+ },
+ "88dbbba37e03": {
+  "en": "When do the games get the seasons of the towns, and how does a painted town arrive?",
+  "t": "Quando ricevono i giochi le stagioni delle città, e come arriva una città dipinta?"
  },
  "8cfc90c1a63c": {
   "en": "Which of the 3,760 proposed spots in the layouts are right? They are checked town by town",
@@ -75,9 +115,25 @@
   "en": "At what hour do Wingas leave an embassy?",
   "t": "A che ora i Winga lasciano un'ambasciata?"
  },
+ "91250f2b3c77": {
+  "en": "Should the line of a boat on the map follow the water, as the boats themselves do?",
+  "t": "La linea di una barca sulla mappa dovrebbe seguire l'acqua, come fanno le barche stesse?"
+ },
+ "99c8fb9ac743": {
+  "en": "HusbandOutWorld #543",
+  "t": "HusbandOutWorld #543"
+ },
+ "9e7cf6abfab6": {
+  "en": "Do the heights on the world map count for the mountains, or the ones that the wind uses? And may the ground get finer than one height every 75 km?",
+  "t": "Per le montagne valgono le altezze della mappa del mondo o quelle che usa il vento? E il terreno può diventare più fine di un'altezza ogni 75 km?"
+ },
  "9f1abbf658cc": {
   "en": "Where exactly does somebody stand to see each of the 88 pictures of the novels?",
   "t": "Dove bisogna mettersi esattamente per vedere ognuna delle 88 immagini dei romanzi?"
+ },
+ "a4264977c6b7": {
+  "en": "Where are the 20 people of the World Lore that have no place to stand?",
+  "t": "Dove sono le 20 persone del Lore del mondo che non hanno un posto dove stare?"
  },
  "ab4ab02247f3": {
   "en": "How warm is the desert, and how high are the mountains that the World Lore gives no height for?",
@@ -123,6 +179,10 @@
   "en": "Are all of Sanbi's streets cobblestone, or only the ones by the castle?",
   "t": "Tutte le strade di Sanbi sono di ciottoli, o solo quelle vicino al castello?"
  },
+ "d747233d5f0a": {
+  "en": "How often does a patrol come by, and how many go together? Do Gandew's guards patrol alone?",
+  "t": "Ogni quanto passa una pattuglia, e quanti vanno insieme? Le guardie di Gandew pattugliano da sole?"
+ },
  "daa8736de4f0": {
   "en": "How far does Sanbi's fountain stand from the castle's gate? It is drawn at 11 metres",
   "t": "Quanto dista la fontana di Sanbi dalla porta del castello? È disegnata a 11 metri"
@@ -131,6 +191,18 @@
   "en": "← A map that moves",
   "t": "← Una mappa che si muove"
  },
+ "df8b387fe9ca": {
+  "en": "How many Cruros live in Sanbi? The Atlas has 1 in 100",
+  "t": "Quanti Cruros vivono a Sanbi? L'Atlas ne ha 1 su 100"
+ },
+ "e6e1c0767c27": {
+  "en": "Which way round do the stairs in the towers go up? They are drawn against the clock",
+  "t": "Da che parte girano salendo le scale nelle torri? Sono disegnate in senso antiorario"
+ },
+ "e764b1df3e27": {
+  "en": "Do Sanbi's street lamps stand on every wide road?",
+  "t": "I lampioni di Sanbi stanno su ogni strada larga?"
+ },
  "e94c4aad7af3": {
   "en": "Which of the 4,105 proposed spots in the layouts are right? They are checked town by town",
   "t": "Quali dei 4.105 punti proposti nelle planimetrie sono giusti? Vengono controllati città per città"
@@ -138,6 +210,10 @@
  "ea18b58af56c": {
   "en": "kept current",
   "t": "tenuto aggiornato"
+ },
+ "eceb72617ab5": {
+  "en": "How deep are the houses in the villages of the Tolerideme Kingdom, and do they have one floor or two?",
+  "t": "Quanto sono profonde le case nei villaggi del Regno di Tolerideme, e hanno un piano o due?"
  },
  "fabd04343cd3": {
   "en": "Can weather delay a Winga?",

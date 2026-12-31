@@ -39,6 +39,10 @@
   "en": "So more than three in four items are a suggestion. The editor shows them as such, and they become official one at a time.",
   "t": "つまり、4分の3を超える項目が提案です。エディターはそれとわかるように表示し、1つずつ正式なものになっていきます。"
  },
+ "22eb77cb3e78": {
+  "en": "<strong>Gandew</strong> has a World Lore that says it in words, not in metres. So its three numbers are proposals.",
+  "t": "<strong>ガンデュー</strong>については、世界観はメートルではなく言葉で書いています。だから3つの数字は提案です。"
+ },
  "244020074083": {
   "en": "A town had one market, and what was sold there was left to each game. On 2026-12-30 Deovandski asked \"to have physical locations for the different type of markets\", taken from Sinoi the Fisherman \"alongside common medieval ones like blacksmith\": \"The idea is so that we establish all those points on the actual map.\"",
   "t": "町には市場が一つあり、そこで何を売るかはそれぞれのゲームに任されていました。2026-12-30にDeovandskiは、Sinoi the Fishermanからとって「いろいろな種類の市場に実際の場所を持たせる」こと、「鍛冶屋みたいな中世によくある店も一緒に」と求めました。「そういう地点を全部、本物の地図の上に決めてしまおうという考えだ。」"
@@ -46,6 +50,10 @@
  "2629aa4c3ed2": {
   "en": "<strong>A free spot isn't always a good one.</strong> Vraki-Wanderer, which shows the towns in 3D, soon found a butcher in the water and a fishmonger alone in a field, and Deovandski asked for every shop like these to move to \"a street among the houses of its own town\". So all 339 were measured: how far the water is, how many houses stand around the shop, and how much of the land beside it is fields and woods. 45 of them stood against the water or by themselves, and more had few houses near. The program now looks for a street among the houses first, and 99 shops have moved. Two things came out of it:",
   "t": "<strong>空いた場所が良い場所とはかぎりません。</strong>町を3Dで見せるVraki-Wandererは、すぐに水の中の肉屋と、畑にぽつんと立つ魚屋を見つけ、Deovandskiは、こういう店をすべて「自分の町の家のあいだの通り」に移すよう求めました。そこで339すべてを測りました。水までの距離、店のまわりに立つ家の数、横の土地のどれだけが畑と森か。45は水際か、ぽつんと立っていて、ほかにも近くに家の少ない店がありました。今のプログラムはまず家のあいだの通りを探し、99の店が移りました。そこから二つのことがわかりました。"
+ },
+ "2cb7ee38ce4b": {
+  "en": "The villages have every house in their layout, with an id. The big cities have none, because their thousands of houses are filled in by the picture. A list of them was asked for once, so that a shop in The Lenders of Vraki would stay where it is when a street is redrawn. The <a href=\"#p--shops-and-markets\">shops</a> came first and solved it: each has an id and a spot of its own, and that game now stands its shops there. So the houses stay out of the layouts of the cities until a game needs them (Deovandski's yes, 2026-12-31).",
+  "t": "村のレイアウトには、すべての家がidつきで入っています。大きな都市には1軒もありません。何千もの家は絵のほうが埋めているからです。家のリストがほしいと頼まれたことが一度ありました。通りを描き直しても、The Lenders of Vrakiの店が同じ場所に残るようにするためです。<a href=\"#p--shops-and-markets\">店</a>が先にできて、それで解決しました。どの店にも自分のidと地点があり、あのゲームは今、そこに店を建てています。だから、どれかのゲームに必要になるまで、都市のレイアウトに家は入れません（Deovandskiも賛成、2026-12-31）。"
  },
  "2e361376fcc1": {
   "en": "<strong>Bahyum</strong> is measured by its watchtowers. They are 8 metres across, like the towers of Sanbi Castle.",
@@ -74,6 +82,10 @@
  "44d25b5d1b6d": {
   "en": "Items",
   "t": "項目"
+ },
+ "472cea548674": {
+  "en": "Why the big cities have no list of houses",
+  "t": "大きな都市に家のリストがない理由"
  },
  "499b44c765e9": {
   "en": "Deovandski's own tracking map has big round pictures of the cities, with numbers for the famous places and lines for the streets. Those were traced first. For 17 cities, the main streets and the walls are Deovandski's own.",
@@ -147,6 +159,10 @@
   "en": "<strong>Hifuna</strong> is one camp, about as large as a village of 15 houses.",
   "t": "<strong>ヒフナ</strong>は一つの野営地で、家が15軒の村くらいの大きさです。"
  },
+ "7cb8f09cb161": {
+  "en": "Every place of the two towns also says which level it stands on. One doesn't: Waterfall's Halfway Inn, which hangs between the two.",
+  "t": "2つの町のどの場所にも、どの段に立っているかが書かれています。書かれていないのは1つだけ、2つの段の間にぶら下がっているウォーターフォールの中間の宿です。"
+ },
  "82ffe17fa10e": {
   "en": "Drawing a place shows what the words left open. Some that came up:",
   "t": "場所を描いてみると、言葉が決めていなかったことが見えてきます。出てきたものをいくつか。"
@@ -203,6 +219,10 @@
   "en": "How large is it?",
   "t": "どれくらいの大きさ？"
  },
+ "a797b4aeb088": {
+  "en": "How high is it?",
+  "t": "どのくらいの高さか"
+ },
  "a7be631a6b99": {
   "en": "Towns from above →",
   "t": "上から見た町 →"
@@ -239,6 +259,10 @@
   "en": "A North Tolerideme, the Alcohol District and a harbor area are in the World Lore",
   "t": "ノース・トレリデメ、酒地区、港のあたりは世界観に出てくる"
  },
+ "c2f04b59a2eb": {
+  "en": "Gandew's three terraces and Waterfall's two halves lie one above the other. The picture always showed that, but only the picture knew it: in the layout they were outlines side by side. On 2026-12-31 Deovandski said yes to writing the heights down, so each level now says how many metres it is above the lowest ground of its town.",
+  "t": "ガンデューの3つの段地と、ウォーターフォールの2つの半分は、上下に重なっています。絵はいつもそう描いていましたが、知っていたのは絵だけでした。レイアウトの中では、横に並んだ輪郭でしかなかったのです。2026-12-31、Deovandskiは高さを書き込むことに賛成しました。だから今は、どの段にも、その町のいちばん低い地面から何メートル上かが書かれています。"
+ },
  "c3f6d997ed14": {
   "en": "In the smallest towns a few shops still stand at the edge, right beside the last houses.",
   "t": "いちばん小さな町では、いくつかの店がまだ端、最後の家々のすぐ横に立っています。"
@@ -250,6 +274,10 @@
  "c6ed0a116f01": {
   "en": "<strong>Which town has which</strong> was worked out, not guessed town by town. The game's shops are where the game has them. A trade goes by <a href=\"/white-papers/vraki-atlas/four-hundred-thousand-people/\">the people who live there</a>: a town has a butcher when at least four of its people in the sample are butchers.",
   "t": "<strong>どの町にどの店があるか</strong>は、町ごとに勘で決めたのではなく、計算しました。ゲームの店は、ゲームにある場所にあります。手仕事の店は<a href=\"/white-papers/vraki-atlas/four-hundred-thousand-people/\">そこに住む人々</a>で決まります。見本の人々のうち少なくとも4人が肉屋なら、その町には肉屋があります。"
+ },
+ "c724e705aa58": {
+  "en": "<strong>Waterfall</strong> needed no guess, because its height follows from the World Lore.",
+  "t": "<strong>ウォーターフォール</strong>には推測がいりませんでした。高さが世界観から決まるからです。"
  },
  "cf33e748d810": {
   "en": "Starting from the author's map",

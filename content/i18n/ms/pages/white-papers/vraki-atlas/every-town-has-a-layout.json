@@ -39,6 +39,10 @@
   "en": "So more than three in four items are a suggestion. The editor shows them as such, and they become official one at a time.",
   "t": "Jadi lebih tiga daripada empat item ialah saranan. Penyunting menunjukkannya sebagai saranan, dan satu demi satu menjadi rasmi."
  },
+ "22eb77cb3e78": {
+  "en": "<strong>Gandew</strong> has a World Lore that says it in words, not in metres. So its three numbers are proposals.",
+  "t": "<strong>Gandew</strong> ada Lore Dunia yang menyatakannya dengan kata-kata, bukan dalam meter. Jadi tiga angkanya ialah cadangan."
+ },
  "244020074083": {
   "en": "A town had one market, and what was sold there was left to each game. On 2026-12-30 Deovandski asked \"to have physical locations for the different type of markets\", taken from Sinoi the Fisherman \"alongside common medieval ones like blacksmith\": \"The idea is so that we establish all those points on the actual map.\"",
   "t": "Dahulu sesebuah bandar ada satu pasar, dan apa yang dijual di situ terserah kepada setiap permainan. Pada 2026-12-30 Deovandski meminta “supaya ada lokasi fizikal untuk pelbagai jenis pasar”, diambil daripada Sinoi the Fisherman “bersama yang biasa pada zaman pertengahan seperti tukang besi”: “Ideanya supaya kita tetapkan semua titik itu pada peta yang sebenar.”"
@@ -46,6 +50,10 @@
  "2629aa4c3ed2": {
   "en": "<strong>A free spot isn't always a good one.</strong> Vraki-Wanderer, which shows the towns in 3D, soon found a butcher in the water and a fishmonger alone in a field, and Deovandski asked for every shop like these to move to \"a street among the houses of its own town\". So all 339 were measured: how far the water is, how many houses stand around the shop, and how much of the land beside it is fields and woods. 45 of them stood against the water or by themselves, and more had few houses near. The program now looks for a street among the houses first, and 99 shops have moved. Two things came out of it:",
   "t": "<strong>Tempat kosong tidak semestinya tempat yang baik.</strong> Vraki-Wanderer, yang menunjukkan bandar-bandar dalam 3D, tidak lama kemudian menemui tukang daging di dalam air dan penjual ikan bersendirian di padang, dan Deovandski meminta setiap kedai seperti itu berpindah ke “jalan di antara rumah-rumah bandarnya sendiri”. Jadi kesemua 339 diukur: sejauh mana airnya, berapa banyak rumah berdiri di sekeliling kedai, dan berapa banyak tanah di sebelahnya ialah ladang dan hutan. 45 daripadanya rapat dengan air atau bersendirian, dan lebih banyak lagi yang hanya ada sedikit rumah berdekatan. Kini program itu mencari jalan di antara rumah-rumah dahulu, dan 99 kedai telah berpindah. Dua perkara terbongkar daripadanya:"
+ },
+ "2cb7ee38ce4b": {
+  "en": "The villages have every house in their layout, with an id. The big cities have none, because their thousands of houses are filled in by the picture. A list of them was asked for once, so that a shop in The Lenders of Vraki would stay where it is when a street is redrawn. The <a href=\"#p--shops-and-markets\">shops</a> came first and solved it: each has an id and a spot of its own, and that game now stands its shops there. So the houses stay out of the layouts of the cities until a game needs them (Deovandski's yes, 2026-12-31).",
+  "t": "Kampung-kampung ada setiap rumah dalam susun aturnya, dengan id. Bandar-bandar besar tiada satu pun, kerana beribu-ribu rumahnya diisi oleh gambar. Senarainya pernah diminta sekali, supaya sebuah kedai dalam The Lenders of Vraki kekal di tempatnya apabila jalan dilukis semula. <a href=\"#p--shops-and-markets\">Kedai-kedai</a> datang dahulu dan menyelesaikannya: setiap satu ada id dan tempatnya sendiri, dan permainan itu kini meletakkan kedainya di situ. Jadi rumah-rumah kekal di luar susun atur bandar sehingga ada permainan yang memerlukannya (persetujuan Deovandski, 2026-12-31)."
  },
  "2e361376fcc1": {
   "en": "<strong>Bahyum</strong> is measured by its watchtowers. They are 8 metres across, like the towers of Sanbi Castle.",
@@ -74,6 +82,10 @@
  "44d25b5d1b6d": {
   "en": "Items",
   "t": "Item"
+ },
+ "472cea548674": {
+  "en": "Why the big cities have no list of houses",
+  "t": "Mengapa bandar-bandar besar tiada senarai rumah"
  },
  "499b44c765e9": {
   "en": "Deovandski's own tracking map has big round pictures of the cities, with numbers for the famous places and lines for the streets. Those were traced first. For 17 cities, the main streets and the walls are Deovandski's own.",
@@ -147,6 +159,10 @@
   "en": "<strong>Hifuna</strong> is one camp, about as large as a village of 15 houses.",
   "t": "<strong>Hifuna</strong> ialah satu perkhemahan, kira-kira sebesar kampung dengan 15 buah rumah."
  },
+ "7cb8f09cb161": {
+  "en": "Every place of the two towns also says which level it stands on. One doesn't: Waterfall's Halfway Inn, which hangs between the two.",
+  "t": "Setiap tempat di kedua-dua bandar itu juga menyatakan aras mana ia berada. Satu tidak: Rumah Tumpangan Separuh Jalan di Waterfall, yang tergantung di antara kedua-duanya."
+ },
  "82ffe17fa10e": {
   "en": "Drawing a place shows what the words left open. Some that came up:",
   "t": "Melukis sesuatu tempat menunjukkan apa yang dibiarkan terbuka oleh kata-kata. Antara yang timbul:"
@@ -203,6 +219,10 @@
   "en": "How large is it?",
   "t": "Berapa besarnya?"
  },
+ "a797b4aeb088": {
+  "en": "How high is it?",
+  "t": "Berapa tinggi tempat itu?"
+ },
  "a7be631a6b99": {
   "en": "Towns from above →",
   "t": "Bandar dari atas →"
@@ -239,6 +259,10 @@
   "en": "A North Tolerideme, the Alcohol District and a harbor area are in the World Lore",
   "t": "Sebuah North Tolerideme, Daerah Alkohol dan kawasan pelabuhan ada dalam Lore Dunia"
  },
+ "c2f04b59a2eb": {
+  "en": "Gandew's three terraces and Waterfall's two halves lie one above the other. The picture always showed that, but only the picture knew it: in the layout they were outlines side by side. On 2026-12-31 Deovandski said yes to writing the heights down, so each level now says how many metres it is above the lowest ground of its town.",
+  "t": "Tiga teres Gandew dan dua bahagian Waterfall terletak satu di atas yang lain. Gambarnya sentiasa menunjukkan hal itu, tetapi hanya gambar yang tahu: dalam susun atur, semuanya ialah garis luar yang bersebelahan. Pada 2026-12-31 Deovandski bersetuju supaya ketinggiannya ditulis, jadi kini setiap aras menyatakan berapa meter ia berada di atas tanah paling rendah bandarnya."
+ },
  "c3f6d997ed14": {
   "en": "In the smallest towns a few shops still stand at the edge, right beside the last houses.",
   "t": "Di bandar-bandar terkecil beberapa kedai masih berdiri di pinggir, betul-betul di sebelah rumah-rumah terakhir."
@@ -250,6 +274,10 @@
  "c6ed0a116f01": {
   "en": "<strong>Which town has which</strong> was worked out, not guessed town by town. The game's shops are where the game has them. A trade goes by <a href=\"/white-papers/vraki-atlas/four-hundred-thousand-people/\">the people who live there</a>: a town has a butcher when at least four of its people in the sample are butchers.",
   "t": "<strong>Bandar mana ada yang mana</strong> dikira, bukan diteka bandar demi bandar. Kedai daripada permainan berada di tempat permainan meletakkannya. Sesuatu pekerjaan mengikut <a href=\"/white-papers/vraki-atlas/four-hundred-thousand-people/\">orang yang tinggal di situ</a>: sesebuah bandar ada tukang daging apabila sekurang-kurangnya empat orangnya dalam sampel ialah tukang daging."
+ },
+ "c724e705aa58": {
+  "en": "<strong>Waterfall</strong> needed no guess, because its height follows from the World Lore.",
+  "t": "<strong>Waterfall</strong> tidak memerlukan tekaan, kerana ketinggiannya dapat dikira daripada Lore Dunia."
  },
  "cf33e748d810": {
   "en": "Starting from the author's map",

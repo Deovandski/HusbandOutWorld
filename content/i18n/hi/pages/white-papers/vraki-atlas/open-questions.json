@@ -7,6 +7,18 @@
   "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
   "t": "टॉलरिडीम के क़िले में हॉल के ऊपर की मंज़िलों पर क्या है? वहाँ जो बना है वह एक सुझाव है"
  },
+ "0fbd029ce787": {
+  "en": "What is behind the shut doors in the towers of Sanbi Castle? Six floors have two of them, and the floor with Harry's room has one",
+  "t": "सनबी क़िले की मीनारों में बंद दरवाज़ों के पीछे क्या है? छह मंज़िलों पर ऐसे दो दरवाज़े हैं, और हैरी के कमरे वाली मंज़िल पर एक"
+ },
+ "1029853a080f": {
+  "en": "Answer in",
+  "t": "यहाँ जवाब दें:"
+ },
+ "1478da0d2d2d": {
+  "en": "How high above the foot of the mountain are Gandew's three terraces? The Atlas has 4,000, 4,200 and 5,800 metres",
+  "t": "गैंड्यू के तीनों चबूतरे पहाड़ की तलहटी से कितनी ऊपर हैं? Atlas में 4,000, 4,200 और 5,800 मीटर हैं"
+ },
  "1fc95dcf88cf": {
   "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
   "t": "अल्डेमेरी, बाह्युम, क्रूरो, एंडलेसबॉइल, फ़ुरेयर और हिफ़ूना मीटरों में कितने बड़े हैं? उनके पैमाने अंदाज़े हैं"
@@ -18,6 +30,10 @@
  "2c8e6c042456": {
   "en": "How often does it rain in each climate, and how warm is the desert?",
   "t": "हर जलवायु में कितनी बार बारिश होती है, और रेगिस्तान कितना गर्म है?"
+ },
+ "32afccd2eea0": {
+  "en": "Each question is also in an issue on GitHub, with its options and what each of them leads to. A comment there is enough. The reasons that are still missing in the ideas log are asked in <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>.",
+  "t": "हर सवाल GitHub के एक issue में भी है, अपने विकल्पों के साथ और इसके साथ कि हर विकल्प कहाँ ले जाता है। वहाँ एक टिप्पणी काफ़ी है। विचारों की डायरी में जो कारण अब भी नहीं हैं, वे <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a> में पूछे गए हैं।"
  },
  "3508440466dc": {
   "en": "How empty do the streets get at night?",
@@ -34,6 +50,14 @@
  "3efc281778e6": {
   "en": "How large are the houses in the villages of the Tolerideme Kingdom, and do they have one floor or two?",
   "t": "टॉलरिडीम राज्य के गाँवों में घर कितने बड़े हैं, और उनमें एक मंज़िल है या दो?"
+ },
+ "407497fee918": {
+  "en": "How does a main road cross a river: on a bridge or through a ford? And how does it bend between two circles?",
+  "t": "कोई मुख्य सड़क नदी कैसे पार करती है: पुल से या उथले पानी से? और दो घेरों के बीच वह कैसे मुड़ती है?"
+ },
+ "46f62b92c4a5": {
+  "en": "Where do guards stand, and how many go together in Sanbi and in Freeish?",
+  "t": "पहरेदार कहाँ खड़े होते हैं, और सनबी में और फ़्रीइश में कितने साथ रहते हैं?"
  },
  "47927c0b090f": {
   "en": "← Things to walk around",
@@ -55,17 +79,33 @@
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
   "t": "वे बातें जिनका अभी तक किसी ने जवाब नहीं दिया। फ़ैसला Deovandski का है। जवाब अपने अध्याय में और <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">विचारों की डायरी</a> में जाता है, और उसकी पंक्ति इस सूची से हट जाती है।"
  },
+ "646a1ab7ef54": {
+  "en": "What does an ordinary home look like inside, and how do houses look outside Sanbi and Tolerideme?",
+  "t": "एक आम घर अंदर से कैसा है, और जो घर सनबी या टॉलरिडीम के नहीं हैं वे कैसे दिखते हैं?"
+ },
  "6629088539da": {
   "en": "Are the bandits' levels right in the years before and after 1039 A.G.? They are worked out",
   "t": "क्या 1039 A.G. से पहले और बाद के सालों में डाकुओं के स्तर सही हैं? वे हिसाब से निकाले गए हैं"
+ },
+ "6b762adb331c": {
+  "en": "Which way round does the staircase of Sanbi Castle go up? It is drawn from the northeast corner to the northwest one",
+  "t": "सनबी क़िले की बड़ी सीढ़ी किस तरफ़ ऊपर जाती है? वह उत्तर-पूर्वी कोने से उत्तर-पश्चिमी कोने तक बनाई गई है"
  },
  "733ed4422b18": {
   "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
   "t": "क्या सनबी में बड़ी सड़क 6 मीटर चौड़ी है, और छोटी 3?"
  },
+ "79f7fc7f9286": {
+  "en": "How wide are the streets of the other towns, and what are they made of?",
+  "t": "बाक़ी क़स्बों की सड़कें कितनी चौड़ी हैं, और किस चीज़ से बनी हैं?"
+ },
  "7b053ab47ef9": {
   "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
   "t": "क्या फ़ॉरवे उतना बड़ा है जितना बनाया गया है (एक इकाई में 39 मीटर), या उतना जितना उसके लोगों को चाहिए (क़रीब 22)?"
+ },
+ "88dbbba37e03": {
+  "en": "When do the games get the seasons of the towns, and how does a painted town arrive?",
+  "t": "गेमों को क़स्बों के मौसम कब मिलते हैं, और हाथ से बनाया क़स्बा कैसे पहुँचता है?"
  },
  "8cfc90c1a63c": {
   "en": "Which of the 3,760 proposed spots in the layouts are right? They are checked town by town",
@@ -75,9 +115,25 @@
   "en": "At what hour do Wingas leave an embassy?",
   "t": "विंगा दूतावास से किस समय निकलती हैं?"
  },
+ "91250f2b3c77": {
+  "en": "Should the line of a boat on the map follow the water, as the boats themselves do?",
+  "t": "क्या नक़्शे पर नाव की रेखा पानी के साथ चलनी चाहिए, जैसे नावें ख़ुद चलती हैं?"
+ },
+ "99c8fb9ac743": {
+  "en": "HusbandOutWorld #543",
+  "t": "HusbandOutWorld #543"
+ },
+ "9e7cf6abfab6": {
+  "en": "Do the heights on the world map count for the mountains, or the ones that the wind uses? And may the ground get finer than one height every 75 km?",
+  "t": "पहाड़ों के लिए दुनिया के नक़्शे की ऊँचाइयाँ मानी जाएँ या वे जो हवा इस्तेमाल करती है? और क्या ज़मीन हर 75 किमी पर एक ऊँचाई से ज़्यादा बारीक हो सकती है?"
+ },
  "9f1abbf658cc": {
   "en": "Where exactly does somebody stand to see each of the 88 pictures of the novels?",
   "t": "उपन्यासों की 88 तस्वीरों में से हर एक को देखने के लिए ठीक कहाँ खड़ा होना पड़ता है?"
+ },
+ "a4264977c6b7": {
+  "en": "Where are the 20 people of the World Lore that have no place to stand?",
+  "t": "संसार के वे 20 लोग कहाँ हैं जिनके खड़े होने की कोई जगह नहीं है?"
  },
  "ab4ab02247f3": {
   "en": "How warm is the desert, and how high are the mountains that the World Lore gives no height for?",
@@ -123,6 +179,10 @@
   "en": "Are all of Sanbi's streets cobblestone, or only the ones by the castle?",
   "t": "क्या सनबी की सारी गलियाँ गोल पत्थरों की हैं, या सिर्फ़ क़िले के पास वाली?"
  },
+ "d747233d5f0a": {
+  "en": "How often does a patrol come by, and how many go together? Do Gandew's guards patrol alone?",
+  "t": "गश्त कितनी बार गुज़रती है, और कितने लोग साथ चलते हैं? क्या गैंड्यू के पहरेदार अकेले गश्त लगाते हैं?"
+ },
  "daa8736de4f0": {
   "en": "How far does Sanbi's fountain stand from the castle's gate? It is drawn at 11 metres",
   "t": "सनबी का फ़व्वारा क़िले के फाटक से कितनी दूर है? वह 11 मीटर पर बनाया गया है"
@@ -131,6 +191,18 @@
   "en": "← A map that moves",
   "t": "← एक नक़्शा जो चलता है"
  },
+ "df8b387fe9ca": {
+  "en": "How many Cruros live in Sanbi? The Atlas has 1 in 100",
+  "t": "सनबी में कितने क्रूरो रहते हैं? Atlas में 100 में 1 है"
+ },
+ "e6e1c0767c27": {
+  "en": "Which way round do the stairs in the towers go up? They are drawn against the clock",
+  "t": "मीनारों की सीढ़ियाँ किस तरफ़ ऊपर जाती हैं? वे घड़ी की उलटी दिशा में बनाई गई हैं"
+ },
+ "e764b1df3e27": {
+  "en": "Do Sanbi's street lamps stand on every wide road?",
+  "t": "क्या सनबी की सड़क-बत्तियाँ हर चौड़ी सड़क पर हैं?"
+ },
  "e94c4aad7af3": {
   "en": "Which of the 4,105 proposed spots in the layouts are right? They are checked town by town",
   "t": "लेआउट की 4,105 सुझाई हुई जगहों में से कौन-सी सही हैं? उन्हें एक-एक क़स्बा करके जाँचा जा रहा है"
@@ -138,6 +210,10 @@
  "ea18b58af56c": {
   "en": "kept current",
   "t": "लगातार अपडेट"
+ },
+ "eceb72617ab5": {
+  "en": "How deep are the houses in the villages of the Tolerideme Kingdom, and do they have one floor or two?",
+  "t": "टॉलरिडीम राज्य के गाँवों में घर कितने गहरे हैं, और उनमें एक मंज़िल है या दो?"
  },
  "fabd04343cd3": {
   "en": "Can weather delay a Winga?",

@@ -39,6 +39,10 @@
   "en": "So more than three in four items are a suggestion. The editor shows them as such, and they become official one at a time.",
   "t": "إذن أكثر من ثلاثة عناصر من كل أربعة اقتراحات. يعرضها المحرر على أنها كذلك، وتصبح رسمية واحدًا بعد آخر."
  },
+ "22eb77cb3e78": {
+  "en": "<strong>Gandew</strong> has a World Lore that says it in words, not in metres. So its three numbers are proposals.",
+  "t": "<strong>غانديو</strong> يصفها عالم القصة بالكلمات لا بالأمتار. لذلك فأرقامها الثلاثة مقترحات."
+ },
  "244020074083": {
   "en": "A town had one market, and what was sold there was left to each game. On 2026-12-30 Deovandski asked \"to have physical locations for the different type of markets\", taken from Sinoi the Fisherman \"alongside common medieval ones like blacksmith\": \"The idea is so that we establish all those points on the actual map.\"",
   "t": "كان للبلدة سوق واحد، وكان ما يُباع فيه متروكًا لكل لعبة. وفي 2026-12-30 طلب Deovandski «أن تكون هناك مواقع فعلية لأنواع الأسواق المختلفة»، مأخوذة من Sinoi the Fisherman «إلى جانب الأنواع الشائعة في العصور الوسطى مثل الحداد»: «الفكرة أن نثبّت كل تلك النقاط على الخريطة الفعلية»."
@@ -46,6 +50,10 @@
  "2629aa4c3ed2": {
   "en": "<strong>A free spot isn't always a good one.</strong> Vraki-Wanderer, which shows the towns in 3D, soon found a butcher in the water and a fishmonger alone in a field, and Deovandski asked for every shop like these to move to \"a street among the houses of its own town\". So all 339 were measured: how far the water is, how many houses stand around the shop, and how much of the land beside it is fields and woods. 45 of them stood against the water or by themselves, and more had few houses near. The program now looks for a street among the houses first, and 99 shops have moved. Two things came out of it:",
   "t": "<strong>الموضع الخالي ليس دائمًا موضعًا جيدًا.</strong> سرعان ما وجد Vraki-Wanderer، الذي يعرض البلدات بأبعاد ثلاثية، جزارًا في الماء وبائع سمك وحيدًا في حقل، وطلب Deovandski أن ينتقل كل متجر كهذا إلى «شارع بين بيوت بلدته هو». فقيست المتاجر الـ339 كلها: كم يبعد الماء، وكم بيتًا يقف حول المتجر، وكم من الأرض المجاورة له حقول وغابات. كان 45 منها ملاصقًا للماء أو منعزلًا، وكان حول عدد أكبر بيوت قليلة. يبحث البرنامج الآن أولًا عن شارع بين البيوت، وقد انتقل 99 متجرًا. وتبيّن من ذلك أمران:"
+ },
+ "2cb7ee38ce4b": {
+  "en": "The villages have every house in their layout, with an id. The big cities have none, because their thousands of houses are filled in by the picture. A list of them was asked for once, so that a shop in The Lenders of Vraki would stay where it is when a street is redrawn. The <a href=\"#p--shops-and-markets\">shops</a> came first and solved it: each has an id and a spot of its own, and that game now stands its shops there. So the houses stay out of the layouts of the cities until a game needs them (Deovandski's yes, 2026-12-31).",
+  "t": "القرى كل بيوتها موجودة في مخططاتها، ولكل بيت id. أما المدن الكبيرة فليس فيها أي بيت، لأن الصورة هي التي تملأ آلاف بيوتها. طُلبت قائمة بها مرة، كي يبقى متجر في The Lenders of Vraki في مكانه حين يُعاد رسم شارع. لكن <a href=\"#p--shops-and-markets\">المتاجر</a> جاءت أولًا وحلّت الأمر: لكل منها id ونقطة خاصة به، وتلك اللعبة تضع متاجرها هناك الآن. لذلك تبقى البيوت خارج مخططات المدن إلى أن تحتاج إليها لعبة (موافقة Deovandski، 2026-12-31)."
  },
  "2e361376fcc1": {
   "en": "<strong>Bahyum</strong> is measured by its watchtowers. They are 8 metres across, like the towers of Sanbi Castle.",
@@ -74,6 +82,10 @@
  "44d25b5d1b6d": {
   "en": "Items",
   "t": "العناصر"
+ },
+ "472cea548674": {
+  "en": "Why the big cities have no list of houses",
+  "t": "لماذا لا توجد قائمة بيوت للمدن الكبيرة"
  },
  "499b44c765e9": {
   "en": "Deovandski's own tracking map has big round pictures of the cities, with numbers for the famous places and lines for the streets. Those were traced first. For 17 cities, the main streets and the walls are Deovandski's own.",
@@ -147,6 +159,10 @@
   "en": "<strong>Hifuna</strong> is one camp, about as large as a village of 15 houses.",
   "t": "<strong>هيفونا</strong> مخيم واحد، بحجم قرية من 15 بيتًا تقريبًا."
  },
+ "7cb8f09cb161": {
+  "en": "Every place of the two towns also says which level it stands on. One doesn't: Waterfall's Halfway Inn, which hangs between the two.",
+  "t": "كل مكان في البلدتين يذكر أيضًا على أي مستوى يقع. واحد فقط لا يذكر ذلك: نُزل منتصف الطريق في ووترفول، المعلّق بين المستويين."
+ },
  "82ffe17fa10e": {
   "en": "Drawing a place shows what the words left open. Some that came up:",
   "t": "رسم مكان يكشف ما تركته الكلمات مفتوحًا. بعض ما ظهر:"
@@ -203,6 +219,10 @@
   "en": "How large is it?",
   "t": "ما حجمها؟"
  },
+ "a797b4aeb088": {
+  "en": "How high is it?",
+  "t": "على أي ارتفاع يقع ذلك؟"
+ },
  "a7be631a6b99": {
   "en": "Towns from above →",
   "t": "البلدات من الأعلى ←"
@@ -239,6 +259,10 @@
   "en": "A North Tolerideme, the Alcohol District and a harbor area are in the World Lore",
   "t": "نورث توليريديمي وحي الكحول ومنطقة ميناء مذكورة في عالم القصة"
  },
+ "c2f04b59a2eb": {
+  "en": "Gandew's three terraces and Waterfall's two halves lie one above the other. The picture always showed that, but only the picture knew it: in the layout they were outlines side by side. On 2026-12-31 Deovandski said yes to writing the heights down, so each level now says how many metres it is above the lowest ground of its town.",
+  "t": "شرفات غانديو الثلاث ونصفا ووترفول يقع بعضها فوق بعض. أظهرت الصورة ذلك دائمًا، لكن الصورة وحدها كانت تعرفه: ففي المخطط كانت حدودًا متجاورة. وفي 2026-12-31 وافق Deovandski على تدوين الارتفاعات، فصار كل مستوى يذكر كم مترًا يرتفع عن أخفض أرض في بلدته."
+ },
  "c3f6d997ed14": {
   "en": "In the smallest towns a few shops still stand at the edge, right beside the last houses.",
   "t": "في أصغر البلدات ما زالت بضعة متاجر تقف عند الحافة، بجوار آخر البيوت مباشرة."
@@ -250,6 +274,10 @@
  "c6ed0a116f01": {
   "en": "<strong>Which town has which</strong> was worked out, not guessed town by town. The game's shops are where the game has them. A trade goes by <a href=\"/white-papers/vraki-atlas/four-hundred-thousand-people/\">the people who live there</a>: a town has a butcher when at least four of its people in the sample are butchers.",
   "t": "<strong>أي بلدة لديها ماذا</strong> أمر حُسب ولم يُخمَّن بلدةً بلدة. متاجر اللعبة موجودة حيث تضعها اللعبة. أما الحرفة فتتبع <a href=\"/white-papers/vraki-atlas/four-hundred-thousand-people/\">الناس الذين يعيشون هناك</a>: يكون للبلدة جزار حين يكون أربعة على الأقل من أهلها في العينة جزارين."
+ },
+ "c724e705aa58": {
+  "en": "<strong>Waterfall</strong> needed no guess, because its height follows from the World Lore.",
+  "t": "<strong>ووترفول</strong> لم تحتج إلى تخمين، لأن ارتفاعها يُستنتج من عالم القصة."
  },
  "cf33e748d810": {
   "en": "Starting from the author's map",
