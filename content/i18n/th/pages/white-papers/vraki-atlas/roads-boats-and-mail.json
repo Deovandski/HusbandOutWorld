@@ -1,11 +1,59 @@
 {
+ "0006d402a754": {
+  "en": "Of the 136 pairs of embassies, 31 got slower with this first change. Triangle, on its own peninsula, changed the most:",
+  "t": "จากสถานทูต 136 คู่ มี 31 คู่ที่ช้าลงเพราะการเปลี่ยนแปลงแรกนี้ ไทรแองเกิลซึ่งอยู่ลำพังบนคาบสมุทรของตัวเองเปลี่ยนมากที่สุด:"
+ },
+ "01b646a0cd7b": {
+  "en": "The nearest embassy of a place didn't change. Somebody walks or sails to it, and they may cross the ocean.",
+  "t": "สถานทูตที่ใกล้ที่สุดของแต่ละที่ไม่ได้เปลี่ยน คนเดินหรือแล่นเรือไปที่นั่น และคนข้ามมหาสมุทรได้"
+ },
+ "054a3175783e": {
+  "en": "<strong>The open ocean</strong> needed a border. A Winga flies about 130 km a day, so open ocean is any road circle farther from land than that. The rule was tried with 115 km too, and gave the same days.",
+  "t": "<strong>มหาสมุทรเปิด</strong>ต้องมีเส้นเขต วิงกาบินได้ราว 130 กม. ต่อวัน มหาสมุทรเปิดจึงคือวงบนถนนใดก็ตามที่อยู่ไกลจากแผ่นดินกว่านั้น กฎนี้ลองกับ 115 กม. ด้วย และได้จำนวนวันเท่ากัน"
+ },
+ "07d17fa1d47e": {
+  "en": "Days before",
+  "t": "จำนวนวันเดิม"
+ },
+ "09ad9df4a1fd": {
+  "en": "3 days",
+  "t": "3 วัน"
+ },
  "0aef5375b85b": {
   "en": "Mail that takes its time",
   "t": "จดหมายที่ต้องใช้เวลา"
  },
+ "0bc40260ab34": {
+  "en": "To count it, take the road circles that a letter would fly on a day. When there is a storm or snow at noon over one of them, the Winga waits, at the last stop before it or at home. The day after, it flies on whatever the weather. So a letter never takes more than twice its days, and there are no storms to add up by hand: the date is enough.",
+  "t": "วิธีนับคือดูวงบนถนนที่จดหมายจะบินผ่านในวันหนึ่ง ถ้าตอนเที่ยงวันมีพายุหรือหิมะเหนือวงใดวงหนึ่ง วิงกาจะรอ ที่จุดพักสุดท้ายก่อนถึงวงนั้นหรือที่บ้าน วันถัดมามันจะบินต่อไม่ว่าอากาศจะเป็นอย่างไร จดหมายจึงไม่เคยใช้เวลาเกินสองเท่าของจำนวนวันปกติ และไม่ต้องบวกพายุด้วยมือ: แค่วันที่ก็พอ"
+ },
+ "0d9f843465bb": {
+  "en": "Freeish to Old Fuhrair",
+  "t": "ฟรีอิชไปโอลด์ฟูแรร์"
+ },
+ "0ddbe1c2cece": {
+  "en": "Between all the embassies, a letter is on time a little more than half of the time, and loses not quite a day on average. The letter in volume 3 still takes its three days, because no storm lies on its way that week.",
+  "t": "ระหว่างสถานทูตทั้งหมด จดหมายตรงเวลาเกินครึ่งเล็กน้อย และเสียเวลาเฉลี่ยไม่ถึงหนึ่งวัน จดหมายในเล่ม 3 ยังใช้เวลาสามวันเหมือนเดิม เพราะสัปดาห์นั้นไม่มีพายุขวางทาง"
+ },
  "148d43e0a780": {
   "en": "So the rule was added to the lore, for all games at once:",
   "t": "กฎนี้จึงถูกเพิ่มลงในเนื้อเรื่อง สำหรับทุกเกมพร้อมกัน:"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14 วัน"
+ },
+ "196bea169530": {
+  "en": "Travellers and Wingas already shared the roads and their circles, but who may go where was kept in several rules. Deovandski asked for \"an universal pathing system shared by winga and the current pathing system, but each pathing will have attributes such what can/cannot travel, danger etc...\" (2026-12-26).",
+  "t": "คนเดินทางกับวิงกาใช้ถนนและวงร่วมกันอยู่แล้ว แต่ใครไปที่ไหนได้บ้างกระจายอยู่ในกฎหลายข้อ Deovandski ขอ “ระบบเส้นทางสากลที่วิงกากับระบบเส้นทางปัจจุบันใช้ร่วมกัน แต่แต่ละเส้นทางจะมีคุณสมบัติ เช่น อะไรเดินทางได้/ไม่ได้ อันตราย ฯลฯ...” (2026-12-26)"
+ },
+ "1ad787ec5aa5": {
+  "en": "The way a Winga flies",
+  "t": "วิงกาบินอย่างไร"
+ },
+ "23cd4fdddff4": {
+  "en": "<strong>One Way Camp</strong> in Hifuna has no embassy, but it has a flight of its own to and from Wingarest, \"so that camp can receive/send messages\".",
+  "t": "<strong>แคมป์ทางเดียว</strong>ในฮิฟูนาไม่มีสถานทูต แต่มีเที่ยวบินของตัวเองไปกลับวิงกาเรสต์ “เพื่อให้แคมป์นั้นรับ/ส่งข้อความได้”"
  },
  "2d440563b774": {
   "en": "← Four hundred thousand people",
@@ -14,6 +62,10 @@
  "2d48e441fa7a": {
   "en": "A Winga flies two road circles a day, twice as fast as a traveller.",
   "t": "วิงกาบินได้วันละสองวงบนถนน เร็วเป็นสองเท่าของนักเดินทาง"
+ },
+ "3007054e7785": {
+  "en": "<strong>Danger is looked up, not written on the path.</strong> The bandits change with the years (chapter 12), so a stretch says which ground it crosses, and the year gives the level.",
+  "t": "<strong>อันตรายให้ค้นหาเอา ไม่ได้เขียนไว้บนเส้นทาง</strong> โจรเปลี่ยนไปตามปี (บทที่ 12) ช่วงหนึ่งจึงบอกว่าตัดผ่านพื้นที่ไหน แล้วปีเป็นตัวบอกระดับ"
  },
  "3262dda57e2b": {
   "en": "Days there",
@@ -31,9 +83,29 @@
   "en": "Sanbi to Forway",
   "t": "ซันบีไปฟอร์เวย์"
  },
+ "429476830de7": {
+  "en": "<strong>Cruro</strong> was left out at first: no Winga flew through it.",
+  "t": "<strong>ครูโร</strong>ถูกตัดออกในตอนแรก: ไม่มีวิงกาตัวไหนบินผ่าน"
+ },
+ "4334f59a92ee": {
+  "en": "<strong>The open desert</strong> was already right. The roads through it pass the seven Sunpathing Towers, so a Winga that keeps to the road keeps to the towers.",
+  "t": "<strong>ทะเลทรายเปิด</strong>ถูกต้องอยู่แล้ว ถนนที่ตัดผ่านไปทางหอคอยซันพาทธิงทั้งเจ็ด วิงกาที่บินตามถนนจึงบินตามหอคอยไปด้วย"
+ },
+ "4790fde717ff": {
+  "en": "Wingas leave once a day, at Sunnulow, in the middle of the afternoon (Deovandski, 2026-12-26). In volume 3 the embassy in Sanbi does it that way.",
+  "t": "วิงกาออกเดินทางวันละครั้ง ตอนซันนุโลว์ กลางช่วงบ่าย (Deovandski, 2026-12-26) ในเล่ม 3 สถานทูตในซันบีก็ทำแบบนั้น"
+ },
+ "488d8aa53bf2": {
+  "en": "10 days",
+  "t": "10 วัน"
+ },
  "4afe66dd7b80": {
   "en": "The roads on Deovandski's world map have small circles along them, 340 in all. They are the world's own way to measure a journey. Two short rulings made them the base of everything else: \"1 circle = 1 day\" and \"1 circle = 1 night\". A circle is a day's stage, and people sleep where it ends.",
   "t": "ถนนบนแผนที่โลกของ Deovandski มีวงเล็กๆ อยู่ตามทาง รวมทั้งหมด 340 วง นี่คือวิธีวัดการเดินทางของโลกนี้เอง คำตัดสินสั้นๆ สองข้อทำให้มันเป็นฐานของทุกอย่างที่เหลือ: “1 วง = 1 วัน” และ “1 วง = 1 คืน” หนึ่งวงคือระยะเดินทางหนึ่งวัน และผู้คนนอนตรงที่มันสิ้นสุด"
+ },
+ "4b4817b2b42e": {
+  "en": "At first the rule only counted circles, so a letter to Triangle crossed the open ocean, because that was the fewest. Deovandski looked at the map with the moving Wingas and corrected it: \"they do not travel over open ocean, or on open desert (use the sunpathing towers to guide the winga)\", and \"Wingas follow the main roads as well as there is rest stops along the way\" (2026-12-26).",
+  "t": "ตอนแรกกฎนับแค่จำนวนวง จดหมายไปไทรแองเกิลจึงข้ามมหาสมุทรเปิด เพราะทางนั้นมีวงน้อยที่สุด Deovandski ดูแผนที่ที่วิงกากำลังเคลื่อนไหวแล้วแก้ไข: “พวกมันไม่เดินทางเหนือมหาสมุทรเปิด หรือเหนือทะเลทรายเปิด (ใช้หอคอยซันพาทธิงนำทางวิงกา)” และ “วิงกาบินตามถนนสายหลัก แล้วก็มีจุดพักระหว่างทางด้วย” (2026-12-26)"
  },
  "55676f288617": {
   "en": "decided, 2026-12-12 to 2026-12-27, with a few questions left",
@@ -43,9 +115,41 @@
   "en": "Where no shared boat goes",
   "t": "ที่ที่เรือรวมไม่ไป"
  },
+ "593689835e23": {
+  "en": "<strong>From Bahyum to Tolerideme</strong> there is one more way, \"in the most direct manner\", and it isn't for letters. The castle there has moods, and a village next to it keeps track of them. Tolerideme's embassy and kingdom want \"to know the current castle mood and prep for it\".",
+  "t": "<strong>จากบาฮยุมไปโทเลอริดีม</strong>ยังมีอีกทางหนึ่ง “แบบที่ตรงที่สุด” และไม่ได้มีไว้สำหรับจดหมาย ปราสาทที่บาฮยุมมีอารมณ์ และหมู่บ้านข้างๆ คอยจดบันทึกไว้ สถานทูตและอาณาจักรของโทเลอริดีมอยาก “รู้อารมณ์ปัจจุบันของปราสาทและเตรียมตัวรับมือ”"
+ },
  "59b586389dc7": {
   "en": "Trade and the two kinds of prices →",
   "t": "การค้าและราคาสองแบบ →"
+ },
+ "6447375004f9": {
+  "en": "6 days",
+  "t": "6 วัน"
+ },
+ "6540cacd02fc": {
+  "en": "A Winga flies two circles a day, so with a stop at least every second circle there is one for every day of flying. At a stop somebody hands the letters to a fresh Winga, and they go on through the night (chapter 13). Inns, lighthouses, villages and the Sunpathing Towers cover about two thirds of the stops that takes, and small Winga Rests the others. 44 stops were drawn on one map with all the ways. Looking at it, Deovandski kept most of them, moved a few, and changed some of the ways (2026-12-26):",
+  "t": "วิงกาบินวันละสองวง ถ้ามีจุดพักอย่างน้อยทุกสองวง ก็จะมีจุดพักสำหรับทุกวันที่บิน ที่จุดพักมีคนส่งจดหมายต่อให้วิงกาที่ยังสดชื่น แล้วจดหมายก็เดินทางต่อตลอดคืน (บทที่ 13) โรงเตี๊ยม ประภาคาร หมู่บ้าน และหอคอยซันพาทธิงครอบคลุมราวสองในสามของจุดพักที่ต้องใช้ ที่เหลือเป็นที่พักเล็กๆ ของวิงกา จุดพัก 44 จุดถูกวาดลงบนแผนที่เดียวพร้อมทางทั้งหมด เมื่อดูแล้ว Deovandski เก็บส่วนใหญ่ไว้ ย้ายบางจุด และเปลี่ยนบางทาง (2026-12-26):"
+ },
+ "68bd0634bc25": {
+  "en": "<strong>To Tastyleaf</strong> they fly from Wingarest, with a stop at the Great Cluster, an old mountain of mud houses where Wingas live, and one in Cruro, at the guest hut of the Half-Cruro guild. The guest hut moved for it, to \"the most properous 'island' in the cruro land\". The tribe there has a \"close connection\" with the guild, \"which is their job to maintain this winga rest stop in order to connect to Tastyleaf\".",
+  "t": "<strong>ไปเทสตีลีฟ</strong> พวกมันบินจากวิงกาเรสต์ พักหนึ่งครั้งที่เดอะเกรตคลัสเตอร์ ภูเขาเก่าแก่ที่เต็มไปด้วยบ้านโคลนซึ่งวิงกาอาศัยอยู่ และอีกครั้งในครูโร ที่กระท่อมรับแขกของกิลด์ฮาล์ฟครูโร กระท่อมรับแขกย้ายไปเพื่อการนี้ ไปอยู่ที่ “‘เกาะ’ ที่รุ่งเรืองที่สุดในดินแดนครูโร” เผ่าที่นั่นมี “ความสัมพันธ์ใกล้ชิด” กับกิลด์ “และเป็นหน้าที่ของพวกเขาที่จะดูแลจุดพักวิงกานี้เพื่อเชื่อมต่อไปเทสตีลีฟ”"
+ },
+ "6f5342386664": {
+  "en": "Forway to Tastyleaf",
+  "t": "ฟอร์เวย์ไปเทสตีลีฟ"
+ },
+ "754560fb9d71": {
+  "en": "A storm or snow on the way holds a letter up for a day, and each one costs a day of its own (Deovandski, 2026-12-26). The weather comes from the date (chapter 11), so every game gets the same delay on the same day. The rule waited for that weather, and became official with it on 2026-12-27.",
+  "t": "พายุหรือหิมะระหว่างทางทำให้จดหมายช้าไปหนึ่งวัน และแต่ละครั้งเสียหนึ่งวันของมันเอง (Deovandski, 2026-12-26) สภาพอากาศมาจากวันที่ (บทที่ 11) ทุกเกมจึงล่าช้าเท่ากันในวันเดียวกัน กฎนี้รอสภาพอากาศนั้นอยู่ และกลายเป็นทางการพร้อมกันเมื่อ 2026-12-27"
+ },
+ "76d24cfc0a51": {
+  "en": "Days now",
+  "t": "จำนวนวันตอนนี้"
+ },
+ "797272a3d9c9": {
+  "en": "Tastyleaf paid for the change at Cruro: its letters followed the long east coast, where there wasn't a single rest stop. Six were proposed. Seeing them on the map, Deovandski took that whole way out again, and drew two new ones on the picture:",
+  "t": "ผู้ที่ต้องจ่ายให้การเปลี่ยนแปลงที่ครูโรคือเทสตีลีฟ: จดหมายของที่นั่นไปตามชายฝั่งตะวันออกอันยาวไกล ซึ่งไม่มีจุดพักเลยสักจุด มีการเสนอหกจุด เมื่อเห็นบนแผนที่ Deovandski ก็เอาทางนั้นออกทั้งสาย แล้ววาดทางใหม่สองสายลงบนภาพ:"
  },
  "7a0faccba761": {
   "en": "The shared boat from Sanbi to Tastyleaf takes the ocean, which is slower. A private boat may cut through Cruro.",
@@ -59,9 +163,25 @@
   "en": "Winga mail flies only between embassies (Deovandski, 2026-12-26). A letter to a place without one, such as Cruro, waits at the nearest embassy town, and somebody has to pick it up there.",
   "t": "จดหมายวิงกาบินระหว่างสถานทูตเท่านั้น (Deovandski, 2026-12-26) จดหมายถึงที่ที่ไม่มีสถานทูตอย่างครูโรจะรออยู่ที่เมืองที่มีสถานทูตใกล้ที่สุด และต้องมีคนไปรับที่นั่น"
  },
+ "7bde20e46aaa": {
+  "en": "The castle's mood takes 3 days to Tolerideme, so what lands there is the mood of three days ago. That is the same delay as for everybody else.",
+  "t": "อารมณ์ของปราสาทใช้เวลา 3 วันกว่าจะถึงโทเลอริดีม สิ่งที่ไปถึงที่นั่นจึงเป็นอารมณ์เมื่อสามวันก่อน ช้าเท่ากับที่ทุกคนเจอ"
+ },
+ "8011fc776427": {
+  "en": "Tried on every day from 1020 to 1050 A.G.:",
+  "t": "ลองกับทุกวันตั้งแต่ 1020 ถึง 1050 A.G.:"
+ },
+ "85b978fbae46": {
+  "en": "<strong>To Tolerideme and Waterfall</strong> they leave the road from Forway at a small village and fly straight over the lake to Tofame, and from there by Totame or Topame. No letter goes past Bahyum anymore.",
+  "t": "<strong>ไปโทเลอริดีมและวอเตอร์ฟอลล์</strong> พวกมันออกจากถนนที่มาจากฟอร์เวย์ตรงหมู่บ้านเล็กๆ แห่งหนึ่ง แล้วบินตรงข้ามทะเลสาบไปโทฟาเม และจากที่นั่นผ่านโททาเมหรือโทปาเม ไม่มีจดหมายผ่านบาฮยุมอีกแล้ว"
+ },
  "881d9319795a": {
   "en": "Nobody knows what a letter says before it lands.",
   "t": "ไม่มีใครรู้ว่าจดหมายเขียนว่าอะไรก่อนที่มันจะลงจอด"
+ },
+ "896807f486f6": {
+  "en": "Waterfall to Tastyleaf",
+  "t": "วอเตอร์ฟอลล์ไปเทสตีลีฟ"
  },
  "89d85ee2abd9": {
   "en": "The road circle",
@@ -71,25 +191,53 @@
   "en": "Forway to Gandew",
   "t": "ฟอร์เวย์ไปแกนดิว"
  },
+ "8c1fcbba4ba3": {
+  "en": "Wingarest to Tastyleaf",
+  "t": "วิงกาเรสต์ไปเทสตีลีฟ"
+ },
  "8c88a6d756ff": {
   "en": "From that follow the fares. A traveller pays by the circle, 3 Pearls on the roads between the kingdoms and 5 on all others. A private wagon costs more and comes with guards. Walking is free, takes longer, and gets a person into more trouble.",
   "t": "ค่าโดยสารก็มาจากตรงนั้น นักเดินทางจ่ายตามวง 3 เพิร์ลบนถนนระหว่างอาณาจักร และ 5 บนถนนอื่นทั้งหมด เกวียนส่วนตัวแพงกว่าและมีคนคุ้มกันมาด้วย การเดินไม่เสียเงิน ใช้เวลานานกว่า และเจอเรื่องเดือดร้อนมากกว่า"
+ },
+ "8cc9ae7dfc81": {
+  "en": "Forway to Old Fuhrair",
+  "t": "ฟอร์เวย์ไปโอลด์ฟูแรร์"
  },
  "8e71ff082a3e": {
   "en": "The data doesn't list roads. It lists three places, and every road that starts or ends there follows. A new road to Cruro will be right without anybody thinking of it.",
   "t": "ข้อมูลไม่ได้ลงรายการถนน มันลงรายการสถานที่สามแห่ง และถนนทุกเส้นที่เริ่มหรือจบที่นั่นก็เป็นไปตามนั้น ถนนสายใหม่ไปครูโรจะถูกต้องเองโดยไม่มีใครต้องนึกถึง"
  },
+ "962cdf5da06a": {
+  "en": "Without storms",
+  "t": "เมื่อไม่มีพายุ"
+ },
  "9ef623ceade2": {
   "en": "The rule could be tested on the books. In volume 3 a letter goes from Sanbi to Forway, and the dates in the text give three days, the same as the rule.",
   "t": "กฎนี้ทดสอบกับหนังสือได้ ในเล่ม 3 มีจดหมายฉบับหนึ่งไปจากซันบีถึงฟอร์เวย์ และวันที่ในเนื้อหาให้ผลเป็นสามวัน เท่ากับกฎ"
+ },
+ "a4a28fe2fe22": {
+  "en": "16 days",
+  "t": "16 วัน"
  },
  "a910aa2f75a7": {
   "en": "decided, 2026-12-12 to 2026-12-26, with a few questions left",
   "t": "ตัดสินแล้ว 2026-12-12 ถึง 2026-12-26 เหลือคำถามอยู่ไม่กี่ข้อ"
  },
+ "a92b5649da70": {
+  "en": "<strong>To Endlessfog</strong> they take \"a more direct route\" from Otherside, \"with a stop by the lighthouse in the way\", instead of the sea lane.",
+  "t": "<strong>ไปเอนด์เลสฟอก</strong> พวกมันใช้ “เส้นทางที่ตรงกว่า” จากอาเธอร์ไซด์ “โดยแวะที่ประภาคารระหว่างทาง” แทนเส้นทางเดินเรือ"
+ },
+ "a9e48321f140": {
+  "en": "Flatland to Old Fuhrair",
+  "t": "แฟลตแลนด์ไปโอลด์ฟูแรร์"
+ },
  "aa527ec9cdcc": {
   "en": "Days until the answer",
   "t": "จำนวนวันจนได้คำตอบ"
+ },
+ "ad0ac7e91b46": {
+  "en": "12 days",
+  "t": "12 วัน"
  },
  "b671b46c84fa": {
   "en": "Two things are still open: at what hour Wingas leave, and whether weather can delay them.",
@@ -99,13 +247,29 @@
   "en": "Counting turned out to have a trap. Two roads can share a circle outside a town, and a letter can change roads there without going into the town. A program that counts from town to town gets a day too much on some pairs. So the days between every two embassies, and the nearest embassy of every other place, are worked out once and published. A game only has to look them up.",
   "t": "การนับกลับมีกับดัก ถนนสองเส้นใช้วงเดียวกันนอกเมืองได้ และจดหมายเปลี่ยนถนนตรงนั้นได้โดยไม่ต้องเข้าเมือง โปรแกรมที่นับจากเมืองสู่เมืองจะได้เกินมาหนึ่งวันในบางคู่ ดังนั้นจำนวนวันระหว่างสถานทูตทุกคู่ และสถานทูตที่ใกล้ที่สุดของที่อื่นทุกแห่ง จึงคำนวณครั้งเดียวแล้วเผยแพร่ เกมแค่เปิดดูก็พอ"
  },
+ "ba23a0717296": {
+  "en": "Storms",
+  "t": "พายุ"
+ },
  "be27d5c3d2a4": {
   "en": "Days are rounded up, and no letter takes less than one.",
   "t": "จำนวนวันปัดขึ้น และไม่มีจดหมายไหนใช้เวลาน้อยกว่าหนึ่งวัน"
  },
+ "be78c12412af": {
+  "en": "<strong>The attributes are on each stretch between two circles, not on a whole road.</strong> Roads share circles, so a whole road would say two things about the same ground.",
+  "t": "<strong>คุณสมบัติอยู่ที่แต่ละช่วงระหว่างสองวง ไม่ใช่ที่ถนนทั้งสาย</strong> ถนนใช้วงร่วมกัน ถ้าใส่ไว้ที่ถนนทั้งสายก็จะพูดสองอย่างเกี่ยวกับพื้นที่เดียวกัน"
+ },
+ "c34800173993": {
+  "en": "Three things were changed in that idea before it was built, and he agreed (\"Architecture makes sense. go for it\"):",
+  "t": "ความคิดนั้นถูกเปลี่ยนสามอย่างก่อนสร้าง และ Deovandski ก็เห็นด้วย (“สถาปัตยกรรมสมเหตุสมผล ลุยเลย”):"
+ },
  "c5436ced292c": {
   "en": "Forway to Freeish",
   "t": "ฟอร์เวย์ไปฟรีอิช"
+ },
+ "c59089bb3197": {
+  "en": "One list of paths",
+  "t": "รายการเส้นทางเพียงรายการเดียว"
  },
  "c652a9579034": {
   "en": "Roads, boats and mail · #HusbandOutWorld",
@@ -115,9 +279,49 @@
   "en": "A game can find a mistake in a world. In Sinoi the Fisherman, a player in Sanbi could take a shared boat to Aldemeri. Deovandski saw it on the screen: Aldemeri is a ruin. Why would a public boat go there? The same goes for Cruro, which has no embassy and isn't officially a city.",
   "t": "เกมสามารถเจอข้อผิดพลาดของโลกได้ ใน Sinoi the Fisherman ผู้เล่นในซันบีขึ้นเรือรวมไปอัลเดเมรีได้ Deovandski เห็นมันบนหน้าจอ: อัลเดเมรีเป็นซากปรักหักพัง เรือสาธารณะจะไปที่นั่นทำไม? ครูโรก็เช่นกัน ที่นั่นไม่มีสถานทูตและไม่ได้เป็นเมืองอย่างเป็นทางการ"
  },
+ "cabc785ada35": {
+  "en": "That makes 41 rest stops. The two legs past the Great Cluster are each longer than a day's flight, with no stop in between.",
+  "t": "รวมเป็นจุดพัก 41 จุด สองช่วงที่ผ่านเดอะเกรตคลัสเตอร์แต่ละช่วงยาวกว่าการบินหนึ่งวัน โดยไม่มีจุดพักคั่น"
+ },
+ "d3f8f48a21c3": {
+  "en": "Along the roads",
+  "t": "ตามถนน"
+ },
+ "d44025ffbeda": {
+  "en": "The list has 422 stretches, and Wingas may use 227 of them. No trip and no letter changed its days when the counting moved over to it.",
+  "t": "รายการนี้มี 422 ช่วง และวิงกาใช้ได้ 227 ช่วง ไม่มีการเดินทางหรือจดหมายใดที่จำนวนวันเปลี่ยนไปเมื่อย้ายการนับมาใช้รายการนี้"
+ },
+ "d6e46d9d6b29": {
+  "en": "<strong>Old Fuhrair</strong> lies up in the mountains. Wingas \"will fly straight into Old Fuhrair\", and from there to Broken Tip and to Flatland, instead of up the mountain road.",
+  "t": "<strong>โอลด์ฟูแรร์</strong>อยู่สูงบนภูเขา วิงกา “จะบินตรงเข้าโอลด์ฟูแรร์” และจากที่นั่นไปโบรเคนทิปและแฟลตแลนด์ แทนที่จะขึ้นไปตามถนนบนเขา"
+ },
+ "d6e6f28bfa13": {
+  "en": "Every shared boat has a bunk, so its travellers sleep in a bed on the water. A crew that protects them comes only with a private boat, or with a boat of the Half-Cruro guild. On the shared wagon there is a bit less chance of bandits, because adventurers and guards often take it too (Deovandski, 2026-12-27).",
+  "t": "เรือรวมทุกลำมีเตียง ผู้โดยสารจึงได้นอนบนเตียงกลางน้ำ ลูกเรือที่คอยคุ้มกันมีเฉพาะกับเรือส่วนตัว หรือเรือของกิลด์ฮาล์ฟครูโร บนเกวียนรวมมีโอกาสเจอโจรน้อยลงเล็กน้อย เพราะนักผจญภัยและยามก็มักจะนั่งไปด้วย (Deovandski, 2026-12-27)"
+ },
+ "d7df892f80e3": {
+  "en": "5 days",
+  "t": "5 วัน"
+ },
  "d8cea34fc074": {
   "en": "There is one way around the rule. The Half-Cruro guild has boats of its own, and takes its friends along: 8 Pearls a circle for somebody they like, 5 for somebody they like a lot. How a player becomes a friend is up to each game.",
   "t": "มีทางเลี่ยงกฎนี้ทางหนึ่ง กิลด์ฮาล์ฟครูโรมีเรือของตัวเอง และพาเพื่อนไปด้วย: วงละ 8 เพิร์ลสำหรับคนที่พวกเขาชอบ และ 5 สำหรับคนที่พวกเขาชอบมาก ผู้เล่นจะกลายเป็นเพื่อนได้อย่างไรขึ้นอยู่กับแต่ละเกม"
+ },
+ "df632b139d24": {
+  "en": "<strong>Triangle</strong> is reached \"over land instead of sea\", resting at Sandwich and Otherside.",
+  "t": "ไป<strong>ไทรแองเกิล</strong> “ทางบกแทนทางทะเล” โดยพักที่แซนด์วิชและอาเธอร์ไซด์"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "ตอนนี้"
+ },
+ "e69eb0d0ced4": {
+  "en": "Where they rest, and ways of their own",
+  "t": "พวกมันพักที่ไหน และทางที่เป็นของพวกมันเอง"
+ },
+ "ecacd3a05082": {
+  "en": "At worst",
+  "t": "แย่ที่สุด"
  },
  "ed97bf481696": {
   "en": "Forway to Tolerideme",
@@ -126,6 +330,26 @@
  "ee14050617b7": {
   "en": "Letter",
   "t": "จดหมาย"
+ },
+ "ef486b89fa85": {
+  "en": "A straight flight has no road circles to count. So it counts as if it had one about every 100 km, the usual gap between two. That is a proposal.",
+  "t": "การบินเป็นเส้นตรงไม่มีวงบนถนนให้นับ จึงนับเหมือนมีหนึ่งวงทุกราว 100 กม. ซึ่งเป็นระยะห่างปกติระหว่างสองวง นี่เป็นข้อเสนอ"
+ },
+ "ef614a5b1387": {
+  "en": "<strong>A rule about a place stays one rule.</strong> \"No shared boat to Cruro\" is written once, and every stretch it touches is marked by itself, so a new road can't be forgotten.",
+  "t": "<strong>กฎเกี่ยวกับสถานที่หนึ่งยังเป็นกฎเดียว</strong> “ไม่มีเรือรวมไปครูโร” เขียนไว้ครั้งเดียว และทุกช่วงที่เกี่ยวข้องจะถูกทำเครื่องหมายเอง ถนนใหม่จึงไม่มีทางถูกลืม"
+ },
+ "f59fb2aae892": {
+  "en": "8 days",
+  "t": "8 วัน"
+ },
+ "f69677afe7e6": {
+  "en": "9 days",
+  "t": "9 วัน"
+ },
+ "fb58f3c56a8d": {
+  "en": "On time",
+  "t": "ตรงเวลา"
  },
  "fbb20579afa9": {
   "en": "To <strong>Aldemeri, Cruro and Hifuna</strong> there is no shared boat and no shared wagon. A private one goes, with its guards.",

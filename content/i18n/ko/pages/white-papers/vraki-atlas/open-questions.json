@@ -3,9 +3,37 @@
   "en": "Question",
   "t": "질문"
  },
+ "0096b2541b83": {
+  "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
+  "t": "톨레리데메 성의 홀 위층들에는 무엇이 있을까요? 거기 그려진 것은 제안입니다"
+ },
+ "1fc95dcf88cf": {
+  "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
+  "t": "알데메리, 바흄, 크루로, 엔들리스보일, 푸레어, 히푸나는 미터로 얼마나 클까요? 축척은 추정값입니다"
+ },
+ "2b4dc967b1bb": {
+  "en": "How wide is the basin of Sanbi's fountain, and does the fish look away from the castle?",
+  "t": "산비 분수의 물받이는 얼마나 넓을까요? 물고기는 성을 등지고 있을까요?"
+ },
  "2c8e6c042456": {
   "en": "How often does it rain in each climate, and how warm is the desert?",
   "t": "기후마다 비가 얼마나 자주 오고, 사막은 얼마나 더울까요?"
+ },
+ "3508440466dc": {
+  "en": "How empty do the streets get at night?",
+  "t": "밤에는 거리가 얼마나 비게 될까요?"
+ },
+ "36e63ce8a8c8": {
+  "en": "Are the eight medieval shops beside the blacksmith right, and does a town have one when four of its people work in that trade?",
+  "t": "대장간과 나란한 중세 가게 여덟 가지는 맞을까요? 마을에서 네 사람이 그 일을 하면 그런 가게가 하나 있을까요?"
+ },
+ "3855cacadb3c": {
+  "en": "Does a small road to a village take a traveller days, and how many?",
+  "t": "마을로 가는 작은 길은 여행자에게 며칠이 걸릴까요? 걸린다면 며칠일까요?"
+ },
+ "3efc281778e6": {
+  "en": "How large are the houses in the villages of the Tolerideme Kingdom, and do they have one floor or two?",
+  "t": "톨레리데메 왕국 마을들의 집은 얼마나 클까요? 한 층일까요, 두 층일까요?"
  },
  "47927c0b090f": {
   "en": "← Things to walk around",
@@ -15,6 +43,14 @@
   "en": "What are the 54 unnamed villages called?",
   "t": "이름 없는 마을 54곳은 뭐라고 불릴까요?"
  },
+ "57b2feb87df8": {
+  "en": "How deep is an ordinary house in Sanbi, and in Tolerideme?",
+  "t": "산비의 평범한 집은 깊이가 얼마나 될까요? 톨레리데메에서는요?"
+ },
+ "5afe38d4fc8b": {
+  "en": "Do Sanbi's street lamps stand 5 metres apart, and on every wide road?",
+  "t": "산비의 가로등은 5미터 간격으로, 넓은 길마다 모두 서 있을까요?"
+ },
  "5b54b5a14ce6": {
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
   "t": "아직 아무도 답하지 않은 것들입니다. 결정은 Deovandski가 합니다. 답은 해당 장과 <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">아이디어 기록</a>으로 들어가고, 그 줄은 이 목록에서 빠집니다."
@@ -22,6 +58,14 @@
  "6629088539da": {
   "en": "Are the bandits' levels right in the years before and after 1039 A.G.? They are worked out",
   "t": "1039 A.G. 이전과 이후 해들의 도적 단계는 맞을까요? 계산해서 얻은 것입니다"
+ },
+ "733ed4422b18": {
+  "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
+  "t": "산비에서 큰길은 너비가 6미터, 작은 길은 3미터일까요?"
+ },
+ "7b053ab47ef9": {
+  "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
+  "t": "포웨이는 그려진 만큼 클까요(한 단위에 39미터), 아니면 주민에게 필요한 만큼일까요(약 22미터)?"
  },
  "8cfc90c1a63c": {
   "en": "Which of the 3,760 proposed spots in the layouts are right? They are checked town by town",
@@ -31,6 +75,18 @@
   "en": "At what hour do Wingas leave an embassy?",
   "t": "윙가는 몇 시에 대사관을 떠날까요?"
  },
+ "9f1abbf658cc": {
+  "en": "Where exactly does somebody stand to see each of the 88 pictures of the novels?",
+  "t": "소설의 그림 88장을 하나하나 보려면 정확히 어디에 서야 할까요?"
+ },
+ "ab4ab02247f3": {
+  "en": "How warm is the desert, and how high are the mountains that the World Lore gives no height for?",
+  "t": "사막은 얼마나 더울까요? 세계관에 높이가 나오지 않는 산들은 얼마나 높을까요?"
+ },
+ "b347dd603391": {
+  "en": "How far do a Big Winga's wings reach, and how fast and how high does it fly? The Atlas has 7.5 metres, 12 metres a second (28 in a hurry) and 120 metres",
+  "t": "큰 윙가의 날개는 얼마나 넓게 펴지고, 얼마나 빨리 그리고 얼마나 높이 날까요? Atlas에서는 7.5미터, 초속 12미터(급하면 28), 120미터입니다"
+ },
  "b6ff78184e46": {
   "en": "Inspired by →",
   "t": "영감을 준 것들 →"
@@ -39,21 +95,45 @@
   "en": "How many ruined rooms does Bahyum Castle have at least, and how rare is a brand-new room?",
   "t": "바흄 성에는 폐허가 된 방이 적어도 몇 개 있고, 완전히 새 방은 얼마나 드물까요?"
  },
+ "b8fb01af912a": {
+  "en": "Does a straight flight count a road circle about every 100 km?",
+  "t": "곧장 나는 비행은 약 100km마다 길의 서클 하나로 칠까요?"
+ },
  "be11dfa895ef": {
   "en": "How many traders, Wingas and Flingas should be on the map, and how often does one leave?",
   "t": "지도에는 상인, 윙가, 플링가가 얼마나 있어야 하고, 얼마나 자주 떠나야 할까요?"
+ },
+ "c0066f379d5d": {
+  "en": "Does every village of Sanbi have white walls and blue roofs, as the one in volume 2 does?",
+  "t": "산비의 모든 마을은 2권에 나온 마을처럼 하얀 벽과 파란 지붕일까요?"
  },
  "c333d369faeb": {
   "en": "Open questions · #HusbandOutWorld",
   "t": "열린 질문 · #HusbandOutWorld"
  },
+ "c72e3689da65": {
+  "en": "Does a Time Keeper far in the east show another time than one in Forway?",
+  "t": "먼 동쪽의 타임 키퍼는 포웨이의 것과 다른 시간을 보여 줄까요?"
+ },
  "cd7c21103aa4": {
   "en": "Is a steady good always sold at the ceiling price of its grant?",
   "t": "고정 상품은 언제나 허가의 상한가에 팔릴까요?"
  },
+ "d28b65d33201": {
+  "en": "Are all of Sanbi's streets cobblestone, or only the ones by the castle?",
+  "t": "산비의 거리는 모두 자갈돌로 깔려 있을까요, 아니면 성 옆만 그럴까요?"
+ },
+ "daa8736de4f0": {
+  "en": "How far does Sanbi's fountain stand from the castle's gate? It is drawn at 11 metres",
+  "t": "산비의 분수는 성문에서 얼마나 떨어져 있을까요? 그림에서는 11미터입니다"
+ },
  "db2737cae7f6": {
   "en": "← A map that moves",
   "t": "← 움직이는 지도"
+ },
+ "e94c4aad7af3": {
+  "en": "Which of the 4,105 proposed spots in the layouts are right? They are checked town by town",
+  "t": "배치도에 제안된 자리 4,105곳 가운데 어느 것이 맞을까요? 마을마다 확인하고 있습니다"
  },
  "ea18b58af56c": {
   "en": "kept current",
@@ -62,5 +142,9 @@
  "fabd04343cd3": {
   "en": "Can weather delay a Winga?",
   "t": "날씨가 윙가를 늦출 수 있을까요?"
+ },
+ "faf587b6dc15": {
+  "en": "How large is the planet, and how many days are there from one full moon to the next?",
+  "t": "이 행성은 얼마나 클까요? 보름달에서 다음 보름달까지는 며칠일까요?"
  }
 }

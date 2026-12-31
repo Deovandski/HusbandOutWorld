@@ -1,11 +1,59 @@
 {
+ "0006d402a754": {
+  "en": "Of the 136 pairs of embassies, 31 got slower with this first change. Triangle, on its own peninsula, changed the most:",
+  "t": "大使館の136の組み合わせのうち、この最初の変更で31組が遅くなりました。いちばん変わったのは、ひとつだけ半島にあるトライアングルです。"
+ },
+ "01b646a0cd7b": {
+  "en": "The nearest embassy of a place didn't change. Somebody walks or sails to it, and they may cross the ocean.",
+  "t": "それぞれの場所からいちばん近い大使館は変わりません。そこへは人が歩くか船で行くもので、人は海を渡れます。"
+ },
+ "054a3175783e": {
+  "en": "<strong>The open ocean</strong> needed a border. A Winga flies about 130 km a day, so open ocean is any road circle farther from land than that. The rule was tried with 115 km too, and gave the same days.",
+  "t": "<strong>外海</strong>には境目が必要でした。ウィンガは1日に約130 km飛ぶので、陸からそれより遠い道のサークルは外海とします。115 kmでも試しましたが、日数は同じでした。"
+ },
+ "07d17fa1d47e": {
+  "en": "Days before",
+  "t": "前の日数"
+ },
+ "09ad9df4a1fd": {
+  "en": "3 days",
+  "t": "3日"
+ },
  "0aef5375b85b": {
   "en": "Mail that takes its time",
   "t": "時間のかかる郵便"
  },
+ "0bc40260ab34": {
+  "en": "To count it, take the road circles that a letter would fly on a day. When there is a storm or snow at noon over one of them, the Winga waits, at the last stop before it or at home. The day after, it flies on whatever the weather. So a letter never takes more than twice its days, and there are no storms to add up by hand: the date is enough.",
+  "t": "数えるには、手紙がその日に飛ぶ道のサークルを見ます。正午にそのどれかの上が嵐か雪なら、ウィンガはその手前の最後の休憩所か、出発地で待ちます。次の日は、天気がどうであれ飛び続けます。だから手紙が2倍の日数を超えることはなく、嵐を手で足していく必要もありません。日付があれば足ります。"
+ },
+ "0d9f843465bb": {
+  "en": "Freeish to Old Fuhrair",
+  "t": "フリーイッシュからオールド・フライア"
+ },
+ "0ddbe1c2cece": {
+  "en": "Between all the embassies, a letter is on time a little more than half of the time, and loses not quite a day on average. The letter in volume 3 still takes its three days, because no storm lies on its way that week.",
+  "t": "すべての大使館のあいだで、手紙は半分より少し多くの場合に時間どおりで、遅れは平均で1日に届きません。第3巻の手紙は今も3日です。その週、道すじに嵐がないからです。"
+ },
  "148d43e0a780": {
   "en": "So the rule was added to the lore, for all games at once:",
   "t": "そこで、すべてのゲームのために一度に、ルールが設定に加えられました。"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14日"
+ },
+ "196bea169530": {
+  "en": "Travellers and Wingas already shared the roads and their circles, but who may go where was kept in several rules. Deovandski asked for \"an universal pathing system shared by winga and the current pathing system, but each pathing will have attributes such what can/cannot travel, danger etc...\" (2026-12-26).",
+  "t": "旅人とウィンガはもともと道とサークルを共有していましたが、誰がどこへ行けるかはいくつもの規則に分かれていました。Deovandskiが求めたのは「ウィンガと今の経路システムが共有する、共通の経路システム。ただし、それぞれの経路には、何が通れて何が通れないか、危険などの属性がつく…」（2026-12-26）でした。"
+ },
+ "1ad787ec5aa5": {
+  "en": "The way a Winga flies",
+  "t": "ウィンガの飛び方"
+ },
+ "23cd4fdddff4": {
+  "en": "<strong>One Way Camp</strong> in Hifuna has no embassy, but it has a flight of its own to and from Wingarest, \"so that camp can receive/send messages\".",
+  "t": "ヒフナの<strong>片道キャンプ</strong>には大使館がありませんが、ウィンガレストとのあいだに専用の便があります。「あのキャンプが伝言を受け取ったり送ったりできるように」するためです。"
  },
  "2d440563b774": {
   "en": "← Four hundred thousand people",
@@ -14,6 +62,10 @@
  "2d48e441fa7a": {
   "en": "A Winga flies two road circles a day, twice as fast as a traveller.",
   "t": "ウィンガは1日に道のサークル2つ分を飛びます。旅人の2倍の速さです。"
+ },
+ "3007054e7785": {
+  "en": "<strong>Danger is looked up, not written on the path.</strong> The bandits change with the years (chapter 12), so a stretch says which ground it crosses, and the year gives the level.",
+  "t": "<strong>危険は経路に書かず、調べます。</strong> 盗賊は年によって変わるので（第12章）、区間はどの地面を通るかを言い、度合いは年が決めます。"
  },
  "3262dda57e2b": {
   "en": "Days there",
@@ -31,9 +83,29 @@
   "en": "Sanbi to Forway",
   "t": "サンビからフォーウェイ"
  },
+ "429476830de7": {
+  "en": "<strong>Cruro</strong> was left out at first: no Winga flew through it.",
+  "t": "<strong>クルロ</strong>は最初、外されていました。そこを通って飛ぶウィンガはいませんでした。"
+ },
+ "4334f59a92ee": {
+  "en": "<strong>The open desert</strong> was already right. The roads through it pass the seven Sunpathing Towers, so a Winga that keeps to the road keeps to the towers.",
+  "t": "<strong>開けた砂漠</strong>はもともと正しくできていました。砂漠を通る道は7つのサンパシングの塔を通るので、道に沿うウィンガは塔にも沿います。"
+ },
+ "4790fde717ff": {
+  "en": "Wingas leave once a day, at Sunnulow, in the middle of the afternoon (Deovandski, 2026-12-26). In volume 3 the embassy in Sanbi does it that way.",
+  "t": "ウィンガは1日に1回、午後の半ばのサンヌロウに飛び立ちます（Deovandski、2026-12-26）。第3巻のサンビの大使館もそうしています。"
+ },
+ "488d8aa53bf2": {
+  "en": "10 days",
+  "t": "10日"
+ },
  "4afe66dd7b80": {
   "en": "The roads on Deovandski's world map have small circles along them, 340 in all. They are the world's own way to measure a journey. Two short rulings made them the base of everything else: \"1 circle = 1 day\" and \"1 circle = 1 night\". A circle is a day's stage, and people sleep where it ends.",
   "t": "Deovandskiの世界地図の道には、小さなサークルが並んでいて、全部で340あります。これがこの世界の旅の測り方です。2つの短い裁定が、それをほかのすべての土台にしました。「1サークル = 1日」と「1サークル = 1泊」です。サークルは1日分の行程で、人々はその終わりで眠ります。"
+ },
+ "4b4817b2b42e": {
+  "en": "At first the rule only counted circles, so a letter to Triangle crossed the open ocean, because that was the fewest. Deovandski looked at the map with the moving Wingas and corrected it: \"they do not travel over open ocean, or on open desert (use the sunpathing towers to guide the winga)\", and \"Wingas follow the main roads as well as there is rest stops along the way\" (2026-12-26).",
+  "t": "最初の規則はサークルを数えるだけだったので、トライアングルへの手紙は外海を横切っていました。それがいちばん少なかったからです。Deovandskiはウィンガが動く地図を見て、こう直しました。「外海の上は飛ばないし、開けた砂漠の上も飛ばない（ウィンガを導くのにはサンパシングの塔を使って）」、そして「ウィンガは主要な道に沿って飛ぶし、途中には休憩所もある」（2026-12-26）。"
  },
  "55676f288617": {
   "en": "decided, 2026-12-12 to 2026-12-27, with a few questions left",
@@ -43,9 +115,41 @@
   "en": "Where no shared boat goes",
   "t": "乗合船が行かない場所"
  },
+ "593689835e23": {
+  "en": "<strong>From Bahyum to Tolerideme</strong> there is one more way, \"in the most direct manner\", and it isn't for letters. The castle there has moods, and a village next to it keeps track of them. Tolerideme's embassy and kingdom want \"to know the current castle mood and prep for it\".",
+  "t": "<strong>バヒュムからトレリデメへ</strong>は、もうひとつ道すじがあります。「いちばんまっすぐに」飛びますが、手紙のためではありません。バヒュムの城には機嫌があり、隣の村がそれを記録しています。トレリデメの大使館と王国は「城の今の機嫌を知って、それに備えたい」のです。"
+ },
  "59b586389dc7": {
   "en": "Trade and the two kinds of prices →",
   "t": "交易と2種類の価格 →"
+ },
+ "6447375004f9": {
+  "en": "6 days",
+  "t": "6日"
+ },
+ "6540cacd02fc": {
+  "en": "A Winga flies two circles a day, so with a stop at least every second circle there is one for every day of flying. At a stop somebody hands the letters to a fresh Winga, and they go on through the night (chapter 13). Inns, lighthouses, villages and the Sunpathing Towers cover about two thirds of the stops that takes, and small Winga Rests the others. 44 stops were drawn on one map with all the ways. Looking at it, Deovandski kept most of them, moved a few, and changed some of the ways (2026-12-26):",
+  "t": "ウィンガは1日にサークルを2つ飛ぶので、少なくともサークル2つごとに休憩所があれば、飛ぶ日ごとに1つあることになります。休憩所では誰かが手紙を元気なウィンガに渡し、手紙は夜どおし進みます（第13章）。必要な休憩所の約3分の2は宿、灯台、村、サンパシングの塔でまかなえ、残りは小さなウィンガの休み場です。44の休憩所を、すべての道すじと一緒に1枚の地図に描きました。それを見たDeovandskiは、ほとんどを残し、いくつかを動かし、道すじもいくつか変えました（2026-12-26）。"
+ },
+ "68bd0634bc25": {
+  "en": "<strong>To Tastyleaf</strong> they fly from Wingarest, with a stop at the Great Cluster, an old mountain of mud houses where Wingas live, and one in Cruro, at the guest hut of the Half-Cruro guild. The guest hut moved for it, to \"the most properous 'island' in the cruro land\". The tribe there has a \"close connection\" with the guild, \"which is their job to maintain this winga rest stop in order to connect to Tastyleaf\".",
+  "t": "<strong>テイスティリーフへ</strong>は、ウィンガレストから飛び、グレート・クラスターで1回休みます。泥の家が並ぶ古い山で、ウィンガがすんでいます。もう1回はクルロの、ハーフ・クルロのギルドの客小屋です。客小屋はそのために「クルロの地でいちばん栄えている『島』」へ移りました。そこの部族はギルドと「近いつながり」があり、「テイスティリーフにつなぐために、このウィンガの休憩所を守るのが彼らの仕事」です。"
+ },
+ "6f5342386664": {
+  "en": "Forway to Tastyleaf",
+  "t": "フォーウェイからテイスティリーフ"
+ },
+ "754560fb9d71": {
+  "en": "A storm or snow on the way holds a letter up for a day, and each one costs a day of its own (Deovandski, 2026-12-26). The weather comes from the date (chapter 11), so every game gets the same delay on the same day. The rule waited for that weather, and became official with it on 2026-12-27.",
+  "t": "途中の嵐や雪は手紙を1日遅らせ、1つにつき1日ずつかかります（Deovandski、2026-12-26）。天気は日付から決まるので（第11章）、どのゲームでも同じ日に同じだけ遅れます。この規則はその天気を待っていて、2026-12-27に天気と一緒に正式なものになりました。"
+ },
+ "76d24cfc0a51": {
+  "en": "Days now",
+  "t": "今の日数"
+ },
+ "797272a3d9c9": {
+  "en": "Tastyleaf paid for the change at Cruro: its letters followed the long east coast, where there wasn't a single rest stop. Six were proposed. Seeing them on the map, Deovandski took that whole way out again, and drew two new ones on the picture:",
+  "t": "クルロの変更のしわ寄せを受けたのはテイスティリーフでした。手紙は長い東海岸をたどっていましたが、そこには休憩所がひとつもなかったのです。6か所が提案されました。それを地図で見たDeovandskiは、その道すじをまるごと外し、絵の上に新しい道すじを2本描きました。"
  },
  "7a0faccba761": {
   "en": "The shared boat from Sanbi to Tastyleaf takes the ocean, which is slower. A private boat may cut through Cruro.",
@@ -59,9 +163,25 @@
   "en": "Winga mail flies only between embassies (Deovandski, 2026-12-26). A letter to a place without one, such as Cruro, waits at the nearest embassy town, and somebody has to pick it up there.",
   "t": "ウィンガ便は大使館の間だけを飛びます（Deovandski、2026-12-26）。クルロのように大使館のない場所への手紙は、いちばん近い大使館のある町で待ち、誰かが取りに行かなければなりません。"
  },
+ "7bde20e46aaa": {
+  "en": "The castle's mood takes 3 days to Tolerideme, so what lands there is the mood of three days ago. That is the same delay as for everybody else.",
+  "t": "城の機嫌がトレリデメに届くまで3日かかるので、届くのは3日前の機嫌です。ほかのみんなと同じ遅れです。"
+ },
+ "8011fc776427": {
+  "en": "Tried on every day from 1020 to 1050 A.G.:",
+  "t": "1020年から1050 A.G.までの毎日で試しました。"
+ },
+ "85b978fbae46": {
+  "en": "<strong>To Tolerideme and Waterfall</strong> they leave the road from Forway at a small village and fly straight over the lake to Tofame, and from there by Totame or Topame. No letter goes past Bahyum anymore.",
+  "t": "<strong>トレリデメとウォーターフォールへ</strong>は、フォーウェイからの道を小さな村で離れ、湖の上をまっすぐトファメへ飛び、そこからトタメかトパメを通ります。バヒュムを通る手紙はもうありません。"
+ },
  "881d9319795a": {
   "en": "Nobody knows what a letter says before it lands.",
   "t": "手紙が着くまで、何が書いてあるかは誰にもわかりません。"
+ },
+ "896807f486f6": {
+  "en": "Waterfall to Tastyleaf",
+  "t": "ウォーターフォールからテイスティリーフ"
  },
  "89d85ee2abd9": {
   "en": "The road circle",
@@ -71,25 +191,53 @@
   "en": "Forway to Gandew",
   "t": "フォーウェイからガンデュー"
  },
+ "8c1fcbba4ba3": {
+  "en": "Wingarest to Tastyleaf",
+  "t": "ウィンガレストからテイスティリーフ"
+ },
  "8c88a6d756ff": {
   "en": "From that follow the fares. A traveller pays by the circle, 3 Pearls on the roads between the kingdoms and 5 on all others. A private wagon costs more and comes with guards. Walking is free, takes longer, and gets a person into more trouble.",
   "t": "運賃もそこから決まります。旅人はサークルごとに払い、王国間の道では3パール、それ以外の道では5パールです。貸切馬車はもっと高く、護衛が付きます。歩くのは無料ですが、時間がかかり、面倒に巻き込まれることも増えます。"
+ },
+ "8cc9ae7dfc81": {
+  "en": "Forway to Old Fuhrair",
+  "t": "フォーウェイからオールド・フライア"
  },
  "8e71ff082a3e": {
   "en": "The data doesn't list roads. It lists three places, and every road that starts or ends there follows. A new road to Cruro will be right without anybody thinking of it.",
   "t": "データに道の一覧はありません。3つの場所が載っているだけで、そこから始まる道も、そこで終わる道も、すべて従います。クルロへの新しい道ができても、誰も気にしなくても正しくなります。"
  },
+ "962cdf5da06a": {
+  "en": "Without storms",
+  "t": "嵐がないとき"
+ },
  "9ef623ceade2": {
   "en": "The rule could be tested on the books. In volume 3 a letter goes from Sanbi to Forway, and the dates in the text give three days, the same as the rule.",
   "t": "このルールは本で試すことができました。第3巻で手紙がサンビからフォーウェイへ届き、本文の日付では3日で、ルールと同じです。"
+ },
+ "a4a28fe2fe22": {
+  "en": "16 days",
+  "t": "16日"
  },
  "a910aa2f75a7": {
   "en": "decided, 2026-12-12 to 2026-12-26, with a few questions left",
   "t": "決定、2026-12-12から2026-12-26まで。質問がいくつか残っています"
  },
+ "a92b5649da70": {
+  "en": "<strong>To Endlessfog</strong> they take \"a more direct route\" from Otherside, \"with a stop by the lighthouse in the way\", instead of the sea lane.",
+  "t": "<strong>エンドレスフォグへ</strong>は、航路ではなく、アザーサイドから「もっとまっすぐな道すじ」を取り、「途中の灯台で1回休み」ます。"
+ },
+ "a9e48321f140": {
+  "en": "Flatland to Old Fuhrair",
+  "t": "フラットランドからオールド・フライア"
+ },
  "aa527ec9cdcc": {
   "en": "Days until the answer",
   "t": "返事が来るまでの日数"
+ },
+ "ad0ac7e91b46": {
+  "en": "12 days",
+  "t": "12日"
  },
  "b671b46c84fa": {
   "en": "Two things are still open: at what hour Wingas leave, and whether weather can delay them.",
@@ -99,13 +247,29 @@
   "en": "Counting turned out to have a trap. Two roads can share a circle outside a town, and a letter can change roads there without going into the town. A program that counts from town to town gets a day too much on some pairs. So the days between every two embassies, and the nearest embassy of every other place, are worked out once and published. A game only has to look them up.",
   "t": "数え方には落とし穴がありました。2本の道が町の外でサークルを共有していることがあり、手紙は町に入らずにそこで道を乗り換えられます。町から町へと数えるプログラムは、組み合わせによって1日多く数えてしまいます。そこで、すべての大使館同士の日数と、ほかのすべての場所からいちばん近い大使館を、1度だけ計算して公開しています。ゲームはそれを調べるだけです。"
  },
+ "ba23a0717296": {
+  "en": "Storms",
+  "t": "嵐"
+ },
  "be27d5c3d2a4": {
   "en": "Days are rounded up, and no letter takes less than one.",
   "t": "日数は切り上げで、1日より短い手紙はありません。"
  },
+ "be78c12412af": {
+  "en": "<strong>The attributes are on each stretch between two circles, not on a whole road.</strong> Roads share circles, so a whole road would say two things about the same ground.",
+  "t": "<strong>属性は、道全体ではなく、サークルとサークルのあいだの区間ごとに持たせます。</strong> 道はサークルを共有するので、道全体に持たせると、同じ地面について2つのことを言ってしまいます。"
+ },
+ "c34800173993": {
+  "en": "Three things were changed in that idea before it was built, and he agreed (\"Architecture makes sense. go for it\"):",
+  "t": "作る前に、その考えの3つの点を変え、Deovandskiも同意しました（「構成は筋が通ってる。やっちゃって」）。"
+ },
  "c5436ced292c": {
   "en": "Forway to Freeish",
   "t": "フォーウェイからフリーイッシュ"
+ },
+ "c59089bb3197": {
+  "en": "One list of paths",
+  "t": "道すじの一覧はひとつ"
  },
  "c652a9579034": {
   "en": "Roads, boats and mail · #HusbandOutWorld",
@@ -115,9 +279,49 @@
   "en": "A game can find a mistake in a world. In Sinoi the Fisherman, a player in Sanbi could take a shared boat to Aldemeri. Deovandski saw it on the screen: Aldemeri is a ruin. Why would a public boat go there? The same goes for Cruro, which has no embassy and isn't officially a city.",
   "t": "ゲームが世界の間違いを見つけることもあります。Sinoi the Fishermanでは、サンビにいるプレイヤーがアルデメリ行きの乗合船に乗れました。Deovandskiは画面でそれに気づきました。アルデメリは廃墟です。なぜ公共の船がそこへ行くのでしょう。大使館がなく、正式には都市でもないクルロも同じです。"
  },
+ "cabc785ada35": {
+  "en": "That makes 41 rest stops. The two legs past the Great Cluster are each longer than a day's flight, with no stop in between.",
+  "t": "これで休憩所は41か所になります。グレート・クラスターを通る2つの区間は、どちらも1日の飛行より長く、途中に休憩所がありません。"
+ },
+ "d3f8f48a21c3": {
+  "en": "Along the roads",
+  "t": "道に沿って"
+ },
+ "d44025ffbeda": {
+  "en": "The list has 422 stretches, and Wingas may use 227 of them. No trip and no letter changed its days when the counting moved over to it.",
+  "t": "一覧には422の区間があり、そのうち227をウィンガが使えます。数え方をこの一覧に移しても、日数が変わった旅も手紙もありませんでした。"
+ },
+ "d6e46d9d6b29": {
+  "en": "<strong>Old Fuhrair</strong> lies up in the mountains. Wingas \"will fly straight into Old Fuhrair\", and from there to Broken Tip and to Flatland, instead of up the mountain road.",
+  "t": "<strong>オールド・フライア</strong>は山の上にあります。ウィンガは「オールド・フライアへまっすぐ飛び込む」のであり、そこからブロークン・ティップとフラットランドへ向かいます。山道を登っていくのではありません。"
+ },
+ "d6e6f28bfa13": {
+  "en": "Every shared boat has a bunk, so its travellers sleep in a bed on the water. A crew that protects them comes only with a private boat, or with a boat of the Half-Cruro guild. On the shared wagon there is a bit less chance of bandits, because adventurers and guards often take it too (Deovandski, 2026-12-27).",
+  "t": "どの乗合船にも寝棚があるので、旅人は水の上でもベッドで眠れます。守ってくれる乗組員がつくのは、貸切船かハーフ・クルロのギルドの船だけです。乗合馬車では盗賊に遭う可能性が少し低くなります。冒険者や衛兵もよく乗るからです（Deovandski、2026-12-27）。"
+ },
+ "d7df892f80e3": {
+  "en": "5 days",
+  "t": "5日"
+ },
  "d8cea34fc074": {
   "en": "There is one way around the rule. The Half-Cruro guild has boats of its own, and takes its friends along: 8 Pearls a circle for somebody they like, 5 for somebody they like a lot. How a player becomes a friend is up to each game.",
   "t": "ルールの抜け道が1つあります。ハーフ・クルロのギルドは自分たちの船を持っていて、友人を乗せてくれます。気に入った相手なら1サークル8パール、とても気に入った相手なら5パールです。プレイヤーがどうやって友人になるかは、各ゲームに任されています。"
+ },
+ "df632b139d24": {
+  "en": "<strong>Triangle</strong> is reached \"over land instead of sea\", resting at Sandwich and Otherside.",
+  "t": "<strong>トライアングル</strong>へは「海ではなく陸の上を」通り、サンドイッチとアザーサイドで休みます。"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "今"
+ },
+ "e69eb0d0ced4": {
+  "en": "Where they rest, and ways of their own",
+  "t": "休む場所と、ウィンガだけの道すじ"
+ },
+ "ecacd3a05082": {
+  "en": "At worst",
+  "t": "最悪の場合"
  },
  "ed97bf481696": {
   "en": "Forway to Tolerideme",
@@ -126,6 +330,26 @@
  "ee14050617b7": {
   "en": "Letter",
   "t": "手紙"
+ },
+ "ef486b89fa85": {
+  "en": "A straight flight has no road circles to count. So it counts as if it had one about every 100 km, the usual gap between two. That is a proposal.",
+  "t": "まっすぐな飛行には、数える道のサークルがありません。そこで、約100 kmごとに1つあるものとして数えます。サークルどうしのふつうの間隔です。これは提案です。"
+ },
+ "ef614a5b1387": {
+  "en": "<strong>A rule about a place stays one rule.</strong> \"No shared boat to Cruro\" is written once, and every stretch it touches is marked by itself, so a new road can't be forgotten.",
+  "t": "<strong>ある場所についての規則は、ひとつの規則のままです。</strong> 「クルロへの乗合船はない」は一度だけ書かれ、関わる区間にはすべて自動で印がつくので、新しい道が忘れられることはありません。"
+ },
+ "f59fb2aae892": {
+  "en": "8 days",
+  "t": "8日"
+ },
+ "f69677afe7e6": {
+  "en": "9 days",
+  "t": "9日"
+ },
+ "fb58f3c56a8d": {
+  "en": "On time",
+  "t": "時間どおり"
  },
  "fbb20579afa9": {
   "en": "To <strong>Aldemeri, Cruro and Hifuna</strong> there is no shared boat and no shared wagon. A private one goes, with its guards.",

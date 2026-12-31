@@ -3,9 +3,37 @@
   "en": "Question",
   "t": "Soalan"
  },
+ "0096b2541b83": {
+  "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
+  "t": "Apakah yang ada di tingkat-tingkat di atas dewan istana Tolerideme? Apa yang dilukis di situ ialah cadangan"
+ },
+ "1fc95dcf88cf": {
+  "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
+  "t": "Berapa besar Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair dan Hifuna dalam meter? Skalanya ialah anggaran"
+ },
+ "2b4dc967b1bb": {
+  "en": "How wide is the basin of Sanbi's fountain, and does the fish look away from the castle?",
+  "t": "Berapa lebar kolam air pancut Sanbi, dan adakah ikannya membelakangi istana?"
+ },
  "2c8e6c042456": {
   "en": "How often does it rain in each climate, and how warm is the desert?",
   "t": "Berapa kerap hujan turun dalam setiap iklim, dan betapa panasnya gurun?"
+ },
+ "3508440466dc": {
+  "en": "How empty do the streets get at night?",
+  "t": "Berapa lengang jalanan pada waktu malam?"
+ },
+ "36e63ce8a8c8": {
+  "en": "Are the eight medieval shops beside the blacksmith right, and does a town have one when four of its people work in that trade?",
+  "t": "Adakah lapan kedai zaman pertengahan selain tukang besi itu betul, dan adakah sesebuah bandar memilikinya apabila empat orang penduduknya bekerja dalam bidang itu?"
+ },
+ "3855cacadb3c": {
+  "en": "Does a small road to a village take a traveller days, and how many?",
+  "t": "Adakah jalan kecil ke sebuah kampung mengambil masa berhari-hari bagi pengembara, dan berapa hari?"
+ },
+ "3efc281778e6": {
+  "en": "How large are the houses in the villages of the Tolerideme Kingdom, and do they have one floor or two?",
+  "t": "Berapa besar rumah di kampung-kampung Kerajaan Tolerideme, dan adakah ia setingkat atau dua tingkat?"
  },
  "47927c0b090f": {
   "en": "← Things to walk around",
@@ -15,6 +43,14 @@
   "en": "What are the 54 unnamed villages called?",
   "t": "Apakah nama 54 kampung yang belum bernama itu?"
  },
+ "57b2feb87df8": {
+  "en": "How deep is an ordinary house in Sanbi, and in Tolerideme?",
+  "t": "Berapa dalam sebuah rumah biasa di Sanbi, dan di Tolerideme?"
+ },
+ "5afe38d4fc8b": {
+  "en": "Do Sanbi's street lamps stand 5 metres apart, and on every wide road?",
+  "t": "Adakah lampu jalan Sanbi berjarak 5 meter antara satu sama lain, dan ada di setiap jalan yang lebar?"
+ },
  "5b54b5a14ce6": {
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
   "t": "Perkara yang belum dijawab sesiapa. Deovandski yang memutuskan. Jawapannya masuk ke dalam babnya dan ke dalam <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">log idea</a>, dan barisnya dikeluarkan daripada senarai ini."
@@ -22,6 +58,14 @@
  "6629088539da": {
   "en": "Are the bandits' levels right in the years before and after 1039 A.G.? They are worked out",
   "t": "Adakah tahap penyamun betul pada tahun-tahun sebelum dan selepas 1039 A.G.? Tahap itu dikira"
+ },
+ "733ed4422b18": {
+  "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
+  "t": "Adakah jalan besar di Sanbi selebar 6 meter, dan jalan kecil 3?"
+ },
+ "7b053ab47ef9": {
+  "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
+  "t": "Adakah Forway sebesar yang dilukis (39 meter seunit), atau sebesar yang diperlukan oleh penduduknya (kira-kira 22)?"
  },
  "8cfc90c1a63c": {
   "en": "Which of the 3,760 proposed spots in the layouts are right? They are checked town by town",
@@ -31,6 +75,18 @@
   "en": "At what hour do Wingas leave an embassy?",
   "t": "Pukul berapa Winga meninggalkan kedutaan?"
  },
+ "9f1abbf658cc": {
+  "en": "Where exactly does somebody stand to see each of the 88 pictures of the novels?",
+  "t": "Di mana sebenarnya seseorang perlu berdiri untuk melihat setiap satu daripada 88 gambar novel?"
+ },
+ "ab4ab02247f3": {
+  "en": "How warm is the desert, and how high are the mountains that the World Lore gives no height for?",
+  "t": "Berapa panas gurun itu, dan berapa tinggi gunung-gunung yang tidak diberikan ketinggiannya oleh Lore Dunia?"
+ },
+ "b347dd603391": {
+  "en": "How far do a Big Winga's wings reach, and how fast and how high does it fly? The Atlas has 7.5 metres, 12 metres a second (28 in a hurry) and 120 metres",
+  "t": "Berapa lebar rentang sayap Winga Besar, dan berapa laju dan berapa tinggi ia terbang? Atlas menggunakan 7.5 meter, 12 meter sesaat (28 apabila tergesa-gesa) dan 120 meter"
+ },
  "b6ff78184e46": {
   "en": "Inspired by →",
   "t": "Diilhamkan oleh →"
@@ -39,21 +95,45 @@
   "en": "How many ruined rooms does Bahyum Castle have at least, and how rare is a brand-new room?",
   "t": "Sekurang-kurangnya berapa banyak bilik runtuh ada di Istana Bahyum, dan betapa jarangnya bilik yang baharu sepenuhnya?"
  },
+ "b8fb01af912a": {
+  "en": "Does a straight flight count a road circle about every 100 km?",
+  "t": "Adakah penerbangan lurus dikira satu bulatan jalan bagi kira-kira setiap 100 km?"
+ },
  "be11dfa895ef": {
   "en": "How many traders, Wingas and Flingas should be on the map, and how often does one leave?",
   "t": "Berapa ramai pedagang, Winga dan Flinga yang patut ada pada peta, dan berapa kerap ada yang berlepas?"
+ },
+ "c0066f379d5d": {
+  "en": "Does every village of Sanbi have white walls and blue roofs, as the one in volume 2 does?",
+  "t": "Adakah setiap kampung Sanbi berdinding putih dan berbumbung biru, seperti yang dalam jilid 2?"
  },
  "c333d369faeb": {
   "en": "Open questions · #HusbandOutWorld",
   "t": "Soalan terbuka · #HusbandOutWorld"
  },
+ "c72e3689da65": {
+  "en": "Does a Time Keeper far in the east show another time than one in Forway?",
+  "t": "Adakah penunjuk masa jauh di timur menunjukkan masa yang berbeza daripada yang di Forway?"
+ },
  "cd7c21103aa4": {
   "en": "Is a steady good always sold at the ceiling price of its grant?",
   "t": "Adakah barangan stabil sentiasa dijual pada harga siling lesennya?"
  },
+ "d28b65d33201": {
+  "en": "Are all of Sanbi's streets cobblestone, or only the ones by the castle?",
+  "t": "Adakah semua jalan di Sanbi berturap batu bundar, atau hanya yang berdekatan istana?"
+ },
+ "daa8736de4f0": {
+  "en": "How far does Sanbi's fountain stand from the castle's gate? It is drawn at 11 metres",
+  "t": "Berapa jauh air pancut Sanbi dari pintu gerbang istana? Ia dilukis pada jarak 11 meter"
+ },
  "db2737cae7f6": {
   "en": "← A map that moves",
   "t": "← Peta yang bergerak"
+ },
+ "e94c4aad7af3": {
+  "en": "Which of the 4,105 proposed spots in the layouts are right? They are checked town by town",
+  "t": "Yang mana antara 4,105 tempat cadangan dalam susun atur itu betul? Semuanya disemak bandar demi bandar"
  },
  "ea18b58af56c": {
   "en": "kept current",
@@ -62,5 +142,9 @@
  "fabd04343cd3": {
   "en": "Can weather delay a Winga?",
   "t": "Bolehkah cuaca melewatkan Winga?"
+ },
+ "faf587b6dc15": {
+  "en": "How large is the planet, and how many days are there from one full moon to the next?",
+  "t": "Berapa besar planet ini, dan berapa hari dari satu bulan penuh ke bulan penuh yang berikutnya?"
  }
 }

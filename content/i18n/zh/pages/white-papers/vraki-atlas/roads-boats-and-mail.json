@@ -1,11 +1,59 @@
 {
+ "0006d402a754": {
+  "en": "Of the 136 pairs of embassies, 31 got slower with this first change. Triangle, on its own peninsula, changed the most:",
+  "t": "在 136 对大使馆当中，有 31 对因为这第一次改动变慢了。变化最大的是独占一座半岛的特赖安格尔："
+ },
+ "01b646a0cd7b": {
+  "en": "The nearest embassy of a place didn't change. Somebody walks or sails to it, and they may cross the ocean.",
+  "t": "每个地方最近的大使馆没有变。人是走路或坐船去的，而人可以横渡海洋。"
+ },
+ "054a3175783e": {
+  "en": "<strong>The open ocean</strong> needed a border. A Winga flies about 130 km a day, so open ocean is any road circle farther from land than that. The rule was tried with 115 km too, and gave the same days.",
+  "t": "<strong>外海</strong>需要一条界线。温加一天大约飞 130 公里，所以离陆地比这更远的道路圆圈就算外海。也用 115 公里试过，得出的天数一样。"
+ },
+ "07d17fa1d47e": {
+  "en": "Days before",
+  "t": "以前的天数"
+ },
+ "09ad9df4a1fd": {
+  "en": "3 days",
+  "t": "3 天"
+ },
  "0aef5375b85b": {
   "en": "Mail that takes its time",
   "t": "需要时间的邮件"
  },
+ "0bc40260ab34": {
+  "en": "To count it, take the road circles that a letter would fly on a day. When there is a storm or snow at noon over one of them, the Winga waits, at the last stop before it or at home. The day after, it flies on whatever the weather. So a letter never takes more than twice its days, and there are no storms to add up by hand: the date is enough.",
+  "t": "计算的方法是：取一封信在某一天会飞过的那些道路圆圈。如果其中一个圆圈上空在正午有风暴或降雪，温加就等着，等在它前面的最后一站，或者还在家里。第二天，不管天气如何，它都继续飞。所以一封信花的天数最多是原来的两倍，也不需要手动去加风暴：有日期就够了。"
+ },
+ "0d9f843465bb": {
+  "en": "Freeish to Old Fuhrair",
+  "t": "弗里伊什到旧弗莱尔"
+ },
+ "0ddbe1c2cece": {
+  "en": "Between all the embassies, a letter is on time a little more than half of the time, and loses not quite a day on average. The letter in volume 3 still takes its three days, because no storm lies on its way that week.",
+  "t": "在所有大使馆之间，信有一半多一点的时候是准时的，平均耽搁不到一天。第三卷里的那封信仍然花三天，因为那一周它的路上没有风暴。"
+ },
  "148d43e0a780": {
   "en": "So the rule was added to the lore, for all games at once:",
   "t": "于是这条规则被加进了设定，一次适用于所有游戏："
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14 天"
+ },
+ "196bea169530": {
+  "en": "Travellers and Wingas already shared the roads and their circles, but who may go where was kept in several rules. Deovandski asked for \"an universal pathing system shared by winga and the current pathing system, but each pathing will have attributes such what can/cannot travel, danger etc...\" (2026-12-26).",
+  "t": "旅人和温加本来就共用道路和上面的圆圈，但谁能去哪里，却分散在好几条规则里。Deovandski 想要“一个温加和现有寻路系统共用的通用寻路系统，但每条路径都有属性，比如什么能走、什么不能走、危险等等……”（2026-12-26）。"
+ },
+ "1ad787ec5aa5": {
+  "en": "The way a Winga flies",
+  "t": "温加怎么飞"
+ },
+ "23cd4fdddff4": {
+  "en": "<strong>One Way Camp</strong> in Hifuna has no embassy, but it has a flight of its own to and from Wingarest, \"so that camp can receive/send messages\".",
+  "t": "希富纳的<strong>单程营地</strong>没有大使馆，但它和温加雷斯特之间有自己的往返航线，“好让那个营地能收发消息”。"
  },
  "2d440563b774": {
   "en": "← Four hundred thousand people",
@@ -14,6 +62,10 @@
  "2d48e441fa7a": {
   "en": "A Winga flies two road circles a day, twice as fast as a traveller.",
   "t": "温加一天飞两个道路圆圈，是旅人的两倍快。"
+ },
+ "3007054e7785": {
+  "en": "<strong>Danger is looked up, not written on the path.</strong> The bandits change with the years (chapter 12), so a stretch says which ground it crosses, and the year gives the level.",
+  "t": "<strong>危险是查出来的，不写在路径上。</strong> 强盗随年份变化（第 12 章），所以路段只说它经过哪片地面，等级由年份给出。"
  },
  "3262dda57e2b": {
   "en": "Days there",
@@ -31,9 +83,29 @@
   "en": "Sanbi to Forway",
   "t": "桑比到福威"
  },
+ "429476830de7": {
+  "en": "<strong>Cruro</strong> was left out at first: no Winga flew through it.",
+  "t": "<strong>克鲁罗</strong>起初被排除在外：没有温加飞经那里。"
+ },
+ "4334f59a92ee": {
+  "en": "<strong>The open desert</strong> was already right. The roads through it pass the seven Sunpathing Towers, so a Winga that keeps to the road keeps to the towers.",
+  "t": "<strong>开阔的沙漠</strong>本来就是对的。穿过沙漠的道路经过七座桑帕辛塔，所以沿着道路飞的温加也就沿着塔飞。"
+ },
+ "4790fde717ff": {
+  "en": "Wingas leave once a day, at Sunnulow, in the middle of the afternoon (Deovandski, 2026-12-26). In volume 3 the embassy in Sanbi does it that way.",
+  "t": "温加每天出发一次，在苏努洛时，也就是下午过半的时候（Deovandski，2026-12-26）。第三卷里桑比的大使馆就是这么做的。"
+ },
+ "488d8aa53bf2": {
+  "en": "10 days",
+  "t": "10 天"
+ },
  "4afe66dd7b80": {
   "en": "The roads on Deovandski's world map have small circles along them, 340 in all. They are the world's own way to measure a journey. Two short rulings made them the base of everything else: \"1 circle = 1 day\" and \"1 circle = 1 night\". A circle is a day's stage, and people sleep where it ends.",
   "t": "Deovandski 的世界地图上，道路沿途有小圆圈，一共 340 个。它们是这个世界自己衡量旅程的方式。两条简短的裁定让它们成了其他一切的基础：“1 个圆圈 = 1 天”和“1 个圆圈 = 1 夜”。一个圆圈是一天的路程，人们就在它结束的地方过夜。"
+ },
+ "4b4817b2b42e": {
+  "en": "At first the rule only counted circles, so a letter to Triangle crossed the open ocean, because that was the fewest. Deovandski looked at the map with the moving Wingas and corrected it: \"they do not travel over open ocean, or on open desert (use the sunpathing towers to guide the winga)\", and \"Wingas follow the main roads as well as there is rest stops along the way\" (2026-12-26).",
+  "t": "起初规则只数圆圈，所以寄往特赖安格尔的信会横穿外海，因为那样圆圈最少。Deovandski 看着温加在动的地图，纠正了它：“它们不会飞越外海，也不会飞越开阔的沙漠（用桑帕辛塔来给温加引路）”，还有“温加沿着主要道路飞，而且一路上有休息站”（2026-12-26）。"
  },
  "55676f288617": {
   "en": "decided, 2026-12-12 to 2026-12-27, with a few questions left",
@@ -43,9 +115,41 @@
   "en": "Where no shared boat goes",
   "t": "没有共享船去的地方"
  },
+ "593689835e23": {
+  "en": "<strong>From Bahyum to Tolerideme</strong> there is one more way, \"in the most direct manner\", and it isn't for letters. The castle there has moods, and a village next to it keeps track of them. Tolerideme's embassy and kingdom want \"to know the current castle mood and prep for it\".",
+  "t": "<strong>从巴休姆到托勒里德梅</strong>还有一条路线，“用最直接的方式”，而它不是用来送信的。那里的城堡有情绪，旁边的一座村庄负责记录。托勒里德梅的大使馆和王国想“知道城堡现在的心情，好做准备”。"
+ },
  "59b586389dc7": {
   "en": "Trade and the two kinds of prices →",
   "t": "贸易和两种价格 →"
+ },
+ "6447375004f9": {
+  "en": "6 days",
+  "t": "6 天"
+ },
+ "6540cacd02fc": {
+  "en": "A Winga flies two circles a day, so with a stop at least every second circle there is one for every day of flying. At a stop somebody hands the letters to a fresh Winga, and they go on through the night (chapter 13). Inns, lighthouses, villages and the Sunpathing Towers cover about two thirds of the stops that takes, and small Winga Rests the others. 44 stops were drawn on one map with all the ways. Looking at it, Deovandski kept most of them, moved a few, and changed some of the ways (2026-12-26):",
+  "t": "温加一天飞两个圆圈，所以至少每两个圆圈有一站，就能保证每个飞行日都有一站。在站里，有人把信交给一只休息好的温加，信就连夜继续前进（第 13 章）。旅馆、灯塔、村庄和桑帕辛塔大约包下了所需站点的三分之二，其余的由小小的温加歇脚处补上。44 个站和所有路线画在了同一张地图上。Deovandski 看过之后，保留了大部分，移动了几个，也改了一些路线（2026-12-26）："
+ },
+ "68bd0634bc25": {
+  "en": "<strong>To Tastyleaf</strong> they fly from Wingarest, with a stop at the Great Cluster, an old mountain of mud houses where Wingas live, and one in Cruro, at the guest hut of the Half-Cruro guild. The guest hut moved for it, to \"the most properous 'island' in the cruro land\". The tribe there has a \"close connection\" with the guild, \"which is their job to maintain this winga rest stop in order to connect to Tastyleaf\".",
+  "t": "<strong>去泰斯蒂利夫</strong>，它们从温加雷斯特出发，在大巢群停一次，那是一座布满泥屋、住着温加的古老的山；再在克鲁罗停一次，就在哈夫·克鲁罗公会的客屋。客屋为此搬了家，搬到“克鲁罗的土地上最繁荣的‘岛’”。那里的部落和公会有“密切的联系”，“他们的工作就是维护这个温加休息站，好连接到泰斯蒂利夫”。"
+ },
+ "6f5342386664": {
+  "en": "Forway to Tastyleaf",
+  "t": "福威到泰斯蒂利夫"
+ },
+ "754560fb9d71": {
+  "en": "A storm or snow on the way holds a letter up for a day, and each one costs a day of its own (Deovandski, 2026-12-26). The weather comes from the date (chapter 11), so every game gets the same delay on the same day. The rule waited for that weather, and became official with it on 2026-12-27.",
+  "t": "途中的风暴或降雪会让信耽搁一天，每一次各耽搁一天（Deovandski，2026-12-26）。天气来自日期（第 11 章），所以每款游戏在同一天都会有同样的延误。这条规则等着天气做好，并在 2026-12-27 和天气一起成为正式规则。"
+ },
+ "76d24cfc0a51": {
+  "en": "Days now",
+  "t": "现在的天数"
+ },
+ "797272a3d9c9": {
+  "en": "Tastyleaf paid for the change at Cruro: its letters followed the long east coast, where there wasn't a single rest stop. Six were proposed. Seeing them on the map, Deovandski took that whole way out again, and drew two new ones on the picture:",
+  "t": "克鲁罗的改动，代价由泰斯蒂利夫来付：它的信沿着漫长的东海岸走，那里一个休息站都没有。于是提议了六个。Deovandski 在地图上看到它们之后，把那整条路线又去掉了，并在图上画了两条新的："
  },
  "7a0faccba761": {
   "en": "The shared boat from Sanbi to Tastyleaf takes the ocean, which is slower. A private boat may cut through Cruro.",
@@ -59,9 +163,25 @@
   "en": "Winga mail flies only between embassies (Deovandski, 2026-12-26). A letter to a place without one, such as Cruro, waits at the nearest embassy town, and somebody has to pick it up there.",
   "t": "温加邮件只在大使馆之间飞（Deovandski，2026-12-26）。寄往没有大使馆的地方（比如克鲁罗）的信，会在最近的有大使馆的城镇等着，得有人去那里取。"
  },
+ "7bde20e46aaa": {
+  "en": "The castle's mood takes 3 days to Tolerideme, so what lands there is the mood of three days ago. That is the same delay as for everybody else.",
+  "t": "城堡的心情要 3 天才能到托勒里德梅，所以送到那里的是三天前的心情。这和其他所有人遇到的延迟是一样的。"
+ },
+ "8011fc776427": {
+  "en": "Tried on every day from 1020 to 1050 A.G.:",
+  "t": "从 1020 到 1050 A.G. 的每一天都试过："
+ },
+ "85b978fbae46": {
+  "en": "<strong>To Tolerideme and Waterfall</strong> they leave the road from Forway at a small village and fly straight over the lake to Tofame, and from there by Totame or Topame. No letter goes past Bahyum anymore.",
+  "t": "<strong>去托勒里德梅和沃特福尔</strong>，它们在一座小村庄离开从福威出来的道路，直接飞越湖面到托法梅，再从那里经过托塔梅或托帕梅。再也没有信经过巴休姆了。"
+ },
  "881d9319795a": {
   "en": "Nobody knows what a letter says before it lands.",
   "t": "信落地之前，没有人知道里面写了什么。"
+ },
+ "896807f486f6": {
+  "en": "Waterfall to Tastyleaf",
+  "t": "沃特福尔到泰斯蒂利夫"
  },
  "89d85ee2abd9": {
   "en": "The road circle",
@@ -71,25 +191,53 @@
   "en": "Forway to Gandew",
   "t": "福威到甘杜"
  },
+ "8c1fcbba4ba3": {
+  "en": "Wingarest to Tastyleaf",
+  "t": "温加雷斯特到泰斯蒂利夫"
+ },
  "8c88a6d756ff": {
   "en": "From that follow the fares. A traveller pays by the circle, 3 Pearls on the roads between the kingdoms and 5 on all others. A private wagon costs more and comes with guards. Walking is free, takes longer, and gets a person into more trouble.",
   "t": "车船费由此而来。旅人按圆圈付费，王国之间的道路每个圆圈 3 珀尔，其他道路 5 珀尔。私人马车更贵，但有护卫随行。步行免费，花的时间更长，也会遇到更多麻烦。"
+ },
+ "8cc9ae7dfc81": {
+  "en": "Forway to Old Fuhrair",
+  "t": "福威到旧弗莱尔"
  },
  "8e71ff082a3e": {
   "en": "The data doesn't list roads. It lists three places, and every road that starts or ends there follows. A new road to Cruro will be right without anybody thinking of it.",
   "t": "数据里没有列出道路。它列出三个地方，起点或终点在那里的每条路都照此办理。以后通往克鲁罗的新路自然就是对的，不需要任何人想起来。"
  },
+ "962cdf5da06a": {
+  "en": "Without storms",
+  "t": "没有风暴时"
+ },
  "9ef623ceade2": {
   "en": "The rule could be tested on the books. In volume 3 a letter goes from Sanbi to Forway, and the dates in the text give three days, the same as the rule.",
   "t": "这条规则可以拿书来检验。在第 3 卷里，一封信从桑比寄到福威，文中的日期算下来是三天，和规则一样。"
+ },
+ "a4a28fe2fe22": {
+  "en": "16 days",
+  "t": "16 天"
  },
  "a910aa2f75a7": {
   "en": "decided, 2026-12-12 to 2026-12-26, with a few questions left",
   "t": "已决定，2026-12-12 至 2026-12-26，还剩几个问题"
  },
+ "a92b5649da70": {
+  "en": "<strong>To Endlessfog</strong> they take \"a more direct route\" from Otherside, \"with a stop by the lighthouse in the way\", instead of the sea lane.",
+  "t": "<strong>去恩德莱斯福格</strong>，它们从阿泽赛德走“一条更直接的路线”，“中途在灯塔停一站”，而不走航线。"
+ },
+ "a9e48321f140": {
+  "en": "Flatland to Old Fuhrair",
+  "t": "弗拉特兰到旧弗莱尔"
+ },
  "aa527ec9cdcc": {
   "en": "Days until the answer",
   "t": "到收到回信的天数"
+ },
+ "ad0ac7e91b46": {
+  "en": "12 days",
+  "t": "12 天"
  },
  "b671b46c84fa": {
   "en": "Two things are still open: at what hour Wingas leave, and whether weather can delay them.",
@@ -99,13 +247,29 @@
   "en": "Counting turned out to have a trap. Two roads can share a circle outside a town, and a letter can change roads there without going into the town. A program that counts from town to town gets a day too much on some pairs. So the days between every two embassies, and the nearest embassy of every other place, are worked out once and published. A game only has to look them up.",
   "t": "数起来才发现有个陷阱。两条路可能在城外共用一个圆圈，信可以在那里换路而不进城。逐座城镇计算的程序，在某些组合上会多算一天。所以每两座大使馆之间的天数，以及其他每个地方最近的大使馆，都一次算好并公布出来。游戏只要查一下就行。"
  },
+ "ba23a0717296": {
+  "en": "Storms",
+  "t": "风暴"
+ },
  "be27d5c3d2a4": {
   "en": "Days are rounded up, and no letter takes less than one.",
   "t": "天数向上取整，没有哪封信少于一天。"
  },
+ "be78c12412af": {
+  "en": "<strong>The attributes are on each stretch between two circles, not on a whole road.</strong> Roads share circles, so a whole road would say two things about the same ground.",
+  "t": "<strong>属性放在两个圆圈之间的每一段上，而不是整条路上。</strong> 道路会共用圆圈，所以按整条路来写，同一块地面就会有两种说法。"
+ },
+ "c34800173993": {
+  "en": "Three things were changed in that idea before it was built, and he agreed (\"Architecture makes sense. go for it\"):",
+  "t": "动手之前，这个想法改了三处，Deovandski 也同意了（“架构说得通。就这么干”）："
+ },
  "c5436ced292c": {
   "en": "Forway to Freeish",
   "t": "福威到弗里伊什"
+ },
+ "c59089bb3197": {
+  "en": "One list of paths",
+  "t": "一份路径清单"
  },
  "c652a9579034": {
   "en": "Roads, boats and mail · #HusbandOutWorld",
@@ -115,9 +279,49 @@
   "en": "A game can find a mistake in a world. In Sinoi the Fisherman, a player in Sanbi could take a shared boat to Aldemeri. Deovandski saw it on the screen: Aldemeri is a ruin. Why would a public boat go there? The same goes for Cruro, which has no embassy and isn't officially a city.",
   "t": "一款游戏可以找出一个世界里的错误。在 Sinoi the Fisherman 里，身在桑比的玩家可以坐共享船去阿尔德梅里。Deovandski 在屏幕上看到了：阿尔德梅里是一片废墟。公共船为什么要去那里？克鲁罗也一样，它没有大使馆，正式来说也不是城市。"
  },
+ "cabc785ada35": {
+  "en": "That makes 41 rest stops. The two legs past the Great Cluster are each longer than a day's flight, with no stop in between.",
+  "t": "这样一共有 41 个休息站。经过大巢群的那两段，每段都比一天的飞行还长，中间没有站。"
+ },
+ "d3f8f48a21c3": {
+  "en": "Along the roads",
+  "t": "沿着道路"
+ },
+ "d44025ffbeda": {
+  "en": "The list has 422 stretches, and Wingas may use 227 of them. No trip and no letter changed its days when the counting moved over to it.",
+  "t": "清单里有 422 个路段，其中 227 段温加可以用。计数改用这份清单之后，没有一趟旅行、没有一封信的天数变了。"
+ },
+ "d6e46d9d6b29": {
+  "en": "<strong>Old Fuhrair</strong> lies up in the mountains. Wingas \"will fly straight into Old Fuhrair\", and from there to Broken Tip and to Flatland, instead of up the mountain road.",
+  "t": "<strong>旧弗莱尔</strong>在高山上。温加“会直接飞进旧弗莱尔”，再从那里飞往布罗肯蒂普和弗拉特兰，而不是沿着山路往上飞。"
+ },
+ "d6e6f28bfa13": {
+  "en": "Every shared boat has a bunk, so its travellers sleep in a bed on the water. A crew that protects them comes only with a private boat, or with a boat of the Half-Cruro guild. On the shared wagon there is a bit less chance of bandits, because adventurers and guards often take it too (Deovandski, 2026-12-27).",
+  "t": "每条共享船都有铺位，所以旅人在水上睡的是床。有船员保护的，只有私人船，或者哈夫·克鲁罗公会的船。坐共享马车遇到强盗的可能性会小一点，因为冒险者和守卫也常坐它（Deovandski，2026-12-27）。"
+ },
+ "d7df892f80e3": {
+  "en": "5 days",
+  "t": "5 天"
+ },
  "d8cea34fc074": {
   "en": "There is one way around the rule. The Half-Cruro guild has boats of its own, and takes its friends along: 8 Pearls a circle for somebody they like, 5 for somebody they like a lot. How a player becomes a friend is up to each game.",
   "t": "这条规则有一个绕开的办法。哈夫·克鲁罗公会有自己的船，会带上朋友：对喜欢的人每个圆圈 8 珀尔，对非常喜欢的人 5 珀尔。玩家怎样成为朋友，由各款游戏决定。"
+ },
+ "df632b139d24": {
+  "en": "<strong>Triangle</strong> is reached \"over land instead of sea\", resting at Sandwich and Otherside.",
+  "t": "去<strong>特赖安格尔</strong>“走陆路而不是海路”，在桑德威奇和阿泽赛德休息。"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "现在"
+ },
+ "e69eb0d0ced4": {
+  "en": "Where they rest, and ways of their own",
+  "t": "它们在哪里休息，以及它们自己的路线"
+ },
+ "ecacd3a05082": {
+  "en": "At worst",
+  "t": "最坏情况"
  },
  "ed97bf481696": {
   "en": "Forway to Tolerideme",
@@ -126,6 +330,26 @@
  "ee14050617b7": {
   "en": "Letter",
   "t": "信件"
+ },
+ "ef486b89fa85": {
+  "en": "A straight flight has no road circles to count. So it counts as if it had one about every 100 km, the usual gap between two. That is a proposal.",
+  "t": "直线飞行没有道路圆圈可数。所以就当它大约每 100 公里有一个圆圈，也就是两个圆圈之间通常的间隔。这是一项提议。"
+ },
+ "ef614a5b1387": {
+  "en": "<strong>A rule about a place stays one rule.</strong> \"No shared boat to Cruro\" is written once, and every stretch it touches is marked by itself, so a new road can't be forgotten.",
+  "t": "<strong>关于一个地方的规则始终只有一条。</strong> “没有共享船去克鲁罗”只写一次，它涉及的每个路段都会自动标上，所以新的路不会被漏掉。"
+ },
+ "f59fb2aae892": {
+  "en": "8 days",
+  "t": "8 天"
+ },
+ "f69677afe7e6": {
+  "en": "9 days",
+  "t": "9 天"
+ },
+ "fb58f3c56a8d": {
+  "en": "On time",
+  "t": "准时"
  },
  "fbb20579afa9": {
   "en": "To <strong>Aldemeri, Cruro and Hifuna</strong> there is no shared boat and no shared wagon. A private one goes, with its guards.",

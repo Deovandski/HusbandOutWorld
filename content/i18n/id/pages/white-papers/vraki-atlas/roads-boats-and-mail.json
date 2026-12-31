@@ -1,11 +1,59 @@
 {
+ "0006d402a754": {
+  "en": "Of the 136 pairs of embassies, 31 got slower with this first change. Triangle, on its own peninsula, changed the most:",
+  "t": "Dari 136 pasang kedutaan, 31 menjadi lebih lambat dengan perubahan pertama ini. Triangle, sendirian di semenanjungnya, paling banyak berubah:"
+ },
+ "01b646a0cd7b": {
+  "en": "The nearest embassy of a place didn't change. Somebody walks or sails to it, and they may cross the ocean.",
+  "t": "Kedutaan terdekat dari suatu tempat tidak berubah. Seseorang berjalan atau berlayar ke sana, dan orang boleh menyeberangi samudra."
+ },
+ "054a3175783e": {
+  "en": "<strong>The open ocean</strong> needed a border. A Winga flies about 130 km a day, so open ocean is any road circle farther from land than that. The rule was tried with 115 km too, and gave the same days.",
+  "t": "<strong>Samudra terbuka</strong> butuh batas. Winga terbang sekitar 130 km sehari, jadi samudra terbuka adalah setiap lingkaran jalan yang lebih jauh dari daratan daripada itu. Aturannya juga dicoba dengan 115 km, dan hasil harinya sama."
+ },
+ "07d17fa1d47e": {
+  "en": "Days before",
+  "t": "Hari sebelumnya"
+ },
+ "09ad9df4a1fd": {
+  "en": "3 days",
+  "t": "3 hari"
+ },
  "0aef5375b85b": {
   "en": "Mail that takes its time",
   "t": "Surat yang butuh waktu"
  },
+ "0bc40260ab34": {
+  "en": "To count it, take the road circles that a letter would fly on a day. When there is a storm or snow at noon over one of them, the Winga waits, at the last stop before it or at home. The day after, it flies on whatever the weather. So a letter never takes more than twice its days, and there are no storms to add up by hand: the date is enough.",
+  "t": "Untuk menghitungnya, ambil lingkaran jalan yang akan diterbangi sebuah surat pada suatu hari. Kalau ada badai atau salju pada tengah hari di atas salah satunya, Winga menunggu, di tempat singgah terakhir sebelum itu atau di rumah. Hari berikutnya ia terbang lagi apa pun cuacanya. Jadi surat tidak pernah memakan lebih dari dua kali lipat harinya, dan tidak ada badai yang harus dijumlahkan dengan tangan: tanggalnya sudah cukup."
+ },
+ "0d9f843465bb": {
+  "en": "Freeish to Old Fuhrair",
+  "t": "Freeish ke Old Fuhrair"
+ },
+ "0ddbe1c2cece": {
+  "en": "Between all the embassies, a letter is on time a little more than half of the time, and loses not quite a day on average. The letter in volume 3 still takes its three days, because no storm lies on its way that week.",
+  "t": "Di antara semua kedutaan, sebuah surat tepat waktu sedikit lebih dari separuh kesempatan, dan rata-rata kehilangan tidak sampai sehari. Surat di volume 3 tetap memakan tiga harinya, karena tidak ada badai di jalurnya minggu itu."
+ },
  "148d43e0a780": {
   "en": "So the rule was added to the lore, for all games at once:",
   "t": "Jadi aturan itu ditambahkan ke lore, untuk semua game sekaligus:"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14 hari"
+ },
+ "196bea169530": {
+  "en": "Travellers and Wingas already shared the roads and their circles, but who may go where was kept in several rules. Deovandski asked for \"an universal pathing system shared by winga and the current pathing system, but each pathing will have attributes such what can/cannot travel, danger etc...\" (2026-12-26).",
+  "t": "Pelancong dan Winga sudah berbagi jalan dan lingkarannya, tetapi siapa boleh pergi ke mana tersimpan di beberapa aturan. Deovandski meminta “sistem jalur universal yang dipakai bersama oleh winga dan sistem jalur yang sekarang, tapi setiap jalur punya atribut seperti apa yang bisa/tidak bisa lewat, bahaya, dll...” (2026-12-26)."
+ },
+ "1ad787ec5aa5": {
+  "en": "The way a Winga flies",
+  "t": "Cara Winga terbang"
+ },
+ "23cd4fdddff4": {
+  "en": "<strong>One Way Camp</strong> in Hifuna has no embassy, but it has a flight of its own to and from Wingarest, \"so that camp can receive/send messages\".",
+  "t": "<strong>Perkemahan Satu Arah</strong> di Hifuna tidak punya kedutaan, tetapi punya penerbangan sendiri dari dan ke Wingarest, “supaya kemah itu bisa menerima/mengirim pesan”."
  },
  "2d440563b774": {
   "en": "← Four hundred thousand people",
@@ -14,6 +62,10 @@
  "2d48e441fa7a": {
   "en": "A Winga flies two road circles a day, twice as fast as a traveller.",
   "t": "Winga terbang dua lingkaran jalan sehari, dua kali lebih cepat dari pelancong."
+ },
+ "3007054e7785": {
+  "en": "<strong>Danger is looked up, not written on the path.</strong> The bandits change with the years (chapter 12), so a stretch says which ground it crosses, and the year gives the level.",
+  "t": "<strong>Bahaya dicari, tidak ditulis di jalurnya.</strong> Bandit berubah seiring tahun (bab 12), jadi sebuah ruas menyebutkan tanah mana yang dilintasinya, dan tahunnya memberi tingkatnya."
  },
  "3262dda57e2b": {
   "en": "Days there",
@@ -31,9 +83,29 @@
   "en": "Sanbi to Forway",
   "t": "Sanbi ke Forway"
  },
+ "429476830de7": {
+  "en": "<strong>Cruro</strong> was left out at first: no Winga flew through it.",
+  "t": "<strong>Cruro</strong> awalnya tidak disertakan: tidak ada Winga yang terbang melewatinya."
+ },
+ "4334f59a92ee": {
+  "en": "<strong>The open desert</strong> was already right. The roads through it pass the seven Sunpathing Towers, so a Winga that keeps to the road keeps to the towers.",
+  "t": "<strong>Gurun terbuka</strong> sudah benar sejak awal. Jalan yang melintasinya melewati tujuh Menara Sunpathing, jadi Winga yang mengikuti jalan juga mengikuti menaranya."
+ },
+ "4790fde717ff": {
+  "en": "Wingas leave once a day, at Sunnulow, in the middle of the afternoon (Deovandski, 2026-12-26). In volume 3 the embassy in Sanbi does it that way.",
+  "t": "Winga berangkat sekali sehari, pada Sunnulow, di tengah sore (Deovandski, 2026-12-26). Di volume 3 kedutaan di Sanbi melakukannya begitu."
+ },
+ "488d8aa53bf2": {
+  "en": "10 days",
+  "t": "10 hari"
+ },
  "4afe66dd7b80": {
   "en": "The roads on Deovandski's world map have small circles along them, 340 in all. They are the world's own way to measure a journey. Two short rulings made them the base of everything else: \"1 circle = 1 day\" and \"1 circle = 1 night\". A circle is a day's stage, and people sleep where it ends.",
   "t": "Jalan-jalan di peta dunia Deovandski punya lingkaran kecil di sepanjangnya, semuanya 340. Itulah cara dunia itu sendiri mengukur perjalanan. Dua keputusan pendek menjadikannya dasar dari semua yang lain: “1 lingkaran = 1 hari” dan “1 lingkaran = 1 malam”. Satu lingkaran adalah perjalanan sehari, dan orang tidur di tempat lingkaran itu berakhir."
+ },
+ "4b4817b2b42e": {
+  "en": "At first the rule only counted circles, so a letter to Triangle crossed the open ocean, because that was the fewest. Deovandski looked at the map with the moving Wingas and corrected it: \"they do not travel over open ocean, or on open desert (use the sunpathing towers to guide the winga)\", and \"Wingas follow the main roads as well as there is rest stops along the way\" (2026-12-26).",
+  "t": "Awalnya aturannya hanya menghitung lingkaran, jadi surat ke Triangle menyeberangi samudra terbuka, karena itulah yang paling sedikit. Deovandski melihat peta dengan Winga yang bergerak dan mengoreksinya: “mereka tidak bepergian di atas samudra terbuka, atau di atas gurun terbuka (pakai menara sunpathing untuk memandu winga)”, dan “Winga mengikuti jalan utama dan juga ada tempat singgah di sepanjang jalan” (2026-12-26)."
  },
  "55676f288617": {
   "en": "decided, 2026-12-12 to 2026-12-27, with a few questions left",
@@ -43,9 +115,41 @@
   "en": "Where no shared boat goes",
   "t": "Tempat yang tidak didatangi perahu tumpangan"
  },
+ "593689835e23": {
+  "en": "<strong>From Bahyum to Tolerideme</strong> there is one more way, \"in the most direct manner\", and it isn't for letters. The castle there has moods, and a village next to it keeps track of them. Tolerideme's embassy and kingdom want \"to know the current castle mood and prep for it\".",
+  "t": "<strong>Dari Bahyum ke Tolerideme</strong> ada satu jalur lagi, “dengan cara paling langsung”, dan itu bukan untuk surat. Kastil di Bahyum punya suasana hati, dan sebuah desa di sebelahnya mencatatnya. Kedutaan dan kerajaan Tolerideme ingin “tahu suasana hati kastil saat ini dan bersiap untuk itu”."
+ },
  "59b586389dc7": {
   "en": "Trade and the two kinds of prices →",
   "t": "Perdagangan dan dua jenis harga →"
+ },
+ "6447375004f9": {
+  "en": "6 days",
+  "t": "6 hari"
+ },
+ "6540cacd02fc": {
+  "en": "A Winga flies two circles a day, so with a stop at least every second circle there is one for every day of flying. At a stop somebody hands the letters to a fresh Winga, and they go on through the night (chapter 13). Inns, lighthouses, villages and the Sunpathing Towers cover about two thirds of the stops that takes, and small Winga Rests the others. 44 stops were drawn on one map with all the ways. Looking at it, Deovandski kept most of them, moved a few, and changed some of the ways (2026-12-26):",
+  "t": "Winga terbang dua lingkaran sehari, jadi dengan tempat singgah paling tidak setiap dua lingkaran, ada satu untuk setiap hari terbang. Di tempat singgah seseorang menyerahkan surat kepada Winga yang segar, dan surat itu terus berjalan sepanjang malam (bab 13). Penginapan, mercusuar, desa, dan Menara Sunpathing mencukupi sekitar dua pertiga dari tempat singgah yang diperlukan, dan tempat istirahat kecil untuk Winga mencukupi sisanya. 44 tempat singgah digambar di satu peta dengan semua jalurnya. Setelah melihatnya, Deovandski mempertahankan sebagian besarnya, memindahkan beberapa, dan mengubah beberapa jalur (2026-12-26):"
+ },
+ "68bd0634bc25": {
+  "en": "<strong>To Tastyleaf</strong> they fly from Wingarest, with a stop at the Great Cluster, an old mountain of mud houses where Wingas live, and one in Cruro, at the guest hut of the Half-Cruro guild. The guest hut moved for it, to \"the most properous 'island' in the cruro land\". The tribe there has a \"close connection\" with the guild, \"which is their job to maintain this winga rest stop in order to connect to Tastyleaf\".",
+  "t": "<strong>Ke Tastyleaf</strong> mereka terbang dari Wingarest, dengan satu singgah di The Great Cluster, gunung tua penuh rumah lumpur tempat Winga tinggal, dan satu di Cruro, di pondok tamu gilda Half-Cruro. Pondok tamunya pindah untuk itu, ke “‘pulau’ paling makmur di tanah cruro”. Suku di sana punya “hubungan erat” dengan gildanya, “dan tugas mereka adalah merawat tempat singgah winga ini supaya terhubung ke Tastyleaf”."
+ },
+ "6f5342386664": {
+  "en": "Forway to Tastyleaf",
+  "t": "Forway ke Tastyleaf"
+ },
+ "754560fb9d71": {
+  "en": "A storm or snow on the way holds a letter up for a day, and each one costs a day of its own (Deovandski, 2026-12-26). The weather comes from the date (chapter 11), so every game gets the same delay on the same day. The rule waited for that weather, and became official with it on 2026-12-27.",
+  "t": "Badai atau salju di jalan menahan surat selama sehari, dan masing-masing memakan satu hari sendiri (Deovandski, 2026-12-26). Cuacanya datang dari tanggal (bab 11), jadi setiap gim mendapat keterlambatan yang sama pada hari yang sama. Aturan ini menunggu cuaca itu, dan menjadi resmi bersamanya pada 2026-12-27."
+ },
+ "76d24cfc0a51": {
+  "en": "Days now",
+  "t": "Hari sekarang"
+ },
+ "797272a3d9c9": {
+  "en": "Tastyleaf paid for the change at Cruro: its letters followed the long east coast, where there wasn't a single rest stop. Six were proposed. Seeing them on the map, Deovandski took that whole way out again, and drew two new ones on the picture:",
+  "t": "Yang membayar perubahan di Cruro adalah Tastyleaf: suratnya mengikuti pantai timur yang panjang, tempat tidak ada satu pun tempat singgah. Enam diusulkan. Setelah melihatnya di peta, Deovandski mencabut lagi seluruh jalur itu, dan menggambar dua yang baru di atas gambarnya:"
  },
  "7a0faccba761": {
   "en": "The shared boat from Sanbi to Tastyleaf takes the ocean, which is slower. A private boat may cut through Cruro.",
@@ -59,9 +163,25 @@
   "en": "Winga mail flies only between embassies (Deovandski, 2026-12-26). A letter to a place without one, such as Cruro, waits at the nearest embassy town, and somebody has to pick it up there.",
   "t": "Pos Winga hanya terbang antarkedutaan (Deovandski, 2026-12-26). Surat ke tempat yang tidak punya kedutaan, seperti Cruro, menunggu di kota kedutaan terdekat, dan seseorang harus mengambilnya di sana."
  },
+ "7bde20e46aaa": {
+  "en": "The castle's mood takes 3 days to Tolerideme, so what lands there is the mood of three days ago. That is the same delay as for everybody else.",
+  "t": "Suasana hati kastil butuh 3 hari sampai ke Tolerideme, jadi yang mendarat di sana adalah suasana hati tiga hari yang lalu. Itu keterlambatan yang sama seperti bagi semua yang lain."
+ },
+ "8011fc776427": {
+  "en": "Tried on every day from 1020 to 1050 A.G.:",
+  "t": "Dicoba pada setiap hari dari 1020 sampai 1050 A.G.:"
+ },
+ "85b978fbae46": {
+  "en": "<strong>To Tolerideme and Waterfall</strong> they leave the road from Forway at a small village and fly straight over the lake to Tofame, and from there by Totame or Topame. No letter goes past Bahyum anymore.",
+  "t": "<strong>Ke Tolerideme dan Waterfall</strong> mereka meninggalkan jalan dari Forway di sebuah desa kecil dan terbang lurus di atas danau ke Tofame, dan dari sana lewat Totame atau Topame. Tidak ada lagi surat yang melewati Bahyum."
+ },
  "881d9319795a": {
   "en": "Nobody knows what a letter says before it lands.",
   "t": "Tidak ada yang tahu isi sebuah surat sebelum surat itu mendarat."
+ },
+ "896807f486f6": {
+  "en": "Waterfall to Tastyleaf",
+  "t": "Waterfall ke Tastyleaf"
  },
  "89d85ee2abd9": {
   "en": "The road circle",
@@ -71,25 +191,53 @@
   "en": "Forway to Gandew",
   "t": "Forway ke Gandew"
  },
+ "8c1fcbba4ba3": {
+  "en": "Wingarest to Tastyleaf",
+  "t": "Wingarest ke Tastyleaf"
+ },
  "8c88a6d756ff": {
   "en": "From that follow the fares. A traveller pays by the circle, 3 Pearls on the roads between the kingdoms and 5 on all others. A private wagon costs more and comes with guards. Walking is free, takes longer, and gets a person into more trouble.",
   "t": "Dari situ muncul tarifnya. Seorang pelancong membayar per lingkaran, 3 Pearl di jalan antarkerajaan dan 5 di jalan lainnya. Kereta pribadi lebih mahal dan disertai pengawal. Berjalan kaki gratis, lebih lama, dan lebih sering membuat orang kena masalah."
+ },
+ "8cc9ae7dfc81": {
+  "en": "Forway to Old Fuhrair",
+  "t": "Forway ke Old Fuhrair"
  },
  "8e71ff082a3e": {
   "en": "The data doesn't list roads. It lists three places, and every road that starts or ends there follows. A new road to Cruro will be right without anybody thinking of it.",
   "t": "Datanya tidak mendaftar jalan. Datanya mendaftar tiga tempat, dan setiap jalan yang berawal atau berakhir di sana ikut dengan sendirinya. Jalan baru ke Cruro akan langsung benar tanpa ada yang harus memikirkannya."
  },
+ "962cdf5da06a": {
+  "en": "Without storms",
+  "t": "Tanpa badai"
+ },
  "9ef623ceade2": {
   "en": "The rule could be tested on the books. In volume 3 a letter goes from Sanbi to Forway, and the dates in the text give three days, the same as the rule.",
   "t": "Aturan ini bisa diuji pada bukunya. Di jilid 3 sepucuk surat pergi dari Sanbi ke Forway, dan tanggal-tanggal di teksnya menghasilkan tiga hari, sama dengan aturannya."
+ },
+ "a4a28fe2fe22": {
+  "en": "16 days",
+  "t": "16 hari"
  },
  "a910aa2f75a7": {
   "en": "decided, 2026-12-12 to 2026-12-26, with a few questions left",
   "t": "diputuskan, 2026-12-12 sampai 2026-12-26, dengan beberapa pertanyaan tersisa"
  },
+ "a92b5649da70": {
+  "en": "<strong>To Endlessfog</strong> they take \"a more direct route\" from Otherside, \"with a stop by the lighthouse in the way\", instead of the sea lane.",
+  "t": "<strong>Ke Endlessfog</strong> mereka mengambil “rute yang lebih langsung” dari Otherside, “dengan singgah di mercusuar di tengah jalan”, bukan jalur laut."
+ },
+ "a9e48321f140": {
+  "en": "Flatland to Old Fuhrair",
+  "t": "Flatland ke Old Fuhrair"
+ },
  "aa527ec9cdcc": {
   "en": "Days until the answer",
   "t": "Hari sampai jawabannya tiba"
+ },
+ "ad0ac7e91b46": {
+  "en": "12 days",
+  "t": "12 hari"
  },
  "b671b46c84fa": {
   "en": "Two things are still open: at what hour Wingas leave, and whether weather can delay them.",
@@ -99,13 +247,29 @@
   "en": "Counting turned out to have a trap. Two roads can share a circle outside a town, and a letter can change roads there without going into the town. A program that counts from town to town gets a day too much on some pairs. So the days between every two embassies, and the nearest embassy of every other place, are worked out once and published. A game only has to look them up.",
   "t": "Menghitungnya ternyata punya jebakan. Dua jalan bisa berbagi satu lingkaran di luar kota, dan surat bisa berganti jalan di sana tanpa masuk ke kota. Program yang menghitung dari kota ke kota kelebihan satu hari untuk beberapa pasangan. Jadi jumlah hari antara setiap dua kedutaan, dan kedutaan terdekat dari setiap tempat lain, dihitung sekali lalu dipublikasikan. Sebuah game tinggal mencarinya."
  },
+ "ba23a0717296": {
+  "en": "Storms",
+  "t": "Badai"
+ },
  "be27d5c3d2a4": {
   "en": "Days are rounded up, and no letter takes less than one.",
   "t": "Jumlah hari dibulatkan ke atas, dan tidak ada surat yang butuh kurang dari satu hari."
  },
+ "be78c12412af": {
+  "en": "<strong>The attributes are on each stretch between two circles, not on a whole road.</strong> Roads share circles, so a whole road would say two things about the same ground.",
+  "t": "<strong>Atributnya ada di setiap ruas antara dua lingkaran, bukan di seluruh jalan.</strong> Jalan-jalan berbagi lingkaran, jadi satu jalan utuh akan mengatakan dua hal tentang tanah yang sama."
+ },
+ "c34800173993": {
+  "en": "Three things were changed in that idea before it was built, and he agreed (\"Architecture makes sense. go for it\"):",
+  "t": "Tiga hal dalam ide itu diubah sebelum dibangun, dan Deovandski setuju (“Arsitekturnya masuk akal. gas”):"
+ },
  "c5436ced292c": {
   "en": "Forway to Freeish",
   "t": "Forway ke Freeish"
+ },
+ "c59089bb3197": {
+  "en": "One list of paths",
+  "t": "Satu daftar jalur"
  },
  "c652a9579034": {
   "en": "Roads, boats and mail · #HusbandOutWorld",
@@ -115,9 +279,49 @@
   "en": "A game can find a mistake in a world. In Sinoi the Fisherman, a player in Sanbi could take a shared boat to Aldemeri. Deovandski saw it on the screen: Aldemeri is a ruin. Why would a public boat go there? The same goes for Cruro, which has no embassy and isn't officially a city.",
   "t": "Sebuah game bisa menemukan kesalahan di sebuah dunia. Di Sinoi the Fisherman, pemain di Sanbi bisa naik perahu tumpangan ke Aldemeri. Deovandski melihatnya di layar: Aldemeri itu reruntuhan. Untuk apa perahu umum pergi ke sana? Begitu pula Cruro, yang tidak punya kedutaan dan secara resmi bukan kota."
  },
+ "cabc785ada35": {
+  "en": "That makes 41 rest stops. The two legs past the Great Cluster are each longer than a day's flight, with no stop in between.",
+  "t": "Jadinya ada 41 tempat singgah. Dua etape yang melewati The Great Cluster masing-masing lebih panjang dari sehari terbang, tanpa singgah di antaranya."
+ },
+ "d3f8f48a21c3": {
+  "en": "Along the roads",
+  "t": "Menyusuri jalan"
+ },
+ "d44025ffbeda": {
+  "en": "The list has 422 stretches, and Wingas may use 227 of them. No trip and no letter changed its days when the counting moved over to it.",
+  "t": "Daftar itu punya 422 ruas, dan Winga boleh memakai 227 di antaranya. Tidak ada perjalanan dan tidak ada surat yang berubah harinya saat penghitungannya dipindahkan ke daftar itu."
+ },
+ "d6e46d9d6b29": {
+  "en": "<strong>Old Fuhrair</strong> lies up in the mountains. Wingas \"will fly straight into Old Fuhrair\", and from there to Broken Tip and to Flatland, instead of up the mountain road.",
+  "t": "<strong>Old Fuhrair</strong> terletak tinggi di pegunungan. Winga “akan terbang langsung ke Old Fuhrair”, dan dari sana ke Broken Tip dan ke Flatland, bukan menaiki jalan gunung."
+ },
+ "d6e6f28bfa13": {
+  "en": "Every shared boat has a bunk, so its travellers sleep in a bed on the water. A crew that protects them comes only with a private boat, or with a boat of the Half-Cruro guild. On the shared wagon there is a bit less chance of bandits, because adventurers and guards often take it too (Deovandski, 2026-12-27).",
+  "t": "Setiap perahu tumpangan punya ranjang, jadi penumpangnya tidur di tempat tidur di atas air. Awak yang melindungi mereka hanya ada di perahu pribadi, atau di perahu gilda Half-Cruro. Di gerobak tumpangan kemungkinan bertemu bandit sedikit lebih kecil, karena petualang dan penjaga juga sering menaikinya (Deovandski, 2026-12-27)."
+ },
+ "d7df892f80e3": {
+  "en": "5 days",
+  "t": "5 hari"
+ },
  "d8cea34fc074": {
   "en": "There is one way around the rule. The Half-Cruro guild has boats of its own, and takes its friends along: 8 Pearls a circle for somebody they like, 5 for somebody they like a lot. How a player becomes a friend is up to each game.",
   "t": "Ada satu cara mengakali aturan itu. Gilda Half-Cruro punya perahu sendiri, dan mengajak teman-temannya: 8 Pearl per lingkaran untuk orang yang mereka suka, 5 untuk orang yang sangat mereka suka. Bagaimana seorang pemain menjadi teman terserah masing-masing game."
+ },
+ "df632b139d24": {
+  "en": "<strong>Triangle</strong> is reached \"over land instead of sea\", resting at Sandwich and Otherside.",
+  "t": "<strong>Triangle</strong> dicapai “lewat darat, bukan laut”, dengan singgah di Sandwich dan Otherside."
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "Sekarang"
+ },
+ "e69eb0d0ced4": {
+  "en": "Where they rest, and ways of their own",
+  "t": "Tempat mereka beristirahat, dan jalur milik mereka sendiri"
+ },
+ "ecacd3a05082": {
+  "en": "At worst",
+  "t": "Paling buruk"
  },
  "ed97bf481696": {
   "en": "Forway to Tolerideme",
@@ -126,6 +330,26 @@
  "ee14050617b7": {
   "en": "Letter",
   "t": "Surat"
+ },
+ "ef486b89fa85": {
+  "en": "A straight flight has no road circles to count. So it counts as if it had one about every 100 km, the usual gap between two. That is a proposal.",
+  "t": "Penerbangan lurus tidak punya lingkaran jalan untuk dihitung. Jadi ia dihitung seolah-olah punya satu kira-kira setiap 100 km, jarak yang biasa antara dua lingkaran. Itu usulan."
+ },
+ "ef614a5b1387": {
+  "en": "<strong>A rule about a place stays one rule.</strong> \"No shared boat to Cruro\" is written once, and every stretch it touches is marked by itself, so a new road can't be forgotten.",
+  "t": "<strong>Aturan tentang satu tempat tetap satu aturan.</strong> “Tidak ada perahu tumpangan ke Cruro” ditulis sekali, dan setiap ruas yang disentuhnya tertandai dengan sendirinya, jadi jalan baru tidak mungkin terlupakan."
+ },
+ "f59fb2aae892": {
+  "en": "8 days",
+  "t": "8 hari"
+ },
+ "f69677afe7e6": {
+  "en": "9 days",
+  "t": "9 hari"
+ },
+ "fb58f3c56a8d": {
+  "en": "On time",
+  "t": "Tepat waktu"
  },
  "fbb20579afa9": {
   "en": "To <strong>Aldemeri, Cruro and Hifuna</strong> there is no shared boat and no shared wagon. A private one goes, with its guards.",
