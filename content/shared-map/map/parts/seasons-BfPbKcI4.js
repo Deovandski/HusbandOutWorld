@@ -1,6 +1,6 @@
 import { n as e, t } from "./weather-B9-1eHO9.js";
 import { t as n } from "./loading-u0N_SVot.js";
-import { C as r } from "./words-B11-yT0j.js";
+import { C as r } from "./words-DE5xpdtG.js";
 import { a as i, n as a, t as o } from "./seasons-ClKswL9D.js";
 // src/scripts/atlas/seasons.ts
 var s = {

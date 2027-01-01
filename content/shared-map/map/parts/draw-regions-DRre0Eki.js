@@ -1,6 +1,6 @@
-import { E as e, t } from "./words-B11-yT0j.js";
-import { c as n, i, n as a, o, r, s, t as c } from "./regions-DZ8QN4d9.js";
-import { i as u, l, n as d } from "./draw-WzhAlAoJ.js";
+import { E as e, t } from "./words-DE5xpdtG.js";
+import { c as n, i, n as a, o, r, s, t as c } from "./regions-Chvohl2h.js";
+import { i as u, l, n as d } from "./draw-OM52egol.js";
 // src/scripts/atlas/draw-regions.ts
 var f = /* @__PURE__ */ new WeakMap(), p = (e, t) => void f.set(e, t), m = (e) => f.get(e), h = (e) => {
 	let t = _(m(e).creatures);

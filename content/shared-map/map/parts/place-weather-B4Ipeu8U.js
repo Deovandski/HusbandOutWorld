@@ -1,5 +1,5 @@
 import { n as e, t } from "./weather-B9-1eHO9.js";
-import { C as n, I as r } from "./words-B11-yT0j.js";
+import { C as n, I as r } from "./words-DE5xpdtG.js";
 // src/atlas/sky.ts
 var i = {
 	clear: {
