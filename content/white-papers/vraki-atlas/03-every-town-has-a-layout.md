@@ -61,7 +61,7 @@ There are twenty types now, in one list for every game (`shops/shops.json`):
 |---|---|
 | Sinoi the Fisherman | Market, fishmonger, stable, restaurant, Nari Gel shop, tailor, fishing store, camping store, goods store, Steen seller, toy store |
 | Deovandski's example | Blacksmith |
-| Proposed | Butcher, baker, cheesemaker, brewer, tanner, paper and ink, herb dryer, wood and stone |
+| Proposed, and kept by Deovandski on 2026-12-31 | Butcher, baker, cheesemaker, brewer, tanner, paper and ink, herb dryer, wood and stone |
 
 **Which town has which** was worked out, not guessed town by town. The game's shops are where the game has them. A trade goes by [the people who live there](08-four-hundred-thousand-people.md): a town has a butcher when at least four of its people in the sample are butchers.
 
@@ -80,6 +80,39 @@ In the smallest towns a few shops still stand at the edge, right beside the last
 
 *Shops in Sanbi. Each type has its own awning and sign, the same in every town.*
 
+**When are they open?** Whoever walks through a town at night should find the stalls empty. The World Lore had no hours for shops, so Deovandski was asked, and chose one set for every game (2026-12-31):
+
+| What | Open | On Forrday, the day off |
+|---|---|---|
+| Market stalls and shops | 6:00 to 18:00 | Closed |
+| Bakeries | 4:30 to 18:00 | Closed |
+| Taverns and restaurants | 10:30 to midnight | Open |
+| Inns | Always | Open |
+
+Two towns show how different they are. Tolerideme is "sharp to exact timehunks", and works on Forrday as on any other day, because "they are overworkers". Places like Sanbi are not as punctual.
+
+### Every region has a market culture
+
+At first a shop stood wherever the town had a good spot for it, and every town was laid out the same way. On 2026-12-31 Deovandski said how the regions differ, in answers to questions of Sinoi the Fisherman, and that "Cities will follow the culture of the region they are in":
+
+| Region | In Deovandski's words | On the map |
+|---|---|---|
+| Tolerideme | "a very clear separation between business and housing. They are very strict with zoning like America." | One central market with every stall, and the shops around it. In Tolerideme itself no house stands among them |
+| Sanbi | "group of markets, like fish related market, food related market etc." | Four groups of shops, side by side: fish, food, road and craft, and home |
+| Gandew | "all in the middle region so it sits somewhere in between Tolerideme and Sanbi" | All shops in the middle of town. In Gandew itself, on the middle terrace |
+| Freeish | "will not have a central market" | No market square, and no two shops of a kind side by side |
+| Forway | "a mixture of cultures, pending for individual stores like Freeish" | A market square, and each shop by itself |
+
+![Four towns with a coloured mark on every shop. Sanbi has four clusters, each in a colour of its own. Tolerideme's shops stand together on the bare neck of land in the north, away from the houses. Flatland's stand in one belt beside its market. Freeish's are spread over the whole town.](img/2026-12-31-market-cultures.png)
+
+*Four ways to lay out the same shops. Blue is fish, yellow food, orange road and craft, and pink home. White is the market square.*
+
+Which shops make a group is the proposal of the Sinoi the Fisherman project, and so is the distance of 48 units within which shops count as one market. Of 50 towns with shops, 24 went against their culture and were laid out again.
+
+**Tolerideme had to be zoned.** Its island is full of houses and farms, so there was no ground where a market could stand by itself. The neck of land in the north has room, and every wagon comes in there. It is a business quarter now, with no houses.
+
+**Three towns lost shops by it.** Gandew's middle terrace is narrow and has room for two shops besides its market. All the others sell at the market there, and nine do in Tolerideme. In Deltacross and Sweetlake a few trades found no spot among the houses that was theirs alone. Without a market square, whoever makes these goods sells them at their own door.
+
 None of the new shops has a name: names are Deovandski's. All the spots, and the looks, are proposals until Deovandski has seen them.
 
 ## How large is it?
@@ -87,7 +120,7 @@ None of the new shops has a name: names are Deovandski's. All the spots, and the
 A map drawn by hand has no size in metres, but a game that one walks through needs one. For most towns it is worked out from the people: 150 of them to a hectare of the streets that are drawn. Six places have too little drawn for that, or nothing at all, and Vraki-Wanderer, the 3D walk, had to leave them out. Each now has an estimate, and says where it comes from:
 
 - **Aldemeri** is a bit larger than the Lishin Ruins, as Deovandski said (2026-12-24). Counting its people would have made it smaller.
-- **Bahyum** is measured by its watchtowers. They are 8 metres across, like the towers of Sanbi Castle.
+- **Bahyum** is measured by its watchtowers. They are 8 metres across, as the towers of Sanbi Castle were when Bahyum was measured. Those have been 10 since 2026-12-31, and Bahyum stays as it is.
 - **Cruro** and **Fuhrair** go by their people, counted over the land they live on.
 - **Endlessboil** has nothing to measure, so it has the size of Endlessfog, its neighbour.
 - **Hifuna** is one camp, about as large as a village of 15 houses.
@@ -115,7 +148,21 @@ Drawing a place shows what the words left open. Some that came up:
 - **What do people in Midridge fish in,** when the map shows no water beside them? In the lakes to the west, Deovandski answered, so the village now has a way there.
 - **What is the black ring around the Moody Castle,** which is Bahyum Castle? A road with barriers, "warzone protection like the north-south division in Korea".
 
+- **Do Flatland's two famous bathhouses share one spot?** No. OutBalls and InBalls now have one each, and "face each other", as Deovandski asked (2026-12-31). The men's has a blue roof and the women's a pink one, each on its own hill, with a lane between them. Whether they share a hill was left open at first. Later the same day it was settled, about the walk: "we could put each one in a different hill" (Deovandski, 2026-12-31).
+
+![Flatland's pixel picture, up close: a bathhouse with a blue roof on a hill, and straight below it one with a pink roof, seen from behind, with a narrow lane between them.](img/2026-12-31-bathhouses.png)
+
 Each question and its answer is kept word for word in the World Lore's own list of questions, so the reason isn't lost.
+
+## Schools that look like Forway
+
+Forway has nine specialized schools, and the pictures drew them like any other large house: white walls, and a roof in any colour. The 3D walk did better, and asked Deovandski whether its schools looked right. They do, he answered, but they "should be more" in Forway's own architecture, which the Atlas "needs to officially do" (2026-12-31).
+
+The lore already says what that architecture is. Forway is gothic, "like the Addams Family", black with red corners, and its corners are always hard. How a public building of that kind looks is in an illustration by Mitsukiven and Feiourm, which shows an embassy by day: black brick in steps, flat tops with battlements, and dark bands. So the schools are small relatives of that embassy now.
+
+![The schools of Forway in its pixel picture, before on the left and now on the right. Before, nine houses with white or sand-coloured walls and roofs in all colours. Now nine black buildings with red corners and battlements, each with a smaller storey on top.](img/2027-01-01-forway-schools.png)
+
+The same facts are in a short list for the games, each with its source, because a game that builds in 3D can't use a picture. The style is the lore's, and the steps and the battlements come from the illustration. That a school has two storeys is a guess. What the ordinary houses of Forway look like isn't said anywhere, so the list doesn't speak of them, and the picture leaves them as they were.
 
 ## Why the format is so plain
 

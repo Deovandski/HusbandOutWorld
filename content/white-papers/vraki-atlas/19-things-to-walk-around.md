@@ -41,9 +41,9 @@ Neither picture shows the body, or both ends of the basin. The body follows the 
 
 ## One length gives all the others
 
-A size in metres is written down once. Deovandski gave the castle's: its house is 40 metres long (2026-12-30). The Atlas knows where that house begins and ends on the picture of the grounds and on both floor plans. From the one number it works out how large everything else on those pictures is. A tower comes out at 8 metres across.
+A size in metres is written down once. Deovandski gave the castle's: its house is 40 metres long (2026-12-30). The Atlas knows where that house begins and ends on the picture of the grounds and on both floor plans. From the one number it works out how large everything else on those pictures is. A tower came out at 8 metres across.
 
-How high a floor is can't be read from a plan. The illustrations suggested 4 metres. Deovandski confirmed both that and the towers the same day: "Makes sense".
+How high a floor is can't be read from a plan. The illustrations suggested 4 metres. Deovandski confirmed both that and the towers the same day: "Makes sense". The towers became 10 metres wide a day later, for their stairs (below).
 
 ## The rooms of the castle
 
@@ -132,6 +132,23 @@ The World Lore has its height, and a person comes up to its shoulders. Its look 
 
 A bird in the air doesn't have the shape of a bird on its feet, so there are two models. The head is described once, and the one that flies borrows it. A game gets the spot around which each wing turns. How the wings beat is up to the game.
 
+## As large as in the picture
+
+The White Roundies visit Freeish, Sanbi and other towns by the water. In words they were the size of a human. In their illustration, by Mitsukiven and Feiourm, there is a ruler, and by that the male is about 4.6 metres from its tail to the top of its head, and the female 4.1. A game that shows one in 3D can't have both. Deovandski decided: "The illustration takes precedent" (2026-12-31).
+
+So the Atlas has the two sizes and what a White Roundie looks like, and no model yet.
+
+## A statue and a ballista
+
+Two landmarks existed only as a name and a spot, so the 3D walk had to make them up. Deovandski looked at its geysers, ballista, statue, quarry and mine on 2026-12-31, and said what was wrong with two of them.
+
+- **The Red Winga Statue** in Wingarest had the wrong colours and some of the wrong looks. "On the world map zoom into the winga rest and you can see the symbolic point. That exact statue is what the statue in the city is." So the model is that symbol by Mitsukiven and Feiourm, part for part: a pink Winga on a round foot with its wings half open, white and red at the tips, with large white eyes.
+- **The ballista at Goodbye Cliff** in Gandew "should have spaces that fit babies, like an indent on the wood that each fits a baby". The board that it shoots from now has two rows of eight hollows.
+
+![Two models with a person beside each for scale. On the left a pink statue of a bird, more than four times as tall as the person, with half-open wings that end in red feathers. On the right a wooden ballista as long as a cart and its horse, with two rows of round hollows along its board.](img/2027-01-01-statue-and-ballista.png)
+
+What they look like is settled by the map and by these words. How large they are isn't: 8 metres for the statue and 9 for the ballista are guesses, and so is the number of hollows. Both are in the towns' own pictures too.
+
 ## The people in the streets
 
 On the Wanderer's first walks everybody was human, and only Forway had guards. Deovandski asked for "the other races from the world too", and for the guards that belong to each place, "like Sanbi guards to Sanbi" (2026-12-30).
@@ -213,6 +230,12 @@ The fourth step is the towers. Sanbi Castle has three, and each has four floors 
 ![Three floors that had no picture before. The laboratory has shelves round the wall and a large table in the middle. The next one is a bedroom with a yellow bed beside a bathroom with dark tiles, and behind one shut door nothing is drawn. The last is only a landing with the stairs, a lamp and two shut blue doors.](img/2026-12-31-castle-tower-floors.png)
 
 The stairs wind along the round wall with wide brown steps, and have a blue rail with white bars, as in an illustration of volume 1. They have 20 steps of 20 centimetres to a storey. On the ground floor they pass over the large door, so a program checks that there is room for a head there. Where they start and which way round they go are proposals.
+
+Then somebody walked up them in the Wanderer, and got stuck on the third floor. On a plan the stairs looked fine. In metres, the wall of the rooms stood about 33 centimetres from the first step, and a walker is 70 centimetres wide. At the top, the end of the rail stood in the way. So Deovandski had the towers widened from 8 metres to 10 (2026-12-31). The stairs are as large as before and follow the wider wall, so the new space is all around them: the wall is now 1.4 to 2.1 metres from the first step. The rail ends two steps before the top, where one steps off onto the floor anyway. The furniture kept its size too, and stands at the walls again.
+
+![The landing on the third floor of the Southeast Tower from above, before on the left and now on the right. Before, the first step of the stairs was right by the wall of the rooms. Now there is a wide free floor between them, and the rail stops before the last steps.](img/2026-12-31-castle-towers-wider.png)
+
+A program now walks there too. With a body 70 centimetres wide it goes up every flight, steps off at the top and walks on to the next one. In the towers of 8 metres it doesn't get through.
 
 Nothing shows six of the twelve floors. They have the landing of the plan, and its two doors stay shut. That is better than furniture that somebody made up, because a reader of the lists can tell a room that is empty from one that nobody has described.
 

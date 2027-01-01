@@ -26,12 +26,21 @@ The data doesn't list roads. It lists three places, and every road that starts o
 
 There is one way around the rule. The Half-Cruro guild has boats of its own, and takes its friends along: 8 Pearls a circle for somebody they like, 5 for somebody they like a lot. How a player becomes a friend is up to each game.
 
+## A ferry like an amusement park ride
+
+At Deltacross the road meets a delta, and everybody takes the ferry. The World Lore had the price and six crossing buildings, but not which building sails to which. Deovandski chose one long ferry from bank to bank (2026-12-31), and described it: three buildings on each side load and unload, and the boats take turns to cross. "It kinda acts like an amusement park ride where each 'section' or stop always has a boat either loading or unloading people." Most boats run in the early morning, and there are fewer and fewer towards the night.
+
+Some people skip the ferry and let their Egua walk over the water. Most don't, because it tires the Egua faster and drains its Soul Energy.
+
+The Atlas holds which buildings belong to which side. How many boats there are, and how long a crossing takes, is up to each game.
+
 ## Mail that takes its time
 
 Letters fly with a Winga, from embassy to embassy. Every game that has mail had counted the days in its own way. Deovandski asked for one rule, "so that all games that makes use of it has to deal with the 'delay' in communication" (2026-12-26).
 
 - A Winga flies two road circles a day, twice as fast as a traveller.
 - Winga mail flies only between embassies (Deovandski, 2026-12-26). A letter to a place without one, such as Cruro, waits at the nearest embassy town, and somebody has to pick it up there.
+- A letter counts once the person it is for has received it (Deovandski, 2026-12-31).
 - Days are rounded up, and no letter takes less than one.
 - An answer has to fly back, so it takes twice as long.
 - Nobody knows what a letter says before it lands.
@@ -133,3 +142,9 @@ Tried on every day from 1020 to 1050 A.G.:
 | Triangle to Endlessfog | 6 days | 35% | 12 days |
 
 Between all the embassies, a letter is on time a little more than half of the time, and loses not quite a day on average. The letter in volume 3 still takes its three days, because no storm lies on its way that week.
+
+## Hiding from a letter
+
+A letter waits where there is no embassy, so somebody in debt could sit in Cruro and never open the one that asks for the money. In Sinoi the Fisherman the loan sharks' threats and Forway's guards found the player anywhere all the same. The question to Deovandski was whether they should have to wait like any other letter. The answer was yes, for every game: "Make it official that sinoi has to receive the letter (Forway officials can be paid to deliver the letter and the sender is notified.) This adds a better 'hiding away' mechanic." (2026-12-31).
+
+So hiding works, but not for ever. Whoever sends the letter can pay an official of Forway to bring it to the person, wherever that is, and hears about it. What the official costs and how fast they travel hasn't been decided. Each game starts with a guess of its own.
