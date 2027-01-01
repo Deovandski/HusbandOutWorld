@@ -21,7 +21,7 @@ Every kingdom and major recognized city has an embassy, and they all report to t
 | 6 | Winga rest |
 | 7 | The general's room |
 
-The floors above the first require a badge and a purpose, and certain floors are staff only. Someone without a badge yet is taken in by a guard to get one made.
+The floors above the first require a badge and a purpose, and floors 4, 6 and 7 are staff only. Someone without a badge yet is taken in by a guard to get one made.
 
 The stairs are right in the middle of the embassy, in a square that keeps going up all the way to the top: a spiral, but with hard corners, because hard corners are part of Forway's aesthetics. Forway Palace has the same.
 

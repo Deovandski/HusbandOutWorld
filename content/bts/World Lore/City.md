@@ -272,7 +272,7 @@ Mostly Wozefaries, with some Sorefaries, a few humans, and some humans from Sund
 
 #### Points of interest
 
-- **OutBalls Spring Resort:** a male-focused spring resort around the biggest hot spring. It stands apart from InBalls, and the two face each other. Legend says the Hot Skin guild's children got together and renamed the resort's banner overnight. The guild was furious, but it attracted customers, and the kids' punishment was going to every house handing out ball-shaped soap.
+- **OutBalls Spring Resort:** a male-focused spring resort around the biggest hot spring. It stands apart from InBalls, each on a hill of its own, and the two face each other. Legend says the Hot Skin guild's children got together and renamed the resort's banner overnight. The guild was furious, but it attracted customers, and the kids' punishment was going to every house handing out ball-shaped soap.
 - **InBalls Spring Resort:** like OutBalls, but female-focused.
 - **Flatland Bathhouses:** OutBalls and InBalls are the two most famous bathhouses, the blue building and the pink one, but there are a few more around.
 - **Flatland Darfaries Market (#1):** the city's center, where many products to and from the Gandew Kingdom are found.
@@ -298,7 +298,7 @@ Mostly Wozefaries, with some Sorefaries, a few humans, and some humans from Sund
 
 # Forway
 
-A city bristling with research, academia and rich people. Forway's style is gothic, like the Addams Family (metal bathtubs, black with red corners), hard corners are part of its aesthetics, and it's also known for its bureaucracy. Rich people live inside the city, where a badge is required; poor people live around it, where no badge is needed. Badges are checked at the badge line, in the outskirts of the city: somebody who has no badge and wants one presents themselves at the badge check there, and the guards guide them to get it done.
+A city bristling with research, academia and rich people. Forway's style is gothic, like the Addams Family (metal bathtubs, black with red corners), hard corners are part of its aesthetics, its schools are built in the same architecture, and it's also known for its bureaucracy. Its main roads are busier. Rich people live inside the city, where a badge is required; poor people live around it, where no badge is needed. Badges are checked at the badge line, in the outskirts of the city: somebody who has no badge and wants one presents themselves at the badge check there, and the guards guide them to get it done.
 
 #### Politics
 
@@ -756,7 +756,7 @@ Mostly humans, some Darfaries, and some adventurers who settled here for Winga h
 
   ![][image50]
 
-- **Red Winga Statue:** the only thing to see in Wingarest if you're a tourist, other than the small waterfall and the weird rocky formation Wingas love...
+- **Red Winga Statue:** the only thing to see in Wingarest if you're a tourist, other than the small waterfall and the weird rocky formation Wingas love... It looks exactly like the symbol on the world map.
 - **Old Bert's Bar:** the oldest place in the region, open only for dinner.
 - **Mud Hole Hostel:** a place to sleep at pearl level (a hostel or cheap hotel). Inside the Great Cluster's old mud houses, shared with the Wingas. It tends to be noisy all day long, and some Wingas can be like cats, just dropping their weight on you and expecting you to behave like a warm bed for them (and if you are a dick to them, you will get kicked out).
 - **Lazy Morning Hotel:** a place to sleep at aquamarine level (a fancier hotel). It uses Sleepy Jona's beds. There's no hard check-in or check-out: just make sure to leave before the other guests check in in the afternoon. If you overstay, you will get charged extra.

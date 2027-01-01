@@ -251,7 +251,7 @@ Names often lean toward Asian names, especially Chinese and Japanese. City names
 
   ![][image30]![][image31]![][image32]
 
-- **Goodbye Cliff (#8):** the cliff all Wozefaries and Sorefaries are launched from: a colossal ballista mounted on its edge launches Wozefaries and Sorefaries babies, and troublemakers who'd rather not visit the pits, into the desert. The Wozefaries who survive dampen their fall.
+- **Goodbye Cliff (#8):** the cliff all Wozefaries and Sorefaries are launched from: a colossal ballista mounted on its edge launches Wozefaries and Sorefaries babies, and troublemakers who'd rather not visit the pits, into the desert. It has indents in the wood that each fit a baby. The Wozefaries who survive dampen their fall.
 
   ![][image33]
 

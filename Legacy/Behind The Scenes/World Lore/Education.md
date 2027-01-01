@@ -26,7 +26,7 @@
 
 * # Isekai History
 
-  * Upon graduating from Fundamental school, children might attend a specialized school. All schools listed below are located in Forway City.
+  * Upon graduating from Fundamental school, children might attend a specialized school. All schools listed below are located in Forway City, and are built in Forway's own architecture. (See World Lore Q&A › Town Life, TL8.)
 
   * ## Cooking School (\#E1)
 

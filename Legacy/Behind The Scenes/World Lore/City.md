@@ -551,7 +551,7 @@
   * ### **OutBalls Spring Resort**
 
     * A male-centered spring resort around the biggest hot spring.  
-    * It stands apart from InBalls, and the two face each other. (See World Lore Q&A › Town Life, TL5.)  
+    * It stands apart from InBalls, each on a hill of its own, and the two face each other. (See World Lore Q&A › Town Life, TL5.)  
     * Legends say that the children of the Hot Skin guild got together and renamed the resort banner during the night.  The guild was furious, but it helped attract customers. Legends say that the kids were punished by having to go to every house and distribute ball-shaped soap.
 
   * ### **InBalls Spring Resort**
@@ -632,6 +632,8 @@
   * This is a city bristling with research, academia, and rich people.  
   * Forway style is gothic, like the Addams Family: e.g., metal bathtubs, black with red corners. Forway is also known for its bureaucracy. (See World Lore Q&A › Vol 4 Draft 2, Q19.)  
   * Hard corners are part of the Forway aesthetics. (See World Lore Q&A › World Map, M35.)  
+  * Its schools are built in Forway's own architecture. (See World Lore Q&A › Town Life, TL8.)  
+  * Forway is busier on the main roads. (See World Lore Q&A › Town Life, TL7.)  
   * Rich people live in the city where a badge is required. Poor people live around where a badge is not required.  
   * The badge line is the middle one of Forway's three ring roads. (See World Lore Q&A › World Map, M32.)  
   * Badges are checked at the badge line, in the outskirts of the city. Somebody who has no badge and wants one presents themselves at the badge check there, and the guards guide them to get it done. (See World Lore Q&A › World Map, M35.)  
@@ -1560,6 +1562,7 @@ Houses would still present a medieval mix with sharp angles and a concrete and g
   * ### **Red Winga Statue**
 
     * The only thing to see on Wingarest if you're a tourist, other than the small waterfall and weird rocky formation Wingas love... (See World Lore Q&A › World Map, M10.)  
+    * It looks exactly like the symbol on the world map. (See World Lore Q&A › Town Life, TL9.)  
 
   * ### **Old Bert’s Bar**
 

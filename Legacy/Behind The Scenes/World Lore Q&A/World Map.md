@@ -1079,6 +1079,14 @@ It came with this line: "The lore says the Buhraies built the deep part when the
 
 "The forwarding palace" is Forway Palace (he dictates). The novels say nothing else: an embassy's stairs come up once (Vol 3, Chapter IV, subchapter 1), with no shape, and nothing gives the palace's height or its stairs. The spiral stairs of Vol 1 are Sanbi Castle's.
 
+**7. Which floors are staff only?** On 2026-12-26 the AI listed what was still its proposal in Vraki Atlas: in every embassy, floors 4 (Administration), 6 (Winga rest) and 7 (the general's room) are staff only, and in Forway Palace the floors from the eighth up are only for Sapphire adventurers and officials.
+> everything proposed as is good.
+
+On 2026-12-31 the 3D walk asked again which floors a visitor may enter ([issue 114](https://github.com/Deovandski/Vraki-wanderer/issues/114)):
+> I'm fairly certain this has been answered in detail. If it not on the atlas ask the #HusbandOutWorld project to check past chats and to officialize what I had told.
+
+The palace's underground wasn't in that list, so who may go there is still open.
+
 **Sanbi Castle**
 > For Sanbi Castle, you can actually see some pictures of it on the volumes 1 through 3 illustrations... To give you a better idea, from the top-down view, I'm going to explain it.
 >
@@ -1106,6 +1114,7 @@ Later the same day, asked where the castle's drinking parlor is:
 - `City.md` › Forway Palace: its lowest floors are the embassy, and there is no separate one.
 - `City.md` › Forway: the badge check is at the badge line, and what somebody without a badge does there. `City.md` › Forway Palace: the first floor is open to everybody and the doors have no badge check, in place of "Entrance to the palace requires a badge". `Embassies & Guilds.md` › Badge: the embassies check at the door, Forway at its badge line.
 - The blog's line "A badge is required to access the Black Castle and the innermost maze of Forway's cityscape" stays as it was: the palace is inside the badge line, so it still takes a badge, or a guard's company, to get to it.
+- `Embassies & Guilds.md` › Location: floors 4, 6 and 7 are staff only. `City.md` › Forway Palace already had the upper floors restricted to Sapphire adventurers and officials.
 - `City.md` › Pathway: only two main tunnels.
 - `City.md` › Forway (hard corners) and Forway Palace (its height and stairs), and `Embassies & Guilds.md` › Location (the stairs). The blog has every embassy seven stories tall. He gave no number of floors for the palace, so none is written.
 - Sundeath and Sinoi: nothing changed. `City.md` › Pathway already keeps non-citizens to the two holes that go through the mountain ("the castle" in answer 4 was read as the mountain).

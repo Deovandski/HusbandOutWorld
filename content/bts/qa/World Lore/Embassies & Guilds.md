@@ -114,3 +114,5 @@ From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi 
 **The back of a black badge (2026-12-31, Lore Consistency #533):** the author made the Badge Maker's back official: the green badge's back, with Forway's logo, in black wood. The same line is in the raw notes, with its pointer.
 
 **Hiding from a letter (2026-12-31, Travel Q26):** from the author's words saved in `Travel.md` (Q26): a letter has to be received by the person it is for, and Forway officials can be paid to deliver it, with the sender notified.
+
+**The staff-only floors (2026-12-26, World Map M35, part 7):** floors 4, 6 and 7, proposed by the AI and approved by the author: "everything proposed as is good". The same line is in the raw notes, with its pointer.
