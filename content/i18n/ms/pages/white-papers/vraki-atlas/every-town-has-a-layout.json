@@ -1,7 +1,27 @@
 {
+ "03fe7c5dfca9": {
+  "en": "No market square, and no two shops of a kind side by side",
+  "t": "Tiada dataran pasar, dan tiada dua kedai sejenis bersebelahan"
+ },
+ "0451fe6d27eb": {
+  "en": "Two towns show how different they are. Tolerideme is \"sharp to exact timehunks\", and works on Forrday as on any other day, because \"they are overworkers\". Places like Sanbi are not as punctual.",
+  "t": "Dua tempat menunjukkan betapa berbezanya mereka. Tolerideme “tepat hingga ke timehunk”, dan bekerja pada Forrday seperti hari-hari lain, kerana “mereka gila kerja”. Tempat seperti Sanbi tidaklah setepat itu."
+ },
+ "080fb067295b": {
+  "en": "\"all in the middle region so it sits somewhere in between Tolerideme and Sanbi\"",
+  "t": "“semuanya di kawasan tengah, jadi ia berada di antara Tolerideme dan Sanbi”"
+ },
  "086c6e926b00": {
   "en": "Three names stood on two old pictures of Sanbi, Sanbi West, Sanbi SouthWest and Sanbi SouthEast, and nothing in the World Lore said what they were. Villages, or parts of the city? Deovandski answered: \"these are districts of Sanbi Kingdom\", with \"Sanbi Central\" as a new one \"alongside Sanbi East (which also has a village named Sanbi East)\" (2026-12-26). So Sanbi has five, and the village keeps its name.",
   "t": "Tiga nama tertera pada dua gambar lama Sanbi, Sanbi Barat, Sanbi Barat Daya dan Sanbi Tenggara, dan tiada apa-apa dalam Lore Dunia yang menyatakan apakah ia. Kampung, atau bahagian bandar? Deovandski menjawab: “itu daerah-daerah Kerajaan Sanbi”, dengan “Sanbi Tengah” sebagai yang baharu “di samping Sanbi Timur (yang juga ada kampung bernama Sanbi East)” (2026-12-26). Jadi Sanbi ada lima, dan kampung itu mengekalkan namanya."
+ },
+ "0e6342d94e4b": {
+  "en": "Bakeries",
+  "t": "Kedai roti"
+ },
+ "0f40dbfa6e72": {
+  "en": "6:00 to 18:00",
+  "t": "6:00 hingga 18:00"
  },
  "1066cdde1dd3": {
   "en": "Villages with a name",
@@ -19,6 +39,10 @@
   "en": "Shops and markets",
   "t": "Kedai dan pasar"
  },
+ "1a8fce8c3b0c": {
+  "en": "\"a very clear separation between business and housing. They are very strict with zoning like America.\"",
+  "t": "“pemisahan yang sangat jelas antara perniagaan dan perumahan. Mereka sangat tegas tentang pengezonan seperti Amerika.”"
+ },
  "1ab715c59b15": {
   "en": "<strong>Endlessboil</strong> has nothing to measure, so it has the size of Endlessfog, its neighbour.",
   "t": "<strong>Endlessboil</strong> tiada apa-apa untuk diukur, jadi saiznya sama dengan Endlessfog, jirannya."
@@ -30,6 +54,10 @@
  "1e1879edbca1": {
   "en": "Claude's suggestion, to check or move",
   "t": "Saranan Claude, untuk disemak atau dialihkan"
+ },
+ "1edee9e5e713": {
+  "en": "Proposed, and kept by Deovandski on 2026-12-31",
+  "t": "Dicadangkan, dan dikekalkan oleh Deovandski pada 2026-12-31"
  },
  "1efb57557486": {
   "en": "The badge line is the border of Central. The books and the World Lore name a southwest and a south; the Lishin Ruins are in the west",
@@ -51,6 +79,10 @@
   "en": "<strong>A free spot isn't always a good one.</strong> Vraki-Wanderer, which shows the towns in 3D, soon found a butcher in the water and a fishmonger alone in a field, and Deovandski asked for every shop like these to move to \"a street among the houses of its own town\". So all 339 were measured: how far the water is, how many houses stand around the shop, and how much of the land beside it is fields and woods. 45 of them stood against the water or by themselves, and more had few houses near. The program now looks for a street among the houses first, and 99 shops have moved. Two things came out of it:",
   "t": "<strong>Tempat kosong tidak semestinya tempat yang baik.</strong> Vraki-Wanderer, yang menunjukkan bandar-bandar dalam 3D, tidak lama kemudian menemui tukang daging di dalam air dan penjual ikan bersendirian di padang, dan Deovandski meminta setiap kedai seperti itu berpindah ke “jalan di antara rumah-rumah bandarnya sendiri”. Jadi kesemua 339 diukur: sejauh mana airnya, berapa banyak rumah berdiri di sekeliling kedai, dan berapa banyak tanah di sebelahnya ialah ladang dan hutan. 45 daripadanya rapat dengan air atau bersendirian, dan lebih banyak lagi yang hanya ada sedikit rumah berdekatan. Kini program itu mencari jalan di antara rumah-rumah dahulu, dan 99 kedai telah berpindah. Dua perkara terbongkar daripadanya:"
  },
+ "29161d99185a": {
+  "en": "The same facts are in a short list for the games, each with its source, because a game that builds in 3D can't use a picture. The style is the lore's, and the steps and the battlements come from the illustration. That a school has two storeys is a guess. What the ordinary houses of Forway look like isn't said anywhere, so the list doesn't speak of them, and the picture leaves them as they were.",
+  "t": "Fakta yang sama ada dalam senarai pendek untuk permainan, setiap satu dengan sumbernya, kerana permainan yang membina dalam 3D tidak boleh menggunakan gambar. Gayanya daripada lore, dan tingkat serta gerigi bentengnya daripada ilustrasi. Bahawa sesebuah sekolah mempunyai dua tingkat ialah tekaan. Bagaimana rupa rumah biasa di Forway tidak disebut di mana-mana, jadi senarai itu tidak menyebutnya, dan gambar itu membiarkannya seperti sedia ada."
+ },
  "2cb7ee38ce4b": {
   "en": "The villages have every house in their layout, with an id. The big cities have none, because their thousands of houses are filled in by the picture. A list of them was asked for once, so that a shop in The Lenders of Vraki would stay where it is when a street is redrawn. The <a href=\"#p--shops-and-markets\">shops</a> came first and solved it: each has an id and a spot of its own, and that game now stands its shops there. So the houses stay out of the layouts of the cities until a game needs them (Deovandski's yes, 2026-12-31).",
   "t": "Kampung-kampung ada setiap rumah dalam susun aturnya, dengan id. Bandar-bandar besar tiada satu pun, kerana beribu-ribu rumahnya diisi oleh gambar. Senarainya pernah diminta sekali, supaya sebuah kedai dalam The Lenders of Vraki kekal di tempatnya apabila jalan dilukis semula. <a href=\"#p--shops-and-markets\">Kedai-kedai</a> datang dahulu dan menyelesaikannya: setiap satu ada id dan tempatnya sendiri, dan permainan itu kini meletakkan kedainya di situ. Jadi rumah-rumah kekal di luar susun atur bandar sehingga ada permainan yang memerlukannya (persetujuan Deovandski, 2026-12-31)."
@@ -58,6 +90,18 @@
  "2e361376fcc1": {
   "en": "<strong>Bahyum</strong> is measured by its watchtowers. They are 8 metres across, like the towers of Sanbi Castle.",
   "t": "<strong>Bahyum</strong> diukur daripada menara kawalannya. Lebarnya 8 meter, seperti menara Istana Sanbi."
+ },
+ "3076e4459556": {
+  "en": "Taverns and restaurants",
+  "t": "Kedai minum dan restoran"
+ },
+ "30b6e0bc9dc7": {
+  "en": "One central market with every stall, and the shops around it. In Tolerideme itself no house stands among them",
+  "t": "Satu pasar pusat dengan semua gerai, dan kedai-kedai di sekelilingnya. Di Tolerideme sendiri tiada rumah berdiri di antaranya"
+ },
+ "34dbbb0ff3cd": {
+  "en": "<strong>Three towns lost shops by it.</strong> Gandew's middle terrace is narrow and has room for two shops besides its market. All the others sell at the market there, and nine do in Tolerideme. In Deltacross and Sweetlake a few trades found no spot among the houses that was theirs alone. Without a market square, whoever makes these goods sells them at their own door.",
+  "t": "<strong>Tiga pekan kehilangan kedai kerananya.</strong> Teres tengah Gandew sempit dan hanya ada ruang untuk dua kedai selain pasarnya. Semua yang lain berjual di pasar di situ, dan sembilan berbuat demikian di Tolerideme. Di Deltacross dan Sweetlake beberapa pekerjaan tidak menemui tempat di antara rumah-rumah yang menjadi miliknya sendiri. Tanpa dataran pasar, sesiapa yang membuat barangan ini menjualnya di depan pintu sendiri."
  },
  "36ff0f3d0a3d": {
   "en": "Deovandski asked for districts in the other kingdoms and in Forway too, from the hints in the books and the World Lore. These were proposed, and Deovandski approved them the same day:",
@@ -79,6 +123,10 @@
   "en": "Low, Mid and High Gandew",
   "t": "Low, Mid dan High Gandew"
  },
+ "3dd737fb8d2b": {
+  "en": "<strong>Do Flatland's two famous bathhouses share one spot?</strong> No. OutBalls and InBalls now have one each, and \"face each other\", as Deovandski asked (2026-12-31). The men's has a blue roof and the women's a pink one, each on its own hill, with a lane between them. Whether they share a hill was left open at first. Later the same day it was settled, about the walk: \"we could put each one in a different hill\" (Deovandski, 2026-12-31).",
+  "t": "<strong>Adakah dua rumah mandi Flatland yang terkenal berkongsi satu tempat?</strong> Tidak. OutBalls dan InBalls kini mempunyai satu tempat masing-masing, dan “saling berhadapan”, seperti yang diminta Deovandski (2026-12-31). Rumah mandi lelaki berbumbung biru dan rumah mandi perempuan berbumbung merah jambu, masing-masing di atas bukitnya sendiri, dengan lorong di antaranya. Sama ada kedua-duanya berkongsi bukit dibiarkan terbuka pada mulanya. Kemudian pada hari yang sama ia diputuskan, berkenaan jalan-jalan 3D: “kita boleh letak setiap satu di bukit yang berbeza” (Deovandski, 2026-12-31)."
+ },
  "44d25b5d1b6d": {
   "en": "Items",
   "t": "Item"
@@ -86,6 +134,10 @@
  "472cea548674": {
   "en": "Why the big cities have no list of houses",
   "t": "Mengapa bandar-bandar besar tiada senarai rumah"
+ },
+ "497b8e985202": {
+  "en": "<strong>Tolerideme had to be zoned.</strong> Its island is full of houses and farms, so there was no ground where a market could stand by itself. The neck of land in the north has room, and every wagon comes in there. It is a business quarter now, with no houses.",
+  "t": "<strong>Tolerideme terpaksa dizonkan.</strong> Pulaunya penuh dengan rumah dan ladang, jadi tiada tanah tempat sebuah pasar boleh berdiri sendiri. Genting tanah di utara mempunyai ruang, dan setiap wagon masuk di situ. Ia kini daerah perniagaan, tanpa rumah."
  },
  "499b44c765e9": {
   "en": "Deovandski's own tracking map has big round pictures of the cities, with numbers for the famous places and lines for the streets. Those were traced first. For 17 cities, the main streets and the walls are Deovandski's own.",
@@ -119,9 +171,17 @@
   "en": "126 places",
   "t": "126 tempat"
  },
+ "5741b8fbcf3b": {
+  "en": "<strong>Bahyum</strong> is measured by its watchtowers. They are 8 metres across, as the towers of Sanbi Castle were when Bahyum was measured. Those have been 10 since 2026-12-31, and Bahyum stays as it is.",
+  "t": "<strong>Bahyum</strong> diukur daripada menara kawalannya. Lebarnya 8 meter, seperti menara Istana Sanbi ketika Bahyum diukur. Menara itu sudah 10 meter sejak 2026-12-31, dan Bahyum kekal seperti sedia ada."
+ },
  "57e2a7ce058d": {
   "en": "What it means",
   "t": "Maksudnya"
+ },
+ "601539e2dbbb": {
+  "en": "Every region has a market culture",
+  "t": "Setiap wilayah mempunyai budaya pasarnya"
  },
  "626535d9d2e7": {
   "en": "Nothing new: its three levels are its districts already",
@@ -143,6 +203,14 @@
   "en": "<strong>Cruro</strong> and <strong>Fuhrair</strong> go by their people, counted over the land they live on.",
   "t": "<strong>Cruro</strong> dan <strong>Fuhrair</strong> mengikut orangnya, dikira atas tanah tempat mereka tinggal."
  },
+ "6f5a39e41730": {
+  "en": "\"a mixture of cultures, pending for individual stores like Freeish\"",
+  "t": "“campuran budaya, cenderung kepada kedai individu seperti Freeish”"
+ },
+ "6ffb5c250fe5": {
+  "en": "\"will not have a central market\"",
+  "t": "“tidak akan ada pasar pusat”"
+ },
  "763f23035951": {
   "en": "Stated",
   "t": "Dinyatakan"
@@ -151,9 +219,17 @@
   "en": "<strong>What do people in Midridge fish in,</strong> when the map shows no water beside them? In the lakes to the west, Deovandski answered, so the village now has a way there.",
   "t": "<strong>Di mana orang Midridge memancing,</strong> sedangkan peta tidak menunjukkan air di sebelah mereka? Di tasik-tasik di barat, jawab Deovandski, jadi kampung itu kini ada jalan ke sana."
  },
+ "78f8fbc58b92": {
+  "en": "Four ways to lay out the same shops. Blue is fish, yellow food, orange road and craft, and pink home. White is the market square.",
+  "t": "Empat cara menyusun kedai yang sama. Biru ialah ikan, kuning makanan, oren jalan dan kraf, dan merah jambu rumah. Putih ialah dataran pasar."
+ },
  "7a85f0d3ac1b": {
   "en": "Questions the drawing raised",
   "t": "Soalan yang ditimbulkan oleh lukisan"
+ },
+ "7ae0bf29197b": {
+  "en": "All shops in the middle of town. In Gandew itself, on the middle terrace",
+  "t": "Semua kedai di tengah pekan. Di Gandew sendiri, di teres tengah"
  },
  "7c513e5398cb": {
   "en": "<strong>Hifuna</strong> is one camp, about as large as a village of 15 houses.",
@@ -171,6 +247,10 @@
   "en": "Basis",
   "t": "Asas"
  },
+ "83fbc9b7e78f": {
+  "en": "At first a shop stood wherever the town had a good spot for it, and every town was laid out the same way. On 2026-12-31 Deovandski said how the regions differ, in answers to questions of Sinoi the Fisherman, and that \"Cities will follow the culture of the region they are in\":",
+  "t": "Pada mulanya sesebuah kedai berdiri di mana-mana sahaja pekan itu mempunyai tempat yang baik untuknya, dan setiap pekan disusun dengan cara yang sama. Pada 2026-12-31 Deovandski memberitahu bagaimana wilayah-wilayah itu berbeza, dalam jawapan kepada soalan Sinoi the Fisherman, dan bahawa “Bandar akan mengikut budaya wilayah tempat ia berada”:"
+ },
  "841d933f2889": {
   "en": "decided, 2026-12-24. Many of the spots are drafts for Deovandski to check",
   "t": "diputuskan, 2026-12-24. Banyak tempatnya masih draf untuk disemak Deovandski"
@@ -182,6 +262,14 @@
  "86c026484761": {
   "en": "<strong>Two more towns are full.</strong> Deltacross lies on small islands, and Tolerideme's houses stand wall to wall between its farms. Six of the trades in each now sell on the market square, so 327 shops have a spot of their own.",
   "t": "<strong>Dua lagi bandar sudah penuh.</strong> Deltacross terletak di atas pulau-pulau kecil, dan rumah-rumah Tolerideme berdiri rapat dinding ke dinding di antara ladang-ladangnya. Enam pekerjaan di setiap satu kini menjual di dataran pasar, jadi 327 kedai ada tempatnya sendiri."
+ },
+ "88d86b7721d5": {
+  "en": "Closed",
+  "t": "Tutup"
+ },
+ "8baeb53e0e90": {
+  "en": "On Forrday, the day off",
+  "t": "Pada Forrday, hari cuti"
  },
  "90a2a071055c": {
   "en": "<strong>What is the black ring around the Moody Castle,</strong> which is Bahyum Castle? A road with barriers, \"warzone protection like the north-south division in Korea\".",
@@ -195,9 +283,21 @@
   "en": "The same question was then asked of every other place, and some of them stood in the water too. Three inns of Endlessfog and a lender in Triangle had been put there by the program, so they moved to the shore. In Freeish the outline of the lake had left out Governor State's island, which Deovandski's map shows. And Tastyleaf stands over its swamp on purpose: its places now say that they are on posts, and the great tree that it has roots there.",
   "t": "Soalan yang sama kemudian ditanya tentang setiap tempat lain, dan sebahagiannya juga berdiri di dalam air. Tiga rumah tumpangan Endlessfog dan seorang pemberi pinjaman di Triangle diletakkan di situ oleh program, jadi semuanya berpindah ke tebing. Di Freeish garis luar tasiknya tertinggal pulau Kediaman Gabenor, yang ada pada peta Deovandski. Dan Tastyleaf memang sengaja berdiri di atas payanya: tempat-tempatnya kini menyatakan bahawa ia berdiri di atas tiang, dan pokok besar yang ada padanya berakar di situ."
  },
+ "92b6035a17a3": {
+  "en": "Inns",
+  "t": "Rumah tumpangan"
+ },
+ "92cd1480bb3c": {
+  "en": "4:30 to 18:00",
+  "t": "4:30 hingga 18:00"
+ },
  "93b9e289e284": {
   "en": "Types",
   "t": "Jenis"
+ },
+ "986ffa023589": {
+  "en": "Schools that look like Forway",
+  "t": "Sekolah yang kelihatan seperti Forway"
  },
  "99ed7b6ecd31": {
   "en": "North, Alcohol District, Harbor, Central, South",
@@ -206,6 +306,10 @@
  "9bb91e4b7ba2": {
   "en": "Deovandski's example",
   "t": "Contoh daripada Deovandski"
+ },
+ "9c166ae52f24": {
+  "en": "Four towns with a coloured mark on every shop. Sanbi has four clusters, each in a colour of its own. Tolerideme's shops stand together on the bare neck of land in the north, away from the houses. Flatland's stand in one belt beside its market. Freeish's are spread over the whole town.",
+  "t": "Empat pekan dengan tanda berwarna pada setiap kedai. Sanbi mempunyai empat kelompok, setiap satu dengan warnanya sendiri. Kedai-kedai Tolerideme berdiri bersama di genting tanah yang kosong di utara, jauh dari rumah. Kedai Flatland berdiri dalam satu jalur di sebelah pasarnya. Kedai Freeish tersebar di seluruh pekan."
  },
  "9e934452a455": {
   "en": "The dots without a name are real villages. Nobody has said what they are called. They have a list of their own in the editor, \"Places that are currently unnamed\", where Deovandski gives them a name when one comes up.",
@@ -219,6 +323,10 @@
   "en": "How large is it?",
   "t": "Berapa besarnya?"
  },
+ "a671a47cbf61": {
+  "en": "Which shops make a group is the proposal of the Sinoi the Fisherman project, and so is the distance of 48 units within which shops count as one market. Of 50 towns with shops, 24 went against their culture and were laid out again.",
+  "t": "Kedai mana membentuk satu kumpulan ialah cadangan projek Sinoi the Fisherman, begitu juga jarak 48 unit yang dalam lingkungannya kedai-kedai dikira sebagai satu pasar. Daripada 50 pekan yang mempunyai kedai, 24 bercanggah dengan budayanya dan disusun semula."
+ },
  "a797b4aeb088": {
   "en": "How high is it?",
   "t": "Berapa tinggi tempat itu?"
@@ -231,6 +339,10 @@
   "en": "Why the format is so plain",
   "t": "Mengapa formatnya begitu ringkas"
  },
+ "a91bcce893b5": {
+  "en": "Always",
+  "t": "Sentiasa"
+ },
  "aea722ae2bfd": {
   "en": "Shops in Sanbi. Each type has its own awning and sign, the same in every town.",
   "t": "Kedai-kedai di Sanbi. Setiap jenis ada sengkuap dan papan tandanya sendiri, sama di setiap bandar."
@@ -239,9 +351,21 @@
   "en": "West, Central, East, Governor State",
   "t": "Barat, Tengah, Timur, Kediaman Gabenor"
  },
+ "b1fc059c315b": {
+  "en": "Market stalls and shops",
+  "t": "Gerai pasar dan kedai"
+ },
  "b24a15f7c1e2": {
   "en": "None of the new shops has a name: names are Deovandski's. All the spots, and the looks, are proposals until Deovandski has seen them.",
   "t": "Tiada satu pun kedai baharu itu yang bernama: nama ialah urusan Deovandski. Semua tempatnya, dan rupanya, ialah cadangan sehingga Deovandski melihatnya."
+ },
+ "b2dd7236dcc6": {
+  "en": "Forway has nine specialized schools, and the pictures drew them like any other large house: white walls, and a roof in any colour. The 3D walk did better, and asked Deovandski whether its schools looked right. They do, he answered, but they \"should be more\" in Forway's own architecture, which the Atlas \"needs to officially do\" (2026-12-31).",
+  "t": "Forway mempunyai sembilan sekolah khusus, dan gambar-gambarnya melukisnya seperti mana-mana rumah besar lain: dinding putih, dan bumbung apa-apa warna. Jalan-jalan 3D membuatnya dengan lebih baik, dan di situ Deovandski ditanya sama ada sekolah-sekolahnya kelihatan betul. Betul, itulah jawapannya, tetapi ia “patut lebih” mengikut seni bina Forway sendiri, yang Atlas “perlu buat secara rasmi” (2026-12-31)."
+ },
+ "b7a62087a2b0": {
+  "en": "The schools of Forway in its pixel picture, before on the left and now on the right. Before, nine houses with white or sand-coloured walls and roofs in all colours. Now nine black buildings with red corners and battlements, each with a smaller storey on top.",
+  "t": "Sekolah-sekolah Forway dalam gambar pikselnya, sebelum di kiri dan kini di kanan. Sebelumnya, sembilan rumah dengan dinding putih atau warna pasir dan bumbung pelbagai warna. Kini sembilan bangunan hitam dengan sudut merah dan gerigi benteng, masing-masing dengan tingkat yang lebih kecil di atasnya."
  },
  "b8f57f4a26c4": {
   "en": "<strong>Aldemeri</strong> is a bit larger than the Lishin Ruins, as Deovandski said (2026-12-24). Counting its people would have made it smaller.",
@@ -255,13 +379,25 @@
   "en": "There are twenty types now, in one list for every game (<code>shops/shops.json</code>):",
   "t": "Kini ada dua puluh jenis, dalam satu senarai untuk semua permainan (<code>shops/shops.json</code>):"
  },
+ "bfc2a29e265b": {
+  "en": "In Deovandski's words",
+  "t": "Dalam kata-kata Deovandski"
+ },
  "c12f49360a05": {
   "en": "A North Tolerideme, the Alcohol District and a harbor area are in the World Lore",
   "t": "Sebuah North Tolerideme, Daerah Alkohol dan kawasan pelabuhan ada dalam Lore Dunia"
  },
+ "c1a317263326": {
+  "en": "Four groups of shops, side by side: fish, food, road and craft, and home",
+  "t": "Empat kumpulan kedai, bersebelahan: ikan, makanan, jalan dan kraf, dan rumah"
+ },
  "c2f04b59a2eb": {
   "en": "Gandew's three terraces and Waterfall's two halves lie one above the other. The picture always showed that, but only the picture knew it: in the layout they were outlines side by side. On 2026-12-31 Deovandski said yes to writing the heights down, so each level now says how many metres it is above the lowest ground of its town.",
   "t": "Tiga teres Gandew dan dua bahagian Waterfall terletak satu di atas yang lain. Gambarnya sentiasa menunjukkan hal itu, tetapi hanya gambar yang tahu: dalam susun atur, semuanya ialah garis luar yang bersebelahan. Pada 2026-12-31 Deovandski bersetuju supaya ketinggiannya ditulis, jadi kini setiap aras menyatakan berapa meter ia berada di atas tanah paling rendah bandarnya."
+ },
+ "c3c4dd2d9930": {
+  "en": "The lore already says what that architecture is. Forway is gothic, \"like the Addams Family\", black with red corners, and its corners are always hard. How a public building of that kind looks is in an illustration by Mitsukiven and Feiourm, which shows an embassy by day: black brick in steps, flat tops with battlements, and dark bands. So the schools are small relatives of that embassy now.",
+  "t": "Lore sudah memberitahu apa seni bina itu. Forway bergaya gothic, “seperti Keluarga Addams”, hitam dengan sudut merah, dan sudutnya sentiasa tajam. Rupa bangunan awam sejenis itu ada dalam ilustrasi oleh Mitsukiven dan Feiourm, yang menunjukkan sebuah kedutaan pada waktu siang: bata hitam bertingkat-tingkat, puncak rata dengan gerigi benteng, dan jalur gelap. Jadi sekolah-sekolah itu kini saudara kecil kedutaan tersebut."
  },
  "c3f6d997ed14": {
   "en": "In the smallest towns a few shops still stand at the edge, right beside the last houses.",
@@ -279,9 +415,21 @@
   "en": "<strong>Waterfall</strong> needed no guess, because its height follows from the World Lore.",
   "t": "<strong>Waterfall</strong> tidak memerlukan tekaan, kerana ketinggiannya dapat dikira daripada Lore Dunia."
  },
+ "ca745e82c1fa": {
+  "en": "A market square, and each shop by itself",
+  "t": "Sebuah dataran pasar, dan setiap kedai berasingan"
+ },
+ "cc5d469ad379": {
+  "en": "<strong>When are they open?</strong> Whoever walks through a town at night should find the stalls empty. The World Lore had no hours for shops, so Deovandski was asked, and chose one set for every game (2026-12-31):",
+  "t": "<strong>Bilakah ia buka?</strong> Sesiapa yang berjalan melalui sebuah pekan pada waktu malam patut mendapati gerai-gerainya kosong. Lore Dunia tidak mempunyai waktu buka untuk kedai, jadi Deovandski ditanya, lalu memilih satu set untuk setiap permainan (2026-12-31):"
+ },
  "cf33e748d810": {
   "en": "Starting from the author's map",
   "t": "Bermula daripada peta penulis"
+ },
+ "cf9b77061f7b": {
+  "en": "Open",
+  "t": "Buka"
  },
  "d841876a7195": {
   "en": "Deovandski's own drawing circles its villages in three groups, and Governor State is an island",
@@ -290,6 +438,14 @@
  "e3aa08232586": {
   "en": "All six are proposals.",
   "t": "Keenam-enamnya cadangan."
+ },
+ "e440c19f52c1": {
+  "en": "10:30 to midnight",
+  "t": "10:30 hingga tengah malam"
+ },
+ "e602e77d30f8": {
+  "en": "Flatland's pixel picture, up close: a bathhouse with a blue roof on a hill, and straight below it one with a pink roof, seen from behind, with a narrow lane between them.",
+  "t": "Gambar piksel Flatland dari dekat: sebuah rumah mandi berbumbung biru di atas bukit, dan tepat di bawahnya sebuah lagi berbumbung merah jambu, dilihat dari belakang, dengan lorong sempit di antaranya."
  },
  "eb5d98d1ac97": {
   "en": "← One set of borders",
@@ -310,6 +466,10 @@
  "f5e86fabfe22": {
   "en": "Every item in a layout says where it came from. Counted on 2026-12-30:",
   "t": "Setiap item dalam susun atur menyatakan dari mana asalnya. Dikira pada 2026-12-30:"
+ },
+ "fa59cc3ccb28": {
+  "en": "\"group of markets, like fish related market, food related market etc.\"",
+  "t": "“kumpulan pasar, seperti pasar berkaitan ikan, pasar berkaitan makanan dll.”"
  },
  "fb1c6693b128": {
   "en": "Every item in a layout says where it came from. Counted on 2026-12-26:",

@@ -31,6 +31,10 @@
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "Apabila peta sudah cukup dekat untuk menunjukkan gambar sebuah bandar (bab 04), kehidupan itu berpindah ke dalamnya. Pedagang masuk melalui jalan keluar bandar yang disenaraikan dalam fail gambar, dan dengan bot jika laluannya air. Orang ramai kebanyakannya berjalan di petak yang ditanda fail itu sebagai jalan. Di tempat yang tiada jalan, mereka memintas merentasi kawasan lapang, tetapi tidak pernah di atas bumbung atau menembusi air. Bandar besar menunjukkan sehingga 70 orang, dan yang paling kecil sekurang-kurangnya empat."
  },
+ "3a9ab3ca6f2d": {
+  "en": "In the 3D walk one meets somebody for every 16 metres of a street by day, and a covered wagon for every 130 metres of a wide one. Deovandski was asked whether that is enough: \"It's right as it is.\" And one more thing: \"Forway is busier on the main roads by the way\" (2026-12-31).",
+  "t": "Dalam jalan-jalan 3D, pada waktu siang kita bertemu seseorang bagi setiap 16 meter jalan, dan sebuah wagon berbumbung bagi setiap 130 meter jalan yang lebar. Deovandski ditanya sama ada itu sudah cukup: “Ia sudah betul begitu.” Dan satu perkara lagi: “Oh ya, Forway lebih sibuk di jalan-jalan utama” (2026-12-31)."
+ },
  "47d69befdc23": {
   "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
   "t": "Kini satu ujian mengikut laluan setiap pedagang di seluruh peta, dan gagal apabila sebuah bot berada di darat lebih daripada beberapa langkah."
@@ -54,6 +58,10 @@
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>Flinga</strong> tiada laluan, kerana Lore Dunia tidak memberinya. Setiap satunya pergi dari satu tempat ke tempat berikutnya dalam empat belas hari, kadang-kadang berlegar di atas sebuah bandar selama berhari-hari, dan tidak pernah mendarat. Pada musim sejuk biasanya semuanya sudah pergi."
+ },
+ "67516469e937": {
+  "en": "So both numbers are kept with the other rules now, for any game that is walked through, and Forway has a line of its own. Its main roads are the four streets that its gates lead onto, and twice as many people and wagons are on them. Which streets those are, and how much busier, are proposals. On the map one sees it too: more people walk on these four streets and stay on them, and a trader comes in at every gate instead of every second one.",
+  "t": "Jadi kini kedua-dua angka itu disimpan bersama peraturan lain, untuk mana-mana permainan yang dijelajahi dengan berjalan, dan Forway mempunyai barisnya sendiri. Jalan utamanya ialah empat jalan yang menjadi laluan masuk dari pintu-pintu gerbangnya, dan di situ terdapat dua kali ganda orang dan wagon. Jalan mana itu, dan berapa lebih sibuk, ialah cadangan. Pada peta pun ia kelihatan: lebih ramai orang berjalan di empat jalan ini dan kekal di situ, dan seorang pedagang masuk di setiap pintu gerbang dan bukan di setiap pintu gerbang kedua."
  },
  "6e972788b3d3": {
   "en": "On a winter day of 1039 A.G. that was used as a test, about a hundred traders and fewer than a hundred and thirty Wingas were under way, with seven Flingas above them. That ran at 60 frames a second in a browser on a computer. A real phone hasn't been measured yet.",
@@ -162,5 +170,9 @@
  "f85beebdeec7": {
   "en": "A map with a thousand travellers sounds like a lot to keep in mind. It doesn't have to be. The answer is the one from the weather (chapter 11): work it out from the date.",
   "t": "Peta dengan seribu pengembara bunyinya seperti banyak perkara yang perlu diingat. Tidak semestinya begitu. Jawapannya sama seperti untuk cuaca (bab 11): kira daripada tarikhnya."
+ },
+ "fdc29f1834ff": {
+  "en": "Busier streets in Forway",
+  "t": "Jalan yang lebih sibuk di Forway"
  }
 }

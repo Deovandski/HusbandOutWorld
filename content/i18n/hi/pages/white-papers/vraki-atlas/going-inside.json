@@ -7,9 +7,21 @@
   "en": "citizens",
   "t": "नागरिक"
  },
+ "12d68a55879f": {
+  "en": "8 and up, in the palace only",
+  "t": "8 और ऊपर, सिर्फ़ महल में"
+ },
  "148ba2d23619": {
   "en": "Nobody",
   "t": "कोई नहीं"
+ },
+ "1667b54c0650": {
+  "en": "5, Winga mail",
+  "t": "5, विंगा डाक"
+ },
+ "16866be3b1c6": {
+  "en": "6, where the Wingas rest",
+  "t": "6, जहाँ विंगा आराम करते हैं"
  },
  "1956ec7fa206": {
   "en": "<strong>Sanbi Castle</strong> follows Deovandski's own floor plans. Its rooms were laid out together with Sinoi the Fisherman, the first game that needed them.",
@@ -43,6 +55,10 @@
   "en": "Every door leads to a view that exists.",
   "t": "हर दरवाज़ा ऐसे दृश्य तक ले जाता है जो मौजूद है।"
  },
+ "3f603b9e37e9": {
+  "en": "1, the hall with its quest boards",
+  "t": "1, मिशन-बोर्डों वाला हॉल"
+ },
  "411a7b89f008": {
   "en": "A game that doesn't know a kind of view yet leaves it out, together with the doors that lead to it. So new insides can be added before every game can show them.",
   "t": "जो गेम किसी तरह के दृश्य को अभी नहीं जानता, वह उसे और उस तक ले जाने वाले दरवाज़ों को छोड़ देता है। इसलिए नए अंदरूनी हिस्से तब भी जोड़े जा सकते हैं जब हर गेम उन्हें अभी न दिखा सके।"
@@ -67,6 +83,10 @@
   "en": "The Atlas says what is true about a door. It never says what a game does about it.",
   "t": "Atlas बताता है कि किसी दरवाज़े के बारे में क्या सच है। वह कभी नहीं कहता कि गेम उसके साथ क्या करे।"
  },
+ "5c52d4353c55": {
+  "en": "Sapphire adventurers and officials",
+  "t": "सफ़ायर साहसी और अधिकारी"
+ },
  "61c9b2b17db7": {
   "en": "public",
   "t": "सार्वजनिक"
@@ -78,6 +98,10 @@
  "64ffe8c5adc3": {
   "en": "Learning a building by drawing it",
   "t": "इमारत को बनाकर उसे जानना"
+ },
+ "6ad75b177373": {
+  "en": "Floor of an embassy, and of the palace",
+  "t": "दूतावास की मंज़िल, और महल की"
  },
  "6b9c986f1c5d": {
   "en": "Who may go where",
@@ -107,6 +131,14 @@
   "en": "Many towns have an embassy, and the lore says they are built alike. So there is one view that all of them share. Whoever walks out of it comes back to the town they came from. A new embassy costs one line.",
   "t": "कई क़स्बों में दूतावास है, और कहानी कहती है कि वे एक जैसे बने हैं। इसलिए एक ही दृश्य है जिसे सब साझा करते हैं। जो उससे बाहर निकलता है, वह उसी क़स्बे में लौटता है जहाँ से आया था। नए दूतावास में एक पंक्ति लगती है।"
  },
+ "85443819ae2a": {
+  "en": "4, administration",
+  "t": "4, प्रशासन"
+ },
+ "8d1053a589a7": {
+  "en": "7, the general's room",
+  "t": "7, जनरल का कमरा"
+ },
  "8f47d678c1bc": {
   "en": "There are 31 second views. Nineteen are lighthouses, because every lighthouse on the map got one. The others are the inside of Gandew, the outside of Sundeath, an embassy, Forway's palace, seven views of Sanbi Castle, and Tolerideme's castle.",
   "t": "31 दूसरे दृश्य हैं। उन्नीस प्रकाशस्तंभ हैं, क्योंकि नक़्शे के हर प्रकाशस्तंभ को एक मिला। बाक़ी हैं गैंड्यू का अंदर, सनडेथ का बाहर, एक दूतावास, फ़ॉरवे का महल, सनबी क़िले के सात दृश्य, और टॉलरिडीम का क़िला।"
@@ -114,6 +146,10 @@
  "9328842ce111": {
   "en": "In one game a guard may turn the player away at a staff door. In another, a thief may get through it. Both are right about the door.",
   "t": "एक गेम में पहरेदार खिलाड़ी को कर्मचारियों के दरवाज़े से लौटा सकता है। दूसरे में चोर उससे निकल सकता है। दरवाज़े के बारे में दोनों सही हैं।"
+ },
+ "949589dda906": {
+  "en": "3, administration, library and contract room",
+  "t": "3, प्रशासन, पुस्तकालय और अनुबंध कक्ष"
  },
  "9b5641a96c41": {
   "en": "Anyone",
@@ -135,6 +171,10 @@
   "en": "Doors",
   "t": "दरवाज़े"
  },
+ "a4730a22cf49": {
+  "en": "Staff",
+  "t": "कर्मचारी"
+ },
  "a92bcef79d4a": {
   "en": "That raised a problem the game doesn't have. In the Atlas a press used to select a place, so that it could be moved. Now a place that opens is held to select it, or pressed with the right button. Everything else is still selected with one press.",
   "t": "इससे एक ऐसी दिक़्क़त आई जो गेम में नहीं है। Atlas में पहले दबाने से जगह चुनी जाती थी, ताकि उसे खिसकाया जा सके। अब जो जगह खुलती है उसे चुनने के लिए दबाए रखना होता है, या दाएँ बटन से दबाना होता है। बाक़ी सब अब भी एक बार दबाने से चुना जाता है।"
@@ -155,9 +195,17 @@
   "en": "<strong>Tolerideme's castle</strong> had no floor plan at all, only one picture of its outside and one of its great hall. The hall is drawn from the picture. The lore says that everything there is built tall, about five floors, so the castle has five, with a loft in the roof and a lookout at the top of its tower. It has the same shape as on the town's picture, with the front door in the foot of the tower. What is on the upper floors is a proposal.",
   "t": "<strong>टॉलरिडीम के क़िले</strong> का कोई मंज़िल-नक़्शा था ही नहीं, बस उसके बाहर की एक तस्वीर और उसके बड़े हॉल की एक। हॉल उसी तस्वीर से बनाया गया है। संसार कहता है कि वहाँ सब कुछ ऊँचा बनता है, लगभग पाँच मंज़िल, इसलिए क़िले की पाँच मंज़िलें हैं, छत में एक अटारी और मीनार की चोटी पर एक पहरे की जगह। उसका आकार वही है जो क़स्बे की तस्वीर में है, और सामने का दरवाज़ा मीनार के पैर में है। ऊपर की मंज़िलों पर क्या है, यह सुझाव है।"
  },
+ "bdb0974448ec": {
+  "en": "Whoever has a badge, and a reason to be there",
+  "t": "जिसके पास बैज हो, और वहाँ होने की वजह"
+ },
  "c78ec793bb2d": {
   "en": "One embassy for every town",
   "t": "हर क़स्बे के लिए एक दूतावास"
+ },
+ "c988f52e23f1": {
+  "en": "Who may go up is settled too. \"Floor 1 can be entered by anyone, floors above require badge, and purpose with certain floors being staff only\" (Deovandski, 2026-12-25). Which ones are staff only was Claude's proposal, and Deovandski approved it a day later: \"everything proposed as is good\".",
+  "t": "ऊपर कौन जा सकता है, यह भी तय है। “मंज़िल 1 में कोई भी जा सकता है, ऊपर की मंज़िलों के लिए बैज और काम चाहिए, और कुछ मंज़िलें सिर्फ़ कर्मचारियों के लिए हैं” (Deovandski, 2026-12-25)। कौन-सी सिर्फ़ कर्मचारियों के लिए हैं, यह Claude का सुझाव था, और Deovandski ने एक दिन बाद उसे मंज़ूर किया: “जो भी सुझाया गया है, जैसा है अच्छा है”।"
  },
  "cd831f48d918": {
   "en": "The idea came with the first mountain city: \"I think we need to actually propose two views\" (Deovandski, 2026-12-24). One from the outside, and then one from the inside. It grew from there into a stack: the world map, the town, the building, the floor, and back.",
@@ -186,6 +234,10 @@
  "ea88fbaa99b7": {
   "en": "closed",
   "t": "बंद"
+ },
+ "f155114fc5f8": {
+  "en": "2, the bank and badges",
+  "t": "2, बैंक और बैज"
  },
  "f8122851dbc0": {
   "en": "guests",

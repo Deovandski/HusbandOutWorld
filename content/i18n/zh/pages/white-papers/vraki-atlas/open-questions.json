@@ -7,6 +7,10 @@
   "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
   "t": "托勒里德梅城堡大厅上面的几层里有什么？那里画的是提议"
  },
+ "0f62a004b0da": {
+  "en": "Which other bathhouses does Flatland have, and where do they stand?",
+  "t": "弗拉特兰还有哪些其他浴场，它们在哪里？"
+ },
  "0fbd029ce787": {
   "en": "What is behind the shut doors in the towers of Sanbi Castle? Six floors have two of them, and the floor with Harry's room has one",
   "t": "桑比城堡塔楼里那些关着的门后面是什么？有六层各有两扇，哈利房间所在的那一层有一扇"
@@ -19,9 +23,17 @@
   "en": "How high above the foot of the mountain are Gandew's three terraces? The Atlas has 4,000, 4,200 and 5,800 metres",
   "t": "甘杜的三层台地比山脚高多少？Atlas 里是 4,000、4,200 和 5,800 米"
  },
+ "1eea1fa261c4": {
+  "en": "Do hills and river beds smaller than 15 km stay each game's own?",
+  "t": "小于 15 公里的小山和河床，要不要继续由每个游戏自己决定？"
+ },
  "1fc95dcf88cf": {
   "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
   "t": "阿尔德梅里、巴休姆、克鲁罗、恩德莱斯博伊尔、弗莱尔和希富纳用米来算有多大？它们的比例尺是估计的"
+ },
+ "229792b25a94": {
+  "en": "Sinoi the Fisherman #1181",
+  "t": "Sinoi the Fisherman #1181"
  },
  "2b4dc967b1bb": {
   "en": "How wide is the basin of Sanbi's fountain, and does the fish look away from the castle?",
@@ -34,6 +46,10 @@
  "32afccd2eea0": {
   "en": "Each question is also in an issue on GitHub, with its options and what each of them leads to. A comment there is enough. The reasons that are still missing in the ideas log are asked in <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>.",
   "t": "每个问题在 GitHub 上也有一个 issue，写着各个选项以及每个选项会带来什么。在那里留一条评论就够了。想法日志里还缺的理由，在 <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a> 里询问。"
+ },
+ "33fb861244ba": {
+  "en": "How high are Blood Lakes and Sweetlake? They are drawn at 1,100 and 700 metres",
+  "t": "血湖群和斯威特莱克有多高？它们画在 1,100 米和 700 米"
  },
  "3508440466dc": {
   "en": "How empty do the streets get at night?",
@@ -79,6 +95,10 @@
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
   "t": "还没有人回答的问题。由 Deovandski 决定。答案会写进对应的章节和<a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">想法日志</a>，而那一行会从这份列表里移除。"
  },
+ "5fdcf470af93": {
+  "en": "Is Lukewarm Lake as deep as Lake Baikal?",
+  "t": "温湖和贝加尔湖一样深吗？"
+ },
  "646a1ab7ef54": {
   "en": "What does an ordinary home look like inside, and how do houses look outside Sanbi and Tolerideme?",
   "t": "普通人家里面是什么样？桑比和托勒里德梅以外的房子，外观又是什么样？"
@@ -91,17 +111,33 @@
   "en": "Which way round does the staircase of Sanbi Castle go up? It is drawn from the northeast corner to the northwest one",
   "t": "桑比城堡的楼梯是朝哪个方向绕上去的？图上是从东北角到西北角"
  },
+ "70c76e711060": {
+  "en": "How large is a Benti, which part of it is black and which blue, what does it eat, where does it live, and how often does one hear it?",
+  "t": "本蒂有多大，哪里是黑的、哪里是蓝的，吃什么，住在哪里，多久能听到一次？"
+ },
  "733ed4422b18": {
   "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
   "t": "桑比的大路是 6 米宽、小路是 3 米宽吗？"
+ },
+ "750e68614d22": {
+  "en": "← How high the ground is",
+  "t": "← 地面有多高"
  },
  "79f7fc7f9286": {
   "en": "How wide are the streets of the other towns, and what are they made of?",
   "t": "其他城镇的街道有多宽？是用什么铺的？"
  },
+ "7a09862ce5a7": {
+  "en": "Which shops belong together in a town of the Sanbi region, is Gandew's market on its middle terrace, and does Forway lean towards single shops?",
+  "t": "在桑比地区的城镇里，哪些店铺该放在一起？甘杜的市场在中层台地上吗？福威偏向各自独立的店铺吗？"
+ },
  "7b053ab47ef9": {
   "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
   "t": "福威真有画的那么大吗（一个单位 39 米），还是按它的居民所需要的大小（约 22 米）？"
+ },
+ "85ab07178d6f": {
+  "en": "Does the wind read the new map of the heights? The wind over land would change by about 5% on average, and the weather not at all",
+  "t": "风要不要读取新的高度图？陆地上的风平均会变化约 5%，天气则完全不变"
  },
  "88dbbba37e03": {
   "en": "When do the games get the seasons of the towns, and how does a painted town arrive?",
@@ -118,6 +154,10 @@
  "91250f2b3c77": {
   "en": "Should the line of a boat on the map follow the water, as the boats themselves do?",
   "t": "地图上船的路线，应该像船本身那样沿着水走吗？"
+ },
+ "9409de968a08": {
+  "en": "Does a town have a butcher, a baker or another medieval shop when four of its people work in that trade?",
+  "t": "一座城镇有四个人干那一行时，就会有肉铺、面包店或其他中世纪店铺吗？"
  },
  "99c8fb9ac743": {
   "en": "HusbandOutWorld #543",

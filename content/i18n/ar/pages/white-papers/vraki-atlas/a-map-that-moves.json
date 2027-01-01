@@ -31,6 +31,10 @@
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "حين تقترب الخريطة بما يكفي لإظهار صورة البلدة (الفصل 04)، تنتقل الحياة إلى داخلها. يدخل التجار من المخارج التي يذكرها ملف الصورة، وبالقارب حيث يكون الطريق ماءً. يمشي الناس في الغالب على المربعات التي يحددها الملف شوارعَ. وحيث لا شارع يقطعون الأرض المكشوفة، لكن ليس فوق سطح ولا عبر الماء أبدًا. تعرض البلدة الكبيرة حتى 70 منهم، وأصغرها أربعة على الأقل."
  },
+ "3a9ab3ca6f2d": {
+  "en": "In the 3D walk one meets somebody for every 16 metres of a street by day, and a covered wagon for every 130 metres of a wide one. Deovandski was asked whether that is enough: \"It's right as it is.\" And one more thing: \"Forway is busier on the main roads by the way\" (2026-12-31).",
+  "t": "في الجولة ثلاثية الأبعاد يلتقي المرء شخصًا لكل 16 مترًا من الشارع نهارًا، وعربة مغطاة لكل 130 مترًا من الشارع العريض. سُئل Deovandski هل يكفي ذلك: «هو صحيح كما هو». وشيء آخر: «على فكرة، فورواي أكثر ازدحامًا على الطرق الرئيسية» (2026-12-31)."
+ },
  "47d69befdc23": {
   "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
   "t": "ويتبع اختبار الآن طريق كل تاجر على الخريطة كلها، ويفشل حين يكون قارب على اليابسة أكثر من بضع خطوات."
@@ -54,6 +58,10 @@
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>الفلينغا</strong> لا مسار لها، لأن عالم القصة لا يعطيها مسارًا. تنتقل كل واحدة من موقع إلى الذي يليه في أربعة عشر يومًا، وتحوم أحيانًا فوق مدينة أيامًا، ولا تهبط أبدًا. وفي الشتاء تكون قد رحلت عادة."
+ },
+ "67516469e937": {
+  "en": "So both numbers are kept with the other rules now, for any game that is walked through, and Forway has a line of its own. Its main roads are the four streets that its gates lead onto, and twice as many people and wagons are on them. Which streets those are, and how much busier, are proposals. On the map one sees it too: more people walk on these four streets and stay on them, and a trader comes in at every gate instead of every second one.",
+  "t": "لذلك يُحفظ الرقمان الآن مع القواعد الأخرى، لأي لعبة يُتجوَّل فيها سيرًا، ولفورواي سطر خاص بها. طرقها الرئيسية هي الشوارع الأربعة التي تفضي إليها بواباتها، وعليها ضعف عدد الناس والعربات. أما أي الشوارع هي، وكم يزيد ازدحامها، فمقترحان. ويُرى ذلك على الخريطة أيضًا: يمشي ناس أكثر في هذه الشوارع الأربعة ويبقون فيها، ويدخل تاجر من كل بوابة بدلًا من كل بوابة ثانية."
  },
  "6e972788b3d3": {
   "en": "On a winter day of 1039 A.G. that was used as a test, about a hundred traders and fewer than a hundred and thirty Wingas were under way, with seven Flingas above them. That ran at 60 frames a second in a browser on a computer. A real phone hasn't been measured yet.",
@@ -162,5 +170,9 @@
  "f85beebdeec7": {
   "en": "A map with a thousand travellers sounds like a lot to keep in mind. It doesn't have to be. The answer is the one from the weather (chapter 11): work it out from the date.",
   "t": "خريطة فيها ألف مسافر تبدو شيئًا كثيرًا على الذاكرة. لكن لا يلزم أن تكون كذلك. الجواب هو جواب الطقس نفسه (الفصل 11): استنتجها من التاريخ."
+ },
+ "fdc29f1834ff": {
+  "en": "Busier streets in Forway",
+  "t": "شوارع أكثر ازدحامًا في فورواي"
  }
 }

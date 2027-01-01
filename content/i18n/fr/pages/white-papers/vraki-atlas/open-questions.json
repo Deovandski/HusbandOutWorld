@@ -7,6 +7,10 @@
   "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
   "t": "Qu’y a-t-il aux étages au-dessus de la salle du château de Tolerideme ? Ce qui y est dessiné est une proposition"
  },
+ "0f62a004b0da": {
+  "en": "Which other bathhouses does Flatland have, and where do they stand?",
+  "t": "Quels autres bains Flatland a-t-elle, et où se trouvent-ils ?"
+ },
  "0fbd029ce787": {
   "en": "What is behind the shut doors in the towers of Sanbi Castle? Six floors have two of them, and the floor with Harry's room has one",
   "t": "Qu’y a-t-il derrière les portes fermées des tours du Château de Sanbi ? Six niveaux en ont deux, et le niveau de la chambre de Harry en a une"
@@ -19,9 +23,17 @@
   "en": "How high above the foot of the mountain are Gandew's three terraces? The Atlas has 4,000, 4,200 and 5,800 metres",
   "t": "À quelle hauteur au-dessus du pied de la montagne se trouvent les trois terrasses de Gandew ? L’Atlas a 4 000, 4 200 et 5 800 mètres"
  },
+ "1eea1fa261c4": {
+  "en": "Do hills and river beds smaller than 15 km stay each game's own?",
+  "t": "Les collines et les lits de rivière plus petits que 15 km restent-ils l’affaire de chaque jeu ?"
+ },
  "1fc95dcf88cf": {
   "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
   "t": "Quelle taille font Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair et Hifuna en mètres ? Leurs échelles sont des estimations"
+ },
+ "229792b25a94": {
+  "en": "Sinoi the Fisherman #1181",
+  "t": "Sinoi the Fisherman #1181"
  },
  "2b4dc967b1bb": {
   "en": "How wide is the basin of Sanbi's fountain, and does the fish look away from the castle?",
@@ -34,6 +46,10 @@
  "32afccd2eea0": {
   "en": "Each question is also in an issue on GitHub, with its options and what each of them leads to. A comment there is enough. The reasons that are still missing in the ideas log are asked in <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>.",
   "t": "Chaque question est aussi dans une issue sur GitHub, avec ses options et ce à quoi mène chacune d’elles. Un commentaire là-bas suffit. Les raisons qui manquent encore dans le journal des idées sont demandées dans la <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>."
+ },
+ "33fb861244ba": {
+  "en": "How high are Blood Lakes and Sweetlake? They are drawn at 1,100 and 700 metres",
+  "t": "À quelle hauteur sont les Lacs de Blood et Sweetlake ? Ils sont dessinés à 1 100 et 700 mètres"
  },
  "3508440466dc": {
   "en": "How empty do the streets get at night?",
@@ -79,6 +95,10 @@
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
   "t": "Ce à quoi personne n’a encore répondu. C’est Deovandski qui décide. Une réponse va dans son chapitre et dans le <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">journal des idées</a>, et sa ligne quitte cette liste."
  },
+ "5fdcf470af93": {
+  "en": "Is Lukewarm Lake as deep as Lake Baikal?",
+  "t": "Le Lac Tiède est-il aussi profond que le lac Baïkal ?"
+ },
  "646a1ab7ef54": {
   "en": "What does an ordinary home look like inside, and how do houses look outside Sanbi and Tolerideme?",
   "t": "À quoi ressemble l’intérieur d’une maison ordinaire, et à quoi ressemblent les maisons ailleurs qu’à Sanbi et à Tolerideme ?"
@@ -91,17 +111,33 @@
   "en": "Which way round does the staircase of Sanbi Castle go up? It is drawn from the northeast corner to the northwest one",
   "t": "Dans quel sens monte le grand escalier du Château de Sanbi ? Il est dessiné du coin nord-est au coin nord-ouest"
  },
+ "70c76e711060": {
+  "en": "How large is a Benti, which part of it is black and which blue, what does it eat, where does it live, and how often does one hear it?",
+  "t": "Quelle est la taille d’un Benti, quelle partie est noire et laquelle est bleue, que mange-t-il, où vit-il, et à quelle fréquence l’entend-on ?"
+ },
  "733ed4422b18": {
   "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
   "t": "À Sanbi, une grande route fait-elle 6 mètres de large, et une petite 3 ?"
+ },
+ "750e68614d22": {
+  "en": "← How high the ground is",
+  "t": "← À quelle hauteur est le sol"
  },
  "79f7fc7f9286": {
   "en": "How wide are the streets of the other towns, and what are they made of?",
   "t": "Quelle largeur ont les rues des autres villes, et de quoi sont-elles faites ?"
  },
+ "7a09862ce5a7": {
+  "en": "Which shops belong together in a town of the Sanbi region, is Gandew's market on its middle terrace, and does Forway lean towards single shops?",
+  "t": "Quelles boutiques vont ensemble dans une ville de la région de Sanbi, le marché de Gandew est-il sur sa terrasse du milieu, et Forway penche-t-elle vers les boutiques isolées ?"
+ },
  "7b053ab47ef9": {
   "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
   "t": "Forway est-elle aussi grande qu’elle est dessinée (39 mètres par unité), ou comme il le faudrait à ses habitants (environ 22) ?"
+ },
+ "85ab07178d6f": {
+  "en": "Does the wind read the new map of the heights? The wind over land would change by about 5% on average, and the weather not at all",
+  "t": "Le vent lit-il la nouvelle carte des hauteurs ? Le vent sur la terre changerait d’environ 5 % en moyenne, et le temps pas du tout"
  },
  "88dbbba37e03": {
   "en": "When do the games get the seasons of the towns, and how does a painted town arrive?",
@@ -118,6 +154,10 @@
  "91250f2b3c77": {
   "en": "Should the line of a boat on the map follow the water, as the boats themselves do?",
   "t": "La ligne d’un bateau sur la carte devrait-elle suivre l’eau, comme le font les bateaux eux-mêmes ?"
+ },
+ "9409de968a08": {
+  "en": "Does a town have a butcher, a baker or another medieval shop when four of its people work in that trade?",
+  "t": "Une ville a-t-elle une boucherie, une boulangerie ou une autre boutique médiévale quand quatre de ses habitants travaillent dans ce métier ?"
  },
  "99c8fb9ac743": {
   "en": "HusbandOutWorld #543",

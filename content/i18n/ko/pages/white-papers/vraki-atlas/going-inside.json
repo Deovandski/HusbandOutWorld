@@ -7,9 +7,21 @@
   "en": "citizens",
   "t": "시민"
  },
+ "12d68a55879f": {
+  "en": "8 and up, in the palace only",
+  "t": "8층 이상, 궁전에만 있음"
+ },
  "148ba2d23619": {
   "en": "Nobody",
   "t": "아무도 못 지나감"
+ },
+ "1667b54c0650": {
+  "en": "5, Winga mail",
+  "t": "5, 윙가 우편"
+ },
+ "16866be3b1c6": {
+  "en": "6, where the Wingas rest",
+  "t": "6, 윙가들이 쉬는 곳"
  },
  "1956ec7fa206": {
   "en": "<strong>Sanbi Castle</strong> follows Deovandski's own floor plans. Its rooms were laid out together with Sinoi the Fisherman, the first game that needed them.",
@@ -43,6 +55,10 @@
   "en": "Every door leads to a view that exists.",
   "t": "모든 문은 존재하는 뷰로 이어진다."
  },
+ "3f603b9e37e9": {
+  "en": "1, the hall with its quest boards",
+  "t": "1, 퀘스트 게시판이 있는 홀"
+ },
  "411a7b89f008": {
   "en": "A game that doesn't know a kind of view yet leaves it out, together with the doors that lead to it. So new insides can be added before every game can show them.",
   "t": "어떤 종류의 뷰를 아직 모르는 게임은 그리로 이어지는 문과 함께 그것을 빼놓습니다. 그래서 모든 게임이 보여 줄 수 있게 되기 전에도 새 내부를 더할 수 있습니다."
@@ -67,6 +83,10 @@
   "en": "The Atlas says what is true about a door. It never says what a game does about it.",
   "t": "Atlas는 문에 대해 무엇이 사실인지 말합니다. 게임이 그것으로 무엇을 하는지는 결코 말하지 않습니다."
  },
+ "5c52d4353c55": {
+  "en": "Sapphire adventurers and officials",
+  "t": "사파이어 모험가와 관리"
+ },
  "61c9b2b17db7": {
   "en": "public",
   "t": "공개"
@@ -78,6 +98,10 @@
  "64ffe8c5adc3": {
   "en": "Learning a building by drawing it",
   "t": "그리면서 건물을 알아 가기"
+ },
+ "6ad75b177373": {
+  "en": "Floor of an embassy, and of the palace",
+  "t": "대사관과 궁전의 층"
  },
  "6b9c986f1c5d": {
   "en": "Who may go where",
@@ -107,6 +131,14 @@
   "en": "Many towns have an embassy, and the lore says they are built alike. So there is one view that all of them share. Whoever walks out of it comes back to the town they came from. A new embassy costs one line.",
   "t": "많은 마을에 대사관이 있고, 설정은 그것들이 똑같이 지어졌다고 말합니다. 그래서 모두가 함께 쓰는 뷰가 하나 있습니다. 거기서 걸어 나오면 자기가 왔던 마을로 돌아옵니다. 새 대사관에는 한 줄이면 됩니다."
  },
+ "85443819ae2a": {
+  "en": "4, administration",
+  "t": "4, 행정"
+ },
+ "8d1053a589a7": {
+  "en": "7, the general's room",
+  "t": "7, 장군의 방"
+ },
  "8f47d678c1bc": {
   "en": "There are 31 second views. Nineteen are lighthouses, because every lighthouse on the map got one. The others are the inside of Gandew, the outside of Sundeath, an embassy, Forway's palace, seven views of Sanbi Castle, and Tolerideme's castle.",
   "t": "두 번째 보기는 31개입니다. 열아홉은 등대입니다. 지도의 모든 등대가 하나씩 받았기 때문입니다. 나머지는 간듀의 안, 선데스의 밖, 대사관 하나, 포웨이의 궁전, 산비 성의 일곱 보기, 그리고 톨레리데메의 성입니다."
@@ -114,6 +146,10 @@
  "9328842ce111": {
   "en": "In one game a guard may turn the player away at a staff door. In another, a thief may get through it. Both are right about the door.",
   "t": "어떤 게임에서는 경비가 직원용 문에서 플레이어를 돌려보낼 수도 있습니다. 다른 게임에서는 도둑이 그 문을 통과할 수도 있습니다. 문에 대해서는 둘 다 옳습니다."
+ },
+ "949589dda906": {
+  "en": "3, administration, library and contract room",
+  "t": "3, 행정, 도서관, 계약실"
  },
  "9b5641a96c41": {
   "en": "Anyone",
@@ -135,6 +171,10 @@
   "en": "Doors",
   "t": "문"
  },
+ "a4730a22cf49": {
+  "en": "Staff",
+  "t": "직원"
+ },
  "a92bcef79d4a": {
   "en": "That raised a problem the game doesn't have. In the Atlas a press used to select a place, so that it could be moved. Now a place that opens is held to select it, or pressed with the right button. Everything else is still selected with one press.",
   "t": "여기서 게임에는 없는 문제가 생겼습니다. Atlas에서는 누르면 장소가 선택되어 옮길 수 있었습니다. 이제 열리는 장소는 길게 누르거나 오른쪽 버튼으로 눌러야 선택됩니다. 나머지는 모두 여전히 한 번 누르면 선택됩니다."
@@ -155,9 +195,17 @@
   "en": "<strong>Tolerideme's castle</strong> had no floor plan at all, only one picture of its outside and one of its great hall. The hall is drawn from the picture. The lore says that everything there is built tall, about five floors, so the castle has five, with a loft in the roof and a lookout at the top of its tower. It has the same shape as on the town's picture, with the front door in the foot of the tower. What is on the upper floors is a proposal.",
   "t": "<strong>톨레리데메의 성</strong>에는 평면도가 전혀 없었고, 바깥 그림 한 장과 큰 홀 그림 한 장뿐이었습니다. 홀은 그 그림을 보고 그렸습니다. 세계관에 따르면 그곳은 모든 것을 높이, 다섯 층쯤으로 짓습니다. 그래서 성은 다섯 층이고, 지붕 안에 다락, 탑 꼭대기에 전망대가 있습니다. 모양은 마을 그림과 같고, 정문은 탑 밑동에 있습니다. 위층에 무엇이 있는지는 제안입니다."
  },
+ "bdb0974448ec": {
+  "en": "Whoever has a badge, and a reason to be there",
+  "t": "신분패가 있고 그곳에 갈 이유가 있는 사람"
+ },
  "c78ec793bb2d": {
   "en": "One embassy for every town",
   "t": "모든 마을에 하나의 대사관"
+ },
+ "c988f52e23f1": {
+  "en": "Who may go up is settled too. \"Floor 1 can be entered by anyone, floors above require badge, and purpose with certain floors being staff only\" (Deovandski, 2026-12-25). Which ones are staff only was Claude's proposal, and Deovandski approved it a day later: \"everything proposed as is good\".",
+  "t": "누가 위로 올라가도 되는지도 정해졌습니다. “1층은 누구나 들어갈 수 있고, 그 위층은 신분패와 용무가 필요하고, 어떤 층은 직원 전용”(Deovandski, 2026-12-25). 어느 층이 직원 전용인지는 Claude의 제안이었고, Deovandski가 하루 뒤에 승인했습니다. “제안한 건 전부 그대로 좋아”."
  },
  "cd831f48d918": {
   "en": "The idea came with the first mountain city: \"I think we need to actually propose two views\" (Deovandski, 2026-12-24). One from the outside, and then one from the inside. It grew from there into a stack: the world map, the town, the building, the floor, and back.",
@@ -186,6 +234,10 @@
  "ea88fbaa99b7": {
   "en": "closed",
   "t": "닫힘"
+ },
+ "f155114fc5f8": {
+  "en": "2, the bank and badges",
+  "t": "2, 은행과 신분패"
  },
  "f8122851dbc0": {
   "en": "guests",

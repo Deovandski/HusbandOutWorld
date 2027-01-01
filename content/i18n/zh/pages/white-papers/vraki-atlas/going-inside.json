@@ -7,9 +7,21 @@
   "en": "citizens",
   "t": "市民"
  },
+ "12d68a55879f": {
+  "en": "8 and up, in the palace only",
+  "t": "8 层及以上，只有宫殿有"
+ },
  "148ba2d23619": {
   "en": "Nobody",
   "t": "没有人"
+ },
+ "1667b54c0650": {
+  "en": "5, Winga mail",
+  "t": "5，温加邮件"
+ },
+ "16866be3b1c6": {
+  "en": "6, where the Wingas rest",
+  "t": "6，温加休息的地方"
  },
  "1956ec7fa206": {
   "en": "<strong>Sanbi Castle</strong> follows Deovandski's own floor plans. Its rooms were laid out together with Sinoi the Fisherman, the first game that needed them.",
@@ -43,6 +55,10 @@
   "en": "Every door leads to a view that exists.",
   "t": "每扇门都通向一个存在的视图。"
  },
+ "3f603b9e37e9": {
+  "en": "1, the hall with its quest boards",
+  "t": "1，带任务板的大厅"
+ },
  "411a7b89f008": {
   "en": "A game that doesn't know a kind of view yet leaves it out, together with the doors that lead to it. So new insides can be added before every game can show them.",
   "t": "如果一款游戏还不认识某种视图，就把它连同通向它的门一起略过。这样，在每款游戏都能展示之前，就可以先加入新的内部。"
@@ -67,6 +83,10 @@
   "en": "The Atlas says what is true about a door. It never says what a game does about it.",
   "t": "Atlas 说明关于一扇门的事实。它从不规定游戏该拿它怎么办。"
  },
+ "5c52d4353c55": {
+  "en": "Sapphire adventurers and officials",
+  "t": "萨菲尔级冒险者和官员"
+ },
  "61c9b2b17db7": {
   "en": "public",
   "t": "公开"
@@ -78,6 +98,10 @@
  "64ffe8c5adc3": {
   "en": "Learning a building by drawing it",
   "t": "通过绘制来认识一栋建筑"
+ },
+ "6ad75b177373": {
+  "en": "Floor of an embassy, and of the palace",
+  "t": "大使馆和宫殿的楼层"
  },
  "6b9c986f1c5d": {
   "en": "Who may go where",
@@ -107,6 +131,14 @@
   "en": "Many towns have an embassy, and the lore says they are built alike. So there is one view that all of them share. Whoever walks out of it comes back to the town they came from. A new embassy costs one line.",
   "t": "许多城镇都有大使馆，而世界观说它们的构造都一样。所以它们全都共用一个视图。从里面走出来的人，会回到自己来的那座城镇。新增一座大使馆只要一行。"
  },
+ "85443819ae2a": {
+  "en": "4, administration",
+  "t": "4，行政"
+ },
+ "8d1053a589a7": {
+  "en": "7, the general's room",
+  "t": "7，将军的房间"
+ },
  "8f47d678c1bc": {
   "en": "There are 31 second views. Nineteen are lighthouses, because every lighthouse on the map got one. The others are the inside of Gandew, the outside of Sundeath, an embassy, Forway's palace, seven views of Sanbi Castle, and Tolerideme's castle.",
   "t": "一共有 31 个第二视图。其中十九个是灯塔，因为地图上每座灯塔都有一个。其他的是甘杜的内部、桑德斯的外部、一座大使馆、福威的宫殿、桑比城堡的七个视图，以及托勒里德梅的城堡。"
@@ -114,6 +146,10 @@
  "9328842ce111": {
   "en": "In one game a guard may turn the player away at a staff door. In another, a thief may get through it. Both are right about the door.",
   "t": "在一款游戏里，守卫可能把玩家挡在员工门外。在另一款里，小偷可能溜进去。对这扇门来说，两者都对。"
+ },
+ "949589dda906": {
+  "en": "3, administration, library and contract room",
+  "t": "3，行政、图书馆和合同室"
  },
  "9b5641a96c41": {
   "en": "Anyone",
@@ -135,6 +171,10 @@
   "en": "Doors",
   "t": "门"
  },
+ "a4730a22cf49": {
+  "en": "Staff",
+  "t": "工作人员"
+ },
  "a92bcef79d4a": {
   "en": "That raised a problem the game doesn't have. In the Atlas a press used to select a place, so that it could be moved. Now a place that opens is held to select it, or pressed with the right button. Everything else is still selected with one press.",
   "t": "这带来了一个游戏里没有的问题。在 Atlas 里，按一下原本是选中一个地点，好让它可以移动。现在，能打开的地点要按住才会选中，或者用右键点。其他一切仍然按一下就选中。"
@@ -155,9 +195,17 @@
   "en": "<strong>Tolerideme's castle</strong> had no floor plan at all, only one picture of its outside and one of its great hall. The hall is drawn from the picture. The lore says that everything there is built tall, about five floors, so the castle has five, with a loft in the roof and a lookout at the top of its tower. It has the same shape as on the town's picture, with the front door in the foot of the tower. What is on the upper floors is a proposal.",
   "t": "<strong>托勒里德梅的城堡</strong>根本没有楼层平面图，只有一张外观图和一张大厅图。大厅是照着图画的。世界观说那里的一切都建得很高，大约五层，所以城堡有五层，屋顶里有阁楼，塔顶有瞭望台。它的形状和城镇图片上的一样，正门在塔脚下。楼上各层有什么是提议。"
  },
+ "bdb0974448ec": {
+  "en": "Whoever has a badge, and a reason to be there",
+  "t": "有身份牌，并且有理由去那里的人"
+ },
  "c78ec793bb2d": {
   "en": "One embassy for every town",
   "t": "所有城镇共用一座大使馆"
+ },
+ "c988f52e23f1": {
+  "en": "Who may go up is settled too. \"Floor 1 can be entered by anyone, floors above require badge, and purpose with certain floors being staff only\" (Deovandski, 2026-12-25). Which ones are staff only was Claude's proposal, and Deovandski approved it a day later: \"everything proposed as is good\".",
+  "t": "谁可以上楼也定下来了。“一楼谁都可以进，往上的楼层需要身份牌和事由，某些楼层只限工作人员”（Deovandski，2026-12-25）。哪些楼层只限工作人员是 Claude 的提议，Deovandski 一天后批准了：“提议的全都可以，就这样”。"
  },
  "cd831f48d918": {
   "en": "The idea came with the first mountain city: \"I think we need to actually propose two views\" (Deovandski, 2026-12-24). One from the outside, and then one from the inside. It grew from there into a stack: the world map, the town, the building, the floor, and back.",
@@ -186,6 +234,10 @@
  "ea88fbaa99b7": {
   "en": "closed",
   "t": "关闭"
+ },
+ "f155114fc5f8": {
+  "en": "2, the bank and badges",
+  "t": "2，银行和身份牌"
  },
  "f8122851dbc0": {
   "en": "guests",

@@ -571,6 +571,10 @@
   "en": "<strong>Bone Meal Inn:</strong> a place to sleep at amethyst level (average lodging). The food there has bone meal in it, and some of it actually slaps! Like the porridge: thick and hearty!",
   "t": "<strong>نُزل مسحوق العظام:</strong> مكان للنوم بمستوى الأميثيست (سكن متوسط). في طعامه مسحوق عظام، وبعضه لذيذ فعلًا! مثل العصيدة: كثيفة ومشبعة!"
  },
+ "58cf614170d7": {
+  "en": "<strong>Red Winga Statue:</strong> the only thing to see in Wingarest if you're a tourist, other than the small waterfall and the weird rocky formation Wingas love... It looks exactly like the symbol on the world map.",
+  "t": "<strong>تمثال الوينغا الأحمر:</strong> الشيء الوحيد الذي يُرى في وينغاريست إن كنت سائحًا، سوى الشلال الصغير والتكوين الصخري الغريب الذي يعشقه الوينغا... ويبدو تمامًا مثل الرمز على خريطة العالم."
+ },
  "58d7be03b51d": {
   "en": "<strong>Forway Palace:</strong> also known as the Black Tower: the giant tower at the city center, where all business and administration flows through. People casually call it the Forway castle. The first floor is open to everybody, like the embassies', and there is no badge check at the palace's doors, because the badge line in the outskirts of the city already checks badges. The lowest floors are Forway's embassy (there is no separate embassy building), the upper floors are restricted to Sapphire adventurers and kingdom and city officials, and underground is research and experimentation. They cross-check names against books and other people if they suspect someone.",
   "t": "<strong>قصر فورواي:</strong> يُعرف أيضًا بالبرج الأسود: البرج العملاق في مركز المدينة، حيث تمر كل الأعمال والإدارة. يسميه الناس عرضًا قلعة فورواي. الطابق الأرضي مفتوح للجميع، كما في السفارات، ولا فحص للبطاقات عند أبواب القصر، لأن خط الشارات في أطراف المدينة يفحصها أصلًا. أدنى الطوابق هي سفارة فورواي (لا يوجد مبنى منفصل للسفارة)، والطوابق العليا مقصورة على مغامري السافاير ومسؤولي الممالك والمدن، وتحت الأرض الأبحاث والتجارب. يطابقون الأسماء مع الكتب والأشخاص الآخرين إن ارتابوا في أحد."
@@ -1011,6 +1015,10 @@
   "en": "Prices are in the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a>.",
   "t": "الأسعار في <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">جدول الاقتصاد</a>."
  },
+ "a00021ec3adc": {
+  "en": "A city bristling with research, academia and rich people. Forway's style is gothic, like the Addams Family (metal bathtubs, black with red corners), hard corners are part of its aesthetics, its schools are built in the same architecture, and it's also known for its bureaucracy. Its main roads are busier. Rich people live inside the city, where a badge is required; poor people live around it, where no badge is needed. Badges are checked at the badge line, in the outskirts of the city: somebody who has no badge and wants one presents themselves at the badge check there, and the guards guide them to get it done.",
+  "t": "مدينة تعج بالأبحاث والأكاديميا والأثرياء. طراز فورواي قوطي، مثل عائلة آدامز (أحواض استحمام معدنية، سوداء بزوايا حمراء)، والزوايا الحادة جزء من جمالياتها، ومدارسها مبنية على العمارة نفسها، وهي معروفة أيضًا ببيروقراطيتها. وطرقها الرئيسية أكثر ازدحامًا. يعيش الأثرياء داخل المدينة، حيث تُشترط البطاقة؛ ويعيش الفقراء حولها، حيث لا حاجة إلى بطاقة. تُفحص البطاقات عند خط الشارات، في أطراف المدينة: من ليست لديه بطاقة ويريد واحدة يتقدّم إلى نقطة الفحص هناك، ويرشده الحراس حتى تُنجز."
+ },
  "a0f8a8f02245": {
   "en": "All kinds of people and beliefs, including some shady characters. The past is the past, and nobody talks about it: you deal with your own shit. Badges are rarely used, since they mean showing your true self, and contracts are mostly made outside the normal contract system, so you have to enforce them yourself if needed.",
   "t": "كل أنواع الناس والمعتقدات، بما في ذلك بعض الشخصيات المشبوهة. الماضي ماضٍ، ولا أحد يتحدث عنه: تتدبر هراءك بنفسك. نادرًا ما تُستخدم البطاقات، لأنها تعني إظهار حقيقتك، وتُعقد العقود في الغالب خارج نظام العقود العادي، فعليك أن تفرضها بنفسك عند الحاجة."
@@ -1214,6 +1222,10 @@
  "c5f3478318b6": {
   "en": "<strong>Economy:</strong> crafting materials from Wingas, living off fish and the Wood People, and trading with Tolerideme.",
   "t": "<strong>الاقتصاد:</strong> مواد الصنعة من الوينغا، والعيش على السمك والوود بيبول، والتجارة مع توليريديمي."
+ },
+ "c662586935de": {
+  "en": "<strong>OutBalls Spring Resort:</strong> a male-focused spring resort around the biggest hot spring. It stands apart from InBalls, each on a hill of its own, and the two face each other. Legend says the Hot Skin guild's children got together and renamed the resort's banner overnight. The guild was furious, but it attracted customers, and the kids' punishment was going to every house handing out ball-shaped soap.",
+  "t": "<strong>منتجع ينابيع آوت بولز:</strong> منتجع ينابيع موجّه للرجال حول أكبر نبع حار. وهو منفصل عن إن بولز، كل منهما على تلته الخاصة، والاثنان متقابلان. تقول الأسطورة إن أطفال نقابة هوت سكين اجتمعوا وغيّروا اسم لافتة المنتجع بين ليلة وضحاها. استشاطت النقابة غضبًا، لكن ذلك جذب الزبائن، وكانت عقوبة الأطفال أن يمروا على كل بيت يوزعون صابونًا على شكل كرات."
  },
  "c67b713ccffe": {
   "en": "The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands.",

@@ -7,9 +7,21 @@
   "en": "citizens",
   "t": "مواطنون"
  },
+ "12d68a55879f": {
+  "en": "8 and up, in the palace only",
+  "t": "8 فما فوق، في القصر فقط"
+ },
  "148ba2d23619": {
   "en": "Nobody",
   "t": "لا أحد"
+ },
+ "1667b54c0650": {
+  "en": "5, Winga mail",
+  "t": "5، بريد الوينغا"
+ },
+ "16866be3b1c6": {
+  "en": "6, where the Wingas rest",
+  "t": "6، حيث يستريح الوينغا"
  },
  "1956ec7fa206": {
   "en": "<strong>Sanbi Castle</strong> follows Deovandski's own floor plans. Its rooms were laid out together with Sinoi the Fisherman, the first game that needed them.",
@@ -43,6 +55,10 @@
   "en": "Every door leads to a view that exists.",
   "t": "كل باب يؤدي إلى مشهد موجود."
  },
+ "3f603b9e37e9": {
+  "en": "1, the hall with its quest boards",
+  "t": "1، القاعة بلوحات مهامها"
+ },
  "411a7b89f008": {
   "en": "A game that doesn't know a kind of view yet leaves it out, together with the doors that lead to it. So new insides can be added before every game can show them.",
   "t": "اللعبة التي لا تعرف بعد نوعًا من المشاهد تتركه، ومعه الأبواب التي تؤدي إليه. وهكذا يمكن إضافة أماكن داخلية جديدة قبل أن تستطيع كل الألعاب عرضها."
@@ -67,6 +83,10 @@
   "en": "The Atlas says what is true about a door. It never says what a game does about it.",
   "t": "يقول الـAtlas ما هو صحيح عن الباب. ولا يقول أبدًا ماذا تفعل اللعبة حياله."
  },
+ "5c52d4353c55": {
+  "en": "Sapphire adventurers and officials",
+  "t": "مغامرو سافاير والمسؤولون"
+ },
  "61c9b2b17db7": {
   "en": "public",
   "t": "عام"
@@ -78,6 +98,10 @@
  "64ffe8c5adc3": {
   "en": "Learning a building by drawing it",
   "t": "معرفة مبنى برسمه"
+ },
+ "6ad75b177373": {
+  "en": "Floor of an embassy, and of the palace",
+  "t": "طابق السفارة، والقصر"
  },
  "6b9c986f1c5d": {
   "en": "Who may go where",
@@ -107,6 +131,14 @@
   "en": "Many towns have an embassy, and the lore says they are built alike. So there is one view that all of them share. Whoever walks out of it comes back to the town they came from. A new embassy costs one line.",
   "t": "لكثير من البلدات سفارة، وتقول القصة إنها مبنية على شاكلة واحدة. لذلك هناك مشهد واحد تتشاركه جميعًا. ومن يخرج منه يعود إلى البلدة التي جاء منها. السفارة الجديدة تكلف سطرًا واحدًا."
  },
+ "85443819ae2a": {
+  "en": "4, administration",
+  "t": "4، الإدارة"
+ },
+ "8d1053a589a7": {
+  "en": "7, the general's room",
+  "t": "7، غرفة الجنرال"
+ },
  "8f47d678c1bc": {
   "en": "There are 31 second views. Nineteen are lighthouses, because every lighthouse on the map got one. The others are the inside of Gandew, the outside of Sundeath, an embassy, Forway's palace, seven views of Sanbi Castle, and Tolerideme's castle.",
   "t": "هناك 31 منظرًا ثانيًا. تسعة عشر منها منارات، لأن كل منارة على الخريطة حصلت على واحد. والبقية هي داخل غانديو، وخارج صنديث، وسفارة، وقصر فورواي، وسبعة مناظر لقلعة سانبي، وقلعة توليريديمي."
@@ -114,6 +146,10 @@
  "9328842ce111": {
   "en": "In one game a guard may turn the player away at a staff door. In another, a thief may get through it. Both are right about the door.",
   "t": "في لعبة قد يرد حارس اللاعب عند باب العاملين. وفي أخرى قد يعبره لص. وكلتاهما على صواب بشأن الباب."
+ },
+ "949589dda906": {
+  "en": "3, administration, library and contract room",
+  "t": "3، الإدارة والمكتبة وغرفة العقود"
  },
  "9b5641a96c41": {
   "en": "Anyone",
@@ -135,6 +171,10 @@
   "en": "Doors",
   "t": "الأبواب"
  },
+ "a4730a22cf49": {
+  "en": "Staff",
+  "t": "الموظفون"
+ },
  "a92bcef79d4a": {
   "en": "That raised a problem the game doesn't have. In the Atlas a press used to select a place, so that it could be moved. Now a place that opens is held to select it, or pressed with the right button. Everything else is still selected with one press.",
   "t": "أثار ذلك مشكلة ليست في اللعبة. كانت الضغطة في Atlas تحدد مكانًا كي يمكن نقله. أما الآن فالمكان الذي ينفتح يُحدَّد بالضغط المطوّل، أو بالزر الأيمن. وكل ما عداه ما زال يُحدَّد بضغطة واحدة."
@@ -155,9 +195,17 @@
   "en": "<strong>Tolerideme's castle</strong> had no floor plan at all, only one picture of its outside and one of its great hall. The hall is drawn from the picture. The lore says that everything there is built tall, about five floors, so the castle has five, with a loft in the roof and a lookout at the top of its tower. It has the same shape as on the town's picture, with the front door in the foot of the tower. What is on the upper floors is a proposal.",
   "t": "<strong>قلعة توليريديمي</strong> لم يكن لها مخطط طوابق على الإطلاق، بل صورة واحدة لخارجها وأخرى لقاعتها الكبرى. رُسمت القاعة من الصورة. وتقول القصة إن كل شيء هناك يُبنى عاليًا، نحو خمسة طوابق، فللقلعة خمسة، مع علّية في السقف ومرقب في أعلى برجها. ولها الشكل نفسه الذي في صورة البلدة، وبابها الأمامي عند قاعدة البرج. وما في الطوابق العليا مقترح."
  },
+ "bdb0974448ec": {
+  "en": "Whoever has a badge, and a reason to be there",
+  "t": "كل من لديه بطاقة، وسبب ليكون هناك"
+ },
  "c78ec793bb2d": {
   "en": "One embassy for every town",
   "t": "سفارة واحدة لكل بلدة"
+ },
+ "c988f52e23f1": {
+  "en": "Who may go up is settled too. \"Floor 1 can be entered by anyone, floors above require badge, and purpose with certain floors being staff only\" (Deovandski, 2026-12-25). Which ones are staff only was Claude's proposal, and Deovandski approved it a day later: \"everything proposed as is good\".",
+  "t": "حُسم أيضًا من يجوز له الصعود. «الطابق 1 يدخله أي شخص، والطوابق التي فوقه تتطلب بطاقة وغرضًا، مع طوابق معينة للموظفين فقط» (Deovandski، 2026-12-25). أما أيها للموظفين فقط فكان اقتراح Claude، ووافق عليه Deovandski بعد يوم: «كل المقترح جيد كما هو»."
  },
  "cd831f48d918": {
   "en": "The idea came with the first mountain city: \"I think we need to actually propose two views\" (Deovandski, 2026-12-24). One from the outside, and then one from the inside. It grew from there into a stack: the world map, the town, the building, the floor, and back.",
@@ -186,6 +234,10 @@
  "ea88fbaa99b7": {
   "en": "closed",
   "t": "مغلق"
+ },
+ "f155114fc5f8": {
+  "en": "2, the bank and badges",
+  "t": "2، البنك والبطاقات"
  },
  "f8122851dbc0": {
   "en": "guests",

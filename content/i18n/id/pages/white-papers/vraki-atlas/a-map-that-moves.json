@@ -31,6 +31,10 @@
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "Ketika peta sudah cukup dekat untuk menampilkan gambar sebuah kota (bab 04), kehidupannya pindah ke dalam gambar itu. Pedagang masuk lewat jalan keluar kota yang tercantum di berkas gambar, dan dengan perahu kalau jalurnya air. Orang-orang kebanyakan berjalan di petak yang ditandai berkas sebagai jalan. Di tempat yang tidak dilewati jalan, mereka memotong lewat tanah terbuka, tetapi tidak pernah melewati atap atau menembus air. Kota besar menampilkan sampai 70 orang, dan yang terkecil paling sedikit empat."
  },
+ "3a9ab3ca6f2d": {
+  "en": "In the 3D walk one meets somebody for every 16 metres of a street by day, and a covered wagon for every 130 metres of a wide one. Deovandski was asked whether that is enough: \"It's right as it is.\" And one more thing: \"Forway is busier on the main roads by the way\" (2026-12-31).",
+  "t": "Dalam jalan-jalan 3D, pada siang hari orang bertemu seseorang setiap 16 meter jalan, dan sebuah gerobak tertutup setiap 130 meter jalan yang lebar. Deovandski ditanya apakah itu cukup: “Sudah pas begitu.” Dan satu hal lagi: “Omong-omong, Forway lebih ramai di jalan-jalan utama” (2026-12-31)."
+ },
  "47d69befdc23": {
   "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
   "t": "Sebuah tes sekarang mengikuti jalan setiap pedagang di seluruh peta, dan gagal kalau sebuah perahu ada di darat lebih dari beberapa langkah."
@@ -54,6 +58,10 @@
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>Flinga</strong> tidak punya rute, karena Lore Dunia tidak memberinya. Masing-masing pergi dari satu titik ke titik berikutnya dalam empat belas hari, kadang berputar di atas sebuah kota selama berhari-hari, dan tidak pernah mendarat. Di musim dingin mereka biasanya sudah pergi."
+ },
+ "67516469e937": {
+  "en": "So both numbers are kept with the other rules now, for any game that is walked through, and Forway has a line of its own. Its main roads are the four streets that its gates lead onto, and twice as many people and wagons are on them. Which streets those are, and how much busier, are proposals. On the map one sees it too: more people walk on these four streets and stay on them, and a trader comes in at every gate instead of every second one.",
+  "t": "Jadi sekarang kedua angka itu disimpan bersama aturan lain, untuk game mana pun yang dijelajahi dengan berjalan, dan Forway punya barisnya sendiri. Jalan utamanya adalah empat jalan yang dituju gerbang-gerbangnya, dan di sana ada dua kali lebih banyak orang dan gerobak. Jalan mana saja itu, dan seberapa lebih ramai, adalah usulan. Di peta pun itu terlihat: lebih banyak orang berjalan di empat jalan ini dan tetap di sana, dan seorang pedagang masuk di setiap gerbang, bukan di setiap gerbang kedua."
  },
  "6e972788b3d3": {
   "en": "On a winter day of 1039 A.G. that was used as a test, about a hundred traders and fewer than a hundred and thirty Wingas were under way, with seven Flingas above them. That ran at 60 frames a second in a browser on a computer. A real phone hasn't been measured yet.",
@@ -162,5 +170,9 @@
  "f85beebdeec7": {
   "en": "A map with a thousand travellers sounds like a lot to keep in mind. It doesn't have to be. The answer is the one from the weather (chapter 11): work it out from the date.",
   "t": "Peta dengan seribu pelancong terdengar seperti banyak hal yang harus diingat. Tidak harus begitu. Jawabannya sama dengan jawaban untuk cuaca (bab 11): hitung dari tanggalnya."
+ },
+ "fdc29f1834ff": {
+  "en": "Busier streets in Forway",
+  "t": "Jalan yang lebih ramai di Forway"
  }
 }

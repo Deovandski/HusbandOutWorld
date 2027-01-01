@@ -571,6 +571,10 @@
   "en": "<strong>Bone Meal Inn:</strong> a place to sleep at amethyst level (average lodging). The food there has bone meal in it, and some of it actually slaps! Like the porridge: thick and hearty!",
   "t": "<strong>โรงเตี๊ยมผงกระดูก:</strong> ที่พักระดับอเมทิสต์ (ที่พักทั่วไป) อาหารที่นี่ใส่ผงกระดูก และบางอย่างก็อร่อยจริงๆ! อย่างโจ๊ก: ข้นและอิ่มท้อง!"
  },
+ "58cf614170d7": {
+  "en": "<strong>Red Winga Statue:</strong> the only thing to see in Wingarest if you're a tourist, other than the small waterfall and the weird rocky formation Wingas love... It looks exactly like the symbol on the world map.",
+  "t": "<strong>รูปปั้นวิงกาแดง:</strong> สิ่งเดียวที่นักท่องเที่ยวจะได้ดูในวิงกาเรสต์ นอกจากน้ำตกเล็กๆ กับหินรูปร่างประหลาดที่วิงกาชอบ... มันหน้าตาเหมือนสัญลักษณ์บนแผนที่โลกทุกประการ"
+ },
  "58d7be03b51d": {
   "en": "<strong>Forway Palace:</strong> also known as the Black Tower: the giant tower at the city center, where all business and administration flows through. People casually call it the Forway castle. The first floor is open to everybody, like the embassies', and there is no badge check at the palace's doors, because the badge line in the outskirts of the city already checks badges. The lowest floors are Forway's embassy (there is no separate embassy building), the upper floors are restricted to Sapphire adventurers and kingdom and city officials, and underground is research and experimentation. They cross-check names against books and other people if they suspect someone.",
   "t": "<strong>พระราชวังฟอร์เวย์:</strong> หรือที่รู้จักกันในชื่อหอคอยดำ: หอคอยยักษ์ใจกลางเมือง ที่ธุรกิจและการบริหารทั้งหมดไหลผ่าน ผู้คนเรียกกันง่ายๆ ว่าปราสาทฟอร์เวย์ ชั้นแรกเปิดให้ทุกคนเข้าได้เหมือนของสถานทูต และไม่มีการตรวจบัตรที่ประตูพระราชวัง เพราะเส้นตราที่ชานเมืองตรวจบัตรไปแล้ว ชั้นล่างสุดไม่กี่ชั้นคือสถานทูตของฟอร์เวย์ (ไม่มีอาคารสถานทูตแยกต่างหาก) ชั้นบนจำกัดเฉพาะนักผจญภัยระดับแซฟไฟร์และเจ้าหน้าที่ของอาณาจักรและเมือง และใต้ดินคืองานวิจัยและการทดลอง พวกเขาตรวจสอบชื่อกับหนังสือและคนอื่นถ้าสงสัยใคร"
@@ -1011,6 +1015,10 @@
   "en": "Prices are in the <a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">Economy spreadsheet</a>.",
   "t": "ราคาอยู่ใน<a href=\"Legacy/Behind%20The%20Scenes/Spreadsheets/Formulas%20-%20Economy.xlsx\">สเปรดชีตเศรษฐกิจ</a>"
  },
+ "a00021ec3adc": {
+  "en": "A city bristling with research, academia and rich people. Forway's style is gothic, like the Addams Family (metal bathtubs, black with red corners), hard corners are part of its aesthetics, its schools are built in the same architecture, and it's also known for its bureaucracy. Its main roads are busier. Rich people live inside the city, where a badge is required; poor people live around it, where no badge is needed. Badges are checked at the badge line, in the outskirts of the city: somebody who has no badge and wants one presents themselves at the badge check there, and the guards guide them to get it done.",
+  "t": "เมืองที่เต็มไปด้วยงานวิจัย แวดวงวิชาการ และคนรวย สไตล์ของฟอร์เวย์เป็นแบบกอทิก เหมือนครอบครัวแอดดัมส์ (อ่างอาบน้ำโลหะ สีดำมุมแดง) มุมที่หักเป็นเหลี่ยมเป็นส่วนหนึ่งของสุนทรียะของเมือง โรงเรียนของเมืองสร้างด้วยสถาปัตยกรรมเดียวกัน และยังขึ้นชื่อเรื่องระบบราชการ ถนนสายหลักของเมืองคึกคักกว่า คนรวยอาศัยในเมือง ที่ต้องใช้บัตรประจำตัว คนจนอาศัยรอบนอก ที่ไม่ต้องใช้บัตร บัตรประจำตัวจะถูกตรวจที่เส้นตรา ซึ่งอยู่ชานเมือง ใครที่ไม่มีบัตรและอยากได้ ให้ไปแสดงตัวที่จุดตรวจตรงนั้น แล้วทหารยามจะพาไปทำจนเสร็จ"
+ },
  "a0f8a8f02245": {
   "en": "All kinds of people and beliefs, including some shady characters. The past is the past, and nobody talks about it: you deal with your own shit. Badges are rarely used, since they mean showing your true self, and contracts are mostly made outside the normal contract system, so you have to enforce them yourself if needed.",
   "t": "ผู้คนและความเชื่อทุกแบบ รวมถึงพวกน่าสงสัยบางคน อดีตก็คืออดีต และไม่มีใครพูดถึง: เรื่องเหี้ยของใครก็จัดการเอาเอง บัตรประจำตัวแทบไม่ถูกใช้ เพราะมันหมายถึงการเปิดเผยตัวตนที่แท้จริง และสัญญาส่วนใหญ่ทำนอกระบบสัญญาปกติ คุณจึงต้องบังคับใช้เองถ้าจำเป็น"
@@ -1214,6 +1222,10 @@
  "c5f3478318b6": {
   "en": "<strong>Economy:</strong> crafting materials from Wingas, living off fish and the Wood People, and trading with Tolerideme.",
   "t": "<strong>เศรษฐกิจ:</strong> ทำวัสดุงานฝีมือจากวิงกา หาเลี้ยงชีพจากปลาและวูดพีเพิล และค้าขายกับโทเลอริดีม"
+ },
+ "c662586935de": {
+  "en": "<strong>OutBalls Spring Resort:</strong> a male-focused spring resort around the biggest hot spring. It stands apart from InBalls, each on a hill of its own, and the two face each other. Legend says the Hot Skin guild's children got together and renamed the resort's banner overnight. The guild was furious, but it attracted customers, and the kids' punishment was going to every house handing out ball-shaped soap.",
+  "t": "<strong>รีสอร์ตน้ำพุร้อนเอาต์บอลส์:</strong> รีสอร์ตน้ำพุร้อนเน้นผู้ชายรอบน้ำพุร้อนที่ใหญ่ที่สุด มันแยกจากอินบอลส์ แต่ละแห่งอยู่บนเนินของตัวเอง และทั้งสองแห่งหันหน้าเข้าหากัน ตำนานเล่าว่าลูกๆ ของกิลด์ฮอตสกินรวมหัวกันเปลี่ยนชื่อป้ายรีสอร์ตในคืนเดียว กิลด์โกรธจัด แต่มันดึงดูดลูกค้า และการลงโทษของเด็กๆ คือเดินแจกสบู่รูปลูกอัณฑะทุกบ้าน"
  },
  "c67b713ccffe": {
   "en": "The kingdoms' main western city, the frontier for exploring the villages out west and unknown lands.",

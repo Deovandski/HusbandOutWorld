@@ -27,6 +27,10 @@
   "en": "To count it, take the road circles that a letter would fly on a day. When there is a storm or snow at noon over one of them, the Winga waits, at the last stop before it or at home. The day after, it flies on whatever the weather. So a letter never takes more than twice its days, and there are no storms to add up by hand: the date is enough.",
   "t": "数えるには、手紙がその日に飛ぶ道のサークルを見ます。正午にそのどれかの上が嵐か雪なら、ウィンガはその手前の最後の休憩所か、出発地で待ちます。次の日は、天気がどうであれ飛び続けます。だから手紙が2倍の日数を超えることはなく、嵐を手で足していく必要もありません。日付があれば足ります。"
  },
+ "0bc4c1b3e81f": {
+  "en": "Some people skip the ferry and let their Egua walk over the water. Most don't, because it tires the Egua faster and drains its Soul Energy.",
+  "t": "渡し船を使わず、自分のエグアに水の上を歩かせる人もいます。ほとんどの人はそうしません。エグアが早く疲れ、魂のエネルギーも減っていくからです。"
+ },
  "0d9f843465bb": {
   "en": "Freeish to Old Fuhrair",
   "t": "フリーイッシュからオールド・フライア"
@@ -82,6 +86,10 @@
  "3dfaec982af8": {
   "en": "Sanbi to Forway",
   "t": "サンビからフォーウェイ"
+ },
+ "4123f31e2ee6": {
+  "en": "The Atlas holds which buildings belong to which side. How many boats there are, and how long a crossing takes, is up to each game.",
+  "t": "Atlasが持つのは、どの建物がどちらの岸のものか。船が何隻あり、渡るのにどれだけかかるかは、それぞれのゲームしだいです。"
  },
  "429476830de7": {
   "en": "<strong>Cruro</strong> was left out at first: no Winga flew through it.",
@@ -171,6 +179,10 @@
   "en": "Tried on every day from 1020 to 1050 A.G.:",
   "t": "1020年から1050 A.G.までの毎日で試しました。"
  },
+ "819af7974489": {
+  "en": "Hiding from a letter",
+  "t": "手紙から隠れる"
+ },
  "85b978fbae46": {
   "en": "<strong>To Tolerideme and Waterfall</strong> they leave the road from Forway at a small village and fly straight over the lake to Tofame, and from there by Totame or Topame. No letter goes past Bahyum anymore.",
   "t": "<strong>トレリデメとウォーターフォールへ</strong>は、フォーウェイからの道を小さな村で離れ、湖の上をまっすぐトファメへ飛び、そこからトタメかトパメを通ります。バヒュムを通る手紙はもうありません。"
@@ -206,6 +218,14 @@
  "8e71ff082a3e": {
   "en": "The data doesn't list roads. It lists three places, and every road that starts or ends there follows. A new road to Cruro will be right without anybody thinking of it.",
   "t": "データに道の一覧はありません。3つの場所が載っているだけで、そこから始まる道も、そこで終わる道も、すべて従います。クルロへの新しい道ができても、誰も気にしなくても正しくなります。"
+ },
+ "8ee686b66057": {
+  "en": "A letter counts once the person it is for has received it (Deovandski, 2026-12-31).",
+  "t": "手紙は、宛てられた人が受け取ってはじめて効力を持ちます（Deovandski、2026-12-31）。"
+ },
+ "943df1676aa4": {
+  "en": "A ferry like an amusement park ride",
+  "t": "遊園地の乗り物のような渡し船"
  },
  "962cdf5da06a": {
   "en": "Without storms",
@@ -291,6 +311,10 @@
   "en": "The list has 422 stretches, and Wingas may use 227 of them. No trip and no letter changed its days when the counting moved over to it.",
   "t": "一覧には422の区間があり、そのうち227をウィンガが使えます。数え方をこの一覧に移しても、日数が変わった旅も手紙もありませんでした。"
  },
+ "d6323e89306c": {
+  "en": "At Deltacross the road meets a delta, and everybody takes the ferry. The World Lore had the price and six crossing buildings, but not which building sails to which. Deovandski chose one long ferry from bank to bank (2026-12-31), and described it: three buildings on each side load and unload, and the boats take turns to cross. \"It kinda acts like an amusement park ride where each 'section' or stop always has a boat either loading or unloading people.\" Most boats run in the early morning, and there are fewer and fewer towards the night.",
+  "t": "デルタクロスでは道が三角州にぶつかり、誰もが渡し船に乗ります。世界観には料金と六つの渡し場の建物はありましたが、どこからどこへ渡るのかは書かれていませんでした。Deovandskiは岸から岸への長い渡しをひとつ選び（2026-12-31）、こう説明しました。両岸に三つずつの建物で乗り降りし、船は順番に渡ります。「遊園地の乗り物みたいな感じで、どの『区画』というか乗り場にも、いつも人を乗せるか降ろすかしている船がいる」。船がいちばん多いのは早朝で、夜に向かってだんだん少なくなります。"
+ },
  "d6e46d9d6b29": {
   "en": "<strong>Old Fuhrair</strong> lies up in the mountains. Wingas \"will fly straight into Old Fuhrair\", and from there to Broken Tip and to Flatland, instead of up the mountain road.",
   "t": "<strong>オールド・フライア</strong>は山の上にあります。ウィンガは「オールド・フライアへまっすぐ飛び込む」のであり、そこからブロークン・ティップとフラットランドへ向かいます。山道を登っていくのではありません。"
@@ -319,6 +343,10 @@
   "en": "Where they rest, and ways of their own",
   "t": "休む場所と、ウィンガだけの道すじ"
  },
+ "ec2285c03eb2": {
+  "en": "A letter waits where there is no embassy, so somebody in debt could sit in Cruro and never open the one that asks for the money. In Sinoi the Fisherman the loan sharks' threats and Forway's guards found the player anywhere all the same. The question to Deovandski was whether they should have to wait like any other letter. The answer was yes, for every game: \"Make it official that sinoi has to receive the letter (Forway officials can be paid to deliver the letter and the sender is notified.) This adds a better 'hiding away' mechanic.\" (2026-12-31).",
+  "t": "大使館のないところでは手紙は途中で待つので、借金のある人はクルロにこもって、金を求める手紙をいつまでも開けずにいられます。ところがSinoi the Fishermanでは、高利貸しの脅しもフォーウェイの衛兵も、プレイヤーをどこにいても見つけていました。Deovandskiへの質問は、それらもほかの手紙と同じように待つべきかどうかでした。答えは「はい」、すべてのゲームで。「Sinoiが手紙を受け取らないといけない、というのを正式にして（フォーウェイの役人に金を払えば手紙を届けてもらえて、送り主には知らせがいく）。そのほうが『身を隠す』仕組みが面白くなる」（2026-12-31）。"
+ },
  "ecacd3a05082": {
   "en": "At worst",
   "t": "最悪の場合"
@@ -338,6 +366,10 @@
  "ef614a5b1387": {
   "en": "<strong>A rule about a place stays one rule.</strong> \"No shared boat to Cruro\" is written once, and every stretch it touches is marked by itself, so a new road can't be forgotten.",
   "t": "<strong>ある場所についての規則は、ひとつの規則のままです。</strong> 「クルロへの乗合船はない」は一度だけ書かれ、関わる区間にはすべて自動で印がつくので、新しい道が忘れられることはありません。"
+ },
+ "f32fd67859d9": {
+  "en": "So hiding works, but not for ever. Whoever sends the letter can pay an official of Forway to bring it to the person, wherever that is, and hears about it. What the official costs and how fast they travel hasn't been decided. Each game starts with a guess of its own.",
+  "t": "つまり、隠れることはできても、いつまでもとはいきません。手紙の送り主は、フォーウェイの役人に金を払えば、相手がどこにいても本人に届けてもらえ、届いたことも知らされます。役人がいくらかかり、どれだけ速く移動するかは決まっていません。それぞれのゲームが自分の推測から始めます。"
  },
  "f59fb2aae892": {
   "en": "8 days",

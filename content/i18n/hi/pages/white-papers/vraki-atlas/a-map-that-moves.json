@@ -31,6 +31,10 @@
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "जब नक़्शा इतना पास आ जाता है कि क़स्बे की तस्वीर दिखे (अध्याय 04), तो जीवन उसके अंदर चला जाता है। व्यापारी क़स्बे के उन रास्तों से आते हैं जो तस्वीर की फ़ाइल में लिखे हैं, और जहाँ रास्ता पानी का है वहाँ नाव से। लोग ज़्यादातर उन ख़ानों पर चलते हैं जिन्हें फ़ाइल सड़क बताती है। जहाँ सड़क नहीं जाती, वहाँ वे खुली ज़मीन से निकल जाते हैं, पर कभी छत के ऊपर से या पानी में से नहीं। बड़ा क़स्बा 70 लोग तक दिखाता है, और सबसे छोटा कम से कम चार।"
  },
+ "3a9ab3ca6f2d": {
+  "en": "In the 3D walk one meets somebody for every 16 metres of a street by day, and a covered wagon for every 130 metres of a wide one. Deovandski was asked whether that is enough: \"It's right as it is.\" And one more thing: \"Forway is busier on the main roads by the way\" (2026-12-31).",
+  "t": "3D सैर में दिन के समय सड़क के हर 16 मीटर पर कोई एक इंसान मिलता है, और चौड़ी सड़क के हर 130 मीटर पर एक ढकी गाड़ी। Deovandski से पूछा गया कि क्या यह काफ़ी है: “जैसा है, सही है।” और एक बात और: “वैसे, फ़ॉरवे मुख्य सड़कों पर ज़्यादा व्यस्त है” (2026-12-31)।"
+ },
  "47d69befdc23": {
   "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
   "t": "अब एक टेस्ट पूरे नक़्शे पर हर व्यापारी के रास्ते का पीछा करता है, और जब कोई नाव कुछ क़दमों से ज़्यादा ज़मीन पर रहे तो फ़ेल हो जाता है।"
@@ -54,6 +58,10 @@
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>फ़्लिंगा</strong> का कोई रास्ता नहीं है, क्योंकि संसार उन्हें कोई रास्ता नहीं देता। हर एक चौदह दिन में एक जगह से अगली जगह जाता है, कभी-कभी कई दिन किसी शहर के ऊपर चक्कर लगाता है, और कभी नहीं उतरता। सर्दियों में वे आम तौर पर जा चुके होते हैं।"
+ },
+ "67516469e937": {
+  "en": "So both numbers are kept with the other rules now, for any game that is walked through, and Forway has a line of its own. Its main roads are the four streets that its gates lead onto, and twice as many people and wagons are on them. Which streets those are, and how much busier, are proposals. On the map one sees it too: more people walk on these four streets and stay on them, and a trader comes in at every gate instead of every second one.",
+  "t": "इसलिए अब दोनों संख्याएँ बाक़ी नियमों के साथ रखी हैं, हर उस गेम के लिए जिसमें पैदल घूमा जाता है, और फ़ॉरवे की अपनी एक पंक्ति है। उसकी मुख्य सड़कें वे चार हैं जिन पर उसके फाटक खुलते हैं, और उन पर दोगुने लोग और गाड़ियाँ हैं। वे सड़कें कौन-सी हैं, और कितनी ज़्यादा व्यस्त हैं, ये सुझाव हैं। नक़्शे पर भी यह दिखता है: इन चार सड़कों पर ज़्यादा लोग चलते हैं और वहीं रहते हैं, और हर दूसरे फाटक की जगह हर फाटक से एक व्यापारी आता है।"
  },
  "6e972788b3d3": {
   "en": "On a winter day of 1039 A.G. that was used as a test, about a hundred traders and fewer than a hundred and thirty Wingas were under way, with seven Flingas above them. That ran at 60 frames a second in a browser on a computer. A real phone hasn't been measured yet.",
@@ -162,5 +170,9 @@
  "f85beebdeec7": {
   "en": "A map with a thousand travellers sounds like a lot to keep in mind. It doesn't have to be. The answer is the one from the weather (chapter 11): work it out from the date.",
   "t": "हज़ार मुसाफ़िरों वाला नक़्शा याद रखने के लिए बहुत कुछ लगता है। पर ज़रूरी नहीं कि ऐसा हो। जवाब वही है जो मौसम का है (अध्याय 11): तारीख़ से निकाल लो।"
+ },
+ "fdc29f1834ff": {
+  "en": "Busier streets in Forway",
+  "t": "फ़ॉरवे में ज़्यादा चहल-पहल वाली सड़कें"
  }
 }

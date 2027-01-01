@@ -31,6 +31,10 @@
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "Quando la mappa è abbastanza vicina da mostrare l'immagine di una città (capitolo 04), la vita si sposta dentro. I commercianti entrano dalle uscite della città elencate nel file dell'immagine, e in barca dove la via è d'acqua. La gente cammina soprattutto sulle caselle che il file segna come strade. Dove non arriva nessuna strada tagliano per il terreno aperto, ma mai sopra un tetto o attraverso l'acqua. Una città grande ne mostra fino a 70, e la più piccola almeno quattro."
  },
+ "3a9ab3ca6f2d": {
+  "en": "In the 3D walk one meets somebody for every 16 metres of a street by day, and a covered wagon for every 130 metres of a wide one. Deovandski was asked whether that is enough: \"It's right as it is.\" And one more thing: \"Forway is busier on the main roads by the way\" (2026-12-31).",
+  "t": "Nella passeggiata in 3D, di giorno si incontra qualcuno ogni 16 metri di strada, e un carro coperto ogni 130 metri di strada larga. A Deovandski è stato chiesto se basta: «Va bene così com'è». E ancora una cosa: «Comunque Forway è più affollata sulle strade principali» (2026-12-31)."
+ },
  "47d69befdc23": {
   "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
   "t": "Ora un test segue il percorso di ogni commerciante su tutta la mappa, e fallisce quando una barca è sulla terra per più di pochi passi."
@@ -54,6 +58,10 @@
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>Le Flinga</strong> non hanno una rotta, perché il Lore del mondo non ne dà loro nessuna. Ognuna va da un punto al successivo in quattordici giorni, a volte gira sopra una città per giorni, e non atterra mai. D'inverno di solito non ci sono."
+ },
+ "67516469e937": {
+  "en": "So both numbers are kept with the other rules now, for any game that is walked through, and Forway has a line of its own. Its main roads are the four streets that its gates lead onto, and twice as many people and wagons are on them. Which streets those are, and how much busier, are proposals. On the map one sees it too: more people walk on these four streets and stay on them, and a trader comes in at every gate instead of every second one.",
+  "t": "Così ora i due numeri sono conservati con le altre regole, per qualsiasi gioco in cui si cammina, e Forway ha una riga tutta sua. Le sue strade principali sono le quattro su cui danno le sue porte, e su di esse ci sono il doppio delle persone e dei carri. Quali strade siano, e quanto siano più affollate, sono proposte. Si vede anche sulla mappa: più gente cammina su queste quattro strade e non le lascia, e da ogni porta entra un mercante, invece che da una su due."
  },
  "6e972788b3d3": {
   "en": "On a winter day of 1039 A.G. that was used as a test, about a hundred traders and fewer than a hundred and thirty Wingas were under way, with seven Flingas above them. That ran at 60 frames a second in a browser on a computer. A real phone hasn't been measured yet.",
@@ -162,5 +170,9 @@
  "f85beebdeec7": {
   "en": "A map with a thousand travellers sounds like a lot to keep in mind. It doesn't have to be. The answer is the one from the weather (chapter 11): work it out from the date.",
   "t": "Una mappa con mille viaggiatori sembra tanto da tenere a mente. Non deve esserlo. La risposta è quella del meteo (capitolo 11): calcolarlo dalla data."
+ },
+ "fdc29f1834ff": {
+  "en": "Busier streets in Forway",
+  "t": "Strade più affollate a Forway"
  }
 }
