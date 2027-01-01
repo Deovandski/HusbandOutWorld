@@ -16,6 +16,16 @@ EDGE = {'whiteland': 'Whiteland', 'woodland': 'Woodland', 'sunland': 'Sunland', 
 DOCS = ('Fauna', 'Flora', 'Beasts')
 
 
+# A water region with a village's name. The website keeps one translation for each English text, so the water's name on its
+# own carries a mark that nobody sees, and gets a translation of its own ("Ganyrami Bay (water)" in Vraki Atlas's glossaries).
+ALSO_A_VILLAGE = {'Ganyrami Bay'}
+
+
+def water_name(name, esc):
+    """The HTML of a water region's name."""
+    return esc(name) + ('<!--the water, not the village-->' if name in ALSO_A_VILLAGE else '')
+
+
 def slug(name):
     return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
 
@@ -68,10 +78,10 @@ def build(hab, water, lore, esc, more, words, lore_dir):
     for e in sorted(hab['entries'], key=lambda e: (order.index(e['group']), e['category'], e['name'].lower())):
         pid = f'life-{slug(e["name"])}'
         head = f'{e["group"]} · {e["category"]}'
-        tags = ''.join(f'<li>{esc(t)}</li>' for t in e['tags'])
-        facts = f'<div><dt>{esc(words["lives"])}</dt><dd>{esc(", ".join(area_name(a) for a in e["main"]))}</dd></div>'
+        tags = ''.join(f'<li>{water_name(t, esc)}</li>' for t in e['tags'])
+        facts = f'<div><dt>{esc(words["lives"])}</dt><dd>{water_name(", ".join(area_name(a) for a in e["main"]), esc)}</dd></div>'
         if e['also']:
-            facts += f'<div><dt>{esc(words["also"])}</dt><dd>{esc(", ".join(area_name(a) for a in e["also"]))}</dd></div>'
+            facts += f'<div><dt>{esc(words["also"])}</dt><dd>{water_name(", ".join(area_name(a) for a in e["also"]), esc)}</dd></div>'
         if e.get('edge'):
             facts += f'<div><dt>{esc(words["edge"])}</dt><dd>{esc(", ".join(EDGE.get(k, k) for k in e["edge"]))}</dd></div>'
         title = e.get('lore', e['name'])

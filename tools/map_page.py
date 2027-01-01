@@ -17,6 +17,7 @@ import os
 import re
 
 import shared_map
+from habitats import water_name
 
 ON = 'cities villages pois landmarks roads'
 OFFER = 'towns ' + ON + ' seasons banners unnamed numbers small-roads measures districts zones water economy lands creatures factions danger'
@@ -53,7 +54,8 @@ def _words(known):
     """Every word and name of the map and the planner that no card says, for the script to read."""
     all_ = shared_map.words()
     spans = ''.join(f'<span data-word="{esc(k)}">{esc(v)}</span>' for k, v in all_['words'].items())
-    spans += ''.join(f'<span data-name="{esc(k)}">{esc(v)}</span>' for k, v in all_['names'].items() if k not in known)
+    spans += ''.join(f'<span data-name="{esc(k)}">{water_name(v, esc) if k.startswith(("water/", "zones/")) else esc(v)}</span>'
+                     for k, v in all_['names'].items() if k not in known)
     return f'<div class="map-words" hidden>{spans}</div>'
 
 
