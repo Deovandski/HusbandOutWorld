@@ -137,6 +137,10 @@ From the author's description saved word for word in `Legacy/Behind The Scenes/W
 
 From the author's answers saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Old Notes.md` (O9, O10 and O19): what houses look like from the outside, the early 3D model of the castle, and the 2020 sketches of the tower lab and a one-room home, each marked as early or a draft. Their alt text is in `content/alt-text.json`. The same lines are in the raw notes, with their pointers.
 
+## Tolerideme's zoning (2026-12-31, P24)
+
+From the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Sinoi the Fisherman.md` (P24): business and housing are kept strictly apart. The same line is in the raw notes, with its pointer.
+
 ## A kingdom's guards in its region (2026-12-30, G2)
 
 From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Guards.md` (G2): guards of a kingdom sometimes patrol its region too, usually in a group. It is about all four kingdoms, so it is in Documentation Notation, as in the raw notes.

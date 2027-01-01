@@ -505,7 +505,7 @@ Their impeccable precision reaches their names too: every name has an even numbe
 
 #### Points of interest
 
-Everything makes use of the Wood People. In Tolerideme, buildings tend to be vertical (about 5 floors) and nearly identical.
+Everything makes use of the Wood People. In Tolerideme, buildings tend to be vertical (about 5 floors) and nearly identical, and there is a very clear separation between business and housing: they are very strict with zoning, like America.
 
 - **The Tolerideme Castle (#1)**
 

@@ -857,6 +857,29 @@ GitHub issue #489, from the game's issue #996 (Deovandski/Sinoi-the-fisherman#99
 
 ---
 
+## P24. Tolerideme keeps business and housing apart, and every region has its market culture
+
+Asked in the game's repository (Sinoi-the-fisherman, issue #1181), when the shops of each town moved into buildings of their own.
+
+**Asked** (question 2 of 6): What should the market square be, now that each shop has a building?
+- **A.** Every stall at one counter, as well as the shops' own buildings
+- **B.** Only the shops that have no building in that town
+- **C.** Only something to look at
+
+**Deovandski's answer** (2026-12-31, word for word)
+> a in Tolerideme. Actually make it official thalere that is a very clear separation between business and housing. They are very strict with zoning like America.
+> Sanbi there is group of markets, like fish related market, food related market etc. so we need to tweak proximity of market, and in Sanbi there will still be the wheel for markets since for the game purposes the buildings that are related are so close to one another that makes sense to just make a single button interface that sits between these buildings and have a wheel selector. Freeish will not have a central market. Cities will follow the culture of the region they are in.
+> Gandew markets are all in the middle region so it sits somewhere in between Tolerideme and Sanbi.
+> Forway has a mixture of cultures, pending for individual stores like Freeish.
+
+**Applied**
+- *Kingdoms.md › Tolerideme › Points Of Interests:* "There is a very clear separation between business and housing. They are very strict with zoning, like America." ("thalere" read as "there".)
+- The market cultures are in Vraki Atlas (`cultures` in its `shops/shops.json`), and its towns are laid out by them.
+
+**Not applied:** the answer asks to make only Tolerideme's zoning official, so the market cultures of the other regions have no line in the World Lore yet.
+
+---
+
 ## Q1. Where did Sinoi live in 1015 A.G.?
 
 The game says "his house in Sanbi". His badge says Sanbi-East, the village east of the capital.
