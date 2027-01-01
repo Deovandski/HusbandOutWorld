@@ -457,6 +457,7 @@
 
     * Cliff, where all Wozefaries and Sorefaries are launched from
     * A colossal ballista mounted on the cliff edge launches Wozefaries and Sorefaries babies, and troublemakers who'd rather not visit the pits, into the desert; the Wozefaries who survive dampen their fall. (See World Lore Q&A › Lore Consistency, #293.)  
+    * The ballista has spaces that fit babies: indents in the wood that each fit a baby. (See World Lore Q&A › Town Life, TL9.)  
 
       ![][image33]
 

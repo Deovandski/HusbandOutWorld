@@ -2,6 +2,8 @@
 
 On 2026-12-31 the AI (Claude) asked Deovandski five things that the games need to know about the towns, on Vraki Atlas's GitHub ([issue 143](https://github.com/Deovandski/vraki-atlas/issues/143)): which way Deltacross's ferry goes, how large a White Roundie is, when the shops are open, what is open on Forrday, and whether Flatland's two famous bathhouses share one spot. He answered on the same day. Where he picked an option by its letter, the option is quoted.
 
+TL7 to TL9 are from his answers of the same day to the questions of the 3D walk, on Vraki-Wanderer's GitHub.
+
 Every World Lore line added from this file ends with "(See World Lore Q&A › Town Life, TL#.)" so it can be traced back here. The website leaves these pointers out.
 
 ## Contents
@@ -14,6 +16,9 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › To
 | TL4 | What is open on Forrday | Applied |
 | TL5 | OutBalls and InBalls | Applied |
 | TL6 | Flatland's other bathhouses | Open |
+| TL7 | How busy the streets are | Applied |
+| TL8 | Forway's schools | Applied |
+| TL9 | The Red Winga Statue and the ballista at Goodbye Cliff | Applied |
 
 ---
 
@@ -90,6 +95,9 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › To
 **Deovandski's answer** (2026-12-31, word for word)
 > a. Separate. Have them face each other in the same hill or opposite hills if we can make it fit.
 
+The same day, about how the 3D walk shows them ([issue 118](https://github.com/Deovandski/Vraki-wanderer/issues/118), C):
+> C) makes sense. There is another open ticket with questions on this. I think you're close but we could put each one in a different hill.
+
 **Applied**
 - `City.md` › Flatland › OutBalls Spring Resort and Flatland Bathhouses.
 - Vraki Atlas has the two spots, and its picture of Flatland shows them on two hills with a lane between them.
@@ -101,3 +109,51 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › To
 **Asked:** "There's a few more around" (World Lore Q&A › World Map, M10). How many are there, where, and does any have a name?
 
 **Open.** He hasn't answered this one yet.
+
+---
+
+## TL7. How busy the streets are
+
+**Asked** ([issue 113](https://github.com/Deovandski/Vraki-wanderer/issues/113)): In the 3D walk, one meets somebody for every 16 meters of a street by day, and a covered wagon for every 130 meters of a wide one. Is that right?
+
+**The option he chose** (1): "It's right as it is."
+
+**Deovandski's answer** (2026-12-31, word for word)
+> 1. Forway is busier on the main roads by the way.
+
+**Applied**
+- `City.md` › Forway › Isekai History: one new line.
+- The numbers are only in Vraki Atlas (`life/life.json`). Which roads are Forway's main ones, and how much busier they are, is the AI's proposal there, so it isn't here.
+
+---
+
+## TL8. Forway's schools
+
+**Asked** ([issue 118](https://github.com/Deovandski/Vraki-wanderer/issues/118), H): Do the schools look right?
+
+**Deovandski's answer** (2026-12-31, word for word)
+> H) also tracks but should be more foreay architecture like which atlas needs to officially do
+
+"Foreay" is Forway. What that architecture is was written already: gothic, black with red corners (Vol 4 Draft 2, Q19), with hard corners (World Map, M35).
+
+**Applied**
+- `City.md` › Forway › Isekai History, and `Education.md` › Specialized School.
+- Vraki Atlas draws the nine schools so, after the illustration of an embassy by Mitsukiven and Feiourm. How many floors a school has is the AI's estimate there, so it isn't here.
+- Nobody has said whether the ordinary houses of Forway are black too, so nothing says so.
+
+---
+
+## TL9. The Red Winga Statue and the ballista at Goodbye Cliff
+
+**Asked** ([issue 118](https://github.com/Deovandski/Vraki-wanderer/issues/118), A): Do the landmarks that the 3D walk made look right?
+
+**Deovandski's answer** (2026-12-31, word for word)
+> A. The red wings statue is close-ish but the color is off and some of the looks too. On the world map zoom into the winga rest and you can see the symbolic point. That exact statue is what the statue in the city is.
+>
+> For the balista it should have spaces that fit babies, like an indent on the wood that each fits a baby (see the lore)
+>
+> Everything else makes sense I'd say. Might tweak more as my brain processes it.
+
+**Applied**
+- `City.md` › Wingarest › Red Winga Statue, and `Kingdoms.md` › Gandew › Goodbye Cliff: one new line each.
+- Vraki Atlas has a 3D model of both. Their sizes, and how many indents there are, are the AI's estimates there, so they aren't here.

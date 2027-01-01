@@ -42,6 +42,10 @@ Status: **open** until answered. An open question means the abridged text leaves
 
 None found. (The ages line up: fundamental school from about 6 for 5 years, specialized school for about 4, apprentices at about 16.)
 
+## The 3D walk's questions (2026-12-31, TL8)
+
+The nine schools are built in Forway's own architecture. Source: the author's answer, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Town Life.md`. The same facts are in the raw notes, with their pointers.
+
 ## Left out on purpose
 
 - The other kingdoms' and cities' education notes that aren't about cost (Freeish priorities, Triangle's cult teaching, Sundeath's fauna lessons, etc.): they are on their own pages.

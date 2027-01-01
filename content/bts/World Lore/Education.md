@@ -21,7 +21,7 @@ Every kingdom and city has fundamental schools, where children learn reading and
 
 # Specialized School
 
-After fundamental school, children may go on to a specialized school. All nine are in Forway City:
+After fundamental school, children may go on to a specialized school. All nine are in Forway City, built in Forway's own architecture:
 
 - **Cooking School (#E1):** cooking, including how to detect poisonous food.
 - **Tailoring School (#E2):** the craft of making and repairing clothing.

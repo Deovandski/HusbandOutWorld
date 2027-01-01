@@ -200,3 +200,7 @@ From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Guards
 ## Town life (2026-12-31, TL)
 
 Deltacross's ferry goes from bank to bank, with three buildings on each side (TL1); White Roundies are as large as in their picture, not the size of a human (TL2); OutBalls and InBalls stand apart and face each other (TL5). Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Town Life.md`. The same facts are in the raw notes, with their pointers.
+
+## The 3D walk's questions (2026-12-31, TL5 and TL7 to TL9)
+
+OutBalls and InBalls are each on a hill of their own (TL5); Forway's main roads are busier (TL7); its schools are built in its own architecture (TL8); the Red Winga Statue looks like its symbol on the world map (TL9). Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Town Life.md`. The same facts are in the raw notes, with their pointers.

@@ -152,3 +152,7 @@ From the author's answers saved in `Legacy/Behind The Scenes/World Lore Q&A/Worl
 ## Town life (2026-12-31, TL)
 
 White Roundies are as large as in their picture, not the size of a human (TL2), under Freeish and Sanbi. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Town Life.md`. The same facts are in the raw notes, with their pointers.
+
+## The 3D walk's questions (2026-12-31, TL9)
+
+The ballista at Goodbye Cliff has indents in the wood that each fit a baby. Source: the author's answer, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Town Life.md`. The same facts are in the raw notes, with their pointers.
