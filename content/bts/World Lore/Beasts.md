@@ -59,6 +59,7 @@ A worm that burrows into the ground and attacks passersby, a relative of the Nar
 
 - **Inspired by:** Eunice aphroditois.
 - **Habitat:** Desert.
+- **Sounds like:** Nothing: they vibrate in the sand to communicate.
 - **Tastes like:** Strong, earthy and nutty.
 - **Food:** Smaller people, mammals, etc.: anything that moves and steps too close.
 - **Intelligence:** Instinctual, bee-like.
@@ -121,6 +122,7 @@ Endless experiments with what's now known as the Walking Heart stone left a few 
 
 - **Inspired by:** Ghouls.
 - **Habitat:** Bahyum Castle.
+- **Sounds like:** A snake-like hiss, but deeper and meaner.
 - **Tastes like:** Bone, and dry, flaky skin.
 - **Food:** Soul Energy from Bahyum Castle.
 - **Intelligence:** Lion.
@@ -140,6 +142,7 @@ The Buhraies created them by altering the souls of Yabuca trees, then confined t
 
 - **Inspired by:** Trees, kind of. They map their surroundings with their vines and with vibrations in the ground and the wind. They are drawn to Fost stones, because they can somewhat sense a direction in them.
 - **Habitat:** Buhraies Plains.
+- **Sounds like:** Nothing other than the sound of wood moving about.
 - **Tastes like:** Wood.
 - **Food:** Sunlight.
 - **Intelligence:** Rather mindless; they act purely on instinct and only use their vines to defend themselves. They are drawn to Fost stones, but shoving a Fost stone into the top of the trunk paralyzes them.
@@ -197,6 +200,7 @@ See World Timeline. A variant of the Wood People that mutated enough, and became
 # Teefyro
 
 - **Habitat:** Hifuna.
+- **Sounds like:** A weird puff of air, like Ohhh or Ahh, with a wide open mouth and throat.
 - **Size in its picture:** About 3.35 m tall, to the spikes on its head.
 - **Interface:** Teeth.
 - **Skills:** Launches its teeth forward.
@@ -255,12 +259,14 @@ A few Shapeshifters assimilated bees and began building hives west of Blood City
 # Crazed Muckman
 
 - **Habitat:** From west of Blood into Freeish; rarely seen much farther east, near Forway.
+- **Sounds like:** Wet, sloppy gurgles.
 - **Size in its picture:** About 3.5 m tall, hunched.
 
 
 # Sucker Lady
 
 - **Habitat:** Towns and roads west of Blood into Freeish, at night.
+- **Sounds like:** A woman with really bad cramps.
 - **Size in its picture:** About 155 cm tall.
 
 
@@ -270,6 +276,7 @@ Much larger Wingas that lived in Wingarest: physically altered Wingas the Buhrai
 
 - **Inspired by:** Macaw.
 - **Habitat:** Rarely seen throughout the four kingdoms; now they often live in Wingarest.
+- **Sounds like:** The same as a Winga, but deeper, due to the differences in their diaphragm and thorax.
 - **Uses:** Forway guards ride them to fly around without needing a nari gel themselves (the Big Winga under them is often another guard transformed with one). They're used for quick transportation of goods, scouting and flyovers.
 - **Tastes like:** Same as Winga.
 - **Food:** Same as Winga, but they also eat bigger fruits, especially greenbread, and meat.
@@ -320,6 +327,7 @@ One of the last ancient-species experiments still in the world, from when one of
 
 - **Inspired by:** The natural look of a bryozoan colony.
 - **Habitat:** Mostly west of Blood City.
+- **Sounds like:** It mimics like a raven.
 - **Tastes like:** Slightly salty jelly.
 - **Food:** Dead matter; opportunistic.
 - **Intelligence:** Rather instinctual, but slowly developing a sense of self. Some of these rocks are smart enough to understand a few words from adventurers.
@@ -353,6 +361,7 @@ Big birds only ever seen flying high in the air, except during winter (most year
 
 - **Inspired by:** Pteranodon.
 - **Habitat:** Seen flying all over the region. They come from Hifuna, but they are never seen landing anywhere.
+- **Sounds like:** One long, hoarse cry from very high up, seldom: dinosaur-like, hoarse and shrill.
 - **Tastes like:** Tough chicken.
 - **Food:** Large berries and fruits.
 - **Intelligence:** Dolphin.

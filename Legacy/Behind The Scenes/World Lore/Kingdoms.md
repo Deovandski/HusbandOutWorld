@@ -241,7 +241,7 @@
 
   * ### **White Roundies Arrival**
 
-    * Every winter, white roundies arrive. People tend to party with them because they behave like a dog but are the size of a human. People also use them to try to exchange food for stuff they find in the deep sea. Sometimes they get lucky and get gold; sometimes they get a half-eaten fish.  
+    * Every winter, white roundies arrive. People tend to party with them because they behave like a dog but are much bigger than a human, the male about 4.6 m and the female about 4.1 m. (See World Lore Q&A › Town Life, TL2.) People also use them to try to exchange food for stuff they find in the deep sea. Sometimes they get lucky and get gold; sometimes they get a half-eaten fish.  
     * The festival is held whenever the White Roundies start to show up, around the first days of Adrian. (See World Lore Q&A › Sinoi the Fisherman, Q11.)  
 * **Burial**  
   * Burying in the fields/woods is common.   
@@ -795,7 +795,7 @@
 
   * ### **White Roundies Arrival**
 
-    * Every winter, white roundies arrive. People tend to party with them as they behave like a dog, but the size of a human. People also use them to try to exchange food for stuff they find in the deep sea. Sometimes they get lucky, and get gold; sometimes they get a half-eaten fish.  
+    * Every winter, white roundies arrive. People tend to party with them as they behave like a dog, but are much bigger than a human, the male about 4.6 m and the female about 4.1 m. (See World Lore Q&A › Town Life, TL2.) People also use them to try to exchange food for stuff they find in the deep sea. Sometimes they get lucky, and get gold; sometimes they get a half-eaten fish.  
 * **Burial**  
   * Soul Send Away ritual.  
   * A collar made of stones gathered from the bottom of the sea is put around the person’s neck.   

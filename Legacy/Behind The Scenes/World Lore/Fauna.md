@@ -448,6 +448,8 @@
   * They recognize People’s faces and places, so they make a great message courier service.  
   * A Winga flies about twice as far in a day as a rider: about 130 km a day (a ride is about 65 km a day), and a letter takes at least a day. (See World Lore Q&A › Lore Consistency, #262.) (See World Lore Q&A › Sinoi the Fisherman, Q15.)  
   * Pink Wingas are also referred to as Tolerideme Wingas by some. They are incredibly hard to find as they camouflage themselves really well.  
+  * They sound like Brazilian parrots, the green ones that are quite intelligent. (See World Lore Q&A › Fauna, Flora and Beasts, L26.)  
+  * By default, they are quiet at night unless somebody startles them, but they can be trained to fly and do stuff at night. It depends on whether they are wild or tamed. (See World Lore Q&A › Fauna, Flora and Beasts, L26.)  
 * **Scientific History**  
   * Macaw  
 * **Habitat**  

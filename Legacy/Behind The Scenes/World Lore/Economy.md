@@ -189,6 +189,23 @@
 
 # 
 
+# \--Opening Hours--
+
+# **Shops, Taverns and Inns**
+
+* Market stalls and shops are open from sunrise to sunset, from Sunnalow to Monnalow (6:00 to 18:00). (See World Lore Q&A › Town Life, TL3.)
+* Bakeries open earlier, at Monnuhigh (4:30). (See World Lore Q&A › Town Life, TL3.)
+* Taverns and restaurants are open from Sunnihigh to the end of Monnihigh (10:30 to midnight). (See World Lore Q&A › Town Life, TL3.)
+* Inns never close. (See World Lore Q&A › Town Life, TL3.)
+* Tolerideme is sharp to exact timehunks, while other places like Sanbi are not as punctual. (See World Lore Q&A › Town Life, TL3.)
+
+# **Forrday**
+
+* On Forrday only taverns, restaurants and inns are open. (See World Lore Q&A › Town Life, TL4.)
+* Tolerideme does not follow that rule. Everything there basically works the same, as they are overworkers. (See World Lore Q&A › Town Life, TL4.)
+
+# 
+
 # \--Travel--
 
 # **Days on the Road**
@@ -200,6 +217,7 @@
 
 * A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike. (See World Lore Q&A › Travel, T1.)
 * The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish. (See World Lore Q&A › Travel, T1.)
+* The roads between the kingdoms and Forway are paved. Everything else is dirt, but sand in the desert and rock in the mountains. (See World Lore Q&A › Travel, T24.)
 * What the Shared Wagon and the Shared Boat cost basically remains the same, and is only updated about every 100 years. (See World Lore Q&A › Prices, P2.)
 
 # **Ways to Travel**

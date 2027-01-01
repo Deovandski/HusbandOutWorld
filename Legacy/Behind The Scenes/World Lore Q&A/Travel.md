@@ -47,6 +47,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | T21 | From Sanbi and Forway down to the boats by land | Approved with the gates (2026-12-26); applied |
 | T22 | Letters fly on at night, and the Wingas' pouch | Ruled (2026-12-26); applied |
 | T23 | The bunk on a Shared Boat, and who is protected | Ruled (2026-12-27); applied |
+| T24 | What the roads are made of | Ruled (2026-12-31); applied |
 | G1 | Game-only travel | Stays in the game |
 | Q1 to Q11 | Questions | Answered 2026-12-22: as suggested |
 | Q12 | Which trips pay Waterfall's elevators | Answered 2026-12-22: as suggested, the stairs slower |
@@ -63,6 +64,7 @@ Every World Lore line added from this file ends with "(See World Lore Q&A › Tr
 | Q23 | The Wingas' rest stops | Answered (2026-12-26); applied |
 | Q24 | Which tribe keeps the Winga rest stop in Cruro | Answered (2026-12-26); applied in T20 |
 | Q25 | Where a Winga wears its pouch | Answered (2026-12-26); applied in T22 |
+| Q26 | Hiding from a letter | Answered (2026-12-31); applied |
 
 ---
 
@@ -229,6 +231,8 @@ The planner goes from anywhere: a spot pressed on the map, or a place with no ro
 ```
 * The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person per passage, and 15 Pearls a wagon per passage on a Private Wagon. The Shared Wagon's own crossing is in its fare. (See World Lore Q&A › Travel, T8.)
 ```
+
+How the ferry goes, from bank to bank, was ruled on 2026-12-31: World Lore Q&A › Town Life, TL1.
 
 ---
 
@@ -590,9 +594,28 @@ In `content/travel.json` the Shared Wagon has `"water_bunk"` and `"fewer_bandits
 
 ---
 
+## T24. What the roads are made of
+
+**Asked** (2026-12-31, on Vraki Atlas's GitHub, [issue 141](https://github.com/Deovandski/vraki-atlas/issues/141), question 7): "What are the main roads between the towns made of?" (a: "Dirt everywhere, but sand in the desert and rock in the mountains."; b: "Dirt everywhere."; c: "Some main roads are paved. Say which.")
+
+**Deovandski's answer** (2026-12-31, word for word)
+> 7) roads between kingdoms and forway are paved. Everything else is as (a) describes.
+
+**What it means:**
+- *(Worked out by Claude:)* the roads between the kingdoms and Forway are the kingdom routes of T1. So Gandew's road is paved as far as Flatland and sand after it, and the road from Forway past Bahyum to Tolerideme isn't paved.
+- What they are paved with isn't said. Vraki Atlas has cobblestone, as a guess.
+- The dirt roads in volumes 1 and 3 are the ones around Sanbi's villages, so they stay as they are.
+
+**Applied** (*Economy.md › Travel › Fares by the Circle*)
+```
+* The roads between the kingdoms and Forway are paved. Everything else is dirt, but sand in the desert and rock in the mountains. (See World Lore Q&A › Travel, T24.)
+```
+
+---
+
 ## G1. Game-only travel
 
-These stay in *Sinoi the Fisherman*, not in the World Lore: the road's energy (half a bar a circle), the odds of encounters and how each way and an Egua change them, the Merchant's Wagon and the merchant hearts, Danger sense, grilling a fish, the roads Sinoi himself never takes (#777) and Fork Point left off his map (#1019). So does how Sinoi befriends the Half-Cruro guild (Deovandski, 2026-12-26: "Whose hearts count: Its own five hearts" and "How he earns them: Two good turns a week, and the road"; T11). The Merchant's Wagon stays free through Waterfall, the merchant paying the elevator (Deovandski, 2026-12-22, the project chat, asked "Merchant's free ride: it stays free through Waterfall, with the merchant paying the elevator. Keep that?": "yes."). The planner shows the danger of the land on the way from the map's Danger types instead (bandits, nature and the Hash band).
+These stay in *Sinoi the Fisherman*, not in the World Lore: the road's energy (half a bar a circle), the odds of encounters and how each way and an Egua change them, the Merchant's Wagon and the merchant hearts, Danger sense, grilling a fish, the roads Sinoi himself never takes (#777) (since 2026-12-31 he "can travel past the road Forway <-> Tolerideme if Bahyum castle is not moody", #1174) and Fork Point left off his map (#1019). So does how Sinoi gets to Cruro: only by a Private Boat or the Half-Cruro guild's boat, and no longer with a merchant or on his own Egua (Deovandski, 2026-12-31, #1175: "Merchants don't really go there often enough for this to make sense and neither it makes sense for Sinoi to go there with his Egua."). For everybody else, T10 stays as it is. So does how Sinoi befriends the Half-Cruro guild (Deovandski, 2026-12-26: "Whose hearts count: Its own five hearts" and "How he earns them: Two good turns a week, and the road"; T11). The Merchant's Wagon stays free through Waterfall, the merchant paying the elevator (Deovandski, 2026-12-22, the project chat, asked "Merchant's free ride: it stays free through Waterfall, with the merchant paying the elevator. Keep that?": "yes."). The planner shows the danger of the land on the way from the map's Danger types instead (bandits, nature and the Hash band).
 
 ---
 
@@ -731,3 +754,21 @@ With no way through Cruro, letters to Tastyleaf went along the east coast, which
 **Q25. The Wingas' pouch.** Does a Winga wear its pouch on its belly or on its back? In T22 he says "there's a pouch on its belly", from the illustration. In the illustration (*Guards/Forway Winga and Big Winga.png*) the pouch is on the back, and what is on the belly side is Forway's round emblem, on the same strap. Vol 3, Chapter IV, has it on the back too: "taking out the envelopes from the Winga's small back pouch". *Suggested: on its back, as published.*
 
 **Answered** (2026-12-26, on a card that asked "Does a Winga wear its letter pouch on its back or belly?"): he chose "On its back", which the card explained as "The lore says back, as the illustration and volume 3 already show. Nothing published changes." Applied in T22.
+
+**Q26. Hiding from a letter.** Can Sinoi hide from his debts where there is no embassy? Letters wait for him at the nearest embassy (Q20). The loan sharks' threat and Forway's guards don't wait: they find him anywhere. *(Asked on the game's GitHub, [issue 1176](https://github.com/Deovandski/Sinoi-the-fisherman/issues/1176), question 5.)* *Suggested: they find him anywhere, as now, or Cruro would be a way out of every loan. The other choice was "They have to wait too".*
+
+**Deovandski's answer** (2026-12-31, word for word)
+> 5) b. Make it official that sinoi has to receive the letter (Forway officials can be paid to deliver the letter and the sender is notified.) This adds a better "hiding away" mechanic.
+
+**What it means:**
+- A threat or a warning that comes by letter waits like any other letter, until the person it is for receives it.
+- *(Worked out by Claude:)* "make it official" is read as a rule for everyone who gets Winga mail, not only for Sinoi. The sender is the one who can pay an official to bring the letter to wherever the person is, and is notified once it is delivered.
+- What the official costs and how long it takes isn't said. Each game has its own number until he rules on it.
+
+**Applied** (*Embassies & Guilds.md › Cross-Kingdom Courier Services*)
+```
+* The person a letter is for has to receive it. Until then it waits at the embassy. (See World Lore Q&A › Travel, Q26.)
+* Forway officials can be paid to deliver a letter, and the sender is notified. (See World Lore Q&A › Travel, Q26.)
+```
+
+It is `"received"` and `"delivered"` under `"keeps"` in the mail rule, in Vraki Atlas's `world/travel.json`.
