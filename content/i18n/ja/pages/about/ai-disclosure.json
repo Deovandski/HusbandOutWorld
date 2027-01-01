@@ -407,6 +407,10 @@
   "en": "The Time Keeper in the corner of every page (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)",
   "t": "どのページの隅にもある時計（<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>）"
  },
+ "c0cf54ea7d05": {
+  "en": "<strong>Coded by the AI, on the illustrators' own art.</strong> A script (<a href=\"tools/badge_art.py\">tools/badge_art.py</a>) cut their badges into blank pieces: it filled in the wood where names were written with the same wood from their other badges, put the back's logo on the official's black wood (no picture shows that side, and Deovandski made it official), and carried the lit red on to the end of the thermometer. The interface words are the AI's.",
+  "t": "<strong>コードはAI、絵はイラストレーター自身のものです。</strong>スクリプト（<a href=\"tools/badge_art.py\">tools/badge_art.py</a>）が二人の身分証を無地の部品に切り分けました。名前が書かれていた部分は、ほかの身分証の同じ木目で埋め、裏面のロゴは役人用の黒い木に載せ（その面を描いた絵はありませんが、Deovandskiが公式と認めました）、点灯した赤を温度計の端まで伸ばしました。画面の言葉はAIのものです。"
+ },
  "c39f6c800ffc": {
   "en": "content/summaries.json",
   "t": "content/summaries.json"

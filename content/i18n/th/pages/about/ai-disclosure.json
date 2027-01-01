@@ -407,6 +407,10 @@
   "en": "The Time Keeper in the corner of every page (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)",
   "t": "เครื่องบอกเวลาที่มุมของทุกหน้า (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)"
  },
+ "c0cf54ea7d05": {
+  "en": "<strong>Coded by the AI, on the illustrators' own art.</strong> A script (<a href=\"tools/badge_art.py\">tools/badge_art.py</a>) cut their badges into blank pieces: it filled in the wood where names were written with the same wood from their other badges, put the back's logo on the official's black wood (no picture shows that side, and Deovandski made it official), and carried the lit red on to the end of the thermometer. The interface words are the AI's.",
+  "t": "<strong>AI เขียนโปรแกรม บนงานศิลป์ของนักวาดเอง</strong> สคริปต์ (<a href=\"tools/badge_art.py\">tools/badge_art.py</a>) ตัดบัตรของพวกเขาออกเป็นชิ้นเปล่า: เติมเนื้อไม้ตรงที่เคยมีชื่อเขียนอยู่ด้วยไม้แบบเดียวกันจากบัตรใบอื่นของพวกเขา วางโลโก้ด้านหลังลงบนไม้ดำของเจ้าหน้าที่ (ไม่มีภาพไหนแสดงด้านนั้น และ Deovandski รับรองให้เป็นทางการแล้ว) และต่อสีแดงที่ติดสว่างไปจนสุดเทอร์โมมิเตอร์ คำบนหน้าจอเป็นของ AI"
+ },
  "c39f6c800ffc": {
   "en": "content/summaries.json",
   "t": "content/summaries.json"
