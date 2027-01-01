@@ -665,7 +665,7 @@
  },
  "6754d11312ad": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed here first, then ported. Travel that only the game has stays in the game.",
-  "t": "Sinoi the Fisherman और Vraki West March अभियान सफ़र की संख्याएँ /data/travel.json से लेते हैं, इसलिए कोई भी अंतर पहले यहाँ ठीक होता है, फिर वहाँ पहुँचाया जाता है। सफ़र की जो बातें सिर्फ़ खेल में हैं, वे खेल में ही रहती हैं।"
+  "t": "Sinoi the Fisherman और व्राकी वेस्ट मार्च कैंपेन सफ़र की संख्याएँ /data/travel.json से लेते हैं, इसलिए कोई भी अंतर पहले यहाँ ठीक होता है, फिर वहाँ पहुँचाया जाता है। सफ़र की जो बातें सिर्फ़ खेल में हैं, वे खेल में ही रहती हैं।"
  },
  "67ae547e6d4a": {
   "en": "Markdown copies and llms.txt",
@@ -905,7 +905,7 @@
  },
  "8a6a9014b81d": {
   "en": "Astro draws the pages of Vraki Atlas, The Lenders of Vraki and the Vraki West March campaign too. The author asked for it, so that the websites can share the same parts. The Python stayed because it already reads his documents and spreadsheets; we worked that last reason out ourselves.",
-  "t": "Astro, Vraki Atlas, The Lenders of Vraki और Vraki West March अभियान के पेज भी बनाता है। लेखक ने ही यह माँगा था, ताकि वेबसाइटें एक जैसे हिस्से साझा कर सकें। Python इसलिए रहा कि वह लेखक के दस्तावेज़ और स्प्रेडशीट पहले से पढ़ता है; यह आख़िरी वजह हमने ख़ुद निकाली है।"
+  "t": "Astro, Vraki Atlas, The Lenders of Vraki और व्राकी वेस्ट मार्च कैंपेन के पेज भी बनाता है। लेखक ने ही यह माँगा था, ताकि वेबसाइटें एक जैसे हिस्से साझा कर सकें। Python इसलिए रहा कि वह लेखक के दस्तावेज़ और स्प्रेडशीट पहले से पढ़ता है; यह आख़िरी वजह हमने ख़ुद निकाली है।"
  },
  "8a76e7e6970d": {
   "en": "Any game, in any engine",
@@ -1153,7 +1153,7 @@
  },
  "b00f43f007b3": {
   "en": "Sinoi the Fisherman and the Vraki West March campaign take their travel numbers from /data/travel.json, so a mismatch is fixed in the lore and in Vraki Atlas first, then ported. Travel that only the game has stays in the game.",
-  "t": "Sinoi the Fisherman और Vraki West March अभियान सफ़र की संख्याएँ /data/travel.json से लेते हैं, इसलिए कोई भी अंतर पहले संसार में और Vraki Atlas में ठीक होता है, फिर वहाँ पहुँचाया जाता है। सफ़र की जो बातें सिर्फ़ खेल में हैं, वे खेल में ही रहती हैं।"
+  "t": "Sinoi the Fisherman और व्राकी वेस्ट मार्च कैंपेन सफ़र की संख्याएँ /data/travel.json से लेते हैं, इसलिए कोई भी अंतर पहले संसार में और Vraki Atlas में ठीक होता है, फिर वहाँ पहुँचाया जाता है। सफ़र की जो बातें सिर्फ़ खेल में हैं, वे खेल में ही रहती हैं।"
  },
  "b310a2f90fbb": {
   "en": "A section of its own above the calendar shows which Vraki day is which Gregorian day, and turns one into the other both ways. It counts as the Bahyum-meter does: both years start on January 1, 2019 is 1093 A.G., and February 29 counts as February 28.",

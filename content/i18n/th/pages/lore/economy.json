@@ -103,6 +103,10 @@
   "en": "A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights.",
   "t": "การเดินทางนับเป็นวงบนถนน แต่ละวงคือระยะทางหนึ่งวันและหนึ่งคืนบนถนน จากฟอร์เวย์ถึงซันบี 6 วง คือ 6 วัน 6 คืน"
  },
+ "2434c6f35881": {
+  "en": "On Forrday only taverns, restaurants and inns are open.",
+  "t": "ในวันฟอร์เดย์ มีแค่โรงเหล้า ร้านอาหาร และโรงเตี๊ยมที่เปิด"
+ },
  "26287b561096": {
   "en": "Economy &amp; Units",
   "t": "เศรษฐกิจ &amp; หน่วย"
@@ -231,6 +235,10 @@
   "en": "Tier I",
   "t": "ระดับ I"
  },
+ "5092e4ca50cf": {
+  "en": "Bakeries open earlier, at Monnuhigh (4:30).",
+  "t": "ร้านเบเกอรี่เปิดเร็วกว่านั้น ตอนมอนนุไฮ (4:30)"
+ },
  "52086129a3b5": {
   "en": "Sapphire",
   "t": "แซฟไฟร์"
@@ -246,6 +254,10 @@
  "54c760186178": {
   "en": "17 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "อีก 17 รายการในหน้านี้มีเฉพาะใน <button class=\"linklike\" data-go-bts>เบื้องหลัง</button>"
+ },
+ "56f1ca44d3c6": {
+  "en": "Tolerideme does not follow that rule. Everything there basically works the same, as they are overworkers.",
+  "t": "โทเลอริดีมไม่ทำตามกฎนั้น ทุกอย่างที่นั่นโดยพื้นฐานแล้วดำเนินไปเหมือนเดิม เพราะพวกเขาบ้างาน"
  },
  "57932c521d17": {
   "en": "Walking is free, but slower, and more trouble finds you on the way.",
@@ -315,6 +327,14 @@
   "en": "The Half-Cruro guild's boat has a bunk and the crew's protection. It ties up at Old Wharf in Sanbi and at the Half-Cruro Guest Hut in Cruro.",
   "t": "เรือของกิลด์ฮาล์ฟครูโรมีที่นอนและมีลูกเรือคอยคุ้มกัน เรือจอดที่ท่าเรือเก่าในซันบี และที่กระท่อมรับแขกฮาล์ฟครูโรในครูโร"
  },
+ "7691f0359216": {
+  "en": "Opening Hours",
+  "t": "เวลาเปิดทำการ"
+ },
+ "77a8c7d72a89": {
+  "en": "Market stalls and shops are open from sunrise to sunset, from Sunnalow to Monnalow (6:00 to 18:00).",
+  "t": "แผงในตลาดและร้านค้าเปิดตั้งแต่พระอาทิตย์ขึ้นถึงพระอาทิตย์ตก ตั้งแต่ซันนาโลว์ถึงมอนนาโลว์ (6:00 ถึง 18:00)"
+ },
  "77d1f61d0852": {
   "en": "Comparative Advantage",
   "t": "ความได้เปรียบเชิงเปรียบเทียบ"
@@ -383,6 +403,10 @@
   "en": "<strong>Worth:</strong> 50 Pearls.",
   "t": "<strong>มูลค่า:</strong> 50 เพิร์ล"
  },
+ "8e1b6a973abd": {
+  "en": "The roads between the kingdoms and Forway are paved. Everything else is dirt, but sand in the desert and rock in the mountains.",
+  "t": "ถนนระหว่างอาณาจักรต่างๆ กับฟอร์เวย์เป็นถนนลาดผิว ที่เหลือทั้งหมดเป็นถนนดิน แต่ในทะเลทรายเป็นทรายและบนภูเขาเป็นหิน"
+ },
  "8eba5b65834d": {
   "en": "Shared travel from Forway to Tastyleaf avoids Hifuna. The only people going there are adventurers, people getting banned and Forway guards.",
   "t": "การเดินทางแบบรวมจากฟอร์เวย์ไปเทสตีลีฟเลี่ยงฮิฟูนา คนที่ไปที่นั่นมีแต่นักผจญภัย คนที่ถูกเนรเทศ และทหารยามฟอร์เวย์"
@@ -394,6 +418,10 @@
  "969e1d31bffe": {
   "en": "<strong>Worth:</strong> the lowest ball; the others are counted in Pearls.",
   "t": "<strong>มูลค่า:</strong> บอลที่ต่ำที่สุด บอลอื่นนับเป็นเพิร์ล"
+ },
+ "96b6bac8de53": {
+  "en": "Shops, Taverns and Inns",
+  "t": "ร้านค้า โรงเหล้า และโรงเตี๊ยม"
  },
  "97ded7a9545b": {
   "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
@@ -418,6 +446,10 @@
  "a374c573739d": {
   "en": "Forway pays more for spent Nari Stones, 35 Pearls each, because it makes heavy use of them: they are melted into the nari-glass of its palace and of the embassies, and used for arts, decor and more. A used Nari Stone is a versatile component.",
   "t": "ฟอร์เวย์จ่ายให้หินนาริที่ใช้แล้วสูงกว่า ก้อนละ 35 เพิร์ล เพราะใช้มันมาก: เอาไปหลอมเป็นแก้วนาริของวังและของสถานทูตต่างๆ และใช้ในงานศิลปะ ของตกแต่ง และอื่นๆ หินนาริที่ใช้แล้วเป็นส่วนประกอบที่ใช้ได้หลากหลาย"
+ },
+ "a552f9b0cd62": {
+  "en": "Inns never close.",
+  "t": "โรงเตี๊ยมไม่เคยปิด"
  },
  "a97fc84fe87e": {
   "en": "Domar Carbey, Wood People and Wingas",
@@ -455,9 +487,17 @@
   "en": "<strong>What it buys:</strong> a fully grown tamed egua; an adult tamed Big Winga; properties; slavery contracts; guilds; sapphire-level lodging (The Black Bathtub in Forway, The Corkscrew &amp; Shovel in Tolerideme, Half Face Hotel in Freeish, The Biggest Catch in Sanbi and The Mountain Greeting in Gandew); specialized education; Tier IX+ Soul Energy.",
   "t": "<strong>ซื้ออะไรได้:</strong> เอกัวเชื่องที่โตเต็มที่; บิ๊กวิงกาเชื่องที่โตเต็มวัย; ทรัพย์สิน; สัญญาทาส; กิลด์; ที่พักระดับแซฟไฟร์ (อ่างอาบน้ำสีดำ ในฟอร์เวย์ เดอะคอร์กสกรู &amp; โชเวล ในโทเลอริดีม โรงแรมครึ่งหน้า ในฟรีอิช ปลาตัวใหญ่ที่สุด ในซันบี และ คำทักทายแห่งขุนเขา ในแกนดิว); การศึกษาเฉพาะทาง; พลังวิญญาณระดับ IX ขึ้นไป"
  },
+ "b42a4869fab8": {
+  "en": "Taverns and restaurants are open from Sunnihigh to the end of Monnihigh (10:30 to midnight).",
+  "t": "โรงเหล้าและร้านอาหารเปิดตั้งแต่ซันนิไฮจนจบมอนนิไฮ (10:30 ถึงเที่ยงคืน)"
+ },
  "b4709718f789": {
   "en": "A group of travellers can also rent a boat or a wagon for themselves, and then the group pays, not each traveller.",
   "t": "นักเดินทางทั้งกลุ่มจะเช่าเรือหรือเกวียนไว้ใช้กันเองก็ได้ ซึ่งกลุ่มเป็นคนจ่าย ไม่ใช่นักเดินทางแต่ละคน"
+ },
+ "b57501927fee": {
+  "en": "Tolerideme is sharp to exact timehunks, while other places like Sanbi are not as punctual.",
+  "t": "โทเลอริดีมตรงเวลาเป๊ะทุก timehunk ส่วนที่อื่นอย่างซันบีไม่ตรงเวลาขนาดนั้น"
  },
  "b575857d9629": {
   "en": "A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike.",

@@ -493,7 +493,7 @@
  },
  "1691bfff91df": {
   "en": "The ocean and the shore. It runs off Fostwater: Sanbi Bay and the Aldemeri Reach most of all, and along the coast and bays (Midwater, Ganyrami Bay, Deltamouth) and the open sea (Newland Crossing, Eastreach, Stormwater).",
-  "t": "바다와 해안. 포스트워터에서 뻗어 나간다. 무엇보다 산비 만과 알데메리 물길, 그리고 해안과 만들(가운데 물, 가니라미 베이, 삼각주 어귀)과 먼바다(뉴랜드 나루, 동쪽 물길, 폭풍 물)를 따라."
+  "t": "바다와 해안. 포스트워터에서 뻗어 나간다. 무엇보다 산비 만과 알데메리 물길, 그리고 해안과 만들(가운데 물, 가니라미 만, 삼각주 어귀)과 먼바다(뉴랜드 나루, 동쪽 물길, 폭풍 물)를 따라."
  },
  "16eacd4aa446": {
   "en": "The stinging barb on the tail.",
@@ -1197,7 +1197,7 @@
  },
  "3e1571bcb28c": {
   "en": "Ganyrami Bay. Shore and shallows: rocks.",
-  "t": "가니라미 베이. 물가와 얕은 물: 바위."
+  "t": "가니라미 만. 물가와 얕은 물: 바위."
  },
  "3e49d79b0624": {
   "en": "<strong>Inspired by:</strong> Babirusa.",
@@ -2821,7 +2821,7 @@
  },
  "9589326262be": {
   "en": "<strong>Coast and bays</strong> (Sanbi Bay, Midwater, Ganyrami Bay and Deltamouth)\n<ul>\n<li>Plankton and seagrass → Sabala, Tainhamu, Kasabodi, Galokamp and Dugoshi → Magatum, Serrame, Ormorea, Sanbi and Medgarupa.</li>\n<li>Ptaina hunts near the deltas. Dock Sanbi lives off the docks' waste.</li>\n<li>In winter, White Roundies come up to the shores, from Freeish to as far as Sanbi, to eat tons of fish.</li>\n</ul>\n",
-  "t": "<strong>해안과 만</strong>(산비 만, 가운데 물, 가니라미 베이, 삼각주 어귀)\n<ul>\n<li>플랑크톤과 해초 → 사발라, 타이냐무, 카사보디, 갈로캄프, 두고시 → 마가툼, 세라메, 오르모레아, 산비, 메드가루파.</li>\n<li>프타이나는 삼각주 근처에서 사냥한다. 부두 산비는 부두의 쓰레기로 산다.</li>\n<li>겨울이면 화이트 라운디스가 프리이시에서 산비까지 해안으로 올라와 물고기를 엄청나게 먹어 치운다.</li>\n</ul>"
+  "t": "<strong>해안과 만</strong>(산비 만, 가운데 물, 가니라미 만, 삼각주 어귀)\n<ul>\n<li>플랑크톤과 해초 → 사발라, 타이냐무, 카사보디, 갈로캄프, 두고시 → 마가툼, 세라메, 오르모레아, 산비, 메드가루파.</li>\n<li>프타이나는 삼각주 근처에서 사냥한다. 부두 산비는 부두의 쓰레기로 산다.</li>\n<li>겨울이면 화이트 라운디스가 프리이시에서 산비까지 해안으로 올라와 물고기를 엄청나게 먹어 치운다.</li>\n</ul>"
  },
  "95c619898458": {
   "en": "Mud Meld: sinks into mud and vanishes from sight and from sense (a cloak in mud).",
@@ -3174,6 +3174,10 @@
  "a56197ad4cc2": {
   "en": "An adult Lyngame is 2 to 6 m long (shell). Caught day and night (the young; the big ones are left alone).",
   "t": "다 자란 린가메는 (등딱지) 2~6m다. 낮이고 밤이고 잡힌다(어린 것들; 큰 것들은 건드리지 않는다)."
+ },
+ "a575693bf830": {
+  "en": "<strong>Sounds like:</strong> Brazilian parrots, the green ones that are quite intelligent. They're quiet at night by default, unless somebody startles them, but they can be trained to fly and do stuff at night; it depends on whether they're wild or tamed.",
+  "t": "<strong>소리:</strong> 브라질 앵무새, 꽤 똑똑한 그 초록색 녀석들. 밤에는 누가 놀라게 하지 않는 한 기본적으로 조용하지만, 밤에 날거나 이런저런 일을 하도록 훈련할 수도 있다. 야생이냐 길들인 것이냐에 달렸다."
  },
  "a59e8573eaba": {
   "en": "Clear, for lantern panes and fans.",
@@ -4429,7 +4433,7 @@
  },
  "e98d3a3006e1": {
   "en": "Ganyrami Bay and Midwater. Shallows: seagrass meadows.",
-  "t": "가니라미 베이와 가운데 물. 얕은 물: 해초 초원."
+  "t": "가니라미 만과 가운데 물. 얕은 물: 해초 초원."
  },
  "e98e294b8c11": {
   "en": "<strong>Tastes like:</strong> Bitter, and smells like urine. The meat is given to wild animals or used as fertilizer, though some Pearl adventurers still eat it, because it's free meat.",

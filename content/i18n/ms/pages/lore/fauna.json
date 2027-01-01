@@ -493,7 +493,7 @@
  },
  "1691bfff91df": {
   "en": "The ocean and the shore. It runs off Fostwater: Sanbi Bay and the Aldemeri Reach most of all, and along the coast and bays (Midwater, Ganyrami Bay, Deltamouth) and the open sea (Newland Crossing, Eastreach, Stormwater).",
-  "t": "Lautan dan pantai. Ia bermula dari Fostwater: terutamanya Teluk Sanbi dan Lengan Aldemeri, serta sepanjang pantai dan teluk (Perairan Tengah, Ganyrami Bay, Kuala Delta) dan laut lepas (Lintasan Newland, Lengan Timur, Perairan Ribut)."
+  "t": "Lautan dan pantai. Ia bermula dari Fostwater: terutamanya Teluk Sanbi dan Lengan Aldemeri, serta sepanjang pantai dan teluk (Perairan Tengah, Teluk Ganyrami, Kuala Delta) dan laut lepas (Lintasan Newland, Lengan Timur, Perairan Ribut)."
  },
  "16eacd4aa446": {
   "en": "The stinging barb on the tail.",
@@ -1197,7 +1197,7 @@
  },
  "3e1571bcb28c": {
   "en": "Ganyrami Bay. Shore and shallows: rocks.",
-  "t": "Ganyrami Bay. Tepi dan perairan cetek: batu."
+  "t": "Teluk Ganyrami. Tepi dan perairan cetek: batu."
  },
  "3e49d79b0624": {
   "en": "<strong>Inspired by:</strong> Babirusa.",
@@ -2821,7 +2821,7 @@
  },
  "9589326262be": {
   "en": "<strong>Coast and bays</strong> (Sanbi Bay, Midwater, Ganyrami Bay and Deltamouth)\n<ul>\n<li>Plankton and seagrass → Sabala, Tainhamu, Kasabodi, Galokamp and Dugoshi → Magatum, Serrame, Ormorea, Sanbi and Medgarupa.</li>\n<li>Ptaina hunts near the deltas. Dock Sanbi lives off the docks' waste.</li>\n<li>In winter, White Roundies come up to the shores, from Freeish to as far as Sanbi, to eat tons of fish.</li>\n</ul>\n",
-  "t": "<strong>Pantai dan teluk</strong> (Teluk Sanbi, Perairan Tengah, Ganyrami Bay dan Kuala Delta)\n<ul>\n<li>Plankton dan rumput laut → Sabala, Tainhamu, Kasabodi, Galokamp dan Dugoshi → Magatum, Serrame, Ormorea, Sanbi dan Medgarupa.</li>\n<li>Ptaina memburu dekat delta. Dock Sanbi hidup daripada sisa jeti.</li>\n<li>Pada musim sejuk, White Roundies naik ke pantai, dari Freeish hingga sejauh Sanbi, untuk makan bertan-tan ikan.</li>\n</ul>"
+  "t": "<strong>Pantai dan teluk</strong> (Teluk Sanbi, Perairan Tengah, Teluk Ganyrami dan Kuala Delta)\n<ul>\n<li>Plankton dan rumput laut → Sabala, Tainhamu, Kasabodi, Galokamp dan Dugoshi → Magatum, Serrame, Ormorea, Sanbi dan Medgarupa.</li>\n<li>Ptaina memburu dekat delta. Dock Sanbi hidup daripada sisa jeti.</li>\n<li>Pada musim sejuk, White Roundies naik ke pantai, dari Freeish hingga sejauh Sanbi, untuk makan bertan-tan ikan.</li>\n</ul>"
  },
  "95c619898458": {
   "en": "Mud Meld: sinks into mud and vanishes from sight and from sense (a cloak in mud).",
@@ -3174,6 +3174,10 @@
  "a56197ad4cc2": {
   "en": "An adult Lyngame is 2 to 6 m long (shell). Caught day and night (the young; the big ones are left alone).",
   "t": "Lyngame dewasa panjangnya 2 hingga 6 m (cangkerang). Ditangkap siang dan malam (yang muda; yang besar dibiarkan)."
+ },
+ "a575693bf830": {
+  "en": "<strong>Sounds like:</strong> Brazilian parrots, the green ones that are quite intelligent. They're quiet at night by default, unless somebody startles them, but they can be trained to fly and do stuff at night; it depends on whether they're wild or tamed.",
+  "t": "<strong>Bunyi:</strong> Burung nuri Brazil, yang hijau dan agak pintar itu. Pada waktu malam mereka senyap secara lazimnya, melainkan ada orang mengejutkan mereka, tetapi mereka boleh dilatih untuk terbang dan buat macam-macam pada waktu malam; bergantung pada sama ada mereka liar atau jinak."
  },
  "a59e8573eaba": {
   "en": "Clear, for lantern panes and fans.",
@@ -4429,7 +4433,7 @@
  },
  "e98d3a3006e1": {
   "en": "Ganyrami Bay and Midwater. Shallows: seagrass meadows.",
-  "t": "Ganyrami Bay dan Perairan Tengah. Perairan cetek: padang rumput laut."
+  "t": "Teluk Ganyrami dan Perairan Tengah. Perairan cetek: padang rumput laut."
  },
  "e98e294b8c11": {
   "en": "<strong>Tastes like:</strong> Bitter, and smells like urine. The meat is given to wild animals or used as fertilizer, though some Pearl adventurers still eat it, because it's free meat.",
