@@ -50,7 +50,7 @@
 * **Cruro Swamps** (the swamps from Sanbi to Tastyleaf)  
   * Mud, snails and carrion → Bagnazu and Topiela → Piraspa (in swarms) → Piratu. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Crocus eats the fish, and any other animal that passes by. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
-* **Cold mountain lakes** (the Tolerideme Sea, Blood Lakes and Sweetlake) (See World Lore Q&A › Lore Consistency, #275.)  
+* **Cold mountain lakes** (the Tolerideme Sea, Blood Lakes, Woodland Lakes and Sweetlake) (See World Lore Q&A › Lore Consistency, #275.) (See World Lore Q&A › World Map, W12.)  
   * Insects and small Wingas → Trutawa → Zanfuku and Nykuma. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Rusiara sings down Wingas and waterbirds. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Fost Run** (the river from the fall at Waterfall down to Fostwater's harbor) (See World Lore Q&A › Lore Consistency, #275.)  
@@ -1405,7 +1405,7 @@
   * The name comes from German Zander (pike-perch / walleye) and Japanese fukurō (owl). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Inspired by: The owl, the night hunter of European folklore; the walleye Deovandski fishes on the ice at Lake of the Woods. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Habitat**  
-  * Blood Lakes and Sweetlake. Open water, near the bottom by day, rising at night. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Blood Lakes, Woodland Lakes and Sweetlake. Open water, near the bottom by day, rising at night. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › World Map, W12.)  
 
 * ## **Economic Value**
 
@@ -1806,7 +1806,7 @@
   * The name comes from Portuguese truta (trout) and Japanese washi (eagle). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Inspired by: Eagles in Norse myth (the eagle at the top of Yggdrasil); trout leaping waterfalls. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Habitat**  
-  * Tolerideme Sea, Fost Run, Blood Lakes and Sweetlake. Shallows and open water; leaps at the surface. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › Lore Consistency, #275.)  
+  * Tolerideme Sea, Fost Run, Blood Lakes, Woodland Lakes and Sweetlake. Shallows and open water; leaps at the surface. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › Lore Consistency, #275.) (See World Lore Q&A › World Map, W12.)  
 
 * ## **Economic Value**
 
@@ -2882,7 +2882,7 @@
   * The name comes from Old Norse/Icelandic nykur (water horse) and Japanese uma (horse). (See World Lore Q&A › Sinoi the Fisherman, P13.)  
   * Inspired by: The Nykur of Iceland and the Nøkk of Norway: a gray water horse whose rider sticks to its back and is dragged into the lake. Also the Witcher 3's Nekkers take their name from the Nøkk. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
 * **Habitat**  
-  * Blood Lakes and the Tolerideme Sea. Shore and shallows at night, open water by day. (See World Lore Q&A › Sinoi the Fisherman, P13.)  
+  * Blood Lakes, Woodland Lakes and the Tolerideme Sea. Shore and shallows at night, open water by day. (See World Lore Q&A › Sinoi the Fisherman, P13.) (See World Lore Q&A › World Map, W12.)  
 
 * ## **Economic Value**
 

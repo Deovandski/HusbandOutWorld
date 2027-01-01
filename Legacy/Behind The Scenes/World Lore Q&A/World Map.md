@@ -28,6 +28,8 @@ The map's data is in `content/world-map.json` and `content/water-regions.json`; 
 | W9 | The sea borders | Approved as drawn |
 | W10 | Hifuna Lakes | Applied |
 | W11 | Flatland Lakes | Applied |
+| W12 | Woodland Lakes, and how high the lakes lie | Applied |
+| W13 | How deep Lukewarm Lake is, and its bottom | Applied |
 | M1 | The page's name and where it is linked | Applied |
 | M2 | The economic regions layer | Kept, off by default |
 | M3 | The "pop 22,000" label | Left out |
@@ -252,6 +254,35 @@ The Midridge Ponds had three ponds: two where the desert meets the trees toward 
 **Applied**
 - `content/water-regions.json`: F13 Flatland Lakes, the Midridge Ponds' pond in Flatland's oasis, in Hash band 4 like the Midridge Ponds it came from. F10 Midridge Ponds keeps its two ponds toward Sundeath.
 - `Land.md` › Water Regions: "Flatland Lakes: The ponds in Flatland's oasis." Midridge Ponds no longer names Flatland's oasis, and the Hash bands list Flatland Lakes in band 4.
+
+---
+
+## W12. Woodland Lakes, and how high the lakes lie
+
+Vraki Atlas got a map of how high the ground is and how deep the water, at his request (2027-01-01). Blood Lakes had two heights: 1,100 meters on the new map, and 3 to 3.5 km in an older line that an AI had written in `content/water-regions.json`.
+
+**Asked** (2027-01-01, GitHub issue vraki-atlas #157): How high are Blood Lakes and Sweetlake? Option a was 1,100 and 700 meters, because the painted mountains around Blood are 3 to 3.5 km high, so its lakes lie well below their tops. Option b was Blood Lakes at 3 km or more.
+
+**Deovandski's answer** (2027-01-01, word for word, with a picture of the lakes in the far south-west of the map)
+> A.
+> Also these lakes on the attached picture will shift into Woodland lakes instead, and have a lower elevation around 300-500 meters. Otherwise blood lakes makes sense to be 1100 and 700m
+
+**Applied**
+- Vraki Atlas: the lakes in his picture are a zone and a water region of their own, F14 Woodland Lakes, at 400 meters, the middle of what he said. They keep the Hash band (5) and the fish they had as part of Blood Lakes. It reaches `content/` here with the daily copy.
+- `Land.md` › Water Regions: Woodland Lakes is new, Blood Lakes no longer names the lakes to its south-west, and Blood Lakes and Sweetlake say how high they lie. The Hash bands list Woodland Lakes in band 5.
+- `Fauna.md`: the Nykuma, the Trutawa, the Zanfuku and the chain of the cold mountain lakes name Woodland Lakes beside Blood Lakes, because those fish lived there before the lakes had a name of their own.
+
+---
+
+## W13. How deep Lukewarm Lake is, and its bottom
+
+**Asked** (2027-01-01, GitHub issue vraki-atlas #157): How deep is Lukewarm Lake? It is drawn as deep as Lake Baikal, the deepest lake on Earth: 1,600 meters. The AI's pick: yes.
+
+**Deovandski's answer** (2027-01-01, word for word)
+> a! Love it! Add to the official lore that nobody has ever visited the bottom of it and whoever it works, it was something that is related to Bahyum and its construction.
+
+**Applied**
+- `Land.md` › Lukewarm: how deep it is, that nobody has ever visited the bottom, and that it is related to Bahyum and its construction. "Whoever it works" was read as "however it works".
 
 ---
 
