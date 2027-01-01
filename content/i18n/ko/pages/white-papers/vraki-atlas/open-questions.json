@@ -7,6 +7,10 @@
   "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
   "t": "톨레리데메 성의 홀 위층들에는 무엇이 있을까요? 거기 그려진 것은 제안입니다"
  },
+ "0f62a004b0da": {
+  "en": "Which other bathhouses does Flatland have, and where do they stand?",
+  "t": "플랫랜드에는 또 어떤 목욕탕이 있고, 어디에 있을까요?"
+ },
  "0fbd029ce787": {
   "en": "What is behind the shut doors in the towers of Sanbi Castle? Six floors have two of them, and the floor with Harry's room has one",
   "t": "산비 성 탑의 닫힌 문 뒤에는 무엇이 있을까요? 여섯 개 층에는 두 개씩, 해리의 방이 있는 층에는 하나가 있습니다"
@@ -19,9 +23,17 @@
   "en": "How high above the foot of the mountain are Gandew's three terraces? The Atlas has 4,000, 4,200 and 5,800 metres",
   "t": "간듀의 세 단은 산기슭에서 얼마나 높을까요? Atlas에서는 4,000, 4,200, 5,800미터입니다"
  },
+ "1eea1fa261c4": {
+  "en": "Do hills and river beds smaller than 15 km stay each game's own?",
+  "t": "15km보다 작은 언덕과 강바닥은 계속 각 게임의 몫일까요?"
+ },
  "1fc95dcf88cf": {
   "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
   "t": "알데메리, 바흄, 크루로, 엔들리스보일, 푸레어, 히푸나는 미터로 얼마나 클까요? 축척은 추정값입니다"
+ },
+ "229792b25a94": {
+  "en": "Sinoi the Fisherman #1181",
+  "t": "Sinoi the Fisherman #1181"
  },
  "2b4dc967b1bb": {
   "en": "How wide is the basin of Sanbi's fountain, and does the fish look away from the castle?",
@@ -34,6 +46,10 @@
  "32afccd2eea0": {
   "en": "Each question is also in an issue on GitHub, with its options and what each of them leads to. A comment there is enough. The reasons that are still missing in the ideas log are asked in <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>.",
   "t": "질문마다 GitHub에 이슈도 있고, 거기에는 선택지와 저마다 어떤 결과로 이어지는지가 적혀 있습니다. 그곳에 댓글 하나면 충분합니다. 아이디어 기록에 아직 빠져 있는 이유는 <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>에서 묻습니다."
+ },
+ "33fb861244ba": {
+  "en": "How high are Blood Lakes and Sweetlake? They are drawn at 1,100 and 700 metres",
+  "t": "피의 호수들과 스위트레이크는 얼마나 높을까요? 지금은 1,100미터와 700미터로 그려져 있습니다"
  },
  "3508440466dc": {
   "en": "How empty do the streets get at night?",
@@ -79,6 +95,10 @@
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
   "t": "아직 아무도 답하지 않은 것들입니다. 결정은 Deovandski가 합니다. 답은 해당 장과 <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">아이디어 기록</a>으로 들어가고, 그 줄은 이 목록에서 빠집니다."
  },
+ "5fdcf470af93": {
+  "en": "Is Lukewarm Lake as deep as Lake Baikal?",
+  "t": "미지근한 호수는 바이칼호만큼 깊을까요?"
+ },
  "646a1ab7ef54": {
   "en": "What does an ordinary home look like inside, and how do houses look outside Sanbi and Tolerideme?",
   "t": "평범한 집의 안은 어떻게 생겼고, 산비와 톨레리데메 밖의 집은 겉이 어떻게 생겼을까요?"
@@ -91,17 +111,33 @@
   "en": "Which way round does the staircase of Sanbi Castle go up? It is drawn from the northeast corner to the northwest one",
   "t": "산비 성의 계단은 어느 쪽으로 돌아 올라갈까요? 그림에서는 북동쪽 모서리에서 북서쪽 모서리로 올라갑니다"
  },
+ "70c76e711060": {
+  "en": "How large is a Benti, which part of it is black and which blue, what does it eat, where does it live, and how often does one hear it?",
+  "t": "벤티는 얼마나 크고, 어느 부분이 검고 어느 부분이 파랗고, 무엇을 먹고, 어디에 살고, 얼마나 자주 들릴까요?"
+ },
  "733ed4422b18": {
   "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
   "t": "산비에서 큰길은 너비가 6미터, 작은 길은 3미터일까요?"
+ },
+ "750e68614d22": {
+  "en": "← How high the ground is",
+  "t": "← 땅은 얼마나 높을까"
  },
  "79f7fc7f9286": {
   "en": "How wide are the streets of the other towns, and what are they made of?",
   "t": "다른 마을들의 거리는 얼마나 넓고, 무엇으로 되어 있을까요?"
  },
+ "7a09862ce5a7": {
+  "en": "Which shops belong together in a town of the Sanbi region, is Gandew's market on its middle terrace, and does Forway lean towards single shops?",
+  "t": "산비 지역의 마을에서는 어떤 가게끼리 모일까요, 간듀의 시장은 가운데 단에 있을까요, 포웨이는 따로 떨어진 가게 쪽에 가까울까요?"
+ },
  "7b053ab47ef9": {
   "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
   "t": "포웨이는 그려진 만큼 클까요(한 단위에 39미터), 아니면 주민에게 필요한 만큼일까요(약 22미터)?"
+ },
+ "85ab07178d6f": {
+  "en": "Does the wind read the new map of the heights? The wind over land would change by about 5% on average, and the weather not at all",
+  "t": "바람이 새 높이 지도를 읽을까요? 땅 위의 바람은 평균 약 5% 달라지고, 날씨는 전혀 달라지지 않습니다"
  },
  "88dbbba37e03": {
   "en": "When do the games get the seasons of the towns, and how does a painted town arrive?",
@@ -118,6 +154,10 @@
  "91250f2b3c77": {
   "en": "Should the line of a boat on the map follow the water, as the boats themselves do?",
   "t": "지도에서 배의 선은 배들이 그러듯이 물을 따라가야 할까요?"
+ },
+ "9409de968a08": {
+  "en": "Does a town have a butcher, a baker or another medieval shop when four of its people work in that trade?",
+  "t": "마을 사람 네 명이 그 일을 하면 정육점이나 빵집 같은 중세 가게가 생길까요?"
  },
  "99c8fb9ac743": {
   "en": "HusbandOutWorld #543",

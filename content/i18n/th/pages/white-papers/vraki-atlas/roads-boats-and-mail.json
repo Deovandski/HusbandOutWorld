@@ -27,6 +27,10 @@
   "en": "To count it, take the road circles that a letter would fly on a day. When there is a storm or snow at noon over one of them, the Winga waits, at the last stop before it or at home. The day after, it flies on whatever the weather. So a letter never takes more than twice its days, and there are no storms to add up by hand: the date is enough.",
   "t": "วิธีนับคือดูวงบนถนนที่จดหมายจะบินผ่านในวันหนึ่ง ถ้าตอนเที่ยงวันมีพายุหรือหิมะเหนือวงใดวงหนึ่ง วิงกาจะรอ ที่จุดพักสุดท้ายก่อนถึงวงนั้นหรือที่บ้าน วันถัดมามันจะบินต่อไม่ว่าอากาศจะเป็นอย่างไร จดหมายจึงไม่เคยใช้เวลาเกินสองเท่าของจำนวนวันปกติ และไม่ต้องบวกพายุด้วยมือ: แค่วันที่ก็พอ"
  },
+ "0bc4c1b3e81f": {
+  "en": "Some people skip the ferry and let their Egua walk over the water. Most don't, because it tires the Egua faster and drains its Soul Energy.",
+  "t": "บางคนไม่ใช้เรือข้ามฟากและปล่อยให้เอกัวเดินข้ามน้ำ ส่วนใหญ่ไม่ทำ เพราะมันทำให้เอกัวเหนื่อยเร็วกว่าและสูบพลังวิญญาณของมัน"
+ },
  "0d9f843465bb": {
   "en": "Freeish to Old Fuhrair",
   "t": "ฟรีอิชไปโอลด์ฟูแรร์"
@@ -82,6 +86,10 @@
  "3dfaec982af8": {
   "en": "Sanbi to Forway",
   "t": "ซันบีไปฟอร์เวย์"
+ },
+ "4123f31e2ee6": {
+  "en": "The Atlas holds which buildings belong to which side. How many boats there are, and how long a crossing takes, is up to each game.",
+  "t": "Atlas เก็บว่าอาคารไหนอยู่ฝั่งไหน มีเรือกี่ลำ และข้ามหนึ่งครั้งนานเท่าไร ขึ้นอยู่กับแต่ละเกม"
  },
  "429476830de7": {
   "en": "<strong>Cruro</strong> was left out at first: no Winga flew through it.",
@@ -171,6 +179,10 @@
   "en": "Tried on every day from 1020 to 1050 A.G.:",
   "t": "ลองกับทุกวันตั้งแต่ 1020 ถึง 1050 A.G.:"
  },
+ "819af7974489": {
+  "en": "Hiding from a letter",
+  "t": "ซ่อนตัวจากจดหมาย"
+ },
  "85b978fbae46": {
   "en": "<strong>To Tolerideme and Waterfall</strong> they leave the road from Forway at a small village and fly straight over the lake to Tofame, and from there by Totame or Topame. No letter goes past Bahyum anymore.",
   "t": "<strong>ไปโทเลอริดีมและวอเตอร์ฟอลล์</strong> พวกมันออกจากถนนที่มาจากฟอร์เวย์ตรงหมู่บ้านเล็กๆ แห่งหนึ่ง แล้วบินตรงข้ามทะเลสาบไปโทฟาเม และจากที่นั่นผ่านโททาเมหรือโทปาเม ไม่มีจดหมายผ่านบาฮยุมอีกแล้ว"
@@ -206,6 +218,14 @@
  "8e71ff082a3e": {
   "en": "The data doesn't list roads. It lists three places, and every road that starts or ends there follows. A new road to Cruro will be right without anybody thinking of it.",
   "t": "ข้อมูลไม่ได้ลงรายการถนน มันลงรายการสถานที่สามแห่ง และถนนทุกเส้นที่เริ่มหรือจบที่นั่นก็เป็นไปตามนั้น ถนนสายใหม่ไปครูโรจะถูกต้องเองโดยไม่มีใครต้องนึกถึง"
+ },
+ "8ee686b66057": {
+  "en": "A letter counts once the person it is for has received it (Deovandski, 2026-12-31).",
+  "t": "จดหมายมีผลเมื่อผู้รับได้รับมันแล้ว (Deovandski, 2026-12-31)"
+ },
+ "943df1676aa4": {
+  "en": "A ferry like an amusement park ride",
+  "t": "เรือข้ามฟากที่เหมือนเครื่องเล่นในสวนสนุก"
  },
  "962cdf5da06a": {
   "en": "Without storms",
@@ -291,6 +311,10 @@
   "en": "The list has 422 stretches, and Wingas may use 227 of them. No trip and no letter changed its days when the counting moved over to it.",
   "t": "รายการนี้มี 422 ช่วง และวิงกาใช้ได้ 227 ช่วง ไม่มีการเดินทางหรือจดหมายใดที่จำนวนวันเปลี่ยนไปเมื่อย้ายการนับมาใช้รายการนี้"
  },
+ "d6323e89306c": {
+  "en": "At Deltacross the road meets a delta, and everybody takes the ferry. The World Lore had the price and six crossing buildings, but not which building sails to which. Deovandski chose one long ferry from bank to bank (2026-12-31), and described it: three buildings on each side load and unload, and the boats take turns to cross. \"It kinda acts like an amusement park ride where each 'section' or stop always has a boat either loading or unloading people.\" Most boats run in the early morning, and there are fewer and fewer towards the night.",
+  "t": "ที่เดลตาครอส ถนนมาเจอสามเหลี่ยมปากแม่น้ำ และทุกคนขึ้นเรือข้ามฟาก ตำนานโลกมีราคาและอาคารข้ามฟากหกหลัง แต่ไม่ได้บอกว่าอาคารไหนแล่นไปอาคารไหน Deovandski เลือกเรือข้ามฟากสายยาวสายเดียวจากฝั่งถึงฝั่ง (2026-12-31) และบรรยายไว้ว่า: อาคารสามหลังในแต่ละฝั่งรับส่งคน และเรือผลัดกันข้าม “มันคล้ายๆ เครื่องเล่นในสวนสนุก ที่แต่ละ ‘ส่วน’ หรือจุดจอดจะมีเรือที่กำลังรับหรือส่งคนอยู่เสมอ” เรือส่วนใหญ่แล่นตอนเช้าตรู่ และน้อยลงเรื่อยๆ เมื่อใกล้ค่ำ"
+ },
  "d6e46d9d6b29": {
   "en": "<strong>Old Fuhrair</strong> lies up in the mountains. Wingas \"will fly straight into Old Fuhrair\", and from there to Broken Tip and to Flatland, instead of up the mountain road.",
   "t": "<strong>โอลด์ฟูแรร์</strong>อยู่สูงบนภูเขา วิงกา “จะบินตรงเข้าโอลด์ฟูแรร์” และจากที่นั่นไปโบรเคนทิปและแฟลตแลนด์ แทนที่จะขึ้นไปตามถนนบนเขา"
@@ -319,6 +343,10 @@
   "en": "Where they rest, and ways of their own",
   "t": "พวกมันพักที่ไหน และทางที่เป็นของพวกมันเอง"
  },
+ "ec2285c03eb2": {
+  "en": "A letter waits where there is no embassy, so somebody in debt could sit in Cruro and never open the one that asks for the money. In Sinoi the Fisherman the loan sharks' threats and Forway's guards found the player anywhere all the same. The question to Deovandski was whether they should have to wait like any other letter. The answer was yes, for every game: \"Make it official that sinoi has to receive the letter (Forway officials can be paid to deliver the letter and the sender is notified.) This adds a better 'hiding away' mechanic.\" (2026-12-31).",
+  "t": "จดหมายจะรออยู่ในที่ที่ไม่มีสถานทูต คนที่เป็นหนี้จึงนั่งอยู่ในครูโรและไม่เปิดฉบับที่ทวงเงินเลยก็ได้ ใน Sinoi the Fisherman คำขู่ของเจ้าหนี้นอกระบบและทหารยามของฟอร์เวย์ยังหาผู้เล่นเจอได้ทุกที่ คำถามถึง Deovandski คือพวกเขาต้องรอเหมือนจดหมายอื่นๆ ไหม คำตอบคือใช่ สำหรับทุกเกม: “ทำให้เป็นทางการว่าซิโนอิต้องได้รับจดหมาย (จ่ายเงินให้เจ้าหน้าที่ฟอร์เวย์ไปส่งจดหมายได้ และผู้ส่งจะได้รับแจ้ง) แบบนี้เพิ่มกลไก ‘ซ่อนตัว’ ที่ดีขึ้น” (2026-12-31)"
+ },
  "ecacd3a05082": {
   "en": "At worst",
   "t": "แย่ที่สุด"
@@ -338,6 +366,10 @@
  "ef614a5b1387": {
   "en": "<strong>A rule about a place stays one rule.</strong> \"No shared boat to Cruro\" is written once, and every stretch it touches is marked by itself, so a new road can't be forgotten.",
   "t": "<strong>กฎเกี่ยวกับสถานที่หนึ่งยังเป็นกฎเดียว</strong> “ไม่มีเรือรวมไปครูโร” เขียนไว้ครั้งเดียว และทุกช่วงที่เกี่ยวข้องจะถูกทำเครื่องหมายเอง ถนนใหม่จึงไม่มีทางถูกลืม"
+ },
+ "f32fd67859d9": {
+  "en": "So hiding works, but not for ever. Whoever sends the letter can pay an official of Forway to bring it to the person, wherever that is, and hears about it. What the official costs and how fast they travel hasn't been decided. Each game starts with a guess of its own.",
+  "t": "การซ่อนตัวจึงได้ผล แต่ไม่ตลอดไป ใครที่ส่งจดหมายสามารถจ่ายเงินให้เจ้าหน้าที่ฟอร์เวย์นำไปให้คนคนนั้น ไม่ว่าจะอยู่ที่ไหน และจะได้รับแจ้งผล เจ้าหน้าที่คิดค่าจ้างเท่าไรและเดินทางเร็วแค่ไหนยังไม่ได้ตัดสิน แต่ละเกมเริ่มด้วยการเดาของตัวเอง"
  },
  "f59fb2aae892": {
   "en": "8 days",

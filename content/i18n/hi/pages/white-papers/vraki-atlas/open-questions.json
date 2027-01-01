@@ -7,6 +7,10 @@
   "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
   "t": "टॉलरिडीम के क़िले में हॉल के ऊपर की मंज़िलों पर क्या है? वहाँ जो बना है वह एक सुझाव है"
  },
+ "0f62a004b0da": {
+  "en": "Which other bathhouses does Flatland have, and where do they stand?",
+  "t": "फ़्लैटलैंड में और कौन-से हम्माम हैं, और वे कहाँ खड़े हैं?"
+ },
  "0fbd029ce787": {
   "en": "What is behind the shut doors in the towers of Sanbi Castle? Six floors have two of them, and the floor with Harry's room has one",
   "t": "सनबी क़िले की मीनारों में बंद दरवाज़ों के पीछे क्या है? छह मंज़िलों पर ऐसे दो दरवाज़े हैं, और हैरी के कमरे वाली मंज़िल पर एक"
@@ -19,9 +23,17 @@
   "en": "How high above the foot of the mountain are Gandew's three terraces? The Atlas has 4,000, 4,200 and 5,800 metres",
   "t": "गैंड्यू के तीनों चबूतरे पहाड़ की तलहटी से कितनी ऊपर हैं? Atlas में 4,000, 4,200 और 5,800 मीटर हैं"
  },
+ "1eea1fa261c4": {
+  "en": "Do hills and river beds smaller than 15 km stay each game's own?",
+  "t": "क्या 15 किमी से छोटी पहाड़ियाँ और नदी-तल हर गेम के अपने रहते हैं?"
+ },
  "1fc95dcf88cf": {
   "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
   "t": "अल्डेमेरी, बाह्युम, क्रूरो, एंडलेसबॉइल, फ़ुरेयर और हिफ़ूना मीटरों में कितने बड़े हैं? उनके पैमाने अंदाज़े हैं"
+ },
+ "229792b25a94": {
+  "en": "Sinoi the Fisherman #1181",
+  "t": "Sinoi the Fisherman #1181"
  },
  "2b4dc967b1bb": {
   "en": "How wide is the basin of Sanbi's fountain, and does the fish look away from the castle?",
@@ -34,6 +46,10 @@
  "32afccd2eea0": {
   "en": "Each question is also in an issue on GitHub, with its options and what each of them leads to. A comment there is enough. The reasons that are still missing in the ideas log are asked in <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>.",
   "t": "हर सवाल GitHub के एक issue में भी है, अपने विकल्पों के साथ और इसके साथ कि हर विकल्प कहाँ ले जाता है। वहाँ एक टिप्पणी काफ़ी है। विचारों की डायरी में जो कारण अब भी नहीं हैं, वे <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a> में पूछे गए हैं।"
+ },
+ "33fb861244ba": {
+  "en": "How high are Blood Lakes and Sweetlake? They are drawn at 1,100 and 700 metres",
+  "t": "ख़ूनी झीलें और स्वीटलेक कितनी ऊँची हैं? वे 1,100 और 700 मीटर पर बनाई गई हैं"
  },
  "3508440466dc": {
   "en": "How empty do the streets get at night?",
@@ -79,6 +95,10 @@
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
   "t": "वे बातें जिनका अभी तक किसी ने जवाब नहीं दिया। फ़ैसला Deovandski का है। जवाब अपने अध्याय में और <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">विचारों की डायरी</a> में जाता है, और उसकी पंक्ति इस सूची से हट जाती है।"
  },
+ "5fdcf470af93": {
+  "en": "Is Lukewarm Lake as deep as Lake Baikal?",
+  "t": "क्या गुनगुनी झील बैकाल झील जितनी गहरी है?"
+ },
  "646a1ab7ef54": {
   "en": "What does an ordinary home look like inside, and how do houses look outside Sanbi and Tolerideme?",
   "t": "एक आम घर अंदर से कैसा है, और जो घर सनबी या टॉलरिडीम के नहीं हैं वे कैसे दिखते हैं?"
@@ -91,17 +111,33 @@
   "en": "Which way round does the staircase of Sanbi Castle go up? It is drawn from the northeast corner to the northwest one",
   "t": "सनबी क़िले की बड़ी सीढ़ी किस तरफ़ ऊपर जाती है? वह उत्तर-पूर्वी कोने से उत्तर-पश्चिमी कोने तक बनाई गई है"
  },
+ "70c76e711060": {
+  "en": "How large is a Benti, which part of it is black and which blue, what does it eat, where does it live, and how often does one hear it?",
+  "t": "बेंटी कितना बड़ा है, उसका कौन-सा हिस्सा काला है और कौन-सा नीला, वह क्या खाता है, कहाँ रहता है, और कितनी बार सुनाई देता है?"
+ },
  "733ed4422b18": {
   "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
   "t": "क्या सनबी में बड़ी सड़क 6 मीटर चौड़ी है, और छोटी 3?"
+ },
+ "750e68614d22": {
+  "en": "← How high the ground is",
+  "t": "← ज़मीन कितनी ऊँची है"
  },
  "79f7fc7f9286": {
   "en": "How wide are the streets of the other towns, and what are they made of?",
   "t": "बाक़ी क़स्बों की सड़कें कितनी चौड़ी हैं, और किस चीज़ से बनी हैं?"
  },
+ "7a09862ce5a7": {
+  "en": "Which shops belong together in a town of the Sanbi region, is Gandew's market on its middle terrace, and does Forway lean towards single shops?",
+  "t": "सनबी इलाक़े के क़स्बे में कौन-सी दुकानें साथ की हैं, क्या गैंड्यू का बाज़ार उसकी बीच वाली सीढ़ी पर है, और क्या फ़ॉरवे अलग-अलग दुकानों की ओर झुकता है?"
+ },
  "7b053ab47ef9": {
   "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
   "t": "क्या फ़ॉरवे उतना बड़ा है जितना बनाया गया है (एक इकाई में 39 मीटर), या उतना जितना उसके लोगों को चाहिए (क़रीब 22)?"
+ },
+ "85ab07178d6f": {
+  "en": "Does the wind read the new map of the heights? The wind over land would change by about 5% on average, and the weather not at all",
+  "t": "क्या हवा ऊँचाइयों का नया नक़्शा पढ़ती है? ज़मीन के ऊपर की हवा औसतन लगभग 5% बदलेगी, और मौसम बिल्कुल नहीं"
  },
  "88dbbba37e03": {
   "en": "When do the games get the seasons of the towns, and how does a painted town arrive?",
@@ -118,6 +154,10 @@
  "91250f2b3c77": {
   "en": "Should the line of a boat on the map follow the water, as the boats themselves do?",
   "t": "क्या नक़्शे पर नाव की रेखा पानी के साथ चलनी चाहिए, जैसे नावें ख़ुद चलती हैं?"
+ },
+ "9409de968a08": {
+  "en": "Does a town have a butcher, a baker or another medieval shop when four of its people work in that trade?",
+  "t": "क्या किसी क़स्बे में क़साई, नानबाई या मध्ययुग की कोई और दुकान तब होती है जब उसके चार लोग वह काम करते हों?"
  },
  "99c8fb9ac743": {
   "en": "HusbandOutWorld #543",

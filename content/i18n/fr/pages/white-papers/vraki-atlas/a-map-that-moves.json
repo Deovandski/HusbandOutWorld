@@ -31,6 +31,10 @@
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "Quand la carte est assez proche pour montrer l’image d’une ville (chapitre 04), la vie s’y installe. Les marchands entrent par les sorties de la ville que liste le fichier de l’image, et en bateau là où le chemin est de l’eau. Les gens marchent surtout sur les cases que le fichier marque comme des rues. Là où aucune rue ne va, ils coupent par le terrain libre, mais jamais par-dessus un toit ni à travers l’eau. Une grande ville en montre jusqu’à 70, et la plus petite au moins quatre."
  },
+ "3a9ab3ca6f2d": {
+  "en": "In the 3D walk one meets somebody for every 16 metres of a street by day, and a covered wagon for every 130 metres of a wide one. Deovandski was asked whether that is enough: \"It's right as it is.\" And one more thing: \"Forway is busier on the main roads by the way\" (2026-12-31).",
+  "t": "Dans la promenade en 3D, on croise quelqu’un tous les 16 mètres de rue en journée, et un chariot bâché tous les 130 mètres d’une rue large. On a demandé à Deovandski si cela suffisait : « C’est bien comme ça ». Et encore une chose : « Au fait, Forway est plus animée sur les routes principales » (2026-12-31)."
+ },
  "47d69befdc23": {
   "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
   "t": "Un test suit maintenant le trajet de chaque marchand sur toute la carte, et échoue quand un bateau est sur la terre pendant plus de quelques pas."
@@ -54,6 +58,10 @@
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>Les Flingas</strong> n’ont pas d’itinéraire, parce que l’Univers ne leur en donne aucun. Chacun va d’un endroit au suivant en quatorze jours, tourne parfois autour d’une ville pendant des jours, et ne se pose jamais. En hiver, ils sont le plus souvent partis."
+ },
+ "67516469e937": {
+  "en": "So both numbers are kept with the other rules now, for any game that is walked through, and Forway has a line of its own. Its main roads are the four streets that its gates lead onto, and twice as many people and wagons are on them. Which streets those are, and how much busier, are proposals. On the map one sees it too: more people walk on these four streets and stay on them, and a trader comes in at every gate instead of every second one.",
+  "t": "Les deux nombres sont donc maintenant conservés avec les autres règles, pour tout jeu où l’on marche, et Forway a sa propre ligne. Ses routes principales sont les quatre rues sur lesquelles donnent ses portes, et on y trouve deux fois plus de gens et de chariots. Quelles rues ce sont, et à quel point elles sont plus animées, ce sont des propositions. Cela se voit aussi sur la carte : plus de gens marchent dans ces quatre rues et y restent, et un marchand arrive par chaque porte au lieu d’une sur deux."
  },
  "6e972788b3d3": {
   "en": "On a winter day of 1039 A.G. that was used as a test, about a hundred traders and fewer than a hundred and thirty Wingas were under way, with seven Flingas above them. That ran at 60 frames a second in a browser on a computer. A real phone hasn't been measured yet.",
@@ -162,5 +170,9 @@
  "f85beebdeec7": {
   "en": "A map with a thousand travellers sounds like a lot to keep in mind. It doesn't have to be. The answer is the one from the weather (chapter 11): work it out from the date.",
   "t": "Une carte avec mille voyageurs, cela semble beaucoup à garder en tête. Ce n’est pas nécessaire. La réponse est celle de la météo (chapitre 11) : le calculer à partir de la date."
+ },
+ "fdc29f1834ff": {
+  "en": "Busier streets in Forway",
+  "t": "Des rues plus animées à Forway"
  }
 }

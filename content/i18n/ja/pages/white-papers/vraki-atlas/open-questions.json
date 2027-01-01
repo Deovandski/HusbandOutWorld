@@ -7,6 +7,10 @@
   "en": "What is on the floors above the hall in Tolerideme's castle? What is drawn there is a proposal",
   "t": "トレリデメの城の広間より上の階には何があるか。そこに描かれているのは提案です"
  },
+ "0f62a004b0da": {
+  "en": "Which other bathhouses does Flatland have, and where do they stand?",
+  "t": "フラットランドにはほかにどんな浴場があり、どこに立っているのか"
+ },
  "0fbd029ce787": {
   "en": "What is behind the shut doors in the towers of Sanbi Castle? Six floors have two of them, and the floor with Harry's room has one",
   "t": "サンビ城の塔の閉まったドアの向こうには何があるか。6つの階に2つずつ、ハリーの部屋がある階に1つあります"
@@ -19,9 +23,17 @@
   "en": "How high above the foot of the mountain are Gandew's three terraces? The Atlas has 4,000, 4,200 and 5,800 metres",
   "t": "ガンデューの3つの段地は、山のふもとからどのくらい高いか。Atlasでは4,000、4,200、5,800メートルです"
  },
+ "1eea1fa261c4": {
+  "en": "Do hills and river beds smaller than 15 km stay each game's own?",
+  "t": "15kmより小さい丘や川床は、これからも各ゲームに任せるのか"
+ },
  "1fc95dcf88cf": {
   "en": "How large are Aldemeri, Bahyum, Cruro, Endlessboil, Fuhrair and Hifuna in metres? Their scales are estimates",
   "t": "アルデメリ、バヒュム、クルロ、エンドレスボイル、フライア、ヒフナは、メートルでどのくらいの大きさか。縮尺は見積もりです"
+ },
+ "229792b25a94": {
+  "en": "Sinoi the Fisherman #1181",
+  "t": "Sinoi the Fisherman #1181"
  },
  "2b4dc967b1bb": {
   "en": "How wide is the basin of Sanbi's fountain, and does the fish look away from the castle?",
@@ -34,6 +46,10 @@
  "32afccd2eea0": {
   "en": "Each question is also in an issue on GitHub, with its options and what each of them leads to. A comment there is enough. The reasons that are still missing in the ideas log are asked in <a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>.",
   "t": "どの質問もGitHubのissueになっていて、選択肢と、それぞれを選ぶとどうなるかが書いてあります。そこにコメントすれば十分です。アイデア記録にまだ書かれていない理由は、<a href=\"https://github.com/Deovandski/vraki-atlas/issues/139\" rel=\"noopener\">#139</a>で尋ねています。"
+ },
+ "33fb861244ba": {
+  "en": "How high are Blood Lakes and Sweetlake? They are drawn at 1,100 and 700 metres",
+  "t": "血の湖群とスイートレイクはどのくらい高いのか。1,100メートルと700メートルで描いてある"
  },
  "3508440466dc": {
   "en": "How empty do the streets get at night?",
@@ -79,6 +95,10 @@
   "en": "What nobody has answered yet. Deovandski decides. An answer goes into its chapter and into the <a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">ideas log</a>, and its line leaves this list.",
   "t": "まだ誰も答えていないことです。決めるのはDeovandskiです。答えはその章と<a href=\"https://github.com/Deovandski/vraki-atlas/blob/main/docs/white-paper/ideas-log.md\" rel=\"noopener\">アイデア記録</a>に入り、その行はこの一覧から消えます。"
  },
+ "5fdcf470af93": {
+  "en": "Is Lukewarm Lake as deep as Lake Baikal?",
+  "t": "ぬるま湖はバイカル湖と同じくらい深いのか"
+ },
  "646a1ab7ef54": {
   "en": "What does an ordinary home look like inside, and how do houses look outside Sanbi and Tolerideme?",
   "t": "ふつうの家の中はどうなっているか。サンビとトレリデメの外の家は、外からどう見えるか"
@@ -91,17 +111,33 @@
   "en": "Which way round does the staircase of Sanbi Castle go up? It is drawn from the northeast corner to the northwest one",
   "t": "サンビ城の階段はどちら回りに上がるのか。図では北東の角から北西の角へ上がります"
  },
+ "70c76e711060": {
+  "en": "How large is a Benti, which part of it is black and which blue, what does it eat, where does it live, and how often does one hear it?",
+  "t": "ベンティはどのくらい大きく、どこが黒でどこが青く、何を食べ、どこに住み、どのくらいの頻度で聞こえるのか"
+ },
  "733ed4422b18": {
   "en": "Is a full road in Sanbi 6 metres wide, and a small one 3?",
   "t": "サンビの大きな道は幅6メートル、小さな道は3メートルか"
+ },
+ "750e68614d22": {
+  "en": "← How high the ground is",
+  "t": "← 地面はどのくらい高いか"
  },
  "79f7fc7f9286": {
   "en": "How wide are the streets of the other towns, and what are they made of?",
   "t": "ほかの町の通りはどのくらい広く、何でできているのか"
  },
+ "7a09862ce5a7": {
+  "en": "Which shops belong together in a town of the Sanbi region, is Gandew's market on its middle terrace, and does Forway lean towards single shops?",
+  "t": "サンビ地方の町ではどの店がまとまるのか、ガンデューの市場は真ん中の段にあるのか、フォーウェイは単独の店に寄っているのか"
+ },
  "7b053ab47ef9": {
   "en": "Is Forway as large as it is drawn (39 metres a unit), or as its people would need (about 22)?",
   "t": "フォーウェイは描かれているとおりの大きさ（1単位39メートル）か、それとも住民に必要な大きさ（約22メートル）か"
+ },
+ "85ab07178d6f": {
+  "en": "Does the wind read the new map of the heights? The wind over land would change by about 5% on average, and the weather not at all",
+  "t": "風は新しい高さの地図を読むのか。陸の上の風は平均で約5%変わり、天気はまったく変わらない"
  },
  "88dbbba37e03": {
   "en": "When do the games get the seasons of the towns, and how does a painted town arrive?",
@@ -118,6 +154,10 @@
  "91250f2b3c77": {
   "en": "Should the line of a boat on the map follow the water, as the boats themselves do?",
   "t": "地図の船の線は、船そのものと同じように水の上をたどるべきか"
+ },
+ "9409de968a08": {
+  "en": "Does a town have a butcher, a baker or another medieval shop when four of its people work in that trade?",
+  "t": "町の四人がその仕事に就いていれば、肉屋やパン屋などの中世の店があるのか"
  },
  "99c8fb9ac743": {
   "en": "HusbandOutWorld #543",

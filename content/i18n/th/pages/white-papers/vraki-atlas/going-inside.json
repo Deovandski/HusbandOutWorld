@@ -7,9 +7,21 @@
   "en": "citizens",
   "t": "พลเมือง"
  },
+ "12d68a55879f": {
+  "en": "8 and up, in the palace only",
+  "t": "8 ขึ้นไป เฉพาะในวัง"
+ },
  "148ba2d23619": {
   "en": "Nobody",
   "t": "ไม่มีใครเลย"
+ },
+ "1667b54c0650": {
+  "en": "5, Winga mail",
+  "t": "5 ไปรษณีย์วิงกา"
+ },
+ "16866be3b1c6": {
+  "en": "6, where the Wingas rest",
+  "t": "6 ที่ที่วิงกาพัก"
  },
  "1956ec7fa206": {
   "en": "<strong>Sanbi Castle</strong> follows Deovandski's own floor plans. Its rooms were laid out together with Sinoi the Fisherman, the first game that needed them.",
@@ -43,6 +55,10 @@
   "en": "Every door leads to a view that exists.",
   "t": "ทุกประตูนำไปสู่มุมมองที่มีอยู่จริง"
  },
+ "3f603b9e37e9": {
+  "en": "1, the hall with its quest boards",
+  "t": "1 โถงที่มีกระดานภารกิจ"
+ },
  "411a7b89f008": {
   "en": "A game that doesn't know a kind of view yet leaves it out, together with the doors that lead to it. So new insides can be added before every game can show them.",
   "t": "เกมที่ยังไม่รู้จักมุมมองแบบหนึ่งจะข้ามมันไป พร้อมกับประตูที่นำไปที่นั่น ดังนั้นจึงเพิ่มข้างในใหม่ๆ ได้ก่อนที่ทุกเกมจะแสดงได้"
@@ -67,6 +83,10 @@
   "en": "The Atlas says what is true about a door. It never says what a game does about it.",
   "t": "Atlas บอกว่าอะไรจริงเกี่ยวกับประตู แต่ไม่เคยบอกว่าเกมจะทำอะไรกับมัน"
  },
+ "5c52d4353c55": {
+  "en": "Sapphire adventurers and officials",
+  "t": "นักผจญภัยแซฟไฟร์และเจ้าหน้าที่ระดับสูง"
+ },
  "61c9b2b17db7": {
   "en": "public",
   "t": "สาธารณะ"
@@ -78,6 +98,10 @@
  "64ffe8c5adc3": {
   "en": "Learning a building by drawing it",
   "t": "รู้จักอาคารด้วยการวาดมัน"
+ },
+ "6ad75b177373": {
+  "en": "Floor of an embassy, and of the palace",
+  "t": "ชั้นของสถานทูต และของวัง"
  },
  "6b9c986f1c5d": {
   "en": "Who may go where",
@@ -107,6 +131,14 @@
   "en": "Many towns have an embassy, and the lore says they are built alike. So there is one view that all of them share. Whoever walks out of it comes back to the town they came from. A new embassy costs one line.",
   "t": "หลายเมืองมีสถานทูต และเนื้อเรื่องบอกว่าสร้างเหมือนกัน จึงมีมุมมองเดียวที่ทุกแห่งใช้ร่วมกัน ใครเดินออกมาก็กลับไปที่เมืองที่ตัวเองมา สถานทูตใหม่ใช้แค่บรรทัดเดียว"
  },
+ "85443819ae2a": {
+  "en": "4, administration",
+  "t": "4 ฝ่ายบริหาร"
+ },
+ "8d1053a589a7": {
+  "en": "7, the general's room",
+  "t": "7 ห้องของนายพล"
+ },
  "8f47d678c1bc": {
   "en": "There are 31 second views. Nineteen are lighthouses, because every lighthouse on the map got one. The others are the inside of Gandew, the outside of Sundeath, an embassy, Forway's palace, seven views of Sanbi Castle, and Tolerideme's castle.",
   "t": "มีมุมมองที่สอง 31 มุมมอง สิบเก้ามุมมองเป็นประภาคาร เพราะประภาคารทุกแห่งบนแผนที่ได้หนึ่งมุมมอง ที่เหลือคือข้างในแกนดิว ข้างนอกซันเดธ สถานทูตหนึ่งแห่ง วังของฟอร์เวย์ เจ็ดมุมมองของปราสาทซันบี และปราสาทของโทเลอริดีม"
@@ -114,6 +146,10 @@
  "9328842ce111": {
   "en": "In one game a guard may turn the player away at a staff door. In another, a thief may get through it. Both are right about the door.",
   "t": "ในเกมหนึ่ง ทหารยามอาจไล่ผู้เล่นกลับที่ประตูพนักงาน ในอีกเกมหนึ่ง โจรอาจผ่านเข้าไปได้ ทั้งสองเกมถูกต้องเรื่องประตูนั้น"
+ },
+ "949589dda906": {
+  "en": "3, administration, library and contract room",
+  "t": "3 ฝ่ายบริหาร ห้องสมุด และห้องสัญญา"
  },
  "9b5641a96c41": {
   "en": "Anyone",
@@ -135,6 +171,10 @@
   "en": "Doors",
   "t": "ประตู"
  },
+ "a4730a22cf49": {
+  "en": "Staff",
+  "t": "เจ้าหน้าที่"
+ },
  "a92bcef79d4a": {
   "en": "That raised a problem the game doesn't have. In the Atlas a press used to select a place, so that it could be moved. Now a place that opens is held to select it, or pressed with the right button. Everything else is still selected with one press.",
   "t": "เรื่องนี้ทำให้เกิดปัญหาที่เกมไม่มี ใน Atlas แต่ก่อนการกดคือการเลือกสถานที่เพื่อจะย้ายมันได้ ตอนนี้สถานที่ที่เปิดได้ต้องกดค้างเพื่อเลือก หรือกดด้วยปุ่มขวา อย่างอื่นทั้งหมดยังเลือกได้ด้วยการกดครั้งเดียว"
@@ -155,9 +195,17 @@
   "en": "<strong>Tolerideme's castle</strong> had no floor plan at all, only one picture of its outside and one of its great hall. The hall is drawn from the picture. The lore says that everything there is built tall, about five floors, so the castle has five, with a loft in the roof and a lookout at the top of its tower. It has the same shape as on the town's picture, with the front door in the foot of the tower. What is on the upper floors is a proposal.",
   "t": "<strong>ปราสาทของโทเลอริดีม</strong>ไม่มีแปลนพื้นเลย มีแค่ภาพข้างนอกหนึ่งภาพกับภาพห้องโถงใหญ่หนึ่งภาพ ห้องโถงวาดตามภาพนั้น ตำนานบอกว่าทุกอย่างที่นั่นสร้างสูง ราวห้าชั้น ปราสาทจึงมีห้าชั้น มีห้องใต้หลังคาและจุดชมวิวบนยอดหอคอย รูปทรงเหมือนกับในภาพของเมือง ประตูหน้าอยู่ที่ฐานหอคอย สิ่งที่อยู่บนชั้นบนๆ เป็นข้อเสนอ"
  },
+ "bdb0974448ec": {
+  "en": "Whoever has a badge, and a reason to be there",
+  "t": "ใครก็ตามที่มีบัตรประจำตัว และมีเหตุผลที่จะอยู่ตรงนั้น"
+ },
  "c78ec793bb2d": {
   "en": "One embassy for every town",
   "t": "สถานทูตเดียวสำหรับทุกเมือง"
+ },
+ "c988f52e23f1": {
+  "en": "Who may go up is settled too. \"Floor 1 can be entered by anyone, floors above require badge, and purpose with certain floors being staff only\" (Deovandski, 2026-12-25). Which ones are staff only was Claude's proposal, and Deovandski approved it a day later: \"everything proposed as is good\".",
+  "t": "ใครขึ้นไปได้บ้างก็ได้ข้อสรุปแล้วเช่นกัน “ชั้น 1 ใครก็เข้าได้ ชั้นเหนือขึ้นไปต้องมีบัตรประจำตัวและธุระ โดยบางชั้นเฉพาะเจ้าหน้าที่” (Deovandski, 2026-12-25) ชั้นไหนเฉพาะเจ้าหน้าที่เป็นข้อเสนอของ Claude และ Deovandski อนุมัติในวันถัดมา: “ทุกอย่างที่เสนอมาดีแล้วตามนั้น”"
  },
  "cd831f48d918": {
   "en": "The idea came with the first mountain city: \"I think we need to actually propose two views\" (Deovandski, 2026-12-24). One from the outside, and then one from the inside. It grew from there into a stack: the world map, the town, the building, the floor, and back.",
@@ -186,6 +234,10 @@
  "ea88fbaa99b7": {
   "en": "closed",
   "t": "ปิด"
+ },
+ "f155114fc5f8": {
+  "en": "2, the bank and badges",
+  "t": "2 ธนาคารและบัตรประจำตัว"
  },
  "f8122851dbc0": {
   "en": "guests",

@@ -1,7 +1,27 @@
 {
+ "03fe7c5dfca9": {
+  "en": "No market square, and no two shops of a kind side by side",
+  "t": "Kein Marktplatz, und nie zwei Läden derselben Art nebeneinander"
+ },
+ "0451fe6d27eb": {
+  "en": "Two towns show how different they are. Tolerideme is \"sharp to exact timehunks\", and works on Forrday as on any other day, because \"they are overworkers\". Places like Sanbi are not as punctual.",
+  "t": "Zwei Orte zeigen, wie verschieden sie sind. Tolerideme ist „pünktlich auf den Timehunk genau“ und arbeitet am Forrday wie an jedem anderen Tag, denn „sie sind Workaholics“. Orte wie Sanbi sind nicht so pünktlich."
+ },
+ "080fb067295b": {
+  "en": "\"all in the middle region so it sits somewhere in between Tolerideme and Sanbi\"",
+  "t": "„alles im mittleren Bereich, also liegt es irgendwo zwischen Tolerideme und Sanbi“"
+ },
  "086c6e926b00": {
   "en": "Three names stood on two old pictures of Sanbi, Sanbi West, Sanbi SouthWest and Sanbi SouthEast, and nothing in the World Lore said what they were. Villages, or parts of the city? Deovandski answered: \"these are districts of Sanbi Kingdom\", with \"Sanbi Central\" as a new one \"alongside Sanbi East (which also has a village named Sanbi East)\" (2026-12-26). So Sanbi has five, and the village keeps its name.",
   "t": "Auf zwei alten Bildern von Sanbi standen drei Namen, Sanbi West, Sanbi Südwest und Sanbi Südost, und nirgends in der Weltlore stand, was sie waren. Dörfer oder Teile der Stadt? Deovandski antwortete: „das sind Viertel des Königreichs Sanbi“, mit „Sanbi Mitte“ als neuem „neben Sanbi Ost (wo es auch ein Dorf namens Sanbi East gibt)“ (2026-12-26). Also hat Sanbi fünf, und das Dorf behält seinen Namen."
+ },
+ "0e6342d94e4b": {
+  "en": "Bakeries",
+  "t": "Bäckereien"
+ },
+ "0f40dbfa6e72": {
+  "en": "6:00 to 18:00",
+  "t": "6:00 bis 18:00"
  },
  "1066cdde1dd3": {
   "en": "Villages with a name",
@@ -19,6 +39,10 @@
   "en": "Shops and markets",
   "t": "Läden und Märkte"
  },
+ "1a8fce8c3b0c": {
+  "en": "\"a very clear separation between business and housing. They are very strict with zoning like America.\"",
+  "t": "„eine sehr klare Trennung zwischen Geschäft und Wohnen. Sie sind bei der Bauplanung sehr streng, wie Amerika.“"
+ },
  "1ab715c59b15": {
   "en": "<strong>Endlessboil</strong> has nothing to measure, so it has the size of Endlessfog, its neighbour.",
   "t": "<strong>Endlessboil</strong> hat nichts zum Messen, also hat es die Größe von Endlessfog, seinem Nachbarn."
@@ -30,6 +54,10 @@
  "1e1879edbca1": {
   "en": "Claude's suggestion, to check or move",
   "t": "Claudes Vorschlag, zum Prüfen oder Verschieben"
+ },
+ "1edee9e5e713": {
+  "en": "Proposed, and kept by Deovandski on 2026-12-31",
+  "t": "Vorgeschlagen und von Deovandski am 2026-12-31 beibehalten"
  },
  "1efb57557486": {
   "en": "The badge line is the border of Central. The books and the World Lore name a southwest and a south; the Lishin Ruins are in the west",
@@ -51,6 +79,10 @@
   "en": "<strong>A free spot isn't always a good one.</strong> Vraki-Wanderer, which shows the towns in 3D, soon found a butcher in the water and a fishmonger alone in a field, and Deovandski asked for every shop like these to move to \"a street among the houses of its own town\". So all 339 were measured: how far the water is, how many houses stand around the shop, and how much of the land beside it is fields and woods. 45 of them stood against the water or by themselves, and more had few houses near. The program now looks for a street among the houses first, and 99 shops have moved. Two things came out of it:",
   "t": "<strong>Ein freier Platz ist nicht immer ein guter.</strong> Vraki-Wanderer, das die Städte in 3D zeigt, fand bald einen Metzger im Wasser und einen Fischhändler allein auf einem Feld, und Deovandski bat darum, jeden solchen Laden in „eine Straße zwischen den Häusern der eigenen Stadt“ zu verlegen. Also wurden alle 339 vermessen: wie weit das Wasser weg ist, wie viele Häuser um den Laden stehen und wie viel vom Land daneben Felder und Wald sind. 45 davon standen direkt am Wasser oder ganz allein, und noch mehr hatten nur wenige Häuser in der Nähe. Das Programm sucht jetzt zuerst eine Straße zwischen den Häusern, und 99 Läden sind umgezogen. Zweierlei kam dabei heraus:"
  },
+ "29161d99185a": {
+  "en": "The same facts are in a short list for the games, each with its source, because a game that builds in 3D can't use a picture. The style is the lore's, and the steps and the battlements come from the illustration. That a school has two storeys is a guess. What the ordinary houses of Forway look like isn't said anywhere, so the list doesn't speak of them, and the picture leaves them as they were.",
+  "t": "Dieselben Fakten stehen in einer kurzen Liste für die Spiele, jeder mit seiner Quelle, denn ein Spiel, das in 3D baut, kann kein Bild verwenden. Der Stil kommt aus der Lore, die Stufen und Zinnen kommen aus der Illustration. Dass eine Schule zwei Stockwerke hat, ist geraten. Wie die gewöhnlichen Häuser von Forway aussehen, steht nirgends, deshalb sagt die Liste nichts über sie, und das Bild lässt sie, wie sie waren."
+ },
  "2cb7ee38ce4b": {
   "en": "The villages have every house in their layout, with an id. The big cities have none, because their thousands of houses are filled in by the picture. A list of them was asked for once, so that a shop in The Lenders of Vraki would stay where it is when a street is redrawn. The <a href=\"#p--shops-and-markets\">shops</a> came first and solved it: each has an id and a spot of its own, and that game now stands its shops there. So the houses stay out of the layouts of the cities until a game needs them (Deovandski's yes, 2026-12-31).",
   "t": "Die Dörfer haben jedes Haus in ihrem Grundriss, mit einer id. Die großen Städte haben keins, weil ihre Tausenden von Häusern vom Bild aufgefüllt werden. Einmal wurde um eine Liste davon gebeten, damit ein Laden in The Lenders of Vraki bleibt, wo er ist, wenn eine Straße neu gezeichnet wird. Die <a href=\"#p--shops-and-markets\">Läden</a> kamen zuerst und haben das gelöst: Jeder hat eine id und eine eigene Stelle, und dieses Spiel stellt seine Läden jetzt dorthin. Also bleiben die Häuser aus den Grundrissen der Städte draußen, bis ein Spiel sie braucht (Deovandskis Ja, 2026-12-31)."
@@ -58,6 +90,18 @@
  "2e361376fcc1": {
   "en": "<strong>Bahyum</strong> is measured by its watchtowers. They are 8 metres across, like the towers of Sanbi Castle.",
   "t": "<strong>Bahyum</strong> wird an seinen Wachtürmen gemessen. Sie sind 8 Meter breit, wie die Türme der Burg Sanbi."
+ },
+ "3076e4459556": {
+  "en": "Taverns and restaurants",
+  "t": "Tavernen und Restaurants"
+ },
+ "30b6e0bc9dc7": {
+  "en": "One central market with every stall, and the shops around it. In Tolerideme itself no house stands among them",
+  "t": "Ein zentraler Markt mit allen Ständen und die Läden ringsum. In Tolerideme selbst steht kein Wohnhaus dazwischen"
+ },
+ "34dbbb0ff3cd": {
+  "en": "<strong>Three towns lost shops by it.</strong> Gandew's middle terrace is narrow and has room for two shops besides its market. All the others sell at the market there, and nine do in Tolerideme. In Deltacross and Sweetlake a few trades found no spot among the houses that was theirs alone. Without a market square, whoever makes these goods sells them at their own door.",
+  "t": "<strong>Drei Orte haben dadurch Läden verloren.</strong> Gandews mittlere Terrasse ist schmal und hat neben ihrem Markt nur Platz für zwei Läden. Alle anderen verkaufen dort auf dem Markt, und neun tun das in Tolerideme. In Deltacross und Sweetlake fanden ein paar Handwerke zwischen den Häusern keinen Platz für sich allein. Ohne Marktplatz verkauft, wer diese Waren herstellt, sie an der eigenen Haustür."
  },
  "36ff0f3d0a3d": {
   "en": "Deovandski asked for districts in the other kingdoms and in Forway too, from the hints in the books and the World Lore. These were proposed, and Deovandski approved them the same day:",
@@ -79,6 +123,10 @@
   "en": "Low, Mid and High Gandew",
   "t": "Low, Mid und High Gandew"
  },
+ "3dd737fb8d2b": {
+  "en": "<strong>Do Flatland's two famous bathhouses share one spot?</strong> No. OutBalls and InBalls now have one each, and \"face each other\", as Deovandski asked (2026-12-31). The men's has a blue roof and the women's a pink one, each on its own hill, with a lane between them. Whether they share a hill was left open at first. Later the same day it was settled, about the walk: \"we could put each one in a different hill\" (Deovandski, 2026-12-31).",
+  "t": "<strong>Teilen sich Flatlands zwei berühmte Badehäuser einen Platz?</strong> Nein. OutBalls und InBalls haben jetzt je einen und „stehen einander gegenüber“, wie Deovandski es wollte (2026-12-31). Das der Männer hat ein blaues Dach und das der Frauen ein rosa Dach, jedes auf einem eigenen Hügel, mit einer Gasse dazwischen. Ob sie sich einen Hügel teilen, blieb zuerst offen. Später am selben Tag wurde es beim Spaziergang geklärt: „wir könnten jedes auf einen anderen Hügel stellen“ (Deovandski, 2026-12-31)."
+ },
  "44d25b5d1b6d": {
   "en": "Items",
   "t": "Elemente"
@@ -86,6 +134,10 @@
  "472cea548674": {
   "en": "Why the big cities have no list of houses",
   "t": "Warum die großen Städte keine Liste von Häusern haben"
+ },
+ "497b8e985202": {
+  "en": "<strong>Tolerideme had to be zoned.</strong> Its island is full of houses and farms, so there was no ground where a market could stand by itself. The neck of land in the north has room, and every wagon comes in there. It is a business quarter now, with no houses.",
+  "t": "<strong>Tolerideme musste in Zonen aufgeteilt werden.</strong> Seine Insel ist voller Häuser und Höfe, es gab also keinen Boden, auf dem ein Markt für sich stehen konnte. Die Landzunge im Norden hat Platz, und jeder Wagen kommt dort herein. Sie ist jetzt ein Geschäftsviertel ohne Wohnhäuser."
  },
  "499b44c765e9": {
   "en": "Deovandski's own tracking map has big round pictures of the cities, with numbers for the famous places and lines for the streets. Those were traced first. For 17 cities, the main streets and the walls are Deovandski's own.",
@@ -119,9 +171,17 @@
   "en": "126 places",
   "t": "126 Orte"
  },
+ "5741b8fbcf3b": {
+  "en": "<strong>Bahyum</strong> is measured by its watchtowers. They are 8 metres across, as the towers of Sanbi Castle were when Bahyum was measured. Those have been 10 since 2026-12-31, and Bahyum stays as it is.",
+  "t": "<strong>Bahyum</strong> wird an seinen Wachtürmen gemessen. Sie sind 8 Meter breit, wie es die Türme der Burg Sanbi waren, als Bahyum gemessen wurde. Die sind seit dem 2026-12-31 10 Meter breit, und Bahyum bleibt, wie es ist."
+ },
  "57e2a7ce058d": {
   "en": "What it means",
   "t": "Was es bedeutet"
+ },
+ "601539e2dbbb": {
+  "en": "Every region has a market culture",
+  "t": "Jede Region hat ihre eigene Marktkultur"
  },
  "626535d9d2e7": {
   "en": "Nothing new: its three levels are its districts already",
@@ -143,6 +203,14 @@
   "en": "<strong>Cruro</strong> and <strong>Fuhrair</strong> go by their people, counted over the land they live on.",
   "t": "<strong>Cruro</strong> und <strong>Fuhrair</strong> richten sich nach ihren Leuten, gezählt auf dem Land, auf dem sie leben."
  },
+ "6f5a39e41730": {
+  "en": "\"a mixture of cultures, pending for individual stores like Freeish\"",
+  "t": "„eine Mischung der Kulturen, mit Neigung zu einzelnen Läden wie in Freeish“"
+ },
+ "6ffb5c250fe5": {
+  "en": "\"will not have a central market\"",
+  "t": "„wird keinen zentralen Markt haben“"
+ },
  "763f23035951": {
   "en": "Stated",
   "t": "Genannt"
@@ -151,9 +219,17 @@
   "en": "<strong>What do people in Midridge fish in,</strong> when the map shows no water beside them? In the lakes to the west, Deovandski answered, so the village now has a way there.",
   "t": "<strong>Worin fischen die Leute in Midridge,</strong> wenn die Karte kein Wasser neben ihnen zeigt? In den Seen im Westen, hat Deovandski geantwortet, also hat das Dorf jetzt einen Weg dorthin."
  },
+ "78f8fbc58b92": {
+  "en": "Four ways to lay out the same shops. Blue is fish, yellow food, orange road and craft, and pink home. White is the market square.",
+  "t": "Vier Arten, dieselben Läden anzuordnen. Blau ist Fisch, Gelb Essen, Orange Straße und Handwerk und Rosa Haushalt. Weiß ist der Marktplatz."
+ },
  "7a85f0d3ac1b": {
   "en": "Questions the drawing raised",
   "t": "Fragen, die das Zeichnen aufwarf"
+ },
+ "7ae0bf29197b": {
+  "en": "All shops in the middle of town. In Gandew itself, on the middle terrace",
+  "t": "Alle Läden in der Stadtmitte. In Gandew selbst auf der mittleren Terrasse"
  },
  "7c513e5398cb": {
   "en": "<strong>Hifuna</strong> is one camp, about as large as a village of 15 houses.",
@@ -171,6 +247,10 @@
   "en": "Basis",
   "t": "Grundlage"
  },
+ "83fbc9b7e78f": {
+  "en": "At first a shop stood wherever the town had a good spot for it, and every town was laid out the same way. On 2026-12-31 Deovandski said how the regions differ, in answers to questions of Sinoi the Fisherman, and that \"Cities will follow the culture of the region they are in\":",
+  "t": "Anfangs stand ein Laden dort, wo die Stadt einen guten Platz für ihn hatte, und jede Stadt war gleich angelegt. Am 2026-12-31 sagte Deovandski in Antworten auf Fragen von Sinoi the Fisherman, worin sich die Regionen unterscheiden, und dass „Städte der Kultur der Region folgen, in der sie liegen“:"
+ },
  "841d933f2889": {
   "en": "decided, 2026-12-24. Many of the spots are drafts for Deovandski to check",
   "t": "entschieden, 2026-12-24. Viele der Stellen sind Entwürfe, die Deovandski noch prüft"
@@ -182,6 +262,14 @@
  "86c026484761": {
   "en": "<strong>Two more towns are full.</strong> Deltacross lies on small islands, and Tolerideme's houses stand wall to wall between its farms. Six of the trades in each now sell on the market square, so 327 shops have a spot of their own.",
   "t": "<strong>Zwei weitere Städte sind voll.</strong> Deltacross liegt auf kleinen Inseln, und in Tolerideme stehen die Häuser zwischen den Höfen Wand an Wand. Jeweils sechs der Handwerke verkaufen dort jetzt auf dem Marktplatz, also haben 327 Läden einen eigenen Platz."
+ },
+ "88d86b7721d5": {
+  "en": "Closed",
+  "t": "Geschlossen"
+ },
+ "8baeb53e0e90": {
+  "en": "On Forrday, the day off",
+  "t": "Am Forrday, dem freien Tag"
  },
  "90a2a071055c": {
   "en": "<strong>What is the black ring around the Moody Castle,</strong> which is Bahyum Castle? A road with barriers, \"warzone protection like the north-south division in Korea\".",
@@ -195,9 +283,21 @@
   "en": "The same question was then asked of every other place, and some of them stood in the water too. Three inns of Endlessfog and a lender in Triangle had been put there by the program, so they moved to the shore. In Freeish the outline of the lake had left out Governor State's island, which Deovandski's map shows. And Tastyleaf stands over its swamp on purpose: its places now say that they are on posts, and the great tree that it has roots there.",
   "t": "Dieselbe Frage wurde dann bei jedem anderen Ort gestellt, und auch von denen standen einige im Wasser. Drei Gasthäuser in Endlessfog und einen Geldverleiher in Triangle hatte das Programm dorthin gesetzt, also zogen sie ans Ufer um. In Freeish hatte der Umriss des Sees die Insel des Gouverneurssitzes ausgelassen, die Deovandskis Karte zeigt. Und Tastyleaf steht mit Absicht über seinem Sumpf: Seine Orte sagen jetzt, dass sie auf Pfählen stehen, und der große Baum dort hat darin seine Wurzeln."
  },
+ "92b6035a17a3": {
+  "en": "Inns",
+  "t": "Gasthäuser"
+ },
+ "92cd1480bb3c": {
+  "en": "4:30 to 18:00",
+  "t": "4:30 bis 18:00"
+ },
  "93b9e289e284": {
   "en": "Types",
   "t": "Arten"
+ },
+ "986ffa023589": {
+  "en": "Schools that look like Forway",
+  "t": "Schulen, die nach Forway aussehen"
  },
  "99ed7b6ecd31": {
   "en": "North, Alcohol District, Harbor, Central, South",
@@ -206,6 +306,10 @@
  "9bb91e4b7ba2": {
   "en": "Deovandski's example",
   "t": "Deovandskis Beispiel"
+ },
+ "9c166ae52f24": {
+  "en": "Four towns with a coloured mark on every shop. Sanbi has four clusters, each in a colour of its own. Tolerideme's shops stand together on the bare neck of land in the north, away from the houses. Flatland's stand in one belt beside its market. Freeish's are spread over the whole town.",
+  "t": "Vier Städte mit einer farbigen Markierung auf jedem Laden. Sanbi hat vier Gruppen, jede in ihrer eigenen Farbe. Die Läden von Tolerideme stehen zusammen auf der kahlen Landzunge im Norden, abseits der Häuser. Die von Flatland stehen in einem Streifen neben dem Markt. Die von Freeish sind über die ganze Stadt verteilt."
  },
  "9e934452a455": {
   "en": "The dots without a name are real villages. Nobody has said what they are called. They have a list of their own in the editor, \"Places that are currently unnamed\", where Deovandski gives them a name when one comes up.",
@@ -219,6 +323,10 @@
   "en": "How large is it?",
   "t": "Wie groß ist es?"
  },
+ "a671a47cbf61": {
+  "en": "Which shops make a group is the proposal of the Sinoi the Fisherman project, and so is the distance of 48 units within which shops count as one market. Of 50 towns with shops, 24 went against their culture and were laid out again.",
+  "t": "Welche Läden eine Gruppe bilden, ist der Vorschlag des Projekts Sinoi the Fisherman, ebenso der Abstand von 48 Einheiten, innerhalb dessen Läden als ein Markt zählen. Von 50 Orten mit Läden widersprachen 24 ihrer Kultur und wurden neu angelegt."
+ },
  "a797b4aeb088": {
   "en": "How high is it?",
   "t": "Wie hoch oben ist das?"
@@ -231,6 +339,10 @@
   "en": "Why the format is so plain",
   "t": "Warum das Format so schlicht ist"
  },
+ "a91bcce893b5": {
+  "en": "Always",
+  "t": "Immer"
+ },
  "aea722ae2bfd": {
   "en": "Shops in Sanbi. Each type has its own awning and sign, the same in every town.",
   "t": "Läden in Sanbi. Jede Art hat ihre eigene Markise und ihr eigenes Schild, in jeder Stadt gleich."
@@ -239,9 +351,21 @@
   "en": "West, Central, East, Governor State",
   "t": "West, Mitte, Ost, Gouverneurssitz"
  },
+ "b1fc059c315b": {
+  "en": "Market stalls and shops",
+  "t": "Marktstände und Läden"
+ },
  "b24a15f7c1e2": {
   "en": "None of the new shops has a name: names are Deovandski's. All the spots, and the looks, are proposals until Deovandski has seen them.",
   "t": "Keiner der neuen Läden hat einen Namen: Namen sind Deovandskis Sache. Alle Plätze und das Aussehen sind Vorschläge, bis Deovandski sie gesehen hat."
+ },
+ "b2dd7236dcc6": {
+  "en": "Forway has nine specialized schools, and the pictures drew them like any other large house: white walls, and a roof in any colour. The 3D walk did better, and asked Deovandski whether its schools looked right. They do, he answered, but they \"should be more\" in Forway's own architecture, which the Atlas \"needs to officially do\" (2026-12-31).",
+  "t": "Forway hat neun Fachschulen, und die Bilder zeigten sie wie jedes andere große Haus: weiße Wände und ein Dach in irgendeiner Farbe. Der 3D-Spaziergang machte es besser, und dort wurde Deovandski gefragt, ob die Schulen richtig aussehen. Das tun sie, lautete die Antwort, aber sie „sollten mehr“ in Forways eigener Architektur sein, was der Atlas „offiziell machen muss“ (2026-12-31)."
+ },
+ "b7a62087a2b0": {
+  "en": "The schools of Forway in its pixel picture, before on the left and now on the right. Before, nine houses with white or sand-coloured walls and roofs in all colours. Now nine black buildings with red corners and battlements, each with a smaller storey on top.",
+  "t": "Die Schulen von Forway in seinem Pixelbild, links vorher und rechts jetzt. Vorher neun Häuser mit weißen oder sandfarbenen Wänden und Dächern in allen Farben. Jetzt neun schwarze Gebäude mit roten Ecken und Zinnen, jedes mit einem kleineren Stockwerk obendrauf."
  },
  "b8f57f4a26c4": {
   "en": "<strong>Aldemeri</strong> is a bit larger than the Lishin Ruins, as Deovandski said (2026-12-24). Counting its people would have made it smaller.",
@@ -255,13 +379,25 @@
   "en": "There are twenty types now, in one list for every game (<code>shops/shops.json</code>):",
   "t": "Jetzt gibt es zwanzig Arten, in einer Liste für alle Spiele (<code>shops/shops.json</code>):"
  },
+ "bfc2a29e265b": {
+  "en": "In Deovandski's words",
+  "t": "In Deovandskis Worten"
+ },
  "c12f49360a05": {
   "en": "A North Tolerideme, the Alcohol District and a harbor area are in the World Lore",
   "t": "Ein North Tolerideme, das Alkoholviertel und ein Hafengebiet stehen in der Weltlore"
  },
+ "c1a317263326": {
+  "en": "Four groups of shops, side by side: fish, food, road and craft, and home",
+  "t": "Vier Gruppen von Läden, Seite an Seite: Fisch, Essen, Straße und Handwerk sowie Haushalt"
+ },
  "c2f04b59a2eb": {
   "en": "Gandew's three terraces and Waterfall's two halves lie one above the other. The picture always showed that, but only the picture knew it: in the layout they were outlines side by side. On 2026-12-31 Deovandski said yes to writing the heights down, so each level now says how many metres it is above the lowest ground of its town.",
   "t": "Die drei Terrassen von Gandew und die zwei Hälften von Waterfall liegen übereinander. Das Bild hat das immer gezeigt, aber nur das Bild wusste es: Im Grundriss waren es Umrisse nebeneinander. Am 2026-12-31 hat Deovandski Ja dazu gesagt, die Höhen aufzuschreiben, also sagt jetzt jede Ebene, wie viele Meter sie über dem tiefsten Boden ihrer Stadt liegt."
+ },
+ "c3c4dd2d9930": {
+  "en": "The lore already says what that architecture is. Forway is gothic, \"like the Addams Family\", black with red corners, and its corners are always hard. How a public building of that kind looks is in an illustration by Mitsukiven and Feiourm, which shows an embassy by day: black brick in steps, flat tops with battlements, and dark bands. So the schools are small relatives of that embassy now.",
+  "t": "Die Lore sagt schon, was diese Architektur ist. Forway ist gotisch, „wie die Addams Family“, schwarz mit roten Ecken, und seine Ecken sind immer hart. Wie ein öffentliches Gebäude dieser Art aussieht, zeigt eine Illustration von Mitsukiven und Feiourm mit einer Botschaft bei Tag: schwarzer Backstein in Stufen, flache Spitzen mit Zinnen und dunkle Bänder. Die Schulen sind jetzt also kleine Verwandte dieser Botschaft."
  },
  "c3f6d997ed14": {
   "en": "In the smallest towns a few shops still stand at the edge, right beside the last houses.",
@@ -279,9 +415,21 @@
   "en": "<strong>Waterfall</strong> needed no guess, because its height follows from the World Lore.",
   "t": "<strong>Waterfall</strong> brauchte kein Raten, weil sich seine Höhe aus der Weltlore ergibt."
  },
+ "ca745e82c1fa": {
+  "en": "A market square, and each shop by itself",
+  "t": "Ein Marktplatz, und jeder Laden für sich"
+ },
+ "cc5d469ad379": {
+  "en": "<strong>When are they open?</strong> Whoever walks through a town at night should find the stalls empty. The World Lore had no hours for shops, so Deovandski was asked, and chose one set for every game (2026-12-31):",
+  "t": "<strong>Wann haben sie offen?</strong> Wer nachts durch eine Stadt geht, sollte die Stände leer vorfinden. In der Weltlore standen keine Öffnungszeiten, also wurde Deovandski gefragt und wählte für alle Spiele dieselben (2026-12-31):"
+ },
  "cf33e748d810": {
   "en": "Starting from the author's map",
   "t": "Ausgehend von der Karte des Autors"
+ },
+ "cf9b77061f7b": {
+  "en": "Open",
+  "t": "Offen"
  },
  "d841876a7195": {
   "en": "Deovandski's own drawing circles its villages in three groups, and Governor State is an island",
@@ -290,6 +438,14 @@
  "e3aa08232586": {
   "en": "All six are proposals.",
   "t": "Alle sechs sind Vorschläge."
+ },
+ "e440c19f52c1": {
+  "en": "10:30 to midnight",
+  "t": "10:30 bis Mitternacht"
+ },
+ "e602e77d30f8": {
+  "en": "Flatland's pixel picture, up close: a bathhouse with a blue roof on a hill, and straight below it one with a pink roof, seen from behind, with a narrow lane between them.",
+  "t": "Flatlands Pixelbild aus der Nähe: ein Badehaus mit blauem Dach auf einem Hügel und direkt darunter eines mit rosa Dach, von hinten gesehen, mit einer schmalen Gasse dazwischen."
  },
  "eb5d98d1ac97": {
   "en": "← One set of borders",
@@ -310,6 +466,10 @@
  "f5e86fabfe22": {
   "en": "Every item in a layout says where it came from. Counted on 2026-12-30:",
   "t": "Jedes Element in einem Grundriss sagt, woher es kommt. Gezählt am 2026-12-30:"
+ },
+ "fa59cc3ccb28": {
+  "en": "\"group of markets, like fish related market, food related market etc.\"",
+  "t": "„Gruppen von Märkten, etwa ein Markt rund um Fisch, einer rund um Essen usw.“"
  },
  "fb1c6693b128": {
   "en": "Every item in a layout says where it came from. Counted on 2026-12-26:",

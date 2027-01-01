@@ -31,6 +31,10 @@
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "当地图近到能显示一座城镇的图时（第 04 章），这些生命就搬进图里。商人从图的文件里列出的出城路口进来，路是水路就坐船来。人们大多走在文件标为街道的格子上。没有街道的地方，他们会穿过空地，但绝不会走过屋顶或水面。大城镇最多显示 70 人，最小的也至少有四人。"
  },
+ "3a9ab3ca6f2d": {
+  "en": "In the 3D walk one meets somebody for every 16 metres of a street by day, and a covered wagon for every 130 metres of a wide one. Deovandski was asked whether that is enough: \"It's right as it is.\" And one more thing: \"Forway is busier on the main roads by the way\" (2026-12-31).",
+  "t": "在 3D 漫步里，白天每走 16 米街道会遇见一个人，在宽街上每 130 米会遇见一辆带篷马车。有人问 Deovandski 这样够不够：“现在这样就对了。”还有一点：“对了，福威的主干道更热闹”（2026-12-31）。"
+ },
  "47d69befdc23": {
   "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
   "t": "现在有一项测试会跟着每个商人走遍整张地图，只要有船在陆地上走了几步以上，测试就不通过。"
@@ -54,6 +58,10 @@
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>弗林加</strong>没有路线，因为世界观没有给它们路线。每只弗林加用十四天从一个地点飞到下一个地点，有时会在一座城市上空盘旋好几天，从不落地。冬天它们通常不见踪影。"
+ },
+ "67516469e937": {
+  "en": "So both numbers are kept with the other rules now, for any game that is walked through, and Forway has a line of its own. Its main roads are the four streets that its gates lead onto, and twice as many people and wagons are on them. Which streets those are, and how much busier, are proposals. On the map one sees it too: more people walk on these four streets and stay on them, and a trader comes in at every gate instead of every second one.",
+  "t": "所以这两个数字现在和其他规则放在一起，供任何可以在里面走动的游戏使用，福威则有自己单独的一行。它的主干道是城门通向的那四条街，上面的人和马车是别处的两倍。是哪几条街、热闹多少，都是提议。在地图上也看得出来：更多人走在这四条街上，而且不离开；每座城门都有商人进来，而不是隔一座才有。"
  },
  "6e972788b3d3": {
   "en": "On a winter day of 1039 A.G. that was used as a test, about a hundred traders and fewer than a hundred and thirty Wingas were under way, with seven Flingas above them. That ran at 60 frames a second in a browser on a computer. A real phone hasn't been measured yet.",
@@ -162,5 +170,9 @@
  "f85beebdeec7": {
   "en": "A map with a thousand travellers sounds like a lot to keep in mind. It doesn't have to be. The answer is the one from the weather (chapter 11): work it out from the date.",
   "t": "一张有一千名旅人的地图，听起来要记住很多东西。其实不必。答案和天气那一章（第 11 章）一样：从日期算出来。"
+ },
+ "fdc29f1834ff": {
+  "en": "Busier streets in Forway",
+  "t": "福威更热闹的街道"
  }
 }

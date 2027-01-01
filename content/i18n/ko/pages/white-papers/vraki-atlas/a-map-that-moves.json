@@ -31,6 +31,10 @@
   "en": "When the map is close enough to show a town's picture (chapter 04), the life moves into it. Traders come in by the ways out of town that the picture's file lists, and by boat where the way is water. The people walk mostly on the squares the file marks as streets. Where no street goes they cut across open ground, but never over a roof or through water. A large town shows up to 70 of them, and the smallest at least four.",
   "t": "지도가 마을의 그림(04장)을 보여 줄 만큼 가까워지면, 생명은 그 안으로 옮겨 갑니다. 상인들은 그림 파일에 적힌 마을의 출입로로 들어오고, 물길이면 배로 들어옵니다. 사람들은 대체로 파일이 거리로 표시한 칸 위를 걷습니다. 거리가 닿지 않는 곳에서는 빈터를 가로지르지만, 지붕 위나 물속으로는 절대 가지 않습니다. 큰 마을은 많게는 70명, 가장 작은 마을도 적어도 네 명을 보여 줍니다."
  },
+ "3a9ab3ca6f2d": {
+  "en": "In the 3D walk one meets somebody for every 16 metres of a street by day, and a covered wagon for every 130 metres of a wide one. Deovandski was asked whether that is enough: \"It's right as it is.\" And one more thing: \"Forway is busier on the main roads by the way\" (2026-12-31).",
+  "t": "3D 산책에서는 낮에 거리 16미터마다 한 사람을 만나고, 넓은 거리에서는 130미터마다 포장마차를 만납니다. 그 정도면 충분한지 Deovandski에게 물었습니다. “지금 그대로가 맞아.” 그리고 하나 더. “참고로 포웨이는 큰길이 더 붐벼”(2026-12-31)."
+ },
  "47d69befdc23": {
   "en": "A test now follows every trader's way over the whole map, and fails when a boat is on land for more than a few steps.",
   "t": "이제는 모든 상인의 여정을 지도 전체에서 따라가는 테스트가 있고, 배가 몇 걸음 넘게 땅 위에 있으면 실패합니다."
@@ -54,6 +58,10 @@
  "66c931162bc4": {
   "en": "<strong>Flingas</strong> have no route, because the World Lore gives them none. Each one goes from one spot to the next in fourteen days, sometimes circles a city for days, and never lands. In winter they are usually gone.",
   "t": "<strong>플링가</strong>에게는 정해진 경로가 없습니다. 세계관이 주지 않았기 때문입니다. 저마다 열나흘에 걸쳐 한 곳에서 다음 곳으로 가고, 때로는 며칠씩 도시 위를 맴돌며, 결코 땅에 내려앉지 않습니다. 겨울에는 대개 떠나고 없습니다."
+ },
+ "67516469e937": {
+  "en": "So both numbers are kept with the other rules now, for any game that is walked through, and Forway has a line of its own. Its main roads are the four streets that its gates lead onto, and twice as many people and wagons are on them. Which streets those are, and how much busier, are proposals. On the map one sees it too: more people walk on these four streets and stay on them, and a trader comes in at every gate instead of every second one.",
+  "t": "그래서 이제 두 숫자는 걸어 다니는 어떤 게임이든 쓸 수 있도록 다른 규칙들과 함께 보관되고, 포웨이에는 따로 한 줄이 있습니다. 큰길은 성문이 이어지는 네 거리이고, 그곳에는 사람과 마차가 두 배 많습니다. 어느 거리가 그런지, 얼마나 더 붐비는지는 제안입니다. 지도에서도 보입니다. 이 네 거리에는 더 많은 사람이 걷고 거기서 벗어나지 않으며, 상인은 두 성문 중 하나가 아니라 모든 성문으로 들어옵니다."
  },
  "6e972788b3d3": {
   "en": "On a winter day of 1039 A.G. that was used as a test, about a hundred traders and fewer than a hundred and thirty Wingas were under way, with seven Flingas above them. That ran at 60 frames a second in a browser on a computer. A real phone hasn't been measured yet.",
@@ -162,5 +170,9 @@
  "f85beebdeec7": {
   "en": "A map with a thousand travellers sounds like a lot to keep in mind. It doesn't have to be. The answer is the one from the weather (chapter 11): work it out from the date.",
   "t": "여행자가 천 명 있는 지도라면 기억할 것이 많아 보입니다. 꼭 그럴 필요는 없습니다. 답은 날씨(11장)와 같습니다. 날짜로 구하는 것입니다."
+ },
+ "fdc29f1834ff": {
+  "en": "Busier streets in Forway",
+  "t": "더 붐비는 포웨이의 거리"
  }
 }
