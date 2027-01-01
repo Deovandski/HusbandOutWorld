@@ -1,4 +1,4 @@
-import { g as e } from "./words-B11-yT0j.js";
+import { g as e } from "./words-DE5xpdtG.js";
 // src/atlas/zoom.ts
 var t = {
 	city: [.72, 1.1],

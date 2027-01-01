@@ -1,12 +1,12 @@
 import { i as $, o as t } from "./canvas-9Pxi7wnr.js";
 import { n, t as r } from "./loading-u0N_SVot.js";
-import { C as i, E as a, I as o, d as s, f as c, p as l, u, w as d, x as f } from "./words-B11-yT0j.js";
+import { C as i, E as a, I as o, d as s, f as c, p as l, u, w as d, x as f } from "./words-DE5xpdtG.js";
 import { a as p, i as m, n as h, o as g, r as _, t as v } from "./clock-CjMsZbzQ.js";
-import { i as y } from "./gates-ChUNqXRP.js";
+import { i as y } from "./gates-BGG15tSN.js";
 import { n as b, r as x } from "./sun-3fTcKftc.js";
 import { t as S } from "./grounds-BgoogEIp.js";
-import { i as C, n as w } from "./place-weather-BtlztRcQ.js";
-import { t as T } from "./scene-DBgjbaLm.js";
+import { i as C, n as w } from "./place-weather-B4Ipeu8U.js";
+import { t as T } from "./scene-C20q0BSc.js";
 var E = {
 	format: "vraki-life",
 	version: 1,
@@ -218,7 +218,36 @@ var E = {
 		home_at_night: .85,
 		winga_takes: .2,
 		wingas: [1, 2],
+		person_every: 16,
+		wagon_every: 130,
+		busier: [{
+			place: "forway",
+			ways: [
+				"street-3",
+				"street-7",
+				"street-11",
+				"street-15"
+			],
+			times: 2
+		}],
 		rules: [
+			{
+				id: "town-crowd",
+				says: "For whoever walks through a town by day: there is somebody for every 16 metres of a street, and a covered wagon for every 130 metres of a wide one.",
+				basis: "ruled",
+				source: "Deovandski, 2026-12-31, choosing \"It's right as it is\" (Vraki-Wanderer, issue 113)"
+			},
+			{
+				id: "town-forway-busier",
+				says: "Forway's main roads are busier than the streets of other towns.",
+				basis: "ruled",
+				source: "Deovandski, 2026-12-31: \"Forway is busier on the main roads by the way.\" (Vraki-Wanderer, issue 113)"
+			},
+			{
+				id: "town-forway-which",
+				says: "Its main roads are the four streets that its gates lead onto, and they have twice as many people and wagons.",
+				basis: "proposed"
+			},
 			{
 				id: "town-walkers",
 				says: "People walk the streets and stop here and there. A larger town has more of them.",
@@ -565,6 +594,14 @@ L = 4, R = 160, z = 100, B = {
 		if (!this.streets.length) return;
 		let [r, i] = E.town.walkers, a = Math.round(Math.min(i, Math.max(r, n / E.town.a_walker_per)));
 		for (let t = 0; t < a; t++) this.walkers.push(this.somebody("people", $(`${e} ${t}`), this.street(this.roll)));
+		let o = this.busier(), s = t.busier ? t.busier.times - 1 : 0;
+		for (let t = Math.round(a * s * o.length / this.streets.length); t > 0; t--) {
+			let n = $(`${e} busier ${t}`);
+			this.walkers.push({
+				...this.somebody("people", n, this.street(n, o)),
+				only: o
+			});
+		}
 		for (let { kind: e, at: n } of t.exits) {
 			let t = e === "boat", r = this.near(n, t ? V : B);
 			r !== null && this.gates.push({
@@ -573,7 +610,7 @@ L = 4, R = 160, z = 100, B = {
 			});
 		}
 		this.gates.slice(0, 8).forEach((t, n) => {
-			n % 2 == 0 && this.walkers.push(this.somebody(t.boat ? "boat" : "wagon", $(`${e} trader ${n}`), t.cell));
+			(n % 2 == 0 || s > 0) && this.walkers.push(this.somebody(t.boat ? "boat" : "wagon", $(`${e} trader ${n}`), t.cell));
 		});
 	}
 	somebody(e, t, n) {
@@ -594,8 +631,19 @@ L = 4, R = 160, z = 100, B = {
 			left: t() < .5
 		};
 	}
-	street(e) {
-		return this.streets[Math.floor(e() * this.streets.length)];
+	street(e, t = this.streets) {
+		return t[Math.floor(e() * t.length)];
+	}
+	busier() {
+		let e = /* @__PURE__ */ new Set();
+		for (let t of this.ground.busier?.lines ?? []) for (let n = 1; n < t.length; n++) {
+			let [r, i] = [t[n - 1], t[n]], a = Math.ceil(Math.hypot(i[0] - r[0], i[1] - r[1]) / L);
+			for (let t = 0; t <= a; t++) {
+				let n = Math.floor((r[0] + (i[0] - r[0]) * t / a) / L), o = Math.floor((r[1] + (i[1] - r[1]) * t / a) / L);
+				for (let t = -1; t <= 1; t++) for (let r = -1; r <= 1; r++) n + r >= 0 && n + r < R && this.cells[(o + t) * R + n + r] === "s" && e.add((o + t) * R + n + r);
+			}
+		}
+		return [...e].sort((e, t) => e - t);
 	}
 	near([e, t], n) {
 		let r = null, i = 64, a = Math.floor(e / L), o = Math.floor(t / L);
@@ -637,9 +685,9 @@ L = 4, R = 160, z = 100, B = {
 			return;
 		}
 		if (r) {
-			let t = this.street(e.roll);
+			let t = this.street(e.roll, e.only);
 			for (let n = 0; n < 12; n++) {
-				let n = this.street(e.roll), r = (t) => Math.hypot(t % R - e.cell % R, Math.floor(t / R) - Math.floor(e.cell / R));
+				let n = this.street(e.roll, e.only), r = (t) => Math.hypot(t % R - e.cell % R, Math.floor(t / R) - Math.floor(e.cell / R));
 				(r(n) < r(t) && r(n) > 6 || r(t) < 6) && (t = n);
 			}
 			o = this.way(e.cell, (e) => e === t, a);

@@ -66,7 +66,7 @@ var c = class {
 			};
 			a("places", t.world.places), a("unnamed", t.world.unnamed), a("circles", t.world.circles), a("zones", t.zones?.zones), a("unplaced", t.unplaced);
 			for (let e of n) a(e, t.factions?.[e]);
-			a("bandits", t.bandits), a("backers", t.backers);
+			a("bandits", t.bandits), a("backers", t.backers), a("elevation", t.elevation && [t.elevation]);
 			for (let n of t.layouts ?? []) {
 				let t = { id: n.id };
 				for (let [r, i] of Object.entries(n)) e.includes(r) || (t[r] = i);
@@ -465,6 +465,16 @@ var T = (e) => e.sort((e, t) => e.order - t.order), E = T([
 		off: !0
 	},
 	{
+		id: "elevation",
+		title: "Heights and depths",
+		order: 71,
+		group: "colour",
+		view: "world",
+		off: !0,
+		own: !0,
+		later: !0
+	},
+	{
 		id: "factions",
 		title: "Factions, by year",
 		order: 80,
@@ -777,7 +787,7 @@ V = (e) => async (t) => {
 	return n.json();
 };
 function H({ official: e, world: t, travel: n, drafts: r }, i) {
-	let { zones: a, layouts: o, unplaced: s, factions: l, bandits: d, backers: f } = r;
+	let { zones: a, layouts: o, unplaced: s, factions: l, bandits: d, backers: f, elevation: p } = r;
 	return {
 		atlas: new c({
 			world: t,
@@ -786,7 +796,8 @@ function H({ official: e, world: t, travel: n, drafts: r }, i) {
 			unplaced: s,
 			factions: l,
 			bandits: d,
-			backers: f
+			backers: f,
+			elevation: p
 		}, e.commit),
 		world: t,
 		travel: n,
