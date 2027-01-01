@@ -103,6 +103,10 @@
   "en": "A trip is counted in road circles: each circle is a day's stage and a night on the road. Forway to Sanbi, 6 circles, is 6 days and 6 nights.",
   "t": "تُحسب الرحلة بدوائر الطريق: كل دائرة مرحلة يوم وليلة على الطريق. من فورواي إلى سانبي 6 دوائر، أي 6 أيام و6 ليالٍ."
  },
+ "2434c6f35881": {
+  "en": "On Forrday only taverns, restaurants and inns are open.",
+  "t": "في فورداي لا تفتح إلا الحانات والمطاعم والنُّزل."
+ },
  "26287b561096": {
   "en": "Economy &amp; Units",
   "t": "الاقتصاد والوحدات"
@@ -231,6 +235,10 @@
   "en": "Tier I",
   "t": "المستوى I"
  },
+ "5092e4ca50cf": {
+  "en": "Bakeries open earlier, at Monnuhigh (4:30).",
+  "t": "المخابز تفتح أبكر، عند مونوهاي (4:30)."
+ },
  "52086129a3b5": {
   "en": "Sapphire",
   "t": "سافاير"
@@ -246,6 +254,10 @@
  "54c760186178": {
   "en": "17 more entries on this page are only in <button class=\"linklike\" data-go-bts>Behind The Scenes</button>.",
   "t": "هناك 17 مدخلًا آخر في هذه الصفحة متاحة فقط في <button class=\"linklike\" data-go-bts>خلف الكواليس</button>."
+ },
+ "56f1ca44d3c6": {
+  "en": "Tolerideme does not follow that rule. Everything there basically works the same, as they are overworkers.",
+  "t": "توليريديمي لا تتبع هذه القاعدة. كل شيء هناك يعمل كالمعتاد في الأساس، فهم مدمنو عمل."
  },
  "57932c521d17": {
   "en": "Walking is free, but slower, and more trouble finds you on the way.",
@@ -314,6 +326,14 @@
  "7688200e8b50": {
   "en": "The Half-Cruro guild's boat has a bunk and the crew's protection. It ties up at Old Wharf in Sanbi and at the Half-Cruro Guest Hut in Cruro.",
   "t": "في قارب نقابة هاف كرورو سرير وحماية من الطاقم. ويرسو عند الرصيف القديم في سانبي وعند كوخ ضيوف نصف الكرورو في كرورو."
+ },
+ "7691f0359216": {
+  "en": "Opening Hours",
+  "t": "ساعات العمل"
+ },
+ "77a8c7d72a89": {
+  "en": "Market stalls and shops are open from sunrise to sunset, from Sunnalow to Monnalow (6:00 to 18:00).",
+  "t": "أكشاك السوق والمتاجر مفتوحة من الشروق إلى الغروب، من سونالو إلى مونالو (من 6:00 إلى 18:00)."
  },
  "77d1f61d0852": {
   "en": "Comparative Advantage",
@@ -399,6 +419,10 @@
   "en": "<strong>Worth:</strong> the lowest ball; the others are counted in Pearls.",
   "t": "<strong>القيمة:</strong> أدنى كرة؛ والكرات الأخرى تُحسب بالبيرل."
  },
+ "96b6bac8de53": {
+  "en": "Shops, Taverns and Inns",
+  "t": "المتاجر والحانات والنُّزل"
+ },
  "97ded7a9545b": {
   "en": "The kingdom routes are the roads between the kingdoms: Forway to Sanbi, Sanbi to Waterfall, Waterfall to Tolerideme, Forway to Flatland (Gandew's road as far as Flatland), Forway to Deltacross and Deltacross to Freeish.",
   "t": "طرق الممالك هي الطرق بين الممالك: من فورواي إلى سانبي، ومن سانبي إلى ووترفول، ومن ووترفول إلى توليريديمي، ومن فورواي إلى فلاتلاند (طريق غانديو حتى فلاتلاند)، ومن فورواي إلى دلتاكروس، ومن دلتاكروس إلى فريئيش."
@@ -422,6 +446,10 @@
  "a374c573739d": {
   "en": "Forway pays more for spent Nari Stones, 35 Pearls each, because it makes heavy use of them: they are melted into the nari-glass of its palace and of the embassies, and used for arts, decor and more. A used Nari Stone is a versatile component.",
   "t": "تدفع فورواي أكثر مقابل أحجار ناري المستهلكة، 35 بيرل للواحد، لأنها تستخدمها بكثرة: تُصهر في الزجاج الناري لقصرها وللسفارات، وتُستخدم في الفنون والزينة وغير ذلك. فحجر ناري المستعمل مكوّن متعدد الاستعمالات."
+ },
+ "a552f9b0cd62": {
+  "en": "Inns never close.",
+  "t": "النُّزل لا تغلق أبدًا."
  },
  "a97fc84fe87e": {
   "en": "Domar Carbey, Wood People and Wingas",
@@ -459,9 +487,17 @@
   "en": "<strong>What it buys:</strong> a fully grown tamed egua; an adult tamed Big Winga; properties; slavery contracts; guilds; sapphire-level lodging (The Black Bathtub in Forway, The Corkscrew &amp; Shovel in Tolerideme, Half Face Hotel in Freeish, The Biggest Catch in Sanbi and The Mountain Greeting in Gandew); specialized education; Tier IX+ Soul Energy.",
   "t": "<strong>ما تشتريه:</strong> إيغوا مروّضة بالغة تمامًا؛ وبيغ وينغا مروّضة بالغة؛ والعقارات؛ وعقود العبودية؛ والنقابات؛ وسكن بمستوى السافاير (حوض الاستحمام الأسود في فورواي، والبريمة &amp; المجرفة في توليريديمي، وفندق نصف الوجه في فريئيش، والصيدة الأكبر في سانبي، وتحية الجبل في غانديو)؛ والتعليم المتخصص؛ وطاقة روح المستوى IX فما فوق."
  },
+ "b42a4869fab8": {
+  "en": "Taverns and restaurants are open from Sunnihigh to the end of Monnihigh (10:30 to midnight).",
+  "t": "الحانات والمطاعم مفتوحة من سونيهاي إلى نهاية مونيهاي (من 10:30 إلى منتصف الليل)."
+ },
  "b4709718f789": {
   "en": "A group of travellers can also rent a boat or a wagon for themselves, and then the group pays, not each traveller.",
   "t": "يمكن لمجموعة من المسافرين أيضًا أن تستأجر قاربًا أو عربة لنفسها، وعندها تدفع المجموعة، لا كل مسافر على حدة."
+ },
+ "b57501927fee": {
+  "en": "Tolerideme is sharp to exact timehunks, while other places like Sanbi are not as punctual.",
+  "t": "توليريديمي دقيقة في مواعيدها بالـ timehunk تمامًا، بينما أماكن أخرى مثل سانبي ليست بهذه الدقة."
  },
  "b575857d9629": {
   "en": "A seat on the road is paid by the circle, per traveller: 3 Pearls a circle on the kingdom routes, 5 Pearls a circle on everything else, by land or by boat alike.",
