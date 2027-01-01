@@ -140,3 +140,7 @@ From the author's answers saved word for word in `Legacy/Behind The Scenes/World
 ## A kingdom's guards in its region (2026-12-30, G2)
 
 From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Guards.md` (G2): guards of a kingdom sometimes patrol its region too, usually in a group. It is about all four kingdoms, so it is in Documentation Notation, as in the raw notes.
+
+## Town life (2026-12-31, TL)
+
+White Roundies are as large as in their picture, not the size of a human (TL2), under Freeish and Sanbi. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Town Life.md`. The same facts are in the raw notes, with their pointers.

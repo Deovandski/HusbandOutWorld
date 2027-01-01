@@ -189,6 +189,23 @@
 
 # 
 
+# \--Opening Hours--
+
+# **Shops, Taverns and Inns**
+
+* Market stalls and shops are open from sunrise to sunset, from Sunnalow to Monnalow (6:00 to 18:00). (See World Lore Q&A › Town Life, TL3.)
+* Bakeries open earlier, at Monnuhigh (4:30). (See World Lore Q&A › Town Life, TL3.)
+* Taverns and restaurants are open from Sunnihigh to the end of Monnihigh (10:30 to midnight). (See World Lore Q&A › Town Life, TL3.)
+* Inns never close. (See World Lore Q&A › Town Life, TL3.)
+* Tolerideme is sharp to exact timehunks, while other places like Sanbi are not as punctual. (See World Lore Q&A › Town Life, TL3.)
+
+# **Forrday**
+
+* On Forrday only taverns, restaurants and inns are open. (See World Lore Q&A › Town Life, TL4.)
+* Tolerideme does not follow that rule. Everything there basically works the same, as they are overworkers. (See World Lore Q&A › Town Life, TL4.)
+
+# 
+
 # \--Travel--
 
 # **Days on the Road**

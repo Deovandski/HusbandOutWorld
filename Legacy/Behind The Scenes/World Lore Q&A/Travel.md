@@ -232,6 +232,8 @@ The planner goes from anywhere: a spot pressed on the map, or a place with no ro
 * The Deltacross ferry is paid by trips that cross the river at Deltacross, between the north bank's roads (to Forway and Minala) and the south bank's (to Freeish and Triangle): 2 Pearls a person per passage, and 15 Pearls a wagon per passage on a Private Wagon. The Shared Wagon's own crossing is in its fare. (See World Lore Q&A › Travel, T8.)
 ```
 
+How the ferry goes, from bank to bank, was ruled on 2026-12-31: World Lore Q&A › Town Life, TL1.
+
 ---
 
 ## T9. Waterfall's elevators

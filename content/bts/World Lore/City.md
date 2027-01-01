@@ -158,7 +158,7 @@ Mostly humans, some Wozefaries and a few other species, with a significant numbe
 
 #### Points of interest
 
-- **Crossing Buildings (#1):** large buildings where eguas and their carriages board a bigger boat, pulled by six eguas. Because of the water, the boat pulls about 10 tons: 15 full wagons per crossing, back and forth. 15 Pearls per wagon per crossing, 2 Pearls per person. The eguas pulling the boat are all dressed in uniform, a tradition from the village's early days.
+- **Crossing Buildings (#1):** large buildings where eguas and their carriages board a bigger boat, pulled by six eguas. Because of the water, the boat pulls about 10 tons: 15 full wagons per crossing, back and forth. 15 Pearls per wagon per crossing, 2 Pearls per person. Three buildings on each side of the delta load people on the boats or unload them, and then the boats take turns to cross. It kind of acts like an amusement park ride: each stop always has a boat either loading or unloading people, with more boats in the early morning, tapering off towards the night. Some people skip the whole thing and just have their egua walk on the water; most don't, because it tires the egua faster and drains its soul energy, as it is using a soul energy interface. The eguas pulling the boat are all dressed in uniform, a tradition from the village's early days.
 
   ![][image10]
 
@@ -233,7 +233,7 @@ Mostly Bruntos, with humans coordinating with them. People are often paler than 
 
 - **Lonllows Cuisine:** a big fest in Paulin, where people from all over make food and drinks with Lonllows. The winner takes home a massive stack of Lonllows.
 - **Long & Yellow Sanbi Celebration:** every Adrian, a grand festival celebrates the first contact between humans and Bruntos. Lonllows are baked with Sanbi, cheese and a tiny bit of Tastyleaf.
-- **White Roundies Arrival:** every winter the White Roundies arrive, and people party with them, since they behave like dogs but are the size of a human. People also try to trade them food for things they find in the deep sea: sometimes they get lucky and get gold, sometimes a half-eaten fish.
+- **White Roundies Arrival:** every winter the White Roundies arrive, and people party with them, since they behave like dogs but are much bigger than a human, the male about 4.6 m and the female about 4.1 m. People also try to trade them food for things they find in the deep sea: sometimes they get lucky and get gold, sometimes a half-eaten fish.
 
 **Burial:** buried naked in the fields. Their clothes are washed in seawater and returned to their guild or relatives.
 
@@ -272,9 +272,9 @@ Mostly Wozefaries, with some Sorefaries, a few humans, and some humans from Sund
 
 #### Points of interest
 
-- **OutBalls Spring Resort:** a male-focused spring resort around the biggest hot spring. Legend says the Hot Skin guild's children got together and renamed the resort's banner overnight. The guild was furious, but it attracted customers, and the kids' punishment was going to every house handing out ball-shaped soap.
+- **OutBalls Spring Resort:** a male-focused spring resort around the biggest hot spring. It stands apart from InBalls, and the two face each other. Legend says the Hot Skin guild's children got together and renamed the resort's banner overnight. The guild was furious, but it attracted customers, and the kids' punishment was going to every house handing out ball-shaped soap.
 - **InBalls Spring Resort:** like OutBalls, but female-focused.
-- **Flatland Bathhouses:** OutBalls and InBalls are the two most famous bathhouses, but there are a few more around.
+- **Flatland Bathhouses:** OutBalls and InBalls are the two most famous bathhouses, the blue building and the pink one, but there are a few more around.
 - **Flatland Darfaries Market (#1):** the city's center, where many products to and from the Gandew Kingdom are found.
 - **Skin Peeler Geyser (near #1):** an incredibly hot geyser in a scalding pond. People stand around it in winter to warm up, and being near its steam is said to be rejuvenating.
 
@@ -646,7 +646,7 @@ Only humans may live in the city; any other species must wear a triangle amulet 
 #### Festivals
 
 - **Triangle Fest:** every Moacir, a crowd plays the triangle to the same rhythm around the Triangle Hall, hoping to boost the triangle's power to keep enemies at bay.
-- **White Roundies Arrival:** every winter the White Roundies arrive, and people elsewhere party with them, since they behave like dogs but are the size of a human, and try to trade them food for things they find in the deep sea: sometimes gold, sometimes a half-eaten fish. Triangle citizens tend to keep them at a distance.
+- **White Roundies Arrival:** every winter the White Roundies arrive, and people elsewhere party with them, since they behave like dogs but are much bigger than a human, the male about 4.6 m and the female about 4.1 m, and try to trade them food for things they find in the deep sea: sometimes gold, sometimes a half-eaten fish. Triangle citizens tend to keep them at a distance.
 
 **Burial:** like Sanbi, but the stones here are triangle-shaped.
 

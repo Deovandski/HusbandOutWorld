@@ -309,6 +309,9 @@
           * They go back and forth between  
         * 15 Pearls per wagon per passage  
         * 2 Pearl per person per passage  
+      * There are 3 buildings on each side of the delta. They load people on the boats or unload them, and then the boats take turns to cross. (See World Lore Q&A › Town Life, TL1.)  
+      * It kind of acts like an amusement park ride: each "section" or stop always has a boat either loading or unloading people. More boats are used in the early morning, and then it tapers off towards the night. (See World Lore Q&A › Town Life, TL1.)  
+      * Some people skip the whole thing and just have their egua walk on the water. The main reason most don't is that doing so tires the egua faster and drains its soul energy, as it is using a soul energy interface. (See World Lore Q&A › Town Life, TL1.)  
       * Eguas pulling the bigger boat are all dressed in uniform. A tradition that began in the early days of the village.
 
   ![][image10]
@@ -467,7 +470,7 @@
 
   * ### **White Roundies Arrival**
 
-    * Every winter, white roundies arrive. People tend to party with them because they behave like a dog but are the size of a human. People also use them to try to exchange food for stuff they find in the deep sea. Sometimes they get lucky and get gold; sometimes they get a half-eaten fish.  
+    * Every winter, white roundies arrive. People tend to party with them because they behave like a dog but are much bigger than a human, the male about 4.6 m and the female about 4.1 m. (See World Lore Q&A › Town Life, TL2.) People also use them to try to exchange food for stuff they find in the deep sea. Sometimes they get lucky and get gold; sometimes they get a half-eaten fish.  
 * **Burial**  
   * Buried in the fields naked.   
   * Clothes are washed in sea water and returned to the guild/relatives of the dead.  
@@ -548,6 +551,7 @@
   * ### **OutBalls Spring Resort**
 
     * A male-centered spring resort around the biggest hot spring.  
+    * It stands apart from InBalls, and the two face each other. (See World Lore Q&A › Town Life, TL5.)  
     * Legends say that the children of the Hot Skin guild got together and renamed the resort banner during the night.  The guild was furious, but it helped attract customers. Legends say that the kids were punished by having to go to every house and distribute ball-shaped soap.
 
   * ### **InBalls Spring Resort**
@@ -557,6 +561,7 @@
   * ### **Flatland Bathhouses**
 
     * OutBalls and InBalls: those two bathhouses, the most famous ones, but there's a few more around. (See World Lore Q&A › World Map, M10.)  
+    * OutBalls is the blue building and InBalls the pink one. (See World Lore Q&A › Town Life, TL5.)  
 
   * ### **Flatland Darfaries Market (\#1)**
 
@@ -1330,7 +1335,7 @@
 
   * ### **White Roundies Arrival**
 
-    * Every winter, white roundies arrive. People tend to party with them because they behave like a dog but are the size of a human. People also use them to try to exchange food for stuff they find in the deep sea. Sometimes they get lucky and get gold; sometimes they get a half-eaten fish.  
+    * Every winter, white roundies arrive. People tend to party with them because they behave like a dog but are much bigger than a human, the male about 4.6 m and the female about 4.1 m. (See World Lore Q&A › Town Life, TL2.) People also use them to try to exchange food for stuff they find in the deep sea. Sometimes they get lucky and get gold; sometimes they get a half-eaten fish.  
       * Triangle Citizens tend to keep them at bay/not socially as much.  
 * **Burial**  
   * Same as Sanbi, but the rocks here are triangle-shaped.  
