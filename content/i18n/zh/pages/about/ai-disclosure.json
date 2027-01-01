@@ -407,6 +407,10 @@
   "en": "The Time Keeper in the corner of every page (<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>)",
   "t": "每个页面角落里的时计（<a href=\"tools/time_keeper.py\">tools/time_keeper.py</a>）"
  },
+ "c0cf54ea7d05": {
+  "en": "<strong>Coded by the AI, on the illustrators' own art.</strong> A script (<a href=\"tools/badge_art.py\">tools/badge_art.py</a>) cut their badges into blank pieces: it filled in the wood where names were written with the same wood from their other badges, put the back's logo on the official's black wood (no picture shows that side, and Deovandski made it official), and carried the lit red on to the end of the thermometer. The interface words are the AI's.",
+  "t": "<strong>由 AI 编写代码，用的是画师自己的画作。</strong>一个脚本（<a href=\"tools/badge_art.py\">tools/badge_art.py</a>）把他们画的身份牌切成空白部件：用他们其他身份牌上同样的木纹补上写有名字的地方，把背面的标志放到官员那种黑木上（没有图片展示过那一面，Deovandski 已正式认定它），并把亮起的红色一直延伸到温度计末端。界面文字出自 AI。"
+ },
  "c39f6c800ffc": {
   "en": "content/summaries.json",
   "t": "content/summaries.json"
