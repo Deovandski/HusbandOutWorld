@@ -415,3 +415,7 @@ From the author's answers saved word for word in `Legacy/Behind The Scenes/World
 ## Anpu's twin is Bata (2026-12-26)
 
 Anpu's website description called him "the identical twin brother of Anpu". It says Bata now, in the raw notes and on the public page (through `content/fixes.json`), at the author's word (`Legacy/Behind The Scenes/World Lore Q&A/Old Notes.md`, O20). The abridged entry already had it right.
+
+## Sinoi, Aldemeri and Gandew (2026-12-31)
+
+From the author's answer saved word for word in `Legacy/Behind The Scenes/World Lore Q&A/Lore Consistency/286 - Sinoi's debts and travels.md`: he could go to Aldemeri and Gandew, and rarely did. The same line is in the raw notes, with its pointer.

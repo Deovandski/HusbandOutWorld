@@ -363,7 +363,7 @@ Sanbi names are often the most unique, and unlike in other kingdoms, you can cha
 
 #### Points of interest
 
-They mastered building two- and three-story buildings, but techniques kept evolving, so not all buildings are quite the same, and there's never been any restriction on building size, type or architecture. Most interiors are white, since lime from Cruro is cheap. From the outside, houses are boxy, mostly stone and white, with orange or blue roofs. Close to the castle they are glued to each other. The roads:
+They mastered building two- and three-story buildings, but techniques kept evolving, so not all buildings are quite the same, and there's never been any restriction on building size, type or architecture. Most interiors are white, since lime from Cruro is cheap. From the outside, houses are boxy, mostly stone and white, with orange or blue roofs. Close to the castle they are glued to each other and usually have three floors, and it goes down to one or two the farther they are from the center. A house is 5 to 10 meters wide, and each of its floors is 3 meters high. The street lamps in the middle of the roads stand 15 meters apart. The roads:
 
 ![][image42]
 
@@ -375,7 +375,7 @@ They mastered building two- and three-story buildings, but techniques kept evolv
 - **Lime White Hotel:** a place to sleep at aquamarine level (a fancier hotel). Owned by locals. Nothing sets it apart: it is so bland that people often struggle to find it.
 - **The Biggest Catch:** a place to sleep at sapphire level. A block away from Sanbi's Fountain. Anyone can stay if they have the balls.
 
-**Sanbi's Castle:** three floors tall (one is the roof), with six doors, three on each long side. The shorter sides have windows as well, and the east side has a chimney. The castle is divided into three sections, and the middle one is the stairs, which go up in a spiral-like manner. On the first floor, the kitchen is in the east section and storage in the west one, the drinking parlor is in the southeast corner, and the bathrooms are on this floor too. The parlor is also a game room, with a bar, an alcohol cabinet behind it, and a door to the atrium, where the stairs are. On the second floor, the east side is split in two, the monarchy's office and the king-maid's office, and the west side is the dining room. A castle with three towers, equally spaced in a row along its south side (Southwest, South and Southeast, as in Vol 1), all inside its walls. The only known way in or out is in front of Sanbi's Fountain, and the door only opens when the guards outside open it. Above the guards in the Monarchy Room there's a drawing of the world map. The Forway clerk assigned to sketch Sanbi Castle had too much to drink the night he stayed.
+**Sanbi's Castle:** three floors tall (one is the roof), with a house that is 40 meters long and floors that are 4 meters high. It has six doors, three on each long side. The shorter sides have windows as well, and the east side has a chimney. The castle is divided into three sections, and the middle one is the stairs, which go up in a spiral-like manner. On the first floor, the kitchen is in the east section and storage in the west one, the drinking parlor is in the southeast corner, and the bathrooms are on this floor too. The parlor is also a game room, with a bar, an alcohol cabinet behind it, and a door to the atrium, where the stairs are. On the second floor, the east side is split in two, the monarchy's office (Neferteri's, the southeast half) and the king-maid's office (Eiri's, the northeast half), and the west side is the dining room. A castle with three towers, equally spaced in a row along its south side (Southwest, South and Southeast, as in Vol 1), all inside its walls. The only known way in or out is in front of Sanbi's Fountain, and the door only opens when the guards outside open it. Above the guards in the Monarchy Room there's a drawing of the world map. The Forway clerk assigned to sketch Sanbi Castle had too much to drink the night he stayed.
 
 ![][image43]
 
@@ -393,7 +393,7 @@ Eiri's office:
 
 *An early 3D model of the castle. The towers and houses may differ from the settled plan.*
 
-**Sanbi's Castle Towers:** five floors tall (the fifth is the triangular top). All three stand inside the castle grounds, in a row along the castle's south side.
+**Sanbi's Castle Towers:** five floors tall (the fifth is the triangular top), and 10 meters across. All three stand inside the castle grounds, in a row along the castle's south side.
 
 - **West** (also called the Southwest tower): the Soul Energy department's living quarters, offices and testing sites.
 - **South** (the middle tower, Vol 1's south tower): the Monarchy department's living quarters; Eori's room is on the 3rd floor.

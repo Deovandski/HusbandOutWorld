@@ -141,6 +141,10 @@ From the author's answers saved word for word in `Legacy/Behind The Scenes/World
 
 From the author's words saved in `Legacy/Behind The Scenes/World Lore Q&A/Guards.md` (G2): guards of a kingdom sometimes patrol its region too, usually in a group. It is about all four kingdoms, so it is in Documentation Notation, as in the raw notes.
 
+## Sanbi's sizes, and Eiri's office (2026-12-31, M35 and M40)
+
+From the author's answers saved in `Legacy/Behind The Scenes/World Lore Q&A/World Map.md`: which half of the second floor is Eiri's office (the end of M35), and the sizes of the castle, its towers, the houses and the street lamps (M40). The same lines are in the raw notes, with their pointers. `tools/lore_numbers.py` compares the sizes with Vraki Atlas's.
+
 ## Town life (2026-12-31, TL)
 
 White Roundies are as large as in their picture, not the size of a human (TL2), under Freeish and Sanbi. Source: the author's answers, word for word, in `Legacy/Behind The Scenes/World Lore Q&A/Town Life.md`. The same facts are in the raw notes, with their pointers.

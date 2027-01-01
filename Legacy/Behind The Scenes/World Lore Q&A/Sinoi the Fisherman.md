@@ -96,6 +96,7 @@ In *Characters.md › Sinoi › Isekai History*, add:
 
 **Applied**
 - *Characters.md › Sinoi › Isekai History:* the five lines as proposed.
+- Changed later: Sundeath and Endlessboil left the last line on 2026-12-12, and Aldemeri and Gandew on 2026-12-31 (Lore Consistency, #286).
 
 ---
 

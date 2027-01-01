@@ -16,6 +16,14 @@ His answers are word for word.
 
 He closed with: "And go for all the fixes in whicever ways makes most sense to your planning".
 
+## The back of a black badge
+
+Asked 2026-12-31, on GitHub (issue #659, question 4), because no picture shows it and the Badge Maker needs one: "It uses the back of the green badge, with Forway's logo, in black wood." Keep it, or something else?
+
+> a. Make it official.
+
+"a" was "Keep it." Embassies & Guilds › Badge says so now.
+
 ## Lines brought in step with earlier rulings
 
 | Where | Was | Now | Ruling |

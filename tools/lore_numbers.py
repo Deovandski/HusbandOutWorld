@@ -2,6 +2,7 @@
 """Do the World Lore's words and Vraki Atlas's numbers say the same?
 
   python tools/lore_numbers.py                  say where they differ
+  python tools/lore_numbers.py --atlas <clone>  the same, and Sanbi's sizes too
   python tools/lore_numbers.py --creatures      print the catches as the World Lore has them, a line each, as in creatures.json
 
 The World Lore says some things in a sentence ("A fisherman is paid 10 to 25 Pearls for one") that Vraki Atlas also holds as
@@ -10,7 +11,8 @@ tools/atlas_data.py). This reads the sentences and compares. The World Lore wins
 difference stops nothing: it is a warning on the pull request, and Deovandski says which of the two is right.
 
 It covers the calendar, what each ball is worth, the travel rules that are one number, and the size, hours, seasons and pay
-of everything a fisherman catches. When a sentence is worded in a new way it says that it can't find it: change LINES.
+of everything a fisherman catches. Sanbi's sizes in meters (World Lore Q&A › World Map, M40) are only compared where a clone
+of Vraki Atlas is at hand, which is once a day, because content/ has no copy of the files they are in. When a sentence is worded in a new way it says that it can't find it: change LINES.
 """
 import json
 import os
@@ -57,12 +59,29 @@ LINES = [
 ]
 
 
+def house(d, about, where=None):
+    return next(f['is'] for f in d['houses']['facts'] if (f.get('place'), f['about'], f.get('where')) == ('sanbi', about, where))
+
+
+WORDS = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5}
+# the same, with the numbers in a clone of Vraki Atlas: measures in drafts/sides.json, models/houses.json, and Sanbi's roads
+SIZES = [
+    ('Kingdoms.md', r"The castle's house is (\d+) meters long, and each of its floors is (\d+) meters high", lambda d: [by_id(d['measures'], f'sanbi-castle-{k}')['metres'] for k in ('house', 'storey')]),
+    ('Kingdoms.md', r'Each tower is (\d+) meters across', lambda d: [by_id(d['measures'], 'sanbi-castle-tower')['metres']]),
+    ('Kingdoms.md', r'Houses near the castle usually have (\w+) floors, and it goes down to (\w+) or (\w+) the farther', lambda d: [house(d, 'storeys', 'near')[1], *house(d, 'storeys', 'far')]),
+    ('Kingdoms.md', r'A house is (\d+) to (\d+) meters wide, and each of its floors is (\d+) meters high', lambda d: [*house(d, 'wide'), house(d, 'storey')[0]]),
+    ('Kingdoms.md', r'street lamps in the middle of the roads stand (\d+) meters apart', lambda d: sorted({w['lamps'] for w in d['ways'] if 'lamps' in w})),
+]
+
+
 def text(name):
     with open(os.path.join(LORE, name), encoding='utf-8') as f:
         return f.read().replace('\\', '')   # the notes escape some marks: 1 Sapphire \= 10 Aquamarine
 
 
 def number(s):
+    if s in WORDS:
+        return WORDS[s]
     n = float(s.replace(',', ''))
     return int(n) if n == int(n) else n
 
@@ -120,19 +139,37 @@ def calendar(said):
     return months, [d for _, d in sorted(week)]
 
 
-def differences(data):
-    """A sentence for each number that the World Lore's words and `data` ({file name: its content}) don't have the same."""
-    out, lore = [], {name: text(name) for name in {CALENDAR, 'Fauna.md', *(line[0] for line in LINES)}}
-    for name, pattern, there in LINES:
+def compare(lines, where, data):
+    """The sentences in `lines` against `data`, which `where` names."""
+    out, lore = [], {name: text(name) for name in {line[0] for line in lines}}
+    for name, pattern, there in lines:
         found = {tuple(map(number, m.groups())) for m in re.finditer(pattern, lore[name])}
         if not found:
-            out.append(f'{name}: no sentence says "{pattern}" any more, so nothing compares it with travel.json (LINES in tools/lore_numbers.py)')
+            out.append(f'{name}: no sentence says "{pattern}" any more, so nothing compares it with {where} (LINES and SIZES in tools/lore_numbers.py)')
         try:
-            now = tuple(there(data['travel.json']))
-        except (KeyError, StopIteration, TypeError) as e:
-            out.append(f'travel.json: what {name} says in "{pattern}" is not there any more ({e!r})')
+            now = tuple(there(data))
+        except (KeyError, IndexError, StopIteration, TypeError) as e:
+            out.append(f'{where}: what {name} says in "{pattern}" is not there any more ({e!r})')
             continue
-        out += [f'{name} says {", ".join(map(str, said))} and travel.json {", ".join(f"{n:g}" for n in now)}: "{pattern}"' for said in found if said != now]
+        out += [f'{name} says {", ".join(map(str, said))} and {where} {", ".join(f"{n:g}" for n in now)}: "{pattern}"' for said in found if said != now]
+    return out
+
+
+def sizes(atlas):
+    """What Sanbi's sizes are in a clone of Vraki Atlas, and where the World Lore says something else."""
+    def read(*path):
+        with open(os.path.join(atlas, *path), encoding='utf-8') as f:
+            return json.load(f)
+    try:
+        data = {'measures': read('drafts', 'sides.json')['measures'], 'houses': read('models', 'houses.json'), 'ways': read('drafts', 'layouts', 'sanbi.json')['ways']}
+    except (OSError, ValueError, KeyError) as e:
+        return [f"Sanbi's sizes can't be read from Vraki Atlas any more ({e!r}): change sizes() in tools/lore_numbers.py"]
+    return compare(SIZES, 'Vraki Atlas', data)
+
+
+def differences(data):
+    """A sentence for each number that the World Lore's words and `data` ({file name: its content}) don't have the same."""
+    out, lore = compare(LINES, 'travel.json', data['travel.json']), {name: text(name) for name in (CALENDAR, 'Fauna.md')}
 
     months, week = calendar(lore[CALENDAR])
     cal = data['calendar.json']
@@ -153,10 +190,10 @@ def differences(data):
     return out
 
 
-def warn(data):
-    """Prints the differences, each as a warning on the pull request when GitHub runs this."""
+def warn(data, atlas=None):
+    """Prints the differences, each as a warning when GitHub runs this. Sanbi's sizes need a clone of Vraki Atlas."""
     mark = '::warning::' if os.environ.get('GITHUB_ACTIONS') else 'The words and the numbers differ: '
-    for line in differences(data):
+    for line in differences(data) + (sizes(atlas) if atlas else []):
         print(mark + line)
 
 
@@ -168,7 +205,8 @@ def main():
     for name in ('calendar.json', 'creatures.json', 'travel.json'):
         with open(os.path.join(CONTENT, name), encoding='utf-8') as f:
             data[name] = json.load(f)
-    print('\n'.join(differences(data)) or "The World Lore's words and the Atlas's numbers say the same.")
+    more = sizes(sys.argv[sys.argv.index('--atlas') + 1]) if '--atlas' in sys.argv[:-1] else []
+    print('\n'.join(differences(data) + more) or "The World Lore's words and the Atlas's numbers say the same.")
 
 
 if __name__ == '__main__':
