@@ -5,7 +5,7 @@ import { a as p, i as m, n as h, o as g, r as _, t as v } from "./clock-CjMsZbzQ
 import { i as y } from "./gates-BGG15tSN.js";
 import { n as b, r as x } from "./sun-3fTcKftc.js";
 import { t as S } from "./grounds-BgoogEIp.js";
-import { i as C, n as w } from "./place-weather-B4Ipeu8U.js";
+import { i as C, n as w } from "./place-weather-BjyH088r.js";
 import { t as T } from "./scene-C20q0BSc.js";
 var E = {
 	format: "vraki-life",

@@ -1,5 +1,5 @@
 import { d as e } from "./words-DE5xpdtG.js";
-import { a as t, l as n, r } from "./place-weather-B4Ipeu8U.js";
+import { a as t, l as n, r } from "./place-weather-BjyH088r.js";
 import { r as i } from "./zoom-Bn-V5hsa.js";
 import { n as a } from "./draw-OM52egol.js";
 import { t as o } from "./scene-C20q0BSc.js";
