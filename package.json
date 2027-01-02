@@ -17,6 +17,7 @@
   "devDependencies": {
     "@astrojs/ts-content-mapper": "^0.2.1",
     "@types/node": "^22.20.8",
+    "linkedom": "^0.18.15",
     "typescript": "^7.1.2"
   },
   "overrides": {
@@ -24,6 +25,7 @@
       "css-select": "^7.0.0",
       "css-what": "^8.1.0"
     },
-    "css-what": "^8.1.0"
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.0"
   }
 }

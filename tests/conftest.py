@@ -2,6 +2,7 @@
 import json
 import os
 import runpy
+import shutil
 import sys
 
 import pytest
@@ -51,7 +52,7 @@ def run(monkeypatch, capsys):
 
 
 @pytest.fixture(scope='session')
-def site(tmp_path_factory, request):
+def site(request):
     """The whole website, built once for the tests that look at real pages: (its folder, tools/build.py).
     Without pictures, and in English and Arabic only, or it would take twice as long. While writing a test,
     `--site _site` looks at a website that is built already."""
@@ -59,7 +60,8 @@ def site(tmp_path_factory, request):
     import i18n
     if request.config.getoption('--site'):
         return os.path.abspath(request.config.getoption('--site')), build
-    out = str(tmp_path_factory.mktemp('site') / 'out')
+    out = os.path.join(os.path.dirname(os.path.abspath(__file__)), '.site', 'out')   # tests/fake-page.mjs reads it there
+    shutil.rmtree(out, ignore_errors=True)
     with pytest.MonkeyPatch.context() as patch:
         whole = i18n.languages
         patch.setattr(i18n, 'languages', lambda cfg: [l for l in whole(cfg) if l['code'] == 'ar'])

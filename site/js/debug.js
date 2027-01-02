@@ -284,7 +284,7 @@
     live();
     requestAnimationFrame(countFrames);
     var startFps = performance.now();
-    Promise.all([fromStats(), fromBrowser(), timeout(fromNetwork(), 2500)]).then(function () {
+    Promise.all([fromStats().then(fromBrowser), timeout(fromNetwork(), 2500)]).then(function () {   // the offline worker's line shows its version, which is in stats.json
       // a first frame-rate reading before the typing starts, so no value is left waiting
       var elapsed = (performance.now() - startFps) / 1000;
       fps = Math.round(frameCount / Math.max(elapsed, 0.25));
