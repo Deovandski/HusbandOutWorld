@@ -1,8 +1,11 @@
 name: Check website build
 
 # Runs the website build on every pull request (text only, no images) so a
-# broken build shows up before merging instead of after.
+# broken build shows up before merging instead of after. It runs again after each
+# merge, to draw the badge in README.md.
 on:
+  push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
 
@@ -13,6 +16,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      checks: ${{ steps.count.outputs.checks }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -29,6 +34,7 @@ jobs:
         run: npm run check
       # Art programs' source files are never committed: they live on Deo's home server (#156).
       - name: No art source files
+        id: art
         run: python tools/art_sources.py check-repo
       # Photos in Legacy/ keep no location, and nothing there is over 2400px (#156). Warnings only, never blocking.
       - name: Photos keep no location
@@ -38,24 +44,61 @@ jobs:
       # The official map and the travel rules, copied from Vraki Atlas, fit together. A sentence of the World Lore with another
       # number than the Atlas is a warning here, never a failure: Deovandski says which one is right.
       - name: The map and the travel rules
+        id: map
         run: python tools/atlas_data.py --check
       # The city views copied from Vraki Atlas are whole, so no game gets half of one (#547).
       - name: City views
+        id: city-views
         run: python tools/city_views.py --check
       # The same for the fact sheets (what is true about Bahyum Castle, for any game).
       - name: Fact sheets
+        id: fact-sheets
         run: python tools/fact_sheets.py --check
       # The same for the seasons of the world map, and the website's own version of their steps.
       - name: Seasons of the world map
+        id: seasons
         run: python tools/seasons.py --check && node tools/season_map_check.js
       # And for Vraki Atlas's white paper, which the White Papers page shows.
       - name: White papers
+        id: white-papers
         run: python tools/white_papers.py --check
       # And for the map and the trip planner of the Interactive World Map page.
       - name: The shared map
+        id: shared-map
         run: python tools/shared_map.py --check
-      - run: python tools/build.py --out _site --no-images
+      # The build also stops on a citation, a picture label or a trivia answer that its source doesn't say.
+      - name: Build the website
+        id: build
+        run: python tools/build.py --out _site --no-images
       - name: Every link inside the website leads somewhere
+        id: links
         run: python tools/check_site.py _site --no-images --summary "$GITHUB_STEP_SUMMARY"
       # how much is translated, per language (information only; never fails the check)
       - run: python tools/i18n.py status || true
+      # The badge in README.md counts the checks above that have an "id": the ones that look at the content or the built
+      # website, and can fail. One that didn't run, because another failed first, isn't counted.
+      - name: Count the checks for the badge
+        id: count
+        if: ${{ !cancelled() && github.event_name == 'push' }}
+        env:
+          STEPS: ${{ toJSON(steps) }}
+        run: |
+          echo "checks=$(jq -r 'map(.outcome) | "\(map(select(. == "success")) | length)/\(map(select(. == "success" or . == "failure")) | length)"' <<< "$STEPS")" | tee -a "$GITHUB_OUTPUT"
+
+  # The tests badge at the top of README.md, drawn again after each merge. The only job here that may write, and only to the
+  # "badges" branch. Deovandski's own repositories share Deovandski/Repo-Badges and take its main, so it isn't pinned.
+  badges:
+    name: Badge for the README
+    needs: build
+    if: ${{ !cancelled() && github.event_name == 'push' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: badges
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: Deovandski/Repo-Badges@main
+        with:
+          tests: ${{ needs.build.outputs.checks }}
