@@ -61,12 +61,13 @@
   var sb = document.querySelector('.settings-btn');
   if (sb && sd) sb.addEventListener('click', function () { sd.showModal(); });
   // ---------- language: the same page in another language (the choice is remembered)
+  // The whole address, because at a domain root a path like //example.org/ would lead to another site.
   function langHref(code) {
     var path = location.pathname.slice(BASE.length);
     // Go by the address, not the page: offline, a translated address can show its English copy (#514).
     var first = path.split('/')[1];
     if (first && (first === LANG || (root.dataset.langs || '').split(' ').indexOf(first) >= 0)) path = path.slice(first.length + 1);
-    return BASE + (code === 'en' ? '' : '/' + code) + path + location.search + location.hash;
+    return location.origin + BASE + (code === 'en' ? '' : '/' + encodeURIComponent(code)) + path + location.search + location.hash;
   }
   document.addEventListener('click', function (e) {
     var a = e.target.closest('[data-lang-switch]');
