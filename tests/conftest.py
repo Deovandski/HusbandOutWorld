@@ -48,3 +48,20 @@ def run(monkeypatch, capsys):
         said = capsys.readouterr()
         return code, said.out + said.err
     return tool
+
+
+@pytest.fixture(scope='session')
+def site(tmp_path_factory):
+    """The whole website, built once for the tests that look at real pages: (its folder, the builder, tools/build.py).
+    Without pictures, and in English and Arabic only, or it would take twice as long."""
+    import build
+    import i18n
+    out = str(tmp_path_factory.mktemp('site') / 'out')
+    with pytest.MonkeyPatch.context() as patch:
+        made, whole = [], i18n.languages
+        init = build.Builder.__init__
+        patch.setattr(build.Builder, '__init__', lambda self, *a: (init(self, *a), made.append(self))[0])
+        patch.setattr(i18n, 'languages', lambda cfg: [l for l in whole(cfg) if l['code'] == 'ar'])
+        patch.setattr(sys, 'argv', ['build.py', '--out', out, '--cache', out + '-cache', '--no-images'])
+        build.main()
+    return out, made[0], build
