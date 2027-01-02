@@ -74,7 +74,7 @@ TYPOS = json.load(open(os.path.join(CONTENT, 'typos.json'))) if os.path.exists(o
 GH_BLOB = CFG['repo_url'] + '/blob/main/'
 BASE = ''  # path the site is served under, e.g. "/HusbandOutWorld" on a GitHub project page; "" on a custom domain
 
-REPO_HREF = re.compile(r'href="((?:Legacy|content|tools|src|site|\.github)(?:/[^"]*)?|(?:AI-DISCLOSURE|README|LICENSE|CLAUDE)\.md[^"]*)"')
+REPO_HREF = re.compile(r'href="((?:Legacy|content|tools|tests|src|site|\.github)(?:/[^"]*)?|(?:AI-DISCLOSURE|README|LICENSE|CLAUDE)\.md[^"]*)"')
 
 def with_base(html_text):
     """Prefix every site-internal link (href="/...", src="/...") with BASE. Links to repo paths (e.g. "Legacy/...",
