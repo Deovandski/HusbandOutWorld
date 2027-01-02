@@ -1226,7 +1226,14 @@ The minimal view is the Sanbi City Map, as Vraki Atlas used to show it.
 - Gandew's three levels, and Waterfall's upper and lower city, were already in the World Lore, so they are in the same layer.
 - Districts for Forway, Tolerideme and Freeish were proposed in Vraki Atlas. He approved them: see M39.
 
-**Still open:** the public Sanbi Kingdom page says that roads were built to connect the capital "to the surrounding villages like Sanbi West and Sanbi East". Nothing was changed there. Was Sanbi West once a village that the city grew into, or should the line name another village?
+**Asked:** The public Sanbi page calls Sanbi West a "surrounding village", but it's a district now. Was it a village that the city grew into, or should that line name another village?
+
+**Deovandski's answer** (2027-01-01, word for word)
+> was a village that became a district of sanbi.
+
+**Applied**
+- `Kingdoms.md` › Sanbi › Districts: Sanbi West was a village that became a district.
+- The public Sanbi Kingdom page stays as it is. Its line fits the answer: it is about an earlier time, when the kingdom grew and roads were built "to the surrounding villages like Sanbi West and Sanbi East".
 
 ---
 

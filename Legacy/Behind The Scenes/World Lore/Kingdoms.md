@@ -518,6 +518,7 @@
   * Other kingdoms visit Sanbi to enjoy the infinite variety of dishes made from such a treasured fish.  
 * **Districts**  
   * Sanbi Central, Sanbi East, Sanbi SouthEast, Sanbi SouthWest and Sanbi West are districts of the Sanbi Kingdom. There is also a village named Sanbi East. (See World Lore Q&A › World Map, M38.)  
+  * Sanbi West was a village that became a district of Sanbi. (See World Lore Q&A › World Map, M38.)  
 * **Royalty/Politics**  
   * Follows a kingdom approach but splits power into four power players:  
     * **Monarchy Department**  
