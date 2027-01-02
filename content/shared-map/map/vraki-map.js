@@ -406,7 +406,7 @@ z = 1e-9, ue = [
 		}, n ? 600 : 0);
 	}
 	drawLife() {
-		this.life ? (this.life.draw(), this.drawWeather(), this.drawDay(), this.drawSeasons()) : this.app.guest && x.every((e) => this.app.hidden.has(e)) || C("what moves", import("./parts/life-CKtBrTkO.js")).then(({ LifeLayer: e, lampsAt: t }) => {
+		this.life ? (this.life.draw(), this.drawWeather(), this.drawDay(), this.drawSeasons()) : this.app.guest && x.every((e) => this.app.hidden.has(e)) || C("what moves", import("./parts/life-Ftd6In65.js")).then(({ LifeLayer: e, lampsAt: t }) => {
 			this.life || (this.lampsAt = t, this.life = new e(this.app, this.ground, () => this.seen(), () => this.lying()), this.life.draw(), this.drawWeather(), this.drawDay(), this.drawSeasons());
 		}, () => {});
 	}
@@ -418,7 +418,7 @@ z = 1e-9, ue = [
 			this.clearUp = t.add(i);
 			return;
 		}
-		let a = this.svg.parentElement.querySelector(".atlas__clock"), o = r === "full" ? import("./parts/sky-BGtRWQoG.js").then(({ Weathers: t }) => n.full ??= new t(e, a)) : import("./parts/light-weather-DBAiwrfD.js").then(({ LightWeather: t }) => n.light ??= new t(e, a, this.groups.signs, () => this.lying()));
+		let a = this.svg.parentElement.querySelector(".atlas__clock"), o = r === "full" ? import("./parts/sky-XuWSStvz.js").then(({ Weathers: t }) => n.full ??= new t(e, a)) : import("./parts/light-weather-CUX_NVwp.js").then(({ LightWeather: t }) => n.light ??= new t(e, a, this.groups.signs, () => this.lying()));
 		C("the weather", o).then(() => this.drawWeather(), () => {});
 	}
 	drawDay() {
@@ -447,7 +447,7 @@ z = 1e-9, ue = [
 		if (this.seasons) this.ground.querySelector(".the-map") || this.seasons.painter.leave(), n ? this.seasons.stop ??= t.add(this.seasons.painter) : this.seasons.stop && (this.seasons.stop(), this.seasons.stop = null, this.seasons.painter.hide());
 		else {
 			if (!n || e.background !== "plain" && e.view === "world") return;
-			C("the seasons", import("./parts/seasons-BfPbKcI4.js")).then(({ Seasons: n }) => {
+			C("the seasons", import("./parts/seasons-CBYcZjpl.js")).then(({ Seasons: n }) => {
 				if (this.seasons) return;
 				let r = new n(e, this.ground);
 				r.onready = () => t.look(), r.onwear = () => {

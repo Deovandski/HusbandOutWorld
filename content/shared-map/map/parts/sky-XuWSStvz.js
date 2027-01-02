@@ -1,4 +1,4 @@
-import { a as e, c as t, n, o as r, r as i, s as a, t as o } from "./place-weather-B4Ipeu8U.js";
+import { a as e, c as t, n, o as r, r as i, s as a, t as o } from "./place-weather-BjyH088r.js";
 import { d as s } from "./words-DE5xpdtG.js";
 import { t as c } from "./scene-C20q0BSc.js";
 // src/scripts/atlas/sky.ts
