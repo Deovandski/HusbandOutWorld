@@ -9,7 +9,11 @@
   "scripts": {
     "dev": "astro dev",
     "check": "astro sync && tsc --noEmit --runExternalCode",
-    "pages": "astro build"
+    "pages": "astro build",
+    "test": "python -m pytest -q tests && node --test --test-force-exit \"tests/*.test.mjs\"",
+    "test:python": "python -m coverage run --source=tools -m pytest -q tests --junitxml=junit-python.xml && python -m coverage lcov -q -o coverage-python.lcov",
+    "test:scripts": "node --test --test-force-exit --experimental-test-coverage --test-coverage-include=\"site/js/*.js\" --test-coverage-include=\"site/sw.js\" --test-coverage-include=\"src/lib/*.ts\" --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=junit-scripts.xml --test-reporter=lcov --test-reporter-destination=coverage-scripts.lcov \"tests/*.test.mjs\"",
+    "test:report": "npm run test:python && npm run test:scripts"
   },
   "dependencies": {
     "astro": "^7.5.3"
@@ -17,6 +21,7 @@
   "devDependencies": {
     "@astrojs/ts-content-mapper": "^0.2.1",
     "@types/node": "^22.20.8",
+    "linkedom": "^0.18.15",
     "typescript": "^7.1.2"
   },
   "overrides": {
@@ -24,6 +29,7 @@
       "css-select": "^7.0.0",
       "css-what": "^8.1.0"
     },
-    "css-what": "^8.1.0"
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.0"
   }
 }

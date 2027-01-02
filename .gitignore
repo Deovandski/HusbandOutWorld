@@ -38,3 +38,10 @@ node_modules/
 .astro/
 .pages/
 .i18n-cache/
+
+# Made by the tests (tests/README.md)
+/tests/.site/
+/tests.xml
+/coverage*.lcov
+/junit*.xml
+.coverage*

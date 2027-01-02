@@ -44,7 +44,7 @@
   {"id": "build", "title": "Building and publishing", "body": [
    {"chart": {"title": "From a change to the live site", "across": true, "steps": [
     {"kind": "start", "icon": "🔀", "title": "A pull request", "text": "every change comes in as one"},
-    {"icon": "🔍", "title": "Check website build", "text": "the build without pictures, plus the photo and art file checks", "code": ".github/workflows/check.yml"},
+    {"icon": "🔍", "title": "Check website build", "text": "the build without pictures, the photo and art file checks, and the tests of the code", "code": ".github/workflows/check.yml"},
     {"title": "Merged to main", "text": "by the author"},
     {"icon": "🐍", "title": "The full build", "text": "with every picture", "code": ".github/workflows/pages.yml"},
     {"title": "Check pictures and size", "text": "every picture on every page is there, and the site fits in GitHub Pages' 1 GB", "code": "tools/check_site.py"},
@@ -54,6 +54,7 @@
     ["Full build", "<code translate=\"no\">python tools/build.py --out _site</code>"],
     ["Quick check", "<code translate=\"no\">python tools/build.py --out _site --no-images</code>, what every pull request runs"],
     ["Pull request check", "<code translate=\"no\">.github/workflows/check.yml</code>"],
+    ["Tests", "<code translate=\"no\">tests/</code>: pytest for the Python, and Node for the scripts on the pages, which are tried on the built pages without a browser"],
     ["Publish", "<code translate=\"no\">.github/workflows/pages.yml</code>, on every push to main"],
     ["Links", "Both checks fail on a link inside the website that leads nowhere (<code translate=\"no\">tools/check_site.py</code>)"],
     ["Tools", "<code translate=\"no\">tools/requirements.txt</code> for Python, <code translate=\"no\">package.json</code> for Astro"]

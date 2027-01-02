@@ -118,14 +118,14 @@
     var word = function (k) { var el = document.querySelector('.search-words [data-k="' + k + '"]'); return el ? el.textContent : ''; };
     var get = function (name) { return fetch(BASE + '/data/' + name, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); };
     var loading = null, failed = false;
-    var load = function () {   // the index in this page's language, or the English one
+    var getIndex = function () {   // the index in this page's language, or the English one
       if (loading) return;
       failed = false;
       loading = (LANG ? get('search.' + LANG + '.json').catch(function () { return get('search.json'); }) : get('search.json'))
         .then(function (d) { data = d; }, function () { failed = true; loading = null; }).then(run);
     };
-    load();
-    box.addEventListener('input', function () { load(); run(); });
+    getIndex();
+    box.addEventListener('input', function () { getIndex(); run(); });
     document.addEventListener('modechange', run);
     function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
     // About 220 letters of the text around the first word found in it ('' when none is).
