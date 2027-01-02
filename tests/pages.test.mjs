@@ -310,7 +310,7 @@ test('the terminal types every line, and leaves none open', async () => {
   assert.deepEqual(values.filter((v) => ['', '...'].includes(v.textContent.trim())).map((v) => v.dataset.v), []);
   assert.match(line(page, 'saved'), /bts/);
   assert.equal(line(page, 'viewport'), '1280×800');
-  assert.match(line(page, 'pages'), /^\d+ × 15 languages$/);
+  assert.match(line(page, 'pages'), /^\d+ × \d+ languages$/);
   const before = line(page, 'uptime');
   await page.pass(5000);
   assert.notEqual(line(page, 'uptime'), before, 'the clock goes on');

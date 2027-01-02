@@ -63,7 +63,16 @@ npm run check                                # mistakes in src/, after any chang
 ```
 Check a change in a browser at desktop (1280px) and phone (412px) widths before opening a PR.
 
-**The tests badge in README.md** counts the checks in `check.yml` that have an `id`: the ones that look at the content or the built website, and can fail. A new check of that kind gets an `id` too. The `badges` job draws it again after each merge, with [Repo-Badges](https://github.com/Deovandski/Repo-Badges); the picture is on the `badges` branch, so never delete it. There is no coverage badge, because nothing here tests the code piece by piece, and a number would only say how much of it a build runs.
+**Tests** are in [tests/](tests/README.md): pytest for `tools/`, and Node's own for the scripts on the pages (`site/js`, `site/sw.js`, `src/lib`). They run in the `tests` job of `check.yml`, and `npm test` runs them on your computer (`pip install -r tests/requirements.txt` first).
+- **A new tool or script gets its tests in the same pull request.** A page's script is tested on its real page, without a browser: `open()` in `tests/fake-page.mjs`, whose top says how. It has no layout, so look at a change in a browser as well.
+- **What is a copy of another repository's code** (`content/shared-map/`) is tested there, never here.
+- **Never run `tools/photos_history_rewrite.py` in a test:** it rewrites history. It counts as 0% on purpose.
+
+**The badges in README.md** are drawn again after each merge by the `badges` job in `check.yml`, with [Repo-Badges](https://github.com/Deovandski/Repo-Badges). The pictures are on the `badges` branch, so never delete it.
+- "tests" counts the tests above, together with the checks in the `build` job that have an `id`: the ones that look at the content or the built website, and can fail. A new check of that kind gets an `id` too.
+- "coverage" is how much of `tools/`, `site/js`, `site/sw.js` and `src/lib` the tests run. A file no test touches counts as 0%. It only reports: a low number stops nothing. `npm run test:report` measures it on your computer.
+
+**`overrides` in `package.json`:** `domutils` is there for `linkedom`, which the tests read pages with: the `htmlparser2` it asks for wants an older `domutils` with known problems. Once a new `linkedom` brings `domutils` 4.1 or newer by itself, delete that line, run `npm install` and check that `npm audit` still finds nothing.
 
 **Python reads, Astro draws** (Deovandski, 2026-12-27: "Shared map first, Astro afterwards"). `tools/build.py` reads Legacy and the data and works out what each page shows. Astro (`src/`) draws what is on every page (the head, the header and its menu, Settings, the footer, the dialogs) and, one kind at a time, the pages' own content. It's one command: `draw_pages()` writes `.pages/site.json` and `.pages/pages.json`, runs `astro build`, and reads the finished English pages back. The base path, the translations, the Markdown twins and the search come after that, in Python.
 - **What is on every page changes in `src/`:** `src/layouts/Page.astro` and `src/components/`. The menu is `NAV` in `src/lib/site.ts`.

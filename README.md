@@ -1,6 +1,6 @@
 # A Husband Out Of This World
 
-[![Tests](https://raw.githubusercontent.com/Deovandski/HusbandOutWorld/badges/tests.svg)](https://github.com/Deovandski/HusbandOutWorld/actions/workflows/check.yml)
+[![Tests](https://raw.githubusercontent.com/Deovandski/HusbandOutWorld/badges/tests.svg)](https://github.com/Deovandski/HusbandOutWorld/actions/workflows/check.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/HusbandOutWorld/badges/coverage.svg)](https://github.com/Deovandski/HusbandOutWorld/actions/workflows/check.yml)
 
 ![](Legacy/Behind%20The%20Scenes/WorldMapMD.png)
 
@@ -39,6 +39,8 @@ python tools/build.py
 ```
 
 It needs Python 3.12 and Node 22 or newer. The site lands in `_site/`. After one build, `npm run dev` shows the English pages from `src/` and changes them as you edit, and `npm run check` finds mistakes in them. GitHub Actions builds and publishes it on every push to `main`. `python tools/check_site.py _site` checks that every page's pictures are in the build and every link inside the website leads somewhere, and shows the site's size against GitHub Pages' 1 GB limit (the publish run does this too, and shows the sizes on its summary page; every pull request does it with `--no-images`, links only).
+
+[tests/](tests/README.md) has the tests of the code. Run them with `npm test`.
 
 Pictures in `Legacy/` keep no location and are at most 2400px on their long side (#156): run `python tools/strip_gps.py` and `python tools/photos_resize.py` on new photos before committing (`--check` on either changes nothing). The art programs' source files (`.xcf`, `.clip`, `.tif`) aren't kept in the repo; [content/art-sources.json](content/art-sources.json) lists the ones that were here.
 
