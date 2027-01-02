@@ -1,5 +1,5 @@
 # Website build (tools/build.py)
 markdown-it-py==4.2.0
-pillow>=12,<14
+pillow>=13.0.0,<14
 lxml>=5,<7
 openpyxl>=3.1,<4
