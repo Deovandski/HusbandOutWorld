@@ -1,5 +1,5 @@
-# Website build (tools/build.py)
+# Website build (tools/build.py). One exact version each: Dependabot moves them, in one pull request a month.
 markdown-it-py==4.2.0
-pillow>=12,<14
-lxml>=5,<7
-openpyxl>=3.1,<4
+pillow==13.0.0
+lxml==6.2.1
+openpyxl==3.1.5
