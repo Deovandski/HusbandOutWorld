@@ -68,7 +68,7 @@ Check a change in a browser at desktop (1280px) and phone (412px) widths before 
 - **What is a copy of another repository's code** (`content/shared-map/`) is tested there, never here.
 - **Never run `tools/photos_history_rewrite.py` in a test:** it rewrites history. It counts as 0% on purpose.
 
-**The badges in README.md** are drawn again after each merge by the `badges` job in `check.yml`, with [Repo-Badges](https://github.com/Deovandski/Repo-Badges). The pictures are on the `badges` branch, so never delete it.
+**The badges in README.md** are drawn again after each merge by the `badges` job in `check.yml`, with [Repo-Badges](https://github.com/Deovandski/Repo-Badges). The pictures are on the `badges` branch, so never delete it. The Group badge names the Claude project that looks after the repository (Deovandski, 2027-01-02: "which will show the project it operates under"): `group` in the same job.
 - "tests" counts the tests above, together with the checks in the `build` job that have an `id`: the ones that look at the content or the built website, and can fail. A new check of that kind gets an `id` too.
 - "coverage" is how much of `tools/`, `site/js`, `site/sw.js` and `src/lib` the tests run. A file no test touches counts as 0%. It only reports: a low number stops nothing. `npm run test:report` measures it on your computer.
 

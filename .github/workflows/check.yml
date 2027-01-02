@@ -139,6 +139,7 @@ jobs:
           name: test-results
       - uses: Deovandski/Repo-Badges@main
         with:
+          group: HusbandOutWorld Project
           tests: |
             ${{ needs.build.outputs.checks }}
             junit-*.xml

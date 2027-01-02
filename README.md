@@ -1,6 +1,6 @@
 # A Husband Out Of This World
 
-[![Tests](https://raw.githubusercontent.com/Deovandski/HusbandOutWorld/badges/tests.svg)](https://github.com/Deovandski/HusbandOutWorld/actions/workflows/check.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/HusbandOutWorld/badges/coverage.svg)](https://github.com/Deovandski/HusbandOutWorld/actions/workflows/check.yml)
+[![Group](https://raw.githubusercontent.com/Deovandski/HusbandOutWorld/badges/group.svg)](https://github.com/Deovandski/Repo-Badges#who-uses-it) [![Tests](https://raw.githubusercontent.com/Deovandski/HusbandOutWorld/badges/tests.svg)](https://github.com/Deovandski/HusbandOutWorld/actions/workflows/check.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/HusbandOutWorld/badges/coverage.svg)](https://github.com/Deovandski/HusbandOutWorld/actions/workflows/check.yml)
 
 ![](Legacy/Behind%20The%20Scenes/WorldMapMD.png)
 
