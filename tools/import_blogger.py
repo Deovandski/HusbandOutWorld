@@ -62,7 +62,7 @@ def main():
             else:
                 img['src'] = u
             par = img.parent
-            if par.name == 'a' and par.get('href', '').startswith('https://blogger.googleusercontent.com'):
+            if par.name == 'a' and par.get('href', '').startswith('https://blogger.googleusercontent.com/'):
                 par.unwrap()
         md = markdownify(str(soup), heading_style='ATX', bullets='*')
         md = re.sub(r'\n{3,}', '\n\n', md).strip() + '\n'

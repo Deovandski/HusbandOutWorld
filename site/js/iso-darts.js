@@ -111,10 +111,13 @@
     var restart = $('.iso-darts__restart'), live = $('.iso-darts__live'), legend = $('.iso-darts__legend');
 
     boardG.innerHTML = ZONES.map(wedge).join('');
-    legend.innerHTML = RINGS.map(function (r) {
+    legend.textContent = '';
+    RINGS.forEach(function (r) {
       var k = r.n === 1 ? 'ringCentre' : r.r1 <= 32 ? 'ringInner' : r.r1 <= 62 ? 'ringMiddle' : 'ringOuter';
-      return '<div><dt>' + msg(k) + '</dt><dd>' + pts(r.value) + '</dd></div>';
-    }).join('');
+      var row = legend.appendChild(document.createElement('div'));
+      row.appendChild(document.createElement('dt')).textContent = msg(k);
+      row.appendChild(document.createElement('dd')).textContent = pts(r.value);
+    });
 
     var step = -1, darts = [], mode = 'talk', left = { you: 0, rival: 0 }, sway = 10;
     var t0 = 0, endsAt = 0, rivalTimer = 0, aim = { x: 0, y: 0 }, raf = 0;
