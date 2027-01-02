@@ -116,7 +116,7 @@ export async function open(address, { local = {}, now = '2027-01-02T12:00:00Z', 
     scrollTo() {}, scrollBy() {}, scrollX: 0, scrollY: 0, innerWidth: 1280, innerHeight: 800, devicePixelRatio: 1, screen: { width: 1280, height: 800, colorDepth: 24 },
     getComputedStyle: (el) => ({ getPropertyValue: () => '', direction: document.documentElement.getAttribute('dir') || 'ltr', display: el?.style?.display || 'block' }),
     CSS: { escape: (s) => String(s).replace(/[^\w-]/g, '\\$&'), supports: () => false },
-    URL, URLSearchParams, Blob, Response, TextEncoder, TextDecoder, atob, btoa, structuredClone, AbortController, crypto: globalThis.crypto,
+    URL, URLSearchParams, Blob, File, Response, TextEncoder, TextDecoder, atob, btoa, structuredClone, AbortController, crypto: globalThis.crypto,
     Image: class { constructor() { const img = document.createElement('img'); Object.defineProperty(img, 'src', { set(to) { this.setAttribute('src', to); time.setTimeout(() => (read(to) === null ? this.onerror?.() : this.onload?.()), 1); }, get() { return this.getAttribute('src'); }, configurable: true }); return img; } }, Path2D: class { constructor(d) { this.d = d; } },
     NodeFilter: { SHOW_ELEMENT: 1, SHOW_TEXT: 4, FILTER_ACCEPT: 1, FILTER_REJECT: 2 },
     PerformanceObserver: class { observe() {} disconnect() {} },
@@ -127,6 +127,7 @@ export async function open(address, { local = {}, now = '2027-01-02T12:00:00Z', 
   for (const name of ['Event', 'CustomEvent', 'HTMLElement', 'Element', 'Node', 'MutationObserver', 'customElements', 'DocumentFragment', 'DOMParser']) if (dom[name]) w[name] = dom[name];
   for (const k of Object.keys(w)) Object.defineProperty(window, k, { value: w[k], writable: true, configurable: true, enumerable: true });
   window.window = window.self = vm.runInContext('globalThis', window);
+  window.Math = vm.runInContext('Math', window);   // reached from outside, for dice that always fall the same
   window.madeNow = time.date;
   vm.runInContext('Date = class extends Date { constructor(...a) { if (a.length) super(...a); else super(madeNow()); } static now() { return madeNow(); } }', window);
   window.URL.createObjectURL = (blob) => { page.downloads.push(blob); return 'blob:' + page.downloads.length; };
@@ -248,6 +249,15 @@ function fillIn(dom, document, window) {
   const field = Object.getPrototypeOf(document.createElement('input')), was = Object.getOwnPropertyDescriptor(field, 'value');
   Object.defineProperty(field, 'value', { get() { return String(was.get.call(this) ?? ''); }, set(v) { was.set.call(this, String(v)); }, configurable: true });
   for (const k of ['min', 'max', 'step']) Object.defineProperty(field, k, { get() { return this.getAttribute(k) ?? ''; }, set(v) { this.setAttribute(k, v); }, configurable: true });
+  /* One radio button on puts the others of its name out. */
+  Object.defineProperty(field, 'checked', {
+    get() { return this.hasAttribute('checked'); },
+    set(on) {
+      if (on && this.getAttribute('type') === 'radio') document.querySelectorAll('input[type="radio"]').forEach((r) => { if (r.getAttribute('name') === this.getAttribute('name')) r.toggleAttribute('checked', false); });
+      this.toggleAttribute('checked', !!on);
+    }, configurable: true
+  });
+  Object.defineProperty(Object.getPrototypeOf(document.createElement('button')), 'value', { get() { return this.getAttribute('value') ?? ''; }, set(v) { this.setAttribute('value', v); }, configurable: true });
   /* A form's fields, by their name. */
   Object.defineProperty(Object.getPrototypeOf(document.createElement('form')), 'elements', {
     get() {
@@ -256,7 +266,7 @@ function fillIn(dom, document, window) {
         const name = el.getAttribute('name');
         if (!name || name in rows) continue;
         const same = rows.filter((x) => x.getAttribute('name') === name);
-        rows[name] = el.getAttribute('type') !== 'radio' ? el : { get value() { return same.find((x) => x.checked)?.value ?? ''; }, set value(v) { same.forEach((x) => { x.checked = x.value === v; }); } };
+        rows[name] = el.getAttribute('type') !== 'radio' ? el : { get value() { return same.find((x) => x.checked)?.value ?? ''; }, set value(v) { const on = same.find((x) => x.value === v); if (on) on.checked = true; } };
       }
       return rows;
     }, configurable: true
@@ -278,7 +288,8 @@ function fillIn(dom, document, window) {
 /* A canvas's pen: every call and its numbers, in `drawn`. */
 function pen(canvas) {
   const drawn = [];
-  return new Proxy({ canvas, drawn, measureText: (t) => ({ width: String(t).length * 8, actualBoundingBoxAscent: 8, actualBoundingBoxDescent: 2 }), getImageData: (x, y, w, h) => ({ width: w, height: h, data: new Uint8ClampedArray(w * h * 4) }), createImageData: (w, h) => ({ width: w, height: h, data: new Uint8ClampedArray(w * h * 4) }), createLinearGradient: () => ({ addColorStop() {} }), createRadialGradient: () => ({ addColorStop() {} }), createPattern: () => ({ setTransform() {} }), isPointInPath: () => false }, {
+  let at = 1;
+  return new Proxy({ canvas, drawn, setTransform: (...a) => { at = a[0]; drawn.push(['setTransform', ...a]); }, getTransform: () => ({ a: at }), measureText: (t) => ({ width: String(t).length * 8, actualBoundingBoxAscent: 8, actualBoundingBoxDescent: 2 }), getImageData: (x, y, w, h) => ({ width: w, height: h, data: new Uint8ClampedArray(w * h * 4) }), createImageData: (w, h) => ({ width: w, height: h, data: new Uint8ClampedArray(w * h * 4) }), createLinearGradient: () => ({ addColorStop() {} }), createRadialGradient: () => ({ addColorStop() {} }), createPattern: () => ({ setTransform() {} }), isPointInPath: () => false }, {
     get: (own, k) => (k in own ? own[k] : (...a) => void drawn.push([k, ...a]))
   });
 }
