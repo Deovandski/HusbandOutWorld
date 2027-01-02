@@ -1,13 +1,19 @@
-# Dependabot (Deovandski, 2026-12-18): once a week, one pull request that moves the GitHub Actions in
-# .github/workflows/ to their newer releases, and one that does the same for the npm packages in package.json, as in the
-# project's other Astro websites. Its pull requests come from dependabot[bot] and aren't outside contributions (CLAUDE.md,
-# "Outside contributions"); Deovandski reviews and merges them.
+# Dependabot (Deovandski, 2026-12-18; npm since the move to Astro): once a month, one pull request that moves the GitHub
+# Actions in .github/workflows/ to their newer releases, and one that does the same for the npm packages in package.json.
+# A third one does it for the Python packages in tools/requirements.txt and tests/requirements.txt (since 2027-01-02).
+# Security fixes don't wait for the month: they come as soon as there is one. Why it is set up like this:
+# https://github.com/Deovandski/Deovandski-repo-template/blob/main/docs/SECURITY-STANDARD.md
+# Its pull requests come from dependabot[bot] and aren't outside contributions (CLAUDE.md, "Outside contributions");
+# Deovandski reviews and merges them.
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+    # A release waits a week before it's offered, so a bad or hijacked one has time to be noticed and pulled.
+    cooldown:
+      default-days: 7
     groups:
       actions:
         patterns:
@@ -18,13 +24,16 @@ updates:
   - package-ecosystem: npm
     directory: /
     schedule:
-      interval: weekly
-    # A release waits a week before it's offered, so a bad or hijacked one has time to be noticed and pulled.
-    # Security fixes don't wait.
+      interval: monthly
     cooldown:
       default-days: 7
-    # Small updates come together. A new major version (Astro 8, say) gets a pull request of its own.
     groups:
+      # Every security fix that is out goes in one pull request.
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+      # Small updates come together. A new major version (Astro 8, say) gets a pull request of its own.
       packages:
         patterns:
           - "*"
@@ -37,3 +46,26 @@ updates:
         update-types: ["version-update:semver-major"]
     commit-message:
       prefix: "Packages"
+
+  # The Python packages of the build and of its tests, in one pull request.
+  - package-ecosystem: pip
+    directories:
+      - /tools
+      - /tests
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+      python:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
+    commit-message:
+      prefix: "Python"
